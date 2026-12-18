@@ -1,16 +1,72 @@
 # 2025-06-24
 
-12 articles · [June 2025](../README.md)
+68 articles · [June 2025](../README.md)
 
+- [‘Regime change’ or peace: Donald Trump’s head-spinning Iran policy](92dc5a70-97dc-47c0-b75b-a60d615c89b5.md) · *ft*
+- [Air India’s inflection point](c1854ebc-8530-4d8c-8ffe-b2a39a5a5501.md) · *ft*
+- [Transcript: Trump’s Tech Bros — Has Jeff Bezos sold out?](b00f8ae0-3546-4912-b345-4838a0c5bbf0.md) · *ft*
+- [Will the wheels come off Nato?](1f3950cd-1aab-419a-980e-7153a644aa57.md) · *ft*
+- [Trump’s Tech Bros: Has Jeff Bezos sold out?](4b4ca4df-3764-4d2f-9672-20b30175a205.md) · *technology*
 - [The Wolf-Krugman Exchange: AI hype vs reality](b121e11b-24fe-45a6-ae71-295ed73b4a5e.md) · *martin-wolf*
+- [DWS chief urges Europe to accept more Chinese and Gulf investment](965a9eaf-601e-4f3f-8ed6-64f26f16cff0.md) · *ft*
 - [Emerging markets defy investor gloom to outshine developed world](2d99d11f-9d05-44ce-9f1d-e2f761156a52.md) · *equities*
+- [Gazans feed starving children with milky water as famine nears](a9c1267a-2aaf-4e87-9ecf-3104be792394.md) · *ft*
+- [Lessons from my 30-year war on acne](64302f0f-3495-4fce-a6f5-49ea23aaf7af.md) · *ft*
+- [‘Quality is key’: Delphine Arnault opens a new chapter at LVMH’s Dior](511014f6-9f66-4e76-8577-e320fb9af143.md) · *ft*
+- [A new museum celebrates the stylish women of Arles](447d249f-befe-4b94-b851-ae1c460a2b43.md) · *ft*
+- [Russia bets on unjammable drones to gain ground in Ukraine](1c793760-a8ca-4ef5-aaa3-2ef358c7de90.md) · *ft*
+- [Smash hits: nine Londoners’ favourite public courts](27ddf7f4-053c-4ad7-89a6-1287b2bf6eff.md) · *ft*
+- [Smoke, Apple TV+ review: Dennis Lehane’s thriller fizzles where it should sizzle](709c1b77-8b12-4b31-8532-59f952f792f1.md) · *ft*
+- [Are we human or are we spammer?](07ed552a-e681-472a-8eba-c4b3a7938027.md) · *technology*
+- [London’s independent ad agencies will survive the AI apocalypse](a6edde2e-2ac7-4159-99cc-9728d921bde5.md) · *ft*
+- [US arms groups woo European rivals as they target region’s rising spending](10aba303-87e4-4d54-8216-9e397aa4f8f2.md) · *ft*
+- [ECB could still cut rates despite oil market volatility, top policymaker says](33adb206-fcb4-4d1f-ad25-fbac7d4fdb58.md) · *ft*
 - [Why global imbalances do matter](e2c8c6c3-0cdc-4aa8-a47d-399407c75ad9.md) · *martin-wolf*
+- [UK clean fuel hub in jeopardy after trade deal with US](fc927ba8-1a19-493c-89bf-65f485fd74fe.md) · *ft*
+- [Jeff Bezos’s wedding draws storm of protest in Venice](460cd28b-de36-4158-8bfd-5b10bfe61071.md) · *ft*
+- [The mayoral candidate freaking out Wall Street](8ef51810-7e29-4faf-9e05-abfb7160e5ea.md) · *markets*
 - [Last call for Tacos?](065bcfad-f475-4745-8db3-5b2d4c8fa222.md) · *unhedged*
 - [Taiwan warms up to a SWF](c99877c9-0807-4954-9091-aff87500fee4.md) · *alphaville*
+- [Google faces UK push to loosen its grip on search](26aa105f-fabb-4061-bd6d-fd13ba94f691.md) · *technology*
 - [FTAV’s further reading](d91631c4-93cb-4912-9b2f-3295fb971a96.md) · *alphaville*
+- [Australia regulator calls to add YouTube to under-16s social media ban](d5b3e17e-eff8-4e28-bc8b-d7c7a944925d.md) · *technology*
 - [Revolut takes more than one leaf out of Tesla’s book](5150c2ce-4fdb-4ecf-8989-65ac1d843912.md) · *lex*
+- [Labour’s welfare revolt shows politics always catches up with policy](3ff85373-ecc6-46ac-ba05-83430ee499b9.md) · *ft*
+- [Andrew Cuomo vs Zohran Mamdani: New York mayoral race showcases Democratic party rift](792e873e-cead-4ea7-8064-8a4eacc9444b.md) · *ft*
+- [Nato chief Mark Rutte praises Donald Trump for making Europe ‘pay in a BIG way’](ce9eb7e4-7989-45f6-a3b3-3cdec73a8540.md) · *ft*
+- [Bill Gates says he will not fill vaccine funding gap left by aid cuts](40df8fa5-6132-4128-9dd2-93ecdf5290d2.md) · *ft*
+- [Bridge: wrong contract, but possibly a high-scoring one, requires depth of thought to succeed](333b7825-1701-40a5-a3c6-30fbc8d63141.md) · *ft*
+- [The poppiest pop-ups of summer 2025](5b628dc0-5715-4b94-8ba1-541c1c36e6f0.md) · *ft*
+- [China has influence over ports across Latin America, US think-tank reports](600b8bdb-5b40-4d9e-a4c8-7c9053415aff.md) · *ft*
+- [French Socialists threaten to topple Bayrou government over pensions](543bfefe-f148-44b8-bf27-db0750219ab3.md) · *ft*
+- [The joy of the office packed lunch](b8ea01c8-2eff-4a0b-8b84-8fc3fdd035b2.md) · *ft*
+- [How fragile is Europe’s gas supply?](af4713c8-7ba5-4de2-a391-4cc5f7ba1cd4.md) · *markets*
+- [Analysts’ views: Divided on the likely Fed rate path this year](2a649e1c-5fed-460f-86a2-4985c97a0666.md) · *ft*
+- [The novelists exploring the wonders, terrors and untold possibilities of space](db524114-7520-47c9-be6f-5855e001bb60.md) · *ft*
+- [The dangers of stablecoins](86af0181-49dc-4f3f-bcef-d8a4778f406a.md) · *markets*
+- [Spain blocks BBVA from merging with Sabadell for at least three years](c70c7e36-e46a-4106-96cf-04eb2fdc3f19.md) · *ft*
 - [FTAV now ❤️ America’s messy legislative sausage-making](537d8de2-21c5-4397-97ea-dc2b981bd27e.md) · *alphaville*
+- [Donald Trump’s head-spinning Iran policy](80665a3e-685b-44ec-9537-1112b6916c10.md) · *ft*
+- [Tesla threatened with fine in France over ‘deceptive’ claims](4402c45b-c98f-4250-b783-f704c7ca4d28.md) · *technology*
 - [Wall Street lends a hand to green energy — at a steep price](793b1e2e-1b3c-454b-bddd-000390c46ac0.md) · *lex*
+- [EU readies retaliatory tariffs to secure better trade deal with Trump](3d336a84-ac59-45ee-b857-8a01fc7cd806.md) · *ft*
 - [A test for global public health](bf946925-e8d4-464b-8b7a-8b70ef0dca2a.md) · *ft-view*
 - [Britain will search in vain for ways to hobble Google](34e4f093-96ec-4233-a219-5eb76d7637c7.md) · *lex*
 - [The Bank of England isn’t sure](7e1e0078-4363-4015-88d2-af04fadbe9ec.md) · *alphaville*
+- [When Milan men’s fashion week turned pyjama party](31120f2a-7d5b-4ba6-807c-6699c4ff1258.md) · *ft*
+- [Beauford Delaney — luminous painter admired by James Baldwin, Henry Miller and Georgia O’Keeffe](e87cf725-c3cf-4dc9-91f2-4792d1f9c885.md) · *ft*
+- [Jay Powell takes July rate cut off the table at congressional hearing](9b204af1-ff68-4dd4-8299-43a5a5b85759.md) · *ft*
+- [Does Iran’s nuclear programme have a future?](c76d1d09-9b03-4e29-b186-efb72ad021d3.md) · *ft*
+- [In charts: why Labour MPs are rebelling over Starmer’s welfare reforms](51d261e9-7e82-4582-a367-598f2e72db92.md) · *ft*
+- [China is working to undermine UK democracy, British government says](5763d231-7487-4cd7-9557-a192adc1bad2.md) · *ft*
+- [The war that will remake Iran’s Islamic republic](e657cf6a-d010-4e62-a830-ae633357d1a6.md) · *ft*
+- [OpenAI and Jony Ive accused of trying to ‘bury’ rival start-up](50d7bffa-5629-4826-9832-8fa6ad6754a9.md) · *technology*
+- [Too soon to celebrate peace between Iran and Israel?](f4bcea16-3dc3-4b5e-a9ff-2451c0eaa194.md) · *ft*
+- [BoE’s Andrew Bailey warns on UK productivity in challenge to Rachel Reeves](31901809-f11a-40fe-9b4a-00c66a7b71ae.md) · *ft*
+- [Robert Kennedy’s touting of health ‘wearables’ sends medical device makers’ shares higher](c73546fd-bb0b-47bd-bdee-19f8e303f2cb.md) · *technology*
+- [US strikes only delayed Iran’s nuclear progress, says intelligence report](023cc08d-738f-4bf6-809f-05efda45f5bd.md) · *ft*
+- [FT Crossword: Number 18,090](b5a7389e-dfff-4593-8535-cbd64e2fe5a7.md) · *ft*
+- [Rising aviation emissions threaten UK climate targets, official advisers warn](7e17a8d4-064c-46f0-b4e7-84c2f5086254.md) · *ft*
+- [Taiwan has upped the ante in the cold war over chips](5d6ac9ab-af53-47d2-b52d-898d2402593d.md) · *technology*
+- [UK to purchase US jets capable of carrying nuclear weapons](1b779329-18c5-4984-a308-58a2afd12746.md) · *technology*
+- [Correction: Andrew Cuomo](5bdf32fd-ed0a-4c8e-9341-455ad7bdfaeb.md) · *ft*

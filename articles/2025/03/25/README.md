@@ -1,17 +1,21 @@
 # 2025-03-25
 
-71 articles · [March 2025](../README.md)
+102 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 18,008](78e32384-33ff-4de3-a713-7b73cdd0db56.md) · *ft*
 - [Letter: Like that first shot in the war of independence](3cb1473d-b2b0-47cc-b937-5125b7fcc0b4.md) · *ft*
+- [Half of UK oil and gas demand can be met at home, says industry body](b713e451-575b-4334-9bbc-3685d7415dfd.md) · *markets*
+- [Too many young people turn to crypto, says UK watchdog](82ce5c18-ef6c-40ff-b9ba-c796a5562548.md) · *markets*
 - [‘Boost’ of £2bn for affordable homes marks a reduction, industry says](c4a305b7-468e-469f-830c-1cf0ae590216.md) · *ft*
 - [Letter: Munger’s ebitda expletive](d9fefccf-29dd-4fcb-ae35-ea7cc57b69a8.md) · *ft*
 - [Letter: How Carter’s initiative set Ireland on a road to peace](b159afa9-3865-4a42-9536-c9f98d7e14af.md) · *ft*
 - [Letter: Aid crisis means donors will have to boost tax capacity building](e1d8525e-1ed2-488d-9fa2-5c7219e91c28.md) · *ft*
 - [Heathrow boss sleeps as his airport shut down by electrical substation fire](74ef86a8-b3f7-40ed-927c-fd1250edfa1a.md) · *ft*
+- [China releases employees of US firm as Xi Jinping courts global CEOs](aca46716-efa3-46c7-8481-3bc0cb1f63bc.md) · *ft*
 - [Chinese AI start-ups overhaul business models after DeepSeek’s success](c19f3988-45d7-4a81-854d-9ba0d71812fe.md) · *technology*
 - [Volkswagen’s $1.4bn tax bill in India](6ec91d4a-2f37-4a01-9132-6c7ae5b06d5d.md) · *technology*
 - [Transcript: How big a fiscal hole is the British government in? With Paul Johnson](73393e4e-4dda-4be2-80ad-7c2fcceafd84.md) · *ft*
+- [Investment Clinic: I’m 29 – should I still be taking stock tips from my dad?](8268009f-f2dd-4663-b9fd-8b778174ce20.md) · *ft*
 - [Are Musk’s ties jeopardising Starlink?](8e5ed92e-7365-4d23-8926-cbe0a1faa2fd.md) · *ft*
 - [How will Manchester United pay for its £2bn ‘New Trafford’ stadium?](6c59464a-95a3-43df-bed8-8833a890fe8d.md) · *ft*
 - [British Airways tries to regain its halo with a new first-class seat](9d580bef-1984-4b93-86a0-df30f72b2573.md) · *ft*
@@ -23,51 +27,78 @@
 - [Ethereum faces ‘midlife crisis’ as rivals play catch-up](9ae2b40b-c8cc-4baf-8392-1b4a2470e5e5.md) · *markets*
 - [A white-collar world without juniors?](8e730692-fd9c-45b1-84dc-7ea16429c5c6.md) · *technology*
 - [Brazil’s Jair Bolsonaro calls for foreign help in overture to Donald Trump](33942404-fb3c-44b9-8e57-96fee814774d.md) · *ft*
+- [Wishful thinking on climate won’t make it so](f9b9b07e-eb8c-455c-aeda-801fd0d30e2d.md) · *ft*
 - [Why one burning substation grounded Heathrow for a day](4f9f2ac9-7e09-42e1-b4fe-8eb97ad75ef6.md) · *ft*
+- [The tyranny of the top sheet](178a1824-fa73-407b-b1e8-ed090c3c907e.md) · *ft*
+- [The five best menswear buys for spring](80784cef-73f7-4759-8b0c-7515b2ffe33c.md) · *ft*
+- [Exploring London’s Royal Observatory, the capital’s original time machine](c744b6dd-9e24-44a5-be06-66160e2fbef5.md) · *ft*
 - [US farmers express dismay over proposal for levies on China-built ships](ce2ab53b-77ea-44b2-ba13-fcdb9d4eb8e0.md) · *markets*
 - [‘More brutal than buying it’: bewilderment over Donald Trump’s Greenland obsession turns to fear](079aacd1-9486-4dcd-a63a-0f09ad667049.md) · *ft*
+- [Transcript: Are Musk’s ties jeopardising Starlink?](6df2705b-3663-46da-b962-163a82b3a69e.md) · *ft*
 - [Reeves’ gloomy Spring Statement to set stage for autumn austerity](f4ad8f18-84a8-4cf2-ae25-c4ab5c6f3004.md) · *ft*
 - [France and UK now leaders of hard power in Europe, says Czech PM](a5c29c7c-4fb0-471a-8b75-89e9625dcd27.md) · *ft*
 - [China is suffering its own ‘China shock’](7640fe64-006a-4d46-9564-cbb2bd89ebd4.md) · *technology*
 - [Big Law’s ‘existential crisis’](82950c04-bc38-47cb-a962-4a556a188a6d.md) · *ft*
+- [Transcript: Investment Clinic — I’m 29. Should I still be taking stock tips from my dad?](7b4fb214-165d-4d8d-b460-d4c19dfaeedf.md) · *ft*
 - [FTAV’s further reading](21a95ca5-7335-4b3b-b82e-ded0529ac0d2.md) · *alphaville*
+- [Why the EU faces a tough call on new banking rules as US and UK waver](08c53043-c5f5-406a-8847-bff08829ab67.md) · *markets*
 - [Fed still on course for two cuts in 2025 but hawkish risks are high](42eb3c1b-3f15-40c4-b31b-f202f1fb886d.md) · *ft*
 - [‘Globalisation as we knew it’ may be over, says HSBC chair Mark Tucker](ce7d678a-2499-4867-b152-2c3470c44c84.md) · *ft*
 - [Is financial arbitrage broken?](a6483f3b-1bd6-4611-ad35-2d7f556e349d.md) · *alphaville*
 - [Cheap oil is not the Trump administration’s top energy priority](463c7199-e074-4eb1-b57e-1e5d4185f8d8.md) · *unhedged*
 - [Chinese developer Sunac unveils unprecedented second restructuring](e60f636d-5393-4251-8de2-75387b1410d0.md) · *ft*
 - [Shell slashes costs in ‘relentless’ drive to close valuation gap with US rivals](0181b247-0c76-4fbb-b882-696086bc0b2f.md) · *markets*
+- [Segro partners with Oaktree-owned Pure on £1bn data centre in London](75551010-34b4-40bd-adba-f6c9295ea7f5.md) · *technology*
 - [Tesla sales fall sharply in Europe despite upswing in electric vehicle market](8c903471-7b1b-48d1-99db-10ee186455cd.md) · *ft*
 - [PwC fined £2.9mn for audit failures at Sanjeev Gupta’s former bank](f383148f-43b7-48f5-b710-78b70fc80ef0.md) · *markets*
 - [Blackstone raises bid for Warehouse Reit as property dealmaking heats up](6ac5a7ee-c5c4-454e-bc9b-c256238619e2.md) · *markets*
+- [US officials’ leaked messages should spur Europe into action](8fe27b88-c995-4851-bcec-4b2e451b3509.md) · *ft*
 - [Ministers give green light to £10bn Lower Thames Crossing](92b98c54-56de-46f1-a762-7a4a49d6c446.md) · *ft*
 - [EU lawmakers warn against ‘dangerous’ moves to water down AI rules](9051af42-ce3f-4de1-9e68-4e0c1d1de5b5.md) · *technology*
+- [Schneider Electric set to invest more than $700mn in US energy sector](259d226c-82f5-438e-9f74-fba01eeb4098.md) · *markets*
 - [Australia unveils unexpected tax cuts in pre-election budget](5b05afa7-3cb5-474e-8a71-4526b49ca5a5.md) · *ft*
+- [Syria’s White Helmets return to Damascus](0439eebf-6d9e-4c9e-bf40-25efba534541.md) · *ft*
 - [Donald Trump considers two-step tariff regime on April 2](114ceb19-86ef-43a0-9f45-7d45300c3ffd.md) · *ft*
+- [Gary Neville nets a deal with watchmaker Norqain](69862168-9af4-4871-808f-0191eb4e2d9f.md) · *ft*
 - [Tom Hayes asks UK Supreme Court to overturn Libor-rigging conviction](fe48e89a-1395-4487-83f1-c45bbf3fa647.md) · *markets*
+- [Everyone misunderstands Jay Powell](5cfc0737-4b7c-432a-9bd6-58c7078c5c7f.md) · *martin-wolf*
 - [Rachel Reeves criticised by fellow minister over ‘freebie’ tickets](62c97f63-9cf7-4fbc-a130-acbbe9ef4dfc.md) · *ft*
 - [Transatlantic Drift — the great dance music mash-up](d6e960d4-e0d1-43fd-b48a-e07b3a1b1b12.md) · *ft*
 - [Trump puts Venezuelan oil importers in tariff crosshairs](1ae38694-4fc8-4ee5-ae65-501c089c0cad.md) · *markets*
 - [Europe can’t repeat its mistakes in Turkey](b2b9d867-fc13-4d30-bc54-4f8f9084bd41.md) · *ft*
+- [Britons could make satellite calls using smartphones by end of 2025](aad6eb78-3a54-4606-8fea-31122fb066a1.md) · *technology*
 - [Turkey seeks to calm investors after market turmoil](ac435d80-b66f-4427-be36-0988258e14f9.md) · *ft*
+- [Israel passes budget in boost to Benjamin Netanyahu’s coalition](3637e1b8-3697-4658-bf2c-b0b088c26c17.md) · *ft*
+- [Qantas to start world’s longest direct flights from Australia in 2027](0e88444b-7be8-4b7b-b81d-4f3da681724b.md) · *ft*
 - [Synthesia offers shares to actors who help create its AI models](222111f4-6789-4e95-9603-2104eaab7051.md) · *technology*
+- [Donald Trump defends national security adviser over chat breach](55bbb0f0-c5f1-4270-8744-dfb9a9ff53eb.md) · *ft*
 - [Ticketmaster under fire from UK watchdog over Oasis ticket pricing](9b871fb1-41a0-4e72-8e14-587f8d3b1bac.md) · *ft*
 - [Copper to hit $12,000 this year, say major trading groups](e4f4a52c-9449-4b2a-887d-540e37f7b9bc.md) · *markets*
 - [Trumponomics is putting lipstick on a policy pig](81a226ce-0a93-4d0f-8fb8-c31817955f9e.md) · *martin-wolf*
 - [The secondary ‘tariff man’ cometh](714d6b9b-7b05-45eb-92f3-84afe7012eee.md) · *markets*
+- [Metropolitan Police ends ‘criminal’ probe into substation fire that closed Heathrow airport](7119ee65-e71b-4a85-85d4-0ec7d93da8b7.md) · *ft*
 - [How 23andMe’s gene-testing dream turned recessive](31249f14-7c6e-4f06-b9c0-6ef372228af8.md) · *lex*
 - [Filling in that Tesla ‘crack’](d2711678-af23-4b71-852b-1ef2e932e14b.md) · *alphaville*
 - [StubHub IPO channels Taylor Swift, but not her star power](72fa1904-59f4-475c-a0eb-38576987522d.md) · *lex*
 - [Crypto group backed by Donald Trump to launch stablecoin](5f3aa931-52dd-4de1-a125-7f50c908b636.md) · *markets*
+- [Airbus to test radical engine design for successor to A320](bf9a3ac7-0928-44ba-a394-27e546203ea0.md) · *ft*
+- [Moody’s warns on deteriorating outlook for US public finances](f3699a8c-a68f-4551-b45c-cf9e39886c57.md) · *markets*
 - [Laila Gohar’s night at the Egyptian Museum](3ea9a48c-993c-437e-b4f4-186caaaebb82.md) · *ft*
+- [US agrees maritime ceasefire deal with Ukraine and Russia](eb4fc7db-3679-4afe-8896-4f49273e7000.md) · *ft*
 - [Shell proves it’s the best of a not-so-slick bunch](132e5240-b4ec-4f11-881d-5f18b09b59f6.md) · *equities*
+- [Indonesia rupiah falls to lowest level since Asian financial crisis](986ac991-e599-4c46-8490-28109f5d2d22.md) · *markets*
 - [Probe finds ‘credible evidence’ of harassment by suspended Reform MP](5e00f782-bd5b-439a-a465-99b7bbaee0a8.md) · *ft*
 - [Governments should nationalise smelters to compete with China, says Trafigura](0ea9d85d-1954-4e56-80a7-3f6a73c51352.md) · *markets*
 - [Standard Chartered fails to narrow £1.5bn lawsuit over Iran sanction breaches](c3c0209c-e647-4f26-bac0-cc16ad1cd1be.md) · *markets*
 - [England’s university regulator issues record fine in Sussex free speech case](d39f0db7-877a-4cf3-8c12-dd5581eecd0b.md) · *ft*
 - [The amateurism of the Trump White House](7d06370a-4b93-4184-85f0-60532919d7d4.md) · *ft-view*
+- [Poland to pioneer use EU pandemic funds for defence](318a05b1-c794-4188-ac2e-14ccff45a1c0.md) · *ft*
+- [Can Trump drive down bond yields?](4ac6c7e7-3892-4964-ba14-82602f6f58f5.md) · *markets*
+- [Professors sue Trump administration over Columbia University overhaul](d95c5fe9-20cd-4741-bd54-4f733d30172b.md) · *ft*
 - [Anatomy of a Chinese pump and dump](829e668b-d7d7-4ee6-a8fc-3d1be6593b0c.md) · *alphaville*
 - [Mystery employer’s late disclosure raises doubts about UK wage data](df48a835-bab5-47e9-841f-a05072e1bdbf.md) · *ft*
+- [Donald Trump widens war on legal industry with order targeting Jenner & Block](4f1aca93-62b5-419f-9182-a3a10bbe77c6.md) · *ft*
+- [Rachel Reeves makes additional welfare cuts to close UK’s fiscal hole](1f3a61e2-7e9e-43c7-8d43-d553744ecb7f.md) · *ft*
 - [FirstFT: White House targets Jenner & Block in assault on law firms](dde0e61e-0b3c-4abc-9c4c-48a7fa5a35f4.md) · *martin-wolf*
 - [US proposes new critical minerals deal to Ukraine, says Zelenskyy](aeb03da5-f8cf-4741-ad7e-ba388ff8380a.md) · *ft*
 - [Correction: Chapman Taylor](2324216a-bd5b-48dd-ad0a-4048349bf3b7.md) · *ft*

@@ -1,13 +1,18 @@
 # 2025-02-17
 
-89 articles · [February 2025](../README.md)
+100 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,977](0b28d8f8-067e-4ea1-8caa-108e4efd3eeb.md) · *ft*
 - [Letter: That joke about Onassis and Mrs Khrushchev](bc854a9e-2627-4d85-ad89-05f99779094f.md) · *ft*
 - [Letter: You have all my sympathy, Zuck](1d0db955-2676-49fd-9c54-a97aa7492d28.md) · *ft*
+- [Letter: Where business leaders can feel reassured on AI](46c3d395-b8c0-494e-803b-a533ff4a8c62.md) · *ft*
 - [Letter: How English councils fill those proverbial potholes](1b1d96ad-0594-4b6e-9d77-d7f61517597f.md) · *ft*
 - [Quarter of UK employers plan to cut jobs before tax rises bite, survey finds](95b33f6b-9e5f-41fe-9dcc-bb43ecab6107.md) · *ft*
+- [Mainstream politicians target far-right candidate in fiery German election debate](b5050f61-7070-4e41-a058-aaacb8d44ad5.md) · *ft*
+- [Japan’s economy expands for third straight quarter](84afb81b-3d80-44a9-aa68-366187847ecb.md) · *ft*
 - [Australian regulator warns private funds not to resist new oversight powers](45821f55-8013-43bc-a963-9b5204371da4.md) · *markets*
+- [Indonesia’s shrinking middle class rattles businesses betting on a boom](f1961241-b9a5-48ce-b410-9dd20bee8758.md) · *ft*
+- [Business school professors’ picks](f10d0fa9-307f-4bf9-af67-4c57d22c800c.md) · *ft*
 - [School geography class: 10 days with the US Coast Guard on the new Arctic front lines](a964dec6-1273-486b-b977-251b3f1ac65d.md) · *ft*
 - [School economics class: How boxed in is Rachel Reeves by UK’s fiscal outlook?](722e5b99-14e4-4263-a30a-3b3e3c5ef357.md) · *ft*
 - [School politics class: What if Donald Trump calls the courts’ bluff?](90f79aa5-4b23-415a-9241-9332f143fad6.md) · *ft*
@@ -46,6 +51,7 @@
 - [Finnish president warns Europe faces new Yalta or Helsinki moment](306303a0-6a1a-4ec2-859d-a94b130e74eb.md) · *martin-wolf*
 - [Inside Elliott’s latest campaign](cb232974-4d03-4db3-b482-ff3c9f437afb.md) · *markets*
 - [FTAV’s further reading](6264b005-0b53-462b-a0a5-192b63c0ee19.md) · *alphaville*
+- [Anglo American to get $600mn dividend boost ahead of demerger of platinum arm](481ed4e1-aeff-4a42-a17e-99b06e91f278.md) · *markets*
 - [European defence shares surge as investors bet on higher spending](df8096b2-755e-4e91-a81b-35f87bd5ab78.md) · *equities*
 - [Strong fourth-quarter GDP growth supports case for more BoJ rate rises](6bfd71e8-90f9-47ec-a9ae-de57c5252022.md) · *ft*
 - [Buyout firm EQT names Per Franzén chief executive](f31cf93e-3f01-461b-9195-a57c9fa4d214.md) · *markets*
@@ -54,6 +60,8 @@
 - [Majority of Americans believe foreign aid ‘wasted on corruption’, survey finds](c92c76d1-02cc-45fb-99a0-9935ae04046a.md) · *ft*
 - [US companies falling behind on loans at fastest pace in almost a decade](3a9f63e8-82e7-4a68-8146-c35fff1bce7d.md) · *markets*
 - [Which Chinese EV should you buy?](f63ae0c7-4cde-4139-bcfa-20bceb956558.md) · *technology*
+- [Accidental Tyrant — the making of the darkest figure in Korean history](2886c1ce-c648-4805-9c74-50e29ce6db3d.md) · *ft*
+- [Grok, o3 and ELMo — there’s a reason AI names are so weird](385d02a7-54dc-43b8-9f54-0fa40dfb0823.md) · *technology*
 - [Tesla braces for delay to China licence as Trump trade tensions mount](b7867bf0-4a8f-4f60-90c5-f961e5bfea12.md) · *technology*
 - [Volodymyr Zelenskyy ‘will not recognise’ US-Russia talks that exclude Ukraine](b2db1ab0-ab47-4cfc-ae9b-271d2a63692a.md) · *ft*
 - [UniCredit threatens to walk away from Banco BPM deal](bfbbb381-1274-47dd-85be-0667446cef53.md) · *ft*
@@ -62,11 +70,13 @@
 - [Vance’s real warning to Europe](11f121f9-391c-4597-93f7-f12894e1b79d.md) · *ft*
 - [Foxconn buckles up for the electric vehicle great race](5d271df4-08fd-4fde-8319-42e58a7b54b1.md) · *lex*
 - [Financial literacy class: Would you bring up your salary on a first date?](15b9954d-77cb-4e30-9f0b-95f27c9864e4.md) · *ft*
+- [Vincent Keymer, 20, defeats world top two Carlsen and Caruana to win $200,000 Freestyle Grand Slam](f89a314e-2585-4383-9a82-eca8990650fb.md) · *ft*
 - [Stephen Mangan and Nicola Walker open up their marriage in polyamory play Unicorn](fd791d5c-ff72-489a-8be5-91956845f6b3.md) · *ft*
 - [Trump’s risible ‘reciprocal’ tariffs](dff04f67-f959-4c7a-bfcd-58fbb54bfbee.md) · *ft*
 - [Financial literacy class. No degree, no problem: US employers look beyond college credentials](11fe9b05-57e2-4c91-97ed-bccdc3d9188b.md) · *ft*
 - [Financial literacy class: Business schools incubate a generation of ethical entrepreneurs](12149150-c7db-417a-a9e1-9b2b416c30fa.md) · *ft*
 - [Financial literacy class: How much money buys you happiness in retirement?](f15fbeff-4071-468a-9ea6-ea28fc135aa1.md) · *ft*
+- [Trump administration presses Romania to lift restrictions on Andrew Tate](3f951e0b-a9cb-489a-be89-fdf9f996ed27.md) · *ft*
 - [Show me the evidence that City deregulation will help growth](57c14cfd-641f-4edf-9c57-9715a99e6dea.md) · *markets*
 - [The checkout button wars have come for PayPal](ac4bb911-b470-46db-bb17-3c3c8e49ad4f.md) · *lex*
 - [US High School Economics class: US economy created 143,000 jobs in January](50b935ab-bd96-454d-9ebc-e4cb3ebed319.md) · *ft*
@@ -82,6 +92,7 @@
 - [Chase UK tops latest banking customer satisfaction survey](bd7d806c-5028-4a93-a04b-81c72af6bb95.md) · *markets*
 - [UK Supreme Court rejects chancellor’s attempt to intervene in car finance litigation](5ef72221-6d7f-4b94-9da2-55c01f74206d.md) · *ft*
 - [Protections afforded to refugees benefit us all](78e15440-4e74-415a-afc9-0885488852ed.md) · *ft*
+- [Mary, Queen of Scots blazes on the London Coliseum stage — review](2691b9c8-06a9-44d6-b1fc-b7e4d140b626.md) · *ft*
 - [Pina Bausch’s ‘Vollmond’ has the recipe for a terrific show: just add water](bee60132-362f-47be-bfa6-5eda0fc36a97.md) · *ft*
 - [Trump’s reckless experiment with financial deregulation](f2a27405-d177-4140-ad2c-e91d61c393fd.md) · *ft-view*
 - [Delaware lawmakers propose new bill to stem corporate defections](82e970d5-ea60-4932-81b5-2b6d5c28b86b.md) · *ft*

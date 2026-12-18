@@ -1,16 +1,22 @@
 # 2025-05-14
 
-75 articles · [May 2025](../README.md)
+105 articles · [May 2025](../README.md)
 
 - [Letter: It is wrong to downgrade Basel’s role in climate risk](f5d55610-7798-48bb-ab34-2f92f85de15d.md) · *ft*
 - [Letter: Forging a cross-border water agreement is tricky](00afa8bc-91ef-4768-95b3-0ccf279dada4.md) · *ft*
+- [Letter: Worried about wedding costs? Go to Scotland](7734bad5-63a1-4d2e-8281-85bcee525db7.md) · *ft*
 - [Letter: Debunking the ‘Guinness is good for you’ myth](88e76d12-c4bd-4483-a391-44fc96e779d7.md) · *ft*
 - [Letter: LatAm-China ties grow, regardless of Washington](cb6a4b85-10ad-4c39-a845-0b27b7f3c952.md) · *ft*
+- [Letter: Trump as Dick Turpin?](2b29812d-8bcb-4a9f-bff7-75e0ffb93c90.md) · *ft*
 - [Trump keen to accept new Air Force One as gift from Qatar](c25e8a93-57a8-446e-b5db-e35fc174213b.md) · *ft*
+- [Marc Benioff of Salesforce: ‘You’re going to have to throw a lot against the wall before you figure out what sticks’](c4efe4d3-15d7-44b6-b93f-497f1368ce48.md) · *technology*
+- [Michael Saylor’s $40bn bitcoin bet](e5218776-fdf8-4822-b3d5-f5e3f4fcf123.md) · *markets*
 - [GE Vernova tries to shake its parent’s problems](78e2d335-a767-4dc1-bb98-29b1a655b0c1.md) · *ft*
+- [UnitedHealth’s big shake-up](b750d474-0fd0-4e41-b387-b40aa31087fc.md) · *ft*
 - [Millions face collections on student loans after Trump policy shift](0ae46934-ea09-4dc9-bab4-4aa945542ff4.md) · *ft*
 - [The Market for Skill — when trainees were the engine of the economy](ff772147-cd9c-43e2-91ee-ccf23d703f98.md) · *ft*
 - [US explores Latin American troop deployment to Haiti to fight gangs](d34b1310-56b0-4f74-8d61-05ed525b39e1.md) · *ft*
+- [Moët Hennessy’s crisis: dubious deals, soaring prices and hubris](5fdf5c34-cb1d-40da-8e7c-8daca5d84fd3.md) · *ft*
 - [Should I move in with my new partner before I’m divorced?](972eb2c0-648d-45d7-bbf9-13bad443562e.md) · *ft*
 - [EU set to impose much higher tariffs on Ukrainian imports](87330ba3-d6fe-4532-a98e-697911877815.md) · *ft*
 - [Super-prime and the rise of ‘try before you buy’](8c7cd52d-58ef-421c-b0d8-04c4a0d8eca0.md) · *ft*
@@ -19,35 +25,54 @@
 - [How milk got its mojo back](bd2e955a-bc55-428a-af9d-547445fb6a78.md) · *ft*
 - [Leaders should do more to be likeable](6f11c3d7-abf9-491f-b793-a4d5d8356007.md) · *ft*
 - [M&S cyber insurance payout to be worth up to £100mn](723b6195-1ce7-4b5f-94f5-729e9152c578.md) · *technology*
+- [The man behind the rise of ‘golden passports’](7bc66138-a5b4-4fd6-948c-78bb65d6d492.md) · *ft*
 - [Tesla board explores new pay deal for Elon Musk](5be5cc0f-883c-4448-8d82-068c9453475e.md) · *ft*
+- [US-China trade ceasefire to drive early Christmas stockpiling](c5e7054e-ad7d-48b1-a7ec-ff2795f378d5.md) · *ft*
 - [My top 10: Jan Dalley’s guide to Hong Kong’s M+ Museum](09dde214-35b4-4c11-a8e0-4cc1ffe78c56.md) · *ft*
+- [Julius Baer ordered to pay $5mn over ‘serious violation’ of regulations](89c50c44-d11b-4b32-bf2e-db3455a4874d.md) · *markets*
 - [Transcript: GE Vernova tries to shake its parent’s problems](e6c4f2b4-a5c5-4069-97af-bfecb336785b.md) · *ft*
 - [Military briefing: How Turkey became vital to European security](1de61da8-2481-4371-a0cd-b24ffba8b210.md) · *technology*
 - [Inside Moët Hennessy’s crisis](d55af0c4-10db-4bb1-99ce-7660fdb6219c.md) · *ft*
 - [If the US wants more rare earths, it needs to tackle refining](df62a6ca-cfa2-4f37-8213-82b03ba61fee.md) · *markets*
 - [Transcript: UnitedHealth’s big shake-up](4741bf4c-1e4f-4749-8450-57e42a25d96d.md) · *ft*
+- [Keir Starmer set for final round of talks in Albania on EU-UK reset](9842ad05-f5e5-48df-86af-745e690cb8d9.md) · *ft*
 - [The Alfriston: a fresh start for a historic South Downs hotel](250a2953-9969-4764-8a35-6b00b609f29d.md) · *ft*
 - [After the Nazis stole our family chocolate factory](a6322dda-3084-488e-891f-b269518c7b60.md) · *ft*
 - [New perspectives on the human body in a Venice exhibition — review](07ccf0eb-4d21-4126-953a-fa1b6967207e.md) · *ft*
+- [What has Elon Musk’s Doge actually achieved?](085430ab-27fe-46fc-a798-1059649d3b32.md) · *ft*
 - [The ranking: Africa's Fastest-Growing Companies 2025](1cae5285-ed13-47f4-ab24-81f58b535c07.md) · *ft*
 - [Inside the Trump administration’s quiet shift on Ukraine](9a75a55d-21d4-460a-bb50-5b4fe9c000a1.md) · *ft*
 - [Transcript: Not-so-bad news is the new good news](899d626d-395f-46f9-bee8-e3f0b81fe333.md) · *ft*
+- [China tariff break will ease pressure on Fed’s dual mandate](a3afbccf-adfd-497f-a526-ca877f879b1f.md) · *ft*
+- [US warns against using Huawei chips ‘anywhere in the world’](2033b5b3-974d-4d40-8498-1c46d3a8db79.md) · *technology*
+- [Exporters ‘shocked and elated’ as China trade cranks back into gear](ed8f4ea6-6aaa-4bb9-afe6-1e00be016b62.md) · *ft*
+- [Why France and Italy are sparring over the EU’s loans-for-arms scheme](c34026ab-14bb-44ca-8eee-cfb9a36760cc.md) · *ft*
 - [FTAV’s further reading](9adfca76-28dd-46a6-ae14-2fbf28b37e0e.md) · *alphaville*
 - [On inflation, no bad news is good news](19c2bab0-95fc-4a29-962b-b3e46509450c.md) · *unhedged*
 - [Squaring Circle](269a9260-7445-4b44-9b84-82dcdfc3c92e.md) · *alphaville*
+- [Burberry to cut workforce by almost a fifth in cost-cutting drive](5684ea53-946b-442f-ad17-d217280472a2.md) · *ft*
+- [Put double-decker trains in the Channel Tunnel, says France’s Alstom](5ae85c26-eb25-4fdb-beab-f97bcd966664.md) · *ft*
+- [EU court rules against Ursula von der Leyen over missing Pfizer texts](e9285e82-7873-4592-a3c2-ff458f20a105.md) · *ft*
 - [Novo Nordisk partners with US biotech to boost pipeline of new obesity drugs](ee6cff85-24bf-42fd-a58a-9f484cc3a713.md) · *ft*
+- [Ethnic minority leaders and the Tory vote](2e1f8c4b-90d3-4771-8f5e-72c41d7f82f7.md) · *ft*
+- [Credit Suisse bonus cuts were unlawful, court rules](86311558-6118-421b-9034-334ae96146a2.md) · *ft*
 - [Denmark looks at lifting 40-year ban on nuclear power](787cb60e-c2f8-4728-a099-d0e3ba3dbe39.md) · *ft*
 - [Tesla supplier Panasonic pressed to step up deliveries of US-made batteries](c48044ae-a151-4edc-88a0-b70f061a7eee.md) · *ft*
+- [Recipe: a honey and pine nut tart that tastes like Spring](e7417f1e-e548-40d7-b1d1-62d1e6c3628d.md) · *ft*
 - [Stay cool in sharp summer tailoring](ef8c3f80-ca71-4c80-8406-e8b56a7963e3.md) · *ft*
 - [DHL teams up with private equity-owned Evri to set sights on UK parcel market](6e678a68-39e2-42be-8c50-97c2cad1f30e.md) · *ft*
 - [What ‘good value’ means when it comes to clothes](6f814b8a-877c-4cea-9c31-5623f3a99ca4.md) · *ft*
 - [Ringfencing is bad for UK banks and customers](662103c1-3d47-4076-a868-e371a7a58996.md) · *markets*
+- [Can Britons be persuaded to switch off when the wind doesn’t blow?](2749d374-16ea-49fb-bce9-95c9f7d9de98.md) · *ft*
+- [Eurovision Song Contest 2025 — when else is a disco dominatrix on the same bill as a tribute to the first dog in space?](dc083774-8e82-4dfa-b726-d83eef94b6c9.md) · *ft*
 - [Wall Street’s sudden rebound catches investors ‘offside’](e50eae58-6586-45db-a7ec-445644b390ab.md) · *equities*
 - [Rupert Lowe will not face charges over Reform UK bullying claims](9907cf67-537c-4c7e-9e82-fe56cbafa282.md) · *ft*
 - [Japan’s hotel boom faces reality check](84a00084-3d83-40c4-bf6f-984f73884808.md) · *lex*
+- [China’s Baidu in talks to launch robotaxis in Europe](27f75dcd-1a61-4562-b60f-f3d331e25032.md) · *technology*
 - [Taiwan’s double, double toil and trouble](d71c34a0-4ded-4cba-be1c-82384915a8fd.md) · *alphaville*
 - [Backlash: The Murder of George Floyd TV review — tracing the transatlantic spread of Black Lives Matter](654613bc-19bc-4602-998e-de3129de86ad.md) · *ft*
 - [Labour has given up its growth mission](c1d346f1-3f8e-4e97-85cc-17afa95d4141.md) · *ft*
+- [Migrants who arrived in UK after 2020 face five more years on settlement path](7bad8cf9-e54b-4e98-aa40-3f4befa1b566.md) · *ft*
 - [White smoke for the White Sox](98455d56-2d53-408d-bd31-551efa7719e4.md) · *ft*
 - [1536 is a cracking new play about turmoil in Tudor England — review](6c0f5b9e-a8f8-4383-a3ff-300ac32b18c2.md) · *ft*
 - [Viktor Orbán’s backing of Romanian nationalist riles Hungarian voters](541bc981-b5cf-418a-8011-f520e292b3d9.md) · *ft*
@@ -58,12 +83,15 @@
 - [How EV subsidies are taking the UK back to the 1970s](22d9d5a8-30fd-424e-9630-5dac1e868a8a.md) · *ft*
 - [Western carmakers risk wipeout in China, warns Jeep owner Stellantis](e9d2d0b6-c659-4102-af07-b4c6c3b67a74.md) · *ft*
 - [Toy group VTech to move production out of China despite tariff reprieve](b30f3034-be82-405b-a91f-06ff8ccc405b.md) · *ft*
+- [French IT group Atos shelves asset sales to tap into higher military spending](6861b647-19b7-41d0-9be0-cd94a31da348.md) · *technology*
 - [BBC aims to double global reach of World Service to 1bn people](c68bccc5-2a27-4472-a827-2dfc39e3c92c.md) · *ft*
 - [Why the new Burberry is worth checking out](e4ac27b8-8f7d-4eb6-8a2c-697d477e2663.md) · *lex*
 - [Elliott’s hardball tactics at Phillips 66 should pay off](1d95c007-ab6c-426d-ac71-71e67a428646.md) · *lex*
 - [Tidy! Inside Cardigan’s food revolution](21e18300-1aee-4c22-939d-bdfda18e4784.md) · *ft*
 - [Are the agents coming for your job?](15312fbd-acfd-46d8-8040-f36c6d33de18.md) · *ft*
+- [Qatar orders up to 210 Boeing jets during Donald Trump’s visit](f14a9dfc-b9d6-44cd-8708-0d12c4d6f0e3.md) · *ft*
 - [Downfall in Davos: Klaus Schwab fights for legacy after WEF whistleblower claims](011d575b-d594-4c96-a0bd-21e57d682a78.md) · *ft*
+- [Homework by Geoff Dyer — Cheltenham’s answer to Proust](9ec786ef-feb7-439f-9418-f0482391b63d.md) · *ft*
 - [UK police hold Starmer arson attack suspect for extra 36 hours](108be37c-b6d4-4694-9da5-45fa9a4f25ae.md) · *ft*
 - [Europe needs smart rearmament](38feb53c-4dea-4fbe-a325-13516cafde37.md) · *ft-view*
 - [Britain’s post-Trussmatic stress](927c23e3-86fc-4f91-9c8c-89811650ed0a.md) · *alphaville*
@@ -73,6 +101,8 @@
 - [Mission: Impossible — The Final Reckoning film review — a flat finale for Tom Cruise’s all-conquering franchise](654673bf-45cf-41d5-9a93-b8969826085b.md) · *ft*
 - [Brookfield nears €800mn deal for European hostel chain Generator Group](5f612547-b8c3-478c-a9f2-a6bb5057c7d1.md) · *markets*
 - [Javier Milei tightens Argentina’s immigration rules in nod to Donald Trump](456de4a6-4ed0-456c-8f61-ba17ab68f891.md) · *ft*
+- [CoreWeave shares fall as spending weighs on outlook](b9e256ca-1d71-460b-87c1-8339bc200b68.md) · *markets* (technology)
+- [Vladimir Putin to skip Russia-Ukraine peace talks in Turkey](a6120041-221c-4227-a2e2-c69c14bd6aa3.md) · *ft*
 - [Correction: Gaza aid programme](dab49681-8295-4cd7-b735-ebcfa73c25b1.md) · *ft*
 - [FT Crossword: Number 18,054](52c1ce4d-3532-498f-ba9b-0a0f81c85857.md) · *ft*
 - [The Bombing of Pan Am 103 TV review — BBC-Netflix drama retraces the Lockerbie investigation](15e0315c-6c4c-4502-9b00-fe7396f9218e.md) · *ft*

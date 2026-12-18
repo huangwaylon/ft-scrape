@@ -1,6 +1,6 @@
 # 2025-03-05
 
-167 articles · [March 2025](../README.md)
+192 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 17,991](7562cee1-cae6-43e6-8b89-3d8ceb99ac5b.md) · *ft*
 - [Letter: Case for more diversity in Stem professions](667d1ef2-a525-49b4-92c5-dc256ff219f9.md) · *ft*
@@ -27,27 +27,36 @@
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](2f89ff07-6115-4f94-99b6-93a297e6657e.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](2f937db7-7a66-4f5d-8b43-fec14b4cc269.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](2ff71d97-d0aa-45ff-9293-af9557cf3128.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](39585646-ccfa-49e1-a3ff-545956bdc361.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](3f24d474-7f76-4275-951a-d68456884f6e.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](3fa0774e-5582-4d62-814a-4c0d73e4d71a.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](429a0572-66e7-4c13-b0b9-86c8324407b4.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](474e9fa7-e99e-4e5e-9dc5-3b300ed833ee.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](4980f303-67c7-46b0-b7a2-d4663c288e77.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](4b8185a4-8c1c-4c4a-86ae-f53c3f176d24.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](4fb00039-ff20-4cb9-ae2a-ca81fb86e9d6.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](59081a3d-bbc2-4259-9bfb-b6dbf70925d2.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](59946185-c9f0-44f8-a6e6-e236c76b9e5f.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](5c6de44c-7964-4063-8fd8-89c23fd825e5.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](68330e0a-e658-4983-9c83-4261ec6d130b.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](69f648c9-7537-4292-8fc1-f91def673b8b.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](6dbbae59-9beb-4c97-a2a4-b28725fc900f.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](6ec5266e-fa51-438d-989e-03b808b5884d.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](7fc2df70-07d8-40e1-9c03-0cd212072995.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](81c27069-d0a5-40aa-acf1-b3fb29502d4d.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](81c6a8a2-f3d8-4a2a-bcf7-ff0369305202.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](884da4d1-1d79-4937-a1df-a53d067f7683.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](8ad4a6d7-fad3-4dad-ad73-68d17a07930b.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](8e06f915-bd94-49c7-90ac-dd42641763c4.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](8e3a914d-dfd7-4b0e-8052-c92bf69e9c92.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](8f4497aa-3700-49fd-b20f-f9627c96f1fd.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](92fd6069-7cf8-49f6-984e-078ad91db0fe.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](933c722a-38b3-42b9-a3ef-6c30bc428dd4.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](9be73049-7169-4802-898b-06041924f128.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](9d2d8553-8b18-4b61-8f89-e761c3e82046.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](9efaf387-30d7-4f0e-8873-1ad7b764b8c6.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](a2a25f26-32a1-4711-bcb6-fb19a7ea731d.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](a6c3ec90-4c51-48ff-9983-8ca5cc63765a.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](a75463f0-1762-44ef-a7ba-83ffe30810f4.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](aa99648b-c9b7-4d7b-b350-0db0b747051a.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](ad35ba33-1155-4cd2-b49a-0855b13b83ec.md) · *ft*
@@ -57,6 +66,7 @@
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](bab1e347-d6db-49f8-b45f-99933840f2ba.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](bbb0d449-fb6d-4046-abb3-f3a501ca2c1b.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](c2aec889-a0fd-4a59-841a-24a02797d375.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](c42fc2f0-d302-44e6-ba23-a79b5f563bef.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](c7389a66-06e9-438c-8698-ce24b47e2a65.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](ca963206-b7c3-43e2-819f-7e5031dd2f48.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](cbc8df91-94ff-481c-b5a3-6efae6018b6f.md) · *ft*
@@ -70,6 +80,7 @@
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](db82ada6-4e86-4497-8e64-da0e128d1852.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](e0642e2b-39e8-4ca6-9d6c-da9d52914f71.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](e3e6c539-217f-4326-bde0-ee5f79bd9ca6.md) · *ft*
+- [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](e5770fa5-ff1a-4312-9b14-f8de4f0427de.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](efa87020-b315-4317-a838-dc8c55869b2d.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](f6282af4-c7f8-4093-9bb6-4519fecf5743.md) · *ft*
 - [Trump’s address to Congress as it happened: president doubles down on tariffs and touts achievements on immigration](fb9d3a17-569a-4afa-be7b-c4ef23209af3.md) · *ft*
@@ -84,26 +95,33 @@
 - [Is my ex-wife entitled to half my British army pension?](a9de0a1e-bb4f-45e4-9cbe-9469360917a0.md) · *ft*
 - [BNP Paribas former top lawyer fined for slurs against colleagues](2c6104f7-777c-4d91-a47b-b1721ed58b9f.md) · *ft*
 - [EU think-tank looks to ETFs to boost European defence companies](5c6a52f0-65b9-46fb-9884-9e18db5eb281.md) · *markets*
+- [Protein project uses AI to boost disease treatment](cc2ec1ae-f514-427b-94af-b865a28df7c3.md) · *technology*
 - [‘Virtual hospitals’ deliver home treatment to remote patients](104151c3-f808-4c2d-a20a-b1394846772c.md) · *ft*
 - [Networked devices help head off medical woes and speed recovery](74badf1b-6876-4146-a6f8-34e610a61b7d.md) · *technology*
 - [The Roottrees are Dead — and the birth of a new gaming genre](38371ae8-5a4a-4a03-a86f-fc2910b851a4.md) · *technology*
 - [Medical centres compete to achieve ‘smart hospital’ status](2805edfd-36db-4a58-b93f-411a18c6e003.md) · *technology*
 - [In a year of turmoil, diversification is paying off for investors](a91e90f9-21a4-4ab3-94e5-6129bebdb92f.md) · *equities*
 - [Europe’s clampdown on Chinese EVs forces U-turn at state-owned GAC](bb29e176-5efc-46ab-92d5-7f87b2a906cd.md) · *ft*
+- [Deloitte links office attendance to bonuses](38c06de7-bf2f-47c0-b11e-05d22daa0ad6.md) · *ft*
 - [Private equity industry shrinks for the first time in decades](c7acc472-477c-496c-bf88-cf1be4b2879c.md) · *markets*
 - [How illegal gold mining is fuelling a chocolate shortage](57b7148c-0cf9-48b9-bcb6-29885f2dacff.md) · *markets*
 - [Jeff Bezos injects tough Amazon culture into rocket maker Blue Origin](e2674524-e329-4e60-87e1-f877881bf529.md) · *technology*
 - [Elon Musk is the fox in the henhouse of science](bc7b4b67-88ce-481c-9e0d-be9a51a9c6ce.md) · *ft*
+- [Trump, BlackRock and a $23bn Panamanian jackpot](9f00c262-8912-4efd-997e-232a2242c3f4.md) · *ft*
 - [The German baroness who dreamt of a ‘museum temple’ — and created the Guggenheim](6f27dd09-1d76-43c1-a965-78bdf47cef36.md) · *ft*
 - [EU project launched to prepare health workers for a digital future](a56ef5a3-f5d8-446d-ae9b-f503cce20de7.md) · *technology*
 - [US health insurers face pressure over AI role in claim decisions](600e53b6-963b-4c62-9548-b2b98788a950.md) · *technology*
+- [How to look smart this season (no suit required)](07fd8de2-06a5-41a0-bbed-92a560fb657c.md) · *ft*
 - [Learning the Swedish art of ‘wild skating’](af7574b0-853b-4c0a-ba50-c6dcce147ce6.md) · *ft*
 - [Come for the croquetas, stay for the stories: Madrid’s Rocablanca café-bar](a2d137a0-2d93-4ca5-9e49-c1b91dc8daa9.md) · *ft*
 - [Liz Kendall seeks to win over OBR with benefits reforms](e4f021ef-9c79-4860-ab17-62fc69a604df.md) · *ft*
 - [British Airways deserves its place among the UK’s comeback kids](e3dc7412-2219-45d7-88b0-edf80147ed78.md) · *lex*
 - [Camera, lights, living room — could your home be a film set?](641450c6-572d-4d40-ac0e-fbcac2802994.md) · *ft*
 - [Can hedge funds prosper without their star trader founders?](be59c3ba-b668-4d1e-a37c-758509cd33b6.md) · *markets*
+- [Why rare earths matter to Donald Trump and the west](65ee2baf-58ab-42e7-997b-7114c8920a91.md) · *markets* (technology)
+- [Transcript: Taiwan looks to play nice with Trump](75e15e00-48a6-4ddd-aa39-14137bca7fab.md) · *ft*
 - [Transcript: Tracking Russia’s ‘shadow fleet’](0404db60-9635-4cff-99ef-3714eace1d7e.md) · *ft*
+- [Donald Trump’s fabulist address](72748bd4-b38b-4adf-b0c2-7811159d81d5.md) · *ft*
 - [Donald Trump warns tariffs will cause ‘a little disturbance’ in defiant speech](c9d49895-3d3f-43d1-9d5a-f619657589e3.md) · *ft*
 - [Greek PM calls on EU’s biggest party to back defence spending initiatives](d3ae68bb-ffe6-45d7-955d-07e8494afa6f.md) · *ft*
 - [Louis Vuitton to launch make-up](09ea44d9-842a-4d73-ab1e-2db301852c4a.md) · *ft*
@@ -129,9 +147,11 @@
 - [Is your pet a pest?](f6be346a-c5d2-4dea-8ca5-b5515551a966.md) · *ft*
 - [Trump tariffs will lead to easier Bank of Canada policy](7e31346c-0c48-4da9-8732-248eb3d2105b.md) · *ft*
 - [Workers are going public about bad bosses](88e1801a-b3cd-4997-a928-e5b761583da1.md) · *ft*
+- [The EU law that’s threatening to up-end the antiquities market](9a35cde6-c5f1-4a72-8795-59410f04753a.md) · *ft*
 - [Outlook darkens for US solar stocks](3232ad0d-96b0-4020-8fb6-94647aef8258.md) · *ft*
 - [UK government looks at allowing oil and gas production via adjacent fields as it bans new licences](06a1aff2-5a11-41b6-a095-af683c26af5c.md) · *markets*
 - [Labour raises cost of attending its business leaders’ summit by 66%](fdd5ef75-5659-4637-9c3c-7be2d09ca1c0.md) · *ft*
+- [Europe must trim its welfare state to build a warfare state](37053b2b-ccda-4ce3-a25d-f1d0f82e7989.md) · *ft*
 - [We want to talk about niche index methodology tweaks](868c70e5-a665-4762-a659-a380e7c1282e.md) · *alphaville*
 - [A Knock on the Roof theatre review — powerful portrait of a woman under threat of bombardment](7effba5f-3aaa-40c0-b054-92c8670b5665.md) · *ft*
 - [The billionaire elite who answered Donald Trump’s call on Panama Canal](81a110e3-51ba-4318-8499-0d8eca3bc6b2.md) · *ft*
@@ -148,16 +168,21 @@
 - [Pensions minister says schemes must invest more in UK](d21c92e6-ab82-471d-aaac-400c5c278520.md) · *markets*
 - [WPP invests in Stability AI in new technology tie-up](ecb46a90-e55d-4e43-9c28-d12a7e7a2616.md) · *technology*
 - [Bridge: Declarer embarrasses opponents in both bidding and play](5c98c271-b289-4428-a2b2-c8f879a2da4d.md) · *ft*
+- [North American pipeline company warns Trump tariffs will hit fuel prices](f05a56d5-b41c-4480-9fc9-fe975a573068.md) · *markets*
 - [Massive German fiscal changes unlikely to stop ECB rate cuts](9babb6bc-362a-4120-83c8-464825fa1df0.md) · *ft*
 - [Weakening UK demand could help bear down on inflation, says BoE governor](e601a32b-9aa8-4b5b-9ecb-88826e04a379.md) · *ft*
+- [Bob Mould: Here We Go Crazy review — heartening album from the alt-rock statesman](71a6c5df-fbba-4b08-8a37-162d73ce2d70.md) · *ft*
 - [Have you tried Ludocene, the ‘Tinder for gamers’?](1b3f1817-fcaa-4c00-b00a-c599eb49b5c1.md) · *technology*
 - [Women need less empowerment blather and more childcare](ffd5fdb8-f3fb-46db-9cef-6eaf047823e2.md) · *ft*
 - [Jason Isbell: Foxes in the Snow review — an old-timey acoustic-guitar album](1ee06508-3480-4306-b599-3de983f2831b.md) · *ft*
+- [The Louvre throws a party — just don’t call it the Met Gala](4e5004f4-8424-4d4d-b804-9e2c41888ece.md) · *ft*
 - [Oil price tumbles to three-year low on fears trade war will hit demand](741a9c46-3387-480e-bd7e-53ec07f73b48.md) · *markets*
 - [Ten things you should know about Trump’s tariffs but were afraid to ask](ffc212f6-3823-4fd1-8ea7-1cf458625eee.md) · *ft*
 - [‘My job is basically just eggs now’](8142d53d-50bd-44d6-9aa7-825eb07bdd13.md) · *ft*
 - [The reawakening of Germany](ea052b72-3689-4b76-a9f8-706c3c21fca4.md) · *ft-view*
 - [Barclays ex-CEO Jes Staley claimed he would never introduce family to a paedophile](532b027a-54ba-4ead-98c4-e21ed7f54de7.md) · *markets*
+- [US charges 12 Chinese nationals with hacking American agencies for Beijing](2c1990c7-8ca6-4dcc-8f06-f199ec90d9ea.md) · *technology*
+- [Donald Trump hands carmakers 1-month reprieve from tariffs](a2cff8ca-440a-409a-96f8-31b58217065c.md) · *ft*
 - [UK justice secretary to over-rule new sentencing advice over ‘double standards’](a97c2dd8-fe8e-4c79-b4a1-24e8218e544c.md) · *ft*
 - [Union deals will give UK employers wriggle room on zero-hours jobs](7c509b8b-7a10-4fcf-890b-56806889ad5b.md) · *ft*
 - [A bad Fed Beige book notes a shift towards US stagflation](6d9791ad-2655-40ab-9296-cc3b0df7196a.md) · *ft*

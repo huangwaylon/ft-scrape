@@ -1,62 +1,110 @@
 # 2025-04-17
 
-58 articles · [April 2025](../README.md)
+106 articles · [April 2025](../README.md)
 
 - [When aliens call, look to the ‘little green swan’ trade](4502e62e-4538-42e6-a3a1-d9e5db038698.md) · *lex*
+- [Letter: Washington takes leaf out of the Bismarck playbook](f535cf3a-93ef-4ab7-9c46-dd83bb68c3c0.md) · *ft*
 - [Letter: This is a lesson you hope teen readers take on board](c04ef8ef-ca7a-45d8-984c-18c758e13f92.md) · *martin-wolf*
+- [Letter: Plea for more participation in Addis Ababa makeover](cd2b14a3-2df7-4c16-884a-bda46a0a11c9.md) · *ft*
 - [Letter: Bit of scepticism in order around humanoid robots](f6930297-290f-4db2-9ef4-faf45531601e.md) · *ft*
+- [Letter: Was a pursuit of company values ever more than performative?](5b382d3d-c02f-441e-9bc4-173191927f78.md) · *ft*
+- [BHP says global economy depends on China boosting consumption](560b232d-f444-48ec-b37a-5505f8c29b26.md) · *markets*
+- [Iran’s nuclear talks could reshape the Middle East](2574b709-770b-4c68-ad8a-611702f8c7f1.md) · *ft*
+- [Emerging markets’ surprising performance](2f87fe0e-32e2-4828-a73b-853ad0147a30.md) · *ft*
 - [Fire sales define moribund M&A market](62f55a00-66a4-4b63-b3db-013ad1799179.md) · *lex*
 - [Stewart Copeland: ‘I just bang stuff and make music’](1f77d7d1-60a5-4873-9798-9e708ffc1cb9.md) · *ft*
 - [Sculptor Șerban Ionescu: ‘Paris is New York 2.0’](f8884c82-ab13-44de-937f-f0d3bcbbec62.md) · *ft*
+- [Just off Jersey, the ultimate coastal retreat: a 200-year-old tower surrounded by sea](25808b83-187c-47a2-b91d-6c657ea5c565.md) · *ft*
 - [Trump’s tariff policy has nothing to do with trade](6d0c25e1-f8e5-43d6-88eb-5587df9f58a1.md) · *ft*
+- [Inside the factory making Europe’s machine guns — by hand](ba37cf0a-6f78-4b32-ad3e-14ccddbdf848.md) · *ft*
+- [Vanishing World — queasy visions of a sex-eradicating dystopia](65242b21-91f6-4ac9-bdb4-8935356eb9d7.md) · *ft*
 - [Exbury, the Rothschilds’ garden refuge](fda81eef-7e11-4b0b-b417-58e335d1a5f6.md) · *ft*
 - [Santander deposes UBS as continental Europe’s most valuable bank](cb552f63-91ab-49fe-8719-e19047abaeae.md) · *equities*
 - [‘We need to reclaim childhood’: UK ministers urged to restore right to play](07310a3e-8649-4bc7-8ac9-3bf60407bd3c.md) · *ft*
+- [€3,000 per bottle? Inside the hot market for discontinued perfume](53a3a13b-fe98-4670-9163-be659ccbf4f2.md) · *ft*
 - [Europe’s centre-right calls for softening of 2035 green car target](7131c15d-66fe-497a-9a22-ce4502289c30.md) · *ft*
+- [OpenAI and SoftBank weigh UK investment for Stargate AI project](435f0142-8bc1-43dd-9648-d7f05de1dee6.md) · *technology*
+- [How a country ‘nobody has heard of’ ended up in Trump’s crosshairs](b261866e-1f55-419a-af7f-c4697448d455.md) · *ft*
+- [Thames Water claims cost of sewage works repairs has risen 10-fold since 2021](edd76ff0-37de-4e89-beb9-0d0d33b3054b.md) · *ft*
 - [Donald Trump’s tariff threats boost demand for currency hedging](3f9b02f5-a780-4736-8790-b9c4775c55b1.md) · *markets*
 - [Is the world losing faith in the almighty US dollar?](73294414-8cdc-4298-a46a-e548253c90c0.md) · *markets*
 - [Trading in two stocks surged before Trump family appointments announced](1d9e9e91-3b61-4060-8367-5bba18501df6.md) · *equities*
+- [Donald Trump says US will ‘100%’ strike trade deal with EU](f2684fac-ed3d-41a5-8240-dc9ee070e1b7.md) · *ft*
 - [The Chinese Dream is to Xi what Maga is to Trump](648a3dfb-b8aa-4a48-8925-58dbe81dacf2.md) · *ft*
+- [Russia opens door to western companies after return of Italy’s Ariston](7536f7b3-5255-43e0-b125-a46ac5e566b4.md) · *ft*
 - [British Steel’s high-wire act](4ea6fd2f-df54-478f-a9ac-26200af0ef5d.md) · *ft*
 - [Binance acting as adviser to governments on crypto regulations](afd62059-9bb8-43b3-9395-65dd92a94d33.md) · *markets*
 - [Is there life after banking?](1c644bb1-d023-4ace-8ed4-5cbed5fda3bf.md) · *ft*
 - [Are we on the brink of a nuclear revival? | FT Film](00a98a93-893f-4298-9b61-96273d8d89e9.md) · *ft*
+- [Transcript: Emerging markets’ surprising performance](23958310-86a5-4213-87d0-843411b81b4b.md) · *ft*
+- [China seeks reset with EU amid Donald Trump’s trade war](1b336307-d8c6-4e37-a4d6-54e021e5c339.md) · *ft*
 - [Transcript: Iran’s nuclear talks could reshape the Middle East](24175149-6d4a-48f8-9a4e-5669b595d6d2.md) · *ft*
+- [EU centre-right vows to stick to firewall to defeat Europe’s ‘authoritarian wave’](1af3b33c-001b-42ff-92ee-28d4a0435f44.md) · *technology*
 - [FTAV’s further reading](54f62320-1398-47fb-8763-8802c0425232.md) · *alphaville*
 - [Decoding recent moves in Treasury yields](92e48dbe-7ed7-4b30-99a0-37c2643aa393.md) · *unhedged*
+- [Donald Trump weighs in on Japan trade talks but Tokyo team leaves without deal](02343d2b-86d1-40a3-ab4a-dde7862657f0.md) · *ft*
 - [*SOLD OUT* The FT Alphaville Pub Quiz returns to London on 15 May. Here’s how to get tickets](47978b46-9cbe-4718-a658-e0685a65446b.md) · *alphaville*
+- [Hermès to raise US prices following Trump’s tariffs](34537bf7-3c08-407b-8e85-5297629f9cc2.md) · *ft*
 - [Sainsbury’s warns of flat profits as it gears up for price war](575cb355-e9b9-4adf-b2a0-c843b8b34868.md) · *ft*
 - [UK banks regulator scraps ‘protectionist’ new collateral rule](03bc62be-94ca-45dc-a68c-a1fb65278def.md) · *alphaville*
 - [Nvidia chief Jensen Huang flies to Beijing for talks](7a49186c-8e51-4540-affe-15239c0914e3.md) · *technology*
 - [SFO charges Lloyd’s insurance broker over Ecuador bribery allegations](a262c3dd-e4b2-4a86-9a7d-4348d8f4296e.md) · *markets*
 - [TSMC’s new shape and two weeks of tariff trauma](49d49c78-f6ec-423c-8198-6f068915fe3e.md) · *technology*
 - [Think you can define Britain’s ‘wealthy’? Think again](3890e16c-807c-4c12-a2ba-511a3a4c8372.md) · *ft*
+- [Brookfield strikes deal for Barclays’ payments business](99953fcb-c3f5-4afe-8b01-51c50a4cb3d2.md) · *markets*
+- [UK business groups urge peers to amend worker rights’ legislation](7225ca0f-7a96-4cb0-837f-33f01a8000f7.md) · *ft*
+- [Rogue traders profit as budget cuts stymie local councils](a16b0bf7-21a8-4ee8-8e80-309f465a616b.md) · *ft*
 - [TSMC denies chip tie-up in prospect with struggling Intel](8caf6d61-bdb8-4a14-ab2e-871c798ab3d0.md) · *technology*
 - [FTAV’s Friday charts quiz (Thursday edition)](19644836-146a-49a8-aa26-5cdc2d2cd984.md) · *alphaville*
 - [Americans, it’s time to move to Europe](fcf98995-0a5b-4b97-82cf-fb31ca3515e9.md) · *ft*
 - [Trump’s auto tariffs build on a long destructive history](a2aa265f-c852-43cd-804f-f175c24c5248.md) · *ft*
+- [Five virtuoso, visionary novels by Mario Vargas Llosa](6b3c9672-8dbc-4ef6-8e7a-aaa0f49b6cc4.md) · *ft*
 - [Get the rug bug: how Thames Carpets went viral](a39b8676-b329-4175-b0b2-f769ad15355d.md) · *ft*
 - [Canary Wharf Group’s offices drop a further £180mn in value](8d6b902b-3aa9-44d7-ba4a-07eabb092b8a.md) · *ft*
 - [Donald Trump ratchets up pressure on Fed chair Jay Powell to cut rates](8b8a6582-039d-4d56-b1cb-95e70badb4e5.md) · *ft*
 - [Mario Vargas Llosa, giant of world literature](ce39c73b-dd95-4d7a-8144-4a6f8f372d38.md) · *ft*
+- [Three ideas to energise British tech](b24139c4-0ad8-446f-9ffd-2326f8bb7834.md) · *technology*
+- [Fulvia — portrait of a woman on fire](2b324c4d-6696-4f85-8960-aac0a01aebb0.md) · *ft*
+- [Dare you journey to Little Sparta — a point of no return?](74f89d30-2dd7-418b-9dc0-87335b51900e.md) · *ft*
+- [Is geothermal the new zero-carbon answer to US power needs?](61033a63-0de8-408c-a23c-ba62a2adffce.md) · *markets*
 - [Blackstone president warns US risks recession without trade deals](1326ad5e-f44f-40ca-aa07-3a619fe633c7.md) · *ft*
 - [Donald Trump’s policies could give China the lead in global energy race, say experts](f9b3bbbc-d02a-4b7c-aefd-45c4e032b180.md) · *markets*
 - [UnitedHealth shares plunge 22% after insurer slashes profit forecast](a8ab05e8-515f-4f43-9a82-a258bc0073d5.md) · *ft*
+- [Global Payments to buy Worldpay in $24bn deal](d01bf8d7-2539-4de9-826b-6697c0e4e34b.md) · *markets*
 - [Eli Lilly’s new obesity pill lowers blood sugar and aids weight loss](1de938b9-2cb5-4fa2-8612-5f930a65f7a2.md) · *ft*
 - [The belated CLO ETF stress test](42a7bacb-05f3-4c04-80eb-c29b9f720d8d.md) · *alphaville*
+- [How Susan Meiselas won the trust of strippers and revolutionaries](34af010b-65de-43a5-83b2-fd61cb1e940e.md) · *ft*
+- [What is a ‘woman’ in law? The Supreme Court ruling](04e71eab-ef4f-47cd-a802-52cabb18dec1.md) · *ft*
+- [Betting on Brazil’s economic collapse is a mistake](874fc739-ec7f-41d6-a9a5-cdf7792ab3c9.md) · *ft*
 - [ECB cuts rates to 2.25% amid Trump trade war](70934d09-dfa5-4ac0-b5a2-2d7ae39c8d95.md) · *ft*
 - [Saudi Arabia’s defence minister visits Iran ahead of US talks](4c2579a1-b646-4618-a8db-ffc0565abcb5.md) · *ft*
+- [ECB cuts rates to 2.25% and signals risks to growth outlook](d2672ef7-d0fc-4a71-b603-d6e450a0b9ea.md) · *ft*
+- [BP suffers biggest AGM protest vote in five years](e0c5da59-a4fc-4ba4-bd5d-e4af5636b1d4.md) · *markets*
+- [Can Italy jump-start tariff talks with Trump?](4d13afd2-b461-4e60-bb6f-f42d8ef552b9.md) · *martin-wolf*
+- [Turkey’s central bank raises interest rate to 46%](26a65943-8e6f-49ee-a596-fbe506ca9e0b.md) · *markets*
+- [The World of the Cold War — timely reading in an age of US, Russia and China tensions](031d014b-712b-4c3f-9a5d-9c99c861917d.md) · *ft*
 - [IMF chief cuts growth forecast over ‘off the charts’ trade uncertainty](6084da8c-73f2-4405-8b66-5aa4066c3db8.md) · *markets*
 - [UK bans EVs from some military bases over Chinese spy fears](0855641e-0eb2-4ee4-aada-8a322ba196bc.md) · *technology*
+- [House China panel head urges JPMorgan and Bank of America to halt work on CATL listing](1e988d24-c602-40e2-aed4-bbc6f6056c58.md) · *markets*
+- [FT quiz: the week in news](9a91dece-0092-4bb1-b1bc-a338c96836fd.md) · *ft*
+- [Google ‘wilfully’ monopolised online advertising market, US judge rules](34560a41-bd6c-4264-a4b5-da4bf4b8290b.md) · *technology*
+- [Supermarkets call for EU-UK deal on plant and animal exports](687f1ce7-ddae-403a-b19a-4b6e824e5100.md) · *ft*
 - [OpenAI’s mind-boggling growth masks challenges](6df0a725-15bf-4bab-ace5-e3cafdb21542.md) · *technology*
+- [Something blue? 25 buys that take in the spectrum](ae489dc6-ecc3-47a7-996c-1179e5cbc327.md) · *ft*
 - [Sinners film review — mobsters meet vampires in 1930s Mississippi](92162bcf-1880-4f91-b43f-5edb710c6125.md) · *ft*
+- [Blue Road: The Edna O’Brien Story film review — insightful tribute to a formidable writer](70cf3d2f-2d60-4b37-ac29-c064c3e7ebe6.md) · *ft*
 - [The Penguin Lessons film review — Steve Coogan looks listless next to characterful co-star](5dc7a8cd-5004-4dca-a913-6c2eb715cf8b.md) · *ft*
 - [US vet visits are down. A recession omen, or is price gouging to blame?](9d8e66ab-8217-44ba-bd86-e7038af1101b.md) · *alphaville*
 - [UK starts hunt for buyer for British Steel](af617a52-10ab-42e1-b780-4a113b01a243.md) · *markets*
+- [US says Chinese company is helping Houthis target American warships](628b404b-2a24-4853-8f3c-9caad408ef8f.md) · *ft*
 - [Harvard balks at Trump administration’s demand for foreign students’ data](b8985c9d-d5ea-4fc5-babd-ad41ef9650a1.md) · *ft*
 - [Asda fires opening salvo as UK supermarket price war looms](8501386c-3653-43ca-a71c-9704964ac373.md) · *ft*
+- [England’s Premiership Rugby in talks for revamp inspired by Indian cricket](480d1199-f1cf-459d-b5b1-d0bd3fe0bec3.md) · *ft*
 - [Nvidia’s bad day](e08665e4-d97a-458b-8e8f-8972042af0a6.md) · *ft*
 - [Transcript: What is a ‘woman’ in law? The Supreme Court ruling](3aebe32d-10e8-49cd-937e-4aa2555b6ff2.md) · *ft*
+- [Netflix predicts growth despite consumer tariff fears](ab05c260-a6b7-4077-88dc-84b1e785dfa6.md) · *technology*
+- [Could Donald Trump fire Federal Reserve chair Jay Powell?](2c7302d3-ce64-438f-85e7-96375058ecad.md) · *ft*
+- [US and Ukraine sign memorandum of intent on minerals deal](181ad802-4a7a-452f-b156-2613c402b970.md) · *ft*
 - [FirstFT: Ukraine and US move closer to signing minerals deal](d9bbcdd3-cb10-4931-97d1-9fc77d19dd7f.md) · *gillian-tett*
 - [FT Crossword: Number 18,029](388ecd8d-21b6-4caa-b4f6-af5da060684d.md) · *ft*
 - [Few US CEOs bought the dip as tariffs rattled markets](bc778c8b-932d-409f-b505-49bcd4136d3d.md) · *equities*

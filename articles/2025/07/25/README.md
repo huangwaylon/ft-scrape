@@ -1,18 +1,41 @@
 # 2025-07-25
 
-14 articles · [July 2025](../README.md)
+37 articles · [July 2025](../README.md)
 
+- [Letter: Crypto: experimentation to institutional application](4ba516ad-cc5d-47a9-910e-eb0490efe01c.md) · *ft*
+- [Letter: Time for a comeback of phone manners?](5dd888e7-0411-4d13-b4e0-feb1765b2c22.md) · *ft*
+- [Bumper year for Indian IPOs](a170b51c-fce1-46da-b4f8-f8c4f183594b.md) · *ft*
 - [It’s fear, not greed, that drives the stock market](4d2d9599-897c-4382-b1a7-8c25029e5dbc.md) · *equities*
 - [Why is it so hard to replace HSBC’s Mark Tucker?](a060038c-a305-4eea-b773-2d6ea7ae2bf4.md) · *lex*
+- [British Land boss criticises ban on ‘upward only’ rent reviews](f2301d97-cd69-4bd5-857e-32cc8ecc7c2c.md) · *ft*
 - [Investors beware the dangers lurking in private credit](15033607-78e2-4e96-bc10-da4126266b22.md) · *gillian-tett*
+- [Transcript: Return of the stonk](7111b4ed-33ce-4970-86ad-e469a2d3784d.md) · *ft*
+- [European Central Bank to cut once more this year as disinflation looms](3d5adbe9-1f8c-494b-b7a3-8806d7770baf.md) · *ft*
 - [FTAV’s further reading](a3b15615-fd36-479d-9a21-a625af59fb61.md) · *alphaville*
 - [Where do US house prices go from here?](7d3658db-9722-4bd6-8660-7a620aabce05.md) · *unhedged*
+- [VW pledges ‘huge’ US investments as it seeks separate trade deal with Donald Trump](cc06031c-f4a9-45db-ba3a-a3a23404b1f9.md) · *ft*
 - [NatWest ‘closely monitoring’ impact of tax rises on millionaire customers](5b75ded1-f8a5-4267-8e85-80919b383c3e.md) · *equities*
+- [Ten chic things to do in August](580e129e-7122-4db7-bab0-7566dc50a62a.md) · *ft*
 - [Chinese investment into Hong Kong surges to record high](2ad21126-5ee0-4b06-8499-67e93d2938b9.md) · *equities*
 - [My latest nice problem is Japan](8e60015d-e921-4e57-b0ce-038953932e2d.md) · *equities*
+- [Volodymyr Zelenskyy asks Europe to help boost wages of Ukrainian troops](54837721-7fa0-434a-9438-91ea0a2277f5.md) · *ft*
+- [Death and the Gardener by Georgi Gospodinov — an elegy to a father](26a09d8f-783f-4ab6-9369-e11ce5eeb77c.md) · *ft*
+- [Why houses bought during the Covid pandemic are returning to market](7c3fea66-6525-4a65-84f0-cb6c4249154e.md) · *ft*
 - [Revisiting some chat transcripts after Tom Hayes’ exoneration](9a728798-8c78-4648-8e7c-44e8d02fa582.md) · *alphaville*
+- [UK business secretary dismisses wealth tax as ‘daft’](95873ea4-bd9a-4235-8a64-9a75dc22640c.md) · *ft*
 - [Wall Street ‘euphoria’ sparks bubble warnings](2450c892-3b9e-431e-a352-1d01df269617.md) · *equities*
 - [FTAV’s Friday charts quiz](a8b381e8-d8cc-486d-956b-d3cb20b22337.md) · *alphaville*
+- [Feud between former ‘god brothers’ fuels Thailand-Cambodia border conflict](77836473-4809-4178-bad5-dc2b0b8acae2.md) · *ft*
 - [Bitcoin will go up if more people buy bitcoin and won’t if they don’t: Citi](e80fd759-1296-4b50-afd4-1dfd499f93c0.md) · *alphaville*
+- [Cracks widen in Japan and US’s interpretation of tariff trade deal](c1183b13-9135-41f6-9206-7b52af66f0a5.md) · *ft*
 - [Mess with public holidays at your peril](5d0a8ca3-3db3-4399-8c1e-f4a73b7aa8de.md) · *ft-view*
+- [Zelenskyy MPs balk at restoring anti-corruption bodies over ‘revenge’ fears](d8c2bb18-b62a-47af-8ede-984d75ab1acc.md) · *ft*
+- [How to live in a G minus one world](7b884f20-e44e-4afe-9c0c-0c602f76b3f6.md) · *ft*
 - [US regional banks need to team up to compete](5e4e4edf-7409-44f6-9bce-747346c14440.md) · *lex*
+- [Donald Trump brings war against the Fed to Jay Powell’s home turf](f977aadd-2dfb-4ac1-afdc-b33ab79494a0.md) · *ft*
+- [‘All the banks were lying’: Tom Hayes on his decade-long battle for justice](073e7f99-9248-42d3-b146-6dcee6f9e980.md) · *markets*
+- [FT Crossword: Number 18,117](c08a4083-fa51-4382-a08d-a9734457ecf3.md) · *ft*
+- [FT Crossword: Polymath number 1,345](2f13368e-e596-443b-ad4c-9fabb9cf4c51.md) · *ft*
+- [Letter: This throws up a tricky question for robotaxis](a4392fc9-bb90-433d-8ea2-afc56c49a5ea.md) · *ft*
+- [Letter: Balding American in London mulls hat options](8058374e-a41a-4f91-be6c-2c791d248817.md) · *ft*
+- [Letter: Grassroots civic initiative, not fascist project in saffron](e993db09-92e0-4f94-acf1-9c3e979ecf83.md) · *ft*

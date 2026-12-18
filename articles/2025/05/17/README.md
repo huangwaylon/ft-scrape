@@ -1,29 +1,65 @@
 # 2025-05-17
 
-25 articles · [May 2025](../README.md)
+61 articles · [May 2025](../README.md)
 
 - [Locked up and re-elected: Philippines’ Rodrigo Duterte wins poll from cell in The Hague](c6864a9d-3c41-4254-a4f9-3ce49e2a4117.md) · *ft*
 - [Letter: Recalling the first teen stars of the rock ‘n’ roll era](88cef6e4-04d4-4153-b9a4-b9d87be31ad1.md) · *ft*
+- [Letter: Altman’s woolly intentions are not really good enough](ab49ad3c-dcd9-4e47-9ce9-5e4e52123665.md) · *ft*
+- [Letter: Investing isn’t only for the wealthy and professionals](58f4c711-b7a1-4265-a91f-92cd09b70da3.md) · *ft*
+- [Best of Letters 2025: Arctic drill — take your boots with you in the sleeping bag](febf7452-ac53-4d38-bcc9-4ad25945e406.md) · *ft*
+- [Letter: A conversational filler that’s tempting but best avoided](9bc4c0ae-4620-4ae9-8be9-f18c1f0de154.md) · *ft*
+- [Letter: Caviste’s caution](f07908f8-3874-4a15-b4f4-8fc68f063047.md) · *ft*
 - [Letter: Cohen was a great poet, not just a gloomy songsmith](4798ecde-9c78-4a67-ad0b-b40862b714be.md) · *ft*
+- [Letter: Ostpolitik is a misreading of America’s Putin pivot](4b9dbc64-5a77-4575-89a8-2564a22242f8.md) · *ft*
+- [Letter: Where darts has gone, snooker must surely follow](e8b88c82-ae59-411a-8a83-12b9917cba3e.md) · *ft*
 - [Investors brace for turbulence in Romanian markets as election looms](efd0466e-4fed-40df-9cc2-0e0cbe37314e.md) · *markets*
 - [Swamp Notes: Trump’s tilt to the left](9a2751df-d2a7-4497-99d1-6c168e4909fb.md) · *ft*
+- [Medardo Rosso, the forgotten hero of sculpture](05e3f532-6351-476d-948c-3e3433bac7fa.md) · *ft*
 - [HTSI spring travel special 2025](b8cf8e22-9264-4605-837f-9443ae7c43e4.md) · *ft*
+- [Rachmaninov: Piano Concerto No 3 review — spine-tingling recording of Yunchan Lim’s breakout performance](6f13fb2e-7cf4-4d86-8af3-0f07ea0ccf15.md) · *ft*
+- [Consumers warned as ‘cloning’ scams jump by 57%](4aea4a81-10d5-48f2-8594-8883a298363f.md) · *technology*
+- [Where did all the career waiters go?](2e69e510-2f41-44a4-a77e-f7ec09cfedcd.md) · *ft*
+- [Portugal’s centre-right pitches ‘humane’ migration stance ahead of vote](580febe7-a45f-4845-b72a-5a6f42a50353.md) · *ft*
+- [Venice Architecture Biennale 2025 — welcome to the age of adaptation](1cdd6f5a-1042-46df-9a29-df1033eb146f.md) · *ft*
 - [The ‘Taco’ factor has spurred markets higher](4d136adf-7e45-4ac8-937c-5151e3833e83.md) · *equities*
 - [The battle for London’s park life](0dbe0089-c93c-47a3-bcf7-a0c5038b289f.md) · *ft*
 - [Robert Monks, founding father of shareholder activism, 1933-2025](c5150265-89f1-450d-a336-53c38bce008c.md) · *markets*
+- [Primal, elemental and unpredictable — the magic of open-air theatre](67d68028-7d2f-4e35-9e86-ff9bc551aba5.md) · *ft*
+- [Lido Pimienta makes an audacious leap into orchestral music on La Belleza — album review](c38d4c38-7956-4878-a70a-60c146e50776.md) · *ft*
+- [Pension fund managers need their wits about them if they head into private equity](73ebff2d-b0dd-4aea-87dc-7f6f64a99e8a.md) · *markets*
 - [‘What in god’s name is it trying to be?’ — Jay Rayner reviews the Prince Arthur in Belgravia](4cc84df3-c404-4a41-8365-2afa53069f2c.md) · *ft*
 - [Wes Anderson’s secret weapon? A curator — and a crate of old masters](a122006f-c038-4d58-893e-550043af491e.md) · *ft*
+- [The best summer beauty products of 2025](5c7b2c54-eb9f-46e4-98e8-bc124b3cdcc6.md) · *ft*
+- [At the helm for a tall ship adventure in the Mediterranean](aaabaffd-df9c-4f4c-9bff-059dbd046e53.md) · *ft*
 - [Radical or reactionary, bitter spinster or witty feminist: will we ever know the real Jane Austen?](bb077cc2-a0b7-4371-94b3-37b1cdbc5935.md) · *ft*
+- [Rest, recharge, renew — seeking solace in testing times](6c2d4362-a464-45e4-8288-a80d5e8a730f.md) · *ft*
+- [Diary of a garden rescue: Patrick Grant rolls out a games lawn](5b24ccca-f3ca-4091-9f8a-e720dc86744e.md) · *ft*
+- [Ammar 808: Club Tounsi album review — Tunisian folk reimagined with synths](518fe6b4-6841-42f7-a5dd-584bbd2b09da.md) · *ft*
+- [Juliette Binoche, the French star slaying film’s sacred monsters](819cc262-932e-4afb-ba29-d55196163693.md) · *ft*
 - [How Grenache got its glow-up](6f17e09d-c783-4a1b-b79b-2c0df5003311.md) · *ft*
 - [What management theory tells us about Trump’s ‘team of rivals’](5476e880-6b90-466f-a89e-fe86a1aba5da.md) · *ft*
+- [How India’s most notorious gangster declared war on a Bollywood legend](aaa106f4-b0dd-4aa7-b433-4d09839f1d2a.md) · *ft*
 - [TV star Trump’s ambitions in Tinseltown](e5f990d1-12f4-4064-a8fc-ba4f1c2adc0e.md) · *ft*
 - [How did Lithuania become opera’s talent factory? Leading singers explain](3a9d0425-4e41-4f98-9368-a13bfda53bca.md) · *ft*
+- [BT nears deal to sell TNT Sports stake to Warner Bros Discovery](014fb39c-6de6-4ea4-9bc6-887a561ae911.md) · *ft*
 - [Mr Kipling’s US foray is tempting for investors](39b97706-eb96-4138-8d9c-a6ee77349a7c.md) · *lex*
+- [The super-prison next door](7b1b207e-a114-48b6-b451-f156989c7044.md) · *ft*
 - [Transcript: Trump’s tilt to the left](694beff4-7441-437a-8544-d287324c87a9.md) · *ft*
+- [UK overtakes China as second-largest US Treasury holder](894c1ce3-23cc-4648-a468-542fff034ff2.md) · *markets*
+- [Busting football player workload myths](78fedb0c-8e18-479c-83b7-1b2b0c30290c.md) · *ft*
+- [When foraging turns toxic](4476b84b-5672-4c75-b642-d86f2c28dfa7.md) · *ft*
 - [The deal that has spurred Apollo’s plan to remake Wall Street](684fa264-b182-4d8d-aff2-56530405249d.md) · *markets*
 - [Democracy at stake as populists battle mayors in EU’s troubled east](e8e53e68-80b4-4ca4-ada5-4f8907712a0d.md) · *ft*
+- [French nuclear company Orano explores sale of Niger uranium assets](e0d5c62f-3794-4148-95e2-31deecbc7717.md) · *ft*
+- [UK charges three Iranians under National Security Act](2ef30d59-3777-4741-992e-809030b275a8.md) · *ft*
+- [Iran steps up mass deportation of Afghan migrants](dd6b9f28-6672-4eb2-bf78-41adaba11019.md) · *ft*
 - [M&S chief executive faces £1.1mn pay hit after cyber attack](43531d25-4f7a-4d6e-b809-e85bb8f0033e.md) · *technology*
 - [Does Moody’s US downgrade matter?](2ed8372b-8a82-4198-b6c1-dd1b9ef8feaa.md) · *alphaville*
+- [Israel expands Gaza ground offensive after days of air strikes](28511fdd-b35d-4e19-96c6-75ae78840f2f.md) · *ft*
 - [Dovid Efune launches fresh Telegraph bid with Brexiter businessman Jeremy Hosking](65f44300-a9dc-49f6-8986-3962695b6de7.md) · *ft*
+- [Trump to speak to Putin and Zelenskyy in fresh peace bid](7c749e52-44d8-487a-9ae2-508c709a7025.md) · *ft*
+- [Is it time for a ‘mid-retirement MOT’?](99bde2e9-57c0-403a-8d64-4ddb1bb5f0eb.md) · *markets*
+- [CIA to name veteran Middle East case officer as head of covert operations](aa3f7915-8288-4c9e-a545-beb8c80af527.md) · *ft*
 - [Starmer closes in on EU food trade deal in run-up to key summit](706810a8-1d62-4ac6-85a8-888e036f46e3.md) · *ft*
 - [UK police arrest second man in connection with Starmer arson attacks](74d1f537-d3a0-4b7a-895e-9ba090dfb83d.md) · *ft*
+- [Sunday Number 93: Numbers Puzzle](deba875f-de13-45fd-8451-6d808637bb5d.md) · *ft*

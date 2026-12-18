@@ -1,6 +1,6 @@
 # 2025-02-11
 
-137 articles · [February 2025](../README.md)
+145 articles · [February 2025](../README.md)
 
 - [Letter: Should I pack T-shirts or thick Arctic woolies?](750ecd59-459e-4e71-be75-0502947a19b2.md) · *ft*
 - [Trump lashes out with new tariffs on aluminium and steel](1182ff61-598c-4e9d-8767-976f2a361f18.md) · *ft*
@@ -33,6 +33,7 @@
 - [Twenty years after its founding, Belarus Free Theatre keeps fighting](f9b4ebe8-f812-441e-826d-ce337c0388cf.md) · *ft*
 - [UK to change ‘unintended’ non-dom hit to overseas bank accounts](72c4d568-fe0b-4a0b-bad6-2efac056a735.md) · *ft*
 - [Die Liebe der Danae, Munich review — a breathtaking soprano swoops in to save the day](ae38c9b2-2450-439e-8e7a-c85c660e39e9.md) · *ft*
+- [At work, a quiet AI revolution is under way](814eee2a-329c-423a-824d-de98aae2886d.md) · *technology*
 - [German city scarred by Nazi past grapples with rise of far right](83073df6-3d89-497e-b2c5-7a766213543d.md) · *ft*
 - [Should weight-loss drugs be given to children?](8370db31-e9d8-4aa8-ae00-8c1a716b4b6c.md) · *ft*
 - [What next for the private equity minnow?](d27895b7-7229-49ca-a1fc-99d2b691278b.md) · *lex*
@@ -43,9 +44,11 @@
 - [Tuttle Capital files for ‘alien tech’ ETF](7b83f0f5-4d03-40c4-b79d-36cc4e247d54.md) · *markets* (technology)
 - [Michelin looks at accelerating US investments to counter tariff threat](0060b5b4-f7e7-41a4-991b-d10a3c215c89.md) · *ft*
 - [FCA to delete most emails after 12 months](2dc3250e-1006-4608-bac3-6696b618fc2e.md) · *markets* (technology)
+- [How to provide evidence in turbulent times](bf6ed821-624c-4b7b-aa23-8f5d664fa40f.md) · *ft*
 - [Love is... Valentine’s Day gifts without the cliché](3ad1f6fc-e16d-4eca-8d27-03ff26b037b3.md) · *ft*
 - [Ceramicist Francesca Anfossi’s Japanese Iroko escape in Camden](870a5f7b-e100-4eaf-accf-446c82f07c6b.md) · *ft*
 - [Musk vs Altman: conflict secured](ddc9f95d-5393-422e-8f83-ae0b4257c4bc.md) · *technology*
+- [‘We’ll all have to go vegan’: Wisconsin dairy farmers fret over immigration crackdown](e61e1348-9ee7-4dd9-b2a8-8d262e26d3e9.md) · *ft*
 - [Transcript: Making money from AI — Searching for a ‘killer app’](258bfa07-f43c-459c-82f1-ea61235d73bb.md) · *ft*
 - [Transcript: Hizbollah’s murky path forward](9a486731-23dc-4a82-ba84-93464074647c.md) · *ft*
 - [FTAV’s further reading](eb4ba5f4-0488-43c0-8eae-68a91f763593.md) · *alphaville* (technology)
@@ -81,6 +84,7 @@
 - [‘Trump trades’ start to misfire as dollar weakens](d79cffed-d68f-4f4a-9a8c-31dcd60d5a5b.md) · *markets*
 - [JPMorgan and bank capital requirements: the long-short story](c2b252dc-d691-4df8-8e12-e2b2b54df2f7.md) · *alphaville*
 - [Tui shares drop 10% as bookings slow](0a81b569-c635-4eea-ad6a-0aea4bae1573.md) · *ft*
+- [UniCredit posts record profit as Andrea Orcel ups dealmaking stakes](f266a167-8fb9-461a-8db1-87386236f76d.md) · *ft*
 - [Donald Trump widens his attack on global trade with steel and aluminium tariffs](467e6c73-e673-442b-8296-5592a1afdfaf.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](01541188-fda0-48fb-8561-354a09a234be.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](044dd3f4-ff59-4214-bc31-debd6217eef0.md) · *ft*
@@ -100,7 +104,9 @@
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](64e2fc3b-80ea-4cc0-887b-c6441c5e426c.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](771cebdf-08c2-4732-b28d-09b2a914ea98.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](80b96585-cfdd-49ac-a8af-83a546d29272.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](812406a7-eca1-41e4-8b71-fe6a6d6c1956.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](81b059de-bd79-4e7b-a483-4ab0ab095037.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](8b284953-a873-42b9-ba85-3709265ee57d.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](8fce564d-7d22-4643-989b-6fdaac40b91c.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](9b0d854e-a744-4cf5-8f04-af2dbcd0614f.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](9c5ada32-ac7d-4fc6-aa98-92020bb55788.md) · *ft*
@@ -108,9 +114,11 @@
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b06a3d06-5640-4963-97ba-43d1a026b37d.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b47ea607-419e-4ef4-9655-551c7b58b3c3.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b6572f2b-33fc-40d0-b37e-80b8c2483e3b.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b8a6c524-98e4-497d-8e8c-c8707b0cba43.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](c4a0ee90-0f09-448b-8f1c-228135bc98cf.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](d444b3d2-fcb9-42a0-8fa8-a8b043797eac.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](d97941e6-541f-41ae-9697-996f00d7fa0e.md) · *ft*
+- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](dac375aa-566c-4998-a6a5-3081d9683d3f.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](eb04a451-f498-4915-a716-89ca2c881055.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](f40e4ac9-44ee-4f49-8f6c-1c9bb884dbf5.md) · *ft*
 - [Italy carries out biggest crackdown against Sicilian mafia in decades](a449280b-dfb2-4083-866d-7107768aa9b2.md) · *ft*

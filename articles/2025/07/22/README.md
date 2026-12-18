@@ -1,14 +1,61 @@
 # 2025-07-22
 
-10 articles · [July 2025](../README.md)
+57 articles · [July 2025](../README.md)
 
+- [Water regulator Ofwat to be abolished](741e3fb0-0e91-4eff-8d44-eea42a0d0b75.md) · *ft*
+- [Letter: Shift in aid policy just the tonic Africa’s health sector needs](7ecc89f3-5499-4016-a65f-7446561d2550.md) · *ft*
+- [‘Make Ishiba Go Away’: Japan’s LDP reels after historic defeat](af22439d-f4f5-4e76-8576-b7477597eef9.md) · *ft*
+- [What deregulation means for the UK economy](ca227c7e-4734-435f-8f0c-4f379a28590e.md) · *ft*
+- [Introducing Tech Tonic: The rise and fall of Trump’s tech bros](ddfe6612-b5f9-479d-8071-04db347e7481.md) · *ft*
+- [Asset managers launch active ETFs at record pace](77547b5e-ee7b-4035-866c-8756857b4c39.md) · *markets*
+- [Pressure grows to shut Blackpool asylum hotel over safety concerns](81260520-50b8-4eb6-b709-f1b8c9110f3b.md) · *ft*
 - [Cheap isn’t cheerful for makers of own-brand goods](8f1a6590-cf22-4bfa-926a-f190bc5255c0.md) · *lex*
+- [Metro Bank co-founder raises funds for new lender to family offices](7494716f-dca4-4838-8f79-03a5937ecb33.md) · *ft*
+- [JPMorgan explores lending against clients’ crypto holdings](70279a78-6e48-49ec-a0c3-b091e9d87bc1.md) · *markets*
+- [‘Net zero’ emissions standard paused as Shell quits](21c8dab8-567b-4926-925e-6f56ba36acb2.md) · *markets*
+- [Albert Manifold, cement veteran hired to chair BP for pivot back to oil and gas](f6374a25-525c-4448-a068-c3c64501df9f.md) · *markets*
+- [Should I make a ‘digital’ will?](e80cea64-d7fe-4ab9-a3ef-9ef693dd984b.md) · *ft*
+- [Why does the internet hate my apostrophe?](48d4284c-0eb9-4f5f-97ac-cd6a42f3cfb2.md) · *technology*
+- [Premier Inn should loosen up a little as it expands](58128358-7f77-4fce-ad7d-66dcff5e03a9.md) · *ft*
+- [Why a $2.5bn refurbishment of the Federal Reserve could be Jay Powell’s undoing](f501de15-b2b2-4b51-80e5-4d37f18cd7d4.md) · *ft*
+- [BP and HSBC’s waiting game](989c461c-0d97-4b7c-8e4c-7b0c3fd76dc2.md) · *markets*
+- [Fed still set for extended hold in 2025, but likelihood of easing is rising](a6e0d796-800f-4859-864e-62f66e109aea.md) · *ft*
 - [FTAV’s further reading](76399eb5-dcd8-46fb-89c8-7b3658cb44e2.md) · *alphaville*
 - [Former SMBC Nikko bankers found guilty of market manipulation](7fcdfb77-7165-43b3-8b0a-99d075dd2d65.md) · *equities*
 - [The Magnificent 7 growth slowdown](3769fe15-f122-4fb5-874f-5ee48bca2bed.md) · *unhedged*
 - [FTAV Q&A: Nathaniel Fried](e3936520-2add-4751-bb9f-23ec71f576a9.md) · *alphaville*
+- [UK set to raise tens of billions of pounds in debt to fund Sizewell C](c858fb30-9405-4c34-a658-ec4539cd0d22.md) · *ft*
+- [WHO says Israel attacked its Gaza premises](6899af82-1a6f-4ec6-91ba-41e7a5f0012d.md) · *ft*
+- [Keir Starmer takes refuge on world stage as domestic troubles mount](fc444fd0-9dfd-4704-9ef7-3b151b482cb3.md) · *ft*
+- [The best food scene in Los Angeles today is in East Hollywood](9bfd3cc3-1d5f-4173-9e67-c4d942652382.md) · *ft*
+- [Poor Clare theatre review — a 13th-century nun gets a misjudged glow-up](f7239468-0cab-4bb4-a540-ab047589cd6d.md) · *ft*
+- [Linklaters partners take home record £2.2mn each](2abccf34-54dc-4306-ac25-6b01294a133d.md) · *ft*
+- [US ‘long overdue’ for a critical minerals stockpile, says mining boss](e3a3c1d9-de49-41b3-876b-09e90630316d.md) · *markets*
+- [FCA warns insurers over hidden ‘double dip’ charges on UK customers](7988491a-fa9a-429e-9bc2-ca2d29744ee6.md) · *ft*
+- [Zelenskyy moves against Ukraine’s independent anti-corruption bodies](21cf3d32-8cc3-4ed1-bfb2-d2b9de88f19d.md) · *ft*
+- [How the Fed will deal with Trump’s budget](01052f13-f5cb-4dae-859f-c43a4d1e0ed9.md) · *ft*
+- [The best bikinis you can actually swim in](710b58eb-f678-46ed-9d20-7a9e1ae9cd36.md) · *ft*
+- [Bank of England governor distances himself from Rachel Reeves’ attack on regulators](2cf97eb4-612b-4c81-b1c0-e9e03b8abbac.md) · *markets*
+- [US Treasury secretary calls for examination of ‘entire Federal Reserve institution’](b0131958-a0ea-49bf-b5d4-31053c7d2d24.md) · *ft*
+- [Bari Weiss seeks more than $200mn for media start-up The Free Press](0f1ce3d6-35bc-461f-9685-13e2dfddb08d.md) · *ft*
 - [The art of no deal: M&A in the age of the Unitary Executive](1b117ff0-ef3d-4356-b287-488089ddaa9c.md) · *alphaville*
+- [Fugitive Moldovan oligarch arrested in Greece after six years on the run](7a02431e-31b6-48f0-aeb0-7d54b0677a0a.md) · *ft*
+- [South Africa averts budget crisis after Ramaphosa sacks minister](e31119e7-64e6-4a7b-b38c-ab7a90e38838.md) · *ft*
+- [The Fantastic Four: First Steps review — Pedro Pascal tries to save a simpler world](47a014ef-316a-4d81-8a92-8aeab27eb85b.md) · *ft*
 - [The EU should get tough with Trump on trade](3ac281cf-f07f-4e00-b1ba-2c8ac9197206.md) · *ft-view*
 - [Farewell Ofwat — it’s time UK water had a fresh start](e639d94a-6228-48c9-94fa-36f2154795ca.md) · *lex*
+- [Rachel Reeves defends retreat over planning bill as tactical move to speed up reforms](05703b78-6558-43be-b82b-ed2bea802588.md) · *ft*
+- [Older UK musicians set for windfall after record labels back pay plans](b7ec4cde-df96-4a06-9f2c-8e230bb0acd7.md) · *technology*
+- [Former Unite boss Len McCluskey flew on private jet to football match with contractor](3a2171b3-7e6d-4d21-8134-bb70f3cf9d52.md) · *ft*
 - [Why getting to net zero will take more than peer pressure](765c0ca9-c2ca-42a8-b5bf-e95b47e4e54f.md) · *lex*
 - [The Ukraine war will shape the world](b9d7c64f-c979-4857-b5c5-24e0ac8e8ee9.md) · *martin-wolf*
+- [How Britain enticed investors to back its costly new nuclear plant](e1e1b8df-4eb4-4423-a623-ca76858023c7.md) · *ft*
+- [Trump official vows Doge-inspired squeeze on government contractors](a6d3acad-8d77-4734-b6a5-8fe587c4edac.md) · *technology*
+- [Billionaire Zara founder buys stake in UK port group from Brookfield](7ce65f2a-8b34-4ca0-9e38-3c67389230a5.md) · *ft*
+- [Robotaxis, tech earnings and 24-hour trading](2192a555-c077-4f92-8f74-d26c6a04d90b.md) · *markets* (technology)
+- [Bonds in Mexican state oil company Pemex jump on debt sale plan](500a64fc-e725-4e37-b17d-cc7203eadcf6.md) · *markets*
+- [FirstFT: Trump announces trade deals in Asia as EU stance hardens](2f29239f-b6d5-4d88-abeb-391045eedddb.md) · *martin-wolf*
+- [Archegos founder Hwang to remain free while he challenges conviction](de401424-0ce4-40bf-a6c7-e1244b841f3a.md) · *ft*
+- [Indonesia agrees to drop non-tariff barriers in trade victory for Donald Trump](d3b2df87-5c6f-4f87-80e8-fb0a6f3c52f7.md) · *ft*
+- [FT Crossword: Number 18,114](5f5eb13b-21b0-4566-9d5e-cd6f85d31e0e.md) · *ft*
+- [Marks and Spencer advert banned over ‘unhealthily thin’ model](43ea338e-5bb1-4e1d-abb4-26ebd313d8d8.md) · *ft*

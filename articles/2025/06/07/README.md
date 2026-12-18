@@ -1,18 +1,48 @@
 # 2025-06-07
 
-14 articles · [June 2025](../README.md)
+44 articles · [June 2025](../README.md)
 
+- [Senior Federal Reserve official puts ‘50-50’ odds on tariffs sparking sustained US inflation](c7ef4914-c4b2-4712-a4b6-7668086a7ea2.md) · *ft*
+- [Transcript of interview with Alberto Musalem](813f2850-1972-4f9f-afe1-3899bac4e7af.md) · *ft*
 - [Letter: Career waiters who had a lot on their plate](26094634-6cf5-4345-ac92-5df7c49d2f1c.md) · *ft*
+- [Letter: Rise of nationalism might be a flight of fancy](7342c4e6-3dc3-4ce2-aa05-13fd2551c962.md) · *ft*
+- [Letter: Where to shop around for more housing in towns](30d28a35-5cad-44f7-9e5b-779e6fcdda1b.md) · *ft*
 - [Letter: Polak was ahead of his time — and computers](e283b2ba-9b62-4625-846b-0de194aa8cfd.md) · *ft*
+- [Letter: A pedicure puts posh sandals on a better footing](39b459a0-7483-4558-918c-4e31e0b14c2d.md) · *ft*
+- [Letter: Architects must give more thought to disabled access](35f0027a-a255-4acd-aeea-26c4afb80209.md) · *ft*
+- [Letter: Creative solutions needed to safeguard royalties in age of AI](da8b1fc6-0ba7-4413-ae01-14e6e10adf61.md) · *ft*
 - [Swamp Notes: Trump’s big play to save steel production](430f22c2-9622-428c-b562-6d64a3b1e079.md) · *ft*
+- [The life-changing magic of non-‘foodie’ cities](de2cb784-0afa-4343-a606-b0e8e91b76d3.md) · *ft*
+- [Sarah Kane’s plays are hugely influential — so why are they rarely staged?](cb7f87eb-3b7f-49e5-94ea-167316bc219a.md) · *ft*
+- [How Gaza’s food queues turned into kill zones](8cbea8ef-fdfe-4e75-916e-59b0820242ed.md) · *ft*
+- [Zia Yusuf’s exit from Reform UK highlights party divisions](bca9e561-b12d-4ae5-966a-3ec7c0ad89e6.md) · *ft*
 - [The last linen beetler of Ireland](cf487eff-065d-401a-8f7a-a41fc889c9cb.md) · *ft*
+- [Why should investors care about Aim?](612517d4-8705-4db2-8041-e14742d0d051.md) · *ft*
 - [Wangechi Mutu: ‘There’s a fiction being told about what Europe is — and what Africa is’](0d9899d8-5909-4558-affb-a4bc9383d030.md) · *ft*
+- [Breakfast in bath — yes or eurgh?](32a0dc6d-be52-4adb-b34f-611fd08959f4.md) · *ft*
 - [The rich, the ultra-rich and America’s shifting political landscape](b57731c0-ee5a-4c38-833e-b0de2c3730fe.md) · *ft*
 - [Investors in UK defence stocks are aiming too low](368f2e47-9f1b-400f-a5ce-183a3313a601.md) · *equities*
 - [Art-house or porn? London’s Barbican showcases gay film pioneer Peter De Rome](f981686e-f675-468d-b1df-659b88e69ed2.md) · *ft*
+- [Donald Trump’s go-it-alone trade doctrine shakes Paris summit](03c86b1c-5563-4879-a9ab-78a576f9f474.md) · *ft*
 - [Jonathan Anderson, Dior’s playful new creative director](9cb5c74b-9531-426e-872d-b8b0c428431e.md) · *ft*
+- [The Beirut blast tore through an Artemisia Gentileschi masterpiece — now it’s back from the ruins](11736a02-ca8f-4f17-8546-a30419ffcbd3.md) · *ft*
+- [The trend strengthening the hand of big credit houses](b5693e95-3a89-4df0-a1f8-ad3e70338458.md) · *markets*
+- [BT’s Openreach threatens to block new TalkTalk customers over unpaid bills](00df6297-07f4-40cb-8fcc-c1b690fe2d0d.md) · *ft*
+- [Living longer — the ‘fundamental financial challenge’](224275c3-b550-47e9-ae30-47668a00836a.md) · *ft*
+- [Orchestre de Paris, Berlioz: Symphonie fantastique album review — dreamlike musical pictures](919fbb9d-8810-43b5-ba52-2adb45848ebf.md) · *ft*
+- [Chardonnay is the world’s most changed wine](f226ff2f-4acf-4b62-a984-1fc0ddec296e.md) · *ft*
+- [The new wave of English seaside hotels](9d3ed4ea-49d9-4362-b624-526e3019bf74.md) · *ft*
 - [Motorway icon turned buffet titan — Jay Rayner reviews the Royal Nawaab Pyramid](42464696-4907-4758-867b-6126662b4505.md) · *ft*
+- [UK special investigations team doubles tax haul in crackdown on the rich](2b23f42d-0d62-4f11-b4d7-251b7a8252a8.md) · *ft*
+- [No one cares about numbers anymore — go figure](5d6fa91d-4fa8-40d4-a5dd-42d8ae3e17f9.md) · *ft*
+- [Wise’s wake-up call for London](4d627b3f-1f2c-4fcc-ac53-98b6776c695b.md) · *markets* (equities)
+- [Family ties: Sudan through the eyes of a photographer and textile merchant](f1002037-193b-42ee-b441-b387304ef52b.md) · *ft*
+- [Transcript: Trump’s big play to save steel production](932134ba-1b2c-458b-aa49-560ba64d8cac.md) · *ft*
+- [How the ’90s shaped Donald Trump’s politics of national despair](43b80c45-68e3-48dc-8f06-6bb6a4d6b876.md) · *ft*
+- [How the NBA’s minnows rose to the top](ca3bc2f9-99ab-4676-8675-647b6291511a.md) · *ft*
 - [China fast tracks rare earth export licences for European companies](2e174ebd-d4b5-4771-9647-5d179443f2f8.md) · *markets*
+- [HTSI editor’s letter: ballet, Bugattis and brasseries](b94ed794-fcbd-44ae-85bd-acdf5e5de615.md) · *ft*
+- [Microsoft to rank ‘safety’ of AI models sold to cloud customers](02f39b33-fa6e-4bb7-b1f4-8171b50738af.md) · *technology*
 - [Republicans dismiss threat to Trump’s tax bill from Elon Musk](9e2d18cb-7458-4ce2-a77d-0b97e152b724.md) · *ft*
 - [European small-caps outshine US rivals as investors bet on growth revival](8273651e-f029-4e3f-9386-99891e198aa9.md) · *equities*
 - [Defined benefit pension reform will spur limited UK investment, officials warn](6e82da16-a914-4e25-8fb7-25f1f8790b5c.md) · *markets*

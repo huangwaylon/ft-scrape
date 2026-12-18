@@ -1,30 +1,102 @@
 # 2025-06-02
 
-26 articles · [June 2025](../README.md)
+98 articles · [June 2025](../README.md)
 
+- [Letter: Here’s why stablecoin issuers are not banks](321321b3-55ab-4152-88dd-bee3d41b5b6a.md) · *ft*
+- [Letter: Crypto is more like a castle of playing cards](b586a3dc-47fc-44e6-adbd-f50da60b4d40.md) · *ft*
+- [Letter: Artificial intelligence — a hideously costly myna](20e7b14d-3aac-4852-8017-fe4a3ef8dffd.md) · *ft*
+- [Letter: Fiscal fallout of scrapping UK’s 2-child benefit cap](63e8092f-4046-4100-aec6-736ca23401c9.md) · *ft*
+- [Letter: My investment philosophy? Stick with great companies](0e897640-c451-4144-bb00-960c9cb5809c.md) · *ft*
+- [Letter: It’s time for an orderly transition to the SDR](6ab8bbbe-4470-4ef2-b516-31027a0c74f6.md) · *martin-wolf*
+- [Letter: The world’s best known and best liked accountant?](6acce3dc-8d3e-4ca1-9ef7-8c8256ed33c4.md) · *ft*
+- [Letter: Wind speed, wingspans and power-to-weight ratios](8f2b86af-1d87-4311-899e-e05b5af5374f.md) · *ft*
+- [Letter: Sweden’s stay-at-home entrepreneurs drive its capital markets](60560d9c-d243-4758-ac80-17cd0f75cd08.md) · *ft*
+- [Business school professors’ picks](c65a2e75-e999-49fd-9aa6-bcbd9df1a551.md) · *ft*
 - [China accuses US of ‘seriously violating’ trade truce and vows to respond](cacb126e-ed07-4083-84b1-0698d29913c2.md) · *ft*
 - [‘Humanity deserves better’: Jony Ive and Laurene Powell Jobs on tech’s next chapter](7f0a45b0-a3cc-4e1c-be71-1b7b42958d4d.md) · *technology*
+- [US High School Economics class: Millions face collections on student loans after Trump policy shift](f77c18a1-90e7-4dfc-b3e4-c4110415e0ec.md) · *ft*
+- [Schools IB geography class: Brussels tells EU capitals to cut water use by 10% in face of droughts](70ebb83e-7550-4556-8d3d-f29dfd98765e.md) · *ft*
+- [Schools geography class: How health inequality in the UK maps on to political upheaval](66a61cd4-6946-4c2c-a744-6010219a25d8.md) · *ft*
+- [Schools politics class: Keir Starmer makes U-turn on winter fuel payments](a6c3e3bf-99de-4cfa-8684-adf6feedb1ba.md) · *ft*
 - [South Korea plots a post-coup future](a88d0676-905b-4da2-b62a-39b3300521dc.md) · *ft*
+- [How economics wins wars, with Duncan Weldon](b72fa2ca-db9e-4cd7-bcfd-0303086e43f7.md) · *ft*
+- [How Israel is forcing Gazans off their land](ba6e18db-716f-4bb8-8480-e0b7bb584b75.md) · *ft*
 - [Saudi Arabia plans for safer Hajj as more than 1mn pilgrims arrive](2fabdb68-1502-4f0d-86dd-49a40991b9c7.md) · *ft*
 - [Panama port owner charts course to placate Donald Trump and China](2f5571ff-90b0-4ba2-8f09-257903e5326a.md) · *ft*
+- [NHS risks a ‘cycle of crises’ without 2.5% funding rise, think-tank warns](2ae0df24-1f34-4f84-a5ad-b9f10af51476.md) · *ft*
+- [The world’s strongest currency is also super-competitive](c254e8c1-8c4d-4e9f-b1b9-ee26251c5cb7.md) · *markets*
+- [German asset manager divests Exxon shares over ‘insufficient’ climate commitment](9d837c44-10f8-49f5-94b5-6153fcdee6fa.md) · *markets*
+- [From cognitive weapons to cannibal cults — the latest sci-fi round-up](5f4a8bb0-953b-42f4-8857-8f96c12c545a.md) · *ft*
+- [Deutsche Bank pledges fresh cost savings after retail unit misses target](7553f83f-8094-4dac-bc8e-a866e2468da3.md) · *ft*
 - [It’s in Europe’s interest to put sanctions on Israel](8a82a52f-c02b-452b-b7df-ba3bcf94c1e0.md) · *ft*
 - [UK office construction drops to 10-year low](488636bc-78bd-432d-a93d-9f6a92539a23.md) · *ft*
+- [Europe’s fight to get rid of ‘forever chemicals’](a36c8faf-248a-4468-bcad-ab2b1c572901.md) · *ft*
+- [The Federal Reserve’s demanding next months](8aedf069-8203-4210-b0ee-67a5b921b25e.md) · *ft*
+- [Chinese battery glut plugs into solar boom to power Pakistan](2b4c598e-a4b3-4c6e-9c38-97e46357f819.md) · *ft*
+- [Shadow World: The Smuggler podcast goes inside the mind of a people trafficker — review](a125c713-033b-48a0-9b3d-225d4ebdf8c8.md) · *ft*
+- [Drive to scrub carbon from air stalls as Donald Trump takes aim at renewables](fd237d04-10dd-4b10-8552-f68eb47e4858.md) · *ft*
+- [The bracing brilliance of the Bugattis](50308d45-4859-488b-99de-73e9148a7ba7.md) · *ft*
+- [Debt is crushing the developing world](29a0f7fa-1871-4012-a730-48717fc61ecb.md) · *markets*
+- [Who really wants to swim in the Seine?](0d53106b-b5a3-4856-b8cc-4ac571d3673b.md) · *ft*
+- [‘She wanted to bring people along with her’ — artists and curators remember Koyo Kouoh (1967-2025)](b16766d3-0c61-42a5-b6ff-609d0c194f4e.md) · *ft*
+- [Transcript: South Korea plots a post-coup future](977db090-4f76-4092-9ca0-ee072e85fb2a.md) · *ft*
+- [How to eat like a local in Miami](14734a69-e7b7-4b5f-90a0-3a3125228b16.md) · *ft*
+- [Transcript: How economics wins wars, with Duncan Weldon](fa02bf30-2843-4a52-9c19-ffbedc651a6c.md) · *martin-wolf*
 - [Trump tariffs cut off recovery in private equity dealmaking](c4681db5-b939-4d4a-84d6-6b8f9405281a.md) · *markets*
+- [Pro-Trump nationalist Nawrocki wins Poland’s crucial presidential election](28dba2b9-db67-4dbe-9c15-6f31c346d012.md) · *ft*
 - [Dior picks Jonathan Anderson as creative director](be6cb034-38d7-4349-bbb0-04212ecab039.md) · *ft*
+- [Activist investor Farallon makes ‘final frontier’ bet on Japanese insurer T&D](1295645b-4bd8-43e0-84f8-6aa6d6607904.md) · *ft*
+- [Monetary Policy Radar preview: ECB’s June meeting](a8d5b6f1-fbfd-418a-8ff9-0e72c6cdc494.md) · *ft*
 - [FTAV’s further reading](7e7f5275-c79c-472e-8951-4fa1650b4038.md) · *alphaville*
 - [Still more on stablecoins](504d88d5-a14a-4f53-b275-ee57aad55348.md) · *unhedged*
+- [Karol Nawrocki win deals blow to Poland’s EU agenda](13ddbf1a-424d-414c-9f45-36ba30a34045.md) · *ft*
+- [Monzo revenues hit £1bn for first time](4a2ed502-c253-49ca-aa0b-352edf2b0b93.md) · *markets*
+- [Sanofi to buy US blood disorder drugmaker for up to $9.5bn](27b78127-759c-4438-9a49-349b8b6f11ba.md) · *ft*
+- [Aggressive reshoring of supply chains risks significant GDP loss, warns OECD](e930fdce-367c-4e23-9967-9181b5cf43bc.md) · *ft*
 - [Keir Starmer says UK cannot ‘tax way to growth’](eed4dc5c-7df5-4774-972a-e5397932fbd8.md) · *ft*
+- [UnitedHealth investors approve CEO’s $60mn pay](6dcbb9b2-38b4-491a-827b-b687b29f2fbe.md) · *ft*
+- [Donald Trump’s plans for Fannie and Freddie would mean payday for hedge funds](d6d6298b-d47e-43ef-9047-fbb2e0e21d7e.md) · *ft*
 - [Airline alliances still short of a first-class product](d9688967-cc13-4eb6-844c-da121d858d20.md) · *lex*
+- [EU science advisers put clamp on carbon credits to meet 2040 climate target](f3999de3-0be3-4767-af81-72e1bdb8d990.md) · *ft*
+- [The trouble with Microsoft’s carbon numbers](9fd2fbc1-ae30-4fe7-9e2b-e6f268992335.md) · *ft*
+- [EU fines Delivery Hero and Glovo €329mn for takeaway ‘cartel’](b0f37773-e68b-4c31-a7d5-b6ce8b9542d8.md) · *technology*
 - [Trump always chickens out on foreign policy too](714c1096-eb17-40b0-a570-8a051406bc75.md) · *ft*
+- [Threats from public cause more than half of UK MPs to feel unsafe](85e09e2e-1ab6-424d-bbb3-1a2a8c8a2c66.md) · *ft*
 - [Thrilling debut performances light up the Royal Ballet’s Onegin — review](308eda78-aa58-4115-ac2f-38a81af141a8.md) · *ft*
 - [We should fear a Donald Trump whose tariffs are taken away](56a71915-6640-4527-97bb-4bfe57b87ad7.md) · *ft*
 - [And the FTAV charts quiz winner is…](1ed92e8b-68a7-4e5f-9e4d-32910d123026.md) · *alphaville*
+- [Poland’s new president puts EU billions and trade goals at risk](a5a62d01-194b-4fca-9783-9217f7a84f3d.md) · *ft*
 - [The City of London losing its Shein](448a6c50-5eeb-4d6b-ab4c-0db384696748.md) · *alphaville*
+- [This Is My Family theatre review — charming musical contrasts fairytale with reality](ea746cec-f8ff-4f71-92d5-ed6bdc2a3048.md) · *ft*
+- [Nigel Farage pitches to Scottish voters with anti-net zero pledge](3fb7d836-e2ef-41f1-90a7-a4f1262a7837.md) · *ft*
+- [UK civil servants who used AI saved two weeks a year, government study finds](7c2aa19d-4c92-490d-bb35-f329a246fe5b.md) · *technology*
+- [The post-neoliberal malaise](8a157573-9656-4637-af56-5aee193dee2d.md) · *gillian-tett*
+- [Ukraine and Russia far apart on ceasefire terms at Istanbul talks](6fc8aae6-b384-40c6-bfa9-587e60a3c9d3.md) · *ft*
+- [EU clears venture for fighter jet co-operation between UK, Italy and Japan](4569adf3-fa4d-4f9d-b736-c47c44d193d6.md) · *ft*
+- [Chess world elite comes to London next week](a9b6101e-74c3-4bab-81bd-3877f786c3ce.md) · *ft*
+- [Gambling has never been easier in the US — that’s a problem](53773168-2066-48a7-9a06-b106671232f4.md) · *ft*
 - [Poland’s left lost because of Tusk’s own errors](407a8025-fadb-459e-a867-ddff6f354a56.md) · *ft*
 - [Dollar slides towards three-year low as weak US data stokes economic fears](1d593248-df33-4bd2-b648-5338dfd9546a.md) · *equities*
 - [EU restricts Chinese medical devices in new trade dispute](ef82222b-f616-493a-b863-59adb40e68d5.md) · *ft*
+- [Fourth man arrested over suspected arson attacks on Starmer properties](04c8a541-d7cb-4664-9b5d-d3563574e287.md) · *ft*
+- [There are some things in teaching that AI won’t change](1369e4f6-12c7-43ec-b620-4f74e601c8ff.md) · *technology*
+- [Modern masculinity and the curious paradox at the core of fatherhood](b7e9dba6-d6f0-4490-8be9-0b5a39baf79e.md) · *ft*
+- [Vince brings the California dream to London](41eb5c99-16b4-424b-a101-becbd482db93.md) · *ft*
 - [Elon Musk’s xAI seeks $113bn valuation in $300mn share sale](703e93f1-28bf-4890-8c9c-141bf81dd206.md) · *technology*
+- [M&S boss Stuart Machin’s pay jumped 39% to £7.1mn ahead of cyber attack](d229ca7f-dd58-4b4a-ada2-259b8cf73cae.md) · *technology*
 - [UK must spend £68bn to modernise military, defence review suggests](47947223-7b91-47c9-956f-c22115dc7e22.md) · *technology*
+- [German court deems asylum seekers’ rejection at border ‘illegal’](3bfe9dcc-50a4-435b-bae5-4e1e930e007a.md) · *ft*
+- [Biotech M&A shows signs of life](8dde11d5-b490-4db6-8584-f1228670f32c.md) · *lex*
 - [The gap between Britain’s defence rhetoric and reality](4f4fab2e-4e40-4a22-bc22-9aa3594b092c.md) · *ft-view*
+- [Google to spend $500mn on compliance to settle shareholder antitrust suit](6df5a2c7-d9ae-49ac-a709-c478a3dd69dd.md) · *markets* (technology)
+- [Fintech Chime readies IPO but faces drastically lower valuation](64e24240-9b04-4a6a-96c8-fd2f31015b20.md) · *markets* (technology)
+- [Reeves locked in UK spending review showdown with four ministers](ec28bd09-c33a-4d0e-9570-4e5f9cd96dc1.md) · *ft*
+- [Submarines, drones and AI: Britain’s military future mapped out in defence review](db21c372-0dbb-45c7-992b-109658d87d53.md) · *technology*
+- [Merck held talks to buy Swiss biotech MoonLake for more than $3bn](5899ea69-e5fe-49f1-8ada-79f26c9254d8.md) · *ft*
+- [Saudi Aramco raises $5bn in bond sale as it grapples with lower oil prices](13d3bc7b-7f76-4a13-9ed3-3c5d8e4fc4c9.md) · *markets*
+- [South Korea votes in pivotal presidential election](814195d4-e5a0-40ef-b1a7-a3165192ecb9.md) · *ft*
+- [FirstFT: Big Four firms venture into auditing AI](25b88580-1f89-491b-be91-ce0f2df95dfa.md) · *ft*
 - [Uber brings back chief operating officer role as Khosrowshahi loosens grip](753d15a8-5659-4869-a8c6-ca2da223bd25.md) · *technology*
 - [US moves to open Alaskan wilderness to oil drilling with Biden rule rollback](a638d729-3bcd-43bc-a825-456beb545ac9.md) · *markets*
+- [FT Crossword: Number 18,071](44163102-2fff-4843-a6ee-8812f3cd055f.md) · *ft*
+- [Liverpool university’s China JV has links to blacklisted entities, report says](476d2c1b-02e0-4306-84ec-a2c39424ae83.md) · *ft*

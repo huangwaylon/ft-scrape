@@ -1,12 +1,21 @@
 # 2025-05-25
 
-17 articles · [May 2025](../README.md)
+41 articles · [May 2025](../README.md)
 
 - [Investors pile into rocks to absorb carbon emissions](ffc2d60d-49fd-4d8c-ba2f-ee55b0447dff.md) · *ft*
+- [EU close to reaching climate goals despite green backlash](4abde860-5977-43f4-8d94-8bd3f013931b.md) · *ft*
+- [Shakti Prana, a blissful new lodge in the shadow of the Himalayas](cb43d887-4808-4bd8-b4e9-eba27c4a8172.md) · *ft*
+- [SoftBank’s Masayoshi Son floats idea of US-Japan sovereign wealth fund](eb449f73-3bdd-4be7-ab82-bf319b6e051c.md) · *ft*
 - [DR Congo eyes US minerals deal tied to peace in rebel-hit east by end of June](dbebe2e4-810c-4fec-b587-faf9533fa51b.md) · *ft*
 - [Designer Valentin Loellmann: ‘Everybody told me I couldn’t do it. So of course, I had to’](9cea89dc-9717-4150-a500-8f002393dc1f.md) · *ft*
+- [Canadian pension giant to invest more than £8bn in UK](ebbafbf5-5e6a-4015-bf8f-3f66102ce420.md) · *markets*
+- [Foreign Office staff in London face major cull](9bac6ef9-4f6d-41b3-92ec-2a6b235a1722.md) · *ft*
 - [Xi’s history shapes China’s diplomatic strategy](11c7580e-721b-4890-8dfa-fc24a6a82ce0.md) · *ft*
 - [Defence spending is up — but on all the wrong things](11a6b844-fe57-4e39-86ba-bb04e839bf2f.md) · *technology*
+- [China’s ‘special forces’ tourists flock to Hong Kong but spend little](bf80871a-e405-4475-a30a-45997c749494.md) · *ft*
+- [Would you work 32 hours Monday to Sunday?](f0c32e2c-7a2e-4532-b1ac-7d26a36f9fc2.md) · *ft*
+- [Austrian chancellor says EU asylum rules are no longer fit for purpose](882deb6d-5fd9-4962-9d58-91811d213e21.md) · *ft*
+- [‘Expect no miracle’: Ukraine braces for Russia’s summer offensive](e909ec7d-5d53-45fc-a9b5-28396e65bf7c.md) · *ft*
 - [Saudi Arabia turns to golf in bid to boost tourism](63e0186c-2ad8-48f7-b023-393059afc708.md) · *ft*
 - [Reform UK’s first week running local government](ef262672-eeca-4af4-9d73-15faea4012c6.md) · *ft*
 - [Ace of Spades — Motörhead’s 1980 track was fast, furious and influential](7506ff7d-a9ab-48a8-a900-b7ed1cc3355e.md) · *ft*
@@ -14,8 +23,23 @@
 - [There is no back-to-normal for CEO pandemic perks](3024a137-7b69-4e44-961b-3c11c4afa9d9.md) · *lex*
 - [‘Microsoft is the AI ringleader’: tech rivals flock to software giant’s stage](9f6225c5-38e7-46a1-a920-e05a9a8df319.md) · *technology*
 - [How is the Federal Reserve reacting to Donald Trump’s trade war?](891e95d5-f702-4176-8607-03c5951ae027.md) · *equities*
+- [Don’t underestimate the Chinese consumer](0e7018ef-ea66-4243-b71f-68cf5519234a.md) · *ft*
+- [Thermal coal prices hit 4-year low amid supply glut](d6012c85-8cc2-4040-a294-acd3dd0e8b01.md) · *markets*
+- [Iranian dissident director Jafar Panahi wins Palme d’Or in Cannes](a10ef242-7933-407a-be96-2db2c7867e7f.md) · *ft*
 - [Poland’s presidential race goes down to the wire](2b06bcc0-1e45-4a93-9f9e-dc76d9a26440.md) · *ft*
 - [The fellowship: Trump loyalists take over the US state department](0b270c34-6342-40ce-8ef4-e975477cf47d.md) · *ft*
 - [Europe’s far right is hammering at the door of power](9daa499c-994e-4e1f-be29-82fab1f0958e.md) · *ft-view*
+- [Nigel Farage pledges to lift child benefit cap as Labour tensions mount](5b951d4f-1cd5-4b7a-bd2d-ef4b820de9bf.md) · *ft*
+- [Donald Trump calls Vladimir Putin ‘crazy’ after record air attack on Ukraine](01bc7e5a-f846-4833-b861-bbfc0029a0e9.md) · *ft*
 - [Latin America trade halt with China would be disaster, says outgoing OAS chief](68699070-d5ef-4dbf-80da-3c579f6d1b1b.md) · *ft*
+- [Oil chiefs warn of end to US shale boom](2ca65bb8-335d-4fe4-a43a-7fb20bc9d396.md) · *markets*
+- [Federal Reserve’s Jay Powell urges US university students to protect democracy](afc28dce-ed2b-430d-8a7e-0ac5ed442eff.md) · *ft*
+- [Business school professors’ picks](047367e4-a25c-4fe5-a1a9-fa79c9ebb9c4.md) · *ft*
+- [School politics class: Starmer hopes to banish ‘battles of the past’ with EU reset deal](e22350f9-1c30-4ffc-b5f8-e6323ec08a37.md) · *ft*
+- [IB TOK class: What Pope Francis saw in Caravaggio](a003c3bc-d82e-452f-b920-f2969650daa2.md) · *ft*
+- [Geography class: Japan’s population crisis reaches tipping point](d215d0d4-7998-4470-911c-dad4f8e37eb9.md) · *ft*
+- [US High School Economics class: Klarna’s losses widen after more consumers fail to repay loans](22826179-acd8-451e-8274-daa6d6636aa7.md) · *ft*
+- [Schools economics class: Tariff wars ignore win-win from comparative advantage in trade](92f08d69-6a02-4900-b737-203db2273a76.md) · *ft*
 - [Donald Trump delays imposing 50% tariffs on EU until July 9](fca65c3f-329c-4f7f-acf8-7dd18b3b69e1.md) · *ft*
+- [FirstFT: Trump calls Putin ‘absolutely crazy’](27901d52-85b6-4fe7-8996-83b0a3864099.md) · *martin-wolf*
+- [FT Crossword: Number 18,064](acecf6ec-e251-4a4b-84d0-ecb886da6546.md) · *ft*

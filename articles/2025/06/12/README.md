@@ -1,18 +1,132 @@
 # 2025-06-12
 
-14 articles · [June 2025](../README.md)
+128 articles · [June 2025](../README.md)
 
+- [Correction: British American Tobacco revenues](c05ceda3-16dd-49fc-ad7b-4e8e981c898f.md) · *ft*
+- [Correction: Brian Tyler Cohen](334578dc-8872-4eb8-a979-70330559f685.md) · *ft*
+- [Letter: AI will give teachers time to do what they do best](dbb136b1-d7b7-4130-8b75-aa65ee250f77.md) · *ft*
+- [Letter: End for Africa’s ‘big aid’ model could be a positive](1a0cfc3c-00f2-4aa0-805e-9795992a0603.md) · *ft*
+- [Letter: One thing’s for sure, Golden Dome will lead to a nuclear arms race](85f1e7d7-52a8-46d3-8d33-e6efdca647b3.md) · *ft*
 - [South Korean investors bet new president can end market’s long-standing ‘discount’](5ee12c61-b561-4c36-9c16-77a397adda4f.md) · *equities*
+- [Transcript: Nato’s moment of truth](e30fa451-7a0b-47dd-adc3-5b5770cb1ee6.md) · *ft*
+- [Europe’s game plan for handling Trump at G7](0f5b67bd-f128-48ff-aa90-a4cf0bcb74af.md) · *ft*
+- [Lone Wolf — the primal beast dividing modern Europe](fc9042df-7843-46c1-ad81-ba34e97ec89d.md) · *ft*
+- [Dollar weakness is turning all fund managers into currency traders](4c47fa1f-9f7b-415d-8464-7c4b69cbd117.md) · *markets*
+- [Treasury gains £500mn to pay off UK debt from Barings banker’s 1927 fund](ed1af949-84fb-4ae2-8479-9ecb50f61e90.md) · *ft*
+- [What are your favourite books of 2025 so far?](7002cac6-a084-4ea1-856f-fbcf06a00ba4.md) · *ft*
+- [Father’s Day gifts with a twist](1febefcd-ca95-47af-aca6-c34446136500.md) · *ft*
+- [Silver and platinum prices soar as investors seek ‘gold alternatives’](69d15526-97d2-476a-9699-e341f26118f2.md) · *markets*
+- [Panama risks boiling over as Donald Trump’s threats supercharge protests](c64f880e-8afe-4dfd-9e82-0ef1c1739c1f.md) · *ft*
+- [European plans to create space champion face challenging timeline](9336743a-28f2-4850-af38-016e8c74c9a0.md) · *technology*
+- [City firms order workers back to the office as WFH perks end](f5833281-1fb6-419b-bd73-f545cc226b9b.md) · *ft*
+- [Musk-Trump feud is a wake-up call on space](8cf3df35-439f-4cbf-9481-a4fad8cdd277.md) · *technology*
+- [Walthamstow vs Crystal Palace: buyers on opposing sides of London’s north-south divide](6d381052-853c-4bd8-924d-51aa17291a34.md) · *ft*
+- [Bangladesh considers ‘settlements’ with tycoons accused of funnelling assets abroad](3398b27a-9584-4f8a-be27-3494e6390fe2.md) · *ft*
+- [How to survive a gallery dinner (and not embarrass yourself)](137712d5-56e6-435b-b8e4-c23ebf37f82b.md) · *ft*
+- [Fake McDonald’s lobbies Vladimir Putin to block return of western companies](68652a69-35ab-4419-b5a0-f5cc4c017ee4.md) · *ft*
 - [Starbucks should give up China for a mug’s game](7b276378-e62e-4dc5-9513-a0d861ea2406.md) · *lex*
+- [How stablecoins are entering the financial mainstream](b69f304c-798e-4dc3-9f17-6f7a7c8d3ac0.md) · *markets*
+- [Musk vs Trump: money and the power](92553cee-d84e-4756-bb1a-faf04486b5f7.md) · *ft*
+- [Europe’s Leading Patent Law Firms — 2025 ranking](9b2ff0e7-e6ec-422a-ad64-6c5011451040.md) · *ft*
+- [Will Starbucks’ big bet on its baristas pay off?](b00e485f-842f-45c0-8820-91ca29991449.md) · *ft*
+- [No new money to help cut UK business’s energy costs in spending review](aadb72f3-7055-4998-a90f-6bd3d10ea2de.md) · *ft*
+- [Transcript: Europe’s game plan for handling Trump at G7](6e4500bd-d3f1-4c61-bf94-7719c5d3da5a.md) · *ft*
+- [BYD brings EV price wars to small cars in Europe](2ff8e7a7-7c96-4314-b201-25542ef299fc.md) · *ft*
+- [EU bonds are a marathon effort, not a sprint](9a55415a-1af7-4f30-ade3-899d69633fed.md) · *markets*
+- [Why Italy will struggle to meet Nato’s higher defence spending target](7916309f-2b70-4fa2-82b6-fe115d3883df.md) · *ft*
 - [FTAV’s further reading](a67d6883-bc69-47fd-b1c8-85a460f969ed.md) · *alphaville*
 - [No tariff inflation yet](0219b9a7-75b3-4da4-86a5-f29d21435e46.md) · *unhedged*
 - [How to slash government debt-to-GDP](b117bead-3af0-471d-ac34-ed8ec76ac21c.md) · *alphaville*
+- [UK economy suffers worst monthly contraction since 2023](b085d5d7-72a5-4a94-9a1b-1c7430285646.md) · *ft*
+- [Benjamin Netanyahu defeats vote to dissolve Israeli parliament](c6b47250-723c-4351-85e5-791bd5591f89.md) · *ft*
+- [A ‘Made in USA’ win and the race for Nvidia graphics cards](95598ae8-f04c-426d-9911-58d0cf50aaf8.md) · *technology*
+- [EDF to buy London-listed EV charging company Pod Point for £10mn](9f591ceb-c2df-4920-826a-d7f4a10b5abd.md) · *ft*
+- [Poundland sold for less than a pound](31c6338d-74c8-4c71-ad20-337beade4c71.md) · *markets*
+- [Labour bets big on an infrastructure-led recovery](b35cbc49-24e2-4c24-b0cb-e7668073470e.md) · *ft*
+- [Air India flight to London crashes killing more than 240](0f1196c5-c656-4804-b84d-cc5225b4939f.md) · *ft*
+- [Sanctions on Russia are working](7a5ded70-166a-4e99-9726-737f01c308a5.md) · *martin-wolf*
+- [Meet Christian ‘Chrigel the Eagle’ Maurer, king of the mountains](3ea25d82-ea32-48fc-aed6-6ed5a171de43.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](13a3b65d-0921-41be-9439-9337420a43dd.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](2141aad7-e9fe-47f3-b27f-4fa663bc13c8.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](2914f1f2-bb7f-4e3e-b7c2-c7a03c4ff1bc.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](2d10b3ee-8301-4266-85b7-fbc728283978.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](2fc0d751-08ab-4f4f-8278-8093bb3db4b5.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](3090c224-8454-4b8f-925e-70f33246af9a.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](38f936d8-f2e7-4743-bed6-e203c5155a9b.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](4459877b-3031-4f5d-960b-262f341954c1.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](4af49090-7411-4cfe-9bfe-27beb2496717.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](50b0837a-e83a-427b-af8c-ba70322fba60.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](56e2638e-42ec-4b23-a8c7-a50a4a578aeb.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](598834ff-061f-4083-b257-e3032f29203f.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](6537835e-414a-415f-b3ae-cbd203667529.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](6e513a51-34db-4826-b0bc-e63a2d1326fd.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](7abe2873-56eb-40e0-aeb3-e756005f19a0.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](7b5e3bf6-b749-4e77-b2c2-33b78de30045.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](8190463d-9f4b-41b7-978c-5aaa80994b3e.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](83875452-4744-4c1b-99ad-6fe1ab424441.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](88a57027-e7a8-493d-a792-377635bd64eb.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](89bcd9d3-0d71-419e-9969-e5fa1574831f.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](9be6ebe5-3855-48d0-9785-0a2888a49e4c.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](9ca4c403-b5fe-4268-b643-c9c7520c0d92.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](ac574c5d-146d-4b28-a413-3bcedf80374d.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](b485ccd7-d3e2-4f2c-9db0-c87ee24d253f.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](b9509b4d-25d5-4aff-81a5-0e5c20afd69a.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](c1598357-11cc-4d77-9c1d-b772465491cf.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](c6cb8267-1652-46dd-b3d3-a5cfbe68e884.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](c7f1181e-75b1-47a7-b2d1-bb644073ca84.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](cd197466-32d8-4f6c-8954-aeff19e29f5e.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](d071d1ce-c627-4e18-b928-926e2a6873de.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](d4d9ceb3-72e8-4f98-86b4-3d866cc5ac25.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](d913362e-807f-4eb3-adc9-97e93bfc99fa.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](db29db62-1ef9-47bb-bbde-3c7a30794d85.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](dc80613d-c5ee-4fcb-8397-7fd4302a972f.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](e4ac2855-c8c3-4f6c-b912-9490627e0883.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](e89068ef-0f8b-4812-a8d4-5273a65e7142.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](edb6cff7-5373-4a03-a0e5-e23971bb3fbd.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](f0a8ec83-5e64-4b11-b0cf-eeed7a3cc4e8.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](f4028c48-09bb-475f-8ea2-b3cbf887f671.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](f65bf734-836f-493f-ab46-54ed450f7c22.md) · *ft*
+- [Dollar sinks to 3-year low on Trump tariff threat](437a6438-742a-42fe-97ff-b427448ce0f6.md) · *markets*
+- [‘I was brought in to be bold’: the women driving change in Danish design](d0062992-7f01-45dd-afd2-fff147b30a19.md) · *ft*
+- [The Benefactors by Wendy Erskine — a Belfast teeming with voices](3e4c67a9-48ac-4de2-ac4b-9629d087c3a2.md) · *ft*
+- [Six of the most surprising, provocative and inspiring works in Basel’s Kunstmuseum](d316e2dc-4733-42ca-b8ed-bd998d4ebbb1.md) · *ft*
+- [Only a crisis will wean the west off debt](85bc7495-32ea-4136-957d-5af584e4a87f.md) · *ft*
 - [What is the deal with all these risk indicators?](74f78930-a62b-4792-bf5f-1cd4e2c50713.md) · *alphaville*
+- [UN atomic watchdog rebukes Iran over nuclear breaches](fbfd21c3-08ae-4562-8ca8-92e427f2ce98.md) · *ft*
+- [UK freezes £185mn of properties linked to ex-Bangladesh minister](53aa0057-2db4-4d0a-9459-05d30bc3c771.md) · *ft*
+- [KPMG fined for breaching audit independence rules](e86c2565-8e55-4041-84f6-0839ee1f63d4.md) · *ft*
+- [How Trump is using Los Angeles to expose Democratic divisions](cc07c0f2-f466-4ff7-a1fb-2c23addaf1a9.md) · *martin-wolf*
+- [General Atlantic follows Apollo in halting early recruitment of bankers](f1f4fed6-b259-4e23-ac9d-bccea1ed5323.md) · *markets*
 - [Wise’s move to New York is an emergency for the UK economy](eab616c2-fddd-480f-bab1-84911f177bf4.md) · *equities*
+- [Universal Music inks joint venture with Hollywood agent Patrick Whitesell](b9f611f4-13e5-4e25-b5be-8fd1343ae86b.md) · *ft*
+- [Strengthening EU defence won’t undermine the transatlantic alliance](c8cca281-7190-4fbf-a657-eaa79bc93642.md) · *ft*
+- [Rachel Reeves will be forced to raise taxes this autumn, economists predict](c71b5799-da9b-4a9d-bcb5-653fcf0d54a7.md) · *ft*
 - [SAP quietly steals a march on Silicon Valley’s A-list](8c78d84e-24fd-4cc9-98b8-00407a2b534b.md) · *lex*
+- [NHS England develops new private finance model to fund capital projects](ec881c35-5621-4cf5-9043-0e8d509130d5.md) · *ft*
+- [FT quiz: the week in news](c6a0ff6b-e5fa-4ffa-a1ca-335a73f0a851.md) · *ft*
+- [One in five children in England requires special needs help in school](a79b6d89-8a6c-42a2-9d92-8b9e52e0879c.md) · *ft*
 - [FTSE 100 closes at record high as investors hunt for alternatives to US stocks](9cebcd0c-e11a-4bbd-95f8-1ba075e3b66b.md) · *equities*
+- [Lollipop film review — a single mother vs the Social Services system](17f57c01-fbe0-4633-93f4-e022c5ecec66.md) · *ft*
+- [Americana style – it’s not just for cowboys](2b81bf94-671e-43be-baaf-445b7808d5c0.md) · *ft*
+- [Reeves’ spending plans meet reality of ageing population](a8995c14-d0cc-453e-b9af-ecf7ed79db6a.md) · *ft*
+- [Donald Trump’s tax bill would be a boon for richest Americans, says watchdog](7d924c7a-cc8a-44f1-a21d-820118c21dba.md) · *ft*
+- [Protests erupt in Nairobi over death in custody of young blogger](cd749f6c-e988-49f3-8ec7-034535e3c5ad.md) · *ft*
 - [It is time to reform the ECHR](9ee947cf-9c44-4efb-a94d-eb5977ec8beb.md) · *ft-view*
+- [Barbie-maker Mattel partners with OpenAI to make AI child’s play](7a9d0c47-5294-46b7-9d06-181654129d43.md) · *technology*
 - [Falling alcohol sales have Big Booze over a barrel](a222721f-1da7-4c8f-9a0e-a5f55b80ea05.md) · *lex*
+- [US universities campaign against tax increase in Donald Trump’s ‘big, beautiful bill’](052d35f2-c763-4823-accd-670d710ec115.md) · *ft*
+- [Israeli strike on Iran could come on Friday, say people familiar with plans](eefb1318-6739-45dd-8d2e-9190da609a9e.md) · *ft*
+- [Spies, lies and anonymous tips: the secret Credit Suisse files on Greensill Capital](19fb2879-e451-4b2f-b4f4-5173875f2854.md) · *markets*
+- [European Space Agency seeks €1bn for satellite network with military capabilities](323b1399-c26f-4a1d-a8a8-6b0ba75781f2.md) · *technology*
 - [Shares of fintech Chime soar in market debut](57b7d9a2-9ec2-430c-a4de-e901e78fd2d3.md) · *equities*
 - [Reserving judgment on the gold rally](6d6a04d3-2fe6-4461-a9f9-bc3a0cc2a582.md) · *alphaville*
+- [Air India crash casts shadow over Boeing recovery plans](3b053461-1691-4a93-8292-442e6fb4274e.md) · *ft*
+- [Spain’s Pedro Sánchez apologises over top aide’s alleged corruption](e86db329-8eea-4123-8fcd-70fbc4e64f78.md) · *ft*
+- [US Senator Alex Padilla wrestled to ground at Los Angeles news conference](93f14f91-87df-41e2-806f-903a58f99b62.md) · *ft*
+- [Javier Milei lowers Argentina’s monthly inflation below 2% for first time since 2020](7b687fd9-41ce-41ab-ae73-93b96e11b666.md) · *markets*
+- [FirstFT: Israeli strikes target Iranian commanders and nuclear plant](d4cb0a7a-06f5-4e4c-a610-0e0c0fa85743.md) · *gillian-tett*
+- [State department planning to lay off hundreds of US-based staff](78c7559e-ab23-469c-8ac5-dd744704d1b7.md) · *ft*
+- [FT Crossword: Number 18,080](0c1f5695-1bc3-4f06-b999-1cac414503c9.md) · *ft*
+- [Landmark Toyota deal sets back Japan’s corporate governance pitch](10852274-5a3d-45e6-ad05-6e0f3058c2d5.md) · *ft*
 - [How my views on Hong Kong’s future have evolved](08d0ae6c-38a5-4e8a-82d1-7f95b4827c05.md) · *equities*
+- [UK financial regulators should copy Singapore model, say peers](cb29d029-7692-493d-9089-8948cd3c0527.md) · *markets*

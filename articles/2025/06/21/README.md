@@ -1,5 +1,41 @@
 # 2025-06-21
 
-1 articles · [June 2025](../README.md)
+37 articles · [June 2025](../README.md)
 
+- [Correction: Heavy cruiser Indianapolis](dff1b779-69d0-4687-a1ba-8b75bcadbdeb.md) · *ft*
+- [Trump considers war in Iran](a25cd272-ab1b-4203-a940-099240b07fba.md) · *ft*
+- [Mendelssohn: A Midsummer Night’s Dream album review — ethereal lightness](533aab90-6f27-49c5-9244-12eeaebc776b.md) · *ft*
+- [Loyle Carner shifts from soulful to withdrawn on Hopefully ! — album review](cbfae2af-b6cc-464b-b3b0-3e66f0abf7d1.md) · *ft*
+- [Playwright Laura Wade on why moving from Jilly Cooper to Somerset Maugham isn’t such a leap](593b6547-efc9-46c6-8190-d690ae0e54f6.md) · *ft*
+- [Opera has a fat-shaming problem — top singers explain why it’s so dangerous](cc3cceb1-7720-4633-b97c-4e9c611fb7bd.md) · *ft*
+- [Poland readies art evacuation plans in case of Russian invasion](b9562911-6e50-4e56-8635-1d28fccda5b2.md) · *ft*
+- [Sand, sea and solitude in Sardinia’s ‘little Sahara’](aab1d37e-d8c4-4c2c-a9fe-dfbe3384eb0f.md) · *ft*
+- [Is F1 the last hope for originality in summer blockbusters?](1f7ca276-451b-4519-822b-75c0d44494ad.md) · *ft*
+- [Rebecca Lenkiewicz on ‘Hot Milk’, queer love and making the leap from writing to directing](5ab39c46-1e6b-4358-a72c-de1112985542.md) · *ft*
+- [The triumphant tale of Burgundy’s comeback count](17aeb8b6-7d33-4b37-a2ca-0c444919151c.md) · *ft*
+- [Assault on proxy advisers is an attack on the rights of asset owners](9d99da9c-6bd0-4e97-97cd-92da8436e4a9.md) · *markets*
+- [A better fishcake is possible](d40a7385-510a-4d72-b07b-93d2b278e086.md) · *ft*
+- [A Lebanese restaurant, but not as Londoners know it — Jay Rayner reviews Berut Bistro](8e70325f-0a31-4478-b49a-7e8647f09c87.md) · *ft*
+- [The best books of 2025 so far — picked by FT readers](91d1df41-0a8c-4725-8c9a-54522d5a7875.md) · *ft*
+- [How to coast it – great escapes for summer 2025](cf625ce0-2038-4109-9000-c0ba62cd6304.md) · *ft*
+- [Dive into the pleasures of summer](4cea6b45-af9b-4223-8565-ceb0f7f4a456.md) · *ft*
+- [What does 1960s erotic art tell us about today?](191b9700-00fb-42d7-9ddf-a0ff059fb576.md) · *ft*
+- [The Bezos merger we all want a piece of](1ea7433a-f821-4a79-997c-2b1f69ffafe3.md) · *ft*
+- [Iranians adapt to wartime life with no internet](f28f6983-f1f2-47c2-9ed9-50eb998f6bb8.md) · *technology*
+- [Italy pioneers subsidised egg-freezing to tackle demographic crisis](810cca07-7e43-45d2-8032-87b3f7492dae.md) · *ft*
+- [Iran at the precipice](858b354e-c9ce-4ea0-b4cf-f0989d1ea18c.md) · *ft*
+- [The football betting influencers behind Nigeria’s not-so secret gambling boom](9e744e4c-d02a-4d48-8473-476bda052c05.md) · *ft*
+- [How our gentrified London flat turned into a Hitchcockian nightmare](b03a329d-01d4-420d-bc39-ddbbc8a89466.md) · *ft*
+- [How Los Angeles made the modern world](7f416e2b-a89b-4083-b3c2-77461d3986c4.md) · *ft*
 - [What will it take to make British investors buy British stocks?](0beaf70c-1fed-44a1-ab35-a9b41deb7529.md) · *equities*
+- [Netanyahu’s war with Iran: ‘For him, it’s personal’](5c3c9971-20dd-416c-a4ca-6235d344f762.md) · *ft*
+- [The Lakers join sport’s super-rich with $10bn sale](e5a4f25c-5b6a-4e3f-ab40-8c1cae03ab6b.md) · *ft*
+- [US moves B-2 stealth bombers into Pacific as Trump weighs entering war](f27a6684-f500-4606-85b4-9bf1804becf3.md) · *ft*
+- [Who has Donald Trump’s ear on Iran?](47e0b4d7-9eba-49e3-a28f-269fb2c6dd55.md) · *ft*
+- [Why Wall Street fears a 33-year-old political outsider](1f76c045-011d-49af-aaa4-aab2917bbc5b.md) · *ft*
+- [HTSI editor’s letter: run away with me ...](5bd685b3-255a-4b49-bf08-a5abc46ce4b1.md) · *ft*
+- [Jet fuel prices soar in Europe as war in Middle East threatens supplies](430b02c1-bd86-42fd-846c-d1e5edbd445a.md) · *markets*
+- [Transcript: Swamp Notes — Trump considers war in Iran](842b19da-304c-4573-8d39-bd537811c83a.md) · *ft*
+- [Lukashenko frees Belarusian opposition leader after meeting Trump envoy](012e21f4-df8c-4839-8cf3-ee57675314a1.md) · *ft*
+- [Cyprus arrests alleged Iranian spy near RAF base](ec5e2ec4-420a-485c-8e01-78a55d4acc86.md) · *ft*
+- [Sunday Number 98: Numbers Puzzle](5460f879-9bbe-42c4-bfbf-8da3530505d4.md) · *ft*

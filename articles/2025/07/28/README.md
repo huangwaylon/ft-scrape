@@ -1,15 +1,48 @@
 # 2025-07-28
 
-11 articles · [July 2025](../README.md)
+44 articles · [July 2025](../README.md)
 
+- [Why giving up finance to go back to school can fail](37626154-285f-4931-b163-c71f236f65ca.md) · *ft*
+- [Has Argentina’s Milei proved his critics wrong? With Alejandro Werner](7417a80b-dc22-46e4-a2db-e1d20361cd01.md) · *ft*
+- [Share of goods in UK exports falls to record low](ca738ce0-63c8-4dfc-82a0-26d3ecf83188.md) · *ft*
+- [A million sausage rolls a day: has Britain hit peak Greggs?](d459efa6-eafc-4d78-96a5-557e8729321d.md) · *ft*
+- [Murderous wives and Iceland’s queen of noir — a crop of female-led fiction](e235b9e2-8190-4bad-9e95-a557929f0e86.md) · *ft*
+- [Desalination: the costly solution for a thirsty world](e67a6a68-9a99-4483-b0d2-bdedd137621c.md) · *ft*
+- [The EU’s budget is setting it up for geopolitical marginalisation](5fb6080b-20f6-4fb6-8a4b-00ec3659aa62.md) · *ft*
+- [Wealth tax uncertainty creates ‘anxiety’ and capital flight risk, advisers warn](57661f25-ec73-48de-83e2-7fcbfc09f11b.md) · *ft*
+- [Aid cuts are driving migrants to Europe, warns UN refugee chief](976f5747-6e0b-4a62-ae81-13b0982388ab.md) · *ft*
 - [Heathrow’s third runway could actually be good value](c0fc424d-fffd-42c0-8194-63ceda82caf0.md) · *lex*
+- [Transcript: China’s growing muscle at the UN](03c2ea92-4f70-4389-bb3d-eefa99f0b034.md) · *ft*
+- [Wealth fund warns of private credit risks](cba83fe4-9606-42ce-9a08-4e3e8a314a5b.md) · *markets* (gillian-tett)
 - [FTAV’s further reading](d5d6b17e-c254-4c95-bb79-28b018611559.md) · *alphaville*
 - [So why are markets so weirdly buoyant?](72e657cf-9552-45ac-b1dc-16a40ae8eb41.md) · *alphaville*
 - [Have we all gone mad?](a8bd22f2-34c1-487a-8bd1-a7746ef577ff.md) · *unhedged*
+- [Samsung to supply Tesla with AI chips in $16.5bn deal](0bd675cc-7076-47d2-950d-71aa91865278.md) · *technology*
+- [European stocks rise to 4-month high after US and EU strike tariff deal](c9abc212-c9d8-430c-b0a2-bb48c0ef4f0a.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](0777da96-a8d0-4db9-ad79-59d247a94b9c.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](1c989752-6dcf-4d3c-835c-a1331c5597eb.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](3736c19f-db85-4af2-8450-9b97b0d03f88.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](3fc5e724-6d4b-4744-b4a2-400e2d533abc.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](5386cad8-95b6-4269-81fa-40263b1e5ba1.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](71c089cc-247b-4d7d-a444-3142366b840a.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](92d4c368-ca96-4606-aead-189c00d2dcb8.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](b76fb11f-d136-49c4-abfd-7f901da2867d.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ca4ae18d-a0c0-4799-a90e-a5bd6b8a89a3.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ffaf13e6-4833-4ab9-8381-384b254750f9.md) · *ft*
+- [Heineken blames supermarket price disputes for falling beer sales](fb0d035a-eea5-4f4c-9253-acf8afab7e4d.md) · *ft*
 - [The volatility paradox: why markets stay calm despite the noise](70305b6c-6e16-4e42-b336-35eebb9802fb.md) · *equities*
+- [Cambodia and Thailand agree ceasefire to end border fighting](1a2198f8-d591-4b8f-bc1e-7ca727eed26d.md) · *ft*
+- [Germany’s n8n eyes $1.5bn valuation as Europe’s AI start-ups draw investors](ec4a8f16-6921-44e6-a7cd-6ea967f3e5ea.md) · *technology*
+- [Volkswagen embodies the challenge ahead for European industry](3f9fbbb8-2287-4ac7-ad50-eb28f4e46b56.md) · *ft*
+- [Donald Trump’s hard tariff deadline dissolves into whirl of endless confusion](fb162a1c-1ad6-480d-b5c3-99aee252a0a0.md) · *ft*
+- [Western liberalism’s waning star](c2bcf288-afb6-4b24-8107-c483c3394c74.md) · *ft*
 - [And the FTAV charts quiz winner isn’t…](0b292474-ba8b-4374-b8d0-cbe2dab37a9c.md) · *alphaville*
+- [Decisions](d1a8ed76-87d2-4f79-af66-eb9302ff49ad.md) · *ft*
+- [Donald Trump says Russia has 10 to 12 days to agree ceasefire in Ukraine](f50b0c41-68e1-4b2a-98d2-38eb8626c861.md) · *ft*
 - [Here comes the sun (power)](5a973156-d61b-48d5-8c66-0252b77c4d12.md) · *alphaville*
+- [Nigel Farage vows to repeal Britain’s ‘dystopian’ online safety act](886ee83a-02ab-48b6-b557-857a38f30c1d.md) · *technology*
 - [European electricity grids turn money into power](f00bf13e-b3f0-4ce5-9612-ca2681a35766.md) · *equities*
 - [Tesla’s $16.5bn contract won’t be enough to drive a revival at Samsung](e36deb85-88e9-45dd-a1ae-0ea2945bd738.md) · *lex*
 - [The world is failing the Palestinian people](69d52543-9c25-4e60-83f1-efcb4d904c2d.md) · *ft-view*
 - [Wise shareholders back plan to move listing from UK to US](b4d17f4e-e62a-4bb5-8d1e-b132251c3744.md) · *equities*
+- [FirstFT: Shooting at Blackstone’s New York headquarters building](391335be-a67f-41d8-9993-4f67b5ef41d3.md) · *ft*

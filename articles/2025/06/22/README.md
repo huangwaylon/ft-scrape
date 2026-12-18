@@ -1,6 +1,171 @@
 # 2025-06-22
 
-2 articles · [June 2025](../README.md)
+167 articles · [June 2025](../README.md)
 
+- [US bombs nuclear sites in Iran](cc5f3407-22ef-4fd4-9825-7810bcea3c5e.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](05795cee-4e91-4e5f-839f-996330282e7b.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](068f1e15-57e3-4c44-9235-f217fb820602.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](07d1bb80-f5a0-42cf-8327-cba9d4c5f660.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](0837ddb1-ef56-428e-94a7-2c11e05bc8e2.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](109224e1-aaed-4af3-8c98-6bc664e708fd.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](1429626b-b2f2-4a3f-9a74-be7a580de51d.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](1847f1c6-2594-47ad-a412-7a89fc21e954.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](1a972c53-3756-4440-87cb-7969d1917760.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](1f60b161-ae46-4843-93c6-54c261a10aec.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](21c96344-3f68-4f9d-a3cc-f421f2404ea7.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](261d837c-ebf1-4a06-a194-02066c3e0e84.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](2694b792-ec18-499c-b558-1bff9472e0ef.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](27a3b28a-ec80-417e-990f-c026823daab3.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](29c01835-a658-4296-bf12-da7764a473de.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](2b02e21e-14e4-46ea-821b-c8b0ab511eec.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](31871c39-6617-4c4c-9f7a-502e6a12feba.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](31ea3dfd-ada6-4b1e-b8fa-39d1f0661da2.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](3b721d7f-0779-4f62-9a65-ded39f445d52.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](4079b86f-7b37-4ed2-b5e6-d37f4d7b24ad.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](45e78317-4813-49f8-8dd5-85fe658bed1e.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](52905aaf-6ed7-4804-9ce8-eac6ee6b1b65.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](5461f7e6-882f-4992-945b-aeb5875d6505.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](551bf659-8fcd-4821-adb6-e9352e991472.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](578d3ca2-df49-4184-9d71-e720c580c614.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](58c7974d-5505-41bb-a489-90d2606aec7f.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](5ec9acaa-f118-4134-984f-3b9b6b98d93b.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](64b5aa68-a73a-4a3d-b245-74e390bfb8e0.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](695cbf58-85f5-4915-ac43-381c286c60c1.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](6982f1c2-3a8e-454f-b0a6-4651e9d00933.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](6da531f1-6f39-4883-91d6-ffb62585207a.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](6efa21ec-2b79-4332-9fc5-99de5a01faf4.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](6f31678d-3037-42d2-acca-1eb274240f42.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](70a8d592-4256-4bdc-94b0-6827af4e2fe5.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](71117187-bfee-4801-9e5f-685718ffacb9.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](72d65df2-2f74-4797-84b3-f315a828c0ae.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](72d898ac-c18b-4884-ab94-0c21742d18e3.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](72dded9e-f79a-4fc5-bb05-9c41b535dc2d.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](77673431-9024-49d7-970b-9bb281dbc3ce.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](78063bab-f2bb-417c-97b7-fc029b6fee48.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](7b55e8eb-9d37-4574-97da-cdf1fe6b1a5b.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](7daae50d-76d6-40d3-8806-c7a31eb0053a.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](8289a76e-227d-47d4-bd4c-ea9f08d2ec2a.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](87a007c1-e829-4403-a145-b13d3e44a2dd.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](8872842a-3400-478e-a092-79e03051bd7a.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](8ac33347-1468-4315-9820-4a65336be47e.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](9ba70350-f7e2-45b7-a68d-edae3868707e.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](a2afe287-4f5b-4dbf-a84f-3f740737b8ec.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](a6537126-e14d-4dfb-9e32-c006a86b862a.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](acd135dc-9e53-4093-9c5f-48754c64e029.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](ad94fe3c-42fb-42e4-8d37-4bf55601ebcd.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](b0ad7aab-5c4e-4a4b-8317-4c00f22bbb40.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](b9f97c2a-707c-4b5e-be09-8ebf757d2579.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](bb9c2f66-b37d-41cd-815b-93103fa1e9a5.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](bcd8e796-b86b-4308-aff7-4cabad302d9f.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](be18dc12-0eb4-41eb-932a-5415613710a8.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](c6d9b4f1-1e09-41d2-85c5-67abe7af7ddf.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](ce4b9981-6c18-4e52-a211-0fcc92ed2847.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](d42f57a7-fe97-41ea-917d-dc0220d1d766.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](d9065a26-9fe5-454c-8836-bc144d150d5e.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](e1b18424-d13d-469e-b730-5957f4e5fa2d.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](e2bd4b6f-1485-4b34-8f40-8adeca0f9738.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](e527cde1-c176-43eb-9ca4-f4fb91d76842.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](e7936cea-15d5-47a4-b875-fbf98a5358f1.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](e79f0a24-b53b-4f01-9924-950a7bf79135.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](e8a591b5-e115-462c-89e0-8bf8c19a1de2.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](ef97a915-ee65-4c45-84f9-11064273b990.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](f2e3c624-2249-448b-9b2c-f8d5309cf9da.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](fe801adf-55fc-4215-8418-21fb37b186e8.md) · *ft*
+- [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](ffe87845-b2cf-49b9-be11-7ba4c9fb33a2.md) · *ft*
+- [Trump faces backlash from Maga base after strikes on Iran](4fc32349-b944-4df2-bec0-ff8875afd91a.md) · *ft*
+- [Canadian export agency hit by £350mn loss on loans to Thames Water](418f65a2-5233-480e-935a-dbfcf289103f.md) · *ft*
+- [God Only Knows — Brian Wilson said it was the easiest song he ever wrote](72f1bdf1-cf24-416c-b5a0-ad843185837b.md) · *ft*
+- [Chinese factories rush to reduce reliance on Donald Trump’s US](2bd9cc97-eaff-45b4-9811-442ec2062967.md) · *ft*
+- [Trump has handed Europe a chance to shape its own future](74186fb2-886f-431d-a705-4315651a373f.md) · *markets*
+- [A gourmet’s guide to the Isle of Wight](111d2d5c-1b6b-4f0e-8a8a-0affdffc9e38.md) · *ft*
+- [Return to office edicts aren’t always what they seem](4427d835-c611-4447-9311-99b68c66e511.md) · *ft*
+- [UK AI start-up PhysicsX nears $1bn valuation](db2b25e0-da61-42d3-932a-991b12e5476a.md) · *technology*
+- [UK promise of £1bn boost to job support for disabled not yet funded](50807865-a241-48c4-a293-25971c04c8f6.md) · *ft*
+- [High-tech Studio Ulster drives boom in Northern Ireland’s film industry](dc3cae1f-a51d-4422-b4ce-b0f689a9caa8.md) · *ft*
+- [The art of being an unchill host](b22db54f-778b-4343-8ee5-455498f3ef91.md) · *ft*
+- [Venezuela arrests dozens in crackdown on black market dollars](5ccbe808-dd4d-440c-bf85-50fe4ad2be92.md) · *markets*
 - [The new investment case for pubs](8884365e-e7ed-4537-a2f7-5558f9a40acc.md) · *lex*
+- [Pimco bets on long-term Japanese debt in ‘dislocated’ market](4da34792-e46b-4101-86d0-90eab9677494.md) · *markets*
+- [Donald Trump gambles his presidency as US enters war with Iran](8f6d3c9c-9d1f-4f17-98e6-3e75d077df6b.md) · *ft*
+- [Elite fellowship backed by Wall Street struggles amid diversity backlash](87832937-cb14-4f67-b233-fbf56e66bb95.md) · *ft*
+- [Spac revival puts spring in step of investors in New York](1e094ab3-f3a4-48b0-a901-a860a858294a.md) · *ft*
+- [‘Heart and soul of FedEx’ Fred Smith dies](f4747942-59c9-49d9-967a-db4ddc59a777.md) · *ft*
+- [Will tariff pressures show up in the Fed’s preferred inflation measure?](057f2c35-3e0e-4fc6-be64-7d0af842032f.md) · *ft*
+- [Donald Trump calls for immediate boost in US oil production](67430fac-2d47-4b3b-9928-920ec640638a.md) · *markets*
+- [In maps: Iran’s three nuclear sites targeted by US bombers](30bad5a7-9e01-451c-9789-984ad447beba.md) · *ft*
+- [British Airways and Singapore Airlines cancel Dubai flights after US bombs Iran](ab264726-b53d-415b-9a4a-ebb9c494693a.md) · *ft*
+- [Israel weighs next phase of Iran campaign after US strikes](2a96aa5a-1113-4c0f-931d-4e60d494af08.md) · *ft*
+- [Novo hunts for ‘maximum potential’ from obesity drug CagriSema](d7a6feab-575c-41ad-8314-3fbaf02f1f57.md) · *ft*
+- [Taiwan launches unity drive as China threat looms](cc7ddbe1-cd19-458f-b5e0-828593b03719.md) · *ft*
+- [Iran’s supreme leader faces his defining moment](cc87ad2b-0f02-4ffb-b051-edfd973268bd.md) · *ft*
+- [The perils of war with Iran](8864cb64-36ed-4324-be67-e1a673a4d574.md) · *ft*
+- [A key week for Nato and defence deals](e6f569dc-9fe9-4e5f-af39-2b8f10fe64d1.md) · *ft*
+- [Trump taunts Iran with prospect of ‘regime change’ after strike on nuclear sites](0185cd3e-00b4-4137-9f64-7102f4a8e5ec.md) · *ft*
 - [Trump’s step into the dark](3067286a-4b8a-44cd-9b65-2d82421062ba.md) · *ft-view*
+- [Tesla launches robotaxi service in Austin](5aefc191-d3de-4e6b-a2eb-08defd0678ee.md) · *technology*
+- [Spain secures opt-out from new Nato spending goal, says Sánchez](24a449fc-51ad-4b51-88cb-dd1e9df4deed.md) · *ft*
+- [Gulf allies shaken by Trump’s Iran strikes](8c9c2034-7d16-47d3-a57c-1a5483ca1d3f.md) · *ft*
+- [Suicide bombing kills 22 inside Damascus church](6389ad73-0c15-41af-8a3c-8999c2f99a29.md) · *ft*
+- [How the US used stealth and decoys to launch surprise attack on Iran](3714b0eb-846e-4a2e-b429-3607f8e6bba6.md) · *ft*
+- [FirstFT: Donald Trump raises prospect of ‘regime change’ in Iran](e495243b-53c1-4134-af73-945608654c21.md) · *ft*
+- [FT Crossword: Number 18,088](d7f27c2f-2738-4652-ac80-eeb8ab863132.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](07ff0d33-1b45-4683-a6bc-6a35bee7af57.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](0ab41df8-7c04-4c0f-8778-c182b13264b5.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](1288fe2b-060d-4d08-9f82-0e744cb58dc6.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](1a9679de-3f03-4f0a-825a-f4a46e1165d2.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](1b6be377-8cbb-41bb-bb05-905479fea497.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](1bf46fbd-e5d9-4cff-856c-58f29605e4cb.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](1e17eee6-7273-4404-833e-d0308fa38492.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](1e3b9178-f740-4654-9fdb-1e9bd4245b61.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](1e7a8f01-a4fe-4a06-9ad7-ccee0e6da287.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](2207eb20-ed34-4cd0-84e0-3a71939ae7be.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](27b50241-7e02-49f6-8e0b-68b5c1e42fbb.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](28d241d0-9a03-4fc7-898b-2a43888892b9.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](2ac66f67-d1c3-4412-862b-6525304d12c8.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](2b7d1f23-c29f-4903-b8f1-bda74f29adba.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](3115dcad-8517-481a-b9d2-6718957da932.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](33b656ee-a216-4dc6-9512-71c42a80b9e9.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](34168d62-2fc8-48fd-86cb-6584bce03cd5.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](3cf6473c-4a86-4938-85fa-04b75ffabd7e.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](3dbb8731-7cce-469c-bb75-3464b06d9e7d.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](4c87028a-f249-409b-b3bf-60038e826572.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](59a304eb-9df4-415d-8bd0-6ffdff924adc.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](5f22c630-ffdb-4a9d-8049-93e22a724b1b.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](6b995441-361e-4650-ace8-5cc6777e9fe5.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](724049d8-5f33-4721-8b49-f5889a127b75.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](72810631-f869-4dd6-bcb0-982c3983b630.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](74c9abc4-0e6a-4574-a15d-b1b7e46285e2.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](7867c3eb-ced4-4e77-8160-9a2325411eb9.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](7a376332-b540-4287-bd48-205b4619bdef.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](809bad48-90cd-4f70-8c0f-a939fce60ccd.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](822acaea-47cd-4ead-815f-acd80439dae9.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](87eaca23-de2e-489a-b736-5bf972312809.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](93bf2568-c05f-4a2e-b62c-8286bd7166a7.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](9978b8c9-4af5-4ed5-8ad1-85041cebb9af.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](a4c1c9e9-2803-4af7-94bf-997b8093c17a.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](a4e75fe7-3371-4be3-b34e-cbae331a2ec5.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](a5126597-b701-4a1b-8a9e-065edb421fce.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](a6e89809-6cbb-4269-a59b-34442253d5ef.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](a715f528-bd11-4505-ac4a-2115b0fb91f2.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](a742d85c-7745-41ce-a397-77fe6261af50.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](ab292f77-daf1-4264-a6f9-4333cac2fe03.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](ac44e2ab-afdb-4e46-bf87-8e6d86230cf8.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](afe37018-48a9-49e3-9205-632aeabfb920.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](b1b4d9c3-9d21-44c6-94bb-a9bf119247c2.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](b409960e-bf06-46f5-b84a-8635092fed81.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](b67babb5-89b7-45b4-9276-808e2b32d45a.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](b6f6207a-83bd-4059-a1de-083af32ae685.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](bc974930-a4ea-47cd-a184-07d8835159ff.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](bcbb0ead-0db5-422e-a835-02d748dcd5f1.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](bf5abe14-9acf-4d72-a00d-26b2e4644435.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](c70d4381-625f-4429-9ffc-f462b805e26d.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](c98a9e48-1841-4452-9905-c20ca65d9a6c.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](d3fc8590-855f-40d4-8a1d-dc3a92e46651.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](d9cd536d-316b-4da4-9c45-249ba7a6d93b.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](da78f35b-a1f5-4301-9ef7-c4a830754a6d.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](db4cf327-e783-4268-8e54-1ce92099e793.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](e057a47f-3313-498d-865e-6dc86d3228df.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](e395a7b3-87c7-4b79-84e8-9a37004977e7.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](ea127371-4fba-4ee5-b794-af6cf415f7db.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](f1163fbe-d841-4542-aa84-c4a9115eb01f.md) · *ft*
+- [Israel-Iran day 11 as it happened: Donald Trump says Israel and Iran have agreed ceasefire; Tehran gave advance notice of strike against US military base in Qatar](ffc44ff9-532a-4afe-81f0-dd4d57899d80.md) · *ft*

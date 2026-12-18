@@ -1,16 +1,47 @@
 # 2025-08-01
 
-12 articles · [August 2025](../README.md)
+43 articles · [August 2025](../README.md)
 
+- [Letter: The disturbing state of economics teaching](47a24543-4487-41c8-8415-88bb4fb32d7b.md) · *ft*
+- [Letter: Chill effect of the Supreme Court’s sanctions ruling](a486be52-3b4e-4689-8626-a62d44c925a2.md) · *ft*
 - [Apple has become Silicon Valley’s big contrarian bet](d838a139-3f46-4570-b84f-a88dbb451ca5.md) · *lex*
+- [El Salvador allows Nayib Bukele to seek indefinite re-election](703c0e31-bc72-4649-b837-61e69e351a17.md) · *ft*
 - [AI mania hits security software M&A](63b1d0fe-57c4-4f47-9afa-4978172b00ab.md) · *lex*
 - [Five things investors should ponder on crypto](65e11e4c-fe0d-4a3c-927f-2f4906fe1061.md) · *gillian-tett*
+- [A revelatory new view of Barbara Hepworth](ef3ba02a-bc79-4f4d-b6a9-49a870314e37.md) · *ft*
 - [FTAV’s further reading](cbc0053a-b57f-4879-bd64-0838fb0d6125.md) · *alphaville*
+- [How we made it: how extreme weather is driving food prices](3e6fd135-9fac-4238-8675-614229f5d0b9.md) · *ft*
 - [FTAV Q&A: Gregory Peters](bd8c1dd5-1c61-4904-9713-2e8b85d6692e.md) · *alphaville*
 - [Inflation is rising, and it’s not just the tariffs](5b3bee5f-90e3-456e-9983-0e58b4dbc4d8.md) · *unhedged*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](63b349dd-94b4-41e6-9845-a4181e4fc0c9.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](94649a17-e9a9-4889-ab4f-c618db8bdbec.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](f97b4f20-6e84-4348-b8da-b36bcbf2ca3a.md) · *ft*
+- [Trade war as it happened: US tariff rate rises to highest level since 1930s](feb70f56-d336-4284-a3c4-186bac8e262e.md) · *ft*
+- [Big Tech’s AI spend is still a shot in the dark](7fea95f3-64dd-498d-bf6a-e01d0523b3d4.md) · *technology*
+- [How Labour and Reform frame crime in electoral fights](962328c7-6080-42ac-82bb-dd91419d8689.md) · *ft*
+- [Nintendo profits rise on 6mn sales of new Switch 2 console](96e7d275-4c98-45cf-8ca4-1babcdff9d3c.md) · *technology*
 - [FTAV’s Friday charts quiz](b58dc1db-b21e-49fb-97b7-4ef0f50a7982.md) · *alphaville*
 - [Donald Trump’s tariffs send global stocks lower as markets weigh impact](c97c4b6d-da22-4ff3-a4c1-43435c05d56a.md) · *equities*
+- [Civil service launches internship scheme for working class students](5c1cf096-7d5d-4d86-b7d6-0bdd3dc2d915.md) · *ft*
+- [Germany to send more US air defences to Ukraine](f1c9609c-84b7-4e0e-b7c0-3674c470c206.md) · *ft*
+- [Lebanon passes bank restructuring law in step towards IMF reform](088c3aa5-9d49-4146-85ff-35c26cb8fbd6.md) · *ft*
+- [US labour market suffered sharp slowdown over past three months](08865eec-d5ba-4b21-92e4-700631c1c00b.md) · *ft*
+- [The west’s complicity in Gaza](61768fef-053f-4722-8542-3b1a2e8a7d13.md) · *ft*
+- [Barclays quits global banking climate alliance](a06f4edb-ccf6-4674-a8ca-3d2b1a69f51e.md) · *ft*
+- [Recognition of Palestinian statehood is not enough when it comes to Gaza](e5748331-44e3-4580-afd5-f35181eacefb.md) · *ft*
 - [Ice cream enjoys its moment in the sun](1bd82c1b-c0c1-488e-a21c-3ee5a76f4aee.md) · *lex*
+- [Trump’s Maga Inc builds $200mn war chest in first half of 2025](1b359ef0-19c3-4d82-9268-43c60a33903f.md) · *markets* (technology)
 - [Four reasons why private credit isn’t actually a systemic risk](75d85d5f-6aa0-4f16-ac52-1768b89799ff.md) · *alphaville*
+- [UK Supreme Court gives banks reprieve on car finance commissions](70841d98-75cd-4ccc-a1eb-6f3b5751c296.md) · *markets*
+- [Lessons for coping with drought from Great Dixter](8e3c703a-fa2a-47c4-b87b-9e229ad2500c.md) · *ft*
 - [Trump’s highly political tariffs](ce57d7a6-ca1d-4b38-a324-2153bff4297a.md) · *ft-view*
 - [Stockpickers: Hedging helps banks dispel memories of financial crisis](6bb7a7ef-2a07-4869-935c-89575200b1fa.md) · *equities*
+- [Bond investors need to wise up and seek more protection](2d5b608c-bad7-4c79-b408-2e71839bc855.md) · *markets*
+- [How carmakers are becoming the biggest losers in Trump’s trade war](654a54d1-10d3-4f75-bf11-891f104fd516.md) · *ft*
+- [European banks emerge from latest stress test in better shape](172218a1-fde9-4f4f-a6a6-82a9f2f98f7d.md) · *ft*
+- [Transcript: Why Starmer changed his mind about Palestinian statehood](cc8d594c-3263-4e77-938e-db0af8e4cefd.md) · *ft*
+- [Why banks are still on the hook over car finance despite UK court victory](47f2f5a7-3276-4bb1-940f-5c0f574387fc.md) · *markets*
+- [FT Crossword: Polymath number 1,346](e2962292-f874-418b-8f51-b8a2267f7b4e.md) · *ft*
+- [Letter: When folk morphed into country, music lost its bite](c634e3ae-a4bb-499e-9eb3-daf3c481ac55.md) · *ft*
+- [Letter: Hippy entrepreneur’s vegan vision is put to the test](269149ba-c75f-4cd6-896c-72d5ca612ac2.md) · *ft*
+- [Letter: A teenager’s Summer of Love in 1960s Newcastle](61f7cc40-5e69-496f-b53b-f91202561221.md) · *ft*

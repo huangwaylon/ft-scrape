@@ -1,6 +1,6 @@
 # 2025-02-05
 
-110 articles · [February 2025](../README.md)
+111 articles · [February 2025](../README.md)
 
 - [Letter: Your photograph of a Jeep Rubicon got me thinking](761d3af7-b972-49a8-91c4-263083086f5a.md) · *ft*
 - [Letter: Maths is key in the race to create artificial intelligence](00c035fc-2b74-41ee-ad41-8b04c08b3b22.md) · *ft*
@@ -24,6 +24,7 @@
 - [India’s Narendra Modi fights middle-class malaise in Delhi poll](2715f43c-881c-4b9d-905a-383c2d2082c4.md) · *ft*
 - [Why Big Oil is resisting Trump’s call to ‘drill, baby, drill'](32bf1a43-d31b-4382-a2c4-41b88ddba338.md) · *markets*
 - [US companies endure tariff whiplash](ffe40c24-6257-46ce-9160-71e8e1b25fe5.md) · *ft*
+- [UK’s Leading Management Consultants 2025: the ratings](5b385146-a124-472b-ad66-953f2620f6f4.md) · *ft*
 - [In charts: will Reform rock Britain’s two-party system?](0fd40342-397e-4414-a702-a7bdd76ff40b.md) · *ft*
 - [Transcript: US companies endure tariff whiplash](d31136d8-e70a-4a29-85ea-7cf25d196cc3.md) · *ft*
 - [The post-pandemic investment cycle: winners and losers](444ab175-e474-4dc8-b27f-9a1a123b69d0.md) · *ft*

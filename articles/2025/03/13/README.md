@@ -1,13 +1,15 @@
 # 2025-03-13
 
-96 articles · [March 2025](../README.md)
+111 articles · [March 2025](../README.md)
 
 - [Amazon rainforest cut down to make way for four-lane motorway to COP 30](0e1818ce-0aed-44dc-ada2-6fb899f18284.md) · *ft*
 - [FT Crossword: Number 17,998](71c173d9-cd66-4089-95c5-b0b8fa435c88.md) · *ft*
 - [Letter: Cuts to energy projects would be shortsighted](22e90afa-43e9-4c11-a4a4-accd3075423c.md) · *ft*
 - [Letter: A response to Trump’s tariffs that helps Europe](7e9ffb6c-d1d3-4ebe-b1ef-d15232743e0c.md) · *ft*
 - [New Zealand pitches itself as ‘safe harbour’ for foreign investments](a66286ee-6d70-4410-93cc-5e16807ba96c.md) · *ft*
+- [China steels itself for Donald Trump’s turmoil with ‘DeepSeek congress’](8bdcf44d-7654-4bb5-ab15-5c69a4a998b7.md) · *ft*
 - [Letter: Fossil fuel assets are not on such a slippery slope](76d734b0-0480-4cc6-af03-4f77a80537f8.md) · *ft*
+- [Letter: Ireland has a net benefit as we approach World Cup](871a2469-57ac-415b-a38c-628b04634327.md) · *ft*
 - [Letter: Criticism of financial deregulation is justified](a822dc46-201e-46e0-b1b1-8b801fa622c0.md) · *ft*
 - [Lights out at Northvolt](b0d3c114-020c-4b33-b277-8c9be5defa27.md) · *ft*
 - [Europe's response to the threat from Trump](ebdbf6b1-d53d-4c67-b535-eed494f74b20.md) · *ft*
@@ -25,6 +27,7 @@
 - [Industrial strategy turns from green to battleship grey](e40a6309-9691-456c-bb57-d9774dd7c336.md) · *ft*
 - [Station F: flying the flag for France tech and AI development](0e19802c-765d-4b2e-b00c-f974b38003fa.md) · *technology*
 - [Beware America’s fake fiscal conservatives](6ee0fcad-9933-4e10-aefc-29f231110d95.md) · *ft*
+- [Transcript: Lights out at Northvolt](1e7fa26e-85c8-47c9-9356-2c9a381a3f36.md) · *ft*
 - [US junk bonds slide as Donald Trump’s tariffs spark economic worries](5d95d3d4-188e-48a0-8555-c61b1e04a14f.md) · *markets*
 - [Founders Factory: helping connect start-ups with the right investors](eedcf2a6-dd8e-4eee-84a9-f34e420bd3d0.md) · *technology*
 - [JR is a street art sensation — but his market value remains an enigma](3dcc69dd-8ae3-4c11-960c-433867805b1e.md) · *ft*
@@ -34,21 +37,27 @@
 - [The best men’s bags, shoes and kit](c45f4464-aa3a-45b6-8bdf-c76239a1e3dc.md) · *ft*
 - [Consultants warned Aberdeen boss against Abrdn rebrand](6fe7c477-c66c-48d6-be45-4485977b9d9a.md) · *markets*
 - [What Japan can teach the US in an age of boycotts](a9d45e75-9d49-4a58-8eac-0be2b5676531.md) · *ft*
+- [Overseas managers have ‘no real advantage’ in Asia active ETFs](579c0f3e-9e71-4519-a0ad-dde2ed68c6f9.md) · *markets*
 - [Coheed and Cambria expand their space rock epic in Vaxis: Act III: The Father of Make Believe — album review](c3c6c194-061c-4b92-bfe9-181df82e5d39.md) · *ft*
 - [Europe's start-ups are using AI to reimagine business models](e6aef340-313b-483d-9a00-c1f4fc14df86.md) · *technology*
 - [Trump policies a ‘welcome’ wake-up call for European climate tech](ff393104-e4c9-46e0-9e82-760dd3eb5061.md) · *technology*
+- [Poland’s president urges US to move nuclear warheads to Polish territory](f9e5f2a9-5d81-4557-af6d-ed3a33eecf1a.md) · *ft*
 - [BAE in early talks with Japanese groups to collaborate on drones for fighter jets](17510dfb-137a-4ca7-ad60-426e2714cf19.md) · *technology*
 - [Inflation: don’t cheer yet](00643d3e-de31-47d4-9561-81373a5f0eca.md) · *unhedged*
 - [Transcript: Europe’s response to the threat from Trump](e50c7347-f42f-44fd-a739-d4a9ff91532c.md) · *ft*
 - [FTAV’s further reading](86912a1f-6195-4400-92b7-77bd1107a204.md) · *alphaville*
 - [Nato’s Rutte meets Trump with Europe’s security on the line](63dbd391-fff1-4653-8fc0-a96c6afadbc5.md) · *ft*
 - [small caged mammal confessions](f1cb96b2-00db-4baf-bec5-14b8e2765053.md) · *alphaville*
+- [Drones, robots and China’s next AI darling](1a236286-9592-442e-abd8-b05f6482e5eb.md) · *technology*
 - [John Lewis will not pay staff bonus despite rising profits](4dc8861d-ec6c-4885-b158-dd20b547ac36.md) · *ft*
 - [Deutsche Bank’s highest-paid employee in line to earn nearly twice as much as chief](04e22870-e74e-4111-bbdb-535e3bb53bcd.md) · *ft*
+- [Hungary threatens to cancel sanctions on 2,000 Russians unless EU exempts Mikhail Fridman](8d9a8b40-79fe-4604-bacc-70311620780c.md) · *ft*
 - [The argument would-be reformers haven’t yet made on cash Isas](90e27f6f-a957-4b01-a89f-424bc0041ea3.md) · *ft*
 - [Russia says its forces have retaken key Kursk town of Sudzha](5eb0534f-b691-4e3c-bbf1-21632db6e504.md) · *ft*
 - [The hidden alpha of corporate websites](6774c20c-aadd-4b3b-b90c-088c1341aa81.md) · *alphaville* (markets, technology)
 - [Deliveroo turns first annual profit as it plots bigger grocery push](f90a24b1-e444-4083-8eff-c064acf403b2.md) · *technology*
+- [Doge’s ‘villain’ fantasy is wrong about public service](cd77da7e-6f45-4aa2-a8e6-b369fce31e56.md) · *ft*
+- [Is your bed wearing a skirt?](e78cf94b-05ad-432a-86d6-b65b50e31dea.md) · *ft*
 - [Tips from the top: Iré Hassan- Odukale’s favourite Lagos eateries](552a5bd6-4570-492d-aaff-7471d88aa004.md) · *ft*
 - [Europe must be stronger together](45083bd7-6bd4-4d54-826e-dcc5901c3962.md) · *ft*
 - [‘Gender numeracy gap’ is hitting women’s earnings power](97e84632-ede6-46ff-a930-c8a5108579ab.md) · *ft*
@@ -62,15 +71,19 @@
 - [Donald Trump threatens 200% tariffs on EU alcohol imports](b50fed35-576b-4814-8a1a-60031647fb16.md) · *ft*
 - [Taiwan’s president seeks to bring back military courts](e127fcd3-0a7e-4cdc-8b15-78df77d9abbc.md) · *ft*
 - [Black Bag film review — Michael Fassbender and Cate Blanchett spy suavely in hyper-polished thriller](08ff56c1-a7ea-4b65-94a1-c95a6c95aa32.md) · *ft*
+- [The Trump team administering economic shock therapy](7446591c-f47f-4cf3-97cf-c773c268babf.md) · *ft*
 - [Since Trump’s victory, SpaceX is either up 50% or little changed](14fa4216-a5e7-45ab-bbc6-f49123825bca.md) · *alphaville* (markets)
 - [It’s time for Europe’s deep tech companies to go big](942d37f4-9d34-47e7-86a1-6925cfbbf9f8.md) · *technology*
+- [Mallinckrodt and Endo to combine after emerging from bankruptcy linked to opioid crisis](86ad051e-94d3-4003-8f99-737dd7662400.md) · *ft*
 - [Belgium targets Huawei in EU corruption probe](b6a753f0-f6b1-4cad-a503-811f9801276b.md) · *ft*
 - [Andy Burnham pushes for £200mn in government funding for Old Trafford regeneration](e6feb530-3691-4bf0-825b-2b830786ef09.md) · *ft*
 - [Brussels proposes collective arms purchases for EU member states](29145854-13e8-42a6-b2e0-eeb786c8b55e.md) · *ft*
+- [‘Rent-a-chair’ salons create crisis for hairdressing bosses](2a5c5bc5-5b5a-4ae7-a967-4d162f7a8492.md) · *ft*
 - [Western unity is still on display in Bosnia — but for how long?](a2966bc5-fc46-42c5-b07a-381de62624eb.md) · *ft*
 - [Russian captain held by UK police for longer over North Sea crash](dc7ba3bf-906e-4b2f-a8a6-292b87c6a720.md) · *ft*
 - [Israel strikes Syrian capital in warning to new leader](8da936d0-15a1-4384-8894-ecead6f96920.md) · *ft*
 - [In Bhutan, bitcoin reserves are already common currency](c20f951a-f968-41af-915f-b448ad577618.md) · *markets* (lex)
+- [FT quiz: the week in news](4329b792-c661-49fd-9a93-be7f39b78a06.md) · *ft*
 - [Donald Trump urged to appoint special envoy to China](03febba9-0e1d-4698-ad76-b8b8c50055e7.md) · *ft*
 - [Staley subjected to ‘public humiliation’ over Epstein ties that threatened marriage, court hears](59ad3eed-eb04-489b-bf8d-938f25692095.md) · *ft*
 - [Donatella Versace steps down as creative director of namesake fashion house](a672dd8d-f654-4e28-b924-3c507b672cca.md) · *ft*
@@ -82,6 +95,8 @@
 - [Opus film review — John Malkovich turns mysterious pop star in hip horror](73991dc6-ea2b-4c71-8988-50d3f5d5216e.md) · *ft*
 - [Sister Midnight film review — singular and stylised story of Indian self-liberation](991c62b9-2d36-48cf-a8ca-20e8d85de40c.md) · *ft*
 - [Kill List: Hunted by Putin’s Spies — chilling documentary follows trail of persecution](5ac41c88-55de-4edb-b4ea-94d5474e0e7c.md) · *ft*
+- [Identifying and removing the UK’s growth blockers](0ad97797-6946-4a13-9fd3-70e93c591363.md) · *ft*
+- [Kering shares slump after Demna named Gucci creative director](10838d2d-6564-498a-8487-097c76f907e0.md) · *ft*
 - [Comcast-owned NBC agrees $3bn deal to broadcast Olympic Games beyond 2032](24d755a9-d4b7-4241-a7af-e608025c4e2e.md) · *ft*
 - [Central bankers vs robots](1cd36240-425a-4ba7-b660-de0ac707f626.md) · *alphaville* (technology)
 - [Wall Street’s S&P 500 tumbles into ‘correction’ on fresh Donald Trump tariff threats](86602382-6f6d-4d60-86f4-9558f8b75e22.md) · *equities*

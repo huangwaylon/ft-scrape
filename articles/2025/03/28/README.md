@@ -1,11 +1,12 @@
 # 2025-03-28
 
-97 articles · [March 2025](../README.md)
+121 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 18,011](3962829a-7a56-408a-bdac-44842bd94e84.md) · *ft*
 - [Australia’s Anthony Albanese calls May 3 election in battle for second term](299f2d4b-0bcc-46fd-9a4d-f90b02e44de6.md) · *ft*
 - [Letter: What a good addition to the magazine’s menu](34f5f969-dd9e-42eb-bf38-df289d435537.md) · *ft*
 - [Letter: What is unfair, indefensible and unsustainable](0844706e-683f-45db-8833-33a8f3e5d95d.md) · *ft*
+- [Letter: UK’s unique power market structure is ripe for reform](e5a01cb4-9368-4d74-bde1-f13adb4f6b58.md) · *ft*
 - [Letter: Justification for car levies is ‘a nonsense’ — on wheels!](1235dd56-288f-422b-af63-5347c77cdddb.md) · *ft*
 - [Donald Trump targets law firm WilmerHale in latest executive order](00b63a04-c78d-4a01-8aae-9550032ac0d8.md) · *ft*
 - [OBR halves UK growth forecast to 1%](58ae71f1-1df8-4f58-ba04-723c3e014eb5.md) · *ft*
@@ -17,9 +18,11 @@
 - [Letter: Making US shipbuilding great again is futile and costly exercise](2fca826a-83d2-4bf7-b122-e769283615dc.md) · *ft*
 - [Foreign investors wary of Turkey despite $25bn lira intervention](ffb003be-afd1-4070-aa22-eee2588af510.md) · *markets*
 - [China gives IPOs the green light](4ee33e7d-5da6-4953-8963-005da102038f.md) · *markets*
+- [Why Denmark’s Søstrene Grene is betting on the UK High Street](7a7dd31a-ecbe-4d5b-9dcb-c0cb80db772f.md) · *ft*
 - [Should I help my daughter pay for her son’s school fees?](77c7cf19-3abc-4dac-9d66-df71509837b9.md) · *ft*
 - [Blackstone buys stake in UK airports group for £235mn](0c6b8f06-288f-4c97-b08e-f42f7ba12ce9.md) · *markets*
 - [‘Worse than a tariff’: Canadians boycott American booze](adaa8ffe-349d-45d9-b976-fa8439828532.md) · *ft*
+- [Red card for Mexican team adds to Club World Cup’s teething troubles](7dd231ad-39a0-4203-82d2-bcf1c69e9369.md) · *ft*
 - [Why I want US shares to leap like Nureyev once more](796233e3-7811-48ea-ba40-79ff4707c400.md) · *equities*
 - [Hotori, London: Jay Rayner’s new favourite yakitori restaurant](f8303154-b83c-49cf-9aa5-ef0e4eb8cc99.md) · *ft*
 - [The Convoy — a survivor relives Rwanda’s genocide](82f2a2fd-1eb1-4299-a908-696ed2360bf6.md) · *ft*
@@ -32,20 +35,26 @@
 - [Singapore’s UOBAM set to enter Taiwan active ETF market](be549d56-5cdc-4a5f-a990-374e35c265b0.md) · *markets*
 - [EU set to limit Apple and Meta fines to avoid ire of Donald Trump](c3933e2f-787e-453b-82eb-a981ddd48a31.md) · *technology*
 - [Transcript: China gives IPOs the green light](524c7e90-383d-4fd6-91d0-b98f426403ea.md) · *ft*
+- [The Big Question: what will happen to office jobs in the age of AI?](427a0f91-ea70-4ad8-aa33-993680aa5e7d.md) · *technology*
 - [Gucci’s silk square gets an arty glow-up](1e8012d7-bbe2-4940-92b3-4c0b522c6547.md) · *ft*
+- [Against the grain: wood-effect furniture goes next-level](30b0afd9-f1fd-484c-be2a-557a02d6e9af.md) · *ft*
 - [How Europe can make it easier for start-ups to scale](21db8861-f56a-4846-8bf8-4d42f322f378.md) · *technology*
 - [Heathrow boss warns airlines risk having to pay £1bn for better power system](7b15905f-157d-4acf-99c3-fd18466f3285.md) · *ft*
+- [The M&A boom that wasn’t](e3f4b1bc-bd95-4780-8e7a-b9bdcbb25a1e.md) · *ft*
+- [Italy’s Giorgia Meloni rejects ‘childish’ choice between Trump and Europe](96d02345-1079-47d0-b208-1e80bcedf684.md) · *ft*
 - [The Trump plan for oil](c5a61c75-3ec4-45d6-aa83-e22604dedb61.md) · *gillian-tett*
 - [Active ETFs: a lifeline for Europe’s struggling asset managers?](6d694ab9-fd4a-48c3-9ae2-51396ec9d017.md) · *markets*
 - [JD Vance aims to be America’s antagonist](fc14658f-faaf-44f0-bd2a-216732316913.md) · *ft*
 - [China’s Xi Jinping tells top global CEOs to use their influence to defend trade](63c1ca09-9505-4086-9bbe-1b3642838605.md) · *ft*
 - [FTAV’s further reading](50e2f182-4f4e-4b6e-8e94-3bc430522f59.md) · *alphaville*
+- [Meloni pitches her alternative peacekeeping plan for Ukraine](53a73132-cf02-4561-b91f-c91f7ad52f13.md) · *ft*
 - [Tariff caution unlikely to keep Bank of Japan on hold for long](3adf78a3-82c4-4dd1-af05-c92be1e6fcd9.md) · *ft*
 - [Valuing CoreWeave](4b91918f-a8e0-4b02-a732-f98cd9689997.md) · *unhedged*
 - [Transcript: What does CoreWeave’s IPO say about the market?](7139e03b-6a29-41c0-938a-7eb41e4e168b.md) · *ft*
 - [British retail sales outstrip forecasts to rise 1% in February](d60399c9-0290-49e0-8389-1c294afe3d0b.md) · *ft*
 - [WHSmith name to vanish from UK high streets as it rebrands to TG Jones in £76mn deal](b3d022ba-8704-4cee-a1c8-8a168155ac29.md) · *ft*
 - [Powerful earthquake strikes central Myanmar](d2c4b833-366f-4eed-9100-b06ec39f6f4a.md) · *ft*
+- [EQT says Europe becoming ‘more attractive’ for infrastructure investments](d8e96b42-dadb-4d39-a6e4-abe855d39f90.md) · *markets*
 - [MobLand TV review — Tom Hardy is fixer to Pierce Brosnan’s crime boss in gangs-and-geezers thriller](f5111105-f019-4b64-bbbc-d909f7bb9e3b.md) · *ft*
 - [Nikola’s Trevor Milton pardoned by Donald Trump](bc59392e-ac59-47cf-9685-dbb79da55c6b.md) · *ft*
 - [BoJ summary of opinions shows broad support for further rate rises](82488736-15b5-4e78-a01f-4d04e2e236eb.md) · *ft*
@@ -59,10 +68,16 @@
 - [How sherry got chic again](a7e2accb-1daa-49fa-a74c-cd0d3ecf38ef.md) · *ft*
 - [Ask Green: Where do you go when you’re lonely?](33f011ec-83e0-49bb-a0d3-a2ea3e76cc26.md) · *ft*
 - [Israel scraps system protecting aid workers in Gaza, agencies say](da74e7a4-3d24-426a-b053-1bdb48a6f7a3.md) · *ft*
+- [Mexico slides towards recession amid Trump turmoil](e8488ad0-212e-445d-813a-eec2b6750216.md) · *ft*
 - [Taiwan accuses Chinese chipmakers of illegally poaching engineers](18c51b12-cb53-4ce8-a36e-a6caf274b618.md) · *technology*
+- [Word Circle Number 51](543b5686-a393-454c-b71d-f2a610e0e47f.md) · *ft*
 - [Binary Puzzle Number 51](3ad5dc85-8160-411e-9b01-109c4b6902e6.md) · *ft*
+- [FT Weekend Quiz: Han Kang, Cluedo and Nebraska](6b9bda59-caa9-410d-8b31-fa2302b28a49.md) · *ft*
 - [The inbetweeners: what to plant to span waning winter and surging spring](e1c59b3c-9b96-4933-ba63-1d06af201cb4.md) · *ft*
 - [Mini Crossword Number 51](8e0f58a7-3860-4d27-b097-9b72a25e16ad.md) · *ft*
+- [FT Weekend Quiz solutions](c67be1f1-8f51-4831-a558-29edc164a9f2.md) · *ft*
+- [A hard rain’s a-gonna fall: why are we ignoring the rising risk of surface water flooding?](ff3bb769-9339-4015-80bc-4a3ea446504e.md) · *ft*
+- [How the Bloomsbury set brought post-impressionism to Britain](0f1a6778-4291-441c-a8b9-88128fac6119.md) · *ft*
 - [ESG investors’ dilemma over bombs and bullets](f0bddcc0-2a99-4153-8510-613efc243d9d.md) · *markets*
 - [FT Weekend Magazine Crossword Number 735](ac38a3b4-8df1-4eb4-8804-62b67c1a7822.md) · *ft*
 - [‘It’s not the parents’ fault’: digital rights campaigner Beeban Kidron](aa55f073-c05c-458b-9a1f-d27bc64f7f5d.md) · *technology*
@@ -78,7 +93,12 @@
 - [Sympathy for the sovereign credit analyst](20683486-d437-4f27-bba0-a87b52cbe139.md) · *alphaville*
 - [Bernard Arnault’s son Frédéric switches roles amid family reshuffle at LVMH](3ae97d1b-59c7-4838-92ac-fd84039fb90c.md) · *ft*
 - [Top art galleries fined for money-laundering failures](97cfdeb8-929a-4b53-9281-9f01798b3b17.md) · *ft*
+- [Pam Tanowitz brings her gleeful new dance work to London’s Royal Opera House — review](9180fc10-66aa-4e06-8e40-d4dd37303ff7.md) · *ft*
+- [Sentencing Council rejects calls to abandon ‘two-tier’ justice guidelines](757139fc-bb63-4d88-82a2-8fd142f36da0.md) · *ft*
+- [Personal consumption data shows growing US inflation risk](126a1ad9-82df-4a7a-a41b-698081270151.md) · *ft*
+- [Riccardo Muti conducts an expansive Verdi Requiem at London’s Royal Festival Hall — review](e9acb140-620c-4592-9e37-8ee81dc6055f.md) · *ft*
 - [It’s finally time for joined-up European markets](527eed80-4052-4da7-8d03-7af5444f5033.md) · *lex*
+- [Anne Wojcicki, the floundering 23andMe’s eternal optimist](d81f36b9-0b16-48ba-a791-952717d09e02.md) · *ft*
 - [Aid’s grim counter-revolution will prove self-defeating](25190d08-d156-48f5-b0bd-d7a4be17c11e.md) · *ft*
 - [Galaxy Digital pays $200mn to settle luna crypto-trading probe](d433db80-b24f-490b-9b35-995827af3823.md) · *markets*
 - [FTAV’s Friday charts quiz](0df369f4-6a3a-4fe0-90f2-89a0fb378e96.md) · *alphaville*
@@ -91,11 +111,15 @@
 - [Directors’ Deals: Phoenix executive reduces stake](ddaf6d80-347e-4ef9-8bc2-24b299c4c301.md) · *ft*
 - [Stockpickers: DIY chains in need of repairs as they pin their hopes on tradespeople](61d21889-a0fd-48c3-9f57-62ead8cbc352.md) · *ft*
 - [The perils of capitulating to Donald Trump](e39a9ab2-7abf-43b6-b47f-c682ab083813.md) · *ft-view*
+- [Tariff-ying](b108d943-21e7-41cf-96bf-0b1b3d68818c.md) · *ft*
 - [Donald Trump says US must gain control of Greenland](d6954f86-9e82-4505-b1c3-151aa8c6057f.md) · *ft*
 - [Zelenskyy says Europeans agree to deepen intelligence ties with Kyiv](e361be6d-f7d0-431a-b935-ae7d598686ac.md) · *ft*
 - [British Steel’s Chinese owner pushed for £1bn state support for Scunthorpe plant](e4212f12-b53e-46f8-b41e-ee01d454a2f7.md) · *markets*
 - [Donald Trump and Mark Carney hold talks over US-Canada trade war tensions](b5b2ec75-c40e-497f-8db3-ba793f22505a.md) · *ft*
 - [Transcript: Doom, gloom and not much headroom — Spring Statement](017af330-78e2-4928-bff2-1d37dac27fa5.md) · *ft*
+- [‘Almost comical’: the Trump team’s first national security crisis](d2b37f08-2ca4-4a80-9a68-0821cbccbb6a.md) · *ft*
 - [Reeves’ drive for security leaves Labour beset by uncertainty](48b5e3cb-a7a7-4576-be2a-1ceeb5d2a904.md) · *ft*
+- [US regulator to investigate Disney over diversity initiatives](beac2c10-2d52-4418-a584-be58e8e832bf.md) · *ft*
 - [US tells European companies to comply with Donald Trump’s anti-diversity order](02ed56af-7595-4cb3-a138-f1b703ffde84.md) · *ft*
 - [Charlie Javice convicted of defrauding JPMorgan in sale of fintech start-up](50e36742-8d9b-4ef5-97d8-65ad349b7dec.md) · *markets*
+- [Elon Musk’s artificial intelligence group buys X for $45bn](74194702-29f0-407b-89a1-c5a4058d934e.md) · *technology*

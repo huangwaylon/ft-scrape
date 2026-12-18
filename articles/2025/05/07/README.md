@@ -1,21 +1,39 @@
 # 2025-05-07
 
-77 articles · [May 2025](../README.md)
+137 articles · [May 2025](../README.md)
 
+- [Letter: Fascinating and depressing](0133ff7c-ac7b-4e28-81a0-3c04e4abd114.md) · *ft*
+- [Letter: We would all be worse off without the dollar](856ecfec-42ae-4bcd-ac51-36c38f664a56.md) · *ft*
 - [Letter: It’s long been accepted that new lanes add to congestion](ee012aa1-e3e0-496d-8439-7694be182a0f.md) · *ft*
+- [Letter: Credit where credit’s due on scientific achievement](9fe6e4ff-0677-4019-8b50-ffb40a5ce4ab.md) · *ft*
+- [Letter: Huge prize awaits country that harnesses AI recruiting](d143f9d3-a344-4f4e-bca8-7e3d5db37d4f.md) · *ft*
 - [Correction: Berkshire Hathaway’s returns](96c657bc-0312-4fa6-8007-d9c854416edb.md) · *ft*
 - [Letter: Do Taiwanese have the will to withstand China’s invasion?](b2997434-4283-4777-9469-b2b85b3e2761.md) · *ft*
 - [Letter: US can rid the World Bank of the buzzwords it decries](5c3e14be-4bb3-4f43-aa71-ff6593e256fa.md) · *ft*
 - [Letter: Response to avian flu demands stronger global co-ordination](219fb93b-7ee8-4eb5-b0a2-2b2e386b1d41.md) · *ft*
+- [AI agents: from co-pilot to autopilot](3e862e23-6e2c-4670-a68c-e204379fe01f.md) · *technology*
+- [China cuts key interest rate to 1.4%](bf7cd471-3c63-445e-b121-fe4f2217f383.md) · *ft*
+- [Transcript: Will the real money pivot to Europe?](65229edc-def1-49d1-9e80-1a97a0f85794.md) · *ft*
 - [A rough start for German Chancellor Merz](340897f4-2699-4bd5-a3c4-cf399ed05759.md) · *ft*
+- [The FTC commissioner fired by Trump](92b922f9-5422-415f-a636-ad1589ba7248.md) · *ft*
 - [China sees global turmoil as opportunity to be ‘business friendly’, says Novartis chief](2ea238a9-5449-4dbf-aacb-2b800e396679.md) · *ft*
+- [The resilient coffee discovery that could save our morning brew](8b64f3b9-928c-4194-a805-51fa52a57699.md) · *markets*
+- [Bad Friend — the platonic female bonds as intense as romantic love](9f16351d-d58a-484e-b0fd-754bf82b4dbe.md) · *ft*
+- [DoorDash’s grab for Deliveroo puts brakes on London’s tech hopes](8b2526b9-3214-49c1-8491-8d43beab1345.md) · *technology*
 - [The new codes of smart-casual](0d08c641-b90d-40e6-90b8-866f1bcda7cd.md) · *ft*
+- [How Europe should respond to the erosion of the dollar’s status](5bc02699-3eda-465b-bd73-f5e8b9573ae8.md) · *markets*
+- [Xi and Putin are the greatest beneficiaries of Trump’s chaos](c5a1bc4e-462e-4e76-b0cb-5210c2e74efa.md) · *ft*
+- [Sandals for the office? Tread carefully](782bbbd0-d2eb-4f99-98e4-d264feb0c163.md) · *ft*
+- [Consumer watchdog calls for review of water bills in England and Wales](62867e06-7dc2-4ba3-a64a-d82ae0c56b98.md) · *ft*
 - [Israel eases block on exits from Gaza after Trump urges resettlement](ec39d5ae-0b5f-47ef-b7ef-6f928219a70c.md) · *ft*
+- [Black smoke signals no Vatican consensus on a new pope](9ac697c3-db60-473a-9b06-328916919ef3.md) · *ft*
+- [Would you buy a Picasso via an app?](66e116ee-995b-408f-bd90-4cd0e75194d6.md) · *ft*
 - [US companies plot $500bn share buyback spree](8361835c-6955-4ee3-80a1-8e7e19127e6c.md) · *equities*
 - [Mining chief calls for spending discipline as gold surges above $3,000](da7d1967-ec6f-468b-87da-6cc560d80a1b.md) · *markets*
 - [How dealmaking fever hit Italy’s banking sector](20962025-a142-4c13-ba97-24139da34967.md) · *ft*
 - [Poker Face season 2 review — Natasha Lyonne’s terrific amateur sleuth tries to crack herself](3232feea-b952-440f-a749-966dc7c41057.md) · *ft*
 - [UK looking at setting up youth mobility scheme with EU, minister says](d2d9afed-9fb1-4b21-90a4-fbfd5391c528.md) · *ft*
+- [Amazon’s Zoox to scale up robotaxi production for US expansion](a49cefe6-a9ec-4f3b-9b02-2b95fb3a27bf.md) · *technology*
 - [European companies sound alarm over strong euro](b0d7a4f6-7fdd-4c48-b125-73b914c51d69.md) · *markets*
 - [Broth stars: Pho Tài, a culinary gem in Paris](ed1dbafe-bde8-4745-923e-c8292053a766.md) · *ft*
 - [Buyout groups and VCs ready to play role in Europe’s rearmament](a414486d-ed45-4eac-b6c4-f966b2e12714.md) · *markets* (technology)
@@ -23,23 +41,42 @@
 - [Ackman pushes the envelope on creative executive pay](f0140a97-6fff-4d72-b288-926f4f4ba6b6.md) · *lex*
 - [Am I being too ‘Weird’ to predict what stocks will do next?](b76a2d07-92ae-4d32-b252-43e15d85eb34.md) · *ft*
 - [Can I dismiss my company accountant?](4f6fb4f7-150b-424a-a131-7302fd7835d5.md) · *ft*
+- [Blackstone sells Blackstone](a7a92d34-f5d0-464c-a6e5-2848e3ffa3c7.md) · *markets*
+- [A rough start for German Chancellor Merz](fbea19b1-a034-4e8b-87e8-aaac3f73225e.md) · *ft*
 - [How Hungary is using budget loopholes to claw back its frozen EU funds](911975c7-d40b-4c35-906f-20addb100468.md) · *ft*
 - [Transcript: The FTC commissioner fired by Trump](35040d9e-fd6f-406c-9286-9e5c785fd19f.md) · *ft*
 - [FTAV’s further reading](9a817bc5-9ba0-46a9-b237-8970fed2c3da.md) · *alphaville*
 - [Where will the US economy be at year end?](cd52a525-86f3-471f-9a83-850424315e86.md) · *unhedged*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](015eed01-7708-4bd0-a654-e77cd6320b70.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0b1c6350-c023-45bc-a3ad-e73123be2864.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0d38460f-2235-46a2-aa7b-d2696f0dc4b9.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0ebc22ac-ea47-41a2-962d-c6a47c12480f.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](27aca8f0-b58f-4e7f-8913-5bf955e8a00f.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](330e4151-616f-42d3-9e07-44445ca46f8d.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](5473d1e3-b968-4c53-bf06-ad85681df058.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](5a5ad46b-bcae-444a-9db2-d78c1001066e.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](5c67dd70-59fa-4372-a9a3-7b88ccbdaa04.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](609722f2-effb-4c91-aa1c-308c2e3e6110.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](60b79e01-4616-4232-b868-a45600fe9af0.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](77a27b57-439d-4239-be7b-a595c814b805.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](7a6ed093-e2c8-40b9-80c6-23f5d634a452.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](7f7738e7-c666-4952-a7fc-2131dcc908da.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](8cffb83d-ba08-43ab-a486-728c7b895efb.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](8e123001-d897-4419-bafe-6ae047832a89.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](a8ca7d32-8391-45b7-a01e-ffc28f90f539.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](b0277e32-0211-4714-8a27-b07de34495ad.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](b3308114-e9a2-464e-96aa-a89d356be716.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](b6429c96-c8b0-4b51-90c3-682aad392529.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](bc84fca0-813f-4dd2-893e-b6b37d91a58f.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](c3d7d05b-7a8a-4181-bbf0-c23a15fc92bd.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](c6ca5615-42d7-402a-b391-3de93f99ee43.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](d3382975-0df6-4d9c-94cf-f25da656728b.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](dc370fa2-a91c-463c-9214-6c950bbf6b7a.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](e637c95f-ba5f-4e55-8768-9be1c79afad9.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](e921981a-91c3-4bcf-9369-91fc32d6a845.md) · *ft*
+- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](f23766ed-094a-48d8-9c35-30ec31236513.md) · *ft*
 - [Novo Nordisk cuts forecasts after replica obesity drugs hit US take-up](05f66fc0-5438-48c1-87af-c6ca845e2564.md) · *ft*
+- [BMW chief predicts lower tariffs from July](f00c4b41-ca32-4586-8606-e14f644c2318.md) · *ft*
 - [Ørsted halts work on vast UK wind farm citing rising costs](7015e906-6415-4c35-a992-88f5f3e60e07.md) · *ft*
 - [Uniqlo to Temu: Japan’s shoppers make a generational shift](4027260f-07e7-4047-97d4-7f62d0217d78.md) · *lex*
 - [Labour’s electoral front frays as its historic support in Wales slumps](8c9e1659-7090-458b-b819-7e6c8de97830.md) · *ft*
@@ -47,17 +84,25 @@
 - [The coming Asian FX ‘avalanche’](03f6831d-d4f3-42f8-99f4-d40daa25cd5d.md) · *alphaville*
 - [Pandora to shift supply chains to mitigate tariffs, says CEO](8d685eb8-602c-4190-a8ee-f8ee686f7801.md) · *ft*
 - [Conservatives unveil plans to deport migrants who claim benefits](a26fc82f-958e-4d6c-a6f5-b4231b1b7acd.md) · *ft*
+- [Military briefing: How Indian might stacks up against Pakistan](9f1f4841-ed05-4ed1-9c71-e2cb9bb14f88.md) · *ft*
+- [MHA agrees €24mn deal for Baker Tilly’s Greece and Cyprus unit](3ed79bac-3199-4c4a-96d9-b7f927e94d66.md) · *ft*
 - [EU eyes tariffs on Boeing jets in retaliation plan](42458681-95c4-463e-866d-1c6968e61df6.md) · *ft*
 - [America, América — the history of a continental divide](330efe65-8d64-4e28-802a-da1ad362ccc4.md) · *ft*
+- [Why you should cheat on your boss](e3349ea5-50f7-447b-b466-750e038f706b.md) · *ft*
 - [Recipe: this slow-cooked beef with pickles is a DIY dinner party delight](2f6c0afa-4e52-48e6-99e1-7f8b1171fb3d.md) · *ft*
 - [Venezuelan dissidents escape to US in ‘epic operation’](8d97d379-f2a4-4ecf-a8bf-c67c017cc29e.md) · *ft*
 - [Foxconn strikes landmark deal to make cars for Mitsubishi Motors](6fc883fd-a3a3-4272-8a73-facf473cae0f.md) · *technology*
 - [OpenAI plans Stargate expansion outside US](060c08f6-e504-47cc-9309-80158a407046.md) · *technology*
+- [Disney plans first Middle East theme park in Abu Dhabi](145e22f0-60af-48a9-97ac-81a20e4adc9c.md) · *ft*
 - [Uber shares fall amid fears of slowing US consumer demand](4b109c1c-417b-45cf-bb5e-9e14cfdc828b.md) · *technology*
+- [What are Reform UK’s main policies?](c3b25079-f394-4a40-84af-2c11fa0f6338.md) · *ft*
 - [The Warren Buffett approach to climate change](71b1c9f9-8fc7-4577-b19e-8435013ff020.md) · *ft*
+- [Skye Gyngell on cancer, cooking and reclaiming her sense of taste](7b6fc7a1-0885-432f-8a4c-1a9190f2eec8.md) · *ft*
 - [Jesse Levinson of Amazon Zoox: ‘The public has less patience for robotaxi mistakes’](97609a14-8e16-4ee3-a7a0-810ff0be7d57.md) · *technology*
 - [Take no comfort from America’s Trump backlash](aef2dc1a-c8d1-4850-b59e-04758493cc09.md) · *ft*
+- [Spain’s PM Pedro Sánchez says blackout will not change his renewables bet](6b35b57d-d84f-4d79-b247-5c40da60cbe9.md) · *ft*
 - [Geely to take EV unit Zeekr private a year after New York float](b2e09049-addd-45cc-9ea5-043b115e7fc7.md) · *markets*
+- [UK football regulator stresses independence despite Labour donations](77461e77-40a6-4ab8-a804-a49c0a3c7e6d.md) · *ft*
 - [Barclays’ AGM disrupted by pro-Palestinian protesters](66ee5f27-89f2-45fb-85fa-3cce0759eec8.md) · *ft*
 - [UK regulator to dilute mortgage lending rules](b67ebebb-e118-4c8b-8c3d-b1fd4522ae32.md) · *markets*
 - [Are investors making another run at Hong Kong’s dollar peg?](3cb1c729-a5a5-4db0-81f9-e2a8560746d1.md) · *alphaville*
@@ -68,14 +113,29 @@
 - [France and Germany to set up joint security council](ff041474-2dd7-4556-ac2e-d01136fee8c2.md) · *ft*
 - [Stablecoins should be treated as currency](450195eb-9526-4b5e-afee-057065252b8a.md) · *markets*
 - [Jessie Buckley is hypnotised by Tim Crouch in remarkable play An Oak Tree — theatre review](101d2241-eebe-463c-8707-3fcb8ec3b360.md) · *ft*
+- [Raphael Navot’s barefoot luxury](9f5837bb-8053-480b-8491-191ec5a42289.md) · *ft*
 - [Trump’s sovereign wealth fund idea is born of envy rather than sense](f84185fd-8200-4b7f-ab4b-eb0c59f1ad9a.md) · *ft*
 - [How to get yourself ‘unstuck’ at work](f331a2a8-1d45-471c-8c1d-9ae424ffead9.md) · *ft*
+- [UK and EU split over youth mobility deal, negotiating document shows](f2a5e12f-0599-4f7d-a3ec-6db7050df2a0.md) · *ft*
 - [Averting a spiral of escalation between India and Pakistan](5098c79c-3b7f-4105-b229-5d137c898f0f.md) · *ft-view*
+- [UK set to limit permanent residency for some migrants](afa1aee7-1f21-4c3a-b32e-54fcb5b1ede7.md) · *ft*
 - [Poland cuts interest rates by half a point ahead of presidential vote](f68a575d-abb1-44ec-8463-9f5672c793ce.md) · *ft*
 - [Alphabet shares slide as Apple seeks AI alternatives to Google search](daaf1fe5-615d-4f52-90c4-18aac6d542e5.md) · *technology*
+- [Why Pakistan can’t afford another conflict with India](bccc3ed4-c456-401b-8964-f4044ea7dcbe.md) · *ft*
 - [Federal Reserve warns of rising economic risks as it holds rates steady](a62ab13a-8e2e-4826-9cb3-b49b07643ad4.md) · *ft*
+- [Federal Reserve holds rates, warning of risks to inflation and unemployment](ff6825cd-7890-48d9-a450-b9b6f72dbc76.md) · *ft*
+- [US to upgrade safety equipment at Newark airport after outage](b493037c-74f9-4526-8856-60fa18fb894c.md) · *ft*
+- [Millennium in talks with Goldman’s Petershill Partners about stake sale](49b2d497-fce9-42de-89cb-5082e61edd4a.md) · *markets*
 - [Iranian terror suspects ‘targeted Israeli embassy in London’](d22733a4-979d-4324-89b0-607b6485efac.md) · *ft*
+- [US wants UK military to focus more on Europe and away from Asia](21dffaa9-e73b-44f0-be3b-acb6d0d35ced.md) · *ft*
+- [‘Woodoku’ maker Tripledot buys AppLovin’s mobile gaming business for $800mn](065a2712-8f79-4b0c-9aa3-eff9276d316e.md) · *technology*
+- [US scraps Biden-era rule that aimed to limit exports of AI chips](bb8846e0-4506-433f-86a3-4877ad63fc32.md) · *technology*
 - [Denmark summons US ambassador over Greenland espionage report](a90f5f26-d361-41cc-a22c-d475363b3ef6.md) · *ft*
+- [California sues Trump administration over blocked funds for EV charging](bab91e2e-479a-4343-ae86-3d8ef1390680.md) · *ft*
+- [FirstFT: Pimco warns investors are underestimating Trump’s resolve on trade](2355a2ff-fbbd-46ec-98b1-8cf4976f8fa7.md) · *ft*
 - [British chip designer Arm latest to be hit by Trump tariff uncertainty](fdb712b3-ca3a-4df2-a14e-38821d90e546.md) · *technology*
 - [FT Crossword: Number 18,048](295d6455-1532-4ad6-8ddd-1fa28c3aeb1e.md) · *ft*
 - [UK government on course to breach its fiscal rules, says think-tank](f445988b-8d50-44e1-95a0-4e401ba9212a.md) · *ft*
+- [Iberdrola secures £600mn loan from UK state fund to upgrade power grid](6d2fa4da-7802-43ec-86f2-4140d65d5611.md) · *ft*
+- [Moving NHS ‘from analogue to digital’ will cost £21bn, think-tank says](81a9fcfe-dae9-4145-948f-4638670a598e.md) · *technology*
+- [Joseph Nye, who coined the term ‘soft power’, dies aged 88](f78aab9d-9cb0-4194-a9a3-b6d545dfc725.md) · *ft*

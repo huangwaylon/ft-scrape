@@ -1,13 +1,54 @@
 # 2025-07-17
 
-9 articles · [July 2025](../README.md)
+50 articles · [July 2025](../README.md)
 
+- [Letter: A quote that sums up the madness of bitcoin craze](2589b651-638b-4f35-b225-868aeb50a84f.md) · *ft*
+- [Letter: Paper is safer when it comes to people’s security](85beb314-ab58-4f4b-b414-e100fb53e6f1.md) · *ft*
+- [China’s Belt and Road investment and construction activity hits record](a2635ba1-198e-4014-8030-7e420edf34be.md) · *ft*
+- [US justice department fires Jeffrey Epstein prosecutor Maurene Comey](4b7df52a-96a1-45c2-85a2-9bda4a4e3e8e.md) · *ft*
+- [US investment banking is so back](c1471ce7-0538-4cab-8c3d-3edfec8a8055.md) · *markets*
+- [The Wah Wah rocked Jimi Hendrix’s world](b95dc8fa-6a5a-428d-bf6e-c261dcf6da8b.md) · *technology*
+- [12 of the best open-top cars for summer](ef6d659b-f56a-4f19-a649-03973ddce3b4.md) · *ft*
+- [Nordstrom’s head of personal shopping knows what VICs want](82bf07a9-ef23-4931-a064-d4d461bb64e1.md) · *ft*
+- [‘It’s a mess’: carmakers face weeks of uncertainty over EV subsidy scheme](1acc5190-ad98-4ca7-8e40-b7492664ec23.md) · *ft*
+- [Brussels should not be shocked by Trump being Trump](2b92837a-0481-40b5-bf06-df54e67a2ed3.md) · *ft*
+- [Volodymyr Zelenskyy accused of authoritarian slide after anti-corruption raids](22f4d5a9-cb23-45c3-b585-02b418a22619.md) · *ft*
+- [Donald Trump’s escalating attacks on Federal Reserve unnerve investors](7f2aeb4e-f0cc-48f8-a973-c640b5cc5324.md) · *ft*
+- [The next Millennium’s slow start](aa609c4a-08a4-49a1-a211-52482eb52902.md) · *ft*
+- [Cubby holes, cabinets and curtains: a clever Victorian terrace renovation](1f1d21e1-14e3-4852-9a5a-786fe7cb92da.md) · *ft*
+- [The fight to revive Europe’s shrinking rural areas](f77b258f-1084-4bd1-bd99-cb07c721e3ee.md) · *ft*
+- [Why the EU’s chaotic budget proposal doesn’t add up](0db7c91f-aed9-415f-abdd-12b122c3c1b2.md) · *ft*
 - [Down in one: how private equity swallowed the BrewDog Unicorn](5da2dc2e-8791-421a-bf60-0de83de6d961.md) · *alphaville*
 - [The bitcoin rally](cf2a71bf-aa20-4f33-a54a-9fa5b4edb9ea.md) · *unhedged*
 - [FTAV’s further reading](fa78c45b-7e1b-4fd3-8afc-aa7da0749955.md) · *alphaville*
+- [EasyJet warns of dent to profits from strikes and higher fuel costs](f78c0a7a-12b0-4698-83e4-7647ff09dd31.md) · *ft*
+- [Record Japanese M&A streak powers on with $1bn Mitsubishi salmon catch](905d9c60-0444-4a2d-8f2e-912dd702a49a.md) · *ft*
+- [Non-dom tax take jumped £100mn in 2023-24 despite falling numbers](869f42c3-50e8-4928-a747-6cd90d93f07d.md) · *ft*
+- [How to cook with seaweed](105cde2d-7f29-4fa6-8275-19f627a78982.md) · *ft*
+- [Trade and wealth tax myth-busting](7ec2c02f-d304-419d-ad12-f1fcfcce86a0.md) · *ft*
+- [Erdoğan’s crackdown is destroying Turkish democracy](859bcd3e-d37d-4eb6-ad59-2f63c8cfe24f.md) · *ft*
+- [Will Trump’s new tax law raise US power bills?](43174fe8-a875-4b19-bd78-77e4b6081fb0.md) · *markets*
 - [Broadband’s tiny barbarians gather at BT’s gate](d815fd46-44fe-4b92-bc24-9eb468718b59.md) · *lex*
+- [Trump’s Fed pantomime is not amusing investors](4dbdce3d-50af-482b-b2be-e241251b2f72.md) · *markets*
+- [Uber agrees multibillion-dollar deal with Lucid for electric robotaxi fleet](42186c85-dcde-469d-8ef3-58152be95d9c.md) · *technology*
 - [Public markets ‘under threat’ from listings slump, exchange bosses warn](a802cb30-abc8-4d1f-8ade-471e6bc2d0d0.md) · *equities*
 - [The US is NOT an emerging market](a9a9dd1e-36cf-4e2e-81d0-05c64a01871f.md) · *alphaville*
+- [Donald Trump flip-flops on whether to fire Fed chair Jay Powell](d163613e-12a7-40b3-8b2f-c802743f994f.md) · *martin-wolf*
+- [GE Aerospace lifts outlook on easing US tariff tensions with China](de26794d-4a5b-44e1-9482-e55afed442d0.md) · *ft*
+- [Disinformation warriors are ‘grooming’ chatbots](27125679-ddee-4949-9e03-33c44dcdbca0.md) · *technology*
+- [A new cold war with China won’t help the US](b324ad8a-a912-4822-b054-f95a8effe74b.md) · *ft*
+- [Meta board settles Delaware case over multibillion-dollar cost of data breaches](6d10a987-3b1e-4095-90e2-bd23b1786bad.md) · *technology*
+- [FT quiz: the week in news](ce86223a-a01b-43d0-92c2-c7c3ad5a73f9.md) · *ft*
+- [The Ballad of Suzanne Césaire film review — musical tribute to a Martiniquais surrealist](95bcad65-67db-4d02-9eb4-f99efe01bd6f.md) · *ft*
+- [Retailers brace for new recycling scheme](a46f71d9-66a2-4a6e-b70c-5452def221b2.md) · *ft*
+- [Stan and Gus — art, scandal and the making of the Gilded Age](1cc61058-b990-4f63-a5d8-75334817162a.md) · *ft*
+- [India air authority warns against speculation on Air India crash cause](690674fe-e8ad-4f1d-bfd4-d26549ffc7a9.md) · *ft*
 - [ICE’s child catching in charts](d8a2071c-b106-4458-bb41-6e654c679218.md) · *alphaville*
 - [Japan’s troubling fiscal laxity](276e828f-28b2-4045-8bac-f1460bec7f51.md) · *ft-view*
 - [Kenvue drama shows not all spin-offs are created equal](0ef9096d-dcf4-43f8-9e03-d25ed495ebc7.md) · *lex*
+- [Labour suspends Diane Abbott a second time as Starmer purge fails to quell unrest](f0eed993-cb88-470e-a7f7-c8e5172c9ffe.md) · *ft*
+- [AI start-up Perplexity’s valuation tops $18bn months after latest funding round](4e05a5c5-84ad-4f8a-991a-d7f3842de76d.md) · *technology*
+- [Netflix says weak dollar and strong subscriber growth will boost revenue](4482ec3f-edf4-4446-a126-1a67defa36da.md) · *technology*
+- [US Congress passes landmark bill to regulate stablecoins](4c41e6e8-374c-4b1a-ac7f-88c245fb18c8.md) · *markets*
+- [Donald Trump set to open US retirement market to crypto investments](07906211-5ab8-4917-bcad-5397c0bc3170.md) · *markets*
+- [Correction: HMN Tech](80535a55-7412-4de8-b761-1336223ec66a.md) · *ft*

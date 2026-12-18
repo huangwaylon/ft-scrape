@@ -1,15 +1,90 @@
 # 2025-07-10
 
-11 articles · [July 2025](../README.md)
+86 articles · [July 2025](../README.md)
 
+- [Letter: To the manor born](f335950f-1b23-440b-9a33-32223ff7b24c.md) · *ft*
+- [Letter: Gaza work was disavowed and partners exited](8e7613f4-b420-45e1-ad94-7edd5b8db6e7.md) · *ft*
+- [Proposal to remove juries to prevent system collapse](bbe55e4c-d18d-41fd-969b-a49767b6b034.md) · *ft*
+- [Letter: Reeves should prepare for Budget flexibility limits](5bd8a1ac-6419-4db7-b552-e8ecb535ed27.md) · *ft*
+- [Seoul’s property boom and US tariffs put Korean central bank in a bind](11e262f0-5461-40d3-951f-933b211c40d7.md) · *ft*
+- [Saving England’s country houses needs innovative approaches](754f1286-f86c-4258-9279-6ba0285d31bd.md) · *ft*
+- [Putin steps up summer offensive against Ukraine](782b81f6-8d05-4e54-aee9-c2c09e172ac2.md) · *ft*
+- [Global copper market weighs Trump tariff threat](b0d059c9-bd03-4e25-9377-a4713da1d9c9.md) · *markets*
+- [An Apollo-backed insurer is coming for the UK’s pensions](ab7a5547-8175-438f-b81d-e2aaf5a3fd24.md) · *markets*
+- [Among Friends — a betrayal beyond repair](72a397b6-a73f-439b-a581-ee5083c196d0.md) · *ft*
+- [Amazon weighs further investment in Anthropic to deepen AI alliance](3e569928-dc0e-4baa-80c3-b51d24facb23.md) · *technology*
+- [What makes a great party?](c658f5d9-ba0b-420b-bb6c-921686785a63.md) · *ft*
+- [Moët Hennessy sexual harassment case shines light on company’s culture](2411725d-383f-4832-bfc6-c33c730290e8.md) · *ft*
+- [TALA founder: ‘We weren’t going to make payroll — so I sold my car’](a7eb0602-5dfa-4367-a585-d32422225916.md) · *ft*
+- [Too Much TV review — Lena Dunham makes her small-screen comeback with sharp millennial satire](d0d76b61-4002-4f5a-b8aa-99a40de3f9e3.md) · *ft*
+- [The UK should press ahead with the inevitable on tax](cbfe1429-de80-4677-bc58-e6d470328ee9.md) · *markets*
+- [Grant Thornton US and UK compete for German sister firm](39924937-d6f7-4f93-8b0e-0594f9f706f0.md) · *ft*
+- [The law of unintended consequences strikes again](e05880c5-244d-4073-97c4-cf2ce01a5b1f.md) · *ft*
+- [Pac-Man returns as a devourer of corpses](37c9c85c-d091-4e5c-9896-e3bb0268fc05.md) · *technology*
+- [Can the Fed stay independent under Trump?](3b525be4-e83b-4bea-b206-c3afe1c8e57c.md) · *ft*
+- [Emily Kam Kngwarray at Tate Modern — Aboriginal stories in explosive colour](41901155-5221-4941-8269-e4e8d6bc982a.md) · *ft*
+- [Golfing hero Rory McIlroy shines a spotlight on the glens, beaches and fairways of his home](b047ea46-6d47-4cd2-8b85-f7dffeaa8031.md) · *ft*
 - [Octopus Energy’s software spin-off is an idea with legs](f3b038b8-16fc-4193-9843-3c962bf24c1e.md) · *lex*
+- [Carmakers and shipowners say Donald Trump’s port fees will hurt US consumers](0a7d09b6-b08b-49ae-a41a-d734bd508efa.md) · *ft*
+- [Reeves asks FCA head of communications to review Treasury media operation](c8670a47-3f64-4d4a-a6c5-97205d42cb2a.md) · *ft*
+- [Trump’s ‘intelligent’ copper tariffs will ‘wake people up’, says mining billionaire](bcd9b72d-4ebb-4d07-b20e-3a2e2c014f41.md) · *markets*
+- [Indonesia says EU deforestation law is still unworkable](65a2141a-29a9-437e-bfbc-b2c59b50143f.md) · *ft*
+- [US utilities plot big rise in electricity rates as data centre demand booms](c5f20c78-7931-492f-9153-675f3046e245.md) · *technology*
+- [Trump’s tariff shambles is a helpful warning to the world](d7509e0a-3348-4150-9633-3e996d836d7c.md) · *ft*
+- [Memo from Paris: Simon Kuper takes a dip in the Seine](f93fa951-420b-46f6-b996-e804d7823612.md) · *ft*
+- [Europe just years away from uncrewed fighter jets, says defence start-up Helsing](71001435-4fd8-49f0-b9ed-bf3a9d48afbc.md) · *technology*
+- [Transcript: Global copper market weighs Trump tariff threat](9c7820e8-37b2-4c46-a06a-d588eba4777b.md) · *ft*
+- [The UK’s Apollo-backed insurance juggernaut](7d0fdea8-cf34-41d5-a14b-05db22f226a5.md) · *markets*
+- [The UK labour market, creaking or cracking?](786d24ce-80e0-42b5-a6b5-dd9eb55ce01d.md) · *ft*
 - [Pension funds 💔 gilts](261fa8ce-47a8-4180-870e-82331b61d03a.md) · *alphaville*
 - [FTAV’s further reading](44901f56-0437-4bbe-a835-0f666adf5870.md) · *alphaville*
+- [Europe confronts Ukraine’s cash crunch at Meloni’s summit for Kyiv](ced1f847-a97c-415b-8cb7-351962bfe131.md) · *ft*
 - [Tokenised money market funds: pseudo-money](69d52ea5-5cbc-454c-a3ef-82f68dcf17ad.md) · *unhedged*
+- [Trafigura-owned biodiesel plant to close in new blow to UK industry](af37fdc6-b241-4ceb-9f75-4157484b7e63.md) · *markets*
+- [WPP hires Microsoft executive Cindy Rose as new chief](156c0d11-9176-4f52-84b4-dd23b2d6a44a.md) · *ft*
+- [UK abandons zonal pricing plan for electricity](765a2e1e-fcf1-4221-b975-321357c4949b.md) · *ft*
+- [Russian missiles and drones pound Ukrainian capital ahead of Rome summit](ee34055d-ee20-410f-9cdd-08b69496417e.md) · *technology*
+- [Jake Berry’s defection signals Tory party is in deep trouble](1d92a45b-9546-46c5-bc5e-d751e722d3c4.md) · *ft*
+- [Deloitte and Azets probed over audits of collapsed UK fintech Stenn](7d981aac-e1aa-4a92-b71a-f544b3c007bc.md) · *ft*
+- [Keir Starmer and Emmanuel Macron announce migrant returns deal](faf8cb56-1223-4199-9b31-f7669124ee0b.md) · *ft*
+- [Royal Mail cuts Saturday deliveries following service shake-up](3404511e-cedc-4aab-8862-35ee76d26f34.md) · *ft*
+- [ITV and Disney strike deal to stream hit shows on each other’s platforms](97a2dea6-4639-45c1-8499-aa3eed935413.md) · *technology*
+- [Chocolate giant Barry Callebaut cuts outlook again on ‘unprecedented’ cocoa volatility](ccc267dc-f257-4528-a0d3-2efb76215213.md) · *markets*
+- [Coffee prices climb after Donald Trump threatens 50% tariffs on Brazil](67de783b-a721-406f-91a0-2d13d869980c.md) · *markets*
+- [Iran poses ‘persistent’ threat to UK, warns intelligence committee](b34c1679-5c4d-4be6-9625-f682f5ab7d70.md) · *ft*
 - [Saylor’s latest strategy for Strategy: selling new shares to pay dividends](90ea0fdc-97b4-4453-ac1d-bffd290fecd8.md) · *alphaville*
+- [Delta Air Lines shares jump as demand for flights rebounds](bd7f4a85-9ae2-40ea-98d6-19d94bf91135.md) · *ft*
+- [Wet Leg embrace love and lust on Moisturizer — album review](24e87c0f-3ae9-42f4-b3c9-12cc871a8c18.md) · *ft*
+- [The US throws a lifeline to the green hydrogen industry — will it be enough?](58e87bbf-45cc-430d-a2ca-c424a21a99b8.md) · *markets*
+- [Britain is living beyond its means](adfd7fe4-d06e-40e3-a26c-a80828dc2fb4.md) · *ft*
+- [Girl from the North Country theatre review — Bob Dylan musical is older but still forlornly beautiful](4d568754-b95d-4a21-9d1b-f2c8604b17f6.md) · *ft*
+- [PageGroup flags recovery in US jobs market](b20222d0-dc6d-4d3b-8ff7-1f03fcafd70c.md) · *ft*
 - [Market volatility recedes as investors brush off Donald Trump’s tariff threats](5af6b3eb-1508-4073-bf9c-b60066d0dfc9.md) · *equities*
+- [‘Vibe managers’ have yet to find their groove](c26555d4-e2c5-4dd1-af44-6a3ed47754fb.md) · *technology*
+- [Till the Stars Come Down theatre review — a sweary, soapy state-of-the-nation hit](c75e22dd-823b-4f7f-b56e-fc3d9059bc00.md) · *ft*
+- [Corporate winners and losers of the ‘big beautiful bill’](e9fad68f-afd6-45c7-9d42-8c2b0932e2f6.md) · *martin-wolf*
+- [EU pushes ahead with AI code of practice](32a3c83d-64ed-4c83-a5d3-a6cd89b087ba.md) · *technology*
+- [World Food Programme reviews partnership with BCG over Gaza work](b0c8b498-2373-48d7-aab1-617135376f39.md) · *ft*
+- [Quinn Emanuel files suit over unpaid $30mn fee after winning merger fight](896165b0-4fd0-4ddd-b1ac-bda0b06305bc.md) · *ft*
+- [Apocalypse in the Tropics film review — how Bolsonaro gained and lost power](52162b75-6ff8-48e7-a9ed-4d239b1cc9be.md) · *ft*
+- [Pavements film review — a parallel dimension opens up in richly inventive rock-doc](c7cc424d-904d-4fa2-be8c-cb27206ce7c1.md) · *ft*
+- [Modì, Three Days on the Wing of Madness film review — Johnny Depp revels in a life of art and drunken boorishness](5aab8b94-25b5-4daa-8f49-ac120e7d9d99.md) · *ft*
 - [Robinhood: a bold story with a fairytale valuation](3b2c214c-3a9d-4c83-9708-73ea20f45b60.md) · *lex*
 - [Can Ferrero bring out the tiger in Kellogg’s?](397f093f-9837-4478-b461-2d2c94035b23.md) · *lex*
+- [FT quiz: the week in news](e537ac43-77f5-487c-bc51-77e77052db72.md) · *ft*
+- [Jamie Dimon tells Europe: ‘You’re losing’](cccbe89e-449d-4428-8704-be98351b716c.md) · *markets*
+- [Russia is digging in for the long haul in Ukraine](132a312d-b5cd-4e74-9b82-3545ff574176.md) · *ft*
+- [UK-France migration deal fails to address root causes, UN migration chief warns](ff15fe6b-4fb2-47a7-b726-8de1c69abf3e.md) · *ft*
 - [Trading firms Virtu and Citadel Securities clash over new options exchange](15295fd0-7f9b-4a7e-bc41-67fb35147fc6.md) · *equities*
+- [Companies to gain right to negotiate cheaper office rents in England](02897c7e-8fc3-47a3-b644-8e93d85b534d.md) · *ft*
 - [Defence drives a Franco-British rapprochement](bc639fc1-722d-4f47-aa1f-6435f2a812a9.md) · *ft-view*
+- [Climate change poses growing threat to UK economy, says BoE official](947fd05f-5fbb-40d1-b341-c641d438cbe4.md) · *ft*
+- [US judge blocks Donald Trump’s order limiting birthright citizenship](446cc613-ee85-4cc8-80f9-7d169c7016a7.md) · *ft*
+- [At couture week, a taste for the strange and macabre](a90a3ddb-8538-44e3-9fa5-6e80e71057bc.md) · *ft*
+- [Pentagon strikes investment deal with US critical minerals producer](6693da6f-7cb7-4c74-8c4f-45b1bf533cbe.md) · *markets*
 - [Citadel Securities buys Morgan Stanley’s electronic options market making unit](abdff835-a072-4ee2-904a-1f8d1e9075ea.md) · *equities*
+- [Two top BCG executives stripped of leadership roles over Gaza project](6ffdd9ae-4a1b-4b41-a812-41ab55c05daa.md) · *ft*
+- [FirstFT: White House opens new front of attack on Fed chief Jay Powell](8c9d5079-bef8-450e-937b-7d672ccbd525.md) · *gillian-tett*
+- [Heat alert issued as temperatures hit 33C](e19c395f-db30-4fd5-a507-23dec652a137.md) · *ft*
+- [Heathrow seeks rise in landing charges to fund £10bn expansion](2ee6ad8e-5c76-43e1-86e7-65d73ad2288d.md) · *ft*
+- [UK F-35 jet fleet dogged by delays and staff shortages, watchdog says](1a8fe077-ec6b-4db4-9462-0bc73736b1da.md) · *ft*

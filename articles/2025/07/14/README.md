@@ -1,14 +1,64 @@
 # 2025-07-14
 
-10 articles · [July 2025](../README.md)
+60 articles · [July 2025](../README.md)
 
+- [Letter: Monzo fine exposes fintech compliance gaps](9fb9b6a2-79a9-41d7-9007-20df40562ae8.md) · *ft*
+- [Letter: Graduates struggle as old networks thrive in Russia](c0d40ee0-7392-4b47-ad9c-a70061917c80.md) · *ft*
+- [Letter: We have been weaving tales about tapestries](fbe0a9ec-a46f-4521-a868-04c8a4bfc34d.md) · *ft*
+- [Letter: Psychiatric medicines need urgent development](dcb32083-97c3-4a53-adbc-cf722374cf61.md) · *ft*
+- [Letter: Race for critical minerals sparks call for new materials agency](e09ed1e0-92cf-433f-b0be-925f1f30ee5a.md) · *ft*
+- [Taiwan’s central bank tells foreign investors to stop violating capital controls](d1155857-5e05-4797-b617-aa838f3778fb.md) · *markets*
+- [Tate director Maria Balshaw: ‘If we weren’t criticised, we wouldn’t be doing our job’](b2937e25-999d-48a6-be79-e038a1724c1a.md) · *ft*
+- [US investment banking expected to stay in the doldrums](0496f10d-9cbf-4671-9532-55a2d9eb9e39.md) · *ft*
+- [Cuts in western aid deadlier for Africa than Covid, Wellcome warns](79f2f00a-a692-4248-a319-8833265af34c.md) · *ft*
+- [Inside Gaza’s ‘death traps’](6c74d86c-330f-4184-9e15-6de4debe0f75.md) · *ft*
+- [London’s best restaurant wine lists: an insider’s top five](41a4cf9b-5d71-4daa-873b-a9b8c1381e59.md) · *ft*
+- [Hot property: five homes in Perugia province, Umbria](01745911-6a67-4808-a2a5-0b2802e809a8.md) · *ft*
+- [Can you really get a great suit for under £1k?](da8c7a43-2337-4626-b546-2e4d5b3a3ea9.md) · *ft*
+- [Investment banking set to extend worst run in over a decade](dd9a7e83-5a3e-45b3-b2af-8b2a124474c6.md) · *markets*
+- [French telcos explore carve-up of Patrick Drahi’s SFR](37182a9a-4409-4a6b-9b63-e5316dd55446.md) · *ft*
+- [Flesh and Code podcast review — curious story of an intimate affair with a chatbot](dc6670d3-f568-433d-a77d-bf07c18c7ca3.md) · *ft*
+- [Reform UK’s ‘Doge’ unit battles councils for access to sensitive data](201924c2-900a-4b95-b8ce-38b5234133ba.md) · *ft*
+- [Meta trial becomes test of board culpability over corporate scandals](19a5187f-1026-4559-a5bd-a04e1e255973.md) · *technology*
+- [Transcript: US investment banking expected to stay in the doldrums](623537d1-aa1a-4f6e-9f88-b31c2d6a3e66.md) · *ft*
+- [Keep calm and carry on as Brussels sidesteps Trump’s tariff threat](59f3dd0a-87f1-498e-93ea-4819c4a5bbbe.md) · *ft*
+- [Transcript: What Trump’s tariffs deadline has (not) achieved. With Dmitry Grozoubinski](8ba1e4fc-fb1b-49df-bc92-feda5e0a398e.md) · *ft*
 - [Trump soaks the rich](c3049a30-2f89-422d-8919-61152326088c.md) · *alphaville*
 - [Lessons from the Kraft-Heinz cul-de-sac](727cc4a8-cbb5-470e-83ed-e005289d1f13.md) · *unhedged*
+- [Pensioners versus the new ‘masters of the universe’](fb16e9d5-0782-46fa-a11b-d6ec06ce4d22.md) · *markets*
+- [Donald Trump says US will send Patriot missiles to Ukraine](c4496a98-8de9-4cd0-ab19-0daae0772193.md) · *ft*
 - [European stocks dip after Donald Trump’s tariff threat](7811a2f7-17e3-4289-b56d-82f91fc30f65.md) · *equities*
 - [FTAV’s further reading](8a7117e9-5ed9-4a49-8ebe-dd548a1bfd5e.md) · *alphaville*
+- [Send debate is paved with good intentions](3551df79-0677-4834-b79f-5ac72ed4ecf4.md) · *ft*
+- [EU warns of ‘big gap’ in trade talks after Trump’s 30% tariff threat](2a1522b3-e515-488b-874a-e1d7eb8d9ecc.md) · *ft*
+- [Lagos is surrounded by water — so where are all the beaches?](9c7fda56-ed84-47cc-b141-76b636709190.md) · *ft*
+- [LVMH’s Loro Piana placed under court administration over alleged worker exploitation](e9970f24-8e0e-4cd6-a35d-eb13c9b8f657.md) · *ft*
 - [Warren Buffett comes out on top from Kraft Heinz flop](ac09c4fa-7454-4feb-831b-6735a3977b2d.md) · *lex*
+- [A Trumpian offer you can only refuse](21ad6900-546c-420e-a181-3454d0e8f3c0.md) · *ft*
+- [Thames Water announces hosepipe ban for parts of southern England](7ac87463-cb50-4247-8066-e03606a0918c.md) · *ft*
+- [Ukraine hits back after top agent assassinated in Kyiv](1903dd18-fb53-469c-8754-0d82aa08cde8.md) · *ft*
+- [The resurrection of the London-Paris-Berlin triangle](fb29477b-6212-4974-963f-530e96491a29.md) · *ft*
+- [Wizz Air shelves Abu Dhabi hub plans to focus on central and eastern Europe](16262bcc-2688-468e-87e2-a10ca2ff7be7.md) · *ft*
+- [Muhammadu Buhari, former Nigerian president, 1942-2025](0919978c-dd91-4037-a6d7-ff11e8f2f5d8.md) · *ft*
+- [Volodymyr Zelenskyy nominates new Ukraine PM in major reshuffle](c235963a-aa3f-4d93-8d75-9bdcc6df69e0.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](14ce3564-2265-45c4-86a1-f71cb4bd03e2.md) · *alphaville*
+- [How to trade the BBB](cf54557f-9d8c-4fe7-bc12-a478e8a2a626.md) · *ft*
+- [Saudi Arabia to boost renewable energy with $8bn investment](4bb56e48-7385-4566-8e73-a863c3f5a63b.md) · *markets*
 - [How large are global financial assets?](80c7ff6c-0692-47ec-ab70-5a323a376788.md) · *alphaville*
+- [Grayscale files for IPO as Trump administration emboldens crypto groups](e0a0667c-dd4d-48cd-852a-fe616f4860fc.md) · *markets*
+- [US threatens Russia with ‘severe’ tariffs and sanctions over war in Ukraine](05009e09-cadc-41ce-b9e6-d53d6e33c5ec.md) · *technology*
+- [Human TV review — aeon-spanning documentary traces our evolutionary journey](b56d6f00-985b-4e11-bd5d-f43772100dcf.md) · *ft*
 - [Tokenised stocks may not be for everyone, but they are for anyone](b7381ab8-2596-4036-b2e4-741c3375cf10.md) · *alphaville*
+- [Israel launches new round of strikes on Syria after sectarian clashes](614c11af-89f9-40a0-b896-8bf485cb6b65.md) · *ft*
 - [Rare earths miner taps seam of US government largesse](05b51ce1-0462-4910-9519-b78577ac3f31.md) · *lex*
+- [Volvo Cars to book $1.2bn charge on tariffs and launch delays](0bcbdeb6-45f1-4a73-92e3-c15640e47c65.md) · *ft*
+- [UK ministers issue contradictory messages on tax](98ae94ac-0bae-4b51-a29e-361b3e8bf18e.md) · *ft*
 - [US investors should beware of tariff complacency](ec92ab1e-92c3-4016-adcc-e7c539eca584.md) · *equities*
+- [UK to subsidise electric vehicle purchases as sales lag behind targets](2196af90-08f8-4244-aa4f-0ac21250bf89.md) · *ft*
+- [Calpers pushes further into private equity after best results in 4 years](ca30fa31-5d6d-469b-99d1-dbf3733d0da4.md) · *markets*
+- [Donald Trump’s Maga base split over handling of Jeffrey Epstein files](4aed7e1d-db7a-42b9-b548-1db3a1f0b08a.md) · *ft*
+- [FT Crossword: Number 18,107](dcf01f20-3bf3-4a3b-893d-818a6cf400d1.md) · *ft*
+- [Reeves dials up risk in UK financial services as she seeks to boost growth](cd2c626a-d524-44e7-a8ca-0f6d2b90c214.md) · *markets*
+- [Letter: Grokbot is life imitating art, but not in a good way](85e8f3e2-6051-4e9f-ae1c-19bf318e7300.md) · *ft*
+- [Letter: Growth and heritage are not mutually exclusive](faa39910-c0fa-4a7c-9e62-4a28cf320134.md) · *ft*
+- [US probes imports of drones and critical material in chips and solar panels](3b6899b4-063e-44c8-b57b-3a097294f99a.md) · *technology*

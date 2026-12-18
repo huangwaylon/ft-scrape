@@ -1,6 +1,6 @@
 # 2025-02-28
 
-170 articles · [February 2025](../README.md)
+186 articles · [February 2025](../README.md)
 
 - [Letter: Ministers could look closer to home with NS&I](01261e65-6903-4a35-bb2b-b703a2f3614f.md) · *ft*
 - [Letter: Volume of court litigation is wrong measure to use](42fc890a-f8cf-48f9-a8f8-12c28d6cb2ea.md) · *ft*
@@ -40,23 +40,28 @@
 - [Citigroup erroneously credited client account with $81tn in ‘near miss’](9921925e-5a32-48cc-a3e3-3f77042477d2.md) · *ft*
 - [Quantum computing is struggling to reach its silicon moment](bfe5fff4-3d78-4bea-9e31-da8ca1f77151.md) · *technology*
 - [Investors have more choice — but are the new offers any good?](95ecc414-0977-4405-a437-125c2a124bbb.md) · *equities*
+- [Iain Watson: ‘A bespoke Harrods sourdough loaf is a lovely gift’](3071dab9-603c-44a4-9603-01abaea0c20c.md) · *ft*
 - [Christine Sun Kim and the sound of Deaf rage](b054daa2-d401-460c-affd-79b482bef903.md) · *ft*
 - [Elon Musk’s risqué Grok AI chatbot offers challenge to risk-averse rivals](ca21ddb5-6391-476f-aace-ad181ab65762.md) · *technology*
 - [Prada offers a ‘real’ take on femininity at Milan Fashion Week](20136ab9-f512-4a58-a8df-515e2f309382.md) · *ft*
 - [UK National Wealth Fund boosts support for energy efficiency in social housing](ee39df82-abe3-476b-a3b7-b12fda1f5ca4.md) · *ft*
 - [FTAV’s further reading](e8273913-e7b8-4349-ad50-7e7913a03a22.md) · *alphaville*
+- [SSGA and Apollo break new ground with launch of private credit ETF](6ab46d54-d5fd-4b7e-a285-ccd8ccf194bf.md) · *markets*
 - [Zelenskyy aims for a ceasefire with Trump before discussing peace](fbb901cc-8726-455e-8376-d05309de13bc.md) · *markets*
 - [Too hot? Too cold? Just right?](be2b79d2-d9f1-46e2-8f1d-d427c7cdf348.md) · *unhedged*
 - [Bank of Japan will raise rates twice more in 2025](3a413d94-629e-4fa0-8ad1-16307e457a87.md) · *ft*
 - [EU and India target trade deal this year](de28d0aa-c1ed-471d-949a-b668845f34ca.md) · *ft*
 - [UK house prices rise more than expected in February](78c6c36f-d477-4f01-a943-34e66bd8fe4d.md) · *ft*
+- [British Airways owner warns business travel will not return to pre-pandemic levels](43a89a3e-0d62-4480-80da-334d581e1fac.md) · *ft*
 - [GPs to offer online appointments across the day in reform deal](f1aa7987-c9d8-4f86-8731-32d40bef72fa.md) · *ft*
+- [China’s tech minister removed from office](7219acbc-01b9-4ac4-befa-aa6e9484995b.md) · *ft*
 - [Climate scientists sound alarm as US experts miss key UN meetings](ebb50462-7d5d-401a-9a50-3a68368cf623.md) · *ft*
 - [What is an AppLovin?](f73defdc-c40c-45b2-aa5b-81e4a59348be.md) · *alphaville*
 - [A special one?](c473d1be-1076-49b7-b8b0-c70536b3fe8a.md) · *ft*
 - [How to spend it in March](4b7edadb-d1d1-41ec-a364-0acb32f3f102.md) · *ft*
 - [Bank of England rate setter warns of higher UK inflation risk driven by wages](b26594c6-a8db-42bb-9222-32eafb534b1a.md) · *ft*
 - [Carlos Tavares earns €12mn severance deal after Stellantis departure](1cab3941-3bec-46bd-83f4-9c75574c40da.md) · *ft*
+- [Thames Water customers shocked by ‘scandalous’ bill increases](d514c59f-bcc1-42b7-9f1b-fa517c3d00d6.md) · *ft*
 - [Germany’s Friedrich Merz in ‘difficult’ talks over plans to boost defence spending](c0466566-bc4f-435f-a7fa-e30b90de59de.md) · *ft*
 - [‘Light of hope’ emerges as UN summit ends with plan for $200bn to protect nature](3ad57fa7-e4d4-4da5-a94f-13b8639d394e.md) · *ft*
 - [Mood Machine — how Spotify detached music from the makers](431a856f-41ad-466b-af54-c14498dd1dcf.md) · *ft*
@@ -78,6 +83,8 @@
 - [FT Weekend Magazine Crossword Number 731](bed43014-c0f1-4b66-8424-73cbd841be16.md) · *ft*
 - [Chinese importers’ tactic for beating US tariffs: pile it high](d3d3be51-da2c-4f65-afcb-535234350c0e.md) · *lex*
 - [Development minister resigns in protest at Keir Starmer’s aid cuts](d2e361c1-b291-47a2-aa57-ada9a2b41f50.md) · *ft*
+- [The Enhanced Games wants to be the Olympics on steroids — literally](8a14ea98-6c51-42de-8455-3f90d61c9306.md) · *ft*
+- [Political scientist Bjorn Lomborg: ‘You can’t spend on everything’](fb51285a-9102-4640-9838-f998d00cde94.md) · *ft*
 - [India’s GDP rebound offers comfort to Narendra Modi’s government](ace560e2-794c-4621-a57c-cc828c6f91e4.md) · *ft*
 - [What’s at stake in the US-UK trade talks?](ab671907-51a5-4826-9204-68fdd0bdbd67.md) · *ft*
 - [Starmer faces darkening mood among Labour MPs after aid cuts](4e487c84-19fb-46ec-bd14-e9f03998c49b.md) · *ft*
@@ -86,9 +93,11 @@
 - [January PCE inflation keeps Fed on course for March hold](c38c9410-de35-43ce-8c35-83468bdd66a5.md) · *ft*
 - [GB News owners pump in further £34mn to right-leaning broadcaster](e38f0d01-ce8a-4ade-a187-ea8688b9b084.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](00d8c97f-6d04-45fd-845a-95b3a3c2d18b.md) · *ft*
+- [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](099510d5-15d2-422d-af5f-f1cff7e6ad0e.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](0f5e99f6-01e7-4702-939e-b5952bdb195f.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](107d7aa0-f1c3-40ff-a681-55ac61ce50e2.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](19390f4c-2878-4fb0-a7f3-8aa9e8ed5c36.md) · *ft*
+- [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](1a15a877-c39f-47f3-9566-f4f12279e36d.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](1ac513de-13e5-414e-8c1f-d7497aaabbe3.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](1c374634-3fe7-42c1-9487-9efdf0745243.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](1d063c9d-5895-4b14-88d8-5ac1ad15b2a7.md) · *ft*
@@ -108,6 +117,7 @@
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](5dd28e3d-7673-4fad-9cdf-37c9ffbefc3c.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](6051f072-decf-4658-b0e8-3fabab9c2e23.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](6705d849-60ac-4471-b8a5-846385567a4d.md) · *ft*
+- [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](683b71f6-c21f-48b3-b9a6-c694ed605541.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](69130ad1-24ad-483b-af26-5dc991b28b68.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](6aa921f9-5567-4aad-b4b3-57938d8fe306.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](7697b0d5-538e-4ba3-ba53-cce8e3ddd8c2.md) · *ft*
@@ -132,7 +142,9 @@
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](ca3bbcde-83a8-4174-91ba-f9fce7ca16ac.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](d2034014-6448-433e-9d28-2447399e981f.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](d2cc5026-de1c-4a8e-ac16-ef23bf7e8622.md) · *ft*
+- [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](d55e6d59-49cd-49f3-98fb-7291040ae4f8.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](d9aad10e-e255-4706-b604-f98731bb04ca.md) · *ft*
+- [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](e6ee5cf4-05c4-4ac1-8823-b7196cf0a81d.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](ed849e8f-f7ff-4852-8c37-1d2aa1878922.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](ef8f4617-cad5-4ed1-aa5c-04d956780a4a.md) · *ft*
 - [Trump-Zelenskyy meeting as it happened: US-Ukraine minerals deal goes unsigned after leaders’ White House clash](f0b30aff-b775-4092-a7d8-054ecb389d96.md) · *ft*
@@ -150,6 +162,7 @@
 - [Kemi Badenoch needs to work out who her friends are](363d2d59-1731-47f2-a7e9-7b1be17a9c37.md) · *ft*
 - [The Starmer-Trump love-in](1d932f31-b23c-4cfe-ae34-f94c00d019a4.md) · *ft*
 - [Directors’ Deals: LBG Media chiefs buy the dip](d001f998-6b8c-4635-88d3-bd147fbe14ea.md) · *ft*
+- [Stockpickers: Indivior highlights the difficulty of finding a cure](3842370b-1f0c-4d56-a7fc-cb516297d4c8.md) · *ft*
 - [Why Trump has gone quiet on the stock market](c8deb9bf-4c54-4131-a1d8-db4635e89c3d.md) · *equities*
 - [FTAV’s Friday charts quiz](48899ca5-7849-4714-a819-b176825afa8c.md) · *alphaville*
 - [Donald Trump cuts short Volodymyr Zelenskyy meeting after fiery White House clash](2108807d-2f06-4cc4-9c83-c6485c941939.md) · *ft*
@@ -158,6 +171,7 @@
 - [Donald Trump and Volodymyr Zelenskyy’s Oval Office meltdown will fill Putin with glee](f41c5483-63ab-494f-9d37-62453c7199d7.md) · *ft*
 - [Donald Trump likens UK order against Apple to Chinese surveillance](41edae4b-0b04-4c43-8300-ad6ef9de0711.md) · *technology*
 - [Zelenskyy’s humiliation in the White House](6755ca2a-93a2-4da2-b205-829054ad2e9f.md) · *ft-view*
+- [Former HSBC chief Noel Quinn to become Julius Baer chair](e06ec87b-27ea-4a67-b84e-8e266d153841.md) · *ft*
 - [Trump team raises return of Open golf to Turnberry with Starmer](7282e83c-5e87-4b95-a8f0-30e0217f597b.md) · *ft*
 - [Best of Letters 2025: Orwell’s Lloyd’s syndicate?](c2eef8e6-a441-4e81-9b11-0f9f1c3fc277.md) · *ft*
 - [Letter: Timeless technique](5a6ec7d3-1b72-4ecd-9b98-6faaabf29b5a.md) · *ft*
@@ -169,6 +183,8 @@
 - [Letter: Chewing over Belgium’s language landscape](d7d50f2b-eff8-49b2-96d4-bc60de710c07.md) · *ft*
 - [Letter: Ice cold in Cairo](41a5a257-da30-44d0-aa8f-ace11595a535.md) · *ft*
 - [Letter: UK must use the defence debate to rethink its place in the world](652332e2-2998-4209-91cd-d1cf547ac210.md) · *ft*
+- [How the Trump-Zelenskyy clash unfolded](a7d6f588-b9f2-43dd-8c10-65748bd8a87f.md) · *ft*
 - [Transcript: The Starmer-Trump love-in](6cb0d125-8f73-486c-bef3-391fd63e46d7.md) · *ft*
 - [Blackstone chief Stephen Schwarzman’s income eclipsed $1bn last year](71512cf4-c632-409b-8314-5b0638e62caf.md) · *markets*
 - [Europeans rally around Zelenskyy but will struggle to formulate a plan to defend Ukraine](232d8d11-5f65-4e86-880e-1e22150320f6.md) · *ft*
+- [Trump-Zelenskyy clash fuelled by years of bad blood](5c3d1c83-98b3-4326-aa60-38d6f15f022a.md) · *ft*

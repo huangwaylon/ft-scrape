@@ -1,6 +1,6 @@
 # 2025-03-27
 
-96 articles · [March 2025](../README.md)
+120 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 18,010](8a5be44a-b86c-4e65-998f-56c0ffedf0f0.md) · *ft*
 - [HSBC fired investment bankers on bonus day and gave them no bonuses](ebf1bd58-0a9f-4c10-b0f0-709e97661680.md) · *ft*
@@ -10,7 +10,10 @@
 - [US companies feel China squeeze as new Trump tariffs loom](3b316330-4ea4-42b0-8475-cf38a7899cba.md) · *ft*
 - [Taiwan boosts defence readiness in show to US and China](5b29ba68-b24f-40a2-948f-c28b56eac1fe.md) · *ft*
 - [Letter: The very agencies most needed are being cast aside](df8b2d08-0aa9-4db1-8035-b2ef509b33de.md) · *ft*
+- [Letter: Just passing through](500e148e-0392-4204-baf0-6b74c14d0039.md) · *ft*
+- [Letter: Let’s keep Fannie and Freddie as wards of the state for now](9d660d7b-b630-4d00-b5eb-c704894ef697.md) · *ft*
 - [Launches of private asset ETFs raise concerns in funds industry](864c6f2b-fd6e-448d-b67b-f208eb89d879.md) · *markets*
+- [Fastest-growing FT1000 company illuminates solar market evolution](34c3e7b5-0b86-45f1-9965-a07865514cf7.md) · *ft*
 - [AI business technology takes on shoplifters and admin drag](b7674c60-8234-432a-b70b-b5b48a98cf32.md) · *technology*
 - [Polish solar panel supplier tops FT1000 European ranking](23cfd1f0-4810-47b6-adb0-f5b68f14d8a0.md) · *ft*
 - [UK fintech investors sharpen focus on likely ‘winners’](bbe56713-864d-41f4-99c5-b85e0bb845a5.md) · *markets* (technology)
@@ -19,6 +22,7 @@
 - [The making of Vladimir Putin](2e34f598-a189-4f01-8694-c2c05685d1de.md) · *ft*
 - [Brazil’s ‘Egg King’ shells out $1bn to acquire major US producer](c57a0551-d34f-4dcf-b9a7-eaff4ddc2f5f.md) · *markets*
 - [UK Nest pension fund says pledge to invest 30% in private markets ‘not guaranteed’](1e816ed3-c9bf-47e2-8899-7a2ac2657d33.md) · *markets*
+- [South African coalition fights over US ambassador pick](4fb7c472-a324-4063-97f5-9b751dae6fcb.md) · *ft*
 - [Belfast magnet recycling start-up offers rare earth promise](a8c8f655-1422-46ca-9d5e-30a5870bee4f.md) · *markets*
 - [Canada races to secure its Arctic frontier](45f571c7-8cb7-44ac-ac1d-a4115a1c0e11.md) · *ft*
 - [Japan’s apex survival instinct is put to the test](5f9a048b-d916-456b-aafa-11ba7b98b4d0.md) · *ft*
@@ -29,20 +33,31 @@
 - [Friedrich Merz’s ‘boy band’ faces rebellion by female lawmakers](2f996ea1-b964-4ca2-a8ab-60946711411b.md) · *ft*
 - [Green Ink — scandal, betrayal and Lloyd George’s love life](8ff2029e-5dd4-481f-95e0-7a2701ce3ec4.md) · *ft*
 - [James Gorman to join General Atlantic as adviser ahead of IPO](01ac88d2-1503-4dbf-b718-dea4d54db282.md) · *markets*
+- [Kemo Sabe, the cowboy hat that lassoed a fashion fan base](13663bdf-0236-4b33-b315-913c0e1395e1.md) · *ft*
+- [Milan Design Week must: Casa Cabana opens its doors for an extraordinary show](a9bef74d-79cc-41f0-a4fe-24258b9b9723.md) · *ft*
 - [US economic data at risk from Elon Musk’s Doge cuts](57ef7cef-3391-4282-bdb7-a4a0186370cd.md) · *ft*
 - [European companies rush to tap defence spending boom](f4aec730-0624-4d92-8644-a71b0fdf7e46.md) · *ft*
+- [A mysterious $100mn trove of rare coins — hidden from the Nazis — to be auctioned](a89fec54-bdc3-4dc0-bbec-003ae7def429.md) · *ft*
 - [Backstage with the fancy birds at Blackpool’s famous show](fd19f9d1-5000-44bf-a601-f710601f0382.md) · *ft*
 - [Transcript: The making of Vladimir Putin](af7673fd-ed08-46fa-b60c-5fd73554bf4f.md) · *ft*
+- [European oil traders weigh Russia return in market reshaped by war](90fcbef2-3c40-4003-8d07-cbd53551473c.md) · *markets*
+- [‘Exodus’ of clinical researchers sparks concern over future of UK healthcare](c4fa06ea-f104-4dea-9d37-9b3fbfb29607.md) · *ft*
+- [Chris Ware, artist of the unfulfilled, on how comics map the mind](a968ab7f-fed8-490f-a475-7fda749dec07.md) · *ft*
+- [Transcript: Rolls-Royce flies high](02164aa0-a85f-4d00-aa2e-62f903cd0bc8.md) · *ft*
+- [CoreWeave’s debt blunder](c9f4fbf0-d711-4a0e-8740-ffe4f204623d.md) · *technology*
 - [The big government spending Maga voters cannot live without](45eb82f6-b69b-4186-a93c-2c5f62ec68d5.md) · *ft*
 - [Eight ways to give it this spring](c7938cad-4d9c-42e6-af7c-5eb21365c1cc.md) · *ft*
 - [‘Hard to ignore’: Fox News lures in advertisers after Trump’s return](2b297461-309a-4022-9e73-2bdcb3ae229a.md) · *ft*
+- [Why governments are ‘addicted’ to debt | FT Film](f131f5b9-165f-43e4-af37-5279bca67cb1.md) · *markets*
 - [Apollo president says private credit is ‘not a bubble’](23707b5f-ff72-4d96-9171-26a536013fb0.md) · *markets*
 - [FTAV’s further reading](7f97d1d7-1b20-423f-b7d6-7ecd2c50b4d0.md) · *alphaville*
 - [US trading partners warn of retaliation against Donald Trump’s 25% car tariffs](25d5bbfb-a567-4778-a15a-f3c8f56e2bea.md) · *equities*
 - [FT Alphaville is hiring](8751bcf2-9d57-4f69-8352-78bd961581be.md) · *alphaville*
+- [Bank of England on a quarterly pace of rate cuts](4be81cb0-288a-4591-bca2-6adc1858c7dd.md) · *ft*
 - [Macron and Starmer aim for scaled-back Ukraine peacekeeping plan](51928589-beb3-47f9-8075-1a15b7662ada.md) · *ft*
 - [Poor consumer sentiment is still just talk](2e384d3c-a9f4-4f7a-95b1-cd0add1f19d5.md) · *unhedged*
 - [Rolls-Royce flies high](713be47f-8343-4334-8284-54b2f3fcdd6a.md) · *ft*
+- [TSMC’s big US bet and China’s chip tool challenger](cf28d27d-30ad-4ad3-8df0-7cba289c8993.md) · *technology*
 - [Next warns Labour’s worker rights reforms threaten ‘huge burden’ for employers](6cb3eb5a-39cf-4c04-8d0d-b20a2a751446.md) · *ft*
 - [Donald Trump’s car tariffs pile pressure on Rachel Reeves’ new economic plan](dee4fc6e-0ee9-4112-82a2-b7ed58e849a3.md) · *ft*
 - [Spring Statement did not stem fiscal doom loop](f0b4e435-5412-4d76-85e7-c2525f34a6de.md) · *ft*
@@ -52,9 +67,12 @@
 - [Eight odd things in CoreWeave’s IPO prospectus](a96d65c1-8ba7-4055-b952-61c5b5d500fc.md) · *alphaville*
 - [Thousands of British Steel jobs at risk as it considers closing blast furnaces in June](19756283-d98c-4b83-9149-15c7891bc289.md) · *markets*
 - [Can France really lead ‘the little west’?](f262979c-d96c-4418-b6ee-eebda82b1d86.md) · *ft*
+- [What’s the point of fiscal rules?](40db05be-4b6f-48d4-821a-e131ee8ba63b.md) · *ft*
 - [The power of sleep in a crisis](ee70d48f-cd7f-488a-98d6-7e0a2d7d2b7a.md) · *ft*
 - [Call Me Ishmaelle — Moby-Dick enters new waters](281f1f79-9f26-41ac-9f0f-e0981a137bc8.md) · *ft*
+- [Germany’s Marvel Fusion raises €113mn as nuclear fusion race heats up](c9112c79-51aa-4e66-bd23-77cbfad9b321.md) · *technology*
 - [Putin’s imperial mission destroys freedom in Russia](4e6c017a-8059-4c7c-83e8-d308051955fe.md) · *ft*
+- [The bogus trade rationale for the Signalgate attacks](e5463a75-b2c0-4eb4-8751-164017b6e424.md) · *ft*
 - [European airlines urge EU to pull back on climate policies](f5e59ab2-349b-42e5-ba3f-473f92684449.md) · *ft*
 - [Why the nuclear renaissance is ‘far from certain’](82d77aa5-c4cc-47b6-833a-0a1f2c188b0c.md) · *markets*
 - [Benefits cuts to fuel ‘recession level’ hit to Britain’s poor, warns think-tank](f2db5f48-b374-42ac-928a-30b4933e4599.md) · *ft*
@@ -62,14 +80,17 @@
 - [Elton John’s star power is undimmed in concert with Brandi Carlile](6d2780f6-91b3-412a-9194-de46dca65347.md) · *ft*
 - [US economists fear for future of ‘gold standard’ statistics amid Doge cuts](e1d1cc8a-6382-40ff-bf9c-18bea96e5ae8.md) · *martin-wolf*
 - [Asset managers race to set up European defence funds](8da8b992-4d99-4ed0-b806-0c571ef2427d.md) · *equities*
+- [A third of Gen Z invest by ‘early adulthood’, poll finds](fe28b535-0a92-42c2-90fc-50f1bee2dabc.md) · *ft*
 - [Sky cuts 2,000 jobs as it moves more customer services online](96bcbbc6-27aa-4a71-ac04-46ad64dba933.md) · *ft*
 - [BBC drops podcast adverts plan after industry backlash](d1e3da8e-d2b8-45fc-b4e2-b8df43cc9b09.md) · *technology*
 - [How a US discount retailer learned the hard truth about low prices](edd9a6b2-5a6b-4189-8b67-78f65ac9bce6.md) · *lex*
 - [US sanctions to hit Serbia’s oil imports](90b5a818-8079-4c38-b2c2-5b2920796506.md) · *markets*
+- [Europe’s reassurance force in Ukraine to take shape in 3-4 weeks, says Emmanuel Macron](a98229d1-31df-4b55-8934-cfc71f1d9097.md) · *ft*
 - [CoreWeave raises $1.5bn in scaled-back IPO as investors’ AI enthusiasm cools](371fbefb-93ca-4b74-b598-1f0e74eacffa.md) · *equities*
 - [The year’s biggest AI float just became an IPOuroboros](daaf2a6a-27a9-46cd-b325-6ed497648f17.md) · *alphaville*
 - [FT quiz: the week in news](7be220ee-1b4f-416c-a755-95f6df2762a4.md) · *ft*
 - [Just Stop Oil to end direct action protests](57fa5556-268f-44e9-bf98-0b0453a94183.md) · *markets*
+- [Donald Trump’s tariffs throw car industry into turmoil](988008a0-c4bb-4c10-981b-4bec86333347.md) · *ft*
 - [FT Live Unhedged: the Trump effect on markets](40c596de-5652-4ec7-99e8-b011950abacc.md) · *markets*
 - [Think twice before attacking corporate sponsorship of the arts](4e4e9774-71ca-4642-a771-20f3c6a6689b.md) · *ft*
 - [India wants to offer a third way for global tech](10ac3203-c694-409e-b053-73c418fca827.md) · *ft*
@@ -82,6 +103,7 @@
 - [War Paint: Women at War film review — overlooked artists from Bayeux Tapestry to Ukraine today](1c89213e-018a-4c76-a441-1baae956cbd2.md) · *ft*
 - [Misericordia film review — philosophical musing on guilt meets bedroom farce](e3ab0310-7f43-4a7e-957b-ed797f13bef7.md) · *ft*
 - [Turkey deports BBC journalist over Erdoğan protest coverage](7a48e3fc-be45-4f35-b964-9fe2ec09a042.md) · *ft*
+- [The curse of tactical government](81fcb2c0-d82c-4e82-a2f6-f79c0cbeb712.md) · *ft*
 - [What CoreWeave investors can learn from a dotcom IPO](1671684c-23a0-45e5-b6cf-16a210a7393c.md) · *markets* (technology)
 - [‘Wild loophole’ allows non-UK residents to apply for full state pension](f3be2234-b8d0-4c8c-8636-4b61b0e81bcc.md) · *ft*
 - [Argentina says it nears $20bn IMF loan deal](26a0fa78-9a70-4d28-be50-f40c63bea335.md) · *markets*
@@ -93,7 +115,9 @@
 - [Investors tell Rachel Reeves she has little fiscal room for error](53213e1c-f821-416a-8b96-4c9372e7e1b6.md) · *ft*
 - [US car tariffs help Chinese EVs to race ahead](dab74f65-af56-49a8-ba71-8c7e70b2b228.md) · *ft-view*
 - [Donald Trump withdraws Elise Stefanik’s nomination as UN ambassador](653ca84f-83c4-4820-ae63-389222aefe5d.md) · *ft*
+- [Vladimir Putin warns of growing competition for Arctic supremacy](f3010239-1fcf-400c-b32f-034fbdd8e4e7.md) · *ft*
 - [What does CoreWeave’s IPO say about the market?](15249e8d-6090-4d01-829e-e1ffbdedf291.md) · *markets*
+- [Mark Carney says old Canada-US relationship is ‘over’](6e09a6e2-6295-4fb2-a3ed-d728cf309c40.md) · *ft*
 - [Steel tycoon Lakshmi Mittal plans to leave UK after non-dom tax change](7fafdfe5-f25a-4cb9-a326-03aa54358fe8.md) · *ft*
 - [EU looks to hit US services in tariff retaliation](8d37105e-9a69-4bde-9463-beccd413695a.md) · *ft*
 - [FirstFT: The biggest IPO of the year](934f7800-8b2f-4cc1-b0a1-beee0a4f9915.md) · *gillian-tett*

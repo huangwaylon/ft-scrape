@@ -1,7 +1,8 @@
 # 2025-04-06
 
-28 articles · [April 2025](../README.md)
+50 articles · [April 2025](../README.md)
 
+- [‘In for a rough ride’: removal of South Korea’s president leaves deep divides](546c9b86-c18c-4cf2-9ef6-906f1b9caa1e.md) · *ft*
 - [Jaguar Land Rover suspends exports to US as tariff fallout spreads](803ed126-6aba-4838-b7de-c988a0187e68.md) · *ft*
 - [‘Land grabs’ in Africa replaced by ‘carbon grabs’, says bank chief](0468305c-00b0-47fe-bfef-4a3f8d0b3065.md) · *ft*
 - [Asda’s comeback kid has returned, all-out UK food wars have not](92236ca5-ce34-4144-972d-16ed209d77a6.md) · *lex*
@@ -10,23 +11,44 @@
 - [New Thames crossing triggers debate over UK toll roads](efaa0458-f5d2-44b3-ba6a-ea915d47e083.md) · *ft*
 - [Starbucks slows India expansion as consumers tighten belts](4066494a-d9f4-4b27-aefd-1c69fc90fb8e.md) · *ft*
 - [The battle for the global payments system is under way](40f6e292-839c-4d1f-994e-59bed627b909.md) · *markets*
+- [Boss of Seplat wants to ‘demystify’ Nigeria for investors](4952e4ff-5439-4a8d-9134-b1cf70f1a310.md) · *markets*
 - [A tariff crisis is exactly the right time to reform the WTO](a3871baa-be36-4057-ad10-a42caeaad472.md) · *ft*
 - [Tariffs spark US junk bond sell-off as recession risk mounts](b3adde75-f9ee-409e-aa59-812dcce8abfb.md) · *equities*
+- [A&O Shearman unveils AI tool to speed up senior legal work](9bfebd81-b7f4-4b90-aa22-fdd012b4ccd1.md) · *technology*
+- [Four sensationally renovated historic hotels](1cc49d37-b312-4817-9841-0b5e945cb840.md) · *ft*
+- [Donald Trump and the long history of ‘sticky’ US tariffs](85eb0fcf-3234-41f0-aa58-3bc9af456513.md) · *ft*
+- [Venezuela cracks down on black market dollars as sanctions bite](19b2a1aa-94f5-4bdb-8749-c0d077404208.md) · *markets*
+- [The crafted home: diaphanous textiles with haute couture pedigree](f0bd408a-3989-4299-b4e9-dcb22e289da3.md) · *ft*
 - [Unite divided: British trade union grapples with twin scandals](9e1774b3-5012-447d-9d77-4248a2dfcf9e.md) · *ft*
+- [New EDF boss at mercy of ‘to-do list’ that ousted predecessor](b9f39568-6029-4016-9c5f-0242dd8b9174.md) · *ft*
 - [Tea for Two — from Shostakovich to Doris Day, it’s a tune steeped in musical history](3fa02528-b386-49b1-8a6d-ffdbaf339f2c.md) · *ft*
 - [China investigates ‘princeling’ amid crackdown on finance industry](47d8b4b9-226d-4045-8a42-db5f9be89a9f.md) · *ft*
 - [The business lessons to draw from Trump’s dealmaking](fc2d2c21-0bd2-4186-86c3-ae19255d49b5.md) · *ft*
+- [UK ‘superfund’ Clara Pensions to invest more than £3bn into private markets](0c431a83-2c08-4c3d-ac88-a05d3b9be58d.md) · *markets*
+- [Sports shoes’ supply chain is pain point in Trump’s tariff war](c6fee2b2-5860-40ae-a2de-813f5898dc86.md) · *ft*
+- [The weird state of April fooling](cd12329a-54d2-4476-8adc-e4e762301a24.md) · *ft*
 - [The new luminosity of lacquerware](91df1e79-ed6d-4911-8cd9-24218558e259.md) · *ft*
+- [Advocacy groups fear Trump pressure will force Big Law into civil rights retreat](7bf9df33-e76f-4b01-a873-1567fce0c2df.md) · *ft*
 - [The relentless innovation fuelling China’s ‘brutal’ car wars](70e602c7-768c-4b1c-846f-eaf64d38984b.md) · *technology*
 - [A dark hour for American science](7ec9304f-1c67-4a41-90f6-4496512c236b.md) · *ft-view*
+- [Israel blocks two UK MPs from entering country](335dd7ae-4544-41c9-b3fd-3cef49f989c8.md) · *ft*
 - [Will the global trade war escalate further?](11fa6770-20de-4b20-9510-e9c698930858.md) · *equities*
+- [Why Trump’s tariffs won’t last long](26c5157a-01d7-41e0-b52c-42ec2c4519dc.md) · *ft*
 - [UK to scrap or merge more quangos in anti-regulation drive](69aaf45c-adf6-450c-99c4-6bdab4b9cd15.md) · *markets*
+- [JD Vance has the zeal of the convert — and that’s a problem](350f1fe1-482d-4257-a89e-c12336971677.md) · *ft*
+- [US closes in on critical minerals deal with DR Congo](8b62cdda-8ab5-45ab-aeb0-91582ae18ca8.md) · *markets*
 - [How imported eggs saved American breakfast](d4e560a9-6e1f-4e2e-8313-daad994d841a.md) · *alphaville*
 - [New Mountain buys stake in healthcare software provider Office Ally](40b786d2-45b9-4ec3-8721-30341af5ce01.md) · *markets* (technology)
 - [XTX earnings surge on last year’s market rally](fec4d619-301e-41af-ab2a-0d47b32de781.md) · *markets* (technology)
+- [Video contradicts Israel’s version of killing of paramedics in Gaza](ad03a551-9d37-429d-8bc5-3e340981c5a7.md) · *ft*
+- [Trump officials vow to stay course on tariffs despite market turmoil](a6b7b682-e712-4eb3-9e06-9d95e23170a0.md) · *ft*
+- [EU leaders seek united response to Donald Trump’s tariffs](f821d675-103f-40ee-994c-f6cb1bce9a80.md) · *ft*
+- [Marine Le Pen rages against political ‘witch-hunt’ at Paris rally](a7cd45ea-6c48-47dd-9ae6-97014e3520c8.md) · *ft*
 - [Big investors look to sell out of private equity after market rout](b7c5aea6-c429-4917-bf35-a4f1b3159f85.md) · *equities*
+- [EV targets watered down to help tariff-hit UK car industry](95b9bfbd-78eb-4875-be3c-5bd051e1f177.md) · *ft*
 - [FirstFT: Global market rout over Trump tariffs continues](55b6ea41-4813-4722-9ca2-6038865f4e53.md) · *ft*
 - [Global stocks plummet as Donald Trump offers no respite from tariffs](c2c10cca-bc11-457c-a505-d11b37ac987f.md) · *equities*
 - [FT Crossword: Number 18,019](461c89a9-11ef-4995-9bc2-d6b2926adebf.md) · *ft*
 - [UK to dilute rules for smaller private equity firms and hedge funds](3aa6175e-e246-4d4f-81eb-62d6123e4c7c.md) · *markets*
+- [Business school professors’ picks](ad12ada9-f868-4927-8bb0-1526cc9b99ba.md) · *ft*
 - [Psychology class: ‘Gender numeracy gap’ is hitting women’s earnings power](23ef012e-12fa-4aa1-95b1-818410820e61.md) · *ft*

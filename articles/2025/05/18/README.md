@@ -1,25 +1,50 @@
 # 2025-05-18
 
-21 articles · [May 2025](../README.md)
+46 articles · [May 2025](../README.md)
 
+- [Portugal blames France for delays to power links after Iberian blackout](cd606061-33cf-4a10-afde-a31e1c6f09ac.md) · *ft*
 - [US college graduates enter a ‘freezing’ labour market](87a393a2-0b5d-4a20-bee5-7f9484dbd870.md) · *ft*
 - [Military briefing: the foreign drones that turned Sudan’s civil war](5e9441c8-00d1-4133-87d6-a026deb6eb39.md) · *technology*
+- [What do AI chatbots say about their own bosses — and their rivals?](bc23524c-87dc-4633-b0c8-444556d724d2.md) · *technology*
+- [ECB may have to cut interest rates below 2%, former hawk says](7d8c08c7-9fe6-4e46-8b37-129477924680.md) · *markets*
+- [The scourge of the ‘woke right’](546040d5-91b6-46e9-9479-2ce463d76cb8.md) · *ft*
 - [Hong Kong stocks outperform mainland China by most since 2008](2f7dfc49-f8be-4bcb-912c-3d05513f6139.md) · *equities*
 - [EU certificates deal could boost key UK exports by a quarter, study finds](ff1c4d5d-67e3-446f-b80a-542898e5ba1d.md) · *ft*
+- [Swiss footwear upstart On bets big on China](aeec0c3f-6d3a-4086-8634-4c196d7f23e5.md) · *ft*
+- [‘Clients cannot do nothing forever’: Randstad CEO on recruiting in a stalled market](87db8971-c875-45d1-90d4-fd0d8b8a1b9a.md) · *technology*
+- [Alcohol sales hit more by screen time than health fears, Asahi head says](a0fcf6b7-13f5-4c7c-81e9-6692f14ac942.md) · *ft*
 - [A nation of slackers? Why Friedrich Merz wants Germans to work more](ad7b6001-52fa-4cf4-a05a-35b994be878e.md) · *ft*
 - [Help Me Make It Through the Night — how Kris Kristofferson’s 1970 classic was inspired by Frank Sinatra](91400f26-4445-40d7-804f-e53b691f2f65.md) · *ft*
 - [Global supply chains threatened by lack of Chinese rare earths](81ba803e-9cce-4752-8432-4dde4e77c691.md) · *markets* (technology)
 - [It pays to use AI on the sly at work](f8cac59b-b467-4c83-86fe-6fae065559b5.md) · *technology*
+- [Nvidia seeks to build its business beyond Big Tech](2ba1d064-242d-4a2a-a381-374d9643e23a.md) · *technology*
 - [Statistics wrestle with rising probability of dud data](1c30ccb5-ca05-4d49-a995-1c5a5540ef57.md) · *lex*
 - [Can Britain’s neighbours help it keep the lights on?](23156681-ad20-4edb-a36d-7db3b2d90f3d.md) · *ft*
+- [Five spectacular hotel revamps](e7f3925f-2f8a-4342-ae01-f9e0e6210fee.md) · *ft*
+- [A sneak preview of the gardens shaking up the Chelsea Flower Show](5f1bb385-f9a5-4d46-aad5-8be3426a533f.md) · *ft*
 - [US nuclear sector intensifies lobbying in bid to prevent subsidy cuts](c243fd15-bef8-4c98-b06b-8b13ddd0a701.md) · *ft*
 - [How to block the financial scammers on social media](93d29681-c242-4d0f-9789-41dbbebea906.md) · *ft-view*
+- [Will a rise in inflation derail BoE’s rate cut plans?](217094f4-e58c-4f51-b98a-a48dd838c526.md) · *ft*
+- [Why post-Brexit Britain will always remain a supplicant to Europe](614a8c20-6174-4cb6-ba4c-13c56d8135ef.md) · *ft*
 - [Romania’s cliffhanger election draws huge turnout](58423544-6e99-4b63-a8f5-a1f0ce5f6189.md) · *ft*
+- [Israel to allow ‘basic’ aid into Gaza as military expands operations](133cc248-47bb-4b6b-8f0e-a7b6fb7de79e.md) · *ft*
 - [Scott Bessent warns of maximum tariffs as US takes tougher line on trade talks](1a69dff7-6513-44f3-850d-5a19a18683f2.md) · *ft*
+- [The markets are declaring tariff victory too soon](9cc7d8b3-3506-469d-afe4-3871ea551d9b.md) · *ft*
+- [UK steps up efforts to woo scientists fleeing the US](bb7a4533-fafe-43be-b001-a50202a4e242.md) · *ft*
+- [Small banks fuel revival in blank-cheque Spac deals](6eb4b7b6-af96-48a8-ac3a-cea61c5dc0ed.md) · *markets*
+- [Europe races to influence Donald Trump ahead of call with Vladimir Putin](7e8010c3-0ab5-4ad7-ba55-3948919336b4.md) · *ft*
 - [Brexit set for a reset but with thorny issues kicked into the long grass](087a2ca0-cdb9-4b6e-ae64-3b8394183777.md) · *ft*
+- [Pro-EU centrist wins Romanian presidency in striking comeback](194a6fd6-9d90-4e25-8408-d6707eb818ca.md) · *ft*
+- [UK and EU locked in intense talks over key terms of post-Brexit reset](1d301451-72cc-4eb0-a9c9-1d0f6930b520.md) · *ft*
+- [Liberal Warsaw mayor narrowly wins Poland’s first round presidential vote](070f5733-75b7-4e22-90b5-07db0589b213.md) · *ft*
+- [Joe Biden diagnosed with aggressive prostate cancer](5501b726-4d9c-4ba7-a9af-b849649003d8.md) · *ft*
+- [Business school professors’ picks](a5fe38dd-04d0-4376-b619-819bf7da0acf.md) · *ft*
+- [FirstFT: UK and EU secure post-Brexit reset](e494af42-acd3-4775-a844-62b619ceb091.md) · *ft*
 - [School politics class: Republican tax cut plan would gut US clean energy](29235403-f93b-4937-91ab-7fe4cdc0963b.md) · *ft*
+- [UK to regulate ‘buy now, pay later’ lenders in legal overhaul](fb473d88-112b-432e-8e13-f7b974d7bf5d.md) · *markets*
 - [FT Crossword: Number 18,057](7a1f2f17-7219-4aa3-af2c-58b0fbbfec10.md) · *ft*
 - [Legal & General acquires real estate investor in private assets push](5b056d05-e057-4845-be04-1d650490ad79.md) · *markets*
 - [US High School Economics class: US beef prices extend surge as ranchers face thinnest herds in 70 years](2a687b8b-d310-41c2-a8d2-97fa4ad9fbb1.md) · *ft*
 - [US High School Economics class: Scotch makers toast UK trade deal with India](870c7822-0096-4e9f-b11d-f8f4d05597d2.md) · *ft*
+- [US High School Economics class: The paradoxical problem with simplifying bank regulations](51859e06-5dae-4dc0-9ba3-30b9912c4371.md) · *ft*
 - [US High School Economics class. Diamonds to detergent: weary consumers brace for more price rises](95a13b71-96a0-44ff-b631-03e646e04aa5.md) · *ft*

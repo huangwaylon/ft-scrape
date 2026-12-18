@@ -1,13 +1,17 @@
 # 2025-03-17
 
-76 articles · [March 2025](../README.md)
+94 articles · [March 2025](../README.md)
 
+- [FT Crossword: Number 18,001](265a0cb8-2f31-4db9-9551-cd3faf7065a2.md) · *ft*
 - [Officials do not fully understand UK skilled worker visa, watchdog says](1152a8dd-cc93-4826-938a-b0ad902dae38.md) · *ft*
+- [Investors seek to profit from Russia as Trump pursues rapprochement](21a7fc36-8244-4806-aecd-fb268344d80c.md) · *markets*
 - [Rachel Reeves to restrict UK competition watchdog’s merger investigations](b937c7d2-958c-4a82-bf6d-d15df955821f.md) · *markets*
+- [Letter: Ballpark figure footnote](9f050e02-0747-4bc6-92a8-61aa3d9c970c.md) · *gillian-tett*
 - [Letter: Britain makes a poor fist of explaining its aid effort](1c4cef78-1ff2-417a-b1d7-cdc75ec63827.md) · *ft*
 - [Letter: Vaping’s vital endeavour](9db12820-c66b-42d3-a101-095e5d8cc03c.md) · *ft*
 - [Letter: Mexicans and Canadians are ‘Americans’ too](1d1b5c22-3b24-4ed3-a887-b7ec3f1a5dde.md) · *ft*
 - [The AI chatbots offering workplace counsel](ede799c4-8a1c-4c39-8a9b-01899d5b6754.md) · *technology*
+- [Letter: Mar-a-Lago accord recalls the Thucydides Trap](c017eb9d-2f51-4e12-bb64-0e10ebad485d.md) · *ft*
 - [Letter: Trump aid blow starts to resemble the Oz saga](ac775b95-f823-4cf5-9d70-66c18c1358ff.md) · *ft*
 - [Letter: Feynman, Sagan and Conan Doyle’s dog that didn’t bark](3ee5b6a6-dcb9-4835-b90a-d71bab6d157c.md) · *ft*
 - [China unveils plan to ‘vigorously boost’ weak consumption](399724de-bfca-47b3-a533-68cf599331f2.md) · *ft*
@@ -15,13 +19,17 @@
 - [Correction: Takahide Kiuchi](92bd5af4-d703-499f-8a42-aba734054154.md) · *ft*
 - [Saudi Arabia puts outside consultants on notice](d7a28383-dbbd-45cd-be96-b8063509ba53.md) · *markets*
 - [Why do companies make terrible decisions? With Dan Davies](f6426c2a-62e0-4e97-aefa-4196e1ba0bc7.md) · *ft*
+- [GE’s Larry Culp awarded $89mn in pay as shares jump following break-up](8fd673c9-e05c-4bb7-87f8-419cfe8c9091.md) · *ft*
 - [The Democrats must make a choice](c4036ae5-22a0-4c9a-9afe-f3dc7e7979fc.md) · *ft*
+- [HSBC and UBS expand India wealth management arms after IPO boom](dcb4bf5b-3b63-493b-a363-2b844e4e904c.md) · *ft*
 - [Trump should create a SWF with Fannie Mae and Freddie Mac](4e609ff3-d7c8-4712-81f1-64e78cee4542.md) · *ft*
 - [Young Americans lose trust in the state](44a7927b-66d7-4321-8425-08ed162a3994.md) · *ft*
 - [When super-prime worlds collide . . .](6083b71d-821c-487f-b184-3c46f8aaa852.md) · *ft*
 - [AI won’t fix the real issue with customer service](a3753f62-1efc-4ca3-9934-47ab9994fa87.md) · *technology*
 - [American maritime regulator calls for levy on Chinese ships at ports](0d2d9aa1-054f-4725-b2a1-0b8d5d5feb9c.md) · *ft*
+- [How Jack Ma’s pivot to AI rehabilitated Alibaba](df2bccee-1730-402f-bb92-9d743018324f.md) · *technology*
 - [What would Grayson Perry steal from the Wallace Collection?](4267997d-3f48-497a-b1fe-9dcd37a60ccc.md) · *ft*
+- [Eight gripping new crime stories — from a fantasy whodunnit to Franco-Nordic noir](54cb7d3a-d7a1-4af6-9baf-7f2f0ede9acc.md) · *ft*
 - [Obsessed with: London’s whole roast chicken craze](b99a8f06-5474-4c6e-b6b6-f86d7fd979e7.md) · *ft*
 - [Transcript: Why do companies make terrible decisions? With Dan Davies](b6a0cfd7-690a-445a-adfb-920855b547cb.md) · *ft*
 - [Donald Trump’s tariff volatility complicates Federal Reserve’s rate messaging](6d46c459-dfe9-41b6-a271-41a290a9440d.md) · *ft*
@@ -29,11 +37,14 @@
 - [Monetary Policy Radar preview: Bank of Japan’s March meeting](106dd689-660b-4892-8238-e0772c2cf64a.md) · *ft*
 - [US listings often fail to boost European companies’ valuations](6706615d-d254-4fcf-94d3-17bd9d08e686.md) · *equities*
 - [Transcript: Saudi Arabia puts outside consultants on notice](c4562c90-6b17-4c2d-a489-03476ecdab6b.md) · *ft*
+- [Michelle Obama and her brother struggle to muster opinions in bland new podcast IMO — review](82df3d5c-3c88-4a0e-9e4e-df316be2ddd5.md) · *ft*
 - [What should Reeves and Starmer say and do next?](e42c2fe1-55ae-47cf-bb0c-3f5b659f1f8a.md) · *martin-wolf*
 - [Swedish companies join forces to steer children away from gang crime](7fdd45e7-4a0f-4205-b994-a4f52bceb1f5.md) · *ft*
 - [The welfare dilemma: how to help 3.5mn people trapped on health-linked benefits?](5a006569-b6d5-4e17-84f5-52ac47501fef.md) · *ft*
+- [UK deregulation frees space ‘for bolder reforms’, says top bank lobbyist](e6a23c6f-7e9b-4e2c-9206-d48510d4c111.md) · *markets*
 - [Why the baguette-cut diamond is baking hot again](2116e53c-5862-48ff-b653-b3ae2f47aa7d.md) · *ft*
 - [Why EU capitals are still arguing over more military aid to Ukraine](66853322-4e82-45bd-8635-39befbc6b8dc.md) · *ft*
+- [The fall of a trading titan](b7751604-1b5f-48de-b70f-3b9378cf4759.md) · *markets*
 - [FTAV’s further reading](43c29819-1bc2-4c2c-8bdb-0b19c4db3d89.md) · *alphaville*
 - [Maybe it is a healthy correction](c675f6c1-6fa1-4f92-b48b-19b7970a8e2a.md) · *unhedged*
 - [Alphabet spins off laser-based internet project from ‘moonshot’ hub](1331c131-7b89-47ab-8dd2-3ce6c6a2307a.md) · *technology*
@@ -54,14 +65,18 @@
 - [How Trump could destroy his own political movement](bc90343c-ad9d-498d-bd26-346c54abd8f0.md) · *ft*
 - [Thames Water wins approval for controversial £3bn creditor loan](6c1dd0b8-42ba-483a-91a4-4cea89290d26.md) · *ft*
 - [What can quantum computers do for humanity?](0ce7ed0e-2f4e-4289-a304-e23700f90f6a.md) · *technology*
+- [BBC2’s new chess programme sparks divided views](229f73be-7411-4049-8409-091ae0e6e540.md) · *ft*
 - [Hunting the hidden hoards of Wall Street](b624b099-4b80-455b-91bb-d9b4538c0d0b.md) · *alphaville*
 - [Eating avocado toast in London’s old urinals](170891a7-1dbd-4015-b814-9aed025e9d9a.md) · *ft*
+- [Countries hit by Donald Trump’s tariffs ponder retaliation or negotiation](aceedd7b-d741-4408-bfef-71bb3675936e.md) · *ft*
 - [Far-right Romanian frontrunner sees Russia as a ‘threat’](316f22dd-e646-4629-9bc1-8abeecb3970e.md) · *ft*
 - [What’s Trump’s strategy beyond tariffs?](a86bf059-6f27-4ff8-b3c1-6e55610da92d.md) · *ft*
 - [Donald Trump threatens Iran with ‘dire’ consequences for Houthi attacks](e3d9af08-fe50-40ab-9869-5d060e89a3a9.md) · *ft*
 - [EU to probe aluminium imports diverted by Donald Trump’s tariffs](36a55ff7-7cb2-4a11-bc8d-e4427090455e.md) · *markets*
 - [And the FTAV chart quiz winner is . . .](6ad9d659-5827-4d9c-816d-3216cb68dd8a.md) · *alphaville*
 - [Proof: The Uncertain Science of Certainty — the case for better evidence in post-evidence times](dbe65b2c-408a-4d90-892c-8ff34b0adc66.md) · *ft*
+- [Italian football star sparks outrage with plan to attend Moscow gala](2195c978-96e1-42aa-a396-9fddbb74e3cd.md) · *ft*
+- [UK Treasury to review under-fire Financial Ombudsman Service](8fe6aab4-b3dd-43fd-a1ab-c14d780a20a9.md) · *markets*
 - [Russia behind Ikea arson attack in Lithuania, prosecutors say](756a948b-e48d-480e-88e4-c0d52b361b35.md) · *ft*
 - [Repealing the Chips Act risks US national security](c6e7bc46-ab8f-49b6-8973-8c2906cc3604.md) · *technology*
 - [Wynton Marsalis leads rich residency with echoes of Ellington](795c2256-8408-434b-9eae-ac7a5d966a0a.md) · *ft*
@@ -74,7 +89,10 @@
 - [Vladimir Putin lets western investors sell some Russian shares ahead of Donald Trump talks](cd4645b4-0fd4-42f2-890b-0f6e1242c28f.md) · *ft*
 - [The best kitchen kit, from smart thermometers to pacotisers](d0f4bece-5143-42b7-ad44-c86e00b9ceb0.md) · *technology*
 - [Jarosław Kaczyński reignites feud with Polish PM Donald Tusk over aide’s death](e35c3f3c-0543-4af3-871f-c209b720d2e5.md) · *ft*
+- [1mn fewer people to secure health benefits under UK welfare reform](bf28336c-eb08-4aef-b424-ba7e3f1c0ec6.md) · *ft*
 - [‘Under the pump’: the cost of living crisis defining Australia’s election](647a26f7-92dc-41fc-a6df-622252d66874.md) · *ft*
 - [FirstFT: Israel launches strikes on Gaza as ceasefire breaks down](ea13f36b-0ef9-46ec-8005-45926df59601.md) · *ft*
+- [Donald Trump says China’s Xi Jinping to visit US in ‘not too distant future’](a0f0b717-728d-410c-a1c3-304fce9225d1.md) · *ft*
 - [Mark Carney plays down prospect of big confrontation between Canada and US](39d95e79-260f-42ca-a453-f09eb7cf5c0a.md) · *ft*
+- [UK cracks down on civil service credit cards after spending quadruples](68a48e31-09fe-45e5-9480-60eb95fbc641.md) · *ft*
 - [Alphabet agrees to buy cyber security group Wiz for $32bn](26ae0691-b133-42cc-b239-0da88e1b603d.md) · *technology*

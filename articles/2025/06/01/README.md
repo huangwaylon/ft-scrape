@@ -1,24 +1,61 @@
 # 2025-06-01
 
-20 articles · [June 2025](../README.md)
+57 articles · [June 2025](../README.md)
 
+- [‘Nobody is safe’ from Bukele crackdown in El Salvador, rights group says](1bb51f41-ea37-43ae-ad21-aad1f69845b4.md) · *ft*
 - [Poland votes in tight presidential election](cc2e79b0-f490-4f37-ad80-7bef67d71fd9.md) · *ft*
+- [NHS app to be expanded in effort to cut UK waiting lists](b0fcc322-3e95-4116-8be0-14b2f308dc98.md) · *ft*
 - [Dollar’s correlation with Treasury yields breaks down](9ca05517-b3fb-46f1-9cde-866061e816a7.md) · *markets*
 - [Will Trump come after the Community Reinvestment Act?](e71276b2-1ba2-4176-97f1-a12f52fdf37a.md) · *markets*
 - [Kelly Ortberg: Boeing should not be an ‘unintended consequence’ of trade war](27769c0e-6653-443a-977f-f6dc0da27fa1.md) · *ft*
 - [How to break China’s stranglehold on critical minerals](989202c2-de0a-4d18-af27-3ba5e49e851f.md) · *lex*
+- [John Lewis and Waitrose face demands to reinstate bonuses](8a556788-a2f9-476d-8ce0-2ea8b6db1cd0.md) · *ft*
 - [The five best Dubai chocolates](5017ccc7-125e-4817-9e83-dfedaa4c307d.md) · *ft*
+- [The Magic Number — how a children’s maths song became a hip-hop classic](0fd0600a-3807-4499-a3d5-58a3f3e861f9.md) · *ft*
 - [‘No timewasters please’: is setting boundaries necessary or plain rude?](f22269d4-0bbf-4652-b0b9-04c7aaf00576.md) · *technology*
+- [The crafted home: stained glass scions creating California dreamscapes](30981866-4b7f-423a-9b22-abb641b112fc.md) · *ft*
+- [The RBS story: how the world’s biggest bank was nationalised and then reborn](dbbe4978-3f95-46cc-8866-34e1abaf5867.md) · *ft*
+- [Indian tech fund sees domestic opportunity akin to 1990s Silicon Valley](6ec53269-3e90-4288-9119-c2f8102b01b3.md) · *markets* (equities, technology)
+- [Early adoption of AI will boost US growth](339a7e8c-d7ba-499c-b02d-40a514d6bd8a.md) · *technology*
+- [Reform UK and Plaid Cymru vie for gains in Labour stronghold of Wales](668ffa07-2e5d-498e-b5d7-dddadf444870.md) · *ft*
 - [Anglo American’s $11bn platinum spin-off makes London market debut](1b0b1999-eb2d-48b6-b602-b96eaa8c4b08.md) · *equities*
 - [The pleasures and pitfalls of retirement](b60c3488-c360-496e-a5d9-5f7e774356a6.md) · *ft*
 - [Can the Gulf really become an AI superpower?](509e1b95-9fe9-4402-b97a-7c2c9ba9a2f6.md) · *technology*
+- [UK single-use vape ban could fuel boom in reusable products that ‘look the same’](44464926-e1f1-468e-8fdb-fd9fcf260de4.md) · *ft*
+- [Donald Trump’s steel tariffs prompt anger and warnings of ‘catastrophic’ job cuts in Canada](bc264c2d-5ec5-4973-a341-a62575111f4e.md) · *markets*
+- [Haitian gangs threaten to topple last government stronghold](e96d941b-d40b-4d08-8e6a-1d6261cbfae6.md) · *ft*
 - [‘Mischief before money’: inside the M&S hackers’ hunt for new targets](6d47ef31-ed80-41cf-a2bd-d0e02a280e22.md) · *technology*
+- [Military briefing: How Iran is preparing for Israeli or US strikes](dd7a69cb-314b-452c-b87d-0f7ec2a6601a.md) · *ft*
+- [BYD plans EV assault on Japan’s $18bn Mr Bean minicar sector](42cf6cda-0b3b-446e-9d19-a3ee34b19ee9.md) · *ft*
+- [‘Loyalty above all’: conservatives wrestle with the law of Trump](53db0578-9beb-4369-9d79-b6287f8d031f.md) · *ft*
 - [Donald Trump’s US Steel gamble: Pennsylvania workers warm to Nippon tie-up](89e6444d-9ff2-4201-8713-2421cb199d6e.md) · *markets*
 - [Britain’s golden chance to attract top US talent](8e2fcfef-e6da-45ec-88a2-638a648538f0.md) · *ft-view*
 - [Keir Starmer refuses to commit to precise date for 3% defence spending target](26e35da5-ef2b-4df7-92e5-cda7adacc3a0.md) · *ft*
+- [Is the ECB certain to cut interest rates on Thursday?](3228f1b2-45d8-4ddd-9134-9e1a9819a503.md) · *ft*
+- [The UK doesn’t have a productivity puzzle](583a30e1-f411-40b2-bf60-8102634a6a3c.md) · *ft*
+- [Influential economist Stanley Fischer dies](71cf5371-46c3-4214-95d2-e6c5ce11ecf0.md) · *ft*
+- [AstraZeneca unveils drug to treat mutating breast cancer before it starts to grow](9c3b90ba-862e-4249-b07d-d63838956fda.md) · *ft*
+- [UK calls on France to stop migrants in shallow waters after ‘shocking’ day](9db3d0ec-5762-46d0-9c80-5055c13efc6e.md) · *ft*
+- [Dozens of Gazans killed and injured trying to get aid, health ministry says](4fc96ec7-d65b-4b0e-a6ec-aa77396ed8e2.md) · *ft*
+- [UK to urge Trump administration to implement zero-tariff steel accord](3d4b30ef-1cab-451b-b63e-281aca14d3af.md) · *ft*
 - [PSG’s Champions League victory marred by violence in Paris](54e075e1-5d9c-4350-bcc3-b90dd7d2783a.md) · *ft*
+- [Ukraine stages audacious attack on airfields deep in Russian territory](16f33b02-b337-49da-802b-18659582f723.md) · *ft*
+- [23andMe founder says Fortune 500 company backs new buyout offer](6dd8adf1-317d-4883-83ee-a11d81b7f415.md) · *ft*
+- [Ministers to fast-track London airspace redesign in push for growth](26f3751d-2683-4f08-89f4-ff62d1307855.md) · *ft*
+- [Treasury secretary Scott Bessent insists US will ‘never default’ on its debt](9c652f09-cfca-4078-9e2b-5fdacd772a75.md) · *markets*
+- [Scientists accuse New Zealand and Ireland of trying to cover up livestock emissions](2ea6a69d-765e-48d5-b2f2-50dce8427862.md) · *ft*
+- [Why executive education is booming in Saudi Arabia](ca0c03c1-8b12-4d28-ba08-e2dbd1ac51c4.md) · *ft*
+- [Why many seek further business education away from their alma mater](eebefd06-b2b5-4430-8b2d-be5ba79dfcc7.md) · *ft*
+- [Business leaders return to face-to-face learning](2b5d8f27-3982-41e2-8caa-9be04e0224ef.md) · *ft*
 - [FT 2025 Executive Education Ranking highlights growth in turbulent times](9623a66d-8fc2-46a0-8af9-270f7392280d.md) · *ft*
 - [Business schools race to keep abreast of developments in AI](d5175011-d32c-48b2-8c20-bb8048537c95.md) · *technology*
+- [Executive-focused coaching grows in popularity](7070f506-b42f-4a1b-9ff4-18c5cf2f7f8a.md) · *ft*
+- [Why nature loss matters to companies — and what they can do](c325ac02-9bc5-407b-9f0d-2f65b676f624.md) · *markets*
+- [UK backs Morocco’s ‘autonomy plan’ for Western Sahara](34da997f-c4aa-4b4f-a266-65e9c35a2fe6.md) · *ft*
+- [South Korea elects a president as EU rules on Bulgarian euro entry](514d48a7-d876-476c-ab3c-9ac2e7d201fb.md) · *ft*
+- [Bidders for BP’s Castrol weigh offers below expected $8bn valuation](a8f5937f-1820-47fb-b726-39b3ce64ef74.md) · *markets*
 - [Nationalist candidate Nawrocki wins Polish presidential election](9f2b5100-7fe0-4788-a938-f5ca039a2fb4.md) · *ft*
 - [FirstFT: Trump tariffs halt global dealmaking recovery](e8f9d449-78fe-4efe-8bc7-12a951e37758.md) · *ft*
 - [FT Crossword: Number 18,070](6ca9a440-ed28-4895-aa09-a883ef7a4a1f.md) · *ft*
+- [Six people hurt in attack at Colorado demonstration for Israeli hostages](8943f5f2-2549-40af-9467-e33ec337626d.md) · *ft*
+- [‘Ambitious reform’ needed to ease UK higher education cash crunch, report says](32a16c10-25d6-484d-a1e9-9fbf8fc8cb1f.md) · *ft*

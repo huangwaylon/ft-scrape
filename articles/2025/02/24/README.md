@@ -1,12 +1,13 @@
 # 2025-02-24
 
-152 articles · [February 2025](../README.md)
+158 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,983](de2e8127-8bb7-4bc5-83b3-6e0b3f23d315.md) · *ft*
 - [Letter: Musk and Robespierre — a cutting analogy](725b121a-710e-46ee-8c54-eeecbaeb337b.md) · *ft*
 - [Letter: EU rules for tech firms are like a suffocating pastry](47637241-2cf9-4695-95e7-8faa40ceb974.md) · *ft*
 - [Letter: Europe could be an innovation Petri dish](585f2403-6205-456e-b2ba-a02f170857ca.md) · *ft*
 - [Letter: Disappointing letter](d72011cb-001a-4163-9509-87b1388155a3.md) · *ft*
+- [Letter: Trump’s ‘realism’ is stuff of dreams for Putin](a788f2a7-ceae-4648-932c-ea2ff83e0db2.md) · *ft*
 - [Letter: Macron’s AI summit excelled in one respect](186c5d88-6729-450a-a225-03afcc52a058.md) · *ft*
 - [Letter: A true story that is better than the apocryphal one](aa9ab23d-d44a-4abc-93fa-80c8fca42d8d.md) · *ft*
 - [Letter: Iñupiat demand say in development of Alaska’s oil and gas](5f0f72e9-30e9-4865-8d19-c7180fb43e3a.md) · *ft*
@@ -68,6 +69,7 @@
 - [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](83613c2e-9d7a-453a-b0e5-a69112121f84.md) · *ft*
 - [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](852b4d19-3665-4064-ae79-3836834b3cd8.md) · *ft*
 - [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](94a5426e-f486-45b0-b9f9-bccf17dc0f51.md) · *ft*
+- [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](9fc19bce-914a-4b4c-98b1-3fe996c070f1.md) · *ft*
 - [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](c33ed7e5-e004-4fd5-9d87-229b659483a7.md) · *ft*
 - [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](c4f66a3b-902b-420e-ae78-2f33700cc1c6.md) · *ft*
 - [German election day 2 as it happened Christian Democrats tops the vote, Friedrich Merz hints at debt brake reform](caef8a5f-5ba3-452a-acd8-548a5491b865.md) · *ft*
@@ -90,6 +92,7 @@
 - [Democrats demand Donald Trump nominee commit to Fed’s independence](e03709dd-7d8b-4340-b9b1-a5bc3b975d0e.md) · *ft*
 - [Five takeaways from Germany’s historic election — in charts](4bc5438f-2deb-4026-aa99-746a7d3f9284.md) · *ft*
 - [Donald Trump picks rightwing podcaster as FBI’s second-in-command](510e512b-6798-4bbc-a6e1-166c94192587.md) · *ft*
+- [German healthcare boss says his business is better bet than Big Pharma](8a1f7a09-36ee-4914-9774-b34056bf21e0.md) · *ft*
 - [In praise of Panzer’s, the poshest grocer’s in London](d932d1d8-ce5a-4e41-8f19-a68a46eae5ac.md) · *ft*
 - [Wes Streeting to ask employers to pay for more staff medical checks](8acda424-8124-4ce4-ae66-484cb0695050.md) · *ft*
 - [Apple announces plans to create 20,000 US jobs in pitch to Donald Trump](833efdde-a4da-4349-92f8-b09a1d0f69ae.md) · *technology*
@@ -97,6 +100,7 @@
 - [Can UK banks stay the course on their climate pledges?](513489c2-61d5-4857-bbd5-9228da6619db.md) · *ft*
 - [The British Museum’s once-in-a-generation chance to reimagine itself](576366e4-d303-4d0e-84de-3ebf53a8907f.md) · *ft*
 - [Europe and US clash over Ukraine in G7 and UN](6d78e821-1e53-492e-9018-b4e85410ccd1.md) · *ft*
+- [Satellite rivalries are politicising the world’s economic plumbing](0588039a-fad6-468a-9405-4f012feb4e9e.md) · *ft*
 - [MP Mike Amesbury jailed for 10 weeks after assault](c220d52e-6515-4b9b-931f-17aae0087879.md) · *ft*
 - [Chess: England’s Matthew Wadsworth edges closer to grandmaster title](c70a572a-a704-4b85-8586-263cdc4f070c.md) · *ft*
 - [Saudi Arabian group buys controlling stake in Singapore commodities trader](57a019cf-66e0-4340-9f73-a6ab7e44122e.md) · *markets*
@@ -127,6 +131,7 @@
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](49db0252-978c-441e-970d-5d177f6722f1.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](5ce4b0bc-8ad6-4ba7-9538-f2a1914f0be9.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](67ad2603-9328-4f03-b275-3f766e05f76f.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](6c18d7dd-34a2-479b-b0f0-ba2d08783a80.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](6c1b6406-ca65-43f8-920b-922bc250358d.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](6e7a2df8-94eb-4fe6-8204-110fcd65fba0.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](8fba86df-c872-4ba3-ae49-681baec449a3.md) · *ft*
@@ -139,6 +144,7 @@
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](d18e9787-a513-428c-bf7d-7d87ddd59b68.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](d1ae03c4-a0b4-4564-9a39-166f0e99f467.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](dd935227-8a44-40e9-8bf9-f4e0de96b25f.md) · *ft*
+- [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](e56284be-db67-4b67-acd7-7d04731e47e8.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](fd21e59c-50d5-4fc4-8ceb-7beefe96a0ed.md) · *ft*
 - [Ukraine diplomacy as it happened - US drives Ukraine war measure through UN with Russian backing, Trump says Putin would not object to peacekeeping troops in Ukraine](fe116a7f-ee24-4385-aa3f-a92a1545a8a9.md) · *ft*
 - [JPMorgan Chase sets aside $50bn for direct lending in private credit push](4b8b1863-9def-4673-a3c5-9b41fe885ef2.md) · *markets*

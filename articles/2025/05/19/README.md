@@ -1,61 +1,108 @@
 # 2025-05-19
 
-57 articles · [May 2025](../README.md)
+104 articles · [May 2025](../README.md)
 
 - [Correction: Amazon](17347272-b231-4151-bce1-e10806437be6.md) · *ft*
 - [Letter: Vineless in Belgium](5d3a5e8f-9b9b-492a-a9e9-0aef0545f88f.md) · *ft*
+- [Letter: Einstein on ethics](339b283e-0931-4906-a187-1cfc01a1318e.md) · *ft*
+- [Letter: The China dream, once a verity, is now a chimera](2bc4da6f-29ee-4eae-aeb7-29673376da9d.md) · *ft*
+- [Letter: Henry’s dissolution of the monasteries and ChatGPT](2c7af014-382b-46b3-8f89-71af94e37a43.md) · *ft*
+- [Far right surges in Portugal as moderate conservatives win election](3d02e995-1346-4923-8554-530f6a2a6656.md) · *ft*
+- [Ex-‘magic circle’ leaders launch consultancy to advise private equity on buying law firms](a3c2e33c-2d06-4252-8fcb-8fcc2869d325.md) · *markets*
 - [Ivy League endowments sell private equity stakes amid buyout downturn](b2093365-f19a-4c3e-ac90-5ce70099be37.md) · *markets*
 - [Stricter US border controls prompt business travel rethink](41e1e8db-bf4d-435f-ae63-085f8cd28797.md) · *ft*
 - [Trump administration to roll back banking rules](9389be2b-dec5-4f62-a3a9-5076ab676e47.md) · *ft*
+- [The best lightweight bags for summer](7f072e92-17e2-47e5-aa4b-5a72d3e43c6f.md) · *ft*
 - [Are Big Oil companies prepared for a prolonged market downturn?](1fb2a6c5-e735-4d9c-8d14-b8d410af28d9.md) · *markets*
+- [EU faces extra €10bn bill to refill gas stores after cold winter](759a193f-e575-49ec-9da4-41567416a844.md) · *ft*
 - [Five of the best new cameras](76fcecdf-301e-4d80-ad14-3197387c3f72.md) · *technology*
+- [Sweden: a socialist paradise overflowing with billionaires](d1e7b802-f5c1-48bc-8cd4-e60fbaf104cb.md) · *ft*
+- [House & Home Chelsea Flower Show 2025 Special](d98b51b0-8998-44bb-a038-ebf2e6f8ba8e.md) · *ft*
+- [The new markets for AI data](625b0a98-a68d-49b6-b063-2179e3cb77f0.md) · *technology*
+- [Half-Life podcast is a compelling story of radioactive toothpaste and poison gas — review](1a20c58c-a872-40c9-996e-711f7930b513.md) · *ft*
+- [Thousands of jobs at risk if UK cuts home insulation fund, businesses warn](fce6a820-f917-402c-a43d-8e6d3780bb38.md) · *ft*
 - [Clay time: Simon Kuper’s ultimate guide to Roland-Garros](9728724a-cc52-49fb-a5b5-cb5971d7afa2.md) · *ft*
 - [Activist takes on Swatch maverick as Omega empire falters](f3ca259a-56ff-47d9-8c1b-1ff22243ecd7.md) · *ft*
 - [Germany drops opposition to nuclear power in rapprochement with France](e99efa2b-338a-4065-89c6-0683d5759ed7.md) · *ft*
 - [Bond vigilantes give retail banks an unlikely leg-up](83e29b0e-6bca-40d8-aede-662dc0818f1f.md) · *lex*
 - [Climate disasters are raising the risk of US home repossessions, warns research group](c1d1ee7f-f34a-490d-bbd6-95b895ffd33e.md) · *ft*
+- [Education, education, less education: Labour needs a history lesson](92b0fe70-d41f-4b34-8341-d093928f8e52.md) · *ft*
+- [Around the world in five new thrillers — from New York to Nordic noir](19af1983-0901-464e-80e7-ec56a7e2698a.md) · *ft*
+- [UBS deploys AI analyst clones](0916d635-755b-4cdc-b722-e32d94ae334d.md) · *technology*
 - [Private capital: growth opportunity or minefield?](89bee79d-cbe6-4c20-94f6-5189daa940e5.md) · *markets*
+- [The AI revolution changing how we predict the weather](a1b6ab08-9703-45fb-b967-a40b4855bc17.md) · *technology*
 - [Letter: The current account: about more than container ships](33f63649-c5d9-4b6e-a87d-256910e615a5.md) · *martin-wolf*
+- [Letter: What the Iberian blackout means for energy transition](3040bc7d-db8d-4296-979c-96f8808cc0a9.md) · *ft*
+- [Letter: The way back for Democrats is to adopt sound money policies](abf4c48a-97b6-4054-bc09-55baf8c02325.md) · *ft*
+- [Transcript: Trump administration to roll back banking rules](e6c958ae-4866-4df5-85a9-4845c19f8d68.md) · *ft*
+- [Why the post-Brexit ‘reset’ faces a reality check at EU-UK summit](72616fc8-e050-427c-a80b-b3646192ac59.md) · *ft*
 - [Gauging Reform UK’s pension power](4922d15c-7176-479a-987a-f8d412f24b42.md) · *alphaville*
+- [Ivy League endowment cash crunch](c5fa9fa1-ce6f-41ed-90d8-0f1443284804.md) · *markets*
 - [Breaking down the US and Chinese markets’ recoveries](a70ecb29-0b39-4f36-bee3-bf9fd4711865.md) · *unhedged*
 - [A new FT ‘macro mood’ index captures the global economy](6d7917d7-3355-4a23-a53b-3db0d236a8b3.md) · *markets*
 - [US borrowing costs climb after Moody’s downgrade](c1f34949-86fc-4e70-90c9-4e2e49ed2a29.md) · *equities*
+- [Nvidia chief announces major Taiwan chip investments](89d0a1c4-01c8-41fa-9666-5e864a805ea8.md) · *technology*
 - [UK and EU agree post-Brexit reset at showpiece summit](78f17b34-996d-4003-b031-4800f4e16918.md) · *ft*
 - [Ryanair hit by lower ticket prices and Boeing delivery delays](2bb14573-2afb-4eff-b649-0656b00939d6.md) · *ft*
 - [FTAV’s further reading](56aed5a4-8ee7-4eb5-b797-a6cf1466b585.md) · *alphaville*
 - [Diageo plans big asset sales as industry grapples with lower demand](7f75344b-4182-4d82-aed6-48e5c74fabcc.md) · *ft*
+- [EU agrees to launch €150bn loans-for-arms scheme](b5c95e3d-74e2-4eb5-a88b-9e650cb93ce2.md) · *ft*
+- [‘Significant amount’ of legal aid data hacked in England and Wales](d1c25bba-51cb-4a8d-9149-bbefb2de20d2.md) · *technology*
 - [Labour’s EU deal eases trade barriers, but minimises any political pain](bd075428-7db2-4319-90dd-ea4e95170083.md) · *ft*
 - [Indian academic arrested over criticism of conflict with Pakistan](f65479c9-e6aa-4c54-911d-2e4d8970c925.md) · *ft*
 - [EU cuts growth outlook as tariffs fuel uncertainty](fd16af35-3a19-4ea0-964b-8b3b1af16196.md) · *ft*
 - [Cannes: Die, My Love film review — Jennifer Lawrence is terrifyingly good as a new mother on the edge](8fdc78d8-218d-4332-b0b4-bc6520935894.md) · *ft*
 - [And just like that… Carrie’s Jimmy Choos are back in stock](02e5a560-3d97-4e37-96d9-9cff7bb6855d.md) · *ft*
 - [Javier Milei’s plan to free $270bn cash stuffed under Argentine mattresses](a8b3c85b-6275-44d8-97ca-18131d38b42f.md) · *markets*
+- [Rise in loans to US non-bank financial groups raises systemic risk fears](8da75eba-bf80-4d31-ba49-1a4133e390c0.md) · *markets*
 - [Gary Lineker to leave BBC without payout this weekend](df07e66d-3813-42ad-a684-594f67c6f885.md) · *ft*
+- [FT North America Innovative Lawyers 2025 open for submissions](1fa0b832-5165-44f0-be25-d4a78c4c0984.md) · *ft*
+- [European companies’ muddled message on climate](6b49b8a0-12a8-4a80-ad63-51890e42ae03.md) · *ft*
 - [Do you let your dog sleep on the bed?](f6c92333-51ca-4ad4-a270-34205897506d.md) · *ft*
+- [UK-EU post-Brexit reset: the key points](47adc80f-ab03-49a1-9f7e-1a5962e71b83.md) · *ft*
 - [Why credit ratings do (kinda) matter](c29eab9c-0935-4d74-a728-7939f21e27ed.md) · *alphaville*
 - [Benjamin Netanyahu says Israel plans to take over all of Gaza](8f1f3372-ecfc-46ed-9003-14b240613388.md) · *ft*
 - [Starmer hopes to banish ‘battles of the past’ with EU reset deal](d4eb444f-d867-40db-8f1c-5469b958be85.md) · *ft*
+- [Countries ponder signing non-binding deals with a trustless US president](45800e7d-ec1a-4713-9796-6dc63903d664.md) · *ft*
 - [Bank of England explores ways to loosen ringfencing rules for UK banks](3c492e65-a2da-4ca9-8863-543b8508b577.md) · *markets*
 - [Cannes: Nouvelle Vague film review — giddy homage to Godard the great disrupter](73cdd608-1b2d-441d-87e9-328ef1020f71.md) · *ft*
 - [Klarna’s losses widen after more consumers fail to repay loans](6c4bf393-c80b-42b7-993a-35270143f688.md) · *ft*
 - [Putin thinks that time is on his side](146ead75-587e-4aec-bf54-04d4ae3861d8.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](24fbd626-8300-47a6-af23-cb292700e82c.md) · *alphaville*
+- [Chess: India’s grip on world chess tightens with victory in Bucharest](b5b4ce57-bad4-4754-a056-735dfcbe28e9.md) · *ft*
 - [How will Trump’s trade deals reshape the world?](218123f5-8eb0-472a-9183-aca7599c1095.md) · *martin-wolf*
 - [‘Buy now, pay later’ rules will help rather than hinder big lenders](4c04be69-2dcf-4124-a5a5-3e1e4d6f9283.md) · *lex*
 - [The biggest US merger of 2025 also looks like an IPO](656a2255-d97c-4fcd-9bbc-ecd6105ef47a.md) · *lex*
 - [Howard Lutnick sells $361mn stakes to comply with US government rules](19ab40f2-e6c8-4882-b909-d8a9b3139da5.md) · *ft*
+- [French conservatives pick hardliner to lead them into 2027 election](f774a5d1-89ec-4ba8-b77b-851408750fca.md) · *ft*
 - [23andMe sold out of bankruptcy to Regeneron](362bcad4-8f4a-42b4-ab86-38821d74352f.md) · *technology*
 - [Glyndebourne’s Parsifal is musically enthralling — review](e9d7fa98-8538-4b9e-a9f8-21aa6155fefa.md) · *ft*
+- [Trump’s ‘self-deportation’ plan is put to the test](b18fccb6-7f6b-4582-8644-f66eaa9e956d.md) · *ft*
+- [Trump Organization to discuss new Vietnam tower as trade talks continue](6946804d-d086-4c79-a4ee-9c2fc3e6b864.md) · *ft*
+- [Romania’s new president faces fiscal time bomb](efa804ce-8c5d-4b7c-8b1d-43304c2ef946.md) · *ft*
 - [Output in UK energy-intensive industries hits 35-year low](a4301149-af90-4dc8-a4dc-250a98da509d.md) · *ft*
 - [Third man arrested over suspected arson attacks on Keir Starmer’s London home](34d074c4-0a39-4d52-90ae-590972f32bb6.md) · *ft*
 - [Cannes: The Chronology of Water film review — Imogen Poots shines in Kristen Stewart’s directorial debut](d39107ea-b20b-4dd6-9705-8c87f5ca87f0.md) · *ft*
+- [Microsoft to offer Elon Musk’s xAI models to cloud customers](ea49c61c-4ad2-4221-838b-617f762125d4.md) · *technology*
+- [Unsuk Chin’s new opera Die dunkle Seite des Mondes was meant to be a must-see — so what went wrong?](d0f6db3e-02e9-4e1f-abcf-2a309f8b0fb7.md) · *ft*
 - [CBS News CEO quits as owner Paramount navigates lawsuit with Donald Trump](c4f24bc8-239f-45ec-8f5e-4f41c6bac73f.md) · *ft*
+- [Moody’s throws Trump a curve ball](480b42d9-129d-41b7-8b87-8886f53d66d4.md) · *markets*
 - [Balenciaga appoints ex-Valentino designer as creative director](b91d6bb9-b40a-46c1-81af-5b4a22b248c3.md) · *ft*
+- [Donald Trump leaves Russia and Ukraine to settle war in talks](59f2af2f-0e19-40b3-b9a8-5511a3f81e03.md) · *ft*
 - [Rio Tinto strikes near $1bn deal in Chilean lithium project](6d80ee56-f4c0-4061-bf24-9cba2d51e300.md) · *markets*
 - [A first step towards rebuilding UK-EU ties](04bf9ddc-1abf-4641-a4e3-f9b5f2689ebb.md) · *ft-view*
 - [Gaza’s children don’t deserve to starve](49805dd8-abb8-49b3-9781-1f992fff895c.md) · *ft*
+- [What the post-Brexit reset deal means for the UK](7e7f481e-92dd-4d95-b46e-1d6adb911b70.md) · *ft*
+- [Walking with Dinosaurs TV review — landmark BBC natural history series is back from extinction](9fe2d825-87d9-45bf-ba5c-efd215101a86.md) · *ft*
 - [How should central banks respond to US tariffs?](b6a0a26b-2bc9-4029-8435-d11e16a37530.md) · *ft*
+- [EY accused of ‘serious’ failings in audits of collapsed NMC Health](f2420f88-9b3b-40bf-b130-40d9ed596acc.md) · *ft*
+- [Autonomous cars with ‘social sensitivity’ cut threat to road users, study finds](4eac53c6-85f6-4fe2-8d9c-2e4503473e69.md) · *technology*
 - [Capital funding for universities in England to be cut](ec744435-ae1e-43b4-9474-37aa27d74f00.md) · *ft*
 - [Maruti Suzuki looks to India’s ‘next billion’ car buyers](8c2fa896-c2b1-46a4-bc2e-6f60afdeb82b.md) · *ft*
 - [FirstFT: Chinese battery maker CATL surges 16% in biggest listing of 2025](9c38791a-bdc7-46e3-b02d-992bc72d4b40.md) · *ft*
+- [Kirkland lures top Skadden corporate partner as talent war rages on](266ff453-7988-4369-b659-c7befb75bec3.md) · *ft*
+- [FT Crossword: Number 18,058](34436652-4028-4d0c-8c97-d62c3d5f740a.md) · *ft*
+- [Martin Freeman and Jack Lowden spar in crisply funny Alcoholics Anonymous play The Fifth Step](fa1b389a-0d86-48d4-ba53-fe98c9ec4139.md) · *ft*
+- [Chinese defence minister set to skip security forum in Singapore](bfd45455-0abe-41d7-9b2a-19ee3b25fafb.md) · *ft*
 - [Plans for 12 new towns in England to cost up to £48bn, report says](a59ae6bb-3b1d-48f7-ad8c-3d73ebe2fe0f.md) · *ft*
+- [Has Donald Trump abandoned Ukraine?](3af7c85c-b268-4e27-845d-8a521092ef7e.md) · *ft*

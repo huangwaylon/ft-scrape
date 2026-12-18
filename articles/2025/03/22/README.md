@@ -1,9 +1,10 @@
 # 2025-03-22
 
-40 articles · [March 2025](../README.md)
+58 articles · [March 2025](../README.md)
 
 - [Booze faces its big tobacco moment](c43c3698-100e-42c5-b44c-a189685afd7e.md) · *ft*
 - [Wang Chuanfu, the BYD founder with a battery obsession](9beb258a-65d4-464b-a392-9d4cd7931b35.md) · *ft*
+- [FT Crossword: Polymath number 1,327](8250d9ab-b4c7-44fe-b401-fda4772ce0d1.md) · *ft*
 - [FT Crossword: Number 18,006](55f05b23-c60e-4e0c-8001-e86e013af995.md) · *ft*
 - [Letter: Clue’s in the title](011abaf2-3639-4356-9c81-50b372c27867.md) · *ft*
 - [Letter: ‘What’s trending’ obsession is killing the music industry](5eb70830-b0a1-40e3-ba6e-b26cc41dd905.md) · *ft*
@@ -11,32 +12,49 @@
 - [Letter: Big Oil’s swagger is back](3ce2c580-a3b2-4eab-9050-cf6f012f6892.md) · *ft*
 - [Letter: Estonian expat explains the ‘shatter belt’ theory](00d1ba73-e038-40b1-977d-391e969e4da2.md) · *ft*
 - [Letter: Conscription was never on Gen Z Germans’ bucket list](579d8304-4da1-4efc-9de2-a196b26ef4fe.md) · *ft*
+- [Letter: It was the copywriter who wrote the blurb in my day](dfce0ac6-6195-4fce-9319-b179aa817bd4.md) · *ft*
 - [Letter: Recalling when Man Utd was a trifling enterprise](99beed69-5ede-4f05-a659-7a62a87ac899.md) · *ft*
+- [Letter: Real reason companies move their primary listing to the US](d34fc1f5-24cc-44b8-b43f-244e697461e2.md) · *ft*
 - [South-east Asian markets roiled as investors turn to China](f28570f9-744b-44c9-987f-f6668e5f141b.md) · *equities*
+- [Top dogs: China spends big on its ageing pets](373d8bd7-10c0-4d23-960f-9b81ac597970.md) · *ft*
 - [Swamp Notes: Why Democrats can’t get their act together](971136df-f080-4d6c-9ab0-5e23ad98323b.md) · *ft*
+- [Trump revokes security clearance for Kamala Harris and Hillary Clinton](865ee17c-4174-475d-8c78-816c6fbe2003.md) · *ft*
+- [The Hallé revisits Verdi’s original 1857 version of Simon Boccanegra — album review](4d8f39bc-d05b-4437-be50-ae77f168bc15.md) · *ft*
 - [Prospect Cottage and the nurturing power of a home](1e110cbb-46ef-4ee4-81ff-4a8ab7b3ef07.md) · *ft*
 - [‘I sacrificed my early twenties to make honey business a success’](8c7dbe95-5cee-45aa-804f-9a996a0b2798.md) · *ft*
 - [Sofia Gubaidulina, composer, 1931-2025](b2c4e5e2-3f1a-4877-b763-e5fae024bd69.md) · *ft*
 - [‘A woman’s role was to decorate the house’](64ff8aad-6989-4493-b271-dde84619d6f8.md) · *ft*
+- [Who would want a job in the art market today?](a44ba16e-b06f-4023-857f-c42bce57cda9.md) · *ft*
+- [My Morning Jacket embrace a fresh start on Is — album review](3d3a1a47-76d5-4b16-bfc8-b8de3c15cc76.md) · *ft*
+- [Abu Dhabi’s quest to turn its DNA ‘gold mine’ into big business](8eb374aa-1777-4940-a383-36de8dac7fd7.md) · *ft*
 - [Passive investing wins again](4e86ccdd-c005-4117-b484-1cfb21a7b98f.md) · *equities*
 - [Simin Tander: The Wind album review — a multilingual journey through history](ab3d5198-45b6-4e21-bb6b-77e280821901.md) · *ft*
+- [Why Hong Kong has become the art world’s enigma](a30d738f-e5e3-4564-811f-9406bc4c4d11.md) · *ft*
 - [How to gift your way to a lower inheritance tax bill](080371b9-e094-41bc-a919-4fa8d7bf3500.md) · *ft*
+- [Japanese Breakfast: For Melancholy Brunettes (& Sad Women) album review — a shimmering, sketch-like affair](7e8582c2-8af4-44eb-a9c1-763c0e1dc60b.md) · *ft*
 - [Bill Ackman and Novak Djokovic show Big Tennis no love](f5fa3a3f-3a51-4f21-a705-604687e24d15.md) · *lex*
 - [The misinformation discourse is a distraction](bbc80e1c-60a7-4f3d-a9a1-a4e68cf36912.md) · *technology*
+- [What does a luxury home look like now? An HTSI property special](f715feb6-b351-4624-bde2-8dba694958db.md) · *ft*
 - [Transcript: Swamp Notes — Why Democrats can’t get their act together](13b4c22d-23e0-4f62-bd5f-5a7afd60e83d.md) · *ft*
 - [Luxury real estate goes off-grid](fcab64ac-cc6f-4fcc-9677-ce71c694356a.md) · *technology*
+- [The critic is here . . .](1a0b7e3a-a025-4d50-9e58-ab3f894b69d5.md) · *ft*
 - [Victor Hugo’s novels still endure. His drawings are a revelation](4e5b1b35-0c38-41e8-b636-4a7fd1d10dbf.md) · *ft*
 - [How to spot a dodgy tax scheme like the one that tripped Dettori](d9e031f3-be09-4175-9815-71a1697dd28a.md) · *ft*
 - [Detained British bank analyst awaiting verdict in Saudi Arabia](6beb0f86-6100-4361-b629-2894c2a74820.md) · *ft*
 - [Czech Republic to rescue Radio Free Europe after Donald Trump funding cuts](10a30487-95fc-4a3b-8902-d47a64e86916.md) · *ft*
+- [Can the dollar remain king of currencies?](8a71dceb-806f-4681-80f9-416aa4c366ca.md) · *markets*
+- [On the trail of myths and mirages, deep in the Egyptian desert](e5a764cb-96fa-4e9b-a66d-3ef57fb609eb.md) · *ft*
+- [In praise of unsung heroines](3248a364-5614-45f8-a4bd-61b504b89cdb.md) · *ft*
 - [A Denmark state of mind](9bc7496b-3504-47ac-aae6-7738de6adcf5.md) · *ft*
 - [Artist Rose Wylie: ‘I don’t appear rebellious — but I am’](caa458d7-b6ea-4f42-9cef-aa0eef22a107.md) · *ft*
 - [Simon Schama on John & Paul — a wonderful Beatles love story](a27898a0-6cc3-4046-91c5-139a6b0077fd.md) · *ft*
 - [Heigh-ho, heigh-ho, it’s off to woke we go](10d011d9-1a24-4685-828e-99c1ed6114ef.md) · *ft*
+- [Tennis gets a taste of Ackman activism](26457342-1741-4181-8293-327c6413c8de.md) · *ft*
 - [UK ministers launch investigation into blaze that shut Heathrow](107f0081-368b-42bd-a9e1-2149dbe70d07.md) · *ft*
 - [HTSI editor’s letter: how to live luxuriously](1bcc75ee-4515-4ab5-b7ef-ec91979e3375.md) · *ft*
 - [European strongmen under siege](b35197d9-b9e6-409a-be8a-9ac556b6bb7b.md) · *ft*
 - [Israel strikes targets in Lebanon following rocket attack](f8b58117-6589-41f8-ad4d-e0906329e92a.md) · *ft*
+- [Taiwanese entrepreneur Pierre Chen on living with art, an elusive Rothko — and the C-word](a45334dd-ec72-4858-8328-a09d4c1d86fa.md) · *ft*
 - [Orange juice prices plummet from record highs as demand sours](673479cb-b113-4786-9282-650263452d5c.md) · *markets*
 - [Microsoft-backed Builder.ai relied on auditor with links to founder](26c98590-e8f9-4cd9-83d6-db0d25ad215c.md) · *technology*
 - [Temasek and Warburg Pincus seek up to $5bn for sale of healthcare company GHX](2adc0736-98cc-4017-a870-83bcd9be63ab.md) · *markets*

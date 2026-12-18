@@ -1,11 +1,77 @@
 # 2025-07-03
 
-7 articles · [July 2025](../README.md)
+73 articles · [July 2025](../README.md)
 
+- [A year in, Starmer faces growing dissent](fc73482b-cc9e-46f2-9071-86ff91c4a1de.md) · *ft*
+- [Running one of London’s top restaurants is a high-wire act](8d9e1669-9848-4e0a-aba9-0798ee10fb1d.md) · *ft*
+- [Transcript: The mad dash for trade deals](1254c5f0-a872-447a-be3d-1729903bf595.md) · *ft*
+- [Is the US heading for a debt crisis?](0dfc60db-5abc-405a-b9b5-08095f099d91.md) · *markets*
+- [The mad dash for trade deals](6ba9ea8b-7420-4203-9c5d-c2f2a73ad8f7.md) · *ft*
+- [The truth behind South Africa’s murder scourge](92bc7928-795d-4306-931a-c53d833fbe8c.md) · *ft*
+- [Aston Martin’s Andy Cowell pins his 2026 F1 hopes on backroom dream team](755db62b-3c7a-480e-98d8-545359bce432.md) · *ft*
+- [Why stablecoins are shifting from crypto fringe to corporate strategy](6a0de463-6915-48d2-abb5-2e59f8e43bf2.md) · *markets*
+- [Lando Norris: ‘The more a threat Oscar is the better it is for me’](c553781e-b47e-46c8-adad-055f7646f391.md) · *ft*
+- [Margot, the homeware store that has taught 300,000 children how to cook](ad848a35-01a0-493c-a2f9-eba8e05e708f.md) · *ft*
+- [Canada’s bid to become an energy superpower](25f55d1e-e084-4b36-a90c-93e66a63ba77.md) · *markets*
+- [Making sponsorship count in the crowded field of F1](2bcd39f4-3cbf-4535-a168-f13900c18309.md) · *ft*
+- [Stop telling women they are cautious investors](9b60c729-f6fb-4eb9-bfe7-1290a38b4677.md) · *ft*
+- [Postcard from Iceland: for one day of the year, fishermen are the stars](8e9056fc-5e3a-4202-8393-11e0094903df.md) · *ft*
+- [Cultural patron Pooja Singhal: ‘I want to make Pichwai a household name’](c1468ca7-ddf4-4086-8bec-2688b4299a97.md) · *ft*
+- [Whose job is safe from AI?](b67bcbaa-67b9-48f8-ad4d-4cd6f9bdc1b7.md) · *martin-wolf* (technology)
+- [Poland’s clean energy usage overtakes coal for first time](ae920241-597e-49d9-a4b9-bfdfa9deabb6.md) · *ft*
+- [How hopeful can we be about AI climate tech?](bd835b8f-e39a-4e5f-84d0-2fb019b47b80.md) · *technology*
+- [European CEOs urge Brussels to halt landmark AI Act](a825759e-aec8-4184-bc73-f604f169204c.md) · *technology*
+- [Copper prices surge as traders rush to beat Trump tariffs](2e712c0f-2bfa-412f-aa37-a79ecad9884a.md) · *markets*
+- [Irish mogul Paul Coulson insists on $300mn to walk away from Ardagh](af4633de-7a5f-4691-a265-6d00ad863164.md) · *markets*
+- [Meta’s AI climate tool raised false hope of CO₂ removal, scientists say](69220fea-9c9a-4f55-9118-65d2660c85d4.md) · *technology*
+- [Japan’s great unsticking has begun](d742fa39-e55e-4b76-b7f7-b8d40775d936.md) · *markets*
+- [Transcript: Is the US heading for a debt crisis?](0b9ed184-4490-43bd-b9d1-f02478c3f260.md) · *ft*
+- [Can Volkswagen reinvent itself for the electric era? | FT Film](bb5be2f6-f429-4953-ab56-f44e43c40889.md) · *ft*
 - [FTAV further reading](174f1688-f933-495b-9ac8-ed53ef11e259.md) · *alphaville*
 - [Are bigger AI models better stock pickers? Maybe, but probably not](89d88cbf-a92c-43d2-b8af-88ae26529be0.md) · *alphaville*
 - [Are we rallying, or overcorrecting?](036a613f-a290-44d0-aed2-1da011b9804a.md) · *unhedged*
+- [Toyota Industries’ $33bn take-private deal attacked as ‘study in opacity’](f423d764-1d68-4fa3-baa9-c08973b7b1c4.md) · *ft*
+- [South Korea doubts it will hit Donald Trump’s deadline for trade deal](ab9dc228-c217-47cd-9971-5691100b79c1.md) · *ft*
+- [Markets rally after Starmer says Reeves to remain chancellor and backs fiscal rules](e75c6990-e3db-46e6-a834-71a2910ded06.md) · *markets*
+- [Four charged over RAF Brize Norton break-in](f3eb5cef-a932-4297-aead-2e726e7a05c1.md) · *ft*
+- [China criticises Donald Trump’s trade deal with Vietnam](2bccd9db-bc8f-4563-a5da-7ca1fe7e9596.md) · *ft*
+- [Why Starmer and Reeves got this one wrong](489fd4bd-b5f9-46d2-b5f8-fbe1da97b42e.md) · *ft*
+- [Virgin and FirstGroup plans for new West Coast services rejected by regulator](9bc73d7d-51dc-414e-b51b-a4152c5b6a68.md) · *ft*
+- [Cutting-edge pressure and BYD leads Tesla](51c19253-3afc-4c57-906f-cb7964130b00.md) · *technology*
+- [Myth of the big, bad megacity](7fe724a3-208d-4b35-ad6d-eaed0908d0e9.md) · *ft*
+- [Ronald Akili’s guide to magical Bali](c4fa9f33-0aed-4eef-aff4-ff48b546c550.md) · *ft*
+- [How much money does Ukraine need?](48353046-3b28-400b-88e7-af5c316ff3f2.md) · *ft*
+- [Donald Trump is breaking US judicial system, says star litigator Abbe Lowell](54e4cb31-44c4-45b1-ae0d-ce67d5c8c736.md) · *ft*
+- [What will come out of the Fed’s latest internal review?](9252234c-b07b-47bd-9312-b4109c708b90.md) · *alphaville*
+- [BlackRock and Schroders bought gilts during market slump](20493a21-bd13-40a1-b021-7408c409214c.md) · *markets*
+- [Donald Trump and Volodymyr Zelenskyy to discuss pause to US weapons deliveries in call](edac806d-5ece-439f-91a8-9769db5828b6.md) · *ft*
+- [EU’s antitrust ‘ayatollahs’ face crisis of faith](742debe1-5ab7-4349-8ecd-77800a87b50a.md) · *ft*
+- [Turkey and Israel risk sliding towards confrontation](a0648ab9-a169-4451-bd4f-a7279b5235cf.md) · *ft*
+- [French air traffic control strikes cause flight delays across Europe](5a4f61e3-0ab8-4202-a827-47207b21406e.md) · *ft*
+- [UK and US leaders fight terrorism with fisticuffs in Heads of State — film review](04e22a0b-49d5-4edc-a1ae-b5066b7c0681.md) · *ft*
+- [Nigeria’s Guaranty Trust plans secondary listing in London](f254f39c-1303-487f-907f-47ef75c91cb9.md) · *markets*
+- [June minutes show ECB fears of inflation undershooting](670a2078-cada-466c-88c0-eea043c90664.md) · *ft*
+- [Mexico centralises government power in legislative blitz](a4567b7b-cb14-4d0d-8bf4-8a8af43bb294.md) · *ft*
 - [Stablecoins might revolutionise payments, but what if they don’t?](e80ddcf1-9ad0-45cf-acc5-f9154c817250.md) · *alphaville*
 - [Paramount settles one conflict, and sparks another](74d1b1e2-ad9e-41a1-b99a-e984855dfbaa.md) · *lex*
+- [The Shrouds film review — David Cronenberg melds grief and AI in darkly funny thriller](db9e1014-9f49-4634-bd51-d1fce9799510.md) · *ft*
+- [Full EU-US trade deal ‘impossible’ before deadline, says Ursula von der Leyen](f8e50068-2f1d-4c32-9e90-eb107a293f28.md) · *ft*
+- [Glovo pauses ‘heat bonuses’ for Italian food delivery workers after backlash](d87ae9b1-e18b-4369-92d5-51d16c6e694b.md) · *technology*
 - [Dinosaurs to doctors’ records: the UK weighs up its data assets](7585ed49-3e2c-4863-b0dc-a8a2942e9b9c.md) · *lex*
+- [FT quiz: the week in news](c87db8aa-4699-4068-a286-ae8c39842698.md) · *ft*
+- [The Velvet Sundown’s shaggy retro-rock has attracted 750,000 listeners — but is it all an AI hoax?](92d4e6be-2c3b-479c-a176-489f227648eb.md) · *ft*
+- [Will the NHS 10-year plan fix England’s crumbling health service?](2dd92b24-88e5-46af-8d88-87aadbbc1cee.md) · *ft*
+- [Deadly 'early summer’ heatwave moves across Europe as climate scientists ring alarm bells](6390eb2c-6415-4a53-bcfa-ea086dc2ef02.md) · *ft*
+- [Bad data leads to bad policy](689a72db-e622-4868-b52c-9a5cdc4ad1f5.md) · *technology*
+- [On top of extreme weather, farmers are starved of clear policy direction](4f2d5ad2-53e9-4dab-9eb4-318d36097c94.md) · *ft*
+- [The BBC dropped ‘Gaza: Doctors Under Attack’ but its images will stay with you](d21fc58c-c482-4818-b960-f6d31555f4bc.md) · *ft*
+- [Germany seeks deal with Taliban to deport Afghan migrants](efc46178-0d2b-4236-a14c-36fc4b6ba4ea.md) · *ft*
+- [US tariff receipts surge in Donald Trump’s trade war](08af277f-13d5-4294-ab25-1866b5233abe.md) · *ft*
+- [Investor fright over Reeves’ tears shows fragility of UK finances](a000f4d8-8032-42a0-8cc2-7105fbdd7c26.md) · *markets*
 - [Labour’s squandered promise of stability](2eb1a5e8-bc92-4381-9940-6da66728d23c.md) · *ft-view*
+- [Brazil’s Lula visits former Argentina leader Kirchner under house arrest](8a6ff2b2-238a-41fd-aaed-cfdc3d5cf025.md) · *ft*
+- [Mediators move closer to securing Israel-Hamas ceasefire in Gaza](b597350a-5fe5-4601-a4ce-156d9d136cfc.md) · *ft*
+- [The dilapidated dollar](4e70fcdd-6461-4f9b-b073-932bf3c7ef55.md) · *markets*
+- [FirstFT: Trump gets his Independence Day present](235feeee-13ec-40d7-a291-802c24e11b94.md) · *ft*
+- [Such Brave Girls season 2 review — BBC sitcom is still unremittingly bleak and funny](a5d3577c-ba38-4786-af7c-104092e40b7f.md) · *ft*
+- [Donald Trump’s ‘big, beautiful bill’ provides windfall for US immigration crackdown](e0e53112-dd23-4dec-9454-635ecf88d807.md) · *ft*

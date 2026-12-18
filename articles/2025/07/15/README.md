@@ -1,16 +1,106 @@
 # 2025-07-15
 
-12 articles · [July 2025](../README.md)
+102 articles · [July 2025](../README.md)
 
+- [Letter: Attacks on Iran slow nuclear programme yet solve nothing](1e6eb713-d1ec-4741-aaf7-ba1396500066.md) · *ft*
+- [Measles cases soar in Europe as vaccine coverage falls short](bfbc8afc-111d-4975-9381-0fc69ccd7b0f.md) · *ft*
+- [India looks for ‘low-hanging fruit’ in high stakes US trade talks](075b8ad9-4600-4ced-bd95-719bb69d694a.md) · *ft*
+- [Australia’s Anthony Albanese walks US-China tightrope in Xi Jinping meeting](57e10c1f-a031-47a4-8997-ceb8f12f57de.md) · *ft*
+- [China’s ecommerce giants battle for instant delivery crown](3ee074a1-0210-4f09-ba6a-563ad0860aa3.md) · *technology*
+- [China’s GDP grows 5.2% as exports show resilience against Trump trade war](a82856b1-2d55-4ce3-9c3d-5df6e4e66b39.md) · *ft*
+- [Nvidia shares climb as White House relaxes export rules on China chip](ba0929bd-5912-44fb-9048-c143aced4c8a.md) · *technology*
+- [Washington weighs in on crypto](87c2586f-5d3c-42d1-9776-b88a23a1c5fa.md) · *ft*
+- [The small mining company that won backing from the Pentagon — and Apple](79b1693a-0788-4dc6-b431-027695534c62.md) · *markets*
+- [Starling Bank weighs New York listing as part of US expansion plans](8d593e03-c0a0-45cf-9aba-f57b7fa2edef.md) · *markets*
+- [Viktor Orbán’s son-in-law defends fortune as Hungary’s elite face backlash](156c3ab4-9998-411d-b1bd-60b51482d9d3.md) · *ft*
+- [Tony Hawk’s Pro Skater 3+4 review — updated skateboarding games offer bittersweet nostalgia](83ced525-1723-4ec3-8626-29ce2ad55919.md) · *ft*
+- [The best summer sandals](b216a226-9ef0-43f0-8f49-cfe5db5f04ea.md) · *ft*
+- [The Mesopotamian Riddle — the race to crack ancient languages](47827b9d-5af6-4926-8921-ff6ffa7b02a4.md) · *ft*
+- [Why a clean sweep on tax reform is the easiest option](5a0fd689-cdc6-4650-9a23-51b00110fc7b.md) · *ft*
+- [Catastrophe bond sales hit record as insurers offload climate risks](fcaf9230-fed8-4d35-9626-7abec8cc95ea.md) · *markets*
+- [EU’s Russian asset plan equals expropriation, warns Euroclear](7c6ae0e9-aebf-4793-8bc1-35c695466381.md) · *ft*
 - [Post Office scandal clouds Fujitsu’s AI rally](cbc26f40-f527-4b3b-a8fc-497e0a41fa19.md) · *lex*
+- [City leaders call for ‘tax certainty’ from Rachel Reeves](655a589f-6575-4b71-aa32-bad88f54d043.md) · *ft*
+- [Universities in England at risk of long-term decline, says British Academy](31628e20-62a5-41a0-b53f-0c7b725fd397.md) · *ft*
+- [Arles photography review: have photographs lost their power?](56931006-aec4-42d2-9468-564c4f5a5c30.md) · *ft*
+- [Twilight of the M&A giants](d5a713c5-74e6-43db-8a47-7446b1a67837.md) · *ft*
+- [How BYD caught up with Tesla in the global EV race](81f97fd3-c889-46af-990c-051d32821102.md) · *technology*
+- [EU weighs sanctions on Israel as concerns mount over Gaza aid deal](012e035e-dbea-44f2-a8a4-f0989b070a31.md) · *ft*
+- [BDO’s audit work strongly criticised by UK regulator](0674f368-dde8-4561-908e-9da60e5dd494.md) · *markets*
 - [Student loans: a drag, not a disaster](c96d56ba-7ada-45f0-b922-45043fba8d58.md) · *unhedged*
 - [The ECB’s song of fire and flood keeps getting louder](79fccf47-7fa7-40e6-8021-630386050e11.md) · *alphaville*
+- [Bank of England delays part of post-financial crisis banking reforms](ca0c39b6-417f-40d9-8432-487f1901f99a.md) · *markets*
 - [FTAV’s further reading](17020d9f-68c2-4f75-a3c0-4b1e31c0679c.md) · *alphaville*
+- [EU eyes retaliatory tariffs against US aircraft, cars and bourbon](0982d335-da35-418f-a6bd-f91a255fccf7.md) · *ft*
 - [FTSE 100 hits 9,000 points for first time](17c00905-6905-4f5f-ac6c-362c16ab8c36.md) · *equities*
+- [Barratt blames lack of international buyers for missing home sales target](39f9abd1-ea4a-44ac-bbb3-24dfa39e8103.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](2e0dcb76-2daf-45f2-b534-ef5ad4a09c84.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](2ebe0154-6ee1-4c45-94c8-7a539a6481aa.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](316edce0-4784-4ee0-be77-5d469ffcfb2f.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](4e684918-269e-42f1-b158-0c724151b8ea.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](4eccc5b7-ba5d-4cc8-b7c2-e7b267bf7717.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](520c5e9b-9490-4a4e-9795-d0d96b6649a8.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](574b8247-68e5-4179-9bf3-b6400c295cd6.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](6cf6d546-99d7-45f6-bd26-c2a13fcc0f6c.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](73f348f6-4982-4c3f-952c-67bd876d3fdf.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](7bf92657-3ecf-41dd-be6d-7e908c3d8491.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](84c7d513-38b5-4818-afed-3b46ab7dcac4.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](8cf2855c-3490-48be-97c8-bb0a08c1f08a.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](8dcf89c1-1695-40c4-93f9-97207abf1304.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](a4b6da57-39b8-4b01-8d81-f509506f5de8.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](c02ae8a7-badd-44f2-a530-1fbc714269cd.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](c100c9d1-3001-4c1e-9010-e0d599774808.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](c16e2f7b-a22f-4c8f-bc43-abf9cac0984f.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](c1f72865-dcb7-470d-a7f6-2211f1332ce1.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](c5e1bd25-0987-42cc-bf98-c198733f8ed7.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](ca48df71-6687-4ea0-a709-f55e293483d7.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](f6a87386-1358-4c17-b657-adb10a868542.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](f86d64b0-254c-46af-9953-309213eff014.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](ff619c34-6c56-40e4-a971-f359eebd220b.md) · *ft*
+- [US bank results as it happened: JPMorgan and Citi say consumers are ‘healthy’; BlackRock assets top $12tn but inflows hit after big client withdraws $52bn](ffdaa05c-dea1-4156-854e-6a0cde65157f.md) · *ft*
+- [Move over, matcha: a hojicha latte is summer’s buzziest order](45d8d878-605f-4b2d-bfeb-70f8c9fc60c1.md) · *ft*
+- [The Dandy — Peter Andersson’s sumptuous social history of fashionable men](95962a78-6a39-4ddb-bd98-06929a88dcae.md) · *ft*
+- [M&A bankers find dealmaking tough under Trump](ceae0e9a-a726-49a6-9056-8a1866325337.md) · *markets*
+- [Bridge: while establishing unlikely suit, avoidance of dangerous opponent paramount](2b5dd426-cf77-418e-8277-24373517881f.md) · *ft*
+- [Inside Mark Carney’s ‘grand bargain’ with the Canadian oil industry](2e182363-2e88-447a-8609-4fe86343e574.md) · *markets*
+- [How one of the gravest security lapses in history was kept secret](dbbaec3e-12c7-4f3b-9428-e5d533118174.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](3294dd7c-9a61-463e-bb7d-54e839446c5d.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](3453f535-5d46-4c6d-bfe7-2f2b8359ec07.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](43b84bb3-30e5-4c29-98d6-aa0df8ccd9e4.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](4a64f45b-8866-48c2-949c-065ce795f4f0.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](50275ecc-ebc8-46fd-99ce-76756ae4885f.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](5de8cc1a-a5d0-499f-b051-eaeb6d650610.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](60c8727c-0388-4f77-99f5-989da06c5d61.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](818e87e0-6512-40c1-b5da-e59af4d04cdc.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](86f21aa6-59ce-4e82-ac8b-f97a9fe9a30f.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](91634ed1-7ad9-45ed-ba2a-e44886ac13ea.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](ac484fb8-8206-4dc2-ba46-5641dbafbc5e.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](bab154ec-859f-44d9-899a-cf0a2a5b9dbd.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](be755c80-b114-4ca2-a57f-c057971541ef.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](d162fe49-b8a7-4426-b0da-c428b59273c3.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](ec187878-9f6e-435f-84ce-e6ea08c36d01.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](f4bd1f4c-766f-4fd0-a011-15e86545e7bb.md) · *ft*
+- [Aspiring Fed chairs play to an audience of one](4373da0e-6471-435a-915c-634afbedb0c6.md) · *ft*
+- [The British state’s battle to contain the fallout from catastrophic Afghan data leak](ac7326c9-68ff-4bd5-b405-7952914e372b.md) · *ft*
+- [US inflation reaches 2.7% as Trump tariffs hit](65b1fb44-6391-4f74-82db-2d7eb6aaafa9.md) · *ft*
 - [Chinese stocks go down at night because no one trusts anyone: study](a5db3a7d-a22a-458c-a04f-717fc93ae002.md) · *alphaville*
+- [A quick guide to the Afghan files](f6f72b52-856d-4c1e-bf6e-4f123d996600.md) · *ft*
+- [Crypto is top money laundering threat, warns new EU watchdog](84a4d927-3597-4c51-b8c9-86215f682eda.md) · *markets*
+- [Donald Trump’s frustration with Russia boils over](633fb2ed-0f1c-484f-ae2b-50c9f6bb7b96.md) · *ft*
+- [June inflation shows US tariff pressures building on consumer prices](0e0d53c1-2c5e-43f7-bf45-4d6dfbc327a6.md) · *ft*
 - [Investors pile into US tech stocks at fastest pace in 16 years](03637c5e-312d-44c0-98bd-fbbd1d354530.md) · *equities*
 - [A return to tariffs, Taco or not](aaefe3d3-fa3c-4dfc-b04b-5df203e420f5.md) · *martin-wolf*
+- [Bankrupt tycoon René Benko hit with criminal charges by Austrian prosecutor](a2200443-e920-45d4-a14c-37b89b9d1594.md) · *ft*
+- [Food, fat and pharma — what is really wrong with what we eat](4d46ba9b-4866-4574-8455-e0452d7bce50.md) · *ft*
+- [French PM proposes scrapping national holidays and freezing spending to cut deficit](4cc1b5e6-e506-4878-9c7b-dcabb2338c31.md) · *ft*
 - [Silicon Valley is creating plum jobs — for the fortunate few](a90f80aa-0318-45f7-bb5b-618aba7895b6.md) · *lex*
+- [Nvidia and Jane Street back Mira Murati’s AI start-up in latest fundraising](136c04f2-787b-4ec3-9e0e-11eda682d52f.md) · *technology*
+- [UK extends subsidy contracts in boost for wind and solar developers](cb6d9f4e-fcdd-43fd-86d0-fe9117892041.md) · *ft*
+- [Renault shares slump 16% after it warns of lower profit margins](5485c914-8f8f-482c-8163-28cc68316833.md) · *ft*
 - [Wells Fargo reboot should put smaller US banks on guard](efc2594f-6553-47a8-8068-a96b112c4d5b.md) · *lex*
 - [A costly shambles for the British state](3e48dc20-6392-4dd2-a121-6680dd169be3.md) · *ft-view*
+- [Donald Trump announces trade deal with Indonesia](bd753b35-816e-42be-9697-9f6f230fdd32.md) · *ft*
+- [Heinz, Kraft and Warren Buffett](75cc6357-db62-4eab-9d04-26c597efc70b.md) · *ft*
+- [Howard Lutnick says easing of Nvidia’s AI chip exports linked to China deal](ad5a6df0-da1d-4246-80c2-387d5cc7c541.md) · *technology*
 - [Reeves gives UK banks a gift they don’t really need](14c66154-b444-43e3-9599-0b6d7d4c557a.md) · *lex*
+- [HMRC does not know how much tax billionaires pay, say MPs](60fb69b2-f464-4f86-ba03-2ec69af5197c.md) · *ft*

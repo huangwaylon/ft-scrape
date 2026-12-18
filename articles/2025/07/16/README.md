@@ -1,15 +1,91 @@
 # 2025-07-16
 
-11 articles · [July 2025](../README.md)
+87 articles · [July 2025](../README.md)
 
+- [Letter: BCG’s Middle East work could deter top talent](50e4850d-2df6-452d-a01e-ebd9290e681a.md) · *ft*
+- [Letter: Surfing a heatwave](b62f165e-01d3-49b8-ae5e-f390ebb4bce0.md) · *ft*
+- [Letter: Well done, UK, for fixing the non-dom tax anomaly](5e9dbba1-9110-4fd4-a66e-10f73c67ce27.md) · *ft*
+- [Letter: US tariffs fallout stokes resentment in rural areas](361bb9e5-bc74-4bfe-9085-b48a4f8ac710.md) · *ft*
+- [Letter: Nato plan is chance for a networked defence system](2998163b-bb65-48ff-a115-a4835c18f1da.md) · *ft*
+- [Letter: Britain must learn from Greece and cut spending](61d37779-e635-498d-993f-adcbb82e789e.md) · *ft*
+- [Letter: Texas flash floods hold lessons for next time](aa8b393f-1257-4434-9ea2-8f51b8d3dc04.md) · *ft*
+- [Letter: Weakening EU deforestation law sends a dangerous message](349a4ca1-c723-4b97-b86f-ad7503b6e02d.md) · *ft*
+- [New York’s Zohran Mamdani wins over some of the city’s business elite](f172fc63-422f-4016-a0b7-ac155eb50f81.md) · *ft*
+- [Tree vandals sentenced to more than four years](93aea569-a23c-4f29-b7d4-ddef57e8b0ff.md) · *ft*
+- [Transcript: Episode 6 — Maestro](4420ed37-f428-4b6a-843a-7f11055fe669.md) · *ft*
+- [Why the UK kept an Afghan immigration scheme secret](0a828f6a-fc77-4f78-a0e8-c1243554858a.md) · *ft*
+- [Inside BCG’s Gaza work scandal](c46c8384-5769-4223-a1c2-e6671744aeca.md) · *ft*
+- [Iran’s rival factions trade accusations after Israel war](d1ca58cb-7243-4fd1-803e-de4ee61a36fd.md) · *ft*
+- [How a decade-old Italian scandal landed at door of Deutsche Bank’s CEO](165edc5b-3b74-4036-ad89-576843dc61c6.md) · *ft*
+- [We Are Green and Trembling — the haunting, hallucinatory story of Antonio de Erauso](7c0709fa-7d34-4c2b-ab09-22bf6230d906.md) · *ft*
+- [A deep sleep in Italy’s new five-star cave hotel](2e9fa8b1-50df-4fb9-adb0-9f345c1dbd02.md) · *ft*
+- [Exploring Lekki, Lagos’s most dynamic district](4888e2e8-b04f-44a0-9ecc-de75b65ea0ef.md) · *ft*
+- [‘Fire’ is now the greater threat to investors than ‘ice’](9c4d99d0-bbc5-496a-a5c0-e4ec0303e9a2.md) · *markets*
+- [Brussels pushes schools to serve ‘made in Europe’ fruit and vegetables](d2b736b0-03d2-4c90-831c-cbdbfe17fbca.md) · *ft*
+- [Are Junior Isas the best savings option for children?](7adf7334-a351-4cac-b116-297ddbea21df.md) · *ft*
+- [Consumers face fees of £175 an hour for quitting car finance claims](4fb7c352-818b-425d-bb4c-3e4fd383a8f7.md) · *ft*
+- [Proteins in human body reveal warning signs for Alzheimer’s and Parkinson’s](f9fa691c-4502-4324-9c4b-b3252abfc40e.md) · *ft*
+- [The art market has become a hamster wheel — can its players afford to step off?](01aa09e2-b9a6-4572-86e3-e4c332aff682.md) · *ft*
+- [In search of the perfect hat](c77fdeae-b7c7-4310-b86d-6f4ee047ff42.md) · *ft*
+- [Brussels moves to placate Paris over South American trade deal](219e5f23-8747-42db-8b96-70d4b71f07ba.md) · *ft*
 - [Trustpilot’s 5-star rating feels a little generous](3e8d1a91-75fe-4247-9341-3f8abdc12136.md) · *equities*
+- [Venture capitalists seek a ride on the defence bandwagon](2c3814f9-5386-4c2e-b6bf-de697630e9ec.md) · *technology*
+- [Transcript: Inside BCG’s Gaza work scandal](7a3a082b-9093-4e9d-acf2-281d2823cd31.md) · *ft*
+- [Transcript: Why the UK kept an Afghan immigration scheme secret](ca08cfde-944e-4285-8191-ae534d3a81b6.md) · *ft*
+- [Donald Trump reaps $50bn tariff haul as world ‘chickens out’](82e32f7c-47e2-4e96-bb53-a58377e18aa9.md) · *ft*
+- [Analysts’ views: path of ECB rates more contested in 2026](203c4b0b-692d-4635-8e89-416159181835.md) · *ft*
+- [EU sets the scene for two-year fight with budget overhaul proposal](4dc45535-29af-4003-b53a-028f44bb0a5e.md) · *martin-wolf* (technology)
 - [Tariff inflation arrives](eae345fb-28bd-4834-bebc-9ed4e23a20bf.md) · *unhedged*
 - [FTAV’s further reading](78a8eb91-dd5c-477d-bd30-87ad3834eba9.md) · *alphaville*
 - [How some sunshine will affect Europe’s bond market](2a43670c-967d-44be-80cc-6671b0c90c00.md) · *alphaville*
+- [Chipmaking supplier ASML says Trump tariff impact ‘less negative’ than expected](4a9a6206-7755-44c4-8b7d-66f927c0308e.md) · *technology*
+- [Hotter UK inflation unlikely to derail quarterly pace of rate cuts](72a6c130-789d-4467-9b2a-a9036ceffbb7.md) · *ft*
+- [Hiding scale of Afghan resettlement was a policy error](f8c87f52-ba3e-4d21-b257-5b85fb052d8e.md) · *ft*
+- [Nvidia chief vows to ‘accelerate recovery’ of China sales as H20 chip ban lifted](e30a643c-c6ec-4e9d-abdc-ef0ab6e2579b.md) · *technology*
+- [Stellantis to end development of hydrogen vehicles to focus on EVs](21587019-83eb-42e7-a220-5933ecc4992b.md) · *ft*
+- [Recipe: Lamb skewers with barbecue-enhancing tomato butter](ed18303d-69e4-47f8-b7b3-ea86c7882f5a.md) · *ft*
+- [Private equity and the crushing cost of UK vets’ bills](75da8124-244d-4c12-80fb-4927f2bb0f0f.md) · *ft*
+- [Six summery ways to give it](27b7dfeb-bfa4-456b-9f18-3362e076ff70.md) · *ft*
 - [Rachel Reeves’ limited pitch to Britain’s financial sector](c5839730-506f-4d9e-979a-9611a2cb51d7.md) · *ft-view*
+- [Japanese pharma executive sentenced to 3.5 years in China for espionage](bdc22aa3-7567-49af-9a88-9d498f069ebc.md) · *ft*
+- [Israel strikes Syrian military headquarters in Damascus](4305ea3a-09b6-4cef-8b04-99f1eb6106ce.md) · *ft*
+- [Guinness owner Diageo to replace chief executive Debra Crew](aef5c197-6353-4b60-9232-8e9f6f1695e5.md) · *ft*
+- [The Blood in Winter — Jonathan Healey’s gripping prelude to civil war](9a97b899-a97b-4921-8942-e4dc3ef96973.md) · *ft*
+- [Scottish estate switch up: ‘Now it’s not all just about how much you can shoot’](398055c6-d4a1-4420-9ff1-3591cfece9b3.md) · *ft*
+- [The financial front line of Russia’s war](fcc79910-8d78-4c74-aff7-2619271ca410.md) · *ft*
+- [Allianz boss warns Germany risks becoming ‘sick man of Europe’](1b40d5ae-fd59-48fa-b139-bd690274b852.md) · *ft*
+- [Trump and Maga are no longer the same thing](0871d78d-e407-4848-b67b-bea0fdf674bc.md) · *ft*
+- [US sends migrants to Eswatini as it steps up deportation campaign](fbd1332e-e8ac-4e30-a012-44f00b3a13b9.md) · *ft*
+- [Goldman Sachs profits jump 22% after investment banking gains](4bbe582c-b130-4e20-acbd-4976a517be61.md) · *ft*
+- [Bank of America boosted by bigger loan book and robust trading](b09fca64-2451-4e7d-bfee-189c2f66a0c3.md) · *ft*
+- [Morgan Stanley says wealthy clients ‘bought the dip’ amid tariff turmoil](80a80528-493d-49ed-a95e-0e090873d383.md) · *ft*
+- [UK government auditor questions MoD disclosures of Afghan data leak](00b822bd-5efe-45f2-8136-8a6ed39cf50f.md) · *ft*
+- [Gaza stampede at GHF aid site kills at least 20](499aae5f-b889-466f-89aa-b1e95a1f4e50.md) · *ft*
+- [Why politicians need to get over their tech insecurity](36eb9fb2-ba79-4eae-8d08-f719bba700f8.md) · *technology*
 - [Should investors care about ICE raids?](351c654a-f719-4c9f-9082-413afb9eff87.md) · *alphaville*
+- [UK insurance industry wins lower capital requirements for in-house risk managers](b675bf8a-12e5-4ecd-87c2-37f56d1dbffc.md) · *markets*
 - [Introducing P/BYD, an exciting new way to rationalise nonsense](e69adde3-594a-4ea5-afae-e44e5f1c878b.md) · *alphaville*
+- [OpenAI to take cut of ChatGPT shopping sales in hunt for revenues](449102a2-d270-4d68-8616-70bfbaf212de.md) · *technology*
+- [Keir Starmer suspends four rebel Labour MPs](5852e98b-8305-4342-b99f-1e462e1c4020.md) · *ft*
+- [UK counterterrorism scheme needs to include violence with no fixed ideology, says report](b35c8e7b-a888-4fcb-835b-c8f8778cada3.md) · *ft*
+- [US companies in China decry overproduction as price war hits profits](9a0814c2-381c-462a-aae5-ffcabd999b93.md) · *ft*
+- [Turkish court sentences top Erdoğan rival to prison](8633df02-d97e-4f1c-b197-a18df601dd7d.md) · *ft*
 - [‘Amazon of guns’ backed by Donald Trump Jr sinks on stock market debut](a30941cb-feb6-47ce-a409-752fd4da1cc0.md) · *equities*
+- [The great French comté clash](39c24a5e-2c5f-4fad-b9dc-539498e15ede.md) · *ft*
 - [Goldman boss takes Wall Street’s ‘most improved’ award](9abfebb8-afb4-4bed-9386-5199ef9e1dc1.md) · *lex*
+- [Why the ‘silver economy’ is the future of work](bfde6d54-9370-47dd-a7a3-6466c1292b03.md) · *gillian-tett*
 - [A struggling Diageo needs a steadier hand](a7a2d8a0-6d56-40cd-afce-fead069c48f0.md) · *lex*
+- [As Germany’s centrists squabble, the far right prepares to pounce](229020e1-3a4d-4850-b330-95929a9eea34.md) · *ft*
+- [‘Confusion’ reigns over cost of UK’s Afghan rescue scheme, says spending watchdog](03f52ca3-354d-4cb6-87f4-dc7ecebe0007.md) · *ft*
 - [Trade tariff game theory, with Dmitry Grozoubinski](4461b569-f12c-422a-afb0-29091a158423.md) · *alphaville*
+- [Citi’s new banking chief steps up poaching of JPMorgan dealmakers](8dd501e9-609b-46ab-bb40-9e853a7b5864.md) · *ft*
+- [US trade representative pushes defence start-ups to fill manufacturing gap](2728dcb7-be8c-47ba-bab2-ccee30760854.md) · *technology*
+- [Benjamin Netanyahu suffers another blow as second Haredi party quits Israel government](04f6f100-4e5d-4619-9b98-9afa90d0766f.md) · *ft*
+- [UK green energy groups warned they would lose subsidies under a Reform government](5c5b01aa-f511-464c-9437-2ce11d64d005.md) · *ft*
+- [Babies born with DNA from 3 people in pioneering UK IVF trial](258097fc-01af-4d4c-a515-991a1efda8ec.md) · *ft*
+- [UK and Germany join forces in push for lucrative sales of military jets and hardware](3b1273e6-0d8f-461f-a653-b74d74bb7f99.md) · *technology*
+- [United Airlines boosts outlook after ‘acceleration’ in travel demand](7d0eba7e-4825-47bf-97e0-13003950963a.md) · *ft*
+- [FT Crossword: Number 18,109](0d11df7a-84f1-455f-b8b3-345d4e829303.md) · *ft*
+- [A weak yen is the root of Japan’s lurch to the right](ab6225e7-2808-496b-aec4-2fedc3653c5b.md) · *ft*
+- [Alimentation Couche-Tard drops its $46bn pursuit of 7-Eleven owner](3311f06e-fe9c-4537-b9d0-d9d01e648a5c.md) · *ft*
+- [Correction: UK wind and solar farms](56503d4c-f153-4340-b469-f1a0afb90e29.md) · *ft*

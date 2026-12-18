@@ -1,14 +1,72 @@
 # 2025-06-30
 
-10 articles · [June 2025](../README.md)
+68 articles · [June 2025](../README.md)
 
+- [Letter: Founding father’s vision is being cast aside for wealth](532262d3-27fe-4951-8693-78b17c82c360.md) · *ft*
+- [Letter: Why Google may be near its Yellow Pages moment](f903c3dc-e54d-4b8a-be44-1a5cedffba2c.md) · *ft*
+- [Letter: British Jews deserve better than board’s heavy hand](59dfcacb-e20d-48fa-87b5-f65aebd18951.md) · *ft*
+- [China’s manufacturing activity shrinks for third straight month](fa7a3d68-639b-44c9-ab44-fd7e52a6bc57.md) · *ft*
+- [The boomerang bankers for whom escape becomes exile](b240e3cf-c34d-4ebc-8b2a-d71ef62e6c07.md) · *ft*
+- [See a physio, quit the fizzy drinks: employers intervene to stem ill-health exodus](deab2dc4-b202-408c-b4ef-a5dc5cacef54.md) · *ft*
+- [US banks are hungry for deals](0fb717da-cb79-4ecc-9474-bf449f80cc90.md) · *ft*
+- [European companies look to France for domestic rare earths sector](c3fef6ff-ae3e-4881-9759-eafb0503a90b.md) · *markets*
+- [Wimbledon 2025: the players to watch](083886f6-bebb-40fc-b0f0-de9491a0fe89.md) · *ft*
+- [Klarna accelerates shift to digital bank ahead of second IPO attempt](c0b696e0-4453-4f2a-a762-ba1f33f958a7.md) · *markets*
+- [Breaking down barriers: NHS project built on collaboration leads to better patient care](73345cdb-a77d-46a7-8ded-fa15b44b74a6.md) · *ft*
+- [Russia grooms Ukrainian teens as spies and saboteurs](5cb5ebf9-bfb3-4a50-bc2f-79540baf8f87.md) · *technology*
+- [Why rocketing cocoa prices are not benefiting West Africa’s farmers](069a7c43-1fda-48b0-b6c9-d009abb19950.md) · *markets*
+- [US shoppers ditch Shein and Temu as Trump closes tax loophole](eadd4e22-27ca-4d86-9324-2106da02b7d1.md) · *ft*
+- [Why Nato is a model for global financial regulation](565a6f2d-2662-4d86-b957-ffcd7431fa1f.md) · *markets*
 - [The world is changing, the US market is not](6d247f2b-0c0c-44e6-b6cc-25b3b9197091.md) · *equities*
+- [Poland to boost howitzer shell output in face of Russian threat](425d4fab-6405-4bd8-b4a1-d6ec6a016f83.md) · *ft*
+- [Smelters say they are losing power battle with Big Tech](deab6a77-12f2-4b66-a9f7-2625654fb493.md) · *markets* (technology)
 - [US stock market comeback tests investor faith in rotation to Europe](5ff8625e-7255-4a8d-8686-377a33ace8b5.md) · *equities*
+- [The US can beat China on critical minerals but not by copying it](a38ae045-f0a9-47ab-b76b-94cfcec1227f.md) · *markets*
+- [European ports ‘overflowing’ as Trump tariffs cause congestion](2d155bde-5c99-4829-a2d2-1e8c289f083b.md) · *ft*
+- [Pension pots of savers at risk from new UK rule, industry experts warn](b23fbc1e-2819-4faf-b386-ace550783571.md) · *markets*
+- [Hedge funds lured by private credit boom](03b27481-dd5d-4840-9b89-34a57a52a1d2.md) · *markets*
 - [More joy with US insurers’ affiliated assets](a3ba9d10-7240-4c69-881d-293b30d02dcb.md) · *alphaville*
 - [Meta and private credit](05727499-8bf6-4c56-8904-cc6292eb2469.md) · *unhedged*
+- [Bupa fined $23mn in Australia after ‘unconscionable conduct’](6ff61ec1-4b03-4991-b038-74d7f4a97f37.md) · *ft*
+- [WHSmith takes haircut on price tag for high street business](07185913-7661-426d-a62e-efc9d07c7c7a.md) · *ft*
+- [Denser, smarter cities will boost UK productivity](57678fab-d49d-492e-a587-025c736b379e.md) · *ft*
+- [UK disposable income falls at fastest rate since 2023](08a1004c-4378-4eb8-9b2f-87ca63b3873f.md) · *ft*
+- [South Korea lifts 14-year ban on ‘kimchi bonds’ after dollar-backed stablecoins frenzy](0f93c015-6e1f-4ef3-accc-8d060983284a.md) · *markets*
+- [Norma’s long awaited return to La Scala is a ravishing success](803fb28a-872d-4333-8625-0ef8897f5830.md) · *ft*
+- [Understanding Iran: books recommended by FT readers](60df1086-ce92-43f6-b028-d5107ebc5894.md) · *ft*
+- [UK mortgage approvals rise for the first time this year](f0178c67-e74c-4438-a7b4-95de0e6c662b.md) · *ft*
+- [US dollar suffers worst start to year since 1973](59c07f63-3331-462b-b9e3-d1bcaea69fce.md) · *markets*
+- [India enters a war of words](d56a09ea-5514-49c1-a776-5866bdce1039.md) · *ft*
+- [‘Supply shocks’ threaten fight against inflation, warns ECB’s Lagarde](d5bc974c-8443-49d3-8ddf-1bb0330f90ce.md) · *ft*
+- [Intimate Apparel theatre review: a gorgeously fine study of early-20th-century New York lives](7d4610d0-9452-4e1b-b2d8-9569bace2110.md) · *ft*
+- [The EU’s plans to change the world will fall short](9802d1c9-0320-43ae-97e1-c8e05dbd0a29.md) · *ft*
+- [Nato’s summit cannot disguise Ukraine’s plight](fd4fe246-3dd7-449a-8740-70bcb0ba08a9.md) · *ft*
+- [Nissan seeks payment delays for suppliers as it plans to cut 250 jobs at Sunderland](e7c4110e-26ba-41e2-9309-ff90794ec6c0.md) · *ft*
+- [Glastonbury 2025: Olivia Rodrigo and Robert Smith unite festivals present and past](9f2bab19-627b-4056-816b-3a195606e499.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](a0c89445-4a55-4754-848d-1d839255dfb4.md) · *alphaville*
+- [Microsoft claims AI diagnostic tool can outperform doctors](149296b9-41b6-4fba-b72c-c72502d01800.md) · *technology*
+- [Revised UK welfare reforms to push 150,000 into poverty](de5e7c4d-b3e8-440b-aeef-437141fe2865.md) · *ft*
+- [Turkish stocks surge after court delays case against opposition](2381ddf6-4cac-4967-aeba-715c9f45868e.md) · *ft*
 - [Rachel Reeves set to cut cash Isa allowance](01371783-0399-412b-82be-c87f3a60ff8c.md) · *equities*
+- [Dressing up or giving up? The heatwave trials of commuter clothing](aaa210a3-8233-43f0-9d0a-5cc29edb122a.md) · *ft*
 - [Private equity’s big tax perk is the one that got away — again](cfae5330-2665-4fd3-9ac8-c8b77ddd5651.md) · *lex*
+- [Trump administration says Harvard violated US civil rights law](951a76d6-f06b-4aa9-8f32-b8c95bc1847e.md) · *ft*
+- [Glyndebourne’s dizzying new Le nozze di Figaro barely pauses for breath](076e98a7-9b8f-4408-a6be-e826485f626a.md) · *ft*
+- [Pedro Sánchez aide held in prison over Spanish kickback allegations](e1109ca8-e745-4587-b5fd-1df4d863be67.md) · *ft*
+- [Labour had a theory for acquiring power, but none for how to wield it](46bafc1e-2d36-43a9-ae52-d82f602ec0fb.md) · *ft*
+- [Hauser & Wirth owners join wealthy UK exodus with move to Switzerland](ca400d41-99e1-406f-a7dc-a6ba94ed0514.md) · *ft*
 - [Silver, the precious metal ready to outshine gold](4d98e095-a3d9-4c40-9597-3948ba6208b3.md) · *lex*
+- [Trump tax bill creates green power winners and losers](f9528754-4f33-4f7b-97e5-7572b3f74cc6.md) · *ft*
+- [Google agrees deal to buy power from planned nuclear fusion plant](63c3d7b6-2eac-4c63-a650-8a140b64738c.md) · *ft*
 - [An inauspicious anniversary for Labour](65978727-fb1f-4923-9fb9-7ccc8158a33f.md) · *ft-view*
+- [Donald Trump lifts most US sanctions on Syria](458a5122-bf22-46fd-9fdd-082e005aed96.md) · *ft*
+- [US judge orders Argentina to give up majority stake in state-run oil company YPF](c2e01b43-92b8-4e80-b118-2c1940d488bc.md) · *ft*
+- [New UK government app to streamline access to public services](5d3c3792-7abd-40b6-b537-995d5cbf5be8.md) · *technology*
+- [Boeing appoints new CFO amid turnaround campaign](44e59cbd-d066-4251-909d-cf63387ea23f.md) · *ft*
 - [Hong Kong’s bull market leaves China behind](057468de-470c-40a6-8662-d8b61c5058b6.md) · *equities*
+- [USAID cuts threaten 14mn extra deaths by 2030, warns study](945a0301-2bf5-4e0f-bdc4-f07f82891cb1.md) · *ft*
+- [FT Crossword: Number 18,095](eaab439e-66ec-4786-a01a-b0d8ed425002.md) · *ft*
+- [Dry weather pushes up UK food inflation as harvests suffer](aeeff8eb-9a1c-4caf-a3fe-faf09ae3ea31.md) · *ft*
+- [China left off toughest tier of UK regime tracking ‘covert foreign influence’](1fc73966-6353-4678-80fd-f6ba6bcba0c1.md) · *ft*
+- [Letter: Thatcher and the idea of a long-term economic policy](4a09b3ab-f461-4dff-b2b8-dbff2382aed8.md) · *ft*
+- [Letter: It’s tragic how US debate on vaccines has been hijacked](68c6b87f-0f48-4e3a-b52e-35bfa88909b7.md) · *ft*

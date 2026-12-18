@@ -1,26 +1,62 @@
 # 2025-05-24
 
-22 articles · [May 2025](../README.md)
+58 articles · [May 2025](../README.md)
 
+- [Letter: The cryptic X-word used to be highlight of my week](d95ab1d0-e422-4c3d-99d6-6227bdc6c2a9.md) · *ft*
 - [Letter: Danish painter piece raises not just a question of dates](63d271d5-a728-4975-b13b-f831221984b2.md) · *ft*
+- [Letter: Kristofferson cover that won Sammi a Grammy](0e4110b3-7a85-45b4-8ff1-43847905335e.md) · *ft*
+- [Letter: Aural phenomenon, but hardly music to the ears](564cfabf-b661-4a10-ab6d-2d89d7012c39.md) · *ft*
 - [Letter: Begum has been punished enough for her mistakes](7d2c53ae-240c-4a44-b07c-5ccf25c58517.md) · *ft*
 - [Letter: Finders keepers — the debate over India’s Buddhist relics](0db5fc71-36b7-4bb1-8227-10c45db24a96.md) · *ft*
+- [Letter: The irony is it takes two Frenchmen to explain Maga](a21d7f0e-a86d-425d-ba75-91e87b1d4782.md) · *ft*
+- [Letter: How gentrification became bane of the ‘bargain basement’](5943806e-41ce-4657-b41c-f91b4ee52a6a.md) · *ft*
+- [Trump’s next 100 days](60a89a3e-bbd4-4e14-8bc1-3cb6ab682b28.md) · *ft*
 - [Swamp Notes: Trump’s next 100 days](ccee5b62-27d4-4d9d-afc3-a21ac9c51768.md) · *ft*
+- [Trilogy 3 review — Chick Corea last tour captured in a dazzling album](e70451e7-5ea5-4de1-becc-2b12b0dd5c14.md) · *ft*
 - [This is not just any cyber meltdown: will shoppers forgive M&S?](71bf35b0-740f-472f-96c6-86a9458e5844.md) · *technology*
+- [Ancient India at the British Museum review — were these deities really so benign?](325026d7-39ed-45b1-9c58-29eefcbe326c.md) · *ft*
 - [How ‘longevity’ became the new buzzword in health](7295d51a-7796-45ca-9059-372e47bda06a.md) · *ft*
 - [Mocked as ‘non-existent’, German town hopes cup final will give it last laugh](838f6095-22d9-4888-bcce-9d025c503296.md) · *ft*
+- [Bill Belichick and the exquisite cringe of the age-gap romance](c9e68631-4be4-4662-911e-e3c505c33d06.md) · *ft*
+- [The curious case of London’s hyper-regional pasta](4e3f0128-ea52-44b7-8a32-0c0b1aa6db46.md) · *ft*
+- [These New Puritans: Crooked Wing review — songs that shimmer and pound](dea6d5fc-030a-4d6b-b62c-1d310142479e.md) · *ft*
 - [International Booker winners ‘happy Karnataka has won global attention’](b885d420-d4b2-4b52-98ad-6fa7972d0cc7.md) · *ft*
+- [How Japan’s winemaking community doubled in a decade](07dad93c-d608-4d0d-9f2a-efda06fa2c71.md) · *ft*
+- [George Wendt, actor, 1948-2025](983902f9-5e6c-4fff-955c-5d335027c041.md) · *ft*
+- [Britain and Europe are moving beyond Brexit. Now for the real trade-offs](f725a4ad-d261-47bc-b9c6-a5c652d4a164.md) · *ft*
+- [How to write a (fictional) Seventies superhit](986f75ae-48c4-421b-b9be-9582eb769ac4.md) · *ft*
+- [Austria plans permanent curbs on asylum rights](9d5a6130-4e0c-458b-8645-3d4f0393e8ef.md) · *ft*
+- [Just how fancy should a plate of pasta be?](6ed6cae3-5547-4ed2-afe3-11652741cbf8.md) · *ft*
+- [Three unusual, authentic ragù recipes, including a summer special](cf962461-9f06-484a-9e77-eb0b1dcf7171.md) · *ft*
 - [In search of utopia on Denmark’s sunshine island](4edfcf52-6808-46ed-b5a7-4291682df660.md) · *ft*
+- [A war too well remembered](8e86c342-75d5-43e3-a4db-8d7224781993.md) · *ft*
 - [Victoria’s Secret shows poison pills aren’t always toxic](b2bc0ba5-0ad5-4788-911e-8d189ee9b6ed.md) · *lex*
 - [Donald Trump and the tortured history of South Africa’s land](d1ff616e-c417-48ff-bedc-7ba894ab4517.md) · *ft*
+- [Semicolons bring the drama; that’s why I love them](80c39c74-8753-44bf-aeb0-cf6701a64f02.md) · *ft*
+- [Gen X struggle to save for retirement in ‘perfect storm’ of financial worries](c2b4fd53-6202-4f7f-953b-1fa6ec80b17f.md) · *ft*
 - [Fenix — Rotterdam’s museum of migration has movement at its heart](b57fc8cc-85d2-4d28-9369-21a0f593e0dd.md) · *ft*
+- [Counting the cost of a career break](d4ea544a-1f0b-46f6-bab2-d67a7622a651.md) · *ft*
 - [Spain left as sole major holdout on Nato’s 5% defence spending goal](7ba5b9b1-7904-4785-95cd-9a16da57768f.md) · *ft*
+- [22 fits for modern finance bros](b15d95b9-54c3-493f-ab37-7705cdee3f19.md) · *ft*
+- [Why bother making fresh pasta? An explanation in three recipes](75872738-6b46-401c-af06-8ff92e3d594a.md) · *ft*
 - [My weekend at Zambia’s wild, waterborne carnival](f190f884-5185-4ea7-9564-72115f46f704.md) · *ft*
+- [How did ‘Sunday gravy’ become a sacred sauce for Italian Americans?](c8f0e23f-4706-4250-b227-adcdc7c2034f.md) · *ft*
+- [How to cash out a pension (and not get a massive tax bill)](ffbcfc48-c30d-43e4-9761-9069c0b9a76d.md) · *ft*
 - [Do any alternative pastas actually taste good?](82f836bb-47a5-415a-bb65-c81d4bb6ae05.md) · *ft*
+- [The pride and pain of Japanophilia](0efba38c-a23d-4a77-9b9e-720151125b5c.md) · *ft*
 - [Andrew Cuomo, New York’s comeback contender](6e8351be-97cb-427e-b9df-a1b413c83d44.md) · *ft*
+- [Five stars for Christian Gerhaher’s recording of Brahms’ brooding songs — album review](649097da-6cb4-42e9-a4b8-ab020b00d0d1.md) · *ft*
 - [Telecoms tycoon David Ross: ‘I didn’t want it to look like my grandmother’s house’](bbbdf7e0-796a-426b-85a1-d43b5b158dcb.md) · *ft*
+- [Banned from Eurovision, Russia revives Soviet-era song contest](8785e4cc-ae0c-4d44-984f-616fb3eb0587.md) · *ft*
+- [‘I fear I will be stopped at the Italian border’ – top chefs confess their crimes against pasta](0d45d6f3-f929-4513-a52d-af3ba4387fbf.md) · *ft*
+- [Love letters to pasta](e240c16b-83f1-4242-be29-52998f9e6cf2.md) · *ft*
 - [Transcript: Swamp Notes — Trump’s next 100 days](47b05c3b-df8b-40de-ac2b-4eb35dbec551.md) · *ft*
 - [Chasing Europe’s football jackpot](0e608d6b-6a3f-4c07-8f3a-31fc8dc68dfd.md) · *ft*
+- [HTSI editor’s letter: Ebon Moss-Bachrach is this year’s big Thing](789bc570-3580-4727-83da-65d5a80b608c.md) · *ft*
+- [UK considers taxing pensioners to claw back winter fuel payment](be570a08-38d4-448b-b521-5b69cd91e421.md) · *ft*
 - [Rating agencies in public brawl over scores for private credit](952b70ee-4401-4deb-a3d8-696545b1e915.md) · *markets*
+- [Donald Trump makes risky bet by rekindling his trade war with the EU](33cb79d5-f6f8-481c-9426-bf07ac741002.md) · *ft*
+- [Republicans propose $1,000 ‘Trump account’ for American babies](f460a989-d5b8-4f39-aa7e-c0400a699ff7.md) · *ft*
+- [Washington exempts Syria from Assad-era sanctions](f555ac7e-bab8-4e85-8952-dbf3a27d59c0.md) · *ft*
 - [Sunday Number 94: News Puzzle](2fdc6f86-52cd-4da0-9c65-5c164eb503bd.md) · *ft*
 - [Dispute over £1bn train fleet sours Labour’s first rail nationalisation](327154a5-b5b7-47e6-9222-f2e125a21e3c.md) · *ft*

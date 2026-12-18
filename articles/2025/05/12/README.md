@@ -1,23 +1,30 @@
 # 2025-05-12
 
-105 articles · [May 2025](../README.md)
+150 articles · [May 2025](../README.md)
 
 - [Letter: Brainwashed for life by university? Not in my case](b0ce254f-817e-4d25-9ef4-5de12e333cb2.md) · *ft*
 - [Letter: System set up to manage the water sector is creaking](6d55e56a-dc8b-4463-8d4b-2e0acf53fe96.md) · *ft*
+- [Letter: UK will soon be only state in Europe not in Erasmus+](dbc8f4ad-107f-4137-9e0a-922e840ea14f.md) · *ft*
 - [Letter: Magically transformed](bb2b2545-86e4-465d-a5fc-73298b61b62c.md) · *ft*
 - [EV battery maker CATL to raise at least $4bn](50b1b07e-7354-4dca-aba0-31f385a4a45e.md) · *equities*
 - [School politics class: An unwelcome surge of rightwing populism in Britain](23a972f5-0abd-44e6-84eb-d67310070729.md) · *ft*
 - [Taiwan TV drama to give public a visceral vision of war with China](51e3ffd2-5a1e-422b-899c-ca3280a1b121.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](021977dd-5c80-49ca-8ef5-ff0cc59860d0.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](09aacb64-931d-4910-9d52-c9044c2805ec.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](1005e25a-d9aa-4c9d-babf-666eb9f065a1.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](10937cdf-13bc-4da0-b561-458a58f6d984.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](1a76a4e4-97b1-43c1-b408-9c8a00dc41e9.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](1c062800-3bad-47d0-a1cc-0ed2203edfcc.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](1e78fb7e-6962-484b-abe7-1f526513084c.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](2748ac92-be2b-4b3a-9e03-ebf7ff65973b.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](280bd4d3-f400-4f83-8a28-589c24c76ab2.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](28491a04-9cc8-4011-82a9-f787b4f6fff8.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](28edd641-e1c7-45b8-b594-29ddc58af3a8.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](291e2694-22ef-41d7-b8ef-0e20242927f4.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](3f9a12b0-051f-4a1a-9195-173c344fc304.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](4263ac3c-f578-4a4f-8304-d210abea1c14.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](44198057-70fb-46f8-acb7-44c7bae5a89e.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](4f30fe08-9393-4e69-94d3-4eb538aa9b49.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](56cec67e-013b-437c-81ce-9b1e5432cf0f.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](5e7fff16-20a9-47c1-a753-4f72a5ab1d55.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](6300af40-a804-4ee4-afca-86c34f398a3f.md) · *ft*
@@ -26,43 +33,66 @@
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](83c01051-b8df-4bbd-8470-a4c9c33b2466.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](865a5300-4878-411f-9a00-97ba6582e763.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](893eb173-c384-4814-88ac-1783aa2272d9.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](93912853-be17-47bd-a105-3b4abda7f963.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](985a553c-d98f-47db-bf03-41e65d336675.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](a12183cf-68ad-4f08-b564-d5ec34f14721.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](ad508b6e-94ac-40f7-9ecc-e8edd75cacad.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](b24f8886-9aea-40a9-9c7d-9fa36e36af0e.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](b72b1ee8-1383-401d-9e3e-7c20979cbc8f.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](b8e318d8-500f-482c-bed8-36b71d66ce4a.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](bac743a3-5606-4494-ab74-136a73352d0f.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](c63d058c-22bf-42f2-986c-fbb46198c846.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](c676d797-3061-4717-89ac-00dc349b40b4.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](c939d744-c137-414a-aa40-3f6cf8814834.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](cbd0b9f2-af05-4efb-af67-2ada4e2323d8.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](d31ae87e-a9a2-40eb-a543-b15c147eb3ee.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](d69a5912-7f80-47b5-9ca4-eac12158a52e.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](def35ec9-5f4d-4853-b0c3-ef3edd5f4d04.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](e0101b66-e790-4365-b0c8-d4138e64b1b1.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](e446cc93-a802-4af3-bad9-6fc664b3e523.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](e6767cc5-81bf-4685-923c-d64383e400ce.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](ea88c24c-a8b4-4882-bc11-fec57ef5e7d0.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](eafa3a4c-a8cf-4378-9cec-577e6365af5e.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](ebdfb58d-0baf-4c5f-ad9d-c1d775bc1909.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](ecaf907c-b03c-409c-8931-5a9fafe98b78.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](ee324ab0-1d28-4959-99b7-003b74f9b766.md) · *ft*
+- [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](f521a35d-c6d2-4e75-84b2-1f89556dacca.md) · *ft*
 - [US-China trade war as it happened: Washington and Beijing agree to reduce tariffs; S&P 500 notches third-biggest jump past of 5 years](fb6a6a52-c2f4-4cbc-b7b5-606010d4ba71.md) · *ft*
 - [Donald Trump defends gift of 747 jet from Qatar as new Air Force One](13367f53-d055-4f86-a3e3-bb13d72e8af8.md) · *ft*
 - [It’s LinkedIn — no one expects you to be authentic](0bfce1fe-a65a-48d2-bef2-3058f257cde0.md) · *technology*
+- [The EU needs a new geopolitical compass](913e42a6-37a3-4aad-bcd9-311db0fc7bc4.md) · *ft*
 - [US High School Economics class: Europe’s first grid crisis may not be its last](9d11ccb5-1368-4f25-a524-eac58f45e2a6.md) · *ft*
 - [Are investors starting to prefer Europe over the US?](2220c440-f1e4-49af-9a16-06120ebda2a8.md) · *equities*
 - [Bill Gates: how international development can survive the Trump presidency](4ba365d6-97d5-474f-9fef-280831838149.md) · *ft*
 - [What’s My Age Again? podcast goes only skin deep — review](3fe57089-5687-47ab-bff5-1696fa69e972.md) · *ft*
 - [David Frost Vs review — behind the scenes with Nixon, Elton John and Arafat](97fbf81e-68de-456f-9653-bc7367a49062.md) · *ft*
+- [Is the UK failing its graduates?](cd134613-367c-4070-a02a-6f2ca359642a.md) · *ft*
+- [Evercore poaches top European Citigroup dealmaker](09f96152-ca32-4832-8abb-a2c73eed1268.md) · *ft*
 - [Christine Lagarde under fire from unions over ECB workers’ rights](423a6948-28c3-4f48-9358-5a6fc6ff2577.md) · *ft*
 - [How AI agents compare on routine work tasks](9a1736aa-45be-4f54-b05b-468e04ed8b4a.md) · *technology*
+- [Campaigners sue UK government to stop jet-part exports to Israel](2e20a05d-4290-4fb2-94a4-b3f587289722.md) · *ft*
+- [UAE to introduce AI classes for children as young as four](d6f54a83-cdee-46d0-9555-95ff45fbfaab.md) · *technology*
 - [Trump’s casino rococo White House and the politics of ornamentation](2dfb4f3e-a20a-4c59-b7e9-10caba64eb4a.md) · *ft*
+- [Scenario planning is getting a stress test](70879a6e-8ce7-4bfe-bd61-22b46c909260.md) · *ft*
 - [Push by private equity and Big Four into law sparks California backlash](37b251e6-4766-4877-9861-a87cbe3eaa59.md) · *ft*
 - [Donald Trump seeks bromance and billions as he heads to Gulf](4d9cbf87-755f-4cea-abb0-00f052a96c55.md) · *ft*
 - [Why ‘Make Hollywood Great Again’ makes sense](215bfc35-dba3-4bb8-a0a1-cb60f3b09409.md) · *technology*
+- [UK national statistician job should be split, says government data adviser](d6daaf3d-438e-4e3f-a47f-e2088207e0f1.md) · *ft*
+- [Obsessed with: peas — the pod of small things](daf6faa3-8f54-4806-a233-e6476f7424d0.md) · *ft*
 - [Low-cost India seen as potential regional hub in data centre boom](7f4aff43-b181-4965-96bc-420d502673ad.md) · *technology*
+- [Best new crime fiction — from an exuberant Stephen King to a pulse-racing Carlo Lucarelli](c38f1054-952a-46f4-9e30-e9996469c236.md) · *ft*
 - [Transcript: Are investors starting to prefer Europe over the US?](202fd020-8b25-4813-8d08-9fbaeaf2aa27.md) · *ft*
 - [US tariff policy accelerates deeper structural changes](e847f03c-3934-44c8-972a-2ded98c058c3.md) · *markets*
+- [Milei’s high-stakes bid to hobble Argentina’s centre-right](21b4bb05-1792-4940-aaab-2e418fcd4a42.md) · *ft*
 - [The Nigerian companies leading historic shift in oil wealth ownership](01fcfd0e-488d-4680-9e58-0c0a8f256bc2.md) · *markets*
+- [My post-cancer joy ride in the Yorkshire Dales](244638cb-8565-4ed1-a1b7-fbaebfa08ddc.md) · *ft*
+- [How Xi sparked China’s electricity revolution](f86782fa-9f2e-448a-b710-29e787dc9831.md) · *ft*
+- [Letter: Trump attack on academic freedom ‘must be resisted’](2509e5e1-77e3-47f4-a62c-314e7f8e770c.md) · *ft*
 - [Letter: Upholding the constitution](cb63b7d8-5c30-4dad-b949-f05fa8003570.md) · *ft*
+- [Letter: High-cost lenders are responsible for their own downfall](0d55f338-559a-432f-aebc-1410c8d5ed6f.md) · *ft*
 - [How we made it: cities facing the next climate disaster](188bec2e-0791-45b3-86bc-625c8081ffe6.md) · *technology*
 - [Dispatch from the Milken jamboree](32ab22c3-cf39-49f4-9da1-3541863435a8.md) · *markets*
+- [Why few are holding their breath for a Putin-Zelenskyy showdown in Istanbul](9a3b2612-2324-4bfc-81de-6d9bb012ba77.md) · *ft*
 - [Budget games, taxes and Treasuries](97d5c44a-5b79-4057-b0d5-d085f620400c.md) · *unhedged*
 - [Transcript: Bill Gates — how international development can survive Trump’s presidency](f853bc15-0381-4b60-b4d5-f84ed18cbccb.md) · *martin-wolf*
 - [FTAV’s further reading](cb66d765-23ee-4910-8ee8-fbaff9adaef3.md) · *alphaville*
@@ -79,31 +109,46 @@
 - [From hawk to offender: Berlin’s spending ‘offensive’ saps EU fiscal rule book](b809156d-f80c-4da2-9fcd-5cb643367e32.md) · *ft*
 - [Trump and the art of the international peace deal](e508c0a9-1ba3-40c4-9458-a4e2e49b1961.md) · *ft*
 - [The Measure of Progress by Diane Coyle — has GDP run its course?](3008152a-4c8a-4ef8-8d7b-dd40f2bac89c.md) · *ft*
+- [Bill Gates’s $200bn giveaway challenges billionaires who ‘die rich’](624b67d0-e414-44df-932e-333e36235c76.md) · *ft*
 - [UK immigration plan: the key points](30c0075b-facd-446c-8164-c9e803fa9966.md) · *ft*
 - [Royal Ballet celebrates the wide-ranging talents of Christopher Wheeldon — review](6555b6b2-3418-43cc-9a97-f38ce2cf2dd7.md) · *ft*
 - [Two BoE policymakers warn against rushing to further cut interest rates](f489a247-b17a-489f-9432-3138c15113be.md) · *ft*
+- [Israeli siege tipping Gaza into famine, UN panel says](2356dfb3-bd89-40cc-ac69-63f791312a9e.md) · *ft*
+- [New pope breaks with Francis to support Kyiv and ceasefire push](c933d769-9791-43e4-abae-9f9b495ccde1.md) · *ft*
 - [Trump’s China deal leaves world exposed to trade policy lottery](c8fe61d5-248d-4ea5-a476-ae92e74bd0bc.md) · *ft*
 - [Chess: world champion Gukesh loses badly in Bucharest](2fac8f9d-dd3b-4137-afb5-6cd8ea4833e6.md) · *ft*
 - [And the FTAV charts quiz winner isn’t…](9a9efb2b-ab63-480b-a74e-20a6ab04a9f9.md) · *alphaville*
 - [US corporate profits are crumbling from the bottom up](62ddcf7c-aa97-46d7-ba50-28952c0bbbb0.md) · *alphaville*
+- [Trump, trade and the special relationship](26e457b3-d749-4d6a-8097-b06bbed29d88.md) · *ft*
 - [Saudi Arabia launches AI venture Humain ahead of Donald Trump visit](2082b1e5-e571-42a5-96b6-e7d5c2977afa.md) · *technology*
 - [Albania’s ‘old sheriff’ on course to win fourth term as prime minister](9d57c160-0662-4ca7-9b70-f86228bdd63c.md) · *ft*
 - [Tehran adopts modern café society](c01e458e-ba17-49a0-aa77-698d7a24b9ae.md) · *ft*
 - [Plush city-centre offices are back in fashion](f95ab821-bd2d-4280-9e0c-11a2af7ec59f.md) · *lex*
+- [Tariffs are a bet on the free market rather than free trade](74e53566-fb94-4615-99b3-9f6e3c183c21.md) · *ft*
 - [The mystery of $MELANIA](7782f730-3ff2-4a8e-a071-5de8536d382e.md) · *alphaville*
 - [The US Library of Congress is under attack](9a2a3b19-271e-40f0-8d6c-c8c318a23b0d.md) · *ft*
 - [Bulgarian who led Russia-backed spy ring in the UK jailed for 10 years](65c17f2f-64ad-42f3-b035-fef3f22c6bda.md) · *ft*
 - [Narendra Modi says India has proved ‘superiority’ over Pakistan in clashes](3a2b7686-51fb-4617-a571-12501221e756.md) · *ft*
 - [Hamas says it has released Israeli-American hostage](e09031c1-03c2-4ba8-b7d1-094d3e99095f.md) · *ft*
 - [Cobalt IPO is a novel way to play the blue metal](8338ec7e-3e0d-4ba2-8966-4959235ddd06.md) · *lex*
+- [Terror police probe possible link between Starmer home fire and other blazes](fca643c6-448c-4099-bbde-693208c03276.md) · *ft*
+- [White House pushes lower US drugs prices with tariff threat to Europe](7ed18e11-f830-441b-816c-e23f642f6d7d.md) · *ft*
+- [Opec+ calls time on attempts to boost oil price as Trump visit looms](2ee02b71-320b-4ecd-9494-be2cd5a31622.md) · *markets*
+- [White South Africans arrive in US under Trump refugee scheme](621ab72f-f865-496f-af37-7ac434402bc4.md) · *ft*
+- [Trump could join Russia-Ukraine peace talks in Turkey](703c225f-8890-4512-99b3-cdeb603d975a.md) · *ft*
+- [Migration cuts are a luxury the UK cannot afford](1f7e5cf8-b813-4f82-a2b2-0871e21f7a0d.md) · *ft*
 - [Murderbot review — Alexander Skarsgård is a soap-opera-watching android in offbeat Apple TV+ sci-fi](3ca12849-705a-46c2-8d9b-749406ee08d2.md) · *ft*
 - [An uneasy US-China détente on tariffs](f72b7f2f-ef27-49f0-958b-37413dca8641.md) · *ft-view*
 - [Starmer seeks to cut UK migration and refocus it on graduate work](9b916a14-95b3-435f-a79e-de1331153297.md) · *ft*
 - [London’s transport network disrupted by power outage](4a895f6f-3344-42d1-96d9-300975bc269d.md) · *ft*
 - [Perplexity nears second fundraising in six months at $14bn valuation](7621cd5f-901e-4948-879d-011e0edb3bed.md) · *technology*
+- [Who blinked first? How the US and China broke their trade deadlock](a541bd15-86b2-4e20-868b-c9ecca57ec09.md) · *ft*
 - [Wall Street stocks soar on US-China tariff reprieve](44b6817b-12a9-47c9-9ab0-5b906c7eacaf.md) · *equities*
+- [FirstFT: Republicans attack US green policies in tax cut plan](cb4e0eb7-9619-4781-ba1e-68f0df0e426b.md) · *ft*
+- [Proxy adviser ISS backs Elliott in fight against Phillips 66](f77cb835-b107-47ba-a987-f0e758529590.md) · *ft*
 - [FT Crossword: Number 18,052](54756a02-f2ac-4a48-bdb3-f0f7ee733f4d.md) · *ft*
 - [Spring sunshine and late Easter boost UK consumer spending](aaaf121f-fc57-4952-8c4d-76fd1f900499.md) · *ft*
 - [British Airways chief says ‘game-changing’ AI has helped cut delays](7ecef1a1-b0af-40bc-9b26-16bbdf91da98.md) · *ft*
 - [UK is not ‘a charity’, aid minister will tell MPs as she considers cuts](efbc8739-5bba-419c-a5f5-cc37df567f82.md) · *ft*
 - [UK unveils ‘backstop’ plan to force pension funds to invest in private assets](b5c9f2d3-21bd-4656-af9f-67946e7a9d8d.md) · *markets*
+- [Republican tax cut plan would gut US clean energy](5e23e8bd-ff16-484a-9d80-82a294b29ed2.md) · *ft*

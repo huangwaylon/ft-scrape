@@ -1,15 +1,17 @@
 # 2025-03-04
 
-154 articles · [March 2025](../README.md)
+174 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 17,990](a43b2784-70eb-4c0b-9bb4-75101991683b.md) · *ft*
 - [BYD pledges to work with rival Tesla to combat petrol cars](5a123f44-409c-41d0-addc-9510aa3ca259.md) · *ft*
+- [Letter: Arthur Androids — again](2723e75a-b465-4970-9b4f-eb1b5fada6bf.md) · *ft*
 - [Letter: The energy transition is accelerating, not in retreat](d2ee4ed0-27c7-43d3-a52b-115fc5b05869.md) · *ft*
 - [UK rental prices rise at slowest pace in over 3 years, data shows](eb798021-f9a5-4f2b-87bf-94b1ba91c367.md) · *ft*
 - [UK food inflation hits five-month high, industry data shows](bac67469-1ee7-4e4d-831d-6acdd76e2ec9.md) · *ft*
 - [Farage may have a Trump problem](39dbed05-e71e-471a-936c-5671095666f7.md) · *ft*
 - [Car finance complaints rise to record level at UK ombudsman](9724b6d8-ad3e-4619-a6e2-784b110c1114.md) · *markets*
 - [Letter: If Churchill’s bust could talk](88f30941-19a6-4a15-baf5-1689e7a03e8a.md) · *ft*
+- [Letter: Development aid ought to focus on locally-led change](01155920-f0d9-4b9c-861f-f76661bc4b7b.md) · *ft*
 - [Adnoc and OMV announce deal to combine petrochemical assets](0a12bac2-e7f1-4512-a913-428e34f0b598.md) · *markets*
 - [Letter: A better housing solution for asylum seekers](a81f9493-d254-437e-93ad-3ff41ffb1772.md) · *ft*
 - [UK’s Royal Society ‘makes case for science’ after facing calls to expel Elon Musk](abd8d8a7-189e-4ad9-a977-68dc418c4438.md) · *ft*
@@ -19,9 +21,11 @@
 - [CoreWeave IPO puts a new twist on Big Tech’s ‘power law’](9a0c9928-a5bc-4894-aff2-27b0312b3843.md) · *lex*
 - [Transcript: Martin Wolf talks to Adair Turner — Can the world decarbonise fast enough?](79ed32fc-7524-401b-bc58-c37c5265e1e8.md) · *martin-wolf*
 - [Australia’s opposition vows work from home crackdown](25eb89e3-868b-439e-858e-157c348bc202.md) · *ft*
+- [South Korea’s sprawling conglomerates slim down as US trade fears mount](85c50c93-19f8-43d3-9a5c-d9d4e5ecbc8e.md) · *ft*
 - [FT1000: Europe’s Fastest-Growing Companies 2025 ranking](cb3e317e-e3cc-4e4a-a506-b755b2f94bb1.md) · *ft*
 - [Investment Clinic: the high earner taking stock tips from ChatGPT](93475727-2aaa-4b8e-91bd-95e8d2a3ec93.md) · *ft*
 - [US defence stocks get left behind](cf593372-816c-447b-b196-9b784918ca2d.md) · *ft*
+- [Investment Clinic: I’m an ethical investor – but I can’t kick crypto](f1f32b87-d236-43fb-a745-639937affbaf.md) · *ft*
 - [BP to hire two more directors as it pivots back to oil and gas](2e3f4250-644b-41d5-9a7b-82b31a48f0ce.md) · *markets*
 - [Polish far right starts to ride Donald Trump wave](e00d84ec-5f9d-4bac-a46c-1ad57e19c912.md) · *ft*
 - [British start-ups need a new road to driverless vehicles](6fb5ac0b-9490-42a0-8e33-e62a892c3881.md) · *technology*
@@ -38,7 +42,9 @@
 - [Students must learn to be more than mindless ‘machine-minders’](82d59679-0985-4c07-9416-06a0bec6e16a.md) · *technology*
 - [Brian Cox is a magnetic JS Bach in courtly drama The Score — review](7806e3f2-1361-4cd9-bf04-75dbaf0f9039.md) · *ft*
 - [UBS curator Mary Rozell: ‘People might not think I’m a scavenger’](9db40857-d75b-4c31-8285-ddd5bdce3f26.md) · *ft*
+- [Who broke the sperm bank?](350c3ebe-5afe-41c0-a90a-adc70e3ab771.md) · *ft*
 - [Science must shed elitist image, urges UK research chief](2ef32b20-4b61-432a-a6bf-2c61b29e3ff7.md) · *ft*
+- [BP’s dance with Elliott](1145d4b5-8499-4df7-9121-3f21d88f9a83.md) · *markets*
 - [Euronext plan to consolidate ETF trading venues sparks scepticism](dd60a918-b8e9-4cf0-afc2-ab8697259d2a.md) · *equities*
 - [Copper smelting industry reels from threat of tariffs and China rivals](a4631d66-0d73-42fc-9e76-dfc6172c97d9.md) · *markets*
 - [‘Trump is kicking ass’: supporters cheer president’s frenzied first weeks](cea4cb0c-95b0-48b7-bcc3-e219f3714196.md) · *ft*
@@ -55,6 +61,7 @@
 - [Saudi Aramco chief says DeepSeek AI makes ‘big difference’ to operations](0d24dcf4-b53b-48e5-b49c-99606958a96d.md) · *markets*
 - [UK asset manager Abrdn renames itself Aberdeen](06b01a4d-ffc2-4f08-bc43-eeffd94e4d18.md) · *markets*
 - [Why Volodymyr Zelenskyy refuses Donald Trump’s ceasefire ‘trap’](1b098f25-be3b-406d-88ad-569a03aa3cd1.md) · *ft*
+- [Keir Starmer urged to use defence spending boost to revive UK manufacturing](d5860fc6-a724-49fb-aa23-a865df33704b.md) · *technology*
 - [Ukraine and Donald Trump will define Keir Starmer’s legacy](71f2bf60-4055-4f84-a3e0-7e85d3bb35ce.md) · *ft*
 - [Chinese reflation is a distant threat to global price stability](22d485e3-5ab1-4eef-973c-9952645f940e.md) · *ft*
 - [Greggs warns of ‘tough’ year as sales growth slows](0660b22f-fb8d-412b-adec-a430690b1878.md) · *ft*
@@ -64,13 +71,18 @@
 - [Thales challenges European governments on defence pledges](2d54c26e-a6d3-428a-9311-56f2f3770d52.md) · *ft*
 - [Starlink rival in talks to boost satellite services to Ukraine](f4cc04f0-5ccf-44d8-b5c1-f3eebc9cd55b.md) · *ft*
 - [Germany’s Friedrich Merz plans ‘double bazooka’ for defence and infrastructure](1996c71b-f591-4bfd-b9ad-4d5671a2963a.md) · *ft*
+- [Target warns Donald Trump’s tariffs could cut into profits](b9b7808f-15fb-4e42-8b89-75668b640dbe.md) · *ft*
 - [JD Vance criticised after comments on UK-French peacekeeping plan](f4ef8bdc-8534-4c3e-a82f-0af92e3d3980.md) · *ft*
 - [Military briefing: Ukraine to run out of US weapons by summer](b4393738-c7da-47ca-82db-99c2c052afec.md) · *technology*
+- [How does the UK’s Isa system compare with other countries?](20d59f7f-00df-4066-82a3-0cc1fb51a307.md) · *ft*
 - [Ceramicist Elizabeth Fritsch: clay, but make it jazz](8cf52c4c-48fd-4b07-ae64-bb45393f8b2c.md) · *ft*
 - [Foreign investors in Peru’s state oil company risk nation’s turbulent politics](b88e6ec0-8a9d-4414-be06-d6251c7941cb.md) · *markets*
+- [Helen Garner’s diaries — glittering shards of experience](20f73814-9844-4ddf-ad1d-37dbafd5480a.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](01542449-c479-4fa3-8815-840a2ec2bf88.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](0cb37b2e-859d-4ec3-8666-7af6596671cd.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](0dc69bff-b93d-4e93-9b4f-68bff5e7ba31.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](116f5e83-a136-44ea-90a5-fa5455b569e5.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](12da3b8d-a5ff-4c2e-95be-9dc86e7f211c.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](1a7bedac-6818-4d6c-b7ab-f4d47dc9180b.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](1bff96e4-cd16-47c4-aa8f-53307ab49644.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](1c25ddbc-0477-4924-ba8b-aa436faa5a11.md) · *ft*
@@ -91,6 +103,7 @@
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](4f47e4ec-fa71-4a78-b447-d5d4260629d3.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](5b8b92bd-4beb-42ca-9d4a-0b92fc528ce7.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](5e391816-b5ad-4881-956e-58a089d8e60b.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](5fae51c4-c4df-48ae-a53c-801b555eec4e.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](600a4b6f-ba97-4b93-b84e-3aa15bafcfb5.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](65874005-54f5-4576-a898-9815717bd62b.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](6d32977f-55b1-4149-a066-37156bff62ef.md) · *ft*
@@ -115,6 +128,7 @@
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](c82f285e-07ea-42cd-8f21-e7466d6e7fb2.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](cd333db6-065d-4281-b513-69d3dd475e66.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](d3ec2538-da77-4bcd-82d8-ac76e40da501.md) · *ft*
+- [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](d89a1904-81be-43c2-9dfe-5591d92eda95.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](db2fc8ff-badf-46a3-8e31-607fa25a9ac2.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](e3a732a1-d53a-4538-ab36-db31dbe7d8cc.md) · *ft*
 - [Trump news as it happened: US stocks erase post-election gains as tariffs on Canada and Mexico take effect](ed5b5516-4a45-447a-b941-a423cd2e776f.md) · *ft*
@@ -129,6 +143,7 @@
 - [Trump’s heist in broad daylight](afe77c07-3f71-4b96-8c46-9cb4dc0b3fad.md) · *markets*
 - [Waiting for a large new tax cut? GLWT](7f6afb08-6336-405a-8cfe-20e0a89bbdea.md) · *alphaville*
 - [‘Chips on the table’: Taiwan pushes for closer US ties as China threat looms](d91e6bc5-e11c-4e17-8319-60330f205a85.md) · *technology*
+- [Chinese architect Liu Jiakun wins 2025 Pritzker Prize](0ec3b478-0283-49c9-a307-8747f6dde29b.md) · *ft*
 - [Donald Trump digs in against Volodymyr Zelenskyy with suspension of military aid to Ukraine](356fe85e-8f6e-49e1-8f3e-ece478f0c1b7.md) · *ft*
 - [Hong Kong targets creation of rival to Euroclear](0ecc09d2-4dc4-4ba3-b5d7-adc6d2aa9d2b.md) · *markets*
 - [Three in hospital after protest in Serbian parliament](b81e9b75-df93-44f3-9134-dcf4f6f7871b.md) · *ft*
@@ -140,7 +155,9 @@
 - [The Leopard TV review — Netflix update overdoes the gloss and lacks the fading grandeur](8bd04b22-18a6-487f-afd9-9707b8794f93.md) · *ft*
 - [AI copyright wars need a market solution](304d660f-6cac-4e38-a6d5-d8d98f5770fb.md) · *ft-view*
 - [BlackRock to buy Panama Canal ports after pressure from Donald Trump](b3a1ea24-72c6-4fad-9de1-e7411048ad31.md) · *ft*
+- [Volodymyr Zelenskyy says Ukraine ‘ready’ to talk peace in bid to placate Donald Trump](bb5e5d32-d192-48ce-9477-d32210e26a79.md) · *ft*
 - [PKK disarmament is a victory for Erdoğan](77fa89e5-7a41-42e2-829b-46e291aa1793.md) · *ft*
+- [Rachel Reeves warns trade war will harm UK economy even if it avoids tariffs](fa6307e0-c07f-4173-b4f1-2dd7d0969b4b.md) · *ft*
 - [Four chopping boards you never knew you needed](b5f6b583-227d-4bea-b17d-468166910f35.md) · *ft*
 - [New Year album review — Tippett’s otherworldly opera receives a fine first recording](2ea911e2-a57e-48e9-b98b-583fda8ef1ce.md) · *ft*
 - [Rizwan-Muazzam Qawwali: At the Feet of the Beloved album review — a traditional Qawwal party](550f2ef3-6103-4f86-ab80-dd8681b77582.md) · *ft*
@@ -149,10 +166,13 @@
 - [The economic costs of Trump’s assault on the global order](2389b7f1-e38e-43d9-ba95-b39b5ea7d5e6.md) · *martin-wolf*
 - [US stocks erase post-election gains on Trump tariff fears](029e4d9e-cdac-41ce-abbe-fc741890d44a.md) · *equities*
 - [Germany’s Friedrich Merz strikes ‘game-changing’ deal to boost defence spending](316ef73e-cf54-4d38-af5b-7166c684a13a.md) · *ft*
+- [Can the Fed stay independent?](3bad9291-ea81-4d33-9708-b3eefa9deb12.md) · *markets*
 - [Companies brace for price pressures as Trump tariffs start to bite](c9cfe670-f08e-49ad-84dd-b8bdccc876ab.md) · *markets*
 - [FirstFT: Trump declares ‘we are just getting started’ in longest address to Congress in modern times](9c7354ec-fd63-43d1-8c24-394c52c48c27.md) · *martin-wolf*
 - [Trump administration quietly amends government lay-offs directive](321f5478-0b07-4099-827c-12b134f30365.md) · *ft*
+- [Donald Trump’s tariffs will bring ‘nothing but pain’ to rural America, say farmers](ba4569d3-3c54-47d9-90af-125751434118.md) · *markets*
 - [Flutter predicts strong growth in US earnings in 2025](6a3beeba-66cc-4c53-9132-369c032f4881.md) · *ft*
 - [Transcript: Can the Fed stay independent?](4f38bd2f-877c-473e-b9ba-e26fb7f9c3c3.md) · *ft*
+- [Trump argues with Zelenskyy; sides with Russia; cuts aid to Ukraine and announces tariffs on Canada, Mexico and China](9f03a562-7153-4736-a6a2-5bb0bac50f4a.md) · *ft*
 - [US government considers selling FBI and DoJ headquarters](ea717f40-5656-484b-90e1-efcc34f9609b.md) · *ft*
 - [Arab states endorse alternative to Donald Trump’s postwar Gaza plan](f012ff73-d729-4c67-a2a8-f182ad298ec7.md) · *ft*

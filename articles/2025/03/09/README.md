@@ -1,6 +1,6 @@
 # 2025-03-09
 
-48 articles · [March 2025](../README.md)
+54 articles · [March 2025](../README.md)
 
 - [Sunday Number 83: World Puzzle](07950ebb-8eaa-4adc-9f6f-a310cccc1473.md) · *ft*
 - [Bridgestone and Michelin test advances in puncture-free tyres](3afcfe83-c5c0-4db3-b781-a0ef2d8d8f89.md) · *ft*
@@ -25,10 +25,13 @@
 - [Sadiq Khan backs plan for new basketball stadium for London Lions](c8c6011a-24f0-4d04-bf7a-19ded92bbec9.md) · *ft*
 - [New UK planning rules aim to halve approval time for major projects](aa3aa798-3f81-49cc-a32e-9988da74480f.md) · *ft*
 - [Virgin Group looks to raise £700mn to fund Eurostar rival](22405cfe-ce14-4c16-b989-02d8018193ca.md) · *ft*
+- [The sobering new state of feminism](04f00a13-b59b-45b1-82da-af76fdbfcb4f.md) · *ft*
 - [The crafted home: woven willow lampshades with theatrical pedigree](c19308b1-bbd2-42dd-99c0-0e408defe54d.md) · *ft*
 - [How to read Jay Rayner’s FT restaurant reviews free for 30 days](e184e9a4-d653-41ff-9fd5-c9ddc0064e00.md) · *ft*
 - [Chinese investors privately take stakes in Elon Musk’s companies](66857e1e-a217-4ddd-8332-d9f0f75aa459.md) · *technology*
+- [China’s consumer prices fall for first time in more than a year](b0146676-9573-4bca-b30a-518bf9a8cc63.md) · *ft*
 - [Canada to choose new leader to face Donald Trump in trade war with US](1d2038a1-0415-4b86-a1e2-a0126bbbc094.md) · *ft*
+- [UK foreign secretary David Lammy vows to unlock £2.3bn of frozen funds from Chelsea sale](e56999f8-46a5-4a3a-8233-a1471abd6b60.md) · *ft*
 - [Japan seeks tariff reprieve after Donald Trump questions long-standing defence pact](cc44d549-8c7d-4dbd-9eb7-3afce77210ea.md) · *ft*
 - [US lumber prices slide on Trump’s Canadian tariffs delay](a6f3148d-8c69-40a8-a694-8f26d77730ab.md) · *markets*
 - [US condemns Syria violence after hundreds killed in sectarian clashes](e702c71d-a56a-4eda-baad-3800c6ac2a76.md) · *ft*
@@ -36,8 +39,11 @@
 - [Is euro-dollar parity now off the cards?](b326d617-f1b7-47f9-b469-eb9ef7aeb268.md) · *markets*
 - [The US economy is heading for recession](078780dd-16e0-45e4-b281-c70d59cc07ee.md) · *ft*
 - [Ukraine loses ground in Kursk as US cuts off support](05130a07-44c3-4b47-87e0-036fe645b1ff.md) · *ft*
+- [UK civil servants told to deliver or leave as Labour overhauls Whitehall](25fad85e-73c3-492f-810e-c6703cae541f.md) · *ft*
 - [Israel to resume Hamas talks for first time since Donald Trump took office](336c35d3-cb4c-428c-bdde-e75dcd7b4802.md) · *ft*
 - [Only 36 companies account for half of global emissions, report estimates](7ba9da9c-2bba-4c0d-8ea0-ba907325a611.md) · *markets*
+- [America needs a serious opposition](a2ec9eb4-79b8-476a-a97d-0839b8055449.md) · *ft*
+- [Elon Musk seeks Italian presidential meeting to salvage Starlink deal](ea7e53b8-f831-489d-919c-606149f3af17.md) · *ft*
 - [School economics class: How to cut Britain’s rising welfare bill](5b66c1d9-5122-4d0d-9c9f-694eb828f3e8.md) · *ft*
 - [Trump does not rule out recession as he rejects business fears over tariffs](d7d2f3f4-d681-4a3a-974c-ff2885e98663.md) · *ft*
 - [Bain and WPP to break up research company Kantar](99788b93-37bb-46db-b874-6473ca32ac1a.md) · *markets* (technology)

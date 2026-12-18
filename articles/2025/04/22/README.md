@@ -1,61 +1,94 @@
 # 2025-04-22
 
-57 articles · [April 2025](../README.md)
+90 articles · [April 2025](../README.md)
 
+- [Letter: Von Neumann’s elephant](3d21f85b-7e0d-4f7f-a679-d99c51c26de5.md) · *martin-wolf*
 - [Letter: Luxury’s counterfeit reality](9f859a44-4c8f-4572-9ea8-fec86932d2cc.md) · *ft*
+- [Letter: US once probed the deep for Soviet nuclear secrets](4b040c9a-6072-40cb-a503-edf55a2287b5.md) · *ft*
 - [Letter: Is free capital movement the next casualty in global trade war?](2101950c-f421-4821-b0ad-96a3f5053864.md) · *ft*
+- [Ex-Fox News host Steve Hilton to run for California governor as a Republican](f872b248-d1ff-4828-8a4d-d65fbef70f57.md) · *ft*
 - [End of the road for India’s BluSmart?](2d6e2ba7-74a0-4676-9f91-f249c849fdee.md) · *ft*
 - [Transcript: The Catholic Church after Pope Francis](4cbb14ee-01cd-4529-820b-322b5025515f.md) · *ft*
+- [The Catholic Church after Pope Francis](c9093c56-744d-494b-9365-bb3bee749510.md) · *ft*
+- [Future weapons: Ukraine’s army of drones](dc14b3fa-cf16-4966-b6e2-11c7b2cc47bb.md) · *technology*
 - [Trump tariff talk roils US oil industry in bedrock Republican territory](0e8d212d-ffa3-4973-9381-65706c687080.md) · *markets*
 - [Japanese investors sold $20bn of foreign debt as Trump tariffs shook markets](953f1970-ae77-460b-aa4b-90dc63d2ddd4.md) · *equities*
 - [Ofcom to tell social media sites to protect children from adult content](95851035-ab6d-4fca-9121-b4665da1f72e.md) · *technology*
+- [Bertelsmann chief seeks to revive €3.6bn French TV merger](1e53aa47-9147-42bf-9474-e91fe81de120.md) · *ft*
 - [Global energy supplies still vulnerable to shocks, warns IEA](1662097a-e61c-4c38-b3f5-f431b7447527.md) · *markets*
+- [Can Bayswater level up with the rest of prime central London?](e66fb3f4-03dd-42e9-9b76-937477b7450c.md) · *ft*
 - [Obsessed with: pickles — why it’s crunch time on London’s culinary scene](1d726c4e-a4ad-437c-8a58-7b4293930818.md) · *ft*
+- [India under tariff pressure to give Amazon and Walmart’s Flipkart full market access](ac858997-8dc4-495f-ba9e-81b8f9758332.md) · *ft*
+- [Virtual photography game is a window on the world](9e45316d-d701-49d8-bf1d-2c3cfb33ca15.md) · *technology*
 - [Sage needs to scale faster from Newcastle to the world](56976cd3-e4a0-4284-86da-4aefe68ab95d.md) · *technology*
+- [Will going back to basics restore BP’s fortunes?](ab60efc1-4abf-4e92-bd1b-b09046ced3f5.md) · *markets*
 - [US patients lose access to cheaper weight-loss drugs as market for replicas winds down](69320df1-5447-4075-a9cd-b32f28f33471.md) · *ft*
 - [The US ruled against Google’s monopoly — Europe should do the same](2b78019f-dc5b-4c59-897d-e90406898fe6.md) · *technology*
+- [Erik Satie Three Piece Suite by Ian Penman — the first true musical impressionist](919dce76-1fb4-4696-bb2a-94c29700674f.md) · *ft*
 - [Kuwait’s sovereign wealth fund sues over City of London skyscraper](f7438e64-3673-450c-86bd-c29fc6c25fe5.md) · *ft*
+- [Everton FC hopes new stadium will accelerate Liverpool’s regeneration](9d5de368-29f8-4c0f-8310-3aa8b1cf1af8.md) · *ft*
 - [Why I’m leaving London, billionaire edition](1253f56d-3ca4-43fd-8993-d3c5718ac35f.md) · *ft*
 - [China’s Yellow Sea fish farms stoke anger in South Korea](55b17d8a-c8c2-457c-adda-7134eb7580ad.md) · *ft*
+- [Transcript: Future weapons — Ukraine’s army of drones](a3845802-1fab-4719-9981-2f463414417f.md) · *ft*
 - [Pension groups cut back on pioneering private equity investments](6e15e1ab-da21-4c29-8dbc-010dc0b56e8a.md) · *markets*
+- [The British brands fusing flora, fairytale and folklore](466de519-9bf1-4876-ab9a-0ca44492f6f1.md) · *ft*
 - [Japan carmakers’ US success could become a liability](074d1971-83db-46e4-bd69-d91465995ef6.md) · *lex*
 - [Makers of vegan eggs hope to cash in on US avian flu fallout](384320a0-371b-4b27-9bc3-033a833f8723.md) · *ft*
 - [Transcript: Future weapons — The defence tech bros](d999f097-cec0-43a2-b971-e5257cf6c436.md) · *ft*
 - [Future weapons: The defence tech bros](0ae4de26-4d96-488f-891e-553212967b78.md) · *technology*
 - [Brussels warms to efforts to organise summit with Trump](0aca97ef-2859-485c-b30b-ff34d6f69fe2.md) · *ft*
 - [Donald Trump needs Jay Powell](84929514-53db-4dc4-a537-7c0c84b19171.md) · *unhedged*
+- [Federal Reserve less likely to cut rates after Donald Trump’s tariffs](ec8cb83d-340c-4d67-ac37-4475da3631b6.md) · *ft*
 - [FTAV’s further reading](df6d5578-2879-4204-a503-1201356fafc9.md) · *alphaville*
 - [Roche to spend $50bn on US manufacturing and R&D](de8a743a-65da-43b0-a6c7-ada27ce2ed90.md) · *ft*
 - [Gold hits $3,500 for first time as Donald Trump’s attack on Jay Powell rattles markets](2ebab5f0-8d8a-4f3a-b7be-f489abca3dde.md) · *equities*
 - [Companies plan shift to green energy despite Trump-era rollbacks, survey shows](5864c771-be80-459e-81b2-71133f31aa77.md) · *ft*
 - [Graduate visa row exposes Labour’s immigration imperative](8cb378c0-a303-47b2-ba52-b29e9eb8a1a5.md) · *ft*
+- [UniCredit says Banco BPM deal in limbo after Italy imposes conditions](7ed1b6d0-6e2d-4ee1-b766-10ba8a155231.md) · *ft*
 - [Pope Francis to be buried on Saturday](ee38f9ea-1977-4bfa-954b-4088982c5b27.md) · *ft*
 - [Starmer plays up patriotic credentials as local elections in England loom](7d4bf137-3d51-4106-930e-15b25777d625.md) · *ft*
 - [Pangolin: Kulu’s Journey review — stirring extinction warning from the maker of My Octopus Teacher](113832d7-bbaf-4e3e-97ef-802be056cd25.md) · *ft*
+- [Miguel Gomes on reinventing travel cinema: ‘The question is whether to be a good tourist or a bad one’](99508d4a-bdc3-4988-8063-7939978bb4f2.md) · *ft*
+- [‘Australian Gas for Australians’: energy takes centre stage in election Down Under](86e67dbf-f66e-44c6-92bf-2ab3cbbe6703.md) · *markets*
 - [Haircare labels that put the glamour into grey](1365d043-d62d-48dc-b17f-af1ee406a400.md) · *ft*
 - [Vance’s trolling audition to be Trump’s heir](637b75d3-03ad-45c9-a24a-bee6b3678d72.md) · *ft*
 - [Donald Trump is making Fed chair the world’s worst job](789b808e-ad5e-4d18-a1fa-010f43f128af.md) · *ft*
+- [Chess: Carlsen sets historic record with 9 out of 9 at Grenke Open](8740b894-8904-48f4-8330-1a8a914520f2.md) · *ft*
 - [Sifting through the Trump inauguration receipts](aba2428b-7320-4daa-84f6-9cc0617caeb4.md) · *alphaville*
 - [Spain to meet Nato’s 2% defence spending target this year, says PM](ebc65180-e603-4aa5-9ff0-bce792694221.md) · *ft*
 - [Europe’s opportunity amid Trump’s chaos](fbd4d3c8-5748-49b4-a5d5-efc48f62c7b9.md) · *ft-view*
 - [Trump’s attacks on Fed chair Powell worry investors](c9964697-eec4-49ce-a989-787cd5762cad.md) · *ft*
 - [IMF warns of rising US recession risk and defends Fed rate policy](d47218f0-6612-41bc-9137-25f19a3d2c4a.md) · *ft*
+- [Dollar rout forces UK currency risk specialist to suspend shares](c7b6bd91-cabf-4378-a88a-31ea6278c2d9.md) · *markets* (equities)
 - [JD Vance hails ‘very good progress’ on US trade deal with India](e3de1dae-dcb3-4c44-9259-a8d7c45a3c63.md) · *ft*
+- [Boeing to sell parts of aviation software unit to Thoma Bravo for $10.5bn](68e4a5d1-12d8-4020-97fb-997b107e200b.md) · *markets*
 - [And the FTAV charts quiz winner isn’t…](6895f0d9-84b4-48c9-9428-8a1d219f8a28.md) · *alphaville*
+- [British Steel halts plan to axe 2,700 jobs](754e2ef5-c3ce-4a40-b938-aa5c4db54555.md) · *markets*
 - [Jay Powell is defiant in the face of Trump’s threats](e7140acd-cb22-4b51-8abe-41a251c35d73.md) · *gillian-tett*
 - [New York pension funds put asset managers on notice over climate plans](4c825d84-5486-47b4-9d59-86f7e8af34ae.md) · *markets*
 - [Hedge fund Elliott turns up heat on BP with demand for deep spending cuts](5c3e688d-0d8a-4e66-b437-0186610c5217.md) · *markets*
+- [Something is brewing at Heineken...](42a9869f-7e65-4f73-9e3e-7f3375005a71.md) · *ft*
 - [At least 26 people killed in Kashmir attack](7d662fb3-066f-46da-9f78-cce871358c7b.md) · *ft*
 - [Trump’s trade shock hits the global economy](e4b7a0b2-3257-4bab-8b40-55225417c7f0.md) · *martin-wolf*
 - [GenAI’s energy hunger does not have to be a one-way bet](d1e20e4a-9774-4fd2-8803-85a5333e974a.md) · *lex*
+- [US aerospace and defence groups warn of higher costs from Trump tariffs](07198bbf-e402-49a9-9480-85800497aa6e.md) · *ft*
 - [US defence stocks look a little less than defensive](37eb3712-c1a0-4e90-b401-27e86783d079.md) · *lex*
+- [Vladimir Putin offers to halt Ukraine invasion along current front line](5d848403-4a15-4592-888b-eb7b754ecb3a.md) · *ft*
 - [US markets rally as Treasury secretary says China trade war is ‘unsustainable’](780cbf25-5f0a-48c3-a80e-cf97f7b71fd7.md) · *equities*
+- [Keir Starmer changes stance on trans women after Supreme Court ruling](9f4feaeb-44ba-42d2-8187-aa3760443d53.md) · *ft*
 - [Instagram’s co-founder testifies Mark Zuckerberg withheld resources](338314e8-8127-4de3-8b92-a85223856f6f.md) · *technology*
+- [US tariffs threaten lay-offs at UK’s luxury car plants, industry warns](ba16a417-40b5-4751-bac1-b2f3916c4eca.md) · *ft*
 - [Top producer at CBS’s ‘60 Minutes’ show quits, citing loss of journalistic independence](2ef593c0-2ec9-4a5e-868f-c73aa980ebba.md) · *ft*
 - [Sell America?](2733628a-7606-40c8-8c24-7a642874a650.md) · *markets*
+- [Amazon and Walmart sellers hoard goods in Canada to wait out tariffs](6114c580-70db-4de2-b19f-d4dbebd3214f.md) · *technology*
 - [Elon Musk to prioritise Tesla over White House role as profits slump](5128df45-8595-41e5-84f1-695adba053a7.md) · *ft*
 - [Sam Altman steps down as chair of nuclear power supplier Oklo to avoid conflict of interest](a511bae0-d19f-4ebd-9520-69d3f89d8556.md) · *technology*
+- [Tidjane Thiam suffers major blow to presidential ambitions in Ivory Coast](664237e3-76e4-4dbb-ab1a-4b9cef3ee320.md) · *ft*
+- [UK Jewish body launches probe into letter criticising Israeli offensive in Gaza](4af46399-6287-4f1f-9251-aed6cc275b05.md) · *ft*
 - [FirstFT: Markets rise after Trump says he has ‘no intention’ of firing Powell](78db06a7-80ea-44dc-beb5-593ddfe22ce8.md) · *martin-wolf* (gillian-tett)
+- [Donald Trump says he has ‘no intention’ of firing Jay Powell](98174536-161e-48ef-ae4a-8c1025878523.md) · *ft*
 - [FT Crossword: Number 18,034](e7a48ee6-33b1-479f-a31a-f4e042707eaa.md) · *ft*
+- [Households in England with big gardens should pay more for water, industry says](40a95e5f-6351-4c91-b310-42a095f78824.md) · *ft*
 - [Cantor strikes $3.6bn crypto venture deal with SoftBank and Tether](501210ad-d39b-4d7b-b649-bbd08ceffe6f.md) · *markets*
+- [Scott Bessent says US and China need to de-escalate trade war](feaed7f0-601a-4a9a-a6c2-3ef8f869d1f2.md) · *ft*
 - [Davos founder Klaus Schwab faces whistleblower investigation](63842232-a1fe-4b70-b96c-ba174650d741.md) · *ft*

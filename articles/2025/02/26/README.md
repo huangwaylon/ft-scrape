@@ -1,14 +1,16 @@
 # 2025-02-26
 
-111 articles · [February 2025](../README.md)
+119 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,985](5ffdf4fb-ca21-48cf-822b-4ad18e8239a7.md) · *ft*
 - [Letter: Please — a Trump-free day!](52b2aada-a132-42d1-95fb-ce6ceaca45e7.md) · *ft*
 - [Letter: UK oppositions don’t just need funding for research](ad5bbb0e-0cca-4432-8b01-b2bd2d30cc5d.md) · *martin-wolf*
 - [Letter: How to fill the leadership vacuum the US is creating](b0e3ea05-e634-40de-a758-2593dad8e513.md) · *ft*
+- [Japanese auto sector’s $18bn Mexico bet grows risky under Trump tariff threat](bf72df6b-389b-41fe-b6c4-963bed6f075b.md) · *ft*
 - [Letter: In a democracy you must be free to express opinions](fcf3b8e9-938b-4acb-8992-056fea423abd.md) · *ft*
 - [Letter: Vance’s Catholic views and The Good Samaritan story](30268595-5ad6-44a8-b9bd-ef4c9031dad1.md) · *ft*
 - [People in industrialised societies sleep better, research finds](4e2d298c-718f-45f1-b948-baa3d7cc1afe.md) · *ft*
+- [Surge in UK university students using AI to complete work](d591fb1a-9f6c-4345-b5fc-781e091ae3f8.md) · *technology*
 - [Third of emissions cuts must come from consumers, says UK climate watchdog](93620fc7-14c8-4f3f-be50-632eb993f605.md) · *ft*
 - [Letter: Recalling Keynes’ quip on gold ‘the best prophylactic’](cbe299b2-ac30-483c-8373-8ccf1f440be7.md) · *ft*
 - [Letter: The fate of Germany’s constitutional debt brake](ddbd704c-7cec-4760-af1e-c23a4a5b1b74.md) · *ft*
@@ -32,6 +34,7 @@
 - [The good, the bad and the ugly of earnings statements](ab873a6d-84fa-4bd2-80c1-21ddb5f35ff7.md) · *ft*
 - [The Golden Throne — a romp through Suleiman the Magnificent’s ‘Succession’ years](72c85cfa-d9a9-434b-8244-b0f9f43d3a0d.md) · *ft*
 - [Top finance ministers snub G20 as global co-operation comes under strain](fef17b9c-099b-43a7-84ba-34b698974d39.md) · *ft*
+- [Ask a Stylist: skinny jeans are back — here’s how to wear them](463fe299-7a04-46b2-89cc-cab98a2477c9.md) · *ft*
 - [Rachel Reeves’ private share trading plan criticised by executives](8a7070a1-671b-4d5a-aaf3-4fedd9959212.md) · *equities*
 - [The ex-Goldman banker who became Vladimir Putin’s dealmaker](1138c633-7664-4a0b-af7e-8b343201ced1.md) · *ft*
 - [‘Fish disco’ row risks fresh delays to Hinkley Point nuclear plant](28c4cade-d477-4df5-a4b4-cf5ea8dfac95.md) · *ft*
@@ -58,6 +61,7 @@
 - [Italian defence group set to boost European drone firepower in tie-up with Baykar](8f88276b-6194-4f43-80fd-71838b635700.md) · *technology*
 - [Increasing defence budget will require tough trade-offs](65f9f725-48a4-4872-92a8-0f50abcb98b1.md) · *ft*
 - [Porsche-Piech family diversifies investments away from struggling car businesses](735bbedb-8165-4807-a1e7-55b59ae5f064.md) · *ft*
+- [Israeli jets strike Syrian targets after vow to demilitarise country’s south](80b8ebde-fc15-41f7-a476-bd54177504cd.md) · *ft*
 - [Taiwan condemns China over unannounced live-fire naval drills](de618b80-bc16-4d1a-aed9-8a2cccd28ff7.md) · *ft*
 - [BP pivots back to oil and gas after ‘misplaced’ faith in green energy](8bcf131f-c820-493f-8ea6-6a35440facd3.md) · *markets*
 - [Singapore property magnate seeks to oust son in boardroom battle](9ea98f0c-fd44-4e80-b463-a2ee775e5602.md) · *equities*
@@ -81,9 +85,12 @@
 - [Telefónica’s new chair vows to challenge US tech supremacy](d2c79c60-2d73-4a0d-89f6-3811033236ed.md) · *ft*
 - [UK battery start-up backed by Britishvolt investors aims for £1bn gigafactory](dbad1edb-8bf7-419d-b9b1-b5aaef542019.md) · *ft*
 - [Mother of imprisoned activist warned of sudden death due to hunger strike](eae8e745-2645-4c19-8b68-6ff24b9d4f27.md) · *ft*
+- [A US-Canadian border friendship feels the strain](0ac13dd9-dc3a-4154-a423-7e3bd4969639.md) · *ft*
 - [Spirit Airlines charts perilous course out of bankruptcy](dc604796-afe8-4cc2-8d0a-63293d3b3ea0.md) · *lex*
 - [Action must replace anger as Germany grapples with US](b36c18eb-f2d0-41b5-b70c-456ebd272f6d.md) · *ft*
+- [Eli Lilly unveils $27bn US investment as corporate America seeks to woo Trump](8f4f36bc-dded-4c82-b0a9-0dd5d94f4e7c.md) · *ft*
 - [Nigel Farage’s media company records £1.25mn profit](42c5f8ed-9c93-4158-a3da-22ea6feb6a65.md) · *ft*
+- [Rout wipes $800bn from crypto market as bitcoin slump deepens](c5a58f35-1c10-4a2f-90f0-65e8b27427ce.md) · *markets*
 - [Business books: what to read this month](42f0dfcc-8d64-4249-b8a2-08f7323dce37.md) · *technology*
 - [EU plans to relax gas storage targets for member states](f40d0bda-4d28-445f-abbf-b2bf95b1a724.md) · *markets*
 - [Gucci plays up its Gucci-ness at Milan Fashion Week](0818809c-f658-4d15-aeea-b4e4d872c038.md) · *ft*
@@ -91,6 +98,7 @@
 - [What are the terms of the US-Ukraine minerals deal?](51b3dcee-25cb-4c89-88bc-f9f8ac37c6ef.md) · *markets*
 - [Jeff Bezos focuses Washington Post opinion pages on ‘personal liberties’ and ‘free markets’](bb816e89-74de-4ba1-a8d8-bd335f3a42f3.md) · *ft*
 - [Three Sisters by candlelight is a subtle delight — review](0bf8e5f8-41ee-4e02-acab-1a4c28a60ad0.md) · *ft*
+- [Walton: Violin Concerto review — five stars for Sinfonia of London’s glittering recording](ff36d594-dc55-4b54-8042-217f9e80cb76.md) · *ft*
 - [Are you up to the 2-minute shower challenge?](1a55ea7d-0e71-445b-a420-0d291080d60d.md) · *ft*
 - [All-women jazz group Artemis are on great form with Arboresque](f5ce28a6-1d50-4fa9-8fc4-be0c582dc6f7.md) · *ft*
 - [Yves Jarvis: All Cylinders album review — intricate yet breezy songs](b7192d7a-9149-4059-97b8-b77d9a7bcc96.md) · *ft*

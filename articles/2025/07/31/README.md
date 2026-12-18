@@ -1,13 +1,44 @@
 # 2025-07-31
 
-9 articles · [July 2025](../README.md)
+40 articles · [July 2025](../README.md)
 
+- [Letter: Diplomatic doggerel](157ae72a-349b-4f25-9eea-65bae4365662.md) · *ft*
+- [Letter: Other countries should follow America’s stablecoins lead](a9182430-b1d6-41c9-8125-19dd9917ce50.md) · *ft*
+- [Making sense of a wonky GDP reading](e3ada064-948a-4d3c-a179-dc0ba98f8e49.md) · *ft*
+- [Ireland awakens to the risk of relying on US investment](ccb02ecf-50e0-4b88-8573-9d0bde324b65.md) · *ft*
 - [China has done HSBC a backhanded favour](d80e12de-05ec-4077-90a3-ea089decf7e3.md) · *lex*
+- [What is the point of owning a mansion in Mayfair?](e4e4b532-0a21-4b62-81e7-080431acb747.md) · *ft*
 - [FTAV’s further reading](bb3d946f-07d0-41fe-8e6f-45d56168fe17.md) · *alphaville*
 - [The FOMC and the luxury of dissent](d94e5384-9eba-48b7-99c1-401cc2079148.md) · *unhedged*
+- [Demand for gold remains buoyant despite record high prices, says WGC](6449e34c-2dba-4b44-b5c9-6c916696cf39.md) · *markets*
+- [Brookfield strikes £2.4bn deal to buy London-listed insurer Just Group](f460364a-1c87-4b93-8a02-ea76640a607d.md) · *ft*
+- [South Korea’s chip push and dark days for Japan Display](ceadb6ac-970a-4cac-8ca5-b4ce341be0f6.md) · *technology*
 - [A stale, taxing take on M&S’s viral strawberry ‘sando’](2baeefcc-aa1d-419e-beb3-c5c1f0326d09.md) · *alphaville*
+- [UK flight outage an ‘isolated’ event, transport secretary says](d39d8f3f-a250-4f26-9ef1-58f44a03f068.md) · *ft*
+- [St James’s Place shrinks customer compensation pot and will buy back shares](1d0a47af-c337-42ba-b429-f52fe943b38d.md) · *markets*
+- [Australia intelligence chief says spies targeting rare earths and Aukus](c02990c0-c8a3-4efb-854b-8fbc02365ed2.md) · *technology*
 - [Thematic ETFs disappoint as market suffers from hype](930f0025-c1c8-4eff-8629-bed699737a2a.md) · *equities*
+- [Microsoft’s software rules harming cloud competitors, CMA panel says](364036c5-524c-40ed-a9ad-cd2c969c211f.md) · *technology*
+- [Ukraine restores independence of anti-corruption agencies](0289c26c-ce11-48d3-9dd3-3bb9a857fa05.md) · *ft*
 - [Microsoft hits $4tn market value as tech stocks rise to new highs](884cb7a1-7bf6-4726-a91b-c0a14fcc1edf.md) · *equities*
+- [UK inheritance tax captures record £6.7bn in 2022-23](6ae3cd28-b56b-4cd2-b4da-4c889e223f28.md) · *ft*
 - [Will the last SEC minority commissioner please turn off the lights on the way out?](6e933a25-555d-4eda-aec9-91c2e392113f.md) · *alphaville*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](0a4eabfd-604e-42d1-ba92-44813e79ddba.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](3d98e487-3b61-4aca-ad3f-391a93af0c3c.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](7422bb61-2787-4293-b8a3-468daf8a1aa6.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](78eb1f74-2a76-44cb-9116-b9988dabc5e9.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](9913485d-c4d2-4d65-8796-d8a064a75820.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](a363ef4d-ee04-4dbf-bcc4-1ee9d3bde474.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](b7d5d26d-79b7-4315-a24b-8dafe8b75e65.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](effaeebd-a52e-49c7-866e-36d184617ce0.md) · *ft*
+- [US PCE inflation continues rising in line with Fed expectations](063a14a1-0b06-4d0f-9d9d-eeb8d481624a.md) · *ft*
+- [Brazil vows to defend supreme court against Donald Trump’s onslaught](e31b6693-2849-49d1-84cb-912a8ba11b5c.md) · *ft*
+- [Pakistan court sentences 108 opposition figures to 10 years in prison](d4fb35e0-7ea6-4f7c-afb3-de2c848a12af.md) · *ft*
+- [Academic freedom in America is in danger](73c3594c-f5bb-4377-bf8c-5107206c47ca.md) · *ft*
+- [Happy Gilmore 2 film review — Adam Sandler’s foul-mouthed underdog is back](a861b8ec-a983-4522-b2e0-7f06a9cf1506.md) · *ft*
+- [A booming university and revived defence industry puts Plymouth back on the map](4f7c795d-020c-420a-8ddb-032dc4127f99.md) · *ft*
 - [The risk of letting AI do your thinking](1f731d9f-5534-4435-b440-e1ded13202a8.md) · *ft-view*
 - [Private capital giants are on the prowl for UK insurers](328d2eb8-03dc-430f-a05f-eb9eb9a3ba06.md) · *lex*
+- [Jaguar Land Rover chief behind rebrand to retire](1c2e86b8-4659-4125-88bc-e055dbcccb89.md) · *ft*
+- [The Little Railroad Merger That Could](41df2bbc-6ac7-4cd6-9255-248c70b259b0.md) · *ft*
+- [Elon Musk spent millions on Republican candidates despite feud with Donald Trump](a94f6b2e-42cd-4e2b-a782-ce15c25b87c2.md) · *ft*

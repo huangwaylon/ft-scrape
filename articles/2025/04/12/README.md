@@ -1,27 +1,54 @@
 # 2025-04-12
 
-26 articles · [April 2025](../README.md)
+53 articles · [April 2025](../README.md)
 
 - [Exporters on China’s trade war front line defy US ‘paper tiger’](f2073852-b5e7-42a7-b493-f453931992a6.md) · *ft*
+- [Letter: A carelessness worse than negligence](6f133123-ebcb-489b-9f7a-12f29f223b91.md) · *ft*
+- [Letter: And the winner is . . .](8c542771-bc33-416a-bcb0-5d23e2b4d46f.md) · *ft*
 - [Letter: Permanent arms economy used to be a Marxist idea](fe1955d8-4e2c-4db1-b38d-7b187880194e.md) · *ft*
+- [Letter: Boredom is Dunbar’s secret for a long life in ‘Catch-22’](302ee302-9e67-4556-9671-c8a8b89816e8.md) · *ft*
+- [Letter: Tale elevates FT to top of Rome’s paper pantheon](4302eead-22be-4d84-ad50-7fd9cc5d43f2.md) · *ft*
+- [Letter: Takes one to know one](6856975a-7dd1-413a-a0c9-ae6711d0cdee.md) · *ft*
+- [Letter: Whiskey on the rocks?](587b0cf3-ef20-421d-8081-396a31114268.md) · *ft*
+- [Letter: How languages spread on the coat-tails of empire](082bacae-b724-4afa-a75f-3047c80d059d.md) · *ft*
 - [Letter: Putting an oar in](8128582c-d435-42fc-88ad-73eadfa4936b.md) · *ft*
 - [Letter: The Zinfandel origin story](2563f5ac-b10d-4996-b694-ebab25e956cd.md) · *ft*
 - [Letter: Wellness therapy’s psychological harms are too often ignored](f0e0c6f1-cc1e-4210-a991-0478781d09b0.md) · *ft*
 - [Swamp Notes: The Federal Reserve’s tariff dilemma](854cf839-9f86-4482-9e13-b58a0c667c62.md) · *ft*
+- [How Reddit became my go-to travel guide](9344ab83-c546-416e-9489-1d36b34b7251.md) · *technology*
 - [Starmer’s opportunity to ride the Trump rollercoaster](7bead590-52c3-47fe-953d-7eddb817b532.md) · *ft*
 - [Artist Lucas Arruda: ‘I take the rainforest atmosphere and bring it to São Paulo’](d017b8ce-a50e-4fe7-8df8-d897cff62564.md) · *ft*
 - [How The Wine Society puts ‘passion before profit’](a99b43f4-f49d-451f-bbc6-56ee3cab3cbb.md) · *ft*
 - [Feast out of famine: cooking for Passover](c9149d3c-1225-4b43-b9ba-49ac847406db.md) · *ft*
 - [Vijay Iyer & Wadada Leo Smith: Defiant Life album review — between sorrow and hope](7cee6d5b-2148-4134-9f37-39796bf66e44.md) · *ft*
+- [Pygmalion’s Bach: Mass in B Minor album review — vivid and deeply felt](b320d0b4-9354-4304-b8d0-57cb33bb991b.md) · *ft*
+- [The midlife non-crisis](53d69720-28e1-409b-acee-284bef970711.md) · *ft*
+- [Should I do Botox? It’s probably too late](de724581-9713-427f-8da0-90f47c4bafcd.md) · *ft*
 - [Banks and UK property learn to cautiously cohabit](142c605d-424b-4ef2-ab5d-1b7e150bbe40.md) · *lex*
 - [Simon Schama on the pleasure-giving, life-affirming art of David Hockney](3862cf23-855b-443e-ab38-7579527a4f60.md) · *ft*
+- [Europe must choose between America and China](70294411-3738-45cd-b582-c60c238593d1.md) · *ft*
+- [The Chinese goods Americans most rely on, from microwaves to Barbies](ec96e2ed-5dd6-4c6b-92a0-1b77bf517b36.md) · *technology*
+- [Jeremiah Ostriker, Astrophysicist, 1937-2025](d043f512-29e6-481d-a541-478a87515066.md) · *ft*
+- [The ‘dire wolf’ dilemma](44584238-77f4-42c6-ac2b-81a7c821ebbf.md) · *technology*
 - [How to plan for retirement when markets are in turmoil](9a673b09-dea6-4aa0-870f-ead9e1d5f277.md) · *equities*
+- [The mounting cost of the final send-off](72d1ae16-d2d9-4ea3-a16b-7649b18a755c.md) · *ft*
+- [A way of life as old as the hills — Anne Rearick’s Basque Country](f8e94aed-39f2-4660-ada0-56ba858532f8.md) · *ft*
+- [The last grand strategists: what Brzezinski and Kissinger could teach Trump](84d6ba6b-2898-4aa5-aa27-c0151b56a339.md) · *ft*
 - [The Haute Route by e-bike](9a50a766-2782-4bbb-b636-b5af502f4bb8.md) · *ft*
 - [How Nvidia became the driving force behind the AI revolution](8f0e4f65-5e51-428d-b263-8716cd11555b.md) · *technology*
 - [Radiohead, Grand Theft Auto and an American barbecue — Hamlet enters its weirdest phase yet](cac61301-b1fb-49ed-b4e1-91d1fcfddddd.md) · *ft*
+- [UK drivers brace for luxury British car price rise](30cfc290-be22-4a31-a42a-d006ff7a8a7d.md) · *ft*
+- [‘A new reality began to dawn’: the fall of Saigon, 50 years on](88e50241-6760-4fa8-8fbf-2f20280043b5.md) · *ft*
+- [Vladimir Putin’s war chest under threat as oil prices slide](44b5046f-f916-4c13-af06-805c9373d5e8.md) · *markets*
+- [Play plutocrat for the day at the reopened Frick](9002eea9-8004-4571-bd25-6b7ce44e4691.md) · *ft*
+- [Six Japanese design names to know now](711005fe-ddb0-4eb8-be7b-a393153b3f71.md) · *ft*
 - [Julian Barnes has changed his mind — but not about everything](d8313e97-f3ad-4d46-b1fe-d1c8b4736f00.md) · *ft*
+- [Donald Trump’s championing of Afrikaner grievances sparks backlash in South Africa](fbc10289-1b59-4945-ab4f-a6d82698739a.md) · *ft*
+- [US dollar’s haven status under threat, fund managers warn](0a3e8e7f-0298-4a2c-a6d5-327c83bc8f60.md) · *markets*
 - [US and Iran agree to follow-up talks over nuclear crisis](771f3b6f-75f9-4978-8bdb-f7834b9e7d04.md) · *ft*
 - [Transcript: Swamp Notes — The Federal Reserve’s tariff dilemma](27531e53-7586-4c8a-b984-d9f70f57f83c.md) · *ft*
+- [Donald Trump plans to stockpile deep-sea critical metals to counter China](2205fc9a-67b5-4112-9b7f-cd89d011f5bb.md) · *markets*
+- [Kylian Mbappé vs Paris Saint-Germain](330f2258-5887-40b8-8b97-bd7c3863c01b.md) · *ft*
 - [Warning lights flash for US consumer strength as credit defaults rise](539caeff-d5db-41dc-9e55-294117fd149d.md) · *ft*
 - [HTSI editor’s letter: why design will always look east](320e0fab-1830-4f25-914e-9c384c531880.md) · *ft*
 - [British Steel’s nationalisation is a ‘likely option’, says business secretary](88b2808b-e12a-4856-9992-9c9996b6829e.md) · *ft*

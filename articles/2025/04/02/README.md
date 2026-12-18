@@ -1,13 +1,16 @@
 # 2025-04-02
 
-200 articles · [April 2025](../README.md)
+230 articles · [April 2025](../README.md)
 
+- [World prepares for worse as Trump announces new tariffs](771a157d-3b8c-47ee-a723-bf92756d6b85.md) · *ft*
 - [Elon Musk-backed judge loses Wisconsin race as liberals surge](2c3fda08-90eb-4aa0-bd81-a5cdda2046e5.md) · *ft*
 - [Jardine Matheson, giant of Hong Kong commerce, charts new course as investor](1425467d-4fce-4439-bc65-6ca3f9f56cfe.md) · *ft*
 - [Myanmar earthquake tests military junta’s grip](ccee291a-ab56-432a-bd40-49420db11e6d.md) · *ft*
 - [Chinese megabanks’ interest margins fall to record low as economy slows](19740989-c018-48e9-8455-178b0dc4a98c.md) · *ft*
 - [What Wall Street expects from Trump’s ‘liberation day’](05f90262-6bb5-4ebe-8ebd-372a732ba2c8.md) · *ft*
+- [Why Islamic banking is taking off](a25153d3-8c6e-4fb2-9fbc-f6c5ae475024.md) · *ft*
 - [Builder.ai admits past ‘problems’ while restating revenues](f7b5c14f-bdb0-4ce2-8353-44710ac4536d.md) · *technology*
+- [How our social structures shape our DNA — and vice versa](8d8d2bab-e7c1-4bbd-979a-2c86f8bf1443.md) · *ft*
 - [Is it a lunar lander? A Nissen hut? A greenhouse?](d6be1031-a193-42ed-b59d-f0e9e6500b7c.md) · *ft*
 - [How Trump rattled Big Law](c4d4b301-7646-45ff-bfae-4ee5de387ac6.md) · *ft*
 - [UK aid cuts are a ‘blow to Britain’s reputation’, David Miliband warns](f0ea8d93-a81f-4b3d-abc0-e5007e280fbc.md) · *ft*
@@ -24,6 +27,7 @@
 - [What Is Free Speech? Fara Dabhoiwala’s rich history of a dangerous debate](d5fdc8b6-8163-4f4f-8c82-2b79bde13f36.md) · *ft*
 - [US car dealers fret as Donald Trump’s tariffs set to take effect](431b4fdb-4694-4844-8ac4-090b30762d28.md) · *ft*
 - [How Minecraft conquered the world](bbeaa6f0-52ca-404a-8915-43a69f957da0.md) · *technology*
+- [London’s best running clubs for marathon training](ed0baeed-fe10-468f-974c-87af4a588762.md) · *ft*
 - [How Trump is exploiting Big Law’s identity crisis](68f3aa4a-a2f1-4be7-9a7f-5df197f4677d.md) · *ft*
 - [Donald Trump dashes Ukrainians’ hopes of returning home](e0448bb9-8b75-441f-9cfa-28cd0846fe63.md) · *ft*
 - [Investors brace for sweeping Trump tariff announcement](7acd38e2-9571-4d6c-bae6-d72bde812313.md) · *equities*
@@ -34,10 +38,12 @@
 - [The source of the gold rally may be fear](562b91a4-6606-4c0e-b204-00254797fb18.md) · *unhedged*
 - [The hidden cost of predictable investment rebalancing](f08711bb-8880-4dec-81ea-f52370592408.md) · *alphaville*
 - [Letter: Plaudits to the FT for celebrating its own](3732bfe3-60c1-4e37-9b4f-e41faaa26fbe.md) · *ft*
+- [Letter: Don’t leave climate to the selfishness of the citizen](39d2db61-3fe9-42f6-8aa1-f9474d015b8e.md) · *ft*
 - [Letter: A more thoughtful approach to sanctions](28ec5b82-ba55-4ce8-a595-ab612c18a374.md) · *ft*
 - [FTAV’s further reading](3892a895-df3f-4131-b467-ec7f10895b02.md) · *alphaville*
 - [Letter: How to bring Nigerian film to a wider audience](5d27df9d-70f0-4e58-8d19-4c6bfa6a5e5e.md) · *ft*
 - [Letter: Cutting Venezuela’s oil revenues hits wrong target](a2bf539c-9da6-432e-a496-32bde636010d.md) · *ft*
+- [Letter: Trump’s revolution looks like a Bolshevik takeover](b2a6bd5a-7c1c-4bde-83e1-c7a1dd355150.md) · *ft*
 - [Letter: Why UK statistics body is so vulnerable to boardroom churn](fdfb05bd-3207-40ab-b39c-78c734cfa661.md) · *ft*
 - [Benjamin Netanyahu says Israeli forces to seize more territory in Gaza](ec189f74-a0a6-4680-b65f-663b6f56f81b.md) · *ft*
 - [Greencore agrees £1.2bn deal for UK ready meal rival Bakkavor](aff1a61c-e3a6-4f8e-aa37-4be4a3634292.md) · *equities*
@@ -46,8 +52,10 @@
 - [Minimum wage rises do not seem to boost UK productivity](3a6fbcb7-489f-476d-9e42-2b1f7d0604f8.md) · *ft*
 - [Nigeria appoints former Shell executive to lead state-owned oil group](330b04da-dff3-44c4-a265-a2303b638ee1.md) · *markets*
 - [Deutsche Bank’s asset manager fined €25mn over greenwashing scandal](5104889e-3e20-44fd-9d24-966add0ac64c.md) · *markets*
+- [Airlines warned Heathrow about power supply ‘resilience’ ahead of blaze](a876dd58-ed1d-4c54-a3b7-d3e4028d24ae.md) · *ft*
 - [Financier Jay Hambro fined over Wyelands Bank failings](40e82b2f-86bc-4c29-be58-a08f4ec9d76b.md) · *markets*
 - [Commodity traders snap up assets and tighten grip on global supply chains](b6a0a554-b423-4132-9229-24e375c51341.md) · *markets*
+- [The only cookie recipe you’ll ever need](2c0aa3e1-5319-4a26-aecd-52a7b8a9c28b.md) · *ft*
 - [Auralee, the Japanese fashion brand for design purists](784ad921-fa81-4532-8de2-0706318adace.md) · *ft*
 - [Bridge: despite a poor hand, remain alert to possibilities in the auction](239d3adc-ba0c-4f14-8690-68843b597c0f.md) · *ft*
 - [Stablecoin operator Circle files for IPO as revenues jump to $1.7bn](7aaaf1f3-27ce-4142-92c4-c363cf2760ab.md) · *markets*
@@ -56,7 +64,11 @@
 - [Biomaterials boosted as investors return](39c713f4-5b1a-43ae-b5a5-871bbd644e56.md) · *ft*
 - [Anywhere But Here — deadly crossings and an asylum system fraught with further dangers](884f9847-3885-40f6-aa8c-21ddcffc8117.md) · *ft*
 - [Rhinoceros theatre review — absurdist fable highlights how easily herd mentality takes hold](d3d31f24-4cb8-496a-9701-b1d2734a471d.md) · *ft*
+- [UK women’s incomes halve in year following divorce, survey finds](fe6fb497-bc8a-4250-b073-e617cd2bfaeb.md) · *ft*
+- [Britain’s fiscal framework is not fit for purpose](2433f7c8-3f33-4170-bdd1-dd7813729968.md) · *ft*
+- [Bad news: it’s shaping up to be a good year for equities trading](88739d3e-c8ed-4268-9731-2d28ca182174.md) · *alphaville*
 - [Thames Water names Steve Buck as its new chief financial officer](671573fe-a720-44b2-aeb8-cc7cb526eb36.md) · *ft*
+- [Keir Starmer vows ‘cool-headed’ response to Donald Trump’s tariffs](7b1b3c8b-6d25-4f2a-8a86-da8fefbcc92d.md) · *ft*
 - [The ONS vs the Xbox](5fe09460-737d-4001-b8b3-51096fc15a64.md) · *alphaville*
 - [Your Friends & Neighbors, Apple TV+ review — Jon Hamm plays a trader-turned-thief in this stale caper](b21d7d6b-3a38-4472-b975-bf829b187ed4.md) · *ft*
 - [Tesla suffers worst quarter since 2022 as deliveries tumble](0ebcec51-2a5a-4820-99e8-1e500370fd68.md) · *equities*
@@ -75,6 +87,7 @@
 - [Why the world went mad for mahjong](27dae2e7-b07c-4960-ae95-8588de374bee.md) · *ft*
 - [After the euphoria, Lebanon and Syria realise what lies ahead](ef2034df-f1a7-4bb3-9ae9-73a07453eb85.md) · *ft*
 - [Nintendo unveils high-priced Switch 2 console as Trump’s tariffs bite](7edbe449-0c44-462e-8787-7347d7ac7a18.md) · *technology*
+- [The qualities overlooked by Doge](a96eb2f0-6527-4f12-8543-dc941977933c.md) · *ft*
 - [M&S chair warns junk food TV ban could mean end of Christmas adverts](d651560a-11e8-4679-ac6b-73041f745f5e.md) · *ft*
 - [Elon Musk denies role in Trump administration is under pressure](6e9788a0-d43c-434c-be15-996dedd9ee9e.md) · *ft*
 - [Meet Newsmax, a Trump-adjacent business with credible prospects](c652ca91-935f-4105-9789-8e8f2b9c96c2.md) · *lex*
@@ -93,6 +106,7 @@
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](16505fb3-ea01-40e8-ad43-27c1ca4731b0.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](18d4a7df-5800-4af5-b3ca-0109489bb80c.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](1b5f2721-af52-40a1-8a30-6e0f04bb5adb.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](1bc453b0-4b26-4c0d-ad48-fdfbc25b23ab.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](1cce9118-e58b-4915-8860-e9fe37a27426.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](1d29f9b2-e7ce-45e4-ab6d-0ccc79767d75.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](1db0cd4f-a50c-4426-b360-d0efe74bb3d6.md) · *ft*
@@ -103,10 +117,13 @@
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](23e39a41-6521-4ac5-b3e0-6fdac2a5bdbe.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](2922f14b-556b-4c57-a7e5-80eb4fd89cda.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](2a4e9641-1c99-4f54-85ec-460ff7decb9d.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](347c6309-9b56-43fc-967a-4a4709f160ca.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](37f95212-6560-41db-8dee-972af1564819.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](394b7f66-94ef-4abc-921c-cb9d8c129e56.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](3b0ba883-1fac-4dfc-9cf0-cd95ed03ee55.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](3d6b7f13-30be-4b3e-9c36-6ae980f5c05f.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](3d970c42-95ff-4ac8-914b-9dd2eae5c94c.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](3e56cb18-22e0-4bde-92fc-7f0ef0128e5b.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](417eb8e5-8fa2-4fb2-bffb-439df0cb675b.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](46277800-2221-477f-91b9-0fd10cc9e00b.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](4a5caac7-7c66-4e37-87b0-120f2e3d6719.md) · *ft*
@@ -120,6 +137,7 @@
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](625be17c-f8b1-4661-bea1-cb6c409fe425.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](636aabc0-e7be-4909-abb4-b581eb3d7141.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](63770187-7eae-466e-b3a2-360d10aa63c9.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](65a78051-fc26-4903-8413-50772cdc2d16.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](65bebcdf-48a5-42cf-a89d-8d2ffe80a4a6.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](698138c0-b46e-48ae-a354-a72f9f6449ce.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](6acebd60-8b3d-477f-aff4-cc22a318b77b.md) · *ft*
@@ -127,9 +145,11 @@
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](6bc137f5-386a-47b8-94ef-e54e4dec563c.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](7538e2e1-8aa7-4173-9dc7-90c2916222f1.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](77f8e80c-180c-4911-b879-adffa9accb91.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](7bb18445-6233-4ae7-b42f-a5b73918dcf3.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](7caec088-2292-4b6c-960b-826697f831a7.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](80762369-52bd-4b21-bf9a-70fffbf49e1f.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](811a6981-4cc0-47fb-b1be-8f0facf722fa.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](82ba22d7-5bcb-4bda-98d0-ecdc71fd4b5d.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](877e9e07-91de-4887-9355-457ce122c154.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](8932455c-1b3d-4fa0-bf48-f4c30d7fc507.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](896f5f66-90be-4203-a378-74b311ca50e3.md) · *ft*
@@ -144,6 +164,7 @@
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](952e15ce-4c10-4154-a674-d4fc0f2e86e2.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](98444b1e-2396-4e53-bdc3-2987549a571e.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](987b518e-c25f-4da0-932c-d54f92419de1.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](99c572ec-fe06-4c0e-a095-30db87f1052e.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](9dd15cb4-90f5-44a6-bb07-6840bdde5abd.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](a171deb3-8a3b-4ad8-8ce5-0727a5621833.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](a44e81ec-4032-468f-8a1c-c64c6acdb4b6.md) · *ft*
@@ -151,6 +172,7 @@
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](a4b569d0-3b96-4eaf-a295-7e49a9117022.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](a6060b37-7f31-446b-b82c-bfce1cdf6e62.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](a660e193-c2ba-4c2a-85f1-440f8bb54a86.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](a67a3951-0b83-404c-9f23-9091cb3cb90b.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](a89a92be-ba01-4d96-a2c5-170ef1272bbe.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](aa4ba61d-5c90-4f63-95bb-3230c63bae0f.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](ac9a10b6-9e2e-407b-969e-d8a08afa6c79.md) · *ft*
@@ -164,15 +186,21 @@
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](c4dbdc9d-3a43-41d4-824b-0d77840c391f.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](c5286636-2bfc-47b8-b981-9302924fb776.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](cc1ff1a8-df09-43bf-9d73-84d792ff3758.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](cc94bcb5-bace-40ec-bca5-0752fee0f19c.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](cff6b956-7aad-4b9c-a938-fa6774c82780.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](d38ba10a-2ab2-4559-94d9-71435ac954b9.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](d4ad312c-1075-4eda-85d7-67d8451234d8.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](d51082f5-70fe-4fd5-8c83-ad9817af82d7.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](d9280a7b-6514-44ad-b1bf-7440ff66741b.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](d9735e54-2a79-4b6a-8455-cade14346f56.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](da280878-f664-4ab0-900e-1b773c9602bb.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](de2c5e81-346c-4631-83e7-cca57f00e0d6.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](dfbc13e0-29ff-4643-89d2-6264a0beb0ab.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](e25b77fb-f659-45d1-9bdb-1787fc0c4296.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](e37e21e3-d097-41cf-b8ba-d2a2b6f49270.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](e528fa3f-6c31-4487-a7c2-591e75eeee88.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](e60a3ebe-aa27-4e54-9a1c-2177994d43b8.md) · *ft*
+- [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](e8450175-ea95-4c82-8042-dbd412ea223b.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](e90383f6-6c04-458d-9d3c-412ae0d849f2.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](e9f20602-27b3-45be-a123-6b0795b65f61.md) · *ft*
 - [‘Liberation day’ as it happened: US hits major trading partners with steep ‘reciprocal’ tariffs; Stocks tumble as Trump takes world to brink of full-blown trade war](ea869069-a3ea-4cce-bc68-85dadd926310.md) · *ft*
@@ -200,5 +228,7 @@
 - [FT Crossword: Number 18,016](2ae4751a-cc49-4a3d-bf58-690df47938c2.md) · *ft*
 - [Japan’s safety deposit box problem](a9225536-868b-45b2-86c0-6903a36fb34f.md) · *ft*
 - [Tourists choose London over New York in boost to West End theatres](9cdd92ae-db1e-40d1-9fcc-3a13d7d1ac45.md) · *ft*
+- [The rise of the trophy SWF](08c7f439-ab24-44d7-ab24-523227fa093e.md) · *ft*
 - [Donald Trump’s tariffs in brief: universal levies and targeted retaliation](a5ccd14f-4717-43d9-8d39-e8ec21003fb3.md) · *ft*
 - [Donald Trump’s beautiful trade war](7917901a-4b20-476a-9b53-1a61148455c5.md) · *ft*
+- [Donald Trump escalates global trade war with sweeping tariff blitz](fe5f7469-6f04-40e6-bc59-0d4e004e1cd3.md) · *ft*

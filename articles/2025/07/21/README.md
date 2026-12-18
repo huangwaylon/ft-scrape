@@ -1,13 +1,56 @@
 # 2025-07-21
 
-9 articles · [July 2025](../README.md)
+52 articles · [July 2025](../README.md)
 
+- [Correction: Asylum application figures](23218603-d10c-4b31-97e5-cc952a523721.md) · *ft*
+- [Letter: Peripheral alarmism misses the deeper story](2f6ab6f3-fd98-49c6-b04f-9c2d3892aba5.md) · *ft*
+- [Letter: Companies must be held liable for online harms](89b76575-1d9f-4840-9c0d-1e82a5c33583.md) · *ft*
+- [Letter: Mooted wealth tax is two generations out of date](d522eb11-cf8b-4370-8120-b36aac8ea3f2.md) · *ft*
+- [Letter: France could learn from Finland’s fiscal playbook](5191a427-3fe7-4f31-8636-4552022607aa.md) · *ft*
+- [Letter: Weaker yen should be used to reshore jobs](b20da3d0-d8fb-4e64-8e59-0efe424c7d33.md) · *ft*
+- [Letter: Cash savings market is in better health than Reeves suggests](827c3d4c-0c68-441f-b6ee-9d0c800acf46.md) · *ft*
+- [Japan’s Shigeru Ishiba remains PM to negotiate tariffs despite historic defeat](02139f81-4daa-4a56-83a7-58ec60db84b2.md) · *ft*
+- [Can Europe afford to rearm itself? With Jeromin Zettelmeyer](0c8f8c79-1887-4a16-8ff3-b4f702a1c861.md) · *ft*
+- [Trump’s $50bn tariff haul](beb52178-70a5-4202-b38b-2125690099e5.md) · *technology*
 - [SBI Shinsei makes a comeback as Japan’s megabanks rally](abee20fd-a1d5-4d73-9dce-cf4388ba7421.md) · *equities*
+- [‘America First’ and other financial follies — the best new books on economics](e7d66343-d418-40f3-9834-dcb970679152.md) · *ft*
+- [Hot property: five homes for sale in Mallorca](9bd3a53c-a9fb-49b1-9cff-8fe5eddc9dcb.md) · *ft*
+- [Can Europe break free of American tech supremacy?](5e25c397-61d1-4b48-b5c5-65561a4c9df2.md) · *technology*
+- [Are you ready for a hot ghillie summer?](94d66cf0-1b11-4071-8d7b-e735dc0c58c6.md) · *ft*
+- [UK AI audit standard aims to crack down on ‘wild west’ operators](fe49f3d8-5847-481c-90a4-85a16fef7958.md) · *technology*
+- [Tech shocks to industry have only just begun](6468685f-cc40-4c89-8a5c-5c2fddf0cc9f.md) · *technology*
+- [Greek companies tour Europe to lure back skilled nationals](c924577b-30b0-4786-a336-1a732c0e75b7.md) · *ft*
+- [The Water Road podcast review — chatting and chugging on a narrowboat journey](e8c8a94a-2d02-4ba9-8d90-b2e27ad66d7e.md) · *ft*
+- [Political and economic volatility wipes $320bn off global profits](34b387e4-ea54-419c-a4b6-b6f9f72cd9d0.md) · *ft*
+- [The UK’s laggard approach to stablecoins reveals so much](6675a4b9-a2e9-4171-a1d8-704de946bce3.md) · *markets*
 - [How to help the financial sector promote growth — and how not to](ef026b38-a98b-47eb-8e52-baa0b4587a5b.md) · *martin-wolf*
+- [Transcript: Trump’s $50bn tariff haul](73fdd9de-99fb-4543-ab7e-5ebed3281548.md) · *ft*
+- [Transcript: Can Europe afford to re-arm itself? With Jeromin Zettelmeyer](b77e107b-b01d-4aae-9793-ce4d41fb0d4f.md) · *ft*
 - [The elusive ‘illiquidity premium’](71c24389-f647-40ae-b651-daf692c620d3.md) · *alphaville*
 - [FTAV’s further reading](80e25947-a33f-4240-adbf-6af09a5103d0.md) · *alphaville*
 - [Are US consumers running out of steam?](7814d6f2-acf2-49df-ab4b-9cb84a873cf8.md) · *unhedged*
+- [US embassy in China warns exit bans risk straining bilateral relations](ea593965-8ade-420c-99c3-a206ff28afe0.md) · *ft*
+- [Political earthquakes beneath UK’s infrastructure plans](09ce48ce-5fe4-41d1-9b44-d7ec73714d2e.md) · *ft*
+- [US companies overwhelmed by Trump’s immigration audit paperwork](40930c25-7b56-43d6-8898-30157ccd6d4a.md) · *ft*
+- [Five legendary mid-century Los Angeles homes you can actually visit](f9469a50-664e-4904-9a8c-00b1a7d3e1d2.md) · *ft*
+- [Nigel Farage pledges to deport serious offenders](0b541ec0-8cf3-4ebe-a614-a15aaded6651.md) · *ft*
 - [Europe’s ‘single market for defence’, with Jeromin Zettelmeyer](de15901b-a673-4a81-b27f-de76b50ebb41.md) · *alphaville*
+- [New tools that Brussels isn’t yet ready to use on Donald Trump](eac45c40-6514-4333-8c9b-cb1bceace839.md) · *ft*
+- [First Night of the Proms review — spirited Sibelius bodes well for the coming season](6b187662-950a-4e86-89a0-a5de2b8e3b9c.md) · *ft*
+- [YouTube could be forced to promote British public service TV content](467c5cfa-c9d8-4ddc-9039-1829535dda51.md) · *technology*
+- [Trump’s Medicaid cuts hit the wrong target](6881eb2d-f12c-4c28-bfb0-9057723a1a0f.md) · *ft*
+- [Big Tech can beat political parties at their own game](fd35739c-b885-4e87-a158-b49e92e80790.md) · *technology*
 - [And the FTAV charts quiz winner is . . .](e51f50a0-d22f-435a-8f3d-051db7954ef4.md) · *alphaville*
+- [Don’t fight the Fed](8882bc10-f0e3-456e-8a35-63d234416227.md) · *ft*
+- [Chess: Aronian beats Niemann in all-US final in Las Vegas](e7c2b2b9-69ca-4986-a37c-1c31e723f7ae.md) · *ft*
+- [EU will make UK pay to join €150bn defence fund](198271dd-9a89-4279-a28f-6e0cdfeb0912.md) · *ft*
+- [UK to introduce standards regime to fine ministers over post-office jobs breaches](0ff209c8-00ef-43f8-a06f-2010eb6bda01.md) · *ft*
 - [All-night stock trading: not worth getting out of bed for](2a3d33bf-c9e2-473f-9f6f-7f7cdeb969b6.md) · *equities*
+- [Israel condemned by 28 countries for ‘drip feeding of aid’ in Gaza](a30622db-46fc-4449-a82a-776b2cc11c56.md) · *ft*
+- [The UK needs to pick up the pace on life sciences](eb8abd58-ffb7-4174-bba6-ca0a4141d284.md) · *ft*
+- [Keir Starmer says rising unemployment not necessarily a bad sign](7945fa6e-c6a6-4f98-bed0-8d949179f8ae.md) · *ft*
 - [The rise and risks of stablecoins](b3063d9a-d161-4dda-96bb-ea0dfaa2488d.md) · *ft-view*
+- [FirstFT: JPMorgan weighs lending against clients’ cryptocurrency](2e410a8c-5678-4179-bc25-28feccd04c81.md) · *ft*
+- [US government HR chief aims to ‘institutionalise’ Doge efficiency drive](bc805d25-3a0a-4625-9529-5260502c9215.md) · *ft*
+- [FT Crossword: Number 18,113](0d387040-0bb1-48d9-8795-a635c0d868ab.md) · *ft*
+- [David Blunkett warned Tony Blair of ‘explosive’ research into immigration attitudes in 2004](934a1830-c54c-4532-b484-38d5cff60a73.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-03-02
 
-83 articles · [March 2025](../README.md)
+95 articles · [March 2025](../README.md)
 
 - [Sunday Number 82: News Puzzle](93626d32-5a10-49a0-9fb7-04d45ee5c5b3.md) · *ft*
 - [IB Geography class: Are you up to the 2-minute shower challenge?](085bc5ad-c50c-46cd-9914-2d32200e1b0b.md) · *ft*
@@ -18,6 +18,7 @@
 - [Milton’s ‘Paradise Lost’ — the ultimate gardening manual?](37c8f672-9713-425e-9fde-32dedd637fce.md) · *ft*
 - [HMRC to ditch Barclays as government’s bank in favour of Lloyds](4eb12cc1-4a45-4f5f-8ca2-a6e2329a430e.md) · *ft*
 - [Cobalt prices lean into their ‘blue period’](3f227508-ba5e-48d1-af6f-167608ef55f5.md) · *markets*
+- [Europe’s only sanctioned oil trader appeals against decision, citing ‘disinformation’](9e73be9b-d909-428d-979b-f1ab44ac99fb.md) · *markets*
 - [The one thing you needed to do last week](0f56c799-d1fa-49fa-9a23-b87b9b88cd9f.md) · *ft*
 - [Can Alternative for Germany be stopped?](68f14f5b-57ae-49b0-a709-128c678a9255.md) · *ft*
 - [Our workless young: a scandal we cannot ignore](97758751-98df-4bc7-8e9b-30cb1925e1d3.md) · *ft*
@@ -34,10 +35,12 @@
 - [UK and France to work with Ukraine on peace plan](1370b3e8-c3b5-4733-8a15-4b397d483e45.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](09b85282-0501-4089-8dd0-a522df4f1d67.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](0d9b29ea-6321-46d7-9fa7-a72b2162c5f5.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](1182f10c-55be-4375-8c6a-ea35bae37c17.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](13364521-f7f6-4b10-8cf7-25c0484b679c.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](143df877-508c-4686-9ec2-c9260cf1501e.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](16883d6c-440d-4bce-9ede-4dad2fb6056f.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](220cc136-27bb-4714-90bc-b4c16ae6e0c8.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](2aa94aba-4d2f-495a-9d23-a13ecc0184c5.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](2b8e8f98-2433-43b3-b263-da93bd35455d.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](304b5212-ba85-42da-8e64-c2463b18589f.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](343c7379-3b3c-4afd-80d5-fb1060c50a66.md) · *ft*
@@ -45,19 +48,26 @@
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](50f18922-1bda-411b-8e39-fc042faf02ac.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](52d741cb-ab6a-4147-a8ca-dd9dc773c137.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](5ab06d67-556b-4063-aaec-92a9515d41c6.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](5b791129-e7c2-4a97-b065-1a1fecba90f1.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](64ddc954-10e0-4abc-990d-e2948e205a5f.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](6af36e6b-5e69-4991-a36b-7e6bde3f641e.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](6f10acc6-adff-4612-9c34-a1de46f3c199.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](719d3baf-d86d-472a-9a2a-e6b9dbb6fcc7.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](7c44bc68-427b-49c2-a620-dd468975c27e.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](85ab0ad1-2019-44a7-8a58-f49c0a4c9f76.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](878605f7-44f4-4d17-9e38-be4e816db997.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](88607139-017d-4c66-b975-7c057ea24dc4.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](907879e2-4ba6-4833-9c94-3e69edbfbac7.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](90a51be5-7930-4ae6-a0dc-8be0c750d3c4.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](98640778-5e39-4445-be59-06187f6cb920.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](9d0fa500-e1c9-4e2c-94b2-c97b98d31638.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](a2b0748a-31a4-4b12-8a97-201aa40db75d.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](b2d7bf20-3e91-45b5-be18-b11d3aa50c1d.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](b3c780ce-84d1-4d1a-9981-663b08b1bca1.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](b8ab12c6-443d-4a7c-a1de-96c675b8c142.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](b8fe3782-395a-4114-ad69-c784d8e01bc5.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](b99af8f7-5a6d-4f2e-a143-bfebd9d1d9ee.md) · *ft*
+- [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](be34a454-8feb-4556-9685-a49b665bdda4.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](bff8263a-0fbc-4661-ae0d-45159bfcb38f.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](c768895b-f0e2-420f-9c9b-fe299c07832c.md) · *ft*
 - [London Ukraine summit as it happened: European leaders leave meeting with promises of support for Kyiv](cf054c62-f62d-4f92-a2f0-58d3c4c679c8.md) · *ft*
@@ -72,7 +82,9 @@
 - [How fast will the ECB cut interest rates?](83c9a18d-7c49-41f3-b380-f1436991801a.md) · *ft*
 - [How culture shapes capitalism around the world](84c72786-98e1-4d85-8ab9-32e4f70dfb3e.md) · *ft*
 - [Americans delay home improvements in latest blow to US housing market](24959793-7828-4ddc-9379-376d3590c718.md) · *ft*
+- [Sacking of Iran’s finance minister deals blow to reformists](ea69af86-7e46-46ea-a64a-466dcaf0b3a3.md) · *ft*
 - [The US Congress is missing in action](843b18e3-7f37-4a82-8c5c-c2875a49c2c8.md) · *ft-view*
+- [How we made it: mapping the building boom in high risk zones](c8d1696a-02af-4ffe-943b-bd1776cd6108.md) · *ft*
 - [Business school professors’ picks](a85e2ed9-fa20-4d4b-a1cb-bdbbfe889b71.md) · *ft*
 - [Crypto prices jump as Donald Trump names tokens included in strategic reserve](9c18e66d-6ab4-45b2-9d86-51909de2db92.md) · *markets*
 - [Ugly showdown or lovefest, Trump is all about the message](72921ee8-808e-4771-af62-3464c087d357.md) · *ft*

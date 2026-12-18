@@ -1,6 +1,6 @@
 # 2025-03-03
 
-92 articles · [March 2025](../README.md)
+102 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 17,989](dd1913f8-533c-47de-b443-ab4ae2b8bd0f.md) · *ft*
 - [Toughen UK worker rights bill to curb ‘rogue employers’, MPs say](ae619f4c-597e-49ed-9124-6421525a5b4b.md) · *ft*
@@ -9,10 +9,13 @@
 - [Letter: End-to-end encryption — but to what end?](70c72707-0f1f-48dd-be41-3f144c6b7b3c.md) · *ft*
 - [Letter: Having Irish passport was no help to this UK tourist](dd97f65f-cf88-4d25-b206-aee333318f43.md) · *ft*
 - [Letter: How Indonesia’s nickel boom avoids Opec curse](e5ceff1a-395f-488c-945e-dc2223c1570b.md) · *ft*
+- [Letter: On NHS reform, Streeting has a street cred problem](79a99608-0e85-4443-87cb-a2c54b6512f4.md) · *ft*
 - [Letter: America’s history in Europe ‘stood on its head’](5cfbae38-c5ea-46cb-9139-547093dee263.md) · *ft*
 - [Letter: EDF and its ‘acoustic fish deterrent’ commitments](0e7f2de1-a6ab-4538-93a2-59ebf4a02813.md) · *ft*
 - [Letter: Aid community must manage the shift from soft to hard power](81ac866a-c810-4424-8905-e8f79355ba7f.md) · *martin-wolf*
+- [China adviser pushes for lower marriage age to boost births](7da09602-4bc7-406d-9c35-9bde131a8a29.md) · *ft*
 - [Football’s man in the middle: the Premier League CEO on keeping the peace](ade619c9-7191-4fe2-8ae9-e14992ccc4b9.md) · *ft*
+- [From Death Star to Raccoon Feet: have quirky meeting room names gone too far?](2b9dfa25-8994-4b70-b2a7-eb7ddca1470c.md) · *ft*
 - [7-Eleven owner set to replace its leader with first foreign chief](8bf24d3a-0fc6-4f18-b334-73a2c405b7f4.md) · *ft*
 - [Europe takes the lead on Ukraine peace deal](896decb1-2f19-4d00-89db-0e8f8ead2a25.md) · *ft*
 - [Cost of HS2 ‘bat tunnel’ 20% higher than previously thought](81008bda-b6d1-4870-b43a-aa308485f313.md) · *ft*
@@ -20,6 +23,7 @@
 - [How Donald Trump’s tariffs threaten an iconic US pick-up truck](fb55f297-7e29-4215-a67f-4217e1a026d6.md) · *ft*
 - [EU to extend relaxed subsidy regime for energy](ba08708e-36d7-4097-86ae-b86fc0ed553a.md) · *ft*
 - [Crypto ETFs set to trump precious metal peers, says State Street](bc2f1484-1cd8-41d7-85e8-6ad9c754d611.md) · *equities*
+- [Big businesses step up to buy energy from new wind and solar farms](f2901ca4-438c-45f2-a53f-32e86ab387bb.md) · *ft*
 - [Negotiations over Ukraine are missing a human dimension](f4a1f8a7-2567-4fd7-bbaf-921a0559307c.md) · *ft*
 - [Deutsche Bank clashed with ECB over bad loan losses](52f3a6be-4957-46be-b96e-c5c5ebdc163c.md) · *markets*
 - [Ex-Barclays CEO Jes Staley argues bank had ‘clear understanding’ of his Epstein ties](437b46de-e9fd-47cc-81a0-6b77984575b6.md) · *ft*
@@ -27,6 +31,7 @@
 - [How Renaissance Siena changed art history forever](248a39bd-a4e2-41d8-973e-81796b4d3f51.md) · *ft*
 - [How big is the stock market’s America bubble?](80d0ca38-7b15-4432-891d-d9b1d5b080ca.md) · *equities*
 - [How to respond to the realities of a more dangerous world](fded65a7-92e7-4a60-af48-02d33ef53ccb.md) · *martin-wolf*
+- [Prosthetics specialist Ottobock plans IPO in boost for German listings](3f795df4-69ca-4176-824c-0bf760593ded.md) · *markets*
 - [Is giving old reactors new life the future of nuclear energy?](91784663-eba2-48e6-a0a3-47e04774c5c0.md) · *ft*
 - [Drugmakers prepare to sue EU over tax to pay for wastewater clean-up](8589fa20-3bf5-4704-b47b-489f1f1eeb30.md) · *ft*
 - [The look of Italian fashion now](825c3ca8-1d12-4a07-91d1-96575bbff965.md) · *ft*
@@ -34,6 +39,7 @@
 - [Monica Lewinsky takes back her own story in arresting podcast Reclaiming — review](ef7ae052-b624-4f6a-8051-f11b0c6e9807.md) · *ft*
 - [Patek Philippe’s Cubitus was an outrage – now it’s a bestseller](6add4bc3-dd6f-4635-9039-a705bd714180.md) · *ft*
 - [China ‘annihilated’ US aluminium — can Donald Trump’s tariffs revive it?](a9d62ca0-9673-4e02-b37f-bac1dc1e310d.md) · *markets*
+- [New York’s biggest underground arts scene? The subway](092ba10a-fe07-4be2-a86c-83489b2307c9.md) · *ft*
 - [Transcript: Europe takes the lead on Ukraine peace deal](475c8b63-5656-4196-8868-06cf0bfe49b9.md) · *ft*
 - [China’s $1 bubble tea chain soars 43% in Hong Kong debut](c20bc216-1d95-4df2-a787-407d2b5d47fc.md) · *markets*
 - [‘Anora’ triumphs with 5 Oscar wins including Best Picture](5d75ed67-889f-49d6-b961-b3d9a4ad9169.md) · *ft*
@@ -44,6 +50,7 @@
 - [It’s not all Trump’s fault](3b4b9657-ba96-4692-a8f2-8d40d39065d3.md) · *unhedged*
 - [UK AI start-up Wayve accelerates global expansion plans](d1722fa0-51af-4222-81af-91b7eaf876f1.md) · *technology*
 - [FTAV’s further reading](7b245512-111d-49ac-bdc6-fc219281ff09.md) · *alphaville*
+- [Singapore probes suspected fraud in sales of US-controlled Nvidia chips](d940249a-29a8-4d0e-b324-a5e65c1ed1a9.md) · *technology*
 - [European defence shares jump as blistering rally gathers pace](bbe9ec5a-9701-4d42-904a-52f021ccb0a2.md) · *equities*
 - [UK distances itself from Emmanuel Macron’s Ukraine ceasefire proposal](0176c657-ce1a-4e48-94e2-c40a737a94cd.md) · *ft*
 - [Keir Starmer needs to come clean on domestic and foreign policy costs](73a2be56-3423-4152-bd45-6487f242af43.md) · *ft*
@@ -51,6 +58,7 @@
 - [Guggenheim and Legendary billionaires create $40bn pot to make AI bets](9f670b45-5aeb-4513-92ea-61e27248a968.md) · *technology*
 - [Oscars actors embrace ‘method dressing’ with daring looks](26a803dc-3064-49bc-9d88-93dca1797470.md) · *ft*
 - [Eurozone inflation falls to 2.4% as underlying price pressures ease](d6bc5fdd-8b80-4255-91ff-c375d7498189.md) · *ft*
+- [Studio Borbon, the anti anti-ageing surgeon who tweaks the fashion set](6c2da605-2709-4b99-9ead-4d744b1b5136.md) · *ft*
 - [Banking’s critical functions are vanishing into the cloud](7de594be-605c-407e-bf63-fb119d2513bc.md) · *alphaville*
 - [The Poem: ‘Emerald’ by Richard Scott](107d5a1f-8ecb-4e85-84dd-4f733aeeba95.md) · *ft*
 - [Latin America recognises the familiar ‘caudillo’ in Donald Trump](3faad037-f267-46ea-b33b-10d20fb20061.md) · *ft*
@@ -63,6 +71,7 @@
 - [Portfolio trading — now also A Thing in European bonds](ef21c9a1-ae27-4ba3-82a9-16be19a774b0.md) · *alphaville*
 - [Donald Trump’s tariffs loom suddenly through the fog of trade war](f4bc9582-327e-4bdf-9681-4e0f22628eec.md) · *ft*
 - [Private equity needs a new IPO playbook](424d1eee-80da-4b26-818f-7ea32256d680.md) · *equities*
+- [UK’s lowest-income workers to become eligible for sick pay](679d76d0-5729-475b-be83-3e2034533ec3.md) · *ft*
 - [At least two dead after car driven into crowd in German city of Mannheim](41df7776-603a-4a1a-b5ac-b561bc597e74.md) · *ft*
 - [Chess: Memories of world champion Boris Spassky (1937-2025)](451eb878-52d0-4043-9489-0ffb75627b71.md) · *ft*
 - [Snowy Day and Other Stories — surveillance and paranoia in South Korea](25de7706-4f11-4ff4-8eab-a1b142e46672.md) · *ft*
@@ -71,6 +80,7 @@
 - [Investors should be wary of analyst ratings](4f281dc1-9314-44ab-b916-6684c947c4fe.md) · *markets*
 - [Chief of Microsoft-backed UK tech unicorn Builder.ai steps down](f8882c90-ef69-4a62-aecf-9d3725aca6b3.md) · *technology*
 - [TSMC unveils $100bn US chip investment](bec74539-098a-48dd-b0e6-7c33f9d5835e.md) · *technology*
+- [In Gaza, pottery for those who have lost everything](f52377eb-d884-40cd-99f1-6da34d41b1f2.md) · *ft*
 - [Martin Wolf talks to Adair Turner: Can the world decarbonise fast enough?](16521e57-a860-45b4-8bff-cbf9e6f4c29b.md) · *martin-wolf*
 - [Get Millie Black TV review — Kingston-set police thriller is an intricate human drama](1b02c0f6-1e29-4a27-b786-7092f1ef988b.md) · *ft*
 - [Wood Group taps Rothschild for refinancing talks](177da3f2-4d77-41aa-bea6-d51296bb1f88.md) · *markets*

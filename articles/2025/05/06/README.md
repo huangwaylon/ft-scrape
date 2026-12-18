@@ -1,12 +1,18 @@
 # 2025-05-06
 
-61 articles · [May 2025](../README.md)
+92 articles · [May 2025](../README.md)
 
+- [Trump threatens tariffs on foreign films](9c01e4c3-0642-456c-ae47-6da8de64dad7.md) · *ft*
 - [Indian Supreme Court’s shock ruling against JSW Steel](75d0af55-c46a-4c64-a113-77bd553f5852.md) · *ft*
 - [US stocks make full recovery](830631e6-2c45-42dd-8fc6-c711e09eeec1.md) · *equities*
+- [Future weapons: Rearming Europe](8ef16b12-dd6c-4aa6-9d94-a9066c87cd75.md) · *technology*
+- [The English higher education market is broken](7514ea72-70f8-469c-ac06-dbc82c993b39.md) · *ft*
 - [The AI arms race in hiring is a huge mess for everyone](43cd01f9-ab95-4691-bc74-2403c87f5c17.md) · *technology*
 - [Installing solar panels on all new homes will slow housebuilding, industry warns](e33c3056-aa2c-4021-b75c-bda2ff4db556.md) · *ft*
 - [Traders made $100mn from buying Melania Trump memecoin before launch](f5797d16-6299-444c-b990-5cbc6a7ccfca.md) · *markets*
+- [Slaughter and May holds junior lawyer pay at £150,000](7a1a8943-6cc3-453b-8fa1-83be79e890f6.md) · *ft*
+- [UK employment tribunal backlog hits record high](22b2ac47-407e-4280-ad65-6b28cf7389f4.md) · *ft*
+- [BA fights lawsuit brought by Kuwait flight hostages](c3f7e771-b7df-44dd-a8d6-924a53059425.md) · *ft*
 - [The Making of Modern Corporate Finance — updating Adam Smith for the 21st century](b15d4dd1-0441-41c7-8fbc-6bfc0194bcd8.md) · *ft*
 - [Chinese exporters undervalue cargo to skirt Trump tariffs](960787b5-693a-47e9-b1df-661d315e4729.md) · *ft*
 - [Friedrich Merz wins second vote to become Germany’s chancellor](48665ff1-b741-44dc-903e-2f54322a7127.md) · *ft*
@@ -16,21 +22,34 @@
 - [European and UK companies lay bare the pain from Donald Trump’s trade war](d97a17eb-a11c-42da-9f85-2cc612060d31.md) · *markets*
 - [What the New York subway tells us about the future of the internet](3130d921-8ceb-46ee-a212-278ebf56d412.md) · *technology*
 - [Which New York members’ club are you?](141d08b3-b903-4964-9f0c-8f554510f2a3.md) · *ft*
+- [Capital flies into Europe’s defence drone start-ups](ef976315-40bb-4063-bdbe-f133d1a19b2e.md) · *technology*
 - [‘Into the lion’s den’: Mark Carney’s high-stakes meeting with Donald Trump](7c278387-1986-4b0b-8dd2-90b78127de59.md) · *ft*
+- [Way to grow: the rise of London’s city farms](5b600226-43b1-4549-819b-8dc3fbbb64e9.md) · *ft*
+- [Doing it for the kids: the residences being supercharged for teens](9b1f1252-b958-4170-92eb-51a5de3383e8.md) · *ft*
 - [Whitbread is definitely maybe a play on the Britpop revival](427f89a7-ccb6-4ea7-8b5c-9e03f305b217.md) · *lex*
 - [How London, not Broadway, became a crucible of Black theatre](e5fb2a89-47ba-4552-97ba-b309b158b3e5.md) · *ft*
 - [European and Asian carmakers face steep shipping costs to US on top of tariffs](31ae831f-9742-48a4-9226-005891b26900.md) · *ft*
 - [Bank of England expected to cut rates as US trade war hits growth](e0979bfd-1a18-4264-8d6f-772a1475fa99.md) · *ft*
+- [The world’s greatest investor calls it a career](bc349433-951b-42e0-a98a-d28d77899cdb.md) · *markets*
+- [Transcript: US stocks make full recovery](5af9dd85-0dd9-45e7-8ad9-39511621d4a2.md) · *ft*
 - [Transcript: Future weapons — Re-arming Europe](4b3e511d-6e3e-43de-ae3c-2ee566c9e4e7.md) · *ft*
 - [India’s Gandhis called to appear in court on money laundering charges](1747478b-2566-42ad-8f21-8a1857dc3436.md) · *ft*
 - [The man with the plan to end Europe’s Russian gas addiction](19726acc-eef8-44a2-9eba-3d93bffe2e29.md) · *markets*
 - [FTAV’s further reading](b91a37ad-7941-4189-ba92-adc75c577441.md) · *alphaville*
 - [How Buffett did it](48f9f3b8-2e66-4f82-8ab1-99f720dac670.md) · *unhedged*
+- [China will not be a big winner from Trump’s policies in Latin America](38cf4cc0-3bc1-4e29-9194-34de0d4ca14a.md) · *ft*
+- [DoorDash strikes £2.9bn deal for Deliveroo](641f2cbc-e7d7-494d-b698-b794fd75f656.md) · *technology*
 - [Pimco calls baloney on Apollo’s credit liquidity chart](010fda33-45c1-40af-b7a3-f4fce8f704a5.md) · *alphaville*
+- [Countries must do more to address life-expectancy gap, WHO says](5f1e09de-2bc0-4ed8-b097-b63bfab6f7ae.md) · *ft*
 - [Ather’s muted debut bodes ill for Indian e-scooter and IPO markets](d69657ee-6cb6-43be-918a-a621f76e223d.md) · *equities*
 - [Routed Tories may not have a path back from this](e1f9be0b-8ea0-4c73-aeb1-0174b39f06a0.md) · *ft*
+- [Europe’s last maker of key antibiotics ingredients shuts biggest domestic factory](4b9684e4-72da-49e9-b11b-abe8a20b9507.md) · *ft*
+- [Donald Trump’s attack on green energy could hurt US in AI race, data centres warn](6821ec83-3a33-4a20-a3c6-152135c8ad57.md) · *technology*
 - [Brussels seeks to force EU companies to disclose Russian gas contracts](56a275c8-afe5-4f2a-bee1-ab510662cdc5.md) · *markets*
 - [And the FTAV charts quiz winner is . . .](8293fda0-a56b-4ff2-b002-ed15616eb0a8.md) · *alphaville*
+- [Kingsmill owner in merger talks with rival bread maker Hovis](358366a2-752c-4a36-87bc-e44d735b0162.md) · *markets*
+- [Fed unlikely to take a middle path](5601de2f-d25f-43d9-8d82-45ce9e4d4e1b.md) · *ft*
+- [The evolution of the airline uniform — a cross check](332919c3-bacc-4b46-966a-ee1677d035ae.md) · *ft*
 - [Argentina’s wine heartland eyes copper riches](153d4a89-0856-4606-9cca-efb7afabf6c8.md) · *markets*
 - [At the Met Gala, the suit takes centre stage](476489e4-c810-44a0-9af6-73ad1c22c801.md) · *ft*
 - [Why Britain lacks leverage in tariff talks with the US](d4b0a39b-8995-4f03-b7bd-b3f335915aee.md) · *ft*
@@ -41,13 +60,22 @@
 - [Buffett’s bet of the century](3f449299-318c-4c8f-ab7a-bb3fa7221f9c.md) · *alphaville*
 - [TalkTalk sheds customers as indebted telecoms group battles altnets](e2ebd809-769d-44a3-8232-92d7a6216d2d.md) · *ft*
 - [Beware hackers imitating IT help desks, UK cyber agency tells retailers](602e10e7-00b3-4c9b-bb27-6480d7246f37.md) · *technology*
+- [Trump’s trade war has its Hollywood moment](620dbf45-8381-4816-a479-d8ff686cff27.md) · *ft*
+- [Royal Navy chief Ben Key steps down](0582e53c-8e3d-4e25-838b-3f8a1921b462.md) · *ft*
 - [UK and India strike trade deal after three years of talks](8ffeea3a-cb69-4290-8910-cbb0bba7e907.md) · *ft*
 - [Downing Street rules out reversing cut to winter fuel payment](b518a33e-97e1-4bf6-844e-69acf2f5f2b7.md) · *ft*
+- [Sudan’s wartime capital hit by drone attacks for first time](92d610b3-e16e-41b3-93d1-fa349de93bc7.md) · *ft*
+- [Ferrari supercar demand in US remains ‘hot’ despite higher prices](edffe2a4-0628-4654-a82d-f1709fc9c376.md) · *ft*
 - [Taiwanese troubles; Formosa bonds and US interest rate volatility](7d105343-dbcc-49d7-9889-5db415252985.md) · *alphaville*
+- [Israel ‘disables’ Yemen’s main airport with air strikes](10164b1a-b2a8-418d-a1df-1b9f28c05049.md) · *ft*
 - [Chichester’s The Government Inspector undercooks Gogol’s satirical masterpiece](d070e7f1-731c-4054-94e4-4071a65b4514.md) · *ft*
 - [EU’s Russia sanctions to target companies in Vietnam and Turkey](ab9c2d3f-a9e8-460c-a1ad-50756f38af51.md) · *ft*
 - [The Propagandist — Cécile Desprairies’ novel explores her family’s wartime shame](6d497be3-512e-42f0-ab69-6b769c31f7ef.md) · *ft*
+- [Suspect: The Shooting of Jean Charles de Menezes TV review — unflinching dramatisation of the death of an innocent civilian](31e32bb4-5a45-4424-8940-4d1832c6ad59.md) · *ft*
+- [Honey, I shrunk the Martini](c1876ef9-f18e-44da-81de-2df8a4b6c673.md) · *ft*
+- [Aid agencies attack ‘cruel’ Israeli plan to control food in Gaza](97f5f6d2-9f45-4efd-885e-ff01d56f5695.md) · *ft*
 - [The old global economic order is dead](49e38ee8-f37e-47da-8ee4-1631175d2224.md) · *martin-wolf*
+- [Donald Trump says US will stop bombing Houthis in Yemen](97db70c2-4b43-4728-9c69-2758ad034bf6.md) · *ft*
 - [Desmond’s legal action over National Lottery boosted by disclosure gaffe](1e1fd3b6-912d-490b-8f1f-9ab535377284.md) · *ft*
 - [SNP pledges NHS improvements ahead of Scottish elections](961cd9ec-685a-4945-bb55-8b49c52b35a2.md) · *ft*
 - [Mark Carney tells Donald Trump Canada is ‘not for sale’](c9967063-8c08-46df-be43-bb538b1fb331.md) · *ft*
@@ -59,7 +87,10 @@
 - [UK to discuss terror arrests with Iranian ambassador](413f6efa-2466-4b9f-b345-47a4615da1c6.md) · *ft*
 - [Chancellor on pause: Bundestag stings Friedrich Merz on day one](536bb900-0ee2-46ce-9c2a-4d95581c26ac.md) · *ft*
 - [Will the real money pivot to Europe?](019501dc-8417-4f8d-814f-5e0e6e9a66f2.md) · *ft*
+- [Ministers prepare minor concessions to soften impact of benefits cuts](c24738fd-c500-4e55-be7f-c775ce620352.md) · *ft*
 - [Pakistan vows to retaliate after India launches military strikes](c03e03ba-fd94-4538-a32b-246d59ecaf0c.md) · *ft*
+- [FirstFT: Pakistan vows to retaliate after India’s military strikes](3c9c0e45-3c16-4248-a42e-f79be6b32d3c.md) · *martin-wolf*
 - [US and China to launch formal trade talks](cb553e32-2372-410b-9e4d-0aa59c6db35d.md) · *ft*
 - [Pegasus spyware creator ordered to pay WhatsApp $168mn for 2019 hack](be26c503-b4e0-4ba5-a5ca-e9e75c351c46.md) · *technology*
+- [FT Crossword: Number 18,047](af95b6b7-f3e8-4327-ac27-e58f3590ba1e.md) · *ft*
 - [Mark Carney holds his own in Oval Office encounter with Donald Trump](1bdebe74-8db7-404e-870f-e69308787357.md) · *ft*

@@ -1,31 +1,111 @@
 # 2025-06-04
 
-27 articles · [June 2025](../README.md)
+107 articles · [June 2025](../README.md)
 
+- [PM Starmer puts UK on 'War-fighting readiness' with increase in military spending](466bffa1-955c-496d-8083-7f62d1cccba0.md) · *ft*
+- [Letter: More taxes won’t help](b6a561af-0df3-416b-ae68-91013327178d.md) · *ft*
+- [Letter: American talent will not be in a rush to relocate](be265dec-2e4a-45dc-819e-9e8964a061b6.md) · *ft*
+- [Letter: An open and shut case](513278ee-a273-434d-853b-1ff0eb37aee7.md) · *ft*
 - [Letter: SMEs need more lending strategies to boost growth](12bfa703-13d0-4bb7-9e87-5a6c30e7236b.md) · *ft*
 - [Letter: Washington can still adjust its trajectory on Beijing](53429926-dbe8-4b57-a89a-40ca7164f850.md) · *martin-wolf*
+- [Letter: GDP growth is what drives upward social mobility](3c0f5cbd-790d-4a09-a371-0ebc0a0486cb.md) · *martin-wolf*
 - [Letter: Ambitious international action is needed to protect our oceans](636f79b6-ef19-461f-9604-2918af3b5387.md) · *ft*
+- [Warner Bros Discovery shareholders reject chief executive’s $52mn package](9e98e421-715a-4282-ade1-7bcfdc6fe88b.md) · *technology*
+- [The battle to create a carbon trading market for ‘negative emissions’](a4ec4562-726f-44b2-80ad-b62a8a448256.md) · *ft*
+- [South Korea’s new president says country faces ‘tangled web’ of crises](af62d115-237b-4c94-879b-dfabcbc64be8.md) · *ft*
+- [Mexico’s new supreme court](68a4a43f-4ec1-4630-a4ed-b04f47bcb4b1.md) · *ft*
 - [Why Blackstone, KKR and Apollo are moving in different directions](f965bdb6-80c9-4f6f-9583-6e4e534a233a.md) · *markets*
+- [New York pension scheme plans ‘gut check’ as Trump’s policies upend markets](65c82455-1b9a-4b15-b52a-9979937690a1.md) · *markets*
+- [Meet the Cordia Collective: ‘It’s dahlias, tulips and amazing colour, but everything’s edible’](30306375-6d80-4a21-9f20-d0a92bb9c05c.md) · *ft*
+- [‘Like stepping into Gwyneth Paltrow’s Montecito mansion’: London’s 1 Hotel Mayfair](d5539774-38b5-4aa1-a9ff-ac212f7e86c1.md) · *ft*
+- [Why Iranians are seeking safety in gold](b6b80ce7-6baa-4a72-837c-a0fd1db6128e.md) · *markets*
+- [Europe confronts Trump’s triple threat on Ukraine, Nato and trade](e33583b5-6808-45f8-ac63-2f132d1dead5.md) · *ft*
+- [Call for entries: Reinvention Champions](75eccb86-e809-47b9-83ef-87c4fe66d98f.md) · *ft*
+- [Ministers to hand more than £1bn to Lower Thames Crossing in spending deal](e138b193-fc1a-421f-a080-5d32334afd26.md) · *ft*
+- [Lloyds executive tasked with winning ‘mass affluent’ customers leaves bank](4971574a-1dbc-4be0-bb6d-7edb943b0b90.md) · *ft*
+- [E-tattoos may tell us about overwork but what about our neurorights?](c8bcce7c-1988-4e9a-9e90-3df256bf75c3.md) · *technology*
+- [Sleeper hit: Park Hyatt London River Thames](11eb52d7-6b0f-40b0-8173-ea30844fc380.md) · *ft*
+- [We have ‘surrendered more to the machines’, says quant fund titan Cliff Asness](e62c85cb-e3c8-4df3-b115-e3e11eeaa266.md) · *markets* (technology)
 - [AI start-up Cohere seeks $500mn to close gap with OpenAI and Anthropic](a2398760-2f0f-4ba2-8319-6b25ff949f0f.md) · *technology*
 - [Thames Water’s financial options are narrowing](766c18f0-775c-4e7e-b965-f5ac55b12b02.md) · *lex*
 - [UK Labour party forced to postpone £5,000-a-head business conference](cbb18737-a5ff-49dd-b226-162c498f350d.md) · *ft*
+- [Friedrich Merz plans €46bn corporate tax breaks to revive German economy](ec3e35ea-3c8d-414d-a45f-75be9881a363.md) · *ft*
+- [‘He put himself first’: Wilders burns allies in Dutch collapse](99a0535f-9d96-4147-a384-84183cb53f41.md) · *ft*
+- [Ada Lovelace Institute’s Gaia Marcus: regulation would increase people’s comfort with AI](c572a796-258b-433f-b005-9a3ff6f56062.md) · *technology*
+- [Donald Trump will be ‘positive force’ for US World Cup, says sports tycoon](41c556d9-ace3-4a9d-a805-abbf2a630d30.md) · *ft*
+- [Singapore’s Temasek cuts back on start-up investments](54594076-eea5-4c0d-946c-e05ba7038d3e.md) · *ft*
 - [Goodbye, Vogue; hello, Mandarin Oriental Mayfair](c379fe9c-d258-4884-8c06-249069b8c166.md) · *ft*
 - [Italy’s vote on who gets to be Italian](401e9234-0a3f-46bd-af7b-23089f870d6b.md) · *ft*
+- [‘Getting rich quick is out of the question’: what does it take to open a gallery in London these days?](4e556726-7911-44e6-a365-4450e1af30de.md) · *ft*
+- [Transcript: Why Blackstone, KKR and Apollo are moving in different directions](80c09ce3-f2b1-44db-820c-53c6e8277f8e.md) · *ft*
+- [Europe has to back its new defence start-ups](b8400e19-7392-4875-ad94-35aea70571c2.md) · *technology*
+- [Jeremy O Harris’s guide to Williamstown Theatre Festival](c5b39fa1-a323-4eff-a650-3f122dcb1ae6.md) · *ft*
+- [Should we diversify our investment portfolio?](f9f2913d-2631-4597-b704-167f367c1ad1.md) · *markets* (equities)
+- [Ben Shahn’s sharp, activist art seems more relevant than ever — review](2bf4837a-bdbc-415b-a060-c4141ddcf917.md) · *ft*
+- [Barbarians flee the floodgates](d70a5552-98ac-4ee3-980e-3f49165d18fe.md) · *markets*
+- [Beach-hopping by bike on Spain’s Costa de la Luz](e7d7ca13-ec11-4c72-a28d-91c15384128b.md) · *ft*
+- [Capital punishment: how Swiss bank reforms could hit UBS](c9b3aeca-6ad0-4862-bef5-764d1b95c8f2.md) · *ft*
+- [The British Imagination — a history of the thinking that built Britain](322e9ea2-3a67-4ae4-8db8-7a34d378f70b.md) · *ft*
+- [London’s most luxurious new hotels](2a4959f4-10d6-414f-a786-7abef93ac69e.md) · *ft*
+- [Transcript: Stock market party but why?](0db2c475-28ac-41ff-975e-bed8c35f5795.md) · *ft*
+- [EU and US trade negotiators meet in Paris as tariff storm intensifies](e59759b4-f3ac-407e-8a3a-6243170d4e6e.md) · *ft*
+- [Japanese fiscal concerns will outlive recent bond market turbulence](2ba78bca-a0a7-41cf-8bec-5eb8a9bb1f31.md) · *ft*
 - [The return of the Magnificent 7](16bca21a-73c2-45cb-b156-988e33f18230.md) · *unhedged*
 - [Donald Trump says China’s Xi Jinping is ‘hard to make a deal with’](4c90feeb-75cf-40fc-af13-addca27746f7.md) · *ft*
 - [FTAV’s further reading](3a54050d-caa4-4347-938d-3e4f1bbc4346.md) · *alphaville*
 - [Does Labour believe in free markets?](a4c96b92-42cb-4ba5-80ab-79dea448dff9.md) · *ft*
+- [Iran’s supreme leader hits back at US nuclear proposal](f81916be-4c73-427b-8506-95aa83f7b351.md) · *ft*
+- [Shareholders lash out at $33bn take-private of Toyota subsidiary](9134fbb2-6bdc-4d0a-b592-e592b0a57cb3.md) · *ft*
+- [What US Democrats could learn from a small Pennsylvania town](47920d1b-d8a7-4417-a456-f71c0f8b314d.md) · *ft*
 - [The most grimly inevitable ETF filing of 2025](0232809d-4d22-4dba-8462-603bd15bd3da.md) · *alphaville*
+- [Recipe: Ben Tish’s sought-after broad beans and lamb](c74e4c46-ee6a-4840-b52c-78cfa0ccf3ef.md) · *ft*
+- [Russia wants to deploy 10,000 troops in Moldovan breakaway region, PM warns](c5a1faba-957c-4d5f-ac40-d126b643f07e.md) · *ft*
+- [Rachel Reeves vows to reinstate some winter fuel payments this year](a60f5c91-058e-40fb-aeef-0db3113bf475.md) · *ft*
+- [Coming soon: Martin Wolf and Paul Krugman in conversation](92ef98b0-f53b-4156-b575-3ce32b79b5b9.md) · *ft*
+- [This year’s Serpentine Pavilion is extravagant and impressive — but where’s the fun?](3ee0db5b-5bf8-4d43-8581-49b959b4678e.md) · *ft*
+- [How a Peruvian farmer’s legal defeat raised new risks for companies](76e4715e-88a7-48e6-898e-a8ed886cdd5f.md) · *markets*
+- [Second Skin — Anastasiia Fedorova shines a light on fetishism](8a98107e-165d-4165-af2c-b34254e670b5.md) · *ft*
+- [UK doing physical checks on just 5% of imported animals, watchdog says](01d1f733-d67a-4fe9-bfc9-a867c3270d53.md) · *ft*
 - [Bulgaria to join Eurozone in 2026](cfe49894-1028-48a3-af33-ce1cc580880c.md) · *markets*
 - [Doctors’ surgeries bid battle is shot in the arm for UK property](7a65972a-2bfe-491b-945f-ce36107d4e21.md) · *lex*
+- [Biden has become a scapegoat for the Democrats](92d26974-3fe3-4297-afc2-3da41c732975.md) · *ft*
+- [British steelmakers race to secure US orders at lower tariff rate after UK carve-out](f4fe391e-b122-418c-bf3d-35b2edd002df.md) · *ft*
 - [Abu Dhabi minerals company buys DR Congo tin mine stake from Denham arm](3baf7a96-7eb3-40e4-87f3-ef006f175929.md) · *markets*
+- [Ex-HS2 employee wins £320,000 after claiming bosses disguised project’s price tag](0c365dad-cb2c-4da4-b33d-ed543f0e783b.md) · *ft*
 - [Africa must invest in itself](df92cfbe-0114-4d57-a35a-7057f651d805.md) · *ft*
+- [A new psychedelic era dawns in America](5b64945f-da21-46d9-853f-c949a95b9655.md) · *ft*
+- [RAF head set to be named next chief of British armed forces](53fd5681-17c0-4a45-ab8b-e87d8ac4dc5f.md) · *ft*
+- [Wealthier Americans flock to dollar stores as tariffs stoke consumer angst](87cdd8ff-9d85-45a7-a4f1-1f9857bc4b7f.md) · *ft*
 - [How big is the economic dividend from extra defence spending?](e2f16b62-6a0e-4159-9d95-e372aff7277b.md) · *ft*
+- [Donald Trump’s ‘big beautiful bill’ will swell US debt by $2.4tn, warns fiscal watchdog](546e795a-0bd6-4915-9035-37c31f143b65.md) · *ft*
+- [Chart and Flowserve agree $19bn merger to form gas and liquid technologies leader](5ba3a377-11a7-49cc-8ba8-e919005606fb.md) · *ft*
 - [Israeli opposition seeks to dissolve parliament after Netanyahu coalition rift](f916f22c-9b51-42ae-8ccd-1fbc886c104c.md) · *ft*
 - [Donald Trump tells Jay Powell to cut rates as data raises concern for US economy](a4826fb1-6797-4c07-a889-207063d79879.md) · *ft*
+- [Criminals steal £47mn from HMRC after accessing 100,000 taxpayers’ accounts](18c1af2c-0104-4cba-b106-6a2e8e50b93c.md) · *ft*
 - [EU urges China to loosen rare earth curbs as carmakers near crisis point](cd9f254c-de83-4473-acf3-0f5d0c3ccbab.md) · *markets*
+- [Apple and Alibaba’s AI rollout in China delayed by Donald Trump’s trade war](0c76f3c2-7213-42a5-8f30-b101b7616db0.md) · *technology*
+- [Putin planning to retaliate for Ukraine drone attack, says Trump](71e042cf-8810-43a4-930a-ca0195278ea8.md) · *ft*
 - [Loan defaults are looking worse below the surface](993053ef-f32a-419e-b9fd-97549a457668.md) · *alphaville*
+- [It’s always steel — tariffs provide Trump with a familiar trade weapon](ecc3d0c4-ee69-49f1-a684-d537696133ee.md) · *markets*
+- [Fiddler on the Roof review — dazzling musical simmers with contemporary resonance](295c5299-d91e-461b-bd9a-852ec7d92ab1.md) · *ft*
 - [Five great gadgets for festival-goers](02b4648e-769b-49d2-bf66-bce3a7bb088b.md) · *technology*
+- [Let’s get more visual at work](9e9dec94-8e23-4a49-802a-7cf310e6f2a7.md) · *ft*
 - [Chime’s IPO may struggle to strike a chord with investors](d6dc4086-ea52-4230-be20-54c0ddd53625.md) · *lex*
+- [Apollo targets $100bn in German deals](1391b1ff-2ce8-4f9e-b63f-7cf5c918047b.md) · *markets*
+- [Glencore-backed Cobalt Holdings scraps planned London listing](f7dbc862-4532-4e66-9a2a-148271ed7e79.md) · *markets*
+- [The thorny path for South Korea’s new president](b2e93350-d643-4639-b588-0ff64a5920e1.md) · *ft-view*
+- [Thames Water faces weeks of uncertainty as watchdog reviews £4bn creditor plan](dc7aeba9-78db-4fcf-9d36-ff8922b1cfb5.md) · *ft*
+- [L’Oréal poised to seal €1bn deal for skincare brand Medik8](53fd4780-fbae-4f8c-9825-7e0646fd5c9e.md) · *markets*
+- [‘Accept it or you have to walk’: Labour’s UK spending review battles enter final stage](9a42e1b3-0e3d-4b35-8d82-a6e5145d5db7.md) · *ft*
+- [Santander scraps plan to appoint executive under criminal investigation](5600f1bd-3602-4bb7-9ef0-c0150ddeae9d.md) · *ft*
 - [Trump administration says Columbia University fails to meet accreditation standards](58485e09-8b43-470b-a11d-9bbda3f94ba9.md) · *ft*
+- [Fed Beige Book shows stagflationary conditions worsened in May](d4df383c-c627-48e1-ac31-afda8be7463b.md) · *ft*
+- [Biden White House’s Karine Jean-Pierre quits Democratic party](2356856d-4b9e-45da-84b5-9132488257f5.md) · *ft*
+- [Boeing reaches deal to avoid prosecution over 737 Max crashes](13f7b403-ffaa-4124-9f6b-72eee717712c.md) · *ft*
+- [500,000 more children in England to be eligible for free school meals](bacfd578-2659-4a4b-82de-54576e83c270.md) · *ft*
+- [Ballerina film review — John Wick spin-off packs the weaponry but not the playfulness](33dd2bf7-1d14-48bf-9eba-cb2b1b8e326d.md) · *ft*
 - [FirstFT: Trump fears spark ‘rethink’ of US exposure among big investors](4d418aa5-8993-42bc-a2ea-5b6f239de895.md) · *martin-wolf* (technology)
+- [FT Crossword: Number 18,073](c833102b-fef8-456d-923c-0d2ed367106b.md) · *ft*
+- [Trump slaps surprise double tariffs on steel](62ea506f-cc88-4f2f-86ea-247c2f0ce3a7.md) · *ft*
+- [ADHD surge driven by rising awareness rather than more cases](cd70e8ef-9702-4bce-929f-1c6378fcf64a.md) · *ft*
+- [UK to unveil pension reform aimed at boosting retirement savings](9e827b54-af9f-44c2-9574-71eef9d0985c.md) · *ft*

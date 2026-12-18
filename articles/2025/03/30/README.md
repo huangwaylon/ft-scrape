@@ -1,9 +1,10 @@
 # 2025-03-30
 
-41 articles · [March 2025](../README.md)
+46 articles · [March 2025](../README.md)
 
 - [Sunday Number 86: News Puzzle](5d272d7b-7e68-431e-99c9-eaeec929fc95.md) · *ft*
 - [Syria swears in new government months after Assad was deposed](c9b02b91-42b2-4236-87da-4bbd26447ce3.md) · *ft*
+- [Pakistan threatens to deport Afghan refugees after Donald Trump’s funding cuts](c27c42fa-51bc-4220-8199-cfafa5a487ed.md) · *ft*
 - [Roadrunner — Jonathan Richman’s drive-by 1970s classic is still motoring](50a1bc49-881c-4711-8852-f8bf26c00b91.md) · *ft*
 - [Maersk warns shipping carbon trading plan would encourage LNG use](4c9a39c0-c01e-478c-b208-5277960f0768.md) · *markets*
 - [Why Riley’s Fish Shop is catch of the day](fa3ea7fc-5100-47f4-b0a1-e9302e40886c.md) · *ft*
@@ -18,11 +19,14 @@
 - [Only 0.6% of offshore debt recovered from China’s property developers](6732951f-2b57-4922-bd74-cdb5213b7517.md) · *markets*
 - [The crafted home: faithful and fantastical takes on heritage oak joinery](f8a03a32-46a6-4046-8e10-1f9147eb561d.md) · *ft*
 - [It’s a WhatsApp world at work now](5c160cf1-0a1a-4a9c-b386-4142880de1d5.md) · *technology*
+- [Brazil in ‘privileged’ position to withstand trade war, says finance minister](3ece7e8e-ace2-4b63-8e81-47cf441f693d.md) · *ft*
 - [Who wants a Fabergé zoo? Prices start at £10k](4ca24902-e71e-45ee-bd4a-ead4278e36c6.md) · *ft*
 - [How to keep sick people in employment](d324df03-de57-4816-b675-50478649787d.md) · *ft*
+- [Officials hopeful Brussels summit will pave way to UK-EU defence pact](2fe9ba21-3885-424b-9c9a-b533ccb39a91.md) · *ft*
 - [Russia’s war economy fuels rustbelt revival](559ca59f-7fdc-4c47-8e87-edb562acdc7b.md) · *ft*
 - [Air travel is ready for the wheelie-suitcase surcharge](5568e4fc-228b-45a8-a656-a2063579ed48.md) · *lex*
 - [Dutch pensions to invest €100bn in risky assets boosting Europe’s defence efforts](9aa53288-d650-44dc-8ba0-88d5641720eb.md) · *markets*
+- [Pete Hegseth says US is setting up a ‘war-fighting’ base in Japan](d61f42f7-89dd-49be-885d-9bd1fd84e41d.md) · *ft*
 - [Earthquake deepens crisis in Myanmar as aid effort intensifies](7628f6ef-f596-4b30-8750-4859c2f31a43.md) · *ft*
 - [Sanctions hurt EU more than Vladimir Putin, says senior German politician](4f72c44e-86d9-44e2-bb32-6d000287fba3.md) · *ft*
 - [The use and abuse of investment bank bonuses](a17bab3c-4fe5-4f56-9a00-38f85f7e6a2a.md) · *ft-view*
@@ -36,6 +40,7 @@
 - [Top US law firms balk at backing Perkins’ challenge to Donald Trump sanctions](494a061a-ddc5-43cd-a855-7ced75447cc2.md) · *ft*
 - [Beijing launches $72bn capital injections at biggest banks](d19d9b56-8765-4feb-8460-b0cb0ed5eb89.md) · *ft*
 - [Trump revokes permits for oil companies in Venezuela to pressure Maduro](25b22ba5-7c15-4625-a889-145a50b8d7d2.md) · *markets*
+- [Trump threatens secondary tariffs on Russian oil if no deal on Ukraine](784b4869-2a47-4ce1-8009-c0183ace30a0.md) · *ft*
 - [Nations braced for Donald Trump’s ‘liberation day’ levies](0b5a8827-dfd9-4391-89ab-28b96e0a5e96.md) · *ft*
 - [Volvo Cars brings back former boss to provide ‘steady hand’](b5d107ec-8e63-4ef0-929c-b10bcb50a100.md) · *ft*
 - [Trump says he is ‘not joking’ about seeking a third term in office](89ae223d-ec50-437d-a70e-b844716bbb58.md) · *ft*

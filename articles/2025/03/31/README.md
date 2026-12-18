@@ -1,12 +1,13 @@
 # 2025-03-31
 
-98 articles · [March 2025](../README.md)
+121 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 18,013](7c1d84ed-5c96-48b4-a00f-b4737a2e27b0.md) · *ft*
 - [Letter: Analysis of auto tariffs mixes apples with oranges](c765f504-0f87-4831-8693-23ad7e2df69c.md) · *ft*
 - [Letter: How I’m embarrassed by the PM’s approach](9741ee2c-5e4a-42ba-ad15-7f61a80c03fa.md) · *ft*
 - [Letter: It’s English devolution with hint of an Anglo-Saxon lens](7cca56f4-ea20-4985-916d-87fddd1ea0eb.md) · *ft*
 - [Letter: Link between sustainable goals and CEO pay matters](29cae8c8-8878-44c2-b551-9a4e2653d628.md) · *ft*
+- [Letter: Could US higher education suffer same fate as Cluny?](6b05b290-59a0-4996-9393-407428a93d98.md) · *ft*
 - [China’s export boom sparks record number of trade challenges](c4bce44e-9c66-4d74-bebd-0f35f0ea007f.md) · *ft*
 - [China’s WeRide warns driverless tech profitability ‘difficult to predict’](45cb9a6a-53ed-413a-9f18-510aadb7a7c7.md) · *technology*
 - [US stocks post worst quarter since 2022 as Trump tariff worries swirl](52a198c0-235b-4662-87cc-527c7cd79b4a.md) · *equities*
@@ -20,6 +21,7 @@
 - [Letter: Americans’ cherished summer habits face Canadian cold front](c9a32aef-1b67-4998-8afb-0621761c636f.md) · *ft*
 - [Psychology class: Just Stop Oil to end direct action protests](e193cf21-ab2c-413e-9d1d-fe7165e1d1f5.md) · *ft*
 - [Politics class: The big government spending Maga voters cannot live without](c14a5a39-46c8-4fc1-99dd-253669c8fb4c.md) · *ft*
+- [CoreWeave tests investor appetite for AI](0d0ca633-b71f-4605-8e14-082e09c32add.md) · *ft*
 - [The niche minerals now surging in price as defence spending booms](e56cd163-d934-4e13-ae00-0a5ddfc8514c.md) · *markets*
 - [Deloitte hit hardest by Trump’s clampdown on consultancy spending](f546506d-7f2d-4f64-976d-3f73e48333d7.md) · *ft*
 - [Austin TV review — gentle parenting comedy takes on autism stereotypes](445f052b-313c-4252-91d7-c95d21e865a7.md) · *ft*
@@ -29,10 +31,14 @@
 - [Weak oil price adds to strain on Saudi mega-projects](631838c8-a86a-44d2-86cc-587288eb089f.md) · *markets*
 - [Ask a Stylist: How to find the right trenchcoat](88d200b8-14b1-492f-b9b9-fb0d672bc1bb.md) · *ft*
 - [Transcript: CoreWeave tests investor appetite for AI](530e7eaf-65f3-4168-a546-d49b4a684e7b.md) · *ft*
+- [Germany’s spending push drives up borrowing costs across Eurozone](72e04ce4-e54a-4ccc-bf36-4be61eebbabb.md) · *markets*
 - [Five essential gadgets for your car](31cea92a-89d5-43a8-a263-72fc22b013c5.md) · *technology*
 - [Is Iran on a collision course with the west?](68e7eeb4-4785-4ba4-b730-0a20f2fd55e0.md) · *ft*
 - [Cabinet Office to scrutinise failings of UK’s official data provider ONS](b8dbb11b-86a2-4149-89ac-5419a747e0a3.md) · *ft*
+- [Harry Kane backs UK premium ticketing start-up](21646e06-3f69-43f1-b4d5-3a827eadf7fa.md) · *technology*
+- [The people vs Elon Musk: billionaire transforms Wisconsin court contest](8ace0235-151c-4aa8-8b46-5e57bdb19b0c.md) · *ft*
 - [Europe must act to stop tech start-ups leaving to list in US, Swedish PM warns](21ea0b48-1df1-4ba5-99b4-1b05e214a538.md) · *equities*
+- [The realpolitik of Trump’s tariffs](60bf5b3d-5e2b-44b8-a119-ffbd6dd6ba92.md) · *gillian-tett*
 - [Marine Le Pen’s presidential bid threatened by court ruling](967719a2-5c32-4592-91ce-58fb3fa1e94b.md) · *ft*
 - [Raise political advisers’ pay to attract more experts, Labour MPs suggest](1b75889e-150a-4261-9210-27dd41ee70e1.md) · *ft*
 - [Nature calling: ‘Does anyone know how hard it is to make an app?’](45ffa751-7d03-4c87-8062-5330ff371a28.md) · *technology*
@@ -41,15 +47,20 @@
 - [Journey Through Time podcast review — who was the first woman to run for US president?](ac7cc7c6-faf7-43aa-8aea-a7ac5b4b802a.md) · *ft*
 - [Fiscal tweaks won’t solve Britain’s growth problem](fbf0d373-5e69-47f2-b9b2-81d0a7dc764a.md) · *martin-wolf*
 - [Why Norway is edging towards a fresh EU membership bid](3c2516a5-7066-40f8-afce-1a529fad2955.md) · *ft*
+- [Reversing Buffett’s ‘big’ mistake](408cc5a0-28bc-4316-af2e-6bfc70c8611b.md) · *markets*
 - [Property sales at Chinese developer Country Garden drop by over a third](df2742e0-645a-496c-8a3d-c1e6edd7733c.md) · *ft*
 - [CoreWeave’s IPO tested the waters — and missed the mark](519006a9-82c6-4939-afa1-58921a399105.md) · *equities*
 - [Bad ‘hard’ data creeps in](4880d8e1-e607-473c-befa-3c24643bdd3d.md) · *unhedged*
 - [Primark chief resigns after investigation into inappropriate behaviour](b21c6136-0243-4642-9519-349968790426.md) · *ft*
 - [Thames Water selects KKR as preferred bidder](6cb90f53-689c-4727-b90e-4cd536c82b2e.md) · *markets*
 - [FTAV’s further reading](364b7f35-11e1-4384-a654-8568500df3f8.md) · *alphaville*
+- [Wood Group to restate accounts after information withheld from auditors](d5bfa707-f0d3-453a-8fa0-0fa48fcdcca7.md) · *markets*
 - [Singapore’s Temasek snaps up stake in Indian snack maker Haldiram’s](7c6688af-c678-456c-b83c-bfef7272b0f2.md) · *ft*
 - [Nippon Steel accused by activist of harming minority investors in subsidiary](78f9b2fa-ef9e-4196-9b16-c20349aca9d1.md) · *ft*
+- [Loose cannons and quiet heroes — the pick of new political books](2fc0f70a-abe2-49d4-8965-bb0399dd6cff.md) · *ft*
+- [EQT teams up with Fortnox chair in bid valuing Swedish software group at $5.5bn](6320642f-c6ed-4964-8de2-a10cc87e0edc.md) · *markets* (technology)
 - [Sentencing Council’s new guidelines are corrosive and unfair](caf58973-229c-48eb-acf3-d6eafc6bf74b.md) · *ft*
+- [Marine Le Pen banned from standing for office for 5 years](ad5dc553-0428-487a-995b-a190315fe064.md) · *ft*
 - [Plans to break up Eurostar monopoly given boost by rail regulator](3cc85b77-8b99-4df5-a67f-1f285574a3ed.md) · *ft*
 - [Tariff countdown time](dbf345eb-5404-4f06-b56f-aaa4d43edd3d.md) · *alphaville*
 - [Bank of England plans to raise deposit guarantee from £85,000 to £110,000](2a45fa9a-3acb-4eac-8a44-66152007853b.md) · *markets*
@@ -63,6 +74,7 @@
 - [Lessons from Russia, Turkey and India for Trump’s America](804a0309-763d-4515-b3ce-08d44df60482.md) · *ft*
 - [Theatre review: The Women of Llanrumney, Stratford East — a searing interrogation of slavery](5a331f5a-fe8f-40c6-ade9-555c4c867385.md) · *ft*
 - [American academics seek exile as Trump attacks universities](541b1796-e747-46de-ac64-55264f298061.md) · *ft*
+- [Corporate buyers still fall for green marketing puff, study finds](b4626565-af92-4e64-8fb0-c1b14e3f9b54.md) · *markets*
 - [The making of a marvellously modern boot room](1e656fd9-15da-421e-8a90-4367e3e1f491.md) · *ft*
 - [World braces itself as US tariff ‘liberation day’ draws near](406aab75-f071-47d6-8ace-c6ea759f47f8.md) · *ft*
 - [Gwen Robinson, FT foreign correspondent and editor, 1960-2025](ec0bbb63-50b2-4259-b15a-c17e9d6067f7.md) · *ft*
@@ -71,6 +83,7 @@
 - [Hedge funds fight over one of Europe’s largest lingerie brands](96934d21-d2ae-43a0-a546-518a490c5de4.md) · *markets*
 - [Can Germany escape its economic doldrums? With Ulrike Malmendier](f016f99b-6a08-49be-9cd6-98fa669164cb.md) · *ft*
 - [Aston Martin to raise more than £125mn amid US tariff threat](2e2899d8-2e94-4eba-ac41-99d9acf56b5a.md) · *ft*
+- [Joyce DiDonato brings vivid intensity to Winterreise — review](2b0fdc50-633d-4caf-a9cf-d7cb4ce81550.md) · *ft*
 - [Japan warns ‘big one’ earthquake could kill 300,000 people](9528718b-2808-4a09-9198-a65171c6fe65.md) · *ft*
 - [EU plans to strengthen police powers to tackle foreign threats](f93e86f5-e89d-4652-b1e4-7662222b2b9d.md) · *technology*
 - [Rocket to buy Mr Cooper in $9.4bn deal to create US mortgage giant](64267b79-c6c7-4545-9b70-b366d90def33.md) · *ft*
@@ -89,14 +102,24 @@
 - [And the FTAV chart quiz winner is . . .](fb62bb1e-f68d-49c5-b274-cd9d9af09e57.md) · *alphaville*
 - [Wood Group investors need to see real accountability](dccb9919-c02c-4469-8af0-420b2d79516f.md) · *lex*
 - [Ukraine’s bonds fall as ceasefire hopes fade](d9b8bb79-5f16-48c6-b289-01eadaeb9ccf.md) · *markets*
+- [British Steel’s auditors warn of ‘material uncertainty’ as it battles to survive](0365a14e-f9ef-42b7-b754-a57376bdcdfd.md) · *markets*
 - [Sentencing Council to suspend guidelines at centre of ‘two-tier’ justice row in England and Wales](c5c6bc7d-bf1b-48cd-9453-63d8adb30fa2.md) · *ft*
 - [Musk’s merger suffers from serious grade inflation](d31147d6-9351-4e86-832b-432ea8a382e6.md) · *equities*
+- [US accounting regulator says audit quality improved after crackdown](968e3420-3c82-4426-b412-b336bcfbcac8.md) · *markets*
 - [BBC to use AI as it expands iPlayer offerings](89f476e2-a9b0-4f84-bb24-0e6a2fcd51b2.md) · *technology*
 - [A bombshell judgment on Marine Le Pen](2c92f862-0e01-4cab-89a1-f1ebe34bdb24.md) · *ft-view*
 - [Harrods offers alleged Mohamed Al Fayed victims up to £200,000 in damages](d01a727e-492c-4dfa-8861-bda54899d659.md) · *ft*
 - [Keir Starmer briefed Donald Trump about arrests over alleged vandalism at Scottish golf course](2991adb4-dcb0-4af8-a406-1532af034673.md) · *ft*
+- [Lessons from a big M&A blow-up](958902fb-6a72-48d5-b454-afb6e03c2a69.md) · *ft*
 - [Benjamin Netanyahu gives testimony to Israel police over ‘Qatar Gate’ trial](d59ff389-935f-47f9-a7db-fb7c5c4b6092.md) · *ft*
+- [US imposes sanctions on six senior Chinese and Hong Kong officials](bde36a22-ef4e-4a34-b678-e032eb86205f.md) · *ft*
+- [Donald Trump’s administration suspends federal grants to Princeton University](1ddfcbe4-d698-4640-a64c-109d5abd034c.md) · *ft*
 - [Intermittent fasting beats daily calorie cutting for weight loss, scientists say](97937129-cdb7-4b58-a373-c4c873feba8c.md) · *ft*
+- [Argentina’s poverty rate falls as Javier Milei tames inflation](2b2d4f40-93b3-4251-8473-3729a778a7b1.md) · *ft*
 - [FirstFT: US stocks post worst quarter since 2022 amid tariff fears](12243e3c-75dc-45e6-a20c-7ea3f103bc37.md) · *ft*
 - [A first look at the new Rolex Land-Dweller](2608c3f8-9517-490e-a308-f97b3bb4775b.md) · *ft*
+- [Consulting firms offer concessions in Trump spending clampdown](56130fa8-4fe8-469d-bc5f-8464497797d9.md) · *ft*
+- [How well will UK consumers withstand the April price rises?](6e1b83e0-8dbb-4cbe-8c97-3f2893883a93.md) · *ft*
+- [OpenAI secures $300bn valuation after $40bn SoftBank-led funding round](d21037d1-7b84-4f07-8d82-b417badbe96e.md) · *technology*
 - [Intel’s new chief promises ‘cultural change’ at chipmaker](bb433b2e-c236-46e7-8342-c92562c3431f.md) · *technology*
+- [Deconstructed watch: Patek Philippe Cubitus 5821/1A](06874dbd-9575-409a-80cd-87c94a09311c.md) · *ft*

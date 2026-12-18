@@ -1,19 +1,28 @@
 # 2025-05-15
 
-79 articles · [May 2025](../README.md)
+114 articles · [May 2025](../README.md)
 
+- [Letter: PM’s migrant rules would have dashed my dreams](e5d72bdc-cf3c-4967-8f8e-f1f15a8ecf5d.md) · *ft*
 - [Letter: When lashing out at EU regulation is gift for Trump](64d7fb4d-47d1-4eb8-8a68-aaebf1d156bc.md) · *ft*
+- [Letter: Waiting for White House to rediscover empathy is fool’s errand](41dee2ca-ff24-4921-86a7-95ae9f49279d.md) · *ft*
+- [Elon Musk’s AI chatbot shared ‘white genocide’ tropes on X](37416a0e-8f35-45af-9ace-2cf4c973daa5.md) · *technology*
+- [Potential for restrictions as new water boss pockets six-figure bonus](2fc9a81f-5d89-4021-9301-1571841c92e1.md) · *ft*
+- [Vietnam faces the heat over Chinese tariff ‘backdoor’ to US](41788509-f7ce-4d1a-ba90-29ce9b682dec.md) · *ft*
 - [WTO chief warns US bilateral tariff deals could put trade principle at risk](7cbb5b9a-97d7-4c2b-8a20-28cf96d6644b.md) · *ft*
 - [Turkey after the PKK](6b3eccdd-f0f8-472a-9b60-c4b0b36c71a1.md) · *equities*
 - [India and Pakistan: what now?](7eb06941-91b8-40d2-a9a1-78b7001eec22.md) · *ft*
 - [Bonus: Globalisation can be slowed, but not stopped](f272fe19-2be0-4001-a948-ec71f799747c.md) · *ft*
+- [Digital platforms are fuelling the rise of short-form football](64cf824c-9a6f-4a7b-909b-621edd188a89.md) · *ft*
 - [Injury time — the hidden shift in player workload](36ebc96e-18d7-4601-9826-d799d73f38b8.md) · *ft*
 - [AI could be the Holy Grail in search for the next Neymar](94e1654a-c0e3-405d-92fd-82ef10f57ab7.md) · *technology*
 - [How Fantasy Premier League became a global obsession](f822a11c-1dde-4678-9d7d-10921bb81013.md) · *ft*
 - [Deep-sea mining: Can the US turn science fiction into reality?](a09e534b-8e62-4056-abe5-86f4df096a79.md) · *markets*
+- [New properties enticing the podcasting crowd](75776760-ffdc-4365-8736-7b4d4a15681b.md) · *ft*
 - [Giorgio Chiellini’s second act at Juventus](bea4dca3-e590-4557-aca5-db6147d524fa.md) · *ft*
 - [Offshore wind industry takes tougher stance against Trump](eefcbe13-69ae-4c81-8fa2-b4f2bced0396.md) · *ft*
+- [How one teenager uses AI](fc3c9ecf-d0bc-43b0-8c3a-44cd7abfd908.md) · *technology*
 - [Former US army green beret becomes Trump’s man in Mexico](ea3b0993-c86e-4dda-a41b-6367d0e88be5.md) · *ft*
+- [Help us compile our 2026 ranking of Europe’s Diversity Leaders](cbee42e4-8fc8-4c06-9a72-98b4d99ab63e.md) · *ft*
 - [Transcript: Turkey after the PKK](14000de9-5634-4c78-8730-dbc32c24e5d2.md) · *ft*
 - [How Zara’s unorthodox Russian exit left it primed for a return](a58e0f9a-3876-4477-88d4-56b21f57c0a4.md) · *ft*
 - [Champions League shake-up pays off as battle for viewers intensifies](cef8bd9f-8b05-4fb3-a561-c0a441b59c1e.md) · *ft*
@@ -22,17 +31,23 @@
 - [Can Bill Ackman create a ‘modern-day’ Berkshire Hathaway?](e8e73b37-60b8-4de7-a2f4-253d80be8d97.md) · *ft*
 - [Benjamin Netanyahu downgraded to spectator on Donald Trump’s Middle East tour](b63267a5-055b-4125-afd2-f300bbcfc86b.md) · *ft*
 - [David Attenborough shows an angry and political side in new film Ocean](8726e810-40dc-4202-bee2-2016b2d95393.md) · *ft*
+- [In charts: drought risk as England faces driest year this century](8e69c305-8f22-4052-817d-5397f107d8c8.md) · *ft*
 - [Don’t make Isas a great British failure](4f8d39ed-bfa6-407a-8822-6710f5baff8b.md) · *markets*
+- [Even with AI, junior bankers still need the grind](e4eb5f3b-9c3a-445a-bbce-26455ea83f7c.md) · *markets* (technology)
 - [FTI Consulting loses European rainmakers to upstart rival](29307777-7949-41a7-805e-ac7e385fabf3.md) · *ft*
 - [Why China’s cash-rich battery king needs a blockbuster share sale](4ba77000-3bb4-42d0-8594-6ba297149e28.md) · *ft*
+- [Badenoch pivots towards economy in bid to fend off Reform threat](05bcd5ca-fbf2-4728-be1a-84b747ec30ed.md) · *ft*
 - [A $1tn-plus pivot to tourism is unfolding across Saudi Arabia. Can it keep up?](50d8dad7-38b2-489c-82d3-04cff274c0c5.md) · *ft*
 - [‘Reverse Yankee’ deals hit record as US companies flock to euro debt market](66fff611-86cd-48c3-ba36-88cb4af7068d.md) · *markets*
+- [José Mujica, Uruguayan president, 1935-2025](e2a1f3d2-8cfd-40dc-993c-3efdad48df0b.md) · *ft*
+- [The papal call for debt relief that might not be needed](9e5517e8-c346-45fa-97dc-bd598c02a5bb.md) · *ft*
 - [Gen Z are changing what it means to be a ‘reader’](41fc29dd-082f-4a4a-97f6-1d8e67a74eda.md) · *ft*
 - [Jarosław Kaczyński’s presidential gamble tests his grip on Polish opposition](6ba255fb-6e49-44b1-96da-d5e0d6cddc75.md) · *ft*
 - [Bill Ackman’s uphill Berkshire climb](6bbdbc85-2c29-4c13-94fd-ec7d3d750866.md) · *markets*
 - [German regulator ‘bewildered’ by US plan to scrap audit overseer](c5701e21-b35a-49c5-ba13-11793fcab1f3.md) · *markets*
 - [England’s drug approval body resists pharma pressure to loosen processes](4aa1403c-d2fe-43ec-899a-b35cf684bc37.md) · *ft*
 - [US poised to dial back bank rules imposed in wake of 2008 crisis](90196d6d-b147-4943-9b26-888c171d6a5a.md) · *markets*
+- [What Putin’s Turkey no-show could mean for Ukraine’s peace deal](d5bf2e83-7147-42f9-a9ae-9e7b7eb93a5c.md) · *ft*
 - [The paradoxical problem with simplifying bank regulations](f2addd3e-95ed-4235-9934-456ed49009fb.md) · *alphaville*
 - [Berkshire and the power of reputation](ef38de84-bdb4-4219-9d18-2a483ed12628.md) · *unhedged*
 - [Transcript: India and Pakistan — what now?](f804a442-2a7e-44c6-961b-cd32b44359ac.md) · *ft*
@@ -40,18 +55,27 @@
 - [FTAV’s further reading](88ccb6d2-b3d8-4c1d-b6b6-2db1753fdbaf.md) · *alphaville*
 - [Transcript: Bonus — Globalisation can be slowed, but not stopped](a0bb900c-89c7-490b-9b50-2de40bf37e6a.md) · *martin-wolf*
 - [Lower US tariffs on UK exports unlikely to take effect for weeks, say British officials](1b719dca-37d8-4dac-a865-0839d80c546c.md) · *ft*
+- [Intel’s race for second and India’s deep tech funding crunch](f539831e-7412-4a71-8560-bb453511b3cb.md) · *technology*
 - [Oil prices fall on Donald Trump’s Iran deal comments](bd959380-9735-48e5-acdd-e02b4f701672.md) · *markets*
 - [Ares in talks with Eni over stake in €12bn renewables and EV charging business](5e41dc50-a324-42f4-9544-0c7fcc690d6f.md) · *markets*
+- [Rebound in UK growth unlikely to last long this year](6273715a-249a-4476-ab3a-f904dc4c205a.md) · *ft*
 - [Fixing UK workforce should be a goal in itself, not a means to cut migration](81afd86a-498c-4db7-89e1-ff9499f25f58.md) · *ft*
 - [Germany backs Donald Trump goal for Nato to spend 5% of GDP on defence](b9275241-2f67-4f51-b86f-fa292bd9f526.md) · *ft*
 - [EU takes action against TikTok over online content rules](6feebcf5-a1cb-4507-a691-211173dc84d6.md) · *technology*
+- [Labour needs to bend its promise of clean energy](2e740b5a-8b52-480b-9071-329e3eb4d8b8.md) · *markets*
 - [In praise of America’s trade deficit](483a0766-a81c-4b7f-a7c0-1ada26db752f.md) · *ft*
 - [How China caught up with Silicon Valley](674a2f24-05d3-4845-92a9-4c65996bdfa1.md) · *technology*
+- [Brazil’s $1bn pension fraud casts shadow over Lula re-election hopes](d637ab88-070e-4163-a09b-8fd9b3d4e359.md) · *ft*
 - [Starmer says UK in talks with ‘returns hubs’ to take failed asylum seekers](c6bb168f-4869-4a15-99a8-23048488705b.md) · *ft*
+- [Donald Trump lashes out at Apple over plan to ship US iPhones from India](8fac3758-703e-4b54-8516-3adce7d41815.md) · *technology*
+- [Nissan says China state automaker could start producing in Sunderland plant](e51777e7-5d4b-4a89-9c7d-bd0dd0e1bce1.md) · *ft*
 - [Online brokers: More animal spirits than London Zoo](05640e7b-773a-4889-87cf-f1e92ed592bb.md) · *lex*
 - [How to grow your own rainforest](11671a26-2b63-4da7-8096-0ed7d6377a4f.md) · *ft*
 - [Ripeness by Sarah Moss — the different perspectives of Edith](c14f220d-a33b-4d42-88e4-bc15c04b91a3.md) · *ft*
+- [Can Trump revive a natural gas pipeline in a Democratic stronghold?](ae43cde8-1827-40d2-b588-64f1991d6c7a.md) · *markets*
 - [Japan’s electric car battery bet is running out of juice](0973a45e-0cd0-4a12-9972-0da5d5f2032d.md) · *lex*
+- [Walmart to raise prices despite US-China trade deal](330c484e-40c2-4d92-9768-f7336acbe9c9.md) · *ft*
+- [BT to carve out new ‘international’ unit as group refocuses on UK](0fe1df4e-cd56-405a-9522-b5c72166708e.md) · *ft*
 - [Gustavo Dudamel makes a vivid London Symphony Orchestra debut](fb916a5b-6443-4d6f-8ae7-7c57c7bdaffa.md) · *ft*
 - [NHS waiting lists in England rise for first time in 7 months](91626697-6048-4ec2-a930-ba289ba01089.md) · *ft*
 - [Aviva boss Amanda Blanc insists Direct Line takeover will not harm competition](716ef00b-fbd3-4bdf-b6e8-560477423a4b.md) · *ft*
@@ -60,8 +84,10 @@
 - [US AI laws risk becoming more ‘European’ than Europe’s](aed82f47-b441-4bb3-930e-eca10585fc6d.md) · *technology*
 - [Does Benjamin Netanyahu still have Donald Trump’s ear?](e1e3a08b-ec90-41e4-bbb8-7d572cb12abb.md) · *ft*
 - [Trump’s trade war risks US capital flight, warns hedge fund Elliott](0e12be6a-c1fd-438b-9cd8-49affa33d310.md) · *ft*
+- [Nato co-operates with sprawling corruption probe](e43a99dc-f37d-498b-a599-3541ef7b2ece.md) · *ft*
 - [GDP surge gives Rachel Reeves only brief respite from economic challenge](d37f08ad-9fa1-48ec-8fd2-4c598a8fa1a9.md) · *ft*
 - [Sheikh Tahnoon’s IHC nears deal for stake in Richard Caring’s Ivy hospitality empire](7736b2b7-e098-45d4-82e5-0992179f9029.md) · *ft*
+- [US crypto group Coinbase targeted by hackers](791a7ccd-a021-4793-bc6d-fe21678f1bca.md) · *markets* (technology)
 - [How not to fight populism: a lesson from Romania](0f6f510c-308b-492b-ac4e-792c884d276b.md) · *ft*
 - [Donald Trump’s world of uncertainty](40f30f97-ed24-49d6-8005-ae87548b95c5.md) · *ft-view*
 - [Donald Trump says no deal on Ukraine until he meets Vladimir Putin](a5904221-c614-40ee-8f6b-b6bf77579440.md) · *ft*
@@ -69,14 +95,23 @@
 - [US producer prices tumble in April as tariffs squeeze profit margins](0015272d-f764-436d-b96a-9993c1a867c0.md) · *ft*
 - [Hallow Road film review — Rosamund Pike and Matthew Rhys star in confined thriller](061195fc-7918-46bf-aaa5-5dae54946b88.md) · *ft*
 - [Deaf President Now! — a powerful portrait of vibrant student protest](d18161da-97af-49f9-b31e-e008f88b0980.md) · *ft*
+- [General Items, a shoebox-sized homeware store in downtown Bengaluru](fbf38919-57c2-484d-baa7-fe795424cfa3.md) · *ft*
+- [Good One film review — New York camping trip movie is a stunning debut feature](938d8b7f-ece5-4966-88de-3a675e1d5e62.md) · *ft*
+- [The ambiguity of the UK’s immigration plans](232cf584-2c29-4374-9db5-fc3df55c0b7d.md) · *ft*
 - [EU leaders urge Starmer to improve mobility deal in last-ditch ‘reset’ talks](200c1a5d-5a5c-4b98-8868-004c753d7dc7.md) · *ft*
 - [Bridge: Seek alternative to finesse to succeed despite poor layout](a731df7f-f0ef-4823-b04d-30c1776e5a00.md) · *ft*
+- [Trump whiplash jolts AI](7a462525-4033-40e9-867e-2a4459396ee6.md) · *technology*
+- [EY delays start dates for consulting recruits for third year in a row](815e65e8-b65d-431d-812d-85788ec6fdf6.md) · *ft*
 - [Scientists give pioneering gene therapy to infant patient](a5f54eec-4951-4973-988f-7af1dc40864c.md) · *technology*
 - [‘Not what Labour stands for’: Can Starmer contain growing anger?](c76af63d-c192-4004-8653-e7debb7e5df1.md) · *ft*
 - [Dick’s deal with Foot Locker is a risky retail two-step](5d1b4b52-ebf6-43a8-a297-485740220919.md) · *lex*
 - [Man charged with arson over fires at Keir Starmer’s house](a6bcea40-065d-462a-a0a7-ab9ab9da0a29.md) · *ft*
+- [The UK’s trade deal](407b9d9c-fd4e-4df3-8af5-fe1d05fcb618.md) · *ft*
+- [Trump’s Gulf tour: Jumbo jets, megadeals and flattery](b27013eb-b076-450b-9dfd-e77822f31d3b.md) · *ft*
 - [FirstFT: AI groups invest in building memory capabilities](9b774507-2d27-4cfe-9b32-f000ac4e7598.md) · *gillian-tett*
+- [US Supreme Court weighs power of judges to halt Donald Trump’s orders nationwide](5888ec93-1aed-4964-9973-c4d47960b6a6.md) · *ft*
 - [Joe Biden ‘redemption tour’ backfires as cognitive doubts resurface](2114a548-41dc-4de3-b43a-389f7887f3ab.md) · *ft*
+- [Trump administration considers adding Chinese chipmakers to export blacklist](be1b8bb2-364b-4f02-a952-93579f40c837.md) · *technology*
 - [FT Crossword: Number 18,055](d1103faa-5376-4e4f-ae1f-833ef18c51a2.md) · *ft*
 - [Tax dodging by rich could be ‘much greater than thought’, says UK audit office](bdfdd795-5256-4adf-9fd2-17fc2d653219.md) · *ft*
 - [Change English law on wills to protect vulnerable old people, Law Commission urges](b9aafdff-ec6f-4a3d-be56-1858df554d7b.md) · *ft*

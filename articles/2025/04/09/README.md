@@ -1,41 +1,68 @@
 # 2025-04-09
 
-94 articles · [April 2025](../README.md)
+180 articles · [April 2025](../README.md)
 
+- [Letter: How to lose friends](2efd564e-b220-4591-93c8-f52cc100cb91.md) · *ft*
 - [Letter: Trump’s stance may jar with founding fathers](95b69da8-a6b9-46d1-94a0-16269344d090.md) · *ft*
+- [Markets volatile as Trump promises golden age with more tariffs](b15f60bb-e9b1-4d87-8761-315377e84df8.md) · *ft*
 - [Letter: Why UK must embrace battery energy storage](17e67e83-fdba-47f0-b0b4-155d7eba1f6a.md) · *ft*
+- [Letter: Europe’s ‘rearmament bank’ plan might backfire](054272cf-c5cd-448f-92e3-44af0ea1e454.md) · *ft*
 - [Letter: The facts of life — about trade deficits](204f5ccc-1610-4f24-9229-561b64a2893a.md) · *ft*
+- [Letter: Reformed Aim could be a British version of Nasdaq](0e72002a-699c-4f2c-bf84-8cc9485f6f51.md) · *ft*
 - [Letter: ‘Neighbours’ vs ‘Nibelungen’](78b947f1-2e6f-450e-8fae-b65cdc6fcfad.md) · *ft*
 - [Letter: President’s billionaire backers must force him to change course](fbfc961a-5340-4993-a414-b50104af4e53.md) · *ft*
 - [China gains dexterous upper hand in humanoid robot tussle with US](4ebac441-d5a8-4c6a-950c-a160274d389b.md) · *technology*
+- [Transcript: Surveying the wreckage](fdf003d3-e5c8-4096-b154-9e8b66797415.md) · *ft*
 - [Transcript: Apple navigates Trump’s tariffs](375cdc32-4b14-41d9-a1c1-de478cfa6f12.md) · *ft*
 - [Apple navigates Trump’s tariffs](938c7d4a-4a00-4391-88fb-797a0c02cb0a.md) · *markets* (technology)
+- [Markets might not have hit the bottom yet](a1f32514-b8cd-4c97-87c8-e5daa133c765.md) · *ft*
 - [US houses are shrinking as inflation pushes ‘McMansions’ out of reach](310a2d31-3afd-492c-b674-07d06db70338.md) · *ft*
 - [UK draws up plans for two new quangos despite anti-regulation drive](a3e113a5-4a4c-4487-8308-56352202a480.md) · *ft*
+- [Industry chiefs urge UK-EU leaders to deliver defence and security pact](26c7a0ad-b5a9-425d-82a9-a7b71e33f916.md) · *ft*
 - [AustralianSuper says US remains best place to invest overseas](5db84752-09ef-413f-b751-e4fb6f1eba7c.md) · *markets*
+- [US consumers face sharp price increases from Donald Trump’s tariffs, say analysts](d7f13da0-0d16-4aa6-9030-5d055b1be52d.md) · *ft*
 - [It falls to Congress to unravel Trump’s reckless tariffs](f8433508-bdec-443f-b525-4b0be04e371a.md) · *ft*
 - [Bangladesh pledges US cotton purchases to save garment sector](fb2352b4-f6da-4713-a6c9-5e01be8077eb.md) · *ft*
 - [US issues trade demands that go far beyond tariffs](9282d91d-3c8b-4b6c-a44b-dc413ec63173.md) · *ft*
+- [‘A maniac for beauty’ – the architectural vision of Toru Shimokawa](496ef90a-5234-41f5-91e1-ece24531a04b.md) · *ft*
+- [The reckoning for America Inc](2094aa82-6f9c-4632-8101-4380eda9337c.md) · *markets*
+- [UK growth forecasts hit by Trump’s tariffs](3a2f29ca-13c0-480c-a0d1-9d2a09142fb6.md) · *ft*
+- [We face a looming rice crisis](6328c96e-c5c0-4059-8422-2fa5aa1ba60b.md) · *ft*
+- [Giorgia Meloni’s charm offensive in Africa](d5a97af3-7a83-4e02-a4d3-b37dbf4ba484.md) · *ft*
 - [Wall Street’s global pre-eminence is at risk in trade war](4ccb7557-c00d-445e-92dd-9e7c508dfcb6.md) · *lex*
 - [Yacht envy: a visit to England’s half-a-billion boatyard](aba8786e-7d9c-4270-9e56-61945995e62b.md) · *ft*
+- [Musk’s Starlink in new spat over access to Canada subsidies](c58b6633-8b64-4b79-b35b-d00f380b5c3a.md) · *technology*
 - [There is no military solution in Sudan](73b8767f-e708-413c-be2a-3cd5fec7cce5.md) · *ft*
 - [Europe’s stock market optimism wilts after tariff shock](c2b84be5-e94a-48bf-b154-b5ec1c86baa5.md) · *equities*
+- [US tariffs cause car import pile-up at American ports](dca52e46-cd51-4325-8e79-6557cd601738.md) · *ft*
+- [When American fashion struck out on its own](8b8c1b6e-0eb9-4a00-9d1d-2ada0905c338.md) · *ft*
 - [Trump’s ‘reshoring’ ambitions threatened by tariff chaos](d07d4ebe-c903-4178-bee6-a577913d43de.md) · *ft*
 - [How to de-Americanify European companies](eabd3a43-bad3-4b81-875c-b5f3897e8296.md) · *ft*
 - [The North Road — state of the nation told through the life of a highway](60f6f0c6-4807-4522-a1f6-9f665a0e3cff.md) · *ft*
 - [The Newt’s new Dutch cousin](093022f1-aea1-49de-98f3-c75ba15250e9.md) · *ft*
+- [In Manhattan, bar murals are back: four places to drink a cocktail surrounded by art](796789d5-f931-4aa0-ba26-2aefa03dbc65.md) · *ft*
+- [The American deal machine is sputtering](60916a3c-f404-49a6-8bc6-edc2a315898f.md) · *ft*
 - [Will return-to-work mandates herald the comeback of the pied-à-terre?](8377facc-f425-4e38-9f31-a43d0cd4ef40.md) · *ft*
 - [Artist Ali Cherri’s histories of violence](8df5e150-3795-4321-bc02-1fd6f705b659.md) · *ft*
+- [Market turmoil strains bro-sphere’s bromance with Donald Trump](4673ee43-6ecb-45e0-92c3-561a503b1f7f.md) · *ft*
 - [Transcript: Markets might not have hit the bottom yet](6887c5ac-df7f-4536-8e73-c77b612018dd.md) · *ft*
 - [FTAV’s further reading](15e6fe3e-4b49-45f2-8f27-8e7461337c2b.md) · *alphaville*
+- [Why the EU takes no pleasure in hitting back at Trump’s tariffs](d8fb8635-2fde-4649-9a4b-0624494136a9.md) · *ft*
+- [US Treasuries sell-off deepens as ‘safe haven’ status challenged](0005e091-930d-46ff-9e81-8591704a9282.md) · *markets*
 - [An emergency rate cut from the Fed?](e8b55c84-aadc-49fa-9746-8e9d23b5bef8.md) · *alphaville*
 - [Peabody Energy reviews Anglo coal deal after mine explosion](a2ddaa6e-b83d-4749-a313-c94e4f09d15e.md) · *ft*
 - [Do Treasuries hedge stocks right now?](7b73b386-d517-4cab-9aa2-7bbf3cc3a7d6.md) · *unhedged*
 - [NHS landlord agrees £1.6bn takeover by KKR consortium](399398d4-6c4f-4693-9f7e-030082243ee5.md) · *markets*
+- [US tripling of small-package duties delivers further blow to Shein and Temu](a95d41c1-2451-439a-af6f-413d0ac5f885.md) · *ft*
+- [US to retaliate against international carbon levies on ships](9332ac62-c116-4a84-93f3-9a5a53466f62.md) · *ft*
+- [Labour’s goal to get kids ‘school ready’ needs a shared script](b247efba-6303-4f9c-91a5-2507389782fc.md) · *ft*
 - [Japanese market walks a geopolitical tightrope](209f766f-3e57-459e-beb9-1ff5e69090a7.md) · *lex*
+- [Germany’s Friedrich Merz strikes coalition deal with Social Democrats](13104190-f2d8-4296-8584-05574e5706f2.md) · *ft*
 - [Trade war makes improved UK-EU relations ‘imperative’, says Rachel Reeves](f51a368a-ff9a-46d8-9ab5-58aa3ca7ecc4.md) · *ft*
 - [Bank of England warns of possible ‘further sharp correction’ in markets after tariff turmoil](cc60e397-5646-4516-94eb-7bf0ab72c50d.md) · *equities*
+- [Reading between the lines when a CEO steps down](0d3f2588-1791-493b-b47b-5020267d93ca.md) · *ft*
 - [Deutsche’s dollar downer](15547313-06ed-4de8-92f2-ca554aee698f.md) · *alphaville*
+- [HTSI’s design special looks to east Asia](6a6d0eea-ea10-461c-9a75-df59229227df.md) · *ft*
 - [Recipe: a brilliant leek burek with a baklava finish](69a7ca93-fc7f-4d3b-b4c0-e5bfa198d956.md) · *ft*
 - [The dangers of performance-based lay-offs](9a8d60dc-88f0-42c2-8d80-ab224883eab2.md) · *technology*
 - [Delta Air Lines pulls guidance for record profits due to trade war](b3d7bbb0-5bb5-4454-a442-23e33f63f370.md) · *ft*
@@ -43,56 +70,115 @@
 - [New B Corp rules unveiled after critics allege greenwashing](8667fd7d-3e3f-49ed-89a2-d0f11cb5a4d5.md) · *ft*
 - [Doctor Who TV review — Ncuti Gatwa’s charismatic Time Lord returns for a new series](1369cf34-cd91-469d-8e7d-02fa6935cdfb.md) · *ft*
 - [Bridge: target at Duplicate Pairs is always maximum tricks, even if contract fails](c73db730-38b1-4350-bdca-7d96bd15c9e8.md) · *ft*
+- [‘This renovation is a love letter to my childhood’](230dee97-eaeb-4be3-8001-c6143dd061d6.md) · *ft*
 - [UK and EU urged to intervene in case of dissident extradited to UAE](2e819bfd-9cb6-483d-8452-a23a7560f6df.md) · *ft*
+- [Saga avoids cash crunch as it forecasts lower profit](1c1e23c3-1a47-4088-ae0d-c727b24e7e49.md) · *ft*
+- [The hopeless search for Trump’s cunning plan](0f3e2041-3665-4c0c-a2cb-a0d88165c88f.md) · *ft*
 - [JD Sports warns of volatile trading as tariffs hit US customers and suppliers](b0056490-e4ef-4963-9cf7-aae2a0d40c4f.md) · *ft*
 - [Has America discovered its ‘moron risk premium’?](e4c937a8-209c-449d-b7c0-82811e5c151b.md) · *alphaville*
 - [Manhunt theatre review — reality and fiction meet uneasily in Raoul Moat drama](c844e5ff-246d-4f1f-9be0-120049d38948.md) · *ft*
+- [China hits US imports with additional retaliatory tariff of 50%](e5ba740e-93ca-4965-81e2-aa1e59686411.md) · *ft*
 - [Midwest turns to snow farming to save winter sports](8ffe2d06-fca4-40aa-b21c-a1869d7d5bd2.md) · *ft*
 - [Goldman’s anatomy of a bear market](3c581d9e-efd4-433f-bc3e-b467895700c6.md) · *alphaville*
+- [EQT sells €3bn stake in software group IFS defying chill in deals](98b20b32-8e32-4d5f-829e-beab0e884962.md) · *markets* (technology)
 - [Volkswagen overcomes China EV slump by doubling European sales](05b5c41b-b999-4ce6-9efe-864d8e6befe0.md) · *ft*
 - [Five books to boost your understanding of tariffs and trade wars](a5dda44b-a1ed-405c-9180-6af2ed4bd449.md) · *martin-wolf*
 - [UK borrowing costs soar to highest level since 1998](1d79c97f-e35f-4f32-baad-65efe95842e6.md) · *markets*
 - [Uh oh, 30-year gilts are being weird again](0ad5062c-d45c-471e-8efe-8356dd6ce3f0.md) · *alphaville*
 - [How investors can survive the ‘Orange Crash’](2c3fd541-b2ee-4137-a4cc-1a8eb1b93b9e.md) · *equities*
+- [When reality enters the dream state](35d98e93-165a-4c42-b878-4296461ffd7a.md) · *ft*
 - [What is behind the Treasury sell-off?](d5986c38-6c60-4869-b28a-f1dfb0868c3e.md) · *gillian-tett*
 - [Tariffs are coming for my . . . nuclear warheads?](7688a294-6ce6-4050-a5ea-a2497baec7d7.md) · *alphaville*
+- [Scientists recreate brain circuit in lab for first time](f8d5404c-5a24-4e3a-9e0b-6987153cd41e.md) · *technology*
 - [The trades threatening the Treasury market](6e6261e1-42bd-4cca-827e-218c111a6432.md) · *alphaville*
+- [Keir Starmer shifts focus in US trade talks to cutting 25% tariff on UK cars](d3fc557f-dcda-44d9-962c-e5b8dc287ee7.md) · *ft*
+- [Now is the moment for a multilateral defence bank](afd25903-e96f-4270-a292-fd2a3671a524.md) · *ft*
+- [Prada cuts Versace purchase price by $200mn after Trump tariffs](b8a23686-e39a-4e4e-81c3-2cea135813e3.md) · *ft*
+- [Price of Wimbledon tennis debenture seats jumps 59% to £73,000](b55b0888-c108-49ff-b225-992c04c97f7d.md) · *ft*
+- [Walmart warns tariffs have made profit outlook less predictable](6e8fafa9-2ceb-4ddc-a9f9-101bf65f45a2.md) · *ft*
 - [Cost of insuring Europe’s riskiest companies against debt defaults surges](10e100e9-1b87-4c69-b956-e277ce8a4999.md) · *markets*
 - [Grocers can provide shelter from tariff storm](be8c7e1a-f1fe-47d2-9187-f8c9a955ebf6.md) · *lex*
 - [Kieran Culkin, Bob Odenkirk and Bill Burr spar in Glengarry Glen Ross — theatre review](f938341a-0b2d-4406-b916-41b9ae2cfa05.md) · *ft*
+- [Kim Sung-joo, the business maverick who built a fashion empire on a backpack](2c91f33e-fca5-42ca-b231-17219b4385c7.md) · *ft*
+- [Apple turns to India to help ease Trump’s China tariffs](5c4b2bc9-f0ac-46f3-a93b-cfa6273428f9.md) · *technology*
 - [UK taxpayers warned to be diligent over savings interest or face fines](0379a6ae-7cbf-49a3-836e-7dc00717b2e5.md) · *ft*
+- [What the ancients can teach us about success at work](ced8a615-df99-426d-9ef7-afe5c216d2c8.md) · *ft*
 - [Will the Fed intervene in disorderly markets?](69f2e66a-bf73-496b-a8c8-ff0b70593118.md) · *ft*
 - [Brent crude dips below $60 per barrel for first time in 4 years](c10544d9-866e-4d28-9e60-842c019cb9ff.md) · *markets*
 - [How Britain misuses its fiscal watchdog](56e13ac8-55c1-460e-b920-4455e82061e6.md) · *ft-view*
+- [UK and India rush to secure trade deal after Trump tariffs](64206e64-c934-4f3f-8b3d-899dd0ba4bcc.md) · *ft*
 - [Bitcoin stabilises as hopes rise Trump tariffs will renew interest in crypto](0d6e714b-30a9-4958-8fcb-588fde4e16ed.md) · *markets*
 - [Trump administration threatens to end consultancy contracts after ‘insulting’ proposals](a92d94be-6266-424a-abd1-c17535041d70.md) · *ft*
+- [Government offers to buy coal for British Steel as negotiations continue](1e823617-7910-4f4e-91ad-1e27c418786a.md) · *markets*
+- [Ex-Russian politician found guilty in UK sanctions and money-laundering trial](9efba5fe-5676-4a6a-b04d-9aa831bd7941.md) · *ft*
 - [Global stocks soar as Donald Trump backs down from trade war](82e5a5c0-3e7b-419d-92f9-7b84475af2c9.md) · *equities*
 - [Ratcliffe’s Ineos withdraws from America’s Cup yacht race](92c2fcf1-5e92-4346-a9a6-a592cdac2988.md) · *ft*
+- [Ukraine says more than 150 Chinese nationals fighting for Russia](bfa01f8a-c1f5-4b90-a73e-8b4c530828c0.md) · *ft*
 - [Markets calling off America’s Greatest Depression](51cd9673-d808-43de-a0e0-de8131912fe2.md) · *alphaville*
 - [March minutes reveal Fed’s growing stagflation concerns](7b9b7a13-53b4-4d14-8635-b8b372ff1c32.md) · *ft*
 - [An apology to the bond vigilantes](905ca7f1-837c-49c7-ac2b-daef1e1309b4.md) · *alphaville*
 - [FirstFT: Global markets rally after Trump pauses tariffs for most countries](b192bb50-74a5-4a8c-91d5-93fadb516a27.md) · *gillian-tett*
+- [Why did Donald Trump buckle?](eecc0a2a-6544-4658-900c-e7996e049d36.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](00193e78-19f6-46ca-95bd-20d421f5eb7c.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](005cc7bf-d114-4691-aecc-c3d3bfcb0d82.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](1001daee-9e40-4748-895a-de4e33939727.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](107c14c1-099f-4f25-8112-b71c95a313d7.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](1b07b5f5-9091-4503-ab32-84e0ebd5ec98.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](1b8b95ba-7a57-4d2d-b339-c40af7627bf3.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](1c2f52c6-7d68-408d-84b4-80c711980468.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](21a5a9d7-014c-4b7e-a769-54e52a40388c.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](2a017f31-f7a5-482a-aa42-dac8817aee58.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](2fa62de3-d44e-4f86-8bd5-ddcfc95f4a2e.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](3041c8de-c5dc-4ed8-8496-62a72ce3848d.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](38128ed5-3db8-4fb7-a6db-947a3854699e.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](3c27a764-187b-4a99-8e1b-03abb4cf3159.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](3f38dc53-7eb7-42ac-8375-a7bd1a5c4a42.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](49ce8668-9ca7-41a8-b138-c74ed876e60d.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](4ab63273-b5e7-45a5-9a58-93b81e492187.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](4badcccd-e916-4436-9638-53fac63c5b9b.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](550e4f30-bbc5-4856-bcee-02f0578d800c.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](5686940a-cbf1-4d83-886b-f99a0f4e051a.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](65679aff-3035-4fc5-847d-90d2f12d6425.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](65761874-10a5-42fc-8cd8-f9e925ad3b0b.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](68d4e0d7-257b-43c1-aa9c-9cef319eafbf.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](79822ec1-55c1-45cb-8b34-3ca291016daf.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](815184a9-b4fd-488f-a0bf-4893271c069f.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](81561e54-6704-4dc5-80bb-cf17f2fe9133.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](83db5d44-89c6-4f09-a13b-037776a147b9.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](84422f71-8ff8-49ca-b286-9280e939aa00.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](8daefc07-4475-41ae-a443-7711252a8354.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](94039965-1c01-4bf4-a477-9a5da573e2a0.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](962704e3-5b66-4293-b381-6664270a9354.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](9b31d9e8-e8f4-47fd-8a65-0067adf21f50.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](a1e1faf4-634a-4984-ac81-ca77bc7d4eb9.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](a25b5fa6-cb6a-4de5-a5f4-7b4eeaad3320.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](a7702e73-971f-47c6-b08d-e44328126639.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](a90ea7d1-ae57-4881-94fe-e6ddb5b0ea5f.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](be6de4e5-e878-4588-879e-69ddb62d9575.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](c041ff1b-e7de-477f-b1a3-400b1aa15ba0.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](c55de341-cd08-4f2f-8222-bf8347005b8b.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](c741682d-89a7-4b51-a76e-d373dd579ca8.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](c76c8c72-4c63-4f44-bb8a-b7ff6e1a76c8.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](c978feac-a771-42e0-892e-45c005bd9f4d.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](d02b38c6-2961-49cf-b61d-06b3d90dec08.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](d0a269e8-e01c-431a-b361-10fb1b076d2f.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](d171eeee-ed9a-45af-9bc2-35f55ec65518.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](d215cf29-8b66-4452-a47b-90e77793b4de.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](d33efbbf-1d4d-42b7-bc6f-6434dcbf6af7.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](da0e98a6-d715-447e-b055-8d8bb63224b0.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](da3ecf52-c1e3-41b3-8cc5-14859dede191.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](e308c1fe-5490-433f-a2ae-605fdf8cb4e5.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](eea9c33a-fed0-4ec6-bf6a-32381fdcba29.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](efcd7753-d932-4e00-905b-cd1fad602af0.md) · *ft*
 - [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](f0a85d73-7c2c-4d57-a406-bdbf311cb710.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](f26fb967-9e3e-407c-978a-50fb6988e446.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](f60ad9d5-501a-4b14-866b-b4177b8fd662.md) · *ft*
+- [Trump tariffs day 7 as it happened: US stocks and dollar tumble as Trump fails to soothe economic fears](f8ba00fc-816d-487a-8b45-31cf36c1114b.md) · *ft*
+- [FT Crossword: Number 18,022](7c8991d3-c6d2-4d63-8281-bb1aa4191767.md) · *ft*
+- [Ecommerce start-up Meesho taps India’s second cities](5be19f29-57ec-4409-9618-50c4a32a837f.md) · *ft*
+- [South Korea’s Poen leads the charge on reviving EV batteries](7eedc4de-2762-41dc-a2ac-63669c135d06.md) · *ft*
 - [Eyes on the road convince drivers to hang up the phone](236e2c06-a3e1-4ac8-b99c-714df1ab771e.md) · *technology*
 - [Asia-Pacific start-ups make progress in stormy weather](d15a5b08-dd5a-417e-826f-b68796623bb5.md) · *ft*
+- [Collaboration not disruption is key to start-up success in Asia, say academics](32b74614-fcdd-44f7-a686-51be7638a1e1.md) · *technology*
+- [Philippines looks beyond call centres to higher-value outsourcing](c9c5234e-ea03-48f8-a990-4dd8279c7a40.md) · *ft*
 - [Baker Tilly in talks to buy US rival as accounting dealmaking heats up](491d371b-3d0a-49c8-b90e-e53f29862c5c.md) · *ft*

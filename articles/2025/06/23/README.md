@@ -1,14 +1,144 @@
 # 2025-06-23
 
-10 articles · [June 2025](../README.md)
+140 articles · [June 2025](../README.md)
 
+- [Correction: US EB-5 visa scheme](93d105a4-7726-4522-bff2-f1059fd5f30f.md) · *ft*
+- [Letter: Why software developers hate the vibe coding trend](cc74a851-7ecb-4dec-83e3-4829dd9fdf46.md) · *ft*
+- [Letter: Here’s the best way to shut down the online ticket touts](3a59f458-5bde-48f3-be14-858450468b0f.md) · *ft*
+- [Letter: Shades of Brecht](236ddda9-99df-47b7-870a-cbd1868c861e.md) · *ft*
+- [Letter: Bering Strait is a ‘commons’ we should all benefit from](ea806914-dd39-4c11-bda2-f87b20e6966b.md) · *ft*
+- [Letter: US risk premium puts it in the ranks of the less stable nations](2d3ba625-9f08-4eec-bd6e-9beb4b416f52.md) · *ft*
+- [US semiconductor maker Wolfspeed to file for bankruptcy](6a7f6d02-cead-422f-babc-436f524c423c.md) · *markets* (technology)
+- [Why the serial CEO has fallen out of fashion](7bb87f99-882e-477d-90a7-31b16a9aef07.md) · *ft*
+- [AI is the answer, whatever the question](50f2c741-54b1-42a5-966b-edbc15d7e0b0.md) · *technology*
+- [Custom-made jewels to celebrate your pet](7907e8a4-ae9b-482b-9675-341fec41f4cc.md) · *ft*
+- [Technology opens the door to pro-level tennis guidance](5d5c85c6-3e78-488b-b39c-36abc8b00ad9.md) · *technology*
+- [A $20,000 credit card bill and no avocado: life as the world’s 150th-ranked tennis player](4a7bf11a-8d5d-471b-9d6e-86a07472fe75.md) · *ft*
+- [The new generations reawakening dormant family brands](3a8e1ae8-28f5-43ff-811a-85aea6abd134.md) · *ft*
+- [Naomi Osaka’s comeback exposes uneven playing field](18f7121e-a606-450b-84f8-30b944b68047.md) · *ft*
+- [The rise of nail accessories](27226d3f-b6b7-49a9-96f1-c8581e0735e3.md) · *ft*
+- [Tennis recruits TikTok as it chases the next wave of fans](652a7746-dd2e-465f-9a45-a9c17abc4166.md) · *technology*
+- [Tiffany is investing ‘hundreds of millions’ in high jewellery, says CEO](58870f92-b46f-4dec-88a7-9de22dbd4711.md) · *ft*
+- [Remaking my mother’s ring](334ad4e9-1295-45e3-9069-04eebfad924d.md) · *ft*
+- [Anyone for tennis? An insider guide to London’s new wave of social clubs](73d9d5ba-f635-4cf7-a00e-318464e02f0e.md) · *ft*
+- [How to wear a brooch with aplomb](08976781-218e-4f0c-a43c-8f37490cffb9.md) · *ft*
+- [Boho goes luxe](423b150e-09ec-459c-acf9-f1a8758e7026.md) · *ft*
+- [The Art of Fashion: the Jewellery issue 2025](f4e87a20-9ce0-48fc-aa31-d3b85ba12371.md) · *ft*
+- [Padel’s Hexagon Cup aims to turn players into fans](c1db6ddd-c3a1-4744-b1d3-be7f7d3c63b9.md) · *ft*
+- [Tennis players battle status quo in off court power play](0a4475fc-1e2a-4b72-8a69-bf65acbfb9d6.md) · *ft*
+- [Grassroots tennis takes off in Saudi Arabia](52095a6d-54ac-4904-a383-3d6b9b9a61a6.md) · *ft*
+- [Jewellery heads to the kindergarten](1af4390b-8247-4069-a2c5-f58b1fa9a879.md) · *ft*
+- [Donald Trump’s drug plan risks higher medicine prices in Europe](366dde70-782b-4afd-9248-93e0a765cfa2.md) · *ft*
+- [Hot property: five homes close to Glasgow](c9f92186-5d83-4506-b331-8d8aacbadc45.md) · *ft*
+- [Australian miners and smelters call for state aid during energy transition](d8931827-a238-4d84-92c5-5051e56548ac.md) · *ft*
+- [Julia Margaret Cameron in New York: ethereal beauty and bushy beards — review](9121761c-37b7-4b1c-a5e6-26065772cdc7.md) · *ft*
+- [Revolut chief in line for Musk-style payday at $150bn valuation](c93e33ad-450d-446f-b9c5-e877e3b07b25.md) · *markets* (technology)
+- [What happens to Nato if the US steps back?](548af6fa-0c4c-40d0-8048-31675f4a6f31.md) · *ft*
+- [Easy Money: The Charles Ponzi Story delves into the man behind the scam — podcast review](c41b4517-3ece-4f86-a554-560c7fc85ba5.md) · *ft*
+- [EU should use trade deals to send back migrants, says Belgian minister](fe0c0920-3eed-4ff2-8cf3-97f518d6f7b5.md) · *ft*
+- [Five devilishly good debuts — our pick of first novels](7c36289a-34db-4d47-9385-cdb8027b413f.md) · *ft*
+- [F1 film review — Brad Pitt’s charisma fuels roaringly good tale of clashing racers and egos](36ef9771-d4ff-4b8e-9135-a7ab235d5753.md) · *ft*
+- [UK lobbies South Korea to switch to Rolls-Royce for new fighter jet programme](6c6fc60f-2b60-41b0-9f73-64e7423f9096.md) · *ft*
+- [Lloyds Banking Group moves £6bn pension fund in house](34ec0882-131e-4674-a136-5bfcd1956188.md) · *markets*
 - [The copyright war between the AI industry and creatives](76248d16-a740-4fcb-aae3-45675b08b5ac.md) · *martin-wolf*
+- [Where is Iran’s uranium? Search continues for 400kg stockpile](12a864cc-eeb8-4725-aed8-5ddff9ac588e.md) · *ft*
+- [The Florida phone network behind Trump Mobile’s ‘Made in America’ ambitions](8b58f16e-fafa-4cfe-a5dc-353fe39f87c7.md) · *technology*
+- [Tariffs on household goods bring home costs of Trump’s trade wars](d6d3f14a-a240-404d-a5a9-a6b045186892.md) · *ft*
+- [Campaigners launch legal challenge to Thames Water reservoir plan](cea81321-263c-46c9-aaec-90c3273690ce.md) · *ft*
+- [Trump and Tehran can still make a deal](d9c28c8a-a2e2-46f8-9213-9f4211372340.md) · *ft*
+- [Transcript: The US targets Iran’s nuclear programme](883ace5b-6e76-4876-bb51-7e1d0c25b582.md) · *ft*
+- [Starbucks barista union recruitment collides with company hiring spree](89218b42-630e-4e8e-9720-b6b680c2022e.md) · *ft*
+- [Industry bids ‘good riddance’ to SEC rules](8e0e3d0c-2c57-4485-8608-d0fc12e84c0d.md) · *markets*
+- [Japan’s ruling party suffers record low result in Tokyo poll](55a56792-93d9-4ba7-a6ed-5038039c0590.md) · *ft*
 - [The US, Iran and markets](a1dbb87b-b9fc-48a5-8adf-a425fc369316.md) · *unhedged*
 - [FTAV’s further reading](e0dce3dd-bd8b-4fe9-af5d-d6c7e10c719e.md) · *alphaville*
+- [Keir Starmer’s balancing act on Iran risks political pain at home](e5ba1695-87ec-4c2a-a005-2b5b6ffb867f.md) · *ft*
+- [Vanguard cuts fund fees as competition in Europe heats up](8663fe2e-b6bb-4b64-9456-5aa53438932e.md) · *markets*
+- [Advent agrees £4.4bn takeover of London-listed Spectris](1fa72a9a-e229-4f18-8de3-c34b1abefd2f.md) · *markets*
 - [The rise of ‘pre-plan’ venture capital](1b1e650b-6a0f-4a03-9650-ab0d0bfac79a.md) · *alphaville*
+- [The 10 most entertaining terraces in London](5cca00e3-e42d-4c75-898d-4ed7aa7cf161.md) · *ft*
+- [Real success for Trump in Iran will require de-escalation](a00fe4f2-af6b-483d-aa16-d09956699e01.md) · *ft*
+- [‘ESD’: an investor framework for an era of upheaval](467a4dfa-c240-4d66-94cf-8922d33421e7.md) · *markets* (martin-wolf)
+- [UK output price inflation hits 4-year low, survey shows](1c25576c-4ed8-492c-9943-e5307d55f0bb.md) · *ft*
+- [US billionaire Woody Johnson to buy stake in Crystal Palace](59f7786a-883f-4241-be2c-a3beddb6fc51.md) · *ft*
+- [Apple locked in last-minute App Store negotiations to avoid Brussels fines](b5d51870-e864-4aa5-b998-c0d2994a7e27.md) · *technology*
+- [Governments aren’t hearing the calls for aid](8e5ff62e-9826-491d-8242-a4aadeb8deea.md) · *ft*
 - [The King of Spacs is back](e859c75e-26b0-41a3-a278-8c649178ec77.md) · *alphaville*
+- [Aldeburgh Festival is at its varied best in BBC Symphony Orchestra concert — review](ccfa7e25-650b-4efa-99e0-3808873b61c2.md) · *ft*
+- [Germany floats return to conscription if volunteer plan fails](d26c8ed8-8c1e-45a4-a9b2-68fc538ce96a.md) · *ft*
 - [And the FTAV charts quiz winner is…](5636ebf1-0fc1-4bd8-82bb-4b93ab0ce1fd.md) · *alphaville*
+- [National investigation launched into maternity care in England](5faa1ddc-ccc3-40e9-b10c-73e45034858b.md) · *ft*
+- [Oman to be first Arab state in the Gulf to levy personal income tax](5bb7e127-f4d1-4f7a-83d2-2925452d9656.md) · *ft*
+- [Military briefing: will Iran start a new ‘tanker war’?](f452a247-7ff5-4337-9725-b36d976577cc.md) · *markets*
+- [Trump vs Maga](9f5521c4-07f2-4a60-96e5-d9fe55f02e9d.md) · *ft*
 - [A road map to rebalance the Nato alliance](5c2641dd-8fb5-4f83-b87c-73873963e676.md) · *ft-view*
+- [Half a century on, the English chess explosion is a fading memory](424fc772-1b3a-4b03-b3b3-85ab2abb01fc.md) · *ft*
+- [Iranian paramilitaries go on the hunt for Mossad agents](f36f7ea3-04a5-4639-a603-4d351ba00f50.md) · *ft*
+- [F1 owner Liberty Media targets US growth with MotoGP](12f49b54-b269-4e99-a301-9eaf3a11bef2.md) · *ft*
 - [Defence tech spies an opportunity in global crisis](36a6e200-27a3-412b-82cb-f36f62022a8a.md) · *lex*
 - [Amid Iran market risks, watch gas as well as oil](cb714ec6-1194-4687-8e15-d17c7a8cd2ca.md) · *lex*
+- [Cobalt price jumps as DR Congo extends export ban](1ee5d964-7cb4-46c4-9f0f-f74220e62f75.md) · *markets*
+- [Wall Street should heed the signal from Mamdani’s mayoral race](b3a10c9a-1a06-4123-ac5f-f31f0c0b745d.md) · *ft*
+- [The Ministry of Lesbian Affairs theatre review — a heartwarming musical comedy](008642fa-c679-40bd-9198-8c9748546fdb.md) · *ft*
+- [Novo Nordisk ends Hims & Hers tie-up over copycat Wegovy drugs](c538810a-ef4f-4191-8263-b7ba74388d8b.md) · *ft*
+- [Oil majors pull staff from Iraq amid fears of retaliation by Iran](974d24d6-fc95-4d3e-8a49-96a18b522870.md) · *markets*
+- [Israel strikes notorious Tehran prison as attacks on Iran intensify](1a209166-3ca4-4aab-8e3c-eac046640d02.md) · *ft*
+- [UK takeover scrutiny to be relaxed as part of industrial strategy](059b4bb1-0258-4536-9bbe-e2353c511772.md) · *ft*
+- [Al Udeid: Iran attacks nerve centre of US air power in Gulf](a47ddb98-9b35-48ae-b5d7-f62ecd3433e4.md) · *ft*
+- [Oil prices pare losses as ceasefire threatened](78f549b8-25ac-4378-a129-da09576c6be9.md) · *markets*
 - [Novo sends Hims packing](9f427301-1b1a-4a36-8c32-d5c25de92541.md) · *alphaville*
+- [Donald Trump claims Israel and Iran have agreed ceasefire](67207725-da79-4c3b-9ced-0479adb0da06.md) · *ft*
+- [IBM Consulting hires EY veteran Andy Baldwin](8b3b6fb9-acc8-40c1-a0d7-b155fb567b35.md) · *ft*
+- [Starmer vows to press on with welfare cuts despite Labour rebellion](ad8bd795-fe75-47ca-804e-ce6410f997d7.md) · *ft*
+- [Germany to boost defence spending at faster rate than France or UK](93926820-c7ad-4233-b389-2240ee406239.md) · *ft*
+- [UK defence funding will hit 5% of GDP by 2035, Starmer to tell Nato summit](45151f18-3f77-41d7-beed-797028ff18e9.md) · *ft*
+- [FirstFT: Iran has violated ceasefire, says Israel](f45b33fd-0c3f-4464-b0de-48d0cbb301b1.md) · *martin-wolf*
+- [US House of Representatives bans WhatsApp on government devices](95e21b39-08af-47cc-8a9c-5e4f34508003.md) · *technology*
+- [Letter: Remittance crackdown would hit after-tax income](bd0e2dcf-e1b4-4ddb-9e34-55a0dd095b3e.md) · *ft*
+- [FT Crossword: Number 18,089](27170ce3-d82b-4f36-b623-bcd37398bae5.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](08992b5b-4fc8-4d07-bdb5-0d943b5ddb33.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](1103ec66-80a6-4fb1-bea8-24eb89370b97.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](11ce4823-2490-47aa-b3ff-870392bf2041.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](175dbb07-f3d2-4631-b7bd-e56617a47f31.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](2358cf83-1970-41cf-9845-5152e05e29c3.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](2b2c0c1c-8883-4c40-a9b4-858d03a46d0e.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](2fb2293c-f462-4455-94f3-defaf549fbef.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](50806f12-6b51-420e-98d6-dc9ff59a34ed.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](605be7ec-fede-45f3-a505-21893dc69d2e.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](64705f37-ab98-4c0a-b327-02c287e63347.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](654a32f9-75f9-4250-b4c3-16944da487c1.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](6c83233b-2b55-4eea-8c94-1d5aa4b895f8.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](6d85684b-e822-4859-9ae8-ab2970437552.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](6dd5ac05-ec98-4790-a554-68be20f8094b.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](6f0daa76-be3c-48cf-97e2-10159fecbdf3.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](7905735c-a42b-4033-a8d5-17443de12ae8.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](8a2a874c-d537-4f50-94e0-cc6197867aeb.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](95803a8d-9927-449d-9467-95eb0061dbe9.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](9596cb53-6727-4315-b5c1-52106e768343.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](9c0481a2-faff-47f7-ad90-25977156237c.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](9c146ae4-43ea-46e1-ad6f-fb175665d43f.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](a2877af7-281d-437d-a94e-a50d006412ce.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](a44ba84e-aa0f-4ed0-873b-1d3ebac399c7.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](a47d3c0e-6539-4fdc-8a45-cca6e93ff08d.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](a584f82d-29cc-4b8e-9d3c-07c13b20e0eb.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](a86857d4-b964-410d-8f02-860f0e6977af.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](a9f54928-a071-4e7d-8fc5-2ad3c9651da6.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](aa5ca1fe-5eb0-4cbe-9536-0fe5522eadf3.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](af887607-09cc-4840-85f4-02b85b6c7979.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](b21b72cf-271f-4e7a-9a5d-863bedba9eb3.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](b51ce406-3ef6-4de5-b20e-cdae57b3a501.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](b7447c86-7b75-4e21-b52b-2e08c0b7cf27.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](b772f812-a317-4104-afea-571137fcd311.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](b7e4eb70-bdd2-405c-bc17-8b6b12abeb9d.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](b86f17a9-aeea-4436-a7cc-8c31f5a93639.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](beee594a-387c-4d5e-a13e-fc2dde6b0e4d.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](c5c92cde-a113-4b5c-b8bd-6f92d5526bad.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](cccca4f8-3c39-4209-9a0b-ebf6fa47ad32.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](ccff30ce-9abe-4a38-acfd-fc36503ce3eb.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](d771ee07-ec20-4c78-9a34-c0cbb30321e1.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](ddbd7462-56a9-47db-9897-437cbd45a49a.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](e4dcff40-4dcf-4c02-ba05-acf21518dcc5.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](e9f63f8f-a96e-4266-b087-c6a3424b214d.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](eddd99f2-2041-466d-a3f4-d465b4b3b3b9.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](f44016f4-25b7-4f3f-9bb2-613e5a6d9e5e.md) · *ft*
+- [Letter: Battle of Maga acolytes goes beyond good and evil](9415b24a-2935-4d70-9281-5b13d2110308.md) · *ft*

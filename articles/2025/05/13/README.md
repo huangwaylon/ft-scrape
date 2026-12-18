@@ -1,23 +1,30 @@
 # 2025-05-13
 
-84 articles · [May 2025](../README.md)
+109 articles · [May 2025](../README.md)
 
 - [Letter: The ‘tell’ was the patch on Buzz Aldrin’s spacesuit](ccda45ca-8c30-4c0a-9a21-3a69737d6292.md) · *ft*
 - [Trump climbs down as US-China tariffs slashed](db121f92-e530-4e75-8d98-677b2417d105.md) · *ft*
 - [Letter: A pontiff with grasp of art’s role in the human condition](23cabf1e-84ab-40f0-9527-f45a562de13f.md) · *ft*
 - [Letter: An arcane but serious risk to bank computer systems](f4e5647f-a14d-4df6-922d-cbfbef2ef223.md) · *ft*
 - [Letter: Locking Thiam out of the Ivorian election risks fresh instability](e625287c-f3d9-4507-9490-791f9cc04b8d.md) · *ft*
+- [India’s Yes Bank gets a Japanese lifeline](57bcc980-5503-4648-a2cf-0da7bb3b8c4e.md) · *ft*
 - [How India and Pakistan pulled back from brink of war](8908334e-b7dd-4860-8394-571520081e49.md) · *ft*
 - [Transcript: A sigh of relief on US-China tariffs](27ef6026-bf3e-4819-9097-4af37d86834e.md) · *ft*
+- [Future weapons: Tomorrow’s technology](3477aed9-0324-499b-8c9e-8002788fe238.md) · *technology*
 - [A sigh of relief on US-China tariffs](b187f223-a7e1-4456-85b6-82c1fb56acec.md) · *ft*
+- [Gertrude Stein by Francesca Wade — filling in the once-taboo blanks](e6dfa23e-a94f-484c-a220-47fa5ffd0907.md) · *ft*
 - [Italian train operator calls for European co-operation to create cross-border ‘metro service’](faacc34a-d579-4282-8779-aec41213c5b6.md) · *ft*
+- [Macquarie asked Ares to take full writedown on Southern Water debt](e87d3b98-6cef-4416-a03c-c462421ed558.md) · *markets*
 - [Kim Kardashian testifies about trauma of being robbed in Paris](c67d0daf-e6d0-475d-8023-13bcb64ecc36.md) · *ft*
 - [Surge in Chinese listings drives boom for US small-cap IPO market](bed8b6d5-8ed8-4bd6-8cd9-e61f2e740644.md) · *equities*
 - [Energy groups scrap Texas-backed projects as costs rise](19a52438-b529-43a8-9a83-b2d680f3d7e3.md) · *markets*
+- [UK clinics band together on geriatric care to ease strain](21f68bf3-c56e-4910-9e94-7cd3cd707519.md) · *ft*
 - [Why Trump’s Ukraine resources deal won’t show results for a decade](cccc103e-d07d-45f7-aa47-c0e34043a024.md) · *ft*
 - [Hot property: five homes in and around Vancouver](12b067ba-010a-4ea1-acae-e9d8b61ef99a.md) · *ft*
+- [Arc tries fresh solution to youth mental health crisis](58f3d9e4-a159-4d1f-98ff-33c5bf8fda5a.md) · *ft*
 - [Hilma af Klint at MoMA — artist who blended botany and mystery](2b2c863f-9448-4a9c-8f16-c84b43ab276a.md) · *ft*
 - [Hong Kong crypto investor Animoca plans US listing as Trump lures more groups](cebe6fb8-4aff-406e-8ece-ad131306f858.md) · *markets* (technology)
+- [Powering Britain: radical plan to shake up electricity market faces crunch time](36b383c8-bc82-4687-bee5-34d8a118bf0b.md) · *ft*
 - [Spain investigates cyber weaknesses in blackout probe](a24e6e3c-cf9f-4093-833b-6e7492e7e7f0.md) · *technology*
 - [EU readies capital controls and tariffs to safeguard Russia sanctions](7f7687da-b31a-4c64-a446-221c4a756a05.md) · *ft*
 - [Is Turkey’s four-decade Kurdish insurgency coming to an end?](8af336ea-d3c2-4855-b36a-7e26837a20aa.md) · *ft*
@@ -25,6 +32,8 @@
 - [The great HTSI guide to luggage](35a987f2-1c80-471e-85c0-eab5071dd4e8.md) · *ft*
 - [Health researchers warn of setbacks as they navigate ‘fog’ of US funding cuts](5059e21e-8f7a-4e33-b0d4-e26da07cac6e.md) · *ft*
 - [How long can Europe’s EV sales comeback last?](1525d7a1-d242-4010-9a33-90f599cddbe9.md) · *ft*
+- [AI generated advice eases long waits for surgery](37b79af4-116f-46e5-9bbd-b814aa4c95af.md) · *ft*
+- [Romanians face stark choice in presidential poll, says centrist candidate](160dd559-1eb1-4d4c-8917-ba775171d5f2.md) · *ft*
 - [US groups raced to stockpile pharmaceuticals ahead of tariffs](bcf501c7-9c7f-40ed-8da2-be6fb769a106.md) · *ft*
 - [Can Europe finally fix its capital markets?](e23117c0-3fe6-4b89-b1fc-c99f49976dc0.md) · *markets*
 - [The minimum wage is now coming for white-collar work](5f6972fb-0a71-4a63-b1fd-030ceafd0112.md) · *ft*
@@ -32,26 +41,37 @@
 - [Trump goes Gulf: deals, dynasties and a jumbo jet](e034f11f-f6b8-4fef-93d8-1d57447a4c9b.md) · *markets*
 - [A guide to New York’s running clubs](afa842a9-ed4b-48ff-8c5d-79c92f0886de.md) · *ft*
 - [Trump’s drug price treatment is harsh but justified](bebf2e57-42c9-4223-a317-b47390936724.md) · *lex*
+- [The tax IOU problem lurking in company accounts](9820bc7e-19f2-4e06-a921-0a618c91d64f.md) · *ft*
 - [Donald Trump leans left in bid to revive flagging poll numbers](72c80551-89c4-45eb-bc8d-81b52ff9c97f.md) · *ft*
 - [Stainless steel ‘really beefs up a space’ — and not just in the kitchen](1d887e07-a643-4708-8357-05495898ef04.md) · *ft*
+- [Personalised drug doses move a step closer with genetic testing](87dce12d-9210-45fa-8ca0-995ee17f0aef.md) · *ft*
 - [Investors back start-ups aiding copyright deals to AI groups](dc1225e1-22ce-4d6f-a343-a15bf360bf3c.md) · *technology*
+- [Australia’s Liberal party elects first female leader](4402a3fa-20cf-44d3-b3d0-b1a6ee4c07ad.md) · *ft*
 - [German defence start-up plans underwater drones for naval surveillance](139037c1-23c9-467a-9656-ea6a20128339.md) · *technology*
 - [Why the EU is racing to expand its Russia sanctions in a push for peace](2a781235-ad89-4aaf-a55f-c4863ba060c1.md) · *ft*
 - [Transcript: Future weapons — Tomorrow’s technology](74ffd683-17a9-4b68-87f8-7e753132c055.md) · *ft*
 - [FTAV’s further reading](5c0f44ea-28d1-41df-8ba0-b0eb2f8e8e3c.md) · *alphaville*
 - [De-escalation and the damage done](000618dd-2cc2-46a5-aa27-a356b256c91a.md) · *unhedged*
 - [UK wage growth eases as jobs market weakens](be79b774-eb23-4d69-a76a-b02dd32dbf48.md) · *ft*
+- [UK counterterror police arrest man on suspicion of arson after Keir Starmer fires](ec4cf33f-7291-4b17-8c6a-96f779c72979.md) · *ft*
 - [Bank of Japan’s summary of opinions emphasises high uncertainty](54c8d429-9eb2-41b5-b67a-54ed5d380fcf.md) · *ft*
 - [Nissan to cut 15% of global jobs and almost halve number of plants](62d37b86-70df-4057-8b09-1e689772abf4.md) · *ft*
 - [SoftBank reports surprise $3.5bn profit as telecom valuations improve](17449aab-25ef-4436-b02e-2d0ee43ee86d.md) · *technology*
 - [Berlin bans far-right group ‘Kingdom of Germany’](dfe446b0-54cf-4a90-883c-3f7e6f355e20.md) · *ft*
+- [UK jobs market will keep Bank of England in gradual mode for now](6f15694d-99d2-4112-b7a2-3a6f565688b0.md) · *ft*
+- [EU sought to pause Czech nuclear deal days before EDF won court delay](de4114fb-0f1e-4e42-9d0b-31641fdfafbf.md) · *ft*
+- [Labour’s immigration curbs come with noticeable cost to public realm](ee91cad6-c5f2-4a95-8fee-937e1ec10df6.md) · *ft*
 - [China’s Xi Jinping backs Panama against US over canal](2925f8f3-400e-442a-9702-168dbfebc626.md) · *ft*
 - [Battery maker CATL’s IPO goes against the current](3767c75e-c63a-4fc2-a2b0-17d6acbb690d.md) · *lex*
+- [How will Donald Trump’s plan to cut drug prices work?](831a941e-5c5c-4cdd-af38-2fb70d848881.md) · *ft*
 - [Creditors offer US chipmaker $600mn refinancing to avert bankruptcy](af78bc89-82fe-4db7-be1e-7ec2734e5029.md) · *markets* (technology)
 - [Singapore seeks to rival London and New York with new gold contract](6b63ca67-6951-4013-8f42-581e4a962e85.md) · *markets*
 - [Bayer earnings drop by a third as woes force first German factory closure in 161 years](430fb081-a6e4-44a9-9af4-33e00caf4c51.md) · *ft*
 - [Foreigners snap up $57bn in Japan assets in ‘liberation day’ rush](39c59399-74e6-4495-9d28-06a9bfc4eebc.md) · *equities*
+- [The EU’s mysterious Russian gas plan — and what it means for US LNG exports](6e1e76d2-8813-4f70-8431-e2c1b4bd3440.md) · *markets*
+- [UnitedHealth shares plunge further as chief Andrew Witty steps down](8e584800-415f-4ca1-af2d-1fb03f21cc16.md) · *ft*
 - [Donald Trump’s gargantuan self-dealing](f1cf9453-8fc4-49d5-9781-e117f744c3c7.md) · *ft*
+- [A bad scenario for the UK](8f5d018f-09c4-4ef8-8d04-58b0d6397893.md) · *ft*
 - [Thames Water executives to receive bonuses from £3bn emergency loan](1f6d1583-a931-4eb5-be04-b46c32f70db9.md) · *ft*
 - [Pension funds resist Reeves’ ‘backstop’ plan to force UK investment](78dd3a6f-54f7-4a7d-b41f-318aab7ae5a7.md) · *markets*
 - [US inflation falls to 2.3% in April as tariff effect looms](8ad55c67-e40a-4a9d-ae31-f47a07ad5472.md) · *ft*
@@ -63,6 +83,7 @@
 - [Starmer rejects Enoch Powell parallel after ‘island of strangers’ speech](f9b2cf94-a4f0-4d32-94f2-5fe274f764b2.md) · *ft*
 - [Antony and Cleopatra, Metropolitan Opera review — John Adams finds the tragic heroism that Shakespeare intended](0f948572-d6e2-4201-abc2-020399417475.md) · *ft*
 - [Nayib Bukele — SELL](c9d9396d-352e-4970-9d36-ea76ccc14772.md) · *alphaville*
+- [US targets Britain’s pork, poultry and seafood markets](1a329f0c-c606-4e89-acc1-0207aaffbe52.md) · *ft*
 - [Jaguar Land Rover profits defy vexed rebrand](435117fd-255c-45b6-b112-e6f20e563dc2.md) · *ft*
 - [Donald Trump lauds Saudi Arabia as he unveils AI and defence deals](5302d5d2-d375-4327-905c-7b1ad5173105.md) · *technology*
 - [Rachel Reeves is picking a needless fight over pension mandates](5054509e-0c23-46ae-9339-a37c1277db46.md) · *lex*
@@ -81,8 +102,12 @@
 - [Scottish parliament passes first stage of assisted dying bill](c9542ccf-031e-457d-b753-53610b26fab5.md) · *ft*
 - [Not-so-bad news is the new good news](f632e558-5ecb-4a16-adae-e840eade4ac4.md) · *markets*
 - [China criticises UK trade deal with US](52f7be1c-e708-4b01-b486-7f189a52c842.md) · *ft*
+- [Ministers push to improve draft 10-year plan for NHS in England](2d8c41bd-0c1c-4de0-8721-c2f507aafeba.md) · *ft*
 - [Mobile banking group Chime files for US IPO as markets rebound](baf70950-1803-4d93-914c-8ca8f323a61a.md) · *equities*
+- [Emmanuel Macron open to stationing French nuclear weapons in other European nations](96231d9c-ee48-43b3-9c82-bdc4002b41a5.md) · *ft*
 - [José Mujica, Uruguay’s humble leftist leader, dies at 89](8c6048e2-6fd2-4520-9c80-7f3e7a17d5cd.md) · *ft*
+- [FirstFT: Trump meets Syria president as US looks to normalise relations with Damascus](9f5f05dd-0a86-423d-87a1-6afebab02479.md) · *martin-wolf*
 - [FT Crossword: Number 18,053](fcf4f285-43ac-4238-96cf-ffec829b7be9.md) · *ft*
 - [How China’s Comac could reshape aviation](17870cd0-c15d-4cea-81c3-6a96eee91a9d.md) · *ft*
+- [Insurers win relief on commercial policies from UK regulator](15e97f27-aa48-4a26-b3d5-ba2f72f35bca.md) · *markets*
 - [More than 10,000 civil service jobs to be moved out of London](9b74f92e-3563-4b53-b0d6-4032d384ccc7.md) · *ft*

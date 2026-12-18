@@ -1,7 +1,8 @@
 # 2025-02-12
 
-100 articles · [February 2025](../README.md)
+116 articles · [February 2025](../README.md)
 
+- [Letter: Britain’s inherited EU red lines are entirely imagined](08aff7dc-1963-43da-8bdf-4fd46115ade0.md) · *ft*
 - [Letter: Musk’s acronym soup](1749ca19-7c07-48af-8afc-e9f9d9b3bf2f.md) · *ft*
 - [FT Crossword: Number 17,973](47d47e46-5866-44fe-8fe5-2e589e296c8e.md) · *ft*
 - [Letter: Most Fortune 500 groups are hooked on consultants](799ad7a5-98b0-4b1f-9825-083cdf0f9bee.md) · *ft*
@@ -15,21 +16,27 @@
 - [Letter: WHO must avoid a battleground of diplomatic power struggles](a7dd23bb-106d-483d-9cda-5e19db3bccd6.md) · *ft*
 - [World’s leaders brought together for AI summit](3dcbef75-b120-4be2-b5ac-3a746c89bbd1.md) · *ft*
 - [China’s tech stocks enter bull market after DeepSeek breakthrough](af0636d6-59af-453c-9d75-6f6a3d9f11ce.md) · *equities*
+- [Business schools incubate a generation of ethical entrepreneurs](34184ebc-8ecf-46eb-bfd3-c2a183b5e4ce.md) · *technology*
 - [Can NYSE stay up all night?](08943c15-e892-4f2a-b8e5-de7f81e49806.md) · *equities*
 - [Elon Musk gatecrashes OpenAI restructuring](84ed7a8f-1e46-4b8e-8c3a-2683cd3b2932.md) · *ft*
 - [Could Trump resurrect the idea for US to buy Nokia or Ericsson?](2834381f-7a21-4c51-b45f-b4b9dd38c818.md) · *technology*
 - [FTAV’s further reading](1a191638-d1ff-41b0-b089-bd91be4cf3c4.md) · *alphaville*
 - [UniCredit and Commerzbank face off over Mittelstand](2668979e-5aae-41d9-86f3-31ec2ec615fe.md) · *ft*
+- [Nudge to sludge: why is everyone painting their homes in stagnant pond, leaf mulch and slime?](5e68d1ad-50d8-4520-a824-9001ff1f1afc.md) · *ft*
 - [VC funding in European defence and security tech surges to record $5.2bn](6c21daac-1a07-4fe2-bd32-7237a8285717.md) · *technology*
 - [UK banks to lobby Reeves on hiring top foreign talent](ef57a089-beb2-4506-b911-7f4021fb589b.md) · *ft*
 - [South Africa vows to pursue Israel genocide case despite Trump pressure](c906711f-c6f8-4126-864f-897b1ade1a48.md) · *ft*
 - [Palantir’s exorbitant valuation mixes mystery and mayhem](dd4e334a-adf3-4626-9397-91832affd13a.md) · *lex*
+- [EU weighs temporary gas price cap to counter diverging costs with US](97270930-fe2d-415a-a468-ed5cf838575f.md) · *ft*
+- [Can I cut my tax liabilities by leaving my assets to the nation?](96afd88d-7225-44f1-a0db-6c40449959f0.md) · *ft*
 - [Can lingerie brand Victoria’s Secret win with Gen Z?](cfdc7719-874d-41a6-8def-200ef52d2902.md) · *ft*
 - [The great climate disconnect](2251b8ba-970d-4226-8061-666952653419.md) · *ft*
 - [Perspectives — a gripping murder-mystery in Medici Florence](75c919d7-4013-463a-91ac-e2fae937f9b7.md) · *ft*
+- [India’s crackdown on derivatives frenzy to hit online brokers](0b4a779e-4732-4cac-8249-fac33e727b50.md) · *markets*
 - [Portishead’s ‘reverse Beeching’ railway set to get green light](8c7ba569-79de-4b11-9233-08ed046edea7.md) · *ft*
 - [‘Mussolini’ director Joe Wright: ‘When did anti-fascism become controversial?’](c02c8c7d-1f10-451a-8ee5-9b3e70094098.md) · *ft*
 - [Activist fund takes aim at one of Japan’s biggest pharma groups](5efcaa8c-bd00-44bc-9bd1-7399f9e25610.md) · *ft*
+- [How Vanguard plans to play disruptor again](6f4bc545-62c8-4ed6-9a0c-c6e49cd0406e.md) · *markets*
 - [Markets may be underestimating how much inflation will fall this year](0e632a7b-0962-42ea-803a-c4b59f44b4f9.md) · *ft*
 - [Can an AI art museum enchant the tech bros?](a607bfbf-c8be-405c-9e74-65fef080681f.md) · *technology*
 - [Everyday lessons from Trump’s dealmaking style](b3b0f067-f7d5-444a-9227-890f6bb45c25.md) · *ft*
@@ -44,6 +51,7 @@
 - [Toronto’s top restaurant spin-offs](7b3eaca0-9db8-4adf-9f0f-7012108e1d62.md) · *ft*
 - [Traditional index trackers shunned in January US ETF flows](598901d6-5da4-464f-af9c-9b9b9bbd1023.md) · *markets* (equities)
 - [‘Cost and chaos’: Donald Trump’s metal tariffs sweep across corporate America](1a6105ae-e4e9-47c0-aa99-b2ba8ac7fd89.md) · *markets*
+- [iPhone assembler Foxconn confirms interest in Renault’s Nissan stake](f6a9cfb0-edba-4336-a2c1-e67238c5ccea.md) · *technology*
 - [Could an EU-US deal be struck to avoid a full-blown trade war?](4c5cff61-e70f-484e-9f53-f8bca81255aa.md) · *technology*
 - [Local Government Pension Schemes are heading for an embarrassment of riches](87c321ab-e5ac-4a1d-a637-c1f7befcc1cb.md) · *alphaville* (markets)
 - [Trump trade goes down, gold goes up](fd2ea95b-9533-4eaf-8a02-633aff5a30d8.md) · *unhedged*
@@ -56,17 +64,20 @@
 - [Why UK avoids picking a side in multipolar world](100441ee-fd4e-4241-983b-1183ac90eae8.md) · *ft*
 - [Ukraine launches recruitment drive for young soldiers to fight Russia](f24ee6a1-cf3b-477b-b773-e5af4cf94eaf.md) · *ft*
 - [Saudi Arabia launches ferocious state media attack on Benjamin Netanyahu](be852fec-d1df-4131-9e3f-23b1a0897f5b.md) · *ft*
+- [The EU knows aid is not only a moral duty but a strategic necessity](a729f363-f7f1-4438-b3c1-b1604d7b3847.md) · *ft*
 - [Office attendance is becoming a performance metric](39c51272-6fa8-4406-ad55-5526ee147a48.md) · *ft*
 - [Russian defence spending exceeds all of Europe combined, study finds](93d44b5a-a087-4059-9891-f18c77efca4b.md) · *ft*
 - [How Julie Blum and Sophie Buhai are spearheading an art deco revival](4e3a4e9b-4b43-42d2-b58d-d0a1cd50b4b9.md) · *ft*
 - [Recipe: why chefs love boiled sausages](24a97295-35be-48a8-94fd-e94a6af5c5fe.md) · *ft*
 - [A sovereign debt restructuring furniture review](171582dd-1e96-4ef7-8a3b-47579310c7d2.md) · *alphaville*
 - [Alice Sara Ott plays John Field’s Complete Nocturnes, album review — classical elegance](61273aa8-0445-4ea3-a2c0-0dd09c353c4a.md) · *ft*
+- [Tariffs won’t bring back America’s unipolar moment](14ee75d4-3eab-4457-8001-7988ef66c1cb.md) · *ft*
 - [Brookfield hunts for green energy bargains after Trump sell-off](79bf91a3-5450-46cd-8aff-748c6d40ff44.md) · *ft*
 - [Russian rouble surges after release of US teacher Marc Fogel](06c4529a-7c64-4765-b548-5f976a823015.md) · *markets*
 - [Should we think of Sir John Soane as a Modernist?](2be076d0-e629-41e4-8b82-654a80494fbc.md) · *ft*
 - [Bridge: double finesse fails doubly, but is overcome by simple expert technique](789ca5bd-5682-48de-84b2-5aeb5dda07c0.md) · *ft*
 - [Becoming Led Zeppelin film review — rockumentary sidesteps scandal to honour master-musicianship](052bb4f4-47a7-41d3-99d1-cf75dbcf0d34.md) · *ft*
+- [The Catholic nun (turned pop art maverick) who taught Angelenos how to love](d8260c24-6c3c-4570-bc34-bec502d641ab.md) · *ft*
 - [Abuses lurk deep in fashion supply chain](3fb4043b-19af-4a28-bde6-78d1d7d120eb.md) · *martin-wolf*
 - [SoftBank brings vision and volatility to big tech bets](6112eabc-ae2c-486c-8934-a5bdf665f61c.md) · *lex*
 - [UK trader wins fight against extradition to US on insider trading charges](80b5ab53-ea1c-4048-9f4d-f267cf5e0920.md) · *markets*
@@ -74,6 +85,7 @@
 - [EU ‘completely overshooting’ on green rules, Siemens Energy boss warns](98241f9c-7b98-4267-b073-2a2c57a3a548.md) · *ft*
 - [Prosecutors drop some charges against former Wirecard chief](c95c9c32-0593-4129-a8d9-8a06aa032d1e.md) · *ft*
 - [Keir Starmer summons UK defence chiefs in tussle over spending](fc9d664e-5865-4dd4-b3d5-b18db09c4020.md) · *ft*
+- [Festen review — the cult film gets a sharp, riotous opera treatment](1277a65d-3386-41da-ba33-d34b82dc4a57.md) · *ft*
 - [US inflation unexpectedly increases to 3% in January](311ae397-380b-41ec-a5d7-edd65e2768d5.md) · *ft*
 - [The Forgotten Sense — why do we underestimate the power of smell?](36314dec-056d-4a86-b882-1b44f3513ff3.md) · *ft*
 - [Return to pre-2014 Ukraine borders ‘unrealistic’, says US defence secretary](8561c634-82c1-45b8-816c-4f23ba033bdd.md) · *ft*
@@ -81,6 +93,7 @@
 - [US CPI rises, reinforcing Fed’s delayed approach](89b99e84-a070-4cf0-becb-29fc2df731f0.md) · *ft*
 - [How much is Weinstein’s UK investment trust salvo costing Saba?](16ed3d1e-c5d7-461d-9b6b-bdc3671dd61a.md) · *alphaville*
 - [Far-right AfD is ‘future’ of Germany, says Hungary’s Viktor Orbán](e3d984a1-dae2-4c3f-b3b9-ffec0345b8f2.md) · *ft*
+- [MI5 admits giving ‘incorrect information’ to court over agent](30d966ec-16fb-416f-8556-bc297f45a78a.md) · *ft*
 - [EU to switch to single-day settlement of stock and bond trades in 2027](0d977872-f26c-4c13-aeb6-54c670066c33.md) · *equities*
 - [Tory MP’s killer released from UK anti-terror scheme too early, review finds](45978b38-eab2-404c-843c-4320e03596b1.md) · *ft*
 - [Investors rush to protect against Wall Street ‘volatility spikes’](2f4b4acb-29be-4747-97f4-a831cef94d7e.md) · *equities*
@@ -88,6 +101,7 @@
 - [US to release Russian in exchange for freed American teacher Marc Fogel](aa7bc154-7cd8-451d-9a78-033c94406528.md) · *markets*
 - [Oklou: Choke Enough album review — hyperpop gets the grown-up treatment](e382a2ac-8c93-46f8-bad0-576716a2e727.md) · *ft*
 - [Churchill in Moscow review — Roger Allam stars in a timely reflection on realpolitik](ceafd929-960b-41cf-a9ce-96b76135c548.md) · *ft*
+- [How fun is your fleece?](8d860eaa-8bbd-4c01-a097-f644c3cf098a.md) · *ft*
 - [Why Argentina is back in love with the peso — for now](f934c756-a0d1-4f27-a794-2deed5064ad2.md) · *markets*
 - [Donald Trump says US and Russia to start talks on Ukraine war ‘immediately’](1b5dde3b-ab6b-4b93-8a1b-6c3a40bb690c.md) · *ft*
 - [Will nostalgia win over skittish shoppers?](48a82b88-2a76-414d-ad75-30641c944026.md) · *ft*
@@ -97,8 +111,10 @@
 - [Chevron to slash up to a fifth of its workforce](c48133f7-bb68-40ef-8094-0dba3744789b.md) · *markets*
 - [Treasury fears UK watchdog will give it little credit for pro-growth reforms](e3517ec3-7edf-4c82-a000-f12bc4fe5e7e.md) · *ft*
 - [Sudan says it has agreed deal for Russian naval base](78359f17-3aec-4e47-8c0f-29352781b109.md) · *ft*
+- [NYSE to relocate 143-year-old Chicago stock exchange to Texas](dd621c8c-ad20-4092-bfac-fcdf497ef143.md) · *ft*
 - [The new AI arms race](8daa9dd3-3ced-47b2-ad42-df5eb50fd062.md) · *ft-view*
 - [‘No signs of slowing’: US egg prices soar as avian flu rips across farms](6badcd10-c9b6-4067-8943-7199ad332cbb.md) · *markets*
 - [Illinois politician Mike Madigan found guilty of bribery and wire fraud](de95c897-5cd6-40da-aec0-9e281c476e8f.md) · *ft*
 - [FirstFT: Trump to meet Putin for Ukraine talks in Saudi Arabia](c4465036-f446-430e-962c-03f6b7097e54.md) · *ft*
+- [More than 100 sites across England bid to become ‘new towns’](1b970f2d-d23e-465c-9e30-e2d9fd2d79a8.md) · *ft*
 - [Wall Street nears sale of $3bn of debt tied to Elon Musk’s Twitter buyout](653bffa3-8c0a-473a-95de-56214b1fbe8c.md) · *technology*

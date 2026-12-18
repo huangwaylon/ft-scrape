@@ -1,12 +1,14 @@
 # 2025-03-11
 
-88 articles · [March 2025](../README.md)
+106 articles · [March 2025](../README.md)
 
 - [Letter: Data shows climate change is financially material](a0bef8fd-4b82-4b87-8442-39b8248f820f.md) · *ft*
 - [FT Crossword: Number 17,996](fc8c1b9f-3f5d-4e69-8130-f81feb602ec8.md) · *ft*
 - [UK retail sales rise ‘modestly’ as consumers remain cautious](cbf4822a-441e-485c-8c49-89baf81d44a2.md) · *ft*
 - [Letter: This is one stock market that looks overvalued](74d77fb4-4d61-4559-aa8f-4d27988e77f0.md) · *ft*
+- [Letter: True scale of car finance complaints is unknown](a1db950f-7e49-4e83-9457-4bfbfd2c0687.md) · *ft*
 - [Letter: Campaign to highlight engineering as a career starts to pay off](5e6f41c0-58e0-458a-8020-113ed2045142.md) · *ft*
+- [Coming soon: Lower GST rates in India](5ea26dff-4e38-4f2f-88e5-6a021de0862c.md) · *ft*
 - [‘Whatever you charge, I’m charging’: Donald Trump forces India’s hand on tariffs](32bdf017-5320-4c9d-93b5-e65101d95335.md) · *ft*
 - [China’s delivery platforms compete to offer better worker benefits](adbb72bf-3538-4e5b-845e-fecdb1881658.md) · *technology*
 - [Arrest of Columbia Palestine activist is ‘first of many’, Donald Trump says](0081e691-4b62-4748-b0bf-3be528cc76a2.md) · *ft*
@@ -19,6 +21,7 @@
 - [Investment Clinic: I'm 67 - will US stocks crash my retirement?](377e186d-ff83-46cf-9669-45d65d208fc5.md) · *equities*
 - [Is this dotcom bust 2.0?](a171e643-4266-4864-a0a5-cefd32ed28ef.md) · *ft*
 - [What bankers and care home workers have in common](9a388cdd-a322-43f5-965e-9f6902eb6b38.md) · *ft*
+- [Nato urges EU and Turkey to deepen ties](42f838af-9aaa-4d43-b60f-3ceedd35821c.md) · *ft*
 - [US port operators turn to automation](52a89a40-524d-4fe2-85bd-a02e6ba8490f.md) · *technology*
 - [What lies behind the dramatic shift in markets](7568e76f-3455-4ca3-b901-79f411ce7e11.md) · *markets*
 - [Companies seek AI solutions to supply chain fragility](1d07a823-43da-4c1b-84d3-7e453ebb1b16.md) · *markets* (technology)
@@ -32,6 +35,7 @@
 - [NHS England chair warns on upheaval at top of health service](5da9373f-17e0-4860-a289-157546b93e2e.md) · *ft*
 - [How ‘inference’ is driving competition to Nvidia’s AI chip dominance](d5c638ad-8d34-4884-a08c-a551588a9a28.md) · *technology*
 - [Retailers risk multibillion-pound bill as UK equal pay claims gain momentum](f545483d-3351-4211-afea-806267030eb3.md) · *ft*
+- [The infrared saunas upping the longevity ante](b17afe1b-c7f2-4270-acb9-8e8b5012bb6a.md) · *ft*
 - [Driverless trucks promise to revolutionise freight transport](184af307-a389-446a-9243-906be1572cb1.md) · *technology*
 - [Nasdaq halts high-speed trading service after regulatory pressure](d062eb67-4fa7-4b72-bbf8-6cb27bef2202.md) · *equities*
 - [Power dining in Lagos: an insider guide](d3d5977d-01cd-4daa-9b71-b69376832721.md) · *ft*
@@ -41,7 +45,10 @@
 - [UN to rent Bangladesh property owned by former regime associate](24bac989-343b-40ed-aae2-814323cfe1c1.md) · *ft*
 - [Transcript: Is this dotcom bust 2.0?](5dfecb40-c2b9-49ca-b198-a203906afecd.md) · *ft*
 - [High-speed freight trains emerge as fresh alternative to trucks in UK](9a40dc0c-d96a-4a47-b7ea-ae1623627276.md) · *ft*
+- [From hover points to trampoline packaging: how Amazon is aiming to deliver by drone](a3b12844-1325-4582-9829-45d81dabd375.md) · *technology*
+- [US-backed miner TechMet seeks to develop Ukraine lithium site](bc0c6df8-229c-4ec6-9a27-190961715070.md) · *ft*
 - [The British fintechs hoping to crack America](92e332dc-4eba-4a97-811f-0b9df255c54e.md) · *markets* (technology)
+- [UK energy industry complains about 6pm Friday emails from regulator](23648056-7ed4-443d-8806-b8a03cd30ed7.md) · *markets*
 - [Wipeouts on Wall Street](ba7e9d58-3448-4694-8685-8b217291bb14.md) · *markets*
 - [FTAV’s further reading](cecd73c0-b6b0-4b83-8062-f34128b86a55.md) · *alphaville*
 - [Big majority of EU countries push for ‘concrete’ defence deal with UK](b51365f9-a58b-497d-919b-9c5c279f75a4.md) · *ft*
@@ -50,10 +57,12 @@
 - [Volkswagen pins growth hopes on US despite tariffs](9af336df-97e4-4af7-92d5-73b08a809eda.md) · *ft*
 - [Lego to bring video game-making in-house as profits rise](2f4944f4-8255-4115-8838-d2bde03588cf.md) · *technology*
 - [UK watchdog tells banks to prepare for redress scheme on car loans](88abf8a3-afb5-4de6-8984-7d5164368158.md) · *markets*
+- [Nissan pushes out chief Makoto Uchida after collapse of Honda merger talks](c8dedea4-5410-461b-90ec-8ea734f4c60b.md) · *ft*
 - [Donald Trump promises to buy a Tesla after electric-car maker’s shares tumble](6e2759de-8e56-4c20-be45-f8250e50f2a9.md) · *ft*
 - [TP ICAP targets New York listing for data unit](2c2daa3e-7d78-474f-a8d1-fcb1012cc849.md) · *equities*
 - [Private capital’s public puke](77b80249-2c25-4b47-9810-bd8d9819b47d.md) · *alphaville*
 - [Runcorn by-election could be proof of concept for Reform UK](4c67290a-ff6a-48dc-b073-38bf9c31fd50.md) · *ft*
+- [UK fast-fashion company Boohoo rebrands as Debenhams Group](ace2680b-2e1f-4a0f-9229-9db72ee7f936.md) · *ft*
 - [US and Ukraine hold talks on ending war with Russia](9202c658-64eb-4297-abb1-04d1c2c53f32.md) · *ft*
 - [Ursula von der Leyen says €150bn EU defence loans should be spent in Europe](c20530ca-1b31-46ce-bf90-16fc45cc0b62.md) · *ft*
 - [Financial Times announces Jon Slade as new chief executive](63ca67b1-97aa-4114-ab80-3bb0e796f698.md) · *ft*
@@ -66,22 +75,31 @@
 - [Lisa Perry: ‘This is a gorgeous white box for anything I want to do to it’](bcbc008e-3719-43d7-9939-4ff225435800.md) · *ft*
 - [Pam Tanowitz: ‘My work never feels finished — dancers tell me: stop changing things!’](430f5000-fbfc-4fe8-9dfc-44eaff2dea57.md) · *ft*
 - [How Nigeria’s Dangote refinery is fuelling a petrol price war](57cf3b96-17e8-4f3e-85c2-a392ed3b8e1e.md) · *markets*
+- [Elon Musk’s self-destruction](ea5b09e7-1b05-4b62-9aad-64705170d6a9.md) · *ft*
 - [Share of UK lending to first-time buyers reaches record high](6a5c8aba-04b1-4d30-91ce-56879d060b58.md) · *ft*
 - [Central banks should fear misbehaving inflation expectations](bc5f31b8-1296-4083-aa0c-e04c00958369.md) · *ft*
 - [Investors fear that market turmoil will no longer rein in Trump](39204d73-df4f-4928-be62-c0fff09c4df1.md) · *ft*
 - [Vanessa Bell: The Life & Art of a Bloomsbury Radical — portrait of a modernist artist](423f2ef4-10bb-4b63-990c-ffe2688667e8.md) · *ft*
+- [Starmer will not impose immediate UK counter-tariffs to US steel levies](75cbf1fc-e4db-4ff3-bab2-5b2fa5c63c45.md) · *ft*
 - [Elon Musk’s Starlink in tie-up with domestic tycoon to enter India](4215a13d-9b66-4383-abe9-75537878e0c1.md) · *technology*
 - [Donald Trump backs down on 50% steel and aluminium tariffs on Canada](c102d9c3-d52d-46c9-985a-388544bcf46d.md) · *equities*
 - [Met Police probe suspended Reform MP Rupert Lowe](01891103-c9ae-466a-8384-898e71448245.md) · *ft*
+- [High rate of army dropouts pushes German forces to ‘breaking point’](d576d67b-760b-49df-ad42-6835795f43fe.md) · *ft*
 - [US airlines’ warnings of lower demand cast shadow over economic outlook](22d12186-83c3-451a-a09e-891d369fec02.md) · *ft*
 - [Co-op to stop selling suffocated prawns following welfare outcry](8f19519e-9f3b-4b03-9535-2906b159909f.md) · *ft*
+- [Threshold for filing ‘side hustle’ tax return to rise to £3,000 in UK](a2c68e37-cebe-4c06-a715-bad4498ee89c.md) · *ft*
+- [US labour demand broadly stable in January](7fd04a73-ac9f-4203-9a62-407834c87771.md) · *ft*
+- [There’s no money to be made in Russia](2cb2b6e7-b545-4dee-8e86-ab899857b204.md) · *markets*
 - [EU to toughen stance on migrant returns](836674fb-210e-42c0-9bbe-10363010951b.md) · *ft*
 - [Barclays could have ‘done better’ in FCA probe over Epstein, Staley claims](0c466875-fcb3-4a64-ac1d-836a5de8e25d.md) · *markets*
+- [Russia vs Ukraine: the final reckoning?](3f977cf2-e860-43d9-9aff-c06eaf984109.md) · *ft*
 - [Banks’ climate alliance calls vote to ditch pledge on limiting warming to 1.5C](8087b0bc-1cd1-4581-9fe6-fa4f8ecf3b38.md) · *ft*
 - [Wanderstop game review — hymn to the joys of tea-making lacks deep infusion](11788f31-efd8-484c-af31-855b24604ff0.md) · *technology*
 - [Walgreens bondholders could be winners from its debt-laden buyout](b3d5c344-9c41-4b5d-9922-7457ac479458.md) · *lex*
 - [Trump crackdown forces Latin America’s migrant flows into reverse](112b7d98-ccbe-49c6-9021-7abe01328f8f.md) · *ft*
+- [Romania’s top court upholds election ban on Georgescu](c090764f-0d24-4586-8270-0fd6c7ad0dbd.md) · *ft*
 - [How Europe can take up America’s mantle](ce93a3f1-d537-4424-8e17-a6242e444db0.md) · *martin-wolf*
+- [Ukraine willing to accept 30-day US-brokered ceasefire](3e001e52-5e25-4088-9172-fc97b901530c.md) · *ft*
 - [UK minister in ‘active discussions’ with pension funds to invest more in private markets](9b026f28-5084-42f1-bce6-08348a131354.md) · *markets*
 - [Israel’s renewed siege of Gaza](a057331d-f5b5-48ba-91b7-c553e7510c03.md) · *ft-view*
 - [The case for China](bffdef88-b6f7-40f1-ac03-b8d28728eaf9.md) · *markets*

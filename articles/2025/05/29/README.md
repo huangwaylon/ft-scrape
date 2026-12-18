@@ -1,35 +1,100 @@
 # 2025-05-29
 
-31 articles · [May 2025](../README.md)
+96 articles · [May 2025](../README.md)
 
+- [US trade court says Donald Trump’s global tariffs are illegal](bd6479b2-b7e5-42c2-ae17-779e57b02637.md) · *ft*
+- [SpaceX Starship spirals out of control before crashing in ocean](680efe4d-5e6e-4af3-80c6-092e5e77c4f7.md) · *ft*
+- [Elon Musk steps down from Trump administration](a1638829-63c7-416a-ab18-ac1839f4afc0.md) · *ft*
 - [The Mumbai billionaire taking aim at India’s business obstacles](c6374a3e-ecb0-4ec9-8556-0f99a50e584b.md) · *ft*
 - [Court tariffs bombshell should inspire trading partners to defy Trump](1dd84483-56e8-4624-9909-ccc840bdd069.md) · *ft*
+- [Law firm clients seek clarity on AI’s potential to cut costs](cba88ff9-41ea-4137-a16e-8e46ec652d30.md) · *technology*
+- [China courts Asian and Gulf partners at ‘inflection point’ for global trade](c72e43fb-094d-45ae-a28b-d3c362798cae.md) · *ft*
+- [A foreign policy debrief with Jake Sullivan](0b577b6c-8219-49d7-bc1b-f207148fbce4.md) · *ft*
 - [The challenge to Delaware’s corporate dominance](2588a9f3-a530-41c7-8096-d9907741c94a.md) · *ft*
 - [Behold that rare beast: a fintech that has stuck to its knitting](2087a582-af6b-43e7-bf5b-778367fb4c50.md) · *lex*
+- [What the NHS can learn from Formula 1](f7d20431-9d8e-4ef7-ad39-379cea5a25bd.md) · *ft*
+- [1MDB scandal exposer seeks $18mn from ex-Goldman executive](89b6cc7c-bea3-4a7e-8792-813b66edae3e.md) · *ft*
+- [Virgin Media O2 network flaw allowed customer phones to be tracked](2fc4234a-0065-490d-8483-33feff284ff3.md) · *technology*
+- [Berlin urges Brussels to approve subsidies for German heavy industry](cb9783f7-778e-4594-9af9-67e879dcc256.md) · *ft*
+- [Growth potential: the small north London garden with big eco ambitions](97f17d89-0b30-4e18-8fee-447d32077987.md) · *ft*
+- [Class is the missing link in employers’ diversity drives](92574955-e828-4409-87e7-b6119792fb19.md) · *ft*
+- [‘A family enterprise’: WEF founder Klaus Schwab on alleged wrongdoing at Davos](64533727-a342-4e35-9eab-4f6010d13cef.md) · *ft*
+- [Welsh hydropower plant pitches for new role in renewables era](e978c2ca-2a9a-4e36-8c14-31d7153c03db.md) · *ft*
+- [UK seeks to speed up rollout of US trade deal](335642d5-25cd-43fb-a6de-2427fab74c45.md) · *ft*
+- [Is South Africa’s Cyril Ramaphosa running out of time?](d34a8363-487b-4950-bc6e-d11680b7f5b7.md) · *ft*
+- [One in 10 UK civil service jobs facing axe](13113721-5e4c-46b8-9d03-ef488991ec9b.md) · *ft*
+- [European private equity group EQT says now is the moment to buy into US](5c265023-c294-4b1d-a5a3-9653f7eb6ae8.md) · *markets*
+- [$1tn sukuk market at risk of unintended disruption](7c170437-4ae3-423c-ab2a-5a12e0304f64.md) · *markets*
+- [Spiralling school fees have made the blow from VAT much worse](be7ef463-ed5f-4662-abc3-631902b376d9.md) · *ft*
+- [Electric Spark — unpicking the enigma of Muriel Spark](a3a20496-0f92-4b4c-9c9b-061fb9c99b78.md) · *ft*
+- [The bond vigilantes are on the prowl](8ea2e8b5-7ba0-46bd-bbbb-3895da1399c6.md) · *markets*
+- [Will new laws help — or hinder — fashion’s waste problem?](77b0a3bb-a550-46fd-895b-4810ce822e1e.md) · *ft*
+- [Inside the Las Vegas bitcoin party: ‘Whales’, JD Vance and the Trump sons](3497c8e0-8d9f-43ed-8f99-46fed98ddbe2.md) · *markets*
+- [EQT: It’s time to buy into the US](73a0579d-a9a6-4c7f-8a09-2b63b72e7eca.md) · *markets*
+- [Prediction market with Trump ties threatens US sports bet sector](a117c3be-ad7e-4b88-9c58-15d4f5c4c0ca.md) · *ft*
+- [V&A East Storehouse is a genuinely radical new museum](20dec093-63a0-45f4-a394-9f769e322065.md) · *ft*
 - [Sadiq Khan pitches London as haven from Trump turbulence for US businesses](66fca38f-1d50-4409-bfe8-e82fe952e81f.md) · *ft*
 - [Satisfy – the sports brand where trail running meets rodeo](426ea663-2394-44c0-8c65-f87b6447b4ef.md) · *ft*
+- [How Wall Street offloaded $13bn of debt tied to Elon Musk’s Twitter deal](51c51b49-57fc-435d-9146-e86d7b19ca81.md) · *markets* (technology)
+- [Transcript: The challenge to Delaware’s corporate dominance](00bd5925-7423-4301-ad76-e9ea2685fd5f.md) · *ft*
 - [The $1tn shadow bank lending boom](b7729107-afb1-4fd7-bfd2-434d1ef7edbb.md) · *alphaville*
 - [FTAV’s further reading](9a2ed4f5-5009-4d78-83d0-b90b0fcac9d6.md) · *alphaville*
+- [The ECB should not fear the return of inflation in the Eurozone](9406290b-3ece-4306-bcf6-d73fef4f4beb.md) · *ft*
 - [SLR reform and the ‘doom loop’](20df1236-4370-4c7d-b2ed-09e95aa04f01.md) · *unhedged*
+- [Transcript: A foreign policy debrief with Jake Sullivan](515f4d78-be95-4e09-9be2-8663d0f6d2ec.md) · *ft*
+- [Israel announces expansion of settlements in occupied West Bank](f66432d0-16b8-4c6c-bab3-f571943c85dc.md) · *ft*
 - [Dept. Q TV review — Matthew Goode stars as an Edinburgh cop in gloomy Netflix thriller](459598d1-f52e-4a19-9be1-67f7d4bdcce9.md) · *ft*
 - [Huawei’s chemical push and Asia eyes Harvard talent](5dc19998-7c79-4c31-9555-e54fac5cacc3.md) · *technology*
 - [Nvidia is a $3tn bet on the tokenisation of everything](0f6b115e-0d2c-4dd7-8aa5-a031b7cd4bf3.md) · *lex*
 - [The broader problem behind Labour’s nonsensical welfare cuts](5ab6f484-3295-4c6c-967b-64b3c166c952.md) · *ft*
 - [Inflation-weary Americans queue for toilet paper and cheap Bordeaux](f9b8f04d-5257-4de3-891e-c597ba279d5f.md) · *ft*
 - [China vows to open markets to Pacific Island nations as US retreats](197ae054-9f6f-4e2a-bfd0-b1eb216daee4.md) · *markets*
+- [Hargreaves Lansdown chief Dan Olley to leave after 2-year stint](29012e71-0b1c-470b-b7c8-b9d6e09d2364.md) · *markets*
+- [Court curtails Donald Trump’s tariff powers](a470775c-7504-4607-83bc-078a34ddcfef.md) · *ft*
 - [Desperately coining new Mexican-flavoured market acronyms in an attempt to go viral](20a99a34-cf07-4cf6-bac8-d36f9560faf5.md) · *alphaville*
+- [Six little ways to brighten your week](6d2c3a1d-55ff-4e70-b8de-263cf49698b8.md) · *ft*
+- [How Paris fell for football](a86d895d-c217-41a1-97da-19f3686e0ee9.md) · *ft*
+- [Saudi Arabia to ‘take stock’ of spending after oil price drop](2ac37f09-40b7-4767-a388-57c00d4ce184.md) · *markets*
 - [ECB governing council member convicted of bribery](f5104d84-4d5d-4cb3-83b4-848353297651.md) · *ft*
 - [The Proxies 2025: A celebration of substantial corporate perks](723505c5-00be-4bf1-8c93-3022b0516b8c.md) · *alphaville*
+- [Gillian Anderson and Jason Isaacs star in bestselling memoir adaptation The Salt Path](ff740a82-be3c-4ab1-933a-d9ba3f65dfdd.md) · *ft*
+- [Trump’s tax bill poses existential threat to US green hydrogen industry](60f1e1c4-731f-43dd-ba01-d2da206bec4d.md) · *ft*
+- [Trump tariff ruling risks slowing down delivery of UK trade deal](606982b6-77b3-465a-bd43-4fce9fbeaa96.md) · *ft*
+- [Top Kinahan drug cartel sidekick extradited to Ireland from UAE](ab653bc6-8858-4a11-9572-4cbceb64f332.md) · *ft*
+- [What are Trump’s fallback options to rebuild US tariff wall?](d3d5c09e-3d98-4ce9-9914-186511301d32.md) · *ft*
+- [Nigel Farage and the perils of peaking too soon](ec9efe78-30d1-4eec-a8e8-d959a2bbd8b2.md) · *ft*
+- [Iggy Pop review — leather-skinned singer still leaves everything out there](095656bb-d2eb-4035-93a3-77e69c992201.md) · *ft*
+- [US economy shrank at 0.2% rate in first quarter](6624600c-0fe0-4e03-b728-b341a23ef797.md) · *ft*
 - [British politics is choice between Labour and Reform UK, says Keir Starmer](bfe4a816-4550-4893-98a2-36c7973c2438.md) · *ft*
 - [I Gave You Eyes and You Looked Toward Darkness — dicing with the devil in deepest Catalonia](7582bbda-aa46-4dae-9fe4-c7d26f68eb67.md) · *ft*
 - [Jardines appoints private equity executive as its next chief](35141a9f-f4e4-4140-9145-829cfe7ec613.md) · *ft*
+- [EU-US trade talks to go ahead despite court blow to Donald Trump’s tariffs](aac26993-8be0-499f-bc08-9a59ed7f4aed.md) · *ft*
+- [Court throws Donald Trump’s tariffs into doubt](4da74116-28fe-48ae-97e4-1dc9ad3fce09.md) · *markets*
+- [Asda pledges more price cuts as sales fall](29b26146-f7d5-4eb8-be50-175c85250c36.md) · *ft*
+- [America needs to make its cities family-friendly again](822c5ffe-c138-4c2d-9c30-0911543367fb.md) · *ft*
 - [Almost 2.5mn people in England estimated to have ADHD](a620597a-d36f-4fd2-9941-41784f807eb4.md) · *ft*
+- [The VC industry needs a geopolitical reboot](22611ea8-56c0-4dfd-b10c-db795bb47281.md) · *technology*
 - [Tesla board considers something new — overseeing Musk](35f3fd0e-c6cd-48fb-a062-5e79e4fe5ffa.md) · *lex*
 - [US appeals court gives temporary reprieve to Donald Trump’s tariffs](9c5f1108-6733-4333-86a5-eb5cfe6cf4e0.md) · *ft*
+- [New York Times agrees first AI deal with Amazon](bc73404e-6f01-4b9e-9563-1a5f055d2c98.md) · *technology*
 - [The emerging reality of the OpenAI-SoftBank grand plan for data centres](0e24b85e-99ac-4c73-ac1d-f3e72d1a3dce.md) · *technology*
 - [Abercrombie and Gap get a boost from ’90s revival](86e2be28-ccd7-4ef3-a715-ad5b5f5fb06d.md) · *lex*
+- [FT quiz: the week in news](70209ef7-edbb-4216-8384-9abe3953e2c0.md) · *ft*
+- [Ryanair boss Michael O’Leary hits €100mn bonus target](d190f63d-24ab-45fb-92e8-f3bb92562727.md) · *ft*
+- [The Ballad of Wallis Island film review — Carey Mulligan and Tim Key bring soul to a melancholy farce](6253f742-6ed8-4f65-8fa9-346050e0073d.md) · *ft*
 - [Reform UK inherits a financial firestorm in English councils](9d5f7c54-44f7-43d8-8dbb-d6b55c818e83.md) · *ft*
+- [Bono: Stories of Surrender review — U2 frontman in arthouse mood](3231e47c-c71a-4cfa-a420-c5ed7047da9f.md) · *ft*
+- [Girl on Girl by Sophie Gilbert — pop culture’s era of unfiltered misogyny](da23ab70-1a22-46dd-a68b-1f9a8e0c7f74.md) · *ft*
+- [UK to make it easier for companies to access pension surpluses](46abb073-db68-4c5b-be95-38a50e589c53.md) · *ft*
 - [Former Goldman Sachs banker sentenced to two years in prison for 1MDB role](5530bb18-06a3-41f4-9ed8-8f252a1c2d51.md) · *ft*
+- [How cheap steel endangers Europe’s defence build-up](16534005-afd3-4e4e-818e-cfb718f281c1.md) · *markets*
 - [Crypto wins a champion in the White House](0474af48-e6ae-434d-aa9b-91715ff79392.md) · *ft-view*
+- [Germany eyes 10% digital tax on global tech groups](39d4678d-a7e1-4fce-b8d8-eb799cfed3e6.md) · *technology*
+- [Donald Trump tells Jay Powell Fed is making a ‘mistake’ by not cutting US interest rates](4c94f8e1-565d-4f3a-934d-3a06b2665b38.md) · *markets*
+- [UK’s top lawyer attacks Badenoch over call to leave European human rights treaty](929a6597-28ab-4b44-bee3-b906c34e9e57.md) · *ft*
+- [BoE governor urges UK government to seek closer trade ties with EU](15823aaa-42b0-4475-a679-f28c0cd96ac9.md) · *ft*
 - [The nasty Taco question](5aabc3e9-47e3-4d95-83b9-4a8c9df8c6d1.md) · *markets*
+- [Foreign tax provision in Trump budget bill spooks Wall Street](b400009a-9a0e-4ee0-b6ed-2a25c2de0d8f.md) · *markets*
+- [FirstFT: Foreign tax provision in Trump bill alarms investors](1f4dad01-d21e-4dfa-8032-989876d73be7.md) · *gillian-tett*
 - [How the courts reined in Trump on tariffs](b66a1598-0930-4745-86ff-a4351a5eec39.md) · *ft*
+- [FT Crossword: Number 18,068](c0de52b2-f724-4a7c-890e-6c6189d2b350.md) · *ft*

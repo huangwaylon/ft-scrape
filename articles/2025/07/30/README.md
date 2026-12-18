@@ -1,16 +1,53 @@
 # 2025-07-30
 
-12 articles · [July 2025](../README.md)
+49 articles · [July 2025](../README.md)
 
+- [Australia adds YouTube to under-16s social media ban](c4988ece-c342-4c22-95c5-38cfb43f7dc8.md) · *technology*
+- [Fixable: How to bring a business back to life](2c2c13cb-a058-49e7-88e3-0f9b72b74635.md) · *ft*
 - [Stockpicking hedge funds make comeback in market turbulence](293d5329-2ff2-46e5-a6f9-4109d43fde2b.md) · *equities*
+- [Mario Codognato: ‘Warhol’s “Sex Parts” made family dinners memorable’](73645ad6-5543-42eb-8e6e-8f25375cb23e.md) · *ft*
+- [How Novo Nordisk lost its lead in the weight loss race](410f474a-41e7-4f12-bee9-098478bb7136.md) · *ft*
+- [Backgammon may be New York’s new favourite game](f8f88880-082d-4ebe-a0d3-24d9c8317b57.md) · *ft*
+- [It’s time to retire the word ‘technology’](a48ca1fb-83ba-4fb6-80f6-cd7115f8c452.md) · *technology*
 - [Robey Warshaw’s greatest dealmaking coup: selling itself for $200mn](7da0ac4f-5458-498e-946c-dd9ffa4d9187.md) · *lex*
+- [Should we be alarmed or optimistic about Japan’s debt?](3be5e654-805c-4f56-a34c-1fa12569d92d.md) · *ft*
 - [Wise listing fight leaves proxy advisers bruised](fad7c132-9086-4d53-b041-5ddbc542c6f9.md) · *lex*
+- [The art world’s age of empires might be over](8dcb7c72-92a6-44fd-90c4-c483cb88768a.md) · *ft*
 - [HSBC profits slide 29% on hit from China and restructuring](d94e6d39-62d0-4bac-8186-6ae3827fd120.md) · *equities*
 - [The negative-haircut repo market phenomenon](301b2368-e891-4f20-bb5e-ae989d52667a.md) · *alphaville*
 - [FTAV’s further reading](eecba652-52a1-4504-b588-886b44c4b97e.md) · *alphaville*
 - [Valuations and bubbles](ad54b561-23a0-4f99-9733-53cdb4894dc9.md) · *unhedged*
+- [Letter: Reeves rhetoric on planning bill is needlessly corrosive](a3fdabd0-3008-45e2-ad8a-cf469af112b0.md) · *ft*
+- [Letter: Smartphones in class and game-based learning](23c08401-455a-4465-a794-cd6a4cef3c1f.md) · *ft*
+- [Adidas warns of €200mn tariff hit](0e9bff87-1804-46df-91f4-a483021bd4d4.md) · *ft*
+- [ECB warns US-China trade clash could drag Eurozone inflation lower](1fb84fb4-a828-4155-a991-4ea78633a628.md) · *ft*
 - [The EU has validated Trump’s bullying trade agenda](11aa3964-5460-405f-981b-9d284f5de354.md) · *ft-view*
+- [Weaker Eurozone GDP growth will not push ECB to cut faster](86814646-7a7d-469e-9d07-42b9376acc07.md) · *ft*
+- [Britain is not a broken society](c34f7c3b-ffb8-43ea-af2b-e98b0aee83dd.md) · *ft*
+- [Paul Weller: Find El Dorado album review — veteran songwriter pays tribute to the music he loves](d356eab4-3dde-4c0d-91f1-b6a0584a82bb.md) · *ft*
+- [Investors take aim at fossil fuel bond financing](29a52a0d-8e0d-436e-a1df-f219715c53d2.md) · *markets*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](02c69a72-5181-445e-86db-85c9d0c5911f.md) · *ft*
 - [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](12701f0c-746a-4437-b7c9-7538e6d57689.md) · *equities*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](309bd321-b2f0-4fba-bd1a-bec1f10170a5.md) · *ft*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](4bac12c7-7259-4a08-b3d0-eb12643a99e6.md) · *ft*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](5d40bef0-82f9-43e4-8f7c-efb6b37cfced.md) · *ft*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](6b21e9c8-7e8a-41a4-aedb-24243fe507cc.md) · *ft*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](96bf519e-ec46-488a-a93c-4cdeef5dcde5.md) · *ft*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](df9307cd-464e-4d5b-9269-a23254e91aea.md) · *ft*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](f2133d5f-52d5-45ab-a897-e018f0c395b8.md) · *ft*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](ffd72d87-0bcf-4094-a270-052861faa15a.md) · *ft*
+- [What could a Trump appointee do at the Fed?](73f82c7a-2484-4b27-a7c0-c8bc426e2849.md) · *ft*
+- [England and Wales population grows at near-record levels](f4d157c8-be60-4c3a-8ff8-1891f8088bf4.md) · *ft*
 - [What’ll happen if we spend nearly $3tn on data centres no one needs?](7052c560-4f31-4f45-bed0-cbc84453b3ce.md) · *alphaville*
 - [As oil slows, Baker Hughes jumps on LNG bandwagon](c474c6b5-f443-4cfb-b5e4-cf83396e79cb.md) · *lex*
+- [UK energy bills could be set according to ‘wealth’, says regulator](a2f28c83-c158-4808-8d88-caa3f55bc082.md) · *ft*
+- [AI is the new foreign aid](d02eb244-8b48-48b1-bd17-f5e48677e22b.md) · *technology*
+- [Fed holds rates as Waller and Bowman push to cut](2d580e14-b3b1-408a-a2da-15d14602cee1.md) · *ft*
+- [Airbus dogged by engine shortages but sticks to full-year delivery targets](8387e053-5d97-4a3a-a437-0aed93e84d6f.md) · *ft*
+- [US copper prices fall after Donald Trump exempts refined metals from tariffs](b78c3f66-69db-4211-a697-58211e5c9a39.md) · *markets*
+- [Microsoft profits soar almost 25% on boom in cloud computing](922d3d3c-c614-4273-b2d3-6ddb95714536.md) · *technology*
+- [Samsung’s $16.5bn Tesla deal will test chipmaker’s hopes for revival](796997ff-59bb-4dca-9406-8671168e3714.md) · *technology*
+- [FirstFT: Canada and Mexico lead last-minute talks as Trump tariff deadline looms](6c09a0f0-6942-47fe-a711-48aab2f9d376.md) · *ft*
 - [Figma shares surge 250% in software group’s Wall Street debut](d191bcea-15ae-40c8-9f9a-a850762cfa25.md) · *equities*
+- [Donald Trump announces 15% tariff on South Korean goods](112b32db-9267-4d3e-8cb2-0245ea2815cc.md) · *ft*
+- [Canada is latest G7 member to pledge recognition of Palestine](2fe65dbf-65a5-41f3-aaab-5661c014628e.md) · *ft*

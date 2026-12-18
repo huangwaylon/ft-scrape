@@ -1,34 +1,115 @@
 # 2025-06-05
 
-30 articles · [June 2025](../README.md)
+111 articles · [June 2025](../README.md)
 
+- [Letter: We have gone for broke with our universities](4f615cf2-485f-4af3-a3f4-4ec6306865a9.md) · *ft*
+- [Letter: US still holds most of the cards on trade](b1d11728-cf4e-463e-9b0f-8d0b2712be44.md) · *martin-wolf*
+- [Letter: Raise a glass to benefits of low-alcohol beers](e148c6e3-8f00-4a10-9774-fe15390aad41.md) · *ft*
+- [Letter: Pensions minister will require courage to drive through changes](b37325ce-04a0-4dcf-a249-3816fab25006.md) · *ft*
 - [Donald Trump bans citizens of 12 countries from coming to US](e3e4efa6-adcb-469f-8b7b-3d535b330c72.md) · *ft*
+- [Trade war a bigger challenge for emerging market central banks than Covid, says IMF’s Gita Gopinath](0f7777e8-b919-4f9b-a64e-299bf9dec23d.md) · *markets*
 - [What drives China’s strongman?](6a9ee681-f4c8-4d7b-bfb6-9794f3f8cb27.md) · *ft*
+- [Bulgaria moves into the Eurozone](ce9e75bb-0a75-4d7a-9875-6d792d67826e.md) · *ft*
 - [Canada hit by rise in ‘zombie fires’ that can survive the winter](f87c4c4f-41de-4951-9bdf-286da55aac0f.md) · *ft*
+- [South African power cuts help boost solar panel supplier](28bfd7b3-e865-4e43-bddc-4982d40d3f4a.md) · *ft*
+- [How to Lose Your Mother — Molly Jong-Fast’s brutally honest memoir](24ca08f8-f2cc-4dfe-a7e4-1ded62f84f09.md) · *ft*
+- [Nigeria’s PalmPay thrives on ‘ultimate competition’ of cash](f9b54a77-3565-4c0a-91f1-d78fc63659ae.md) · *markets* (technology)
+- [Why does Maga world hate Europe?](45d36a9d-62f9-4949-a256-aafbc6bed245.md) · *ft*
+- [Rising tide of microfinance helps lift South Sudanese boatmaker](5cf508f9-c046-4f8b-a651-174a82df9446.md) · *ft*
 - [Joe Biden’s activist Treasury issuance continues under Donald Trump](106117dc-5294-4cf8-9f47-7fc8d8805dfd.md) · *markets*
+- [Inside the collapse of Microsoft-backed UK tech unicorn Builder.ai](67f0277a-10fd-463c-8946-af0be2b4028f.md) · *technology*
+- [A Covid lockdown in Tangier helped a tech founder turn his idea into reality](c78f25be-a1b0-4464-9ad1-4dbaa15e6433.md) · *technology*
+- [Transcript: Bulgaria moves into the Eurozone](d2131fe2-9245-4355-856c-6c4aec4235f1.md) · *ft*
 - [Cape Town’s cluster effect is key draw for businesses](428876cd-8890-4236-8c13-6e4a6a733ee8.md) · *ft*
 - [Fossil fuel spending to fall for first time since pandemic](35edc55a-3860-4d6e-9963-fc7067516b80.md) · *markets*
+- [UK ministers consider electricity bill discounts for heat pump owners](b0a9eb3e-38f8-4fc4-8a60-72a12142244f.md) · *ft*
 - [Lex Greensill ‘slippery and prone to lying’, former SoftBank executive said](60c01c69-859c-402b-b8b5-d7f4dbb83636.md) · *ft*
 - [The 10 best summer bags for the city](6f832235-4619-4482-b12c-6dadf5a18c89.md) · *ft*
 - [On the waterfront: the rise of lagoon living](f5fa286e-e4e5-48a8-ac70-c783d2451b22.md) · *ft*
+- [The UBS empire’s decisive week](36473051-5cf9-4c96-9496-09e02db24f42.md) · *ft*
 - [The new nicotine hit that could save Big Tobacco](7c1dac92-76bd-45cf-ae86-c3d1c94589dc.md) · *ft*
+- [Panama port owner’s deal fuels fears of dominance by world’s top shipping group](06eb8833-3acd-4fad-ab9f-1de682c3f3db.md) · *ft*
+- [Transcript: What drives China’s strongman leader?](2c420584-0344-4eec-8599-82c36124eaec.md) · *ft*
+- [Nintendo set to sell out Switch 2 console at global launch](f63cfbcc-9d0e-440e-ad9a-02d01d328f93.md) · *technology*
 - [The ONS reported a huge jump in vehicle taxes and nobody is happy](291ce896-fd34-4646-bac8-b231d25a0667.md) · *alphaville*
 - [Money (volume) isn’t everything (for valuations)](9136d5ec-8a0b-4179-a351-a77ceabcaa38.md) · *unhedged*
 - [UK fintech Wise to switch main listing to New York](9c8fed05-e0c3-407f-bce4-f471a6524c5a.md) · *markets*
 - [FTAV’s further reading](615daeb8-3340-47c3-8e7c-78f57009de4c.md) · *alphaville*
+- [Citigroup lays off 3,500 tech staff in China](a983096c-073d-486e-b1f6-2884b8cc1802.md) · *ft*
+- [TSMC’s rosy outlook and Huawei’s investment web](4e0cd674-a609-4765-a1eb-f11ff576aae1.md) · *technology*
+- [White House probes Biden aides for allegedly concealing decline](3a117cb6-c352-417f-bc71-d236c2f802ac.md) · *ft*
+- [UK inflation overstated due to government data error, ONS says](d25d19b3-b849-4efb-874c-28adbf2e298c.md) · *ft*
+- [Care contracts in England are ‘state-sponsored exploitation’, says industry body](558ca20d-ceb7-49a4-9c94-422bd3238e89.md) · *ft*
+- [Wizz Air shares plunge 26% as plane groundings hit profits](ad5518e1-14ce-430d-959d-ceeebd67ed50.md) · *ft*
+- [Japan’s wage growth too slow to boost real incomes](868c95b0-0df4-449a-99d7-162959ab1312.md) · *ft*
+- [Trafigura warns of further ‘turbulence’ in commodities markets](c86d660f-e205-466f-a909-567b385a1b26.md) · *markets*
+- [Mel Stride’s apology for Truss episode will fall on deaf ears](616f29fb-2c21-4655-b8ad-23799c4e910e.md) · *ft*
+- [Powerful new cannabis outstrips dangers of ‘Woodstock pot’](6383c161-d19c-48de-8ffe-b865b55daf35.md) · *ft*
 - [Germany defends arming Israel despite criticism of Gaza war](e23b5e55-ee84-4003-beef-22043f870f55.md) · *ft*
 - [Sony turns anime from fandom to financials](a04b279a-ea19-4982-b2e5-f7f4630859cb.md) · *lex*
+- [Thank you, government](47437a78-f368-40f8-97b6-0d420f0fb224.md) · *ft*
+- [Hotter world will drive more wars, EU climate chief warns](a1d0e1d1-104c-4fc1-ae12-1ffb508eab42.md) · *ft*
+- [Lessons from Poland](65daa340-c73a-4715-b1d6-c87adb29d367.md) · *ft*
+- [‘Remainer’ paper New European rebrands to push beyond Brexit roots](a9b5d243-d905-42c4-b62c-1f640175005a.md) · *ft*
 - [Palantir is nuts. When’s the crash?](747dd085-6c83-4c0b-a93e-e134a643f2dd.md) · *alphaville*
+- [Swan upmanship — learning to live with these regal birds is an ancient art](dc618a61-35ca-4698-8574-8608d585fe9a.md) · *ft*
+- [Have low oil prices killed M&A?](e28334c5-0979-4e14-9222-effec06f6eba.md) · *markets*
+- [Kimberly-Clark to spin off Kleenex and other tissue products outside US](a0a57d4e-b9fe-4bb1-8ca0-86704b166ea4.md) · *ft*
+- [Car finance mis-selling payouts must not put lenders out of business, says UK regulator](e12010f4-8af8-4443-9e21-6575438bf58a.md) · *markets*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](0e1e0948-0df0-4bfa-a7e5-e9a8d1ac1f21.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](1217ae8a-b437-449d-999d-27e66a7fd52e.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](21f03718-f135-4bd3-8222-96ee4d4fccab.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](2d949437-01b9-4da6-987b-42cfbba53067.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](4889a376-1336-4a4d-b0d2-a20db995e737.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](4f432d35-4a2b-4a37-b4dd-a17fd17170b0.md) · *ft*
 - [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](60e54dcd-bdb5-409c-8e06-be82729302e9.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](6c27d209-a4d3-4f72-a849-9a9fca72784a.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](7b676f43-f181-4667-8a97-4446ed89004c.md) · *ft*
 - [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](8d6547aa-dbc8-4a18-a981-3d3d359ef0e2.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](8ec02314-f641-4eef-bec2-21828896321c.md) · *ft*
 - [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](902a52b4-4cb3-48b0-a2d6-e29a7d76ea62.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](9a2f567a-db9d-400f-8b70-ff54ade70e75.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](ab5ba9cb-fbed-4347-b0b4-aa7aa20d83bb.md) · *ft*
 - [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](cf36fc62-6e54-42b5-b0a6-483e8c1b5603.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](f02f1126-0690-4fae-bc21-8ab19e24073a.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](f64c9184-dd0c-4520-b868-c9f740c07e47.md) · *ft*
+- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](f9f7ff92-3a3a-4416-ac64-e9a505189344.md) · *ft*
+- [The Remembered Soldier — an epic, extraordinary story of love, identity and war](7c5bafe4-f23d-4660-a33c-96bc0923a20a.md) · *ft*
+- [Putin’s insatiable appetite for war](2278e8c6-d8c9-4860-89e0-fc6c7d69b2e1.md) · *ft*
 - [Centrica strikes £20bn deal to import gas from Norway until 2035](8549854c-2bfa-4b17-a7d3-bcfe7480c021.md) · *markets*
+- [More territory won’t bring Israel security](05e6f0c8-1f83-4dd7-b31d-514946739d0d.md) · *ft*
+- [Donald Trump and Xi Jinping agree to launch new round of trade talks](696e7620-5775-4f15-a59e-d149f151c1c7.md) · *ft*
+- [Christine Lagarde signals ECB rate-cutting ‘nearly concluded’](09153fd5-36c2-4656-a73c-99e451789a90.md) · *ft*
 - [Leaving London’s market is not always a Wise move](c943e67e-1cf0-4eb3-9a99-254e284f3802.md) · *equities*
 - [How to end the US-Iran nuclear impasse](dbc2fccd-3ff6-4fb4-b8e4-c3c6ea6eba12.md) · *ft*
+- [Trump Media seeks to launch ‘Truth Social bitcoin ETF’](29070b3a-0512-45e0-8dc6-892aac0885a9.md) · *markets*
+- [Draw your own chart game: How Taco were Trump’s tariffs?](f5b2a614-3b0e-4db9-a3cd-013eca8cd49d.md) · *ft*
 - [The Piano Teacher film review — Michael Haneke’s masochism drama still grips tightly](89d1eda6-e2da-40cc-b386-08c307843538.md) · *ft*
+- [Goebbels and the Führer film review — controversial biopic tries to get inside the Nazi mind](b68890b2-13ef-439f-9a59-fd8b75a84be5.md) · *ft*
+- [Auntie Renée’s green mission in Ghana](f0900e2d-f36c-4844-b77f-8f39c6204755.md) · *ft*
+- [Doubts grow over pace of Britain’s clean power push](07d4af1e-4925-4475-88d2-d3d507138e2e.md) · *ft*
+- [BlackRock’s Larry Fink sounds alarm over rising US deficit](f94a99e6-f1d7-4e91-912c-868965969560.md) · *markets*
 - [Donald Trump attacks ‘crazy’ Elon Musk as relationship implodes](3e5b75b4-7259-413a-9483-5c5613423ad7.md) · *ft*
 - [Stablecoins may be nasty, but for Americans they’re also cheap](28cfb319-4dea-4129-bb6d-ad91fe5010f0.md) · *alphaville*
+- [Reform UK chair Zia Yusuf resigns from party](9dada480-bd59-428e-80db-5ac351c2e39b.md) · *ft*
+- [Circle Internet shares soar 168% on NYSE debut](0c58937b-2cda-4028-a921-64653ece7a34.md) · *markets*
 - [Lessons from a stablecoin IPO: tech turns on a dime](eb588992-ece3-4254-b2ea-721a20bf1180.md) · *lex*
+- [Most new build homes in England to be required to have solar panels](faeb5e2e-4959-465e-b78d-1fd0f218a48f.md) · *ft*
+- [EU hit by surge in steel imports as US tariffs divert shipments](6ffe2b11-c187-46f2-bc2c-0198b06ce99d.md) · *markets*
+- [FT quiz: the week in news](63cd950c-5938-464d-ade7-5da2026e91ac.md) · *ft*
+- [Netanyahu confirms Israel arming Gaza clans to undermine Hamas](9705ecaf-4191-4d77-9ec9-4549cf6144ba.md) · *ft*
+- [UK pensions bill pushes more investment in private markets](d52d5486-4088-4bac-a147-32628992a50f.md) · *markets*
+- [Walmart’s very good year](c9cef901-26f7-4c5e-9b7f-4e307e29149e.md) · *markets*
+- [Builder.ai owes money to corporate spies and defamation lawyers](ef37280d-2fe5-4512-8455-dc8724fd1521.md) · *technology*
+- [Tesla’s market value suffers biggest one-day drop after Trump-Musk spat](a14f5e7d-4d54-47b3-ab6b-da0487eef93c.md) · *markets* (equities)
+- [Goldman Sachs reins in risk appetite as Donald Trump’s tariffs roil markets](12f7082e-8bfa-4390-a86f-ac37e22b9483.md) · *markets*
+- [US oil companies lobby Republicans to keep Joe Biden’s hydrogen tax credits](107b4906-73f0-44a0-b0ad-9cb26f6e8022.md) · *markets*
+- [JPMorgan says it will fire analysts who accept future-dated job offers elsewhere](c10f1675-7f6d-4596-a26c-004169db0fb4.md) · *ft*
 - [UK makes new concessions to private equity on tax crackdown](2a512be7-bd0c-426c-8432-68c745231172.md) · *markets*
+- [UK bans bonuses at Thames Water and 5 other utilities](af6ca6a6-c3ff-4ca5-823c-898d08197b8c.md) · *ft*
+- [In charts: can Kemi Badenoch hold on to Tory voters?](30d40516-f88e-4c3e-9981-176f5c58fd9b.md) · *ft*
+- [FT Crossword: Number 18,074](8f0fbc2a-c0c6-4235-ad53-2f948d8a4740.md) · *ft*
 - [US imposes sanctions on four ICC judges](f36817a6-7045-48ca-acbb-ac9646ef1c1b.md) · *ft*
+- [Any respite for Japan’s bonds is likely to be short-term](c079bd2e-af20-424c-968a-2d1a03a07f2c.md) · *markets*
+- [PM Keir Starmer puts UK on war footing](026436b4-70b5-4528-88bf-ed8a6d0014ff.md) · *ft*
+- [Trump and Xi break the ice](c2246218-1322-473a-8b28-c7d9cc50bef0.md) · *ft*

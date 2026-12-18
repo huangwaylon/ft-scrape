@@ -1,18 +1,68 @@
 # 2025-07-18
 
-14 articles · [July 2025](../README.md)
+64 articles · [July 2025](../README.md)
 
+- [Letter: Cyber crime is not limited to organised threat actors](6cbf0960-a1ba-4cd8-8031-43accf97831d.md) · *ft*
+- [Letter: Strategic restraint is not weakness but rationality](4eca9392-74a1-465b-952b-b49d4cf506ee.md) · *ft*
+- [Letter: Rise of the Brics provides a multilateral corrective](ab60aaf8-fc0d-4fa5-8ce6-0fc60face94b.md) · *ft*
+- [Letter: Should the Post Office face charges over IT scandal?](55a39db7-036f-493d-91cb-cd052084a9ac.md) · *ft*
+- [Letter: Brazil’s oil ambitions are a bet against net zero](772093fe-6acf-496a-bf21-355f82005fce.md) · *ft*
+- [University of California fund ditches hedge funds with scathing rebuke](16744e1e-335a-477f-b24c-b07ee5573352.md) · *markets*
+- [From ‘ghost flights’ to extra toilets: how Qantas regained altitude](9707cdfb-58ea-4ab0-a90a-439d71653a74.md) · *ft*
 - [‘No longer a pet project’: tiny Beijing stock exchange becomes IPO hub](6e29323e-ed14-4aee-9b4d-8bc605bdf8fd.md) · *equities*
+- [New Delhi revamps flagship ‘Make in India’ subsidy scheme](251c48e8-649f-4783-a0f7-290b90a03899.md) · *ft*
+- [Transcript: Is Nvidia really worth $4tn?](ea047409-b98b-4efa-83d6-c6a87363cee2.md) · *ft*
+- [Brazil orders curfew and ankle tag for ex-president as clash with US escalates](2cd9b632-7698-48e5-a453-d0de91896af5.md) · *ft*
+- [Chic switches and sockets that turn on the charm](3fc1bcd6-8215-47db-9cf9-1ffb74333bf5.md) · *ft*
+- [A guide to summer on Ischia, Italy’s ‘green island’](df5371fc-0d3f-489d-ad97-024bf9bab018.md) · *ft*
+- [Elon Musk backer Vy Capital closes to outside investors after windfall](a33f7366-d8a1-4bb9-a175-e8daa2381d6b.md) · *technology*
 - [Threats to the Fed go beyond firing Powell](ef0b35b4-0027-4c8a-ab5b-922ed3ba32bb.md) · *gillian-tett*
 - [Don’t poison my golden goose, Rachel](6430dca3-e37b-4d5e-9670-f121625bd396.md) · *equities*
+- [The chilling lessons of Hollywood’s Red Scare](bcf9ffa4-c216-4659-beca-21a495d5dbf7.md) · *ft*
+- [Private-equity backed insurer CFC weighs London listing](716ecd02-f143-4b09-ae36-cb4333d4b442.md) · *markets*
 - [Starling and Monzo take a transatlantic flight of fancy](c3402693-e231-4ad5-a143-34b429671b67.md) · *lex*
+- [Apollo lends £80mn in pricey debt to Premier League’s Nottingham Forest](dfa77f95-455e-47ba-923a-d6d30154ad3b.md) · *markets*
+- [Can finance put a stop to AI data mining?](ab9ff8c1-9344-4192-909e-b04a23e6024e.md) · *technology*
+- [Rising graduate joblessness is mainly affecting men. Will that last?](a9eadb06-8085-4661-9713-846ebe128131.md) · *ft*
+- [ECB on course to hold at July meeting](f1dbcfa2-3926-47f5-b05f-87bb08618dbe.md) · *ft*
+- [Meet the new generation of luxury resellers](5ffb915d-d6b1-4174-a12c-8962fd1c38d5.md) · *ft*
 - [CBDC for thee but not for me](f48c7e68-ed81-4185-b7c5-8b9092397adb.md) · *alphaville*
 - [Michael Froman: ‘We are not taking the trade-offs as seriously as we should be’](09139389-3e07-4969-b74a-e72b71ee3346.md) · *unhedged*
 - [FTAV’s further reading](b8e04584-0052-4188-8467-b36027e343e2.md) · *alphaville*
+- [Reckitt agrees $4.8bn sale of cleaning products unit to Advent](f6b0c288-0a72-48ae-a61f-5ffb97c936ea.md) · *markets*
+- [Investors face losses on top-rated commercial mortgage debt](7ee81f2f-7577-4551-9ac1-829d4359a615.md) · *markets*
+- [How to futureproof your garden, according to Kew](47c5c6e5-2e4f-4a06-9c1e-c8ab91e677c2.md) · *ft*
+- [Former UK defence secretary Grant Shapps defends Afghan super-injunction](70d72292-3583-44cb-b66f-5b256e20bda2.md) · *ft*
 - [But wait, do French OATs REALLY trade at a spread over Italian BTPS?](b88a94e0-6f59-4c46-a836-f6e5a53ae845.md) · *alphaville*
+- [Xi Jinping warns Chinese officials against over-investment in AI and EVs](9c19d26f-57b3-4754-ac20-eeb627e8723e.md) · *technology*
 - [Memo to Coke: keep calm and carry on](ae3293a8-9ea5-4e05-b6da-7d732ceef0a3.md) · *ft-view*
+- [Jesse Wilson: ‘I’ve always had that entrepreneurial itch’](0c3b8fae-8ff5-4eda-a4a0-03dd23f28c8c.md) · *ft*
+- [Investment platforms warn over private asset plan for Isas](c439ec6a-1172-4fe0-86b1-bf4d45b67434.md) · *markets*
+- [Seascraper — scenes from a deserted beach](dbb87d4a-3792-460e-b629-afa95c7351c3.md) · *ft*
+- [Water regulator Ofwat faces being scrapped as review looks at industry shake-up](14c29de0-ca66-4af2-aeeb-5250514ee05d.md) · *ft*
+- [Business school teaching case study: Powering entrepreneurs in rural towns](be837598-ce43-4616-a12d-5fb0afa5fa14.md) · *markets* (technology)
+- [Mini Crossword Number 67](8a00ef8d-fa95-4646-bb05-eb0ac5ece892.md) · *ft*
+- [FT Weekend Quiz: The Crown, Becky Sharp and the Antiques Roadshow](fc573707-24e8-4b97-98cc-757110682eaf.md) · *ft*
+- [FT Weekend Magazine Crossword Number 751](398cc812-2573-46a7-940a-f1825cd35d43.md) · *ft*
+- [Trump’s remarkable Ukraine U-turn](0a62b338-217d-4e61-b0a3-f41c423c704b.md) · *ft*
 - [FTAV Q&A: Mark Hiley](a5ab06eb-12ea-423e-8ba9-4be7a6e7d76b.md) · *equities*
+- [How Ahmed al-Sharaa lost control in southern Syria](e85d3052-fbaa-456b-aae8-92b7581d41d7.md) · *ft*
 - [Checking the half-time scores on top and worst-performing stocks](42f99157-69d4-4620-8a31-f3b1f73b6505.md) · *equities*
 - [FTAV’s Friday chart quiz](e98807e4-d4cb-4515-898e-3af86a3d3966.md) · *alphaville*
+- [The Afghan files: the inside story on the catastrophic leak](46bf3eeb-6b1e-4d78-976c-2bfcae4ac7af.md) · *ft*
+- [China’s Leapmotor sells cheapest EV in UK after mirroring government grant](63dd795b-e8ab-43d3-a294-7c1494f2e141.md) · *ft*
+- [The Afghanistan data leak will haunt British politics for years](1d9cb702-fe53-4cb4-8dbf-aa6254ce0120.md) · *ft*
 - [Reckitt joins in the great consumer goods jumble sale](67e2f8e1-2b11-45f9-b512-3433f1ca0415.md) · *lex*
+- [Succulent lessons from Versailles’ 17th-century kitchen garden](3946dbd3-04f2-47df-84e3-32f7f923cf2a.md) · *ft*
+- [The Estate theatre review — Adeel Akhtar shines as an MP of humble origins but ruthless ambition](4fce9d40-e612-45fd-aac7-6c042b64a5c4.md) · *ft*
+- [The rise of early eating: restaurants adapt as diners shun late nights](ead5d551-1e2a-4615-8d8e-4934807550bc.md) · *ft*
 - [A $250bn rail merger could help put US logistics on track](ae7d222b-3785-41be-bbfe-376e5a36767f.md) · *lex*
+- [Wall Street to trump Main Street with new bank rules](553c0b1a-33d0-4b6c-a048-3a11064f5d3b.md) · *markets*
+- [Will a return to risk-taking rouse animal spirits?](46dd0764-192a-4ca0-92a4-c8a4c1833242.md) · *markets*
+- [Transcript: The Afghan files — the inside story on the catastrophic leak](9a7688db-57ee-49af-8e20-a1a2fab2ff78.md) · *ft*
+- [Letter: Insurers are not helpless in face of system meltdown](228d9e1a-a489-48b6-90e3-d9fd608e4f72.md) · *ft*
+- [Letter: ‘Active’ fund managers should be just that](772cca8f-4ba7-4f29-a4a0-164c5d6e478e.md) · *ft*
+- [Letter: The education system has forgotten what learning is](da7963d9-4f45-45d4-9775-f4bb9055d667.md) · *ft*
+- [Letter: Tariffs could energise anti-US leftwing parties](37fbfc81-fc89-492e-b66f-7064bfd24102.md) · *gillian-tett*
+- [Letter: The power grid is key to climate change adaptation](76e4e16b-4fbd-4b21-84f6-017ce3459c58.md) · *ft*
+- [Letter: Engineering, not Latin, is how the Romans built their empire](6427d474-815c-4996-a7c4-86d561b2316f.md) · *ft*

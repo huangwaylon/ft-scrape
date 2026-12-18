@@ -1,28 +1,34 @@
 # 2025-05-08
 
-121 articles · [May 2025](../README.md)
+175 articles · [May 2025](../README.md)
 
 - [Letter: Don’t mistake imports for automatic drag on output](c1c3b4cf-bc3b-42c0-8a67-67c577391d9c.md) · *ft*
 - [Letter: Why loss of music classes would strike a bum note](0361eacf-7d61-4dbb-b84a-ee09c91cd979.md) · *ft*
 - [Letter: Parliament must have a say on UK-US trade deal](0ef141b2-388d-43ee-b9b8-c3e3978bdc0d.md) · *ft*
 - [Letter: Climate change means we need both swords and ploughshares](deaeed2a-18a7-45f9-a0c1-675b3fcf8ef8.md) · *ft*
 - [Conclave begins to choose next Pope](c170c9f6-3c7f-48a0-b917-567f136a1eba.md) · *ft*
+- [China’s Xi Jinping likens ‘US hegemony’ to ‘fascist forces’ ahead of Vladimir Putin summit](9e5366af-ee4a-4771-9138-6ac17b6a06ff.md) · *ft*
 - [Global warming reaches 1.58C over 12 months](f17d09af-8f44-409a-b1dc-ad33a0792446.md) · *ft*
 - [Business school teaching case study: taking accountancy from spreadsheets to AI](bd9c415f-cab5-4ae1-8bf2-a17c57f9b5db.md) · *technology*
 - [How can Democrats combat Donald Trump?](1125f3ce-5496-447b-aef7-03ab4f13df82.md) · *ft*
+- [Conflict puts Pakistan’s economy at risk](d07d15f2-3d17-4c58-b1b3-5bd1f6e0d3b3.md) · *ft*
 - [Swatch investor takes aim at family behind Omega and Longines](6560f7c1-6674-47f8-a47d-0454eab4dc79.md) · *ft*
 - [UK becomes world’s biggest unscripted TV exporter](1c3fdd06-b014-4d40-ada9-8b20754d24e4.md) · *ft*
 - [Polish women turn on Donald Tusk over abortion rights](081e6bad-8a64-4b0d-8265-59d1618b404a.md) · *ft*
+- [Sensible shoes never looked so chic](ae23ec0d-3293-4bd5-ab88-bfdc6671b967.md) · *ft*
 - [A resilient US economy can withstand the Trump tariff shock](362e96c9-9c3b-441b-bed0-e4ff2cdb409a.md) · *ft*
 - [Has Japan been an ant or a grasshopper?](521fcf31-7a12-4756-9e5c-88fa873f0674.md) · *ft*
 - [EU capitals want retaliation against Donald Trump delayed to avoid Nato summit clash](75c45229-ff2b-443f-8078-fcba1a2caa05.md) · *ft*
 - [Investors are misjudging Donald Trump’s resolve on tariffs, Pimco warns](98cce077-f64e-41c0-9635-5901119f77e9.md) · *ft*
+- [Altice creditors brace for next showdown with Patrick Drahi](285c8164-e19a-43aa-aedf-c447ea9f4d4b.md) · *markets*
 - [Ireland leads charge to force Big Tech to vet financial ads for scams](29dd8525-d837-4abd-abc6-761c3bd78638.md) · *markets* (technology)
 - [Donald Trump offers to mediate as India-Pakistan conflict spirals](81e9eb04-d6e1-4817-b2ad-d8330d114f14.md) · *ft*
 - [What impact will the UK-India trade deal have?](c5e719ce-7c9b-4a4d-afb8-0383eaee1729.md) · *ft*
 - [Secrets, spies and smoke: a history of papal conclaves](72005409-1ee6-4d19-9d49-0ec5a35e7eb1.md) · *ft*
+- [Is Japanese anime the next global IP gold mine?](d16c2ac8-3604-4967-8a7a-9beb06b395a1.md) · *technology*
 - [TikTok vs defence: Europe faces a reckoning over the allocation of energy](8cc0c265-e17b-4703-a580-7b5482861c7f.md) · *ft*
 - [Transcript: Conflict puts Pakistan’s economy at risk](e3226483-dc58-4460-b7b3-72a759cd0722.md) · *ft*
+- [Walton Goggins brings White Lotus star power to LA elegy The Uninvited — film review](e065e995-c822-4f9e-b4a8-ca8be03f14ea.md) · *ft*
 - [Private equity dealmakers defy M&A slowdown](03b54dfe-e046-42ae-9cf9-f8ad5c46d188.md) · *lex*
 - [‘I don’t think anybody went to bed that night’: VE veterans share their stories](f7e805aa-8932-4501-8b41-9cc2d37c6aa2.md) · *ft*
 - [The activist winding up Omega-maker Swatch](1b5289af-3583-42b0-8079-ecb75bcce404.md) · *ft*
@@ -35,26 +41,48 @@
 - [How the EU deforestation law aggravates the trade dispute with the US](8f035c12-50dc-4f43-a9d0-8d05a6121089.md) · *ft*
 - [FTAV’s further reading](42ac30b6-050e-44d9-aa7f-283a7eb03e1d.md) · *alphaville*
 - [The Fed digs in](617c339b-d56b-4c90-bdd6-16bbd2d78575.md) · *unhedged*
+- [Toyota warns profits set to fall 21% as Trump tariffs take their toll](e4842724-1cb8-4aa0-ad7f-f3ca93eb4379.md) · *ft*
+- [Emirates posts record profits as passengers upgrade their seats](2babad0c-c3e5-454e-b3c6-ffdc0f22451b.md) · *ft*
 - [Mubadala’s investments surged by a third last year](007541e5-74cf-4e70-911f-fea444994886.md) · *ft*
 - [Yvette Cooper’s shadow looms over UK trade ambitions](507fb94f-3bb5-4d0a-bb3e-c17758ff0fb0.md) · *ft*
 - [Maersk boss says upending global trade with tariffs could take decades](0b393b32-e49d-4bca-8b7f-cce95e9a4f08.md) · *ft*
 - [Now the Romanian leu is kicking off as well](fe51c0b8-ff42-403b-af7b-a0c55511efb7.md) · *alphaville*
 - [Bridge: Key play in suit ensures extra trick while obviating any counter measure](4c9d3ff0-1634-4b5f-bc58-907cbdb0a7d9.md) · *ft*
+- [Heathrow took 7 hours to restart flights after power was restored, report finds](88f28e27-e210-4ee0-b1c4-f04e9d067316.md) · *ft*
+- [Nintendo predicts 15mn Switch 2 sales in tariff-hit first year](0004b399-b6de-48a2-8a11-8a2aa2cc1a31.md) · *technology*
 - [China’s ageing population powers the insurance sector](2e6f247d-88d5-4d07-b496-67cc942350bd.md) · *lex*
+- [The Manifesto House — 21 buildings that showed new ways to live](b565bd8a-35ff-42bf-a05b-7935b3b5e87b.md) · *ft*
 - [Donald Trump’s tariffs will boomerang on US exporters](a18ed1bd-3546-453a-bf11-72b5ac6a56f5.md) · *martin-wolf*
+- [Blue food – yes or euw?](222cf45e-8245-4337-a25f-042452a881d7.md) · *ft*
+- [The case for universities](1517513c-492b-44fe-97ba-f34597e6216d.md) · *ft*
+- [Carlyle earnings signal private equity group is returning to growth](22c9b55a-560e-4ffc-95f1-6c9340dc8b0b.md) · *markets*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](0c3013fe-0c63-4867-9b30-b2aabb941f52.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](0d406b12-b06f-4250-9adc-beb878364d9f.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](0dfaf6b2-e94e-4db8-b72f-a6362de59ce4.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](0e121797-966a-4960-8bec-5167ca31b752.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](118521c4-eec9-4ce2-89b5-ba08e12acfb8.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](15cad9e8-71d1-4c36-a709-3a87ea4c2d83.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](1ec1f125-c90a-4224-9d5d-1e95e73c805a.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](1ffb3884-cbf5-420a-a689-2ecdc80355d5.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](2145a3c0-ed4d-475f-a6f3-a1aedd9cd4e6.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](277e4768-7a1e-4834-8620-670334d69605.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](278ce599-b3b7-4abf-8802-30efeb592b6d.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](2a7467fd-c062-4386-a2d8-0fc09a3e0204.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](2aacc8ff-79c2-49d5-aa84-07a80c96c253.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](311a329b-ad17-4611-b8ae-c51694aeb311.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](31cde1bd-dcd6-4b8c-8bc7-9873fc6c19db.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](334f6421-bc77-4bb1-ba0c-186b527f1833.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](380965cc-9471-4aa0-b961-5efb568036ba.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](475f87c7-9ad0-4b25-8e7b-84d83dfc00b0.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](499c0018-8c96-409b-9b0c-752eb3e8a907.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](4ba45e82-3fa6-4ac5-a310-64443a8aeb26.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](51bc57e9-f2fb-4da4-a164-8b23bb47c081.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](5273bffc-6ad8-46ac-b939-b4ecf5822452.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](533ab941-c66a-44ff-8c55-478dca665424.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](53444e12-a071-4312-8cac-8c5cbf7e898d.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](54153e8a-005e-4fbf-9d34-2062da109e51.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](54dc1b72-46a5-49b3-a8e5-65ba6dc9e793.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](581416d0-a738-4d32-ad10-6783401d3f31.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](58c562b9-a0e6-46eb-93cb-d25205ca03a6.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](5ab336a8-47c7-4434-97f4-5a7e6e68ac84.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](5b3bf8ff-9cfc-40c8-8514-0c301dc2133e.md) · *ft*
@@ -62,27 +90,43 @@
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](68224219-0885-4c3a-90d1-d96bb526e887.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](6a668508-2cf9-4801-a355-7dfac81b4944.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](70e2e06d-7372-46d9-8363-0b93e0ffbdbf.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](71a0b4ae-6e7b-4a93-b009-aac3b041faf6.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](7765d251-a314-4580-b53f-2d3e5882f4dd.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](79064719-0c00-4273-ba5d-8ec688bddb1d.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](79c01942-4ccd-4c4d-aaeb-59e859499b1d.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](837089a0-4346-4fb1-a2b8-0c5d31944190.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](84133530-c99b-4fee-9e4e-c75f3306d436.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](84974670-23d8-4b22-9b03-f940e56ef9a3.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](89e470f4-45aa-4541-bae2-63e2c32e3d6a.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](8b359bc1-f701-41d3-b145-acba8bd674a3.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](8fd5a936-a0c7-4aaa-9959-8fd022288cb5.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](91d68141-0196-47f1-b251-b0cb166ffcb1.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](92772944-9668-4868-b72f-c2f06ce6ec8b.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](95b03e4d-e251-47ba-bdba-9bd3c46190f2.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](9691f7a5-ec3c-478e-8c05-f424897c2de3.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](99c56867-a64f-4454-9e2d-c60b0b04677d.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](9cc7c1d9-b241-4085-baa9-843c507db462.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](9d1b6e5d-baa1-47de-81f7-231a4e8679fa.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](9ddf3955-ca82-438f-85ac-22c396ce647e.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](a2798f89-5239-47d3-a8ad-bef89ff590a1.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](aa167139-070a-41fa-bb3b-8457de81208a.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](af555f7c-b976-4793-9ce4-23b35d074f30.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](b52444fd-06f9-4e2f-b54f-b8cd0f831aaf.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](b65948f5-3e78-40b2-abe4-ee026e73f643.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](b91b4a08-7f85-4381-830a-67ef6cd441cd.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](b9b4b291-c4ab-4b91-a980-7fdbe881ea5d.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](bfc1d1c7-531c-40c8-9949-181e7f543535.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](c17bdeef-3c60-40f0-8a5b-1301f549ce91.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](c5754727-ace2-418c-8d68-ecf0daaeadf0.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](cd00eab6-637b-46cd-8c64-c4b017cc7261.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](cf93ff77-d470-4a54-a1ef-f8d5ce3abb37.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](d069feb9-a7b3-423b-b1f9-fc69f299b6ea.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](d43d2b3d-1b3e-4496-96db-aa407ff17306.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](dd41d902-21f2-4a1d-9684-205354fa3c9a.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](dfd766a8-9a5a-4933-b6df-2c3670fadba4.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](f0198c94-db9f-4ef3-99ff-c1b782127f05.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](f0356ccc-50c7-4392-bba9-1b0ca5a13322.md) · *ft*
+- [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](f5b9571b-1c1e-4ad8-8596-08b1e597ef85.md) · *ft*
 - [UK-US trade deal as it happened: Washington and London agree first pact of Trump’s trade wars; BoE cuts rates and warns of tariff hit to growth](f90cc99a-35bb-4d81-b8cb-a3bb7c3df82b.md) · *ft*
 - [We are all secretly craving an all-white room](5601a7a0-c971-412f-b71f-07da44009d85.md) · *ft*
 - [Could the US coal industry make a comeback?](445a8546-f3f5-4465-9bc1-7ebb9fd7bb41.md) · *markets*
@@ -94,24 +138,34 @@
 - [Joyce DiDonato shines in a Jephtha rich in musical pleasure — review](91e1e390-5253-4569-8767-380ac11ff39c.md) · *ft*
 - [Almost half of England’s higher education providers braced for deficit](6dbdfc60-9d83-48ff-9b34-db3ddd08d5b1.md) · *ft*
 - [Bill Gates accuses Elon Musk of ‘killing’ children with USAID cuts](bdd9bb89-ac3c-4043-9ca4-bc7efbd41fed.md) · *ft*
+- [OpenAI still has a governance problem](49ad6c69-9b67-48da-a274-8408dfdaa7cb.md) · *technology*
 - [EU companies in China see some benefit from Donald Trump’s trade war](a4f155ff-4b75-4bb7-9463-212bf168ba3a.md) · *ft*
 - [Bank of England cuts interest rates by a quarter point to 4.25%](f10ecd82-aff7-4b25-8c8a-e4f24826273d.md) · *ft*
+- [EU threatens tariffs on US cars if talks with Washington fail](17a5f5f3-591a-475d-8f08-e112a12b66b7.md) · *ft*
 - [Federal Reserve holds rates steady as it grapples with tariff uncertainty](c916d225-84dc-4ea8-91e9-1ed6366adf25.md) · *ft*
+- [The Wedding Banquet film review — reheated farce comes out lukewarm](c99592e0-07bb-4f8a-8799-91cb8cf2b630.md) · *ft*
+- [The Surfer film review — Nicolas Cage catches waves of hate in blackly comic thriller](1d8a26c4-74d3-45ca-895c-baf2efc5fb2b.md) · *ft*
+- [The Assessment film review — Alicia Vikander puts prospective parents through the wringer](239b18d5-581b-4156-8b70-f88939e7b49d.md) · *ft*
 - [Smiths Group kicks off break-up with move to sell £1bn unit](7feb5391-204c-4118-a945-7513ec927a0e.md) · *ft*
 - [Bill Gates is giving away $200bn. Can his plans survive in the Trump era?](0cb4b390-9150-46df-9d81-9c70806d7b50.md) · *ft*
 - [UK regulator to ditch Northern Rock-inspired limits on building societies](6ecefee0-98c6-4701-b1c5-b84bf6902548.md) · *markets*
+- [Merz averted disaster, but the knives are out](54c4cacb-093c-476b-8450-06ffd238176b.md) · *ft*
 - [Maga’s ‘Gulf of America’ rebrand gets the big-oil endorsement](8210f77b-233e-40cf-8960-c8b8d8b719de.md) · *alphaville*
 - [PinkPantheress: Fancy That album review — figurehead of Gen Z pop knows how to tell a story](3ead3ea9-6f7e-4098-b046-a52f38a8e75a.md) · *ft*
 - [Coinbase agrees to buy Deribit for $2.9bn in digital market’s biggest deal](3c6dcb79-44a3-465d-9c15-9816fe85944a.md) · *markets*
 - [Mann, so confusing](fda3912a-af1a-4f8f-ae8e-d26025ed62ce.md) · *alphaville*
 - [Mass starvation of chickens at state-backed South African farm sparks uproar](95f752c3-3fe5-4dcf-bfb6-08e91c8f1533.md) · *ft*
+- [Uncommon Ground — Patrick Galbraith’s nuanced take on the freedom to roam debate](51c98970-cd66-47f3-87ec-785f63370397.md) · *ft*
+- [How John Swinney revived the SNP in Scotland](dfd6ec56-cbc2-4920-ae79-4ea4d50936a5.md) · *ft*
 - [Robert Prevost becomes first American pope](09835f74-45ca-4064-b16c-4cb801acee55.md) · *ft*
 - [Experts sent in to rescue debt-laden local authority in northern England](e5024825-402e-48db-8b3f-74af3faaaa64.md) · *ft*
 - [Carvana’s profitable new look is more than just a paint job](452be563-dbcc-474c-af8b-10c2fbf56a12.md) · *lex*
+- [Bank of England vote split hits hopes for faster interest rate cuts](d460c94a-1ec7-4ab7-80ca-59793a767f97.md) · *ft*
 - [Corporate share buybacks were a shock absorber in April’s sell-off](33324e54-a1a5-4668-9943-aff52adefb7b.md) · *alphaville*
 - [Britain’s trade deal with Trump may not be good news for the world](7e92d393-c08d-4be5-b349-403de6b70fbf.md) · *ft*
 - [Pakistan’s bellicose army chief is playing with fire](c150e851-d42c-4b46-a737-89de6bc94210.md) · *ft*
 - [Britain’s trade deals are a starting point](66464e48-74a9-4a65-913b-6d9dcdae07ba.md) · *ft-view*
+- [Milken mission: Trump dispatches Bessent to calm the financial elite](33f80d29-3f60-4efa-9c7c-0d67b639b7ad.md) · *ft*
 - [FT quiz: the week in news](4eb5eac4-8284-4547-be7d-dfd6ffc05247.md) · *ft*
 - [Bulgarian spy helped Wirecard’s Marsalek plan Kabul airlift for CIA, court told](17c95018-436d-43c8-8ee6-d3b05ef11521.md) · *ft*
 - [Months of talks, then a late scramble: how the UK finally struck a US trade deal](1acf796a-4cfd-4c10-88c9-31901c353df5.md) · *ft*

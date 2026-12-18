@@ -1,16 +1,79 @@
 # 2025-07-02
 
-12 articles · [July 2025](../README.md)
+75 articles · [July 2025](../README.md)
 
+- [Letter: Nato needs better measure for defence expenditure](7991cde4-8f74-4721-a491-abfd6a01e373.md) · *ft*
+- [Letter: FedEx founder’s influence is evident everywhere](fcc0daae-53c4-46f6-95a1-32f1b8521646.md) · *ft*
+- [Letter: Climate, home insurance and unfair burden sharing](26a03bdd-bf2e-416d-b075-1fdae4095d9c.md) · *ft*
+- [Is Donald Trump’s ‘big, beautiful bill’ a political curse for Republicans?](35bf4104-1435-49ce-bd60-04aed880c9eb.md) · *ft*
+- [Letter: Airports are missing a trick](42df6388-45ef-44b5-949c-8702f01c1e7b.md) · *ft*
+- [Letter: The crunch comes when Americans refuse to finance the deficit](ddbf2ddf-d26e-4d10-9a7e-8120aa998732.md) · *martin-wolf*
+- [Qantas hit by cyber attack after FBI alert on Scattered Spider group](255cdc1d-f31e-4199-ad95-4666a0a660a2.md) · *technology*
+- [Philanthropists find new ways to give in the face of Trump’s opposition](078e3bd4-9a68-4ed2-8bea-3ce35cc477cf.md) · *ft*
+- [Transcript: Hong Kong’s bull run leaves China in the dust](7e36a648-761e-4fc1-81c8-3701fbff14bd.md) · *ft*
 - [The Wolf-Krugman Exchange: The future of the postwar system](0d1b8040-3eca-40f4-bf2f-802a9893c096.md) · *martin-wolf*
 - [Hong Kong’s bull run leaves China in the dust](b0a8089a-e9de-4f46-8f21-d2912d1547ec.md) · *equities*
+- [How oil traders called the Middle East war](f4cf2be6-0682-485f-a85a-6cbf5fa7c3ff.md) · *markets*
+- [UK wealth manager SJP seeks to draw a line under its past troubles](7fdbd91d-6a7e-482a-ab15-aaa25712e60c.md) · *ft*
+- [Enter the Edwardians: the era’s elegant houses are levelling up](ec380f59-5e47-49db-8b33-b808c6a161c1.md) · *ft*
+- [Tech venture firms deploy private equity ‘roll-up’ strategy](74db4959-5980-4ca3-8a46-f058ef477411.md) · *markets* (technology)
+- [Georg Jensen’s silver linings](6fe4af36-7b2a-48cd-ac16-6dd418d1606c.md) · *ft*
+- [Mpox epidemic strains African health systems after US aid cuts](818e017d-8055-4521-b51e-c0291019bdd8.md) · *ft*
+- [US steps up pursuit of hackers linked to North Korea’s nuclear programme](e6fdbe56-1dce-42dc-bce1-fe92d973117f.md) · *markets* (technology)
+- [Gen Z acquires taste for drinking as cost of living pressures ease](1ae55e45-64a6-463a-b04b-198ee324115e.md) · *ft*
+- [Fancy Marilyn Monroe’s candlesticks? The tale of Manny Davidson’s collection — and a Shakespearean family feud](466f89f1-546a-44f0-a7f9-81d2d1bb5dfa.md) · *ft*
 - [An ‘Amazon of guns’? Welcome to the ‘parallel economy’](ced7d140-e0e0-4d83-810b-22fd8d4c8bd9.md) · *lex*
+- [Savers should be able to tap private assets through Isas, says IA chief](d56fe449-98ef-41f1-8aaf-9ac48fb906a4.md) · *markets*
+- [Zohran Mamdani is wrong — of course billionaires should exist](d441c292-33d5-4be7-8d98-5fea2b2f3aa0.md) · *ft*
+- [Can I take my Aussie pension without being taxed in the UK?](4458f2d4-7a7f-441f-9bc1-40e8fca651dc.md) · *ft*
+- [EU’s shift to a US savings model risks dismantling its social contract](052e4794-915c-475a-8179-6b5ca2de75f0.md) · *markets*
+- [Kennedy is a shot in the arm for the anti-vaccine movement](6710e1da-c5ed-4f5d-9d59-814d17f7984d.md) · *ft*
+- [EU to exempt heavy industry from carbon tax on exports](47ada854-9a94-4528-b916-f9926cf4ec42.md) · *ft*
+- [Life sciences plan delayed over pricing battle with pharma industry](216f12c0-d709-41ce-ba09-d570025332a9.md) · *ft*
+- [Matthew Freud sets up sale of PR firm with help from George Osborne](0018285e-dcf4-4217-92c0-3efafeaad136.md) · *ft*
+- [EU blocks Britain’s attempts to join pan-European trading bloc](0cb56d25-b08a-42cc-83bf-2979208a6745.md) · *ft*
+- [European junk bond sales hit record as investors cut US exposure](7c6fa795-6e6e-457c-bc0e-54fbd2c5a65a.md) · *markets*
 - [Come have drinks with FTAV in London on July 10](b4ba09b3-029a-432f-ba12-bcc3a52c8422.md) · *alphaville*
 - [FTAV further reading](cf6c7784-b116-4308-8fa1-4354caa62e82.md) · *alphaville*
+- [How unholy alliances are defining fight for next EU budget](efbb82fe-402f-4ada-8e41-374e9044cf0b.md) · *ft*
+- [Transcript: The future of the postwar system](ac62327c-e3b9-45cb-bb9c-a41743aee657.md) · *martin-wolf*
 - [The jobs market puzzle](f20c215b-755e-476d-98f6-2c9af683ff44.md) · *unhedged*
+- [Donald Trump says Israel has agreed to conditions for 60-day ceasefire](ab4d1700-7828-4048-96ba-30d5a4dbf725.md) · *ft*
+- [Dalai Lama defies China by asserting ‘sole authority’ over succession ahead of 90th birthday](03eaadc3-0588-4cdd-b909-88fc1b5b3c8c.md) · *ft*
+- [Hong Kong property group’s shares jump after $11bn debt deal](b79e34bc-c383-46ec-9da7-198792fcf0d4.md) · *ft*
+- [KKR pips Advent with £4.7bn offer for UK industrial company Spectris](38a11674-44c4-4f06-9985-490f25ae43ca.md) · *markets*
+- [Greggs shares tumble as hot weather prompts profit warning](a56e6154-560e-4384-8dd9-02f61d2bbd5d.md) · *ft*
+- [Welfare retreat means UK cannot axe two-child benefit cap, Rachel Reeves to tell MPs](e4ffe485-e5de-47cd-b595-06f2eecb356f.md) · *ft*
+- [EY broke US audit rules on Shell mandate two years in a row](3c64ed46-fc82-4ce3-ae63-7d26036e2cec.md) · *markets*
+- [UK benefits bill will keep rising without NHS reform](4610af5f-071d-40fe-af75-2b132d434afc.md) · *ft*
+- [Ukraine summons top US diplomat after Washington halts some arms supplies](b69e327d-95a3-487d-a9b6-6a72ef48ba61.md) · *technology*
+- [Recipe: Ravinder Bhogal’s spicy watermelon salad is a hot day hero](36b967ec-dbb7-439c-9201-a1634386db58.md) · *ft*
 - [The ‘we’re still dancing’ quote of our time](7ed3ddc7-0229-40c6-87a6-d0946760a165.md) · *alphaville*
+- [Trump shadow hangs over global development talks](33fe0b3f-02bf-4ac1-b51d-d9d31f3ebce8.md) · *ft*
+- [Love Forms — the alchemy of great fiction](a34feedf-d336-419f-a7f4-ecd69ff3b148.md) · *ft*
+- [Keir Starmer is preferable to his party](e68dafea-c18b-4fb5-a554-c51996669473.md) · *ft*
+- [UK’s City watchdog expands rules on bullying and harassment](4e907b97-3c6a-456d-b5e7-2b41269b9e39.md) · *markets*
+- [Starmer moves to bolster Reeves after tearful Commons episode fuels bonds slump](b323d385-6fac-4745-be1b-ac4512813bcc.md) · *ft*
 - [Tariffs test Japanese carmakers’ shock absorbing powers](a763eb56-c61b-495e-9daa-5d2dcf59394b.md) · *lex*
 - [Warner Bros Discovery’s ‘Red Divorce’](ac218054-0a35-40b9-bf5e-68654f43a28c.md) · *alphaville*
+- [Satellite backed by Google and Bezos to track methane is lost in space](9d2a2842-09e8-4d14-addf-cbac4adaf95e.md) · *markets*
+- [Which UK taxes are expected to rise in the autumn Budget?](3ee64db7-f622-42c4-a6f6-aa57a5b16a02.md) · *ft*
+- [Bumble chief criticises staff for ‘freaking out’ over London job cuts](d1f8e7f1-dbf2-4a85-8a59-f42febecb5de.md) · *technology*
+- [The Gilded Age review — Julian Fellowes’ lavish period drama returns for a diverting third season](c175a063-c33c-41ef-b149-735a36e73054.md) · *ft*
+- [Vermeer’s Love Letters — moments of grace from everyday life](172cb12f-e41f-4f2f-94ea-bd5b22e55e4c.md) · *ft*
+- [Democrats stage show of resistance as Donald Trump’s tax bill moves ahead](c13e38c0-90c0-4647-8e2e-520fd923bbd8.md) · *ft*
+- [Shares of health insurers fall sharply as patient care costs jump](70e39626-c8b2-4fda-953d-e577f0ef0129.md) · *ft*
+- [Blame game engulfs Labour over botched welfare reforms](5e42168f-65e5-4902-aeb0-b6b388f44d13.md) · *ft*
+- [Real support at work means time off when you need it most](23ad522b-9048-41ba-89c9-e7553ad9af21.md) · *ft*
+- [Microsoft to cut 4% of staff in new wave of lay-offs](3e656455-8dec-40ec-92f7-676fc5ae873c.md) · *technology*
 - [TSB gets its moment in the Spanish sun](e68287c3-2920-45f0-bd3c-914951b5e915.md) · *lex*
 - [Investors fret over talk of AstraZeneca US move](683a0c27-7cf7-403d-9f31-c65290c50fc8.md) · *equities*
+- [Starmer and Reeves’ gilt trip will not spur the Bank of England to act](331d8e94-dbe4-43ef-ba45-dfc749e6c5f8.md) · *markets*
+- [Senior UK judges order probe into false MI5 testimony](2c5cc0b8-e676-437e-a8ba-3816dba2d7b7.md) · *ft*
 - [Give commerce a chance in eastern DR Congo](b1bbfa24-4a3f-46ea-aee4-e1627f51b61f.md) · *ft-view*
+- [MPs vote to proscribe Palestine Action as a terrorist organisation](07ae77c7-de06-430e-95c5-d34625ebd375.md) · *ft*
+- [Armour maker Kevlar targeted in $2bn private equity race for DuPont assets](c256e7c4-6db0-41c7-8b02-a7fd499b2563.md) · *ft*
+- [How Goldman Sachs won big in the Fed’s annual stress test](bb658ce5-95a8-4888-a253-8f3b8ea10f36.md) · *ft*
+- [FT Crossword: Number 18,097](9c465f9b-a462-4895-a5b1-d1e570720982.md) · *ft*
+- [OpenAI signs $30bn data centre deal with Oracle](b4324903-ff53-48c2-bf71-4151cd4f68d0.md) · *technology*
+- [Apollo-backed Athora buys UK’s Pension Insurance Corporation for £5.7bn](8202d3cb-5399-416a-8920-9c44187efae0.md) · *markets*

@@ -1,47 +1,73 @@
 # 2025-05-05
 
-52 articles · [May 2025](../README.md)
+89 articles · [May 2025](../README.md)
 
 - [Letter: Capitol Hill has had a love affair with the dollar](c573cf32-9d91-4f4e-8e3d-dd1bfa055a15.md) · *ft*
 - [Letter: Opposing world views writ large for all to see](50b4b7d3-49c6-447d-aa55-1c34513deb90.md) · *ft*
+- [Letter: Gen Z lays new ground rules for life in the office](4594d974-2085-4ac3-9802-55e020186d6c.md) · *ft*
 - [Letter: We will pay dearly for inaction on climate issues](b6d8414c-5f2b-4035-ae69-dff7f1824d75.md) · *ft*
+- [Donald Trump says he will impose 100% tariff on movies made abroad](76cd7c19-9e2e-45ce-ab77-1e3dfeea3821.md) · *ft*
 - [Will train WiFi ever work?](99cca750-02d9-4fdc-8a22-b79465788446.md) · *technology*
 - [BT rival Community Fibre posts first profit as other altnets struggle](bbec2c03-c631-406e-9eea-f24548b73e39.md) · *ft*
 - [Berkshire after Buffett](02490dac-9caa-42ae-94d8-ad42fea2113d.md) · *markets*
 - [Martin Wolf talks to Kenneth Rogoff: Trump is accelerating the dollar’s decline](2c2bbc56-6f77-454a-8340-53fe0cab4f02.md) · *martin-wolf*
+- [City rift opens up over the ringfencing of UK banks](41c39a71-cd76-49e5-937c-78f22df344ba.md) · *markets*
+- [De Beers chief says Donald Trump’s diamond tariffs are of no benefit to US jobs](cd2a620f-a360-42cc-81b9-12d7ee23ffe9.md) · *ft*
 - [Inside Israel’s ‘Gazafication’ of the West Bank](93077988-2dea-42da-989a-bada3c5e7442.md) · *ft*
+- [The one region where the traditional right is on the rise](c379c603-0e3d-4530-a406-3807f928ab79.md) · *ft*
 - [Bankers who lament ringfencing should watch what they wish for](d4d549ca-b8c6-40c5-984f-1d02e66f87df.md) · *lex*
 - [High mortgage rates and tariff uncertainty drag on US housing market](a27270aa-bdfd-4f41-bcb7-268e390b35a7.md) · *ft*
+- [Global volatility is a reason to lean into emerging markets, not flee them](b90e197b-ee90-48fc-9f4e-0e8946e44d7a.md) · *markets*
 - [I married a pony and other tales: a new podcast tells the colourful story of Jerry Springer — review](6f3bcb1e-4138-4adc-9a0b-144416952444.md) · *ft*
+- [Broken justice: the return of the ‘Italian torpedo’](35e639df-dd4c-4b09-9478-24b0e9384546.md) · *ft*
 - [Best new debut novels — from Nigerian house girls to Arizona gun merchants](8d9fcb8f-c625-4424-9d61-6409fa89062e.md) · *ft*
 - [Does Mercedes-Benz’s new electric G-Wagen cut it in the rough?](5fafb273-27b3-485f-88f4-d9671d603350.md) · *ft*
+- [How does Trump really feel about Big Tech?](9bc55eac-d175-4c29-a89f-bbb20520fe89.md) · *technology*
 - [EU food safety chief warns of bird flu threat to pigs](9c16b025-0514-4670-92a7-be28ca743d85.md) · *ft*
 - [AI law firm offering £2 legal letters wins ‘landmark’ approval](e56cb23e-bc10-4235-997c-186df5bd963c.md) · *technology*
 - [Vatican pact with Beijing weighs on papal frontrunner](b5d14eaf-c7a3-4aa3-a95c-9f9f4baef649.md) · *ft*
+- [‘Sitting ducks’: the cities most vulnerable to climate disasters](57835a0c-9e58-4c1a-9c5a-f6a4cbe3f748.md) · *ft*
 - [The garden designers’ guide to outdoor furniture](19b43150-fb6b-4399-9cb0-7e9c0dec00bc.md) · *ft*
+- [Saudi companies retrench after fall in oil prices](1a3a2bb6-2761-451a-a81d-0699d75c7110.md) · *ft*
 - [Private equity’s best days are over, says Egyptian billionaire Nassef Sawiris](cb3eb78e-8412-4af3-a29e-2200f9816ae5.md) · *markets*
 - [Trump has created a chance for the euro to rival the dollar](c02cdfac-8c46-4b67-9a3b-2aa4312852b9.md) · *markets*
+- [‘Feed the gorilla’: How corporate America fought Trump’s tariffs threat](26c793df-5d74-4423-aa9b-45f35d0cb942.md) · *ft*
+- [An end to sandwiches and protests? The rise of the virtual AGM](7941a89b-a165-4106-900c-51e495a905a7.md) · *ft*
 - [Phoebe English, Britain’s quiet fashion warrior](437ae69f-7a58-444e-8c3f-1f169b4daa5b.md) · *ft*
 - [Maker of AI ‘vibe coding’ app Cursor hits $9bn valuation](a7b34d53-a844-4e69-a55c-b9dee9a97dd2.md) · *technology*
 - [Ministers look at trimming back home insulation pledge](cc438467-4ea5-4675-9387-c1d516c40276.md) · *ft*
 - [Transcript: Berkshire after Buffett](85a5b1e6-6089-411f-a627-23b3c6dc5e53.md) · *ft*
 - [Letter: An addition to make cocktail purists quibble](7252ac47-badd-4d79-9c6f-7d1101725f1a.md) · *ft*
+- [Letter: Farage poised to play pivotal role in election](6ac666bb-7c53-4ef9-8601-3dd9cc83aad1.md) · *ft*
+- [Letter: Blair offers a false hope with his reliance on new technologies](20f43bdf-313c-4f3f-a3ba-80f1f585f6b3.md) · *ft*
+- [Transcript: Martin Wolf talks to Kenneth Rogoff — Trump is accelerating the dollar’s decline](a5ba2569-e8a2-4888-ac88-6808bbe9670a.md) · *martin-wolf*
 - [Why the EU and Nato fear Romania’s hard-right presidential frontrunner](97503da5-6dac-4647-ba7f-e2ad88cd60f8.md) · *ft*
 - [Warren Buffett to step down from Berkshire Hathaway](4366e420-a879-490a-a1f7-282fb3291e49.md) · *markets*
 - [FTAV’s further reading](8b817b1e-02f3-4d1d-bf4c-e6cb2747aabb.md) · *alphaville*
 - [The US labour market is holding up](5736b684-3b8f-4808-8fb0-aa35143d9465.md) · *unhedged*
 - [Boris Pistorius stays on as Germany’s defence minister in Merz’s coalition](37f9c6f5-17c0-4fee-a729-8475a8bc9a2d.md) · *ft*
+- [Taiwan dollar jumps 6.5% in two days over trade deal fears](aa5ba27f-89b1-4948-ad59-8c2f7f85af24.md) · *markets*
 - [The Taiwanese dollar’s torrid rally](9820b97e-a61d-4e46-b5b0-6c4b4eed1c51.md) · *alphaville*
+- [European bank traders deliver best results in more than a decade](37ed62d5-1e39-405f-aaa9-4a8213be03f1.md) · *ft*
 - [Santander raises €7bn from Poland sale](0969cccc-8d1e-4576-96a1-98ccccc749cd.md) · *ft*
+- [Israel security cabinet approves expansion of Gaza offensive](0dc68824-763a-48dd-808b-35544087c6b1.md) · *ft*
+- [Blackstone offers €200mn return guarantee to fund UK railway arch deal](6d1deebf-def5-4394-a7af-2729dd19d100.md) · *markets*
 - [Bankers urge US companies to use reprieve in market swings to sell debt](be964ed1-4bf8-440c-a4fe-e7aa3993b52d.md) · *markets*
+- [Why the EU beats Trump at the art of the deal](d69ac831-4f05-4090-beed-eb69ac8b3c61.md) · *ft*
+- [Hot property: five homes by Swiss lakes](e4f752ce-3445-4a3a-87e6-b16f5fd3d67d.md) · *ft*
+- [Lessons from Canada’s carbon tax saga](93ec97a3-8159-400c-8f06-9e7d27fd0c4f.md) · *markets*
+- [The Ikea dream may be dimming for the young](d6333989-8c37-4d45-9e68-ffc0d2956e15.md) · *ft*
 - [A tentative reset between Britain and the EU](4fde34d6-3894-463e-aefe-bc415cadffbb.md) · *ft-view*
 - [Berkshire shares slip as Warren Buffett prepares to step aside as CEO](c0ee1d82-c446-4f69-b8ce-b3329783b3b7.md) · *ft*
 - [Romania’s presidential election pits Maga-style nationalist against pro-EU centrist](4fce9435-c614-4204-9ea9-304661fbab26.md) · *ft*
 - [Are we too pessimistic about America?](6688fea5-8474-4571-b496-2cc17f5c1a0b.md) · *gillian-tett*
 - [Sunoco strikes $9bn deal for Parkland to form North American fuel distributor giant](478743dd-1f6b-4433-918a-dcc48f77e2d5.md) · *markets*
+- [3G Capital to buy shoe brand Skechers in $9bn deal](3af40a5f-c5e9-45b5-a829-49af5cd97bc6.md) · *markets*
 - [The great soap opera inheritance](d4d80ee7-e499-49c6-9e49-c05901d5e318.md) · *ft*
 - [Emmanuel Macron says Donald Trump’s academic crackdown threatens US](923d396f-e852-4744-927a-282cec116766.md) · *ft*
 - [Bill Ackman completes quest to launch Berkshire Hathaway lookalike](b68ce0d7-822e-4716-80e4-f4220bc2efb3.md) · *ft*
+- [Film industry reels as Donald Trump threatens 100% tariffs](dcd6adeb-988a-4c86-b689-9ec2d8cf3946.md) · *ft*
+- [US coal producer Peabody threatens to terminate deal with Anglo American](fc38d416-14e0-4ab6-8778-cfc4b8e5caa4.md) · *ft*
 - [Surprise tariff winner: other people’s unwanted stuff](302ca22d-6ad4-4968-beee-d5721ee2df3d.md) · *lex*
 - [EU to set 2027 deadline for severing energy contracts with Russia](aa9f1298-c62a-422c-ba12-5c410394ecce.md) · *markets*
 - [How Nigel Farage has gained ground with trade union members](99f22666-c2f0-4485-aa86-317b7fd9575c.md) · *ft*
@@ -49,8 +75,19 @@
 - [Warren Buffett’s legacy: fantastic returns and a troubling precedent](fdfe59db-a9da-4fbc-96ef-0c16f9b3e342.md) · *lex*
 - [OpenAI ditches plan to convert to for-profit business](9a1e68d6-0a84-40bc-9085-0c8fb7c0f598.md) · *technology*
 - [Israeli warplanes strike Houthi targets in Yemen](b103e3c9-7bd1-4fe9-86b2-de60451baa66.md) · *ft*
+- [Ford expects $1.5bn profit hit from Trump tariffs](c0561a20-137b-49be-8eb4-d5aaaa8e5763.md) · *ft*
+- [Mattel accelerates efforts to move production from China as tariffs hit toys](48f9fcc5-6129-45ba-8087-fff3f5aaf2e0.md) · *ft*
+- [EU set to make it easier for UK professionals to work in the bloc](9817a913-cd17-433a-b8f5-f2d6771dc133.md) · *ft*
+- [PwC to slash 1,500 US jobs](1f9be9f0-2905-4a46-8752-5630e507eb31.md) · *ft*
+- [Credit Suisse to pay $511mn over helping wealthy Americans hide more than $4bn](be5af5b4-8008-47b9-8a9b-3b368f08ddf3.md) · *markets*
+- [FirstFT: OpenAI abandons for-profit plan](687b0166-27c3-426e-abc0-bd449e71bcd6.md) · *ft*
+- [Palantir shakes off defence spending concerns with boost to revenue outlook](da096707-9448-4576-864f-04b9c9db919b.md) · *technology*
 - [US oil output has peaked amid price fall, top shale producer warns](9e9192ba-02f1-4034-aaf0-200270d0f6d7.md) · *markets*
 - [Donald Trump to block Harvard from federal grants](5c8bca38-8e6d-4df1-bbb1-d84e0b2a5962.md) · *ft*
+- [FT Crossword: Number 18,046](0152f643-1e2a-4cdd-a02f-52a9830c80fc.md) · *ft*
 - [No quick fix for trade rift between China and US](6d3bae31-3c22-4734-8bd1-4c9236f25d55.md) · *ft*
 - [Letter: Electoral chop and change](d414d090-e954-46ee-a708-5c043f606ede.md) · *ft*
+- [Letter: Fiscal discipline to the fore](4df016c5-b07f-4f7d-8ef4-8ff6b08c019d.md) · *ft*
 - [Letter: Britain must take the lead in the green revolution](dcbbad0b-d49f-4385-9f99-2edee3c1db31.md) · *ft*
+- [Letter: Reeves follows in footsteps of world’s top crypto hubs](88467019-4213-4e87-ae31-39201d1e0cde.md) · *ft*
+- [Letter: Pirouetting soldiers belie lack of civic freedoms in Vietnam](d8267be5-fc63-4c33-8c4f-c9dd3ab67111.md) · *ft*

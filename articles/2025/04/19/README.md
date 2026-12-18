@@ -1,29 +1,49 @@
 # 2025-04-19
 
-25 articles · [April 2025](../README.md)
+45 articles · [April 2025](../README.md)
 
+- [Letter: Embarrassing tapas tip](7d6b3a34-bea9-4d14-bfb0-b227360f9f17.md) · *ft*
+- [Letter: Old soldier’s memories of training for winter warfare](04ff1ecc-7280-4de5-b229-b51c3143e176.md) · *ft*
 - [Letter: Recalling the glory days of Franco-British film](f53a5a40-e6ca-4873-a0d4-aa63034f01f4.md) · *ft*
+- [Letter: Capricious unilateralism, the opposite of partnership](4f6aadaa-b9dd-4472-92dd-83b2b0a6885a.md) · *ft*
 - [Letter: On the money — how Gatsby foretold Trump’s America](1a9353cb-fb0e-4618-83f8-38b0a8b09a0e.md) · *ft*
+- [Letter: Nothing clockwork about relationships in later life](822ce691-3528-4d5f-b040-8e575a367569.md) · *ft*
 - [Letter: Nixon, not Kissinger, was originator of pivot to China](4ec7ab59-6475-4d51-8770-e3911f76ffb0.md) · *ft*
 - [Letter: Prawns, not pawns for this chess grandmaster](88ea561e-bd0b-468c-b91c-74e50a137f6c.md) · *ft*
 - [Letter: How overweight elders live longer than their thinner peers](658a815e-bea8-4fb3-ba48-2e8d238764da.md) · *ft*
 - [Time to think the unthinkable about bank regulation](40f6bb03-8efe-4561-a423-e12d0a623fb0.md) · *markets*
+- [The 16-hour piece that puts pianists in a trance — or drives them to tears](a45962c7-1e3d-49f2-81ac-ad0f839ea951.md) · *ft*
 - [Hate overhead lighting? Kelly and Johnson’s ultimate antithesis returns](419a55a6-9f05-400e-99c1-1114ea23a0b9.md) · *ft*
+- [A different economic outlook](0b64c1e7-6650-4f16-b6e1-e36078faef55.md) · *ft*
 - [Salif Keita: So Kono review — Malian star returns with intimate acoustic album](ac689201-eba8-4fea-94d2-40a432dfae38.md) · *ft*
 - [Why I’m a convert to daytime clubbing](edd6361b-0015-4235-9598-1b99cb468e2a.md) · *ft*
+- [It would be so much easier if we said what we thought](71a7bac1-8d12-4da3-8770-87666331608a.md) · *ft*
 - [Neil Woodford times his second coming to perfection](640d5805-1ca5-4d25-9b44-78ce6e8ab212.md) · *lex*
 - [With a Vengeance album review — Sherelle flies the flag for UK dance music](fcedfc15-17e6-4bb3-b549-d4621721b919.md) · *ft*
+- [What does music gain from or lose to technology?](8abf26c9-3c6f-46b5-98fd-ee4ee211dda0.md) · *technology*
 - [And now a word from your chef: ask your server, not me](e235f8d0-c252-4a57-aa37-b4686d77dbcb.md) · *ft*
 - [What abundance can’t achieve](d7d4e66e-ba37-47df-9991-472828102328.md) · *ft*
 - [An ode to an elegant age](4c52ba0e-e756-485a-ba64-31fef121ac85.md) · *ft*
+- [Deep into the Sahara, on a Mauritanian adventure](7c7d7eb9-a6a9-463c-9588-7d9cc03b5c46.md) · *ft*
 - [Are you AI, or simply a grammar pedant?](5ed46ace-b0dc-45b9-9569-a614fcd994b2.md) · *technology*
+- [Can hypnosis cure our harmful spending habits?](9ceda1c1-6f94-43ff-a5b8-6303901da086.md) · *ft*
 - [Wagner: Der fliegende Holländer album review — Lise Davidsen roars like a North Sea gale](d000c7b1-743b-43e3-926d-1b25c845e67a.md) · *ft*
+- [Meet Rakhi Singh — the time-travelling violinist bringing together baroque and techno](e6f34b85-9fe4-4563-8720-9024979cf0a0.md) · *ft*
+- [Welcome to slop world: how the hostile internet is driving us crazy](5d06bbb4-0034-493b-8b0d-5c0ab74bedef.md) · *technology*
 - [A blockbuster show of Caravaggio in Rome](fd3d48a7-a3ec-434d-bc36-61f18eed1603.md) · *ft*
+- [Young, liberal and embracing Christianity](bbae06fe-9f76-40ce-95a0-73596af88f3c.md) · *ft*
 - [Trump tariffs bring furrowed brows to Ireland’s Botox town](c31b4eab-673e-4106-b29d-8efa7238b3e4.md) · *ft*
 - [Meet a boundary-pushing group of artisanal producers](79e6830b-498f-4b69-bf29-c66e6c7b5f62.md) · *ft*
 - [Donald Trump vs Mr Market](e7143a09-b280-4fd5-9efe-2d8684b4294f.md) · *equities*
+- [Mexico’s Claudia Sheinbaum woos Donald Trump with security shake-up](3877cfcb-70d8-4c96-8179-f9c89426a772.md) · *ft*
+- [Stephen Sondheim’s last musical — and how it all came together against the odds](4010e4f6-1033-4857-adb4-f46cdc8db04a.md) · *ft*
 - [Ian Osborne: fixer to the rich and powerful behind Epstein’s ‘Project Jes’](cb4388d7-dd9e-4ede-b0d9-b9f790bcfe2a.md) · *ft*
 - [HTSI editor’s letter: the wedding special](de234d0b-3823-4272-82f7-247845a1e254.md) · *gillian-tett*
+- [Does Europe need new defence institutions?](a92db3e3-a473-4979-a812-451575fcc575.md) · *ft*
 - [US and Iran agree to another round of talks to end nuclear stand-off](f87f289c-cb50-4be4-898b-241bfade8f06.md) · *ft*
+- [French football teeters as deal with broadcaster DAZN breaks down](ef01a8d3-8bd6-41cc-92b1-732555cff138.md) · *ft*
 - [German bonds rise with euro as investors head for Europe’s haven](88f47b5b-c12c-49f1-ad3b-61545510c80d.md) · *markets*
+- [‘Chaotic new world’: Hollywood’s star handlers under new management](0d8662c5-eff2-47e5-a4c5-99ca2fbf99cd.md) · *ft*
+- [US Supreme Court temporarily halts deportations of migrants](1d4c146c-9d9b-40ea-94a4-416e1acc44c9.md) · *ft*
+- [Ukraine accuses Russia of fresh attacks despite Putin ceasefire](77a70ee0-6646-4d2c-97ba-d51386605f63.md) · *ft*
 - [Mass trial hands down lengthy sentences to Tunisian opposition figures](9b8ca1e0-e1e8-40fd-87e8-fef6d4c0fc72.md) · *ft*

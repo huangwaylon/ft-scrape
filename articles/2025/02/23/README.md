@@ -1,10 +1,11 @@
 # 2025-02-23
 
-91 articles · [February 2025](../README.md)
+98 articles · [February 2025](../README.md)
 
 - [Sunday Number 81: Numbers Puzzle](bf63552c-46cc-4cbb-bc42-44da0d23ad04.md) · *ft*
 - [China government spending on citizens lags behind economic peers](75f97747-53f4-4447-8c14-8a078bdc8750.md) · *ft*
 - [Singapore fund managers face lengthy licence wait amid surge in applications](94624817-84e4-439a-8fe7-60938945daf4.md) · *markets*
+- [The crafted home: American hardwood furniture with personal ‘talismanic’ inlays](5b4ce56b-86a5-41d2-ae89-e7f435379a76.md) · *ft*
 - [Oil traders steer away from long-term tanker charters amid Trump uncertainty](39f58320-cc6a-402c-bd3b-37a5e9348672.md) · *markets*
 - [Decaffeinated Brazilians blame Lula for surging cost of morning brew](9934a851-c673-4c16-86eb-86e30bbbaef3.md) · *ft*
 - [Graduates face an uphill battle to employment](c3abb769-f281-4c36-92f5-6f01b868031d.md) · *technology*
@@ -22,16 +23,21 @@
 - [Trade-promoting UK departments face ‘up to 40%’ staff cuts, warn insiders](be7be221-9dd3-47e8-ba1b-0760db6bc935.md) · *ft*
 - [Here Comes the Sun — George Harrison’s track lit up The Beatles’ Abbey Road album](8c1a08bb-fe45-4c06-8e29-06658c739208.md) · *ft*
 - [Investors told of golden age of US-Saudi co-operation at Miami conference](efebab84-c33f-466f-9e70-9d54f0c432cf.md) · *ft*
+- [Carmakers turn to new hybrid and petrol models to bolster profits](e1f3cfd3-770a-4b75-946b-4fc2a09c302c.md) · *ft*
+- [Shein profits slump in fresh challenge to long-planned London IPO](021b5460-76e1-408d-83f6-91b9e05180d7.md) · *markets*
 - [Companies are increasingly concerned about Trump trade risk](d4d1fa3a-d5ff-4a87-85cd-04dc204844de.md) · *ft*
 - [BMW pauses £600mn investment plan to produce electric Minis in Oxford](b04ab5f7-807b-47c5-a01c-455aa5d36a57.md) · *ft*
 - [China’s private sector needs more than warm words](f4707dd8-e608-4a95-b576-a3ccd87a6cac.md) · *ft-view*
+- [Europeans will need to decide which Russian sanctions to keep](460ab808-ebb7-4fe3-954c-dc252d3bcbd9.md) · *ft*
 - [Is the Federal Reserve’s preferred measure of inflation set to fall?](2a85a487-c881-4f9f-b287-87617b6673d3.md) · *equities*
+- [Vietnam can escape the middle-income trap](07f78a64-5966-423c-ab8e-595e41b9c31c.md) · *ft*
 - [Keir Starmer sets out ‘largest package of sanctions’ against Russia](6fa3b770-ce48-4d9d-bc7d-f26ca9a9f60d.md) · *ft*
 - [US signals it will maintain military presence in Poland](8802d61e-2ec5-4f0f-a190-1f7edfde2aa7.md) · *ft*
 - [West Bank residents cannot return to cleared camps, says Israeli defence minister](8e2b53ab-1de1-466e-b759-501cc8a0ce58.md) · *ft*
 - [Business school professors’ picks](4501a396-b068-402a-bdf6-c95bdd246a0a.md) · *ft*
 - [US High School Economics class. ‘No signs of slowing’: US egg prices soar as avian flu rips across farms](d8dedc3f-a43d-47e2-8f07-6df4e13aa9ef.md) · *ft*
 - [Volodymyr Zelenskyy offers to step down in exchange for peace and Ukraine’s Nato membership](19d4bef2-51db-4f9a-b9d3-f8dd56468e90.md) · *ft*
+- [UK pledges £200mn investment for Scotland’s Grangemouth refinery](a74ac368-06af-4bd6-a756-8470aa702e52.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](092fe9aa-7973-40f4-bfe3-70eccc18924b.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](0caf2ae1-fb6f-4cdd-82ea-013487360bb5.md) · *ft*
 - [German election as it happened: Friedrich Merz set to become chancellor](0e46a1e9-aa62-4308-9526-9d484231aa53.md) · *ft*
@@ -86,6 +92,7 @@
 - [US High School Economics class. ‘No signs of slowing’: US egg prices soar as avian flu rips across farms](3436409e-5d0a-400d-84b5-7afdcb12ef5e.md) · *ft*
 - [US High School Economics class. ‘The Opec of nickel’: Indonesia’s control of a critical metal](bd680581-3db8-4d4f-b2a4-ffb98df8bb5e.md) · *ft*
 - [US High School Economics class: US inflation unexpectedly increases to 3% in January](e412a37d-f6df-42ed-aaf9-80d97c24b073.md) · *ft*
+- [US High School Economics class: Why Argentina is back in love with the peso — for now](fd40596b-1be7-4669-a81e-57fb9a78ebd8.md) · *ft*
 - [School philosophy class: Young people are hanging out less — it may be harming their mental health](5abb68c6-63f2-4bb4-aad1-a2d8fd4a42bd.md) · *ft*
 - [School politics class: Lady chief justice condemns Starmer and Badenoch over immigration comments](f10eb2e1-7826-4824-8af8-893b2af3a51d.md) · *ft*
 - [Germany’s election winner pledges ‘independence from US’](a87d5ebd-1dd9-44ad-a88d-693136a6cfb1.md) · *ft*

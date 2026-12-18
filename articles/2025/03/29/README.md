@@ -1,27 +1,32 @@
 # 2025-03-29
 
-52 articles · [March 2025](../README.md)
+64 articles · [March 2025](../README.md)
 
 - [Letter: An inspirational obit](e148f769-837a-4814-989f-a80f3afd37ce.md) · *ft*
 - [FT Crossword: Polymath number 1,328](cde82aef-b600-4b37-adec-0825b7c37cd5.md) · *ft*
 - [FT Crossword: Number 18,012](49df118b-7be8-4edd-9734-8d671fc1d457.md) · *ft*
 - [Letter: Oh for a chef’s perspective in piece on dining rules](96335d43-4190-499e-a6f3-dee9afcd20a7.md) · *ft*
 - [CoreWeave chief Michael Intrator tests market faith in AI hype](2ec5f889-599a-486a-83ae-b06507b4aef3.md) · *markets* (technology)
+- [Letter: How to cheese off the Swiss](d18d0f7a-5b15-4b24-81d4-611dd728757b.md) · *ft*
 - [Letter: Full-on reviewer’s blurb alienated this reader](0aee50a6-57b7-42a3-9f0a-6ef82f1c787e.md) · *ft*
 - [Letter: Democrat governor serves canny choice of political fizz](6d6d8e39-58cc-48e3-97cb-27dc5c9fb62f.md) · *ft*
 - [Letter: Question that goes to the heart of sanctions debate](91296609-5bd7-465d-b2c5-10058275a29d.md) · *ft*
 - [Letter: Codicil to Victor Hugo’s island-hopping narrative](2d63d14c-fc50-4e72-ae7b-41446969c1a9.md) · *ft*
 - [Letter: A ‘Rigoletto’ that reflects on one of society’s blind spots](76e5b46a-06c3-42f3-ba20-d293f83769ab.md) · *ft*
 - [Letter: A four-year-old op-ed on the dollar now looks so prescient](31265126-757a-47f0-933d-a7b925d7ae68.md) · *ft*
+- [China to review BlackRock’s deal to buy Panama Canal ports](068d640d-358f-4b9a-95c4-49335ffd0c07.md) · *ft*
 - [India’s VC-backed chess academy churns out champions across the board](481da007-8ba1-4f35-bd4d-e59de056880a.md) · *ft*
 - [Columbia president resigns after university yields to Trump demands](e4f23164-041d-47e5-be0a-7e0f06b3bb3a.md) · *ft*
 - [Swamp Notes: How Medicaid cuts could shake up Maga](704d44d7-78c6-49f9-8d20-b77465ec035c.md) · *ft*
+- [Death toll passes 1,600 after devastating earthquake in Myanmar](d2bfe23b-5efd-46aa-89dc-cf099b3293fb.md) · *ft*
 - [Oleg Gordievsky, KGB spy turned British agent, 1938-2025](e544a191-b2a5-4093-be51-075ed0cd065a.md) · *ft*
 - [Musicians Julien Baker and Torres: ‘Country is also for people who feel like outsiders’](fb110b23-6f4c-400f-a82f-0e066dcc04df.md) · *ft*
 - [The best art exhibitions to see in London right now](ef0f6d42-4759-4ce8-8e40-acd83f0c64f1.md) · *ft*
 - [Shostakovich: Lady Macbeth of Mtsensk album review — dramatically enthralling](62398270-4dee-4204-be05-f49250040849.md) · *ft*
 - [Anti-Americanism is a mug’s game](1d20ed71-7484-43dd-8620-331aad03bd7e.md) · *ft*
+- [How musicians make and manage their money](c0f8d92b-6676-4306-ba27-5434960d3f26.md) · *ft*
 - [You can’t grow an economy by crushing aspiration](11e85457-de5c-4836-87b3-44a07353bb26.md) · *ft*
+- [Rustic luxe: the new breed of British farmstays](3b949122-0119-4f9e-b499-df4514ff6865.md) · *ft*
 - [Xi Jinping pitches China to global CEOs as protector of trade](cf1d485e-5a37-4fcc-ac98-a7f03d33b7b9.md) · *ft*
 - [Simon Schama: making a Holocaust film for an age of denial](f47bb13e-8db5-49b7-80f4-a99b8fd89854.md) · *ft*
 - [What Europe can learn from the Baltics](56286565-33e7-41b6-9899-67b87b72876b.md) · *ft*
@@ -31,9 +36,12 @@
 - [Prince Harry tried to ‘force a failure’ of charity he founded, claims chair](8fc9561d-c145-4542-a32a-1707573c012b.md) · *ft*
 - [Boys and young men are in crisis — but it’s adults who need educating](a310e4d3-9292-4838-8035-c92800bf6e2d.md) · *ft*
 - [How does Mouton Rothschild stay at the top?](d25cc9f3-5ad3-4cb2-b96f-dc907915b85a.md) · *ft*
+- [Radio Free Europe, Trump and the fight for ‘sharp power’](274aa9fe-d733-495b-a1ad-109a5b71b1a1.md) · *ft*
 - [The great European disentanglement from US stocks has only just started](d7dd7b87-5abc-4ebf-b931-948c314a7e64.md) · *equities*
 - [How to spend it in April](3d2233ff-5c47-4fcb-a751-eba79eaa81de.md) · *ft*
 - [Spring Statement: what the next six months has in store for your money](587cbfc8-44ae-4c7b-abbb-1cab7ea2d925.md) · *ft*
+- [Paddington Bear represents the Britain we like to think we are](fc5f47ab-58fc-453c-9299-3a9f8485a44c.md) · *ft*
+- [Indians shift to gold investments as local equities flounder](dd6a0b4d-ac16-4d87-afaf-c023ca47acf6.md) · *markets*
 - [At Milan Design Week, fashion is centre stage](1ec2a5c1-a0fe-4535-beec-f5fce30bc4db.md) · *ft*
 - [An interior designer’s adventures in De Beauvoir land](ed580250-be78-4e7b-bdcd-02c3cbdeda3a.md) · *ft*
 - [Transcript: Swamp Notes — How Medicaid cuts could shake up Maga](04d0201d-d3ca-4ae0-98b9-a30b7dcdf90a.md) · *ft*
@@ -46,10 +54,14 @@
 - [Eiko Ishibashi: Antigone album review — captivating and unpredictable](af38d4c3-ef19-4e69-96fb-7b341c2ceb41.md) · *ft*
 - [Meet the car whisperer](247bc667-2323-4d90-9965-ca0ade94d537.md) · *ft*
 - [Winners from Fifa’s $1bn jackpot](7bbea999-419c-44bd-9347-13ab32e0a2cb.md) · *ft*
+- [Design special](7d659c96-9cbb-4428-94e6-8eb0b09108ed.md) · *ft*
 - [Greenland’s new leader insists US ‘is not getting’ control of the territory](f8e07161-75bc-4ed3-81e7-3e8a084223ef.md) · *ft*
 - [Europe’s future in historical context](cb40783c-8842-423b-ab04-de8204d48414.md) · *ft*
 - [Low-paid workers to bear the brunt of coming rise in UK labour costs](fac4169d-bdc9-4654-9a08-e6259324c15a.md) · *ft*
 - [‘I’m not mucking about’: Farage courts Reform faithful at local election campaign launch](bd5042d8-94fa-44f9-a338-85039c6fdd5a.md) · *ft*
+- [Traders pile into Scandinavian currencies in ‘euro on steroids’ bet](fdcb4616-ff61-451a-b9a4-c1d5bb1bd461.md) · *markets*
+- [Steep fall in price of eggs prompts questions for US producers](2ac76276-16ad-4cc0-ae16-1c5a2ffc3f36.md) · *markets*
+- [What is Donald Trump’s ‘liberation day’ for trade?](0232f4a0-668b-4f4e-bf3b-0ab8eb3b2ebb.md) · *ft*
 - [Cash, tents and a secret vault: Nicolas Sarkozy’s Libya trial](a0f9e0a2-5aba-4c42-8fb4-9a3469889fe2.md) · *ft*
 - [Top US vaccine official resigns over Robert Kennedy’s ‘misinformation and lies’](63341c98-c286-41bd-b4b2-8de3b650b949.md) · *ft*
 - [Democratic senator warns ‘extreme’ progressives risk alienating Americans](6b58eb77-4050-411d-a2f3-09cdd5718c20.md) · *ft*

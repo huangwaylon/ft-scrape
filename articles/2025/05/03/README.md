@@ -1,14 +1,21 @@
 # 2025-05-03
 
-43 articles · [May 2025](../README.md)
+66 articles · [May 2025](../README.md)
 
 - [Letter: Probing the depths of human desire by the sea](f7686eef-8fea-4366-9202-4727369af666.md) · *ft*
 - [Letter: Political interference is hurting the ‘golden goose’](cdc0061f-d0ab-40e3-8734-90382603927a.md) · *ft*
 - [Letter: Winner-take-all attitude lives on outside the office](a000f145-a69f-4872-9d47-f55395e3e786.md) · *ft*
+- [Letter: Banker’s retirement plans gave me food for thought](ccb6c5e1-d3e1-467e-a413-5584bc5ebd40.md) · *ft*
 - [Letter: Hirschman offered other pertinent observations](55747e32-45e6-4ba7-9d30-09fe3aa2dad3.md) · *gillian-tett*
+- [Letter: Space is no longer the final frontier for pop stars](dbf58e89-6ed9-4d2a-ae3d-b3731e5a4d16.md) · *ft*
 - [Letter: Facts feed the imagination and then the stomach](bbba4f9c-9faa-47ac-94cd-d388ca776c05.md) · *ft*
 - [Letter: Charts took the guesswork out of organisations](4b89c6b2-b4da-44b9-aff1-de213cde2438.md) · *ft*
+- [Letter: An empire in decline still offers some hearty perks](f732480b-4de8-4d00-96cb-9232a59c6e6c.md) · *ft*
+- [Letter: An argument that’s hard to swallow for an Irishman](deb38148-15aa-4531-9667-91191e0a3755.md) · *ft*
+- [Letter: Kidron has put tech groups on notice over child safety online](847ba262-0c8a-4576-84ff-221d35b757c9.md) · *ft*
+- [Trump’s crypto-friendly stance lures firms to US market](dc5f80ae-513b-48a3-ae88-a53fbbdce883.md) · *markets*
 - [Swamp Notes: The conservative view on tariffs now](123d48e8-0302-4ecf-a417-081e85fcfe46.md) · *ft*
+- [Trump’s tariffs are a gift to the mafia](94aad6c8-5ae8-42b9-9079-15c3934dfbaa.md) · *ft*
 - [Introducing Phoebe Philo’s HTSI guest edit](336119eb-837f-494d-9266-4855570cd953.md) · *ft*
 - [Private equity’s bind should prompt an investor rethink](f8ea5636-25c8-482f-b183-88aba8bdd3d6.md) · *equities*
 - [‘There is such a thing as too casual’](5a74640c-7938-4f44-8914-e75fdcd7fd2f.md) · *ft*
@@ -21,21 +28,32 @@
 - [Hiroshige’s British Museum premiere — these Japanese prints are magical](e24bfcb4-2496-4dca-b97f-353a3f0f9cb0.md) · *ft*
 - [Who still goes to WeightWatchers? A dispatch from the community centre](fa8d75e0-8d0a-4e3e-94e9-a21afb972db3.md) · *ft*
 - [A troubling documentary looks for new angles on Leni Riefenstahl](3ba99478-52e1-4e27-9a58-9eb35d4f598d.md) · *ft*
+- [How Mameg became Hollywood’s tastemaker](3f44ed6b-f637-4cde-9cb0-9089dbbd80f4.md) · *ft*
 - [Yuja Wang is delightfully playful in Shostakovich: Piano Concertos — album review](c4956894-5f5c-4bef-af0b-1d66c2c64583.md) · *ft*
 - [Tate Modern changed the way we see art — for good and for ill](1689a45e-2c48-47cb-a14e-f1522b9f379e.md) · *ft*
+- [From Barbadian silk paintings to painstaking ink-wash — these are the New York debuts to watch](03829c41-a73d-4e77-bb73-f9a706250a4b.md) · *ft*
 - [Femi Kuti supercharges old songs in Journey Through Life — album review](92e65afb-2ab8-42be-a52c-5d7bd52c0018.md) · *ft*
 - [Next German government calls for an end to ‘Tofu-mania’](679d98b1-289a-4e1a-803c-17967120b187.md) · *ft*
 - [What Pope Francis saw in Caravaggio](ecbd3f7f-0566-4814-a63f-24b5535f66e6.md) · *ft*
 - [UK to launch scheme to recruit global research talent after Trump crackdown](d1ce6077-fabc-4fc0-b6a4-53bd9fbccbaa.md) · *ft*
 - [What must Ukraine give up for peace?](5977ef68-b50e-401c-b0fb-25a365009a98.md) · *ft*
 - [Your pushy AI intern is ready for a promotion](bd5f2713-9af1-4306-b4d4-0320da9e878b.md) · *lex*
+- [How to write a track that plays for a thousand years](886d9f07-65be-4693-9170-941e63813e05.md) · *ft*
 - [In praise of the Malteser – from diet snack to superhero](47ae2bb6-a1a9-4144-ba36-d5d35d9cab1a.md) · *ft*
 - [Killer fungi to spread as climate heats up](506f5a03-8520-40e1-aee3-a6e6427f68c0.md) · *ft*
+- [The Library of Ancient Wisdom — in the court of Nineveh, knowledge was power](fa65d483-9611-4f0a-acbb-dde9deb956d5.md) · *ft*
+- [How I gatecrashed my daughter’s gap year](0e6c7708-3797-412b-a89a-4474119afa25.md) · *ft*
 - [China, Russia and the remaking of the Eurasian supercontinent](47d62156-75e8-4d7e-bc6c-9f6d66043c30.md) · *ft*
 - [Can Belgian wine become as famous as Belgian beer?](7b41c924-0188-4d72-b457-766847df5af6.md) · *ft*
+- [‘A work in progress’ — Jay Rayner reviews La Môme](c17dd1a8-35de-436c-8591-1a4ab9798d0d.md) · *ft*
 - [Thirty-six is the new 60](f4337fcd-4e9a-4db2-849a-789daa5b92a6.md) · *ft*
 - [Kevin Farrell, the cardinal running the papal conclave](e6756bc8-b11d-4646-8ec2-4464906684ba.md) · *ft*
+- [Jane Gardam, novelist, 1928-2025](e7b1e4b4-8a74-4007-95a0-b876fd96ad3c.md) · *ft*
 - [Inside the Large Hadron Collider for smashing bugs](ccbbcb4a-992f-426b-ae63-97f2770b1655.md) · *ft*
+- [Transcript: Swamp Notes — The conservative view on tariffs now](9449d142-5554-47d8-99f1-f43690b6e246.md) · *ft*
+- [America conquers English football](436b2ddc-4cc8-400b-b78d-1d869bd43d22.md) · *ft*
+- [Spain’s power and information blackout](84381d25-5578-4b79-b6f9-8853a6470981.md) · *ft*
+- [US ability to defeat China in Taiwan threatened, top Indo-Pacific commander warns](a78d7737-874f-47f9-9c50-9c6dd6c2bd44.md) · *ft*
 - [Bordeaux wine producers slash prices as wealthy collectors stay away](31b19d0b-2eb8-406c-ae6a-aa284caacd50.md) · *ft*
 - [Reeves’ pension overhaul smacks of ‘desperation’, says shadow chancellor](878e6c59-d61f-4823-a76c-74a8e9bab0d7.md) · *markets*
 - [Six shows to see in New York during Frieze Week](6ff63511-5391-4d06-bb54-f8ca5d40856c.md) · *ft*
@@ -45,3 +63,8 @@
 - [Labour and Tories hunt for a way to counter Farage’s Reform](197d3cf6-8719-49dd-b3b4-63fa41382d65.md) · *ft*
 - [Warren Buffett sells stocks for 10th quarter in a row](abf10a12-4bdc-4f58-aed1-9a445cae166b.md) · *ft*
 - [Law firms face backlash over deals with Trump as judge blocks Perkins Coie order](d5375d80-45c0-403d-8e42-dfdd4c7e8bcd.md) · *ft*
+- [The great regenerator: how Nigel Farage keeps bouncing back](50eb9b29-a662-45b3-a75d-0c642e4d96b4.md) · *ft*
+- [Warren Buffett to step down from Berkshire Hathaway after six decades](2d8a6430-574b-4941-a120-f9e204639948.md) · *ft*
+- [Sunday Number 91: World Puzzle](90b44dab-8130-4626-a8f1-f4245dd0a8ca.md) · *ft*
+- [Warren Buffett devotees say farewell at poignant Omaha ‘pilgrimage’](ee1a8e1c-fd3f-44aa-9828-dacd7b62fa3e.md) · *ft*
+- [Singapore’s ruling party sweeps to victory as voters opt for stability](0d3e7996-4a57-4a32-b048-d3241a2e56d8.md) · *ft*

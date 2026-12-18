@@ -1,30 +1,53 @@
 # 2025-04-13
 
-26 articles · [April 2025](../README.md)
+49 articles · [April 2025](../README.md)
 
 - [Martin Wolf talks to Mervyn King: why central banks got inflation wrong](c059ea76-7a88-4ce5-8f6a-ede2866c4ab7.md) · *martin-wolf*
+- [North Sea oil deals allow companies to offset billions in tax liabilities](48d7ca6f-aed7-4245-8b28-249c0d68d032.md) · *markets*
+- [Ecuador votes in knife-edge election during wave of violence](a526897b-15c1-49fa-9dfd-0eced41f4d52.md) · *ft*
+- [The pain of doing business under Trump](268a8dbe-0ba7-424c-a6f8-7c06f4436564.md) · *ft*
+- [Sports sector can cope with Donald Trump’s tariffs, says AC Milan owner](b52c48c6-bfe0-4050-bd4b-a6af8233c8f3.md) · *ft*
+- [Pakistan copper mine could offer leverage in US tariff talks, says operator](609b6a23-2d91-4c59-91da-c78224558a7c.md) · *markets*
 - [UK start-ups consider switch to US as funding falls to post-pandemic low](10466229-1e25-4e1d-aa03-52b329f84753.md) · *technology*
 - [How Hizbollah moved into the rubble business in Beirut](0bcf5de3-69ca-4b2d-8f85-a3e1596f59a9.md) · *ft*
+- [AI praise-giving tool promises ‘authentic’ insights](abee0887-f723-464e-9cd8-c429b171abc8.md) · *technology*
 - [Danh Võ is cultivating an artistic revolution](c756b75b-9c83-4461-9c67-c0edcfebae77.md) · *ft*
 - [Trade war could put the frown back on Botox users’ faces](8de5c040-5641-4e64-9b47-648b8ea7fb18.md) · *lex*
 - [Finnish utility explores buying part of Germany’s Uniper three years after exit](f87f23db-3893-448f-88a3-f60c72a02370.md) · *markets*
 - [Share of domestic postgraduate researchers hits record low in England](f6972dd0-a486-454f-aa56-c639821e9bc0.md) · *ft*
 - [Who by Fire — Leonard Cohen’s 1974 track adapted an ancient Jewish prayer](be0ecd4d-5e2d-4c6c-af89-b26a89fb6d2c.md) · *ft*
 - [England’s busiest A&E department grapples with soaring demand for elderly care](ddd00015-6dc4-4e8d-a05f-af95b973e2f8.md) · *ft*
+- [Trump chaos prompts big pension funds to cool on US](6eea2278-556a-4395-9f6a-42cf2c6c2363.md) · *markets*
 - [America the Unstable](e7a0af16-6ecf-4e04-8fa3-4de5646e8d58.md) · *ft*
 - [My Tokyo story: Michelle Ogundehin finds fresh perspective in Nihon](f81aa570-3b92-4538-b674-9b9a782e1b39.md) · *ft*
+- [Donald Trump’s China trade war a ‘boon’ for Brazil but sends US farmers reeling](3b101afd-b51c-4d64-ba2f-45ad4590e819.md) · *markets*
 - [‘Stuff should be made here’: Ohio shrugs off Trump tariff turmoil](d233bd84-7880-46ff-8e89-1f983f2a7070.md) · *ft*
 - [British MP denied entry to Hong Kong](3ac13947-cd31-42e7-ba5d-0a261ef4e365.md) · *ft*
+- [India launches biggest-ever joint naval exercises in Africa](098dd183-1a33-4691-9361-94921ae6b258.md) · *ft*
 - [Trump should offer Panama more than threats](bd15b994-d317-4409-8064-14c703ed545c.md) · *ft-view*
 - [Russia targets Ukrainian city on Palm Sunday](6b1cdce6-a847-40b3-a157-23e207d75d4f.md) · *ft*
+- [Why did the UK rush to save British Steel and what happens next?](8d2695d0-bcf4-4da1-b41a-6efe567c238c.md) · *markets*
 - [Israel bombs Gaza hospital as military expands offensive](2f400656-d2f4-4ca3-9d5a-1a69525a0f2a.md) · *ft*
+- [How will the ECB respond to Trump’s trade war?](c4c0f135-a8bc-4394-9fbb-c442b744ce7b.md) · *markets*
 - [Hispanic consumers cut back spending over US deportation fears](bb6758b0-f3b8-4958-ba7c-25a4f2e6c28d.md) · *ft*
 - [China is well positioned to weather Trump’s trade war](87461979-9d61-4ecb-a560-ecc661208946.md) · *ft*
 - [Nostalgia for manufacturing will make the US poorer](845917ed-41a5-449f-946f-70263adbaeb7.md) · *ft*
+- [UK races to secure coal to keep British Steel furnaces operating](de68109f-e377-452d-8050-b43a5e1271ef.md) · *markets*
+- [Susan Collins interview transcript](c4d01132-c3eb-454e-9e5c-47e30e99564c.md) · *ft*
+- [The ‘Nixon shock’ might help us make sense of the Trump one](9fbcf335-26e5-40a7-b53d-16b23023a932.md) · *markets*
 - [Storage units are the new hemline index](f7883935-6150-488a-b29e-22774f68c520.md) · *technology*
+- [UK suspends import tariffs to ease strain for British businesses](acca3951-690f-45d2-a368-ac77b8ee68be.md) · *ft*
 - [US tech tariff exemption will be temporary, says Trump](9038804f-cf69-4193-9332-8b5ea1f9af4b.md) · *technology*
+- [Bangladesh issues arrest warrant for Tulip Siddiq](83fabc7b-0757-497f-a4b2-275367fd308d.md) · *ft*
+- [A critical week for Meta and a key test for the new FTC chair](1994b1ec-9407-4e6c-ac59-97e32d618b23.md) · *ft*
+- [Donald Trump’s trade war shatters hopes of 2025 luxury revival](ae12622a-c688-4904-988a-f17a287fd9ab.md) · *ft*
 - [Business school professors’ picks](17f4867d-e280-45c2-a1d0-5ab83f66b92f.md) · *ft*
+- [US business school network slammed for Russian participation at key event](724034e6-a39a-4380-a12d-b0c02b5c290b.md) · *ft*
 - [Wall Street stock futures rise after temporary US tech tariff exemption](d6001ba0-a757-48e7-9a7c-228c9740a3cf.md) · *equities*
+- [Geography class: Arctic sea ice hits record March low as global powers eye shipping routes](b4c760f7-532d-46c3-9e7b-5f12447acc90.md) · *ft*
+- [FirstFT: Xi Jinping warns protectionism will ‘lead nowhere’](51f25cc8-6d3a-43ac-ab81-3d39d183416c.md) · *martin-wolf*
 - [Germany willing to send Taurus missiles to Ukraine, says Friedrich Merz](c8c53a95-fbad-440a-bc57-5802e85c5328.md) · *ft*
 - [FT Crossword: Number 18,025](054f9d99-7713-4147-821b-42eb7ff23f4b.md) · *ft*
+- [NHS signs deal with Scancell in ambitious skin cancer trial](c7df3716-fbdb-442d-8538-aa9b4d92a837.md) · *ft*
 - [US High School Economics class: Ten things to tick off your financial to-do list in 2025](4474ece2-2d3d-4317-831f-b1f708dcd68a.md) · *ft*
+- [US High School Economics class: Sports shoes’ supply chain is pain point in Trump’s tariff war](ecb93440-e4e1-4493-a6a2-c6e9ca7b3fbc.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-03-07
 
-180 articles · [March 2025](../README.md)
+193 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 17,993](49d34410-ee94-4d4d-b364-c24623aeb80f.md) · *ft*
 - [Correction: extreme poverty](239e6a34-2c70-48a4-8c07-f79dfee9a191.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Social benefits of studying Stem subjects are in retreat](8a8cf900-7cc8-44e6-bd1a-4ad731456530.md) · *ft*
 - [Letter: Brussels can’t give ground on vehicle safety standards](33e4f171-02cc-47a1-afad-d632c5563f10.md) · *ft*
 - [Letter: Vance’s disruptive antics](18f378a3-2720-436b-a8ca-f2f5ed47396c.md) · *ft*
+- [SpaceX Starship rocket explodes minutes after launch](00a535cc-a890-4525-a346-dbafb1d2bcfb.md) · *technology*
 - [Trump poised to grab Ukraine minerals](c317b0ee-f328-4088-b396-3713a6509f61.md) · *ft*
 - [India’s gold-backed loan glut](33a39a72-191c-4ea1-98c6-c1e514f5bb2a.md) · *markets*
 - [Chaos: The Manson Murders film review — documentary aims to shed new light on an American horror story](7d3a527f-db74-43a2-8642-d3edce921178.md) · *ft*
@@ -23,6 +24,7 @@
 - [Time for a workplace reset based on respect for colleagues](45632be9-a090-49bf-bb42-344b7eb576c8.md) · *ft*
 - [Working women in the US and the new corporate culture](922a8052-f0a6-4a5f-898e-7c3939e735ec.md) · *ft*
 - [Tariff uncertainty continues market volatility](dd859665-5c12-4c42-b0e6-2c95cb750928.md) · *equities*
+- [Tefaf Maastricht 2025](7c3bc8fe-ee19-44dc-8783-63487202b40a.md) · *ft*
 - [Why the right love to wear a pocket square](dc6f74f9-d009-4209-8928-c85a94146f1e.md) · *ft*
 - [Pianist James Rhodes on prescribing music for mental health](17229d39-49df-4965-a913-ef32272cdcf1.md) · *ft*
 - [Life lessons from Donald ‘Shoup Dogg’ Shoup](cd0b8178-5517-400b-a519-ad7e852cd31e.md) · *ft*
@@ -73,6 +75,7 @@
 - [Donald Trump expands law firm crackdown with executive order against Perkins Coie](9bd29c7e-8056-46f7-a08b-58989d631218.md) · *ft*
 - [Russia’s Man of War — the arms-dealing story of Viktor Bout](e4984be6-9c88-4bb8-9541-6d04d50ca91b.md) · *ft*
 - [‘Druckonomics’: Wall St veteran poised to shape the new US economic order](33ea21f2-e14f-4817-b204-fa2ef9233d6c.md) · *ft*
+- [Trump needs to find a solution for Intel](91958001-b809-457e-80e3-ccc7499298ef.md) · *technology*
 - [Ask Shrimsley: Am I English?](6992a4fa-7992-4b2c-a1b6-8365e9f2b1c5.md) · *ft*
 - [Trump nominee unites right and left with tough antitrust view](769709d5-f897-497d-a8f2-ce15a3c977ed.md) · *markets*
 - [The ultimate Scotch — all yours for £50k](a666d573-7507-47bf-83c4-e6adc8e7b8a9.md) · *ft*
@@ -90,6 +93,7 @@
 - [How much longer will the good times roll for fossil fuel companies?](47461362-1e18-4f2b-9336-142faf53b311.md) · *markets*
 - [Retirees this way: college life is no longer just for students](f510bdaf-14e6-4a0f-90fc-e5ebb54e86bd.md) · *ft*
 - [FCA to ease rules restricting mortgage lending](1bfeba4b-a108-442c-aa9e-55294e281d83.md) · *markets*
+- [FT Weekend Magazine Crossword Number 732](52fdcfb3-56b1-47fa-a796-eda0254e988f.md) · *ft*
 - [Crypto Strategic Reserves may look larger in the rear-view mirror than they are](022fb464-e4f1-43d2-a436-10efcd825025.md) · *alphaville*
 - [Hedge fund manager Boaz Weinstein: ‘I love punching a bully in the nose’](c158a176-abf8-4d52-8fb7-f2254d492953.md) · *ft*
 - [Donald Trump, tariffs and wars drain funds from climate action, warns Brazil](6a5b1892-55c3-42b7-a275-53dd0b9fa9f5.md) · *ft*
@@ -105,11 +109,13 @@
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](1daa90b5-4b6d-4f2f-b293-9cdb94bb1a5c.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](244f4bfd-b4cb-4f3b-b831-1ea93f3ba45a.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](24c21eb7-6ab5-4683-be1d-a81e214b27a7.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](25b7712a-40b8-44aa-b47d-f535461c4f3e.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](2fbaa9ba-188c-43fa-bcbc-bf12656de5c2.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](3993678b-d533-435c-8267-7f3a5ea33529.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](3ce54cf6-5c1c-4021-a1b2-423e5a369283.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](4a76886e-ce72-4c27-bb12-e61e6ff2d64a.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](57a094a6-10df-451a-adef-d58bb9093544.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](59dba7e8-75cb-4af5-a6ae-534e87e48ec3.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](62cdcd5f-7c63-4881-b2e3-e23fd53a074e.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](688e0b54-2ce8-4dd0-9bcd-fbd4982f4737.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](691c1b29-163f-4a7b-adb7-a2f8ed41f5fe.md) · *ft*
@@ -119,6 +125,7 @@
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](7a384ee2-679b-44b7-90c0-ee58c01aaf79.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](80b4f86c-30b8-401e-80fe-d398020bf373.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](894af44c-d1cc-431e-8757-39386c25903f.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](910e24d8-793a-404d-a110-3a9ac25e862b.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](9c767516-46a8-4059-be4e-c2807896b6ee.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](a68819e3-49a6-4606-b753-85cb6dbc9f7b.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](bba7b23f-abb4-4fbb-8165-fc354f3ed7e5.md) · *ft*
@@ -128,6 +135,7 @@
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](d01d9164-52ab-480f-bf40-4b57debe58a7.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](d6b26481-a916-4f6b-8958-f7857bbf2663.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](dd894bb1-fa7a-4594-877a-e391282e984d.md) · *ft*
+- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](e322b095-d42d-4e42-818e-f8f1f415e307.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](e92a4299-26d1-4d11-b79d-59c88c67f595.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](edce5992-d054-4f28-90f7-72b99faf5fc8.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](ef49debe-f541-4069-8bda-e15f75965175.md) · *ft*
@@ -135,6 +143,7 @@
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](f4720024-3e15-4655-8293-ea91e74c238c.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](f659e4a8-8973-4b3b-a30f-d14df2c15f33.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](f99565f7-0579-4bf7-bc49-eefbbf1b17b0.md) · *ft*
+- [French shipping magnate Rodolphe Saadé pledges $20bn US expansion in nod to Donald Trump](0a9aa553-6f15-495a-82c3-4bec0d1fee59.md) · *ft*
 - [UK foreign secretary backs multilateral defence funding for Europe](99a1c8e9-ab3b-4773-94fd-98f81c5adf2b.md) · *ft*
 - [Robust US employment keeps the Fed on hold](f304ca27-1f94-4cc4-b6a6-c96f7967b71a.md) · *ft*
 - [Nasdaq joins in race to offer 24-hour equity trading](282cf8d7-0f7a-44a7-a134-bc36ef36113d.md) · *equities*
@@ -145,6 +154,7 @@
 - [Walgreens executive looks to reassure Boots staff after Sycamore deal](95bf84e6-5d51-42f3-95a5-342cda999eab.md) · *ft*
 - [Brazil to scrap import tariffs on basic foods](7605b78d-610e-4dea-b253-e75a3d816cde.md) · *markets*
 - [Donald Trump urges Iran to negotiate on its nuclear programme](98b7262a-12c6-401a-b361-698ff2d68361.md) · *ft*
+- [Irish premier braced for tense White House talks over trade](b8990078-35cc-4cf4-b610-8cd2705d7f1c.md) · *ft*
 - [Donald Trump ‘confident’ China will not invade Taiwan during his presidency, Scott Bessent says](3f9bdf10-27a2-4274-89dc-f5832016f588.md) · *ft*
 - [Bayer seeks clearance to raise capital as conglomerate battles legal claims](2732003c-7596-4df5-9fae-937fd86511fe.md) · *ft*
 - [FTAV’s Friday chart quiz](e835f88a-4826-42d3-a9f9-e07a339d0442.md) · *alphaville*
@@ -164,6 +174,7 @@
 - [Directors’ Deals: B&M chair eyes discount](965bec3c-41ec-4103-9cb9-8bdeb1b86cac.md) · *ft*
 - [Doug Ford, the defiant Canadian politician taking on Trump](640b81c2-493e-40e2-bec2-964b18ec4ac0.md) · *ft*
 - [Stockpickers: Check the numbers, data analytics is a UK success story](bbbea364-a2c4-49a0-97b7-96c7790e6d09.md) · *technology*
+- [US global leadership has never been plain sailing](4d594c51-f1a1-4701-8a8d-975beb28780a.md) · *ft*
 - [Isa Guide 2025](4173fae7-e9fa-4256-be40-0a1b7b24b458.md) · *ft*
 - [Oil prices rebound on hopes of Opec+ U-turn on production](f2a3fc47-03ed-4f09-8700-2f7ba021a8ce.md) · *markets*
 - [Federal Reserve chief Jay Powell plays down growth worries after jobs report disappoints](a2e9eee6-e52d-4d3f-8984-fda8e935cd11.md) · *ft*
@@ -173,6 +184,7 @@
 - [Powell offers message of confidence in US economic strength](c0c3c8cc-6678-4b3a-88f4-1f4a459fd590.md) · *ft*
 - [Letter: Irony of air travel piece only hit me at 30,000 feet](f4314141-b410-4c43-b031-40e6b7931776.md) · *ft*
 - [Letter: FT Crossword, mentor for the mind. You can’t beat it](e6d9a917-4dd5-4ffb-a361-f940177a6758.md) · *ft*
+- [Letter: Window on Tiffany’s stained glass creators](13ebe109-f4d7-4728-ae1d-e85d188d8d83.md) · *ft*
 - [Letter: Delight at the makeover for a Cairo landmark](536bf00b-b4dc-43c9-9f6e-1bba8ac3ba1b.md) · *ft*
 - [Letter: Misleading claims about who pays inheritance tax](67995a08-5adc-4cc2-9a23-712e9cab03d0.md) · *ft*
 - [Letter: Making the case for hotel levy to fund UK culture](64f08372-ac3d-4bc7-a70c-afdbfbcb2775.md) · *ft*
@@ -180,5 +192,6 @@
 - [Letter: A defence job you’d think MoD would be keen to fill](61c3b9bc-56ec-428a-bf56-85cea5eccea2.md) · *ft*
 - [Apple delays iPhone AI features as it stumbles in race with rivals](d3e7b84e-53cd-4d42-b7bb-21e8f065cff6.md) · *technology*
 - [Letter: Bond departure leaves this reader shaken and stirred](2ab6a4d3-70f3-4e1d-beb4-f8d68f799fce.md) · *ft*
+- [Letter: How our digital age is helping poor and isolated communities](5bdc9479-17df-4f34-81fd-83ca4f28f0c6.md) · *ft*
 - [Correction: Olivier Durand quote](5b653c3d-c1f1-408e-8a71-161cf42741e1.md) · *ft*
 - [Columbia University loses $400mn in US government grants](64addb39-7b6b-45e4-8e20-576a0a314a71.md) · *ft*

@@ -1,9 +1,15 @@
 # 2025-04-26
 
-38 articles · [April 2025](../README.md)
+63 articles · [April 2025](../README.md)
 
 - [Letter: Sequels and franchises, still the film business holy grail](bd51feca-e581-4711-971f-f87bd4a47e36.md) · *ft*
+- [Letter: JFK’s Hyannis Port humidor](7b3ca097-789b-4e1c-828c-05bee718be37.md) · *gillian-tett*
+- [Letter: Canada-US crossed lines](46fd6424-b118-4b9e-a8d5-d54ae93045cf.md) · *ft*
+- [Letter: Shouldn’t be only the rich who can afford rewilding](9a33e13c-0707-4f8f-8c52-3bfc752b8f74.md) · *ft*
+- [Letter: Let’s dust off the playbook of the Plaza and Louvre Accords](c3f29ba8-f8fc-4ddc-88b5-93a8e0f46aab.md) · *ft*
+- [Letter: An inquisitorial reader](a7b41038-f528-43d0-906c-d254e046967a.md) · *ft*
 - [Letter: Oh for a ‘Great Game’ guide for our Afghan deployment](6c4e2b45-862b-4360-8345-cae22f9c8fbc.md) · *ft*
+- [Letter: Grilled over lunch by a future prime minister](29c6ecc9-27fb-42a1-971b-8895a91e5f5c.md) · *ft*
 - [Trump’s gripe over car ‘bowling-ball test’ dents Japan’s trade hopes](b545d7cf-f5a1-4fae-8ff8-5fec262e91bc.md) · *ft*
 - [Boeing’s return flight highlights America Inc’s exposure to China](6df594e8-92c7-4e11-a796-43e67dc7debc.md) · *ft*
 - [Grief, anger and a tourist exodus follow mass slaughter in Kashmir](14f792d4-5807-419f-be9f-5680771b0a18.md) · *ft*
@@ -15,28 +21,47 @@
 - [The UK’s wine tax is a hangover for sellers](3c76d70f-43e4-4f41-8dd9-526cb34e1098.md) · *lex*
 - [Before It All Goes Dark — Jake Heggie’s opera about Nazi-looted art gets its first recording](ed23170c-1991-4a1f-b830-8cdb4366f6d7.md) · *ft*
 - [Take heart, quiet majority. ‘Headphone dodgers’ can be silenced](7c96fc22-0494-41c5-b06a-475e65e65919.md) · *ft*
+- [Reader callout: have you bought an EV using salary sacrifice?](40f1b4e9-ca29-4d0a-bc29-e9f62812198f.md) · *ft*
+- [Serious swag: striking ideas for curtains beyond the window](0d6cc0f8-8c3d-4e46-8fb2-9c49b5899c30.md) · *ft*
 - [Papers and Paints, the thinking man’s paint shop](60849e4b-284f-4b14-a10d-24e16e845801.md) · *ft*
 - [‘Fluent Korean cooking with a French twang’ — Jay Rayner reviews Calong](b731492b-a29d-46b3-8e6d-96b1987f0af8.md) · *ft*
 - [The Name of the Rose’s thorny journey from novel to grand opera](03aa2394-e545-488e-8814-eec9f9899463.md) · *ft*
 - [When is a natural disaster human-made?](45dcd28f-80d6-4d09-9a3b-51d461a879ca.md) · *ft*
+- [How the white wine boom is transforming Galicia](81c5f4c3-a32e-4a40-9952-aa4e67817d37.md) · *ft*
+- [William Tyler: Time Indefinite album review — off-kilter yet immersive](e7b2b0f7-1732-49f9-9d3d-8e45c340b0da.md) · *ft*
+- [‘Like a jolt of adrenaline’: why Antwerp should top the list for a gastronomic weekend](fe12fc3f-c150-49ff-ab49-fe312d40af47.md) · *ft*
+- [Russell Tovey on the dramatisation of Jean Charles de Menezes’ death: ‘It’s the way truth gets discovered’](02051742-978c-4fca-aff0-f52dcae21533.md) · *ft*
 - [The post-Covid world is only just becoming clear](df3c62ea-2939-4ba7-a6f8-f346012676e7.md) · *ft*
 - [Is phantom crying real?](7571cadc-6133-4b18-8bd6-9bd732770408.md) · *ft*
 - [Frank Lloyd Wright thought it was a ‘curse’ — but there’s nothing more American than a porch](cc5c8b3a-30f5-46bb-94a0-32c6422d2eae.md) · *ft*
 - [Simon Schama: Trump’s war on knowledge](2619bc3d-d3f5-4819-9125-09f8097deaf6.md) · *ft*
 - [Investors bank on Bessent to tame the drunken dragon](896c9053-d7ae-426b-a533-12a1d20c978d.md) · *gillian-tett*
 - [Where the west still wins](e6a03819-c6ff-4b5d-9777-610c3e8c1b6e.md) · *ft*
+- [Cheap, ethical and delicious: it’s mince’s moment to shine](23eab48d-f39d-4e43-bdb0-1ed378812bcf.md) · *ft*
 - [Barbarians at the sluice gate: KKR’s Thames Water quest](8e03d9b0-33f8-4544-9fef-2dcf8658d2bb.md) · *markets*
 - [Why our planet (and not just its people) should have legal rights](9fb7e995-eba8-43ae-ab95-f85cfda0d126.md) · *ft*
+- [Transcript: Swamp Notes — Trump’s ‘you break it, you buy it’ moment](6defe77d-87e5-42aa-a36e-7f68e84cc99a.md) · *ft*
 - [Climate graphic of the week: Sudden flips from hot to cold temperature come with climate change, says study](3d7340bc-2900-49d5-b261-e442fa642e08.md) · *ft*
 - [Make America Pregnant Again](41109168-c3ee-45da-a514-eaee721fbb54.md) · *ft*
 - [The haunting of West Chapple Farm](55cd9cc1-fe20-4c78-a6d4-a4926c16519c.md) · *ft*
 - [UK entrepreneurs sound alarm over tariffs hit to small businesses](177a7529-2f4a-494d-aa39-692adf0d4a68.md) · *ft*
+- [Trump and Zelenskyy hold ‘productive’ discussion at Pope’s funeral](ea9ce448-b1fe-4642-b9c7-17054a1c14c8.md) · *ft*
 - [China seizes disputed reef in the South China Sea](ae6acb23-7b09-4783-8ebb-9e88b5126361.md) · *ft*
+- [Liverpool’s financial power play](390fbfc1-a73a-48bd-9f9a-885e2bb38f43.md) · *ft*
 - [Virginia Giuffre, who accused Jeffrey Epstein and Prince Andrew, dies](b34140fa-bdeb-44a6-a4b1-31b96c199e8a.md) · *ft*
 - [HTSI editor’s letter: in praise of the tenacious creative](a2e9e1dc-66aa-4aac-9033-e396901bfce3.md) · *ft*
+- [Q&A: Donald Trump’s first 100 days](33eedc54-bcb5-4905-a970-b999e3244cc9.md) · *ft*
 - [Republicans plan to scrap US audit regulator](d8a02822-b2a5-492e-b5fd-a229b7e64a66.md) · *markets*
 - [Saudi Aramco steps up e-fuel investment to prolong combustion engine era](070f551d-eba4-4372-bd3e-96612ee4cc40.md) · *markets*
+- [A lawyer in Donald Trump’s inner circle is now in the president’s crosshairs](180d5dbe-99d0-4b58-af93-951d8ee868a9.md) · *ft*
 - [Airbus closes in on Spirit deal](a9a9a5a0-2818-4dac-bc8d-8206071edd2c.md) · *ft*
 - [DeepMind UK staff seek to unionise and challenge defence deals and Israel links](4e497a91-670a-4f69-be4a-18e247daba3e.md) · *technology*
+- [Canada election 2025: who is ahead in the polls?](4f3c73a9-152e-424f-9645-8071fde3e661.md) · *ft*
 - [US stocks underperform rest of world by widest margin since 1993](f3a7d677-bdf1-4a85-8ae3-aaea668d8c07.md) · *equities*
+- [GTCR looks to exit health tech firm as bumper sales spree continues](ad03069c-6d08-46ed-9861-9ba11ebd3cb9.md) · *markets*
+- [Gazans fear Israel is enacting Donald Trump’s ‘Riviera’ plan](c948ba4e-6579-4f29-9fcc-ddc967cfd0c3.md) · *ft*
+- [Revolut ends stock-only bonuses ahead of potential IPO](8a3867fe-c114-46ef-93f0-277dd9b4a292.md) · *ft*
 - [Kremlin claims to have pushed Ukraine out of Kursk as Trump criticises Putin](71072add-748b-435e-ad77-8ceefe3af144.md) · *ft*
+- [Iranian port explosion kills 28 and injures over 1,000](2a912c5f-4ee2-425f-a689-bd8760635567.md) · *ft*
+- [Sunday Number 90: News Puzzle](a5718aa9-62c2-4fa8-8787-6983ac3be3e2.md) · *ft*
+- [Gary Oldman brings deft humour and mesmerising stillness to Krapp’s Last Tape — review](5cc93d12-82f6-40dd-b415-f55608f4b366.md) · *ft*

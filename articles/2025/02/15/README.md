@@ -1,15 +1,21 @@
 # 2025-02-15
 
-40 articles · [February 2025](../README.md)
+50 articles · [February 2025](../README.md)
 
+- [FT Crossword: Polymath number 1,322](ed1e66e5-cf55-4566-89db-d04a9953711c.md) · *ft*
+- [FT Crossword: Number 17,976](faf27ff0-79d3-4327-9eef-f66dadc1724a.md) · *ft*
 - [Mini Crossword Number 45](2c3c9c2f-deec-4269-be9f-2b076113b8c4.md) · *ft*
+- [Word Circle Number 45](fc83543c-7478-4a06-a922-83ec2a5f5f45.md) · *ft*
 - [Binary Puzzle Number 45](30f019ac-d1a7-4e09-9a64-e5d51d5c24d2.md) · *ft*
 - [Uber accuses DoorDash of anti-competitive practices in lawsuit](d5e23326-ac35-482a-b96f-a93c0d84a85d.md) · *technology*
 - [Spotify to launch new premium service aimed at music ‘superfans’](425cbc57-fa9f-4f51-84ee-1ba57c50a15e.md) · *technology*
+- [Swamp Notes: Trump ices Europe out of Ukraine peace plan](fbd6648c-1289-47ec-a86f-26d4d0d7318e.md) · *ft*
 - [What eggflation teaches us about must-have goods](5da718ff-4932-42b7-97ae-ad2785000760.md) · *lex*
 - [Ex-Reform UK employees issue claims for alleged unpaid wages](072e7d62-a7bd-462f-bf4b-a640ae61f1ec.md) · *ft*
+- [She ‘defies the archetype of the good feminist’ — now Lisa Yuskavage is on top of the art world](6d274a09-f6a7-4406-868d-416540aea911.md) · *ft*
 - [Private equity should be wary of wooing retail investors](35e00413-3b5f-4960-8ebd-9b1aa49487fd.md) · *markets*
 - [Rebooting YMC — a new designer picks up where its co-founder left off](cf54f4e4-4844-43cc-a5c7-bf499bec949b.md) · *ft*
+- [Tom Robbins, ‘irrepressible’ American novelist, 1932-2025](6c541c9b-f193-4867-bd51-02d8131e9ba2.md) · *ft*
 - [Who do you want to sound like?](e9324985-9fe8-4972-9c89-9e7a4c6b0634.md) · *ft*
 - [Ukrainian film producer Alexander Rodnyansky: ‘Russians didn’t want politics — we gave them hits’](0dae23b3-a003-43b3-8633-dacb6bda3cb1.md) · *ft*
 - [Nelson and the nepo-babies: in defence of patronage at work](a4d1ad14-0094-49d3-9136-0ee3a1a8ec2f.md) · *ft*
@@ -22,6 +28,7 @@
 - [The girls playing football in remote Pakistan](fab435d8-558f-4b4a-b564-dbf4ff146369.md) · *ft*
 - [Robert De Niro and Eric Newman on thriller Zero Day: ‘It’s anxiety-provoking — but that’s OK’](658b72e9-7d73-46a5-ab42-d5b99a749e21.md) · *ft*
 - [Who will defend Europe?](f268359a-7347-4285-b646-4353f7d6a865.md) · *ft*
+- [Michelin and the return of deference](7186a4d9-e124-4f6f-827c-46168517b096.md) · *ft*
 - [Claire Tabouret designed Notre-Dame’s new stained-glass windows — now they are dividing France](241e1ecd-5b90-42f6-b790-0961978af04b.md) · *ft*
 - [Another blow for bordeaux: most 2021 reds are acidic and overpriced](e405a23b-0ed8-47f1-8231-6947647086ab.md) · *ft*
 - [Goya to Impressionism — a stunning show at London’s Courtauld Gallery](336450d3-628b-4dd2-8ab1-260f6e7694d7.md) · *ft*
@@ -29,6 +36,8 @@
 - [The Midas touch: 4,000 years of getting it wrong about gold](16d13b98-b1e7-4454-87c9-6f9060723f58.md) · *ft*
 - [Cardinal chic – shop the Conclave look](834e5055-7abb-4682-811d-94786344678e.md) · *ft*
 - [Transcript: Swamp Notes — Trump ices Europe out of Ukraine peace plan](56679adc-b4d6-4e57-b2d0-df0678b81e72.md) · *ft*
+- [Billionaire Ratcliffe’s big sports bet misfires](89a3808a-ffdc-4d57-839c-28aa460b3e8c.md) · *ft*
+- [Hamas frees three Gaza hostages as ceasefire hits four-week mark](c8b67c30-8b38-4656-9926-732ffe2fd2a9.md) · *ft*
 - [Europe’s wake-up call](7c51e499-495e-4065-808c-85004c698c91.md) · *ft*
 - [Ukraine rejects Trump bid to take rights to half its mineral reserves](b08b7258-7ae0-4bae-9499-e6d3183d5894.md) · *markets*
 - [JD Vance emboldens pro-Putin Romanian presidential candidate](11312e8d-d71e-41c8-ae25-f426c240c2df.md) · *ft*
@@ -36,6 +45,7 @@
 - [Wall Street’s Magnificent Seven lose their shine](fa5d3b2d-b3b3-4bb4-a5a4-765b7560e02c.md) · *equities*
 - [MI5 investigates use of Chinese green technology in UK](534eef36-d9ad-4a03-afa1-f87ab03a9b18.md) · *ft*
 - [Match enlists AI to nudge men into better behaviour on dating apps](4e39d08b-41ef-41ea-abc0-952d06324484.md) · *technology*
+- [UK ministers explore further scaling back audit reform legislation](5c3052a5-f035-4149-826f-d44ed49bffb7.md) · *ft*
 - [‘Braintainment’ boom sees BC Partners aim to sell puzzle-setting big shot](73006f51-7341-451f-84d3-bfc809e17dbe.md) · *markets* (technology)
 - [The 5 hectic weeks that will define Thames Water’s future](d4ceb307-486f-4f7a-891a-e45f8324445c.md) · *ft*
 - [US demands Europe sets out arms and troops support for postwar Ukraine](1924c2b3-4d14-46d6-84d1-b47073b6f55b.md) · *ft*

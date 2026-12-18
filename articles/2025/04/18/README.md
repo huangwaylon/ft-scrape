@@ -1,22 +1,33 @@
 # 2025-04-18
 
-42 articles · [April 2025](../README.md)
+76 articles · [April 2025](../README.md)
 
 - [Trump administration set to impose steep fees on Chinese ships docked in US ports](8ef4d944-c19d-49bb-89f7-78d9dddc0c06.md) · *ft*
 - [‘A law unto itself’: India’s tax service targets multinationals](984a5c9a-27c1-42f0-9c72-208f08b2023d.md) · *ft*
+- [India’s penny-wise pound-foolish tax tactics](92169294-ad75-4e4d-97ee-e6b5fff2c2ff.md) · *ft*
 - [US rare earth champion faces trade war test after tariffs halt China sales](0ef4a333-245b-4f42-a026-e72dcd9240db.md) · *markets*
 - [Donald Trump’s tariffs unravel US supply chains at China’s export showcase](3834cf86-23c3-4858-94b9-74c10fdf3af9.md) · *ft*
 - [Japan and the US talk tariffs](9ceb980c-a8fb-46ae-ae44-a5cc5ca0432a.md) · *ft*
+- [Days of Light — snapshots of a life and a family shattered by disruption](43ccef06-ace9-403f-b82b-ac14fcca14c6.md) · *ft*
 - [Fund for struggling biotechs takes aim at ‘tragedy’ for shareholders](18e54de9-63ba-41c0-8797-317acd9dd8a3.md) · *markets*
+- [Yuval Noah Harari: Trump’s world of rival fortresses](06cc7b0f-3e32-4164-b096-ff92a1532236.md) · *ft*
 - [Is there such a thing as a British video game?](0fcfe6d1-0226-4d2f-8d4c-505e91298d9d.md) · *ft*
+- [Sparks fly in battle for Pakistan’s K-Electric as military presses for deal](c7bebef5-90e4-4199-9d4e-ce2973dcf1b4.md) · *ft*
 - [Finding ‘cockroach stocks’ amid the economic mire](cd2aa892-acde-4c56-8da4-3f95fa156b3c.md) · *equities*
 - [Non-doms quit London private members’ clubs to avoid UK tax links](f771cf7e-3bfb-41e8-91f3-5edeae37fd1b.md) · *ft*
 - [Transcript: Japan and the US talk tariffs](dcf721cf-206c-450f-af9a-382a210996d6.md) · *ft*
+- [Ibsen’s Ghosts still has the power to shock — theatre review](5d435843-78f0-45cc-ad1e-0cd25470eb4e.md) · *ft*
+- [Say ‘I doodle’ with a curly wurly engagement ring](585653de-5d24-4c82-a0dc-04d773c35cdf.md) · *ft*
+- [Axing arts quangos risks ‘liberty of thought’ says Nicholas Serota](4229bcfe-80a4-4a62-b5f8-ec8f11d99976.md) · *ft*
+- [Tech industry fears Donald Trump’s trade war will hamper US AI ‘dominance’](7c1baaaf-eb58-4b9b-9abb-3cece7970afa.md) · *technology*
 - [Blue Whale fund dumps Meta and Microsoft stakes](4049c101-65f4-4cf5-a045-78b3b7e67131.md) · *equities*
+- [Number of UK consumers streaming sports illegally has gone ‘through the roof’, police say](3f49aa83-2244-455a-baf8-71b1904acd19.md) · *technology*
+- [The playfulness of plywood that pops](53b2e482-9a74-4291-9878-ca40b52f7533.md) · *ft*
 - [Ackman bets on a U-turn at Hertz](809430be-6c5a-4aba-8199-c71d098d0cbd.md) · *lex*
 - [How I’m staying calm when markets are uncertain](abaa3222-8585-49db-9771-868c7368f8f8.md) · *markets*
 - [The value of institutional memory](29df737f-8e7e-47c1-a490-dfc6a6ce05c2.md) · *ft*
 - [Postcard from Australia: a Tasmanian ‘safari’ on the Swan River](51361fac-2db9-4e6e-9a42-969c0b38db72.md) · *ft*
+- [‘A reliable, old-school Italian’ — Jay Rayner reviews Da Mario, Kensington](20a1d414-4674-46cc-8ff3-d62e2b4ea836.md) · *ft*
 - [Tariffs ignore the reality of global tech supply chains](6a377484-c081-4a30-bb13-c49da555d3bf.md) · *gillian-tett*
 - [Raiffeisen halts sale of Russia unit amid US thaw](8b5c05b5-c6bf-4e11-9be1-e28f576b472a.md) · *ft*
 - [The problem with wealth taxes](fc33d8f9-3f85-4b13-ab51-f671b203b3da.md) · *ft*
@@ -25,22 +36,45 @@
 - [FTAV’s further reading](564e0a15-c2ef-4216-8db6-20cb80d4d0b7.md) · *alphaville*
 - [Does the market need to be concerned about AI adoption?](3c3977cd-e503-4d71-aa3b-7b2f23591d55.md) · *unhedged*
 - [Dollar sell-off is a further concern for the Federal Reserve](1f365989-c726-4376-a521-6f4263531514.md) · *markets*
+- [Transcript: Nvidia’s bad day](1d2ba248-4919-4b29-a059-5a88182e2b80.md) · *ft*
 - [How to get fit in 12 weeks (or less)](3453e91e-0e34-4b72-9841-e10091b42964.md) · *ft*
 - [The elopement diaries – meet the couples who did the big day their way](8bf8a5b8-a1d7-48ac-a06f-7f2fe89e64f1.md) · *ft*
+- [Cake artist Sophia Stolz: ‘I’m sad when the party ends’](9f0428e8-fd72-440e-850e-ef8ef0feff00.md) · *ft*
+- [Four wedding dress designers to know now](677bf7ae-6e9c-4c3f-abf0-095e1d0f4dbb.md) · *ft*
 - [Gillian Tett: ‘Why I wore white to my wedding’](b8570954-fa6e-44ae-8199-f0bc0e04e11f.md) · *gillian-tett*
 - [Donald Trump will abandon Ukraine peace talks ‘in days’ without progress, warns Rubio](7e00003a-ade9-4262-a517-8f5900483010.md) · *ft*
+- [The FT crossword puzzle blog: and we’re clueing a Stairway to Heaven](dfd4546b-2f45-403d-848d-572fdcfd9d0b.md) · *ft*
+- [US climate philanthropies fear Trump blow from loss of tax-free status](498c6a98-bfce-4e69-8c58-24fdb082904d.md) · *ft*
+- [How to get married in 2025 – an HTSI special](cb683f94-815c-48b9-84c8-5d823a1e56dc.md) · *ft*
 - [Ask Shrimsley: Can I follow Katy Perry into space?](b27dc976-73dc-40bb-9124-4718dde5fc77.md) · *ft*
+- [Mini Crossword Number 54](8a5b0238-c87f-4cc9-9cbc-83514e753acc.md) · *ft*
+- [The revealing shift in who reports the gender pay gap](3cae3a34-7327-4b6e-9398-2bcde38f7c5e.md) · *ft*
+- [Binary Puzzle Number 54](097cb5ff-be7e-4519-a453-ef4e9847c450.md) · *ft*
+- [Word Circle Number 54](ca843b92-1457-4a5b-ac7c-f40cba03903a.md) · *ft*
 - [Can New York’s property revival survive tariff turmoil?](33b8a1d6-118a-4df4-aee4-54037de4dc88.md) · *ft*
 - [OpenAI and start-ups race to generate code and transform software industry](8069b127-8589-4f06-9c38-8e0216c6fd9c.md) · *technology*
 - [German finance minister Jörg Kukies: ‘We’re all affected’](6584e4ba-4a0d-47be-a956-5b7068786b36.md) · *ft*
+- [FT Weekend Quiz solutions](022ec145-198b-42c5-9c17-ce153a8a4431.md) · *ft*
+- [FT Weekend Quiz: Kerry Mucklowe, James Bond and aubergine](39759844-6a22-41e9-ace5-2517e25aed6b.md) · *ft*
 - [Placate or retaliate? Starmer and Carney are both right on Trump](c68b0da1-9dd2-4a9f-b526-01db7728e014.md) · *ft*
 - [FT Weekend Magazine Crossword Number 738](69953b62-01d9-45a1-85e2-58c14e2ecacd.md) · *ft*
 - [Lang Lang offers core classics with a showman’s edge at the Barbican](8a89483e-a988-48d2-b7e4-c5858ed0bf0b.md) · *ft*
+- [Ralph Lauren CEO remains ‘positively paranoid’ amid US volatility](f8da1a91-56c7-4e28-b98e-7a16091a4090.md) · *ft*
 - [‘We had to buy them’: old emails haunt Mark Zuckerberg in high-stakes trial](931337f6-6fad-40b0-a8a5-2fb78ba4976a.md) · *technology*
+- [US strikes on Yemeni port killed dozens, Houthis claim](a3eb3101-0752-41f1-bb4e-4f28c392b2d2.md) · *ft*
+- [A tale of two shoppers: how to win at the garden centre dash this Easter](bcd74f32-95fc-4c9f-be46-4d987711f4bf.md) · *ft*
 - [Harvard’s bold stand against Trump’s bullying](3ab956e1-459b-486e-8992-c18df4227f8f.md) · *ft-view*
+- [How Hollywood learnt to love video games](e45fd2d7-3156-4d05-b8b1-08c40e30111a.md) · *technology*
+- [Stockpickers: Takeover speculation likely to continue for TT Electronics](44150ee0-3540-4811-b4e7-83a3e2bd7171.md) · *ft*
 - [Directors’ Deals: Safestore chief puts money in storage](18d9ee66-2473-49ce-9e1d-01b16c57d951.md) · *ft*
+- [The silence of the CEOs](3c9997ce-cb4d-4008-a949-961377387973.md) · *ft*
 - [Capital One’s $35.5bn takeover of Discover Financial approved by US](7af3e2d0-d040-4b8e-ab7e-795b9f58d8a8.md) · *ft*
 - [UK says transfer of deep-sea mining permits could prompt security review](10d62290-efd0-4acb-86ae-5cdc4c41c0aa.md) · *markets*
+- [The flaky case for buying the dip](9d037d36-f697-4ca2-b0be-c793ccb0a3dd.md) · *markets*
+- [UK must expand its Arctic military position, defence review to say](bd9ec712-1def-4bcb-91f5-ca049641bf2b.md) · *ft*
 - [Wall Street slashes stock market forecasts amid Trump tariff fears](3996c9d4-774f-4d48-affa-9a2fb121c20f.md) · *equities*
+- [Dubai chocolate sparks pistachio shortage as TikTokers go nuts](1844d9c9-e4a0-486d-b09c-53e780eff4e1.md) · *markets*
 - [The Rachman Review: Iran’s nuclear talks could reshape the Middle East](dd424f43-2853-41ea-8cdb-598988166453.md) · *ft*
 - [FT Crossword: Polymath number 1,331](40840f75-eb26-44c1-9a59-6bf0c33488e2.md) · *ft*
+- [FT Crossword: Number 18,030](e219223d-4e22-4aba-94cc-c01e5cde8a4e.md) · *ft*
+- [FT Crossword: Number 18,031](23c446d8-6019-4345-977e-afe380604fa5.md) · *ft*

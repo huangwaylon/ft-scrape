@@ -1,6 +1,6 @@
 # 2025-02-18
 
-92 articles · [February 2025](../README.md)
+105 articles · [February 2025](../README.md)
 
 - [FT Crossword: Number 17,978](7a680ef1-3711-4775-8d0b-f62953ed5eba.md) · *ft*
 - [Honda open to resuming Nissan talks if Japanese rival’s chief Makoto Uchida leaves](bddf8c35-5594-49f1-9855-674ba449514b.md) · *ft*
@@ -11,6 +11,7 @@
 - [Australia cuts interest rates for first time since 2020 as election looms](5da0b966-c3ee-4dd0-a999-3b95028fd98d.md) · *ft*
 - [China pumps the brakes on Tesla’s autonomous cars](33f8c7d3-e7c0-46a9-bf98-e58690ce15b2.md) · *markets*
 - [Making money from AI: After DeepSeek](acf80f73-0171-4bc2-8692-4e538aadb845.md) · *technology*
+- [Hedge funds target quick profit from obscure corporate bond clause](9b0656e8-eae8-4bc7-9702-793e7bec30ab.md) · *markets*
 - [Goldman launches high-yield active ETFs in Europe](78ed5cc5-bb74-4bec-ba1f-9d35cc4d4391.md) · *markets*
 - [Inside a professional chef’s perfect home kitchen](0b0401ae-d593-47a5-9f45-a84d1db40298.md) · *ft*
 - [OpenAI seeks new powers to fend off hostile takeover from Elon Musk](5af7279f-5996-46f8-a7b9-f35d966880a0.md) · *technology*
@@ -18,6 +19,8 @@
 - [Deutsche Bank went on hiring spree while failing to deliver on costs](25eeb0d5-4b7d-4bc0-a62c-fd2c9cf57a02.md) · *ft*
 - [Union boss vows to challenge Royal Mail reform plans](e9ab2773-f88f-4b63-a384-af0795b093da.md) · *ft*
 - [HMRC ditches crackdown on private equity tax](971f552a-c566-4735-b7aa-1505f09ee151.md) · *ft*
+- [German manufacturing job losses deepen fears over industrial decline](bdba0fc4-f651-41fa-9706-acaa4dc15bd0.md) · *ft*
+- [Europe risks becoming ‘assembly plant’ for Chinese battery makers](296cd088-7d5f-4e71-b513-6ac5c10f10d7.md) · *ft*
 - [US-Russia talks spark European fears of Ukraine settlement on Putin’s terms](d1afce58-6174-46c8-8853-7f1d9a05b5a6.md) · *ft*
 - [Transcript: China pumps the brakes on Tesla’s autonomous cars](31851126-370f-4434-a0e8-904bd869bcf3.md) · *ft*
 - [How European defence companies can rise to the challenge](c58b0049-a40a-42be-a062-dafff292b517.md) · *lex*
@@ -41,20 +44,26 @@
 - [Letter: I’d love to know what the other type of crypto is](b322fdc1-cdfd-4145-969a-535649478fe0.md) · *ft*
 - [Letter: Scrapping cash Isas is a flawed idea](f9e3a90c-dcb2-4aba-8635-335e4016a688.md) · *ft*
 - [Letter: Handed to Putin on a plate](cb4bdebf-821c-474c-a972-41f1c78ce17e.md) · *ft*
+- [Letter: Constitutional dysfunction is more glaring in the UK](4df08cfb-c694-4e76-9dd5-f79435363d6d.md) · *ft*
 - [Transcript: The real Russian economy. With Sergei Guriev](4de96c7c-4cc1-46ac-a0ad-355d6b21765b.md) · *ft*
+- [Letter: Why is the US so blind to child homelessness?](a4d869c6-7003-4bf8-b5a4-00a691f2c354.md) · *ft*
 - [Transcript: Making money from AI — After DeepSeek](b1e6d069-001f-4b7f-b69b-84b073157c77.md) · *ft*
 - [Why putting boots on the ground in Ukraine still divides Europe](ddc8c606-db80-4f21-a3af-1fcc6061a1dd.md) · *ft*
 - [Musk and markets: why Doge is not cutting through](16a44284-21b8-4d45-9e9f-9579cdc80072.md) · *unhedged*
+- [UK wage growth accelerates in final quarter of 2024](3168bc62-b34f-4646-a67f-1443a1b36c5f.md) · *ft*
 - [FTAV’s further reading](9f2d38e3-5783-43f6-966c-0fe4205d1a47.md) · *alphaville*
 - [Firm UK labour market bolsters case for a March hold](367854a5-83bd-4f60-9119-1d3d27213279.md) · *ft*
 - [Anglo American sells nickel business for up to $500mn](5eca24b3-6a7c-481e-83ed-2c5902b1f6f0.md) · *markets*
 - [Peter Navarro: a loyal general returns to wage Donald Trump’s trade wars](4135f673-d3a8-4d78-9f81-81107cb7dd32.md) · *ft*
+- [Labour will have to ditch tax pledges sooner or later](94feb89b-a6b4-4f7a-be00-ccbf515c356d.md) · *ft*
 - [Thames Water £3bn rescue loan gets High Court approval](b6bb1eb3-f4f3-4a8b-94fa-00ebf7f25d28.md) · *ft*
 - [Six Israeli hostages to be released from Gaza ahead of schedule](44a49db7-2f31-4c3d-8430-ef6cf030bf45.md) · *ft*
 - [Tencent changes the messaging on its AI strategy](9e7cbab3-0c1b-49ad-8f94-4d443a6a8ad0.md) · *lex*
 - [Xi Jinping seizes DeepSeek moment to restore China tech chiefs to spotlight](27f062b4-cf1f-4353-8d7f-8690d972f2cf.md) · *ft*
 - [Why jazz is bringing new notes to perfume](25bce7fa-52d6-47fd-8d86-1d9fb4e5fa14.md) · *ft*
+- [US private equity diversity project for Black students affirms commitment](6d0dc4c5-2d9a-46fe-af48-c3e248fdc091.md) · *markets*
 - [Northvolt to sell industrial battery unit to Scania](6e77b053-9ead-4d4e-85e9-0200beeac8bd.md) · *ft*
+- [Trump’s trade threats reinvigorate talk of new Canadian pipelines](d5c06ee0-5074-4584-94a4-d527fc0a3c5e.md) · *markets*
 - [Singapore’s PM promises cash handouts in pre-election budget](feb2668e-e0ce-4a0f-8302-20e5f2d078ee.md) · *ft*
 - [It’s getting so bad on the sell-side, even BAT pays for its own research](1c7851ec-1551-45e4-80c4-f0a977f130b5.md) · *alphaville*
 - [US and Russia agree to ‘lay the groundwork’ for ending Ukraine war](b427549b-65db-4918-b076-e4219bb6e74d.md) · *ft*
@@ -68,6 +77,7 @@
 - [Summer of Fire and Blood — the ‘giant trauma’ at the centre of the Reformation](718319b7-b051-4e8e-a7cb-e22ff7f74a40.md) · *ft*
 - [Kissin and friends review — an all-star recital of Shostakovich’s final works](71b281d4-6002-41a5-8881-b1cbc6bca9ad.md) · *ft*
 - [US and Russia hold talks to end war in Ukraine](50262bd8-bf61-4dc1-b0be-39d3159cd90a.md) · *ft*
+- [East Is South theatre review — techno-thriller asks big questions about AI](efa5c0e3-ff66-40ec-bb77-83413ff44f02.md) · *ft*
 - [Vanguard triumphs over State Street to take largest ETF crown](641e9fd7-c989-4831-917b-23b3250be7db.md) · *equities*
 - [Russian ship under sanctions over North Korea arms sails for Europe](3e9aca73-a968-4ed7-91f7-b80f0c3f4608.md) · *ft*
 - [In defence of the state](6a4dbf64-6752-4f9c-8fc2-08a67a66c3f1.md) · *martin-wolf*
@@ -84,13 +94,16 @@
 - [Former OpenAI technology chief Mira Murati launches rival start-up](669dd6dd-68fc-4110-875d-af679f6f5c58.md) · *technology*
 - [UK watchdog changes tack and provisionally approves $570mn travel deal](dfe6386d-0e2c-4c48-9898-08370381bf2b.md) · *markets*
 - [Pros and cons of a US sovereign wealth fund](0460c360-6175-4d7f-8af0-a570b8db3d9a.md) · *ft*
+- [Transcript: Pros and cons of a US sovereign wealth fund](1a6f4a38-135f-44fe-a55f-cfd3a3d4ced8.md) · *ft*
 - [FirstFT: Jair Bolsonaro charged with leading coup plot](cf5b13e4-0271-4540-beaa-ded9fc24b7c4.md) · *martin-wolf*
 - [BlackRock and Vanguard halt meetings with companies after SEC cracks down on ESG](533f9322-f098-4b82-823f-a7a8ef9350f1.md) · *markets*
 - [Richard II theatre review: an eloquent staging of Shakespeare’s grand study of power](90249360-03b8-43bb-81ff-aac3bcb1aec6.md) · *ft*
 - [Donald Trump signals Ukraine to blame for war](2506b4ae-52f3-4adb-9dd2-7f07a153316d.md) · *ft*
 - [Letter: Kissinger’s oft-quoted line has poignant echoes today](bf7fccd4-5ea8-4857-8f5b-f58db2a9032e.md) · *ft*
 - [Letter: Thucydides and his Melian Dialogue — an explainer](53ccbf75-9496-448c-9ec1-455ec2992fe4.md) · *ft*
+- [Letter: A dinner party is my idea of ‘competitive socialising’](769c0c59-b009-4290-bacc-953fa979947c.md) · *ft*
 - [Letter: Regulation could be Brexit opportunity for UK fintech](254ce821-0d5c-4355-bcc2-cebfb9a42ca7.md) · *ft*
 - [Letter: Shared audit gives listed companies real choice](0a76bb46-cb35-4b65-b4fd-2af0c7909a3a.md) · *ft*
 - [Letter: A climate challenge for Britain’s fashion buyers](c860c7a0-a3b6-48bb-8209-bdfcf259dc7d.md) · *ft*
+- [Letter: IMF needs more clarity on Argentina’s fiscal position](e79f2840-eec2-4523-b4b5-22d8f3c46a14.md) · *ft*
 - [Letter: Ukraine requires a pan-European arms manufacturer](8c31955b-9c27-4cc1-80eb-2cd036e00935.md) · *ft*

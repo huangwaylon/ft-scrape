@@ -1,17 +1,90 @@
 # 2025-07-01
 
-13 articles · [July 2025](../README.md)
+86 articles · [July 2025](../README.md)
 
+- [Europe hit by extreme heatwave](b19ec31d-91e6-4595-8a6f-dcfcbbfdef38.md) · *ft*
+- [Transcript: Rise of the neobank](9f02c4ce-7d8d-4694-b15e-394342244bb6.md) · *ft*
 - [Rise of the neobank](9109cd01-2687-410b-935b-69ad4620ea49.md) · *equities*
+- [Lessons in delivering change for a restless electorate](88fc609d-b7d5-4ec1-8bf1-ee835b628a98.md) · *ft*
+- [Family offices put lawyers in an awkward position](b25e1aae-5dc3-48aa-bc9f-6b222d344129.md) · *ft*
+- [Hippies, hubris and evangelism — the legacy of the psychedelic ’60s](fd0fd3a1-3164-4c88-aaea-6659d7818936.md) · *ft*
+- [Pacifist Spain looks to build a homegrown defence champion](d7cf9d11-1ddb-406e-94a8-232402560a71.md) · *technology*
+- [Eight lip stains that are made to last](467ce230-023f-42f1-976d-95c2b1b118e0.md) · *ft*
+- [Why don’t we design our homes with acoustics in mind?](180492e4-8029-4fa8-8c23-2db0ddee1a96.md) · *ft*
+- [AI talent wars lead to superstar salaries for top tech staff](d48e7cfe-7b04-4cdd-8769-c88c83522118.md) · *technology*
+- [Top seeds: a Q&A with Wimbledon’s head gardener, Martyn Falconer](891a33d7-bf42-4283-9714-b172f1da115e.md) · *ft*
+- [Standard Chartered hit with $2.7bn lawsuit over 1MDB scandal](01991f70-5ea1-4b48-8b7f-dc72d6163dcd.md) · *ft*
+- [EU wants to bridge finance gap for quantum computing, says tech chief](57b43891-a717-4d7f-87c7-24dc8cde8b9f.md) · *technology*
+- [Gulf oil companies slow $60bn acquisition spree as crude prices fall](2a1deda6-8016-43e6-9d8d-29e537bb995e.md) · *markets*
 - [FCA tries to warm up the investment-wary masses](1240dc75-9b87-457c-9375-8f86fa5ea383.md) · *lex*
+- [Mexico and Brazil seek deeper trade ties to expand beyond US and China](d2732670-7ede-4514-a728-70cf1d813be2.md) · *ft*
+- [Welbeck’s doctors are building the new Harley Street](3954a037-a6ca-479b-a79e-fca8c6b21cc3.md) · *ft*
+- [Switzerland stirs Brexit ghosts in push for EU access](32009538-4d40-4281-858f-75587149ba0a.md) · *ft*
+- [A resurgent China should do the hard work now](358557b2-c493-4d8e-8d77-d81193156cdf.md) · *ft*
+- [Designers, under pressure, suit up at Paris men’s fashion week](1077df09-cdd2-4b16-834d-6ec68842a8ce.md) · *ft*
+- [Pyrrhic victory on UK welfare shows need for systemic reform, analysts say](a22722cf-118b-435b-8689-67330c76afc6.md) · *ft*
+- [Ironheart, Disney+ review — Marvel series follows a wannabe Tony Stark in Chicago’s South Side](0d3daaec-5f2d-45af-b5d5-da19f2610fa9.md) · *ft*
+- [FCA sounds alarm over UK takeover leaks](65e6a044-1dda-4a14-a522-1e46c1c7148b.md) · *ft*
+- [Aberdeen chair says ‘save the world’ claim by asset managers was a ‘mistake’](ff1abe37-fafa-4269-b98a-7ecea88b667a.md) · *markets*
+- [Hedge funds dive into private credit](3eedcfd3-6f1c-45b9-b202-e2578622879e.md) · *markets* (technology)
+- [US narrows trade focus to secure deals before Donald Trump’s tariff deadline](e268d462-593c-45b1-8cf1-c3d382219dd2.md) · *ft*
+- [More US bank reform may be needed to fix Treasury market functioning](06b29d56-6260-4eab-8197-9a26c87f5565.md) · *markets*
+- [Transcript: Trump’s Tech Bros — Is ‘Maga Mark’ the real Mark Zuckerberg?](851e7707-1ca3-4fa9-9719-05b66ad5c5cc.md) · *ft*
+- [India seeks to seal interim trade deal with US this week](67585cee-5ee2-453a-a851-dc320817b533.md) · *ft*
 - [RIP the convenience yield of US Treasuries?](c2180890-f2c0-4240-9575-0348b9e3aa18.md) · *alphaville*
+- [How Denmark wants to make the EU both safer and richer](1cbad7bc-5cde-403d-aa86-3d2dbad0b676.md) · *ft*
 - [FTAV’s further reading](042d051f-f060-4fae-9d10-f9c54af5c086.md) · *alphaville*
 - [The fall in the dollar is not scary](32e35eff-f164-413e-9cf6-644091291429.md) · *unhedged*
+- [UK house prices clock biggest monthly fall in 2 years](18b43920-66dc-46a7-9532-2cbf98bcacd0.md) · *ft*
+- [Donald Trump threatens to unleash Doge ‘monster’ on Musk’s companies](2591f830-d707-499e-a1ae-36eaf6ebc6ca.md) · *technology*
+- [Smythson, UK maker of £185 diaries, snapped up by private equity firm](27d22726-fdeb-4e64-896b-a2b5c2be4c0d.md) · *markets*
+- [Ofgem approves £24bn investment into UK energy networks](b7dc0539-4286-4032-9d40-d87bb78da55c.md) · *ft*
+- [Renault takes €9.5bn loss on Nissan stake](193f3cc6-5a71-4c6e-b3f4-7daa879d610c.md) · *ft*
+- [Taiwan’s currency jumps as life insurers rush to hedge against weak US dollar](2e687f23-d05a-4d65-b6f1-ff52effd5e96.md) · *markets*
+- [Labour braces for biggest rebellion of Starmer era over welfare reform](2be99c25-2094-45ec-8937-332757fb89f4.md) · *ft*
+- [Landmark DNA study charts blood ageing caused by cancer drugs](7ed09e6c-2914-4a69-adf4-2de31e604faa.md) · *ft*
+- [Eurozone inflation rises to ECB’s 2% target](0064e7c6-2826-4a62-9495-c04d07fa7870.md) · *ft*
+- [Bridge: Cue-bid of opponent’s suit tempts partner to bid odds-on slam](28bc4706-6c68-4395-9c3c-83872b2c7813.md) · *ft*
+- [Southern Water secures £1.2bn bailout from Macquarie](77a2b955-6c7a-46b3-ab43-db687a041a93.md) · *markets*
+- [Hyundai seeks to ride Chinese coat tails to grab market share in Europe](855e0080-400c-4dfb-aab6-d6ac900722cb.md) · *ft*
+- [US Senate overwhelmingly rejects plan to stop states regulating AI](77d2de10-b31b-4543-acdf-ff92f9993455.md) · *technology*
+- [Trump has brought ‘sense of urgency’ to ending Rwanda conflict, DR Congo says](f1c94754-297d-4ae7-a691-c6fb46039efe.md) · *ft*
 - [When the president wants a ‘low rates guy’](44699a68-66ff-47cc-8ba2-b5ba78d9fc3f.md) · *alphaville*
+- [June inflation at target gives ECB room to pause in July](2cbdbb2f-b9d9-4414-a8bd-ef18b40e7814.md) · *ft*
+- [Are salt batteries the future?](76cce65f-b0f1-4334-b151-0e12dd37aaa6.md) · *markets*
+- [A week of central bank communication horror shows](8d895923-4b5b-4e64-96a1-d293769159c8.md) · *ft*
+- [Small boat crossings to UK soar in first half of year](065e2ad1-762a-4188-8fb9-5ce90093a2db.md) · *ft*
+- [Senior managers at Lucy Letby hospital arrested on suspicion of gross negligence manslaughter](8ecfe87e-d871-47d0-989c-b4d98f669a0a.md) · *ft*
+- [Psychedelic nasal spray shows promise against depression](c9ad1f8a-64b4-4606-a863-5356c4929eed.md) · *ft*
+- [Warner Music and Bain target $300mn Red Hot Chili Peppers catalogue deal](8e50bf81-d346-49ec-a4a5-6b379e632140.md) · *markets*
+- [Trump must lead the way to a comprehensive Middle East peace deal](45406969-2e25-41e1-b979-0f3aee4a9b6e.md) · *ft*
+- [What’s next for the ‘big, beautiful bill’?](718f34c7-0308-4c6f-9691-095c936238f0.md) · *ft*
+- [Poland to impose border checks in migration dispute with Germany](8b6158c5-5ab0-46ff-9c0e-87ed2ce5d3a5.md) · *ft*
 - [Peat bogs and oyster farms vie for a spot in your pension fund](45b30402-b598-4494-bd93-702416149e97.md) · *lex*
 - [Brainlab shelves IPO in latest blow to Europe’s struggling listings market](fa305484-9ffd-4294-b30c-68d3025c7a1f.md) · *equities*
+- [US labour demand remained resilient in May](0aaf67b8-c792-43fa-b3f8-3b3e8306aae9.md) · *ft*
+- [Jay Powell signals openness to July US interest rate cut](153b7630-ac73-49d0-8aaf-330b1ef49421.md) · *ft*
+- [Boeing set to take over Spirit in Northern Ireland as buyer talks fail](a14a8011-4d26-47f3-89d2-f4c6f735f849.md) · *ft*
 - [Saks divisive debt reshuffle shows a retail sector under strain](468c8cc4-0c17-4ef3-925a-9e3883994a84.md) · *lex*
 - [The risks of funding states via casinos](182f4ea1-15cd-40e6-a34b-05c27dc125bf.md) · *martin-wolf*
+- [The undiluted delight of a pastis apéro](8a717392-09b6-458f-a8f5-9128774637f3.md) · *ft*
+- [The Red Brigades — how a subversive group terrorised Italy](0c015633-83e2-4f28-83fd-405a5af0e097.md) · *ft*
+- [Jay Powell urges successor to avoid political influence](c7f98f0d-d665-4df5-a907-9f48ae94d4f8.md) · *ft*
+- [US Senate passes Donald Trump’s ‘big, beautiful’ tax and spending bill](62fdf4f5-8c9f-4d8b-8753-0b3fd672b746.md) · *ft*
+- [Citadel and Millennium outshone by smaller hedge fund rivals after trade war turmoil](09152c88-6d92-4f72-b7f3-6294e68ec6cc.md) · *markets*
+- [What is in Donald Trump’s giant tax-cutting bill?](7eca7746-79a4-4eef-92ce-a63f71be58b7.md) · *ft*
 - [Fixing up Nike is a marathon, not a sprint](ed57f488-d715-445f-82d0-bf11aa964d4d.md) · *lex*
+- [Rachel Reeves faces £5bn fiscal hole after welfare reform U-turn](317f1a2b-a62f-49b7-8eb9-244071e18d2f.md) · *ft*
+- [Santander to buy UK high street lender TSB for £2.65bn](718d2a5e-facf-42cb-b1be-d81a9b2ce2d1.md) · *ft*
 - [A new front in Trump’s war on the global economy](f67133b3-f663-4626-9a03-f1f517db9767.md) · *ft-view*
+- [Germany launches insurance crackdown on Russian ‘shadow fleet’](bf45619a-aba1-4861-8342-27d7ae3440d4.md) · *markets*
+- [Former ONS head was allowed to act ‘without check or balance’, says senior MP](a342f058-1b20-4706-8b62-d408bbf88c22.md) · *ft*
+- [How the ‘rebel alliance’ took on Starmer over welfare — and won](c5c26010-9682-48cc-b1c4-862b8b694181.md) · *ft*
 - [US banks announce big shareholder payouts as Fed eases stress tests](081f8752-8022-4c02-9d85-cea6a133ac8f.md) · *equities*
+- [US lawmakers step up antitrust probe into Ivy League university pricing](d960acf7-0316-4f21-a4b7-3359761abd16.md) · *ft*
+- [Donald Trump threatens to raise tariffs again on Japan](0e65cca5-bf5b-4596-873e-e8c0502a9fda.md) · *ft*
+- [FirstFT: Sales of risky European corporate debt surge to €23bn in June](c99977bd-1bcd-4b1a-831c-3105b5d2cdb9.md) · *ft*
+- [Peter Thiel joins tech billionaires backing new lender Erebor to rival Silicon Valley Bank](8c903f2e-42a6-496b-b098-ca733f340ffc.md) · *markets* (technology)
+- [FT Crossword: Number 18,096](ee56e319-e88d-4b47-acbc-933268885c83.md) · *ft*
+- [NHS hospitals can use any approved medical kit under plans to cut admin](1d025579-990a-4d58-9e0b-6d0d29d27dab.md) · *technology*
+- [Abolish ‘triple lock’ on UK pensions to prevent financial cliff-edge, says IFS](5ec597a9-1063-4323-9ef3-c2925492c1ad.md) · *ft*

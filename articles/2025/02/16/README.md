@@ -1,9 +1,11 @@
 # 2025-02-16
 
-41 articles · [February 2025](../README.md)
+49 articles · [February 2025](../README.md)
 
 - [Sunday Number 80: Numbers Puzzle](a3f62279-b27d-4a39-b3bf-93c6e4aff42d.md) · *ft*
 - [China tightens grip on tech, minerals and engineers as trade war spirals](d48e9a90-ba6a-42bb-9da7-58db89643f86.md) · *technology*
+- [The exasperating state of modern marketing](284b6aca-9fab-4014-98c3-2ad1e66df8c6.md) · *ft*
+- [UK housing market debt falls as older generations pay off mortgages](2bf84a3b-4fce-4252-8f60-1cb75607d294.md) · *ft*
 - [Biotech behind Alzheimer’s drug seeks partners for blood-brain barrier technology](4b28c118-58ea-48c5-82e6-941bc9f2c079.md) · *ft*
 - [End of an era? Germany in disarray as US scolds staunchest European ally](d3f054ef-70e9-4477-bbe3-8fdd51cb3cd3.md) · *ft*
 - [The Trump aid gap](daaaf8d0-2988-403a-8e75-9baa8f3b3cb0.md) · *ft*
@@ -13,6 +15,7 @@
 - [How the UK’s competition regulator lost the trust of ministers](0cc18c6e-bab5-43de-ae10-d72bbe129294.md) · *ft*
 - [Litigation funding in the dock as crunch UK judgments loom](9d1c8c95-efae-44c9-859b-8667304a1d3c.md) · *ft*
 - [UK market for ‘competitive socialising’ risks oversupply, say executives](b8836847-2ab6-423d-8773-897747fee861.md) · *ft*
+- [The world’s most wonderful places of worship: the readers’ choices](25ee3e05-bbe5-4d5e-a593-3d6aa3aef894.md) · *ft*
 - [Avalon — Roxy Music’s 1982 hit signalled the end of an era](a8a83b1d-27fa-444b-b6a5-768afc912cdf.md) · *ft*
 - [VTB Europe’s liquidators accuse Angola of loan default](e6643fb0-541a-4722-a723-96dc02ec70e6.md) · *ft*
 - [The crafted home: furniture that celebrates the quirks of ‘maverick trees’](6e40ea82-710c-49ae-8177-3b4cfd8941c6.md) · *ft*
@@ -24,9 +27,12 @@
 - [Escape the February blues at these beautiful English retreats](4d614dcb-6848-4883-953e-50f1333cc3ba.md) · *ft*
 - [Is Donald Trump serious about annexing Canada?](52404d80-4ae5-486a-b50c-ee2cb99f2978.md) · *ft*
 - [Keir Starmer offers to put British ‘boots on the ground’ in Ukraine](3b31f05a-13e8-41dc-845d-d78c0c12d4cd.md) · *ft*
+- [Is UK inflation on the rise again?](803fa8ba-9ca2-435c-9b96-c790a0f45d43.md) · *ft*
+- [The human mind is in a recession](c288abc6-24a4-4062-aeb4-05c463ae7289.md) · *technology*
 - [Time to put Thames Water out of its misery](8534e4cc-7961-4df0-8993-8e7f21625c6f.md) · *ft-view*
 - [UK looks at tariffs on US products if steel and aluminium get caught in trade war](429862ce-277e-46b4-8943-f1788d4ceaaf.md) · *ft*
 - [Europe races to respond as US and Russia prepare for Ukraine peace talks](10834f55-5b2a-4d97-9156-e714ce938269.md) · *ft*
+- [The US must play to its strengths to compete with China in Latin America](a37f6206-a479-4c61-a2e7-fe9a3b94a1b9.md) · *ft*
 - [Hizbollah supporters protest in Lebanon as tensions rise over Iran flights](73cea441-9d9c-446d-8c84-6f81a3beed05.md) · *ft*
 - [What social mobility policy gets wrong: the view from Blackpool](dec67a36-e92c-4ddb-b59d-12f87b7d33ad.md) · *ft*
 - [Colombia’s leftist government in chaos as elections loom](7570a368-532d-496c-9ecc-929682e6ac65.md) · *ft*
@@ -40,6 +46,8 @@
 - [Could an MBA help kick-start a vintage clothing start-up?](2055e296-c6d7-4856-81ed-27b778d3115a.md) · *ft*
 - [Charting the course: the MBA in data](dc07d003-89de-4b5b-9538-8b3d51832026.md) · *ft*
 - [MBA applications bounce back in tougher job market](afe2e053-f63d-485f-950c-64b08d258616.md) · *ft*
+- [MBA Ranking 2025: business school profiles](45b3729c-72f4-4c4c-92fb-10c15c15ccb9.md) · *ft*
 - [Soaring gold becomes top ‘Trump trade’](fb53df86-c6f0-4550-ab84-222b3a6282f4.md) · *markets*
 - [A sobering milestone for Gaza and German democracy](f0ae2cc3-fadd-412d-91e9-6c0a6c8e9726.md) · *ft*
+- [FirstFT: Marco Rubio arrives in Saudi Arabia for Ukraine talks](da5b4fe8-80c0-47de-b15c-ab9691b8b703.md) · *ft*
 - [Baftas winners 2025 — Conclave and The Brutalist share the top honours](fb77449a-4e2c-4a00-b795-670efc27fab8.md) · *ft*

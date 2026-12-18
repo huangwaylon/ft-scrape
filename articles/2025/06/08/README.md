@@ -1,21 +1,44 @@
 # 2025-06-08
 
-17 articles · [June 2025](../README.md)
+40 articles · [June 2025](../README.md)
 
+- [Colombian opposition senator shot in Bogotá](507f7c13-f6c2-4938-b12a-4cd93e335464.md) · *ft*
 - [Donald Trump to send national guard to quell immigration protests in LA](1bd3302f-750f-493a-b92f-8dbb8240d35b.md) · *ft*
 - [I’d Rather Go Blind — Etta James poured her heart into this soul classic](6e225b88-8737-4b6b-8650-007756a3c5f0.md) · *ft*
+- [Four snug summer escapes](1505c98d-3e31-4b2b-b1a9-a7f7cdbbea80.md) · *ft*
+- [How a gas deal helped save Equinor’s $5bn New York wind farm](e083e0a8-072e-4967-a9f5-4750b1cb8cf2.md) · *ft*
+- [Anglo American set to launch sale of diamonds business despite weak market](8bf3491a-699f-4c90-b83f-0fc38c28f2d2.md) · *ft*
 - [K-pop’s global growth depends on fancy geopolitical footwork](271629f7-4095-4d0b-8eb5-0fe7e8cab5fa.md) · *lex*
 - [The brutal truth about today’s lay-offs](b5fcd5ae-de6d-4112-859e-0b96845742d5.md) · *technology*
 - [France’s defence spending surge threatened by high national debt](b8a3f260-e23f-4633-b273-905f2b6917e7.md) · *ft*
 - [Junk bond sales surge as companies try to beat fresh tariff uncertainty](c1bec33a-b466-45d5-b89e-4442dff6a0f7.md) · *markets*
+- [UK industrial strategy launch pushed back to end of June](8751b6b0-88f1-4fd7-a96b-3e56929103ce.md) · *ft*
 - [Europe’s Mistral benefits from search for artificial intelligence alternatives](65f79839-d637-48a7-a0f2-3fab8952b315.md) · *technology*
+- [The crafted home: a new take on nostalgic swing seats](f50481d8-06d6-482f-b3d1-e48c28b33d08.md) · *ft*
+- [Apple’s struggles to update Siri lead to investor concerns over AI strategy](785aeb00-6784-4d64-a706-0cb44288e6be.md) · *technology*
 - [Crick Institute says it needs extra cash to capitalise on US brain drain](0a1225c6-1fe3-4393-8d83-551d7594ffdf.md) · *ft*
 - [Dubai takes control of linchpin of emirate’s consumer economy](9497b134-634f-4c23-a29b-4e121d675ef1.md) · *ft*
+- [Duolingo CEO on going AI-first: ‘I did not expect the blowback’](6fbafbb6-bafe-484c-9af9-f0ffb589b447.md) · *technology*
+- [17 ways to clean up the ocean waves](d3ec965e-b7ef-4e48-86fb-b331f038b4d1.md) · *ft*
+- [Trump’s Golden Dome pits Silicon Valley against defence giants](84168739-c343-416a-adb8-1e046dad6c95.md) · *technology*
+- [Mr Darcy and the Mandela effect](0e034e83-afb3-4c9d-991d-179909d7c3d5.md) · *technology*
+- [Make London liquid again](7bd7c4d8-7138-4ae7-9cbd-21cab34d4b83.md) · *markets* (equities, ft-view)
+- [Aid cuts will do irreversible damage, warns UN development chief](fc2981d1-4298-42e2-8f35-4e4b7da04fcd.md) · *ft*
+- [EU urged to exempt more companies from contentious supply chain law](6d6bd5e4-b745-4254-b274-131b7fd40d2f.md) · *ft*
+- [Donald Trump’s immigration restrictions threaten restaurant labour shortage](9a54216c-4e06-40d7-8352-19aeed366803.md) · *ft*
+- [Did US inflation accelerate in May?](45be31ce-0855-43dc-a772-a9e5ec390236.md) · *markets*
+- [Andrew Cuomo’s Wall Street backers for New York mayor look beyond his past](b29de84f-ff58-43d4-92c8-71fdfeace26b.md) · *ft*
 - [Donald Trump’s investment deals are a mirage](58c17421-f0f2-4d51-a1a1-ae8ee11926a0.md) · *ft*
+- [Musk vs Trump is a cautionary tale for Silicon Valley](c779b3b6-e989-4277-91fd-d724682918be.md) · *ft*
 - [UK prioritises health and defence as other budgets face squeeze](2a9d6d8c-b2f8-4b37-9b93-d68440149cbf.md) · *ft*
+- [Five dead in latest Israeli shootings of Gazans seeking aid, say local officials](c60e01f3-1041-46e4-a949-055ba2686728.md) · *ft*
+- [Preventing homelessness is less costly than the cure](4605b3f9-165a-4d20-bc4d-951e7a548d31.md) · *ft*
 - [Business school professors’ picks](a0f6477d-5c65-401d-95c6-be71bd91d4aa.md) · *ft*
 - [G7 reaches its half century in Canada with a focus on Ukraine and tariffs](c5535336-e4d5-45d1-8f22-f0a17a941756.md) · *ft*
 - [US raises concern over plan for Chinese embassy in London](056c0343-2f8d-4a70-9901-5468894ecf24.md) · *ft*
+- [School politics class: Donald Trump bans citizens of 12 countries from coming to US](2fdefb11-f612-4351-aed3-81dca8b2ecd5.md) · *ft*
 - [Executives converge on Washington to halt Trump’s foreign investment tax](e2525100-e432-4987-8b7d-e6fdb325145e.md) · *ft*
+- [India’s coal champion reopens dozens of mines](ffae3a20-a94c-443a-9d2e-064d44a0d80b.md) · *ft*
 - [ABC suspends journalist for calling Donald Trump and adviser ‘world-class haters’](ecafe095-8104-4287-b779-8ec9bfa3a121.md) · *ft*
+- [Sam Altman’s eyeball-scanning digital ID project to launch in UK](25adcedf-6f8f-4b8f-a63c-2b50fe475a64.md) · *technology*
 - [FT Crossword: Number 18,076](f28bb8f9-9d8f-443e-94de-5c88db47c2e2.md) · *ft*

@@ -1,15 +1,44 @@
 # 2025-08-08
 
-11 articles · [August 2025](../README.md)
+40 articles · [August 2025](../README.md)
 
+- [Letter: Ireland can ‘imagineer’ its own pharmaceutical giant](a6e96222-2cea-41f0-af93-f4797a656457.md) · *ft*
+- [Letter: Be assured, retail money is a footnote to private credit](7870bd2c-deff-410d-bf63-d4c99db69d50.md) · *gillian-tett*
+- [Letter: For crypto innovation, don’t look to the traditional hubs](9e466264-8525-4f6a-bc72-8cf37c23edce.md) · *ft*
+- [Trump’s tariff threats hit Indian rupee](e5db4d5c-e812-4464-8f16-f651a0ca1217.md) · *markets*
+- [A divided Bank of England](8900b62d-5359-4958-ac47-4a9e8a8d5932.md) · *ft*
+- [Binance teams up with BBVA to let customers keep assets off exchange](b1f596c8-f823-42b9-b634-d0f749a3ccca.md) · *markets*
 - [Could AI help America out of its debt hole?](3c56d56e-b889-4eff-a8db-324c487334f3.md) · *gillian-tett*
 - [UBS may find an opportunity in the Swiss tariff crisis](37fe86ef-f07f-46e7-af03-5d45bc0c46c9.md) · *lex*
+- [Japan says US to amend ‘regrettable’ tariff deal inconsistency](d24b616d-1ded-49a2-b7ad-46cafa8d6399.md) · *ft*
 - [Global exclusive: we have proof that there’s definitely no VAT on the M&S strawberry-creme sandwich](68d7c359-81e4-4bcd-bd2a-475eccd7dc13.md) · *alphaville*
 - [US economic data quality is declining](d3b24f17-96d8-4f07-a169-0d22fab051ef.md) · *unhedged*
 - [FTAV’s further reading](27f3c13d-fb17-43cf-9651-5682dc734eda.md) · *alphaville*
+- [Appetite for rate rises growing at Bank of Japan, July summary of opinions shows](e1f963a4-f607-4a34-9f2d-d99417a639e2.md) · *ft*
+- [BioNTech settles Covid-19 patent dispute with CureVac](7dc60b08-bde6-4564-a88c-f5a73e4de84c.md) · *ft*
 - [FTAV’s Friday charts quiz](777d9610-87c5-48f9-bfd2-ecd7aab7ab94.md) · *alphaville*
+- [Binary Puzzle Number 70](885317c3-d989-44fd-8f74-45d5f7d19a28.md) · *ft*
+- [FT Weekend Magazine Crossword Number 754](42a54d54-28d0-4331-a33b-4e42fad5e938.md) · *ft*
 - [Online brokers, like the stocks they shift, are hot again](2bc3ad00-f1cb-498a-8d0e-adf744512c8f.md) · *equities*
+- [Germany suspends arms exports to Israel in ‘rupture’ over Gaza](37708a88-d5fc-4381-81e2-c29b2629ba03.md) · *ft*
+- [Can we still trust US economic data? With Erica Groshen](d742fefe-13f1-487a-a709-4f2731cac848.md) · *ft*
 - [AI is coming for (some) finance jobs](fdc29c4d-d82b-4274-9c96-f4cda0b52ef9.md) · *alphaville*
 - [For sun-and-sea holidays, October is the new August](5decabd0-dfdf-4671-9fdb-f45c47c53bf0.md) · *ft-view*
+- [Two-year UK mortgage rates fall below five-year rates for first time since 2022](68e0568f-7338-4664-ae9f-1fbb019af7ff.md) · *ft*
+- [US-India trade war throws spotlight on Mukesh Ambani’s Russian oil windfall](c683356e-647e-45ec-8623-97e86d37e4b2.md) · *markets*
+- [Trump family media company to broadcast GB News in the US](966aa2a8-30c6-469d-8b40-255108be6c94.md) · *ft*
+- [Dylan Field, Figma’s nice guy becomes tech’s new billionaire](95e03619-f6f5-4a8e-bd47-1dfc2086e257.md) · *technology*
 - [Directors’ Deals: Bloomsbury insiders buy on weaker share price](5d04d9b2-c35c-45e6-af48-7116c2f59c40.md) · *equities*
+- [The fund manager of the future might just be a machine](ad12a0ec-9d6d-4ee7-83b7-643415f1a373.md) · *markets* (technology)
+- [Reeves hopes promise of fairness will cushion potential Budget tax rises](297b01f4-e629-4811-8726-aed9dceea334.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](19fa6531-8331-437f-bf31-6e20dd0d4ae1.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](3ac74da9-28c2-4dc6-b265-0c6d834f4d6b.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](50793e38-9fa8-4197-8ad0-3a88f59cf172.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](811c29e3-38f5-477b-84bc-49e547b837a1.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](9ba6d609-41d7-414c-b124-2a6b58d9950f.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](adb5564d-5856-4cba-95c8-3b11dc0a61be.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](c82ca432-7ff7-4a60-be05-223ae8a98ca3.md) · *ft*
 - [US high-grade corporate bond market notches up biggest inflows since 2020](51ecaa00-c674-48d6-b2ce-eb6211e8cdd5.md) · *equities*
+- [Donald Trump fires IRS chief after less than two months in the job](3dd915d4-14d0-4bbf-8e37-66e6eff1c5cc.md) · *ft*
+- [Letter: Hi-vis huntin’ in the keystone state](17167b60-4206-45f0-9a12-b3ddb47889dd.md) · *ft*
+- [Letter: Britain too often treats commerce as faintly vulgar](d6290945-a9dd-48ce-bdfd-34a7a8a768aa.md) · *ft*

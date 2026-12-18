@@ -1,33 +1,113 @@
 # 2025-05-22
 
-29 articles · [May 2025](../README.md)
+109 articles · [May 2025](../README.md)
 
+- [Letter: Calling crypto ‘stable’ doesn’t make it so](76cfc40b-6754-4689-b2be-692fd673c1e5.md) · *ft*
+- [Letter: Pity the IMF isn’t warning on US fiscal recklessness](0245dd06-2ce6-4e10-80cc-a2b2673d515a.md) · *martin-wolf*
+- [Japanese leaders need to give up their rice obsession](75fe0d39-6511-4146-85d8-53f922bdeb29.md) · *ft*
+- [Letter: Tit-for-tat tariff retaliations risk 1930s-style downturn](77834bb6-eb61-47c7-9293-a50fa38cc9e5.md) · *ft*
+- [Letter: There’s always a catch to this fisheries ‘sellout’ jibe](36f02ca9-9692-49e2-b84a-17cf86fc1062.md) · *ft*
+- [Will Germany ban the far-right AfD?](1afe8126-6db0-4a30-a43b-3506e675a006.md) · *markets*
+- [Is Trump a threat or an opportunity for the EU?](cfdbbb8d-7992-4546-98fa-2f200d33bab3.md) · *ft*
+- [What’s behind BuzzBallz – Gen Z’s favourite alcopop?](aaef26a2-be5d-42d9-a2ed-0689423ec16d.md) · *ft*
 - [Investors ask ‘what next’ as the American fever breaks](411650dc-b172-45b7-b043-a63a5418d87f.md) · *equities*
+- [European carmakers’ challenge is to ‘stay on course’ with EVs](f205a4ab-981e-4773-86ae-403bef5567f8.md) · *ft*
+- [Al Gore: Fossil fuel polluters are ‘panicking’ about losing business](fdbe187a-a1ba-423e-a2ed-b9d14de94dbb.md) · *ft*
+- [Are you ready to dip your toe into private markets?](6fb17387-24a9-46b2-9cb0-517c4844194d.md) · *markets*
 - [Hot property: British homes for less than £1mn](2fbb7d66-7da7-4eef-9cc0-6668ba1caaf5.md) · *ft*
+- [Cape Town fights off a baboon invasion](4013bd28-50ac-431d-bab1-78c26518a745.md) · *ft*
+- [Telegram jumps to $540mn profit despite founder facing legal peril](a8b42949-3d4f-4562-9f44-cc715f1494dc.md) · *markets* (technology)
+- [UK weighs bill to wipe out debts British Steel owes to Chinese parent](fbcc602d-aad9-43ec-87b4-f0155eade223.md) · *ft*
+- [Insurers pitch ‘fairer’ model for victims of climate catastrophe](d480bf32-4819-4286-9f88-ad917651f155.md) · *ft*
 - [Pressure is mounting on Lund at BP and Novo Nordisk](87814164-04fa-4190-9a5e-6b8865aa05c6.md) · *markets*
+- [EU considers looser criteria to help countries meet climate goals](1daa7f01-b1ea-4743-92fd-7fcd0370c8bd.md) · *ft*
+- [‘The cult of Saint Traoré’: how a Russia-backed junta leader became an icon](a6fc98ac-aa6b-428a-9d63-e4e741524ed6.md) · *ft*
+- [Richard Desmond companies lack ability to pay legal costs, Allwyn claims](2293786c-9900-441a-8a46-ac66e1399245.md) · *ft*
 - [A geopolitical conflict over minerals may finally be a real threat](24187c18-9cfe-4b8c-8863-6f3bf09e2cd4.md) · *markets*
+- [Why we don’t move house anymore](90b4635d-aeca-4e12-9ac6-b07cb753eaf3.md) · *ft*
+- [Has Starlink already won the new space race?](b635423f-e721-454c-b75c-98d0ad8fedf1.md) · *technology*
+- [M&S undone by old-fashioned con: how retailer’s cyber hell unfolded](19dcd993-877e-43c5-aab4-c727e574e3f2.md) · *technology*
+- [Romania’s new president backs higher Nato spending](f16a428a-f204-419c-a2fb-b39ce71f073a.md) · *ft*
+- [UK seeks to sell ‘Ozymandian’ Brexit checkpoint after EU deal](66763def-d141-465d-ba96-31399071bf3b.md) · *ft*
 - [A mooted fix for the Treasury market may actually increase systemic risk](4786286e-1585-4e14-b9fc-e9872b0e1490.md) · *markets*
+- [Nestlé boss says his predecessor ‘weakened the fabric’ of the company](0877eae6-98b2-4c13-b98c-065bcdae2c8d.md) · *ft*
+- [The new Cannes dress code dials down the glitz . . . or tries to](40c17df2-2f6f-4ceb-8561-6742eb79089a.md) · *ft*
+- [Wait-and-see is not an option to ensure future climate resilience](6c0ca831-528b-476a-ac2f-dbc1f2790ba0.md) · *ft*
+- [Jony Ive and Sam Altman take on Apple](60c2143d-1951-4dd2-bedd-744f96faa40f.md) · *technology*
+- [Northvolt failure raises stakes for Europe’s battery industry](63b16b6a-e143-4e2c-ac27-5d3f7a89a41f.md) · *ft*
+- [Financial sector changes tack on climate goals as tide turns](93bb3ae2-2910-42e9-aa3a-584c27011efe.md) · *markets*
+- [Toto Wolff of Mercedes-AMG: Inside F1’s financial engine](fc4bf8c4-baa3-41d8-83a0-d1338296142f.md) · *ft*
 - [Fashion brands face growing EU pressure to cut textiles waste](02d6d242-5a1a-4628-a861-a5e880b52575.md) · *ft*
+- [Asian currencies boosted by investor bets on US trade deals](9ad7d6f9-2527-492a-aca1-6d09e484ff40.md) · *markets*
+- [How Eurostar’s would-be rivals went off the rails](3c28b5ec-c123-444f-a675-c72b5e51f3c0.md) · *ft*
+- [Kensington and Chelsea house prices fall to lowest level since 2013](119b79e9-5446-4a31-a8d7-ab10b57cbc67.md) · *ft*
 - [Transcript: Is Trump a threat or an opportunity for the EU?](e607b82a-56b7-4dde-8cfa-8d44b6d4837e.md) · *ft*
+- [Two Israeli embassy staff shot and killed in Washington](01b84b63-ecea-41b5-94e1-990e19ecc33a.md) · *ft*
+- [Transcript: Will Germany ban the far-right AfD?](6372c836-1a2f-4232-b415-0f600521d678.md) · *ft*
+- [India and Pakistan launch rival diplomatic efforts to spin Kashmir conflict](b877229c-125b-4513-a4c6-1c387f9f6821.md) · *ft*
 - [UK ministers accept proposals for major overhaul of prison policy](c88bfb33-d6c5-419e-b093-44010060ff2f.md) · *ft*
+- [Why Romania’s new leader is already facing a domestic political storm](ca580a4c-32ea-4440-a373-ec0b4fc7ec2d.md) · *ft*
 - [A look inside the US regulatory loophole that might keep weight-loss jabs affordable](8ce6dbee-8072-4db1-85eb-773eaa0bfd27.md) · *alphaville*
 - [The deficit and dollar dynamics](990b018b-2a1d-4070-8c89-2872d1d0a613.md) · *unhedged*
 - [FTAV’s further reading](5f71f8f6-e1bd-4d9d-8ca4-88484e472234.md) · *alphaville*
+- [Federal Reserve on hold all year as it waits for inflation clarity](19c5172f-ed27-4ffa-ab44-97523fbb6475.md) · *ft*
+- [UK government borrowing hits £20.2bn in April](a7b97f0a-78f4-48ac-89d5-2452d8a49c66.md) · *ft*
+- [Sirens TV review — Julianne Moore plays a beguiling socialite in Netflix comedy-drama](e94ff0b2-bd2f-4042-a73a-05886b4020fc.md) · *ft*
+- [Rio Tinto announces surprise exit of chief Jakob Stausholm](ead5645a-41f0-4e1c-b830-9fc4d69c261d.md) · *ft*
+- [Return to office boosts demand for older London buildings, says British Land](a921b502-38ad-4008-99a3-b0ad51c02128.md) · *ft*
 - [UK to pay £101mn a year under deal to hand over Chagos Islands to Mauritius](2402978e-cf62-4a1e-8a0c-8bb85af85d8c.md) · *ft*
+- [EasyJet on track for record year as travellers shrug off economic anxieties](062a2473-1a49-4f71-8d9c-6219d5d69509.md) · *ft*
+- [Labour U-turn on a modest policy could hit credibility hard](a0b2c70d-6dab-4a47-9f22-c9d59b8883bd.md) · *ft*
+- [Net migration to the UK almost halves in 2024](c8b3fcc3-b0af-450d-8ee9-178de69751ba.md) · *ft*
 - [BYD sells more electric vehicles in Europe than Tesla for first time](53ec9a08-1112-4969-8982-2d9f06ee8ea4.md) · *ft*
 - [North Korean leader Kim Jong Un lashes out over failed warship launch](1b2d9f83-83ee-4078-a657-cf215215aace.md) · *ft*
+- [Europe has a new economic orthodoxy](0c4f31c4-6516-4bf8-9b8d-1448805e383d.md) · *ft*
 - [Vivek Ramaswamy’s barmy bitcoin army](590f030a-012b-484a-a472-5e98729ac6be.md) · *alphaville*
 - [Will the Jony Ive-Sam Altman show challenge Apple?](d31a0fdd-072a-4e64-b03f-ae5d90cfc77d.md) · *technology*
+- [Manchester United shares sink after Europa League defeat](3ba3698a-e2d6-4b00-95d9-342bd14393cc.md) · *ft*
+- [US House passes Donald Trump’s showpiece tax bill](84a07f19-5cab-4ea8-96c4-127f2ccf736d.md) · *ft*
 - [Quiet luxury heats up with the hidden kitchen](b736967c-5ee4-4f0f-b45c-55dc2a543d05.md) · *ft*
+- [Why Sam Altman is one of tech’s great survivors](1721a7e3-8fd6-47e7-83ce-e9e34e1db6eb.md) · *technology*
+- [Republicans should ‘kick the living daylights’ out of IRA over-reach, says Joe Manchin](bfbb3baf-89bc-41b7-95c1-531c90c6a085.md) · *ft*
+- [Morgan Wallen: I’m the Problem album review — country superstar returns with a booze-soaked marathon](608ca9c9-89d0-459a-ac9e-86c29c6c9fa4.md) · *ft*
+- [Keir Starmer’s unreliable boyfriend problem](3447f88c-1fe0-4d01-ad80-53271a471149.md) · *ft*
+- [Cannes: The History of Sound review — Paul Mescal and Josh O’Connor star in minor-key gay romance](8ddf54cb-5d9e-4b4a-8564-08439a78e83e.md) · *ft*
+- [Republicans clear first hurdle in ‘big, beautiful’ tax bill battle](bc9493fc-a1fc-4926-be3d-2cca376bb7e2.md) · *martin-wolf*
 - [SEC vs FRB: private credit edition](33b57ca0-d356-4efc-a5b4-98df5f6c8f21.md) · *alphaville*
+- [Minutes from ECB’s April meeting confirm pause in cuts likely soon](9254bfd0-b29b-42ed-a44d-6e8ced5cdc18.md) · *ft*
+- [Public sector workers in England to receive pay rise of up to 4%](2c21f26b-cf5b-4003-8619-785ce4ad2a64.md) · *ft*
+- [Italian top court upholds ban on IVF for single women](e666c660-e553-4526-bd57-f0d4a75e3f48.md) · *ft*
+- [Bank of England should stay in its ‘swim lane’ on climate risks, says deputy governor](c58351c5-a131-4308-9d68-5b13104ac4b1.md) · *markets*
 - [The Japanese government bond market is in trouble](70834ad0-584c-4c0a-a249-7c7b885d369e.md) · *alphaville*
 - [Microsoft-backed Builder.ai collapsed after finding potentially bogus sales](926f4969-fda7-4e78-b106-4888c8704bda.md) · *technology*
+- [Phoenix plots rebirth as Standard Life](8b3922be-a02f-415b-8b63-b614b7af0a09.md) · *markets*
+- [How to make a sovereign wealth fund work for American industry](d4522eed-165a-487f-a5cc-642aa2a48ed3.md) · *ft*
+- [FT quiz: the week in news](4dae003d-c0a6-48d2-89a3-6a693c91f17b.md) · *ft*
 - [UK crime agency freezes London properties linked to former Bangladesh regime](bb8991cc-ae9c-48d6-b239-16911271f527.md) · *ft*
+- [Germany’s Friedrich Merz pledges to defend ‘every inch’ of Nato territory](f2146c18-5200-42a4-b4aa-069b5aa36818.md) · *ft*
+- [Droughts are major threat to Eurozone economy, warns ECB](2b19b5f5-69c2-4d31-aac7-28b975487d4a.md) · *markets*
 - [UK’s creative economy desperately needs a champion](9ad226ad-e90b-45a6-b479-12fd93f701ad.md) · *ft*
+- [Fountain of Youth review — Natalie Portman and John Krasinski play bickering siblings in Guy Ritchie’s action-adventure](c439dfa2-760e-4305-b665-83e2ed947677.md) · *ft*
+- [Gallerist Alex Flick’s insider guide to Cologne](bd579b3f-0889-4c09-9772-bdde6733638a.md) · *ft*
+- [Girl, 1983 by Linn Ullmann — illuminating the shadows of the past](f23efee5-3f63-4258-81fd-105eea86dcea.md) · *ft*
+- [Javier Milei courts undeclared cash to dollarise Argentina’s economy](80b3bdf1-d1ee-4efb-a802-d6cd4f047d6e.md) · *markets*
 - [Private equity’s retail push crops up in unexpected places](2393d486-5d84-4564-bd47-892cb68bc209.md) · *lex*
 - [Trump’s ‘big, beautiful’ budget is spooking investors](d0b40cfe-342b-4a8f-9780-47e34719d17f.md) · *gillian-tett*
 - [EasyJet and peers spy a just-hot-enough summer](e23dcbbf-1aa9-483f-ace5-3d11a9d41044.md) · *lex*
 - [California EV mandate in peril as US Senate sends bill to Donald Trump](3ae690fa-df80-451a-8bb5-fd08f558d5e2.md) · *ft*
+- [A flagless fleet is threatening the seas](7a89f7ae-cf3b-4e53-88bb-b87916f3eeef.md) · *markets*
+- [How Israel tries to shield its diplomats from attack](28c30a38-4d38-46d3-aade-d69c30f8e11b.md) · *ft*
+- [Spanish grid operator faults big power plants in blackout blame game](756c9efc-da89-4fab-9549-0a426cc07c0f.md) · *ft*
+- [US challenges asset managers over antitrust risks in ESG policies](e09daf44-d3db-4a94-b607-7c6d866780b6.md) · *markets*
 - [Clean energy stocks tumble as Donald Trump’s tax bill slashes subsidies](dbac8cbc-72eb-4ac7-9bba-e4b82aa35516.md) · *equities*
 - [South Africa’s mugging at the White House](02633f14-c4cf-4161-81cd-88078fe7a676.md) · *ft-view*
+- [US to become penniless with phasing out of one-cent coin](7f3ce2ea-5095-4ed7-9bcd-7e97cd5b324c.md) · *markets*
+- [Trump administration bars Harvard from enrolling international students](300e00a7-54e1-4902-a84f-ec9e4117ffc3.md) · *ft*
+- [Trump’s tax bill triumph could be a poisoned chalice for Republicans](36df52d7-81de-41b8-add0-eb7b66426130.md) · *ft*
+- [Trump administration’s ‘Maha’ report implicates companies in worsening children’s health](4d900d6e-4b37-47e0-b3c4-e50780b0bde1.md) · *technology*
+- [When Spacs attack](aca1dab1-fc2f-4097-9eb6-3172c79b6c3c.md) · *markets*
+- [G7 ministers threaten more sanctions against Russia over Ukraine war](b93b096c-0696-4aa5-b09a-2e5cd8b8e887.md) · *ft*
+- [FirstFT: Investors retreat from US Treasuries](5e5e3686-304e-4b67-a452-230492ea14fd.md) · *gillian-tett*
+- [Former McKinsey partner jailed for deleting emails on US opioid work](5e769fdf-8e80-4686-8118-53ac0b1a6f58.md) · *ft*
 - [UK consumer confidence improves due to better economic sentiment](dd64da7f-1649-4b52-8788-4e23284b7d55.md) · *ft*
+- [Japan’s population crisis reaches tipping point | FT Film](e534c77c-ea32-4108-bd44-055e24899dd2.md) · *ft*

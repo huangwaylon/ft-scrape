@@ -1,6 +1,6 @@
 # 2025-04-04
 
-159 articles · [April 2025](../README.md)
+175 articles · [April 2025](../README.md)
 
 - [For India, Donald Trump's tariffs could have been worse](90480a92-d632-4792-a3f8-f115fcbc3b76.md) · *ft*
 - [Letter: Soothing thought offsets ‘liberation day’ headline](67fd262d-4f30-43ec-be57-7b207983e899.md) · *ft*
@@ -10,9 +10,12 @@
 - [South Korea’s president removed from office over martial law bid](a9c6d2c6-b4ed-4f07-961d-72e1c199d5e9.md) · *ft*
 - [What comes next after South Korean president’s ousting?](9f24e9a3-064c-4350-8119-3b0a32440b13.md) · *ft*
 - [Transcript: Tariffs up. Markets down](a8819638-924b-489a-9dbd-2875a57ad558.md) · *ft*
+- [Letter: Remember, electric arc furnaces also use raw steel](f6cb31fc-9810-4513-80eb-3140cc8ef310.md) · *ft*
 - [Letter: Hungary’s approach aims to keep the EU out of the war](9c4d6261-e874-4a04-9916-9d0a54fbc433.md) · *ft*
 - [Letter: Why fossil fuel companies ignored global warming](44bc5c7d-671a-4bff-8bfb-92a50ae67f7e.md) · *ft*
+- [Trump’s tariffs rattle global markets](f927d8a6-5154-4e39-ba56-f03835b12237.md) · *ft*
 - [Nato needs ‘road map’ for US pivot away from Europe, says Finland](fcc1daf5-2d49-4408-9181-2dffc1b1fe94.md) · *ft*
+- [How ‘weaponised trade’ could lead to ‘weaponised capital’](c5648017-2357-4dc1-a33b-809bd8561275.md) · *markets*
 - [Predictions aren’t always about the future](12f81876-462f-4a87-b0ab-60da2ce9470e.md) · *ft*
 - [Gender pay gap widens at big Whitehall departments](63705c19-d453-4027-bf38-49498ca8a579.md) · *ft*
 - [Should young people raid their pensions to buy a property?](8c455079-84bf-4d42-a43f-56f3ec715cd4.md) · *ft*
@@ -20,6 +23,7 @@
 - [‘Bonkers’ heatwave in central Asia fuelled by climate change](164aa7d8-3c7b-40f1-966e-3eba95d128d0.md) · *ft*
 - [Air freight costs surge as Trump tariffs trigger rush to fly in goods](7b3bcbcc-dd23-465c-8b64-91117fbbf756.md) · *ft*
 - [Transcript: Trump’s tariffs rattle global markets](a9dc4560-17c1-496f-a25c-64df392ae672.md) · *ft*
+- [PwC China plans to spin off cyber security arm](159f610a-ada5-4f69-b37a-a3d988dc613d.md) · *markets* (technology)
 - [Adriana Varejão on her most shocking painting: ‘It’s important to see this violence’](9a6fd83e-99cb-485b-aac5-6f614ad5cc27.md) · *ft*
 - [Northern Irish whiskey sector faces confusion over Trump tariffs](e45216d0-31e9-478b-b0f4-e909bc0d0df0.md) · *ft*
 - [Boarding now: a brand new Orient Express](e265e12a-bfe1-4574-9d24-ee33017bcefa.md) · *ft*
@@ -30,6 +34,7 @@
 - [Will Modi risk redrawing India’s electoral map?](706d222c-6b50-4eb2-b8ec-5d932133063d.md) · *ft*
 - [Meta antitrust case poses first big test of Trump’s new FTC](42e05de2-04e3-4408-b603-2f9df9c8c22c.md) · *technology*
 - [‘Chinese cookery by way of Manchester’ — Jay Rayner reviews The Harcourt Pub](2ae87f74-3c60-4553-af04-8ff7c5c7a504.md) · *ft*
+- [Trump chaos is alienating Republicans](26d15d7e-dd36-4ca1-b974-da8a57bce290.md) · *ft*
 - [How to make sense of Donald Trump’s tariffs](3436cd20-f09f-46dd-9e94-ba10b86de83f.md) · *gillian-tett*
 - [Intangibles shine when tariffs hit the material world](b52762ab-d353-4bc3-92f5-91caf52ec384.md) · *lex*
 - [Håkan Samuelsson returns to scene of his redemption in bid to revive Volvo](fdbb8c21-58da-4725-abbe-9d74a3b8052b.md) · *ft*
@@ -59,6 +64,7 @@
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](241d26e9-b80e-4fd0-b9c5-04aba13c920a.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](33cf37e3-3edd-42a2-9b27-94890fbb1163.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](365739dd-ad99-4f1b-803b-34a0fec891f1.md) · *ft*
+- [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](3973bcb5-de94-47fc-ae2c-365f30a280e0.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](3cc83ec1-9896-4ae2-8c36-7e3cf166a436.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](429f7a1a-5b59-42f9-82c6-6aff2d5ecd69.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](5009467a-f90c-46e9-b7ad-11499643c1c7.md) · *ft*
@@ -87,12 +93,15 @@
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](9ab8e5a1-5261-4169-8c20-2e4ca8991121.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](a0c2e236-88b2-46b7-8057-1d1a34a0eedd.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](a275a43e-5608-47cf-8460-d01d98aabccc.md) · *ft*
+- [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](aa19308b-7053-4de3-b594-88157e68200b.md) · *ft*
+- [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](ae1f0c5b-a0b4-48ab-b6a2-97bbf58593d6.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](b54f8fd4-54a2-4c80-b6d6-3faf8fdea7f0.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](b9d9a848-722e-40db-8ee2-a3a2e7d89e6b.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](bec0e77e-d307-428f-8c20-3db5565df73d.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](c72d67b9-005f-4bd8-bf3b-f49976b96bd9.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](c9d5a06b-2aef-483e-96d3-379c39971413.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](d254c7db-cdb8-4a21-8c91-7a5c2956f7a0.md) · *ft*
+- [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](d503648d-6e86-4357-b1e5-124dc090d906.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](dfdd6011-f6ed-40d7-ad20-c3ab299bb60f.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](f3e2589a-068e-40d5-9b9e-8d9f271abdbe.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](f43160cd-3355-46f6-a763-e14f2ca2908f.md) · *ft*
@@ -100,6 +109,8 @@
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](fa79f22c-c2a0-43d2-b174-3dc612959627.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](fae9eb87-12af-4641-a1ed-b463130e3c26.md) · *ft*
 - [Trump tariffs day 3 as it happened: S&P 500 sheds $5.4tn in 2 days; China announces 34% retaliatory levies on US](fce5f4f0-8b4b-4f1e-84ac-025149f12394.md) · *ft*
+- [‘Chic but not snob’ – inside Dimorestudio’s Emiliano Salci’s private apartment](3a6d17d3-3b03-4888-80dc-21ef71c2fbf9.md) · *ft*
+- [‘A mascara does miracles’: Dior make-up guru Peter Philips talks taste](cd75ce25-d688-4a76-bb68-6a16339fb6f6.md) · *ft*
 - [‘Manchester-style’ mayoralty will not work in London](6aa9e4f7-c587-44c3-9da5-ed755403d01f.md) · *ft*
 - [UK pushes back on Donald Trump’s claim Britain is ‘happy’ with 10% tariff](32f98bdb-9777-493f-87a0-88e3e8c6ad95.md) · *ft*
 - [UK glass factory at risk of closure if no buyer found, says Japanese owner](9089061c-a3eb-412d-bb88-970e87189184.md) · *ft*
@@ -118,6 +129,7 @@
 - [Mini Crossword Number 52](848b8e7d-38d0-4b04-a503-0e1306f254d7.md) · *ft*
 - [FT Weekend Magazine Crossword Number 736](48795ade-84f2-46da-ad97-c2455c0a4cb8.md) · *ft*
 - [The FT crossword puzzle blog: April Fool’s Day — just a lot of waffle](366266e6-8fb7-491a-9631-a98bae7323ba.md) · *ft*
+- [Theatre director Robert Icke: ‘The answer can’t just be to condemn people’](2be61b0d-a18e-4170-b2cf-db1f094338b5.md) · *ft*
 - [Trump’s trade war: trouble ahead for Britain](f1c68caa-c219-4319-bf04-026bd1a7d600.md) · *ft*
 - [FTAV’s Friday chart quiz](a91a7bb1-f438-4c94-b81f-10fae3456f9a.md) · *alphaville*
 - [Brewers warn Trump’s beer tariffs could cost 100,000 jobs in Europe](e4df3ec8-01df-46c2-9c55-649ff75c4df5.md) · *ft*
@@ -146,18 +158,22 @@
 - [Budget for UK’s ‘Great’ tourism campaign cut by 41%](942c6557-3ea6-4b1c-9022-60fa7a701e19.md) · *ft*
 - [Trump’s aggressive push to roll back globalisation](ed994477-a23a-4f48-9019-917b5dc51041.md) · *ft*
 - [Donald Trump to extend deadline for TikTok deal in the US](7f5d15eb-39f8-4ded-8f5c-46ef8ab4d19d.md) · *technology*
+- [Labour raises prices fivefold for UK business engagement events](41269e31-3f74-44df-9705-2595cdaa0a23.md) · *ft*
 - [Canada and Mexico leaders take credit for dodging latest US tariffs](96bc1b74-14dd-47ab-8bbd-1add97a2af09.md) · *ft*
 - [Hedge funds hit with steepest margin calls since 2020 Covid crisis](8ba439ec-297c-4372-ba45-37e9d7fd1771.md) · *equities*
+- [Is Trump going into nosedive?](b310b9c7-20b6-4e22-b908-604ff9fba40a.md) · *martin-wolf*
 - [Penguins, seals and bears](5d2f963f-d49d-4c9f-9ea8-557ab929c080.md) · *ft*
 - [Freshfields only large firm to sign on in support of legal fight against Donald Trump](75be8888-64d3-45f0-8d49-3d96f9411c2d.md) · *ft*
 - [US stocks shed $5.4tn in two days as Trump’s tariffs stoke recession fears](b1eda0a8-6449-4fe5-b8c6-a2afebadc823.md) · *equities*
 - [Transcript: Trump’s trade war — trouble ahead for Britain](38569b78-6932-47e8-bdc2-11b737ca7fcf.md) · *ft*
 - [Deripaska applies for source of alleged forged document to be revealed](eb133332-0a17-4b04-aaaa-103640e89f1c.md) · *ft*
 - [Ted Cruz says Republicans face midterms ‘bloodbath’ if Trump tariffs trigger US recession](00ee505e-57bb-4272-8b51-09ebb67dc5ee.md) · *markets*
+- [Taiwan’s top security official arrives in US for secret talks](8b18ff26-703e-4ace-b362-8ad862799e19.md) · *ft*
 - [America’s endangered ‘exorbitant privilege’](8a8ecb97-2de1-40fe-802e-15ee674e1a41.md) · *alphaville*
 - [FT Crossword: Polymath number 1,329](e6d3eba8-6eec-4875-ab8d-3f63b62eee5c.md) · *ft*
 - [Correction: Rosemary Verey, Annabel Elliot](cc8cdcc4-cffa-4026-863f-e81406143096.md) · *ft*
 - [Clarification: Simon Schama](988f00b3-1770-430b-b672-6b958ec02840.md) · *ft*
+- [Clarification: TMTG](4dfd8939-24a0-4918-a3d8-7f536df2046c.md) · *ft*
 - [Letter: I regret to inform Amanda . . .](d7ee2908-a540-4e1a-a499-def7f743b0d2.md) · *ft*
 - [Letter: Tongue in cheek?](9ee45dec-c0aa-4ebd-b4a8-9c0288250f39.md) · *ft*
 - [Letter: Nye’s other neologism](85bd0eea-e181-4a97-ab34-8f59e202f069.md) · *ft*

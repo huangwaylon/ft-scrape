@@ -1,7 +1,8 @@
 # 2025-03-01
 
-39 articles · [March 2025](../README.md)
+47 articles · [March 2025](../README.md)
 
+- [FT Crossword: Number 17,988](bb75e614-5f00-4541-9803-e1109f7cf07c.md) · *ft*
 - [FT Crossword: Polymath number 1,324](36b837d2-e45b-4966-8202-d39bc8e51516.md) · *ft*
 - [New York migrant shelter targeted by Trump officials to shut in blow to Pakistan](5bc631b7-0953-4d21-bdd2-b9515e35cfbb.md) · *ft*
 - [Military delegates lose sway at China’s signature political gathering](d9e16a83-13bb-42fa-b1f6-a2778bf35660.md) · *ft*
@@ -15,20 +16,25 @@
 - [The Netflix tycoon, his private resort — and the future of skiing](044ae5a8-35be-4af8-b03d-39552ff8a5a8.md) · *ft*
 - [‘I’ve expanded through profits. I never had a bank loan’](744ca3e7-da81-4b8e-89dc-767b7f1d6885.md) · *ft*
 - [America, through European eyes](553a87a7-1a19-4343-a15c-25cc81a6668b.md) · *ft*
+- [Fyre Festival is still a byword for epic failure](26ba4a6b-38d4-4f21-9c94-5673146b7d32.md) · *ft*
 - [The Challenges of Democracy — tyranny of the majority](d3218730-20c7-46c9-bc5b-09a43744518d.md) · *ft*
 - [How France got America right in the end](4a03cc8f-3964-49b0-ae64-8a351d74c82d.md) · *ft*
 - [Real men wear leggings — just ask Lewis Hamilton](c5430910-68c9-449a-95b1-fbe8de4f83c1.md) · *ft*
+- [Manchester United is tackling the wrong problem](b242eee2-941b-43ba-8bb8-4c24f5614038.md) · *ft*
 - [Loïc Prigent on two decades of chronicling fashion: ‘It’s humanity that we relate to’](1334c078-949a-49ac-ba17-7a20378418f4.md) · *ft*
 - [Council pension ‘pools’ in England and Wales reject government push to merge](51aa8e18-a490-4a94-adf1-c22d5ea378f5.md) · *markets*
+- [The art of the peace deal](9b0c30de-0597-4542-82f0-801e2ac0cc6a.md) · *ft*
 - [Low-key Oscars season hits small business in ‘traumatised’ LA](18db980a-85ed-4806-a2bd-6f5a11486915.md) · *ft*
 - [Time to deploy AI robots to rethink annual reports](c41b372c-946d-47ea-9fbd-bd11a19d6828.md) · *technology*
 - [Fleabag and Baby Reindeer producer Francesca Moody: ‘The best way to tell a story first is theatre’](d37bbb73-3702-4fcd-84bb-2f3cba1b0c5a.md) · *ft*
 - [Pierce Brosnan has got a licence to kiln](1bc4e17d-8ebb-4705-949b-7f2b53150214.md) · *ft*
+- [Ukraine’s double agony — Putin and now Trump](fcfbfc20-a1c7-4992-a2cd-83b688d349d0.md) · *ft*
 - [Jnane Rumi, the best of Marrakech without the bustle](046280a7-8b98-4a03-bfe5-3d6431934c6e.md) · *ft*
 - [The crafted home: murals and marouflage that create new worlds](9dff71d2-4cbd-4999-9f7c-31a15a776647.md) · *ft*
 - [Storm chasers: behind the scenes at Big Jet TV](5dd122f1-c2d8-4404-872d-0385e7bd0cb7.md) · *ft*
 - [James Bond, the British spy under US ownership](ae9bd1e3-9d55-4a22-ba03-c5d6b799d4b5.md) · *ft*
 - [Erdoğan makes risky bet on peace with Kurds](32cec660-6a33-4d08-b7ea-0877042bdbdb.md) · *ft*
+- [How the Oscars went quiet on Trump](80fcb377-8133-46b7-83ec-f83484944244.md) · *ft*
 - [UK small caps ‘most unloved’ stocks in the world](5aaebd9d-ff5e-4400-aa27-e0cfed28cb77.md) · *equities*
 - [Football’s search for solutions](6f33b698-ae25-4449-b01e-b7136cb14912.md) · *ft*
 - [HTSI editor’s letter: how to perk it, from perfect caffeine stops to short, short showers](1765337f-df91-4741-9f5b-045d56fab1d8.md) · *ft*
@@ -36,8 +42,10 @@
 - [Das politische Zentrum in Deutschland bröckelt](68d9b542-500c-4919-9483-934f1939ee88.md) · *ft*
 - [At Milan Fashion Week, Versace goes bling and baroque](e7b5c7c8-4e6a-47e8-9752-1abcd07b9fab.md) · *ft*
 - [Trump-Zelenskyy clash leaves Ukrainians reeling](42219802-6d86-4a78-a4b8-e3cb72afd251.md) · *ft*
+- [Orbán calls on EU to launch peace talks with Moscow over Ukraine](be7019a0-da82-436c-b7bd-3217bd7eacb9.md) · *ft*
 - [‘Slowly then suddenly’: Wood Group’s slide from North Sea champion to struggles with debt](8251d50b-e96c-49a3-a371-dd151ea83a95.md) · *markets*
 - [UK’s AI plans pose ‘existential threat’ to film studios, warns Bridget Jones producer](987cd00e-5685-4471-9b3a-c0fa847cb883.md) · *ft*
 - [Dynasty behind US egg giant looks to cash in as profits soar amid bird flu](ef12d393-8a2a-44d2-b5d9-f143369d6697.md) · *ft*
 - [Starmer to warn Zelenskyy peace with Russia means mending ties with Trump](6e66a69f-3590-46b6-b2b5-e3c2b41c15a5.md) · *ft*
+- [Andrew Cuomo attempts political comeback with run for New York City mayor](e2ccb52b-27c1-440f-93cc-3b0865eee526.md) · *ft*
 - [Trump orders probe into alleged dumping of lumber in US market](b79c8f83-c0e1-4fbd-bf67-f826e642946e.md) · *markets*

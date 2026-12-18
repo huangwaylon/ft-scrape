@@ -1,6 +1,6 @@
 # 2025-03-10
 
-101 articles · [March 2025](../README.md)
+115 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 17,995](f71fb10d-36e1-44f9-90d1-8922c3731f32.md) · *ft*
 - [UK to impose new targets on regulators to spur innovation](ebfa65dd-de7a-4e65-b630-5f8fba12cc52.md) · *ft*
@@ -10,6 +10,8 @@
 - [Letter: Could it be true? Trump is a student of Chomsky?](3741bda2-f809-407c-9f17-76f400e5075f.md) · *ft*
 - [Letter: In this world, everyone has a parrot on their shoulder](647dd9a7-d465-497e-80d4-517f573ba360.md) · *ft*
 - [Letter: Brussels watchers ask where Green New Deal is](da8be4a8-35fe-49b5-9d25-2b135e031476.md) · *ft*
+- [Letter: Let’s equip our armies with weapons manufactured in the EU](cd6dfc00-64cc-4cb2-8c2b-5078327426dc.md) · *ft*
+- [Employers grapple with what makes a desirable workplace](5b2f678d-953f-4826-bbf5-3651ea490ef8.md) · *ft*
 - [Healthcare salaries fail to keep up with workers’ commitment](5b7e14dc-3058-4ff8-afff-ca1dc9eb9afb.md) · *ft*
 - [Writing this memo does not count as one of your five things](ce43dbe8-9c91-486a-9f84-1fc6d8c0b0fe.md) · *ft*
 - [The office lunch disrupters](4392eaf6-5cfa-4d8c-ba76-643ec76b74b5.md) · *ft*
@@ -19,10 +21,13 @@
 - [The Trump nominee uniting Democrats and Republicans](45b9a7c4-503b-4b5a-bae4-3d0ec73fe002.md) · *markets*
 - [Martin Wolf talks to Keyu Jin: Has China’s economy run out of gas?](c7bf9049-c0c7-4deb-a535-d18996432211.md) · *martin-wolf*
 - [The best men’s shirts, shoes – and capes – for summer 2025](c69a2919-3d02-4d4c-9590-4386b464fa67.md) · *ft*
+- [UK pension funds stand by defence exclusion in ‘ethical’ funds](cc39c443-ce24-48b0-ba4a-7b6b0a77508f.md) · *markets*
 - [BBC hit by £1.3mn bill for Huw Edwards scandal](585cdae8-ce84-499b-99c1-c4bfa266bdf5.md) · *ft*
 - [European approval for semi-transparent ETFs sparks debate](b7f736da-d0cc-4585-9781-9bce9fbd1d41.md) · *equities*
+- [Lucky Boy podcast review — a life derailed by a teacher-schoolboy relationship](dfd4e2e0-f4d4-45d8-acc7-82a537a0f636.md) · *ft*
 - [This season’s fashion stars? Older men](a39c9c6a-cae0-4b6d-a94f-ef1e6583e4d8.md) · *ft*
 - [Internal emails reveal ONS fears about troubled UK jobs survey](178fe71b-85df-47df-baef-7c6ddfc5d3d1.md) · *ft*
+- [Failed TDR-backed finance firm ‘misrepresented’ performance](ac1d71ff-e732-4d39-9a1f-ebbff2872fc7.md) · *markets*
 - [A new chapter for Madrid’s landmark Palace Hotel](a9ceba23-1d7d-45d9-8875-166e91273985.md) · *ft*
 - [Iran’s hardliners dig in as Donald Trump increases pressure for nuclear talks](60072ea8-d4b7-4f90-8070-cac6094c655a.md) · *ft*
 - [How we made it: behind the coming polar vortex and other extremes](e3b2ece6-0bf0-4615-8e5d-cc21143d159c.md) · *ft*
@@ -31,7 +36,9 @@
 - [The US economic trump card](2cc26cc2-14de-4f79-b722-d7e95fb8e7fb.md) · *ft*
 - [Noteworthy new books on economics](6778c29b-2573-48f0-b1d0-9f1589afc12a.md) · *ft*
 - [Ireland urged to ‘wake up’ as Donald Trump exposes economic reliance on the US](69feeca9-cec3-4187-ac0c-3e7a8e7b101f.md) · *ft*
+- [Muted M&A rains on dealmakers’ New Orleans parade](68abaa41-bd3c-4413-8c87-8358b33ea805.md) · *ft*
 - [Greenland independence debate ‘on steroids’ ahead of election](4c657512-56a8-411b-819b-b8e78f07767f.md) · *ft*
+- [Germany can spend almost €2tn without harming growth, economists say](fd0cfe7e-3fc9-4218-9266-d19ad2954d4e.md) · *ft*
 - [Trump’s energy chief says US shale can ‘drill, baby, drill’ at low oil price](6b7f0af8-6c59-44bb-b07a-43d4768b96fd.md) · *markets*
 - [The new economic stars born through crisis](66fcb500-ba7a-4f7c-8ab3-fa4e053cdb59.md) · *ft*
 - [What will Trump mean for personal wealth?](872966a0-fea5-464a-9392-f7e5e3335076.md) · *markets*
@@ -57,6 +64,8 @@
 - [Wallenbergs step up succession pace with board appointments](eb6c785b-a334-4e82-b262-1d7d7c25318b.md) · *ft*
 - [Trump’s crypto payday might actually be even bigger](e2661977-32b8-4674-9d4f-f3816a54899a.md) · *alphaville*
 - [A woman’s guide to wearing ties](68c5deeb-3399-450a-b6c0-91f9f653fcb3.md) · *ft*
+- [Rock, Paper, Grenade — an unflinching portrait of 1990s Ukraine](15c01bda-f950-40ba-a9b0-4ebee63da4a1.md) · *ft*
+- [Trump is making Europe great again](724d9205-f449-4edf-9754-f37fa5d8f504.md) · *ft*
 - [High School Musical goes to Berghain — performance artist Anne Imhof takes on America](a2c47ee9-25c3-4b5c-984f-1e1ed4109088.md) · *ft*
 - [Lloyd’s of London forecasts $2.3bn losses from LA wildfires](e4e40c19-2d65-4344-bebe-5ee829c639c3.md) · *ft*
 - [Impact investors look to soften Trump aid blow](45530d17-3b80-41e2-b961-d8309e635b78.md) · *markets*
@@ -65,6 +74,7 @@
 - [And the FTAV charts quiz winner is . . .](8e62f93e-4c4f-4818-9e02-d027704e71d4.md) · *alphaville*
 - [KPMG to merge dozens of partnerships in overhaul of global structure](b8acd7f5-eb69-4bfc-9d03-8c0ed19e0b14.md) · *ft*
 - [Donald Trump’s coercion descends into chaos](64937cfe-bb62-4a0a-990f-503344e9c58a.md) · *ft*
+- [Chess: Oxford vs Cambridge almost level after 152 years](e7f3f3cd-9dfc-4501-a148-e74182897ad8.md) · *ft*
 - [Perella Weinberg trial lifts veil on bitter feud among top bankers](8123477b-1741-4a73-86ff-f22ec3fa4839.md) · *ft*
 - [What will a tripolar world look like?](765b43ee-c055-49fb-bcd8-e6a94b263d4e.md) · *gillian-tett*
 - [Syria’s sectarian violence prompts reckoning for new president](fbb2a5b5-15f1-4c86-87e9-deefddd2129f.md) · *ft*
@@ -78,12 +88,15 @@
 - [UK to convene ‘coalition of the willing’ for fresh talks on Ukraine peace force](24282a5c-2d4d-460c-956f-24f03c7fc911.md) · *ft*
 - [The UK’s academic recession is in full swing](0ec7120a-5b78-43da-8016-0415dca99073.md) · *ft*
 - [Ex-Barclays boss Staley accuses regulator of ‘destroying’ his reputation with ban](b7bd1d25-783c-44ac-861e-810bcc6f60ae.md) · *ft*
+- [Novo Nordisk shares fall on latest trial results for new obesity drug](7f7e4aa3-d356-4c3a-88d9-002997855525.md) · *ft*
 - [Călin Georgescu appeals against election ban at Romania’s top court](7440a176-08a3-4051-9225-b2efe8ee908b.md) · *ft*
 - [Clarksons shares dive after warning of threat to shipping deals](ef7769de-fa0d-4e6b-ba33-843442c24a59.md) · *ft*
 - [Elon Musk blowback lights a rocket under European space companies](dfcbfa72-8b2b-4c7d-a3b5-4cbf0e4227d1.md) · *lex*
 - [Private equity could lift UK property out of the bargain basement](5c4421f2-e1ef-4566-abee-faf3500795ea.md) · *equities*
 - [Unilever to boost influencer spend to win over ‘suspicious’ consumers](0f1e12d8-62c7-4f76-898d-61aa431e0b2e.md) · *ft*
+- [Natalia Osipova’s new solo venture shows her insatiable artistic curiosity — review](eca91a34-db08-47dd-abab-e301d65fa727.md) · *ft*
 - [Semyon Bychkov and the Czech Philharmonic bring their rich sound to London — review](203fffd7-95bb-4bb7-8a66-51407fa6ef3f.md) · *ft*
+- [What US military aid suspension means for Ukraine’s soldiers](c42fdc3b-6730-4a36-90b0-be395dabd187.md) · *ft*
 - [US energy secretary criticises climate policy for damaging UK economy](7d858b98-23d0-4357-93fa-05779c2d9afe.md) · *markets*
 - [Big Beauty needs more than the lipstick effect to recover its gloss](6286d3a2-0bf5-4be0-9758-8dcffe533538.md) · *lex*
 - [Labour MP Mike Amesbury to stand down over assault conviction](f39b23fd-fe39-4868-8f32-0720cc817fbe.md) · *ft*
@@ -101,5 +114,6 @@
 - [Syrian government agrees deal to integrate Kurdish forces](a0de90e2-b91f-4c62-9c67-bd2f4cb0d708.md) · *ft*
 - [Delta warns on profit as economic ‘uncertainty’ dents US demand](75abd4f7-c543-4098-a1e5-e9f0d07cd2a8.md) · *ft*
 - [Elon Musk claims cyber attack on social network X came from ‘Ukraine area’](1d37574a-732b-4b77-8f7d-57e269539e0f.md) · *technology*
+- [FirstFT: ‘it feels nasty’ — US stock markets suffer heavy falls](fbfbf794-cb3f-4b84-b94f-319277a82943.md) · *martin-wolf*
 - [OpenAI forges $12bn contract with CoreWeave](4b52fdbb-ca8e-4208-bb99-f1e7f9313863.md) · *technology*
 - [Mark Carney pledges to fight and win trade war with Donald Trump](41e24b30-3594-4910-b0d9-ba17e9a909e2.md) · *ft*

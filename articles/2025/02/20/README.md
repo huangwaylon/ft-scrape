@@ -1,6 +1,6 @@
 # 2025-02-20
 
-98 articles · [February 2025](../README.md)
+102 articles · [February 2025](../README.md)
 
 - [Letter: Cost of engin­eer­ing degree puts uni­versit­ies in a bind](c6e46945-a72f-497d-8243-63300495b20c.md) · *ft*
 - [FT Crossword: Number 17,980](176f349c-2127-4c3e-8587-0ec768be8134.md) · *ft*
@@ -13,12 +13,14 @@
 - [Struggling Chinese builder Vanke turns to state managers to ‘stop the decline’](f9d35d4d-a4cc-42cf-a5c6-a51977c28ca3.md) · *ft*
 - [Australia to pump $1.5bn into Gupta steelworks after taking control](4cfcfd1c-f789-43d8-95e7-180d86cc6975.md) · *ft*
 - [Manufacturing on the ballot in Germany](a2a3a99a-7406-4210-8c71-24e436aed2aa.md) · *ft*
+- [Mathias Döpfner: Transatlantic alliance in danger](cb8ea31d-bc6d-4f09-8985-acdede42c072.md) · *ft*
 - [Chinese components in ‘smart’ devices pose sabotage threat to UK, MP warns](518e6b5d-068a-4375-a625-87d8c5b422a1.md) · *technology*
 - [Age discrimination payouts are getting bigger](f3ef9453-8247-4d20-9a64-c86b8bccc369.md) · *ft*
 - [CEOs’ forced smiles show the limits of AI-driven investing](1d9db48f-d6c7-44dc-9cd6-7d8c752f695c.md) · *lex*
 - [British Business Bank told to refocus lending on government’s priority sectors](1c118efb-8ea4-49fc-86a5-9be18ce8df46.md) · *ft*
 - [Say it with cauliflowers . . .](4590da31-d60d-4f93-bd56-9ba8d2676cb8.md) · *ft*
 - [Clerics’ rule change threatens to throw Islamic debt market into turmoil](b7f86e28-bada-4e24-ad12-057c6be6c9a4.md) · *markets*
+- [Trump’s freewheeling disruption could extend to the dollar](439a53db-1929-43ae-91f6-649c49708932.md) · *markets*
 - [Stand-off between airlines and oil groups threatens net zero flying](7c91dce9-f1d3-4edc-9161-00e7962ca19b.md) · *markets*
 - [Andrea Orcel says Ukraine breakthrough could unlock sale of UniCredit’s Russia unit](15e9e87e-e290-40f1-8539-5f5b06da905b.md) · *ft*
 - [Innovations expected to turbo-charge crypto ETF industry](0e039fbc-a19d-4c51-9c4d-f3df956f6447.md) · *markets*
@@ -45,6 +47,7 @@
 - [Lloyds sets aside another £700mn after car finance probe](6cc01fb6-06b3-445e-8189-194c5b3d4446.md) · *ft*
 - [ASE expands in Malaysia and Huawei rolls out a $3,000 phone](00db5792-2843-467b-8072-e6674ca64ea1.md) · *technology*
 - [Anglo American writes down De Beers value by $2.9bn](a9450d69-ed33-4077-9c62-b6adabbbe62d.md) · *ft*
+- [Robert De Niro is commanding in slick Netflix thriller Zero Day](64f496fc-5b39-4659-954d-84dfbdcc5cfb.md) · *ft*
 - [Israel accuses Hamas of violating ceasefire by substituting hostage’s body](0b89196b-6341-4f6e-a9c5-b6a53ab9d83e.md) · *ft*
 - [In Europe’s crisis Starmer and Badenoch should learn from Sunak](152f2e7d-30c9-4b34-9c08-0a44114b5c9d.md) · *ft*
 - [DeepSeek will not hit demand for data centres, says kit supplier](ce2eacb6-553c-496b-9866-f122c2b342b4.md) · *technology*
@@ -52,6 +55,7 @@
 - [European Central Bank’s annual loss hits record €7.9bn](4b920122-e342-472b-ba89-3a2ef9ee0325.md) · *ft*
 - [Astral Cafe: London cabbies’ best kept secret](962e5d12-9f8c-4fc6-93a2-cd058cf47a3b.md) · *ft*
 - [Goodbye to the good guy](a3b6e6c1-831f-45bc-8565-81193ce07f5a.md) · *ft*
+- [Sadler’s Wells East sparks a dance revolution](18c98429-2618-4136-b8fd-3217854116db.md) · *ft*
 - [Myths of Europe’s overregulation](1d059c5a-56ab-4dc2-a022-03c63708322e.md) · *ft*
 - [European stocks outpace Wall Street since Donald Trump took office](3436a0b9-fbb0-44be-af15-681318415a5d.md) · *equities*
 - [‘It smells of blood and barrel bombs’: Syrians start trying to rebuild](2686ce33-1785-4e02-80c9-ac0a5deafddc.md) · *ft*

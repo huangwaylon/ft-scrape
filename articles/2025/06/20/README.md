@@ -1,17 +1,135 @@
 # 2025-06-20
 
-13 articles · [June 2025](../README.md)
+131 articles · [June 2025](../README.md)
 
+- [Can Mukesh Ambani engineer a smooth transition at Reliance?](e0d2ea81-8863-4c57-90ae-23f9115b83f7.md) · *ft*
+- [Labubu: the tiny elf doll driving China’s most valuable toy company](4f43e4a2-ab7a-47f3-9e3a-919cc143faa4.md) · *ft*
+- [India needs a new foreign policy beyond diplomat Modi](38807120-18ca-47b7-a3f6-0691ece8601c.md) · *martin-wolf*
+- [Latham & Watkins set to poach $210bn dealmaker from Wachtell Lipton](5c0aaebf-a2f6-4485-ae39-d8babddf69f8.md) · *ft*
+- [EU pushes a UK-style trade deal with the US](133121ad-de91-48cf-9874-85ed78ae9bab.md) · *ft*
+- [Best summer books of 2025: Politics](b649f946-5878-43d8-9af8-c63bc0f51c9b.md) · *ft*
+- [Chinese cyber threat to Europe on par with Russia’s, warns Czech president](63720831-8805-497d-8145-1713e450a55a.md) · *technology*
+- [London’s summer art scene 2025](f3c293d5-d80b-4097-b290-c808a8c07b0a.md) · *ft*
+- [Upwardly mobiles: creatives pick up where Calder left off](f320b060-2b46-453f-9a42-ecfb136e8d8d.md) · *ft*
+- [Victoria Miro: ‘Art should open your eyes to something you don’t know’](0dc6cf1a-8ded-4c5b-8812-fa18089b4548.md) · *ft*
+- [Record prices fuel surge in Sudan conflict gold smuggling](e093c5ed-4a22-4d0d-b3df-4812e265021e.md) · *markets*
 - [ETFs have transformed European markets — but choose one carefully](4d6e1dae-41f3-4229-8f71-6c65934ed796.md) · *equities*
+- [UK credit card borrowing costs at a 19-year high](02f92090-67a4-4195-9d5b-b065e681714b.md) · *ft*
+- [China’s bet on Iranian oil and Middle East influence turns sour](c1398efb-99d9-4709-9f24-9c7d9057e421.md) · *markets*
 - [Hedge funds cast an envious eye at their highly valued buyout brethren](e6eee950-0212-43d8-8fad-7e3161a40691.md) · *lex*
+- [The investment case for European software companies is strengthening](73b50cff-b2a0-4688-8c90-fb666c038d6c.md) · *technology*
+- [Trump SEC chair scraps proposed market rules as he charts new path](08537ac6-c47b-4bd3-bae6-782ea8446afb.md) · *markets*
+- [Notes on the resistant reader](db351538-2401-4277-92dc-aaad47da428c.md) · *ft*
+- [Zara owner says conditions for Russia return ‘certainly not’ in place](e53c0e1e-d2bd-4496-aa59-8286d145298c.md) · *ft*
+- [The implosion of Iran’s ‘no war, no peace’ strategy](d81360da-f580-4b09-8f6c-18b84cff9c17.md) · *ft*
+- [Howard Lutnick pitches the ‘Trump Card’](9871c979-b8ca-4d1e-b5c4-9b13e8cf35bc.md) · *ft*
+- [Transcript: EU pushes a UK-style trade deal with the US](b18d1566-7657-438c-9b29-1482b59beeee.md) · *ft*
+- [Trump’s Iran threats reopen old Iraq wounds](2a4ad7d4-7255-4d08-b209-986ee93443ad.md) · *ft*
+- [How true populists should think about Trump’s ‘big beautiful bill’](ee1d48fa-9070-4cf5-b265-892de7d970a5.md) · *ft*
+- [Why Donohoe is leading the race to fill his own job as Eurogroup head](0aab9eca-c2a7-4158-8ff9-0f649cbe7925.md) · *ft*
 - [The UK’s inflation stats are (somewhat) safe from Oasis](6811ee71-a3fe-4e64-a9fa-da34e67e7b73.md) · *alphaville*
+- [In charts: How intense heat is affecting Britain](650cfaa6-a82c-4d4a-9114-0d263b35a0db.md) · *ft*
 - [FTAV’s further reading](dabe8ba9-8dda-4bb8-9507-919930d1e6ee.md) · *alphaville*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](04183c5d-b024-4d1d-b1d2-7f97b48a0c2a.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](073a9571-4daf-4795-8ae8-b532ed46648b.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](0cafeb03-a812-4944-bfe0-d7f969c388b8.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](0dae1c96-f8c7-4e3a-b1b3-0a77faa313e7.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](14db8a96-57a0-44b0-8e80-2a7a58d54c28.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](1c0a219a-2380-43a4-8cce-80bc465bbec6.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](21370ccc-1116-4c5a-b9db-488f3ac5181c.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](2320a2af-82b4-437b-b9ec-20db07d2d83c.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](2c0f0b9e-7a37-4d7b-b82a-4379919b4122.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](378711bb-6b90-43b1-b4b2-42bba4d76a76.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](4e1526c6-da58-48a0-9d39-bb86e2bc965b.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](4e7819ad-5844-4c3d-bb1d-f34087f4e7d2.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](4f068043-7e5f-4642-a48a-e3744d9af641.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](5c100f68-a6d3-4305-9313-141dfc657706.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](64a7069d-e181-4efb-aea4-7fe041ebbfec.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](6929144e-c2c5-4408-b7e5-fc88c3659139.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](7d7b86b4-a369-463b-acd5-788127c7b7e1.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](82fbb947-eb28-446e-ac2e-263d7b8b648f.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](8316a96c-92cc-4cea-94c4-59b1d5ad3faa.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](9762ca76-7a2a-4bb7-9295-e6a93399a243.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](992d5b13-c450-409f-a12d-32b014fe58dd.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](99927cbb-22f9-48e8-9782-84b16b26bb58.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](a5cface7-2577-4a5c-bf7d-dcb3c6793c0f.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](a687d2b1-d8ff-4c63-80a5-4ab3a76b68bf.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](a76c450b-80a9-49f6-beef-dbe7ecc23708.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](adf33c23-6c52-4049-a429-bb9b059e4371.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](aec731f5-76e4-416e-833e-0402e77e32fb.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](b1525b05-9a2e-4c3c-8f86-52eb7dbb16f2.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](b46bd255-4bcb-40bd-a1d6-24477caef29c.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](b7429219-9a75-4758-aa5c-5067f7f4afc9.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](ba22d77e-fc15-4b4c-a01f-4b457b2255ca.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](ce912ed6-e0b2-4488-982a-ee49793b8c57.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](ceb647d8-a0c0-4fb2-ab52-b3cc1354db85.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](cf4eeff2-10c7-4970-bcc1-eca6168f6160.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](d4b582c5-ab17-4f63-bb4b-76164f132fa1.md) · *ft*
+- [Israel-Iran day 8 as it happened: Iran open to nuclear talks with Europe; Trump says he will not ask Israel to stop strikes](da06eba9-ec54-489a-9f0d-a0be39953d64.md) · *ft*
+- [British retail sales tumble 2.7% in May](51347d4b-f1f9-4646-b2ef-f830d9a3233c.md) · *ft*
+- [Thai PM’s future in jeopardy over leaked call and border dispute](7b5db32e-68cd-48c9-a845-3df127da41b8.md) · *ft*
+- [Rediscovering the bygone charms of Büyükada](2f0c67e8-edda-48a4-bbaa-447453dc342f.md) · *ft*
+- [The new alarming Tory language on Britishness](86f45cf7-2f25-4a8b-8d9b-c2326fa28e02.md) · *ft*
+- [How the shepherd’s hut became the last word in luxury](4bd51c62-01cd-4f77-8dd3-c9392b3b5e63.md) · *ft*
+- [Artist Rithika Merchant talks taste](5e12fbb9-c7ba-4141-a279-cf4bd674ff04.md) · *ft*
+- [Inside Jean Cocteau’s dreamiest creation – now available to rent](40dc6f2b-45dd-4d57-a8f2-08f13937f95f.md) · *ft*
+- [Apollo to finance UK Hinkley Point nuclear plant with £4.5bn loan](d4e6b540-ae57-434f-9eea-9d96431980e9.md) · *markets*
 - [The markets are silent — that is worrying](cbead7d6-861b-4721-8c0a-703f32effd91.md) · *equities*
 - [FTAV Q&A: Freya Beamish](36669e86-825f-4d55-9197-2e73cf1bab6c.md) · *alphaville*
+- [Can I make flying more enjoyable?](c378831c-32b5-49cf-b326-ec97485a2523.md) · *ft*
 - [My five reasons to buy US equities again](38bdcbe6-6565-406a-a207-e97de8eac71b.md) · *equities*
+- [Amazon UK under investigation for delaying payments to food suppliers](01ba1a5d-192a-4830-ba57-8a84ff0f92ec.md) · *technology*
+- [25 ways to mark midsummer](42a01856-fcec-4e45-8b9b-429eff060f13.md) · *ft*
+- [Best summer books of 2025: Children’s and Young Adult](c2b16464-cdcd-42fd-be78-249298ae5f62.md) · *ft*
+- [Best summer books of 2025: from our own stable](6a2f6ede-dc34-4c67-8647-8349b0b6eb0b.md) · *ft*
+- [Word Circle Number 63](f6c08be4-a94c-4f6b-b706-e30b21eb6bec.md) · *ft*
+- [The Americans secretly hatching a relocation Plan B](01b61c1b-0f2e-4102-95bf-d3132a77416a.md) · *ft*
+- [Leonard Lauder, visionary beauty brand builder, 1933-2025](ce9b09c4-a5be-43a1-a0be-c6193630b47c.md) · *ft*
+- [A romantic, rock’n’roll reboot for the Walled Garden at Mells](8c0445dd-6d2f-4d3a-9b6f-0238525d155c.md) · *ft*
+- [The crafted home](58aa2044-0098-4a5f-b280-e43c3ddcfb70.md) · *ft*
+- [ArcelorMittal ditches plan to convert German factories to green production](8a022bf9-fd1c-42cc-b129-604fb46649c6.md) · *markets*
+- [Working hard to look busy: why young employees are ‘task masking’](f59f9886-6ca6-44b7-8bca-3bd0dc616227.md) · *ft*
+- [The Israel-Iran conflict is a war of egos](00144f22-42bf-48c2-a107-2677abd3fbe8.md) · *ft*
+- [Rwandan opposition leader arrested for alleged plot to ‘incite public unrest’](99d6e591-7942-462f-9958-bfb0d77b667a.md) · *ft*
+- [FT Weekend Quiz solutions](ca56bab8-c6e9-4c80-a0eb-37def86706a7.md) · *ft*
+- [Mini Crossword Number 63](5f736164-054e-4fe7-ba5b-203e82483907.md) · *ft*
+- [Alfred Brendel, pianist, 1931-2025](5bdb4420-9b2e-487d-9f76-b6d0bdbf8b02.md) · *ft*
+- [Hats off (or on) if you managed to solve this scorcher of a clue](c79ba940-a6d2-48b1-bdc9-401a14731777.md) · *ft*
+- [Italy slashes VAT on art to compete with EU rivals](3e8e3984-dbe7-40d5-9c7b-d7d38e991d5f.md) · *ft*
 - [FTAV’s Friday charts quiz](e64801e4-1d30-4b84-b7a1-61fc1f919cb0.md) · *alphaville*
+- [Taiwan recall votes threaten to upend opposition grip on parliament](3bf61c6b-2be7-4cce-bc73-634504488b47.md) · *ft*
+- [Volodymyr Zelenskyy appoints new commander to tackle Ukraine’s troop shortages](e06028ae-37e8-40db-aad1-10ca30a3c730.md) · *ft*
+- [Assisted dying bill passed by UK MPs](5cd2b95f-8b0f-4a51-a125-5034617e6bc9.md) · *ft*
+- [Labour to shift £2bn of council cash from wealthy southern areas to north](289106a3-f081-4b28-bb0f-10e07a2fa02b.md) · *ft*
 - [Macau’s casino shakeout could leave gaming giants stronger](3545a8c7-27c5-46d8-8425-030fc333ee41.md) · *lex*
+- [Accenture says CEOs are postponing hiring consultants due to uncertainty](a1a5c903-0a24-4c42-aae0-f86e04c06910.md) · *ft*
+- [Mike Lynch’s sunken yacht Bayesian lifted from sea floor off Sicily](03c02cf6-ad74-4e2f-b8dc-839139e36c5b.md) · *ft*
+- [Top Federal Reserve official calls for rate cuts as soon as July](e3530cfe-654e-4996-96eb-fa1c2b20e008.md) · *ft*
+- [We must renew palliative care focus as part of assisted dying decision](dbac3def-18e1-4ef6-8bda-e4f20dfe5475.md) · *ft*
+- [Republican plan to scrap US audit watchdog ruled in violation of Senate rules](f577e6fd-2ae3-42a1-9155-846f0a4c3d8d.md) · *markets*
+- [Thames Water error may require restating accounts](77148c34-a08e-4b02-90f4-b4ba8f08d2a5.md) · *ft*
 - [The M&A banker who might be sitting on a more than $5bn deal fee](bad3b77e-7c51-462c-812e-dc64eef50623.md) · *alphaville*
+- [My exit from wartime Iran](3521cc1a-27a4-477c-96d2-214bc25c1165.md) · *ft*
+- [Bankers’ bets](b7c49494-2a54-4c8c-b6c2-fd66ab4a597d.md) · *ft*
 - [Consumer megabrands beware: the upstarts are coming](9f3edd78-2618-44ea-b99c-339278049f87.md) · *lex*
+- [Starmer calls for ‘innovators and disrupters’ to work in government](0b10d5ea-bcc0-4b97-98da-5d27b4961669.md) · *technology*
+- [Directors’ Deals: Mitie chair buys into results day weakness](0787def4-85b9-4c51-b1f2-8e2c4a1060b3.md) · *ft*
+- [Stockpickers: London stands out in the shift to go private](56ff6230-bfd7-4b1a-b5ab-72607c9d1dd9.md) · *technology*
+- [UK economy risks familiar pattern as strong start to the year begins to fizzle](317ef13e-0143-4a03-9b8d-82b59ad4c061.md) · *ft*
 - [Any tidal shift of investors away from the US will take time](a528dbfd-095c-45d1-b41e-32fe5c5f9c3b.md) · *equities*
+- [European ministers urge Iran to resume talks with Trump administration](dddd5869-3f5a-4cff-ae77-cf78c27ae295.md) · *ft*
 - [Investors are shaken, but not yet stirred](a3e53dc7-b5b3-4b78-924f-196128a2439f.md) · *equities*
+- [Federal Reserve starts to split on when to begin cutting US interest rates](e5448f51-99cb-4acf-81ea-82de81aef501.md) · *ft*
+- [Mira Murati’s Thinking Machines Lab valued at $10bn after $2bn fundraising](9edc67e6-96a9-4d2b-820d-57bc1279e358.md) · *technology*
+- [Transcript: Starmer on standby](56cb68b3-22b7-4372-8ba5-b5f399285b7f.md) · *ft*
+- [Inheritance tax referendum spooks Swiss super-rich](1ca893d0-7384-45c6-b305-904fb2f6c0af.md) · *ft*
+- [Donald Trump says he is close to a deal with Harvard](ad2ef909-fb27-4700-a9fa-c2a497a411fc.md) · *ft*
+- [FT Crossword: Polymath number 1,340](b9cabf55-6b40-4b07-b112-cb188c4ab167.md) · *ft*
+- [FT Crossword: Number 18,087](c4295c90-9e8c-4a7a-af11-c0e1075c9d6c.md) · *ft*
+- [Letter: English landscape painting, with a windscreen wiper!](258a5c79-263c-4756-8ce1-1e1404368de2.md) · *ft*
+- [More Britons head abroad despite worries over rising holiday costs](ac74fd00-07d4-4e2b-964d-cce09f5e6550.md) · *markets*
+- [Letter: Nuclear confusion](dbe7e059-9647-426c-9763-c4a8b7207ce7.md) · *ft*
+- [Letter: If only we all had a wizard like Harry Potter](e2dc835f-1d21-41f5-84d0-5cc785311444.md) · *ft*
+- [Letter: America’s data cuts have impact beyond its borders](0714a4bb-c953-46d3-863c-682a2ddd0b7d.md) · *gillian-tett*
+- [Letter: Overspending on projects is part of a noble tradition](e3286b2b-8b3e-4a6b-a665-0cb15be3b800.md) · *ft*
+- [Letter: Gold’s rally is funeral march for the world order](0d4107b8-977c-4f8d-82c3-b6fe6dfb0173.md) · *ft*

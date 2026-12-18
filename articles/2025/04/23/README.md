@@ -1,9 +1,13 @@
 # 2025-04-23
 
-66 articles · [April 2025](../README.md)
+107 articles · [April 2025](../README.md)
 
 - [Letter: Time to call out RSF and its sponsors for Sudan’s war](5135ad32-8c83-4c29-a24b-fea47eaa82d9.md) · *ft*
+- [Letter: A jarring conclusion](8686e7a5-bc87-4255-af36-eeb66ce1db2d.md) · *martin-wolf*
+- [Letter: Business stance on labour rights bill not a good look](c578b76d-3205-4132-a21f-3078b37b3d0c.md) · *ft*
+- [Letter: Purged or sacked?](73f961c0-6995-4f30-aefa-d3ed56049979.md) · *ft*
 - [Letter: What I cannot forgive . . .](65212608-31b3-4ef0-82a3-c7ab7fbb7a76.md) · *ft*
+- [Letter: A column that was both informative and consoling](f845b9e6-1c2a-4dcb-b7da-09cf0b51744f.md) · *ft*
 - [Letter: Sans-culottes etymology](698d0cf1-ddab-45be-956d-5437ac0b2f96.md) · *ft*
 - [Musk drives Tesla calmly through investors’ red lights](65b23489-76e6-4917-8f17-c51cc53ffbda.md) · *lex*
 - [Chocolate makers slash price hedges in bet that bull market is over](617d53c8-5d50-40c6-a26e-caa86491303a.md) · *markets*
@@ -12,16 +16,26 @@
 - [Lessons from the recent US Treasuries sell-off](fdd03ab0-e96e-4f0e-8759-5c1a6c377c93.md) · *markets*
 - [Grant Thornton US goes global in private equity-backed buying spree](0b544478-f063-416d-bcea-a9fb0ac610da.md) · *ft*
 - [Easing leverage limits on banks could backfire](12587b06-6446-4f03-9ad3-6506ac6b0d56.md) · *markets*
+- [A categorically stunning show of German photography](56beb9d2-c9f8-48a2-a057-6d32a2f2456a.md) · *ft*
+- [Hot property: five homes in Palm Springs](287b7405-4436-412d-8380-64faedce4e59.md) · *ft*
 - [Nomura’s top banker says traders’ ability to go ‘max risk’ is now higher](bce5fe03-f91c-4ac1-b372-ecf998ba561f.md) · *ft*
+- [One-third of Lower Thames Crossing spending so far used on planning documents](2c7bdeb8-97ce-4c40-bfff-5ed6729f5bb8.md) · *ft*
 - [Pharma bosses call for higher drug prices in EU to counter tariff threat](8c66daf4-4b87-447b-b4f5-25fd6a3c37a2.md) · *ft*
 - [Graphic novels are the ideal response to authoritarian regimes](3c1aaec9-e0d7-4131-89b1-a1e91b7d2cf8.md) · *ft*
 - [Ryanair takes advantage of oil price fall to lock in cheaper fuel costs](0c2f7f8e-3cd5-4ada-a3be-c01b69a181f3.md) · *markets*
 - [Venice Architecture Biennale’s Carlo Ratti: ‘People talk about mitigating climate change harm but it’s too late’](3b805787-66dd-4ffc-965e-ec5a282398ac.md) · *ft*
 - [The Chinese factory jobs Donald Trump wants to bring back](0c406200-aa70-4970-9020-2ae21f888d69.md) · *ft*
+- [China and Brics will ‘defend’ global order as Trump withdraws, Brazil says](9679a8e9-6137-4b96-8af8-59f2fefe39b2.md) · *ft*
 - [From trains to tanks: Germany’s rearmament marks industrial shift](0f3ba2cc-110b-4ca6-b5de-77288e84541f.md) · *ft*
+- [What would a US tariff on chips look like?](6b041c11-fa31-4734-823e-e802c9d365f3.md) · *technology*
+- [How to think about returns in a bear market](bafe8ab3-61ca-49ea-9c49-858dcfe38f43.md) · *ft*
 - [Scottish new-build rental construction falls 26% as investor confidence wanes](348245a9-bba6-4460-bd55-7be65a291dbe.md) · *ft*
 - [Tradwives have evolved to become pin-ups of the religious right](89be2814-c240-4f90-9a5c-7a3f52bac04a.md) · *technology*
+- [Elliott’s BP pressure campaign](5fef4570-e68e-417f-a9ef-32e7a0b58b44.md) · *markets*
 - [‘Medical misogyny’: UK waiting list for endometriosis diagnosis hits nine years](d5f8306b-d5e5-4583-ba5b-aefff4d44cab.md) · *ft*
+- [The Maga Catholics trying to take back control of the church](8f3ed248-a27b-4b1b-bd0f-7bbe37af10ed.md) · *ft*
+- [The cost of Trump’s attack on American science](67fd40e3-104e-4599-a8b2-3f34cd75c74a.md) · *ft*
+- [Grace Wales Bonner on strategy, ‘soulful’ clothes and getting the world into Sambas](ffff22da-0c49-4945-a7bc-cfbdac5ac3b0.md) · *ft*
 - [Letter: Brussels must get the incentives right for pharma investment](de921b3c-988c-4d60-aca1-def85c70d299.md) · *ft*
 - [Transcript: Lessons from the recent US Treasuries sell-off](9d31fefe-e309-44ae-85f7-b003de3a6333.md) · *ft*
 - [Eurostat’s labour pains](35ae2747-c99d-4076-a3f4-aa0445a47fd7.md) · *alphaville*
@@ -30,23 +44,40 @@
 - [Dovish April twist opens the door to more ECB easing](13dbda36-4833-40fe-8143-56fd93f28e0d.md) · *ft*
 - [UK borrowing soars as business activity contracts at fastest rate for 2 years](e9497e53-5665-4760-bbcf-88125f2870c5.md) · *ft*
 - [FTAV’s further reading](574ea1ff-11b6-45ba-bdec-bface29cdac9.md) · *alphaville*
+- [Reckitt warns market turbulence could hit plans to sell cleaning products unit](70209988-24c3-46a1-8f4f-00e09557935d.md) · *ft*
 - [Transcript: Sell America?](dbc16dbb-189e-43d7-a094-9df48d16d78e.md) · *ft*
+- [Heathrow reports rise in profits despite shutdown chaos](de17c4aa-b929-4a90-8fed-22f310ebedff.md) · *ft*
+- [Pete Hegseth under siege as Pentagon plunges into disarray](e69c96f0-e0ed-4f4e-824b-24a06ea3dd62.md) · *ft*
 - [What to watch in the 2025 local elections](18c2188a-0c98-4263-87e4-c5c60c02278f.md) · *ft*
 - [Mercedes-Benz chief warns EU and US tariffs have fuelled highest ‘complexity’ in three decades](5e1f17cd-d3bb-4cc8-b81d-5b9ec9e6e74a.md) · *ft*
+- [Ex-OpenAI staff and top AI experts seek to block proposed for-profit restructure](6b8e7eb5-d300-4c1f-8915-686d7449cae4.md) · *technology*
 - [Subscriber webinar: what the US-China showdown means for the world](b8fff24c-7d19-42e7-97d2-812c1d4ce921.md) · *ft*
+- [Eurozone business confidence plunges over US trade war](de37af3c-49e3-4a59-8bc4-5c6ba9ae3e2d.md) · *ft*
 - [BT agrees deal to sell Italian business](def5ca72-de95-4a88-a8a8-a63758356eea.md) · *ft*
 - [Bridge: contract ruined by poor distribution but, with care, can be overcome](64074f29-0880-4203-863d-3c03fdb48074.md) · *ft*
 - [Was Francis the first Peronist pope?](79a411f4-11ec-4bfd-938a-d7567dced14d.md) · *ft*
+- [Recipe: Coconut fish curry — and a new way to cook rice](4e89925c-4983-417f-b2e6-86f1562dbf51.md) · *ft*
+- [How to be a digital nomad in Paris](42f3fe14-f7b7-4c06-b927-1ccd4f698007.md) · *ft*
 - [Jewellery’s safest trend: the padlock](0ce15906-8780-4301-88d9-4efa28de3840.md) · *ft*
+- [EU fines Apple and Meta total of €700mn for antitrust violations](09af8a25-6cf9-4bf1-8cd8-16884416e27f.md) · *technology*
 - [The trouble with Danish, squared](bff50e97-50c3-415f-bc73-3d1e3ed99a52.md) · *alphaville*
 - [There is no such thing as a Trump whisperer](23be4142-d95a-447e-84b9-46a094ce5d4f.md) · *ft*
 - [US stocks end higher after Trump soothes Fed independence worries](2a7fb7d8-72ce-4988-a704-0549564a117f.md) · *equities*
+- [SAP chief warns trade tensions fuelling concern over cloud services](e072b523-2ae9-4286-a455-8f20e32c6f89.md) · *technology*
 - [Can these architects right the wrongs of Britain’s colonial past?](eb76bd86-ffe9-4bc3-b659-b6de079836c5.md) · *ft*
+- [Alexa Chung’s great closet clear-out](0c56e7be-e03f-403c-8049-2b182e198842.md) · *ft*
 - [New York’s warning to asset managers highlights risks of green retreat](afb57aeb-439f-4535-b238-ec2ad635bbdd.md) · *markets*
 - [Miliband in solar panel U-turn as UK ministers bow to Chinese slavery fears](f5f34aba-8ff8-4609-a61f-2994c6297a68.md) · *ft*
 - [RSC’s football-themed Much Ado About Nothing struggles to hit the target — theatre review](69f5efea-98e7-498b-b447-63780fec2857.md) · *ft*
 - [Boeing prepared to redirect orders destined for Chinese carriers](d5a7dca5-0fd1-488a-8de1-ed879875a730.md) · *ft*
+- [IMF predicts Trump tariffs could drive public debt to postwar high](e8bcfe07-8f35-4f1a-9316-84746bbeff04.md) · *ft*
+- [Istanbul shaken by 6.2 magnitude earthquake](1373f0f1-ee5d-4e86-a446-32d869bfcf88.md) · *ft*
 - [Israel’s far-right ministers call for Benjamin Netanyahu to escalate Gaza war](d59ffa9c-30f5-47f2-b0a3-4f0217ac2729.md) · *ft*
+- [India downgrades ties with Pakistan over alleged role in Kashmir attack](702b94b2-21ec-40b6-ac27-75f3696e2225.md) · *ft*
+- [Open, Heaven — Seán Hewitt’s sensuous and decadent debut novel](7fa21dce-2ef0-4ce9-83f6-bb542508cbc0.md) · *ft*
+- [Jane Street trading revenues nearly doubled in 2024 to more than $20bn](24fea1d6-ba66-4b6b-814b-7bb72abfe58f.md) · *markets*
+- [Scott Bessent accuses IMF and World Bank of ‘mission creep’](38df946e-824e-4e0c-aa38-cf3b743a9633.md) · *ft*
+- [Investor support for Goldman bosses’ pay sinks to 9-year low](0a5f98d3-db08-4c00-ab75-ff4480b70758.md) · *ft*
 - [Gut toxin exposure linked to rising bowel cancer cases](df0f8d19-1028-4834-ab66-3c79c3e67fa3.md) · *ft*
 - [Secure ‘quantum messages’ sent over telecoms network in breakthrough](51a65e45-302c-45fa-8bd1-c828a66b012d.md) · *technology*
 - [The hit music accused of glorifying violence in Mexico](aefe0083-d3cf-4c43-ac6a-4c7d27dfa300.md) · *ft*
@@ -57,14 +88,24 @@
 - [Kering sales slump as crisis deepens at Gucci](25e72f8a-6e37-4716-9ca1-20038ebcc7be.md) · *ft*
 - [Citi to close Málaga office that promised bankers better work-life balance](871565ce-cb13-45ed-b431-85722883fab5.md) · *ft*
 - [UK examines ending low value import scheme over ‘dumping’ of goods](d5cb1d55-2078-49e6-8f1e-602948fc0a27.md) · *ft*
+- [Oil prices slide as traders brace for extra barrels amid Opec tensions](a8d8c49d-93f0-4372-9321-2c6b1c4aa7ab.md) · *markets*
 - [London Metal Exchange plans to introduce green metals premium](b0823d7d-8136-4ea5-937f-693b2f9be19f.md) · *markets*
 - [Meloni’s meddling in Italian bank M&A is sadly on-trend](aba79cf3-7ebc-4ae1-a723-7aa706d84b7d.md) · *lex*
 - [Reeves opens door to cutting US car import tariffs in UK trade talks](12d1d8cb-9641-452c-ad4a-97dc7b846024.md) · *ft*
 - [Scott Bessent says US will not make unilateral offer to China on tariffs](475d61e6-0d9a-43a6-86b6-9248f455451e.md) · *ft*
+- [Donald Trump attacks Ukraine for not recognising Russian occupation of Crimea](2ca995ba-fd70-4002-b702-dded2728ce73.md) · *ft*
+- [China to lift sanctions on MEPs in bid to revive trade deal with EU](b7c09ffb-5390-426e-97d8-3888acbc55f2.md) · *ft*
+- [Jordan bans Muslim Brotherhood in crackdown](b4f664c8-ead6-4711-a6fd-76314cae22ba.md) · *ft*
+- [Andrew Bailey says BoE must ‘take seriously’ risk to growth from Trump tariffs](beabf48f-0b40-4410-8dce-4e0350369ccc.md) · *ft*
 - [Beige Book documents ‘pervasive’ impact of tariffs on US economy](dd0e1b65-80e2-4845-8494-3d214b93af2b.md) · *ft*
 - [Harvey Weinstein retrial puts #MeToo movement back into focus](7302ffad-52f7-4cc6-99ed-3de5b18beb12.md) · *ft*
 - [UK confirms flagship carbon capture project](ad9bdad9-2411-4b8d-9144-640037e8d38f.md) · *ft*
+- [Adidas nearly doubles operating profit despite trade tensions](589d7d0f-0457-4d92-9a7b-8d728e140f01.md) · *ft*
 - [Donald Trump to exempt carmakers from some US tariffs](fa0f6749-729e-41ca-917b-7b534041f6f8.md) · *ft*
+- [ExxonMobil edges Occidental in US lithium race](7b229e31-692a-4342-8973-3147f6063a99.md) · *markets*
 - [Davos founder accused of manipulating World Economic Forum research](85d132ea-5501-4a83-991a-b53be9d06a5e.md) · *ft*
+- [Donald Trump’s memecoin surges as holders compete for private dinner with US president](a7021fe9-9dea-4429-83ab-887913bc9b6e.md) · *markets*
 - [FirstFT: Corporate America feels the sting of Trump’s tariffs](3b81df70-8114-4e09-a300-552b1dfc5761.md) · *ft*
+- [Donald Trump accuses US universities of violating foreign donation laws](82efde8f-bd8d-4343-af08-90d7164b2cb7.md) · *ft*
 - [FT Crossword: Number 18,035](8f13fdd4-419f-4fdc-a295-375608bbb3f4.md) · *ft*
+- [Correction: Vanderbilt University](11f86ee1-5881-45cf-bafc-8c9051d39a08.md) · *ft*

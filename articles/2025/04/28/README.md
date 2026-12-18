@@ -1,51 +1,91 @@
 # 2025-04-28
 
-47 articles · [April 2025](../README.md)
+87 articles · [April 2025](../README.md)
 
+- [Letter: President’s Big Law assault reveals Venetian blind spot](43c21d22-98d3-430d-a9a9-aca9ad77b773.md) · *ft*
 - [Letter: Not all billionaires wear Loro Piana](562b16da-6add-49c3-b0ec-ea1b1979fe78.md) · *ft*
 - [Letter: Investing: oil or tobacco?](e5499e4a-c55a-4bfa-a4e8-3a70efa133de.md) · *ft*
+- [Letter: The blue collar boat race](5977eaaf-93c3-4fcf-a8a3-2d68111bda3a.md) · *ft*
 - [Letter: Harvard student on how conservatives are sidelined](d87f6698-a500-4496-a7fa-b408f17fa9cf.md) · *ft*
 - [Letter: Cities need to design urban space with children in mind](ba804298-ec40-4849-bc7f-2c62b57c681d.md) · *ft*
 - [China and South Korea extend battery battle from EVs to grid storage](a36beb4e-a7a2-48f1-a8e2-b9d6955ceafd.md) · *technology*
 - [Trump steps up criticism of Putin over continuing attacks on Ukraine](0f74bb5b-11d0-4495-b9a6-c96f8611dac5.md) · *ft*
+- [Gen Z is leading the charge back to the office](ad6fda65-4a92-41ac-b4b1-add5766bc996.md) · *ft*
 - [In charts: How Britain’s banking revolution failed](7c5eca5d-fcf2-413d-9b2c-d5f745c05f31.md) · *markets*
+- [Should we be optimistic about the US economy? With Michael Strain](2aa52f0f-32e7-4d30-b62a-eae715fdf782.md) · *ft*
 - [The elusive Ukraine peace deal](a064d425-6bac-4725-9ecf-58a208f527a3.md) · *ft*
+- [Fully autonomous strike drones within technological reach, says German start-up](e085334b-8697-4824-80fe-a558b869ec5c.md) · *technology*
+- [Hungary accused of illegal subsidies for pro-government media](c724b05b-b419-48b7-a23b-0cd532117a47.md) · *ft*
 - [UK-EU May summit could lay ground for review of post-Brexit deal, says German ambassador](f3da328a-4b71-471f-9db6-c4e308dc8542.md) · *ft*
 - [Goldman Sachs-backed start-up to buy UK sound studio in bet on AI music-making](647b6d5b-42f2-4c79-bd99-5dee805b58e9.md) · *technology*
+- [American students turn to UK as Donald Trump takes aim at US universities](ebb2b7e7-5dea-47a2-8386-f12eda692c0f.md) · *ft*
+- [Who will win England’s local elections on Thursday?](43df338b-f6c8-4cbe-a34d-76fdc9a02fbf.md) · *ft*
 - [Best new audio books — from sibling grief to an idealistic Irishman](a71fbe4b-46fc-48b5-808f-1861c03c5af6.md) · *ft*
+- [Give me fractal fronds over Kindleberger’s Spiral any day](9a83b66c-176b-45b6-ae8d-40c8049ebe66.md) · *ft*
+- [China stockpiles oil as Trump tariff shock hits crude prices](da1f837e-6f20-468c-93f9-954d441b05d0.md) · *markets*
+- [China’s clean tech exports to emerging markets surged in 2024, data shows](55dc188a-c023-42b6-86a7-e823a527b061.md) · *ft*
 - [Londoners reflect on the view from their homes in new podcast Windows — review](03280363-c2c1-4c86-b3e8-851ab4ec98cc.md) · *ft*
 - [Berlin faces EU test over German electricity market break-up](06926906-6c3a-450a-8656-ec2016cca96e.md) · *ft*
+- [Tech groups pivot to defence in neutral Ireland as EU re-arms](85f4ddad-7350-4bde-b442-f4b3609a345a.md) · *technology*
+- [The spectre of dollar doomsday still looms](4dfdcac7-2a7d-459f-bfe7-90df82e3dda5.md) · *markets*
+- [Transcript: The elusive Ukraine peace deal](f01ef79c-7dd0-4798-bfdc-2bb98e31cdc8.md) · *ft*
+- [Ask a Stylist: the return of the knee-length skirt — and how to wear it](f40a75a7-9cf9-44fd-85a8-c8030db7e214.md) · *ft*
 - [In tough times, good policy becomes even more important](5c905b91-6a21-45d1-8962-14cf2847e084.md) · *martin-wolf*
+- [Free edibles: foraging in London with a top chef](6a21f136-2add-454f-a9d1-469c33319457.md) · *ft*
+- [Donald Trump remakes Washington with budget cuts and culture clashes](34d35966-1c9c-42b3-877d-86f856f2f61d.md) · *ft*
+- [Exxon to overtake Shell and BP on ‘low-carbon’ spending](ce4da4e0-192a-494a-a1a7-bea940b146f3.md) · *markets*
+- [Letter: The most telling lesson we can take from the conclave](fcf33fbc-2b0b-4f4f-a8ca-51dc2dd511cc.md) · *ft*
+- [Letter: Columbia alumni proffer some historical perspective](a944195e-0627-450d-85f3-af52bd83709e.md) · *ft*
+- [Letter: Europe’s Digital Markets Act is not an attack on Americans](9958202d-2bff-414e-b63c-c710b917b2c8.md) · *ft*
 - [Transcript: Should we be optimistic about the US economy? With Michael Strain](b710b581-75d8-4729-b0e0-19d02a75d86a.md) · *ft*
 - [Japan shares surge after Toyota spurs hopes for wider corporate shake-up](c9c0a771-fed5-4fda-8770-1cc51419c280.md) · *equities*
 - [FTAV’s further reading](68104ec2-397a-4038-bae3-f9f24479b14d.md) · *alphaville*
+- [Hooked on hedge fund leverage](c59379dc-8545-475a-8dae-7b634b94929f.md) · *markets*
+- [Italy’s Mediobanca launches €6.3bn offer for Banca Generali](c57a7236-83a9-4ce4-84d8-f0eef41ffdab.md) · *ft*
 - [Could EU methane emission rules hamper a gas deal with Trump?](e3c53757-be2e-4b82-b8c6-bd190d7da020.md) · *markets*
 - [The US economy: suspended animation](765c9cae-a6b1-4637-b414-660167de6fb0.md) · *unhedged*
+- [China says it can live without US farm and energy goods](f84a9462-d086-4458-8bd1-17a0aee1e64a.md) · *ft*
 - [Friedrich Merz picks Eon energy executive as Germany’s economy minister](fcf3e54c-0c69-44a1-95f7-bb72841942ef.md) · *ft*
 - [Germany’s Merck to buy US biotech SpringWorks for $3.9bn](940a9556-4875-40cb-ab19-26069b6afd8e.md) · *ft*
 - [Airbus deal with supplier Spirit raises fears for 2,500 jobs in Belfast](287c1bb6-e40e-4604-ae1f-d04497a7ff96.md) · *ft*
 - [Why you cannot govern by the polls](c003e0c1-75c1-45a6-9726-86fe6ef05bcc.md) · *ft*
+- [‘60 Minutes’ takes swing at owner Paramount](a74550b6-18d6-4740-89ce-a044f649c5c5.md) · *ft*
 - [The Proxies 2024: Where are they now?](378f2175-c261-4c27-9e4b-7435f3289e1b.md) · *alphaville*
 - [Five gadgets to cut the stress out of parenting](9a63aa08-4d9b-404b-85b5-553356db05c4.md) · *ft*
+- [Neom’s acting chief reviews Saudi mega-project after setbacks](ed62de6a-fa99-471d-a479-58463e86e523.md) · *ft*
 - [US and Ukraine inch closer to signing minerals deal](fd812d3e-4fac-486c-9bc0-a23b8a6eb8cd.md) · *ft*
+- [How Ukraine could break the western alliance](aa211bbc-7a4c-45f4-b191-44d418c091e4.md) · *ft*
 - [Canadian election count under way as polls close](bef8f66e-b377-41b9-8617-5ffe4bb98af7.md) · *ft*
 - [Making sense of a rough quarter for ESG funds](142eb9ee-7b20-4308-9d13-38613af58ea1.md) · *markets*
+- [Moral Ambition — Rutger Bregman on a different kind of success for smart workers](3154af74-4529-4c3d-835a-c03627f178fd.md) · *ft*
 - [And the FTAV charts quiz winner isn’t . . .](1ab3cafd-3fdc-49e6-86dc-74921c19c5ec.md) · *alphaville*
 - [Good bank M&A needs no compromise — Danish or otherwise](1457738e-ada2-4821-9d7f-78f1935434cd.md) · *lex*
 - [Spain declares state of emergency in the wake of huge power outage](d790af03-8681-432d-88c8-ed7e980fcf85.md) · *ft*
+- [Canadian and Australian voters are rewarding defiance of Trump’s tariffs](28c4cc93-e575-42dc-bc0d-f6f83a53e8ce.md) · *ft*
 - [The rise of the panicans](cdf073f1-2e4d-4366-95fe-d1831bc40cfe.md) · *ft*
 - [Europe’s battery makers seek a different growth path after Northvolt’s collapse](af5284d2-c749-44fb-8ad9-b89901c94dd4.md) · *ft*
+- [UK government clashes with unions over public sector pay](354865cc-1956-47b7-b71e-a1583b1c6422.md) · *ft*
 - [Ping An-backed lender calls in EY to reaudit accounts after ousting PwC](411b385b-7e1f-419a-b3c7-f3a3c4f66d50.md) · *ft*
 - [Big Oil braced for worst year since pandemic as bumper profits recede](692ba45e-6dd9-425c-b03d-a41175c0f343.md) · *markets*
+- [Trump, tech and the transatlantic trade fight](d736cca3-1822-45d4-9571-ce8bca12f3e2.md) · *ft*
 - [Syria’s defence ministry opens applications for Assad-era troops](3203a039-1d94-485d-8ddd-3661b202723f.md) · *ft*
 - [Edward Gardner conducts a gripping Mahler’s Eighth Symphony — review](d15a2007-fa0a-41c0-958d-e06c694b24bd.md) · *ft*
+- [BlackRock shareholders urged to vote against Larry Fink’s pay by proxy adviser ISS](dab284d5-9c39-4ed6-912c-8ac65cc40569.md) · *ft*
+- [Channel 4 chief executive Alex Mahon to step down](a6e2968d-7a78-4e03-9fcf-ce73ad7b98a1.md) · *ft*
 - [M&S cyber crisis wipes almost £700mn off retailer’s valuation](1d46953a-5f2d-4395-85b9-af337a4747db.md) · *technology*
 - [From presidents to hillbillies, Northern Ireland wants more recognition in the US](4e0fe472-c2ff-41d0-b951-6dbd9f4a13aa.md) · *ft*
 - [GE’s ascent vindicates Immelt, if only by accident](de501ae7-b105-49f5-92e4-107890c1a95f.md) · *lex*
+- [Revived Andersen tax and advisory firm files to pursue US stock listing](e45a46d8-a423-4816-9652-ded858e72ab3.md) · *markets*
+- [Undermining the Indus Waters Treaty imperils Indian security](ebe93133-cc7b-44b7-81e9-e7bf2a3595d0.md) · *ft*
+- [Rothschild drawn into Richard Desmond’s court fight over UK lottery contract](5c7cd71b-4730-4173-b2f0-2851198da218.md) · *ft*
 - [Europe fears Trump preparing to walk away from Ukraine talks](2f7af030-7466-4c10-9c7c-a7ceaa03a70a.md) · *ft*
 - [Trump’s 100 days of chaos](503666ca-803b-4cf5-b62c-66a5f2d021ec.md) · *ft-view*
 - [Peter Harf to retire from JAB after overseeing $50bn-plus deal spree](f351a672-6fb9-4c82-b06f-7121ba0ab96f.md) · *ft*
 - [Pirelli strips China’s Sinochem of control in attempt to avert exclusion by Trump in US](d9805000-fb2c-4fe4-a67f-6a9ba5d0c614.md) · *ft*
 - [FirstFT: Mark Carney’s Liberals win crucial Canadian vote](7b75529d-4bf5-4d19-a71f-ea9769e14a65.md) · *ft*
+- [Whitehall officials explore whether Trump’s Turnberry could host golf Open](0f7ec2b7-d0dc-4955-9f6c-f1844c4ea11e.md) · *ft*
+- [FT Crossword: Number 18,039](388e31aa-62e4-4dc7-833f-6a0da72b7d84.md) · *ft*
+- [UK food inflation hit 11-month high in April, industry data shows](249bda8e-0a09-49ac-91ec-4dbeee8f2554.md) · *ft*
 - [Big oil braces for a rough year](a3eecf57-3ca4-4799-ba28-a36a5b49468c.md) · *markets*
 - [Scientists urge Trump administration to fight threat of bird flu pandemic](6152e13c-bec7-4719-8a10-91f5f49fbdb6.md) · *ft*
+- [Amazon’s rival to Starlink makes first satellite launch](f9668af9-657c-4567-9f73-ed19cca10dd1.md) · *technology*

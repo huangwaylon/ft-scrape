@@ -1,58 +1,89 @@
 # 2025-04-29
 
-73 articles · [April 2025](../README.md)
+106 articles · [April 2025](../README.md)
 
 - [Transcript: Big Oil braces for a rough year](f3172e6e-dc04-4400-8f47-7692df129980.md) · *ft*
 - [The world comes to terms with Donald Trump’s first 100 days](674437a6-2b20-4419-b93d-79ba26c89698.md) · *ft*
+- [Letter: Other Bismarck aphorisms America’s leader might try](5b36b920-8546-4717-985a-e65040513516.md) · *ft*
 - [Letter: Green retreat is failure of fiduciary responsibility](3b756a1e-ec6e-4dda-a299-83f71b313634.md) · *ft*
 - [Indonesia raises mining levies in blow to nickel producers](c15a1fce-900c-4d0e-8c52-e86b0330988b.md) · *markets*
 - [Letter: Comment reveals loveless thinking Francis spurned](299be016-8dd1-42f8-8a4f-53214f6a605d.md) · *ft*
 - [Letter: What makes human accountants valuable is analytical thinking](fbe06609-bac5-47f9-af54-62cd7f400e6b.md) · *ft*
+- [Correction: ABB’s robot sales](4934f167-0fbe-4bcf-84ec-2fef5988774b.md) · *ft*
+- [Indian electronics makers’ race against time to win big from Trump’s tariffs](e58cc337-23ee-4db8-a1f8-7ff6df3a2df4.md) · *technology*
 - [Correction: Spanish residency for cash scheme](3f8321ba-14f1-41a2-9c72-2d8cb643a0fd.md) · *ft*
 - [Mark Carney’s Liberals win pivotal Canadian election](5f9a2aa2-00c8-437c-bfc7-43d1f5416b45.md) · *ft*
 - [Chinese carmakers reset European ambitions as EU tariffs bite](be43c0f3-faaa-4930-ab50-637898bee28f.md) · *ft*
 - [Future weapons: Battlefield AI](a2030edd-db25-451a-8a52-af8822199679.md) · *technology*
 - [Wealth manager Stanhope Capital plans Saudi expansion](a6fd0e50-759c-45a1-8cd0-ce4a1290e756.md) · *ft*
+- [Amazon pressures suppliers to cut prices to limit Trump tariff shock](0363e639-07de-4b6b-84f8-82733bc3afc7.md) · *technology*
 - [‘Core’ GDP is the signal among all the noise](58576abe-18b0-4216-940c-6e6f6c8bda60.md) · *ft*
 - [US declaration of world trade war tests resolve of WTO members](ecfaf8bf-2d96-4f80-a4cb-c97f33ef5434.md) · *ft*
+- [Nevada lithium miner confident of finding new investor despite weak prices](e736b734-3d01-4229-ba7a-abe45cc4c204.md) · *markets*
+- [EU faces trade war on many fronts](0de62e71-add6-4a4b-b419-7d3e6b3c7b4e.md) · *ft*
+- [Iranians face a sinking feeling as ground under Tehran cracks open](c9ec6008-ed62-40ab-86eb-109d47c02d7e.md) · *ft*
 - [MPs urge Rachel Reeves to extend paternity leave](5c4a863c-a326-4232-96c3-da3c28db3508.md) · *ft*
 - [Macquarie ‘very proud’ of Thames Water ownership](e23d289f-82a7-4703-bfab-9a366134d291.md) · *ft*
 - [A&O Shearman wrestles with Donald Trump and culture one year post-merger](53bfe9b6-b301-48e9-8745-bf1b577e6766.md) · *ft*
 - [How Apollo escaped Germany’s private equity trap](2c454ef4-e01d-4398-8915-9dc1ccc612b1.md) · *markets*
 - [Eight excellent concealers that do more than cover up](3462bf28-b4e8-41d7-92b3-0d9a650b9ab1.md) · *ft*
+- [Guess what’s coming to ever-expanding Greggs](c4f6cad2-145e-45f9-8726-808d9849e1d0.md) · *ft*
 - [Trump’s tariff thunderbolt strikes a world with proven resilience](00bc4c14-7579-4e85-995e-110dffce8597.md) · *ft*
 - [Mediobanca’s ‘mini-UBS’ defence gives it a fighting chance](172a3227-1246-4822-8f7e-0d5eebff17ab.md) · *lex*
 - [The real lessons from the Plaza and Louvre accords](78b42ffc-5be1-4b38-8711-0cce728c8516.md) · *markets*
 - [Ministers threaten new pensions law if funds fail to fulfil UK investment pledge](c4e04b84-f135-4021-8a5a-6723b339165d.md) · *markets*
 - [Spring at Santorini’s cliffside haven — Canaves Ena](50a11c72-b41d-40d8-afd6-3f253110545a.md) · *ft*
+- [Companies find themselves caught in deglobalisation crossfire](6223ac18-d2a4-4cc1-8265-a340197e274f.md) · *ft*
 - [A $5,000 baby bonus won’t raise birth rates](6d8fbce8-a70b-4fd6-a4e9-cba97805196d.md) · *ft*
 - [Inside the gardens that made Cecil Beaton’s art flourish](cdef90fa-d580-4d75-a6da-1daf255371f5.md) · *ft*
 - [‘Amplified levels of uncertainty’: Trump tariffs compound Scotch sellers’ troubles](a75e2db2-882e-447c-8b9e-1de0d7128b54.md) · *ft*
+- [Vision of a Trump master plan is fading in a storm of incoherence](699380ec-9572-439b-b663-14f6059bad55.md) · *ft*
+- [Emerging markets set to become battlegrounds in trade war](ff1f35b9-2ccf-4247-9bcd-a9c931b63c5b.md) · *ft*
+- [The Brightening Air theatre review — a rich family drama with echoes of Chekhov](7383dc0a-7799-4779-bcd0-0d7cdfb693d2.md) · *ft*
+- [How far can Reform and its brand of populism go in the UK?](123fb5ed-d317-477f-84b8-ceb8973ff86a.md) · *ft*
 - [China’s copper supplies set to run out as US tariffs bite, says Mercuria](72da3728-906c-4124-8700-841adbe61f18.md) · *markets*
+- [Macquarie’s Thames Water pride](bbab927b-096d-42c5-bc74-eede02a896c5.md) · *markets*
 - [Washington DC like a local: where FT journalists eat, drink, explore and escape](c289d8f2-6b90-4b72-a3c6-711f32f6aa27.md) · *gillian-tett*
 - [KKR and Capital Group seek to lure investors to private markets with new funds](f9698096-5edc-4445-be77-d9dcfff31926.md) · *markets*
 - [How Donald Trump’s honeymoon turned sour so quickly](b973af75-01e7-4aef-a800-c86cd0604298.md) · *ft*
+- [The 10 charts that define Donald Trump’s tumultuous first 100 days](9d3ebaed-50b6-477a-bf62-3a35a22fc222.md) · *ft*
+- [Transcript: Future weapons — Battlefield AI](802864cb-a680-48ea-837b-32cb31ad09e4.md) · *ft*
+- [HSBC’s Elhedery backs US dollar despite tariffs hit to economic outlook](027b9402-e2e5-41a2-9e9b-6d9489e65126.md) · *markets*
 - [There’s still ‘A Better Way’ (than tariffs)](2ba5c683-89ac-4b05-b2b6-11b90624365c.md) · *alphaville*
 - [Protests, power cuts and floods cloud the EPP’s party in Spain](eec86c35-d310-471f-afe6-3fd10abd141c.md) · *ft*
+- [Spain’s electricity grid operator rules out cyber attack as cause of blackout](1363127b-014e-4f30-ab5d-38f76d640274.md) · *ft*
+- [Deutsche Bank reports highest profit in 14 years](69931e88-cdd5-43ea-854d-2bc0c304731f.md) · *ft*
 - [Has sentiment bottomed out?](2f0ae48a-c731-4af0-8265-62a50cb6993b.md) · *unhedged*
 - [Porsche and Volvo Cars profits sink as industry reels from Trump tariffs](46d8744d-5fee-4fc2-b9e4-c6aa7ed29b65.md) · *ft*
+- [BP profits halve as oil major struggles to turn around business](5fc95bea-2849-4994-9b5b-15bdcf750ba4.md) · *markets*
 - [FTAV’s further reading](c3ebefea-cdbe-4f3c-bef6-acfbddf07e11.md) · *alphaville*
 - [AstraZeneca ‘committed’ to US manufacturing as profits rise](b29430f1-3ad1-477f-946d-73f9168fa67c.md) · *ft*
+- [Adidas warns Trump tariffs will mean higher trainer prices](395cd661-b382-484d-9b81-ee886e627f27.md) · *ft*
+- [Malta’s ‘golden passport’ scheme breaks law, EU’s top court rules](a0284206-4fa0-4795-80cf-f2c296236eab.md) · *ft*
+- [Win by Canada’s new liberal darling sends message to Westminster](4f673e42-24e6-4893-84da-18d3b189e22e.md) · *ft*
+- [China calls US a ‘small stranded boat’ in propaganda campaign](b03e5212-c3f1-40fa-aaa0-ee8b0a47b981.md) · *ft*
 - [If food delivery is a feast, Deliveroo is the amuse bouche](9ebf2982-1fed-49c9-9804-35e147e51cb5.md) · *lex*
 - [Canada’s Mark Carney prepares to take on Trump after ‘American betrayal’](b4d4e25e-24b3-475a-b127-5ca7ddcdc68c.md) · *ft*
 - [Israeli intelligence chief announces resignation after spat with Benjamin Netanyahu](00cb91d2-6401-4db1-b17a-a8d7c12c0155.md) · *ft*
 - [Entain installs interim boss Stella David as permanent CEO](10eeae6b-59ce-41ef-ab46-fce00bbc32d3.md) · *ft*
 - [Europe can find strength in its solitude](ebdb8de9-5203-4212-afca-2c3d5c3e8210.md) · *ft*
+- [Spotify adds subscribers as music lovers tune out Trump tariff ‘noise’](500bb9e3-541a-4947-a1e4-73eef21dbba8.md) · *technology*
 - [Mark Carney: democracy’s unTrump](f063d7df-3b55-460b-8a69-2d9393e2c166.md) · *ft*
+- [GM pauses share buybacks over Trump tariff uncertainty](c7d93978-9048-4f72-b049-7b19124fcd94.md) · *ft*
 - [Pemex suppliers face ‘critical moment’ as Mexican oil group’s bills go unpaid](a3a4d61a-9545-4a27-b25f-cf785cddcae2.md) · *markets*
 - [Q&A: How should central banks navigate the new world order?](84c38d12-f634-4a53-97ba-687950937647.md) · *ft*
 - [Kevin Warsh delivers Fed a blast of cold heir](cb2b42c7-df6a-4dac-8bd8-2597a352feb5.md) · *ft*
 - [ECB staff say bank promotes wrong people, survey finds](f8262cc9-ce2b-4922-97ea-bcf5267deb93.md) · *ft*
 - [Barclays invites you to discuss economics while doing tequila shots](0820dadd-6349-4d96-94df-a26638f88271.md) · *alphaville*
 - [What does shipping data say about US-China trade disruption?](2f256ffc-d28c-4a0a-af58-92a0906ee44b.md) · *ft*
+- [Trump tariffs will push up bad loans for lenders, BoE warns](979eb213-cb5b-4248-9d1a-8cbe25279810.md) · *markets*
+- [Donald Trump burns political capital in first 100 days](388c6942-8d16-43f5-8f10-b7d16098f9b9.md) · *ft*
 - [Donald Trump’s first 100 days mark worst for US stock market since Gerald Ford](21ff41b7-b4eb-4a51-8f8d-bfd83acf6372.md) · *equities*
+- [Coca-Cola sales under pressure from Donald Trump’s ‘America First’ policies](50e6ec67-54be-4050-ab92-f97415f2777b.md) · *ft*
+- [Parallel Lives — an extraordinary love story of the Soviet era](3e21f76d-b3c6-46cf-aaf0-0a708c154719.md) · *ft*
 - [UPS to cut 20,000 jobs as it prepares to halve Amazon shipments](48e9837e-7898-48db-b1c0-e09edfd6382e.md) · *ft*
 - [Elliott’s activist bet on BP goes from slick to slippery](1a5252c7-202c-49a4-9e60-e61874bf4a4c.md) · *lex*
+- [Wall Street banks predict GDP contraction after US trade deficit hits record](3d7e09e4-d5f9-4c56-8765-b1f9d4e876ca.md) · *ft*
 - [Germany’s corporate cheer defies the gloomy zeitgeist](cc1f210a-1eac-4eb1-9e9a-721493617105.md) · *lex*
 - [White House lashes out at ‘hostile and political act by Amazon’](a06e80e7-97d0-4f29-9153-1e4219a88713.md) · *technology*
 - [Stale Jolts data unlikely to sway Fed hold in May](a34431f5-8d2a-4aeb-a95d-4d6d5078a6b0.md) · *ft*
@@ -60,8 +91,10 @@
 - [Thunderbolts* film review — Florence Pugh is the real marvel in MCU’s latest](040021fa-1537-4724-8097-711af679ee9d.md) · *ft*
 - [How we made it: sudden flips in temperature](d99ce893-cb18-4f2a-bb0c-d701e89f72ce.md) · *ft*
 - [Why the US will lose against China](75f358e2-1802-4c7f-9b74-9c42af2bdeb4.md) · *martin-wolf*
+- [Ukraine’s Vasyl Ivanchuk, 56, sets new landmark for chess veterans](9597a15a-84c7-4ffe-afb3-e5f5a41df36d.md) · *ft*
 - [How did Spain’s electricity grid collapse?](e922cda3-801d-40df-8455-5d3aeae34288.md) · *ft*
 - [The improbable triumph of Canada’s Mark Carney](48b4f17f-11fc-4134-b6b3-eb5c0453416f.md) · *ft-view*
+- [UK to exempt overseas stablecoin issuers from its crypto rules](55590385-5e51-4912-a145-4d9de469824a.md) · *markets*
 - [Mexico reaches deal with US in water dispute](28c0795a-0638-4c9b-b92f-115d05b91d7c.md) · *ft*
 - [UK took control of British Steel before assessing cost to taxpayers, letters show](46f8fa6d-fe9d-485d-9612-0e9a88cde429.md) · *markets*
 - [Donald Trump softens car tariffs as he visits industrial heartland in Michigan](3177101b-a6dc-4c7d-96ca-15b11356e8d8.md) · *ft*
