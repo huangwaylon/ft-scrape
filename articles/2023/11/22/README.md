@@ -1,35 +1,62 @@
 # 2023-11-22
 
-77 articles · [November 2023](../README.md)
+147 articles · [November 2023](../README.md)
 
 - [Hong Kong food tech start-up challenges Japanese bento market](1d797962-f71b-4705-97b4-f5ee74aea714.md) · *technology*
 - [Letter: Driverless cars in search of Edison lightbulb moment](1d8877d9-6f33-4af4-991d-ae9927ea508d.md) · *ft*
 - [Letter: The wrong moniker for presidential election victor](c9dabe87-fdc7-479f-ac01-d849d6e93863.md) · *ft*
+- [Letter: Rwanda — a performative, not a practical policy](54e3b7b1-ada7-4ffd-b591-a569de55dc33.md) · *ft*
+- [Letter: China coupling failed to stop Covid or arrest climate change](f6c63b6a-39b7-4708-8958-68fdd67f3c4c.md) · *ft*
 - [Israel approves hostage deal with Hamas](a2798b87-8d2f-40cd-b87a-fdc1ae12c75f.md) · *ft*
 - [Home Office looks at ways to cut legal migration to UK](7f52662c-6a27-4541-84f9-0a97157fedc8.md) · *ft*
+- [Book review: the most powerful behaviours are those that never change](f0981cd3-877d-4e89-a637-03a2fef609c9.md) · *ft*
 - [Nvidia: plans to become one-stop chip shop will boost shares](293633cd-8a4c-4a7d-b14d-62a8a8b6c60a.md) · *lex* (technology)
+- [North Korea claims to have launched its first spy satellite](55ac3325-167f-49b8-a715-b2bb39bb04bf.md) · *ft*
 - [OpenAI and Sam Altman’s superpowers](17542cea-17c0-4331-a13a-aa004d3c270e.md) · *ft*
+- [Hedge fund short sellers suffer $43bn of losses in market rally](dddd51c4-7c5b-4488-b935-6099788bbc89.md) · *markets* (equities)
+- [The unlikely alliance that could shape Argentina’s radical new leadership](ae805e4f-89bf-4134-90f6-1756a13baf92.md) · *ft*
 - [Deutsche Bank’s €12-an-hour workers gear up for a fight](948c7d8b-0863-4880-9999-a642ea598730.md) · *ft*
 - [There is a scientific fraud epidemic — and we are ignoring the cure](c88634cd-ea99-41ec-8422-b47ed2ffc45a.md) · *ft*
 - [The masterful Manolo Blahnik](d3d56f23-e6e7-4bdf-90c4-12b3b285ff23.md) · *ft*
+- [Open skies model for aviation is colliding with climate change](bcbcebfd-5218-49a2-bf0a-80acfad546c7.md) · *ft*
 - [Business Books: What to read this month](0eb7cb51-6ccb-4277-b457-a0ad86c2ba68.md) · *ft*
+- [The best things in life are anything but free](f4b61f76-f0fc-4a93-899c-c5ba83cf77ea.md) · *ft*
+- [Far-right leader Geert Wilders wins most votes in Dutch election](312e43f2-a8be-445d-9d46-88d2ddf174a7.md) · *ft*
+- [West has no ‘backbone’ in Kosovo-Serbia dispute, says British MP](030d0795-ac4e-4445-a40e-8f6a0a167950.md) · *ft*
 - [Falling inflation might not dent gold’s rally](cd953f8f-38b9-4eda-8cfd-5964cd6d25f7.md) · *markets*
+- [EU lawmakers back plan to cut packaging waste](88d0142c-a603-4a34-a56f-fa719e710148.md) · *ft*
 - [The $156bn PE firm with a succession problem](eea0f9b1-7857-444f-aa04-6fa568e21d24.md) · *markets*
 - [Should we wait to buy a share of a freehold?](7f07fafd-1c8c-42bb-a0c7-e67f57b2e1ff.md) · *ft*
 - [FirstFT: Sam Altman returns](4684c438-3fb5-4237-8b0c-7e8f468b9ac2.md) · *martin-wolf*
 - [Inside Joe Biden’s ‘excruciating’ effort to secure Israeli hostage release](754f1f0a-15d1-4d88-ba7e-d61e5717cfd8.md) · *ft*
 - [UK, Canada and Germany lead fresh push against coal power at COP28](824defd0-7437-4149-8565-80099a8b8c62.md) · *ft*
+- [EU lawmakers put bloc’s green ambition to the test](edf90d77-8211-428e-87f3-dda18b03e1ed.md) · *ft*
+- [OpenAI says Sam Altman to return as chief executive under new board](e0bd5dad-6e70-4aa8-9cc9-56cd7a470df1.md) · *technology*
+- [FTAV’s further reading](deb95395-53b6-4753-b56b-e3863aa68952.md) · *alphaville*
 - [A bad idea from Finra](d0559055-f025-4430-a47b-0b64d373601b.md) · *unhedged*
+- [Autumn Statement 2023: as it happened](0038c098-df24-45c1-9543-a7c227078a90.md) · *ft*
 - [Autumn Statement 2023: as it happened](041311f6-4847-40f3-bf43-69aa89c13f41.md) · *ft*
 - [Autumn Statement 2023: as it happened](057ea6ef-065e-420c-a7a1-9067bd2c5de2.md) · *ft*
+- [Autumn Statement 2023: as it happened](08217718-dcb5-45f8-a876-f5e9d4714176.md) · *ft*
 - [Autumn Statement 2023: as it happened](108f013f-ed39-44e4-95e2-d77062ff7fca.md) · *ft*
+- [Autumn Statement 2023: as it happened](11b430a1-6b35-4887-8d45-7098169f7084.md) · *ft*
+- [Autumn Statement 2023: as it happened](1413077e-39ab-4e6f-bb4e-e4e62b96d334.md) · *ft*
 - [Autumn Statement 2023: as it happened](16af52ad-c732-48bc-8f00-04a1d6ec2ee8.md) · *ft*
+- [Autumn Statement 2023: as it happened](16bf8f53-ac32-4909-87d9-b85ee98122be.md) · *ft*
+- [Autumn Statement 2023: as it happened](1b43a148-fa3d-4ac8-bc20-b55f68e7b0a2.md) · *ft*
+- [Autumn Statement 2023: as it happened](1f03ef3c-ef9d-4c17-8f9e-14a9a375d93e.md) · *ft*
 - [Autumn Statement 2023: as it happened](1f62150b-a755-49cb-ac1a-ac7661ff282f.md) · *ft*
 - [Autumn Statement 2023: as it happened](1ff54436-c443-49d1-8c54-72388ab21b71.md) · *ft*
 - [Autumn Statement 2023: as it happened](221e1e69-637f-4049-82bc-19a9fb11500e.md) · *ft*
+- [Autumn Statement 2023: as it happened](275f0052-87b7-48d9-857d-ca6af4c919dd.md) · *ft*
+- [Autumn Statement 2023: as it happened](284caf2d-9da0-4e6a-919c-896eb13f27b6.md) · *ft*
+- [Autumn Statement 2023: as it happened](28c90db7-4965-40b0-8d9b-f05902806f36.md) · *ft*
 - [Autumn Statement 2023: as it happened](2e0110c4-0c0f-4aab-958a-9b994234fd5e.md) · *ft*
 - [Autumn Statement 2023: as it happened](364f5215-4e54-452b-b885-699ab5bfbb4d.md) · *ft*
 - [Autumn Statement 2023: as it happened](3683e68c-9e06-45e3-aebe-03b9c9e02a42.md) · *ft*
+- [Autumn Statement 2023: as it happened](37139c99-764b-497d-85de-300077377375.md) · *ft*
+- [Autumn Statement 2023: as it happened](39076293-059e-4dfd-b955-4d9da21f6f6c.md) · *ft*
+- [Autumn Statement 2023: as it happened](40f3d9aa-7703-4d17-8998-a34469fc974a.md) · *ft*
 - [Autumn Statement 2023: as it happened](4c41af9a-8a51-4920-ba98-9037cf4b3970.md) · *ft*
 - [Autumn Statement 2023: as it happened](5c946395-e112-4a27-8373-6ae250de7e62.md) · *ft*
 - [Autumn Statement 2023: as it happened](629db31e-3531-4fc8-ad71-c7ab17917ac4.md) · *ft*
@@ -37,12 +64,28 @@
 - [Autumn Statement 2023: as it happened](71697bde-e896-4593-8a62-2c33de12b8a9.md) · *ft*
 - [Autumn Statement 2023: as it happened](7354bfb5-39b6-4171-8371-a3b599cff2b0.md) · *ft*
 - [Autumn Statement 2023: as it happened](afc269cd-9434-41a6-9389-ff569ffb4e0a.md) · *ft*
+- [Autumn Statement 2023: as it happened](b0ede715-4ba3-4057-ac61-c6162f10c25a.md) · *ft*
 - [Autumn Statement 2023: as it happened](b7ac0f60-4c7f-40fd-a77b-4ba3ae49cdc2.md) · *ft*
+- [Autumn Statement 2023: as it happened](ba589d67-8b42-4c6e-9819-0987444863bd.md) · *ft*
+- [Autumn Statement 2023: as it happened](d9a517ab-9c95-4d38-992c-27f2d2846940.md) · *ft*
+- [Autumn Statement 2023: as it happened](da058d2a-7bf1-4963-9543-d6e3639f9c5e.md) · *ft*
 - [Autumn Statement 2023: as it happened](e3c1ef47-0e63-4f63-94df-654868f95445.md) · *ft*
+- [Autumn Statement 2023: as it happened](e64397da-71c2-4b4f-bb86-de2774ddd5e7.md) · *ft*
+- [Autumn Statement 2023: as it happened](f076e35e-1ce3-42f5-ba3a-99b2f59a6858.md) · *ft*
+- [Autumn Statement 2023: as it happened](f1f949e4-095f-4ea1-8006-493d3217ca66.md) · *ft*
+- [Autumn Statement 2023: as it happened](f25363a4-ab7f-4d60-a01a-f1331f6ca23a.md) · *ft*
+- [Autumn Statement 2023: as it happened](f3fd610b-da48-46fb-a18b-af5d46969add.md) · *ft*
 - [Autumn Statement 2023: as it happened](ff800752-d9af-4df7-9c85-16a2b1a2d3d0.md) · *ft*
+- [Innovative banks eye hot new opportunity: corporate loans](3aad117f-d25c-4e2a-8b9b-ba06ec8ec04c.md) · *alphaville*
+- [Kingfisher issues another profit warning after weak sales in France](d72cc5d0-8932-44c4-8a01-8f1bf5ec2c9f.md) · *ft*
+- [Knotty task of adding up public finances will lie with Rachel Reeves](4b53ad5d-4b41-47e1-98c8-6c959af715b4.md) · *ft*
 - [Chinese police arrest tech founder on suspicion of running casino](28bef579-d98f-4dae-b8fa-2b52b9aef48b.md) · *technology*
+- [Rio Tinto to pay $28mn penalty in US settlement over Mozambique mine](c60d0b27-cc11-4f8b-9de0-0139540369c7.md) · *markets*
 - [Starmer and Sunak must remember the coalition government’s radicalism](f4b57788-6a0a-40fe-8738-bc9e5aee3523.md) · *ft*
+- [US dollar dominance is facing a crypto-yuan hostile takeover](39f10121-29ac-4b66-b364-c15bf62e0be9.md) · *alphaville* (markets)
 - [Luxury fashion prices have gone too far](b12fbaa3-150d-4e46-bad7-25d0f79b03a7.md) · *ft*
+- [US thwarted plot to kill Sikh separatist on American soil](56f7d6d6-6a93-4172-a49e-d8a91991e29d.md) · *ft*
+- [ECB warns of ‘early signs of stress’ at eurozone banks as default rates rise](353938c0-ac30-4021-887d-9327875026b1.md) · *markets*
 - [Investors pour cash into US corporate debt in bet Fed rates have peaked](49cf74bd-b298-482f-8bbd-b11cacd9cc51.md) · *markets*
 - [Ukraine needs reassurance from its allies](ed11bbc1-24ed-497e-acfd-6c1b5ca966ac.md) · *ft-view*
 - [Brooklyn Crime Novel — Jonathan Lethem’s case file of biting social comment](f633a0c7-7c3c-46e5-b22e-5990c5aea69a.md) · *ft*
@@ -51,24 +94,46 @@
 - [Sardine sfiha — a Honey & Co recipe](d47d6d03-8b64-4504-b0f7-fa272c180011.md) · *ft*
 - [Visa/Mastercard: threat from open banking remains remote](86d71d1b-1f45-40b0-ac82-b7f7e97ab7cf.md) · *lex*
 - [What if US income inequality has not risen?](8c23c566-cb73-4983-9773-b20917bc323f.md) · *ft*
+- [Activist investors pile pressure on Ladbrokes owner Entain](36549356-503d-4441-aa7c-8fdb8cd85d19.md) · *ft*
+- [Jeremy Hunt cuts national insurance but taxes head to postwar high](cae9b213-e793-4d4c-8025-b6573e70fd0f.md) · *ft*
 - [Volkswagen becomes latest non-union carmaker to raise US pay](9af40494-3f5a-4261-880c-a5428d8db519.md) · *ft*
 - [Autumn Statement 2023: What it means for your money](1931de4e-d8d5-4eb4-ad1c-7d204b26d649.md) · *ft*
 - [UK payment sector urged to develop system to bypass dominant card networks](f89e0067-70a9-49d3-b562-e57cec432462.md) · *technology*
+- [Switzerland agrees sale of tanks to backfill Nato stocks](cfb6c6c4-1ff7-4d3e-9ee5-d22623ce3fa2.md) · *ft*
+- [Theorising only gets you so far in bed](f892799e-8749-49f4-bba3-30188559af80.md) · *ft*
 - [QT = hurty](40201429-8c08-4625-89dd-761ab99dcf62.md) · *alphaville*
+- [Autumn Statement 2023: the chancellor’s speech in full](beffb5f8-d1e7-4454-b6e0-bfae62a573c4.md) · *ft*
+- [UK businesses give their verdict on Autumn Statement](50c8a24b-8032-467d-b37c-a596178cf171.md) · *ft*
+- [Bridge: In case both finesses are wrong, which they are — again — prepare for end position](3aa8a0db-b700-4911-9e05-3f19dd70ef51.md) · *ft*
+- [Oil price falls as Opec+ postpones meeting](6d66d428-6f93-4b78-bb6e-6a0377614a2d.md) · *markets*
 - [Labour holds back from direct criticism of Autumn Statement](92515dcf-2ab4-4b30-9893-b600c81a0ad9.md) · *ft*
 - [Enel: capital light strategy will help swerve borrowing trouble](9a4cc435-e81e-455b-82bd-f817237a5c61.md) · *lex*
+- [European Commission fines Rabobank €26.6mn over bond trading cartel](50b118b4-083a-4aaf-8d12-6c2c74eea288.md) · *markets*
 - [UK tax: Hunt woos business with full expensing, partial truths](79f52914-5773-4353-b4de-989543ca25fe.md) · *lex*
 - [The Witches at the National Theatre — a mischievous musical take on Roald Dahl](345d9cd3-4c4f-4a17-bc35-97abdf074648.md) · *ft*
 - [Key points from the Autumn Statement](6af7f0ce-ff7f-4471-8024-0398c2ad9935.md) · *ft*
+- [A very brief history of very brief CEOs](2b523a5f-1b4c-4843-9641-b6312d30c982.md) · *alphaville*
+- [The unstoppable ascent of tequila](ae59ea4a-6638-456a-9eed-b5876bb01c25.md) · *ft*
 - [Scotland’s Grangemouth refinery to close in early 2025](1a274d6a-f956-47d1-9ed3-f36132faee8e.md) · *markets*
+- [Bob Diamond’s Atlas Mara sued over Zambian bank deal](e2b71e72-ec1f-41e6-8c46-cfee5e1a59b1.md) · *ft*
+- [Gilt yields rise as UK plans to borrow more than expected](eb2afff9-7218-4781-95db-681eddb82240.md) · *markets*
+- [Autumn Statement 2023: Alcohol duty frozen to ‘defend the great British pint’](5a54ac3c-4b81-4757-9266-c4a139ccaafb.md) · *ft*
 - [‘Deep corruption’ at centre of SFO Saudi bribery trial](792f6767-45d3-411e-a2f1-a83a391ad3b1.md) · *ft*
+- [Jeremy Hunt makes early move on tax as Tory poll slump continues](e357d913-1ad6-4f86-8c7a-6e69cde3ffa7.md) · *ft*
+- [AI and quantum research at centre of UK science and tech announcements](bdd127e4-0b6e-4047-b038-74c1324d8073.md) · *technology*
 - [UK must adopt strategic approach to woo foreign investment, says Harrington report](0375c4c9-011a-4db1-bf6a-64f214ab494e.md) · *ft*
 - [Jeremy Hunt’s fiscal fudge](2921fc13-ca19-43d7-bde3-61806c2f16ca.md) · *ft-view*
+- [UK’s biggest companies excluded from business rates freeze](449f3345-50bc-427f-a0ef-6ab7a542ef12.md) · *ft*
 - [UK chancellor Jeremy Hunt produces a highly political Autumn Statement](20096088-3c35-41b5-bfec-eadb83d51e6a.md) · *martin-wolf*
 - [Jeremy Hunt makes political ‘gamble’ with no new money for NHS England](deb48a26-1f01-4f28-b2e9-e8ea285a725c.md) · *ft*
+- [US telcos: distant cash flows from fibre are uncertain](d0c8550c-5741-4eb6-9a1e-468ed6b01551.md) · *lex*
+- [Hunt may be lucky but he has not solved the UK growth challenge](3f4f0e67-2825-492a-897d-0691fbb24a27.md) · *martin-wolf*
+- [Jeremy Hunt’s growth reforms will not transform UK prospects, warns watchdog](5ff3538b-aed2-4898-b423-f0c61da728ff.md) · *ft*
+- [Developing countries secure bigger international tax role for UN](5a7353e8-6aec-4896-b6e5-fa88033c399a.md) · *ft*
 - [Correction: Deliv­eroo](7e8f47df-d253-42a3-bc47-0ccbdb23ddc2.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](137b2ad8-3c7e-4cc7-90de-baf5f31ef5f1.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](1547fc7d-f608-4014-98de-4c9e4b457ee4.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](1a3990cf-0bb3-4e17-bc68-4df9c0c0b712.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](259054fb-f6ed-4b50-b80d-350e95ceaf19.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](3614cbe2-bfef-4543-91b7-6b13036e248e.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](49ffc97d-175a-4622-9c1b-7be919b20396.md) · *ft*
@@ -76,6 +141,11 @@
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](834cc31c-2427-4b73-aff6-942b82fd8987.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](91e4c9b7-5bd2-4d9d-b3dc-e0efa06e3342.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](aedd822f-5df6-4544-957e-65e999d1cf6d.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](be0357de-7a48-449d-9e79-20662c4a14c2.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](cbd4899f-05d6-49eb-b04c-da7f9082851b.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](d1707516-3a83-45a7-86d4-7b4a18317a2a.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](d3a3275c-7e17-418d-9fed-712416f18072.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](d713ae81-0652-4bca-b71f-4943cf5b870a.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](d9c27793-3eb3-4a6e-8568-0061d35b8484.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](dd3b8dc2-9248-40a3-8a29-0802d34cae39.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](f933f8f3-50b4-43f7-b0e6-7c872f7aac54.md) · *ft*

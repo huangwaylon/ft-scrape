@@ -1,7 +1,70 @@
 # 2023-11-29
 
-3 articles · [November 2023](../README.md)
+66 articles · [November 2023](../README.md)
 
+- [Letter: Is Kosovo a model for a post-con­flict Gaza?](53bffa24-da6e-4019-a6dc-2c1a340df5fb.md) · *ft*
+- [Ukraine war tests business schools’ resilience](3955d995-bba7-409a-8c7b-cb3e9d4a6359.md) · *ft*
+- [Can you change your health fate?](d17418d5-48e3-4ffd-ac0f-a633a93dc003.md) · *ft*
+- [Germany’s €60bn budget hole](7854ba5b-891e-4fd5-b35f-71a4dbe041c2.md) · *ft*
+- [Campaigners push to give repair shops new lease of life](70e5db85-5da0-430a-8c81-996d7c300364.md) · *ft*
+- [Should I switch non-profit work for the corporate world?](e85e2c6a-ce59-427a-810a-3994a8a85d86.md) · *ft*
 - [The good and bad news on climate change](99475b4c-a4b1-49a1-b26b-20400a2722bc.md) · *martin-wolf*
+- [Take NatWest shares into Britain’s classrooms](5a022e25-d47d-4a0d-bd8f-a5a6e6f3edb6.md) · *markets* (equities)
+- [Slow Horses series 3 review — spy comedy returns with scabrous humour and polished plotting](250edad8-896d-4a1e-903c-d5ca8563819c.md) · *ft*
+- [Wind and solar power face an end-of-life sustainability challenge](31f96d56-8f12-4fde-9e2e-6a013df7f7f2.md) · *ft*
+- [The crackdown on Ukraine’s oligarchs](1f34138e-a1f1-43ca-85f6-63e6264a211e.md) · *ft*
+- [Transcript: Germany’s €60bn budget hole](19b9b9b8-781c-40cf-b64e-9334d9622dca.md) · *ft*
+- [Vertigo of Color, Metropolitan Museum review — Matisse and Derain’s fruitful Fauve summer](227a7cd5-92cb-4438-aa49-dda2a7addb3b.md) · *ft*
+- [Plastics prove tough target for circular treatment](ede32bfb-40cd-4ceb-b6aa-6a13c29b7a9c.md) · *ft*
+- [Queensland’s bush pub revival](6ece557c-0d23-42d8-9dc8-5149c64d805e.md) · *ft*
+- [Black Friday bonanza could lead to a festive hangover for retail](ca46f077-afae-4bbc-96f9-699f18da2882.md) · *ft*
+- [Why investors should lament the rise of Global South term](4fa78c79-40c1-43ea-ae19-2c1a888e10ed.md) · *markets*
 - [FTAV’s further reading](c9b9b9a7-5562-4fdc-9d31-a765c094f0bd.md) · *alphaville*
 - [How fast can Big Tech grow?](028c68c4-efd4-4965-ae7a-a385c0fa423b.md) · *unhedged*
+- [The nuances (ish) of private credit vintages](30f0d2c5-93f9-4ceb-a4da-da51840092d7.md) · *alphaville* (markets)
+- [Far-right ministers put pressure on Netanyahu as Hamas frees 16 hostages](2366782b-c28c-4dee-bfa5-c8e821ed4869.md) · *ft*
+- [OECD says markets wrong on interest rate cuts](6d626236-e316-493c-978c-7a15c9fbd400.md) · *ft*
+- [Vietnam raises multinational corporate tax rate in blow to Samsung and Intel](43db46e0-2744-4b4a-90d5-4cd7097c7d55.md) · *ft*
+- [UK mortgage approvals beat forecasts to hit 3-month high](649aede8-951d-45ad-affa-eed9f1ba03ae.md) · *ft*
+- [US bonds on track for best month in nearly 40 years](504d0bf0-52a9-4855-a0fc-6b05d936d9b8.md) · *markets*
+- [Antitrust regulators warm to climate collaboration](68affe33-0091-4804-afab-16a364b43401.md) · *martin-wolf*
+- [Too little. Too late. Too slow. But could COP yet turn the tide on climate change?](683416b8-b2c9-495f-b983-f9e325dd004e.md) · *ft*
+- [The Nikki Haley wild card for 2024](efc0eabf-8ef4-4e3a-986d-294c32a88963.md) · *ft*
+- [The Lex Newsletter: OpenAI’s secrecy imperils public trust](4ebe0975-82e4-4864-b546-6299adecc9aa.md) · *lex* (technology)
+- [Putin’s war on Ukraine: one year on](48893da9-5d8c-4836-8c03-170e6f333ed0.md) · *ft*
+- [The AI revolution: your questions answered](555d83e0-498d-40aa-aa5c-368c733c9817.md) · *ft*
+- [Russia has stockpiled missiles for winter attack on Ukraine, says Nato](11be1c77-0cf3-404b-b49a-09c34e57f8f7.md) · *ft*
+- [Science prize targets health advances for ageing societies](2b604c01-b3e5-409b-b3f2-eefb74605461.md) · *ft*
+- [Golden Goose: polished valuation aims to capitalise on derelict chic](e5b05af2-9bf2-48f5-a364-2512a48c9101.md) · *markets* (lex)
+- [CMA/grocers: loyal prerogatives power lucrative basket trade](359aac71-fdde-4607-adab-03242a6eec3a.md) · *lex*
+- [How zero-interest deposits bail out banks](5c8da1a0-5c26-4873-abc6-191c5b19a7c0.md) · *alphaville*
+- [Philips: suspect device prompts night terrors for investors](1a34c456-3690-48c1-9659-71c1525011d3.md) · *lex*
+- [COP28 president denies using UN climate summit to pitch oil deals](df65e47b-aac8-45dc-b41c-2822f05acd78.md) · *markets*
+- [Rishi Sunak dismisses talk of Britain rejoining the EU](ac0c4705-c098-4697-9f59-78b11450e6af.md) · *ft*
+- [Émigré, Shanghai Symphony Orchestra review — story of love and refuge in China’s Jewish community](97537b76-9f70-4713-a09c-a6277e42361e.md) · *ft*
+- [BBC to cut back news services in cost-saving drive](66ae03ac-3955-470b-821a-becbf0b6332b.md) · *ft*
+- [The Quare Fellow, Abbey Theatre review — gender-swapped revival puts prison on trial](2c722e5c-ce48-4eeb-a7c8-0e117a76cce2.md) · *ft*
+- [OECD pushes back against expectations of interest rate cuts](14331226-b976-43b5-b874-af21d8cd28ab.md) · *martin-wolf*
+- [An oil and gas COP](502f722b-8455-4ac0-ac2e-c3a6755247b1.md) · *markets* (ft-view)
+- [Why are US banks hoarding liquidity?](72f83310-aa35-4fad-b0ca-030d29b8a9cb.md) · *alphaville*
+- [Cigna and Humana in deal talks to create US health insurance giant](33b5a43c-9c86-42b0-83a7-a3f8b7a55fd6.md) · *ft*
+- [Croatian retail giant Fortenova says it is close to ditching Russian owner](02141842-28cc-41ae-b374-b560d3b040c4.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](13da30d3-de8a-4788-8ac7-d30bfa62aa35.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](33b33b69-01c6-4386-9429-8343edae396a.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](36791a2d-8ac3-424f-93ac-0b31d38ca158.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](39fd696e-2bd9-4d73-ad8b-c1c1c2452197.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](404d5514-557e-466e-9303-51a03a250e6c.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](4e66e28d-15e0-48b1-995d-4dc259938457.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](5096a25e-e0c4-4ed0-ab6d-92853753dfcc.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](5867ed61-5180-4457-889a-dd420c85a0ca.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](606e80a0-2dd3-495b-adb4-0d9c6db212a0.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](82a63af8-7619-4ecf-93fc-eed541de36c3.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](93289a9e-0d4c-478b-8bee-ca864e6defd4.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](93c4b079-6e8a-472b-a301-c592fbef6ff9.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](9479d764-5103-4656-b9b1-3065e00df1d2.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](96089dba-ae6d-4638-9677-09c203d51399.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](9aa0103f-5ef4-4c43-8e70-485c7294971d.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](a758dc24-2896-4e45-94c3-af01ddf4cc20.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](a8b1dbd2-8876-4680-aee4-f20b58f52851.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](af2cb39b-22a7-4957-843a-fc4129d09abd.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](fc56601f-74e5-4f14-ad23-6a1e0be44ec8.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-10-11
 
-187 articles · [October 2023](../README.md)
+188 articles · [October 2023](../README.md)
 
 - [Bedbug infestation coming from France](16fe714e-5e0b-460f-9be0-8fea9986c331.md) · *ft*
 - [Why China ‘de-risking’ brings its own business risks](64a7169a-dc52-4709-9b11-52eb24f1dab6.md) · *ft*
@@ -186,6 +186,7 @@
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](f57e7f1b-0931-4bf4-91c7-6bdaac26e7ee.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](f95fbf42-8488-452a-b91f-3459aa5e6f02.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](fb79e5b1-645a-44c7-a4aa-c0928a4c6d8c.md) · *ft*
+- [Letter: Player welfare — that’s the key to Irish rugby success](ccdb022b-0e49-4f91-86ba-c288e64af1b4.md) · *ft*
 - [Letter: Can Labour victory change the independence calculus?](138057d1-99f8-46ba-af67-25a4db8a6327.md) · *ft*
 - [Letter: West is stuck in a rut of low ambition on climate policy](0c2dd4af-1bfd-4f59-94a3-f3dfe1e3c9e5.md) · *ft*
 - [Joe Biden intensifies diplomatic effort to contain Gaza conflict](927aefae-8797-4dc5-b5e1-a7b57aa3bb5a.md) · *ft*

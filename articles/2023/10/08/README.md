@@ -1,6 +1,6 @@
 # 2023-10-08
 
-125 articles · [October 2023](../README.md)
+129 articles · [October 2023](../README.md)
 
 - [China price pressure offers hope of Christmas cheer for western shoppers](c1283697-d71b-4809-a03f-d5f3618d6138.md) · *ft*
 - [India must not let conglomerates ‘define its destiny’, warns banker Uday Kotak](518e516a-df00-47fd-b7b3-183599c47485.md) · *ft*
@@ -28,7 +28,10 @@
 - [Day two of the attack on Israel: as it happened](1f90eeff-3d39-42ec-b58a-0071a30d4a92.md) · *ft*
 - [Day two of the attack on Israel: as it happened](28c4fdec-1964-4df0-b72e-2006e69d7be1.md) · *ft*
 - [Day two of the attack on Israel: as it happened](2adf3cec-3c7a-470a-a23a-44a5e1a0649e.md) · *ft*
+- [Day two of the attack on Israel: as it happened](31384281-3b10-4b08-9530-f585bcabbbce.md) · *ft*
 - [Day two of the attack on Israel: as it happened](3ad98acf-75f8-4b7f-9d15-551f82c857e0.md) · *ft*
+- [Day two of the attack on Israel: as it happened](47625806-a24b-4800-8136-eb4779bbb002.md) · *ft*
+- [Day two of the attack on Israel: as it happened](495c3ff7-7231-4f4a-b6e5-869a4613fc32.md) · *ft*
 - [Day two of the attack on Israel: as it happened](497757b3-70c4-4276-9a9c-cb639bc40f89.md) · *ft*
 - [Day two of the attack on Israel: as it happened](5398048f-6e18-487d-b2a4-b906c7d25899.md) · *ft*
 - [Day two of the attack on Israel: as it happened](59224433-de7d-4b7a-930e-1126c79597bd.md) · *ft*
@@ -97,6 +100,7 @@
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](320f6c36-48d6-4c76-87e1-f7bc7270067d.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](3633bed8-cc3c-4fff-b2f8-d94b23e8da30.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](366d274c-e8f3-405b-aae9-b80088b99e02.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](3991be37-7fe0-4062-9ea4-cccdc08a85cd.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](3ceda653-1ad4-40f8-ad40-a5e750ea118e.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](409b87be-a51a-4b63-b9be-d4315dee40b7.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](428fa334-1460-4963-b90c-44facd1dc787.md) · *ft*

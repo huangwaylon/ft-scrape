@@ -1,6 +1,6 @@
 # 2023-10-27
 
-119 articles · [October 2023](../README.md)
+127 articles · [October 2023](../README.md)
 
 - [Li Keqiang, China’s former premier, dies suddenly at 68](2bb04b08-47ed-45b3-ab36-d8d0aa213731.md) · *ft*
 - [Inflation eats away at wealth](4d5a9b51-c6c6-4a8a-8f4e-6628befa5229.md) · *ft*
@@ -8,6 +8,7 @@
 - [‘Halloween’ and what makes a good horror film](448a6fef-c4a7-447f-bd1b-75c99f51c09d.md) · *ft*
 - [Sam Bankman-Fried takes the stand](97b4a630-9196-44f9-aa6d-04fb314188a2.md) · *ft*
 - [Policy lessons from the Official Monster Raving Loony party](0a98b74c-b0ff-4361-b983-3b85cfc7a6ed.md) · *ft*
+- [Time series 2 — Jimmy McGovern’s gruelling prison drama returns to BBC1](de20f793-d725-4629-b297-3d1928c3a880.md) · *ft*
 - [TikTok shops around for options in wake of Indonesia app ban](e5f839d2-1fd3-45b7-b9e4-aeda22c19d01.md) · *technology*
 - [The Fall by Michael Wolff — a combative view of Murdoch’s endgame](704177f0-be44-4b80-b10a-6bf2d548dbe7.md) · *ft*
 - [Poland’s return to the mainstream is a boon for the EU](dd8b9e10-e867-4c2b-ad2c-93bdf65cdf8d.md) · *ft*
@@ -55,7 +56,9 @@
 - [Gina Rinehart takes second strategic stake in Australian lithium sector](ddfd6035-45c3-4ada-bb92-a11b9e12b7f0.md) · *markets*
 - [How much will the death of Japan’s YCC matter?](a2d4c128-7370-46b4-9a8f-da55a0d1766f.md) · *alphaville* (markets)
 - [The botanical fantasies created by wall-mounted ceramic plants](628226e7-1592-437d-bb89-55c797b05364.md) · *ft*
+- [An architect’s celebration of ‘quiet spaces’](ead556a7-a77a-40fd-a4cc-8f66c06982f8.md) · *ft*
 - [Ghosts, ghouls and to-whit to-whoos](27257ed4-b660-4a0d-8305-ad917fc49269.md) · *ft*
+- [From utility bills to Aston Martins: meet the VIP relocation agents](b2f7c850-6a76-4332-af57-f8daf17cbb8a.md) · *ft*
 - [ExxonMobil seeks more M&A opportunities after $60bn Pioneer deal](9afadb63-b99c-4fa9-bbbc-c21bb83001a4.md) · *markets*
 - [Solar faces ‘capital crunch’ risk](231c7a9d-acbb-463f-a645-47ae17874bcf.md) · *ft*
 - [Jamie Dimon to sell JPMorgan stock for first time](8dfffd9b-3d9c-4819-a3df-9655f9888fac.md) · *markets* (equities)
@@ -76,10 +79,12 @@
 - [Equinor targets return to ‘high production’ to ward off winter gas crisis](c2eab219-685d-4386-8eb0-4457b2de9129.md) · *markets*
 - [Labour’s week of woes](9239afb0-f0dc-4a7c-8d5f-1892b83eaf87.md) · *ft*
 - [NatWest: weak interest margins add a Rose tainted outlook](7797f743-cca7-4018-b93f-fc0d269a71f3.md) · *lex*
+- [Strike by Northern Ireland vets risks empty supermarket shelves, industry warns](b77111bc-c883-4c26-a4e7-757420cd7763.md) · *ft*
 - [Li Keqiang, Chinese premier, 1955-2023](a088696e-d696-4f2e-a543-7a5ba1ada1d2.md) · *ft*
 - [Scrapping the UK bonus cap will do little for competitiveness](a6e962be-b0eb-49a5-8118-ea3c1aeb816c.md) · *markets*
 - [The temptation to finance all spending through debt must be resisted](26f17a3f-2f64-45df-aff2-d0476dd53d42.md) · *ft*
 - [The Lex Newsletter: hair-trigger selling brings High Noon to equities](e25c85da-68bb-43bb-b192-d335583b9d14.md) · *equities* (lex)
+- [Sam Bankman-Fried says he was ‘surprised’ by FTX’s $8bn balance-sheet hole](d0f641e8-2786-4281-a61d-4fe60d2796a1.md) · *markets*
 - [How to tame AI’s wild frontier](5cb9eed8-3af9-4008-80c3-0ba447b00e70.md) · *ft-view* (technology)
 - [FTAV’s Friday charts quiz](fb650d40-e915-4f30-a3f1-83f232ad8f78.md) · *alphaville*
 - [Sweater weather is here – and so are the cosiest knits](9948218a-2aee-4756-b32d-8798023f1984.md) · *ft*
@@ -88,16 +93,19 @@
 - [Hong Kong denies visa to scholar of China’s 1989 Tiananmen crackdown](c58cebc8-1c88-4ba7-affe-1eb212990c2f.md) · *ft*
 - [Labour’s week of woes](455c5035-52e7-49bf-b052-314525a838fd.md) · *ft*
 - [Hostage families’ message to Netanyahu: ‘pay whatever the price’ to bring them home](2db17502-db8a-4ed1-a493-f4f44594475f.md) · *ft*
+- [Labour’s hard-won unity is fracturing over Gaza](b28e4584-2706-48da-affc-145f551f417b.md) · *ft*
 - [Investors’ Chronicle: Bytes Techonology, Reckitt Benckiser, ScS](5fec99fe-45eb-4ff2-9037-57e8fddefad6.md) · *technology*
 - [Directors’ Deals: Genel chief elevates stake](094dfd68-d7d8-4d39-9752-c78b442f9c9b.md) · *ft*
 - [Hamas leaders surprised by US ‘going into battle’](c494c04f-705d-4100-9a0d-574826e5fd67.md) · *ft*
 - [Big Oil bets big on extended life for fossil fuels](7788e961-1784-4044-8437-2e6c32ead570.md) · *markets*
 - [Rifts widen in Labour over Starmer stance on Israel-Hamas conflict](b2f25ad0-432d-4b07-8ce3-112cdb5c2ef5.md) · *ft*
 - [UK financial regulators face City backlash over diversity drive](1123b583-029d-441d-b985-895cea05a07b.md) · *markets*
+- [Democrat Dean Phillips launches long-shot bid for White House](b4732b7b-c681-4460-9d5f-195b2642da8f.md) · *ft*
 - [London mayor says Sunak plan for HS2 Euston leg ‘verging on fantasy’](3f043d86-e7ee-4bf1-87eb-0a8e5e2c263a.md) · *ft*
 - [Hershey: snack maker’s valuation slims on diet drug fears](3caaed96-bc3f-40cd-951d-411811d41238.md) · *lex*
 - [US pushes allies for more sanctions on Hamas](12af03f5-b2d9-4ad5-b0d5-5861dfc8af40.md) · *ft*
 - [Census data captures impact of Covid on England’s commuters](41ab1a66-c8fc-44b1-8cf6-3b916a97ec08.md) · *ft*
+- [Israeli forces fight through the night as ground operations in Gaza intensify](2723dc90-b3f3-407b-b111-08e350df284d.md) · *ft*
 - [How solid-state batteries could transform transport](f4353d2b-f941-475b-bc1d-a64475503ea6.md) · *technology*
 - [Trump shows his influence over Congress in election of Mike Johnson as Speaker](a014cd2d-afb2-46bd-b015-8d5afb8b7006.md) · *ft*
 - [Google paid $26.3bn for search default deals in 2021, executive testifies](f22f5085-0e8f-46eb-b1de-55550651459f.md) · *technology*

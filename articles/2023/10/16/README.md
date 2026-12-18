@@ -1,6 +1,6 @@
 # 2023-10-16
 
-209 articles · [October 2023](../README.md)
+216 articles · [October 2023](../README.md)
 
 - [Letter: Water industry headlines, an awkward balancing act](80a102b2-1edb-44e8-8a7b-7c4265dcd7ce.md) · *ft*
 - [Letter: Property investments leave insurers doubly exposed](9597c8ca-77b2-40a0-8330-8bd3df43a67a.md) · *ft*
@@ -20,11 +20,13 @@
 - [Bonus: Michael Lewis on FTX & Sam Bankman-Fried](c19e04de-3ac6-411c-ad60-a3cf90486aaf.md) · *markets*
 - [Israel prepares to invade Gaza](dc395403-c652-4055-9512-1913d95d78b3.md) · *ft*
 - [Have You Heard George’s Podcast? — still at the cutting edge of audio](88daa41e-18d1-436a-8470-ed507ee51230.md) · *ft*
+- [The Fall of the House of Usher review — Edgar Allan Poe gets a contemporary twist](c9cfe3d6-0c41-4336-a7b7-d417a3f38dd2.md) · *ft*
 - [‘I can’t just sit and do nothing’: Israeli society mobilises after Hamas attack](99380621-1d09-4520-b32e-4aad2dad4de4.md) · *ft*
 - [Meet 5K Records — the driving force behind a new blend of African and western music styles](c01380af-ab47-4476-834a-8f6cebb0231a.md) · *ft*
 - [Six years after Carillion, UK audit reform is still circling the drain](e93fa5ea-6dc9-4536-adda-79fbf4f67a0e.md) · *ft*
 - [Crown Estate grants Cornish Tin rights to explore for region’s gold](7aa56a50-866d-4729-8c8b-51e06f7d2509.md) · *markets*
 - [JC Flowers warns of systemic risk as insurers binge on private credit investments](e63357a9-d0fd-4747-8901-d640092b5658.md) · *markets*
+- [How much should you pay for your speakers?](d17c0087-561c-4348-8a9b-f197b8f34ebd.md) · *ft*
 - [Lego: can the brick behemoth rival Disney?](4e212970-273d-44b7-a004-10b0dd550d1c.md) · *ft*
 - [Five designers who traded fashion for art careers](50a94b1e-9b41-4f7c-8dde-c7946b4d03de.md) · *ft*
 - [Predictions that weight-loss drugs will dampen appetite hard to swallow for snacks makers](a6715596-eba5-43cd-a1cf-1efe929ed06b.md) · *ft*
@@ -55,6 +57,7 @@
 - [How von der Leyen exposed EU divisions on Israel-Hamas conflict](904810b1-c07f-417a-9c98-4a26031f865e.md) · *ft*
 - [Positive real yields sting safe stocks](78cf6bc1-2ba0-49a0-8210-cc461e70a295.md) · *unhedged* (markets, martin-wolf)
 - [Joe Biden to visit Israel as push to open Gaza crossing falters](3fa65622-f4ea-433c-8008-06743f4e7086.md) · *ft*
+- [Bonus: Michael Lewis on FTX & Sam Bankman-Fried](b92c80f5-247c-44e1-b350-fff6edd1acd8.md) · *ft*
 - [Qatar brokers deal to return Ukrainian children taken by Russia](4739c7d1-d43d-4ec5-909d-9559ded0c662.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](10c14d40-7b9a-4d1f-bc3a-37f30c05056b.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](3e337b63-2aae-4d23-9006-6c1d11725c7c.md) · *ft*
@@ -76,6 +79,7 @@
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](8163fc58-7b88-4248-916b-cc1d2aa817fa.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](8376c8bc-4ce4-433b-912c-337bf2ca66e6.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](8bef141f-5ede-4c34-ac8a-b7b2e76fc9c7.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](9ec6d7fe-e430-454d-9793-a2f19c626078.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](a90c78a2-5c2c-4139-b624-e26ec97d3005.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](b990788b-8db0-4fb0-9536-b045c0dbeb32.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](bbae1746-6828-4b42-954f-584e39c4312a.md) · *ft*
@@ -110,6 +114,7 @@
 - [US oil and gas finds warmer welcome in capital markets](424e8ff7-df22-4a59-89a1-f514711e3d5b.md) · *markets*
 - [France ready to accelerate spending cuts as it battles persistent deficits](eb7a0f6d-ab33-44d9-b789-4f6c5414a867.md) · *markets*
 - [A cynical transatlantic deal on steel](e05ba046-3041-49e4-911d-58c3157f681c.md) · *ft*
+- [Supporting Israel and protecting Palestinians are not contradictory policies](e0a6da0f-8a66-4154-8122-92f2b578febf.md) · *ft*
 - [Banks make bank on ‘Brokenstock’ IPO](326f629b-726e-4efa-91c7-408076069e9a.md) · *alphaville* (markets, equities)
 - [All the leaves are brown — is it climate change’s fault?](a4e65122-7185-4e4f-9e4b-bd2583b84455.md) · *ft*
 - [J&T Global Express: courier’s downsized Hong Kong listing sets the tone](20060d64-171f-4590-a7e7-37a6bdd7b2ec.md) · *markets* (equities, lex)
@@ -141,9 +146,11 @@
 - [Donald Trump ally Jim Jordan vies for votes in House Speaker bid](4c4bf189-c265-4f8d-8ff3-9cde6dae85d2.md) · *ft*
 - [The path to liberal democracy reopens in Poland](685747f0-dffd-4335-b1bc-83a9f8fbc87b.md) · *ft-view*
 - [Charles Schwab: the fog is lifting on deposit outflows but not on earnings](27881bd2-2fb2-45e4-8c44-f62194fbaa7f.md) · *lex*
+- [Binance stops accepting new UK customers after regulatory crackdown](aa636b3f-a4b6-4cda-afbf-72ca44c198a4.md) · *markets*
 - [FTX deputy says he confronted boss on missing customer billions](1a674907-6f7d-4efb-8a47-bc35e344d8a4.md) · *markets*
 - [Judge places gag order on Donald Trump in federal election case](704cec32-885f-4f0f-88e0-ec094679f222.md) · *ft*
 - [Criminals in England convicted of less serious offences will avoid prison](00818efc-d516-43b2-ba31-99560af4aa80.md) · *ft*
+- [Donald Trump says he will testify in London lawsuit over Russia dossier](dba069bc-792f-401f-b1eb-baf82a2d083f.md) · *ft*
 - [Joe Biden and Donald Trump leap ahead of presidential rivals in fundraising race](66e11729-0f36-4a39-8389-5613e11ba836.md) · *ft*
 - [Suspected Brussels gunman shot dead by police after killing 2](4f2438a2-e4b6-4030-aa99-f82cf129f312.md) · *ft*
 - [FirstFT: Joe Biden to visit Israel in show of solidarity](33e699fe-299b-4e89-af94-b5950eb0ceb0.md) · *markets*

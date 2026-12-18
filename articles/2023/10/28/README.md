@@ -1,6 +1,6 @@
 # 2023-10-28
 
-61 articles · [October 2023](../README.md)
+68 articles · [October 2023](../README.md)
 
 - [US urges Beijing to temper Iran’s response to Israel-Hamas war](badc81e7-e804-4de2-86f4-d737bb6744d7.md) · *ft*
 - [How Thai workers became integral to Israel’s economy](9ddbdee8-c566-47b1-b514-b3ad6c45f641.md) · *ft*
@@ -13,6 +13,7 @@
 - [Five great art exhibitions to travel for](e54a129e-49ea-4a61-b37a-30f367124bcf.md) · *ft*
 - [From Putin to Musk: the making of a modern-day oligarch](1da1da6b-9410-4ab5-a295-f3a9e48f9977.md) · *ft*
 - [Natalie Zemon Davis, pioneer of microhistory, 1928-2023](7a130861-36ea-4247-a3a9-8750335ba0db.md) · *ft*
+- [Joe Rogan’s CBDC fear is already here](31cbb97f-c3d3-4d1a-a365-e0c293c85f2b.md) · *markets*
 - [Electric vehicles: insurers balk at battery fires and write-offs](9a353ff6-ce86-4c53-b736-a1f24fdabe80.md) · *lex*
 - [Astronaut Chris Hadfield: ‘People assume I’m a thrill seeker’](d4571224-b7ec-4dd5-8714-155c42b84807.md) · *ft*
 - [Let animal spirits haunt your Halloween stories](a93c6cf8-a981-42cf-81e4-bd9a5a208314.md) · *ft*
@@ -20,7 +21,12 @@
 - [Overheard in the courtroom: all eyes on Sam Bankman-Fried](16a6397a-a1ec-4bb8-a582-b2dac5aa2722.md) · *ft*
 - [House museums #40: Kettle’s Yard](9099b43a-9269-4bee-bd2e-cfc191e86980.md) · *ft*
 - [Rugby World Cup’s push for growth](006b73a9-5eaa-4d2f-8b01-73a72175ce9a.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](14671a6c-f77c-4758-bd69-34c495aafbff.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](1554c373-971d-46fb-848a-23c2ec2f60b4.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](15ba1cd8-7654-443c-a639-1e7840724f3f.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](1613a179-824d-41c6-a0df-fb2370011ac9.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](3527edc2-135c-4301-888c-71c15c4df465.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](3cfe2a7c-6973-42f8-88df-a663da60c7cf.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](47fe9481-9ab6-473e-a3ef-aae8ff77145a.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](4833a693-ee3f-464f-a9ac-f1a46716b37f.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](52aa90b1-80aa-441d-ae13-6fa68dfcd13e.md) · *ft*
@@ -30,6 +36,7 @@
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](62c96efd-f7f9-43b3-8bef-706ae7785f77.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](8711164d-d29f-4ede-99ca-49dea5a78404.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](91c5088e-2ed6-4e0a-802b-676d96b58c06.md) · *ft*
+- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](945fe468-a2e6-4840-8385-923a8e591e75.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](95c74b7f-adbc-4a1a-a067-a1f871ad081e.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](9a93d252-9c49-43e0-8614-d22f3905b7d5.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](a385a4fd-b443-473b-b3a8-706b302e69a7.md) · *ft*

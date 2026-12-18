@@ -1,6 +1,6 @@
 # 2023-11-07
 
-105 articles · [November 2023](../README.md)
+142 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,568](cd2c72aa-88ee-46e9-b694-56100e3839ca.md) · *ft*
 - [Letter: Don’t judge ESG through the invest­ment lens](1350ffd0-4d55-49f9-8921-a63caf214c16.md) · *ft*
@@ -9,17 +9,22 @@
 - [PwC to cut up to 600 UK jobs as attrition rate plunges](cc77a4cc-389f-4cb4-9b35-9cc1b60c6035.md) · *ft*
 - [‘It’s called politics’: Donald Trump puts on a combative show in court testimony](19dad3e9-5255-4b1a-b14a-5585e417f535.md) · *ft*
 - [Falling pork prices threaten to push China back into deflation](058df2fe-ae7a-4be8-93c6-ca9cb46d3184.md) · *markets*
+- [Letter: Brus­sels and IMO are on board to hit net zero goals](62fe94db-f6c3-4248-ae80-d31e624287b6.md) · *ft*
 - [Letter: How char­it­ies boost spend­ing on good causes](e430f5a4-c431-4b19-8c39-d4ed51ac2fad.md) · *ft*
+- [WeWork files for bankruptcy amid office market downturn](775ec01c-1f57-4105-bbc2-b048865056f7.md) · *ft*
 - [Bumble: CEO departure is dating app’s latest rejection](e496dd36-890b-4ea3-af31-872b09fc0773.md) · *lex* (technology)
 - [US interest rates add to ‘silent debt crisis’ in developing countries](b8a9fd5d-868c-41c8-b03c-e9c0cc01aecd.md) · *markets*
 - [Investment Masterclass: Nick Train on the case for investing in UK shares](b2f11981-0bd9-4c57-a8e6-52872638af71.md) · *ft*
 - [Indonesia’s president pushes US over delayed $20bn funding for green transition](880e4c9c-89ec-4655-b37f-f6668b08c644.md) · *ft*
 - [Investment Masterclass: Nick Train on the case for investing in UK shares](11e0d011-f9b6-47c4-ac27-13bc3b653597.md) · *ft*
+- [Anti-Ukraine party gathers strength in Romania](31af3e55-97f7-4bc2-a4e6-89ed2c0c461e.md) · *ft*
 - [Will you marry me? (Warning: comes with a risk of social contagion)](e398a5a5-59ac-40ad-825c-fffd8c4c824f.md) · *ft*
 - [California hustles to attract foreign investors’ money](af1f7001-99a9-4c04-b62b-5841af2752da.md) · *ft*
+- [Is your scent in ‘beast mode’ yet?](45936599-4abd-48e3-be87-c951f8443bab.md) · *ft*
 - [LG branches out from TVs and dishwashers to launch AI-run ETF](bb4004e2-05bb-4d2e-836d-44581bd22fd3.md) · *markets* (technology)
 - [Biden’s flagship acts trigger subsidy wars](7e05161e-c773-486b-86b9-4b22c3779e0d.md) · *technology*
 - [Ohio’s rustbelt turns into a magnet for chip fabs](d07aa669-bf04-463c-9c79-90a41c23d6af.md) · *technology*
+- [How we compiled the 2023 FT-Nikkei Investing in America ranking](61014f7b-0507-4450-9d58-8fa992883c9a.md) · *ft*
 - [Houston takes top spot in FT-Nikkei rankings by moving beyond oil](8854bb17-938d-4dd5-88a8-c1605a4c5bce.md) · *markets*
 - [Shein’s US push complicated by its Chinese roots](bc97ac49-4717-4861-96b8-aa0881651a48.md) · *ft*
 - [The best US cities for foreign investment](8284a139-a190-4673-8f4b-b125ed7a393d.md) · *ft*
@@ -30,28 +35,35 @@
 - [Ask a Stylist: how to choose boots that suit your legs](f034afce-c9b8-4a36-8231-b88d85f151d6.md) · *ft*
 - [The £410bn investor ‘living with complexity’](8eaf60d6-60f3-4122-bb8a-0d729f7997ac.md) · *ft*
 - [Mary, or The Birth of Frankenstein — an electrifying gothic romance](8f4e23bc-bce5-476e-a63d-c19a586e1e2e.md) · *ft*
+- [China culls spend in response to US trade hostility](682f046a-525d-4535-b580-c8957940ec0d.md) · *ft*
 - [The best US cities for foreign investment](bc616ca8-d9c1-49ef-bcee-c30a704de8e4.md) · *ft*
 - [Indian digital ads surge in world’s fastest growing online economy](daf90c3c-bd4c-491a-9bf9-6f8c52114b4e.md) · *technology*
 - [America embraces Open Banking](e0203daa-1eca-46fd-a122-f6b4e5e29ec2.md) · *markets* (technology)
+- [Virtual and augmented reality accelerates from gaming to cars](1699c9c8-97d2-45ab-ad07-6871fe4834fe.md) · *technology*
 - [Chinese tech founder taken away by authorities](63a0923b-a98e-4433-bc3a-9091dca3dcc5.md) · *technology*
 - [Taylor Swift may hand out bigger bonuses than many banks this year](7dc4a2a8-9b5f-4b32-bf44-fb1e7a37b80e.md) · *alphaville*
 - [Why G7 ministers will struggle to find consensus on Israel-Hamas conflict](5f23cbbd-f5b1-49fb-a3a3-56a5054af6a6.md) · *ft*
 - [Australia returns to raising interest rates as inflation persists](60aa314b-b8e2-4299-ac0e-d212f6d1ae0b.md) · *ft*
 - [The next corporate debt crisis](defdecff-c3d6-4f55-be88-3e051918b6a0.md) · *unhedged* (markets)
+- [UBS posts first quarterly loss since 2017 on costs of Credit Suisse deal](49a30de7-5ed0-4595-bd53-86a06d1a6df8.md) · *ft*
 - [FTAV’s further reading](d428a20c-7ea7-47b5-ba93-154345a21d69.md) · *alphaville*
 - [UK house prices register first increase since March, says Halifax](968277a6-10a1-48e8-b012-e565d558073a.md) · *ft*
 - [UBS chair spars with private equity chiefs over risks of ‘shadow’ banking](acc692c8-011b-4580-834b-64d1b9612f94.md) · *markets*
 - [Israel plans ‘indefinite’ controls over Gaza, says Benjamin Netanyahu](bdd6b3c7-baae-4cc6-81e7-e6b42504d18d.md) · *ft*
+- [No appetite to boost university funding leaves sector wooing more overseas students](57fcb6b2-83ae-4149-9864-8f42116123a1.md) · *ft*
 - [The ‘faraway heaven’ at the heart of Polynesia](cfd16f66-d31a-4e5c-9070-9630587b0eaa.md) · *ft*
 - [Israel-Hamas war: 2-minute briefing, day 38](d969523e-4f92-4df5-95de-d056dcbbba7d.md) · *ft*
 - [The Revolutionary Temper — what drove the French to overthrow the monarchy?](9a386bb6-c1a9-4aeb-96b8-ff79052eb8ff.md) · *ft*
 - [Volodymyr Zelenskyy calls for discipline as cracks emerge in Kyiv’s unity](e6013794-f4dc-499b-8c84-ba5fa4121737.md) · *ft*
+- [It’s hot to be a Scot](6074b14f-279b-42eb-a3fe-55e374b868c6.md) · *ft*
 - [UK grocery inflation falls to single digits for first time in 16 months, data shows](9e750582-ef88-4f78-83e9-e32a235ce31e.md) · *ft*
 - [Saudi Aramco profits exceed expectations on back of buoyed oil price](afb21403-b680-488d-90bb-f2ae37c06bc0.md) · *markets*
 - [Revenue at Primark owner ABF boosted by inflation-driven higher prices](bf15cdea-9379-4c03-9536-a9ae3d057676.md) · *ft*
 - [Olaf Scholz hails Germany’s ‘historic’ clampdown on illegal immigration](8e0a26c3-db37-4386-be49-de65830225b7.md) · *ft*
+- [Should we believe what central bankers are saying?](7be22db9-b5cb-4655-bef8-95a07b42bdd6.md) · *martin-wolf*
 - [Global families urged to watch out for local risks](8e91b1bd-2b97-47b6-90ca-b9e24a894b37.md) · *ft*
 - [Asia’s universities attract the next generation wealthy](5fa25922-0c09-462a-9a9b-8a97185aba0e.md) · *ft*
+- [Wealthy defy deglobalisation to diversify into US assets](4251debb-5431-431c-bc8d-ce00083b2bfb.md) · *ft*
 - [UK gilts rally after official signals BoE is open to rate cuts in 2024](b90e6641-c48f-4e40-96b6-0f7b58bea0a7.md) · *markets*
 - [Pandora’s Box by Peter Biskind — is the golden age of TV at an end?](ea3308ca-8d62-4b66-9e40-5525a8f50408.md) · *ft*
 - [Short sell bans: Korea’s blunt market tool has a political aim](3bb300b4-023b-42e6-b904-7b2b59f27191.md) · *markets* (equities, lex)
@@ -65,6 +77,7 @@
 - [Iran’s interests are trumping the Palestinian tragedy](8a6bfaa8-0888-4b4b-a2cc-9e12e2e705ed.md) · *ft*
 - [Netflix is unlikely $70mn saviour of LA’s venerable Egyptian Theatre](930a53cf-b915-4a16-b259-9317e417d9c9.md) · *ft*
 - [Economic sanctions risk losing their bite as a US policy weapon](b54201be-f307-4171-bb99-b356537b1898.md) · *markets*
+- [Private equity fortunes diverge as KKR prospers while Carlyle cuts jobs](366dacfa-060e-47a1-909f-b46b0afe24d5.md) · *markets*
 - [A Trump win would change the world](4a14c19e-8285-4688-aa19-542023520798.md) · *martin-wolf*
 - [The thrills — and trials — of buying from overseas auctions](a1c9ebdf-2590-4c82-bcb2-095cdcb9f9c9.md) · *ft*
 - [UBS: bank seeks rich pickings amid intensifying competition](c59d7372-e140-4115-8a3f-634061bfac8c.md) · *lex*
@@ -72,13 +85,17 @@
 - [Western businesses flock back to Shanghai trade fair despite tensions](ca9b0b29-aaa6-4c2d-bc2b-36165ef64bb3.md) · *ft*
 - [Oil price gives up gains since start of Israel-Hamas war](e3c84540-e6d5-4ae9-a0be-a88bb9453838.md) · *markets*
 - [Post Office disclosure failures force delays on IT scandal inquiry](fb5a61dd-2bb3-49c7-80e0-3976f644a7a4.md) · *ft*
+- [Ceres Power/hydrogen: hype bubble needs plenty of time to reflate](4f3f21cd-0ebc-4033-a0c8-c9b434610344.md) · *lex*
 - [Turkey raises $2.5bn in first deal on dollar bond market since April](01e95aa9-ddee-410b-badf-0fec374dbde0.md) · *markets*
 - [Pension experts quiz absence of bill on chancellor’s investment reforms](e1d85a8f-38e8-4d8a-90fe-01f050743dda.md) · *markets*
 - [Rishi Sunak is harming the UK’s climate reputation](b03314ee-c412-4f4b-b22d-3aae31f493dd.md) · *ft-view*
 - [Tech groups fear new powers will allow UK to block encryption](b9f92f62-9895-4ff4-9e4a-659d217dc9af.md) · *technology*
+- [UK signs £4bn air defence deal with Poland](58485e8c-e872-40a9-9b2d-c692f3cf2cc2.md) · *ft*
 - [Boris Johnson fought against lockdown in autumn 2020, inquiry told](eba83c20-d4df-412b-aad4-2903c70c2c96.md) · *ft*
 - [Democratic wins in US state votes boost Joe Biden](8cfc7a1d-2afe-42f2-b72d-aa7a0933967f.md) · *ft*
 - [How the Fed might deal with a US default](d71673a2-ce56-40c5-a8c3-31384c2731f7.md) · *alphaville*
+- [Pub quiz showdown: Alphaville vs Unhedged](5c161d1a-2d71-485e-ad33-ee9128643e31.md) · *ft*
+- [China makes ‘opening play’ on methane policy ahead of UN climate summit](55cc7112-9076-4cce-b1cf-95d6d3e9bc60.md) · *ft*
 - [FirstFT: Democrats win key state and local elections](a46d3b67-766c-4a49-b94b-b48f78c691d4.md) · *ft*
 - [Why managers get ADHD wrong](07fdfe66-ef1d-4355-83b9-cb8729fcde8b.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](06e0e9ba-97cf-4840-ae3c-44aedc1e4898.md) · *ft*
@@ -87,16 +104,34 @@
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](1bff395e-2b39-4e13-9bad-0c4ce739cd6e.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](1cafc74c-984c-410e-b838-72a874c57885.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](25919ecf-2cae-4202-ae7a-22abc7c179c9.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](269c2b31-2b1b-4d0f-97a3-99e2afab6f89.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](26be8d36-0c60-4d9f-a051-bbcfc0679866.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](2b1eb47f-4502-4cc8-832c-921e439e9032.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](34c42564-64fc-47ac-983b-dd7e21c0a56f.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](385964aa-2b0b-4af8-a293-59d55c007974.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](46ad80ed-d8a6-4296-b83e-a13eea440499.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](4b36d32a-17a1-44e5-afe1-2c4d201963bf.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](4d535605-bade-4130-8b9c-64b883cc47e8.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](51fec31a-2c91-4b7e-bed9-d5a99b624fef.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](62e1b409-73e2-47e8-8c56-f4dba1adf16e.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](674076f0-0b98-483f-b08e-14c75c09c07e.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](7451fe17-7410-4e7f-bece-b58e9806e0af.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](796223fd-a7ac-491f-b135-d2d858666bae.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](79b60a16-fa8f-4965-9c59-eb5eeabac199.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](80087bb9-b3e9-47f1-859e-fdf02b8dcadc.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](8ae497c3-01d4-4338-90af-2d78ab56e627.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](911c29e9-2c58-4e51-ab6f-16e6bf31a655.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](9623b1c3-d957-4ebe-8115-5cadc4486b64.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](9be04d1d-f41d-4aba-b79b-17370d89863c.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](9ceb9c2f-8c06-460d-b8f6-7384880b4c9d.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](9f4e4011-277d-495f-b596-d11cf83b594e.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a24e2a2f-284d-4f08-8ee5-f9f15eebad0f.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a2537261-ff1e-488a-8009-5fbba698b7c5.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a2c653a2-96ec-46a4-867b-dcd4fc6193bb.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a37553f0-4694-416c-acef-a4fa279f2e32.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a71c6b08-8a50-4114-a821-b8e3bac8519d.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a7a3e461-d65d-422e-bd14-caceb73af2e8.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](a9645892-f9d1-4ce5-900c-c95836ced22f.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](acf7acce-a3a8-4cd9-9440-889171e98535.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](af6f8913-57ea-41c5-bb51-1abca3a60c23.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](bbeeee23-6456-4055-9cf4-844178d835ef.md) · *ft*
@@ -104,6 +139,8 @@
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](c9d76b1f-4f2a-4073-a6ff-48690db32302.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](d60e33b3-d929-4ba0-90f3-76795cb06ae0.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](da2f89af-0466-4418-9103-fad08b42eb82.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](e2f370a5-5943-4e14-8931-779a3617c889.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](f79c2871-b1bb-45ef-a7f5-5f1350f5d111.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](fc6b12cb-39e4-40fb-a922-3080440c830e.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](fe0f7ab0-0571-45d6-a715-cfee1f831bfc.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](fe24264f-5084-4b69-91d9-2b8f60755c7f.md) · *ft*

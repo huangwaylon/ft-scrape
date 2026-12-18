@@ -1,6 +1,6 @@
 # 2023-10-25
 
-159 articles · [October 2023](../README.md)
+171 articles · [October 2023](../README.md)
 
 - [Antarctic ice melt unavoidable, say climate scientists](35066f6f-3efa-4c1e-a585-3e0b669f014e.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](08f5d278-dbf3-4fe8-a867-56dabc93e87c.md) · *ft*
@@ -27,6 +27,7 @@
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](4d73cbea-492f-40e5-bca6-b5c8e607543b.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](550a3efd-3753-4c9a-926c-47782a93fe26.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](56b15e00-7d2f-4b80-a67b-b1aef25b0a4c.md) · *ft*
+- [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](6a494114-4812-4f2d-a653-8efb6ed7ebbf.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](6f1114d9-5c10-4124-8412-d61c0f004736.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](70e913a9-fb7b-4131-a1f8-e033727b8dcf.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](711d9d4a-2d07-45bf-b090-a939be966171.md) · *ft*
@@ -35,11 +36,15 @@
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](79df08c0-0b2d-41ec-92ed-05d91aab42b9.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](7bee16bd-2007-4275-960a-80065c963461.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](7e8d31e2-3194-4fdf-b379-60d4328cde20.md) · *ft*
+- [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](8ed6b62c-7643-42c2-bda3-ca8edd01e778.md) · *ft*
+- [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](98a131d9-a18d-4c7b-9744-ba157e57303c.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](9c7812cc-7e03-4923-8660-fcd1708ade8a.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](9cac8257-1890-4bd9-8a19-4f09ad0be248.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](a2426756-57c0-4a02-a889-1a63ff025c19.md) · *ft*
+- [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](a2f0bdf8-4df3-4510-9b92-a3ccbd2a65a1.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](a8f77fc4-1d03-49d2-9f7f-dd6b7cd97174.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](a9989e92-e542-427f-b712-b4ed0ac33d18.md) · *ft*
+- [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](b8ad4a03-7c7b-4a32-a4d5-62d2201a89cb.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](c02eae74-aa64-4a4c-8a13-a945ef702097.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](c16fb40f-b12d-4fd4-b1ab-e2288e315941.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](c6335f01-d691-45a3-9172-b884fcdd65b8.md) · *ft*
@@ -82,6 +87,7 @@
 - [The banker bonus cap was a bad idea](d55fe18c-0ea0-438c-9d4d-1776d0c03c6f.md) · *ft*
 - [Diversification: is 30 funds too many?](51d104aa-4908-4248-8770-7c850e3b7eb7.md) · *markets*
 - [How ETFs are bracing for the turbulence of El Niño](b51e648b-3b36-4227-8959-c6d8e9a94429.md) · *markets*
+- [Oil megadeals usher in an age of energy uncertainty](b44187e7-479e-4927-82e8-d60d294a6c45.md) · *markets*
 - [Who to turn to when the world is crumbling](4e984f7a-9cf5-4aaa-9290-db0d0999c8d2.md) · *ft*
 - [Ukrainian tycoon faces legal challenge over Warsaw delisting](d3424eca-be85-48b4-aafc-e1e2888270d0.md) · *markets*
 - [US moves to deter Iran ahead of Israel’s invasion of Gaza](ea659a52-aead-4b92-aefd-523bcfe0e4e2.md) · *ft*
@@ -125,13 +131,18 @@
 - [The Confessions, National Theatre review — a tough, moving portrait of a woman’s life](a9eb9899-913f-481a-803c-c36a03f61ab8.md) · *ft*
 - [UK stocks: the discount that disappears on closer inspection](de4a48c4-c16f-44dd-8cb1-3cbc94165ef9.md) · *markets* (equities, lex)
 - [Surging UK premiums for electric vehicle insurance pose risk to widespread adoption](0b4e4deb-10ec-4127-a563-f7791ad16527.md) · *ft*
+- [German regulator to ease draconian growth cap on bank N26](74347b5c-a8cf-421c-b7b4-b51b026ef44e.md) · *markets*
 - [Sam Bankman-Fried plans to take witness stand in his own defence](497a98ca-6532-49b3-8933-86c5f1c48360.md) · *markets*
 - [Jeremy Hunt admits UK government must ‘learn’ from HS2 decision](090da37c-4d5b-461b-bb73-e7ac1d3bfea4.md) · *ft*
 - [Germany to tighten immigration rules amid rising support for far-right](2e2f458a-366b-44d4-9c1e-557d5b146f24.md) · *ft*
+- [‘People move to Harlem and stay in Harlem’](8ee298f7-d15a-4858-a9af-03761a5028e5.md) · *ft*
+- [Can Rishi Sunak’s towns fund arrest decades of decline?](68a93023-8bd8-4d50-af2b-0cf021833536.md) · *ft*
 - [The big men’s bag guide](7be2483e-6525-4f26-9402-d18118d673ef.md) · *ft*
+- [Thawing the ‘frozen middle’ at work](7fdb149f-8750-4cfd-9162-0385edb2b1cc.md) · *ft*
 - [Payments/Worldline: rough reckoning for sector suffering a tale fail](bf76a482-fd8d-49c0-8c97-5f1a0bd294a4.md) · *markets* (lex, technology)
 - [Network Rail not consulted before plan to move £36bn to HS2 replacements](7e8b0645-aae8-457c-8735-2cb11a0ebcab.md) · *ft*
 - [Donald Trump ally Mike Johnson elected US House Speaker after weeks of gridlock](1744b79e-f137-4f81-bdba-f3f2bd5b04f3.md) · *ft*
+- [US ally Colombia swings towards China](992ab6e5-38bf-42db-ac2d-fdc1c849968a.md) · *ft*
 - [Athens’ tourist trade is a growing headache for residents](d78b4df4-6fa9-40ce-b4c4-7d6e050d0cbf.md) · *ft*
 - [Turkish stocks tumble after Erdoğan steps up Israel criticism](807046d6-06b2-433d-87cb-d595dd3866e5.md) · *markets* (equities)
 - [Ex-NatWest CEO breached data laws during Nigel Farage account scandal](1f72a9f6-864f-4add-ba93-148e34a27e8a.md) · *ft*
@@ -139,6 +150,7 @@
 - [UBS extends $9bn credit line to former Qatar prime minister](2cb558e7-9e30-4c19-af25-e50cb2c3d50d.md) · *ft*
 - [Muslim Labour MPs urge Keir Starmer to back Gaza ceasefire](70cfbbd0-b9b8-473d-8ab7-7f00a4a50b5c.md) · *ft*
 - [Argentina’s centre-right candidate backs radical Javier Milei for president](9bd45360-0079-416d-8cfb-6ec725917a5c.md) · *ft*
+- [Bank results highlight boost from higher interest rates](9e9ca85b-c7f9-4a9f-a861-111d9aa13d58.md) · *martin-wolf*
 - [CME: future proofing in the age of uncertainty](e5dbf628-a3bb-4b08-b46d-9fa30e362334.md) · *lex*
 - [Turbulent times for the US Treasury market](95daca7f-a488-4b5d-a588-5eda7d744613.md) · *markets* (ft-view)
 - [Bill Ackman makes $200mn from bet against US Treasuries](0a7973db-0fd0-4afb-a5b8-322aafbb5d1f.md) · *markets*

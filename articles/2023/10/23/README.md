@@ -1,6 +1,6 @@
 # 2023-10-23
 
-185 articles · [October 2023](../README.md)
+193 articles · [October 2023](../README.md)
 
 - [Toyota nears mass production of solid-state batteries](6224f235-568c-4e2f-8247-e7dacf0ef20c.md) · *ft*
 - [Letter: Farcical yet fascinating](6943cc14-cfde-48d8-ba19-5895a273b8d4.md) · *ft*
@@ -138,6 +138,7 @@
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](07bd764d-dfe5-4290-8644-a9785ee82c1a.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](08539446-030f-4bc6-a586-5dd59d369e05.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](093f921f-5c15-41e9-b996-d78315875b29.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](115617bc-0ac6-4bed-9559-0c92f85536a1.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](1d795f22-4966-4b34-8ac3-0989e84b4afe.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](22c6eec9-321b-44a7-8a1e-0f369a0aacbd.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](22e7d8c9-5b1c-4467-bbb0-5e5f7c983aa3.md) · *ft*
@@ -168,15 +169,22 @@
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](893c2bd0-104a-4fde-9437-55ba9670470d.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](8cb5bd3f-01f3-42d6-9578-9a9ea8808ef5.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](944eef6e-30c7-4539-87b9-c935b8034c86.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](9d09bfee-5026-4aa3-9b6c-165a23324f80.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](a5748965-c99a-48dd-92ca-6fd0685edd6a.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](b0a806db-dbc2-4b89-88ab-70143dda693a.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](b13cc578-0f4e-49f4-9bb2-36625ab35b38.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](bb1e1e20-c437-43aa-8683-84888cdcc602.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](bd8a114f-8025-4b07-b416-795000368f00.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](c30f305f-acfb-4279-bb65-16ef9f11b4e6.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](c518ea70-45e3-4256-996b-61e1547fdd7e.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](d1293ec8-12d7-424d-bfc7-39a1df7bc4f6.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](d608e385-21bb-4bc7-a69d-a1e19b172622.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](d6257a17-f64e-4708-9e2b-3acd4fef8ddc.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](e2f78802-f83d-4c77-badc-d48fd532e963.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](e87cad79-4b97-437d-bc63-80ad89479a4f.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](eba0c2f9-658f-49b9-812f-ca0483b94bc9.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](eca65b47-7658-49dc-a492-067a44cb7d11.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](ed8ac224-6543-413f-af04-04a162b94750.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](efda4cbf-7d29-4f57-affe-96d291fd2d74.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](fd37874f-f63e-4979-b2fd-a1d073df8b03.md) · *ft*
 - [FT Crossword: Number 17,556](17d968f5-fe17-41aa-96b3-c230cfbdab3b.md) · *ft*

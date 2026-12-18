@@ -1,8 +1,48 @@
 # 2023-11-27
 
-4 articles · [November 2023](../README.md)
+44 articles · [November 2023](../README.md)
 
+- [FT Crossword: Number 17,585](a0b54bf2-5c40-42bb-8674-0d498cad8981.md) · *ft*
+- [Letter: Rest assured, parcels are controlled for illicit goods](dccfb50c-4882-4b09-827c-d11fe644de8d.md) · *ft*
+- [Economics class podcast: Autumn Statement Reaction](2f336723-ceb8-4985-b1f9-4f5ed1f63eed.md) · *ft*
+- [Mining tycoons battle over lithium’s ‘corridor of power’ in Australia](ce18cc79-b501-440e-a12a-1473fd85d88e.md) · *markets*
+- [Letter: FTX and Patisserie Valerie — the contrasts are striking](87cce68c-3c6b-40ed-8483-28221b816bab.md) · *ft*
+- [Letter: Is it time to apply the brakes in the autonomous vehicle race?](d1961861-e52a-4e55-bddf-806da32f4e1b.md) · *ft*
+- [COP28: Climate summit tries to kick fossil fuel habit](e992688f-9766-44fb-934d-75e0743068b9.md) · *ft*
+- [Santander chair Ana Botín welcomes UK banker bonus cap removal](fdf24aa0-a5f9-43a9-bac8-ba48be5fa03e.md) · *ft*
+- [London’s next reform? Doing away with shareholder rebellions](cb2dcbd1-f706-4789-a476-04053a321611.md) · *ft*
+- [Ukraine’s long war — and how to win it](822e4e21-a631-496e-accd-1c9d6288573c.md) · *ft*
+- [Cary Grant bio-series Archie depicts an anxious, unhappy man — review](c9b53921-ec06-4401-91a3-a1c1b1acc4cf.md) · *ft*
+- [Five ways to connect to your pets](52eed411-c48f-400f-b0b6-7879ed4a0712.md) · *technology*
+- [Rating year-ahead reports on their stock picture choices (updated)](3cdeb8ae-1174-400e-a36d-1a00508a47fa.md) · *alphaville*
 - [How much FDI is China actually attracting?](47fc5fc5-0606-465e-bb37-61da1f67cabb.md) · *alphaville*
+- [Grandaddy cool – are you wearing a shawl-neck yet?](fb9a685d-4b59-44a5-8d47-95b189c91442.md) · *ft*
+- [The best waterproof men’s boots for town and country](0b9ad8b1-b820-4dd2-a674-1cd86f0f4931.md) · *ft*
 - […and the winner is](6a014a49-fa53-43a0-b85a-71aa02f66e6a.md) · *alphaville*
+- [Finance sector seeks to plug impact investing gap with new ‘taskforce’](d05d219a-5deb-4b4b-a52a-1523b346cf73.md) · *markets*
+- [Commercial vessel and US destroyer attacked off Yemen, says US military](0d3bda63-c378-477e-bac4-824945812bf6.md) · *ft*
+- [Geert Wilders’ coalition negotiator steps down over alleged fraud](1f8261e6-014c-440f-a2c1-e06657db8b5d.md) · *ft*
+- [The Dante Project, Royal Ballet review — soloists shine brightly in infernal revival](eb2fd3b7-8ef6-403e-a118-4d88db28eb14.md) · *ft*
 - [We should all be ‘very disappointed’ and ‘deeply concerned’ about Zambia’s debt predicament](e5a25420-5ea3-4518-9477-084567d275ca.md) · *alphaville*
+- [Rightmove: CoStar constitutes incoming competitor for incumbent](01bbd7f3-b025-4f8d-baee-933408ea9f7b.md) · *lex*
+- [ADP/green travel: French regulators move de Gaulle posts](249465a6-3deb-47c0-82e2-50c0de7e3b0f.md) · *lex*
+- [European property group Signa held rescue talks with Elliott](1fb9a998-0285-4115-95fe-040addf23170.md) · *ft*
+- [Ecuador arrests alleged leader of powerful Los Lobos drug gang](f160842c-8be8-415f-ab1e-6e2a40e3725d.md) · *ft*
+- [ECB to discuss earlier end to bond purchases, says Christine Lagarde](d7e98c98-51ef-4a0f-a27c-f08a7f6374a7.md) · *markets*
+- [Metro Bank wins shareholder support for £925mn refinancing deal](28a3ef0a-8f37-45d3-8bb0-2def0e20f30d.md) · *ft*
 - [Germany’s overzealous debt brake](1191ca59-778d-4db5-8ca9-e73b01e539e0.md) · *ft-view*
+- [Corporate debt: high rates put alarming pressure on coverage](fafa85be-0081-4b65-9dc8-fcac3799c2aa.md) · *markets* (lex)
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](0011f5f1-93ba-4c50-bbb9-91677767f55d.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](0c270898-5452-4869-9ae9-d71e7f090b5d.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](1383d082-b7be-4379-b4ff-b20f70965654.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](1d377bb0-1917-4324-bc2c-beea41d85221.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](21bb61d8-806a-4568-8a7c-01b01b7afed7.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](25fcabb4-4608-42af-8e8a-6a27b30ee35c.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](37a3bcad-8503-48e0-9451-246185737bab.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](3abf85d4-3877-46a9-af60-6ce6b19e034e.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](64d6fb44-5f9d-437b-9273-8b26ad7a9bf8.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](6921eb63-b158-4aa7-8f1b-6f2dbdcf3803.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](6aab79eb-073c-47b3-9c23-9112b951d17e.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](b5a85699-9e1e-45d6-8c9a-100fea9df805.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](e30ebdca-6422-4230-94c5-9972f7120d4c.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](fccf7ccf-6b79-4cf3-a3c5-4d56f102998e.md) · *ft*

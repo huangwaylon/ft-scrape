@@ -1,6 +1,6 @@
 # 2023-11-01
 
-130 articles · [November 2023](../README.md)
+152 articles · [November 2023](../README.md)
 
 - [Letter: ‘Aber­ra­tion’ is the wrong word, it was Hamas policy](25393f46-22a9-4d10-bb3b-6691d13c8f26.md) · *ft*
 - [FT Crossword: Number 17,563](eca8d0c2-d405-4065-92b1-5358b4ab673e.md) · *ft*
@@ -18,11 +18,13 @@
 - [Is rule by WhatsApp sending wrong message on transparency?](5b91aaf2-0909-4255-bd5a-777a90632324.md) · *technology*
 - [Big Oil’s big bet](e022ddb0-77af-43c9-9d1a-cd4983c64384.md) · *markets*
 - [Governments dip into AI regulation](b87ae22c-8437-469b-862a-6d82983f29b9.md) · *technology*
+- [Big Oil’s big bet](425183d3-8b75-41b2-8716-68d32c3a9b4c.md) · *ft*
 - [Letter: Swiss franc appre­ci­ation is not end­ing any time soon](53bafad2-8141-4b7a-9e87-c18f58f9d73b.md) · *ft*
 - [Letter: Why we crunch the World Bank’s fossil fuel num­bers](903a41e0-ea97-4bc8-883e-6ce0ce02b5a3.md) · *ft*
 - [Is state intervention needed for cyber insurance?](e5fa921b-8929-442b-8ab5-261229d0802d.md) · *technology*
 - [Egypt-Hamas talks stalled on Gaza evacuation of foreign nationals](904cc170-c8a3-4f32-94d9-658b8f1b849e.md) · *ft*
 - [How older women defy evolutionary logic](c5c005cd-2390-4b29-9839-3f7da1531806.md) · *ft*
+- [Private investment firm files to launch its first ETFs](3885a027-6d9a-47f6-847b-54552e9b46b8.md) · *markets*
 - [Private equity: higher rates start to pummel dealmakers](8b4a5df6-7f6d-480f-8d20-55793854c37e.md) · *markets*
 - [Can I do a finance PhD without a relevant degree?](096c4e05-686b-4248-a5dd-148e96f22630.md) · *ft*
 - [Chinese AI scientists call for stronger regulation ahead of landmark summit](c7f8b6dc-e742-4094-9ee7-3178dd4b597f.md) · *technology*
@@ -34,12 +36,18 @@
 - [Energy companies turn to Ukraine to store gas as EU nears capacity](5eff4d8e-40f3-4408-8c0a-f26f2c5dbc9b.md) · *markets*
 - [Koffi & Diabaté’s radical vision for Africa](fad06acd-df91-422b-b994-db2cad9f68b7.md) · *ft*
 - [The private equity reckoning has begun](4aa844b1-1334-4ad2-a6e3-e6407f8544f5.md) · *markets*
+- [Why the US *should* care about sovereign creditor lawsuits](57a2fa5b-bc68-4049-992c-e5920fce4a34.md) · *alphaville* (markets)
+- [Future of fossil fuels leaves nations at odds ahead of UN climate summit](6428fe5a-33ef-4094-8859-227bed4b545d.md) · *markets*
 - [FTAV’s further reading](8d64bf2d-ea25-4559-8b8e-491680ad7501.md) · *alphaville*
 - [Japan is changing, slowly](9f77194e-2b9c-482d-843d-72176ee852a7.md) · *unhedged*
 - [Moutai shares jump after Chinese liquor maker raises prices](b0e123c3-74a4-4d30-bfc0-1080250aa693.md) · *ft*
+- [Can I get compensation for my defunct solar panels?](3d36d6c4-dd50-4d41-9b3a-f94f7c52adc1.md) · *ft*
+- [Egypt allows first evacuee departures from Gaza](1bca1319-bbba-4b7c-9495-a089b07e3261.md) · *ft*
+- [GSK raises annual profit forecasts after strong vaccine sales](4cfdfef4-5d24-4ec4-b6b0-ea6d2aa5d249.md) · *ft*
 - [UK house prices rise unexpectedly on scarcity of supply, says Nationwide](2ffc41f3-5192-4596-a540-7ed42c256e51.md) · *ft*
 - [A Day in the Life of Abed Salama — a story of Palestinian pain](7007612c-913b-40ce-a627-7df614948787.md) · *ft*
 - [Ørsted shares tumble after company ditches two US wind projects](a793455a-5ab9-4057-bc87-590291cb59ef.md) · *ft*
+- [US Federal Reserve holds interest rates at 22-year high](5b01c471-6289-41a0-9044-97b6df48b507.md) · *ft*
 - [Toyota profits double on strong sales and weakening yen](a61bf5e7-1756-4f3a-9ca6-3b0cc480269b.md) · *ft*
 - [Keir Starmer’s gamble appears to be working](05bd2bd8-bdfb-4ea7-b629-7d247fc736ad.md) · *ft*
 - [Aston Martin cuts sales forecast after production delays](3c6bfaa3-4e95-48ce-a1f9-646e0acebdf3.md) · *ft*
@@ -57,6 +65,7 @@
 - [Artist Daniel Richter: ‘I feel like I’m in the bakery and throwing cake around’](cc136fde-84d0-44a0-978d-81063a163492.md) · *ft*
 - [Microsoft pioneers use of generative AI in software — at a price](81db7c36-f9ae-496b-9dd4-971aefe6f9a9.md) · *technology*
 - [The Lex Newsletter: UK’s battered wind energy sector will renew itself](833fd1f5-6b2f-4987-890a-19b4bc66b309.md) · *markets* (lex)
+- [Private equity’s plan to stop Labour closing its treasured tax loophole](3c8ffa67-4d09-4e53-a7ea-a46cb7b47d38.md) · *markets*
 - [Tata Steel pulls announcement on 3,000 job cuts at Welsh factory](4de98898-bd9d-4194-89e2-51459bfdca1c.md) · *markets*
 - [The new hotel opening up Iceland’s wild interior — in winter](e3043638-a671-431e-a682-19f806e9edd7.md) · *ft*
 - [US demands climate data as insurers make cover unaffordable](6682aaed-ea7a-489a-9acc-8eca73b64451.md) · *ft*
@@ -69,8 +78,11 @@
 - [The BoJ is, or isn’t, playing a blinder](df9f7ec9-273f-4162-bd00-5ca27e0ada80.md) · *alphaville* (markets)
 - [Why women are at the sharp end of the rental crisis](9ba4dfb8-4f93-4ef4-a1bd-b24744b58bdd.md) · *ft*
 - [UK banks: term funding stop will ricochet harder than bouncebacks](f68e0cf9-b1b7-4253-bd8b-7e70fc770789.md) · *lex*
+- [South Africa’s Treasury warns state finances face $3bn shortfall](f9a47d54-518b-443d-908e-515cfb3a4ce1.md) · *ft*
 - [Kenneth Branagh’s King Lear has intelligence but lacks emotional depth](bc538c76-905f-488e-b3a9-49d266abb068.md) · *ft*
+- [Ørsted: ill wind blows no good for developer that bungled estimates](1e2dac1f-69af-4443-ae39-97127375d1b3.md) · *lex*
 - [Sam Bankman-Fried’s lawyers make final appeal for acquittal in FTX trial](ffa0ea84-d829-4919-8feb-7c37636d9f43.md) · *markets*
+- [Hot property: five homes for sale in Washington, DC](4d7cb937-05af-4555-b15f-b074579aed9d.md) · *ft*
 - [CVC Capital Partners postpones plans for Amsterdam listing](afd43484-8151-4ab5-8297-663037af571d.md) · *markets*
 - [Hunterbrook: headline earnings will come with conflicts of interest](3c861c6c-87be-459d-b62f-b44bf2d750ac.md) · *lex*
 - [ArcelorMittal obtains €140mn freezing order against Gupta’s Liberty House](dded065e-948d-49f2-9fdd-04f05e29c666.md) · *ft*
@@ -86,6 +98,7 @@
 - [Three cheers for supply and demand](a50abfe2-4f75-483b-9cca-79a2f8adea10.md) · *alphaville* (markets)
 - [Labour dissent on Israel-Gaza grows as latest shadow minister calls for ceasefire](6f6bf22c-154c-49e0-b9c0-1366b85d9f9d.md) · *ft*
 - [US upstages Rishi Sunak with AI regulation plan](364394b5-e945-465a-9ed1-ad28a1d1f49c.md) · *technology*
+- [Taiwan’s presidential rivals seek a deal in bid for power](3a6978d7-0367-4801-9c9d-2319186aa6aa.md) · *ft*
 - [FirstFT: Israel army at ‘gates of Gaza city’](4d3d9e6d-c3bb-43c9-af2a-d1d1bb0ee745.md) · *ft*
 - [Donald Trump Jr distances himself from Trump Organization’s financial statements](b98b325f-21a9-42c0-abce-18e291445211.md) · *ft*
 - [Ex-Goldman banker sentenced to 3 years for insider trading with squash partner](2cd2cb84-fac0-4d1a-99c8-45b9ce7c4f50.md) · *markets*
@@ -99,6 +112,8 @@
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](17d73b1a-8d7f-41db-b14a-63c9ef2ef26f.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](2a7bcdc8-1f3b-4fc6-8da5-d5b01f0718f8.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](2affc512-aae7-4c87-98df-a40402729054.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](2e395d6c-10a7-4095-b6e8-2626ae5a470b.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](3590d08a-6238-4e1e-a773-b32f1f6d8f76.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](36c530a2-07e1-4f8f-a8d3-255867603d16.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](3bd72eab-0b21-4b5d-ad06-96f751608631.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](3d276cbe-e12a-4f33-9b4a-51a55b191a61.md) · *ft*
@@ -106,11 +121,17 @@
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](4ad5794f-bdc3-4b6a-857e-2823fe63c346.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](4b4fd048-854e-4afe-943d-0dfa91a624e1.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](4b709cb7-b166-4c46-a390-c9aa0c9f6df9.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](51ae32cf-014b-4914-b23f-83c9118e76bc.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](580b1ef4-3df6-4a84-a555-fa4f8981e86b.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](5c507934-3e60-4f1b-90ff-7cd209f7130b.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](5db77349-8e00-4cdb-956c-46a130b13c8e.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](5e331c64-de05-4607-b19b-a9f5c1fc382f.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](6606f6be-a108-47c1-bf88-0a2f0dde8c29.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](6b49b991-d62f-4856-a4fc-419fe011e9fb.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](6baf683e-8ef6-4481-8505-3f473881a08b.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](6f545917-2547-4104-a788-9968f8031ea2.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](7bb7aae6-97d3-43eb-8846-78deb916b4ae.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](7c147df0-4636-44fb-81c4-760e27512626.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](7d21bd02-c6b3-4dc5-814c-c1d340d1ff43.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](82534936-5658-41a0-935a-12572c9bec13.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](8347936c-f139-4f92-941f-72638dc026f1.md) · *ft*
@@ -118,6 +139,7 @@
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9bf7caaa-e77d-4b2f-8016-0092b7b73641.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9f76a668-c7d5-4526-8e4f-d69255a9b30d.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](a0e71705-6bbe-4f20-865f-83d9a354c6c4.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](a5f721b8-d627-4e43-9998-77262ef36c10.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](abf011dc-8410-429c-ad5f-1fd60ceb3f7b.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](b8187341-d5b2-4249-bf50-479785f44021.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](c37cd14f-d775-4145-95a1-c0d3ede83333.md) · *ft*

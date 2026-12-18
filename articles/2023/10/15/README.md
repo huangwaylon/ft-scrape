@@ -1,6 +1,6 @@
 # 2023-10-15
 
-120 articles · [October 2023](../README.md)
+121 articles · [October 2023](../README.md)
 
 - [Law firm Wilson Sonsini explores Singapore office as China dealmaking slows](845a158d-b86c-4a39-9907-451d67dfdc19.md) · *ft*
 - [Polish ex-PM Donald Tusk on track to return to power](a4447b80-da74-408b-8cdd-7bbec90613e6.md) · *ft*
@@ -107,6 +107,7 @@
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](9da9903f-d883-4062-aac6-7cb7e549a289.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](9e0eae88-fd56-464b-8471-6939e512d789.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](a1af5e36-df3f-4cec-8eaa-664b303a9b53.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](a41739a5-555e-4c2e-a42e-7a80a8a73170.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](af5e12a9-7363-441a-8ffa-7cb38009a6c3.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](b718e477-eba7-45ce-88af-b48368409411.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](cea155a2-3b87-4043-b7a2-adfadab98d3e.md) · *ft*

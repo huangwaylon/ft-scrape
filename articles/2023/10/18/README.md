@@ -1,6 +1,6 @@
 # 2023-10-18
 
-193 articles · [October 2023](../README.md)
+195 articles · [October 2023](../README.md)
 
 - [Carrefour and Chinese conglomerate Suning in legal battle over China stores](0f972cc2-9c8e-4146-b636-6485f84ed8fc.md) · *ft*
 - [What’s the point of meetings?](e97a13bb-c542-4a57-9282-62b043b6d5ee.md) · *ft*
@@ -161,6 +161,7 @@
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](281be0bb-4f3f-4b3e-bf35-bb28852d64e9.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](3467bb9d-b012-420e-b628-1ee3e3e18ffb.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](48a463a2-6cac-4208-97a3-1f850cc51ab7.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](4916509e-46a8-4c19-96e1-610855c8a661.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](4c11bf53-5063-4b57-a1f9-9101d5786211.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](4c6b56aa-d52f-43cd-ac2c-06cb396d9ba5.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](4f39abdb-2625-4567-9309-86f07f2bb217.md) · *ft*
@@ -174,6 +175,7 @@
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](a136876e-e2aa-4231-8a46-e75135807aeb.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](a148f0ad-62f8-4d21-9684-76e7b584eaab.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](a8b3b277-c2e3-4818-b59b-1a031f133c35.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](a9cbc443-d8dd-4edb-af08-a301167866c8.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](acd02250-b15e-4118-ae57-60ff7a5a03f8.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](c646be1c-e40f-4fbb-afa0-ff9dd5155e25.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](c982eaec-4558-4574-828d-bfcbe66c9f8b.md) · *ft*

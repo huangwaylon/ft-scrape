@@ -1,6 +1,6 @@
 # December 2023
 
-51 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
+333 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -20,13 +20,14 @@
 | [2023-12-10](10/) | 2 |
 | [2023-12-09](09/) | 1 |
 | [2023-12-08](08/) | 1 |
-| [2023-12-07](07/) | 1 |
-| [2023-12-06](06/) | 3 |
-| [2023-12-05](05/) | 1 |
-| [2023-12-04](04/) | 4 |
-| [2023-12-03](03/) | 1 |
-| [2023-12-01](01/) | 4 |
+| [2023-12-07](07/) | 20 |
+| [2023-12-06](06/) | 41 |
+| [2023-12-05](05/) | 81 |
+| [2023-12-04](04/) | 42 |
+| [2023-12-03](03/) | 44 |
+| [2023-12-02](02/) | 2 |
+| [2023-12-01](01/) | 66 |
 
-**By section** (an article can be in several): lex 21 · equities 11 · alphaville 11 · ft-view 4 · unhedged 3 · gillian-tett 1
+**By section** (an article can be in several): (none) 221 · markets 34 · lex 25 · alphaville 19 · technology 18 · equities 16 · ft-view 7 · unhedged 4 · gillian-tett 2
 
-**By source**: listing 51
+**By source**: sweep 282 · listing 51

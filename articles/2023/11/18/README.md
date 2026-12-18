@@ -1,11 +1,18 @@
 # 2023-11-18
 
-25 articles · [November 2023](../README.md)
+37 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,578](b99c0ea7-332a-4823-8720-3666a1198b7b.md) · *ft*
+- [Liberia’s George Weah concedes defeat after tight vote](e22a7b0c-91f2-4a34-8139-a1049c52362a.md) · *ft*
+- [Apple and Disney join advertiser exodus from Elon Musk’s X](5fa23da3-d6f8-43ec-9156-4744ec4415b4.md) · *technology*
+- [Short seller Jim Chanos to close his main hedge funds](68d3a4cc-322e-421d-99d9-6657b21f7044.md) · *markets* (equities)
 - [Life and Art: Nathan Fielder and ‘The Curse’](db035ed7-33fe-4dcb-a923-54cd68446e40.md) · *ft*
+- [House museums #43: Tenement Museum](accd9c21-687f-42ee-a1b8-ec663ac6ba0a.md) · *ft*
 - [Karel Schwarzenberg, Czech diplomat, 1937-2023](30ae490c-9cef-40ef-8e6d-16c3d15a8c6f.md) · *ft*
+- [Can you keep a secret? Try, it’s good for you](c1f9561f-57ed-4c82-a5f8-7576ed754ee9.md) · *technology*
 - [Overheard in the newsroom: China in the spotlight](0142dd93-92e2-44c3-8c60-443c012c4e39.md) · *ft*
+- [Best books of 2023 — Poetry](02818048-6e26-4b96-8a35-88caa013b46e.md) · *ft*
+- [Dishoom’s Shamil Thakrar: ‘It was seen as a backward step, opening a curry house’](a3deab15-4689-4199-b88b-2de3cc2cfbb3.md) · *ft*
 - [The weather forecast may show AI storms ahead](332d1c05-e3ef-4bb2-8e7b-53f0222239d5.md) · *technology*
 - [Where surfers saved the waves](18710273-6129-4ffc-9e83-03d57f11f375.md) · *ft*
 - [David Cameron: a return from the political wilderness](58c492ee-8e40-4f04-8ff4-1e67ae1fbff3.md) · *ft*
@@ -16,12 +23,17 @@
 - [Mat Collishaw, Kew Gardens — nature’s unstable beauty; man’s destructive ingenuity](7f2d7ffd-6a9e-48db-8c8e-eb4f33718ae1.md) · *ft*
 - [Best books of 2023 — Architecture & Design](cd4735b3-11a5-49de-afcc-0e03cea79ad3.md) · *ft*
 - [Best books of 2023: FT critics’ picks](f3be8730-e55b-4593-91b3-4feac7216159.md) · *gillian-tett*
+- [Junior analyst’s lawsuit against top bank puts Wall Street hours on trial](4f8bf8ed-48aa-4e55-8396-34f2ff887c6c.md) · *ft*
+- [Jancis Robinson answers your festive wine questions](d06eae24-7e91-4278-a49c-42e0d8279992.md) · *ft*
 - [Twelve chandeliers of Christmas: artists and glassmakers light up Venice](ed2a6815-eef1-4c2c-aeb7-b108460221a6.md) · *ft*
 - [F1’s big Las Vegas gamble](a5c77183-badd-4e51-b6b4-8b8b01687181.md) · *ft*
 - [Hundreds of patients flee Gaza’s al-Shifa hospital](b4e60c08-3d70-436f-a4d9-f7912dbb60ed.md) · *ft*
 - [Best books of 2023 — Young adult](be70678f-a533-4579-8020-9f0fd2d3c17d.md) · *ft*
 - [Europe trudges ahead with beefing up its security and defence order](b55aaf3d-9f10-4fb4-8879-bb4497986d07.md) · *ft*
+- [AS Byatt, novelist, 1936-2023](63b88fe3-40c6-41b6-aeed-1c06962326e7.md) · *ft*
+- [Paris quayside booksellers dig in for Olympics battle](7e7b8925-9fcd-402e-8d7e-026d4d2df200.md) · *ft*
 - [Chinese-funded lawsuits fuel backlash against litigation financiers](d6b1690e-2eda-4e10-8d98-915a382bd2ac.md) · *technology*
+- [Investors bet on earlier interest rate cuts in eurozone and UK](18a3ed45-c028-47e5-b29a-bd9388f836ec.md) · *ft*
 - [Elon Musk’s Starship rocket reaches space for the first time](cef637a2-6de7-4dd3-b577-6fea05ad2683.md) · *ft*
 - [Biden says ‘a ceasefire is not peace’ and calls on Hamas to release hostages](90c13600-c725-4bb3-a6cc-a0f9ed2859bb.md) · *ft*
 - [Misconduct scandal left CBI facing disproportionate scrutiny, says boss](ef5dbeaa-d179-463f-ad8f-11edd04ea64e.md) · *ft*

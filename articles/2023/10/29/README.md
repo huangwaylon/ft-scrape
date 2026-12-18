@@ -1,6 +1,6 @@
 # 2023-10-29
 
-85 articles · [October 2023](../README.md)
+88 articles · [October 2023](../README.md)
 
 - [Sunday Number 19: US Puzzle](f93224fe-23b5-41a6-bb08-dfaa706de823.md) · *ft*
 - [Stellantis and autoworker union reach tentative deal to end strike](4430b7ba-d004-482d-a2a1-e7c6a532881d.md) · *ft*
@@ -58,6 +58,7 @@
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](1bebf0e3-4016-4455-9bc4-627b96740e01.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](216c175f-b7f3-4831-b22f-d6ffd77c5d87.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](2506e686-6e69-4fab-8182-1ce8f601a32f.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](3161962e-cb77-49a9-b5a3-cb45624c42d0.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](3ff4bdb0-0757-41dc-954f-79316d3550c6.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](4dbf0898-4ae3-4d08-b1d0-2e513b8785ba.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](4ec55da0-a518-4804-bb84-b7d9db93840f.md) · *ft*
@@ -85,5 +86,7 @@
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](dcce0107-6cb0-44ac-a06c-7cfb12826eb0.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](df84ebfd-83c6-4d3e-9ee9-767a3d4b4daa.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](e0f2dcae-c965-4b98-a4a5-c8e92973ae6b.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](e745c207-f804-4290-b4ee-602d437d974a.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](eb259b09-fe41-4b0b-9f06-7552231afe02.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](f3812f91-6f6e-45e5-b400-b496f7df8a17.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](fb59dc2b-0ff3-458c-8cdf-91754de2fd45.md) · *ft*

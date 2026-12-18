@@ -1,12 +1,12 @@
 # 2023
 
-40244 articles · [all years](../README.md)
+41779 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
-| [December](12/) | 51 |
-| [November](11/) | 1891 |
-| [October](10/) | 4439 |
+| [December](12/) | 333 |
+| [November](11/) | 2981 |
+| [October](10/) | 4602 |
 | [September](09/) | 3803 |
 | [August](08/) | 3531 |
 | [July](07/) | 3793 |

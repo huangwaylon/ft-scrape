@@ -1,8 +1,46 @@
 # 2023-12-04
 
-4 articles · [December 2023](../README.md)
+42 articles · [December 2023](../README.md)
 
+- [Saudi Arabia buys 49% of Rocco Forte’s luxury hotel chain](4649ed38-8db1-4abc-b969-d9b0f241e58f.md) · *ft*
+- [Letter: Remembering Mitford’s matchmaker motif](536afde5-a292-4fff-9f86-fa87cf527b6a.md) · *ft*
+- [Republicans reckon with Reagan’s global vision in insular era of Trump](fd37fe22-3124-49e4-9070-93c381e77f3f.md) · *ft*
+- [The Professor is a shadowy tale of art theft and the Italian underworld — podcast review](1542e34e-8f05-465d-8eaa-3070102be658.md) · *ft*
+- [RWE chief warns Europe’s gas security ‘without margin or buffer’](70d40eac-abd2-4e8d-834d-2f81c32af5b6.md) · *markets*
+- [US deficits are testing investor patience](12b6d148-d9a6-4439-a0e8-6fa609c791bd.md) · *markets*
+- [Noma’s sweet legacy: Copenhagen’s new-wave bakeries](4f8ab59b-d54e-4409-8d84-72867e9f4c91.md) · *ft*
+- [Transcript: Wealthy Argentines flock to Uruguay](07abfe34-6cfc-4bb6-b4f2-2844d86ee0c9.md) · *ft*
+- [Why designers love Oscar Wilde](13aaad2d-3107-4cb2-9ec8-40249b9a6a32.md) · *ft*
 - [Gold’s weird rally](ffedd884-818f-4149-a63a-4824352795b9.md) · *unhedged*
+- [And the winner is . . .](011fbea4-63dd-4109-a3fc-16897fb14dc3.md) · *alphaville*
+- [Gold price hits all-time high as traders bet on interest rate cuts](73fa09eb-23dc-43fc-976d-04a2016d6672.md) · *markets*
 - [The deflation of ‘greenflation’](bc76551f-7df8-4346-a372-4d0c4ea5e10a.md) · *alphaville*
+- [What to expect as parties shift into election gear](40e59dc3-0442-4642-a276-f1e41f0c340b.md) · *ft*
+- [US regulator floats guidelines for unruly emissions offset market](00068301-9d06-433b-8832-26a40639e658.md) · *markets*
+- [US Supreme Court grapples with Sackler liability releases in Purdue bankruptcy](5c2f9f9e-178d-4b5e-9fc1-f6a260b72c02.md) · *ft*
+- [IBM claims quantum computing research milestone](55f03946-25eb-4e52-8ae0-f50474b6b7d8.md) · *technology*
+- [Evergrande: liquidation would leave China with 1.5mn angry homebuyers](066bd692-d01d-4a1b-8e92-096845020b79.md) · *lex*
+- [Blame game that sabotages fight against climate change](015100bc-e84c-4f08-827d-aa36fc8b1ea7.md) · *ft*
+- [Labour leaves open prospect of cuts to public sector after UK election](68d79c63-8823-4610-a136-6845c5bc5a94.md) · *ft*
+- [A party, Powell style](f8fa0c09-e918-435d-afbc-252e4b445b63.md) · *ft*
+- [Sleaford Mods, Alexandra Palace review — shouty, sweary duo are essential commentators on today](52033b1c-dd32-485b-a4e0-cf38fc319843.md) · *ft*
+- [Ireland says it has run out of room for refugees](edbf30f3-7ae0-44ac-95f4-405a69249a59.md) · *ft*
 - [Origin/Octopus: tentacular pricing makes a sucker of Brookfield](cce21897-3f0e-4cae-8497-6d984435755f.md) · *lex*
+- [Sky snaps up most Premier League matches in £6.7bn broadcast deal](f4b40127-74c6-48f7-a8b9-b2d9c9194e07.md) · *ft*
 - [Qatar slashes stake in Barclays with £510mn share sale](b7638550-e1a8-4423-9d00-1656de94a3f2.md) · *equities*
+- [China’s accelerating rise in consumer defaults](0ba1546d-8b94-484b-8cdd-f6e38da5bb64.md) · *ft-view*
+- [FirstFT: White House warns that failure to approve more aid for Ukraine would ‘kneecap’ Kyiv](54f9b5da-d519-4bfa-a01a-dc696d36c8fe.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](03134489-c396-4c2b-ad62-19569de6aa03.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](1229db2e-741b-45fe-8cd8-9e9cad164f2f.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](13d1b5cc-5ad7-467e-a405-5d827de9fe6a.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](34a565f4-ff76-4a9e-949d-aa3171478138.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](5348277a-a983-477f-a4e8-ad54e97f3376.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](59a43966-e301-4d17-a1ac-ed6ca066550f.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](670ef712-6f11-4feb-b1dc-f3201d3ffe35.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](67277e72-9af1-4dce-b480-c45248e276cd.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](a1e69ec9-02fd-482c-9255-e4b5d1167356.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](a3e91c7b-3f7c-4873-bbf6-99035e3d6b7b.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](ad90e8e7-5537-4550-a495-6b29d6d9a893.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](b0c0db64-6117-455d-8a2a-881caa621027.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](c61bfae4-fa2c-40b1-aa22-3bf2bc7ebe74.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](d2f2af7a-c4f2-4a38-b504-1f64a6d9096d.md) · *ft*

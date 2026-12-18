@@ -1,6 +1,6 @@
 # 2023-10-09
 
-189 articles · [October 2023](../README.md)
+192 articles · [October 2023](../README.md)
 
 - [Hong Kong developers hit by Federal Reserve’s ‘higher for longer’ interest rates](ff85795c-bd02-4303-8a2a-5b87e876e8a7.md) · *ft*
 - [ExxonMobil’s head of shale arrested for alleged sexual assault](df2dd633-c771-4e1c-99b3-315470de9841.md) · *markets*
@@ -178,11 +178,14 @@
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](a8f7ad1b-87bd-41bb-994b-770af4dfbd80.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](aa83a564-00d1-4518-8ad3-c84c38fad3a6.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](b07aab3b-f0d5-4d1e-b84a-c39daf7835b3.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](c1cebbfc-34ac-49f0-891d-f6fd2ff6c1bd.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](c4d1caac-15f8-49bf-bd9a-f33d19c02ebb.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](d31d2d97-652b-4b34-adf2-f9a269a885cb.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](d9ce306a-265b-4a58-b5cc-332f1394d9ce.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](db41f5f8-eb13-4975-8eeb-528b463c95e7.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](dfd52cf8-7d24-4368-a164-1741d7b5d39b.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](e5e3b66b-e1c3-4dae-acb2-848ec3e0155c.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](e9192467-46fd-4a4b-9c95-1787dab8bce3.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](eb2f9dd8-f795-4d64-bf95-ddc2058ab20b.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](f53fcc45-95e9-4e15-a93b-693b772e90f7.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](f9e0ac6d-ae94-445c-8d66-f61d7eb5d87b.md) · *ft*

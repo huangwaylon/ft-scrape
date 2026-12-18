@@ -1,6 +1,6 @@
 # 2023-10-24
 
-102 articles · [October 2023](../README.md)
+111 articles · [October 2023](../README.md)
 
 - [Dealmakers see Chevron-Hess tie-up as the start of oil ‘arms race’](42751474-ea28-4bc2-838b-50d564b93189.md) · *markets*
 - [Crypto fraud grows globally](257cb131-a3dd-4baf-bc8d-74c0003c3e96.md) · *ft*
@@ -31,6 +31,7 @@
 - [Why the EU is moving to endorse a ‘humanitarian pause’ in Gaza](df475405-8263-4dcb-a37d-c98a5765b200.md) · *ft*
 - [RICO for all!](d6ee2504-7165-40ad-892b-3fff798f1b53.md) · *alphaville*
 - [Investment masterclass: Deborah Meaden on her life in business](5ae30ec6-0969-4dcf-9dcf-8e4e5c088ba6.md) · *ft*
+- [Active investing, inert industry](957ef51b-1ef3-4c68-b0c2-8c3945a647a3.md) · *unhedged* (markets)
 - [Hong Kong universities under pressure as academics head for exits](1b9de404-d8c3-4cf9-bdec-cc4349140e11.md) · *ft*
 - [FTAV’s further reading](79a53175-3694-4d04-9b3a-417de8ce5dce.md) · *alphaville*
 - [Hermès sales growth slows in third quarter](436f6317-7f20-481d-bfdf-cdaf2c23aea7.md) · *ft*
@@ -44,15 +45,18 @@
 - [British cargo ship Verity sinks after North Sea collision](ddb32b4f-a36d-4bb7-8b56-746809891605.md) · *ft*
 - [UN chief denounces ‘clear violations’ of international law in Gaza](61c23c82-4eaf-499b-8989-ecdebb86c839.md) · *ft*
 - [The cult of EDC (Everyday Carry)](248d12b0-900c-416d-84f3-a3606badb766.md) · *technology*
+- [In Svalbard, a sailing adventure with a mission](af1afaea-6a89-4ef3-a24a-ddff6db938d7.md) · *ft*
 - [Four months in the life of a London IPO](cebfbdfe-efe1-4949-a2e1-5a8542e2b688.md) · *alphaville* (markets, equities)
 - [UK business activity contracts for third consecutive month](456b390d-fb5b-4217-896e-aba7c6a5f5ad.md) · *ft*
 - [Former Credit Suisse executive Francesca McDonagh to join fund group](4ae29e9b-bbb6-4bef-a4e6-f8e604111cee.md) · *ft*
 - [GM says strike has cost $800mn as 5,000 more workers walk out](8cf3c5ea-a9f0-4537-9ed4-2e0c8fa703dd.md) · *ft*
+- [Long-stay hotels: ‘bleisure’ islands yield treasure for dealmakers](106ecaa0-2b8d-4745-b93f-5b2411f7d1cc.md) · *lex*
 - [Italian furniture group to buy UK sofa retailer ScS in £100mn deal](6b2a8d1a-e706-4823-ada0-b86a999b597d.md) · *ft*
 - [Don’t flatter the west’s enemies as an ‘axis’](1a8b3817-931e-45a9-ac34-e466a18b486a.md) · *ft*
 - [Barkley L Hendricks, Frick Collection review — a superstar of portraiture finally gets his due](74d9220a-e11b-49af-8847-dce65b68975a.md) · *ft*
 - [The Possessed — Witold Gombrowicz’s seriously good comic novel](deb049e3-25d6-4590-af56-e62650fb5bab.md) · *ft*
 - [Coups make a comeback in Africa](7e23e5c2-1ef6-4f0b-ac2a-5c6aae5dd99a.md) · *ft*
+- [UK axes cap on bankers’ bonuses](cc419caf-213d-418e-b921-90e80c7a114b.md) · *markets*
 - [Eurozone economy’s outlook worsens, shows business survey](7d6015f9-3282-42a6-a3a9-192ec68458a0.md) · *ft*
 - [Max Corden, economist, 1927-2023](ab1fcf08-bd37-495c-ba0b-b2d30cb2ac4e.md) · *ft*
 - [The top 10 inflation crimes and misdemeanours](44ab1630-bac8-46eb-af1d-5b722512ebae.md) · *ft*
@@ -62,6 +66,7 @@
 - [Bitcoin rises to 17-month high as ETF optimism soars](f21e1844-9bad-45a8-a9b8-13a2a1dd20e5.md) · *markets*
 - [Unlisted shares: buyout groups offer public investors a toehold](8fdc6fc3-c315-4144-9ce3-c8aeafd2e324.md) · *markets* (lex)
 - [Ahdaf Soueif: A shared humanity is the only way forward](1df6c896-ed09-4b6d-9e5a-5c10015fbe1d.md) · *ft*
+- [Spotify swings to profit after cutting costs and raising prices](dcb2e9ee-8baa-4442-b13d-5babbfee04e5.md) · *technology*
 - [Republicans select fourth Speaker nominee after Trump torpedoes Emmer bid](7030511c-f2bb-46e2-876d-3c2c4840ae27.md) · *ft*
 - [Digga D breaks ground with Royal Albert Hall show — review](b0d25892-4e8c-453d-83d8-dde10fe1591f.md) · *ft*
 - [The Limit, Linbury Theatre review — dance drama adapts a play about words](8f56a1c0-2f26-4371-a064-994a19fc12bc.md) · *ft*
@@ -71,13 +76,16 @@
 - [China removes defence minister two months after disappearance](2608c117-98e1-4b07-8a92-dd8a5251cbb8.md) · *ft*
 - [Hot property: five homes for sale on the Canary Islands](3627477f-a22b-4cfd-afe8-d5416208a172.md) · *ft*
 - [UniCredit/Barclays: investors discount boom as bad omen](91697b58-1b8b-4f14-a62c-66c1b6c8857d.md) · *lex*
+- [Trump lawyer Jenna Ellis pleads guilty in 2020 election case](ec84490c-b28f-4c38-a368-a68b0bc0ff2e.md) · *ft*
 - [Coca-Cola plays down weight-loss drug fears as it raises revenue forecast](b76c20b1-bcdf-4b33-ad50-157cf6e929ab.md) · *ft*
 - [An insider’s guide to Seoul](03e9e04d-3dfb-431d-80f3-10064840e933.md) · *ft*
 - [Coups make a comeback in Africa](f77e4610-f5d5-4836-abcd-4f271d1210d1.md) · *ft*
 - [James Blunt’s heartfelt clichés are easy on the ear in Who We Used to Be — album review](33600083-aadc-4e70-a49d-fd48a45ca5f4.md) · *ft*
 - [Take-offs and landings](df7b131a-b2e3-4228-b179-389fde74988c.md) · *alphaville*
 - [Politics poses the biggest threat to economic growth in China](5c88b523-9312-4057-948b-0f0ac625725d.md) · *martin-wolf*
+- [Martin Wolf: The economic future of China](d54d2899-138c-4250-802f-7049292b6b9b.md) · *ft*
 - [Fears grow that Israel has ‘no plan’ agreed for postwar Gaza](75d27680-cdaa-46f7-b810-10b594bb0ad2.md) · *ft*
+- [Former Tory chair to advise company founded by sanctions-hit Russians](d606bdf5-cba0-44f8-a3b8-b7d4414f3d89.md) · *ft*
 - [The race to be last man standing in Big Oil](02fb0da4-a834-4ac5-80f0-a0107596bd37.md) · *markets* (ft-view)
 - [GE/Culp: fan boy picked a ride with plenty of lift](9cd97afd-debb-49d0-be22-2dbe7d4578b1.md) · *lex*
 - [‘Davos in the Desert’ gathering steers clear of Israel-Hamas conflict](ccbeee7e-fc40-4052-a24f-73f90aece8fc.md) · *ft*
@@ -97,6 +105,7 @@
 - [Letter: Retired accountant on why inheritance tax is unfair](a03454b6-9d78-41bf-8df3-32170848c9f9.md) · *ft*
 - [Letter: Penpusher crossword plea](109ebc9d-f856-4a2b-bc0b-b55e4444a3b8.md) · *ft*
 - [FT Crossword: Number 17,557](50354cd2-372b-41f5-89d7-b46aa66f975c.md) · *ft*
+- [Letter: An altern­at­ive view of the Fed’s interest rate record](1b57683f-6b05-41ef-b997-8c66d0489ddd.md) · *ft*
 - [Letter: Hidden handbrakes make climate progress hard work](3cabfdb2-c083-40b9-837b-56f316408ced.md) · *ft*
 - [Letter: Poles apart on a Europe under German leadership](5689e1e5-97d7-49d0-bb7d-dab07f47f0db.md) · *ft*
 - [Patients in England face ‘postcode lottery’ over ambulance services, say MPs](2efbc2ce-0261-4761-8434-1288c1f35cb0.md) · *ft*

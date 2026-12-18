@@ -1,10 +1,12 @@
 # 2023-11-02
 
-101 articles · [November 2023](../README.md)
+113 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,564](f79133d6-bd8e-43d7-909b-244bc67dfd8f.md) · *ft*
 - [Letter: Shadow chan­cel­lor’s claims make mind boggle](c77182d6-f317-43d3-b6d6-999fa12aba29.md) · *ft*
 - [Trump fined for criticising court officials](65dad7cc-d718-48ed-8fba-e4336753b76b.md) · *ft*
+- [Letter: Uni­versity donors ought not to take sides in a war](6f9041da-7035-4f97-83e5-46297062cb8f.md) · *ft*
+- [Letter: Poles apart](ab63bc14-0484-4d8a-bb97-e89cf197239e.md) · *ft*
 - [UK housebuilding at its weakest since start of pandemic, say surveyors](813f596c-1a94-48ca-8699-00730928f3b5.md) · *ft*
 - [The breakdown of China’s social contract](d7b9db0a-9275-48ad-be3a-99afcc6bbf4c.md) · *ft*
 - [Costs of US chip curbs force China’s YMTC into major fundraising round](4dcaaf91-d77f-4c70-97bf-69ba6a4e94f9.md) · *technology*
@@ -12,6 +14,7 @@
 - [The battle for EV batteries in US speeds up](1bb208cd-b48f-4baf-9480-3e389545c29a.md) · *ft*
 - [The battle for EV batteries in US speeds up](8e3ee2c8-1bb0-4a59-bf4b-3f30e40670a5.md) · *ft*
 - [‘Our secret weapon’: how a university bolstered Phoenix’s rise as US chip capital](32c5707b-3e18-4f24-ac2e-dcd1e9f72133.md) · *technology*
+- [Israeli army ‘encircles’ Gaza City as US calls for pause in fighting](9a639400-f3bc-4142-b958-2d519c72984c.md) · *ft*
 - [Letter: Gov­ernance ques­tions for Lon­don stock mar­ket boss](5fc26cb6-e0ea-41b4-ae51-14451eb26b81.md) · *ft*
 - [The global power of the dollar](a0c8fb0f-1d31-41f9-8711-ce569609a443.md) · *markets*
 - [State Street Global Advisors slashes fees on flagship European ETF](30ed5350-fb57-4e45-ba0b-6cb453377f62.md) · *markets*
@@ -20,6 +23,7 @@
 - [Rolling with the Biden punch on managed trade](ee66681b-5c01-42ad-b5cc-11e2092eecc7.md) · *ft*
 - [A brush with inspiration at an Italian painting school](5a8ca46c-cf17-4126-bea1-4ccf96916cc0.md) · *ft*
 - [The coming shift in European stocks](30d17c2d-2255-4541-b111-ed21ba4a5e68.md) · *equities*
+- [Falling pupil numbers add to primary school budget pressures in England](d98ad9fd-0b5d-49bc-be51-8a606acd0917.md) · *ft*
 - [The new question for the Federal Reserve: how long to keep rates high](23631672-d20a-4c3d-b8aa-509f8da8e021.md) · *ft*
 - [Republicans are misremembering their record of ‘fiscal discipline’](e6b45762-deca-48cb-85f1-858ce7d68c6b.md) · *ft*
 - [Ukraine braced for attacks on its power grid as winter draws in](aea600e6-2c19-42ab-ad13-5c6507c00579.md) · *ft*
@@ -35,8 +39,10 @@
 - [The Fed won’t rely on the market](c5a46c1c-839a-479e-bb16-8868bc1b4f00.md) · *unhedged*
 - [FTAV’s further reading](fafcc136-74b2-4cda-8976-1d0aa25ca24e.md) · *alphaville*
 - [Why Ursula von der Leyen needs the Balkans to believe in EU membership](1a3d54b3-c152-4513-bc15-ec90653b7eab.md) · *ft*
+- [Brookfield-led ‘final’ bid for Australian energy giant rebuffed by largest shareholder](a44562f9-4acd-465a-b032-ecb6b0163c65.md) · *ft*
 - [BYD gains ground and the US races for AI rules](4aac87a3-822c-4bdc-88bf-39dd87de6c6d.md) · *technology*
 - [Shell boss to focus on shareholder returns as he shuns megadeals](33d85337-9ea5-4303-a9ce-7278770d5c0a.md) · *markets* (equities)
+- [New House Speaker raises prospect of fresh US funding for Ukraine](8493ec94-b05d-4285-934c-26a4fe7ba587.md) · *ft*
 - [Novo Nordisk’s sales of weight loss drugs soar](2c816484-ba1f-4d83-a1c6-eb4a4689a535.md) · *ft*
 - [Media today stops politicians facing both ways on divisive issues](d8839899-6732-42bf-acb2-7ba5de1f0fd3.md) · *ft*
 - [Revolut names new UK boss as it waits for British banking licence](c49e88d9-3633-4021-91ab-259cebb40575.md) · *markets*
@@ -57,6 +63,8 @@
 - [BT warns over broadband customer losses as competition hots up](bb8488ad-ef87-4190-9609-4b88b1e4df20.md) · *ft*
 - [JLR sees improved profitability on rebound in Range Rover output](c12888a2-dcd5-4ab9-abf6-70a245bf7ee6.md) · *ft*
 - [Bridge: To succeed, the positions of missing ace and queen must be identified](557118e6-6498-419e-acf4-77814dc7fcd5.md) · *ft*
+- [Fanatic Heart — Thomas Keneally’s compelling tale of an Irish rebel](6c880e81-54e9-4f8f-9a69-3a535547575c.md) · *ft*
+- [Matt Hancock wanted to decide ‘who should live’ if NHS overwhelmed, Covid inquiry told](d98f7e3b-f250-4b8d-8e43-c7e4a34e2413.md) · *ft*
 - [Former FCA boss warns of risks to investors from UK plan to regulate crypto](723b5753-06e1-4cd8-a629-dd795f9068f2.md) · *markets*
 - [Strong demand for first-class air travel lifts Lufthansa](cc5188fd-e90c-4019-841f-8ae35bd4f09d.md) · *ft*
 - [Why is it so hard to work out how much money Taylor Swift is making?](630a62f2-7117-43e5-89a3-3e16e73c99b6.md) · *alphaville*
@@ -64,10 +72,12 @@
 - [Greensill insurer IAG turns fire on rivals in battle over investor losses](f68f9ffa-b942-4ffe-8f1e-3750361c3ab0.md) · *ft*
 - [FirstFT quiz: the week in news](17e3ba3b-52cc-4a06-8788-a31f66d655f6.md) · *ft*
 - [India must avoid squandering its economic potential](91d10258-42c5-4f5e-b69a-8df9b4fa466a.md) · *ft*
+- [The Beatles’ Now and Then — ‘last song’ imagines an alternative future](d28aefcb-0adc-4a77-9076-5e998310bb03.md) · *ft*
 - [Ørsted troubles mount as S&P threatens credit-rating downgrade](3b094219-4a83-4b91-9488-614bae441f99.md) · *ft*
 - [Meet Sandra Hüller, star of two of the year’s best films: ‘Anatomy of a Fall’ and ‘The Zone of Interest’](14e11af2-8f3a-4a34-9c8f-da99629d4848.md) · *ft*
 - [UK supermarkets: market share gains invite ‘Tescopoly’ comparison](3aa87882-0b57-4f46-9496-d469290ca88c.md) · *lex*
 - [Ex-Lionsgate UK boss to channel $150mn into British film and TV](2651310d-fdc0-4276-a4a2-6d7e0a91f734.md) · *ft*
+- [US law firms urge law schools to take tougher stance on student antisemitism](8bdb9bf7-fe15-492a-b6b0-e83fb5e5c2fc.md) · *ft*
 - [Israeli cabinet clashes over payments to Palestinian Authority](b1a67af2-8562-46f3-aa53-4469011f5b7c.md) · *ft*
 - [Cedar Fair/Six Flags: rollercoaster groups huddle ahead of trouble](6c3fc7e6-b314-450c-82a8-84e6bebf01f4.md) · *lex*
 - [How can blockchain platforms make currency trading cheaper?](10d1d7ed-6ae2-457a-a901-ff1937ec0f8f.md) · *markets*
@@ -82,8 +92,10 @@
 - [Step aside world, the US wants to write the AI rules](e605dc93-545e-4fe8-b9cf-7cd5a88b49ed.md) · *technology*
 - [New Atos investor calls for review of asset sale to Daniel Křetínský](1b1675ef-1704-46cb-8d54-949cd47367e0.md) · *ft*
 - [Atos/Křetínský: Dan with a plan sustains a mauling](8c340a20-f476-470c-a60d-8620f4ffec0a.md) · *lex* (technology)
+- [Adani Enterprises’ coal trading margins double](70fb8886-2d82-439d-ad17-3bcb0c6d7437.md) · *ft*
 - [Amazon earned $1bn from secret pricing algorithm, FTC alleges](4007b106-0748-4417-81d8-6bdc61800ffe.md) · *technology*
 - [Tens of thousands of Afghans flee Pakistan amid crackdown on migrants](407e5657-cd52-47db-843b-ff4b0dc79d93.md) · *ft*
+- [Boardroom woes on ransomware intensify](960c8177-c901-453d-81eb-55b5155351c6.md) · *gillian-tett* (technology)
 - [Smart rats show human-like powers of imagination in neural research](5374e443-6523-49be-bc55-61febb9a92e9.md) · *technology*
 - [Corporate bond trading enters the 20th century](dcad0646-757e-4c4a-b336-4e12adc8bcfd.md) · *alphaville* (markets)
 - [Eric Trump spars with lawyer in New York attorney-general’s fraud case](d258f418-d03e-4653-8029-04f57123834b.md) · *ft*

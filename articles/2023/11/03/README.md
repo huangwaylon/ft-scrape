@@ -1,10 +1,11 @@
 # 2023-11-03
 
-167 articles · [November 2023](../README.md)
+183 articles · [November 2023](../README.md)
 
 - [Letter: A case of not seeing the forest for the trees?](4bddea66-ac65-453c-bb4e-692348f56492.md) · *ft*
 - [Letter: Biden on AI — optimistic but cognisant of the risks](805f9715-41ec-4fd4-af88-4d31a16ca3b7.md) · *ft*
 - [Letter: Israeli assault can only rein­force hatred in Gaza](307dcb1a-2d41-4ae1-ba02-88978315a1bb.md) · *ft*
+- [Letter: FT must show balance, not play the one-eyed referee](e8dd8bb5-509d-4ce3-a6c0-ed97debfaa24.md) · *ft*
 - [FT Crossword: Number 17,565](33a809c0-98d2-4b27-aaab-69c9fdba7e0b.md) · *ft*
 - [Letter: Exemplary China story: facts, history and humour](31dfd220-19ef-4fed-87df-11eb7fc71d26.md) · *ft*
 - [Letter: Oil majors have ‘destroyed value’ for shareholders](80f95dcd-5b6e-4be1-a12c-52bab85e8d3b.md) · *ft*
@@ -14,10 +15,12 @@
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](18af61dc-ead5-497c-9ab0-c6756e9f58d8.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](1af06743-e1eb-4dc0-94fc-06747eb9d3bd.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](1f6e0f17-6f7d-4c52-8210-875d530d6dcb.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](2105b2dc-d334-4081-84ba-8e5c36f31944.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](2286c790-4dd8-440f-87e9-6b7ba8d9e54e.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](2aef727a-22dd-4436-afa1-28308404845f.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](3115d287-fed7-4ce9-90c1-79dc7302faa8.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](32b62ce6-d7a8-4c2f-bcc3-42813207ad47.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](36fccd95-e606-4641-bf5e-7cf036d1e8b8.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](3b033e47-64b7-48a9-a69e-02e8cf210f03.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](3c206f56-be95-4945-9a05-bd0bfc698aaa.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](3edc2515-dcbc-42c4-999d-3f02c91992c1.md) · *ft*
@@ -41,11 +44,13 @@
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](c5a14b49-9768-43ae-9d3c-f2e50de652be.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](cfac5f94-f072-4e93-8541-de9e010ba1c8.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](d0c5ddcd-e61b-4eb3-a1cb-42475fe68fa4.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](dd0c87d8-e2e2-4204-af33-14c9e178914f.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](dd39c99a-125a-474f-8625-19e10c338a29.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](dea437cc-3956-4afd-8885-90e3eedcdbb1.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](e3b28323-3597-461f-bb93-799ddf1ae90a.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](e51413f4-4a29-4038-90fa-5055476b4a86.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](f80945e2-ca89-4755-8e91-2d43260afdc2.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](fd0d941e-a9a9-4f23-bac1-16c1178dac18.md) · *ft*
 - [Letter: America is a friend, it’s not trying to ‘upstage’ the UK](5d0561d8-e42b-4c63-a0b6-e926b3b9c877.md) · *ft*
 - [Letter: Book fine forgiveness can pay dividends for libraries](a7c4cd45-8241-4a93-87ae-0c4088f3733a.md) · *ft*
 - [Letter: Action is needed to let Ukraine use Russia’s frozen assets](5f5e87b6-bd32-40ab-86f2-09924db13215.md) · *ft*
@@ -60,8 +65,10 @@
 - [How benefits have overtaken pay as the key to hiring and keeping staff](03fe9896-988e-4dce-8508-84db995a7197.md) · *ft*
 - [Autumn fashion for stormy weather](4cb11d22-f8fc-4e6e-9c17-ca129f3132ce.md) · *ft*
 - [Criteria widen in the drive for diversity](bcde7056-aca4-4a28-86f4-9682f17183ef.md) · *ft*
+- [Ravel: Daphnis et Chloé album review — John Wilson and Sinfonia of London hit a new high](cbfef7a9-d3e1-4ddc-b73f-cf6d52c06d12.md) · *ft*
 - [Can ‘gentle density’ help us solve the housing crisis?](2afaca2c-62c7-4482-9177-2187c695cf22.md) · *ft*
 - [US asset managers suffer as investors sit on cash](1f9cfb87-c44b-44a5-b682-889d5266a584.md) · *markets* (equities)
+- [Vet at the End of the Earth — animal adventures in the wild](a596a555-bef8-4574-8488-8984a0fc6860.md) · *ft*
 - [The London building wrapped in a mesh of the past](e09fed82-c8c1-43cd-acca-45f029605ad8.md) · *ft*
 - [On the trail of Brazil’s elusive maned wolf](f03a4dca-dadb-44de-9f93-3f8b33ddcea4.md) · *ft*
 - [FT readers — what is your favourite book of 2023?](491c7673-fdd8-474f-b550-acbfc8cd71e5.md) · *ft*
@@ -75,6 +82,7 @@
 - [BlackRock says investors set to face 5.5% long-term borrowing costs](afbf891a-dea7-4536-b253-8e0fe0fbf82a.md) · *markets*
 - [Challenger banks look to exploit higher savings rates](5a32d71c-18b0-4ee1-b3b4-6d5704efd6fe.md) · *markets*
 - [Bond yields signal the end of the new normal](255623ed-ef7e-4874-820c-02763d2c055e.md) · *markets*
+- [Self-employed warned over sleepwalking to tax bill shocks](52b29837-90b9-4d27-a421-5501570fd1da.md) · *ft*
 - [Turkish opposition to vote on new leader as it mulls change of strategy](7af4452c-2096-4c44-a638-37b63baa3fe1.md) · *ft*
 - [Goldman’s next big growth bet](27724dec-6b1c-4f48-9316-7b987fe05507.md) · *ft*
 - [Stockpicking ETFs attract inflows from European investors](03541606-5c29-453d-b5e8-30f45a686d8a.md) · *markets* (equities)
@@ -106,10 +114,12 @@
 - [Humanity is out of control, and AI is worried](ce7dcbac-d801-4053-93f5-4c82267d7130.md) · *technology*
 - [House museums #41: Howard Carter](166e36e2-c3c6-4812-80fe-2d165b733fec.md) · *ft*
 - [20 stylish buys inspired by James Barnor’s style](5d63992e-9178-4a15-85e6-033b3e7717f5.md) · *ft*
+- [Women woodworkers go against the grain](a4e84c15-ba16-40c2-9775-815499290660.md) · *ft*
 - [Beijing bans Communist party officials from private equity investing](374d7ecb-bd71-4a13-986a-61a080cceba6.md) · *markets*
 - [Mohamed Kande, the engineer turned consultant rising to PwC’s top](0ac52724-34c2-49d2-9279-a3f0bf8babeb.md) · *ft*
 - [Take part in a live recording of the FT’s Money Clinic podcast](16aa1f9f-ef89-4bd8-940b-ef98d56a09f1.md) · *ft*
 - [Lawmen: Bass Reeves TV review — stand-offs, shoot-outs and a God-fearing officer of the Wild West](a7017d8a-5600-40b6-b6ef-f0abb298d840.md) · *ft*
+- [FT Weekend Quiz solutions](38b28848-9124-4a42-b37a-1c3c3a9a52aa.md) · *ft*
 - [South Africa’s Standard Bank faces dilemma over pipeline decision](6443d6a1-4b20-43f4-954e-2b16219fda30.md) · *ft*
 - [FT Weekend Quiz: Monopoly, the King of Scots, antivirus software](40e5feda-41c2-485a-bd0d-96be68f6a78c.md) · *ft*
 - [FT Weekend Magazine Crossword Number 664](52c56a71-1b10-4315-801d-498a926ef20a.md) · *ft*
@@ -133,6 +143,7 @@
 - [Well, Bloomberg won our quiz. Could you have done better?](87a28ba9-3aea-428c-85e3-8b44a1060804.md) · *alphaville*
 - [Cutter Brooks’ Christmas shop lands in west London](74454245-e258-4bd2-8755-e14e03578e2a.md) · *ft*
 - [Pakistan steps up Afghan expulsions despite international criticism](2f59c440-e5b9-468f-8fa1-dc8272fff3b4.md) · *ft*
+- [Sly review — Netflix’s Sylvester Stallone documentary is punchy and unexpectedly poignant](387dddfe-1dcb-4765-93ed-65f5984c3719.md) · *ft*
 - [Meloni government seeks direct election of prime minister](3ecb9280-d592-4743-8518-2bc44790e32c.md) · *ft*
 - [Maersk: oversupply set to extend shipping downturn](cf878291-945e-4918-87e4-89fdf0ac396b.md) · *lex*
 - [Société Générale: French bank catches the eye for wrong reasons](4941d951-1832-4f38-aecf-ad361e7dd165.md) · *lex*
@@ -148,16 +159,21 @@
 - [Sri Lanka has its stay — and it comes with a twist](7cf3e17e-cd84-4f98-b745-671ab6ef04bb.md) · *alphaville* (markets)
 - [Bill Gates: There are amazing climate technologies — getting them out is the challenge](77e4dd04-9190-4987-8621-4e724dc579ff.md) · *ft*
 - [The science of the successful succession](c1c8ae2c-acc8-4d08-8c2d-e1e7b399b027.md) · *ft-view*
+- [Directors’ Deals: Carnival director eyes calmer waters](e87150a7-23cc-4688-8592-53c495e501e6.md) · *ft*
+- [Investors’ Chronicle: Bioventix, Asos, Ultimate Products](d1f1a85b-41b7-4c60-99b4-02fda2a3a34c.md) · *ft*
 - [Starbucks: consumers still get a buzz from small luxuries](56c4f19f-3d3e-4f56-8db3-1f45c481352d.md) · *lex*
 - [Slowing US jobs growth fuels belief that rate rise cycle is ending](6b6c50c7-5e11-4bba-9c7c-b9f4c63c6226.md) · *ft*
 - [Austrian property tycoon René Benko ousted from Signa](b3590f90-f446-4ac8-ad73-0cad54790c56.md) · *ft*
 - [GB News hands shares to Jacob Rees-Mogg and Nigel Farage](1aa71e4b-007c-4846-8873-2e79b240999b.md) · *ft*
 - [UK public services face deepening squeeze amid stubborn inflation](1fbc75ab-3461-4481-b037-5d369d1773b4.md) · *ft*
+- [The Rishi Sunak and Elon Musk show](a2868f94-05ae-4f97-bad8-a8889715957a.md) · *ft*
+- [Is this the turning point for interest rates?](c7e712e8-12be-4d25-82e5-e53bd3bb3311.md) · *ft*
 - [Tory MP found guilty of racially abusing activist](deb505b5-87b8-4dfe-b77e-632646ddf4a5.md) · *ft*
 - [Suella Braverman pushes to restrict tents for rough sleepers](ccf9c260-a98a-4b89-b604-4fa19a9f6a7c.md) · *ft*
 - [Equity market rally risks being another head fake](05439c76-9d19-4b65-ac70-cc3ee9568e72.md) · *equities*
 - [Letter: Live life like the locals do](ef3cc77f-dfdd-45a9-8070-8f834e5b1050.md) · *ft*
 - [Letter: HS2 debacle reflects rival visions of the UK’s future](4dda7a5c-8615-488b-9034-52d77ef5f985.md) · *ft*
+- [Letter: Rubbed up the wrong way by corporate dress codes](b4695165-44ef-44bc-b968-cded072b3929.md) · *ft*
 - [Letter: Rovelli’s fine words leave readers in a black hole](78832095-4dd3-4e13-8951-31e2267f6e93.md) · *ft*
 - [Letter: A ringside seat on custody battles in the family courts](ca9d4186-96cc-4ef1-8b7a-7b3cc8bf52ec.md) · *ft*
 - [Letter: Butt me no butts about grouse moor management](059d50ea-b66b-49d1-8bd5-6bc967e16a0c.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-10-20
 
-156 articles · [October 2023](../README.md)
+157 articles · [October 2023](../README.md)
 
 - [Joe Biden urges Congress to provide new funds for Israel and Ukraine](b203de84-7a1c-4e1b-844a-740742751c83.md) · *ft*
 - [Keir Starmer seeks to ‘follow in footsteps’ of Tony Blair after by-election victories](dbc198bd-70b9-44ae-bd99-7ba1c66e1657.md) · *ft*
@@ -8,6 +8,7 @@
 - [How a unique recipe took Peru to the top table of global cuisine](3ac93ed0-0a05-4a36-9a7a-dbc55d85ae26.md) · *ft*
 - [Peru’s pro-market farming policies bear fruit](414dc061-ff3a-4aa7-962b-ed86a9299ccc.md) · *ft*
 - [Protests threaten to dent the outlook for Peruvian copper](a9f3e962-9465-45ea-94a6-ccc245ba0ad9.md) · *ft*
+- [Peru pulls back from the brink but path to growth is rocky](bcbb3708-5429-490a-9621-131e24a47b9e.md) · *ft*
 - [Peru’s prime minister on fatal protests, renewal and reform](707592ed-408f-45fb-b871-b6ea571ada9f.md) · *ft*
 - [Peruvian tourism steps up from trekking to luxury experiences](42bbb73c-886c-4633-b7f3-898c22f55b83.md) · *ft*
 - [Deep divide persists between ‘two Perus’](ce4935c8-88cd-464e-8f79-2e244acc535a.md) · *ft*

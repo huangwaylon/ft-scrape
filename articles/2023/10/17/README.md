@@ -1,6 +1,6 @@
 # 2023-10-17
 
-183 articles · [October 2023](../README.md)
+193 articles · [October 2023](../README.md)
 
 - [Slowing Chinese EV demand drives down battery metal prices](861d4097-1d8c-4692-a8bb-37d66a80a47b.md) · *markets*
 - [New UK lottery operator expects to fall short of charity money vow](fb0bb1a3-4a70-44d8-8d63-8ab09afa19cc.md) · *ft*
@@ -9,6 +9,7 @@
 - [Meet Daisy — she wants your waste tech](ea502221-6ed9-43a5-95ff-fff30517e144.md) · *technology*
 - [New tech is both a threat and a benefit for women’s access to work](72d1c4e4-4455-46af-b20a-5665ef7552f7.md) · *technology*
 - [Employers woo women back to work from career breaks](bf4841eb-c221-4410-b2ba-3872008056fd.md) · *ft*
+- [Israel-Hamas war tests US defence sector already strained by conflict in Ukraine](ad8585de-a5c4-4d65-a213-596a10816aa8.md) · *technology*
 - [Diversity tussle sparks fears over women’s progress in the workplace](94426563-92be-40ae-95f4-5a9ca85a2924.md) · *ft*
 - [Tina Brown: what ‘Stalin in high heels’ did next](9ef65230-6fc5-4e45-92c6-0a60740d0b56.md) · *ft*
 - [Mexico revives century-old railway in $2.8bn bid to rival Panama Canal](bbe8e851-e9f2-4ed1-a4a7-051a670b40e0.md) · *ft*
@@ -56,8 +57,10 @@
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](7b4f05e5-0ef5-46db-9ff3-11cf1abf8cc0.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](8e2e22f0-78ed-46ee-bb06-093977901516.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](8fc3278c-8532-4803-9545-283841252e98.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](8fe667f1-fd01-47eb-a4ee-e8c990f721f9.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](94e2ed11-8e71-42f7-a1f9-01e70b642688.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](9a9748c3-c433-4860-bf81-9ddbf490d8a0.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](9f3d43f5-e7f5-4b78-bab3-b6cbcf733238.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](b226b132-c1da-4d9b-951f-79029aea02e2.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](b22965d5-9e79-4f79-8305-35ae588f879a.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](b993088e-2bbf-4e5f-964a-10e6af110a7d.md) · *ft*
@@ -74,8 +77,10 @@
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](fbab2ef4-b8c4-43ab-bd09-6069a216d849.md) · *ft*
 - [EQT testing private stock sales as IPO markets ‘dysfunctional’](8a354b8c-ccb9-44e6-82f6-1499b3f9681e.md) · *markets*
 - [Rishi Sunak’s missed opportunity to tell a good story](7d6eaade-b177-4d67-863b-b40fb6b4f521.md) · *ft*
+- [Activist fund targets Japan rail company with $12bn stake in Tokyo Disneyland owner](8d6422c7-ad4a-4e60-8958-7d5e318e1239.md) · *ft*
 - [Jordan warns Middle East is at edge of ‘abyss’](03eef745-6821-4a3d-a428-231f1f90c252.md) · *ft*
 - [600 UK auto jobs at risk as Volta Trucks plans for bankruptcy](97b2d3d6-cac4-4f72-a9cd-ba8aaaf4b249.md) · *ft*
+- [EU backtracks on pledge to increase emissions reduction target](bee17b41-d178-4e3e-9479-6d3b4c55f6ad.md) · *ft*
 - [Poland election result confirms victory for coalition led by Donald Tusk](50198396-4ea0-41cd-b7db-67bb0df700b2.md) · *ft*
 - [Learning British financial stability lessons](27585f33-d270-47c6-b1d7-b08277dbb487.md) · *alphaville* (markets)
 - [Vladimir Putin visits Beijing for first time since Russia’s invasion of Ukraine](c11d5b31-da3d-465a-ac1a-f503b4e07268.md) · *ft*
@@ -89,6 +94,7 @@
 - [Choice Hotels launches $10bn hostile bid for rival Wyndham](442991b4-9fbd-4f60-8e86-ff151e7a7742.md) · *ft*
 - [UK Supreme Court appoints female justice and admits diversity concerns](f340434d-9562-40e3-b47d-63cd32fa37d0.md) · *ft*
 - [Italian authorities arrest two suspected Isis recruiters](5b5d083b-6195-4b91-a192-365c0829afe6.md) · *ft*
+- [BofA profits beat forecasts](9809c007-852b-4de6-9f71-e06c54a92fcc.md) · *equities*
 - [Treasury market liquidity: basically ok](8459d871-cd39-48d2-8524-daeec93d0634.md) · *alphaville*
 - [Umicore shares rally after Canada offers subsidies for battery materials plant](f3aa56f4-4aac-47c1-97b3-0d437fc00db6.md) · *ft*
 - [US tightens rules on AI chip sales to China in blow to Nvidia](be680102-5543-4867-9996-6fc071cb9212.md) · *technology*
@@ -113,6 +119,7 @@
 - [The Wizard of the Kremlin — what really drives Putin?](939fe246-327d-49b0-966c-3a012789c3b8.md) · *ft*
 - [Christian McBride’s New Jawn at Ronnie Scott’s, London — creativity put to the test](8ed578b8-91d3-46e3-8c65-4fea7a87aff1.md) · *ft*
 - [New York’s Ragas Live Festival brings together past and present, east and west — review](c4b2ea2c-ac33-476b-9bdb-9d4f1838bb91.md) · *ft*
+- [The laws of war must guide Israel’s response to Hamas atrocity](9f1b190d-c955-4381-a6f5-ab4a2bf1c32c.md) · *ft*
 - [UK lawyers raise ‘significant concern’ over Israel’s conduct in Gaza](dab1c9ff-500d-48af-a20b-43aea6382471.md) · *ft*
 - [How to finance a faster shift to a better world](b0ba46e4-77ae-495b-9166-2d11a077858d.md) · *martin-wolf*
 - [Ambani’s youngest son too inexperienced for board seat, proxy advisers say](f6777d90-4c23-42d2-a81e-8846bd0904ae.md) · *ft*
@@ -125,6 +132,7 @@
 - [Rishi Sunak to push ahead with plan to end no-fault evictions in England](54ac6d1f-793c-4f7f-a342-70c07c06d69f.md) · *ft*
 - [Ukraine strikes Russian forces with US-made ATACMS for first time](ea2a4335-fa77-4ecb-8646-e1525ed09a0c.md) · *ft*
 - [Sam Bankman-Fried’s lawyer rebuts claims of frivolous FTX spending](28236b84-f2c2-449e-b6cd-17f35572d0f5.md) · *markets*
+- [Scotland to issue bonds for the first time, says SNP’s Humza Yousaf](8b697548-db15-4927-8fca-3269b25f7043.md) · *ft*
 - [Japan’s new direction](d10aa8f9-d660-4ce1-9473-690d199ce84d.md) · *markets*
 - [Hunt for trophy apartments in Tokyo sends prices sky high](94345737-b9c4-49da-8fb0-b7513dc32dcb.md) · *ft*
 - [Chinese electric vehicle groups braced for wave of consolidation](43da3223-2311-4b73-97d9-83d20baedc6a.md) · *ft*
@@ -162,6 +170,7 @@
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](a230af60-e586-4dc1-a197-87cc042ef930.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](a4675ed9-81a7-4cbe-8f29-e9e8c12e33f4.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](a4f06436-e2d9-478c-acd3-84a5d0b191bc.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](afd5af64-3446-490c-a7c4-e87a8743a933.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](b61e1bba-3d9c-4220-8cd0-1805726a89de.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](c4183ad4-c2b5-4bb0-a216-172c2b1bec6d.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](c7378e51-88b9-45fb-8c24-699ff765666e.md) · *ft*
@@ -182,6 +191,7 @@
 - [Letter: A Labour rebrand idea](7a04c351-f8f3-4bfa-9d21-5cb2bdc2516f.md) · *ft*
 - [Japanese consumption is suffering from a pandemic-era shift](82b51adc-2f2b-4513-96f0-f32f01c36757.md) · *ft*
 - [Letter: A crisis, yes, but shortage of houses is not the reason](c0fa7023-e216-48f8-806d-b71f7023decf.md) · *ft*
+- [Letter: Challenging the claim that Ireland needs higher taxes](ab868169-897e-4be2-b00a-18dc5ac51d74.md) · *ft*
 - [Correction: Alexandria Ocasio-Cortez](219b8579-2746-435d-9ee4-ab99710f166e.md) · *ft*
 - [Letter: Corporate Britain’s salvation lies with Pension Protection Fund](37167e49-ad0d-49d6-b99a-a7c7d1a7b604.md) · *martin-wolf*
 - [Venezuela government and political opposition to revive talks](2ad35299-fb3e-407b-b492-134001f1a75f.md) · *markets*

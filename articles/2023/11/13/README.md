@@ -1,7 +1,8 @@
 # 2023-11-13
 
-115 articles · [November 2023](../README.md)
+180 articles · [November 2023](../README.md)
 
+- [FT Crossword: Number 17,573](74310a52-4761-4a86-a637-5d87ae4f1aae.md) · *ft*
 - [Tony Blair open to humanitarian role in Gaza](f140a7f4-2541-4db2-8240-8f13600b3aa0.md) · *ft*
 - [Letter: A welcome break from the usual commentary](3087939f-a5b0-4906-947b-e490e27b22c3.md) · *ft*
 - [Letter: It’s an issue when quantum does room temperature AI](c441b976-974c-4e32-95a6-b7e748cd6c73.md) · *ft*
@@ -11,6 +12,7 @@
 - [Economics class: Local leaders seek to reverse 40 years of UK bus privatisation](e4589602-bda9-4051-8ea0-3950d3a7ae58.md) · *ft*
 - [Politics class: ‘People are frustrated’ — Gaza war opens rift among US Democrats](82eddcdd-0503-435f-8b16-3e8929f51718.md) · *ft*
 - [Geography class: To fix towns, politicians must not forget about cities](a67f950f-f3ce-4454-b0cc-96d97ee1cd43.md) · *ft*
+- [IB TOK class: Let’s pause for breath and consider our shared humanity](688cab81-0cb2-4084-b57e-4ea6ff557fcf.md) · *ft*
 - [Letter: Your correspondent is walking the wrong moors](4bd03f9d-963b-4bbf-a587-42e1219c68c5.md) · *ft*
 - [Letter: Labour statistics were devised for an age of closed economies](2e6fda1b-a0b4-4b32-bfbd-b4f3cdae5d3d.md) · *ft*
 - [Whitehall seeks to turbocharge recruitment from the private sector](32530621-100f-490c-9337-2965c82c0661.md) · *ft*
@@ -19,32 +21,59 @@
 - [US senator Tim Scott drops out of Republican presidential primary](077932f4-1f1b-4745-84cb-f666df454914.md) · *ft*
 - [Argentina’s presidential candidates clash ahead of pivotal poll](7ffb7131-1e98-4fd4-ae5a-476649fc5443.md) · *ft*
 - [Comfort cooking with vegetables, with Hetty McKinnon](1fd8a35a-b33a-4048-ae00-037af4256915.md) · *ft*
+- [Best books of 2023 — Audio](a43c8152-de40-48ab-a937-a198b40275c8.md) · *ft*
+- [Geopolitical risks worst in 50 years, warns oil services boss](431fccf7-7692-441f-b20f-d2fdfbd04f2c.md) · *markets*
+- [Tusk and Morawiecki tussle over Poland’s financial regulator](099be3fb-f1ac-43ef-960a-c94620bb49e2.md) · *ft*
+- [EY executives clash over mandatory retirement age in leadership race](0ed799ef-1cc5-49f3-8c9d-a755a99ed3ea.md) · *ft*
 - [Xi and Biden to try to ease tensions as Taiwan looms over US-China talks](908acb66-7e74-4f22-bfae-c842a44b668a.md) · *ft*
+- [Trevor Noah’s new podcast is a festival of fawning and flannel — review](c11f7754-3e31-41f2-a47e-2e646626ebb2.md) · *ft*
 - [OpenAI chief seeks new Microsoft funds to build ‘superintelligence’](dd9ba2f6-f509-42f0-8e97-4271c7b84ded.md) · *technology*
+- [Best books of 2023 — Crime](7649f9de-7c6c-41c3-b1b5-a5759b262410.md) · *ft*
+- [Food industry calls for more time to implement EU deforestation rules](9f0c3e88-b72b-4570-bed5-8a9d36c3f7bc.md) · *markets*
+- [The real regulatory risk highlighted by a booming US Treasury arbitrage](4792eb08-4427-4cc3-a607-022ff8ad3c74.md) · *markets*
 - [Peak lapels aren’t just for gangsters](f5a5cba4-5d60-4a4d-97ff-c3fa6c473f67.md) · *ft*
 - [UK Takeover Panel falls victim to deal drought](280ff01d-2535-4a8a-bea3-3689947e7a27.md) · *ft*
 - [UK to press ahead with carbon border tax in 2026](f9c824e4-6f3d-4aaa-94da-6b95b63e1512.md) · *ft*
+- [Carmakers step up EV discounts in bid to stem global demand slowdown](ae42f287-e325-423b-9e69-03416a3826ba.md) · *ft*
 - [Seven of chef Paul Ainsworth’s top London restaurants](e8a31920-e3bc-453d-b508-e86e793d3c9d.md) · *ft*
+- [Best books of 2023 — Travel](b39e2938-ab83-49be-a23a-fa7c8bb180a6.md) · *ft*
 - [Brazil’s sinking city weighs on Latin America’s largest petrochemicals producer](35dbff19-26b7-4df8-ad78-2b2259ff7c8c.md) · *ft*
 - [Small packages are causing big problems in the US](1fe394c6-6fe4-4093-aa68-1a4d251f1666.md) · *technology*
+- [The return of productivity gains for the US economy](61b8574d-724c-4486-b6b0-21191c22d476.md) · *ft*
+- [Introducing the kip-fit system, the bed that’s also a gym](c97b326e-4d03-4c12-b5f2-f0183f984039.md) · *ft*
+- [‘Video of horrors’ compiler on a mission to tell Israel’s story](9382c05b-c9de-4228-9f6b-8acebb8d601e.md) · *ft*
 - [Best books of 2023 — Business](68a8239e-4da8-47c7-8409-b4280d5f7db2.md) · *ft*
+- [Controlling debt is just a means — it is not a government’s end](03cbcd71-7267-41bd-9071-560f7f8a3d5d.md) · *martin-wolf*
 - [‘They have no other option’: charities struggle to cope with England’s surge in rough sleepers](6d5cccee-fa01-4aad-b8b7-60d7fe0c5390.md) · *ft*
 - [Introducing: Life and Art, from FT Weekend](cad968fc-35db-49b5-9cf0-293853b0983c.md) · *ft*
 - [The hack that halted the US Treasury market](9edbf8b4-b301-4bd6-b33f-1e0ed9117dd9.md) · *markets* (technology)
+- [Transcript: The hack that halted the US Treasury market](836f9d84-07a8-40b2-a2e2-695aca769b7a.md) · *ft*
+- [FTAV’s further reading](6c064eac-8e0e-45f8-a3a6-3711bb93d034.md) · *alphaville*
+- [Transcript: Comfort cooking with vegetables, with Hetty McKinnon](a82ea0db-e5e9-4a26-946e-2b7154160db0.md) · *ft*
 - [The Bank of England can’t afford to sound soft on sterling](b17a5783-311b-4e30-83bd-90f916e87a16.md) · *alphaville*
 - [Why the delay to the EU’s next package of Russia sanctions?](92e99d05-4854-4086-881c-f593a656304e.md) · *ft*
 - [Asset Management: The ‘wizard of Westport’](48d33b92-dcbd-46a4-ab84-ea76ca7bd898.md) · *ft*
 - [Why consumers feel so glum](08ce3d35-4725-47ae-afa9-36770867a41e.md) · *unhedged* (markets)
+- [David Cameron returns as UK foreign secretary after Suella Braverman is sacked](36a8752c-b73e-4197-94c1-e657d1a65160.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](16f13213-0aee-43ea-8c30-6b884e9b73ed.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](1a740463-6e02-4d9b-949e-7a24cb3cb9a3.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](21de5fce-5591-44df-9c6a-2ca509779baf.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](23b67e10-fac9-46c5-948d-7004629d325c.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](3099d84c-4453-4c9e-a561-247862750244.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](30a25c59-c38b-4804-8894-5226585c1188.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](3546048b-85f0-4b15-815e-053c6281a653.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](392018ef-e9cb-4211-ac16-0da0720b9e9c.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](3e376a2e-42d9-46d8-8f19-5eca28dbe2aa.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](428a6cb7-0929-495d-8076-7629a51fc258.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](445d11b6-e1a4-45e3-8ba0-d675e4476b5e.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](62f4cd27-e663-4d88-ba2e-0d792693ed00.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](73887c5e-ca63-4e44-8981-98fe0170716a.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](815a580e-0e87-4d9a-9580-537a1378adae.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](81cc96e5-5593-42cb-a975-c12460e37066.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](898fc3c1-f797-4251-8674-de6d4c23cec5.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](9dd2f2ce-0718-4311-9924-2ecc8635e42c.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](9fcfac6d-7832-4000-9668-3af712bd2367.md) · *ft*
+- [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](a86e6fd8-d45f-45a4-a739-741c5bd1cdf4.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](c2808bea-d4fb-4bcd-be3c-aaf6e5451970.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](c549575a-e0b2-4ace-8e97-cb9951b1f7e3.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](c866aeb0-2495-44e8-bc8f-e5e806c7be1d.md) · *ft*
@@ -54,32 +83,48 @@
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](ddb329cf-7b53-4785-9df3-d45460a34111.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](e29e1431-5da0-48ae-893c-75d91f5bceb9.md) · *ft*
 - [UK cabinet reshuffle as it happened: Suella Braverman sacked, David Cameron appointed foreign secretary](e88e978d-5da6-45f7-9c38-7ed59631b7d6.md) · *ft*
+- [British Land rebuffed Meta’s alternative tenant for London office](8fbe059e-7d69-4082-986e-d3cb72e8b9c4.md) · *ft*
+- [DUP boycott looks to be driving its backers away](50b9c3e6-6005-4eb1-9217-5a6a148db871.md) · *ft*
 - [Joe Biden says hospitals ‘must be protected’ as Israeli forces surround Gaza medical facility](e77560d5-c822-4314-ad63-c5359957b5b5.md) · *ft*
 - [Goldman Sachs: Everything Is Awesome](8a9bd1e9-459f-4acd-b4e8-db42682152d6.md) · *alphaville*
 - [London Spac ditches attempt to raise funds for insurance deal](b51c58fd-83d8-463b-b24b-37e8ceb80dda.md) · *markets*
+- [Investors miss out on sugar rush as they flee commodities ETFs](2194821b-b0b1-4794-b68f-c59f3bfe03c2.md) · *markets*
+- [Can the secrets of living to 100 translate to ordinary urban life?](1a79bf42-b4fe-4a73-97ce-27d9fd13e125.md) · *ft*
 - [Battery recyclers set to take centre stage](adffdc8e-278b-4bad-8b04-849cfb25872d.md) · *markets*
 - [And the winner is . . .](cce71653-07fd-4621-8493-141c27bad78e.md) · *alphaville*
+- [The Manchinations of Senator Joe](41d903c1-9880-41a6-b663-22439df15fd9.md) · *ft*
 - [Exxon to begin producing lithium to feed surging battery demand](03094aeb-ac3e-4634-bf6f-22579f74faa0.md) · *markets*
 - [German car parts supplier Continental to cut thousands of jobs](6ea45f17-9049-41c8-87cc-0350088136e3.md) · *ft*
 - [General Atlantic takes controlling stake in Joe & the Juice](af63cf37-048d-4d8b-bb79-5b4c8d7c960c.md) · *markets*
+- [China, Russia, Iran and the prospect of American retreat](90f4abbc-9fce-4870-85b0-53e0e862d6b5.md) · *ft*
+- [Rishi Sunak sets up fight with Tory right as he brings back David Cameron](c81199af-7f0a-4794-8020-c5bf05b57fa2.md) · *ft*
 - [Don’t get too optimistic about Biden-Xi](429bbfe1-4c0d-4c29-95b7-ef21c696fb56.md) · *martin-wolf*
 - [German charged with smuggling kit used to make sniper rifles to Russia](47a2dbdf-3f2e-4734-a743-c68daff2ea4e.md) · *ft*
 - [Didi: strong result gives IPO hopeful a ticket to ride](6d06dd63-0c98-42c5-937e-1bab19ba42c0.md) · *lex* (technology)
 - [Sunak reshuffle shows a government running on empty](c15f954f-1bf3-4f37-ab95-83e102cfd315.md) · *ft*
 - [The Block sold to Foresight Ventures in deal worth $70mn](557ece89-f5a4-4578-ae76-dee2eefa1ea8.md) · *technology*
+- [Chess: England seeded fourth at European teams as former Russian makes his debut](8a890f5c-410f-4e0e-bcbe-65b034880be0.md) · *ft*
+- [Five stars for Little Simz at Alexandra Palace — brags of greatness fully deserved](2d0610c0-4c1e-4ba4-aca7-11824359cf3d.md) · *ft*
+- [America should look to its own past in supporting Ukraine’s naval battle](1d936ac1-4280-404d-90f0-08536f2a60cc.md) · *ft*
 - [British Land: rejection of Meta stand-in marks an inflection point](8860e476-67d9-43f7-9805-afd63b8124fa.md) · *lex*
+- [Middle Eastern carriers place orders worth tens of billions of dollars](cb64fd4c-4bda-49b3-ac6f-8dce540f7b7b.md) · *ft*
 - [UK M&A laws: tweak government has no power to rally animal spirits](22704446-1242-4e32-b5df-e495cb7ab9f4.md) · *lex*
 - [AI robot uses meteorite from Mars to help make oxygen from water](3c6b8698-67fb-4b80-ac6e-0184c9bb9fb1.md) · *technology*
+- [What style of fireplace will look good in my home?](3b3bc63c-c51c-46c4-88cf-d2c65fdf04ae.md) · *ft*
 - [They loved the restaurant so much they made a baby](6c0be7e4-40e9-4cd2-901b-66db77763360.md) · *ft*
 - [Yes, the US economy looks resilient now — but that may not last](00bf3a0d-9f0e-4f36-9a57-86b8f8313cdc.md) · *ft*
 - [Labour vows pensions review in effort to boost funding for UK growth](d284c826-3740-4cd7-a0d7-151736997316.md) · *ft*
 - [US meat producers: record beef prices stick a fork in profits](aeed266a-af56-4fcb-94d2-9da692fd4d17.md) · *markets* (lex)
 - [Xi Jinping and Joe Biden set to meet in effort to repair US-China ties](113c9daf-d8df-400d-b8ab-194f8b1c3b2b.md) · *martin-wolf* (gillian-tett)
+- [Corporate debt: PIK interest can dig borrowers out of trouble — temporarily](6a6b7513-833a-4612-b1ac-cc84387b6ec9.md) · *markets* (lex)
 - [David Cameron’s return reflects a vacuum in strategy](853272a2-ed3c-407c-a590-51c64b465702.md) · *ft-view*
 - [Maryanne Trump Barry, sister of Donald Trump, dies at 86](dc028ed5-a890-480a-a99a-3a5464f30fc1.md) · *ft*
 - [Pedro Sánchez faces vote to remain Spain’s PM amid anger over amnesty deal](6babdcb4-117f-4593-a05d-f972cd692f78.md) · *ft*
+- [Xi Jinping enlists Flying Tigers as China’s propagandists seek warmer tone on US](33d39f0d-343f-483e-b6f3-4913542fbc40.md) · *ft*
 - [US Supreme Court adopts ethics code after disclosure controversies](10ee2adc-ee83-4f7c-b66a-79a509a1faa7.md) · *ft*
+- [Is this the age of churn in UK politics?](0d515136-5040-4b9e-aaf8-380c33b16fb8.md) · *ft*
 - [Blue Apron: meal kit maker is chopped up, sold and reheated](28af8925-085d-4e47-8b06-cf71e6272e86.md) · *lex*
+- [FirstFT: Almost no Russian oil is sold below $60 cap, say western officials](cf85dd6b-e332-4008-8492-640196572e99.md) · *ft*
 - [FDIC boss grilled after ‘horrendous’ harassment revelations](f24bc993-f799-4c9b-a3a9-8d334e32211a.md) · *markets*
 - [Judge narrows charges in corruption case that led Portugal premier to quit](3dec8ec5-f1a0-42ad-9332-23c655c2cbb7.md) · *ft*
 - [US oil analyst fired after ‘antisemitic incident’ tied to Israel-Hamas war](cc5d847c-54cf-4dff-bc08-1b649d9d8d03.md) · *markets*
@@ -93,24 +138,44 @@
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](32cb49d6-c435-49a4-bee0-a86960598608.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](3e7e999f-7016-4798-abd1-b8193b367248.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](3ea47dae-9425-4f47-8f53-ac81fc3e1827.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](4209db88-7551-4645-9bae-62d4b40935a8.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](42bab2b4-17ab-4ff7-ab6d-d5e46fac654e.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](4786cdd4-b3c4-42b4-af57-0e38bbbe9f1b.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](4a7bf589-59f4-447f-8121-57214f9dfcfb.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](4e3da983-e542-496d-8fbe-44c775a7e74b.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](4fc8ce10-92bd-478d-829f-f2184c6cda6b.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](503834ba-84fd-40eb-8b04-14f2bd49a040.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](53d8bc4e-cdec-45fc-98d3-5d8390020800.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](5772b56b-a4dd-448f-b2b9-f7c87acecd68.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](581dca7a-7ab8-4dac-81bf-75a526a06c54.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](613faebc-9605-45ac-aaf9-4d526a473d3e.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](64c9ecd6-1324-449d-aae8-0e89c2d4cd83.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](6d7d0672-26fd-4bb5-9210-21eaa93acea2.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](765a37fc-90f6-417c-bf1a-23c84c337138.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](77815d02-a331-44b8-828e-4fd87b06c30e.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](77cd88a0-c639-4e53-86ef-aa2a0d6d8be1.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](7e85ea30-4d8b-4465-92f1-530139c3860b.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](82603bb1-3da6-4dc8-8347-5b236830cebb.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](849776b4-cd20-46a6-a284-74b4bba1a3b4.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](8c2c0081-5415-4696-902d-7eaedf3d31e7.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](9321b208-6b72-4a80-a215-bf8939c0350c.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](a401fc8a-8b61-4877-87dd-884efac46e85.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](aa585b81-eac4-4800-9325-867b4f7b0c05.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](aac57d01-df6f-4ace-b243-7fae992b99ea.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](b098b8a2-c162-4c18-af04-a362ffee89e7.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](b1178c66-ada2-42eb-b6bf-2dfa141910cd.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](b522ef0d-f449-4b5b-ba88-f9d23dd777cd.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](b53afae8-a648-499e-ad9a-c15a386cb883.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](bb5f9fdf-0caf-4b97-a3e3-599dd15f1231.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](bc4fdc5b-79a2-4fc6-b87a-de61c55d979d.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](cb691433-88dd-453b-8cae-ee4e9323de2b.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](cba6d373-0874-4362-b296-316b51b38540.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](d5e6ffdd-2b45-4577-bfc4-b2b6325e75ab.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](d6ad5b0a-c18f-4288-bbe7-06d642b0eb42.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](d6be680c-5043-4f19-ae9e-2809395454a2.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](da321bca-4983-48be-b3e8-6faa234057f4.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](daa0c72a-5141-46e2-9a8c-2aec79366213.md) · *ft*
+- [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](de2c2f1d-0575-43b2-85a7-ff1cffef45be.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](ea9e63cc-a354-4918-b9dc-346c91c7b56c.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](edcb9da7-bf71-4658-b5d9-5690aad75c8f.md) · *ft*
 - [News updates from November 14: US inflation falls to 3.2%, King of Jordan calls for end to Israel conflict](f95e7290-1f60-4c39-a540-0ad0d67dad5f.md) · *ft*

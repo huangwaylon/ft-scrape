@@ -1,5 +1,85 @@
 # 2023-12-05
 
-1 articles · [December 2023](../README.md)
+81 articles · [December 2023](../README.md)
 
+- [FT Crossword: Number 17,592](08f0e3ce-939e-4dce-94e4-ebeb9af10e0b.md) · *ft*
+- [UK regulators put onus on porn sites to check users’ ages](ae6fd70f-82ff-4254-b1d0-a26ec120eec4.md) · *technology*
+- [Letter: Decriminalising hard drugs would be deadly](0f5c9eab-79a1-485c-afe2-65f0b2eb4ea7.md) · *ft*
+- [Toyota’s $2bn Denso share sale spurs hopes of governance revolution for Japan](7fca86b6-712f-40de-aacb-aa319d7fbbb6.md) · *ft*
+- [Sir Keir Starmer invokes Thatcher in interview](4e26e805-3e04-4fab-b8ff-06f16bfdaed1.md) · *ft*
+- [China tries to bridge economic policy ‘credibility gap’](21255a46-6a6e-4bba-b5b2-df72cf1dc969.md) · *ft*
+- [Quantum computing: IBM timeline could power up funding](4128ba69-a30f-4ec7-b7c6-0c6184896cc0.md) · *lex* (technology)
+- [Men’s jewellery gets romantic](a12e4f55-dc1c-4cd1-be27-cf7c94172024.md) · *ft*
+- [Transcript: Episode 1 - Murder brokers](73c3c811-ccbd-4ad8-9fa2-6574648ea44b.md) · *ft*
+- [Transcript: Episode 2 - Cocaine CEO](407e5ffc-9238-4ffd-a507-dd8a0156a5e9.md) · *ft*
+- [Superintelligent AI: Transhumanism etc.](8e6d370d-f78e-4889-be35-e263d248e370.md) · *technology*
+- [Venezuela votes for a land grab in Guyana](9285373f-f1bd-402a-a7b0-3e3b32f7cc0f.md) · *ft*
+- [CBDCs still have not found their raison d'être](6b66dc28-e709-4eab-9641-5eddad3f77dc.md) · *markets*
+- [Chinese investors drive rally in local government dollar bonds](4c2df77e-40f4-44f8-9bb8-b405a78cbc5e.md) · *markets*
+- [Take refuge in the gossip of the gilded age](a47e8bf2-2192-4b2b-98db-08e4e21beb52.md) · *ft*
+- [Houthi attacks on vessels in Red Sea sound alarm for global trade](077b3396-20b4-482f-9423-99aab98bb2f8.md) · *markets*
+- [Law firms feel chill from affirmative action ruling](5c9e7cc2-56a3-4537-9867-159fde9fbc1f.md) · *ft*
+- [Novo Nordisk seeks to use obesity drug findings to prevent weight gain](63092b84-1ec6-42cf-85ba-f4578f31d3ab.md) · *ft*
+- [Specialist lawyers lead cyber counterattack](70a2823e-2cc9-48a3-8b0c-7c95b8babd94.md) · *markets* (technology)
+- [Signa Holding debts doubled in the months preceding insolvency filing](8ee100dd-d884-4507-b2b1-46c0e2fee1ee.md) · *ft*
+- [Transcript: Venezuela votes for a land grab in Guyana](1e5bce45-1b9c-42c1-a33f-7deb912d450e.md) · *ft*
+- [Standout examples of in-house lawyers’ work](e7abfd36-600a-481c-ab21-5e970a34670a.md) · *technology*
+- [Business of law: best examples in legal work](c78c9e64-3405-469b-8b6d-58f37d8bbfa1.md) · *ft*
+- [Top legal practitioners who lead in their fields](89690990-75f9-4172-97cb-b324407f639f.md) · *ft*
+- [FirstFT: Moody’s cuts China’s credit rating outlook](d70eb2a4-d836-462f-90d3-65560c8de243.md) · *ft*
+- [Transcript: Superintelligent AI — Transhumanism etc](14123e16-25ab-45f1-912d-34ffcf0c8177.md) · *ft*
+- [Transcript: Investment Masterclass — What’s in your global tracker fund?](c8d03260-91e1-45da-b55b-e00086c5f9c4.md) · *ft*
+- [The jobs market is still tight](4aab2419-e600-4028-86c7-51195ba41a29.md) · *unhedged* (markets)
+- [How big should a US law firm be? Plus: top 35 innovative firms](5349b439-736e-4052-bce8-e85532e2ebb6.md) · *ft*
+- [COP28 finance leaders try to revive decimated carbon credits market](c0c6a401-5a15-4446-b4a5-d441193862e6.md) · *ft*
+- [Thames Water to be investigated over financial stability and dividends](d6438dac-847a-4842-aa07-637ae049f141.md) · *ft*
+- [Investors ask if the price is right for buying into India’s growth story](2563da99-a170-482a-825d-1f14efabd8ac.md) · *ft*
+- [Moody’s cuts China’s credit outlook to negative](13d8b396-04bb-41cf-a7d0-196a6c47a776.md) · *markets*
+- [Contaminated blood bill of up to £10bn heaps pressure on pre-election spending promises](97eaefac-f361-4475-9d33-b0415a5b13bb.md) · *ft*
+- [More US holiday shoppers turn to ‘buy now, pay later’ loans](19128b12-4584-46a1-b464-39e2db19c8f3.md) · *ft*
+- [The true extent of damage to schools from Covid-19](a6577905-19a6-4825-a0f4-b49843a6d75c.md) · *ft*
+- [Hang your walls with art for a worthy cause](85f8dc90-0bf4-41a9-96d6-97aca16fe042.md) · *ft*
+- [Uncorking the legacy of a life-changing som](4f324b09-4382-455f-b5e9-403cc8f8a5b5.md) · *ft*
+- [London Stock Exchange suffers new trading outages](4ae3a7f0-e181-47af-8f86-b6200781f141.md) · *markets* (equities)
+- [Giancarlo Giammetti: ‘We couldn’t launch Valentino today’](1bc3f6a1-3477-4762-96cb-7c596c5e0949.md) · *ft*
+- [Has the G7 price cap worked?](512a30c8-382f-43d8-926c-41f35f2776fa.md) · *markets*
+- [The Metropolitan Museum’s rehung European galleries are a triumph](ea834966-67b5-4977-bf35-bfd29e41651e.md) · *ft*
+- [Voters don’t want to hear the fiscal truth](0c458668-9bb6-449d-aaeb-1f76dc718bf0.md) · *ft*
+- [Inside France’s courtship of Binance](47fe6542-d000-4051-86d9-feb0055697da.md) · *alphaville* (markets)
+- [The public are clueless about inflation](78ba05d8-d712-494c-95e1-d58567754325.md) · *ft*
+- [TikTok nears deal with Indonesia’s GoTo to restart ecommerce business](5f1abb69-1af2-417b-b337-0514a4d060f2.md) · *technology*
+- [Saxo’s outrageous predictions for 2024 sure are outrageous](50e80f38-b51e-4343-ab8f-d98da1f6905d.md) · *alphaville*
+- [What REALLY drives stock market returns](53474ba0-e845-440b-bfb3-697a5fc247d2.md) · *alphaville* (markets, equities)
+- [Junior doctors in England to stage fresh strikes in December and January](492f5a7c-accc-4815-b328-bac5a71bbed7.md) · *ft*
+- [Airbus: political kite flying not needed to get new plane aloft](10c337ff-9980-43d2-8e12-a18fb93e535a.md) · *lex*
+- [Wells Fargo earmarks up to $1bn for ‘unanticipated’ severance costs](0e35852e-aa92-4a63-ac64-a9c611679c03.md) · *ft*
+- [Trafigura accused of multimillion trading cover-up in London’s High Court](3e12dad6-014e-46b8-9681-405801f6c1f8.md) · *markets*
+- [Signa administrator sacks company’s party planners, hunters and jet crew](101b1a6c-f792-4f52-b630-466de95d9b9d.md) · *ft*
 - [US healthcare: the Medicare gold rush is on](c27708f6-cc88-4e28-a542-c59a3a634527.md) · *lex*
+- [US Supreme Court appears wary of upending tax law in closely watched case](4f4bcfb9-a7de-4842-a073-d899455b884f.md) · *ft*
+- [Ministers to time UK blood scandal payouts to avoid jeopardising pre-election tax cuts](7a2f2859-eab7-4670-87d3-8385bb067f72.md) · *ft*
+- [Oil and gas industry turn up in force at COP28 in Dubai, UN data shows](2e22a715-9fe3-4814-8946-4158c3d6a6fd.md) · *markets*
+- [UK migrant families left in limbo over new income rules](44667d25-13ab-4d20-bc67-b5ac414c1dc2.md) · *ft*
+- [Transcript: Gold just set a record. Why?](1ee1054d-c2da-4df4-8b08-e05d60b00b5d.md) · *ft*
+- [Transcript: What was the best business book of 2023?](0dac1d9e-15c5-4a2e-ba01-854a3177d273.md) · *ft*
+- [Thailand PM Srettha Thavisin faces hard sell with $14bn stimulus handout](3724dda4-81aa-40a4-8192-133265f58e74.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](204909c0-80c6-43ff-a5f2-dbc7a2c578a5.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](22a43df1-11ed-47d9-a629-c6e75d49bd76.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](3d1d3f6d-ae72-475e-803a-13588c417f85.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](6f4f2b36-403b-451e-95ee-98cf1730e308.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](70e26798-21e9-4fb8-995f-127800fe6897.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](7200efd6-5cff-47ba-9311-0334902702b0.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](76faab85-06e4-49af-a51b-db8c6b0f1119.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](87c68c07-101d-455b-a6f8-60bde7a6bf4e.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](8b3fb959-fad5-441d-b36d-cf8a77724640.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](9293356c-4349-44ab-b214-0b132520d2fd.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](97e4b239-22b8-4ea7-809c-3643db874cf2.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](ac45345c-f96d-4784-8ac0-42d9c4b69e34.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](c082f426-b1dc-4dd5-848b-76b880eff48a.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](c29545eb-8372-4009-af85-cfc4d6a5b53e.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](c3363816-f1cf-4589-9d59-9cd2b1d0164c.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](c5ad3c60-29b0-4a0b-b64e-76a04c7cff65.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](cceaf5f5-3c17-4511-b14a-96288abecd16.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](d350147c-14a5-41d0-a854-4d387ac2a0a7.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](d387c332-f1c5-4cc1-b73b-dd8bb1b6b497.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](e323be77-3fb1-42d7-84b7-fee724faf4c2.md) · *ft*

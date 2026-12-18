@@ -1,44 +1,66 @@
 # 2023-11-08
 
-104 articles · [November 2023](../README.md)
+156 articles · [November 2023](../README.md)
 
 - [Charles III announces his government's plans](f3489cfa-d0cf-448f-b436-d5e873373ab3.md) · *ft*
 - [Correction: Vivendi](7ef5df8d-32df-4643-84d5-7dc5b8cf4c1b.md) · *ft*
+- [Letter: Does AI under­mine the case for Stem skills?](4abf4ae8-e57d-4270-a049-c7199c8e0635.md) · *ft*
 - [Letter: India’s elect­oral bonds](87fd25f0-37ed-483f-b80d-556d6c3edfdd.md) · *ft*
 - [Letter: Best advoc­ate for a deaf child is an informed par­ent](4df89fda-272c-44b8-8458-e8749216bc76.md) · *ft*
+- [FT Crossword: Number 17,569](7415fa56-d8bd-4856-88df-c1accc23c2ec.md) · *ft*
+- [UK recruiters register sharp rise in jobseekers as employers cut back](397fdd9d-1757-4108-80ce-1e0b2a2bd3a9.md) · *ft*
+- [Google/Epic: game designer unlikely to win battle over app fees](25204eae-beda-4413-b640-2763af488a69.md) · *lex* (technology)
+- [Letter: Lurches in money sup­ply are proven Brit­ish men­ace](db6f5c8d-4ad4-4b20-9632-86680e02188e.md) · *ft*
 - [Six champions of generative AI innovation](0138bbd5-4266-48a2-a81f-c04549fa4f00.md) · *technology*
 - [Letter: Leave credit to the yield curve, not to cent­ral banks](18c74820-2c68-46a9-906d-8a63beb55d6a.md) · *ft*
 - [Multibillion-dollar South Korean arms deals at risk after Polish election](a157b00f-e4c8-41e4-8a75-437b54b683d7.md) · *ft*
 - [Letter: City looks to the chan­cel­lor to real­ise space ambi­tion](12ca466b-0075-4293-8266-00a973941d25.md) · *ft*
 - [Will the union ‘renaissance’ last?](9b7aa3bc-757d-4794-8d0a-46ba8939d9e4.md) · *ft*
+- [Israel plans for ‘indefinite’ grip over Gaza](51b92dc1-486d-4ed3-854d-0df275b81a84.md) · *ft*
 - [JPMorgan plans active ETF expansion in Europe](62d886ed-ba8d-4105-bd5c-53c32d0cbcd9.md) · *markets*
 - [Science needs diversity more than ever](4c378024-c3ec-4171-a0e6-4c5ad159336e.md) · *ft*
 - [UK fund managers are bracing for ‘anti-greenwashing’ rules](ec9d42b5-c230-40af-8a0e-611472c7bddf.md) · *markets*
 - [Military briefing: the battle for Gaza City](871ebd3c-6bc5-45b1-b46a-94ddc02a70de.md) · *technology*
+- [When will I start caring less about everything?](8d069e2f-57c5-4aa3-9a26-cbb57d4079c3.md) · *ft*
 - [Every Man for Himself and God Against All — Werner Herzog’s reality check](71af0c97-abf9-4923-94ba-d67a0dd38c00.md) · *ft*
 - [Free lunch — an Amy Hwang cartoon](c59de9d0-9c2c-4dd4-b64d-9312b84c2742.md) · *ft*
 - [Green power: how companies are taking charge of their own destiny](7f41dbb7-f2e3-4787-bcca-e08dd7610a37.md) · *ft*
+- [Investment trusts: the search for reliable income](f815d550-c5d0-43f6-a2c8-47ab1c07ca82.md) · *markets*
 - [Pieter Omtzigt: the radical centrist who could become Dutch prime minister](98eebe44-3cbf-43a8-bd47-415adf81ae57.md) · *ft*
 - [Office recycling bins turn us into monsters](ddbe5ced-bbfe-47c8-8674-fb388f5aed70.md) · *ft*
 - [US beef prices hit record high as drought threatens cattle herds](cd9776f6-1142-4a1b-bdcd-1aa53cc73c09.md) · *markets*
 - [UK set to unveil regulatory regime for ESG ratings industry](61a61fc5-fedd-4c01-bb24-99c1606d446d.md) · *markets*
+- [Central bankers split on whether war-related energy price jump would fuel rates](558d9b8a-d281-4ae9-8815-016710a3d81a.md) · *markets*
 - [Letter: Spain’s Catalan amnesty will not foster genu­ine recon­cili­ation](d6d00eda-1002-498a-9f40-642e237f74bd.md) · *ft*
+- [Cellist Abel Selaocoe: ‘What I love is being able to tell a good story’](a1d4056f-48cd-48bc-afdb-8616634c72d1.md) · *ft*
 - [Investment trusts: understanding discounts — friend or foe?](bbbeaa24-368e-451e-b23a-7156f1d37505.md) · *markets* (equities)
 - [How can we save money on divorce fees?](0ed772a0-35d5-44f5-9991-eeacc31c97b0.md) · *ft*
+- [Claudia Sahm: ‘We do not need a recession, but we may get one’](3213f700-26a7-4d84-aca0-d7cc5bf11484.md) · *ft*
 - [Ron DeSantis’s biggest donor is considering backing Donald Trump](1c4d3643-dee7-4070-b74a-f2baf1a57dc8.md) · *ft*
 - [The splendid reinvention of Abbaye des Vaux de Cernay](8edfc3fb-9e75-44f3-9287-6b4e95795459.md) · *ft*
 - [Carlyle finds a new cost-cutting target — itself](a6eaa361-a387-4d40-b91c-1481ba81ae2e.md) · *markets*
 - [Israel plans for ‘indefinite’ grip over Gaza](705db888-7bc5-477f-9c62-9325e7580df9.md) · *ft*
+- [‘Hot mess’ as Earth heads for warmest year on record in 2023](3ea3a692-dc36-4748-b3c3-d0c8bba5b86f.md) · *ft*
 - [Soaring wage growth risks blunting eastern Europe’s edge, IMF warns](fd88d374-ebd7-4905-b822-d40ad59d52d6.md) · *ft*
+- [PwC Australia cuts more than 300 jobs after tax scandal](71eef3da-2223-439b-96dc-12919f31c669.md) · *ft*
+- [Why Brussels is seething at Italy, Germany and Austria’s migrant plans](3917ffac-e7ca-49d7-8043-ff5dd7d42e79.md) · *ft*
 - [What investors should know if Trump wins in 2024](59acb713-de32-4436-8c23-723dbe1bef87.md) · *unhedged* (markets)
 - [Luxury brands slow to improve transparency as consumer pressure grows](8327c1b7-eb41-41b4-996c-6146b949913c.md) · *ft*
+- [US House censures Rashida Tlaib over comments on Israel-Hamas war](57e78fc5-6c32-4192-b1fb-8534629949eb.md) · *ft*
 - [Commerzbank to almost triple shareholder payouts after profits soar](b9561b3b-42b4-472b-8061-5afe90846c72.md) · *ft*
+- [Marks and Spencer to pay first post-pandemic dividend](56a276b0-72cf-4998-9555-03cb76084e92.md) · *ft*
+- [US lends $553mn to majority Adani-owned port in Sri Lanka](f5111240-7d00-426e-b7ef-d340c7ec59f5.md) · *ft*
 - [Scania to launch pay-per-use electric truck joint venture](b97911a3-ecc1-4c0e-89a8-1dca01fa3ce8.md) · *ft*
 - [Pub quiz showdown: Alphaville vs Unhedged](d5c831b3-2288-4064-b15c-fca5197c0764.md) · *ft*
 - [FTAV’s further reading](188670a6-5773-423a-a831-b5227eb550e1.md) · *alphaville*
+- [Fresenius sells fertility business to KKR and GED Capital](419250d5-3a3d-459f-ad1c-061af98c53b1.md) · *markets*
+- [Looking ahead to 2024’s biggest horror show](5609bfe0-1a4b-4ba5-b8f0-64429111cf18.md) · *alphaville*
+- [Palestinians flee as Israeli troops battle Hamas in Gaza City](05ec1912-d077-4ad9-bd14-d17ca297cf67.md) · *ft*
 - [UBS raises $3.5bn for first AT1 bonds since Credit Suisse takeover](d8a4dc31-ac20-4bac-8167-c32e3e282bcb.md) · *markets*
 - [King’s Speech: Sunak’s strategy is divorced from reality](c94e5222-923e-41c1-9983-762fa0fcddd2.md) · *ft*
 - [Lloyd’s of London pledges $50mn over ‘central’ role in the slave trade](5ff122a2-61f9-4f14-b112-cfba7a4b2f00.md) · *ft*
+- [Bridge: Assess from which side of the table a lead may hurt more — then ‘right-side’ your contract](04a29313-6992-4b52-94f7-57eb84adf690.md) · *ft*
+- [Bank of England’s Andrew Bailey says ‘too early’ to talk about interest rate cuts](e5070880-f665-47b1-b8ad-dc3fbc3f5978.md) · *ft*
 - [EU to move ahead with Russian diamond ban next week](cb880ddc-cdde-4aa4-b66d-92b8fd277de4.md) · *ft*
 - [Political adverts must disclose the use of AI, Meta says](2af12eb2-6967-49fc-aecb-4f9cea3a8b08.md) · *technology*
 - [Salt cod and pappa al pomodoro — a Rowley Leigh recipe](08fbb4e4-bd89-4af7-8408-0162225e383e.md) · *ft*
@@ -46,14 +68,20 @@
 - [Nintendo: more movies should power up revenues for game group](e66cbc79-e07f-439b-b91e-075b0baabf8c.md) · *lex* (technology)
 - [SoftBank paid $1.5bn to WeWork lenders including Goldman Sachs days before bankruptcy](020d78ab-c487-4586-a636-eced0368f531.md) · *ft*
 - [Amazon expands healthcare push with One Medical benefits for Prime members](90fdcadf-7ec4-4fcc-9847-c6f96e445de2.md) · *technology*
+- [Will big bets on critical minerals pay off?](2c4f9bdb-eead-47ad-b2b4-79729aaab035.md) · *markets*
 - [Offshoring the euro: London calling?](1396607d-c612-46ad-bee3-3d7c0c4c07bd.md) · *alphaville* (markets)
 - [Jeremy Hunt rejects calls for £1bn for NHS in England to cover strike costs](ee4c126a-55af-4ae9-9c82-a84ca92f45b6.md) · *ft*
 - [Crédit Agricole warns of slowdown in mortgage demand in France](cbf2067c-7457-48a1-b216-8634e13d0c50.md) · *ft*
 - [Big hedge funds pay ‘silly’ money, says founder of Europe’s largest manager](94422a16-5e9c-4f67-bb63-c8879c2da5c4.md) · *markets*
+- [The strategic confusion at the heart of Rishi Sunak’s final push](56928e40-4f69-4649-8978-35eafb74d236.md) · *ft*
+- [Dissecting Gensler’s Treasury speech](e2aa54f5-308c-4bb0-9f9e-b44b57fabe4f.md) · *alphaville* (markets)
 - [Vestas says plans for UK wind turbine factory depend on demand](a3c022d1-32bc-4b98-8871-66985e6173cc.md) · *ft*
+- [Mario Draghi delivers downbeat outlook for EU economic growth](39ec07ea-2ca6-4539-bf70-b0348347898f.md) · *ft*
 - [German arms exports to Israel surge as Berlin backs campaign against Hamas](1a09622b-91cf-4527-a887-f8f328bd7cad.md) · *ft*
 - [The Lex Newsletter: high drama on the high seas](59a94c51-5608-4b81-a3c2-a65feeef9c31.md) · *lex*
+- [M&S: Stuart Machin will find it harder to retain retailer’s new rhythm](4a93faec-546b-4f89-b6fb-36534c2ff374.md) · *lex*
 - [Backstairs Billy is a droll portrait of a curious royal relationship — review](801ad8f4-5c22-4855-a471-5333f3fb2750.md) · *ft*
+- [A triumphant show from Ezra Collective at London’s Royal Albert Hall — review](a0d1bb43-9c0d-4240-a427-008eb01e9da4.md) · *ft*
 - [UK sanctions oil trader Paramount and others over Russia ties](cf2a5151-456f-4361-a13f-5e339109d09b.md) · *markets*
 - [How the seaside sauna craze swept Ireland](1d075f36-6e58-485e-ae53-f4b93fe73d6a.md) · *ft*
 - [Turkey clashes with EU over stance on Hamas](8b6e72ae-b62e-4d5b-9322-2745024e9799.md) · *ft*
@@ -65,26 +93,42 @@
 - [Ivanka Trump testifies about Trump Organization role at New York trial](61e39b8a-652f-41a0-9796-ddb9ed251947.md) · *ft*
 - [Performa Biennial — New York’s mesmerising performance art festival returns](0c6b7762-5095-4266-afa6-5b8a0f106090.md) · *ft*
 - [The Marvels review — sugar-rush charm lifts a film of tonal spaghetti](ed68cc1e-09f8-448c-812d-60c84a30326d.md) · *ft*
+- [Tips to ease staff tensions](9acd8768-45d5-4413-8914-02ebbd5aaa15.md) · *ft*
 - [Vestas: the wind is turning for equipment manufacturer](7bf64073-116c-4aa0-9f7b-fb6d3a08b687.md) · *lex*
+- [Signa appoints chair to lead restructuring after founder’s exit](5dc9a32a-8e51-44a2-8b22-7e38e0707d80.md) · *ft*
 - [UK homeowners to be compensated for electricity cables built nearby](1963456f-b3ff-4918-906d-4b8d935b488c.md) · *ft*
 - [Blackouts — an ambitious compendium about queer histories](c0831235-7fea-4b16-b97e-3114d2ef1fc0.md) · *ft*
 - [Nexperia sells Newport Wafer Fab to US chip company for $177mn](cf295f39-4be8-4ecb-a8f1-963c94d9b1c2.md) · *technology*
 - [Gupta’s InfraBuild looks to sell $350mn bond to help repay creditors](55316b83-72fd-4852-ba71-0f8e89d156cc.md) · *markets*
 - [One year to go: US election race gets into gear](a45998f4-e887-4520-9c4c-98049a77f1c7.md) · *martin-wolf*
+- [Central bankers adamant rates will remain high, as markets bet on cuts](1c0def52-daa1-4152-9d7a-3361793e3601.md) · *ft*
+- [Robinhood: bitcoin price rally is no salve for trading woes](2b6af98d-e559-461b-96c6-ec34bf2e2c28.md) · *markets* (lex)
 - [Ex-top UK civil servant urged Boris Johnson to sack Matt Hancock, Covid inquiry hears](0d5be5a7-d531-494e-b0cb-9805cbc6b79f.md) · *ft*
 - [The coming wave of business bankruptcies](4fcf174e-deb6-48b0-aff7-f155a0aeb385.md) · *ft-view*
+- [Can things get worse for banks?](f4adeb80-28cb-4428-a26e-5608466c6359.md) · *alphaville*
+- [HMRC faces rising demand as more savers are forced into tax net](e008e5de-1a0a-4347-8b09-fb173d9564a1.md) · *ft*
+- [Republican 2024 rivals tear into an absent Donald Trump in Miami debate](ba8ac442-f734-470b-9996-73aa43887b62.md) · *ft*
+- [Airbus criticises Berlin’s export ban on fighter jets to Saudi Arabia](5521ada1-6bed-457a-9706-5f919524ce9e.md) · *ft*
 - [Bob Iger pledges to cut another $2bn from Disney’s cost base](dc65a735-75d5-47ca-8a8b-73e448caa684.md) · *technology*
 - [Chip designer Arm’s shares fall after disappointing revenue forecast](1c1fa6d0-4d10-4721-b47f-fea2170c250a.md) · *markets* (equities, technology)
 - [FirstFT: Republican hopefuls attack Trump](2fc0a518-b595-4a10-bf6f-9afaa8ef2809.md) · *martin-wolf*
+- [Brussels seeks answers from Spain on divisive Catalan amnesty plan](9c990316-9e10-46e9-ae4b-633d953ffc2f.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](0de1433a-935e-4783-8de4-05855a2dc2fe.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](173c6c4f-92e3-4ceb-b5ad-493a3da02a46.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](24cfee96-3ec0-4eee-a9a8-65eb97c26558.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](2bf8fcfa-5d85-4c7e-a205-b89d73018f3e.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](2ede804d-1332-4d62-ba01-23eb199a01b6.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](30fb9ea7-1d56-43e2-864e-228de9fae443.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](34d3e0e5-19b0-4850-b6c8-db003d272cc6.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](3ef773ea-2769-40f3-bcb5-69aaf1aedc9a.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](412a4b13-cd9a-491c-b41f-19033401e84d.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](57f5d4d7-19ac-4ecd-9dc9-f01540f82390.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](5be65378-c456-483a-bf7d-baee1ae5da39.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](5d9c1e72-51ef-450e-974a-ada5f0d8ef08.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](5f10625d-7813-4c50-ab8e-50d1856b444a.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](6d4efa66-1061-4f72-8f75-60fa51cb31de.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](72c05b00-c170-46d2-a66b-2078052df4eb.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](785a595d-053c-41a9-82b1-46055938ad58.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](7a16715e-2c1b-40f0-9324-9e0ebdf029a1.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](81f552cf-bb68-48fd-97a9-1e881343131b.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](844b609c-2073-425a-ae90-5130a579b493.md) · *ft*
@@ -93,16 +137,24 @@
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](90fada57-64c0-4052-8229-6ddceb418690.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](923a6ebe-afb6-47d9-8838-c06072f919ec.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](94e43809-80f1-4fe9-a5dd-61399a4fda34.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](96fc31ec-cfac-4fd1-82b4-815a8e86d8d2.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](979170d2-5923-45c1-994e-ef37477555f9.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](9d13928c-a059-44c8-9ad4-5afc4021868c.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](9ee442da-4e39-4ad5-9253-e5dae3f50dcd.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](a13367b7-0e2b-4f29-a602-8d63dc641fda.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](a2ec0f37-04dc-4afb-9ec2-b0551756af3b.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](af24581e-041f-46f7-974d-289875a489f3.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](b4b25143-0466-4d93-a357-28ed90a76e2c.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](bf25f7fa-0548-4724-b451-7d7359503fd4.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](c82b3e75-67f2-44af-8cd9-32bf3c30bd0e.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](c9ff03c2-3d27-4dc4-9bbb-b5a737983722.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](cdcc69c0-bea2-4d84-8245-9e3abb19cece.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](d0068f1c-24e3-4a57-a3be-5e9ca90cd927.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](d16dcec5-8266-4573-bfa2-fe325142e93e.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](de0b05cb-b365-4478-9c2b-f009acf0eb70.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](e03cdbb7-c62d-4011-9bb5-e965f3953d04.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](e7395ff6-df7f-43ed-b837-544806d8ddd9.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](f08c9a3e-0be1-49bd-8954-d645c37dcc5e.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](f15d05d8-58a4-47e2-a9c4-290bfdec40ed.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](fe1f35d2-9e67-40dd-a01f-e5a309cdd22c.md) · *ft*
 - [Israel says spy agency Mossad helped foil terror plot in Brazil](628a337b-a4e4-462c-91b6-ae8ef11a5e2a.md) · *ft*
