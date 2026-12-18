@@ -1,9 +1,15 @@
 # 2023-12-24
 
-5 articles · [December 2023](../README.md)
+11 articles · [December 2023](../README.md)
 
+- [Christmas spirit — and consumers — return to Shanghai](09baf99c-dff1-4078-95c3-6929cd934e41.md) · *ft*
+- [Year in a word: LLM](aa4622fc-ceef-43ba-a09b-10f883e9e81f.md) · *technology*
 - [Prepare for a waxwing winter](a5ec31da-4b00-4aa3-9681-38c6747f521c.md) · *ft*
+- [Argentines feel inflation pain at Christmas after devaluation](3bba65ac-6e4f-4f0a-a80e-8bde8735dcff.md) · *ft*
 - [Crypto industry steps up political donations as mood in Washington sours](b8c081d2-2613-4199-8579-120e313626d6.md) · *markets*
 - [Bank of America’s bet on trading is paying off. Why don’t investors care?](1977a258-cd8d-4de7-bedf-d4690c0e7b8a.md) · *ft*
+- [Bitcoin miners splash out $600mn in race to squeeze out rivals](5a5fdeb1-13fc-47fa-9df0-4f3f5dfe90ab.md) · *markets*
+- [US accuses Iran of attacking tanker in Indian Ocean](31c19892-15f6-4155-bc67-aca076783258.md) · *ft*
 - [UK home secretary apologises for joking about spiking his wife’s drink](cf5a27c0-49ed-4956-8bd0-c7a4686b70e5.md) · *ft*
+- [UK to deploy naval ship to Guyana after Venezuela territory claim](c1f619d0-15c3-4abd-adf4-25ce6ac179e3.md) · *ft*
 - [Jim Ratcliffe seals deal to buy $1.3bn stake in Manchester United](bf1c2181-1b4b-407f-af6e-f741b786c22e.md) · *ft*

@@ -1,20 +1,20 @@
 # November 2023
 
-4011 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
+4058 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
-| [2023-11-30](30/) | 108 |
-| [2023-11-29](29/) | 171 |
-| [2023-11-28](28/) | 172 |
-| [2023-11-27](27/) | 134 |
-| [2023-11-26](26/) | 80 |
+| [2023-11-30](30/) | 118 |
+| [2023-11-29](29/) | 178 |
+| [2023-11-28](28/) | 173 |
+| [2023-11-27](27/) | 147 |
+| [2023-11-26](26/) | 82 |
 | [2023-11-25](25/) | 32 |
 | [2023-11-24](24/) | 175 |
 | [2023-11-23](23/) | 103 |
-| [2023-11-22](22/) | 220 |
-| [2023-11-21](21/) | 151 |
-| [2023-11-20](20/) | 153 |
+| [2023-11-22](22/) | 225 |
+| [2023-11-21](21/) | 156 |
+| [2023-11-20](20/) | 157 |
 | [2023-11-19](19/) | 82 |
 | [2023-11-18](18/) | 47 |
 | [2023-11-17](17/) | 189 |
@@ -35,6 +35,6 @@
 | [2023-11-02](02/) | 120 |
 | [2023-11-01](01/) | 160 |
 
-**By section** (an article can be in several): (none) 3121 · markets 445 · technology 238 · lex 118 · alphaville 103 · equities 61 · martin-wolf 42 · ft-view 26 · unhedged 20 · gillian-tett 9
+**By section** (an article can be in several): (none) 3157 · markets 453 · technology 241 · lex 119 · alphaville 104 · equities 64 · martin-wolf 42 · ft-view 26 · unhedged 20 · gillian-tett 9
 
-**By source**: sweep 3960 · listing 51
+**By source**: sweep 4007 · listing 51

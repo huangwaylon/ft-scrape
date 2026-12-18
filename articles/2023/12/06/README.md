@@ -1,6 +1,6 @@
 # 2023-12-06
 
-148 articles · [December 2023](../README.md)
+152 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,593](45825276-29fb-4de2-b896-7390a1939b2b.md) · *ft*
 - [Letter: Kyiv will be keeping a close eye on US elections](cc883d66-ab3f-4f61-b67b-1630a3ed65ef.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Business school approach overlooks goodwill factor](ec753bfd-5f96-441d-9f75-f74b3338100c.md) · *ft*
 - [Letter: How armchair investors can avoid risky bets](55dcd09a-0f1d-4676-a967-aacff37cf18c.md) · *ft*
 - [South Korean display industry still paying a heavy price for Chinese deal](ccb8f047-d21c-4251-bf18-e53921a2e008.md) · *technology*
+- [Against the odds, China’s push to internationalise its currency is making gains](1f30622d-03da-4d65-89ce-186cc73bb77c.md) · *markets*
 - [Letter: AI in the workplace needs a global code of ethics](4854aa3e-66c6-409d-a42e-82f0a61d1894.md) · *ft*
 - [Letter: Swindon must be freed from state straitjacket](44a241c7-2cdd-441b-a07c-1b931663a7c2.md) · *ft*
 - [Nearly one in five English councils at risk of bankruptcy, says LGA](82a841b1-fec7-4ed9-bfae-cfbb537c6b38.md) · *ft*
@@ -53,6 +54,7 @@
 - [As with New Labour, Tories are stuck in cycle of tough migration policy](824f78c0-e722-414e-b12e-76f63f40d06f.md) · *ft*
 - [Eurozone banks ‘greenwash’ loans to big polluters, ECB says](82ed86c0-4141-415c-b88c-a22672c2424b.md) · *markets*
 - [Boris Johnson admits UK ‘vastly underestimated’ Covid threat](f93bd1ed-2936-40e5-b222-550232b695a6.md) · *ft*
+- [Biden cites ‘appalling’ use of sexual violence by Hamas](1dc49992-7e6f-4c3b-b2e0-079d48d82d9a.md) · *ft*
 - [Venezuela orders oil drilling in Guyana-run territory](452703dc-1843-4255-8d9a-ad1d6893d009.md) · *markets*
 - [The bonkers beauty of the bauble](8600336a-2dab-4f71-b0d2-f209b8125c41.md) · *ft*
 - [Yesterday — a history of how we got stuck in the past](7bb814ef-52e6-44ba-8584-69851d35ca71.md) · *ft*
@@ -86,12 +88,14 @@
 - [ExxonMobil aims for higher oil production with capital spending boost](ec83a0da-c77d-4f28-b583-242398d93d22.md) · *markets*
 - [Bruges is in full Christmas mode but no gifts for local homebuyers](bd2ac252-a602-4300-b435-9ccb4f6d613c.md) · *ft*
 - [BAT: Camel’s broken back is last straw for investors](1bb14722-2aec-43bc-8f21-dd5b46039d3d.md) · *lex*
+- [Tui: tour operator has good reason to head for London’s departure lounge](28f2b185-366a-41db-ae29-8fa271eec3e8.md) · *markets* (equities, lex)
 - [Immigration minister quits as Sunak unveils new Rwanda asylum bill](dff09cc5-0a71-41b8-a12d-d9e352975006.md) · *ft*
 - [Merck KGaA: MS drug failure is a sour note for growth hopes](5d60e4c4-2a26-4901-b6aa-ec9f6362d6ce.md) · *lex*
 - [The joy of being a great deputy](4bff516f-6b53-4563-b356-b4177f94b3b1.md) · *ft*
 - [Infinite Life, National Theatre — what happens when you’re stuck in limbo on a sunlounger?](d284bfb2-edb1-4d4a-8f94-660e2eeab4d9.md) · *ft*
 - [US brings war crimes charges against 4 Russian soldiers](aa7609da-4b17-41ef-84c6-0ca21548bb2a.md) · *ft*
 - [Michael Gove’s ground rent reforms risk backlash from UK investors](b2d4c358-fe23-4d5b-8b7b-16b539ab5ea4.md) · *markets*
+- [Kevin McCarthy says he will leave Congress at the end of December](227a4a6e-3486-4dec-8ed4-26cfca3e5822.md) · *ft*
 - [Can Grand Theft Auto VI match its $7.7bn predecessor?](9eba6246-a59d-4b11-a167-964340f5b5f6.md) · *ft*
 - [Meta’s platforms were ‘prime locations for predators’, lawsuit alleges](69f9d6dc-9521-4cfb-b790-88d05cf21698.md) · *technology*
 - [Oil slumps to lowest in five months despite Opec+ production cuts](89d77073-4f0c-446e-a187-fe92fec9d8d8.md) · *markets*

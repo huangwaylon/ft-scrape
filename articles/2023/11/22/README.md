@@ -1,8 +1,9 @@
 # 2023-11-22
 
-220 articles · [November 2023](../README.md)
+225 articles · [November 2023](../README.md)
 
 - [Hong Kong food tech start-up challenges Japanese bento market](1d797962-f71b-4705-97b4-f5ee74aea714.md) · *technology*
+- [FT Crossword: Number 17,581](76740c56-cc5e-4f12-a3d3-4e3b57eed363.md) · *ft*
 - [Letter: Driverless cars in search of Edison lightbulb moment](1d8877d9-6f33-4af4-991d-ae9927ea508d.md) · *ft*
 - [Letter: The wrong moniker for presidential election victor](c9dabe87-fdc7-479f-ac01-d849d6e93863.md) · *ft*
 - [An insider guide to Singapore’s regional fine dining scene](9fecb664-c8d2-4e49-917b-375206998d24.md) · *ft*
@@ -81,6 +82,7 @@
 - [Autumn Statement 2023: as it happened](7354bfb5-39b6-4171-8371-a3b599cff2b0.md) · *ft*
 - [Autumn Statement 2023: as it happened](75b988cc-dcd2-4daa-870c-2fc86e39c0a7.md) · *ft*
 - [Autumn Statement 2023: as it happened](7c9d5049-db3a-40aa-b0bb-360577a6c4f7.md) · *ft*
+- [Autumn Statement 2023: as it happened](815f7e64-95bc-4040-9a64-146205621b66.md) · *ft*
 - [Autumn Statement 2023: as it happened](8c602e79-4bdd-41d8-9e65-75143717a132.md) · *ft*
 - [Autumn Statement 2023: as it happened](8d795eab-17e2-44a0-8910-10846d865ece.md) · *ft*
 - [Autumn Statement 2023: as it happened](909d9151-86e9-4f68-9dc2-2e0649fc80ad.md) · *ft*
@@ -131,6 +133,7 @@
 - [Cost of UK biodiversity regulation could be ‘catastrophic’, ports say](13ce7a1f-9290-4270-bd8a-82d1589405e6.md) · *ft*
 - [Italy’s Enel to cut renewable investments](e712d0f4-13e4-42cb-a986-ccdbc27a5bc7.md) · *ft*
 - [The Lex Newsletter: wealthy Americans want more than a pinch of ‘Salt’](71f4cc5b-ee16-4c44-ac9d-4df445e74046.md) · *lex*
+- [Médée, Berlin Staatsoper review — Magdalena Kožená is a force of nature as the mythical child-murderer](76fe3d2b-b527-4b6b-89e3-096010c6417e.md) · *ft*
 - [Sardine sfiha — a Honey & Co recipe](d47d6d03-8b64-4504-b0f7-fa272c180011.md) · *ft*
 - [AstraZeneca fights accusations its Covid-19 jab was ‘defective’](e605325b-00c0-4c94-aa45-551076d52785.md) · *ft*
 - [Visa/Mastercard: threat from open banking remains remote](86d71d1b-1f45-40b0-ac82-b7f7e97ab7cf.md) · *lex*
@@ -139,6 +142,7 @@
 - [Jeremy Hunt cuts national insurance but taxes head to postwar high](cae9b213-e793-4d4c-8025-b6573e70fd0f.md) · *ft*
 - [Jeremy Hunt plans sale of NatWest stake to retail investors](5d5d783e-b803-4602-ad36-fb7bd0a608ad.md) · *ft*
 - [Volkswagen becomes latest non-union carmaker to raise US pay](9af40494-3f5a-4261-880c-a5428d8db519.md) · *ft*
+- [UK government ‘minded’ to probe Telegraph deal over Abu Dhabi links](8b529251-63bd-449f-adcb-fa410f634931.md) · *ft*
 - [Autumn Statement 2023: What it means for your money](1931de4e-d8d5-4eb4-ad1c-7d204b26d649.md) · *ft*
 - [UK payment sector urged to develop system to bypass dominant card networks](f89e0067-70a9-49d3-b562-e57cec432462.md) · *technology*
 - [Switzerland agrees sale of tanks to backfill Nato stocks](cfb6c6c4-1ff7-4d3e-9ee5-d22623ce3fa2.md) · *ft*
@@ -169,6 +173,7 @@
 - [‘Deep corruption’ at centre of SFO Saudi bribery trial](792f6767-45d3-411e-a2f1-a83a391ad3b1.md) · *ft*
 - [Business groups welcome permanent UK tax break on capital investment](a272d55e-cf78-429b-9407-5af9f613be37.md) · *ft*
 - [Jeremy Hunt makes early move on tax as Tory poll slump continues](e357d913-1ad6-4f86-8c7a-6e69cde3ffa7.md) · *ft*
+- [Town hall pension schemes to be asked to double riskier asset allocations](6ecb99d4-0503-4352-a385-72e9fe8335d4.md) · *ft*
 - [Argentina’s Javier Milei faces airline privatisation backlash](86b1cf94-ac3f-4b6c-b145-d8125aaf74fc.md) · *ft*
 - [AI and quantum research at centre of UK science and tech announcements](bdd127e4-0b6e-4047-b038-74c1324d8073.md) · *technology*
 - [UK must adopt strategic approach to woo foreign investment, says Harrington report](0375c4c9-011a-4db1-bf6a-64f214ab494e.md) · *ft*

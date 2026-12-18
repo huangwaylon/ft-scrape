@@ -1,6 +1,6 @@
 # 2023-11-28
 
-172 articles · [November 2023](../README.md)
+173 articles · [November 2023](../README.md)
 
 - [Letter: Empower­ing house­holds on cli­mate is win-win-win](193a7492-5407-43ee-ae33-85751a4c862a.md) · *ft*
 - [FT Crossword: Number 17,586](3938a9c8-3aea-4630-84e5-bf75fd19a1d7.md) · *ft*
@@ -87,6 +87,7 @@
 - [Mortgage rebound slows pace of eurozone credit contraction](a626cf23-62be-4e65-8d42-fc66fcd9e74e.md) · *ft*
 - [Dollar hits 3-month low after Fed official signals rates may start to fall](b9dde56c-38c2-42c6-8cd3-49cf4c0d4735.md) · *markets*
 - [Charles Koch-backed group endorses Nikki Haley in Republican presidential primary](c3dd08d2-22da-47dd-af05-742b943e3564.md) · *ft*
+- [Five stars for the Cannes Dance Festival — from Vivaldi to zombies](c2749ba3-0a22-4cfd-a0bd-1154a4ac2130.md) · *ft*
 - [Novartis: CEO needs to convince over long-term prospects](e927330e-bc82-4e91-8416-5ebd89f49ff6.md) · *lex*
 - [Swedish property: value gap is a hygge mugger for bank stocks](b4e2e502-863c-4fe3-9c94-116183d4bc2a.md) · *lex*
 - [Ukraine claims wife of country’s military intelligence chief was poisoned](b41d57ad-a9f1-4e16-bd9d-cfe92d6cf5a4.md) · *ft*

@@ -1,12 +1,52 @@
 # 2024-01-16
 
-8 articles · [January 2024](../README.md)
+48 articles · [January 2024](../README.md)
 
+- [Average UK car insurance quote hits record £995](4bb22968-79ef-44e7-a0b7-04cbbc2c9098.md) · *ft*
+- [Denmark gets new King as Queen Margrethe II abdicates](675a450b-ed67-403c-855b-f0c90e5a519e.md) · *ft*
+- [Beijing tells some investors not to sell as Chinese stock rout resumes](ae6a3490-b399-4c8f-8e7a-de3318d14f8e.md) · *markets* (equities)
+- [Dyson picks JLR battery expert as next chief executive](cd83ea17-09ab-45e1-8d7c-96b748b43989.md) · *ft*
+- [Mortgage clinic: your questions answered](2667af60-32a6-4462-9450-9c1be901d60f.md) · *ft*
+- [Cyber attacks reveal fragility of financial markets](a8b8de58-8691-4ece-ade3-5b7be63dbef2.md) · *technology*
 - [Activists’ interest suggests UK market has a management problem](e7ca21ed-63bb-4451-a38c-dcbba4aaf8cf.md) · *equities*
+- [Poland’s escalating power struggle](5b85c50b-9a9d-48ea-99b0-56c87833368b.md) · *ft*
+- [UK doubles spending on overseas cyber security projects](544c9c70-895a-4dfc-91f3-114b280d549c.md) · *technology*
+- [China’s economy faces ‘critical year’ to dispel deflation and revive confidence](00a5d925-bb54-4be8-ae8e-9f558d9ac86f.md) · *ft*
+- [‘Drive to Survive’ producer brings in US investor to help fund expansion](e6dc1b78-fc2e-4e95-a1fc-3e1ff8624480.md) · *ft*
+- [The UK’s political class needs to learn to love the economy it actually has](eb22db45-91f1-4d7f-8091-ca78124e57f1.md) · *technology*
+- [The coming wave of private capital consolidation](9787e567-42fa-4534-bedc-ccd6c56b0517.md) · *ft*
+- [Northvolt confirms $5bn debt financing round](ebff0196-0dad-43d3-95d2-33da57ca1e10.md) · *ft*
 - [FTAV’s further reading](f2de04fd-c9b8-4b7f-b025-c9acb98497e8.md) · *alphaville*
 - [A deep dive into the Government’s £3.7mn wine cellar](6b8462a4-b7b9-4bc9-af60-4c24e4491791.md) · *alphaville*
+- [City brokers Panmure Gordon and Liberum to merge](b376e617-27e1-43e8-880f-f4d1ef44e0f5.md) · *ft*
+- [Tory deputy chairs quit over Rwanda bill as Sunak suffers big rebellion](32d53542-2e83-40ab-bac1-15609f52196b.md) · *ft*
+- [20 highlights of Paris Design Week](e91e79b2-0d0c-43bb-823c-243633de1957.md) · *ft*
+- [Kim Jong Un abandons aim of unification with South Korea](206dd3e6-19db-4cdf-932a-033c92a1a221.md) · *ft*
 - [The LNG glut will chill the gas ambitions of oil majors](86a30758-229d-46d6-97cc-85ae62a6c6d7.md) · *lex*
+- [Shell agrees to dispose of Nigerian business for $1.3bn after 68 years](a12f8dee-fae3-48ea-87b8-c91529d9f1b7.md) · *markets*
+- [Hunter in Huskvarna — folk tales with a bracing Nordic edge](3598346e-8537-4c56-acdc-50cb3efbff55.md) · *ft*
+- [Green hydrogen: Can Brazil live up to the hype?](ee2f870d-61fc-4815-a0db-44285dd037c1.md) · *markets*
+- [Goldman Sachs and Morgan Stanley report lowest profits in 4 years](56a44080-7c7b-416a-849f-00695c4d6f55.md) · *ft*
+- [CMA CGM and Air France-KLM abandon air cargo alliance](967f2132-7991-47dc-bbf0-5cd58c389e09.md) · *ft*
 - [Panmure Liberum’s defensive deal will struggle to buck UK bearishness](8daffc08-3ba3-4d78-af6d-8357b894a564.md) · *lex*
+- [Benjamin Netanyahu faces political backlash over Israel’s hostage strategy](2d5258d5-aabb-4c54-80e8-ec28fd4e21b0.md) · *ft*
+- [Estimating the private credit crunch](cf52dd33-272f-464f-b8a2-8780b5ec0e5f.md) · *alphaville* (markets)
 - [What we really know about the global economy](41bc7747-63b9-41e5-a341-6c953be511ac.md) · *martin-wolf*
+- [Ryanair doubles number of engineers overseeing Boeing’s production lines](200759c7-74bc-4c48-a0d9-aa43f07a2c53.md) · *ft*
+- [Five stars for a high-impact Médée at La Scala, Milan — review](ef27b4c9-d207-4b86-9f37-1c3b1e117245.md) · *ft*
+- [Big investors position for interest rate cuts with dash into riskier assets](af81954a-ae56-4d1a-b6cc-6821f5807eee.md) · *markets* (equities)
+- [Slapstick and sexual politics at Suresnes Cités Danse — review](6ef16b91-e4ba-4fd4-96bb-c43b192bfa67.md) · *ft*
+- [Goldman Sachs’ adventures in time and space](fd15e541-8a60-4129-9ca7-cc04d2b69333.md) · *alphaville*
 - [UK equities boutique shuts after shedding almost 90% of assets](9728593f-aae6-466b-bf14-4d7ee2d1d4d6.md) · *equities*
 - [Donald Tusk’s forced reboot of the Polish state](7132d087-a5c6-4188-a733-fb5411507439.md) · *ft-view*
+- [JetBlue’s $3.8bn bid for rival airline Spirit blocked by US judge](4b80a36f-61a7-4166-9d2c-99f2ce74602b.md) · *ft*
+- [Eli Lilly’s heavyweight status looks set to last](31da5820-083e-4a73-969b-df593bccdaaf.md) · *lex*
+- [Your best new hire may already be on staff](0c05775b-51b8-4d8b-9e7d-e61f7a2684ce.md) · *ft*
+- [Emmanuel Macron vows new reform push to counter far-right rivals](f2722a6b-6ee2-4991-ae02-4cea6affc667.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](6012e748-bc26-4942-89db-3a87aa16c7d9.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](69de2a24-b4e2-4843-9627-7a56cabf03c7.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](bb9dba09-3cac-4e6b-8e94-b123906d20ac.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](c5cd05b6-ed94-4d62-8898-ec37461c745a.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](e92f519a-58dc-4c01-8911-42ae74250214.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](ee0a382e-a512-4aa2-adff-45296fa22eb5.md) · *ft*
+- [News updates from January 17: US retail sales beat expectations in December, Lagarde says ECB likely to cut rates this summer](f208bf12-5afa-4c2a-ad5d-d43bbea96e4a.md) · *ft*

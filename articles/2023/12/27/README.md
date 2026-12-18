@@ -1,39 +1,67 @@
 # 2023-12-27
 
-35 articles · [December 2023](../README.md)
+63 articles · [December 2023](../README.md)
 
 - [Letter: Nobody has a crystal ball, not even the invisible hand](0459c36f-5457-4b9f-8cac-df853d75863d.md) · *ft*
 - [Letter: Why Britain’s museums are the envy of the world](ac70df9f-54fa-4bbc-9198-b92a1a92f939.md) · *ft*
+- [Letter: Here’s another reason for Americans to back Trump](f1c4e26e-9d06-441a-8518-6cf59009ec5d.md) · *ft*
 - [Letter: Biden’s one com­pel­ling argu­ment to avert defeat](22a347a5-55d4-4e55-be27-269bcab2c7bf.md) · *ft*
 - [Letter: Veil of untruth?](d604afad-c16a-4a97-8815-55c5e84432a9.md) · *ft*
 - [Letter: Higher pay awards are what UK economy needs](77405fa4-30a0-49ae-b086-b27bdf2c32ad.md) · *martin-wolf*
+- [Letter: Houthis, global trade and Israel’s Hamas war](a0cf425e-e97f-4d01-923d-d8a738a0d2d2.md) · *ft*
 - [Letter: Cut­ting aid and neg­lect­ing peace will not end the migrant crisis](596b9d2b-7616-4237-a684-dccefb13cfa2.md) · *ft*
 - [China’s dreamers and dropouts: ‘lying flat’ generation checks out in Dali](34d0e495-31a6-45f5-929e-d46ba95fdbf6.md) · *ft*
+- [Victim? Villain? Huawei finds itself trapped in US-China dispute](3d40fa50-ca60-43b3-89cd-1587a184981f.md) · *technology*
+- [Indonesia’s Bank Mandiri ‘strikes back’ at fintech rivals](f44105c1-b08e-43db-b9b8-29f23f04a33e.md) · *markets* (technology)
 - [AI kettles and fridges reduce hospital readmissions in NHS pilot](c743e4e3-866d-4c8c-a57b-20028aeba255.md) · *technology*
+- [HMRC ups scrutiny of unpaid VAT by midsized businesses and the wealthy](d37fb0f8-74cc-4776-a234-622560591325.md) · *ft*
+- [UK mobile users had slowest 5G download speeds in G7 in 2023](2f202d15-d1ae-40bd-83f5-e0ad3a786c49.md) · *technology*
 - [TED Talks Daily: The next global superpower isn’t who you think](28f4945a-9822-4993-a231-a4cc0e757626.md) · *ft*
+- [Jim Ratcliffe’s tough experience at Nice offers lessons for Manchester United](b837272e-6292-432e-aa25-acbee8dd268c.md) · *ft*
 - [Sorbonne’s embrace of free research platform shakes up academic publishing](89098b25-78af-4539-ba24-c770cf9ec7c3.md) · *technology*
+- [Year in a word: Anthropocene](b6f01c11-d406-452e-a6a5-8af87bddd562.md) · *ft*
 - [Asian retail traders help drive 24-hour market for US stocks](8b9ad19e-5b17-4b42-9e2a-4d11ddc12eb9.md) · *markets* (equities)
+- [The challenge facing BT’s new boss](fa5e50d4-50f7-4826-8c2c-3eed57b0e7a5.md) · *ft*
 - [Property sales slow but intrepid commuters are chuffed with Cheltenham](97bf7fc7-dc7f-4ff6-9650-a69c3b135e54.md) · *ft*
+- [Israel-UN relations plunge to new low as Gaza war rages](c5104a4d-3468-4cda-9e00-0cbb6fa5520c.md) · *ft*
 - [Hermès takes the reins in upcycling](9ae2631f-f933-4279-b015-4803f6f960b8.md) · *ft*
+- [China struggles to control data sales as companies shun official exchanges](eab7c43a-e4a0-464b-a5d4-d71526dd2e8b.md) · *technology*
+- [Labour pledges to tighten right-to-buy as part of UK housing overhaul](2726620e-b6e5-4547-b358-ff4fe175171e.md) · *ft*
 - [Superstylist Erin Walsh can turn a star’s style around](1aabc90f-5e04-439a-93b2-e78834576be2.md) · *ft*
+- [Why team transitory is still wrong](e68ce6a9-bc4c-4cb0-ac24-75a319dfdca9.md) · *ft*
+- [European ESG funds face fossil fuel showdown after French ruling](4ff287f9-9239-4f38-a12e-3abff50477ca.md) · *markets* (equities)
 - [Big Tech outspends venture capital firms in AI investment frenzy](c6b47d24-b435-4f41-b197-2d826cce9532.md) · *technology*
 - [Italian telecoms split could spur further deals in Europe](8c17cb52-c509-4fa0-a183-7b7bebeebc10.md) · *ft*
 - [Justin McLeod: AI is ‘really going to change the game’ for dating apps](2969249f-f54b-4697-b9b5-48ab7daeb7ac.md) · *technology*
+- [JPMorgan takes almost a fifth of total US bank profits](0f6b064f-f166-435f-9e30-fff6a9848ae8.md) · *ft*
 - [Culture chat: ‘Napoleon’ with historian Simon Schama](35a35d74-c53e-4ac4-89c8-bc122b211454.md) · *ft*
 - [Chinese gaming stocks regain some ground as Beijing softens rhetoric](d39ed1b9-1800-4538-b964-e4fc776245d7.md) · *equities*
+- [Israel begins ground combat operations in central Gaza](2b24bf69-26bd-4362-bfb5-f9e1b1e2a430.md) · *ft*
 - [Strong demand from US and Europe helps Toyota hit annual production record](1847befc-6301-464f-886b-f368ddb1ea20.md) · *ft*
 - [Hits and misses: X marked the rot in US tech](90a0be53-9b96-43ae-a942-709bc0d6910d.md) · *lex*
 - [Wolfgang Schäuble, former German finance minister, dies at 81](0c7c80cc-bce7-44ea-b047-c93075f8bdef.md) · *ft*
 - [Ukraine warns of pension and salary delays without western aid](925d2d15-57bf-4a1b-b010-4e009be85f5a.md) · *ft*
+- [Hits and misses: rangebound copper brassed us off, flat oil flattered us](bbb71b85-dfc1-4e42-8c4b-8c464f667736.md) · *markets* (lex)
+- [Marta Minujín, Jewish Museum review — sex, drugs and stale rolls from an idiosyncratic artist](d8dc9999-5e57-406f-b275-e0737cb8f5cb.md) · *ft*
 - [The unwelcome resurgence of war](b3a9aaf2-f45d-4775-940d-9d70bc2f59a1.md) · *ft-view*
+- [Jeremy Hunt announces March 6 Spring Budget](0bcc6966-6e56-4391-91db-2718ea84e2a2.md) · *ft*
 - [Hits and misses: armaments boom as luxury loses style](07e4974b-7fd3-4cce-9ec6-dd7e55c3b6ef.md) · *lex*
+- [The business case for looking after staff mental health](16750024-4c36-4afd-825a-181d34a9eb77.md) · *ft*
 - [The UN can no longer protect human rights by itself](a3660760-d672-4d24-90a3-63fd75a420da.md) · *ft*
+- [Chess: Memories of the legendary Paul Keres](173f752e-0630-4b03-9526-7bb04e12720d.md) · *ft*
+- [Spain extends windfall tax on banks and energy companies](8b89d457-4783-4025-bc76-1b77135d99ac.md) · *ft*
 - [Foreign Office to close rapid certification service](b1f4003d-4c36-498d-9a80-605c42fb8b90.md) · *ft*
+- [Hits and misses: Lex truest on Credit Suisse, without credit on Truist](5efdd5a0-9a4b-40fa-931f-f6853c96533a.md) · *lex*
 - [Murder Is Easy, BBC1 review — Agatha Christie adaptation opens with a mega-twist](36cea7d0-6e50-4bee-8398-5584ad6a818e.md) · *ft*
 - [New York Times sues Microsoft and OpenAI in copyright case](23c15ce1-16c5-4b2f-804e-2c0da64e1972.md) · *technology*
+- [UK pharmacy operators hit out at HMRC tax probe into locum staff](d774033a-c0ce-471d-88ee-97eda24e0b79.md) · *ft*
 - [Hits and misses: groupthink gaffe meant 2023 was payback time](d839f123-7fdb-4d86-95a3-3d57a47050ed.md) · *lex*
+- [Wolfgang Schäuble, German statesman, 1942-2023](bc5721b1-e9f3-4fb6-9d13-5c6dfb29d638.md) · *ft*
 - [Bridge: Targets matter — do not let your eye or mind stray from it](d7c9a15b-1ca8-49c9-a258-19adf0117866.md) · *ft*
+- [Ethiopia defaults on sovereign debt after deadline expires on $33mn payment](8225e96f-d3f3-4160-9154-87d2e8aa23e7.md) · *markets*
 - [Global defence orders surge as geopolitical tensions mount](001d2e1c-8e59-444b-a07b-9a62be620431.md) · *technology*
+- [Apple resumes US sales of Watch as court order puts ban on hold](3e91d9a8-86be-4c01-9905-4e7e95245468.md) · *technology*
 - [Jacques Delors, who drove EU integration, dies at 98](341289a8-7656-46b1-8647-9eea3f333c07.md) · *ft*
 - [Turkey raises minimum wage by 49%](ba88f540-94af-451e-a5c2-a8d19aad68ab.md) · *ft*
 - [FirstFT: Washington plans huge confiscation of Russian assets](085369b4-3968-4242-8e3a-b4dd72f14c6e.md) · *martin-wolf*
+- [Argentina’s Javier Milei presents wide-ranging reform legislation to Congress](4f10131f-7f5b-4888-8402-b11db3095964.md) · *ft*

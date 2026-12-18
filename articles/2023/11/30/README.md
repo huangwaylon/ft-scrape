@@ -1,11 +1,12 @@
 # 2023-11-30
 
-108 articles · [November 2023](../README.md)
+118 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,588](6e580c5a-bf3b-4b64-9d68-0bf695ec779b.md) · *ft*
 - [Taliban carry out hundreds of floggings as grip tightens on Afghanistan](334a9036-0940-4124-9450-482812549396.md) · *ft*
 - [Nurses from ‘red list’ nations boost NMC register](c7e3be73-8795-4e68-9ab1-48381ec7d696.md) · *ft*
 - [Britain’s genetic databank to unveil largest-ever sequencing release](adb936b9-45b0-4256-a888-894794fc83f5.md) · *ft*
+- [Letter: Arm­chair gen­er­als should leave bat­tle­field to the IDF](fa8a9f99-95c9-47fe-9e17-e241bb56c4b9.md) · *ft*
 - [Letter: More generous pensions are likely to fuel inflation](7d49755d-750a-4126-b36e-17c5bd24ecc6.md) · *ft*
 - [Letter: A $10tn opportunity for private sector investors](af4cfa74-f43d-4e37-a204-762a67bd6b49.md) · *ft*
 - [Sunak defends decision not to meet Greek PM over Elgin Marbles debacle](90e7010c-7453-40b8-9b32-c34ae08010b0.md) · *ft*
@@ -25,13 +26,16 @@
 - [Brazil’s focus on farms and forests to cut emissions risks setback from oil](a6b5c4ab-d8ae-44a2-bd67-b57419a5ed79.md) · *markets*
 - [India’s economy, the boomer boom — and why inequality matters](723056ef-5121-49a3-a86f-15ce7e72023d.md) · *ft*
 - [Ship shortage holds back sector’s role in moving captured carbon](f2541b3e-681d-4c5a-8f1c-6855734c287a.md) · *ft*
+- [GraniteShares files to increase leverage on 17 ETFs](f26c4b3b-baa4-4586-9fa2-bf8d63fd457b.md) · *markets*
 - [Pressure grows for tighter scrutiny of funds’ green claims](9772ba1f-0a50-4e2b-8e32-5491b69d22a6.md) · *markets*
 - [Cyril Ramaphosa kicks off campaign as South African voters lose faith in ANC](fd7a24d2-f62c-4ab8-bdfa-8f66f7d8b3e9.md) · *ft*
+- [UN-based checks on carbon credits face critical test](d19cc94d-f9d2-4183-b4ad-69ab944e9b13.md) · *ft*
 - [China’s coal habit casts doubt on Xi’s climate promises](723b6cef-2c83-4e00-8284-02b9f3ace3b0.md) · *ft*
 - [China may be close to a climate tipping point](8085ba27-3e55-4f41-8917-dc3ae50934a3.md) · *markets*
 - [Global bank executives hit out at US capital plans](3f6fb7f0-7e69-48f2-be36-5105e8f50727.md) · *markets*
 - [UK oil and gas regulator opposed Rishi Sunak’s mandatory licensing rounds](6d9e7b75-7655-4214-a5b0-9d1a483f6a0b.md) · *markets*
 - [How Godzilla became Japan’s most put-upon worker](7f260b76-319a-4c63-a15c-073547ac538e.md) · *ft*
+- [Carbon capture faces high cost hurdles](cc3bc1a5-2aac-47a2-9718-e9210db93b59.md) · *markets*
 - [Five lessons from a London neighbourhood’s battle against global warming](9f628b0f-c5c0-498f-98b7-008e7ccb6bc8.md) · *ft*
 - [The fading era of hyperglobalisation is a study in success](2021d931-4cbb-4d72-bddf-6a55b33c150d.md) · *ft*
 - [European airlines look to flight path reform to help cut emissions](428b0eaa-89bd-4801-9b80-f355a313c9c2.md) · *ft*
@@ -62,11 +66,14 @@
 - [Is Gavin Newsom running a ‘shadow campaign’ for US president?](1b838c83-bb9e-4e4b-8301-d19a95feb946.md) · *ft*
 - [Transcript: Trump closes in on a second term in office](93af081c-940f-4d02-8bcf-df64029305a5.md) · *ft*
 - [Transcript: Nato says don’t underestimate Russia](059e1263-fe64-436f-8235-7f64dd502199.md) · *ft*
+- [Occidental Petroleum emerges as lead contender to buy CrownRock](cf7afba1-bc5b-4751-a8b6-535b55a5d25c.md) · *markets*
 - [FTAV’s further reading](ef857459-cd84-4706-8d4a-358e6ca10ef6.md) · *alphaville*
+- [Robinhood launches fresh UK foray](fef6e4b2-44df-42f9-a4e5-adb89924f593.md) · *markets* (equities)
 - [Why Blinken avoided meeting Lavrov at a fraught OSCE meeting](58db28b1-b4bf-41fc-a66d-61b752416904.md) · *ft*
 - [Consensus calls for cuts, confidently](42c546d7-60f8-4c6c-ae4c-cfbdb8e4e930.md) · *unhedged* (markets)
 - [Metro Bank to cut 20% of staff](21f4237a-7bc8-44e4-affb-6e881630be1d.md) · *ft*
 - [PDD rattles Alibaba and ByteDance slashes games](b62ce772-e7a9-4d85-89b8-a95639c0011f.md) · *technology*
+- [Dr Martens shares tumble to record low as bootmaker warns on profits](07840cba-9767-42f3-91c5-8cd66fa7ef2c.md) · *ft*
 - [ASML chief Peter Wennink to step down](4dc06ed8-4ef9-461d-a6ed-81617adc7dc9.md) · *technology*
 - [Losing BBC Newsnight’s investigation arm is bad decision](69f8b917-2129-4e64-815e-e6043e470615.md) · *ft*
 - [Longevity killed the R-star](059aeded-3312-421f-a5ec-952a1dc00e5f.md) · *alphaville* (markets)
@@ -86,7 +93,10 @@
 - [Calls grow for gambling ad ban on London transport network](ecf9ced4-9ca2-4b21-b3f2-0111f71cfd18.md) · *markets*
 - [US stocks: pandemic-era debt binge boosts corporate profits](887b6a14-a9c3-4449-9296-265edb41b14c.md) · *markets* (equities, lex)
 - [BP pays £254mn to take full control of solar joint venture Lightsource](565e903b-fd41-47bc-8aca-5be4dfaf9af0.md) · *markets*
+- [Global stocks record best month in three years on interest rate cut hopes](a061bd16-6d8a-4c65-ae23-86af9d6603f6.md) · *markets* (equities)
 - [Billionaires amass more through inheritance than wealth creation, says UBS](3944234e-e3b4-46fa-8c2f-cadec780ecb4.md) · *ft*
+- [How to tackle Lebanon’s economic crisis](9a11c736-d342-4dfa-95f3-457530c83c3f.md) · *ft*
+- [Tata Technologies: EV designer galvanises interest in India stocks](1e291325-a951-40b7-a73c-89d7955f7e19.md) · *markets* (equities, lex, technology)
 - [PwC fined $7mn over exam cheating by China and Hong Kong staff](026720e0-5e53-4642-bdff-42013552b00b.md) · *markets* (equities)
 - [UAE to launch $30bn investment fund at COP28](fbe6e38b-4808-480a-ab20-9379fc2a91fd.md) · *ft*
 - [The Rainbow by Yasunari Kawabata — one of Japan’s most poetic 20th-century writers, newly translated](cbbe981d-66ff-4fc7-86da-9abaa522b63a.md) · *ft*

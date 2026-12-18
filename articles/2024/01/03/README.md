@@ -1,38 +1,74 @@
 # 2024-01-03
 
-45 articles · [January 2024](../README.md)
+96 articles · [January 2024](../README.md)
 
+- [Letter: For millennials, sustainable investing is the sweet spot](6a293912-8dbd-41e6-8b39-5fe553db90e4.md) · *ft*
+- [Letter: Japanese M&A is well placed for renewed growth](bdc1e273-3cbb-48ff-8241-c0cf7db76d4f.md) · *ft*
+- [Letter: Fossil fuel addicts need to check into rehab](be4af4db-15ef-4887-bd1b-6f8bdee9770b.md) · *ft*
 - [FT Crossword: Number 17,619](9d38df46-93bc-4dac-9f29-513e6e23da07.md) · *ft*
+- [Letter: All Spaniards should have a say in Catalonia’s future](359a0225-60f3-499a-8372-d2584fd87f0e.md) · *ft*
+- [Back to work in 2024](d60a0eb1-5956-46ab-844c-917a26b6dbff.md) · *ft*
+- [Airbus confirms offer worth up to €1.8bn for Atos cyber security unit](b133de48-ccd7-4a06-adcd-2fbda05c2fc4.md) · *technology*
+- [China’s sluggish approval of data exports leaves companies struggling](d38b46be-7184-468f-b0ea-1f143fcf1164.md) · *technology*
 - [Welsh economy minister defends Labour plans to shake up council tax](e225e167-f396-470f-9839-def00a1546db.md) · *ft*
+- [Labour quadruples use of consultants in run-up to UK election](b7b48c83-3f53-4efc-9df5-6495cdb372af.md) · *ft*
 - [Listener mailbag with Martin Wolf & more](b30f4af4-e07d-4304-9dc9-bc720b5f3795.md) · *markets* (martin-wolf)
+- [BlackRock and Vanguard duke it out over ETF market](855aa30b-93c5-4dd8-81f8-fa406b4cdbee.md) · *markets*
 - [Buckle up — the inflation battle is entering a new phase](ed27477e-ba20-4bd4-a88e-0c8986f9cfcf.md) · *ft*
+- [The Russian murderers sent home as free men after fighting in Ukraine](9fdb5668-7e55-4b09-a6ca-6ba77999530b.md) · *ft*
+- [London should aim to be ‘Bermuda-on-Thames’](8a98d474-6a38-487b-898f-053d48c6fa65.md) · *markets*
+- [My weekend as a monk: a Scottish spiritual retreat](a8d5e35a-8916-4513-962a-ec9b5c27c400.md) · *ft*
 - [Six of the best sandwich shops in the City of London](4841c6c9-8f5b-4fd1-a537-7f8385832f84.md) · *ft*
 - [US companies dive into convertible debt to hold down interest costs](26f46ee3-1c78-4435-a315-47002643a39e.md) · *markets*
 - [Warehouse operators turn to entertainment and food facilities to attract workers](480c1ad7-b9e5-44a0-8771-eb91b4b9119f.md) · *ft*
 - [Private equity has a serious case of indigestion](0c2dfcaf-5753-43ed-a027-71c7a3b40a78.md) · *lex*
 - [Can Labour win again? History might hold the answer](73707695-5efc-4f42-892d-822a19909f63.md) · *ft*
 - [Fee war takes off in US spot bitcoin ETF applications](a46d51e6-3878-4ab4-a2ec-969aa2492bf2.md) · *markets*
+- [Bijoy Jain, Fondation Cartier review — disassembled architecture reassembled as art](540ad58f-0bd7-45cb-bd3c-f9a8e51e9483.md) · *ft*
 - [Listener mailbag with Martin Wolf and more](fb5be8a1-6f0a-4083-ba9a-e3c814db342f.md) · *martin-wolf*
+- [Amazon crackdown on sellers spawns new legal industry](64f01bfe-39b9-49f6-86eb-be96374539cf.md) · *technology*
 - [India’s Supreme Court rules against escalating Adani probe](d9a6d1f0-f2cd-4e23-bf83-264213112e57.md) · *ft*
 - [Why election polls can be completely wrong](6d51dca0-b9b3-4e11-96e9-8f9e1066c291.md) · *ft*
+- [UK grocery price inflation falls at fastest rate on record, research finds](9272a5af-607d-4703-b15b-aa862dbef5d4.md) · *ft*
+- [New York Times newshounds will not derail the AI copycats](6c742d1e-edd5-4e14-803b-5395288b7a87.md) · *lex* (technology)
 - [Zambia’s comparability conundrum](75f25f8d-5b70-48e1-9f23-83e1b74f16ee.md) · *alphaville* (markets)
 - [UK accounting watchdog probes accountant at bankrupt Thurrock Council](da6d2386-ded4-490f-b4b3-ec27a3f20983.md) · *ft*
+- [RSM rules out radical changes to accounting partnership model](ccd86cc8-eefa-4284-9524-d9e20e71db2f.md) · *ft*
 - [Sneaker collaborations are everywhere…](2da33e74-64d0-4530-87f6-6d1532163be4.md) · *ft*
+- [Labour wavers on pledge to ban former UK ministers from lobbying for 5 years](781d7055-66e7-4cbd-8bd6-eda9f081fc61.md) · *ft*
+- [When CEOs should ditch the ‘PR polish’](851c9a54-0986-4876-af5d-f217d3f18b90.md) · *ft*
 - [Kronos’s David Harrington on 50 years of revolutionising the string quartet](79249d59-cf08-49ab-87fb-ff52f4f43012.md) · *ft*
 - [What the drive for cleaner capitalism will look like in 2024](d98a1a6f-3aba-4b89-98c6-cda9773857cc.md) · *markets*
 - [Entain appoints head of US activist investor to board](a4cbc7af-be01-47e5-be45-9ed8892ae42b.md) · *ft*
+- [Manchester’s skyscrapers: towers of homebuilding ambition or ‘high-rise mania’?](2f158ec0-1fe6-4e63-9637-60d5638f3f66.md) · *ft*
+- [Junior doctors in England open door to ending NHS strikes](9d12583d-e7a4-4e42-a206-7af737cde1a4.md) · *ft*
 - [EU adds Russia’s largest diamond maker to sanctions list over Ukraine war](7e4b3a7c-fe5c-42c9-a2ff-c270b6d1faae.md) · *ft*
 - [Bomb blasts near Iranian commander’s grave kill nearly 100](e53654ee-9b0f-467e-b8b6-ca94f6aa83a1.md) · *ft*
+- [Priscilla film review — Sofia Coppola’s woozy portrait of life in Elvis’s quiffed shadow](c0e8698d-c72a-4126-b5c9-463d7ae024db.md) · *ft*
+- [Who Are We Now? — an ‘engrossing and startling movie show’ of identity in America today](4359b85b-c7bb-4548-bf0a-541e4143da13.md) · *ft*
+- [Apple, the world’s most valuable stock, is about to start growing again](3d8391a4-82fc-4c74-82dc-fc997ad4f622.md) · *lex* (technology)
 - [Carbon emissions from research are the price we must pay to understand the world](95c62ecd-e0ca-4151-b3cf-8db4ee814137.md) · *technology*
+- [Killing of senior Hamas leader in Beirut raises stakes in Israel war](b774740f-b013-4686-b936-e9b000033b83.md) · *ft*
+- [This Much I Know, Hampstead Theatre, London review — Stalin, psychology and white supremacists](82523823-4d90-4100-8b0a-431f73e49bbf.md) · *ft*
 - [The FTSE 100 has a prestige deficit](a1213ebd-fed2-42b1-aa79-bf665ee97d4c.md) · *markets* (equities, lex)
 - [Maladaptation has left the Conservatives drifting](d5a27545-db26-4cd3-af1d-1ce25a18b3ab.md) · *ft*
 - [How to make your eyes look brighter](383f2ee1-e629-43b8-9d7f-c9dbdc6c9922.md) · *ft*
+- [What I learned from the productivity gurus](a99d7868-9106-43f7-8a89-47d4e0504dfc.md) · *ft*
+- [Supermarket chain Jumbo says shoplifting exceeds annual profits](2f41ae3a-c6e7-434b-89be-f863ed553e9d.md) · *ft*
+- [Carmakers fret over Trump threat to EV subsidies](ba46d0fc-f3ac-4ba6-b83c-94b3ef7449f5.md) · *ft*
+- [UK statistics regulator probes Sunak claims on ‘legacy’ asylum cases](a169dc28-f2a0-4441-9005-12f6bd17fc66.md) · *ft*
+- [Japan Airlines fire to give insights into latest manufacturing materials](f0903192-dc12-4c13-a04c-2136833b773b.md) · *ft*
 - [Fed officials said rates could remain high ‘for some time’](2de66a62-12e2-4961-bf3d-b0340758eaaa.md) · *ft*
+- [Some pointless charts about the FTSE 100 to celebrate its 40th birthday](bd4a8369-b1be-4bba-b26f-efc01b51f34b.md) · *alphaville* (markets, equities)
 - [Mexico rescues 32 migrants kidnapped near US border](774423ad-c5d3-4aca-83c4-df5168f4a8ce.md) · *ft*
 - [BP and Equinor scrap New York offshore wind contract as costs rise](51dcaf65-12ed-47a0-8768-adf7a0bbfe4f.md) · *ft*
+- [Hizbollah vows retaliation against Israel after killing of Hamas official](391183e5-b4f7-4e2b-bd31-6bcf0257b172.md) · *ft*
+- [America’s pandemic pool boom is over](5b9491be-137c-4228-8792-ede38488ddb2.md) · *lex*
 - [FirstFT: New York court releases Jeffrey Epstein documents](40b5d304-46ac-4c24-8c2b-26ecc287b1dd.md) · *ft*
 - [SpaceX accused of unlawfully sacking workers critical of Elon Musk](117fc21a-a6d0-4cf8-b114-7d3b22d94142.md) · *technology*
+- [Donald Trump asks US Supreme Court to overturn Colorado ballot ruling](b0471e8d-b592-477e-a0f3-e71701c243e0.md) · *ft*
 - [Correction: Global IPO pro­ceeds](c0ccc667-5af0-4117-b20d-f671f572cfae.md) · *ft*
+- [Correction: UK float­ing wind auc­tion](b444ed7b-6c01-4fb0-a83d-c0613b4b5a8e.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](0c4a00f2-c3c8-4f40-90e1-cfa68f8a1e57.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](0feca597-0ec2-4878-8c2c-6f7fe2588c1f.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](24b6f046-1a27-492d-9a8e-b10b0ec7971b.md) · *ft*
@@ -42,8 +78,23 @@
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3e553396-3720-4d7c-9aa9-61b6c669eedd.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3f384501-ac92-437c-a511-dffbab4a6e8c.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4e1b2520-6d97-47db-9992-aeb587b8bebc.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5056f0c2-0ade-4380-810e-d5bd473cf2df.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5103635c-cc24-423a-89e0-436e27d0ad02.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](53f2d156-ea78-43da-b3fb-6cacfd8a061e.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5631d35b-2592-4473-b92d-270ff3ca9985.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](604d8d0e-48de-416f-88d5-b5e87fbd1253.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](6cf75309-550c-4ddd-9c16-f57914f7b8df.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](6d5e3bf1-a4ef-4828-a35e-b179c815077f.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](7ae8e8a5-1b8f-4aab-bc3d-db79ed825ddc.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](9374e4e9-61ab-4203-98be-7b9d69fafb1f.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](9f5f5015-3ec4-402e-b253-0d64217bf429.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](a6caffa9-b26d-40d7-bfcf-526e739d84f0.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](ac9bbcba-c2f6-4218-925a-3c03e5ad61da.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](bc901dbb-8fa0-4522-a8a6-0ce70941c48e.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](bce752c3-d5c3-4ca3-b53a-f016672ebabc.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](c27d825a-2ac8-43d7-8370-66271eaedeca.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](c3acfac9-2587-4300-bb51-402aac4a2bbe.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](c82bebdc-0028-4fe3-b5dd-7cbbf21501ab.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](dd0b457a-5e49-44bf-baac-16cb14c0cab1.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](f2035d86-c90d-40b0-8176-4b067b45c634.md) · *ft*
+- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](f5d574c5-3135-443a-9ae5-8436e5c3f75b.md) · *ft*

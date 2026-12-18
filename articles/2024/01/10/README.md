@@ -1,10 +1,93 @@
 # 2024-01-10
 
-6 articles · [January 2024](../README.md)
+89 articles · [January 2024](../README.md)
 
+- [Letter: Obesity pre­ven­tion — that’s human­ity’s big pay­out](df4498ca-05a4-4c4a-98df-127ffcddd94f.md) · *ft*
+- [Letter: Defining democracy as ‘western’ is problematic](12d055e2-011e-4e1b-b4a3-a7f8e2c60005.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](0cbe22d0-b0f2-4bec-a525-10c805590dbe.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](13a1ca08-ebcc-49d9-a749-70be74c44051.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](2ece5e11-66a7-40e2-9f6e-ddb3214f1547.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](469ef390-38c3-4d8a-a034-1703b2b988dd.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](4bac604d-347e-4447-a954-7a2400fdfc28.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](518e6d6c-260a-488b-a240-4f36439f1ccf.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](5749433d-6f4e-4139-9e6a-5abd5e5a049a.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](689c4e66-fa37-49a6-9809-575c2d2ef44e.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](6becaf38-2fa1-40c2-be78-bcad09c4a763.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](85c587a3-e5e8-4f8c-8e51-c4f249ed43ab.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](94920eb1-46cf-44c4-98dd-51ad46c35355.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](b6b13f0a-e2bc-475d-b268-ce45eeaee3e9.md) · *ft*
+- [News updates from January 10: SEC approves first spot bitcoin ETFs, Japan’s Topix hits 34-year high](fae376cb-18ab-4581-b52d-fc4d35f1a243.md) · *ft*
+- [Letter: Acquisitions is what DoorDash should focus on](39969fc7-afe1-4f2b-aa64-28197ac95b63.md) · *ft*
+- [Letter: How the Post Office acted as victim, investigator and prosecutor](5e83d811-ca79-4f94-94d4-a47e8ea513c8.md) · *ft*
+- [Bill Ackman backs outsider candidates for Harvard board](2ceb13fc-a209-421a-addb-62b3dd6e6d66.md) · *ft*
+- [AI starts to show promise as tool to sift mountain of sustainability research](30be6feb-e038-4804-a7ba-5d0e288bac65.md) · *technology*
+- [Ozempic’s unconventional origins](1107bca8-5e17-4a20-9d0b-a985574d454e.md) · *ft*
+- [Sport and the city: where to run, cycle, swim — and more — in London](3f7e7028-d36c-4180-94ef-c2d02e022dfc.md) · *ft*
+- [The dangerous art of the freedive](51b4821e-cc7d-4649-a583-77d45512dcd3.md) · *ft*
+- [Terry Smith and Nick Train suffer £2.2bn in outflows](66ecde85-576c-4e19-93a8-cd864b084cc6.md) · *markets*
+- [Global minimum tax will boost revenues for tax havens, says OECD](9236c819-bdc7-401e-a9e2-fe59d06ebe29.md) · *ft*
+- [France’s ‘baby Macron’ faces stiff test as prime minister](1a83cb28-29be-4211-9543-b421e2872a1a.md) · *ft*
+- [The tech unicorn engulfed in a trading scandal](5c4a894f-aa5d-48ea-844f-5382124ab2e4.md) · *markets* (technology)
 - [How Abercrombie got its style back — and not just as a meme stock](6b4efb68-0ac5-4874-b1ca-35c34d946970.md) · *lex*
+- [How online shoppers fell back in love with the high street](15a0711c-2d68-45be-8b73-84257b925329.md) · *ft*
+- [Can I challenge my partner’s will?](58945932-bd00-41a0-b3f3-ac13d9b31fec.md) · *ft*
+- [Red Sea security fears cut container shipments through Suez Canal](007e8ec6-7124-4e11-b40f-9863bf64df0c.md) · *ft*
+- [What is Labour’s £28bn green investment plan — and will it survive until polling day?](94f789d4-9578-443a-9e68-16def8e24391.md) · *ft*
+- [The darker side of Mexico’s $63bn remittances boom](229e8938-ff50-429a-a274-3e18c337b06d.md) · *ft*
+- [The scramble for a new EU leader](c23f7c9a-d334-4fa0-a346-a7b39bf87e67.md) · *ft*
+- [Best of Money Clinic - How to keep your food bill down: supermarket hacks](e4fd5da9-c5c4-444c-af9e-5aa2836d5acf.md) · *ft*
+- [Transcript: The scramble for a new EU leader](1d1cc5dd-941c-4ded-800b-c37127f4b988.md) · *ft*
 - [Why EU efforts to use Russia’s frozen assets are progressing at a snail’s pace](445a4b7f-a773-4ae6-af0d-355e73b5e7ae.md) · *equities*
+- [Sainsbury’s shares slide as general merchandise sales disappoint](28257e67-490a-4091-81f8-d937a49ee8ce.md) · *markets* (equities)
+- [Persimmon sells more homes than expected as mortgage rates ease](ff887bc2-f91e-4e0e-a666-ec9ffa6a94ad.md) · *ft*
+- [Investment managers resist short-term profits from fossil fuels](30c35bbc-56f4-478e-82f2-a8dd07c01f82.md) · *ft*
+- [Beyond the Horizon](0f7a15e8-806a-454c-a1bd-309c80fb85bd.md) · *ft*
+- [Fujitsu could face ‘financial sanctions’ over Post Office scandal](5119c5a8-d49a-4588-b024-f4d620df7f29.md) · *ft*
+- [Pennon buys SES Water in £380mn deal](50fc9841-8ade-4b06-8646-1f3f90a25272.md) · *ft*
+- [‘All parties had a role to play’: Britain’s MPs admit failure over Post Office scandal](4b04b827-e8b2-4bbf-bd18-4a89bcc5a9b0.md) · *ft*
+- [Why Starmer will not tread lightly on voters’ lives](f977f5df-4125-48d5-aa07-cdd21267663d.md) · *ft*
+- [Portugal’s Galp asks regulators to join complaint against LNG exporter](e223a260-9920-48d0-9997-9d02323ec390.md) · *markets*
+- [How to tackle the risks of climate change](2ecc3579-98a9-4218-a9b4-94e277866db8.md) · *ft*
+- [Eurozone heading for another downturn, warns ECB vice-president](9c6b09e9-6e10-472b-b600-0f56cbfcc383.md) · *ft*
+- [China’s new growth strategy brings a fresh set of challenges](87373957-538d-4a2c-bed2-0b3db76d858c.md) · *ft*
+- [Turkey’s Erdoğan experience holds lessons for the US on Trump](855e20dd-e5cd-4695-88d3-ba2b7839f478.md) · *ft*
+- [Roman and Williams, luxury’s default designers of atmosphere](679432e2-f837-42d4-ac21-d2c402cea25f.md) · *ft*
+- [Indian tycoons shower Narendra Modi with praise and investment pledges](b6c9d51e-3f36-4263-b9f2-f4da5a951261.md) · *ft*
+- [Ballet star Alina Cojocaru on bringing the Pope’s favourite film to the stage](2bf9871d-a297-4bfc-81ed-01ae369bbd57.md) · *ft*
+- [Eton College moves lessons online after rainfall hits sewer system](4631e9e7-55ea-4561-8ee3-329eb249cf6b.md) · *ft*
 - [Fake bitcoin post shows SEC crypto quandary](d1496f88-750d-424f-ab85-e5c7dfe6f5a8.md) · *lex*
+- [Poland’s president deepens constitutional dispute with Donald Tusk](e03cd97a-e844-4589-9088-e13d22a1f92b.md) · *ft*
+- [UK HS2 high-speed railway’s estimated cost soars to £67bn](098330a3-ee50-4e9d-9cdd-b9b51d1e6d1d.md) · *ft*
 - [It’s a Jane Street world](c5dcaa5a-22eb-4283-8721-d7fdb3c95250.md) · *alphaville*
+- [Start of train drivers’ strike adds to German transport disruption](c4444b74-93be-446e-a310-ac4b944576ff.md) · *ft*
+- [Alan Turing: A Musical Biography review — sketchy portrait of the code-breaking pioneer](023ef39e-7dff-410c-9de7-2f7483320cbd.md) · *ft*
+- [Ancient European migration patterns linked to modern-day disease risks](4c6177c3-70f0-49f7-90f4-3da29cffb6dc.md) · *ft*
+- [Tough times for retailers](706a6322-9840-4f88-8762-6b0826738c13.md) · *ft*
 - [Artificial intelligence frenzy underpins $14bn Juniper deal](2db9146e-fcdf-4518-adbf-324244b7c3b0.md) · *lex*
 - [Emmanuel Macron attempts a reboot](aa96d572-4a49-4604-941c-311eb4d61178.md) · *ft-view*
+- [FirstFT: First spot bitcoin ETFs set to start trading in US](0639ba3c-8af8-4769-8bf7-6e31cf6bd4b7.md) · *ft*
+- [Correction: Empty homes in the UK](20ac6925-08a8-4beb-9290-a5800f259230.md) · *ft*
+- [Transcript: Can a wider Middle East war be averted?](088b2eb3-d9a7-41d9-b3ff-0d21c3170205.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](0010d1cf-8034-4f0b-933d-7fee5e99daec.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](02148935-1dbd-4ce4-8291-a8014dc5958b.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](08895622-6f74-4d7d-95e6-60eaf6a8b109.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](1a817de6-7909-4f01-817c-daa4add99b4b.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](2a199719-cc03-4fc6-a409-fbc8311e458d.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](34613fba-9239-4c28-b210-56ea2452dfd6.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](362515e4-7015-4482-a387-ba58c2ba584e.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](367df0b8-a47b-4a23-aa40-8a2e5a601211.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](3960b4cc-b4fc-4f34-8dbc-2d5010c6b77c.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](3ab42f8f-f06d-47b1-b392-c186520a2113.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](4d7f34db-bcb6-4dfa-93dd-2359b8cfa858.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](4e83aa5d-214b-4790-83c8-708845d0dfd6.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](5aca9c19-de0f-490f-a236-46758e0ca856.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](6695a7d9-17b1-47cf-baf1-907d41f49d77.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](74f8d7ad-e0dd-4746-9368-3cbfc4a4032a.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](7ca575fe-d674-4f4a-8491-1b28fcdbabbb.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](7fb66c9c-94c5-47a4-a70e-5b292fe241ce.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](8bf387a1-eb0d-454d-90af-689963a4133c.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](adb89ab2-85e9-4cd3-8b3b-cccd97b6be7d.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](c5b54578-82d7-4831-a308-e17fd4d9f97c.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](d1257b87-de51-4b41-8c3c-c589f6968ca6.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](dff3744d-715e-4fd1-bf0c-20caf39a8b71.md) · *ft*
+- [News updates from January 11: US inflation edges up more than expected, Chesapeake and Southwestern to combine in $7.4bn deal](ee8f39b7-88b3-409c-9d0d-e75fbd12e928.md) · *ft*

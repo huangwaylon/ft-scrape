@@ -1,6 +1,46 @@
 # 2024-01-09
 
-2 articles · [January 2024](../README.md)
+42 articles · [January 2024](../README.md)
 
+- [Letter: Liberals need to show good grace of conservative rivals](7a1a1fc7-2b0c-42bc-a0fc-fcbc7501e8ea.md) · *ft*
+- [Letter: Don’t underestimate the dangers of space economy](1f1cd036-154c-498a-a133-98ea9c0afdee.md) · *ft*
+- [Letter: UK has a proven policy on energy saving in private rental sector](c08eb9d2-668a-4c94-abf0-d1614a8254bf.md) · *ft*
+- [Jodie Foster takes on younger generation](3e323674-2fb0-47ae-aff3-e8619176cff6.md) · *ft*
+- [Samsung earnings signal chip sector turnaround in 2024](65d6868f-6c16-40c5-930e-d8ae55b1daa1.md) · *technology*
+- [Obesity drug challengers will struggle to break into plus-sized market](184617f3-9a88-4d23-8e23-d1a08d5577dd.md) · *lex*
+- [It’s already time to think about an AI tax](242c8f5a-43af-43d5-875f-261a0841045a.md) · *technology*
+- [Opera director Christof Loy: ‘We have to tell real stories and that includes stories that hurt’](bda65651-6653-4367-9602-43d53d32ed41.md) · *ft*
+- [Crypto and fintech groups fined $5.8bn in global crackdown on illicit money](f2a8c1e4-30f2-49c7-939b-73e0d1a22033.md) · *markets*
+- [How global trade could fragment after the EU’s tax on ‘dirty’ imports](ca51ebf5-fbb8-4c88-a93d-ded3d6d3bcdd.md) · *markets*
+- [Plant-based spread maker tries move into paper-based tubs](c225bbb2-de09-46dc-8050-71323eed59f1.md) · *ft*
+- [Can Boeing get back on track?](cb0fb222-5797-4326-b211-11a5de0ed49f.md) · *ft*
+- [Sony ready to abandon $10bn Zee deal that would create Indian media powerhouse](df0420d1-2f14-480c-ab8d-87daf6b07528.md) · *ft*
+- [Taiwan presidential candidate accuses China of election interference](22ec5d6f-0650-4207-8948-875b8477289f.md) · *ft*
+- [Hays shares tumble on warning over hit to profits amid hiring slowdown](32d385e5-799c-4500-9386-33f1bd1d1b3d.md) · *ft*
+- [The perils of picking a former chancellor for PM](980fd9ba-f46e-42a4-9471-1c46c84a5d58.md) · *ft*
+- [Two centuries of vibecessions](af78f86d-13d2-429d-ad55-a11947989c8f.md) · *alphaville* (markets)
 - [AI chip boom is a bust for Samsung’s earnings](cce03e5b-d0b3-49ae-9279-16b98fdfc15e.md) · *lex*
+- [The welcome demise of big-government Toryism](0b6d6ad1-bd9f-40ca-99d9-f5be83ba61bc.md) · *ft*
+- [Climate records tumbled ‘like dominoes’ during world’s hottest year](fafaf4cc-4f93-46fd-ab94-2f90165cef9f.md) · *ft*
+- [EDF looks to delay closure of four UK nuclear power plants](06f524ac-2515-432c-97a1-e71aa25189e6.md) · *ft*
+- [How a Post Office drama galvanised Britain](c7a4f51a-994e-4e73-83a9-8ef9faf97fa5.md) · *ft*
+- [Pianists Alim Beisembayev and Boris Giltburg bring distinguished playing to Wigmore Hall — review](2024b296-14a6-4a80-b3b7-990313637600.md) · *ft*
+- [Asda’s private equity owners grilled over debt and worker conditions](ad3b5a2f-685d-49f7-a797-7812df1603ba.md) · *markets*
+- [Barclays and Santander announce cuts to UK mortgage rates](f8d3677e-622b-4db4-ae84-19abd05ea87f.md) · *ft*
+- [Bridge: aggressive, effective competition purloins contract — and all the match-points](2069de19-2689-40a0-b50d-c063759ddaaf.md) · *ft*
+- [Week 2: Quiz questions](54bd7561-b733-41e3-afd7-5fe54e4707d4.md) · *ft*
+- [Sort Your Financial Life Out with Claer Barrett](7d30e3aa-5e22-464d-995e-36c4b65c3a28.md) · *ft*
+- [Liberalism is battered but not yet broken](ae7a3520-2516-4863-ba1e-c1cbd979ac98.md) · *martin-wolf*
 - [The revival of the defence industry](8d21287f-d4cc-4b72-9872-9e3d766d56de.md) · *ft-view*
+- [Blackstone’s private asset funds are tricky fit for retail investors](18e8952f-a4d1-424e-b30b-45817efb4752.md) · *markets* (lex)
+- [BlackRock cuts 600 staff as asset managers defend profit margins](82ef05a4-77ee-485f-8cae-b8778143ae1b.md) · *markets*
+- [What went wrong with Boeing’s 737 Max jets?](f29c3ab1-c559-4f45-9d72-61736a40b032.md) · *ft*
+- [Tech stock winners](e12b5cbc-7b45-4120-9d88-6873d3dcac81.md) · *ft*
+- [Fujitsu won contracts on Sunak’s watch despite Post Office scandal](c38044f3-05cb-45a2-abbd-bc1b03551d9d.md) · *ft*
+- [US intensifies efforts to prevent Middle East conflagration](d88a1602-f642-4f7a-a05b-ce1b98d023cb.md) · *ft*
+- [Transcript: Tech stock winners](07b37b1f-a8ea-473d-8ef3-d5afb7e1a32d.md) · *ft*
+- [Bitcoin swings sharply after false claim that SEC approved ETFs](60efd3f4-62c9-42e5-8b32-4761eaa19b5a.md) · *markets* (technology)
+- [Tory rightwingers set up showdown with Sunak over Rwanda bill](db0567e7-04b8-46ab-849d-dd453e6a9e29.md) · *ft*
+- [Productivity doesn't have to be hard work](8692d803-c29f-41d0-9f6f-3b91fb00a964.md) · *ft*
+- [Transcript: Productivity doesn’t have to be hard work](c118c10d-2d1c-4b72-8d1d-017569201c3f.md) · *ft*
+- [US and Chinese military officials hold first talks since 2021](e388cb2d-33a4-41ab-a5d1-32d19e0ba5da.md) · *ft*

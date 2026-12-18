@@ -1,6 +1,6 @@
 # 2023-12-15
 
-104 articles · [December 2023](../README.md)
+116 articles · [December 2023](../README.md)
 
 - [UK left vulnerable by government inaction on critical minerals, MPs warn](51799e45-80b2-4593-8988-9c5e340e0eae.md) · *markets*
 - [FT Crossword: Number 17,601](75335f12-77b8-452b-b028-2dd64e31e9eb.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Earl who made a virtue out of effortless class](09d2434a-38ce-4f30-9902-83025a56f4cb.md) · *ft*
 - [Hong Kong media mogul Jimmy Lai set for landmark trial](152a0093-7443-4ad2-98c3-dee5c3a9eb03.md) · *ft*
 - [Letter: Chinese investors’ faith in the state is misplaced](976f67ba-7bc7-4513-af48-6cfcf0df4294.md) · *ft*
+- [A quant winter’s tale](e0f98278-432e-4ece-b170-2c40e40d2835.md) · *alphaville* (markets, equities)
 - [Far right of Tory party looking to bypass ECHR over Rwanda policy](eedd618a-a9f1-48d0-988d-eb643781f1e7.md) · *ft*
 - [Letter: Finance sector has a chance to close pay gap](62c6cc10-7b79-442a-8e34-2e00559010d5.md) · *ft*
 - [Letter: UK must take a sober look at its supply of weapons to Israel](9f1fc223-f781-49bd-bd0c-629c8a34c0ae.md) · *ft*
@@ -36,11 +37,15 @@
 - [Ex-Credit Suisse chief Tidjane Thiam takes first step in campaign to lead Ivory Coast](1ea10b39-b9bc-49c7-a233-e55550956f95.md) · *ft*
 - [Arne Freundt, Puma boss caught in geopolitical crossfire](4402c546-e69e-47ca-aaba-db479430fae6.md) · *ft*
 - [Are Yimbys the key to unlocking Britain’s economic growth?](5212c875-9a72-4b70-bc65-1feb76265887.md) · *ft*
+- [EU to extend trade truce with US until after presidential election](07c68a2f-3b22-4029-ac08-ac1e36edf2a2.md) · *markets*
+- [What’s a good portfolio for an 80-year-old?](acf815cb-cb6a-4c04-b291-e92ac2718811.md) · *ft*
 - [Elon Musk told lenders they would not lose money on Twitter deal](bc0b6534-c1b6-4979-bc21-30c1ff4594a2.md) · *technology*
 - [Owner of outdoor clothing brand Rab explores sale](0cbf9ee9-2e79-4286-a1fb-d866db4e8c01.md) · *ft*
 - [UAW strike kicks off new era for US labour](2986eaa2-e9b4-4006-9b1d-1ae1a036b63a.md) · *ft*
+- [Culture chat: a Christmas music special](b4f7c569-7aa0-4e56-9076-abc216f93e65.md) · *ft*
 - [Chinese spies recruited European politician in operation to divide west](601df41f-8393-46ad-9f74-fe64f8ea1a3f.md) · *ft*
 - [EU gives to Ukraine with one hand and takes with the other](88f13a35-acd0-4021-84fd-c9cbca4c0d97.md) · *ft*
+- [Transcript: Culture chat — a Christmas music special](0d56e310-908a-457b-85b3-245ed520fe60.md) · *ft*
 - [FTAV’s further reading](c37a11eb-2f90-4287-a8fa-de1c15af9cdc.md) · *alphaville*
 - [Larry Summers: we haven’t nailed the landing yet](59fff67e-b136-4435-89e1-2400b90f4b83.md) · *unhedged* (markets)
 - [Who are you drinking?](fc43404e-9950-460a-9d46-dde2d33c4dbd.md) · *ft*
@@ -59,6 +64,7 @@
 - [Israeli control of Gaza would not ‘make sense’, says US security adviser](5b20f182-9f5a-4410-9917-e4d3874159ea.md) · *ft*
 - [Coutts told to improve communications after Nigel Farage scandal](6a92df04-c594-41fe-9dda-ea22ed8e4715.md) · *ft*
 - [Eurozone bond yields sink to nine-month low as economy struggles](f53a772e-a91d-49b3-bfe1-7ea403e78cda.md) · *markets*
+- [Prince Harry awarded £140,600 damages in Mirror Group hacking case](b30bca02-7a1f-4123-937e-087fb4498abc.md) · *ft*
 - [FT Weekend Quiz: holiday camps, official summer Olympics sport and an MTV reality show](9e5916c4-c5b1-45b3-a812-9f40caf7ceb5.md) · *ft*
 - [FT Weekend Magazine Crossword Number 670](b6da9292-5258-4cc2-878b-8a7705350f2b.md) · *ft*
 - [Paramount sale talks point to Hollywood post-streaming boom hangover](58156a43-f096-4727-94dc-034012eb1613.md) · *technology*
@@ -66,8 +72,10 @@
 - [FTAV’s Friday charts quiz](63540426-6cd5-4b9a-8169-9c222d3e0383.md) · *alphaville*
 - [MPs warn over new powers to inspect pensioners’ bank accounts](c26c9562-0c11-4565-b700-ca06c52f8f33.md) · *technology*
 - [Bertelsmann sells Dutch TV operations after blocked merger attempt](e572135d-c44a-4481-80a3-a35252893998.md) · *ft*
+- [British consumer energy debt hits record £3bn](1a3d88b1-666b-4be4-aefc-85f78bf84c61.md) · *ft*
 - [New York regulators threaten crypto’s festive spirit](6d683046-2d5e-41af-996a-ea95ebb31344.md) · *markets*
 - [Asset freeze on Prateek Gupta over nickel fraud allegations in Trafigura case to remain](c10aa4bb-4282-401c-a7c9-adbc92a19df8.md) · *markets*
+- [Biden’s mounting self-harm on Israel](cfb4660f-de36-4453-9b44-531996c6ec9e.md) · *ft*
 - [Tory turmoil: Sunak stumbles towards end of year](887adaa3-b9ad-4f86-a5a1-a81ba3aed36f.md) · *ft*
 - [Two die in separate accidents at Northvolt battery gigafactory in Sweden](59908351-a1ff-4081-8463-5f18a7caceca.md) · *technology*
 - [ESG gains would be few without the Magnificent Seven](8f4463c8-1e83-4bfc-a370-62cd41c35bf1.md) · *markets* (equities)
@@ -89,18 +97,22 @@
 - [Does Sunak’s maths revival add up?](86fd4b33-f08f-405e-a1da-3f237e5e0b47.md) · *ft*
 - [Investors’ Chronicle: Chemring, RWS Holdings, Wincanton](d5f0b75c-cad3-40b8-b3b7-1005f3afb040.md) · *ft*
 - [MPs flag ‘serious reservations’ over new BBC chair](ef2a79c9-c3cd-4c28-979f-4acb166c3079.md) · *ft*
+- [Moderna: good news on skin cancer vaccine is welcome distraction from Covid-19 shot sales woes](1559b28e-a8f6-4410-9f63-af6c3dd85870.md) · *lex*
 - [COP28: the new climate commitments that really count](af71fc48-b89f-4920-a35b-2867b7adcc0c.md) · *markets*
+- [Letter: British establishment in need of authority figures](02ff02c8-dddf-4681-89e6-6cf175824934.md) · *ft*
 - [Letter: We are still paying the price for Covid fraud](ac63690c-be4d-4e64-922f-471ecf9a39c0.md) · *ft*
 - [Letter: Democrats should drop Biden to save themselves](425b8378-36ed-41b3-823e-4038b20b6c3d.md) · *ft*
 - [Letter: Philosophical approach to fridge contents is revealing](15c2996a-18a2-4b4c-b75f-98a95f892bd7.md) · *ft*
 - [Letter: Search for vinyl became a military-grade operation](a85d76a2-c7e1-4678-b267-84f86b11f451.md) · *ft*
 - [Letter: Pursuit of beauty can have serious repercussions](da3c753c-8884-4fdc-8370-fbf24c93307c.md) · *ft*
 - [Letter: Cover-up mentality perpetuates gravy train](77adc37e-fddc-4fb8-a747-36bd664f69fb.md) · *ft*
+- [Letter: Hizbollah and Iran are vital to a two-state deal](f1af68ac-2c1f-4d1a-99ab-7b721efd472b.md) · *ft*
 - [Letter: UK and EU can co-operate on a transactional level](75ec05d6-6252-4c39-8dc4-b18017216ea2.md) · *martin-wolf*
 - [Cattle Ponzi alert](a1eee156-4c46-4b4a-937b-babe38eb0897.md) · *alphaville* (markets)
 - [Correction: Stuffed book review](371d3fda-16c5-4823-bb00-2f5483fedb85.md) · *ft*
 - [Abrdn cuts employee benefits in latest round of cost reductions](77f422d7-791b-4d8c-b5fc-319568a34d87.md) · *markets*
 - [Jay Powell’s festive giveaway to investors](c3855868-cd5a-4558-92b0-145593d88376.md) · *markets*
+- [Barclays risks centuries-old ties with Cambridge university over fossil fuel financing](fde5f22e-a4d4-43de-92ed-28c5f850177d.md) · *ft*
 - [G7 moves closer to seizing Russian assets for Ukraine](918645f8-e0b6-4cab-92fa-4f965569c2a6.md) · *ft*
 - [Volodymyr Zelenskyy’s bitter week of disappointment](086d90c4-f68f-466f-99fc-f38f67eb59df.md) · *ft*
 - [Rudy Giuliani ordered to pay $148mn to 2020 election workers in defamation case](df4cb815-0d90-4622-81bc-2cb701df62be.md) · *ft*

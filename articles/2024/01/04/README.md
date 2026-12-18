@@ -1,44 +1,81 @@
 # 2024-01-04
 
-40 articles · [January 2024](../README.md)
+77 articles · [January 2024](../README.md)
 
+- [Letter: A case of penny wise?](fff8cbad-a39a-4237-849c-6ef7f687a752.md) · *ft*
+- [Letter: Why Houthi piracy in the Red Sea is so disorienting](a50e5124-a45a-4ac6-96c0-f92899093786.md) · *ft*
 - [Letter: China will never match the US for one simple reason](0d170349-9996-4ca1-95a0-cbbb0e43d197.md) · *ft*
 - [Letter: Zweig’s ‘The World of Yesterday’ is so today!](3894310e-1000-48ac-a035-1b10fe7bfd1f.md) · *ft*
+- [Letter: Cyprus model: Ukraine is partitioned, but in the EU](f27c4b99-2033-4f4e-8fdb-4e9b1a7f25eb.md) · *ft*
+- [Chinese carmaker Chery eyes UK factory this decade](f136bd23-1aa7-4e14-a7cb-3c5ff1375b40.md) · *ft*
 - [Unsealed documents shed light on Jeffrey Epstein’s lurid world](0640e1a1-c9d3-45b0-b38f-09ab944a1d52.md) · *ft*
 - [Japan’s natural disaster preparedness has a corporate price](0a3b0fb6-49fb-4c5b-8eea-c986a62f4cab.md) · *ft*
+- [New BBC chair Samir Shah faces daunting in-tray](9fd67a15-0d29-4c80-9beb-f0d99d9dc267.md) · *ft*
 - [New UK border checks are ‘disaster waiting to happen’, warns flower industry](8c2447fd-9aba-440f-8049-a571888bf16b.md) · *ft*
 - [Convertible bonds are so hot right now](6aa7c9bb-8c32-4f1c-8443-8b0ea413a705.md) · *markets*
 - [The future of Europe](11d89362-a4a5-4d1a-8720-035e48570fa1.md) · *ft*
+- [‘Like Waiting for Godot’: investors hope for China turnaround in new year](a1ceb9aa-f705-4748-8b9a-da2e0d4fbfd8.md) · *markets* (equities)
 - [Dire shortage of accountants prompts calls for shake-up](4f881a21-a3c2-46ed-a038-fbf4a797e823.md) · *ft*
+- [‘Stalinist show trial’: court brawl rattles buyout industry](d5a436b3-a041-4cfb-ad71-56f0890fa263.md) · *markets*
 - [Rome seeks to boost sale of electric cars ‘made in Italy’](72343865-d665-4803-8a3d-90b840b45684.md) · *ft*
+- [Sinn Féin leader eyes power in Ireland after wilderness years](89dd3b94-d2c8-495c-8be8-a610763e1422.md) · *ft*
 - [Polish truckers defy Donald Tusk on Ukraine border blockade](7887988a-e692-439e-821f-9c331448a761.md) · *ft*
 - [Arctic Wolf bides its time on IPO](8b88f0bb-29a7-40c0-b6d6-787d7f58b629.md) · *markets* (technology)
+- [UK debt chief warns excessive borrowing risks investor backlash](fb8974e4-355e-4276-be1f-7edb73273f75.md) · *markets*
 - [Boost from Red Sea disruption will only carry shipping lines so far](49a6046b-824f-4ab9-b410-54428942686e.md) · *lex*
+- [Japan’s development bank makes first UK life sciences investment](d9943221-c357-4f08-a698-fdc3a04240ec.md) · *ft*
 - [Back to business — an Amy Hwang cartoon](7c1fc183-9c09-41a0-87d4-ccd17bd747a5.md) · *ft*
+- [Postcard from Ascension Island: breaking down at the world’s most remote airport](5a315ffa-9b0f-41f1-94d5-f7e78c9ac95f.md) · *ft*
+- [Cristiano Amon: generative AI is ‘evolving very, very fast’ into mobile devices](dbc0984b-4801-4aeb-bcab-480704c34161.md) · *technology*
+- [Ruchir Sharma: top 10 trends for 2024](9edcf793-aaf7-42e2-97d0-dd58e9fab8ea.md) · *markets* (equities, technology)
+- [Does my higher pay mean I’ll have to fill out a tax return?](dee87e13-c12b-47b4-9304-40ba5f572a71.md) · *markets*
+- [Tim Spector and the cult of Zoe](abe98fe9-bf58-461b-aa9a-313ed9a49f82.md) · *martin-wolf*
+- [Leonardo calls for reform of EU’s fragmented defence industry](eedf019f-ac66-4a27-b319-2c314775171f.md) · *ft*
+- [UK accounting watchdog urged to raise threshold for enforcement action](dccd4d46-95e4-4944-95da-e68af3349b06.md) · *markets*
+- [Transcript: The future of Europe](af446f94-c151-491c-b753-b4625df7a8bc.md) · *ft*
 - [Japan flight crash transcripts show coastguard plane was not cleared for take-off](21cec1ec-4c3c-4f4a-a2ce-e0061e9cd733.md) · *ft*
 - [FTAV’s further reading](5fdd4e03-1a28-48c9-bc9d-51be5773fae4.md) · *alphaville*
 - [Climate change should be tackled by the state, not central banks](26c2d532-d6c4-4ef4-a6d9-728640a110ae.md) · *ft*
 - [Next boss warns of stock delays as Red Sea disruption takes toll](84fcdd95-0849-48e6-9cb9-4f0ab89f1c19.md) · *ft*
+- [Michelle Yeoh reigns in new Netflix action comedy The Brothers Sun — review](4652f842-523f-453c-a975-0020719da275.md) · *ft*
 - [China’s services sector picks up pace on optimism for economic recovery](0db47d4b-8025-4651-8963-e6c8d01befd6.md) · *ft*
+- [JD Sports shares tumble after retailer cuts forecast](43fc4910-8fed-4340-80c3-f40590225355.md) · *ft*
 - [March of the mayors](4343118a-fa37-451c-876e-062fd54283cd.md) · *ft*
+- [Dispatch from a restaurant writer in hibernation](af1036d2-857e-4ffc-a446-1625202f0a32.md) · *ft*
+- [Russian central bank reserves: the numbers](9529da2e-963e-4b46-956f-3d78548fa3be.md) · *markets* (equities)
 - [Five trends that will dominate the energy sector this year](1af195c8-badb-4132-acc9-3ca5a38fc16e.md) · *markets*
+- [Israel is pushing Palestinian governance to ‘edge of the edge’, PM warns](dc9a9d80-7b71-4ece-b9c7-68ef968daf3b.md) · *ft*
+- [Is private credit a systemic risk?](bb2a1ea3-d629-407e-b405-d5f009fc08e6.md) · *alphaville* (markets)
 - [Japan Airlines counts the cost of Tokyo crash](5bdbfe41-a85d-42e6-8649-7ba37f3fda98.md) · *lex*
+- [French retailer Carrefour drops PepsiCo products over high prices](acdb9c48-1a8b-40b5-8418-394be39067da.md) · *ft*
+- [Society of the Snow film review — Andes plane crash relived with startling realism](dbdeffd3-6d3b-48e6-8b08-8fac56f6a152.md) · *ft*
 - [Scala!!! film review — entertaining ode to London’s lost utopia of cinema-going](6cb2c419-cf46-4207-a4bd-7f330cfe4c97.md) · *ft*
 - [The blossoming of teamLab’s digital art installations](50357649-1503-446c-905e-852d1d1c2f1f.md) · *technology*
+- [Bargain-basement Chinese stocks still aren’t cheap enough](c41dd4c1-c3a9-468b-8684-105d75d03134.md) · *markets* (equities, lex)
+- [German emissions fall by a fifth amid stagnant industrial output](c9aa5a8e-cd6d-4583-b0af-131c8c448913.md) · *ft*
 - [Mobileye shares plunge on profit warning](0dca91eb-7a78-49eb-ae63-3b427e5104fa.md) · *technology*
 - [Offshore wind should recover from its annus horribilis](5f17fc3f-d380-4479-8e9c-33546e3f85c5.md) · *markets* (lex)
 - [UK childcare providers warn they will have to limit access to new ‘free’ hours](1afe7633-ee40-4ed8-9526-7f224a1d68bf.md) · *ft*
 - [Hot uranium threatens a meltdown for Western energy security](7364ddc4-1621-4906-b9e8-de5dcc5f3d8b.md) · *alphaville* (markets)
+- [Magus — how magic made the Renaissance](da4daca9-4869-4d85-9df9-f569b8cb8f3d.md) · *ft*
+- [What western allies must do for Ukraine — and for themselves](5583c70d-64f3-4b8c-9da0-c921dbfc1310.md) · *ft*
+- [Novo Nordisk signs deals worth up to $1bn with US biotechs in race for obesity drugs](ee322048-a7f1-4762-8533-a700262c8409.md) · *ft*
 - [It’s time to start using cash incentives to boost vaccine take-up](5acb85b9-7115-4274-9c8d-07f7e409d49d.md) · *ft*
 - [China spent millions at Trump properties while he was president](15673a34-0863-4426-8d58-ebf60b947354.md) · *ft*
+- [Performance in the 1960s was filled with risk and shock. What happened to that spirit?](c77ae42e-8c6d-4bb9-a5c9-18f2420c0838.md) · *ft*
+- [My instinctive dislike of the new Olympic sports](8ca3dc27-9dec-423e-8d8a-59fc1a45ce8e.md) · *ft*
 - [The greatest footballers are masters of space](1204ff88-c44a-4a0f-956b-e8418abbb8fa.md) · *ft*
 - [The Body, a photography special](254919d1-6c49-4bfd-aae4-c7aa6856f3ab.md) · *ft*
 - [You Dreamed of Empires — a colonial encounter reimagined](96764e1f-b89c-43c1-a0a0-d9f6b58685f9.md) · *ft*
 - [Tui board recommends delisting from London Stock Exchange](22956709-98d8-464f-835b-0fd3695157bb.md) · *markets* (equities)
+- [China’s striking advances in green technology](d90f4b4e-0ca7-49d2-8437-7d567f6edabf.md) · *ft-view*
 - [Isis claims responsibility for deadly blasts in Iran](8aaabbc9-7b54-4070-8acc-ba9d75dcfcf1.md) · *ft*
+- [Citadel and Millennium outpace smaller hedge fund rivals](b1461e18-f96a-4ba7-9123-1b3580a6407c.md) · *markets*
 - [JD Sports wrongfooted as trainer market weakens](31314602-e2c6-408b-9696-0b2b79d40951.md) · *ft*
 - [Citigroup plans launch of China-based investment bank](994e592c-adcc-4c6b-b45a-18056cb548c0.md) · *ft*
 - [Cool markets, hot takes](160bb48b-b939-467c-8c46-50207246ca8c.md) · *ft*
 - [Boss of top gold producer dismissed over $5.9mn ‘irregular payment’](ede4ad77-4118-4055-954c-649be23313a7.md) · *markets*
 - [Transcript: Cool markets, hot takes](a8202cb6-2291-4b4d-b892-8f5ba37ce068.md) · *ft*
+- [New York files $708mn lawsuit over migrants bussed from Texas](47c16a96-2644-4d04-896f-295d1afd987d.md) · *ft*
+- [Defence minister Gallant calls for no Israeli civilian presence in postwar Gaza](f52accd7-a39e-48c2-b70f-8a616a74cb0f.md) · *ft*
 - [FirstFT: Citi pushes into China](752e0c33-04ce-475d-8d17-30abc8d98177.md) · *ft*

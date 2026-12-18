@@ -1,6 +1,6 @@
 # 2023-11-27
 
-134 articles · [November 2023](../README.md)
+147 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,585](a0b54bf2-5c40-42bb-8674-0d498cad8981.md) · *ft*
 - [House of Lords report calls for Bank of England reform after inflation failures](3c6cc2ff-e00b-4725-8454-2a18b042aeea.md) · *ft*
@@ -14,12 +14,15 @@
 - [Economics class podcast: Autumn Statement Reaction](2f336723-ceb8-4985-b1f9-4f5ed1f63eed.md) · *ft*
 - [Mining tycoons battle over lithium’s ‘corridor of power’ in Australia](ce18cc79-b501-440e-a12a-1473fd85d88e.md) · *markets*
 - [Politics class: Sunak pledges to change the law after Supreme Court rules against Rwanda policy](6ec5f857-ea1d-4697-ad9a-cd290bdbea0d.md) · *ft*
+- [Letter: Bids for Olympic Games tell a rather different story](6bc1e733-cf85-4b5e-b4db-22cf060ef1ad.md) · *ft*
 - [Letter: FTX and Patisserie Valerie — the contrasts are striking](87cce68c-3c6b-40ed-8483-28221b816bab.md) · *ft*
 - [Letter: Is it time to apply the brakes in the autonomous vehicle race?](d1961861-e52a-4e55-bddf-806da32f4e1b.md) · *ft*
 - [Japanese bank chief Jun Ohta dies aged 65](99ec5a1d-8e43-4459-be65-fae98b78198d.md) · *ft*
 - [The people defending humanity from AI can’t even write a decent press release](282ad163-e678-463c-a776-f1fd25a23a5d.md) · *technology*
+- [MPs with two jobs are more ‘thin cat’ than ‘fat cat’, says Westminster ethics chief](75407e8b-ab2c-4dee-bc32-d9b63b1bee76.md) · *ft*
 - [The rise in popularity of prenuptial agreements to protect family wealth](dee05496-f17c-497e-a146-a003763c8ea6.md) · *ft*
 - [Desks by the hour: why flexible offices are a hit with business](2d968a70-c6fe-40b0-8fa0-e0febe36cfc3.md) · *ft*
+- [Hydrogen-electric aircraft start-up secures UK Infrastructure Bank backing](b6a35ed0-7845-4e16-b10c-a5558d960168.md) · *ft*
 - [Novo Nordisk looks at flexible pricing for obesity drug](7134ecfe-fcca-450f-89cc-f986553eb6db.md) · *ft*
 - [Europe’s business schools target Africa’s entrepreneurs](71c87a0d-7703-4944-9fb0-700c17d9f72c.md) · *ft*
 - [Tech Tonic presents: Can AI help us speak to animals? Part one](58ad2937-de71-4c45-ac59-22ba2bf15753.md) · *ft*
@@ -31,6 +34,7 @@
 - [28 Dates Later podcast review — what happens when you avoid your usual type?](ea419270-1c99-4447-bd65-05c3fa1df9d1.md) · *ft*
 - [The Corporation and the Twentieth Century — a history of US business](866ceb7f-f1ea-4ed6-b0a0-fa12fa44e52a.md) · *ft*
 - [London’s next reform? Doing away with shareholder rebellions](cb2dcbd1-f706-4789-a476-04053a321611.md) · *ft*
+- [The city where Mexico’s nearshoring hype is becoming reality](445a2ca2-931b-4556-b735-a9d70f5e7b44.md) · *ft*
 - [Turkey’s exports of military-linked goods to Russia soar](1cef6628-32eb-49c9-a7f1-2aef9bce4239.md) · *ft*
 - [Ukraine’s long war — and how to win it](822e4e21-a631-496e-accd-1c9d6288573c.md) · *ft*
 - [Cary Grant bio-series Archie depicts an anxious, unhappy man — review](c9b53921-ec06-4401-91a3-a1c1b1acc4cf.md) · *ft*
@@ -43,7 +47,9 @@
 - [Asset Management: The downfall of Leon Black](9d4d1f6e-9bd3-4174-88a2-b057a869dc1d.md) · *markets* (equities)
 - [Why Turkey wants a closer customs union with the EU](bbd5cb32-8754-4770-86fa-2f3d01ffc3fe.md) · *ft*
 - [UAE planned to use COP28 summit for oil deals, documents show](6f526880-7ac1-424c-ba5e-99f529069cdf.md) · *markets*
+- [FTAV’s further reading](cef52363-f312-47aa-a300-27b9f1ad89ab.md) · *alphaville*
 - [Peak-rates euphoria](e57937f1-38f3-43ad-a91c-8a20cc71cb61.md) · *unhedged* (markets, equities)
+- [Israel-Hamas truce extended by 2 days as more hostages released](64c193b3-87ff-40f3-8096-30a6cd41670e.md) · *ft*
 - [Julius Baer to review private debt business](603de4f3-c65f-4622-919b-2b995c20803d.md) · *ft*
 - [Chrysalis Investment Trust managers to leave Jupiter](41f70c25-b276-41b0-81dd-f690f6dfded9.md) · *markets*
 - [Schaeffler raises Vitesco offer in response to shareholder opposition](6d99e122-0286-4802-a037-e9c441258ce1.md) · *ft*
@@ -69,12 +75,16 @@
 - [Emmanuel Macron’s labour minister stands trial over favouritism charges](8379ff18-60e9-4fc9-bbd2-7dc656781536.md) · *ft*
 - [Chineke! Orchestra premieres Joan Armatrading’s First Symphony in London — review](b92d81fe-f54a-466c-ada6-df916dce8e68.md) · *ft*
 - [The Dante Project, Royal Ballet review — soloists shine brightly in infernal revival](eb2fd3b7-8ef6-403e-a118-4d88db28eb14.md) · *ft*
+- [Israel tells Elon Musk Starlink can only operate in Gaza with its approval](67a874e3-42fb-4c69-8d74-212f2fed5d0e.md) · *technology*
 - [We should all be ‘very disappointed’ and ‘deeply concerned’ about Zambia’s debt predicament](e5a25420-5ea3-4518-9477-084567d275ca.md) · *alphaville*
 - [Polish president swears in rightwing PM ahead of confidence vote](5f4fd282-7257-416d-9a67-030667b36d28.md) · *ft*
 - [Rightmove: CoStar constitutes incoming competitor for incumbent](01bbd7f3-b025-4f8d-baee-933408ea9f7b.md) · *lex*
 - [Our embrace of the end of privacy comes at a cost](ee5b62d5-e867-4f20-985d-3d6cf56598f5.md) · *technology*
+- [Mountain Warehouse plans spree of new stores after returning to profit](b8fff341-392f-4bba-9a81-a7643c40b660.md) · *ft*
+- [‘Sacrifice zone’: booming US LNG sector leaves its mark on the Gulf](5c051556-6efd-4db3-9152-508d7e0de566.md) · *markets*
 - [Gold: the consequences of war are shock and Au](40a9fba3-14b3-4418-b0c9-6545d0380ac8.md) · *markets* (lex)
 - [ADP/green travel: French regulators move de Gaulle posts](249465a6-3deb-47c0-82e2-50c0de7e3b0f.md) · *lex*
+- [Is having two Christmas trees ridiculous?](5553d004-2543-4121-b6d3-2d5594aca034.md) · *ft*
 - [Solar energy: charge of the light brigade will rally renewables](6b2a6703-4f99-4440-b3ef-14b757797e4b.md) · *lex*
 - [European property group Signa held rescue talks with Elliott](1fb9a998-0285-4115-95fe-040addf23170.md) · *ft*
 - [Ecuador arrests alleged leader of powerful Los Lobos drug gang](f160842c-8be8-415f-ab1e-6e2a40e3725d.md) · *ft*
@@ -86,11 +96,13 @@
 - [Battle for lithium heats up](b4ac6483-b94b-4c60-ad61-b7ed2422678c.md) · *markets* (martin-wolf)
 - [Corporate debt: high rates put alarming pressure on coverage](fafa85be-0081-4b65-9dc8-fcac3799c2aa.md) · *markets* (lex)
 - [San Francisco’s clean up should spur new city solutions](88754535-4e66-4915-b58b-43c8da4bd8e3.md) · *ft*
+- [Rishi Sunak courts international investors with UK’s ‘low tax approach’](7c33cee0-3017-40c8-a898-b90608d02385.md) · *ft*
 - [Volkswagen executives warn works council of job cuts](6f2f22bd-7f31-47c6-afd1-d08b668214b7.md) · *ft*
 - [Amazon’s purchase of iRobot could restrict competition, EU regulator warns](344cfc58-2855-4d62-990f-31df1462255a.md) · *technology*
 - [Deloitte and KPMG ask staff to use burner phones for Hong Kong trips](eace699c-ce75-485b-ac14-e6c10375fdcc.md) · *ft*
 - [FirstFT: US warns Israel on southern Gaza offensive](74c97ec2-8a09-4cef-9bdf-e61cbe1c9457.md) · *ft*
 - [Rishi Sunak snubs Greek PM in dispute over Elgin Marbles](fecb2058-3ce0-4157-8e57-d2bceecb53f0.md) · *ft*
+- [Cyber Monday online shopping spree forecast to break record](450d6707-fd30-45a4-8ba2-249dc950c3ab.md) · *technology*
 - [What Hong Kong’s banker malaise signifies](f4e689f7-499b-4bc0-9579-cd6f9fec69f3.md) · *alphaville*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](0011f5f1-93ba-4c50-bbb9-91677767f55d.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](09e85456-2f66-497c-872f-e872ea63f4d0.md) · *ft*
@@ -125,6 +137,7 @@
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](b870f396-17e2-4128-9f2e-1f2024166129.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](bac2d56a-129a-4f34-8e7a-b924806c2275.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](be3213c2-50cd-426e-ba03-fcefc748d8db.md) · *ft*
+- [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](c18e8761-ecad-4907-9542-261af4374680.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](c38ea287-a735-4a9a-8116-7e2cb6859b48.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](c3b363ec-d0f4-4f2a-a908-a432700d766d.md) · *ft*
 - [News updates from November 28: Berkshire Hathaway’s Charlie Munger dies, Dollar hits 3-month low after Fed official signals end to rate rises](cce93041-f52e-4094-8565-02edde29c3a4.md) · *ft*

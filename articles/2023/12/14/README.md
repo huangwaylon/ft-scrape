@@ -1,6 +1,6 @@
 # 2023-12-14
 
-104 articles · [December 2023](../README.md)
+110 articles · [December 2023](../README.md)
 
 - [Letter: Essequibo is too valuable to risk mining damage](5bae38e1-3c72-401e-91a4-bafe53a49274.md) · *ft*
 - [Media/tech: AI experiments will not rebalance one-sided relationship](8fe089ef-d6f4-4a27-8690-82f385e87d85.md) · *lex*
@@ -18,6 +18,7 @@
 - [Rising interest rates rock private equity’s billion-dollar bets on music](86bb6d35-91f6-4002-9e9e-5412e609be52.md) · *markets*
 - [Wanted: Nordic expert to help Elon Musk defuse Tesla union row](384a6ef6-1c8d-420a-8b8a-dc94d754b01b.md) · *ft*
 - [EU divisions over Ukraine send wrong signal to US, says Sweden](46f33e1e-40e8-407a-a856-c89651c0c7b7.md) · *ft*
+- [How Oleksandr Usyk became the world’s best boxer](262711b7-1f7a-4162-b11d-790b533947a6.md) · *ft*
 - [Jay Powell reveals Federal Reserve’s hand on US interest rates](b8c0a36d-bcb7-4087-b474-8659f6e46bd5.md) · *ft*
 - [Can Japan’s legendary savers spark a stock market boom?](23b560a4-f0f1-44a9-94af-88d4807211f4.md) · *equities*
 - [Can Royal Mail deliver Christmas?](806fbb47-6023-49a2-9894-204540510b34.md) · *ft*
@@ -61,6 +62,7 @@
 - [FirstFT quiz: the week in news](35953fdb-35b3-4849-9d98-90fe52b8030e.md) · *ft*
 - [Every Body film review — pain and joy in documentary about intersex people](fde93bc1-23ea-4336-b91e-1f57b1175cc7.md) · *ft*
 - [Chicken Run: Dawn of the Nugget film review — warmed-over sequel is not the best cut](721815a4-5629-4185-8a70-8ae09e5679d6.md) · *ft*
+- [Monica film review — Trace Lysette mesmerises in gentle mother-daughter drama](4098282c-82c4-49e4-8e80-f98255fa47f0.md) · *ft*
 - [Godzilla Minus One film review — Japan’s favourite lizard makes large-scale comeback](265a3b76-8b97-483e-8639-c0faef6f1e63.md) · *ft*
 - [An insider’s guide to Warsaw](44b919de-3737-4c95-b417-714296d669f7.md) · *ft*
 - [India’s booming stock market](6a15dde8-ecc2-4031-a265-9781c27bbfd9.md) · *markets* (equities, ft-view)
@@ -76,6 +78,7 @@
 - [Former FBI agent who worked for Oleg Deripaska given 4-year prison sentence](2909c01d-b526-45fd-8ad7-5348023fb562.md) · *ft*
 - [US tells Israel to lower intensity of Gaza war ‘in near future’](404308f8-493d-4922-bfb9-a3af5032cf8c.md) · *ft*
 - [AI presents growing risk to financial markets, US regulator warns](1296448b-ade5-476b-b6ac-81eff32b0e22.md) · *markets* (technology)
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](131a79d0-e166-42a6-821d-316b56c213a9.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](1c0ed1d6-b72a-4f89-8d2f-352a3263b48b.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](26c42d19-7d7d-49d8-86cb-f7c32fe65f68.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](2b7a01bc-6665-4c74-9964-0a4410176bec.md) · *ft*
@@ -84,6 +87,7 @@
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](4a553c08-b6ef-4f4b-b771-e035b2809be8.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](57c75dd3-a144-4ba7-b438-505ff02a9892.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](583655c2-532d-45ce-bc28-4ec35d57948d.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](593cc132-bf3d-4e9d-90c9-c73a9586bafe.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](5ab528eb-8bc0-4534-904f-25023f374c0b.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](5dac1b4e-93bd-47cd-bf9f-6a1cf51b6085.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](5ed91ed1-bb1c-46bd-9cf6-0edb7536e72f.md) · *ft*
@@ -96,7 +100,9 @@
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](8368e595-3924-45de-adda-7be4b7b7b42c.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](96915010-d36e-4700-9a68-c57d158967ef.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](9fe9eccc-9326-46d7-993e-b0b8ebd88784.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](afa4bb61-7029-4fdb-8641-e53b89f0a8f3.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](b0e7f634-6427-4fc6-a573-8e4f0fbad8eb.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](b75c5c25-adcd-423c-a1cb-2403275ec514.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](ba19380b-e961-460e-9b22-743869c783dc.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](befe45a0-2eb2-4cd1-9bd2-678a385a43dd.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](bfad1767-5b9c-41de-b96f-34691d1ac200.md) · *ft*

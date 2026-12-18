@@ -1,15 +1,19 @@
 # 2023-12-18
 
-90 articles · [December 2023](../README.md)
+107 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,603](cf680df4-6495-4f4f-b967-6659f7c52633.md) · *ft*
 - [UK ministers accused of caving in to pressure from anti-development lobby](52fb9d8e-fc95-4ea8-b913-9f2fe093ffb4.md) · *ft*
+- [Environmentalists to take legal action against North Sea oilfield project](4d988232-97df-4305-82cc-be5406670f5e.md) · *markets*
 - [NHS to pioneer drone deliveries in bid to improve service](79008632-ccbc-4ca0-ba3d-97d1b09ac5a8.md) · *technology*
 - [Letter: National Gallery as hedge fund is an artful solution](1f5ff7cd-fc7d-4c8d-8b12-58b36d856f20.md) · *ft*
+- [Letter: India’s partition offers lessons for Middle East](3601c7c3-5245-4a84-9643-53acbef5365d.md) · *ft*
+- [Letter: One-state solution has precedent in Belgium](51a5eb48-931d-48ea-9b83-703d00b69e84.md) · *ft*
 - [Letter: Africa is not a tool for global north’s diversions](8f5cff27-9044-4385-96b2-f677c024e87a.md) · *ft*
 - [India’s assault on unsecured loans hits Paytm and other fintech companies](1fe45b1e-94c5-49e0-9590-a6ef0c46e428.md) · *markets*
 - [Hong Kong media mogul Jimmy Lai appears in court for landmark trial](8855ad6c-08aa-40dd-a909-f1338dc4ac23.md) · *ft*
 - [Letter: Maduro follows footsteps of Xi, Putin and Modi](7496579b-c84c-437a-96e4-7792a27ea4d7.md) · *ft*
+- [Letter: Catalan secession vote draws on historical myth](50d39eea-e9c6-4eca-8653-41cc004398f4.md) · *ft*
 - [Letter: How to pull the voluntary carbon market out of adolescence](1f181f4e-0889-4a41-aa07-2ab22bbccc14.md) · *ft*
 - [UN aid chief Martin Griffiths: ‘The war in Gaza isn’t halfway through’](01b592be-47c7-4a20-9bbd-621aa40f7640.md) · *ft*
 - [Economics class. Charles Goodhart: ‘We’re in for a fiscal crisis down the road and we don’t know how to solve it’](8ff31e34-e2cd-4cd5-a197-3708e9f992c3.md) · *ft*
@@ -22,6 +26,7 @@
 - [The world economy’s biggest problem is Africa](178bdc1c-256b-475b-b7c1-a9f68df9f933.md) · *ft*
 - [PwC pushes to loosen rules on independent board members](034182ee-b255-4700-9017-a14d04924c2b.md) · *ft*
 - [The party tie is back — yes, really](c3b4029c-aa9b-4502-af0c-65aba3ac229a.md) · *ft*
+- [European buyout firms increase salaries despite downturn](424eede7-9b4f-4ab4-b489-55b7b46f6073.md) · *markets*
 - [Transcript: A Chinese spy in Europe’s midst](55800b41-e65b-4ce5-85ba-100727cdc6a2.md) · *ft*
 - [The Fed should resist market bullying](7d252519-b2be-4258-9b97-774e86584901.md) · *markets*
 - [Cult Danish fashion label Rotate: our perfect Copenhagen weekend](d52345c7-9b0b-4ef1-bd20-48fcee74866d.md) · *ft*
@@ -29,18 +34,24 @@
 - [Protesters vs critical minerals: Panama copper fiasco shows risks to green transition](1d3e72fb-9c6d-48da-963d-31afd456850f.md) · *ft*
 - [How China’s slowdown is deepening Hong Kong’s ‘existential crisis’](e4d8640e-91a6-4b70-aae3-6ab9a879d1dc.md) · *ft*
 - [A Chinese spy in Europe’s midst](85c8ce0d-0a18-4c3d-b084-54c4ddde75d3.md) · *ft*
+- [This is a Bad Santa rally](0fc7bc31-c5e7-488a-b9fa-1d64a5d5c2e7.md) · *alphaville* (markets, equities)
 - [Why the EU’s 12th Russia sanctions package is almost ready for action](6672e83e-78e0-4c1b-a739-25ea24d662ac.md) · *ft*
 - [Higher for longer lives on](cc1e3f19-be69-4eeb-87f4-8119e925ca59.md) · *unhedged* (markets, equities)
 - [FTAV’s further reading](f2033d53-4a65-41bf-bc53-6f92849e0d45.md) · *alphaville*
 - [Iliad proposes merger of Italian operations with Vodafone Italia](e44f6c36-319f-465c-bbe3-f0d5111e4b0b.md) · *ft*
+- [Indian billionaire Sajjan Jindal denies sexual assault allegations](4e41edf4-05e0-4299-96ad-f80e09a47eb7.md) · *ft*
 - [China curtails ‘dangerous’ fighter jet manoeuvres after Xi-Biden summit](c141df36-dc64-44ae-bcf5-fa9eb1683d1c.md) · *ft*
 - [Northern Ireland talks to continue after DUP deals blow to hopes of pre-Christmas accord](7b3e82de-bcb8-48a2-add4-50f7c9d0a2b8.md) · *ft*
 - [Academics fight back against donors’ influence after turmoil at Penn](0c180bcd-3882-4a3d-ad04-6166284984ab.md) · *ft*
 - [Ukraine and its backers need a credible path to victory](75da21e8-8209-4144-bd18-3c3f45d4c95c.md) · *ft*
 - [Impact investors see opportunity in education](f2820930-6dae-4cad-b37c-7e90ffbb2fe5.md) · *ft*
+- [Tesla rival Nio secures $2.2bn investment from Abu Dhabi fund](121e662c-a4c6-45eb-82c3-ae348a302971.md) · *ft*
 - [And the winner is…](de148d01-0df5-43d0-a84d-12e6be852ef2.md) · *alphaville*
+- [A year of dodging trade catastrophe, but risks are looming. (Same as last year)](420ba3ce-6170-4e37-9dfc-1c6abc9527ce.md) · *ft*
 - [Aleksandar Vučić triumphs in Serbian election as opposition crumbles](c9f66d7f-c783-478d-bf20-92ccf6257084.md) · *ft*
+- [Fall in German business sentiment points to a contracting economy](5ce93afb-0884-41bb-a7af-034643376a0a.md) · *ft*
 - [Galaxy Digital targets more crypto bankruptcy asset sales after FTX deal](6279dd10-6232-43d4-b2c9-c902a9f59461.md) · *markets*
+- [Humperdinck’s music shines in the Royal Opera’s Hansel and Gretel — review](2458012e-8e01-4e97-be39-8ed009c5133c.md) · *ft*
 - [Bank of England awaiting clarity on wage growth before interest rate cuts, says deputy governor](bc9ad206-9594-4c84-a943-a73b49e596e8.md) · *ft*
 - [Adobe and Figma abandon proposed $20bn merger](b75b669f-1161-43e8-86ac-580123433843.md) · *technology*
 - [Aged just eight, Bodhana Sivanandan enters chess history](ccc25257-6479-4ad5-843c-0a3e913498e7.md) · *ft*
@@ -70,9 +81,13 @@
 - [New data bill criticised for loosening rules on direct marketing sent to voters](3ed68928-b727-48ae-91a7-993508d9398b.md) · *technology*
 - [FirstFT: US strengthens Red Sea defence force](ba7b185b-dd42-441b-99b3-75843c1d5ee0.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](03b22f76-5f3f-4722-b093-402fda0e8cfc.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](1f0d2376-c37c-425c-8442-95dd09f08cc1.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](22dc8cc7-7008-4e7d-bc7f-cc60a486e3c2.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](41161ab8-4355-4a13-af8f-674e1ee8f66d.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](45c27496-f036-4b73-9676-d196927daaad.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](54589930-81e1-44cb-b602-7cfe80c72757.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](56027899-92b1-4fd1-ac9e-60214af107b3.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](5a0d346d-2432-436b-8987-8bd6aecf5669.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](5b364f38-3f0b-408b-b3f5-ff005899e2ed.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](6531793a-2c9f-476f-9173-ed910cfe3bb9.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](6df90018-8457-4f60-9eb5-05f770aea5de.md) · *ft*
@@ -91,4 +106,6 @@
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](b4d7032b-179b-4b9b-8cef-ab44119a8784.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](bfc1fbe6-627b-40da-9ba0-b43111875f6c.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](e560d317-a9a3-4547-b1a3-091547f70a1d.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](ef29e7c0-0994-4e71-8033-27b25824eebd.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](f8d6d0d7-263a-4eab-8412-bc3c716cba29.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](feeaeeaf-db3e-4bf5-ade1-6e711d7e52db.md) · *ft*

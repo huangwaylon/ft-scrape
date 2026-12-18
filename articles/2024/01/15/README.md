@@ -1,8 +1,71 @@
 # 2024-01-15
 
-4 articles · [January 2024](../README.md)
+67 articles · [January 2024](../README.md)
 
+- [Letter: A chain-smoking Azores legend: my maths teacher](b912f23b-9c53-4228-9dda-2af3c152c758.md) · *ft*
+- [Lawmakers to vote on stopgap measure to fund US government until March](de117cc4-3029-4211-b686-63ac1cbd5c20.md) · *ft*
+- [Letter: Postscript to playwright’s dire planetary prediction](081896b5-445a-48f3-a8df-d311734631ee.md) · *ft*
+- [Letter: Indian data may be overstating the economy’s performance](b147e478-3bba-4dcc-8ef6-cffd433f2940.md) · *ft*
+- [Academic research award: problem solvers for the planet](3628bb66-af11-4203-a562-14705a541e71.md) · *ft*
+- [From nuptial nerves to a tiger in Tbilisi — the best new debut fiction](e80de0d8-ba2f-46b0-985e-a57e8136dfa1.md) · *ft*
+- [Transcript: Taiwan defies China in election](ff102162-51a6-424e-8c26-e698a75edf5c.md) · *ft*
+- [Meet the SAD-busters](4465e2ee-4e23-4ca4-8f45-6066abd70ad9.md) · *technology*
+- [How new rules could influence the 2024 UK general election](d699cdeb-068e-4d92-b18b-1584d55bf3aa.md) · *ft*
+- [‘It ain’t working’: Boeing’s quality pledges in question after Max 9 incident](233d6387-eb0f-4df1-b1e5-8ba3679fdb78.md) · *ft*
+- [Chinese chipmakers boost networking with Japanese companies to navigate export controls](d8ca055f-3ae0-45ec-bd46-c009dd043652.md) · *technology*
+- [US buyout firm CD&R hires former Tesco chief Dave Lewis](20437842-3fa9-4806-82ae-d7b508957ae3.md) · *markets*
+- [Five of the City of London’s top salad bars](2489a831-7a4b-4bcb-96ec-2c9c1d4ebe8e.md) · *ft*
+- [Taiwan defies China in election](c2700d2b-df48-4e85-b4d9-86f890a93b33.md) · *ft*
+- [Transcript: Why our fashion editor buys almost nothing new](3a44017a-6687-412b-b2d4-ab694c5912c7.md) · *ft*
+- [Why Ukraine peace talks are more about talking than peace](196f5f8e-38cf-45b2-b45d-2e73596bab11.md) · *ft*
+- [Australian court allows Santos pipeline to proceed after dismissing Tiwi Islanders’ case](e6e75e73-f395-4e6f-bead-041bd6b2e044.md) · *markets*
 - [FTAV’s further reading](302a24b6-27b5-4eb1-8e19-12b7126c3c5c.md) · *alphaville*
+- [Post Office scandal shows we need good governance when tech fails](e5546124-eed6-476f-a16a-6b64fc497a80.md) · *ft*
+- [Joe Biden’s re-election campaign buoyed by $97mn funding haul in 4th quarter](1bad21ab-3465-407d-8ad1-20a58c49e350.md) · *ft*
+- [Rishi Sunak braced for big Tory rebellion over Rwanda asylum plan](5a7e4fd8-b597-4ad0-8cd9-e4383c9325dd.md) · *ft*
+- [The unintended consequences of the Basel endgame](0e8aaac6-8870-47ce-9562-ef501d59e2ba.md) · *markets*
 - [Morgan Stanley got off lightly](b8e4306f-ab45-47f4-8455-fdddf9843228.md) · *alphaville*
 - [The green issues to watch at Davos 2024](61d9e2ad-906b-4754-b39a-1e7f95f30bcb.md) · *gillian-tett*
+- [UK rail passengers face fresh wave of strikes](ff306882-6250-4932-a776-4aa15931906b.md) · *ft*
+- [Most Japanese prime-listed companies fail to disclose capital efficiency plans](eff16874-08d1-499f-862e-1b245eb031c9.md) · *markets* (equities)
+- [Elektra at London’s Royal Opera House review — Antonio Pappano bows out in high style](3841e70d-84c2-4969-ac28-b447232da319.md) · *ft*
+- [Rishi Sunak signals UK could take part in further strikes against Houthi rebels](2378f4a6-ebd7-4b02-9818-f1aa99d7d721.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](255fd8c0-05c0-4076-a9e4-9f72cbc3f007.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](282d6a0f-8250-468d-9459-11d61a7d86bf.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](2a35b599-0e1a-492c-a4c6-c94e77320135.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](3080b055-3aeb-4404-b2c8-5027a9aaa35a.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](3cbd3ff6-5ad3-434a-a05b-dd82728df83c.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](4744cf13-0e52-428e-b64d-c0416ff65ba4.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](4916fcdd-ddec-4c7f-9b9b-92533bbbf2cd.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](4aed6bb3-4aeb-4432-aba5-e43f487055cb.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](4bfb5505-5063-4400-a0f7-e077325f2118.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](7445349f-5d05-4f10-b212-ced081c1a2af.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bb49b0a2-e875-41d4-bf8c-4f51ed0f7046.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bb8cb39e-8dc5-4b8d-8227-dbcab0ce3234.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](bca27efc-ecdb-4004-868e-df02011bc023.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](ebc8e23d-1426-4564-a52a-aece1233809b.md) · *ft*
+- [News updates from the Iowa caucuses: Trump called as winner of state race, DeSantis edges out Haley to finish second](f162ee28-a4d7-46ea-b4b6-aefdf6a1fc40.md) · *ft*
+- [Rock opera Terce explodes with energy at New York’s Prototype Festival — review](3eed41a2-1b98-4171-854d-d5b0180ebea3.md) · *ft*
 - [Is Davos still worthwhile?](2dac6323-b770-41a5-b82a-1ef75e6e77f3.md) · *ft-view*
+- [A warning that US progress on inflation is likely to be slow](3a248bbf-dfc2-4a5c-b1ae-12ed21c5ffe1.md) · *ft*
+- [Houthi rebels hit US-owned cargo ship in Gulf of Aden](2e918f9f-bcb4-47e2-9c15-c70a2a8ade5f.md) · *ft*
+- [FirstFT: Donald Trump wins Iowa landslide](daeb64b8-36d6-47df-8d95-bcad63192b1d.md) · *ft*
+- [Correction: Afghanistan](23416e63-2ff5-4918-83cd-c8ccd521fbf6.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](089b8369-27ac-40c2-97ce-75568aef824d.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](0fbdeebd-e45b-4f74-9c04-ff890105d126.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](1234d56a-9274-48fd-ace8-ee5c57e7e9d7.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](20cea4d9-7701-4b01-8f6d-ec8c119b8ca0.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](2d8806c8-5214-410f-a174-2812c4accfb3.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](3c2ebab7-9102-4bd2-b999-194c0fe4bde8.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](4354b2fc-1713-4e9d-a318-0b3ba6f958f5.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](46d554e6-a890-4169-bc2c-f91c15d57a1e.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](67797480-d998-4c9b-84e6-1f5afeacc8d3.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](9974fe9f-0ee2-4087-bd32-69fb2a314c22.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](ae992d37-cf40-4de6-bf39-18283a40a0a3.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](c2bdfc51-62ce-4e89-8ff3-be5013f466ba.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](c6f375ad-f38a-4430-9f79-20cdfa0c6538.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](c79f55cf-0de9-47e1-b9ce-913fd0726aba.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](e69f088a-39cf-4e10-a30a-68111e3a6708.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](e6df23d9-714a-4260-b8a4-cda938131a05.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](f0cdf4a5-5722-4bc9-bd6e-d6fb0edcc03d.md) · *ft*
+- [News updates from January 16: Fed’s Waller says 2% inflation in sight, Senior Tories resign over Rwanda bill](f1765405-3feb-46c0-83bc-aedbc80eff71.md) · *ft*

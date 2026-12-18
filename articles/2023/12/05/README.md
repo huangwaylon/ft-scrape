@@ -1,6 +1,6 @@
 # 2023-12-05
 
-169 articles · [December 2023](../README.md)
+176 articles · [December 2023](../README.md)
 
 - [Letter: Haley’s nomination plans could be helped by Trump](7857de48-bfdc-4305-9767-cea450bf56ae.md) · *ft*
 - [FT Crossword: Number 17,592](08f0e3ce-939e-4dce-94e4-ebeb9af10e0b.md) · *ft*
@@ -48,6 +48,7 @@
 - [In-house lawyers pick up pace on generative AI and supply chains](fb66799c-1ee8-45a2-8db4-072304278629.md) · *technology*
 - [Standout examples of in-house lawyers’ work](e7abfd36-600a-481c-ab21-5e970a34670a.md) · *technology*
 - [Business of law: best examples in legal work](c78c9e64-3405-469b-8b6d-58f37d8bbfa1.md) · *ft*
+- [FTX founder Sam Bankman-Fried failed ‘likeability’ test at trial](d482806d-259a-47f1-8521-22c7f788e874.md) · *markets*
 - [Germany’s budget crisis threatens chipmaking ambitions](898454ba-8fc2-4b00-a14f-5f9ee152d127.md) · *technology*
 - [Top legal practitioners who lead in their fields](89690990-75f9-4172-97cb-b324407f639f.md) · *ft*
 - [FirstFT: Moody’s cuts China’s credit rating outlook](d70eb2a4-d836-462f-90d3-65560c8de243.md) · *ft*
@@ -82,6 +83,7 @@
 - [The public are clueless about inflation](78ba05d8-d712-494c-95e1-d58567754325.md) · *ft*
 - [Nigeria’s president calls for probe after military kills 85 in errant drone strike](a9f4338f-cab0-46d6-83f2-ff943d9be242.md) · *ft*
 - [TikTok nears deal with Indonesia’s GoTo to restart ecommerce business](5f1abb69-1af2-417b-b337-0514a4d060f2.md) · *technology*
+- [Vladimir Putin to visit UAE and Saudi Arabia this week](f4d06f1f-b339-46ad-b1cd-81f92e7a6831.md) · *ft*
 - [Italy student murder sparks women’s rights debate](c65cf2b9-76e4-4225-955a-3f78e829bf0d.md) · *ft*
 - [Global carbon emissions from fossil fuels to hit record this year](1388e9c9-cfc6-4c2c-93ef-e3c02221223d.md) · *ft*
 - [Saxo’s outrageous predictions for 2024 sure are outrageous](50e80f38-b51e-4343-ab8f-d98da1f6905d.md) · *alphaville*
@@ -104,6 +106,7 @@
 - [Hot Money: The New Narcos - Ep. 1, Murder Brokers](ea66c65d-ff6d-4e58-9666-2bbca8cb21c8.md) · *ft*
 - [US job openings drop to lowest level in more than 2 years](f33ec2b9-4312-401f-af28-0c1504d0520a.md) · *ft*
 - [Signa administrator sacks company’s party planners, hunters and jet crew](101b1a6c-f792-4f52-b630-466de95d9b9d.md) · *ft*
+- [US university heads grilled over sharp rise in antisemitism on campus](18f4b817-4d45-4f19-a39d-75f8b9f760ba.md) · *ft*
 - [Bonds extend rally as investors raise rate-cut bets](c8bf8a74-5a01-4b03-9e67-5830fd0c730e.md) · *markets* (equities)
 - [Bitcoin’s bounceback déjà vu](1222843b-ff71-4517-9e15-d643f8919cf0.md) · *markets* (ft-view)
 - [US healthcare: the Medicare gold rush is on](c27708f6-cc88-4e28-a542-c59a3a634527.md) · *lex*
@@ -112,6 +115,7 @@
 - [Jamie Dimon takes aim at US bank rule proposals in Senate testimony](3dadb951-bc21-49ee-bc2f-5ff786b50488.md) · *markets*
 - [US to impose visa bans on violent Israeli settlers in West Bank](4865400b-8d78-4568-98b6-567b62e5ae11.md) · *ft*
 - [Ministers to time UK blood scandal payouts to avoid jeopardising pre-election tax cuts](7a2f2859-eab7-4670-87d3-8385bb067f72.md) · *ft*
+- [Volkswagen says Xinjiang plant audit finds no evidence of forced labour](dc5e5538-0674-43ef-950c-b0c834b966cb.md) · *ft*
 - [Gold just set a record. Why?](76362302-13f7-4bfb-b42e-b7e39ccc2b73.md) · *ft*
 - [Oil and gas industry turn up in force at COP28 in Dubai, UN data shows](2e22a715-9fe3-4814-8946-4158c3d6a6fd.md) · *markets*
 - [Boris Johnson set to face grilling at Covid inquiry](bea342f8-9289-41cb-83ae-1e97c47e33fa.md) · *ft*
@@ -126,10 +130,13 @@
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](117c1217-80ae-419e-8ab2-298aff839894.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](11c27220-e18e-4c8a-9f27-8bccddb781e9.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](15231c57-0b5f-4a8a-a7b0-cfd184ecc019.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](1943af5d-2d57-496f-962b-56f1eed24610.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](1aff3ad0-0cfa-4413-8999-ed539b60907f.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](1dcbc1db-67af-4abf-a4fc-2031579f9f7e.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](1ff79790-b745-45b2-86a2-c60e814b7cc5.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](204909c0-80c6-43ff-a5f2-dbc7a2c578a5.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](22a43df1-11ed-47d9-a629-c6e75d49bd76.md) · *ft*
+- [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](2359bad9-0620-463c-8bb1-9660c8ef952a.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](2408b702-6a00-43b5-8903-817fad6a417b.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](3d1d3f6d-ae72-475e-803a-13588c417f85.md) · *ft*
 - [News updates from December 6: UK immigration minister quits, Italy pulls out of Belt and Road Initiative](4a278121-54be-48d6-a46d-f35fe7f6584e.md) · *ft*

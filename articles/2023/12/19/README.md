@@ -1,6 +1,6 @@
 # 2023-12-19
 
-81 articles · [December 2023](../README.md)
+110 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,604](67bfb245-3df1-4353-9988-9aa4daaa2df4.md) · *ft*
 - [In a disorderly decade, Asia will play a standout role for investors](dc516fef-9538-4e56-ba99-df1faeacc8f1.md) · *markets*
@@ -10,13 +10,22 @@
 - [Letter: Religion also creates and sustains social capital](9465fe67-208a-4373-b8b4-ba0825ad02d9.md) · *ft*
 - [Letter: Gibraltar’s relevance to the Catalan question — discuss](66a90401-eba3-471f-8556-693165062c1d.md) · *ft*
 - [Letter: Americans view compassion with different lens](b5cae98b-dc6a-4df3-8074-b2730fc080d1.md) · *ft*
+- [Taiwanese tech start-ups pile into Asean amid risks in China](496433e8-27fb-4039-94f5-b1c4d1150361.md) · *technology*
+- [Adobe/Figma: tech M&A suffers design failure](e5de98d7-671c-4f2a-ae63-57f2f92eb857.md) · *lex* (technology)
 - [BNPL: Christmas boom will not save investors from paying later](ef097b70-6071-4c17-85e4-cd6afadc88bd.md) · *markets* (lex)
 - [Activist Cevian places €1.2bn bet on UBS](184bbd65-be17-4169-a67b-64355699789d.md) · *ft*
+- [Zimbabwe opposition cries foul over by-election chicanery](00dba960-57ff-4da7-9a8d-29062bc2d22f.md) · *ft*
 - [EBRD to double lending to Ukraine after agreeing €4bn capital increase](aaa730a1-f90e-405b-a6bb-b3aeded699c8.md) · *markets*
 - [Fear and anger stalk Israeli communities on Gaza frontier](d7997655-25ca-445b-a4f9-6e4d27b8ce22.md) · *ft*
+- [India’s Tata sets sights on food and drink deals](e68f5afd-40d0-4cbe-9a8d-265fcc84121f.md) · *ft*
 - [Maxim’s revisited](d350ce16-5e6f-4fcb-a402-ffef6e0c2e42.md) · *ft*
+- [FTAV’s further reading](602ea368-16c7-4e3a-bd91-dbf6e0aff218.md) · *alphaville*
 - [Gen Z loves full-face make-up](c2560e63-b7ed-4d37-b24c-a313c4a314bc.md) · *ft*
 - [FT Person of the Year: Lars Fruergaard Jørgensen of Novo Nordisk](d4d289a7-e1a5-4848-8e7e-b592f7018722.md) · *ft*
+- [An Antarctic voyage — on the trail of Apsley Cherry-Garrard](2fd1bc6e-1c64-4b45-9bdd-65fdd6995d24.md) · *ft*
+- [Could the ‘trustbusters’ be making a comeback?](3713898f-38ae-41d1-aeca-19039163da05.md) · *ft*
+- [Central banks are wrong to abandon key guardrails](358781a2-94c5-4f99-b14c-5519546b5ce2.md) · *ft*
+- [David Tennant and Cush Jumbo are haunting in Macbeth at the Donmar Warehouse, London](cf9fefb9-35ff-4fec-85ac-bb04f7f6d83c.md) · *ft*
 - [Accenture chief says most companies not ready for AI rollout](5d280f04-4aac-4295-8fb1-8571fab71046.md) · *technology*
 - [FT readers: your favourite places to eat and drink in Milan](183cd8ce-6c2b-4c5e-a7fa-b55480ce4220.md) · *ft*
 - [US Steel gets a new owner](efb5d5df-4f07-49b5-8365-0423db841d3a.md) · *ft*
@@ -24,34 +33,54 @@
 - [Transcript: US Steel gets a new owner](9b7d19fe-18cc-4350-9025-b471eb76cb88.md) · *ft*
 - [Why EU countries are not on track to meet their 2030 climate target](3efe3b9a-9fd7-4a79-862a-5729de53e66a.md) · *ft*
 - [Best of Further Reading 2023: FT staff pick their favourite non-FT articles of the year](796d8a45-2dd9-4430-820e-69c878c24406.md) · *alphaville* (martin-wolf)
+- [Five questions for 2024](7cc8ce96-5a5a-4271-94f4-140f928aed6c.md) · *unhedged* (markets, equities)
+- [China’s Xi Jinping calls for ‘all-out’ search effort after earthquake kills at least 118](048162a4-3531-4cab-a021-060063cd1c0b.md) · *ft*
+- [Hipgnosis Songs Fund delays results over asset valuation concerns](e2550128-2d10-499d-a334-18116a7999ca.md) · *ft*
+- [Michael Gove insists he has not ‘abandoned’ local housing targets](1f0adb36-612d-4a34-bb0f-1643a841c417.md) · *ft*
+- [Gina Rinehart and Chile’s SQM to buy lithium miner Azure](0cdd50f9-718f-4d1c-a244-b718c31ea76f.md) · *markets*
 - [Norway’s Equinor and German state energy group sign €50bn long-term gas deal](5de80f1c-6b47-407b-bef4-2bb2983c4659.md) · *markets*
 - [Swiss financial regulator calls for tougher powers after Credit Suisse collapse](d1e1d9ab-6b81-4f24-b276-8da2badd5617.md) · *markets*
+- [Dog catches Argentine car](46834f1d-1427-46e0-b67d-ddaa4bfa0c84.md) · *alphaville*
 - [Container ships abandon Red Sea as allies scramble to fend off attacks](e5fd639b-2c5f-4895-bbfa-35db5535259b.md) · *markets*
 - [Mary, Queen of Scots, Oper Leipzig review — medieval monarch gets steampunk makeover](c343d9a9-0de7-41a6-a562-34815dc9d472.md) · *ft*
 - [Orlando le Fleming and Romantic Funk, London review — fusion jazz in impressive new venue](aba6c344-49c8-40f9-9959-c74f3fd56a40.md) · *ft*
 - [Inside the rich visual world of Hayao Miyazaki and Studio Ghibli](70ba88a7-e687-47a0-8653-a8ff54b6f588.md) · *ft*
 - [Ageing computers pose obstacle on the UK’s path to decarbonisation](9973f3eb-9139-4e13-ab8d-8d1eb11c8112.md) · *ft*
+- [De Beers chief Al Cook seeks to restore allure of diamonds](18dc52b0-15d7-4a43-ac90-3bd5dc78f152.md) · *ft*
+- [America’s cultural supremacy and geopolitical weakness](dce07860-f39e-432b-a0f6-1a2124e4e1a3.md) · *ft*
 - [Central banks struggle with changing facts](0baed689-c2c5-43bd-ab17-41f14db74f7f.md) · *ft*
 - [Foxconn: satellites are a smart hedging strategy](fcc08e96-13a5-4c5f-af91-26182ee51c53.md) · *lex*
 - [UK move to curb benefit fraud triggers privacy concerns](31f548bb-e0d6-4167-9c09-ce4f4d590386.md) · *ft*
 - [Berlin to rerun parts of federal election after chaos-hit vote](f59ed1d4-1140-46f7-9acd-56f7cac142b4.md) · *ft*
+- [Peter Hargreaves’ Blue Whale profits fall on tech bets](d884f5fa-d8dd-4ab4-b367-9bc0ebc8bc0d.md) · *markets* (equities, technology)
+- [Goldman Sachs’ extremely nerdy end-of-year crossword is back](70d2e3d3-2297-4f85-b50b-117c74510c4d.md) · *alphaville*
+- [Denmark follows Sweden and Finland in signing US defence deal](7aeb25e6-c131-4f10-863f-3a0018b36867.md) · *ft*
+- [Odey Asset Management says FCA ‘will not be taking any action’ after closing probe](3785fce0-801c-4829-b66f-13531b7d6690.md) · *markets*
 - [An-My Lê, MoMA review — compelling photographs of war, teen life and an America riven by fear](d63d6f2c-67c4-404d-84c0-394d78503e54.md) · *ft*
 - [The SEC pushed through Treasury clearing reform . . . so what now?](bf1cb0bc-fec4-466f-b432-d76b13fa7930.md) · *alphaville* (markets)
 - [Signa puts Chrysler Building up for sale in urgent effort to raise cash](18251244-e315-4c7e-805b-43f71328ac4e.md) · *ft*
 - [UBS/Cevian: Swiss wealth manager needs to aim sky high](139df0b8-9890-4bc0-a614-bbe681cfaf6d.md) · *lex*
+- [Pirates!, Scottish Dance Theatre review — larks and laughs on the high seas for tiny buccaneers](ebbc82b9-a192-4301-87e9-dc5e77506830.md) · *ft*
 - [Lost and Found, Aviva Studios review — simple, sentimental story of a boy and his penguin](b6a2ede2-44e4-4530-9515-081566e69046.md) · *ft*
 - [Rishi Sunak rapped over claim that UK debt is falling](db9ad27a-3e0f-4223-9c56-644a7334db5d.md) · *ft*
 - [Dialling up the story](70df26f1-65ba-49b7-876c-b517149e17a9.md) · *ft*
 - [Hipgnosis: debt pressure and asset sales will proceed along parallel lines](a03654ce-5a04-4c05-af13-68e2393192c2.md) · *lex*
+- [Sarah Paulson and Elle Fanning star in Appropriate, a turbulent family drama of dark secrets — review](d640eba7-6b99-415e-a2c9-32314c6b2fed.md) · *ft*
 - [Leading porn sites caught by new EU law to police online content](c44d9c06-a868-4516-8124-43d7e1ec5a54.md) · *technology*
 - [White House warns against Republican efforts to gut ‘tremendous’ IRA](cc0be27d-fdeb-4841-8502-1df2637409e9.md) · *ft*
+- [US discount airlines: capacity growth riles shareholders this holiday season](fc2009e3-fc16-4028-8a89-d833d9f54891.md) · *lex*
 - [Poor countries’ debt problems are keeping too many in destitution](395f178d-50b4-454a-b971-72116919aa4c.md) · *martin-wolf*
 - [The UK’s harsh new rules on family visas](3e84c236-d1bf-4054-aa08-e657e5d3db9b.md) · *ft-view*
+- [Nippon Steel takeover of US Steel faces opposition in Washington](dfd1798b-86fc-4913-9ccf-0d9c5e367acb.md) · *ft*
 - [Scotland announces new 45% income tax band for high earners](175f810f-d497-426c-96ce-ee26c49b0a98.md) · *ft*
 - [Shippers warn of supply disruptions as US responds to migrant surge from Mexico](bd099031-3d41-4c31-8a31-49f80611ef3e.md) · *ft*
+- [Markets gone wild](375243d2-5d3b-43e3-9be1-a8df1a454b88.md) · *markets*
+- [Transcript: Markets gone wild](0843dc74-89fe-40e4-a98d-78f28752b67a.md) · *ft*
 - [Raiffeisen and Deripaska skirt Russia sanctions with €1.5bn deal](a9f5045a-6856-4b2e-9fda-e6c96bf49e04.md) · *ft*
+- [Goldman Sachs boosts bonuses for traders despite fall in revenues](5bd3ecf7-7bc0-4362-abd2-571e105589bc.md) · *ft*
 - [FirstFT: Narendra Modi addresses US assassination claims](ef8ccf01-7c82-4fdd-87bc-da1c69ffbf59.md) · *martin-wolf*
 - [Sunak faces another difficult parliamentary by-election](8726c8db-cffa-417c-ac41-42a289733300.md) · *ft*
+- [Mounting costs and red tape hit UK exporters three years after Brexit](203f0d33-a30c-4dfa-8eae-b578ad3dec52.md) · *ft*
 - [UK financial regulator says listing rules overhaul could lead to more failures](92954f4e-7b02-4b19-bd5c-8c5214fca9d5.md) · *markets* (equities)
 - [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](0369ba5f-f34d-46f8-ac27-ee18fe7dbedb.md) · *ft*
 - [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](17663a42-2e21-4d7f-a79f-132cf983e075.md) · *ft*

@@ -1,12 +1,13 @@
 # 2023-12-20
 
-75 articles · [December 2023](../README.md)
+81 articles · [December 2023](../README.md)
 
 - [Letter: Unshake­able faith](8c6102a4-4576-45d9-93f6-36a1ce6405ad.md) · *ft*
 - [FT Crossword: Number 17,605](b03fcd16-af14-4bb6-b1ee-dcc9fe4e526a.md) · *ft*
 - [Correction: Gains made by Michael Dell and Sil­ver Lake](8e9a66e1-6c40-4dea-a483-bb06ca57283d.md) · *ft*
 - [Correction: Stocks’ median out­per­form­ance of bonds](6aa985ec-0940-4155-8439-bc4d8c9a5f5b.md) · *ft*
 - [High pay awards likely to keep UK interest rates higher for longer](83710c2f-4219-495d-9a6f-32c61b976e6b.md) · *ft*
+- [Nippon Steel’s US bet could be ‘catalyst’ unleashing Japan M&A wave](91f29eb0-9c85-49e6-a396-f209e78f7a01.md) · *markets* (equities)
 - [Letter: Car­bon pri­cing is a key tool, but not the only one](c8a63f8e-a636-4ca0-a651-b3c21335cd75.md) · *ft*
 - [Letter: FAO’s take on com­par­at­ive advant­age the­ory?](a41ef572-4dcd-4537-9a81-5d700229fb24.md) · *ft*
 - [Anthropic/AI: safety first mandate does not eclipse unusual set-up](9c169e74-4563-43f9-8fb7-309a418d1bf0.md) · *lex* (technology)
@@ -64,8 +65,11 @@
 - [Bank of England takes heat for hawkish stance as UK inflation cools](f2f4e235-e94e-47f0-9822-3da5e3f053e9.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](05da2349-882f-448b-bf2e-70e8f20ec361.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](3ba2c0a0-a4db-47ee-a4fa-048bb63b2959.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](429ececd-ec0c-4d76-94c1-2451afabb364.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](43980013-0089-4581-b341-93b6e1d99f3e.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](4938c67c-352b-400e-a346-6402195cbfee.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](4bd7cb1f-07a5-4384-95ad-4b3c27c970d6.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](4da2ae1d-9640-482a-ab03-7c1c8e58c80f.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](54715edf-6672-47e2-ab13-178ca3ce80f2.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](586e190f-6c27-455f-8c67-b9c0b3163d72.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](6ce7c6fe-93fc-4a85-aa95-d605ed1808d8.md) · *ft*
@@ -73,7 +77,9 @@
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](918ac73d-f211-4954-9f3b-f0f73ae69caf.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](bb8790b1-766d-4311-932f-79a2179e0e19.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](bbe8fbfe-4daf-4f45-a4c6-b61fd0477572.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](da72a9a3-0fe1-4c33-a12e-2a772ccceab6.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](dfff3a46-5c56-4810-a768-51043a9191f6.md) · *ft*
+- [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](e2a9f983-5248-4fc8-b0b2-46a4f8648925.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](e2ab6227-f082-4275-bedf-b9089740f831.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](e40f5d21-f369-4376-bd4b-2a01a25b465e.md) · *ft*
 - [News updates from December 21: US GDP revised down in Q3, Angola to leave Opec](f9bba4e5-2b73-4e8c-a41b-483e8516d816.md) · *ft*

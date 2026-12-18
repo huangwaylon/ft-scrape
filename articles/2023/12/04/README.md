@@ -1,6 +1,6 @@
 # 2023-12-04
 
-140 articles · [December 2023](../README.md)
+142 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,591](db235319-7b08-4902-805f-0003bd7343b2.md) · *ft*
 - [Toyota explores UK investments after hybrid ban postponed](a6c12222-559e-4152-b404-a663c5392471.md) · *ft*
@@ -138,7 +138,9 @@
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](c61bfae4-fa2c-40b1-aa22-3bf2bc7ebe74.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](d2f2af7a-c4f2-4a38-b504-1f64a6d9096d.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](e2e810b7-d2b2-4906-8ec1-4ff9338e4300.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](e37554f2-fa56-4cf3-adef-ea036a8d5057.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](ec65a79b-80c9-4af8-80a7-e9a6c5c3f9da.md) · *ft*
+- [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](ef942e64-a51a-47d6-aa1f-d70667f6774e.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](f714db7d-6ea1-4afc-af12-5857a123f79a.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](f8bba9c5-d552-4f31-b90b-ec914891ae23.md) · *ft*
 - [News updates from December 5: Moody’s cuts China’s credit outlook, Germany’s Dax closes at record high](ffe88dff-211a-4936-be5b-563660b5712c.md) · *ft*

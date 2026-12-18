@@ -1,11 +1,57 @@
 # 2024-01-11
 
-7 articles · [January 2024](../README.md)
+53 articles · [January 2024](../README.md)
 
+- [Cathay Pacific struggles to put its troubles behind it](191e72da-d26b-4d57-82b7-04623cce6e45.md) · *ft*
+- [Letter: The tricks Nixon tried to get re-elected!](71d92159-182c-4e59-8655-633eb65ccf0f.md) · *ft*
+- [Politico and Bild owner pays €776mn in dividends to investors including KKR and CEO Döpfner](45719573-767f-4921-967e-2c3f7f6d3992.md) · *ft*
+- [Post Office scandal puts private prosecutions in dock](784cda3c-76ea-47c1-affb-cfd599d1ce67.md) · *ft*
+- [The Houthis are borrowing from the Iranian playbook in the Red Sea](4c1714f1-bd58-4d9b-bef7-9be694953ca9.md) · *markets*
+- [EY extends tenure of UK boss for second time](279714b5-9c57-4c5e-abc5-9e49769992f3.md) · *ft*
+- [Japan’s market rally lacks solid backing](41ee338c-d4e6-4fe4-8946-5a541c226f60.md) · *markets* (equities, lex)
+- [Hague court begins hearing case alleging Israeli genocide in Gaza](63a829c9-befc-4647-bdcd-a59bb683652c.md) · *ft*
 - [How investors should navigate the slump in IPOs](501d848e-e0dd-42e2-9a62-4f0167cc1a22.md) · *equities*
+- [European gas prices cool as traders shrug off cold snap](4039713a-1e97-46d8-b208-d612e888eb79.md) · *markets*
+- [What ETFs mean for bitcoin](8a64bb5a-59bc-4e0d-91e0-751249fa9ced.md) · *markets*
+- [Can a wider Middle East war be averted?](66862926-48b8-4d04-9123-4a1945909d73.md) · *ft*
 - [The Fed’s QE comeback could be dangerous](d4012025-28d5-40bd-b525-9594dc970569.md) · *alphaville*
+- [Why the EU cares about Poland’s constitutional confrontation](263af875-ec67-4fdd-8daf-18803ebd1dbe.md) · *ft*
+- [UK aviation industry calls for more state help to switch to greener fuel](1b5f9171-449c-48fc-88b0-0353cc022229.md) · *ft*
+- [Tesco and M&S emerge as winners from Christmas trading](d593a043-cf79-4fc9-b96c-c0a4f2039ec7.md) · *ft*
+- [AI and autos at CES, and Panasonic’s US plans](83a3af7e-840d-4589-86df-d2a07d00d7f9.md) · *technology*
+- [Iran seizes Gulf oil tanker in new threat to Middle East shipping](41edeafd-8549-4852-9b28-6a498397f8c6.md) · *markets*
+- [US inflation outstrips forecasts with rise to 3.4% for December](368c3193-043c-4fef-95a5-751bce4e0699.md) · *ft*
 - [Scorching hot-takes from the tradfi banks on spot bitcoin ETFs](d8d2e2df-59d9-4bd1-a4f6-3a6b10a707ab.md) · *alphaville*
+- [The rising threat to democracy of AI-powered disinformation](16f23c01-fa51-408e-acf5-0d30a5a1ebf2.md) · *technology*
+- [The war on migration is meant to be lost](ffffd9ed-6660-4d08-8c1c-440f8c50cecc.md) · *ft*
+- [Somalia calls on Ethiopia to tear up deal with breakaway Somaliland](f1a7ffa3-03d8-46e4-a009-3710b4abc27d.md) · *ft*
+- [Asia’s electric vehicle battery makers come with added Trump risk](507e96e7-bdc3-4319-9f04-5199d00ba9eb.md) · *lex*
+- [The bitter technological lesson of the Post Office scandal](3cbb7be5-d1ee-4676-8327-f120a4782135.md) · *technology*
+- [Poor Things film review — standard Hollywood feelgood despite all the sex and scalpels](1071ae4e-75c9-44ce-9877-b00d53e9b750.md) · *ft*
+- [Dyson loses €176mn EU damages claim](c48b24ab-4205-402d-bf40-49e4628b5cc3.md) · *ft*
+- [Chesapeake and Southwestern to create US gas titan with $7.4bn deal](bf930e43-aad2-4789-90df-e98b21d635e4.md) · *markets*
 - [A window into private credit marks](fe6b48e2-1850-4fdf-a122-014be411479e.md) · *alphaville*
+- [The Boys in the Boat film review — George Clooney’s rowing drama fails to make waves](e85f2547-f17d-48e4-bcf5-86045281da3b.md) · *ft*
+- [The Kitchen film review — visually sharp dystopian drama lacks dramatic edge](f3891a51-5da0-4a05-8fec-6c8d67d968a7.md) · *ft*
+- [UK life expectancy falls to 2010 levels](665d7d0e-148d-493a-a7b3-4dfff158364b.md) · *ft*
+- [Bank of England fines former chief of Wyelands Bank for ‘multiple’ failings](18798ff5-35a5-43fd-9fd7-742320fb7a53.md) · *markets*
 - [Wind turbine makers must pause their battle to build mega machines](1e0f698d-ae35-41f7-9b8f-200810a1d927.md) · *lex*
+- [Stablecoin operator Circle files for second attempt at IPO](37876ab5-3b6f-4743-b65b-e3238d34171f.md) · *markets*
+- [FirstFT quiz: the week in news](ff49fa35-ae1d-4582-9a79-fb7397e31168.md) · *ft*
+- [Small bank protection scheme is better late than never](4d38af84-cab1-4253-bfb4-3e0c75b0ac1a.md) · *lex*
+- [German chancellor weighs in on far-right ‘remigration’ ideas](3ac0e052-ad08-46e9-a203-7cf4e5351e3d.md) · *ft*
 - [Reasons to be optimistic in 2024 — despite everything](2efc383c-075b-446b-b4e2-a8e6ae9f0673.md) · *gillian-tett*
 - [Why Biden gets little credit for a strong US economy](a2373c26-87ea-4b77-944f-8a6b28c8675b.md) · *ft-view*
+- [Pentagon failed to track Ukraine arms worth more than $1bn, says watchdog](fae4f99b-6187-448f-9b8d-2a76f112f2ce.md) · *technology*
+- [US aviation regulator launches formal probe into Boeing’s mid-air blowout](5c2d4a69-c2d6-4013-9c12-bc738377abe1.md) · *ft*
+- [Spanish watchdog opens mis-selling proceedings against Deutsche Bank](f75bb0c2-58f3-47c0-9f8c-0b9f8fe1bd5c.md) · *markets*
+- [France’s new prime minister to lead cabinet of veterans](2668c6d1-c7ab-43bc-b420-69cd281ee4ed.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](0a3e7d12-f019-42a1-a39a-d0700eac79c8.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](4117ab07-d236-444f-99d7-25d26925b645.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](5a2deb9f-301c-4df1-a69f-9884b5831809.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](618c8e9e-6ee3-450a-a57d-598c445c3055.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](8251f166-bf03-46db-93c9-e23e5e91dd9b.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](88075172-3a6f-463a-9259-dcc15d889f91.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](91a723ff-d43e-4f8e-9c70-9fa364dbd743.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](932a0585-c5c8-44c5-ad15-f052dc8f1732.md) · *ft*
+- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](f79b67a9-52da-4afe-ba46-b3ba834e1cfe.md) · *ft*

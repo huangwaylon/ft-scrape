@@ -1,6 +1,6 @@
 # 2023-12-12
 
-109 articles · [December 2023](../README.md)
+121 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,598](bdfbc3e8-21c4-4c5a-8814-d5d5f19484bf.md) · *ft*
 - [China faces the risk of a debt-deflation loop](925e1ab5-dbf9-4c38-adaf-f4ffa44998c9.md) · *ft*
@@ -8,6 +8,7 @@
 - [Judges in England and Wales told to restrict their use of AI in cases](56efacd8-880a-428a-8f46-f48c79b70c58.md) · *technology*
 - [Letter: Changes have been tried before in Argentina](20b7b5ee-5f4e-4520-9d31-20f1884db8c4.md) · *ft*
 - [Letter: Teacher input still vital to pupil performance](6e77c932-710f-42c7-bae6-09c8379e49f7.md) · *ft*
+- [India bets on worker dormitories as Apple leads tech pivot from China](d3977a01-6c74-4ff8-8b3b-c6884d886350.md) · *ft*
 - [KKR in talks to buy stake in Veritas business valued at close to $11bn](2e27140d-9362-4505-8ff6-ceb27da0654b.md) · *markets*
 - [Google loses antitrust lawsuit against Epic over its app store](401e0fa1-fcfc-4eb0-a26d-9d1008624b54.md) · *technology*
 - [India tightens control of agricultural commodities ahead of election](1eaa3bf8-2604-4b47-930d-887b181508a3.md) · *markets*
@@ -17,11 +18,17 @@
 - [Rent rises slow as tenant affordability is stretched to limit](807d0760-2964-47be-80e8-17dabd3819c1.md) · *ft*
 - [Catalonia will pursue its right to a referendum](7931e7a9-9169-495a-8f64-3190bfffdff3.md) · *ft*
 - [The Bidenomics backlash holds lessons for UK’s Labour party](7d8e83ac-05a7-4e77-a3dd-0132ea4c1961.md) · *ft*
+- [Best games of 2023 — Baldur, Zelda and a Shiba Inu](d65dff56-2838-4ab7-9d9e-0eac1b661584.md) · *ft*
+- [KKR hires bankers after approaches for its song rights catalogue](b522f639-d326-42eb-b1e4-6fbafd025702.md) · *markets*
 - [EU explores emergency Ukraine funding outside bloc’s shared budget](13ae7d1b-5d6c-4180-8e89-bccae8993276.md) · *ft*
+- [Javier Milei summons divine assistance to help cure Argentina’s ills](b0e7ee4b-91f9-4c6f-8898-f2d06848b9ea.md) · *ft*
+- [High-yield bond ETFs attract highest flows on record in November](c8189656-4eda-497e-a733-cfdd904b19ef.md) · *markets*
 - [Volatility ebbs as $26bn pours into option-writing ETFs](619312b1-15c8-48c8-95d8-09cdeae95956.md) · *markets*
 - [Pyjamas to match your duvet — the new sleeper hit](1ebc0697-fd8c-4992-b552-6ac999655490.md) · *ft*
+- [Is the ECB falling behind the curve again on inflation?](ca2b5692-524f-4bd4-8eee-f5c520f43d26.md) · *ft*
 - [‘I don’t want to be Venezuelan’: Guyana region on edge over annexation threat](f53f360e-7dd2-43d4-b9dc-660c959e4ce9.md) · *ft*
 - [Seven ways to plump your pout](206ff8ae-204f-4f84-83ca-b72cd01e13e8.md) · *ft*
+- [Four years after it was razed in a bushfire, Australia’s Southern Ocean Lodge is reborn](c409c489-407e-455d-bfe5-c7c272cb4728.md) · *ft*
 - [Kirkland & Ellis: is it party over for the world’s most profitable law firm?](d89b8105-0b71-49cd-83f7-3ce48f7ddbdd.md) · *markets*
 - [Wealthy donors and campus speech](4c6c66ea-aff1-489f-bd79-b32cbb21d765.md) · *ft*
 - [Superintelligent AI: Conscious Machines](b82b7b6a-f8d1-449f-9fcf-6af28a23fb73.md) · *technology*
@@ -39,6 +46,8 @@
 - [Rishi Sunak secures win in Rwanda asylum vote](17b70ab4-e68e-48fb-81cc-83e9dc8d5ef1.md) · *ft*
 - [US expects Israel to scale back Gaza offensive as soon as January](e8ed0729-acc5-4f0f-b3a1-f8413bb86ce5.md) · *ft*
 - [Rise in US core inflation highlights stubborn price pressures](51111dac-7084-4a02-9c6f-334bb86f2d3f.md) · *ft*
+- [UAE holds mass trial as it steps up crackdown on dissent during COP28](f9249386-fb39-4786-b43d-f27933475b87.md) · *ft*
+- [EU outlines plan to avert shortages of more than 260 critical medicines](ab9e82b2-f18a-4a0f-af41-b896624f4ad8.md) · *ft*
 - [US nuclear start-ups battle funding challenge in race to curb emissions](c0700a01-c1e8-4e5e-8300-ac264bd25293.md) · *technology*
 - [New games with Old Masters](08b57471-f7d0-46a6-85c3-45f93d2f9f1d.md) · *ft*
 - [Milton Friedman by Jennifer Burns — portrait of an economic colossus](b950df2e-71af-44b8-bcdd-0f7f2c18974b.md) · *ft*
@@ -46,6 +55,7 @@
 - [Thames Water chair ‘sorry’ over loan described as equity at parliamentary grilling](81eacf30-21d8-4a7f-a68b-f566c4ede8da.md) · *ft*
 - [Sunak discovers that politics isn’t like business](b3245ddc-8e51-4f83-91c7-d5b310ee339f.md) · *ft*
 - [UK financial regulator vows to ‘intervene’ over withheld interest payments](33b87a44-81b5-4fbc-8bb3-a240decb9716.md) · *markets*
+- [Fed should stress test US banks for China war risk, House panel says](b2413887-42cb-4f53-a178-8104a8e85bfa.md) · *ft*
 - [Asylum seeker dies on UK’s Bibby Stockholm barge](7dabbc7a-0e28-4bb5-a085-030657a68601.md) · *ft*
 - [Bulgaria to scrap tax on Russian gas after Hungarian threat](544bc4c8-0f9a-4699-b352-607e420f620c.md) · *ft*
 - [Yemen’s Houthis claim responsibility for Norwegian tanker missile attack](7f008c44-8f30-44f4-bd38-3abbae78d1aa.md) · *ft*
@@ -65,9 +75,11 @@
 - [Will a US-style upgrade draw homebuyers to Crans-Montana?](f9fe568d-9e52-419b-ae45-fcdb216aaed8.md) · *ft*
 - [Trying to prove that Santa exists with forex trading](65c1e466-1be1-438b-9459-a63f9d17c210.md) · *alphaville* (markets)
 - [Germany charges 27 for plotting armed coup with Russia links](0cef4e4f-de57-408f-972e-96c0b1b3c714.md) · *ft*
+- [The Beatles’ Abbey Road recording console comes up for auction](e479d39d-be2e-4ade-95b8-1cd68bab7814.md) · *ft*
 - [Britain desperately needs a growth strategy](02e96217-0e26-4e1b-b730-4e2d2f7972d1.md) · *martin-wolf*
 - [Hasbro: slowdown in sales spells trouble in toy land](a5482b80-738d-4d11-be68-3411d8bbdd1b.md) · *lex*
 - [Universities must protect both speech and student safety](76e7c915-9b53-477f-a696-1266e896d112.md) · *ft-view*
+- [Google/Epic Games: storefront monopoly could upend apponomics](931912fb-bb1d-4b30-a425-50c155f73008.md) · *lex* (technology)
 - [FirstFT: ‘Historic’ climate deal agreed at COP28](33e6da93-d93b-4e9c-920b-4f09940761e2.md) · *martin-wolf*
 - [Netflix reveals viewing data across entire catalogue for the first time](87f3dcec-ec8b-4c6c-9555-8d350e9625d8.md) · *technology*
 - [Transcript: Central bank lookahead](9934662a-9b51-4970-a615-c6b6af9ad346.md) · *ft*
