@@ -1,6 +1,6 @@
 # 2026-12-18
 
-37 articles · [December 2026](../README.md)
+40 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -39,3 +39,6 @@
 - [AI: The CEO View](2427d882-a192-47e1-87e0-8da450b3a1a4.md) · *technology*
 - [Italy’s stance on climate reforms may risk EU budget talks, Sweden warns](477b6ef2-2cef-41b4-97bf-412c18f935e6.md) · *world*
 - [Momentum vs volatility vs fundamentals](ce85d2ed-2e51-4f15-acfc-b39474a0832a.md) · *markets*
+- [India’s Motel 6 owner Oyo goes public on third attempt](2c5b609a-9b2b-4d54-8bb2-efe3c709c715.md) · *world*
+- [‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales](d1f5b15b-8c13-4bec-b45e-6bd25a439330.md) · *world*
+- [Japan approves sweeping defence overhaul to combat rising threats](6692743e-56d1-4f27-9b7e-f1ea9cd19da5.md) · *home*

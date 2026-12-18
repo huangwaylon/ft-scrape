@@ -2571,5 +2571,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "6692743e-56d1-4f27-9b7e-f1ea9cd19da5": {
+    "firstSeen": "2026-12-18T09:15:03.387Z",
+    "feed": "home",
+    "title": "Japan approves sweeping defence overhaul to combat rising threats",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d1f5b15b-8c13-4bec-b45e-6bd25a439330": {
+    "firstSeen": "2026-12-18T09:15:03.387Z",
+    "feed": "world",
+    "title": "‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2c5b609a-9b2b-4d54-8bb2-efe3c709c715": {
+    "firstSeen": "2026-12-18T09:15:03.387Z",
+    "feed": "world",
+    "title": "India’s Motel 6 owner Oyo goes public on third attempt",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
