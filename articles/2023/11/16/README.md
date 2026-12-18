@@ -1,6 +1,6 @@
 # 2023-11-16
 
-132 articles · [November 2023](../README.md)
+135 articles · [November 2023](../README.md)
 
 - [Letter: Aptly named indeed!](73fdbcd1-a319-45a0-bcab-ad79635d6bb9.md) · *ft*
 - [FT Crossword: Number 17,576](1b492c25-d4a2-44a1-b547-a5b99b30178a.md) · *ft*
@@ -38,6 +38,7 @@
 - [The FT Magazine Holiday Gift Guide 2023](792e28a0-b8c1-4d73-8496-b66dc4480282.md) · *ft*
 - [Monets and a Ferrari race for the top spot in New York sales](18c2c301-7697-433b-b3fa-802b935decef.md) · *ft*
 - [‘Dark green’ Article 9 fund upgrade fails to materialise](aaa36fa8-bd14-46a1-8012-5a111a0fceff.md) · *markets*
+- [Homebuyers discover an alternative Alps](800fe531-18ad-4bc2-8f6d-3c559f6df0e7.md) · *ft*
 - [Wall Street megadonors warm to Nikki Haley as their anti-Donald Trump Republican](53c3bd51-678e-490b-b089-a0d35a0941d7.md) · *ft*
 - [Hedge fund Millennium prepares for life after founder Izzy Englander](9609e9de-a7b5-4918-a534-4b85786f2749.md) · *ft*
 - [Global dividends hit by oil and mining sector cuts](11739074-7ac8-433e-a31f-5c5247457ee9.md) · *markets* (equities)
@@ -56,6 +57,7 @@
 - [Is the balance tilting towards Russia in Ukraine?](87cf8824-a3b4-4eab-af7d-f88a71977415.md) · *ft*
 - [FTAV’s further reading](4263528f-ee1e-417c-a303-fdf0463688ca.md) · *alphaville*
 - [How the Greens’ co-leader wants to sway EU working class voters](9c982243-afbb-4b76-a378-bb24d9516100.md) · *ft*
+- [Banks and the soft landing](7db455bf-d3c4-4732-b3fb-0bf379297283.md) · *unhedged* (markets)
 - [US business elite welcomes Xi Jinping with standing ovation](a8633d7f-f785-4195-b0b2-0ea9506968c9.md) · *ft*
 - [Siemens warns on slowing sales growth even as it as delivers record profits](64fd1212-15db-4cfd-9351-c78a82035cf9.md) · *ft*
 - [Royal Mail owner blames widening losses on April pay deal and strikes](ea8174f0-485a-492c-95cc-e4fa9870eeba.md) · *ft*
@@ -106,6 +108,7 @@
 - [Tish film review — graceful tribute to a great British photographer](fa7ccd2d-f2e1-4112-bbee-b065aa01581d.md) · *ft*
 - [US hits 3 UAE shipowners with sanctions for violating Russian oil price cap](f540d59e-8b6f-429c-873b-251028e8a8df.md) · *markets*
 - [Do not discount the chance of a Trump return](04af82d3-3f21-452b-ae62-86bd8f07e506.md) · *gillian-tett*
+- [Officials seek more transparency for US Treasury market](769c2e5c-9d92-4c43-88d6-69ed0c9e59b5.md) · *markets*
 - [Burberry: turnaround play requires a rain check](b117aa9d-ad67-467d-bfe0-1b42900ac06a.md) · *lex*
 - [An insider’s guide to Delhi](2e9ce3fe-911a-4cf5-a2c0-8592d8d76d58.md) · *ft*
 - [The UK must take a less zero-sum approach to the EU](434acb23-b4b1-4112-8959-797cdcd6e2b4.md) · *ft*

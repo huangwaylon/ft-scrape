@@ -1,0 +1,19 @@
+# 2023-12-30
+
+15 articles · [December 2023](../README.md)
+
+- [FT Crossword: Number 17,615](09701450-f385-4e43-940e-12e04909db28.md) · *ft*
+- [FT Crossword: Polymath number 1,263](cd7dca60-d9d2-4e66-8c36-b4759e8595ca.md) · *ft*
+- [Winemakers in England reap rewards of warming climate](221e3628-7372-46d6-887a-d72ce48f6ee9.md) · *ft*
+- [Nikki Haley outspends US Republican rivals in attempt to catch Donald Trump](c87baf71-f556-4b11-ba39-ecb0fddf7969.md) · *ft*
+- [How Elon Musk’s X weaned me off Twitter for good (almost)](cf0b6498-63c3-4fa9-befd-d321301683b5.md) · *technology*
+- [Landlords in a bind as France imposes tough new emissions rules](9fb44a42-66f6-4c84-a947-09b394878280.md) · *ft*
+- [Used cars and selling lumber: what we learnt from markets in 2023](7276de18-24ff-4c33-bbc5-e8ba3845c594.md) · *markets* (equities)
+- [Overheard in the newsroom: what does the next year hold?](b1476368-d0f5-4530-b7cc-4bee666ba62a.md) · *ft*
+- [Looking for an AI-safe job? Try writing about wine](a9c4714b-87ec-4776-b759-0ee10e87f19a.md) · *technology*
+- [The joy of boring buildings](d9176ced-43d9-46f3-9f77-a70023245e6a.md) · *ft*
+- [43 holidays to take in 2024](fdaebec1-5e43-4100-8777-6bff0b91b1e3.md) · *ft*
+- [El Niño heralds turbulent start to 2024](f480cebc-3414-44bb-b85f-4c1a53fee784.md) · *ft*
+- [Rate of airfare increases slows in 2023](b39c2f94-f374-4171-b427-4f642174bffc.md) · *ft*
+- [How the US justice department became top cop in the crypto ‘Wild West’](a304af1a-bfcf-4a79-ac4c-6aace52eb51f.md) · *markets*
+- [Eurostar resumes services after flooding halted cross-channel journeys](32a1896a-fc38-4a73-8007-1cf59f9e8e09.md) · *ft*

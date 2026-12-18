@@ -1,6 +1,6 @@
 # 2023-11-24
 
-174 articles · [November 2023](../README.md)
+175 articles · [November 2023](../README.md)
 
 - [Ridley Scott's 'Napoleon' getting mixed reviews](806898be-54c9-44b3-ac9b-9aa2c97a4f51.md) · *ft*
 - [FT Crossword: Number 17,583](ce05cd90-ab3f-473a-9594-bf6409c4a3f7.md) · *ft*
@@ -31,6 +31,7 @@
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](7f1685b7-66af-4459-8493-35d81eac24a5.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](8af704a4-085f-4b72-a8d9-16127a80a562.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](8d079ad6-8fdd-4de3-be0f-ad8c05debc94.md) · *ft*
+- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](a08c88e0-3574-4b4b-93fc-a4359a75cf11.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](af1cd95b-a692-4375-a067-90280717f3d1.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](c88d99b4-8c6e-4551-83f4-556322ccf21f.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](d2e704d6-e739-4667-84e5-38cb93c6d13d.md) · *ft*

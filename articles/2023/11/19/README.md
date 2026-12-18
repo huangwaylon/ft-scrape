@@ -1,6 +1,6 @@
 # 2023-11-19
 
-72 articles · [November 2023](../README.md)
+82 articles · [November 2023](../README.md)
 
 - [Hunt to offer residents near new power projects money off their bills](619ea2a9-a6d7-40f3-a478-bff3ab7befe4.md) · *ft*
 - [Sam Altman appears at OpenAI offices as pressure grows to reinstate him](466bf00a-1e76-4255-be2b-3c1d37508031.md) · *technology*
@@ -15,6 +15,7 @@
 - [KPMG UK partnership shrinks to half the size of rival PwC](e3cd6558-10ce-4eb1-a8f4-7c5f9a2f59b2.md) · *ft*
 - [Petrobras aims to transform Brazil into global energy power](76a1ccb0-8534-4513-8fb5-5eb5e07773bd.md) · *markets*
 - [GP staff in England warn many buildings ‘not fit for purpose’](0fecae98-4ddf-4d0b-bba3-ca76d5c52717.md) · *ft*
+- [Berlin is hoist with its own legalistic petard](ffa692c3-9bb4-4ac0-9e5a-d6b060252029.md) · *ft*
 - [The inescapable tyranny of the bad boss](7944d5a5-5933-4d0c-a45d-078dde7c986b.md) · *ft*
 - [Gaza’s tiny Christian community huddles in churches to hide from war](a6900e77-eded-4ff6-8f7c-326e1337c228.md) · *ft*
 - [Five toasty-warm winter gadgets](c9969e3e-2049-464f-b325-20833fafbca5.md) · *technology*
@@ -30,6 +31,7 @@
 - [Wall Street watchdog floats plan to let brokers promise future results](ca9f3c0a-8c22-4748-a1ac-dcd7e13dddce.md) · *markets*
 - [Falling fuel prices and airfares bring relief ahead of US Thanksgiving](f190d6dc-4417-4f52-ae39-e40accc1e5e7.md) · *ft*
 - [Britain’s autumn statement is no time for short-termism](844fa0e3-9702-4a06-8445-2fa5259d2313.md) · *ft-view*
+- [El Niño expected to cause floods and heatwaves into early 2024, warn scientists](e1af534b-52f4-4ef8-88e4-c54b3dcae8fc.md) · *ft*
 - [China’s rise is reversing](c10bd71b-e418-48d7-ad89-74c5783c51a2.md) · *ft*
 - [Patients and doctors must never become targets of war](8a5fea93-3179-4e98-9257-0b3e5e84e2a3.md) · *ft*
 - [UK pension funds warn of roadblocks to Mansion House reforms](51dd6da0-7a92-449e-8414-24182a2257ad.md) · *markets*
@@ -40,13 +42,16 @@
 - [Improved UK fiscal position gives Hunt room for Autumn Statement giveaways](de4ba48c-285c-4f4f-b1da-014294a1184c.md) · *ft*
 - [US confident Arab states will not weaponise oil, says Biden adviser](3cdb672a-323e-4484-a82e-68f453179db8.md) · *markets*
 - [Former US first lady Rosalynn Carter dies aged 96](94251c29-a997-4b03-b5f6-fb7fcae1471f.md) · *ft*
+- [FirstFT: Microsoft hires Sam Altman after chaotic weekend at OpenAI](37162616-c3cf-44e9-9bf2-3698daeb06da.md) · *ft*
 - [Economics class: UK government to increase offshore wind subsidies by 66%](5635dad9-ce2b-4b1d-a14b-2c6bc927a187.md) · *ft*
+- [Radical libertarian Javier Milei seizes victory in Argentina presidential election](38f718d3-0289-4b12-8faf-245c19d65cb0.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](06696027-260d-46d4-8055-0b185d7b5816.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](144ca756-8f2b-4da7-85f2-e0b34b3fdcc3.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](17b7537a-5c5b-4e9f-ba80-7771543cfab0.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](19e24fae-3193-4f92-8484-0f6d25aa2060.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](1a78a49d-d621-476e-94bf-adfa7e14cfab.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](1b70b95d-946f-43ce-96e4-2c7e1723e04b.md) · *ft*
+- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](20d5b3e8-3984-4a92-873b-45aeea10284b.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](233b9047-40fe-4edc-8972-fb4048e3165a.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](44aace89-121e-4d24-944f-fb872e559559.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](48dc221a-ba0c-440e-8df4-ee9dca5356ba.md) · *ft*
@@ -57,6 +62,7 @@
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](5eb6f1e7-83d3-4ef5-80b9-f333c3ea5535.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](653a31bc-7e23-4b31-a832-0d1827c4dc06.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](669f09fd-15da-49ca-869e-e4cb668345f6.md) · *ft*
+- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](6bc86feb-745b-4ae8-98b0-714c555db589.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](733ae2f2-404f-49e5-b5d6-dc3d48836b04.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](73d93e5d-1e2c-484f-9f46-59928f1f01dd.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](8458f20b-a143-408f-9093-9262a88a628b.md) · *ft*
@@ -72,5 +78,9 @@
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](cd347bb8-7706-4e43-87d6-99bb8d83f6de.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](cf3a02ed-3e16-4a02-8a0d-79bdd1bf9575.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](ee61a7d5-f598-4373-810e-fff85940363b.md) · *ft*
+- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](ef21f45a-4eea-4eb6-9257-956f5b0d966c.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](f116def6-2908-490c-976b-eb803138fb45.md) · *ft*
+- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](f3f0c261-6573-4da7-ab9b-82372f9e4b15.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](f76f9453-3c53-4475-bc87-1ab6c546f189.md) · *ft*
+- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](fbc6e303-2eca-46b0-a185-9a88ac954389.md) · *ft*
+- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](fc3eefbb-b0db-4345-8c04-b4eb6385a180.md) · *ft*

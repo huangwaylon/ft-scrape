@@ -1,38 +1,81 @@
 # 2023-12-10
 
-34 articles · [December 2023](../README.md)
+77 articles · [December 2023](../README.md)
 
+- [Sunday Number 24: World Puzzle](24aa3dc8-0fec-4aee-890b-03a8e521d40a.md) · *ft*
 - [Millions drop out of China’s state health insurance system](0ef68e30-bbe7-4b6e-8d17-479a552be994.md) · *ft*
 - [India’s NSE set to take Hong Kong’s spot among world’s largest markets](f263bf84-c3e3-4a0e-b2c6-749e3cc172a0.md) · *equities*
 - [The flawed carbon credit trade needs fixing](5f425777-1c2a-4002-ad44-2a304bf2186d.md) · *ft-view*
+- [China uranium grab poses threat to western energy supply, warns Yellow Cake](e2380ad4-4381-4d2f-b698-1652dabe0c4c.md) · *markets*
 - [There is still no justice for conflict-related sexual violence](59b4bf49-b492-4ff1-aeae-9907f479fd73.md) · *ft*
+- [How Liontrust’s decade of dealmaking came unstuck](096bbe98-4b4d-4864-beda-d7510e9b60bb.md) · *markets*
+- [Hitachi UK rail plant suffers multimillion-pound writedown](32d6d739-610b-403a-8255-b485b82b5e4b.md) · *ft*
 - [Hospitality bosses share tips for navigating industry challenges](ffdbcaba-f73b-442e-a73a-749e99710912.md) · *ft*
+- [Cash, wiretaps and resignations: Qatargate probe runs out of steam](4616b7c4-b4c8-47e3-92e3-004f7bf7af7e.md) · *ft*
+- [Do me a favour: if you help someone at work, don’t expect payback](f30083df-027b-4e78-92a1-7ff48b0ac334.md) · *ft*
+- [Brussels to proceed with LatAm trade deal despite French objections](cacd8315-9647-4c73-910c-3aff6218b16b.md) · *ft*
+- [Inside the battle to decarbonise the world’s dirtiest refinery](f6385c6a-6ffe-488e-a28a-3a4474506648.md) · *ft*
+- [France’s Saint-Gobain hunts for fresh acquisitions as part of sustainability push](44587f2c-4a46-4150-81c7-099cdbaf64dd.md) · *ft*
+- [Tom Kerridge: The magic of restaurants requires ‘very hard work’](dd376446-295d-47ab-a162-bfda455b8831.md) · *ft*
 - [Where to give it](59fcafb3-32dc-4951-8107-bb963467c3ac.md) · *ft*
+- [The west’s Russia oil ban, one year on](69d83a44-1feb-4d6b-865d-9fb827b85578.md) · *markets*
+- [Jay Powell under pressure to set out plan for US interest rate cuts](9900245c-de10-4d6d-a5be-d83fdf55c18d.md) · *ft*
+- [Inflation has eroded NHS England budget by £3.5bn, think-tank finds](65f825c9-ec25-41f0-a8cb-b4429bbcfc8e.md) · *ft*
 - [COP28 fossil fuel pledges will not limit global warming to 1.5C, says IEA](08e08334-f637-4a4f-8374-3f6c24ba7dd2.md) · *markets*
 - [Green air travel: why synthetic fuel prompts genuine excitement](76f9ffb5-5364-465c-93d4-4b50968a0054.md) · *markets* (lex)
 - [Ramp up meat production to address health challenge in poorer countries, UN says](2eb93884-0aa3-4590-98ec-5b15cc1d9f44.md) · *ft*
+- [How I unearthed my clan jewels](2cf20b9a-ef23-471d-9f64-b8281f7450ad.md) · *ft*
 - [UK government set to outline plans for Northern Ireland financial package](4f71ec1c-29c7-4830-aab5-de13c72cf929.md) · *ft*
 - [Britain won’t rejoin the EU for decades — if ever](9c2df35f-555a-4c34-84e6-93e125d6c410.md) · *martin-wolf*
+- [Rishi Sunak braced for crucial week as Tory party splits widen over Rwanda](5e12d61d-fa3e-4378-a659-f4db5f819223.md) · *ft*
+- [Are we all narcissists now?](af99b2ae-e09d-4931-88f5-42c44891adfe.md) · *ft*
 - [Will central banks push back on hopes for interest rate cuts?](487f9e67-8378-484d-8404-3370abc44e0e.md) · *ft*
 - [MailOnline to put a small selection of stories behind paywall](2dce6563-7b51-46b9-badc-77fee2014531.md) · *technology*
+- [Uefa president seeks to extend stay at helm of football governing body](f5f1e9b6-00e9-4e69-8ad6-bd30b097ea40.md) · *ft*
 - [Why Saudi Arabia and private equity have landed stakes in Heathrow](33a3dc42-ecc4-4e44-8ab0-7e0332c5bac3.md) · *ft*
 - [The Ivy League, Wall St donors and the furore over antisemitism on campus](6a93c6d8-eb62-4316-b13a-dbd24794e117.md) · *ft*
+- [China challenge is too much for Republican market fundamentalism](f54ef0a7-e7a8-401d-a4bf-3b0d8ec92d69.md) · *ft*
 - [Hong Kong’s ‘patriots-only’ election draws record low turnout](84ed9283-7693-41bf-8e8f-029061d40b8b.md) · *ft*
 - [Venezuela’s threat to annex part of Guyana](419f47a2-316e-41e9-8982-f0460c6c6ebc.md) · *ft-view*
+- [Tory peer Michelle Mone says UK government was told of ties to PPE contracts company](3e40e240-3128-4abb-85a8-3cd9445cab9a.md) · *ft*
+- [Javier Milei takes office pledging deep spending cuts for Argentina](ebe8382e-57b2-478e-984b-057b01ec7f5f.md) · *ft*
+- [Rishi Sunak faces testing UK Covid inquiry grilling](236fdde5-b4dc-452d-9865-0cc1cc82323a.md) · *ft*
+- [Testing times for Trump](c7c00c7d-ab83-4b71-9ad7-e1cfb3c16f19.md) · *ft*
+- [UK small businesses call on regulator to intervene over ‘harsh’ banking practices](5bcc8d47-a1c5-4167-9f8d-ee86fb8e783d.md) · *markets*
 - [Nearly half of US voters think Joe Biden is spending too much on Ukraine aid](6e10d54c-9cee-4361-b85b-0bf57e80f16c.md) · *ft*
 - [Cigna pulls out of blockbuster deal to create insurance giant with Humana](f60d5334-bb0d-4104-b541-72798192cbe8.md) · *ft*
+- [Geography class: US vetoes UN resolution calling for immediate ceasefire in Gaza](cf43c398-343e-41d6-b970-831121412618.md) · *ft*
+- [Economics class film: How Biden’s Inflation Reduction Act changed the world](b965948d-a269-41fe-be40-bb4d41c23e17.md) · *ft*
 - [Politics class: Rishi Sunak faces migration dilemma as Tory civil war worsens](08b8abae-18be-4839-af70-2ab03b7ae2dc.md) · *ft*
 - [Business class: Hitachi UK rail plant suffers multimillion-pound writedown](c8287575-4a07-43d0-bf72-f18f7e5f9f44.md) · *ft*
 - [IB TOK class: What George Orwell could teach us about Israel and Palestine](36cd91f2-3ad2-4551-945d-0c1257c4a3d0.md) · *ft*
 - [US High School Economics class: Companies rush to take advantage of sharp drop in borrowing costs](1fd28cfd-f1a0-4e00-8989-3fb4aa1c4c49.md) · *ft*
 - [US High School Economics class: UK inflation highest for mortgaged households](85d6621c-793d-4b5d-a9d9-2e19fce9f571.md) · *ft*
+- [US High School Economics class: Should we believe Americans when they say the economy is bad?](2891720a-270c-427f-ba25-a2e84558449f.md) · *ft*
 - [US High School Economics class: How Germany’s ‘debt brake’ broke the budget](082e4bf0-9b2d-4434-9722-f4749ab90ea5.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](017b673e-1ca9-47bf-8601-ad606f4c430b.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](088c8e89-fdf0-4be5-9b8a-33e2c5f8264a.md) · *equities*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](090bee0a-aa45-46f4-968e-b599ff656175.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](268eb6c2-4b40-41cf-90bd-870cd96cb79d.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](37cfb8f6-d1f9-4026-9e6a-a8f74b638e6f.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](3ed58c3f-2615-4e32-9e8e-978604f5a6e5.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](405ca953-f5d4-401e-84c9-4973aae433b9.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](43f8d9a4-753e-474a-b21b-6f2051c928e2.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](560d6a63-a2d7-47c2-8687-f3543b4e2ac2.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](6e6567b0-3f12-45b5-ac30-b8dc69698e85.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](75db8ee9-82d2-41f1-ab77-f4640445d885.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](76f60b05-07f1-4211-80ff-00ffac3680cd.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](7880bc42-dfbe-4d57-ba5b-cfa05e339237.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](8279be62-7f95-442a-9214-36d92f3ae2aa.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](82c5b1b4-2f4b-41de-97c4-3bff24df0120.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](9ea83321-66f4-4353-877f-67e150dd3a40.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](a41e641a-32c0-4305-b676-6ee10dbf452c.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](a4394b40-0acc-4b6a-82ad-487860ff650d.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](ab3636df-ae28-4e19-abeb-4b4249068f2f.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](b379dfac-8af2-41a8-8b9f-13e2bea3e421.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](bbcf6223-6cb9-42ba-bebc-0097be535312.md) · *ft*
 - [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](c4aaf004-daa5-421f-9cb6-099dbade08d5.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](c557ec82-e5ba-4562-8d34-af07b5ad5a02.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](e32b4afb-fd96-4ae2-976f-380ecc9bb593.md) · *ft*
+- [News updates from December 11: COP28 draft deal drops phaseout of fossil fuels, Zelenskyy implores US not to waver in its support for Kyiv](ebbd1268-4e9f-44c3-bc29-eaf38dd820b3.md) · *ft*
+- [US High School Economics class: Economists see Fed keeping rates at 22-year high until at least July](2fa3aee2-4e8d-4a4d-94b0-ab23a85b1fe9.md) · *ft*

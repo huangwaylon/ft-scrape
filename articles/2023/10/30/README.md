@@ -1,6 +1,6 @@
 # 2023-10-30
 
-184 articles · [October 2023](../README.md)
+192 articles · [October 2023](../README.md)
 
 - [FT Crossword: Number 17,561](3f34b73a-2e24-4f01-ae91-4c004e957047.md) · *ft*
 - [UK declares support for moratorium on deep-sea mining](f0076755-171a-449c-a828-8e97222af6a1.md) · *markets*
@@ -15,6 +15,7 @@
 - [Letter: Labour’s ‘copy and paste’ shadow chancellor](8963b73b-b31e-42ed-b3e1-31165263a8e6.md) · *ft*
 - [Letter: It is never too late to do the right thing and stop the war](0f91aec2-72cd-4b83-8917-c94312042c44.md) · *ft*
 - [BoE expected to leave rates unchanged as inflation remains strong](2b0dcf95-b4ee-4eee-ad39-a7f5f3fbed3e.md) · *ft*
+- [Law firms under pressure to make more women partners](745499be-3ad6-4c9b-ab62-b8cc6830c315.md) · *ft*
 - [The return of the rice crisis](c915946a-421d-458f-8890-2b4c726d5ebf.md) · *markets* (equities)
 - [The return of the rice crisis](52250f31-fd53-424c-b296-7a18beff2c6b.md) · *ft*
 - [Black Fell combines gaming and opera to compelling effect](b1db91f9-851e-404d-8bae-3b8c53e2e555.md) · *ft*
@@ -53,7 +54,12 @@
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](22ed677a-32ad-485a-85a9-5c17f4a46adb.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](337c36ad-68e5-45e0-acdb-719eac73fd0f.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](4036da8e-1cdf-4525-88a2-b439f90eedb7.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](61d05896-6034-4996-a452-9d40a13a5326.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](6b004613-c9e9-4f9a-bdc2-e0b1e4e0b24d.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](6dfe2655-8b40-43a4-979a-bdb4cab1f5b9.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](75c4fb05-974c-403a-a833-b564bbf2abc8.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](7a94ece1-1e09-4d58-b634-3d7de362564b.md) · *ft*
+- [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](8016cfa0-2e0a-4bdc-9fa8-9491195b0f36.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](91e5a448-6f92-474d-91cf-121a18c518b4.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](936a1baa-c481-4905-80db-e9d65f2d25be.md) · *ft*
 - [Day 24 of Israel conflict as it happened: Netanyahu says Israel will not agree to a ceasefire](94d5019f-5446-4431-bae1-2822717db2da.md) · *ft*
@@ -93,6 +99,7 @@
 - [Western Digital to split in two after abandoning merger talks with Kioxia](bb19fd75-987b-4a83-8c7d-d681ae8a85a4.md) · *technology*
 - [Frasers/Missguided: canny retail groups put fashion IP on their shopping lists](ca6aedd1-ba91-400f-858c-dce518363638.md) · *lex*
 - [A History of Women in 101 Objects — a rich and subversive look at the world away from men](60a59605-736d-4df8-b4c5-0d6f62eb1032.md) · *ft*
+- [UK civil servant said Boris Johnson changed ‘direction every day’, Covid inquiry hears](71965f57-7dd7-4379-a416-7acced4a5111.md) · *ft*
 - [Phoebe Philo, cult designer, returns on her own terms](5ea319b7-e292-4098-aca6-715057647d84.md) · *ft*
 - [Panasonic blames lacklustre Tesla demand for cut to profit outlook](80a981a0-8801-4415-82e3-95286ef1a19e.md) · *ft*
 - [Wintershall Dea warns of European complacency on energy](da0e6d0a-f19b-4932-9eff-21633ecf73e2.md) · *markets*
@@ -112,6 +119,7 @@
 - [Divisions over AI bubble up ahead of UK summit](94ab4a88-efad-404a-bd57-7c00812f700c.md) · *martin-wolf*
 - [Sam Bankman-Fried grilled over what he told the public about FTX and Alameda](fd359709-655a-4666-a6d8-a6b8a6d00682.md) · *markets*
 - [The catastrophe unfolding in Gaza](4668c628-9a5d-48d2-989f-90773ac2e25b.md) · *ft-view*
+- [More UK businesses considering private health insurance for staff, poll finds](6c1c50e9-3426-485b-b288-30fcc2b2ea84.md) · *ft*
 - [Venezuela court suspends results of opposition’s primary election](111953ed-d838-4f16-ad71-9f5fc31ef7aa.md) · *ft*
 - [‘Other leaders are corrupt’: Li Keqiang mourning poses challenge for Beijing](fb38c49e-620f-440a-abde-77146391f773.md) · *ft*
 - [X says it is worth $19bn one year after Elon Musk’s $44bn acquisition](56cc3153-4862-4a3c-bc23-404a0810ab94.md) · *markets* (equities, technology)

@@ -1,6 +1,6 @@
 # 2023-11-18
 
-45 articles · [November 2023](../README.md)
+47 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,578](b99c0ea7-332a-4823-8720-3666a1198b7b.md) · *ft*
 - [FT Crossword: Polymath number 1,257](9e9db57c-b5ac-41dd-9cae-0b785274487c.md) · *ft*
@@ -16,6 +16,7 @@
 - [Dishoom’s Shamil Thakrar: ‘It was seen as a backward step, opening a curry house’](a3deab15-4689-4199-b88b-2de3cc2cfbb3.md) · *ft*
 - [The weather forecast may show AI storms ahead](332d1c05-e3ef-4bb2-8e7b-53f0222239d5.md) · *technology*
 - [Where surfers saved the waves](18710273-6129-4ffc-9e83-03d57f11f375.md) · *ft*
+- [Fridge cocktails: three recipes for uncomplicated entertaining](4d08c02f-4be2-4216-9090-6874b9c46239.md) · *ft*
 - [David Cameron: a return from the political wilderness](58c492ee-8e40-4f04-8ff4-1e67ae1fbff3.md) · *ft*
 - [Best books of 2023: from our stable](3924dd4c-24fd-4323-b1c8-dca6de89f2ee.md) · *martin-wolf*
 - [Chocolate: soaring commodity prices leave makers in a sticky spot](8b6e3cfb-a028-4a05-a1c6-9505737e68bc.md) · *lex*
@@ -42,6 +43,7 @@
 - [Investors bet on earlier interest rate cuts in eurozone and UK](18a3ed45-c028-47e5-b29a-bd9388f836ec.md) · *ft*
 - [Jeremy Hunt to outline further devolution plans for England’s elected mayors](96564eda-c055-4d5c-a5df-cf66870819bb.md) · *ft*
 - [Talks between PGA Tour and Saudi sovereign wealth fund set to drag into next year](f8156177-d22c-493e-8221-ea2147a9ca16.md) · *ft*
+- [Retailers point to cracks in the picture of US consumer resilience](210be310-2dff-434c-aed5-91b3c900aedb.md) · *ft*
 - [Elon Musk’s Starship rocket reaches space for the first time](cef637a2-6de7-4dd3-b577-6fea05ad2683.md) · *ft*
 - [Biden says ‘a ceasefire is not peace’ and calls on Hamas to release hostages](90c13600-c725-4bb3-a6cc-a0f9ed2859bb.md) · *ft*
 - [Misconduct scandal left CBI facing disproportionate scrutiny, says boss](ef5dbeaa-d179-463f-ad8f-11edd04ea64e.md) · *ft*

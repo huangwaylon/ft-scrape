@@ -1,7 +1,45 @@
 # 2024-01-02
 
-3 articles · [January 2024](../README.md)
+41 articles · [January 2024](../README.md)
 
+- [FT Crossword: Number 17,618](09de6a58-d72c-4967-9791-cd40286c7cc4.md) · *ft*
+- [Longest-ever NHS strike will put service on ‘back foot’, says health leader](063790e1-0906-4d64-b117-2e048725d01f.md) · *ft*
+- [Letter: Could tipping just tip it for these California voters?](a9cc07f9-4818-4fc9-8093-f3043becf62f.md) · *ft*
+- [Neon still has a hold on the hearts of Hongkongers](c9269374-a659-4dc8-a74e-c290af70c258.md) · *ft*
+- [Japan earthquake death toll rises to 55 as military joins relief effort](da0bc794-5c4b-4aba-9f20-123943384728.md) · *ft*
+- [Inside the crisis at Alibaba: how China’s best-known tech group lost its way](040e9afc-2947-4e75-a229-14a8a82bd1eb.md) · *technology*
+- [Can technology’s ‘zoomers’ outrun the ‘doomers’?](2fbd7356-58f9-4b24-bced-e3e6eff724c4.md) · *technology*
+- [Private equity groups hunt for new exit strategies as cash piles up](079ccde6-3c3d-4791-953b-6e3e8203ef12.md) · *markets*
+- [Ukraine’s gas storage helps Europe avert further energy crises](d02a5c8e-8406-40e5-91a4-a58fb4dd1565.md) · *markets*
+- [South Africa’s opposition splinters in battle against ANC](f1f70d65-7198-4601-aeec-9912771fbafa.md) · *ft*
+- [Talent shortfall limits funds’ ability to sell wealthy clients on ‘alts’](00655990-8f9a-4d99-9cd7-5e9a9ef1fb8b.md) · *markets*
+- [China’s advanced machine tool exports to Russia soar after Ukraine invasion](d16c688d-9579-4f1d-a84f-ca29ca2f0bc0.md) · *technology*
 - [Adani stocks regain half of losses from Hindenburg report fallout](60205ec6-2798-4085-a4f1-0f162b624ed7.md) · *equities*
+- [Transcript: How to get on top of your debts in 2024](4ae3ede8-6cb6-471a-9571-780a91b22202.md) · *ft*
+- [South Korean opposition leader stabbed](07ff559e-992f-41c6-b567-0103079d6471.md) · *ft*
+- [Vanguard and rivals gain ground on BlackRock in US ETF market](dbfae50f-8e42-4eca-8754-bb1183613e52.md) · *markets*
+- [Best of FT Money 2023](929bf1f7-902b-4054-b583-4eb0872f145a.md) · *ft*
+- [Russia pounds Ukraine in new year’s second massive air strike](1e5589f6-2f49-473e-9012-c638e547be64.md) · *ft*
+- [Putting the democratic crisis into perspective](05121d84-4c22-4959-9444-a878d7ff57d3.md) · *ft*
+- [Mike Mayo ❤️ Citi](d4171b8a-3432-42ae-9b13-a733b887bdcd.md) · *alphaville*
+- [Where am I supposed to find an algae-green croissant-shaped sofa?](21154385-f093-4231-a40f-f0283f7db157.md) · *ft*
+- [Tesla overtaken by China’s BYD as world’s biggest EV maker](716c9b0b-d8cd-491a-a91b-d70c1e540797.md) · *technology*
+- [Carmen — Carrie Cracknell’s Met Opera debut has revolution in the air](376a1a78-c5d5-4432-aaa4-2d10b3d54f29.md) · *ft*
+- [HSBC’s Zing app aims to challenge Revolut and Wise](0d96ef71-419e-4885-a350-2aefd4d821e2.md) · *markets* (technology)
+- [It pays to take time to read](5015a264-4966-43a7-9920-1face07300ad.md) · *ft*
 - [Big bank competition could put squeeze on payments fintechs](c2897cbe-a681-4153-970b-8da847f98457.md) · *lex*
 - [Wall Street’s new year hangover sends Big Tech stocks lower](2c44f6ee-93d8-44fa-8d2f-dd9fa6d3120a.md) · *equities*
+- [One-quarter of UK buy now, pay later users hit by late repayment fees](1f10d0ad-bb56-4178-9ee2-510a85cd623d.md) · *ft*
+- [Chevron warns ‘harsh’ California policies harm earnings and investment](d7ea84a6-5c73-4d96-95ee-bc721d7387bc.md) · *markets*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](08da8373-28ba-4553-9363-47dc11f95351.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](0916cad9-2f85-42db-8b36-bccf60fc207a.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](25b79f61-7e98-4692-9f27-3b92fd094eca.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](320bd3ff-8055-4369-860c-b90ec26600b6.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](4cb7e00c-dfb9-40ae-a00c-084b6c0b4c3b.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](684b1b65-de6b-4e0e-ab0d-294760cbb582.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6de3da0e-4d59-4193-a7e2-c5e45b8cc541.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](774e2960-ce4c-4fae-8bce-cb0b493be616.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8af717f4-4cee-4fbc-97e2-5ac6649d6b1d.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8cbe376c-28e6-4be0-90e4-43084d9d162f.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](bae78b07-03c9-4051-ada8-f74e8b7ae3bd.md) · *ft*
+- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](d8557a88-931f-44e2-8d25-6affc1bac482.md) · *ft*

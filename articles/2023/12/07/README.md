@@ -1,43 +1,64 @@
 # 2023-12-07
 
-80 articles · [December 2023](../README.md)
+116 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,594](b9122052-8878-4967-87b1-0c20e90b6780.md) · *ft*
 - [Correction: Antonin Scalia](61b34544-9db4-454c-8157-c2d76fc0e002.md) · *ft*
+- [Letter: Immigrants are being dehumanised by UK](7be9b2eb-d950-4477-82d3-7960a601ef43.md) · *ft*
+- [Letter: Cheese after dinner is the order of the day](89353e52-8d54-4d1c-9d48-130a000d8aa0.md) · *ft*
 - [Letter: Remember Mervyn King’s role in averting crisis](8b20f893-9bb0-4826-a80d-6246bc5a3918.md) · *ft*
 - [Letter: Banks’ shareholders fear the wrath of regulators](a0cf82b9-f38f-427f-8788-94926f1725cd.md) · *ft*
 - [Letter: Lebanon’s gasfield deal with Israel offers a glimmer of hope](de78c2ae-8879-4bf4-b400-b4baa7425cd1.md) · *ft*
+- [Former PM Johnson faces Covid inquiry](47465aaf-56b2-4f72-9bb2-65b98d25d178.md) · *ft*
+- [Death, the taxi and the Tokyo pigeon killer](8fc070eb-306a-4a24-ac9d-291645c4e2e8.md) · *ft*
 - [Harvard and Penn presidents try to stem fallout from damaging testimony](fabed486-bbca-461b-b5da-09b7fcbc2c29.md) · *ft*
 - [Tech lay-offs: expect revenue per employee to climb next year](a789a5d8-e1d8-4bb8-bf07-c1fd2ed2d78f.md) · *lex* (technology)
 - [Peru’s ex-president Alberto Fujimori released from prison](a6bda413-fef5-4c91-bbc8-f04b12a264c5.md) · *ft*
 - [Sanofi chief says he could have done a better job outlining R&D plan](685da21e-d098-4c0f-8d17-382e3225d118.md) · *ft*
 - [Chinese exports edge higher for first time in 6 months](aec10de5-5c09-48bd-a210-93e03e8775c6.md) · *ft*
 - [Planting a revolution in the community garden](f5e89ccd-3d64-4f56-8714-5e5780e7612b.md) · *ft*
+- [Transcript: Episode 3 — Sun, guns and sangria](790a69a9-c5a2-404c-8d66-010e149fd36c.md) · *ft*
+- [Qatar approached to take stake in Patrick Drahi’s auction house Sotheby’s](3fad2805-2f60-48ea-8234-e655244071c3.md) · *ft*
 - [Can Jews and Arabs still coexist peacefully within Israel?](9f7382a5-68d9-48f1-b6de-f1376eb23504.md) · *ft*
+- [Oil market caught by surprise as US output surges](3a1bbb09-863c-4c51-a8c0-31eac536b938.md) · *markets*
 - [Best TV shows of 2023 — Succession, The Bear and more](dd83c955-9e13-4693-967d-c204d9470fbb.md) · *ft*
 - [Defence ministry blames ‘administrative error’ for failure to list thousands of UK drones](dbdadb52-0307-4b36-9c3c-3952650e80ae.md) · *technology*
 - [Venezuela raises stakes in dispute with Guyana over oil riches](d0d2b61f-4e29-4211-80ba-820e0e290abf.md) · *markets*
 - [Foreign investors tiptoe back in to Turkey’s domestic bond market](e79b3855-2f42-4967-8bfb-8f620514b000.md) · *markets*
+- [China deepens ties with Saudi Arabia at Hong Kong gathering](33e1e11d-b44e-4d51-9e35-65620bb2571f.md) · *ft*
 - [Companies rush to take advantage of sharp drop in borrowing costs](79720397-7383-45f6-b364-fecdd6391e88.md) · *markets*
 - [Why export controls are failing to cripple their targets](10f1f080-8eb3-44a0-b4c6-1106b457c915.md) · *markets*
 - [Italy’s veto on French deal shows EU defence consolidation is a distant dream](df57043c-cbc8-4d36-ae6f-159eeb23436f.md) · *ft*
 - [Transcript: The humanitarian crisis worsens in Gaza](c7d87999-b5e2-445c-86f3-b158a5f88526.md) · *ft*
 - [The activist hedge fund humbled by ESG](af87b04e-86ef-4c57-ba6d-978741353c38.md) · *markets*
 - [Transcript: Biden and Xi mend ties](b558efea-bb51-4ab7-b23b-1d7eb4781c01.md) · *ft*
+- [What can Ukraine teach us about the future of war?](25bab4fc-b8b6-4319-9b4f-82397da1b458.md) · *technology*
 - [He blew the whistle on Amazon. He’s still paying the price](de5fea12-2938-4c20-b394-10ca258a5fa1.md) · *ft*
+- [The humanitarian crisis worsens in Gaza](bf73d76f-7bc5-4a5b-9738-e7b6df394859.md) · *ft*
 - [Why a decision on EU debt and deficit rules is going to the wire](bbf08a55-46f4-411a-8987-71b5414deeaa.md) · *ft*
+- [The labour market’s soft landing](0d020d9f-323f-4989-a357-2556fd5a3ee6.md) · *unhedged* (markets)
+- [Moody’s advised staff to work from home ahead of China outlook cut](d488bcb8-1ac1-4551-bb8f-49fe6c990ce2.md) · *ft*
 - [FTAV’s further reading](8e779863-bde7-4ad7-b551-e29cb9b03543.md) · *alphaville*
+- [UK house prices extend recovery for second month, Halifax data shows](b0122774-a7c2-43f6-b55a-001b4a5bcd1f.md) · *ft*
+- [Somerset Capital Management to wind down after client losses](0d1f2b8f-eb44-43a7-889e-52f50c3d4d7d.md) · *markets*
+- [Exit of Rishi Sunak’s ally over Rwanda bill won’t wreck his premiership](4f4b9f00-7b33-44fa-b51e-5a884308d494.md) · *ft*
 - [Tory leadership contest would be ‘insanity’, warns party chair](b22d5c5b-d4e0-42c5-9c47-3cdd4af59c5d.md) · *ft*
+- [Woodside and Santos open talks over $52bn oil and gas merger](edb7da67-ffc6-4359-9558-537cae7a1904.md) · *markets*
+- [What’s your go-to comfort dish?](32e262f8-2fd5-4d65-b483-dcd7da2cc238.md) · *ft*
 - [The Factory — a nightmarish Japanese satire on working lives](acb3103c-45f4-4651-9265-aff4fa5f5391.md) · *ft*
 - [Paris, city of the future](8eb81722-f2d6-4e5f-a01c-bbfa6bb07a29.md) · *ft*
+- [Artists ‘cancelled’ as Israel-Hamas war reverberates beyond battlefield](32aa026c-7534-4e3a-a995-8c15d07abd7b.md) · *ft*
 - [FCA proposes rules to force banks to safeguard cash services](ff3bf408-1124-4025-bc10-272cca60c74f.md) · *markets*
 - [The IMF would like the EU to please get a move on](ac962b30-5d73-4442-ae5b-1ebe1080ec98.md) · *ft*
+- [Russian cyber spies accused of meddling in UK democratic process](2db2ed80-4dce-46bd-b8a2-b3458cc68729.md) · *technology*
 - [We must boost affordable finance for the poorest states](d574e5be-0b1c-419c-bfa3-0817c20c687d.md) · *ft*
+- [Climate finance: Perhaps the money is there, after all](46b675d1-873d-4be9-a429-f4ebd9651068.md) · *markets*
 - [LIV and Let Die — greed and cynicism on the golf circuit](a0ab9b2d-1198-45eb-85a3-4329b56b3250.md) · *ft*
 - [COP28 shines spotlight on nuclear power](bc486d67-8f92-46b3-9072-f0357d7f0336.md) · *markets*
 - [Artist JR: ‘I’ve been arrested in Turkey, Germany, Paris. But it’s worth it because art has power’](b0e163b9-4604-4ea6-a4e5-255cc5805cd5.md) · *ft*
 - [UAE’s top AI group vows to phase out Chinese hardware to appease US](6710c259-0746-4e09-804f-8a48ecf50ba3.md) · *technology*
 - [Barbie, banks and Beyoncé: The words that defined 2023’s conference calls](7c0cab2c-2c95-4a92-a195-0ad059ac56a9.md) · *alphaville*
+- [Workers and bosses opt for Christmas payments over parties](36a76a45-21bb-40aa-a732-a84162d412eb.md) · *ft*
 - [Arctos takes stake in Paris Saint-Germain to value club at more than €4bn](c97e1311-d661-44b4-9825-2471929a1be8.md) · *markets*
 - [UK regulators propose more robust oversight of banks’ cloud computing providers](8fd1112a-c114-4a8e-92de-fc6610f757b6.md) · *markets* (technology)
 - [CATL/Duke Energy: too wired into markets to become the next Huawei](b556ce1d-69a5-4513-87e9-efc8a512bce1.md) · *lex* (technology)
@@ -47,12 +68,15 @@
 - [Digital advertising is still far too murky](8d74eede-7804-4983-84f1-2d0fa92f7127.md) · *technology*
 - [Chinese property is beyond repair. How can creditors delay its collapse?](f1ee18a0-69d6-4243-9a1d-934ec9ae96f2.md) · *alphaville* (markets)
 - [Gas found in Zimbabwe by Australian energy group Invictus](85a86f65-4574-449d-9c79-248f3931760a.md) · *markets*
+- [The Nutcracker, Royal Ballet review — Fumi Kaneko sets the seasonal bar high](37e2d5d9-5fb4-498a-8ee9-de013e8e3a14.md) · *ft*
 - [UK publisher Future’s profits plunge as US strategy falters](dc4e1c67-3427-453a-8f12-a2992314ac25.md) · *technology*
+- [BBC faces further cuts after ministers curtail licence fee increase](5ae69acd-6107-4765-adc7-4d141c1e2c94.md) · *ft*
 - [Sanofi: chief must prove he can win R&D game](05fa7cf0-a1d6-4a5c-b9af-d10ab9ad23a1.md) · *lex*
 - [Avatar: Frontiers of Pandora game review — arresting open-world take on the sci-fi fantasia](1d48d98a-04ce-4e99-a68b-ebe97f34a54c.md) · *ft*
 - [John Lennon: Murder Without a Trial — new documentary pieces together what happened on December 8 1980](d41ccc2a-60a5-4069-b1bb-df8957902df6.md) · *ft*
 - [ECB warns of tougher fines for banks that ‘drag their feet’ on fixing flaws](028aa0ec-5603-4ca1-b0cc-d9f0849a7a94.md) · *markets*
 - [Sainsbury lords become biggest donors to Tories and Labour](6d23319f-26e4-4f0c-8f03-588698b12fa1.md) · *ft*
+- [Israeli strikes on journalists in Lebanon were ‘apparently deliberate’, say rights groups](2157bca8-7ca9-47b3-ba2e-9a0d7f07126c.md) · *ft*
 - [China dismisses EU trade deficit concerns as leaders meet](f18ffa64-0528-429d-8483-5e7c709e6108.md) · *ft*
 - [Trenque Lauquen film review — expansive Argentine drama is pure pleasure](636b6ea6-594f-4128-96e0-cfde35f663ca.md) · *ft*
 - [Anselm film review — a forbidding titan of art captured in imposing 3D](6124d62a-50dd-4995-8b25-8258aa268ccb.md) · *ft*
@@ -60,13 +84,17 @@
 - [AJ Bell: investment platform shakes off fears of bloated cash balances](ee24ab70-66bf-4ae1-9abd-f82d5fcef217.md) · *lex*
 - [Art’s beauty is in the eye of your wealth manager](eb3ee7d5-a7f4-4588-8798-8ed41c27971b.md) · *gillian-tett*
 - [UK reliance on ‘fickle’ foreign investors a risk to gilts, says OBR chief](7e0319a9-6f42-444a-9392-4b65f1cd60a7.md) · *markets*
+- [Turkish and Greek leaders meet to ease longstanding tensions](2337e4ff-6f70-4d24-ae14-e39225092a72.md) · *ft*
 - [FirstFT quiz: the week in news](92e035f2-ea5d-498c-a6a2-2f9c3e82d25e.md) · *ft*
 - [Labour says no longer ‘sneering at business’ and unveils 10 City advisers](b8dda894-cdd1-4015-963f-07330ab8a15d.md) · *markets*
 - [How magical thinking links Brexit vote to Rwanda policy](8fa2cc2a-6136-497d-888f-85d00a7bb75e.md) · *ft*
 - [Larry Fink dismisses ‘sad’ criticism of BlackRock in Republican debate](b985a3ad-f0fa-4463-bcf1-7ff3435e0f23.md) · *markets*
+- [Google pins its hopes on Gemini to leapfrog GPT-4](e5cc4e36-efe3-4491-b435-75a712533257.md) · *technology*
 - [Rishi Sunak is in a hole over immigration policy](7eb655a9-bc78-435c-aba2-77dd0791d76f.md) · *ft-view*
 - [Chewy: pet supply retailer could be leashed by an acquirer](dfccc447-a166-4e4e-bc1e-f822fe5b0740.md) · *lex*
 - [Deterrent effect of UK’s revamped Rwanda removal scheme in doubt](c666ae8f-1e85-46d2-9643-4c3f12841525.md) · *ft*
+- [Swiss art dealer and Russian oligarch settle feud over collection](25a8e77c-3c3d-4fe0-8a4b-6d169b8972a8.md) · *ft*
+- [UK Treasury under fire for lack of progress on post-Brexit financial reforms](1f2063a7-1636-46c5-b9cc-2b2e945e5f12.md) · *markets*
 - [Lula criticises French ‘protectionism’ in dispute over EU-Mercosur trade deal](af95af5c-cc3e-4127-afe2-3b58939e7b09.md) · *ft*
 - [The return of crypto](e12be12f-8e26-46ad-8b77-6ed7c153e801.md) · *markets*
 - [Transcript: The return of crypto](7e790753-c108-41f7-a85e-1159df9c59a1.md) · *ft*
@@ -76,7 +104,15 @@
 - [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](15a6b13a-aeb8-4b0d-b9b8-98f5fb6d3937.md) · *ft*
 - [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](27e2cba8-ae41-4158-a5c3-571be6336c4e.md) · *ft*
 - [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](2d2ea389-3f4e-4981-b449-cf56f5e022ec.md) · *ft*
+- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](3369380e-dff1-4afd-8c0c-13d142092c4e.md) · *ft*
+- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](3f9a5a10-5315-4463-b03d-a4c62d68f6bf.md) · *ft*
+- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](403ffc7f-f99e-465c-b90e-4e2c44b34b4f.md) · *ft*
 - [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](417c0d61-6c4e-4b44-9ab7-f02b84c1c147.md) · *ft*
+- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](42110b72-f998-419c-ab8a-10089e3ae28e.md) · *ft*
+- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](45c028db-f8d8-4d19-bd27-030ae3d10c8d.md) · *ft*
+- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](462d772b-5fc2-438f-ba5a-84d0c6347c81.md) · *ft*
+- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](4b97456d-9b77-484b-a38c-fe8e30d94d34.md) · *ft*
+- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](69f2e915-4725-44a4-939d-3c1e7ffbcd65.md) · *ft*
 - [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](ce3b85e5-0b93-476c-8ebb-fd2fa123899e.md) · *ft*
 - [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](d6f64f7b-a3f3-4e08-a5ca-46ea881c69cc.md) · *ft*
 - [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](e7e5afb3-4927-4ef5-975a-55edad50563b.md) · *ft*

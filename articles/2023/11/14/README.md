@@ -1,6 +1,6 @@
 # 2023-11-14
 
-156 articles · [November 2023](../README.md)
+162 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,574](6abf2e93-1d46-4530-b59d-ea55ca149d7c.md) · *ft*
 - [Letter: It’s time western donors rewrote their Africa script](1841caad-bfb4-4ff0-8631-c3092966549e.md) · *ft*
@@ -52,6 +52,7 @@
 - [US stocks and bonds jump after inflation falls to 3.2%](7928101a-262f-475c-ac32-ac962f8925fb.md) · *markets* (equities)
 - [‘Super’ multi-manager hedge funds are losing some of their superness](9b62ea51-dbb4-4329-ae62-596dd38ddf3f.md) · *alphaville* (markets)
 - [Foxconn plans for any China fallout from founder’s presidential bid in Taiwan](1832523b-d730-4f7d-a0b7-4a35782e647e.md) · *technology*
+- [Court threatens to blow €60bn hole in German budget over off-balance sheet funds](76a136b0-bcb0-4a69-a743-a2ea046c902e.md) · *ft*
 - [Landsec predicts buying opportunities in commercial property](c82d0149-67d7-442f-891d-abf64e1ecc21.md) · *ft*
 - [Hospitals in north Gaza stop functioning as humanitarian crisis deepens](1e96e6ad-1768-4256-a8e4-1f342e8e5c7a.md) · *ft*
 - [FT readers’ best books of 2023](e29cb568-a8cb-4c44-8e73-f82ff0269f58.md) · *martin-wolf*
@@ -63,6 +64,7 @@
 - [UN predicts 9% rise in greenhouse gas emissions by 2030](5c9fbecc-4eed-4e95-a133-1aef2011c490.md) · *ft*
 - [BT Group raises prospect of pension refund after scheme deficit halves](2956f0d7-dcc1-4293-bac8-6d5b79af4eb7.md) · *ft*
 - [Babcock pays first dividend in 4 years ‘with confidence’](3cb323e8-9884-4719-94df-8d39105ac783.md) · *ft*
+- [Adobe’s $20bn deal to buy Figma faces fresh challenge in Brussels](f90594df-ea36-4e7b-bf9d-1e3a16b5fd51.md) · *technology*
 - [Finland accuses Russia of allowing undocumented migrants to cross border](f25a852d-5074-445b-b088-7989a892c7ff.md) · *ft*
 - [New UK fraud agency boss vows faster action as it carries out law firm raids](4147cd46-0bea-4f83-a83f-dafbcfd21b5c.md) · *ft*
 - [Sahm ado about nothing?](39f67544-dc19-49e9-9468-cb98f95f9378.md) · *alphaville*
@@ -109,6 +111,7 @@
 - [US House approves government funding bill with bipartisan support](0ddde442-87d0-4554-8f16-91e2684dc194.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](0a02911b-b2b5-4c67-b70e-2c6e15f94215.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](0cf2ec12-815c-4200-a23a-31c97117a8ea.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](1302e61e-c268-4fae-a628-96691af6049c.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](13b3c11d-6928-472a-9ec8-1219cb8dac11.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](16713996-ff6f-4a3f-8315-2d6ba9b03942.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](195672be-6252-4187-a585-a8ad7ac7cddf.md) · *ft*
@@ -142,11 +145,14 @@
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](aead52ee-376d-41e0-997c-5238a63af7b1.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](b183fe4c-2c1f-43bb-9aa1-b4cbe9a255b9.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](b40e98e5-9972-4e78-82a4-097226f5cf4b.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](b43911c5-eef1-4d7d-8d16-3c7d2ca0c895.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](b611e163-f8c6-41ea-8a0f-fda3cdd846fa.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](bb85be6c-adb6-4550-891a-8ea016c1d304.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](bd8a49eb-bf8c-4782-8c2b-b0d4ad9d5115.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](c1918ec2-4f47-47cc-86f9-61096c951102.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](c36fed57-0fe5-47a2-adee-5cade2341bc0.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](c84545c2-6822-4a35-9cc7-e38672eeadf2.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](c8f0025d-e192-4239-8aa7-ae82228cc766.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](c9071c2d-070a-42ff-ae52-4851990d447e.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](cb1c78a6-8428-4296-8864-9b8cd7b5e209.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](cbcaf925-a9ac-4166-8675-5efdfd0da2a0.md) · *ft*

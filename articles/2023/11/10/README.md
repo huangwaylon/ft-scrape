@@ -1,6 +1,6 @@
 # 2023-11-10
 
-136 articles · [November 2023](../README.md)
+145 articles · [November 2023](../README.md)
 
 - [Letter: Hid­den FX fees are not just a hol­i­day­maker’s head­ache](9f875861-7622-43a5-a63e-0a7902ca2b45.md) · *ft*
 - [Letter: Don’t let hydrogen distract us from better alternatives](c543c402-080b-429d-b98f-11a18f41cb7d.md) · *ft*
@@ -11,6 +11,7 @@
 - [UK is a ‘leading enabler’ of central Asian kleptocracies, say MPs](e10f9c19-2e85-4355-a15c-155d983b0b78.md) · *ft*
 - [New Lord Mayor of London vows to reach out to Europe](cb8b0d89-f72f-48e7-8a09-00656ad4b022.md) · *ft*
 - [Letter: Time Spain considered a full-fledged federal system](2c7d22f8-7c78-4df4-bd80-004d035fcbe1.md) · *ft*
+- [Letter: By his own logic, Trump shouldn’t be allowed to run](00999c16-2f54-4921-8e5b-d91b68f00dfb.md) · *martin-wolf*
 - [Letter: EU needs to rediscover the vim and vigour of its 1992 project](b8816c66-5b1e-4225-81d2-fbafec38a415.md) · *ft*
 - [Demand for global flights falls after Hamas attack on Israel](59457f5a-c618-44de-893f-0e36cc3fa980.md) · *ft*
 - [Hong Kong tests China’s tolerance with Asia’s first Gay Games](04e78551-ea29-48f2-a3f4-f854e28d2f21.md) · *ft*
@@ -20,16 +21,19 @@
 - [Vestas: the wind turns for turbine manufacturer](9989f8a4-e8b0-44b1-9313-6cef1cab4c86.md) · *ft*
 - [Luxury ecommerce groups lose their sparkle after top labels play digital catch-up](28cc91c3-a87c-4149-ad15-8e8df4284e49.md) · *ft*
 - [Robbie Williams, Netflix review — the polished inside story of the megastar](b023e5dd-8f33-4855-8cfd-eb48ee9f127d.md) · *ft*
+- [Citadel Securities trains sights on eurozone debt market](fbdaf3e2-d7b1-4741-8552-df97b43d9ed3.md) · *markets*
 - [The data confirms we’re stuck in a ‘doom loop’](962c3194-4ac4-468d-bf1a-7c62abc8a401.md) · *ft*
 - [Exxon and Chevron deals point to Big Oil’s needed shift](1a513172-967e-4e5a-a590-c5cb2e3ea46e.md) · *markets*
 - [The luxury wreath that lasts forever](0003df8c-6edb-41eb-a3bc-5740cb81d922.md) · *ft*
 - [Voter ‘backlash’ against abortion restrictions boosts US Democrats](d1f7139a-6713-4147-96b6-23f4158c78f6.md) · *ft*
 - [When the Bank of Mum and Dad should think twice](61bf2ce4-c2e0-4ee1-81e6-0888f7167c32.md) · *ft*
+- [Paris bets on giant tank to clean up Seine river in time for Olympics](1b753056-3549-4414-9fe2-4523b4c2a726.md) · *ft*
 - [Russia adds more than 3tn roubles to its budget](04bd3730-e8b4-40da-bc10-131843534504.md) · *ft*
 - [Scottish Chamber Orchestra delivers a bracing recording of two Mendelssohn symphonies — review](e3347a6a-ab18-425c-8a7b-afee4e14fdd1.md) · *ft*
 - [Israelis grapple with the collective trauma of October 7](41b4f29a-f4d1-4a4d-8f66-f8e06cbf5745.md) · *ft*
 - [The secretive Texas oil groups that are prime targets in M&A race](56fb38de-5729-431d-86ab-a76920df6387.md) · *markets*
 - [Investors pull record sums from corporate bond ETFs as lending rates soar](b4997b4d-2b9c-4957-a654-13e16d94f4dc.md) · *markets* (equities)
+- [‘Blood in the water’: How Carlsberg lost its Russian business](af2fa231-881e-4241-9b37-ab772bf376a2.md) · *ft*
 - [Investment trusts: a sector under siege](a1a0b2fb-ca95-422c-99d1-9f78ed07ecb3.md) · *markets*
 - [Transcript: Paris races to clean up Seine before Olympics](2e56b88a-2e93-46f5-9cc7-3e9187cbabc6.md) · *ft*
 - [Here’s what we know about generative AI’s impact on white-collar work](b2928076-5c52-43e9-8872-08fda2aa2fcf.md) · *technology*
@@ -40,6 +44,7 @@
 - [‘There’s no TV screen keeping you safe’ — Stranger Things and horror on the stage](6fbfb6f6-49c0-4468-b85e-35855f7da3ad.md) · *ft*
 - [The ‘blood oath’ that made Jamie Dimon a savvy shareholder](adf6f469-f279-4f74-914f-79a4c654cc83.md) · *ft*
 - [Paris races to clean up Seine before Olympics](34b36bd2-ea42-4c78-9ff7-2a1b160447d9.md) · *ft*
+- [Culture chat: Nathan Fielder and ‘The Curse’](bb954122-4515-430b-92b6-42a526d79cc6.md) · *ft*
 - [How the race to host the EU’s latest quango got tied up in high politics](12ae5b8c-9c2e-4c09-9e40-45cd12f829f3.md) · *ft*
 - [Bill Dudley: inflation wasn’t caused by too much money](079e1706-5118-4e7f-a0dd-e182b520deb6.md) · *unhedged*
 - [China’s biggest chipmaker warns geopolitics is stoking global glut](30e61fb3-ac48-4ece-94fb-af0c3763d99c.md) · *technology*
@@ -47,6 +52,7 @@
 - [Transcript: Culture chat — Nathan Fielder and ‘The Curse’](5e96d7cd-1384-4387-8ae4-af9562c19d39.md) · *ft*
 - [Chase and Status return to floor-quaking drum-and-bass in 2 Ruff Vol 1 — album review](7796593c-08ac-485c-afe9-a45ac2c283bb.md) · *ft*
 - [FTAV’s further reading](380236b6-8a65-45a2-b09e-f8f3f4c0940f.md) · *alphaville*
+- [Crunch time for LOBO](b497ce90-c591-40df-b6dc-05c220422206.md) · *alphaville* (markets)
 - [Richemont’s profits disappoint in latest sign of luxury industry slowdown](2699f3c0-78b4-4f73-880e-629375282f73.md) · *ft*
 - [Diageo warns of hit to profits from slowdown in Latin America and Caribbean](054efdd1-3dc6-46d4-90b4-f21428960031.md) · *ft*
 - [Australia offers Tuvalu residents climate change visas](c728cdf9-cfc0-4c4c-a900-5d8b4f61fcee.md) · *ft*
@@ -99,6 +105,8 @@
 - [Canada lines up $4bn green hydrogen project in cleantech push](2bf0fa89-b105-4a1c-9a98-bc4a71f95b6c.md) · *ft*
 - [Babcock wins £750mn UK submarine maintenance contract](08b45455-6417-406b-952e-e73d89d4397e.md) · *ft*
 - [Whitehall woes laid bare by Covid spats pose a serious challenge](52451462-63dd-4fbd-aa54-b48995ae5ee7.md) · *ft*
+- [Experts warn on UK libel tactics after Baroness Mone admits PPE Medpro links](b37eef24-fec2-4b53-9908-a2a018080708.md) · *ft*
+- [EU funding delays imperil Ukraine’s ‘macro-financial stability’, says official](b72c7353-b067-4fe6-9d0a-d8fd21c5fcaa.md) · *ft*
 - [Rothermere’s DMGT ends talks with Qatar over funding Telegraph bid](7c9c9320-740b-4dc1-81e3-aee3b67c869d.md) · *ft*
 - [The Lex Newsletter: workplaces in Hell](b735d371-77e9-4395-923b-9b41b4d27c9a.md) · *lex*
 - [Zambia debt deal hits fresh hurdle over official sector concerns](b808eaaa-f13e-461e-ac17-d9fa6ba163e0.md) · *markets*
@@ -126,6 +134,7 @@
 - [Letter: Why is no one suggesting sharing the Coliseum?](7036e079-2fa8-4cf6-9a34-7092f272011f.md) · *ft*
 - [Letter: Affordable opera for the shires — an outlandish idea!](6f8c0ac6-e726-42ea-aff4-acf9ba688acf.md) · *ft*
 - [Letter: Here’s a National Theatre innovation I’d like to see](c382d62b-93ce-43b8-9811-b14359242d30.md) · *ft*
+- [Whitehall mandarin Alex Chisholm to leave UK civil service](ffd66830-c3ff-4026-9875-3bda24d8993b.md) · *ft*
 - [Letter: Eisenhower’s tough love for Israel is worth recalling](473466df-e9a0-44c6-b6e0-8e10245ab661.md) · *ft*
 - [Letter: With Lagarde’s reveal, the scales fall from her eyes](2a76e596-c0aa-4611-aa50-9ff377284315.md) · *ft*
 - [Letter: Urban planning and the density debate](49b62af6-fbf6-477b-a761-776ee2f58a6b.md) · *ft*

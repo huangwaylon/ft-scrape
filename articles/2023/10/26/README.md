@@ -1,6 +1,6 @@
 # 2023-10-26
 
-225 articles · [October 2023](../README.md)
+231 articles · [October 2023](../README.md)
 
 - [Japan prays for a solid-state battery miracle](ffc78e5d-eb8d-442c-bc5e-d2f029951165.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](031f9619-418d-47b4-84d0-78fcacfde31a.md) · *ft*
@@ -41,6 +41,7 @@
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](9a61f845-13ca-4b61-be22-21e2d66412a3.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](9dcd2fcf-b6c4-4689-a987-0af61e9a88d7.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](a1c25c5e-5c75-40de-ba88-2fbc90539a24.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](aaa508bd-6720-4ff6-afaf-56415c49bcf0.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](acd69c08-253e-45dd-a6a7-83ddf88b4269.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](ae970332-932e-40fd-acb1-576d86be0aa7.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](af769380-09fd-4ce6-982e-bd849abf173f.md) · *ft*
@@ -83,9 +84,11 @@
 - [Rationing access to apprenticeships is increasing the UK’s skills deficit](11c6befe-ea75-4b1f-ba3d-1488879174d5.md) · *ft*
 - [EU countries spot unused billions of euros in common budget](94c42ea7-72e5-4de1-904b-79b987d8e4ea.md) · *ft*
 - [Nervous art market waits on make-or-break New York sales](c440c0ea-9b05-4fb3-8e42-abac35783544.md) · *ft*
+- [Soaring demand and shrinking resources: the crisis facing NHS GPs](a4772147-0c10-41e3-8bcb-943e432be9aa.md) · *ft*
 - [Can America’s south-east unseat Detroit as ‘Motown’ of the EV age?](e2f4d394-64b4-4790-8ccd-6bbd1c7b7f13.md) · *ft*
 - [Qatar’s super-fixer role in Israel-Hamas war brings praise and scrutiny](12954a13-7f92-4a6e-bfc9-35c59eb18027.md) · *ft*
 - [Safety testing group UL Solutions plans one of largest IPOs of the year](01a35be5-c987-4535-a6d6-f62f6ceef8a1.md) · *markets* (equities)
+- [How a music mogul’s royalties bet got funked up](a802d699-b344-4d23-be46-0bf9ef689ebe.md) · *ft*
 - [Mike Johnson gives House Republicans hope of fresh start after chaos](6c10ee72-48f7-489b-a9db-b6fc2cadeaf0.md) · *ft*
 - [Toxic — Sarah Ditum reframes a decade of vicious misogyny](fe213c38-dbfa-4e05-81a8-79980a0ae59e.md) · *ft*
 - [The Women Who Made Modern Economics by Rachel Reeves — credit where it’s due?](e3270587-3b6a-4aac-85fa-e616e38e425a.md) · *ft*
@@ -142,7 +145,9 @@
 - [Slovakia and Hungary threaten to break EU unity on Ukraine military aid](4dc3cea9-447d-488c-9b39-9f12356e6809.md) · *ft*
 - [Siemens Energy: turbine trouble pops the renewables bubble](7dc6baff-ea24-47f5-8a3a-ea5e6ade54f1.md) · *lex*
 - [Sodexo: voucher split is no meal ticket for investors](3ed64587-b1a4-463b-a17b-6015e0b74237.md) · *lex*
+- [The real horror of Halloween? The all-seeing eye of the smart doorbell](ab6a0e4c-b26c-4120-81db-69048d177a4a.md) · *technology*
 - [Rishi Sunak set to put crime and energy at heart of King’s Speech](01fdfa60-eafe-475c-95a3-7d0c4848e646.md) · *ft*
+- [FirstFT quiz: the week in news](9868207a-02a8-4185-8279-ca6c9cf41445.md) · *ft*
 - [Join the jet set with these 26 buys](d71f08c1-425f-49b4-b366-c9dfb3b9fe71.md) · *ft*
 - [Cat Person film review — poised performances in a short-story adaptation](2e21aab1-e217-4e25-a013-d7ab227e0f3b.md) · *ft*
 - [Beyond Utopia film review — stark documentary follows North Korean defectors](a9c5828f-c5b5-465e-9fde-e4a081fe1502.md) · *ft*
@@ -164,6 +169,7 @@
 - [A massive GDP number](c1121faf-0a40-4ccd-802c-5c1e9c9d827a.md) · *ft*
 - [Qatar sentences 8 Indians to death on charges of spying for Israel](c1649e9e-ec0f-4a1b-b4c2-acddf5c0b0bc.md) · *ft*
 - [Amazon reports robust sales while cloud growth remains steady](a7de8729-2c0d-4b05-8cbf-b2bf2e731502.md) · *technology*
+- [Intel shares rise as PC chip recovery helps bolster earnings](953ce32d-9ab7-4b48-a796-c0fdeb532b87.md) · *technology*
 - [FirstFT: US strikes Iran-linked targets in Syria](9eb75471-d1b1-4910-a3d2-fe72aeda30e8.md) · *martin-wolf* (gillian-tett)
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](0238b6c3-62bc-4cb2-81aa-d4156dcfd485.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](03766d1a-7aed-4a39-afcf-16c8b9829fb4.md) · *ft*

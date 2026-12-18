@@ -1,6 +1,6 @@
 # 2023-10-29
 
-93 articles · [October 2023](../README.md)
+96 articles · [October 2023](../README.md)
 
 - [Sunday Number 19: US Puzzle](f93224fe-23b5-41a6-bb08-dfaa706de823.md) · *ft*
 - [Stellantis and autoworker union reach tentative deal to end strike](4430b7ba-d004-482d-a2a1-e7c6a532881d.md) · *ft*
@@ -68,6 +68,9 @@
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](4dbf0898-4ae3-4d08-b1d0-2e513b8785ba.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](4ec55da0-a518-4804-bb84-b7d9db93840f.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](592e0693-2cfb-4244-8cd0-0e038180af63.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](5fa2a8f8-eea4-42b3-8822-771b2214d226.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](634480a5-cba0-4aef-96f2-bba11f39fd33.md) · *ft*
+- [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](7ee5859a-746f-4444-b078-440c8b7d2f3e.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](7ff7d210-3956-48b0-bca3-b097502c16e6.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](8259fe4c-35ee-4cc7-b712-2887216896fe.md) · *ft*
 - [News updates from October 30: S&P 500 notches biggest gain in two months as Fed meeting looms, General Motors in tentative deal to end UAW strike](90c5ef80-8062-4505-8ccb-069707aa4bb9.md) · *ft*

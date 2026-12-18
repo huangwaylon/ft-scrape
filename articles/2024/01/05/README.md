@@ -1,0 +1,72 @@
+# 2024-01-05
+
+68 articles · [January 2024](../README.md)
+
+- [Letter: HK stock exchange boss exit is a cautionary tale](f0dc7030-be98-4177-ba4e-d233b7dafce0.md) · *ft*
+- [Letter: How effective altruism puts cart before the horse](cc85be50-1b9c-4a3f-9bd3-f00f08a61dd3.md) · *ft*
+- [Letter: More to Austen than bonnet-laden romance](76c9599f-c951-48dc-8310-361982e4a9de.md) · *ft*
+- [Letter: Seizing Moscow’s reserves could be a Pyrrhic victory](aedc1190-3a3d-471d-bf66-401609e7897b.md) · *ft*
+- [FT Crossword: Number 17,621](2695dde5-373a-46c7-bfdb-91e2f65fe7a4.md) · *ft*
+- [UK household incomes temporarily boosted by higher interest rates, research finds](e7f044eb-87d0-419a-9371-596cfd16045c.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](01bdf93b-52ea-4127-9e80-3176166b11a9.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](1993aef0-2de2-4c95-ba25-7cad50f904fd.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](1b82b48f-56f0-4bb8-ac9b-a91e9f0379a6.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](28894009-30d6-44db-aa62-79e01609eae4.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](4369a411-df6e-42d7-b376-dae9f19d81ab.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](7143f458-6423-4bc2-99cf-bfd90449e24e.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](7203ec97-b735-4667-a91b-e84b474157ba.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](86d57e1f-ca75-4af5-a44e-e084305bfff5.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](974ae11f-1145-43e2-8c93-77c487386500.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](b0c91c15-f4d6-46c6-ad29-30df35f02634.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](c4f7bb40-799e-4b68-a658-7ae40f14c3a1.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](e6f0112f-1641-4b7c-b21a-6d8ac82cd9f1.md) · *ft*
+- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](e8592d3f-d654-4425-befd-7e508696d594.md) · *ft*
+- [Letter: Why housing is such a tricky emissions reduction target](3d10e010-2a2c-44f7-b8f0-feec7a841413.md) · *ft*
+- [Local Chinese banks get a lifeline](d41d2f38-0a43-4481-ad43-cad63d5696ed.md) · *ft*
+- [Le Concert Spirituel sounds first-rate in Charpentier: Médée — album review](acbaa68e-e31b-4d4c-b131-9178ef2e9059.md) · *ft*
+- [Disney needs new ideas from its cast of in-activist investors](ae69c0c2-7b4f-4d8f-b19b-6ea8781ec047.md) · *lex*
+- [Are credit card points ever worthwhile?](b8d7743f-0c81-4406-ad2d-0f84a2cc78a5.md) · *ft*
+- [Russia will not stop in Ukraine, warns Latvian foreign minister](7b94ec46-c761-4de3-8df7-055602ace279.md) · *ft*
+- [Keyon Harrold: Foreverland album review — jazz freedom and high gloss production](8c6fd334-00ed-45f5-ae14-0a16a465b3fd.md) · *ft*
+- [Hizbollah leader Hassan Nasrallah weighs cost of escalating conflict with Israel](78064f39-5884-4165-84dd-1bc18665d21f.md) · *ft*
+- [Maria Sharapova’s guide to Santa Barbara](89ad4125-c952-43cd-9114-a4f07d933287.md) · *ft*
+- [Is the west talking itself into decline?](e577411e-3bf2-4fb4-872a-8b7d5e9139d3.md) · *ft*
+- [Becoming Taiwan: in China’s shadow, an island asserts its identity](6e9a0243-87f2-445e-b563-e8f67082b3da.md) · *ft*
+- [The Russian bakery making killer drones to support Putin’s war](426a82ec-9344-4700-9b22-181caeed8c3a.md) · *technology*
+- [FTAV’s further reading](e1aaf97f-8641-431e-abb5-6380f6a1b688.md) · *alphaville*
+- [First ‘stockpicker’s year’ spotted!](f47e7e76-5c79-4f45-933f-3c89a6f52712.md) · *alphaville* (markets, equities)
+- [China targets French brandy imports in escalating trade dispute](8d61f9c6-dc3f-4228-9308-eede9d328b7b.md) · *ft*
+- [Dishes from my Egyptian childhood](c8711a2d-f431-4bfc-b4aa-40a0efa21efb.md) · *ft*
+- [Shed Seven: A Matter of Time review — meat-and-potatoes rock sung with panache](46e0a3e1-d29b-4146-953f-674578d24421.md) · *ft*
+- [Sprints: Letter to Self review — the explosive Irish band join a thriving scene](3eae02ea-d521-4101-9f0b-3e695a539a5d.md) · *ft*
+- [South Korean islanders shelter after Pyongyang launches artillery shells](918cb47b-cdc0-4bc5-87ef-83d66b2b21ed.md) · *ft*
+- [My Friends by Hisham Matar — surviving life in exile](a11ffd68-8f62-4f74-a4c0-b66081488401.md) · *ft*
+- [How can we be better stewards of the land in 2024?](86695a4a-181c-4b91-ac65-9e9925c0468c.md) · *ft*
+- [Why homebuyers are drawn to the ‘small-town charm’ of Greenpoint, Brooklyn](e331446b-7261-4a4f-9d22-efd5a0af53b0.md) · *ft*
+- [Guitarist Miloš Karadaglić: ‘There is nothing more fantastic than treating music as one universal language’](3babbf8a-5f82-4a38-ba03-846902d52d4f.md) · *ft*
+- [BP wins approval to revamp oil refinery for biofuel production](18bc37e2-0a9b-47e9-81d9-1f2ad15ff045.md) · *markets*
+- [What’s in store for the US political economy in 2024](75d492e0-1915-4640-ad63-5b5169f5f926.md) · *gillian-tett*
+- [FT Weekend Quiz: Sydney Morning Herald, Rowntree and Laurence Olivier Award](fec2116b-4dc6-4e92-8590-919012e1f8b5.md) · *ft*
+- [Floods will add to rising UK home insurance bills](fb9263a8-bbbb-4a2d-9a4a-b725a3df69a0.md) · *ft*
+- [FTAV’s Friday charts quiz returns](6df0a059-84bb-4b1b-ac7e-f4447db57190.md) · *alphaville*
+- [Why the nation became obsessed with Luke Littler](a30c15e1-a54c-4c86-82f5-a29934cc4ae9.md) · *ft*
+- [Maersk reroutes Red Sea ships ‘for foreseeable future’ as container rates shoot higher](418aae65-9dd6-4812-a83d-3ef9a76564af.md) · *ft*
+- [Benjamin Netanyahu’s allies turn on IDF over its October 7 inquiry plans](2dc0aa94-bc8e-4a48-90e3-d4fae91a0e52.md) · *ft*
+- [Ice cover in North America’s Great Lakes hits lowest level for 50 years](408d30f6-f8fd-48bf-9007-a303e8d569de.md) · *ft*
+- [Solicitors urged to reinforce cyber security after UK house purchases derailed](11d4f237-bc65-4340-b756-77cf4e272db2.md) · *technology*
+- [The world goes to the ballot box](2e4ba866-0701-4283-8549-84359a2e8dcc.md) · *ft-view*
+- [2024: a testing year for democracy](a7b446a3-5bd9-44f4-a870-977e646855b5.md) · *ft*
+- [US regulator approves Florida bid to import medicines from Canada](82430681-28ca-4555-bf1d-691f894670b6.md) · *ft*
+- [House museums #49: Monticello](aec42515-9df3-4f44-b68a-49c3970f6c7b.md) · *ft*
+- [Great reversals in markets are now under way](2612e7c5-7651-4870-9a59-b9bbec4d162f.md) · *markets*
+- [Surviving UK department stores seek to avoid fate of fallen rivals](67570b3c-82d0-4ba7-9428-7d4c8e7c368f.md) · *ft*
+- [Solar panels: give us your views](47b32e40-8ea6-402e-9c77-7378ebcd3ebc.md) · *ft*
+- [The edge of the abyss looms in the Middle East](8f21570c-0bd8-48af-b555-07dee6bae6a5.md) · *ft*
+- [China’s electric vehicle dominance presents a challenge to the west](de696ddb-2201-4830-848b-6301b64ad0e5.md) · *ft*
+- [Transcript: 2024 — a testing year for democracy](7cb252f1-d44c-4265-8c90-dafc291b4e9a.md) · *ft*
+- [US National Rifle Association chief Wayne LaPierre to resign](48584a42-321b-4573-ba17-c10e3df9a650.md) · *ft*
+- [Letter: Hoof it up the pitch = Evertonian Boyle’s Law](80324899-0ab3-49af-a4a3-89b1abed95f2.md) · *ft*
+- [Letter: Did slinging mud at ‘Ulysses’ come unstuck?](b0a18c6a-af3b-4925-82be-5d44859aab4d.md) · *ft*
+- [Letter: Avid reader irked by sprightly choice of words](8ec2b8be-7bbc-4818-8633-144be3f54a8d.md) · *ft*
+- [Fed revives investors’ hopes of end to ‘quantitative tightening’](01322e44-91d8-48f3-bf8c-d590e330cc22.md) · *markets*
+- [The genius of Britain’s anti-intellectualism](c4fdfd38-f5fa-4ed7-8389-74fb51f8607c.md) · *ft*

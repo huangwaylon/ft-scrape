@@ -1,20 +1,45 @@
 # 2023-12-09
 
-16 articles · [December 2023](../README.md)
+41 articles · [December 2023](../README.md)
 
 - [FT Crossword: Polymath number 1,260](db240bbb-c997-4231-8c80-9489546861b2.md) · *ft*
 - [FT Crossword: Number 17,596](bb253c91-6d9f-409d-8352-7e0283f3346a.md) · *ft*
 - [Vigil series 2 review — implausible but gripping procedural drama returns to BBC1](ef6cbcbe-e3f6-42d5-b659-3c4d8699168f.md) · *ft*
+- [Shari Redstone weighs options for Paramount as Skydance eyes bid for studio](6c4c8318-44d1-439d-b0f2-455eb7903970.md) · *ft*
 - [Energy security department to move civil servants to North Sea oil hub](7665e4e7-d7a2-4a9e-bf79-c4a70c3c71b5.md) · *markets*
+- [David and Goliath: Luton vs Manchester City clash shows highs and lows of Premier League](ba6b6f56-9fda-4fda-87cf-0b79e5d23055.md) · *ft*
 - [Auction houses: fees hit by competition for blockbuster lots](8d47a837-0806-4f09-91d5-dc9b14b15967.md) · *lex*
+- [How To Give It 2023](86a7fcef-97a4-47de-959d-d0e5b46b5569.md) · *ft*
 - [Glenys Kinnock, Labour politician, 1944-2023](cf453ca9-6f62-4eee-89bf-732919223f97.md) · *ft*
+- [Claudette Johnson, Courtauld Gallery review — rich portraits of black lives draw on centuries of tradition](90b08870-8fae-4d6e-a727-24758bdd9b5f.md) · *ft*
 - [House museums #46: Villa Romana del Casale, Sicily](96f62698-4738-4787-97d5-2a762a314742.md) · *ft*
+- [Physicist Carlo Rovelli: ‘I’d be terrified at the idea of living for eternity’](eb6c935d-1d37-42d3-ba47-ed73b3e330dd.md) · *ft*
+- [Damian and Freya Aspinall’s wild ambitions](90a0c901-737a-4820-b628-c45898e96f04.md) · *ft*
+- [HTSI editor’s letter: how to give it this winter](e3f94e70-fc92-48e2-905a-d96e65ed806b.md) · *ft*
+- [Overheard in the Newsroom: Bad COP, good COP?](e99f5156-b506-4906-b336-110518f6e69c.md) · *ft*
 - [Sultan al-Jaber, the hard-charging oil head trying to broker COP28 consensus](21743844-fbe9-40b9-adbf-8ef62d408aec.md) · *markets*
+- [US market distortions put spotlight back on 30-year mortgage debate](be3f8d74-c4b4-4a3b-b5a8-123b72826a81.md) · *ft*
 - [Jancis Robinson picks the best red wines for Christmas](fccdf9d3-5e37-4171-9b25-2af6089b9d7a.md) · *ft*
+- [The culture wars dividing America’s most liberal church](ec58bccb-668b-445f-ba7c-824297eb885d.md) · *ft*
+- [Bring back grape scissors](1e1342ea-97ae-4816-aa6f-3b7158f72df2.md) · *ft*
+- [From an Egyptian oasis to a yurt in Tromsø: travel writers’ discoveries of 2023](63ad1d0e-0847-47cc-aa05-8ecfa4c04e2e.md) · *ft*
+- [A once-in-a-generation opportunity to get early years education right](e695511b-6f03-48e2-8e25-033871647e6d.md) · *ft*
+- [China’s deflation worsens as economic pressures mount](95333abb-e858-49bf-84c7-6cf6cee9c503.md) · *ft*
+- [The Premier League’s £6.7bn payday](15c61f1c-2909-42fc-a8a5-a99ae794f4d8.md) · *ft*
 - [Support for Europe’s left wanes as fresh faces in Italy and Greece struggle to turn the tide](83c3b59f-e1d6-4cad-aecc-e8e9994fde67.md) · *ft*
+- [UBS hit with $400mn of Credit Suisse-linked property costs](b6b58720-e6d4-4e17-a6eb-239ecd57b77b.md) · *ft*
+- [European officials warn of higher terror risk over holiday season](4f0bcc28-de9c-45f7-91fc-a0ab6ce09838.md) · *ft*
 - [PwC UK imposes restrictions on business-class travel](73639dc9-6f4f-4a73-833f-a4bb57c57e4c.md) · *ft*
+- [Ocado to ramp up use of robotic arms to speed-pack shopping](9e1cf927-55f7-42df-b420-c26abaa326b0.md) · *technology*
 - [Rise in Chinese steel output drives sharp rally in iron ore](b47c78f6-f618-4af6-9a51-ec4869ddc67a.md) · *markets*
+- [Javier Milei faces briefest of honeymoons as he assumes Argentine presidency](d996c6a9-b494-404c-a86e-7597bca9fd3b.md) · *ft*
 - [Can Rishi Sunak avoid becoming a victim of the Tory civil war?](9fbdafba-c1d1-4572-82aa-f05ef585a398.md) · *ft*
+- [Military briefing: the battle for Khan Younis](9ec442b5-1197-4a79-93d3-5a30b41ea036.md) · *ft*
+- [Chanel braces for ‘tougher’ year ahead, fashion chief warns](aa911be8-94ea-48e6-96f9-8ad08e6a7b33.md) · *ft*
+- [Saudi Arabia piles pressure on UAE to shift COP28 focus away from oil and gas](3f4cd713-9875-4c7d-9986-81453bf33206.md) · *markets*
+- [Priced apart: the human cost of Britain’s family visa reforms](cfdcc5e9-e649-461e-b546-34aa00a4776e.md) · *ft*
 - [COP28 provides rare chance for human rights protests in UAE](b5fe24ab-f868-4f30-bc28-dc5a6c3e92b4.md) · *ft*
+- [US bypasses Congress to approve sale of tank shells to Israel](e7780881-8cde-4262-8a27-50433cc18114.md) · *ft*
+- [Israel warns it can ‘no longer accept’ Hizbollah on its border](4d30b0fb-db32-4c22-8ebb-e979520753f9.md) · *ft*
 - [Elizabeth Magill resigns as Penn president after antisemitism backlash](4ed20c5a-768f-4693-8034-90e7b6ca536d.md) · *ft*
 - [Shohei Ohtani signs record $700mn baseball contract with Los Angeles Dodgers](0ec9dd2d-48ce-48fc-be2e-8cea9b4513f7.md) · *ft*

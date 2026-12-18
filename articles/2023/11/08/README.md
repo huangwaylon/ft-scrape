@@ -1,6 +1,6 @@
 # 2023-11-08
 
-167 articles · [November 2023](../README.md)
+170 articles · [November 2023](../README.md)
 
 - [Charles III announces his government's plans](f3489cfa-d0cf-448f-b436-d5e873373ab3.md) · *ft*
 - [Correction: Vivendi](7ef5df8d-32df-4643-84d5-7dc5b8cf4c1b.md) · *ft*
@@ -115,6 +115,7 @@
 - [Ex-top UK civil servant urged Boris Johnson to sack Matt Hancock, Covid inquiry hears](0d5be5a7-d531-494e-b0cb-9805cbc6b79f.md) · *ft*
 - [The coming wave of business bankruptcies](4fcf174e-deb6-48b0-aff7-f155a0aeb385.md) · *ft-view*
 - [Can things get worse for banks?](f4adeb80-28cb-4428-a26e-5608466c6359.md) · *alphaville*
+- [Michael Gove asks Treasury for £50mn to counter radical ideologies in UK](c8b798a8-b4c7-4200-af95-c71ace680416.md) · *ft*
 - [HMRC faces rising demand as more savers are forced into tax net](e008e5de-1a0a-4347-8b09-fb173d9564a1.md) · *ft*
 - [Republican 2024 rivals tear into an absent Donald Trump in Miami debate](ba8ac442-f734-470b-9996-73aa43887b62.md) · *ft*
 - [Airbus criticises Berlin’s export ban on fighter jets to Saudi Arabia](5521ada1-6bed-457a-9706-5f919524ce9e.md) · *ft*
@@ -157,6 +158,7 @@
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](b62f0517-f35e-465d-b9de-406f1427a670.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](bf25f7fa-0548-4724-b451-7d7359503fd4.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](c82b3e75-67f2-44af-8cd9-32bf3c30bd0e.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](c928e097-9bc5-4caa-bba0-8bc894405210.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](c9ff03c2-3d27-4dc4-9bbb-b5a737983722.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](ccb5e2f8-0a22-44d4-973c-e77af0972586.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](cdcc69c0-bea2-4d84-8245-9e3abb19cece.md) · *ft*
@@ -167,5 +169,6 @@
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](e7395ff6-df7f-43ed-b837-544806d8ddd9.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](f08c9a3e-0be1-49bd-8954-d645c37dcc5e.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](f15d05d8-58a4-47e2-a9c4-290bfdec40ed.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](f3cc587b-4e51-4c3b-8e33-2b45fd7b0ee1.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](fe1f35d2-9e67-40dd-a01f-e5a309cdd22c.md) · *ft*
 - [Israel says spy agency Mossad helped foil terror plot in Brazil](628a337b-a4e4-462c-91b6-ae8ef11a5e2a.md) · *ft*

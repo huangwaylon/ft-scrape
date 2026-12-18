@@ -1,6 +1,6 @@
 # 2023-11-20
 
-130 articles · [November 2023](../README.md)
+153 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,579](c1035454-e301-407d-b624-9d77ceedee8e.md) · *ft*
 - [Correction: Marex](fd0f593f-df26-467c-9014-2e22000a1f16.md) · *ft*
@@ -22,10 +22,14 @@
 - [Europe needs a new framework for Turkey](a7d0d60e-fcea-4c9a-a3d6-2b62794642db.md) · *ft*
 - [Jeremy Hunt plans Isa shake-up to drive share ownership](0c825c54-13eb-4a95-a559-efc619849f09.md) · *ft*
 - [A Brit Isa won’t reconnect the market to the masses](f2033048-fe01-4e70-aa42-c1b258ffca59.md) · *markets* (equities)
+- [HTSI holiday special 2023](31cfb59d-7097-4026-b854-1c01757beeb6.md) · *ft*
 - [Best new thrillers — spies, plot twists and sky-high adventure](d574fb09-f201-4e9f-928c-d3080b0bf087.md) · *ft*
 - [Boat Story, BBC1 review — thriller awash in gimmicks and graphic violence](8103ddad-5192-4321-a5e2-3481e16fdbe5.md) · *ft*
+- [AT1 rush shows bank investors have short memories](f9e74d9c-d1c8-4426-9088-ff03c85e3d05.md) · *markets*
 - [Ardian: the European private equity powerhouse with a succession problem](482933e2-43a4-4d02-9a4f-f8b42f372638.md) · *markets*
 - [Can AI improve UK public sector productivity?](86a5c3d8-e980-42b0-a1a0-48c3a1306367.md) · *technology*
+- [EU poised to approve continued Palestinian development aid](f33b93cf-75f0-414c-99f1-fb19dbcda837.md) · *ft*
+- [EU and Mercosur trade bloc ramp up talks in bid to close deal in coming weeks](f3d47ad6-1b85-4395-8382-f444090da06e.md) · *ft*
 - [Lights Out podcast elevates sound design to high art — review](d441660d-302c-43e5-b49a-7567c0f41dfe.md) · *ft*
 - [Private equity’s new financial engineering brings risks](f2e6996f-b43f-4519-9eab-2869c75a5eef.md) · *markets*
 - [In maps: half of northern Gaza’s buildings wrecked by war](04c1f19e-53c3-42b5-9af8-a2f5a962a896.md) · *ft*
@@ -43,13 +47,16 @@
 - [Asset Management: Millennium’s succession dilemma](ba6aaf88-6546-4639-a850-881cbf2100f8.md) · *markets*
 - [Goldman’s US equity forecast for 2024](5b3caa0c-d45d-4c45-9b2e-d16496c0282d.md) · *alphaville* (markets, equities)
 - [Transcript: Milei elected president of Argentina](83e64402-b04b-4c24-b938-15e7ecc2a856.md) · *ft*
+- [OpenAI taps former Twitch chief Emmett Shear to succeed Sam Altman](391e035c-268e-44c1-ab1f-5b4edae430ee.md) · *technology*
 - [FTAV’s further reading](4a876718-ae2e-44c1-949e-1e936f961f83.md) · *alphaville*
 - [Anatomy of a slowdown](5c6bddb8-ea58-4218-bb45-7934d2de1514.md) · *unhedged* (markets)
+- [OpenAI: Sam Altman’s exit undermines company’s commercial potential](6794ea99-cc8b-41f7-a152-ca90b3c7b905.md) · *lex* (technology)
 - [Ashtead profits hit by Hollywood strikes and quieter hurricane season](6419e957-f637-405d-bcf3-2159ee468b53.md) · *ft*
 - [OpenAI board faces growing revolt over Sam Altman’s ousting](54e36c93-08e5-4a9e-bda6-af673c3e9bb5.md) · *technology*
 - [Arab foreign ministers press China to support end to Israel-Hamas fighting](10ecdadb-f684-45ee-b3ff-323ea49a2e47.md) · *ft*
 - [‘I’ve never seen anything like this’: how OpenAI’s dramatic weekend unfolded](fce218fb-6873-4891-8860-091ff8cf0389.md) · *technology*
 - [BT in talks to buy smartphone reseller musicMagpie](e5704958-8faa-452a-8c83-f73333f89440.md) · *ft*
+- [Will Tory income tax gambit do enough to change the narrative?](1872fabc-fd6d-4c4f-ae77-17f2f7ddfb36.md) · *ft*
 - [Volodymyr Zelenskyy fires head of Ukraine’s medical forces as US defence chiefs visit Kyiv](bb5bda25-491b-4548-b1a1-91242c82b5e6.md) · *ft*
 - [Bayer shares plunge after blood-thinning drug trial halted](86e6009a-a252-4a52-a4e4-930a50ef2d5a.md) · *ft*
 - [Zambia’s bondholders are ‘very disappointed’ and ‘deeply concerned’](83252adc-f83f-473e-892a-559f3258f3f2.md) · *alphaville* (markets)
@@ -58,8 +65,10 @@
 - [Argentina’s Milei faces enormous hurdles to govern](fc2a1b7d-885c-49d4-bdd7-fc2463df405b.md) · *ft*
 - [Israel, Oppenheimer and the laws of war](c87c3e60-fb06-4a00-a1f1-cdfca408905d.md) · *ft*
 - [Italian bonds rally after Moody’s credit rating reprieve](71b02e1b-64db-4ae6-9ece-cae3aa786b2f.md) · *markets*
+- [JPMorgan shifts climate goalposts](ec631d67-831e-4efe-b01a-8342eebb0f70.md) · *ft*
 - [NHS agrees new drug sales deal with global pharmaceutical groups](287a07f8-b725-4383-9ada-2bc3556b4646.md) · *ft*
 - [Ed Sheeran review — megastar busker gets a backing band for Royal Albert Hall show](a3093d80-8457-40fa-b15a-39c71192898d.md) · *ft*
+- [Argentina lurches from one folly to another](190e7ad3-c1b6-49d0-aff1-c7ed4e6ed0e0.md) · *ft*
 - [Plight of workless Hongkongers in the UK reveals a skills mismatch](ee2bd029-5182-48f4-9411-b832779a120e.md) · *ft*
 - [How to talk to an elderly relative about Altman, OpenAI and Microsoft](6dd292c0-a551-4609-8649-f6b69b20f846.md) · *alphaville* (technology)
 - [How AI could spur a crisis of meaning](6f46f80f-6305-4f4a-92c6-3fc3cfe469b3.md) · *ft*
@@ -68,6 +77,7 @@
 - [Geert Wilders set for political comeback in Dutch election](ccb20d6d-b804-4c6b-adc7-869c4ddbe880.md) · *ft*
 - [Descendants of runaway slave communities still struggle for equality in Brazil](955aa252-915f-4a20-b91f-d30d7ab9315f.md) · *ft*
 - [And the winner is . . .](84f1a202-a4df-4359-bd42-88ffc63e9a76.md) · *alphaville*
+- [Argentina/election: dollarising disrupter brings instability](0ee2ca7d-aa22-42fe-be27-0825e4d76f17.md) · *markets* (lex)
 - [Julius Baer: Benko hangover leaves bank in an Austrian bind](03dbf6e6-940e-41e7-bdb2-4b838de949c3.md) · *lex*
 - [Angélique Kidjo, Royal Albert Hall review — 40 years of music and activism celebrated](deb637e1-7e59-4145-87a5-1a493fc99b23.md) · *ft*
 - [Oil producers accused of stalling progress on plastics pollution treaty](8f10535d-25e3-4090-8ff7-cd51b51b5bfd.md) · *markets*
@@ -82,18 +92,23 @@
 - [Mars joins push into premium with Hotel Chocolat deal](4ef8449c-69c0-4078-80eb-a617ba5b0c98.md) · *ft*
 - [UK allocates £1bn in ‘levelling up’ funding](9eac0ae4-e00b-4030-b182-cfe08b6b50da.md) · *ft*
 - [Rishi Sunak says lower inflation has opened way to UK tax cuts](b875045e-595f-420a-9270-1b66e3167d85.md) · *ft*
+- [OpenAI’s turbulent weekend](d94c9e01-5468-4bc1-a1d4-14aa1807229b.md) · *ft-view* (technology)
 - [Global warming on track for up to 2.9C as greenhouse gases keep rising, UN says](9bbd39e8-eccc-4827-989d-0a2c3bfd934d.md) · *ft*
 - [Milei promises shock therapy for Argentina](9d533e5e-355c-433b-8738-b1dffc8bdfa3.md) · *ft*
 - [Black Friday: US retailers’ prospects look gloomy in a forgettable year](05e7555c-f15a-479a-b37d-02e410b6872c.md) · *markets* (equities, lex)
 - [German debt brake ruling could doom energy crisis fund, says Robert Habeck](bae0ad96-4f7e-4665-a2ab-fc403f9f32d2.md) · *ft*
+- [Italy’s mafia ‘maxi-trial’ sentences hundreds to jail](d8340c46-dfa5-447b-8eee-c4487545b34e.md) · *ft*
 - [Javier Milei prepares shock therapy to cure Argentina’s sickly economy](8fc3a4a5-a821-412c-8805-1fd018845ce6.md) · *ft*
 - [Javier Milei’s victory in Argentina cheered by investors](439ce7f6-2e14-4ff3-a457-66bdec074e15.md) · *markets*
 - [China struggles to spend its way out of economic crisis](1dfcdec4-b0fa-4569-a70c-387172a3c241.md) · *markets*
 - [The Fed’s balance sheet isn’t so boring after all](09a77c41-169c-4b3d-898d-041045d1dbde.md) · *alphaville*
+- [Binance faces $4bn settlement to halt US criminal investigation](14905b87-9f9a-4f69-9b3c-1a721c588e83.md) · *markets*
 - [BoE signals rates must stay high in spite of fall in inflation](416f483f-9753-42c4-84bc-c1ad9e59d152.md) · *ft*
+- [FirstFT: OpenAI’s future hangs in the balance](7a7a18a5-1fed-40a0-afbe-42507c01bb18.md) · *ft*
 - [AI ‘hit squad’ set up to cut size of UK civil service and boost productivity](a959cd2b-eb1e-4289-92d6-81a7bf6a0bcf.md) · *technology*
 - [Correction: US voters](11984f8c-3887-4099-9c69-77338f43d0d2.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](0087e8ba-1b6d-4fda-9121-361c6108f83d.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](0113b3c8-e843-45a7-bf73-7181cec49f01.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](059d9041-3cf0-4a6c-81cf-9e1a219ad78a.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](07697ce9-5755-4f9c-a412-09f128547586.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](0b403266-8de7-45ff-b196-f067132e5a38.md) · *ft*
@@ -105,10 +120,13 @@
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](23ef6975-39d5-4b93-908d-870234227a41.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](23f62753-c4dc-46fb-8e2a-8cabc854ffef.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](2e33fbee-63f5-4f7b-8e65-1af0debc0f4f.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](2fa3f49f-bd2d-4623-b17e-38ba006ab6fc.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](335b0567-6ea5-4c91-82a5-8f56828b5053.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](377bb18b-f481-4250-80da-2fd4609723e5.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](3a20b042-6f4d-4386-8a31-e91f930c8776.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](42991e19-8c48-4e5e-8e6d-781c1da4b036.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](42d516c1-b839-4880-b940-1f12616c1526.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](43af11fc-5a23-4fc0-998e-5b02a4f12f85.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](467d9afe-92bb-40a7-8a65-2163f710ae21.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](4fbc3d83-161c-4156-8ba9-a58ccc3d141b.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](55a0b729-4b60-4877-a71d-30a982840ef1.md) · *ft*
@@ -116,10 +134,13 @@
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](5fbbf427-5ce9-4166-93a7-fa62e867b7b9.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](7d5a080f-6c9f-425b-bce9-228780ec68a6.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](80a909a2-00c5-42b9-b9e2-773abe8d3098.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](844e6e42-85b5-421d-9a88-2c58d715f4fa.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](88a38ea4-2824-4f9d-a80f-b4b7dc8b17bf.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](9217775d-1395-435c-b11b-b97741c14f0c.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](9b9f6c1f-d05a-40c1-9f44-62ad12808563.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](9fcbc8cf-c9da-42aa-b3a4-5cade3519050.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](a2109716-6393-4f0c-bdb0-4e5b0eafef55.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](a64b0d17-0bc9-48c4-82c0-9b7cfb63325d.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](b55e6dbc-5f47-4371-b7e2-83abf6306ac3.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](b9c19968-2e56-4082-bf36-b090a27778bb.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](bc25e25d-31fd-4cb6-bc03-8cca799cc55e.md) · *ft*
@@ -129,6 +150,8 @@
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](da103c4b-9561-42ae-b67a-abe977e06897.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](dccd79b3-d30c-4cd6-bdc3-c65873cfd8d2.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](dee1b301-c759-473e-a984-26efc9681864.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](e91a606c-e2cd-437c-9b05-205b80e96561.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](f54b0776-98d4-4eb2-b877-1b4bc7118389.md) · *ft*
 - [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](f943af39-cef6-4ea3-9743-f3cdd664474d.md) · *ft*
+- [News updates from November 21: Binance chief resigns after US guilty plea, Open AI directors in talks with Sam Altman to rejoin board](fe0421fd-463a-43a6-8283-780093723c94.md) · *ft*
 - [Jeremy Hunt hints at cuts in inheritance tax in forthcoming Autumn Statement](c3352b4a-521f-4173-bfb8-4a10c4ddd725.md) · *ft*

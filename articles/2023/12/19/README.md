@@ -1,30 +1,85 @@
 # 2023-12-19
 
-26 articles · [December 2023](../README.md)
+81 articles · [December 2023](../README.md)
 
+- [FT Crossword: Number 17,604](67bfb245-3df1-4353-9988-9aa4daaa2df4.md) · *ft*
 - [In a disorderly decade, Asia will play a standout role for investors](dc516fef-9538-4e56-ba99-df1faeacc8f1.md) · *markets*
+- [English councils warn funding offer will bring tax rises and service cuts](b4d96cb3-c5e6-4f45-b51a-1370c48a22c0.md) · *ft*
+- [Prince Harry wins hacking case against Daily Mirror](688f38c7-55d0-454d-8dba-cc4407d52698.md) · *ft*
+- [Letter: Credit Africans for their role in carbon markets](c6079293-b596-45b5-9478-0b272fb181f4.md) · *ft*
+- [Letter: Religion also creates and sustains social capital](9465fe67-208a-4373-b8b4-ba0825ad02d9.md) · *ft*
+- [Letter: Gibraltar’s relevance to the Catalan question — discuss](66a90401-eba3-471f-8556-693165062c1d.md) · *ft*
 - [Letter: Americans view compassion with different lens](b5cae98b-dc6a-4df3-8074-b2730fc080d1.md) · *ft*
 - [BNPL: Christmas boom will not save investors from paying later](ef097b70-6071-4c17-85e4-cd6afadc88bd.md) · *markets* (lex)
 - [Activist Cevian places €1.2bn bet on UBS](184bbd65-be17-4169-a67b-64355699789d.md) · *ft*
+- [EBRD to double lending to Ukraine after agreeing €4bn capital increase](aaa730a1-f90e-405b-a6bb-b3aeded699c8.md) · *markets*
+- [Fear and anger stalk Israeli communities on Gaza frontier](d7997655-25ca-445b-a4f9-6e4d27b8ce22.md) · *ft*
 - [Maxim’s revisited](d350ce16-5e6f-4fcb-a402-ffef6e0c2e42.md) · *ft*
+- [Gen Z loves full-face make-up](c2560e63-b7ed-4d37-b24c-a313c4a314bc.md) · *ft*
 - [FT Person of the Year: Lars Fruergaard Jørgensen of Novo Nordisk](d4d289a7-e1a5-4848-8e7e-b592f7018722.md) · *ft*
+- [Accenture chief says most companies not ready for AI rollout](5d280f04-4aac-4295-8fb1-8571fab71046.md) · *technology*
 - [FT readers: your favourite places to eat and drink in Milan](183cd8ce-6c2b-4c5e-a7fa-b55480ce4220.md) · *ft*
+- [US Steel gets a new owner](efb5d5df-4f07-49b5-8365-0423db841d3a.md) · *ft*
+- [Best of Money Clinic: Four ways to beat the market](37cff4e5-1248-40bb-961b-b3f1df5c7d60.md) · *ft*
 - [Transcript: US Steel gets a new owner](9b7d19fe-18cc-4350-9025-b471eb76cb88.md) · *ft*
+- [Why EU countries are not on track to meet their 2030 climate target](3efe3b9a-9fd7-4a79-862a-5729de53e66a.md) · *ft*
 - [Best of Further Reading 2023: FT staff pick their favourite non-FT articles of the year](796d8a45-2dd9-4430-820e-69c878c24406.md) · *alphaville* (martin-wolf)
+- [Norway’s Equinor and German state energy group sign €50bn long-term gas deal](5de80f1c-6b47-407b-bef4-2bb2983c4659.md) · *markets*
+- [Swiss financial regulator calls for tougher powers after Credit Suisse collapse](d1e1d9ab-6b81-4f24-b276-8da2badd5617.md) · *markets*
 - [Container ships abandon Red Sea as allies scramble to fend off attacks](e5fd639b-2c5f-4895-bbfa-35db5535259b.md) · *markets*
+- [Mary, Queen of Scots, Oper Leipzig review — medieval monarch gets steampunk makeover](c343d9a9-0de7-41a6-a562-34815dc9d472.md) · *ft*
+- [Orlando le Fleming and Romantic Funk, London review — fusion jazz in impressive new venue](aba6c344-49c8-40f9-9959-c74f3fd56a40.md) · *ft*
+- [Inside the rich visual world of Hayao Miyazaki and Studio Ghibli](70ba88a7-e687-47a0-8653-a8ff54b6f588.md) · *ft*
 - [Ageing computers pose obstacle on the UK’s path to decarbonisation](9973f3eb-9139-4e13-ab8d-8d1eb11c8112.md) · *ft*
 - [Central banks struggle with changing facts](0baed689-c2c5-43bd-ab17-41f14db74f7f.md) · *ft*
 - [Foxconn: satellites are a smart hedging strategy](fcc08e96-13a5-4c5f-af91-26182ee51c53.md) · *lex*
 - [UK move to curb benefit fraud triggers privacy concerns](31f548bb-e0d6-4167-9c09-ce4f4d590386.md) · *ft*
+- [Berlin to rerun parts of federal election after chaos-hit vote](f59ed1d4-1140-46f7-9acd-56f7cac142b4.md) · *ft*
+- [An-My Lê, MoMA review — compelling photographs of war, teen life and an America riven by fear](d63d6f2c-67c4-404d-84c0-394d78503e54.md) · *ft*
 - [The SEC pushed through Treasury clearing reform . . . so what now?](bf1cb0bc-fec4-466f-b432-d76b13fa7930.md) · *alphaville* (markets)
 - [Signa puts Chrysler Building up for sale in urgent effort to raise cash](18251244-e315-4c7e-805b-43f71328ac4e.md) · *ft*
 - [UBS/Cevian: Swiss wealth manager needs to aim sky high](139df0b8-9890-4bc0-a614-bbe681cfaf6d.md) · *lex*
+- [Lost and Found, Aviva Studios review — simple, sentimental story of a boy and his penguin](b6a2ede2-44e4-4530-9515-081566e69046.md) · *ft*
 - [Rishi Sunak rapped over claim that UK debt is falling](db9ad27a-3e0f-4223-9c56-644a7334db5d.md) · *ft*
+- [Dialling up the story](70df26f1-65ba-49b7-876c-b517149e17a9.md) · *ft*
 - [Hipgnosis: debt pressure and asset sales will proceed along parallel lines](a03654ce-5a04-4c05-af13-68e2393192c2.md) · *lex*
+- [Leading porn sites caught by new EU law to police online content](c44d9c06-a868-4516-8124-43d7e1ec5a54.md) · *technology*
 - [White House warns against Republican efforts to gut ‘tremendous’ IRA](cc0be27d-fdeb-4841-8502-1df2637409e9.md) · *ft*
 - [Poor countries’ debt problems are keeping too many in destitution](395f178d-50b4-454a-b971-72116919aa4c.md) · *martin-wolf*
+- [The UK’s harsh new rules on family visas](3e84c236-d1bf-4054-aa08-e657e5d3db9b.md) · *ft-view*
 - [Scotland announces new 45% income tax band for high earners](175f810f-d497-426c-96ce-ee26c49b0a98.md) · *ft*
+- [Shippers warn of supply disruptions as US responds to migrant surge from Mexico](bd099031-3d41-4c31-8a31-49f80611ef3e.md) · *ft*
+- [Raiffeisen and Deripaska skirt Russia sanctions with €1.5bn deal](a9f5045a-6856-4b2e-9fda-e6c96bf49e04.md) · *ft*
+- [FirstFT: Narendra Modi addresses US assassination claims](ef8ccf01-7c82-4fdd-87bc-da1c69ffbf59.md) · *martin-wolf*
+- [Sunak faces another difficult parliamentary by-election](8726c8db-cffa-417c-ac41-42a289733300.md) · *ft*
+- [UK financial regulator says listing rules overhaul could lead to more failures](92954f4e-7b02-4b19-bd5c-8c5214fca9d5.md) · *markets* (equities)
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](0369ba5f-f34d-46f8-ac27-ee18fe7dbedb.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](17663a42-2e21-4d7f-a79f-132cf983e075.md) · *ft*
 - [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](2d6a4550-f4f6-4d8f-94fa-367d6e075552.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](3240f981-7c3e-4566-b1f1-e694eff3558d.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](4113d5ae-0624-4681-9b08-b78f0464cad9.md) · *ft*
 - [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](4d2f578a-0316-4519-a038-8eddd56e0251.md) · *ft*
 - [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](4e3640d6-863c-4068-8cdc-8037cb7b2069.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](549a1c9a-e6e5-4586-93fb-6295bc95a75e.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](5806becc-16e7-47e2-a5b8-52145fd94aae.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](5a353a76-5362-4437-b8c6-be92a1b67f1b.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](5ad5925f-e84e-4c13-ab12-4df3992939f2.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](5d687363-19da-4902-9255-6fe2dd5923b9.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](63511f69-ad19-4cf9-9800-6956b03948d3.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](6748c74a-bbbe-4940-99ca-7e7e76fa17d9.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](6b4b9269-3143-4bf7-91fd-a683b16174f3.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](70642db9-314a-4b0c-874f-ad25d8b59a66.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](76a25a7e-55c1-4033-976d-00f66127797c.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](77ce50a3-3818-4237-bfa0-8faf8e61ad16.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](7a78fc02-0791-418a-8dc7-1e6eec33f000.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](7ce88aee-010f-4305-9a0c-a5649f77d112.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](7f9cb5c6-9942-45ad-83c4-92d854896b1c.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](9934c5d4-4e66-445b-98f2-450796c6b95a.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](a50cc7c9-c590-4e79-a7d7-1ebd37a5565a.md) · *ft*
 - [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](ac087e05-4341-4ff3-86e4-aac8a849d5f4.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](b7d51e1a-c823-4592-9fa8-179977429e28.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](cc193349-22d4-4a5e-91fd-919d5bad0fb2.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](cfb57a96-8312-475f-b4a2-133889fc443f.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](d7e5f6bb-09ab-4bb5-9061-0b28111bf682.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](e70b47ba-7576-4fa5-9b5b-5977ca9647c5.md) · *ft*
+- [News updates from December 20: S&P 500 falls the most in three months, Toshiba delists and enters private hands](f766dd6c-9a46-461b-8c89-6806f2ceb76b.md) · *ft*

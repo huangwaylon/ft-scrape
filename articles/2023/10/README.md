@@ -1,15 +1,15 @@
 # October 2023
 
-4653 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
+4670 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2023-10-31](31/) | 163 |
-| [2023-10-30](30/) | 184 |
-| [2023-10-29](29/) | 93 |
+| [2023-10-30](30/) | 192 |
+| [2023-10-29](29/) | 96 |
 | [2023-10-28](28/) | 68 |
 | [2023-10-27](27/) | 127 |
-| [2023-10-26](26/) | 225 |
+| [2023-10-26](26/) | 231 |
 | [2023-10-25](25/) | 177 |
 | [2023-10-24](24/) | 111 |
 | [2023-10-23](23/) | 195 |
@@ -36,6 +36,6 @@
 | [2023-10-02](02/) | 153 |
 | [2023-10-01](01/) | 99 |
 
-**By section** (an article can be in several): (none) 3738 · markets 513 · technology 216 · lex 119 · alphaville 114 · equities 87 · martin-wolf 35 · ft-view 27 · unhedged 22 · gillian-tett 12
+**By section** (an article can be in several): (none) 3753 · markets 513 · technology 218 · lex 119 · alphaville 114 · equities 87 · martin-wolf 35 · ft-view 27 · unhedged 22 · gillian-tett 12
 
-**By source**: sweep 4597 · listing 56
+**By source**: sweep 4614 · listing 56

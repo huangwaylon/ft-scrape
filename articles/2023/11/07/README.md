@@ -1,6 +1,6 @@
 # 2023-11-07
 
-166 articles · [November 2023](../README.md)
+170 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,568](cd2c72aa-88ee-46e9-b694-56100e3839ca.md) · *ft*
 - [Letter: Don’t judge ESG through the invest­ment lens](1350ffd0-4d55-49f9-8921-a63caf214c16.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Describ­ing Bank­man-Fried](443a668e-ac96-471d-8b52-5dfa6cbf9ad2.md) · *ft*
 - [PwC to cut up to 600 UK jobs as attrition rate plunges](cc77a4cc-389f-4cb4-9b35-9cc1b60c6035.md) · *ft*
 - [The global constraints to Chinese growth](4075ac49-f3b6-42a0-88c4-168292048feb.md) · *ft*
+- [UK retail spending growth drops in run-up to Christmas](a278bc52-2a7e-49ae-aef7-7f73f425a241.md) · *ft*
 - [‘It’s called politics’: Donald Trump puts on a combative show in court testimony](19dad3e9-5255-4b1a-b14a-5585e417f535.md) · *ft*
 - [Suella Braverman accuses homeless of living in streets due to ‘lifestyle choices’](9153f253-5fd9-43df-b1b9-31b71fd14724.md) · *ft*
 - [Falling pork prices threaten to push China back into deflation](058df2fe-ae7a-4be8-93c6-ca9cb46d3184.md) · *markets*
@@ -68,7 +69,9 @@
 - [UK grocery inflation falls to single digits for first time in 16 months, data shows](9e750582-ef88-4f78-83e9-e32a235ce31e.md) · *ft*
 - [Saudi Aramco profits exceed expectations on back of buoyed oil price](afb21403-b680-488d-90bb-f2ae37c06bc0.md) · *markets*
 - [Revenue at Primark owner ABF boosted by inflation-driven higher prices](bf15cdea-9379-4c03-9536-a9ae3d057676.md) · *ft*
+- [King’s Speech begins countdown to next UK general election](9c743fb7-4a6d-4442-8f1e-6c2cfa5b6b34.md) · *ft*
 - [Olaf Scholz hails Germany’s ‘historic’ clampdown on illegal immigration](8e0a26c3-db37-4386-be49-de65830225b7.md) · *ft*
+- [King’s Speech: a guide to the UK’s new legislative programme](95b9ccd3-d38b-4ea9-8fd8-42da60819cbc.md) · *ft*
 - [‘We compete with everybody’: French AI start-up Mistral takes on Silicon Valley](387eeeab-1f95-4e3b-9217-6f69aeeb5399.md) · *technology*
 - [Should we believe what central bankers are saying?](7be22db9-b5cb-4655-bef8-95a07b42bdd6.md) · *martin-wolf*
 - [Global families urged to watch out for local risks](8e91b1bd-2b97-47b6-90ca-b9e24a894b37.md) · *ft*
@@ -144,6 +147,7 @@
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](8ae497c3-01d4-4338-90af-2d78ab56e627.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](911c29e9-2c58-4e51-ab6f-16e6bf31a655.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](9623b1c3-d957-4ebe-8115-5cadc4486b64.md) · *ft*
+- [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](980f1ffd-ff5f-46c2-8b22-0a11345665ab.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](9be04d1d-f41d-4aba-b79b-17370d89863c.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](9ceb9c2f-8c06-460d-b8f6-7384880b4c9d.md) · *ft*
 - [News updates from November 8: Iger pledges another $2bn in Disney cost cuts, Draghi delivers downbeat EU forecast](9f4e4011-277d-495f-b596-d11cf83b594e.md) · *ft*

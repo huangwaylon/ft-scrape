@@ -1,0 +1,44 @@
+# 2024-01-04
+
+40 articles · [January 2024](../README.md)
+
+- [Letter: China will never match the US for one simple reason](0d170349-9996-4ca1-95a0-cbbb0e43d197.md) · *ft*
+- [Letter: Zweig’s ‘The World of Yesterday’ is so today!](3894310e-1000-48ac-a035-1b10fe7bfd1f.md) · *ft*
+- [Unsealed documents shed light on Jeffrey Epstein’s lurid world](0640e1a1-c9d3-45b0-b38f-09ab944a1d52.md) · *ft*
+- [Japan’s natural disaster preparedness has a corporate price](0a3b0fb6-49fb-4c5b-8eea-c986a62f4cab.md) · *ft*
+- [New UK border checks are ‘disaster waiting to happen’, warns flower industry](8c2447fd-9aba-440f-8049-a571888bf16b.md) · *ft*
+- [Convertible bonds are so hot right now](6aa7c9bb-8c32-4f1c-8443-8b0ea413a705.md) · *markets*
+- [The future of Europe](11d89362-a4a5-4d1a-8720-035e48570fa1.md) · *ft*
+- [Dire shortage of accountants prompts calls for shake-up](4f881a21-a3c2-46ed-a038-fbf4a797e823.md) · *ft*
+- [Rome seeks to boost sale of electric cars ‘made in Italy’](72343865-d665-4803-8a3d-90b840b45684.md) · *ft*
+- [Polish truckers defy Donald Tusk on Ukraine border blockade](7887988a-e692-439e-821f-9c331448a761.md) · *ft*
+- [Arctic Wolf bides its time on IPO](8b88f0bb-29a7-40c0-b6d6-787d7f58b629.md) · *markets* (technology)
+- [Boost from Red Sea disruption will only carry shipping lines so far](49a6046b-824f-4ab9-b410-54428942686e.md) · *lex*
+- [Back to business — an Amy Hwang cartoon](7c1fc183-9c09-41a0-87d4-ccd17bd747a5.md) · *ft*
+- [Japan flight crash transcripts show coastguard plane was not cleared for take-off](21cec1ec-4c3c-4f4a-a2ce-e0061e9cd733.md) · *ft*
+- [FTAV’s further reading](5fdd4e03-1a28-48c9-bc9d-51be5773fae4.md) · *alphaville*
+- [Climate change should be tackled by the state, not central banks](26c2d532-d6c4-4ef4-a6d9-728640a110ae.md) · *ft*
+- [Next boss warns of stock delays as Red Sea disruption takes toll](84fcdd95-0849-48e6-9cb9-4f0ab89f1c19.md) · *ft*
+- [China’s services sector picks up pace on optimism for economic recovery](0db47d4b-8025-4651-8963-e6c8d01befd6.md) · *ft*
+- [March of the mayors](4343118a-fa37-451c-876e-062fd54283cd.md) · *ft*
+- [Five trends that will dominate the energy sector this year](1af195c8-badb-4132-acc9-3ca5a38fc16e.md) · *markets*
+- [Japan Airlines counts the cost of Tokyo crash](5bdbfe41-a85d-42e6-8649-7ba37f3fda98.md) · *lex*
+- [Scala!!! film review — entertaining ode to London’s lost utopia of cinema-going](6cb2c419-cf46-4207-a4bd-7f330cfe4c97.md) · *ft*
+- [The blossoming of teamLab’s digital art installations](50357649-1503-446c-905e-852d1d1c2f1f.md) · *technology*
+- [Mobileye shares plunge on profit warning](0dca91eb-7a78-49eb-ae63-3b427e5104fa.md) · *technology*
+- [Offshore wind should recover from its annus horribilis](5f17fc3f-d380-4479-8e9c-33546e3f85c5.md) · *markets* (lex)
+- [UK childcare providers warn they will have to limit access to new ‘free’ hours](1afe7633-ee40-4ed8-9526-7f224a1d68bf.md) · *ft*
+- [Hot uranium threatens a meltdown for Western energy security](7364ddc4-1621-4906-b9e8-de5dcc5f3d8b.md) · *alphaville* (markets)
+- [It’s time to start using cash incentives to boost vaccine take-up](5acb85b9-7115-4274-9c8d-07f7e409d49d.md) · *ft*
+- [China spent millions at Trump properties while he was president](15673a34-0863-4426-8d58-ebf60b947354.md) · *ft*
+- [The greatest footballers are masters of space](1204ff88-c44a-4a0f-956b-e8418abbb8fa.md) · *ft*
+- [The Body, a photography special](254919d1-6c49-4bfd-aae4-c7aa6856f3ab.md) · *ft*
+- [You Dreamed of Empires — a colonial encounter reimagined](96764e1f-b89c-43c1-a0a0-d9f6b58685f9.md) · *ft*
+- [Tui board recommends delisting from London Stock Exchange](22956709-98d8-464f-835b-0fd3695157bb.md) · *markets* (equities)
+- [Isis claims responsibility for deadly blasts in Iran](8aaabbc9-7b54-4070-8acc-ba9d75dcfcf1.md) · *ft*
+- [JD Sports wrongfooted as trainer market weakens](31314602-e2c6-408b-9696-0b2b79d40951.md) · *ft*
+- [Citigroup plans launch of China-based investment bank](994e592c-adcc-4c6b-b45a-18056cb548c0.md) · *ft*
+- [Cool markets, hot takes](160bb48b-b939-467c-8c46-50207246ca8c.md) · *ft*
+- [Boss of top gold producer dismissed over $5.9mn ‘irregular payment’](ede4ad77-4118-4055-954c-649be23313a7.md) · *markets*
+- [Transcript: Cool markets, hot takes](a8202cb6-2291-4b4d-b892-8f5ba37ce068.md) · *ft*
+- [FirstFT: Citi pushes into China](752e0c33-04ce-475d-8d17-30abc8d98177.md) · *ft*

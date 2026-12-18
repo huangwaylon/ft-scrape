@@ -1,6 +1,6 @@
 # 2023-11-22
 
-212 articles · [November 2023](../README.md)
+220 articles · [November 2023](../README.md)
 
 - [Hong Kong food tech start-up challenges Japanese bento market](1d797962-f71b-4705-97b4-f5ee74aea714.md) · *technology*
 - [Letter: Driverless cars in search of Edison lightbulb moment](1d8877d9-6f33-4af4-991d-ae9927ea508d.md) · *ft*
@@ -80,7 +80,10 @@
 - [Autumn Statement 2023: as it happened](71697bde-e896-4593-8a62-2c33de12b8a9.md) · *ft*
 - [Autumn Statement 2023: as it happened](7354bfb5-39b6-4171-8371-a3b599cff2b0.md) · *ft*
 - [Autumn Statement 2023: as it happened](75b988cc-dcd2-4daa-870c-2fc86e39c0a7.md) · *ft*
+- [Autumn Statement 2023: as it happened](7c9d5049-db3a-40aa-b0bb-360577a6c4f7.md) · *ft*
+- [Autumn Statement 2023: as it happened](8c602e79-4bdd-41d8-9e65-75143717a132.md) · *ft*
 - [Autumn Statement 2023: as it happened](8d795eab-17e2-44a0-8910-10846d865ece.md) · *ft*
+- [Autumn Statement 2023: as it happened](909d9151-86e9-4f68-9dc2-2e0649fc80ad.md) · *ft*
 - [Autumn Statement 2023: as it happened](96b2ef86-a28c-4722-8aa2-91ef0e4aeec3.md) · *ft*
 - [Autumn Statement 2023: as it happened](9a3a3f40-d6ad-4b52-aa9f-8eed90a26dfb.md) · *ft*
 - [Autumn Statement 2023: as it happened](9aac1197-2e42-46e3-936a-7da370e5f7f9.md) · *ft*
@@ -170,9 +173,11 @@
 - [AI and quantum research at centre of UK science and tech announcements](bdd127e4-0b6e-4047-b038-74c1324d8073.md) · *technology*
 - [UK must adopt strategic approach to woo foreign investment, says Harrington report](0375c4c9-011a-4db1-bf6a-64f214ab494e.md) · *ft*
 - [Jeremy Hunt’s fiscal fudge](2921fc13-ca19-43d7-bde3-61806c2f16ca.md) · *ft-view*
+- [German parliament cancels 2024 budget vote amid political crisis](8beb5548-c1c1-4c9b-969f-f63dd74abf2e.md) · *ft*
 - [UK’s biggest companies excluded from business rates freeze](449f3345-50bc-427f-a0ef-6ab7a542ef12.md) · *ft*
 - [UK chancellor Jeremy Hunt produces a highly political Autumn Statement](20096088-3c35-41b5-bfec-eadb83d51e6a.md) · *martin-wolf*
 - [Jeremy Hunt makes political ‘gamble’ with no new money for NHS England](deb48a26-1f01-4f28-b2e9-e8ea285a725c.md) · *ft*
+- [UBS chief Sergio Ermotti calls for tougher sanctions on negligent bankers](7caceb97-c7cf-40be-93ea-4b8ac9919bf7.md) · *markets*
 - [US telcos: distant cash flows from fibre are uncertain](d0c8550c-5741-4eb6-9a1e-468ed6b01551.md) · *lex*
 - [Hunt may be lucky but he has not solved the UK growth challenge](3f4f0e67-2825-492a-897d-0691fbb24a27.md) · *martin-wolf*
 - [National insurance cuts swamped by stealth tax rise, says fiscal watchdog](8e5b671d-67bf-4b08-9c10-ec47e54e45b9.md) · *ft*
@@ -203,8 +208,10 @@
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](a786547e-655a-4aa7-bb89-8e8dc80bb01c.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](a96ca5a6-b69e-40c7-ab2a-06f4221d606e.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](aedd822f-5df6-4544-957e-65e999d1cf6d.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](b2eb9344-599f-4c7e-b4df-4acf00c68197.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](b3d3ca05-8b47-4296-8d66-6da1d13e98ed.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](be0357de-7a48-449d-9e79-20662c4a14c2.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](bf0a822d-f3ec-466b-8623-4ce494f8a7fe.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](cbd4899f-05d6-49eb-b04c-da7f9082851b.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](d1707516-3a83-45a7-86d4-7b4a18317a2a.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](d3a3275c-7e17-418d-9fed-712416f18072.md) · *ft*
@@ -212,5 +219,6 @@
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](d7a5eaaf-499e-46e5-95d2-01103579dcaa.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](d9c27793-3eb3-4a6e-8568-0061d35b8484.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](dd3b8dc2-9248-40a3-8a29-0802d34cae39.md) · *ft*
+- [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](dfa03cf7-8f69-4704-bb6e-64ab267419ce.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](eb9ed744-096f-4baa-8242-0296f9a214ee.md) · *ft*
 - [News updates from November 23: Eurozone economy shows signs of bottoming out; Turkey lifts interest rates to 40%](f933f8f3-50b4-43f7-b0e6-7c872f7aac54.md) · *ft*

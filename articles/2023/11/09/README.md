@@ -1,6 +1,6 @@
 # 2023-11-09
 
-153 articles · [November 2023](../README.md)
+158 articles · [November 2023](../README.md)
 
 - [Correction: Aleen Tran](2262a395-2397-4f5b-91fa-363b9b8ba363.md) · *ft*
 - [Scientists concerned that 2023 will be hottest year](bb4e9daa-e299-463b-a5f2-ed81ee518168.md) · *ft*
@@ -62,11 +62,14 @@
 - [S4 Capital shares drop after falling revenues warning](1c013717-8dd7-4d3e-90d6-aad5b8e1480a.md) · *technology*
 - [Wizz Air cuts profit forecast as groundings threaten growth plans](3079bd17-c876-4bae-b633-7700ea4c840d.md) · *ft*
 - [Apple dealt blow at top EU court over €14.3bn tax bill in Ireland](db2e63a1-9972-444f-9ae3-70bec32b020b.md) · *technology*
+- [A love letter to cheap burgers](fb52fae3-eda6-46d4-b432-ea9912cc0d64.md) · *ft*
 - [Israel-Hamas war won’t tear the world economy apart](f6df512d-143e-4714-96bd-2b301ab8c8eb.md) · *ft*
 - [What George Orwell could teach us about Israel and Palestine](861e2c2a-141d-4487-9c08-8594a6be4f04.md) · *ft*
+- [In AI, focus on technocrats not terminators](f6e98413-95da-4824-afec-a716c9afcbfc.md) · *technology*
 - [Taylor Wimpey’s profit update suggests worst is over for housing sector](3a6484f2-452c-437c-88a3-009db326f8dd.md) · *ft*
 - [Pedro Sánchez set to retain power in Spain after amnesty deal with Catalan separatists](b3b3918d-402e-4e2c-bcfc-00150f6b396e.md) · *ft*
 - [UBS issues $3.5bn Dory bond](144ca5a9-112d-4b65-b921-d15ad8716395.md) · *alphaville* (markets)
+- [Five ways to fix the Isa regime](e4f383cd-3717-411b-a2f0-7e8f2f44e49a.md) · *ft*
 - [Can Jeremy Hunt deliver on his pension reforms?](ef5315d3-0ccc-4693-a0fa-ed7b1019df78.md) · *ft*
 - [SoftBank: Son has sold struggling group’s safety net](122887ac-ea94-43af-a061-0709ce3ee30b.md) · *lex* (technology)
 - [Nvidia develops AI chips for China in latest bid to avoid US restrictions](045878a7-a75a-47b9-bc7f-115ea1025c5b.md) · *technology*
@@ -78,6 +81,7 @@
 - [Henry Taylor, Whitney Museum review — portraits with punch](0639c441-8b69-4bd9-ba59-43bee333da1f.md) · *ft*
 - [Nervous start to New York auction season but Picasso sells for $121mn](9842e165-89f3-437b-aa35-8720a9b817d0.md) · *ft*
 - [UK government failing to track social care plans, spending watchdog finds](f95b2be7-9951-45f9-a438-91e5a3ebb1d5.md) · *ft*
+- [Justice charity uncovers evidence of racial bias in England’s magistrates’ courts](d6381688-d0d7-42c9-bfeb-8a6d02dc542a.md) · *ft*
 - [Price drops at UK petrol pumps not keeping pace with wholesale costs](39493f25-6081-4ff2-8953-6f1ed397a98b.md) · *markets*
 - [European parliament votes against tougher rules for petrol engine emissions](8f32eb00-3be1-41a2-909a-5344f9f3fc80.md) · *ft*
 - [ECB makes case for keeping balance sheet big](ce2bb90a-4a90-45c6-82d9-b746a8ed7660.md) · *markets*
@@ -150,6 +154,7 @@
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](b954d10b-d6cc-4bba-a876-c811aac3507e.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](bcbc29ad-168f-4367-8d67-8d817a9abdda.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](c46e6a79-464f-4457-b3ca-3e1e3c7dfd60.md) · *ft*
+- [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](d15d9fbb-1919-4f97-b37b-c315a0eda77f.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](d8456c7e-44fe-4172-946e-f4d2a6432a34.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](db6ad662-3a78-48dd-86d2-630e57f348c4.md) · *ft*
 - [News updates from November 11: Moody’s cuts US credit outlook cut to ‘negative’, Lagarde chucks hopes of early rate cuts](df7793ed-1265-48be-b010-e7af009fa5eb.md) · *ft*

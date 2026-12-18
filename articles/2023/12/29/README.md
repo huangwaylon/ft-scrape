@@ -1,5 +1,41 @@
 # 2023-12-29
 
-1 articles · [December 2023](../README.md)
+37 articles · [December 2023](../README.md)
 
+- [Blair government sought treaty to share Parthenon marbles with Greece](12f7947b-4c10-4859-8374-de40e0f6c7b3.md) · *ft*
+- [Inside Nio: Electric car group’s boss William Li and his fight for survival](6df9031b-4dca-405d-8165-6983de270e68.md) · *technology*
+- [Christmas endures](b24ecfb2-57f9-427d-bddc-d67d91f77dbe.md) · *ft*
+- [Culture Gabfest: the Beyhive swarms the box office](eb4c1058-f8b0-48b4-96cc-967b17abf54d.md) · *ft*
+- [Five stars for Jean-Efflam Bavouzet’s Haydn: Complete Piano Sonatas — a labour of love](0bd83297-215e-460c-9620-60fba46c3e47.md) · *ft*
+- [Are you paying attention? Try these hacks to stop distraction](8556dcff-becd-4db2-8b18-71b08841ca48.md) · *ft*
+- [Perfecting the prawn cocktail](c454a8ce-7fff-4c91-b75b-52aae7be307d.md) · *ft*
+- [What 2024 has in store for luxury](9ef8b2f6-1797-4dfd-81a6-c5eb01c3dbe8.md) · *ft*
+- [‘Liquid gold’ rush: Greece’s surging olive oil price lures exporters — and thieves](4eded34e-9abc-4ec6-bc93-e18712fcbe9f.md) · *markets*
+- [Merz holds the future of the German centre-right in his hands](cb500117-88cf-4cf7-9316-28837e3b3155.md) · *ft*
+- [US mutual fund industry pushes back on SEC pricing and liquidity plan](c37c7e22-eb25-4842-8d8d-a548b9776f6d.md) · *markets*
+- [Men Up, BBC1 review — Viagra drama rises to the occasion](07898e28-3441-42b1-9290-7c17f4acbd27.md) · *ft*
+- [The Furrow Collective: We Know By the Moon album review — spectral songs for winter](8c39140d-6623-44b0-8e7f-dd8dda099a6f.md) · *ft*
+- [Yoasobi: The Book 3 album review — frantic hits from Google’s most wanted](251c2654-4c6d-4795-999f-77e6b7177176.md) · *ft*
+- [Remembering London’s Scala cinema — the closest filmgoing ever got to clubbing](4b717b72-4d32-4bec-bcf9-97aab56301f9.md) · *ft*
+- [Keir Starmer takes aim at UK civil service ‘churn’](d06d2850-2075-4c38-8321-55d76e9444b1.md) · *ft*
+- [Brazil to launch regulated carbon market](0a7b017a-c54e-48e8-8c86-0654ed63979b.md) · *ft*
+- [Pomegranates: the story of a middle-class staple](3d797e67-1f4c-4524-97a3-93ad4118549a.md) · *ft*
+- [Russia blames Ukraine for deadly attack on border city](974158d4-4d75-4771-94e3-820fc403754d.md) · *technology*
+- [House museums #48: Lamb House](9c9cff58-c3fb-4db0-a782-696c5a6078a8.md) · *ft*
+- [Day by Michael Cunningham — ghosts of past and present](7e90f4d7-6f08-4782-bd12-01f826dac400.md) · *ft*
+- [Global stock markets record best year since 2019](c123ab88-9040-41d5-a43b-ac8f97b5d34a.md) · *markets* (equities)
+- [Spain’s PM appoints Carlos Cuerpo as economy minister](746c9527-a4f8-4ce7-982a-7fcde8981722.md) · *ft*
+- [Here are some leadership examples to inspire Zelenskyy in 2024](26ba8ca0-f5bc-419c-9556-ddbbf4e6c194.md) · *ft*
+- [Kristin Scott Thomas: ‘I suppose I’ve always been quite pro-conflict’](d41736ff-a66d-4eea-9216-f5a4aa0d3234.md) · *ft*
+- [Complaints to legal regulator over use of Slapps on the rise](c82f4212-08d0-4e08-8aa7-8a66963d1b45.md) · *ft*
 - [Blue sky ideas: mushroom tech may spawn a cleaner future](c457a4a7-a411-441b-9d45-f7f8f9552dd9.md) · *lex*
+- [Blue sky ideas: deep sea battery minerals attract growing sunk costs](3c382921-2c9c-4748-8872-a588cb4fa37a.md) · *markets* (lex)
+- [Beckhams more than double revenue at business empire](c22551eb-f297-485b-863d-241fd117e991.md) · *ft*
+- [Letter: The vinyl word — how the web ruined it for collectors](224a2508-6905-4ccb-ba59-3d52d546d6bf.md) · *ft*
+- [Letter: What Mark Twain said about property’s appeal](950ad0f9-744a-4538-9d78-b2a5c650e4c7.md) · *ft*
+- [Letter: Vienna’s housing model is part of the city’s success](e040fa23-4b61-48a0-93b7-2b76a9e7e0d6.md) · *ft*
+- [Letter: Last rites for zero-star reviews are premature](05d3cfa0-4cbd-42c8-9628-de7732888972.md) · *ft*
+- [S Africa accuses Israel of breaking international laws on genocide in Gaza](297e42d9-2f19-472e-b276-d8e4af48c3b0.md) · *ft*
+- [Effective altruism was the favoured creed of Sam Bankman-Fried. Can it survive his fall?](128f3a15-b048-4741-b3e0-61c9346c390b.md) · *ft*
+- [Was this the year of peak woke?](6ed60144-85d5-4f06-9f65-b85e8aa403ee.md) · *ft*
+- [Former chancellor Sajid Javid knighted in New Year honours](da3330b7-1f05-41da-ad31-177c07affbdd.md) · *gillian-tett*

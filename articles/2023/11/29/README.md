@@ -1,11 +1,18 @@
 # 2023-11-29
 
-123 articles · [November 2023](../README.md)
+171 articles · [November 2023](../README.md)
 
+- [Letter: Budget deficits alone don’t capture the full picture](8949b597-d9b1-45a3-88b7-83926c4ba6f2.md) · *martin-wolf*
 - [FT Crossword: Number 17,587](0ad9b6ee-60ed-430b-b720-d47d7e60f9ea.md) · *ft*
+- [Letter: Kant’s crooked timber of humanity comes to mind](aa32593f-6e12-4216-9e3e-5f2577676429.md) · *ft*
 - [Letter: LSE reforms — a ‘loathed proxy adviser’ speaks out](284d8588-8a57-4ad9-90e5-ab33386f2426.md) · *ft*
+- [Sunak faces revolt from right wing over net migration](774727aa-c18e-4a32-8c9a-7166f7183431.md) · *ft*
+- [Uber courts London’s black-cab drivers in push to expand services](9403bd43-74fc-4daf-9532-aa12b1457d97.md) · *technology*
 - [Letter: Is Kosovo a model for a post-con­flict Gaza?](53bffa24-da6e-4019-a6dc-2c1a340df5fb.md) · *ft*
 - [Letter: Lack of AI regulation damages the UK’s leadership ambitions](73c9c6a5-b921-4ec3-9b0f-217670af32f8.md) · *ft*
+- [Hong Kong stock market ‘task force’ urges push to win Middle East IPOs](339f0deb-4b01-48a7-8925-28e48da58433.md) · *markets*
+- [Japanese bank regulators on alert for SVB-style rate risks](452c58bb-76cd-4056-9e6d-46b93aaba68f.md) · *ft*
+- [Apple approaches Goldman Sachs to wind down card partnership](efb5d4b3-5071-41ab-b12c-8e074b2d820d.md) · *technology*
 - [Weaker yen and top-quality snow lure investors to Japan’s ski resorts](cb87c4f2-623a-4a50-aa99-43d4fd3a4e14.md) · *ft*
 - [Ukraine war tests business schools’ resilience](3955d995-bba7-409a-8c7b-cb3e9d4a6359.md) · *ft*
 - [Can you change your health fate?](d17418d5-48e3-4ffd-ac0f-a633a93dc003.md) · *ft*
@@ -14,34 +21,49 @@
 - [Campaigners push to give repair shops new lease of life](70e5db85-5da0-430a-8c81-996d7c300364.md) · *ft*
 - [Start-ups set out to make coffee more sustainable](dbfd43cf-a421-4e29-9c74-73c6534220e6.md) · *markets*
 - [Thematic fund investors miss two-thirds of potential returns, research shows](4dc6972e-11d4-48a2-b5ba-319b520a0f62.md) · *markets*
+- [EU ports help sell on over 20% of LNG imports from Russia](aff34dec-9fbb-4158-9af8-7a7761b25893.md) · *markets*
 - [Should I switch non-profit work for the corporate world?](e85e2c6a-ce59-427a-810a-3994a8a85d86.md) · *ft*
 - [Inflation falls mask bumps on the ‘last mile’ for central banks](eb0d70a4-a184-4652-bd80-030a861267b4.md) · *ft*
 - [The good and bad news on climate change](99475b4c-a4b1-49a1-b26b-20400a2722bc.md) · *martin-wolf*
 - [Take NatWest shares into Britain’s classrooms](5a022e25-d47d-4a0d-bd8f-a5a6e6f3edb6.md) · *markets* (equities)
 - [Slow Horses series 3 review — spy comedy returns with scabrous humour and polished plotting](250edad8-896d-4a1e-903c-d5ca8563819c.md) · *ft*
+- [VMware’s $92bn sale showers cash on Michael Dell and Silver Lake](d01901a2-db4b-45df-8ce5-f57ff46d463e.md) · *markets* (technology)
+- [The story of Francis Ford Coppola — Sam Wasson on the godfather of cinema](c3d4e574-dade-46eb-a0fa-ba87b507cf68.md) · *ft*
+- [Daniel Křetínský pushes French retailer Casino to offload stores before bailout](9d29f1ed-f39c-474b-91d8-abba9e1a2cea.md) · *ft*
 - [Wind and solar power face an end-of-life sustainability challenge](31f96d56-8f12-4fde-9e2e-6a013df7f7f2.md) · *ft*
 - [The crackdown on Ukraine’s oligarchs](1f34138e-a1f1-43ca-85f6-63e6264a211e.md) · *ft*
 - [Transcript: Germany’s €60bn budget hole](19b9b9b8-781c-40cf-b64e-9334d9622dca.md) · *ft*
 - [Vertigo of Color, Metropolitan Museum review — Matisse and Derain’s fruitful Fauve summer](227a7cd5-92cb-4438-aa49-dda2a7addb3b.md) · *ft*
 - [Families seek green alternatives to traditional funerals](5e33fba5-9dc5-483b-9f70-873740774e6d.md) · *ft*
 - [Highlights from the FT’s Banking Summit](54ab6970-bc2b-4db0-bbd6-8579ca871b22.md) · *ft*
+- [Gaza’s children fight to survive amid wreckage of Israel-Hamas war](55d74061-49c2-4a57-b67d-9daab07509fa.md) · *ft*
+- [Indian start-up joins race to mine batteries for raw materials](9ce88711-6951-40fd-bbe5-aca9c43e15e2.md) · *markets*
 - [Plastics prove tough target for circular treatment](ede32bfb-40cd-4ceb-b6aa-6a13c29b7a9c.md) · *ft*
 - [Development charities shift focus to urban areas](035f1b9d-36fc-4442-a565-5a3cf90a3780.md) · *technology*
 - [Republican candidates focus advertising spending on Iowa ahead of caucuses](06ce8191-cd3a-42eb-aefe-879669ad032b.md) · *ft*
 - [Queensland’s bush pub revival](6ece557c-0d23-42d8-9dc8-5149c64d805e.md) · *ft*
+- [Don’t bet on the UK ending the power of gas to set energy bills](cfb4ebfa-e456-4aad-9360-8a986cbf0781.md) · *ft*
+- [Richard Rogers drawings, Château La Coste review — urban architect celebrated in Provençale countryside](c1857db0-8101-4c57-9fb7-fb1db6486b8e.md) · *ft*
 - [How (not) to do science in a crisis](3b606e1d-5515-4670-93e1-348d6d7f506a.md) · *ft*
+- [ExxonMobil makes U-turn on monitoring its methane emissions](276a167e-4110-45fe-b707-98b3e2b66b0b.md) · *markets*
 - [Black Friday bonanza could lead to a festive hangover for retail](ca46f077-afae-4bbc-96f9-699f18da2882.md) · *ft*
+- [Transcript: Inside a hedge fund disaster](d6d62348-068f-4490-a827-1192ce16cd22.md) · *ft*
 - [Why investors should lament the rise of Global South term](4fa78c79-40c1-43ea-ae19-2c1a888e10ed.md) · *markets*
+- [Why Nato’s reassurances to Ukraine are starting to ring hollow](f2cfebb4-77c9-490a-ac99-8c16f3385373.md) · *ft*
 - [FTAV’s further reading](c9b9b9a7-5562-4fdc-9d31-a765c094f0bd.md) · *alphaville*
 - [How fast can Big Tech grow?](028c68c4-efd4-4965-ae7a-a385c0fa423b.md) · *unhedged*
 - [The nuances (ish) of private credit vintages](30f0d2c5-93f9-4ceb-a4da-da51840092d7.md) · *alphaville* (markets)
+- [UK regulator to force investment advisers to set aside buffer for redress claims](6ffe5448-b871-441c-ae4e-f3de83271456.md) · *markets*
 - [UK watchdog accuses food brands of increasing prices by more than costs](4945e75e-1d8b-4965-81b1-e92f0244b2cc.md) · *ft*
 - [Jack Ma urges ‘change and reform’ at Alibaba](0b3348bd-eae6-4b0e-a177-48b21c2141e6.md) · *technology*
+- [‘Safest graveyard’ phrase will stick amid Tory worry about financial regulators](a1b013bb-64f5-4eb3-ac27-b5a85ad4aed5.md) · *markets*
 - [Far-right ministers put pressure on Netanyahu as Hamas frees 16 hostages](2366782b-c28c-4dee-bfa5-c8e821ed4869.md) · *ft*
+- [US Supreme Court’s conservatives sceptical of SEC’s in-house courts](9b5bde34-4173-4f8a-af20-4359a61a2530.md) · *ft*
 - [OECD says markets wrong on interest rate cuts](6d626236-e316-493c-978c-7a15c9fbd400.md) · *ft*
 - [Deutsche Bank chief says EU should consider scrapping bonus cap](4f5eb7fc-fd51-45c2-ac23-2c08ae0170f3.md) · *markets*
 - [Vietnam raises multinational corporate tax rate in blow to Samsung and Intel](43db46e0-2744-4b4a-90d5-4cd7097c7d55.md) · *ft*
 - [European luxury property group Signa files for administration](f5dfec07-a727-4d07-b57e-1aefcf4f1b06.md) · *ft*
+- [LME wins High Court ruling over cancelled nickel trades](7d778448-08c6-4b3f-87a3-c3ab528e8e2a.md) · *markets*
 - [India to investigate US allegations of foiled Sikh assassination plot](2a9c2926-1eba-476d-88de-5e6bd82cb924.md) · *ft*
 - [Britain needs a new public body to spur productivity](3c9b4dae-6f96-40f9-9503-812cd478910f.md) · *ft*
 - [UK mortgage approvals beat forecasts to hit 3-month high](649aede8-951d-45ad-affa-eed9f1ba03ae.md) · *ft*
@@ -49,23 +71,30 @@
 - [Antitrust regulators warm to climate collaboration](68affe33-0091-4804-afab-16a364b43401.md) · *martin-wolf*
 - [Too little. Too late. Too slow. But could COP yet turn the tide on climate change?](683416b8-b2c9-495f-b983-f9e325dd004e.md) · *ft*
 - [The Nikki Haley wild card for 2024](efc0eabf-8ef4-4e3a-986d-294c32a88963.md) · *ft*
+- [Ask a Stylist: How to find a good ‘investment’ coat](fcf070bb-4e74-484d-b38e-f6ee04495c85.md) · *ft*
 - [The Lex Newsletter: OpenAI’s secrecy imperils public trust](4ebe0975-82e4-4864-b546-6299adecc9aa.md) · *lex* (technology)
+- [KKR takes full control of Global Atlantic as it rearranges its finances](a413410a-5531-4000-83db-b0d0337bba0a.md) · *markets*
 - [Sri Lanka agrees debt restructuring with Paris Club creditors](a3fba616-4be5-4b38-938e-0e68420f37c8.md) · *markets*
 - [Spare us the sanctimony on fit and proper media owners](d56dd771-2b2b-49a2-b2a0-a7373d322640.md) · *ft*
+- [Inside Politics: the road to the UK’s 2024 UK election](706c042e-d0db-4ef3-bf32-c74fa4cf1e23.md) · *ft*
 - [China’s economic slowdown: what it means for Beijing and the world](b5a2443f-96ba-450a-bf4d-93db786f0fb5.md) · *martin-wolf*
 - [Putin’s war on Ukraine: one year on](48893da9-5d8c-4836-8c03-170e6f333ed0.md) · *ft*
 - [MPs call for national security check of Telegraph deal](be5cfda8-5cc3-4797-be2f-645defc539b8.md) · *ft*
 - [The collapse of Silicon Valley Bank: the fallout](ecc4667e-a944-4d4a-b4db-a2b0276399de.md) · *ft*
+- [Central banks with Chris Giles: lessons from the battle against inflation](62982303-96a1-48c6-ada3-539cf0ab085a.md) · *ft*
 - [General Motors stock soars on $10bn share buyback and dividend boost](934a25ba-d0cb-4530-b977-a320afccb974.md) · *ft*
 - [The AI revolution: your questions answered](555d83e0-498d-40aa-aa5c-368c733c9817.md) · *ft*
 - [Russia has stockpiled missiles for winter attack on Ukraine, says Nato](11be1c77-0cf3-404b-b49a-09c34e57f8f7.md) · *ft*
 - [Boris Johnson was ‘not in charge’ in lead-up to pandemic, Covid inquiry hears](28ba516d-64f0-4ca5-a1de-7261619e4b30.md) · *ft*
 - [Stifling new staging of The House of Bernarda Alba stars a magnificent Harriet Walter](c0dcef42-4684-4106-a22d-da34414e5021.md) · *ft*
+- [Argentina’s Javier Milei names moderate ex-trader as economy minister](330bd3fb-b418-458f-9b2b-31718b52f935.md) · *ft*
 - [Labour loses Muslim support over stance on Israel-Hamas ceasefire](829fadcd-aeaf-4ede-97e5-c4acfb50f648.md) · *ft*
+- [Blood in the Machine: The Origins of the Rebellion Against Big Tech](9b37ec34-36d0-4821-9b88-15048a48aba9.md) · *technology*
 - [Jim Skea: Carbon capture is just one part of the solution](dee277e9-9774-4555-b0ee-01debb342eba.md) · *ft*
 - [Science prize targets health advances for ageing societies](2b604c01-b3e5-409b-b3f2-eefb74605461.md) · *ft*
 - [Golden Goose: polished valuation aims to capitalise on derelict chic](e5b05af2-9bf2-48f5-a364-2512a48c9101.md) · *markets* (lex)
 - [CMA/grocers: loyal prerogatives power lucrative basket trade](359aac71-fdde-4607-adab-03242a6eec3a.md) · *lex*
+- [US accuses Indian official in foiled plot to kill Sikh separatist in New York City](04544a8f-ba1a-47b7-9457-882614dc3852.md) · *ft*
 - [How zero-interest deposits bail out banks](5c8da1a0-5c26-4873-abc6-191c5b19a7c0.md) · *alphaville*
 - [Philips: suspect device prompts night terrors for investors](1a34c456-3690-48c1-9659-71c1525011d3.md) · *lex*
 - [COP28 president denies using UN climate summit to pitch oil deals](df65e47b-aac8-45dc-b41c-2822f05acd78.md) · *markets*
@@ -74,54 +103,73 @@
 - [Google DeepMind researchers use AI tool to find 2mn new materials](f841e9e0-c9c6-49ab-b91c-6d7bea2a3940.md) · *technology*
 - [Buyers are drawn to Walthamstow, where East End meets high end](df807148-b68c-4b8e-bf70-e7a6b6ca0d14.md) · *ft*
 - [Rishi Sunak dismisses talk of Britain rejoining the EU](ac0c4705-c098-4697-9f59-78b11450e6af.md) · *ft*
+- [Heathrow: Ferrovial departure looks well timed](227514cd-426f-4b1a-a9cd-5652f8c6abc0.md) · *lex*
+- [Activist fund Elliott seeks board seats at oil refiner Phillips 66](d6b7ac67-e2cf-4c9b-a2f2-cf33f4019138.md) · *markets*
 - [French justice minister cleared of conflict of interest charges](44050870-52d6-4764-af7b-0edcdc7de5fa.md) · *ft*
 - [Émigré, Shanghai Symphony Orchestra review — story of love and refuge in China’s Jewish community](97537b76-9f70-4713-a09c-a6277e42361e.md) · *ft*
+- [Julius Caesar: The Making of a Dictator TV review — a populist autocrat with lessons for today](ad253064-e16f-4a78-a5e4-e74a2f143f22.md) · *ft*
 - [The world’s best Christmas markets](10a3b953-2c6a-4ce7-bb46-51fba9d7cc45.md) · *ft*
 - [Help! My workplace is in chaos](ba7bc171-222a-4360-9d4b-bf32d08105f2.md) · *ft*
+- [Online-only bank N26 expects profit next year after customer limit eased](a1b865a7-97ca-425c-b4e0-3c10f0ed72e9.md) · *markets* (technology)
 - [BBC to cut back news services in cost-saving drive](66ae03ac-3955-470b-821a-becbf0b6332b.md) · *ft*
 - [The Quare Fellow, Abbey Theatre review — gender-swapped revival puts prison on trial](2c722e5c-ce48-4eeb-a7c8-0e117a76cce2.md) · *ft*
 - [OECD pushes back against expectations of interest rate cuts](14331226-b976-43b5-b874-af21d8cd28ab.md) · *martin-wolf*
 - [Charlie Munger: compounding the power of US enterprise over 99 years](70e84213-7267-4c98-b6ef-cc98e48b328b.md) · *lex*
 - [EY pushes some graduate start dates back by almost a year](028d62a9-7211-456d-b56f-8e44c7553e99.md) · *ft*
+- [Under 2% of people arriving in UK by small boats removed since 2018](d1c18ea2-ef8b-4143-b6ae-7774814961b1.md) · *ft*
 - [An oil and gas COP](502f722b-8455-4ac0-ac2e-c3a6755247b1.md) · *markets* (ft-view)
 - [Why are US banks hoarding liquidity?](72f83310-aa35-4fad-b0ca-030d29b8a9cb.md) · *alphaville*
 - [Cigna and Humana in deal talks to create US health insurance giant](33b5a43c-9c86-42b0-83a7-a3f8b7a55fd6.md) · *ft*
+- [Jeremy Hunt says budget too tight to restore overseas aid funding](0d271122-f29a-4c27-a375-a4a48ed5673c.md) · *ft*
 - [Croatian retail giant Fortenova says it is close to ditching Russian owner](02141842-28cc-41ae-b374-b560d3b040c4.md) · *ft*
+- [Farfetch shares plunge despite talk of founder taking it private](d1f20435-0110-4065-a134-f6a807f989e0.md) · *ft*
 - [Google agrees to pay C$100mn a year for news in Canada](0bfd2e30-1f31-4f15-a03b-acc13c4c2139.md) · *technology*
 - [ONS ‘experimental’ data lowers UK unemployment rate to 3.5%](d209c486-4a7f-4e56-8b07-679adac8ed00.md) · *ft*
 - [FirstFT: US diplomat Henry Kissinger dies at 100](2ae78414-4d3f-4c59-b406-636c2a513d71.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](0626db38-a0a0-45fa-a48f-d7052480049c.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](08569984-f094-439e-9c23-1794c7204ef2.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](10388d13-833c-4f32-bec7-79398c336ab1.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](13da30d3-de8a-4788-8ac7-d30bfa62aa35.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](20e30faf-a4b2-493d-b5e2-8565c02695fc.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](2c39d8a7-2e86-4aa2-87cb-b4fe7e1c1b3c.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](2c7d06a2-3226-4bcf-adae-3ecaa31fa3a2.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](3156d70e-6716-45ef-89fd-43090737fb1e.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](33b33b69-01c6-4386-9429-8343edae396a.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](36791a2d-8ac3-424f-93ac-0b31d38ca158.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](39fd696e-2bd9-4d73-ad8b-c1c1c2452197.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](404d5514-557e-466e-9303-51a03a250e6c.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](4068ce4d-0b46-481b-b975-17dcafb7e917.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](4084c624-23bc-4e57-b57c-d0bc69d27c05.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](4e66e28d-15e0-48b1-995d-4dc259938457.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](5096a25e-e0c4-4ed0-ab6d-92853753dfcc.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](5867ed61-5180-4457-889a-dd420c85a0ca.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](5f60b7c0-601c-41b1-99d6-8c8fbcc0f124.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](606e80a0-2dd3-495b-adb4-0d9c6db212a0.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](70d8993c-b9f6-4e03-b1ac-d324f28515b3.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](82a63af8-7619-4ecf-93fc-eed541de36c3.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](875bc6af-8df6-4dff-bf16-518a909bfc47.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](8980b957-024d-4048-80b1-35d63626fb8c.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](8edd0236-9863-4622-a292-19ba726ff7f1.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](93289a9e-0d4c-478b-8bee-ca864e6defd4.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](93c4b079-6e8a-472b-a301-c592fbef6ff9.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](9479d764-5103-4656-b9b1-3065e00df1d2.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](96089dba-ae6d-4638-9677-09c203d51399.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](987e033c-2429-4342-b61f-ae588a639493.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](99932027-6249-462c-b61a-74224c047669.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](9aa0103f-5ef4-4c43-8e70-485c7294971d.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](a758dc24-2896-4e45-94c3-af01ddf4cc20.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](a8b1dbd2-8876-4680-aee4-f20b58f52851.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](af2cb39b-22a7-4957-843a-fc4129d09abd.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](af6990c1-ece9-4e27-ad52-c415fd33a183.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b27cbb2f-c824-4ff7-bdda-1892b7ed7674.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b2d9450a-f192-4313-bb6a-438e029eda50.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b36f06b6-28c2-4397-8a73-883e88b902aa.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b6365ad6-1843-40c6-becc-d99c4339e045.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](b8ad42fc-9764-400c-9824-3827bceb6747.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](be4ad281-0e1d-490a-ac96-aee6737412b9.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](bea1de93-50f8-4425-b8d8-a1456a99b010.md) · *ft*
+- [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](d97994ce-3eaf-4cb8-9548-514407d9c14e.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](f6a9c9eb-35bd-4637-b6e2-a9c3788de88a.md) · *ft*
 - [News updates from November 30: Global stocks record best month in 3 years on rate cut hopes, US oil production rises to fresh record](fc56601f-74e5-4f14-ad23-6a1e0be44ec8.md) · *ft*
 - [Emboldened US union launches membership drive across 13 carmakers](316dbc8a-9138-426c-a4a3-a464b6d5d4cd.md) · *ft*
+- [James Gorman and Jeremy Darroch join Disney board before Nelson Peltz proxy fight](c527db2b-d2e5-4075-9ede-65e54adf04b5.md) · *ft*
