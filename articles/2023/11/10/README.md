@@ -1,6 +1,6 @@
 # 2023-11-10
 
-127 articles · [November 2023](../README.md)
+136 articles · [November 2023](../README.md)
 
 - [Letter: Hid­den FX fees are not just a hol­i­day­maker’s head­ache](9f875861-7622-43a5-a63e-0a7902ca2b45.md) · *ft*
 - [Letter: Don’t let hydrogen distract us from better alternatives](c543c402-080b-429d-b98f-11a18f41cb7d.md) · *ft*
@@ -15,6 +15,7 @@
 - [Demand for global flights falls after Hamas attack on Israel](59457f5a-c618-44de-893f-0e36cc3fa980.md) · *ft*
 - [Hong Kong tests China’s tolerance with Asia’s first Gay Games](04e78551-ea29-48f2-a3f4-f854e28d2f21.md) · *ft*
 - [UK’s flagship vocational qualification failing to attract students, colleges say](02dd57c0-9ca4-4973-a30c-39d8cb03dcb0.md) · *ft*
+- [Jamie Dimon is selling his stock. These Wall Street bankers are doing the same](365500c1-d4e4-47a3-bb03-78730b3761d5.md) · *markets* (equities)
 - [Coming soon: Superintelligent AI](a923d838-a5a6-4c65-9eec-94d6cd0fcc2a.md) · *ft*
 - [Vestas: the wind turns for turbine manufacturer](9989f8a4-e8b0-44b1-9313-6cef1cab4c86.md) · *ft*
 - [Luxury ecommerce groups lose their sparkle after top labels play digital catch-up](28cc91c3-a87c-4149-ad15-8e8df4284e49.md) · *ft*
@@ -30,18 +31,22 @@
 - [The secretive Texas oil groups that are prime targets in M&A race](56fb38de-5729-431d-86ab-a76920df6387.md) · *markets*
 - [Investors pull record sums from corporate bond ETFs as lending rates soar](b4997b4d-2b9c-4957-a654-13e16d94f4dc.md) · *markets* (equities)
 - [Investment trusts: a sector under siege](a1a0b2fb-ca95-422c-99d1-9f78ed07ecb3.md) · *markets*
+- [Transcript: Paris races to clean up Seine before Olympics](2e56b88a-2e93-46f5-9cc7-3e9187cbabc6.md) · *ft*
 - [Here’s what we know about generative AI’s impact on white-collar work](b2928076-5c52-43e9-8872-08fda2aa2fcf.md) · *technology*
 - [Prediction markets can tell the future. Why is the US so afraid of them?](9108f393-6a45-41a3-bd76-20581b19288e.md) · *ft*
+- [Shell taps gamers and influencers to boost image among the young](28e054d6-7169-4182-87a3-188a22c73cd6.md) · *ft*
 - [Tighter rules make an impact on UK crypto markets](b8772ae2-54f1-4e63-8863-5405549abaa9.md) · *markets*
 - [Richard Desmond seeks £200mn in damages in legal challenge to National Lottery auction](9de1d578-f088-4f62-b550-cf381a750273.md) · *ft*
 - [‘There’s no TV screen keeping you safe’ — Stranger Things and horror on the stage](6fbfb6f6-49c0-4468-b85e-35855f7da3ad.md) · *ft*
 - [The ‘blood oath’ that made Jamie Dimon a savvy shareholder](adf6f469-f279-4f74-914f-79a4c654cc83.md) · *ft*
 - [Paris races to clean up Seine before Olympics](34b36bd2-ea42-4c78-9ff7-2a1b160447d9.md) · *ft*
 - [How the race to host the EU’s latest quango got tied up in high politics](12ae5b8c-9c2e-4c09-9e40-45cd12f829f3.md) · *ft*
+- [Bill Dudley: inflation wasn’t caused by too much money](079e1706-5118-4e7f-a0dd-e182b520deb6.md) · *unhedged*
 - [China’s biggest chipmaker warns geopolitics is stoking global glut](30e61fb3-ac48-4ece-94fb-af0c3763d99c.md) · *technology*
 - [UK economy stagnates as high borrowing costs hit activity](612f774d-2d60-4bd3-adb0-ecd1f53fa953.md) · *ft*
 - [Transcript: Culture chat — Nathan Fielder and ‘The Curse’](5e96d7cd-1384-4387-8ae4-af9562c19d39.md) · *ft*
 - [Chase and Status return to floor-quaking drum-and-bass in 2 Ruff Vol 1 — album review](7796593c-08ac-485c-afe9-a45ac2c283bb.md) · *ft*
+- [FTAV’s further reading](380236b6-8a65-45a2-b09e-f8f3f4c0940f.md) · *alphaville*
 - [Richemont’s profits disappoint in latest sign of luxury industry slowdown](2699f3c0-78b4-4f73-880e-629375282f73.md) · *ft*
 - [Diageo warns of hit to profits from slowdown in Latin America and Caribbean](054efdd1-3dc6-46d4-90b4-f21428960031.md) · *ft*
 - [Australia offers Tuvalu residents climate change visas](c728cdf9-cfc0-4c4c-a900-5d8b4f61fcee.md) · *ft*
@@ -58,6 +63,7 @@
 - [What to give the host with the most](ac0e62ff-de09-47ec-8987-d4bb4b480abd.md) · *ft*
 - [16 buys for stylish guys this Christmas](a1012bd2-1880-4b5d-a7e5-21c9e910255e.md) · *ft*
 - [What to give the tech head in your life](b05fe9fe-2533-4fae-8dbd-853eeb396e87.md) · *technology*
+- [Wall Street and Beijing fight fallout of ransomware attack on China’s biggest bank](b08c3159-982e-4831-8897-e35f8aca49e1.md) · *markets* (technology)
 - [PinkPantheress: Heaven Knows album review — conversational songs keep us listening](0ab6e365-c02b-4951-ad22-3aba29db3bfa.md) · *ft*
 - [Hongkongers make a splash in UK politics](90477190-32c1-4ca5-9ca3-6604e6f3ff62.md) · *ft*
 - [Bank of England to model major bond market shock](bac40a59-d8c4-48a0-8494-4e4a9118672a.md) · *markets*
@@ -72,10 +78,12 @@
 - [Swedish property group SBB faces debt demand from US hedge fund](023d01d8-9652-458a-969f-c57e0ef5005b.md) · *markets*
 - [Antony Blinken says too many Palestinians are being killed in Israel-Hamas war](13c2d6b5-5246-4b88-a78c-431d27bef77c.md) · *ft*
 - [FT Weekend Quiz solutions](a11a2fb5-b79d-496b-9fae-98664ff389ac.md) · *ft*
+- [A novel approach to climate-proof infrastructure](0870f081-7b0e-4e14-aecc-600cb4f3efa9.md) · *markets*
 - [FT Weekend Quiz: Captain Tom Moore, Lord Mountbatten and Madonna](a2c73b7e-27d6-4c1f-a724-937bbf1bd69a.md) · *ft*
 - [FT Weekend Magazine Crossword Number 665](d834398b-aa31-4b5d-b27f-650235c51e04.md) · *ft*
 - [Adidas needs to rediscover its creativity after Yeezy](69c28a99-f854-4c1a-aa42-4bc1ddc22d6a.md) · *ft*
 - [German chancellor Olaf Scholz admits uncertainty over defence spending](95d47316-b357-4fc3-b25d-34645eef8abc.md) · *ft*
+- [Inside north Gaza with Israeli forces trying to destroy Hamas](21df225a-f2ce-40e6-a6b7-88358c9c3bcd.md) · *ft*
 - [Prince Harry can take Daily Mail phone hacking claims to trial, High Court rules](002f0ba5-890c-473e-bb63-29f9821404fc.md) · *ft*
 - [Chef Michel Roux Jr: ‘Day one of my life, I was in the kitchen’](77270dac-136f-49ae-b40c-a6241797372d.md) · *ft*
 - [Groceries shoppers are proving resistant to tech disruption](4ee4803b-2707-4cea-ba74-0aaa26b3d3ea.md) · *technology*
@@ -88,6 +96,7 @@
 - [FTAV’s Friday chart quiz](86f67bab-8a03-479e-bdab-589a06dc9d3d.md) · *alphaville*
 - [Diageo: a wobbly start bodes poorly for drinks boss](24b23a4b-a8f1-40d6-9fa0-f80367dbb703.md) · *lex*
 - [A Murder at the End of the World yields stylishly frosty thriller — TV review](498d44f5-bb87-44cb-a785-f1322911b047.md) · *ft*
+- [Canada lines up $4bn green hydrogen project in cleantech push](2bf0fa89-b105-4a1c-9a98-bc4a71f95b6c.md) · *ft*
 - [Babcock wins £750mn UK submarine maintenance contract](08b45455-6417-406b-952e-e73d89d4397e.md) · *ft*
 - [Whitehall woes laid bare by Covid spats pose a serious challenge](52451462-63dd-4fbd-aa54-b48995ae5ee7.md) · *ft*
 - [Rothermere’s DMGT ends talks with Qatar over funding Telegraph bid](7c9c9320-740b-4dc1-81e3-aee3b67c869d.md) · *ft*

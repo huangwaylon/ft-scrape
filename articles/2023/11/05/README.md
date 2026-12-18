@@ -1,30 +1,43 @@
 # 2023-11-05
 
-75 articles · [November 2023](../README.md)
+89 articles · [November 2023](../README.md)
 
 - [Sunday Number 21: World Puzzle](a913f01e-ae94-43c9-a97e-788ea5fc694f.md) · *ft*
 - [Turkey’s opposition ousts longtime leader after general election defeat](eb6e8736-b6d9-4b24-b280-eef85cb4ebc3.md) · *ft*
 - [Japan’s scallop industry seeks safe harbour from China ban](59b1adf3-e503-4a11-85d3-671de481c71f.md) · *ft*
+- [Hiromi Yamaji: The banker turned stock exchange boss rattling Japan’s listed companies](e65f10af-edbb-4fdb-9dba-a461ce73d2a4.md) · *ft*
 - [‘People are frustrated’: Gaza war opens rift among US Democrats](01b34010-0569-4b6b-90c4-e2d437c2d035.md) · *ft*
+- [BNY Mellon pitches to take on multi-manager hedge funds](402f2355-d0e3-4181-96bd-79ffc8b5e07f.md) · *markets*
 - [Shipowners urged to protect vessels against electric-car fires](e3e72d21-3292-4b0c-b498-66ea15ae95d8.md) · *ft*
+- [Meet the Dickinsons – the siblings reframing English country-house style](2ea1caae-b251-45f7-926c-703e56b9d20f.md) · *ft*
 - [EU farmers should pay for their carbon emissions, says Denmark](0fa6edec-267f-4652-8bc5-486d60e4049e.md) · *ft*
+- [How to hire the best for less](8f074747-3b58-4100-9c54-4f73840c7e8f.md) · *ft*
 - [Tech giants pour billions into cloud capacity in AI push](f01529ad-88ca-456e-ad41-d6b7d449a409.md) · *technology*
+- [10 life lessons from a pop-art nun](4f789677-8579-4b24-b1bd-fb860701b7b5.md) · *ft*
 - [Simon Costin: ‘I can look out of the window and see another country’](83002abe-0d2a-425c-9ebb-53fe8948c69a.md) · *ft*
 - [Shell boss backs ‘leaner’ operation in defending renewables strategy shift](37f2f393-4542-43b3-971d-75fe1acbfd97.md) · *markets*
 - [‘I just lost the fear’: why more older people are founding start-ups](f3eb0533-8916-42f7-a659-d84dc16f07b1.md) · *ft*
 - [Top US gas producer says pipeline fights endanger industrial world](8984f473-21d9-41a9-8b0c-16b169d9c557.md) · *markets*
 - [City of London seeks to redefine itself as dining destination](c1237cd5-5dfc-4f5f-b550-e38c653f5f26.md) · *ft*
 - [The west must not prevaricate when it comes to seizing Russian reserves](42f1669f-15a4-4d02-869b-1561115c12d9.md) · *markets*
+- [BHP aims to settle over Brazil dam disaster](2c8c4fa5-b1a1-4c99-b984-80c54452c0fc.md) · *ft*
+- [Four escapes with a sense of sanctuary](973c126b-d98f-44ca-8c47-bff847f58170.md) · *ft*
+- [The EU’s plan to regain its competitive edge](124b4cdb-deb9-49a0-b28d-d97838606661.md) · *ft*
+- [Workplace diversity: focus on class would drive improvements](345c44bc-ea9e-44cd-8196-f43b4d1bdf7b.md) · *lex*
+- [Citadel’s Ken Griffin warns against hedge fund clampdown to curb basis trade risk](927aba63-eff3-44c4-a5df-a5872e988720.md) · *markets*
 - [Antony Blinken tells Mahmoud Abbas that PA could play ‘central role’ in Gaza](8dd73aa0-7a37-48ee-bbf2-855e43808a14.md) · *ft*
 - [Elon Musk releases new AI chatbot ‘Grok’ in bid to take on ChatGPT](093cda92-91d8-49ff-8475-4f66ccff137b.md) · *technology*
 - [Inside Hunterbrook’s plans for a ‘news hedge fund’](1401c36e-dee3-47a0-8e0e-c362ff7bd1dd.md) · *ft*
 - [The great American spending spree](4fe7a7cc-aabb-4fff-9780-528509b095d0.md) · *ft-view*
 - [Will consumer sentiment in the eurozone remain bearish?](794fb2f5-df9c-4046-8e17-87f692e3dcea.md) · *ft*
+- [Washington Post names Will Lewis as new chief executive and publisher](1e21211e-48fc-4cdb-9911-9d6cc1509923.md) · *ft*
 - [British Jews ‘fearful’ after Hamas attack on Israel, warns UK deputy PM](81e48dab-1a60-4448-b64e-eb05549d4d09.md) · *ft*
+- [Why small is not beautiful when it comes to development](90b13a05-0d91-4aac-9faf-738900c1389c.md) · *ft*
 - [Russia’s approach to Israel reveals problems in the Kremlin](48b6cca2-6976-4d62-a98b-c1221eddc119.md) · *ft*
 - [US asset managers launch new round of job cuts as investors seek safety](ad93c178-cf15-4f30-a1ec-84ff4f12a9fa.md) · *markets*
 - [Annual revenue from music copyright climbs to $41.5bn](ff370cd2-1f4c-4935-92b1-da33eadb7485.md) · *technology*
 - [UN climate fund battle looms over US stance on financing](7af619df-7ab6-4a99-8191-2cad0faa09b1.md) · *ft*
+- [Trump leads in 2024 polls as fears over war and economy hurt Biden](40d7e543-dc96-47f8-b673-4ce4bbc60f26.md) · *ft*
 - [A first for King Charles while Trump takes the stand](7d07c4a7-b8fe-4650-ac44-b446a29a912e.md) · *ft*
 - [Suella Braverman’s plan to ban rough sleeper tents will cause deaths, UK charities warn](65ff8f6f-fa79-4e5c-9770-0dcb17ed595a.md) · *ft*
 - [Consulting firms freeze US starting salaries in bid to shore up profit](9e3da189-90d9-45e7-ad91-40cca03bc3d9.md) · *ft*
@@ -33,6 +46,7 @@
 - [Rishi Sunak to unveil North Sea annual oil and gas licensing bill](0d647ba7-7cc2-4e34-beb4-85ec33e14122.md) · *markets*
 - [Telecom Italia’s KKR deal sparks threat of legal action by Vivendi](da531328-174d-49b8-997e-9f3850a21825.md) · *ft*
 - [Novo Nordisk warns EU that new rules will push it to expand faster in US](add3a6b5-3519-4c9a-8ad8-12e091a5ddee.md) · *ft*
+- [Taylor Swift’s replica ‘1989’ surpasses sales of original album](e3b65d97-4fa2-487e-b200-c1e8fbe5c194.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](05e8a501-451c-4318-b506-606cb404bc4a.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](1ab34be5-80be-446a-af15-ae8840eb497b.md) · *ft*
 - [News updates from November 6: Gaza death toll surpasses 10,000, Trump’s New York fraud trial starts](216cc1df-a2dc-46f9-af4f-3678db482b2b.md) · *ft*

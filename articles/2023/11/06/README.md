@@ -1,6 +1,6 @@
 # 2023-11-06
 
-149 articles · [November 2023](../README.md)
+156 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,567](152cf68f-8902-4d33-8e4f-81a77fa626ce.md) · *ft*
 - [Toyota takes on Tesla’s gigacasting in battle for carmaking’s future](08048b42-ce72-4b64-9e0e-d15fbc98a9da.md) · *technology*
@@ -121,9 +121,16 @@
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](17bd43f0-b843-47e5-9599-e0163e7b0816.md) · *ft*
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](1d0c71f3-6e4f-44d6-b012-5012a109def2.md) · *ft*
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](23bd6c2f-cf24-46cc-a896-f27051b6dc7c.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](28feaa88-f168-4a8f-bbc4-867b533fd6fc.md) · *ft*
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](2be15118-5038-4def-9be7-ce1164081e4f.md) · *ft*
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](2f83461b-57cf-4089-8aa7-19a434d382c9.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](3121c052-39ca-4004-8d08-573b346c097a.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](321bae6a-3b70-4a4c-948a-d66262e81a4c.md) · *ft*
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](3528c1e1-42a2-4fa3-87f7-6d40b736ae85.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](38471755-3f1b-4f39-8276-758805c6183b.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](3a030063-4927-427b-90f8-d95cb9f19217.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](3c9901d9-2dd4-43b4-bfd2-c81738a70ad0.md) · *ft*
+- [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](4728c742-4d4e-463b-866d-32ed7d273832.md) · *ft*
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](47a61f5e-c8f5-46fb-b044-1044960c6e21.md) · *ft*
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](535fe86a-d34d-4199-8180-cc89e37a114b.md) · *ft*
 - [News updates from November 7: Portugal’s prime minister resigns, Oil price sinks to 4-month low](5a2ac190-34ce-4293-8836-8c431922d499.md) · *ft*

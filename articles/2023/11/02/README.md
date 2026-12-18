@@ -1,6 +1,6 @@
 # 2023-11-02
 
-113 articles · [November 2023](../README.md)
+120 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,564](f79133d6-bd8e-43d7-909b-244bc67dfd8f.md) · *ft*
 - [Letter: Shadow chan­cel­lor’s claims make mind boggle](c77182d6-f317-43d3-b6d6-999fa12aba29.md) · *ft*
@@ -22,13 +22,17 @@
 - [‘It’s really flourishing’: Glasgow draws graduates back to the city](274dd780-f63d-4a75-8ceb-40e1449a6d46.md) · *ft*
 - [Rolling with the Biden punch on managed trade](ee66681b-5c01-42ad-b5cc-11e2092eecc7.md) · *ft*
 - [A brush with inspiration at an Italian painting school](5a8ca46c-cf17-4126-bea1-4ccf96916cc0.md) · *ft*
+- [The global power of the dollar](c956826b-9455-4e21-8b1c-57076ca62569.md) · *ft*
 - [The coming shift in European stocks](30d17c2d-2255-4541-b111-ed21ba4a5e68.md) · *equities*
 - [Falling pupil numbers add to primary school budget pressures in England](d98ad9fd-0b5d-49bc-be51-8a606acd0917.md) · *ft*
 - [The new question for the Federal Reserve: how long to keep rates high](23631672-d20a-4c3d-b8aa-509f8da8e021.md) · *ft*
+- [Shipping industry steers container production away from China](c32c7b86-7420-4ffb-8d41-163f315ff72a.md) · *ft*
 - [Republicans are misremembering their record of ‘fiscal discipline’](e6b45762-deca-48cb-85f1-858ce7d68c6b.md) · *ft*
+- [Letter: ECB’s cau­tious approach to digital cur­ren­cies is the right one](8e79ea75-a5cd-46ba-b1f2-b8af86fb77ea.md) · *ft*
 - [Ukraine braced for attacks on its power grid as winter draws in](aea600e6-2c19-42ab-ad13-5c6507c00579.md) · *ft*
 - [Will Goldman Sachs’s big bet on wealth management work?](98dd33bc-4984-4878-ab99-6614e014f8bf.md) · *ft*
 - [Jennifer Harris: ‘Everything costs something in foreign policy terms. There are no free lunches here either’](f52fb843-e419-4cd9-8e2d-b7485c5cda7d.md) · *ft*
+- [Can journalists beat Blackstone and Bridgewater?](9be03201-de02-446f-bb83-3062a92d591c.md) · *markets*
 - [Why people can’t agree on where interest rates are going](3c206a67-cd31-4828-94ba-549410d066e4.md) · *ft*
 - [The life-changing art of making facial prosthetics](a36bc9ed-f475-4ca8-9c87-3fa2d109f16f.md) · *technology*
 - [West Bank Palestinians live in fear of settler attacks](99f940b3-7210-4f37-b178-c8646db00010.md) · *ft*
@@ -58,6 +62,7 @@
 - [Deckers Outdoor: lace affair leaves sole mate well-heeled](042ac987-efa9-41e1-bc94-b929e616f563.md) · *lex*
 - [Stocks rally and bond yields tumble as investors trim interest rate outlook](3dd4ed1c-3586-4ac7-81f9-16fa1daa7dc9.md) · *markets* (equities)
 - [Venezuelan opposition leader vows to contest election despite ban](d79927fa-5d71-465e-a4bc-eb869018d83c.md) · *ft*
+- [Bank of England warns UK faces stagnating economy as it keeps rates at 5.25%](a651dda1-89b0-448b-b624-e8d41592020e.md) · *ft*
 - [Van Gogh’s final flourish — an unforgettable exhibition in Paris](28a3bd28-d847-41e9-90be-a13a59ad5cfe.md) · *ft*
 - [Germany bans Hamas-linked groups](59777e39-06bf-431f-9078-10d46c00c28a.md) · *ft*
 - [BT warns over broadband customer losses as competition hots up](bb8488ad-ef87-4190-9609-4b88b1e4df20.md) · *ft*
@@ -74,6 +79,7 @@
 - [India must avoid squandering its economic potential](91d10258-42c5-4f5e-b69a-8df9b4fa466a.md) · *ft*
 - [The Beatles’ Now and Then — ‘last song’ imagines an alternative future](d28aefcb-0adc-4a77-9076-5e998310bb03.md) · *ft*
 - [Ørsted troubles mount as S&P threatens credit-rating downgrade](3b094219-4a83-4b91-9488-614bae441f99.md) · *ft*
+- [HBO boss admits using fake social media accounts to bash TV critics](918bcb36-6644-4dac-82b8-11c1158612bb.md) · *technology*
 - [Meet Sandra Hüller, star of two of the year’s best films: ‘Anatomy of a Fall’ and ‘The Zone of Interest’](14e11af2-8f3a-4a34-9c8f-da99629d4848.md) · *ft*
 - [UK supermarkets: market share gains invite ‘Tescopoly’ comparison](3aa87882-0b57-4f46-9496-d469290ca88c.md) · *lex*
 - [Ex-Lionsgate UK boss to channel $150mn into British film and TV](2651310d-fdc0-4276-a4a2-6d7e0a91f734.md) · *ft*
@@ -105,6 +111,7 @@
 - [Sam Bankman-Fried takes the stand](3510d1fd-c48e-4ed9-bcc6-94e2e6886cd0.md) · *markets*
 - [Andrew Bailey vows to hold the line on inflation in face of sickly UK outlook](2a135678-57dc-400f-8e84-85eb09579368.md) · *ft*
 - [Australia seeks reset with Xi Jinping while balancing ties with US](3fd85427-a3ab-4960-80d7-4497e2d7c5f7.md) · *ft*
+- [‘The Hermès Game’: how the luxury house is defying the slowdown](c07d84fe-773d-444c-b814-a4e53c0065f7.md) · *ft*
 - [Apple fails to dispel worries over hardware outlook and China sales](6d19ef61-8d1d-4afc-832a-b2d3524d665c.md) · *technology*
 - [Sam Bankman-Fried takes the stand](2db1d8a3-7e88-40d4-a80d-418dbe9cb629.md) · *ft*
 - [What the end of Japan’s yield curve control experiment means for markets](d3a2dcf2-042b-4df3-b263-7785d3cb70e8.md) · *markets*

@@ -1,6 +1,6 @@
 # 2023-10-18
 
-195 articles · [October 2023](../README.md)
+196 articles · [October 2023](../README.md)
 
 - [Carrefour and Chinese conglomerate Suning in legal battle over China stores](0f972cc2-9c8e-4146-b636-6485f84ed8fc.md) · *ft*
 - [What’s the point of meetings?](e97a13bb-c542-4a57-9282-62b043b6d5ee.md) · *ft*
@@ -156,6 +156,7 @@
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](16e725c8-8028-4c8b-817d-788464cf8b17.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](1d5e348f-dbbf-4b73-bfc2-afcc8bfb3123.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](1d8f71cc-6b6b-44ba-9ae4-2eca9a939617.md) · *ft*
+- [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](23169487-534c-4450-8bee-bcbb443d8207.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](238dd612-b535-494b-84d8-12f3608c1f00.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](25d11f50-d25c-414a-a41a-843edf27a6a7.md) · *ft*
 - [News updates from October 19: Jordan pauses US Speaker bid, Canada to pull dozens of diplomats from India](281be0bb-4f3f-4b3e-bf35-bb28852d64e9.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-11-26
 
-49 articles · [November 2023](../README.md)
+65 articles · [November 2023](../README.md)
 
 - [Sunday Number 23: News Puzzle](eb4e723c-b400-4039-a4d6-a67812089fee.md) · *ft*
 - [India plans to triple underground coal mining to meet energy demand](eaa2595a-ecce-4f5e-a4c1-63c99293563d.md) · *ft*
@@ -12,12 +12,15 @@
 - [Wax lyrical: stylish candles](5813231f-ee8a-414e-998d-d80996bf70fe.md) · *ft*
 - [How geopolitics caught up with Canada](b5d91bce-4e36-427a-8fbd-00764bfa3460.md) · *ft*
 - [EU states call on Brussels to rethink shipping emissions charge](203d3ba4-33c4-47aa-a619-ec1427b7d9a1.md) · *ft*
+- [Six stylish new hotels in four great cities](0adcd450-d1de-4a7c-9538-f84c2cf812dc.md) · *ft*
+- [Property boss David Sleath gives warehouses the hard sell](0b40d900-bdee-473d-9336-c7b5760035eb.md) · *ft*
 - [South Korean defence industry rides global order wave](3416ae2b-d547-46a2-9d50-2ab89f0b3e23.md) · *ft*
 - [Rishi Sunak’s private funding plan for HS2 tunnel set to fail, warns adviser](71fd18bc-debf-4b3a-b18d-df5378b25fe5.md) · *ft*
 - [Bayer chief blames thin drug pipeline on ‘years of under-investment’](ffce99b0-7fd6-4b47-94f4-45d03cd68882.md) · *ft*
 - [The allure — and danger — of the charismatic leader](2008b928-b897-4fad-9c3f-2e13ede6bd11.md) · *ft*
 - [‘Double dipping’: why managers worry that staff have a second job on the sly](61921be8-15d2-4752-96ba-d3d5bfa3935a.md) · *ft*
 - [Plastic bottles: empty vessels make the worst noise for the planet](33d28e12-8577-4e68-af6e-a53907b91dd9.md) · *lex*
+- [China launches probe into struggling shadow bank Zhongzhi](39991750-e14e-45c2-813c-7d220d1bb8cc.md) · *ft*
 - [Hamas frees further 17 hostages on third day of Israel-Gaza truce](6997f2b5-79b6-4b5b-adb0-fe53e9cf1c37.md) · *ft*
 - [Short sellers are misunderstood](3a064a18-8ecf-450e-a6b6-7a9a9fd717f9.md) · *markets* (equities, ft-view)
 - [Is eurozone inflation still falling?](a2917466-d460-4228-bd7e-e1d7e75477ee.md) · *markets*
@@ -36,18 +39,31 @@
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](0d56dbb3-9de2-4ad2-92e5-467fead8c00a.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](10e90819-82ba-4f43-8e3f-deab91e6c848.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](1bb8e86f-6c34-4a93-a1d5-aeeebf562330.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](23a94e94-8f44-4332-9bb5-fa6838b447c5.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](273fbfa2-dffe-42a4-abab-c2c8002e5ff9.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](2cf6f663-8e25-4717-a6f2-33ac20cf3f7b.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](31779339-e051-4606-a403-aa2052a0ef58.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](3efdfddd-c5d1-4b65-b4a3-b5ea0c0ddc17.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](48ba1f89-ba60-447a-8cbf-06ae39c0d009.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](49c6f3d8-9a8b-4c1f-a15e-b7868d0d1905.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](4c6def91-c1b3-4c37-bc0e-b1662412c0fa.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](50eef4e6-e0a5-47d1-9729-1190df9d7359.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](5753f203-7287-4191-8f40-6aa74cb0b8f5.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](595606e3-49c9-4ff3-b3b8-94d37e4b8273.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](5bdaa4e3-8bfb-4197-9317-277b089e9adc.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](611a5118-da4c-4b70-a282-e97d6ced73e3.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](7d801f9b-2617-47d4-8228-955c47ef76f4.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](83e96ecf-8b18-4748-b393-5b17a246f2e9.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](a0b09b03-506a-4ae2-898d-cc890532d657.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](a7e93be8-3f97-4b2b-b41b-347284d2706b.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](b0be8314-821a-492c-a4eb-9a2538582fbe.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](b43a6c43-f69f-4163-8775-0eaf99e11d50.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](b64a49b4-4435-4e88-94af-9b33d3290831.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](c072e064-8b36-4fd5-b1cb-24bc2547088e.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](c23371b0-c5d9-484c-9592-f2dbe765538f.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](cca674c7-b0f7-42af-b226-b401e3ce5cd7.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](cef70c28-3fa3-4016-981e-85e7691252ec.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](f35d6cad-1b78-4aed-af10-ff9e3e8388bd.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](f407d144-6584-4d4a-98d5-2e0fddc48865.md) · *ft*
 - [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](f7f6bf9b-aa26-4369-ac57-6c274763b106.md) · *ft*
+- [News updates from November 27: Israel-Hamas truce extended by two days, Qatar says, Fast-fashion group Shein files confidential IPO paperwork in US](fc94e7ea-4ccc-4c65-b7fa-663d7c278335.md) · *ft*

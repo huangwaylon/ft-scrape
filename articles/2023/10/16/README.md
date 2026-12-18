@@ -1,6 +1,6 @@
 # 2023-10-16
 
-216 articles · [October 2023](../README.md)
+219 articles · [October 2023](../README.md)
 
 - [Letter: Water industry headlines, an awkward balancing act](80a102b2-1edb-44e8-8a7b-7c4265dcd7ce.md) · *ft*
 - [Letter: Property investments leave insurers doubly exposed](9597c8ca-77b2-40a0-8330-8bd3df43a67a.md) · *ft*
@@ -84,6 +84,7 @@
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](b990788b-8db0-4fb0-9536-b045c0dbeb32.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](bbae1746-6828-4b42-954f-584e39c4312a.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](e0473093-281b-4fe6-9587-e83fd7aafb1d.md) · *ft*
+- [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](e32b3552-1cc4-42ce-9184-b557eaabce0e.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](e61bb8ad-cc2f-4fc5-bf5d-fb257de04f85.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](ed4acb3d-55a6-4b08-9a48-847dec73f0d4.md) · *ft*
 - [Day 10 of Israel conflict as it happened: Iran warns of possible ‘pre-emptive’ attack on Israel](eff18204-3c56-4005-8027-bd7f1956f913.md) · *ft*
@@ -177,10 +178,12 @@
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](52effbb0-5c5f-4d38-8cdf-449495133bd8.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](532c55a0-bdb5-4d86-b658-fd7a97bc3326.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](58f0ce72-ae11-45fd-baa3-4630548a68d9.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](5db2e09c-32b3-4a59-9135-1f8668ba728e.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](613364b6-b31b-4430-8e3b-e2ed895e0a2b.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](629b8b70-be13-481f-ad01-822439f4704a.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](6873fdd8-6fba-4f69-82aa-a44db90a3b01.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](6ae70651-f936-4b44-bdc4-7e16fa225f1d.md) · *ft*
+- [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](6bc408ce-73d6-4845-9b88-54d7f2b2301b.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](7465ecda-4ca5-4b0e-a7da-0d74e63f56d1.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](7572ae5f-a3e0-4557-bdc9-36e79770b02a.md) · *ft*
 - [News updates from October 17: 2-year Treasury yields hit 17-year high, Rolls-Royce to axe more than 2,000 jobs](7a069cfe-3d26-48e2-ac8b-f7aa32957730.md) · *ft*

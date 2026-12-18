@@ -1,18 +1,27 @@
 # 2023-11-24
 
-130 articles · [November 2023](../README.md)
+174 articles · [November 2023](../README.md)
 
 - [Ridley Scott's 'Napoleon' getting mixed reviews](806898be-54c9-44b3-ac9b-9aa2c97a4f51.md) · *ft*
 - [FT Crossword: Number 17,583](ce05cd90-ab3f-473a-9594-bf6409c4a3f7.md) · *ft*
 - [Letter: Why opinion surveys don’t represent this 94-year-old](1e6c7b07-7b23-468a-8bad-c2b21d26665d.md) · *ft*
+- [Letter: Recalling Blair’s ‘think the unthinkable’ on pensions](8d069b4e-5d96-42d2-bdcb-636f034a2d1b.md) · *ft*
+- [Letter: Reducing train services to cut costs lacks ambition](0c160a90-4d6a-4632-b11a-ac8ca53370c5.md) · *ft*
 - [Letter: Chinese doublespeak on its role in the world](dba1e0ad-5aac-4a03-afc1-a4fe9d08b84f.md) · *ft*
 - [Letter: Modern-day version of the Zeno paradox](d8e022c3-3f34-49a8-84bc-e5427ae43fa1.md) · *ft*
+- [Letter: The real challenge for autonomous vehicles](0f4be4ad-b1fe-4f1d-b992-cff174d1d40f.md) · *ft*
 - [The Bank of Japan is subtly shifting approach](7010f9ef-be49-46a1-a00f-18c1f7f2b777.md) · *ft*
 - [BBC falling short on moving music and radio spending out of London](a578d663-e98b-417d-a70f-833b8c6492b9.md) · *ft*
+- [Letter: Don’t for­get Colom­bia’s other kid­nap vic­tims](851f485f-15a8-4dc0-bf2e-558f37483d3c.md) · *ft*
 - [Letter: British civil servants like to delegate up, not down](dba786a8-ab00-4c3e-aa03-dd20ca325f7a.md) · *ft*
 - [Letter: Expect more calls for rate cuts if pay and prices don’t pick up](fd365829-9c9c-40c3-af22-f5e68ac3163c.md) · *ft*
+- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](0983f1de-b77d-4203-9519-ecac8cc236d7.md) · *ft*
+- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](101d9fed-0a6a-426f-b5b9-6960d0feb7ae.md) · *ft*
+- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](1c90b385-1198-49ae-8905-588709becd9f.md) · *ft*
+- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](2bdf2a75-c3b7-4d98-bc38-bbbaf5d6b8c3.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](2d9efee2-034b-4057-8cff-4e36c04caa65.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](45c7476f-83d5-4981-a3e4-0682cb180ca6.md) · *ft*
+- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](49ac6b50-51d2-49f3-9468-97cb1fafda87.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](5170512a-f979-4be2-a96c-64fe27119a7b.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](53924ac6-c894-4437-8f73-13023bea4ad8.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](5526f598-ea6e-45d1-918f-52f13b3012bd.md) · *ft*
@@ -25,6 +34,7 @@
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](af1cd95b-a692-4375-a067-90280717f3d1.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](c88d99b4-8c6e-4551-83f4-556322ccf21f.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](d2e704d6-e739-4667-84e5-38cb93c6d13d.md) · *ft*
+- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](d585055e-b799-4bb0-8e86-9006db19c215.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](d6625f58-c88f-4270-8f94-f1118c9ce916.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](dd34bfa8-43fd-4594-ab31-a3ba87f2c3df.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](e788f60e-4a66-453c-8a40-c2ae6adcfe89.md) · *ft*
@@ -32,31 +42,43 @@
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](f689b8d3-09d5-4226-9d31-155ffd8c2622.md) · *ft*
 - [Friendly foreign influencers win growing following in China](c6d4689e-a564-4c46-bf0e-d7444733cf8e.md) · *technology*
 - [UK retailers increase Black Friday discounts while customers cut spending](59b73e96-ae00-4037-b540-3fe5088d2e62.md) · *ft*
+- [McLaren chief warns of F1 cost-cap rules inhibiting much needed tech investment](1bd7dc4e-e794-44ab-a47f-eaa48be48d78.md) · *ft*
+- [Tell Sid all you like — but he might not buy NatWest](e5f8823e-549c-4dbd-82e3-1d00e753f492.md) · *markets*
 - [Red Velvet: Chill Kill album review — mellifluous singing and a moreish beat](a76fd421-b8af-4a67-8632-86eaf5b4ae93.md) · *ft*
 - [McLaren’s F1 Lando Norris: ‘We’ve not started the last three years with confidence’](ed3a34af-0889-4e0c-89f5-0fac9c4b0d63.md) · *ft*
 - [Parallel US and UK elections could bring dangers](176d4b78-1e9a-45c9-8c3c-a74e758ec22f.md) · *technology*
+- [Hot House: The Complete Jazz At Massey Hall Recordings album review — sublime](603f33e8-2abd-476b-8ac5-b67c8bf50403.md) · *ft*
 - [Investors dump dollar in bet that US rates have peaked](7624df44-4d49-4c5b-b7a9-07334c2c2f3e.md) · *markets*
 - [Geert Wilders: the anti-Islam leader vowing to ‘put the Dutch first’](b0eedc72-b834-4def-8c77-27f0b2b76832.md) · *ft*
 - [Investors are funding 85% of dividends at one Taiwan ETF](07aacbbc-c320-4822-8d0b-6f9d93ea66a3.md) · *markets* (equities)
 - [Buying Silence — David Hooper on the cost of free speech](d3268272-82fc-4a01-b49c-4d40fb3cf55a.md) · *ft*
+- [Bank of England must hold firm in battle against inflation, says top official](c972ac84-7872-4917-abd4-d6831380210f.md) · *ft*
 - [Get the party started – eveningwear to dazzle in](2a53079a-0002-4290-9813-d7f84b75ee67.md) · *ft*
 - [The lessons of the OpenAI soap opera for Europe](f6c19a63-aa64-4bc9-8cbe-2dbd06e3e46c.md) · *technology*
 - [Why the breakdown of the 9-to-5 job is making us lonelier](97827e3a-4ece-4ada-a791-407bacfdfa9d.md) · *ft*
 - [F1 sponsorships steer towards a younger market](9f43b043-9804-4a36-b020-3ea256e71977.md) · *ft*
+- [Inflation-proof gilts: is it time to buy ‘linkers’?](4a437e00-90db-40a0-9614-eaf29cd692f4.md) · *markets*
 - [How BP’s ‘Sun King’ court enabled the rise and fall of Bernard Looney](8c558b8c-fde8-433a-b413-5d50f951289c.md) · *markets*
 - [This Plague of Souls by Mike McCormack — Ireland’s beauty and darkness](30ce27b3-03ea-4272-b8c0-eff2d6167c0c.md) · *ft*
 - [OpenAI turmoil exposes threat to Microsoft’s investment](72034362-2e7d-4bd7-a7ac-63b9d66aac4b.md) · *technology*
+- [Green finance: banks’ climate pledges undermined by woolly definitions](19e98016-8404-4832-a81c-110cb98646ec.md) · *markets*
+- [Finland warns Russia it is prepared to shut all border points over migrant pressure](5348ec64-010e-40f4-a27e-6d1252a0c537.md) · *ft*
 - [After years in the pits, F1 goes up a gear in the US market](4e931167-b0d6-48bd-bbbd-443837be5dc8.md) · *ft*
 - [Electric vehicle failures offer lessons for the next boom](5bb14a28-7ce5-4e0c-8469-fa97ee607de7.md) · *ft*
 - [Handel: Messiah album review — English Concert offers lively and comprehensive version](b7e93de8-ce80-4b68-8581-6381e5c8dcc4.md) · *ft*
 - [F1 team valuations continue to rise](9419bdb2-9aa4-4e02-bbe5-7c4c90ec4168.md) · *ft*
+- [Liberty Media pulls off its F1 Las Vegas bet](d3a3631f-3b41-42e0-9651-d36394ef6677.md) · *ft*
 - [André 3000: New Blue Sun review — rapper’s long-awaited debut is a New Age flute record](d091d0cc-845b-416b-b2ff-f8dbfbd73af5.md) · *ft*
 - [Go on the defensive: ETFs for a volatile market](62a248f1-b238-481b-803a-e23587636c2a.md) · *markets* (equities)
+- [Why banks are desperate to get into private credit](e3c3d1f3-0ebc-4199-b650-1562e8e7c8a4.md) · *markets*
+- [Huw Pill: ‘We are making our judgments. The markets are making their judgments’](3641d915-c373-4e0a-a154-9dbe44b30ba1.md) · *ft*
 - [Europe’s problem? It’s too attractive](870944ca-456a-4f83-b4df-e2ecc7dfafca.md) · *ft*
 - [Can Max Verstappen’s domination prove bad for F1’s business?](4c307775-869a-4ff7-8dd8-645c5625526a.md) · *ft*
 - [The most decorated mountaineer ever (and why you’ve never heard of him)](3cb37699-8ed6-48bf-bf1e-41fb19ac64ae.md) · *ft*
+- [The BBC’s ‘Planet Earth’ used to be supremely soothing. Now it gives me nightmares](68022f64-53e4-4417-9f23-8c9d318162cd.md) · *ft*
 - [Working It presents: How to master the art of schmoozing](e19e530f-aa1b-43a9-aeb6-6245efd5e2ea.md) · *ft*
 - [What the Dutch far-right win means for the EU](814b6384-b754-4f83-865c-8b056d0399bd.md) · *ft*
+- [Transcript: What the Dutch far-right win means for the EU](1265b641-9abd-4040-a182-c41657c60abf.md) · *ft*
 - [Israel-Hamas truce takes hold ahead of planned hostage release](647b2e15-8aed-49ed-ad44-6dfb2fe64b5a.md) · *ft*
 - [The growth equity phenomenon examined](ac8d8f8a-59fb-48f4-b3ee-1e2fbeb19e76.md) · *alphaville* (markets)
 - [What EU countries fight about when they fight about the budget](d76cc0f8-513e-4748-a457-d56ccfef2b7c.md) · *ft*
@@ -64,17 +86,26 @@
 - [Nissan to lead £2bn electric-car investment in Sunderland plant](fad2c53d-c91b-484d-9c7a-19a9dbce8166.md) · *ft*
 - [Boots offloads £4.8bn pension scheme to Legal & General](b348fe64-c9de-4a88-9c03-a6b1af48e382.md) · *ft*
 - [Alex Eagle: ‘It’s cosy, which really works with the gothic vibe’](a1d0fa18-bb59-465d-86f7-bbfcea8d35f9.md) · *ft*
+- [How to host a cocktail party](19fe11d3-8554-4245-bd21-d49b98e67782.md) · *ft*
 - [Ryan Chetiyawardana creates a ‘house party’ mood at his Thameside bar](ef262f85-5c7a-4357-9f1e-3b4c189db497.md) · *ft*
 - [‘My style icon is my boyfriend, Jarvis Cocker’: Kim Sion talks taste](efd101bd-6041-4f0f-b4f2-d462150f67da.md) · *ft*
 - [Robin Standefer and Stephen Alesch: ‘We never want people to feel like they have to leave’](1e41fa9f-35ba-4701-986a-831ffeee2d34.md) · *ft*
+- [Ashley Longshore: ‘All the real magic happens after midnight’](202c9d8d-43fc-4d91-b72d-5168a9cbf3ce.md) · *ft*
 - [The artists putting the ‘ooh’ in food](50793c10-5f2e-4e2c-8138-dc994ecbc8b5.md) · *ft*
+- [Rishi Sunak faces an ungovernable party that wants it all](e9f93f35-20eb-4ab4-9011-41efcabb3719.md) · *ft*
+- [The expert guide to dinner-party etiquette](19756a07-78e0-41a3-a928-0a6032b86ed5.md) · *ft*
+- [Jeff Zucker hits out at rival Telegraph bidders for ‘slinging mud’](381ae6f0-58d1-4a48-bd42-6a027ee41786.md) · *ft*
 - [FTAV’s Friday chart quiz](91038758-47cc-474b-b27b-da587172710b.md) · *alphaville*
 - [Who — or what — killed the sparrows?](4006f59b-01d9-4327-affe-2a1a7027b639.md) · *ft*
 - [Nanna Ditzel, the Danish designer you’d not heard of — until now](e1fb143f-1024-4695-ac14-b9d6b398ae61.md) · *ft*
+- [Cannabis redraws US’s 2024 electoral map](43e20ea8-4467-4823-9e39-686fd45c4306.md) · *ft*
 - [The real question over The Crown and the Ghostly Di](c92ca329-1bdc-4ab2-b64f-c3bd2e24dda1.md) · *ft*
 - [Peter Carlsson, Northvolt’s battery revolutionary](b918e2d3-7bc2-4345-b6ad-18e133abb0b7.md) · *ft*
+- [The desks where geniuses scrawled command a high premium](228fe050-4f46-4932-b8ff-ac9f65849c69.md) · *ft*
 - [Could younger homebuyers turn Belgravia from staid to ‘buzzy’?](6eedd463-a1c7-444e-87c6-bdc86b95b756.md) · *ft*
+- [An Ordinary Youth by Walter Kempowski — growing up under Nazi rule](25f82fa3-a2a0-49f1-af2d-e4e8d9dd029a.md) · *ft*
 - [Taiwan’s opposition fields rival presidential candidates after unity talks fail](2c157ffb-c28a-4200-b5b5-1143dcb1b705.md) · *ft*
+- [Jump in UK consumer confidence helps push pound to 12-week high](940643e7-4646-4d0b-8f17-899d97d13e5e.md) · *ft*
 - [Buy cheap and sell to rubes: a scientific guide to wine investing](6923fa7f-03be-4e32-a7bc-f4bd18d151e9.md) · *alphaville* (markets)
 - [Fargo series 5 review — offbeat crime anthology returns with Jon Hamm and Juno Temple](2dc9841a-45c1-4dc2-b881-c36055d0c22f.md) · *ft*
 - [Pride and caution for first-time galleries at Art Basel Miami Beach](f059e186-a750-44e3-a32d-4db6ba98e7ba.md) · *ft*
@@ -87,6 +118,7 @@
 - [Collector Estrellita B Brodsky: ‘They discounted any subject that had to do with Latin American art’](bd720fa4-fee6-43d5-a67f-8981c04623a2.md) · *ft*
 - [How Allapattah became the centre of Miami’s art scene](813d5e6d-d1fd-48d4-b601-0c849f0dc1cd.md) · *ft*
 - [From the art market to creative fungi: panels at Art Basel Miami Beach](e4c8a4c0-3375-4260-99f9-64a54efd31aa.md) · *ft*
+- [Art Basel Miami Beach launches its 21st edition as US art-fair competition heats up](67c63969-5214-4066-a560-eb867d3cb2f6.md) · *ft*
 - [Guatemala’s Proyectos Ultravioleta gallery offers new models for the art market](392b03fc-64f9-4b2d-8c61-8e985b04e3cb.md) · *ft*
 - [Crunching on crickets: Are edible insects a new frontier in curbing emissions?](802e94be-dba5-4564-8acc-43e950d7baba.md) · *ft*
 - [FT Weekend Quiz: Glasgow Prestwick airport, Beverly Hills and Trooping the Colour](a96bad91-251a-4673-a6f5-f22309944625.md) · *ft*
@@ -95,21 +127,29 @@
 - [How to fix Britain’s flashy economic announcements](4c8eb32d-b6da-47b9-99d1-823888d68316.md) · *ft*
 - [KPMG extends pay freeze to 12,000 UK staff](0d3ac8b4-7c5a-40e5-aeda-1af821cca7cf.md) · *ft*
 - [CZ takes risk with his biggest deal](e0a05089-387a-4060-be04-3a79cf3c0204.md) · *markets*
+- [Montenegro court clears crypto chief Do Kwon for extradition](04e6a6a5-78ba-4cee-b32c-ee1e8b58b9d2.md) · *markets*
 - [Brazil to propose financing plan to protect tropical forests at COP28](df19b473-e468-4c2a-a56b-692db26b0174.md) · *ft*
+- [Tying up two pointless loose ends from the UK’s Autumn Statement](d7040160-e809-4155-b79d-e181584093d0.md) · *alphaville*
 - [The Autumn Statement and your money](90823bdb-d409-40d9-abc8-efb3f50e3098.md) · *ft*
 - [Argentina’s Javier Milei backs away from dollarisation as central bank pick rejects role](f574a3af-fec2-41ed-b093-40bc9b20bdd2.md) · *markets*
+- [Hamas releases 24 hostages as Israel truce takes hold](1bae082b-f976-4453-b24a-45bdb13446c5.md) · *ft*
 - [Nissan: UK bet charges up carmaker’s electric plans](46daf80c-acb0-4c6f-98ad-b4550f0d70ae.md) · *lex*
 - [Ireland pledges to crack down on far-right groups after riot](dadfced8-a0ef-4f4a-8804-1566ddab6294.md) · *ft*
 - [Cathay Pacific offers cheap flights to help Hong Kong’s ‘patriots only’ vote](c294d27f-cefd-4d88-91dd-67858a8e5ddb.md) · *ft*
 - [The Lex Newsletter: is a leather jacketed CEO a sell signal?](9dad81fa-d72e-4a52-8628-9c30f2d1c3b2.md) · *lex*
+- [UK asset managers given go-ahead to launch ‘tokenised’ funds](42c8d75f-9066-4ed7-9485-127327d20edf.md) · *markets*
 - [UK ministers set out plans to make regulators better promote growth](8eb7c74b-29c5-42f9-8e11-aeefb99be4b5.md) · *markets*
 - [India fights back against soaring digital fraud](4c384149-bdb1-4bad-87ec-05b7fdec418d.md) · *markets* (technology)
 - [UK should do a ‘bit extra’ to restore Stormont, says former N Ireland leader](33538654-5a71-41dd-99c3-e86553e662fb.md) · *ft*
 - [Harland & Wolff: pier pressure prompts Scilly Isles ferry operator bid](ab28e46c-5953-498c-b1f6-24ea0e404ac3.md) · *lex*
 - [Geert Wilders faces early setback in Dutch coalition talks](c4557342-afec-456e-b93b-22ad4a64ceb9.md) · *ft*
+- [Sheikh Mohammed: Qatar’s hostage negotiator is no stranger to crisis](94f61ca0-86de-4f14-ae08-1f6432680487.md) · *ft*
 - [Horticulture has a growing problem](33b8d611-b9d0-4167-95d8-965335db0e07.md) · *ft*
 - [22 buys to get the party started](b4f8fb72-ab92-4cd7-ba10-9c7f90fb83e9.md) · *ft*
 - [Boots: one step closer to the block](2ffe61df-5036-4486-af66-b0827d4d0a97.md) · *lex*
+- [Non-executive takes a punt on Flutter’s prospects](5eb66ac0-d0b8-4f03-8079-fac93d8aa81c.md) · *ft*
+- [Investors’ Chronicle: Compass, Redcentric, Great Portland Estates](776abda9-b428-4b92-9041-5792c8d21002.md) · *ft*
+- [Diageo’s destocking hangover puts new chief under pressure](1b4c179f-a0e6-42fd-8f7c-69fc5e6706b9.md) · *ft*
 - [Online Thanksgiving Day shopping hits record as US consumers splurge](ca8b1667-ac43-4356-babf-07a89c9fcb22.md) · *ft*
 - [MP questions David Cameron’s role in Greensill Capital](155cccf3-4f57-45a1-a2f7-d102eafe26f0.md) · *ft*
 - [US retailers pull out all the stops to lure Black Friday shoppers](cdef80aa-df99-478b-b7e0-8aad61045663.md) · *ft*
@@ -122,13 +162,17 @@
 - [Slaying the worklessness monster is a thankless but crucial task](fa738879-e3e9-43d2-af81-a389153f71a3.md) · *ft*
 - [The Spac bubble and bust is one for the history books](83f0feba-5168-44da-90d7-b0aa11030cf0.md) · *markets*
 - [Letter: Tree-ticking treasure hunt](05005915-3b8a-4de7-890d-e51bf4e23544.md) · *ft*
+- [Letter: Still wondering how the crickets I ate met their fate](ac66abe8-af20-4a84-870d-7374219a69bc.md) · *ft*
 - [Letter: Closest I come to Parisian French is buying the FT](64536653-8d68-4671-ab63-0dfd373b67da.md) · *ft*
+- [Letter: Recalling the reluctant star of ‘The Red Shoes’](1075c85f-a46e-49b2-bb48-98d605ebdc2c.md) · *ft*
+- [Letter: Preprandial grappa is one way to ruin the palate](7c5ae3f3-2c97-4ca4-a34a-61adf4869a31.md) · *ft*
 - [Letter: Mining — without it, the energy transition will fail](10ad3f32-6e56-4154-934d-72f8140ee81e.md) · *ft*
 - [Letter: Learning and education — in finance it’s not the same](a4fba664-a163-4414-9d96-362b591ef553.md) · *ft*
 - [Letter: How fentanyl crisis echoes imperial China opium wars](e0722948-6691-48d5-a8c8-0ea1c37a1d80.md) · *ft*
 - [Letter: Mrs Astor’s Four Hundred and American snobs today](8641cb04-a0a8-42be-9192-64cf76aeea40.md) · *ft*
 - [Letter: Art or activism — Tate Britain is right to update its remit](d0eca759-c981-42bf-b4f5-d13f2f02b924.md) · *ft*
 - [Lloyds digital shift puts thousands of jobs at risk](6bf3e258-bc6a-4414-95aa-b706cd372439.md) · *ft*
+- [Keir Starmer open to a deal on Elgin Marbles](10e88cc2-b1f5-43fa-a403-df3d2cadc18b.md) · *ft*
 - [Remember the untemperamental geniuses](2036f049-2929-42bc-b8af-bfe269e4eba3.md) · *ft*
 - [Bear witness to both your challenges and triumphs](c26aa06a-ae2b-47d0-9357-8173b154c3ff.md) · *ft*
 - [How old is too old for your profile pic?](1f4f7254-7602-44cf-b792-0cf77987c8d7.md) · *ft*

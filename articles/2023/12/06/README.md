@@ -1,41 +1,75 @@
 # 2023-12-06
 
-41 articles · [December 2023](../README.md)
+91 articles · [December 2023](../README.md)
 
+- [Letter: Kyiv will be keeping a close eye on US elections](cc883d66-ab3f-4f61-b67b-1630a3ed65ef.md) · *ft*
 - [Letter: Kissinger’s diplomacy featured his sharp wit](3e74f037-9c69-42c7-970d-2748e3d378b7.md) · *ft*
 - [Letter: Business school approach overlooks goodwill factor](ec753bfd-5f96-441d-9f75-f74b3338100c.md) · *ft*
 - [Letter: How armchair investors can avoid risky bets](55dcd09a-0f1d-4676-a967-aacff37cf18c.md) · *ft*
 - [South Korean display industry still paying a heavy price for Chinese deal](ccb8f047-d21c-4251-bf18-e53921a2e008.md) · *technology*
+- [Nearly one in five English councils at risk of bankruptcy, says LGA](82a841b1-fec7-4ed9-bfae-cfbb537c6b38.md) · *ft*
 - [Letter: ‘Red list’ work­ers boost the NHS and their nat­ive coun­tries](94cd30e0-0e64-428c-a1da-7470825bdf52.md) · *ft*
+- [Joe Biden ‘not sure’ he would seek re-election if Trump were not running](a0514ea5-46b7-437f-870f-f8601c7d7a43.md) · *ft*
+- [Rio Tinto rosy on China over uptick in manufacturing activity](aa28265e-d268-444a-a2dc-3d2a245c3fd2.md) · *ft*
 - [FTAV’s further reading](7ccc9c7a-1f66-44e2-bcd6-9d119b79068d.md) · *alphaville*
+- [Tell us your cultural prediction for 2024](8edf74b6-aee1-42e3-855c-e1068e555eee.md) · *ft*
+- [Could COP28 catapult the carbon credit market?](c4e60864-48f2-4b2e-b78c-d42de9c96d12.md) · *ft*
+- [The crackdown on Ukraine’s oligarchs](b16bf75d-ce45-4d4d-ab39-32af6d7e089b.md) · *ft*
+- [COP’s love-hate relationship with business](0f22aac6-2907-420a-abaf-6b85da5f40bf.md) · *ft*
+- [No 1 Poultry lender Bank of Ireland faces loss on home of Coq d’Argent](87e3f9e4-e816-4e77-9ca2-447075f16333.md) · *ft*
+- [Ukrainian truckers blocked in Poland: ‘People forgot our war’](fdb5a794-67fc-4125-8a74-687e0fe55f7b.md) · *ft*
 - [Société Générale to become first big bank to list a stablecoin](cd733a7c-2e74-412f-b234-6f495c118cc6.md) · *markets*
 - [Economists see Fed keeping rates at 22-year high until at least July](8c8fdc12-960f-4c91-bda6-e1a578db44ec.md) · *ft*
 - [FT book award winner Amy Edmondson: Fail fast, fail often-mantras are ‘sloppy’](01072b62-29d6-4758-81af-8b14dacdd653.md) · *ft*
+- [Return of rich tourists and weak yen helps Japan escape luxury downturn](960dd28b-beb9-4191-b987-14f805f538e7.md) · *ft*
 - [Military briefing: the Israeli bombs raining on Gaza](7b407c2e-8149-4d83-be01-72dcae8aee7b.md) · *technology*
+- [The looming land grab in Africa for carbon credits](f9bead69-7401-44fe-8db9-1c4063ae958c.md) · *ft*
+- [How much money can I give my grandchildren?](da6e12d7-21c7-48c5-9d3e-740aabde93c3.md) · *ft*
+- [A failed property empire sheds its party planners and jet crew](7ad1fbd7-4ef2-41d7-9d38-b82f3fa1aa5c.md) · *ft*
+- [Transcript: The crackdown on Ukraine’s oligarchs](af18e077-347a-47e7-8709-02a3a6a2d009.md) · *ft*
+- [UK backs chipmaker Pragmatic to boost domestic tech manufacturing](067ee2b6-505c-4995-8d46-cd4eb796a38b.md) · *technology*
 - [Exuberance creeps in](e73dac6f-e3de-417d-8a06-c009ecc43765.md) · *unhedged*
+- [Tui considers delisting from London](777f747b-5c6c-457e-8737-6f19ced06a83.md) · *markets* (equities)
+- [BAT to take £25bn hit on US cigarette brands](a08bdcc7-78e0-4066-b2c7-790feac74712.md) · *ft*
+- [UK government appoints veteran TV executive Samir Shah as BBC chair](91ccaab7-298c-4e7a-ae62-684ddc3a6d69.md) · *ft*
+- [As with New Labour, Tories are stuck in cycle of tough migration policy](824f78c0-e722-414e-b12e-76f63f40d06f.md) · *ft*
 - [Eurozone banks ‘greenwash’ loans to big polluters, ECB says](82ed86c0-4141-415c-b88c-a22672c2424b.md) · *markets*
+- [Boris Johnson admits UK ‘vastly underestimated’ Covid threat](f93bd1ed-2936-40e5-b222-550232b695a6.md) · *ft*
+- [Yesterday — a history of how we got stuck in the past](7bb814ef-52e6-44ba-8584-69851d35ca71.md) · *ft*
 - [Spiced pomegranate-glazed roast duck — a Ravinder Bhogal recipe](e3cf278d-0768-4e7b-877e-c8f3ab96b8ea.md) · *ft*
 - [KPMG restructuring spin-off Interpath falls to £10mn loss](9d6ed1f6-71cf-4173-86ed-fe32e8e34316.md) · *markets*
+- [Bank of England warns about risks in private credit and leveraged lending](def3be28-dc2e-4d81-9a2e-84d621e12279.md) · *markets*
 - [Sorry America, China has a bigger economy than you](c406ef56-bc43-4cdc-8913-fbaced9b9954.md) · *ft*
 - [UK investors return to equities as global markets stabilise](b7c16482-398e-497a-a5b3-fe9028ffb46e.md) · *markets* (equities)
 - [The Bank of England is still v v worried about Treasury basis trades](385532a0-c942-4d92-b065-422bac7fed8b.md) · *alphaville*
 - [UK construction activity contracts for third month in a row](e2421e22-c6b3-47ae-b527-0a09a59927fa.md) · *ft*
+- [UK watchdog bans adverts by 3 airlines over ‘misleading’ green claims](b014f348-2572-4ea4-b06f-cf49c6b1e106.md) · *ft*
 - [A new calendar hopes to revive the real spirit of advent](faa05818-a55f-4317-a74b-637bae73004d.md) · *ft*
+- [Italy formally pulls out of China’s Belt and Road Initiative](946636dc-2fa1-4b2b-a83b-84478f804a83.md) · *ft*
 - [EU offers battery makers €3bn to jump start electric vehicle industry](7afd030d-5097-445e-b111-bf78763f57c8.md) · *ft*
 - [Hedge fund trader at heart of cum-ex scandal extradited to Denmark](6af6ef80-5104-48b3-862e-2097115727d2.md) · *ft*
 - [Vladimir Putin meets leaders of Saudi Arabia and UAE in whistle-stop Gulf tour](e2c1b3d8-4626-49fd-bcdc-5596856e9cbb.md) · *ft*
+- [Deduction from silence reveals position of missing cards](0c8e781d-dc0d-4e5a-b871-5f8aa30b5ec0.md) · *ft*
 - [The Conservatives cannot get off the immigration hook](8bc1be3a-3ffc-4604-b122-13672bb63470.md) · *ft*
 - [China’s Xi Jinping meets EU leaders for high stakes talks](527e4822-b89c-4c98-81d5-92a01ca875b6.md) · *ft*
 - [Coventry bid for Co-op Bank could return lender to mutual ownership](4fd3d6e2-277f-4938-9b97-00431523c989.md) · *markets*
+- [BlackRock to roll out first generative AI tools to clients next month](3f3431f1-d6dc-4310-9edc-3bc8cdc46caa.md) · *markets* (technology)
 - [G7 to ban Russian diamond imports from January](cc636fc6-607c-41ce-8fd4-ade2337f24ba.md) · *ft*
 - [Recep Tayyip Erdoğan demands US F-16 jets for approval of Sweden Nato bid](22c9ba4e-554c-4588-aa56-304207214853.md) · *ft*
+- [UK fraud agency opens probe into aircraft parts supplier](b7002316-eada-49e2-9224-5fa6f1cb0c17.md) · *ft*
+- [ExxonMobil aims for higher oil production with capital spending boost](ec83a0da-c77d-4f28-b583-242398d93d22.md) · *markets*
 - [Bruges is in full Christmas mode but no gifts for local homebuyers](bd2ac252-a602-4300-b435-9ccb4f6d613c.md) · *ft*
 - [BAT: Camel’s broken back is last straw for investors](1bb14722-2aec-43bc-8f21-dd5b46039d3d.md) · *lex*
 - [Immigration minister quits as Sunak unveils new Rwanda asylum bill](dff09cc5-0a71-41b8-a12d-d9e352975006.md) · *ft*
+- [The joy of being a great deputy](4bff516f-6b53-4563-b356-b4177f94b3b1.md) · *ft*
 - [US brings war crimes charges against 4 Russian soldiers](aa7609da-4b17-41ef-84c6-0ca21548bb2a.md) · *ft*
 - [Meta’s platforms were ‘prime locations for predators’, lawsuit alleges](69f9d6dc-9521-4cfb-b790-88d05cf21698.md) · *technology*
+- [Economists expect Fed to hold rates at 22-year high until next July](88ce47d6-496d-412b-b5a6-45cca14e18a9.md) · *ft*
+- [US Senate Republicans sink Ukraine aid bill in dispute over immigration](8393572d-d877-4000-bb92-f6d81104c7ca.md) · *ft*
 - [Tesla meets the European social model](c5477239-23e0-4cb5-887e-d399cbaaed39.md) · *ft-view*
+- [FirstFT: Republican rivals turn on Haley](b882c063-f5c3-4b14-9113-8beebd5b9543.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](06881318-c470-4332-8d8a-eccdae835d5d.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](0c0c4285-29ed-4086-a431-d58ee4504bca.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](0cc55347-d5a7-4e0e-a525-45f9a2779602.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](3030fef9-2d12-4367-b9f8-4659940a0dc1.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](44eef9f9-4340-4d30-a57e-943fd9c86699.md) · *ft*
@@ -43,3 +77,19 @@
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](5dc9c17a-c336-4d4a-af41-037676efc50e.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](6992b52b-0b00-4ca3-b4b9-10ba8f3ca4d6.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](71e96d98-8096-4d13-98ae-abec4eeeb395.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](74589618-c837-4641-a2f4-ae4c303e15b2.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](7b17840d-4e04-4c68-b385-8a445ded9838.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](7d8b54fa-fc2b-43a3-846a-8bf660c9a30c.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](7f13dbb3-a34a-4ecd-a37a-85b8f8aaf300.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](87adca42-1fd4-458c-bf2e-422acb712bd8.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](8f5ec382-a7df-4b9a-8f83-3f8c631d70e1.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](9414e5ce-5438-424a-b87c-63d82bc0d76d.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](983df4e0-375a-434d-ab2e-99f15d34ac3d.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](aa353972-3e8a-431a-bca2-b767462ebaab.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](b04e6527-232f-459b-ac2b-921c6222fefb.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](b35cc01a-92aa-4d97-987b-119b5f029790.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](b882a246-3e9c-40fe-9b25-1104b90d1ab3.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](bd026d43-b7a8-4c8d-9e82-cd72b154515b.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](dbb31733-5b67-48e1-aed4-824dbe66981f.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](f231c581-4b76-4178-a582-d9f2fd50f2d4.md) · *ft*
+- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](f5a05bef-3645-4bd5-844f-f59f96a34563.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-11-08
 
-156 articles · [November 2023](../README.md)
+167 articles · [November 2023](../README.md)
 
 - [Charles III announces his government's plans](f3489cfa-d0cf-448f-b436-d5e873373ab3.md) · *ft*
 - [Correction: Vivendi](7ef5df8d-32df-4643-84d5-7dc5b8cf4c1b.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Best advoc­ate for a deaf child is an informed par­ent](4df89fda-272c-44b8-8458-e8749216bc76.md) · *ft*
 - [FT Crossword: Number 17,569](7415fa56-d8bd-4856-88df-c1accc23c2ec.md) · *ft*
 - [UK recruiters register sharp rise in jobseekers as employers cut back](397fdd9d-1757-4108-80ce-1e0b2a2bd3a9.md) · *ft*
+- [Labour MP quits front bench over Starmer’s stance on Gaza conflict](e999ea7a-51e9-4440-89c2-ecd1dfb276b5.md) · *ft*
 - [Google/Epic: game designer unlikely to win battle over app fees](25204eae-beda-4413-b640-2763af488a69.md) · *lex* (technology)
 - [Letter: Lurches in money sup­ply are proven Brit­ish men­ace](db6f5c8d-4ad4-4b20-9632-86680e02188e.md) · *ft*
 - [Six champions of generative AI innovation](0138bbd5-4266-48a2-a81f-c04549fa4f00.md) · *technology*
@@ -33,9 +34,11 @@
 - [Central bankers split on whether war-related energy price jump would fuel rates](558d9b8a-d281-4ae9-8815-016710a3d81a.md) · *markets*
 - [Letter: Spain’s Catalan amnesty will not foster genu­ine recon­cili­ation](d6d00eda-1002-498a-9f40-642e237f74bd.md) · *ft*
 - [Cellist Abel Selaocoe: ‘What I love is being able to tell a good story’](a1d4056f-48cd-48bc-afdb-8616634c72d1.md) · *ft*
+- [Google and prominent telecom groups call on Brussels to act over Apple’s iMessage](ec2ec699-a91c-4389-b1a9-ae06dca836d5.md) · *technology*
 - [Investment trusts: understanding discounts — friend or foe?](bbbeaa24-368e-451e-b23a-7156f1d37505.md) · *markets* (equities)
 - [How can we save money on divorce fees?](0ed772a0-35d5-44f5-9991-eeacc31c97b0.md) · *ft*
 - [Claudia Sahm: ‘We do not need a recession, but we may get one’](3213f700-26a7-4d84-aca0-d7cc5bf11484.md) · *ft*
+- [Fall of a ‘trailblazer’: what WeWork’s bankruptcy means for flexible working](ee435941-4555-4476-afed-d10db2da9132.md) · *ft*
 - [Ron DeSantis’s biggest donor is considering backing Donald Trump](1c4d3643-dee7-4070-b74a-f2baf1a57dc8.md) · *ft*
 - [The splendid reinvention of Abbaye des Vaux de Cernay](8edfc3fb-9e75-44f3-9287-6b4e95795459.md) · *ft*
 - [Carlyle finds a new cost-cutting target — itself](a6eaa361-a387-4d40-b91c-1481ba81ae2e.md) · *markets*
@@ -43,6 +46,7 @@
 - [‘Hot mess’ as Earth heads for warmest year on record in 2023](3ea3a692-dc36-4748-b3c3-d0c8bba5b86f.md) · *ft*
 - [Soaring wage growth risks blunting eastern Europe’s edge, IMF warns](fd88d374-ebd7-4905-b822-d40ad59d52d6.md) · *ft*
 - [PwC Australia cuts more than 300 jobs after tax scandal](71eef3da-2223-439b-96dc-12919f31c669.md) · *ft*
+- [The crypto ATM business is somehow still booming](e627c64f-fe63-4963-8ed4-e58f25cbd32b.md) · *alphaville* (markets)
 - [Why Brussels is seething at Italy, Germany and Austria’s migrant plans](3917ffac-e7ca-49d7-8043-ff5dd7d42e79.md) · *ft*
 - [What investors should know if Trump wins in 2024](59acb713-de32-4436-8c23-723dbe1bef87.md) · *unhedged* (markets)
 - [Luxury brands slow to improve transparency as consumer pressure grows](8327c1b7-eb41-41b4-996c-6146b949913c.md) · *ft*
@@ -52,6 +56,7 @@
 - [US lends $553mn to majority Adani-owned port in Sri Lanka](f5111240-7d00-426e-b7ef-d340c7ec59f5.md) · *ft*
 - [Scania to launch pay-per-use electric truck joint venture](b97911a3-ecc1-4c0e-89a8-1dca01fa3ce8.md) · *ft*
 - [Pub quiz showdown: Alphaville vs Unhedged](d5c831b3-2288-4064-b15c-fca5197c0764.md) · *ft*
+- [Bayer chief blasts conglomerate’s performance as ‘unacceptable’](e3c404cd-c95a-4eb2-8d87-19a2e1c78de5.md) · *ft*
 - [FTAV’s further reading](188670a6-5773-423a-a831-b5227eb550e1.md) · *alphaville*
 - [Fresenius sells fertility business to KKR and GED Capital](419250d5-3a3d-459f-ad1c-061af98c53b1.md) · *markets*
 - [Looking ahead to 2024’s biggest horror show](5609bfe0-1a4b-4ba5-b8f0-64429111cf18.md) · *alphaville*
@@ -60,6 +65,7 @@
 - [King’s Speech: Sunak’s strategy is divorced from reality](c94e5222-923e-41c1-9983-762fa0fcddd2.md) · *ft*
 - [Lloyd’s of London pledges $50mn over ‘central’ role in the slave trade](5ff122a2-61f9-4f14-b112-cfba7a4b2f00.md) · *ft*
 - [Bridge: Assess from which side of the table a lead may hurt more — then ‘right-side’ your contract](04a29313-6992-4b52-94f7-57eb84adf690.md) · *ft*
+- [BDO partner pay drops on higher spending and new hires](3cb94f0e-137e-4f79-9137-0b0c1588ff27.md) · *ft*
 - [Bank of England’s Andrew Bailey says ‘too early’ to talk about interest rate cuts](e5070880-f665-47b1-b8ad-dc3fbc3f5978.md) · *ft*
 - [EU to move ahead with Russian diamond ban next week](cb880ddc-cdde-4aa4-b66d-92b8fd277de4.md) · *ft*
 - [Political adverts must disclose the use of AI, Meta says](2af12eb2-6967-49fc-aecb-4f9cea3a8b08.md) · *technology*
@@ -71,6 +77,7 @@
 - [Will big bets on critical minerals pay off?](2c4f9bdb-eead-47ad-b2b4-79729aaab035.md) · *markets*
 - [Offshoring the euro: London calling?](1396607d-c612-46ad-bee3-3d7c0c4c07bd.md) · *alphaville* (markets)
 - [Jeremy Hunt rejects calls for £1bn for NHS in England to cover strike costs](ee4c126a-55af-4ae9-9c82-a84ca92f45b6.md) · *ft*
+- [Polish truckers block Ukraine border crossings](2ef45291-e879-4ad6-b373-abf94ce3935e.md) · *ft*
 - [Crédit Agricole warns of slowdown in mortgage demand in France](cbf2067c-7457-48a1-b216-8634e13d0c50.md) · *ft*
 - [Big hedge funds pay ‘silly’ money, says founder of Europe’s largest manager](94422a16-5e9c-4f67-bb63-c8879c2da5c4.md) · *markets*
 - [The strategic confusion at the heart of Rishi Sunak’s final push](56928e40-4f69-4649-8978-35eafb74d236.md) · *ft*
@@ -85,6 +92,8 @@
 - [UK sanctions oil trader Paramount and others over Russia ties](cf2a5151-456f-4361-a13f-5e339109d09b.md) · *markets*
 - [How the seaside sauna craze swept Ireland](1d075f36-6e58-485e-ae53-f4b93fe73d6a.md) · *ft*
 - [Turkey clashes with EU over stance on Hamas](8b6e72ae-b62e-4d5b-9322-2745024e9799.md) · *ft*
+- [There will be no peace in the Middle East without politics](f6ef59c3-b1a5-4772-9266-b9fc2c4e3abf.md) · *ft*
+- [UK Supreme Court gives go-ahead to Danish £1.4bn tax fraud case](275145d5-8194-48f9-a678-895032463284.md) · *ft*
 - [Portugal’s economic plans in disarray after PM resignation](1a0a68b4-bbbd-4e89-aa56-c15c88549253.md) · *ft*
 - [‘Addictively beautiful’ and increasingly unaffordable Vancouver](8ccdd871-afc3-4479-a4f3-f5ca5837df79.md) · *ft*
 - [Channel 4’s independent production quota to rise in UK television reforms](a669f037-5254-4d20-a960-3f2dd92505d9.md) · *ft*
@@ -145,9 +154,11 @@
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](a2ec0f37-04dc-4afb-9ec2-b0551756af3b.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](af24581e-041f-46f7-974d-289875a489f3.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](b4b25143-0466-4d93-a357-28ed90a76e2c.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](b62f0517-f35e-465d-b9de-406f1427a670.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](bf25f7fa-0548-4724-b451-7d7359503fd4.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](c82b3e75-67f2-44af-8cd9-32bf3c30bd0e.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](c9ff03c2-3d27-4dc4-9bbb-b5a737983722.md) · *ft*
+- [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](ccb5e2f8-0a22-44d4-973c-e77af0972586.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](cdcc69c0-bea2-4d84-8245-9e3abb19cece.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](d0068f1c-24e3-4a57-a3be-5e9ca90cd927.md) · *ft*
 - [News updates from November 9: S&P 500 snaps win streak, Ransomware attack disrupts Chinese lender ICBC](d16dcec5-8266-4573-bfa2-fe325142e93e.md) · *ft*

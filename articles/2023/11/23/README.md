@@ -1,12 +1,15 @@
 # 2023-11-23
 
-65 articles · [November 2023](../README.md)
+90 articles · [November 2023](../README.md)
 
 - [Letter: Retailers miss a sales trick if they ignore the elderly](35d8f11e-6fa2-4be3-8692-0c1bb981217b.md) · *ft*
 - [FT Crossword: Number 17,582](f37535e3-928f-4211-ab52-e4ece8fa28d1.md) · *ft*
 - [Sam Altman reinstated as OpenAI chief](b54fc6f7-7b79-4d4f-8a99-731f7e55223d.md) · *ft*
+- [Letter: Spain’s amnesty: the norm rather than the exception](050c8599-c6c5-490b-9cca-d9d26ecd4dde.md) · *ft*
 - [Letter: Gen­er­at­ive AI — an ath­lete trained for one dis­cip­line](26f2ac8f-4f4b-47f8-b519-776b98dab945.md) · *ft*
+- [Letter: Latin America should bet on wind and solar, not fossil fuels](7e137b0f-35ff-45f0-8df0-f4ab1cbd9edc.md) · *ft*
 - [Japan’s clash of titans could be the boldest trade of the year](774850b4-5569-493e-988b-4509932ec96f.md) · *ft*
+- [Transcript: Autumn Statement Reaction](40c9ed81-ff7a-471e-ab2b-7776049adbd6.md) · *ft*
 - [Ousted OpenAI board member on AI safety concerns](434c2df7-1f06-4206-9155-49d56d5e4978.md) · *ft*
 - [Q&A: How will the Autumn Statement affect me?](518e7467-6d93-41bc-bbc2-e9666ba46464.md) · *ft*
 - [Transcript: Ousted OpenAI board member on AI safety concerns](41dc7803-d5d4-4c33-b6a8-bbea41d38b8a.md) · *ft*
@@ -15,8 +18,10 @@
 - [Why the race to host world sporting events has slowed to a halt](5f28228e-8058-4168-9209-70d5f174912d.md) · *ft*
 - [US investors shun costly passive ETFs as actives gain ground](a0ff5de0-edea-41f4-b15e-222a2f3824c3.md) · *markets* (equities)
 - [What women designers have brought to fashion](1efa8745-43f1-47e6-b798-756238263032.md) · *ft*
+- [The downfall of Leon Black](d4053a77-db5d-424f-a694-d772ebc0bca8.md) · *ft*
 - [Ukraine: the new fissures in a society under strain](2b0c050f-f776-4292-8ce7-884beceef4be.md) · *ft*
 - [The downsizer’s dilemma: how the property market is trapping would-be movers](d46b742b-b906-4c51-8468-112798cc8ee4.md) · *ft*
+- [Warrior pieces – how jewellery toughened up](6cf9063f-3bb6-4e8f-ad54-8d176f4b1e37.md) · *ft*
 - [Donald Trump would gut Joe Biden’s landmark IRA climate law if elected](ed4b352b-5c06-4f8d-9df7-1b1f9fecb269.md) · *ft*
 - [Changing tastes hobble New York auction season](f9d1bfbb-d519-4770-b0fa-e9f4cf3844a1.md) · *ft*
 - [How Germany’s ‘debt brake’ broke the budget](60674329-5be3-4802-a05a-851ee2990efd.md) · *ft*
@@ -29,20 +34,33 @@
 - [Binance’s crypto dominance under threat after loss of founder Changpeng Zhao](fe528c26-a39c-4488-bbb7-5feaa5ed3b54.md) · *markets*
 - [Transcript: How united are Arab and Muslim leaders on Gaza?](b7911ce8-880d-4667-9259-776930dd38aa.md) · *ft*
 - [How Silicon Valley reunited Sam Altman and OpenAI](a9b43514-9bef-42eb-92a0-f8af76c56816.md) · *technology*
+- [EU and Canada preparing show of friendship at joint summit](9f98261a-9900-4bef-b96a-e53e54256a24.md) · *ft*
+- [FTAV’s further reading](5b9c4552-f567-4b43-9141-09886af5030a.md) · *alphaville*
+- [Microsoft’s chip move and Disney’s India dilemma](22cb62d7-1b11-466d-8146-79cbdfc05875.md) · *technology*
 - [Chinese shadow bank Zhongzhi faces $36bn shortfall after ‘management ran wild’](4f46e278-971e-49f0-ab05-47b3a57997ec.md) · *ft*
 - [Israel-Hamas truce and hostage deal to start Friday, says Qatar](8a08dcfc-0822-40d7-bc53-a7d079799c2c.md) · *ft*
+- [Virgin Money profits hit by rising bad loan provisions](04faad63-4371-47a2-bb85-726b61fa5820.md) · *ft*
+- [UK energy price cap to rise by 5% in January](39b40e8a-464a-4688-bd4c-664f399b31e9.md) · *markets*
 - [Tax cuts today, impossible spending cuts tomorrow](12a14570-cb33-4bc2-8262-9ab3ee2ccf78.md) · *martin-wolf*
 - [Jeremy Hunt defends tax cuts despite pressure on public services](8db41ac4-16d4-406d-b02c-5108c680af6e.md) · *ft*
 - [The damp squib Statement](a4a6d44b-6b1e-40a7-96b5-400edf9487bc.md) · *alphaville*
+- [Sunak under pressure as net migration to UK hits record 745,000](9ac523da-1c15-43e8-9ccc-bbfdbce4b74a.md) · *ft*
+- [Geert Wilders’ win in Dutch election is a boon for Europe’s far right](e7b7b93f-166f-4043-a1c4-a6943693f33e.md) · *ft*
 - [Deliveroo’s sub clause keeps the wheels turning](422662fc-6ce6-4562-bafc-29ec16526351.md) · *alphaville* (technology)
+- [Far-right Dutch victory puts European liberal democracy on defensive](fb6a8318-d2c7-449c-8114-26cae3ec6941.md) · *ft*
 - [Baudry Greene, London: ‘This is how I want to eat now’ — review](eed5b4d3-f2b3-42b3-b12d-afdff34bd3fe.md) · *ft*
 - [How to tackle your inner climate denier](108727c5-abd0-4194-b961-2676257a34b9.md) · *ft*
 - [Hipgnosis seeks new auditor as it faces legal action](8c7069fd-70fe-46b2-b082-ca0fb0a618fa.md) · *ft*
+- [Biden needs a ‘Goldilocks’ answer to electric vehicle subsidy question](eb30b3be-a6a7-4046-a74b-b53d08bcb5d1.md) · *markets*
+- [WHO asks China for data on ‘undiagnosed pneumonia’ cases](c1ef57d8-1e80-47e2-ad49-a56170b3e1c9.md) · *ft*
 - [Resonac: fertilising growth for the chip industry](40769279-972a-4667-b405-0536119aafae.md) · *lex* (technology)
 - [OpenAI has just fused its corporate ‘kill switch’](8279eb63-395a-4ff2-99c3-250409e03941.md) · *technology*
+- [Jeremy Hunt criticised for downgrading climate change in Bank of England guidance](554043b3-a5a1-44d2-a360-5187e1523dc1.md) · *ft*
 - [FirstFT quiz: the week in news](5693005a-c305-45b4-b5d6-bebd34eb5b36.md) · *ft*
 - [How to embrace misfires, setbacks and flops](56ab793a-4ed4-4795-ba11-a76331f9b973.md) · *ft*
+- [China property: running out of options as fallout spreads to shadow banking](916fbbcc-8beb-4437-bc09-d4d0bac1fbbf.md) · *lex*
 - [New York law unleashes ‘avalanche’ of historic sexual abuse claims](8c1aa6a0-d2c5-4073-b9ad-2dece3724ae2.md) · *ft*
+- [Polish truckers extend Ukraine border blockade](8ce3b3b5-b2b1-4871-baec-394bc74e8911.md) · *ft*
 - [Treasury clearing 101](9b05358e-0c63-4faf-8867-1a315e6b9443.md) · *alphaville*
 - [British tech tycoon Lawrence Jones guilty of rape and sexual assault](2314fb09-7f58-45e1-86ab-4767e9139ad3.md) · *technology*
 - [Paul Taylor dance company, New York review — poetic dramas](7c4658e4-879a-44fe-922a-8fdc81d91a26.md) · *ft*
@@ -51,11 +69,17 @@
 - [UK households to be £1,900 poorer by 2025, think-tank says](1be81df1-8d75-4a43-8da0-a9735a3e88ee.md) · *ft*
 - [IPOs: start-ups that missed their moment risk alienating employees](b838de69-19cf-4737-9554-e1824d3e2f8b.md) · *markets* (lex, technology)
 - [Hot property: five homes for sale where the weather is still warm](53436770-3069-405b-9324-72194ddb9949.md) · *ft*
+- [Maestro film review — Bradley Cooper’s Leonard Bernstein is electric and intelligent](deab7dee-12f0-417e-b0df-2139d1f2394e.md) · *ft*
 - [Leave the World Behind film review — Julia Roberts and Ethan Hawke face Airbnb apocalypse](1586b561-36f4-4e72-9faf-7dd23df3fed0.md) · *ft*
+- [Wish film review — a cautious Disney fairy tale caught between old and new](4faa5967-b0a8-4130-a692-425a39b783aa.md) · *ft*
 - [The Eternal Daughter film review — double Tilda Swinton haunts ghostly hotel chiller](93f067b6-8d78-4eed-9b9a-9c8f24071935.md) · *ft*
+- [Alleged plot to assassinate Sikh separatist complicates US-India ties](66809c9a-1a0d-4e88-adbf-5b2baece6aac.md) · *ft*
 - [Jeremy Hunt has not done nearly enough to alleviate hunger and hardship](fb407dcc-24fc-4f3b-b9b7-65fd3f5d29cd.md) · *ft*
 - [A much-needed truce between Israel and Hamas](7171b1ba-ffbb-4d5a-a61f-9df53162fd10.md) · *ft-view*
+- [EU approves tranche of Hungary’s frozen funds](6fabd355-c8ca-4ea6-b905-8a536f8d087b.md) · *ft*
+- [The Upside-Down World — Benjamin Moser’s revelations of the Dutch masters](46d11c31-bfc8-47a0-b5d1-d46bdb081563.md) · *ft*
 - [Recording artist Mr Eazi’s insider’s guide to Cotonou](5edebffb-4992-432e-81c2-f2a2265591e2.md) · *ft*
+- [Brexit brings with it a new kind of uncertainty](f097516f-3fab-40be-a883-4654332e2e59.md) · *ft*
 - [Greek leftist Syriza party suffers wave of resignations](46f692e9-3753-4740-b3ad-37d4693b40d9.md) · *ft*
 - [Crypto power struggle enters new stage with Binance settlement](10599688-464a-4a7b-83ca-8510aec8edc2.md) · *gillian-tett*
 - [Germany to suspend borrowing limits for fourth year after debt brake ruling](c0d9c754-a9c0-415c-bdaf-03af3bf191aa.md) · *ft*
@@ -66,4 +90,5 @@
 - [Jeremy Hunt’s tax cuts leave poison pill for next UK chancellor](4b7e81d7-ced7-4515-9a35-bbe05d9714c8.md) · *ft*
 - [What the London Stock Exchange really trades](11158b2b-0bb2-4558-997f-ef2b67c57bb3.md) · *equities*
 - [Rioting breaks out in central Dublin after stabbing attacks](4b01c118-6405-4548-953d-6ba26042fef0.md) · *ft*
+- [FirstFT: Israel-Hamas truce raises hopes for hostage release](5afbf9ff-d028-4d91-81f5-69e195dd54ff.md) · *gillian-tett*
 - [Israeli intelligence ‘dismissed’ detailed warning of Hamas raid](277573ae-fbbc-4396-8faf-64b73ab8ed0a.md) · *ft*

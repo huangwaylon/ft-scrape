@@ -1,6 +1,6 @@
 # 2023-10-23
 
-193 articles · [October 2023](../README.md)
+195 articles · [October 2023](../README.md)
 
 - [Toyota nears mass production of solid-state batteries](6224f235-568c-4e2f-8247-e7dacf0ef20c.md) · *ft*
 - [Letter: Farcical yet fascinating](6943cc14-cfde-48d8-ba19-5895a273b8d4.md) · *ft*
@@ -186,6 +186,8 @@
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](eca65b47-7658-49dc-a492-067a44cb7d11.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](ed8ac224-6543-413f-af04-04a162b94750.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](efda4cbf-7d29-4f57-affe-96d291fd2d74.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](effa135b-dfc3-4c08-9d50-a76c6b764bdc.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](f3fdbe86-2af8-49ce-818e-16b44c3ba21b.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](fd37874f-f63e-4979-b2fd-a1d073df8b03.md) · *ft*
 - [FT Crossword: Number 17,556](17d968f5-fe17-41aa-96b3-c230cfbdab3b.md) · *ft*
 - [Letter: Hamas shows Gazans ‘noth­ing but dis­dain’](c930f3f2-afec-48b5-901d-1c54f30b6de5.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-10-25
 
-171 articles · [October 2023](../README.md)
+177 articles · [October 2023](../README.md)
 
 - [Antarctic ice melt unavoidable, say climate scientists](35066f6f-3efa-4c1e-a585-3e0b669f014e.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](08f5d278-dbf3-4fe8-a867-56dabc93e87c.md) · *ft*
@@ -45,8 +45,11 @@
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](a8f77fc4-1d03-49d2-9f7f-dd6b7cd97174.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](a9989e92-e542-427f-b712-b4ed0ac33d18.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](b8ad4a03-7c7b-4a32-a4d5-62d2201a89cb.md) · *ft*
+- [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](bdcb00c2-cdb8-40e1-9baa-5432875e4a72.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](c02eae74-aa64-4a4c-8a13-a945ef702097.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](c16fb40f-b12d-4fd4-b1ab-e2288e315941.md) · *ft*
+- [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](c3c2a601-eb70-48f8-a168-d4844b7ede71.md) · *ft*
+- [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](c4cb19eb-26e9-4b59-9174-b44ece269c20.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](c6335f01-d691-45a3-9172-b884fcdd65b8.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](cdc8402e-0b8a-4151-8530-97b6b261eb6c.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](cff308dd-b963-4256-97c3-31b324d2c36d.md) · *ft*
@@ -62,6 +65,7 @@
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](e82e55fe-65b5-44ce-935e-78fc40f988dc.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](f0cc8692-37cc-4dfb-9169-2ce738acd745.md) · *ft*
 - [News updates from October 25: Mike Johnson elected US House Speaker, Israel ‘preparing a ground invasion’ of Gaza](f9b69ca4-cd77-4050-80f4-f4227385220d.md) · *ft*
+- [Japan equity fees top China for the first time since 1999](b8eab5ab-0a7f-4e6a-8813-cf2f3be06115.md) · *markets* (equities)
 - [Microsoft: early investment in generative AI pays off](602c8424-ac63-4ad1-a1cc-7b84f3166eb6.md) · *lex* (technology)
 - [‘Toxic’ relationships, shouting and lawsuits: the bitter end to Britain’s PFI experiment](63d52b95-245b-4c85-8232-b86a054bf777.md) · *ft*
 - [Investors seek niche property assets in hunt for better returns](38f47029-95f7-4075-b55a-a88473a9201c.md) · *ft*
@@ -117,6 +121,7 @@
 - [Worldline shares plummet on gloomier outlook](c530e10e-b169-48ba-aca6-2095fd7d6c23.md) · *technology*
 - [Bailing out central banks](226d61dd-b9db-4c92-b51e-1f0da5205eeb.md) · *alphaville*
 - [The UK’s ‘official’ labour data is becoming a nonsense](d6bdfe59-af9a-427a-8d10-f8b58be60593.md) · *ft*
+- [Israel must know that destroying Hamas is beyond its reach](b9864c63-08dc-4942-b2b3-2fe20146c81f.md) · *ft*
 - [Class comedy — playwright Marcelo Dos Santos on Backstairs Billy](4a4425a9-3b41-41e3-969e-750e483e53b6.md) · *ft*
 - [Al Gore on why the ‘deck is stacked against’ COP28](be225dc7-e230-4a50-9751-29843b23cb3c.md) · *markets*
 - [Porsche hits out at Brussels probe into Chinese EVs](1a674269-038e-408a-89fe-0939d94ce486.md) · *ft*
@@ -162,6 +167,7 @@
 - [Joe Biden warns China not to attack the Philippines](eee22d2b-6e10-4f1b-9971-5c056a4b2f38.md) · *ft*
 - [US companies shy away from debt markets as Treasury rout drives up costs](cf98c2b7-be66-42e3-acd9-cbbadd6f9c56.md) · *markets*
 - [Meta posts strong revenue growth but warns on advertising demand](a99cc93a-0fa0-4c12-a885-d7507692befa.md) · *technology*
+- [New studies find benefits in very early drug treatment of Alzheimer’s](c29b1014-98f4-4395-a0c0-128a222e4809.md) · *ft*
 - [UK sets out scenario of increased joblessness and poverty due to AI by 2030](fe97b4f3-72e2-4de5-8fa2-7512902d2df3.md) · *technology*
 - [Morgan Stanley chooses Ted Pick to replace James Gorman as CEO](3774296d-5c60-4e1b-8c91-0d37580ff9ef.md) · *ft*
 - [FirstFT: Israel launches biggest incursion yet into Gaza](a7819c96-89ca-4c95-b2d5-269cc644a9e3.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-10-26
 
-215 articles · [October 2023](../README.md)
+225 articles · [October 2023](../README.md)
 
 - [Japan prays for a solid-state battery miracle](ffc78e5d-eb8d-442c-bc5e-d2f029951165.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](031f9619-418d-47b4-84d0-78fcacfde31a.md) · *ft*
@@ -21,6 +21,7 @@
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](431c45f9-d786-4a60-98dc-9e473aec1ba2.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](4878b484-a555-4a79-a6f5-7cb3485f450e.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](48cd9aa6-3ff2-42a5-92ce-3c19b8a24c00.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](490df3ed-e049-4cd0-801a-307b8f1ce5c3.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](49e7798e-e7a2-42fa-9c5e-f260233c3bb1.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](4d8b6086-6279-4764-9df6-b327e6796df9.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](5705b215-d734-4a0e-b33a-245f58f24776.md) · *ft*
@@ -35,6 +36,8 @@
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](66e992f5-bb04-4572-bc88-31e4722f164b.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](6f753f73-4908-4750-82dd-daf861c0f9e2.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](798090f9-00f8-46c1-98ed-5f9f665ea056.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](7fd8a9db-48d5-488b-8235-736cdbc2527e.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](89906e3e-7521-4709-9a5e-c7b90eab0c61.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](9a61f845-13ca-4b61-be22-21e2d66412a3.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](9dcd2fcf-b6c4-4689-a987-0af61e9a88d7.md) · *ft*
 - [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](a1c25c5e-5c75-40de-ba88-2fbc90539a24.md) · *ft*
@@ -72,6 +75,7 @@
 - [US House Speaker: Fourth time's the charm](bac185a0-f9ca-4ce5-ad9d-baa7a3491352.md) · *ft*
 - [Bodies pile up in Gaza as grieving relatives struggle to bury the dead](a3fded7d-7b91-4733-9e28-e3eb84026554.md) · *ft*
 - [UAE’s IHC signals interest in Zambian copper mine](70551b68-b964-4306-96f4-c4cdf7e1c9cb.md) · *markets*
+- [Argentina minister fights to stave off economic collapse — and become president](92715332-8842-4dca-bea0-11d793a1605a.md) · *ft*
 - [Why ditching hydrogen heating for homes makes sense](d3e9e01a-4546-46b5-b212-ee6beaeb69b5.md) · *ft*
 - [The billionaires and the bank: the tussle at the top of Mediobanca](e02bd6d6-0e9e-468b-bdbb-e43883972d3e.md) · *ft*
 - [The west appeased Putin once. They’ll do it again](c2fb8b38-5d3f-4229-8729-6b8098d096fd.md) · *ft*
@@ -112,6 +116,7 @@
 - [BNP Paribas shares fall after trading revenues disappoint](11429104-b531-4adb-a69e-f8e51a03e51e.md) · *ft*
 - [FTX’s Sam Bankman-Fried previews legal defence at fraud trial](5ced698a-be40-48f4-8678-234a14686752.md) · *markets*
 - [US economic growth accelerated to 4.9% in third quarter](8409fd04-90f4-490b-af08-c9b67a36077c.md) · *ft*
+- [Siemens Energy seeks government guarantees as wind crisis deepens](8032d923-4765-407c-bd89-d2f4d02ff4ef.md) · *ft*
 - [Zambia’s byzantine restructuring ordeal is almost over](f2af8a39-4d9b-418d-82f3-4dec0ba01f46.md) · *alphaville* (markets)
 - [Switzerland revises election results after counting error](9b2265e6-2d4e-4b10-8309-0a905d72f5cc.md) · *ft*
 - [The rise of the super high-waisted trouser](7c5f04c5-af5b-471f-9291-e3b562e9a235.md) · *ft*
@@ -131,6 +136,8 @@
 - [ECB holds key interest rate at 4%](56477a7a-ac0a-454c-b690-1fb5738a7f69.md) · *ft*
 - [Turkey raises interest rates for fifth time in as many months](d4a3111e-2f1f-4e1a-90a5-7b430daa7b76.md) · *ft*
 - [Rishi Sunak says he will ‘not rush to regulate’ AI](509012f9-4e08-414c-a97f-dd733b9de6ef.md) · *technology*
+- [Goldman Sachs enters geopolitical advice business](54ebf20e-406a-4af8-919b-8a1ab8a5dedf.md) · *ft*
+- [Move to sell miner Chemaf to stoke tension between US and China](7caf7a91-2a3d-4bc5-9eff-d1a4020b658e.md) · *markets*
 - [UK regulator warns on financial health of four water suppliers](5f915589-5f0e-4cac-9c52-d47c495f2653.md) · *ft*
 - [Slovakia and Hungary threaten to break EU unity on Ukraine military aid](4dc3cea9-447d-488c-9b39-9f12356e6809.md) · *ft*
 - [Siemens Energy: turbine trouble pops the renewables bubble](7dc6baff-ea24-47f5-8a3a-ea5e6ade54f1.md) · *lex*
@@ -183,12 +190,15 @@
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](5757b27e-e0f2-465f-91bb-0f088d60e29c.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](5d3bee8b-27e7-4542-a31a-4d0bcf03e1d4.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](5fae1982-396c-4baa-a3ec-53c97445b46f.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](73221277-3a4f-4490-9b9b-8f1083c28169.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](7915341b-fa8a-4c30-8582-5d6372c43dc4.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](7abdeb38-023d-4eab-999c-f65906584b98.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](80564499-b523-46c8-86db-e95b72c8fd5a.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](8711c1cc-0aa3-441c-91d6-2e27904ced2d.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](88768e74-ee41-4bf5-9c83-02c4267592af.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](9a420275-5110-46bf-a5e7-fa6db649aca6.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](a36ef493-818a-4af9-83f1-55067420fa72.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](a4299715-e61f-4d4a-af6a-a2db1cdbd101.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](a959fea2-28db-4dbf-bdd8-bbef8e458961.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](ae26ad01-cf70-4a8c-a3a2-55dc99d60b42.md) · *ft*
 - [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](aeb55ec3-edfb-4bee-8688-3e0ac2762575.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-11-12
 
-72 articles · [November 2023](../README.md)
+77 articles · [November 2023](../README.md)
 
 - [South Korea shoots for the stars in Asia’s space race](f686254c-c501-4123-a59b-344a099746ae.md) · *technology*
 - [Tech start-ups race to make EV battery recycling sustainable](804d63d2-0b6b-4b1b-a81c-f5eeab82a2bf.md) · *markets* (technology)
@@ -66,11 +66,16 @@
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](9af5b122-e6f3-4e09-abdf-12e29df8f348.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](9ce7b889-ca9e-4193-8f83-f4a14aabca0f.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](b2acffd7-7ebe-4253-86a5-eba52d504566.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](b6f0ee87-ad7d-424e-ad46-7119ca7a27bc.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](b9f0d40e-f43c-4275-bb6f-e27a81d74c77.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](bac1c1c0-39fc-4f2c-94b5-5488152229bd.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](c78c74ff-ad9d-4fef-be12-e59b26dc8cee.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](caf0a75d-ec5b-4b81-8503-4c8b2ae6199b.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](cbc97618-47f1-4ffb-8489-be669d607bd2.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](dafb0c16-d77e-4a3f-8918-7a8f95593371.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](e59ba313-c15f-45d2-9eee-2fde456855c7.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](e9ce7acf-8a32-4e71-8e1f-9f5ac4963393.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](ed328be4-323d-4daf-a78f-c16c735b14b9.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](f88a307b-5288-42ad-b3cb-f37041c665fe.md) · *ft*
 - [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](f9176111-d50b-4fe7-9b45-cbf7cb54b2f1.md) · *ft*
+- [News updates from November 13: UN warns Gaza operation will ‘grind to a halt’, Suella Braverman sacked](ff305fbe-b012-4c34-8e9d-ab32285371a2.md) · *ft*

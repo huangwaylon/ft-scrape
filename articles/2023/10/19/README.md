@@ -1,11 +1,12 @@
 # 2023-10-19
 
-193 articles · [October 2023](../README.md)
+200 articles · [October 2023](../README.md)
 
 - [UK government admits prisons are full](4efec30a-e416-4bd8-a361-482ea2281ff7.md) · *ft*
 - [China Renaissance retrenches after influential founder’s detention](3eb1a04d-48f2-41c6-bf2e-4cd7ce3f03b5.md) · *technology*
 - [US eases sanctions on Venezuela following election deal](32145f15-3eb0-4b91-b0b5-5e3951e336bc.md) · *markets*
 - [UK mobile and broadband bills set to rise 9% in 2024, warns Citizens Advice](0ad85f49-3071-47fa-aba9-48b1530b8b4b.md) · *ft*
+- [Legal tech teams turn to AI to advance business goals](9a117ac7-29ae-43fe-b840-a04005b98799.md) · *technology*
 - [‘Inhumane’: chief inspector describes chaos in English prisons](244de68b-213b-441e-a9a5-c258b420b4a2.md) · *ft*
 - [The world’s best repair shops](f937e683-827c-488e-86f4-63d95e9f3bda.md) · *ft*
 - [Biden urges Israel to take caution](a8802f84-5083-48fa-811d-b48698fb93ac.md) · *ft*
@@ -24,6 +25,7 @@
 - [Ghana show fills in gaps in art history](214bf56a-e845-49bd-9699-b85a1b086f72.md) · *ft*
 - [In charts: how chicken went from luxury to staple](3802180c-a60d-4de9-9449-ac3943637892.md) · *ft*
 - [Stubborn UK inflation puts Bank of England in a bind](454f9df5-b411-429d-bc5d-68dddbaf0bde.md) · *ft*
+- [Revolving sofas, a 100-inch TV and 75 Damien Hirsts: inside London’s most expensive hotel suite](8ef079e4-e143-4b9b-91b1-de2a58748c4c.md) · *ft*
 - [Climate change forces Italy’s farmers to focus on water](10477104-2cee-4772-9dde-31280778304e.md) · *ft*
 - [Italian coalition members risk another clash with investors](5b5c0a6b-5d5b-43d1-8abd-39121ad55533.md) · *markets*
 - [The UK should be watchful of private credit risk for insurers](fd51a5af-d184-486a-b879-c52deccfe676.md) · *markets*
@@ -46,6 +48,7 @@
 - [Chinese developer Country Garden misses payment on dollar bond, say creditors](17c15875-66fe-487c-bf00-75d5ee6b79e2.md) · *ft*
 - [Nokia to cut up to 14,000 jobs as part of cost base ‘reset’](b565e4bd-b397-46b9-8358-1ffbcc3a0bc1.md) · *ft*
 - [Tech executive arrested over share purchases in K-pop bidding war](02149d50-e517-4d38-b0a6-79e2f75d04fb.md) · *ft*
+- [Taiwan’s chip oracle and Japan’s new ‘wood’](710cbd45-ff9b-4a4a-8ed7-b3196fc4f07c.md) · *technology*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](021cbaaa-2527-4f3d-b4bc-de9f16a115a5.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](02ecaba0-13be-47c9-a398-75031e1fbd5d.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](0426fc86-8486-4bad-8471-2f3cc936f046.md) · *ft*
@@ -61,6 +64,7 @@
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](7ef37d93-deea-41c8-83b2-62b0d8d49dc6.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](802c4ed1-0320-47c6-91a8-2f81e00ec45b.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](8037ee36-44f5-4167-8bb5-68b1e4eb0e1a.md) · *ft*
+- [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](83b76678-9333-4770-8ee5-c342d9b789bb.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](846e0671-658d-4d84-bcec-6e9a0e6e2bf8.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](8623acf2-ab3d-4374-87db-f1c918f250e4.md) · *ft*
 - [Day 13 of Israel conflict as it happened: China’s Xi calls for ceasefire](98b4ae46-35fe-423e-9441-81c867e0e8c5.md) · *ft*
@@ -134,7 +138,9 @@
 - [Netflix: revenue boost from password crackdown unlikely to spawn a sequel](76e1e255-5c0c-4ab1-9e5b-fdd9bb67ec8d.md) · *lex* (technology)
 - [Can weight-loss drugs save the aviation industry (some money)?](1a54f48d-dd59-4827-bc26-9712a1cb85ef.md) · *alphaville*
 - [Blackstone: the second trillion is always the hardest](9b68d6f9-97d3-4391-b4c9-fc73861c0c3b.md) · *markets* (lex)
+- [Porous concrete found in dozens more schools and hospitals in England](7348f582-e9d1-4238-903f-a75e58d2d55c.md) · *ft*
 - [Canada withdraws dozens of diplomats from India in dispute over murder of Sikh leader](c4b76cb3-aecb-466c-a998-ee8eb5fee867.md) · *ft*
+- [L’Oréal sales growth curbed by muted recovery in China](949def1b-90b7-4f14-8daf-8ab584a0ea13.md) · *ft*
 - [Tech stocks: 13F disclosures unlock sector secrets](e920b4e9-1bea-47c6-8451-f282a9fc025e.md) · *markets* (lex, technology)
 - [FTX trial update](339ebe0f-e8dc-4007-8207-dd0f979c2c5b.md) · *markets*
 - [ChatGPT parent OpenAI seeks $86bn valuation](e4ab95c9-5b45-4996-a69e-46075d6428e5.md) · *technology*
@@ -195,3 +201,4 @@
 - [Letter: How English infiltrated the Greek shipping market](feea39df-c563-4c35-84ea-8fddb76765d8.md) · *ft*
 - [Letter: It’s time businesses embraced the circular economy](310a0304-e6dd-4e09-80d9-e7ddcb7a4c55.md) · *ft*
 - [UK consumer confidence plunges amid higher mortgage and rental costs](891f9809-88b9-40e2-8052-02c3ba649919.md) · *ft*
+- [Correction: The Big Read on Argen­tina](9c760c77-b7e7-4f23-b297-3f9f3bac1da8.md) · *ft*

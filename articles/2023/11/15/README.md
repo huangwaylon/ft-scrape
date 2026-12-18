@@ -1,9 +1,10 @@
 # 2023-11-15
 
-152 articles · [November 2023](../README.md)
+181 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,575](a1007bd2-46e3-486c-af0a-3938d50ae0d9.md) · *ft*
 - [Letter: England’s towns need tailor-made solutions](76905724-d6c5-4739-8e97-cce901e3e3b7.md) · *ft*
+- [Letter: Eco­nom­ists search for R-star to guide them](a36ced69-eb21-4093-b65c-46ca40af86ce.md) · *ft*
 - [Letter: UK steel faces an uncertain future — living off scraps](6b86fe1a-338e-43c6-9a0e-75fcb920573e.md) · *ft*
 - [Letter: There’s room for rash vows in a successful marriage](d6d3a3e2-2385-4006-af6f-ff9f14a8f7bc.md) · *ft*
 - [Letter: Here’s a specific proposal to ease the housing crisis](a2b582e8-26b6-41aa-9d5e-3fa25a646c0d.md) · *ft*
@@ -25,10 +26,12 @@
 - [Who is watching the watchdog when it comes to FDIC behaviour?](df26949b-15c0-4de9-aa28-4e9ccee91218.md) · *markets*
 - [Airfinity gives decision makers big picture on health](f7b3f9ff-b57a-4fcd-8dd7-83301b1908b9.md) · *ft*
 - [Kebony’s timber tech helps combat deforestation](451ff486-c51b-4fb7-a8e7-e044f8926f77.md) · *ft*
+- [Why is the UK struggling to attract foreign direct investment?](8db6c9f8-8f4f-4cd2-869c-a04e8da9cb13.md) · *ft*
 - [Best books of 2023 — Health & wellness](8e6286e6-622d-4e3d-8321-3bd2bee36592.md) · *ft*
 - [WorldRemit taps into demand for easier international money transfers](31c63eeb-f4b5-4279-b3cd-aadd67cf9b1e.md) · *markets* (technology)
 - [Reactive Technologies eases transition to cleaner energy](bc6f8944-f616-475c-af54-bdb5a6b9c004.md) · *ft*
 - [Sylvera aims to bring more rigour to carbon offset market](43e32615-5681-417f-b513-7dd08532a670.md) · *ft*
+- [Too Good to Go sees food waste as opportunity that’s too good to miss](abeb4ea9-1566-4d3d-bb05-e1ccee84609b.md) · *ft*
 - [Elliott’s top London trader leaves hedge fund](aacb4e6f-a43c-4245-a93f-328390ad0eaa.md) · *ft*
 - [Windracers’ long-distance drones ready to deliver aid to conflict zones](257d9764-f8af-406f-85af-e1b88cc48096.md) · *technology*
 - [The 2020 legal baggage awaiting Lachlan Murdoch at Fox](e13a0081-538a-4cdf-966d-1a20da47605f.md) · *ft*
@@ -38,12 +41,17 @@
 - [DeepL rides high amid AI translation boom](a4f7f5b6-6c42-4df0-8529-a82b526869ac.md) · *technology*
 - [What is the point of green mortgages?](936268f9-9bbd-4c0e-a591-4dacb29c6fe2.md) · *ft*
 - [Biotech raises funds to find cancer treatments using transgenic mice](73c41613-5fc7-499b-9858-2eeb456014bb.md) · *ft*
+- [MFS, home of first-ever mutual fund, jumps into ETFs](9bacbcea-51fc-42fb-b8c9-9d21f331be65.md) · *markets*
 - [Is Indonesia finally set to become an economic superpower?](4e442979-36c7-47c3-9682-46a5d199a752.md) · *ft*
 - [Aston Martin, Formula One and the $135mn question](5406db27-eeeb-4136-b0ca-dddcad73972b.md) · *ft*
+- [A brutal bonus season for Wall Street](dd5d2152-e2f6-43ea-8384-610b362da29f.md) · *markets*
 - [Transcript: Biden and Xi meet in San Francisco](f3e99937-b48d-429d-bd9c-0355b09703a9.md) · *ft*
+- [West puts energy deals before plight of economist jailed in Azerbaijan, says family](d218380c-79f7-4675-9fd9-8bb13a529937.md) · *markets*
+- [The many faces of cinematic Copenhagen](82839b1d-12aa-49f1-9593-544fa2f1572f.md) · *ft*
 - [Denmark could block Russian oil tankers from reaching markets](6409ed38-73f4-46b3-b0f1-649c5e5b79db.md) · *markets*
 - [The UK’s 19 cosiest winter restaurants — according to FT writers](11306874-8ca8-4f43-8e44-a45837d6f33b.md) · *ft*
 - [Tech Champions 2023: winners and shortlists](dfff94c2-599f-4f3a-a012-96738279364e.md) · *technology*
+- [Biden and Xi meet in San Francisco](f3af6aad-d946-42a5-99c9-03bfcbdace56.md) · *ft*
 - [US federal pension fund to exclude Hong Kong and China investments](6e5d00ec-de0d-4c57-82ea-4b2846ef8004.md) · *equities*
 - [FTAV’s further reading](c34ffb2f-8b0e-484e-8772-e8a14cc4507d.md) · *alphaville*
 - [FirstFT: Biden’s Indo-Pacific economic strategy derailed](dfb012bf-2477-42a2-997f-3c4ef6991eb6.md) · *ft*
@@ -75,10 +83,12 @@
 - [Wealth manager St James’s Place defends ‘windfall’ payouts to executives](d091d25e-89f2-47f9-aba2-25f6253e48b7.md) · *ft*
 - [Portugal’s central bank chief cleared of wrongdoing by ethics committee](8193b4e9-68a1-4a1a-a6cc-a2f70eb4f7ed.md) · *ft*
 - [Max Beckmann at New York’s Neue Galerie — an unflinching virtuoso of pain](31620d29-548e-48da-990e-160e39b50c09.md) · *ft*
+- [Investors pile into Brazil’s first sustainable bond](b5776aaf-bad3-4e6e-a1f3-84b7429b588c.md) · *markets*
 - [Generative AI: hype not hyperintelligence is lifting values](26d9f37b-bf22-4662-9fc8-1a1ae50011f3.md) · *lex* (technology)
 - [The Lex Newsletter: threat of junk inspires no funk for Italy](212d52af-4b1f-471d-a55e-c81021396506.md) · *markets* (lex)
 - [UK house prices suffer first annual fall since 2012](ee94fced-670e-43e9-9ed5-10c7ab600e9b.md) · *ft*
 - [Asia banks: peak rates mean Japan lenders are dancing on the ceiling](7379b8a0-8a30-4782-92c0-67b5262cc940.md) · *lex*
+- [Is friendship employers’ business?](f5d92714-2b88-4d91-90cc-6e88882ab703.md) · *ft*
 - [Why the UK Supreme Court ruled against Rishi Sunak’s Rwanda policy](46e58b3f-89b1-41af-bea7-97cfc7f0fe63.md) · *ft*
 - [Global food price inflation set to fall in 2024, says Rabobank](b72581de-1701-4e4f-9350-3cb3c1cc159b.md) · *markets*
 - [The Supreme Court’s decision on the Rwanda policy is remarkable](c040946a-c294-4a89-808e-46c8b2f2f414.md) · *ft*
@@ -86,9 +96,12 @@
 - [UK households still under pressure despite lowest inflation in 2 years](99e37b2b-e69c-4275-9045-69486a351d48.md) · *ft*
 - [EU rules on methane leaks to hit oil and gas importers](d69e274f-d3f0-40b2-ac3e-79b4bc6c264c.md) · *markets*
 - [Cost of HS2 rail link jumps by £3bn in a month](57be32da-4ade-4b14-82ec-7fc58f878831.md) · *ft*
+- [Mazars to combine US business with Forvis](e5a03ad6-775f-48f0-9817-897eabfc3dc3.md) · *ft*
 - [HTSI editor’s letter: the big noise about quiet luxury](c3ef0f57-a582-4c91-b389-d962b33769fc.md) · *ft*
+- [Manulife to buy CQS in end of an era for Michael Hintze](a5f063a9-cab5-472d-9e68-2f8d5d0b111e.md) · *markets*
 - [SoftBank accused of ‘destroying’ social media app to protect reputation](f38da8fd-f22d-4c28-92cd-197bd51e6d67.md) · *technology*
 - [EFG London Jazz Festival review — supercharged performance from Cory Henry](8756fd02-a6b8-4559-9dce-6fe9b661e73e.md) · *ft*
+- [UBS fails to overturn guilty verdict in French tax evasion case](e49ecfb8-00e9-4828-bf66-30cb059f4900.md) · *ft*
 - [Joe Biden under pressure to rein in Israel’s military campaign within ‘weeks’](25f65806-3739-4c5d-af86-d4517b4e0d4d.md) · *ft*
 - [Microsoft launches AI chips as developers seek Nvidia alternatives](f9721f50-6dc8-4604-b164-aed592bd2152.md) · *technology*
 - [Iranians see both sides of the Israel-Gaza conflict](37d1e797-6832-4a1f-8597-2aa774a8234d.md) · *ft*
@@ -105,15 +118,18 @@
 - [Barclays receives strong demand for AT1 bond as market recovers](b3dc44aa-2da8-45e9-9790-2e1ac256f418.md) · *markets*
 - [EY picks Janet Truncale as the first woman to lead a Big Four firm](0213a7c4-1a0c-4bb7-9851-eb2dd8a93b86.md) · *ft*
 - [Starmer suffers major rebellion over Israel-Hamas war](6bad5cc7-e5fe-4b7b-8e27-6b560b8d0790.md) · *ft*
+- [Berkshire Hathaway: Buffett hoards cash and waits for easy pickings](e7d32079-cfdf-4522-b0ac-71a4132d8656.md) · *lex*
 - [We won’t tackle the climate crisis unless we transform the financing](7b509fb6-4616-4461-b94f-b2332bc28c76.md) · *ft*
 - [Brussels pessimistic on growth](f15d28c1-ce19-4c22-9d28-9916dc8d7531.md) · *ft*
 - [Fed official warns against calling time on rate-rising cycle too soon](ce61eb61-dc4b-4ae4-be5d-a78a1384737b.md) · *ft*
 - [ValueAct stake adds to activist investor pressure on Walt Disney](b3188046-82fd-4098-9267-e7dc31675a04.md) · *ft*
 - [Britain’s migrant policy is in disarray](64e0e145-3e5f-4b30-9d4e-4d36830d5b42.md) · *ft-view*
 - [Former Nikola boss should not get prison time for fraud, his lawyers argue](0445aa57-6ab1-4d5c-9ee2-9487ec3bc042.md) · *ft*
+- [UK hands watchdog new powers to force garages to reveal profits](9468a6c5-de35-4e7e-906b-1a79b7f43c59.md) · *ft*
 - [Shanghai manufacturer says US has ‘xenophobic’ view of Chinese investors](55cd830b-6fb3-4696-ab03-2c9deeefbc18.md) · *ft*
 - [US retail sales fall less than expected in sign of consumer resilience](63cfd71f-a93c-4771-a4f7-3ddaa02ea775.md) · *ft*
 - [New York sues PepsiCo over plastic pollution](b1457d6f-aaca-49cc-8675-520b6a1166b4.md) · *ft*
+- [FirstFT: US and China to resume high-level military communication](47edcd0e-1778-430b-80aa-c1e7f4850855.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](005afdf6-c026-4f1c-a513-25f29cd25ae9.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](02bf674d-ac39-4cb9-8645-274744eb81d9.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](0310e475-8dac-4c5e-8b5d-ff7ad411f496.md) · *ft*
@@ -124,11 +140,19 @@
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](17688167-f05a-4e06-af29-b0fbd2aff4f6.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](195d7f20-c412-483c-94fb-03ab8f910620.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](1c5e8a36-e19b-4149-a261-2ce9a534296a.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](20551e47-def6-4476-8f5c-a016713371d2.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](28a04d81-17f0-4e08-a526-8f73d5bf4da6.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](2fe4cf16-c526-4ead-949a-36d67ebc96e6.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](2fff2c16-534a-4c0f-a584-713e1db19458.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](33fcfa0a-38ce-442c-aa06-7288088b4a1d.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](39bb3146-7861-4e39-be52-6ae895600601.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](44a64a00-3542-4f8f-a258-9925c3ad29bb.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](495edae4-3eb4-4a74-b316-90edb3365cd2.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](5182f332-c3eb-453a-8ebd-1e2dfce0e7de.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](606c7a6e-ee25-44ac-bfec-954f6f69ffd4.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](6a5f57ee-d0a8-4ffc-a329-1e76dd08a366.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](7111c7a1-153b-48d9-bb3e-e9485e7e477a.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](7a739914-5f1b-4d5f-9363-1e57acf01670.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](7d390558-c989-484e-8b74-edc57a3a7b33.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](829fa80f-3f86-4227-8beb-b21b585d862d.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](8ad04e99-f06b-4348-a377-629b74a303bc.md) · *ft*
@@ -144,12 +168,17 @@
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](afce12ec-57ad-4b8b-8231-bfb8b2aa7c84.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](b11cb0ca-fca4-4919-aca9-891800beddc2.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](b18244b9-454a-4f3e-9a60-54d2655c256f.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](ba06b678-cd61-40e6-aa4e-325f45b1e70e.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](bbce0583-196a-441d-bb83-491278346668.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](bcad3fd6-0eb0-48a4-baa4-617c36bb0a83.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](c9664631-fc88-4cb0-9837-1a6500304b00.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](ca313e75-4593-4702-9d60-5d484f724c26.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](d202b41b-473c-457b-863d-502eff33cabd.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](d7e83216-fd22-44c7-adae-fa8ffdbce89e.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](d9ffac33-e698-437a-a5bb-71a28502558e.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](dac64f19-992e-4527-a899-394d4d3ea4fd.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](dfd1d70b-f45b-48ff-a18f-0642c5dc3248.md) · *ft*
+- [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](ed2ae486-f8ac-47d3-a2a8-18d00e0f4381.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](f6f49a8a-af3b-48ba-9f78-b2b81b91d308.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](f74eb270-d4ce-475f-abb4-54721eedbd12.md) · *ft*
 - [News updates from November 16: Oil prices hit 4-month low, Wirecard hacker sentenced to 80 months in prison](f96de11e-5fe6-4c81-90e7-9b340a78c5ad.md) · *ft*

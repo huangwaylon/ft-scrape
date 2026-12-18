@@ -1,0 +1,46 @@
+# 2023-12-18
+
+42 articles · [December 2023](../README.md)
+
+- [UK ministers accused of caving in to pressure from anti-development lobby](52fb9d8e-fc95-4ea8-b913-9f2fe093ffb4.md) · *ft*
+- [Letter: Africa is not a tool for global north’s diversions](8f5cff27-9044-4385-96b2-f677c024e87a.md) · *ft*
+- [Hong Kong media mogul Jimmy Lai appears in court for landmark trial](8855ad6c-08aa-40dd-a909-f1338dc4ac23.md) · *ft*
+- [PwC pushes to loosen rules on independent board members](034182ee-b255-4700-9017-a14d04924c2b.md) · *ft*
+- [The party tie is back — yes, really](c3b4029c-aa9b-4502-af0c-65aba3ac229a.md) · *ft*
+- [Cult Danish fashion label Rotate: our perfect Copenhagen weekend](d52345c7-9b0b-4ef1-bd20-48fcee74866d.md) · *ft*
+- [Transcript: Our 2024 cultural predictions — short movies, glitter chaos, cabbage](0a74a75a-c14c-4378-88a1-103eff016391.md) · *ft*
+- [How China’s slowdown is deepening Hong Kong’s ‘existential crisis’](e4d8640e-91a6-4b70-aae3-6ab9a879d1dc.md) · *ft*
+- [A Chinese spy in Europe’s midst](85c8ce0d-0a18-4c3d-b084-54c4ddde75d3.md) · *ft*
+- [Why the EU’s 12th Russia sanctions package is almost ready for action](6672e83e-78e0-4c1b-a739-25ea24d662ac.md) · *ft*
+- [Higher for longer lives on](cc1e3f19-be69-4eeb-87f4-8119e925ca59.md) · *unhedged* (markets, equities)
+- [Iliad proposes merger of Italian operations with Vodafone Italia](e44f6c36-319f-465c-bbe3-f0d5111e4b0b.md) · *ft*
+- [China curtails ‘dangerous’ fighter jet manoeuvres after Xi-Biden summit](c141df36-dc64-44ae-bcf5-fa9eb1683d1c.md) · *ft*
+- [Academics fight back against donors’ influence after turmoil at Penn](0c180bcd-3882-4a3d-ad04-6166284984ab.md) · *ft*
+- [Impact investors see opportunity in education](f2820930-6dae-4cad-b37c-7e90ffbb2fe5.md) · *ft*
+- [And the winner is…](de148d01-0df5-43d0-a84d-12e6be852ef2.md) · *alphaville*
+- [Aleksandar Vučić triumphs in Serbian election as opposition crumbles](c9f66d7f-c783-478d-bf20-92ccf6257084.md) · *ft*
+- [Bank of England awaiting clarity on wage growth before interest rate cuts, says deputy governor](bc9ad206-9594-4c84-a943-a73b49e596e8.md) · *ft*
+- [Adobe and Figma abandon proposed $20bn merger](b75b669f-1161-43e8-86ac-580123433843.md) · *technology*
+- [Aged just eight, Bodhana Sivanandan enters chess history](ccc25257-6479-4ad5-843c-0a3e913498e7.md) · *ft*
+- [The soft leverage of transparency](b3833306-93c5-40ae-9aaa-bfb54b6c43af.md) · *alphaville*
+- [Software AG sells data platform to IBM for €2.1bn](b1587d08-4fc2-455e-9768-04ff7c3d7c48.md) · *technology*
+- [Fans in raptures as the church of Hozier arrives in London — review](692b620a-1c5f-4b7a-bb84-3f20b4926929.md) · *ft*
+- [Octopus Energy raises $800mn to boost valuation close to $8bn](de137f9e-6eb8-40f6-a09c-af3949e9c152.md) · *ft*
+- [Bridge: Play for a mis-defence, or take decisive and potentially humiliating action?](b9765438-7709-4441-b583-f5765c93d28e.md) · *ft*
+- [The quick case for a weird 2024 in stock markets](c691fb51-f606-4499-9d18-1097fee05932.md) · *alphaville* (markets)
+- [Sunak embroiled in bitter row with Michelle Mone over Covid contracts](fc6ea193-99d2-42c8-ab7e-a3a4d1af98b3.md) · *ft*
+- [Business bankruptcies surge under impact of high interest rates](acddb1c2-e05d-4b72-b50d-703fe6c5e521.md) · *ft*
+- [The EU has a messy Orbán problem](52c67ea0-876c-43cf-9d9a-4bd84463d161.md) · *ft-view*
+- [BlackRock sued by Tennessee over ESG strategies](552f23c0-e12e-4e94-8e0b-4d4cd733067b.md) · *markets*
+- [Expanded US-led naval task force to protect Red Sea shipping as attacks mount](deb4d0e7-e439-46bd-9cae-9f9da7a4b607.md) · *markets*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](03b22f76-5f3f-4722-b093-402fda0e8cfc.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](5b364f38-3f0b-408b-b3f5-ff005899e2ed.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](6531793a-2c9f-476f-9173-ed910cfe3bb9.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](7c569ce0-68a6-4599-9b09-56304d427e92.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](86826ca3-fbfe-46cf-a08c-f7e7ce62e2bb.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](8e5cf45d-4d67-4cfc-b363-ffc8ec027f2f.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](a1cfeb91-b7ba-4f7a-a007-0d2f385dc4b2.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](ae3484ca-a8df-4028-9948-fcf63bb4052f.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](b0be2838-6638-4319-8752-8e1afd26418c.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](e560d317-a9a3-4547-b1a3-091547f70a1d.md) · *ft*
+- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](feeaeeaf-db3e-4bf5-ade1-6e711d7e52db.md) · *ft*

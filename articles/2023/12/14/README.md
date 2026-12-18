@@ -1,9 +1,61 @@
 # 2023-12-14
 
-5 articles · [December 2023](../README.md)
+57 articles · [December 2023](../README.md)
 
 - [Media/tech: AI experiments will not rebalance one-sided relationship](8fe089ef-d6f4-4a27-8690-82f385e87d85.md) · *lex*
+- [Transcript: Episode 5 — Nerds vs Narcos](a5235ef0-b616-4e1d-8aef-95737e6b7f2f.md) · *ft*
+- [COP28: is the Dubai deal enough for the climate?](e199aea4-4329-41fc-9adf-6119baa3afdc.md) · *ft*
+- [Biotech stocks undergo recovery after year of ‘wreckage’](f2c97f94-3c88-446b-a05b-2eed14843435.md) · *markets* (equities)
+- [Where did Farfetch go wrong?](380c1027-3512-4a0d-b3a5-0ed7e35ef8b5.md) · *ft*
+- [A failing UK labour market requires government intervention](8b1fdd91-51ca-43df-962d-28b423022959.md) · *ft*
+- [Shareholders raise heat on US companies over executive pay](5efbc85f-d940-4fcc-ae79-c61759f9473e.md) · *markets*
+- [EU enlargement is not a foregone conclusion](0cf64d76-6513-4b20-9401-3bef3d663c17.md) · *ft*
+- [Wanted: Nordic expert to help Elon Musk defuse Tesla union row](384a6ef6-1c8d-420a-8b8a-dc94d754b01b.md) · *ft*
+- [EU divisions over Ukraine send wrong signal to US, says Sweden](46f33e1e-40e8-407a-a856-c89651c0c7b7.md) · *ft*
+- [Jay Powell reveals Federal Reserve’s hand on US interest rates](b8c0a36d-bcb7-4087-b474-8659f6e46bd5.md) · *ft*
 - [Can Japan’s legendary savers spark a stock market boom?](23b560a4-f0f1-44a9-94af-88d4807211f4.md) · *equities*
+- [An auto barn for the Volvo man](7f3d8610-b15b-426f-963a-a3c4ae6041b4.md) · *ft*
+- [Transcript — COP28: is the Dubai deal enough for the climate?](6adafd33-f397-4a12-9c2f-5d80a0a75dd0.md) · *ft*
+- [Best classical albums of 2023 — from Byrd and Mozart to Rodgers and Hammerstein](28ba66ab-4541-46e4-91b0-ee5e74b09249.md) · *ft*
+- [US says Ukraine war putting ‘considerable strain’ on Russia’s economy](5e62c011-0c94-4a8d-8dae-29f8072e2a64.md) · *ft*
 - [The Fed calls the top](1e376fba-e9fb-44b5-87c8-a95661742ae6.md) · *unhedged*
 - [BoE and ECB spoil market rally triggered by Fed rate cut forecast](e73e6161-1f82-4f73-968c-2753a8840059.md) · *equities*
+- [How to help Wales’s economy after Mark Drakeford’s exit](66f7a8a4-c179-49a7-b7cc-0d984f7df9e4.md) · *ft*
+- [Northern Ireland unionists signal deal on post-Brexit trade is near](cef6cc5a-61f7-4c98-b241-e879dfc5d474.md) · *ft*
+- [EU fails to agree €50bn funding for Ukraine](deb40df7-7832-4fee-a822-655ab0288c05.md) · *ft*
+- [NHS England waiting list falls for first time this year](5dc0c7dc-3f37-4c66-b724-98cb66a9d197.md) · *ft*
+- [Amazon wins in tax battle with European Commission](63cdc492-835e-47d6-a58e-f711e737689b.md) · *technology*
+- [Serco increases bet on German immigration market](f72c541b-53dc-449c-85af-02ad570a2a34.md) · *ft*
+- [How Spotify won its streaming war but lost a quarter of its staff](8091a517-c138-4d34-8447-3a8ebdf20fca.md) · *technology*
+- [Andrew Bailey warns ‘still some way to go’ as BoE holds rates at 5.25%](6425c756-0ff7-42f3-9022-01be30da07fd.md) · *ft*
+- [US fund Corvex urges Entain to turn around ‘unacceptable’ performance](692e4c4c-5559-4a38-ab02-61cf66816eee.md) · *ft*
+- [UK regulator probes TikTok over parental controls information](6f74dc8d-0506-4e08-b886-0b28995ed13d.md) · *technology*
+- [The year in IPOs, charted](841933bf-423e-474b-ae09-223544715a05.md) · *alphaville* (markets)
+- [Allianz defeats Exeter university in appeal over destroyed bomb](c48e37ff-cf64-4b8e-b8ca-2a75ad95efe1.md) · *ft*
+- [BP memo denies Bernard Looney pay decision was ‘unduly harsh’](f3b0c1f0-1695-48ef-84be-3d3d0b45e1b6.md) · *ft*
 - [Vivendi: break-up would reward Bolloré family with rule of three](de2949b5-6d84-4dd6-98ec-5bee573f4363.md) · *lex*
+- [We watched Blackstone’s entire Christmas video, so now you have to](71499854-356c-45bc-bef3-60c13c3d973a.md) · *alphaville*
+- [Thousands of UK pension schemes to benefit from levy cut](086a59de-ca7e-48fe-b374-cd419a864bac.md) · *ft*
+- [Bernard Looney/BP: loss leader takes smaller haircut than headlines imply](1148f6a4-3dd6-4869-bb3a-ed62465fc238.md) · *markets* (lex)
+- [Every Body film review — pain and joy in documentary about intersex people](fde93bc1-23ea-4336-b91e-1f57b1175cc7.md) · *ft*
+- [Godzilla Minus One film review — Japan’s favourite lizard makes large-scale comeback](265a3b76-8b97-483e-8639-c0faef6f1e63.md) · *ft*
+- [India’s booming stock market](6a15dde8-ecc2-4031-a265-9781c27bbfd9.md) · *markets* (equities, ft-view)
+- [Germany and Netherlands detain four over alleged Hamas plot](59aa3b2f-80bf-4d66-b572-c14a4280a6ad.md) · *ft*
+- [Nelson Peltz enlists former Disney executive for proxy battle with Bob Iger](6c30d8e2-24fd-43a1-8a1d-3c34c28a9900.md) · *ft*
+- [Markets are becoming less efficient, not more, says AQR’s Clifford Asness](813b3d76-6ef1-427d-a2e0-76540f58a510.md) · *markets*
+- [Fed pivot piles pressure on Europe’s central banks to shift stance](12a6a945-9aed-412d-b089-1aed9a58fe5d.md) · *ft*
+- [UK considers crackdown on under-16s’ social media use](5f21a7d0-e1ad-48cb-9162-42711f06a941.md) · *technology*
+- [Former FBI agent who worked for Oleg Deripaska given 4-year prison sentence](2909c01d-b526-45fd-8ad7-5348023fb562.md) · *ft*
+- [AI presents growing risk to financial markets, US regulator warns](1296448b-ade5-476b-b6ac-81eff32b0e22.md) · *markets* (technology)
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](1c0ed1d6-b72a-4f89-8d2f-352a3263b48b.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](26c42d19-7d7d-49d8-86cb-f7c32fe65f68.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](33054e02-e006-431f-9847-8f04242eea0f.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](57c75dd3-a144-4ba7-b438-505ff02a9892.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](5dac1b4e-93bd-47cd-bf9f-6a1cf51b6085.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](7124c7e6-64a0-416b-9462-aa1110ecf786.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](7e21d299-e76f-4415-b8ba-c453bf4918dc.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](c1b99e1f-253d-4b59-b4c3-b300b2880671.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](c99f94f8-2e35-4cf2-80be-487ed8c47e76.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](ea4c6a30-23bb-41bd-a737-472503eeffc4.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](ee6310a1-2e3a-4538-88be-f120d23c0c11.md) · *ft*
+- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](f29e86c5-fed1-406c-9462-d19c049b9729.md) · *ft*

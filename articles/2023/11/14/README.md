@@ -1,46 +1,58 @@
 # 2023-11-14
 
-127 articles · [November 2023](../README.md)
+156 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,574](6abf2e93-1d46-4530-b59d-ea55ca149d7c.md) · *ft*
 - [Letter: It’s time western donors rewrote their Africa script](1841caad-bfb4-4ff0-8631-c3092966549e.md) · *ft*
+- [Health leaders urge UK government to ‘pull every lever’ to prevent strikes](c3522337-c803-4f27-aad1-53d31b2ccc81.md) · *ft*
 - [Letter: Electoral bonds are far from a boon for India’s PM](cc639558-d286-41d9-a763-95108fe371d7.md) · *ft*
 - [Letter: Catalan amnesty only fuels its sense of enti­tle­ment](0ef77b7e-e5e6-4c1d-ae7a-3e3f6d60ebd7.md) · *ft*
 - [Letter: US global leadership is on the line in next year’s election](fb041478-f768-46f0-a1ad-8c8ad5d0df92.md) · *martin-wolf*
 - [GIC chief says investors should prefer Big Tech to start-ups on AI](c399caf5-ff3b-4e7d-b295-4f0bbcc7184c.md) · *technology*
 - [Taiwan says US using ‘all possible ways’ to support defence against China](35667ccf-351f-4ccf-9285-c7303e667f4d.md) · *ft*
+- [Record number of UK households seek help with cost-of-living issues](c26926d6-b44f-4a79-8fa1-c3eb58781669.md) · *ft*
 - [David Cameron brings experience and baggage as he returns to politics](5338782a-1b01-4f86-b420-fdc6e287c80b.md) · *ft*
+- [The return of David Cameron](9f3a0886-3d09-4dfd-b3f9-43a7be1467eb.md) · *ft*
 - [Superintelligent AI: The Doomers](27764392-f2c4-492e-9ee3-4ca71354a071.md) · *technology*
 - [Best of Money Clinic: WTF are ETFs?](68f36122-facc-4602-b099-711b399d1e40.md) · *ft*
 - [Central banks need to be clearer on communication](1ed0c4e7-5868-41dd-9165-302266c6e8c8.md) · *ft*
+- [Diamond certification head hits out at G7 plans to target Russian producers](c620cfac-32ae-4aa7-a588-2de301b8e497.md) · *ft*
 - [UK geothermal developer seeks £600mn to expand into lithium in Cornwall](8f4387b9-ec8f-4ffc-bbf4-6918a9562315.md) · *markets*
 - [UK chancellor urged to create ‘concierge service’ to attract FDI](148b8ad2-405a-4b3e-aa57-9b88abf81d4a.md) · *ft*
 - [The world must start preparing for peacemaking in the Middle East](a2e13d97-6892-47a8-b9b0-9d86cea03714.md) · *ft*
+- [Best books of 2023 — Environment](ee3babad-b1d7-4ee9-af8a-de724d6a7a6d.md) · *ft*
 - [Almost no Russian oil is sold below $60 cap, say western officials](09e8ee14-a665-4644-8ec5-5972070463ad.md) · *markets*
 - [Aon president warns insurers against ‘walking away’ from major risks](c587a47a-fa2e-4d86-b22d-16b0dcdfb4a9.md) · *ft*
 - [Best books of 2023 — Technology](c78ebb47-77e9-4a6b-90ce-465082e33483.md) · *technology*
 - [Clutch bags are terrible — why do we carry them?](77752080-7251-4ccd-86c6-992a3359c4fb.md) · *ft*
+- [Fidelity files for Vanguard-style ETF share class](9f58d7bf-6b49-43a4-b3d5-1b894b288666.md) · *markets*
 - [How can I ensure my house purchase completes in time?](19333822-d0e3-4b1b-a5f2-b00eac4524b6.md) · *ft*
+- [Can Disney’s ESPN become the US’s biggest sports betting company?](a0e3283e-aa4f-4344-8878-4f7c3e96ef4e.md) · *ft*
 - [Stock investors face up to tough reality of higher rates](c00bb1d9-f68a-4e15-9b9d-cf921c35180d.md) · *markets* (equities)
 - [Oil still looks like an easier bet for Latin America than renewables](afa423aa-9e28-4f4e-a9eb-f029df0a95a2.md) · *markets*
+- [The ‘Axis of Resistance’ pushing US to ramp up Middle East defences](f4e4ffb0-48d4-450f-bc21-a55bf9a361e9.md) · *ft*
 - [Web browsing data collected in more detail than previously known, report finds](6c8f1f24-b690-4bbd-b726-28b2d6f10800.md) · *technology*
 - [Can Barclays move beyond scandal and stagnation?](d1996cf6-1819-49ca-9094-05c45dc9038c.md) · *ft*
 - [How do I save my saggy neck?](c3660cd0-0f74-4f71-b1be-c27d8d37532e.md) · *ft*
 - [Barclays is stuck in a ‘killing ground’](0342cd04-05e3-4a55-b18d-9f0e7767cda1.md) · *markets*
 - [Industrialists call for deeper political union in EU on energy](48b787a6-9643-448a-af8a-1d32aa0e2e73.md) · *ft*
 - [China and US to agree crackdown on fentanyl trade](1d95f71b-7228-458b-a762-5b1c43ca4a79.md) · *ft*
+- [Transcript: Superintelligent AI — The Doomers](88a3f4f6-0288-4991-88e0-ed52e939405e.md) · *ft*
 - [FTAV’s further reading](0f79d95f-de03-4be6-8398-79750d955b4a.md) · *alphaville*
 - [Why the EU plans to extend its emergency state aid rules](aa2fb8b3-28a7-40ea-a0f2-9c26bb737ad1.md) · *ft*
+- [Transcript: The return of David Cameron](897e47d4-4eb5-48e7-9634-4e63ee1f4159.md) · *ft*
 - [QT is not nearly done](a1f061b5-da26-4828-a615-fe35b0b4a1c7.md) · *unhedged*
 - [Glencore sets clock ticking on break-up after sealing $9bn Teck deal](5e4b9013-afe5-4a49-9943-e5c373521a8f.md) · *ft*
 - [UK wage growth eases to 7.7% in third quarter](e027e465-5dcc-41d8-a6ca-a2e7aa3ff105.md) · *ft*
 - [Ørsted shakes up management team after shelving US projects](95fcce46-afbc-4482-806b-6d107c410a60.md) · *ft*
 - [Tesla solar panels were going to change the world. What happened?](4cb4b4e8-4964-439d-a22a-590bda5e949b.md) · *alphaville*
 - [Vodafone returns to growth in Germany](4d651187-8d03-4050-849a-5007328287bb.md) · *ft*
+- [Rishi Sunak offers up Cameron 2.0 to woo back Tory voters](aae9b55a-8b14-43fa-8ee2-d4ab2c3825a7.md) · *ft*
 - [Matt Rugg, Hatton Gallery review — abstract sculpture finds the beauty in shrapnel](1ca8185c-dcb4-45fc-8643-de815c109889.md) · *ft*
 - [US stocks and bonds jump after inflation falls to 3.2%](7928101a-262f-475c-ac32-ac962f8925fb.md) · *markets* (equities)
 - [‘Super’ multi-manager hedge funds are losing some of their superness](9b62ea51-dbb4-4329-ae62-596dd38ddf3f.md) · *alphaville* (markets)
 - [Foxconn plans for any China fallout from founder’s presidential bid in Taiwan](1832523b-d730-4f7d-a0b7-4a35782e647e.md) · *technology*
+- [Landsec predicts buying opportunities in commercial property](c82d0149-67d7-442f-891d-abf64e1ecc21.md) · *ft*
 - [Hospitals in north Gaza stop functioning as humanitarian crisis deepens](1e96e6ad-1768-4256-a8e4-1f342e8e5c7a.md) · *ft*
 - [FT readers’ best books of 2023](e29cb568-a8cb-4c44-8e73-f82ff0269f58.md) · *martin-wolf*
 - [Wall Street workers told to expect another year of smaller bonuses](477fc6fd-e4ff-47bb-9d6c-e33ae5d5e1de.md) · *markets*
@@ -57,6 +69,8 @@
 - [Investors snap up bonds and stocks in bet interest rates have peaked](ed919f99-09b9-4dc2-ab44-f34358e6b823.md) · *equities*
 - [UK infrastructure projects hit by homeworking, says government adviser](266dd76b-8f51-4956-bf4e-d9eb4d2a1ad3.md) · *ft*
 - [Investors raise hopes of economic rebound in Germany](57c892d7-f1a5-4ea7-a3d9-700b2c14e9ab.md) · *ft*
+- [Japan’s elusive wage-price spiral](a5042556-ee66-4d60-bb47-877bfe285da8.md) · *martin-wolf*
+- [Glencore/Teck: passing the buck to make a buck](ef16c7e1-0daf-4bb3-9b1c-e00720a8b6b3.md) · *lex*
 - [Wise pauses taking on European business customers as it beefs up compliance](dedc859a-311f-40a1-bbcb-50d6ccd77666.md) · *markets*
 - [Don Giovanni, Glyndebourne review — white-hot performances send lothario to hell](b93e833a-6967-4347-99a8-60364bee9660.md) · *ft*
 - [EFG London Jazz Festival review — Makaya McCraven and Joshua Redman offer searing, virtuosic concerts](95152b98-9931-47ef-a715-be2c744aad01.md) · *ft*
@@ -65,6 +79,7 @@
 - [Hedge funds profit from bets against troubled wind energy stocks](17dafd16-5980-4058-80cc-2722e07d0fda.md) · *markets* (equities)
 - [France strikes deal with EDF over power price curbs](e2fc3abf-4803-4561-8ef2-0c77fd2d07a8.md) · *ft*
 - [McDonald’s dismissed 18 UK staff following probe into toxic culture](31eb0bbe-c095-4fe3-8426-241d00b98a0a.md) · *ft*
+- [BT/pensions: less is more for telecoms company’s obligation](a869715d-80b2-4751-87c9-f35a44ca99fd.md) · *markets* (lex)
 - [Best books of 2023 — Science fiction](22fd16a7-2834-4056-8ffa-a659f81b06b6.md) · *ft*
 - [Siemens Energy’s €15bn rescue package underwritten by German government](6f01cd42-fb9a-41f6-a9a7-53381d7bce55.md) · *ft*
 - [Volcanic drama reminds us that nature remains in charge](c5ba13c0-9b72-427c-a9dd-3cc5dfad119f.md) · *ft*
@@ -83,10 +98,12 @@
 - [Terry Smith’s pay drops to £31mn as flagship fund underperforms](95f4c75f-b9d5-4391-b67a-96f1e8556c3e.md) · *markets*
 - [Starmer faces front-bench unrest over SNP motion for Gaza ceasefire](3d1f5eb8-e693-499d-88a8-80164caf0450.md) · *ft*
 - [Thai investor set to take control of Selfridges Group](71472945-09a6-42f2-a0df-6f069ea2f968.md) · *ft*
+- [Google chief Sundar Pichai grilled on the stand in Epic’s app store lawsuit](1e09b2d6-7117-4d88-a3b8-4d4fcd6ad677.md) · *technology*
 - [Big Tech roundup: Tesla, Nvidia, Apple and more](15d121db-14a2-4f02-80f0-f63c7fae81c8.md) · *markets* (equities, technology)
 - [Transcript: Big Tech round-up — Tesla, Nvidia, Apple and more](4f5ff457-ca73-4592-9ee8-e6343b368ed2.md) · *ft*
 - [FirstFT: Taiwan says US assistance covers ‘all aspects’ in defence against China](9e6fd6ee-7cf7-494e-9623-230c84e5a4cd.md) · *ft*
 - [An almost convincing Delaware-crypto-filing scam](fbc95a19-4d7d-44b6-b52d-1d5209b1e22e.md) · *alphaville* (markets)
+- [Investors raise pressure over ‘forever chemicals’ amid growing litigation](ee955487-3e7c-4c7b-9bcb-89001507cee0.md) · *markets*
 - [Build your brand on LinkedIn (without being unbearable)](66ebab36-fa1c-481a-adad-ce2d6bed6323.md) · *ft*
 - [Transcript: Build your brand on LinkedIn (without being unbearable)](0921e052-b7b2-45a4-a1bf-e8018650160a.md) · *ft*
 - [US House approves government funding bill with bipartisan support](0ddde442-87d0-4554-8f16-91e2684dc194.md) · *ft*
@@ -115,17 +132,29 @@
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](73cb630f-e938-46c4-93d1-67852d571d0f.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](76a9e20e-12e8-4773-bb13-aea48b50cd98.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](7de0ea89-3799-438b-a556-546cb60c24dc.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](82602ff0-b939-4524-9742-3cb9b010c0e9.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](8863f056-dd43-47ce-a947-2f7f66b6cf44.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](89e82018-ee79-4434-b55f-aaa97b49c376.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](8bdc195e-f8a2-425a-a2e7-b436f8de0211.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](97cf96e1-c18b-416e-8d08-2cc58859e2a4.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](a789d7b7-d3cc-4464-b49a-f644318517af.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](ae7a42a6-82b8-4c79-8374-8e580de3f1d0.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](aead52ee-376d-41e0-997c-5238a63af7b1.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](b183fe4c-2c1f-43bb-9aa1-b4cbe9a255b9.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](b40e98e5-9972-4e78-82a4-097226f5cf4b.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](b611e163-f8c6-41ea-8a0f-fda3cdd846fa.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](bb85be6c-adb6-4550-891a-8ea016c1d304.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](bd8a49eb-bf8c-4782-8c2b-b0d4ad9d5115.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](c1918ec2-4f47-47cc-86f9-61096c951102.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](c84545c2-6822-4a35-9cc7-e38672eeadf2.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](c9071c2d-070a-42ff-ae52-4851990d447e.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](cb1c78a6-8428-4296-8864-9b8cd7b5e209.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](cbcaf925-a9ac-4166-8675-5efdfd0da2a0.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](d0ccfc7d-2b27-47eb-ae3d-e74717afca86.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](d5105c98-1452-4ba0-98b6-21e53a4b9f2e.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](d8f1fbdb-fc66-428e-be79-6f580ef5e71d.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](da5d8464-1894-41a5-9bb4-7977b1d52135.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](e0687a7a-e111-42cc-96cf-f3bfde76cdfc.md) · *ft*
+- [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](e82f10c6-ba65-452c-8495-5db51517f4f4.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](f6eea464-1ab0-46d6-9c5b-08d99d56584d.md) · *ft*
 - [News updates from November 15: Biden and Xi meet in effort to stabilise relations, UK inflation slows](f7125353-b1ec-4d9d-b4d0-625972d1d963.md) · *ft*

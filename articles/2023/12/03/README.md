@@ -1,10 +1,11 @@
 # 2023-12-03
 
-44 articles · [December 2023](../README.md)
+66 articles · [December 2023](../README.md)
 
 - [Chinese borrowers default in record numbers as economic crisis deepens](f144f763-873c-4b4d-99e7-5e71ae07316d.md) · *ft*
 - [How alcohol became a crutch for professional women](5ea8756f-b444-4af5-ad8c-6ea81bd14b3d.md) · *ft*
 - [Slowing inflation piles pressure on central banks to pivot](5bf9e795-59a5-470c-ad4b-f8c1dc3b1bee.md) · *ft*
+- [Gush of cash into money market funds tipped to continue in 2024](e3e5ad22-64b3-43f5-8592-eb21bb83f289.md) · *markets*
 - [NHS paying private sector to carry out more medical operations](5620e0d0-aa7e-49fa-b37b-0d3ee1cbd37c.md) · *ft*
 - [Insurer Aspen chooses New York over London for planned $4bn IPO](2799c200-a3ea-4cb1-9705-38d375656967.md) · *markets*
 - [Russian army snaps up Chinese off-road buggies popular in US](a1d6fd56-120c-4ce8-9684-738c1376e135.md) · *ft*
@@ -13,13 +14,20 @@
 - [Tourist dies in knife attack near Eiffel Tower in Paris](ddaa2d31-b3e3-4788-86ae-cf02550c7069.md) · *ft*
 - [Nikki Haley tries to be all things to all Republicans as she takes on Trump](65c4a125-9b81-4bee-a027-81490b6882d6.md) · *ft*
 - [The inflation battle enters the hard last mile](865681af-041c-4b7e-b14d-0f0f193e28ad.md) · *ft-view*
+- [15 festive events in the UK to book now](6e151fd5-2270-4cf1-ba68-f99919f53be5.md) · *ft*
+- [Top legal experts to join review of disclosure rules and fraud laws in England](22c64be3-51e5-40e1-8d78-f3dfa3411968.md) · *ft*
 - [Did US hiring accelerate in November?](59ab9a4e-6a97-4999-ad01-6ea794871c28.md) · *markets*
 - [How to tackle the UK higher education crisis](bec46894-cb85-4109-bfe3-0e65c5b5093b.md) · *ft*
 - [Keir Starmer sparks backlash with praise of Margaret Thatcher](f7394525-76a1-462c-a6e5-fe8273df4f7f.md) · *ft*
 - [Island strife: Greece serves Germany a dose of its own medicine](664102c0-af89-4312-aa4b-6c3b3873e308.md) · *ft*
 - [Labour could abandon Rishi Sunak’s maths reforms to focus on primary school provision](dca290b2-fab3-46d2-9925-30fca9a352cc.md) · *ft*
 - [EU trade chief cancels Brazil trip as prospects of Mercosur deal recede](f55c8ec8-f9e2-496b-a3df-db05cc4638cd.md) · *ft*
+- [Getting women on course for business school](5adf2660-7e74-4553-b579-1517c60ffa16.md) · *ft*
+- [How a dancer stepped up to launch a start-up](f0208e78-931d-4cbe-906e-5e2f10b664d2.md) · *ft*
 - [Europe’s business schools must prepare for a turbulent future](339be407-cb85-46c9-a2b4-baf766b1228b.md) · *ft*
+- [My lessons from business school](e61d8a05-60b9-4e39-9b8e-068374036016.md) · *ft*
+- [Executive MBA alumna’s personal energy transition](42490257-2a17-4b42-9532-804226374887.md) · *ft*
+- [French, UK and Spanish institutions top new ranking of European business schools](e8d18cbb-b14b-4641-91bf-e9441f45ff3d.md) · *ft*
 - [Dismantling barriers to disabled business students](92bdb2a7-29ad-43d5-bb3c-18b5988a06eb.md) · *ft*
 - [US warship and commercial vessels attacked in Red Sea, says Pentagon](33334455-6cae-4621-9673-67550ce5683d.md) · *ft*
 - [EU budget dispute threatens €50bn war lifeline for Ukraine](6cd69168-aef4-4c8c-950c-62d7465fe5bb.md) · *ft*
@@ -31,6 +39,7 @@
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](0b2ff76e-edfb-470b-8485-8693d3aa8583.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](15e7bfed-eab1-47ec-bc65-a031ccd2214f.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](188cfe0b-419e-41dd-8b22-24eb5971f1fe.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](2f515f3a-c602-48eb-b337-2c5475bb75f0.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](36a07f1e-c600-4fca-82a0-3200ace6985f.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](3c15adf8-2025-4224-9e70-11ed22cb7e53.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](3e8962db-6f9b-419f-a0c7-b7cc85d36752.md) · *ft*
@@ -40,9 +49,22 @@
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](63717645-e4da-4bdc-93eb-b3470a8b68ef.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](788a3c75-7514-4bea-9778-41914aa478d6.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](7a4318f9-21d4-4d8f-b8f3-c181634e4b93.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](7cd72fe1-dd6b-4e94-82dc-9b451fc4184e.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](80192f49-59d1-4cfc-a3d8-2dba26421f84.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](8bd3f430-c6b6-4d06-9293-0a1b6d2772b9.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](8d358044-d6c5-4c7f-8786-c80d526f474c.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](90e228b2-ff36-455b-9bda-3ae413164bd4.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](91015779-9617-4979-baaf-b33a9fe5f447.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](93ce306b-8a0b-44ff-9428-1973f582b271.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](96a27387-efcc-4311-a3c2-f222de638e31.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](98305564-244a-422d-847f-3f635580b5be.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](9cb428ff-3568-4eb7-8653-6db0fa39c8f5.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](9d6935d4-c0e6-430b-b50b-4f76ab08b9b6.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](a16b0c2e-9b3b-4902-819d-6596bebdbdb0.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](a39b46e9-193e-4c2f-ab49-06dee6104b19.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](af8a1959-d54c-491e-bb98-d3cb024f4437.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](b52fe07f-8544-47c9-a278-704d34a37f59.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](cb8b794b-1179-409c-a9e1-c42e7d246d0c.md) · *ft*
+- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](e1cfbba2-6620-4fd0-8118-5de59ed81105.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](f582886b-71fc-4811-890a-c7173e242cca.md) · *ft*
 - [Geography class: How each country’s emissions and climate pledges compare](2269a92d-5707-4a00-a7e4-6154f2e079e3.md) · *ft*

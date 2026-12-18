@@ -1,5 +1,62 @@
 # 2023-12-15
 
-1 articles · [December 2023](../README.md)
+58 articles · [December 2023](../README.md)
 
+- [UK left vulnerable by government inaction on critical minerals, MPs warn](51799e45-80b2-4593-8988-9c5e340e0eae.md) · *markets*
+- [UK consumer confidence rises to 3-month high](9fe383f2-674b-496d-9375-ad6bd2bdc50b.md) · *ft*
+- [Correction: homeless in England](f22343c2-080e-43ee-aad1-36e8c5fe9e5a.md) · *ft*
+- [Letter: Non-profits are at the forefront of social action](7287a2a5-debd-4d43-ac0f-3c211d2655c8.md) · *ft*
+- [Letter: Earl who made a virtue out of effortless class](09d2434a-38ce-4f30-9902-83025a56f4cb.md) · *ft*
+- [Hong Kong media mogul Jimmy Lai set for landmark trial](152a0093-7443-4ad2-98c3-dee5c3a9eb03.md) · *ft*
+- [Far right of Tory party looking to bypass ECHR over Rwanda policy](eedd618a-a9f1-48d0-988d-eb643781f1e7.md) · *ft*
+- [Letter: UK must take a sober look at its supply of weapons to Israel](9f1fc223-f781-49bd-bd0c-629c8a34c0ae.md) · *ft*
+- [Postcard from Modena: in search of Enzo Ferrari](6a80a4da-d6b9-41db-99f5-c67f6ad66032.md) · *ft*
+- [Fela Kuti: Box Set #6 review — Idris Elba curates records by the Afrobeat provocateur](2a77e1cb-03c0-410e-af56-c3656a0770fb.md) · *ft*
+- [Best art exhibitions of 2023 — from unrepeatable Vermeer to ubiquitous Picasso](ccff51bf-5e23-4f55-a666-7fa5c3535156.md) · *ft*
+- [Diana Damrau: Operette — Wien, Berlin, Paris album review — highlights of the whipped-cream genre](178d2f74-7a0d-477c-b514-9b956b38f792.md) · *ft*
+- [St James’s Place plans to raise up to £1bn to buy out partner businesses](c0e69c2e-4408-4af7-8488-be27d5286d37.md) · *ft*
+- [Disco: Soundtrack of a Revolution review — how an underground scene became a chart-topping phenomenon](d7465897-ace4-4aff-bdbb-4a79579f482d.md) · *ft*
+- [The money question 30-somethings are most likely to ask](c27ce8f3-6a8e-46ad-b5e7-eec97a99e7c1.md) · *markets*
+- [Paris Saint-Germain seeks to build global brand after US investor Arctos takes stake](225e8cb8-7c9f-498d-8d20-f45082d0fde5.md) · *ft*
+- [The best winter walking gear](24ae49b7-9117-4dfb-99e1-50a1c05fdc01.md) · *ft*
+- [Samad Akrach will not let the dead be forgotten](23348751-0baa-47c5-a5b5-22b250feb23f.md) · *ft*
+- [The games I’ll be playing this Christmas](fa08dad5-4ced-4fbe-8d0c-9a347a586216.md) · *ft*
+- [What next for first-time buyers?](f5bb7ece-dcd5-4e42-9b20-4b7c1629d10f.md) · *ft*
+- [Ex-Credit Suisse chief Tidjane Thiam takes first step in campaign to lead Ivory Coast](1ea10b39-b9bc-49c7-a233-e55550956f95.md) · *ft*
+- [Owner of outdoor clothing brand Rab explores sale](0cbf9ee9-2e79-4286-a1fb-d866db4e8c01.md) · *ft*
+- [UAW strike kicks off new era for US labour](2986eaa2-e9b4-4006-9b1d-1ae1a036b63a.md) · *ft*
+- [Chinese spies recruited European politician in operation to divide west](601df41f-8393-46ad-9f74-fe64f8ea1a3f.md) · *ft*
+- [Who are you drinking?](fc43404e-9950-460a-9d46-dde2d33c4dbd.md) · *ft*
+- [Yusra Mardini: ‘I’m a symbol of hope’](79778d46-3cd2-464d-8613-b321434c9018.md) · *ft*
+- [UK business activity rises faster than expected in December](054ce349-5009-41fb-9b3d-7d8ee2fe8e67.md) · *ft*
+- [Trainline shares rally after UK ministers cancel rival digital ticketing service](91e32d23-8f04-4474-baec-e8982c7c3822.md) · *ft*
+- [Battle of the blanket weed](c9255602-654b-4b82-9a90-d4a91a6b2dca.md) · *ft*
+- [‘Anything we make should last 100 years’: the designers fighting fast furniture](228ad1a9-cebe-41a0-a83f-4caee280ba62.md) · *ft*
+- [Eurozone bond yields sink to nine-month low as economy struggles](f53a772e-a91d-49b3-bfe1-7ea403e78cda.md) · *markets*
+- [AI scientist Fei-Fei Li: ‘Maths is pretty clean. Humans are messy’](d5f91c27-3be8-454a-bea5-bb8ff2a85488.md) · *technology*
+- [FTAV’s Friday charts quiz](63540426-6cd5-4b9a-8169-9c222d3e0383.md) · *alphaville*
+- [Bertelsmann sells Dutch TV operations after blocked merger attempt](e572135d-c44a-4481-80a3-a35252893998.md) · *ft*
+- [Asset freeze on Prateek Gupta over nickel fraud allegations in Trafigura case to remain](c10aa4bb-4282-401c-a7c9-adbc92a19df8.md) · *markets*
+- [Two die in separate accidents at Northvolt battery gigafactory in Sweden](59908351-a1ff-4081-8463-5f18a7caceca.md) · *technology*
+- [ESG gains would be few without the Magnificent Seven](8f4463c8-1e83-4bfc-a370-62cd41c35bf1.md) · *markets* (equities)
+- [Top Federal Reserve officials try to damp expectations of imminent interest rate cuts](5d0f1f35-d4da-43a2-bf77-ce0112c2e647.md) · *ft*
+- [The EU still has an Orbán problem](157edfd2-8d63-4c41-8ccb-6e4ef691cfd1.md) · *ft*
+- [Shell sells stake in Rosneft-owned refinery to Prax as it cuts Russia links](1b74d969-a1fa-4566-adbf-0703568ac5d7.md) · *markets*
 - [The Lex Newsletter: tech is in a battle of Epic proportions](c687d9d4-3911-421d-be4f-eee2b6c012ab.md) · *lex*
+- [St James’s Place: wealth manager pays price for fee structure change](f938f435-a940-4041-9d5c-ece928996124.md) · *lex*
+- [Will Europe stop sitting on defence?](22581277-eed1-46dd-85fb-99c2f65c3fc9.md) · *alphaville* (technology)
+- [Axel Springer’s OpenAI deal sets new template for media ties with Big Tech](f308c81d-2703-4f0b-bf87-bf0187379ffa.md) · *technology*
+- [Central bankers sing from different hymn sheets](0e7c2224-fa5b-45fc-b598-88010a912a97.md) · *ft-view*
+- [Directors’ Deals: DP Eurasia bidders take bigger slice](a098055c-f464-4340-85d2-75f7118cc515.md) · *ft*
+- [Investors’ Chronicle: Chemring, RWS Holdings, Wincanton](d5f0b75c-cad3-40b8-b3b7-1005f3afb040.md) · *ft*
+- [MPs flag ‘serious reservations’ over new BBC chair](ef2a79c9-c3cd-4c28-979f-4acb166c3079.md) · *ft*
+- [COP28: the new climate commitments that really count](af71fc48-b89f-4920-a35b-2867b7adcc0c.md) · *markets*
+- [Letter: We are still paying the price for Covid fraud](ac63690c-be4d-4e64-922f-471ecf9a39c0.md) · *ft*
+- [Letter: Philosophical approach to fridge contents is revealing](15c2996a-18a2-4b4c-b75f-98a95f892bd7.md) · *ft*
+- [Letter: Pursuit of beauty can have serious repercussions](da3c753c-8884-4fdc-8370-fbf24c93307c.md) · *ft*
+- [Letter: UK and EU can co-operate on a transactional level](75ec05d6-6252-4c39-8dc4-b18017216ea2.md) · *martin-wolf*
+- [Abrdn cuts employee benefits in latest round of cost reductions](77f422d7-791b-4d8c-b5fc-319568a34d87.md) · *markets*
+- [Jay Powell’s festive giveaway to investors](c3855868-cd5a-4558-92b0-145593d88376.md) · *markets*
+- [Volodymyr Zelenskyy’s bitter week of disappointment](086d90c4-f68f-466f-99fc-f38f67eb59df.md) · *ft*
+- [Rudy Giuliani ordered to pay $148mn to 2020 election workers in defamation case](df4cb815-0d90-4622-81bc-2cb701df62be.md) · *ft*
+- [Apple workers deserve iDorms as good as the technology](6f6e3e62-c06c-42b3-8b1b-a4dabbf2334c.md) · *technology*

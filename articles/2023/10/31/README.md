@@ -1,12 +1,14 @@
 # 2023-10-31
 
-159 articles · [October 2023](../README.md)
+163 articles · [October 2023](../README.md)
 
 - [Correction: Blackstone](e7bb7b63-9aba-4781-93d1-bacff0e2732e.md) · *ft*
+- [FT Crossword: Number 17,562](11404360-317f-46fb-90db-8c37fafe61bd.md) · *ft*
 - [Letter: This lib­rary books returns policy deserves atten­tion](49fc4afe-57e9-4eeb-a952-e1a3a280ce76.md) · *ft*
 - [Letter: Why car­bon off­sets are no answer to the cli­mate crisis](9b062158-3807-43d4-810f-643dc8b7cc59.md) · *ft*
 - [Huawei’s new phone ratchets up rivalry with US and Apple](e49ba0ee-299b-4838-ac78-21724470ab07.md) · *technology*
 - [Frequent ‘buy now, pay later’ users more likely to be in financial straits](c3273136-20fd-4b49-ab31-105fcac7d917.md) · *markets*
+- [London clean air zone expansion drives down polluting vehicle numbers](09f19854-8054-4b99-8d7e-ccd0e53db379.md) · *ft*
 - [Letter: Your story about piano removals struck a chord](2f1fb91e-b1cf-43bb-b1d3-c5bbd1f92251.md) · *ft*
 - [UK shop price inflation falls to lowest level in more than a year, data shows](9001a37d-a981-47f2-acad-d5fe679f31fd.md) · *ft*
 - [Letter: EU approach to land­ing slots will not foster air­line com­pet­i­tion](3b4a108a-9907-4cf5-919b-b296127c27c1.md) · *ft*
@@ -45,6 +47,7 @@
 - [Vodafone to sell Spanish business to Zegona for up to €5bn](117a9620-f105-490d-b96e-5bd2f06c1670.md) · *ft*
 - [FTAV’s further reading](541aabc1-c6a2-4ea8-9220-be7a01414c7f.md) · *alphaville*
 - [BP boss dismisses speculation energy major faces takeover threat](412a5b32-e320-4f64-bd20-1aff294a9715.md) · *markets*
+- [Oil sector megadeals open fee gusher for Goldman and Morgan Stanley](14d031a4-10c3-4768-bc1f-f99d9db88ea6.md) · *markets*
 - [Nobody puts bonds in a corner](eea75938-91e8-4308-96d9-e688c8f88fee.md) · *alphaville*
 - [Covid inquiry won’t topple the Boris Johnson myth](ffc6ad8f-117c-4825-a37b-c77282d32719.md) · *ft*
 - [Bitcoin: trial of SBF is no match for ETF enthusiasm](abd4283d-ee7d-41a2-9426-42b9d3e129cd.md) · *markets* (lex)
@@ -127,6 +130,7 @@
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](54bc3a31-6854-46eb-9f1b-5d8af75bb813.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](54cb1cc2-f468-41bc-ac37-832dbd5af54c.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](553dae0b-3e6c-481b-bc7d-965631fcffe6.md) · *ft*
+- [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](673a9ffa-bf4b-4fa8-a33b-8476b99e5fc0.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](6a747736-0cd0-4379-9025-9d6dd47b3ffc.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](6c826b79-a58a-48da-b34e-73ea65e5c688.md) · *ft*
 - [News updates from November 1: Fed holds interest rates, CVC postpones European IPO plan](71e309e4-128e-4220-bee6-0ba0fbe97f48.md) · *ft*

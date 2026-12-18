@@ -1,37 +1,83 @@
 # 2023-11-30
 
-33 articles · [November 2023](../README.md)
+79 articles · [November 2023](../README.md)
 
+- [FT Crossword: Number 17,588](6e580c5a-bf3b-4b64-9d68-0bf695ec779b.md) · *ft*
 - [Taliban carry out hundreds of floggings as grip tightens on Afghanistan](334a9036-0940-4124-9450-482812549396.md) · *ft*
+- [Nurses from ‘red list’ nations boost NMC register](c7e3be73-8795-4e68-9ab1-48381ec7d696.md) · *ft*
+- [Letter: More generous pensions are likely to fuel inflation](7d49755d-750a-4126-b36e-17c5bd24ecc6.md) · *ft*
+- [Elon Musk delivers diatribe against advertisers over X boycott ‘blackmail’](a6472867-4089-42ac-9d34-82b376d2ee76.md) · *technology*
 - [American diplomat Henry Kissinger dies aged 100](1c73cfff-c2f4-4ad7-9c7a-dd5db70b883d.md) · *ft*
+- [Chinese factory activity contracts in sign of economy losing momentum](37328d07-aaee-4d26-a1cb-cb2616621149.md) · *ft*
+- [Microsoft will have observer role on OpenAI’s new board](10775896-47a8-4d75-b4cb-9410d004d1b7.md) · *technology*
 - [Striking a balance between compassion and consumption](3e81b348-a15e-4901-9f92-a97b60dc7f92.md) · *ft*
+- [Henry Kissinger, US diplomat, 1923-2023](2b4390c3-cd9f-41ec-b5df-a03843c1dcd8.md) · *ft*
+- [Encouraging vital voices to speak up in the boardroom](99e17420-2628-43ba-b6f4-e9cc25d48e9b.md) · *ft*
+- [The Aman look comes home](db948b0f-4c22-4675-a20d-aaeb8f2afbd6.md) · *ft*
+- [Trump closes in on a second term in office](caea3d34-9685-4c71-a0bd-746e1b803e97.md) · *ft*
+- [Belarus debtholders dispute frozen $800mn bond at Euroclear](64807c8a-f764-4620-a900-d22e83cb4920.md) · *markets*
+- [Do not ignore Iran’s nuclear ambitions, warns UN atomic agency](3c5de562-8fd2-415f-95d9-c19c73ff64bd.md) · *ft*
 - [Brazil’s focus on farms and forests to cut emissions risks setback from oil](a6b5c4ab-d8ae-44a2-bd67-b57419a5ed79.md) · *markets*
+- [Ship shortage holds back sector’s role in moving captured carbon](f2541b3e-681d-4c5a-8f1c-6855734c287a.md) · *ft*
 - [Cyril Ramaphosa kicks off campaign as South African voters lose faith in ANC](fd7a24d2-f62c-4ab8-bdfa-8f66f7d8b3e9.md) · *ft*
+- [China may be close to a climate tipping point](8085ba27-3e55-4f41-8917-dc3ae50934a3.md) · *markets*
+- [Global bank executives hit out at US capital plans](3f6fb7f0-7e69-48f2-be36-5105e8f50727.md) · *markets*
 - [UK oil and gas regulator opposed Rishi Sunak’s mandatory licensing rounds](6d9e7b75-7655-4214-a5b0-9d1a483f6a0b.md) · *markets*
 - [How Godzilla became Japan’s most put-upon worker](7f260b76-319a-4c63-a15c-073547ac538e.md) · *ft*
 - [Five lessons from a London neighbourhood’s battle against global warming](9f628b0f-c5c0-498f-98b7-008e7ccb6bc8.md) · *ft*
+- [The fading era of hyperglobalisation is a study in success](2021d931-4cbb-4d72-bddf-6a55b33c150d.md) · *ft*
+- [European airlines look to flight path reform to help cut emissions](428b0eaa-89bd-4801-9b80-f355a313c9c2.md) · *ft*
+- [Oil and gas companies stall on net zero plans](c85f7dd8-cdc0-44a6-807f-e9cba70a14f5.md) · *markets*
 - [Velázquez’s Spanish queen on sale for $35mn at Sotheby’s](ec420e5c-02da-4484-9f48-cf2c99f2502b.md) · *ft*
 - [EU faces conflict over rewilding plans](8cf05f04-f3ae-4afe-a126-1594f6f67d93.md) · *ft*
+- [The Bermuda model: climate resilience born out of necessity](0088b54b-3e37-4d2f-828a-6e447cd0c97d.md) · *ft*
+- [Biden’s climate law triggers global shifts in cleantech supply chain](8313c9e2-c57d-4ad3-943f-6271676283d9.md) · *ft*
+- [Women of the Year: the biggest political, financial and cultural moments of 2023](88006ff0-e696-44de-ba31-953dd1d9276b.md) · *ft*
 - [View from the deck: rising sea levels up close](41723357-48a9-4b57-822b-aec021aec241.md) · *ft*
+- [Food and farming rise up the agenda at COP28](7e31fcee-91a3-4e61-9e2b-787f55ed1618.md) · *ft*
+- [Ikea and Lego bet big on the future of the store](2d660703-9dd4-4d93-bbcf-f8d3c1576c0b.md) · *ft*
 - [Berkshire Hathaway after Charlie Munger](959c8ab3-7783-40de-8f7a-4f31f0eddf0e.md) · *markets*
+- [Sweden’s Tesla strikes pit Elon Musk against European labour ideals](d9317830-3b1d-4c03-9a8e-bb2073a8445e.md) · *ft*
+- [Warren Buffett followers contemplate Berkshire Hathaway without Charlie Munger](c146de91-8d75-4562-8028-4f064f07690b.md) · *ft*
+- [Cost and infrastructure concerns hold back electric vehicle growth](025533da-f605-4508-829e-51cd1e897415.md) · *ft*
 - [High Seas treaty is a ‘critical step’ in protection of the oceans](3b76f84c-7f2a-449e-82f9-e49a59d29177.md) · *ft*
+- [How I got from Gatwick to Rome — on an invalid passport](a71b3392-54fa-443c-8a5c-4fed32ddad87.md) · *ft*
 - [Scotland’s rent controls pile pressure on landlords](5957a5d4-cf9d-46f5-bceb-d1eb34835751.md) · *ft*
 - [How Huawei surprised the US with a cutting-edge chip made in China](327414d2-fe13-438e-9767-333cdb94c7e1.md) · *technology*
+- [Is Gavin Newsom running a ‘shadow campaign’ for US president?](1b838c83-bb9e-4e4b-8301-d19a95feb946.md) · *ft*
 - [Transcript: Trump closes in on a second term in office](93af081c-940f-4d02-8bcf-df64029305a5.md) · *ft*
+- [Transcript: Nato says don’t underestimate Russia](059e1263-fe64-436f-8235-7f64dd502199.md) · *ft*
+- [FTAV’s further reading](ef857459-cd84-4706-8d4a-358e6ca10ef6.md) · *alphaville*
 - [Why Blinken avoided meeting Lavrov at a fraught OSCE meeting](58db28b1-b4bf-41fc-a66d-61b752416904.md) · *ft*
 - [Consensus calls for cuts, confidently](42c546d7-60f8-4c6c-ae4c-cfbdb8e4e930.md) · *unhedged* (markets)
 - [Metro Bank to cut 20% of staff](21f4237a-7bc8-44e4-affb-6e881630be1d.md) · *ft*
+- [PDD rattles Alibaba and ByteDance slashes games](b62ce772-e7a9-4d85-89b8-a95639c0011f.md) · *technology*
 - [Losing BBC Newsnight’s investigation arm is bad decision](69f8b917-2129-4e64-815e-e6043e470615.md) · *ft*
 - [Vail agrees to buy Switzerland’s Crans-Montana ski resort in $136mn deal](8e919a01-9f5f-4f34-bf5c-99edfaa621e1.md) · *ft*
+- [Italian watchdog orders Intesa to halt customers’ transfer to digital-only bank](10cf7ebc-fb4c-48eb-80dc-9c2203ccc970.md) · *markets*
+- [Labour set to outline plans to protect Britons’ access to cash](46b1242a-0272-4b5a-85b6-258d4e4f13fb.md) · *ft*
 - [Six chic ways to wear a belt](38cbd88b-b252-4674-9357-284c0df58f11.md) · *ft*
+- [Opec+ production cuts leave oil market sceptical](b809994d-6a1b-40e0-b75c-a659c46ffedd.md) · *markets*
+- [UAE pledges to allow assembly and expression to be tested by COP28](5f9854a0-4337-4f99-aedb-2cfdb7504eda.md) · *ft*
 - [How the energy transition will hit petrostate economies](4b1c8ecc-c4be-4194-8d08-cfa856001b7b.md) · *markets*
+- [Sultan al-Jaber feels the heat as COP28 kicks off](6c358243-5df4-487f-8160-f1e1e4071a9e.md) · *markets*
+- [Calls grow for gambling ad ban on London transport network](ecf9ced4-9ca2-4b21-b3f2-0111f71cfd18.md) · *markets*
 - [BP pays £254mn to take full control of solar joint venture Lightsource](565e903b-fd41-47bc-8aca-5be4dfaf9af0.md) · *markets*
 - [UAE to launch $30bn investment fund at COP28](fbe6e38b-4808-480a-ab20-9379fc2a91fd.md) · *ft*
+- [The Rainbow by Yasunari Kawabata — one of Japan’s most poetic 20th-century writers, newly translated](cbbe981d-66ff-4fc7-86da-9abaa522b63a.md) · *ft*
 - [Hertz and Carvana: what their diverging fortunes tell us](3cccf29b-3c4b-4feb-8a28-edb88e1bd7b2.md) · *ft*
+- [Year-ahead investment outlook note or ChatGPT? Take the quiz](55c895db-acd9-43fa-bdbd-655889f2f164.md) · *alphaville*
 - [Robinhood/UK: meme trader needs more arrows in its quiver for UK foray](26330bbf-5553-4bd5-861f-03e0c54032e5.md) · *markets* (equities, lex)
 - [COP28: carbon capture is grabbing investors’ attention](dbe75d89-b738-4798-bc32-07d126aee0db.md) · *lex*
+- [FirstFT quiz: the week in news](225291ab-23ca-4fe0-a6cc-5160fe9d5208.md) · *ft*
 - [We Dare to Dream film review — stirring documentary follows refugee Olympic athletes](7f29b581-78ca-473a-985b-d953f51edc1f.md) · *ft*
 - [Anne Hathaway brings star quality to the thriller Eileen — film review](5720a3bd-484c-4933-9a6e-dcece9912d01.md) · *ft*
+- [UK political climate on immigration toughens task of ‘fixing’ EU ties](43f3cf6f-ece9-42e3-906c-f93c52eb6fb8.md) · *ft*
+- [US ‘profoundly’ worried over Turkey’s financial links to Hamas](d2483bf8-fce6-4bf6-b5db-7e30f1d922ce.md) · *ft*
+- [Musk/X: one-man band will face wrath of stakeholders he dismissed](cfc7dc83-60ac-473e-9667-b146cccb2d76.md) · *lex* (technology)
 - [Alistair Darling, UK chancellor, 1953-2023](ff91c6ec-2c9d-4c23-8fa2-7d596543bf46.md) · *ft*
 - [Mexico is wasting its nearshoring opportunity](517e6199-fa16-4e2d-90bf-065f86a1a298.md) · *ft-view*
+- [Ex-Goldman analyst and lawyer brother go on trial for insider dealing](52a5556c-9107-4446-a48a-7afea11258ca.md) · *markets*
+- [Transcript: Down the liquidity hole](e40f6d00-6b6d-4f79-a840-76f2857f930f.md) · *ft*
 - [FirstFT: Chinese manufacturing activity contracts in sign of economy losing steam](b0d32889-a2e1-453b-a609-4ae412195d05.md) · *ft*
+- [Keir Starmer to stress Labour’s green credentials at COP28 summit](995412e5-b97b-4ced-b849-0bc93e552c0b.md) · *ft*

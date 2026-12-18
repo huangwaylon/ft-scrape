@@ -1,29 +1,54 @@
 # 2023-11-28
 
-66 articles · [November 2023](../README.md)
+135 articles · [November 2023](../README.md)
 
 - [Letter: Empower­ing house­holds on cli­mate is win-win-win](193a7492-5407-43ee-ae33-85751a4c862a.md) · *ft*
+- [FT Crossword: Number 17,586](3938a9c8-3aea-4630-84e5-bf75fd19a1d7.md) · *ft*
+- [Nearly 80% of British teenagers have used generative AI](6054706b-b339-48a4-a6b4-d64b0bfd346f.md) · *technology*
 - [AI chip contenders face daunting ‘moats’](89745f19-1968-4c46-aaf2-5c6a6a50067f.md) · *technology*
 - [UK property sellers accept 5.5% average discount on asking price](2bbecece-1868-4018-a1e7-6ac308afde2d.md) · *ft*
+- [NHS cancer services buckling, warns leading charity](5340bf7d-7d74-4210-af70-8ce0f74ab33c.md) · *ft*
+- [UK shop price inflation slows to lowest rate in over a year](8610cdbb-fa94-4f11-b1f4-d2263743bde4.md) · *ft*
 - [Long hours and large debts: care workers stranded by UK’s migration policy](e2e67889-5022-41bc-b259-f3c97441bb9d.md) · *ft*
+- [Letter: Main harm accrues to the drug user with legalisation](fcf0562a-e186-49bf-91b1-5996e50a375a.md) · *ft*
 - [The human cost of China’s property crisis](942d7334-2d20-4b57-89cc-335d16e5877c.md) · *ft*
+- [Vietnam bets on new airports to boost tourism and supply chains](369508c5-6363-4ca1-9f71-5be66a7f50a4.md) · *ft*
+- [‘Leaving without leaving’: Argentines are flocking to Uruguay to avoid a high tax burden](1ba2a499-3f93-443b-b962-3009b338d132.md) · *ft*
+- [Quant hedge funds bet on China despite investor exodus](529a92d6-d00b-4fb6-9ee2-63e0fb6e546a.md) · *markets*
+- [Business students crave luxury with a conscience](c4f3087a-e1f6-451d-ba70-4be6f3bcd50b.md) · *ft*
 - [How can I get my glow back?](180af675-2e62-4012-b246-34217119a2a8.md) · *ft*
 - [Amazon ‘roll-ups’ in ‘cycle of survival’ talks to boost balance sheets](3bfb4b5f-e85a-4887-94b3-97aceaab72cb.md) · *technology*
+- [Charlie McCormick on what to gift a gardener](2110b80b-2598-4de1-8229-b65efaadcd9b.md) · *ft*
+- [Artist Katie Stout chooses gifts to promote creativity](2102c507-44ae-4e03-9158-73a72360447e.md) · *ft*
 - [DWS follows BlackRock with launch of fixed maturity bond ETFs](8291478a-47d4-44c8-b6c0-79e28090be73.md) · *markets*
 - [Interior designer Rachel Chudley’s guide to a festive home](94b8630b-ae11-43fe-aea7-ae55e77010a7.md) · *ft*
 - [Network North is not fully costed and beset by uncertainty, warn experts](4a276e17-b526-4f13-9654-9497489cb93e.md) · *ft*
+- [Tokio Marine warns on insurers backing away from climate risks](49281d46-05d4-4666-89c0-f92e411fb2e3.md) · *ft*
 - [Meloni, Tolkien and Italy’s fellowship of the ring](7de1ab91-20c1-4baa-ad9e-ea88e0ee3c0f.md) · *ft*
+- [Cities on screen: Vancouver — Hollywood’s favourite stand-in](e749fd89-81b1-4761-ae12-da89c1e70df9.md) · *ft*
 - [Antwaun Sargent on making gifts memorable](0dbc83a2-6d46-427e-b70e-f02974b10484.md) · *ft*
 - [Funding for European technology companies plunges by nearly half](4a477620-fb1c-403a-ad5e-0e16e75235ba.md) · *technology*
 - [Designer Willy Chavarria: ‘Store-bought gifts are not the most exciting’](0e874c7f-ec93-4a70-a4e5-51ba7a8d3d6e.md) · *ft*
+- [Union chief warns of Tesla threat to Sweden’s model](99caf360-7c21-4251-9167-f08a8fa6c9f8.md) · *ft*
+- [JPMorgan vs Citi: the Wall Street fight to bank New York’s top lawyers](4571b390-5d74-46d4-b593-ab35cabf805c.md) · *ft*
+- [The Wall Street bank cosying up to superstar lawyers](85a1f4db-ea76-4a62-8eea-1769d214d6a2.md) · *ft*
+- [Niko Pirosmani and the Georgian avant-garde illuminated in revelatory shows](d59a113f-ae57-493b-acd8-58f00f7b1e9e.md) · *ft*
 - [Holiday gift guide 2023](78bd3a51-cbb2-46b3-b4c9-adf20fc05acd.md) · *ft*
+- [The cheque book COP: UAE’s $200bn bid for climate influence](36a2f00d-eb7a-4057-bc31-6be6c4f01d16.md) · *ft*
+- [Designer Aurora James: ‘I love to gift what will get people’s eyes off a screen’](db01d024-7bbe-4672-be88-acd8ffae444d.md) · *ft*
+- [Clean-energy sell-off is ‘very wrong’, warns US power group boss](2660341a-77e9-4e22-a129-1963ee1dac4a.md) · *markets*
+- [Private credit boom will trigger a new squeeze](b8e151c7-7302-4464-bc49-5091df86ec40.md) · *markets*
+- [Chef Matty Matheson on what to gift food lovers](d7de8b05-594d-4146-9382-72a69cb35d5f.md) · *ft*
 - [Superintelligent AI: can chatbots think?](36af32cf-fa29-466d-bcff-8a8a898829d2.md) · *technology*
 - [Israel-Hamas truce extended](2ee1528c-e435-48bf-a302-67643c061b36.md) · *ft*
 - [FTAV’s further reading](572a0148-2074-4073-ab1d-e7c61bdbf186.md) · *alphaville*
 - [Transcript: Superintelligent AI — can chatbots think?](7b495d81-30e9-48ef-9291-011ee330d614.md) · *ft*
 - [Stonks to the moon??](b1466935-4b1f-4d4a-b611-56e9f040ba56.md) · *alphaville*
+- [Saga chief Euan Sutherland resigns as group explores debt reduction](66a33a55-3fcd-4756-89f1-bf015202a0d5.md) · *ft*
 - [EasyJet swings to profit and reinstates dividend as travel demand soars](3f022001-acb1-4113-bff3-26c7fd0de4ed.md) · *ft*
+- [Norwegian SWF ❤️ private equity](3d9a2c98-a22c-460c-a1a8-8ea6e5a5ce71.md) · *alphaville* (markets)
 - [Rishi Sunak snubs Greek PM in dispute over 2,500-year-old Elgin Marbles](19c6386a-075a-44b4-a0e9-3f0dceec3f03.md) · *ft*
+- [UBS chair aims for ‘bloodless coup’ with Sergio Ermotti succession](b63a2e33-bc11-4059-ab7f-8784daa19674.md) · *ft*
 - [US warns Israel over southern Gaza offensive](e9d50c75-c246-4064-9f91-f63f3fce1b18.md) · *ft*
 - [City minister tells UK regulators to allow more risk-taking](3c833ac4-f74d-4663-b144-e1ea6996cadb.md) · *markets*
 - [Hamas frees 12 more hostages as CIA and Mossad chiefs hold talks in Qatar](f934eb86-ad54-4e48-b18d-995d118ef94e.md) · *ft*
@@ -31,40 +56,84 @@
 - [US universities search for ways to defuse campus tensions over Gaza](0310e104-39e6-4e17-be60-a468bc4900f1.md) · *ft*
 - [Goldman Sachs pares back ‘growth at all costs’ China strategy](fe0058bb-4071-4482-8cfd-33886175ec7c.md) · *ft*
 - [Two tales from South Africa’s energy transition](f5024211-c3ea-4c9a-bb77-43170df8770c.md) · *ft*
+- [GM to cut spending on self-driving unit Cruise after accident](ce34d544-d32a-4ccb-a69a-b2d24525becd.md) · *ft*
+- [First transatlantic flight powered by cooking and animal fats lands in New York](385952bf-dea3-4239-9987-706f6fdafa7b.md) · *markets*
 - [Do we still need to talk about inflation?](62df9c24-d84d-4365-bddb-36b78dbd09ff.md) · *ft*
+- [Today in ESG: why not buy propane, plastic pipes, and oilfield equipment](c310b97c-0a0c-416a-9afc-e67d0e2f3bfa.md) · *alphaville* (markets)
 - [American and European populism aren’t the same](4f50f23a-ce1d-4778-91aa-ebebca1d61d3.md) · *ft*
 - [UK warns Adobe’s $20bn deal for Figma would harm competition](1ba4780e-4b9a-48d0-965b-7ce8fd93591e.md) · *technology*
+- [France seeks ban on ultra-right groups in effort to quell racial tensions](584988c6-bc22-4dbc-b01d-702bc95a8380.md) · *ft*
+- [Atos in talks to change terms of Křetínský deal for IT services unit](07b15e2c-e3d2-42eb-8202-515b0f3d9f43.md) · *ft*
+- [Olaf Scholz sticks to Germany transition plans despite budgetary hole](5e943881-9368-47f1-9c99-b271e5396e1c.md) · *ft*
+- [Property by Rowan Moore — it’s never just bricks and mortar](c5223990-40b8-4d64-9810-e0dd01283772.md) · *ft*
+- [Michael Gove apologises for litany of ‘errors’ in UK’s Covid-19 response](a3a27f27-8ac7-4e7c-bfcd-4420626b6a4b.md) · *ft*
 - [UK bans vague ‘sustainability’ fund labels in greenwashing crackdown](5d98ca53-7572-4886-a1d6-b86eb5040924.md) · *markets*
 - [Fast fashion: Shein is no shoo-in for pricey IPO](4080eb70-2fec-4494-8c83-dcf64c83501a.md) · *markets* (lex)
+- [The US retains the economic advantage in its rivalry with China](28f0f57a-df50-442c-9f8e-75672d012742.md) · *martin-wolf*
 - [Novartis: CEO needs to convince over long-term prospects](e927330e-bc82-4e91-8416-5ebd89f49ff6.md) · *lex*
+- [Swedish property: value gap is a hygge mugger for bank stocks](b4e2e502-863c-4fe3-9c94-116183d4bc2a.md) · *lex*
+- [Ukraine claims wife of country’s military intelligence chief was poisoned](b41d57ad-a9f1-4e16-bd9d-cfe92d6cf5a4.md) · *ft*
 - [High-flying City workers set to be most affected by AI, finds UK study](2b0cf734-1f20-44e5-8eea-0aeba650e416.md) · *technology*
 - [No scope to cut UK interest rates ‘anytime soon’, says BoE policymaker](34443f0e-7320-47e2-ab38-994bc4fc528f.md) · *ft*
+- [Rolls-Royce: bold targets keep engine maker flying](84ccfa6b-bf1e-4bfb-b96e-1def190c5798.md) · *lex*
 - [Fidelity and Abrdn agree £1.2bn China trust merger](630d34fe-7859-413a-aabe-551325ec10f2.md) · *markets*
 - [Seven watches for modern adventurers](ead72bad-5a9d-488c-b980-e3e9e5270303.md) · *ft*
 - [The Lumumba Plot — the truth behind the killing of an African icon](e7112d1f-2458-4a0a-a75b-702dc098b0d3.md) · *ft*
+- [Operatic miniatures in Berlin are innovative takes on chamber music — review](2448f55b-bf16-4e3f-a3fc-bb846c3f8edb.md) · *ft*
+- [The two-state solution is stymied by lack of willpower not knowledge](b5997074-bbaa-400d-a2b9-2e4f5998bfe6.md) · *ft*
 - [Finland to close all land borders with Russia after migrant influx](1c195b60-b0ec-42a3-9efd-c4aced026e6f.md) · *ft*
 - [Britain’s pointless diplomatic faux pas with Greece](33737719-8495-45db-8c7c-9a57862e1211.md) · *ft-view*
+- [Canadian banks: Big Six retain defensive appeal](f944cd13-5b3b-42eb-a44f-d60fa094bd89.md) · *lex*
+- [Amazon cloud boss takes swipe at Microsoft over OpenAI turmoil](60bd4e2a-433b-43b5-bc4d-6d3580317085.md) · *technology*
+- [Fear, hushed voices and days without food: life as a Hamas hostage](3e498ab7-4211-4d57-81ef-3d68cfdfdf95.md) · *ft*
+- [Channel 4 may be forced to access debt facility after worst advertising decline since financial crisis](c3d2855b-f37a-4bf0-971f-b44cfae95388.md) · *ft*
 - [Panama to shut one of world’s largest copper mines after court ruling](1feb22db-15df-497f-a085-6922bee5fe9a.md) · *ft*
+- [Senior CIA official posted pro-Palestine image on her Facebook page](285e1f90-9f69-4f3b-b4a9-b77b6ca97e7a.md) · *ft*
 - [We’ve got a data-quality problem](6a1c4838-4440-470b-862d-266a51a58359.md) · *alphaville*
+- [Google adverts appear on sanctioned sites, according to report](45101fb1-83d3-4b28-87ac-de562be9fb31.md) · *technology*
+- [Have rates peaked?](32d958a6-250b-4ef5-8d0e-6efaf89191f5.md) · *ft*
+- [Permira selects banks for Golden Goose IPO](19013b32-ca58-41b6-a03a-946a57897c52.md) · *markets*
+- [FirstFT: Berkshire Hathaway’s Charlie Munger dies at 99](bb19a891-4e48-41ed-9576-e96ef0e736b6.md) · *martin-wolf*
 - [Transcript: Have rates peaked?](0fd88e77-0828-4083-a799-be7d33af115d.md) · *ft*
+- [Charlie Munger, Berkshire Hathaway vice-chair, 1924-2023](e2844bdb-7159-4565-bb4b-a1b7adf20a4a.md) · *ft*
 - [Transcript: Office therapy — your work problems solved](6bd950d5-dab8-4b7a-a354-8752428ac708.md) · *ft*
 - [Malaysian PM Anwar Ibrahim struggles to boost economy a year after victory](46c7b3fd-8e16-419f-823b-72f953785c76.md) · *ft*
 - [Correction: EU car­bon price](f0a022e5-0578-44d6-a771-d36bcb07cd67.md) · *ft*
 - [Saudi PIF and Ardian to buy 25% stake in Heathrow airport for £2.4bn](f45e2c55-3727-4ba7-b8f3-9fe8754e0152.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](00c668ae-4c12-430d-abdd-3dd075945f1b.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](00d8185b-0598-4216-b4aa-45d4712385da.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](095c86c9-60e1-47de-8bfd-d65fd1f6683c.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](0b2851a7-791a-407e-bc82-27c9455db687.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](0c00f590-c8e6-47a4-81a3-01b2469cd772.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](0e5d0602-f956-4af8-9b2f-be9c67ae561d.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](15386b7c-04b3-4b47-b8a1-e3f3f99ad723.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](213f9bdf-f39c-43ec-bec7-2a3c6aafe160.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](242e3432-2d3f-4d0f-97c6-ef444577b9e2.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](25d3bc0e-cae9-4e18-b3c2-31916024390e.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](35139f2a-75d5-4565-950d-ccf01157bdd7.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](3df6a85d-aff8-402c-b9bd-19972d0a117f.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](4aa65c04-dd1a-4813-89b9-854f49189a77.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](4b279d8a-ccf2-4c28-829d-7548aed27cfa.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](4c25a95f-a5cf-46da-825f-9553fa08bd96.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](5309beb7-562c-4a53-9749-6f1e4848248a.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](5ad61836-f819-41fb-b9f4-b60658dde7aa.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](5c034868-2029-4274-ba69-70efc9fa6746.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](5db87a50-43aa-4acd-871e-a72eebb1f935.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](66e5c6b9-11d3-4dd7-9b26-7d90f7b84176.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](69211b09-fcb8-4876-b505-4c534ee83517.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](76f3879b-6e74-403a-a6bb-82d8f8e3d971.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](7a5d68e4-0745-44dc-a87b-a7476d2e7800.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](7d10c078-b2de-466b-8ce5-feddc5c6cb2d.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](7d9338cc-0960-4740-ac7e-b7ce3d672a60.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](89ff1119-a035-4a05-b21f-633a83a4b32c.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](9893d4cc-a038-438f-8d17-c796dab3564d.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](a77fba9d-c912-4e15-8ea8-9de20b0b833c.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](affa3cb6-58d3-4677-839d-e84010166238.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](c0442d9e-6a18-4de5-97e3-91e6b5b4b195.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](d45eaa88-7cb5-41e3-b7aa-79c6df65a731.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](d8f14d5d-6237-4ec7-9cc3-f9058ff252d8.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](e00a171c-d6da-40f8-8348-4650e1e1b291.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](e2dac626-a260-4e80-a2af-339af43da7ab.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](f18d04aa-5002-4813-a1e8-92c4283651b9.md) · *ft*
+- [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](f3d4f0be-4349-4f47-a930-2e2cb3577a87.md) · *ft*
 - [News updates from November 30: US diplomat Henry Kissinger dies aged 100, US says Indian official directed foiled plot to kill Sikh separatist in New York](f770f83e-4fcb-46d2-80a6-97470a6020ea.md) · *ft*

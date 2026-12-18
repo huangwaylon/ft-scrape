@@ -1,6 +1,6 @@
 # 2023-10-17
 
-193 articles · [October 2023](../README.md)
+198 articles · [October 2023](../README.md)
 
 - [Slowing Chinese EV demand drives down battery metal prices](861d4097-1d8c-4692-a8bb-37d66a80a47b.md) · *markets*
 - [New UK lottery operator expects to fall short of charity money vow](fb0bb1a3-4a70-44d8-8d63-8ab09afa19cc.md) · *ft*
@@ -13,6 +13,7 @@
 - [Diversity tussle sparks fears over women’s progress in the workplace](94426563-92be-40ae-95f4-5a9ca85a2924.md) · *ft*
 - [Tina Brown: what ‘Stalin in high heels’ did next](9ef65230-6fc5-4e45-92c6-0a60740d0b56.md) · *ft*
 - [Mexico revives century-old railway in $2.8bn bid to rival Panama Canal](bbe8e851-e9f2-4ed1-a4a7-051a670b40e0.md) · *ft*
+- [Companies on the hunt for geopolitical advice as tensions rise](608a43e2-710c-4918-84d6-e0d75511918e.md) · *ft*
 - [We must resist the temptation to censor media and film archives](947c1071-409e-4d96-b6d0-3d408715179c.md) · *technology*
 - [Father and Son by Jonathan Raban — a moving coda to a writer’s life](e97cc4f0-4e56-4d47-abef-255a19c670bb.md) · *ft*
 - [The best way to improve childcare is to listen to parents](9b229ed5-d861-4cce-87ae-4d367359ca10.md) · *ft*
@@ -38,6 +39,7 @@
 - [Investment Masterclass: Isa investing is changing](ec8131c8-8811-4f1a-b242-ce1c193cee2b.md) · *ft*
 - [China’s economy: five things to look for in the latest growth figures](d71cab2c-9939-4337-adea-c9639db12a2f.md) · *ft*
 - [FTAV’s further reading](634cf27f-9eb6-4397-8fd1-c842fc14da42.md) · *alphaville*
+- [Why EU plans to tap Russia’s frozen assets are moving forward](70505473-1b02-4348-8eec-e55acb286082.md) · *ft*
 - [Private credit returns are great (if you believe the marks)](fb73fbeb-66f9-4e5e-b226-da3955aaf559.md) · *alphaville* (markets)
 - [The Murdoch discount](d01bf8ce-eb33-473f-938b-8fb8248198b1.md) · *unhedged* (markets)
 - [Investment Masterclass: Isa investing is changing](3d55595f-32fc-4931-a558-396725ec79ef.md) · *ft*
@@ -53,6 +55,8 @@
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](59750be4-135f-4b91-b91d-0752e167665e.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](5a1d7908-d42d-4499-8d25-ebf755202a9d.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](5d459aff-668f-46fe-bc19-8408c690bbed.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](63847384-f2c4-4cc8-b81a-84d9db5f2aff.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](6c6d8174-5c1d-42ff-86f0-948b7c84a5b4.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](6e2ea124-fc06-4b0d-97d0-0610f092117f.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](7b4f05e5-0ef5-46db-9ff3-11cf1abf8cc0.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](8e2e22f0-78ed-46ee-bb06-093977901516.md) · *ft*
@@ -116,6 +120,7 @@
 - [Poles celebrate a victory for pluralism over populism](e1d7f9bc-70c2-4ad8-980e-a25e128ccfc0.md) · *ft*
 - [Iran is positioning itself to benefit from the Israel-Gaza conflict](849fac96-fe53-43a9-be95-6b211decd6f3.md) · *ft*
 - [Umicore: cathode capacity expansion cuts signal slower EV revolution](43086a20-5299-4e1a-a017-3d769ad3a407.md) · *lex*
+- [What’s brewing in the world of altruistic ales?](6d5e972f-1d5c-46fd-a6c3-d4c00edfd254.md) · *ft*
 - [The Wizard of the Kremlin — what really drives Putin?](939fe246-327d-49b0-966c-3a012789c3b8.md) · *ft*
 - [Christian McBride’s New Jawn at Ronnie Scott’s, London — creativity put to the test](8ed578b8-91d3-46e3-8c65-4fea7a87aff1.md) · *ft*
 - [New York’s Ragas Live Festival brings together past and present, east and west — review](c4b2ea2c-ac33-476b-9bdb-9d4f1838bb91.md) · *ft*

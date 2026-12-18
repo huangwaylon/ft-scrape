@@ -1,9 +1,10 @@
 # 2023-11-25
 
-29 articles · [November 2023](../README.md)
+32 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,584](1a1ad78f-4540-4c25-9f2b-cb4cac0cc89e.md) · *ft*
 - [FT Crossword: Polymath number 1,258](7600ff3c-e9c2-432d-95a7-d40e324354f0.md) · *ft*
+- [Israel in diplomatic dispute with Spain and Belgium over Gaza bombardment](2529d2d6-4eba-4078-ba49-0a5e80b6af6b.md) · *ft*
 - [Sunday Number 22: US Puzzle](978d2792-fc28-4bb7-958c-e597de6b31cb.md) · *ft*
 - [India’s ruling party leans on Narendra Modi’s popularity in state elections](bcaa5c36-f76d-489d-a53b-f21477d4f888.md) · *ft*
 - [England’s lawn tennis clubs gripped by padel fever](795b0f65-30d2-41db-90e0-43bb34da3bba.md) · *ft*
@@ -21,12 +22,14 @@
 - [Juno Calypso’s Cult Of Beauty](a177c155-ecfb-4251-a846-dbf836229ba1.md) · *ft*
 - [Overheard in the newsroom: another winter of war in Ukraine](e3e201e4-c7ea-4ed9-8ab0-c1cc2baa68c1.md) · *ft*
 - [Not your mother’s trifle](6f6bd707-8db7-4e0b-9661-658783e27050.md) · *ft*
+- [Napoleon and the mythmakers](cd85f8fb-cfb8-401a-85c3-6ef41981e9a6.md) · *ft*
 - [Populists seek dividends from a climate change backlash](437a1058-d0d3-40cf-8eea-6a7b3e626cde.md) · *ft*
 - [Padel boom lures investors](a6ebb537-607b-4936-81da-3445bddd1134.md) · *ft*
 - [‘Everything has been destroyed’: Gazans return to their shattered homes](27111c1e-a581-46a7-9bc6-77891c62e59d.md) · *ft*
 - [HTSI editor’s letter: are you ready to party?](21ceacab-9c50-41f6-b829-b76af03298ac.md) · *ft*
 - [Support from Bank of Israel drives sharp rebound in shekel](e5813d5b-9d8d-4bd6-ae08-313800ba7a69.md) · *markets*
 - [Russia launches largest drone attack since start of Ukraine war](a829cb8c-2337-4aa7-8f80-8292ef8203da.md) · *technology*
+- [UK Supreme Court flexes judicial muscles with Rwanda ruling](61b7b326-d38c-4e1c-824b-c396c744cda6.md) · *ft*
 - [Trump critic Chris Christie under pressure to end US presidential bid](c173f6fe-6663-441b-946c-f587a59fb939.md) · *ft*
 - [Africa’s richest man under pressure as giant refinery nears production](a315296d-83fe-4966-8e2b-7f6d17b4bebe.md) · *markets*
 - [Hamas and Israel swap hostages and prisoners after stand-off resolved](5d1baa9f-d66c-4a0c-88b5-6767c99b4aa1.md) · *ft*

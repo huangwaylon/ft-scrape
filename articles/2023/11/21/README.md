@@ -1,11 +1,13 @@
 # 2023-11-21
 
-95 articles · [November 2023](../README.md)
+124 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,580](faa099e9-6602-46ac-99d6-6e94aedd8169.md) · *ft*
+- [Letter: Holding women back is bad for an economy too](372e984b-ba3c-49e3-b3c5-c7b3e650cfff.md) · *ft*
 - [Why Indonesia has not captured more of the ‘China +1’ diversification](b4be76c3-c32f-436b-aded-e21471c6bc34.md) · *ft*
 - [UK ‘lags behind’ competitors in securing battery plants, warn MPs](b22ee80e-f0cf-4584-a77e-4707396e8a03.md) · *ft*
 - [Jeremy Hunt to offer UK workers ‘pot for life’ in sweeping pension reforms](0d9269ac-bd22-40fa-8d14-b1b6590edb96.md) · *ft*
+- [Letter: Trump’s angry out­bursts should be a voter con­cern](10da6092-eed1-46fa-a58f-7e37cadd56d9.md) · *ft*
 - [Letter: Cultural appropriation? Dare I say ‘plus ça change’](4af7e16c-c8a1-4354-a74d-6a48caaf4280.md) · *ft*
 - [Letter: Exchanges need to wake up to role played by private markets](c09c9e47-27ad-4fda-af3e-b3d02381a44b.md) · *ft*
 - [Kraken sued by SEC in latest clampdown on crypto exchanges](79ddfe02-96b0-4465-8955-ac487005de81.md) · *markets*
@@ -16,31 +18,47 @@
 - [How do the wealthy take a hatchet to their personal spending?](ac954c0f-3306-4935-86f1-67d801288d0e.md) · *ft*
 - [Number of teachers in England and Wales retiring early jumps by 40%](459d35d8-fd93-4b10-b0fa-3a0c1fad6285.md) · *ft*
 - [Understanding economics: why it matters for your money](da62edd8-2373-4a63-b9e9-9714d6f53c4a.md) · *ft*
+- [Politician or celebrity? Who knows anymore?](1e941254-0b10-48c5-a477-7626fe40b6bf.md) · *ft*
 - [Meet the super-facialists](ce42275c-17fc-4fcc-83a6-7f24a34c9e77.md) · *ft*
 - [Transcript: Argentina is in its Milei era](5a6d5414-a9e5-44b6-99a3-97cca5b04877.md) · *ft*
 - [White-label ETF provider agreement highlights Europe challenges](e69c7696-20c4-4746-a707-3238b6bf12c5.md) · *markets* (equities)
 - [Israeli venture capital deals slow sharply since start of Hamas war](f5e390c8-1957-4432-87b8-cb085bc16716.md) · *technology*
+- [How public opinion on the Israel-Hamas war has shifted](6bf4f6ed-b705-4e66-ac6f-59b5ef6c0c77.md) · *ft*
 - [The risks of tax cuts in Jeremy Hunt’s Autumn Statement](22f706ad-5120-4f5c-b9a5-fffccbe45c7e.md) · *ft*
 - [Viktor Orbán launches public consultation against more aid to Ukraine](62286134-7f91-4c9a-a332-a3a7e15b4b88.md) · *ft*
+- [OpenAI: Silicon Valley’s newest boardroom fiasco](f24fb489-4fa4-4d33-95b6-819a8a9a27a3.md) · *ft*
 - [Can Disney rediscover the magic?](c14581c7-60ef-4921-a640-640a3d6ef9d6.md) · *ft*
+- [Superintelligent AI: The Utopians](5c70cff2-8675-4578-b527-9062e153dfe6.md) · *technology*
+- [Carlyle wins big on $1.8bn sale of stake in McDonald’s China business](18680a83-2cd4-4f54-b22e-6e429218ec48.md) · *markets*
 - [China pushes state banks to accelerate funding for private property developers](51ee4bd9-1f4c-4d30-964c-90c1e1eebafd.md) · *ft*
 - [How the Czech Republic wants to shut European borders to Russian agents](0ba5718e-8c70-42db-8263-b4cfcf1ca38e.md) · *ft*
 - [Charlie McElligott, meat-powered market mystic](376fa9a1-1495-4b2f-8e6d-5b1daa53ab21.md) · *alphaville* (markets)
 - [FTAV’s further reading](d94cc3a3-a1fa-439d-a38d-7aff3e55e326.md) · *alphaville*
+- [The Zombie notpocalypse](3fbc9c5a-c73c-4e18-b72d-1bb45b8b4097.md) · *unhedged* (markets)
 - [Transcript: Understanding economics — why it matters for your money](1a4bdb99-81fe-4112-95d7-c083029d306c.md) · *ft*
 - [Israel’s government meets as Joe Biden says Hamas hostage deal is close](fd1c219a-7541-4de7-8439-3eb6f43ad1ed.md) · *ft*
 - [Fortescue shareholders reject executive pay proposal](6d3b7d50-bf6f-4944-b48a-df6eae05b034.md) · *markets*
+- [Explosive Covid testimony can hardly harm Rishi Sunak further](0e5a0cef-4669-442a-97ca-71d2d49d1798.md) · *ft*
+- [CPI data delivers the Fed’s wishes](7e9ad3b8-c5a9-4eaa-af92-f48ae8f9e5fa.md) · *ft*
 - [Bank of Japan weakens yield curve control](3ba0ab47-029d-4cfe-95f2-1156b75377ba.md) · *markets*
 - [Hedge fund herding is worse than ever](047d52a0-01a1-4db5-b342-f7f159d10d84.md) · *alphaville* (markets, equities)
 - [CRH buys Texas assets for $2.1bn from Martin Marietta](0dc78dc0-6670-493e-b970-392408853a5f.md) · *ft*
 - [Lloyd’s brokers settle with US DoJ over Ecuadorean bribery scheme](39b5cf57-3294-484f-a257-41a142d245cd.md) · *ft*
 - [UK Supreme Court rules Deliveroo riders are not workers in an employment relationship](c8668b27-d302-4055-89c1-59fd034d1d60.md) · *technology*
+- [Why the cigar ring is still smoking hot](5c29dca4-3638-4f5f-b366-ab9f1998eaa6.md) · *ft*
 - [Rheinmetall sales to double by 2026 bolstered by heightening geopolitical tensions](1f36ad1d-4191-4ac1-a202-29c2e24c4632.md) · *ft*
+- [Bank of England governor warns markets not to expect inflation to fall quickly](11c437e8-745f-4267-898a-98c6c14057bd.md) · *ft*
 - [Biden can’t spin his way to re-election](eb40580d-6039-4d5b-a5c4-c210fc52d892.md) · *ft*
+- [Five things to watch for in Jeremy Hunt’s Autumn Statement](48376daf-2a13-4133-84af-b1fd51dc871c.md) · *ft*
 - [How we think the Opec+ meeting will play out](0ee5d350-79eb-4ea1-a813-c40d57e4d918.md) · *markets*
+- [Emerging market central banks may be trumping the Fed and ECB](423dbe48-5b0b-4998-b206-8ba8e3392d12.md) · *martin-wolf*
+- [EFG London Jazz Festival review — a resounding finale with tributes to Wayne Shorter and Miles Davis](69546bd2-52a3-40ca-893d-ee4dbd716a9a.md) · *ft*
+- [Stellantis and China’s CATL in talks over European battery plant](80a39a5f-74af-4230-be1f-08fce15800d6.md) · *ft*
 - [The Henry Mance Interview](b18988df-cfea-40a1-b029-c367272435ed.md) · *ft*
 - [US and Philippines launch joint air and sea patrols to counter China](909fc022-736c-4d31-8aa6-9becf2d2cff2.md) · *ft*
+- [Baillie Gifford winner John Vaillant — of wildfires and our warming world](03c876bd-7a95-4f2b-9dd3-d16c252faec0.md) · *ft*
 - [Broadcom-VMware $69bn merger to close after China approves deal](59737953-de4c-4513-aece-567a0031f38e.md) · *technology*
+- [Cyber attack on British Library raises concerns over lack of UK resilience](642ee014-4768-4c65-b1ee-0d4f39a8a63d.md) · *technology*
 - [Commercial property’s debt burden exceeds pre-2008 level in eurozone, warns ECB](a7d19b28-2f68-4fd5-bc56-ca680d32ee40.md) · *ft*
 - [Altice sells chunk of data centre business to Morgan Stanley](dbd9e673-6734-4bc2-b4c8-78266f433cc9.md) · *ft*
 - [Italian banks: remedy to MPS’s ills was Lovaglio, actually](3972212a-79a8-4aa9-91c1-393deb84fa8d.md) · *lex*
@@ -56,6 +74,7 @@
 - [EU urges member states to scrap energy subsidies](2467b55a-1c79-4e4a-b670-beec56132137.md) · *ft*
 - [Telegraph auction paused while Lloyds reviews RedBird IMI offer](8482aa84-0471-469a-bde4-e20ed25fc50b.md) · *ft*
 - [The looming threat of fiscal crises](dcc702cb-0eec-4ac8-a0b8-c911a0b4f180.md) · *markets* (martin-wolf)
+- [CZee you in court](449faf22-d1cb-426a-b31b-75d115305287.md) · *alphaville* (markets)
 - [US and Germany risk owning Ukraine’s stalling war effort](b046e53e-d035-4f22-b9f9-92ab8a57b5a4.md) · *ft*
 - [Christine Lagarde warns ECB ‘not done’ in inflation fight](b85e9877-6c98-4473-b932-ca1e63f7489d.md) · *ft*
 - [Argentina cannot afford another failure](dde85721-5b54-4121-940c-ca8fe2bfe567.md) · *ft-view*
@@ -63,10 +82,14 @@
 - [Binance chief resigns as crypto exchange pays $4bn in fines](d10af983-1376-457f-9709-815e04ba59fb.md) · *markets*
 - [Federal Reserve officials showed little urgency to raise interest rates further](7b249dd1-dd3d-4714-9ea8-4f4171f8d83a.md) · *ft*
 - [Jeremy Hunt to reveal £9bn-a-year permanent tax break for business](fa7a404c-95b1-4508-a8e8-f5ee353161a1.md) · *ft*
+- [The zombie companies](6643a05e-59f4-49dd-acc6-77148d7ce23a.md) · *markets*
+- [FirstFT: Binance chief Changpeng Zhao steps down after US guilty plea](02dc9100-102c-4e39-b7d1-8004181d7349.md) · *martin-wolf*
 - [Nvidia says growth elsewhere will outweigh drop in China sales](debc3c25-85a9-4b91-b958-bcaab480ddc5.md) · *technology*
 - [Workplace pressure: how to cope](dde107ec-2ccd-464d-bdae-820d75201b28.md) · *ft*
 - [Transcript: Workplace pressure — how to cope](f9dc3303-c83d-477c-bba9-b353e118a462.md) · *ft*
 - [Scott Shleifer to step down from private equity role at Tiger Global](a98c8d17-51a1-461d-aa9a-8b344f98c171.md) · *markets*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](143daca9-b8c3-4918-a19b-68b2029626b7.md) · *ft*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](170cd7bc-e0df-4875-92cc-449edb01bf12.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](1eb7998d-8d49-4ebf-bb50-c8ea46feb2c8.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](2619a9f4-169f-46e4-a994-82ee75349e1e.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](3057e169-8249-4b71-b0bb-4af49e70b29c.md) · *ft*
@@ -75,6 +98,7 @@
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](503e31c1-d7dd-4a2b-bb1b-3d065c16ff07.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](532a9b10-2781-45ea-8662-0adf026b2473.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](5624ede8-5550-44e8-9793-8a92e749c6d9.md) · *ft*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](5b8cedd2-8ee6-41c6-9025-8e814521258c.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](5c40d98c-a6cd-4f95-9926-ad8028a46337.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](5fa14238-92db-452b-be7d-d67e2b25900a.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](6280aa4e-73d1-40b7-b9e0-cb1ba9789e6b.md) · *ft*
@@ -87,11 +111,16 @@
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](96a96b57-4cae-4267-a92c-01cb70c36e92.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](985cf561-dede-44cf-9a5e-c1e861a1968b.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](9de87239-c100-409d-b5a8-4bd5235f896a.md) · *ft*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](ab65a086-b333-4a1c-8b02-46415843b6a5.md) · *ft*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](b43e6718-da6b-4398-9220-23367b478688.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](b64cb412-a8a8-40ca-a46f-261b80b8c899.md) · *ft*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](b9df7356-8dc4-4f9d-b988-ef7511fb8de7.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](baa17f5d-e0e0-4562-b103-e4f91eaf7eb8.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](c4113aca-682a-4670-993d-d5adaf59a9d1.md) · *ft*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](cb68d185-c6d5-4f4f-9397-d64359b0883e.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](ccd91cdc-e65c-4270-9158-65d8912a5eb7.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](d34c0994-8c15-42a3-aab6-22b572882f63.md) · *ft*
+- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](dc72ff56-bbd8-49b2-ac61-9d1cf1d484db.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](de1b6587-041d-49c1-b11e-0f5fdcaa38a5.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](e3043172-29f9-4167-a167-6d02ec5103f1.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](f06983c1-0799-4a76-81e6-a3e794987eab.md) · *ft*

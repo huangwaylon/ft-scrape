@@ -1,5 +1,45 @@
 # 2023-12-08
 
-1 articles · [December 2023](../README.md)
+41 articles · [December 2023](../README.md)
 
+- [Letter: Argentina is limping towards economic failure](38ae2555-dfc0-4b6a-8544-b12525a1fe20.md) · *ft*
+- [Letter: Kissinger played decisive role in UK funding success](3bafd9ac-f414-4617-8225-26d27f44305b.md) · *ft*
+- [US president’s son Hunter Biden indicted on tax evasion charges](a7746c20-c290-4c7f-986b-ce0b223e926d.md) · *ft*
+- [Beethoven: Missa solemnis album review — period instruments bloom in 11th-century church](141d853e-ced3-4b0c-8208-c9aeabe74ce4.md) · *ft*
+- [The best way to invest in gold](1ec4f363-87ae-4d20-a5a0-7d361725a3f7.md) · *markets*
+- [The Coiled Serpent — gruesome fare, served with cold precision](ad008bec-f56f-430a-8841-3c0334fefcab.md) · *ft*
+- [Last-minute gifts that don’t look last-minute](d5285315-1a8d-45d6-a15a-516c1d11fb0d.md) · *ft*
+- [Financial services: time to take account of neurodiversity](3fcf7a2e-bebb-41d8-a11b-f1efaab56aa4.md) · *ft*
+- [BAT: Camel’s broken back is last straw for investors](02fa01a6-cd45-4954-b23b-590c261c3222.md) · *ft*
+- [Saudi Arabia delayed crown prince’s London visit before he hosted Putin](1e455d40-d652-4640-9fd0-b68eed76bcdd.md) · *ft*
+- [Mark Cuban considers his next gamble after sale of Dallas Mavericks stake](e5b3abe1-3e13-4852-b1de-9e66d47c7029.md) · *ft*
+- [A father’s quest for freedom for the man convicted of killing his daughter](196a3549-3caa-47ef-b593-2e0c303920ef.md) · *ft*
+- [Woodside and Santos seek global scale in LNG with $52bn merger plan](0716436a-a4fb-45c2-8319-76b090611706.md) · *markets*
+- [Game over for DB pensions?](00d72847-56c9-4655-a1e0-ecb0fab553a3.md) · *alphaville* (markets)
+- [Nadia Calviño in pole position as EIB leadership race reaches finale](0e8a0040-e0cc-4395-951c-e63cc840cbdd.md) · *ft*
 - [FTAV’s further reading: charity special](ae00bc9c-fee1-4675-ac7c-f1e5a7e856d4.md) · *alphaville*
+- [Claudia Sahm: it’s clear now who was right](33f9dbb0-c620-4cd7-a7dc-02e47fe28c11.md) · *unhedged* (markets)
+- [Marex files for US listing in blow to London stock market](3f07e35d-9f1d-4736-b0f3-d3114fe9693f.md) · *markets*
+- [Rishi Sunak’s corrosive ‘stop the boats’ strategy slides further from reality](e58f3d3a-061e-474c-861d-54ee2835fdd5.md) · *ft*
+- [Shrinking economy in Japan casts doubt on BoJ rate raise bets](20dc4d44-013b-4c39-ad5c-8e8d2effc1cb.md) · *markets*
+- [When I grow up I want to be president](284adc14-1be1-4357-9ef1-0bd5f169301b.md) · *ft*
+- [FTAV’s Friday chart quiz](d27f2b00-4b8f-44a5-8612-301912b415de.md) · *alphaville*
+- [EU finance ministers fail to agree on fiscal rules](c42bd219-99a4-4b8e-b882-ea181c78bebb.md) · *ft*
+- [Public inquiries are one of Britain’s only growth industries](e73b7a24-c07e-4de3-b107-45608c356197.md) · *ft*
+- [Scottish government loses legal challenge over gender identity reform](ed9ab4df-f199-4148-9067-82d68d3e766e.md) · *ft*
+- [House & Home Christmas Special 2023](de67cd0b-5bac-47c8-a753-5903a45ef9e0.md) · *ft*
+- [Vladimir Putin announces bid for fifth term at Russia’s helm](2d66a11a-f4e1-4626-8549-302ab9243380.md) · *ft*
+- [The economics of chicken-shop Britain](1c973989-c44f-4062-88c4-53e7fba0baaa.md) · *alphaville*
+- [Heathrow airport explores options for smaller expansion](139664f8-1ee8-4d1e-b8b4-68b8ddcec4e6.md) · *ft*
+- [Indian parliament expels firebrand female critic of Modi and Adani](cebbb022-772d-4411-8b53-2f9a1f6ff32c.md) · *ft*
+- [The Lex Newsletter: science is where the magic happens](1d17c8df-094c-435b-9798-3b50d0d46c6d.md) · *lex*
+- [Unions threaten to ‘name and shame’ UK employers who enforce new labour laws](34555abd-3706-4359-a437-2b0af4706938.md) · *ft*
+- [Metaverse aside, Zuckerberg has had a surprisingly good year](f7e67ccd-d6eb-4458-8c76-c5da08de79ba.md) · *technology*
+- [Directors’ Deals: Metro Bank chiefs buy into capital raise](acfb825b-70c8-4201-897d-cc1676d2f617.md) · *technology*
+- [Eastern European nations pave way for Baku to host COP29](95965689-d79b-4924-992a-8b4a9d7a8fe6.md) · *ft*
+- [Letter: Bond market speculators have a déjà vu moment](f83890c8-67d2-4b43-872a-46b994c82f6a.md) · *ft*
+- [Letter: Smell of marijuana is not always the aroma of freedom](07bd213d-772e-4faf-9b61-0d41e34fb231.md) · *ft*
+- [The west wavers on Ukraine](2447a4b4-bbff-4439-a96c-e3c5404ed105.md) · *ft*
+- [How a Mexican garden became a Surrealist concrete jungle](ba340ba0-e1b4-4514-84c9-b8490ba84117.md) · *ft*
+- [Finding delight amid the despair](a7e0f374-428e-4c7b-b4b1-a136b45df6b9.md) · *ft*
+- [Harvard, Penn and MIT urged by 74 US members of Congress to dismiss leaders](b1be1251-dd54-4029-bb25-420b9f8239ee.md) · *ft*

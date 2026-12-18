@@ -1,20 +1,26 @@
 # 2023-11-16
 
-104 articles · [November 2023](../README.md)
+132 articles · [November 2023](../README.md)
 
 - [Letter: Aptly named indeed!](73fdbcd1-a319-45a0-bcab-ad79635d6bb9.md) · *ft*
 - [FT Crossword: Number 17,576](1b492c25-d4a2-44a1-b547-a5b99b30178a.md) · *ft*
 - [PM claims pledge delivered as UK inflation drops](339df84a-90d2-4dbe-b103-e50eeba0235b.md) · *ft*
+- [Letter: Where cryptocurrencies resemble Ponzi schemes](d775f6c6-86ae-4dc6-9a1d-53f10bd7bb8a.md) · *ft*
 - [Letter: Politics by focus group taken to a whole new level](b8a9c8eb-2bed-4fb1-abc4-dac497946ea9.md) · *ft*
 - [MPs launch inquiry into UK financial education](fbf971cb-1526-45ce-95e1-43e14791bd54.md) · *ft*
+- [UK government to increase offshore wind subsidies by 66%](cb351788-377b-4ea7-aa0a-9bcc28293e7d.md) · *ft*
 - [Letter: That’s not Biden’s job](b24b016c-d14f-4571-b26f-4f2f6ba107f8.md) · *ft*
 - [Letter: Chan­cel­lor should uprate bene­fits this year too](0199563e-8184-44ab-a85c-d6ce596bd379.md) · *ft*
+- [Letter: West can learn from Ukraine’s ‘mos­quito navy’](03d79be7-edd8-4a18-b32f-a3c117970ef1.md) · *ft*
 - [Global banks criticise South Korean short selling ban as ‘phantom farce’](1dd9b025-9007-401e-9010-ebc083e67a38.md) · *markets*
+- [Correction: Alpha­bet, Microsoft and Amazon](5d30ec27-54c2-42a0-be32-54bc3890e15c.md) · *ft*
 - [What is the point of an expo in today’s world?](78bbc6fb-06d8-4c65-b5a2-a978bab59cc6.md) · *ft*
 - [Driverless cars/Cruise: robotaxi rollout is stop, start, stop](05a206bb-b776-48f9-a1cc-eca588ed9aad.md) · *lex*
+- [Joe Biden and Xi Jinping agree to resume high-level military communication](580731f6-8500-4a94-b49c-217a1c95da4c.md) · *ft*
 - [Israel signals operations in southern Gaza after hospital raid](72ff876d-5db9-45f4-a86c-dae553684e39.md) · *ft*
 - [Sunak grapples with ruling on flagship asylum plan](370efddc-1efb-4032-972c-7cbac7fb7620.md) · *ft*
 - [Lise Klaveness fights the lonely fight to change world football](c5559706-1e18-4ac5-a611-3b18c68df1f4.md) · *ft*
+- [Inclusive culture at Stora Enso bolsters the safety factor](4dc957a2-fdf0-4ec4-8e28-e5d340034234.md) · *ft*
 - [Ramaphosa government faces calls to tap foreign exchange gains to ease debt burden](967fba57-e40a-4b95-8938-abef287772a6.md) · *markets*
 - [Central banks’ trillion-dollar problem](98cfe9c2-d7de-4825-8d8c-508b309c142f.md) · *markets*
 - [Best books of 2023 — Science](03cccd68-3eb7-4ea2-bbde-dfc567ecdf4b.md) · *ft*
@@ -25,10 +31,14 @@
 - [Swindon’s investment challenge: former boom town seeks to revive its fortunes](1d24743e-3ea3-4b64-977e-ccbb2d3dbcc3.md) · *ft*
 - [Best books of 2023 — History](d5f38896-34e3-419e-bb09-42f537b69e0a.md) · *ft*
 - [Elegant gifts for homebodies and hosts](8d1f0a59-d086-4bf9-8aa1-69c065ec5019.md) · *ft*
+- [Israel will maintain ‘very strong force’ in Gaza, says president](3c002aef-ab58-4628-aff1-a4133bdc52c6.md) · *ft*
 - [What to give the kids in your life](228052c6-4b6d-44b7-92e9-7e0f10ec291a.md) · *ft*
+- [12 presents for practical people](61e34378-11f8-4dc7-baae-f7a188adeeb9.md) · *ft*
+- [LSE Group: when equities are no longer the stock in trade](c543f0e7-5ab3-4bca-93f9-df34283b132d.md) · *markets* (equities)
 - [The FT Magazine Holiday Gift Guide 2023](792e28a0-b8c1-4d73-8496-b66dc4480282.md) · *ft*
 - [Monets and a Ferrari race for the top spot in New York sales](18c2c301-7697-433b-b3fa-802b935decef.md) · *ft*
 - [‘Dark green’ Article 9 fund upgrade fails to materialise](aaa36fa8-bd14-46a1-8012-5a111a0fceff.md) · *markets*
+- [Wall Street megadonors warm to Nikki Haley as their anti-Donald Trump Republican](53c3bd51-678e-490b-b089-a0d35a0941d7.md) · *ft*
 - [Hedge fund Millennium prepares for life after founder Izzy Englander](9609e9de-a7b5-4918-a534-4b85786f2749.md) · *ft*
 - [Global dividends hit by oil and mining sector cuts](11739074-7ac8-433e-a31f-5c5247457ee9.md) · *markets* (equities)
 - [With all eyes on the Middle East, does the west have a viable strategy for Ukraine?](ac5ee4a9-03cd-4e12-8496-ec9a951f95db.md) · *ft*
@@ -37,9 +47,11 @@
 - [Germany’s top court puts ‘debt brake’ on Olaf Scholz’s coalition](62514268-6981-4530-89a4-0b41c54be94f.md) · *ft*
 - [Transcript: Sunak grapples with ruling on flagship asylum plan](f9ba1963-b34c-41b5-80d1-88c93cee5745.md) · *ft*
 - [Horology in the UK](174af886-442e-4aad-b263-f0e5e48d7349.md) · *ft*
+- [Indulgent gifts for gourmands and bathers](5c22f1aa-9179-4494-89e0-334ca780d4e8.md) · *ft*
 - [What will Millennium look like after Izzy Englander?](a2ce1d92-7516-40b9-9975-a0a499bd2c00.md) · *ft*
 - [Germany’s Infineon pursues layered line on diversity](82b83b89-c848-4939-bbf6-9afe745e559d.md) · *ft*
 - [Jeremy Hunt to extend tax breaks on offer to UK freeports](10e09958-9b5e-4041-a69b-9242ddbb2e74.md) · *ft*
+- [Transcript: Is the balance tilting towards Russia in Ukraine?](412c6c23-1bb4-42e0-a703-dfe7f0f5f10e.md) · *ft*
 - [FT-Statista 2024 Diversity Leaders ranking and methodology](cea8b0f2-fac0-4b80-8aa0-8488e232040e.md) · *ft*
 - [Is the balance tilting towards Russia in Ukraine?](87cf8824-a3b4-4eab-af7d-f88a71977415.md) · *ft*
 - [FTAV’s further reading](4263528f-ee1e-417c-a303-fdf0463688ca.md) · *alphaville*
@@ -47,21 +59,28 @@
 - [US business elite welcomes Xi Jinping with standing ovation](a8633d7f-f785-4195-b0b2-0ea9506968c9.md) · *ft*
 - [Siemens warns on slowing sales growth even as it as delivers record profits](64fd1212-15db-4cfd-9351-c78a82035cf9.md) · *ft*
 - [Royal Mail owner blames widening losses on April pay deal and strikes](ea8174f0-485a-492c-95cc-e4fa9870eeba.md) · *ft*
+- [The Crown series 6 review — Elizabeth Debicki is transcendent in sumptuous Netflix drama](f0bdf5be-5ae7-4952-ab62-a558c67ce4a6.md) · *ft*
 - [Burberry warns profits ‘unlikely’ to meet annual forecasts](61f4041b-7bad-47eb-bd4d-05f41f3f5871.md) · *ft*
 - [UK approves Crispr gene editing therapy in global first](ab87cac0-4b13-4b08-a6b7-77875a77dc55.md) · *ft*
 - [Inside Huawei’s Mate 60 and a high-tech take on lunch](7b9f1fa4-c1ea-45b5-b8f5-068bdb6637c4.md) · *technology*
 - [Trevor Milton’s smol bean legal defence](f173c76f-b8a7-4f07-8f41-26cb0a53ab1d.md) · *alphaville*
+- [Mars pays silly money for Hotel Chocolat and a PR bugs out](cfe68121-f60e-4dad-b9f4-2b7fa022b855.md) · *alphaville*
 - [Mars to buy Hotel Chocolat in £534mn deal](3e13ed5f-2844-498f-9709-7d3cb98367d5.md) · *ft*
 - [Spain PM Pedro Sánchez wins second term as amnesty uproar grows](bff2ffeb-f17b-421a-acd0-4d3895a0ce6b.md) · *ft*
 - [Setbacks for both Rishi Sunak and Keir Starmer may store up trouble](e5dcc402-0a36-4d51-9389-ee6d84fe213a.md) · *ft*
 - [UK train strikes announced for December](d7cfb454-1466-4b4a-8541-af9d350e2556.md) · *ft*
 - [Young’s snaps up rival City Pub Group as sector struggles](9b308e3a-4860-40a9-9bd9-d0f69163e1b1.md) · *ft*
+- [Sale of Sculptor Capital on cusp of approval after hedge fund brawl](be169495-ae2d-44b4-a808-5c030347e177.md) · *ft*
 - [Great Portland buys more London property than it sells for first time in decade](d14d3c4b-7f00-49d4-be74-83afa5e798b2.md) · *ft*
 - [UK vows Rwanda asylum plan can be compatible with international law](f86fd1c1-44ca-459e-93b2-0ce5ae9e068f.md) · *ft*
+- [Dubai Watch Week: brands dial into Middle East market with local special editions](38d4c1a8-cf99-4585-990d-a7e2a7310a90.md) · *ft*
 - [How Christmas pudding became an unlikely icon of free trade](b9f614f1-3048-4f9f-a3a0-331293803461.md) · *ft*
 - [The Dutch are piloting a saner European right](411050a7-0a60-4d8e-b4c9-395815b66caf.md) · *ft*
+- [Best books of 2023 — Literary non-fiction](09d0c4c9-0880-4826-a136-405f9988fe2b.md) · *ft*
 - [Can China get its economic mojo back?](007597d5-0a04-4e49-8346-fa45e3db2d98.md) · *martin-wolf*
 - [‘Greedflation’ revisited](917c053b-4ad3-4354-90e8-93121a9af2b5.md) · *alphaville* (markets)
+- [Lenovo sees signs of recovery in PC market and tech sector](304615ff-9503-449b-8943-03224f55d757.md) · *technology*
+- [Bridge: Assess losers realistically, then seek to avoid them](56ba0028-e0e0-45ea-85f0-efd4fa989a2b.md) · *ft*
 - [Can the UN broker the first-ever binding plastic pollution agreement?](ede0698a-f205-4b68-8aff-f90a10a1cccc.md) · *ft*
 - [Germany raids ‘anti-Israel’ Muslim organisations](e1037d5a-296a-43a0-ad53-ff771f833aeb.md) · *ft*
 - [Ex-Carlsberg executives detained in Russia over fraud claims](145f2310-7222-4df9-9976-f268ed1f1eb2.md) · *ft*
@@ -71,13 +90,17 @@
 - [How to keep the lid on the Pandora’s box of open AI](b62a32c9-a068-40c4-8612-9da8cffb396c.md) · *technology*
 - [Alibaba ditches plans to spin off cloud business and list supermarket](ce3936f2-2101-4f3e-9d82-fdd3c8f0c3fd.md) · *markets* (technology)
 - [There is no perfect time for civil service reform — so let’s do it now](4863d080-7dae-42dd-b415-13063a2d8a45.md) · *ft*
+- [FT Asia-Pacific Innovative Lawyers 2024 open for submissions](5c62d963-7412-4c5e-ac92-3e96eae75d10.md) · *ft*
 - [Walmart tumbles 8% on cautious holiday outlook for consumer spending](82c9d0bc-6228-476e-8b49-bc1cb583102d.md) · *ft*
 - [Best books of 2023 — Food & Drink](bc33c1c8-5654-4269-b9e3-470392c7c909.md) · *ft*
 - [America should aim for competitive coexistence with China](00d06e5c-7bb0-460e-904e-942498bcccb4.md) · *ft*
 - [Finland to close four border crossings with Russia over migration influx](c31519ea-d994-4599-aaed-797709ed410f.md) · *ft*
+- [FirstFT quiz: the week in news](e9a0e0db-9163-4991-a84f-f1a8dacc5d64.md) · *ft*
 - [‘It feels like sorcery’: Florian Gadsby, potter and social media sensation](9666ed1a-a9a4-4d86-af5b-8fa33c2868f9.md) · *ft*
+- [The Hunger Games: The Ballad of Songbirds and Snakes recaptures the old groove — film review](3a50da90-c3e6-49c0-b909-e5219d8b6939.md) · *ft*
 - [May December film review — Natalie Portman inhabits Julianne Moore in arch comic drama](38ea9ee8-ddf8-4723-8fdd-e02ca5abec5e.md) · *ft*
 - [Saltburn film review — Emerald Fennell’s class comedy is Highsmith without the wit](d8a2f980-0b76-4f9e-ba83-c0ddd97ba0f2.md) · *ft*
+- [Amigo gets friendzoned](0c14dc4a-5247-4bd2-9a07-6d5f06ed02e3.md) · *alphaville*
 - [Arctos invests in Aston Martin F1 team at £1bn valuation](25326cd7-4798-4f4c-bd60-f8a39631c8c7.md) · *markets*
 - [Elon Musk’s X defends US university student in trouble over posts](9642f1a5-e1b4-41ec-86f3-30e6d02e5f1b.md) · *technology*
 - [Tish film review — graceful tribute to a great British photographer](fa7ccd2d-f2e1-4112-bbee-b065aa01581d.md) · *ft*
@@ -90,18 +113,23 @@
 - [OnlyFans and Botox: US House panel claims George Santos misused campaign funds](1a1e586f-7b2f-462a-9096-cb66b0c8acf3.md) · *ft*
 - [AI boosts breast cancer detection rates, new research shows](d3b462a3-8085-43d7-9e37-a78564907d2c.md) · *technology*
 - [UK to spend £2.5bn on employment support](61768f00-f5d8-4f5d-bad8-a681cc574e90.md) · *ft*
+- [Jeremy Hunt to unveil expanded role for UK’s pensions lifeboat fund](625031d9-0f4e-4541-b995-69f1f6f7cfa0.md) · *ft*
 - [Italy bans lab-grown meat](cdf1015f-ed60-419d-a3a0-819673a0f58f.md) · *ft*
+- [Brookfield shelves sale of Center Parcs](d49e4a48-d9ca-4d43-a86d-3ad95e02eb07.md) · *markets*
 - [Turkish parliament postpones vote on Sweden’s Nato accession](8a048345-2a74-4abb-9145-ab2a67fa7e56.md) · *ft*
 - [A tentative reset between Washington and Beijing](937b5d4f-2c3f-42fa-8be2-f0b804841b49.md) · *ft-view*
 - [A Fox test case looms for US media regulators](0f84dcb2-46a9-461b-81d9-ddade519c452.md) · *ft*
 - [Topgolf Callaway: bold attempt at reinvention sends company off course](0cd86c6b-86de-4bc1-8989-220556fe97ac.md) · *lex*
+- [Walmart: deflating prices can be good for business](7b688454-1616-4c15-bdce-0ed3bf1ed325.md) · *lex*
 - [Jeremy Hunt explores cutting inheritance tax and business levies](db3e2de2-b8f2-4476-a6de-819011cc730a.md) · *ft*
 - [Oil falls to lowest level since July ahead of Opec+ meeting](47223166-55ba-4438-a45f-0455bcbea27e.md) · *markets*
+- [IBM pulls adverts from X after report finding they ran next to Nazi content](647b4c4d-f4d5-46cd-bc26-8c943b6995e7.md) · *technology*
 - [Scottish minister under pressure to quit over £11,000 data roaming bill](ee282626-93a3-41a5-bcf0-735bd7b69742.md) · *ft*
 - [Jury convicts man for assault of Nancy Pelosi’s husband](4fbcc896-b5c5-4f4c-8373-95ad30338b3f.md) · *ft*
 - [Companies’ confusing cash hoards](4d782ed1-5a1d-4576-9abe-c7b6d05bdc19.md) · *alphaville*
 - [What does Walmart know?](2a751bea-7f72-4204-9d6d-847f33cf5017.md) · *ft*
 - [Apple moves to simplify messaging between iPhones and Androids](cbcfe16c-9958-42ce-b2d7-1b9bd61eb60f.md) · *technology*
+- [Transcript: What does Walmart know?](11bd5e35-8377-42af-bf48-d22a1a952370.md) · *ft*
 - [FirstFT: Iran told US it did not want Israel-Hamas war to escalate](33203144-a406-42cd-ade0-f6e4de592704.md) · *gillian-tett*
 - [‘Thrillingly told’ account of Canadian wildfire scoops Baillie Gifford prize](b936fdd3-297c-4df1-8647-654974083dba.md) · *ft*
 - [Wirecard hacker sentenced to 80 months in prison](5557859d-6eb8-4ccd-a78f-ec252f4e64ac.md) · *technology*

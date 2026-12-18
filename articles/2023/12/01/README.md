@@ -1,10 +1,14 @@
 # 2023-12-01
 
-66 articles · [December 2023](../README.md)
+110 articles · [December 2023](../README.md)
 
+- [Letter: Worst of greedflation should be behind us](19d45474-32d7-4c8f-aab5-288975c651d0.md) · *ft*
 - [Letter: Hiroshima and Nagasaki — the debate continues](2e8a2adb-f014-4825-aeb2-f3456c2e6141.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](0f0cf6ae-bbd2-41d7-b5de-c9a95add1924.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](1461f1a2-ae5d-43d3-bff4-8116b2fc6226.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](18435a92-c064-478e-a65b-4b0ac510a591.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](22d8c218-6897-4e18-be9d-607b237afe1d.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](2e510e42-56bc-4cd1-bb4e-a74823e133e3.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](31d559af-a9e3-49de-adb8-61f181cf2c51.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](43fdd0d1-9209-400b-8487-f4e901c4e184.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](4444a738-5e3d-4feb-925d-f6bcb9c63206.md) · *ft*
@@ -14,39 +18,68 @@
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](5190c331-bc76-4edb-9a2d-c7cd768bd8b7.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](5eb17831-d227-46cb-bd51-af380739cbf8.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](6b2b4a07-aa98-466a-853b-2da78c99fdc4.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](7496d3b0-c44c-4cdb-970a-6056bfeca140.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](76cd4dd8-ad0c-45de-b18c-aaba0ec821fd.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](76ea6016-cf14-4dd5-ab6f-795d5746463d.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](84506007-b794-41b9-bc64-e283af200ff6.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](87e2750f-d5da-481e-bfca-a8c44ae7ca3d.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](972cc6df-b009-4502-b382-b5fc0b28197f.md) · *ft*
+- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](a18df000-1a94-40d7-b589-443b82fc9272.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](b9cb3d48-cbc7-45d5-8041-05efdb37834d.md) · *ft*
+- [Henry Kissinger lauded as ‘old friend’ in Beijing but White House more muted](11df5934-dc3c-4fa9-9214-36d0b0346bf8.md) · *ft*
+- [Why markets had a stellar November](7316cfcd-782b-4b49-b0f8-2d6dcb3e3977.md) · *markets* (technology)
 - [BlackRock caps fee on $10bn high-yield corporate bond ETF](2f699b94-d433-4176-b59d-142b2b57dabd.md) · *markets*
+- [Falling corn prices heap pressure on farmers](29b0fefa-4629-4dd2-8b04-2be4202b3df8.md) · *markets*
 - [Nomura hires former top UK Treasury official Tom Scholar as European chair](7e394974-2e4a-43d9-8430-ebd17bc689a7.md) · *ft*
 - [Vengeance Is Mine by Marie NDiaye — law and disorder](65a72554-ed37-4075-b3fd-7cd02b2d14ce.md) · *ft*
 - [Universal Harmonies and Frequencies: Tune In album review — out-of-this-world collaboration](5606a97d-261c-4f83-ac74-23c79437f4a4.md) · *ft*
 - [When yesterday’s company heroes move into recovery mode](4995116d-2c31-4dec-9481-3d1408bbb4d9.md) · *equities*
+- [Italian employers oversubscribe visa lottery for non-EU workers](0cc218a2-0b7b-4898-a308-1b2adfaa8ca8.md) · *ft*
+- [Pete Townshend: ‘The Who were a very difficult band to create music for’](bb64e426-1ca6-48ee-b4dd-40842621d80a.md) · *ft*
 - [US aims to halve Russia’s energy revenues by 2030, says official](277c1f9c-3f0f-4562-b0f0-80b390012087.md) · *markets*
 - [Bob Dylan: Shadow Kingdom review — the best gig the singer never played](3462ec9c-77de-47b3-8424-054adf70cbda.md) · *ft*
+- [Rishi Sunak faces migration dilemma as Tory civil war worsens](4c274803-50d0-49cb-b561-28dc6dd8d3ae.md) · *ft*
 - [‘Operation Influencer’: Portugal’s PM undone by wiretaps, lavish dinners and pile of cash](51c0e828-15ac-443e-9ac6-9c2c4829cb6a.md) · *ft*
 - [VCs swarm Finland: saunas and reindeer but few deals](3dbe59e0-3d74-48b0-84bd-abc160fa660a.md) · *ft*
+- [Thames Water owners pile group with debt](4b901734-4ca3-4d02-b51c-ce76c74754fa.md) · *ft*
+- [Should businesses have to share profits with employees?](1958b4f9-4f65-47d7-9774-9179142070f8.md) · *ft*
+- [Heathrow/infrastructure investment: Ferrovial departure looks well timed](1d3e1e52-f553-4e5b-8fb4-d1609c1d7aa6.md) · *ft*
+- [Mike Makhalemele & Winston ‘Mankunku’ Ngozi: The Bull and the Lion album review — a rhythmic ode to Soweto](9dc0c20a-0051-4aac-bed0-47621a386eda.md) · *ft*
 - [Transcript: Why markets had a stellar November](3ac9be16-2b8c-4e48-b9eb-505d8889a0dd.md) · *ft*
 - [Switzerland’s wildest ski tour](461692d3-658d-4854-9e80-767c5bd47acb.md) · *ft*
+- [The UK economy no longer looks like an outlier to investors](34a0be58-fab7-4574-bd53-241322bda360.md) · *ft*
 - [Venezuela to hold referendum on seizing part of Guyana — and its oil](a0ec9710-aa52-416b-ac79-8ada5cdab229.md) · *markets*
+- [FirstFT: Israel resumes fighting against Hamas after ceasefire expires](b55c936e-3363-4606-bf17-9b26c4b7c5ca.md) · *ft*
+- [How Portugal’s departing PM Costa hopes to clear his name](6600823f-8be0-4c89-8e05-4c17d91c86d1.md) · *gillian-tett*
 - [Israel and Hamas resume fighting after ceasefire expires](2871189f-1812-44d4-a610-32273c026a00.md) · *ft*
+- [Two executives of groups linked to troubled Chinese shadow bank go missing](a4b2d57c-d96e-49de-90cf-6f02c9590ba3.md) · *ft*
 - [Transcript: Culture Chat — Netflix’s ‘The Crown’](e6373e04-91de-47dc-ba87-e9d47cb83b01.md) · *ft*
 - [El Salvador’s President Nayib Bukele steps down for contentious re-election bid](0241105c-ab30-40f6-ac87-b879ffb6c84c.md) · *ft*
+- [Colliding with CRE’s maturity wall](b0401234-3d2c-4202-ac0b-10c9607df8ea.md) · *alphaville*
 - [Puma creative director June Ambrose talks taste](3e5a8011-eb84-4d61-bd45-06f6eb44baa4.md) · *ft*
 - [48 hours in Tokyo](33bab48b-1992-41ba-8cb7-9f00456f28d8.md) · *ft*
+- [Alistair Darling’s legacy and Labour’s debated story of its past](62bee1fd-f5df-4c47-8d60-05748e848551.md) · *ft*
 - [Tesla’s article-to-Cybertruck delivery ratio currently stands at 219 to 1](550f50b2-237a-4a03-8f5c-e140ca5f8aed.md) · *alphaville*
 - [Why companies are tapping the boardroom for their next CEO](f28cfce1-72d7-4306-8db6-9e0e08bba376.md) · *ft*
 - [Israel plans for ‘long war’ and aims to kill top three Hamas leaders](c0baa718-e1a6-4e1e-a198-cda9a252b3ac.md) · *ft*
 - [FTAV’s Friday charts quiz](cbef7fc8-90fc-4dca-a5d5-ff9726dfa283.md) · *alphaville*
 - [New climate cash pledges from rich nations fall short](8172a4bd-08be-47ab-96b5-93b235a44b1b.md) · *gillian-tett*
+- [FT Weekend Quiz: Europe Day, Oxford marmalade and the Kardashian/Jenner sisters](b2be96fc-3dd1-448c-a3a5-73f5affefbc8.md) · *ft*
+- [FT Weekend Magazine Crossword Number 668](60d44fee-5385-4eea-8237-1b333c7d556f.md) · *ft*
+- [Renaissance: A Film by Beyoncé review — stunning spectacle makes the floor shake](50dbd7f0-452d-4191-a6f2-a072dabbea95.md) · *ft*
 - [Celebrity lawyer David Sherborne: ‘I regard myself as on the side of the angels’](ca7d058f-a917-41d1-adaf-f4643bdafb1e.md) · *ft*
+- [Cloud Gate Dance Theatre of Taiwan, Sadler’s Wells review — remarkable strength and versatility](0ef5d8c6-5831-49c3-beb5-271996bc048d.md) · *ft*
 - [The Politics of Time — against the clock](f6a63ec2-d0d1-49f7-b9af-2b95a30c9909.md) · *ft*
 - [Pfizer drops plan for twice-daily obesity pill due to side effects](510f64c0-75d6-4d69-b59a-a8d196a29a7e.md) · *ft*
+- [In search of the real Nelson Mandela](5d9881a7-8574-4e2c-9e53-8d499cf1365a.md) · *ft*
+- [In maps: Israel’s forced evacuations in Gaza](90f22820-616a-40d4-8244-3e6cb52e9010.md) · *ft*
 - [Tory party pressure led Boris Johnson to delay Covid curbs, says Matt Hancock](27339fcf-9807-4ece-bc73-9b1db1f6238d.md) · *ft*
 - [US moves to choke China’s role in electric vehicle supply chain](7d80627e-c6a6-4216-b4c8-275f089fc447.md) · *ft*
 - [UK train drivers vote to extend industrial action into next year](bd5bdd5c-5b1d-4292-a38f-1dd67f6f7e44.md) · *ft*
 - [X ramps up new advertising strategy following Elon Musk’s tirade](cdf789a2-8872-41fe-94e7-ff30ebe631b7.md) · *technology*
+- [Signa unravelled: inside René Benko’s debt-laden property empire](31884c4d-2da7-4b43-917e-3180e9eafa3d.md) · *ft*
 - [HMRC urges crypto holders to disclose gains](25de9ccb-825c-4aa0-9d0e-0d0bcb34630c.md) · *markets*
+- [UAE COP28 guest list led by bankers, lobbyists — and housekeeping](35b3b5fd-5990-44b7-aa9d-43b11d7cdab7.md) · *ft*
 - [Tokenised securities: blockchain offers more than lower cost and faster speed](c3a40719-b096-4767-8bd8-2a7da27c3a94.md) · *lex*
 - [Poland’s incoming coalition faces early test with energy bill](4084a3d2-0dae-4ed1-a461-59fe1eb4e1e1.md) · *ft*
 - [Former US Supreme Court justice Sandra Day O'Connor dies aged 93](f203d7f6-7359-4b82-9a66-762d042fcd21.md) · *ft*
@@ -55,14 +88,25 @@
 - [‘The costs are rising inexorably’: children’s services hit by council funding crisis](d98b8008-5d75-4562-9c12-f88809b70088.md) · *ft*
 - [How to shuck it](28383284-c3e4-4ef2-915e-fd33362f0c40.md) · *ft*
 - [A magnolia for every garden](0eb8def5-9bef-40f4-80ff-bd9a4827f0da.md) · *ft*
+- [Sandra Day O'Connor, US Supreme Court justice, 1930-2023](416dd133-986f-4b67-97f5-5eea5ae9b504.md) · *ft*
 - [Charlie Munger and the Magnificent Seven](89af115c-d9d6-4814-99e5-267f269f7481.md) · *markets* (equities, ft-view, technology)
+- [Investors’ Chronicle: Renew Holdings, Focusrite, Pennon](bdc9b76e-78d1-4733-8e4d-1e89754c759a.md) · *ft*
 - [Nvidia played its way to the domination of AI](22c2aab0-74ed-4a36-933a-b30245275dea.md) · *technology*
+- [Directors’ Deals: Strategy refresh spurs Unilever directors](36f7c1d2-c04e-4454-a86b-5e6ab026b8ed.md) · *ft*
+- [The BBC must not let news be the victim of reform](564af226-7437-42ec-85f1-d552ad8a741e.md) · *ft*
 - [Beauty and the breast](1e2e5f8f-9ca2-4d50-b8e9-307c67db3049.md) · *ft*
+- [Climate talks get under way and the world prays for more than hot air](b37de0d0-9e5c-4ebe-b45d-df1700e02e42.md) · *gillian-tett*
 - [Could ‘Edmania’ undermine the Liberal Democrats’ electoral chances?](4393f240-d434-4841-bfbd-d463e5d0fa59.md) · *ft*
 - [UK forbids RedBird IMI from exerting influence on Telegraph during probe](091db3c1-ea27-4164-af86-0cea384dd1e7.md) · *ft*
 - [Transcript: Rishi Sunak’s big fat Greek row](395562b7-d602-43c1-b8fd-0e8ebeda3a08.md) · *ft*
+- [Gymkhana’s owner raises funds to buy out investor with Abraaj ties](26ec24c2-ddd6-4953-8828-96d93a45df90.md) · *markets*
 - [World Bank leader says climate loss and damage fund is a ‘beginning’](59b86449-7567-4458-926e-1c382ba2bc3d.md) · *ft*
+- [King Charles dons ‘Greek flag’ tie days after diplomatic rift between London and Athens](a7ba9a54-278f-47e4-8b12-29eec6bf47e8.md) · *ft*
+- [The many legends of Henry Kissinger](02ce3837-41ea-4c05-bc7a-8329b285ed54.md) · *ft*
+- [Should we believe Americans when they say the economy is bad?](9c7931aa-4973-475e-9841-d7ebd54b0f47.md) · *ft*
 - [COP28: Five other things from ‘leaders day’ at UN climate summit](f30c3a7b-241f-4296-93a6-ecfa454869bb.md) · *ft*
+- [Letter: British dining conventions require a feat of acrobatics](74c07827-8e81-4b9e-9080-df6431c5eb62.md) · *ft*
+- [Letter: Hanks’ observations could apply to all world leaders](99316c44-bd86-4a2d-acfa-0fc05aa62c2b.md) · *ft*
 - [Letter: Big tequila brands leave a sour taste for Mexican farms](44e7720b-1bf9-4caa-9987-7eff1b2fdd60.md) · *ft*
 - [Letter: Kudos for riveting report on an unfolding legal saga](6b13a910-3b71-4077-b077-9f97a03ca59e.md) · *ft*
 - [Letter: Worklessness among men is silent anchor weighing on society](173c7dcf-3499-4088-b6d2-24f9f3e3142c.md) · *ft*

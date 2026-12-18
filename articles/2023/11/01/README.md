@@ -1,6 +1,6 @@
 # 2023-11-01
 
-152 articles · [November 2023](../README.md)
+160 articles · [November 2023](../README.md)
 
 - [Letter: ‘Aber­ra­tion’ is the wrong word, it was Hamas policy](25393f46-22a9-4d10-bb3b-6691d13c8f26.md) · *ft*
 - [FT Crossword: Number 17,563](eca8d0c2-d405-4065-92b1-5358b4ab673e.md) · *ft*
@@ -32,6 +32,7 @@
 - [The dangers of succeeding a star CEO](789f72e6-aa91-445e-b72e-838a6997ae3a.md) · *ft*
 - [Letter: In the rush to adopt AI, employ­ers must take staff with them](cfccdd68-d8c8-4466-89c4-b3b795b11b8a.md) · *ft*
 - [Paramount to revamp its free online television services in the UK](8413f40a-c8e0-4825-b57b-377cad27eb56.md) · *technology*
+- [Sam’s last stand: Bankman-Fried jury weighs duelling accounts of FTX’s downfall](70750901-9ff7-47a5-80f9-4c539e76fb31.md) · *markets*
 - [Attacks on US interests in Iraq highlight threat of escalating conflict](773a50d5-8693-445f-9219-73e3961a34f4.md) · *ft*
 - [Energy companies turn to Ukraine to store gas as EU nears capacity](5eff4d8e-40f3-4408-8c0a-f26f2c5dbc9b.md) · *markets*
 - [Koffi & Diabaté’s radical vision for Africa](fad06acd-df91-422b-b994-db2cad9f68b7.md) · *ft*
@@ -135,15 +136,22 @@
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](7d21bd02-c6b3-4dc5-814c-c1d340d1ff43.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](82534936-5658-41a0-935a-12572c9bec13.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](8347936c-f139-4f92-941f-72638dc026f1.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](85c3ba01-fcaf-408d-b1a8-b62dd9a5157d.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](8a9bc68d-9a3c-4c6f-8e4c-635f414d27eb.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](944c620c-7649-4cf7-9a19-cff099769205.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9a0c150b-87c7-46bd-b54e-92654902167d.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9bf7caaa-e77d-4b2f-8016-0092b7b73641.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9e110100-0b85-4d90-86b9-bac039e5eced.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9ef9dffc-1f9f-421e-9299-2982d8e3aa03.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9f76a668-c7d5-4526-8e4f-d69255a9b30d.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](a0e71705-6bbe-4f20-865f-83d9a354c6c4.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](a5f721b8-d627-4e43-9998-77262ef36c10.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](abf011dc-8410-429c-ad5f-1fd60ceb3f7b.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](b6f17192-76a3-4352-8cf2-812a6a4b22fb.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](b8187341-d5b2-4249-bf50-479785f44021.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](c37cd14f-d775-4145-95a1-c0d3ede83333.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](c5b2c201-8581-4d5f-bc48-9889221ddc68.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](d1d8e247-5439-407b-91b2-c072a01ef8b3.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](d2a151e9-dc36-442b-bcaa-556de580a6dd.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](d764b5e1-7bb3-47aa-8a2d-17ad548c1a7c.md) · *ft*
 - [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](db556169-3ca7-4161-8598-6580d8b87d4c.md) · *ft*

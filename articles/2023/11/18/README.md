@@ -1,8 +1,9 @@
 # 2023-11-18
 
-37 articles · [November 2023](../README.md)
+45 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,578](b99c0ea7-332a-4823-8720-3666a1198b7b.md) · *ft*
+- [FT Crossword: Polymath number 1,257](9e9db57c-b5ac-41dd-9cae-0b785274487c.md) · *ft*
 - [Liberia’s George Weah concedes defeat after tight vote](e22a7b0c-91f2-4a34-8139-a1049c52362a.md) · *ft*
 - [Apple and Disney join advertiser exodus from Elon Musk’s X](5fa23da3-d6f8-43ec-9156-4744ec4415b4.md) · *technology*
 - [Short seller Jim Chanos to close his main hedge funds](68d3a4cc-322e-421d-99d9-6657b21f7044.md) · *markets* (equities)
@@ -23,17 +24,24 @@
 - [Mat Collishaw, Kew Gardens — nature’s unstable beauty; man’s destructive ingenuity](7f2d7ffd-6a9e-48db-8c8e-eb4f33718ae1.md) · *ft*
 - [Best books of 2023 — Architecture & Design](cd4735b3-11a5-49de-afcc-0e03cea79ad3.md) · *ft*
 - [Best books of 2023: FT critics’ picks](f3be8730-e55b-4593-91b3-4feac7216159.md) · *gillian-tett*
+- [Quilts that won’t keep you warm, but look hot on the wall](a7dd437e-4610-4f77-baee-67ff360fd365.md) · *ft*
 - [Junior analyst’s lawsuit against top bank puts Wall Street hours on trial](4f8bf8ed-48aa-4e55-8396-34f2ff887c6c.md) · *ft*
 - [Jancis Robinson answers your festive wine questions](d06eae24-7e91-4278-a49c-42e0d8279992.md) · *ft*
+- [Italy, Albania and the myth of a European migrant crisis](059b9ad6-46ae-4c1c-b049-90fe4bd88212.md) · *ft*
 - [Twelve chandeliers of Christmas: artists and glassmakers light up Venice](ed2a6815-eef1-4c2c-aeb7-b108460221a6.md) · *ft*
+- [Taiwan opposition parties’ plan to join forces hits rocky ground](878f26d3-1f26-4d72-89ab-5555d95e6750.md) · *ft*
+- [OpenAI schism leads to Sam Altman’s ousting — and an opening to rivals](ed783227-6fc0-4a34-bf28-c37e2fcecb07.md) · *technology*
 - [F1’s big Las Vegas gamble](a5c77183-badd-4e51-b6b4-8b8b01687181.md) · *ft*
 - [Hundreds of patients flee Gaza’s al-Shifa hospital](b4e60c08-3d70-436f-a4d9-f7912dbb60ed.md) · *ft*
 - [Best books of 2023 — Young adult](be70678f-a533-4579-8020-9f0fd2d3c17d.md) · *ft*
 - [Europe trudges ahead with beefing up its security and defence order](b55aaf3d-9f10-4fb4-8879-bb4497986d07.md) · *ft*
 - [AS Byatt, novelist, 1936-2023](63b88fe3-40c6-41b6-aeed-1c06962326e7.md) · *ft*
+- [In search of chief executives who never grow ‘old’](c42006d9-f3c6-4b5a-a42d-f32f7be9915c.md) · *ft*
 - [Paris quayside booksellers dig in for Olympics battle](7e7b8925-9fcd-402e-8d7e-026d4d2df200.md) · *ft*
 - [Chinese-funded lawsuits fuel backlash against litigation financiers](d6b1690e-2eda-4e10-8d98-915a382bd2ac.md) · *technology*
 - [Investors bet on earlier interest rate cuts in eurozone and UK](18a3ed45-c028-47e5-b29a-bd9388f836ec.md) · *ft*
+- [Jeremy Hunt to outline further devolution plans for England’s elected mayors](96564eda-c055-4d5c-a5df-cf66870819bb.md) · *ft*
+- [Talks between PGA Tour and Saudi sovereign wealth fund set to drag into next year](f8156177-d22c-493e-8221-ea2147a9ca16.md) · *ft*
 - [Elon Musk’s Starship rocket reaches space for the first time](cef637a2-6de7-4dd3-b577-6fea05ad2683.md) · *ft*
 - [Biden says ‘a ceasefire is not peace’ and calls on Hamas to release hostages](90c13600-c725-4bb3-a6cc-a0f9ed2859bb.md) · *ft*
 - [Misconduct scandal left CBI facing disproportionate scrutiny, says boss](ef5dbeaa-d179-463f-ad8f-11edd04ea64e.md) · *ft*
