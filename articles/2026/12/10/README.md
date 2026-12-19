@@ -1,21 +1,27 @@
 # 2026-12-10
 
-112 articles · [December 2026](../README.md)
+122 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,554](3e841080-5266-42d3-9b78-8372ae02a541.md) · *ft*
+- [Fall in UK house prices is most widespread since 2023](300e35bc-0bfa-4aab-8737-960aaed589d4.md) · *ft*
 - [Gap years hit 20-year high as English students feel the pinch](262926c2-e428-4096-8bf4-b94c7a55b56f.md) · *ft*
 - [Is India’s bet on data centres too much?](ec4c23d4-c3ab-466c-b3cf-783be8b04a13.md) · *technology*
 - [Brompton slides to biggest-ever loss as bike industry hits the skids](467ef001-2d9e-4a0e-9b33-0b32ea8db3e8.md) · *ft*
 - [Social media ban for under-16s to begin in May](6b0f2d48-5163-41cc-b510-7045108df8fa.md) · *ft*
+- [Colombian president claims to be target of ‘narco-terrorist’ drone attack](41608576-e635-452c-af15-b248725a7e26.md) · *ft*
 - [Bristol Myers Squibb agrees $1.8bn deal for blood cancer biotech](01f8637e-e2c2-489d-b184-bc0f3f7af974.md) · *ft*
 - [Letter: A tried and tested solution to the £100,000 tax trap](2836c940-4b23-49cc-ad47-3d43372c6d8b.md) · *ft*
 - [Letter: Poland has been learning from rich EU neighbours](1d27fece-c547-4483-8854-98d5abe2067a.md) · *ft*
+- [India’s gender wars will soon have economic consequences](768dab7a-85b6-4e42-b659-bc36bd4523e9.md) · *ft*
+- [Letter: Exams can become too much of a good thing](ef6fc573-d2fc-4f06-92c3-86879e08f321.md) · *ft*
+- [Letter: AI has revived colonialism’s unequal economic structures](65e78533-882f-44ce-bd95-9e3da979938b.md) · *ft*
 - [Nscale halts construction of $45bn Anthropic data centre](83cf47c2-070a-4644-baa2-d6329f1f7ec3.md) · *technology*
 - [Stocks slide and dollar surges after Fed signals further rate rises](aa6cae06-63a0-41bf-80c7-0b677ab731a3.md) · *markets*
 - [Japan grapples with ‘omni-flation’ after decades of cheap living](e34be083-8e1f-4c0f-8140-684395cbef8f.md) · *ft*
 - [285 days of war: How the plan to topple Iran’s regime fell apart](32b1fcc7-2ce7-43bb-9f98-ff58b06d7d3f.md) · *ft*
 - [Russia, Iran and AI: how the world’s biggest threats overlap](bfa327db-5ddc-4d46-ae5f-9dd253261538.md) · *technology*
 - [Don’t forget the wonders of a winter garden](46d29ee8-bfbd-4b95-a1a2-2cda55e4c2bc.md) · *ft*
+- [China’s luxury boom is over](d05dbea5-4583-4b3a-bc20-eba953e4e20d.md) · *ft*
 - [How you can help fill a fridge this Christmas](472b6b54-4dfc-496f-b9fa-2fbc42d9f7e1.md) · *ft*
 - [Iceland Foods buys $50mn private jet](7e86720c-558c-41ae-bc14-468d0f91d095.md) · *ft*
 - [Exiled Bangladesh ex-minister claims loan signature was forged](09b42b23-c235-4ced-b352-9ab98762c31e.md) · *ft*
@@ -39,12 +45,15 @@
 - [The London raider facing barbarians at its gate](88b6732c-942b-4ba9-8015-70a6141ed398.md) · *markets*
 - [Transcript: Russia, Iran and AI — how the world’s biggest threats overlap](f1ef6d1f-2a5d-4cc4-b95d-3cbb006050f7.md) · *ft*
 - [Transcript: 285 days of war — How the plan to topple Iran’s regime fell apart](57247a4e-4a35-46d0-9851-6402708c3adb.md) · *ft*
+- [Vietnam plans Trump Tower as it pushes for trade deal](30c3f324-199e-4ef3-883d-ccf24e972baa.md) · *ft*
 - [FTAV’s further reading](82d2427a-eecc-468e-95fa-f51eca8bb8d1.md) · *alphaville*
 - [US bid for Austrian engine maker exposes Europe’s sovereignty dilemma](a01ca919-c2c0-4209-87e8-e6e6a8c524f2.md) · *ft*
 - [Hawks, flying in unison](7ef50d1c-613e-4f11-9077-e7ef73b3245b.md) · *unhedged*
 - [Why Britain pays banks to sell gilts](b430a742-5392-4603-bf4f-6125f4af3c10.md) · *markets*
 - [India’s Narendra Modi sets off on global tour in pivot to west](6200b9e7-2577-4867-9018-696b197abaab.md) · *ft*
+- [How London became the world’s cocktail capital](90b36218-393f-431f-a00f-2bfe312c9271.md) · *ft*
 - [Honda appoints 49-year-old software head as chief executive](dcfb7eab-1f5c-49ae-ad62-6594bf3906a8.md) · *ft*
+- [The Murder of JonBenét Ramsey review — disappointing Netflix drama makes questionable choices](8174146e-2e15-4e64-bbd2-df3e1ad551dc.md) · *ft*
 - [Cactus and chips is TSMC’s Arizona special dish](dba6977e-40e3-47b6-b125-95deaa146b40.md) · *technology*
 - [A declining BBC puts distinctly British drama and comedy under threat](341f6106-5d9f-4e90-9f4a-7a647c46019a.md) · *ft*
 - [Nestlé hit by cyber attack](81919f0a-c7a1-4fc8-b209-e398bf685cff.md) · *technology*
@@ -68,6 +77,7 @@
 - [Labour minister’s wife holds £2mn stake in NHS tech contractor](c111aa34-4f44-46bf-baac-3940490e927c.md) · *ft*
 - [Where Trump and Democrats could compromise on US energy policy](293169d2-7f91-4d49-b0d6-e1d0df39c964.md) · *markets*
 - [The AI Shift: AI has broken hiring](803af61c-5ed9-4abb-9bc2-1a00d2482488.md) · *technology*
+- [Burnham’s 10-year plan is a manifesto in search of an election](6427f904-ced8-42a2-89c0-ef2f2eb5fb17.md) · *ft*
 - [Universities must embrace AI, not reject it](5948b23a-111e-4693-a1a1-ba340827b9c2.md) · *technology*
 - [Matthew Bourne's Blitz-era Cinderella finds romance amid the rubble](6e873766-ea5f-47e9-ae66-00d0b3b75efd.md) · *ft*
 - [Gatwick to build second runway in £7bn expansion drive](37d94ee8-557a-49db-968f-d67e42c1ec96.md) · *ft*

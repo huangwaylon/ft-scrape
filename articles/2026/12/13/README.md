@@ -1,6 +1,6 @@
 # 2026-12-13
 
-41 articles · [December 2026](../README.md)
+45 articles · [December 2026](../README.md)
 
 - [Sunday Number 175: Numbers Puzzle](18d35673-a513-4154-af95-e933420ab389.md) · *ft*
 - [Presidential candidate’s convoy attacked in southern Nigeria](26fd3749-d068-4c38-be78-5c8fef95dcc6.md) · *ft*
@@ -20,6 +20,7 @@
 - [Is Gen X the forgotten middle child of US politics?](c56c6460-17d8-45c9-a390-a3afa9c7a34d.md) · *ft*
 - [Gen Z turns to iced drinks as cheap alternative to the pub](1d84b146-d1e6-46cc-bed0-63df3de6bbbd.md) · *ft*
 - [AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm](fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d.md) · *ft*
+- [Gadi Eisenkot expected to take more ‘strategic’ approach to Iran](85ddf31e-8496-4bab-ad63-5db2f6920cba.md) · *ft*
 - [France’s free-market radical taking on Marine Le Pen](2604e18c-4fb1-45b5-b458-b74fc6fea305.md) · *ft*
 - [David Cameron could be removed from Lords for low attendance](aec7f905-5ed1-45fa-baca-68ad46078c4f.md) · *ft*
 - [Andy Burnham’s 10-year plan looks to squeeze empty shops and revive libraries](f45dfbb5-0dfa-45da-9e6b-827a11f80af2.md) · *ft*
@@ -37,9 +38,12 @@
 - [UK lobbies Nato to broaden definition of defence spending](747b20d0-83f7-4379-8106-1cbb7c410704.md) · *ft*
 - [National leaders head to Miami](398381f7-1115-427e-b30b-af6345633b82.md) · *ft*
 - [Andy Burnham and Ursula von der Leyen will not boycott Putin’s G20 summit video call](9ff735be-caa6-4acd-90b6-89a7de33217e.md) · *ft*
+- [Andy Burnham says he probably met Man United more than Man City](18ce94e7-ed1c-4550-b8d3-af830fd692e3.md) · *ft*
 - [Chip-backed AI debt deals surpass $200bn](f8922b91-410c-4b73-beb6-da307d53bbb7.md)
 - [FirstFT: Borrowing against AI chips tops $200bn](85ef0a94-6027-475b-a020-6115421e675e.md) · *technology*
 - [School economics class: UK to agree increased tariffs on Chinese EVs](beccbbee-cff1-4ff6-ae32-c6b6da144099.md) · *ft*
 - [School sociology class: New vocational GCSEs could include AI, agriculture and ceramics](a6a51f86-be14-4de4-9520-2c09418a5687.md) · *ft*
+- [School sociology class: Milburn review to show whether UK really wants to reform its welfare state](5be62601-f77c-4ab9-8b06-8721d3ba3135.md) · *ft*
 - [IB Geography class: Rice prices surge as extreme weather hits global harvests](2be918a8-efeb-471a-a0aa-7ba3a5567da3.md) · *ft*
+- [School IB economics: Why is anyone running in Jakarta’s toxic air?](738f793d-3523-4608-b202-aa4a54f810b3.md) · *ft*
 - [Politics class: Burnham prepares to defend bill that aligns some British laws with the EU](ec7e3ed1-d83e-4ab5-aeac-1caac18760d2.md) · *ft*

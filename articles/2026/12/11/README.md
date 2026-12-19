@@ -1,8 +1,9 @@
 # 2026-12-11
 
-107 articles · [December 2026](../README.md)
+112 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,555](e4c375c0-93b5-4331-95d1-3019457be3c0.md) · *ft*
+- [Palantir’s NHS contract set to triple to £570mn](d4fa8904-69e1-43eb-86dd-60046a0d1690.md) · *ft*
 - [UK signs clinical trial deal with weight-loss drugmaker Novo](f8f0dd0f-143e-4531-93c0-d6f49ef8895b.md) · *ft*
 - [Letter: A case of writer’s bloc?](cd01f642-7d76-4e77-93f0-14e2e5b86331.md) · *ft*
 - [Letter: Perhaps I am the dinosaur?](ebcc14fc-e2da-479c-b1cc-c88d7ee39737.md) · *ft*
@@ -15,6 +16,7 @@
 - [Letter: In the age of AI, boards should abandon the great man theory](e4d94be4-78c9-4889-8460-c9cf5a5d2275.md) · *ft*
 - [Europe seeks to halt global US controls on AI hardware](a7889d28-94bf-4cbd-a622-0c0516730ba8.md) · *technology*
 - [UK government launches new project to tackle cyber attacks](3c06df1f-bfa8-405a-a9cb-feccfc03567f.md) · *ft*
+- [India’s whisky war with the UK](65aca122-38ad-4499-8fa8-fe165cb1b8c3.md) · *martin-wolf*
 - [Tata Power warns Chinese controls could disrupt India’s solar ambitions](bff76e92-00c7-475f-b9a0-81e00d390d21.md) · *ft*
 - [US stocks recover after sell-off](57c5e95a-0384-40ea-962c-c82fb2480faf.md) · *markets*
 - [Air show marks ‘graduation party’ for China’s weapons technology](91387004-3f3c-4fff-a47c-ee1016910b9d.md) · *technology*
@@ -25,6 +27,7 @@
 - [Capturing Coco — the mysterious monastery behind Chanel’s new scent](3b2c3abf-8670-4f93-8fb1-805c602961b8.md) · *ft*
 - [The fundamental case for European equities](0eca480f-918d-4ba4-bbf2-b80b2b6b0bab.md) · *markets*
 - [Face to face with an orca in Norway’s Arctic north](14c3e29e-8e42-4e1a-a525-dbb4da05956c.md) · *ft*
+- [The former Olympian building a women’s football empire](da9dc936-a79e-41ae-87d5-be88dfa83133.md) · *ft*
 - [Activist Nachson Mimran talks taste](d78cb47e-b2c3-422d-8538-e2ec0533047e.md) · *ft*
 - [Emerging markets aren’t what you think](961e70ee-49ee-44bf-9d5c-062046b17938.md) · *markets*
 - [Six of Paris’s best sapphic spaces](5064032b-074c-4b97-8fa5-1043ad67ddb2.md) · *ft*
@@ -57,6 +60,7 @@
 - [UK economy unexpectedly failed to grow in October](fb3dc863-614f-4df7-866b-42cd95cc736e.md) · *ft*
 - [Chinese lab restricts AI model after unexpected strength in cryptography](da2dd63d-b656-4a22-80c3-26290bfcb209.md) · *technology*
 - [In Limestone, Florida, a community worships in style](caabcf6a-12df-42af-ae72-ffe69333884e.md) · *ft*
+- [Government reviews must recognise that not every concern is equal](6c6dd604-43e7-4803-965d-10c0c914a67f.md) · *ft*
 - [Scott Bessent’s market interventions fade as investors bet against ‘the house’](067c9b3f-f836-4c78-aaa9-69535b3f3ada.md) · *markets*
 - [Christie’s rides Gen Z luxury demand as sales hit record](479a369a-71d4-4b80-bdc0-3152615f9123.md) · *ft*
 - [Businessman linked to coal baron becomes Indonesia’s vice-president](8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea.md) · *ft*
@@ -91,6 +95,7 @@
 - [Social media platforms should pay for polluting childhood](aedaf384-124c-4232-a5ea-b8a8fbe7f016.md) · *technology*
 - [Dude, where’s my Santa rally?](37fd131b-aa5e-4ce3-923a-0e01fcc0209d.md) · *markets*
 - [Home Office refuses to tell universities new visa criteria](97fd8449-b820-4f97-b431-10669b7ae74a.md) · *ft*
+- [Donald Trump Jr’s 1789 Capital receives $94mn loan for first real estate project](d31626ad-c20b-4559-a969-14f50c90600f.md) · *ft*
 - [High Court throws out brain injury claims against rugby’s governing bodies](6175550d-65fc-427b-93af-42bb201bbf5c.md) · *ft*
 - [US officials optimistic about post-Netanyahu Israel](eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c.md) · *ft*
 - [Sanae Takaichi to lift Japan’s defence spending to $411bn over five years](92967c79-d501-4175-9197-a966b58cfc65.md) · *ft*

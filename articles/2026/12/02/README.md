@@ -1,6 +1,6 @@
 # 2026-12-02
 
-98 articles · [December 2026](../README.md)
+103 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,547](f6c76e61-242f-4a8e-a5a3-e4a0b0e13693.md) · *ft*
 - [How the ‘Oracle of Omaha’ became the world’s greatest investor](e38103f2-0d1f-4bf6-adc3-6580da897e12.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: Macmillan saw UK as Greece to America’s Rome](407d2942-aadf-477d-8f40-b72bcc56e1ce.md) · *ft*
 - [Letter: The problem with Macron’s French budget golden rule](cd14fe8d-5f50-49d7-af04-3a453c8d26d9.md) · *ft*
 - [Letter: Give organised labour a say in how AI affects workplaces](43458c34-ae89-4ee2-a494-6714d380366a.md) · *ft*
+- [Transcript: Jensen Huang is back. But for how long?](ee91142c-260d-43d6-b439-b23f0523cb5e.md) · *ft*
 - [Sometimes 8% growth is better than 10%](2513416e-404e-42f3-9ccf-d6c49611fb1e.md) · *ft*
 - [Nasdaq dips after Jensen Huang’s testimony in Washington](07011a99-7278-44a2-b62c-3daa4a31d410.md) · *equities*
 - [Warren Buffett in his own words](ccf78fbe-436c-43ba-b890-017b7d3ed3e4.md) · *ft*
@@ -62,6 +63,7 @@
 - [Do you need a gifting closet?](e7990a96-be90-4817-b0cd-53540321625a.md) · *ft*
 - [Vladimir Putin’s war with Ukraine pushes Russia into expensive borrowing](dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25.md) · *markets*
 - [Warren Buffett proved you don’t need to be a genius to get rich](76bf6c72-af12-4266-b65a-55956c76dc9a.md) · *lex*
+- [In Paris, leftwing economists feel they are winning the battle](091616f2-1584-438d-8c47-8c7a485a0833.md) · *ft*
 - [Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill](3b61c0c4-b3b6-4826-bbbb-1874c034e900.md) · *technology*
 - [Lack of AI stocks helps London’s FTSE 100 outpace Wall Street](70376dd9-66f5-4c85-8886-b872e396bbe0.md) · *equities*
 - [Don’t be fooled by this year’s clean power slowdown](de0f7353-22a6-441a-880b-42cddb792aed.md) · *ft*
@@ -83,6 +85,7 @@
 - [Jensen Huang vows to ‘keep national security in mind’ after Washington grilling](e41fe9b1-faff-46c3-ba13-14d5a4b13dbb.md) · *technology*
 - [‘Pervert glasses’ and my part in their (I hope) downfall](01981c95-b3fb-4a54-b6c6-766730987c26.md) · *technology*
 - [UK and EU plan to award youth mobility places by lottery](e00db682-3482-4730-8f94-d69b71628f97.md) · *ft*
+- [How to crack the class ceiling at work](99016be0-972f-4c6c-ae7c-4e7bdcb1b74f.md) · *ft*
 - [Phoebe Bridgers at the O2 Arena — cathartic connection, and not a phone in sight](4975a409-a3f1-4929-b039-97606f874144.md) · *ft*
 - [Prudent banking is undermining our national security](8534960f-a206-40de-a598-5be6c3356783.md) · *ft*
 - [UK decision on Rosebank oilfield unlikely until next year](b1176c05-7d7e-482b-96a1-809f729b7611.md) · *markets*
@@ -97,6 +100,8 @@
 - [Flock Safety to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll](553962fe-db72-4c99-b730-83230d4e1d98.md) · *technology*
 - [BlackRock to launch ‘superfund’ to vie for British pensions](a24e5f85-833e-40a5-b527-eeb96e3c6ec0.md) · *ft*
 - [Sebastian Mallaby’s The Infinity Machine named FT Business Book of the Year](fbdcffbf-70cf-4491-993a-93e8ee00f5d3.md) · *ft*
+- [FirstFT: Tech firms and US warn of urgent encryption threat](ce38c7d0-13b6-4dbf-a939-93d15781d07b.md) · *ft*
 - [Trump administration blames contractor L3Harris for huge air traffic outage](b3160ce2-0bed-44ce-b866-301d86f12a87.md) · *ft*
+- [Paraguay charges ex-first lady with laundering money through summer house](abe76523-8a84-4652-8d5f-d68d7e0849bf.md) · *ft*
 - [Exxon and Chevron hold back on capital spending despite Iran war windfall](73bd2124-1ac6-4db8-9c84-5ae95a10d6de.md) · *markets*
 - [Berkshire Hathaway faces its future without Warren Buffett](5880068c-16af-4db9-959f-0561d4371994.md) · *ft*

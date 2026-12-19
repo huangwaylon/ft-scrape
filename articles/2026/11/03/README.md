@@ -1,6 +1,6 @@
 # 2026-11-03
 
-310 articles · [November 2026](../README.md)
+313 articles · [November 2026](../README.md)
 
 - [Chinese and Russian AI cyber attacks will be routine by 2028, says GCHQ](131d9506-04b1-49b8-ba79-b0d783219c40.md) · *technology*
 - [‘Quiet quitting’ is real and may be hitting British productivity, analysis claims](d629be83-a1d5-4a08-aa69-93910ce50aa7.md) · *ft*
@@ -40,6 +40,7 @@
 - [AI is making CDS great again](67da8e84-17b3-4371-a1f8-2fbe02997491.md) · *alphaville*
 - [Argentina pitches the EU on food, energy and minerals ‘solutions’](1a81ea73-6dc8-4d94-8cbf-f88891872bb0.md) · *ft*
 - [China halts listings in bid to bolster struggling markets](fec5981d-0c31-4f21-9a37-a1dd1526f530.md) · *markets*
+- [Live US midterm elections results tracker 2026](ca8ba515-592b-4c1d-a1d0-d8b2a94ccd30.md) · *ft*
 - [FTAV’s further reading](a77b925e-ddb1-4467-b27f-5cf75ae649b8.md) · *alphaville*
 - [A new threat to the New York-based stock exchanges](21cb314f-47d3-4d83-ba8a-e70c018eb80c.md) · *unhedged*
 - [Oil price extends decline to $103](d0ab9542-8542-4357-a534-ddbdd1a9678d.md) · *markets*
@@ -281,6 +282,7 @@
 - [Chinese retail giant JD.com cleared to buy Germany’s Ceconomy](9f71bc39-fef2-4af1-a2e4-b2ff17aa5641.md) · *ft*
 - [Who is the most articulate central banker?](ec6a56c5-ff0f-4577-899e-41f7e2b6b27c.md) · *ft*
 - [EU refusing to sign off Burnham’s Brexit ‘reset’ without tuition fees deal](1ae28330-37b2-4f12-86c1-fd73156bb4ec.md) · *ft*
+- [The Season by Helen Garner — playing the game of life](358d949c-0105-4bb4-a92d-5b74fba07bc0.md) · *ft*
 - [Pfizer predicts higher profits as new drugs offset falling sales of Covid products](405784ae-4bb2-4f7f-ad18-ebb5e7a0eaf1.md) · *ft*
 - [Serbia arrests owner of bank linked to Vučić regime](af6b1093-0d68-47e6-999e-24b1161cf4ac.md) · *ft*
 - [Bridge: At duplicate pairs, ask yourself what other pairs in your direction might be scoring](44dfcd5c-f1fb-4940-9342-af7a9d5bbe43.md) · *ft*
@@ -300,6 +302,7 @@
 - [Unilever to cut €1bn in costs after food spin-off](d86c9440-0c50-4879-ae46-81c9649934c0.md) · *ft*
 - [The hidden power of electricity](1a40a3af-933b-4c12-aa9b-2cf89f2ed139.md) · *markets*
 - [UK pensioners to be offered annual income as default, ministers say](ff3cf416-a839-4f9c-a46c-ea5c4147b8ae.md) · *ft*
+- [Billionaire Mark Walter has explored sale of $71bn insurer Delaware Life](570191b9-7910-4627-8779-6a382ef26613.md) · *ft*
 - [Paraguay seizes digital bank with ties to President Peña](9381a90b-a65a-4e1e-9a35-4732d16891de.md) · *ft*
 - [A chill wind in the AI credit market](5f08f1fb-4948-4420-8fe4-3c8c8cc492ef.md) · *markets*
 - [Former Weil partners lawyer up over firm’s wind-down](7f8b1f1e-6c7f-41c6-b100-e0d4f7892439.md) · *ft*

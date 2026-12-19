@@ -1,6 +1,6 @@
 # 2026-12-17
 
-184 articles · [December 2026](../README.md)
+199 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,560](f56c7714-8c9e-4b81-a494-a48447819cf0.md) · *ft*
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
@@ -15,6 +15,7 @@
 - [Japan interest rates could climb above 2% next year, economists say](cb076129-462c-45b9-b0a0-23aa34c68b5c.md) · *home*
 - [Alleged conman inserts himself in US-Iran talks](c8cde89e-f71f-4977-a57d-5034ad9bf52b.md) · *world*
 - [Spain, Vox and the rise of the European right](fdeae5f1-f422-4d14-aceb-488b516c2634.md) · *world*
+- [Is your fireplace fender-maxxing?](b80c3b30-11c1-41d0-98b8-d56ed2c7fa88.md) · *ft*
 - [Have yourself a ruby and emerald Christmas](feb27c35-5183-4527-aa81-2c6a3842e18a.md) · *ft*
 - [France’s economic woes deepen ahead of uncertain presidential election](ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3.md) · *world*
 - [Adyen is fintech’s answer to the luxury ‘dupe’ trend](4d775c22-bf77-4dc3-a53a-e5d28714ce05.md) · *world*
@@ -33,6 +34,7 @@
 - [Unaccustomed Earth review — adaptation streamlines Jhumpa Lahiri’s stories into soapy saga](122b7fe1-2fd8-4d28-8fac-f382468a48da.md) · *ft*
 - [Think the unthinkable and nationalise AI](caba8381-995f-4172-9af9-b5953913eb25.md) · *home*
 - [Friedrich Merz’s reforms stall after far-right regional victory](be832267-3437-45e5-989a-a3804206a05c.md) · *world*
+- [Transcript: Alleged conman inserts himself in US-Iran talks](492b1bc8-391e-4045-b579-ca9c10c7fe03.md) · *ft*
 - [Setback for new data centres and power plants as UK grid connections delayed](265a0e68-8330-4d88-839a-99dd73fff373.md) · *world*
 - [The biggest London takeover in a decade?](b0c4b9a6-fd5a-45d7-9542-1eed9b113e85.md) · *world*
 - [Transcript: Spain, Vox and the rise of the European right](71479f58-bf13-46f6-a649-7fb3def4861e.md) · *ft*
@@ -56,9 +58,13 @@
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](3bd37869-21f0-4904-a2e2-3ac00df6edb3.md) · *ft*
 - [Andy Burnham vows to replace House of Lords](467c1566-d883-44da-8f99-6ee99033cba4.md) · *world*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](5341ae92-f72f-40b6-b7fe-8a04da3f3445.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](542c2e9e-3669-4038-bc8c-026fb5ed6914.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](58ac6468-5055-4daa-9220-e7e32a362ea6.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](5c68b0ad-d719-4c63-abd4-190e72632b77.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](5d481cd4-b3d9-4037-89f9-8ce03eb63e3c.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](6877a975-0549-4b7b-aa9f-18e48fe5c15c.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](6c4dc8a7-5aab-4802-b09e-f83bfcf6ff22.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](6d5d99a2-d90a-4cb9-aede-8621bd291d2d.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](73e38723-4c5f-4b45-8a76-2cf92706b21a.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](77648659-4c30-4644-94fb-040db84061e1.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](796d69a3-99c1-4df0-b2df-1709736abd6d.md) · *ft*
@@ -71,6 +77,7 @@
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](9ae228a7-5e82-473b-8776-c24c33da5fbd.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](9f276f79-0ff9-4c0f-a05e-d7fd8ff42806.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](a9415db8-0976-4fd9-ac04-8508001a984d.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](b1a28338-8b39-4994-9336-b227288dc66a.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](b4d7e33f-7d79-4040-a319-f2896b934dc4.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](b5003810-bcc6-4ec4-9aa2-797284d6121a.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](ba885159-4ec1-45c8-9e00-2147a07bc712.md) · *ft*
@@ -79,8 +86,11 @@
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](c360a507-c285-45d2-a4c4-e3c9f7897784.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](c47eff60-eb5b-4f91-8ca0-01de2d82b46b.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](c60e9ead-9061-426e-888c-063e17d1d9cc.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](cbeefc1d-0f81-4c83-bdbe-2b42cba68370.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](cd278471-c3a3-4463-982b-6f4cdc45163a.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](d6c3a3d0-0c08-4add-acbf-c489eb8a9198.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](da203549-17be-483e-84c8-f9611988d944.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](dd5d0ce9-5e41-4c94-822f-dad995f111a3.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](e379fac7-5c3a-427c-a74d-cfef5e514a02.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](e7c42a33-f981-4253-b8de-69b7f42fc9a0.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](eb5ec9df-a9d7-4a56-baad-ad8b103bde05.md) · *ft*
@@ -131,6 +141,7 @@
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](31fe29d5-6217-45a4-90e3-6df0d095629b.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](3592d7c1-defe-43b8-a2fe-0d05183e8ca0.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](3c66fd3f-a7cd-49fc-a18b-3a396f69051a.md) · *ft*
+- [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](47ecd893-ac5f-4ce6-b807-07e80351737a.md) · *ft*
 - [Howard Lutnick hearing: US lawmakers grill commerce secretary over Nvidia chip scandal](4a7b60ce-8637-4c85-abb7-44bde0c1fb9f.md) · *home*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](52bc6785-e5a7-42ae-9d6b-fdb8e7dc97d8.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](5b21f033-c18c-4777-9f2d-89999e1ea8cb.md) · *ft*
@@ -139,6 +150,7 @@
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](6413a300-cc22-4b2b-ae8e-11e325fe5623.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](65b0c66d-5c00-489f-9f38-5c9fec5c819c.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](670977dc-4e55-4dfb-9f42-c03c985e6415.md) · *ft*
+- [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](758fa57c-9c34-453c-99ec-c85c70f6ae6f.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](76aef1b0-c66c-4c63-831b-e16a353d5ad1.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](785ca3f8-502d-4070-93f2-106d7b62ec62.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](78bd9061-d19d-42f0-8e94-ce02f95b78c9.md) · *ft*
@@ -155,10 +167,13 @@
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](bef459b2-0d57-4d25-9f68-6fa0e305759a.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](c8b26860-8b1e-4d9d-831b-bc55650512d8.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](cab5812e-0ae8-4a18-84c5-9bfdde78db08.md) · *ft*
+- [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](d3dd781a-c5c0-4d30-a2d2-9b49d7ac1ff0.md) · *ft*
+- [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](d6482fad-11d4-4bbb-ac73-86daca27e941.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](db04b8ec-4916-4ff9-a50b-5e0e8ae32491.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](e0062d7a-5fba-46ed-8385-a92f687c9864.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](e06f51b8-6dbe-4e9e-9ce0-736ff6638080.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](e3597d26-13a1-47f4-92dc-c8e3400cb621.md) · *ft*
+- [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](e37a1908-f37f-4249-a09f-d7cb0699adce.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](e4d1598e-bcb4-49eb-850c-76487513d320.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](ed025d34-28a9-4e07-b568-063d9e17d066.md) · *ft*
 - [Howard Lutnick hearing as it happened: US commerce secretary spars with lawmakers in fiery session over Nvidia scandal](f5e732ac-ba77-4b31-80fb-daaf4d10775b.md) · *ft*

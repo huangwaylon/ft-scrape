@@ -1,6 +1,6 @@
 # 2026-11-28
 
-56 articles · [November 2026](../README.md)
+60 articles · [November 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,415](e4fad447-14df-447f-ac7b-bea531abbb9a.md) · *ft*
 - [FT Crossword: Number 18,544](8a659466-98a4-4f6d-a145-09457d29a50d.md) · *ft*
@@ -26,10 +26,14 @@
 - [What’s it like to be a polar bear?](146ce667-d6f9-44db-9fc3-a383f0d774e2.md) · *ft*
 - [AI agents are coming for big business](c9de05b8-0916-436a-87fc-40337067b0d2.md) · *technology*
 - [Into the unknown — Angola opens up](71238bcd-11dd-4d73-aa34-b219b91d6a92.md) · *ft*
+- [Five US multinationals pay more tax to Ireland than anywhere else](ec489542-0968-45d7-9dd7-985ad679f9b2.md) · *ft*
 - [Director Clio Barnard: ‘This film is angry about things being out of whack’](02563abe-4f0f-45fc-b10f-1795a8532b48.md) · *ft*
 - [Millions of pension scheme members eye growing UK plan surpluses](f1249918-b0f0-4db4-96f1-549fe94b51cd.md) · *ft*
+- [Marc Brunel’s American dream](4c426f2c-f9a8-4ecc-bc50-0a013539298e.md) · *ft*
 - [The little court that’s never been busier. Or under more pressure](1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe.md) · *ft*
+- [‘Still thinking about that soup!’ — Jay Rayner reviews Ondine, St Andrews](2f78ef84-821b-44a5-8640-b1b7a73e1ae9.md) · *ft*
 - [The man called ‘Uncle’](290cc22b-83f4-442e-9470-c3f30f816239.md) · *ft*
+- [The best champagne and sparkling wine for Christmas 2026](f2f7d06f-ffa0-436a-9086-34209d450b14.md) · *ft*
 - [Short cuts: Lufthansa’s snarky clothing line and the ‘world’s southernmost’ hotel](b792f63f-6363-4df0-8063-38417ef6db99.md) · *ft*
 - [A flight of fancy](b5d5f89b-c7dc-40bc-9cf0-a429bf2056fa.md) · *ft*
 - [Milo Rau on The Pelicot Trial: ‘We wanted to continue her political act’](2cfa9fd7-e95a-42cf-84fb-2b5f5fd680f0.md) · *ft*

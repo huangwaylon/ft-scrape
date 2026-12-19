@@ -1,6 +1,6 @@
 # 2026-12-09
 
-128 articles · [December 2026](../README.md)
+143 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,553](ec440696-62dd-4265-b36e-23051ede1d28.md) · *ft*
 - [Trump threatens Ukraine aid in fighting his friend Vladimir Putin](ef794f58-7f86-4d1f-b6e4-0717279c2f30.md) · *ft*
@@ -10,23 +10,30 @@
 - [Letter: The case for extending the BBC licence fee remit](291cfc3c-fa6c-4037-9d5b-dfbfe25a246b.md) · *ft*
 - [Letter: Remember, superfunds are more lightly regulated](fb0ac1d4-6a47-46c4-a0d6-1933e6a19ddd.md) · *ft*
 - [Letter: Don’t do anything to the NHS’s core service](ed2f8882-efc4-42a8-bd43-ae7dab9ea394.md) · *ft*
+- [Letter: Kremlin’s trophy territory is actually its Achilles heel](cf1d891e-f4dc-4e00-9180-adfd11e9a50c.md) · *ft*
+- [Letter: A sound of clashing lyrics](c951e47e-4f7c-421a-8ed6-0bc3dab1045c.md) · *ft*
 - [Letter: Venezuela risks driving away tomorrow’s investors](adb74f10-83d5-41d3-8a00-00dd7a875241.md) · *ft*
 - [Letter: Clones or drones, a standard clearly set is one others can follow](5407780e-078f-4b02-bb9a-8de0f147f7d2.md) · *ft*
 - [Samsung takes over US data centre cooling group in record $14.5bn swoop](b91733b0-5c3b-46a9-aadc-2ee6ba90993a.md) · *technology*
+- [Houthi attack on Saudi Arabia’s Kingdom Tower injures 13](298561c9-fad6-4261-b1d1-c019af1936fc.md) · *ft*
 - [Surging dollar hits lucrative carry trades](b86fb1a2-f147-4a71-8da1-8376b93f8bc5.md) · *markets*
 - [Trump aide Natalie Harp emailed Fed officials to demand rate cut](b7038898-3d17-49fd-a619-8093cab65a36.md) · *ft*
 - [Trump media group’s bitcoin bet unravels](1a2eac77-860d-482d-aa5a-3a0622d9cd16.md) · *ft*
 - [How Isabella of Castile made Spain a global financial power](a9bc829b-a0a9-4e61-a138-38db5e70f4df.md) · *gillian-tett*
 - [Death to sneakers](cca4bf05-03cd-4d6c-8b10-c4fd4d317800.md) · *ft*
 - [Europe’s space odyssey to escape Musk’s orbit](07184e6f-0709-4f6c-8615-d0d61c946e14.md) · *ft*
+- [The hottest gas-free innovations to heat your home](abce19f9-11c2-4a01-8703-0ff163549fd2.md) · *ft*
 - [Singapore overtakes Ireland for US corporate tax savings](e1af69d2-c714-4077-8bf2-0e3d79b61f0b.md) · *ft*
 - [High energy costs weigh on British cement and chemicals manufacturers](3d9bfb16-fab1-465a-b06f-94378317f2c9.md) · *ft*
 - [Parkinson’s and me, by Nick Foulkes](8abadcd7-a204-4f9f-8559-39058dd98bfb.md) · *ft*
+- [The tax scheme that funded a coal baron’s private jets](b07b7109-424e-4886-a457-f5fe7e4db576.md) · *ft*
 - [Polymarket’s $1bn fundraise hits snag as investors balk at association with Trump](c3d005d6-d140-4d17-80f8-954af1337234.md) · *markets*
 - [The Duchess of Northumberland on 25 years of plants, philanthropy and pleasure gardens](9663d62d-34db-45b9-a1a6-b39b579be872.md) · *ft*
+- [Just how commercialised is Christmas?](ca4f5421-5129-4415-965c-79e40751bf97.md) · *ft*
 - [A set-jetter’s guide to: Pride and Prejudice](a75a0b6b-e337-460a-bb0b-9a37b86246e8.md) · *ft*
 - [Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet](16d2bb74-57a5-4391-8149-ed98c8385c58.md) · *markets*
 - [Can my ex change our children’s holiday plans without permission?](1644e77b-3666-4bf7-b3dd-a07812995277.md) · *ft*
+- [The Trip to the Northern Lights — Steve Coogan and Rob Brydon serve up quick wit and middle-age melancholy](df99303b-5b09-4c9e-9164-78884e704008.md) · *ft*
 - [Mystique is not enough for Slaughter and May](e962f57b-1775-428d-aed1-e78a6e48b1d7.md) · *ft*
 - [Flutter fights $1.2bn in tax demands as disputes pile up](a594cd60-b92e-4bca-8981-5aa3ea1e60ec.md) · *ft*
 - [Life’s too short for bad Christmas pudding](99ce5934-c85e-485e-8f05-fa9d2c627f4c.md) · *ft*
@@ -41,10 +48,12 @@
 - [M&S is giving British board pay a helpful makeover](4794d11a-11b6-46c0-b6d6-a0074860a61e.md) · *lex*
 - [NatWest to shift £8.5bn in pensions obligations to Rothesay in record deal](73f28b39-371b-4927-a5fb-f5b454c79864.md) · *ft*
 - [‘Like the Mary Celeste’: English mayoralty’s inactivity sparks concern](fe6b5337-3465-45c1-ad9a-70e1f94af8df.md) · *ft*
+- [The £12mn soup tureen bringing the shine back to silver collecting](5d2ee501-1860-40d5-84fd-52b068adca99.md) · *ft*
 - [The rating agencies fuelling the AI boom](6b0fef7b-8d13-4424-932a-cb49d2072922.md) · *ft*
 - [Transcript: How Isabella of Castile made Spain a global financial power](9555ff83-220f-40e8-9be5-61b554937051.md) · *gillian-tett*
 - [Pakistan and Afghanistan trade attacks after copper mine assault](6225a679-f7fe-4663-94a7-590cf7f396cc.md) · *ft*
 - [Transcript: Trump media group’s bitcoin bet unravels](075a9ddc-3daf-4fa4-a7cf-67d72680edfb.md) · *ft*
+- [Buffett and the lost age of corporate transparency](d9b07d47-efce-4201-9cc1-e8ab46b7abf8.md) · *alphaville*
 - [Brussels to unveil ‘kill switch’ and other tools to curb Chinese exports](018c21f7-3e9e-473c-8da3-2aea1488c505.md) · *martin-wolf*
 - [Does the Federal Reserve need a bigger balance sheet?](933374cc-c765-4413-85d4-3b54b65d9069.md) · *unhedged*
 - [FTAV’s further reading](e6c99e85-9168-4a32-a947-a4c25133b410.md) · *alphaville*
@@ -61,13 +70,16 @@
 - [11 art sales that go to a good cause](cfc2d9a5-e11f-47d0-acae-648690cb7211.md) · *ft*
 - [Iran holds public holiday to conserve fuel](6c151e05-38f5-4273-9c49-e893ac92254e.md) · *ft*
 - [Israel’s Gadi Eisenkot strikes vital coalition deal](1e21f9cc-ee22-461b-af53-af242f44c3f6.md) · *ft*
+- [Is Lake Como selling its soul?](a7b6da79-5ff4-47ec-8b0a-12ca7ed54839.md) · *ft*
 - [The global struggle to regulate ‘robo-bosses’](571b1c82-6380-4990-af52-759c88786a6e.md) · *technology*
+- [Bob Dylan and the never-ending call of the road](56286968-049c-41c7-9ccc-d3f9c14324d4.md) · *ft*
 - [Water companies to face sliding scale of public control, minister says](3d7ac83d-c44b-4c65-9a9f-3575a456b95f.md) · *ft*
 - [Apollo puts John Zito in pole position to succeed Marc Rowan as CEO](eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5.md) · *markets*
 - [Serbia’s interim president rejects ‘cult of impersonality’ charge](59394bfe-a66f-43e3-8ff3-1f3b0b5cb4e9.md) · *ft*
 - [How the Democrats could still mess up 2028](2cca93a2-5ddb-4e68-82ec-17e6cc77cc3f.md) · *ft*
 - [Cinven tries a high-stakes way to beat the private equity cash drought](2268b715-b715-41a8-9d78-bce3e77811af.md) · *markets*
 - [On Thin Ice by Peter Stamm — fragile relationships in an uncertain world](a78beef7-9387-40c3-8ff6-95b8769aa46e.md) · *ft*
+- [EU tools up for prolonged trade conflict with China](4bf4a322-cf56-4454-bdbf-5ec3df25e8e5.md) · *ft*
 - [High Court finds New Zealand climate plans ‘unlawful’](d8547e40-3b1e-4354-93e3-ac672772afcb.md) · *ft*
 - [Saudi tycoon sells part of Four Seasons hotel stake to Bill Gates](20e9977d-65ca-4691-962a-cb6efdfae8c1.md) · *ft*
 - [UK tech entrepreneur Lawrence Jones loses appeal over rape convictions](c218a7e0-2489-48ff-a047-84c5a8b85f06.md) · *ft*
@@ -88,6 +100,7 @@
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](1cfb65ba-20fa-49e3-a77e-575a912a8867.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](1f35ae48-b0e9-4773-b87f-939153bd2099.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](20f656c3-3342-47f2-a44a-dc15d016d365.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](26bd021f-fbd9-4757-afb0-59d82f180f79.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](3f5b5d6c-9eb6-4cbd-8d3d-f4dae2e03120.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](420ec559-12b1-4c50-bcf2-cc8d7964b354.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](46039e2d-9f1e-4557-a678-bdf35c84a1f0.md) · *ft*
@@ -114,6 +127,7 @@
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](dbeff60a-b71d-4a9f-849b-bc12cb93b916.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](e14260f2-1b94-482e-b079-4a16c6dcf195.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](e79e6152-88dc-44c6-a779-3d7a95ca4086.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](eb0a512f-1530-4669-b4e7-c68f02227365.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](f3498a01-3630-4d5a-93ea-f050952165f7.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](f794621a-11f2-4a42-b032-518a23e64077.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](f98bda84-b809-4a7f-af9b-69056bbc91a2.md) · *ft*
@@ -129,4 +143,5 @@
 - [Dune: Part Three film review — desert saga cranks up the charisma for luxe climax](db0b353b-6654-4d43-a7f4-0b9a1044931c.md) · *ft*
 - [Berkshire-backed Mitsui gears up for new age of food and energy scarcity](47b8021a-c71f-4108-bf00-c2b22c3c457f.md) · *ft*
 - [Marco Rubio calls Volodymyr Zelenskyy ‘ungrateful’ as he downplays peace deal](a6b9b19d-57a2-457d-b068-905ec51b05cb.md) · *ft*
+- [US government shutdown looms as Senate holds out for sweeping funding deal](f16b0234-29bb-4843-ba09-9f56c5de5822.md) · *ft*
 - [PKF accounting firms in US and UK in advanced talks to merge](1c1a266e-b087-4d2f-8f2a-b3aae820f065.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-12-01
 
-126 articles · [December 2026](../README.md)
+129 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,546](2b60f4a8-19b2-4ef2-8ba0-cdea71c083e3.md) · *ft*
 - [The UK’s Department for Work and Pensions breached by AI-enabled cyber attack](1203ed84-3e9f-4f1f-b363-8e3232760f6c.md) · *ft*
@@ -29,6 +29,7 @@
 - [From marigolds to mistletoe: designer Saloni Lodha’s multifaith holiday traditions](0f9f9a30-9b2a-49a4-b6dc-3a61842e469e.md) · *ft*
 - [Pastry chef Nicola Lamb’s sweet spot between tradition and reinvention](7497542d-66e1-4ae7-be66-1bc0cc4e3068.md) · *ft*
 - [Thom Sweeney founders Luke Sweeney and Thom Whiddett: ‘Giving clothing is the only thing we are OK at’](b91aacd6-d5c6-4f7c-a40a-6b6e723b356d.md) · *ft*
+- [Drake’s Junyin Gibson on making ‘a place feel like home’ at Christmas](c1faadf5-fbf7-4654-9359-8c6bf06d43b2.md) · *ft*
 - [A very London Christmas with Alison Loehnis](c5b1ce02-e5ab-46ae-936c-384cc0c9e584.md) · *ft*
 - [Prince Gyasi: ‘There’s nothing like Christmas in Accra’](f804127d-5936-471f-b979-2f51dd790aec.md) · *ft*
 - [Behold! It’s the FT Style team’s gift list](fb9699b9-1e87-419f-9690-6efdbbf8d4df.md) · *ft*
@@ -50,6 +51,7 @@
 - [Trump is making his tariff wall impossible to dismantle](bb3d3992-33df-416d-bc63-4e610983a55f.md) · *ft*
 - [Is Brad Pitt the last ‘real man’ of movies?](22972854-7f23-40c9-abae-0b7c4f4397a6.md) · *ft*
 - [World’s biggest miners suffer $500bn hit as AI boom fades](88753f9b-75e1-4c0f-8950-257f9863c194.md) · *markets*
+- [How a ‘super violent’ cartel took over Mexico’s ‘Hamptons’](602a0f7c-630e-4421-82a4-d066e7722c7e.md) · *ft*
 - [Bitcoin investor’s Caribbean enclave to gain sweeping powers](c2e6d3dc-eaae-48ca-96be-a48c2f72c07f.md) · *markets*
 - [OpenAI’s high-stakes fundraising](18f6e7ee-f81c-4373-849f-4edbcf2eab18.md) · *markets*
 - [Short sellers make £160mn in single day on falling UK housebuilder shares](0e25722f-19b6-4a72-8201-fa34f0ebab19.md) · *equities*
@@ -96,6 +98,7 @@
 - [Russian attack hits UK ambassador’s residence in Kyiv](80f063e7-311d-4253-8e23-77999f8a8084.md) · *ft*
 - [Jensen Huang faces Congress over affair with suspected Chinese spy](82162084-d04c-4b93-999f-0792362e9343.md) · *technology*
 - [Narendra Modi wins vote to expand India’s parliament as opposition cries foul](53e8a407-447d-48aa-9bee-55e70f3f940f.md) · *ft*
+- [UN finds evidence of Israeli war crimes in Lebanon](06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee.md) · *ft*
 - [Ex-wife of Russian oligarch ‘came to claim’, says lawyer in Britain’s biggest divorce battle](1a9133b5-39e4-44fc-a45a-6c6992003e66.md) · *ft*
 - [Israel’s Eisenkot moves closer to forming government after coalition deals](56bce659-c810-49de-ad06-dd5ea245cd5c.md) · *ft*
 - [Spain’s next PM vows to leave behind ‘dark years’ of Sánchez](6a749eb1-3abe-4aeb-91ea-098fa0120eae.md) · *ft*

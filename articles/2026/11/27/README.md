@@ -1,6 +1,6 @@
 # 2026-11-27
 
-98 articles · [November 2026](../README.md)
+107 articles · [November 2026](../README.md)
 
 - [EU deal is floor ‘not ceiling’ in Brexit reset, insists Burnham cabinet ally](76ca618e-82bb-4e19-ac1a-843ac48bf606.md) · *ft*
 - [Letter: Britain’s wealth fund and where it spends its billions](0615057b-3978-4226-9ba5-74744a690ac1.md) · *ft*
@@ -18,6 +18,7 @@
 - [An exiled former leader faces execution at home. Why does she want to go back?](80ab796b-c870-4f82-b630-514acb72f6ec.md) · *ft*
 - [Chinese shares soar after Beijing signals more support](fedc6392-ad25-43e4-9d9f-20216cbf331e.md) · *markets*
 - [New Zealand election leaves fate of PM Luxon in hands of ex-KPMG consultant](bc5d39a0-6610-481b-9138-5afdd22cf406.md) · *ft*
+- [Spain’s election: A turn to the right?](065362ff-3325-4547-ac23-f4d734ec79e4.md) · *ft*
 - [Shutdowns: the expensive limitations of the renewables surge](ded8cea8-f2c1-485f-aaf9-d3aac4ad7d02.md) · *ft*
 - [Chinese households shed billions in consumer debt](8c5e0298-58f0-47e9-a843-513178d9fa2e.md) · *ft*
 - [Engineers turn to tech to squeeze more out of constrained electricity grids](7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440.md) · *technology*
@@ -43,6 +44,8 @@
 - [Thames Water seeks to delay debt repayments to secure £2.4bn emergency loan](f7c0d928-ed8b-4835-9a60-1acf098a98c1.md) · *ft*
 - [Lesson from Poundland: being cheap is no guarantee of being cheerful](1b42b89a-87f6-4071-b899-e402e502618f.md) · *lex*
 - [‘A changed man.’ How will Jensen Huang lead Nvidia now?](2a98efa0-2c2d-47e3-99a9-e00fbe699c34.md) · *technology*
+- [St James’s Place faces second financial adviser lawsuit](3085df6c-3ebc-418b-8503-70214935b2c0.md) · *ft*
+- [The US and Europe have opposite economic problems](047e1a9d-0448-4ccd-aaec-c5c06125d111.md) · *ft*
 - [Data centre developers look to north England’s post-industrial sites](495b5c75-1414-4f60-b5d4-6f73f074173c.md) · *technology*
 - [Kirkland & Ellis under fire from private equity backers over sell-to-yourself deals](5cc534e6-d461-4fc7-a744-b938e54eee1d.md) · *markets*
 - [Transcript: Spain’s election — A turn to the right?](fe012446-452f-4f6f-80ad-607b2a4a9d16.md) · *ft*
@@ -54,6 +57,7 @@
 - [Bank of England to defy market pricing and stick with gradual tightening](e5d08f5e-3f0a-43af-a6d7-06f2ad93370e.md) · *ft*
 - [Private credit’s ‘alpha’ problem](364fece7-4303-4ed9-afc9-47e953bd4e9f.md) · *alphaville*
 - [FTAV’s further reading](637cfd22-c5cc-477f-b351-5c533fcba26d.md) · *alphaville*
+- [Year-end deadline for EU budget deal in doubt after testy summit](cf5e2884-63e3-4fde-ad32-15c8cfa9603e.md) · *ft*
 - [‘It’s not nation versus nation. It’s hyperscaler versus hyperscaler’](698d29bd-490b-41ef-a3e3-20edc2b591f7.md) · *unhedged*
 - [Hong Kong seeks to lure sovereign wealth funds with tax breaks](0285a2eb-5312-443d-bd60-b094af9575b1.md) · *ft*
 - [Sky-high WiFi will give airlines a shortlived boost](8a8d973e-e476-4578-80a9-26e9c6e5f912.md) · *lex*
@@ -66,6 +70,7 @@
 - [Welcome to the ‘Smurf house’](b8e4a919-64c1-417b-b736-b56fa2c260d0.md) · *ft*
 - [How do you solve a problem like the Met?](c9aefc31-fedc-489a-8b77-0547d7f6f29f.md) · *ft*
 - [FTAV’s Friday charts quiz](ac51c59c-7eb1-46ee-beec-cd0a1589fb46.md) · *alphaville*
+- [I opened a bookshop. One year on, I’m still here](54565b2a-8de5-4485-84a6-367f117a3c03.md) · *ft*
 - [Ladbrokes owner to settle Australia money laundering case](5fe8a858-6ed2-40f0-a0f3-e8742b7656aa.md) · *markets*
 - [92 Labour MPs call for Rosebank oilfield to be rejected](76befc28-cba3-4c9b-bdc3-cced4b304ab1.md) · *markets*
 - [If we say the pay, let’s mention the pension](bc44826f-2c9c-4f3e-a065-72e64d14ee84.md) · *ft*
@@ -75,13 +80,17 @@
 - [Moiré is back. Will you ride the wave?](59fbe3d5-8916-4c43-9d9b-d0d273648536.md) · *ft*
 - [Binary Puzzle Number 137](2b5c8392-7126-4fa8-bc44-c9dd716b7438.md) · *ft*
 - [Hostility to immigration threatens Europe’s future](cbfea4ac-ea67-46d2-b5a2-a36a0794b3fe.md) · *ft*
+- [Japanese carmakers’ sales collapse amid China market plunge](f627ff39-58e4-4def-8e79-794d3dc2996b.md) · *ft*
+- [FT Weekend Quiz solutions](0c06a61d-e76c-4a23-ad22-cb3aebef6f70.md) · *ft*
 - [FT Weekend Quiz: Simon and Garfunkel, The Shining and Barbarossa](c0cf805b-4cb7-499e-859f-bcc8f14d1e01.md) · *ft*
 - [London is playing a game of penthouse one-upmanship](55d25c66-4405-4698-8fc9-9516010bd7fb.md) · *ft*
 - [Delaware’s dangerous plan for autonomous AI companies](8b989597-c00b-4839-af3d-a37c1bb14e7e.md) · *technology*
 - [FT Weekend Magazine Crossword Number 821](ea5cbc99-5807-4191-9fcc-ee6dbbd97dc0.md) · *ft*
 - [Former UK Supreme Court justice Jonathan Sumption: ‘We never got back control’](97f1dda5-2219-4e14-a716-569aab163e08.md) · *ft*
 - [First principles to cling to when markets convulse](839c7d2c-adad-4e70-9abd-3cd5bdf5e09e.md) · *markets*
+- [Brexit bear traps for Labour, Tories and Reform](8de00d12-8965-41e0-929a-76e80b1ada8e.md) · *ft*
 - [EU weighs tighter export controls to prevent battery waste going to China](a8ecccda-f986-4ae9-9f45-9470d2be8c65.md) · *markets*
+- [The reforms the NHS needs (and those it doesn’t)](901cc148-f3ed-460b-b2ed-8024f9ddff1d.md) · *ft*
 - [From Jobs to Jensen: tech’s metamorphosis](5b10a0e6-aad6-403b-9f2e-23b5ca78897d.md) · *technology*
 - [Russia set to criminalise sharing information about Ukrainian strikes](53a48a14-eadf-4fe3-bd33-9facd4c90266.md) · *ft*
 - [Wave of cyber incidents rattles western economies](6ab1172b-4f27-49f5-ad53-b384df82da77.md) · *technology*

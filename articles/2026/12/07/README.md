@@ -1,6 +1,6 @@
 # 2026-12-07
 
-97 articles · [December 2026](../README.md)
+100 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,551](0f629e1b-1fd2-4dc4-8c51-e16b1ef4d269.md) · *ft*
 - [Correction: Javier Canalejo](e032cfe6-67b6-4b64-9440-73e8d7f8e56c.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: How data centres recall the square bullet gun](4c49cf36-8da7-4c3d-981b-118130bff2f8.md) · *ft*
 - [Letter: Labour had a proud record on nature protection — once](fe16644c-8523-44d0-a241-cb16fefa729f.md) · *ft*
 - [Letter: Retired stockpicker takes his gold cue from the ECB](3f12af9e-a94b-4c06-8ef4-2dc7368ef0f4.md) · *ft*
+- [Letter: Warren Buffett: a personal appreciation](73a47039-2978-48d9-9bac-af2acbce8d61.md) · *ft*
 - [‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher](c84a5ee8-6498-4ff3-a26e-ea8bad804928.md) · *ft*
 - [Wall Street begins 23-hour trading](091cb611-555f-4ff0-b295-cfec7b645651.md) · *equities*
 - [Mercedes deal to suspend 35-hour week offers blueprint for German industry](a42fa967-73ae-47e3-bf9c-f6e9a8d30624.md) · *ft*
@@ -37,6 +38,7 @@
 - [Is the Balance the first safe smartphone for children?](c97fcbde-89d4-4fd6-b309-020782226ff9.md) · *ft*
 - [World’s largest insurance law firm seeks private capital investment](6b7487a7-b96f-4b92-90b1-de44b4eb84be.md) · *ft*
 - [A party for Olympic Studios, with Rod Stewart and Simon Le Bon](f48cf738-347e-41a7-bd99-00c654edd4b2.md) · *ft*
+- [Greg Brockman: OpenAI’s leader-in-waiting](e75dabaf-1e94-41b7-8d85-8e10d5e69cf8.md) · *technology*
 - [How Blackstone became Big Pharma’s banker](4e725da6-c730-402a-bd89-bf7327fc5954.md) · *markets*
 - [Sequels for John le Carré and Frederick Forsyth keep spy fiction out of the cold](dbcc973a-95b5-441e-bcac-f6a1e6b52366.md) · *ft*
 - [Germany at ‘watershed moment’ as AfD nears power in Saxony-Anhalt](901e233d-866b-4ea8-aa46-ca83f254997b.md) · *ft*
@@ -64,6 +66,7 @@
 - [Amazon backs founder Jeff Bezos’s Blue Origin at $140bn valuation](5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3.md) · *technology*
 - [China signals loose fiscal policy for 2027](d444a055-9470-40ce-9c34-270a86f2efe4.md) · *ft*
 - [MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December](97c756fa-d784-460c-beeb-e67b5efb431b.md) · *ft*
+- [70 watches we loved in 2026](4884e1ea-42da-4bf0-b1e8-861dd7a3d4c8.md) · *ft*
 - [Accenture fires Americas chief over relationship with employee](ae8ec4f9-d4e3-4fa5-a685-e66d63892490.md) · *ft*
 - [How the Swiss teach four-year-olds to be independent](115a9207-6f1b-4c0b-919a-9b0205017505.md) · *ft*
 - [Tesla and SpaceX end talks over blockbuster merger](28e30186-b30d-43b6-bb07-c03611ba39b2.md) · *technology*

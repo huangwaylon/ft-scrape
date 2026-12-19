@@ -1,13 +1,15 @@
 # 2026-12-18
 
-100 articles · [December 2026](../README.md)
+103 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,561](3e885457-0bb1-4f57-b9c2-beb71d2ae14b.md) · *ft*
 - [Burnham government to replace BBC TV licence with household fee](48ac26da-aef6-414d-a502-517264ca4d52.md) · *ft*
 - [Letter: Businesses need to get a grip on AI spending](30a7205f-97c2-4293-818c-8c75a27ade2c.md) · *ft*
+- [Letter: Pension surpluses may tempt the Treasury](016b3a63-77ca-413a-ab77-ddc17cd6313e.md) · *ft*
 - [Letter: Law firms should pass tech savings on to clients](37288b23-5ada-442b-bfe9-a5c5fdba7b56.md) · *ft*
 - [Letter: Perceptions of war](d10b8323-981d-4daf-a200-e1dac50c25a4.md) · *ft*
 - [Letter: There is a case for putting faculty before students](2c37c452-157f-4ea9-a364-ef3ba44786c0.md) · *ft*
+- [Letter: Listen to teachers, not just education experts](dc140bc9-343c-4a9b-a487-ac2433c4acda.md) · *ft*
 - [Letter: Driverless cars could make our roads safer](b5db32ac-faa0-41cc-85e9-c113d657cf3f.md) · *ft*
 - [Letter: Britain must put its money behind homegrown chips](b9b682c6-0d0f-4aaf-a5ba-7c1fe355e7cb.md) · *ft*
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
@@ -20,6 +22,7 @@
 - [US commerce secretary blames other Trump officials over Nvidia scandal](bfb45b7e-742e-47dc-8a13-fe5a8a891d84.md) · *ft*
 - [How China is winning the car wars. With Michael Dunne](eabaf6ac-0f42-41c9-a42f-bec41c255182.md) · *companies*
 - [How pricing can help manage water scarcity](5f0b7379-d62a-4d5f-bef0-7e779ef15430.md) · *companies*
+- [Hark! The company choirs sing](8b518a0b-8048-4add-9290-f6c08f04d1c1.md) · *ft*
 - [Chrysanthemums have a bright new future](d536595b-6c91-42fd-9195-4c5347b15bc5.md) · *opinion*
 - [China leaps ahead with AI-powered sewage treatment](4f040c0a-2a59-4518-9dad-fa556d015471.md) · *companies*
 - [Lough Neagh faces crisis from neglect and bad decisions](57fea90e-731e-4928-83e5-1fbd2a2e3194.md) · *companies*

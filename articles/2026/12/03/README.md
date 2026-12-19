@@ -1,6 +1,6 @@
 # 2026-12-03
 
-168 articles · [December 2026](../README.md)
+171 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,548](29c066d0-16bd-483d-91c4-7df92fa6153c.md) · *ft*
 - [English universities watchdog warns of 15% fall in foreign students](557cc20f-668f-4e12-ba4c-b7d08b55f76b.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: What career changers bring to the cyber skills pipeline](d41348f7-54d9-4bb1-958e-aacadb617c73.md) · *ft*
 - [Letter: Beeching bots for the AI era](6ccb636c-1e93-4807-909f-41bd88fe5ce5.md) · *ft*
 - [Letter: The quantum fallacy solved by Charles Bennett of IBM](d142447d-1dcf-4e6e-8c51-c29a5cc65a6b.md) · *ft*
+- [Letter: Women entrepreneurs just want the same market access as men](ce085e60-e4d0-47ac-8da4-a9f30c53a51a.md) · *ft*
 - [Why China rolled out the red carpet for North Korea’s Kim Jong Un](8cb3bb86-7c5c-4053-924d-5bdacad05031.md) · *ft*
 - [US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’](cb35c556-53fa-435b-84d5-47ec585088a0.md) · *technology*
 - [Vietnam races to secure US trade deal](9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4.md) · *ft*
@@ -130,6 +131,7 @@
 - [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](e0d85714-c313-4d7a-98ef-6e2ff8120445.md) · *ft*
 - [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](e26a7b49-c299-4391-91bb-15ccd4743143.md) · *ft*
 - [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](e41f194f-04f3-447a-abe6-d9fa10e71cd6.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](f1eb1cca-8679-481b-b58b-1e424013b85e.md) · *ft*
 - [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](f619432b-c4dc-4f71-848c-5ec7ce633f74.md) · *ft*
 - [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](fb123120-c0b2-4c25-833e-9ab38e6e2f3d.md) · *ft*
 - [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](fb9d7586-7a8c-45cb-9acd-fa54a452babe.md) · *ft*
@@ -147,6 +149,7 @@
 - [The strongman betting on a mining boom](b245e25a-0e2e-449d-8915-0c1648dd02c0.md) · *ft*
 - [AI job cuts in tech sector are a signal of what is to come](8ace2f9b-412f-4174-9b96-1bbe0988b561.md) · *technology*
 - [BP earmarks $6bn for outstanding Deepwater Horizon claims](6d63978d-d57e-4a5b-b154-3ffd97f4dc40.md) · *markets*
+- [Mayor of Mexico’s ‘Hamptons’ arrested in extortion probe](c120a3d0-6169-48c9-bdf6-5ac195c2a5b5.md) · *ft*
 - [Baseball billionaires want players to do as they say, not as they do](77657cf5-882f-4368-aba7-41a4fb463b1d.md) · *lex*
 - [Ray Gunn film review — a retro-futurist Netflix noir from one of Pixar’s finest](53f6f88f-833d-46d4-8ade-b3e2fa0acc15.md) · *ft*
 - [David Lean’s flawless films and private flaws writ large in Maverick — review](7ff04b69-f9f0-42e6-801c-7210aa321b14.md) · *ft*

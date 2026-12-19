@@ -1,6 +1,6 @@
 # 2026-11-21
 
-66 articles · [November 2026](../README.md)
+73 articles · [November 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,414](e043b87d-8f2d-48c2-8a20-9ae1acc7b49b.md) · *ft*
 - [FT Crossword: Number 18,538](657a2808-a81a-4d64-89b2-2fc8568cb7ca.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: What’s in a name](6620ec7a-d5b6-44aa-af9a-9a7a62b88948.md) · *ft*
 - [Letter: Community opera has an older provenance](36cbe171-6f32-4ae1-a9b5-d9fbcd64cac5.md) · *ft*
 - [Letter: My DIY apprenticeship](0533d99b-cfc4-427b-97f7-21bf1d624efd.md) · *ft*
+- [Letter: A turnaround plan for the Commonwealth](e23ece3e-0f70-43e9-8091-c1c5d8efc46c.md) · *ft*
 - [Letter: Cochran’s lyric seems thoroughly conservative](5d17bc94-2896-4043-ba11-9101844cff8e.md) · *ft*
 - [Letter: In defence of Benny Hill](3d69d4e3-c049-40c4-bb5f-22a9da14d7c8.md) · *ft*
 - [Letter: Kalshi exploits Dodd-Frank to create backdoor gaming market](a9839a83-0e00-437e-a180-4bae6c6ace85.md) · *ft*
@@ -15,6 +16,7 @@
 - [Nvidia affair puts Chinese spies in spotlight](77a283dd-b7af-4e72-8d83-9b53ab86f3e0.md) · *technology*
 - [How pensions ate everything. With John Burn-Murdoch](66e50103-315a-4594-9ec7-baa1f688930c.md) · *ft*
 - [Martin Wolf on the US midterms: Could history help predict the next two years of US politics?](67adfdc6-4cf9-4f7b-b751-f631535862d8.md) · *martin-wolf*
+- [How to host a local food festival in Piedmont](768df9cc-1e82-4c09-8ac8-cd9f82e7e44b.md) · *ft*
 - [Builders bet on €620bn defence infrastructure boom in Europe](b647fcba-e5e6-4ca2-8417-8c9146eac39e.md) · *ft*
 - [How to wear wool right now? In multi-layers](36422519-3bf8-496a-8e85-bd21c02aae0e.md) · *ft*
 - [Artist José Campos: ‘I’m trying to create a world where I belong’](0de3c253-4245-4b46-b7f3-76efb26bc873.md) · *ft*
@@ -24,6 +26,7 @@
 - [An interior designer’s guide to Kenmare, County Kerry](f719ae89-b343-4ae1-945c-6bd52411d90a.md) · *ft*
 - [Best books of 2026: Roula Khalaf, Will Lloyd and other FT journalists pick their favourites](a4327b6f-bfcc-4d0c-8bed-1a4975736ffa.md) · *martin-wolf* (gillian-tett)
 - [Just Like Heaven — the disarmingly sweet track still inspiring love songs](9c0a8c26-ca3d-447c-901c-6f021fcf723f.md) · *ft*
+- [Just don’t call them Frankenfruits](dea65963-8179-4b02-926c-42ace37ad799.md) · *ft*
 - [How Chicken Shop Date fried the celebrity interview](1b5808b8-f133-4e63-a2f0-edbc72696dae.md) · *ft*
 - [Cyberpunk used to be the future — now it feels quaint](0417699a-fd1b-4f4a-ad71-86221afd92bd.md) · *technology*
 - [What a former FBI crisis negotiator wants you to know about leadership](ed21e629-705d-48a4-9835-4bc702217c99.md) · *ft*
@@ -34,6 +37,7 @@
 - [The AI cyber threat is already here](3cf882c6-0be6-43f5-b01e-b6f765686c8b.md) · *technology*
 - [My gastro-pilgrimage to the world’s most northerly Michelin star](1962d4b0-24f4-46d4-a54b-492afe80de99.md) · *ft*
 - [Juno, Kensington: A parade of culinary flops — restaurant review](91302f5d-22cb-45a7-872a-8c387e369683.md) · *ft*
+- [The Bank of Mum and Dad has a ‘Neets’ problem](4cf7587f-a408-42af-9f8f-b3dd814db5c0.md) · *ft*
 - [A Turner masterpiece returns to Rome](de019b18-9dab-470f-bdc4-d44b7156a957.md) · *ft*
 - [A set-jetter’s guide to: The Trip to the Northern Lights](3af07705-1b75-4396-86b0-497360ea0cf6.md) · *ft*
 - [Was Thomas Cochrane really behind the Great Stock Exchange Fraud?](9097f867-f225-4197-8f0c-9844e74cef75.md) · *ft*
@@ -49,13 +53,16 @@
 - [‘We’ve got to get things right’: Manchester United turnaround enters the Pochettino era](6b8ed211-7909-4587-af26-546059628f10.md) · *ft*
 - [Asda could find salvation in the supermarket side hustle](8f9453d7-cf5c-41a1-9421-b7eb9e672455.md) · *lex*
 - [Good growth really is possible in every UK postcode](e8b3bcbc-ab31-408c-a8cb-5e1e6e0cac1e.md) · *ft*
+- [The manufacturing of novelty](99711b1a-3e54-4349-9c81-769cf7c96b97.md) · *ft*
 - [Bond is sorted. Let the real casting games begin](df9e1323-8c8d-4ff4-bff5-e2734c6144b6.md) · *ft*
 - [The chip war’s next battleground](cd4ecaf3-0ded-4830-94a8-4d9c24098c07.md) · *technology*
+- [Transcript: Martin Wolf on the US midterms — Could history help predict the next two years of US politics?](d44606c0-33da-4b23-bb27-a700de339f81.md) · *martin-wolf*
 - [Transcript: How pensions ate everything. With John Burn-Murdoch](5eab70fb-1f44-4cf3-aa21-27b4b2ad9850.md) · *ft*
 - [Alan Milburn’s £5.8bn youth employment plan rests on ‘leap of faith’](41bcd148-4e1f-4071-940e-ba21dc3700df.md) · *ft*
 - [Diners hate ‘no-show’ fees. Restaurants say they work](6b4ea431-5ed4-4d31-9ff2-812b0cc99f14.md) · *ft*
 - [The gruesome spectacle of adult advent calendars](0258acaf-1a0b-4fc9-86dc-77d5d00c722d.md) · *ft*
 - [Miguel Ángel Félix Gallardo, drug lord, 1946-2026](fbf39142-a256-4fa8-a689-e958d80112a4.md) · *ft*
+- [Sam Houser, the Rockstar gamer behind ‘Grand Theft Auto’](3333e0cf-c3d8-4836-92c7-a84878e802a3.md) · *ft*
 - [The dead hand of history weighs on Deutsche Bank](bfa66957-73d4-44f1-bea5-6b141c197920.md) · *ft*
 - [Behind Manchester City’s Apollo talks](4ee4411d-3159-4f36-9b03-86f006ee0f1b.md) · *ft*
 - [Chart of the Week: Going public, but only a little](c5bcb64e-35b8-40b8-842e-e4b5c9b3150d.md) · *unhedged*

@@ -1,6 +1,6 @@
 # 2026-12-16
 
-107 articles · [December 2026](../README.md)
+108 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,559](c6ba7e47-57d3-4f9a-a469-f4b71b145b2d.md) · *ft*
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
@@ -19,6 +19,7 @@
 - [Nvidia stock halves from October’s record high](99631668-7f06-4f27-bd8b-0abb12a5d867.md) · *home*
 - [How Warren Buffett built his trillion dollar empire](72b64d11-fa7d-4c15-92b6-9d999c001395.md) · *companies*
 - [2026: AI’s year of chaos](7c30c266-6731-471b-8f3c-a4ddbff83126.md) · *technology*
+- [Trump and Xi buddy up at the G20](bf7a5292-6e3d-4455-82a9-c8bdf25b2e7f.md) · *ft*
 - [Bootleggers sell access to Anthropic’s Claude in China](d526e272-17b4-45c4-9ec2-408da36caf53.md) · *home*
 - [Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia](7113f4f7-7e41-493f-be6a-20a53878bc6b.md) · *world*
 - [Author Veronica Skotnes: ‘At sea you just wipe your smelly parts’](21fa8eee-0ac1-4585-a6e0-d3185f4583f7.md) · *ft*

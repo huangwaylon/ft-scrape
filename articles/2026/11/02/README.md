@@ -1,6 +1,6 @@
 # 2026-11-02
 
-89 articles · [November 2026](../README.md)
+90 articles · [November 2026](../README.md)
 
 - [IB Geography class: Traditional crops offer a taste of tomorrow](bebfdc12-93bf-4497-803a-16effa68aade.md) · *ft*
 - [Letter: HMRC’s single port of call for billionaires is welcome](bc739bf3-c0d1-4720-9de4-91fdd6bb0f67.md) · *ft*
@@ -21,6 +21,7 @@
 - [London’s 12 best pasta dishes, chosen by chef Jacob Kenedy](acb93ad2-b2a2-493c-af85-d5c166ea43d6.md) · *ft*
 - [How De Beers lost its sparkle](507e885e-2f61-43ab-a263-4e19850520d4.md) · *ft*
 - [Young buyers put a spring in the step of UK’s heritage shoemakers](9fb24513-1d96-4ca4-a2ce-17cfce4fbf5a.md) · *ft*
+- [Ceramics and the ‘uncontrollable beauty’ of repetition](d685c5ef-2057-4ec3-af2b-7dc3f90c0597.md) · *ft*
 - [S&P 500’s perfect midterm record faces a test in 2026](56b565f9-8627-4400-baae-e0a604533b3d.md) · *markets*
 - [Is this the smartest toaster ever made?](a43f7f46-bd93-4b99-a8e5-abdbef5e4623.md) · *technology*
 - [AI mania can’t survive higher interest rates](6e99dc59-8bd0-4c5c-8186-f6ceed04233a.md) · *markets*

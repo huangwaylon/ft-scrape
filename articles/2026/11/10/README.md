@@ -1,6 +1,6 @@
 # 2026-11-10
 
-89 articles · [November 2026](../README.md)
+90 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,528](bb70d3b9-bbfb-4cf3-92be-4f5092b492ee.md) · *ft*
 - [Elon Musk forced to bring Cybertruck production to a conclusion](577b2b0f-c5e6-4e40-b5d8-33171c8571eb.md) · *ft*
@@ -63,6 +63,7 @@
 - [Countries speed up on renewables as China’s blistering pace slows](71f35844-9635-4cfe-bf47-39a4014dc8ee.md) · *markets*
 - [Anthropic targets valuation of up to $1.4tn in IPO](5654e210-4be3-4550-b975-129c9a2e7fe5.md) · *markets*
 - [The UK has an inflation problem](fea10439-29c0-4a06-a99b-700118018f89.md) · *ft*
+- [Italian banks hit out at Giorgia Meloni over latest tax raid](f0665cf7-a36f-4573-b7d6-93dda9d59d3f.md) · *ft*
 - [Africa’s richest man Aliko Dangote pulls London listing](4ca0550f-e524-440f-a31a-de7c38488db2.md) · *markets*
 - [David Walliams accused of sexual misconduct](6f1a0c67-2f67-4583-b710-498871721ef9.md) · *ft*
 - [Treasuries slide as ‘hot’ inflation sparks bets on Fed rate rise](8b564134-dea6-4272-8ede-e0b12ef5aebd.md) · *markets*

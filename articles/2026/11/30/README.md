@@ -1,6 +1,6 @@
 # 2026-11-30
 
-93 articles · [November 2026](../README.md)
+97 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,545](c4b22090-70ba-4ab7-9d33-1132af91b629.md) · *ft*
 - [New vocational GCSEs could include AI, agriculture and ceramics](d8c8e2d4-2181-480e-85ed-55ec1e6a7e04.md) · *ft*
@@ -8,6 +8,7 @@
 - [Spanish rightward shift sets tone for Europe’s election supercycle](f101d0d7-e80d-4d80-be8c-9eb175ad751a.md) · *ft*
 - [Letter: If GTA VI is a how-to video, it skips the key chapter](602452fe-c95d-4dd8-b968-00d07ee359dd.md) · *ft*
 - [Letter: Recalling Lawson’s abolition of pensions ‘earnings rule’](435b023d-1831-4df8-bc9c-f2c9cb7cb1dc.md) · *ft*
+- [Letter: How Democrats can drive home their advantage](ecf4f84b-20bf-4a01-a92a-2cb77f7936ff.md) · *ft*
 - [Letter: The SEC chair and his Aunt Sally sallying](5a4ce2f6-f381-4f0c-b1b8-57bca0df3629.md) · *ft*
 - [Letter: Britain is laying grid like Gromit lays train track](b421d07f-0685-4168-a580-cf302cb0f39d.md) · *ft*
 - [Letter: Miliband’s dilemma on who should be the new UN chief](c6e3056b-c828-4f27-9610-d759bb69e337.md) · *ft*
@@ -29,6 +30,7 @@
 - [Inside the Lancia cult](6c2e4fe2-8808-4915-ba00-a2df272e5b15.md) · *ft*
 - [Obsessed with: gløgg, Copenhagen’s warming winter brew](676919b3-8640-4d95-a0fb-127402f4f504.md) · *ft*
 - [Gold industry calls for crackdown on $90bn illicit trade](3acfa994-06b6-48e8-89c1-d8986c321ed0.md) · *markets*
+- [Kevin Warsh needs to end the ‘Fed put’](5507b51f-d06e-4eb3-b618-df5e28fbc10f.md) · *ft*
 - [America’s retirees are more vulnerable than they might think](efac7d69-5804-409b-9ab7-a5eaefbfebca.md) · *equities*
 - [China widens lead in clinical trials as west falls behind](4e240bc0-92bb-4b6e-9a02-ea1fe54801ab.md) · *ft*
 - [Female founders lose out as AI gold rush ‘sucks life’ out of UK fundraising market](11b4e35f-fae8-456a-a157-9c0e3056cf36.md) · *ft*
@@ -71,6 +73,7 @@
 - [Iran’s currency falls to record low](ec74a5d7-9f38-4332-9ce8-9df6cebfbd96.md) · *markets*
 - [Eni to build world’s largest floating LNG project in race to diversify supplies](637689ab-bce8-4f9f-ad26-bc004561f77a.md) · *markets*
 - [Anthropic delays next model to improve safety](834ac613-74c9-411c-b8a8-5c7ad8e27c73.md) · *technology*
+- [Spain’s coalition talks to hinge on far-right immigration demands](516b5a4f-018b-42d7-b8b7-300a1541d3fb.md) · *ft*
 - [Will Britain’s economic recovery last? You asked, we answered](2108c8f9-ebcb-479c-93ca-b11fdad37872.md) · *technology*
 - [Who’s behind the hoax Scottish Mortgage liquidation order?](722ec9e1-8940-43f1-8899-6a5834db9927.md) · *alphaville*
 - [Trump family’s WLFI token sinks to record low amid scrutiny of financing](e88ef6dd-2cfe-425e-9e27-e8927443e031.md) · *markets*
@@ -79,6 +82,7 @@
 - [Spain’s election winners have one big reason to play nice](1411d8a6-5efa-45d2-967a-590204fd783d.md) · *lex*
 - [Tobacco stocks defy the market’s cult of unprofitable growth](f8157a17-57e1-422b-9c39-d726d2f7a23e.md) · *lex*
 - [Tata board backs IPO plan for India’s biggest conglomerate](4059e1af-711a-4a9d-9519-3de250921f4e.md) · *ft*
+- [Riotous Rake’s Progress shows Stravinsky can still surprise](ee56101b-5fa2-474e-adb6-6ab4cde7aa2a.md) · *ft*
 - [Jo Nesbø on rock-star form — and other gripping new crime stories](dc1f718d-dffb-40f1-b577-2fcbfdf40adf.md) · *ft*
 - [Accenture buys majority stake in Volkswagen-backed engineering group IAV](fadfdf44-69c4-40e7-8bc5-5b2c92166490.md) · *technology*
 - [The US financial system needs updating for the AI revolution](eb2b3434-5e23-4483-bcd7-9896971ce8f2.md) · *markets*

@@ -1,10 +1,11 @@
 # 2026-12-04
 
-111 articles · [December 2026](../README.md)
+117 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,549](0a8308e0-8ab0-4c34-9ff6-1a49fb9b5793.md) · *ft*
 - [Tesla chair points to ‘progress’ on SpaceX merger](0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d.md) · *technology*
 - [Extreme warnings from Met Office and everywhere else](853f96b6-790d-4cbe-bb1d-63105e2d2a74.md) · *ft*
+- [Correction: US population](2e64add3-74a4-4686-97b2-2fdab0c583fb.md) · *ft*
 - [Correction: Prada name change](9c2dff94-f613-4174-b729-27e0d14c1c70.md) · *ft*
 - [Correction: Warren Buffett’s birth year](3fcb7c90-175f-4bfa-b72a-39988b7b9faa.md) · *ft*
 - [Letter: A third solution to Russia’s frozen central bank assets](477a8f7f-b74d-493b-9068-f037d86a245e.md) · *ft*
@@ -17,10 +18,12 @@
 - [Distillers face up to a global whisky problem](ef6f325b-83fc-45f8-989c-34ec0adeeebd.md) · *ft*
 - [Whisky tourism lightens the mood for Scotch distillers](fd96affb-d0f2-491d-ad4d-64e4cd7e3958.md) · *ft*
 - [Bourbon whiskey pressures leave coopers over a barrel](b9d59fda-dab3-4e0f-aa6e-cc221a3d5744.md) · *ft*
+- [India’s thirst for whisky offers rare light in the gloom](c2fad4d7-55f8-47d0-a856-d8d8cc83f66c.md) · *ft*
 - [English whisky makers search for identity in a crowded market](96f860e5-f353-4133-aa32-79ee5f58b77c.md) · *ft*
 - [Norway’s Feddie distillery takes the road less travelled](33f68380-774e-4ff4-ae91-d49b650ea904.md) · *ft*
 - [Six crucial moments from Nvidia chief Jensen Huang’s Senate testimony](1a0de6c1-1796-4b4a-b803-87d56a705c49.md) · *technology*
 - [India’s parliament is getting bigger. Will that make it more democratic?](f92c9a54-ef34-48c0-a7be-270175eb9f02.md) · *ft*
+- [Tata Steel forced to redraw acquisition of APL Apollo](82445675-6c87-4cfa-9113-627f209dca0b.md) · *ft*
 - [Transcript: Warren Buffett — Great guy or PR genius?](b908fca0-f939-47b8-a361-d84f641847bf.md) · *ft*
 - [Nvidia stock tumbles as new AI concerns spook investors](d4683754-27ca-4f4a-af3c-665924c0580f.md) · *markets*
 - [Anthropic data centre partner looks to raise $5bn in first post-IPO deal](e72636f9-7cc4-483f-b280-7244627dbb56.md) · *markets*
@@ -28,6 +31,7 @@
 - [US senators eviscerate Jensen Huang over AI chip smuggling](fb9bc002-1ad3-447d-9eea-9693820178b0.md) · *technology*
 - [The incredible inefficiency of global trade](5de60238-22b6-47e1-8cd7-95ff05079f39.md) · *technology*
 - [Peter Thiel’s Europe defence footprint highlights sovereignty paradox](ded3df21-03d4-413e-a001-82401ae2240b.md) · *technology*
+- [Beaconsfield: like Bel Air but with a Wetherspoons](0d6212d0-9f73-4fb0-ac65-155ca564c51f.md) · *ft*
 - [Student loan repayment complaints rise 42% in a year](7720c4e8-28b6-455f-971b-6a4dcba2dc82.md) · *ft*
 - [Google data centres in Saudi Arabia buy political violence cover](cb897c0d-229f-49bb-a41e-5abec2392a63.md) · *technology*
 - [Slayyyter plays with her party-girl image in Wor$t Man in America — album review](8ac249ca-074d-4aaa-a4a2-de67ebe8e0f4.md) · *ft*
@@ -37,6 +41,7 @@
 - [The German machinery exporter caught in a Kremlin money laundering scheme](4ade6eb1-c986-4fce-8008-e7d716693dda.md) · *ft*
 - [China’s DeepSeek and Moonshot push into ‘physical AI’ for robots](8591fdf6-be02-4d6c-838c-083c67a6c0de.md) · *technology*
 - [Jay Rayner has a better idea for a Christmas dinner](c877963e-7da5-48e3-a942-b92f46e5e2ad.md) · *ft*
+- [Plastic producer accused of ‘price-gouging’ in the UK ahead of expected tariffs](b7a911f8-2fef-4fe6-883e-355768ea2d94.md) · *ft*
 - [Gold has taken a turn for the weird](35452605-d1f0-4e60-893a-374b4399c4b7.md) · *equities*
 - [British defence start-ups warn they risk missing out on military boom](6d261dc5-0c59-45ac-b8bf-6b74ad46f275.md) · *technology*
 - [Brookfield hit with UK tax probe](3de95597-b594-46be-91ac-170b7220d058.md) · *ft*
@@ -63,6 +68,7 @@
 - [I See Buildings Fall Like Lightning film review — vivid drama of young Britons living in the shadow of soaring rent](f2662309-f437-4c64-9bad-6582344e4608.md) · *ft*
 - [BBC warns that AI companies pose ‘real jeopardy’ for UK media](633894cf-74a2-4aeb-a7ad-6eb3bd804c58.md) · *technology*
 - [‘Grand Theft Auto VI’ sparks outrage in China over Taiwanese flag](5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a.md) · *technology*
+- [Should I schedule something spontaneous?](fc38e5b0-dc0e-40d8-9dc5-d55afcd7ba7c.md) · *ft*
 - [Mini Crossword Number 138](9888abc4-4597-4143-93e5-7904086f80ef.md) · *ft*
 - [New York companies splash out on luxury office bathrooms](1548f9ac-ec16-4b0f-8e6f-399f0ad12016.md) · *ft*
 - [Word Circle Number 138](cc90bb34-6fb3-46d7-9163-9f64c14f7234.md) · *ft*

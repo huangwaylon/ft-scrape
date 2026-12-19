@@ -1,6 +1,6 @@
 # 2026-11-24
 
-91 articles · [November 2026](../README.md)
+95 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,540](b8287a34-2ff5-44eb-bbbb-7bc5ba8b876d.md) · *ft*
 - [China wanted families to put savings in shares not homes — then markets fell](45c49a84-53cc-44ed-9aab-0dc79f564278.md) · *equities*
@@ -11,7 +11,9 @@
 - [Narendra Modi rebukes India Inc](eefd9be8-828e-4a75-a661-b2a4893062e7.md) · *ft*
 - [OpenAI engineer possessed dozens of meeting recordings, say US prosecutors](f860152a-6bd6-43f7-8ba1-4a6ae94d6565.md) · *technology*
 - [Letter: Imagining a less racy, more mundane future for AI](c08e527d-a69b-439f-86b3-b6c0cf96fa5f.md) · *ft*
+- [Letter: Reality that volunteer lifeboat crews confront](2ec1b5f1-699b-4429-bf5e-28d74422b2a0.md) · *ft*
 - [Letter: Westminster can learn from Notre-Dame’s restoration](d7d9e2f7-46de-4e5d-aa3e-7433209b4b10.md) · *ft*
+- [Letter: Why grunt level roles are vital for tomorrow’s workforce](06e63503-48f1-4ce2-b0fd-1f95b383bdf5.md) · *ft*
 - [Singapore is no backdoor for US chips, says PM](6ca21b39-ff62-42e0-9695-9220b438f7eb.md) · *technology*
 - [Does Jensen Huang’s return to Nvidia mean the chip group is too big to fail?](ecdc724e-5923-4e57-9d72-c6551c9634f9.md) · *markets*
 - [Stately homes deck the halls for the Christmas season](fd02cab3-70b1-4c14-8d5b-5306b39a7ad8.md) · *ft*
@@ -38,6 +40,7 @@
 - [Compass exit should spur London to beef up its bench](d23b5a83-0ada-4d94-adb1-de826a896174.md) · *equities*
 - [UAE’s hopes for top UN job could rest with Ed Miliband](60e00f06-c3ac-43d5-a90c-e1b2be5a1d2b.md) · *ft*
 - [What are you thinking? It depends who’s asking](a547a707-0ddd-4e45-b2e4-b29dabb72057.md) · *technology*
+- [Silicon Valley’s too big to fail moment](5a5ad497-11e7-493b-8ee4-46e65e59d873.md) · *ft*
 - [Committee of MPs set to criticise Heathrow’s third runway plan](f6816dbe-2108-415c-a32c-9c6fd7a2d959.md) · *ft*
 - [Burnham warned disability benefits review risks increasing £40bn bill](9d384d2f-e0d2-4a69-b377-fb5bc1e7d091.md) · *ft*
 - [EU to seek changes to UN climate talks process after COP failure](f01d609c-485d-4d1d-ac0a-5fa1fd5c7612.md) · *ft*
@@ -80,6 +83,7 @@
 - [The Children’s Booker reveals the joy of breaking grammar rules](28500a86-4609-4b5f-88bc-baf61a4fae81.md) · *ft*
 - [Ex-Petrofac executives accused of paying millions to win $3.4bn of contracts](f6c2d0f7-b096-48fb-96af-931c33ec54ba.md) · *markets*
 - [Court ruling hands African football trophy back to Senegal](fb58a7d8-d3f5-427e-bbb8-8488e6b7dfca.md) · *ft*
+- [The Afronauts — Ryan Calais Cameron’s entertaining play takes on Zambia’s place in the space race](6c21514c-35c3-4a47-bbd0-acd6d94d2f90.md) · *ft*
 - [Venezuela unveils $240bn debt pile ahead of historic restructuring](5975ac9e-20a2-4c20-a0e8-805892253272.md) · *ft*
 - [EU warns France and Belgium to put public finances on ‘sustainable path’](20e28c3f-31b8-40d2-bbb7-ee3f92ede6ac.md) · *ft*
 - [Beauty has become a risky business](770ea8b8-e272-492b-81f9-72b726d8487e.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-12-15
 
-125 articles · [December 2026](../README.md)
+127 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,558](1ce07137-dd5a-4648-90c4-5258ab8725a1.md) · *ft*
 - [UK government must start ‘afresh’ on social care, says Louise Casey](d579b8ed-77db-4843-a1ef-f46a816d35c5.md) · *world*
@@ -88,11 +88,13 @@
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](4134e710-da73-4b7d-a3bf-1eb19f3716fc.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](433da8b9-5e03-47f7-9457-e1227e5198eb.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](48d43ef5-5dfd-4b9f-a0ad-1f9a11f9ae6c.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](5e202150-33ec-45f8-84fd-be3ea4b87977.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](6e1bea42-22c3-4ada-998a-6d9ee88d9e02.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](786a68f2-91df-48e3-bf8a-893159f454df.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](788993dd-4e5f-44ba-b82a-e62e9485a8c6.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](88ceeffe-6488-4d58-857b-6daccf5c141f.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](aff179c3-12ef-43d5-9a88-7c9617760464.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](b0351736-a7df-452b-9d51-5d98ca57a04e.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](b8be12ef-7354-4082-a503-71d89d4267a5.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](c6244eee-aa64-4cb2-880b-f93c72c533fd.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](cf9e86b3-cc98-4181-8043-af390c1a6bae.md) · *ft*

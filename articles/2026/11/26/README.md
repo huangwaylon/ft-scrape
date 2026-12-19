@@ -1,6 +1,6 @@
 # 2026-11-26
 
-103 articles · [November 2026](../README.md)
+107 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,542](251fe435-f85d-4df3-97c0-b9a1958f0199.md) · *ft*
 - [UK university ‘grade inflation’ highest in degrees with more coursework, says study](c6b0e13f-9c87-4e8b-8847-8553162d2435.md) · *ft*
@@ -30,6 +30,7 @@
 - [Paris and Berlin seek to shield EU budget from Marine Le Pen](3f577839-deed-40f4-af9f-bf8fb54890e3.md) · *ft*
 - [Saudi Arabia prepares to delay flagship mining conference as attacks continue](325b93d6-bc2e-4dd3-9941-cf4688aca11d.md) · *markets*
 - [The Beauty Tech Group is a reminder of London’s natural assets](abca3bf7-8245-4490-840f-8c0548042f9a.md) · *markets*
+- [The Village in Britain — in defence of church spires and cricket greens](0c48a461-ca71-4ba2-b3c8-7b10cb607e46.md) · *ft*
 - [The invisible strength of the UK economy](8a073230-1874-43cc-9cf3-5079c1f90ef8.md) · *ft*
 - [Angry young men turn against their elders in ‘two Spains’ election](6b8ac07d-d589-4ff2-9ad3-8cda56287a8e.md) · *ft*
 - [UK plans strict rules for crypto DeFi sector](ec820cb6-4983-4ece-8e7b-de116b57525d.md) · *markets*
@@ -69,10 +70,12 @@
 - [We are living in the era of the celebrity CEO](2ca04d90-8ee9-4dc4-9295-2ff6903ab153.md) · *ft*
 - [Fifa hit by cyber attack](3a97fa7f-c173-4fe9-ad23-093f27550529.md) · *technology*
 - [Nintendo and Sony ready for a two-level battle with AI](2e618ea7-e91f-40f3-903e-9ce355b0308c.md) · *lex*
+- [14th film review — punchy biopic of the amendment and its links to Maga politics](92eedbaf-f833-4121-9a98-271d23e5fba0.md) · *ft*
 - [Trafigura calls for greater European metals support after zinc shutdown](bece6b13-2af4-4704-8511-ac460985582f.md) · *markets*
 - [On the Calculation of Volume V by Solvej Balle — same day, new world](d6f12aca-6166-480f-8f5e-a586448a5d03.md) · *ft*
 - [Minotaur film review — breathtaking portrait of wealthy Russians turning a blind eye to war](77d25f83-9fde-4bf8-a589-4620a5ac6288.md) · *ft*
 - [The perfect Christmas gift for a paranoid king? A unicorn horn](7ba686e4-6df0-455a-9b49-b282423bb28c.md) · *ft*
+- [The Slightest Touch TV review — friendship and hardship shape a life-affirming documentary featuring Colin Farrell](7784722d-3681-4085-aae6-7c6700c08127.md) · *ft*
 - [Peter Gabriel: OI album review — a beguiling act of artistic humanism](7fd06a12-e1c3-4f72-a4d8-c88541aa2a30.md) · *ft*
 - [Texas resumes data centre permitting before Democrats take over](e0a1bf7a-7c28-4a20-8ca8-86dc7d5097b3.md) · *technology*
 - [Lessons in Love and Violence review — George Benjamin’s exquisite opera is still horribly compelling](031f86ae-9377-474c-8d29-a8b407a3ded0.md) · *ft*
@@ -87,6 +90,7 @@
 - [The new ECB team is set for a baptism of fire](441dbda3-38be-48b9-9603-3b68f1ed3a48.md) · *ft*
 - [New allegations surface of Jordan Bardella’s teenage antisemitism](095d57ac-9f61-4d22-8358-7b6fafbf19bc.md) · *ft*
 - [Hawkish Fed poised to raise rates despite stock market turmoil](3890f725-66dd-4613-8a60-d9e3ea38d25a.md) · *markets*
+- [Bringing data to the Thanksgiving table](1c91974e-8b52-4bd6-a9c3-fb42c1d02cf4.md) · *ft*
 - [Britain’s electricity grid operator makes record number of calls for extra power](21a1331c-c201-4333-b312-ab87b7fd994f.md) · *ft*
 - [Record temperature surge in November fuels extreme weather](738aaed8-7d4a-4321-aead-0f2bf71e286f.md) · *ft*
 - [European airlines brace for more bankruptcies after Norse suspends flights](c4affa94-263d-4bab-959a-b26fc7cc8077.md) · *ft*

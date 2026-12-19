@@ -1,6 +1,6 @@
 # 2026-11-04
 
-174 articles · [November 2026](../README.md)
+175 articles · [November 2026](../README.md)
 
 - [Renewable groups will have to invest in UK communities where they build projects](834d9afc-a6d8-4916-85e6-a1d01490fc2e.md) · *ft*
 - [FT Crossword: Number 18,523](310840e5-5eac-4548-a87a-aea3e1af0d92.md) · *ft*
@@ -175,4 +175,5 @@
 - [BC Partners abandons rescue plan for LIV Golf league](ea51ec55-c08d-4375-a480-3d6a67b972a3.md) · *ft*
 - [‘Rupert does not want to be with a loser’: Murdoch’s media empire cools on Trump](ead0309f-537a-4cc1-9d65-a3b9de01e69d.md) · *ft*
 - [FirstFT: Democrats look to reshape America](e7e1345b-7d9a-4d14-a726-33cee30f189a.md) · *martin-wolf*
+- [Computer simulation propels Alexander the Great biography to Baillie Gifford Prize win](fa5278c4-8133-4619-a588-a673bb029e08.md) · *ft*
 - [‘The money didn’t work’: Big Tech’s $600mn midterm campaign falls flat](3e65138f-068f-465f-a1ae-a9c61ea1afc4.md) · *technology*

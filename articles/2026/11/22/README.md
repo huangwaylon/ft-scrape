@@ -1,8 +1,9 @@
 # 2026-11-22
 
-37 articles · [November 2026](../README.md)
+39 articles · [November 2026](../README.md)
 
 - [Sunday Number 172: Numbers Puzzle](8db667a4-b251-4560-ba35-a189771390e4.md) · *ft*
+- [India’s $126bn insurance sector slams proposed commission cap](2e67313b-d6c5-4e62-bd50-14639fe5ef95.md) · *ft*
 - [Biotech pioneer calls for UK capital gains tax cut to kick-start listings](01e128fd-58b4-44e9-8c31-c9d0a909b9b7.md) · *ft*
 - [Amazon’s AI resistance: workers ready for battle over data centres](d194e93b-8d3c-42eb-85dd-46d58c4f2a80.md) · *technology*
 - [Heathrow’s biggest investor confident airport will build a third runway](5f83965d-e74d-4088-af9f-b59f2fa5e8f1.md) · *ft*
@@ -20,6 +21,7 @@
 - [A rocky road to Irish unity](4d467ab8-00a7-4937-8775-30a42a00131f.md) · *ft*
 - [How misinformation helped measles make its comeback](a71192b7-708c-4bd4-abb6-31c82113794a.md) · *ft*
 - [Did Anthropic and its bankers get a key call wrong after IPO?](d501198c-14a4-4b96-8880-c3997545902e.md) · *markets*
+- [Democrats will seek to unwind Trump’s tax and tariff policies](8af97161-2ae0-4655-9f8b-a560f9227359.md) · *martin-wolf*
 - [The American dream of home ownership recedes as mortgage rates surge](168a7d3f-6e70-44da-9860-623bcf4fc023.md) · *ft*
 - [Nscale slows hiring and curtails spending ahead of planned $35bn IPO](98f5aa90-5581-45ed-8e9b-d72217c56df8.md) · *markets*
 - [Will Anthropic buck the tech sell-off?](1dc8290b-8100-434d-963c-79002c15f244.md) · *markets*

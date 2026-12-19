@@ -1,6 +1,6 @@
 # 2026-12-12
 
-60 articles · [December 2026](../README.md)
+64 articles · [December 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,417](f6487c60-fb37-43db-b27f-36e6f61c95df.md) · *ft*
 - [FT Crossword: Number 18,556](939c03cd-b2f9-416f-936d-cfc4b1191f0a.md) · *ft*
@@ -37,7 +37,10 @@
 - [Is 56 too old to be buying Grand Theft Auto?](c0e4d993-0335-457b-b3c3-6fb6405250ef.md) · *ft*
 - [Market strategists should be bolder](b86278f2-3cbc-4e62-a744-d0d2ff6abe75.md) · *markets*
 - [Michael Morpurgo on the shepherd boy Christmas forgot](01ede2e4-729b-453f-b07e-a46d1173b2b3.md) · *ft*
+- [Britain’s fatal laughter](4a06e3c7-79f0-40f9-8673-9f658cc257f6.md) · *ft*
+- [Anthropic’s first major investor says AI labs are ‘walking off the cliff’](d7447077-db41-4790-8a3f-ba792c1fad45.md) · *technology*
 - [Offices are busy again — so why won’t investors buy them?](92dcb18e-f424-4f96-a080-c6bc40511d61.md) · *lex*
+- [What feuding Elizabethans tell us about the new age of factionalism](e8000fc1-0e57-46be-83e5-787d3945aa81.md) · *ft*
 - [The unbearable loneliness of Flávio Bolsonaro](fdca10e2-dbdf-48c7-9e8e-96987a232d7f.md) · *ft*
 - [Hizbollah confronts Lebanon’s government in the streets of Beirut](6c1f0bef-53fa-4193-9b29-06bb7b6ef760.md) · *ft*
 - [Frank Miller, comic book creator, 1957-2026](6294bf39-e508-4df8-92f6-897f0849fbcc.md) · *ft*
@@ -61,4 +64,5 @@
 - [Iran expands attacks to throttle Gulf oil exports](ed09fb88-32de-4cb7-b21b-5bcb855ac369.md) · *markets*
 - [Belgian government collapses over budget crisis](4831a656-c292-4b6c-a62f-19fd80bd7f30.md) · *ft*
 - [Trump accuses Zelenskyy of obstructing peace efforts in tense call](2c8f0854-29f2-4970-a6c3-2870a58c8722.md) · *ft*
+- [JD Vance declares end of globalism as he hones populist pitch](ef91c505-17dc-4c0a-8553-7d03a43ea5d3.md) · *ft*
 - [Canada and India sign deal to remove or lower 95% of tariffs](70e1687d-5dcb-4671-a2ed-1d74edb8ee49.md) · *ft*

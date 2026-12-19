@@ -1,9 +1,10 @@
 # 2026-12-05
 
-64 articles · [December 2026](../README.md)
+68 articles · [December 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,416](0fa312bd-378d-433d-9118-7f934ba612e9.md) · *ft*
 - [FT Crossword: Number 18,550](96203df0-232f-4423-8743-13a71e1806ad.md) · *ft*
+- [Letter: This is not the way to instil a love of reading](095dacce-60ad-472a-a52c-35c12037ddcf.md) · *ft*
 - [Letter: Industry veteran’s view of the ill-fated Odyssey cruise](160a0830-5629-43f4-8ba3-69637968b456.md) · *ft*
 - [Letter: Kalshi calls them ‘combos’, others call them sucker bets](b02963e0-2836-40d8-b971-d08064370e86.md) · *ft*
 - [Letter: Leo’s observations reach beyond the Catholic Church](32d3faab-b7a4-434f-90c4-3b74eae094c2.md) · *ft*
@@ -27,6 +28,7 @@
 - [Something in the Air — the one-hit wonder that captured the spirit of ’69](00a6fbdf-7cf0-4e20-9541-0c3ac1f819db.md) · *ft*
 - [’Tis the season to be saucy](a816e62b-ef47-4136-927f-30cc175d5462.md) · *ft*
 - [After a meteoric rise, crowds in England’s top women’s football league are falling](e64603fc-e859-48e8-bc61-95d37fa89998.md) · *ft*
+- [House & Home Festive Special](3e099807-7b10-475c-a1db-be301253f593.md) · *ft*
 - [Advent and the art of patience](692c5fc9-58a5-4cea-91c5-bedf52b501c9.md) · *ft*
 - [Digestifs and digestives: One for the road, and a biscuit for good measure](906f59ec-2b9c-4376-ba73-aa7e357ed48d.md) · *ft*
 - [UK pubs hail surge in festive bookings](fe554fff-ff54-4beb-b0ab-2d0650da6bb8.md) · *ft*
@@ -49,6 +51,7 @@
 - [‘Stab in the back’: Renault clashes with Paris over EU car parts rules](8e542f4d-81ec-4c02-9ec0-6dde82889b84.md) · *ft*
 - [What to wear to watch Pride and Prejudice?](19a3daa4-7e86-45d5-88a1-fb149bb7431a.md) · *ft*
 - [Airtel Money shows London still has emerging-market pull](ecee1909-457b-4fa8-88f4-920d87873f3f.md) · *markets*
+- [Re-industrialising Britain means quantum not ‘nostalgia’, says Reynolds](a7e56085-8e78-461b-89e6-eade8a3d022c.md) · *ft*
 - [The season of misrule — a festive food & drink special](9de970cc-73f2-4099-a7f2-aad482a67d64.md) · *ft*
 - [How long can investors continue to buy the dip?](44e59c50-8197-49a9-a835-f048f0e5b0a5.md) · *markets*
 - [Global Majority review — queasy new drama questions state of global politics](ba531c1b-e765-4f01-aedd-ccd524cb75a6.md) · *ft*
@@ -65,4 +68,5 @@
 - [Eric Trump joins New York hedge fund targeting ‘special situations’](015dc78a-f867-441e-8059-1148447c826e.md) · *ft*
 - [OpenAI and Anthropic accelerate plans to overhaul encryption systems](f98a5a08-f757-44ad-935b-27ea0b0a43ac.md) · *technology*
 - [Mercedes workers agree longer hours to avoid closure of German plants](3472604a-9cec-4ad8-88f4-2fc7cb02e45a.md) · *ft*
+- [US military executes Fort Hood murderer by firing squad](fe164c14-9148-4130-9ea6-9719554296f6.md) · *ft*
 - [Apollo settles lawsuit over alleged sweetheart tax deal for founders](39e3b81f-9a41-4e77-b1cf-cc75ca863a0a.md) · *markets*

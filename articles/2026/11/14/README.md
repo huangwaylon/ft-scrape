@@ -1,6 +1,6 @@
 # 2026-11-14
 
-71 articles · [November 2026](../README.md)
+72 articles · [November 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,413](14c47ad7-9578-453c-9b97-567c92fa5f11.md) · *ft*
 - [FT Crossword: Number 18,532](fc544906-39e7-4aec-82d6-3d5757040bfa.md) · *ft*
@@ -54,6 +54,7 @@
 - [Treat prediction markets like futures trading](b5bdf7c5-242b-4078-b3fd-a86b488d5a3a.md) · *markets*
 - [The Nvidia board’s artificial independence](e141a5ea-5aa4-491b-88a4-369cfc67693a.md) · *alphaville*
 - [A Vinted ban would sell young entrepreneurs short](1ce0667f-1ff9-4d82-bf85-5d112f77310a.md) · *ft*
+- [Record polar vortex breakdown raises cold weather risk](576640c4-8d35-4504-b1a5-f01c0ca1f5bc.md) · *ft*
 - [Transcript: Martin Wolf on the US midterms — Trump loses. European populism lives on.](09a33abd-3500-4c3e-b343-56325e934a42.md) · *martin-wolf*
 - [Hedge fund woes expose the dangers of hot money once again](7c60b026-23ff-4b50-8a2b-7e9614ef7970.md) · *markets*
 - [Germany suffers setback in joining fighter jet project](3ba2bcd1-b80c-48a2-91c7-35f25366f8aa.md) · *ft*

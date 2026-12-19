@@ -1,6 +1,6 @@
 # 2026-12-08
 
-100 articles · [December 2026](../README.md)
+106 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,552](62d8316b-021e-4080-8f68-15ff62bd8917.md) · *ft*
 - [Embryo research limit should be extended to 30 days, says UK bioethics body](49e2d81c-a324-47c6-9d10-ab733a393986.md) · *ft*
@@ -26,6 +26,7 @@
 - [Lawyers rewrite the rules for widening private assets sales in US](8d9ef2b6-4679-42f3-952a-d75e067d95d2.md) · *markets*
 - [Investment-grade inflation](d01b989c-c6d6-4597-bb6e-4486629576e7.md) · *markets*
 - [Intrapreneurs: thinkers who turn ideas into action](c491599c-bdc6-4607-9291-649d770ca268.md) · *ft*
+- [Instead of a ‘sick bed’, I wanted to create a ‘get-well bed’](1fd11d9a-05a0-4620-a746-07fb97bca275.md) · *ft*
 - [After a brutal year, US law firm leaders outline top priorities](ec648ec7-d161-4121-be9e-2dd26447ffd8.md) · *ft*
 - [North America Innovative Lawyers Awards 2026: the winners](0a9fa810-0730-4018-927c-c833ceea26b5.md) · *ft*
 - [In-house teams: case studies](b6ef9f1b-1162-4a7c-8a30-33bff71455c7.md) · *technology*
@@ -36,6 +37,7 @@
 - [South Korea holds opportunities beyond the chipmakers](18bce808-d523-49ae-b7dc-40620d504590.md) · *equities*
 - [Chinese smugglers reroute AI chips through Europe](e743600e-c23c-4e10-960b-421d689f8fa0.md) · *technology*
 - [Spain’s next PM to inherit slowing economy and mountain of debt](4cdc9af6-df12-417f-abdc-12ebc7529382.md) · *ft*
+- [John Studzinski: what my bonsai have taught me](fa74c3b5-c772-4a8d-bdd2-1dc7dfef4e9f.md) · *ft*
 - [US in talks with Glencore and First Quantum to build copper smelter](680e627d-7e14-4960-bbdc-e72efbb04d8b.md) · *markets*
 - [‘It’s an act of resistance to watch this movie’: the 54-year making of Once Upon a Time in Harlem](50a25520-150b-4457-b1f2-7af58f8aa1f0.md) · *ft*
 - [Cinven explores stake sale to bolster planned fundraising](115887a4-a1e3-4c51-85ec-00bd0d1b150a.md) · *markets*
@@ -51,14 +53,17 @@
 - [M&S to boost non-executive pay to help directors buy more shares](9076931b-263b-48d6-9778-e56b5c2f59a9.md) · *markets*
 - [Australia arrests man over alleged spying for China](a13fc887-7967-4f2e-811c-d799fdd78d6e.md) · *ft*
 - [FTAV’s further reading](be4f4c78-1991-4c28-9b67-b8c09df1d9f1.md) · *alphaville*
+- [US, Ukraine and Europe ‘aligned’ on Russia talks, claims Rutte](aec0055d-9123-4885-a4b0-45ffb0521e34.md) · *ft*
 - [Gold, the anti-robot trade?](6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd.md) · *unhedged*
 - [New York Times sues SpaceX over alleged Grok copyright breaches](c31f2ba0-5393-438f-9da2-4ce188b22548.md) · *technology*
 - [Chinese premier to visit UK as Burnham seeks to rebuild ties](fae95acd-2764-4342-b5bb-32ee9afa26ea.md) · *ft*
 - [US stock rebound fizzles as Nvidia falls further](50dc4c18-37f0-4edd-8f92-aa1c8bceb2be.md) · *markets*
+- [Andrew Griffith’s overture to City aims to unite a coalition around economics](6d27e449-0c6c-4a82-afbe-b588e50619bf.md) · *ft*
 - [Bank of Korea head defends raising rates in face of AI boom](2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f.md) · *martin-wolf*
 - [EU countries set to scrap new carbon charges on flights](61379ecf-4eb8-4dd2-9ee3-a83794215978.md) · *ft*
 - [Pay growth supports Bank of Japan’s quarterly tightening schedule](909a9889-d61d-4c30-9fb2-4166d5eea83a.md) · *ft*
 - [Alphaville LLC releases its 2027 Outlook](f27f4db9-2e28-4cd5-ac78-ee364b0d7e69.md) · *markets*
+- [Audi clashes with workers over plan to cut 12,500 jobs](9a8bdfaf-c81c-4391-8c8f-f61e394fbd02.md) · *ft*
 - [Letter bombs fuel fears over dissident Irish republicans](6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17.md) · *ft*
 - [Trafigura to hand $8bn to traders as profits hit record](5dc73712-926c-4341-819f-7ddb9e545711.md) · *ft*
 - [A toast to ratafia, Champagne’s lesser-known liqueur](1920e305-cced-4761-9112-0ce777208fb8.md) · *ft*
@@ -68,6 +73,7 @@
 - [US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says](63d8a610-73f7-4934-b3be-3595be68b04b.md) · *technology*
 - [Alone with a Book by Tessa Hadley — a personal temple to literacy and literature](1eb0a542-d1ba-4c1b-bc13-20a7451df668.md) · *ft*
 - [The new trend in tablescaping? Make it towering](82fde697-4a73-4d0f-a301-0d255fcd8488.md) · *ft*
+- [Why get in a car if you’re not racing?](c78ba164-aeba-4c6c-8333-24bb7d1cbf60.md) · *ft*
 - [Singapore still ‘lukewarm’ on financing commodity trading after scandals](1de27eed-6335-4d67-b388-5a53fda9e10b.md) · *markets*
 - [How is AI reshaping the economy?](b94ea143-6b80-43e5-97ba-781d57683f9d.md) · *technology*
 - [Rubio and Vance’s futile battle to succeed Trump](6b35d157-2a75-4bb1-86e8-e770089f04b0.md) · *ft*
