@@ -1,11 +1,15 @@
 # 2026-11-17
 
-92 articles · [November 2026](../README.md)
+106 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,534](fe64e5a9-ee42-43c2-b66f-cfe9313fb23e.md) · *ft*
 - [Ukraine claims its Starlink access has been restricted, again](494cf6a0-fb51-498a-bcf4-9389b58d063c.md) · *ft*
 - [Correction: Sir Gwyn Jenkins, Britain’s First Sea Lord](e1c496f3-dd30-4f1b-b3c7-30be57d3406d.md) · *ft*
+- [Letter: Labour can’t be surprised if companies are selling up](eb23144a-215a-46cd-b14d-67c9afad8faf.md) · *ft*
+- [Letter: Credit insurers may be wary of data centre risk](c639584e-16a2-49d9-bb9b-74105fa88c8b.md) · *ft*
 - [Letter: Midterms finally undercut Israel’s clout with Congress](e31d0744-3740-42ad-8615-fe2b0a99855f.md) · *ft*
+- [India mulls lifting capital gains tax for foreign investors](32fbce84-6361-4e60-851a-e0cdac9a5ae7.md) · *martin-wolf*
+- [Letter: How consumer rights and business efficiency go hand in hand](f076e8f1-cf94-473f-ac85-66dbaa3220c9.md) · *ft*
 - [US tech stocks slide ahead of Nvidia results](4a3b9892-67c6-4177-8503-80c0a5eb3b60.md) · *markets*
 - [Rothschild & Co anchors Italy at heart of European growth plan](f214db12-7c8a-4d54-8582-b57289513c29.md) · *markets*
 - [The ‘Trojan horse’ at the heart of Gaza documentary American Doctor](444355a3-e40a-433a-a14e-8b88dcbad92e.md) · *ft*
@@ -29,6 +33,8 @@
 - [‘There was a lot of gaslighting’: why America’s podcast stars ditched Donald Trump](676d1291-3007-4a32-9332-abf803d0f581.md) · *ft*
 - [We should be able to look at mummies guilt-free](374af1ea-857f-4f00-bd50-38653c84db04.md) · *ft*
 - [The AI sell-off makes sense. Staying bearish may not](d94f5378-ae95-4bfd-ac01-3a65b387d4cf.md) · *technology*
+- [Israeli opposition succeeds in electing a new parliamentary Speaker](71ee2ad4-cc7d-4618-9df8-e58aa3c79b81.md) · *ft*
+- [Finland urges European leaders to talk to Putin directly](671d7a7d-c06f-4947-a0ac-72c41e262cca.md) · *ft*
 - [Jay-Z backed music rights firm raises nearly $700mn to expand portfolio](3b51a260-2e6c-452e-a109-ea7c1fe85b3a.md) · *markets*
 - [Do we really want to make our work machine-readable?](9df59321-a7a0-4ed7-b02f-60cfc5fdcb2e.md) · *technology*
 - [‘Nobody got back to me’: on the frontline of the UK’s youth jobs crisis](83968c32-1002-407f-b5d5-fcd46f5fcf94.md) · *ft*
@@ -47,8 +53,10 @@
 - [FTAV’s further reading](6f2ccfcd-2711-4ec2-9ac9-0998f858411a.md) · *alphaville*
 - [Making the US dollar great again](2c8ebea3-f202-44b6-8319-e7a466c51981.md) · *unhedged*
 - [Japan proposes ‘Asian IEA’ to manage oil stockpiles](208b3dff-5d7a-4250-989a-821fb70fb896.md) · *markets*
+- [UK jobs market stalled ahead of October Budget](8f2b2b32-2b63-4651-8cbf-f79007f4f5ea.md) · *ft*
 - [Mongolia’s president to resign over railway corruption allegations](fd2a340a-4d80-46b2-8e17-614bad6f8625.md) · *ft*
 - [Mixed UK labour market in latest data](c8d1c636-3b6e-425e-89a5-e46f9471d6b3.md) · *ft*
+- [Ukraine destroys section of Crimea bridge in fierce exchange](eb8031c0-a96a-4408-b762-b92ff0402f82.md) · *ft*
 - [Berlin picks ECB board nominee, paving way for Spanish presidency](10fd3d24-04b1-40a2-93d3-8b64023cc869.md) · *ft*
 - [Satellite group Iceye launches €2bn bid for Italian rocket maker Avio](9fed851a-d75f-4f7e-8afa-700f3786391d.md) · *ft*
 - [Alan Milburn is selling welfare reform with an old New Labour trick](c3d0ca80-b3a3-4404-9c91-87b2fdee3d83.md) · *ft*
@@ -63,11 +71,16 @@
 - [An argument for AI eyewear](012214bb-385b-45c1-aaee-bcaf5500746d.md) · *technology*
 - [Turkey seizes last pro-opposition TV station](76240e8b-179f-434b-8d64-3a4b2659e470.md) · *ft*
 - [UK imposes sanctions on companies building West Bank settlements](e4c46beb-b0bc-4d4b-afab-5682eddc8ed0.md) · *ft*
+- [The Milburn review into young people and work: the key points](3d1308a7-e10b-462a-aaca-5378d79d14f5.md) · *ft*
 - [Disney turns to job cuts in latest cost blitz](68aac78a-baee-4123-9c65-7b6e631a02ac.md) · *ft*
+- [Best books of 2026: Literary non-fiction and Poetry](46f8f820-212e-4710-a1cb-731776a94cc9.md) · *martin-wolf*
 - [ExxonMobil’s Guyana oil boom sparks a return to frontier drilling](ea9051c2-cc56-46d5-b254-b13b484bc28a.md) · *markets*
+- [Trump influence feared in bankruptcy investigations](ed1b0afe-c22e-43c6-b708-0eb7c55f067c.md) · *ft*
 - [AI grapples with the return of the ‘Antichrist’](551f078e-4cd5-4302-8143-96b8ed5c9eeb.md) · *technology*
 - [TG Jones put up for sale by private equity firm after less than 18 months](2bd39e07-effd-4582-9760-573c0df841a9.md) · *markets*
+- [How to guide interest rate expectations when the outlook is misty](c53ae58c-64b9-4d90-8a0b-d338e80f4614.md) · *ft*
 - [10 awesome advent calendars](34a14147-50cc-404c-b00d-954e8ea8923f.md) · *ft*
+- [US strikes Qeshm Island after Iran targets American base in Bahrain](e79991c9-3f45-461a-9e3a-9c9f15ec029a.md) · *ft*
 - [US dollar rally erases ‘liberation day’ losses as rate expectations rise](b8215e9c-bed2-49e8-a36f-6d7aca599bba.md) · *markets*
 - [Burnham pledges sweeping overhaul of welfare for young Britons](05aee3d8-9231-425a-b6d7-1849fcb99cad.md) · *ft*
 - [Bracken Prize for Young Authors 2026: the finalists](bd6b318c-ca23-4d5e-9b2d-5cf82284b163.md) · *markets*
@@ -81,6 +94,7 @@
 - [Nvidia’s crisis creates an opportunity for newbie chipmakers](af2519b0-d0de-409b-b2eb-3c6f2ff3caf1.md) · *lex*
 - [Jensen Huang says he is prepared to return as Nvidia CEO](e265542c-25d9-4a82-8cb7-e4a4b641cdda.md) · *technology*
 - [Chinese defence minister makes surprise visit to Italy](1e114e7d-59b4-4642-b720-c3e706d9a5c1.md) · *ft*
+- [TPG nears take-private deal for payments group Bill Holdings](629eb12c-f200-486d-8c63-32e2ebf3d97e.md) · *ft*
 - [The Metropolitan Opera’s new Jenůfa is a musical and dramatic feast](4da9deb8-5cb4-468d-b0ef-9d7a4a2bd89a.md) · *ft*
 - [Nvidia stopped disclosing Singapore sales as revenues hit $104bn](dbde7a30-548c-4f9d-a4be-7898a0c24dcf.md) · *technology*
 - [A new deal for Britain’s young people](edb10f04-3c15-4d86-ae3d-b70ca57d36df.md) · *ft-view*

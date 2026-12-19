@@ -1,6 +1,6 @@
 # 2026-10-15
 
-116 articles · [October 2026](../README.md)
+121 articles · [October 2026](../README.md)
 
 - [Kimberly Guilfoyle pushed out of Greek embassy job for misconduct](868dd3a7-2cfe-46ca-8565-1fad408df471.md) · *ft*
 - [Correction: Apollo investment](92fc8b08-5339-4c93-8c2f-fb350d6a31fe.md) · *ft*
@@ -20,7 +20,9 @@
 - [Healf rides youth health kick to top UK’s fastest-growing companies list](42755069-1980-43d2-9c6b-0c54ebcf50d6.md) · *ft*
 - [Fried chicken bucks UK fast-food trend](6b4a90a3-d5da-43ad-b213-8ff9879c5943.md) · *ft*
 - [Antiques dealer Agathe Derieux: ‘The spirit of Yveline’s apartment remains’](6d8bfe99-3e02-4165-a553-b788ed09605f.md) · *ft*
+- [Are your clothing labels lying to you?](614b6397-8f5a-4988-b0a3-05bbc4ebcc7b.md) · *ft*
 - [Growth companies chase grey pound](5f998eb7-78e4-4d3c-9a3b-2306b9908ec7.md) · *ft*
+- [UK’s resilient entrepreneurs prove growth is possible in the gloom](ca22fe02-c720-4162-8e84-2c3ebe956ed7.md) · *ft*
 - [Private credit funds target English football clubs with player-backed loans](122eb13c-54a6-4fb5-8bb1-b0755a053502.md) · *ft*
 - [The gangs, the guns and the battle for Brazil](ae352ce0-06cf-4493-97e6-2881271b344f.md) · *ft*
 - [Mouseman oak furniture still makes collectors squeak](67b5b19c-727a-4680-85d9-0a0726af1993.md) · *ft*
@@ -74,6 +76,7 @@
 - [EU leaders to urge Zelenskyy to rein in criticism of Trump](fb2110b4-50d2-4ff9-9886-f7b42c5b4579.md) · *ft*
 - [Saudi events delayed after Houthi attacks](0be97035-3854-4b6c-8191-98f486862b02.md) · *ft*
 - [American Hagwon — lessons in the immigrant experience](56eab80b-2d63-4651-9938-52fe22cf0abd.md) · *ft*
+- [Six must-see shows in Paris this autumn](659f0ebb-4092-4113-a686-2ae565d3f817.md) · *ft*
 - [Second activist pushes for sale of UK self-storage company Big Yellow](0d33f7c8-91e6-4a65-bf13-6447de9d2097.md) · *markets*
 - [Why clean energy hasn’t yet lowered your power bill](32b52320-0d9d-4757-9794-6ef09b6800a5.md) · *ft*
 - [Northern Ireland politician sentenced to 15 years in jail for child sex crimes](b320379a-dfa1-43d5-b21c-5a4b12e3e0d5.md) · *ft*
@@ -94,6 +97,7 @@
 - [Thames Water’s senior creditors near deal with rivals to avoid court challenge](cbfd494d-cc11-4162-8618-77cc2caa806b.md) · *ft*
 - [Anglo American chief says tech giants show ‘deep interest’ in mining stakes](15d18ed4-543d-4004-ae38-f429a118daab.md) · *markets*
 - [Monte dei Paschi should try the ‘just say maybe’ bid defence](33aca8da-f22c-41e5-8255-289ae7d58ee7.md) · *lex*
+- [Donald Trump cancels Pete Hegseth’s plan to livestream execution after backlash](064f7a19-c495-4ba0-a5e5-a6c4bb764ddb.md) · *ft*
 - [Case 137 film review — timely tale of Paris riots and police brutality](2089b3c0-00f6-4777-a6d8-592dfb432999.md) · *ft*
 - [Tenzing film review — a famed mountaineer finally gets his cinematic due](1eeb9cf3-5260-44c8-a058-15e366a50550.md) · *ft*
 - [NAZA film review — Israeli accounts of assault on Gaza make brutally hard viewing](f624d88b-2fca-44ca-a2e2-242430cfa207.md) · *ft*
@@ -110,6 +114,7 @@
 - [Harvard’s endowment returns surge on back of AI and SpaceX investments](50c694da-c485-4176-853b-daf643eabb5c.md) · *markets*
 - [Commercial goods blocked from entry into Gaza](f60aaf56-a712-43a4-971d-6f1c8815bafa.md) · *ft*
 - [Anthropic grants non-profit METR ‘employee-like’ access to monitor AI risks](a3a389d2-7796-4f40-98d3-8986f26f6513.md) · *technology*
+- [Fifa president Gianni Infantino apologises for failed investment plan](9f269231-7c1a-4cb0-a4d3-0603f6cd73b6.md) · *ft*
 - [The AI boom stumbles](dd74f024-4eeb-44e3-9f62-5338ba7a863c.md) · *markets*
 - [Meta and Apple team up on AI model tailored for Mac computers](3568dbda-ac85-45b3-815a-3a8ec853a78d.md) · *technology*
 - [Inside India’s electoral overhaul that removed 130mn voters](a26ba5dd-e298-469f-8779-a40041addd47.md) · *ft*

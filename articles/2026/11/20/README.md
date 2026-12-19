@@ -1,6 +1,6 @@
 # 2026-11-20
 
-191 articles · [November 2026](../README.md)
+209 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,537](cdd17fab-4b19-45ed-9136-dc29c1f23646.md) · *ft*
 - [British investors put ‘a quarter’ of their assets in UK stocks](ad00213f-865e-4eb6-9a52-e054f5c6a46a.md) · *ft*
@@ -15,8 +15,11 @@
 - [Letter: Survey-derived stories should make us wary](5472e176-0c25-4f1e-a9fd-7dd39b6ed9a1.md) · *ft*
 - [Letter: Food for thought](ef371756-e6fb-492e-8a1a-4d2a417a3c42.md) · *ft*
 - [Letter: Case for rejoining the EU is strategic, not economic](d99845d0-140d-442c-bc34-0324714fabcd.md) · *ft*
+- [Letter: How cyber won its place on board agendas](b9d74084-0f16-4d41-ab24-aff5b464eff6.md) · *ft*
 - [A thaw in India’s ties with Pakistan?](c27362fd-e138-4b32-8875-1e52ce4a4e05.md) · *ft*
+- [Transcript: Anthropic’s rocketing IPO](e913c7ce-3f68-4f91-8a71-ec6b8f88b38e.md) · *ft*
 - [Anthropic shares slide as tech stocks tumble](c7ad2e0c-efd1-40c2-a5a8-819ced8acf5b.md) · *markets*
+- [Transcript: The Xi, Trump, Putin meeting and the dawn of a post-western world](ceea65f3-44ce-4504-a64b-d3ac882ca5d2.md) · *ft*
 - [Anthropic’s splashy public market debut](01eec320-3e2d-4887-8774-04803702b8d6.md) · *ft*
 - [China prepares to restart US private equity investments after pullback](73e7d386-c5d1-4422-8abb-adbfaf92aa0d.md) · *markets*
 - [Silver linings to summer drought and autumn rain](a4c08444-a53f-4460-a715-1f17f97c066f.md) · *ft*
@@ -35,6 +38,7 @@
 - [Rejoining the EU would boost UK economy twice as much as Swiss-style deal](22c052bf-a9dc-49f3-a18b-02b5dc490635.md) · *ft*
 - [The dangers of Nvidia’s role as AI’s quasi-central bank](c1f1c0d2-466e-46b9-b346-5ce4677c55ea.md) · *gillian-tett*
 - [Worldline bolstered cash flow through delayed payments and early receipts](81d9e216-c04f-43f2-a221-d1da2a53ee50.md) · *markets*
+- [Why Britons can feel smugger than the French](b9b16f2f-f88e-454e-aa85-c131256310fe.md) · *ft*
 - [The rift between the US and EU on banks is widening](cf6e81b6-e3aa-4475-8d5b-04eb8809d5ce.md) · *markets*
 - [Second review set to contradict Milburn’s benefit plans](b6af48fd-6074-46a6-8be4-fb0b9d05189b.md) · *ft*
 - [Legendary Love — a languid album from Prince protégée Snoh Aalegra](7e694f5c-0179-4d55-a718-b3642ac4cb2c.md) · *ft*
@@ -60,6 +64,7 @@
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](17485387-914b-46ec-8484-7fd6137bb3b5.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](2c19b410-19a5-4581-9343-37c4194c4e8d.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](38f47a05-ab1a-4f42-870e-d0b5f7536b6c.md) · *ft*
+- [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](415b48ec-d3c4-4c6d-b1c2-fcbb81dc4eb1.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](493737ed-2d1c-4a23-94c8-f6a98f105c49.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](514c2951-995b-44d2-8a03-b188c5a2805c.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](515cf9a8-eab6-42ad-83c3-8391e87b4594.md) · *ft*
@@ -68,8 +73,11 @@
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](60bfc844-0544-49b9-ae6d-bf1164630e87.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](61d91fdc-e4ff-486c-a9dc-80f771041e88.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](6c862496-e596-4895-9bbe-bc1ceda0f636.md) · *ft*
+- [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](72a3cee4-f3c9-44c0-a68c-6762e19c7665.md) · *ft*
+- [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](7c7c39fd-2a6b-46e5-8a37-31197f425ab2.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](81621efd-5957-4d88-baef-f62b6baec518.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](83e55495-df2a-4ff4-87e2-935876a9a286.md) · *ft*
+- [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](8515b514-2067-43eb-a7f5-b5aa20ec4cc3.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](852374d2-bfea-424c-ba19-a875d82cb934.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](8b81b24f-81c0-4f06-9ff8-997c6de0b4e9.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](91dcc283-41bb-4d84-a19b-23d188ea47d0.md) · *ft*
@@ -90,9 +98,11 @@
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](da9fb3a2-292a-48d6-a024-af744221674d.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](e282a258-ab7a-49d9-95ce-188a995bedf9.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](e5027c4a-de2b-4f2f-b470-267ba0674637.md) · *ft*
+- [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](e9706700-b8cd-44a9-af30-2750b86b47a3.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](eb229dc8-5f33-4cb4-b117-2bdf8335c601.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](eb2e710c-78d7-4ff1-90d8-9d6d01f2d44d.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](ecc95158-3aca-4452-8728-638f7125eb28.md) · *ft*
+- [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](f05acf1c-1dce-46b8-a826-0495fb09c674.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](f4eb3521-59b8-4c0d-b3dd-49e355974fe1.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](f53e030c-83ba-41b8-9ed0-c4ad6cf83a9a.md) · *ft*
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](fe35465a-6a5e-4fc7-8d0f-adae07223329.md) · *ft*
@@ -100,6 +110,7 @@
 - [UK-EU summit as it happened: UK and EU agree Brexit ‘reset’ but delivery rests on tuition fees](ffd7b5c8-a863-40de-9ea9-27699ae5f256.md) · *ft*
 - [UK retail sales jump as consumers stock up on emergency supplies](1e7855e5-fe9c-4e9c-ba8d-68c70159a1f1.md) · *ft*
 - [White House replaces top cyber security official](6333f2e6-98da-4491-bd2e-30237d7bfbf5.md) · *technology*
+- [Federica Formilli Fendi’s Roman home is triple the fun](ef9b45d6-2348-44ce-bafe-0f1d5d5e0498.md) · *ft*
 - [James Cleverly’s strong London mayoral bid has two vulnerabilities](7a429636-d0d0-4d35-92da-3281428e8b7e.md) · *ft*
 - [Bangladesh rocked by unrest as Sheikh Hasina vows return from exile](9a10499c-1638-4eba-92c4-a21254815b03.md) · *ft*
 - [Babe, a new gilet just dropped](3556ef23-2df0-4546-89a3-be0323cd32e4.md) · *alphaville*
@@ -111,6 +122,7 @@
 - [FTAV’s Friday chart quiz](a882d3a4-1930-45f9-8f73-d25c71790843.md) · *alphaville*
 - [General strike hits Italy as anger at Meloni grows](ced898eb-d752-414e-aeba-c85ce9717677.md) · *ft*
 - [Anthropic market cap in line with Alphaville’s guess](67938df3-a9ce-4eb8-9299-af0ab80db87b.md) · *alphaville*
+- [FT Weekend Quiz solutions](f5d4624d-a0d5-4fc3-b9b7-54bc7ead6634.md) · *ft*
 - [FT Weekend Quiz: Peace of Utrecht, NFL cheerleaders and Pony Express](1107b2c9-b320-432e-9c02-cd2f38ccaea3.md) · *ft*
 - [Carbon removal rises up climate agenda as 1.5C ‘overshoot’ looms](9cb11330-d7b0-43e8-a43e-8b7eb983b9bb.md) · *markets*
 - [Zero-waste housebuilding is shifting gears. Is the pace fast enough?](87c35346-c47f-4684-a15b-f26ae4057f86.md) · *ft*
@@ -119,6 +131,7 @@
 - [Inside Anthropic’s historic IPO](149d497e-0567-4467-bcfb-269b8b8eb157.md) · *markets*
 - [Andy Burnham’s EU deal in brief](be7924c4-8e29-4630-82f3-f94001765d37.md) · *ft*
 - [Brookfield revives talks over £450mn sale of London’s Citypoint tower](3b6e5e8d-c7d1-4093-9187-45e37a2d3af4.md) · *ft*
+- [Is Trump stuck with Iran forever?](2fd462dc-a8fe-412e-a05f-226f9d7a0028.md) · *ft*
 - [Maga dealmaking threatens US-brokered peace in the Balkans](bc10dd9a-229f-440b-821e-465864447742.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](0397606b-82e2-4c79-bfa9-8cbabd565299.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](07d42102-a525-4923-87b3-39d8f616354b.md) · *ft*
@@ -143,6 +156,7 @@
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](793e4579-ff26-4af3-a454-be3f77142677.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](7bf12fae-238e-4169-977e-128a0c6cc3e2.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](7d509944-5323-42f8-8400-03a5c494f920.md) · *ft*
+- [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](7f2ae816-6c32-472b-8122-3dfe44b7b8a5.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](7f4ddade-d26e-4575-b86a-fc824b66a985.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](85be5790-d3a7-477d-8cf2-6544eccb596b.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](9238d210-83ea-4bab-a4fd-2060023ee22f.md) · *ft*
@@ -153,6 +167,8 @@
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](a8e50277-2fdc-4a93-aca1-750f4e79820f.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](b9f2af96-6bfe-47a6-b6b4-516f890d5fb6.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](bf58def0-5a53-48a1-8f68-70f4f7ce1bb0.md) · *ft*
+- [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](c1186763-1987-4988-97cd-e70d41d54570.md) · *ft*
+- [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](c1859c2c-48ae-4e86-8369-95ddab806815.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](c1aa6743-6b3d-46a0-8b88-4e82854475ae.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](c31ef759-df89-4c31-8819-034a2137294b.md) · *ft*
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](c7a60211-4002-49fd-88fc-f73be26e8020.md) · *ft*
@@ -174,6 +190,7 @@
 - [The UK takes a step back towards the EU](ceb1b3fd-f113-4ff7-93ac-aecbf7ebca90.md) · *ft*
 - [JPMorgan’s Dimon vows to claw back ‘unfair’ UK bank tax](4dd143d0-0b10-4bb8-ac15-e04702fa8b9a.md) · *ft*
 - [UK universities relieved as EU tuition fees decision delayed until next year](77cb4ec6-4f03-4328-b566-0f1fd74b81ae.md) · *ft*
+- [Putin was the real winner at the trilateral summit](8f24b313-1b9a-401d-88e6-089aedc72519.md) · *ft*
 - [Grand Transitory Assumptions](b81ae370-254c-48a7-8a19-8cce53e4e2bb.md) · *ft*
 - [Fossil fuel fightback drives COP31 climate talks into overtime](fb459525-6978-40f3-a079-4e59047858bd.md) · *ft*
 - [Stockpickers: Sirius Real Estate, Gear4Music, Trifast](eb859639-46ce-4399-adb0-dd0b442ca151.md) · *ft*
@@ -188,6 +205,7 @@
 - [Burnham's Brexit reset](76543b3f-b669-42c8-9518-d67c967c6d5c.md) · *ft*
 - [US High School Economics class: Japan’s economy contracts for the first time in a year](318fe03f-2a82-4777-8270-f57cd3ab35ce.md) · *ft*
 - [Donald Trump threatens ‘tremendous’ tax on data centres built outside US](ae564e09-eb0d-42c6-b61f-50a4e61d0240.md) · *technology*
+- [Trump considering new Iran strikes as US military warns of strain on forces](2daf570c-189a-4362-a128-828c520b902e.md) · *ft*
 - [Grand Theft Auto VI smashes records with $3.8bn in sales](6648bce8-41fc-4542-8f24-ab37f8acd5d7.md) · *technology*
 - [Transcript: Burnham’s Brexit reset](f94736b9-11d4-49b6-83a1-f32bd6295546.md) · *ft*
 - [US tech stocks plunge into bear market in worst week since Covid-19 crisis](9f3c6ed6-c08f-4710-9683-ee2f5eb25841.md) · *markets*

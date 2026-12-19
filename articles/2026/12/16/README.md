@@ -1,6 +1,6 @@
 # 2026-12-16
 
-105 articles · [December 2026](../README.md)
+107 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,559](c6ba7e47-57d3-4f9a-a469-f4b71b145b2d.md) · *ft*
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
@@ -8,6 +8,7 @@
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
 - [Letter: Man behind the camera](8068327d-12a8-4452-9924-a209f5d7de17.md) · *ft*
 - [Letter: Europe is fortunate to have such central bankers](64df5b5d-683d-4231-af9c-b42d74d4b8da.md) · *ft*
+- [Letter: Perils of planning ahead](50c564df-6c90-4708-8f43-160900d27790.md) · *ft*
 - [Letter: Corporate responsibility loses its champions](9b9dfad1-b984-4de6-976e-6ca22926ade3.md) · *ft*
 - [Letter: Cut the costs of giving young people a start](280eb917-4189-4917-a89b-02eb20e76f65.md) · *ft*
 - [Letter: Spain’s right faces an economic dilemma](47410041-13ee-4782-b305-295ec2d438f5.md) · *ft*
@@ -40,6 +41,7 @@
 - [Official account of UK’s fake C4 purchases omitted multiple deals](51d71a69-5e61-41bc-ad43-6080f8c03eb6.md) · *world*
 - [Transcript: Trump and Xi buddy up at the G20](eed97b94-b0c5-4792-9e73-81df858db77a.md) · *ft*
 - [UK regulator apologises after scrapping car finance redress scheme](00cd2b9f-fe96-44cc-b71d-94fd2b794ed1.md) · *world*
+- [Transcript: 2026 — AI’s year of chaos?](5e075e2f-5482-4b61-a91c-602ee98a8722.md) · *ft*
 - [UK fintech survivors show the value of hard-won self-knowledge](3cfc59a2-83e5-4160-836f-aa9e9e0d2c22.md) · *companies*
 - [Andy Burnham searches for consensus on UK’s G20 plan for AI guardrails](ffb0c5e9-2dfe-4133-81ca-129d35a39e66.md) · *world*
 - [Far-right German regional premier moves to dismantle public broadcasters](03b48fc7-873f-4b03-886c-a5555da04d9c.md) · *world*

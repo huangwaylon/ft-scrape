@@ -1,6 +1,6 @@
 # 2026-10-12
 
-87 articles · [October 2026](../README.md)
+93 articles · [October 2026](../README.md)
 
 - [Correction: Big Read charts](4c89088c-69db-4537-a9b2-769a0086264b.md) · *ft*
 - [Letter: A Trump whaling age adage](b2383aef-df66-4eb3-b46a-baf47770e31e.md) · *ft*
@@ -24,6 +24,7 @@
 - [Charles de Gaulle airport owner linked to services for sanctioned airline](5f0e16b5-15ba-4496-a4c1-15bc0287f7f1.md) · *ft*
 - [What should a car smell like?](5506b014-37cf-450a-ac03-6c13971aa0cb.md) · *ft*
 - [Toshikazu Kawaguchi on the romantic appeal of Japan’s coffee shops](99bca208-799a-4903-a2fd-b1b2a3453893.md) · *ft*
+- [There is a smarter way to tax the rich](e6c9d380-7108-405a-8393-5240771809fe.md) · *ft*
 - [The uneasy spectacle of the catwalk fall](06f29e9c-bd34-4d6d-990e-f85e8bb0c8fa.md) · *ft*
 - [‘Worrying omens’ stalk global economy despite resilient growth](e0457dd5-8e75-4803-8ce8-6651157d2229.md) · *markets*
 - [A classic English school story and a memoir by BoJack’s cartoonist — the best new graphic novels](9ff2f4cf-9956-449b-aebf-ce8cd86d7ae6.md) · *ft*
@@ -31,6 +32,7 @@
 - [Wall Street’s record-breaking trading streak set to cool](50bb9758-abf7-43a4-bd8b-0c1e5895b4c2.md) · *ft*
 - [AI regulation must mimic Industrial Revolution laws, UK minister says](ba28b7cd-293e-4eee-a073-ad81aaefced3.md) · *technology*
 - [Heathrow needs Burnham green light for runway by end of year, warns boss](b0acd823-ca55-481c-93de-0e292a401b37.md) · *ft*
+- [Trump battles to save the Senate](62bab2c8-d4e2-4ec2-a911-80439f61f238.md) · *ft*
 - [Transcript: Houthis attack Riyadh airport](6875cf31-bcf8-4937-a0b9-bf62e1f5d87a.md) · *ft*
 - [Oil prices rise as Trump’s ‘energy ceasefire’ frays](a663781e-2709-41f2-99df-4fb5a6162e6b.md) · *markets*
 - [Wall Street’s great money spinner](d3a342a9-0b64-4dd3-8f12-54c6750509de.md) · *markets*
@@ -45,8 +47,11 @@
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](059778fb-821f-4fe0-969b-b5b80f1cd7da.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](26572d5c-4f9d-4878-8e21-00854e007b4d.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](5982be44-04cf-4add-98d8-a2938052d917.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](62f4d58d-67fa-491e-9e6c-9b3e5609de75.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](93bb43d3-9ce3-4264-9d19-c7ea6a09828d.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](ac705543-9526-46a5-9f31-ea3847807cd0.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](afc4b097-8885-4842-a9b1-64e2ee10c707.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](b7b19838-f9e9-455e-9136-f2e334d75da2.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](e0e05944-428f-444b-81d1-fd9d6d74d6e7.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](e6d9d3f2-82dd-48bf-ae59-9c169317e60c.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](f2225e44-8a2c-414a-aa5a-4dd774e3795c.md) · *ft*
@@ -67,6 +72,7 @@
 - [Europe is finally confronting China](e374bc1a-bd56-40b4-98c9-d1b502ef9d47.md) · *ft*
 - [Franco-German deal on EU car policy is ‘imminent’, says Emmanuel Macron](af0a5da6-abc7-41ab-85cf-da806fc7a6e5.md) · *ft*
 - [Nato’s supreme commander warns Moscow against attacks in Europe](da71c823-ca31-4eaa-8e6e-6baacea986a4.md) · *ft*
+- [EssilorLuxottica heir reveals drug struggles as rift with CEO grows](92aac4de-4134-437a-a17d-6460e7429b12.md) · *ft*
 - [Can a financier really revive LIV Golf?](09f24d32-9bc5-4011-85f8-410625e7717f.md) · *ft*
 - [Women’s chess team She Plays to Win includes men’s world No 11 Anish Giri](df8c902a-8751-4f9e-8386-2c220b326edf.md) · *ft*
 - [UK imposes new sanctions on Iran over RAF Fairford incident](f7ef12e0-7719-4cac-a3a2-27b85b6ab99b.md) · *ft*

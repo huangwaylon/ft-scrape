@@ -1,6 +1,6 @@
 # 2026-10-17
 
-59 articles · [October 2026](../README.md)
+62 articles · [October 2026](../README.md)
 
 - [Correction: Arsenal](1ff65dc2-5405-4326-ade1-35ac643f917d.md) · *ft*
 - [Correction: Jeffrey Archer](fd03ee43-db10-4720-be40-1a7881bb0091.md) · *ft*
@@ -14,6 +14,7 @@
 - [Letter: Rest assured, ships will still sail the seven seas](d1598017-f244-413c-be7a-852760adda54.md) · *ft*
 - [Letter: Auroville, a harrowing tale](965fd1dc-0720-4029-b909-a3984f6362fb.md) · *ft*
 - [Letter: Producers of the best wines will hold their own in a downturn](a4fead79-a8f4-42f0-8d26-7cf65e29d1a9.md) · *ft*
+- [North Korea gets closer to China and Russia with new bridges](062bb1af-d44b-4176-89cd-49042e06362b.md) · *ft*
 - [Anthropic offers Blackstone double-digit yield in latest chip financing](cb4034e1-475f-40b9-a5f9-256e91aacb89.md) · *markets*
 - [SoftBank in talks to buy US security group Allied Universal](e44a17f9-5be0-4a78-89fb-41c4578838ca.md) · *markets*
 - [Donald Trump exempts Russia from further sanctions mandated by new law](836eddd7-3adc-4cbb-8527-7a0a7a277e50.md) · *markets*
@@ -36,8 +37,10 @@
 - [Could you cut it as a commercial landlord?](3d786915-7f4e-4a46-bf65-7ddade744528.md) · *ft*
 - [‘Inflation will make people poor’: Airlines brace for years of pain](993940f2-c9a3-4e20-8c0a-f73d448f090d.md) · *ft*
 - [Roka co-founder Emma Katz: ‘If a bag doesn’t make your life easier, what’s the point?’](03eef824-51fd-43c1-b3ee-de5fc1b34698.md) · *ft*
+- [Are we sleepwalking into World War III?](3a56575e-ecfb-4fa9-af70-01aebd869729.md) · *ft*
 - [The monster El Niño putting AI to the test](60bffbe3-f7aa-4813-b657-a31087e7b116.md) · *ft*
 - [Activists highlight a Big Yellow warning sign for the London market](766f613b-7d0d-4f04-ae44-a8c827864932.md) · *lex*
+- [The financial double life of barristers](3e6effe9-fd4f-4c67-a4a5-ed04693dabfa.md) · *ft*
 - [The dress rehearsal for an AI reckoning](3f982af9-3eec-476f-9d29-39145ac485c4.md) · *equities*
 - [The National Trust is breaking Rules](d1ace573-fb88-48c2-b47f-843997fd916b.md) · *ft*
 - [The Man City theory of politics](ce75ac4a-3352-4986-939f-cfb17e482709.md) · *ft*

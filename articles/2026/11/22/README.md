@@ -1,7 +1,8 @@
 # 2026-11-22
 
-32 articles · [November 2026](../README.md)
+37 articles · [November 2026](../README.md)
 
+- [Sunday Number 172: Numbers Puzzle](8db667a4-b251-4560-ba35-a189771390e4.md) · *ft*
 - [Biotech pioneer calls for UK capital gains tax cut to kick-start listings](01e128fd-58b4-44e9-8c31-c9d0a909b9b7.md) · *ft*
 - [Amazon’s AI resistance: workers ready for battle over data centres](d194e93b-8d3c-42eb-85dd-46d58c4f2a80.md) · *technology*
 - [Heathrow’s biggest investor confident airport will build a third runway](5f83965d-e74d-4088-af9f-b59f2fa5e8f1.md) · *ft*
@@ -14,7 +15,10 @@
 - [Khartoum goes on the offensive in Sudan war](90cec5dc-f699-4966-886d-6277cc289ed0.md) · *ft*
 - [Cheap Chinese ecommerce parcels flood the UK](2b2824e2-16b9-4621-85a0-7dad220644d5.md) · *ft*
 - [Getting the UK’s Neets into work is worth the cost](937a6804-e8b8-428d-bb8f-67f83fe874c5.md) · *lex*
+- [Burnham’s EU dreams hampered by ministers’ doubts](b3b86fe5-e7ac-4922-b45b-480ba1c88613.md) · *ft*
 - [Argentina’s borrowing costs jump as Javier Milei’s falling popularity rattles investors](f3ecede4-74a3-431a-89c5-a06fcd30812a.md) · *markets*
+- [A rocky road to Irish unity](4d467ab8-00a7-4937-8775-30a42a00131f.md) · *ft*
+- [How misinformation helped measles make its comeback](a71192b7-708c-4bd4-abb6-31c82113794a.md) · *ft*
 - [Did Anthropic and its bankers get a key call wrong after IPO?](d501198c-14a4-4b96-8880-c3997545902e.md) · *markets*
 - [The American dream of home ownership recedes as mortgage rates surge](168a7d3f-6e70-44da-9860-623bcf4fc023.md) · *ft*
 - [Nscale slows hiring and curtails spending ahead of planned $35bn IPO](98f5aa90-5581-45ed-8e9b-d72217c56df8.md) · *markets*
@@ -25,6 +29,7 @@
 - [Sanctioned Russian ship attacked by drones near Finland](2c959c95-97a5-4957-9eb2-8436c34ba374.md) · *technology*
 - [Xi needs Trump more than ever](4dbdecf6-396d-4629-8600-8a55034a9827.md) · *ft*
 - [South Africa takes the low road after the ANC’s humiliation](26ba0881-5865-433e-8389-fa98f0b28e31.md) · *ft-view*
+- [COP31 climate talks fail after stand-off over fossil fuels](1b6089f6-2201-43b4-8ed4-0c689a916afa.md) · *ft*
 - [Andy Burnham seeks quick tuition fees deal with the EU](46e64bab-5444-484e-b735-d693c7e3f37e.md) · *ft*
 - [School economics class. The Milburn review into young people and work: the key points](b6a5e937-2c87-4ca0-8f1f-d3af78c0bd02.md) · *ft*
 - [FTSE 100 catering giant Compass plans to move main listing to New York](7b48ea5e-6372-4bb7-ae5c-8b7ddd020883.md) · *ft*

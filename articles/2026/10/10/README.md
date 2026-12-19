@@ -1,6 +1,6 @@
 # 2026-10-10
 
-64 articles · [October 2026](../README.md)
+68 articles · [October 2026](../README.md)
 
 - [Correction: Panama Canal](83765e8e-c57d-4b00-8e15-d7024bd16d68.md) · *ft*
 - [Correction: Errors in last weekend’s HTSI](f51ea81d-26d7-42a3-a837-d27ebc002cc1.md) · *ft*
@@ -22,8 +22,10 @@
 - [Hannah Arendt and why friendship matters more than truth](074aaed0-6edb-4d37-bb42-479ad690a87c.md) · *ft*
 - [On the hunt for a silver treasure?](5b021d96-3d89-4f2b-9204-8142b8ba5866.md) · *ft*
 - [You Really Got Me — the single that saved The Kinks from obscurity](978a16ed-7a21-4d68-a6f1-b499131a5af1.md) · *ft*
+- [‘The whole operation was a bloody shambles’ — Jay Rayner reviews RH London, Mayfair](59939634-7351-4b8e-913e-35bd7d968dcc.md) · *ft*
 - [Our eternal quest to make sense of the night sky](0162a217-f4b3-4d76-a04f-aa5f7b6605c9.md) · *ft*
 - [Whatever happened to big, boozy wine?](11ad0fbc-94de-4f44-8fbe-b7a360f72d12.md) · *ft*
+- [There’s nothing wrong with being a food snob](ba20c557-1a45-419e-ab30-53d23cc42599.md) · *ft*
 - [Jess Gillam: ‘I wish we had a Tchaikovsky for saxophone’](36b41f3b-a7ee-47b0-a43f-b0ecd37092b7.md) · *ft*
 - [Why Fifa’s Infantino is so hard to topple](8c0ee8e2-1394-416f-9c8a-4668de22074e.md) · *ft*
 - [Manchester City scandal pushes BDO and UK audit regime into spotlight](4d105b07-1922-4ab0-bd1d-26a8c6ad9dbe.md) · *markets*
@@ -48,6 +50,7 @@
 - [Caribbean cruises are going cheap, and so are operators’ shares](3e0c76d3-885b-4945-b374-1477f141418c.md) · *lex*
 - [Russia targets Ukraine’s bridges as Vladimir Putin expands air war](4e4ea744-6603-499b-baf7-83c74e4dc53e.md) · *technology*
 - [The narrow Tory path to power](59ce3c26-55d2-4b54-bf00-34104ed67be7.md) · *ft*
+- [Our 1990s nostalgia is far too rose-tinted](c518cc4c-a9cb-4b5a-b038-165f3ad92765.md) · *ft*
 - [UK universities withdraw offers from international students to avoid blanket ban](1babfbe0-f50e-4be8-8f2b-d93fdd472f8f.md) · *ft*
 - [Saudi flagship summits under pressure after deadly airport attacks](e29fd05b-9e71-474c-906e-c3fd45dfaa03.md) · *ft*
 - [Nigeria offers fuel discount in ‘pre-election sweetener’](0eaf982a-82e7-49b6-a06f-34806613ce00.md) · *ft*
@@ -62,6 +65,7 @@
 - [AI borrowing slows as investors grow wary of debt binge](9c13d40e-d2b2-45d5-921c-a68cd4b308f9.md) · *markets*
 - [Trump tells Ukraine to ‘get a new leader’ as US threatens to cut off intelligence-sharing](7fd4dffc-8adf-4ad8-9fba-333e1ced991d.md) · *ft*
 - [India’s central bank tries to shore up rupee as it nears record lows](b373cf00-9a94-4dc7-bdda-bc7006da1148.md) · *markets*
+- [Taxpayer-funded Trump TV ads continue despite pledge to use private money](0923247c-298b-4536-8bef-e7e0cfd5f0d4.md) · *ft*
 - [Palestinian Authority blames Israeli ‘obstacles’ for latest election delay](0d80fea2-058c-440d-9339-667100ef35a9.md) · *ft*
 - [Nvidia in talks to acquire US ‘open’ model start-up Reflection AI](052610c5-22b4-4dd4-932e-b7f9f0628b6a.md) · *technology*
 - [Missile strike on Riyadh airport kills 12 and injures hundreds](391ddf3f-b233-41fd-819b-fcdbfb0ed010.md) · *ft*

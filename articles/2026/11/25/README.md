@@ -1,16 +1,24 @@
 # 2026-11-25
 
-77 articles · [November 2026](../README.md)
+97 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,541](45c50e90-3667-4629-b0d7-99c838a4d2b0.md) · *ft*
+- [Met still suffering from ‘fundamental’ issues of racism, misogyny and homophobia, review says](655a85e3-8648-4584-9bd3-2edd8e518eac.md) · *ft*
 - [AI powers double-digit jump in ‘authorised’ fraud](eb6f11e6-f16a-4a2c-92db-0e4731731018.md) · *technology*
 - [Judge grants bail to OpenAI engineer accused of bugging start-up](95057819-cbcc-407a-83a7-953fb100a837.md) · *technology*
+- [Jensen Huang returns to Nvidia](c068ef87-3f95-46fd-9c33-c7b718dc2a55.md) · *ft*
 - [Letter: How to improve the FT business school rankings](c049575b-82db-4979-b097-359760886f88.md) · *ft*
+- [Letter: Former PRA catastrophe risk expert offers rival take](9bcf15d7-f4d6-4fce-8403-362889b88a7b.md) · *ft*
 - [Letter: UK China expertise needs more than trained officials](ee4b2eda-a58a-43be-bcbe-e5621af8a298.md) · *ft*
+- [Letter: Ministers must intervene to stem City listing exodus](9d739904-42a4-4b23-a761-2153be12c21c.md) · *ft*
+- [Letter: Joining the rat race?](f5994c7f-876a-4de3-acb3-593669f69cad.md) · *ft*
 - [Letter: Putin will be incentivised to end his war if Kyiv is fully funded](75d9fa3c-61cf-4236-ae73-f555c27766a4.md) · *ft*
 - [US stocks close lower in volatile session as AI trade remains under pressure](705eb84c-801d-4a96-b908-e366511e886a.md) · *markets*
 - [Will the Nvidia fallout kill off Asia’s data centre boom?](e5df32d1-1801-4d81-b2f5-b83e93377c1c.md) · *technology*
+- [China launches first space mission with foreign astronaut](a1d7d4bd-ecd0-4726-8f62-de75ce2b034c.md) · *ft*
 - [The most famous economist you've never heard of](38243255-cc94-4843-bfc4-958009c1295e.md) · *ft*
 - [The tech bros strike back](a9f39daf-718d-46b5-a8b9-41980b8c67c0.md) · *technology*
+- [Not every heir wants the family art collection](e37812a2-5e22-4f53-bb13-43f3be2dfed3.md) · *ft*
 - [Creativity at work thrives with a sprinkling of friction](933ae91e-49b5-46dd-8a66-ff3481cb95cb.md) · *technology*
 - [The hidden costs of AI adoption](c845e6a2-76a1-488b-8cdc-89dddb9a5213.md) · *technology*
 - [Killing the Pope by Serhii Plokhy — a cold war mystery?](ed7aa6db-3271-4726-ae33-f4606289e540.md) · *ft*
@@ -25,9 +33,12 @@
 - [UK pensions watchdog ‘worried’ over schemes’ exposure to AI sector](9910163e-c103-46b5-8bbe-5a12ab5453e6.md) · *markets*
 - [Peggy Guggenheim in London — mixed pickings from a great shrine to modernism](e9239aca-90a5-480e-9fb3-06e7a8c1bffc.md) · *ft*
 - [Podcast: is friction good for business?](dca095aa-7588-4373-97ff-48723635558c.md) · *ft*
+- [Gallerist Marianne Boesky: ‘A lot of people thought I was a dilettante because of my name’](24f6fa96-51b7-4bb5-bc9c-1fe74bba9e0a.md) · *ft*
 - [The secretive Iranian cyber unit behind Europe’s freezer hacks](5f3a85ad-e621-4189-bada-989f41702ed9.md) · *technology*
 - [Recipe: The secret to succulent roast chicken](75d4af63-384f-4427-adc9-52bbab68be7b.md) · *ft*
 - [London hedge fund Qube squares up to US rivals in expansion drive](b519698f-6ace-47e9-9cd5-1e18f8fdd71b.md) · *markets*
+- [What can I do if my tenant challenges a rent increase?](ab46f1f1-1e8a-4d0a-b5fb-62f5b7ffc434.md) · *ft*
+- [AI vs the railways: a tale of two investment booms](5029c21c-b86b-415b-8ba6-f3623c546cc4.md) · *ft*
 - [EU plans €50bn tech fund to close gap with US and China](53d4b629-7ae4-4d63-ac37-e773b1dd3af0.md) · *technology*
 - [AI is not the cure-all for drug development](86cef5ab-ce61-4b50-8511-164aa3e5f499.md) · *technology*
 - [How 156,000 civil service pensions pushed Capita to the brink](faed5022-fed4-4f23-98be-e6a09b3c5820.md) · *ft*
@@ -41,6 +52,7 @@
 - [Eurozone capitals seek consolation prize for Klaas Knot to avoid ECB vote](d55a0dcf-ce3d-41e0-bdc9-6cb7267f6e1d.md) · *ft*
 - [British drone developers hampered by outdated laws, industry warns](7693f1a2-58ec-46e0-b798-bcea394862c0.md) · *technology*
 - [How Sanofi’s $41bn megadeal challenges pharma’s M&A curse](07a9463d-dcde-4ca2-a984-f197cc5d4d6b.md) · *lex*
+- [Transcript: The tech bros strike back](378b7434-8ffe-4ae4-85b8-4bb11adacabd.md) · *ft*
 - [Further tightening to come from the ECB to prevent inflation persistence](f805c4ef-be16-4c10-9d62-47a7c6675b5f.md) · *ft*
 - [‘Anflopic’ bodes badly for OpenAI’s IPO prospects](1c62dcfe-826f-4638-a9ee-c3b3009bc45d.md) · *alphaville*
 - [FTAV’s further reading](394b3992-1ef5-453c-a975-b6d985c26cb4.md) · *alphaville*
@@ -51,11 +63,15 @@
 - [Heathrow seeks to pass on £300mn third runway planning costs to passengers](800abc68-933a-40f5-be6a-3e2f4a55ff88.md) · *ft*
 - [North Korea closes Swiss diplomatic office in row over children’s camp](5b320dc9-ff58-4036-9f84-b4cb66cf9556.md) · *ft*
 - [Nationwide launches 99% mortgage for first-time buyers](f1041850-1ba9-443a-8d9e-76c4c3d1bec9.md) · *ft*
+- [Timms review takes aim at state’s weaponised incompetence](e3b9cc16-25b1-46a0-b64b-19f511f3979b.md) · *ft*
 - [Under the hood of Global Auto Holdings](bdbeeeff-d7d9-4062-bf9f-b37f180485d5.md) · *alphaville*
 - [An $87bn debt gamble tests the limits of the Ellison family fortune](f269760e-e9e4-4bf9-b88b-a5daaa5b5b52.md) · *ft*
 - [The investigations facing Nvidia and Jensen Huang](b68742ac-f7b9-4aca-b4d9-48245e749b60.md) · *technology*
 - [Christie’s buys UK auction house Dreweatts in strategic shift](dc2d2107-18a5-4eba-98c4-de9889d5a1fb.md) · *ft*
+- [Russia is escalating conflict in Europe and in space, warns Friedrich Merz](afdac003-51b0-43da-8c7c-b5675f9b7c1b.md) · *ft*
 - [COP31 failure wasn’t only about fossil fuels](beee1af4-bf9d-4d65-a0bb-1d19c60af29c.md) · *ft*
+- [Where did Vermeer find his hat? Artist Kent Monkman hunts for an answer](84bc3238-c48b-4007-8ca4-48c95a7a70bf.md) · *ft*
+- [Blade Runner 2099 — Michelle Yeoh and Hunter Schafer star in handsome but convoluted sequel](71c5d9a8-d8c7-4ffa-9a09-738570e42029.md) · *ft*
 - [No, Burnham is not taking a risk over Europe](84eb2d60-b229-4bc0-85ef-b56bc1a14338.md) · *ft*
 - [NBA rallies private equity for €10bn European arena fund](e70a4095-2e8a-4211-aa38-1ad6a95169cb.md) · *markets*
 - [About that supposed $312mn Nvidia options insider trade…](1d5c7f01-c1e8-471c-8017-d0f064499456.md) · *alphaville*
@@ -67,15 +83,19 @@
 - [Opec+’s largest members head for clash over oil production estimates](b24d5c8c-4c9b-48f0-b4a8-5f83eee2d3e9.md) · *markets*
 - [Why do economists struggle to forecast the impact of AI?](4d330eab-0dda-4d70-be7f-22b9538e0b29.md) · *technology*
 - [Northern Ireland minister urges UK to drop exemptions to EU food rules](ec8e1e74-9b36-4912-98de-95ca6cc45d08.md) · *ft*
+- [Saudi Arabia’s PIF seeks to sell 25% stake in Newcastle United](b1e4ec25-2d1f-454d-9ca6-596612cc37de.md) · *ft*
+- [Inside A7 — the Kremlin’s money laundering empire](d0f678b5-3daf-4b41-a3e9-b649011e5bca.md) · *ft*
 - [Nvidia fallout exposes China’s fragility on frontier AI](e6557cf5-1c02-4ff7-abdd-f0682298b8c1.md) · *technology*
 - [Poundland collapses into administration](cfa5222e-c629-4f8c-8d32-d4723e13b7f4.md) · *ft*
 - [Upgrade to US GDP figures keeps December rate rise in play for Fed](a1aaf5be-176c-4c4c-99d6-00875f6933f3.md) · *ft*
 - [US Treasury financial crime watchdog hit by suspected cyber attack](43aa7321-2a95-463c-8cb9-77fcc7e39291.md) · *markets*
+- [Jensen Huang’s lessons for managers](fb991de2-47db-435d-8fef-2418e235713c.md) · *ft*
 - [Lords of Serendipity by Randy Boyagoda — the campus novel reconsidered](093f53e4-2199-4dd3-9db0-79ea951bc628.md) · *ft*
 - [UK inflation may peak at lower rate than BoE forecast, says governor](402e640b-8933-4b3c-bb4c-ce12a7994ac6.md) · *ft*
 - [Financier Todd Boehly strikes deal for Lukoil assets](643dc287-d112-4715-bdf1-aa49b98a4af7.md) · *markets*
 - [The fund manager’s dilemma over AI](c62ca4c2-dfc4-4943-86a4-fee8fd5a1f4a.md) · *markets*
 - [Light-activated nano-robots bring more drugs to the brain](95b7e73d-a884-42bb-9845-f0e305699664.md) · *ft*
+- [FirstFT: Nvidia halts chip shipments to south-east Asia](1beb609f-b125-402a-a4a4-0fb09bea8584.md) · *ft*
 - [Beige Book confirms hot US economy and signs of wage pressure building](fb4f6707-274e-4f93-bcfb-7cce28d4a4ea.md) · *ft*
 - [Israeli judges advise prosecutors to drop some charges against Netanyahu](db700af5-22b2-4903-ae2e-124513681071.md) · *ft*
 - [Letter: We’re heading for a world of cognitive mercantilism](85e0b2cf-22fa-4181-a167-b2c24bebb309.md) · *ft*

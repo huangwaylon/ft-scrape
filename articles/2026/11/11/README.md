@@ -1,6 +1,6 @@
 # 2026-11-11
 
-99 articles · [November 2026](../README.md)
+104 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,529](44b3f679-4a30-4ae8-8760-34546c58b94b.md) · *ft*
 - [UK universities told to go analogue to stop AI cheating](2ada6998-26d2-4aab-89ad-11a50f0eb65a.md) · *technology*
@@ -49,6 +49,7 @@
 - [Ken Griffin’s Miami metamorphosis](6051d81d-7c17-4b65-a837-94eef0e42a37.md) · *ft*
 - [Transcript: A look at the alleged spy who had an affair with Nvidia’s CEO](19f6293f-853a-4b9c-b8d5-e65491574dcd.md) · *ft*
 - [Nordics’ stability is attracting growing attention](8da5a8f3-2e3a-4f14-9eac-1abaa8798d82.md) · *ft*
+- [Europe’s infrastructure dreams start to come true](85795c79-737f-4eea-b766-b0e4926e6ee2.md) · *ft*
 - [Europe’s tech ambition risks greater reliance on the US](1b40f4ea-d44b-4587-9326-8a98c9aad166.md) · *technology*
 - [Live long and prosper, UK family business style](be14d41e-f209-4423-8838-5b378981939b.md) · *ft*
 - [The barriers to creating a European SpaceX](58d7ab59-688f-4d15-9c7f-96e621775777.md) · *markets*
@@ -60,10 +61,12 @@
 - [ITV cuts content budget as ad revenue slides](0cc39fe0-4e02-4a98-88e2-b8bc444e5ecb.md) · *ft*
 - [FTAV’s further reading](0c5f36d5-18e0-408a-852a-f773355a231b.md) · *alphaville*
 - [The bogus genesis story of credit cards](a35d0d59-1894-45b7-b38d-17256b34beba.md) · *alphaville*
+- [Off-balance on benefits](5499465d-df70-4410-be4b-3939b2019d40.md) · *ft*
 - [The Italians living atop one of the world’s ‘most dangerous volcanoes’](debd52d9-fe0f-4b6d-b7b4-047635de85b0.md) · *ft*
 - [Anthropic’s IPO is too important to fail](26fd23df-830e-481b-a3bc-19bcab48c5f6.md) · *alphaville*
 - [Helsing unveils European rival to Palantir military targeting system](2316e892-a7c2-42b6-8c21-7003e05f2b5c.md) · *technology*
 - [Bridge: Make a sound plan but, if things go awry, do not be afraid to take your time to seek alternatives](ca96f963-c646-42d7-a3ba-2faea5b6ba08.md) · *ft*
+- [Spain roiled by first general strike in 14 years](d93d41fc-943c-449b-948c-57a4464f564f.md) · *ft*
 - [US tech stocks rally as AI trade revives](639de881-6017-454f-abfa-cfb191d1e7cd.md) · *markets*
 - [The financier taking on Carlos Slim in Mexican telecoms](814c0427-42fa-453b-8e1d-bce8c77689c7.md) · *ft*
 - [No employees and prototypes within days: AI agents supercharge start-ups](d338594b-ca66-418a-9884-8f562a175fed.md) · *technology*
@@ -74,6 +77,7 @@
 - [Thousands of schools in Italy, Scotland and Ireland receive bomb threats](7bbc0a5e-b7e2-4a3f-874f-a63de94e922d.md) · *technology*
 - [Take your chalet decor off-piste](7a3ab84f-84d3-4176-b8da-0b258a06b4d6.md) · *ft*
 - [The problem with the COP31 electrification goal](f82ba659-9539-4b7a-9716-a915d0445488.md) · *markets*
+- [We need to test drugs on newborns despite the risks](e2dddfd8-ec70-44dc-8efc-07576c659599.md) · *ft*
 - [Eisen by Guzel Yakhina — the man behind the montage](52b69e5d-09f5-4ec4-9dec-e5e8681d8a07.md) · *ft*
 - [The wonderful shallowness of Andy Burnham](978493a9-7c1c-4ec6-9310-9d17b92acb12.md) · *ft*
 - [UK chip start-up Fractile hits $7bn valuation](f999a0c2-af52-499f-8008-accbdfd45a25.md) · *technology*
@@ -97,6 +101,7 @@
 - [The warnings from Paraguay’s banking scandal](12d282d9-c705-449f-8a4f-33844c259fe4.md) · *ft-view*
 - [Healey says Treasury discussing ‘worst-case’ energy support for UK households](22798c90-e999-4564-924a-4f04343cac3d.md) · *ft*
 - [CoreWeave wants to sit with the credit-market grown-ups](16d4593e-b9ce-4eab-90af-9835c79eb9f2.md) · *markets*
+- [Democrats pledge to expose ‘absolute avalanche of corruption’ under Donald Trump](3d3fcb94-143d-446c-8b09-b1f830ca97e9.md) · *ft*
 - [ExxonMobil launches legal challenge to EU carbon capture rules](377d2ae5-112f-411f-bfc1-5e498948cb7b.md) · *markets*
 - [FirstFT: Nvidia board weighs Jensen Huang’s future as scandal deepens](64198d59-7a03-4f1c-89c6-81ed8bdc5448.md) · *markets*
 - [Nvidia board to decide Jensen Huang’s fate](d3838274-a055-4d5d-a1ff-48f2979a08f0.md) · *technology*

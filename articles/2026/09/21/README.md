@@ -1,6 +1,6 @@
 # 2026-09-21
 
-92 articles · [September 2026](../README.md)
+93 articles · [September 2026](../README.md)
 
 - [Letter: Aviation’s role in goods trade is too often ignored](29645be8-ab6c-4f00-b15a-53fb21aa81b5.md) · *ft*
 - [Letter: The repo market is vital; we compromise it at our peril](bab659cb-f405-4d2b-a806-b1917561658b.md) · *ft*
@@ -92,5 +92,6 @@
 - [FirstFT: How a Kremlin-backed forgery scheme fooled global banks](b77f3320-6ff0-4be6-a480-a755c754f7d8.md) · *ft*
 - [FT Crossword: Number 18,486](8336886b-9d02-4817-a49d-5130c8038d55.md) · *ft*
 - [UK workers to receive two weeks of unpaid leave for bereavement](5fe15334-a5b8-49c5-aa89-935ad68a8749.md) · *ft*
+- [UK to provide military support to Saudi Arabia in its fight with Houthi rebels](17a6b374-df35-4e12-96c6-53e30ed64fe4.md) · *ft*
 - [Donald Trump and Zohran Mamdani strike friendly tone in New York City housing talks](68d4f774-fbcb-48b3-9cd2-00b281d1beb6.md) · *ft*
 - [SoftBank’s $50bn data centre group slows IPO](4a80f076-d1bb-4492-a854-0833d981d5f4.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-10-21
 
-113 articles · [October 2026](../README.md)
+118 articles · [October 2026](../README.md)
 
 - [Japan sends probe to Martian moon Phobos](ad8d0390-2214-495d-8cdd-0b645eedd020.md) · *ft*
 - [Letter: With AI, bigger is not necessarily better](42a82192-e689-41b7-b083-587d632e8504.md) · *ft*
@@ -13,6 +13,7 @@
 - [China’s battery makers race to invest abroad to avoid western barriers](36f60d90-a6f8-4cc4-9d9a-cb2301b3cff7.md) · *ft*
 - [OpenAI ‘agents’ disabled company’s monitoring systems](45fbf130-f82c-465d-bc97-5b18c20fbe27.md) · *technology*
 - [Australian data centre group falls 44% on profit warning](023caf76-40df-485d-8a28-0ff62aa7ec6f.md) · *technology*
+- [Two Asian giants, one economic trap](512ef255-89c2-4128-becc-914885c3a2a5.md) · *ft*
 - [In charts: Indonesia’s Prabowo Subianto misses beat on economy](55ea61be-c535-417a-abd1-ee740a8e51af.md) · *ft*
 - [The French Revolution's disastrous money experiment - Part 2](758c7e96-5586-4dcb-bb32-ecf3ac2bf425.md) · *ft*
 - [Israel pushes to restart strikes against Iran](9cc96077-2514-4628-9e42-e3fb97177804.md) · *ft*
@@ -27,6 +28,7 @@
 - [Crypto exchanges race to offer prediction markets to US customers](a7e3153d-ac45-4756-9961-75b892f337da.md) · *markets*
 - [Jay Lycurgo is leading the field](08921dc9-8cd4-4b1c-83ab-41d6eadcba39.md) · *ft*
 - [The joy of night walking](8bc45ae3-597b-45eb-9394-9286a70c8be0.md) · *ft*
+- [Recipe: Osteria Vibrato’s risotto bianco — beige food at its best](c3755d2a-7333-4137-9837-12bff22a1a92.md) · *ft*
 - [It Gets Worse — Zadie Smith narrates witty Gen-Z sex comedy](bcce00f1-9102-4341-9d93-8d6312ba33fd.md) · *ft*
 - [Netanyahu made plans to restart Iran strikes earlier this month](eb4d1101-45ed-4d03-9beb-42f7c87a58ea.md) · *ft*
 - [How much does it cost to be middle class?](88c86f65-6478-4a43-a438-1968ce515fbc.md) · *ft*
@@ -48,6 +50,7 @@
 - [Milan riots test Giorgia Meloni’s law and order credentials](4e402323-c3f8-4aa6-9eba-0c8c9e478b4a.md) · *ft*
 - [Transcript: Israel pushes to restart strikes against Iran](20893fe3-145f-49f2-a06b-f5659294ef70.md) · *ft*
 - [Who’s merging with Weil?](be6fa6df-cea1-4e99-8b8d-5ad5a17a3474.md) · *ft*
+- [Transcript: The French Revolution’s disastrous money experiment — Part 2](b75d8130-14b5-4db1-983c-14b70857cfff.md) · *ft*
 - [FTAV’s further reading](bef7c51e-c07e-4a4a-867c-e792fa5f5186.md) · *alphaville*
 - [World headed for warming of 2.8C as fossil fuel emissions keep rising, UN warns](76bf9a5f-a1f9-4b59-9473-35fe18a7a008.md) · *ft*
 - [Foreign diplomats queue for handshake with EU leaders](b136cc73-cf87-447d-bd9e-4a890273ec0c.md) · *ft*
@@ -66,6 +69,7 @@
 - [EssilorLuxottica’s old-fashioned spectacles offset smart glasses slowdown](a50115a4-dd57-4bc0-8d58-012efb9d28cf.md) · *technology*
 - [National Express owner in talks over £282mn take-private deal](a2c32972-da84-44ff-82cf-d66ae8bc1446.md) · *ft*
 - [Rockets, robots and risk: Elon Musk’s $3.6tn gamble to merge Tesla and SpaceX](e598bbc7-8211-436f-a57e-46c3ae21ac0f.md) · *technology*
+- [The far-right contender refusing to bow to Israel’s Benjamin Netanyahu](21160606-97fe-4db7-b374-647a728ff361.md) · *ft*
 - [Iran war sparks heating crisis in US north-east as winter approaches](162c6dd8-5501-46f4-8f7c-b456a4e29539.md) · *markets*
 - [Why the ‘Blue Shop’ frame store is a Florentine treasure](562e51f7-2924-4a18-9c80-4891b40b75c2.md) · *ft*
 - [Helsinki’s chief design officer on the best of her city](61dbf5a8-58b0-4085-bd93-0a3000791280.md) · *ft*
@@ -110,6 +114,7 @@
 - [FirstFT: Global equities hit by rise in oil prices](b739c6e8-5b77-46e3-91a5-382fd52389bc.md) · *ft*
 - [LSEG agrees to buy credit data specialist Octus for $3.5bn](abe0ee90-b0ad-45c2-95db-93f0663af34b.md) · *ft*
 - [Buyout firm EQT acquires German diagnostics group in €10.8bn deal](5833c24e-3a4b-4242-a8c2-8f9918c4670c.md) · *markets*
+- [FT Crossword: Number 18,512](297d0940-00fb-4404-868a-65e3233896a8.md) · *ft*
 - [China’s drugmakers move into the big league](d3ad59b9-b3fe-4948-8979-4236f2b38c90.md) · *lex*
 - [MI5 tracked NHS founder Bevan for 27 years, files show](aa6d9887-8056-4560-a488-d91bc4b8ba50.md) · *ft*
 - [UK students who graduated in 2024 more likely to be unemployed](bfb6ca00-5deb-4c39-87f0-9dcf055e0ff4.md) · *ft*

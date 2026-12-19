@@ -1,6 +1,6 @@
 # 2026-10-18
 
-44 articles · [October 2026](../README.md)
+46 articles · [October 2026](../README.md)
 
 - [Listings in south-east Asia gain momentum with $1bn IPO](a2b83aa7-49e0-4735-b115-d406fcb24de8.md) · *markets*
 - [Arab Israeli voters aim to eject Netanyahu](c3f4c343-ea37-4ae4-a129-7c5aefdb55c1.md) · *ft*
@@ -26,6 +26,7 @@
 - [Four dead and dozens injured in fire at Alberta military base](7e2836c7-9802-4f9f-864c-12bbfba25210.md) · *ft*
 - [Accenture looks to sell Chinese operations for up to $1.5bn](2dfdd513-26a6-4a10-9cae-5242eb4ee3ed.md) · *technology*
 - [Trump’s losing battle with green energy](b263bbe1-cd0c-4508-9ec8-07cb8a9c2a02.md) · *ft-view*
+- [Could Republicans prove the pollsters wrong in the midterms?](b2299174-fb78-4edf-a358-8cae837f8d7b.md) · *ft*
 - [Will Meta’s earnings restore confidence in the AI boom?](7c2e889e-2eb5-4c62-821b-1a7f88c13d05.md) · *technology*
 - [Not every billionaire is a policy failure](2c8c610b-83f3-4cab-b409-bab69f4c2207.md) · *ft*
 - [St Petersburg endures biggest Ukrainian drone attack](734dad42-2eef-4a70-8947-c73997e49fd1.md) · *ft*
@@ -43,6 +44,7 @@
 - [US Army chief in Indo-Pacific calls for display of enhanced military muscle](4ed89331-df18-4f2d-817b-9a7b304fd4e4.md) · *ft*
 - [Donald Trump to begin transforming historic golf course despite court order](39a1f29b-1248-4785-8aa3-0e7c29b5bf35.md) · *ft*
 - [Emmanuel Macron faces political firestorm after riots](19495e50-0f55-44b1-8d19-19244163a4e8.md) · *ft*
+- [Evercore appoints co-presidents for the first time in leadership reshuffle](5700f8fb-32b9-4324-972c-9578904ac6e2.md) · *ft*
 - [FirstFT: Macron rejects interior minister’s resignation](76117a3b-2cd6-481b-b485-4b743627589d.md) · *martin-wolf*
 - [FT Crossword: Number 18,509](dc1f9de8-556b-4c25-bb85-d1d055e5ff68.md) · *ft*
 - [US rate rises are being amplified in global markets](cea20e2a-379c-4ea2-af94-353b1896b748.md) · *markets*

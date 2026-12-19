@@ -1,7 +1,8 @@
 # 2026-11-15
 
-46 articles · [November 2026](../README.md)
+50 articles · [November 2026](../README.md)
 
+- [Sunday Number 171: US Puzzle](57161f30-9808-4379-b329-7a1e02adca5b.md) · *ft*
 - [New York socialists back Alexandria Ocasio-Cortez for 2028 presidential race](3f1fd9f6-8f96-4178-bf5a-8fce8954b811.md) · *ft*
 - [‘Red caviar’ slips off Japan’s sushi menus as roe prices soar](921b3589-6f88-44a6-b162-a13f5cc7e5e9.md) · *markets*
 - [The world according to China](fb667289-ae81-42c7-8eb8-ebda09dceff7.md) · *ft*
@@ -15,6 +16,7 @@
 - [Brookfield and KKR vie over $700mn deal for Gulf retailer Eyewa](a240f6b7-724c-4ad5-a4b1-2e04897e2fe8.md) · *markets*
 - [The 20-day odyssey to get cheese to Dubai](8e13baf8-fce7-4ebd-ac05-5692181f6d7e.md) · *markets*
 - [France’s once best hope of stopping Marine Le Pen is losing ground](3d951137-cba3-47d5-a78c-0d82b9fd84e7.md) · *martin-wolf*
+- [‘Low fire, low hire’ job market hurts US and UK productivity](44c1fdc6-bc51-46e5-8a7c-c10096a25496.md) · *ft*
 - [Martin Wolf on the US midterms: Trump loses. European populism lives on](7b3ba864-75ca-4862-b54d-abd088444bd3.md) · *martin-wolf*
 - [Sadiq Khan backs keeping City of London police independent from the Met](85b04bb4-1135-4cc7-a7d8-4e62ab9630db.md) · *ft*
 - [How Infantino flew his way out of a Fifa rebellion](f8a58159-463f-4b28-b83d-14b79cbd413b.md) · *ft*
@@ -31,6 +33,7 @@
 - [Will Nvidia earnings steady the AI sell-off?](3ccb1761-a0cd-43ba-a3e7-e19d00950ae3.md) · *ft*
 - [Britain’s self-inflicted housebuilding crunch](4ca4436e-1795-4327-9462-3a26b0aa8fd6.md) · *ft*
 - [Saudi-backed Yemeni forces retreat from Red Sea in win for Houthis](2e7028ba-987c-4874-9426-fe38a8753c67.md) · *ft*
+- [Europe needs to talk to Russia](386813f4-2bf6-4fbe-9ab7-5f0c57f8e593.md) · *ft*
 - [Republicans blame everyone but Trump for midterm drubbing](d21caa78-65c1-4570-bec8-2ef71b5d65e7.md) · *ft*
 - [Young Britons out of work or training for a year to be guaranteed jobs](7fa20d99-0085-445d-95c9-b2cfe80cd8e1.md) · *ft*
 - [UK businesses facing big rise in electricity bills by end of decade](51ce4dd5-d726-41fd-b46c-a378dce14b69.md) · *ft*
@@ -48,3 +51,4 @@
 - [Estonia to close border with Russia after second alleged sabotage attempt](4dbb2c30-1649-4d0f-b1b6-3ca91c64e250.md) · *technology*
 - [FirstFT: Jensen Huang talks about Nvidia comeback with allies](0f30a230-4d66-481b-a4fd-3a4ed0c45855.md) · *martin-wolf*
 - [Andy Burnham vows to reopen Brexit debate as he paves way for UK-EU ‘reset’ deal](f3564bae-f3b8-4d55-be4b-3d0930d6f948.md) · *ft*
+- [Johnson & Johnson buys eye disease biotech for up to $3.3bn](450100ba-074c-46a6-b962-89dbef146135.md) · *ft*

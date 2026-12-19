@@ -1,6 +1,6 @@
 # 2026-11-07
 
-58 articles · [November 2026](../README.md)
+65 articles · [November 2026](../README.md)
 
 - [Correction: Central Yards development](f7f9ee70-548f-4c89-84da-0503c837ccef.md) · *ft*
 - [FT Crossword: Polymath number 1,412](055fd564-1f25-46ed-9647-1bfa3e3bb453.md) · *ft*
@@ -8,8 +8,11 @@
 - [Letter: How Trump was rebuked in Noblesville, Indiana](8516283e-3db5-4f97-be27-899b383ee372.md) · *ft*
 - [Letter: Pushback from a passport collecting hobbyist](4696348f-6f2d-4e86-a886-a426f5456dd5.md) · *ft*
 - [Letter: Tennis booking bots and AI personal assistants](fa28343f-a3a4-4f53-9464-2a22d34374b8.md) · *ft*
+- [Letter: My poker-faced prediction](a4af449c-30db-4acc-b649-a1c871106a68.md) · *ft*
 - [Letter: A Cambodian city unfairly stigmatised](fed2090f-e657-407e-8126-826c3f25b7a0.md) · *ft*
+- [Letter: Le Carré’s uncanny knack of foreseeing the future](30515729-db45-4684-924d-9384bd08cf6a.md) · *ft*
 - [Letter: Cézanne, grave man . . .](c7fd48dd-53af-457f-9f2a-20286c2ee7c7.md) · *ft*
+- [Letter: Ownership of AI resembles Rome’s control of the grain supply](05a67551-f166-41f9-9025-a3269b05dfaf.md) · *ft*
 - [‘It’s almost like a nightclub’: Hyrox takes off in China amid fitness frenzy](ac76efa6-a309-41c6-ab51-b64225f2c18b.md) · *ft*
 - [US believes Nvidia’s Huang had romantic relationship with alleged Chinese spy](a55a2a22-4479-4f93-a445-6147a5c6d790.md) · *technology*
 - [Martin Wolf on the US midterms: What will the Democrats do next?](b03f1688-be8f-4c7e-946d-7ccea5d9d524.md) · *martin-wolf*
@@ -31,11 +34,13 @@
 - [Stock market casino: the rising stakes of ‘gamified’ investing](47831fae-3ecd-4fc0-9921-fd1933d75cd4.md) · *ft*
 - [A bad case of Fright Face](83afefc2-e974-4266-b7fb-3596282f276a.md) · *ft*
 - [Why does America hate AI?](af97585a-3381-42a9-838b-9a205ab81232.md) · *gillian-tett*
+- [Changing mackerel definition could mislead shoppers, officials warned](52f2548d-93b8-47dd-9edf-9900a9a43a51.md) · *ft*
 - [Mississippi election marks political earthquake in the Deep South](0700baee-1a7f-4dc4-ac95-5b98e1868d96.md) · *ft*
 - [In search of skiing nirvana in Norway’s far north](db2a7bec-5863-491b-9c64-59e4de48db05.md) · *ft*
 - [House & Home Asia Living Special](480e2d24-c5dc-4ef1-9f1c-c31579a787e9.md) · *ft*
 - [Peter Frankopan on Constantinople to Istanbul at the V&A — a sparkling tale of two empires](d76bc5c3-1f43-4c91-b02c-2547b4995cb5.md) · *ft*
 - [Russia ships metal via the Arctic to evade Ukrainian strikes](80d91653-c210-43cd-b91e-2b8c644561c1.md) · *markets*
+- [A bittersweet year for liberals](3370e949-4a32-4a2d-8738-2f1cde6a35ea.md) · *ft*
 - [An apology for slavery will help build trust across the Commonwealth](510f4a2e-0c7a-48c9-bee6-eabc704b1907.md) · *ft*
 - [No, ‘mogging’ does not signal the decline of the English language](e25b73c7-9c6c-446b-b9d2-8f82d458bcf8.md) · *ft*
 - [Now is the time for gatherings](25470ea7-2a13-4dc6-af41-de2d1d78c715.md) · *ft*
@@ -47,9 +52,11 @@
 - [European security agencies probe whether bomb hoaxes started in Russia](0845687f-1f74-4bbf-88c9-5c6b031c7f20.md) · *technology*
 - [Scottish government explores seizing assets of Sanjeev Gupta’s business empire](0536161f-9d9d-496c-b25d-e18f7aa510b6.md) · *ft*
 - [Trump’s defeat heralds a US retreat](f80ff605-6f6e-4b5d-9fab-20276b78e9b7.md) · *ft*
+- [The UK has few easy options for rejoining a ‘traumatised’ EU](b9b88216-4285-467b-8aad-33e26ee2468a.md) · *ft*
 - [Burnham’s 10-year plan morphs into ‘high-level’ blueprint](8e34dba9-8ebc-4499-9274-f88d02ad691c.md) · *ft*
 - [UK will not slow down on AI despite backlash in US, says growth minister](47dba9d2-4c82-4e17-969d-f1728ef13a5a.md) · *technology*
 - [Laurence Tubiana: the climate struggle is entering its ‘post-Trump era’](b0e51456-6b6c-4412-abfd-1386c2b552e6.md) · *ft*
+- [Russia’s rocky return to global sport](9861bf60-1fe9-4f54-99d1-1ec2c2e2e439.md) · *ft*
 - [Chart of the Week: Data centres rebuked](9d40f40a-cbf2-46f5-b3d0-cee554e35298.md) · *unhedged*
 - [What will a Democratic Congress mean for Ukraine?](fac3a560-7845-4acf-9487-54ec8a445d74.md) · *ft*
 - [US plan to overhaul air traffic control system like ‘changing a tyre at 70mph’](1cbee3e3-b4cf-4831-bd4e-ac1653c7c7c7.md) · *ft*

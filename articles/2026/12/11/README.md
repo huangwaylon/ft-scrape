@@ -1,19 +1,24 @@
 # 2026-12-11
 
-99 articles · [December 2026](../README.md)
+107 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,555](e4c375c0-93b5-4331-95d1-3019457be3c0.md) · *ft*
 - [UK signs clinical trial deal with weight-loss drugmaker Novo](f8f0dd0f-143e-4531-93c0-d6f49ef8895b.md) · *ft*
+- [Letter: A case of writer’s bloc?](cd01f642-7d76-4e77-93f0-14e2e5b86331.md) · *ft*
 - [Letter: Perhaps I am the dinosaur?](ebcc14fc-e2da-479c-b1cc-c88d7ee39737.md) · *ft*
 - [Letter: What an odd time to scrap paper share certificates](1cd23c3d-5061-4a29-8e47-e1c7dc9b03ab.md) · *ft*
 - [Letter: The NHS continuity of care philosophy is catching](d17456d9-3132-44a8-847d-7d86c1be8c98.md) · *ft*
 - [Letter: One former MP’s take on the Burnham BBC plan](173e6da8-3caa-49da-a3e5-600a45cb49a2.md) · *ft*
 - [Letter: Recalling Europe’s Luxembourg compromise](a7917192-7c78-4ac4-b550-eef1a0bc1b61.md) · *ft*
+- [Letter: Chancellor’s energy price advice may just backfire](16c2969f-af8e-4c88-b4af-eb8cc05ef8e7.md) · *ft*
 - [Letter: How pearl-clutching centrists facilitate the AfD](24c44b32-5d3e-470e-a92d-e005eac23df8.md) · *ft*
 - [Letter: In the age of AI, boards should abandon the great man theory](e4d94be4-78c9-4889-8460-c9cf5a5d2275.md) · *ft*
 - [Europe seeks to halt global US controls on AI hardware](a7889d28-94bf-4cbd-a622-0c0516730ba8.md) · *technology*
+- [UK government launches new project to tackle cyber attacks](3c06df1f-bfa8-405a-a9cb-feccfc03567f.md) · *ft*
+- [Tata Power warns Chinese controls could disrupt India’s solar ambitions](bff76e92-00c7-475f-b9a0-81e00d390d21.md) · *ft*
 - [US stocks recover after sell-off](57c5e95a-0384-40ea-962c-c82fb2480faf.md) · *markets*
 - [Air show marks ‘graduation party’ for China’s weapons technology](91387004-3f3c-4fff-a47c-ee1016910b9d.md) · *technology*
+- [Israel ousts Netanyahu as prime minister](29be39fd-ae4c-4854-a479-e29425bc1991.md) · *ft*
 - [Keeping Europe steady. With Christine Lagarde](4b06cca3-2fb4-48fd-9695-a63340f428ec.md) · *martin-wolf*
 - [China takes aim at Europe’s last shipbuilding stronghold](4c932a00-0728-4e28-9d3d-ea9b2997341f.md) · *ft*
 - [Digital ‘twins’ and in-house hardware: law firms jostle in AI arms race](e0301d99-21ad-4fbd-9a9a-59607b737c3c.md) · *technology*
@@ -53,6 +58,7 @@
 - [Chinese lab restricts AI model after unexpected strength in cryptography](da2dd63d-b656-4a22-80c3-26290bfcb209.md) · *technology*
 - [In Limestone, Florida, a community worships in style](caabcf6a-12df-42af-ae72-ffe69333884e.md) · *ft*
 - [Scott Bessent’s market interventions fade as investors bet against ‘the house’](067c9b3f-f836-4c78-aaa9-69535b3f3ada.md) · *markets*
+- [Christie’s rides Gen Z luxury demand as sales hit record](479a369a-71d4-4b80-bdc0-3152615f9123.md) · *ft*
 - [Businessman linked to coal baron becomes Indonesia’s vice-president](8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea.md) · *ft*
 - [Ukraine’s central bank governor resigns over tensions with Zelenskyy](d0a07863-d3f3-4fc4-ade3-a73851109171.md) · *ft*
 - [FTAV’s Friday charts quiz](a3369cf2-01cd-4e26-a6bb-732fee9612cb.md) · *alphaville*
@@ -69,6 +75,7 @@
 - [Young people embrace powers of attorney after Covid mortality shock](156983bd-8e49-4594-a932-b26086b30e91.md) · *ft*
 - [What are your top investment tips for 2027?](bb7b1eab-27f8-4f97-b85d-53c0226f832e.md) · *ft*
 - [Amazon’s new climate target raises some odd questions](428f9fe5-a88e-4de8-9e7d-25461ba809a3.md) · *technology*
+- [Amphibious homes: the quest to help bolster flood resilience](ba78efc2-21b4-4035-80ed-016a1828116b.md) · *ft*
 - [FT Weekend Quiz: Loch Lomond, Darth Vader and Zara Larsson](e4859fe9-eb97-4df5-9665-3cb797ed4bec.md) · *ft*
 - [FT Weekend Quiz solutions](470232c2-00a2-4d4d-bf68-466e2a888388.md) · *ft*
 - [FT Weekend Magazine Crossword Number 823](5c35baa7-897a-419b-a390-34671d9105df.md) · *ft*
@@ -93,6 +100,7 @@
 - [Lonesome dove](425d9200-943d-491e-8b6e-c7b38194a3c3.md) · *ft*
 - [John Healey vows to watch UK fuel retailers ‘like a hawk’](fba8c5b7-1444-4304-bedf-9041e8dc33be.md) · *ft*
 - [Stockpickers: Chemring, AJ Bell, Topps Tiles](a8a8cb6e-5acc-4a75-9c4e-86c8579fa113.md) · *ft*
+- [Directors’ Deals: Babcock insider sells post contract award](d40f62a5-59d2-46fc-9802-21a557603e41.md) · *ft*
 - [Space is becoming the next battlefield](8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad.md) · *ft-view*
 - [Rival buyers circle Melrose as investors hit out at £8.8bn deal](3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e.md) · *markets*
 - [Andy Burnham reveals a total of 54 Man City-linked events](ca332314-b4ac-43e4-a7c3-9396f721afa4.md) · *ft*

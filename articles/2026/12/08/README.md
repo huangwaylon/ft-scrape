@@ -1,12 +1,13 @@
 # 2026-12-08
 
-96 articles · [December 2026](../README.md)
+100 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,552](62d8316b-021e-4080-8f68-15ff62bd8917.md) · *ft*
 - [Embryo research limit should be extended to 30 days, says UK bioethics body](49e2d81c-a324-47c6-9d10-ab733a393986.md) · *ft*
 - [US state department hack shuts down payment system](381f2744-0869-4a33-9f81-0eb82ed26235.md) · *technology*
 - [Correction: AI-generated growth](4c94c61e-4e45-4c95-9bfe-6895edb6f9d7.md) · *ft*
 - [Walmart is reshaping its India business](49b61140-3351-4ace-b822-b15e1e1bf599.md) · *ft*
+- [Letter: Net migration stats only tell part of the story](4ad6ac88-5cd4-4156-8d28-b3f063c9227e.md) · *ft*
 - [Letter: Sauce for the goose . . .](a2e0068f-8eee-4014-8fcd-8ad991c9a19d.md) · *ft*
 - [Letter: Man City should face the law like any other company](bab392bb-cb71-4613-8db9-a130ce80c9e1.md) · *ft*
 - [Letter: A proposal that complements Burnham’s Manchester compact](1c2d5a9b-f3e7-438f-b7c1-9b6b9a1cc0b9.md) · *ft*
@@ -30,6 +31,7 @@
 - [In-house teams: case studies](b6ef9f1b-1162-4a7c-8a30-33bff71455c7.md) · *technology*
 - [Legal practitioners: Texas, SpaceX and the future shape of legal work](3c4cbd97-44bf-45c8-a373-07567b3999b1.md) · *technology*
 - [Democrats prepare to exert investigative powers](873be29d-359f-4240-be3b-e9d1faeae3b8.md) · *ft*
+- [Can a new Korean treatment sort out the facial sag?](5b0c67fa-c37d-4967-8152-b07ea6f99bd3.md) · *ft*
 - [Business of law: case studies](40eaf444-b401-4868-bc3f-8422bed90bfc.md) · *technology*
 - [South Korea holds opportunities beyond the chipmakers](18bce808-d523-49ae-b7dc-40620d504590.md) · *equities*
 - [Chinese smugglers reroute AI chips through Europe](e743600e-c23c-4e10-960b-421d689f8fa0.md) · *technology*
@@ -60,6 +62,7 @@
 - [Letter bombs fuel fears over dissident Irish republicans](6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17.md) · *ft*
 - [Trafigura to hand $8bn to traders as profits hit record](5dc73712-926c-4341-819f-7ddb9e545711.md) · *ft*
 - [A toast to ratafia, Champagne’s lesser-known liqueur](1920e305-cced-4761-9112-0ce777208fb8.md) · *ft*
+- [Airline fuel bills to hit record $440bn in 2027](d4712f1f-dcd4-4ccc-b743-28a111f50c59.md) · *ft*
 - [Germany elects first far-right state premier since second world war](7a571789-7101-40f5-a5d0-06ca76b1e29f.md) · *ft*
 - [AI poses a greater jobs threat to women](957b24d6-8271-445c-be50-5189c65182af.md) · *technology*
 - [US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says](63d8a610-73f7-4934-b3be-3595be68b04b.md) · *technology*
@@ -98,3 +101,4 @@
 - [FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet](37086e32-a3ba-4c95-96b4-7b2fee6cec4e.md) · *martin-wolf*
 - [PIF nears deal to combine Electronic Arts and Savvy Games](b91adad7-1ab5-43fd-909b-de193e12491c.md) · *technology*
 - [US diesel prices expected to remain elevated in 2027 as Iran war reverberates](f060f5eb-465c-4a1e-b752-f9dde645e8d2.md) · *markets*
+- [Donald Trump’s communications director to step down in new year](c739a143-9906-4bbd-baaa-51e7e7b027a1.md) · *ft*

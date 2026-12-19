@@ -1,6 +1,6 @@
 # 2026-12-06
 
-44 articles · [December 2026](../README.md)
+45 articles · [December 2026](../README.md)
 
 - [Sunday Number 174: World Puzzle](c7b5438d-7dfb-4e5f-b96c-fbce53852550.md) · *ft*
 - [Venezuelan opposition leader María Corina Machado targeted by violent protesters](3dd918ca-96f1-411c-82fb-02266c68574c.md) · *ft*
@@ -24,6 +24,7 @@
 - [‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk](523d684d-0aca-409b-9ba6-5f8623f189f1.md) · *technology*
 - [Could Buffett have thrived in a post-American world?](b14e945f-e862-4751-a485-6bd7e7355a81.md) · *markets*
 - [Dubai releases UK businessman Ryan Cornelius after 18 years in prison](7bd7a57f-2c6a-45a2-a309-85cddc13a251.md) · *ft*
+- [A Wall Street flame-thrower learns the art of diplomacy](fce2a8dd-6945-4c78-804b-d2fff646dccd.md) · *ft*
 - [US gas giant says reforms could spark pipeline blitz to meet rising demand](88880f3c-bff9-4041-a023-b68a0431502b.md) · *markets*
 - [David Ellison’s prized Warner Bros is having a bad year at the box office](e2be06a4-71d0-4119-8c47-4cf8c29f7789.md) · *ft*
 - [Donald Trump is running out of time in Iran as Democrats vow to defund his war](8fae43a8-84d9-4ec0-a460-ed6953e1e6c6.md) · *ft*

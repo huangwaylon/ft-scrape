@@ -1,11 +1,12 @@
 # 2026-11-12
 
-170 articles · [November 2026](../README.md)
+182 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,530](833fffe0-c0e9-4834-9220-34be7a855f44.md) · *ft*
 - [UK suffers bigger fall in international postgraduate students than the US](8eb628d1-782d-4c2a-b711-164e4d117081.md) · *ft*
 - [Pessimism over UK housing market hits highest level in three years](b9eb728e-847d-44f8-a2cc-bb139bc7220f.md) · *ft*
 - [Can India clean up Delhi’s deadly smog?](e58eec04-845b-4330-8d01-69b0313a60c1.md) · *ft*
+- [Pete Hegseth intractable in face of efforts to impeach him](05a32af3-4c67-4964-a57a-4539332f9082.md) · *ft*
 - [Correction: Scott Colom](ce1c5882-5671-4122-b670-7169bb7c98a9.md) · *ft*
 - [Letter: EU yet to learn the benefits of speaking with one voice](69b1eee9-c670-4447-a37b-a8527e80c936.md) · *ft*
 - [Letter: Big Law comprises a range of cultures. Take your pick](2da47b31-7a61-4436-8399-a5b68d477846.md) · *ft*
@@ -37,6 +38,7 @@
 - [Oxford Street turns unruly pedestrians into spectacle](76ce61f0-24f8-4630-b727-1525570416e3.md) · *ft*
 - [The English historic buildings being left to ‘rot’](911d41b1-97bb-4350-9ee6-350d4f2366b5.md) · *ft*
 - [‘Sad end to a UK success story’: the bet that helped undo Ovo Energy](858597dc-b220-4912-be28-bd5e1b165cf9.md) · *ft*
+- [Want to be a shipwreck treasure hunter? You’d better lawyer up](6f55303a-a796-4d7d-9a30-957a2e681201.md) · *ft*
 - [Why are gamers driven to destruction?](b39ab251-3a7e-4b7f-98e9-1ca7b13bf288.md) · *technology*
 - [Where to eat in south London, by restaurateur James Dye](7b7e67d9-ff5c-48fd-9051-ca5dd007f254.md) · *ft*
 - [Why lunch is the most essential meal of the day](7bae589e-79a9-4696-89d1-e3eb7a558cca.md) · *ft*
@@ -50,6 +52,7 @@
 - [Power industry executives take the stage as electricity climbs COP31 agenda](48ff3dce-d965-4d34-b207-c6b320248322.md) · *ft*
 - [The blue wave should target red tape](af63512c-56ce-4a8b-9a0a-70a6b9c2424e.md) · *markets*
 - [EU and UK set to delay 10% tariff on electric cars](b6c31ee9-0837-4fb0-83d9-a0e70100d0a3.md) · *ft*
+- [Transcript: After the US, how should middle powers work together?](cb7d255d-847d-47ec-8182-e4cab7bd3654.md) · *ft*
 - [France signals support for Spain’s ECB presidential candidate](b0d03a62-a75d-41f9-bac3-1518cefe400a.md) · *ft*
 - [Russian diesel exports double after Trump lifts sanctions, but US gets none](525b53ee-4817-4eb6-8292-b6ee0ac45b47.md) · *markets*
 - [Simpson Thacher joins ranks of law firms withholding financial data](31fe2e2d-630d-47c6-b747-54d4310ebf79.md) · *ft*
@@ -65,9 +68,11 @@
 - [FTAV’s further reading](e3a7b359-77a6-43c5-a4a6-48fffe2161c3.md) · *alphaville*
 - [Second-hand watch dealers face a race for scale as market booms](86f2ba9b-4d76-48ed-9e56-fbd4dd28cb69.md) · *ft*
 - [Royal links add ever more lustre to jewellery sale prices](c5d2193c-29a6-4f75-9e46-ec221ead04b0.md) · *ft*
+- [Solid UK growth will not by itself push BoE to move in December](f92f05b4-0d1a-4bdb-8759-4d71f1cf58af.md) · *ft*
 - [Wizz Air chief calls for Europe-wide response to bomb hoaxes](2c918079-d815-41b0-b2f3-82c0ee8c59a1.md) · *ft*
 - [Why Reform UK is struggling](c639deee-e8b7-4131-b4a2-c360d546f75d.md) · *ft*
 - [Punk’s enduring appeal gets a jewellery makeover](882e493d-293e-4560-9100-94238b37cb92.md) · *ft*
+- [Burberry defies luxury downturn as trench coats and scarves power revival](835538ed-308d-40cd-a568-3ea1e298d102.md) · *ft*
 - [Man United sack head coach Michael Carrick after dismal run of results](6151c41d-cd56-4cba-aa5d-36c9bc07e847.md) · *ft*
 - [Green transition must work for people ‘on all incomes’, Burnham tells COP31](5782971f-5b21-4c95-b9ce-6e91bc6d93b8.md) · *ft*
 - [The present state of US financial enforcement](49994b9f-8d9d-4af7-aefa-bb36bd23fbd0.md) · *alphaville*
@@ -76,9 +81,11 @@
 - [How to host a seafood feast — Sydney style](f9a77f0e-335f-48d8-ad53-258e656c78c4.md) · *ft*
 - [Wall Street watchdog enforcement against public companies drops to 16-year low](74fa38d2-6925-4204-a61b-192e5277e063.md) · *markets*
 - [Maga architects blame Big Tech and AI data centres for midterms rout](43da75e5-e8fd-4aea-8afb-e3d75c9f176f.md) · *technology*
+- [The affordability economics is coming!](ee4176cc-5f08-47a4-909c-caa0cd54e113.md) · *ft*
 - [Watchmakers dial into ideas from collector networks](2776a9d2-5c3f-4b79-8e38-87cb9bd61062.md) · *ft*
 - [Fjord film review — vivid drama asks: did these Christian parents beat their children?](9d8ba919-a35b-42d1-87bd-d1dfb69dddad.md) · *ft*
 - [Can green cement decarbonise the data centre building boom?](7f3822b6-b0a1-4fa3-9b9c-fae8ca862afa.md) · *technology*
+- [Israel strikes Gaza hospital despite ceasefire](2a3d0391-c4d9-4195-af36-b5ee66415cd9.md) · *ft*
 - [The AI Shift: How can we create ‘supercooperative AI’?](3c9e005f-aaec-4efc-9d75-5102accfaef8.md) · *technology*
 - [Migration to rich countries falls under strict visa rules](9ef2ed1e-5a67-4b28-8939-0c8e07ac6444.md) · *ft*
 - [Britain’s Brexit towns are being left behind again](ac85c171-d2d6-4fa1-ab51-b36e3f271748.md) · *ft*
@@ -122,6 +129,7 @@
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](cdee67ee-f76d-437a-bbd0-96eafb41ec83.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](cff936ec-2396-4f18-8828-21df2872b4e6.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](d0ca64db-4aab-4a6b-9fd1-cd9a860e6dfc.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](d8c8cfb4-08d1-420c-b1d4-e940bf620425.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](dc3db2b3-08b2-4eb9-aa6d-f3174c387696.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](ea4929e2-e142-45f4-b1c0-a3697224b3fb.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](ebf87064-c92d-42e9-9cef-64d2587a78e6.md) · *ft*
@@ -148,11 +156,13 @@
 - [15 gifts for elegant gents with a weakness for bulldogs](329688ec-e52b-4f92-a74c-0d5d8bd6434b.md) · *ft*
 - [14 crafty buys for makers — and ceramics obsessives](617791fe-2e25-452d-bc18-ea58c5806a76.md) · *ft*
 - [New brain atlas promises disease breakthroughs](e9ce1070-0c61-450a-ac75-ddabb0edfa69.md) · *ft*
+- [17 ideas for wellness wannabes](a3c7fafa-5ed9-4937-9ff3-7c643e67582c.md) · *ft*
 - [We need to get older people back into work too](21462c5b-0770-49ee-a248-9c01f03ddffe.md) · *ft*
 - [The HTSI holiday gift guide 2026](26108668-f7b4-4937-aef8-2fa870e2ae6f.md) · *ft*
 - [Ebenezer film review — nervy Christmas Carol is haunted by the ghost of Johnny Depp’s past](721f754c-94b6-4bd8-b246-a59472e14fe6.md) · *ft*
 - [Can Britain afford to lead European defence?](33b29893-8283-4a7d-acfc-bb758e3587e2.md) · *ft*
 - [Being Heumann film review — a gleefully spiky portrait of a disability rights pioneer](c1275bf1-b83d-471a-82f8-f1dcf78be685.md) · *ft*
+- [1 in 2 film review — a bowel cancer documentary that might save your life](77052331-65aa-472c-851f-3b8332092a6c.md) · *ft*
 - [Prima Facie film review — Cynthia Erivo can’t save flat adaptation of hit play](e8d7275f-0393-4493-8854-9b56e37f0f5b.md) · *ft*
 - [Arendal — a super-strength shot of Karl Ove Knausgaard](e9e4d259-aaa3-4b64-bc65-1046a1f68ec0.md) · *ft*
 - [Meet the contenders to succeed Jensen Huang](6f21835f-97a1-4f7a-bbb8-f38609998909.md) · *technology*
@@ -164,10 +174,12 @@
 - [Electrification is only part of the climate battle](3202f243-287b-466d-953a-664d0143e91a.md) · *markets*
 - [Italian banks may cut sovereign debt holdings in tax battle, warns Intesa chief](6e27b96d-cb31-4e1a-bb1c-46816be25983.md) · *ft*
 - [Donald Trump signals end to vice-president’s Iran peace deal push](3c1727bb-2966-4e5c-808b-873d14854fa2.md) · *ft*
+- [Transcript: Can Britain afford to lead European defence?](1dbb87a3-71c5-4456-8f47-b5e3da4b7754.md) · *ft*
 - [Mercedes-Benz to halt ‘all future investments’ in Germany](f4a1fd87-9abc-4965-963a-a5349dbfdab7.md) · *ft*
 - [Burnham targets deal with EU that will deliver ‘real benefits’ for UK](291248d4-b8f0-4b88-b847-d2ae4262d351.md) · *ft*
 - [Bonds, inflation and the Fed. Plus, Nvidia in turmoil](4abc107b-a0ba-45eb-9506-69657290bab2.md) · *markets*
 - [Richard Posner, judge and scholar on law and economics, 1939-2026](1f1af569-ff22-48a8-bf80-cf7d22944611.md) · *ft*
+- [FirstFT: Microsoft races to restore software services](fcbd27c8-aa10-455f-8917-afcb897e6eaf.md) · *ft*
 - [Kalshi cuts ties to Donald Trump Jr after Democrats’ midterm sweep](1352ac24-bdd6-4093-9ebd-7b27b6fd29d3.md) · *markets*
 - [Huang’s fall is an indictment of founder mode at Big Tech](83051c3a-cab4-4c66-89fc-ae7149047a25.md) · *technology*
 - [AI boom will lift Nvidia even after Jensen Huang’s exit, investors say](ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff.md) · *equities*

@@ -1,6 +1,6 @@
 # 2026-07-14
 
-123 articles · [July 2026](../README.md)
+124 articles · [July 2026](../README.md)
 
 - [Letter: The growth trap for liberal democracies](e2abecbb-2a07-4b90-8a19-41667c4d3964.md) · *martin-wolf*
 - [Wildfires rage across Europe](538c41c7-61b4-495f-8c65-9316620d4ed7.md) · *ft*
@@ -86,6 +86,7 @@
 - [Commercial fusion race shifts from laboratories to supply chains](d71c06e5-413a-4468-9512-dbc5be5fe162.md) · *ft*
 - [UK ‘wasted’ nearly £10bn on PPE during pandemic, inquiry says](2a560efe-d808-499b-b4d0-827f62ad0d15.md) · *ft*
 - [From spicy claypot chicken to ‘digitally enabled technology infrastructure player’](fa50d922-87e1-4e00-8f11-d37bfec56468.md) · *alphaville*
+- [On Daughter From Hell, Gracie Abrams takes a (very polite) gothic turn](881561ac-f828-4b48-81d1-5cf0a8e89d61.md) · *ft*
 - [The Federal Reserve and Bank of England have a trust deficit](db0fd0e9-73d0-4eaf-8b49-d21690733b9c.md) · *ft*
 - [DeepMind chief Demis Hassabis calls for US-led body to test ‘frontier’ AI models](463add71-a59b-4ec3-aa65-c96d57a09b10.md) · *technology*
 - [Number of farms up for sale in England hits two-decade high](38678f66-e226-4acf-b66b-8592ae53fbd3.md) · *ft*

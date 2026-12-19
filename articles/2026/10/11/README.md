@@ -1,6 +1,6 @@
 # 2026-10-11
 
-49 articles · [October 2026](../README.md)
+52 articles · [October 2026](../README.md)
 
 - [The prisoners of war at the heart of Korean-Ukrainian tensions](ff4ec1b7-1ccf-4aa2-8ca0-8faa3bfa0c6e.md) · *ft*
 - [US hits commercial tanker in Gulf of Oman as tensions flare](f9b9f937-97b0-4a03-90f6-05d7c7344ab9.md) · *markets*
@@ -16,6 +16,7 @@
 - [China’s growing debt burden limits space for economic stimulus](a0ffc43a-231a-40aa-b5f9-521757830087.md) · *ft*
 - [Russia steps up bid to kill European defence chiefs, spy agencies warn](5da2dd05-9583-4a75-b018-2c5024383ec4.md) · *technology*
 - [What if AI prefers CVs written by AI?](b7671d34-878e-45ae-ba6e-fd83dfcdd46c.md) · *technology*
+- [The fall of Germany’s ex-spymaster](cdf8f2d0-dcde-42ab-9ec3-fc840b2b5c55.md) · *ft*
 - [JPMorgan bets on European asset management growth](bad44d91-2324-444c-9070-ea5beb406593.md) · *markets*
 - [Energy secretary pushes John Healey for more Budget support on rising bills](cfb7a7a9-90c2-4ed9-8b3b-e8477430d77f.md) · *ft*
 - [The problem with your AI therapist](ab9e2f3e-1586-4c63-b423-6a179437fc13.md) · *technology*
@@ -33,6 +34,7 @@
 - [Will September inflation cement US interest rate policy for the rest of the year?](eae9d22f-3722-427f-a33b-aebc58fba2c4.md) · *ft*
 - [Europe can fight the ‘China shock’](eaaf7c65-fc11-41ab-8b83-9a163337fa6b.md) · *ft*
 - [Ukraine’s allies vow to pressure Moscow as Trump claims ‘energy ceasefire’ in place](724ef0e2-4d50-49fd-aef8-abc0534f2f84.md) · *ft*
+- [Houthis show military reach with deadly missile strikes on Riyadh](bd2c7385-184e-425e-997f-0f5a8c54184e.md) · *ft*
 - [Pakistan cracks down on Imran Khan stronghold province](786cb0a4-a235-4884-ab1c-b2234bc3cefe.md) · *ft*
 - [Russia ‘interfered’ in 2016 Brexit vote, says Andy Burnham](4fcbf57e-c73e-4ced-be4a-5ecc6f4874de.md) · *ft*
 - [Foreign policy matters — and the Democrats need one](dddba87c-3ed9-4cb5-8fe2-1b1dcc71da6f.md) · *ft*
@@ -49,5 +51,6 @@
 - [FirstFT: Diesel prices slip after Trump announces ‘energy ceasefire’](7dc561ba-a386-479d-9633-9209b76b1812.md) · *markets*
 - [FT Crossword: Number 18,503](9d1e9a29-6b8a-4b3d-8771-2916672d405a.md) · *ft*
 - [Healey’s Budget will be ‘fiction’ without plan for £35bn hole in spending, IFS warns](619800ae-b2f2-46e3-b34e-23f0525637da.md) · *ft*
+- [How to pay for social care](dcdc4427-2104-4b6f-91e5-af9d13bb49a1.md) · *ft*
 - [City of London hits out at Andy Burnham’s plan to scrap non-compete clauses](47b02f06-cbfc-49cb-afb8-1ae015399c4e.md) · *markets*
 - [Andy Burnham to step up UK business outreach amid fears of Budget tax rises](b00db29e-4334-4e04-8f09-a140aafd4b05.md) · *ft*

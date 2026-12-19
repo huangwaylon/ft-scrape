@@ -1,6 +1,6 @@
 # 2026-12-12
 
-56 articles · [December 2026](../README.md)
+60 articles · [December 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,417](f6487c60-fb37-43db-b27f-36e6f61c95df.md) · *ft*
 - [FT Crossword: Number 18,556](939c03cd-b2f9-416f-936d-cfc4b1191f0a.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: Taxing ‘betterment’ has always seemed reasonable](de4c7cf7-2f06-4923-847b-8a774d2bf51a.md) · *ft*
 - [Letter: Durrell’s widow issues plea to save Corfu’s wilderness](6234eaf0-361d-40f6-adb8-8c7059bb2350.md) · *ft*
 - [Letter: AI and its hefty dollop of Freudian button-pushing](4654d972-66db-4350-a9e0-3d6f4e2b7ec5.md) · *ft*
+- [Letter: Why Britain’s student housing market looks so propitious](7769ab03-40f3-4cb8-b10e-e8bbed96b2ce.md) · *ft*
 - [Narendra Modi hosts rally in Toronto as India and Canada seek trade deal](1b60cb27-6dfa-4dc9-91c6-536aa85788b1.md) · *ft*
 - [US Senate averts shutdown by passing short-term funding bill](279cd337-c20c-4e8b-ba73-6fc95491b07c.md) · *ft*
 - [Why do artists keep returning to girlhood?](618ba6cc-6cdb-452c-a895-1027c014a1c2.md) · *ft*
@@ -33,6 +34,7 @@
 - [Herzog & de Meuron’s Memphis art museum makes a virtue of modesty](953de800-1723-43c2-9c6c-92baee4a651a.md) · *ft*
 - [What investors need to look out for in 2027](413f9539-59a8-43f4-97d7-113138918165.md) · *markets*
 - [UK borrowers coming off five-year mortgages face ‘massive’ payment shock](a17fa210-ac15-497b-bd2e-f3c8d6aea41a.md) · *ft*
+- [Is 56 too old to be buying Grand Theft Auto?](c0e4d993-0335-457b-b3c3-6fb6405250ef.md) · *ft*
 - [Market strategists should be bolder](b86278f2-3cbc-4e62-a744-d0d2ff6abe75.md) · *markets*
 - [Michael Morpurgo on the shepherd boy Christmas forgot](01ede2e4-729b-453f-b07e-a46d1173b2b3.md) · *ft*
 - [Offices are busy again — so why won’t investors buy them?](92dcb18e-f424-4f96-a080-c6bc40511d61.md) · *lex*
@@ -52,9 +54,11 @@
 - [Coatue co-president’s exit triggers shake-up at $100bn hedge fund](803f3efd-4f08-4359-9873-9de1b17a869b.md) · *markets*
 - [US consumers stockpile goods and cancel flights in response to tech mayhem](1f100a85-7a43-4a9e-a6df-5ba83772e735.md) · *technology*
 - [Struggling endowment’s aggressive turnaround bets draw scrutiny](19f763aa-bb30-4702-baed-3a87fabbf023.md) · *markets*
+- [Europe Express: A Club Med for nationalists](b8a8239e-0deb-4723-98f7-5a9ef1860a07.md) · *ft*
 - [Meloni scuppers extension of EU carbon trading system](f0e20b05-819b-4aae-bb88-bfa0ab69d0b0.md) · *ft*
 - [UK Atomic Energy Authority hit by cyber incident](e989ebf2-345b-4849-97f2-9a3574c38ccc.md) · *technology*
 - [Virgin Atlantic latest airline snared in data breach](bf4f5eb7-5827-43ec-bcb6-9d2088050674.md) · *technology*
 - [Iran expands attacks to throttle Gulf oil exports](ed09fb88-32de-4cb7-b21b-5bcb855ac369.md) · *markets*
+- [Belgian government collapses over budget crisis](4831a656-c292-4b6c-a62f-19fd80bd7f30.md) · *ft*
 - [Trump accuses Zelenskyy of obstructing peace efforts in tense call](2c8f0854-29f2-4970-a6c3-2870a58c8722.md) · *ft*
 - [Canada and India sign deal to remove or lower 95% of tariffs](70e1687d-5dcb-4671-a2ed-1d74edb8ee49.md) · *ft*

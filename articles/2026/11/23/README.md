@@ -1,11 +1,12 @@
 # 2026-11-23
 
-105 articles · [November 2026](../README.md)
+120 articles · [November 2026](../README.md)
 
 - [Jim O’Neill calls for Burnham to overhaul property taxes](7151f7cb-58eb-43ce-844d-05cd62a985ba.md) · *ft*
 - [Letter: As a new EV driver, my advice was join the union](c71da270-680e-402e-bd6e-642b6d46e6b0.md) · *ft*
 - [Letter: Forecourt disposals risk rerun of classic ’70s blunder](3a85c68c-b88c-4b79-8d9e-0b1536dc0b67.md) · *ft*
 - [Letter: ‘Global talent’ contribute more than their earnings](b64485ff-f7b0-48b9-af03-cb01346b93dc.md) · *ft*
+- [Letter: Touché. Boston lawyer hits back at Texan’s jibe](c2fd07a3-4ab8-423d-afe0-3eb953a6ce73.md) · *ft*
 - [Letter: BA chief’s airfares candour](b4857628-c859-4988-baa6-fa6b69ceb220.md) · *ft*
 - [Letter: Nvidia affair exposes Washington’s rigid idea of innovation](cccc6ee1-6a44-46f9-8c02-8f7141284d68.md) · *ft*
 - [Nasdaq jumps 7% as Nvidia shares soar](0f5a7285-fbf1-4120-86df-c9cca29644fc.md) · *equities*
@@ -37,8 +38,10 @@
 - [What happens when bubbles burst](aa71d6bc-bbca-4e95-81b1-20895ac0cb59.md) · *equities*
 - [The Federal Reserve’s balance sheet yo-yo](be4b5919-1d5a-4706-a942-800ccf157601.md) · *markets*
 - [FTAV’s further reading](e72d4946-fb72-465e-a9f2-92ee4391d099.md) · *alphaville*
+- [China revives US private equity ties](f6dfff44-e636-43ba-ae37-c21eeb6f2080.md) · *ft*
 - [Costa’s compromise EU budget proposal fails to achieve consensus](6a31a891-4da1-4f6d-a372-19ba4a09898e.md) · *ft*
 - [From rotation to contagion](046984ab-9a7c-41fd-804c-fb356db28099.md) · *unhedged*
+- [Burnham’s public control rhetoric is investor ‘kryptonite’, says CBI](d6bf4690-4bd3-4ded-bde7-b810659214d7.md) · *ft*
 - [South Korean minister says he is too old to tackle AI exam cheating](d97f37d0-588e-488c-b10e-035900367aa4.md) · *technology*
 - [Ukraine blows up Russian warship in Libya’s Benghazi naval base](b3f020fc-2617-4432-bced-af2a0b120133.md) · *technology*
 - [Capita shares drop 74% on cash call after civil service pension failures](d5e951e6-b5f6-4286-9de4-495c9a3c2472.md) · *ft*
@@ -49,16 +52,21 @@
 - [Is the solution to survey problems to make up the data?](771104b5-1c74-42e4-81a5-cc30bcbefb02.md) · *alphaville*
 - [Palmer Luckey’s start-up bank hits $1bn in loans](a561a19d-fdd6-4cab-9ae9-58d8e0efbd0e.md) · *technology*
 - [CrowdStrike to buy Zscaler in $44bn deal as cyber threats mount](762bd05d-8e20-4abf-9bc5-4e6f9bf628cb.md) · *technology*
+- [Should Ireland build flats on former mother-and-baby homes?](17f3db53-a065-4cd3-8ebc-37e03d211056.md) · *ft*
 - [Grand Theft Auto VI review — Scarface meets The Sims in a giant leap forward for gaming](5f8ce168-dd08-4d40-87d4-bd660939507a.md) · *ft*
 - [Was oddball inventor R Buckminster Fuller the first tech bro?](dd5a5607-b56e-468e-95a7-90d79805385a.md) · *ft*
 - [Scams for a Better Tomorrow TV review — Oobah Butler shows you how to lie your way to the top](2b4aaba0-9402-49e0-abcf-e488c1dc65db.md) · *ft*
+- [The trouble with the middle powers project](cf3b03e3-3fbf-489b-a292-33596ea64eea.md) · *ft*
 - [Rene Haas affirms his ‘long-term commitment’ to Arm after Nvidia approach](6f3e2cbe-9ce4-47e7-be69-a2e765da8f9c.md) · *technology*
 - [Joining the EU won’t save the UK economy by itself](e5a85fb7-d980-4c34-9857-c57eff52c3c7.md) · *ft*
+- [Emmanuel Macron proposes French budget ‘golden rule’](23e88085-9259-472d-8831-b3d88e1c4698.md) · *ft*
 - [Mercedes gets edge over Tesla in race for self-driving success in Europe](d69b4757-1fd0-40f6-b131-63832fc8e4d0.md) · *technology*
 - [What Nvidia tells us about America and China](28cb9178-ac22-44b9-99f5-d5f25a86d366.md) · *technology*
 - [Nvidia adds nearly $1tn to market value after it reinstates Jensen Huang](08914b05-bbfa-478d-b38a-549acfc1aae6.md) · *technology*
 - [Hiring: Nvidia Chief Compliance Officer](81511d01-2a10-46f1-8eda-ee74aae4e7cb.md) · *alphaville*
+- [Russian oligarch says ex-wife’s divorce claim far exceeds her lifestyle during marriage](de3cba35-e80d-4517-b7fe-c7ebdb76716d.md) · *ft*
 - [UK government steps up its war against quangos](add25ebd-63ef-4ee0-ac76-204bde4cb2f3.md) · *ft*
+- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](0d1fa6ec-e58e-429e-85a1-5466dfdfb14b.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](11983199-106b-4995-8d42-247979a4cf27.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](1a39b483-340b-4e6a-8771-470787216a15.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](20d2ebe3-e945-4659-a122-31bf85a4e4e5.md) · *technology*
@@ -78,6 +86,8 @@
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](8cf365a0-5c00-4694-96da-13a84c8ad49f.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](93e42f10-ac7a-40ec-aa64-f92be0275385.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](96c805b7-6076-4fef-966a-8da32a7f0a1d.md) · *ft*
+- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](9be17fcf-521f-452a-b200-a3bce09822f0.md) · *ft*
+- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](9d08a408-961a-4ed4-b500-3a45ca9db1e5.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](9d20234c-4b71-4dcb-9e68-915594ea00be.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](ac8cdd2a-cc98-4db8-9346-994fed999a6f.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](b0fb0dc1-afe5-4b6d-90f7-8784d32bedd3.md) · *ft*
@@ -86,20 +96,25 @@
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](cc14c122-fd70-4836-9cb8-e9e9eb30c112.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](cd7cc850-e078-4984-8c43-92a1b6ecac29.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](d2a38ee3-10e0-4c67-bc1a-44a993f9e8d2.md) · *ft*
+- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](d72375a3-35ca-4e74-b298-802c7f0d2650.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](da92d2a2-9576-45eb-b1db-73f423df677e.md) · *ft*
+- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](f89cc043-32f3-47ed-b50f-caeeec186c18.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](f9ed2c9a-8a9b-4ec7-b1b3-765196d24332.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](fa2c85d6-4c2f-46c0-a8a2-43839469d196.md) · *ft*
 - [Hilco approached to sell off Poundland’s stock if retailer fails](0ee5c4f7-f6c8-4dcc-b947-3770c0253faf.md) · *ft*
 - [Chess: Sindarov odds on to win world crown in Geneva match](9e5774fa-95b0-427b-b6e6-c313fe385fc7.md) · *ft*
 - [Why India isn’t embracing Starlink](56e2a4a7-f604-4e32-afba-32016d5c8cd1.md) · *ft*
 - [DR Congo reimposes cobalt export ban to shore up prices](7421ec30-dde5-409a-971c-64359c21ea3d.md) · *markets*
+- [Banker paid ex-prince Andrew £750,000 after winning award at his event, court told](9d7841cb-56c8-4d84-92f3-6d2946fbd7aa.md) · *ft*
 - [SpaceX’s big bad Black Friday bond hangover](5ddc1453-026e-4adb-a5eb-950e7d666abc.md) · *alphaville*
 - [Jensen Huang’s return is a triumph of money over morals](189b5df2-2d06-42db-8843-1a542efb0a8f.md) · *lex*
+- [Grand Theft Auto VI: The Album — SZA, Cardi B and Keith Richards star in splashy soundtrack](6eccc543-6bd4-4997-87d5-4d29ef1e1893.md) · *ft*
 - [The tragedy — or is it farce? — of Jensen Huang](611430d0-9aec-4e5e-95d7-615e86f692ce.md) · *technology*
 - [Capita’s pesky civil service pension mandate may be its saving grace](e99cf35e-7d96-4eff-8c50-cb66f7d55b48.md) · *lex*
 - [Russia poised to put nuclear weapon in space within 60 days, Germany warns](dd00f616-1fef-4a26-a5f9-2b1bf83cc489.md) · *technology*
 - [Russian soldiers twice as likely to die by suicide as civilians](aa2855d5-1736-4d48-b9db-272c077ab72d.md) · *ft*
 - [The leveraged short Nvidia ETFs have just blown up](6a18ca6e-e85a-4f07-b8ff-08344b982609.md) · *alphaville*
+- [The COP failure the world needed](08f218f7-6e9a-4267-b9cf-6aab727b8e14.md) · *ft*
 - [The startling return of Jensen Huang](d23fd311-ac96-4dfb-88ef-b1ccb2197f13.md) · *ft-view*
 - [‘Unthinkable’ for Britain to rejoin EU without referendum, says Burnham](46fa4178-055f-44ca-b043-773428e8e986.md) · *ft*
 - [US lawmakers vow to sharpen Huang probes as he returns to Nvidia](6b4e5bfb-d566-4a61-a12c-057881a261b8.md) · *technology*

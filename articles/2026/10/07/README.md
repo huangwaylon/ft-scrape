@@ -1,6 +1,6 @@
 # 2026-10-07
 
-146 articles · [October 2026](../README.md)
+147 articles · [October 2026](../README.md)
 
 - [Jaguar takes a leap into luxury EV market with new £130,000 model](d152b96c-cf71-4a93-8e76-6813fd98c4a5.md) · *ft*
 - [Letter: What London’s empty bike racks really tell us](019b1d0a-1561-4d3d-b52c-8a0c498b486d.md) · *ft*
@@ -67,6 +67,7 @@
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](4aa9f797-0491-4016-a805-f8ed528ffcb5.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](5c2fd8a5-8b9b-471a-815f-e9ed1b8353e6.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](62343fdb-18c1-4330-b012-5484819bab88.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](6ca472c6-24b9-4d28-903e-96282a89a8d7.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](779e468c-e33c-45b5-835d-4bd9a6134d48.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](79809f1c-60c2-4f53-abcc-a5a47f3b4b26.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](861e6266-abc2-4fc1-8f38-0e83ba566c14.md) · *ft*

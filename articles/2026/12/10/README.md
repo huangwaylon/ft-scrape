@@ -1,6 +1,6 @@
 # 2026-12-10
 
-108 articles · [December 2026](../README.md)
+112 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,554](3e841080-5266-42d3-9b78-8372ae02a541.md) · *ft*
 - [Gap years hit 20-year high as English students feel the pinch](262926c2-e428-4096-8bf4-b94c7a55b56f.md) · *ft*
@@ -32,6 +32,7 @@
 - [Lowest-rated junk issuers hit by higher borrowing costs](7c4c0457-8e05-4791-999a-05945d74eb46.md) · *markets*
 - [Confessions of a reluctant Christmas host](8e0179cc-cef6-4be2-8d56-26a038211d52.md) · *ft*
 - [How Man City executives deceived their auditors for a decade](42a81f0a-0201-4bad-99dc-b193827809f1.md) · *ft*
+- [How the plan to topple Iran’s regime fell apart](8e924adc-264f-4338-a0f9-6c60f0df7cd0.md) · *ft*
 - [UK banks must ‘urgently’ boost defences against AI, says City minister](777b63e0-1376-4fa4-b417-eb3f174b5cc5.md) · *technology*
 - [Drone swarm start-up Auterion triples valuation to $1.75bn](90a18360-0fc9-42c8-a89f-a5a1caf53ae4.md) · *technology*
 - [RSM partners earn more than Big Four accounting rivals with £1mn payout](9acc13a3-7b87-4f60-9ecf-a821ef58a6bc.md) · *ft*
@@ -50,11 +51,13 @@
 - [South Korea impeaches top judge as judiciary fight deepens](33020216-f10f-4b04-a079-b7099cd2f5be.md) · *ft*
 - [‘We’re going to see this whole wave of initial insurance companies collapse’](dc4ecafc-fb8f-47d4-8fbd-c902bf03d2a7.md) · *alphaville*
 - [Leading French TV networks make second attempt to merge in €1.9bn deal](56865b22-6c83-448c-9fec-5c8b64b797b9.md) · *technology*
+- [Mike Ashley’s Frasers Group plans multibillion retail property spin-off](70ac6453-1743-4696-80c4-63adda57d17c.md) · *ft*
 - [UK suspends all Eritrean visitor visas in first blanket ban](74dee426-cfcc-4953-8bed-0ad87d00bc6b.md) · *ft*
 - [Soldier placed Polymarket trades on Maduro raid from ship in days before raid](5b88d603-b0e9-4c1a-883c-184a337ef622.md) · *markets*
 - [JPMorgan set to build giant glass pyramid for London headquarters](544d7932-44bf-440b-a212-13f16cb1fec0.md) · *ft*
 - [Promoter plans to rekindle infamous Fyre Festival in Fiji](a1b1fce7-8c94-4823-b202-bbb258c27e55.md) · *ft*
 - [Cantor Fitzgerald suing US-backed rare earths company in fee dispute](6404d506-999e-44b8-a981-35ca023b52f5.md) · *markets*
+- [A first drive of the ultra-rare Bizzarrini Aperta Lusso](89ed4e59-2b35-4db9-b2d1-598b204c00e0.md) · *ft*
 - [The ‘personality cult’ running South Africa’s largest port city](62dd8cad-b2e5-4d57-a756-896b698042bf.md) · *ft*
 - [China’s success isn’t what you think it is](d7c9715e-609a-4c27-8d60-2814237a1d58.md) · *ft*
 - [Lawsuit claims Kraken aided Belarus in prosecution of dissident](de98b8f4-fe04-4e30-ba65-c08b11108779.md) · *markets*
@@ -72,6 +75,7 @@
 - [EU postpones budget summit after Spain seeks delay](301006b9-57b1-47df-8e24-5cd5d7aff9d2.md) · *ft*
 - [US inflation lodged at 3.7% as price rises pulse across American economy](4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d.md) · *ft*
 - [Maserati pins revival on tech tie-up with Huawei under new CEO](d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01.md) · *ft*
+- [Federal Reserve ignores Donald Trump’s demands for deep interest rate cuts](1c184e65-c6b5-41b0-a15f-faab9e49046f.md) · *ft*
 - [Keeping up with the Kwarteng](93b5abd9-66db-4515-a4a5-657b0790e313.md) · *markets*
 - [John Healey declines to rule out UK tax increases to fund spending review](614910cd-e115-4d0c-946a-e00e9491d6bd.md) · *ft*
 - [Donald Trump says US and China will extend trade truce](00375092-f1a0-47d3-bb60-4b26c3ca1de6.md) · *ft*

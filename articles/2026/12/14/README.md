@@ -1,6 +1,6 @@
 # 2026-12-14
 
-109 articles · [December 2026](../README.md)
+117 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,557](b175227e-fb4c-49d0-a20a-20667b178b94.md) · *ft*
 - [Britain’s military capabilities will hit a low point next year, says defence chief](030c23f5-0a5e-46db-85ee-fc7304444635.md)
@@ -14,10 +14,12 @@
 - [Letter: AI and productivity at a video production company](70cdcb11-3668-490a-98ec-c99a3022f609.md) · *ft*
 - [Letter: That piece would have been useful before Spain voted](745b3817-0b2a-4d12-9de0-ee5b23df0c09.md) · *ft*
 - [Letter: The UK’s loss of listings is a national problem, not just a City one](5339abe8-0661-478d-84f3-57a636b15756.md) · *ft*
+- [Japan Inc reports most bullish sentiment in three decades](2b3bebcf-c6f1-499e-a272-aef47725c4e0.md) · *ft*
 - [Xi Jinping warns EU against ‘de-Sinicising’ trade as G20 opens](7d7e5e0d-dac2-463b-9b9c-aa9f3924976e.md) · *ft*
 - [Help, our AI agents want to unionise.](db0d70eb-e180-4460-89ff-5ece9555c6fb.md) · *opinion*
 - [US stocks sink as ‘Santa rally’ fades](aa064e99-6c4b-4173-bdac-d3c1f9fa7070.md) · *equities*
 - [What to expect from the Miami G20](d2528c29-74e6-449d-a241-98f4a6f61bb7.md) · *ft*
+- [The sex scandal that emboldened Austria’s far right](35b5edb7-e2e0-435e-9ec5-649d782dbb26.md) · *ft*
 - [From Mayfair restaurants to Indian hospitals: how Arjun Waney made and gave away a fortune](1323c442-967d-4a07-b0f4-583df4eba5ca.md) · *ft*
 - [The people who really write the rules on AI](57b389d7-7037-46c9-9c7d-f4fc1eeed99e.md)
 - [Can Roberto Cavalli make a comeback?](0da52584-39e9-4f75-afb1-6cc482eb644a.md) · *ft*
@@ -27,6 +29,7 @@
 - [SoftBank bet the house on AI. Now its gamble is under threat](9a22fea9-e9da-4a3e-b09e-592d91b2d919.md)
 - [Why not overdress this Christmas?](71a705bd-d876-41c8-b7df-dc4c03dc2032.md) · *ft*
 - [Raise a glass to London’s hyper-specialised wine bar scene](16e54732-77e1-460a-9d4b-53c529ec91ae.md) · *ft*
+- [Haleon explores options to replace chief executive after sluggish growth](9620c93f-18c4-42c0-ad6c-bf691e536da9.md) · *ft*
 - [Weaker oil prices and pay outlook reduce prospect of BoE rate rise](13aea75a-e02a-41df-8ecd-f671c65c34e2.md) · *ft*
 - [China keeps disappointing even the pessimists](aa930e3b-a67f-4e36-8bf4-41514d1b7e58.md)
 - [Octopus Energy tech spin-off Kraken on target to hit 100mn customers](e59c6154-4211-4255-8a5c-165df357a8c9.md) · *ft*
@@ -49,6 +52,7 @@
 - [Labour misunderstands the challenges facing the high street](1129bac1-bfcb-4162-b94a-2f5c8175fda6.md) · *ft*
 - [A jeweller’s guide to Hangzhou, China’s creative hub](a600c360-0585-4acf-a5e2-81c3830fd922.md) · *ft*
 - [The world’s best bar is now in Hong Kong](ad6944ab-31c7-444e-8236-b2ae1d65eddc.md) · *opinion*
+- [The Snowman and Little Match Girl reviews — free-spinning, fleet-footed Christmas classics](15549e45-ac41-4f92-9ffb-c55266cc7ac4.md) · *ft*
 - [One Day theatre review — David Nicholls’ will-they-won’t-they duo get the musical treatment](b873a70e-4aeb-4c00-a316-ee9db7a20319.md) · *ft*
 - [The secretive founder of Temu plans share sale: why now?](beeae325-9d2d-4f42-af26-9d19e11c4e1f.md) · *alphaville*
 - [AJ Bell hit by cyber attack](36fb060d-0837-4387-87a8-8ddd108de413.md) · *technology*
@@ -56,6 +60,7 @@
 - [How Eisenkot can turn the page on Israel’s Netanyahu era](02fd7bbc-1f9b-44e2-98cb-f05f175e0c90.md) · *home*
 - [Biggest Middle Eastern oil producers lift output to prewar levels, says Opec](b2d8c075-6bcd-4dce-ae3f-0cd249a975e1.md) · *markets*
 - [AI-powered hacking tools behind recent surge in attacks](29b48eba-6d9b-4665-bdaa-8bc01fe40808.md) · *technology*
+- [Chess: Could Carlsen come back to challenge Sindarov?](fcc04a27-25ba-4b08-a337-f88fdc7bb2c3.md) · *ft*
 - [Billionaires face a backlash in America. Will that influence judges?](117d5451-1586-4e11-8fb5-99f31d94989d.md) · *technology*
 - [UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally](b7c1b001-e551-4887-91d2-f6bb9dc57a13.md) · *markets*
 - [Can the US and Europe make each other great again?](4818fbc8-e0ec-445f-92be-2c1d0670723a.md) · *ft*
@@ -66,6 +71,7 @@
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](0b1425d5-6f66-4b9d-b0e0-61eb6237f644.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](12d31277-fc5b-4829-8466-e54cd27ce315.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](1b88473e-d8fd-488c-a20f-eee224d9ca47.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](26add4c0-9647-45da-9a1a-32eafcc60148.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](282528bf-8a08-4968-ae76-204b30c7654c.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](2e771a6d-e4f9-451e-bf22-1cd409e9d973.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](3316881f-e4e2-4b11-a796-dfc9160f525d.md) · *ft*
@@ -81,7 +87,9 @@
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](798e4078-d09d-47ea-b9e8-4b8776d943bc.md) · *ft*
 - [G20 meeting live: Donald Trump hosts world leaders at Mar-a-Lago banquet](7d55e808-1d68-4d2e-85e1-c3288b8e4f08.md) · *home*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](804483fc-5464-4c7e-8a12-64c9221cfe91.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](823b934d-7729-4ee8-9381-6a61153c4b15.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](8cff76fa-9ed8-4919-b94f-83b14a17e3c3.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](97f24344-a053-4ca9-8521-ae5cf94f48f3.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](98b61f63-c5a8-48d7-896f-6a5f5994d65d.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](9cdb502e-4325-47eb-8fe0-ecc19d5eee51.md) · *ft*
 - [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](c540098d-fa58-44e0-af3b-d62ca2974777.md) · *ft*

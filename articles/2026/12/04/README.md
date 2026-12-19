@@ -1,6 +1,6 @@
 # 2026-12-04
 
-102 articles · [December 2026](../README.md)
+111 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,549](0a8308e0-8ab0-4c34-9ff6-1a49fb9b5793.md) · *ft*
 - [Tesla chair points to ‘progress’ on SpaceX merger](0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d.md) · *technology*
@@ -21,6 +21,7 @@
 - [Norway’s Feddie distillery takes the road less travelled](33f68380-774e-4ff4-ae91-d49b650ea904.md) · *ft*
 - [Six crucial moments from Nvidia chief Jensen Huang’s Senate testimony](1a0de6c1-1796-4b4a-b803-87d56a705c49.md) · *technology*
 - [India’s parliament is getting bigger. Will that make it more democratic?](f92c9a54-ef34-48c0-a7be-270175eb9f02.md) · *ft*
+- [Transcript: Warren Buffett — Great guy or PR genius?](b908fca0-f939-47b8-a361-d84f641847bf.md) · *ft*
 - [Nvidia stock tumbles as new AI concerns spook investors](d4683754-27ca-4f4a-af3c-665924c0580f.md) · *markets*
 - [Anthropic data centre partner looks to raise $5bn in first post-IPO deal](e72636f9-7cc4-483f-b280-7244627dbb56.md) · *markets*
 - [Is France heading for a debt crisis? With Alexandra Roulet](f81d5092-889b-482d-ba59-d24ca04f8852.md) · *technology*
@@ -48,6 +49,7 @@
 - [Bitcoin plunges below $42,000 on fears AI could crack its security](3e510b20-6ac5-4051-878b-f6c85515e5ac.md) · *markets*
 - [Transcript: US senators eviscerate Jensen Huang over AI chip smuggling](37d70292-9f11-40a1-b698-1cb25ae45e73.md) · *ft*
 - [Transcript: Is France heading for a debt crisis? With Alexandra Roulet](4def59dd-0361-4f67-ae2e-1984744c8483.md) · *ft*
+- [India warns on inflation and makes biggest rate rise in four years](95fa1e73-acfe-4cb2-aafd-48bea2a665a8.md) · *ft*
 - [FTAV’s further reading](5477cfa0-a925-47c0-8b84-f6a5504a19ce.md) · *alphaville*
 - [Immigration high on the agenda for Spain’s rightwing coalition talks](831bedc8-ff28-429e-aea4-5e5646debc29.md) · *ft*
 - [Indonesia and MSCI](3f0535df-5489-4a49-b7b0-9e5dcbf7df1c.md) · *unhedged*
@@ -58,10 +60,12 @@
 - [Quangos offer ministers a convenient alibi](c0dffc84-262d-44d4-85e6-2b367d1a828a.md) · *ft*
 - [UK’s growth upgraded most of any G7 country](5c1f846f-1999-46c4-bf54-650f5dca1ad0.md) · *ft*
 - [AI-led attacks pose ‘significant’ threat to economies, OECD warns](e679c206-424e-4ccb-a84d-33278344b0ab.md) · *technology*
+- [I See Buildings Fall Like Lightning film review — vivid drama of young Britons living in the shadow of soaring rent](f2662309-f437-4c64-9bad-6582344e4608.md) · *ft*
 - [BBC warns that AI companies pose ‘real jeopardy’ for UK media](633894cf-74a2-4aeb-a7ad-6eb3bd804c58.md) · *technology*
 - [‘Grand Theft Auto VI’ sparks outrage in China over Taiwanese flag](5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a.md) · *technology*
 - [Mini Crossword Number 138](9888abc4-4597-4143-93e5-7904086f80ef.md) · *ft*
 - [New York companies splash out on luxury office bathrooms](1548f9ac-ec16-4b0f-8e6f-399f0ad12016.md) · *ft*
+- [Word Circle Number 138](cc90bb34-6fb3-46d7-9163-9f64c14f7234.md) · *ft*
 - [22 reasons to buy resin](8e764978-f318-4b93-9d26-29a9882159a8.md) · *ft*
 - [Binary Puzzle Number 138](ed1d9231-c5bf-4c1f-8ddf-38028db0def5.md) · *ft*
 - [The humbling of Jensen Huang](85e78bb6-9e5e-4acf-a0c2-1290c81d1c46.md) · *technology*
@@ -74,6 +78,9 @@
 - [All I want for Christmas is a DIY upskilling course](c0357119-bf42-4c33-a5af-dd16e5143f65.md) · *ft*
 - [FT Weekend Magazine Crossword Number 822](c68aca88-04e2-449b-ac63-00168e8055e7.md) · *ft*
 - [What’s the matter with Britain? Martin Wolf talks to economist John Van Reenen](f59c350a-6b03-4671-9da7-ee7f78bb7874.md) · *martin-wolf*
+- [King Gizzard & the Lizard Wizard are audaciously far-out on new album Entropy — review](94e23cb0-3b62-48c0-acc2-4b33abb4da89.md) · *ft*
+- [FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’](9789cfbe-a418-41cb-bdc4-80fffb5ab9e4.md) · *technology*
+- [China steps up to avoid UN climate science body running out of funding](3f4cd809-8f46-44d5-88a7-4cbb188db03d.md) · *ft*
 - [UK housebuilders are paying the price for fire safety foot-dragging](845fb0f2-6718-4c79-9fa0-0f7b5bac19fd.md) · *lex*
 - [Buffett’s ‘one of a kind’ example for investors](fe0e5d7c-253d-4ed1-a370-1bc71244a4c9.md) · *ft*
 - [US economy unexpectedly loses 6,000 jobs in November](6d88cf08-9b7b-419e-b8f9-dab49c6552ba.md) · *ft*
@@ -81,6 +88,7 @@
 - [Anthropic refuses to provide MPs with ‘serious’ report](53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a.md) · *technology*
 - [Buffett and the spirit of American capitalism](13ddd14d-a92d-43ef-ab72-cbab12fe3bfc.md) · *ft*
 - [Hizbollah stages protests across Lebanon over disarmament drive](9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b.md) · *ft*
+- [We know what works in schools: this government plan is not it](a5a44550-b6e6-4ec9-81e1-3afdf3765d7f.md) · *ft*
 - [Weak November payrolls unlikely to change Fed’s view of benign employment conditions](12629015-c1b2-4376-aa03-99fe4e14df06.md) · *ft*
 - [BA owner braced for ruling in £500mn Avios tax case](5d3b9d3d-f41b-4c75-afb7-81f29e2fb797.md) · *ft*
 - [Nato simulates massive co-ordinated cyber attack on Europe](e3c959c0-9501-4404-b3a4-473e6b1c2826.md) · *ft*
@@ -96,6 +104,7 @@
 - [Stockpickers: Paragon Banking, Optima Health, On The Beach](8cf51acd-7d7d-4543-bf93-d43b5fdc4104.md) · *ft*
 - [India overhauls tax relief system for offshore transactions](9de2648c-9542-4a88-b5ac-3554f0cac087.md) · *ft*
 - [What should I cook, eat and drink this festive season? You asked, we answered](c683bf1c-20eb-4679-a0e2-f05134fff721.md) · *ft*
+- [John Bolton sentenced to six months in prison for mishandling classified documents](6fd7b7de-ee44-46da-959e-6ba98f758aa0.md) · *ft*
 - [Burnham close to hiring new AI adviser after months-long vacancy](1f069bc4-fa61-4723-ad73-7ef96590fd1c.md) · *technology*
 - [FTAV’s Friday charts quiz](ec49c98f-7415-4a2e-a15f-4f13fad490b2.md) · *alphaville*
 - [Kazakh billionaire charged with $4bn fraud by SEC](cab52a5f-f4b6-431d-9450-b9fd81d86910.md) · *markets*

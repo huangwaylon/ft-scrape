@@ -1,7 +1,8 @@
 # 2026-12-09
 
-124 articles · [December 2026](../README.md)
+128 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,553](ec440696-62dd-4265-b36e-23051ede1d28.md) · *ft*
 - [Trump threatens Ukraine aid in fighting his friend Vladimir Putin](ef794f58-7f86-4d1f-b6e4-0717279c2f30.md) · *ft*
 - [Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’](1fa0453e-6c7c-4057-a78b-6ae33618f001.md) · *ft*
 - [Nancy Pelosi calls for ‘transformational’ action in next Congress as she prepares to retire](66aef22d-8994-4120-be03-9e99f1e5f94d.md) · *ft*
@@ -59,6 +60,7 @@
 - [Bridge: Optimistic contract requires perfect timing to succeed](98010dc8-dd7a-4209-b1fa-5d23b83ddafa.md) · *ft*
 - [11 art sales that go to a good cause](cfc2d9a5-e11f-47d0-acae-648690cb7211.md) · *ft*
 - [Iran holds public holiday to conserve fuel](6c151e05-38f5-4273-9c49-e893ac92254e.md) · *ft*
+- [Israel’s Gadi Eisenkot strikes vital coalition deal](1e21f9cc-ee22-461b-af53-af242f44c3f6.md) · *ft*
 - [The global struggle to regulate ‘robo-bosses’](571b1c82-6380-4990-af52-759c88786a6e.md) · *technology*
 - [Water companies to face sliding scale of public control, minister says](3d7ac83d-c44b-4c65-9a9f-3575a456b95f.md) · *ft*
 - [Apollo puts John Zito in pole position to succeed Marc Rowan as CEO](eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5.md) · *markets*
@@ -107,7 +109,9 @@
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](be0a2292-cab1-4673-8e6b-60a009b2faa4.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](c2d7c531-7172-49af-bded-6ca567035adf.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](d6c52be6-dffd-41a9-88e4-a1ad34a19afa.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](d73fa30a-1a05-4249-8240-c7573d3a3553.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](da3eaf16-4372-42c5-9138-4d65b97a7b98.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](dbeff60a-b71d-4a9f-849b-bc12cb93b916.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](e14260f2-1b94-482e-b079-4a16c6dcf195.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](e79e6152-88dc-44c6-a779-3d7a95ca4086.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](f3498a01-3630-4d5a-93ea-f050952165f7.md) · *ft*

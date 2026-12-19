@@ -1,10 +1,13 @@
 # 2026-12-05
 
-54 articles · [December 2026](../README.md)
+64 articles · [December 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,416](0fa312bd-378d-433d-9118-7f934ba612e9.md) · *ft*
+- [FT Crossword: Number 18,550](96203df0-232f-4423-8743-13a71e1806ad.md) · *ft*
 - [Letter: Industry veteran’s view of the ill-fated Odyssey cruise](160a0830-5629-43f4-8ba3-69637968b456.md) · *ft*
 - [Letter: Kalshi calls them ‘combos’, others call them sucker bets](b02963e0-2836-40d8-b971-d08064370e86.md) · *ft*
+- [Letter: Leo’s observations reach beyond the Catholic Church](32d3faab-b7a4-434f-90c4-3b74eae094c2.md) · *ft*
+- [Letter: Is it back to the future with 60:40 portfolios?](0aecb213-a27d-4b45-abdf-43af3f0f0549.md) · *ft*
 - [Letter: What AC Gimson might say of the ‘My Fair Lady’ review](8540bb13-7e57-415b-b2ba-a7082a94d74f.md) · *ft*
 - [Letter: A plea for a stickier Stilton](b94bfed5-cbae-42d9-8a23-11596549a0d5.md) · *ft*
 - [Letter: Commonwealth’s indifference to Ireland’s path to peace](87d9a49f-1e6b-4a6c-b09f-ff1785510355.md) · *ft*
@@ -17,12 +20,16 @@
 - [James Graham on why we need Writers’ Block](f27d8e29-11fb-40b7-937c-4ed893c36cd1.md) · *ft*
 - [Four exclusive getaways for festive gatherings](659de900-e771-483f-942f-db5f8b26cdb7.md) · *ft*
 - [The improbable maths of Elon Musk’s mega-merger](10685c0e-7a31-4c75-a3a0-cc34aaad4751.md) · *lex*
+- [Set designer Tom Pye: ‘“Paddington” pays the mortgage’](cedd45f0-5141-447c-91a4-20974ba7ad20.md) · *ft*
+- [Should we still believe in miracles?](388ff8af-f568-40d8-bd54-66d4af8e64fd.md) · *ft*
+- [The best red wines for Christmas 2026, from £8 to £200](ebd6c694-1bb4-4ecd-b77f-d2ad974fbc3c.md) · *ft*
 - [Travel writers’ discoveries — and disappointments — of 2026](9a182fa4-ee04-473d-be60-97c34034bba0.md) · *ft*
 - [Something in the Air — the one-hit wonder that captured the spirit of ’69](00a6fbdf-7cf0-4e20-9541-0c3ac1f819db.md) · *ft*
 - [’Tis the season to be saucy](a816e62b-ef47-4136-927f-30cc175d5462.md) · *ft*
 - [After a meteoric rise, crowds in England’s top women’s football league are falling](e64603fc-e859-48e8-bc61-95d37fa89998.md) · *ft*
 - [Advent and the art of patience](692c5fc9-58a5-4cea-91c5-bedf52b501c9.md) · *ft*
 - [Digestifs and digestives: One for the road, and a biscuit for good measure](906f59ec-2b9c-4376-ba73-aa7e357ed48d.md) · *ft*
+- [UK pubs hail surge in festive bookings](fe554fff-ff54-4beb-b0ab-2d0650da6bb8.md) · *ft*
 - [How to have a really great hangover](562e1304-c569-4426-a381-89380ce3c774.md) · *ft*
 - [How panettone conquered Christmas](5868c85c-f597-4442-8d4a-68bd8ce7f5f5.md) · *ft*
 - [A little something to get the party started : The art of the livener cocktail](ab3ef7e7-6446-4337-ab75-057dfeaaa28b.md) · *ft*
@@ -37,6 +44,7 @@
 - [Tory lord chairs bank accused of laundering Iranian money through the UAE](8c86fe9f-945e-4628-b0e3-126c4e14f4f6.md) · *ft*
 - [It’s time to abolish stamp duty — a 300-year-old drag on growth](aaf7c1e2-b7e0-453c-9940-e2363c844119.md) · *markets*
 - [Does the AI panic mean it’s time to stash cash under the mattress?](73a59c73-89c8-4898-a19b-6e7fa5f64344.md) · *markets*
+- [Where have all the ‘cushy’ retirement jobs gone?](d3159b4a-d465-4d28-ab80-c86b94dcf40f.md) · *ft*
 - [How the UK government’s favourite housebuilder was pushed to the brink](bf2fa932-a292-4104-991a-f292009eeab6.md) · *ft*
 - [‘Stab in the back’: Renault clashes with Paris over EU car parts rules](8e542f4d-81ec-4c02-9ec0-6dde82889b84.md) · *ft*
 - [What to wear to watch Pride and Prejudice?](19a3daa4-7e86-45d5-88a1-fb149bb7431a.md) · *ft*
@@ -45,6 +53,7 @@
 - [How long can investors continue to buy the dip?](44e59c50-8197-49a9-a835-f048f0e5b0a5.md) · *markets*
 - [Global Majority review — queasy new drama questions state of global politics](ba531c1b-e765-4f01-aedd-ccd524cb75a6.md) · *ft*
 - [The rise of the populist right is not a mystery](dd5b4b67-8d25-4552-a89a-2d51f837205c.md) · *ft*
+- [UK pharma bill set to fall despite deal with Trump to spend more](e08aca74-6498-4647-8fdc-7971c89f66d6.md) · *ft*
 - [Britain regularly exceeded electricity trading limits with European neighbours](e71c5c0c-6472-4d09-907d-8f2cf1492a75.md) · *ft*
 - [The dispute rocking Major League Baseball](f5f4f524-c74d-41a4-bfbe-d43eb7082e86.md) · *ft*
 - [UK spy chief warns over Russian use of AI for ‘cognitive warfare’](36fc68fb-4170-4901-a3bd-0bdb3a97143a.md) · *technology*
@@ -55,4 +64,5 @@
 - [Fans delay Manchester United match by blocking team in at training ground](60b8aa40-7036-4abc-bd79-b48ecc771b01.md) · *ft*
 - [Eric Trump joins New York hedge fund targeting ‘special situations’](015dc78a-f867-441e-8059-1148447c826e.md) · *ft*
 - [OpenAI and Anthropic accelerate plans to overhaul encryption systems](f98a5a08-f757-44ad-935b-27ea0b0a43ac.md) · *technology*
+- [Mercedes workers agree longer hours to avoid closure of German plants](3472604a-9cec-4ad8-88f4-2fc7cb02e45a.md) · *ft*
 - [Apollo settles lawsuit over alleged sweetheart tax deal for founders](39e3b81f-9a41-4e77-b1cf-cc75ca863a0a.md) · *markets*

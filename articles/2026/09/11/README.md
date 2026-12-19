@@ -1,6 +1,6 @@
 # 2026-09-11
 
-115 articles · [September 2026](../README.md)
+116 articles · [September 2026](../README.md)
 
 - [Correction: S&P rules](bf82586b-172c-4ec4-9494-206ab03489c8.md) · *ft*
 - [Letter: Northern Europe taxes retail portfolios differently](d54eda70-7583-4cd2-98eb-a28671367fab.md) · *ft*
@@ -58,6 +58,7 @@
 - [Vladimir Putin given friendly reception at India Brics summit](d8127be2-633e-415d-8e5f-82981ad551d4.md) · *ft*
 - [The HTSI women’s AW26 fashion special](67be9e3d-064e-408d-ba8f-41335edfe86e.md) · *ft*
 - [Celia Birtwell on Hockney, Carmen rollers and the feathers of Moulin Rouge](f1333f1c-a459-4992-8681-996c7727a981.md) · *ft*
+- [Miuccia Prada and Raf Simons: an interview with fashion’s power couple](b3342a9f-7b4d-4504-9afc-97c2cb68220b.md) · *ft*
 - [The perfect impracticality of the ‘wow’ shoe](95717e6f-2cc0-4d25-856d-2817008806ac.md) · *ft*
 - [Andy Burnham’s blind spot](91a15b04-e7f5-4a44-8a2d-4bf1dfeffb20.md) · *ft*
 - [IEA warns of ‘lost period’ in global oil demand](ab6f6433-1f23-4153-a02b-7984d14734c6.md) · *markets*

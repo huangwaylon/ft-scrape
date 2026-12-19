@@ -1,10 +1,11 @@
 # 2026-10-16
 
-105 articles · [October 2026](../README.md)
+112 articles · [October 2026](../README.md)
 
 - [Indonesia stocks plunge after MSCI says market could be cut from indices](753fa2ed-1763-462b-a4c0-ded9b53baf3c.md) · *markets*
 - [Letter: An original and brilliant piece, good enough to save](9fe72500-248c-4ff7-8b89-45f7dcd0cfef.md) · *ft*
 - [Letter: Don’t take one data source to be the complete picture](ee2e81c0-45f7-402f-9ceb-c047d7233f65.md) · *ft*
+- [Letter: Sustainability reporting matters beyond finance](82ecbbf1-a4c0-4b74-ad8f-1dd184bc93d3.md) · *ft*
 - [Letter: A Brexit rerun can’t ignore freedom of movement issue](b90b7664-e8ba-4c04-a189-d46590032eca.md) · *ft*
 - [Letter: Badenoch gives this closet Tory reasons to be cheerful](c60c70b6-ee93-4f1c-b749-57ba73d55b2c.md) · *ft*
 - [Letter: Warming climate requires longer fashion inventories](794465a6-0c5c-414d-90dd-0c48315b93e0.md) · *ft*
@@ -18,6 +19,7 @@
 - [Lessons in communication for Kevin Warsh. With Chris Giles](cec01eed-5b14-4784-9ccf-1cac07f6309d.md) · *ft*
 - [Art Basel Paris 2026](f2261560-a453-4d44-9459-02fe3efdae5a.md) · *ft*
 - [French-language pop star Angèle returns with stylish album Instinct](739649c1-faed-4ed5-9f70-65eca4584dd7.md) · *ft*
+- [Yangzhou comes to Manchester — and the results are magnificent](dfb16c21-0271-4eb3-9e1e-9489bb815f57.md) · *ft*
 - [Why is the fintech boom failing to improve fin-lit?](4dfcf1ba-0b8e-4198-b0a4-e975ebde9066.md) · *markets*
 - [The perfect artist’s studio? An attic in Paris](96bed528-b233-4bc7-a4f2-82304dc09aec.md) · *ft*
 - [Camille Charrière on second-hand shopping, social media and shame](e7316d9c-a8ca-4b83-b043-a9b04b329140.md) · *ft*
@@ -62,6 +64,7 @@
 - [In Bangkok, central bankers push back on market rate-tightening bets](4c83ec2c-cd77-4f9b-94e6-fdf70af706ef.md) · *ft*
 - [Word Circle Number 131](62977ce7-35d9-41b9-a52e-f6c08f613764.md) · *ft*
 - [Binary Puzzle Number 131](45489e4b-5647-4d87-a381-1238306b4be1.md) · *ft*
+- [Mini Crossword Number 131](9d7af43e-6e27-47ab-bb39-79961aed65eb.md) · *ft*
 - [Is Britain sliding into a subsidence crisis?](3ace7245-3505-474c-9518-b3d5ae5d1a33.md) · *ft*
 - [The once-obscure tech at the heart of the green energy trade war](bc221890-6718-4792-967c-9828e96f38af.md) · *markets*
 - [How Africa’s ‘wall’ to hold back the desert unravelled](13cbc4f0-6c8f-4b95-bbe8-7eb03a547727.md) · *ft*
@@ -86,10 +89,12 @@
 - [How to value anything with one simple question](0c7188db-2ab2-4b41-a7ea-a4e8b795e173.md) · *ft*
 - [You Can See Everything film review — Elizabeth Holmes documentary is a mind-bending revelation](312bd81e-1fe6-4b88-a9a5-f6889980039c.md) · *ft*
 - [India police detain ‘Cockroach’ leader again to head off new protests](15922d6d-421a-4b33-a329-45443491e1be.md) · *ft*
+- [The hunt for Fed October](5b36d8a4-49f1-4877-8719-2db984c13081.md) · *ft*
 - [Trump has failed to listen to voters on inflation](a0a143ac-6a48-410a-b121-92f293b0ad6d.md) · *ft*
 - [Citi becomes latest US bank to restrict AI agents from accessing accounts](f49c8e39-f07f-4177-9948-aabe55e5ed91.md) · *markets*
 - [Andy Burnham urges SNP’s John Swinney to team up on devolving jobs support](cc22b728-dee4-4a3f-a52f-fb3f09aa30e0.md) · *ft*
 - [Apple set for UK legal fight over iPhone tap-to-pay rules](d05f87bf-225b-43f9-86e6-2f9537cd75c6.md) · *markets*
+- [Welfare reform is possible: we did it before, we can do it again](86038629-9b53-4859-bc59-a67fb0059c37.md) · *ft*
 - [Can consultants reinvent themselves once again?](ff9756a6-6339-47ca-ae9b-efd00e019fe3.md) · *ft-view*
 - [Looming UK tax rise puts bankers on edge](2b0e3eae-8eae-449e-9492-ac036b0fe143.md) · *ft*
 - [Alexandr Wang, Meta’s AI wunderkind](7477e462-c899-4841-a5cf-c01706e23982.md) · *technology*
@@ -101,9 +106,11 @@
 - [Olly Robbins wins payout over Mandelson scandal sacking](5b9c0cfa-849d-40a2-92bf-0bd2e2b58871.md) · *ft*
 - [US illegal border crossings from Mexico near 60-year low](e98c5079-0c9a-4747-afa7-7bc9725795cd.md) · *ft*
 - [It’s nearly FT Alphaville’s 20th birthday. We did a chart show to celebrate!](95e1b194-7dab-4f69-87b4-27535772cf18.md) · *alphaville*
+- [Israeli settlers attack Palestinians carrying out olive harvest in West Bank](432c9cff-b86f-4712-8e64-56cf3895d687.md) · *ft*
 - [Rich make millions by flipping private jets](35db7c20-ba9f-4ceb-ba14-5c62ce316028.md) · *ft*
 - [Oil hits five-month high of $110 on new escalation in Middle East](8ee22d89-03eb-48dc-99a5-27555373a89c.md) · *markets*
 - [Transcript: Burnham — straight-talker or loose cannon?](f1e709e3-e0eb-47fe-844b-de658942c40b.md) · *ft*
 - [Apple blames ‘extraordinary’ demand as foldable iPhones sell out](7b236286-ca1d-4063-a728-7f968a638b8f.md) · *technology*
 - [Healey says new Heathrow runway would boost ‘growth’ despite Burnham wavering](d2d5efc6-e2e6-4342-a402-ada4b6c042ef.md) · *ft*
 - [FT Crossword: Polymath number 1,409](e506a564-5e2b-43d9-92ca-c1f3bd024123.md) · *ft*
+- [FT Crossword: Number 18,508](d8a97a91-cf4b-43a2-b2cd-34ec485bd7a5.md) · *ft*

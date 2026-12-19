@@ -1,7 +1,8 @@
 # 2026-10-23
 
-104 articles · [October 2026](../README.md)
+118 articles · [October 2026](../README.md)
 
+- [Cyber security flaw threatens millions of websites](e4087243-ff82-4e2a-9fa1-652ee8c46bd2.md) · *ft*
 - [Letter: What Nietzsche might make of PM’s hope mantra](c98bfea4-b71a-4848-b604-eeda9b1667c2.md) · *ft*
 - [Letter: The big challenge for CFOs in current reporting season](7fcc3ae8-ac13-4e36-bb02-fbdbe15df8cb.md) · *ft*
 - [Letter: UK needs a credible plan to bring down its debt](1ba7d43b-1f0c-4d5e-9432-e55708bd5eda.md) · *ft*
@@ -22,6 +23,7 @@
 - [Superdry is latest brand to enter Argentine market](ff93c256-0562-4279-8a3f-34707711cf58.md) · *ft*
 - [Milei’s economic reforms under pressure](bba22699-a32b-4c1e-bc19-8a53de122fc9.md) · *ft*
 - [Wealthy travellers boost Argentina’s tourism](4efc4898-769e-4b3f-807f-0685c2903cd0.md) · *ft*
+- [Tehran’s cafés offer a brief escape from war and economic crisis](0910ef9b-30da-4ea4-8991-f62af1f9d07d.md) · *ft*
 - [Risks to peso as Argentine elections loom](c97986bf-6d3a-47a9-834c-173228454c3d.md) · *markets*
 - [Could Peronism return as Milei’s popularity falters?](ecfefa34-a0c3-43c5-b892-21c715a355a4.md) · *ft*
 - [Argentina in global trading sweet spot](f1e6e30a-7f2b-49c9-bc8d-ef3821c9695a.md) · *ft*
@@ -30,6 +32,7 @@
 - [Caught between the US and China](0ce7d049-b264-47da-9aaa-08b33941585a.md) · *ft*
 - [AI oversight needs a different model to banking](f98be079-49af-45c8-9954-ea3bd774c585.md) · *technology*
 - [US pension giant Calpers retreats from Big Tech as AI rally falters](e842173f-6f9f-4115-9e5f-a0f06f0df18d.md) · *markets*
+- [Students seek to oust Serbia’s strongman in Sunday vote](26f97311-f72c-40a8-bc89-c46740f9cdc0.md) · *ft*
 - [Michael Kiwanuka: Fudge album review — tale of struggle and rebirth takes on new meaning](df3c833b-05eb-4273-95dd-73d990c22bb2.md) · *ft*
 - [Interior designer Beata Heuman talks taste](7f8e36d6-b044-4610-bdd5-db56c77a0c4f.md) · *ft*
 - [Hokusai: Thirty-six Views of Mount Fuji is a jewel box of a show](79623f4e-c92c-477e-8baa-2e55bdbb097a.md) · *ft*
@@ -41,20 +44,27 @@
 - [Scientists probe link between early brain development and conditions such as autism](01085941-f97f-44a1-8a37-f7bb84955e49.md) · *ft*
 - [Does the UK overtax banks?](d66ab794-72e9-447b-b6f4-a633dd9fda91.md) · *ft*
 - [Rolls-Royce nears taxpayer subsidy deal to develop new engine in UK](b0d490eb-d136-4114-87d4-d7b013d9cb11.md) · *ft*
+- [Credit insurers cut cover on struggling UK housebuilder Crest Nicholson](6b7b5f61-3550-46ac-a032-4163164c0af0.md) · *ft*
 - [How a transatlantic mega-merger fell apart over a leadership tug of war](e114059c-308d-4d8e-8127-f88b0faca879.md) · *ft*
+- [Summer heatwave linked to 50,000 deaths in Europe](00471cd9-c579-4205-a573-b38a0237ddb8.md) · *ft*
 - [US is prepared for long stand-off with Iran, says Trump envoy](70379a26-c20e-4501-aec9-a9a0089cdd3d.md) · *ft*
+- [Transcript: US prepared for protracted stalemate with Iran](e91195c9-049d-408a-9236-40aba6653c8c.md) · *ft*
 - [Ukraine seeks to move customs checks inside EU to avoid Russian drones](ab922590-7f73-4a84-a3bd-a42cf80c92f7.md) · *markets*
 - [Is Mark Zuckerberg being greedy? Let shareholders decide](876baf7b-f8a6-43e7-b03f-7813ab50f87a.md) · *lex*
 - [The dispute that blew up a $34bn deal](51df7b68-927a-49a5-b596-3b867695b102.md) · *ft*
 - [Transcript: Why oil hasn’t ruined the global economy. With Rory Johnston](a2cb5f68-abca-45fa-a8a5-024a630a91a2.md) · *ft*
+- [Transcript: Breaking down the bond market](19f6d127-a371-4fc2-b0e6-8d2dd547b77e.md) · *ft*
 - [How nervous are bond markets about France?](9aa4549e-26f4-4963-94eb-50cf0fc0b8f9.md) · *alphaville*
 - [Healey to promise end of ‘pointless paperwork’ for small UK companies](9193784c-9b3b-4626-bd69-15806b0221ed.md) · *ft*
 - [Serbia’s Vučić faces tough election as fraud fears mount](575c54b3-b194-4338-930b-3f446da5044f.md) · *ft*
 - [Winter arrives in markets](ce0e9d68-c63f-4666-9909-512b929e6284.md) · *unhedged*
 - [FTAV’s further reading](ddd17044-0b38-446b-a973-d0ab80d5738c.md) · *alphaville*
+- [Volvo Cars shares plunge as much as 30% after it swings to loss](deb209b5-a5ed-4d24-a470-636ecc1e3668.md) · *ft*
 - [Omer Arbel’s wild cocoons in Washington](0fdb8de4-4790-49d9-904b-390a209da684.md) · *ft*
+- [How multispecies-friendly is your habitat?](a57bafcf-1bd7-4501-8c7a-e73c16b962c2.md) · *ft*
 - [Alexandra Shulman on saying goodbye to the family home](75153d9f-ce43-4f59-97a8-903a5f4a68e1.md) · *ft*
 - [Selling the devolution dream](785e1f2d-2b24-4863-a70d-3629cf568fbd.md) · *ft*
+- [September inflation keeps BoJ on tightening course](f968f40c-ecc8-4981-ba60-a826f808505b.md) · *ft*
 - [Why the UK should greenlight both Jackdaw and Rosebank](34946f6f-ccd9-4de5-9f57-136e1a0e2064.md) · *markets*
 - [Anthropic strikes deal to launch European consultancy](df70bf20-e809-48d0-8485-f8f514a7fbc4.md) · *markets*
 - [Fall, fuel rod mishap and failed exams plague US nuclear revival effort](bcc464cc-9d12-4b15-866d-64642de66ca8.md) · *technology*
@@ -80,14 +90,17 @@
 - [FT Weekend Magazine Crossword Number 816](6c4a86fb-eeee-4cb3-ac17-cc943dd15353.md) · *ft*
 - [KKR founders back Valencia in deal valuing football club at €1.25bn](f75c25c2-4164-4dfc-9d56-fc6a86704c47.md) · *markets*
 - [The meaning of Michigan — part two](22554b78-9a26-43ec-b17c-6dddda3e6d69.md) · *ft*
+- [A half-time scorecard for Trump-world](fdd811ed-3186-48f9-8f6b-fb66e56f13e6.md) · *ft*
 - [FTAV’s Friday chart quiz](49bd797f-603d-44b2-a7b2-2540e43d6cb9.md) · *alphaville*
 - [Gold drops below $4,000 as ‘haven’ asset joins market sell-off](5a6e15e9-249d-4d59-a140-c51302930a9f.md) · *markets*
 - [Ex-Goldman banker clears hurdle in bid to call former prince Andrew as fraud trial witness](5198b938-2c9b-4bc6-b148-75a45ae9db89.md) · *ft*
 - [What does the Budget mean for your money? You asked, we answered](90afe6b1-0ca9-4795-9665-cab3e789df96.md) · *ft*
+- [Hot autumn](be575f05-41e0-475e-9004-fde4c8784ac6.md) · *ft*
 - [Macron says deadly shooting near Paris was racially motivated](9bf81e98-08b7-450a-a804-51030934646e.md) · *ft*
 - [The biggest ever investment theme has only just begun](c6182105-608b-461e-a274-4b0ae6c224d4.md) · *technology*
 - [Managing a new world of bots and bargain hunters](a7e72609-8b63-4412-ab07-ccd7f685c5ea.md) · *ft-view*
 - [Some Budget tax reforms really are better than others](786adb71-2e7f-4218-b8dc-146bfb1db8b6.md) · *ft*
+- [Burnham should not rush on giving tax powers to English mayors, experts warn](e669f0f9-5042-4554-9cd6-39d2d9fd27df.md) · *ft*
 - [Stockpickers: Aberdeen, ITM Power, Tristel](2aeaf5c1-1fc2-45ae-a6dd-0634384ae9d7.md) · *markets*
 - [The ledger problem](e3bd8426-defb-41d0-8680-81ce72948e83.md) · *markets*
 - [Directors’ Deals: Safestore directors raise stakes as shares struggle](510f7213-e196-4af3-8ba8-fc51cd741228.md) · *ft*
@@ -95,6 +108,7 @@
 - [Donald Trump moves to block certification of Alaska Senate result if Republican loses](b68b8544-4ce9-45d4-b522-cd2f8150e4cc.md) · *ft*
 - [Mark Zuckerberg’s deal to stay in California cheered by wealth tax campaign](859676ae-5fa4-489a-99af-560771dd44a1.md) · *technology*
 - [Russia and Ukraine agree to temporary ceasefire around occupied town of Oleshky](ba33fb18-1dea-4214-9221-228c155a6ac1.md) · *ft*
+- [James Orr steps down from Cambridge management roles](84cc6388-8745-4ca2-8c70-536c89dfe9cb.md) · *ft*
 - [Tory gamblers stood to make nearly £50,000 from insider information, court told](510e9189-bb32-43e0-8bf7-fec4a78ea353.md) · *ft*
 - [Lunch break under threat as Hong Kong looks at longer trading day](bc13b5f1-387e-4fae-927e-d96ac24ea645.md) · *equities*
 - [Turn Downing Street into museum or flats, says Starmer’s cost of living tsar](72a7cfd6-ab06-4638-8db2-94e02ebacab0.md) · *ft*

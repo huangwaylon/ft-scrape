@@ -1,6 +1,6 @@
 # 2026-09-24
 
-131 articles · [September 2026](../README.md)
+133 articles · [September 2026](../README.md)
 
 - [Trump bans major news outlets from White House](c47521b4-830d-4999-94b4-60660426d590.md) · *ft*
 - [Letter: EU has a head start in tokenised securities trading](661351e6-ddbf-4f2a-b76a-6e1983f7cd4f.md) · *ft*
@@ -21,6 +21,7 @@
 - [How gaming is changing the movies](0c8725fe-4491-4074-848e-d8a5f877df24.md) · *ft*
 - [UK Budget 2026 dashboard: the economic data confronting John Healey](fd26680a-2e4a-4ef4-9b7f-4735a30fedd8.md) · *ft*
 - [How to think about the end of the world](9d1192a9-abb7-4a91-9638-4ffa855afbb8.md) · *technology*
+- [Donald Trump’s US no longer a reliable ally, warns Belgium in leaked document](bec22e6b-1267-4d9f-a192-60763a0797c3.md) · *ft*
 - [Fed will act to ensure inflation resumes its moderation](deb09c41-668f-4aa8-8b0b-c795474143e3.md) · *ft*
 - [Republicans spend big to counter Donald Trump’s sinking popularity](83beb007-8ef5-45e9-9edc-62eb5db46e40.md) · *ft*
 - [Emerging markets shrug off Iran war in record foreign borrowing spree](e3c74df4-9131-44cd-bd31-49691112bc85.md) · *markets*
@@ -129,6 +130,7 @@
 - [New Delhi becomes lobbying battleground in fight over Tata](43d16d38-23ab-4f13-ab7a-833a45e7643f.md) · *ft*
 - [Australia’s rival football giants kick off global growth push](19b54cea-1fdc-40ba-b09b-d289b7f39295.md) · *ft*
 - [OpenAI breach of Australian government linked to wider AI hacking campaign](2a77e2f7-3c22-4082-8bb3-492675f46c77.md) · *technology*
+- [FirstFT: The Xi-Trump finale](91f6e99d-b953-4056-ae72-30464b87ab5c.md) · *gillian-tett*
 - [US intervenes in Elon Musk’s legal challenge to EU fine against X](2b863510-9d56-4bf2-a270-52a0ab25a2b7.md) · *technology*
 - [FT Crossword: Number 18,489](a5f21033-ceec-44bb-bd21-fe1152584798.md) · *ft*
 - [Brexit and Donald Trump’s tariffs push UK’s food and drink trade deficit to £21bn](82b3b8ab-4bc5-4f56-b337-77cf5601e02c.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-11-09
 
-91 articles · [November 2026](../README.md)
+100 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,527](b50a7718-2a84-4fbe-a644-3a14fdae1d1f.md) · *ft*
 - [Pope Leo and Javier Milei offer duelling visions for Argentina](67575be7-5801-481e-9097-a1c0ba3ebf36.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: What was Branson’s motto? Screw it, let’s do it](3d64261b-d114-4c74-bc53-8fcb6bb6fead.md) · *ft*
 - [Letter: Spyware scandals require firm action from Europe’s leaders](74bea21c-7b2b-47cf-b92a-285f17cff203.md) · *ft*
 - [Donald Trump says he was ‘only kidding’ about asking UFC boss to be spokesperson](b3acb746-76c0-46de-879a-990602b27a6a.md) · *ft*
+- [China’s producer prices hit four-year high](085c4610-143a-47ad-b546-0587695294b5.md) · *ft*
 - [Trump says he was ‘too tough’ on immigrants as he floats amnesty deal](c82ac9a2-617e-400a-a5b7-e8d6674a80d4.md) · *technology*
 - [Shein dealmaker Donald Tang: we grew faster than we could build trust](109aa143-93b4-4b39-9ccd-4ae5a0cf3004.md) · *ft*
 - [US stocks rebound after AI rout](b8644327-86e7-4d1c-a71f-3fb1d552723b.md) · *equities*
@@ -20,7 +21,9 @@
 - [Europe lowers ambitions for UN climate summit after years of pushback](f17288e2-dd21-49e9-9c62-91b922627d9a.md) · *ft*
 - [Should BP and Shell still own petrol stations?](a4340e1e-a849-4e42-938e-dec328fa13d0.md) · *markets*
 - [How scientists are developing climate-resilient grains](d3032dcb-c005-42e1-be33-f6d92aa4d644.md) · *ft*
+- [Cultural destinations are reshaping Abu Dhabi’s property market](0ff3cad9-973f-4217-9581-c745aa42bf01.md) · *ft*
 - [COP31 president: It is time to turn promises into actions](5a3a8f4b-c553-4ada-af44-1530d65c1e63.md) · *ft*
+- [Climate action is dying just when it’s needed most](a2a21f80-6345-4f74-b289-f00d49ba9ed8.md) · *ft*
 - [The great British corporate sell-off](805f0c1d-795b-4ee0-8fbd-e08ab1be1193.md) · *equities*
 - [Holidaying the Swiss family way](c22e5269-d12f-4a51-9d8f-07860d708845.md) · *ft*
 - [How a Chinese COP could make or break the climate fight](aac270dd-1117-4633-be1b-c286d7f971a2.md) · *ft*
@@ -32,14 +35,18 @@
 - [Lady Erdoğan’s zero waste ambitions clash with recycling reality](8b92fe5c-4abd-4853-aa43-369b669ad9c2.md) · *ft*
 - [Second-home hunters in Alta Badia sharpen their elbows](d7134e6f-f455-4d0e-85d2-d5a1afa1a2a5.md) · *ft*
 - [How London has tackled its knife-crime epidemic](d286c0c5-da17-4da6-bf9a-0ff13b467425.md) · *ft*
+- [How Brooklyn stole Polo](e42b37d2-dc15-4788-b8ce-a444e26aaebc.md) · *ft*
 - [How the UK could borrow more without spooking gilt markets](87a7c28c-deed-457e-b247-cf9bb83d5947.md) · *markets*
 - [Russian military turns to deepfake videos to claim battlefield success](7f36031b-ea90-4a3a-a570-a6c6ff96e45a.md) · *technology*
 - [Palantir alumni launch plan to ‘wake sleeping giants’ of European defence](e6a98d84-eadc-40c4-81b9-bff70d4c70b2.md) · *technology*
+- [It’s time to tell the truth about Roy Lichtenstein](f1fba5a5-8468-4d8e-8376-7726db27be88.md) · *ft*
 - [Estonia accuses Russia of state-sponsored terrorism over hybrid attacks](9d86b87e-52b7-4754-b8b5-0f4da222ec44.md) · *ft*
+- [What Democrats must do now](ea60eed2-f307-425e-8d9a-7bd31d6ea81b.md) · *ft*
 - [Speculations review — how can a play about JFK, Marilyn Monroe and Lee Harvey Oswald be this dull?](6fdda172-c38f-450c-98f8-447f0fe30c8c.md) · *ft*
 - [Tech’s teetering towers](d3f706c8-a936-4395-bcf1-7f8bc2bed99a.md) · *technology*
 - [What markets want from the Democrats](6a69328b-3acb-4a74-a909-92249ad959e4.md) · *ft*
 - [UK diplomacy suffers exodus of China experts](063bd942-cb44-494a-ad8d-5ca6ebbfcc4c.md) · *ft*
+- [BA parent says onerous green charges will ‘kill’ Europe’s aviation industry](4330a15b-f91d-4095-909f-92617b9caf1e.md) · *ft*
 - [Transcript of an interview with Klaas Knot](c3c2d967-78cd-4e32-869a-07e24462f982.md) · *ft*
 - [ECB contender Klaas Knot ‘won’t hesitate’ to act in a debt crisis](4dfbc7b0-1add-4bc3-ab5e-78c18b2ca87a.md) · *markets*
 - [Britain must take a cue from the Nordics on total defence](8c5ce921-d290-4f03-ac14-9a68d872a383.md) · *ft*
@@ -87,9 +94,11 @@
 - [Saudi Arabia’s vital East-West pipeline struck in attack](45dce79e-2758-43f2-a06c-3c56db392f39.md) · *markets*
 - [France accuses Iran of cyber attacks on supermarket refrigerators](176ad787-59af-4900-9efc-8b6f9a247255.md) · *technology*
 - [Are we heading for a demographic crisis? You asked, John Burn-Murdoch answered](d88a9e42-6cd0-4f0e-9f98-fe75b3e92290.md) · *ft*
+- [UK Treasury does not ‘understand’ scale-ups, says former adviser](62f35d30-e015-4672-8b28-ea3d0b3660c6.md) · *ft*
 - [Republican lawmaker moves to impeach US defence secretary Pete Hegseth](ed09fc96-5ad5-4ff8-a8a9-900740c6fcbb.md) · *ft*
 - [Trump hails ‘positive momentum’ towards ending Iran war](4a75299e-a705-493f-91a7-07d3b87ecc4e.md) · *ft*
 - [M John Harrison’s ‘The End of Everything’ wins the 2026 Booker Prize for fiction](b72d6b46-4f8c-4149-8b20-f758d9c82d23.md) · *ft*
 - [FirstFT: Oil price falls below $90 a barrel](6e4100c2-a69e-4f42-a99d-64c056d8592d.md) · *ft*
 - [Trump says FBI is ‘looking into’ Nvidia’s Jensen Huang](cbabf2da-2079-4b69-88e3-0ba84cf8d6fd.md) · *ft*
 - [Supreme Court lets Trump resume building border wall inTexas’s Big Bend National Park](426452cc-61cd-4f68-9fe0-b28161ecffac.md) · *ft*
+- [Trump’s Board of Peace warns of ‘immediate humanitarian emergency’ in Gaza](20dc125b-02e0-4bee-be43-16aa7f8185d9.md) · *ft*

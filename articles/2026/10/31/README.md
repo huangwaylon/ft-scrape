@@ -1,7 +1,9 @@
 # 2026-10-31
 
-60 articles · [October 2026](../README.md)
+67 articles · [October 2026](../README.md)
 
+- [Correction: FT Money](13ef398b-ffd9-4c97-a9e1-3f3d8cb7408a.md) · *ft*
+- [Correction: Patrick Dele Cole’s father](a9a17170-6f73-4417-8462-59875bf40be2.md) · *ft*
 - [Letter: When Jimmy Stewart played a Chicago reporter](18a0c8d2-0d61-410c-89a1-0e4320ea3519.md) · *ft*
 - [Letter: It turns out Mayle’s fiction can be read as a manual too](1442bf4b-9305-4900-9289-f324b91e318f.md) · *ft*
 - [Letter: Empire of the sons](0fd01cd6-89c1-4c43-a1e8-0b8593de594d.md) · *ft*
@@ -14,10 +16,14 @@
 - [Letter: Nervous exhilaration of the night-time runner](cbef81ff-3852-4c36-b0aa-d77d1edf0752.md) · *ft*
 - [Muji takes its China playbook global](e0484ec6-f370-476f-8763-309f3d746ba9.md) · *ft*
 - [Martin Wolf on the US midterms: What’s the risk of political violence?](37e4bc6b-ca6c-43f1-adc2-09cddc56a9ae.md) · *martin-wolf*
+- [‘I’ve been trying a thousand collaborations, but finally this is who I am’ — singer Fatoumata Diawara](cb3fd485-1073-4aed-a2fd-c631b0ab4717.md) · *ft*
 - [Dry taps, sewage spills, power cuts and bad roads haunt South Africa’s ANC](27c8df15-6f09-4097-afad-a0bb63ee98b3.md) · *ft*
 - [Picasso called him ‘the father of us all’ — what explains Cézanne’s enduring influence?](25518903-d402-4423-8c8e-390bd969f81d.md) · *ft*
+- [The secretive world of collecting passports](7506b380-50d5-411f-9b69-dd91d6cc5c43.md) · *ft*
 - [Who gets to sit at the head of the table?](6d453f06-54a1-4fa4-a1e1-5f94113f3ace.md) · *ft*
+- [Switzerland’s cult architect creates a new temple for art](6ac7316d-79ef-4a41-8dab-5141a3836cca.md) · *ft*
 - [Rise in later-life divorces poses threat to retirement finances](6011be91-5865-4a2e-b2f6-614aed08f439.md) · *ft*
+- [The long, luxurious way to Cornwall](628d9ab8-22e5-4a41-a74d-9693a67fcb79.md) · *ft*
 - [Interiors are biting back](745dca0d-531a-4e24-bbca-a273f4ee32d0.md) · *ft*
 - [They got together – and opened a hotel](5c55c82d-80f0-4bc1-bc8c-e52e446f2979.md) · *ft*
 - [A Bordeaux vintage worth waiting for](8b1560f9-cead-4e41-a7fc-dc92279d25a3.md) · *ft*
@@ -49,6 +55,7 @@
 - [The rightward march of Israel](a4978448-b5ab-4890-9ce5-596f4883816e.md) · *ft*
 - [The right to be apolitical](74c46706-a4d9-4c8b-a2e7-7ff6ad811ec0.md) · *ft*
 - [‘We’re working harder to stand still’ — higher earners cut adrift by the Budget](2d7ef638-2efb-42ec-a433-bef55f61d2e1.md) · *ft*
+- [Transcript: Martin Wolf on the US midterms — What’s the risk of political violence?](51b4fb73-5dd1-46eb-92b6-c12c34f975eb.md) · *martin-wolf*
 - [Kane, Mbappé and the cost of star power](6302c529-cf49-4795-937f-dc47ec89c05c.md) · *ft*
 - [Rating agency Fitch hits France with unscheduled outlook downgrade](852b05a1-4090-4aee-afc6-4d4c353ef3cf.md) · *markets*
 - [Chart of the Week: Bond investors may cheer gridlock](9570b122-5418-41e6-b91b-b95af96ec881.md) · *unhedged*

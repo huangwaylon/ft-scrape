@@ -1,8 +1,9 @@
 # 2026-10-20
 
-92 articles · [October 2026](../README.md)
+100 articles · [October 2026](../README.md)
 
 - [BYD is playing the long game in Japan](74ca38b0-368b-4b86-ad4a-78c7578f42e1.md) · *lex*
+- [Letter: AI maths spat recalls those ideas scribbled on napkins](3ef2c2d4-8ef5-46ed-9b1f-c3015bbbad8f.md) · *ft*
 - [Letter: Historical pattern of labour upheaval may not hold true](1e514e57-f7a1-4ae0-93ed-5b70b67ba687.md) · *ft*
 - [Letter: My Porsche-driving boss — left speechless by a 2CV](ddc6d039-c3f4-4b90-af38-e8bc62ddf4de.md) · *ft*
 - [Letter: What co-chairs of the Lancet’s report on the ‘value of death’ say](55e1b2be-4e27-4890-a603-b6c7df8813a4.md) · *ft*
@@ -13,7 +14,9 @@
 - [South Korean data centre builder tumbles 32% on trading debut](cddafc0a-1ae6-467b-84b8-34c172002b6a.md) · *markets*
 - [Australian bank cuts 2,500 jobs as sector outlook sours](8d03e05d-229e-491f-bf04-3a9ab8416682.md) · *ft*
 - [Can Big Tech calm investors' AI jitters?](b41c0be4-b20f-48de-8bbd-b854f3b637bd.md) · *technology*
+- [Law firms and hedge funds restructure to avoid major tax bills after landmark ruling](a9c9faad-7fd3-434c-99fa-7569f4a35e81.md) · *ft*
 - [The Asian designers breaking the hype cycle](2a2b401e-2fcf-4e69-a057-4875146d9b0b.md) · *ft*
+- [AIX sold the Dubai dream to investors. Now it is struggling to repay them](83be85af-1cc5-4661-954e-f671e8f3aa3b.md) · *ft*
 - [The Age of Confiscation — an impressive history of asset freezing and property seizing](e62d3b0d-988b-4558-8368-a4e526ac73a0.md) · *ft*
 - [Marina mania: super-rich compete for superyacht slots](1a9396dc-9acb-4b0b-8427-35ef6832870c.md) · *ft*
 - [The ‘Uberisation’ of Brazil’s working class](3868b320-2c24-418e-b702-c86e2620e4a6.md) · *ft*
@@ -25,6 +28,7 @@
 - [Hire more young people or face higher taxes, ex-M&S chief warns bosses](d56a2be6-7636-4dd1-9256-e3c51e844108.md) · *ft*
 - [Google executive dismisses European fears over US dominance of AI](2202b6a7-9645-4a0f-995b-40f3e939fbac.md) · *technology*
 - [The unlikely winners from Trump’s Iran war](cfa976d5-e320-4ee8-8c86-84733471a4a1.md) · *markets*
+- [Why the UK government is living on borrowed time](dec723c9-54d5-407c-a275-f302344feeac.md) · *ft*
 - [Can Africa outgrow China?](4702e72d-ba3c-43c4-92e7-1dffccddcd16.md) · *ft*
 - [AI debt worries spark surge in default insurance trading](6dd31584-064c-4015-bf5d-e5747799ccd5.md) · *markets*
 - [UK Treasury expected to reignite ‘Project Fear’ row with EU study](4f466ef0-04ea-4bbb-89f7-927f2a4b2f54.md) · *ft*
@@ -57,6 +61,7 @@
 - [The hidden water crisis beneath the American west](ff5859fb-dfa6-4fe5-a5cf-824a98ad32d4.md) · *ft*
 - [Profits rise for US insurers as benefits for elderly Americans face cuts](b101071b-0b47-4cf2-a35f-9ebb04539df2.md) · *ft*
 - [Nidec founder shut down call for accounting probe in 2017, report finds](a663f0c9-dfcd-4c21-8301-89caadedba08.md) · *ft*
+- [Putin’s American friends](f2261796-20d1-4c90-ab3e-246d4aff504f.md) · *ft*
 - [UK to deploy jets to defend Saudi Arabia against Houthi attacks](59a3252c-3ea6-4e1e-bcc7-fef15cce16da.md) · *ft*
 - [HSBC reviews Palantir holding in $9bn Islamic fund](f3d80441-2ab4-4ccb-bf8c-e2b6c040f238.md) · *markets*
 - [‘Protect the NHS’ slogan hurt care home residents in pandemic, Covid inquiry finds](f4bd0c67-5d11-44f4-8b70-4042a9be1cf2.md) · *ft*
@@ -83,11 +88,14 @@
 - [Two rearrested over RAF Fairford incident on suspicion of helping Iranian intelligence](33573324-6eb8-447c-934d-5a992872509a.md) · *ft*
 - [Audit regulator takes control of inquiry into Man City accounts](eb8c6c38-3362-49cb-bfd6-4e164d82966d.md) · *markets*
 - [Carrefour blames French riots as it cuts profit forecast](e02cdb95-e438-4cc1-ace7-fbef5943beff.md) · *ft*
+- [Donald Trump pledges to spend $400mn on Republican Party midterm campaigns](c335e978-1ceb-4254-8c71-793a41e6d0b3.md) · *ft*
 - [Who are the Black Bloc?](f97755f2-8b07-47bf-9c14-7963a701c9c3.md) · *ft*
 - [UAE official emerges as late contender to lead UN](765cb887-05da-4971-9f28-bcf5430f09ac.md) · *ft*
 - [UK bets on a boring budget](50be6960-c609-4849-94bc-7084afc89255.md) · *markets*
 - [Netflix gives downbeat outlook as streaming hits dry up](1b5d97dc-535a-42d9-ac0e-2c00e91c0aed.md) · *technology*
 - [SpaceX and Tesla boards explore potential merger](f2a2a578-5a2e-42ff-b4c9-8bafff271b37.md) · *technology*
+- [Boeing wins approval for Max 10 jet in boost for turnaround efforts](0e99c2bc-873c-4d2d-b5c9-a0876faeb9ed.md) · *ft*
+- [Transcript: UK bets on a boring budget](46eb5df9-a2e8-4d93-9af8-18520ae2aab0.md) · *ft*
 - [UK approves development of Jackdaw gasfield in North Sea](9cfa52b2-77cb-4b53-ad74-badd53f24fc6.md) · *markets*
 - [Lula fast-tracks Brazil welfare payments days before run-off vote](e2bce5a9-0cb2-4166-8a14-3adeb5af6545.md) · *ft*
 - [FirstFT: SpaceX and Tesla explore merger](ae820b11-e085-44b4-a8ca-8e5fa2eeb571.md) · *martin-wolf*

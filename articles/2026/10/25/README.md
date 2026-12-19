@@ -1,6 +1,6 @@
 # 2026-10-25
 
-43 articles · [October 2026](../README.md)
+47 articles · [October 2026](../README.md)
 
 - [SoftBank-backed drone maker wants every farmer to ‘have their own robot’](9fe60016-1520-4bfd-bcfc-f30caa0b1600.md) · *technology*
 - [Australia’s treasurer says middle powers should co-operate to avoid being hostage to geopolitics](653f5a48-94f5-4e92-86dd-7d118e8849a8.md) · *ft*
@@ -23,11 +23,13 @@
 - [Brazil’s Supreme Court extends voting as transport complaints mar election](29033fb9-2dc7-4af0-a2ff-55d1bdd5dece.md) · *ft*
 - [What my most embarrassing job interview taught me](3f333a1c-18f8-4050-ab8e-042536006de5.md) · *ft*
 - [German billionaire says €250mn Bayern Munich deal about more than money](167f7707-c677-4aa3-96f8-d36c9d5eb0ba.md) · *ft*
+- [Audi to build $4bn US plant as it grapples with tariffs](8f034740-12a8-47fe-9010-149f87e70f8e.md) · *ft*
 - [US voters worried about corruption under Trump — FT poll](2770ef24-198c-49bc-8cb8-b9d40108d797.md) · *ft*
 - [Airbus to hold talks with BAE over role in GCAP fighter jet programme](701768ba-b541-491e-bcc5-e76d1baea2fe.md) · *ft*
 - [Students fear AI is about to ruin their future](0a86d4f5-6046-4c1c-89e9-90583cff33f9.md) · *technology*
 - [Will the Fed drop any hints on rate rises?](181316cc-0f4c-4328-b990-ad0d43ce424c.md) · *markets*
 - [Measles surge exposes Republicans’ vulnerability on vaccines](86e2ad4c-4a19-4221-8043-1c26e3354936.md) · *ft*
+- [Britain needs ‘chainsaw economics’](46955baa-a3c0-487c-bf3e-d89430a84516.md) · *ft*
 - [Andy Burnham backtracks on idea of referendum if UK accepts EU free movement](ef271c35-6e32-455a-8463-579788530fd3.md) · *ft*
 - [London’s most famous shopping street bans cars in bid to revive its fortunes](73a2ca6f-29b7-49e5-b8c7-0bde6c4e945b.md) · *ft*
 - [Mark Carney’s energy ambitions boosted by Conservative victory in British Columbia](397d5d63-1d60-4218-b2bd-8ce6e8f527b1.md) · *markets*
@@ -40,8 +42,10 @@
 - [Bon Secours agrees $5.7bn takeover of Bain-backed Surgery Partners](e7b82fe0-db51-49cf-bad4-2168a905652b.md) · *markets*
 - [Britain will not join Canada-led defence bank](1f7924c1-ab63-465d-94b8-e97861e2348e.md) · *ft*
 - [Toyota takes on Tesla and China in humanoid robot race](8bf93407-6b93-4ebb-b54b-f290ebd563e3.md) · *technology*
+- [Serbia’s ex-president Aleksandar Vučić concedes defeat to Student List](546f21f5-22d3-4696-8371-7bef8c0410b3.md) · *ft*
 - [Weil’s incoming leader to walk away from top job as law firm faces talent crisis](0ce8a176-19d9-4fb8-8708-0c3fbd04f89c.md) · *ft*
 - [FirstFT: How Lula pulled off a stunning victory](7d8f8969-7bef-4776-8e32-54249f8d3d61.md) · *ft*
+- [Andy Burnham promises Budget cash to end rough sleeping](8b6b5ec9-a5d6-4c2b-bf83-4317e4018ed8.md) · *ft*
 - [School IB Geography class: Africa’s explosive growth in cities](1a69f577-965e-44db-8084-b3778b86db58.md) · *ft*
 - [FT Crossword: Number 18,515](1dfa31a9-cbc9-4015-b4d2-3e8a341080b3.md) · *ft*
 - [Serbia follows Hungary in showing the power of the people](dde6aa59-d48d-429a-9a29-db2dc5ae418c.md) · *ft*

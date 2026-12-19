@@ -1,10 +1,12 @@
 # 2026-12-13
 
-38 articles · [December 2026](../README.md)
+41 articles · [December 2026](../README.md)
 
 - [Sunday Number 175: Numbers Puzzle](18d35673-a513-4154-af95-e933420ab389.md) · *ft*
+- [Presidential candidate’s convoy attacked in southern Nigeria](26fd3749-d068-4c38-be78-5c8fef95dcc6.md) · *ft*
 - [El Niño casts another cloud over south-east Asia’s data centre boom](f2ef0436-22c0-46f3-91f0-27896bc340cf.md) · *technology*
 - [The horribly high cost of jerks at work](86dca238-6e84-4786-9bda-f6226d77ebf7.md) · *ft*
+- [How Europe’s luxury giants were humbled in China](599a816b-f04a-4588-a8a7-e83915487796.md) · *ft*
 - [AI boom drives record rise in computer prices](f94c9738-82b4-4f29-80db-116f5a722e06.md) · *technology*
 - [Iran is losing control of its proxies](9ae0a86f-c0d3-494b-848e-810a47b06fdc.md) · *ft*
 - [UK petrol cars discounted more heavily than EVs amid battle for market share](54e7396b-b02a-4b04-b720-6a73dd9ccbb5.md) · *ft*
@@ -27,6 +29,7 @@
 - [A desperately needed reset in Israel](4dc32aaf-91bb-40fb-96cb-74752f35e4fa.md) · *ft-view*
 - [A year of unintended consequences](d527a12a-28cf-4497-a8c2-d95828b584ce.md) · *ft*
 - [Everybody should have a 10-year plan](53b656af-955c-4474-9fd6-76dedeb1b5e0.md) · *opinion*
+- [Italy’s leftist opposition hits an impasse in boost for Giorgia Meloni](a822b99e-0ac7-4852-8926-714ac086b4e0.md) · *ft*
 - [US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami](4c3e92a9-8373-4b33-b30b-1f974cab3d06.md) · *technology*
 - [Judge blocks Donald Trump’s attempt to redesign historic public golf course](963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71.md) · *ft*
 - [Benjamin Netanyahu says bid to return to power has ‘only just begun’](0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff.md) · *ft*

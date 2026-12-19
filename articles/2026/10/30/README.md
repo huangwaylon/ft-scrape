@@ -1,6 +1,6 @@
 # 2026-10-30
 
-118 articles · [October 2026](../README.md)
+126 articles · [October 2026](../README.md)
 
 - [Evonik rejects BASF’s sweetened €11bn takeover bid](dfebee73-142f-46d5-95a6-0e895c0ae551.md) · *ft*
 - [Letter: Why Burnham should embrace electrification](3a48bea1-15bc-46b6-b21f-ed62f44b5ec0.md) · *ft*
@@ -31,6 +31,7 @@
 - [Nocturne TV review — Stephen Graham conjures the icy fear of The Silence of the Lambs](0f38b3be-6550-462d-a3a1-d2d8fa8fcc8a.md) · *ft*
 - [Queens of the Stone Age’s Perfecth album review — is there more to life than sex, drugs and rock and roll?](a24077e2-06a0-47ac-9f13-c6d9959980f5.md) · *ft*
 - [Debut album by Canadian punk quartet Piss is an expression of molten rage — review](e8476d2c-a676-4d69-9cfb-2ddeca88f99b.md) · *ft*
+- [‘A pile of muscle’: Donald Trump closes midterm pitch with surreal messaging](b00495d4-c15d-4932-977e-27aebe05ba83.md) · *ft*
 - [Channel 4’s Disney deal goes back to its disruptive roots](9e307967-4b12-42cd-a680-418ef2c572a7.md) · *lex*
 - [Gates-backed miner says China is frustrating DR Congo exploration efforts](d35c065f-0aef-44fa-a0d8-be1e0e5281c8.md) · *markets*
 - [Why Trump’s tech dreams are quietly crumbling](9cc8d4ce-22ec-45d7-8b74-71a1dfe9abcc.md) · *gillian-tett*
@@ -38,9 +39,12 @@
 - [Why you can’t bank on bank shares](92331930-0d78-4029-8719-11a1b0463f28.md) · *ft*
 - [Killer App — Pavel Durov and the story of Telegram](f006c111-e683-4dbb-8104-40a8df131ee6.md) · *technology*
 - [Spotify aims to launch AI music remix service early next year](50286bd0-7158-4347-81d8-011cd164f75b.md) · *technology*
+- [Virgin Media O2 nears deal to use BT’s broadband network](8e2179c6-d27f-4b34-aa3a-693a20ddded5.md) · *ft*
 - [Patients use AI-doctored photos to access weight-loss drugs, pharmacies warn](e990e689-04ac-4328-a5d3-191afc370cdc.md) · *ft*
+- [Europe divided over how to influence US-Russia talks](ba3a2569-3ff1-4bdc-aa78-657efbd13716.md) · *ft*
 - [Russian businessman blames sanctions in £30mn divorce battle](632986d1-e6b3-49a0-b987-98ca7cde6e15.md) · *ft*
 - [Healey criticised after raiding contingency funds for defence](a2f3c16b-0433-4b4d-910a-3e05d3cabbbf.md) · *ft*
+- [UK government accused of ‘stealth’ £1.5bn rise in business rates](ce8ffb3e-f99c-4ab4-ae44-35379cdbef9f.md) · *ft*
 - [CNN’s Kaitlan Collins on political power dressing](0a1112e9-7585-452f-84f2-22c9652840be.md) · *ft*
 - [The former family homes targeted by anti-migrant protests](bbd077da-2328-4be5-97b6-a2a9ea516519.md) · *ft*
 - [Oil spills from Iran’s tanker attacks wash up on UAE beaches](2ae8d419-e495-4aa9-9b00-361770a32242.md) · *markets*
@@ -85,9 +89,11 @@
 - [FTAV’s Friday charts quiz](0e8ed203-f896-4f9b-a600-82a865104c99.md) · *alphaville*
 - [FT Weekend Quiz: Apostles’ Creed, Lionel Richie and REM](ea8c8ce6-2c4a-4a39-ad9e-6ae0783ea2c9.md) · *ft*
 - [FT Weekend Quiz solutions](2fc93394-21e7-41c3-80bb-c871747069c1.md) · *ft*
+- [The super-rich are moving to Athens — what does that mean for everyone else?](89dffe1c-d1bf-4f63-a281-0aecf69796bd.md) · *ft*
 - [No One Tells You: The Last Years of Edna O’Brien — candid revelations by her own son](773a9c71-4ea4-4c79-be9b-f0bc24424864.md) · *ft*
 - [Europe’s EV transition accelerates](a6629e05-5afc-403a-b305-67966854c7e3.md) · *markets*
 - [Iran hits Hormuz tanker with limpet mines in apparent tactical shift](66ba3e98-26f5-46f1-9af3-5854364b4e9f.md) · *ft*
+- [FT Weekend Magazine Crossword Number 817](143a17cf-46d3-469f-85f9-912a7c0570f0.md) · *ft*
 - [Russia observes rare Ukraine ceasefire to allow evacuations](a6e29400-95bb-453e-8cc6-55c54d857024.md) · *ft*
 - [Qatari negotiators return to Tehran in last-ditch mediation effort](293a8f46-dd7d-4d63-a974-150ecafe7e4c.md) · *ft*
 - [Offshore oil and gas workers turn to weight-loss drugs to meet 124kg limit](2a01b14b-8b59-4a5b-af8c-69e8a3cd0550.md) · *ft*
@@ -97,6 +103,7 @@
 - [Weil’s Ramona Nee in talks to join Kirkland & Ellis](baedb8dc-a6b6-48ac-b92a-8c0103a30736.md) · *ft*
 - [Russia’s last major independent newspaper shuts under government pressure](1c294623-62d1-4c12-8ffb-169daa70654a.md) · *ft*
 - [After the US midterms, watch Cuba](1410493e-002e-4917-b261-7033e75544f0.md) · *ft*
+- [UN warns EU over ‘Buy European’ humanitarian aid](4a1e0399-99a0-4f04-862b-529f148dfa5d.md) · *ft*
 - [What we know about the $6.3bn Binance hack](58fee10f-8a99-4e8b-835d-ddba5e434ce3.md) · *markets*
 - [A Budget disastrously lacking in urgency](1ef10df0-9d8f-4d5e-8480-88ee9e00d039.md) · *ft*
 - [Should Wagner save the world or simply entertain?](8a6de225-c584-45f2-a206-a05a5a377096.md) · *ft*
@@ -114,6 +121,7 @@
 - [How to return big cities to pedestrians](e8b9c03f-5741-4c81-a103-d888db7f0242.md) · *ft-view*
 - [Stockpickers: London Stock Exchange, Ultimate Products, Revolution Beauty](9ecae3cf-e434-447d-b177-ecf368a2c3cb.md) · *ft*
 - [How AI might be deployed for better bank supervision](be6723d6-ab63-41ab-ac46-dc870c449da0.md) · *markets*
+- [Directors’ Deals: Rentokil’s new chair buys in as group’s US fortunes turn](71ca89e5-ddfa-452e-abde-ab271307cf9a.md) · *ft*
 - [Healey buys time with ‘pray and delay’ Budget as tough decisions lie ahead](31a3c465-54ab-409c-a59d-873117f143e7.md) · *ft*
 - [$6.3bn in 30 minutes: how the world’s biggest heist unfolded](e84eceda-040b-4e5f-b906-09768085933a.md) · *markets*
 - [US approves $2.1bn sale of Patriot interceptors to Ukraine](321cf4f9-d236-4b50-a52c-c2a21f7c447b.md) · *ft*

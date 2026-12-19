@@ -1,9 +1,10 @@
 # 2026-09-25
 
-123 articles · [September 2026](../README.md)
+130 articles · [September 2026](../README.md)
 
 - [Letter: Why newspapers are hard to find in public libraries](04c32cae-3d39-4b81-b0b9-5f915b9a3f3b.md) · *ft*
 - [Letter: The bankers who promote these ‘drivel’ valuations](bcfe479b-b398-4632-972a-66ef84fdcc50.md) · *ft*
+- [Letter: An alternative to doing data centre repairs in space](9df8447a-a6d1-400e-a7cc-659ab79d5b98.md) · *ft*
 - [Letter: California wealth tax would not be the first such US levy](c4d2c6ca-0adc-4a5b-8270-6d13e77c0ded.md) · *ft*
 - [Letter: Canada and EU are missing the big prize — green steel](03563fd8-9db8-45c2-9b8b-68e89253fdac.md) · *ft*
 - [Letter: Smart glasses: let’s regulate now, and ask questions later](c92eb424-2a72-4d50-8bac-5fa389c0e2ff.md) · *ft*
@@ -14,6 +15,7 @@
 - [Trump welcomes Xi for state visit](db6a5fdf-3990-4655-92e1-b05cb27cb082.md) · *ft*
 - [Indian stock market will double in five years, says Motilal Oswal’s Raamdeo Agrawal](dbe10037-caf0-475c-b05e-692df41c31eb.md) · *ft*
 - [Transcript: Bond bombshell](63fda535-d4e9-4702-8b35-d5bdc6b3cb50.md) · *ft*
+- [Pomp prevails over substance as Donald Trump hosts Xi Jinping](cdff194b-8106-4f71-b5b8-d0dbaf2c4d79.md) · *ft*
 - [Australian insurer draws a line under Greensill with Credit Suisse settlement](e4f618c7-de09-429b-b9ed-b665730de937.md) · *ft*
 - [Bond rout pushes US mortgage rates past 7%](3e4907f7-194c-4f74-a06e-9b3dd50666d7.md) · *ft*
 - [How to be a middle power in a superpower world. With Jenny Bates](f2f1e432-e949-49e1-bcc0-97f4ede8b466.md) · *ft*
@@ -22,7 +24,10 @@
 - [Quest for funding fuels invention](9bacf375-2c03-4a8f-9c98-556ece4546fd.md) · *ft*
 - [Legal advisers on private capital deals pick up the pace](9ca7fff7-3162-4923-a1c3-0b0043ac20ef.md) · *markets*
 - [Blue-sky thinking aided by lawyers yields vital support](8929f51d-31f8-42dd-8e3f-cbea69198d97.md) · *ft*
+- [Guggenheim director Mariët Westermann on making ‘art histories’ in Abu Dhabi](3be6afae-0c2b-4674-8a09-a019705da2ee.md) · *ft*
+- [Mass claims regime in UK faces questions on who benefits](54f7971d-70b5-41a2-a69f-05ffd9bf8758.md) · *ft*
 - [Pharma deal fever boosts flurry of highly complex mergers](f0e181e9-c6df-4a3d-95bf-21f602b7c293.md) · *ft*
+- [Pro bono legal help for the displaced to fight back](0231c481-64fc-4e0b-8e93-1010b6b0f9da.md) · *ft*
 - [AI wrecking ball fractures billable-hour fee model](937d6708-d085-476b-ac8f-1a2154f00b2c.md) · *technology*
 - [AI pressure grows for law firm business models](2390e0c8-7211-4140-90b9-83518a72334b.md) · *technology*
 - [The curious case of Issey Miyake’s Madame T stole](d80c4870-6644-4940-add1-94d68d55f8d2.md) · *ft*
@@ -62,6 +67,7 @@
 - [US bond sell-off pushes long-term yields to highest since 2004](c5af4151-2c14-481b-8145-f5ec1f43a3f4.md) · *markets*
 - [FTAV’s further reading](4d9a6492-bd8c-43ca-bca8-309aa8f43ab6.md) · *alphaville*
 - [Fitzcarraldo – inside the chicest publisher on earth](fad8bcc7-6963-4d81-8aa4-f88869297cdb.md) · *ft*
+- [Poundland owner demands £30mn for chain it bought for less than £1](8c61f284-46d0-401c-bf05-ca5aeeae2e6d.md) · *ft*
 - [The dangers of devolution dogma](067a98e2-4a72-49b2-ac7f-3897305650bd.md) · *ft*
 - [ArcelorMittal to shutter Ukraine plant after Russian strikes kill workers](218f8e15-8c1e-4ed4-9d51-7879faca8e73.md) · *markets*
 - [Airbus offers divestments to secure Brussels backing for space merger](6f6c698a-e1eb-4ce0-b4b0-6c54cdd67850.md) · *ft*
@@ -72,6 +78,7 @@
 - [Should an iced coffee really cost you the job?](476700b2-3054-471a-86b6-a411a6995703.md) · *ft*
 - [Mini Crossword Number 128](93d2473a-ca37-4727-8ba4-2f7697e29ea7.md) · *ft*
 - [Julia Jacklin only gets better with rewarding album The Gem](db491595-a093-4e7d-9cd2-a41ad42f122c.md) · *ft*
+- [Binary Puzzle Number 128](1f5dd78e-7409-4b84-ac5e-758cb57e1329.md) · *ft*
 - [Gilla Band demand complete attention with latest album Pugnello](4b5a6fe3-8aff-44ac-b5ac-09e75eacdda8.md) · *ft*
 - [How to give your garden the ‘wow’ factor](c1a78fa4-572d-421c-ade5-e8ab8789275e.md) · *ft*
 - [Rebuilding LA, the Eames way](289ee7fe-8c1d-4607-b70b-a2ccc7308d12.md) · *ft*

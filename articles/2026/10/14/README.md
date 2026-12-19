@@ -1,8 +1,9 @@
 # 2026-10-14
 
-109 articles · [October 2026](../README.md)
+113 articles · [October 2026](../README.md)
 
 - [Letter: Recalling a grandfather’s navigation mnemonic](867d0d43-2766-40e8-b484-a4402566ca90.md) · *ft*
+- [Letter: Cycling commuters](b1c03d29-9767-4e83-bff8-1064e51e020c.md) · *ft*
 - [Letter: The PM is wrong about non-compete clauses](d3da34a4-2d74-4fc6-b1cd-da75e35505bd.md) · *ft*
 - [Letter: If whey skyrockets, can we expect cheese prices to fall?](5757c8af-691b-4e0a-83d1-09373f0f09d6.md) · *ft*
 - [Letter: Extreme heat is not just a risk for pregnant mothers](eddc0c42-1353-41fa-9854-9083f5f716d3.md) · *ft*
@@ -34,6 +35,7 @@
 - [The battle over the AI-led future of banking has begun](8c6a7595-9403-44f3-81ac-a2e5ceb37459.md) · *technology*
 - [Recipe: a winning way with cabbage](16d1bfb1-8dcb-43bd-b313-a980d89f4284.md) · *ft*
 - [Military briefing: Houthis expose limits of Saudi Arabia’s vast arsenal](afa0a322-ad2a-4d49-aa0e-81f15a01c3a7.md) · *ft*
+- [VisionQuest review — the conclusion to Marvel’s TV trilogy sorely lacks fun](2cce2b21-cdd5-4f2f-98df-7cf7e69b4b56.md) · *ft*
 - [After ‘Selling Sunset’, can Netflix’s luxury agents sell Dubai too?](6fadf158-93ca-4327-8b72-b3e6189384ef.md) · *ft*
 - [The Nobel Prize is not an exact science](d28b0dec-80a1-4160-8614-9a84917e707a.md) · *ft*
 - [Healey set to pay for Budget giveaways without more borrowing](08b9bbe6-0637-497e-af6d-464dd41e6121.md) · *ft*
@@ -47,6 +49,7 @@
 - [Move over New York and LA: red states are the new home for art](6a8811f5-18bb-4ee1-97e1-2e931db6972d.md) · *ft*
 - [UK’s Schillings sets up private investigations business with US law firm Clare Locke](42209791-2167-4c4e-81a0-f610a981b745.md) · *ft*
 - [Patrick Drahi’s creditors strike back](cd8b1aaf-abd8-4c75-afb2-11683c675016.md) · *markets*
+- [Transcript: France’s Marine Le Pen readies for fight with EU](9adb4937-5905-4095-95d8-99587186efad.md) · *ft*
 - [Gold Fields mounts charm offensive to woo Northern Star investors](3cad49d9-4c88-46bc-bddd-7b237a399a7b.md) · *markets*
 - [Maybe R-star never even existed?](76cd58f0-3a5c-4715-8879-d83c90ab6f2c.md) · *alphaville*
 - [Le Pen casts doubt on future EU funding for Ukraine](45e8941a-9f4d-4186-baec-eef5be5ce495.md) · *martin-wolf*
@@ -65,6 +68,7 @@
 - [Is this the greatest Versace collection in the world?](eb0be26c-8ff7-49b8-b232-fc283aaebf22.md) · *ft*
 - [BlackRock pulls in $205bn to take assets to record high](63e3c39b-357f-4a87-adf0-090c60c929a7.md) · *markets*
 - [Who should we leave our pensions to?](f8f302b1-3859-45dd-9e45-b5e9149c6f51.md) · *ft*
+- [Théo Mercier’s world of curious things](29b75e40-0aa0-443c-9acd-a03845a14436.md) · *ft*
 - [Ajay Banga’s unfinished business](0e57c134-bb4b-44f1-85be-7780a0a21d9f.md) · *ft*
 - [Giorgia Meloni criticises Trump’s diesel deal with Putin](178041cc-c9e7-4bd9-8c6e-7967931dcb33.md) · *ft*
 - [Marine Le Pen: ‘All the warning signs are flashing red’](73cfaf41-d3ea-4202-bd9b-f355c9e5b504.md) · *ft*

@@ -1,13 +1,16 @@
 # 2026-11-24
 
-72 articles · [November 2026](../README.md)
+91 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,540](b8287a34-2ff5-44eb-bbbb-7bc5ba8b876d.md) · *ft*
 - [China wanted families to put savings in shares not homes — then markets fell](45c49a84-53cc-44ed-9aab-0dc79f564278.md) · *equities*
 - [Japan’s Sanae Takaichi isolated on world stage](13ea1195-a0e7-4b19-8316-d56042ac2678.md) · *ft*
 - [Donald Trump decries California’s death penalty commutation as a ‘shocking act’](2de3b26b-6569-44a5-b8b8-8a4be9243d0c.md) · *martin-wolf*
 - [UK to seek closer ties in EU deal](680ace5c-f3aa-4d55-9a98-4a277deae26c.md) · *ft*
 - [Anthropic closes below IPO price as tech rally fades](c0cb932a-076e-4471-8009-91749fde5f47.md) · *markets*
+- [Narendra Modi rebukes India Inc](eefd9be8-828e-4a75-a661-b2a4893062e7.md) · *ft*
 - [OpenAI engineer possessed dozens of meeting recordings, say US prosecutors](f860152a-6bd6-43f7-8ba1-4a6ae94d6565.md) · *technology*
+- [Letter: Imagining a less racy, more mundane future for AI](c08e527d-a69b-439f-86b3-b6c0cf96fa5f.md) · *ft*
 - [Letter: Westminster can learn from Notre-Dame’s restoration](d7d9e2f7-46de-4e5d-aa3e-7433209b4b10.md) · *ft*
 - [Singapore is no backdoor for US chips, says PM](6ca21b39-ff62-42e0-9695-9220b438f7eb.md) · *technology*
 - [Does Jensen Huang’s return to Nvidia mean the chip group is too big to fail?](ecdc724e-5923-4e57-9d72-c6551c9634f9.md) · *markets*
@@ -17,44 +20,57 @@
 - [Has the Birkin bag had its day?](a02e3faa-fe65-4a92-9add-ee38b96af83d.md) · *ft*
 - [Artists are obsessed with curtains. What’s the big draw?](c36e6488-87bd-4c2e-b94e-429d1d4eb5ac.md) · *ft*
 - [Hotel groups push into branded luxury apartments](17cf3373-d5e1-4161-b1d2-b10e3b0dfdf8.md) · *ft*
+- [European fertiliser suppliers curtail production as energy prices soar](97e74bf5-081b-4f56-900f-36f1fd3b0e20.md) · *ft*
 - [Belonging by Sonia Gandhi — a riveting, personal portrait of an Indian dynasty](fa36caaa-85d8-4fac-82d6-a33fba093b28.md) · *ft*
 - [My top 10: Jackie Wullschläger’s Musée d’Orsay favourites — away from the crowds](75da1516-b0b1-4f40-a67d-992a32208054.md) · *ft*
 - [Britain bought fake C4 explosives for Ukraine](b5873050-2b90-4889-bbf6-902234e51e9f.md) · *ft*
 - [Pentagon delays Patriot missile shipments to Ukraine](02db16f6-808f-44b4-98dc-fe47f6a04d33.md) · *ft*
 - [We are the ‘Tesla’ of ratings, says tiny agency behind private credit boom](26739054-0455-449b-9566-97fb4986088d.md) · *markets*
+- [Aldi slashes product ranges as Lidl gains ground](dc339083-12ff-4a83-92c6-6afdf71185df.md) · *ft*
 - [Hargreaves Lansdown is being untangled with AI](0da0e206-5fda-4bab-89a9-4d43340fbd3b.md) · *ft*
 - [The political tide is turning on US audits](b7726a77-5f25-4c9c-8900-1609479b34b8.md) · *markets*
+- [‘South Africa cannot continue this way’: the unravelling of the ANC](c1986225-a487-4153-8b03-8d68058fa6ee.md) · *ft*
+- [The London Museum — history runs deep at this spectacular Smithfield site](b2cb775b-48ec-47e8-b07c-86f0d799e94d.md) · *ft*
 - [‘Something bad is happening’: Compass reignites City of London exodus fears](eb2618d4-46db-4d1b-bdc8-62c69c07cb16.md) · *equities*
 - [SpaceX-Tesla: the directors negotiating the biggest merger ever](2585e45e-9133-4215-a2d8-e1275e1033b9.md) · *technology*
 - [The spies are coming for Big Tech](c96c40c5-6b07-4433-b65f-19105e9ccb44.md) · *technology*
 - [Transcript: Does Jensen Huang’s return to Nvidia mean the chip group is too big to fail?](348fa9ed-ef1f-447d-8a37-0c16592dd653.md) · *ft*
 - [Compass exit should spur London to beef up its bench](d23b5a83-0ada-4d94-adb1-de826a896174.md) · *equities*
+- [UAE’s hopes for top UN job could rest with Ed Miliband](60e00f06-c3ac-43d5-a90c-e1b2be5a1d2b.md) · *ft*
 - [What are you thinking? It depends who’s asking](a547a707-0ddd-4e45-b2e4-b29dabb72057.md) · *technology*
+- [Committee of MPs set to criticise Heathrow’s third runway plan](f6816dbe-2108-415c-a32c-9c6fd7a2d959.md) · *ft*
 - [Burnham warned disability benefits review risks increasing £40bn bill](9d384d2f-e0d2-4a69-b377-fb5bc1e7d091.md) · *ft*
 - [EU to seek changes to UN climate talks process after COP failure](f01d609c-485d-4d1d-ac0a-5fa1fd5c7612.md) · *ft*
 - [FTAV’s further reading](c2f852a1-7677-411e-8017-9148577fb5c4.md) · *alphaville*
 - [The non-league football club at the centre of a boardroom battle](5a756dbf-fd0a-4dfb-81dd-a20069b00505.md) · *alphaville*
 - [German industrial giants launch trading house for rare earths](bfcb8ee8-97cc-4ef0-8234-3a8da0d3a814.md) · *markets*
 - [The Jensen put](74408261-9cb4-41ae-8d4f-3a1a9ce72930.md) · *unhedged*
+- [Sanofi strikes $41bn deal as patent cliff looms](94e3ca43-cf90-4566-90df-86dd6a1554b2.md) · *ft*
 - [Labour’s plans to take back control hit an old snag](5d42ba2d-88c2-494c-b794-8c883b735466.md) · *ft*
 - [Democrats widen graft investigation into Donald Trump Jr-linked groups](90858eba-0c00-4e10-bcca-31ae34bd835d.md) · *martin-wolf*
 - [Roche says breast cancer pill could be best-selling drug ever](6c2b8be7-2c74-4920-a4fa-5c90e164eae9.md) · *ft*
 - [Ousted BP chair Albert Manifold to join Aggreko board after IPO](99b832dc-dd09-4eac-8121-dacc246a306e.md) · *markets*
 - [China extends pause in controls on critical mineral exports to US](9104866d-f69e-497d-aeb9-f7e0db59f143.md) · *markets*
 - [Russian navy licks its wounds as another warship is sunk](ef3cfa29-4613-426c-9b87-dd76664e6859.md) · *ft*
+- [Untapping Chartreuse — the world’s most mysterious liqueur](cdc793c5-8735-4c02-bbe8-65e41f1358e4.md) · *ft*
 - [Iran flogs singer who performed without hijab](d4902274-2e3d-447a-83b8-312cf7306d56.md) · *ft*
 - [The Further Mis-Adventures of Cliff Booth film review — Brad Pitt takes Tarantino’s stuntman for another spin](559d0f05-d22b-4ac1-9b5f-ae712ba6cd51.md) · *ft*
 - [Bank of Japan to continue rate normalisation in 2027](94863aab-4c10-4e93-b3d8-63a764efa409.md) · *ft*
 - [COP31’s fossil fuels fight and the limits of carbon capture](76791e9d-c24a-4a81-89a5-70bd757aa583.md) · *markets*
+- [EU edges towards Made in Europe deal for UK cars](b37579ba-a811-436b-bc00-95f5bfbb7fd9.md) · *ft*
 - [BlackRock wants to launch private market ETFs. Because of course it does](77678ba7-c93f-4d29-b101-b99931b065e9.md) · *alphaville*
 - [Dealing with an energy market both tight and loose](789a1d95-53fa-460a-9c91-ed16a3b8473a.md) · *markets*
+- [Heat-related death toll hits record high during scorching English summer](e2bb2efd-ff2d-4961-8970-493fa593a5b0.md) · *ft*
 - [CrowdStrike bucks Silicon Valley’s invincible-founder trend](fda29491-ca21-4172-9889-52ffc6d4a25d.md) · *equities*
 - [Jensen Huang’s return should not stop tighter US chip controls](55a32e72-2cee-4a7f-874f-0936e2581a8a.md) · *technology*
+- [The Rohingya need more than a court judgment](abb97f11-5e8f-43b0-a780-8b83b3aeecdd.md) · *ft*
 - [How Donald Trump helped orchestrate Jensen Huang’s return to Nvidia](98ec6911-bb0c-42c1-8c5e-5eebf40dc918.md) · *technology*
 - [Is the SEC cutting red tape on pay or torching safeguards?](3740b4ad-0ab2-47cb-8369-a0a3562e370a.md) · *markets*
 - [MI5 warns UK companies supplying Ukraine military about Russian sabotage risk](d9f17145-cdc0-424a-bace-7147a971d0ab.md) · *technology*
 - [Banks regain some ground in the private credit tug of war](bf403337-6e87-4aba-a306-17d63fbf1a81.md) · *markets*
+- [Houthi attack on Riyadh’s PIF Tower injures 11](ecdf59b6-c78b-4703-bc26-8d085d7b9d24.md) · *ft*
 - [Jim Ratcliffe’s Ineos in talks to sell French car plant to BYD in US production shift](a175e762-4114-42e0-8d97-3631a26fb66b.md) · *ft*
+- [BioNTech founders to raise $1bn for cancer start-up](00eace12-390a-492d-ae91-639ae0ac93f5.md) · *ft*
 - [Iraqi government to take control of Kurdish-held oilfields](5b03bc34-79a5-4c90-8b92-17b27b19098e.md) · *ft*
 - [Shanghai’s powerful Communist Party boss toppled as Xi Jinping escalates purge](02240d42-ccd8-4b4d-b0e3-49a04c950eea.md) · *ft*
 - [Black Friday Sale Now On](d7a7b7e3-9fe0-45f1-ab12-479b28d509bd.md) · *alphaville*
@@ -65,12 +81,15 @@
 - [Ex-Petrofac executives accused of paying millions to win $3.4bn of contracts](f6c2d0f7-b096-48fb-96af-931c33ec54ba.md) · *markets*
 - [Court ruling hands African football trophy back to Senegal](fb58a7d8-d3f5-427e-bbb8-8488e6b7dfca.md) · *ft*
 - [Venezuela unveils $240bn debt pile ahead of historic restructuring](5975ac9e-20a2-4c20-a0e8-805892253272.md) · *ft*
+- [EU warns France and Belgium to put public finances on ‘sustainable path’](20e28c3f-31b8-40d2-bbb7-ee3f92ede6ac.md) · *ft*
 - [Beauty has become a risky business](770ea8b8-e272-492b-81f9-72b726d8487e.md) · *ft*
 - [The expanding boundaries of the Ukraine war](bdc970b8-e99d-4668-8e64-dcefdc80bcd6.md) · *ft-view*
 - [Jensen Huang says he still does not believe in succession planning](cd1831d0-c3f1-4705-b8e2-badfb5e39764.md) · *technology*
 - [Huawei convicted of conspiracy to steal trade secrets and bank fraud in US trial](6c64b8b8-531c-4eea-8fd0-90c4c4967ab9.md) · *technology*
 - [Argentina expected to suffer technical recession in blow to Javier Milei](7ad64c80-64d2-4516-9400-1fbad546b0fe.md) · *ft*
 - [Is the Booma-Huang a bad day for capitalism?](32e2579e-fbb1-47d3-b2f8-e71484eb2d39.md) · *markets*
+- [Transcript: Is the Booma-Huang a bad day for capitalism?](378b2b5a-571b-4392-b400-cc9be43af166.md) · *ft*
+- [FirstFT: Trump shelves plans for deals with Russia](6f89d7f9-563e-4c80-b071-e1bfeecbba7b.md) · *martin-wolf*
 - [Nscale says it has option to stay private as tech sell-off threatens $35bn IPO](189d0c46-3c66-420b-af7d-a1d0b78d68ac.md) · *markets*
 - [Contraceptive pill use plunges among young British women](48727f80-4ab3-4485-aa9b-07aabcf71f71.md) · *ft*
 - [Shein to pay $100mn to resolve US allegations it deceived customers](0128d44e-8ca1-49b8-868b-b8fe0e4824c6.md) · *markets*

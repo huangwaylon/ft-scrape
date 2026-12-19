@@ -1,10 +1,11 @@
 # 2026-10-13
 
-127 articles · [October 2026](../README.md)
+137 articles · [October 2026](../README.md)
 
 - [China faces uphill battle to wean tech firms off Nvidia chips](9dbd99db-6b0c-43bd-b7be-849f129df098.md) · *technology*
 - [Letter: PM’s work experience promise faces hitch](2366d20b-2b1a-4e91-89b5-091bea8e396b.md) · *ft*
 - [Letter: French sovereign debt: here’s the number to watch](6b0e032f-df5d-4f8d-8304-7a69088e71d7.md) · *ft*
+- [Letter: He may have ‘checked out’, but Archer’s books live on](6cb31330-2a25-4808-8aa0-0cec23988009.md) · *ft*
 - [Letter: California’s billionaire tax could do more harm than good](ebe7cef2-9ee8-4a32-bb5d-862ae55dc599.md) · *ft*
 - [Elon Musk picks a fight with Reliance chair Mukesh Ambani](50619f1f-2b8f-47d6-a374-66fe891524c9.md) · *ft*
 - [IMF upgrades outlook for UK as AI drives growth spurt](4a7a7282-74a5-4d12-8294-6dd0d4802d88.md) · *technology*
@@ -12,9 +13,11 @@
 - [Pakistan’s hard choice on Saudi Arabia’s war in Yemen](7da76744-99d0-43b0-8682-b927a82096f7.md) · *ft*
 - [Chip stocks slide after ‘casino’ comment by Broadcom boss](e16f0422-cf75-4cc9-962d-4605e421dc63.md) · *equities*
 - [Asia warned over zombie companies](ee4105fc-aa85-47ef-aa64-1fc3f344d740.md) · *ft*
+- [An election supercycle could push Europe to the right](7659c460-28ab-462a-8a9d-09f3964f33aa.md) · *ft*
 - [Sulphur scramble poses latest threat to global food prices](e4ad9ed5-76e0-435c-a46f-6fe53ab1cedf.md) · *markets*
 - [Selling a home? Think documents before decor](080dfd83-3d5b-4256-a002-3e61e4c0a1c8.md) · *ft*
 - [Biotech start-ups turn to reverse mergers to fast-track listings](987c9d16-f77c-4307-a9a8-66d67da5f658.md) · *markets*
+- [Unreliable Boyfriend — Chrystia Freeland’s roadmap for dealing with a chaotic superpower](6cfc1469-df2d-4f56-953a-77a15ed26e1f.md) · *ft*
 - [Will Accenture survive or thrive in the age of AI?](15ae6a2e-6010-4d78-a752-2eeeca1e1c55.md) · *technology*
 - [Lee Krasner and Jackson Pollock — a marriage that sustained and constrained](62c98c67-c646-4642-b6be-2b701c071ee7.md) · *ft*
 - [Landowners should look to regenerative agriculture for their future](f304f929-62b7-4c15-8da4-5dcfb78b8117.md) · *ft*
@@ -23,6 +26,7 @@
 - [The best gilets for finance bros](f01b8a11-559f-4a65-a642-246b78bbdd93.md) · *ft*
 - [Criminals could walk free without controls on AI use, police watchdog warns](2caa52e1-637a-4934-802e-418b649b4c12.md) · *technology*
 - [HR doesn’t need to be the CIA](16e1d29b-3680-4712-b8e7-ed4a4125041a.md) · *technology*
+- [Complaints about UK companies’ conduct rise sevenfold](c16b5a2d-f653-494f-9c18-587685f34bc2.md) · *ft*
 - [UK chances of keeping £3.8bn bitcoin haul rise after High Court ruling](bbe24952-d66f-480e-b0a8-94339d75bc48.md) · *markets*
 - [Why Trump is going for Zelenskyy’s jugular](1724a30e-cf50-4a4e-ade8-bca72ea4b9a1.md) · *ft*
 - [Time review — David Tennant and Siobhan Finneran are outstanding in profoundly moving prison drama](e9ea1664-2329-4e77-9d70-d7a13a03428c.md) · *ft*
@@ -63,10 +67,12 @@
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](45a2794b-4c6e-4947-834d-8e457198af0a.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](538c0a50-8f7a-41c4-a167-feff87fae160.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](56f4a46e-3ae5-4aea-8cf3-71506b286091.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](5b020a7a-1eb5-4ea5-ae73-c153b388d6aa.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](5f82c254-f2dd-4996-a016-be45bb88e7cb.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](5fc161ee-2745-4049-b9f1-bdbdcd73a7ac.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](739d367b-4ca1-4b54-a394-c81f820e876e.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](763bf1f5-9b5d-4f7e-b865-b16d7a9a313a.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7a7ea98c-b9c9-4d3b-b1f2-3d6362864b0a.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7c5ef096-132f-485b-b0b3-ed582e045c46.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7f4aeb55-5865-4c89-aac1-e2493d42522e.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7fedb70a-a18c-40f2-a5ea-eac1487c615b.md) · *ft*
@@ -83,6 +89,9 @@
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](bf0f38e7-a885-4a58-b72a-98301826ded6.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](bf51fa88-afba-4724-ae8c-926003064dc7.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](ccc6966d-2d0b-45ac-b6dc-319e031d27a0.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](d7546662-7d88-4ef7-8deb-f64471ff444c.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](e9b1396e-2acd-40ec-8b5c-c642f66a0847.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](f0da7ba2-d3d4-4222-a2b4-e98e4a127288.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](fb8cb293-a635-47eb-90ab-b98e65abac53.md) · *ft*
 - [Former DR Congo leader Joseph Kabila to lead new rebel alliance](1a326f59-e28a-416a-9a78-8b013672e1b2.md) · *ft*
 - [Indonesia’s sweeping new halal rules spark business backlash](630328ea-829d-4e5f-a3a8-7ffc33946ef7.md) · *ft*
@@ -100,6 +109,7 @@
 - [Iran has made ‘major shift’ to target UK military sites, says MI5 chief](a0921eb6-637e-4fac-b15d-ea7aef441e6a.md) · *ft*
 - [Ships in Hormuz strait hit by worst spate of attacks since start of war](a4ab83d4-81b5-4336-9569-a0708b41e894.md) · *markets*
 - [Zelenskyy says Kyiv’s partners failed to warn of ballistic missile attack](da00e3ff-4392-46d8-bab5-13b4ccc49995.md) · *ft*
+- [Bulgaria suggests Russia behind ship attack that left 11 sailors missing](c6bd25b8-ef9e-41a3-90d2-29c132e10ec2.md) · *ft*
 - [Gulf oil production rebounds ahead of increase in Iran war hostilities](e4c33601-88e9-43fc-b920-1cecc2709dbd.md) · *markets*
 - [Elon Musk becomes Republicans’ biggest donor for US midterm elections](f7e3debb-613a-4b33-8f57-341a493693de.md) · *ft*
 - [Why we need a proper conversation about death](900ff462-3cbb-41af-9a29-1e4aa3d0ab4e.md) · *ft*

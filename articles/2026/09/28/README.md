@@ -1,12 +1,13 @@
 # 2026-09-28
 
-114 articles · [September 2026](../README.md)
+121 articles · [September 2026](../README.md)
 
 - [Letter: One hospital’s attempts to harness the benefits of AI](f889b53a-2e43-4e36-a311-99ff1f016527.md) · *ft*
 - [Letter: California grafting](bdba396c-7c0c-4bee-a41e-dbe1bdc2ae67.md) · *ft*
 - [Letter: Miliband’s Israel speech: the Orthodox community view](133afe42-9c8b-400d-b819-3c089b04bed8.md) · *ft*
 - [Letter: Switzerland’s wealth tax is nice earner for the cantons](0c843af5-c3a9-4d5f-b667-12936f89d88d.md) · *ft*
 - [Letter: Seafarers share little of the shipowners’ good fortune](c96187d0-0e49-4b78-9ccb-ff1ba8839ed5.md) · *ft*
+- [Letter: Oh for a Pevsner put-down of Trump’s triumphal arch](6240e376-b13c-4f30-ba77-a78df651828c.md) · *ft*
 - [Letter: Dire warnings around SEC reporting rule change are overdone](8a9d5b51-82d4-41dc-bce3-28a4677c4b4c.md) · *ft*
 - [Donald Trump hosts Anthropic CEO Dario Amodei at White House](fb3aa961-fa28-4dd0-a2ea-cdb03ac8258d.md) · *technology*
 - [Australia’s biggest gold miner rejects $27bn takeover bid](bce81a18-05cf-43a6-9c86-b3238b732230.md) · *markets*
@@ -15,6 +16,7 @@
 - [Andy Burnham’s first Labour conference as prime minister](ca02d69d-a519-4436-b758-3612fd657edc.md) · *ft*
 - [Rich turn to borrowing against private equity holdings as payouts slow](4838f5d1-44e4-414e-a092-c738db47d7b9.md) · *markets*
 - [How London became the property market’s black sheep](f9c197e8-e163-4ffe-8563-3fe4e9c76f89.md) · *ft*
+- [Ian Rankin’s first standalone novel in decades — and other new crime books](092584c6-597e-4dfb-8678-7ced62335724.md) · *ft*
 - [The crisis at Big Law powerhouse Weil](ba19ec85-c736-4cfd-9a85-4e1ddf1938e5.md) · *ft*
 - [The post-Enron auditor reforms are being rolled back](2ef0c2fa-9626-4785-94cd-65fbf5be5741.md) · *markets*
 - [AI hyperscalers are transforming debt](00f94018-e658-4545-b16e-1bc00e19b754.md) · *markets*
@@ -28,6 +30,7 @@
 - [Kremlin pressures Russian businesses to pay for drone defences](957f68f9-9f74-4857-9773-d3be3ef3f305.md) · *technology*
 - [The Pope and the EU’s holy founding father](6fe783e2-6472-4b66-b126-7f85c8ffef99.md) · *ft*
 - [General Motors warns on US market as carmakers seek ‘safe haven’ from Chinese rivals](b4dde6f6-f91f-4d3e-8ce1-ab8be69dab47.md) · *ft*
+- [UK biodiesel industry attacks rejection of duties on cheaper US imports](1fdf6289-bc99-4263-af79-da1060a09394.md) · *ft*
 - [A message for the chancellor: the time is now ripe for tax reform](aa0a3458-b69d-423d-9654-9ad45c8432d9.md) · *martin-wolf*
 - [EU countries consider Nato-style joint responses to Russian hybrid attacks](5513b441-a575-4c73-8532-cb09216c4406.md) · *ft*
 - [US and China agree $60bn low tariff regime for goods from foie gras to camels](b1ba7dd2-3e3a-4944-b637-ff7db3b636e1.md) · *ft*
@@ -65,6 +68,7 @@
 - [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](79417bb5-c323-40ed-b828-674b01308f18.md) · *ft*
 - [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](79aa2dd7-fb29-496f-aaa3-aaf0ec59b7d0.md) · *ft*
 - [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](8a6a431a-e55b-4be4-9b5c-46b8bce57967.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](8fd2f506-1628-42d5-9533-5e49675fbc1e.md) · *ft*
 - [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](a6cfaf75-d0e0-405d-b568-6eddfc13e80b.md) · *ft*
 - [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](aa562a27-bf88-4d84-a5a6-91e8c33dce99.md) · *ft*
 - [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](b623a9a7-d603-46cc-855c-fd17c71baf67.md) · *ft*
@@ -78,6 +82,7 @@
 - [What is the AI capex breakeven rate?](f83b44e9-406b-4004-9fdb-83357c3ac977.md) · *alphaville*
 - [Why Europe’s centre will hold](7783e1fd-5787-461f-be5d-63dad6eb0150.md) · *ft*
 - [Steve Reich at 90 — birthday celebrations begin for the trailblazing American composer](f33e1ce8-58f8-43ca-a5ed-116501a3f11e.md) · *ft*
+- [Lord mayor of London favourite pulls out over ‘criminal proceedings’ at former firm](9d0437c4-e5ee-465d-92bc-9491c1baff93.md) · *ft*
 - [Nvidia launches record $150bn share buyback](88e87863-4cf6-4c4e-8858-f0099db350d4.md) · *markets*
 - [Tru theatre review — an intimate evening with Truman Capote grows tedious](843bd598-2633-4ffb-8b89-f4e926f26cf2.md) · *ft*
 - [Roll the Calls by Ari Emanuel — agent, provocateur](1c4da96e-9f4a-492a-bcd0-255dd84927fd.md) · *ft*
@@ -88,9 +93,11 @@
 - [The money vs message election](a2bbb03f-d628-4ea4-8e1d-f5f3b677d536.md) · *ft*
 - [Pass the popcorn: New York’s film-goers are on the warpath](baf9dc2b-a8dd-430a-8a10-4d246ed9301e.md) · *ft*
 - [MFS owner blames Barclays for collapse amid fraud allegations](2fbf264c-20c1-408e-b5a7-eb8b99dfccfb.md) · *ft*
+- [Evonik rejects €10.3bn BASF bid to consolidate chemicals industry](f7f9d03c-cb01-45d3-8148-1c9f3fcc4501.md) · *ft*
 - [SpaceX’s Starship rocket reaches orbit for the first time despite engine failure](6729bceb-2480-42b4-9308-51ef7728c181.md) · *ft*
 - [A TV series shows Britain is woefully unprepared for war](65da4f68-2699-4491-a38d-bcc18cde14ac.md) · *ft*
 - [Post-Covid economic inactivity was much lower than thought, ONS says](78ec0e04-d6db-41a9-a2eb-a794c80d270c.md) · *ft*
+- [Russian drones hit Kyiv science academy and hospital](e423eb7f-ec97-43ed-9b75-cad8e81ac86b.md) · *ft*
 - [Without a resilient economy, central banks have limited choices](4aa021c0-7ffc-4570-b4ba-2f90c2d24653.md) · *ft*
 - [Shein shares sink after profits disappoint in first results since IPO](e1696e1f-a54e-4e2a-bbfd-2273f26704cd.md) · *markets*
 - [Meta launches enterprise AI business seeking to cash in on vast spending](fbe0a48f-4d33-42eb-8d2c-79f662c88678.md) · *technology*

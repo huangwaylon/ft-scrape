@@ -1,6 +1,6 @@
 # 2026-10-05
 
-103 articles · [October 2026](../README.md)
+104 articles · [October 2026](../README.md)
 
 - [Flávio Bolsonaro takes commanding lead in Brazil election](028da85c-0e1f-4f1b-ad04-eac78c4f18c0.md) · *ft*
 - [Letter: Here’s a favourite read from my childhood](f72bbeb0-190d-4312-93ff-5cce40f70804.md) · *ft*
@@ -52,6 +52,7 @@
 - [Top Monte dei Paschi investor backs Intesa’s sweetened €34.5bn takeover bid](0d3884be-a2c4-4914-a0a2-f22af8ef3857.md) · *ft*
 - [Saudi Aramco chief warns world’s oil stockpiles are ‘scarily thin’](53e88a8d-65b5-445e-82ee-aee253a32094.md) · *markets*
 - [Former prince Andrew seeks judicial review of police searches](7a00c5b9-62b5-4101-a5f0-ebf828dc6a90.md) · *ft*
+- [Brazil’s Bolsonaro dynasty closes in on stunning comeback](1ab64d24-0f32-4dc8-86b5-20d06e3b3588.md) · *ft*
 - [Greens’ anti-Zionism motion narrows potential base of support](31a03cac-da1e-47ff-b261-e91f6d0b5e77.md) · *ft*
 - [Nvidia’s $20bn licensing deal with Groq faces lawsuit from jilted engineers](93ee425d-9ac7-4543-8cc9-fef2e0670787.md) · *technology*
 - [Yemen launches push to retake territory captured by Houthis](a48af44e-84fb-4ce9-b7ce-d1895d0a0f05.md) · *markets*

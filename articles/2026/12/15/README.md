@@ -1,12 +1,13 @@
 # 2026-12-15
 
-120 articles · [December 2026](../README.md)
+125 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,558](1ce07137-dd5a-4648-90c4-5258ab8725a1.md) · *ft*
 - [UK government must start ‘afresh’ on social care, says Louise Casey](d579b8ed-77db-4843-a1ef-f46a816d35c5.md) · *world*
 - [G20 starts in Trump’s Doral golf course](25bbbe74-ec15-43da-9a24-b0fec0914784.md) · *ft*
 - [Correction: SLICC](87eb9771-8e32-4d47-b086-1e193c7f97ef.md) · *ft*
 - [Letter: Why getting to the point is harder than it looks](a0ebea0b-cb48-4ac0-b9ee-ecda690eb314.md) · *ft*
+- [Letter: The jobs AI cannot replace](66d0540c-c9cf-40c7-a1b0-628d4c721114.md) · *ft*
 - [Letter: Bismarck’s legacy is no cause for nostalgia](762057b3-6e91-4667-ba54-4beda058c7f5.md) · *ft*
 - [Letter: Collective pension schemes shift risk from the old to young](2491afe5-e9cb-407d-b91e-a2d9bd97c662.md) · *martin-wolf*
 - [Sajjan Jindal’s big bet on cars](839bc893-fff3-4b97-9483-04cfc49af1f0.md) · *world*
@@ -18,6 +19,7 @@
 - [From gondoliers to Gen Z: the rise of the Italian slipper](8f40dc1a-3f7e-438c-a2f6-311121611238.md) · *ft*
 - [First he founded Frieze. Now he’s reinventing chocolate](7de960e9-4a7b-41cb-9a8e-1fa266904f31.md) · *ft*
 - [Relais d’Amboise: five stars, at the foot of a fairytale château — and less than €200 a night](a929666f-98de-4233-a56d-9786c7c7b26a.md) · *ft*
+- [French business chief warns of worsening jobs market](ed92223d-10d4-49c2-b15c-81d942bbe8e9.md) · *ft*
 - [Dubai investment group failures leave thousands chasing their savings](9ecaf4ca-432a-4f4b-8de2-4b258274cc6e.md) · *home*
 - [Scotland’s financial sector seeks to return to the top table](037f5b13-df26-45b1-9aa7-25bf8c6d3588.md) · *markets*
 - [Meet the Boston builder-influencer taking matters into his own hands](0494cd30-d2b7-4d69-ac9c-a655ae5c7cea.md) · *ft*
@@ -72,6 +74,7 @@
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](09664cec-6200-44c5-8376-c0270ac4c137.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](0d03f954-8b15-48be-80d9-bd8c7db42057.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](0d969044-b8be-4d8b-a662-b1e0a260b4ea.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](0e7ad237-f634-4940-8f45-878cd15774af.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](15fa69db-2aaf-48df-97d6-77e748d9992f.md) · *ft*
 - [G20 summit: Trump says Zelenskyy should resign to secure peace in Ukraine](20c8b381-cea0-4ad4-b26b-02fd89c126af.md) · *home*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](2769a1d8-1ccd-4f54-b84d-e83a48cc02fb.md) · *ft*
@@ -84,9 +87,11 @@
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](3d7ff25b-ecb6-43dd-b4d6-04ddd93f15ab.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](4134e710-da73-4b7d-a3bf-1eb19f3716fc.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](433da8b9-5e03-47f7-9457-e1227e5198eb.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](48d43ef5-5dfd-4b9f-a0ad-1f9a11f9ae6c.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](6e1bea42-22c3-4ada-998a-6d9ee88d9e02.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](786a68f2-91df-48e3-bf8a-893159f454df.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](788993dd-4e5f-44ba-b82a-e62e9485a8c6.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](88ceeffe-6488-4d58-857b-6daccf5c141f.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](aff179c3-12ef-43d5-9a88-7c9617760464.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](b8be12ef-7354-4082-a503-71d89d4267a5.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](c6244eee-aa64-4cb2-880b-f93c72c533fd.md) · *ft*

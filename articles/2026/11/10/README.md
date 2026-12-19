@@ -1,6 +1,6 @@
 # 2026-11-10
 
-87 articles · [November 2026](../README.md)
+89 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,528](bb70d3b9-bbfb-4cf3-92be-4f5092b492ee.md) · *ft*
 - [Elon Musk forced to bring Cybertruck production to a conclusion](577b2b0f-c5e6-4e40-b5d8-33171c8571eb.md) · *ft*
@@ -56,6 +56,7 @@
 - [Oil falls below $90 as Trump pulls back from threat to strike Iran](07bdb58c-4557-4def-b8cb-db9be304fd72.md) · *markets*
 - [The index impact of SpaceX’s record-shattering IPO](141176cd-79ce-4633-9def-eaee96db1762.md) · *alphaville*
 - [Bank of Japan rate debate switches to pace and timing of future hikes](b98d07ff-5d89-4782-84c0-6e1e3cb56806.md) · *ft*
+- [From hotel rooms to the treetops, corporate away days get an upgrade](4c68bfe2-5ac3-4bf5-8161-fa0e5a1351f3.md) · *ft*
 - [Have you been spraymaxxing the Door Sausage?](b41acd19-4504-4b85-b67e-9cd1f22b00da.md) · *ft*
 - [Trump is taking the Alamo route](66e74f23-e61e-43de-aaf6-c2b61648da50.md) · *ft*
 - [Indonesia’s vice-president ‘intends to resign’ after qualifications questioned](87f2dfb7-e8b5-4248-9eee-fa3527200fee.md) · *ft*
@@ -88,4 +89,5 @@
 - [US regulator postpones Wall Street push to trade AI computing futures](269b0245-44c4-4e34-94df-202bef642539.md) · *markets*
 - [US commerce department delays Megaspeed’s inclusion on trade blacklist](afb6c960-a910-4d67-9588-73ba3bea5b06.md) · *technology*
 - [Republicans choose Jim Jordan as House minority leader](438a36a5-a711-4fe1-b3d8-83020197a0ed.md) · *ft*
+- [Transcript: Nvidia shares down as Huang affair scandal deepens](a953e19b-f28e-438a-bf22-6d66670a3747.md) · *ft*
 - [FirstFT: Anthropic bankers prepare to increase IPO valuation to $1.5tn](cb451a27-481d-4106-b40f-4a83e3e361fd.md) · *martin-wolf*

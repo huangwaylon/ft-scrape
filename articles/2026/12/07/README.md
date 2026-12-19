@@ -1,6 +1,6 @@
 # 2026-12-07
 
-89 articles · [December 2026](../README.md)
+97 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,551](0f629e1b-1fd2-4dc4-8c51-e16b1ef4d269.md) · *ft*
 - [Correction: Javier Canalejo](e032cfe6-67b6-4b64-9440-73e8d7f8e56c.md) · *ft*
@@ -8,6 +8,8 @@
 - [Letter: When Alpha-seeking is your differentiation play](c442bad5-efea-4528-a106-cc4116f7e9b4.md) · *ft*
 - [Letter: Banks’ quantum-resistant encryption is costly project](4ab803aa-f637-47d9-bb51-73b7bc0cfcef.md) · *ft*
 - [Letter: Ministers need not master technology to govern it](b6108911-2208-4623-bf28-6eb2cda945e2.md) · *ft*
+- [Letter: How data centres recall the square bullet gun](4c49cf36-8da7-4c3d-981b-118130bff2f8.md) · *ft*
+- [Letter: Labour had a proud record on nature protection — once](fe16644c-8523-44d0-a241-cb16fefa729f.md) · *ft*
 - [Letter: Retired stockpicker takes his gold cue from the ECB](3f12af9e-a94b-4c06-8ef4-2dc7368ef0f4.md) · *ft*
 - [‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher](c84a5ee8-6498-4ff3-a26e-ea8bad804928.md) · *ft*
 - [Wall Street begins 23-hour trading](091cb611-555f-4ff0-b295-cfec7b645651.md) · *equities*
@@ -15,7 +17,9 @@
 - [CEO of Ukraine’s biggest company: ‘We should end war and find a just peace’](9ce1643a-0f44-4ba9-a1c5-3bc54c98c39a.md) · *ft*
 - [Business schools put character building on the curriculum](c68d8a98-509c-4524-b1eb-000ef51347e6.md) · *ft*
 - [What I learnt at business school](0aa4ddfa-f5bf-42c2-b38f-8fcfcc281b97.md) · *ft*
+- [Which business programme to study, when](9646315c-3ee3-456b-be47-cb81c0f6ce87.md) · *ft*
 - [MBA study story: an American in Lyon](3c17dfe3-baa1-4a02-b170-1e82f0b75029.md) · *ft*
+- [European business schools, in data and charts](34741227-54fd-413c-969b-82d55c5b45af.md) · *ft*
 - [How much will food contribute to higher inflation in 2027?](4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b.md) · *markets*
 - [Iese tops the FT European Business Schools Ranking for the first time](4fde2dc1-e222-4f60-9fee-868902db8d45.md) · *ft*
 - [Gadi Eisenkot says he’s formed a new Israeli government](9cf34871-3b7b-448b-a044-91ad3858f542.md) · *markets*
@@ -61,8 +65,11 @@
 - [China signals loose fiscal policy for 2027](d444a055-9470-40ce-9c34-270a86f2efe4.md) · *ft*
 - [MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December](97c756fa-d784-460c-beeb-e67b5efb431b.md) · *ft*
 - [Accenture fires Americas chief over relationship with employee](ae8ec4f9-d4e3-4fa5-a685-e66d63892490.md) · *ft*
+- [How the Swiss teach four-year-olds to be independent](115a9207-6f1b-4c0b-919a-9b0205017505.md) · *ft*
 - [Tesla and SpaceX end talks over blockbuster merger](28e30186-b30d-43b6-bb07-c03611ba39b2.md) · *technology*
 - [Chess: Record entry for Super Rapid as world No 1 Carlsen competes in London](4b378ac8-3bfd-4c09-96db-2f9eb1462ec6.md) · *ft*
+- [Dragon Hill reborn: inside Jacques Couëlle’s French Riviera villa](2359020e-9ffd-49ff-a441-44b4dbe03e72.md) · *ft*
+- [Eisenkot’s gambit to oust Netanyahu](d6584362-f8cd-4fa3-9ea5-833d2b5dac1a.md) · *ft*
 - [How US-China rivalry makes AI more dangerous](106d0898-d734-4ece-973d-621cdd721324.md) · *technology*
 - [The small group flashing a big warning for the UK economy](39a01fe0-060e-45ef-8013-9dbcae2070ae.md) · *lex*
 - [EU’s trade posse turns on the sheriff](3ccae962-d8cd-4c13-9e2b-90077e9fce5a.md) · *ft*
@@ -84,6 +91,7 @@
 - [What happens if AI cracks encryption? You asked, we answered](608e1729-05e2-4d06-aa8c-43ff3c371557.md) · *technology*
 - [Reducing friction isn’t always a good idea](8daaf8d4-dd1a-4c1f-afe8-43080cb75f6f.md) · *technology*
 - [The BBC needs a sustainable financial future](e1e12d8c-a36a-4099-827c-e82fe703abec.md) · *ft-view*
+- [UK demands India ‘immediately’ resolve whisky trade dispute](e3e021bf-7020-427b-8918-4780b28b7f5a.md) · *ft*
 - [Mark Carney strengthens majority as Donald Trump fears fade in Canada](53c04fed-0a4d-4b1e-b737-631d9b0f51e7.md) · *ft*
 - [FirstFT: Chinese smugglers reroute AI chips through Europe](bcdd712b-0dd4-4293-abfa-90f1380ab106.md) · *technology*
 - [Tories promise stamp duty cut on shares and Isa shake-up](1aa9c0a7-a336-4332-8661-b290ff6da497.md) · *markets*

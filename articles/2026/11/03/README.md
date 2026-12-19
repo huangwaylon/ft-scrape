@@ -1,13 +1,15 @@
 # 2026-11-03
 
-280 articles · [November 2026](../README.md)
+310 articles · [November 2026](../README.md)
 
 - [Chinese and Russian AI cyber attacks will be routine by 2028, says GCHQ](131d9506-04b1-49b8-ba79-b0d783219c40.md) · *technology*
 - [‘Quiet quitting’ is real and may be hitting British productivity, analysis claims](d629be83-a1d5-4a08-aa69-93910ce50aa7.md) · *ft*
 - [US to hold first talks with Russia and Ukraine since February](cb91f234-85af-4686-9cc5-6f6189e0304c.md) · *ft*
 - [Reliance gets its mojo back](06e2f3a7-f1db-4d9a-bf8d-92e362893a95.md) · *ft*
 - [Letter: Caring in the community](542df6c7-b619-42db-9d17-5c15c81b2f0c.md) · *ft*
+- [Letter: Why AI tools sometimes need a physical bottleneck](ef73eb5e-923a-4a3c-b21c-1605eb835132.md) · *ft*
 - [Letter: How to wean Britons off their addiction to cash](162d4b3a-9e7c-4a11-883d-773c8d4faf51.md) · *ft*
+- [Letter: This looks like Porsche’s Blockbuster moment](8363dc0d-5c3f-43cd-928e-4f553092c7b4.md) · *ft*
 - [Letter: We treat landlords as the nation’s piggy bank](87c02e32-39d3-4d25-b9e8-15d70183ddce.md) · *ft*
 - [Japan’s interest rates are rising. Will young people lose out?](6cf3452b-ab86-429e-a129-96546c126fc4.md) · *ft*
 - [Rio Tinto creates ‘kill zone’ to halt cane toad invasion](f43d4e2a-7f11-4d28-a069-d4774bfbd229.md) · *ft*
@@ -15,6 +17,7 @@
 - [Australia raises rates to highest level since 2008 financial crisis](60283bdf-e45d-4723-a68e-5a857a5b949e.md) · *markets*
 - [Judgement day for Trump’s Republican Party](7906251c-c903-4e4d-88db-cfe104271b0a.md) · *markets*
 - [The rulemaking ‘farce’ that has banks and insurers at loggerheads](ab54dad5-f9d5-4e6c-b384-500410eb2082.md) · *markets*
+- [Restaurateur Syed Asim Hussain: ‘I use anger as a force for good’](9a5f9454-2aa5-4106-b690-933d0ac3868d.md) · *ft*
 - [Britain’s biggest container port rises by the Thames](dcc01116-e63c-44b0-ad3d-311f5e2f7367.md) · *ft*
 - [Digital ‘Lula’s army’ inspires leftists in France, Argentina and Spain](4e777c1f-d0fa-40ae-97b3-a131a4d0f632.md) · *technology*
 - [Cold War City — how West Berlin shaped its own identity](186bc594-eee9-4e36-9dc0-223942d4d3a6.md) · *ft*
@@ -33,6 +36,7 @@
 - [Western Sahara conflict risks ‘escalation’ as UN mission ends](c2b2a523-da80-496e-9d5f-c17802ee2eb3.md) · *ft*
 - [North Korean hackers expected to take months to launder stolen Binance billions](a6212e33-2175-4957-91d1-8f8f6bc3918b.md) · *markets*
 - [Todd Boehly’s Hotel California](6d1690d2-384a-4c89-95f9-2ca77a2555a4.md) · *ft*
+- [Transcript: Judgment day for Trump’s Republican Party](46a9414e-104e-47a4-9495-c6504390b196.md) · *ft*
 - [AI is making CDS great again](67da8e84-17b3-4371-a1f8-2fbe02997491.md) · *alphaville*
 - [Argentina pitches the EU on food, energy and minerals ‘solutions’](1a81ea73-6dc8-4d94-8cbf-f88891872bb0.md) · *ft*
 - [China halts listings in bid to bolster struggling markets](fec5981d-0c31-4f21-9a37-a1dd1526f530.md) · *markets*
@@ -42,8 +46,10 @@
 - [Virgin Media O2 to cut thousands of jobs](4c0292f4-ca11-45f7-9da8-147fba2e0158.md) · *ft*
 - [US, Russia and China discuss meeting between Trump, Putin and Xi](73c1d1cc-6bb2-43a6-8532-7823e5c1a40b.md) · *ft*
 - [Shell to sell Australian gas stake to Abu Dhabi’s XRG for $1.45bn](28649f64-1c4e-4163-ba2b-8d28c6e37616.md) · *markets*
+- [Asda appoints ex-Morrisons boss David Potts as new CEO](3b0c35d2-78c9-4f8a-9789-fdd76532bd7d.md) · *ft*
 - [Drax lands Brookfield backing for biomass-powered data centre](0ba9fcaf-38f7-4921-8a1e-98ede639651e.md) · *ft*
 - [Asian Cup football tournament in Saudi Arabia postponed](d92053ff-a6fb-4672-93ff-4cb55cb87786.md) · *ft*
+- [Andy Burnham takes immigration politics beyond fear of Nigel Farage](d0a25da5-1875-428e-9f47-8a6a203052cf.md) · *ft*
 - [German car parts giant Schaeffler axes 3,500 jobs](25ce0d50-e7b6-4b14-93bb-ee5da6f747c0.md) · *ft*
 - [Cinven to buy menopause specialist Theramex in €2.6bn deal](79867d48-6d4a-4e5e-ba62-105f7181f6b1.md) · *markets*
 - [US voters prepare to deliver verdict on Trump in midterms](086e9324-9d27-43a7-9334-d743f7cf8626.md) · *ft*
@@ -56,6 +62,7 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](047995e9-084f-4cc1-bf10-a42d9ee40845.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](05dce994-6e1b-4bf3-b2df-7a26e93617e2.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](067ef4d4-d09b-4e34-9260-aadf6af0c216.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](0717ca52-815b-4b5e-81a9-c8efec1130f4.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](071d9893-ad4b-49d1-ad35-92be2828523e.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](07243856-7598-46bd-95b0-f10e620a695b.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](0858b6a1-4c79-40b3-9293-26df873fa376.md) · *ft*
@@ -66,6 +73,7 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](0e9f03ac-1881-47fd-9bc8-d9b55d07b016.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](0ea41231-00b2-4d07-a20d-ce2016d3228b.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](14985bec-baea-4c41-abc5-bd699067f358.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](14a166c4-1861-4a94-84e0-cf844e29e363.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](16a4ec90-0b5d-4007-853a-bb294037cbe1.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](1767342d-984a-4a29-a35d-1d2af7986ea6.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](18057292-1d2f-4e17-a0ed-a37b8e061149.md) · *ft*
@@ -85,6 +93,7 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](20b068ac-0270-40c8-aa42-f5f53aa01394.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](20fe0428-54de-4013-be4b-a183b3279856.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](21b16d35-ca53-4bc4-9d3c-aa2878c3ac93.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](2209b9ef-9da7-407c-9485-e72af32e13bf.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](26857dfc-cea1-49bb-b9a0-91deeb1f2d0c.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](27a7d697-6722-4666-80d7-feb91385ca9d.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](292cbe33-4ef5-44aa-8487-fd100cb7b950.md) · *ft*
@@ -93,9 +102,12 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](2a9747e6-cdad-4c2d-9997-89b9b8448419.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](2b8bc681-b868-41f9-96bd-afd87188425a.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](2d095c5d-f3fd-4045-a5de-b22c6f4116b3.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](2f03fdb5-d637-4ffc-8487-ff4cae75e399.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](2f13018d-dba4-4dd6-9e9d-556021caf808.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](315af13d-e7f8-4872-a7de-6d26745a5157.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](32bffe10-4477-4902-99fb-360447f9287a.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](3391c9c9-95cb-4beb-8862-60f1253bf947.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](33ddedad-8874-41ae-a3a1-c95fd80cbcb6.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](340e4347-30c3-494e-869d-a63b5f79c3e2.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](34b4de11-7696-40ca-92a5-98f199571711.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](34ef5b5d-af09-41c5-87a6-07ede1ec66fd.md) · *ft*
@@ -132,6 +144,7 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](6010760d-2c8b-4699-b543-99bba84c0342.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](619e7aeb-ca6d-46de-a3d2-fafa874f6d79.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](63404cfa-183b-4700-b409-9dca282612f8.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](640fc6ff-ba1c-4784-b56b-f07611224e9f.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](684347b0-6cce-4842-9d87-d3dc27fd7add.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](68adffa3-3eb9-414a-b3fb-049d446f2fd9.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](68cc0aed-ee73-4227-bd3f-2c7104fb1460.md) · *ft*
@@ -177,6 +190,7 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](95b2ed4d-64cd-4501-84cc-5b459560393d.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](97527853-ba68-44ef-ae4e-9c319cdd67e1.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](98533e11-28b3-4177-adf8-44dcbfa468bb.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](98ec7a1b-2b2f-477b-af73-cfe3741954d2.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](9cb4c3f9-134d-4cff-ae3a-db2dfa60142f.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](9da4d14e-2804-4d7e-9aaf-cdcc5cfcb311.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](9ea1d8a4-f89b-4f97-8d71-ee79d8a7ca99.md) · *ft*
@@ -187,6 +201,7 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](a5403a61-a79b-44ac-98b0-920ebb7edbdc.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](a597a278-34b1-48b8-bdcc-d7c349f99c41.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](a7893462-c8a7-4afd-bc2c-87066aca1023.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](a835c44b-144f-4e0e-8140-7837b45c4788.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](ab5e7384-9357-4a3c-a743-43c0e3e15504.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](adbd0502-2a75-4e79-9846-d584dfe92056.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](ae82d6b4-3fd1-40b2-8c64-2f62c879a2ad.md) · *ft*
@@ -194,6 +209,7 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](b31d0b6f-3d34-454e-836b-6df2db90e8c8.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](b31d3eb5-67e4-48f3-8219-f60412c090f7.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](b59a1660-b483-449c-882b-68cb4800b6fb.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](b5bbc1b1-e68c-4fff-92bd-e6fecff65aa7.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](b5d18193-113b-48a6-8a4c-8e098bf5b457.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](b702f812-e4ff-47bb-9e7b-bad1c537766e.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](baf9b5f1-eb48-41a6-9926-378b5b4e6ca6.md) · *ft*
@@ -201,6 +217,7 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](bd5b036d-a111-4e43-9c1f-c4568bee0857.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](bde1ff2e-db4b-4959-b8d7-8b355a5153ab.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](be2a5471-b167-470d-b563-cafa44e21998.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](be57812a-9510-43e2-9793-71a264ad334d.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](bee2b642-25cf-4d4d-b432-b06bdcc3e910.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](bf0b11dc-f168-4d07-8df5-ed908caea0fc.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](bf739e67-7d63-4030-af3f-cf33aa455bf0.md) · *ft*
@@ -221,26 +238,35 @@
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](d60a3a15-14c8-4b70-8914-caba00182baf.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](d70bb8e6-b652-4475-8c44-40884b78ba48.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](d7613af4-108d-4bee-b321-cac9c166515a.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](d7d3967a-7426-4fdb-b974-b1b894eb38c8.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](d8de8d3c-0168-497e-807f-a23225f06712.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](dadce6b4-9173-4204-a788-8ef46045b198.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](dd0609cf-ad91-4a5a-9304-0f69548b58c1.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](dd9b0df7-7614-41cc-894d-6b0ec5b5ab61.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](df211607-58a9-4068-b514-addc08355e21.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](df6d55e0-79a3-4fa4-ab77-3968e0303918.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](df8716f7-d96b-4a53-8392-bb6591435e92.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](e151db20-fe2c-4158-a320-187258c972c5.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](e19d5dd9-54cb-408f-b5a5-86da970bdf76.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](e68347dc-7065-4b48-8a52-ede5dd47f451.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](e9076cbb-545a-4ce6-a1b7-d3a45b76aea1.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](e90e0f6b-8baa-4ee4-a13f-24d235c11035.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](eac87b7d-56a1-4228-9535-4d96f2ed84be.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](eb8f5f1f-afed-46d3-99ee-dc695c38f397.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](ecd12a2c-afea-40fa-95fb-90e09d94de09.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](ed98d015-8a48-4649-8d84-09972708e392.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](ee01e486-a7a5-42dd-bb79-9bb6f9695ce5.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](eea694e3-9899-4555-ae23-6d13628222de.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](f028965c-5c04-480a-80fd-28229135c831.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](f2944531-5dc1-46ff-913e-a2a5bba81019.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](f3196cbe-651f-4937-a07a-be97abf5fb51.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](f3fb567d-4f44-4a96-9710-c3a76d6c5187.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](f479aa37-1cb5-49d1-a4f1-481b81cb6207.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](f47fbf28-07cc-48ee-bebd-5cda63e3ed6d.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](f5c1cd81-82bb-486f-a228-659aca5139c6.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](f9d9f168-798b-4a0c-a4f8-b79139e75bb7.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](fbdc7acf-30d4-45e8-b5bf-4b7b4c78617e.md) · *ft*
+- [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](fd32da9c-c7ab-4e8f-8d48-1d014cffca81.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](fdf4790e-b107-42ae-9d1c-03fd3e0f43c7.md) · *ft*
 - [US midterms 2026 as it happened: Democrats rout Republicans to win Senate and House](fdfbe91f-48a1-4d2a-899f-7b82fd1e90a8.md) · *ft*
 - [What Weil Gotshal teaches us about how law firms die](958c09b7-bebf-4322-9c11-c2ec5b0eed73.md) · *ft*
@@ -257,6 +283,7 @@
 - [EU refusing to sign off Burnham’s Brexit ‘reset’ without tuition fees deal](1ae28330-37b2-4f12-86c1-fd73156bb4ec.md) · *ft*
 - [Pfizer predicts higher profits as new drugs offset falling sales of Covid products](405784ae-4bb2-4f7f-ad18-ebb5e7a0eaf1.md) · *ft*
 - [Serbia arrests owner of bank linked to Vučić regime](af6b1093-0d68-47e6-999e-24b1161cf4ac.md) · *ft*
+- [Bridge: At duplicate pairs, ask yourself what other pairs in your direction might be scoring](44dfcd5c-f1fb-4940-9342-af7a9d5bbe43.md) · *ft*
 - [The Bridge review — Alaa Shehada’s one-man show is rich with humour and sorrow](55190116-d0dd-499d-b295-df93bbf0ed37.md) · *ft*
 - [US midterms 2026: your guide to election night](c3be88d4-37bb-4eff-8e12-34ab019012e5.md) · *ft*
 - [Russia unleashes massive attack on Ukraine’s energy infrastructure](52c2f86b-46a8-4710-9c05-f186baf3827f.md) · *ft*
@@ -268,17 +295,20 @@
 - [MPs summon Poundland’s owner to select committee grilling](aa57000f-bb9a-46ec-9eed-fc6857e2c432.md) · *ft*
 - [UK immigration reforms: what has changed and who could benefit?](29e0bba8-8ff4-413d-b2fa-91bc198f1a20.md) · *ft*
 - [Heat returns to US labour market in latest official turnover figures](44e578ac-e2e5-43b4-946d-06ebb82d27e6.md) · *ft*
+- [Requiem for Gaza — a haunting, essential portrait in words and pictures](299cb0ad-cd03-4f2f-b989-392925c3f198.md) · *ft*
 - [Binance hackers used fake interviews and social media profiles in $6.3bn heist](1ed838c0-a525-49bb-b494-15e4d1296791.md) · *markets*
 - [Unilever to cut €1bn in costs after food spin-off](d86c9440-0c50-4879-ae46-81c9649934c0.md) · *ft*
 - [The hidden power of electricity](1a40a3af-933b-4c12-aa9b-2cf89f2ed139.md) · *markets*
 - [UK pensioners to be offered annual income as default, ministers say](ff3cf416-a839-4f9c-a46c-ea5c4147b8ae.md) · *ft*
 - [Paraguay seizes digital bank with ties to President Peña](9381a90b-a65a-4e1e-9a35-4732d16891de.md) · *ft*
 - [A chill wind in the AI credit market](5f08f1fb-4948-4420-8fe4-3c8c8cc492ef.md) · *markets*
+- [Former Weil partners lawyer up over firm’s wind-down](7f8b1f1e-6c7f-41c6-b100-e0d4f7892439.md) · *ft*
 - [Italy’s half-baked exit tax is the worst of both worlds](a7879ca3-f925-416b-826e-2a2a538e42f7.md) · *lex*
 - [How Pennsylvania’s bellwether city could decide the US midterms](4dde93b5-60ec-4ad4-ad14-c870fa17db2c.md) · *ft*
 - [How a Protestant parade backfired on Northern Ireland’s unionists](b2610699-0972-4acc-8417-5c9f92bc540e.md) · *ft*
 - [Tories turn to former PM David Cameron to boost party fundraising](df602ad9-2399-4b10-970c-c1ae231fbf2e.md) · *ft*
 - [What the historic heist of Binance means for crypto](567d7280-2bcb-4802-8caa-01853b3278dc.md) · *markets*
+- [FirstFT: Blue wave sweeps US](3729c7ee-80bc-4ea5-949b-78b017f498e4.md) · *martin-wolf* (technology)
 - [Transcript: What Binance’s historic heist means for crypto](95a1f88d-75a5-42bc-87f5-8fe7441d4436.md) · *ft*
 - [CVS Health to break up $102bn healthcare empire](2478a5ea-263a-4f4f-ac96-7d619fb39bb8.md) · *ft*
 - [US has no immediate plan to strike Iran, Trump tells FT](f3afd549-65fc-487e-922e-2748fa6a8a5f.md) · *ft*

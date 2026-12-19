@@ -1,6 +1,6 @@
 # 2026-09-29
 
-148 articles · [September 2026](../README.md)
+152 articles · [September 2026](../README.md)
 
 - [Singapore places bigger bet on chips](f1c7da54-a762-4c62-bb4c-0ce4fe536900.md) · *technology*
 - [OpenAI axes next model citing safety issues](488cb467-3cb7-4d06-9a5f-c0749c729d91.md) · *technology*
@@ -20,6 +20,7 @@
 - [Falkland Islanders grapple with Argentina’s ‘economic warfare’](729662bd-0f6e-42a7-a54a-55c306c1f37e.md) · *ft*
 - [Tired of scrolling for second-hand clothes? So are these people](c1adead5-14c4-40fc-884a-0847f55006f1.md) · *ft*
 - [Stations by Louise Kennedy — love, friendship and the complexities of youth](3b6a13bb-160c-48c8-881d-482b7debe61d.md) · *ft*
+- [Can Italy’s opposition unite against Giorgia Meloni?](40892ee2-70ed-4a15-b290-5ffc2d7d2a40.md) · *ft*
 - [A field guide to functional mushrooms](b51698f2-d7ca-4b3f-a9a3-e02bc35cea45.md) · *ft*
 - [Oil price and US Treasury yields in tightest relationship since 1990](f894f69a-9e2b-4c3f-bf5d-c5c4dc0e6197.md) · *markets*
 - [UK tech founders urge Andy Burnham to curb non-competes to match US rivals](930465de-0cf3-4a2b-99a4-f632852df5f9.md) · *technology*
@@ -53,6 +54,7 @@
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](16f1d563-3206-4d2d-9568-881eca6f7ea5.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](174e574e-aa58-4b11-8687-fc950f05c3f4.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](1b7f3174-670b-4132-85e8-fd2f64e400a1.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](2493f4d9-314d-4011-be06-fe71f3e21c88.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](299dba68-5e5e-442e-954e-a0d0e857b064.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](3058dee2-c262-42fb-a95e-beced90529b0.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](3276e413-ba99-472a-bb1e-f444874b9c53.md) · *ft*
@@ -66,6 +68,7 @@
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](5f410d4d-5eb9-4623-9ef7-4442d565c342.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](61fae384-5f5a-4bc8-aae4-f8f2786823bf.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](64816c78-a707-42e4-bb3f-2f199e29eac3.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](6995d0f1-3ffe-4485-bbba-c2a980f4f794.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](6b40ad73-3153-4541-9b9b-27795b192cb1.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](6ef97459-ae35-4fce-8ef0-e2757ad0fe39.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](6feb53e7-d955-4850-9605-3517abe585cf.md) · *ft*
@@ -141,6 +144,7 @@
 - [Suspect in RAF Fairford incident called 999 shortly before arrest](e9b18367-5144-4775-8ddd-d1d133672db0.md) · *ft*
 - [Mediators push to break US-Iran deadlock](2e2c868b-9510-4f0c-bbeb-ca17e7a18cc1.md) · *ft*
 - [An ode to stock picking](97d0b8b3-86b8-4b2b-b603-f322da9343b4.md) · *markets*
+- [Trump administration can deport non-citizens to third countries for now](264c7d6f-9f84-43b9-89de-f8e9523a41a5.md) · *ft*
 - [UK bosses left in dark by Burnham and Healey’s emphasis on ‘cost of business’](bd830daa-e4fe-4cd6-a145-40502652c0b2.md) · *ft*
 - [Pete Hegseth to slash top US military officer roles by 20%](1199468e-dbe5-4581-b039-3d57985291ac.md) · *ft*
 - [Australia battles black market for cigarettes after decade of tax rises](d2916f8b-c53b-4c64-a9f8-37807bf5383f.md) · *ft*

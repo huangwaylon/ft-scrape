@@ -1,6 +1,6 @@
 # 2026-11-16
 
-85 articles · [November 2026](../README.md)
+96 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,533](b7167e3a-ecc8-41e0-a8e9-bfcb11a3d8d5.md) · *ft*
 - [Letter: How recent hacks echo the Cylons’ digital infiltration](591374c4-decf-4cfc-94b2-034287a8dcdf.md) · *ft*
@@ -8,10 +8,12 @@
 - [Letter: James, can you hear me?](8fe7dc86-f3b3-4af4-93f2-c84bae18c1bb.md) · *ft*
 - [Letter: Former Foreign Office head is surprised at don’s letter](bec55d84-b9f1-4387-91e0-919bade48443.md) · *ft*
 - [Letter: Entrepreneurs’ tax reliefs leave a lot to be desired](08cea483-87f2-446a-96f5-e5e51f63efda.md) · *ft*
+- [Letter: Postscript to the Alamo](9bc419c6-e187-49d1-882d-b922f09d4426.md) · *ft*
 - [Letter: UK can find China experts, but will ministers listen?](8b405caa-23cc-4330-86cb-b4642b9f72a2.md) · *ft*
 - [Letter: Europe should take leaf from Beijing’s book on takeover policy](78520d39-deb3-418d-acab-1f10a87c05b6.md) · *ft*
 - [Yalta 2.0? Trump, Xi and Putin lead Asia’s week of high-stakes diplomacy](5621d364-c767-4b40-a090-054042d1c49b.md) · *ft*
 - [China’s economic activity slows more than expected in October](7a6f84cf-ebea-4225-a31a-571fb877286a.md) · *ft*
+- [National Grid CEO on keeping Britain’s lights on amid sabotage and cyber attacks](bf15b7e0-2299-4d95-b3a1-755bd17b552a.md) · *ft*
 - [Whoops, I may be sleeping with a Chinese spy](c21130ff-f8bf-45dc-bea7-1a38b53ab4b2.md) · *technology*
 - [Indonesia apologises to neighbours for toxic haze](725d2cd5-b2d9-455d-bd1c-6a6cdec1a489.md) · *ft*
 - [Accounting student’s AI cheating sparks South Korean exam furore](5cf11f3d-0d22-4eb5-8279-7533e161e4d0.md) · *technology*
@@ -23,11 +25,14 @@
 - [Best books of 2026: Economics](45fcd5a0-54d2-4178-ac05-0171ae8b5a35.md) · *martin-wolf*
 - [The great migration slowdown](12f76b96-6ef9-40fb-924f-60c348935a21.md) · *ft*
 - [Trifle, trotters and pigeon pie: B Penhale is offaly good](07a53989-e7a0-4d41-a56e-f4e3eae59886.md) · *ft*
+- [Ask a Stylist: what’s a fresh way to do party dressing this holiday season?](1feb0a6b-b472-409c-9d5d-0961e2ab0e5a.md) · *ft*
+- [Best books of 2026: Music](b421e4ea-9f6a-4eb2-a3e4-6ee591f443a1.md) · *martin-wolf*
 - [East meets north: how Copenhagen’s dining scene is moving towards Asia](21f7921d-8878-4ed0-8d77-df2c29cb8716.md) · *ft*
 - [The ex-journalist trying to fix Europe’s worst deficit](85183619-921b-45b9-9b19-c2b90956207a.md) · *ft*
 - [US manufacturing is back and better](ed1a39b6-15fc-45f5-8b31-2fe24a7cfa6b.md) · *technology*
 - [The ultra-Orthodox rabbis who could decide Netanyahu’s future](31e009bb-8861-4e2a-8f5e-daacd8a855f5.md) · *ft*
 - [‘White elephant’ Brexit border checkpoints face demolition as UK-EU reset looms](5a606609-fcf0-419b-9d67-5c31320632fc.md) · *ft*
+- [‘Demand is insatiable’: Airlines add more premium seats despite fuel crisis](8b2e4ade-f4c7-4bfc-b22a-27141f38e47d.md) · *ft*
 - [Publishers can afford to play hardball with Big Tech](89f58e38-4668-4501-b57b-5f083c997ae7.md) · *lex*
 - [The whole world is long America](1f1a2a9b-9429-4e4b-8606-7be8a1fd701e.md) · *markets*
 - [Biggest IPOs this year lose investors money as AI frenzy fades](7974acec-e378-4298-a1a7-2b16b00d8b32.md) · *markets*
@@ -42,6 +47,7 @@
 - [Transcript: US allies sign accord to keep China out of AI supply chains](3dcf6f0f-3058-4e43-84b3-baab680281df.md) · *ft*
 - [The latest twist in Strategy’s tragicomedy](9242798a-beb3-42d4-ae54-120acbac82a7.md) · *alphaville*
 - [Tiny quant fund joins UK tax giants](8919e96e-df3d-41b8-99fa-b8ebcab5e99a.md) · *markets*
+- [Five EU countries to announce scheme to deport irregular migrants to Rwanda](ce4e5b88-f7f6-4aaa-aa29-aed46b99f065.md) · *ft*
 - [FTAV’s further reading](d55dbb16-b0ec-4f49-9d44-b30c62efa79f.md) · *alphaville*
 - [The perfect sell-off](a61f1fe9-55d9-498e-9ecc-c3a66980d63a.md) · *unhedged*
 - [Andy Burnham’s EU candour is clever politics](45f7ffdb-7e92-493e-a118-a331baa169b2.md) · *ft*
@@ -53,19 +59,24 @@
 - [The radical rebirth of the Rhodes piano](a67e1e34-7fa2-4c1f-83f5-d08bba3dcd47.md) · *ft*
 - [Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade](12d927a9-98b1-40b9-8f75-01fb56a693d1.md) · *markets*
 - [UK air traffic chief stands by dividends amid outage backlash](c2d24c06-85df-4550-8cd9-9ec5774d3d1c.md) · *ft*
+- [Israel under pressure as winter rains lash Gaza](463238ee-2d5f-4ae8-b48b-8a39444c08bd.md) · *ft*
 - [Best books of 2026: Art, Architecture and Design](6fdf88b8-1555-4fde-85fb-28faea5b079c.md) · *martin-wolf*
 - [Why Putin, Trump and Xi cannot be the new ‘big three’](f87fc05f-6689-4051-9d6b-40754315355f.md) · *ft*
+- [The second-strike trade weapon Brussels hopes will scare Beijing](3c355db7-8b89-4727-8b44-0acd67a7e657.md) · *ft*
 - [Ed Miliband ‘would not quit’ over Rosebank oilfield approval](748f9a4b-fed7-45ba-bc74-a5fa9cfee09b.md) · *ft*
 - [Weak growth casts further doubt on Bank of Japan’s December rate rise](5dfa6759-407c-4166-b221-802a5f5b936a.md) · *ft*
 - [Bahrain condemns dozens of Shia clerics over purported Iran links](675941c1-d4e9-4407-8d1f-1ea8d358522a.md) · *ft*
 - [MoMA evokes Brâncuși’s chaotic studio — and neutralises it](2b625076-a280-4742-b9e4-71f6ff5aa9fa.md) · *ft*
 - [Youth climate strikes have dwindled. Urgent opera Uprising gives them new voice](56cb88ac-82a2-427e-bdb3-e050f3495931.md) · *ft*
+- [Chess: Carlsen’s No 1 world ranking in danger after 15 years as USA’s Caruana surges](7f68520e-38c9-4e2d-8f65-67ee3d60a6c0.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](ed1318b0-b5c5-4d05-b058-9b5831f6550b.md) · *alphaville*
 - [Earth has surpassed global warming targets — what now?](ba04b299-90f6-47b7-8aa3-a2b5b5de4b2e.md) · *ft*
 - [The era of political whiplash](c99762d5-9d60-4234-bb40-29222f58bb22.md) · *gillian-tett*
 - [Nvidia board not considering reinstating Jensen Huang as chief executive](e5275763-d7e2-4857-8ac6-6b888111986a.md) · *technology*
 - [ANC fights for power in South Africa’s cities after election drubbing](2c96466e-a37d-42b3-b5e7-a617bfa31666.md) · *ft*
+- [Six-year-olds: Novo’s new frontier for weight-loss drugs](d08ee4e3-210d-45d2-92be-2b98a8b150b6.md) · *ft*
 - [Best books of 2026: Sport, Health and Wellness](ef0ca7b9-8449-4239-820e-3d92d967d5df.md) · *martin-wolf*
+- [Jefferies fund eased lending checks on iron ore traders accused of fraud](b7655aab-8a43-4046-ab61-d56ec4843006.md) · *ft*
 - [Why older voters powered the Democrats’ blue wave](37f3b6e1-67f5-423e-8efd-538a2e68f86e.md) · *ft*
 - [UK short-term borrowing costs hit three-year high](aad29fc8-1b1b-4b7a-9e60-99989887ad89.md) · *markets*
 - [What the west gets wrong about AI safety in China](6ff2e9ce-fade-4f0f-8591-08b765eea589.md) · *technology*

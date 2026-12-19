@@ -1,6 +1,6 @@
 # 2026-10-02
 
-128 articles · [October 2026](../README.md)
+130 articles · [October 2026](../README.md)
 
 - [Jewellers sharpen their focus on unconventional diamond cuts](2ecf35d7-4c40-43a2-a18d-fef272a959d3.md) · *ft*
 - [Deconstructed watch: Grand Seiko Evolution 9 ‘Night Lake’ Spring Drive UFA](88264b01-da47-437c-8c74-8348d1bd93f1.md) · *ft*
@@ -33,6 +33,7 @@
 - [How the Supreme Court greenlit America’s gerrymandering battle](eca506e0-da1a-48b4-a4eb-2d30f0f50307.md) · *ft*
 - [Sam Taylor-Johnson talks taste](b3e56bc0-dacd-488c-87c9-e177cb9646da.md) · *ft*
 - [England’s new breed of ‘hotel houses’](2a4847e3-6416-489e-b157-1e902460caf4.md) · *ft*
+- [How to revive the UK’s zombified housing market](6a3b3029-395b-4c32-b094-289eb76e977f.md) · *ft*
 - [Vocal powerhouse Wynonna’s The Hard Truth strips away all pop-country gloss — review](122ba4a1-1c2f-4393-a502-4eaf1b7bcdb9.md) · *ft*
 - [Emerging markets outperform developed markets as bond rout deepens](0f69e39e-b41f-4cfe-9c25-f0e1e05a1198.md) · *markets*
 - [What can Burnham learn from Scotland’s social care system?](14e6933e-20ce-40be-80fd-c2f0b11450e9.md) · *ft*
@@ -57,6 +58,7 @@
 - [IPO hopeful Zilch needs to prove it’s one of a kind](b72dc264-c1ce-4752-ab99-3c2dab6bfb15.md) · *markets*
 - [Monzo courts private equity after Nubank walks away](57de6604-70a9-413a-a381-9ba82ec202ec.md) · *markets*
 - [UK universities comb records for China links after MI5 warning](b33a6f40-71fe-430d-a130-25f5f841aeb9.md) · *ft*
+- [Meet Man City’s powerbroker](f776933e-3566-4171-a1e1-a8486dc88c83.md) · *ft*
 - [Transcript: Why Big Tech wants more economists](c27c7bea-121c-49c1-bfc6-dac310037581.md) · *ft*
 - [Black voters rally against new electoral maps in the US South](83e9a7cb-95b4-48a8-9cdc-88d3fa8f03c0.md) · *ft*
 - [Transcript: Zelenskyy says Putin’s gloves are off](6546827e-c034-4bfe-ad65-692b7d2f28c8.md) · *ft*

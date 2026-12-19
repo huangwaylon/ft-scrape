@@ -1,6 +1,6 @@
 # 2026-11-02
 
-83 articles · [November 2026](../README.md)
+89 articles · [November 2026](../README.md)
 
 - [IB Geography class: Traditional crops offer a taste of tomorrow](bebfdc12-93bf-4497-803a-16effa68aade.md) · *ft*
 - [Letter: HMRC’s single port of call for billionaires is welcome](bc739bf3-c0d1-4720-9de4-91fdd6bb0f67.md) · *ft*
@@ -8,11 +8,14 @@
 - [Letter: Disentangling the Russia frozen assets conundrum](9e8d2522-680b-4e14-9971-a84ef3f13b24.md) · *ft*
 - [Letter: An eye witness to the Houthi seizure of Sana’a](205b9353-464d-4aae-b0e9-cb459b724b25.md) · *ft*
 - [Letter: Workers are the missing voice in care sector debate](61d26ee9-697a-4343-921b-9e1c9244e3a8.md) · *ft*
+- [Letter: Look out for your people before your competitors do](38d43dda-6f2e-4c2d-9bbb-bc3a3bc4e668.md) · *ft*
 - [Letter: Cameron’s emergency brake. Remember that?](c949116b-f475-4693-bb50-a05aaf2d1cac.md) · *ft*
 - [Letter: Story of Odysseus has lessons for Europe too](639e5023-73cd-4ba7-868b-b2bcf5ee9920.md) · *ft*
 - [Japanese groups stage $21bn deal spree to secure gas supplies](9652cb30-c8b1-4f36-993f-54f7827d2174.md) · *markets*
 - [I never say no to a client, but for Liz Truss I’ll make an exception](e55641fa-6637-4f08-9f85-2c31f29943d8.md) · *ft*
+- [Corruption crusader Donald Sherman: ‘If you give a bully your lunch money, they’re going to ask for more’](338a8a04-88b5-442e-a895-1253c246c066.md) · *ft*
 - [Oil tumbles on hopes for US-Iran talks](d7fe99f8-d292-4cb5-a8fd-45be0f8cc2b3.md) · *markets*
+- [The Gulf braces for new strikes against Iran](1b02a294-35f3-4fdd-950d-aad4f00d3315.md) · *ft*
 - [Peck & Peck by Bonnie Garmus — poetry and posturing in ’80s New York](1a38f77e-395e-4ac6-ac92-52f32385ec8b.md) · *ft*
 - [Why rich Ireland still feels poor](637d66c0-0b2d-48b2-9d17-f2f5edb86971.md) · *ft*
 - [London’s 12 best pasta dishes, chosen by chef Jacob Kenedy](acb93ad2-b2a2-493c-af85-d5c166ea43d6.md) · *ft*
@@ -46,6 +49,7 @@
 - [And the FTAV chart quiz winner is . . .](8c190868-18ae-4271-adc7-ad7662e9ac9b.md) · *alphaville*
 - [Wall Street battle threatens Canada’s plan for rival to Musk’s Starlink](782eb2df-b89b-4ab5-9d9e-930ae5f80989.md) · *ft*
 - [Top German bishop denounces far-right AfD as a ‘wolf in sheep’s clothing’](fe449163-4b1f-458c-a9be-9e53b9f332b7.md) · *ft*
+- [Bottega Veneta, Peggy Guggenheim and me – Louise Trotter has found her muse](6a1b387e-59e9-4f6a-a052-db4a6d27bd44.md) · *ft*
 - [Benjamin Netanyahu presses Donald Trump for renewed strikes against Iran](8505c9d9-bb41-4052-a3dd-874dc9a509b1.md) · *ft*
 - [Russia’s war in Ukraine creeps into everyday life in Poland](3f2c660b-2693-4e39-a9b9-fb77189e7422.md) · *ft*
 - [Can we build ourselves out of a loneliness epidemic?](c3a36d9e-0ded-4898-abed-e9d5ff8be78a.md) · *ft*
@@ -55,8 +59,10 @@
 - [EU and Canada seek to be friends with association benefits](3e5ff393-ff2e-482d-ae8a-48444dc00458.md) · *ft*
 - [Marvell to buy data centre component maker Lumentum in $115bn AI bet](92322fad-f293-48b8-a14b-00506d78eb3b.md) · *technology*
 - [How Putin has split the west](eae872b0-69cb-445c-a107-aab95f9a8525.md) · *ft*
+- [Donald Trump’s imperial presidency faces a popular uprising](7ee57da7-9687-4ceb-8057-d5afab78d728.md) · *ft*
 - [Online betting companies wager big money on US state elections](13bce257-b287-4d03-bf43-e894c3ef421f.md) · *ft*
 - [UK government waters down proposals for legal migration](04772b49-0aec-4acc-b2cb-1fae192a5f60.md) · *ft*
+- [The midterms and the world](15d1bd16-058e-4123-9fba-88307df73aef.md) · *ft*
 - [Spanish train crash puts Pedro Sánchez’s re-election hopes in jeopardy](3ee74496-7746-457c-860d-2d0b4975691b.md) · *ft*
 - [Fox News suffers sharp drop in ratings as US elections approach](f1d46023-f199-4822-bd76-293afde613b3.md) · *ft*
 - [Business has a crucial role in helping the Neets to work](7a6ab0a2-854a-4328-befa-360ab5a701b5.md) · *ft*

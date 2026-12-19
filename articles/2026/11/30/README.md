@@ -1,32 +1,48 @@
 # 2026-11-30
 
-71 articles · [November 2026](../README.md)
+93 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,545](c4b22090-70ba-4ab7-9d33-1132af91b629.md) · *ft*
+- [New vocational GCSEs could include AI, agriculture and ceramics](d8c8e2d4-2181-480e-85ed-55ec1e6a7e04.md) · *ft*
+- [UK homes set to become most affordable in 25 years](384a92f4-454a-4ec7-8bf5-36fd90277103.md) · *ft*
+- [Spanish rightward shift sets tone for Europe’s election supercycle](f101d0d7-e80d-4d80-be8c-9eb175ad751a.md) · *ft*
 - [Letter: If GTA VI is a how-to video, it skips the key chapter](602452fe-c95d-4dd8-b968-00d07ee359dd.md) · *ft*
+- [Letter: Recalling Lawson’s abolition of pensions ‘earnings rule’](435b023d-1831-4df8-bc9c-f2c9cb7cb1dc.md) · *ft*
 - [Letter: The SEC chair and his Aunt Sally sallying](5a4ce2f6-f381-4f0c-b1b8-57bca0df3629.md) · *ft*
 - [Letter: Britain is laying grid like Gromit lays train track](b421d07f-0685-4168-a580-cf302cb0f39d.md) · *ft*
 - [Letter: Miliband’s dilemma on who should be the new UN chief](c6e3056b-c828-4f27-9610-d759bb69e337.md) · *ft*
 - [Letter: When workers feel a psychological contract has been broken](60fb6c23-b68a-4076-91e9-249175edd084.md) · *ft*
 - [US tech stocks rise at end of bruising month](b6501c1e-5296-4214-925a-55032304816a.md) · *markets*
+- [Why spend retirement worrying about tax?](9aeea83c-afe4-4073-b233-81b2b0a52da3.md) · *ft*
+- [Generali CEO on the insurer that became Italy’s biggest prize](bc079208-3d05-409e-aa93-70f207c17699.md) · *ft*
 - [Spain’s triumphant far-right ‘man of action’](3e6d3316-0063-4b69-b650-56c65c59b48c.md) · *ft*
 - [Europe’s business schools race to catch up on AI](3c5f164a-98e2-4fcc-b449-95ef16dea93a.md) · *technology*
+- [Rodrigo Duterte’s trial opens on crimes against humanity charges](ac5e1550-e8e2-4057-9f5d-8f6035c5fc02.md) · *ft*
 - [The political tide turns in Spain](6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f.md) · *ft*
 - [Tarted-up tartans travel beyond Balmoral and ‘Braveheart’](9c0e7e65-bc29-469e-96ab-021601ea8808.md) · *ft*
 - [NHS to use AI to identify patients for clinical drug trials in London initiative](39bb51eb-cd14-4ef4-acb8-4799319ab5a2.md) · *technology*
 - [‘We drilled all the easy wells’: Is America’s fracking boom over?](68be9c58-2789-4f90-aecc-6ff3f2374353.md) · *markets*
 - [Energy sector confronts $675bn bill for ‘just in case’ system to reduce disruption](7629f8ea-daa6-4e9d-a91a-4f48b1e1235f.md) · *markets*
 - [How Brisbane became the buzziest city in Oz](74b9c336-dd21-4057-be64-7f0f4ae16245.md) · *ft*
+- [Simmons & Simmons plans China expansion with Shanghai licence bid](d2c73ae0-9bdc-45d9-b1b8-66ac1995ccba.md) · *ft*
+- [Soumaya Keynes: The sunk-cost fallacy in my wardrobe](cc9c99e9-32cd-4327-8269-ae99765690e4.md) · *ft*
 - [Inside the Lancia cult](6c2e4fe2-8808-4915-ba00-a2df272e5b15.md) · *ft*
+- [Obsessed with: gløgg, Copenhagen’s warming winter brew](676919b3-8640-4d95-a0fb-127402f4f504.md) · *ft*
 - [Gold industry calls for crackdown on $90bn illicit trade](3acfa994-06b6-48e8-89c1-d8986c321ed0.md) · *markets*
 - [America’s retirees are more vulnerable than they might think](efac7d69-5804-409b-9ab7-a5eaefbfebca.md) · *equities*
+- [China widens lead in clinical trials as west falls behind](4e240bc0-92bb-4b6e-9a02-ea1fe54801ab.md) · *ft*
+- [Female founders lose out as AI gold rush ‘sucks life’ out of UK fundraising market](11b4e35f-fae8-456a-a157-9c0e3056cf36.md) · *ft*
 - [DR Congo welcomes tougher US line on Rwanda as fighting rages](1d4e89d2-f092-4881-a5a9-f1e3a58c6a9b.md) · *ft*
 - [Kanal Pompidou — Brussels’ astonishing new €230mn museum of modern and contemporary art](2b39ea39-d6e8-45ca-88d6-89fed5b08850.md) · *ft*
 - [European petrol prices near Iran war lows as refineries crank up production](4e71f1d6-d71d-4aeb-857b-d6c08861eec1.md) · *markets*
 - [How Saudi Arabia’s dreams came under attack](704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb.md) · *ft*
 - [UK’s Ministry of Defence agrees £500mn private capital deal with Bridgepoint](3c3a81b9-26a7-4e47-9ada-6cf9ef40fae3.md) · *markets*
 - [Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche](eda79566-017a-479b-aef5-e9c60104d05e.md) · *markets*
+- [Nearly half of BoE policymakers to leave within a week next year](2a9b2a1e-f109-4672-befe-0c26fc05d120.md) · *ft*
 - [Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax](e92c46ab-fd2d-4cdf-b098-26958e0457d8.md) · *ft*
+- [Transcript: The political tide turns in Spain](a5e1de9a-bbf7-4471-a428-b02fe94185a4.md) · *ft*
 - [Congratulations to Citi for winning ‘QIS house of the year’](5fe0d34b-79b1-4e18-9055-da14b41c266f.md) · *alphaville*
+- [Ex-McKinsey partner’s $500bn empire](5b6121c0-5108-40d4-9c4a-b9fc1ade57db.md) · *ft*
 - [What Spain’s lurch to the right means for the EU](cd55274b-1ce7-43b0-8c0d-57e262322f4b.md) · *technology*
 - [FTAV’s further reading](cddc5880-f787-4557-9650-4e7d552c6c56.md) · *alphaville*
 - [Whatever happened to the Japan repatriation trade?](1f7983b8-ed66-4c70-b7d6-4a8d521ebffc.md) · *unhedged*
@@ -34,6 +50,7 @@
 - [Vistry shares plunge 75% as housebuilder turns to shareholders for cash](665f3045-1136-404e-84db-d09370345cce.md) · *ft*
 - [Markets threaten to force hand of policymakers and companies](52b0e15e-e3ea-4dec-af53-b3cc84230340.md) · *markets*
 - [DWP cyber attack will only make politics of AI more fraught](3d7fc602-af3c-4cfa-a9d9-893cb7550152.md) · *technology*
+- [Pakistan sends first troops to Saudi Arabia under defence pact](71c53886-fd98-4818-9fea-ca4e912d42ba.md) · *ft*
 - [Europe can beat US and China in industrial AI race, says EU envoy](102b6f9e-6351-4b8d-9931-8ba61f9dcdc8.md) · *technology*
 - [Scottish Mortgage warns of ‘fraudulent’ liquidation notice](4e7885bb-3076-4d5c-b822-a2306ccab97c.md) · *markets*
 - [Nvidia’s Jensen Huang heads to Washington facing tough questions](ceb9b791-b771-44d5-9b79-39f11c67af47.md) · *technology*
@@ -43,6 +60,8 @@
 - [UK arm of Iran’s Bank Sepah collapses after being hit by sanctions](2b010518-3995-462e-833e-642a52798292.md) · *markets*
 - [Epic: The Many Lives of Pelé — the man behind the myth](77d57455-1328-4c83-a3e9-5f0d5d3a12d6.md) · *ft*
 - [Why is anyone running in Jakarta’s toxic air?](4cbda306-d44b-4954-915f-e1bd10cee145.md) · *ft*
+- [Chess: Sindarov takes a 3-2 lead in game five as Gukesh blunders in Geneva](4a1739e6-5025-4d60-9aae-dd29a87e1548.md) · *ft*
+- [My Fair Lady is the triumph of Alan Cumming’s inaugural Pitlochry season](3d1ec408-3ce2-43bd-8bc0-1b43df580501.md) · *ft*
 - [Adriana Mater, English National Opera — a tough-minded portrayal of war and sexual violence](e732cc28-2796-453f-886b-6cceca85503d.md) · *ft*
 - [Europe’s far right will not revive fascism](63e1380c-dff6-48ce-aa35-b8495ac3a59f.md) · *ft*
 - [All in all, it’s just Donald Trump patching his wall](ca85eef3-1978-456d-9fb9-489e16216fc0.md) · *ft*
@@ -56,12 +75,14 @@
 - [Who’s behind the hoax Scottish Mortgage liquidation order?](722ec9e1-8940-43f1-8899-6a5834db9927.md) · *alphaville*
 - [Trump family’s WLFI token sinks to record low amid scrutiny of financing](e88ef6dd-2cfe-425e-9e27-e8927443e031.md) · *markets*
 - [Andy Burnham warns of AI ‘tipping point’ after cyber attack on UK welfare system](0729dd21-af59-4f59-a1ad-aca66967012f.md) · *technology*
+- [Nicolas Sarkozy loses appeal in Libyan corruption case](63307125-7b79-4d9d-9d6f-ace96a7b0593.md) · *ft*
 - [Spain’s election winners have one big reason to play nice](1411d8a6-5efa-45d2-967a-590204fd783d.md) · *lex*
 - [Tobacco stocks defy the market’s cult of unprofitable growth](f8157a17-57e1-422b-9c39-d726d2f7a23e.md) · *lex*
 - [Tata board backs IPO plan for India’s biggest conglomerate](4059e1af-711a-4a9d-9519-3de250921f4e.md) · *ft*
 - [Jo Nesbø on rock-star form — and other gripping new crime stories](dc1f718d-dffb-40f1-b577-2fcbfdf40adf.md) · *ft*
 - [Accenture buys majority stake in Volkswagen-backed engineering group IAV](fadfdf44-69c4-40e7-8bc5-5b2c92166490.md) · *technology*
 - [The US financial system needs updating for the AI revolution](eb2b3434-5e23-4483-bcd7-9896971ce8f2.md) · *markets*
+- [Making streaming customers pay BBC licence fee is an option, says Burnham](859c1938-61c3-47f0-bfa3-587c83694060.md) · *ft*
 - [Nvidia launches new measures to better comply with US export controls](694649bf-6a63-4159-8aa4-51f06c3c5054.md) · *technology*
 - [And the FTAV charts quiz winner is…](98c0d32d-3cc4-4f6f-ad52-879dcf8d048c.md) · *alphaville*
 - [GCSE exam time will be cut 10% to reduce students’ stress](31dba5f2-82ea-4745-9cef-d0dd5c77ef46.md) · *ft*
@@ -71,5 +92,6 @@
 - [Board of Peace says ‘International Stabilisation Force’ to enter Gaza](cc0be51d-2da6-45fd-9e6e-0d31ef72e677.md) · *ft*
 - [Netflix hires ex-Warner Bros executives to lead new film production unit](9b7e22a0-abbe-4929-ac11-dd3e754b7021.md) · *ft*
 - [Analysts’ views: 2027 rate paths moved up in November](c02f0314-ed34-465e-a045-86b3c5cd7334.md) · *ft*
+- [FirstFT: Jensen Huang in Washington](6294f840-f46d-4653-9f9e-c549f841022d.md) · *ft*
 - [US warns American companies of ‘heightened’ business risks in China](152cfafc-4f9e-4641-936b-a39d26db8a64.md) · *ft*
 - [Trump media group dumps bitcoin to fund $1bn debt pay-off](c455b305-becb-4974-97cc-362f36b5b5d3.md) · *markets*

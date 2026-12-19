@@ -1,6 +1,6 @@
 # 2026-11-06
 
-143 articles · [November 2026](../README.md)
+147 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,525](7d0c79ab-3bbf-4669-ac38-d362a1dbed05.md) · *ft*
 - [China’s block on SoftBank deal fires the starting gun on the robot wars](77b31f52-0485-414b-be6a-198d71fabc1a.md) · *lex*
@@ -40,11 +40,13 @@
 - [America turns on Donald Trump’s tech cheerleaders](bda53f77-f391-4750-ab5d-55e09cbbdb7c.md) · *technology*
 - [The post-midterms playbook for America Inc](9e62d62b-a464-42fb-b425-553b2364fa98.md) · *gillian-tett*
 - [‘Blue wave’ hopes for US economic change are likely to be disappointed](880c8ba8-2967-4d7a-87fb-d34135c676d8.md) · *ft*
+- [Shake-up angst at the White House: who is at risk?](580ab1bf-4e2e-46b8-9178-dbf765645754.md) · *ft*
 - [Farage backtracks on Iran war after Trump prediction falls flat](7158f9d1-94b2-404f-b26e-7ebbf8cd1169.md) · *ft*
 - [Transcript: Why investors soured on the Democrats](9fe2d5ca-d29b-4ed1-b899-b56509324160.md) · *ft*
 - [Singapore Airlines unveils biggest double bed in the sky in premium fightback](50dd4644-2e89-4011-af15-9bd2a2bd388b.md) · *ft*
 - [Ark Invest wants to bring some ‘disruptive innovation’ to interval funds](dce2b9da-a4c6-4016-af78-7c41ac41a6b0.md) · *alphaville*
 - [IEA chief predicts climate action comeback ahead of COP31 summit](44d83edf-de3b-4a4c-81d0-0a9029e7f46e.md) · *ft*
+- [Wikramanayake says Macquarie has ‘runway’ for growth as Ward takes over](92e29c60-9486-48b6-879b-18084ec1822b.md) · *ft*
 - [Transcript: Can economics fight fascism? With Isabella Weber](6b969bcb-9c5c-4a6a-9143-2c5c593abd6e.md) · *ft*
 - [FTAV’s further reading](95763dcc-eb50-4adc-b973-fd0ab789b796.md) · *alphaville*
 - [The sell-off gets deep](4ea585dd-6532-4839-a042-c9d1ad2e23f7.md) · *unhedged*
@@ -72,6 +74,7 @@
 - [Markets moves as they happened: US stocks recover after tech rout](8b196ef1-be00-4ba3-9e53-b8f1440a4f1a.md) · *ft*
 - [Markets moves as they happened: US stocks recover after tech rout](8d4f3a0f-b299-461f-9616-466e52623836.md) · *ft*
 - [Markets moves as they happened: US stocks recover after tech rout](a0058180-7b7f-4356-bb1b-c0b5c54452a1.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](a0480cf0-a2cb-46d3-8cf1-8679eeacc458.md) · *ft*
 - [Markets moves as they happened: US stocks recover after tech rout](a60269f8-2f19-4cd7-b00a-12c593684fc7.md) · *ft*
 - [Markets moves as they happened: US stocks recover after tech rout](a71d7d0c-8704-4f54-8e0f-53d5f39d4ebe.md) · *ft*
 - [Markets moves as they happened: US stocks recover after tech rout](a7a586e7-f4fb-4ea1-bbe5-f8e58ca1cc59.md) · *ft*
@@ -101,6 +104,7 @@
 - [Ruth Tomlinson is making a treasure trail. Will you find a gem?](7e1e7e1a-9503-4c94-8c41-1ddd4961486b.md) · *ft*
 - [What to wear in stormy weather](82b20906-e88c-4629-a66b-f343d7da71d3.md) · *ft*
 - [Bracken Prize for Young Authors 2026: the longlist](a3fa81ba-2eef-428a-9b08-ff725534609e.md) · *ft*
+- [Moderna swings to profit as momentum for cancer vaccine builds](05ce7a1d-0d7e-434a-bcea-e8239dcde17a.md) · *ft*
 - [Strong wage growth supports Bank of Japan’s December move higher](fdfbe384-62c8-43b6-b3c6-4785fab99de7.md) · *ft*
 - [Spanish farmers told to keep olive oil off the market after bumper harvest](7dbff765-cf48-4f78-87dc-09a56aee27fe.md) · *markets*
 - [FT Weekend Quiz: Christopher Boone, PCB and La bohème](83edc2a0-443e-426a-a572-c98da0086817.md) · *ft*

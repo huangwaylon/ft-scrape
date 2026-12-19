@@ -1,6 +1,6 @@
 # 2026-10-24
 
-52 articles · [October 2026](../README.md)
+62 articles · [October 2026](../README.md)
 
 - [Correction: Governors Point lots](c4424d0b-997e-4463-8898-4013f9bf6871.md) · *ft*
 - [Letter: Lowering the bar?](e46a24b8-fe6e-4ed4-ad94-9137dc5e1a8c.md) · *ft*
@@ -12,11 +12,13 @@
 - [Letter: Tribal loyalties — how football and politics differ](f0c16cfa-fe18-4cff-ac4d-767a025cbfbe.md) · *ft*
 - [Letter: What we miss out on with our addiction to screen time](0c8d14b3-9fef-4cc0-9bbe-d1c998f45d9a.md) · *ft*
 - [US executives quit $25bn gas venture over claims of secret Russian control](e9cfbfbb-e65a-4303-aebb-20d59319ef1b.md) · *markets*
+- [Intelligence memo warns Iran is plotting to kill Americans in Middle East](e2e82393-c7ca-4bc1-b270-022b3702d9e7.md) · *ft*
 - [Martin Wolf on the US midterms: What’s at stake for the world?](bdfebbea-061d-48cb-b95e-d0e4698e91b7.md) · *martin-wolf*
 - [Fashion designer Rejina Pyo: ‘It’s elegant with a playful spirit’](b050b3f3-ec2a-4ec3-bf7d-d1f6e831808a.md) · *ft*
 - [The oculus effect: reimagining the sculptural skylight](165ee3ea-28e0-4baf-8f0f-f4f24addd57b.md) · *ft*
 - [Six Senses launches in Comporta – and other property news](24d58970-786f-4bad-955c-301cc8d7577f.md) · *ft*
 - [How to host a games night, with Charlotte Mensah](20a15336-7dd9-455c-b7d5-77bde9c475fc.md) · *ft*
+- [Inside the Friends of Friendless Churches](da4ca19f-61b2-44f7-af1b-149769fd43ba.md) · *ft*
 - [Cannabis drinks boom sparks rift in US alcohol industry](a4d00561-9309-427d-a5b7-556c2b4a74e8.md) · *ft*
 - [The cut-price route to buying your own yacht in the Med](7355e663-9cff-43b4-889c-6f3613411386.md) · *ft*
 - [‘Disrupter’ exchanges battle for ETFs in challenge to NYSE and Nasdaq](8dd8e115-c45e-4b66-8390-b5eeea4671d5.md) · *equities*
@@ -29,6 +31,7 @@
 - [California wines don’t age? Think again](5faac60a-ed69-48af-b16b-9527c803ba88.md) · *ft*
 - [Anthony Roth Costanzo on the risky business of singing falsetto](2ffa44ad-9fbc-40a0-9b59-a8a7f6739d6b.md) · *ft*
 - [How iTunes came back from the dead](5a21a7fe-3929-4e11-b571-8ce4bfd778ec.md) · *technology*
+- [Adolphe de Meyer’s Venice palazzo of dreams](17b0b1a9-c1af-47fd-8489-4fa7547c0cd4.md) · *ft*
 - [The Putin whisperers](dcb57f30-bbfe-418d-9e52-5df3074d1764.md) · *ft*
 - [Jordan Casteel on the art of being seen](370f9d8b-ebfb-43af-9893-21462569346d.md) · *ft*
 - [The HTSI autumn property special](e87859e1-bab5-40e0-8dca-f85139d7b7ee.md) · *ft*
@@ -46,11 +49,18 @@
 - [A union storm is coming for employers](d6bd7c50-81e9-49cb-96ce-a6351020046c.md) · *ft*
 - [Amelia Earhart and the allure of an unsolved mystery](be4aa756-ce0f-4747-a460-2e4654f8dcd9.md) · *ft*
 - [China’s luxury brands are ready to elbow western rivals aside](995ede2d-c1de-4ba7-99e3-2e18d1c43c50.md) · *lex*
+- [Patrick Dele Cole, journalist and diplomat, 1940-2026](2aef4c58-2d1c-48b2-8626-23384895a870.md) · *ft*
 - [Tobacco taxes work — even when they give smugglers a windfall](e41fe456-48c8-4bb1-8802-88b39f563d29.md) · *lex*
 - [A little bit of luck is lifting UK Budget expectations](6a059ab0-a9fc-4e4c-8ae7-1d110faf5adf.md) · *markets*
 - [Country music and cowboy hats: Brazil’s rightward shift](40a3e26b-a4ca-40f3-ae06-2d1ec7346134.md) · *ft*
+- [Gadi Eisenkot, the Israeli ex-military chief challenging Netanyahu](5e9fc2a9-975b-46eb-ab5a-11615ca40459.md) · *ft*
 - [UK mortgage market ‘failing to adapt to new patterns of work’](6a940d99-579a-481c-953e-a61cc23486e5.md) · *ft*
 - [Hundreds of thousands protest in France in second weekend of mass demonstrations](643b2bc6-2963-4759-82ae-03db082c71f7.md) · *ft*
 - [Fifa and Netflix: sport’s next power couple?](bd357472-eeb7-4f5a-86c1-c7e9f6300705.md) · *ft*
 - [Chart of the Week: French government and corporate bond yields are converging](473c0e0b-d4f7-449c-9192-648b82077222.md) · *unhedged*
 - [Ukraine military says Starlink service restrictions have been lifted](5b5592f4-c59d-4eb1-af78-078dc32fcab8.md) · *technology*
+- [Davos in the Desert’s ‘old fox’ Richard Attias faces his latest test](47073bc4-f176-4fbe-b277-30e93007fbb1.md) · *ft*
+- [Mayfair club Maison Estelle set to reopen after alleged firearm incident](d8758ccc-e6d7-40fb-bba9-50b01cc62623.md) · *ft*
+- [North Korea’s Kim Jong Un crosses new China border bridge to reaffirm ties](fd106d25-3abf-4729-be26-683d1d115d2e.md) · *ft*
+- [Israeli central bank rejects Benjamin Netanyahu’s plan to use crypto to evade sanctions](39e475e7-0392-4856-aaaf-5ab3e35b8215.md) · *ft*
+- [Sunday Number 168: News Puzzle](d60c9484-98f8-4077-8723-7d21b83a263c.md) · *ft*

@@ -1,12 +1,14 @@
 # 2026-11-04
 
-164 articles · [November 2026](../README.md)
+174 articles · [November 2026](../README.md)
 
+- [Renewable groups will have to invest in UK communities where they build projects](834d9afc-a6d8-4916-85e6-a1d01490fc2e.md) · *ft*
 - [FT Crossword: Number 18,523](310840e5-5eac-4548-a87a-aea3e1af0d92.md) · *ft*
 - [Letter: Prime minister, what about fewer SMEs in the regions?](ed669f92-5307-4357-81bb-77cdba31694c.md) · *ft*
 - [Letter: What Amazon signalled with its depreciation move](2c0bfeba-43c9-4896-848b-7acfad51462b.md) · *ft*
 - [Letter: Where Cassandra has as much claim as Plato](5b8749d0-7b2b-4bd7-ab53-0171c1131ce0.md) · *ft*
 - [Letter: A basketball-playing robot is ‘pure anthropomorphism’](bed8139d-8625-43b4-b108-4554b72dabf5.md) · *ft*
+- [Letter: Recycling alone will not close the copper supply gap](219dba4c-e592-4cef-ba54-ab3cdada0612.md) · *ft*
 - [Letter: Ireland’s real economic strength is its capacity for reinvention](56744f0b-767d-4c86-9960-9d59a240f15f.md) · *ft*
 - [Cricket Australia chief defends controversial sale plan](a03d241a-5e93-41ae-b019-50879c6d1ad9.md) · *markets*
 - [US delivers its judgement on Trump in midterm elections](3247341e-c37c-4935-8381-7e557d249cee.md) · *ft*
@@ -51,6 +53,7 @@
 - [Combustion engine not dead in China, says BMW as profits slide](ae311844-83e5-4612-8fa3-4c86f4c53b0e.md) · *ft*
 - [America’s ‘blue wave’: five takeaways from the midterm results](2bfbe464-f070-44bb-a761-fecad1cde4d4.md) · *ft*
 - [Analysis: The great humbling of Donald Trump](862ca6ad-2781-4117-8799-3205bbdbc5ea.md) · *ft*
+- [Corporate America braced for Democrats to unleash investigations after US midterms](89b80817-fe6b-4172-ad01-8f675e3be6a5.md) · *ft*
 - [Novo sales boosted by Wegovy weight-loss pill](6dbbb7d2-54d2-4bad-adf8-3db5b757488b.md) · *ft*
 - [Who are the new faces in the US Senate?](d808855c-7157-4f63-b511-943fd3714e34.md) · *ft*
 - [Indonesia deploys 20,000 soldiers as wiretapping scandal erupts](b82627c8-726b-471d-9e49-f28b06765e79.md) · *ft*
@@ -60,7 +63,9 @@
 - [‘A deep sense of deceit’: Young Republicans reckon with US midterms rout](ec6029c3-3ec2-4948-8b69-298e3b10399f.md) · *ft*
 - [Eurozone inflation rises to 4% in October](23cedd6f-e550-4869-aee1-e0ec10ae7e51.md) · *ft*
 - [Gibson Dunn in talks to hire 120 lawyers from Weil as firm dissolves](29522c80-74f7-4f78-b699-39b761d1c081.md) · *ft*
+- [Starling Bank chief to step down after just two years](7a017d37-e102-4de3-8b84-a2974c1a2b06.md) · *ft*
 - [Europe hails Democrats’ US midterm victory as a rebuke of Trumpism](97070d8f-ce2d-4873-8c70-cc8338f7ce1c.md) · *ft*
+- [Does face sculpting really work?](1edb65b8-7a5a-4c05-8b87-066ed47c7cc8.md) · *ft*
 - [Republicans turn on each other after disastrous midterms](83a46027-3cde-41fa-8c55-405f40c6fa82.md) · *ft*
 - [October inflation in the Eurozone keeps ECB on course for another tightening](a3da6c3a-4ab3-413c-bbeb-490d7cde34dc.md) · *ft*
 - [Anthropic is an opportunity to rethink IPO rules](5083bad9-2a6e-4dc8-9627-1d41f9aa5b5b.md) · *markets*
@@ -70,11 +75,13 @@
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](085faeb7-e91e-45e6-b748-8915c477b1d1.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](0b543188-2735-44b2-99cd-b46463785071.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](11138b0a-e706-43d0-a7a5-f15c2ceadfee.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](12842ad2-3e41-4414-b9be-c1c1c70ca92c.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](1510e7f6-4411-477f-a47e-243170b3c6fb.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](184d3593-3d6a-4a4e-9672-1ccf20e68bf7.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](1997cd82-0f07-4ce7-9542-23acdf3702a7.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](20c148ff-2395-49f0-8bfd-dfd5521aa261.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](295dae07-9b88-4000-8880-1be963565eee.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](29a08962-e8f2-4aa6-932a-4335ba80afa5.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](2f38ecf4-6a06-43de-940e-317115a7e1ea.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](312af85c-2ab0-4111-a9ba-cf413a3c119f.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](3725c849-f9a5-46e5-9636-a39cb165c0ac.md) · *ft*
@@ -84,10 +91,12 @@
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](42fdb9b9-b108-4b82-98f4-d858d176d692.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](441acfc5-e561-4310-9489-f11887e2a202.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](4be94703-5697-4e56-8e2f-ca6d5f60ff35.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](515e367a-91a7-45bd-ae5e-7beeaa06d686.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](5a7e8fc4-bf8e-4a3c-b02c-f9b11310944b.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](5aa3b65a-2c14-4638-acfb-a3992aed70e6.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](6034a45f-c382-4d12-acdf-986ffd781e4b.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](62f4cceb-2ef1-440d-a94f-07203705a397.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](639d57ad-b488-4f18-bbfa-c95beceb1c84.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](68d26172-73af-42d0-850e-e5fa859207d2.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](6bc8be51-5bd8-468c-bd3c-82bbc2866ba1.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](6fbba63d-df45-4092-b6e8-4b38aebc3abf.md) · *ft*
@@ -130,6 +139,7 @@
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](f020a530-8c52-498b-ad87-e51541fe879c.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](f351b1ee-3122-4203-aa0b-1791a03e2513.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](f49a60de-c40b-4d1b-b016-4d7b4a725229.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](f620e649-4f97-443e-813f-97c85ee31dca.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](fb02d9c4-221d-4163-8ea8-cbfd947c0d57.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](fbe50ca4-9f5d-4918-bcef-bb4f4ccfcbea.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](fbf8fc12-9ab2-4aa7-ad87-e01dfb4f15ef.md) · *ft*

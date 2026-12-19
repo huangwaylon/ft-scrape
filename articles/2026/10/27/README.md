@@ -1,6 +1,6 @@
 # 2026-10-27
 
-91 articles · [October 2026](../README.md)
+100 articles · [October 2026](../README.md)
 
 - [Channel 4 strikes streaming deal with Disney](ae3a1dfb-d7ba-4c88-a6da-cb28b2a1139a.md) · *technology*
 - [London mayor Sadiq Khan pedestrianises Oxford Street](a40384d9-cfb5-48ef-b114-01b91ad57c33.md) · *ft*
@@ -8,12 +8,14 @@
 - [Letter: How Europe can compete with dollar stablecoins](81aba8e0-3f7d-401b-ae81-73c212beb664.md) · *ft*
 - [Letter: Once bitten, twice shy](84f5d490-6daf-4507-ab91-33ff7644738d.md) · *ft*
 - [Letter: Why Reform doesn’t give a fig for overseas donor rules](84a5cb09-4f9f-4a98-be03-ef38a0cf31cd.md) · *ft*
+- [Letter: Don’t blame midterms for defence stock underperformance](06c59c40-1349-4a0f-bc86-7ca51787530b.md) · *ft*
 - [India moves to tweak jobs data](2eed6610-6ab0-4682-b754-3e673bc4d779.md) · *martin-wolf*
 - [Tech stocks gain as AI trade revives](a4f9f81e-df30-4669-9eca-865d9d14e441.md) · *markets*
 - [Anthropic details ‘existential risks to humanity’ in IPO filing](d3a3ee17-7f3f-48b8-af0b-c69a92361a84.md) · *ft*
 - [HSBC shares fall as results disappoint](fd23db26-a45b-4a98-b771-4234a30b7937.md) · *ft*
 - [Transcript: Anthropic details ‘existential risks to humanity’ in IPO filing](9c6d2dda-b75f-4f51-b3a1-3adfccd68f3e.md) · *ft*
 - [What does human inquiry even mean any more?](064d657d-1808-4287-a6ae-7f2d34c79ec3.md) · *technology*
+- [From the Turner Prize to a skate palace: meet London’s maverick architecture trio](fd595bd3-f02e-4a93-91b8-b29430691d5f.md) · *ft*
 - [Vaim Hotel — Jon Fosse checks back into his world of dislocation and strangeness](8f2ff601-4f6f-4664-a879-1421b5128cd1.md) · *ft*
 - [Can French drugmaker Sanofi fix its pipeline?](e481233f-77bc-48aa-a14a-10ff587d19fb.md) · *ft*
 - [Slough has become the data centre capital of Europe. Now it wants its reward](d92ede23-75c3-4549-bec2-7fa4be979786.md) · *technology*
@@ -27,6 +29,7 @@
 - [How long can lawyers keep squeezing their clients?](cf954c9f-48dc-4e30-a03a-6fb2ec4dafa6.md) · *lex*
 - [Ex-Merseyside police officer lands $400mn valuation for AI venture](65a113b4-2a45-49cf-9e68-93f42151166e.md) · *technology*
 - [The winners and losers of the weight-loss economy](2f1667a8-ef1b-46a0-bc95-6061ec85fb8e.md) · *ft*
+- [Insurance analysts pressured to play down climate risks to cut prices](b6bc597f-48a1-4af8-981d-a42ba842f66b.md) · *ft*
 - [The Audacity review — Silicon Valley-based comedy-drama takes potshots at tech billionaires](2ab8601d-b587-4164-84e2-948d8657d597.md) · *ft*
 - [Where auditors can lift their game](59bc903b-9ccd-4d86-8529-7ea9d83344e9.md) · *markets*
 - [Israel election turnout highest in decades](87d81352-5086-44bd-a5bb-797582e2d07c.md) · *ft*
@@ -42,6 +45,7 @@
 - [Bank of England orders review of Revolut’s product approval processes](ea6d6d50-57c0-4b21-a05f-df5efe020c24.md) · *markets*
 - [Anthropic’s big financial reveal](d1dca5d1-467f-4311-a004-82bb1ef761e0.md) · *markets*
 - [India’s outsourcers defy AI threat](42dc1a1c-2454-4eaf-bafe-ded5ad7855e4.md) · *technology*
+- [Bank of Japan to remain on quarterly tightening path](e69d8ce2-2a47-4cdd-a03d-8e87de6b1d76.md) · *ft*
 - [Anthropic’s constitutional order](69a623e0-8605-4b1d-b147-770649efb53a.md) · *unhedged*
 - [What makes a project ringfence? For Metlen, it’s complicated](a39295a1-b91d-4b35-9d0f-056bfc320483.md) · *alphaville*
 - [EU’s border agency to boost powers to return irregular migrants](4f86dcfa-c225-4acf-a0ca-a4b90151f040.md) · *ft*
@@ -56,6 +60,7 @@
 - [Nidec to sue founder for role in Japan’s biggest accounting fraud in a decade](7aead53f-2ae7-444f-8f9d-cc98706f7130.md) · *ft*
 - [US voters and Trump’s overflowing swamp](51dbeefc-442b-4aac-b48b-042a0d6862a0.md) · *ft*
 - [Russia and Ukraine begin local ceasefire in frontline city](9aedc2d9-dc92-4412-bc5a-d5ffecf4d8d9.md) · *ft*
+- [Analysts’ views: forecasters have grown more hawkish in October](4be50b70-7d2d-40cb-895e-68ed0b038397.md) · *ft*
 - [EY defies consulting downturn to pay UK partners record £870,000](5d818f91-72af-4970-964b-3a29f9cd551a.md) · *ft*
 - [Why the world went batty for Rye and its $60 bread](9979fecf-e18b-4ca0-b6bc-3224696f20c4.md) · *ft*
 - [Maga theatrics and mud-slinging shake up bruising battle for Texas Senate seat](e9475864-d8ae-401e-8a3e-e3a7fa75f0c1.md) · *ft*
@@ -65,7 +70,9 @@
 - [Felled — did despair bring down the Sycamore Gap tree?](6edc8759-18ca-4fdb-b610-261e28af2bdf.md) · *ft*
 - [Is UK energy policy entering a new era under Burnham?](a05636e1-5b59-442c-9d58-da0c5f8cf73c.md) · *ft*
 - [Vladimir Putin lectures Nordic leaders on Russian history](a384acd1-c90c-4b71-bf7d-6c6e00bf9822.md) · *ft*
+- [Should monetarism stage a comeback?](a7de51d1-f4bc-4e52-af3b-3d52459126bf.md) · *ft*
 - [White House comes for James Comey for a third time](757473d2-e704-4ee0-a302-c17bc6e9cb01.md) · *ft*
+- [Pop Mart sales fall up to 50% as Labubu fever ebbs](0025f8af-d34a-4170-bbae-31dce32e45c6.md) · *ft*
 - [GM to switch listing from NYSE to Nasdaq as it accelerates AI push](01467514-66c1-4375-9906-45a47b949270.md) · *markets*
 - [Anthropic and the AI cluster effect in fundraising](689a2114-57c5-4391-a335-dc97e5716610.md) · *markets*
 - [Egypt shuts down one of the country’s last independent news outlets](9ee42ad6-7d26-4688-b1f7-ffc75c613707.md) · *ft*
@@ -84,12 +91,14 @@
 - [Apple hit by ‘Crackgate’ outcry over iPhone Duo screen problems](324875fb-8631-4339-8516-6057de9ac085.md) · *technology*
 - [Australia’s drive to transform economy with data centres, aerospace — and meat pies](49bb03a5-e9f5-45bf-8c2c-b02d3fcfa712.md) · *technology*
 - [Britain is trying to cut its deficit quickly — can it do it mainly through tax rises?](f116a855-61cc-4e36-9f9b-c2ff168b6605.md) · *ft*
+- [UK government quietly axes more than two dozen new road schemes](92780ba3-5201-4002-abca-3ee1a053eb30.md) · *ft*
 - [Washington discusses Russian deals for US oil majors in Ukraine peace talks](d703aaae-f607-4b30-9830-ac2a25472d44.md) · *markets*
 - [Elite consulting firms raise starting salaries for first time since 2022](dcfaf62f-497d-4db0-bb2d-a55e0b749750.md) · *technology*
 - [How much is Anthropic really worth?](d144a865-285a-490e-be11-f924ada8cbc7.md) · *markets*
 - [Benjamin Netanyahu ahead but no clear winner in Israeli election](6dab34da-a039-46e6-9547-0c7213a00001.md) · *ft*
 - [Transcript: How much is Anthropic really worth?](d4771d0e-11ad-4ddb-b6fc-02dc3cd5534d.md) · *ft*
 - [FirstFT: Netanyahu moves ahead in Israel’s election](fadbee3f-16cd-4892-a41f-7d6682b77e4d.md) · *martin-wolf* (gillian-tett)
+- [John Healey puts UK energy reform at centre of his ‘do no harm’ Budget](427a7624-d710-4078-9a7e-d23fdb0b2975.md) · *ft*
 - [UK aims to establish if Poundland owners are trying to force its collapse](0f402706-868e-478c-9ff2-81b7ca7292d3.md) · *ft*
 - [John Healey to reverse cuts to cash Isa allowance](619978f5-4400-4bf0-8b1f-4cf62bee9774.md) · *ft*
 - [FT Crossword: Number 18,517](e6afd97e-2ce3-4281-8b98-d0678aa54705.md) · *ft*

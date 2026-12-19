@@ -1,6 +1,6 @@
 # 2026-10-08
 
-107 articles · [October 2026](../README.md)
+108 articles · [October 2026](../README.md)
 
 - [China races to build data centres in bid for AI supremacy](e1dd8bff-b06d-4a40-bbb7-c0a6a36f1c8e.md) · *technology*
 - [Tories unveil plan for ‘Britannia Shield’ iron dome](9ca6739c-ca9e-4c70-8b1e-7b38388731a0.md) · *ft*
@@ -102,6 +102,7 @@
 - [Is France too blasé about borrowing costs?](67a64928-6278-4a83-8f9c-4ec9dcf26039.md) · *markets*
 - [US justice department orders playbook refresh for frauds on government](dbcc35ba-db23-4be3-b2c0-4a0d8ecb7375.md) · *ft*
 - [Singapore gears up for smog-choked Grand Prix](fbe78f9b-e71d-49dc-b03b-e762e073b658.md) · *ft*
+- [FirstFT: SoftBank turns to Gulf for $100bn in AI financing](c49f7d52-4b43-4dc9-b21b-a61e8756152f.md) · *gillian-tett* (technology)
 - [Burnham pledges to end use of non-compete clauses](297ca864-737c-4112-b368-f21a20cc78d2.md) · *technology*
 - [Amex fined $350mn for failing to flag suspected money laundering](6777c34c-876f-4f72-9eec-d3cddb2f1f45.md) · *markets*
 - [US to publicly execute former soldier by firing squad](0c390d03-427f-40a8-b5cb-d12c8d925d9d.md) · *ft*

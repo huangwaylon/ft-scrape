@@ -1,6 +1,6 @@
 # 2026-11-13
 
-115 articles · [November 2026](../README.md)
+121 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,531](be0caba5-9cee-4028-89e0-a72495d9ce95.md) · *ft*
 - [Nvidia chief Jensen Huang toppled by revelations of extramarital affairs](83474218-387c-4f93-a27b-ffdfee624029.md) · *technology*
@@ -51,13 +51,16 @@
 - [Vanessa Bell & Duncan Grant: Inside Bloomsbury — a dispiriting guide to how not to paint](332a6b84-71f1-499c-810a-e2c0e31d07fd.md) · *ft*
 - [Don’t scoff at the dangers of tokenisation](91e8c6d1-54ab-48b6-a6ad-ea3b8dc3843f.md) · *markets*
 - [How Israel lost America](33b33399-fc3a-4a79-9da3-313a320e3335.md) · *ft*
+- [Who killed Britain’s electric car dreams?](c5f9c661-1c6b-4ea5-978b-003e723b9b22.md) · *ft*
 - [Burberry beats the luxury slump — by not really being luxury](8507be25-9188-478c-9ea3-6c4f378ba5f6.md) · *lex*
 - [Russia loses almost half a million lives in war on Ukraine](7377e093-d58e-4303-853a-5aa82b6a747e.md) · *ft*
 - [Transcript: Europe’s AI story. With Philip Lane](626624a3-7e41-46e4-9697-fe57a28f8a3e.md) · *ft*
+- [Labour MPs who defied Starmer now open to youth welfare cuts](9f608d3b-0b14-42d4-a7a3-b2cb379c7528.md) · *ft*
 - [Metro Bank’s sale process shows its dog days are over](b112d8e0-aa59-4771-bc97-c9dd999a98d2.md) · *lex*
 - [Surging British tech sector helps drive UK economy](76fec740-0825-4c6b-a106-1dcdcba36219.md) · *technology*
 - [Transcript: Nvidia after Jensen Huang](ea28e2d1-072e-43e9-981a-e0edb083680f.md) · *ft*
 - [Jensen Huang’s Icarus moment](8d885f43-5277-46e0-a67c-ce94aa820ef1.md) · *technology*
+- [City of London’s new Lord Mayor to press pension funds on investment pledges](ac91b140-2614-48aa-8438-554e2c343373.md) · *ft*
 - [Ukraine talks call for European speaker despite lack of continental consensus](73e518cb-14c5-4012-acea-3a3d01725b1b.md) · *ft*
 - [Microsoft says services experiencing ‘broad recovery’ after global outage](025b2769-bca8-4a74-b9f5-5d7ad7da32c7.md) · *technology*
 - [SoftBank’s failed bet on gas turbines for AI drove $3.7bn charge](a343d340-cdab-4c70-966e-795efd99bdbb.md) · *technology*
@@ -73,7 +76,9 @@
 - [Alan Milburn’s welfare overhaul brings flashbacks to universal credit rollout](b3b8d2ff-dce0-4865-83af-72af77f96a8e.md) · *ft*
 - [How fat are AI trading bots’ fingers?](b2286012-26ec-4440-834e-580288f20ad0.md) · *alphaville*
 - [US Treasuries record worst week since Trump’s ‘liberation day’](7bebace2-dc87-410a-ae29-ffd9f3176def.md) · *markets*
+- [Word Circle Number 135](ba252eb6-4a51-45c6-8d37-2e8fce4a93c8.md) · *ft*
 - [Mini Crossword Number 135](3fefaeed-67a7-458d-ac61-2829a940d216.md) · *ft*
+- [Who cares about the next James Bond?](f5bd6a54-a555-4f96-a431-0c63501a3d36.md) · *ft*
 - [Binary Puzzle Number 135](0736a444-c159-49d2-807d-8792daa8685b.md) · *ft*
 - [24 great stocking fillers for less than £100](d9975945-fa5a-4832-8b2b-23be5dc46502.md) · *ft*
 - [Re-energised Atlantic grouping will be swifter than Nato, says UK](2500879f-9849-45e8-8e22-082e9fa53228.md) · *ft*
@@ -117,3 +122,4 @@
 - [US military responds to ‘suspicious drone activity’ at UK air base](cf902a58-b694-4357-b1b0-07cf8e36c94e.md) · *technology*
 - [Sam Bankman-Fried would have made nearly $40bn in Anthropic IPO](0ef40ac9-6d01-428f-98c8-a52bf5b9a787.md) · *markets*
 - [SpaceX catches returning Starship rocket in breakthrough for Elon Musk](ce7c8ab1-8337-4c32-8494-5142ec1697dd.md) · *technology*
+- [Colorado Democrat beats Maga firebrand Lauren Boebert in House race](ed6db87e-829a-41b4-a687-554847d6f904.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-12-17
 
-181 articles · [December 2026](../README.md)
+184 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,560](f56c7714-8c9e-4b81-a494-a48447819cf0.md) · *ft*
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
@@ -57,6 +57,7 @@
 - [Andy Burnham vows to replace House of Lords](467c1566-d883-44da-8f99-6ee99033cba4.md) · *world*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](5341ae92-f72f-40b6-b7fe-8a04da3f3445.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](58ac6468-5055-4daa-9220-e7e32a362ea6.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](5c68b0ad-d719-4c63-abd4-190e72632b77.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](5d481cd4-b3d9-4037-89f9-8ce03eb63e3c.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](73e38723-4c5f-4b45-8a76-2cf92706b21a.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](77648659-4c30-4644-94fb-040db84061e1.md) · *ft*
@@ -86,6 +87,8 @@
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](edd6db02-ed54-4a7c-ad83-5ded59d06df5.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](f2c33894-c97e-4c4a-8c90-aa3b6a6587a6.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](f577bc3a-69d7-47c1-8a6c-9c0ddb25cf37.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](f6007d82-06b1-4934-b984-01abaa913a3b.md) · *ft*
+- [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](fd40acec-a71c-4c29-9d79-a2e9ae387534.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](fe91300a-f07d-43ee-b3b8-4a410b8de669.md) · *ft*
 - [UK 10-year plan as it happened: Andy Burnham vows to abolish House of Lords](ff525cbf-dfe1-4ee6-963d-0388215c9d02.md) · *ft*
 - [Imperial Brands rejects £28.8bn bid from rivals](37b6cf99-d475-418b-acdf-57400f3a30b0.md) · *home*

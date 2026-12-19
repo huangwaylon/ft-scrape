@@ -1,14 +1,16 @@
 # 2026-09-26
 
-60 articles · [September 2026](../README.md)
+67 articles · [September 2026](../README.md)
 
 - [Correction: Gelman collection of Mexican art](19640b2a-e685-4340-9480-a2b2cae6ca85.md) · *ft*
 - [Correction: Vanessa Paradis](1b36291c-a22e-47d1-b2f5-67b6de572c35.md) · *ft*
 - [Letter: Navigation without GPS? You should try a compass](a69c759d-a904-4512-97f0-333468f1b1c8.md) · *ft*
+- [Letter: Reform UK’s ‘Fachidiot’](9a7714e4-0a99-4107-850a-886114b11ec4.md) · *ft*
 - [Letter: A Mississippi murder that Dylan captured in song](20994b2a-11d9-43f8-8aca-b116931dc051.md) · *ft*
 - [Letter: Who was it that said the past is a foreign country?](c1287bb0-20cf-4539-aa85-81f18954e7f6.md) · *ft*
 - [Letter: Computer-aided design — architects feared its arrival](1399971b-fdc7-426c-a731-042bcdb09b85.md) · *ft*
 - [Best of Letters 2026: EU must understand where the Big Tech puck is headed](537bfa1c-75de-4069-a8f5-c00986176b84.md) · *ft*
+- [Letter: Don’t blame governors for school uniform policy](95496dc8-4dad-4489-9703-61d08f87270e.md) · *ft*
 - [Letter: Boer republic’s challenge to Rhodes’ great power gambit](8fa258de-2a2f-44d9-b479-4993e0ef7dd3.md) · *ft*
 - [Letter: Successful entrepreneurs treat tax as part of the board game](04c41c7c-ba5b-4b78-95ed-ea070cc02813.md) · *ft*
 - [Industrial glove giant stretches to high-tech sectors](530327bd-7524-4c25-b787-704300c295c4.md) · *ft*
@@ -16,12 +18,14 @@
 - [Poland’s central bank trapped in ‘political contest’](ee21c2fa-c87a-4e6d-b94c-37439e7bc7e9.md) · *ft*
 - [Reinventing the classics – the HTSI autumn arts special](02bee02a-7344-41f3-8850-0755e07774cb.md) · *ft*
 - [How the French Riviera shaped modern art](89962c8b-f59b-4439-b52a-51ce9a436a25.md) · *ft*
+- [Annabelle Selldorf’s guide to The Frick Collection](82142149-deef-4628-946e-46b24ccface1.md) · *ft*
 - [Private Property is furnishing a new gen of art collectors](2d5c6afd-13c0-4f5a-9fb1-3f720e0db667.md) · *ft*
 - [Bulb in the borders: the best two-tier planting for colourful cut flowers](a2f7713e-14b4-4dec-b72c-6e981460fc21.md) · *ft*
 - [Sibling rivalry: why families are arguing more over money](08efeea9-9bfd-49ff-96a2-171bd392229a.md) · *ft*
 - [This season’s jewellery muse? Cleopatra](a11a4a25-06df-4479-8fff-16f19fa401ce.md) · *ft*
 - [Young Hearts Run Free — how real-life heartbreak birthed a dance-floor classic](57e4a967-4dab-458c-81a2-573fd42180f3.md) · *ft*
 - [Running the world’s booziest marathon](1d4e233c-5204-40da-9685-0b7c1b450edc.md) · *ft*
+- [Want to resist the AI bros? Play the piano](5055f922-d446-418a-b0c0-1239b9bda36d.md) · *ft*
 - [What happens when you film your entire life — tragedy and all?](722e4a0c-22e2-4464-b4a9-82cc11d6feba.md) · *ft*
 - [How to pick the perfect car for a road trip (and not wreck your bank balance)](d98e3039-788e-42ec-8d8e-13dc8c1d543c.md) · *ft*
 - [Why Lamole’s pale reds are suddenly worth the climb](b2b2a251-4cce-4199-a404-138c530a4c96.md) · *ft*
@@ -44,6 +48,7 @@
 - [A tribute to great wrong ideas](d877455c-ee9a-4753-87e2-6e31522e3862.md) · *ft*
 - [Tourist taxes on the march](e6856a1a-77e4-42b5-bcd8-f91973ca9755.md) · *ft*
 - [Business groups urge John Healey to show restraint on raising UK’s minimum wage](1113d4f7-8ce6-47fc-aeb8-1f66b6a16282.md) · *ft*
+- [Josh Payne, the Australian miner who wooed AI giants](88e52c00-dede-47bc-8675-f18fae39e817.md) · *ft*
 - [Tennis should embrace social media influencers, says Roger Federer](a172727e-225c-4da4-b589-4b91cc4fb71d.md) · *technology*
 - [Are you the ‘digital PA’ for your parents?](65b7bb40-0c4b-456f-bbd9-bccad04ccb6a.md) · *markets*
 - [The climate doom-mongers now dread sovereign debt blowouts](9c071d82-4a23-4b77-b5dd-384e39a95140.md) · *markets*
@@ -56,9 +61,11 @@
 - [Foreign capital flows into US stocks hit record as appetite for debt fades](a1a1318b-8051-4539-a485-5a4e1d021578.md) · *equities*
 - [Hackers hijack AI accounts and servers to fuel new cyber crime boom](3f406fbe-b72e-488f-9975-5b94e95dfe32.md) · *technology*
 - [The gangs testing Colombia’s hardline new leader](e13e3260-83ef-4474-98cb-15339bc6e3d5.md) · *ft*
+- [Manchester City verdict poses latest test to UK-UAE relations](36fd2644-9d0e-40b5-8a7a-ef33f302e652.md) · *ft*
 - [Energy costs and AI power demand reshape climate talks in New York](8edbe5e7-19c6-44b9-9ada-16257f014a62.md) · *ft*
 - [Burnham to revive Help to Buy scheme in bid to aid first-time buyers](e23be690-2cc2-4847-aed7-ceda7f94c1c0.md) · *ft*
 - [Manchester City rule breaches — potential punishments, appeals and next steps](88e06322-9910-4675-8f7c-5e884cc0ad2d.md) · *ft*
 - [Trump rejects Iran’s ceasefire proposal to reopen Strait of Hormuz](4d71acf8-dda7-475e-88c5-5351f0176558.md) · *ft*
 - [Donald Trump and Xi Jinping to meet twice more after summit fails to resolve tensions](bd99d372-d3d1-4972-a3fe-1bed8f71e14c.md) · *ft*
+- [German and Russian foreign ministers meet for first time in over four years](ec92933f-7147-410e-8ade-ab09add476a7.md) · *ft*
 - [Sunday Number 164: News Puzzle](f7606e46-0132-494d-a3d3-29dc46176bb6.md) · *ft*

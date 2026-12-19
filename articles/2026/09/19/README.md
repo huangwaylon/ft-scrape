@@ -1,6 +1,6 @@
 # 2026-09-19
 
-66 articles · [September 2026](../README.md)
+67 articles · [September 2026](../README.md)
 
 - [Correction: Simpson’s-in-the-Strand chef](d845a69d-91bc-4f11-b10d-714c264d4907.md) · *ft*
 - [Letter: A Manhattan I made earlier](988b1341-f50d-42d7-a6a5-f362ccaf2005.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: Japanese carebots and the German Girls’ Day initiative](39761e5c-9958-4610-9f93-bdddb8473487.md) · *ft*
 - [Letter: Curious message to send women in the workplace](d5df197d-8205-4348-962d-01f669a40389.md) · *ft*
 - [Letter: How UK should approach the AI sovereignty debate](7c8fd6ac-f5da-405e-9265-619537afbf2d.md) · *ft*
+- [Letter: Merseyside’s solution to free museum access](dfce328a-f96b-40a4-9c2e-83bf540bdd24.md) · *ft*
 - [Letter: Vonnegut’s prescient novel foretold a dystopian future](11b1ca71-31f1-47bf-a272-ca6621b02164.md) · *ft*
 - [Letter: A bailout that ensured Tung’s compliance as Hong Kong leader](c23f6c45-9386-4557-8e61-bb4c655aebf1.md) · *ft*
 - [Google’s Gemini hacked three companies in new AI safety incident](158740d1-fde7-4dbc-a282-5830c3201189.md) · *technology*

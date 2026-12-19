@@ -1,6 +1,6 @@
 # 2026-10-09
 
-135 articles · [October 2026](../README.md)
+142 articles · [October 2026](../README.md)
 
 - [Letter: Kicking the tyres on your tribology piece](2f27111a-72a2-44a9-b058-e0eb1aa0c4b3.md) · *ft*
 - [Letter: One Anthropic ‘risk factor’ that is totally redundant](cef83bbc-da50-4a75-9815-5c73e8202e81.md) · *ft*
@@ -14,6 +14,7 @@
 - [Labour holds off Greens’ Polanski to win London by-election](5272dfe2-a1b4-4628-a8f1-9959bc954441.md) · *ft*
 - [Transcript: Is France too blasé about borrowing costs?](f115f3ff-4c68-47ce-9da8-883ff3797e0c.md) · *ft*
 - [Australian data centre operator pulls $5bn IPO](205ef7a5-321f-46e3-8097-d055bf1f6b3b.md) · *markets*
+- [The EU vs China: it’s complicated. With Bernd Lange](8e499cac-798b-43ca-a614-08ae5e202372.md) · *ft*
 - [SoftBank wants Gulf money to expand AI bet](f9b00f7e-874a-44f5-9344-6fc262fa90bc.md) · *markets*
 - [Red Bull pays price for outperforming F1 engine rivals](b2a712b1-79a8-4466-b614-dec55790c0e7.md) · *ft*
 - [Iran war intensifies competition for new Asian race venue](bc263565-0d58-4b1d-ad2d-d683f71adb96.md) · *ft*
@@ -28,6 +29,7 @@
 - [‘Protect the cash, don’t overspend’ — co-founder of Damson Madder](cfc7f88c-2937-4aac-b3ef-78b3543a84ef.md) · *ft*
 - [F1 driver Valtteri Bottas: from the podium to the back of the grid](3cafd603-2ac7-4a8f-9e74-8a71ba5584f3.md) · *ft*
 - [Frieze Week in London 2026](04935cc0-0e0d-47f3-a56f-f5d9083aeecc.md) · *ft*
+- [Daisies to light up an October garden](8136e078-37b7-46bf-bde0-0cd99588d146.md) · *ft*
 - [Crypto companies linked to Trump-backed firm in $141mn legal battle](e08fbdee-8268-4eb8-99b4-5f7089749d59.md) · *markets*
 - [Cheap AI ‘deepfakes’ give new twist to US political attack ads](42fea52e-a4de-4613-b409-ca52d0a2aac2.md) · *technology*
 - [F1 is shifting away from Europe. Can Britain keep what’s left?](f73e13ba-6b15-4cf7-8855-bb5bed9cb0ed.md) · *ft*
@@ -39,6 +41,7 @@
 - [Troye Sivan’s new album She’s the Best is a starry but scattershot affair](482751e4-282d-43e4-aa62-e6eb9dce036a.md) · *ft*
 - [Chase & Status’s new album Generic Everything is a genre-spanning full-tilt attack](e504abe7-09c6-4a0e-afb4-5890e0771177.md) · *ft*
 - [How the Atlantic bluefin tuna came back from the brink](c9ed39f0-647e-45da-a075-c049e253ccbb.md) · *ft*
+- [Manchester City: too big to fail?](bae7f43f-8954-45eb-a470-2cd7fb21a94b.md) · *ft*
 - [Syria funnels assets from Assad cronies into secretive $50bn fund](7dd72c96-70dc-4d91-ad1c-eff13a54d6c5.md) · *ft*
 - [Israel’s ‘scorched-earth’ ceasefire in Gaza](fca64ddb-d787-4369-9b81-95199f1510a5.md) · *ft*
 - [The unlikely gourmet hub on Ireland’s wild west coast](33d64656-199f-4bb7-871c-812257c73ede.md) · *ft*
@@ -77,10 +80,12 @@
 - [Is my dog a racist?](5a0fce1a-9210-4025-863c-d67b7f1a5df6.md) · *ft*
 - [25 gilty pleasures to shop](de797f35-cfd1-467e-a8cf-fb9c8a11cb86.md) · *ft*
 - [Radical new rugs to buy now](07699aa8-244c-46a2-a0b6-7d179c2046cf.md) · *ft*
+- [The rightwing rapper taking on Pedro Sánchez in Spain](ec5cf1f8-e4cf-4b87-ae89-276ab9532856.md) · *ft*
 - [Delta slashes profit outlook as higher fuel prices bite](77d73223-3cfc-4892-a3c5-5502595f42d4.md) · *ft*
 - [Japan declares cyber space emergency as attacks soar](2d4333d1-8119-44a4-a5a5-2ee9ef2544fa.md) · *technology*
 - [The struggle to fix Africa’s debt crisis](78cfa32b-b117-4c49-b061-72519878cd54.md) · *markets*
 - [Binary Puzzle Number 130](347b79ae-4079-4e52-b412-6b40a37184f8.md) · *ft*
+- [Reconfigured Rent gives it even more soaring emotion — review](793deb01-35f9-40f5-9ac4-36bcd4354dfa.md) · *ft*
 - [‘La dolce vita’ 2.0: Rome is luring homebuyers with a revamp](e414e834-28ec-4c33-87d8-48ffdd06dfa7.md) · *ft*
 - [Baselitz’s anti-heroic ‘Heroes’ burst into life at Thaddaeus Ropac](b7d0cc60-a61c-4458-b5c7-2213a9a26512.md) · *ft*
 - [Germany Rearmed — a historic shift back to military power raises alarm](21b41e8f-3df3-4c77-8bdc-b71b7b3c8df5.md) · *ft*
@@ -88,6 +93,7 @@
 - [This Cursed Beautiful Land — Evan Gershkovich on being Putin’s human bargaining chip](f242bf0c-89bb-4263-b781-27438bad5088.md) · *ft*
 - [Mini Crossword Number 130](bed0cba3-5dac-4d2e-ba22-88bbf50ee7ce.md) · *ft*
 - [*SOLD OUT* The FT Alphaville Pub Quiz returns to New York City on 17 November](bf03380a-3193-4342-b300-bcbfd8f51187.md) · *alphaville*
+- [Student protests rock Paris as 7,000 detained](7c0e4294-0b7c-488c-8b76-ab2d411b8f66.md) · *ft*
 - [Former Deutsche Bank star trader has rate-rigging conviction quashed](d16e8abb-ce63-4ed4-b2f2-3a0805e9cab1.md) · *markets*
 - [Computer scientist David Silver: ‘Where are we going without AI?’](462c303b-b96c-4262-a7ca-e9ae7e440828.md) · *technology*
 - [King Charles lends former prince Andrew £1.5mn for Royal Lodge repair bill](63c058b6-77e9-453f-bb87-6763336fe6b4.md) · *ft*
@@ -136,4 +142,5 @@
 - [The hazy OpenAI growth metric driving Wall Street](62653892-2333-4953-a8d5-cfd760ae3257.md) · *technology*
 - [Why OpenAI’s revenue numbers really matter](58e684a0-b8ed-4d7a-a2d6-6bf739cb2fa2.md) · *lex*
 - [FT Crossword: Number 18,502](35eec2b4-d123-45f1-a961-e9edc27566ca.md) · *ft*
+- [FT Crossword: Polymath number 1,408](c5f753da-7cd1-424b-8afe-f1a76b2e5cd4.md) · *ft*
 - [UK government faces new legal challenge after banning Northern Ireland parade](84583bb0-dbd7-4623-851c-1f9381dfe280.md) · *ft*

@@ -1,7 +1,8 @@
 # 2026-12-01
 
-112 articles · [December 2026](../README.md)
+126 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,546](2b60f4a8-19b2-4ef2-8ba0-cdea71c083e3.md) · *ft*
 - [The UK’s Department for Work and Pensions breached by AI-enabled cyber attack](1203ed84-3e9f-4f1f-b363-8e3232760f6c.md) · *ft*
 - [Emirati diplomat reignites campaign for UN chief](38af56fe-6067-4e45-abd5-ae3eb1690e42.md) · *ft*
 - [North Korea’s Kim Jong Un and China’s Xi Jinping pledge to deepen ties](f8c9d39f-16be-40b3-bcea-dacb1d17d706.md) · *ft*
@@ -10,11 +11,14 @@
 - [Anthropic discovers theoretical way to solve complex maths used in encryption](525a1f3d-6348-4b15-8f0f-d36919c108e7.md) · *technology*
 - [Letter: Kindergarten linguists](c87b017a-0f3e-4bdd-a647-64eec76b1109.md) · *ft*
 - [Letter: China car market’s next test is to build customer loyalty](749ce7f3-55a6-44b4-a18f-afba15a4f450.md) · *ft*
+- [Letter: Nvidia’s novel twist on the French rule of succession](617ce2a0-fe24-4a12-8e78-b19973efba60.md) · *ft*
 - [Letter: End the energy price cap, as it no longer protects the vulnerable](043a8073-e2d8-4daa-97dd-588385ffbbc3.md) · *ft*
 - [Cyprus challenges established shipping hubs as maritime sector grows](2835a473-0575-484e-b82a-48872011ecfc.md) · *ft*
 - [Clouds lift for Cyprus tourism seeking year-round appeal](d5cbf885-1004-48b1-b834-3cba337fe60d.md) · *ft*
 - [Cyprus tech boom faces test of talent and retention](93df7ca3-4b9f-4dc3-ae31-1460e5585bea.md) · *ft*
 - [Cyprus’s economic revival faces familiar obstacles](5e380d1f-6b2d-4d2e-940f-1a4b995fadd2.md) · *ft*
+- [Nikos Christodoulides: ‘We are transforming the productive base of our economy’](93272157-6501-4536-bb5f-8c1bb47c2ee7.md) · *ft*
+- [Investment influx reshapes Cyprus housing market](d9a8e0d8-90d0-41b1-8357-329ed1df1307.md) · *ft*
 - [Cyprus gas production in sight after 20-year wait](ec873545-023e-431b-89ed-2c8336f4282a.md) · *markets*
 - [AI boom boosts South Korea’s annual exports to $1tn for first time](bf82d588-e242-433a-a6cd-bad504bd8eb8.md) · *technology*
 - [Business schools target Europe’s competitiveness problem](7d611bad-29ec-497c-b020-4ba83bf677ef.md) · *ft*
@@ -27,6 +31,7 @@
 - [Thom Sweeney founders Luke Sweeney and Thom Whiddett: ‘Giving clothing is the only thing we are OK at’](b91aacd6-d5c6-4f7c-a40a-6b6e723b356d.md) · *ft*
 - [A very London Christmas with Alison Loehnis](c5b1ce02-e5ab-46ae-936c-384cc0c9e584.md) · *ft*
 - [Prince Gyasi: ‘There’s nothing like Christmas in Accra’](f804127d-5936-471f-b979-2f51dd790aec.md) · *ft*
+- [Behold! It’s the FT Style team’s gift list](fb9699b9-1e87-419f-9690-6efdbbf8d4df.md) · *ft*
 - [There’s a lot we can learn from the great festive furniture shuffle](52a8f6ab-f12a-4db1-9913-5ea73570a47e.md) · *ft*
 - [Everyday bags for under £800](86bfc8f7-a318-4cbc-ac94-d747b4a236b3.md) · *ft*
 - [Inside Beretta — the gunmaker at 500](8b053372-61d7-4633-8a0e-0d5808533355.md) · *ft*
@@ -35,7 +40,10 @@
 - [How AI became the biggest threat to global finance](2775844a-b8ee-408f-86a4-48e642521202.md) · *markets*
 - [Nscale’s Chinese AI deals face scrutiny amid new US chip controls](29cbb76b-4482-4515-913b-3f0fb090f20f.md) · *technology*
 - [OpenAI investor doubts grow over valuation and cash needs](8426bab7-6a3a-474b-a900-e9cfc3a79b26.md) · *markets*
+- [What one London bar reveals about Britain’s living wage struggles](0272544f-9ab2-40cb-8721-cb08444373c4.md) · *ft*
 - [Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal](f0b8467c-47e3-4588-8d39-3fbba65eb477.md) · *markets*
+- [The FT Style Holiday Gift Guide 2026](a5c1d72c-a714-4ab0-8ea9-c0a90c2df551.md) · *ft*
+- [John Healey: We must make our money work harder on defence](50215521-2cab-499a-be6f-9c080889ec44.md) · *ft*
 - [Asian chip suppliers are more than just one big AI trade](e9f42273-94cd-42a0-a014-38db731aa9cc.md) · *lex*
 - [Why Deutsche Bank’s CEO should not rest easy](d589477c-7108-4827-a6c6-91307e700f79.md) · *ft*
 - [Student housing faces a university challenge](b8dbc3bb-0860-4ad2-ab2c-4b474066dde0.md) · *ft*
@@ -59,10 +67,14 @@
 - [Struggling housebuilder Crest Nicholson secures extension to debt deadline](43e7ed1e-3d3b-4370-a773-ab90142488a1.md) · *ft*
 - [UK house prices fall for third consecutive month, Nationwide says](1b412371-02e1-4f68-a216-9b327cb11b06.md) · *ft*
 - [Thames Water creditors offer government ‘golden share’ in rescue plan](a42ed141-9fc3-44f7-872e-3c4b523540f5.md) · *ft*
+- [Trinity — Richard Madden reunites with Bodyguard creator for a high-stakes military thriller](7500d15e-12a9-4837-95a8-45c5290222c8.md) · *ft*
 - [John Healey’s letter to households is symptom of larger malaise](6af89520-5379-46c7-bad3-dfaa28dd14fc.md) · *ft*
 - [Ford to end German car production after 100-year history](0501d9c4-5182-4808-adec-1938ec5d5586.md) · *ft*
+- [Eurozone inflation eases to 3.7% in November](70330e23-e499-40bc-abcd-ab54a93b3128.md) · *ft*
 - [Christine Lagarde set to be named World Economic Forum chair](2a4f40ea-c83c-4d00-88de-cb623a999c71.md) · *ft*
+- [France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea](9922f36a-436c-426c-a439-81a17bcf414f.md) · *ft*
 - [Jewish settlers attack West Bank churches](13660d15-7de0-4e40-8333-3722a2799839.md) · *ft*
+- [US population set to fall for first time after immigration crackdown](6073030f-fc0a-4e49-950f-9ec55ac6aeea.md) · *ft*
 - [Donald Trump’s big healthcare cuts begin to bite](27984602-8372-400f-a71f-cd9023f26aa8.md) · *ft*
 - [Why was 2016 the best year for restaurants?](e77c8795-d9da-4941-bf60-cea7ffdf39f8.md) · *ft*
 - [Prada Group changes its name to 1913 Group](af8b2803-bfaf-45e4-90ba-2f45fe721c4f.md) · *ft*
@@ -87,6 +99,7 @@
 - [Ex-wife of Russian oligarch ‘came to claim’, says lawyer in Britain’s biggest divorce battle](1a9133b5-39e4-44fc-a45a-6c6992003e66.md) · *ft*
 - [Israel’s Eisenkot moves closer to forming government after coalition deals](56bce659-c810-49de-ad06-dd5ea245cd5c.md) · *ft*
 - [Spain’s next PM vows to leave behind ‘dark years’ of Sánchez](6a749eb1-3abe-4aeb-91ea-098fa0120eae.md) · *ft*
+- [French far left strikes deal with Greens](ad1c11e7-11c2-4f8b-a738-16e5da53d1c5.md) · *ft*
 - [First Citizens Bank strikes it lucky in the post-Thanksgiving bargain hunt](aea3fc74-0e1c-4219-a29c-07ed79a07072.md) · *lex*
 - [‘Andy has gripped this now’: how Burnham learnt to start worrying about AI](017810de-fc54-4459-8bbe-0d81fcd5ffd5.md) · *technology*
 - [UK summons Chinese ambassador over guards’ apparent use of stun guns](c2955d86-143c-471e-8e0a-78293103c9b0.md) · *ft*
@@ -103,6 +116,7 @@
 - [Jensen Huang is back. But for how long?](ffbc7a2b-c91e-4c79-b33c-f5593ea294f9.md) · *technology*
 - [The Jungle Book review — transporting National Theatre show is full of heart](efa55066-9526-43c6-afb6-533044113993.md) · *ft*
 - [The ‘intelligence explosion’ must be contained](937845f1-0ed8-4ab7-a493-3b91de3141b4.md) · *ft-view*
+- [Michael Caine, actor, 1933-2026](adf5c906-ad80-4dbc-be5d-350c02028c13.md) · *ft*
 - [US borrowing costs rise to highest level in two weeks](f8b93c1d-c545-442e-83ee-8a20b19e60fc.md) · *markets*
 - [California accuses Berkshire truck stop unit of inflating petrol prices](20b1cb0f-9ddf-42fe-9157-350d51481574.md) · *markets*
 - [BlackRock turns bullish on US stocks following tech sell-off](de7565ef-fda3-454b-9ca0-894ae2c43bda.md) · *markets*
