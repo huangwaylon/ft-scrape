@@ -1,31 +1,50 @@
 # 2026-12-19
 
-27 articles · [December 2026](../README.md)
+46 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,562](6df27525-9add-42c7-ae9f-3fccec201005.md) · *ft*
+- [FT Crossword: Number 18,563](a4bcd794-bf1e-496d-b6d2-56ac105ffea0.md) · *ft*
+- [FT Crossword: Polymath number 1,418](59b70e42-abbb-4d5d-b2ca-03d319c004d8.md) · *ft*
+- [How to host it this Christmas](2d945645-4699-4be1-8beb-7f70f1cedfca.md) · *ft*
+- [The luminous winter paintings that made western art](16a97d19-f9da-438e-b5c7-964eacee25b2.md) · *ft*
 - [Avanti! The radical reinvention of Venezia FC](e4807c7e-9a92-4e95-8c56-434517983316.md) · *world*
+- [Slow down, light up with seriously chic sconces](6a1ff4b9-491d-44f6-8ac8-01572e991f22.md) · *ft*
 - [How AI is warping the job market for software developers](c8957bce-8be5-4fad-8567-1c4384f098da.md) · *technology*
 - [The best strong and sweet wines for Christmas 2026](033ba909-9e4d-490e-b81e-414c374cd96d.md) · *opinion*
+- [‘Cold Little Hand’, a short story by Erin Kelly](6782b229-aed1-4052-9703-8240fd9b6ae8.md) · *ft*
 - [A safe place for Christmas: inside Andy Burnham’s drive to end rough sleeping](631f7817-301f-4ef1-9022-3be875a38d72.md) · *world*
+- [Who wants to dress like Harry Potter?](4e27ded9-79e1-42c2-b5fb-d3f68f6ab5be.md) · *ft*
+- [Christmas (Baby Please Come Home) — the uplifting festive tune with an unfortunate release date](f756ad27-6823-4550-a8e2-328944f53b09.md) · *ft*
 - [‘A bloody good (bloody) steak’ — Jay Rayner reviews Bath Chophouse](89cc4430-3a5d-453f-b1d4-69368ee3be28.md) · *opinion*
 - [Could Christmas toys of yesteryear beat the stock market?](5634a936-15de-4ae7-b988-a84120acdf24.md) · *world*
 - [‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial](d7491da8-a436-4b0d-908e-59c7ea689690.md) · *technology*
 - [The big cultural quiz of 2026](2f6caf55-1b77-4907-af05-e55d350cd152.md) · *home*
 - [Santa’s satanic little helpers](ac6314f7-d971-48f9-b137-01117fb2d9f4.md) · *world*
 - [Deadly factory blast tests Serbia’s fragile transition of power](2cd696cd-ea9e-4917-92fb-58f24a3dfa12.md) · *world*
+- [The 12 best films of 2026](451d7b5f-952b-4717-a5eb-7a7080fde4bc.md) · *ft*
 - [The FT stock picking game reaches a thrilling conclusion](85a32ded-39cb-4f80-9375-9a19f7bc26a5.md) · *technology*
+- [Less casserole, more rigmarole: in praise of the single-purpose cooking pot](9eb7dacc-235f-43cb-8b39-04ffe5c0bb80.md) · *ft*
 - [What kids can learn from their first side hustle](8696804e-3dbb-4fcf-95be-7a858c98c3cc.md) · *world*
+- [From the archive: General Fiction](68243e69-5449-4294-8733-402275daba78.md) · *ft*
+- [From the archive: Bulls and bears at the dogs](4ae4e0cf-5858-44d0-a740-e3071566914f.md) · *ft*
 - [A time for glitter — and gratitude](2888e5df-cb5f-4255-a3a2-42f6832c7d73.md) · *opinion*
 - [Gabriel Attal takes aim at French pensioners in bid for presidency](202cfe5f-3def-45c1-9deb-e1f3fe1e5642.md) · *home*
 - [Anthropic analysts take many paths to non-enlightenment](238a4ffc-f479-4e30-ad72-9981c53b6369.md) · *world*
 - [Be a Buffett of ideas](a6e21723-1d79-45e6-90d9-bf56e62b7efb.md) · *home*
+- [From the archive: Flour power in Soviet Tajikistan](26d1cf3b-e545-4653-81be-ab29afea31e1.md) · *gillian-tett*
+- [‘I closed my business to take a City job. I hated it immediately’— Susie Ma](ed1f45a9-e582-42a3-aa91-eca703769eed.md) · *ft*
 - [The looks of 2026](09e1d8a7-ffbf-4ed3-b186-038b04afb563.md) · *opinion*
+- [Hollywood maestro Hans Zimmer: ‘I was a serial daydreamer’](fd4bc800-e77d-40d0-9452-7d224f2f8f40.md) · *ft*
 - [Speculation over further UK tax rises could deter investment, warn economists](1dc590be-95dc-4ac1-979b-d53c77606879.md) · *world*
 - [Car finance fiasco gives banks an unwanted Christmas gift](de3084d4-381c-4006-a98a-11d2fc3fd1ea.md) · *companies*
 - [Macquarie hands KCom to lenders after £500mn writedown](7fa8c515-d920-45e4-8193-ab18a03a0abd.md) · *world*
+- [The would-be president who threatens to kill his opponents](bd4aa3ce-d940-4856-aa2e-a38862ae7aa6.md) · *ft*
+- [Pork industry resists UK push for more humane method of slaughtering pigs](02fc3c68-4d9a-4f41-812a-a6fa0ee70988.md) · *ft*
 - [Santa Claude is coming to town. No more checking it twice](7b1ee53f-9ab6-4ac1-a88d-46a024da71a3.md) · *home*
 - [The BBC’s real problem is with the public](dca6fcd3-de98-41cd-9654-bcc85073d021.md) · *world*
 - [Tidings from ‘A Christmas Carol’ for the IPO market](f7cf3827-5dce-4575-892d-7e7de22b889b.md) · *companies*
 - [For a brief moment, a blue bucket promised a more wholesome world](55a2d8b7-437c-41b7-9ade-4e391baae4cd.md) · *technology*
+- [Unforgettable stories from FT history](f9af9db4-c48b-4fd0-b4fe-6d09308e7baf.md) · *ft*
 - [Sports trends to watch in 2027](46a79de0-2f44-405f-a4cc-210bcc560100.md) · *companies*
 - [Germany’s Diehl family enters race for TK Elevator business](70964d13-4dc0-4261-ac57-c332c480e996.md) · *home*
 - [Iran stand-off threatens to derail US defence bill for first time in 65 years](b008e5bd-df29-46ec-962d-5b5c22b5ca2b.md) · *world*

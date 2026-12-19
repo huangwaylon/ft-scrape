@@ -1,6 +1,6 @@
 # 2026-12-18
 
-103 articles · [December 2026](../README.md)
+114 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,561](3e885457-0bb1-4f57-b9c2-beb71d2ae14b.md) · *ft*
 - [Burnham government to replace BBC TV licence with household fee](48ac26da-aef6-414d-a502-517264ca4d52.md) · *ft*
@@ -67,20 +67,29 @@
 - [Bank of Japan raises rates amid inflation pressure and yen weakness](71e0f823-6fbe-4731-b1f7-c0f290ac9b8b.md) · *world*
 - [Andy Burnham defends plan to scrap House of Lords](82152eaf-9cab-48fd-8941-088f99742fec.md) · *world*
 - [Germany is emerging from a multiyear slump, says Bundesbank](372abac8-5cb2-4814-a9b8-ae8981321689.md) · *world*
+- [Word Circle Number 140](ab65bc2d-9f79-45a3-b865-ed123df032c9.md) · *ft*
 - [How worried should we be about ‘bad actors’?](a693fb6c-d19a-4f64-a749-4d26813141fa.md) · *opinion*
+- [Mini Crossword Number 140](901e1e42-57ba-4c5f-bab3-31853ca90e92.md) · *ft*
+- [Binary Puzzle Number 140](e2825f12-cfdd-4ddb-abc8-b57f7fcfd3ba.md) · *ft*
 - [EU targets Netflix in crackdown on British loophole](7b0157ce-0cc3-42ec-a57b-2dbc3b16f665.md) · *home*
+- [For the love of Laura Ashley](dae741ab-b6c3-4c4e-88c8-4b1d921b8ef7.md) · *ft*
 - [Why does Andy Burnham want to scrap the House of Lords?](be1c01b7-f3ee-4900-a9ae-eda9f933087c.md) · *world*
 - [Kering boss Luca de Meo turns on Gucci staff in blistering town hall](a76046bd-fc1e-48d1-8959-b754f6ae3f48.md) · *home*
+- [FT Weekend Quiz solutions](ea2d3d3e-f7c9-4b7e-a507-510c05a155e3.md) · *ft*
+- [FT Weekend Quiz: Eugene O’Neill, Daphne du Maurier and Wham!](deeb9613-7e32-454b-8383-37cc39d5729e.md) · *ft*
 - [When it comes to stocks, ‘growth’ and ‘value’ are just labels](1861fc7f-8cfc-46c8-be58-108774c687ca.md) · *markets*
 - [Can mavericks rescue the high street with housing?](4b8632cf-8d5b-412a-a044-8820b9600039.md) · *world*
 - [What the G20 actually had to say about climate and clean energy](cdc489dc-eedb-47c5-a716-c49964cdc9a9.md) · *companies*
+- [FT Weekend Magazine Crossword Number 824](65276659-7852-456b-a8ff-23a22bc73374.md) · *ft*
 - [Historic aluminium squeeze on the LME drives up costs for manufacturers](e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc.md) · *home*
 - [UK government drops clean energy target](35337ffd-5194-454c-b5f1-bfc4f22f4538.md) · *world*
 - [Publishing boss Joanna Prior: books are ‘ridiculously resilient’](05b34173-652d-46b3-ae29-91f6720a696d.md) · *companies*
 - [Scott Bessent’s ‘stealth QE’ is going into overdrive](9662c4a1-b4af-405f-b1e5-65d3471a57a7.md) · *markets*
+- [The Animals Come to the Table review — Shakespeare-quoting critters quickly turn tiresome](ac7a02a7-4ede-49af-b722-3a00ea065b1e.md) · *ft*
 - [Wealth managers fail to beat ‘simple portfolio’ despite high fees](89e30b2e-b0bc-4c74-b493-c20d45ec110c.md) · *companies*
 - [FT People of the Year: Dario and Daniela Amodei](879ec638-f7ff-43f3-9409-ca734c639a0a.md) · *home*
 - [What’s in Burnham’s 10-year plan?](872b6dca-254b-4419-82b8-5507304642a2.md) · *world*
+- [Yuja Wang brings lightspeed to Bartók’s Piano Concerto No 1 — Barbican review](28cefe71-25fe-480c-bf61-4b08064911b3.md) · *ft*
 - [Freshfields partners quit after leaked comments about Middle East](41436b6b-afee-41b8-9949-d3649164e2f7.md) · *home*
 - [JD Vance calls time on the ‘era of globalism’](a878faf3-84d3-47aa-9819-83034144e807.md) · *world*
 - [2026 was the most dangerous year for global shipping in decades](35a65714-950c-422a-9a33-9f1aad8889c9.md) · *home*
@@ -90,6 +99,7 @@
 - [The twisted victory of globalisation](36faf739-3143-48fd-ab30-90eb2e0bc630.md) · *world*
 - [Santa pause](08b3fc4b-b991-4a73-a9a0-557fa26510a3.md) · *world*
 - [Today in market democratisation: uninhibited Grok day-trading](b80438e8-2eab-4164-b85b-d9b5fb0b4fa6.md) · *technology*
+- [Berlioz meets Fight Club in Vienna’s La Damnation de Faust](118b49f9-1f2b-410d-a6ef-d2a1f0b9c517.md) · *ft*
 - [Germany’s MTU considers counter-offer for UK aerospace group Melrose](666cbe51-a150-4f6d-ba28-e54ff9235e17.md) · *companies*
 - [Directors’ Deals: Metlen chair increases family stake](21252d5b-a72b-4a30-b0f7-ae389e4b05ae.md) · *markets*
 - [Stockpickers: Watches of Switzerland, Frasers Group, Currys](1734ff22-f231-4245-8cae-f1df61cf7d91.md) · *companies*
@@ -99,6 +109,7 @@
 - [Robinhood users trading with Grok AI can opt out of human controls](19e602c3-bd41-4c7c-9541-901cce97d725.md) · *home*
 - [Ukraine’s ambassador to UK resigns from high-profile post](6b29389c-6b87-438e-8912-27717c443319.md) · *home*
 - [Citi duped by staff to take on client owned by sanctioned bank, US alleges](2c74d4a4-008d-412b-96cf-ba8b365b8aaa.md) · *home*
+- [Transcript: What’s in Burnham’s 10-year plan?](45166e4c-0114-49e0-b789-d5fe92361609.md) · *ft*
 - [Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street](4f679adc-05fb-4b87-9aa0-c8f300a2cbb9.md) · *home*
 - [How the cyber hackers stole Australian Christmas](b48ce165-7fc3-4e72-97a3-64a7bbca7535.md) · *world*
 - [Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief](d0759818-9e46-4a9e-9f31-a156aa89bf61.md) · *home*
