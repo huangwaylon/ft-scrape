@@ -1,27 +1,136 @@
 # 2025-11-04
 
-23 articles · [November 2025](../README.md)
+132 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,204](4a71c72e-3ec0-47b4-bb43-7a4fae315c37.md) · *ft*
+- [Call for ban on forever chemicals in UK drinking water](e5d84e39-bf05-454e-8f88-6c463173a760.md) · *ft*
+- [Letter: Unbearable lightness of FT lunch guest’s thinking](328391b1-c8b8-424a-84b2-163ca3cd0658.md) · *ft*
+- [Letter: Rake’s progress?](1f0978f5-c34e-4d61-bd23-dc0f13da425e.md) · *ft*
 - [China offers tech giants cheap power to boost domestic AI chips](cad2cdd6-7cce-4de3-8710-977de667378c.md) · *technology*
+- [Letter: Birmingham’s audit fiasco misses watchdog’s wary eye](b5bc548e-af8d-44c1-b009-e311ea256b88.md) · *ft*
+- [Letter: Artificial intelligence may not be amenable to détente solutions](790869ad-5c6d-4b16-87c4-a7d6ae1aaec6.md) · *ft*
+- [Has Narendra Modi’s big tax reform worked?](95437723-ce40-467c-b98a-3e19e7ba5837.md) · *ft*
+- [Will England’s finest homes with fishing rights reel in the ‘right’ buyers?](9204c5ef-3fa6-423e-b40b-ebd9faa4e4a5.md) · *ft*
 - [Why Football Manager just keeps winning](a4f4860f-4eb9-4498-9b9e-d6a5aae4cfbb.md) · *technology*
+- [FT ranking: Best Employers Asia-Pacific 2026](6434c537-fc54-4645-93a5-a59e3d72e414.md) · *ft*
+- [The School of Night by Karl Ove Knausgaard — the author’s struggle continues](a7281630-2803-4196-a8e3-9b6ca446814d.md) · *ft*
+- [Squeaky shoes are so ‘embarrassing’ that wearers have filed a lawsuit](8a7f3968-b6bc-4311-b651-f37aef96e6d1.md) · *ft*
+- [Sudan civil war atrocities cast spotlight on UAE](e88e0973-3218-4ce6-a73e-20961c71c33b.md) · *ft*
+- [Why the job ladder matters for migrants](57161251-20af-4470-aeeb-93ec37929401.md) · *ft*
 - [Asian markets’ reliance on AI boom raises ‘bubble’ fears](14060476-aa0a-473d-9849-ab55d6988503.md) · *equities*
 - [Crypto’s ‘decentralised finance’ sector at risk of attack, warns Chainalysis](70faf2ae-8279-49cd-97c1-20654d935be8.md) · *technology*
+- [Bonjour, Bonheur: a new chapter in London fine dining](d439369e-4063-430a-a9f0-4b8105a57552.md) · *ft*
+- [Former Your Party members still waiting for fees to be refunded](76d977bf-9725-49bb-8da6-2e28f0186cb6.md) · *ft*
 - [Britain’s quantum software start-ups might be giants](c691caf6-3a54-440a-97dd-61fb0b6b0848.md) · *technology*
+- [Liechtenstein’s ‘zombie trust’ woes spread to Caribbean](8828c47a-2263-4c1d-9a46-a34c7714378a.md) · *markets*
+- [America votes: five states to watch in the off-year elections](0c95788b-05dd-4b55-bf8f-3ccc048c368a.md) · *ft*
 - [UniCredit’s M&A failings make it an accidental role model](87b2b948-1060-4b91-969c-cd060a132cbc.md) · *lex*
 - [Living wills and the ‘Continuum of Crisis’](bd7278b4-0b04-4565-ae23-9b02e3838bf8.md) · *alphaville*
 - [FTAV’s further reading](bb1f82d2-dc7c-423b-9195-400b8943c1c6.md) · *alphaville*
 - [Is the US consumer going soft?](acbd10fb-5a5f-4ffb-9de5-3a6c1d72f669.md) · *unhedged*
+- [Monetary Policy Radar preview: Dovish hold from Bank of England most likely](c95f9947-89c4-49e8-9317-735539203b3b.md) · *ft*
+- [Norway’s oil fund to vote against Elon Musk’s $1tn pay deal at Tesla](bf6e3961-e1b6-4406-afd8-98bdd91d8130.md) · *ft*
+- [BP boss says lower oil prices will not derail turnaround efforts](5b22fbf8-7c50-46d7-97f7-be0eb651fac1.md) · *markets*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](006ec0e7-62c6-4801-a7c7-77f935624ebb.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](11e5936e-08f3-4271-88ef-8cb45171411b.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](1604c646-4385-4c02-9b47-151b0c00b2b2.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](2164139a-9f57-428b-b4e9-57e09b70bc94.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](3022fc23-d0d2-48c9-8065-8f122e92bfde.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](55fb5af9-e248-4e99-a6dd-4bfde02846c6.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](67188660-013a-45ce-8769-504479fc8b5e.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](6ab01055-d55a-48bf-9d83-cf425ecdede9.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](7b693dcb-4e2a-4d05-b269-88d611a7a5cb.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](80990b28-1a86-4766-b539-c4b8ed0e2cb2.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](8136fe5f-7b54-4e94-b6b3-0f7c480e31b7.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](862dd192-c20b-4ff3-8d22-e501b68b9640.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](8f328e79-ec6e-4285-a70a-af01e722bee0.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](906e3abe-646a-4592-96bb-59d8440a4c95.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](9913174a-1614-41b2-8930-85d1b955645f.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](a79ad885-55fb-4b73-aa2e-3fb07f3eda1c.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](ae3dc78a-87a2-4c17-8648-d9bea171f2ed.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](b2e382c8-dc9a-4810-a6f3-9fdcf3d3ebb5.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](c7f69c41-ba86-4574-9e56-199aa6f4d778.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](d0adc31f-d85e-41fa-9eab-6bf79a6c6031.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](e9537ce6-fd12-47bd-924d-a741fb7153c7.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](f8b23e9f-b12d-4ebe-b94a-8d0a37edd6b1.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](fa5fc264-7943-461c-a130-b8b4e34df8e1.md) · *ft*
+- [EU moves to prevent ‘Trojan horses’ from joining bloc](9493f85b-528b-4b75-98c3-027a3724748a.md) · *ft*
 - [How many ‘bragawatts’ have the hyperscalers announced so far?](2b849dbd-1bef-4c26-aa11-2cb86750d41e.md) · *alphaville*
+- [Israel pushes forward bill to hand government more control of media](6796b4f0-df86-4bb9-ac5b-9d605547bff1.md) · *ft*
+- [Rachel Reeves bets on the long-term — will she be around to reap the benefits?](222a5781-df94-434c-891f-bd5a4243739d.md) · *ft*
+- [Gopichand Hinduja, Britain’s richest man, dies aged 85](d5a25c65-5343-4dc6-8368-febcb28c11dd.md) · *ft*
+- [Former US vice-president Dick Cheney dies aged 84](0cd77f78-97e4-445f-a4f8-6eeb3aad9a86.md) · *ft*
+- [Shein rocked by childlike sex doll scandal in France](1734535d-6119-4c75-b9ba-2f13fa45cd09.md) · *ft*
 - [Uber profit falls short after $479mn legal charge despite strong growth](9ceb0184-79d6-4097-af7a-f6ea3d3909d8.md) · *technology*
+- [Why Europe’s electrification push remains ‘stagnant’](852b8546-4ec4-40bc-8113-a6cb228ddc04.md) · *markets*
+- [The mounting challenges to Fed independence](e2dbd456-76a9-43fa-be2e-167ae9ea4430.md) · *ft*
+- [Post Office campaigner Alan Bates settles compensation claim](7e8dfaff-b952-45c1-a166-9ac51debb23a.md) · *ft*
+- [2025 US elections test political mood towards Donald Trump’s second term](c5b776c2-be67-4f29-8c49-7578db385c28.md) · *ft*
+- [Novo Nordisk and Pfizer sweeten offers for Metsera as bidding war intensifies](ab202cb5-ee27-4257-b2ee-431408c970c1.md) · *ft*
 - [Starbucks ducks for cover amid China’s coffee wars](8d8ba3ac-f7d9-40ac-bf87-c52e039985e3.md) · *lex*
+- [BDO quit role supporting Singapore family office linked to scam empire](f25219b7-b860-41c8-8490-56fcd36a7eea.md) · *ft*
 - [Creative groups fail to secure UK legal precedent in Getty AI copyright case](84d430ae-1be4-4174-89d5-6a474737c05f.md) · *technology*
+- [Ferrari’s winning streak ‘not at an end’, says CEO](2240e801-b348-436c-8d1a-9b7a01c0d913.md) · *ft*
+- [Bill Frisell — the standout gig of this year’s London Jazz Festival](e2c924a1-ae9f-4690-b587-9cb64bde5c3c.md) · *ft*
+- [Things That Disappear by Jenny Erpenbeck — what was lost in the rubble of the Wall](45b90e19-ecc5-4667-9caf-df049bc1bc4a.md) · *ft*
 - [The UK tax system is a mess — these are priorities for Reeves to reform](79680dd5-8b00-4493-9cb5-2fdfe7749451.md) · *martin-wolf*
+- [Former UK chancellor Kwasi Kwarteng backs bitcoin investment company](c5a6cffe-6887-4cf3-902c-dfbafd732480.md) · *markets*
+- [US enters longest ever shutdown as Trump resists calls to talk](aade913c-6293-4704-9b8e-3b11a7faa093.md) · *ft*
 - [If an ex-chancellor pumps crypto and no one notices, does it make a noise?](2c8dd138-2079-4e97-b0da-6954281419f2.md) · *alphaville*
+- [Bank of America 3.0? Moynihan set to pitch strategy refresh to investors](b1402148-22a6-4c25-b5b3-e112e71ddb8f.md) · *ft*
+- [Sam Bankman-Fried’s lawyer says FTX founder’s trial was ‘fundamentally unfair’](87141275-5ae9-409b-87ae-42f97b2c5507.md) · *markets*
+- [One in 10 children starting primary school in England now obese](21cd86db-4b42-45b3-8b92-2e0252d07660.md) · *ft*
 - [Uncle Sam proves a fickle tenant for overstretched landlords](ad5bea93-587c-4a4b-b198-41b42b5c90b6.md) · *lex*
 - [The new nuclear arms race](b20c1a89-9a54-4ca9-bee1-104830747b10.md) · *ft-view*
 - [UK accused of being too slow to regulate cloud services providers](90607720-f044-4cf6-b97c-5dea2f45491b.md) · *technology*
 - [Sequoia chief Roelof Botha steps down from Silicon Valley venture firm](d3c9c946-1ba8-4611-a45a-a22db4db3de1.md) · *technology*
 - [US stocks slide as investors fret over high valuations for AI companies](a07c97d6-0780-4c3c-abc6-246fe19e5c5e.md) · *equities*
+- [Weight-loss wars: $10bn hostile battle pits Pfizer against Novo Nordisk](352aac55-fdd6-4fb4-bff4-3f2f5daf77ab.md) · *ft*
 - [Is Big Tech spending too much money?](82e3b325-02ab-4114-888a-3d2d0b89f339.md) · *technology*
 - [Norway suspends $2.1tn oil fund’s ethics rules to avoid selling Big Tech stakes](12a5ce89-25d7-4de4-82cf-abb86ffa06a2.md) · *technology*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](0a7c1df2-5b86-403b-a24b-cf9327e06070.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](0d38745e-b682-47fd-a85f-84560745dc52.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](182893fe-661f-4b0e-8719-90349ee51fc9.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](1f1c88fa-cb79-40c2-a709-9fdcd2148092.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](277b71c8-0f7f-4550-9f74-6415e3f9443e.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](2ccf1233-275e-430d-926b-4b4635d68241.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](51913254-43e8-4131-ae85-1fa2bf03ecdb.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](559dd687-afb9-450c-a225-16c0a2b62388.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](5c939094-4f4c-415f-b5fa-e98214f280aa.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](6f7bacdd-5c63-4eae-b096-2ed7c5eeef03.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](79e75e32-f481-4695-89f1-17dbea4c576c.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](7b079a6a-81b9-4e78-bfca-15df7decd5cb.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](7d8fd911-d865-4563-8b38-00ee55e6a84f.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](7d9d189d-d0ae-4fb4-8a4b-473fe2d30f9d.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](81ab92e0-e17f-4064-b8c9-3b16a582021c.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](883f11f0-7134-484f-afa7-2cf0df10c7a7.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](96819613-8f8c-47b9-be27-4700fb8453f0.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](99437da5-7ae6-436f-b22b-c6aa75c52538.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](9a23056a-de7f-4b62-9b2e-78c0bc2ea93c.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](9ad67313-0817-4fff-80a5-75af08e8f970.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](9b35bcbf-d335-4a19-bbd7-d326c58d3582.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](9cb88f07-09e3-45a2-a17d-7b9baa9cedd3.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](ae90179d-0cf0-4c0f-bad3-7a5ec185e4ab.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](b4704412-f9c8-4dd0-a5d5-2f56a8db44a4.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](b64cad1a-f4e0-4733-b4e7-9ec5e547ffab.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](bc4a7d92-649e-4997-8920-ad02fa007784.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](be969f9e-d770-4b6f-a248-94d71ae036e7.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](c84fdd25-a656-450f-b129-6e11f89d0092.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](caeca3c7-65c1-48c1-87a2-9dab3490a421.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](cb482bf8-44ff-43d4-931d-6bdcae2ba7b1.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](cd46f07f-69ab-4641-816c-407294cfb982.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](d385ef89-c236-4d3d-b7df-106dce6bcb5b.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](d3e59a62-dfd3-4c0a-9114-f005aa70dd48.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](d51d7e03-6853-42c2-a767-5a49197f1db6.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](d8c50212-61d6-4b97-9b64-f707a703699b.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](e9e84a0f-b919-43e8-8341-05af2a925264.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](f10df997-7623-4176-a1c0-c83622f5d108.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](f2c40314-2b6b-45fd-b968-68a728fadb40.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](f79eeec9-6af1-47ad-b116-b4814bb8d84e.md) · *ft*
+- [US regional elections — as it happened: Virginia and New Jersey governor wins give Democrats confidence boost](fa3d4b50-8587-4613-80c8-1bccaaab40c8.md) · *ft*
+- [Helen Garner wins the 2025 Baillie Gifford Prize](56f8cc32-b67a-4ece-818b-dbda04893e53.md) · *ft*
+- [Canada’s Mark Carney pledges C$141bn to counter Donald Trump’s trade war](f67f453c-ff20-4991-9df4-7bfeb9cefacf.md) · *ft*
+- [Letter: Axa vs French state: bond differential is not a quirk](611ab858-7d1b-4403-8db5-6b1e4a79a66d.md) · *ft*
 - [Brussels and Liège airports close after drone sightings](c6f49ea0-a685-4ad3-84b5-c2a0a4b5f4a5.md) · *technology*
+- [Letter: China’s aggressive trade stance has a certain logic](4a1a8b51-9c53-4b6b-bc9c-195903a3caf9.md) · *ft*
+- [JPMorgan discloses US inquiry into alleged debanking practices](d3540c0b-a68c-484e-a628-7c720a850e0b.md) · *markets*

@@ -1,6 +1,6 @@
 # 2025-06-13
 
-231 articles · [June 2025](../README.md)
+246 articles · [June 2025](../README.md)
 
 - [Letter: Thanks FT, for two bits of cheering news](9b437339-53f3-4d72-a138-8415889a1a03.md) · *ft*
 - [Letter: So don’t bet your bottom dollar quite yet](afadbaf6-c3da-4be2-b944-cab63947db23.md) · *martin-wolf*
@@ -8,6 +8,7 @@
 - [Letter: ChatGPT wins Fields Medal — a depressing prospect](ad82083f-765e-4b52-9d38-3845c229ee34.md) · *ft*
 - [Letter: Urban swimming: more than just making a splash](34eaaab6-ea52-4250-a247-4206a7ab9c75.md) · *ft*
 - [Letter: What happened to London Underground etiquette?](cfb73bfe-fb42-4fd1-8b73-a125fd35e1a0.md) · *ft*
+- [Letter: Riskier private investments are the last thing workers need](45387060-390d-40a2-be82-19c49384b53c.md) · *ft*
 - [Benjamin Netanyahu vows to attack Iran for ‘as long as necessary’](46b1a363-c805-4800-abbf-6b47b9602ef2.md) · *markets*
 - [RFK Jr retires every member of Vaccine Advisory Committee](20b00a4e-10ed-479f-a190-f6e78f377e10.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](0109a566-7761-4ced-8c1e-1033e2626846.md) · *ft*
@@ -15,6 +16,7 @@
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](0c1e2647-2f6b-40dd-bf99-2257b8696686.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](1073d538-a538-4b4f-b7de-30a3b3ee1437.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](1186046a-c2f0-4821-9ae3-b0788f48ecf0.md) · *ft*
+- [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](18e6ff4f-023d-44b8-b9bd-d95a28bbb448.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](1bbb6876-5e90-4c52-862d-2dab1918c3d0.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](1c87df9a-c0b7-49c7-852c-818fd045e69d.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](2043311f-3b14-4028-98fb-fc9e264c5cf1.md) · *ft*
@@ -23,10 +25,12 @@
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](24a9fa41-4d9c-4c13-ba66-b20880f116b5.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](26570792-a027-415e-8c57-43b647add8a0.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](2737c0fc-f69b-4354-976c-647ddbd6f2a5.md) · *ft*
+- [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](2ad7df14-d868-4c57-9799-daa1743cdd5b.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](2e771f16-bc2e-4619-aa1e-3c9fe6efde70.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](2ea3cc5e-9ee2-4b05-b8e1-b55b059ec208.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](2f0cad46-7087-41b7-994b-a98c08016c31.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](34d9be5e-aeac-44a1-a9b9-cbc17c854e00.md) · *ft*
+- [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](3aa7e4fc-6d97-4afb-9356-1c6a767fba9f.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](3d2572c1-f93f-4138-beeb-ff9a60757e0c.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](3f135ca1-c718-42f0-9aaa-b8be403e3716.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](4129b19f-1f5c-4d5a-a63b-d35ba8fbba6b.md) · *ft*
@@ -39,6 +43,7 @@
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](4d752373-f9f8-4dfd-8ab9-61b3ae96695f.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](4e0ed6fe-594a-4ade-a8e7-97469ea29ba9.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](4f2fd39f-bb5d-4e48-8bb4-9a4a7a4d8a6e.md) · *ft*
+- [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](50175725-4890-4097-8c58-f6170c1540e0.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](516696e9-ae16-4746-b101-59dc24773417.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](53e11f81-dec6-4b7a-9495-35a32bf51af6.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](5543e94c-f4cf-4a8d-92be-e12ff7672de6.md) · *ft*
@@ -56,12 +61,14 @@
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](65d84be4-bf6a-47c6-807a-eaa0213b291f.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](6611ef8e-a74e-4864-affb-2ea7f02d7232.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](66233c4a-425a-4137-8e67-fdd95e1f9bd6.md) · *ft*
+- [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](6babe289-028d-4b3f-b615-9d0ead5817eb.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](6c326818-e37e-4b59-9e02-f47a4ecaaa3a.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](6d0d5c15-0afd-4ca2-8c98-6ecb05e4e3a4.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](6e76dd4e-fc75-492d-8b2f-59ac8f5745bf.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](7116421b-034a-4870-a96e-e0142d032380.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](71a6825d-3b6c-4caa-a7ae-5879dfd0d1e1.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](732bdb48-77e4-4952-a2e5-50e7a9f09a0e.md) · *ft*
+- [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](74fb8e2d-ef9d-480d-9ef1-0022e259f9dd.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](790b02a7-6c9a-4a9e-82a2-44278e347d0f.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](7a050075-162a-4724-82bc-4edf89bac6af.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](7a8ee55f-57c9-4b3d-9f13-e136d40d6dd4.md) · *ft*
@@ -111,6 +118,7 @@
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](c1a6a42c-d82a-4f0e-875d-9e454559753d.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](c3352afe-4aa4-492e-b499-b7cbbb10feb8.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](c3ac723a-bc10-4e61-9bfb-7bccec72bac8.md) · *ft*
+- [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](c632c214-c01b-4376-a440-d3b8f0a8890c.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](c6af5ee2-0350-4e0e-93cc-d8ca0a6e6643.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](c6dcaee1-c214-44f4-aa54-bf88faa5e81f.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](c92c5e25-c93d-44bb-ac88-c30def460b4c.md) · *ft*
@@ -138,6 +146,7 @@
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](f6336fb0-0bd2-464d-a717-e1703264ba1b.md) · *ft*
 - [Israel-Iran day 1 as it happened: Iran retaliates after Israel launches major attack; Trump warns Tehran of ‘even more brutal’ attacks without nuclear deal](fb1c5a2a-a43f-453b-b2b4-6761cee5f0e6.md) · *ft*
 - [From star start-up to fire sale: the unravelling of Indian edtech group Byju’s](f4609e59-2349-45c7-8232-d72fd503f018.md) · *ft*
+- [Meta invests $15bn in Scale AI, doubling start-up’s valuation](5a30cd25-90f9-41a4-924c-1e7c6772a47f.md) · *technology*
 - [US court halts order demanding Donald Trump return control of California’s National Guard](0f25d7ff-de1f-4f56-b22b-0524b6afe17a.md) · *ft*
 - [Southern European bond markets make a comeback](b1fa9db8-3c13-4ce9-a11d-138f106068b0.md) · *markets*
 - [Art Basel 2025](8b904123-12fb-4c32-b7e8-0cdd6c940533.md) · *ft*
@@ -150,6 +159,7 @@
 - [Climate funds open doors to clean up industry despite Trump green pushback](4bbea78a-fd3c-443c-82e2-8d9c6e6c9fae.md) · *ft*
 - [China’s car industry runs on empty as supply chain bills go unpaid](e6ae000d-d506-4a21-898e-213002234ee2.md) · *ft*
 - [Valentino’s Giancarlo Giammetti: ‘We are focused on art now’](78644748-0a6e-4aae-a3e8-bfce3fee766d.md) · *ft*
+- [Lauren Geremia, the interior designer bringing Arts and Crafts to the tech bros](8b9ce242-046e-43ee-872a-6da0eac49010.md) · *ft*
 - [Wimbledon’s Sally Bolton: ‘Trying to maintain our share of the attention economy’](de4cd5ff-fa3b-4b8a-b304-ed4ba528ac06.md) · *ft*
 - [Central banks are beginning to fret about dollar swap lines](4ae6fb0c-c4dd-4827-b85c-946fe615b43b.md) · *gillian-tett*
 - [UK government ‘anxious’ altnets could collapse, Liberty Global boss says](443bf92d-f888-4c2d-83d9-ba1626a120c0.md) · *ft*
@@ -166,6 +176,7 @@
 - [Taco, the trade that ate itself](91e80f01-7f27-4d1c-b310-547f1813e262.md) · *ft*
 - [Reader callout: would you buy bitcoin as an investment?](ffb383b1-99c2-43e9-97e2-b489d3f79d5d.md) · *markets*
 - [Private equity’s détente with Jamie Dimon](8b74bc45-34b4-4505-93a5-e9fe261ec122.md) · *markets*
+- [South Korea silences border loudspeakers to dial down tensions with North](db7fb1cc-fdae-48f9-8571-71987b610813.md) · *ft*
 - [Transcript: What makes Tesla run?](70bc79fd-9edc-4f90-ad29-0a385f5a4c27.md) · *ft*
 - [Transcript: Southern European bond markets make a comeback](d2606168-4a67-4a23-a4ac-986837de62b5.md) · *ft*
 - [FTAV’s further reading](c6c928c3-5c53-4350-941d-1148e7e28e10.md) · *alphaville*
@@ -215,12 +226,15 @@
 - [The Iranian commanders and scientists killed in Israeli strikes](aedeadf3-42d1-41af-93a4-7ccdf864671a.md) · *ft*
 - [Wealth managers issue ‘health warning’ over inheritance tax vehicles](39e02421-f715-4d98-bb2a-cea9291972ff.md) · *ft*
 - [An Iran oil shock would put global growth on a slippery slope](ff3d90ac-ba4c-4203-b170-68ab0731686c.md) · *lex*
+- [A blizzard of figures from Reeves obscures the real political challenge](2355490c-78aa-4df2-abb4-d0afb48ccb1f.md) · *ft*
 - [Tehran reels after Israeli strikes](d4cc8a8a-22bd-4418-9303-5d9116e1a360.md) · *ft*
 - [Reeves sets Labour’s course – but what will it deliver?](3247b8d5-8b53-42a7-ba40-6aae4b9a039e.md) · *ft*
 - [This is nuts. When’s the crash?](80019dab-78ab-4dbd-b6c5-a54ce953532f.md) · *alphaville*
 - [A glorious garden romp à la Jilly Cooper](52a736b0-1091-4fc4-b5a6-4b00cc4480be.md) · *ft*
 - [20 buys for hive minds](c52a8f13-8796-4c9d-93ee-56cd556682fa.md) · *ft*
+- [Iran’s long arm is not so muscular anymore](5eb51752-38ac-4b56-8547-777c8cc9827e.md) · *ft*
 - [Jane Street takes $4mn a month Hong Kong prime office](7aaf2208-0023-42b8-aa8e-679124be7e8e.md) · *ft*
+- [Escalation](e6991396-5e17-46e0-8292-cf2c7895ac64.md) · *gillian-tett*
 - [Oil tanker owners reluctant to brave Strait of Hormuz, Frontline chief says](309bf39f-6b65-4207-9e75-1a8226360b21.md) · *markets*
 - [US tycoon pours $100mn into Trump crypto project after SEC reprieve](548161ee-0cfb-4f0c-90ea-b3ff3567f09d.md) · *markets*
 - [Directors’ Deals: Howden’s new CFO buys £250,000-worth of shares](e78fc8af-e420-4ea3-a415-e7c85f24874c.md) · *ft*
@@ -229,6 +243,7 @@
 - [Reeves to lay out infrastructure plan targeting Labour heartlands](a073eff2-e0dc-4934-8515-48fe833b37a1.md) · *ft*
 - [Why Israel chose to strike Iran now](58d47aed-82b9-4181-9e65-15834827a95d.md) · *ft*
 - [How gold became the world’s refuge from uncertainty](97fd4dcd-f0df-4f98-a118-4a49c487ad3f.md) · *markets*
+- [Transcript: Reeves sets Labour’s course — but what will it deliver?](098bcf2b-da84-4145-bb68-0a01c99772c4.md) · *ft*
 - [Penny Mordaunt and Jo Bamford receive awards in King’s birthday honours list](d04c3571-7641-445a-ade7-2f64ef9af3df.md) · *ft*
 - [23andMe founder buys back genetic testing company in second auction](43ec5fe2-3dec-41bf-9679-e9637951971f.md) · *technology*
 - [FT Crossword: Polymath number 1,339](a3f31097-526d-42ca-bce9-a7e39130b9c1.md) · *ft*

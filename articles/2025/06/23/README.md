@@ -1,6 +1,6 @@
 # 2025-06-23
 
-182 articles · [June 2025](../README.md)
+184 articles · [June 2025](../README.md)
 
 - [Correction: US EB-5 visa scheme](93d105a4-7726-4522-bff2-f1059fd5f30f.md) · *ft*
 - [Correction: Alex Ford](928f5420-fef1-42f4-8f5d-ae35ae55ec9c.md) · *ft*
@@ -84,6 +84,7 @@
 - [Aldeburgh Festival is at its varied best in BBC Symphony Orchestra concert — review](ccfa7e25-650b-4efa-99e0-3808873b61c2.md) · *ft*
 - [Germany floats return to conscription if volunteer plan fails](d26c8ed8-8c1e-45a4-a9b2-68fc538ce96a.md) · *ft*
 - [And the FTAV charts quiz winner is…](5636ebf1-0fc1-4bd8-82bb-4b93ab0ce1fd.md) · *alphaville*
+- [The Genius Myth — or why it’s wrong to lionise the likes of Elon Musk](2fe6cbba-dd81-4249-b012-20fb1ab14b8b.md) · *ft*
 - [Pedro Sánchez torpedoes Nato unity on eve of crucial summit](00f1b780-7128-42e2-8064-5e015e96e166.md) · *ft*
 - [National investigation launched into maternity care in England](5faa1ddc-ccc3-40e9-b10c-73e45034858b.md) · *ft*
 - [Travel outside your political tribe? Many are saying ‘no thanks’](ad4c4978-e296-4bd3-9729-3fdbc232e66e.md) · *ft*
@@ -171,6 +172,7 @@
 - [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](b86f17a9-aeea-4436-a7cc-8c31f5a93639.md) · *ft*
 - [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](bc158194-2636-4928-a302-597b81372c56.md) · *ft*
 - [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](beee594a-387c-4d5e-a13e-fc2dde6b0e4d.md) · *ft*
+- [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](c542ba4e-484a-4031-8637-1e3d7197f052.md) · *ft*
 - [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](c5c92cde-a113-4b5c-b8bd-6f92d5526bad.md) · *ft*
 - [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](cccca4f8-3c39-4209-9a0b-ebf6fa47ad32.md) · *ft*
 - [Israel-Iran day 12 as it happened: Fragile truce appears to take hold after Trump rebukes Israel and Iran; White House hits out at ‘leaked’ intelligence assessment on Iran strikes](ccff30ce-9abe-4a38-acfd-fc36503ce3eb.md) · *ft*

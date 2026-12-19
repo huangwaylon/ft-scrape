@@ -1,16 +1,50 @@
 # 2025-10-19
 
-12 articles · [October 2025](../README.md)
+46 articles · [October 2025](../README.md)
 
+- [Chinese tech giants pause stablecoin plans after Beijing steps in](8bc1fcfa-8c69-4de0-b6cb-ab6f7117558b.md) · *markets*
 - [US warns Hamas is planning attack on Palestinians in Gaza](dd5f0651-e410-4404-abe1-492a6a10a255.md) · *ft*
 - [We chose a Boomer holiday: three millennials opt for an OAP escape](e67c4e61-2084-4275-a09c-244be4d55df6.md) · *ft*
+- [Fun watches to indulge your inner child](e5401905-bb4e-4b75-a524-5836cda702a2.md) · *ft*
+- [Love on the links: the couple who swing together, stay together](572de6f6-07c8-4aca-86ed-272acf46e2db.md) · *ft*
+- [So You Want to Be a Rock’n’Roll Star — The Byrds took a swipe at the first manufactured boy band](3f62439c-5430-4e17-b72a-8ecb9a8510f9.md) · *ft*
 - [How endangered craft industries are resisting the AI jobs threat](16657487-0716-4dc8-8394-389a9bcef60c.md) · *technology*
+- [Is your workplace a theatre of the absurd?](8d279f5b-f780-4ca8-99dc-634728bb4c3e.md) · *ft*
+- [‘Shoestring’ R&D budgets force India to rely on Chinese tech, says steel tycoon](3acd4408-9637-4a4a-9649-7456e1705e79.md) · *ft*
+- [Why I swapped the Med for a flowerbed](ea6b3b8e-8158-4c58-806c-0c0970cb423f.md) · *ft*
 - [Offshore wind buffeted by economic and political storms](056f2ab0-aaca-4cc0-85d4-876ca843abde.md) · *ft*
 - [Ivory Coast warns citizens over surge in election disinformation](1a764c58-a15f-4497-a801-a693126fc114.md) · *ft*
+- [Food industry at ‘tipping point’ amid demographic shifts, says Danone boss](20b3acf2-0783-469a-9a76-54e8711953bb.md) · *ft*
 - [AI is killing the magic](d003cdfc-aded-4a9d-9a24-e1aff5261cfa.md) · *technology*
 - [Apple’s biggest iPhone overhaul in years ignites upgrade frenzy](be3f6853-286b-4296-9cef-fd0a9da624f8.md) · *technology*
+- [France’s wealthy shift funds to Luxembourg and Switzerland](ac16066a-b385-42c7-8ed2-cca25dfa9d50.md) · *ft*
+- [UK defence suppliers tap fintechs to scale up production](a120c6b3-011e-4e79-b92c-9557d3dfff7b.md) · *markets*
 - [One of the UK’s growth-boosting reforms is actually working](033e38fe-07e2-4a40-bd88-86adefd7c3ee.md) · *lex*
+- [Peru’s new president takes on ‘Generation Z’ unrest](d3607e7c-85e8-4d2d-80b5-5986d5f3182d.md) · *ft*
 - [Drug groups unveil advances in treating most difficult breast cancers](f7cc1271-38eb-4679-8089-dd40b2ffe517.md) · *ft*
+- [Apollo’s Marc Rowan says Europe ‘at war with itself’ over finance regulation](221e5dd4-6d99-48fb-af4d-4326fe61c37a.md) · *markets*
+- [Pakistan and Afghanistan agree ceasefire](a7f9d76e-7e25-4bfc-86e5-5637ff4e7ee0.md) · *ft*
+- [Israel launches strikes on Gaza and pauses aid as ceasefire comes under strain](740c7d42-fa8f-4bec-908c-3fefb959def8.md) · *ft*
 - [Gen Z is the new force in global politics](7716d45b-7bbb-4c56-9399-498a4d0a4c4a.md) · *ft-view*
 - [French police on manhunt after thieves steal royal jewels from Louvre](546d58bb-8dcd-4d99-9fac-890709d955b3.md) · *ft*
+- [Betfred threatens to close all 1,300 UK high street shops if taxes rise](3641f944-38cc-4ed5-853a-03fab3ac4e4e.md) · *ft*
+- [What will US inflation data show when it is finally released?](a8c60b82-0f50-45d2-9edb-36a6e7bf90eb.md) · *ft*
+- [China’s innovation paradox](b44458cc-03fd-46a1-b003-b7a097419e66.md) · *ft*
+- [Minister hints at VAT cut on household energy bills](3a88e363-c231-4314-b2cb-e9896ef363ca.md) · *ft*
+- [On Russian assets, Europe fights with one hand tied behind its back](c48dce3a-7f63-4e28-810d-618ad5f33053.md) · *ft*
+- [America’s rare earth delusion](583abbd2-ffa8-4232-931f-66f55949b5d5.md) · *markets*
+- [Trump threatens new tariffs on Colombia over drugs trade](6713aebe-e3c7-4d8a-a7e6-3e1fe3bc4b7c.md) · *ft*
 - [Donald Trump urged Volodymyr Zelenskyy to accept Putin’s terms or be ‘destroyed’ by Russia](7960c6aa-dbfa-4a55-91e8-ae44601842ec.md) · *ft*
+- [A run of significant political elections](63fc8c7e-bca6-41d9-9c89-d85c30e23052.md) · *ft*
+- [CKI calls for Thames Water renationalisation after ‘high-risk’ creditor plan](e3daaa25-996c-435b-8820-18d5a9bc09d1.md) · *markets*
+- [Pro-reunification candidate wins north Cyprus election](84b525d6-c505-459c-8b5e-80583ae1c986.md) · *ft*
+- [School economics class: Ferrari cuts supply of cars to UK after non-dom tax changes](38eec0f6-3e60-491a-a046-2a418543e9e8.md) · *ft*
+- [School IB global politics class: We should seek local solutions to our global problems](566f6f7d-e7cd-4bc2-a2a3-80e59480be7e.md) · *ft*
+- [FirstFT: Trump urges Zelenskyy to accept Putin’s terms to end war](8765f54d-d1b1-4c9c-b135-370d8e80caf3.md) · *ft*
+- [UK unveils ‘V-level’ to tackle skills gap and boost growth](ef7a2d21-3f2f-43f7-ba16-97b03d44c12c.md) · *ft*
+- [School IB Geography class: Morocco’s ‘Gen Z’ activists renew protests](946802ef-98e0-418a-9459-9db18be32a31.md) · *ft*
+- [School IB economics: How the battle over leaf blowers became a front in US culture wars](145e25b2-bc46-4eef-8d11-f77fa35f75f6.md) · *ft*
+- [School politics class: Kemi Badenoch announces plan to leave ECHR](df559253-c7fd-475c-968d-aa6e7b33e187.md) · *ft*
+- [FT Crossword: Number 18,191](5f12a71b-ceae-42dd-848e-cfb230e9e19d.md) · *ft*
+- [Pension giants announce £3bn of investment in UK private markets](e9559afe-2261-4c63-899d-06c0d778bd9f.md) · *markets*
+- [Business school professors’ picks](2ffc34e6-4093-433b-af36-bc05ebb725ae.md) · *ft*

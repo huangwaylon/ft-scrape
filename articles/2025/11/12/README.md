@@ -1,29 +1,119 @@
 # 2025-11-12
 
-25 articles · [November 2025](../README.md)
+115 articles · [November 2025](../README.md)
 
 - [What if the AI race isn’t about chips at all?](e4c9ac58-d64e-487a-b06d-e71be47f31c9.md) · *technology*
+- [Letter: Here’s a simple idea to boost the Treasury coffers](954323b0-d76e-47af-867c-35708c8065b1.md) · *ft*
+- [Letter: Horses for courses](52486c16-aea9-4a48-9abd-008d14c69dc4.md) · *martin-wolf*
+- [Letter: Artificial intelligence and the growth illusion](fca419cf-d55e-4b87-b88a-f7739e84c64a.md) · *ft*
+- [Letter: Gates’ shift in climate priorities is spot on](aeadf946-89d5-49da-aeb2-dcfe38146af7.md) · *ft*
+- [Letter: A call to arms to protect peer review from the threat of AI](b5429d7a-7f9d-4ec9-84eb-3c094ace075d.md) · *ft*
 - [Tech groups are Europe’s torch bearers but scaling up is difficult](f5313195-506d-4f8c-8740-a7e5da5998f0.md) · *technology*
+- [Appealing to women can prove pivotal to future growth](5eaa4511-401c-464c-95dc-337c19476efa.md) · *ft*
+- [Funding is UK’s greatest challenge](539c32a7-dff5-42b7-8002-53e7909cc7cd.md) · *ft*
+- [Success stories defy old ‘pessimist European’ trope](ff75cc21-920b-4dd8-b8dc-7361198c60b7.md) · *ft*
+- [Europe’s companies need cash, but the retail market needs safeguards](de997a3f-3067-4889-af35-92d9f77d5304.md) · *markets*
+- [Gavin Newsom accuses Donald Trump of ‘own goal’ on climate change](3dc0ab08-c3f1-4f7b-827a-835e562ede9a.md) · *ft*
+- [Correction: Venezuelan bolívar](f82f3722-86a9-4094-a8fc-27c7a094781f.md) · *ft*
+- [Correction: Copper production](44a7ca4e-a3cc-42d3-9ca5-f5bd4aa1f2dd.md) · *ft*
+- [SoftBank divesting from Nvidia could be good, actually](63f120c5-43e4-450f-aca5-78fca83d3f28.md) · *markets*
+- [The lost dreams of a better Russia — voices from the perestroika generation](6374cf4f-2122-40fa-9d4f-db2af3e51f27.md) · *ft*
+- [Trump’s tariffs spur Buffett-backed Marubeni to move out of trading](334dc520-ff83-4663-baca-289b30b96084.md) · *ft*
 - [Private equity group Vista to cut staff in favour of AI](7e8764f3-7a6d-4d7a-8273-734655bedff2.md) · *technology*
+- [Monterosa vs Sellaronda — where to buy in the Italian Alps?](fef03cac-7108-43c9-b4d7-54f62f1a3e9d.md) · *ft*
+- [Effortless men’s style with Eliot Sumner](b23ac1d2-44fe-4627-b400-06dfa0b88279.md) · *ft*
 - [‘Squid Game market’: how Asian retail traders are driving US meme stocks](833b3a44-b387-4d2b-86e6-103d4f17f8c5.md) · *equities*
+- [The best restaurants in Zürich and beyond, by chef Heiko Nieder](effec9a5-8702-4618-b6aa-5e88d6e4ed44.md) · *ft*
+- [Recipe: One Club Row’s pork schnitzel with mustard and ale sauce](41a138a2-866c-4fa7-ae6c-ab4cebc8ed1c.md) · *ft*
+- [From chef and banker to painter and sculptor — art as a second career](2fcded3b-1093-47c3-8bc3-daef49306543.md) · *ft*
+- [Can anything halt the decline of German industry?](239eed1b-a268-42ec-861e-fc3047f47c32.md) · *ft*
 - [Could European stocks beat the US to the finish line?](da68c6a3-11cf-48ac-a67b-48a9e2f795d4.md) · *equities*
+- [Please Rachel, don’t sacrifice workers’ pensions](a00f9bad-22de-4af7-adbf-184ec6bdf8ea.md) · *ft*
 - [Kraken boss hits out at UK crypto rules](3e5cfd5a-f1b6-4213-aac5-81da088306da.md) · *technology*
+- [Finding the perfect pair of black trousers](b79eb364-0c5b-460d-934f-7cbf2181a650.md) · *ft*
+- [The NHS is in crisis — should I pay for private medical insurance?](69e31e83-1723-4d06-a3a4-f73b6880138f.md) · *ft*
+- [Markets should pay heed to the affordability squeeze](88b0f1d4-60c6-47ca-81cc-c46122e2c668.md) · *markets*
+- [Europe should align with Donald Trump on Middle East strategy, Cyprus says](b8c21325-3e34-4fe2-a203-f784c6d51941.md) · *ft*
+- [Oil and gas demand to rise for 25 years without global change of course, says IEA](8696254d-1873-434a-96be-88aa690f9b75.md) · *markets*
+- [Does private credit have a ratings problem?](045232ac-e5a3-43e8-9291-368b44581e79.md) · *markets*
+- [Transcript: Pfizer and Novo Nordisk’s $10bn battle over weight-loss drugs](97904140-9f62-4d81-966f-28af80152702.md) · *ft*
+- [Transcript: SoftBank divesting from Nvidia could be good, actually](60949959-18a1-4c49-88e5-4e62a061ac25.md) · *ft*
 - [FTAV’s further reading](3f45bba4-3eac-4e9b-a61f-803f270e2d0f.md) · *alphaville*
+- [Cypriot president open to ‘close’ EU relationship with Turkey](94e8cf33-6c46-4363-911a-aadf5d3e46ab.md) · *ft*
 - [How K-shaped is the economy, really?](09d410ec-a948-45a5-a7e1-91538afaad45.md) · *unhedged*
 - [Nvidia supplier Foxconn signals sustained data centre boom](9a2c573c-a194-4b6b-8796-55abbf604155.md) · *technology*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](0375f2bf-3128-4799-bcc0-a50226a22918.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](04b00025-26f1-48a9-8b7b-ec0ff183cd51.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](18ba4663-87ca-410f-9d9a-9db6f2aba53c.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](2a3473eb-5054-4e0b-aca3-7f9365e03ac9.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](46f3c50f-e149-4d34-a2a7-214aafa0145c.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](4f6c72c0-4e8e-4180-ba73-6cec2fe205e4.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](65225d82-b279-4a02-b4ee-64f2eed1e377.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](72247577-df7d-4ade-b0fa-e67add2f9d82.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](745cdc9f-fb64-4da8-badf-ac7909f98297.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](74fbf2ed-1dd2-40ef-b53e-9cea15219b6e.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](7ba5e1a8-6484-4c14-bf11-b3ff09475650.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](7fcb21f1-735a-4235-beef-62a39c3d6fbf.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](80e7d09f-398c-475f-b89b-5068aaa3a9d0.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](82e7d98a-c940-4c7e-9504-495966d94ec8.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](861beb74-43c3-4cd6-8743-3d7c9f7e112c.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](960fdc23-7205-4379-8b7e-e2884a54be33.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](97cad085-ceb3-424b-b49e-b1334d5078e3.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](9eb606b3-a6d0-4c30-9bd2-ad9f3e9cbd74.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](a79ea633-ae39-401e-bd77-cf466472d955.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](a9bf5309-8183-424e-9dc7-638d568df55e.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](a9d1b1dd-cf5f-4b17-b7c2-06c25c3d577f.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](b1d8de1d-db2b-4c6e-b557-a9fe429ade0f.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](cd370591-a73e-46de-8b17-298aee0c0945.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](d6fd2319-6552-48ce-8e1a-eeff56d2fc9f.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](dd222a61-8092-4a55-ab38-ae69b00eac29.md) · *ft*
+- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](f87791b2-e132-4bac-9286-7de5f842509c.md) · *ft*
 - [SoftBank shares slide after Nvidia stake sale](c2ff4579-b06a-4ea3-a00a-7cd4edd55751.md) · *technology*
+- [Donald Trump says he has an ‘obligation’ to sue BBC over edited speech](f6e09788-0907-4359-987a-1c568d47c9eb.md) · *ft*
+- [Labour’s bitter divisions erupt in Downing Street attack](e28b35ed-4576-4b5e-8f58-d2e220072bd6.md) · *ft*
+- [UK statistics agency cutting back work on health and crime data](867e5e0c-7d82-4094-82b4-deecb1cee3b7.md) · *ft*
 - [Google sues Chinese group selling software behind text message scams](f90f6657-8fd7-4ee4-9ef4-3694b501e3d7.md) · *technology*
+- [Oil major Chevron shifts focus to prioritise profits over production](f130d643-c9ff-4708-ad2b-0a4025d24be9.md) · *markets*
+- [Indonesia in ‘golden share’ talks as rivals seek to create $29bn ride-hailer](1ea7d78e-df77-44a7-bb18-bb320cd2187d.md) · *ft*
+- [Slalom chic: Niseko’s ski lodges zigzag between styles](c6b5a907-bd5d-44bd-b9a5-e8d7b00eff0d.md) · *ft*
+- [Reality bites at COP30 climate summit](29459e80-8f4c-4d32-859e-636498fa3f97.md) · *ft*
+- [How the American dream turned out to be pay to play](280589c0-c63d-48b5-b546-dc7f4ff27dd3.md) · *ft*
 - [UK regulators set to gain greater powers over cyber security failures](3db6e238-a6ec-47c8-8c21-de9d405c00ab.md) · *technology*
+- [Paris Opera’s Die Walküre is a tangled affair with terrific music — review](19afcb5d-7531-4365-b2df-3d7d729a8d33.md) · *ft*
+- [Military examiners to carry out driving tests in push to cut backlog](baeda351-9ac3-4528-9e81-96ece642a793.md) · *ft*
+- [Germany risks ‘squandering’ growth from debt bazooka, warn top advisers](832002aa-269a-45ee-8131-7ef4b82ba288.md) · *ft*
+- [Trump ‘spent hours’ at Epstein’s house with victim of sex trafficking, email alleges](92424763-1b64-4d0e-b2e3-fddac6edca22.md) · *ft*
 - [Novo’s M&A failure could nurture future successes](4d7baba2-fe80-4401-8c21-c3fb53d15328.md) · *lex*
+- [NHS medicines budget should not rise with inflation, says drug approval body](c6a6c0a8-a70e-47ae-9130-c77976fdea35.md) · *ft*
+- [Who will be the next director-general of the BBC?](dee8ff23-fa22-4940-ac89-6b6b4b1602d3.md) · *ft*
 - [M&A bankers: what’s your spirit animal?](21bc9155-a280-4ca4-8a9d-2d62b50d1fba.md) · *lex*
 - [Anthropic to invest $50bn in new US data centres](aa55c835-df0e-4ddf-a405-c655a8af22f7.md) · *technology*
 - [Here’s a post about shoe prices and, no, we’re not sure why either](401e6059-e2da-4bcd-81dd-bd7c972b5bb0.md) · *alphaville*
+- [Vladimir Putin approves sale of Citi’s Russia business](62031e24-3bc6-41b4-9db5-6a99440664c5.md) · *ft*
+- [Chancellor urged to prioritise lowering electricity bills in Budget](54d68518-35d4-475a-af81-cba19266c66f.md) · *ft*
 - [Tackling social media’s ‘monster’ problem](7282adcb-a107-479f-aca3-ef1b20103cba.md) · *technology*
 - [Waymo to roll out driverless taxis on highways in three US cities](092c3687-e021-4ce7-9acd-5c601c3b9137.md) · *technology*
+- [Running the BBC has become an impossible job](6d838eca-a9be-437f-8f12-60b571427fb1.md) · *ft*
+- [On the trail of the aqueduct that transformed Los Angeles](125be614-2eb8-4e3c-8b78-cae1595f4cff.md) · *ft*
 - [EU readies new investigation into Google over news publisher rankings](644edfe6-ccba-466a-bc93-e82f59e124df.md) · *technology*
+- [Flynn McGarry is serving Cali flavours at Cove](f5411283-522b-43fd-b116-f68a8ca6c0b1.md) · *ft*
+- [Coven is musically powerful but dramatically flawed — review](9bcb04a0-39c1-4be4-b322-36748780f0df.md) · *ft*
 - [You won, Jane Street. Enjoy the t-shirts, we hope they make you happy](316c8b7b-fcef-43dc-8f31-06656996d83e.md) · *alphaville*
+- [French parliament suspends Emmanuel Macron’s pension reform](055e83f0-6d78-4d54-96e0-94ad1631ce7b.md) · *ft*
 - [How high are OpenAI’s compute costs? Possibly a lot higher than we thought](fce77ba4-6231-4920-9e99-693a6c38e7d5.md) · *alphaville*
+- [Deadly Delhi car blast was ‘terrorist incident’, says India](c57d7827-1ccf-4b91-abcc-58e9224c385d.md) · *ft*
+- [Syria launches investigation after museum heist](4c8af53a-77f8-4ba2-b3ec-561f4bdc2684.md) · *ft*
+- [First Brands’ founder regains access to funds as court rejects asset freeze](b042b8ce-e180-431f-af03-a732a6731ea8.md) · *ft*
 - [The EU needs to rethink its AI rules](6fefe4eb-dc54-4ea9-9ab9-20671c3670cf.md) · *ft-view*
 - [Neural data may be the most precious commodity of the century](cc0c19e5-fcbc-4324-bf38-34bee0e77842.md) · *technology*
 - [Europe’s carmakers face ‘devastating’ chip crisis as Nexperia supply crunch continues](8e2e6a33-28b5-473f-a8ca-0ed6459de344.md) · *technology*
+- [Dispute over money threatens EU-UK ‘reset’ talks](acf92b43-8c9e-4c6f-9029-60ad4fb16b4b.md) · *ft*
+- [The five Labour factions plotting against Starmer](a1d0f38f-90b7-485d-9ee5-02f12e078e5c.md) · *ft*
+- [Rachel Reeves to curb high-end bike purchases in Cycle to Work scheme](e41e4ce7-a1fd-4d99-8995-87cfb27e6a7c.md) · *ft*
+- [FanDuel to launch prediction markets that bypass US state gambling bans](05b1b959-4c52-49c1-b35d-c1cd2be3f22c.md) · *markets*
+- [US mints last penny after Donald Trump killed the coin](87a3d5fe-7c0b-4b37-9678-d74e45b9d195.md) · *markets*
+- [Donald Trump signs spending bill to end longest-ever US shutdown](48d46c20-878c-4c91-8b09-82e4062a393c.md) · *ft*
 - [Japan’s insurers are staying at home for better returns](b2a2385f-d350-4ce1-89c6-0b7505f4bf65.md) · *lex*
+- [FirstFT: Donald Trump fights for control of Maga](73a1e5ba-7eea-4b8c-a43d-ab5c2a3e0edb.md) · *ft*
+- [US antitrust regulator launches probe into ISS and Glass Lewis](95c0f0e7-f736-4963-af8b-acc0ec9eee1b.md) · *markets*
+- [Brussels aims to speed up crackdown on cheap Chinese parcels](03c34c4f-e1ae-4852-8267-23f148da4716.md) · *ft*

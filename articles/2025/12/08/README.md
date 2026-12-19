@@ -1,34 +1,73 @@
 # 2025-12-08
 
-30 articles · [December 2025](../README.md)
+69 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,233](0d40b2b2-e8f3-4fc9-8c12-e7e3e6743638.md) · *ft*
+- [Britain’s grid overhaul means hundreds of energy projects unable to connect this decade](99132eae-4255-499a-81a1-f5fade37562e.md) · *ft*
 - [Atlantic Bastion: the UK’s response to Russia’s submarine threat](d8033706-c4dc-489b-b44b-d79d717070a9.md) · *technology*
+- [Letter: Echo of Mao’s ‘flower power’ in China’s industrial policy](f0757e09-5724-442c-9895-5c24f0b4eda9.md) · *ft*
+- [Letter: Try spotting the academic among the garden revellers](10fa2f0b-c44f-4f26-b62d-99da272cbd98.md) · *ft*
+- [Letter: My Hindi teacher’s role in ending Indian jury trials](5ef56dc6-8ece-4c6c-adee-871f8939be5d.md) · *ft*
+- [Letter: This generation of doctors has been repeatedly failed](91bd7a67-3c42-40e6-8ef3-2273f6d33d84.md) · *ft*
+- [Letter: Banking needs more than a few tweaks to capital ratios](5b152ac9-7bf4-4792-98e4-468436a9b934.md) · *ft*
 - [I’m honoured and humbled to be bragging to you today](300e6d79-b2ff-4516-8adf-6fe5058b5579.md) · *technology*
+- [Business school professors’ picks](8059dec3-bdd0-4ae6-a436-8f2a6f66d3b2.md) · *ft*
+- [School IB economics: Britain’s big experiment with taxing EVs](727d7d8d-d075-48da-ae32-eef73552d64e.md) · *ft*
 - [Whistleblowing in the UK, Ep. 1: The cost of speaking up](6ccf1208-8389-4e5b-a69d-c06e87ca896b.md) · *technology*
+- [Federal Reserve set for divisive final 2025 rate decision](af6ebaba-45cf-426e-ac30-4e6150999765.md) · *ft*
+- [Turbocharged playrooms for the ‘smartphone-free childhood’ crew](d1bb8f01-ddcf-47a5-a8a6-5d26c3cf7154.md) · *ft*
+- [The lone bread maker: Europe’s half-baked single market in services](536a77be-9493-4775-a26b-66a521889703.md) · *ft*
+- [Donald Trump drives historic shift of power from investors to boardrooms](ec2ad6e7-2484-4a28-a265-7deaf35c83ee.md) · *markets*
+- [British-Palestinian artist Rosalind Nashashibi wants to talk about Gaza](f938f6c9-ba6b-4995-90e7-c71f35126412.md) · *ft*
+- [Five listening bars — and one ‘hi-fi restaurant’ — to tune in to in Milan](e0442ae3-d323-419f-b8b3-27861159f88c.md) · *ft*
+- [The 11 fashion moments that got us talking in 2025](9698a142-c1e1-4ea3-9b36-e60751541855.md) · *ft*
 - [France shielding €18bn Russian asset pot from EU ‘reparations loan’ push](fe304bb8-d928-4b9b-8162-2000301be937.md) · *equities*
 - [Strategy’s stock slide leaves bitcoin’s biggest booster with dwindling options](fba50990-ef92-489c-9879-45e0a7632269.md) · *equities*
 - [The UK must do more than go on muddling through](044c8e21-0160-4457-9de7-a9b17b1d7678.md) · *martin-wolf*
+- [Deutsche Bank seeks 40% pay bump for highest-paid chair in Dax](ed08c254-fead-4adf-b577-384babf105c3.md) · *ft*
 - [Airwallex plots Silicon Valley expansion after securing $8bn valuation](925815f6-d1d7-46c4-862d-da39acc712a2.md) · *technology*
 - [Pensions dump US equities over AI fears](1c00d3bd-3f97-420c-8aab-ccce32ccdc37.md) · *equities*
 - [Click here if you really want to read 2026 outlook notes. We won’t judge](377bead8-2b27-4ee7-9104-505db341dfaa.md) · *alphaville*
 - [Bessent’s brag](f29f8b5a-e79e-47e6-b3ab-b240cec7ee70.md) · *unhedged*
 - [FTAV’s further reading](a2c285b5-62c2-4823-80e0-acb3a4edccdd.md) · *alphaville*
+- [Police review claims that Nigel Farage breached campaign spending limit](d7e46dba-429d-4ff4-a346-de921ffe6c59.md) · *ft*
+- [TotalEnergies merger creates largest UK North Sea producer](5f33855f-acc6-4d41-99cd-db889f1d2046.md) · *markets*
 - [The Curious Case of Mike Lynch — the rise and fall of the cleverest man in the room](b5728f70-654e-426c-9071-675159414019.md) · *technology*
+- [‘A masterful coup’: law firm behind Musk pay lawsuit faces internal revolt](a4f41672-ba95-4f45-893d-0fea5a7ca7c2.md) · *ft*
 - [Meta offers EU users ad-light option in push to end investigation](39b9d90c-0629-4dfc-8a2b-c52f1f503f38.md) · *technology*
 - [AI poses a new antitrust problem](307d5bb6-d02c-4052-8251-b0dad90a1c5f.md) · *technology*
 - [Wolf-Krugman: We need to talk about men](4f277b69-72f4-4c9e-8949-fcfc7fa5e89b.md) · *alphaville*
 - [Retail investors help drive gold and US stocks to bubble territory, BIS warns](8e5a4fcf-dc99-4014-853a-b2585e2396b9.md) · *equities*
+- [Chess: London Classic showcases grandmaster skills as England’s players outperform](02c39fa0-a1bc-4404-a133-b2512c6181ea.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](8f5f944c-5700-4ecb-a6e3-2e171914a644.md) · *alphaville*
+- [Martin Parr, photographer, 1952-2025](7f9c613f-4ee1-4d57-8161-bb75e3096451.md) · *ft*
+- [Emerging markets are shrugging off Donald Trump’s tariffs](53342ae6-994c-4e75-81db-be6008e032c5.md) · *ft*
 - [App delivery drivers battle dynamic wages and uncertain finances](df480a7b-01c7-4507-b9a9-68d47fa008f0.md) · *technology*
+- [Honduras ruling party alleges Trump-backed ‘electoral coup’](412c060d-e70a-42dc-855f-5d96da531cc3.md) · *ft*
+- [Hedge fund ordered to pay bonus to trader who made 97% of its revenues](555d76fd-c514-4199-b55e-582c679153b6.md) · *ft*
+- [FCA to replace ‘unengaging’ EU disclosure rules for investors](1597b27f-bdf2-4a7a-b996-2c68ed32b9e7.md) · *markets*
+- [Apollo buys stake in Wrexham football club](443b5523-a5ce-4aea-a35c-7da5b228316b.md) · *ft*
+- [America, the western hemisphere and the laws of war](c3a91229-30d5-44d4-ad81-b9beb3d7c6bc.md) · *ft*
 - [IBM extends AI push with $11bn takeover of Confluent](8112d77f-2531-400f-b947-b506fe3c6b3f.md) · *technology*
 - [Donald Trump to issue executive order for single federal rule on AI regulation](47d54ca4-2ea3-4519-b860-e466ee7802b6.md) · *technology*
 - [Google’s ‘TPU’ chip puts OpenAI on alert and shakes Nvidia investors](d8585870-17a5-43a0-95ef-cbebb1995107.md) · *technology*
 - [Paramount gatecrashes Warner Bros-Netflix deal with $108bn hostile bid](7981af0e-ad93-4c11-8c1c-09b0167bf4d6.md) · *technology*
+- [EU backs migration ‘return hubs’ in echo of Trump’s crackdown](e47963b3-42c9-475f-b7fb-1fc7aeb3162a.md) · *ft*
+- [Why Spotify Wrapped hits the sweet spot](9c55e6b3-a0af-4aef-a69b-1d19ad4399a6.md) · *ft*
+- [Jay-Z’s investment firm targets $500mn Korean pop culture-focused fund](0cd7a9fc-1804-44c8-abba-94a0b91ad87c.md) · *markets*
 - [Big-name US department stores take credit risk and put a bow on it](9cfc0145-82d8-4547-821b-b80b4572768a.md) · *lex*
+- [The Snow Queen at Dresden’s Semperoper is darkly spellbinding — review](4a14ff73-b07f-41a8-92af-c8dab5978958.md) · *ft*
+- [La Scala season opens with Shostakovich’s visceral Lady Macbeth of Mtsensk](47c11802-c93c-42a3-915e-2684c4faf871.md) · *ft*
 - [The State of AI: life in 2030](5bff1202-b2ce-439a-8687-8f8b919c683e.md) · *technology*
 - [The Netflix age has been great for consumers but terrible for artists](b49cd2de-f95d-47d3-bba0-cdb619176a84.md) · *technology*
+- [UK military figures urge Keir Starmer to commit to higher defence spending](f1225eda-d17a-4ce6-8bac-76bed0c45713.md) · *ft*
 - [Unilever’s ice cream spin-off doesn’t hit the sweet spot](86585f2d-61f3-4387-bcaa-5b32fafe151c.md) · *lex*
 - [The White House’s rupture with the western alliance](e05535aa-4dbb-4cb5-998b-7495e96c59a9.md) · *ft-view*
 - [Paramount’s WBD bid relegates Netflix to a supporting role](9dcf3098-964e-4884-b2ea-ba9702be4981.md) · *lex*
+- [Cinven agrees £190mn deal to buy firm co-founded by former Blair adviser](ef287b58-8dce-4a56-8c89-185ca9e68a24.md) · *markets*
 - [Kushner, Gulf money and desperate texts: inside Paramount’s hostile bid for Warner Bros](e5da7064-3a46-4bab-9a6c-12ae03eead16.md) · *technology*
+- [Faith-based oil driller is first US company to block investor class-action lawsuits](03d9d1e6-a5d8-4d11-bbdd-9b01398b8c51.md) · *markets*
 - [Nvidia can sell H200 AI chips to China, Donald Trump says](ac63139d-5143-4aed-a1e4-980a06551b51.md) · *technology*
+- [Transcript: Whistleblowing in the UK, Episode 1 — The cost of speaking up](e116505f-d143-4b45-a305-f4bdcc15421d.md) · *ft*
+- [UK should boost tourism in offshore tax havens, says government adviser](e31bfb74-6322-45f4-82a8-22ae7898b294.md) · *markets*
+- [PepsiCo reaches deal with activist Elliott to stave off proxy fight](7a1e1522-d613-4ffe-82a1-ca369f0bd01a.md) · *ft*

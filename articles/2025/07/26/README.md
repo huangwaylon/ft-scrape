@@ -1,6 +1,6 @@
 # 2025-07-26
 
-42 articles · [July 2025](../README.md)
+43 articles · [July 2025](../README.md)
 
 - [Trump’s case against Fed chair Powell](2bd0d4be-6097-4922-8712-a0c50c76319e.md) · *ft*
 - [Corporate sponsors exit stage left at Edinburgh Festival](d4609cc4-0887-4fc8-998c-06cb8a5dc6a8.md) · *lex*
@@ -41,6 +41,7 @@
 - [Q&A: Canada under Carney](fa5ba8cb-5fe8-4922-92bf-8bb9de012668.md) · *ft*
 - [Thames Water boss keeps bonus despite missing target after restatement](8988ff8a-61d5-4a2f-9fdb-ca6c119da2b2.md) · *ft*
 - [Cambodia confirms first deaths in cross-border conflict with Thailand](28919c74-1086-46f9-8115-43ae027cd965.md) · *ft*
+- [Taiwanese voters reject motion to recall opposition lawmakers](93bf7033-8ef1-44c9-ba47-838bc234fcbf.md) · *ft*
 - [EU-US trade talks down to the wire as von der Leyen heads to Trump meeting](8eb008a4-6987-4b0d-b46b-bfa498fc821d.md) · *ft*
 - [Israeli military begins ‘pauses’ after outcry over starvation in Gaza](058ad635-65e2-493b-8f5a-441e42cb3a50.md) · *ft*
 - [Sunday Number 103: News Puzzle](c736836d-33a7-47dd-afd2-5241787d45a1.md) · *ft*

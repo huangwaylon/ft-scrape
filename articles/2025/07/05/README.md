@@ -1,9 +1,10 @@
 # 2025-07-05
 
-48 articles · [July 2025](../README.md)
+50 articles · [July 2025](../README.md)
 
 - [The corporate winners and losers under Trump](a6c54e45-d53d-4fe5-831b-c75276766eef.md) · *ft*
 - [Dancing in the moonlight: time to enjoy the magic of moths](850e79a9-f3c6-4702-b5f8-b7a081af5c77.md) · *ft*
+- [The crafted home: an east London temple to tiebacks, tassels and trims](8f74d837-33d7-49ea-aece-36eef8b2bfa8.md) · *ft*
 - [Castore co-founder: ‘I still don’t fly business class’](a859fae5-9b65-4e5c-83d1-0bb2fec00a87.md) · *ft*
 - [Openness Trio album review — spiritual jazz meets electronica](65162986-9500-45d9-9c1e-a69aad68e762.md) · *ft*
 - [Look to local markets to value your home](b57f7a97-2e6f-45bb-b0ae-8b6f12521270.md) · *ft*
@@ -45,6 +46,7 @@
 - [HTSI editor’s letter: come dine with me](2f4d7068-30fc-44dd-97c0-8ff3929fe7c1.md) · *ft*
 - [Opec+ plans to boost oil output in bid to win back market share](968f5dc4-8959-40f1-8c5d-1fb192dd6093.md) · *markets*
 - [Dealmakers hit pause on M&A as caution rules the boardroom](df27621d-e70c-44a9-b73e-d37347fc403b.md) · *ft*
+- [Germany’s AfD pledges to tone down its rowdiness in parliament](147b60b8-0bdc-48b7-bf0f-53a5c9afe15e.md) · *ft*
 - [Octopus Energy plans to demerge tech arm Kraken](aee20838-e00f-42d4-8ae7-cf1ddbce34e9.md) · *ft*
 - [Texas flood kills at least 67 with more rain forecast](d2674431-b775-41f9-a962-6a8e3dcf2224.md) · *ft*
 - [Reform MP suspends himself from party over Covid loans allegations](ee3c0ad2-4b99-4e64-9ab8-0543f901b2e9.md) · *ft*

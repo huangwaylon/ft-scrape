@@ -1,45 +1,62 @@
 # 2025-08-25
 
-50 articles · [August 2025](../README.md)
+67 articles · [August 2025](../README.md)
 
 - [Letter: Stop flooding the zone, a child of ’89 urges the FT](f6f508fc-7250-487e-86a7-2a23fc41f69e.md) · *ft*
+- [Letter: Intel’s minority investors will rue a government stake](ed54f55e-5896-42c2-800c-ec7dfb2c74a6.md) · *ft*
 - [Correction: Savills](a194338a-02a5-4aa5-a659-97a330f48de5.md) · *ft*
 - [Letter: Stablecoin door is open, but the horse hasn’t bolted](cb4c2c07-64f7-4723-a55e-820d0045019b.md) · *ft*
 - [Letter: Plea for clear conclusions from the Orgreave inquiry](67761099-517e-432c-8a65-2bcb6f158400.md) · *ft*
 - [Letter: Here’s a butterfly clip](52fcc442-b1cb-4c2e-9b2f-20d1d8c86435.md) · *ft*
 - [Letter: London gold market more than proves its mettle](fee9b886-9955-4547-bab4-a5aa206ecc67.md) · *ft*
+- [Letter: Merit-based hiring is just an excuse for a purge](85b6e865-8ee6-4d11-807b-c41a8549c69f.md) · *ft*
 - [Schools IB geography class. Africa’s energy inequality: the challenge of bringing affordable, reliable access](7765cb65-7faa-4228-a40b-7f7478fb8a1b.md) · *ft*
 - [How Asia is coping with Trump’s tariffs. With Mari Pangestu](d7a51979-d035-47b2-a987-38c526f17632.md) · *ft*
 - [Trade war deepens decline in China’s economic powerhouse province](488ee3c4-7545-4c2f-a42b-ae32dcc421a0.md) · *ft*
 - [The ultimate status symbol? A big family](a4025e93-7552-4f8f-8ce2-e785a7d950a4.md) · *ft*
+- [The return of package holidays: how travel chaos revived a dying industry](9f9e6ec7-c4e8-4ffc-96b2-c30325143609.md) · *ft*
 - [Global famine deaths rise as leaders use food as a weapon](a8f68db8-c083-491d-aa07-9273c4afd177.md) · *ft*
 - [An ode to telegraph poles in an age of giant pylons](db56dfa9-9247-469f-9dc9-9b9a86ff782c.md) · *ft*
 - [Publishers race to counter ‘Google Zero’ threat as AI changes search engines](f7a0eb8e-ff5b-42ae-b882-4815dbb38653.md) · *technology*
+- [London’s IPO drought: advisers bank on a bounceback](1a878393-e6e2-4caf-a185-29164ceede84.md) · *markets*
+- [Inside the Waldorf Astoria New York’s spectacular resurrection](1faaa5e2-9500-4817-bdc0-37aba2da024f.md) · *ft*
+- [Europe is selling its soul to Trump](75609ba4-cc61-4556-8ca2-09381da721e9.md) · *ft*
+- [What Israelis and Palestinians can learn from Bosnia](b48b52f7-1bc0-4f34-9928-3cc7026f1b6a.md) · *ft*
 - [Wealthy UAE residents look to snap up prime London property](4a5b93e4-a11b-4eea-960a-7423903c1663.md) · *ft*
 - [Investors pile billions into New York office market](8d1c9978-353a-4a2b-81d3-0d4113ce0b85.md) · *markets*
 - [Heirs & Graces — an enthralling chronicle of the British aristocracy](bf03e04f-e6e4-4eb9-953c-9fef5751b8d3.md) · *ft*
 - [Labour market wobble will push Federal Reserve to cut in September](a9e80207-0842-4e11-9934-343bc6551589.md) · *ft*
 - [Grant Thornton cuts bulk of UK secretaries](fad53043-ea9d-4aa9-80b6-97f983a4eccc.md) · *markets*
+- [Germany’s pensions crisis: can €10 a month change how people invest?](f1cbac1a-c171-4978-8d46-9a70cb98c975.md) · *ft*
 - [Can women’s sport turn itself into big business?](6cad2d63-89ed-4817-b4bf-c8792a367ac1.md) · *ft*
 - [Cutting public holidays to boost growth? Don’t bank on it](6380bf08-94a6-494d-9998-efae3e7adf9a.md) · *ft*
 - [Jay Powell’s risk-averse stance at Jackson Hole missed an opportunity](b65767cb-0641-48b9-b57f-716a860c1faa.md) · *ft*
+- [Venture capital steps up ‘Iron Dome’ air defence investments](f948d0c3-f94d-4c13-9c99-81b0c6287672.md) · *technology*
+- [Data centres look to tap UK gas pipelines to meet power demands](75407616-1328-4ab8-9d81-a9dc18de920d.md) · *technology*
 - [Richly illuminating new podcast asks What Happened to Counter-Culture? — review](b91535f4-bab9-44a9-9837-ee1858f95635.md) · *ft*
 - [Wall Street’s September Fed rate cut bets still hinge on next data](646a2d18-97c5-41d9-81c5-a712d0199ec2.md) · *ft*
 - [Drive to succeed: Cumbria university pioneers fresh approach to rural healthcare](79e63e61-58a1-40f8-aa88-2d946f9be191.md) · *ft*
 - [Norwegian oil fund strikes ‘right balance’ on Israel, says Stoltenberg](845f8d6f-50d9-4423-a122-913511de377b.md) · *ft*
+- [Why bitcoin treasury companies are a fool’s paradise](478ea5bc-ea18-44f7-9da1-602ebe283fca.md) · *markets*
 - [Transcript: Jerome Powell triggers market bets on a September rate cut](aa226632-ec28-4068-a465-e7ad8d603964.md) · *ft*
 - [How SoftBank’s Masayoshi Son became Donald Trump’s favoured foreign investor](4008c2ed-0be3-4c06-baf5-3c54be5e1e2e.md) · *technology*
 - [Transcript: How Asia is coping with Trump’s tariffs. With Mari Pangestu](d7715c50-8d54-4623-91de-ca1d4bea4773.md) · *ft*
 - [FTAV’s further reading](1ea9953f-b129-4277-9bff-be7f520cc715.md) · *alphaville*
+- [Mark Carney seeking more friends and influence on his latest Eurotrip](7c74b65f-8870-4647-babb-bd1145a1bdf0.md) · *ft*
 - [Evergrande delisting marks end of era for China’s property sector](1b11a168-8a19-4ba2-ab5d-b51fcf3bed1e.md) · *ft*
 - [UK gender pay gap understated for past two decades, report finds](4cb19300-0586-434c-8291-a77126789357.md) · *ft*
 - [Germany vows support for Kyiv despite unease about boots on the ground](2179fa33-9483-48fb-a877-2fa0448cc3b5.md) · *ft*
+- [Klaus Mäkelä leads Royal Concertgebouw in best orchestral playing of the BBC Proms so far](de763e2a-3605-4f08-9ef2-b0acf072367e.md) · *ft*
 - [US banks lobby to block stablecoin interest over fears of deposit flight](7c4746d7-02e8-4c60-a96c-b51eb21a7bf1.md) · *markets*
+- [Europe urgently needs a remedy for the ‘Brussels defect’](58206fa0-8a6b-4149-ba19-823f74ed3902.md) · *technology*
 - [The devastating global boom in narcotics](748e9bcd-b57d-437d-9f5a-993d4ca4bfa8.md) · *ft-view*
 - [We Computers — a genre-blending, time-bending, poetic novel](17724d45-c80c-42bc-b828-1ecf0518749c.md) · *technology*
 - [Silicon Valley gets the ‘Hamilton’ treatment](eee596be-3889-4859-b8a2-b86211f7cec7.md) · *technology*
+- [Israel says it will scale back presence in Lebanon if Hizbollah is disarmed](917c4e08-ed84-4cfb-adde-bdb38cf57b1e.md) · *ft*
 - [China has laid a rare earths trap for the west](5cd7bccb-24cb-46ec-935a-1da262e435e1.md) · *markets*
+- [Oxford university spinout OrganOx sold to Japanese group Terumo for $1.5bn](8b8f6198-56e1-4b4d-ae41-7644f950822b.md) · *technology*
 - [Is John Bolton right?](78b2c446-2513-45a3-bf0b-172c85008659.md) · *ft*
+- [Trump’s Intel deal is a threat to US economic liberty](2ddbfdc4-e200-4f0c-ae18-91a598695ea8.md) · *technology*
 - [Israeli forces kill 5 journalists in Gaza](323aa431-1830-4921-b36f-b5128530c89a.md) · *ft*
 - [Donald Trump says he wants to meet Kim Jong Un again as he hosts South Korean president](a228206a-a761-4947-a3cb-4913280e9cce.md) · *ft*
 - [JAB’s big coffee merger leaves everyone else with the dregs](6c8d74b1-512f-4936-8063-885f15c88883.md) · *lex*

@@ -1,12 +1,14 @@
 # 2025-10-04
 
-38 articles · [October 2025](../README.md)
+46 articles · [October 2025](../README.md)
 
 - [Epidemic of crack cocaine addiction sweeps Amazon basin](8e7362bd-16da-481d-b86f-ed5d5e279a75.md) · *ft*
+- [Tracy Letts on his new family drama, conspiracy wildfires and why he deletes all of his work](6434df63-3542-48e2-9fbf-017f04f553c3.md) · *ft*
 - [Shifting sands: the Gulf designers capturing the spirit of their landscape](2d449c62-d9bf-4bed-ba39-fc5d0f328850.md) · *ft*
 - [Van Gogh and the postman: the story of a ‘kindred spirit’ in paint](0c34397f-2b4e-436c-a7a8-347c9f4a952d.md) · *ft*
 - [Art and design in London 2025](90c696ca-5509-4798-b31d-a9a78ee87785.md) · *ft*
 - [Cheikh Lô: Maame album review — the Senegalese star makes a welcome return](30f0a07d-8777-4048-9693-f47eba363619.md) · *ft*
+- [When life gives you lemons: Villa Medici’s gardens are re-enchanted](14b41ed8-8586-4235-a976-d1ee6a603eaa.md) · *ft*
 - [Lucky Saint founder Luke Boase: ‘I used my annual leave to visit breweries’](37e0fb0b-4587-4a5a-bd53-c83ccd679c52.md) · *ft*
 - [Daniil Trifonov plays Tchaikovsky’s piano pieces with glittering mastery — album review](78f5aca6-7bb0-4353-bd42-042a94ca7417.md) · *ft*
 - [1929 by Andrew Ross Sorkin — the hubris behind the Wall St crash](a585a411-3060-4f55-bfa5-1b2867958bfd.md) · *ft*
@@ -18,24 +20,30 @@
 - [Edward George: ‘You get beauty, but it’s inseparable from a history of violence’](5e5a3ab3-67e7-43e2-bfa5-394bbeaf0d1a.md) · *ft*
 - [England’s wine industry is growing dangerously fast](3c56e503-9a3d-438c-87d0-ad64240652a8.md) · *ft*
 - [Quick on the slaw](10884b01-2268-4d3f-af82-382d79a5cdec.md) · *ft*
+- [I am Robohiker! — testing the exoskeleton that promises to take hikers further, faster](825e555b-821b-4d02-9e4d-3a5c2fe3ff9f.md) · *ft*
 - [How romance readers found British ice hockey](9293facc-e8e7-44c3-b8d4-f240110a46d1.md) · *ft*
 - [The agony and ecstasy of restoring a Fra Angelico masterpiece](87d4dcfe-f66a-4aad-bba9-394e9fc77c1d.md) · *ft*
 - [ESG might be more resilient than critics expect](32870df4-ba4a-42cd-9fcb-480df70c5022.md) · *markets*
 - [How polarised is Britain?](c7e4e399-428d-4323-884b-32723c9e694f.md) · *ft*
+- [The war against the quite good](0fc44c6b-277c-4472-a235-65f59a9195f3.md) · *ft*
 - [Jane Goodall, primatologist and conservationist, 1934-2025](477fc8d7-bcf3-48e9-bc45-cd6e82b6b300.md) · *ft*
 - [Why I welcome Americanisation. Sorry, Americanization](15c44f1a-7eab-44e9-8df0-b3d9fcf0fb7b.md) · *ft*
 - [Don’t let Budget rumours deter the next generation of investors](291af6ad-b31a-44f1-8467-4d72681fe113.md) · *ft*
 - [When did celebrities lose their mystery?](9e9ac185-be18-4623-b81b-d31a44cb4700.md) · *ft*
+- [Al Fayed payouts to former staff push Harrods into the red](014135fe-24eb-423c-8bd8-dc823cc4f3c5.md) · *ft*
 - [Lloyds stumbles in its wealth management dash for cash](5cf7fbb4-d8e3-4e39-913c-da2fd8fba343.md) · *lex*
 - [Simon Schama: What America’s Founders can teach Trump about liberty](650aafa9-1447-4136-a416-39cf95fb83b3.md) · *ft*
 - [Supermarket BOGOF ban takes the biscuit — and that’s no bad thing](92564173-32ea-4733-bc58-4e34ac0823ca.md) · *lex*
 - [Jim Ratcliffe’s car group wants to make the Grenadier in the US](88ee6f7a-8377-401b-93f1-7520297c13c9.md) · *ft*
 - [Transcript: Democrats draw a line in the sand with government shutdown](caf57fef-a100-496f-830c-db9d378205b0.md) · *ft*
 - [‘We’re all in’: DoorDash CEO turns to Deliveroo to boost global growth](8a1fbe83-e9fb-4c47-865e-6c6e65073cd8.md) · *technology*
+- [Robinhood takes aim at UK ‘DIY’ platforms Hargreaves Lansdown and AJ Bell](3ca60707-fa26-4391-94c1-e065b581564b.md) · *ft*
 - [Pierpaolo Piccioli’s next act](c548b235-db24-447c-84c0-f1619c4e4b7e.md) · *ft*
 - [Japan set for first female PM after Sanae Takaichi wins leadership race](3c020865-3984-48b4-844a-aac03231a724.md) · *ft*
+- [Electronic Arts takeover: a $55bn bet on fandom](95842404-02ea-4217-a534-36d0c33a18a9.md) · *ft*
 - [Donald Trump tells Hamas to ‘move quickly’ on hostage deal](c6bdbb2c-40a5-4906-a94f-b810ed379739.md) · *ft*
 - [Europe Express: Warning shots over the drone wall](ed59c459-9661-46cc-bfc8-9db71cc6dcb3.md) · *ft*
+- [HTSI editor’s letter: feeling the love with Olivia Dean](8838a9de-8bc5-4484-a452-aa6174011dfe.md) · *ft*
 - [Eurosceptic Babiš on course to win power in Czech election](d7c8ca34-73f9-48bb-a4d3-d5834653ecf0.md) · *ft*
 - [Gaza protesters defy calls to cancel marches after synagogue attack](d65c9e20-faed-4f62-80f4-9d9999acab9b.md) · *ft*
 - [Donald Trump authorises deployment of 300 National Guardsmen in Illinois](9a594cd3-263c-4234-a3ef-0b45c86049ea.md) · *ft*

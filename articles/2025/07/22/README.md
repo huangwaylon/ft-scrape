@@ -1,6 +1,6 @@
 # 2025-07-22
 
-106 articles · [July 2025](../README.md)
+108 articles · [July 2025](../README.md)
 
 - [Water regulator Ofwat to be abolished](741e3fb0-0e91-4eff-8d44-eea42a0d0b75.md) · *ft*
 - [Letter: Will AI add to gender imbalance in the C-suite?](5ead7aad-e5d0-4db0-98dd-acbae2abb1d8.md) · *ft*
@@ -18,6 +18,7 @@
 - [Pressure grows to shut Blackpool asylum hotel over safety concerns](81260520-50b8-4eb6-b709-f1b8c9110f3b.md) · *ft*
 - [Cooking my way through heartbreak, by Megan Nolan](dc22ca49-0cf9-48b1-b7b4-5daca4a22072.md) · *ft*
 - [Trump left a power vacuum at the UN. China saw an opportunity](e289023c-a7ac-4b6d-ab45-908ce4163b12.md) · *ft*
+- [Jean Tinguely in Geneva and Paris: twin homages to the joker of junk](92f33c96-46bb-4661-9c2d-ab12c5db1c98.md) · *ft*
 - [Fancy pantry: the return of ‘below-stairs’ kitchen essentials](0bf3ed97-b82c-4fb5-b9e7-5acea72c318f.md) · *ft*
 - [Cheap isn’t cheerful for makers of own-brand goods](8f1a6590-cf22-4bfa-926a-f190bc5255c0.md) · *lex*
 - [How the diamond industry lost its sparkle](2a8dca7d-53e8-4d4b-b7f9-44e8a381bf02.md) · *ft*
@@ -78,6 +79,7 @@
 - [The art of no deal: M&A in the age of the Unitary Executive](1b117ff0-ef3d-4356-b287-488089ddaa9c.md) · *alphaville*
 - [Fugitive Moldovan oligarch arrested in Greece after six years on the run](7a02431e-31b6-48f0-aeb0-7d54b0677a0a.md) · *ft*
 - [Mike Johnson shuts US House early to avoid Jeffrey Epstein vote](6a42cc0c-82bf-4433-b74b-d67497e9977b.md) · *ft*
+- [Microsoft accuses Chinese hackers of exploiting SharePoint software](e9dca56d-5a38-463b-8abb-70f4c635da7b.md) · *technology*
 - [PNC to offer crypto trading as it expands beyond regional roots](3e299c1f-868b-4872-b95b-af54fa611074.md) · *markets*
 - [The ground beneath our feet — and the books that show its wonders and its warnings](7364c149-e83f-485e-bd2b-ba81b96ed2ee.md) · *ft*
 - [South Africa averts budget crisis after Ramaphosa sacks minister](e31119e7-64e6-4a7b-b38c-ab7a90e38838.md) · *ft*

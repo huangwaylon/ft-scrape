@@ -1,6 +1,6 @@
 # 2025-07-04
 
-111 articles · [July 2025](../README.md)
+114 articles · [July 2025](../README.md)
 
 - [Dalai Lama confirms succession](f06c8f35-1b0d-40e8-ae10-743121fb85b9.md) · *ft*
 - [Letter: Remember, a democratic Iran will want to go nuclear](e7c38a75-b016-4361-a15b-d8ab9a28205e.md) · *ft*
@@ -9,9 +9,11 @@
 - [Letter: The case for splitting BP](d9fba579-a08b-40f4-9263-de21bda29007.md) · *ft*
 - [Letter: Turing’s AI predictions were remarkably prescient](698064ae-3c80-418e-bbaf-8c20a189da8b.md) · *martin-wolf*
 - [Letter: What’s missing from the US rare earths supply chain](78d27637-5e9a-4a65-b704-ba078e52e215.md) · *ft*
+- [Letter: Streeting’s vision for robot-assisted surgery needs investment](1d15173c-466c-4d4b-84b3-d39b4eae9d11.md) · *ft*
 - [End of the road for Delhi’s old cars as India fights air pollution](b88c9c99-6ab7-4d63-bcbc-ef2fbd36fff3.md) · *ft*
 - [Transcript: The dilapidated dollar](9ebdf409-d7aa-4135-b1fd-b32c8dede85d.md) · *ft*
 - [The cost of Trump’s ‘big, beautiful bill’](29cfbdec-05b9-44b2-89ad-ee954fa3e128.md) · *ft*
+- [Edinburgh festivals struggle to lure corporate sponsors after boycott](5c53de19-55b3-472b-9bf2-4e2beed5fd67.md) · *ft*
 - [Hongkongers scrap Japan trips over comic book’s earthquake prophecy](5ca2e67f-736d-408e-aa8b-0d74f236f065.md) · *ft*
 - [Hitachi Energy says AI power spikes threaten to destabilise global supply](2789d048-7791-4f9a-8dbe-229c45f8083b.md) · *technology*
 - [Perfect Storm — how the west has wrestled with Moscow’s oligarchs and oil barons](4e67a3a6-04b9-4337-8e80-4b43570d573f.md) · *ft*
@@ -66,6 +68,7 @@
 - [The wasted potential of ‘blended finance’](792b2d60-29c8-4a66-8257-92456bab0f78.md) · *ft*
 - [FTAV’s Friday charts quiz](4357eaa1-2006-477c-90b7-0543d013bdb5.md) · *alphaville*
 - [Collapsed owner of Lindsey oil refinery owes up to £250mn in taxes](67011aaa-4ecd-4462-8022-7bf565a07af3.md) · *markets*
+- [Trump to step up tariff pressure with letters to trade partners on new rates](b4913103-2d30-49b6-ab19-28c137c8b6c9.md) · *ft*
 - [Mike Ashley’s Frasers warns Hugo Boss it will not back dividends](3c18d5fd-e2e9-4b59-93f5-cf8b04445dd2.md) · *ft*
 - [FT Weekend Quiz solutions](8468ee14-25e9-439b-bdee-88c0b3f8a87e.md) · *ft*
 - [Mini Crossword Number 65](d0cc10ca-2e25-455f-81e1-c52e81e007a5.md) · *ft*

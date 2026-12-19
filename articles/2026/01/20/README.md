@@ -1,21 +1,49 @@
 # 2026-01-20
 
-22 articles · [January 2026](../README.md)
+51 articles · [January 2026](../README.md)
 
 - [Stop ignoring AI risks in finance, MPs tell UK regulators](d6a7c795-1cb2-4bca-98c2-6894bdf01029.md) · *technology*
+- [UK would be ‘foolish’ to pursue customs union with EU, business secretary says](73c80adc-776a-4738-950a-9c08ef08d759.md) · *ft*
+- [UK drops target for international student recruitment](a23ce31a-d096-4294-975f-f4e92d12b54a.md) · *ft*
+- [Letter: Mid-market buyout groups need to prioritise pricing](4d920866-f02e-4cd6-b335-43898a9c3f49.md) · *ft*
+- [Tata’s defence division seeks growth in Africa and Europe](6c6352f2-2a57-4506-9e90-3a26fe014d21.md) · *ft*
+- [Saudi banks borrow abroad at fastest ever pace](c5a49529-639c-42d7-b9ba-c611d756623c.md) · *ft*
+- [New carbon tax will hurt British industry say steel, cement and chemicals groups](875644ab-ab13-4d24-b2ca-fe33eeaec270.md) · *ft*
 - [TikTok owner ByteDance targets Alibaba with AI-led cloud drive](3732a646-da35-4437-bfde-7f9efc2725ff.md) · *technology*
+- [Treasuries could be Europe’s best defence for Greenland](7d64364f-467d-43a1-aece-c0e7b96a3315.md) · *markets*
+- [David Lynch’s first love was art — now his unsettling paintings and photographs are revealed](e70118c5-fbfb-4c66-b750-74e06d6e56f2.md) · *ft*
 - [Tech titans lined up for Trump’s second inauguration. Now they’re even richer](674b700e-765d-44e0-ba30-13b0c6c5abf1.md) · *technology*
 - [European defence newbies come to market at sky-high valuations](138e4015-5a8b-4802-8e45-3a76ba399bc5.md) · *equities*
+- [Steel magnate Sanjeev Gupta’s prosecution over accounts put on hold](6360ad68-c98c-4565-90fb-2f3fb3c9a141.md) · *ft*
+- [Transcript: China’s birth rate tumbles to historic lows](d7e1c288-1c80-484f-bd83-bf5b206852b8.md) · *ft*
+- [Davos goes hostile](0e79c225-0874-4adf-810c-74465f480fe9.md) · *ft*
 - [Greenland: Taco or Fafo?](2b63ca10-66fb-4d92-b75b-93ba48e11668.md) · *unhedged*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](04f85575-828c-478d-a469-6f317a6488be.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](20f95f9a-00ac-4650-9d82-cf962b660b0a.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](31004718-762f-4d25-95b0-4a6e9d6f7344.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](41b24ecd-8cbe-4586-aa08-2a4f00febf03.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](50aa6c23-d04e-4ca2-aa7f-31a365aadd98.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](59e95ea5-5df3-45bf-bf60-a5441036d334.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](6469cb63-2ded-44bf-8fa9-0ad81525823b.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](7106282a-9a5e-41b1-8962-55f5972889d9.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](9de527fa-eee8-474d-a089-6560fde85021.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](ca96b602-913f-48ef-8c3c-6b53a6add575.md) · *ft*
 - [FTAV’s further reading](b19275be-243f-4651-9353-a283e2aeb4d7.md) · *alphaville*
 - [Renault to team up with French defence group to make drones for Ukraine](6474a1a9-4a88-4f76-9685-f8ccb080d5d9.md) · *technology*
+- [Independent to take over operations of London’s Standard](e8093d62-5280-414f-b8d9-62b6c742a606.md) · *ft*
 - [Physical AI: robotics are poised to revolutionise business](3449e77c-721b-4fc9-8082-c584d8f74848.md) · *technology*
+- [UK approves China’s ‘mega’ embassy in London](52c04197-4f6c-4a71-9c0f-82fc5eaecf24.md) · *ft*
 - [Microsoft chief Satya Nadella warns AI boom could falter without wider adoption](2a29cbc9-7183-4f68-a1d2-bc88189672e6.md) · *technology*
+- [Why the calculus for fertiliser production in Europe has changed](17cbd17e-5ad4-4efa-adc8-1013e0d50772.md) · *markets*
 - [Why China has so many robot IPOs](6687d2c0-a493-4681-833e-dbb1aae1a17d.md) · *technology*
 - [InterContinental Hotels and the occasionally delightful inefficiency of markets](8324fe21-a143-4ef2-a999-f466a275ac3c.md) · *alphaville*
+- [Bank of England governor warns of market spillovers from Trump’s actions](8c0ad9b5-3311-410c-9bb4-734b128ab0f2.md) · *ft*
+- [Keir Starmer’s leadership under pressure from Angela Rayner and Andy Burnham](309ab2cb-70a2-4dfc-ade5-4a573d137d5e.md) · *ft*
 - [Pharmanovia switches auditor ... again](8a5429ed-bed1-46f5-951a-716f49baa601.md) · *alphaville*
 - [Scientists unveil crawling robot hand that can grasp multiple objects](39d6fd07-4202-4404-8f78-38a77caf79a0.md) · *technology*
 - [Trump is erasing the global economic order](0a2fadfe-db3e-40c9-8711-4c4072ce3559.md) · *martin-wolf*
+- [Bridge: Can your system bid the thin, but almost lay-down slam here? If not, why not?](a4af2fae-b2e8-468d-be90-fc17aa49669c.md) · *ft*
+- [Opposition leader Bobi Wine urges Ugandans to reject ‘fake’ election results](63e5f212-f557-41f8-9926-6349d2aa92c7.md) · *ft*
 - [Ukraine offers allies combat data to train AI](ab121d67-c823-40d4-808f-861f42145404.md) · *technology*
 - [Neither Musk nor WiFi would improve Ryanair](32abe3b5-4771-480a-9721-b1bc7a4ba347.md) · *lex*
 - [Dollar and US stocks fall as Donald Trump says ‘no going back’ on move for Greenland](6292304a-b4b3-4f04-89bb-f05861b40cb8.md) · *equities*
@@ -24,3 +52,4 @@
 - [Paramount needs a cash spoiler to clinch Warner Bros](dbcb3b85-b891-4e9f-8e36-9628f000125c.md) · *lex*
 - [Netflix highlights industry competition as it seeks Warner Bros deal approval](def024d2-1e44-4912-b79f-891b3eefa440.md) · *technology*
 - [US regulator appeals Meta’s antitrust win](ef7b57cf-d2e7-4cfb-be24-1b5e1bdc3452.md) · *technology*
+- [Trump insists Greenland is his](e021f12b-d2a0-4637-ac0f-4e3dae5a8843.md) · *ft*

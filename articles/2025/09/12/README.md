@@ -1,16 +1,22 @@
 # 2025-09-12
 
-87 articles · [September 2025](../README.md)
+122 articles · [September 2025](../README.md)
 
 - [Nasa discovers possibility of life on Mars](9ed95989-151f-4626-bf0f-c50331b6befc.md) · *ft*
 - [Letter: Good to see the return of the rectangular put-down](70a15c2e-e93a-4043-8950-6019e3195105.md) · *ft*
+- [Letter: What Rayner’s resignation and reshuffle stories lacked](30edac75-ac64-4e90-a678-e70b8e3de978.md) · *ft*
+- [Letter: Democratic party failures? I’d add two more to the list](1d94699a-620d-4d3f-9690-58d55e65735a.md) · *ft*
 - [Letter: Bengaluru’s water crisis is mirrored in other cities](e4719df5-79a2-41c0-a98d-b21c7d6ce4a8.md) · *ft*
 - [Letter: Encouraging words from boss of ‘super sewer’ project](993d39ca-58f1-4e83-8f48-87e155c00f64.md) · *ft*
+- [Letter: Let’s accept the EU has little room to negotiate](4dddfd89-5c26-4382-be29-05d0542a6918.md) · *ft*
+- [Letter: Nepali youth betrayed by self-serving establishment](6cc66415-84dc-4aaa-a9ee-03389c9132c1.md) · *ft*
 - [Donald Trump’s on-again, off-again relationship with Narendra Modi](b231694f-512e-42d1-a08b-a6f4f287734b.md) · *ft*
 - [Nvidia and OpenAI to back major UK investment in artificial intelligence](522c141a-39dc-4fb7-a7d8-8fa01e6ef27d.md) · *technology*
 - [China and the limits of its ‘engineering state’. With Dan Wang](07348513-ab07-41b6-9171-ad83e40eed54.md) · *ft*
+- [Charlie Kirk’s killing leads to calls for retribution](50c1be63-68a4-48eb-8cf2-83786647cdbc.md) · *markets*
 - [Russians lose internet access as Ukrainian drones hit close to home](42b8f467-fc17-4501-aa32-23fd95314a12.md) · *technology*
 - [The reshaping of energy consumption](d857c3f0-f23a-4b41-8e12-f6b2014b8ec8.md) · *ft*
+- [Film maker Isaac Julien: ‘It can be quite a Rear Window experience here’](e48034e2-7693-4317-be7d-a706fc3c9ad3.md) · *ft*
 - [China poised to benefit as blackout risk rises from Iberia to Siberia](49358a6c-7080-44f1-8846-c206a94fd2eb.md) · *ft*
 - [The 10 most anticipated and controversial operas of this season](98e12f6f-3150-49ea-8180-afa4d3dfdd87.md) · *ft*
 - [How prediction markets are shaking up sports gambling in America](1bd5870e-9a8d-4845-91ef-0185dd55c807.md) · *markets*
@@ -19,8 +25,10 @@
 - [China-backed miner confident EU will back $500mn Anglo American nickel deal](4fe66434-234a-4527-95fb-f8189678bb2c.md) · *markets*
 - [UK trade minister urges China to let Britain revamp Beijing embassy](7590cbc6-7cb2-4c99-8bce-1f6a19b0faf1.md) · *ft*
 - [The Finest Hotel in Kabul by Lyse Doucet — an alternative history of Afghanistan](7fe425de-d2ba-41e1-8447-b3d9346c0f12.md) · *ft*
+- [UK’s biggest bitcoin buyer eyes struggling rivals and FTSE 100 berth](a8ecef46-a8de-4f1f-a1be-d29505d406d2.md) · *markets*
 - [Barclays boss warns UK government on wages and bank taxes](8589b6ec-1c3b-4c1d-8352-8664325bf698.md) · *ft*
 - [The battle for the Fed is about much more than interest rates](2f386c98-a1b5-4419-b9b3-0bda078149ca.md) · *gillian-tett*
+- [UK savers have more than £614bn in excess cash](37af2ffd-0a82-4150-b89c-3d5390ea9062.md) · *markets*
 - [HMRC raises small business ‘phoenixing’ tax loss to £836mn](5ef94c75-f2e4-45de-a178-17b9234c0d0a.md) · *ft*
 - [Rheinmetall chief calls for more investment in low-cost anti-drone capabilities](4948406e-3030-4282-86b9-a5ff9bb84184.md) · *technology*
 - [UK assets are in trouble — and any rewards come with plenty of risk](52f3cea5-748f-4e5d-98de-23e87229353a.md) · *equities*
@@ -30,7 +38,10 @@
 - [UK must do more to get Britons to invest in listed companies, says ClearScore boss](f52feb05-d963-441c-b19a-fc4f64926e1b.md) · *equities*
 - [Transcript: Charlie Kirk’s killing leads to calls for retribution](92febad0-d8d1-4511-87be-2c4932ae2b12.md) · *ft*
 - [Apollo builds bet against debt of under-fire auto parts supplier](fe1fd1ff-8a7b-4958-b123-cf9fc93c6e36.md) · *markets*
+- [The jury is still out on S&P’s rejection of Strategy](57c4404c-0ce1-42d8-87d8-07be666b4030.md) · *ft*
+- [The ESG nightmare rocking the NBA](81cab2f8-424d-4fa8-bcb3-935c5ad90505.md) · *ft*
 - [EY insider: Big Four firm failed investors by watering down fraud-hunting plans](51d5ab63-f8b6-4c98-8821-16e7a09b02d5.md) · *ft*
+- [US Supreme Court to decide how far Donald Trump’s power really goes](fd647540-5447-4469-8115-49e5086fdf62.md) · *ft*
 - [Transcript: The mystery of the vanishing jobs](9f0d0463-81d3-40c3-a962-2281b8f667d0.md) · *ft*
 - [EU and India zeroing in on a trade deal despite Trump’s tariff demands](f99384a9-d736-4cab-9f1f-187784f4776b.md) · *ft*
 - [FTAV’s further reading](50cd92c1-c47d-49a4-a57b-0b4d8bebfaba.md) · *alphaville*
@@ -40,6 +51,7 @@
 - [Indonesia’s economy needs a reboot. Will its new finance minister do the job?](239486b0-b804-4cf3-8456-de2c6106ebc1.md) · *ft*
 - [Asian stocks hit record highs on AI and US rate cut bets](585e7376-8006-4ada-8a12-d31d39b0cf39.md) · *equities*
 - [Microsoft avoids EU fine after competition probe](2a3242d4-ba06-40a6-84f3-ab6b15dc18f3.md) · *technology*
+- [Giorgio Armani named LVMH and L’Oréal among preferred buyers for fashion empire](bec9ad2f-9fa6-4d1e-8c6c-f61de84c4ab3.md) · *ft*
 - [Labour MPs are increasingly doubting Keir Starmer’s leadership](22d38c35-921d-4c4b-b2d4-a411bff1a46b.md) · *ft*
 - [Ruth Negga: ‘I want to be married or buried in Simone Rocha’](216497cf-75ab-4a94-ac6e-551aacc29f4a.md) · *ft*
 - [21 ways to embrace the lace](8be4a496-0c0a-4ace-b24b-07d763a1ad4f.md) · *ft*
@@ -47,10 +59,14 @@
 - [Australian pension funds poised for $1tn overseas spending spree](8a088d90-5edc-4f1d-b730-dadbfa3a3e28.md) · *ft*
 - [Maison Dongliang, a style sanctuary in Shanghai](1102cf01-0872-48f7-8c9e-ba0cbdf66ed5.md) · *ft*
 - [Mistiming markets may ravage your retirement](66af1fc5-1a80-408b-928d-a771dccc7c38.md) · *ft*
+- [Regular update on the Lisa Cook case](5f825d3b-8449-4319-8b3e-60749ad4e1b9.md) · *ft*
 - [Bye, bye, monthly GDP try?](8938d80e-b305-4f07-885e-7acb4f0f7a61.md) · *alphaville*
 - [Binary Puzzle Number 75](1e387d86-07aa-40d1-b837-c55043829c9e.md) · *ft*
+- [Word Circle Number 75](59453d50-1ff8-4b1d-8803-8f21e68a60b6.md) · *ft*
 - [Craftland by James Fox — tales of the handmade](b381b524-aa9a-4774-8535-37c59f14a179.md) · *ft*
+- [Tomato, lipstick or Negroni: the hottest red interiors](248dc494-09b8-47a0-9934-c5182fed405d.md) · *ft*
 - [New York’s Gowanus clean-up: can toxic ‘black mayonnaise’ become commuter gold?](4131516b-dcc6-4bb4-89d2-5f383f0dc044.md) · *ft*
+- [Green hydrogen is growing — but not enough to meet the hype](557ad716-20d4-4591-9d51-c69efc215a81.md) · *markets*
 - [Russia’s central bank cuts rates further as economic pressure mounts](8c757921-645d-4458-af15-b0f32d959619.md) · *ft*
 - [FTAV’s Friday charts quiz](5d58ca38-269c-4763-82b7-892a35105128.md) · *alphaville*
 - [TV producer Shonda Rhimes: ‘I’m telling the stories that I want to see’](76128a8b-30ba-4255-bcd4-b7f4dd685716.md) · *ft*
@@ -58,34 +74,53 @@
 - [Nato to bolster eastern defences after Russian drone incursion](ba1c8b14-2a5b-4265-9f71-2c63a3726867.md) · *ft*
 - [The Last Stand of Mrs Mary Whitehouse theatre review — Maxine Peake is all steel as the conservative crusader](fe0b2ace-1dee-4f49-becc-8316066055f5.md) · *ft*
 - [Israel’s attack on Qatar has shaken the Gulf](d5a71ea4-04c0-4075-861e-825c320796a3.md) · *ft*
+- [FT Weekend Quiz solutions](e7b1e3a5-e859-4405-a223-10f4c3cb1256.md) · *ft*
+- [FT Weekend Quiz: Adriana Caselotti, Neighbours and a Cockney slang](ee17ae55-e740-4bd7-9473-ee85ae5431b7.md) · *ft*
+- [Mini Crossword Number 75](9327129c-f452-4c35-a46a-28ed6c425909.md) · *ft*
+- [FT Weekend Magazine Crossword Number 759](994c61d8-865a-4ee2-a9ba-9b9f92bc296e.md) · *ft*
 - [US authorities arrest suspect in Charlie Kirk assassination](7359b439-dde4-4b60-a06f-42ae08b991d1.md) · *ft*
 - [Anna Netrebko sings at a mighty scale in Royal Opera’s new Tosca — review](f8b49c2f-2e81-4baf-b303-35420ed6546b.md) · *ft*
 - [Winklevoss twins’ roaring crypto IPO stores up double trouble](291376bf-1ad5-428d-b48d-189a985f0865.md) · *lex*
+- [Starmer in a spin as the ‘Dark Lord’ bites the dust](cfbb15e9-1e47-4275-8909-e8c9f213b750.md) · *ft*
+- [‘Greater Israel’ will be Trump’s headache](b30d20e9-6b45-42f8-adbd-7c104284a5fe.md) · *ft*
+- [Denmark chooses European air defences over US Patriots](ffb4da02-9b95-467d-904b-892d8a35d9d9.md) · *ft*
 - [How we made it: carbon removals fall short](25371545-1078-460a-88e7-fa72d14e410f.md) · *ft*
 - [Oracle’s astonishing jam-tomorrow OpenAI trade](86895a63-2c5b-4aea-b385-418130b64996.md) · *alphaville*
 - [Stephen Schwarzman’s country estate hit by water tanker ban](104d48cb-8958-4809-9c95-2a154dba9a30.md) · *ft*
+- [Labour’s trade union backers are out of control](99150637-0aaf-4d3d-bf2b-3a4983dbe6fa.md) · *ft*
 - [South Korea denounces ‘shocking’ US treatment of detained workers](c71ac08c-fad1-468a-be85-669325ee0980.md) · *ft*
+- [Marks and Spencer considers extending Archie Norman’s term as chair](35add0e2-5feb-4925-be77-f91b6384df5f.md) · *ft*
+- [Decisions, decisions](a836bed4-7c62-4481-80de-302dcc7e445b.md) · *ft*
 - [Eurovision participants call to exclude Israel from song contest](4ff3649f-1050-462f-bb5c-c5fc0b7812c4.md) · *ft*
+- [Inspiration for city roof gardens that reach new heights](f2839af6-0c30-4575-b2f6-5958216ebcab.md) · *ft*
 - [Starmer hit with wave of Labour anger after Mandelson sacking](19891730-f620-436c-ac61-568377302626.md) · *ft*
 - [Directors’ Deals: Aviva chief executive raises stake](5c1a6a49-2843-4b7f-9359-ca4d4e769963.md) · *ft*
 - [Stockpickers: Computacenter, Mobico, Funding Circle](1f1e4aee-c582-4e60-a739-b34627422bc1.md) · *ft*
 - [Larry Ellison, the tech world’s great survivor](19b2735f-b91e-4cc6-94cc-32322c21eb77.md) · *technology*
+- [‘Data like you wouldn’t believe’: the rise of unofficial US economic reports](d0d3fa3e-cd43-43db-a4e4-10de2f9ebb88.md) · *ft*
 - [Armani’s flair suits fashion better than finance](dfa9e55d-8d2c-49eb-885a-45390d70fa38.md) · *lex*
 - [A world without rules](bf147f4e-b460-4e7a-9b6c-468a3fbb45d2.md) · *ft-view*
 - [US urged UK to offer better drug pricing deal to pharma companies](a4dc3ba5-fc5b-4d51-8d5e-690ae7930391.md) · *ft*
 - [What we know about the suspect in the shooting of Charlie Kirk](28cd25c0-dd72-489e-ba58-56bc22f269e7.md) · *ft*
+- [The Mandelson appointment shows Starmer’s weakness](9452a004-89d6-408a-a82a-96baf474b2b1.md) · *ft*
 - [Former chief justice appointed Nepal prime minister in bid to end turmoil](81603d44-09b7-4a3b-a2e6-61c453ab8b94.md) · *ft*
 - [America’s dangerous descent into mutual loathing](f5dfc16e-9e91-43e2-8d31-7cd8102485f9.md) · *ft*
 - [Crypto group Tether to launch new stablecoin with eye on US markets](f2329769-6bbc-489b-9a98-d9bbf7addf6f.md) · *markets*
 - [US and UK near tech, nuclear and whisky deals ahead of Donald Trump’s trip](786bd800-f7b6-430f-992d-d278cd3d72df.md) · *technology*
+- [How the Supreme Court can change the course of Trump’s presidency](a744e6fd-7da7-40f0-bb11-b4ebd5b2cfe5.md) · *ft*
 - [Cathie Wood’s flagship ARK fund balloons by $3.5bn ahead of Klarna IPO](02964812-1965-4c1c-85ed-da34be611cb4.md) · *markets*
 - [Transcript: Starmer in a spin as the ‘Dark Lord’ bites the dust](aa68e3b8-3c0f-437a-af80-317e69610304.md) · *ft*
 - [Bank of America chief Brian Moynihan shakes up leadership team](82e1d2db-cccc-4080-876a-fab28b1a2676.md) · *ft*
 - [French debt downgrade piles pressure on Macron’s new prime minister](7d886ebd-bd26-4ba9-8832-81fcb84fb51c.md) · *markets*
 - [FT Crossword: Number 18,160](33f55da1-6fdc-41e4-be76-57fc78d725f8.md) · *ft*
 - [FT Crossword: Polymath number 1,352](5e990722-0057-4a54-8a78-460067fa4739.md) · *ft*
+- [Letter: Up close and biodiverse](6e94263b-4ca8-4d92-898f-abc1645f6c65.md) · *ft*
 - [Letter: What a brick!](c8e49948-c263-423f-a4ca-c57318a38ece.md) · *ft*
 - [Letter: Comparing the fall of an empire with a bad hair day](67440c02-ee42-4772-84e0-0668e271ea1c.md) · *ft*
+- [Letter: Luxury faces ‘fine dining or fast food’ conundrum](afde6563-a867-436a-bde4-1c0fccf2a9d2.md) · *ft*
 - [Letter: One proviso for ID cards](6167aa6a-59e1-4e46-aa8b-3d3d789f82e9.md) · *ft*
+- [Letter: Salisbury Cathedral’s stance is sad, but not a surprise](67a243e5-a9be-4c2f-859c-673a0dab1316.md) · *ft*
 - [Letter: Your columnist’s challenge to the Church of England](c2efb2e5-cbaf-49a9-954e-56ae5f9e50e6.md) · *ft*
+- [Letter: China and a forgotten theory of world domination](8701ea83-fc81-43a6-b15f-e28ff2615865.md) · *ft*
+- [Letter: Jefferson is the president’s American architecture idol](f7b96970-d524-4c4d-97ea-273aacc23d13.md) · *ft*
 - [Letter: Where are the voices of liberal Israelis on Gaza?](7fc2a7f2-62dd-4dd4-b413-18b5665d5d22.md) · *ft*

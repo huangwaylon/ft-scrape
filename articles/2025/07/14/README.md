@@ -1,6 +1,6 @@
 # 2025-07-14
 
-92 articles · [July 2025](../README.md)
+96 articles · [July 2025](../README.md)
 
 - [Letter: Lower tax thresholds to curb self-interested voting](0753d5e1-0dfd-47c3-8c1a-9cbccc677ae5.md) · *ft*
 - [Letter: Monzo fine exposes fintech compliance gaps](9fb9b6a2-79a9-41d7-9007-20df40562ae8.md) · *ft*
@@ -29,6 +29,7 @@
 - [Javier Milei’s risky bet on a potent peso](494ca350-d3d4-488e-a657-fa7c13d8abd5.md) · *ft*
 - [Lord mayor criticises UK companies for choosing low-fee pension schemes](8869d45a-1ad0-40c3-b83d-4d4b3223019a.md) · *markets*
 - [Investment banking set to extend worst run in over a decade](dd9a7e83-5a3e-45b3-b2af-8b2a124474c6.md) · *markets*
+- [Haunted pasts and dark presents — six of the best new thrillers](309c76ad-fc8e-4bd2-876f-4717e7e3e7c5.md) · *ft*
 - [French telcos explore carve-up of Patrick Drahi’s SFR](37182a9a-4409-4a6b-9b63-e5316dd55446.md) · *ft*
 - [Flesh and Code podcast review — curious story of an intimate affair with a chatbot](dc6670d3-f568-433d-a77d-bf07c18c7ca3.md) · *ft*
 - [Reform UK’s ‘Doge’ unit battles councils for access to sensitive data](201924c2-900a-4b95-b8ce-38b5234133ba.md) · *ft*
@@ -52,6 +53,7 @@
 - [Send debate is paved with good intentions](3551df79-0677-4834-b79f-5ac72ed4ecf4.md) · *ft*
 - [China approves $35bn Synopsys chip software deal after US eases export curbs](b63a9563-02b4-4339-9946-2b940be7d2a7.md) · *technology*
 - [EU warns of ‘big gap’ in trade talks after Trump’s 30% tariff threat](2a1522b3-e515-488b-874a-e1d7eb8d9ecc.md) · *ft*
+- [Lockheed Martin in talks to develop seabed mines](53ae1dee-1377-48fe-b852-1bbd2167609d.md) · *ft*
 - [Five ways to stay cool in the heat](9cc5a1e4-271b-4cc7-9fca-2a4fc6f412c4.md) · *technology*
 - [Germany’s exporters stifled by red tape, says Bundesbank](54f4b234-13e9-45f6-b088-53ca0fe4addd.md) · *ft*
 - [Lagos is surrounded by water — so where are all the beaches?](9c7fda56-ed84-47cc-b141-76b636709190.md) · *ft*
@@ -68,7 +70,9 @@
 - [And the FTAV chart quiz winner is . . .](14ce3564-2265-45c4-86a1-f71cb4bd03e2.md) · *alphaville*
 - [How to trade the BBB](cf54557f-9d8c-4fe7-bc12-a478e8a2a626.md) · *ft*
 - [Saudi Arabia to boost renewable energy with $8bn investment](4bb56e48-7385-4566-8e73-a863c3f5a63b.md) · *markets*
+- [‘Murky’ Air India crash report deepens uncertainty for owner Tata](8dc9f1cf-dfee-4cd5-99b0-f5aed9d2a659.md) · *ft*
 - [How large are global financial assets?](80c7ff6c-0692-47ec-ab70-5a323a376788.md) · *alphaville*
+- [How magical thinking came for net zero critics](c40f87a7-1b49-48ad-8732-4f898d57e985.md) · *ft*
 - [Grayscale files for IPO as Trump administration emboldens crypto groups](e0a0667c-dd4d-48cd-852a-fe616f4860fc.md) · *markets*
 - [US threatens Russia with ‘severe’ tariffs and sanctions over war in Ukraine](05009e09-cadc-41ce-b9e6-d53d6e33c5ec.md) · *technology*
 - [Financial institutions should prepare for subsea cable sabotage](cf16a5b4-6961-4b6c-80fb-6238b73338bd.md) · *technology*

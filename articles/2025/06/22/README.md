@@ -1,6 +1,6 @@
 # 2025-06-22
 
-223 articles · [June 2025](../README.md)
+224 articles · [June 2025](../README.md)
 
 - [US bombs nuclear sites in Iran](cc5f3407-22ef-4fd4-9825-7810bcea3c5e.md) · *ft*
 - [Israel-Iran day 10 as it happened: US enters Middle East conflict with strikes on Iran nuclear sites; Washington has ‘crossed a very big red line’, says Iranian foreign minister](03d94076-398d-4ed9-b658-29a90f0c102f.md) · *ft*
@@ -124,6 +124,7 @@
 - [US immigration crackdown will leave deeper scars than tariffs](a58e183e-bdde-4dcf-8fea-3a16f78ed6f8.md) · *ft*
 - [Trump has opened a Pandora’s box](c6894992-5366-4f30-a3ff-d3e837a7c8e6.md) · *ft*
 - [Donald Trump calls for immediate boost in US oil production](67430fac-2d47-4b3b-9928-920ec640638a.md) · *markets*
+- [Energy prices to be cut for businesses as part of UK industrial strategy](cd73fa21-ea81-42fa-979e-8d7fec203e3f.md) · *ft*
 - [In maps: Iran’s three nuclear sites targeted by US bombers](30bad5a7-9e01-451c-9789-984ad447beba.md) · *ft*
 - [British Airways and Singapore Airlines cancel Dubai flights after US bombs Iran](ab264726-b53d-415b-9a4a-ebb9c494693a.md) · *ft*
 - [Israel weighs next phase of Iran campaign after US strikes](2a96aa5a-1113-4c0f-931d-4e60d494af08.md) · *ft*

@@ -1,18 +1,41 @@
 # 2026-01-02
 
-14 articles · [January 2026](../README.md)
+37 articles · [January 2026](../README.md)
 
+- [Correction: Andy Hubble](f32747f3-e14c-45b9-b785-38bd70c5bc41.md) · *ft*
+- [Letter: End of letter delivery is like a return to hieroglyphics](fe07bf8e-0d05-4d9c-86dc-9c77c1acfddd.md) · *ft*
+- [Letter: Sprouts on the menu would trigger a canteen stampede](d1377657-69a0-4081-acb6-b39028fbb2d0.md) · *ft*
+- [Letter: Here’s another argument for splitting BP into two](92228c68-27fa-46ac-bf6f-6c6ed74cb523.md) · *ft*
+- [Letter: UK needs Norway-style national service to fight rise of populism](f84dba63-fc1d-4169-950d-60cd260c0b04.md) · *ft*
+- [A new year of opportunity beckons](08738930-e992-4bd3-88d8-df39cbddf81f.md) · *ft*
 - [Dating apps turn to Asia as swipe-right fatigue takes hold in the west](6269bc1f-0380-4150-8bad-8ead98ba1b48.md) · *technology*
 - [Predicting 2026: Will the Magnificent 7 tech stocks continue to diverge?](d55ffdc1-6a22-489e-9c41-eb5d635f1dc1.md) · *equities*
+- [A pragmatist’s guide to growing box, yew, cotoneaster and myrtle](45623954-6535-4e47-bf66-9c54761906dc.md) · *ft*
+- [Why supermarkets are taking a bigger slice of UK pizza night](e0bc0ce4-46d0-4022-ab8e-591273e92759.md) · *ft*
 - [Europe has ‘lost the internet’, warns Belgium’s cyber security chief](854fcad0-0d39-438b-975b-adf9d8b89827.md) · *technology*
+- [Why China is doubling down on its export-led growth model](079f2014-ed56-4137-89ee-561d7a8226cf.md) · *ft*
 - [Why we should know what we don’t know](d8b26855-c6d8-4d76-b9f2-663e90548d6c.md) · *gillian-tett*
+- [What are politicians talking about?](6587862d-4c7b-444d-aaeb-7e37a4c811d2.md) · *ft*
+- [The silver linings that could give Keir Starmer some economic cheer](e14be26e-2d92-45af-9f2c-245e8d8a11bf.md) · *ft*
+- [Poverty, mistrust and antisemitism — Berlin Shuffle by Ulrich Alexander Boschwitz](1666b61c-ab93-4067-933e-fb8184e1b811.md) · *ft*
+- [Five big finance questions for 2026](68862129-4c42-4c1b-9230-20a1dbe83c0d.md) · *markets*
+- [FirstFT: Trump warns Iran that US will ‘rescue’ protesters](f4ec3012-0756-439b-8a62-ac7ab85b28d0.md) · *gillian-tett*
 - [FTSE 100 tops 10,000 for first time in new year rally](86286e3f-f206-437a-a634-af630d616090.md) · *equities*
+- [The captivating depravity of Jack O’Connell](21fd0b1a-d72c-4c79-8fa5-f9f0bf6f03a5.md) · *ft*
+- [Why I fell for transcendental meditation](6a831839-1ea1-408e-b725-58a26b3324d3.md) · *ft*
+- [UK house prices rise less than expected in 2025 as growth slows](3c7f2d89-140e-495d-a2ff-766dc3f37a0e.md) · *ft*
 - [FTAV’s further reading](7d4a0793-cde6-44c5-a584-f7586d0c8f36.md) · *alphaville*
+- [I Puritani, Metropolitan Opera review — riveting singing despite dizzying distractions](5e346fe9-c465-4ab6-a96d-92ce7b886f62.md) · *ft*
+- [Sparklers appear to have caused deadly Swiss bar fire, authorities say](9a086350-35b6-4e22-b6c4-e67b21d1744c.md) · *ft*
 - [Three questions AI needs to answer](a221f976-6b06-4916-9b87-96e63213d8a2.md) · *ft-view*
 - [Want a long-term equity market return forecast? Just think of a number between six and seven](534a5f26-1fd5-4dc3-a361-02509709229d.md) · *alphaville*
 - [The quest for quiet in a dangerously noisy world](2698d1c8-48e8-48aa-916e-aafa6dee1558.md) · *technology*
 - [Computer scientist Yann LeCun: ‘Intelligence really is about learning’](e3c4c2f6-4ea7-4adf-b945-e58495f836c2.md) · *technology*
+- [Tesla loses EV crown to China’s BYD](c1c5f811-7b3f-4011-8e1e-cccb5aa80313.md) · *ft*
 - [Millennium and Citadel deliver double-digit returns but trail smaller rivals](46bffc59-dabe-4c7d-ae26-c11536394dc3.md) · *equities*
+- [Volodymyr Zelenskyy overhauls Ukraine’s security apparatus](73140502-f8e1-427e-b70a-04e2489cae67.md) · *ft*
 - [Pouches give Big Tobacco a shortlived pick-me-up](9524d488-5f64-4f04-9034-5f28d39ca85c.md) · *lex*
 - [Elon Musk’s AI chatbot generates child sexual images](0747a53c-19b6-4ed9-8eea-88c327f27fe6.md) · *technology*
 - [What a Soros theory can tell us about the AI boom](2ae4ac28-c496-4e02-ae7e-40bedf41a8b8.md) · *equities*
+- [UK watchdog opens probe into Tyson Fury-backed claims management firm](e9f61cd1-3a4e-42d9-bfe9-7d41799a6bd3.md) · *markets*
+- [HSBC files bankruptcy petitions against senior members of Barclay family](1baed2f6-dd47-488e-8baf-77c5262e1bae.md) · *ft*

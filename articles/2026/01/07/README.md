@@ -1,25 +1,61 @@
 # 2026-01-07
 
-21 articles · [January 2026](../README.md)
+57 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,261](0043a98e-0823-4fda-a484-9f403fde9dd8.md) · *ft*
+- [Trump topples Venezuelan President Maduro and vows to take control of the country’s oil sector](86e26122-b14b-4e55-919d-606f22b566b2.md) · *ft*
 - [China reviews Meta’s $2bn purchase of AI start-up Manus](62f8f2c5-95c7-4437-b0f1-b8ecd507c330.md) · *technology*
+- [Letter: Shakespeare’s three spectacular investments](ac0693d0-80c0-4b6d-9fef-3f7e1d24b1da.md) · *ft*
+- [Letter: Data delays ought to fuel bubble worries](2f896f82-93df-416a-bcd4-9b8803a95701.md) · *ft*
+- [Letter: In today’s world, EU can be a beacon of democracy](ca4be1f7-7668-4fea-9fcf-eaef0578e600.md) · *ft*
+- [Letter: Who will provide the musical cheer for Gen-Zers?](0be1ccfe-9424-491e-8cf7-3525e57fa64a.md) · *ft*
+- [Letter: The scandal is Trump uses force like a raider not a statesman](77d4e968-a1b1-48c3-9af4-48fcf5e1471f.md) · *ft*
+- [Buffett-backed Japanese group buys UK’s Gola to ride retro trainer boom](ce16831d-d607-4957-979e-49b9f5e3c765.md) · *ft*
+- [Transcript: A wave of repression in Venezuela](242b3527-3394-497f-867d-844a27a0bdd8.md) · *ft*
 - [Martin Wolf on the economy in 2026](ab0a84cd-5a81-4def-bdbd-7ea63ea22e1b.md) · *martin-wolf*
+- [Toned arms offer strength — and status](108b9cfb-6794-43bb-aca6-93948b2bb293.md) · *ft*
+- [Sunny accessories to boost your mood](bdfde04e-8758-4fb7-ae4f-2e49621f5d2b.md) · *ft*
 - [Google’s Koray Kavukcuoglu: Turning abstract AI thinking into user-friendly products](3b477836-8a87-4ce3-bea1-719f28952a9a.md) · *technology*
+- [Lloyds leads charge in using blockchain to disrupt UK banking](671afe02-cff8-4a38-af3e-ec711ecb43fc.md) · *markets*
+- [European banks poised for €30bn interest income rebound](017dba93-bf22-424d-9b9a-8e01ec30d769.md) · *ft*
+- [The Elements of Power — the brutal cost of the battery industry](7f02cd34-6f38-4430-b4f5-2509a8861ddf.md) · *ft*
+- [Watch out for America’s activist attorneys-general](74dcb89a-9aed-4fba-b07a-f360c8824394.md) · *ft*
+- [Don’t be fooled — everything has changed for the global economy](9c8212b8-568f-4ea2-829a-9b7a13b93f1d.md) · *ft*
+- [Hedge funds hunt for Venezuela’s unpaid financial claims](2c04228d-2f2b-49d7-bbed-974053e285b9.md) · *markets*
+- [Keir Starmer puts minister in charge of digital ID rollout](36af3ccc-5ed6-4079-93ef-dc49f06dbe9e.md) · *ft*
 - [Short sellers increase bets against Trump media group over nuclear fusion merger](09cc224b-fc90-4a18-ae6d-81b92c38a895.md) · *equities*
 - [What will it take to get nervous UK investors to ride the bull?](e2f24849-fa01-4288-af68-7e198a3d4de5.md) · *lex*
+- [Who pays the most tax?](8ffd3e39-ca7e-45bc-adce-365e6a8d093f.md) · *ft*
+- [Cuba: what is left for Donald Trump to topple?](d859d893-1e2a-4ae6-a3d4-c9c505954f16.md) · *ft*
 - [State-controlled investors own a quarter of private credit](0004252f-f21b-4395-9881-48280208b443.md) · *alphaville*
 - [FTAV’s further reading](15f321a6-9e3d-4776-b58f-785fcece586f.md) · *alphaville*
 - [2026 predictions, part two](4df56e49-16dd-411a-9e22-de782e92e418.md) · *unhedged*
+- [GSK hails promising trial results for hepatitis B treatment](a51aaf32-0122-4397-8a8a-d10cf0da74f5.md) · *ft*
 - [AI will free households from chores and boost hidden productivity, says OpenAI](9c0e713a-358c-46ce-8cf3-550eceaeec02.md) · *technology*
+- [Volodymyr Zelenskyy pulls potential rival into his team to shore up power](893a3ea2-6ae9-460e-bcca-e710c61bebd6.md) · *ft*
 - [Data centre plan provokes anger over future of former Truman Brewery](836e66f9-ba71-41f0-988a-61350f433c23.md) · *technology*
+- [US running surveillance flights near Russia-linked tanker in north Atlantic](800f8a53-3956-40a6-8b65-7db8c5fcbc8c.md) · *ft*
+- [Eurozone inflation on target at close of 2025](3ba5d9d9-7f4a-4002-adf5-d36f08cd28c9.md) · *ft*
+- [Reader callout: Have you tried to put crypto in your Isa?](d0ac2060-b902-4090-b6e6-5fa06c65cdb5.md) · *markets*
 - [KKR to invest $1.5bn into European data centre business](89040806-8e66-49b5-a2d0-37d813af5d01.md) · *technology*
+- [Arborescence — seeds of hope for a planet in crisis](5f0bc255-ab76-4649-9b2b-b6b871b01e6e.md) · *ft*
+- [Warner Bros rejects Paramount’s ‘inadequate’ $108bn hostile bid](5d55df96-b468-403b-9af8-84bc8b6d4a13.md) · *ft*
+- [The ‘catastrophic’ state of Venezuela’s oil facilities](cef0a0c5-59be-4b53-83da-4f7fc609c2a8.md) · *markets*
 - [Chinese miners strike gold on record prices](9ef74b92-b88f-4b47-9431-80b74dfed12b.md) · *lex*
 - [Strategy’s stay of exclusion](85b72a87-3ee4-4525-8e23-76af117553c5.md) · *alphaville*
+- [Washington seeks to control sales of Venezuelan oil ‘indefinitely’](5b8af100-ca3c-41fb-a2ca-5eb04d504438.md) · *markets*
 - [Synthetic skin based on octopus biology promises uses in robotics](c142ca88-ae15-4300-a045-47802c534fad.md) · *technology*
+- [UK ministers cut estimated annual cost to business of worker rights act to £1bn](103feab7-1875-448d-b638-aa20d333580f.md) · *ft*
 - [Hipster robots and cuddly AI take over Las Vegas](50aaf254-a659-4970-b199-ab0feff71d79.md) · *technology*
 - [Forecast, beat, rinse and repeat: Next leads the earnings guidance game](9a8ae28c-ac62-42f1-9790-5407efc1bab6.md) · *lex*
 - [How Europe should respond to Trump’s Greenland threats](53aca7af-d800-4dc7-ae50-b247e0fa6d3c.md) · *ft-view*
+- [Jefferies discloses $30mn loss on lending exposure to First Brands](cab12094-7a13-4a72-afb5-606638ea9b26.md) · *ft*
+- [‘Not in my name’: Labour’s new towns battle](64ee58c0-199c-4a9d-968c-4ece3f2e00f5.md) · *ft*
+- [Abu Dhabi paid for Nigel Farage to meet senior UAE officials](f4e6e5b4-264f-4593-9542-03d34464ef99.md) · *ft*
+- [New US dietary guidelines call for more protein and less sugar](ef1e6630-f714-42e1-814d-1799e234c0ea.md) · *ft*
 - [That’s NumberHuang!](8c0f2589-66f6-4d4a-9555-a29868c86079.md) · *alphaville*
 - [Character.ai and Google agree to settle lawsuits over teen suicides](ac518567-d901-4fae-86a3-eab54b12a81d.md) · *technology*
+- [FirstFT: US oil groups seek ‘serious guarantees’ for Venezuela investment](2cb0d821-18f9-4f5e-a5d1-19aa1aa25bf8.md) · *ft*
+- [ICE officer fatally shoots Minnesota woman in her car](dcf1e269-70f9-40d9-92b4-e064a08976cd.md) · *ft*
 - [JPMorgan to take over Apple’s $20bn credit card portfolio from Goldman Sachs](07b1da7c-bac1-4d79-b281-1d2eaaabdea7.md) · *technology*
 - [Donald Trump calls for 50% increase in US defence spending by 2027](d1ed595d-b7c6-40d2-b99d-d1dbe17b213e.md) · *technology*

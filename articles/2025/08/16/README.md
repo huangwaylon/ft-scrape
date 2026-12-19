@@ -1,31 +1,38 @@
 # 2025-08-16
 
-39 articles · [August 2025](../README.md)
+48 articles · [August 2025](../README.md)
 
 - [Donald Trump fails to secure Ukraine deal at Alaska summit with Vladimir Putin](c36899cc-7a15-4f6e-9b7e-531ddaed1dc5.md) · *ft*
 - [China’s corporate bonds win record share of top credit ratings](41d5d031-7c52-471c-a5ae-65966c39784b.md) · *markets*
 - [US credit spreads hit lowest level this century after sharp rally](adb4c7da-26af-4550-8d5e-b3527bde7684.md) · *markets*
 - [Trump opens retirement to crypto](86b4a6c4-5300-46c1-82f3-9c7dcd58df55.md) · *markets*
 - [Smooth propagator: Hannah Fox’s tips on how to grow plants from seeds and cuttings](c660412c-c47e-4e66-91f8-cc2fde854016.md) · *ft*
+- [Ireland’s cocaine habit comes to ‘weddings, funerals, any occasion’](036554b5-6f26-43fe-87f4-50b04967f6f7.md) · *ft*
 - [Breakneck — why China’s engineers beat America’s lawyers](261a0eaa-7fb9-4052-ac78-f4d8d9969e72.md) · *ft*
 - [Chiwetel Ejiofor on facing the apocalypse, origins and acting: ‘It’s all about being raw in your emotion’](1c23de25-c0a7-4037-97c7-2f1bece38b38.md) · *ft*
 - [Bryce Dessner: ‘The Beatles weren’t worried about what was allowed’](2789ef96-3ef0-40bd-84ac-45117e5c2b06.md) · *ft*
+- [Downsizing is back — and may be more attractive than ever](f3d9a2b4-cc47-4ced-b49b-8fa16df8b905.md) · *ft*
+- [A culinary guide to Penang](285a7b02-bf94-4e22-9ca1-0ced597aa4da.md) · *ft*
 - [Are you suffering from ‘friendflation’?](566ea93e-7ba3-4b3a-8b15-9a5de2021d1a.md) · *ft*
 - [Simon Kuper seeks out the rural good life in the village crowned ‘France’s favourite’](fff55ef2-f2c3-4391-a8d2-6c2ca05c5afd.md) · *ft*
 - [Tchaikovsky: The Seasons album review — five stars for Yunchan Lim’s virtuosic recording](0542b353-a948-4240-a831-8f74ecc58c5e.md) · *ft*
+- [A Room of Her Own review — the Clark Institute’s show goes from the sublime to the sentimental](c9316b3a-e7f9-462f-81b0-01e228e64e3b.md) · *ft*
 - [Linda May Han Oh investigates the human condition on Strange Heavens — album review](2cc9e1f5-57b2-4cf4-be11-5b88a35ddb9e.md) · *ft*
 - [Molly Tuttle: So Long Little Miss Sunshine album review — stirring, uplifting country](57fdd68c-f51c-4091-aaae-91339b8b57b4.md) · *ft*
 - [How to make better salad dressings](aff46e93-e1e1-439b-b189-9d4e5656e0ba.md) · *ft*
 - [‘I worry about them’ — Jay Rayner reviews Mareida, Fitzrovia](20212095-10c6-4d29-b489-a8766720684c.md) · *ft*
 - [How to fix the British side salad](4b96974c-0cd3-4602-9e8f-458f034e71ff.md) · *ft*
 - [London’s best restaurant salads — with recipes](068df61f-81b2-4973-9bf3-80ab82ea8384.md) · *ft*
+- [Peter Sellers — the superstar all comic actors aspire to but none want to be](f2fc7823-8b86-4954-a085-c236a8143894.md) · *ft*
 - [Six perfect summer salad recipes](922ae87e-2a58-4cd6-ac90-85b2c79c8a02.md) · *ft*
 - [Smart glasses look better this time round](d3f793d9-6573-451e-8860-ad914b4e861b.md) · *lex*
+- [Back to Blundell’s: inside the closed world of an English boarding school](1c0e0945-50f4-428c-a91e-42b67e96aff8.md) · *ft*
 - [Poetry and the visual word](a6cc9c70-bd53-4484-920d-7b2e564bbfae.md) · *ft*
 - [Can a bad marriage be passed down the generations?](6778647f-53a5-4b17-a481-41e844581fb0.md) · *ft*
 - [Where did all the British hops go?](27e39875-7b7b-4282-ac2c-11aed4c05117.md) · *ft*
 - [Why do we get beauty so wrong?](2633256a-c1cc-4668-8bda-53594cb62a95.md) · *ft*
 - [‘The hottest reservation in London’ – a first look at the Chancery Rosewood](7cf73053-9317-4fc1-bda0-1cfe3bfff8d1.md) · *ft*
+- [The TikToker who made Americans mad for Wigan](6a3e6f86-7e41-4789-a7ad-f19bec59b699.md) · *ft*
 - [Jim Sanborn has a secret](552635c5-d2e3-4d32-9e14-982040a5c710.md) · *ft*
 - [Ireland and the ‘British question’](cda6e0ca-1e69-4fdb-a260-61604df69fe0.md) · *ft*
 - [Investors grapple with Trump’s corporate America](cac34e31-b4b9-4a72-ac06-3d72687bee3f.md) · *equities*
@@ -36,7 +43,9 @@
 - [Transcript: Trump opens retirement to crypto](27d1b71b-4c35-4f53-aaf4-dfe542a26bae.md) · *ft*
 - [Backlash in Washington as Trump gives Putin a red-carpet welcome in Alaska](b96b6997-8db4-4cb4-8a74-60b5369e787b.md) · *ft*
 - [Miami or Madrid? European football pursues matches abroad despite backlash](ef5105b4-2244-4642-aed6-32e233316358.md) · *ft*
+- [Ivory Coast election protests grow after ex-Credit Suisse head Tidjane Thiam barred](9270d058-0715-41f0-ae99-b93a97fbaa4e.md) · *ft*
 - [Russia, Ukraine and Europe are all trying to manipulate Trump](2e83d17f-92fc-4b20-bd11-d9740791c6b8.md) · *ft*
+- [EM companies rush to global debt markets as risk premium falls to near 20-year low](a850fbcb-b4c2-4fb9-ae45-54e0cd90a0db.md) · *markets*
 - [Putin demanded Ukraine cede Donetsk and Luhansk in exchange for freezing rest of front line](6b0b4912-9438-4de0-aebe-2a8dd804cbab.md) · *ft*
 - [‘Stab in the back’: Kyiv reels as Trump embraces Putin’s terms](41c271c2-ae38-4a06-9aec-7851db22bb6b.md) · *ft*
 - [No concessions, no ceasefire: how Putin outplayed Trump in Anchorage](28666827-3cf3-4c73-be37-bc4fc88999f9.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-09-07
 
-47 articles · [September 2025](../README.md)
+56 articles · [September 2025](../README.md)
 
 - [School philosophy class: How to be a great thinker](f37348b6-b120-4b82-89db-f5e3a530e24a.md) · *ft*
 - [UK faces mounting stockpile of used EV batteries](cc5ef169-fac1-4af0-9b99-1edd360325e4.md) · *ft*
@@ -8,18 +8,23 @@
 - [Global banks rush into Credit Suisse vacuum to serve Swiss companies](8f9a0eed-7bab-44b4-8cc8-61b40f68abca.md) · *ft*
 - [The Lady in Red — Chris de Burgh’s 1986 hit is widely loved and roundly derided](8a39bcc1-b0ad-4f86-8cf3-58ba00134f5d.md) · *ft*
 - [Hilton and Marriott lead global hotels push into India’s smaller cities](718c0e0b-f0d5-49c5-9548-7a0cec7eb722.md) · *ft*
+- [Expensive ‘green’ hydrogen jeopardises German industrial energy transition](bc4e49d6-ac89-4835-80dd-87663de0cfd1.md) · *ft*
 - [Wakuku vs Labubu: Miniso challenges Pop Mart for collectible toy supremacy](1f7a98d0-75e2-4581-b70c-e39354ecb19e.md) · *ft*
 - [Italy’s leaking pipes leave Sicilians hoarding water](47652c40-f0f6-4f14-9338-d7d0614cf592.md) · *ft*
 - [How AI is helping one doctor treat cancer: ‘It’s moved out of the hype phase’](fcc33754-d583-4302-aaff-de9c09783706.md) · *technology*
 - [The ‘invisible kingpin of data centres’ riding the Gulf’s AI boom](3145e08c-9316-4d52-846e-25700402aa16.md) · *technology*
 - [Putin faces tough choices at home as strain on Russia’s war economy mounts](9eced307-ee62-4e53-b5c1-bb3d3e0cb5cb.md) · *ft*
+- [EU steelmakers plead for tariffs on cheap imports to avert collapse](63e10e25-103c-4729-a1f8-5794ae3f4c48.md) · *markets*
 - [Four stylish city escapes](a7690d3f-e1cd-4067-bbda-043da92a6f42.md) · *ft*
 - [England cancer plan delay ‘could cost lives’, charity warns](04be796f-c028-4531-a296-0fc827efc696.md) · *ft*
+- [Trump is turning the White House into Mar-a-Lagoland](89ce93f2-5bdf-49d5-8f30-b343752dc003.md) · *ft*
 - [Lloyds should beware perils of rank-and-yank performance culture](aed5aaac-a1b7-4475-ab86-b14bba08b52d.md) · *lex*
 - [Southern Europe stocks lead market rally](b0c9cab1-f09c-48ad-9ddf-3900afb7cecd.md) · *equities*
 - [HR is not for wimps](e7df8c5a-b82c-4b90-8410-4598a786e7f2.md) · *ft*
 - [TfL warns of severe disruption from London Underground strike](9a619b27-c2a9-4bf2-9613-636f8be0165e.md) · *ft*
 - [Niche Asian exports wilt because of Trump’s tariffs](e3c73f64-714a-4875-8de1-2dd3c0c4c34d.md) · *ft*
+- [Japan’s prime minister quits to make way for new leader](f312a028-fdb3-493d-8942-7664712c8802.md) · *ft*
+- [South Korea charters plane to repatriate workers after US battery factory raid](05dcb7bc-cfee-4c14-893a-5c9de5b7cede.md) · *ft*
 - [Asylum seekers to be housed in barracks as Keir Starmer seeks to tackle immigration](b9da61ac-b77f-4170-b5fd-d48e2b553624.md) · *ft*
 - [Americans face biggest increase in health insurance costs in 15 years](9af0c46d-4665-49ae-b153-15ce7d65ca55.md) · *ft*
 - [The bond vigilantes will keep on circling](90f22ca9-6992-4ea0-bd5b-da6f7d279cbe.md) · *ft-view*
@@ -39,13 +44,17 @@
 - [Younger business students insist IRL beats online learning](9901e641-5966-4edf-9894-0b2e911e70b8.md) · *ft*
 - [The transatlantic divide over business school diversity teaching](2d673ae6-2cb1-4d0a-a40d-84b5321ea6f9.md) · *ft*
 - [Business student’s switch from start-up success to impact investing](7e6ce657-e3da-442e-b185-3591812aca58.md) · *ft*
+- [The students cramming for exams in monastery cloisters](0918100a-1991-4358-9d2b-78a50bda86d0.md) · *ft*
 - [Masters in Management 2025: Cems and Qtem programmes](c0600da1-344c-4899-b853-df99a1f012ee.md) · *ft*
+- [UK schools slide in 2025 FT Masters in Management Ranking](8543edb5-7ecf-4a46-8de1-bcf9250e38c1.md) · *ft*
 - [FAQs and fictions about the Masters in Management](0ed139e3-8676-48ab-b087-53f86865a1c1.md) · *ft*
 - [China paves way for renminbi fundraising by Russian energy giants](ee8ddacb-79be-4000-a1ed-716d52c60a37.md) · *markets*
 - [D-Day looms for French PM Bayrou](1ca9cd8d-c16c-41aa-a551-82b4d4d77031.md) · *ft*
+- [UK to kick off new defence industrial strategy with £250mn](bd2b71d0-9a20-41c8-a2bd-e4d54ba427d6.md) · *ft*
 - [FirstFT: Javier Milei suffers electoral setback in local elections](24322876-5d02-4cc2-add0-f5bf63495b60.md) · *ft*
 - [Business school professors’ picks](93e5f835-5656-40df-b011-b84f833e59ae.md) · *ft*
 - [School economics class: How deep is the UK’s fiscal hole?](0b5f6223-7540-44e9-a4a7-91930f3b917a.md) · *ft*
 - [School politics class: Keir Starmer’s problems multiply after deputy’s downfall](dacd2d07-64c8-47d5-bd0d-87255358d6c8.md) · *ft*
+- [FT Crossword: Number 18,155](8de4ea2c-3ec4-4d5e-a828-40774424041c.md) · *ft*
 - [UK risks damage to US investment with higher taxes, trade body warns](e2980612-33cc-433c-892e-6180cfec7e54.md) · *ft*
 - [Hargreaves Lansdown opens up access to private markets through pensions](0a5cf22b-d5bc-4c27-b7e4-6eef07136cbf.md) · *markets*

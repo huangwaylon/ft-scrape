@@ -1,12 +1,15 @@
 # 2025-09-05
 
-158 articles · [September 2025](../README.md)
+209 articles · [September 2025](../README.md)
 
+- [Giorgio Armani dies at 91](8634b0a6-fa90-4878-9abf-d3855759fa36.md) · *ft*
 - [OpenAI set to start mass production of its own AI chips with Broadcom](e8cc6d99-d06e-4e9b-a54f-29317fa68d6f.md) · *technology*
 - [Letter: C-suite entrants are often clueless about management](ef0e31b1-02c8-4c8b-9939-bd1385fe61cf.md) · *ft*
 - [Letter: Talk of tax raids on banks makes investors nervous](c6ec0a2d-68c8-42f0-bcba-dba1982e4931.md) · *ft*
 - [Letter: Gilt yield curve is steep, but the Bund’s is steeper](27485cf0-bcc9-4857-a2fe-098ec5eb8b5c.md) · *ft*
+- [Letter: UK road to redemption is by cutting expenditure](7d00ada5-8e16-47eb-ac92-4bcd42b541c4.md) · *ft*
 - [Letter: Central bank independence — is it a virtue or a vice?](f4ff7d6c-3156-46dd-8837-5b43d8b993f8.md) · *ft*
+- [Letter: Tokenisation is a tourniquet at best](5071656d-f4bc-434b-b512-8e32d3b7169e.md) · *ft*
 - [Letter: Ukraine must reap rewards for its battlefield innovation](e247c656-2a93-49ac-963c-e624a9b46a63.md) · *ft*
 - [Letter: Umbrella and sunbed; how Italy and Turkey compare](1312065e-c0ad-41f9-8f7e-810ef88f19d7.md) · *ft*
 - [Letter: Why parties turn to AI to help arbitrate commercial contracts](d79695e1-8b55-45f8-af79-27e428cc5847.md) · *ft*
@@ -15,10 +18,12 @@
 - [Can Panasonic reinvent itself?](f1ff7284-3e7b-40f1-bf31-ccf1c4056fa6.md) · *technology*
 - [Thailand’s ‘cannabis king’ elected prime minister](b90ee7c4-b655-486b-827a-c1f5175d63b8.md) · *ft*
 - [Fear of China denies Taiwan film businesses a ‘Zero Day’ payout](1f8db6cf-845f-4571-acd2-d694b02ddad6.md) · *ft*
+- [V&A show explores Marie Antoinette’s lasting design influence](56bfef2f-79b7-488e-9ae2-2b9834cfccf5.md) · *ft*
 - [Sotheby’s bets on Belperron’s brilliance in historic jewellery auction](f4f07d00-6f9e-4f02-9443-5e389bf62160.md) · *ft*
 - [Brooches: from ancient fasteners to modern art](21d9878a-784f-4729-b009-c0904efa98cd.md) · *ft*
 - [Trading Standards teams leave their mark on precious metals dealers](a0012a9f-2e39-4ee9-bf7a-3505315c1940.md) · *ft*
 - [Swiss watch certifier unveils stricter ‘Super-COSC’ standard](dc03479f-05b5-4e1b-8628-4c7f7dc1e5f7.md) · *markets*
+- [Edward Margulies: ‘I will push people out of their comfort zones’](2a721f58-9b4c-47ce-8b1d-4a2e9beb5f53.md) · *ft*
 - [No stone unturned: the buyers hunting the finest gems](05ac4fdb-e847-4f75-8850-a5869f2a2937.md) · *ft*
 - [GIA redefines lab-grown diamonds amid troubled market](94dbfb20-140c-4545-8f98-d17b77b4863c.md) · *ft*
 - [Collector demand drives pocket watch revival](2009af40-3cfc-4bfa-a3c8-7ab87d6f2a63.md) · *ft*
@@ -26,14 +31,22 @@
 - [From movements to market: the Swiss watch suppliers launching their own brands](43bf0513-863d-499a-a1c9-ab38e03007a0.md) · *ft*
 - [Chopard steps beyond Cannes with New York Fashion Week debut](3f8c90fa-3a25-4726-ad11-4ff74099c1f8.md) · *ft*
 - [Luxury watch prices diverge as auctions test collector appetites](aeed7f19-9899-40da-93eb-d8e492345ad9.md) · *ft*
+- [Jason Wilbur challenges Swiss watch giants with bold designs](c5312209-c95a-45f7-be7d-86793dae7510.md) · *ft*
 - [My Favourite Pieces: Sophie Ashby’s tailored designs become her pillars of strength](3544cb16-f2ac-4a49-8c89-c74bded9a524.md) · *ft*
+- [Tag Heuer revisits watch carbon oscillator after past setback](cb04c354-32f4-456f-bc63-06470c67f0f0.md) · *ft*
 - [Bond investors are counting on US tariff revenues](9b733f12-1fa1-4e2f-a9f5-9be385726be8.md) · *markets*
+- [Fed independence? Here’s why you should worry. With Peter Conti-Brown](be56a308-9a57-449c-b58c-42ffe1699bd9.md) · *ft*
+- [No trust in your business? There’s an officer for that](3b091ea5-ffe8-4f70-9033-4a0106cc298c.md) · *technology*
 - [William Boyd: ‘Novelists are like spies’](6517094d-1c17-4261-b15a-63b9bb827e40.md) · *ft*
 - [Will AI kill the pop star?](d4d5a9f7-645f-458a-ac53-baa5f5f09949.md) · *technology*
 - [How Lotus’s drive to become a ‘British Porsche’ went wrong](9ef25ba8-19f3-4f52-9096-bc055bef7ee2.md) · *ft*
 - [Danny Clarke: ‘I’m your archetypal tree hugger; they give you energy’](073337d1-6c70-49dd-9cdc-e9a903546c50.md) · *ft*
+- [Can Belarus move out of Russia’s shadow?](32ae53ac-b4ee-484d-bec8-c6d303547456.md) · *ft*
 - [The secrets of Sissinghurst’s garden](29edbc67-0886-4ac2-8fbf-6fe2a28fd796.md) · *ft*
+- [Sharp rise in UK pension lump sum withdrawals over tax concerns](f9f91861-f93f-49bf-b64c-94339517d2c7.md) · *ft*
+- [Inside the battle to protect time](7e04ee01-ba6a-4880-b7e1-c0d695b156b8.md) · *technology*
 - [The threats to the Fed are a call to action for the ECB](e8735037-72f3-4df2-8e0b-711c3f9d554e.md) · *markets*
+- [Norway is increasingly disadvantaged outside EU, foreign minister says](6c89cce5-ad21-4dee-8a3f-1d9a424f4341.md) · *ft*
 - [Reality check looms for Reform UK’s Doge experiment](fd85e02c-ef19-4fac-9252-ddddcfe26df5.md) · *ft*
 - [I can take or leave central bank independence, frankly](a667a2a6-b43d-4598-bf76-9def85d4fce9.md) · *ft*
 - [European start-up valuations boom on investor frenzy](5cd37cea-87e7-4648-b85b-f77091dd4558.md) · *technology*
@@ -47,15 +60,20 @@
 - [The end of the gatekeepers](9251504e-c60e-4142-b1fb-c86b96275814.md) · *technology*
 - [Stablecoin group Tether holds talks to invest in gold miners](135fb3dd-2395-4f04-8cc6-7fb0e87cd092.md) · *markets*
 - [Transcript: Bond investors are counting on US tariff revenues](0fc540f1-f613-4479-a5d2-2128716723b4.md) · *ft*
+- [John Malone reflects on his empire](91a5c182-3bd3-473b-8038-2a482e07ce1f.md) · *ft*
 - [Are European countries really going to send troops to Ukraine?](f77279e1-7f76-4e11-ac01-9e2162d2b17c.md) · *ft*
 - [When does it pay to hedge FX?](3967248e-8638-4876-bc4e-8d11b6f918bd.md) · *alphaville*
 - [AI boom, AI bust?](c81df3e5-7d0e-4089-adc0-b3edc5f90eab.md) · *unhedged*
+- [UK retail sales figures revised down for first half of year](1f5181c0-bad1-4004-bc4c-2f2a1f5cfaef.md) · *ft*
+- [Ørsted shareholders back $9bn plan to shore up balance sheet](a2a3e9eb-2b60-406c-b593-4ad4a237427b.md) · *ft*
 - [US’s largest active ETF issuer brings funds to Europe](9523ebbc-bc37-4175-87bc-13590de8bd3d.md) · *equities*
 - [FTAV’s further reading](adf75412-73b7-42a6-81c3-5f427c78ef04.md) · *alphaville*
+- [Firm July wage growth a relief for the Bank of Japan](55e632b7-c21d-4342-b5a5-67b59cd8504a.md) · *ft*
 - [Transcript: What’s a central bank supposed to do?](a2974472-fd14-4e52-8b56-abe69374294c.md) · *ft*
 - [Defections won’t fix Reform’s big weakness](78aecb2f-1529-418f-864c-7561f30a5dae.md) · *ft*
 - [Camille Cottin on comedy, the red carpet and Call My Agent! the movie](2a3cfae7-a6b0-49f2-a3e1-ba8329432edb.md) · *ft*
 - [Oyster heaven in Cap Ferret](4be4b9b1-ae9e-418d-bf70-b698ed7e232b.md) · *ft*
+- [Politics increases the chances of significant US rate cuts](7a74a3f5-115b-4431-bd0c-d574fdf198b6.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](06869f97-fa4f-406d-87a4-91040a04a8c0.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](06ede38a-ad8a-44fe-910e-ad6b69adfd8e.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](0fbb336e-06b5-4ce7-a2ad-36f72a23309a.md) · *ft*
@@ -67,40 +85,60 @@
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](25897d7b-2032-4b13-a8af-24499e9357be.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](279b5673-7ed8-4b05-9076-27280264eb46.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](2adfd40d-a46f-402c-af9f-bc6ada2b4343.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](319d9e4d-2199-488c-b072-d3d386b8abbb.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](357ca615-19d1-40ac-8aa5-0ae081c365c7.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](38f2004e-4711-4171-84ee-7e225615b49d.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](418f3b59-5075-474b-979b-3e67c2e8413f.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](41d3a1a8-fee2-4e13-9ab1-836d80bd0619.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](452fbcf5-b967-4fce-a7e0-dc9090b9e936.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](45e8e34e-c9ff-4c18-9e09-24f7b386e921.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](485c8159-bacc-4860-b2ef-df4b75edb548.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](4e498751-e7be-4147-82a4-81b768824ff3.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](542e97bb-6334-4d04-8966-eddec0674531.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](5bab0105-8410-44ae-b006-5bc1b6ef1335.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](60e34289-05d1-4c0d-8be3-b0cc6d9ae31d.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](68159ada-fe5f-4d68-a728-41bafda9e76b.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](681e2b95-1e6a-43f7-bbf4-ed51fe56e699.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](6d7d589b-540a-4b63-a591-1f763bb349aa.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](73228064-6723-4909-b250-8bdac0d379ac.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](78de9385-7d04-4c09-8a7f-92ee5eeff14d.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](7ceb9f12-8065-44b4-b4a3-2e77dfbc59e4.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](7d985f7c-b5e5-45d1-a0c0-5c86e57026d4.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](7e32fde3-4596-4034-84d8-7a3e2733a6b3.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](829dfb7e-0572-42c2-9d32-a30404ac9455.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](8a641580-ff39-4789-95e5-b326b8ea0104.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](959d2f67-429e-436a-be7c-57865ffcc2aa.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](9af9f4fe-408b-4ccc-92a5-3dec95039fdc.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](9e8e071d-6e9b-47fe-8342-d669e6f458fe.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](9eb7470d-0c6a-4f3e-b487-842c1167bba3.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](aaaeaaff-da63-4b89-91ed-b30d92cb7e93.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](acce2f9f-d58b-4133-ab38-71319e2b5cff.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](ad35ea0c-3c06-4cc6-961f-b32b58974f6e.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](aebedd84-2196-4aef-998f-099890ba6110.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](b8294f72-16e2-4dea-b0fc-7efa7a708fd6.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](b9672f52-2aa2-4015-9a0d-2a45f45955fe.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](ba26f038-b28f-4224-bcb7-75281645b62e.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](be5cc50b-2e4c-436a-96b5-61af4382ad92.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](bf4af420-62a7-4be7-ac1e-8e7c95d38385.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](c0ebd1a6-81c5-411e-a199-67c01106eee4.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](cbd66db0-15ab-4e5e-b397-be015df03cf7.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](cfa5d20b-e97a-46c8-87b8-b3467eae8877.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](d3a0f2db-b0fa-4133-a9b6-e15e528e6689.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](d8f2f474-8bf9-41d6-a42c-14bac4be29dc.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](d983f01c-2ae7-44f0-a1b5-2b49c491bd7c.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](de54c465-8cbb-4d9c-a8f0-ab27068501e3.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](e1b54a62-1e32-4161-b492-d07067e001b7.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](ec9f229c-6fae-458e-ab4e-77cea286c98a.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](f5aeef06-eba7-41c0-8313-6d5260061ebf.md) · *ft*
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](f6cfe833-6fe7-4c3d-9d69-2ec8571cb8ca.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](f8e8db39-5c93-46cd-880f-ae4ddb856763.md) · *ft*
+- [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](fb99834a-b5a5-47a0-b313-6972db7bf2aa.md) · *ft*
 - [Deconstructed Watch: Caballero by Singer Reimagined](2ab85365-e356-4d4a-bb09-f8820281457f.md) · *ft*
 - [Reform UK plans to overhaul City of London regulation](0c9781db-f01e-438e-b9f3-d959d2043a76.md) · *markets*
 - [Between The Waves — Britain’s post-empire problem with Europe](3722eab5-0e4d-4fb9-aa7a-397607e38580.md) · *ft*
 - [Why Gen X was London’s luckiest property generation](00008e7c-0112-4d70-b181-d6409c7b4403.md) · *ft*
 - [Should I fly the flag?](1588a492-cbc3-465d-8009-1d33569d381e.md) · *ft*
+- [How Bamboo Bicycle Club is helping to break the prison cycle](6ebe2eba-b832-4289-9924-2e9f948d5f98.md) · *ft*
 - [Foreign troops in Ukraine would be ‘legitimate targets’ for Russia, Vladimir Putin warns](b41ef3ef-1837-4de2-9e0d-ab6904c1cd50.md) · *ft*
 - [Tesla seeks to award Elon Musk $1tn if carmaker hits formidable targets](9068b01a-35c0-4d05-ad48-c0e4678fe315.md) · *ft*
 - [Rayner, Reeves and Reform](040f914c-24f9-4f2f-9996-cf92d05ef144.md) · *ft*
@@ -109,7 +147,9 @@
 - [Ferment by Tim Spector — a case for eating more friendly bacteria](25aa592b-e9b1-4851-8638-951655d8d9ef.md) · *ft*
 - [‘Clickbait for people on toilets’: how The Paper mocks modern journalism](8a9551e3-a0b5-4407-89e5-009b97f8ea76.md) · *ft*
 - [Binary Puzzle Number 74](2479e35b-6542-4dca-abd4-eb67402a5dd7.md) · *ft*
+- [Word Circle Number 74](1997c3c4-714d-4610-b1f6-46b61ec26c8d.md) · *ft*
 - [A $125bn scheme to save the world’s rainforests](ec0c835b-cfb3-4726-8f6d-252644df3a7b.md) · *gillian-tett*
+- [Would you swap your $2mn house for a $2mn motorhome?](a6faf85d-e6b9-4000-b2cd-99146269d199.md) · *ft*
 - [London Stock Exchange Group forced to open roof space to rivals](d3a80b23-374a-400f-a9c6-8e23fdc9b021.md) · *markets*
 - [Ryanair accused of ‘extortion’ in spat over Spanish airport charges](8082a398-e493-474e-8454-741a300d0aa6.md) · *ft*
 - [Computer scientist Geoffrey Hinton: ‘AI will make a few people much richer and most people poorer’](31feb335-4945-475e-baaa-3b880d9cf8ce.md) · *technology*
@@ -118,6 +158,7 @@
 - [FT Weekend Quiz: Belladonna, Nineteen Eighty-Four and Harrods](b666177d-231e-46ee-b8ea-3530bca466bd.md) · *ft*
 - [Mini Crossword Number 74](d0ab1323-b51e-4478-94a9-9710cb3c4a84.md) · *ft*
 - [FT Weekend Quiz solutions](9849941f-e768-49c1-8a38-b4b968533527.md) · *ft*
+- [FT Weekend Magazine Crossword Number 758](16a6997b-eafc-4115-944e-467db7a266de.md) · *ft*
 - [Keir Starmer’s problems multiply after deputy’s downfall](190b1e41-26ae-4925-a623-244f8824a1e6.md) · *ft*
 - [US adds just 22,000 jobs in August as labour market sputters](1589d588-bf7c-4254-80a5-f3f8b577667a.md) · *ft*
 - [American capitalism: inspired by China?](db610f93-d48d-4c49-a394-68aeee0500a6.md) · *gillian-tett*
@@ -129,13 +170,18 @@
 - [Nigel Farage says Reform UK ‘must be ready’ for power in 2027](74295655-02b7-48b0-802d-f4b2195346fd.md) · *ft*
 - [A China-Russia sweetheart gas deal could upset US energy exporters](a974a056-274a-4606-9de1-be18519fb5de.md) · *lex*
 - [BBVA takes €15bn bid to Sabadell shareholders despite government opposition](186f9a63-dea3-4fdb-a512-1746bbeddcca.md) · *ft*
+- [Donald Trump threatens retaliatory tariffs after EU hits Google with €2.95bn fine](8f8bcd37-2e39-42ac-9d6d-9a1b66a5f9f4.md) · *markets* (technology)
 - [Putsches and puppets](1d0f12a7-abe7-4b67-b3c3-d4424ba0d024.md) · *ft*
 - [NFL’s financial drama will happen mostly off-field this season](785a5eec-b4a9-41ba-b72f-51c34f2cc3c6.md) · *lex*
 - [How deep is the UK’s fiscal hole?](b7b2120d-31b0-4912-b688-fd400150e0a5.md) · *alphaville*
 - [Don’t make federal architecture beautiful again](2978c07e-63d3-400e-9908-d5967f0b2e15.md) · *ft*
 - [Constable country is as precious as his paintings](ba62be4d-3498-41cd-bd7f-68372e356121.md) · *ft*
+- [Bitcoin ATMs reprise a painful history in finance](23f12c54-f800-4a06-810e-65bacd4bc4c9.md) · *markets*
+- [Directors’ Deals: Barclays’ executive makes well-timed share sale](8f6ca474-f053-4e99-af64-ee99fa962424.md) · *ft*
 - [Stockpickers: Oxford Nanopore, Uniphar, Bakkavor](09ae0e32-a910-4588-bca5-b44f3d19bd49.md) · *technology*
+- [Lululemon tumbles as tariffs and weak US consumer weigh on outlook](537cff6f-8c52-4e2a-881e-42deb1d27dd4.md) · *ft*
 - [The Starmer government’s moment of jeopardy](b6309c59-74ce-4c9f-a3ce-25f13544244b.md) · *ft-view*
+- [Deaf Republic review — an urgent and moving drama about resistance and empathy](3b58624b-3e90-4389-b626-4dc35bdda231.md) · *ft*
 - [Elon Musk’s $1tn bonus is literally monopoly money](897e427f-4216-49fd-bb6a-6319dd6df5a3.md) · *lex*
 - [Starmer launches sweeping cabinet reshuffle after Rayner resigns in tax scandal](a0caff66-15e0-4f79-a4ad-6e33ccd1d1ad.md) · *ft*
 - [Xi Jinping plots a post-American world](26207277-0a76-4ed4-b34a-8dd27b6c83b4.md) · *ft*
@@ -144,19 +190,24 @@
 - [OpenAI pressed on safety after deaths of ChatGPT users](f4be38b3-2de9-4b81-bc47-24119c2d5aef.md) · *technology*
 - [Mark Carney launches ‘Buy Canada’ push in response to Trump tariffs](10a28210-b8c8-467b-8f3c-c9c6c33956ae.md) · *ft*
 - [Donald Trump to direct Japan’s $550bn investment in US after deal with Tokyo](ba944ada-608d-4265-abef-48939dd56197.md) · *ft*
+- [Middle East’s Amazon rival Noon plans public offering within two years](ba40ea2f-e92c-4fc0-b060-2b0d30454c65.md) · *technology*
 - [PredictIt wins US licence to expand betting offerings](81421bbd-d25a-4012-9330-a6e2fd945f1a.md) · *markets*
 - [Tylenol maker’s shares sink on Robert Kennedy report linking painkiller to autism](48afc164-37dd-4e7a-bb72-3659a8c16445.md) · *ft*
+- [Early Revolut backer Balderton partially cashes out to cement profit](fe6f985b-15b7-48cb-a05d-d5b613d75474.md) · *markets* (technology)
 - [AI start-up Anthropic settles landmark copyright suit for $1.5bn](96b59d8c-3625-4c2c-a6d6-435cff0392bf.md) · *technology*
 - [Mitchell and Webb Are Not Helping TV review — a laugh-out-loud return for the comedy duo](e921028e-72b4-43e2-a30d-c2c589c37ba6.md) · *ft*
 - [Can we keep trusting US economic data?](e974775d-b9d9-47a4-ad91-ffb1f58fc04f.md) · *ft*
 - [Transcript: Rayner, Reeves and Reform](a8a49c10-0318-46be-9f1e-ccb174b06298.md) · *ft*
 - [Donald Trump issues order to penalise countries that detain American citizens](11fca04e-cada-41aa-a9f3-ab448efbb3d8.md) · *ft*
 - [FT Crossword: Polymath number 1,351](3eaf5067-ab1b-468f-b3cb-43b8548cd0d4.md) · *ft*
+- [FT Crossword: Number 18,154](7498d657-c2aa-4f84-bb43-a87ab71ba6e2.md) · *ft*
+- [Letter: Poles apart](a6aaeae0-8c3c-424c-9872-47f94281c5a6.md) · *ft*
 - [Letter: Recalling the inventor of the junk playground](b7d0391f-d475-4272-8d52-6642709f3556.md) · *ft*
 - [Letter: What next? Flip-flops in the boardroom?](226b0abe-07da-4445-8725-7078012c7eed.md) · *ft*
 - [Letter: Stories of Indian culture the grandparents pass down](ba2f7e70-0e50-409c-86e0-c0a80266be1c.md) · *ft*
 - [Letter: Kyukyodo, a Tokyo retailer with a passion for paper](872aa9dd-1cf4-4b9d-a75c-3d2e848ec08a.md) · *ft*
 - [Letter: The trend driving the Musk-Altman brain wars](d3463f5e-2bc1-4d88-a209-d9e3d174115e.md) · *ft*
 - [Letter: Ireland and Britain and the fraught shared history](86e20449-98e3-4692-b66c-a227ffa3254f.md) · *ft*
+- [Letter: Why Bond prepped his vodka Martini with pepper](218cf084-36ab-4a2f-94e4-ba0dbb8f9408.md) · *ft*
 - [Letter: Stilettos, like boned corsetry, should have no place in the closet](5477e8b5-184c-4987-9d06-cf8026af1526.md) · *ft*
 - [Guyana’s president claims second term amid country’s oil boom](5b2f8926-ff2d-4dad-a2ee-4c76230ffda7.md) · *ft*

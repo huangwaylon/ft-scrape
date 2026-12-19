@@ -1,67 +1,97 @@
 # 2025-09-03
 
-103 articles · [September 2025](../README.md)
+148 articles · [September 2025](../README.md)
 
+- [UK borrowing costs hit 27 year high](1b1fa945-41ea-4e0b-8bda-6f7beb80e693.md) · *ft*
 - [US court reinstates antitrust commissioner Donald Trump tried to fire](4f10fb25-ca61-469f-a1a0-f0b0e01bb525.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](1868a1fb-3898-4215-9d50-8a6d1056a381.md) · *ft*
+- [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](3bbd6779-55c7-4293-b0a8-a2abc21a2c5d.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](3f74fd51-46e3-445e-a0d5-26c0d9af414f.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](45aed512-604d-4a2f-a398-c0fc66b553ff.md) · *ft*
+- [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](4f193ebd-b287-4812-9e43-0b38de74df6a.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](578dc603-56e6-4a32-ad37-a3c054e41f79.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](6c2e5b01-4b34-4d71-9bd0-6a2cbf90c34e.md) · *ft*
+- [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](70c50468-78c0-41c4-9168-98931aa39a03.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](78790c6e-f48d-4b37-bdb7-8f99f7d663eb.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](ba74aa46-c7a9-4103-8b45-141080a806f8.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](c3256b1f-01ee-477c-b040-e3bdf818f795.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](c67b8200-d6d4-43a4-9660-3761e5b0c46e.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](d7a313ea-768e-4105-9973-f813712ed32f.md) · *ft*
+- [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](f648be68-2d9d-4755-ac90-bbcfba3348ba.md) · *ft*
 - [Bond woes spill over into equities](27088bad-535c-4cad-ae03-e695f35a9239.md) · *markets*
 - [AI Music: The Infinite Jukebox](5c17a026-f8cf-4131-8ecc-091cac43bef2.md) · *technology*
+- [Chevron prepares to take on ExxonMobil](abbf2b7d-f9fb-4947-9aff-dc4937e02ed2.md) · *markets*
 - [Airbus and Boeing delays drive fears of air cargo capacity crunch](3a6b833e-bcc2-4612-a277-99013df292ae.md) · *ft*
+- [New MPs are shocked by the sclerotic state](91a8b22d-6cf7-42a1-b7d7-13d998e6fc84.md) · *ft*
 - [Charles Spencer: family charters can help clans preserve their wealth across generations](e3e25299-8d05-41da-83e0-5e92bff18254.md) · *ft*
 - [US banks could hide troubled loans under new reporting rules](8ee34ef9-bc80-4d09-aafc-cf29bff58595.md) · *markets*
+- [Vitol: the secretive trading giant minting fortunes for its employees](e18f477a-926d-4dd7-9042-aa3466c91ec1.md) · *markets*
+- [Philippe Starck’s latest hotel fantasy? A gothic mansion in the sky](87d882d5-cfdb-4122-b07d-4d03651c8f6d.md) · *ft*
 - [Why memory chips are the new frontier of the AI revolution](f3ee292b-ba56-4e9f-944a-da26d5706583.md) · *technology*
+- [Adwoa Aboah, Inc: the business of being a modern It girl](f0fa6261-6bc6-418b-bba6-6badacd3156d.md) · *ft*
+- [A field guide to flirting in Miami](288d3942-7de8-4986-82bd-b5627270ed2f.md) · *ft*
 - [Why the world fell out of love with luxury](754d7831-cdde-4be3-8b85-91354bceefea.md) · *ft*
+- [Recipe: The cult New York salad that will make you love celery](fc067a8f-0c47-4584-8a73-97fb52f3407c.md) · *ft*
+- [Brazil opens probe into Anglo American’s $500mn nickel sale](c1822184-a204-4b76-a9aa-244ea83cfec8.md) · *markets*
 - [India tackles three-tier popcorn tax as Trump tariffs spur reform](a0620606-8fdd-46d5-8f6d-704a253ece48.md) · *ft*
 - [The UN’s next secretary-general could prevent great power war](426fbf1d-e24e-4f0a-bf30-ea66b035397e.md) · *ft*
 - [Why AI labs struggle to stop chatbots talking to teenagers about suicide](36beb3fd-f678-4c28-b962-56ea9f222dc5.md) · *technology*
 - [London’s bullion market to trial digital gold](7d15b6b6-0a55-4b94-bb6e-de3b325c3b42.md) · *markets*
 - [The hard data signals the Fed should not cut rates](9451e549-c716-4a78-ad1f-b1a41b7260a3.md) · *ft*
 - [Nickel in a pickle that White House will struggle to reverse](00c27e96-f82b-4109-a7c9-3c7cb41f41b7.md) · *lex*
+- [Supercharged branded residences for the wealthy and lonely](ea32d1dd-bf31-4891-a785-d48a2927ccc6.md) · *ft*
 - [BMW to unveil ‘superbrain’ EVs to challenge Chinese rivals](42250738-f246-4a31-94b4-fd6a894f99ae.md) · *technology*
+- [Cut spending to fix UK public finances, investors urge Rachel Reeves](9901c0c7-8c4e-43ce-b0c4-5372e2e10f49.md) · *markets*
 - [Fidelity launches Europe’s first active ETF that conceals trading positions](0e981967-f19c-429f-b725-d021359f045f.md) · *equities*
 - [French finance minister urges compromise on 2026 budget](612db151-d984-4da8-aafa-1870923a12b1.md) · *ft*
+- [Norway says pump it up on oil and gas for now](5ea19132-197f-4ca5-8274-d693ce1979a6.md) · *markets*
 - [Aon to sell wealth unit back to Madison Dearborn after a year](7b7e5882-6ee5-416d-a75b-96f555afb374.md) · *markets*
+- [Sword of the Sea and the secrets of mastering movement in video games](447dbf41-5746-4177-86de-9ca7b98299f6.md) · *ft*
 - [Transcript: Bond woes spill over into equities](0205792f-b9d4-4c1a-aead-d9467cb36b3e.md) · *ft*
 - [Unwinding a decade of bad M&A](63fc2199-d1ac-4cbb-bf66-026dfc51f116.md) · *markets*
 - [Transcript: Chevron prepares to take on ExxonMobil](fdd00c6f-724d-4cda-8d8a-e81e5306100d.md) · *ft*
 - [Global bonds rally after poor US economic data](12877ec4-daa6-4cd5-af29-494fd12554bf.md) · *equities*
+- [Letter: Torsten Bell and the queasy small-business owner](99d318f8-a028-496f-b5af-7d41384d2c5f.md) · *ft*
 - [FTAV’s further reading](abc57e05-df86-4cfd-b7e4-64418c782f73.md) · *alphaville*
 - [Why has the EU only implemented a fraction of Draghi’s economic plan?](d030fce6-758e-4750-b013-69908a11e6f8.md) · *technology*
+- [Letter: It takes just four buckets to galvanise the public mood](508d1b9b-47b4-4365-8ac1-330a32a33922.md) · *ft*
 - [Letter: A diagnosis of Serbia’s authoritarian regime](7b76b745-921e-4ff7-92c0-39a97441891c.md) · *ft*
 - [Gold and the US mess](f1a72fa9-103e-4c54-8b57-e806e3432c16.md) · *unhedged*
 - [Letter: Entertaining footnote in the IPPR Budget report](595ad01e-2281-4464-a888-d483008eea4b.md) · *ft*
 - [Transcript: OK, Doomer](a9129c68-9e1e-46e9-b7ec-caff88872c82.md) · *ft*
+- [Letter: Does the EU have a lost in translation problem?](5e717e5a-6b19-42ca-8045-5246d60a9aaa.md) · *ft*
 - [Letter: We need candour at the Fed, not lawyering up](0f94302d-674a-4c2d-864f-00ab65b51955.md) · *ft*
+- [Letter: Africa must roll out gas canister use for clean cooking](1ca61cdc-4d64-4d6a-8f89-e2920e1e6d04.md) · *ft*
 - [Transcript: AI Music — The Infinite Jukebox](e60a8b52-9ed5-4dd6-b1ce-9936ba4168a3.md) · *ft*
 - [Greens could hobble Labour](5d5b7af2-b230-40ab-ac44-f6b71174f729.md) · *ft*
+- [Rachel Reeves opts for late Budget](4332edf3-1330-49b7-b185-e3c316185ac9.md) · *ft*
 - [Elliott’s pounce on PepsiCo passes the activist taste test](52c45941-87da-4f16-bec4-ae2d532b527d.md) · *lex*
 - [UK services growth for August hits fastest pace in over a year](d7f3d8aa-4cc8-4ecd-a6f2-a78944e13f53.md) · *ft*
 - [Get in line for the best Vietnamese in New York](184d4204-1301-4f50-9d71-fa28867cd3ae.md) · *ft*
 - [Lasers, hypersonic missiles and the ‘nuclear triad’: China flexes its military muscle](ac2f48f2-6faa-4ecd-af58-bc2665fbe427.md) · *technology*
 - [Reform UK accused of ‘hypocrisy’ ahead of address to US Congress](9887ecd2-9a3a-4704-bb9d-6f3c2e953f94.md) · *ft*
 - [UK deputy prime minister Angela Rayner admits underpaying tax](064f5d1f-9e38-4789-b49b-dc87d4ae06a5.md) · *ft*
+- [Top pension fund pulls €14bn from BlackRock in sustainability pivot](e8ec2bf4-18e6-49a8-925b-82fb5214b4d8.md) · *markets*
 - [From Ian McEwan to RF Kuang — four of the best new audio books](582f588f-02b3-4028-8613-e0ab3fc368e4.md) · *ft*
 - [The Inheritance tries — and fails — to become heir to The Traitors](9be2704f-5dee-4de7-a4b6-2a55eee73557.md) · *ft*
 - [How Russia is jamming GPS around Europe](44cb37b6-2d82-402f-8c96-98b951f464af.md) · *ft*
 - [Talk of a global carbon pricing scheme grows louder ahead of COP30](21b8689f-a1f1-4e89-83c3-841f6d6bc6a1.md) · *ft*
 - [Topshop returns to British high street through John Lewis tie-up](b2814691-93e1-45f9-ac93-fc45884a84c3.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](1572b1f4-6859-4587-8386-4b871ede5ea6.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](16fcb01f-c1ea-4f42-b849-c042cb244d2c.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](1768b4ae-8db2-49e6-a9cb-22071a76dd0c.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](17a65c85-f19d-45b7-96cb-0440c31988a7.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](1a83f5f5-bbd1-43a7-b182-f30ba40fb496.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](22b0d104-abcb-4d3b-a54f-6410891dab72.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](26b69b74-a4bc-4ccb-aff8-2ae63f30e53e.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](296916e5-bec8-4bb3-9326-218bb2406146.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](3ea00ec1-b460-458d-a742-7a4465a69baf.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](47955997-bc22-409f-8274-ae39e6dd228c.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](4987cf68-296f-4cf6-b6d4-d6028e4c8d57.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](5ef76f60-c92c-465a-b51a-a67b48c28141.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](83828096-fdc6-4f56-830e-0865c08b7f4c.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](91651f84-c307-448b-a744-150689a5bd42.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](91693723-0498-4e53-859b-84c045a4ed2c.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](93a5de3b-43ba-41cc-9b7c-8bb03e6134d0.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](aa726689-60c8-447a-bfee-3614798305ff.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](af04245d-b19e-4bf2-9657-cf8b2aaf792f.md) · *ft*
@@ -71,18 +101,24 @@
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](d1697451-5d1e-4b0e-add7-d7ee49aafb47.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](d2ee270a-255d-434a-9423-6b3446f4e0bb.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](d376bbf7-4d59-4f5a-85e4-cdc68f97e7ed.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](de445d40-30ff-480f-94e9-50cb50180c62.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](df4882b0-91a1-4735-81c0-622c4f087334.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](e256d963-fac9-4baa-b14c-5d96d3ba74c4.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](e8360411-0252-4875-8990-42279664d8a9.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](f5cd6281-0ba0-42d6-88b6-be475657a61a.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](fc8608ea-d2b6-4e6c-91e8-05047ccac7ff.md) · *ft*
+- [The historical necessity of Starmer’s failure](48e42428-4a57-4be4-8ca6-d32d01d7c39b.md) · *ft*
 - [EU offers safeguards to ease farmers’ fears over Mercosur trade deal](91ed4920-d4e5-4fd5-9525-8d989340f319.md) · *ft*
 - [Q&A: Books to explain the news and help you escape it — you asked, we answered](aa3b503d-2eb4-4190-a275-66f8bf9a3150.md) · *ft*
 - [Jane Street challenges Indian regulator’s market manipulation claims](3c1042fa-1ba6-4ec4-8119-ba64a6c59248.md) · *ft*
 - [Denials and defiance: Nestlé chief’s exit over relationship prompts investor unrest](4c61d6d3-b5cc-4698-b85e-2e1e5b974874.md) · *ft*
 - [Todd Boehly-backed insurance exchange sheds value after revealing links to key client](12acf686-baf7-4e5d-882f-e4a906cf5376.md) · *ft*
+- [Israeli annexation of the West Bank would be ‘red line’ for UAE](915595af-5564-4a45-ae69-9be265d04035.md) · *ft*
 - [If one bankruptcy is a misfortune, two looks like carelessness](46dcb784-6e18-4cbd-910f-2704dd80758b.md) · *lex*
 - [Trump’s resource nationalism is the worst of all worlds](6ff94e8a-7918-4d0f-b0cc-bae8605ffb7b.md) · *markets*
 - [Novartis strikes deal worth up to $5.2bn for Chinese cardio drug rights](d57325e4-5bc1-447c-a981-80820e17628a.md) · *ft*
 - [Carbon capture set to be less useful in tackling climate change, scientists warn](7ace8a5a-7af3-4160-8e2a-ad028e846e11.md) · *ft*
+- [Apollo considered M&G as takeover target](a84eaae4-0329-4dc3-b0ad-53e44dc229c4.md) · *markets*
 - [From outcast to ally: Kim Jong Un takes his place beside Xi Jinping and Vladimir Putin](e3fbfe5f-c55a-4e99-a524-b12da62925d9.md) · *ft*
 - [New podcast series: Will artificial intelligence ruin music?](ea7159d5-c9ca-4eb1-8ee9-9f41b8eb46e4.md) · *technology*
 - [BoE’s Andrew Bailey warns of ‘serious situation’ at Fed following Trump attacks](f361a8e5-8f23-4f37-870e-4265ea47c901.md) · *ft*
@@ -95,13 +131,22 @@
 - [ConocoPhillips to cut up to quarter of staff as oil prices slide](0ec58509-33d8-4456-812c-1cc2bc774bf6.md) · *markets*
 - [Tennis needs to call time on late-night finishes](ede8744f-18f5-4ee2-9df8-d07965da0402.md) · *ft*
 - [Intern wanted. Monthly salary: $35k](c0147526-6e60-41da-abad-491aa48fc13b.md) · *alphaville*
+- [Unilever chief plans management overhaul to tackle ‘pockets of mediocrity’](b929d10b-f399-44b4-9b9c-1879e58bb93e.md) · *ft*
 - [China’s new world order](3d0aad05-402f-403b-aa8c-4935186b47e6.md) · *ft-view*
+- [Vladimir Putin tells Xi Jinping organ transplants could offer immortality](eea056a5-7dba-4fca-96c4-55dbf05359d9.md) · *ft*
+- [European parliamentarians attack EU-US trade deal and demand changes](7409da79-9365-44a4-85b3-e082e323ebd5.md) · *ft*
+- [Advisory firm executive wins sexual harassment claim about 83-year-old superior](a1e74778-4277-4613-be8b-a5751a4d5cd2.md) · *ft*
 - [AI ‘robot ballet’ promises to choreograph production line gains](31d959cf-a037-4330-8ea9-8d064c9ac613.md) · *technology*
 - [Nigel Farage likens UK to North Korea in US congressional testimony](be53778e-3dcd-4853-b668-dec17a265697.md) · *ft*
+- [Google dodges a bullet](38595014-2b9d-431b-96de-7ed93d6fdb13.md) · *markets* (technology)
+- [Angela Rayner fights for political survival after property tax admission](c67f9ec0-51f8-44d8-9075-0bfe13e49cb5.md) · *ft*
 - [Donald Trump’s Fed nominee to pledge ‘independence’ as he seeks Senate confirmation](4824d298-fda1-4ca3-b93d-67f953d5fb90.md) · *ft*
+- [Donald Trump to call Vladimir Putin in ‘next few days’ as Ukraine peace efforts stall](b8c8cdea-3e28-4ed9-ac95-396af0ba3f4f.md) · *ft*
 - [September Beige Book notes rising downside risks to labour market](59a138ca-51ef-4e93-a6bd-bb38a3784446.md) · *ft*
 - [At least 16 killed after Lisbon streetcar derailed](f8a7c6cf-3b74-415c-bee1-6caae0e78e9a.md) · *ft*
+- [US ‘very troubled’ by Norway fund’s Caterpillar divestment over Israel](1dc96d96-6434-4d07-a40a-ea50ad09986a.md) · *ft*
 - [FirstFT: US bond market banks on Trump tariffs](087bb4e0-e74b-4dee-8eb4-b1a0d1f4b4ae.md) · *ft*
 - [Eric Trump-backed crypto venture surges in market debut](9b442428-b2cc-44da-9f52-aa73babc6228.md) · *markets*
+- [American Eagle shares soar after Sydney Sweeney campaign boosts sales](7fa32d35-fc42-48c2-92c1-1a89e57509c6.md) · *ft*
 - [FT Crossword: Number 18,152](158d026f-24f6-499a-a35c-069b200b5f1e.md) · *ft*
 - [‘We’re not done’: US vows to pursue Google break-up after setback](bc549a75-4d76-4775-9ccb-13b0de452179.md) · *markets* (technology)

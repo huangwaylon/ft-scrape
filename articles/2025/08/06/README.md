@@ -1,6 +1,6 @@
 # 2025-08-06
 
-102 articles · [August 2025](../README.md)
+105 articles · [August 2025](../README.md)
 
 - [China hits roadblock in drive for ‘national champions’ in chip industry](579fbffe-9add-466a-8d72-31d12151c040.md) · *technology*
 - [Disney to sell 10% stake in ESPN to National Football League](75cb092b-dcfe-4652-a458-65abb94e9c94.md) · *technology*
@@ -64,9 +64,12 @@
 - [Six cool gadgets for when it’s cooking hot](66c4d682-639c-4360-8578-ac8c285cc7e1.md) · *ft*
 - [A locals’ guide to Los Angeles: essential advice for unlocking the city](5a9ddd74-5dae-4a0b-a248-618e5eb68c6a.md) · *ft*
 - [Carlyle bolstered by private credit and secondaries trends](5b7522be-be18-4473-bbc7-9fd7848229b4.md) · *markets*
+- [Siemens Energy orders hit record on ‘enormous’ data centre demand](f6c20f7a-c9f7-439d-aab7-6c97d049d229.md) · *technology*
 - [Disney profits eclipse forecast despite consumer slowdown worries](3bf0065a-322b-4771-a834-ac3d7f489f65.md) · *technology*
 - [Uber plans $20bn share buyback](66434380-8a79-41e0-9f3e-8485d9241345.md) · *technology*
+- [Rating the rating agencies in Africa](4bc5a0b1-3bcd-446a-aed3-63605be3683f.md) · *markets*
 - [Men in Love — a new Trainspotting sequel from Irvine Welsh](a77d1098-a93d-44b2-a0e2-a67d98aea267.md) · *ft*
+- [Brookfield steps up bet on AI mania](b5381dac-15dd-46d5-a560-0f62386a961e.md) · *markets* (technology)
 - [McDonald’s says poorer customers are eating less of its food](e81f6e50-8865-4d6b-aa82-a0dbbd2eac21.md) · *ft*
 - [The high summer of Donald Trump](59ad2509-1007-4fc5-8981-c0f352167099.md) · *ft*
 - [New Polish President Karol Nawrocki challenges PM Donald Tusk](4862a3e3-55ef-40f3-86cd-ea9df7e202e0.md) · *ft*

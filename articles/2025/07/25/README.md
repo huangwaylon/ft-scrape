@@ -1,6 +1,6 @@
 # 2025-07-25
 
-117 articles · [July 2025](../README.md)
+119 articles · [July 2025](../README.md)
 
 - [Correction: Waymo’s launch](cd4af05b-73d2-477b-bf6b-4efd77814d68.md) · *ft*
 - [Correction: Rupert Murdoch](a5a472fd-0917-4281-8bf5-12df3718eb0d.md) · *ft*
@@ -53,12 +53,14 @@
 - [My latest nice problem is Japan](8e60015d-e921-4e57-b0ce-038953932e2d.md) · *equities*
 - [Where can a love cheat safely take their fling?](88f20d18-691a-4cd2-8e70-b6c48865599e.md) · *ft*
 - [Walking the secret staircases of Los Angeles](943e766b-4d15-44a4-af20-2ecb1c10be83.md) · *ft*
+- [Anna Shoji is bringing the joy of Japanese veg to Paris’s finest kitchens](247a6139-b6f9-45bc-9435-af026461d624.md) · *ft*
 - [Russia’s central bank speeds up rate cuts as war economy cools](c358c5c9-e384-48d0-a5c6-f9d1945f86e0.md) · *ft*
 - [Volodymyr Zelenskyy asks Europe to help boost wages of Ukrainian troops](54837721-7fa0-434a-9438-91ea0a2277f5.md) · *ft*
 - [Word Circle Number 68](e0e21808-ac3f-4fbd-8ef2-d192cc2d50b5.md) · *ft*
 - [Binary Puzzle Number 68](4a2f123a-f6a6-47fe-95f3-0014c42a5ec0.md) · *ft*
 - [Death and the Gardener by Georgi Gospodinov — an elegy to a father](26a09d8f-783f-4ab6-9369-e11ce5eeb77c.md) · *ft*
 - [Can central banks make financiers pay attention to climate risk?](efd0cd95-5d5c-4f43-b152-b3c44653d193.md) · *markets*
+- [Meta to pull political ads in EU in response to new disinformation rules](c05bcb1d-f032-46cc-8f6c-c1f29ee0e465.md) · *markets* (technology)
 - [Why houses bought during the Covid pandemic are returning to market](7c3fea66-6525-4a65-84f0-cb6c4249154e.md) · *ft*
 - [Charge higher-income patients for NHS to offset UK’s spending squeeze, says IMF](26c46144-254f-4e53-9068-aa381a22edf9.md) · *ft*
 - [Fashion designer Brunello Cucinelli: ‘It’s not easy for anyone to let go of power’](b9c181c6-f324-403e-a4c4-d14d263b868f.md) · *ft*

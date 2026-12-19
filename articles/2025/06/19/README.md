@@ -1,6 +1,6 @@
 # 2025-06-19
 
-101 articles · [June 2025](../README.md)
+103 articles · [June 2025](../README.md)
 
 - [Letter: Will Israel’s ‘secret’ facility be next in the spotlight?](5505a134-878f-4bd8-a6b7-6b3c836b57df.md) · *ft*
 - [Letter: Venture capital, the missing piece for start-ups](80b37e6b-0f66-4dd6-85ad-caf370565400.md) · *ft*
@@ -31,9 +31,11 @@
 - [Why Big Tech cannot agree on artificial general intelligence](d20e8c22-bc03-4404-ac93-f7886525d8d6.md) · *technology*
 - [America’s first golden share](15e191d2-8d73-4147-926a-4dff8b657f71.md) · *ft*
 - [Margaret Mitchell: artificial general intelligence is ‘just vibes and snake oil’](7089bff2-25fc-4a25-98bf-8828ab24f48e.md) · *technology*
+- [Gorongosa — how a national park destroyed by civil war is bouncing back](482d6b2c-67ae-4b67-96a2-8d56d3908fda.md) · *ft*
 - [Iran’s exiled royal calls for regime change — but few are listening](fd7bba67-bb2a-410f-ab3e-024267f35c4f.md) · *ft*
 - [‘Fashion is a main character’ — shopping for Carrie Bradshaw in London](abdeb803-3a77-4ce9-be57-293b4d15fbd2.md) · *ft*
 - [Vladimir Putin’s investment forum fails to attract western companies](36b851b0-40fa-4ee1-ae3a-85800b73a616.md) · *ft*
+- [Transcript: Israel goes to war with Iran](25bae5f4-0a78-4f23-be61-9e806e37f1ca.md) · *ft*
 - [Why the EU’s migration dilemma is pushing the bloc further right](a5ed40d2-cf7b-4e00-a738-0452030ffe87.md) · *ft*
 - [Air India chair says crashed plane and engines had ‘clean history’](d548ef96-12bb-492c-8b31-639af9741475.md) · *ft*
 - [At a mad moment, a dull Fed is good](b2157c54-af18-4687-9b37-6744b678a902.md) · *unhedged*

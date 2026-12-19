@@ -1,33 +1,75 @@
 # 2025-11-05
 
-29 articles · [November 2025](../README.md)
+71 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,205](21c1123d-5854-42d5-9c54-21b38743832b.md) · *ft*
 - [AI to power new fight against scam callers](f73a2966-f3a3-4b69-ae9f-1000a4b269ce.md) · *technology*
+- [Letter: Plea for intervention in British Library pay dispute](c76d9177-b449-49e0-a712-ed5a937c8604.md) · *ft*
+- [Letter: Coastal communities must be part of the conversation](a78d1354-fb15-4a2c-9f75-00c356a0c779.md) · *ft*
+- [Letter: Bessent draws the wrong lesson from Clinton era](46063e33-61cd-42a2-9540-c5f604fa3eca.md) · *ft*
 - [US and European stocks recover after tech-driven sell-off](09c64d3f-3cc5-4138-9310-e85acca0a7ce.md) · *equities*
+- [Letter: EU due diligence law breaches norms of extraterritoriality](2b4c1c0e-b622-40e3-afec-b1084664caa9.md) · *ft*
+- [Narendra Modi’s BJP heads into tough election in India’s poorest state](b9d50c95-6faa-4191-9b0e-313d521c4c1c.md) · *ft*
 - [AI bubble worries spread to Asia](7032fde9-8ba6-4694-8b03-64e3704bb756.md) · *technology*
+- [Toxic Legacy, Ep. 3: The Whisper and Scream](b2299e04-b344-4813-8cf2-c74bcd4fbb16.md) · *ft*
 - [The $17bn nuclear start-up without any revenue](d87cb0ac-b599-46b9-8a4d-9a8b55541ab2.md) · *technology*
+- [Trump’s hamstrung hopes for fossil fuels expansion](f1645637-ba89-40dc-bea8-58c605d72547.md) · *markets*
+- [Businesses battle with loss of predictability under Trump 2.0](14251a9b-43b8-41cf-921a-3266dd7af35c.md) · *ft*
+- [Companies rethink investment strategy as US tariffs start to bite](0f3b67ae-e0b4-426e-b5d7-9f0087e6fbf4.md) · *ft*
+- [The downsizers picking Park Avenue over Palm Beach](5ee3235e-d9c8-401d-965f-52b384758b97.md) · *ft*
+- [Japan comes to terms with new US relationship](73c86ecb-3894-4759-bb39-4a32ff7b679b.md) · *ft*
+- [Why the bond market still relies on voice](287f5f16-2224-4bd0-9e6e-d965ca2cee5b.md) · *markets*
+- [Russia adds jet engines to Soviet-era ‘dumb bombs’](b6d493dc-bd36-4140-bff8-c1bcdf992364.md) · *ft*
+- [Can my children who board at a UK school stay with us when we visit?](3e14e896-e0b9-4f1b-85ef-78380244eb54.md) · *ft*
+- [Trump’s ‘retributive diplomacy’ hangs over UN climate summit in Brazil](2f65da29-ee57-41a9-8bce-11c2c5ce3094.md) · *ft*
+- [How to style it on the slopes this season](89b9223b-9959-4f2b-8eeb-d20c783daa74.md) · *ft*
+- [Thomas Piketty: ‘The left has been a victim of its own success’](860fb655-09cd-414f-ad99-997a2fa62226.md) · *ft*
+- [ECB’s digital euro plan hits resistance from banks and EU lawmakers](1654675a-9e8f-4a5e-b174-730ae0c3ab37.md) · *markets*
+- [Carmakers warn UK crackdown on Motability scheme will hit sales](42f50d3c-d45f-44b5-a957-484ab387c45d.md) · *ft*
+- [Iran must ‘seriously improve’ nuclear co-operation, watchdog says](4c2da7cf-cb7f-454c-90dd-9bed0eeb9ff1.md) · *ft*
 - [Deutsche Bank explores hedges for data centre exposure as AI lending booms](c0428010-1373-463e-91e6-8fe7d64a26df.md) · *technology*
+- [Are you wealthy?](95e94888-38e2-4e49-ada0-da5a6ca9bb12.md) · *ft*
+- [Elite bank Coutts increases fees for its least wealthy customers](3801a76b-6f29-4adb-ad80-2571e068f900.md) · *ft*
+- [Covid raises risk of rare heart issue in children more than vaccination](231d6787-a431-44e3-a8e7-bdc246882232.md) · *ft*
 - [Primark spin-off puts a gilded financial theory to the test](f247f49a-6168-4d93-b734-9cd94caf3e2a.md) · *lex*
+- [Colm Kelleher and Marc Rowan predict the next financial crisis](59b02c55-442f-4478-8adf-66b86cad4c55.md) · *markets*
+- [Low approval and sticky inflation: a year of Donald Trump in charts](266ae6df-89c2-4413-be51-0b3a7c6e8015.md) · *ft*
+- [Transcript: The $17bn nuclear start-up without any revenue](3e84e4d4-bf72-44f7-8fdd-0bdf36c806f6.md) · *ft*
+- [Democrats’ electoral sweep deals blow to Trump](8669125f-4a01-4185-aaa1-73ec7e7e93cf.md) · *ft*
+- [Transcript: AI bubble worries spread to Asia](e8478d46-41e0-473f-bb5d-1db30170f2b5.md) · *ft*
 - [Blackstone’s alternative narratives](07d0fbe2-edb8-4ae1-8243-208082705fe7.md) · *alphaville*
+- [Transcript: Is Big Tech spending too much money?](0a40dea6-4118-4285-ba64-c5b76fd56f30.md) · *ft*
 - [RIP junk rally?](96b65adb-b3cf-4731-917c-f461c2bd3bf8.md) · *unhedged*
 - [VW starts developing AI chip in bid to claw back China sales](62434bb6-e6bf-4a82-911d-2826f212eee0.md) · *technology*
 - [FTAV’s further reading](37c4e8c9-3334-4d6f-b425-cb1e0a44b761.md) · *alphaville*
+- [Novo Nordisk loses more ground in obesity market](7e853cb5-b4e8-4a24-8891-5b5ae9e34401.md) · *ft*
+- [M&S chief says Rachel Reeves is damaging UK consumer confidence](103718d7-457a-4546-b9ea-9b80d3872e75.md) · *ft*
 - [Eighteen arrested in connection with alleged global online fraud network](cfa5de5f-b92d-42de-9dac-e65202d8cc7c.md) · *technology*
+- [David Harewood stars in an Othello that thrills but lacks coherence — review](acafbefa-0ba2-4913-8e2c-ad709a0958cc.md) · *ft*
+- [The green consulting gold rush loses its sparkle](85b38001-2c57-49db-8f94-df4ec2ffe5e6.md) · *markets*
 - [Chatbots pose a risk to democracy](b01d38e9-3d89-44bc-97a0-695fe29140fd.md) · *technology*
 - [AI may fatally wound web’s ad model, warns Tim Berners-Lee](20592619-1bb9-451e-b4af-fcd33d981076.md) · *technology*
 - [Profit rise and buyback boost shares in Europe’s largest wind turbine maker](e33f62f0-e2c9-417d-ad48-9f534702d725.md) · *equities*
+- [UK police hunt two men accidentally released from same prison](1cbcbb09-6f9a-4650-a103-37508c69e81d.md) · *ft*
 - [Citadel Securities and Fortress take stakes in Ripple at $40bn valuation](2b27ff66-aae1-4779-a7e7-16c856840139.md) · *technology*
 - [The Democrats find reasons for cheer](f0a1f4c5-f0ef-43c8-9089-904b711f9241.md) · *ft-view*
+- [France says it will ban Shein in row over sex dolls and weapons](ca54a917-7bed-4d77-ab07-991624925c75.md) · *ft*
 - [Chinese EV maker plans to use solid-state batteries in humanoid robots](96c4615c-7192-428d-a17e-49c2676de7db.md) · *technology*
+- [Gerhard Schröder refuses to be Germany’s scapegoat](5bd1deb3-795d-4d86-89ad-c0afd8ed37bc.md) · *ft*
 - [AI-designed antibodies promise big boost to drug development](328a3211-6f2f-471e-b7bd-eb3c1a768f1c.md) · *technology*
 - [2,506 takeover candidates: ranked!](4e6dad98-8cac-489f-bc43-759d2e7c3f33.md) · *alphaville*
+- [Erdoğan says Turkey has entered ‘new juncture’ in Kurdish peace process](9be8014d-317c-4ffa-8263-d5317767c160.md) · *ft*
 - [Reform UK treasurer Nick Candy wins fraud claim against tech boss](e080fa99-e3c1-4b5b-9e5a-1cdf61714bef.md) · *technology*
+- [Janáček’s immortality masterpiece The Makropulos Case finally reaches the Royal Opera House](3fa96e00-8626-4f84-b002-13e83241808b.md) · *ft*
 - [Is the essence of life computational?](c2ebbbf7-09bd-493e-b021-e7bad04f8fa7.md) · *technology*
+- [A tide of fabricated research risks scientific integrity](a1c675db-9631-4088-a771-b6fe7ba4d638.md) · *ft*
 - [The future of work is still human](36f9565a-b58d-4305-8dd8-ae7c968e3451.md) · *technology*
 - [Four champions of the need for speed in legal operations](66dfb8c0-cc7a-4716-b3e8-8cb9185be209.md) · *technology*
 - [Musk’s $1tn bonus tests investors’ willingness to live without him](162ba030-e142-444b-ab1c-34a05b049759.md) · *lex*
 - [There is only one winner in the Pfizer Novo Nordisk showdown](0ff5a217-c0a2-4075-b2cd-ad2b6ac39cdc.md) · *lex*
+- [Rachel Reeves set to spare UK banks from Budget tax raid](efa985a0-c303-4f0a-8d6a-d1318550490c.md) · *ft*
 - [Nvidia’s Jensen Huang says China ‘will win’ AI race with US](53295276-ba8d-4ec2-b0de-081e73b3ba43.md) · *technology*
 - [DoorDash shares slide over heavy spending on tech upgrades](a4e941ba-6321-4d51-ac47-24c974491378.md) · *technology*
+- [US to cut flights 10% at 40 airports in government shutdown](3e5d7750-1b79-402f-b066-a2c355153ada.md) · *ft*
 - [Snap shares jump after $400mn deal with AI start-up Perplexity](498f4128-59c4-4877-9889-dc6f3ab5e43f.md) · *equities*
 - [Jardines’ stodgy image could be harder to shift than its assets](b667f1a9-49ee-4663-985d-672bca5d5386.md) · *lex*

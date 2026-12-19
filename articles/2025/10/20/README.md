@@ -1,38 +1,93 @@
 # 2025-10-20
 
-37 articles · [October 2025](../README.md)
+92 articles · [October 2025](../README.md)
 
+- [Letter: Leaf blower noise? That’s just the tip of the iceberg](80dd4b55-e548-487a-a722-4954813f1ff5.md) · *ft*
+- [Letter: Universities can’t legislate their way back to openness](9f926ae6-bd6f-4420-a873-a1a73aae2cec.md) · *ft*
 - [Letter: Here’s a suggestion for the FT’s Africa Summit](8b131140-2533-4583-bf4c-453c8a3369f8.md) · *ft*
+- [Letter: Brzezinski’s observation about Deng still resonates](bfbc6fe0-d9db-424b-b29d-e178e674cc62.md) · *ft*
+- [Letter: The dodgy gas fitter is not good parallel for JLR’s woes](6cb561b0-acdb-41fb-a728-5a5e4ad5dee7.md) · *ft*
+- [Letter: Rocks, frocks and Ruritanian ritual](cfa9e967-22b4-49a5-a006-908c2492af2c.md) · *ft*
+- [Letter: China is using state venture capital to close the technology gap](8ffb3f0b-d1f7-4fa4-a52b-1179dfdf606b.md) · *ft*
 - [KKR heads worker ownership push in Japan](5dd43f56-328c-4eec-857c-102fa92aa171.md) · *markets*
+- [China set to push high tech in 5-year plan as tensions with US intensify](ba6a1a51-70a0-4a24-a97e-dcf123467c53.md) · *ft*
 - [Centrist Rodrigo Paz wins Bolivia’s presidential election](8de358d3-b7f4-485b-bf1a-f2641fead69c.md) · *ft*
+- [China’s economy expands at slowest pace in a year](72fb154c-44a5-4777-98da-cee92a052369.md) · *ft*
+- [The bank reunion that felt like a life audit of our post-finance years](55041538-aeba-4712-b710-298254455257.md) · *ft*
+- [Could rejection therapy transform workplace risk-taking?](7e87ba00-ef79-459b-a843-df683eafe147.md) · *ft*
 - [ECB faces lawsuit from staff union over ‘intimidation’ allegations](8c8f0722-c7d4-4de2-a915-c2e4cf6fa8ce.md) · *ft*
 - [Kering agrees €4bn sale of beauty division to L’Oréal](09aa9118-3618-4c1f-987e-f2eb09a4bc1a.md) · *ft*
+- [Introducing Untold: Toxic Legacy](d25eba54-c7f7-4424-b4f1-993bf3284b9a.md) · *ft*
+- [Why Beijing still loves its five-year plans](f469fa36-6381-4208-9d10-7d34b9fb3caa.md) · *markets*
+- [Beauty advent calendars are booming . . . but wasteful?](fdb893b0-518c-4710-a804-02e1a0dd6b54.md) · *ft*
+- [Companies slam new delay to EU deforestation law](75932ad6-6786-4cc3-997a-4835e4dfe8cb.md) · *markets*
 - [Hedge funds return to Hong Kong listings](930be952-f929-4e40-b589-f1778f2b909e.md) · *equities*
+- [China’s investment push in Europe hits a wall](093de2c1-162a-44c4-b954-15db3c856047.md) · *ft*
+- [Oatly blames ‘doom and gloom’ climate talk for US sales slump](7f8f2793-8194-413b-b15f-40139416dd08.md) · *markets*
+- [Let the kids live with the antiques — real treasures were made for real life](db3a39e4-ef2b-4428-873b-0f109a42d973.md) · *ft*
+- [Trump’s tariffs hand surprise win to London Metal Exchange over New York rival](27256fc1-32ad-477e-af5e-b63ceae8047b.md) · *markets*
 - [Why gold and stocks are partying together](f54be5f0-7d6b-43b5-8aad-a4b9d7e3cae5.md) · *markets*
+- [Canada tells pension funds to invest at home in age of ‘economic nationalism’](209a1396-77b8-4082-be8c-42bc670ce9ee.md) · *markets*
+- [Zofia Rydet: portraits that preserved a disappearing Poland](5788c624-62c1-4c8a-a71d-2a0616c9accd.md) · *ft*
+- [What if financial literacy could boost GDP?](c14bdbef-1fde-450d-9de9-1027e6bf9fc2.md) · *ft*
+- [So much of credit securitisation still relies on magical thinking](6da7186a-f438-4256-9f0e-dbb3b25d5e58.md) · *markets*
+- [Von der Leyen’s budget plan ignites row over funds for poorer regions](b2bafa8e-d2c4-4a8a-9629-38989ea4b53a.md) · *ft*
 - [How Portland became ground zero in Trump’s battle with Democratic cities](167f7b2f-7eb3-4c56-9cf4-5e50f664ec66.md) · *ft*
 - [Inside Emanuel Ungaro’s treasure-filled Provençal hideaway](ed48cafd-3c97-40ec-a10f-27c71ce8b6ea.md) · *ft*
+- [A trail of two cities: cycling London to Paris off-road](10cacfa5-68cd-4fc5-8d4d-5aa7a049c2f0.md) · *ft*
+- [Blaming the OBR for the Budget maths is a waste of time](a06df3b9-474c-4d42-a17d-e72534f834bd.md) · *ft*
+- [Tesla dominates UK mega battery market](580c9a0c-a93c-44f8-a545-0ef48ca99836.md) · *ft*
 - [UK brain monitoring start-up goes from teenage idea to $100mn funding](1f41a613-c97a-4725-8715-5dd3090f5287.md) · *technology*
+- [Brexit blame game returns ahead of Budget](3806bd37-c310-4414-80e8-c35352424b83.md) · *ft*
+- [Thyssenkrupp’s submarine business soars on Frankfurt market debut](75ed46e6-1f65-4693-9c2f-70c2f7e65d72.md) · *ft*
 - [Fela Kuti: Fear No Man podcast review — epic portrait of the Afrobeat pioneer](2737c238-9bea-4e2e-a4e1-7d8f943ebd99.md) · *ft*
+- [Russian tech workers rethink UK ties after settlement rules change](1003bcc5-be71-40e0-8317-ef2c3962bdb2.md) · *ft*
+- [Rare earths shares soar as US and China battle over export controls](755d7413-c71a-4a6e-bbe9-2b821032bdee.md) · *markets*
+- [Early peanut exposure found to cut food allergy risks](bf0ca8ac-15fa-4f55-a71d-a86a0a31a792.md) · *ft*
+- [Europe reels as Trump warns Zelenskyy that Putin ‘will destroy you’](d3c47be0-f553-4138-adda-a3619b7a0140.md) · *ft*
+- [Japan coalition deal paves way for Sanae Takaichi to become first female PM](b066069a-703b-429d-b58c-6610982a6043.md) · *ft*
 - [Luxury goods and investing in the K-shaped world](07239c11-b7cd-49d7-9262-a7fbcb8771d0.md) · *unhedged*
 - [B&M shares sink as finance chief quits after accounting error](2705cd18-897c-48d2-a7c1-a3f22cfe9fa8.md) · *ft*
 - [FTAV’s further reading](3210d06b-61bc-458f-965a-5eb3e623699e.md) · *alphaville*
 - [Labour sheds support from impatient Britons](e984b28b-038d-4545-b21b-4316d5ac5c75.md) · *ft*
 - [Checking in on the UK’s gilt-ridden finances](cc1d41cb-a64a-4cc6-8c62-6850fb05a27b.md) · *alphaville*
 - [Amazon says cloud services recovering from widespread outage](f9d13a0e-9378-429c-9be0-5f15f649cc3f.md) · *technology*
+- [Analysts’ views methodology](cb3ba846-f5f3-427d-b353-fcad59a22787.md) · *ft*
 - [Nexperia’s China unit says staff can ignore orders from Dutch headquarters](20a41258-48ff-4d18-bf04-e45c8238229e.md) · *technology*
+- [US universities brace for spending cuts in face of tax increase](7f107270-9b65-4a16-bd03-8854c13a4f6c.md) · *ft*
+- [Nepal’s culinary peak is in... Woolwich](903c5569-c1d6-43d6-852d-df5d382a8aa5.md) · *ft*
 - [BNP Paribas shares slump after Sudan court ruling](40b268f5-2bb4-4ef5-bb6d-2a645b33e2d5.md) · *ft*
+- [Reform UK suspends four Kent councillors after leaked video](71bc65f1-d3e4-4405-a20d-f347e3bf97f9.md) · *ft*
+- [How does the Federal Reserve work, and why is Donald Trump trying to change it?](eed80354-1228-4528-872b-b81e9b716eb0.md) · *ft*
+- [An exquisite staging of Gesualdo’s Passione has shades of Caravaggio](cc4dafd2-2dda-4f66-8cb3-7d3d4ab25792.md) · *ft*
+- [How can Zohran Mamdani change New York City?](ce19ea9a-d927-4592-8fce-edbb57812709.md) · *ft*
+- [The Midnight Timetable — Bora Chung’s new foray into the fantastical](2cff15df-2c80-40e7-8c7a-10d2c2461417.md) · *ft*
 - [Who pays for Nato?](aa4d5bad-235c-4c94-b73e-dfe4e53241d4.md) · *ft*
+- [The approaching cold war trade stand-off between Trump and Xi](6aaf982a-1090-498f-9cd7-117e1a962964.md) · *ft*
+- [Chess: England’s Bodhana, 10, defeats a former world champion](3eacfe83-2faf-4c49-bc99-b9a974d05d69.md) · *ft*
+- [China is well positioned for a trade showdown with Trump](c2fd550d-cbca-4e39-a9a5-29a1e9d902c4.md) · *markets*
+- [Senior Tory MPs urge Keir Starmer to block China ‘mega’ embassy plans](62ff6fd3-acb5-4a35-8cd1-6effdda78af3.md) · *ft*
 - [Scientists invent eye implant to help blind patients see again](c2e8cb34-7d09-4360-9647-b7cbb09f0a5d.md) · *technology*
+- [XTX discrimination case against Mazars over billionaire Russian owner dismissed](e7e2a290-1ba8-41ac-b6e5-ab82f18e4bcd.md) · *markets*
+- [The not-so-hard left](cfa0bd93-3201-45cc-bfae-f03e6235294f.md) · *ft*
 - [Steve Witkoff and Jared Kushner arrive in Israel to shore up Gaza ceasefire](7e92be22-7681-4a13-9ecd-c4d0adbfcb08.md) · *ft*
 - [Vietnamese stocks fall sharply after regulator points to violations in credit market](44e504e3-d4ed-4851-b25f-a47a785c5fdc.md) · *equities*
+- [JPMorgan warns First Brands fallout driving up banks’ funding costs](0fb77ee9-622c-4cf1-bd77-8dd75d196b36.md) · *markets*
+- [Kering chief vows rapid overhaul after sealing €4bn beauty deal](57d597f6-15e5-47b0-a723-fa88f6d7bcd8.md) · *ft*
+- [French government recognises ‘failure’ over Louvre heist](606ed70b-2122-4095-85eb-7962a9042b6a.md) · *ft*
 - [Europe needs its own channels to the Kremlin](882c10b0-97bd-41be-bfe6-efb2656ca8e9.md) · *ft*
+- [Five golden rules for Europe’s green transition](ff3ceb63-1cb0-4828-846c-40a03f219a7a.md) · *ft*
 - [Claude enters the lab: Anthropic bets big on life sciences](b9c6b9d0-c418-45b1-a266-72605ccc8aaa.md) · *technology*
+- [Argentine peso weakens to fresh low despite US interventions](815ef487-0d0e-430c-b140-9bc39dbd1a53.md) · *markets*
+- [Keir Starmer makes last-minute decision to attend COP30 climate talks in Brazil](d80da14b-ce6c-4021-bacb-1a485b5f1251.md) · *ft*
 - [The manosphere is going into business](7508a2a4-d5ad-461e-ad52-bb48445a9ae6.md) · *technology*
 - [Trump’s Argentine gamble benefits almost no one](d4c71e63-778a-49ea-8fee-62fd9f8a5796.md) · *lex*
+- [Donald Trump signals backing for Aukus nuclear deal with Australia](c20e6c85-1fce-4639-bcee-dea95c49a325.md) · *ft*
 - [And the FTAV charts quiz winner is…](348549f6-17de-463f-8c0f-4eb777854339.md) · *alphaville*
 - [Europe’s defence boom takes to the high seas](357900f4-ee45-4888-8d50-bace3fc97587.md) · *lex*
 - [Amazon’s cloud outage may focus minds and broaden budgets](2712823d-270e-4822-8bb3-7a332c8353e9.md) · *lex*
 - [The boardroom bet on Trump’s industrial policy](59368796-5a1c-460e-b6b1-bb431e62275d.md) · *ft-view*
+- [University tuition fees in England to be linked permanently to inflation](4e00e1d5-8e5c-4099-ae1a-131b69c405ca.md) · *ft*
 - [Netherlands curtails intelligence-sharing with US over ‘human rights’](af8042f0-5de9-4509-bcb2-2d98d26a3d21.md) · *technology*
 - [Kardashian endorsement of skincare gadget creates K-beauty champion](6a0f7e2c-f3b9-4eb6-961c-d69af28f7183.md) · *ft*
 - [FirstFT: US army in $150bn revamp talks](d90b77eb-2e9d-43e7-a91f-db6b36cfc3cf.md) · *ft*

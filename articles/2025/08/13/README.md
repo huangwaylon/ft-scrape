@@ -1,9 +1,11 @@
 # 2025-08-13
 
-114 articles · [August 2025](../README.md)
+116 articles · [August 2025](../README.md)
 
+- [Trump deploys National Guard in US capital](11994673-b71c-4af8-b703-a2fe9e741356.md) · *ft*
 - [US softens criticism of abuses in annual human rights report](018f93c1-06d8-4adf-a96c-4560d4925b35.md) · *ft*
 - [France, Germany and UK willing to reimpose sanctions on Iran](df85f883-e526-45ff-b8d1-789725892574.md) · *ft*
+- [Why Big Tobacco is buzzing over nicotine pouches](29f4b69e-e89e-48a2-b484-9df8b9744c5c.md) · *ft*
 - [Norway’s oil fund dumps Israeli companies](ef96f8ff-f626-43a4-8a14-8666b96923f4.md) · *ft*
 - [Dog walks and women on motorbikes: Iranians seize more daily freedoms after war](02223772-c531-4853-a7fb-25960298f797.md) · *ft*
 - [The case for the skort on and off the court](a87d3277-b963-48c0-baac-4c9c9a8e88cb.md) · *ft*

@@ -1,25 +1,86 @@
 # 2025-12-09
 
-21 articles · [December 2025](../README.md)
+82 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,234](0c3635d9-5f24-4690-9c7b-7e57e91d1f5f.md) · *ft*
+- [UK consumer card spending falls by most since 2021, says Barclays](07e8746d-ab52-426f-9de9-89eb145bb61f.md) · *ft*
+- [Hospitals in England see more patients but waiting lists scarcely fall](8c9b111e-b995-44ac-a5fc-c7729c828c70.md) · *ft*
+- [First Brands rescue loan tumbles in value as bankruptcy drags on](00a76e0c-259c-4806-bf85-ca3d6843eaf5.md) · *markets*
 - [The countdown to the world’s first social media ban for children](e93ab2b2-868f-441f-bbec-0af4fa3edeb5.md) · *technology*
+- [Fifa awards inaugural peace prize to Donald Trump](cc5d1f12-47d6-4a85-9466-05bbebab6ca4.md) · *ft*
+- [Letter: Two views on tackling poverty — both can’t be true](6d0fcbcb-6779-485b-ad2a-0cf32573198b.md) · *ft*
+- [Letter: Unflattering Flynn quote](b20a218a-8013-4619-a9ab-b8e23d6a64b2.md) · *ft*
+- [Letter: Green activism — a reboot](c23294a0-c504-43c5-ae01-2d34acd0a942.md) · *gillian-tett*
+- [US judge strikes down Donald Trump’s ban on new wind permits](f2e7c9a4-5476-48d5-ac1f-e7c9394712da.md) · *ft*
+- [Flight chaos brings India’s biggest airline back to earth](e3f7bb02-37a6-4ef9-ba6a-6b62d115179e.md) · *ft*
 - [China’s open-source AI is a national advantage](b1f92b0e-d6ef-4c95-b51e-7bcf90c8a65f.md) · *technology*
+- [What IndiGo’s airport chaos says about Indian aviation](65eb4de5-bfb4-4a50-9db7-a1a528dfc966.md) · *ft*
 - [Data centre boom sparks deals rush](42f3dec5-b8dc-49a2-aa5c-0e62ab529173.md) · *technology*
 - [AI turbocharges litigation powers](423e9bc4-227d-4bd4-87de-401132eb415a.md) · *technology*
+- [US prison reform campaigns focus on solitary confinement](59dcfe06-eff1-464f-99e2-9f64592b27f1.md) · *ft*
+- [Paul Weiss keeps faith in Proud Boys clash](1be88bdb-1d39-4471-8866-cbe8c30cddc1.md) · *ft*
+- [Ructions test Delaware’s primacy as favoured state for incorporation in US](caea19ae-8e67-48b7-9b80-6bc65477e5da.md) · *ft*
+- [Trump opens new fronts in federal regulation battle](bb7beff2-38ab-4bf5-86fe-856b8802fcba.md) · *markets*
+- [Should you switch up your specs for evening?](d6abcc74-8fd6-4d6d-9b94-5ec22d03a1c2.md) · *ft*
 - [Intrapreneurs: the ‘hard yards’ that transform legal services](4d0a9055-e2ab-467a-9b2b-a06989165b73.md) · *technology*
+- [Ten legal practitioners, ten approaches to achieving breakthroughs](85837539-740a-4d0c-a1d6-e2649c4eb690.md) · *ft*
+- [Archipelago of the Sun by Yoko Tawada — intellectually provocative and utterly charming](acb8e937-e907-4ffb-b611-e2a4ac9af6cf.md) · *ft*
+- [Business of law: case studies](d313c60e-4c7f-41ba-a762-2fc94918b584.md) · *ft*
+- [Law firms adapt to future shaped by Trump and AI](67a4fd31-c8b8-41a6-9fc3-c89775de21f8.md) · *ft*
+- [Russia’s hybrid warfare puts Europe to the test](2084e87d-d491-4852-8449-f90b73d4788b.md) · *ft*
+- [Practice of law: case studies](ae903cb9-d87a-4e09-8cdc-0f4f9ef96e0f.md) · *ft*
+- [Bordelle, a lingerie line that wants total transparency](bb03b515-1f49-4fdf-a41b-d5e15263a266.md) · *ft*
 - [In-house legal teams test AI for automating more tasks](e5114ad0-66ca-4a12-a2fa-7c5944fbcf99.md) · *technology*
 - [Nothing wants to make a dent in Apple’s universe](5ea14dc8-c9ea-42e7-9639-7c4a9b655b94.md) · *technology*
+- [French premier faces knife-edge welfare vote](ecd34225-ce70-4650-a80b-62c0a5632257.md) · *ft*
+- [British Cycling seeks private capital to wring more cash from races](d22123ba-b851-456b-a067-c437f0ea8a59.md) · *ft*
+- [Hot property: six homes for sale in Yorkshire](78b072e1-0f58-409a-9eb1-17f4db4ba9ab.md) · *ft*
+- [City of London explores outside investment for housing projects](97dabda4-b118-4d34-97b5-9245b2afbf4c.md) · *ft*
+- [Activist behind Engine No. 1 ExxonMobil campaign builds stake in Siemens Energy](5d8d98fd-6197-46c7-a35b-029e344e2db9.md) · *ft*
+- [Investors increase bets on ECB rate rise in threat to dollar](cb4179b2-bafa-4292-99f4-d7f4503fc9d9.md) · *ft*
 - [Oil and gas drillers huddle for warmth in the North Sea](56102491-0987-4517-b09b-5fe56ce7f524.md) · *lex*
+- [Why Britain doesn’t have enough dentists](f4e594f4-77c1-4c61-96ea-919c85b7af49.md) · *ft*
+- [Ghosting turns hostile: Ellison gatecrashes Netflix’s deal with WBD](f6814bde-69c8-47f7-a9f7-aaead2df59a7.md) · *ft*
+- [Debate about the Federal Reserve’s balance sheet is heating up](504a75b4-ef04-4c5e-b44b-9ba41e56f6aa.md) · *markets*
 - [Watching Netflix makes stocks go down: study](eb50b7d9-1890-4c2b-bad2-649262c69f01.md) · *alphaville*
+- [Zelenskyy tours allied capitals as European-led peace plan comes together](5716c44e-1db8-4b84-b26e-f6a291b17c96.md) · *technology*
 - [FTAV’s further reading](2936a297-796b-40e8-9a70-ef7a0dfdab67.md) · *alphaville*
+- [Restructuring pushes Thyssenkrupp towards steep annual loss](579603d2-53f0-4943-b2cf-e3389146fe3b.md) · *markets*
 - [EU opens probe into Google’s use of online content for AI models](598aee7c-0b8b-4777-bea2-4ef121dc8197.md) · *technology*
+- [EU cuts back sustainability law opposed by US](b33bfe25-fe22-4788-88ce-6eb3a001dad4.md) · *markets*
+- [Bank of Japan governor says economy has weathered Donald Trump’s tariffs](8a36c1eb-1d86-4918-b3af-c9aa2127ddaa.md) · *markets*
+- [Read the full transcript: FT interview with Kazuo Ueda](c0bed43e-0193-45ee-85fb-d111ace88677.md) · *martin-wolf*
+- [BMW chief to leave after 35 years at carmaker](f5d9cb28-07e6-4f0d-98ac-cfe6e9130872.md) · *ft*
+- [Congo rebels thumb nose at Trump’s peace deal](db36cdb5-b405-467c-b3a4-52e711ed491d.md) · *ft*
+- [Nothing prepared me for scale of unacceptable maternity care in England, says head of review](1b364c7f-d712-4e5b-913d-4b23b780b528.md) · *ft*
 - [China set to limit access to Nvidia’s H200 chips despite Trump export approval](c4e81a67-cd5b-48b4-9749-92ecf116313d.md) · *technology*
+- [Abu Dhabi’s Adnoc in deal talks over oil refinery at centre of US sanctions](f920cd12-7532-4144-8fff-bfbf114bbbfa.md) · *markets*
+- [The Margherita pizza that changed the world](70409931-f5c4-4b34-a6b4-8e86cd7ad7f4.md) · *ft*
 - [Are retail traders the captains now?](d33939ac-13e6-43cf-a638-c5a96d44c3d2.md) · *alphaville*
+- [Russia’s oil industry could suffer long-term damage from Ukrainian drone attacks](fe04723e-4a3d-473c-b86b-b35632365736.md) · *markets*
 - [Trump is choosing the broligarchs over his base](8a2c87eb-dcab-43fb-9c26-5625aa93f3f9.md) · *technology*
+- [Honduras president declares elections ‘null’ after Trump ‘meddling’](d97b4ac2-0564-44d6-aa6d-f076c1257df6.md) · *ft*
+- [ExxonMobil to slash low-carbon spending by a third](dc0f4207-7eb3-482d-8f28-e2b15ed07e9f.md) · *markets*
 - [Donald Trump decides to let Nvidia export H200 chips to China](3a1f9360-3466-43f1-92a3-0c3647a8e15a.md) · *technology*
+- [UK’s Covid schemes ‘left front door open’ to fraud, says report](803af9cb-2edc-4551-8164-255f15361a1e.md) · *ft*
 - [The commodities rally](4d36beba-d507-469f-b355-bd9e84026d10.md) · *unhedged*
 - [Is it a bubble?](353eda37-33b0-4d30-a912-a07607e278b8.md) · *technology*
+- [Iran steps up cloud seeding amid water crisis](f19a04af-e28c-4689-853c-9f7a2cb25c91.md) · *ft*
+- [Bridge: Declarer seeks to avoid finesse via hopeful suit establishment](87d09de3-92bd-4250-8d84-15baa794f7aa.md) · *ft*
 - [Investors should look to the data, rather than the Fed, for guidance](fa324e05-4968-4d65-8b14-6f621968988c.md) · *lex*
+- [‘Politically toxic’: how CNN became a pawn in blockbuster takeover battle](b637f041-be8d-41f5-aa69-e26d73aabe3d.md) · *ft*
+- [Official jobs data points to further cooling in US employment prospects](a6cabbf0-7d64-4e4b-8cff-f80812d9884c.md) · *ft*
 - [Why the world should worry about stablecoins](a5f4b737-215f-4e40-b6e8-0c3ade7e9a30.md) · *martin-wolf*
+- [Rise in US job openings offers hope of labour market stabilisation](88f08006-eba1-411f-a571-3629b010e18b.md) · *markets*
+- [Eleanor the Great film review — Scarlett Johansson misfires with Holocaust survival heartwarmer](5cee349e-8bb2-484f-8fbc-d34328ca04b6.md) · *ft*
+- [Trump gives Zelenskyy ‘days’ to respond to peace proposal](ea36e244-4b2d-486e-881d-af7e1c25094a.md) · *ft*
+- [Ukraine strikes deal to restructure $2.6bn of growth-linked debt](bae2c449-7fc7-45d8-b86d-81534858144c.md) · *markets*
 - [The meaning of China’s $1tn trade surplus](80933ccf-a23f-43ab-b83c-1d2055e5995d.md) · *ft-view*
+- [British soldier dies in Ukraine after ‘tragic accident’](0dddb71e-a472-4bb0-a844-07c87e8ea6ff.md) · *ft*
+- [French welfare budget passes in win for premier Lecornu](42cfc054-2e88-4035-baf5-118b671a0fc6.md) · *ft*
 - [PepsiCo’s truce with Elliott may be the calm before the storm](a54c0d8d-0a55-4814-a2b7-182044c20864.md) · *lex*
+- [Starmer came to power promising action — but change is taking longer than his MPs expected](368f90c1-1f6a-46c4-9a2f-c2c4ef768004.md) · *ft*
+- [Nnena Kalu wins 2025 Turner Prize](e211d619-0c3f-4ec0-afc5-4df680f3c9ac.md) · *ft*
+- [FirstFT: ICE’s dragnet data operation](f072335b-d750-49c3-8bbf-69055c3d7e75.md) · *martin-wolf*
+- [Netflix vs Paramount: politics could decide battle for Warner Bros](bbfebdc3-80ce-4dec-b88d-94535a63ed14.md) · *markets*
+- [Transcript: Who gets to buy Warner Bros Discovery?](7894265d-dae0-4e96-8884-50b0ca42a8d7.md) · *ft*

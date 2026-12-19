@@ -1,10 +1,13 @@
 # 2025-08-31
 
-32 articles · [August 2025](../README.md)
+41 articles · [August 2025](../README.md)
 
 - [Nigeria enters campaign mode — with elections two years away](0653d2fc-b7b4-4d52-83b5-a48c9919e8f8.md) · *ft*
 - [Bitcoin boom spurs newly wealthy to splurge on luxury travel](da4e36d8-fb82-454f-8448-4db0752ffa68.md) · *markets*
+- [I Shall Be Released — how Nina Simone took ownership of Bob Dylan’s song](ea1930a7-2337-44e9-8004-fbe5f5d4ea59.md) · *ft*
 - [Rise of AI shopping ‘agents’ set to transform ecommerce](6d951293-d750-48b9-92b6-632fdfb92f18.md) · *technology*
+- [Marshall plan: rock n’ roll amp brand aims to make waves in personal audio](108a309d-c281-4d5d-a762-739853196821.md) · *technology*
+- [North Cyprus casino plans stoke fears of slide towards ‘dark’ economy](b245718d-5cd1-4afb-ad91-d03d2be27cc9.md) · *ft*
 - [‘Battlegrounds’ game maker extends frontline with Indian expansion](4897324d-50ed-490f-b56f-469a9f512b60.md) · *technology*
 - [UK biotech to trial cancer treatment based on ‘super donor’ immune cells](c51f6388-f874-4dbb-ad44-10e597edd5cc.md) · *ft*
 - [This Patmos home is on another level](8608ea74-b467-45cb-b702-490ea56a46b4.md) · *ft*
@@ -13,24 +16,30 @@
 - [Special needs transport spending hits record high in England](6a157006-bb80-41b4-a550-0a7e42e7b48f.md) · *ft*
 - [The kidults are more than alright for toy companies](7d0de113-48f1-4d36-8b8a-a268c72d0f1c.md) · *ft*
 - [Sending out an SOS: Save our Secretaries](ea780e7d-9364-4e27-b71e-7e146a4b8a43.md) · *lex*
+- [How FT readers are faring in the Football Game](ee5b2444-9b20-4a38-81a8-6cbe3bf3df2a.md) · *ft*
 - [UK advertises contract to run Erasmus scheme](c79dab61-d3eb-4c6f-9682-fa38f39e6055.md) · *ft*
 - [How a rural exodus stoked Europe’s deadly wildfires](16bc3ff9-83dd-454c-8560-68a0af74a1d1.md) · *ft*
 - [13 watches for track stars](7db20db6-01c2-43d1-b12b-617c6802c430.md) · *ft*
 - [‘No room for complacency’, warns top ECB policymaker after traders cool on rate cuts](763f04b8-5670-4b55-960f-a11a1c53da86.md) · *ft*
 - [Shipping companies seek non-Chinese finance to dodge steep US port fees](0464fa65-3e0e-4e08-9eb4-09c054bcf720.md) · *ft*
 - [Indonesian finance minister’s home looted as unrest spreads](5264faa0-2ce2-48e7-8fa0-da2c0a286720.md) · *ft*
+- [Xi Jinping and Narendra Modi ‘partners not rivals’ as leaders seek to repair China-India ties](890c1986-e4b4-43d5-a2f6-ce319c510d23.md) · *ft*
 - [Britain’s Labour government is failing working people](b3fd8bb9-ba90-4576-a2f6-6f67bc3cc24d.md) · *ft-view*
 - [Is Trump’s mission in Venezuela to fight drugs or to topple its leader?](66251e3a-662e-4427-904d-2dc4304c36b5.md) · *ft*
 - [Wealthy Americans pour record sums into private credit funds](0b3cd961-f748-4c0b-8298-e9329820e244.md) · *markets*
 - [Tories pledge to extract all remaining North Sea oil and gas reserves](c8a46e34-1599-4771-ad3c-5ddd4932c3e9.md) · *markets*
 - [Will the next US jobs report make a Fed rate cut more likely?](62fc0f17-2ac5-4024-8a1d-f807a4d7b668.md) · *ft*
 - [Warnings from the citadel of economic orthodoxy](7c1b9427-8062-49f2-995c-b06fcad32159.md) · *ft*
+- [Iran’s new nationalism won’t give its leaders legitimacy](e8e945b2-a473-4a0a-8723-37330eb21b9c.md) · *ft*
 - [Britain needs a wealth tax on property](bb4e7566-4bc6-45c9-87e4-271cc40c66a5.md) · *ft*
 - [UK secures largest warship export deal with Norway](23160153-fc98-46ab-8d7b-8ed3fa85952c.md) · *ft*
 - [Profit vs planet: an irreversible tug of war](2aafb4ef-01d8-4bc2-bd0c-2f77bb2fbd68.md) · *ft*
+- [Stablecoins will force finance to modernise](72aa6431-366b-4409-b3ce-9a99d661473d.md) · *markets*
 - [Schools IB geography class: Global famine deaths rise as leaders use food as a weapon](238b8c84-3648-4549-ae21-72b4b6b19aac.md) · *ft*
 - [School politics class: Keir Starmer launches Downing Street shake-up](907bc063-d224-4b6d-8467-4e5768c807ea.md) · *ft*
 - [Europe has ‘pretty precise’ plan to send troops to Ukraine, von der Leyen says](8ade14ca-7aa1-4413-887b-59712037665c.md) · *ft*
 - [Palestinians flee Israeli bombardment of Gaza City as dozens killed](75c1819a-9768-4914-be7f-705438c56b82.md) · *ft*
 - [Crunch time for US economic institutions](34f41017-ebe9-42fa-867f-dd38c2706b60.md) · *ft*
+- [FirstFT: Investors underestimate risk from Trump’s Fed attacks, say economists](d09b4eb5-6e27-4ed7-b954-25950d6af40b.md) · *ft*
 - [FT Crossword: Number 18,149](e4e86fb2-25ef-4ccf-97c3-d1e5756ac922.md) · *ft*
+- [UK to suspend family reunion applications from asylum seekers](4a6d51d5-02c1-4ce6-8e18-fa4c40a8b938.md) · *ft*

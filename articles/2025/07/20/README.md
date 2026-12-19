@@ -1,6 +1,6 @@
 # 2025-07-20
 
-38 articles · [July 2025](../README.md)
+39 articles · [July 2025](../README.md)
 
 - [Apples, sausages and workers: North Korea and Russia deepen economic ties](0790f0b2-753e-4de4-8343-067c10d2e85f.md) · *ft*
 - [‘You can’t be at the peak forever’: how CEOs are learning to pace themselves](be82fd8b-1f85-449c-8b0f-f551ad917f6a.md) · *ft*
@@ -11,6 +11,7 @@
 - [Virgin float has led Australian IPO market revival, says Bain](557dd3df-307e-4922-939e-91b58b4c3ecb.md) · *markets*
 - [Dating apps get personal to counter fatigue among Gen Z](6d383cc2-0256-423e-8bf9-e85c20607e25.md) · *technology*
 - [Does catastrophe affect how we think about climate change?](e61fd64e-f569-4728-ac4b-6de5382884a4.md) · *ft*
+- [Four cooler-clime Scandi retreats to book now](ed2935b2-6b58-4959-a6c0-00d603b4ca4f.md) · *ft*
 - [A fresh phone hell in the office](29271f42-ca7c-4fd7-8ba4-b6a1588aaa17.md) · *technology*
 - [Bésame Mucho — Mexican ballad celebrates the power of kissing](a9f88620-8344-45a4-8a53-67bb505cf86f.md) · *ft*
 - [Unapologetic brands lean into the vibe shift](459a234b-833b-4ffd-a80c-8a9e10c373f9.md) · *ft*

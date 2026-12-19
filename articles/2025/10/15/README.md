@@ -1,51 +1,102 @@
 # 2025-10-15
 
-47 articles · [October 2025](../README.md)
+98 articles · [October 2025](../README.md)
 
+- [Scientists warn first climate tipping points have been breached](0bdcd5ad-84cf-47c2-957c-47bf794af51d.md) · *ft*
 - [US revokes visas of individuals who ‘celebrated’ Charlie Kirk’s death](ca7d1cf7-cfa7-4457-9c14-84f2284d71ca.md) · *ft*
+- [India bets on Diwali tax cuts to light up consumer spending](fb7c78ed-bf67-4b63-be62-de9138e3b0c5.md) · *ft*
+- [China’s consumer prices fall as deflationary pressures persist](c1fb659d-c205-4502-99a8-56a7b85964c4.md) · *ft*
+- [CME’s Middle East trading volumes jump as hedge funds rush to Dubai and Abu Dhabi](8baac0f0-837e-4777-806f-b2004efdaae5.md) · *ft*
+- [Transcript: Investors turn to private economic data](a5e376bc-7b9b-4510-ae01-953ab79f06af.md) · *ft*
 - [The meltdown at Nestlé](6fde8b37-458e-4611-b878-da2959766ce4.md) · *ft*
 - [Mission to Mars: The new space race](911df706-0aa7-4235-97c3-cb35b7d3d7c1.md) · *technology*
 - [OpenAI makes 5-year business plan to meet $1tn spending pledges](a169703c-c4df-46d6-a2d3-4184c74bbaf7.md) · *technology*
 - [Philanthropy can help mitigate Budget inheritance tax increases](115a38c3-5b13-4945-bac9-72ba8ad5951f.md) · *ft*
 - [It’s stag season in the IPO markets, but don’t get too close](860c9f4f-8d56-4ee7-b828-efabc9f10188.md) · *equities*
+- [Are weight loss drugs killing off the business lunch?](d1c5ce86-8585-495c-8b05-c6107851a21a.md) · *ft*
+- [How Israeli jails became a Palestinian training ground](0f786461-5c7d-4409-b7bc-c7cf90d86083.md) · *ft*
+- [The rough magic of Porto](b5eb148f-4f0b-4a75-85e8-2c3243122791.md) · *ft*
+- [Chinese fast-fashion retailer takes on Zara and H&M in London and New York](00d25309-b7a5-4651-8f35-d72a8ecc4384.md) · *ft*
+- [Newly cool Nordhavn — Copenhagen’s mini Miami is firing on all cylinders](aab364f2-2e8c-4414-a560-f27da0679fe0.md) · *ft*
+- [The eerie elegance of London’s ‘Magnificent Seven’ cemeteries](67360fe9-8ae0-40ef-9f10-9f24bd888f8d.md) · *ft*
+- [The Four Spent the Day Together — Chris Kraus’s screen distraction](265c490d-b6fa-466e-badf-84ff90a54314.md) · *ft*
 - [Should I tell my stepchildren they won’t inherit the family home?](5b4ad807-4130-49c9-8ded-9ad8634095c6.md) · *ft*
 - [Gaming ninjas are strategic, silent — and everywhere](ddd47386-eb77-425c-ac02-c95e31693e5b.md) · *technology*
+- [We can restructure debt for humanitarian ends](f48dc28c-8f42-4745-9b3a-9710597baaa4.md) · *markets*
+- [Recipe: Chicken paprikash is your new chaos-free dinner crowd-pleaser](35799c48-a4a6-4002-a359-d89bd129492b.md) · *ft*
+- [We need a new monetary-fiscal settlement](36405985-839d-41f1-9839-c4d841b5b161.md) · *ft*
+- [Gerhard Richter at Fondation Louis Vuitton review: a provocateur who duels with everyone](2d97af14-9592-435a-a56f-98e486f4e5ad.md) · *ft*
+- [Murdaugh: Death in the Family TV review — Patricia Arquette is regal in southern true crime saga](290502bb-5527-4c99-912f-0e4fa969e292.md) · *ft*
+- [How long can Mexico’s president straddle populism and pragmatism?](4ca40b9a-a831-487a-8aad-b131899920bd.md) · *ft*
 - [EU to bypass Washington and woo US states on green agenda](b03b1ffe-9fda-473e-988f-a2f1f757499c.md) · *ft*
+- [Can molecular Lego save the planet?](e8aaba79-6a0d-497e-860b-4a91f4e34bf7.md) · *ft*
 - [Private capital titans convene in London](3bde7bf7-d627-4ce6-9729-28c8b47c35bb.md) · *markets*
 - [Venezuelan bonds surge as Trump administration ‘plays hardball’](c7605414-10f5-427a-bc98-0a03161d5fad.md) · *markets*
 - [Can Tesla stay a trillion dollar company on just two models?](b3d1875f-c2c3-4b9d-86c6-cb20bb94a87b.md) · *ft*
 - [Transcript: The meltdown at Nestlé](4fd302b6-a4d2-4e95-8f61-9f4157cf84ee.md) · *ft*
 - [Good Budget and inflation news needed for the Bank of England to cut again this year](8d8c12fe-0363-4d70-9019-0abaa156ed7c.md) · *ft*
 - [Central banks have been buying a squillion tonnes of gold, promise](6144f373-f217-423e-b7c4-e872ff323fbe.md) · *alphaville*
+- [Nato debates how to beef up defences as Russia continues to probe](0f1d0c4a-4718-4a50-a97e-addb334c81a6.md) · *ft*
+- [Italy appeals court upholds conviction of 2 anti-graft prosecutors](9b5c2201-84bf-48f0-b312-158a7d612da8.md) · *markets*
 - [The real value trade is abroad](2d10312e-f5e7-4fe6-8f94-37d8d9daf799.md) · *unhedged*
 - [FTAV’s further reading](9c04c5f6-01ca-4039-adb5-ee5ee8f7af89.md) · *alphaville*
+- [Transcript: Mission to Mars — The new space race](1feaa794-82f0-4a46-8cab-d0fe336c6f16.md) · *ft*
+- [UK vets face price caps after competition review](ed3d5d9b-5777-4595-abf2-d7659aeb16b1.md) · *markets*
+- [Letter: Inconsistency of politicians is what saps confidence](d28cee8f-823e-43e1-81d7-35f89c132488.md) · *ft*
+- [Letter: Courtauld cultural windfall](1d89fb09-3a93-46d9-b7c2-b13144c46ca6.md) · *ft*
 - [Capita fined £14mn over theft of personal data in cyber attack](25741917-e42c-494f-8b47-6f1a37eec805.md) · *technology*
+- [Letter: History and sociology have a role in economic models](73e96c73-8c84-4421-ada3-9d9c83665da0.md) · *ft*
+- [Letter: How pensioners may bear brunt of a property tax](f4d02c20-aa02-45d8-8724-d67dfc39bea9.md) · *ft*
+- [Letter: Steps to counter talk of an artificial intelligence bubble](deec5123-f1c9-4a0f-9f52-7e00fcef184c.md) · *ft*
+- [Letter: The race to achieve sustainable aviation](d83f6f6c-d670-41b5-b5c9-9e11df40bb73.md) · *ft*
+- [Letter: Pioneering pop video](9f91e49c-a5eb-4007-bc36-cc15b407fdc3.md) · *ft*
+- [Letter: EU must resist pressure to water down anti-deforestation law](a0396c7f-4d56-405a-a2fa-08ebdaa8a3e9.md) · *ft*
+- [Stellantis plans $13bn US investment to beat Trump tariffs](25264131-a308-4c55-9303-0bbb6b6b1a7c.md) · *ft*
 - [Rachel Reeves suggests spending cuts and tax rises on way](288f85d2-0c6c-47ac-9fc1-0aa9be538f3d.md) · *ft*
 - [UK data centre start-up Nscale strikes $14bn Microsoft deal in push for IPO](7fa46fcb-c2a2-4960-88d4-5da7f9d13ae1.md) · *technology*
 - [Crypto futures go mainstream but will institutions buy them?](178add63-8d12-4a10-a9b6-6231943bcbb5.md) · *lex*
 - [Labour’s big blind spot in UK immigration policy](b979b5da-1f8a-4195-bc7e-8d06d14d5c29.md) · *ft*
 - [Waymo aims to launch driverless taxis in London next year](7e838cc1-7095-4921-ae87-4779fc10468a.md) · *technology*
+- [Bank of England loosens bonus rules](1da21635-d7c1-4a2e-9a3e-2045a66d65ee.md) · *markets*
+- [Trump campaign to block global shipping emissions deal falters](0e6f2515-fcb0-448a-b43f-e6f2343bc6c2.md) · *ft*
+- [Eco gum is good. But does it pass the taste test?](90b24021-709e-4695-b176-914b1d623c97.md) · *ft*
 - [Inside the knotty economics of the world’s most profitable ETF](83e5a62f-3c94-4c96-97ca-c07e79935322.md) · *alphaville*
+- [US aims to cool Gaza ceasefire ‘provocations’ during tenuous truce](9cc21919-1a51-4248-813a-513287e41b2f.md) · *ft*
 - [UBS loses $440mn Greensill-linked lawsuit against SoftBank](6018205c-823a-497f-b169-e9da1bc2adbb.md) · *ft*
+- [Macquarie takes controlling stake in London City Airport](697107bd-7809-48c6-b41b-81ef432afe7e.md) · *ft*
 - [Jeffrey Gibson was about to give up — now he’s on top of the art world](b2e6b406-6bd4-493b-a6b1-fe79c4ce7347.md) · *ft*
+- [Freshen up your autumn look with a belt](c0ed02c0-7476-4c11-b08f-cef0f4644a59.md) · *ft*
 - [Why green growth needs creative destruction](d424060c-df20-4ffa-b672-4be50b05974b.md) · *ft*
+- [Raila Odinga, Kenya’s veteran opposition firebrand, dies aged 80](5afbb0ad-9bc4-4758-9cf4-0b169704ff24.md) · *ft*
 - [It’s CPI day — where’s CPI?](51213085-0932-43fb-b9e7-3167b166bb84.md) · *alphaville*
+- [Marina Abramović’s Balkan Erotic Epic is a grand and elemental experience — review](c70a26c1-e5c3-4c76-82b4-2076a529e146.md) · *ft*
 - [BlackRock, GIP and MGX in $40bn data centre takeover to power AI growth](f7f0457a-df43-44a2-bfa8-4e3d7dbcf2b8.md) · *technology*
+- [Why the US could not shake off the Middle East](1804d6d3-76e6-4a1e-a69b-a424c996eb9a.md) · *ft*
+- [No need for a moral panic about the welfare system](ee67c643-01bc-41f6-a4e2-c738deef129e.md) · *ft*
 - [Morgan Stanley overtakes arch-rival Goldman Sachs in equities trading](c17277b1-9197-432d-8ee4-ae7279c41962.md) · *equities*
 - [S&P Global agrees $1.8bn deal for private markets data provider](53827239-849e-466f-a680-babf8fbefe7d.md) · *markets*
 - [IMF warns US must tackle its yawning deficit](335305fb-c624-4f5a-830c-d45c126a77e5.md) · *ft*
+- [IMF urges UK to stick with two official economic forecasts every year](fc3c3814-baea-4f99-8aa9-f78a616c5e4c.md) · *ft*
 - [Trump’s gamble on Argentina](78c37bcb-44d8-45ce-9461-d360bd3e2dc8.md) · *ft-view*
 - [US approves new bank backed by billionaires with ties to Donald Trump](202d68bd-629e-42da-a938-c612bc839bdf.md) · *technology*
+- [The secretive First Brands founder, his $12bn debt and the future of private credit](83734e55-f3a6-46b6-865e-f16667d2fd3b.md) · *ft*
 - [The stage is set for luxury’s long-awaited upswing](a4d7982a-4c29-4ef4-99d1-682f4babc2cb.md) · *lex*
 - [Mullen’s marvellous maths](65c1643c-6f4e-4fa6-befb-b59e0e6294be.md) · *alphaville*
 - [How the battle over leaf blowers became a front in US culture wars](40de0ca2-bb80-42c1-ab6f-73daf87a8f10.md) · *ft*
+- [Syria’s president promises ‘reset’ in first meeting with Vladimir Putin](b38ce014-5dd5-484a-b59b-7f51ae4c000c.md) · *ft*
 - [Peace, for now: the long history of conflict between Israel and Palestine](358ddc77-0b27-4624-ac96-090b54508723.md) · *ft*
 - [COP must take environmental crime seriously](f544b82f-c7d3-4112-b557-9234c131b201.md) · *ft*
+- [UK energy bosses sound warning over rising household bills](c9655f38-1cbc-473e-9612-822041b3643c.md) · *ft*
 - [US warns world will ‘decouple’ from China if it imposes new export controls](15a957a7-104e-431a-807e-441e5c2c753f.md) · *technology*
 - [Austrian property tycoon René Benko sentenced to two years in jail](a614507f-9493-4626-adef-a0c51ee13a78.md) · *ft*
 - [UK proposes compensation scheme for victims of China bitcoin fraud](127bf005-584f-47f2-98eb-a3aad8e57273.md) · *markets*
+- [US Treasury arranging fresh $20bn in debt market support for Argentina](a241d37e-ef53-4684-98b2-61af6b578bc6.md) · *markets*
 - [Bank of America and BNY sued over financial ties to Jeffrey Epstein](920bec1a-0fc6-4aae-aa2e-efbabd15feb8.md) · *ft*
+- [Beige Book indicates gradually weakening US labour market and rising inflation](7a79a2cb-44e5-4c75-9072-39960da60572.md) · *ft*
 - [EY revenue rises as AI consulting offsets slowdown in deal work](70bb8a63-ee8c-4ba5-a588-cd8ed83cc8df.md) · *ft*
 - [Bill Ackman donates $1mn to oppose Zohran Mamdani’s NY mayoral campaign](36866bb8-ad15-4537-bdfe-029a940abcef.md) · *ft*
+- [FirstFT: US flight cancellations rise as government shutdown enters third week](d6d7429f-6221-4adb-8c78-250fd962a0ae.md) · *ft*
+- [Transcript: UK Budget blues](398b7843-5c25-489c-a78a-258bcd624f61.md) · *ft*
 - [FT Crossword: Number 18,188](f1d72e2d-3032-4801-b308-815e65ba4e74.md) · *ft*
+- [Rachel Reeves needs to fill £22bn hole in UK public finances, IFS says](57afbb4a-93a6-4829-b135-86d62d97a69b.md) · *ft*
 - [Donald Trump says Narendra Modi pledged India would stop buying Russian oil](3d9949f5-2aeb-49c5-a038-e351dfe04c5a.md) · *markets*

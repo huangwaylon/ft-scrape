@@ -1,28 +1,78 @@
 # 2026-01-09
 
-24 articles · [January 2026](../README.md)
+74 articles · [January 2026](../README.md)
 
+- [Letter: EU’s Copenhagen criteria no longer fit for purpose](93706d75-2387-4154-ad54-c4749eb9aba6.md) · *ft*
+- [Letter: A chatbot’s endorsement is often last thing we need](4d1dae63-09ed-4a86-8a2a-cad307ab895e.md) · *ft*
+- [Letter: Office demand in the City suggests homeworking has peaked](ea577158-8775-4e0b-ab38-adf01c5a0028.md) · *ft*
+- [Chinese car exports set to jump as domestic sales cool](5b1337f1-95d2-48b8-8a14-f528b49c49f5.md) · *ft*
 - [DeepSeek rival’s shares double in debut as Chinese AI companies rush to list](a4fc6106-5a61-4a89-9400-c17c87fb1920.md) · *technology*
+- [Iranians protest over economic pain](eb42a7e2-7185-4108-9cad-eabde51018d5.md) · *ft*
+- [Lost Lambs — a family on the edge](00147caf-56ac-4ecd-822f-45ab98f69498.md) · *ft*
+- [Europe goes ‘full blast’ on carbon capture but fears of ‘expensive distraction’ persist](ef69d051-9304-4af8-ab27-a9800810c53f.md) · *ft*
+- [Homes on sale in England should be tested for lead, says water watchdog](86982754-8f8a-402b-8e63-dc38b3a48a6d.md) · *ft*
+- [Hedge funds battle over CDS of Coulson’s junk-rated Ardagh](97e94ee4-891e-4195-98bf-a7ede617e6c0.md) · *markets*
 - [I’m all at sea with 100% cash](1d842dc4-b6cd-46f4-bee8-7dffd21464fd.md) · *equities*
 - [China’s AI chip dragons’ firepower is mostly mythical](f67a3a6a-d640-4b3f-bf06-dace3164d180.md) · *lex*
+- [The new era of resource imperialism](7be42ea6-0cbd-487b-a437-e92635bc0e0f.md) · *markets*
+- [Economists are facing a recession](eb080c14-e946-4806-ad66-81b2bb8c67ba.md) · *ft*
 - [Markets signal a brighter UK future after lost decade](92170e3e-9dec-4263-8a32-4d83cc26f6f3.md) · *equities*
 - [Smartphone and PC prices set to rise as AI boom drains memory chips](bad4fc9b-f118-4144-bf9f-0c1e7ebf2afb.md) · *technology*
 - [How to AI-proof your job](5e2593a3-e834-4822-bbc8-7cb27086af24.md) · *technology*
+- [Trump takes on the world in week of shock and awe](c724d48f-15de-4379-a671-ae70b4233aee.md) · *ft*
+- [Transcript: Iranians protest over economic pain](d925b7d1-65c1-4ed6-9557-5d0b992e4e51.md) · *ft*
 - [A fantasy M&A guide to buying Greenland](770d7225-e830-49b0-a4e9-d12858c8cefe.md) · *lex*
+- [Can Glencore and Rio Tinto make it work this time?](53186096-16be-4b90-b4e6-6b0974104a52.md) · *ft*
+- [Transcript: ‘Regime roulette’ in Venezuela: Is Greenland next?](4303cb84-03fc-4477-af38-d9777107e3a6.md) · *ft*
 - [Did Taylor Swift give UK GDP a big boost? Sorry, we still have no idea](ae1a7b67-efda-4793-96be-40027483d1d2.md) · *alphaville*
 - [FTAV’s further reading](d6a5c474-67e8-4d26-8457-4d80325e9be6.md) · *alphaville*
 - [Where are the hated stocks?](6e49718f-220b-4de9-87e3-7469df24a925.md) · *unhedged*
+- [Transcript: How bad is America’s affordability crisis? With Mechele Dickerson](8a886632-dc30-4991-aea6-1e97186d5458.md) · *ft*
 - [Think electric motorbikes aren’t for you? Think again](8eb6b44f-a993-4042-ad2b-6d294ad4555c.md) · *technology*
+- [HTSI’s favourite minimalist homes](2cd7d3e6-36ba-4842-8581-a7631a866329.md) · *ft*
+- [No, Reform hasn’t peaked](6fe9ad5c-8d92-4197-b4a8-779347bde636.md) · *ft*
+- [UK hedge fund trader Chris Rokos pays himself £477mn](e0cbaa80-8aac-4707-b7ed-3261eb8f318e.md) · *markets*
 - [Elon Musk’s xAI restricts Grok after outcry over sexualised images](c24d3d77-e104-4b86-b0b2-0c19e4860c60.md) · *technology*
+- [Gold and silver under scrutiny as index changes spark wave of bullion sales](cc6f0f43-d94a-49f7-8c30-ac1730f70570.md) · *markets*
+- [Mini Crossword Number 91](32803a08-a9cf-4a0b-9eef-8ee2fcb88800.md) · *ft*
 - [Is it time for a digital detox?](d9a2311c-de05-4c2e-9884-1aadf839c264.md) · *technology*
+- [FT Weekend Quiz: East River, Billy Bob Thornton and San Francisco](31d61da9-b2b5-47e3-9c7b-d2e1ea207f7d.md) · *ft*
 - [What lies behind Trump’s retro oil plundering?](572b40c1-cf90-4046-8c0f-a4bcae4d83fa.md) · *gillian-tett*
+- [FT Weekend Magazine Crossword Number 775](e896e13f-0c58-49a3-be5f-4881826a478a.md) · *ft*
+- [Ask an Expert with Pilita Clark and Attracta Mooney — Is it too late to save the planet?](3c6bdebe-9516-45a1-9e86-53c47c734e4c.md) · *ft*
 - [Meta strikes deals with nuclear start-ups to meet AI power demand](17058252-3dd9-48f8-9e0c-455bbac9aa4a.md) · *technology*
 - [FTAV’s Friday charts quiz](074f73ac-21d1-4985-bea2-ae646144d826.md) · *alphaville*
+- [The white man’s burden, Trump edition](074abc1a-9610-4917-b53b-ab4a4e90fa01.md) · *gillian-tett*
 - [Nick Train apologises again for poor fund performance](d67cc712-97dd-43f8-9865-3364a09cbed7.md) · *equities*
 - [Rio Tinto and Glencore jumbo deal may finally have what it takes](1288f0e8-2144-471e-a4c2-93fb000c8981.md) · *lex*
+- [Starmer should not be afraid to pick a fight to get things done](28511d0a-0d9a-4356-a805-8cd96d6f8e35.md) · *ft*
 - [Elon Musk should keep UK Royal Society membership, says president](088b804f-15e0-4a8e-b32d-146a826b8d6c.md) · *technology*
+- [Venezuelan currency plunges as economy choked by US blockade](3fcdb737-0354-4eaa-8245-0e2331bf8ace.md) · *markets*
+- [Donald Trump to meet oil executives over $100bn Venezuela investment](2b9fb452-7830-43cc-91af-95f23078c1a9.md) · *markets*
 - [Trump unbound: unconstrained at home, adventurist abroad](de864a4d-e2f9-4827-8731-4abae3d30b9e.md) · *ft-view*
 - [If a jobs report leaks on a social media platform no one uses, does it move the market?](7ea95bfc-4c3a-4d5a-be21-c28b40f4c020.md) · *alphaville*
 - [Investing with gifs: a visual guide](9b1ff0b8-a1e8-4869-8d61-620c5ed32d35.md) · *alphaville*
+- [The exiled royal urging Iranians on to the streets](c930adea-b9f8-4bcd-bfe5-ad9dad497106.md) · *ft*
+- [High costs and family fallouts prompt wealthy to close investment offices](efcf9c75-669e-4045-b2a6-7026575407a9.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](062679d7-0166-4ed3-a010-3f581775ad9e.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](078c2040-ae5d-47e2-ace7-24579724641d.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](1cca7842-1dc1-4538-9c71-0a71f689ce6a.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](344037e2-b386-45b7-bde1-ec523c0dddc7.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](410f637d-4789-4910-b155-2716f927b3c8.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](42dc01be-b1a2-4873-b2e7-ef458201e93a.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](468dc7f1-8ef6-408b-a699-01f68d6aaa1e.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](46fe0ab2-eb8a-4cea-8a53-d5e2034079ff.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](51cc7433-adb9-46b7-bd43-cc317d5cb344.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](68b3fdbb-e640-43fb-b177-ac20db3e5524.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](765c5abf-9754-4fa6-b97c-503382c6a8df.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](a03e661a-b5aa-4ec4-93df-57dd6e92f83d.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](a752b289-b0a6-4eed-b810-0ba7c099b57e.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](b74ac5b9-bf90-46ab-8035-c68328882a6c.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](c8457beb-c1b1-4966-9194-9f57f9e12ba4.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](d8f942bb-751d-45a6-b9de-a3fb142c4746.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](da869a11-0ea4-4b84-8c40-630c170c9789.md) · *ft*
+- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](fe90c18f-bfb2-4e0a-9239-cf1d6c00e445.md) · *ft*
+- [Why Trump wants to ‘run’ other countries](8f457728-4fed-4034-b3c5-5fbf1202eff6.md) · *ft*
 - [How Elon Musk’s Grok spread sexual deepfakes and child exploitation images](117af7cc-3fe6-4292-a706-7204b82bb8dc.md) · *technology*
 - [OpenAI and SoftBank to invest $1bn in energy and data centre supplier](36b941b6-923d-4894-84e8-736625a1dc22.md) · *technology*
+- [Farage vows to fight Starmer’s reset of EU ties and uphold Brexit](3f9786ce-7378-4c0e-b445-f759307cf163.md) · *ft*

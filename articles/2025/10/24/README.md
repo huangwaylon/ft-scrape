@@ -1,43 +1,116 @@
 # 2025-10-24
 
-39 articles · [October 2025](../README.md)
+112 articles · [October 2025](../README.md)
 
 - [Letter: Following the logic of the Oval Office card trick](c90415b7-6f98-420f-b15f-f250ec24bff2.md) · *ft*
 - [Letter: European securitisation fears are unwarranted](e80846ac-543a-4fe8-a767-dde3f3adcede.md) · *ft*
+- [Letter: Will this be the president’s most destructive legacy?](f99176b9-216a-45eb-8299-e1f1f4872bb3.md) · *ft*
+- [Letter: The deliberate chill effect of ICE agents’ over-reach](14b5c58b-3627-48df-bf64-649460ee4412.md) · *ft*
+- [Labour suffers seismic by-election defeat to Plaid Cymru in Wales](d9977aea-f167-49ec-a714-2753f0f23755.md) · *ft*
+- [Overseas renminbi lending surges as China steps up campaign to de-dollarise](4577100f-8b71-4647-8e7e-fead115d9552.md) · *markets*
+- [Trump says he is ending trade negotiations with Canada](72c04f48-d221-487b-9858-1a35a577d880.md) · *ft*
+- [The disappearances haunting Tanzania’s election](a0b553c7-f1c1-4575-ad14-351db51638ca.md) · *ft*
+- [Hot property: five homes for sale in Transylvania](6fb0f007-e42b-4d2d-a87d-adbf5785cc54.md) · *ft*
+- [Steakhouses chop portions and raise prices as cost of beef surges](fc830fd0-495d-4f18-867d-d1ccd900d107.md) · *ft*
+- [Can Fidelity keep its grip on America’s investments?](2630f80f-12f0-468f-88f8-49a9766a96ef.md) · *markets*
+- [Pension funds scoop up ex-private equity executives](990cae02-dd6d-436e-9d12-6051436ca332.md) · *markets*
+- [The courtesies, costs and consequences of private healthcare](726abe05-7cb6-4589-9a9e-1f259137540e.md) · *ft*
+- [The Trump Supremacy](13772e91-de69-48df-9a51-1c27dae44fc1.md) · *ft*
 - [‘We put our fortune in a Vipp bin’](20162ecb-5480-40c9-8a1b-475fe9e29ed0.md) · *ft*
 - [Viktor Orbán’s Hungarian elite humbled by maverick mayor](bf7fbf65-e8f5-4013-a69f-e65ac92074eb.md) · *ft*
+- [UK considers easing late payment rules in blow to small suppliers](c4ed250f-0c87-439a-a6cd-891ac319d88b.md) · *ft*
 - [Downing Street ‘vipers’ nest’ causes civil service dismay](e7c6c94e-7d7a-42fe-b9a1-eef00ab2182b.md) · *ft*
 - [America’s risky bid to make Argentina great again](6965ed28-4fb0-47dd-8a76-a8c3c39a9ca8.md) · *gillian-tett*
 - [Will AI lengthen lifespans or shorten them?](eac9e5e4-5401-4411-9a69-c037b609c0cb.md) · *technology*
+- [Ireland poised to pick hard-left president](ea01ffcb-1bc7-448f-be87-4e96d4f9ece4.md) · *ft*
+- [Nasa, we have a problem](4249bb31-d779-41c6-9569-55176d53f8a2.md) · *ft*
+- [Donald Trump piles pressure on Benjamin Netanyahu with diplomatic blitz](212d1bff-d3ff-46c2-a659-d77733ae4810.md) · *ft*
+- [There’s more to life than private credit returns](6d8fba27-6185-4f5a-b0f8-94aa1aedfe2a.md) · *markets*
+- [Transcript: Will the US bail out Argentina?](e0e6de4a-219b-407f-b1de-f845167f8983.md) · *ft*
+- [Transcript: Trump’s Russian oil sanctions shake energy markets](472ccbf4-a752-418d-8589-5346ee1aa7ce.md) · *ft*
+- [How we made it: carbon emissions rise to new record](e0c4031d-1207-421a-a8c8-1515d4f5fe95.md) · *ft*
 - [How Belgium’s premier scuppered Ukraine’s €140bn EU loan, for now](69df2b6d-6ebb-4af7-8893-33289d44ba84.md) · *equities*
 - [What’s up with private credit ratings?](bab6e2f0-a28b-4e6c-9c33-2c1721854488.md) · *alphaville*
 - [Oil sanctions: talk is cheap](e0c3794f-a6b8-4944-b535-8a2f8952be12.md) · *unhedged*
+- [NatWest profits hit highest since before 2008 bailout](0a55b3cf-b58c-4c35-b075-f74b19e3564b.md) · *ft*
+- [UK retail sales unexpectedly rise by 0.5% in September](9f802b80-6253-4d23-af14-dc21fd6ba882.md) · *ft*
 - [FTAV’s further reading](d348eb31-33e1-4ff1-bc4b-f598a14bcd3d.md) · *alphaville*
+- [Labour’s Caerphilly humiliation is a bad omen](4d58fa47-30eb-4f3b-b236-a028195cbeb6.md) · *ft*
+- [Hiking Patrol’s Wai Tsui: ‘Lofoten makes you believe in trolls’](316c1c3c-2730-4ca0-a73b-5901318f2fe7.md) · *ft*
+- [Soldier F ruling turns spotlight on new Northern Ireland legacy bill](8a93fffe-0918-4577-9328-91b9c19c9c57.md) · *ft*
 - [Are markets in a bubble? You asked, Katie Martin answered](8da55087-4cb7-4270-baaa-873dc09dd18e.md) · *equities*
+- [Turkish court dismisses case to oust opposition leader](eb408809-b7a2-468f-9a9d-073428d4e077.md) · *ft*
 - [EU accuses Meta of failing to police illegal content online](d914e7a3-c008-4eca-bd3f-dab0f8ef673c.md) · *technology*
+- [Do I really have to save the date?](1afd8eda-57a9-4d0b-8e79-eb4321389793.md) · *ft*
+- [Why everyone is trying to sell you private assets right now](b034e81d-04e5-480e-8688-68cd6a8667ef.md) · *markets*
+- [Word Circle Number 81](1afc9c28-84e6-40fa-98e0-a1e347366ec9.md) · *ft*
+- [Binary Puzzle Number 81](f3b9a837-986a-492c-b53f-3262d1beafd3.md) · *ft*
+- [Princes of pesto: lessons from the basil growers of Genoa](bb884dea-8041-4b75-aaab-b76fb10967ee.md) · *ft*
 - [Business books: What to read this month](8bb8f76d-e14e-45e2-a100-b9e85b52ba42.md) · *ft*
 - [True Nature: The Lives of Peter Matthiessen — on the trail of an explorer, writer (and spy)](1cb7b83b-9e02-413f-8bba-d02ebc8b22e3.md) · *ft*
+- [Mini Crossword Number 81](54d52f88-a266-4a36-b776-5478d37937bc.md) · *ft*
+- [The market-defying appeal of assumable mortgages](a35e1f94-7183-43ba-ac7c-e5635021b9d5.md) · *ft*
 - [Europe has become a risky place for corporate green claims](4f3e072e-d136-4174-ad74-d5bbc14e8a99.md) · *markets*
 - [Repeat FTAV Pub Quiz winner, we repeat, repeat FTAV Pub Quiz winner!](727d5fae-507f-427b-8ed2-266ce2d77dc9.md) · *alphaville*
+- [French Socialists threaten to topple government over wealth tax](1c8994b6-c538-46aa-aed4-072fb91e5dbb.md) · *ft*
 - [How a 90s restaurant chain became a Wall Street ‘it’ stock](25edacb9-3966-4959-8f4f-356c53d95212.md) · *lex*
+- [Most Britons support reforming council tax](d86c42c0-1f46-4f46-8cb2-142822830920.md) · *ft*
+- [The Windmill, Brixton: a gig venue thriving amid a wave of closures](445a64c4-c16c-4f50-bd4f-624fedff06f3.md) · *ft*
+- [Former Austrian chancellor Sebastian Kurz: ‘I will remain someone with a political opinion’](18f54b1a-9601-47a6-b7cb-4e4c39e94f59.md) · *ft*
+- [Budget, boats and a by-election](46b5e8ee-7dc2-4ded-8bdb-b58382e2ae37.md) · *ft*
+- [FT Weekend Quiz: Festival of Nine Lessons and Carols, Hydro razors and Elizabeth Gurney](f030e867-f0b2-43ce-89e2-7d2df19e1870.md) · *ft*
+- [FT Weekend Quiz solutions](95afc72f-e73c-4baf-8b74-de8c5fdf148a.md) · *ft*
 - [FT Weekend Magazine Crossword Number 765](8792776d-f3ed-414c-ade9-2d12fe71270e.md) · *ft*
+- [Reform UK’s ‘Doge’ unit yet to carry out any council audits](0f914855-b597-4168-a6a2-6b1f0f987d6a.md) · *ft*
+- [US inflation rises less than expected to 3% in September](1d108859-6ad3-467e-84b6-d6c9f3480571.md) · *markets*
+- [Why Latin America looms so large for Trump](3c3a13f4-1bf4-451a-804e-1f0cb58e9132.md) · *ft*
+- [Sheffield Wednesday football club placed into administration](a7a924be-9fd8-40be-ba7f-a349feb9e54f.md) · *ft*
 - [FTAV’s Friday chart quiz](0dbcb796-4821-4009-a11b-a0e02e64b53d.md) · *alphaville*
+- [Official removed word ‘enemy’ from witness statement in collapsed UK-China spy case](3e670a55-c1f7-4934-87a2-b909d84d39c8.md) · *ft*
+- [Italy considers increasing taxes on Airbnb-style rentals](ac0b8a9a-502e-495c-a605-3892f196f64b.md) · *ft*
+- [German foreign minister cancels China trip amid mounting tensions](2d6b86a1-0411-4eea-94a3-23e8991fccfa.md) · *ft*
 - [Flying blind](c6572907-13ff-47b6-b6b3-f7c4da5b96be.md) · *ft*
+- [Here’s how Britain can escape the debt doom loop](02e58aa3-8578-4e1c-992c-b771b0ca3127.md) · *ft*
 - [Rare earth miners are set to come back down to earth](c8b061cc-c1e2-4589-9c08-88ce90781f1e.md) · *lex*
 - [Trump Jr-linked drone company wins Pentagon contract](4cedc140-4a02-4ab6-9f78-93dd8c51aeef.md) · *technology*
+- [17 buys that are wild at heart](89af36c5-5433-4eb9-b75b-f7debae582fa.md) · *ft*
 - [Trump and Ukraine: tracking the US president’s shifting signals](f08ab603-4fef-4eff-8418-b575be45362d.md) · *ft*
 - [Who’s benefiting from Trump’s presidency?](8cbbf086-a0cd-45b3-9f34-d9fad236c554.md) · *markets*
+- [The Assembled Parties — Tracy-Ann Oberman is glorious in this Jewish family drama](6f4d15e5-fa7b-46dc-b68b-b97d00c8ceec.md) · *ft*
+- [Big Four accountants lobby against partnership tax changes in Budget](318572d7-8442-4637-bcfa-c1fc3a7fb8f5.md) · *markets*
+- [Directors’ Deals: Grainger director develops further shareholding](a0f9b77b-1dd7-4cb8-a81e-6de80cf4ee1a.md) · *ft*
+- [The investor gold rush is an outbreak of huge overthinking](56055035-7034-4b3f-80df-1f0b964d3265.md) · *markets*
 - [Stockpickers: Softcat, Whitbread, Bloomsbury Publishing](55b22a26-3d03-4f8c-b902-5f939e44a75f.md) · *equities*
+- [Porsche falls into the red after it shifts focus from EVs to petrol engines](989cc0fa-8ec3-41fe-ae06-ce3089d8ba72.md) · *ft*
+- [South Africa and Nigeria removed from money laundering ‘grey list’](7f4eb3cf-6a33-4ac9-886b-8a217bcd1375.md) · *ft*
 - [Arab states push back on Tony Blair role in overseeing postwar Gaza](1f794239-858b-4c7a-bdf4-717c140baf11.md) · *ft*
+- [Trump clears way for new China tariffs and hits out at Canada](a0f47d0c-964d-491f-a88d-05c120c868f7.md) · *ft*
 - [Labour fears of voter backlash grow as Reeves looks at income tax options](6c3fbe9f-7607-49ea-8ff3-2bcf7b21de45.md) · *ft*
+- [Federal Reserve makes US bank stress tests less onerous](58808389-3087-4a06-b3f0-21b36b6d05b8.md) · *markets*
+- [Canada’s PM Mark Carney courts Asia to cut economic dependence on US](6b18c86b-fb1d-49fd-a674-b9fbdee0c8be.md) · *ft*
 - [Labour’s Welsh humiliation marks a realignment of UK politics](b659fa0b-23a2-4117-bf3a-7a7f7458d4ba.md) · *ft-view*
 - [Nuclear treaties offer a blueprint for how to handle AI](767d1feb-2c6a-4385-b091-5c0fc564b4ee.md) · *technology*
+- [Starmer under growing pressure from party after historic Wales defeat](bab3bd22-788a-4919-bff7-f94c2cfb2c0c.md) · *ft*
+- [Senior Russian envoy arrives in US days after oil sanctions imposed](d7bc8807-1cd7-411d-848d-9d4950b00165.md) · *ft*
+- [US sanctions threaten major blow to Russian oil groups Rosneft and Lukoil](17c52df8-f119-4d25-8869-df98c9386a9b.md) · *markets*
+- [Lammy ‘appalled’ at accidental release of Epping asylum seeker from prison](6ca3c572-065f-4b90-b696-84d4afcf58f1.md) · *ft*
 - [Washington deploys aircraft carrier group to Caribbean](84f173b4-ac48-43d2-a5e8-f49b69496876.md) · *ft*
+- [Correction: “Peace, for now” photo caption](62de61d2-f4a1-470f-a93f-8c3b5995190f.md) · *ft*
+- [Trump flattens East Wing as donors bankroll gilded White House project](1f737c7c-74ee-4b8f-b601-ad83dae6d801.md) · *ft*
 - [US stocks hit fresh highs after softer than expected inflation figures](f686f0db-87fd-4a06-bb5a-aa5d4213e328.md) · *equities*
 - [US sanctions Colombia’s president over alleged drug trafficking](3b8b759d-623c-4a6d-8be0-813781ba3320.md) · *ft*
+- [Transcript: Budget, boats and a by-election](1d934496-ded9-44eb-8d9e-f477b78e097c.md) · *ft*
+- [JPMorgan asks court to end legal fee payments for Charlie Javice](c2e0b370-48fa-411c-95a0-01df12df1130.md) · *ft*
+- [Columbia leans on endowment to offset Donald Trump’s funding cuts](64bee795-99fa-4d54-bb62-f87a5b38bdd5.md) · *ft*
 - [X’s advertising boss leaves in latest departure from Elon Musk’s businesses](9a11ffa8-aa4c-40d4-982e-ede163b8a0b2.md) · *technology*
 - [FT Crossword: Polymath number 1,358](16ea0e93-c2d5-456d-b294-046130badf04.md) · *ft*
+- [Cutting cash Isa limit could lead to 60,000 fewer mortgages a year](ac88c9c1-d492-4b37-bed7-92a7562135d8.md) · *ft*
+- [Letter: Uncanny timing](d79a90e7-7b5e-4448-9483-a636f10ef2d3.md) · *ft*
 - [Letter: Out with the new, in with the old](2382bf0a-c9b5-4f6c-831b-2cf216441220.md) · *ft*
+- [Letter: The story of Reagan watching ‘The Day After’](a09176af-bb0f-49c4-a172-636ba70a7e46.md) · *ft*
 - [Letter: How non-doms could ride to Reeves’ rescue](922f720e-7920-4ac3-8327-829dc1f29304.md) · *ft*
+- [Letter: Future of AI shopping — but has anything really changed?](b977a4f1-476c-4683-969a-1bfb50ea2276.md) · *ft*
+- [Letter: The Krugerrand offer I now wish I had accepted](83a4c04c-b34f-4044-aaa7-f2aaef40217b.md) · *ft*
+- [Letter: New York mayoralty race and the prisoner’s dilemma](a10aeda2-bb99-4810-8ece-dd271dc15313.md) · *ft*
 - [Letter: Farage’s vanishing act](4f11f0d1-f7a2-4d26-a0c0-1258582a607e.md) · *ft*
 - [Letter: Talent is directed by capital, not the collective will of citizens](ab27bdb5-5eb9-4ae8-862b-c7d616c9d846.md) · *ft*

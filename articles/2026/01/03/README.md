@@ -1,8 +1,76 @@
 # 2026-01-03
 
-4 articles · [January 2026](../README.md)
+72 articles · [January 2026](../README.md)
 
+- [Letter: Putman and Robin](b42bf046-bfae-4658-b5cf-9f8eb769e3e5.md) · *ft*
+- [Letter: Henry II’s bulk buying ignored expiry dates](6e18a542-ae8d-4442-9762-12510348901b.md) · *ft*
+- [Letter: A power plant that evokes a prizewinning sculpture](6d992d15-4a6f-4c90-8ef8-7ee257027bd2.md) · *ft*
+- [Letter: Why rich grandparents have to forgo Christmas](51c0f9c3-4e4f-4f5c-86c0-e21aa051a97c.md) · *ft*
+- [European football clubs lose out amid soaring US valuations in deal frenzy](2a470d34-cc85-4e98-b09d-a2f30f707e47.md) · *ft*
+- [How the minimalists liberated classical music from the purists](b04dcbd5-13ff-4d20-88f3-3f6b6152d214.md) · *ft*
+- [Super-museums are back. But are they best?](bbc3a129-45cf-43d5-9b00-3bc9aa089c78.md) · *ft*
+- [HTSI editor’s letter: how to feel good in 2026](a6729d6e-eceb-495f-8a60-4f3023bd3b72.md) · *ft*
+- [‘I was reckless’: City cyclist shares CCTV of her accident to save others](1a4d19a2-a4a5-407d-afe3-a891e64fdd58.md) · *ft*
+- [Would you fit an avocado bathroom suite?](98fe654d-8093-4024-977c-8b4ff32fac04.md) · *ft*
+- [Director Chloé Zhao on her Shakespeare drama Hamnet: ‘I have my babies — they are my films’](d37000bd-11dd-4500-a49b-bb737778bae1.md) · *ft*
+- [How punk icon Dr Martens’ shares got trampled underfoot](6332c79b-2d68-4597-9074-97e0d153d45e.md) · *markets*
+- [The messy art of escapism](59325685-8945-4d50-bcda-3c5e607119ca.md) · *ft*
+- [Donald Trump’s attacks on American academia hurt Europe’s scientists, says official](0eb98580-5f4c-42a2-bad0-384ac173b76c.md) · *ft*
 - [How to unclog our cities](62fa4670-0ba6-467b-94a5-f3a4068ad390.md) · *technology*
+- [Electric vehicle sales set for slowest growth since pandemic](1c7d0e22-ea15-400f-ad05-69abe13be23c.md) · *ft*
 - [Influencers and OnlyFans models dominate US ‘extraordinary’ artist visas](8816fcec-4148-4cda-be7f-fc59d5bcbf59.md) · *technology*
 - [Tesla loses ground to China, but the battery war isn’t over](30a0cfbb-7c60-43d7-b7f3-6414ab66829c.md) · *lex*
+- [The red flags investors should look for in private lending](d6b2a25f-7a0d-4f31-96d8-3a0e184af27e.md) · *markets*
+- [How the bubble bursts](7987310a-5c90-4976-b730-3559502006e2.md) · *markets*
 - [London emerges as frontline in US-China battle over robotaxis](a507f9d0-c0b2-43e3-9e2b-7ea04dbdb8d4.md) · *technology*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](021321a9-c997-4a64-9978-3ca721254190.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](03c5f19b-34e1-46a3-9ece-1f3dbbcecdb2.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](0ba4d934-7f36-431c-b38c-4c3881ce0821.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](1b05170b-4999-4d18-b63f-00347de7e685.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](22593517-e989-4e1d-a3c1-552bfecdf8a4.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](2a30ee28-ea58-462e-a1a9-fcee670015e9.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](2a7304d1-d639-4016-8092-c5ae73b50b75.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](2a8fb999-38ec-4757-b300-39386587d98c.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](2ad5b955-8298-4945-b2c0-a400bc50a8d9.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](2c134ec6-e683-49ab-a1b5-242d0321289e.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](307234f2-5037-438c-80f3-b16e05515623.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](3a9b3e28-ba23-41ec-b620-9f9df5fe201d.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](3ac55a95-9fd3-4949-a18e-fd9683b13f4e.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](41333ac7-69ea-46aa-a4f8-bfcd23c16878.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](4797c77a-4637-4301-8b48-0004ebd947e9.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](48be0c3d-0a37-4aac-be47-f15f7f1761b8.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](48e805dd-2c78-4221-bff6-0f5260ede062.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](534a6a04-7fc6-40cd-8c3e-4c692a850aa7.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](5efe6d4e-b959-4556-97a0-52b865fba032.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](60702334-5d3e-4b20-af8b-08e6b72178f3.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](63be9179-5d74-460d-a7c2-8dc4501f79df.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](67012a80-f549-4876-a26f-1ada91af3067.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](67f4749b-1c76-4569-9a0e-34c2c8bb6e70.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](67f88e51-1a4a-4d4a-b0a1-465b15f76e03.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](75c02717-7ae4-42b4-bad0-61782e7f2690.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](779cc5be-786c-400a-a94f-c10809423772.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](7bdf6f83-45a1-4b89-9e41-923dffe5b755.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](810ea24a-28cb-4f5e-b745-92a48828ad00.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](82d7f725-25cb-41cf-a8b3-5a96e3834a42.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](8c56be10-8ee7-43a5-8b9c-1b7c273f9214.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](8f4ba47f-b2a4-4e3a-9490-32b3af3f5acf.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](9762a416-25ad-427a-8055-495352b0dd35.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](a0e09661-7f2e-4fde-a7fb-14c05a7d69ef.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](b8073928-f4dc-45c2-ad30-4e8926bed784.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](b9cafa47-4a19-46f7-ba1d-160a657fa78d.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](ba8e33e2-1963-44b7-97ef-7ad7e154cb90.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](c5fbd184-5c90-4f68-99b9-ea2c4f9b5154.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](d4eb14df-594f-4c8c-8e14-9c36d52787bf.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](d7727730-d6b6-4454-88c4-77b3f850da7c.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](da1ee1e4-1b24-42c0-bcfe-642245ec353f.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](da99653c-0373-4d91-918e-a8039e73ba48.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](da9c0bb2-5e12-4956-8cd2-05e101524f2f.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](e5901295-937c-4b4a-997c-b38a42ae17e4.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](ee6d1f08-fdde-405a-9bf1-62a2db0874be.md) · *ft*
+- [US capture of Maduro as it happened: Trump says US will ‘run’ Venezuela](f8249bb5-5855-4b3d-8924-53675a6bdf4c.md) · *ft*
+- [Donald Trump’s strikes shock Venezuela’s capital](be298195-ad2c-4328-a20f-88a6a4b59868.md) · *ft*
+- [From rising revolutionary to Donald Trump’s captive: Venezuela’s Nicolás Maduro](689b7aa1-e912-43bc-b536-6c90ef0aa7bc.md) · *ft*
+- [Maduro is out but what comes next for Venezuelans remains unclear](43e887d2-ffe8-4443-badd-560b76071277.md) · *ft*
+- [Trump now owns Venezuela](43888865-8e3c-44fa-8901-54b8d21103f6.md) · *ft*
+- [How the US’s audacious operation to capture Nicolás Maduro unfolded](7772cf0f-c5ab-4d9c-b9a2-aa2164049c5e.md) · *ft*
+- [How will Donald Trump ‘run’ Venezuela?](8e3b1a88-b037-457c-8ca8-798f203b6011.md) · *ft*

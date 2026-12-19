@@ -1,10 +1,12 @@
 # 2025-07-03
 
-100 articles · [July 2025](../README.md)
+107 articles · [July 2025](../README.md)
 
 - [Letter: What the prime minister’s industrial strategy lacks](841740b9-4e3b-4cc8-a40b-04f739dd215b.md) · *ft*
 - [A year in, Starmer faces growing dissent](fc73482b-cc9e-46f2-9071-86ff91c4a1de.md) · *ft*
+- [Letter: Democratic mayoral pick for Big Apple is no radical](57bff8c5-b898-4561-ad76-5c4fedc1c376.md) · *ft*
 - [Letter: Interesting train of thought](b8fef98f-ffc1-4999-8bd2-25cc07c9e2b1.md) · *ft*
+- [Letter: Subsidies hide real price countries pay for continued coal use](71a5363e-c4b1-49b3-8e15-e14f20bbe1d5.md) · *ft*
 - [Running one of London’s top restaurants is a high-wire act](8d9e1669-9848-4e0a-aba9-0798ee10fb1d.md) · *ft*
 - [Transcript: The mad dash for trade deals](1254c5f0-a872-447a-be3d-1729903bf595.md) · *ft*
 - [Is the US heading for a debt crisis?](0dfc60db-5abc-405a-b9b5-08095f099d91.md) · *markets*
@@ -24,9 +26,11 @@
 - [China’s central bank seeks European lenders’ advice on low interest rates](49a99725-c35d-4d2d-b4cd-aa594f473696.md) · *ft*
 - [Stop telling women they are cautious investors](9b60c729-f6fb-4eb9-bfe7-1290a38b4677.md) · *ft*
 - [ECB officials question whether euro has strengthened too much](d9ecb4b4-5056-4182-8163-c54b41e35a0b.md) · *markets*
+- [Richard Rogers at Sir John Soane’s Museum — high-tech architecture meets neoclassicism](0f39e254-f52e-44f5-b57a-2cdb6cccbeb0.md) · *ft*
 - [Postcard from Iceland: for one day of the year, fishermen are the stars](8e9056fc-5e3a-4202-8393-11e0094903df.md) · *ft*
 - [Cultural patron Pooja Singhal: ‘I want to make Pichwai a household name’](c1468ca7-ddf4-4086-8bec-2688b4299a97.md) · *ft*
 - [Whose job is safe from AI?](b67bcbaa-67b9-48f8-ad4d-4cd6f9bdc1b7.md) · *martin-wolf* (technology)
+- [How to wear white crew socks off the court](f8dd6391-3c8b-4eb5-a928-acb27a2e8f7d.md) · *ft*
 - [Starmer’s next fight with his MPs: special needs funding in schools](482da0f5-c4e0-436b-9b71-da9198b4fab8.md) · *ft*
 - [Poland’s clean energy usage overtakes coal for first time](ae920241-597e-49d9-a4b9-bfdfa9deabb6.md) · *ft*
 - [How hopeful can we be about AI climate tech?](bd835b8f-e39a-4e5f-84d0-2fb019b47b80.md) · *technology*
@@ -36,6 +40,7 @@
 - [Irish mogul Paul Coulson insists on $300mn to walk away from Ardagh](af4633de-7a5f-4691-a265-6d00ad863164.md) · *markets*
 - [Meta’s AI climate tool raised false hope of CO₂ removal, scientists say](69220fea-9c9a-4f55-9118-65d2660c85d4.md) · *technology*
 - [Japan’s great unsticking has begun](d742fa39-e55e-4b76-b7f7-b8d40775d936.md) · *markets*
+- [Private equity’s clash of the titans](40d4ceea-1647-4544-9a59-21e468afe778.md) · *markets*
 - [Transcript: Is the US heading for a debt crisis?](0b9ed184-4490-43bd-b9d1-f02478c3f260.md) · *ft*
 - [Can Volkswagen reinvent itself for the electric era? | FT Film](bb5be2f6-f429-4953-ab56-f44e43c40889.md) · *ft*
 - [Chip software makers say US restrictions on sales to China lifted](36b12cb9-68d4-4e31-84e8-6d96d676b45d.md) · *technology*
@@ -75,6 +80,7 @@
 - [Stablecoins might revolutionise payments, but what if they don’t?](e80ddcf1-9ad0-45cf-acc5-f9154c817250.md) · *alphaville*
 - [Paramount settles one conflict, and sparks another](74d1b1e2-ad9e-41a1-b99a-e984855dfbaa.md) · *lex*
 - [Positive payrolls surprise vindicates Fed hawks in June](655310c5-7c70-4329-88c2-0adc03534a3d.md) · *ft*
+- [Hot Milk film review — a sweltering tale of mother-daughter codependence](38f8e2e4-1b72-4705-b4a6-9434a168f641.md) · *ft*
 - [The Shrouds film review — David Cronenberg melds grief and AI in darkly funny thriller](db9e1014-9f49-4634-bd51-d1fce9799510.md) · *ft*
 - [Full EU-US trade deal ‘impossible’ before deadline, says Ursula von der Leyen](f8e50068-2f1d-4c32-9e90-eb107a293f28.md) · *ft*
 - [Glovo pauses ‘heat bonuses’ for Italian food delivery workers after backlash](d87ae9b1-e18b-4369-92d5-51d16c6e694b.md) · *technology*
@@ -99,6 +105,7 @@
 - [The dilapidated dollar](4e70fcdd-6461-4f9b-b073-932bf3c7ef55.md) · *markets*
 - [FirstFT: Trump gets his Independence Day present](235feeee-13ec-40d7-a291-802c24e11b94.md) · *ft*
 - [Such Brave Girls season 2 review — BBC sitcom is still unremittingly bleak and funny](a5d3577c-ba38-4786-af7c-104092e40b7f.md) · *ft*
+- [Russia becomes first country to recognise Afghanistan’s Taliban government](15b7ee70-55ef-4b0c-ade1-773b644805f0.md) · *ft*
 - [Donald Trump’s ‘big, beautiful bill’ provides windfall for US immigration crackdown](e0e53112-dd23-4dec-9454-635ecf88d807.md) · *ft*
 - [FT Crossword: Number 18,098](d1c2afa0-ecb2-4f24-9808-a8c42f91d085.md) · *ft*
 - [Sports super-agent Jonathan Barnett accused of rape and assaults in US lawsuit](e4b59d5c-04a5-4e60-8050-1d261b6e90e9.md) · *ft*

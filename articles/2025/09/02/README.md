@@ -1,10 +1,13 @@
 # 2025-09-02
 
-71 articles · [September 2025](../README.md)
+95 articles · [September 2025](../README.md)
 
+- [Homegrown robots help drive China’s global export surge](cf427f83-89b2-4912-8f79-0f367ab6e553.md) · *technology*
 - [India’s GDP growth number hides economic troubles](e4ed53c7-9f0f-45dd-99ba-6be6c94f30cc.md) · *ft*
 - [Letter: Stablecoin adoption has been good for the dollar](840b5a88-ac14-4145-9901-1ffbba39bd56.md) · *ft*
+- [Letter: Hope plays a vital role in fending off populists](a1b55900-9990-464b-b015-58623657bace.md) · *ft*
 - [Letter: Power-hungry data centres require sustainable solutions](9a0f8cea-bc38-4187-996f-8202e62ec8d4.md) · *ft*
+- [Graduates turn to masters in management in tough jobs market](ae684969-085d-45a3-aca1-3b9551dcda15.md) · *ft*
 - [Gold price vaults past $3,500 to new record](0bae0261-021e-40ea-bea5-ee715c2c4f74.md) · *markets*
 - [Russia suspected of GPS interference on EU official's flight](481b9f17-5234-418e-afa0-9116a3110675.md) · *ft*
 - [Ex-KPMG executive targets £1bn valuation for his own accounting firm](b066f4b3-49a6-44e8-abc4-1e80717e71d0.md) · *markets*
@@ -13,63 +16,84 @@
 - [Where the wild things are: can my home be a haven for nature?](c00772dc-734d-4396-bea2-e341ba5bc5c8.md) · *ft*
 - [Six of London’s best noodle spots, by Bao restaurateur Erchen Chang](61e68b8a-494f-4280-80f5-2378cb698238.md) · *ft*
 - [Business school teaching case study: Divestment or engagement?](d7c820d4-bdc0-4464-b218-956b91639bfb.md) · *markets*
+- [The Americans moving to wartime Russia for ‘traditional values’](7ef63497-7445-4b9d-b10b-97dea3c38263.md) · *ft*
 - [Is there a future for the ‘Amazon of Africa’?](cb7319c9-3483-43f8-872c-b722ac849716.md) · *technology*
 - [How Novartis got ahead on ‘incredible’ cancer breakthrough](a955b66c-89ac-4d2f-83dc-2b93baa4d56a.md) · *ft*
 - [Oil and gas industry touts ‘tiebacks’ to boost North Sea production](bbe54087-b5c4-475e-9c47-bca28a9570c9.md) · *markets*
 - [Asian and Middle Eastern investors avoiding US, says private markets giant](cdc46563-d04d-45e2-bfab-e0a85287456b.md) · *markets*
+- [The good stress guide](84fba57a-5e33-49ef-914d-ba5e92d25020.md) · *ft*
 - [The bougie fashion events helping US shoppers forget tariffs](5b00577f-0787-412a-97e7-e23f5dbc489e.md) · *ft*
 - [UK fintechs explore buying US banks to speed up push for licences](775d8465-5200-41db-9c56-edfeb59308bf.md) · *markets*
 - [How secretive hedge fund Magnetar went all in on AI](17e67627-cca0-47c1-8c1c-8a2a67a2148e.md) · *markets* (technology)
+- [Jair Bolsonaro’s trial nears close as US-Brazil relations plummet](ab330086-6e2b-46b0-ac3b-68706d820793.md) · *ft*
+- [Choreographer Alexei Ratmansky: ‘The war changed everything’](1be04841-5352-4d01-b335-e933f72ec2a6.md) · *ft*
 - [Israel readies for assault on Gaza’s largest city](2bffa41e-1d18-46c6-a7b4-ccd1f77a2f39.md) · *ft*
+- [Developing countries swap out of dollar debt to cut borrowing costs](36f82232-d970-405c-97f6-8ce98725684b.md) · *markets*
+- [House of Day, House of Night — Olga Tokarczuk’s mosaic of memory, myth and misfits](78860a9f-5c63-497f-8e11-6478735cc116.md) · *ft*
 - [How can I protect joint family money?](7870f136-fb89-4d32-a599-ba57598181c4.md) · *ft*
 - [‘How do we get out?’: Inside an epic hedge fund bet](cc67215e-b7ad-4c77-b27a-fb386fa2526b.md) · *technology*
+- [Greece suspends 5% of schools as birth rate drops](e5e9c280-5bfc-4050-8c78-85508a99048b.md) · *ft*
 - [French banks pay over the odds for Bayrou’s gamble](8140635d-78a7-4f60-a5b4-ff3c5cebf211.md) · *equities*
 - [Apollo to launch $5bn sports investment vehicle](e1b55c1a-a5f7-4d4d-b83a-5b668f7d806f.md) · *markets*
 - [US sliding towards 1930s-style autocracy, warns Ray Dalio](b86bd33b-b3e7-4485-8b1c-6f01e639dd04.md) · *ft*
 - [Labour needs to give up magical thinking on ‘reform’](0e568d34-083f-4d04-9854-d23041fe89d0.md) · *ft*
 - [Transcript: Russia suspected of GPS interference on EU official’s flight](383dab81-01bd-4e7d-994a-3988be8b7c7b.md) · *ft*
 - [Should a machine arbitrate a row with your boss?](d193ac40-dcdf-4b17-bc54-9de484d65aac.md) · *technology*
+- [Indonesian rage over MPs ‘opulent lifestyle’ reflects deep economic discontent](5f44a15e-74de-4024-a604-5b717f7d09fc.md) · *ft*
 - [How Meta is using the Trump administration to lobby against EU tech rules](2647615e-489f-4c5c-a3cd-f894e031a6ea.md) · *technology*
 - [FTAV’s further reading](705efb7e-de4e-48a9-a421-88780098e420.md) · *alphaville*
 - [Why the market is ignoring the attack on the Fed](3a809f98-c2f8-4a13-9b23-d29b15759cd3.md) · *unhedged*
 - [Chair of whisky maker Suntory steps down after police probe](3e6aa17f-7408-477c-a39e-0189abe2d07f.md) · *ft*
 - [Russia says China has agreed vast new Siberia gas pipeline](52d3b560-7ee7-4aad-aebf-21270d661ced.md) · *markets*
 - [Monte dei Paschi adds €750mn in cash to Mediobanca takeover offer](75596fa0-a071-4be0-ae94-a5675778b172.md) · *ft*
+- [Pound falls as UK long-term borrowing costs hit highest level since 1998](ca7c4ca5-029e-4675-b7bb-702e6a1c5f8f.md) · *markets*
 - [Rothschild strikes deal for Middle East business as banks chase wealthy clients](451c9cc2-c26b-44f5-b2f5-f1f25dfaad22.md) · *ft*
 - [Starmer considers digital ID rollout in bid to tackle illegal migration](8fb84dce-f902-435b-8832-45fbc5994ace.md) · *ft*
 - [Keir Starmer’s new star players won’t fix manager’s strategic drift](03226829-2788-4599-8dde-17ee89123392.md) · *ft*
 - [How much does it cost to feed a bank regulator?](28ea83b6-65b7-4979-8b3d-82c90bf0ecac.md) · *alphaville*
 - [Software becomes the next frontier for building quantum computers](51f293fb-4e43-415b-80a6-516c7b2932ea.md) · *technology*
 - [Eurozone inflation rises to 2.1% in August](e9d7295f-9d93-453a-910a-d5861fe74a70.md) · *ft*
+- [A European deterrence force is a prerequisite for peace in Ukraine](ad46d49a-a909-48fa-97e0-3e2f66d3f877.md) · *ft*
 - [How JD Vance’s hometown fell foul of Trump’s clean energy cuts](d11fab1f-cd00-4e5f-9474-d5d6e9a7dc77.md) · *ft*
 - [Eurozone inflation remains steady, keeping ECB on hold](e281c3be-9cfe-43dc-91c1-6a96bd42fa29.md) · *ft*
+- [Zack Polanski elected Green party leader](c72370ab-f30e-456c-a444-e49be40d5256.md) · *ft*
 - [Kraft Heinz announces break-up a decade after megamerger](326f5a89-c562-46ef-b6c5-1816d55cb39c.md) · *markets*
 - [Spain’s Pedro Sánchez accuses judges of political bias over wife’s corruption case](4a5aa730-39b4-4e01-a36a-7048ea4c2a3f.md) · *ft*
 - [How farming inspired the EU’s affordable energy plan](cfc3ec70-7a15-4b16-ac92-d6d4360aafb0.md) · *ft*
 - [Klarna revives New York IPO plan with valuation of up to $14bn](2e149c83-5019-42d1-99ad-727eb30266bb.md) · *markets*
+- [Bridge: strong tempo play by declarer puts defender to the test](c020e5b6-b118-46a7-b302-8886418bbac6.md) · *ft*
 - [A compelling Lady Macbeth of Mtsensk at the BBC Proms — review](c8182f7f-39a4-409a-ae2e-8a44cf276679.md) · *ft*
 - [The Fed is getting slowly Cooked](883bbfc7-8b70-4ae3-9eea-cbabc038b1d5.md) · *ft*
 - [Jaguar Land Rover says production ‘severely’ disrupted by cyber incident](ba88baca-cd59-48d3-a982-e73c9401b85a.md) · *technology*
+- [Asda owner TDR Capital among suitors circling Costa Coffee](b1b660fd-7f6e-4604-8719-896c1922042a.md) · *markets*
 - [The Guest — a gripping gothic tale of rich and poor](f75983e2-3d58-475e-93f0-94b11277199c.md) · *ft*
 - [Condé Nast appoints Chloe Malle to run American Vogue](867b10e3-ce85-4cae-823d-c4777e0cdc97.md) · *ft*
 - [Elliott launches campaign against PepsiCo after taking $4bn stake](a7c763c9-4d5d-482a-83d2-8e11dae8fea3.md) · *ft*
 - [US stocks fall as global bond sell-off deepens](cf711815-09dc-4ef3-8bb7-de6b7cb1fb24.md) · *equities*
 - [The UK is a fiscal saint, not a sinner](bd3d5155-0f7e-48f5-bfb5-8c7bfbba1204.md) · *markets*
 - [Turkish stocks fall after court ousts Istanbul opposition leadership](f65e216b-f9ff-4315-b9ff-0d6d41819dfe.md) · *markets*
+- [Modelo maker hit by lower beer sales to Hispanic consumers in US](9ed54cbc-4a5d-4404-9467-2deb69e34b08.md) · *ft*
 - [The Avignon Federal Reserve](a6b2dd2e-6bfb-4aea-9d7b-f04f068da704.md) · *alphaville*
 - [How AI models can optimise for malice](7f144b98-5d60-4927-927d-d298b862046c.md) · *technology*
 - [Judge blocks Donald Trump’s deployment of National Guard in California](05a6ea8b-3736-4c26-b982-8b34494bf8dc.md) · *ft*
 - [A first look at RH in Paris](df4ca37e-fc10-4dd7-ac2b-ace1b3decd03.md) · *ft*
 - [A Scandal in Königsberg by Christopher Clark — beyond belief](b4a137c0-91ea-413a-94bd-ff1737fedf7e.md) · *ft*
 - [Axes of Evil: UBS’s bubble trouble](e312c746-77fa-4f8d-85b3-b1ca78c8bdef.md) · *alphaville*
+- [Five organisers of UK protests in support of Palestine Action arrested](2d4b7866-597b-4354-b3bc-1456692302ed.md) · *ft*
 - [Jane Street revenue eclipses $10bn in a quarter for first time](c1d7ba02-3983-4940-b3ef-1f4e28094fa7.md) · *equities*
+- [Air Lease to be sold for $7.4bn to investors including Apollo](ad5ac7c5-ddd0-48b3-9e21-cbe11aff5c7d.md) · *ft*
 - [US curbs TSMC’s tool shipments to China](30f0041d-9095-45fc-84d4-e235f3f1ee43.md) · *technology*
 - [Nestlé’s CEO ousting makes case for corporate ‘veep’](4b5d9f4e-145e-44ed-a904-9a0714250406.md) · *lex*
 - [Kraft Heinz break-up won’t bring home the bacon](caa5815b-dcb8-4c30-ae55-3a4af418799d.md) · *lex*
 - [Russia’s reckless jamming of GPS systems](0da88c58-6427-4feb-80d9-0718a7b7f141.md) · *ft-view*
 - [UK in advanced talks to build warships for Denmark and Sweden](c84e2df3-2cc0-453c-9f11-b1db1ba99b28.md) · *ft*
 - [OK, Doomer](15264fde-0491-4e33-b27a-c40596ab2ab5.md) · *ft*
+- [Google shares jump after judge refrains from ordering break-up](25863491-1f19-4deb-95a2-fa18ee84eabb.md) · *markets* (technology)
+- [US strikes ‘drug vessel’ in Caribbean as Washington raises pressure on Venezuela](fc46d955-a5e6-4b5b-bdde-ba328b8f69b1.md) · *ft*
 - [FirstFT: Bond market sell-off deepens](0f7932a3-1516-45f7-aefd-35ecaa8263ba.md) · *ft*
 - [Interview: Ray Dalio](d130beb3-b567-4323-aa40-a48bc9e92a41.md) · *ft*
+- [FT Crossword: Number 18,151](7614f9c2-e77f-4076-8493-1ef41556c2f9.md) · *ft*
 - [Thames Water creditors pledge more investment to try to seal rescue deal](e84ae3d7-665d-4473-a70a-3d06a4c41f78.md) · *ft*
 - [Xi Jinping hails ‘unstoppable’ China at landmark military parade](fa6920ef-d731-47dc-ad52-7d66d9ace256.md) · *ft*
+- [UK does not know exact cost of Afghan data breach, watchdog says](d7f80117-5ae2-4b21-824e-3e3960ccffae.md) · *ft*
+- [Overseas student levy to hamper growth beyond the South East, report warns](309fc264-710b-4f69-a3fe-5e5177ed4ae7.md) · *ft*

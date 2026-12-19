@@ -1,15 +1,44 @@
 # 2025-12-31
 
-11 articles · [December 2025](../README.md)
+40 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,255](f11388ac-6248-4ad9-b548-8e4e5d87b805.md) · *ft*
+- [Letter: Brussels right to resist calls to undo social media curbs](df68c83d-0364-4da7-9ca7-02996861a8dc.md) · *ft*
+- [Letter: Tulip hoarders also thought prices would go on rising](b4ed169c-b1c5-4ccd-84d8-29e7669fbfe6.md) · *ft*
 - [The upstart exchange drawing traders to the world’s best-performing stock market](df013c43-376a-44bf-84e6-0d8b2695fe8b.md) · *equities*
+- [Letter: Switzerland’s square flag is just one reason it’s different](3c059f13-baf0-406a-86e1-98b25632f32a.md) · *ft*
+- [Tech Tonic: Defying death](07006752-0c6a-47fd-931e-3dcaa20a6073.md) · *ft*
 - [As digital scams surge, who’s responsible?](0e8fc7fe-1738-48b1-9f6c-b85c78f8059a.md) · *technology*
 - [Untold: Toxic Legacy, Ep. 1](344f7a87-2eef-4b03-a57c-e63cdf406127.md) · *technology*
+- [Predicting 2026: Will Trump and Musk officially reunite?](a1d8025e-2c0c-4dbd-8bc8-0589c6126c88.md) · *ft*
+- [How to throw a sensational New Year’s Eve party](e08db89d-6e38-4edc-95bc-5be28e7b8690.md) · *ft*
 - [AI forecast to put 200,000 European banking jobs at risk by 2030](71e12f85-1edb-4156-8cb5-3fe8aef36d93.md) · *technology*
 - [Zipcar’s business model is an evolutionary dead end](71b356e5-3a83-4d79-8cbf-8f0d1b453595.md) · *lex*
 - [Can AI really help us find love?](fd044ddf-9a98-4282-ac0a-f7a9de060f58.md) · *technology*
+- [What to read in 2026](5de26a95-b04e-4829-bea3-da9fbcd621fd.md) · *ft*
+- [EU to launch carbon border tax despite opposition from trade partners](9e4afe62-b474-478e-ac88-fa1417064e5f.md) · *markets*
+- [Forecasting the world in 2026](8ed9aed7-18cc-41f3-bdcc-5a04c856fe5b.md) · *ft*
 - [Trump Mobile delays plan to launch gold-coloured smartphone this year](29fc1e75-7bec-4011-acc3-603e51cf9fe2.md) · *technology*
+- [US fines for dirty money drop 61% as Trump retreats from enforcement](46826bb8-16be-4301-a4fc-cb73231e8987.md) · *markets*
+- [Will I be responsible for unpaid tax on my late mother’s estate?](202bcb3d-2095-4dd8-9b37-e4bac64e66e5.md) · *ft*
 - [European investors must brace for a year of geopolitical instability](e243e43e-bd23-4d78-b958-9861eb07b692.md) · *equities*
+- [‘There’s a real dislike, even loathing’: why voters hate Starmer and Reeves](19958c3d-62e2-476d-a613-b0334a562321.md) · *ft*
+- [Reinsurers extend profit boom as they cut cover to cope with disasters](462393bf-26e4-4969-9747-28164e94eb79.md) · *ft*
 - [Number of festive drone shows in UK hits record levels](4479ecf5-5267-4346-89e2-07c2605c5fa2.md) · *technology*
+- [Transcript: Predicting 2026 — Will Trump and Musk officially reunite?](5a03fb8b-9459-4517-83e8-93bc600287a0.md) · *gillian-tett*
+- [Xi Jinping hails China’s rising ‘national power’](fc8efdaf-a90c-45b9-912f-192ae1720e6a.md) · *ft*
+- [Labour and Tories are wrecking an election rule of thumb](91e5dbae-7b1a-422b-88d1-b99c183c3e71.md) · *ft*
+- [Can Donald Trump save American coal?](6276a318-e894-4e24-b156-deece20507a5.md) · *ft*
+- [Bridge: Any long suit is worthy of your veneration](bc354acf-edc8-4f5c-ae74-01e174d9374f.md) · *ft*
+- [How Kiko Kostadinov’s kooky designs for Asics changed the sneaker game](83ef6060-20e7-4e67-a6c8-8db00fe77d3e.md) · *ft*
+- [Revived Siemens Energy fends off activist call for wind spin-off](3748c441-e817-4fba-af32-37c98951b315.md) · *ft*
+- [Israel’s allies condemn ban on dozens of aid groups](7abb519c-ebb6-493d-8637-5a25ff508e5d.md) · *ft*
 - [The winners and losers of trading stocks around the clock](09c7ecc7-ff73-45fb-a11e-043ddeffe6d7.md) · *equities*
+- [Syria removes Assad family from banknotes in currency relaunch](213ca9e4-7348-4ea0-8fb7-3d7a622cc4d1.md) · *markets*
 - [Global stocks post third straight year of double-digit gains](7c8ead64-23f8-43ec-812e-0e24df326b07.md) · *equities*
+- [Companies line up $1tn of asset sales as activists push break-ups](97cacdb5-c9e6-46c4-a8aa-ec564017a278.md) · *ft*
+- [Canada’s ‘man of steel’ calls for US-style protectionism](03e956b9-4cac-4086-9e15-0ef125d4bd20.md) · *markets*
+- [Labour accuses shadow attorney-general of ‘conflict of interest’ over legal work for Roman Abramovich](502e1734-d0cc-4aa9-8ab3-b72bee72c747.md) · *ft*
+- [Trump media group plans new token with Crypto.com](30c65e6a-4430-46c1-8aed-fbae7e76d0af.md) · *markets*
+- [US sanctions four traders it says are shipping Venezuelan oil](ddcdb2af-48a5-457f-a306-0dae538e9c74.md) · *markets*
+- [Keir Starmer says he is frustrated at pace of change in New Year message](d75aa177-9447-4acf-92c7-516b5446d273.md) · *ft*

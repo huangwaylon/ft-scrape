@@ -1,6 +1,6 @@
 # 2025-07-18
 
-126 articles · [July 2025](../README.md)
+127 articles · [July 2025](../README.md)
 
 - [Letter: AI threatens extinction for lesser used languages](cd0ab612-a23e-40c9-8ceb-b1f3412566ce.md) · *ft*
 - [Letter: Cyber crime is not limited to organised threat actors](6cbf0960-a1ba-4cd8-8031-43accf97831d.md) · *ft*
@@ -126,5 +126,6 @@
 - [Letter: In praise of Daniel Egneus](126e3a37-a917-48a9-844a-85646d73a963.md) · *ft*
 - [Letter: Tariffs could energise anti-US leftwing parties](37fbfc81-fc89-492e-b66f-7064bfd24102.md) · *gillian-tett*
 - [Letter: Politics is not entering economics — it never left](8152211f-7fd4-488e-ada1-112a7281804b.md) · *ft*
+- [Letter: Moths have the answer](8c3c60ce-b658-43c1-8aaf-245866f8e994.md) · *ft*
 - [Letter: The power grid is key to climate change adaptation](76e4e16b-4fbd-4b21-84f6-017ce3459c58.md) · *ft*
 - [Letter: Engineering, not Latin, is how the Romans built their empire](6427d474-815c-4996-a7c4-86d561b2316f.md) · *ft*

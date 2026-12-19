@@ -1,6 +1,6 @@
 # 2025-08-05
 
-88 articles · [August 2025](../README.md)
+90 articles · [August 2025](../README.md)
 
 - [Correction: Stellantis production figures](a6a43b72-b146-41fe-ac53-518a4a0086dd.md) · *ft*
 - [Trump fires BLS commissioner, claims jobs numbers were rigged](63c5ed78-cf4d-47fe-88e1-3d58dc75e87c.md) · *ft*
@@ -12,6 +12,7 @@
 - [The lino of beauty: the ultimate kitsch comeback](cdc02046-67dc-4c8b-8ed1-bc2da2046003.md) · *ft*
 - [Weak business investment threatens global growth, warns OECD](67a6d06d-0ecf-4a8b-98d8-1b1254e49035.md) · *ft*
 - [How Donald Trump’s spending bill will boost Silicon Valley’s defence companies](1180de73-a5ab-42d5-8624-6ebc01db2d2c.md) · *technology*
+- [Moderation — real love versus the virtual world](4a480ca8-01d3-46c4-a541-7f92648de737.md) · *technology*
 - [The Fed’s dual mandate needs a rethink](c5295ad3-7eff-4c57-9877-596b5803769f.md) · *ft*
 - [Donald Trump’s Alaska LNG ambitions fall flat with Asian allies despite tariff pressure](2f7d0abe-75d6-4f8d-a76c-7bb42f4650eb.md) · *markets*
 - [How sustainable fashion specialists shop for clothes](afd5cdd1-006a-4c24-91ef-ba1a0435ee14.md) · *ft*
@@ -77,6 +78,7 @@
 - [Seeking refuge in the comic novel](ae3af202-d019-4bef-b599-72ad716875f3.md) · *ft*
 - [UK to pay for transport under migrant deal with France](4b2b033a-3f85-4c14-bbc2-fcfe3130d868.md) · *ft*
 - [Ion Iliescu, Romania’s first post-communist president, dies at 95](03c96ced-4b3b-4709-88fe-f55d5a46102a.md) · *ft*
+- [OpenAI releases open models to compete with China’s DeepSeek](4f7734a9-9f47-4f23-98f8-3083cd572663.md) · *technology*
 - [Linda Yaccarino appointed chief executive of telehealth start-up](3767058a-2832-4311-a452-18cbc3e3cb37.md) · *technology*
 - [Trump’s chilling assault on economic data](46b94fb5-24c6-4bd0-896f-d6b8f53a15f3.md) · *ft-view*
 - [Head of England’s water regulator to leave this month](929c9181-da0b-4a93-b402-6f39438b2821.md) · *ft*

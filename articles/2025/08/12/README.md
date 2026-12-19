@@ -1,6 +1,6 @@
 # 2025-08-12
 
-89 articles · [August 2025](../README.md)
+92 articles · [August 2025](../README.md)
 
 - [Zelenskyy sideline at Trump-Putin summit](285e395b-6a11-4f6c-b671-39b55ba1f972.md) · *ft*
 - [Letter: Drucker on charisma](2378c188-0774-4b4c-97de-eefc919eef78.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Reeves as Denis Healey. He never made it to PM either](6a572ea1-b8b4-4a91-956d-855e9070d20e.md) · *ft*
 - [Letter: A revolutionary mother and baby intervention](2afed1bd-8bf6-403f-993e-ae2fae09402f.md) · *ft*
 - [Pacifist Japan takes big step towards becoming major arms exporter](e7e7760a-a9de-4172-918d-7d7f9ccf4407.md) · *technology*
+- [India’s blended fuel success angers consumers](b70d8dcb-d625-4135-802e-624eebbd5d87.md) · *technology*
 - [Why the Mexican peso is on a tear](b19074f3-dadb-4acb-91e8-f454e4dd463f.md) · *ft*
 - [The lines between monetary and fiscal policy have blurred](07656692-89fa-4e06-9f1b-e9cac42dbb41.md) · *ft*
 - [Why the Riva still rules the waves](c883c61c-2cce-45bf-928b-4876597f4ba4.md) · *ft*
@@ -15,6 +16,7 @@
 - [Chinese triads and Mexican cartels exploit US cuts to wildlife aid](8339277a-5db2-4ed6-83a8-3ca06e6d872b.md) · *ft*
 - [Europe builds for war as arms factories expand at triple speed](ce617187-43ed-4bec-aebf-b1b346c4cfb1.md) · *technology*
 - [Scania to export half of trucks built at €2bn China plant](34a6b501-57d8-4177-90ac-cdfe1f8dc8fc.md) · *ft*
+- [Oyster forks aloft! Why I will always defend the British table setting](3b6d3b3a-af9a-4037-b199-0af83072c841.md) · *ft*
 - [Google and IBM believe first workable quantum computer is in sight](2fe4b1a3-b0d3-403a-bdd3-f033b3e5e56a.md) · *technology*
 - [Gaza in spotlight as Edinburgh Fringe venues cancel shows](09e1565a-ac06-410f-9079-524a17e63045.md) · *ft*
 - [Why London is falling in love with Ukrainian food](34ea39e5-abd5-4ec8-b94a-f62f5a85042f.md) · *ft*
@@ -82,6 +84,7 @@
 - [China’s new canola tariff heightens trade tensions with Canada](620eb83e-44b5-4e7b-b6fd-793f3bf6f1ea.md) · *markets*
 - [Shell loses legal claim against US LNG operator Venture Global](4d4da7f5-982d-44db-8bb8-9d85dc62a3fd.md) · *markets*
 - [Routine AI assistance hits skills of health experts performing colonoscopies](74b82366-1ea1-4f90-80aa-e84a1e655d28.md) · *technology*
+- [Letter: The ubiquity of Comic Sans, a font born in the ’90s](16b27c56-8166-4cd2-96cf-269d673bf42a.md) · *ft*
 - [Letter: Vaccine hesitancy and the role of social media algos](4c1d41f2-74d8-4175-a623-5ad14438096a.md) · *ft*
 - [Letter: BA analogy is not one the stock exchange should use](da645ca6-3616-4fec-b6d3-6b30802772e3.md) · *ft*
 - [Letter: Aid community should seize opportunity AI offers](633df02a-884f-4102-a5e8-d784a5ecd9dc.md) · *ft*

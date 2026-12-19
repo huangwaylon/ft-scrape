@@ -1,25 +1,72 @@
 # 2025-12-18
 
-21 articles · [December 2025](../README.md)
+68 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,242](5b76d7a5-099d-43a4-a995-00bcf468dc63.md) · *ft*
+- [South Korea’s market moonshot is a model for other economies](9762980f-38f9-4169-886f-651dc925aeb3.md) · *ft*
+- [Letter: Leave and Remain Tories could quit in this scenario](25b756de-5c8e-43eb-88c8-3b0476d530f0.md) · *ft*
+- [Letter: HS2 — a runaway train?](66075f54-d59d-4ac2-bd12-b83730651dd9.md) · *ft*
+- [Letter: Phasing out animal testing can give western biotechs a real edge](2427002a-eabe-42f8-8324-0da1088643bd.md) · *ft*
+- [Japan’s $580bn hidden asset? In the back of the cupboard](40a7158a-dfb9-4ebc-b0b3-816b5a173bbe.md) · *ft*
 - [Scammers, spies and triads: inside cyber-crime’s $15tn global empire | FT Film](bdc7797a-90a0-4e86-91a6-9505d10f1712.md) · *technology*
+- [India’s central bank governor cheers ‘goldilocks’ economy](c8810266-00f2-4ae6-91ea-a33cb25b22a3.md) · *markets*
 - [Oilfield service companies pivot to data centres as drilling market slows](bb16cda6-157b-4d23-9c3b-c2a699d919f3.md) · *technology*
+- [The exhilarating artifice of Seydou Keïta’s portraits](9aad1d5e-0fa7-45fd-ade5-28b81c4acb53.md) · *ft*
+- [The coming battle over the EU’s budget shake-up](5d46d849-44b1-4d4f-81d4-5a5d86c5baca.md) · *ft*
+- [Fred Again: USB002 album review — foot-to-the-floor club music](819eccd6-d23c-4ff7-96f5-846e7e0d951d.md) · *ft*
+- [How to host a midwinter feast at Hepple Estate? Just add gin](f82b4c23-571c-4e4c-8678-20abc2d66252.md) · *ft*
 - [Putin’s retaliation threat over frozen assets rattles EU capitals](616d7c24-fbb6-4830-aa6c-77d362b5fddb.md) · *equities*
+- [How a Swiss compromise could save UBS billions](b39565bf-2064-4c91-9893-400c53b93c60.md) · *ft*
+- [Berlin launches ‘Germany Fund’ to lure private equity investors](52c783ca-fe28-4775-8220-986d1b268f60.md) · *markets*
+- [Canada defends US exemption from global minimum tax deal](89b0ffed-b9d4-4228-b4c7-bff508481cfa.md) · *ft*
 - [Rocket Internet accused of marking down start-up stakes to ease buyouts](cbe24118-1c60-4f3c-acb8-9ace586246fa.md) · *technology*
+- [Elliott gears up to list Barnes & Noble and Waterstones in London or US](3429297f-f565-454f-b0d8-a1e8e1a54d06.md) · *markets*
+- [Auditors raise red flags at public body run by Ben Houchen](1a60ac42-59a7-4947-8c2a-59052cbf5529.md) · *ft*
+- [UK to water down regulations for financial benchmarks](7567fb4e-b9de-402c-9357-687c456b17f8.md) · *markets*
+- [Private equity’s ‘steady eddy’ gets rocked](c906697f-7d27-459b-aa70-c0e4f0d105a0.md) · *ft*
+- [Australia to tighten hate speech laws after Bondi attack](7d0cbfcb-fa69-482d-a301-77932173234d.md) · *ft*
+- [Donald Trump defends record on economy in combative White House address](adb74c0d-0df5-4ce7-9d2f-ad4a2dd65ff3.md) · *ft*
 - [Zelenskyy to confront De Wever in stand-off over Russian assets loan](b4a8e32c-34c9-41dc-a8b6-e7765a7479a0.md) · *equities*
 - [FTAV’s further reading](de99987d-0f2f-4b96-8608-1f3040e046ba.md) · *alphaville*
+- [US approves $11bn arms sale to Taiwan](feda40da-5297-43f8-80a0-a5252e6bc89e.md) · *ft*
 - [Two views of AI and Big Tech](5e7c35c0-1804-4923-b387-630bd74c6ffc.md) · *unhedged*
+- [Transcript: Trump takes aim at South Africa](7d8bbbc8-15b7-49e1-abb6-2532c85201e9.md) · *ft*
 - [Malaysia’s data centre boom and TSMC’s Arizona acceleration](6a686141-4880-412e-adf9-63e1a032aad0.md) · *technology*
 - [EU leaders vow to agree funding for Ukraine](59ae380c-0eec-4edd-a1a0-92ae776af9f1.md) · *equities*
 - [Could revealing Rishi Sunak’s cowboy boots ruin Brex-Tex relations?](82d21008-2378-4ba5-9937-631ef7fa1ce8.md) · *alphaville*
+- [Expect more militant industrial relations under new Unison leader](1877bce1-1de5-428f-9bec-c7ad5d2f4b9d.md) · *ft*
 - [Meta’s Yann LeCun targets €3bn valuation for AI start-up](d88729c0-c44f-4530-b888-bafa29ee0446.md) · *technology*
+- [Meg O’Neill, the former Exxon executive tasked with turning around BP](f9c7c44d-ed51-42e3-a998-80c07c02fe01.md) · *markets*
+- [How Jenson Button sped into fashion](1f715ff4-5b2c-4cee-8b73-142f3001e362.md) · *ft*
+- [US activist targets Premier Inn owner Whitbread](aec5b68b-f48f-4dbe-a087-027eabef731a.md) · *ft*
 - [Trump media group agrees $6bn merger with Google-backed fusion energy company](1e1978d5-535b-4241-872f-38db778df694.md) · *technology*
+- [US green hydrogen industry pins hopes on Europe](34d463ca-9268-4b71-ae7d-90cf172b1242.md) · *markets*
+- [Bank of England cuts rates by quarter point to 3.75%](717c3ac9-c750-41bc-b74a-163ae1c5b103.md) · *ft*
+- [Food production no longer profitable for English farms, says review](cd2a25cf-2834-4c96-a92f-0f593ee18d3e.md) · *ft*
 - [Monetary Policy Radar preview: the BoJ will raise rates again](0d3867c1-a5bc-41a4-a6e2-17ac0dd838ac.md) · *equities*
 - [The AI Shift: If AI is coming for junior lawyers’ jobs, why does their pay keep going up?](1d859a36-6251-4caa-9f8c-aeb35f1d628e.md) · *technology*
+- [ECB holds interest rates at 2%](f4b36069-d44c-4ff6-8584-1ce29e9a730a.md) · *ft*
+- [Economists warn of flaws in US inflation report](bee83769-fa41-4d18-9dc2-4a46130c72a8.md) · *ft*
+- [ECB holds rates at 2% with broadly neutral guidance](84ed894e-6c7e-4add-b364-3e56147a05a4.md) · *ft*
 - [Trump’s TMTG is merging with . . . a fusion energy company?](360057c6-f66a-4553-806b-4de2b768523d.md) · *alphaville*
+- [Benjamin Netanyahu’s plan to take charge of October 7 panel sparks anger](1f4e621a-ef4e-4295-9931-d8318b49410d.md) · *ft*
+- [Bill Ackman strikes $2.1bn deal for insurer in bid to build ‘modern Berkshire Hathaway’](bb657ab3-b65f-4a1e-ac92-c419e67235d5.md) · *ft*
+- [Drop in CPI reduces Fed dilemma on rates](c0c92050-14a7-4447-a701-ea18c2be1f9f.md) · *ft*
 - [How much is QT driving up UK borrowing costs?](41376e29-ea19-4d3f-b1da-5fde973e8367.md) · *alphaville*
+- [Law firms Hogan Lovells and Cadwalader set to merge in record deal](c3953a97-027b-4c99-bc4d-4a816e4dbac5.md) · *ft*
 - [BP’s new broom has a lot of sweeping to do](64f9197a-c99b-4c25-9474-f0c7136690d8.md) · *lex*
+- [A change of approach to the youth unemployment problem](601102bb-bdb6-4dd1-ad23-1e505ac0795b.md) · *ft*
+- [Ukraine seals restructuring of controversial growth-linked debt](415771b3-884b-4bd9-abd3-0a4b503b7435.md) · *markets*
+- [£2.5bn Leeds tram project delayed following review](f362c31b-da4a-44ec-9430-f3db8c480ae4.md) · *ft*
 - [Trump is on to something: finance and fusion have much in common](72a2dce7-6922-498b-81e1-ef81d4bbe971.md) · *lex*
 - [The AI adoption race in the workplace is on](33a21782-9a69-4fa6-94e1-c6a6a0aaa333.md) · *technology*
+- [US regulator loosens some compliance burdens for Citigroup](5b0ea4cf-ef90-4daf-a46e-7a26a28b5207.md) · *markets*
+- [French culture minister under investigation for corruption](e1d749e6-2752-4fef-966c-3b4725976ecb.md) · *ft*
+- [How BP’s ‘sharp-elbowed’ chair lost patience with its chief executive](6c577243-a0d6-4c55-a004-d44b5c441adb.md) · *markets*
 - [Latin America swings to the right](0fcdacb4-77ae-435b-9e87-416b29731650.md) · *ft-view*
+- [Farage avoids police probe into election spending](5e195f39-fb68-4379-80e6-75985fa8a574.md) · *ft*
 - [Jefferies’ 2025 in review](8736bbf4-4ce8-4f68-8bde-c4ad672c0010.md) · *alphaville*
+- [Marijuana stocks tumble as Trump reclassifies drug but stops short of legalisation](65812112-54a2-4ab5-a487-6a5d568dac26.md) · *ft*
+- [Nike shares fall sharply as weak China sales dent faith in turnaround](a7ef61fa-4c2a-4bb6-aadb-4bed15b41a46.md) · *ft*
+- [Brussels delays signing of EU-Mercosur trade deal until January](79c2b42b-c5d8-4115-ac0a-8ed5004527bf.md) · *ft*
+- [Flawed inflation data dashes Donald Trump’s hopes of a quick affordability victory](c90d704f-8efc-4870-a04a-5d0d6a637571.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-09-28
 
-37 articles · [September 2025](../README.md)
+41 articles · [September 2025](../README.md)
 
 - [AI could give Silicon Valley financiers a run for their money](7314c8de-98f3-4e65-83e6-b31a358bf4bc.md) · *lex*
 - [Free employee shares make a perk of collective ownership](fe6c75db-6a1f-4bba-b7c7-5e7967a3a55c.md) · *equities*
@@ -13,6 +13,7 @@
 - [The senior citizen estate agents that are among the world’s cheapest](9a4bc694-24a1-441f-877f-c3cb8c6d0edd.md) · *ft*
 - [How a Baptist leader became one of Netanyahu’s most ardent defenders](a7a2538d-72e5-4c26-bfa5-b07d5a144a24.md) · *ft*
 - [Economists favour Christopher Waller to lead Fed but expect Trump to pick a loyalist](9a0c2ff7-bfdc-4bbb-8dcd-622e1c4df313.md) · *ft*
+- [German AI start-up in funding talks at $4bn valuation](299ddb72-1ae7-4691-bf6b-cd0229bbb04f.md) · *technology*
 - [‘We need some vision’: Starmer’s search for clearer words](75c80801-f68e-4665-81d5-6cdb1fbede87.md) · *ft*
 - [There is no shame in sleeping late](7c59ba6e-ac18-4ca9-82f1-b477277e9743.md) · *ft*
 - [Italian vote in former leftist bastion tests Meloni’s grip on power](ff6711b5-8033-4759-b01d-4d47b3b4460d.md) · *ft*
@@ -30,12 +31,15 @@
 - [Spain has become Europe’s standout economy](643a6a5d-f5af-464c-86c3-0fe5396d707e.md) · *ft-view*
 - [Turning the page, the Italian way](c533932c-e94a-47ae-b250-4a7c2d7f2c52.md) · *ft*
 - [‘Moral hazard’ warning after £1.5bn government loan guarantee for JLR](27e5eedd-6780-4d61-ab24-4be240792a20.md) · *technology*
+- [Denmark bans civil drones for a week after sightings over military bases](5028e289-8ea2-4cba-bf49-11164c246c46.md) · *technology*
 - [Occidental Petroleum in talks to sell OxyChem unit for about $10bn](800fc153-1f61-4570-a5e0-dc784bf99b63.md) · *markets*
 - [Business school professors’ picks](53784cab-91ba-400d-8f35-e1a7aa0a573b.md) · *ft*
 - [Trump to meet lawmakers as US government heads to a shutdown](c576db0f-4d05-42ed-9f37-28bc524c6fab.md) · *ft*
 - [A significant moment for leadership of Japan and UK](938bb4ee-22fa-4e82-8720-84edbac735fa.md) · *ft*
 - [New York mayor Eric Adams abandons re-election bid](50bd0194-3ef0-4525-9468-d264619bf7bd.md) · *ft*
+- [Democracy activist Nathan Law denied entry to Singapore](45f05168-5447-4b31-833a-61761e4560a5.md) · *ft*
 - [Rachel Reeves signals Budget tax rises, saying ‘world has changed’](8600718c-e06b-4e79-abb6-7397c9fbcd48.md) · *ft*
 - [FirstFT: Donald Trump to hold crunch talks to avoid a government shutdown](91168203-d887-4fc2-9e3f-6743fc41afa1.md) · *ft*
 - [FT Crossword: Number 18,173](3b0eac32-371d-42c8-a09e-02ae8a088377.md) · *ft*
+- [European defence tech investor gets boost as geopolitical tensions persist](34900327-5af5-4e9c-8520-fcc8a7ed0db9.md) · *technology*
 - [Foreign buyers bet South Korea is the new Japan](e2cbe1af-8802-418b-a9d6-4afb26af3101.md) · *equities*

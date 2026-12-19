@@ -1,28 +1,45 @@
 # 2025-09-08
 
-73 articles · [September 2025](../README.md)
+108 articles · [September 2025](../README.md)
 
+- [Letter: Arise, Don Rafa!](c04832d9-c5a8-4501-8966-c8ff1667fdc4.md) · *ft*
 - [Letter: A misguided rule killed private final salary plans](58bdc244-1c25-4625-ac75-f5f5b9bf90f1.md) · *ft*
+- [Letter: This is what I was always taught as a junior banker](c982d720-5943-418a-9ea1-b92ecb1ffb48.md) · *ft*
 - [Letter: Echoes of autocracy link Trump to French monarch](aebbecf8-1eb2-4b33-a370-5a491e3fe6be.md) · *ft*
 - [Letter: A threat to the Constitution reminiscent of the civil war](f56e229a-21a2-4073-9403-138e564d3411.md) · *ft*
 - [Letter: Is private equity the Ivy League’s Achilles heel?](1d276155-63d4-4e2a-8f09-ed429ee7e6f1.md) · *ft*
+- [Letter: Thinly veiled classism](a09e7fa3-ac65-4318-9dd1-7a3508d375de.md) · *ft*
 - [Letter: Why Iran’s survival may be preferable to wider war](91947c51-9088-44b8-bdff-986404bc19e7.md) · *ft*
+- [Letter: Serbia shows the dangers of sacrificing democracy for stability](90e4be3e-d55c-4477-b3cd-f743d40a9908.md) · *ft*
 - [Tottenham Hotspur ‘not for sale’ as owners reject takeover interest](d05019d3-f7a5-4001-887a-bb0dbd983c17.md) · *ft*
+- [Javier Milei suffers stinging setback in Buenos Aires polls](8264b6ac-fdf8-4b60-8cc7-707eea290f28.md) · *ft*
 - [Donald Trump warns multinationals to respect immigration laws after Hyundai crackdown](97e42e98-46ee-4752-b80e-ea0ca947c813.md) · *ft*
 - [Political instability jolts Japan](1560ee4d-148a-4cf3-a234-6a21ef15a699.md) · *ft*
+- [Heat pump maker warns Europe’s market is in ‘structural’ slump](85334c34-2f3f-4775-ad49-e2ac1e4218e3.md) · *ft*
+- [Bring back the leather dress shoe](4b080e8a-7386-411e-a493-89ae2a42ddb7.md) · *ft*
 - [UK infrastructure financing on track to reach record high](adca64d0-17b3-49e8-83c6-78d4af670e62.md) · *markets*
+- [Secret services, cabals and conspiracies — our pick of the latest thrillers](d684a681-3186-4bff-a920-cc8b6e8a63a8.md) · *ft*
+- [I’m glad my summer of renting through Instagram is over](92bbce23-7a5a-4613-b749-3a5ba807e2e4.md) · *ft*
+- [Europe’s defence tech start-ups attract investment surge](a194942b-93ff-49a0-8aa9-02460055748e.md) · *technology*
 - [London’s IPO drought: Fund managers turn to private assets to ease pressure](6d4d8b84-8f47-492c-8676-48e291402184.md) · *markets*
+- [The hedge fund billionaire aiming to be king of Queens](320bc079-d3b0-4db2-9212-410144ffc7e1.md) · *ft*
 - [How to pack for a business trip](182b3d0c-50c3-436b-910e-f56e8aab3504.md) · *ft*
 - [Marina Abramović talks about snakes, dreams and art in podcast Dream Space — review](6f83a52d-8749-4491-99bc-e20fa6860565.md) · *ft*
 - [EU has ‘turned the page’ with Trump, says bloc’s president](17d0ffdb-f275-4c37-98bc-9b505db563b1.md) · *ft*
+- [Is Norway too rich for its own good?](05b9f4e2-2fac-4f08-becc-d2c8c40a254c.md) · *ft*
 - [Russian director Alexander Molochnikov: ‘Theatre will last longer than Putin’](8f91f080-fae2-4def-a76a-dd4ab1ab0944.md) · *ft*
 - [Health department sounds out private investors to fund NHS centres in England](91d0fb5d-1783-407f-8c00-c54e92412403.md) · *ft*
 - [Why the Fed should not cut rates now](ecd1c563-08c9-4177-ad6f-652f06beb6fc.md) · *ft*
+- [George Osborne to miss out on Robey Warshaw windfall after Evercore sale](97b5881c-cf7a-40d0-8467-fb0709805f89.md) · *ft*
+- [French PM François Bayrou on the brink in crucial confidence vote](6951b5a5-3d27-4d00-85a4-2b517e97ad6b.md) · *ft*
+- [Protecting Big Tech, not free speech](62b1acf5-0eaa-4f4c-b3fa-40dbf563b5d2.md) · *technology*
 - [Jack Carlson, the king of preppy, is taking on J Press](ff9b5278-c46d-4991-bbc1-bad12ffb00b3.md) · *ft*
 - [Labour launches deputy leadership contest after Angela Rayner’s departure](8e0bcafc-667d-4bd5-bb8b-080851cd65ee.md) · *ft*
 - [UK MPs raise alarm on delays to corporate oversight reform](3108b535-b2b2-4839-9ac7-069b6c419571.md) · *ft*
 - [Africa’s largest dam triggers alarm down the Nile](eebbf2c5-9168-423b-9b01-7c6ec33e9091.md) · *ft*
 - [Transcript: Political instability jolts Japan](29a6a495-acd4-469c-8576-0f613d2b9d78.md) · *ft*
+- [Analysts’ views: Bank of England rate path complicated by stagflation in 2026](b0aa2c38-3a7e-4826-97cd-0b93eb06b85d.md) · *ft*
+- [Chinese exports grow at slowest rate in 6 months](4419b394-e354-4b49-aab8-365dce0855a4.md) · *ft*
 - [Transcript: Fed independence? Here’s why you should worry. With Peter Conti-Brown](50c3c073-3bed-455e-a8d2-ccde8b55792a.md) · *ft*
 - [Why the toppling of Bayrou is just the start of Macron’s woes](7adcfbdc-12bb-4ad9-aaee-8e567c961980.md) · *ft*
 - [Secretive hedge fund makes big AI bet](b2a7cd00-f5fd-4b70-ac95-74a68cc1b3a6.md) · *ft*
@@ -31,47 +48,65 @@
 - [Bullying judges and barristers enjoy ‘culture of impunity’, review finds](9cf8ad3f-7077-48cc-b4e2-8c94b76020cb.md) · *ft*
 - [Apollo targets European investment drive with RWE joint venture](c98eb88f-5fff-4102-b93a-272781ffa366.md) · *ft*
 - [Blackstone triumphs in takeover battle for Warehouse REIT](85de9ad8-8b86-494f-a95d-8d3a7135fc34.md) · *markets*
+- [The logic behind Keir Starmer’s cabinet reshuffle](9cc36549-ed9c-407e-9af2-93eb7d09c1e6.md) · *ft*
 - [Japan stocks hit all-time high after prime minister steps down](6392eaf9-b287-4338-9387-c68bf3856028.md) · *ft*
 - [Gold hits $3,600 as US rate cut expectations rise](05c798a8-6178-4c14-b155-d977ad4b69e9.md) · *markets*
 - [The best tomato recipes for late summer](73ae5c93-cc67-49f0-a58c-5dc7241743b3.md) · *ft*
 - [The trial that’s split Brazil](40db955e-f229-45bf-8987-49d22b321aca.md) · *ft*
 - [21 mouth-watering watermelon buys](4260bcf9-8680-4981-aaf0-6639c5465ff3.md) · *ft*
 - [US demands EU stops buying Russian gas if it wants new sanctions on Putin](22f9fa8c-4641-4d7f-ac3b-5c16cbac5128.md) · *markets*
+- [How to Citi Bike in New York like a pro](4c728e30-2fb0-43eb-bb3d-4c0b38f25ad6.md) · *ft*
 - [Netanyahu vows harsh response after six killed in Jerusalem shooting](1fe35b0c-b03b-4478-ab61-9635d91785f0.md) · *ft*
+- [EU weighs sanctions on China for Russian energy imports](54586120-fc60-4e0b-8280-b47788bd33d2.md) · *markets*
 - [Indonesia’s President Prabowo Subianto fires finance minister in wake of protests](5995aa74-d506-4539-b54d-91237936de14.md) · *ft*
+- [Selling a quirky house? Treat it like a work of art](814bc1e3-641c-46a7-8cd3-a0c93f99c7b2.md) · *ft*
 - [The upside of Donald Trump’s destructive victories on trade](a8b59de7-2274-4a37-b5fe-dddb6ede3b1b.md) · *ft*
+- [Mediobanca chief poised to step down as Monte dei Paschi gains control](d9e613f4-8882-4c03-8b6c-9f1c716aeda9.md) · *ft*
+- [TDR sells David Lloyd to itself after failing to find buyer](db1fa325-ea4c-4a09-b020-38f1dbf8a44a.md) · *markets*
 - [Chess: Abhimanyu Mishra, 16, is the youngest ever to beat a reigning world champion](56add030-eea3-456d-90b0-078e848c0fce.md) · *ft*
 - [Rachel Reeves’ horseracing tax faces tough odds](38b11e14-808f-40ef-8a3a-81ef7435ac69.md) · *lex*
+- [Elon Musk’s SpaceX to buy spectrum licences from EchoStar for $17bn](b02e2a6d-d508-49c8-887e-4533ae921b45.md) · *technology*
 - [Franklin Templeton shakes up leadership as it pushes into private assets](6ae6f26a-0c77-4bce-bc2d-4f1c04509f7f.md) · *markets*
 - [And the FTAV chart quiz winner is . . .](0f3bd3ce-13b5-49b7-abb6-4f2665322a57.md) · *alphaville*
 - [Crédit Agricole first French bank to settle ‘cum cum’ tax fraud probe](c461b097-17e5-4b56-9040-d7aefc42f244.md) · *ft*
 - [Ukraine and the coalition of the unwilling](b39a4b66-cb3e-465b-92ad-9c106bd0e537.md) · *ft*
 - [PNC to buy Colorado’s FirstBank for $4.1bn](b4197df2-8b66-498f-81cf-1e06f25433cc.md) · *ft*
+- [Labour pledges to push on with UK workers’ rights bill](ef1028c7-571b-47d9-bc71-6e67d4bbdaa3.md) · *ft*
+- [The Girlfriend TV review — Robin Wright and Olivia Cooke go head-to-head in glossy thriller](2cab9833-f831-4ffb-b9d6-7855cf5f4ad5.md) · *ft*
 - [Donald Trump, Lisa Cook and the perils of politicising the Fed](e292400c-1168-418d-945d-03d7aa58b0d7.md) · *ft*
 - [Shigeru Ishiba’s exit lays bare rifts within Japan’s ruling party](15818d3c-8723-4842-b6fc-52d510fa7b98.md) · *ft*
 - [India’s north-south divide is fraying the political compact](b8ea7690-6b78-4e62-ad5d-008d89741fda.md) · *ft*
 - [Astronomers spotlight distant planet in hunt for extraterrestrial life](55227306-429c-4741-af46-698d4b900494.md) · *ft*
 - [Argentine markets slump after Milei loses badly in Buenos Aires](e16ebb2b-234a-4296-bd8a-fe874a38c721.md) · *markets*
+- [UK home secretary threatens visa bans if countries do not ‘play ball’ on migrant returns](9bcf3142-8399-40ea-ae67-01e20d9e819c.md) · *ft*
 - [Beijing deals with a gathering of strongmen](cdda34ae-7db3-499d-a94b-1fd28aaf70f9.md) · *ft*
 - [Korean companies admit cutting corners on US visas but say they have little choice](c677b9aa-2e89-4feb-a56f-f3c8452b3674.md) · *ft*
 - [The ‘lanyard class’ of Brussels](0d4429c2-7a7b-4558-8a65-07d1df9c296b.md) · *ft*
 - [A first taste of Carbone, London](f9e8a06c-9923-45bc-9532-601bfcac321d.md) · *ft*
 - [US ends international push to combat fake news from hostile states](d31b56e3-aca9-4ee7-af5a-abec74830455.md) · *technology*
+- [Kenya’s Ruto says western leaders have broken ‘climate blood pact’](c59f1907-4b2c-4f36-886a-60dabbdd29cc.md) · *ft*
+- [Competition law won’t break up Big Tech](7907b200-971c-4169-a982-ba07f5bd22e4.md) · *technology*
 - [Aberdeen suffers blow as Phoenix Group pulls £20bn of funds](5f6fc403-06c3-4ced-b304-9ba7768445a5.md) · *markets*
 - [The Two Roberts by Damian Barr — a double portrait of Scottish painters](c4bfa0f9-0b61-4ec7-a8c2-8d3255e69793.md) · *ft*
 - [Tesla, magical thinking, and the madness of obsession](870378bf-bd5b-4d6a-8598-dfb2562170a6.md) · *alphaville*
 - [Memo to the CEO: office romance is also the board’s business](86d830e9-f3f8-4e7b-81b3-8d5ef9c90254.md) · *ft-view*
+- [Donald Trump loses attempt to have $83mn defamation judgment tossed out](72fe95aa-db40-40a6-a3b1-87fa0412d52c.md) · *ft*
 - [French government collapses as PM François Bayrou loses confidence vote](7122b003-71c8-41e1-a968-1cc81f736939.md) · *ft*
 - [SpaceX finds a peculiar route into investors’ orbit](47457703-6822-43bf-a5cb-bd80b60d99af.md) · *lex*
 - [Packaging group surges 3,000% on plan to buy Sam Altman-backed Worldcoin tokens](d4b958be-2e82-4a09-aad3-6d453b7b5225.md) · *markets* (technology)
+- [At least 19 dead after Nepal police open fire on ‘Gen Z’ protesters](f8fa4b1f-d513-4163-a474-506ada60960f.md) · *technology*
 - [Shopify makes a selling point out of not being Amazon](214d4df4-273b-40e3-a525-2e4d7e6b1e53.md) · *lex*
 - [Russia’s Rosatom prepares sale of renminbi bonds in China](8e2396ac-b357-4110-9f67-32d4cc8c3c8b.md) · *markets*
 - [Heathrow terminal reopens after police say no ‘adverse substance’ found](704199e7-7441-42c4-bd50-cad7f2cb43b3.md) · *ft*
+- [Murdoch seals $3.3bn succession deal to hand empire to eldest son](f2162505-6b0c-4193-ab94-4a531642590f.md) · *ft*
 - [Norway’s centre-left parties retain power after parliamentary elections](2b92cc41-37b3-4096-8f71-24f82320d812.md) · *ft*
+- [Reform UK vows to cancel Labour’s northern rail plans](a47000ec-a92f-47e2-a506-5ecb8c037009.md) · *ft*
 - [FirstFT: Rupert Murdoch agrees to hand over media empire to Lachlan](405dcd00-96fe-4134-88e7-af9f45e55055.md) · *ft*
+- [Microsoft taps Nebius to supply up to $20bn of AI computing power](a7aadbfe-1d6c-4159-890a-2f91d97a8d4b.md) · *technology*
 - [FT Crossword: Number 18,156](4bc7918b-4117-4e5a-8b8b-ba31728e5dfa.md) · *ft*
 - [India’s banks want to break into the M&A game](2583dff5-5902-4762-9b22-544c86ba1ad6.md) · *ft*
 - [Pret A Manger writes down a third of its value from 2018 JAB takeover](10c47f41-e3ca-42ed-a341-7a828a1a7021.md) · *ft*
+- [Ireland’s government is busting spending targets, warns budget watchdog](7031a9ff-7950-4d80-bcec-15299288f589.md) · *ft*
 - [Aquarian in final fundraising stage for deal to acquire Brighthouse](4ea07d0f-62f7-4b4b-b4ba-badbb9dcb861.md) · *markets*
 - [Democrats rekindle Trump’s Epstein problem with birthday note](90d14e99-7bad-4126-826c-1d1cde7bcaab.md) · *ft*
 - [Anglo American and Teck Resources to create $50bn mining giant](786c4546-3a40-4388-97aa-74b94d63e568.md) · *ft*

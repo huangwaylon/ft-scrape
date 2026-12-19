@@ -1,6 +1,6 @@
 # 2025-08-01
 
-144 articles · [August 2025](../README.md)
+146 articles · [August 2025](../README.md)
 
 - [Letter: The disturbing state of economics teaching](47a24543-4487-41c8-8415-88bb4fb32d7b.md) · *ft*
 - [Letter: In defence of rote learning](7968519c-8873-44de-89c0-eba8e1f731b4.md) · *ft*
@@ -76,6 +76,7 @@
 - [Eurozone inflation at target supports ECB’s holding stance](6498a49b-f95d-480b-8588-0e3204b724ad.md) · *ft*
 - [Does Maga like the UK after all?](7c311bcf-55c0-441e-961d-400641ce621f.md) · *ft*
 - [FTAV’s Friday charts quiz](b58dc1db-b21e-49fb-97b7-4ef0f50a7982.md) · *alphaville*
+- [Tax and tariff clarity means dealmaking is back, says private credit chief](6df60b00-e215-4d22-b164-5db0703990b4.md) · *markets*
 - [Donald Trump’s tariffs send global stocks lower as markets weigh impact](c97c4b6d-da22-4ff3-a4c1-43435c05d56a.md) · *equities*
 - [Meloni hits out at EU top court after migration ruling](13f81ef5-767f-4e99-a1dc-46207dcd3423.md) · *ft*
 - [Exxon chief urges Donald Trump to use trade talks to fight ‘bone-crushing’ EU regulation](82baaf9f-169f-428f-8aaa-a20bc344a635.md) · *markets*
@@ -98,6 +99,7 @@
 - [NBA hires JPMorgan Chase to advise on new European basketball league](f44d648a-7743-414e-a257-305ce2f56b8a.md) · *ft*
 - [Lebanon passes bank restructuring law in step towards IMF reform](088c3aa5-9d49-4146-85ff-35c26cb8fbd6.md) · *ft*
 - [US labour market suffered sharp slowdown over past three months](08865eec-d5ba-4b21-92e4-700631c1c00b.md) · *ft*
+- [Why Starmer changed his mind about Palestinian statehood](bf6eee8d-8fe1-49a7-9046-cb52aab8d623.md) · *ft*
 - [Rotenberg family-linked company fined £300,000 by UK Treasury](e97e9389-0afe-4c3f-92c0-51c5ba8146e3.md) · *ft*
 - [The west’s complicity in Gaza](61768fef-053f-4722-8542-3b1a2e8a7d13.md) · *ft*
 - [Exxon and Chevron profits fall to 4-year low](96cce5e4-fb88-4a25-adfa-69b4d185bb7c.md) · *markets*

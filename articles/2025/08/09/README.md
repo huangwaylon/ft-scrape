@@ -1,6 +1,6 @@
 # 2025-08-09
 
-42 articles · [August 2025](../README.md)
+43 articles · [August 2025](../README.md)
 
 - [China reopens Covid toolbox in battle against Chikungunya virus](25d57195-619e-4406-9b3f-c3566cf1747c.md) · *ft*
 - [The real cost of gutting USAID](ed548c2d-e586-4a79-bee5-150c88b619f2.md) · *ft*
@@ -41,6 +41,7 @@
 - [Brazil fears extra US tariffs over Russian diesel purchases](96928b37-4b5c-401e-b189-a4deee30816b.md) · *markets*
 - [Swiss gold industry in crosshairs after US tariff debacle](5653fa35-67cd-4ead-9926-97d2ad4e762a.md) · *markets*
 - [Restaurant chains feel the pinch as US consumers tighten their belts](94aeee54-a0b6-4088-a3ff-57477d44a259.md) · *ft*
+- [Rice prices plunge to eight-year low after record harvests](68b38273-5a03-4943-bfea-0f8085671033.md) · *markets*
 - [Lula partially vetoes Brazil’s contentious environmental bill](0915b0a1-4094-4514-b41a-691479bc83cd.md) · *ft*
 - [Hundreds of Palestine Action supporters arrested under UK anti-terror law](d52ab490-dceb-4e67-b245-59283a02cc7b.md) · *ft*
 - [Sunday Number 105: Numbers Puzzle](868228c8-8b2b-4af0-9a4b-1b995c7d6e43.md) · *ft*

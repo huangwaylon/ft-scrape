@@ -1,6 +1,6 @@
 # 2025-07-17
 
-102 articles · [July 2025](../README.md)
+103 articles · [July 2025](../README.md)
 
 - [Letter: The end of ultra-low interest rates has changed the PE model](8ba473ff-b3ff-45e2-af4f-d449b6766706.md) · *ft*
 - [Letter: A quote that sums up the madness of bitcoin craze](2589b651-638b-4f35-b225-868aeb50a84f.md) · *ft*
@@ -96,6 +96,7 @@
 - [Labour suspends Diane Abbott a second time as Starmer purge fails to quell unrest](f0eed993-cb88-470e-a7f7-c8e5172c9ffe.md) · *ft*
 - [AI start-up Perplexity’s valuation tops $18bn months after latest funding round](4e05a5c5-84ad-4f8a-991a-d7f3842de76d.md) · *technology*
 - [Can Donald Trump fire the chair of the US Federal Reserve?](18f4a61c-602a-43f2-b204-5a1a4dbd434f.md) · *ft*
+- [Is Nvidia really worth $4tn?](511291fb-9a13-43e3-8bb0-0239f4a69b2a.md) · *markets* (technology)
 - [Netflix says weak dollar and strong subscriber growth will boost revenue](4482ec3f-edf4-4446-a126-1a67defa36da.md) · *technology*
 - [US Congress passes landmark bill to regulate stablecoins](4c41e6e8-374c-4b1a-ac7f-88c245fb18c8.md) · *markets*
 - [Donald Trump set to open US retirement market to crypto investments](07906211-5ab8-4917-bcad-5397c0bc3170.md) · *markets*

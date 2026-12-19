@@ -1,22 +1,31 @@
 # 2025-09-15
 
-73 articles · [September 2025](../README.md)
+105 articles · [September 2025](../README.md)
 
 - [Letter: Speaking up for cyclists everywhere](87925816-bfec-424a-8726-7c7b5cf2fe78.md) · *ft*
 - [Letter: Consensus-seeking is EU’s rational survival strategy](3c0dcc82-d74a-40d3-a3e3-65af1a3e8050.md) · *ft*
 - [Letter: Where classic cars out-run many other collectibles](bc77d466-654d-4e03-a77f-0e34bdabc67d.md) · *ft*
+- [Letter: Countries that have built least, have highest prices](18ec20e9-d459-4649-82f6-19d87711acda.md) · *ft*
+- [Letter: Housing: the simple choice](61705905-8bd2-4c4c-b998-0f31bfea4f4d.md) · *ft*
 - [Letter: Unique success of Britain’s unwritten constitution](e1e28eb5-03a0-4b59-b548-6d17ad49ea3c.md) · *ft*
+- [Letter: Why go for carbon capture, utilisation and storage?](c1e72562-6bde-4b2a-a8c6-5c13b16423e1.md) · *ft*
 - [Letter: For Reform UK councils, the penny has dropped](7bcf01be-2d91-470c-af0b-961f450331e3.md) · *ft*
 - [The Gen Z revolution spreading in Asia](31ac1faf-9348-4ee1-a129-4be6f9dd002d.md) · *ft*
 - [ANZ fined record $160mn over bond trading and customer account issues](8c2549cf-68b7-48e9-a161-eaf25a283fc4.md) · *markets*
 - [China’s economy shows signs of slowdown as US trade war weighs](ca963385-2ec8-42b3-b71a-2bbf33cbd14b.md) · *ft*
+- [For god’s sake, spare me from business hotels with personality](af9e39a2-1fce-4425-acc3-55491cdeb961.md) · *ft*
 - [Welders, engineers and data scientists: your country needs you](6303f45e-0a4c-4bc8-bae0-a39d66002851.md) · *technology*
 - [School geography class. From immortal jellyfish to elephants: scientists probe secrets of long-lived animals](ed420452-38be-415a-bea2-68202153fa49.md) · *ft*
 - [School economics class: UK economy failed to grow in July](4e265ddc-120a-4ce5-a6c6-e47d826cf398.md) · *ft*
+- [Turkey’s opposition is under siege](39d50065-188d-44b5-97f5-ca9bc60f2d7a.md) · *ft*
 - [The niche debt tool at the heart of Apollo’s private credit machine](44599f08-816e-436d-bc11-195ba08adfe1.md) · *markets*
 - [Why British workers keep getting pay rises despite weak hiring](08f03654-8062-4caa-b50a-ccc285a00b93.md) · *ft*
+- [China’s curbs on metal germanium create ‘desperate’ supply squeeze](aadaefe3-4109-44d0-b976-e745c4597462.md) · *markets*
 - [Renovating my father’s house helped me rebuild my life](265106a4-3cc0-4ef9-b2b4-6227d2af5ce7.md) · *ft*
 - [Call for entries: Europe’s Climate Leaders 2026](cf919c0b-be26-4d0c-9235-120a73c8da12.md) · *markets*
+- [How a former junior lawyer created a $5bn AI legal start-up](49d00498-9a15-4d26-b10c-938bd7e893c6.md) · *technology*
+- [In search of Robert Redford’s most iconic jacket](3c1aaf5b-5eb6-4e82-86f9-c114f3ad48c3.md) · *ft*
+- [My top 10: Jackie Wullschläger’s favourite works in Zürich’s Kunsthaus museum](4d78be99-f8bd-49dc-82fb-157cf56139a4.md) · *ft*
 - [How will new creative directors at Gucci, Dior and Chanel make their mark?](53d016c8-7b33-449b-aeb9-2c79434d6722.md) · *ft*
 - [American Tower among potential bidders for €10bn TDF Infrastructure](59d65e7b-bfdc-42a7-a0da-b0017ea3afa0.md) · *ft*
 - [Shipping industry enlists AI to tackle rising number of cargo fires](8e9c70f1-af80-4e9b-8171-59b1ad54aaf6.md) · *technology*
@@ -27,29 +36,43 @@
 - [Europe’s maze of bank regulation needs to be simplified](c3426005-d449-4b86-936c-0765dddca80f.md) · *markets*
 - [There’s only one winner if Democrats shut down the government](de4a2150-e6c0-4983-b92a-7f3e4c81a9b9.md) · *ft*
 - [America risks making frenemies of old allies](f4faf011-4410-40cf-9e58-1017d4ab1dd4.md) · *ft*
+- [Northern Ireland tech sector boosted by hard drive investment](246edc98-2084-40f6-805d-8441ee085a46.md) · *ft*
 - [Fed set to cut interest rates as Jay Powell faces dissent over slowing economy](af41b26c-f3fc-4a20-a744-23fccadd0c27.md) · *ft*
 - [UK fintech SumUp explores listing at up to $15bn valuation](cac3e013-617b-4ffe-87ec-2ef577d22a2e.md) · *markets* (technology)
 - [India’s push for EU trade deal hit by basmati rice dispute](c82120a1-5387-4dd4-b9ff-d84dbae27441.md) · *markets*
 - [US campuses seek a safe space for debate after Charlie Kirk’s murder](b1c5b371-15e0-406a-84d8-6a471e06caba.md) · *ft*
+- [Transcript: Turkey’s opposition is under siege](a54821ce-c3ea-4ce7-8328-f2caf8dc445e.md) · *ft*
 - [Pop Mart shares decline by most since April as Labubu shine starts to fade](68fc56eb-0922-4402-ac1a-4b8a03dfa668.md) · *ft*
 - [Business school professors’ picks](1d686e68-bda5-488b-99fc-8b6a315b7c27.md) · *ft*
+- [Asset Management: Are UK assets in trouble?](4376a35e-eed0-41f6-bf87-a2eb099059a4.md) · *ft*
 - [How to (more) properly compare bond yields across markets](76bf2dce-91ab-4d7c-9406-80fef3a13674.md) · *alphaville*
 - [Denmark warns new EU red tape could cost €124bn a year](850845d0-f383-4971-a425-28d6824887ee.md) · *ft*
 - [FTAV’s further reading](5e464e0e-4268-4e89-a664-32facf981928.md) · *alphaville*
 - [Revenue growth is strong (at big companies only)](81e61ce5-8601-4b85-884f-738378938826.md) · *unhedged*
 - [Health levy needed to stem tide of people leaving UK workforce, says think-tank](868fd253-d131-4d16-90aa-d89b29e8bb0f.md) · *ft*
+- [London Stock Exchange Group completes its first blockchain-powered fundraising](89d3f7eb-f6eb-4f03-92d8-f4de3353c5b3.md) · *markets*
+- [Ørsted to sell shares at 67% discount in $9.4bn rights issue](ca89c0ef-de54-4fb9-baed-75ec52c1c376.md) · *ft*
+- [Transcript: China and the limits of its ‘engineering state’. With Dan Wang](840d4e2c-b99f-4e4d-85aa-d9efb9c90e2a.md) · *ft*
+- [Aldi UK profits tumble 21% despite rising sales](e81cfc95-f8bf-4c17-8b99-889a1f427c1f.md) · *ft*
 - [Mittal moves to increase influence over BT Group with board seats](85a254b0-e732-4028-bc3b-d161591485b0.md) · *ft*
 - [Rheinmetall buys German shipbuilder to create ‘naval powerhouse’](10e1a48c-6d6f-4caa-a5bc-b9229a0775c0.md) · *ft*
+- [UK elections are now bloc contests, but old tactics still apply](357eaf37-962a-43b3-8340-c2c46e9abf28.md) · *ft*
 - [China says Nvidia violated antitrust law when it bought Mellanox](fa7a2e35-df03-45a1-bd0b-3f7207a7d84b.md) · *technology*
+- [Mike Pompeo calls on US to move faster on critical minerals](20c5ccc7-8df1-4cf3-86a1-d3a8851e99ea.md) · *ft*
+- [Ruthie Rogers and Ed Ruscha on their obsession with lemons](8b6d4eaa-9df9-42ba-95fb-15d89226191a.md) · *ft*
 - [Tricolor collapse sparks concern about health of US subprime auto sector](27de0a41-4dd4-410c-92de-b30ec4672905.md) · *ft*
+- [Tory MP Danny Kruger defects to Reform UK](28272869-5774-4a9b-9602-38fadfc4675d.md) · *ft*
 - [Someone has been up to ARKK shenanigans again](c50d6c1a-dcf3-40ad-9e3a-739be8802acf.md) · *alphaville*
 - [How to build the next internet economy](69ca10aa-4312-456f-89c9-17f5e0f3ba39.md) · *technology*
 - [MPs protest as UK drops charges against 2 men accused of spying for China](9ef25cab-1a56-4782-b151-60440602cde9.md) · *ft*
 - [Tesla shares rally after Elon Musk buys about $1bn of stock](f51c9809-9aba-4ce5-9f00-ecf68e768ccb.md) · *equities*
 - [BBC Proms has its most fun Last Night for years — review](350ab0af-31ac-4435-83b5-8b7caa161277.md) · *ft*
+- [The chicken Supreme Court on Trump’s legal menu](0359c165-e81d-4de2-80c3-7bab52e207dc.md) · *ft*
 - [Monetary Policy Radar preview: Bank of England’s September meeting](f6e51432-a849-40e1-832b-2eed370bb485.md) · *ft*
 - [Former soldier goes on trial for Bloody Sunday murders in Northern Ireland](5a7783a9-8e6f-4692-882a-1a1d0153e275.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](398a1b63-066b-428e-b682-2c8b58794022.md) · *alphaville*
+- [Turkish stocks rally after court delays case against opposition leadership](a02daad0-61e9-4cc1-8253-bb4be5ff5ae7.md) · *ft*
+- [Donald Trump calls for US companies to ditch quarterly reporting](d5d46365-a2ad-41ee-9c6b-6f382e8d1ce8.md) · *markets*
 - [How Ukraine and Gaza scrambled the ideological map](ca6c9c3b-20ea-4d57-af6e-bef68c142ce0.md) · *ft*
 - [Donald Trump signals US and China have struck TikTok deal](af125e92-2b7d-4057-8e55-e2a6500c2076.md) · *technology*
 - [Starmer and Badenoch are handling the far-right march all wrong](fbbde39a-9eeb-4329-a97c-3bd1a44cb5df.md) · *ft*
@@ -60,15 +83,24 @@
 - [Keir Starmer aide resigns over messages about Diane Abbott](5d4249b2-26a5-4f8c-8495-d5a9545e3e46.md) · *ft*
 - [SEC allows Exxon plan to limit shareholder activism](215ca553-651e-42eb-8d8d-4960e539beef.md) · *markets*
 - [Private equity invites Chicagoans to roll dice on local casino](e9d6e7b6-9c50-430b-91dd-2e4b673f8b55.md) · *markets*
+- [Chicago and the fight over the National Guard](34a6b963-9e38-4aaf-9004-c4d72f9a8da6.md) · *ft*
 - [Ørsted’s bankers take out Trump insurance](1d0fb824-9902-4d00-bf74-c51b4c085350.md) · *equities*
+- [Fly, Wild Swans — Jung Chang brings her epic memoir up to date](c1f075a1-e6e2-4166-b3b1-ed55b9569f91.md) · *ft*
 - [Charles Dance, Geraldine James and Nicholas Farrell reunited in claustrophobic Creditors — review](03f3e50a-08fb-4dbd-b95f-ab2032db95fe.md) · *ft*
 - [Paramount Skydance’s move on Warner Bros Discovery marks major plot twist](2e1a711b-b74b-4fc2-8a50-fdb806d4bb95.md) · *lex*
 - [A Lehman Brothers memorial PDF dump](4680e566-52e5-4aa5-9de9-55f75cbad6e8.md) · *alphaville*
 - [US prosecutor Maurene Comey sues justice department over her firing](207c490a-1948-48fb-96e1-70c7c13eb7d1.md) · *ft*
+- [The Mandelson-Epstein saga: what did Keir Starmer know, and when?](e247301e-ef54-4d64-bed7-e444ee69b52a.md) · *ft*
+- [Bank of England expected to slow balance sheet rundown after market turbulence](0d8082db-2357-49d3-b709-1976d520d897.md) · *markets*
 - [The Fed is stuck between its dual mandate](175aa1d7-beff-48bc-821d-038c2936760b.md) · *ft-view*
 - [Andy Burnham weighs return to Westminster after Keir Starmer’s mis-steps](9be48027-b223-44a3-8e52-9c2e6a7d7257.md) · *ft*
 - [Qatar calls for ‘concrete steps’ against Israel after missile strikes](5ca22ad9-2a1e-4e33-8951-17c596aedb43.md) · *ft*
+- [UK and US pledge to boost financial ties ahead of Donald Trump’s state visit](e7ba20c7-5d6b-4ae5-894b-9746acaa043b.md) · *ft*
+- [Amazon to launch augmented reality football coverage](c50411d5-b1ac-4bdd-9f3b-bdaf11b50337.md) · *technology*
+- [FirstFT: Trump shifts balance of power from shareholders to company bosses](7324bb99-b312-47ac-b280-a68ab88c3129.md) · *ft*
 - [US military strikes alleged Venezuelan drug boat in Caribbean](60a7e9b8-2594-493c-924e-97519fd18aa1.md) · *ft*
+- [US soldier who fought for Kyiv guilty of Florida murders and Venezuela ‘coup’](9c239efc-4693-43b9-b340-a8a37c8bbeb0.md) · *ft*
+- [Lisa Cook can stay at Federal Reserve ahead of rates decision, appeals court rules](1015fbb5-cb64-44e0-b271-9d2082a9d49e.md) · *ft*
 - [FT Crossword: Number 18,162](6caf744f-6d87-40df-ae2b-3def08c53e74.md) · *ft*
 - [More than 100,000 attend ‘Unite the Kingdom’ march in London](855edd58-3f1a-437b-bdcc-c526bd629549.md) · *ft*
 - [Letter: Rayner needed tax advice, not a property conveyancer](0afaecf6-9c0d-41a3-bf2b-2e9a11d13ab1.md) · *ft*

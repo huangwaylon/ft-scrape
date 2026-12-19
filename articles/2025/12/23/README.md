@@ -1,17 +1,59 @@
 # 2025-12-23
 
-13 articles · [December 2025](../README.md)
+55 articles · [December 2025](../README.md)
 
 - [Donald Trump announces ‘Trump-class’ battleships for US Navy’s ‘Golden Fleet’](ed6bd83d-331d-466b-b87e-2e0f1c28f898.md) · *technology*
+- [Best of Letters 2025: The ‘tell’ was the patch on Buzz Aldrin’s spacesuit](9a3c54a4-c909-4532-b6dd-6ee73c93c146.md) · *ft*
+- [Best of Letters 2025: Perhaps we can take a cue from chimps’ behaviour](db89ab12-3ffe-40f4-a7b0-a08428243abf.md) · *ft*
+- [Best of Letters 2025: Music to make American hearts miss a beat](b92bcf67-afaa-4381-9066-511e21df7055.md) · *ft*
+- [Best of Letters 2025: Characteristically Chinese](5e81014c-7312-44af-b3bc-c4989eb0ecae.md) · *ft*
 - [TikTok’s Chinese owner plans $23bn AI spend to keep pace with US rivals](9f550bb6-5708-41e3-aef6-ce8d7bb405ad.md) · *technology*
+- [Caviar and foie gras? China is becoming a luxury food powerhouse](e020def9-e455-44fb-bedc-b3b4fc28c304.md) · *markets*
+- [Political Fix: Labour's year in review](65e8cdbe-1572-46ff-b92e-09b288aef082.md) · *ft*
+- [The prison island where Turkey locked its past](1764223a-47a6-443c-98dc-bcd41b0176bc.md) · *ft*
+- [Hats off!](80379d95-5fde-4d1e-8139-440ffe9c22b5.md) · *ft*
+- [Norwegian architect firm Snøhetta is reaching for the skies](a0921050-dcd5-4f17-8161-bfa2f312a429.md) · *ft*
 - [Year in a word: AI bubble](3e411742-b6bb-40c2-9432-4ee6f562af8f.md) · *technology*
 - [AI debt boom pushes US corporate bond sales close to record](faa3d747-9a32-4219-93eb-a93c10502f06.md) · *technology*
+- [Europe’s largest shipbuilder calls for standardisation of vessel specifications](6e1d1c92-0faf-4ea9-b185-b87da6d7bf44.md) · *ft*
+- [Christmas Day theatre review — a raw, discursive study of British Jewish identity](b80d9855-5c99-451d-b6a2-b8b931058269.md) · *ft*
 - [Nuclear fusion is a brainteaser for investors as well as scientists](a9485f2a-7d67-4d43-8d2a-789970da2ad6.md) · *lex*
 - [America’s risky bet on hydrocarbons might hurt it in the AI race](73e02356-adbd-4054-bd6e-bd6c8489f094.md) · *technology*
+- [The good, the bad and the ugly of Britain’s labour market reforms](ceb1269a-d7c3-43c1-899e-7e9d744cc4bc.md) · *ft*
 - [‘A stream of negativity and abuse’: why are Labour MPs still sticking with X?](5b0e3ea9-acc9-4dcc-85fe-2273ea8abb86.md) · *technology*
+- [Whisky galore: Donald Trump’s tariffs and cost of living pressures create glut of undrunk Scotch](db41452e-2f9a-4262-ada5-b4f6d7a49508.md) · *ft*
+- [Ares Management chief eyes private equity as group’s next target](919c696f-8f23-49f2-aced-70642fea367e.md) · *markets*
+- [The ECB is on hold for an extended period](88eaeb39-a383-4117-978e-baffb1818c9e.md) · *ft*
 - [Dotcom tycoon to bankruptcy court: the fall and fall of Robert Bonnier](728d7c77-f037-48b3-9a81-d112791d8b62.md) · *alphaville*
+- [HSBC board member who led search for chair to retire](a3b37b67-9591-4900-8290-ce72310035ae.md) · *ft*
 - [The year in review (part two)](e92915cb-9783-4a2d-a19d-9c981ff26f29.md) · *unhedged*
+- [Bet365 boss Denise Coates nets £260mn payout](7b682a66-df96-4448-8953-9b954eda0f48.md) · *ft*
 - [What Tesco can teach fintech hotshots about cultural imperialism](4f7c76ba-3fcf-4eb4-91d8-2e01bbac6772.md) · *lex*
+- [‘We have to have’ Greenland, says Donald Trump](db622e11-8c5d-4a20-8751-fb0a8fdbb83e.md) · *ft*
+- [Ryanair fined €256mn in Italy for ‘abusive strategy’ against online travel agents](5c830ea4-a2d6-4f66-a21d-353b1650c306.md) · *ft*
+- [Christmas without my mum, Skye Gyngell](426f2184-515a-443d-b274-59925290114a.md) · *ft*
+- [Dublin gets its first official Catholic cathedral since the Reformation](8fe6bf4d-7dd9-41f9-b519-0c63f715bc9d.md) · *ft*
+- [France approves budget rollover to avoid US-style shutdown](6dcc8ea5-b683-4af5-82d3-e572ec85d0e8.md) · *ft*
+- [Russia launches massive drone attack on Ukraine before winter holidays](1c0b0fa0-898d-445f-ae0e-a766b4789874.md) · *ft*
+- [Copper price hits record high on concerns over tariffs and shortages](0bb510f2-da57-4575-bb5c-0460a6c14944.md) · *markets*
+- [The Ten Year Affair by Erin Somers — a millennial’s dance with adultery](bcfec383-0c18-40c7-8565-8e202a7ad90f.md) · *ft*
+- [Buckingham Nicks — a long-unavailable blueprint for the Fleetwood Mac sound](8061727f-9e32-4af2-a051-f5746cf27777.md) · *ft*
+- [ERG bid gatecrashed by Kazakh businessman](3df5ccb9-2279-46ad-b64d-c038999e75fb.md) · *ft*
+- [Jeffrey Epstein appointed Jes Staley and Lawrence Summers as executors of his will](cff3b2aa-9a98-45e6-bc56-82eb4c90e1ff.md) · *ft*
+- [UK government forced into climbdown on inheritance tax for farmers](cb5dbf7e-aee7-4a53-99fe-73d21c5dc8a8.md) · *ft*
+- [Israel’s defence minister pledges to resettle northern Gaza](bde93c94-6c88-4fbd-b906-3c9594703c23.md) · *ft*
 - [Melting chocolate prices are a festive gift for the sweet-toothed](cb22f416-b9cf-4672-93a5-8a57ff1fd9c4.md) · *lex*
+- [US economy hotter than expected in third quarter](805a6dc7-6195-4101-a407-920f890f8ace.md) · *ft*
 - [US accuses China of unfair chip trade practices](a1274e4a-baf3-4f63-82f6-2758af1aa745.md) · *technology*
+- [Epstein files appear to show former Prince Andrew asked Ghislaine Maxwell for ‘inappropriate friends’](782edbd9-be90-4947-981c-41cbf6116ae8.md) · *ft*
 - [What links the Trump crypto empire and Burkina Faso’s stablecoin plans?](ddc2b71b-7134-4863-a096-6256f17ddfe0.md) · *alphaville*
+- [Narendra Modi turns his focus to reforming India’s economy](9823cd31-9c2c-43ea-aaef-116dfe4cc7cc.md) · *ft*
+- [FirstFT: Trump replaces H-1B visa lottery with a ‘weighted’ system](711a5928-1633-4b33-b4dd-dc7a0d246e43.md) · *ft*
+- [Letter: This will surprise Istanbul](8fc5ee89-6e4b-4647-9895-c57436922b69.md) · *ft*
+- [Letter: Laugh’s on Louisiana](0ccd751d-31da-4359-8358-716da10857ab.md) · *ft*
+- [Letter: Don’t discount a Santa rally](145e4fbf-eb79-425d-9a49-85ae93ba5499.md) · *ft*
+- [Letter: Whovillian hallucinations](5ec6feb9-2656-4481-bd0f-67fd0f62ac44.md) · *ft*
+- [Letter: Nimbyism has been great for those who have a house](785ae216-0026-4cb6-a40c-1ad7c54b20f6.md) · *ft*
+- [Letter: New York’s ability to reinvent itself is crucial](158a0fc3-a4d2-4433-b703-cdc90c4c369d.md) · *ft*
+- [Letter: Snoopy, the financial crisis and a shooting in Sarajevo](f189aba9-94b1-4022-bd29-7408d456059a.md) · *ft*
+- [Letter: Is Wilson’s gold handover to Brezhnev not a precedent?](c73f77ac-b723-4f88-a4d2-37e10e90c023.md) · *ft*

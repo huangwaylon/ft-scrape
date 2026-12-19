@@ -1,6 +1,6 @@
 # 2025-08-19
 
-68 articles · [August 2025](../README.md)
+84 articles · [August 2025](../README.md)
 
 - [Donald Trump’s Ukraine peace juggernaut careers onwards](a480b1f5-6889-4f22-952e-3df56bc3e2e8.md) · *ft*
 - [Donald Trump says US to ‘co-ordinate’ Ukraine’s security with Europe](94897666-abc5-46aa-8418-a76422801c4a.md) · *ft*
@@ -8,6 +8,7 @@
 - [Can a better and simpler tax help India offset hit from Trump tariffs?](f90012d5-f47a-4767-8c92-2e97126925d5.md) · *ft*
 - [India hails improving ties with China ahead of Narendra Modi-Xi Jinping meeting](0c4ab70a-32d5-4a09-a052-a5fe03964d01.md) · *ft*
 - [Will a 3-minute battery swap beat a 5-minute charge for China’s EV drivers?](d4e93dd7-c360-4d3b-8071-a2976ebf3831.md) · *ft*
+- [UK has ‘agreed to drop’ demand for access to Apple user data, says US](ab0aba27-81e0-4ee5-bcbb-6bce85386e40.md) · *technology*
 - [Italian and French bonds meet in the middle](146a19b1-58e1-4f0c-a6ad-f168af27173c.md) · *markets*
 - [Japan eyes low-cost debt to mitigate Africa blow from aid cuts](047dbacc-808e-4042-8679-f6b98341f4d4.md) · *ft*
 - [African public lenders are accessing markets to diversify their funding](ba9a17f1-76eb-44cc-a8b9-7f604bad19ef.md) · *markets*
@@ -15,6 +16,7 @@
 - [Isabel Marant: ‘The cool girl attitude is about breaking codes’](1d50c4cc-a969-45fb-939f-353087ea671f.md) · *ft*
 - [Sowing the seeds of education through interactive learning](856094e6-b11d-46dc-abe6-d436d4f9a616.md) · *ft*
 - [Africa must deal with a world of shrinking aid](9396cee1-c1c2-4e34-ad75-37dbd77f1176.md) · *ft*
+- [The inexorable rise of Latin America’s drug cartels](dc6b17fc-ba19-47b7-8a54-a7216356bf47.md) · *ft*
 - [Chartreuse makes a splash](c7aa2e70-01bd-4a10-81cf-be4ebfd56378.md) · *ft*
 - [The main obstacle to raising agricultural yields is ‘African governments’](45665610-4773-4d4b-b21f-c387a2baa7ca.md) · *markets*
 - [Africa’s energy inequality: the challenge of bringing affordable, reliable access](f0d79b89-5797-489f-b2b2-a0ca4ffbba53.md) · *ft*
@@ -25,11 +27,13 @@
 - [Three Rivers by Robert Winder — when geography is the driving force of history](25f54070-fadb-4b2d-87ce-538bca19fabb.md) · *ft*
 - [The glamorous but tough industry of luxury hotel uniforms](d6e543b9-a841-49d2-9494-7c45b50f7a6a.md) · *ft*
 - [George Romney at Yale University Art Gallery — portraits of a restless mind](b1afba5d-83b8-4aaf-8c68-6c733a361145.md) · *ft*
+- [No, Trump is not ushering in a new global trading order](7514ce1b-14e7-4c2d-9aa6-252c6b6ed35a.md) · *ft*
 - [Opendoor’s next chief has a fixer-upper on their hands](27a9c097-3f50-4f12-b610-fcf1908457a6.md) · *lex*
 - [BHP demands answers over hedge fund’s role in law firm behind £36bn claim](037f2f78-e81c-4f40-92f7-3113b68a7766.md) · *ft*
 - [Can Soho House regain its allure?](7ec8b0a1-1867-46ce-8beb-842b7d51a842.md) · *ft*
 - [Transcript: Italian and French bonds meet in the middle](fd4df0d0-5cfc-42ba-9d89-3676c98d4e75.md) · *ft*
 - [European Central Bank likely to cut once more this year in the face of disinflation](20c2e1e7-9ab4-41db-b337-ade9243de632.md) · *ft*
+- [A first look at Louis Vuitton’s make-up](bb69725d-3ff4-481e-8740-ccd434677c8d.md) · *ft*
 - [FTAV’s further reading](0746632a-318d-47d4-b03a-db96ce46d711.md) · *alphaville*
 - [How exciting will Jackson Hole be for markets?](ccaf8353-73af-4e9c-ab1d-9b44b2394d89.md) · *alphaville*
 - [Retail sales or payrolls: which is right about the US economy?](ea522dd4-415b-403c-8a74-1a8f8c736898.md) · *unhedged*
@@ -41,27 +45,38 @@
 - [ONS delays release of July retail sales data due to ‘quality’ concerns](c1fcc831-7062-4d56-a94d-71f4e718907e.md) · *ft*
 - [Axes of Evil: an Apollonian S&P Sløkker](4f165555-df29-438c-b241-e8e399ba0930.md) · *alphaville*
 - [The culture war roiling one of Turkey’s top universities](2a40aad8-03d3-4c86-9576-bfd5629db2c6.md) · *ft*
+- [CEO pay at top US companies accelerates at fastest pace in 4 years](d8da9877-a5d0-4ac2-87cd-236ff33d7269.md) · *ft*
+- [What does your work bag say about you behind your back?](3537170d-27f8-420a-a3f3-414203af84da.md) · *ft*
 - [France ‘flexes’ nuclear output as solar reshapes European energy](22a594a0-39a4-4f4e-9f4f-e32c4905119d.md) · *ft*
 - [It’s a run to hedge the dollar, not a run on the dollar](6601990a-851f-4bb5-a644-5c85b5d87614.md) · *alphaville*
 - [In the age of AI, we should still teach students to make things](b2a4ed4c-a16f-46af-83d1-fa79623ce429.md) · *ft*
+- [Home Depot sales rise in sign of US consumer resilience](3f8b9676-c2fb-440e-a46d-4d113b0369e9.md) · *ft*
 - [Delius’s exultant A Mass of Life has a rare performance at the BBC Proms — review](28243343-7c6d-4d92-ab6d-6cd0d527529f.md) · *ft*
+- [Donald Trump’s war on economic independence](cca193c5-c695-4f30-b293-bfadcd8a53c3.md) · *ft*
 - [Peabody pulls out of $3.8bn Anglo American coal deal](6fdcb542-82a7-4aa7-adbc-43c6d91310c8.md) · *markets*
 - [Call for entries: The Americas’ Fastest Growing Companies 2026](262ec513-954b-40a4-92ac-81817e52c05c.md) · *technology*
 - [N26 co-founder leaves joint CEO role after investor tensions](64efd2d3-1446-4ad1-a4e1-6539df3fa8a1.md) · *ft*
 - [European defence rally falters on Ukraine ceasefire talks](d548ee94-5e02-4124-87ad-7fd5ee039758.md) · *equities*
 - [Donald Trump says US could play role ‘by air’ in Ukraine security guarantee](591a8788-c553-4886-858f-b7c7854cbcfd.md) · *ft*
 - [Spanish judge charges Pedro Sánchez’s wife with embezzlement](1cab8767-aa24-4460-8b12-3b287745905d.md) · *ft*
+- [Bill Gates funds $1mn AI Alzheimer’s prize](b93286a9-be6c-4e0f-8896-026b78c2e279.md) · *technology*
+- [The outcome of Donald Trump’s meeting with Volodymyr Zelenskyy: more meetings](71ef1c81-6b72-4b48-a25d-71d029327f23.md) · *ft*
 - [Chamath’s new letter to Spac investors](eebd346d-7fd8-4cde-9092-a20110dd0320.md) · *alphaville*
+- [Air Canada to resume flights after reaching deal with union to end strike](4ffc5cfa-14e8-4a20-9138-5c94500f9b6d.md) · *ft*
 - [Ukraine talks expose Trump’s dreadful attention to detail](a4f27f34-0258-4a7a-ab28-2872f3d980de.md) · *ft-view*
+- [Tether hires former head of Trump’s crypto advisory council](884775bf-8634-4940-a410-1c3a36be97ac.md) · *markets*
 - [Labubu frenzy sends Pop Mart profits and shares soaring](e19c5504-1955-4a58-b036-5fb983233570.md) · *ft*
 - [UK fails to stop removal of asylum seekers from Essex hotel at centre of immigration debate](f7427675-1514-480d-9dd3-67891641dc88.md) · *ft*
 - [Sympathy Tower Tokyo — a fantastical fable of identity, AI and ChatGPT](97d83e01-f000-4c1f-8328-5790ed0a666c.md) · *technology*
 - [The UK immigration debate has become a hall of mirrors](a54a4228-d136-4601-82dd-2749f762f625.md) · *ft*
 - [Spain to declare disaster zones after area twice the size of London is burnt](f1b5d5be-e17e-4c2f-887d-dc7cb641b674.md) · *ft*
+- [Good COP, worse COP](27cd6701-6c84-49e9-9cfc-2c1965f348b7.md) · *ft*
 - [ONS: is it borked?](e9bb17fe-74e5-4422-bdee-2e7f17585cc3.md) · *alphaville*
+- [Putin is back in the driver’s seat on Ukraine](a34167b6-ac50-4f9a-9195-47a10bcd57ac.md) · *ft*
 - [Uncle Sam taking a stake in Intel is sane in an absurd world](3083e9ff-3a65-4f68-9ca7-5bb08c8b04ad.md) · *lex*
 - [‘On another level’: crypto industry hosts rival gathering in Jackson Hole](cf29f83f-6d26-494c-b367-101f7927aa97.md) · *markets*
 - [Jay Powell to deliver Jackson Hole address under fire on multiple fronts](f572f1fa-0a62-4621-90de-e048c8caa890.md) · *ft*
+- [‘Red lines’: Ukraine fears more Russian aggression if it gives up land](5a7d452a-6bb5-4fb3-9e47-1b141d4cd5aa.md) · *ft*
 - [US in talks for a 10% Intel stake, White House says](036bb89c-b0ab-4e28-963a-1049d9ef5da7.md) · *technology*
 - [US tech stocks hit by concerns over future of AI boom](33914f25-093c-4069-bb16-8626cfc15a51.md) · *equities*
 - [Is the market too concentrated?](8caa2500-7e1b-467e-9d42-7515e2866fa0.md) · *ft*
@@ -69,4 +84,5 @@
 - [US drops probe of gun-sales payment company backed by Donald Trump’s son](64305e28-b781-44ee-bf99-06c21a1b3319.md) · *ft*
 - [Rachel Reeves explores reform of capital gains tax on expensive houses](a08a6992-3d0e-4ecf-9e9e-fc5ebf832659.md) · *ft*
 - [FT Crossword: Number 18,138](a17fdab3-e825-4340-a4ae-4754fcf2e327.md) · *ft*
+- [Sanex advert banned over racial stereotyping](405f8db8-cbef-44e4-aa29-69d27bc263aa.md) · *ft*
 - [Smartphone makers must do more to protect children, UK safeguarding minister says](6abfd672-607b-4e38-ab07-00057d5aebeb.md) · *technology*

@@ -1,29 +1,57 @@
 # 2025-10-11
 
-25 articles · [October 2025](../README.md)
+53 articles · [October 2025](../README.md)
 
 - [First Brands boss weighs resigning under pressure from lenders](e0005479-726c-4d4d-be06-2454e9ab2bd9.md) · *ft*
 - [UK dieselgate motorists prepare to go to court against carmakers](036df06f-f3d5-4e99-8033-9db21d924356.md) · *ft*
+- [Frieze Week in London 2025](d2c19fc1-4dcd-47d9-bacc-c46c218b11bc.md) · *ft*
+- [From the medina with love — the Moroccan rug’s comeback](156c635e-d869-4082-b9af-3df2dbb67a14.md) · *ft*
 - [Jamb animates its antiques – with Ambrose the cat](30d12b95-bd58-4e21-9f1d-65322a9eb568.md) · *ft*
 - [Design at play – the HTSI interiors special](06160357-1ab3-47c0-8181-5d18c88ed6e7.md) · *ft*
+- [Dvořák: Slavonic Dances album review — grace, vigour and unabashed sensuality](4f37bdd7-da24-4567-8d77-235808653d2c.md) · *ft*
 - [A bad bet on globalisation — and the new age of tech autocrats](f6dbc5d0-6e1c-4cab-8a5a-3e27fb2e8a4a.md) · *ft*
 - [‘They wanted me to make myself obsolete’: translators find themselves at the sharp end of AI](50b1f03e-1d10-4a7c-afa3-b48e9a8d5133.md) · *technology*
+- [Where to swim on the Bosphorus: a local’s guide](08d0dd5f-3bb4-4606-a268-392f38c2eacf.md) · *ft*
 - [How designers changed motherhood](88b448c1-d468-4832-8ebe-ce435b02c01a.md) · *ft*
 - [How to have sex like a medieval knight](e3c2b922-cf39-463d-b8ff-8ed0af3c38f4.md) · *ft*
+- [Is there magic to be found in our everyday surroundings?](f35aa83c-46a5-43c7-86eb-e61deff8f30d.md) · *ft*
 - [How high-end restaurants went global](94d9659a-0a0f-4dff-92a8-77cbd0b14a49.md) · *ft*
 - [Beyond the intermediate plateau: a masterclass for middling skiers](c051c817-8faf-4a5a-bf48-bdee3a3de7b6.md) · *ft*
+- [Charles Lloyd finds a profound sense of space on Figure in Blue — album review](80c2ece7-0f8e-4706-99fd-53cc0eebeb94.md) · *ft*
+- [How did we arrive at a ‘discretionary’ 15% service charge?](2cc4e5ea-3b37-40a4-ab27-1ab4a4fcbb19.md) · *ft*
 - [Postcard from Devon: the Salt Path in a weekend](bff2fe84-5d05-407e-9855-837edd095078.md) · *ft*
 - [Nigerian Modernism is Tate Modern’s most revelatory show in years](69df4dd8-0178-4324-8dac-77099daa9adb.md) · *ft*
+- [‘Sublime, transcendent . . . and morally complex?’ Jay Rayner reviews Legado, Shoreditch](9abe5d71-062b-45ab-9b0e-153b3a860ad9.md) · *ft*
 - [Lush co-founder: ‘I’d never felt so alone after going bankrupt’](9e2c4961-82f9-45ff-81e0-30b8f344cd10.md) · *ft*
+- [Must you chew so loud? The trials of suffering from ‘misophonia’](ebaed0da-cefb-4e68-8890-65575fccc8df.md) · *ft*
 - [Art imitates life, but with a more nuanced outlook](6f83f62c-2e04-4c71-9915-7ae8b7877bf8.md) · *lex*
+- [Let’s revisit the much lauded 2005 bordeaux](0117baa8-593f-42d5-8e72-d7d6c25f1f01.md) · *ft*
+- [Actor David Harewood on Othello: ‘I was trying to de-blackface the whole character’](aad598e2-e205-4c1b-bfec-eddae32801e1.md) · *ft*
+- [Q&A: Are you due a share of £11bn car finance compensation?](b3380720-3fd7-4179-89b9-73adc9d288fc.md) · *markets*
 - [What retail investors need to know about Japan’s ‘Iron lady’](1b2f00cc-0c6e-42e6-a46f-45aaefa2db30.md) · *equities*
+- [The many faces of Martin Scorsese](8b51742c-4dfd-493e-977b-50398d165278.md) · *ft*
+- [Beware the forever 35-year-old face](2d159a9b-a583-4420-ab4f-09f9c56b2278.md) · *ft*
+- [Barnacle bureaucracy slows European ships](e763d012-9c88-434e-8410-f7383ab82bbd.md) · *ft*
 - [I’ve seen the future of shopping — and I’m sold on AI](f312843b-1921-4998-963d-820885349f32.md) · *technology*
+- [Will Zohran Mamdani’s rise mark a new dawn for American socialism?](46f14df4-133c-407a-838a-b7831b917156.md) · *ft*
+- [Aberdeen to warn government over private assets for UK retail investors](bd153d3b-c36f-4a35-aa6c-5548a9167dad.md) · *markets*
+- [Don’t move to Dubai — this is still the place to be](6cc5091a-bd5d-471f-a491-8ab8cb251a5f.md) · *ft*
 - [European IPO markets show signs of revival](3c50f18f-c4ec-46ee-841a-f63425003be6.md) · *equities*
+- [Living in the grey zone](0774188f-c50c-42a5-ad67-355060f005a9.md) · *ft*
+- [Why I have to buy doughnuts with cash](8766ef23-3938-4de2-8a37-602c798034aa.md) · *markets*
 - [Revolut’s address matters more than its CEO’s](086a7bdf-a59a-441e-8d78-c67c249d2e23.md) · *lex*
 - [The bitter bargain over Israeli and Palestinian bodies](a302b45f-876d-44ab-9c8d-fdc1b969e1ef.md) · *ft*
+- [Pink Snow 2025: a winter sports special](19fb450e-723c-464c-822f-e5913b964b56.md) · *ft*
 - [The NBA returns to China](9c2693dc-f349-400d-9aec-c93e727ed6c7.md) · *ft*
 - [Does French turmoil spell the end of Macronism?](18b7c55f-dc49-4caa-a922-a3d32f509e51.md) · *ft*
 - [MKS Instruments to offload $1bn chemicals unit to focus on chips](df1467e3-e235-4ab2-a51e-6addbc9e9dc0.md) · *technology*
 - [HTSI editor’s letter: do you want to play house with me?](0d0c1977-5755-43c6-a71e-60661467b15a.md) · *ft*
+- [Private equity overcomes California hurdle to expansion in US legal market](2e364a18-8183-4268-91c0-0c6623533c27.md) · *markets*
+- [Investors look to new GSK boss to boost confidence in drug pipeline](892892fb-d4c9-47d3-9797-1eb1f4e79738.md) · *ft*
+- [UK consumers curb spending more than anywhere else in G7](54a1319d-c654-425a-b918-916b6555ba05.md) · *ft*
+- [Hamas reasserts control and settles scores in Gaza Strip](ab1ed3ec-a93b-4aa7-99b3-cdc1eaf0302f.md) · *ft*
+- [Donald Trump talks tough with China but holds out hope of truce in trade war](b5093474-81b2-4686-a2aa-88d9e45eb717.md) · *ft*
 - [Trump says military will be paid during US government shutdown](3780f953-b052-406c-b726-0a4b17acc95d.md) · *ft*
 - [Behold the trash crash](75fa4323-51ea-4ed2-9c07-b995e09ace49.md) · *alphaville*
+- [Sunday Number 114: Numbers Puzzle](cfe715e9-b490-4444-8f44-a81b1bb85b5f.md) · *ft*
+- [Sally Wainwright’s mid-life punks take centre stage in Riot Women](5020a010-c3de-4da0-acc5-d2394e68dad2.md) · *ft*

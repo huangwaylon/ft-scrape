@@ -1,59 +1,80 @@
 # 2025-09-04
 
-100 articles · [September 2025](../README.md)
+136 articles · [September 2025](../README.md)
 
 - [Zack Polanski shifts UK Green party to left as he is elected leader](509bcc1e-61eb-48e1-978f-f9b813f5c1b0.md) · *ft*
 - [Letter: A markets analysis that’s logical and also intuitive](2427ac6a-882c-496d-8838-292783e3271e.md) · *ft*
 - [Letter: Why comparing council tax rates is a mug’s game](cb1b6a5e-3e84-4523-987f-c8eed01f2aff.md) · *ft*
 - [Letter: Something missing surely?](3005994a-f328-4066-afb0-9c525328d927.md) · *ft*
 - [Letter: Make charging EVs as easy as filling up at the pump](0042d2f6-f724-421b-aa34-bdfb67a397d6.md) · *ft*
+- [Letter: Faulty gender pay gap data risks inappropriate interventions](120a22fe-e669-464a-8fa4-4aeeea957e3d.md) · *ft*
 - [China steps in to tame animal spirits as solar sector racks up billions in losses](debdb94a-822d-4115-b45f-5623d9f9c7a2.md) · *ft*
+- [Japan’s BMW and Volkswagen parts supplier shares tumble 22%](55c197f6-9380-4f71-bfd3-36e3c6a7bb06.md) · *technology*
 - [Decline in reading is inhibiting learning, academics warn](d98c4695-9975-49e8-8232-f685008fb0df.md) · *ft*
+- [At Singapore’s anti-fraud convention, even the experts get scammed](a339226c-3465-495a-8a53-ba7bf93768f1.md) · *technology*
 - [AI helps Google dodge a bullet](0ec72042-d986-4188-a801-2d135e864391.md) · *ft*
 - [Lea Ypi on parallels between the 1930s and today](b9522d0e-b841-4b68-8c9e-94540d6106c7.md) · *ft*
 - [Can a bag make you more organised?](c89bba9c-2819-4976-ac1c-2168941d406c.md) · *ft*
+- [AI agents still need a human in the mix for legal tasks](05e6e97e-26e7-4dab-b035-793c1a0f0ed8.md) · *technology*
 - [Polestar – the iPhone of EVs](83b8d399-28ed-452f-a941-85d5861d54e0.md) · *technology*
 - [The sparkle is fading in Africa’s diamond heartland](8fb71f5e-a7be-4b5a-a9d2-21bfa6abe1d1.md) · *ft*
 - [Making British homes affordable again](d9050d3e-4b58-4e0f-aff3-b87d794e7014.md) · *ft*
 - [Microsoft throws its weight in carbon removals market](9ed59c61-7d10-44f7-91ce-2c34b12f411b.md) · *technology*
+- [Black applicants twice as likely to be rejected for a US mortgage](217ccd86-7266-4c26-a5dd-18d6e726abcf.md) · *ft*
+- [The global private education industry is coming for Switzerland’s expensive schools](2373ac3f-84c1-4fa4-bf26-9b003b2fc1fb.md) · *ft*
 - [The best things to see at London’s Open House Festival](0bce77d4-932a-4327-b60b-2435d8d88100.md) · *ft*
+- [Argentina’s markets on edge as Milei’s radical agenda faces electoral test](f16f295f-3523-46f5-aeb0-d12c4d6ecd73.md) · *ft*
 - [From skibidi to rizz, why the internet loves slang](8501ac73-e919-4ad4-a517-852888d46617.md) · *technology*
 - [A financial meltdown in Africa will affect the world](cb995b17-4f41-4a79-9a19-29b4f0711ed8.md) · *ft*
 - [Business school teaching case study: when to speak up for democratic values](7bf8f996-651f-484d-9eff-8eac4852a1f1.md) · *ft*
+- [Brad Pitt’s Plan B to launch UK business as Europe lures studios](1caa2c30-df66-47c9-8df1-0903c66d2b82.md) · *ft*
 - [Drax juggles two problems: pellets and unpopularity](fd744786-4c99-4c28-86c1-966856f68148.md) · *lex*
 - [If AI lifts off, will living standards follow?](887531bf-646a-46b5-a821-649d3948a574.md) · *technology*
 - [How the Trumps won the Gulf](9907c8f7-6b37-4ff1-bc8c-d49eabf62dce.md) · *ft*
 - [How to tackle (and not tackle) migration: lessons from Italy](ea4b075c-5665-4e91-a5aa-0613c7fba331.md) · *ft*
 - [Car industry calls for EU to copy China and include hybrids in emissions push](ad1bfa0f-2c9c-44f3-a064-ccafe3bcc6a1.md) · *ft*
+- [MPs urge ministers to release aid report by Starmer’s economic adviser](001a1a5d-45d8-4761-8d8a-edfe71fb7c33.md) · *ft*
+- [ExxonMobil explores sale of European chemicals plants](c474ea2f-1658-4109-9e11-74f4793c8c0a.md) · *markets*
 - [Thousands of Lloyds staff face axe in performance overhaul](0c7e3ea1-7352-4f60-9e1f-6ab5b9f9ab8f.md) · *ft*
 - [Europe split over troop pledges as talks on postwar Ukraine force begin](25bb8cca-9e9f-4982-bf09-1e4300b7824b.md) · *ft*
 - [Markets want credibility and stability as the UK Budget nears](b38dec05-5697-408a-a54b-fbe0b4ac1ef1.md) · *markets*
 - [The villains of the Venice Film Festival? War and corporate power](20d02e67-78ea-421b-9041-8dd2be8d68bd.md) · *ft*
 - [Transcript: AI helps Google dodge a bullet](293a2613-8154-4fe8-98f9-9cb3e06c9449.md) · *ft*
 - [Bond investors count on Trump tariff revenues to rein in US debt](1fe9664a-4cb8-409a-93d4-653d4c7329a2.md) · *markets*
+- [Are Ukraine’s ‘coalition’ allies willing to turn words into action?](601835a0-cbcb-4965-b64c-984e86d6e476.md) · *ft*
 - [Nasdaq to tighten rules on small stocks after suspected ‘pump and dump’ scams](955a8008-6657-4049-b190-4a92c5ad9fcc.md) · *equities*
 - [Long bonds’ synchronised decline](e3fca1f2-973d-40cb-baea-319c91e9501d.md) · *unhedged*
 - [New Lloyd’s of London boss gives insurers green light to cover fossil fuels](7b1be8d4-f275-43e4-af6e-abff00aabe3c.md) · *markets*
 - [Chinese stocks slide the most in five months](2b17ec91-a0a7-4e19-b3fa-7db7f65ea96f.md) · *equities*
 - [FTAV’s further reading](33585747-bd77-4457-bd46-38aa110f2cc1.md) · *alphaville*
 - [Jet2 shares tumble as UK tour operator warns on profits](3bef1b56-e8ef-4325-88dc-e69a379baacb.md) · *ft*
+- [China’s rare earth miners rise and PCB booms in Thailand](3bf5e3d4-5d6c-4ec4-96a0-bd874c2a2e81.md) · *technology*
 - [JPMorgan to enter German retail bank market in European expansion](f3f0262c-b97d-4f28-8a93-44af1d529cc0.md) · *markets*
 - [Transcript: Lea Ypi on parallels between the 1930s and today](1dad1989-7ff9-4ce3-b3ff-c417be63aa95.md) · *ft*
+- [An imperilled Angela Rayner endangers Keir Starmer](c4be935f-83b4-4d8c-bbe9-f95af9fc69f8.md) · *ft*
 - [Angela Rayner property adviser says firm is being ‘scapegoated’ over unpaid tax](f8daf71f-f4c9-4c9c-a75c-ea9d201ed2be.md) · *ft*
+- [CVC targets 401k retirement market after Trump opens pensions to private equity](0207404a-cc0b-4ad9-9bf9-bd500b09abea.md) · *markets*
 - [Investment postmodernism revisited](07235edb-12de-4cd4-9300-28a81a0d0847.md) · *alphaville*
 - [Ex-wife of Russian tycoon Vladimir Potanin wins right to bring divorce case to London](867d4b7c-808b-4a0b-908b-cbe5f29ab3d3.md) · *ft*
 - [Peter Thiel-backed fintech Brex plots European expansion in push for IPO](cfa4f69f-4cdf-4b75-9521-53a55c3f5d76.md) · *markets* (technology)
 - [Carlyle raises $20bn to scoop up ageing private equity stakes](9c1a501d-0e96-4d7d-bced-b04b2ba55ca0.md) · *markets*
+- [Why France is stuck](301b0890-a539-4bb5-a99e-0fef63321a80.md) · *ft*
 - [Brazilian banks caught in Trump’s crossfire with judge](5b31ff72-44a7-40be-9023-ca09e7073cb4.md) · *ft*
 - [How to cook like Mokonuts, Paris’s spontaneous sensation](6e847f84-7616-4d0f-b2ee-b42aedf1ddde.md) · *ft*
 - [A ‘bad bank’ can solve Europe’s Russian assets conundrum](28a975a6-8a17-4321-beb8-b70893d6bb9d.md) · *equities*
 - [Gold could hit nearly $5,000 if Trump undermines Fed, says Goldman Sachs](e7b5f1ae-9060-4a24-a818-da93f264572f.md) · *markets*
 - [UK businesses cut jobs at fastest pace since 2021, BoE survey shows](73eedfcd-71e4-41d9-acc7-3b5082ae1059.md) · *ft*
+- [Rithm Capital agrees to buy $17bn private credit firm Crestline](bf42087e-994b-4595-92f6-a2c78351a668.md) · *markets*
+- [Sanofi’s new eczema drug disappoints market hoping for blockbuster replacement](8303e065-c3f7-4b0d-930c-02db59112151.md) · *ft*
 - [The curious incident of the Conservatives in the night](a7416c8b-ad14-4c73-ac6d-daba0fcee7ed.md) · *ft*
+- [The Lack of Light — an epic, edge-of-the-seat tale of friendship and political chaos](8b5fa0f8-a9b1-4ef7-9353-bcc9f7db9d61.md) · *ft*
 - [How Sabrina Carpenter’s Man’s Best Friend deploys laughter and libido](51642020-71d9-4652-a1a9-ebf268577083.md) · *ft*
+- [Investing in classic cars is playing with the wheel of fortune](eb9540d1-0bb6-4a89-a055-cf82558262b3.md) · *ft*
 - [How ‘neural fingerprinting’ could analyse our minds](151fc3e4-ef6d-4ae6-b3dd-33b16e62f849.md) · *technology*
 - [Berlusconi media group takes control of German broadcaster](a66f44fe-8c71-41b5-8661-0a492e2769b8.md) · *ft*
+- [Russia promotes ‘national messenger’ to vanquish WhatsApp](b406ea9e-2376-42a4-ae9f-a486fe5ec46b.md) · *technology*
 - [A wrong Fed could do the dollar in](6485ce33-7a44-415d-adc4-d8c029cea9e2.md) · *alphaville*
+- [Rey claims credit for second Jaguar Land Rover cyber attack in six months](ee1a6135-85d6-43d1-9049-da2896844aae.md) · *technology*
 - [Reform UK receives smattering of big donations](79a59be9-64b7-4e54-8ab6-278511186077.md) · *ft*
 - [Goldman Sachs to buy $1bn stake in T Rowe Price](b3ae2589-0497-4534-8b8c-8bf6fabf53b0.md) · *markets*
 - [A new Russia-China gas pact could reshape global energy markets](55618830-bc86-4536-9126-e64cc15205d3.md) · *markets*
@@ -61,18 +82,23 @@
 - [Political ructions in France highlight chronic fiscal weakness](b89a6e13-e967-4162-be3e-7d685856c3c5.md) · *ft*
 - [Giorgio Armani, fashion designer and businessman, 1934-2025](462274c8-530a-44e1-9ac6-f44efa192566.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](0edcfe9a-9567-46ad-8562-682a00b10576.md) · *ft*
+- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](10328d9c-8493-4e15-a9f4-c6eb86090359.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](1622b75b-6127-446a-b35b-801d1e08746b.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](1b4682e0-4048-4e14-80fa-0d02036bc470.md) · *ft*
+- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](3866e5a2-f033-4fd5-a1da-2a106744f655.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](4a8c987f-6713-4bed-aa7e-0c611757c06e.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](4e0c153c-9ef0-4afa-8d63-70255eefc58d.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](54ef1200-6227-49bc-944e-fd67fc157c2b.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](58f14b79-965a-4ba1-87e1-84e54c5b6512.md) · *ft*
+- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](5cc7c9ac-be09-47d7-9a6b-fe99c1dc0c80.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](65553df2-7259-4979-b11b-5bfb932e8501.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](7668f3be-b33b-4987-90b2-b072ab882030.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](94a47f7f-2770-4bb8-a4af-71c01da4e207.md) · *ft*
+- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](a41c204a-bac1-4aea-a64b-c1d594b41995.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](a6f8abb0-3177-49c0-a4ee-e26f77c946c9.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](bbdaa68c-3f40-4ce7-bfdf-657d6a9288aa.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](c694c0a2-7bd2-46c7-92bc-6aaca9945f78.md) · *ft*
+- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](ce9b50f0-b770-4252-8411-a0a8522c271d.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](d39f9101-f3d3-4eb6-8d87-3978b411f2c3.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](dd670a48-cf56-449f-aaa6-d91e5ce265a6.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](e017e00f-ec02-45df-973f-89ea465bfa6c.md) · *ft*
@@ -82,21 +108,31 @@
 - [Is commercial property’s revival the real deal?](c6d2421c-81ee-4b86-9c3f-5df690dcbc58.md) · *lex*
 - [Xi Jinping and Kim Jong Un hold talks as west fears emergence of ‘autocratic alliance’](92034af3-77c0-449c-865a-5fac38e88f66.md) · *ft*
 - [Citi to tap BlackRock for top clients’ wealth management](c1f2b37a-b492-4d8a-a0a0-fd4b077ef0fb.md) · *markets*
+- [A stress test for global trade](344ef0a3-eb77-4edb-abc0-48b167546f37.md) · *ft*
 - [Angela Rayner tax error shines light on UK property trust rules](ead71063-c905-4341-92f7-40baee5b26ee.md) · *ft*
+- [Brussels should encourage Apple to buy American, not European](13e057c8-b3b4-4d2e-b9f6-baff4863529b.md) · *technology*
+- [Macron says Trump to outline Ukraine security guarantees in days](00dc2dbc-21ab-413f-a3a1-ba32b8c86dec.md) · *ft*
 - [Ethan Coen stumbles solo in comic noir film Honey Don’t! — review](e7344e8d-ec65-4702-a25f-65d1fe1656b2.md) · *ft*
 - [On Swift Horses film review — Jacob Elordi and Daisy Edgar-Jones feel the crackle of forbidden love](d28d3c93-7fbf-4892-89ca-521c5d0de5dc.md) · *ft*
 - [Orlando Bloom is lean and mean in boxing drama The Cut — film review](e0111a07-c1f8-4913-89f0-f69c16882742.md) · *ft*
+- [Let them wear Manolos!](9c654d6d-a8cb-4d3e-bd92-44af50634848.md) · *ft*
 - [Spike Lee dials up the drama in kidnapping film Highest 2 Lowest](5a3dc576-d7a9-48ee-9799-27917e42d429.md) · *ft*
 - [British railways face an uncertain future under state ownership](6cdc8d15-a743-41a2-a81b-eff448353ca0.md) · *ft*
 - [FT quiz: the week in news](c71d75c4-767c-47d4-97a3-6979a6f54216.md) · *ft*
 - [US to cut some security funds for European countries bordering Russia](0157d5f9-1b27-4d6c-b44e-f0a77da59b5d.md) · *ft*
+- [Alan Turing Institute head to quit after internal turmoil](d42bb052-9032-4e1a-9ac1-439c362a2875.md) · *ft*
 - [France’s vicious circle](473e62c7-76bd-45c9-b274-f34c37089d8a.md) · *ft-view*
 - [Daniel Levy steps down as executive chair of Tottenham Hotspur](a16f6fd3-4d43-46b6-806d-2f743576ee66.md) · *ft*
 - [Miran’s confirmation hearing fails to dispel Fed independence fears](c60a1cfe-c5ce-4ed6-b451-410a73080ff1.md) · *ft*
+- [Exposure to air pollution increases risk of dementia, scientists say](9fdbaec5-5261-4c0b-a5f2-e043510e7523.md) · *ft*
 - [Goldman Sachs wants everyone to be long-term greedy](ebc56053-f3d2-4cc5-a053-e3c17da03ebe.md) · *lex*
 - [Jellyfish force partial shutdown at French nuclear plant](dadaa032-55a3-4c09-9fc5-3bcaf2b90fe4.md) · *ft*
 - [Trump’s nominee to join Federal Reserve says he would not drop White House role](ce04ffc0-1660-4b0a-adbb-df2595f9b6e9.md) · *ft*
 - [What’s a central bank supposed to do?](a1016a26-1a58-4836-b9b1-1143286ca11c.md) · *markets*
+- [US justice department launches criminal probe into Fed’s Lisa Cook](93de7afe-0804-4016-b7e2-a255dd99c387.md) · *ft*
+- [US and Taiwanese defence officials held secret talks in Alaska](2500ce43-e072-4a8e-a5ca-3c2044a62f44.md) · *ft*
+- [Former Conservative minister Nadine Dorries defects to Reform UK](32a6e7b0-5ca5-4ee4-852d-d97718f11f22.md) · *ft*
+- [Anthropic to stop selling AI services to majority Chinese-owned groups](12b8e10b-b55d-4824-817f-a3c9cfe9f779.md) · *technology*
 - [FirstFT: Investors await US jobs data](4292b62d-1880-4ce1-93cd-3b655d02888b.md) · *gillian-tett*
 - [Big Tech bosses court favour with Trumps at White House dinner](3648f6cc-91ee-426f-8c59-6c3e784c4720.md) · *technology*
 - [Robert Kennedy grilled over vaccine scepticism in fiery US Senate hearing](0036b581-b4b2-410d-a7ea-51188393a814.md) · *ft*

@@ -1,28 +1,88 @@
 # 2025-12-12
 
-24 articles · [December 2025](../README.md)
+84 articles · [December 2025](../README.md)
 
+- [Correction: Uber drivers’ pay](63aaacfe-a5fa-47ba-b166-57234b363173.md) · *ft*
+- [Letter: Special pleading by the Ford CEO makes no sense](174d6461-f2ff-4f02-94a1-d9f25447804e.md) · *ft*
+- [Letter: Sudan’s envoy differs on diagnosis of the crisis](a0b69bd7-2d45-412c-92df-39d789d6da00.md) · *ft*
+- [Letter: London risks trailing its rivals on EV car clubs](17d0c637-dc31-46af-9f09-91acf1b6fc55.md) · *ft*
+- [Letter: Trump has painted himself into a corner on Venezuela](edbdfbc3-1e80-437c-a24a-326a05c697bd.md) · *ft*
+- [Covid fraud costs of £1.9bn ‘beyond recovery’](0b2f686f-2fd2-4b91-b8e7-47aba640f61d.md) · *ft*
 - [Donald Trump threatens federal funding cuts for states with ‘onerous’ AI laws](a114351c-2f4f-4688-96d9-5ae1af777420.md) · *technology*
 - [Microsoft and Amazon’s multibillion-dollar bets on India](d564ba34-7514-43ca-90db-b4fa01737a10.md) · *technology*
+- [Australia lets foreign investor raise stake in key defence group](bac6a0b0-b737-4f2f-a453-5b5286ea09b8.md) · *ft*
+- [Thailand to hold early elections after PM dissolves parliament](bd02127d-1686-4850-bb31-93a29966f0d2.md) · *ft*
 - [The data breach that hit two-thirds of a country](df4042fa-3e56-410f-b905-4aed8fd434ac.md) · *technology*
+- [Political Fix Live: Labour’s year in review](74fac54e-90c7-4dba-b1a9-48b748ca706b.md) · *ft*
 - [Disney and OpenAI team up](d123de9b-760b-44e7-9678-1359c59f89f1.md) · *technology*
+- [Solar remains robust despite policy changes in US and China](0f0327f1-573a-4336-bed4-b08a5e04c6b3.md) · *ft*
+- [Energy industry seeks alternatives to combat supply chain strain](459d4025-d0aa-4a33-826e-33eab46315ae.md) · *ft*
+- [How to turn rough conditions into smooth power supplies](e409321a-8987-49b0-a8e5-c55b24393055.md) · *ft*
+- [On Friendship — Andrew O’Hagan sorts through the Old Friends cupboard](7b2aecd2-9ff3-4c6a-b111-17fdcff5f99e.md) · *ft*
 - [Inside the ‘rolling thunder’ quant crises of 2025](4300b622-42b2-4fbb-bfcf-016e1b112bf9.md) · *alphaville*
+- [Why Europeans need to learn more about money](066c0c98-ec47-4b51-9416-b2b2661ec942.md) · *ft*
+- [School runs and shopping: how Nigeria’s police were co-opted by VIPs](ef98cc5d-ab35-4bdc-99ff-394b23401d60.md) · *ft*
+- [The GoFundMe CEO on Henry V, Yorkshire Tea and how to raise $30bn for charity](aa67c228-1db6-4cd2-82a5-ce7f8457b1ad.md) · *ft*
+- [Plants are for life — not just for Christmas](50ed16f9-89a6-4485-8abf-100b130fb6a8.md) · *ft*
 - [Is silver the new gold?](e753bed7-6a1a-49b8-9289-f5d698b82e4f.md) · *gillian-tett*
+- [Help! My children have got opinions about where to eat](ce6add97-d320-468c-8f8d-d33e5662e767.md) · *ft*
 - [L’Oréal shows building stakes in a rival might just be worth it](c6de7cfd-f52e-4fe3-a427-bef649bd2f57.md) · *lex*
+- [Wifredo Lam — the Cuban modernist who bridged Europe and the Caribbean](8561f3a3-d5fc-41ac-aee4-a55c4195753a.md) · *ft*
 - [FT Person of the Year: Jensen Huang](11a018f4-95e0-41c2-99d8-aff105328a0b.md) · *technology*
+- [EU plans special parking rights for ‘Made in Europe’ small cars](466722eb-b34c-433b-9953-1f5b8fcffadf.md) · *ft*
+- [Why Maga hates Europe: Trump takes the culture wars across the Atlantic](db1c00d8-1118-474e-8230-c7139b981556.md) · *ft*
+- [Apollo moves fast-growing lending unit out of buyout division](9a34679e-8dff-425b-aef1-b709ac6230bc.md) · *markets*
+- [Apollo’s 125-page manifesto on private credit](1e12e43f-a2f3-4f10-8899-6c9a46b54479.md) · *markets*
 - [One step forward, two steps back for the EU and its Ukraine loan scheme](58f8bb47-c2da-4332-b0e2-fe86a407b62f.md) · *equities*
 - [FTAV’s further reading](25f73a73-e18f-43ff-ab3f-a601fc151525.md) · *alphaville*
 - [The impact of a Russia-Ukraine peace deal](fe7f7154-7b3b-4a73-ba65-1ccdf3573b55.md) · *unhedged*
+- [UK economy contracts by 0.1% in October](4176e478-2dd1-4b8b-8b5b-38644c15d5f0.md) · *ft*
+- [WHSmith delays results again to give auditor PwC more time](9b06bd24-5494-41ce-92c7-21baca8b8dab.md) · *ft*
 - [‘The darkest depths of winter still lie ahead for America’s capital markets’](7027ea39-7490-43de-953c-31ac822d565c.md) · *alphaville*
+- [Norden, a wilderness camp that’s as comforting as cashmere](1d02509f-0e27-4674-882c-cfeae34d9fa2.md) · *ft*
+- [Nationwide fined £44mn over failings that led to fake Covid furlough payouts](0e02b845-2a31-4aee-bcc9-db57b580e5fa.md) · *markets*
+- [Gatwick airport blames Budget as it raises drop-off charges by 40%](761da973-8a07-4857-8354-2faf26537899.md) · *ft*
 - [How to guarantee Ukraine’s ‘reparations loan’](7e708f32-b8bb-4e38-9444-36011ae535e9.md) · *alphaville*
 - [Russia sues Euroclear over frozen assets](5d74f0d0-00c8-4509-b711-d27de32152c6.md) · *equities*
+- [Is ‘Die Hard’ a Christmas movie?](5d06c7d4-d24d-43f0-a293-43574a5eb37c.md) · *ft*
+- [Radius Books has put 100,000 books on public shelves](f40490fd-0749-4943-a3fe-47a1d8bd97e4.md) · *ft*
 - [Screen grab: can books win the battle for children’s attention?](b7037a3d-705f-4f7c-9239-3ca228a8cf1b.md) · *technology*
+- [FT Weekend Quiz solutions](e2790a86-da0c-42ab-8e12-0e51a745df70.md) · *ft*
+- [Word Circle Number 88](57fa6820-4461-45dc-9e8b-defc30d705be.md) · *ft*
+- [FT Weekend Quiz: Barack Obama, Piers Morgan Uncensored and Van Gogh Museum](b0d002a6-fe44-4822-bfba-18ea7f227018.md) · *ft*
+- [FT Weekend Magazine Crossword Number 772](5609101f-2adf-4a72-af71-02923ba3d2bd.md) · *ft*
+- [Ukraine would join EU next year under draft peace plan](e50481a3-161c-4002-83e4-cae0be12799e.md) · *ft*
 - [How to buy FT Alphaville merchandise for your loved ones this holiday season](39aa88c9-9cc4-49cd-b0fb-c6915e934378.md) · *alphaville*
+- [Architect Diébédo Francis Kéré: ‘My life is serendipity’](a28668d1-5b4f-4d58-a4a7-fcb23ce0575f.md) · *ft*
+- [Into the Woods — a five-star revival of Sondheim’s fairy-tale mash-up](9da2a948-bb09-4c48-9cf3-969d00f35e62.md) · *ft*
+- [Italian government receives two bids for ailing steelworks](babcb23e-8fbb-456b-a658-a7e2f8fad01d.md) · *ft*
+- [Top Fed officials warn central bank must not be complacent on inflation](e938260d-45f1-4777-9fb6-3e500e62ad64.md) · *ft*
 - [Big tech’s ‘elite victim complex’](bb8e995d-930d-4912-87b1-c6fa1080bb7f.md) · *technology*
+- [‘JPMorgan has crossed a line’: How Altice’s debts ensnared US banking giant](b934d78b-6662-494a-8eb9-7a956f198465.md) · *markets*
+- [The Trump administration’s challenge is Trump](b980a1a2-4c71-4809-94d0-cba3b083412b.md) · *ft*
+- [Trump’s DR Congo-Rwanda peace deal unravels as rebels take new territory](71230bfe-ac2c-41d1-b2c4-6610ec8da602.md) · *ft*
+- [Transcript: Political Fix Live — Labour’s year in review](17627410-a61f-438e-b2ff-b0409977b7e2.md) · *ft*
 - [US tech stocks slide as fears over AI boom flare up](8b9519df-9154-4eb5-ab3b-d3da0115b65e.md) · *equities*
+- [The dangerous thrill of buying Warner Bros is not gone](d7ad3912-0a8f-43c9-9503-8ea03744dc05.md) · *ft*
+- [Donald Trump and Bill Clinton pictured in newly released Epstein photos](5eab6e6a-d0ca-4154-a117-35a95a5dad87.md) · *ft*
 - [Europe’s first pure-play tree company is a nice little grower](f2a1a463-e1f2-4b55-8aa2-6bce07a86bda.md) · *lex*
+- [Fractured Fed](ba38f7e8-3929-4e09-9c1d-d89983e08fc4.md) · *martin-wolf*
 - [British Cycling hits on a money-spinning idea](977334bf-78f3-4bee-8d96-9ea7a8a732bf.md) · *lex*
+- [Rothermere’s DMGT secures funding for Telegraph takeover](beff1427-c291-496b-8823-457f01e293f8.md) · *ft*
+- [The Coral Gardeners guide to Koh Mak and Koh Kood](7e25d162-a63d-410f-87af-840d0dbd7b82.md) · *ft*
+- [Shares in data centre property group Fermi nearly halve after tenant pulls funding](e4056c28-3f3e-48cf-ac3f-134fc926047e.md) · *ft*
+- [UK to stick with EV targets as EU looks to water down petrol ban](ce5b937c-ed43-4b38-9928-34fb5f66f7c9.md) · *ft*
 - [FTAV’s Friday charts quiz](1e0d9c8a-bde2-4843-a477-ae331ac8088c.md) · *alphaville*
+- [Can bitcoin bonds fund economic development?](e641c7f7-d097-4ceb-8d72-bdcadc91d7d0.md) · *markets*
+- [Directors’ Deals: Zegona insiders back strategy](05979b00-3c9b-4f82-a478-24f673067ea7.md) · *ft*
+- [Stockpickers: Chemring, Gateley, Moonpig](e4ab1062-3222-417a-b2a1-a278e4077b93.md) · *ft*
 - [The twilight of the physical letter](fecad9e1-5b32-420c-83ef-1c261241b352.md) · *ft-view*
 - [Will OpenAI’s $1bn deal with Disney boost video app Sora?](b14490d9-3ac9-45ce-bce5-df6c39db472f.md) · *technology*
+- [US drops Magnitsky sanctions against top Brazilian judge](2aca5053-6e45-49ae-89c6-5671b0a07772.md) · *ft*
+- [US uses private data to track immigrants](540dd0d5-a3b2-4482-adde-f88a734260ad.md) · *ft*
+- [Jamie Dimon signals support for Kevin Warsh in Fed chair race](df10ecea-ab0d-452d-b9dc-ffe54701a49c.md) · *ft*
+- [Ryanair chief Michael O’Leary plans to hand over to ‘nicer’ successor by 2035](7b7ede51-8120-4521-9405-38d1444173b2.md) · *ft*
+- [Iran’s Nobel peace laureate arrested after memorial service](ad2dbedd-d51c-49f0-a11b-a20a12818c7e.md) · *ft*
 - [US has failed to stop massive Chinese cyber campaign, warns senator](50e45bac-c16b-48e8-b788-e6b106be9490.md) · *technology*
+- [United and American to take stakes in Brazil’s Azul as it exits bankruptcy](b2dece63-6c98-4208-a049-896f5492634b.md) · *ft*
+- [Crypto group Tether submits €1.1bn bid for Juventus football club](08586db5-0af1-4a8c-940f-3fc36b481223.md) · *markets*

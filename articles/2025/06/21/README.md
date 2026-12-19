@@ -1,6 +1,6 @@
 # 2025-06-21
 
-46 articles · [June 2025](../README.md)
+48 articles · [June 2025](../README.md)
 
 - [Correction: Heavy cruiser Indianapolis](dff1b779-69d0-4687-a1ba-8b75bcadbdeb.md) · *ft*
 - [Trump considers war in Iran](a25cd272-ab1b-4203-a940-099240b07fba.md) · *ft*
@@ -12,6 +12,7 @@
 - [Opera has a fat-shaming problem — top singers explain why it’s so dangerous](cc3cceb1-7720-4633-b97c-4e9c611fb7bd.md) · *ft*
 - [Poland readies art evacuation plans in case of Russian invasion](b9562911-6e50-4e56-8635-1d28fccda5b2.md) · *ft*
 - [Sand, sea and solitude in Sardinia’s ‘little Sahara’](aab1d37e-d8c4-4c2c-a9fe-dfbe3384eb0f.md) · *ft*
+- [How to make household energy savings and cut bills](8d6a1cfb-ca53-4d18-bb29-13d7edfdd3f9.md) · *ft*
 - [Is F1 the last hope for originality in summer blockbusters?](1f7ca276-451b-4519-822b-75c0d44494ad.md) · *ft*
 - [Mary Halvorson: About Ghosts album review — vibrant and original album from Macarthur genius](474a73dc-57f8-437b-8447-472603ce89e6.md) · *ft*
 - [Rebecca Lenkiewicz on ‘Hot Milk’, queer love and making the leap from writing to directing](5ab39c46-1e6b-4358-a72c-de1112985542.md) · *ft*
@@ -21,6 +22,7 @@
 - [A Lebanese restaurant, but not as Londoners know it — Jay Rayner reviews Berut Bistro](8e70325f-0a31-4478-b49a-7e8647f09c87.md) · *ft*
 - [The best books of 2025 so far — picked by FT readers](91d1df41-0a8c-4725-8c9a-54522d5a7875.md) · *ft*
 - [English rugby ripe for international investment after overcoming crisis, boss says](1d414ebc-8bf3-496a-ade2-6fccceef8a4f.md) · *ft*
+- [Dries Van Noten’s Julian Klausner: ‘There is fantasy in the brand — but first there is a wardrobe’](8a3b29b7-b71e-4a3d-af91-2693ecd14acb.md) · *ft*
 - [Have cryptocurrencies arrived as an asset class? It’s complicated](fc90d99b-8f03-4e30-a6e2-6689db28b632.md) · *markets*
 - [How to coast it – great escapes for summer 2025](cf625ce0-2038-4109-9000-c0ba62cd6304.md) · *ft*
 - [Dive into the pleasures of summer](4cea6b45-af9b-4223-8565-ceb0f7f4a456.md) · *ft*

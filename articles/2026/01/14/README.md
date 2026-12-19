@@ -1,12 +1,26 @@
 # 2026-01-14
 
-31 articles · [January 2026](../README.md)
+55 articles · [January 2026](../README.md)
 
+- [Letter: Winging it in Ohio](825a5f02-eb33-44d9-ae7f-8597a85a1cd9.md) · *ft*
+- [Letter: You can’t blame Enel for high Italian energy prices](71b43ebe-6659-425c-a563-2dbdfe95ece3.md) · *ft*
+- [Letter: Whitehall consultants: the model civil servants prefer](c22ec83b-e2a8-468d-8019-2ac8b34bbd33.md) · *ft*
+- [FT book award enters new partnership with Standard Chartered](9acdf578-8b66-46de-acdf-0b41a16a250b.md) · *ft*
+- [China blames US for trade imbalances as surplus hits record $1.2tn](af1b36f6-2096-4013-9764-06bd4e0089c4.md) · *ft*
+- [Transcript: Davos’ fight for relevance](f48122d1-4707-4441-984c-e0f1e3cdf7b4.md) · *ft*
+- [Davos’ fight for relevance](466b72e7-f791-4edc-b9f8-f9b53ce70a47.md) · *ft*
+- [Exit Stalin — reforms and repression in the postwar, pre-collapse USSR](e9276276-16d7-4e29-af92-bae9419cdca9.md) · *ft*
 - [How investors should deal with instability](44adb246-ac64-4b56-9254-67f0f943d2dc.md) · *equities*
+- [A jeweller’s guide to ‘wild and witchy’ Dartmoor](7cb22260-ccc2-4cca-b13b-8f12c5502159.md) · *ft*
 - [IMG’s Adam Kelly: sport is the antidote to AI](d03bef02-0cf6-4aee-a4ab-0455cdca98cd.md) · *technology*
+- [When psychologists mislead us](ea747b66-bfd1-4341-ab63-6993b8e158b6.md) · *ft*
 - [How Iran switched off the internet](5d848323-84a9-4512-abd2-dd09e0a786a3.md) · *technology*
+- [EVs central to carmakers’ Europe strategy despite petrol ban easing](97ba22b4-6db0-4cce-9418-96950964beff.md) · *ft*
+- [Recipe: This sausage and lentil dish is easy, frugal — and exciting](381acba0-83f5-4640-8cd9-597993b2d1c0.md) · *ft*
 - [McKinsey challenges graduates to use AI chatbot in recruitment overhaul](de7855f0-f586-4708-a8ed-f0458eb25586.md) · *technology*
+- [Coca-Cola scraps Costa Coffee sale after bids fall short](9f27db25-ceaa-4e66-8846-63a9238ea9c1.md) · *markets*
 - [Ermotti’s UBS legacy leaves space for a third act](5716f8bd-b180-4eb0-8c90-e5a456f97b2e.md) · *lex*
+- [Art auctions rely on debt, divorce and death — can the latter keep the market moving?](7bd0b8b3-aa2e-4208-a686-b3c4a8f6a1f6.md) · *ft*
 - [City to fight disinformation that undermines London on world stage](62855eb0-531a-42f6-b53d-6e286e7833f2.md) · *technology*
 - [The Maga war on European democracy](f1230ddd-0e24-4f0f-8b6e-3fde907fc651.md) · *martin-wolf*
 - [EU frets over possible takeover of satellite frequencies by Musk’s Starlink](753164bd-647e-4fc4-8475-0dd02619bc9c.md) · *technology*
@@ -14,12 +28,20 @@
 - [Nuclear weapons are now ESG compliant](f789a262-e774-41b2-8f36-0995650e6a16.md) · *alphaville*
 - [Progress on (half of) inflation](0c889a34-4b4e-440b-a3d4-825f4916e27a.md) · *unhedged*
 - [IMF presses governments to step up support for workers displaced by AI](7e2ae3ad-4cfb-4e3f-a370-702781899e05.md) · *technology*
+- [BP takes $4bn-$5bn hit on green energy business](46293ef9-d90a-40bf-a0cd-c58d3a83cdbe.md) · *markets*
 - [UK’s Open Cosmos beats Thiel-backed Rivada to European satellite licence](8262dff8-38da-4230-855d-9b7da1bc1c36.md) · *technology*
+- [Digital ID should aim to win public support, not force it](c1ee4616-48fd-46f6-bb15-cd9c918399fb.md) · *ft*
 - [Polymarket’s eye-watering brush with the 1958 Onion Futures Act](28f8217c-d1f6-40bd-8a51-5b1e1ee008a7.md) · *alphaville*
+- [Japan’s Sanae Takaichi to call snap election](04441113-64b2-45b8-a6dd-b9e532d650ae.md) · *ft*
+- [Bridge: When dummy hits baize, or screen, as defenders, take time to assess hand layout](40043544-440a-4552-87ae-08a29f556ee3.md) · *ft*
+- [French writer Édouard Louis: ‘Family is a rotten structure. It produces its own violence’](bf1f149d-570e-41fb-9fdd-ac916766ef94.md) · *ft*
+- [How Nigel Farage gets away with it](e519b064-64e4-422c-b2e7-aa256344fe11.md) · *ft*
 - [Tech in 2026: Inside the AI bubble](0abf976c-7ade-4baa-accc-d4f13d21e8cb.md) · *technology*
 - [The $1.5tn Treasury basis trade boom](f66f528b-b10f-4f04-bdf3-672115e115d4.md) · *alphaville*
+- [How the Fed fights back, with Don Kohn](a62403b4-c533-4e37-8a47-e4db83f56601.md) · *ft*
 - [Tech sovereignty should not be a subscription model](8fc2932e-c8d0-4735-99f0-bbdede45c875.md) · *technology*
 - [UK borrowing costs fall to lowest in more than a year](0574b088-2cc1-453a-b14c-041ff6218b19.md) · *equities*
+- [US evacuates personnel from Qatar military base as Donald Trump threatens Iran](bbde5a65-00a5-44a3-935b-1948fde0a307.md) · *ft*
 - [Google taps emails and YouTube history in push for personalised AI](9bbdf59e-ce46-4176-aab9-b45a3f49fc4e.md) · *technology*
 - [What does Boaz Weinstein know about London property?](9243020b-5a69-4a89-b4c0-a2244b869173.md) · *alphaville*
 - [US stocks slide after bank earnings disappoint](13582131-ee66-4733-a6d2-45354c87d53a.md) · *equities*
@@ -27,9 +49,11 @@
 - [Nexperia Europe managers devised state intervention to save their jobs, claims Chinese owner](181a4a16-1165-4a5f-afe9-0bef6eca0850.md) · *technology*
 - [Offshore wind’s fickle fortunes may finally be turning](9cecb04f-b501-416e-9d66-b81264dd9d7f.md) · *lex*
 - [The UK needs a Bletchley 2.0](b20cf28b-1949-4412-8fb6-01386897e776.md) · *technology*
+- [The historic bazaar where Iran’s protests began](3f9608df-913f-455d-ac67-76a91286764b.md) · *ft*
 - [The dangers of a trigger-happy US president](64917371-c076-449d-aa93-f15ee03037a5.md) · *ft-view*
 - [Barclays’ shiftless robot report](50828510-3c95-45ac-9a8d-aaca7466b246.md) · *alphaville*
 - [Elon Musk bows to pressure over Grok creating sexualised AI images](72c2a5b7-e10d-4e7c-8af0-e95b64d99d79.md) · *technology*
 - [OpenAI agrees $10bn AI infrastructure deal with start-up Cerebras](2f7e17fb-5892-4a41-b612-8e384f3dc131.md) · *technology*
+- [FirstFT: Pimco pivots from US assets](3b214bf0-a87b-43bc-9107-b245aed8fbba.md) · *ft*
 - [Sadiq Khan to warn AI could cause ‘mass unemployment’ in London](6f92844e-6eb6-48dc-a36a-fd63115e45b5.md) · *technology*
 - [White House sets tariffs to take 25% cut of Nvidia and AMD sales in China](14dc1527-e2ba-49d1-b223-76ddcbd26699.md) · *technology*

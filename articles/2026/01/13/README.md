@@ -1,23 +1,42 @@
 # 2026-01-13
 
-19 articles · [January 2026](../README.md)
+38 articles · [January 2026](../README.md)
 
+- [Indian exports fail to reap benefits of trade deal spree](417aa0ec-372c-4d03-a0da-e8ba5a383d1b.md) · *ft*
 - [Yen tumbles and Japan stocks soar as election talk reignites ‘Takaichi trade’](54a3eca2-33cf-474c-ba87-098489a8eee2.md) · *equities*
+- [Vico Milano: a boutique hideaway marrying cosy with cool](d9d44832-8edb-410d-b7b5-3156498e91d6.md) · *ft*
+- [How the UK ended up building the world’s most expensive railway](3f731e87-bc4b-426c-a97c-67e1ad50831d.md) · *ft*
 - [Welcome to a post-human world: the vast anonymity of the data centre](76923f37-f0a1-4aa8-9162-2e9643d48bd7.md) · *technology*
 - [Billions from a million: the London VC that hit the jackpot with Revolut](97e6f29e-bc79-43e0-bcbd-2dfe98755ea3.md) · *technology*
+- [ADHD patients stripped of NHS prescriptions under crackdown](5f56169d-5815-4b1a-9c6b-511533b8eb1f.md) · *ft*
+- [How the west fell behind in the green tech race](3749b1f0-83b1-4b5e-a470-02256d4dd0cc.md) · *ft*
+- [How to achieve the perfect fringe](273a7b41-0c52-4b5a-9db5-eb7337780413.md) · *ft*
 - [Microsoft warns that China is winning AI race outside the west](f7a5b184-1fef-4f02-b957-4c2b07adf91f.md) · *technology*
+- [Job losses in European car parts sector top 100,000 in two years](6d96578e-4d24-4ea5-9f81-55a42de036c8.md) · *ft*
+- [UBS boss Sergio Ermotti plans to step down in April 2027](0b6e4687-0804-448c-a7c4-155bc6005136.md) · *ft*
 - [Don’t hold your breath for robots’ ChatGPT moment](ed4e523e-923c-493d-b402-98a03f0cf7dd.md) · *technology*
+- [Understanding Iran: seven books that help explain the unrest](0a120fb1-2462-4cbb-a2bb-2d81cba83541.md) · *ft*
 - [US defence companies’ generous buybacks make for an easy target](4e2a695a-cb16-4b64-8742-1f881135e1e3.md) · *equities*
+- [Europe’s corporate powerbroker in Spain](d3fd6fab-5039-4c25-98e0-5bf5c9ffd9c2.md) · *ft*
 - [FTAV’s further reading](6ccddea9-d472-4679-bed7-dccac480201c.md) · *alphaville*
 - [Do markets care about Fed independence?](414aad2d-c958-40e7-8dc6-a5e4ee9f4f78.md) · *unhedged*
 - [Wellcome Trust builds cash pile as it warns on record-high equity markets](1bc7d391-56c1-40f1-8db2-c2895ef67fe1.md) · *equities*
 - [Games Workshop bans use of AI in its designs](82bf41f4-7020-4c41-9ca6-f5b7390e9198.md) · *technology*
 - [AI cannot take responsibility for human faults](3236334f-4b0c-4fa2-a673-f8a9c46f9c06.md) · *technology*
+- [Ukraine’s G7 allies to press Donald Trump in crunch talks at Davos](66bf563a-3c58-4c28-a0a6-ccd480d5c763.md) · *ft*
+- [Jamie Dimon warns Trump administration’s attacks on Fed could boost inflation](ad823724-822f-4e8c-91fd-01c4e6ca7581.md) · *ft*
+- [Ministers to announce new rail link between Birmingham and Manchester](a8beee6e-2317-4d20-aee0-22457f630c73.md) · *ft*
 - [Keir Starmer signals tougher stance on children’s social media access](d0d239f5-44cd-4c78-be08-ce55670e7808.md) · *technology*
+- [Do not wait around for nuclear fusion](129bcecf-3cde-4d71-860f-208b1c2619eb.md) · *ft*
 - [Carmakers find workaround for Nexperia chip shortage](bb384dae-e927-469e-bd7f-c82b7760b9f5.md) · *technology*
 - [Elon Musk’s $1tn mega-bonus is now a meme](f8660e28-afa4-4c32-ba03-9deb5a3e3438.md) · *lex*
 - [Repo is even bigger than we thought](220d2bde-547a-439b-b1a4-16fe090638a0.md) · *alphaville*
+- [Greenland and Denmark reject US pressure ahead of Washington trip](57e840e1-1cc2-4888-b552-92904d7db514.md) · *ft*
+- [Wes Streeting attacks ‘excuses culture’ in government amid Keir Starmer leadership speculation](ac5d8e89-0b6a-4cca-9cee-794f469aac9a.md) · *ft*
 - [Microsoft vows to ‘pay its way’ as it seeks to defuse data centre backlash](3f392c9b-c07d-42f5-b000-0a7347ad1ec0.md) · *technology*
 - [JPMorgan investors find out who their friends are](17129ab3-3a18-4daf-98d5-52c9b5ffe3b3.md) · *lex*
 - [Curbing sexual deepfakes is a moral imperative](b6816b03-6a63-4a11-ac8c-44504be1f093.md) · *ft-view*
+- [UK fiscal rules do ‘very little’ to fix public finances, says former watchdog](02ff7bb1-4f18-4b4b-8982-645bd24d7409.md) · *ft*
+- [US senators introduce bill to stop military from occupying Nato territories](c8b309a0-d214-4bb7-9630-bfcaa91925a3.md) · *ft*
 - [Netflix preparing all-cash offer for Warner Bros to fend off Paramount](86b66ead-3020-4757-9106-55d216c5a455.md) · *technology*
+- [Plot to kill Costa Rican president uncovered, security chief says](8d5f6399-760c-437b-9348-083fb434c5f9.md) · *ft*

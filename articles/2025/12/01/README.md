@@ -1,22 +1,68 @@
 # 2025-12-01
 
-18 articles · [December 2025](../README.md)
+64 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,227](85369c73-8484-4e2b-8d9b-f66767759611.md) · *ft*
+- [Letter: Balanced Budget — coverage](de48282c-1364-4a05-9b28-56589bca486e.md) · *martin-wolf*
+- [Letter: UK settlement rules hit mixed British-EU families](ece4a989-45f0-4e89-96ff-c1db2bcf2585.md) · *ft*
+- [Letter: Reeves hurts those working and putting money aside](a3df46af-af3c-4464-90aa-3d3a86c5f61a.md) · *ft*
+- [Letter: Raid on pension salary sacrifice schemes critiqued](13878709-3b5f-41fe-8e91-f1f0c402200f.md) · *ft*
+- [Letter: Lesson from HS2 is to do it better next time](fc258e6d-a2ff-4801-a6da-a45d27ce2984.md) · *ft*
+- [Letter: Banks still favour bricks and mortar over code and creativity](7326d73a-cbbe-4a31-b2f3-ea086023a2e5.md) · *ft*
+- [Yen rises and bonds fall after BoJ governor hints at rate increase](673f8283-79db-462c-9b07-8b44fc1edb69.md) · *markets*
 - [The AI skills employers want — and what business schools teach](68abc2d4-5f13-43f2-a62d-a811da483bd4.md) · *technology*
+- [My MBA study story: Making equity more equitable](e3531b67-2882-43d3-8e6a-2a8c1699e895.md) · *ft*
 - [Learning to lead in a world of spiralling complexity](b4344217-6a89-4fd4-bf9b-3e06f15f6707.md) · *technology*
+- [Business schools step up to practise what they teach on carbon](ea91c09c-b2db-4580-ae30-15b5b7e33f31.md) · *ft*
+- [Insead tops the FT 2025 European Business Schools Ranking](08738d67-482f-4a78-95e9-0d26acc942ab.md) · *ft*
+- [Business school teaching case study: sharing secrets to tackle slavery](f1d669d4-89f7-4afe-b36e-d492f5cddf28.md) · *ft*
+- [Transcript: Key week for Russia-Ukraine peace talks](878391dd-578c-4d96-9b5a-43c3fb061b30.md) · *ft*
+- [European farmers face ‘real crisis’ as agricultural commodity prices tumble](6c850c8e-3404-4a55-8fd7-e5d04d474dfc.md) · *markets*
 - [Top consultancies freeze starting salaries as AI threatens ‘pyramid’ model](2b15601b-8d02-4abe-a789-7862874042be.md) · *technology*
+- [The UK must escape the doom loop of low skills](460bb4f0-5782-4668-ae39-09fd95fa0007.md) · *ft*
+- [Who killed Europe’s single market dream?](cbfd8af4-b3a8-4ade-9831-6cb7cf836745.md) · *ft*
+- [Trading firm XTX donates £26mn for maths research at UK universities](f994e04b-ec21-4ec4-8cb7-7092cb144ee1.md) · *markets*
 - [The best time to buy quality stocks is now](98bcb80f-d629-4533-9f30-6a2f74558996.md) · *equities*
+- [Ask a stylist: how do I look good for work and parties this Christmas?](d9f7af00-81e8-40b3-a163-2e2584344a3c.md) · *ft*
+- [Chess and backgammon tables are upping their game](13860aed-4ea3-43e9-8967-fb8444127393.md) · *ft*
+- [EU watchdog must be given more power over fund managers, markets](c0e103c8-b4cd-4eba-8568-9f6662d9ddbd.md) · *markets*
+- [Revolut did not tell UK regulators CEO was listed as UAE resident](1f983a8c-3729-4cf1-920e-7fab756e318f.md) · *markets*
 - [Black Forest Labs: one-year-old German start-up challenges AI giants](1acae2af-c0da-4be3-9cd9-af6120d1f7aa.md) · *technology*
+- [Stellantis car production in France set for 11% drop by 2028](5c12aec2-2050-4cbf-a3d0-d8196fc72bd4.md) · *ft*
+- [Brazil’s right wing seeks a new leader as Bolsonaro clan self-destructs](53fddd91-9501-43e8-971a-5e67a4a1ffd1.md) · *ft*
+- [Will Volkswagen’s radical revamp be enough?](a41f0a45-e13a-42f2-b9a6-9d40fa113f32.md) · *ft*
 - [HSBC signs deal to use Mistral’s AI tools](7b8e4ea8-ae17-4ada-9117-9f859589ce1d.md) · *technology*
+- [Water bills in northern England could subsidise drier south under reforms](d1ef6e50-3b82-4e0b-b827-fe42545c87a9.md) · *ft*
+- [Australia’s largest winemaker writes down $450mn on cheaper US labels](e5b3a08c-42d9-4a1b-96b3-77e4ece8c6db.md) · *ft*
 - [FTAV’s further reading](b44bcc9d-5394-4dc8-a3ba-f54849936ea5.md) · *alphaville*
 - [The essence of economics](e1964121-7fa7-4567-9468-e2cff54e1f48.md) · *unhedged*
+- [Ex-UK minister Tulip Siddiq receives 2-year jail sentence in Bangladesh](935b28d0-9a63-4e14-936e-60ef0abe7dd5.md) · *ft*
+- [A dream-like voyage through communist Romania — Blinding: The Left Wing](eff7e12a-584a-413d-97f2-8716a4ed8d81.md) · *ft*
+- [UK withdraws financing for Total’s Mozambique LNG development](b2ea1dce-38d4-4fc8-8804-61a5b0fd7b3b.md) · *ft*
 - [Global bonds slide after hawkish Bank of Japan comments](1fa982a7-90b9-4499-bdb5-cf95ac61c75c.md) · *equities*
+- [Suggestion Rachel Reeves exaggerated fiscal pressures is absurd](5698a738-9bf3-4132-8550-953c3f6b1a0c.md) · *ft*
+- [Patrick Drahi’s ‘super aggressive’ asset move hits Altice International bonds](33fb93dc-7a9a-4934-87f8-8a1a0986a623.md) · *markets*
 - [NOK NOK NOKing on COFER’s door](beaa07e5-39cb-4b84-adc3-29f3be77485d.md) · *alphaville*
+- [Hong Kong investigators highlight role of netting in deadly fire](cc94702b-9f5c-45a5-9a0e-a8691dfaad62.md) · *ft*
+- [UK watchdog seeks to ‘clean up’ conflicts of interest in ESG ratings](93bbbc83-0799-41fe-a3f1-48792d8834c8.md) · *markets*
 - [And the FTAV chart quiz winner isn’t . . .](3cc40b00-6fda-4a94-adab-15454ca14ac9.md) · *alphaville*
+- [Trump, Xi, Putin and the strongman race](00910b52-72c7-4e0d-9bc5-b54f4f86f094.md) · *ft*
 - [Goldman Sachs boosts ETF line-up with acquisition of Innovator Capital](9961237c-3f70-42e2-94f4-a31e2de6a786.md) · *equities*
+- [US foreign policy in the age of the envoy](5da91d6f-b34d-4ba4-a4e2-c64f033b8e10.md) · *ft*
+- [Spain fights to protect pork industry from swine fever outbreak](1e0ac979-2210-4762-8684-09bbe5291ca5.md) · *markets*
 - [OpenAI takes stake in Thrive Holdings in latest circular deal](53e2003e-c5c0-42a1-937a-eaea77ac4d41.md) · *technology*
+- [OBR report says Budget leak error also led to early Spring Statement access](39f5eafe-1c44-419a-ab5a-5bf119c0ed02.md) · *ft*
+- [St John and Bouchon Racine among winners at the FT Weekend Business Lunch Awards](427fd005-5b04-4493-a1f4-abba41b123f1.md) · *ft*
+- [BP scraps plans for Teesside hydrogen and carbon capture scheme](6d3bc630-bb0b-4222-b302-634e18c8fd32.md) · *ft*
+- [A Midsummer Night’s Dream review — a darkly disturbing reimagining for winter](db956b18-d074-467b-b8a8-9896b78c6184.md) · *ft*
+- [Daring to Be Free — a revelatory history of enslaved rebellion](c9c3f70a-152f-4b60-9c31-9e478b01e3a4.md) · *ft*
 - [The State of AI: when will we reach economic singularity?](7647d569-9847-4ce6-b608-ae012198449f.md) · *technology*
+- [Zipcar to leave UK car-sharing market](326754a4-67f2-42c2-9e73-308af2d39b18.md) · *ft*
 - [BNP’s Sudan scandal presents investors with valuation puzzle](b832e819-d001-4d14-bf6a-8228f53774d9.md) · *lex*
+- [Blackstone, Apollo and KKR sign up to UK stress test of private credit](31387dbd-6a86-4449-8ea1-4de0e8861615.md) · *markets*
 - [India’s blockbuster labour reforms](b991095c-e0b9-425e-949d-ecc5d3039e21.md) · *ft-view*
 - [Barrick looks for gold in North American asset IPO](9dac8ab3-b485-48a5-9642-cd5d383a26a6.md) · *lex*
 - [Samsung turns to M&A in its fight for an AI edge](ac6adbe2-343a-4d04-87b3-8beab3ab9493.md) · *technology*
+- [Starmer urges UK business to boost trade with China despite security threats](b0589eaf-b45a-4452-808b-bd167fe8d28a.md) · *ft*
+- [Trump-backed ex-mayor in virtual tie with rival in Honduras early vote count](d9935e93-3492-4d9d-91c1-0405962ba401.md) · *ft*
+- [FirstFT: Honduras election on a knife-edge](4b804690-4a66-45c7-a11e-614d67580726.md) · *ft*

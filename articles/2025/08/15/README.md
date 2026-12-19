@@ -1,11 +1,15 @@
 # 2025-08-15
 
-142 articles · [August 2025](../README.md)
+170 articles · [August 2025](../README.md)
 
 - [Annual meteor shower offers free spectacle](0647b07d-c69b-432a-a481-677287c6f452.md) · *ft*
+- [Letter: Unelected and unaccountable](7fddfa17-63ab-471a-8025-47d094d6e4ea.md) · *ft*
+- [Letter: Fleeced once, fleeced twice](c64ac2c4-44f0-4d9d-a096-2a327f75fd85.md) · *ft*
 - [Letter: The noise of air coming out of the AI bubble](5235e7ba-124b-4213-893f-d3193553ea93.md) · *ft*
+- [Letter: Indian agriculture needs its own Maga movement](f23e47ad-ef4e-4790-bfcd-8a6952e99ff2.md) · *ft*
 - [Letter: It’s all about real estate](740ef262-1e14-4b24-90ad-cb2ac4ed2925.md) · *ft*
 - [Letter: Unpicking the threads of Bayeux Tapestry accord](dece9aa9-7039-45b6-b28e-4e798ddc8976.md) · *ft*
+- [Letter: President’s choice to head stats body follows an old pattern](8279f18e-18d5-4c91-b3c5-883c9cbcda45.md) · *ft*
 - [China cracks down on foreign companies stockpiling rare earths](9f9e222d-f351-4e0f-be9b-aab309562c6c.md) · *markets* (technology)
 - [The markets are shrugging off chaos](4a80eaff-742f-4628-aee9-88ff888814e3.md) · *markets*
 - [Re-housing falcons and a £10mn front door: Westminster’s spiralling refurbishment costs](9e4b16ec-071f-40c8-9171-d2cf86737ce4.md) · *ft*
@@ -24,9 +28,11 @@
 - [N26 investors seek to replace chief executive with chair in boardroom bust-up](71ecf3c3-c3a8-489a-857a-98a96b6dd2fb.md) · *ft*
 - [Transcript: The markets are shrugging off chaos](74a9c455-f73f-4338-8380-96fa47edad62.md) · *ft*
 - [Reports of the death of Canary Wharf were exaggerated](44cd3337-a963-40a9-b276-19c02639de45.md) · *lex*
+- [The bust-up at Germany’s biggest fintech](1ff39361-63af-40ed-af67-f769c5ac99ef.md) · *markets*
 - [Israelis reckon with growing global isolation](7e389a94-707f-4bce-b091-251503d40b8e.md) · *ft*
 - [China’s economy loses momentum as trade pressures weigh](5472e144-cf09-44bc-a552-d8c18b306215.md) · *ft*
 - [Crypto group backed by Trump sons hunts for bitcoin companies in Asia](61abe931-390c-499a-951f-d0e95672fb0b.md) · *markets*
+- [‘Millionaires factory’ under pressure: Macquarie reckons with investor revolt](cf9588f1-a578-4d64-beba-314e320ef4c6.md) · *ft*
 - [Transcript: Will markets ever care about anything?](3e8db7ac-a11a-41ed-b60b-9d83d700c7ff.md) · *ft*
 - [FTAV’s further reading](3394a2dc-4d9c-46a1-92e4-2dbfa6012c03.md) · *alphaville*
 - [Defensive stocks’ offensive performance](5492e5f4-ac39-461a-9508-01929a4d590a.md) · *unhedged*
@@ -37,13 +43,17 @@
 - [‘May God give the right words to President Trump’: Anchorage hosts Putin summit](b2c26041-d1b4-44d3-96fe-cb1f17cd39fa.md) · *ft*
 - [Shein’s UK profits jump on record sales](a3fa8f2d-f6b6-4a4d-a230-4f5da1671ead.md) · *ft*
 - [SoftBank-owned PayPay files for US listing](73677866-90fd-447c-9810-cd10051d9ca1.md) · *markets* (technology)
+- [Human rights reckoning behind stopping ‘small boats’](6e7c33cc-8870-4339-a255-799134a3a9bd.md) · *ft*
 - [UN plastics treaty talks fail after US joins petrostates in blocking action](f8088e5f-fdca-42b1-b251-cb5c0a6887de.md) · *ft*
 - [Worried about IHT? Don’t miss the trust deadline](a5d2d6dc-ba31-4754-8ff7-3973f6cea9de.md) · *ft*
 - [Why am I still scared of tech?](8a1cbb1a-a5b8-4652-8b28-6e05214ba048.md) · *technology*
 - [UK ready to put ‘boots on ground’ in Ukraine if ceasefire reached, says minister](ccd2b0fd-a4a9-4095-8e95-62b45d422063.md) · *ft*
 - [FTAV’s Friday charts quiz](32a7c908-f5b9-438b-a9e5-183f2bd0354f.md) · *alphaville*
+- [Starmer's superpower: soft power?](908625a1-69cb-4da4-bb66-afc8922f9ef5.md) · *ft*
+- [Word Circle Number 71](625a4a8e-2b78-4248-8a5f-269420710193.md) · *ft*
 - [Binary Puzzle Number 71](0dc06549-04a5-4a93-ab81-dec1a02d9ef9.md) · *ft*
 - [Can Puglia steal Tuscany’s property crown?](9eedc558-7d43-402f-87d4-150f71f96c38.md) · *ft*
+- [Fund managers turn a blind eye to Gaza at their peril](d8c697c2-8b41-401b-9305-503c3c8c8cc6.md) · *markets*
 - [Chef Samin Nosrat: ‘So much of cooking is about being present’](75b76694-aac0-4b3d-9dfe-01ffe51409f2.md) · *ft*
 - [Mini Crossword Number 71](a1667f77-9c52-4bc1-a126-fe810093e30c.md) · *ft*
 - [European investors switch attention to emerging market ETFs](4b920b8c-fbb1-490e-adc0-17504b12df8c.md) · *equities*
@@ -54,6 +64,7 @@
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](08d1b994-f44e-4470-9569-736b33693b2b.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](09066b7d-dc0d-42a6-b04f-061ae767fb8a.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](0fe0d5fd-9dc7-48ec-b64d-5248d457e9e9.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](12e0c2de-7db2-4b79-bc1a-4fa1cef78fa1.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](15a29ec1-db2d-41f3-a74a-0d0a7033bc2d.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](197c5a6b-bc9b-4d70-bbbf-abf3b49afce3.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](1a148991-2435-43ae-a0e9-95a82f01d4a5.md) · *ft*
@@ -64,6 +75,7 @@
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](2209ffd5-e820-4f58-876c-7430234ce9db.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](222ae00f-2e4f-4c3c-9c65-8d6de2ffabc8.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](2231b2d2-e153-43dd-8145-67905907b480.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](296c03ef-b265-412a-a532-894185045b12.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](2cce92ba-358e-4069-bc3b-b9fb0e988ab1.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](2d636af0-7fa6-48f1-8743-0c27b8a54796.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](2efe59fa-4d61-4ff2-b888-fe4457cf47d2.md) · *ft*
@@ -76,10 +88,13 @@
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](57c02108-b9cc-4072-b71d-99894776cf35.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](5a96e15e-7cc2-49c2-beab-186878523333.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](5b9f6c5c-3072-48d6-ab17-4fb53d6154fd.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](5cc303ea-9166-4759-a55a-e6255fa0f944.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](5d3e67b1-547c-45c6-9ec2-df06373b5653.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](5fcb127d-3f97-4e9b-9a1c-ca01988e3525.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](61777452-343a-4f50-864b-e181e629bdfd.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](6456818f-7cdb-40ae-8e33-b8a8382c7ecb.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](7135dbe7-3a03-4874-b655-c1c8483785a9.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](73fc5e43-0435-45bb-b57f-474697f3e524.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](759e1bb1-c0f1-4374-9c18-8b944bdc0754.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](782b1a80-2ee0-463f-acd6-a686cd090203.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](795c70ac-fb8f-4603-af07-e44fd493ec52.md) · *ft*
@@ -89,8 +104,11 @@
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](8f2979c1-6056-453c-a6eb-b02fde834afb.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](952d8591-d966-43cd-a8a1-1b648a54b0fa.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](96ad223c-0ccc-4f67-a28f-052a7ea39082.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](98bd5bd2-0d22-47d6-8f31-e3dba020776a.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](9a409f3e-5f02-4dd0-960e-46de482a348b.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](9b1e031c-7d97-4513-9da8-4bde1f559474.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](9ce7157f-2011-4788-a915-1b6cf88997a1.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](a2e449e7-00c0-494b-abd6-d23a5210fbe6.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](a64a7c55-a2f1-47b0-a022-48ec1c00ac2f.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](a64d3941-b0af-4ef1-9d3f-78d43834718f.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](a83ed284-8427-4eb3-9f05-9e20a744abfe.md) · *ft*
@@ -102,16 +120,24 @@
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](bfd6588c-d0f5-49a2-a13a-793fb4088c7c.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](c1ba1a4a-00a6-457c-a7af-7e6a61bd3770.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](c676f264-00f8-4565-a461-86ccf7e3127e.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](c8824c5d-e0d7-45ad-ba00-759f442f6cc6.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](cf5c3854-8bf9-49e4-b36a-6e37613c8bd4.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](d4e7e761-1291-403d-a97f-770b48982037.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](e2b6bf5d-9437-4701-bd1c-3f6d320595b3.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](e3dd0d48-47b6-4a3b-8ed2-102b1e6c6c40.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](e66b4533-a21f-4303-9605-90caf59f6ed1.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](e8312865-5532-4782-acd2-f13f429f2ad9.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](efac9f26-721c-4712-b0e8-07f8355c6571.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](f222d812-bb84-4982-9b1b-c03eb50c9825.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](f561deaf-69e4-44b8-b89e-81b2ed59b610.md) · *ft*
 - [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](fb4c7856-450c-4049-aee5-200147cf3dad.md) · *ft*
+- [Alaska summit as it happened: Donald Trump and Vladimir Putin fail to reach Ukraine peace deal at high-stakes meeting, US leader says advice to Volodymyr Zelenskyy is to ‘make a deal’](ff4f47e7-0dc2-43df-90d5-cdb66b461d62.md) · *ft*
+- [Pictet bankers’ move to Italy sparks fierce Swiss tax debate](d17e0032-961a-464b-a5e5-bde59d9b5ed0.md) · *ft*
 - [China’s vision of America](264d3c97-54ee-4af8-9232-15d537d1182a.md) · *ft*
 - [Europe now needs to step off the sidelines on Ukraine](a6aa0ac5-ada0-4725-a36a-8cb146b66bac.md) · *ft*
 - [The Treasury market’s sudden remarkable tranquility](982f0eed-3613-4c92-8d3b-58e13bf91bcf.md) · *alphaville*
 - [UnitedHealth shares jump after Buffett’s Berkshire takes stake](d4cf20b5-7d05-423f-82bc-9a58e37abd6c.md) · *ft*
+- [UK rejects bailout for bioethanol industry hit by Trump deal](baaf881c-8b10-4ec6-80da-5154f3e5be42.md) · *ft*
 - [UK patients rush to buy obesity jab ahead of 170% price rise](35f27834-af15-4cb3-96b5-3faa45e41175.md) · *ft*
 - [Hizbollah warns of ‘sectarian strife’ if Lebanon pursues disarmament](5f5df266-48bc-429a-97b2-f57ae3726bf9.md) · *ft*
 - [A tariff-thon, not a sprint](01857d43-05c0-4c27-a7c6-04e98dc9dd27.md) · *ft*
@@ -127,6 +153,7 @@
 - [Lip-Bu Tan, Intel CEO with Silicon Valley’s toughest turnaround job](108f41fd-a1a2-4633-a843-4af8db44b172.md) · *technology*
 - [Lost in translation](c9f32020-0499-4f49-9a46-1a3f491847d4.md) · *ft-view*
 - [Is AI hitting a wall?](d01290c9-cc92-4c1f-bd70-ac332cd40f94.md) · *technology*
+- [Treasury prepares tax reforms in push to boost UK productivity](ea8497a0-f4c0-4dff-84c5-ffedc5dd720c.md) · *ft*
 - [Weight-loss weariness and Trump threats wipe $250bn off Novo Nordisk and Eli Lilly](68c45bea-c4ae-43ee-a250-e70573fd8622.md) · *equities*
 - [CoreWeave investors sell more than $1bn in shares as IPO lock-up ends](e1281a73-61bf-4161-bd00-2be6a53cf074.md) · *equities*
 - [Venture capitalist sues Christie’s over Picasso once owned by a criminal](2c00ddfa-0d82-4f87-9d0d-35291c0ee2f0.md) · *ft*
@@ -143,4 +170,5 @@
 - [Letter: Not bad for a mere humorous writer](5e2e80a0-c97d-42fa-b063-5bf580e88690.md) · *ft*
 - [Letter: Robber barons would have dumped crypto long ago](5850176a-3407-4a89-b747-222f560c95f3.md) · *ft*
 - [Letter: The corporate altruism of ‘twitcher’ Paulson](72b3dff7-f91a-4b40-8d75-eac3bf0617a0.md) · *ft*
+- [Letter: Welsh prince’s birthplace seems surprisingly unloved](72c39e88-0df9-40b1-9de4-d5131a756054.md) · *ft*
 - [Letter: Here’s a football club with classic signs of small-cap pathology](f4363105-ff85-4e02-95ce-c310f770cefc.md) · *ft*

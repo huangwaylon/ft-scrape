@@ -1,6 +1,6 @@
 # 2025-08-10
 
-29 articles · [August 2025](../README.md)
+31 articles · [August 2025](../README.md)
 
 - [Train disruption warning in southern England as clay embankments crumble](d3a96497-7c2f-4453-961f-d77950c24493.md) · *ft*
 - [Anchovy ice cream? The weird and wonderful world of Jack’s Gelato](333fe226-ea91-4b76-a630-b4f7b9192642.md) · *ft*
@@ -12,8 +12,10 @@
 - [Four lesser-known destinations to seek out this summer](085abc8e-dee4-4e4d-bd8d-67b4a6cd2904.md) · *ft*
 - [How to take a holiday. No, really.](2e45fced-e351-49f6-8984-ae2a6c8ba075.md) · *ft*
 - [Singapore exchange poised for revival amid shift in capital flows, CEO says](412b0eb0-0d07-46a1-ac13-1c7939f3d45c.md) · *equities*
+- [What padel has taught me about the power of play](e7fe0210-650d-4a50-a5c2-01bbf7294bfb.md) · *ft*
 - [China wants US to relax export controls on chips as part of trade deal](19442dba-c724-4825-9388-26219a12cb8a.md) · *technology*
 - [Can we just have one day when no one mentions AI?](94481c96-03f2-420e-a17c-64394804bd04.md) · *technology*
+- [Zuber Issa calls for EG Group to sell $5bn-plus US forecourt business](dd9fd0f9-7502-45f6-83ee-588989bacc0b.md) · *markets*
 - [Sanctioned oil trader sues corporate spooks over alleged ‘smear campaign’](92cfc4b3-7638-41d5-80c6-c51ff80e9c31.md) · *ft*
 - [Foreign criminals to be deported from England immediately after sentencing](be182981-8d9e-460b-841b-7bf09da9134f.md) · *ft*
 - [Netanyahu’s disastrous plan to take control of Gaza](48d583a4-670a-4b31-9a48-2b4b51aaa10d.md) · *ft-view*

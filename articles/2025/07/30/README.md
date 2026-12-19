@@ -1,6 +1,6 @@
 # 2025-07-30
 
-145 articles · [July 2025](../README.md)
+147 articles · [July 2025](../README.md)
 
 - [Women’s England team celebrate Euro 2025 win](73a3d89a-19d6-4574-97ac-ff783f766b8a.md) · *ft*
 - [Jeffrey Epstein co-conspirator Ghislaine Maxwell asks for clemency in exchange for testimony](8f923af7-98ea-4dda-9990-ee707faecc3b.md) · *ft*
@@ -75,6 +75,7 @@
 - [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](1d31670b-820d-4e3c-b4a3-b1076e294032.md) · *ft*
 - [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](2f17bb73-2156-4346-85de-a2d3363caebe.md) · *ft*
 - [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](309bd321-b2f0-4fba-bd1a-bec1f10170a5.md) · *ft*
+- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](34157488-cc3a-4843-b4cc-68dcd9a88b96.md) · *ft*
 - [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](3a78ee64-4f98-4d86-a962-9b5d96d3c249.md) · *ft*
 - [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](42d43df1-b3d7-4249-b311-b239dfd1a390.md) · *ft*
 - [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](49e2d12b-cf5c-4b8b-964d-61b90ffa2acb.md) · *ft*
@@ -115,6 +116,7 @@
 - [As oil slows, Baker Hughes jumps on LNG bandwagon](c474c6b5-f443-4cfb-b5e4-cf83396e79cb.md) · *lex*
 - [Germany faces €170bn budget gap despite massive borrowing](67350e60-2aaf-44f3-b5c4-144d7f904f3d.md) · *ft*
 - [UK air traffic control criticised after outage disrupts summer getaway](8b6b23d6-6586-4ea6-b745-6e1e45e6c5fe.md) · *ft*
+- [Japan’s Mitsui takes over Scottish port in boost for offshore wind sector](f66af36f-9250-4ab4-ad9e-abe94734c0d3.md) · *ft*
 - [Mexico’s ‘austere’ ruling party under fire over top officials’ lavish trips](19125e8e-b3a0-43d4-9de7-3c6f5f7892f9.md) · *ft*
 - [UK energy bills could be set according to ‘wealth’, says regulator](a2f28c83-c158-4808-8d88-caa3f55bc082.md) · *ft*
 - [Vertical video has entered the work chat](066342ac-a9b8-4f74-9f8e-4a952e8aba5a.md) · *ft*

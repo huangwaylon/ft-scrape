@@ -1,22 +1,50 @@
 # 2026-01-16
 
-18 articles · [January 2026](../README.md)
+46 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,269](803acefe-cd2a-4ae4-b7f9-e34c42e917cb.md) · *ft*
+- [The Rip film review — Ben Affleck and Matt Damon take radical swing with cop thriller](bd0db2ac-f345-4fa3-9808-b85ac13a5d6a.md) · *ft*
+- [Thousands without water in Kent and Sussex](dd96beee-4ef6-4220-9e85-24a2b8ab08e0.md) · *ft*
 - [Mother of one of Elon Musk’s children sues xAI over sexual images](519aba5f-13b6-4156-9271-d9e7fca3bbaa.md) · *technology*
+- [Letter: Claims made for UK trade deals are delusional](d70d3365-fdcf-4ee6-b30b-bdd44af4d871.md) · *ft*
+- [Letter: The economic case for coalition government](422f48c7-e319-400a-9260-f709a6fe09f6.md) · *ft*
+- [Letter: How the British Academy dealt with a Cambridge spy](77aee220-d328-4ee4-8a77-a28391574aa4.md) · *ft*
 - [Donald Trump calls for emergency energy auction to make tech giants pay for AI power](9b3d179e-129c-4aa1-a5c0-1cc1703b0234.md) · *technology*
 - [Social media companies purge 4.7mn accounts after landmark Australia ban](e8542783-d21a-45eb-87c6-302d74bb6849.md) · *technology*
 - [Is the US about to screw SWFs?](2ff4d282-6dfb-403b-9082-c74d10ee97f0.md) · *alphaville*
+- [Agatha Christie’s Seven Dials TV review — a star-studded and moreish murder mystery](6abdda88-1253-4d99-addf-51ad43dbc491.md) · *ft*
+- [Our bodies, ourselves — We Are Movement by Wayne McGregor](e1cc52ef-b2da-4403-84a3-179ce15a1f39.md) · *ft*
 - [Why Japan’s fiscal paradox matters](a609b461-5302-4606-b5f9-fd4b1f1802a2.md) · *gillian-tett*
+- [Ohio accounting firm under scrutiny over First Brands audit work](8b01d3a3-b7a1-45d8-bccd-aa40c0c8f1ec.md) · *ft*
 - [Chinese asset manager hits Rmb1tn ETF milestone as ‘national team’ supports stocks](ccd8ec99-e9f0-43d5-a619-3538c125c0a3.md) · *equities*
+- [Washington moves to strip sovereign wealth investors of US tax perk](de1968ab-3db3-4aa6-8489-35e7cdb81be7.md) · *markets*
 - [Economists throw down a challenge to UK banks: prove us wrong](9a2d62ba-caac-40a9-9d60-c7a0ea4582dc.md) · *lex*
+- [EU ‘membership-lite’ plan for Ukraine spooks European capitals](a42ea7ba-af22-4133-b1d3-e2fdf561c7ba.md) · *ft*
 - [BBC to show programmes on YouTube in landmark deal](cdcfbec7-1472-4161-a29f-71426333bd40.md) · *technology*
+- [Undercutting NHS pricing system to appease Trump would be ‘huge backwards step’ for medicines watchdog](4a903571-5ac7-44e4-b8b7-4191339748f2.md) · *ft*
 - [FTAV’s further reading](0e27ad25-5f88-4676-9c69-2c75021244f9.md) · *alphaville*
+- [Buffett-backed Japanese trading house to buy US gas producer for $7.5bn](88d296f6-148a-44ce-907f-61534b8787f7.md) · *markets*
+- [Transcript: Stock picking champs 2025](239c20ea-b2e2-4ceb-8b6b-e715acc133ba.md) · *ft*
 - [The risk to gold: global sanity](d3deb338-1fb4-4eeb-bbfb-881e5fc82e92.md) · *unhedged*
+- [EU urged to copy UK’s growth mission for financial regulators](69ef0462-a475-41db-a2c5-275b74c098ab.md) · *markets*
+- [Is it time to buy a racing car simulator?](103954d8-d979-4335-ae87-634fc29cf7e8.md) · *ft*
 - [FTAV’s Friday charts quiz](0ff8e01a-edec-4273-880b-e4670fbb7963.md) · *alphaville*
+- [Word Circle Number 92](d6187050-f41f-4193-ade6-972a5e6001e5.md) · *ft*
+- [Nigel Farage to attend Davos conference he derided as ‘jaunt’ for ‘globalists’](aed4270b-60f9-4f4f-bc49-7d09fac340db.md) · *ft*
+- [Museveni on course to win seventh term as Ugandan president](a533cf7a-9c67-45b9-abf6-a9e89f319735.md) · *ft*
 - [What caused UK retail’s tilt to gilts?](7d52d989-3ef2-4514-9c48-2fa5ca5647ba.md) · *alphaville*
+- [Tories are ‘getting act together’ after Robert Jenrick defection, says Kemi Badenoch](b0ae5cc8-f112-48d8-8c87-0dfcea763e4f.md) · *ft*
+- [Walmart overhauls executive team in ecommerce push](70e1a20a-1513-4acb-822e-37508590323d.md) · *ft*
 - [UK ministers draw up options for ban on social media for children](acbe5ffd-4bc2-494d-84a4-94a785c3f77b.md) · *technology*
 - [How much TV is too much TV?](12f57e3c-c824-4c4c-bab0-7cd9321a8be7.md) · *alphaville*
+- [Mercuria profits hit $1.3bn as bets come good and it pays almost no tax](4ad46815-da46-496f-bc8f-ca6e673aec3b.md) · *markets*
 - [OpenAI brings advertising to ChatGPT in push for new revenue](ec1656cd-e07b-48ed-92a8-26c7fe517899.md) · *technology*
+- [Stockpickers: Games Workshop, Knights Group, MS International](1c49f504-fb42-4d14-9967-7a7caed30787.md) · *ft*
+- [Directors’ Deals: Diageo insider digs deep as strategy debate continues](de82e68b-ebb7-49fc-85e2-e3e8fb859d57.md) · *ft*
 - [The ‘big man’ era of football managers is past](de6f1ea3-1c41-4ba6-9975-69e855cfc65e.md) · *ft-view*
+- [The threat to the global economy from Trump’s war on the Fed](77f43154-8ce1-45ab-bcfd-23b77ee06f21.md) · *ft*
+- [‘Sadness’ and ‘betrayal’ in Newark after Jenrick’s defection to Reform](c0c64853-c006-4012-b7ec-eca1e0bd2def.md) · *ft*
+- [CIA chief met Venezuela’s interim leader Delcy Rodríguez in Caracas](fcf7ad4f-c490-43a2-808f-06e842b0ec98.md) · *ft*
 - [AI voice start-up ElevenLabs in funding talks at $11bn valuation](5bb87485-7641-4577-8b64-144a1553d42e.md) · *technology*
+- [Car glass repair group Belron in early talks for €24bn IPO](43698c1f-a56f-46af-8a24-bdd3e06df423.md) · *markets*
 - [Japan’s rally doesn’t reflect the economy, but might reshape it](868d7f34-accb-4e45-91b6-24e66d718613.md) · *equities*

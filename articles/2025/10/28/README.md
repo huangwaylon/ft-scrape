@@ -1,52 +1,90 @@
 # 2025-10-28
 
-48 articles · [October 2025](../README.md)
+86 articles · [October 2025](../README.md)
 
 - [Girlbands Forever TV review — a nostalgic trip through the golden age of girl groups](c320f3d9-509d-4c1f-806b-3105951e57e1.md) · *ft*
 - [Lukoil unveils plans to sell its international assets](774be10a-e53e-4f48-ac92-33ac99109e44.md) · *markets*
 - [What is driving the world’s best-performing stock market?](3c4778b7-e84b-45a8-ad9f-8c4debecfb9d.md) · *equities*
+- [Indian stock markets near record high](cf378dcc-1efc-4b40-9537-5e8df0bb2926.md) · *ft*
 - [Donald Trump and Sanae Takaichi promise ‘golden age’ for US-Japan alliance](84e962b4-c8b1-43b6-9fc1-c040808fd703.md) · *ft*
 - [Inside Rome’s catacombs, a hidden world of history and faith](a63d33af-74b0-4a3c-a398-54f4414108f2.md) · *ft*
+- [HSBC warns on wider risks from private credit blow-ups](611b8dd2-1f46-4d6d-b583-6701700f8b60.md) · *ft*
 - [$100bn stock swings expose ‘fragility’ beneath Wall Street rally](e4b22a0f-2584-47b5-b476-dbd481066d14.md) · *equities*
+- [Why is everyone talking about denim?](e8ff36ed-c549-43b2-bca8-0ad0fe766b71.md) · *ft*
 - [Home sweet dome: the Moroccan house where Moomins meet Star Trek](1ce4f99d-4028-402f-9b44-3e2b2924674c.md) · *ft*
 - [Apple tops $100bn in services revenue even as legal risks grow](3687fab7-3aea-4f81-9616-ed3d1f7be5b8.md) · *technology*
 - [BT explores new mobile brand to take on budget rivals](05f2f64c-0e20-4268-8cba-dadf08940bf2.md) · *technology*
 - [Bechtel boss urges US government to share risk of nuclear build-out](74d1f5f0-a255-4e63-8ffa-86a9cdf663df.md) · *ft*
+- [Kirkland & Ellis trains lawyers on communication style after investor tensions](ad10900c-7c07-4760-8fa9-d056e3e85838.md) · *markets*
+- [Eight ways to boost your brain](72fe88d8-574b-48d6-9821-7c92802d1cd6.md) · *ft*
+- [Will Trump push south-east Asia towards China?](4d72bb29-2d61-44bd-ae55-cd18eee83b41.md) · *ft*
 - [Italian pacifists stymie Europe’s plan to boost ammunition production](eb999324-d1eb-41b3-871f-f9d984ecff93.md) · *ft*
 - [The Topgolf twins bring AI to the pool table](b3575b29-49f2-48aa-957e-956ce185ffc1.md) · *technology*
+- [Federal Reserve preview: rates to fall on Wednesday but December’s cut less certain](c6a75a77-2a20-483e-b3ed-671a6d67736e.md) · *ft*
+- [Europe needs a fix to its rules on markets and finance](0c4c0f28-d1c2-41f5-b64a-edc56c5bcd30.md) · *markets*
+- [English football investor accused of ‘egregious’ governance in proxy fight](378d5fe0-6339-4230-bafa-d843e12e4806.md) · *ft*
 - [RIP US QT?](0f710680-c4bb-43ba-aea8-5be249ecdfed.md) · *alphaville*
 - [Big Tuna dives into London’s small IPO pond](4d8b16bb-9aec-47bc-b316-7e22976f3b8e.md) · *lex*
 - [Boris Mikhailov’s Ukrainian Diary is far more than a documentary show](db291fab-3f69-42ed-b897-d6b2f08f3b02.md) · *ft*
+- [Lessons from success: how job prospects improved for the young](a749c297-a707-4958-9088-6ebbe659ccd2.md) · *ft*
+- [Federal Reserve nears end of QT amid signs of stress in money markets](3c8e1d44-6156-4cbe-86fb-b45c66881cea.md) · *ft*
 - [How OpenAI’s $1.5tn deal machine works](bc2a018a-61e3-4d46-b2e4-67c4bd9cada3.md) · *markets*
 - [Transcript: Markets surge on Argentine election results](452eb286-b6fa-466d-8c8a-f49f7b5c59e3.md) · *ft*
 - [EU officials rush to resolve dispute with China over rare earths and chips](4fff6f2d-1084-42a6-bfa0-1266ee263aa3.md) · *technology*
 - [Bill Gates calls for UN to ‘pivot’ from climate action to vaccines and poverty](3fe5f3af-6582-4023-bd4b-0ea624b8ab14.md) · *ft*
 - [FTAV’s further reading](18888753-61f4-4cba-8891-551f73722dd7.md) · *alphaville*
 - [PwC abandons headcount target as revenue growth slows](48bf397e-3600-4118-84af-e5b95aefa012.md) · *technology*
+- [BNP Paribas hit by €190mn charge due to fraud case](3dd9f66f-4529-4d18-86df-00042868d452.md) · *ft*
 - [Big tech’s big gamble](fb3486e5-9513-401e-b87f-9e3e9d77376a.md) · *unhedged*
 - [Venezuela suspends Trinidad gas deals over US military build-up](8d42900e-6bb2-430e-9495-34f7dc138832.md) · *markets*
+- [Letter: How property tax could incentivise downsizing](34c9cbfb-5cd4-486c-a323-e90810566d9e.md) · *ft*
+- [Letter: Africa’s transport sector needs multimodal approach](5e5e2c00-51a8-4e32-8e28-5844bf482829.md) · *ft*
+- [Letter: Novo Nordisk’s board revamp tests UK governance standards](2822e941-02fa-444c-8980-038d753e5ba1.md) · *ft*
 - [Keurig Dr Pepper’s private equity shot goes down smoothly](27c80aad-f1bb-48d7-945a-d71fdb002034.md) · *lex*
 - [Nexperia faces ‘existential threat’ after Dutch seizure, Chinese owner warns](fb37b510-8039-4a84-88be-98a74cbbc8c8.md) · *technology*
+- [Correction: Canadian advertising campaign](520e3a83-446d-443c-a20a-af2dae80f7c2.md) · *ft*
 - [Amazon to axe 14,000 corporate jobs](106a0ea2-5f76-47c3-b1d6-c6b425b556fc.md) · *technology*
 - [Labour fury at OBR is understandable but misplaced](f1b53cb4-ba83-4b0a-a8f3-65ffab93b299.md) · *ft*
+- [Barclays strikes $800mn deal in bet on US consumer loans](47782937-39d2-42a5-b684-2099a8362e2c.md) · *ft*
+- [US government and Westinghouse strike $80bn nuclear reactor deal](e8a5a61c-f2d2-48d5-ad73-e9e0115cefef.md) · *ft*
 - [Tesla chair warns Musk could quit if shareholders reject $1tn pay deal](81fece48-0d1f-4164-b9aa-3a82ed9199fe.md) · *technology*
+- [UK military sites to house asylum seekers in Labour U-turn](205086b9-e983-4aa6-b3cb-94f89fffc16c.md) · *ft*
+- [Why verjus is the cocktail ingredient to know](0bb53e3f-2cff-4183-9127-2281031b6b4f.md) · *ft*
 - [A $150mn banker fee to sell the First Brands carcass?](8f0a9dad-3846-4242-a5b7-55dd72bf8d21.md) · *alphaville*
+- [The political economy of Trump’s luck](dcea6bc1-ee1d-46cd-b23c-043e1dcfa964.md) · *ft*
+- [Jesus Christ Kinski — an offbeat riff on a blasphemous stage monologue](d7edf442-8e9b-4a3e-ba4c-547ef9d15d66.md) · *ft*
+- [Honeywell unveils new technology to decarbonise heavy industries](2e46a381-51e6-4298-b945-475359a4b697.md) · *markets*
+- [Iran takes over major private bank to prevent collapse](f69e8d51-713c-4b37-8ce6-2fd808c1d088.md) · *ft*
+- [Israel launches strikes on Gaza after accusing Hamas of ceasefire violations](f2b25bc1-58ac-40cc-96c1-756672fee14e.md) · *ft*
+- [The waning influence of the Federal Reserve](c3966686-9b67-4eff-986a-fb672481579a.md) · *ft*
 - [China calls for ‘extraordinary measures’ to achieve chip breakthroughs](a0d51b13-de0a-43f7-b0d7-6cf44643269d.md) · *technology*
 - [Silicon Valley chip start-up raises $100mn to take on TSMC and ASML](2496edef-4f1b-47aa-877d-9c01271faaa1.md) · *technology*
+- [How Scott Bessent is bringing the Maga movement to the US Treasury](14ca193e-8134-4215-a16b-825495fbbbe5.md) · *ft*
 - [Trade’s contribution to UK GDP ‘stagnated’ since Brexit, warns WTO](8f4d0f1a-599c-4617-a4d6-21ac8736109c.md) · *ft*
 - [Scottish government’s bid to break up rural estates ‘too complex’](cfbbb5eb-5593-40e7-a626-acae44e7d296.md) · *ft*
 - [OpenAI restructuring pushes Microsoft’s valuation above $4tn](74d537c6-bd80-4797-9897-3d5455dfc414.md) · *technology*
+- [British Council ‘selling everything it can’ to survive](af61e4ce-5d10-4300-a84b-1da18dbb2225.md) · *ft*
 - [Apple joins Microsoft and Nvidia in elite $4tn valuation club](cac347b9-279f-4652-9b42-4f01f3b8f040.md) · *technology*
 - [Donald Trump floats Treasury secretary Scott Bessent as new Fed chair](5344084e-3254-4c8c-9ca5-c30447a30d61.md) · *ft*
+- [Hurricane Melissa sweeps into Cuba after ravaging Jamaica](df4361f0-55ff-47a3-b5e1-b62796803d06.md) · *ft*
 - [Trump’s Truth Social to allow trading on election results](485594b3-5a72-4ae1-aa93-8ee987be1569.md) · *technology*
 - [Reform UK vows to cut civil service ‘wasteland’ to raise efficiency](0298420b-1a1c-4bd2-a8d7-5c249eb8c254.md) · *ft*
+- [Investors expect Jamaica hurricane to trigger ‘catastrophe bond’ payout](a007d15b-a21d-45df-a01a-fe24d968a4d0.md) · *markets*
 - [Nvidia to invest $1bn in Nokia as chip giant extends deal spree](075c6d4e-7319-45c7-9de8-49da908aa594.md) · *technology*
+- [Japan’s Sanae Takaichi finds perfect playlist for Donald Trump](2a7a48ea-e757-4a21-8817-2f9517f2c998.md) · *ft*
 - [Reeves must get whatever growth she can](20d6d434-0ae7-4305-b1c9-db1e26182931.md) · *martin-wolf*
+- [Hedda, Orange Tree Theatre review — a stinging twist on Ibsen’s masterpiece](6d27b4a6-1999-458b-bf31-2b099006cb59.md) · *ft*
+- [Lou Llobell’s insider guide to Seville](d94f42a0-99b6-497f-8735-951138c6ac52.md) · *ft*
 - [Argentine peso gives up bulk of post-election gains](6cc3cfb5-7935-4ab2-8a34-933fcfef3ed6.md) · *markets*
 - [Lawyers learn humility amid private equity slump](ca834b1e-d698-4d93-b610-f31dfc776fa0.md) · *lex*
+- [UK trade deal with Gulf states ‘almost done’ after Rachel Reeves visit](f6189ec0-27d8-4d4e-aeb7-0d44b3c14e5b.md) · *ft*
+- [From opioids to tainted talc: how Johnson & Johnson lost the trust of consumers](adfffb7a-6a3a-410d-9f8a-fc835d99f26a.md) · *ft*
 - [Big pharma’s scramble over patent cliff will be costly](6a9cb644-e56c-425a-a8d8-45c8eb3f65b6.md) · *lex*
 - [Elon’s antics may have cost Tesla more than a million vehicle sales](2d304a41-d070-4646-8d26-8bfdc451f90b.md) · *alphaville*
+- [Venezuela’s creaking military prepares for US strikes](34cc5b3f-881b-4da5-8090-9f433d7a1c8a.md) · *ft*
 - [Britain needs a bold Budget, not just another balancing act](79a9b927-5027-4169-9f5f-12fd1f4f97b6.md) · *ft-view*
 - [What links the Trump crypto empire and a Lancashire-based flooring company?](cb770b18-cd5f-4010-b0f1-bf1d6bfb85d2.md) · *alphaville*
+- [Death toll rises to 119 in Rio de Janeiro drug cartel bust](ca13d397-5e11-4973-9743-7f6d8c0806c4.md) · *ft*
 - [FirstFT: Trump and Xi prepare to meet](09b70978-61b1-459f-9916-8c5cd81acb42.md) · *ft*
 - [UK vows to end illegal gig economy work for migrants](01d92b49-4c13-45ff-8da8-961a1d8cb703.md) · *ft*
+- [FT Crossword: Number 18,199](6c42ddd5-aa22-4b34-a8ae-9c0a6fd14bd5.md) · *ft*

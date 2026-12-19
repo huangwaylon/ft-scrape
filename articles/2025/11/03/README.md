@@ -1,24 +1,64 @@
 # 2025-11-03
 
-20 articles · [November 2025](../README.md)
+60 articles · [November 2025](../README.md)
 
+- [Letter: End of the fintech bubble?](6c6d56e5-7e8d-4009-8fa4-81a468ecc1fe.md) · *ft*
+- [Letter: The wrong photograph](4796d5de-569e-4a30-87da-5e0489993c5c.md) · *ft*
+- [Letter: The system is broken — here’s an idea to revive it](62f2a390-9d91-4961-a485-264284e397d7.md) · *ft*
+- [Letter: UK government’s V-level initiative is an important milestone](80a42e38-3596-4a67-b3ce-6ecbc4d99b0e.md) · *ft*
+- [‘We’re the invisible ones’: the chiefs of staff running the world’s biggest companies](19533077-0a51-4485-980e-08de51719885.md) · *ft*
 - [Pearson chief: ‘The majority of kids are not supported sufficiently’](749312b3-5339-41d8-85b0-22a8b1fc7ab1.md) · *technology*
+- [School IB economics: Iran’s energy crisis forces attempt to shift from oil to solar](37cdc3c6-4b12-405c-8cc8-ee6a9a3505c8.md) · *ft*
+- [Transcript: Trump’s economy on the ballot](c097ba81-e3b5-476a-8d9f-dca7379f867c.md) · *ft*
+- [Trump’s economy on the ballot](89514499-82a4-418d-bdb2-1a7f1b7d5081.md) · *ft*
+- [Why do we like living in old houses filled with old stuff?](3a757eb8-69a2-4675-a833-119fe2e1ddba.md) · *ft*
+- [Trump’s university backlash drives US researchers towards Europe](cd809af5-e0b7-46e3-91a1-c019090ea057.md) · *ft*
 - [Investors need to look beyond the ‘bragawatts’ in AI infrastructure boom](bf687d99-f373-4a41-8651-fca9dba83aa0.md) · *technology*
+- [Inside the campy baseball cap craze](f0b0eb90-89ec-4282-9798-f076788511a5.md) · *ft*
+- [Can a bespoke Montblanc pen fix my horrible handwriting?](e955459d-b229-436d-b8aa-3a6ce8c68c2f.md) · *ft*
+- [The US right should stop fearing the female](2e7e31b7-85b8-47c3-85a5-0169e04cdae9.md) · *ft*
+- [The UK bank bashing must stop](b5708992-7c0e-46c2-a277-c99056d1df8f.md) · *markets*
+- [Becoming Meg Dashwood podcast review — Emma Thompson stars in racy Jane Austen spin-off](a6eb85dd-5a70-4877-8f50-88b212bc5b9b.md) · *ft*
+- [An Odessa File sequel, spies in Paris and Fleet Street in peril — the latest thriller round-up](2ad30049-e2b8-4c88-8b01-2e3ef4de5827.md) · *ft*
 - [FTAV’s further reading](0d8ecba5-ceb4-4804-9a73-84197cbeada3.md) · *alphaville*
 - [Lay-offs and AI](2402d659-9bcf-4036-9593-ec69fc9c45ba.md) · *unhedged*
 - [Don’t mess with the Fed](497d9021-c1f9-4d75-8df7-242aaee5a5f2.md) · *alphaville*
+- [Ryanair profit boosted 40% by Europeans’ ‘reluctance’ to fly to US](ec63d633-2d2e-4ce5-8073-115a1e5fbee3.md) · *ft*
+- [Police look at train attack suspect’s possible link to other knife crimes](a45c871e-5c31-48fa-a818-5ec017f344e5.md) · *ft*
 - [Apple Watch data teamed with AI reveals heart damage](4766c95e-9a87-4ec8-9f18-1f54df0ba713.md) · *technology*
 - [London needs new listings, but Princes’ float just kicks the can](4141d8b3-5dbf-40c7-8860-14adc6c1ca81.md) · *alphaville*
+- [Carney to present first budget after drawing cabinet from private sector](aa12e0b7-df74-45d7-beee-c320605cf6fd.md) · *ft*
+- [‘Fresco. Palazzo. For Sale. Go’](60e4a904-b4ff-4f46-a3ea-0c3cf16a3702.md) · *ft*
+- [Serbia’s president offers to bring forward election after huge protests](abb88f2c-5f92-4ba5-9e54-9e15481d0a6a.md) · *ft*
 - [US allows Microsoft to ship Nvidia AI chips to use in UAE for first time](03b30ba3-d0c6-4f63-92f8-077fcd8dc472.md) · *technology*
+- [The far right can win in Europe but it struggles to govern](b7fde818-fe26-49f3-b109-d6fced89c130.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](39987c60-6060-43ca-ba43-bceda5ae98e6.md) · *alphaville*
+- [Merger creates $13bn Permian driller as oil and gas dealmaking rebounds](1ddce2aa-45f1-4e7f-84c2-2b6c29c6a2bd.md) · *markets*
+- [Singapore plans to turn Lee Kuan Yew’s house into national monument](035a36d9-93ed-414a-87ad-0dea724e8652.md) · *ft*
 - [Systematic credit is still small, but hot](5673b1d6-5500-4c83-9108-a4ecdc3470ed.md) · *alphaville*
 - [Regulators call for action on ‘front-running’ by market makers](a802e119-1216-4867-9a3f-7114ab8692f8.md) · *equities*
+- [Ghosts of political violence stir in Colombia](fda25284-17a4-4a3e-a14a-4e2313e9c8eb.md) · *ft*
+- [Hedge fund Millennium sells 15% stake to top investors](dd200196-6178-494c-a93b-158cc5c3e9f7.md) · *markets*
 - [AI vs faith](544a5c3b-3142-4d0e-935b-29f7555fe50b.md) · *technology*
 - [OpenAI strikes $38bn computing deal with Amazon](74d79365-efdc-4446-b0ed-d53ad4b55f59.md) · *technology*
 - [Honey, I shrunk the factory](e226e34f-663e-4c23-96c2-176c06246a44.md) · *lex*
 - [Is David Solomon’s DJ-ing career getting scratched out?](e684218c-553d-4248-978f-6445d30a58d5.md) · *alphaville*
+- [Miami realtors pitch safe spaces for millionaires fleeing Mamdani’s New York](eef9fa26-1f18-4c9f-b952-9ee5033d3092.md) · *ft*
+- [NHS productivity falls even as hospital efficiency in England rises](c8ce887a-a2a6-4bbb-a820-8c52a627b3e6.md) · *ft*
+- [5,000 steps a day may help slow Alzheimer’s-linked decline, study shows](91fce803-976a-442d-9798-931a076a94aa.md) · *ft*
+- [Europe needs to hire a talent commissioner](54d7d89d-4781-4050-afe9-e83c9ef45810.md) · *ft*
 - [AstraZeneca wins shareholder approval for New York listing](5c16c68c-43fd-49d8-b2ac-5d1fd357a965.md) · *equities*
+- [US-China escalation is here to stay](8471b216-f4e2-4f73-be0f-7c2154abf65e.md) · *ft*
+- [Motherland — a plea for a feminist revolution in Russia](6a4c899a-688c-41ff-9a0b-84897e37facb.md) · *ft*
 - [The State of AI: is China about to win the race?](794caa5d-1039-4c21-9883-9374912fe1a9.md) · *technology*
+- [The Barbican’s Wendy & Peter Pan never quite soars](1406020e-2c81-4ffe-b8ca-eb3c47065ce8.md) · *ft*
+- [Sudan famine spreading to besieged cities, hunger monitor warns](6ba15218-3ee3-4068-851c-9c6dbf475b48.md) · *ft*
+- [Moët Hennessy sues fired employee over sexual harassment claims](32a59e2e-3816-446d-a345-42a6a460cdfb.md) · *ft*
+- [Inside Black Cube: how notorious intelligence firm rakes in client fees](487f9b89-7e7c-4d3e-ab92-2e1b2a517b5c.md) · *ft*
 - [UK welfare reform is unavoidable](0bd791ae-7172-4352-9392-18bf5e65d572.md) · *ft-view*
+- [What are Rachel Reeves’ tax options in the Budget?](7776533f-4706-48d4-848b-afa276c6a2d3.md) · *ft*
 - [Kimberly-Clark risks migraine with Kenvue deal](dff6fbfc-120c-464d-955c-d5fca281c6b0.md) · *lex*
+- [Starmer fuels expectations of income tax rise in Budget](e502560d-b677-424e-a8b6-2234cb8f3729.md) · *ft*
+- [Ørsted to sell half of world’s largest offshore wind farm to Apollo in $6.5bn deal](9de724ca-0550-48b7-a7f0-eedd4e9e9aa2.md) · *ft*
 - [Palantir shares slide after Michael Burry reveals bet against stock](cc6e62a9-b901-4e1d-befa-ed304947f525.md) · *technology*
+- [Starbucks to sell majority stake in China business to Boyu Capital](9286e8ab-6b8f-474b-985a-6d4e71983904.md) · *markets*

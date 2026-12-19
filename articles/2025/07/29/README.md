@@ -1,6 +1,6 @@
 # 2025-07-29
 
-100 articles · [July 2025](../README.md)
+101 articles · [July 2025](../README.md)
 
 - [Letter: British understatement](683f9433-0020-4667-9197-c0a33aea2a2a.md) · *ft*
 - [Dutch pension giant pledges $650mn to Octopus Australia](1095aeb9-30c5-443f-804b-e90ee9dee76d.md) · *markets*
@@ -62,6 +62,7 @@
 - [West risks losing credibility over Gaza, says Norway](a6c144f5-0b15-4c5b-9559-33344bed2c9d.md) · *ft*
 - [The RSC’s ‘The Winter’s Tale’ digs deep into the drama’s mythic roots — review](96302942-1d91-48e0-bfea-1d7302865353.md) · *ft*
 - [The Thai-Cambodian clash is a systemic failure for the region](54542ad5-6eb9-4580-b62f-8d91e0070af7.md) · *ft*
+- [Insurers regain appetite for coal despite climate pledges](f8dcd219-4ee1-43a1-b7cb-e07f2a7ab049.md) · *markets*
 - [How Trump muddles the stock market](01867873-d328-40d9-85c5-9a5db992354e.md) · *equities*
 - [India says it has killed perpetrators of Kashmir terror attack](38dd1bf8-390d-4a53-9a80-47984c4cae4a.md) · *ft*
 - [The race for the future of cross-border payments](44d973d6-1c38-4eaf-a943-6aa6367177f6.md) · *markets*

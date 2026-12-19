@@ -1,6 +1,6 @@
 # 2025-06-26
 
-106 articles · [June 2025](../README.md)
+107 articles · [June 2025](../README.md)
 
 - [Letter: Deep pockets are vital to win the war for talent](022cd3d8-b1d3-4df2-af66-dd8a91ce762b.md) · *ft*
 - [Letter: Industrial strategy must put consensus at its heart](28172837-68a2-4fb2-8634-32c0b16ca57a.md) · *ft*
@@ -61,6 +61,7 @@
 - [ECB now on pause but likely to cut once more in 2025](f7d3d1a9-1078-4570-affe-2e848cece0c3.md) · *ft*
 - [Donald Trump calls on Israel to cancel Benjamin Netanyahu’s corruption trial](bfebcd73-b46d-47b6-8ba1-79751a3b4f67.md) · *ft*
 - [UK Jewish body suspends deputies over letter criticising Israeli offensive in Gaza](0023bfcb-df02-429c-be0f-c52a57633083.md) · *ft*
+- [Taiwan develops suicide drones akin to Ukraine’s to defend against China](23069435-ada0-4494-9ec0-b4730be8a124.md) · *technology*
 - [The economic consequences of Donald Trump’s second coming](0892542b-abb6-4097-b3d7-b9600d4cac11.md) · *ft*
 - [New York’s new-wave Caribbean cuisine](2ee2e889-9e8d-4419-9ef2-2da649573192.md) · *ft*
 - [How war became contagious](9bf97844-54d2-4a50-8539-dcb3cb6dac18.md) · *technology*

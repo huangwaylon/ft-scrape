@@ -1,6 +1,6 @@
 # 2025-10-03
 
-107 articles · [October 2025](../README.md)
+133 articles · [October 2025](../README.md)
 
 - [Trump administration demands universities sign up to ‘compact’ in return for funding](01737afd-b74e-425d-8e91-5f8a70c3624f.md) · *ft*
 - [Corrections: yen and Ireland’s budget surplus](c77cede3-b66b-4be5-a7e8-9bd15d9bd1c0.md) · *ft*
@@ -15,6 +15,7 @@
 - [My Favourite Pieces: Feng J’s eye for inspirational watch design](f889830f-c95a-4f4d-a30b-b2250a9d326d.md) · *ft*
 - [Collectors’ refined tastes breathe life into Asian jewellery auctions](5f3b52b1-0813-4217-a08b-75671519b0ae.md) · *ft*
 - [Indie watchmakers gain uptick in exposure at big UK retailers](3998ff12-4c0d-408b-ab5a-b9a0aae9ba83.md) · *ft*
+- [Deconstructed watch: David Candaux DC12 MaveriK](28b5295b-dc13-4c53-8385-fc59358ba33e.md) · *ft*
 - [Jewellers explore openings after UK-India trade deal](33199d0a-22e1-4985-8fab-8553bdfb1f51.md) · *ft*
 - [Ancient Egypt feeds desire for statement jewellery that tells a story](74a15248-9cb6-4bf8-ace2-94a1dc45cc6b.md) · *ft*
 - [Japan showcases become focal point for luxury brands’ visibility](f646ebeb-4fa5-4e27-927f-e68cdf9134bc.md) · *ft*
@@ -25,15 +26,19 @@
 - [Nordic watchmakers start their own movement](1e67ba2e-a2ad-44b5-ae46-27f5e606b57c.md) · *ft*
 - [Buyers tune into radical styles of modern vintage jewellery](116e9499-049c-4dd1-987c-a03b0a57ff9e.md) · *ft*
 - [Jeweller Thelma West: ‘Paint allows you to be more experimental’](9b66af2d-5378-425d-93b0-fbe97dea9bb8.md) · *ft*
+- [The watch whose wearers must prove their eco credentials](a1926fed-1b50-4783-8c24-087bd1246bc7.md) · *ft*
 - [Transcript: Saudi Arabia’s push to liberalise](0dadb559-3235-48a2-91b2-412b03f42eb3.md) · *ft*
+- [Saudi Arabia’s push to liberalise](14e80a46-428e-4f28-bd2e-c2c49775251d.md) · *ft*
 - [Multinationals race ahead as dollar slump divides US stock market](a8a74083-18e0-409c-9346-ed8979cfd40a.md) · *markets*
 - [A ‘pest-infested’ villa and the realities of Dubai’s soaring rental market](1731f56c-ede1-4d07-90f4-18318d8227ad.md) · *ft*
 - [They think ‘All the Cool Girls Get Fired’. Do you?](a428c4ff-6579-4090-8284-f8c16f28031d.md) · *ft*
+- [Dirtbag Billionaire — a warts-and-all portrayal of Yvon Chouinard, clothing tycoon](e6c4e4a7-17ed-4386-bde1-92003e84b637.md) · *ft*
 - [Home insurers’ latest trick: stealth increasing your deductible](1e3d4c2a-e58b-4813-8a6d-42b5ff4f12c1.md) · *ft*
 - [You can judge a true connoisseur by their chairs](c2b8dfd8-78a9-4a88-b6ba-59e9105e0667.md) · *ft*
 - [Is coffee-free coffee any good?](91d27817-a90f-4741-af05-c71debe8581e.md) · *ft*
 - [Simon Kuper: in the footsteps of Queen Victoria (and Victoria Beckham) at Germany’s grandest spa hotel](f1ca334e-2950-46a6-9287-e73de3deacc9.md) · *ft*
 - [What remains of Gaza?](6f1978a4-e6e8-4374-b92b-d74a3f66b9a4.md) · *ft*
+- [A tour of all the places in Hollywood where the trendy and the haunted collide](cb78eeeb-9f24-4a38-90ff-df42170fa4a4.md) · *ft*
 - [‘Creators are the new Hollywood’: YouTubers take on the big studios](b9240daa-e1b3-4946-8dcf-bfb1181a6c41.md) · *technology*
 - [Gulf states rush to load up on foreign debt at lowest premiums on record](c8edd080-d051-4c48-83d2-f09c2a0ea0de.md) · *markets*
 - [CVC buys into private school group at triple 2021 valuation](074a3a83-69b9-4e9c-8421-161665bfe923.md) · *markets*
@@ -41,9 +46,16 @@
 - [Investors could face a bonfire night surprise on Trump tariffs](440a0adf-f327-4fd5-a315-c35e9bb0791e.md) · *gillian-tett*
 - [UBS gaining support for compromise on Swiss capital rules](73d0afe3-9058-43f4-8e50-1980f6d84040.md) · *ft*
 - [The AI capex endgame is approaching](c7b9453e-f528-4fc3-9bbd-3dbd369041be.md) · *equities*
+- [Alan Partridge turns documentarian in moronically hilarious How Are You? It’s Alan (Partridge)](e973287b-b55e-427c-9d77-b19a71341f5d.md) · *ft*
 - [Green leader calls for BoE to end interest payments to commercial banks](00467653-b2a3-4088-a9c1-d935010cf295.md) · *ft*
 - [Have we passed peak social media?](a0724dd9-0346-4df3-80f5-d6572c93a863.md) · *technology*
+- [Shadow chancellor underlines Tory commitment to ‘fiscal responsibility’](741dc171-0a9d-43db-ac09-c62734b91c89.md) · *ft*
+- [EU plans to hand Deripaska-linked assets to Raiffeisen](4a4c28ed-53ab-4d96-963e-a75edcb06e96.md) · *ft*
+- [Jim Chanos slams ‘magical machine’ of private credit after First Brands collapse](395ca469-7315-4d66-ae74-6a47bda751ae.md) · *ft*
 - [Silver Lake’s deal spree: bigger, bolder, better?](aa61c878-18b8-45e5-aed1-5d099e0f963b.md) · *markets*
+- [Taylor Swift: The Life of a Showgirl album review — charismatic as ever, but lacks sparkle](c1a46a03-a8af-42cd-b2fc-33b4fbc602b1.md) · *ft*
+- [China’s visa scheme for global tech workers draws backlash at home](01a0029c-9f7c-4b31-a120-d1652f198448.md) · *ft*
+- [Greater clarity on bank financing needed from ECB](0fec78ad-9ed1-48d3-a6b1-70aba451cba7.md) · *markets*
 - [Japan’s ruling party edges towards picking youngest leader in a century](c6ba6f49-4fd0-4659-b52f-c24dee36dce2.md) · *ft*
 - [Transcript: AI, shutdowns and shadow banks](3fa989f4-14fc-4cc0-bbdf-1ca7ab0477c6.md) · *ft*
 - [Babiš plots his return to power as Czechs head to the polls](ed9002d7-70aa-42d5-ac9f-3e05212357b1.md) · *ft*
@@ -58,8 +70,11 @@
 - [Luxembourg’s Grand Duke abdicates in favour of son](b4c9e21f-1beb-41ce-ad04-007c40f67728.md) · *ft*
 - [Home secretary urges activists to cancel Palestine Action protest after Manchester attack](943c089e-b5d4-4f80-af91-5e0ed6b3048c.md) · *ft*
 - [Sarah Mullally named first female Archbishop of Canterbury](f58a2ff2-eecb-4112-bf80-8a2d7798a95d.md) · *ft*
+- [Christine Lagarde calls for tougher rules on ‘darker corners’ of finance](70283326-2fd9-44d6-9cdb-885ceb1284cd.md) · *markets*
+- [Kemi Badenoch announces plan to leave ECHR](eaeb06bf-c506-4daf-9ced-8e0f4c7612d2.md) · *ft*
 - [Future Days, the Amsterdam store with a ‘madcap offering’](2aec8e77-7a76-4a43-b05f-d1c0410ffe55.md) · *ft*
 - [Do I need to get a VPN?](e6afde94-720e-4952-ad33-077c53f1e650.md) · *technology*
+- [US rush to expand LNG exports heightens fears of global gas glut](5ba8caec-61d3-4aa9-a877-9b200ef4b5b0.md) · *markets*
 - [Greed is my fourth-quarter investment strategy](e3442b26-7b55-46de-a3c8-46a499a01a11.md) · *equities*
 - [Why is this funny? And why AI doesn’t know — yet](ee518f61-e462-4b8b-9439-0ce13c95e4f5.md) · *technology*
 - [Indonesia suspends TikTok’s licence over refusal to share protest data](fa60152f-fc90-4cb0-a203-a8e7c3d96185.md) · *technology*
@@ -69,18 +84,21 @@
 - [FTAV Q&A: Jim Chanos](af2750c2-6d84-4109-9bb0-49195b858d8e.md) · *alphaville*
 - [The Future of Truth by Werner Herzog — tall tales](41a09c94-aed5-43ed-b233-99184c873983.md) · *ft*
 - [The best, most delicious apple trees to grow at home](6e8d0eb1-e346-4328-85db-5ed55744a65d.md) · *ft*
+- [Tilda Swinton curates her own life](d74eb9b7-474e-4088-ac14-033e9e984353.md) · *ft*
 - [Word Circle Number 78](9fbb728a-5c05-467d-9334-2ba2fa35f5c9.md) · *ft*
 - [Binary Puzzle Number 78](cf20201e-4da1-4b71-8ff9-8ea4549b5496.md) · *ft*
 - [Where is all the housing for older people?](6f257fc1-dd9e-4895-b4df-ccaeee85caf7.md) · *ft*
 - [India’s push to join the nuclear power club](8ed8f99f-e011-4234-8635-2927433f1961.md) · *markets*
 - [OnlyFans chief Keily Blair: ‘People can be quite uncomfortable talking about sex’](9411ba40-31a9-4f02-b255-bd52c60816a5.md) · *ft*
 - [Mini Crossword Number 78](0765043a-d38e-455f-af32-4eb496e47b33.md) · *ft*
+- [FT Weekend Quiz: JJ Thompson, Buffalo Stance and flightless bird](f23ff63d-ac84-40f0-b8e4-84b991268462.md) · *ft*
 - [FT Weekend Magazine Crossword Number 762](71c63734-1c0f-411b-aded-825597340de9.md) · *ft*
 - [House & Home Gulf Property Special](4bf33410-5ada-49cb-9ee4-6f7ebfcd7f3f.md) · *ft*
 - [Democrats can’t win the shutdown](6a30ee7d-63b5-4bde-b6b7-221b55eb5780.md) · *ft*
 - [UK mothers lose average £65,000 in pay after having first child](46a17470-c4cf-4638-9aa7-aa86a5543872.md) · *ft*
 - [BlackRock’s GIP in talks for data centre deal worth almost $40bn](23eb77a9-8b80-42ac-aab3-d4ee7e512fad.md) · *technology*
 - [Italy paralysed as Gaza protests mount pressure on Meloni](e405c500-0df9-4ea3-9a4f-9747147488e1.md) · *ft*
+- [What we know about Manchester synagogue attacker Jihad Al-Shamie](02baf9ed-9af8-4026-8603-2f8cda2b5f02.md) · *ft*
 - [FTAV’s Friday chart quiz](d1c0d732-afd2-4e08-ae25-efa98d9e4fd2.md) · *alphaville*
 - [Clear visions for tax reform exist — Reeves just needs to back one](d425fc50-760c-4526-999d-5c9868a2fe81.md) · *ft*
 - [Donald Trump tells Israel to stop bombing Gaza after Hamas agrees to release hostages](2ffb2726-68cd-4934-b096-d40cbf7f9573.md) · *ft*
@@ -90,19 +108,27 @@
 - [Democrats are wrong to think the shutdown gives them leverage](cd92d1a6-081a-4b35-9d14-c3236d65a088.md) · *ft*
 - [Daniel Ek, the Spotify founder who wants to stay in control](c3fe7168-e44b-4171-bdd9-4575585a5107.md) · *technology*
 - [Storm Amy brings negative electricity prices to UK](3bbee47a-a1c0-4a51-bfc2-5ad931521c03.md) · *ft*
+- [Shutdown](64308ef4-1702-4a01-a895-5d4fe8f27dbc.md) · *ft*
 - [Elton John takes the knee, and the World Gold Council takes the p___](759e6b27-6fa4-441e-800f-c55b9b1a0de2.md) · *alphaville*
 - [National Theatre’s bold reworking of Hamlet doesn’t pay off](29ea5370-383c-436b-9888-b6705571687b.md) · *ft*
 - [Javier Milei’s woes deepen over ally’s links to alleged drug trafficker](5fc54bc0-4a7d-4d2c-b918-ad038675c617.md) · *ft*
+- [Stockpickers: Mortgage Advice Bureau, James Halstead, Card Factory](5660ad36-e648-4d0e-82ae-4afc81b9c5dd.md) · *ft*
 - [Directors’ Deals: LSE finance chief in £387,000 deal](ad416f47-610c-499e-a2ad-3ce0debcad48.md) · *technology*
 - [Trump’s attacks cast a chill on what Wall Street says](2f344485-094f-403b-9e92-7ba5d3355360.md) · *equities*
+- [Global banking climate alliance folds four years after launch](841fb042-4f47-4da6-834e-6afe0c79d5c6.md) · *ft*
 - [The Manchester tragedy and antisemitism in Britain](73539349-f45e-47b6-b0f4-f44e0b8c0022.md) · *ft-view*
 - [Are the Tories facing oblivion?](ad96b6d2-e834-49c1-9032-6025b6d53a73.md) · *ft*
 - [Democrats draw a line in the sand with government shutdown](90a735f3-ca6f-4739-b142-0aadfba46bfe.md) · *ft*
 - [Luxury London apartment building draws influx of US billionaires](724c6b35-ab82-4f6c-b6cd-4b152383c2ac.md) · *ft*
+- [Sean Combs sentenced to four years for prostitution-related offences](d8c65add-bdea-42f6-b3ed-e964621eae99.md) · *ft*
+- [Trump and Democrats deadlocked over government funding as shutdown drags on](f1ada36e-22ff-4976-a9a0-09f4b2d20603.md) · *ft*
 - [Centerview Partners to face trial over junior banker’s long hours](550bc2e0-2869-4a5d-a677-a66f4c35a7b9.md) · *ft*
 - [FT Crossword: Polymath number 1,355](4ed9e361-f0d1-4031-b9ef-b901aaea363b.md) · *ft*
 - [Letter: Waldorf Astoria power dining is thing of the past](eb2ad2e9-bc9c-409e-a40f-8eaff019fc8c.md) · *ft*
+- [FT Crossword: Number 18,178](11d9124c-1489-4a66-9c42-0bf9990ab1b4.md) · *ft*
 - [Letter: On the road with the Kirouacs — a masterstroke](5e529c01-1756-42a4-8873-9b52676c2ce5.md) · *ft*
+- [Pakistan courts US with pitch for new Arabian Sea port](9f7c7bf2-76ed-4eb6-bb9a-f628d05b0068.md) · *ft*
+- [Letter: Back to Laffer curve theory and magic money trees](654e6aa7-43da-41f6-b072-7f7a7ba8ae3e.md) · *ft*
 - [Letter: Please don’t administer television’s last rites just yet](75cc2e27-f63a-4f67-9a65-bb436c539cf1.md) · *ft*
 - [Letter: Telemann’s cantata and Trump’s pursuit of his foes](c503d6bd-0e12-47c2-95c5-67d9e97ceded.md) · *ft*
 - [Letter: Tech bros and populists put their trust in disruption](d7c8a36b-23d4-41e4-8dd7-f93446653f8b.md) · *ft*

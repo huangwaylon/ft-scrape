@@ -1,7 +1,44 @@
 # 2025-11-22
 
-3 articles · [November 2025](../README.md)
+40 articles · [November 2025](../README.md)
 
+- [Letter: View from across the street](84d5f34a-e91d-4cb9-8701-86cc4e6cc7e4.md) · *ft*
+- [Letter: The double life of the family office executive](6e544f51-f185-4082-a645-56683a9c0245.md) · *ft*
+- [Letter: Resting place for the envoys’ dogs](8c140b38-e6a6-44cb-aee8-2f0440688e3e.md) · *ft*
+- [Letter: Not so much casual sexism as mutual admiration. No?](a485ceb2-ed30-4107-adb0-41fbd3654aef.md) · *ft*
+- [Letter: Great Man theory and how trade diplomacy is taught](df0051d3-9b77-4b47-a8c5-6f3e430f7ee8.md) · *ft*
+- [Donald Trump wields dealmaking diplomacy to shape US foreign policy](7743e2ff-edfd-4af2-8498-bb0ec6a20750.md) · *ft*
+- [Letter: Can Africa’s creditors learn from Germany’s debt deal?](1637a00e-50a0-4e3b-a876-86cf70aa220c.md) · *ft*
+- [Letter: Gaza rebuild must respect Palestinian title deeds](d2a9f64c-4aa0-4aec-b3e5-c7e5b5cb7cdb.md) · *ft*
+- [Letter: How a Victorian asylum archive reveals our common humanity](ca2803de-df25-4ccd-a146-155f4c66b846.md) · *ft*
+- [China enjoys marriage boom as Beijing allows weddings in nightclubs](ace7c5ea-641c-4183-b88f-1b1846877a61.md) · *ft*
+- [Marjorie Taylor Greene to resign from Congress after clash with Donald Trump](a902af96-1e44-4d55-b020-67e93bb88c97.md) · *ft*
+- [UN climate summit deadlocked on fossil fuels and finance](2664a834-54fc-4b41-bd8f-8c5d59f1ad30.md) · *ft*
+- [Transcript: Trump changes tack on the Epstein files](35a9f902-605e-4647-9cbb-14a6f3395ccd.md) · *ft*
+- [Coming soon from Tech Tonic: Defying death](74b216de-319f-481f-8275-2822b0e96fb8.md) · *ft*
+- [Javier Milei’s economic wins come with a side of pain for Argentina’s restaurants](c202241f-ade5-48ac-857d-45073ea61a01.md) · *markets*
+- [The best plants and flowers to give as presents](cdda8470-4f0d-4e3d-82d5-b8f348621004.md) · *ft*
+- [Amy Poon hosts a steamy hotpot party](eba0b849-d5be-4bc6-8286-0f119caa40e7.md) · *ft*
+- [Director Rian Johnson on taking Knives Out to church: ‘I’m sure some people will take offence’](09cae416-62b2-4ae5-8f20-0074194ea18b.md) · *ft*
 - [UK start-up Fuse Energy nears new funding at $5bn valuation](503ef4c1-8ef1-4ab9-bd96-800c7d37efeb.md) · *technology*
+- [Don’t slip into mid-autumn autopilot](833c43b0-58e6-44aa-9c72-57109486041a.md) · *ft*
+- [It’s time to stop claiming people are ‘cancelled’](5479c50a-75f0-4f4f-ba46-bb1c09eaebd0.md) · *ft*
+- [A taste of the good life on the Tuscan farm where guests can stay](ffaa3d89-f77a-497a-b303-0b6a8d81f715.md) · *ft*
+- [The Anglo-Australian drift](bd4dabda-0a85-4c0d-9ee1-e87ef1462ebb.md) · *ft*
+- [Real Madrid plots ownership shake-up to stay ahead of Premier League rivals](0598ca86-db8d-4f27-8983-52dc282d3f40.md) · *markets*
+- [The brokers offering to spirit Palestinians from Gaza](f3472779-969a-4b4d-84c6-fd318c86e1b6.md) · *ft*
+- [Are wildcats too wild for the English countryside?](5e64d665-626c-46c2-9862-66d83ed9164d.md) · *ft*
+- [Pop culture has mastered nostalgia — by returning to a pre-smartphone era](3f948638-118d-4ac5-987b-fdf991160a43.md) · *ft*
+- [Nicolás Maduro tightens personal security as US strike threat intensifies](891f00f3-6d72-49f0-b89d-16c8ad05ccea.md) · *ft*
+- [The new politics of autism](72ffc1d0-92c9-4c0f-80a9-f3b61465f283.md) · *ft*
+- [Why are so many home insurance claims being rejected?](922238e1-1a38-47d1-a9ec-2f51d63df4d0.md) · *ft*
+- [Kremlin plotted to blame unpopular tax rise on west to shield Vladimir Putin](212673d1-1527-4b70-aa64-7f03e4055fcd.md) · *ft*
+- [Ignoring Britain’s disquiet on crime will not go unpunished](4acbe34c-98a9-4171-95f4-cdd14c7baa3d.md) · *ft*
 - [The warning signal from bitcoin’s fall](d0d71c5b-e822-41ba-a86a-f8c460387972.md) · *equities*
+- [French parliament rejects budget draft as Lecornu struggles to lower deficit](7971c28d-25da-4d61-9232-be5d53e8fffe.md) · *ft*
+- [HTSI editor’s letter: sound the trumpets for a festive celebration](64ba859e-a4ad-46bd-9583-b1a740a987e1.md) · *ft*
 - [Apple’s ‘skinny’ iPhone falls flat with disappointing early sales](b015206e-dc5b-46cb-b813-98448eb64c9b.md) · *technology*
+- [Gunmen kidnap hundreds of Catholic schoolchildren in Nigeria](5830ed31-e43f-43bc-9c23-5bf503d4c971.md) · *ft*
+- [Kyiv’s allies insist more work is needed on US-Russian peace plan](ee8acc59-5075-4b93-8b26-31302f0d0d9d.md) · *ft*
+- [Brazil police take ex-president Jair Bolsonaro into custody](3564e5a6-2cc1-4bce-90e3-564b08e29523.md) · *ft*
+- [Reeves to extend electric vehicle grant in autumn Budget](8a71c1be-6a87-4502-86bb-3a58650a2f5d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-08-08
 
-122 articles · [August 2025](../README.md)
+127 articles · [August 2025](../README.md)
 
 - [Letter: Management challenge of teams with too much talent](486b9e36-4fd3-453c-a2c6-daedc0d4163d.md) · *ft*
 - [Putin and Trump agree to meet](371406b2-ea7b-4a81-a1fa-f5897df9d272.md) · *ft*
@@ -34,6 +34,7 @@
 - [The troubling decline in conscientiousness](5cd77ef0-b546-4105-8946-36db3f84dc43.md) · *ft*
 - [Britain is squeezing AstraZeneca too tight](4e0165ae-47ff-423d-88a3-5b5cf4a7d4d3.md) · *ft*
 - [Transcript: A divided Bank of England](b68be387-a8ac-42fb-9bbb-b89d89721872.md) · *ft*
+- [US doubles reward for arrest of Venezuela’s Nicolás Maduro to $50mn](f11c73cd-e7e0-419f-991c-e4cac9f2907e.md) · *ft*
 - [The UK’s inflation problem in charts](66c54b18-679b-44eb-88ad-d692a51f0e1d.md) · *ft*
 - [Japan says US to amend ‘regrettable’ tariff deal inconsistency](d24b616d-1ded-49a2-b7ad-46cafa8d6399.md) · *ft*
 - [Global exclusive: we have proof that there’s definitely no VAT on the M&S strawberry-creme sandwich](68d7c359-81e4-4bcd-bd2a-475eccd7dc13.md) · *alphaville*
@@ -71,6 +72,7 @@
 - [Can we still trust US economic data? With Erica Groshen](d742fefe-13f1-487a-a709-4f2731cac848.md) · *ft*
 - [AI is coming for (some) finance jobs](fdc29c4d-d82b-4274-9c96-f4cda0b52ef9.md) · *alphaville*
 - [Price divide](ab8fcc0b-2e10-4862-a416-9a56d04265dd.md) · *ft*
+- [China’s tech dealmaker Bao Fan freed from detention after two years](4d71aae1-96c6-4c16-9619-6ea4dc878cd0.md) · *ft*
 - [The history of humanity stunningly told in Works and Days at the Edinburgh Festival — review](89d55534-81cc-41a7-bc96-fb343a01a249.md) · *ft*
 - [What really counts as butterfly-friendly planting?](450403db-1c82-4c3b-9f0c-5bb544dd4c27.md) · *ft*
 - [Celine Song’s romantic heroes](1be4ab12-6adf-4456-bff8-f1bd7cdc6c36.md) · *ft*
@@ -86,6 +88,7 @@
 - [Directors’ Deals: Bloomsbury insiders buy on weaker share price](5d04d9b2-c35c-45e6-af48-7116c2f59c40.md) · *equities*
 - [The fund manager of the future might just be a machine](ad12a0ec-9d6d-4ee7-83b7-643415f1a373.md) · *markets* (technology)
 - [Introducing Swamp Notes: The real cost of gutting USAID](174b4b49-282c-4c7a-a285-a026a0ac5f10.md) · *ft*
+- [Peers call for UK car finance redress scheme to cover a shorter period](79fbb099-9391-43a2-8ccc-0ad7875064c1.md) · *markets*
 - [How Trump has turned tariffs into diplomatic shakedowns](791b84a5-7e6c-4e44-a2af-7e59ebbe4c7d.md) · *ft*
 - [Can OpenAI’s GPT-5 model live up to sky-high expectations?](63435cb1-832d-4154-b2a5-60ccd609d75c.md) · *technology*
 - [Reeves hopes promise of fairness will cushion potential Budget tax rises](297b01f4-e629-4811-8726-aed9dceea334.md) · *ft*
@@ -95,6 +98,7 @@
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](41fffcb0-9483-4300-b0d9-3fbdcac66e03.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](50793e38-9fa8-4197-8ad0-3a88f59cf172.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](5a4177ae-d42f-413f-adfc-b801a0c2b3b5.md) · *ft*
+- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](6646d409-3ebb-4ec7-82d4-1badddf33cc0.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](811734fc-2652-452c-8b40-80994ff841d9.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](811c29e3-38f5-477b-84bc-49e547b837a1.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](9ba6d609-41d7-414c-b124-2a6b58d9950f.md) · *ft*
@@ -107,6 +111,7 @@
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](d5dea282-425e-4be7-b13e-934e4aea2a69.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](d8c2315f-b50b-436d-858a-dfe93a70aa7a.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](f2d4d2f5-92e4-4301-aeab-741c1237ddbf.md) · *ft*
+- [Ukrainian bonds rally as Trump and Putin gear up for talks](df0babf3-7be0-4969-9b69-594d796da60b.md) · *markets*
 - [Donald Trump pushes ahead with plans to take Fannie and Freddie public](b0966f29-1acc-4e2f-9d5a-419dabad91c7.md) · *ft*
 - [US high-grade corporate bond market notches up biggest inflows since 2020](51ecaa00-c674-48d6-b2ce-eb6211e8cdd5.md) · *equities*
 - [‘Hopeless’ UK database prevents public seeing tax-exempt artworks](1a33db1f-89a0-4e9f-b0f1-cf0432520f42.md) · *ft*

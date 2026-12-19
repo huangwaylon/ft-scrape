@@ -1,6 +1,6 @@
 # 2025-07-15
 
-157 articles · [July 2025](../README.md)
+162 articles · [July 2025](../README.md)
 
 - [Letter: Attacks on Iran slow nuclear programme yet solve nothing](1e6eb713-d1ec-4741-aaf7-ba1396500066.md) · *ft*
 - [Measles cases soar in Europe as vaccine coverage falls short](bfbc8afc-111d-4975-9381-0fc69ccd7b0f.md) · *ft*
@@ -17,6 +17,7 @@
 - [Tony Hawk’s Pro Skater 3+4 review — updated skateboarding games offer bittersweet nostalgia](83ced525-1723-4ec3-8626-29ce2ad55919.md) · *ft*
 - [The best summer sandals](b216a226-9ef0-43f0-8f49-cfe5db5f04ea.md) · *ft*
 - [The best shops for buying shoes in New York City](98ddaf64-1925-41fe-a13f-33ac00fa99ae.md) · *ft*
+- [What could Zohran Mamdani mean for NYC’s prime property market?](453f6442-73f8-4adf-b797-24be674bd087.md) · *ft*
 - [The Mesopotamian Riddle — the race to crack ancient languages](47827b9d-5af6-4926-8921-ff6ffa7b02a4.md) · *ft*
 - [Why a clean sweep on tax reform is the easiest option](5a0fd689-cdc6-4650-9a23-51b00110fc7b.md) · *ft*
 - [Catastrophe bond sales hit record as insurers offload climate risks](fcaf9230-fed8-4d35-9626-7abec8cc95ea.md) · *markets*
@@ -90,9 +91,11 @@
 - [Inside Mark Carney’s ‘grand bargain’ with the Canadian oil industry](2e182363-2e88-447a-8609-4fe86343e574.md) · *markets*
 - [How one of the gravest security lapses in history was kept secret](dbbaec3e-12c7-4f3b-9428-e5d533118174.md) · *ft*
 - [BBC boss Tim Davie admits ‘mistakes’ after string of scandals](b221217d-1f95-41b1-92d3-d8626caedf24.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](26631609-2b8f-4221-80d7-a2c40645f0d1.md) · *ft*
 - [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](3294dd7c-9a61-463e-bb7d-54e839446c5d.md) · *ft*
 - [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](3453f535-5d46-4c6d-bfe7-2f2b8359ec07.md) · *ft*
 - [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](43b84bb3-30e5-4c29-98d6-aa0df8ccd9e4.md) · *ft*
+- [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](478726c4-1cd3-4e06-95d6-b0a113599d09.md) · *ft*
 - [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](4a64f45b-8866-48c2-949c-065ce795f4f0.md) · *ft*
 - [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](4f990824-57d0-4521-a52f-325c18d8012b.md) · *ft*
 - [As it happened: Farage attacks government’s handling of Afghan resettlement scheme](4ffae24c-d2d6-4d24-89c2-d4add4249143.md) · *ft*
@@ -148,8 +151,10 @@
 - [Wells Fargo reboot should put smaller US banks on guard](efc2594f-6553-47a8-8068-a96b112c4d5b.md) · *lex*
 - [A costly shambles for the British state](3e48dc20-6392-4dd2-a121-6680dd169be3.md) · *ft-view*
 - [Donald Trump announces trade deal with Indonesia](bd753b35-816e-42be-9697-9f6f230fdd32.md) · *ft*
+- [Cantor Fitzgerald close to $4bn Spac deal with bitcoin pioneer](a4a362a6-cc8b-4188-8658-75183a3d6f5f.md) · *markets* (technology)
 - [Heinz, Kraft and Warren Buffett](75cc6357-db62-4eab-9d04-26c597efc70b.md) · *ft*
 - [Bank of England to find replacement for UK’s outdated payment system](7f791df4-ae33-4544-878b-2431f99c1e79.md) · *markets*
+- [Elliott Management builds stake in Global Payments in wake of Worldpay deal](07ed4eab-99b0-4c90-b47e-7bf0970a0fb5.md) · *markets* (technology)
 - [Chief US audit regulator pushed out by Donald Trump’s new SEC chair](816791a5-0a85-4fc2-ac1b-9bbe447f2811.md) · *markets*
 - [Rachel Reeves: the pendulum has swung too far on risk](779ce92a-9906-4a92-9fde-52d4e5e457b5.md) · *ft*
 - [Howard Lutnick says easing of Nvidia’s AI chip exports linked to China deal](ad5a6df0-da1d-4246-80c2-387d5cc7c541.md) · *technology*

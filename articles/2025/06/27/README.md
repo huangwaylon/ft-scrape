@@ -1,6 +1,6 @@
 # 2025-06-27
 
-113 articles · [June 2025](../README.md)
+114 articles · [June 2025](../README.md)
 
 - [Letter: The largesse and waste of a 25p pension boost](2edb1d56-6db6-4b76-959d-899447ad0c94.md) · *ft*
 - [Letter: Forget climate, coal burns through consumers’ cash](e666ca28-2ec2-45df-a3a5-23473ab9e9b2.md) · *ft*
@@ -93,6 +93,7 @@
 - [Starmer’s welfare woes](f8557359-a1c5-425d-b00e-d0a98ba6939b.md) · *ft*
 - [Rivals cast eye over BP crown jewels even as Shell walks away](d3e9131f-472e-4cbb-9694-55ec34a3c901.md) · *markets*
 - [A rose is a rose — but are old or new varieties king?](8f6201bd-8b57-4881-acc2-51e30618ad04.md) · *ft*
+- [Donald Trump cancels trip to push budget bill through Senate](6051dfe5-566d-41ce-a2b0-37fb441af839.md) · *ft*
 - [Waller back](956d7282-66ee-4c34-9ab5-92a92ca6596d.md) · *ft*
 - [Carmaker Lotus plans to end production in the UK](dc5948e6-6645-405b-a556-df06b1ad26be.md) · *ft*
 - [Directors’ Deals: Jadestone top-up from top shareholder](87c5805a-f092-4b70-b4b8-0714559cdb00.md) · *markets*

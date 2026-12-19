@@ -1,12 +1,14 @@
 # 2025-09-06
 
-41 articles · [September 2025](../README.md)
+55 articles · [September 2025](../README.md)
 
+- [Trump and China reshape ‘east meets west’ role for Hong Kong university](26c6c672-dd46-4e38-946a-5b2d3c22d3a2.md) · *ft*
 - [Rural Poland’s Catholic fervour enshrined in giant monument to Mary](7bd11ccd-6725-4bcb-997e-68fbe0c1ddd3.md) · *ft*
 - [How do you turn a 1970s ‘Bond-style’ Mallorcan lair into a family home?](7dda414c-3d14-4755-80b0-243ec7668dbc.md) · *ft*
 - [Artist Chris Wolston’s guide to Medellín](25994edb-b8ef-43d3-b56b-31b213453886.md) · *ft*
 - [The enduring appeal of Jane Austen, 250 years after her birth](8c5c6859-653d-4679-a2bd-b23477d3ba17.md) · *ft*
 - [Don’t believe in ghosts? These artists might make you think again](669e269b-75be-4b64-a2c1-df4772d51184.md) · *ft*
+- [Gap’s comeback: can the man who saved Barbie revive the faded fashion brand?](2359a582-cbbf-4bbc-8fe2-df7f59b4373a.md) · *ft*
 - [How rising bond yields are boosting annuity buyers](b9768aff-b6b6-45a7-8ec7-017684a4f14a.md) · *markets*
 - [What’s on at LDF 2025](045e4d0a-205b-4bcf-a226-032a6ebcd5f7.md) · *ft*
 - [The reshaping of Salvino Marsura, Italy’s alchemist of wrought iron](fc81e2ee-9c5d-4691-8d45-f4950dc1605f.md) · *ft*
@@ -19,24 +21,36 @@
 - [Alison Balsom on hanging up the trumpet: ‘I feel less need to prove myself to the world’](8e1c5450-77f2-432d-a67e-e7ea6bd18c72.md) · *ft*
 - [Why can’t I quit Pret A Manger?](4b760e8e-a29d-4ccd-8463-08065f709cd5.md) · *ft*
 - [Sins against food — Jay Rayner reviews Mr Porter, Mayfair](cf3d4ffe-bd05-4060-9f4d-9e011d251df8.md) · *ft*
+- [The library of things](0b56046e-7a4b-4919-8e9e-fc74d00b1daa.md) · *ft*
 - [How Tokyo became an unexpected haven for China’s middle class](ab9b38a7-7c7f-4177-808a-45b4d2b2aceb.md) · *ft*
 - [Jonas Kaufmann’s Schwanengesang — a dramatic but imperfect take on Schubert’s last songs](75c4f8c0-8e2f-45ab-8058-3b900212d81a.md) · *ft*
+- [Design special: London 2025](5f35cab1-6b0e-4bc3-abdd-5cc54e881fde.md) · *ft*
 - [Centre for Political Beauty: the artists pranking Germany’s far right](0db02321-7442-4588-b516-092c21039e96.md) · *ft*
+- [London’s furniture designers are making it their way](887039a8-61e9-4686-94ac-ccf37c25835a.md) · *ft*
 - [Reform UK think-tank plans Trump-style constitutional changes](22602040-6e49-49db-8625-9858457aea40.md) · *ft*
 - [Vogue, the court of Condé Nast and the future of the glossy magazine](d4d53f6f-211d-4759-8e58-5c017b19a705.md) · *ft*
+- [Gwenifer Raymond plucks from the occult in Last Night I Heard the Dog Star Bark — album review](7235fb6f-a01d-4028-8ad3-b3a3500f248c.md) · *ft*
 - [Art can change how we understand the world](176643ca-91e5-4742-b80a-34f1c1853043.md) · *ft*
 - [Lea Ypi: How to think about surveillance](9e7372b7-002e-41db-823c-7a70ab8d888d.md) · *ft*
 - [How to make a town](f53bcb6c-f954-4a38-8014-454259616ad7.md) · *ft*
 - [ID cards are an idea whose time has finally come](d97e6df5-7fc7-4b2d-9283-95e8dbe070d8.md) · *ft*
 - [Lenders lift mortgage rates as worries mount over public finances](1b9b2c98-f0c7-456a-ad4f-e9bd46cc53e9.md) · *ft*
+- [Polycrisis — is this the sequel?](8b418b0d-32b9-4229-93ed-0334a45ffd8d.md) · *ft*
 - [The rise and rise of Reform](bced0542-d5a0-4c43-a0e8-1efaa2e61696.md) · *ft*
 - [Deutsche Bank in talks to become Revolut’s Canary Wharf neighbour](633388ef-aacb-4c01-86f8-a2677921add9.md) · *ft*
+- [The audacity of mope](dda09527-a786-4fba-936d-51ede1e9fb6a.md) · *ft*
+- [Food for thought on my fat jab experience](b14fbfc1-7627-4bc9-9f33-ccb227670ce5.md) · *ft*
 - [Transcript: Can we keep trusting US economic data?](aba7a8f0-65de-465c-a8b8-0c1a43efddf6.md) · *ft*
+- [The bond doom-mongers have got at least one thing right](4edbbd55-a5da-4b7c-9158-0fa397501513.md) · *markets*
 - [F1 races to riches as McLaren’s value tops £3bn](437b8cac-7e0f-4943-8c53-126418af0bb9.md) · *ft*
+- [Donald Trump’s economy falters as US jobs growth grinds to a halt](f98caaf8-545b-41cb-abdf-d9ea674799fc.md) · *ft*
 - [Permira seeks $4bn for sale of contract drugmaker Cambrex](9395570c-da42-4b89-84fb-7a28a76b247c.md) · *markets*
+- [Canada’s youth face bleak employment market as economy slows](f7e7da23-cb73-4a93-8708-49392802d005.md) · *ft*
+- [The Palestinian journalists risking death to report on Israel’s offensive](2cf544e6-8661-4301-8247-7a5111aa2392.md) · *ft*
 - [France’s curse and Bayrou’s political suicide](e8c48c32-ae34-4a12-92a6-63b6596a16a1.md) · *ft*
 - [HTSI editor’s letter: Adwoa Aboah, the benefits of stress and a tribute to Armani](4ed0df18-0527-4d5e-8300-f8ade38efca3.md) · *ft*
 - [US housing agency rehires sacked staff ahead of Fannie and Freddie IPO](af4e199a-3c6f-4197-ae18-f1063abbcad5.md) · *ft*
+- [China launches corruption probe into former securities regulator chair](90fa8b97-ae22-4fc4-9545-4775e3419510.md) · *ft*
 - [Yvette Cooper: the Labour stalwart tasked with boosting Britain’s global standing](88c42468-c414-486a-95a1-57ce14ce49f9.md) · *ft*
 - [Jubilant Reform supporters make hay at Birmingham conference](2cdd8293-ab70-42ed-8b4b-475b7442453a.md) · *ft*
 - [UK should stop investing in carbon capture for power, government adviser says](559531ef-110b-4aa6-b1cb-87d98cbf618e.md) · *markets*

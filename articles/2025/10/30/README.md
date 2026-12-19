@@ -1,34 +1,99 @@
 # 2025-10-30
 
-30 articles · [October 2025](../README.md)
+95 articles · [October 2025](../README.md)
 
 - [Can smart glasses ever earn our trust?](419da63c-97de-4e74-a6b4-59892c31e27c.md) · *technology*
+- [Letter: Safe, reliable and supercar quick, but are EVs loveable?](06c228d9-86c9-481d-bb65-f0eee8796e2d.md) · *ft*
+- [Letter: Apple ruling vindicates UK class action regime](62da3ba5-ffd3-4ed3-8e62-c69df365f5a5.md) · *ft*
+- [Letter: Two reasons why Trump’s Gaza peace deal is doomed](15cc1609-fa31-47df-b1cc-9a59bf1e91b6.md) · *ft*
+- [Letter: Advent of AI puts a premium on human-created content](18e84fc0-a1dd-4d14-bb1e-bece1e7eb965.md) · *ft*
+- [Donald Trump says South Korea can build nuclear-powered submarines in US](a6ee6741-5a66-41b1-80b6-5e01e4a823a5.md) · *ft*
 - [Big Tech tests investors’ patience with $80bn AI investment spree](86bb929f-e0ec-4e50-b429-e9259c3834e2.md) · *technology*
+- [Donald Trump orders immediate resumption of nuclear weapons testing](6e4fb93f-38e5-4d31-85f0-60628c282048.md) · *ft*
 - [RIP QT](c000d4be-9473-4973-be3d-dd5ada870af2.md) · *technology*
+- [Are Trump’s tariffs legal? With Jennifer Hillman](462f5875-1aa5-496b-93f9-4f02d421d543.md) · *ft*
+- [Ghost-hunting, Tokyo style](73bd6dbc-784e-4ec1-8cb4-65b6135a3c57.md) · *ft*
+- [Iran’s president calls for new capital to replace Tehran](74854fde-908a-44da-a21c-81c840432414.md) · *ft*
+- [New homes: even if you build them, there’s no one to buy them](90802404-9313-45b9-bb57-683f7132fbd4.md) · *ft*
+- [Caroline Smiley and Sarah Corbett-Winder: ‘We’re bananas for the Cotswolds look’](40c6bb78-a0cf-4a69-927c-f5f5a98c9b14.md) · *ft*
 - [Canal+ takes on Netflix in Africa with $3bn bet on satellite TV](a23bceaa-38a2-4500-9671-2fe49ea95936.md) · *technology*
+- [Should I wear an earring (again) at 54?](71b80187-a51d-4763-986f-4d33a4adac76.md) · *ft*
+- [Virgin Media O2 in talks for £2bn takeover of broadband rival](f1e46532-5f3b-4bc4-9435-334437bcf9f2.md) · *ft*
+- [EU states to help each other move tanks across continent in case of war](ac507421-e5d9-40cc-8b98-1d0e335f8ae2.md) · *ft*
 - [New York City pension chief defends ‘optimistic’ tech valuations](81c56dab-aa82-4ad6-9428-1dcdccdbcaf0.md) · *equities*
+- [Lily Allen’s masterstroke? Making gossip her weapon](d318e76f-4bcf-4f1b-8627-7961079c36b5.md) · *ft*
+- [On tariffs, the Supreme Court can’t do what Congress won’t](0e43ef71-47ae-4d1c-9ca9-a4dcaabe6350.md) · *ft*
 - [Quantum technology is coming to the real world](c4d74547-28d5-43f2-8be6-4379a0d52deb.md) · *technology*
 - [Our devices work for Big Tech, not us](c4030657-354a-4000-88d0-3a7bf1c71744.md) · *technology*
 - [Europe’s banks battle the four Ds: deals, dollars, deposits and Donald](c75f79fc-165a-414a-a704-2d41d4d35b0b.md) · *lex*
+- [Transcript: RIP QT](7cb2f05f-d8f3-40da-9880-5e49776109df.md) · *ft*
+- [Antitrust and liability management worlds collide](8f836c70-3342-4762-b4e1-4689d25a4556.md) · *ft*
+- [US versus China: a test of strength](046acf90-4e0c-4191-8350-647739b1f664.md) · *ft*
+- [Transcript: Are Trump’s tariffs legal? With Jennifer Hillman](e78475e1-c536-4cb0-b9fa-2095ebb04e10.md) · *ft*
 - [Capgemini chief calls for EU’s flagship rules on AI to be suspended](1fecadac-cf84-46c8-80b6-8a1ce02d5c2a.md) · *technology*
 - [FTAV’s further reading](8a1d7c02-a5a1-40ca-9cb4-6888048e1bcd.md) · *alphaville*
 - [Jay Powell thinks rates don’t have far to fall](8254a657-4ac8-4717-a0a9-6c6292d02894.md) · *unhedged*
+- [VW warns of €5bn tariff impact after first loss since Covid](aae5d26f-605d-4868-9f77-f442de763653.md) · *ft*
 - [The sweet spots for investors are where AI and ageing trends intersect](420d797a-3be1-479f-aa32-610150e5b7ef.md) · *technology*
 - [China’s auto funding blitz and a US rush for rare earths](7cef0e57-c22a-4a30-aa9f-531e013bf1f4.md) · *technology*
+- [Shell chief Wael Sawan sees M&A opportunities in oil price slump](a24eef10-7d7b-4602-bf4a-f127be4baf0a.md) · *markets*
+- [WPP’s new boss calls performance ‘unacceptable’ after fresh profit warning](6586ccac-eadb-4447-a226-62ed51339910.md) · *ft*
+- [Shawbrook shares jump on London debut](10ff05ff-897b-4e34-9138-404bc54d05d6.md) · *markets*
+- [Russia’s Lukoil to sell international assets to Gunvor after US sanctions](4516f16b-e682-4dc3-8bb7-6efbbc78fc0f.md) · *markets*
 - [What’s the market pricing for US inflation?](560eb4b6-5a91-4629-8f50-649f781595da.md) · *alphaville*
+- [Five more arrested over €88mn Louvre royal jewel heist](aa74f8bd-75f3-40da-9602-da3a782cef22.md) · *ft*
+- [Eurozone economy expands 0.2% in third quarter](8aef121c-cb3b-49f4-9859-8a14d6afd148.md) · *ft*
+- [Société Générale retail arm outshines lacklustre investment banking unit](488c1601-ee91-4c4e-b9d5-8b60309b7e61.md) · *ft*
+- [Transcript: Toxic Legacy — Episode 2, Painted Over](3f69a06c-ea68-4d53-803c-072dc32c5468.md) · *ft*
+- [Weight-loss drugs power Eli Lilly’s earnings](32f0dae4-fc82-47df-9170-530562c341a7.md) · *ft*
+- [EQT weighs bid for €10bn German car marketplace Mobile.de](be0974c8-d98d-4b2b-80e0-73373bb6586d.md) · *markets*
+- [French Socialists will climb down on wealth tax, says François Hollande](2f707088-b17d-4648-bd8e-aba8ebc97a5e.md) · *ft*
 - [The four horsemen of Europe’s tech dependency](11be085a-ee0b-4335-a82f-d176932cee43.md) · *technology*
+- [Crypto funds price war erupts as market opens to UK investors](a9ac8a34-1be5-4bcf-b6db-0fbb2c0ae536.md) · *markets*
+- [How sport unites us](f41ca310-a4d8-4ebd-a03b-10040ad97993.md) · *ft*
+- [Letting agent admits mistake in Reeves rental row](b1edcd6e-7629-4240-b01c-3ad651fd24ee.md) · *ft*
 - [Mark Zuckerberg goes all in on the AI YOLO trade](7ccd3431-b50c-4474-8d79-90464b8b0263.md) · *lex*
+- [Monzo replaces boss with former Google executive](74a1d8a4-98ff-4179-b203-0c89566630b4.md) · *ft*
+- [Doors to adore: from polka dots to Murano glass portholes](ef4bd6b7-0666-4d82-9e87-117e4774317a.md) · *ft*
+- [Boston to house world’s biggest heat pump](914ae402-e621-48bd-b161-c85379a03e0f.md) · *ft*
+- [BYD profit falls 33% as Chinese EV maker doubles down on overseas markets](1f218a59-421e-4932-8b5b-7ff5be7057b1.md) · *ft*
 - [A closer look at the record-smashing ‘Hyperion’ corporate bond sale](d0344253-b0a2-4c6d-8b97-520243678afd.md) · *alphaville*
+- [Bugonia film review — a black comedy of conspiracy theories and cruelty from Yorgos Lanthimos](fac935de-e411-4bca-a879-dffb5f6d6013.md) · *ft*
 - [The AI Shift: are large language models making us less productive?](24802151-1cd9-4a4b-b0b1-aa937a6a6606.md) · *technology*
+- [The Royal Academy’s A Story of South Asian Art celebrates a path-breaking Indian modernist](42dd91da-9bce-49d2-a2e8-aa5232cb1208.md) · *ft*
+- [Liberal leader poised to become next Dutch prime minister](935daea4-e4dc-4aa6-9a35-f2196ec8dcc2.md) · *ft*
+- [Federal Reserve is ‘driving in the fog’ as shutdown clouds outlook, Powell says](c7b1424a-d9d9-4a2f-ad64-b88ece0c2f9f.md) · *ft*
+- [I Love LA TV review — Rachel Sennott creates and stars in oddly humane satire of Gen-Z influencers](ea3320be-2f6e-4b3b-8afc-f92f045a0f12.md) · *ft*
+- [Salman Rushdie’s ‘The Eleventh Hour’ — mischievous, wise tales with the sense of an ending](3919b76f-a9cb-4371-9996-d756b9cd207d.md) · *ft*
+- [ECB holds interest rates at 2%](889f7398-49b0-42ad-a289-cf6104efcb98.md) · *ft*
+- [ECB holds rates as expected](4f46c2ff-0c75-43db-9c66-c83e5175ac93.md) · *ft*
 - [Monzo still thinks it’s a tech company](4a0de1c8-8c39-4d1b-9a89-bf4e201a1418.md) · *lex*
 - [It’s time to build the intention economy online](614475fe-6b65-4f00-bf0c-16fa6e7e74aa.md) · *technology*
+- [Now is the time for Argentina to float the peso](72e1bc99-e0df-4e2a-943c-d4992d2530ae.md) · *markets*
+- [Javier Milei plots labour and tax overhaul for Argentina after election win](44abf8e6-5c7b-4ad4-b877-92bcdbdeaf6c.md) · *ft*
 - [Shareholders reject $9bn CoreWeave offer for Core Scientific](da774fa0-aaee-435c-835f-f9fde7465b4e.md) · *technology*
+- [FT quiz: the week in news](ceb292b4-2889-4cd0-b557-431caf36816e.md) · *ft*
+- [Israel’s ultraorthodox hold mass protest against military conscription](53f23986-4587-4a3a-a9cc-996fb7681c35.md) · *ft*
 - [Meta readies $25bn bond sale as soaring AI costs trigger stock sell-off](120d2321-8382-4d74-ab48-f9ecb483c2a9.md) · *technology*
 - [The US and Russia can lead the way in banning nuclear-armed drones](813616cc-cfda-452e-b3ff-0e4de999b31a.md) · *technology*
+- [Kontinental ’25 film review — a journey into the absurd from Radu Jude](b3c2a308-a586-45b1-8ab5-c2b17124dc5d.md) · *ft*
+- [Architect Charles Zana talks taste](00a15085-513f-4eb7-bdb3-d7b02b095350.md) · *ft*
+- [Relay film review — Riz Ahmed stars in a sleek story of whistleblowing and surveillance](e392d08b-477b-4ab8-865a-8ca104bb2338.md) · *ft*
+- [Palestine 36 film review — a sweeping epic of imperialism and uprising](b26108ba-c39b-4a27-89b8-0d3ccffb9c26.md) · *ft*
+- [A defence-led growth strategy comes with compromises](c92ea278-4006-4f94-b6b5-8194201882d6.md) · *martin-wolf*
+- [Seamus Heaney: a new glimpse of his life and poetry](d5629c9f-edbe-4ab0-8a9a-9c785cd35c44.md) · *ft*
 - [Delaware attorney-general warns of legal action if OpenAI fails to act in public interest](fcbfe5e1-d1ce-4eb5-88ec-1c384504eee0.md) · *technology*
 - [Novo is no longer suppressing its M&A appetite](64d8533c-234c-476d-a0e3-522d64c66172.md) · *lex*
+- [Top Cinven executives at risk of UK boardroom ban after drug price gouging](79fd9e39-d183-492b-ad79-961d34fe64bc.md) · *markets*
 - [In the AI boom, not all capex is created equal](53958078-be2e-43fc-ba70-13a68b5fddf1.md) · *technology*
+- [A tale of two embassies: UK-China dispute threatens diplomatic cooling](f612cced-a310-4029-9a0b-7a92d79c6899.md) · *ft*
+- [Batteries are crucial technology for the 21st century](874fb936-86de-4fa5-95a1-92afb46e2538.md) · *markets*
 - [A temporary truce in US-China trade tensions](cd2c4029-ee27-4d9f-b291-3dfa0685c08a.md) · *ft-view*
+- [State Street withdraws US money manager from global climate group](4fb50d00-9b64-4dbf-b6d5-07b8deceb582.md) · *markets*
 - [Martin Wolf on the economics of populism](32e00189-95c9-47f3-9356-72ee8d890167.md) · *martin-wolf*
 - [Amazon shares jump 10% as AI powers fastest cloud growth in years](71e29546-661e-4c9f-b401-0428585fbc42.md) · *technology*
 - [Apple predicts holiday boom in iPhone sales](7e4e5c42-6b67-4e92-aaec-4c5714f672f6.md) · *technology*
+- [Federal Reserve plans to reduce banking supervision staff](279a535b-aa3d-4974-8466-f6b7402fdd12.md) · *markets*
+- [China emerges as US ‘peer rival’ at Xi Jinping-Donald Trump summit](b505bd49-66bf-4848-9f6d-642c83a1c9b5.md) · *ft*
+- [FirstFT: Apple predicts holiday boom thanks to iPhone](5efac7e3-ff57-44d9-b00a-ef30d619ae16.md) · *gillian-tett*
+- [FT Crossword: Number 18,201](8f2ee3f0-dfeb-4a0f-830c-3e199c34b227.md) · *ft*

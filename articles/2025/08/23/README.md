@@ -1,6 +1,6 @@
 # 2025-08-23
 
-31 articles · [August 2025](../README.md)
+43 articles · [August 2025](../README.md)
 
 - [We Want the Funk TV review — how the groove fuelled a cultural revolution](4d8ac675-d8ae-44fb-baeb-a75e08759f7b.md) · *ft*
 - [My summer party – HTSI readers share their celebrations](10a86836-c4e1-443c-b587-cfa0716209b1.md) · *ft*
@@ -8,15 +8,25 @@
 - [The terrifying truth about your dreams](b6562210-7f57-47a0-9c62-7bb005d94f12.md) · *ft*
 - [Purcell: Dido and Aeneas album review — Joyce DiDonato sings with blazing fury](a9178567-4d71-4b73-aa96-883ed92a4b34.md) · *ft*
 - [Emma Thompson: ‘I am in my body cinema era’](3b3b9e60-cffc-4603-ab58-eebf56714dfe.md) · *ft*
+- [Antony Gormley: ‘AI is the threat of theft on a massive scale’](8beba8d9-bf15-4cca-8d85-bb93fef7544e.md) · *ft*
 - [Jacobean glory — reappraising the life of King James VI and I](2c1210c4-37ad-4bc8-a427-f30ab987b04d.md) · *ft*
+- [My day trip to medieval England](f4daeed4-a3a4-46ee-8e93-57331d56d732.md) · *ft*
 - [Lunch with a rock star, cooked by a star chef — Jay Rayner visits Pip in Manchester](19784696-ce28-41a3-ab53-15282a2dbe91.md) · *ft*
 - [‘Pulpit Blues’, a new story by Vinson Cunningham — inspired by the art of Lorna Simpson](f6d69213-4c18-41c5-937f-d5f6b6baabf2.md) · *ft*
 - [Four photographers rewrite the past — and imagine the future](9d316219-bfc1-4e7f-845e-15c39a394491.md) · *ft*
 - [Laufey: A Matter of Time album review — old-school vibes from an Icelandic Gen Z star](6c4e8902-1394-4057-aa13-5c31491f6f6b.md) · *ft*
+- [Gaming enters its period drama era — but does historical accuracy matter?](9c903a7d-c1e0-4916-adc3-e6df60037e30.md) · *ft*
+- [How pubs won Gen Z over](cdf2b8e8-c613-4c37-90e1-3b0cd83e9959.md) · *ft*
+- [‘The Elder’ by Yomi Ṣode, an essay about family and storytelling](984e2ffa-51c7-4bda-adcd-0fcc5481adf8.md) · *ft*
 - [The Football Game: how financial rules changed the Premier League](c4e6e640-8220-46b1-8b08-9f16930ad18c.md) · *markets*
+- [Peter Gabriel: Live At Womad 1982 album review — a thrilling turning point](2e550626-55c8-4d73-8226-487812109b10.md) · *ft*
 - [‘Look away’, a new story by Rebecca Watson](4b650fb2-6893-4433-a10a-7dd862bf0491.md) · *ft*
 - [Wolf Alice tame their feral sound on The Clearing — album review](7cf48b0a-b5b8-44e3-adaf-7c1682c15a03.md) · *ft*
 - [‘After the Party’, a new story by Sara Baume — inspired by the art of Aristeo Jiménez](761a56eb-eaa2-45fc-ae5c-6751c52f8f92.md) · *ft*
+- [Private again: Soho House retreats from public markets after rapid growth](6dc11675-5df7-4837-8431-9ae3b5bc7063.md) · *ft*
+- [How the tax creep crept up on middle England](8b2065d1-586c-4407-83c1-4c193dbe12ba.md) · *ft*
+- [UK lenders pull back from green mortgage market](6d300820-eb14-491b-9c4f-da003eea0962.md) · *ft*
+- [How many grammes of protein do you need anyway?](9f6d0b59-61e3-49c3-9371-c6235cd2d86f.md) · *ft*
 - [The myths that made Putin’s war](97312cf6-127d-411e-9690-a22e4396e2d0.md) · *ft*
 - [Fictions: a photography special](20fe222d-711b-4442-bb03-e69fef842d33.md) · *ft*
 - [Is it time to sell your AI stocks?](0640de37-afff-4efd-bd9f-2a9838d39bbf.md) · *equities*
@@ -27,6 +37,8 @@
 - [Notting Hill Carnival food sellers grapple with rising costs](189f022f-6b25-4349-9d21-0419b458f86d.md) · *ft*
 - [‘Radical’ property tax would hit older and wealthier people, experts warn](d050e2d9-d66a-4cf3-b692-0bc7c637f46a.md) · *ft*
 - [Transcript: How to rebuild global trade](a1a6beb2-ca0c-46a1-baec-2ce3c3d4d670.md) · *ft*
+- [Wrexham’s Hollywood engine powers Premier League-sized revenues](4f5c722e-8027-4c47-9f47-a40cc875e55d.md) · *ft*
+- [Ørsted hit by US stop-work order on Rhode Island wind farm](27bce438-9008-4c46-979a-26217e75a6a6.md) · *ft*
 - [BCG roiled by internal backlash over Gaza aid work](89399790-b349-4112-ad2c-d6b27442889f.md) · *ft*
 - [Europe at Trump’s table](a59b2ce5-71cd-4d64-a134-5a2e8114f51a.md) · *ft*
 - [Investors look to S&P’s ‘forgotten 493’ stocks as megacap tech wobbles](9312c8f0-f7ab-4961-b008-5a7885edce7d.md) · *equities*

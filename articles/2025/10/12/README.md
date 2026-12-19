@@ -1,33 +1,52 @@
 # 2025-10-12
 
-29 articles · [October 2025](../README.md)
+48 articles · [October 2025](../README.md)
 
 - [China blames Donald Trump and US for escalating trade war](ce034c1b-97bd-4a79-a4e0-c62cf91aa233.md) · *ft*
 - [Ready for some light entertainment?](b9326abc-787b-41df-bc61-e4dac73a785a.md) · *ft*
+- [Five books to read to understand Istanbul today](67e16404-cba6-4fd8-8b47-da7ecb51619f.md) · *ft*
 - [Chinese stocks race ahead as reforms take hold](69ed9631-1a69-43fd-a455-89fe2b19a30d.md) · *equities*
+- [Would your speech make a professional’s top 10?](24a0d55c-ae73-4b71-9a88-5449a96a1325.md) · *ft*
 - [I Want to See the Bright Lights Tonight — Americana with a dash of Englishness from Richard and Linda Thompson](fd3888b4-bbdb-4ddb-97a8-fba0537f71c7.md) · *ft*
+- [Ivory Coast plans to turbocharge its economy with street-naming campaign](687a9518-0edc-4e2c-bfd6-ceff06bce353.md) · *ft*
+- [‘This is existential’: Donald Trump’s tariffs drive US car sector into turmoil](55d76579-b794-46f6-aa4d-41588d9fd44d.md) · *ft*
+- [Embraer predicts challenge to Boeing and Airbus duopoly](7706f5c2-f839-4428-993c-c6ae52ca7ae7.md) · *ft*
+- [US intel guided Ukraine’s strikes on Russian energy sites](f9f42c10-3a30-4ee1-aff7-3368dd831c8c.md) · *ft*
 - [Bank deregulation set to unlock $2.6tn of Wall Street lending capacity](8c69189c-7594-4612-bf29-0847ed995d98.md) · *markets*
 - [Doge has failed; bring on the anti-graft bounty hunters](307a9cbd-f08d-48d4-8ea2-f64153521ab7.md) · *lex*
+- [The fashion for the young: turn to the radical right](61d49fc5-75bc-47ab-8014-dcc44ae9f18d.md) · *ft*
 - [Elon Musk’s xAI joins race to build ‘world models’ to power video games](ac566346-53dd-4490-8d4c-5269906c64ee.md) · *technology*
 - [Technological sovereignty with American characteristics](caf2f510-e311-4fe1-a450-36dd1f244c46.md) · *technology*
+- [Trump’s Gaza plan hinges on security force yet to take shape](542b6c82-9499-4b0e-b7cb-ee2aee6fef44.md) · *ft*
 - [Pentagon steps up stockpiling of critical minerals with $1bn buying spree](cd5244eb-a8e9-42bc-8939-71ba0fefa057.md) · *markets*
 - [Pakistan says 23 soldiers killed in border clashes with Afghanistan](b4444ac4-9c9e-4928-a971-ca46e94cf9d7.md) · *ft*
+- [Donald Trump travels to Israel as country anxiously awaits hostage releases](fad4e893-fa59-4862-b904-82c0da659eb0.md) · *ft*
+- [Will investors be flying blind without September CPI data?](c3e4ff02-538b-4886-8a6c-9806e1410e79.md) · *ft*
+- [On energy, Badenoch betrays long-standing Conservative pragmatism](27435896-8167-4005-8600-583d74ef8e07.md) · *ft*
 - [Why the economy feels so confusing right now](5df25200-8eb7-4640-9511-ae4d10b73f81.md) · *ft*
 - [Boss of company linked to Post Office scandal gets 50% pay rise](f14a9daa-d5ac-4307-b9c7-46d5e92e89fd.md) · *ft*
 - [Hackers targeted JLR months before cyber attack that halted production](49a49961-0dc9-4d19-bb26-7020e07e465c.md) · *technology*
 - [A rare moment of hope in the Middle East](8bdc97d9-d8d5-4651-97a4-08d10850e059.md) · *ft-view*
 - [US will be ‘perplexed’ by UK decision to drop China spy case, says ex-MI6 boss](8bffbe73-4596-4e49-9117-215a5c61003d.md) · *ft*
+- [How an executive MBA helped in the fight against cancer](0fc15902-7d3b-4101-aa61-5ad814d37c6e.md) · *ft*
 - [The executive MBA and the art of musical management](918d3fd2-2cf4-4c07-bf20-589b9b16b885.md) · *ft*
+- [FT 2025 Executive MBA Ranking shows rise in graduate earnings](825c31f0-90e6-4e84-a7c5-25a6d1c33d06.md) · *ft*
 - [The executive MBA work-life-study balancing act](25b0cc0f-7a8e-4e88-aeaa-7c392bd88599.md) · *ft*
 - [Business school case study: banking on the unbanked](8a6ce5e6-f567-47e6-885f-1725e0f2f937.md) · *technology*
+- [Global economy defies Trump’s trade war but ‘cracks in the foundation’ emerge](6c8486ae-e5eb-4343-a723-57416cf772af.md) · *ft*
 - [Hostage releases and upbeat US bank earnings herald a better few days](7955f1a5-3da9-4edb-a3bf-8f912fd36efa.md) · *gillian-tett*
+- [Reeves looks at bigger tax rises and spending cuts to build up UK fiscal buffer](c0fc5f79-9cf7-4999-91de-b303ef07cf4c.md) · *ft*
 - [UK security services step up work with business to fight cyber threats](6e54967b-48ce-4788-99c7-36b5801e7dfe.md) · *technology*
 - [Wall Street investment banking revenues poised to top $9bn](a8824829-da4b-4401-8cbf-6b3bc6b5802c.md) · *equities*
 - [Schools politics class: Tories need a leader who can say sorry](6f32c4ef-70ad-401a-aefd-eba397c6b011.md) · *ft*
 - [French PM Sébastien Lecornu names cabinet as he seeks to finalise a budget](b7eddc06-2313-4c25-9f3f-390b0e4539c7.md) · *ft*
+- [Diane Keaton, actress, 1946-2025](52dedd82-594c-4366-8b1f-9d85c4069f49.md) · *ft*
+- [FirstFT: Hamas releases remaining living and dead hostages](9bbee148-801f-4a95-99ae-e47a7b925e08.md) · *ft*
 - [Business school professors’ picks](4af1fde9-c5f4-47a7-bdfd-eee0875f31a1.md) · *ft*
 - [Dutch government takes control of Chinese-owned chipmaker Nexperia](605e5456-9437-47ff-be6a-edc5c82810f2.md) · *technology*
 - [US High School Economics class: Why carmakers are falling back in love with petrol](30621ee5-1f48-4ec7-85bc-f9a9705bab5c.md) · *ft*
 - [US High School Economics class: UK pledges to defend steel industry after EU says it will raise tariffs to 50%](4290cdcd-1c18-44d2-bdf5-ac5e28138589.md) · *ft*
+- [Reeves must fix the tax system to raise tens of billions of pounds, says think-tank](37635864-3518-43ae-a90c-bd8c2d550d1c.md) · *ft*
 - [School IB geography class: Can vertical farming overcome its growing pains?](f8811910-5254-45f9-9dec-df7649c258de.md) · *ft*
 - [School IB computer science class: Elon Musk’s xAI joins race to build ‘world models’ to power video games](b48b6777-1e39-4970-a8af-698f08b89d3c.md) · *ft*
+- [School IB economics: Gold price tops $4,000 for first time](6c3dd49d-f51f-4b6e-8fad-112cfc08269f.md) · *ft*

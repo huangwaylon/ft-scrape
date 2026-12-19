@@ -1,29 +1,70 @@
 # 2025-12-17
 
-26 articles · [December 2025](../README.md)
+67 articles · [December 2025](../README.md)
 
+- [UK driving tests agency will not hit key waiting time target until 2027](8d61ac81-2264-4cf2-898d-7b5c9a52d084.md) · *ft*
+- [UK backs £150mn package for Ineos’s Grangemouth chemical plant](57292676-de85-400d-8428-783408f59d5e.md) · *markets*
+- [Letter: Brussels is creating a green spaghetti bowl of regulation](076945ae-e7cb-4336-b0c5-a0fb33432a6e.md) · *ft*
+- [Letter: The EU’s trailblazing investment funds regime](0911a03f-bdff-48d9-b3e8-f265bb89cadb.md) · *ft*
 - [Waymo in talks to raise funds at $100bn valuation](1cbb934a-f8c8-45a0-a300-efbd4ed8aaca.md) · *technology*
+- [High-profile figures pictured in newly released Epstein photos](a49ab357-e72a-4c07-9cd3-80856b171e46.md) · *ft*
+- [India’s central bank governor signals rates to stay low for ‘long period’](55cd3608-7f2a-485a-be17-37735947d619.md) · *ft*
+- [JD Vance touts Donald Trump’s economy to shift message on cost of living](a03d9bb4-16c3-4343-a667-5ef5dbdc6b64.md) · *ft*
 - [Amazon in talks to invest more than $10bn in OpenAI](4217107e-2c98-4b78-9961-67d75237fac4.md) · *technology*
 - [The Wolf-Krugman Exchange: Power, plutocracy and political economy](203870f7-7d68-4173-a62a-49149da8375a.md) · *martin-wolf*
 - [JPMorgan swaps cash for Treasuries](68cfb67f-d3a4-4e7d-bd55-9ee9d42c110d.md) · *equities*
 - [Fei-Fei Li of World Labs: AI is incomplete without spatial intelligence](d8fec7b5-f64a-4c5b-8439-6b8fe557be95.md) · *technology*
+- [Toilets for all — the architects transforming London’s public loos](73092e70-9c9c-43cc-bb85-f8fe0e152dfd.md) · *ft*
+- [The American company seeking to counter China in Africa](4f344f2d-11a1-4acd-bfce-98028a43aa3f.md) · *ft*
+- [JPMorgan pulls $350bn from Federal Reserve to buy up Treasuries](15b52695-3b3f-4e98-b321-47680dee6c4a.md) · *markets*
+- [The hot hotel openings of 2026](a111cc36-dd6b-4d73-acd1-40ae3f12738d.md) · *ft*
+- [Artist Marie Hugo’s Camargue home is filled with the most celebrated of ghosts](70fcbae4-aa58-4246-8a7c-4cc1f4b49fb3.md) · *ft*
 - [Inside Mark Zuckerberg’s turbulent bet on AI](cd3c6867-2f73-417d-a299-fb91a57bfe08.md) · *technology*
+- [Our best Christmas recipes from this holiday season and years past](6051a40a-aea3-466b-8c7b-6033faf93506.md) · *ft*
+- [Recipe: Anna Tobias’s ginger cake](3b802e70-0b0d-494f-ada7-8a21d6a3778c.md) · *ft*
+- [Taylor Swift: The End of an Era TV review — is the pop goddess a good employer?](13a18227-f91c-44ac-bbc9-2d696d35f8b1.md) · *ft*
+- [Japan bids farewell to pandas as row with China deepens](87be797e-da8a-4241-b077-595a029efba2.md) · *ft*
+- [How can I ensure my ex-wife brings my children home?](a6b0469a-9ba5-4439-8321-97e3966d1e7d.md) · *ft*
 - [What happens if AI data centres slip the ‘surly bonds of earth’?](cc07f853-4f1d-4e69-8bfb-9220175656ab.md) · *technology*
+- [Germany approves €50bn in military purchases](30fbb68d-aaaf-405a-b50d-a275d10ce59a.md) · *ft*
+- [UK will complete review of EV sales targets ‘as quickly as we can’ says minister](ba33a0d1-4fa6-4a20-9cd7-fb805575f279.md) · *ft*
+- [When giving to charity engage your brain, as well as your heart](6a7d9102-8770-4fb1-a003-24718de0a164.md) · *ft*
 - [German fintech hits €12.5bn valuation in deal backed by Peter Thiel](f5f3bfeb-79cc-4eff-8999-1cecd6360003.md) · *technology*
 - [The worried investor’s guide to 2026](494676c5-d499-455e-b38a-a5fe02ba0ac8.md) · *equities*
+- [Defence spending plan delayed over Starmer concerns](6e968ca4-51ad-4888-b198-82994953e8f8.md) · *ft*
 - [Meta adopts new age-check system to meet global child safety laws](8164c36c-f224-4006-bc1f-561952c119b6.md) · *technology*
+- [‘World’s refrigerator’ runs hot and Arctic melt turns rivers orange](76031069-24cd-4f04-ba6e-e32d296236de.md) · *ft*
+- [The Shell-BP deal that wasn’t](9ab09337-7292-4877-9f10-78f4f6368aba.md) · *markets*
+- [Transcript: JPMorgan swaps cash for Treasuries](4dc7ec0a-4054-4c71-ab2f-6815723b456e.md) · *ft*
 - [Leaders brace for ‘three-shirt’ summit to push through Ukraine loan](507e9139-1ad9-4dc0-ba69-6ded3b64eacc.md) · *equities*
 - [FT journalists pick their favourite non-FT articles of the year](72d0c559-3d04-44b9-8acc-86d858aab4c6.md) · *alphaville*
 - [The economy is fine and everyone hates it](ab37dde9-f42e-42d7-b6bd-ac7596eb3663.md) · *unhedged*
+- [UK inflation falls more than expected to 3.2% in November](8df2d884-f6c7-4f72-89fb-8906292ba08a.md) · *ft*
 - [FTAV’s (conventional) further reading](8df7f199-4543-43bb-93a6-a9ace7650977.md) · *alphaville*
+- [Bondi Beach massacre renews fears of Isis-inspired attacks](a2cfa8de-ab68-410a-a455-3e947b7bfe10.md) · *ft*
+- [Interest rates explain UK’s high turnover of prime ministers](704c29e3-fdd8-4784-9ec9-6aea6f7f5d1d.md) · *ft*
+- [My 10 favourite bars, by Alice Lascelles](eac32a9c-1f37-47cc-bcfd-afbcd59a92f8.md) · *ft*
+- [Leftwinger wins race to lead Britain’s largest trade union](26024a16-a6ab-4e9a-b0db-3dd63524471a.md) · *ft*
+- [South Africa arrests Kenyans working at US-run Afrikaner ‘refugee’ centre](82df2c26-600a-42c2-9a95-bc030542abe0.md) · *ft*
+- [Keir Starmer moves to transfer £2.5bn from Roman Abramovich’s Chelsea FC sale to Ukraine](660d540c-8e6b-45c6-8f75-dce22a75670a.md) · *ft*
 - [Oracle’s $10bn Michigan data centre in limbo after Blue Owl funding talks stall](84c147a4-aabb-4243-8298-11fabf1022a3.md) · *technology*
+- [When business and democracy don’t mix](36c23306-6ad4-4d06-bd4f-e5c2e3e51491.md) · *ft*
 - [Monzo board should stand firm on its chief executive switch](821fcc29-1345-4634-8d9c-bafc7dd36a3e.md) · *lex*
+- [The AfD’s love-in with Maga](44d2bc4c-f045-469c-bc4b-48642cf506d0.md) · *ft*
 - [UK to shift more research funding into AI and video games](cbb102c9-dd94-479b-9c2d-bbeea2183666.md) · *technology*
+- [UK should relax salary requirements for skilled worker visas, advisers say](762d39c6-d374-491c-a787-8431a2d2bbeb.md) · *ft*
+- [Fed governor Christopher Waller says rates could be cut by as much as a full point](b0495ea7-a6ee-470d-b9ef-e49c2006d058.md) · *ft*
+- [BHP hit with £189mn legal costs demand after ruling on dam collapse](d593bb36-3104-4e7f-b7c1-8362cdabde7b.md) · *ft*
 - [Open source could pop the AI bubble — and soon](353adf48-a5d6-4ea0-b5d7-9a94b141213a.md) · *technology*
 - [US tech stocks slide as Oracle data centre setback reignites AI concerns](ce60f74f-ccc8-4bde-bbec-842041ecf8e7.md) · *equities*
+- [Cinven CEO and CFO step down amid risk of ban over price gouging](0968e55f-2701-4c7b-a3ca-70a024368895.md) · *markets*
+- [Slowing inflation fuels concerns over a cooling UK economy](b45f3009-a12c-4a6f-8b26-727202618917.md) · *ft*
 - [How Costa Coffee went from hot property to tepid brew](52c41751-f7c2-426f-9667-7356d163c00b.md) · *lex*
+- [US defence act passes in rebuke to Trump administration’s stance on Europe](9bbfd46c-8fb7-4f31-9014-f88b2a00831f.md) · *ft*
+- [Six wealthy areas in London and south-east given green light for sharp council tax rises](c28efa52-9b12-44dd-9a63-0eea85c8fdca.md) · *ft*
 - [Jimmy Lai’s conviction is ominous for Hong Kong](fa7ade7b-eac5-46f6-a4c6-01fec73ca9a2.md) · *ft-view*
 - [Elon Musk makes an unhelpful cameo in Warner Bros buyout](c8005769-85e7-4f5c-ac86-e8954c834491.md) · *lex*
+- [Lula threatens to walk away from EU-Mercosur trade deal](f1476035-4ffb-4a30-90a2-058b44553095.md) · *ft*
 - [CEO of Roomba maker iRobot says previous management was ‘in denial’](786d8989-99bf-4761-88a5-89cf94861d1e.md) · *technology*
 - [Who matters in the battle for Warner Bros?](38d6b9ed-994a-4d0c-98ed-7535a918994e.md) · *technology*
 - [Amazon overhauls AI team as chief declares an ‘inflection point’](f3092c2d-f428-4ff4-bdbd-9a27b12bcae2.md) · *technology*

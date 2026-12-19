@@ -1,6 +1,6 @@
 # 2025-08-11
 
-96 articles · [August 2025](../README.md)
+98 articles · [August 2025](../README.md)
 
 - [South Korea’s Upstage enters global AI race](549a34f1-5eb5-43bd-8400-2171e6e32022.md) · *technology*
 - [Letter: Blast of ambulance sirens irks more than music critics](21f376f2-ed4b-4c81-aad0-03ddb852e42a.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Before the creation of the NHS, it wasn’t all bad](b174ff32-3696-4f43-ad8c-ffbfe870eec3.md) · *ft*
 - [Letter: Time politicians forswore new uncovenanted benefits](a5c37f7f-03c3-4d06-9fb4-be3d7080c658.md) · *ft*
 - [Letter: Here’s a proposal for the UK Treasury to consider](8d7e7df7-5374-47d1-9377-d7bbf0b42203.md) · *ft*
+- [Letter: Starmer awards agency to Israel, but not to Palestine](abadb02d-c15c-442c-90b5-0dbe128f564e.md) · *ft*
 - [Letter: Demerging can re-energise London Stock Exchange](650e8153-0fd7-40ca-8de5-2699be1bf823.md) · *ft*
 - [Letter: Global effort is needed to close the digital divide](6dd33bfa-aa93-41ef-aa8b-f9c96a2b30a9.md) · *ft*
 - [Letter: AI can’t own the thoughts that make us human](44effbea-42cd-41ab-9279-13a3288b3fd7.md) · *ft*
@@ -82,6 +83,7 @@
 - [Every Brilliant Thing review — Lenny Henry’s improv skills cannot redeem a thin show](7d678b93-95e5-4974-85ea-ede76c94e149.md) · *ft*
 - [The mysteries of love and fiction — Seduction Theory by Emily Adrian](53eaf35f-9ea8-4ef9-9cb2-acc715771455.md) · *ft*
 - [Trump-backed World Liberty Financial sets up $1.5bn ‘crypto treasury’](68fe0d3f-1430-48a9-ad47-05cc707d73e9.md) · *markets*
+- [Rossini’s Zelmira in a former basketball arena is a masterstroke — review](73e3cdf1-5d32-4981-85e6-d4dad73edfc2.md) · *ft*
 - [Donald Trump opens door to Nvidia selling advanced AI chips to China for a fee](0dbd7fee-66b0-4e08-916f-debfbb580f8c.md) · *technology*
 - [JD Vance’s Cotswolds getaway disturbs rural idyll](fa30b3ae-51d8-4734-8ad8-b32301707cff.md) · *ft*
 - [Most Palestine Action protesters unlikely to face prison, officials say](b617a406-23ce-45c1-a305-51667542fb13.md) · *ft*

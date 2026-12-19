@@ -1,25 +1,51 @@
 # 2026-01-06
 
-21 articles · [January 2026](../README.md)
+47 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,260](cc952ff3-82ad-4d4f-8df9-f5f8b417037e.md) · *ft*
+- [Chinese brands boost new car sales back above 2mn in UK](f2dda545-8a2a-4247-8886-ff463ffeecc8.md) · *ft*
+- [Letter: Why AI’s growth impact looks less propitious](72a5d97f-e09f-4d3e-bbe6-2cb1acfae9ac.md) · *ft*
 - [Telegram hit by $500mn Russian bond freeze](36a37387-cb71-4851-a56f-de2571d520d8.md) · *technology*
+- [Defaults on art-backed loans soar in struggling market](45b266f5-a16e-4656-a7cd-b7a1c08f1fea.md) · *ft*
+- [Has Europe learnt to manage migration?](0bc942f9-8d8f-4ec4-9e48-aebe7e5a4412.md) · *ft*
+- [Heated Rivalry TV review — lusty gay hockey drama is red-blooded, hot-headed fun](bb18af48-49a6-46e8-8bae-e24b83bcbc23.md) · *ft*
+- [Threatening to strip someone of their citizenship is no joke](0e120e8c-e778-44da-93ff-688cf059b5a4.md) · *ft*
+- [Iran protests spread to neglected hinterlands](5743561b-ea2c-4eba-9494-3adda3513774.md) · *ft*
+- [London office shortage forces big companies to stay put](53363bf1-3431-4019-b3f2-302811853236.md) · *ft*
+- [Donald Trump’s Greenland claim leaves Europe struggling for an answer](c1c8abb1-5c09-46b0-a1d3-68341c4e5d98.md) · *ft*
+- [Keir Starmer may want closer ties with EU — but will Brussels play ball?](0808d0cb-3104-4767-8d33-aa887d9963ae.md) · *ft*
+- [Railways are a fast track to the soul of India](7f8a30f1-dbe1-438e-9fc4-cc8e74fba6ff.md) · *ft*
+- [Economists favour either Hernández de Cos or Knot as next ECB president](be88bc07-9326-4757-9919-bec4b3058ebb.md) · *ft*
+- [Canyon founder eyes €1bn sales target for troubled bike maker](5b6e419e-cfd6-4950-9a1b-6337839c0cf2.md) · *ft*
+- [The long wait of María Corina Machado](018694dc-7123-4f84-83dd-2d6f4d8de933.md) · *ft*
 - [The problem with AI and ‘empathy’](ef7720f8-a6ff-40f2-9ed8-75617eed3e8d.md) · *technology*
+- [Transcript: The investors eyeing Venezuela’s oil](7aa55b1f-35cc-4c63-b64a-04d53dc6151e.md) · *ft*
 - [The outlook for IPOs in 2026: oversized and over there](d9c1929e-8a2d-4f98-8d3a-38fe789665e5.md) · *alphaville*
 - [FTAV’s further reading](8db03c91-5d2e-427a-860b-b51c83eb4b8a.md) · *alphaville*
 - [2026 predictions, part one](0b59249a-81c2-489d-b424-c15c16a1dd38.md) · *unhedged*
+- [Copper price hits new record amid concerns over supply disruption](e97fec7e-dc8a-4eed-8403-51677fd5da5f.md) · *markets*
+- [The short-term politics of Labour’s war on inflation](89451bc0-62a7-4c5f-9919-70945716a787.md) · *ft*
 - [China’s humanoid robots come out fighting](46d5a159-f6e5-4fd3-a08b-e58dd83ca0b1.md) · *lex*
 - [Who’s who at X, the deepfake porn site formerly known as Twitter](ad94db4c-95a0-4c65-bd8d-3b43e1251091.md) · *alphaville*
+- [Bridge: Be clear in your thinking as to why you have made a lead, and resist base temptations](5a13a03a-8658-4a7d-bd04-5ca0dcfd683d.md) · *ft*
 - [What is vagus nerve stimulation, and do I need to do it?](47eaf3fb-d5ec-499b-9d60-281d2d45206d.md) · *technology*
 - [Ukraine’s military holds lessons for its postwar future](a073a1a2-a276-483e-b50b-32c271ca0ee4.md) · *technology*
+- [Inside Trump’s Venezuelan oil gamble](76d56ef6-fdb2-4e96-b142-d1885fa9c3f8.md) · *markets*
+- [How to be a central banker in 2026](fccb8764-9c10-4fbd-af12-bf11e4272913.md) · *ft*
 - [Apple battery supplier takes on Chinese rivals in smart glasses push](2dd66552-681d-4104-b11f-231f27f5cfac.md) · *technology*
 - [A four-letter word that spells doom for Venezuela’s creditors](8736c258-a7f4-4cb8-8f81-1866648b57aa.md) · *alphaville*
 - [Europe doesn’t need driverless cars](781c88b6-ec6a-4eda-8963-654391aa914c.md) · *technology*
 - [Accenture buys UK AI start-up Faculty in $1bn deal](a6513c46-5780-41d2-93e8-8b7a7a9dc280.md) · *technology*
+- [Investing in America Series: Los Angeles confronts its cost, climate and competitiveness challenges](89c42fbd-d74c-4b1b-8bf6-8a5afa7c332d.md) · *ft*
 - [Fund managers prepare for ‘reckoning’ in US tech sector](48d9c100-0ec6-4edf-9395-eb44879ea5c6.md) · *equities*
 - [Versant’s stock market debut makes dismal viewing for Netflix](ad3f6902-042e-4ed2-8b5c-2441cfab8b9f.md) · *lex*
 - [France and UK commit to deploying troops under proposed Ukraine peace deal](13b7cb47-3ec5-4542-a3c1-74badfb2b2b4.md) · *technology*
+- [US tracking oil tanker off UK coast linked to Venezuela, Russia and Iran](a699169a-983a-4472-ab23-54bceb9dd2bd.md) · *markets*
 - [Investors in US drillers go all in on the ‘Donroe doctrine’](2e2a95ca-61dc-4f79-8c36-f78016937367.md) · *equities*
 - [Iran needs to help itself and change course](0547dbf8-ad67-430a-be76-efc0fcf64168.md) · *ft-view*
+- [Water boss blames working from home for Tunbridge Wells shortages](4dbeeda4-28af-4ffc-896f-384f542fcfc1.md) · *ft*
+- [Imperialism and the markets](d662c317-6cd9-43d8-b040-4e1f1062b58d.md) · *markets*
+- [Transcript: Imperialism and the markets](4f702859-e071-4327-957b-56ce697df24e.md) · *ft*
 - [Nvidia steps up H200 chip production for Chinese market, Huang says](ae4f28a0-39f9-48e6-bdf4-09321b03c236.md) · *technology*
 - [Elon Musk’s xAI raises $20bn in funding round that doubles valuation](f87bde18-ffd4-4e47-a5c8-a3e2099e08f9.md) · *technology*
 - [Amazon accused of listing products from independent shops without permission](724c2910-76f2-45d7-8f2e-0ac5c82a5ad2.md) · *technology*

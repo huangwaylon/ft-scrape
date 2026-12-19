@@ -1,24 +1,30 @@
 # 2025-10-01
 
-89 articles · [October 2025](../README.md)
+116 articles · [October 2025](../README.md)
 
 - [Letter: Hoarding bitcoin could make buying bread tricky](36f9639e-040e-4abb-8c45-5a551d075478.md) · *ft*
+- [Letter: Mistake to play down oil’s role in UK energy security](14c1d181-7edc-466f-811f-9d6c3ad3acee.md) · *ft*
 - [Letter: Here’s a novel version of an employee-owned business](92ebb08f-6694-4b44-9d7f-4f4e427a1e11.md) · *ft*
 - [Letter: The perils of rising early, in Thurber’s view at least](a94866dd-6492-4af2-8f9c-8aaf5770dc43.md) · *ft*
 - [Letter: Why Mexico remains wary of US trade regionalisation](57396225-ce40-457a-86ea-95aec04e8e7c.md) · *ft*
 - [Letter: EU action can no longer be held hostage to unanimity](162b32a8-59fa-4b12-a581-d7e128fb1b25.md) · *ft*
 - [Starmer attacks Farage in Labour party conference speech](3839dbb2-250b-403c-b97e-0989d5c93b78.md) · *ft*
 - [BlackRock’s GIP nears $38bn takeover of utility AES](009d96c8-db70-4eee-ab7f-4bb59bacb86e.md) · *ft*
+- [Letter: When Irish citizens too can enjoy a Brexit dividend](a768dcfb-45b9-4ccb-a5ee-c972dd06e91e.md) · *ft*
 - [Letter: How staff are treated by line managers is key to performance](281d3d71-b8c5-4a62-9c19-faa543863655.md) · *ft*
 - [Transcript: The unsustainable boom in India’s Silicon Valley](c2395dee-c927-4dc3-9f04-3a9ef0c2c1c3.md) · *ft*
 - [Spotify has its leadership on shuffle mode 🔀](40c2fa09-04b9-428b-939f-b95597800666.md) · *ft*
 - [The unsustainable boom in India’s Silicon Valley](54b3762d-7abb-4b9e-8f3b-340b341f3bcc.md) · *ft*
+- [Coming soon: Mission to Mars](7eec067c-21df-4937-9708-73a031bba3cd.md) · *technology*
 - [David Lammy on the fight for democracy](e0f3c460-cc5d-4a6c-9092-5cdc9aa1ba06.md) · *ft*
 - [Why designers abandoned their dreams of changing the world](e6373dc6-e1f4-462a-8d63-1580c876c3c4.md) · *ft*
 - [We need Ukraine as much as it needs us](8d5907de-50f3-43fa-bea0-5d9667641330.md) · *ft*
 - [JLR’s government loan guarantee should come with strings](afe11920-7880-4a63-a2a1-45ffa3044de5.md) · *lex*
 - [Can I stop my ex-wife from delaying our divorce?](dcc2eae8-375f-43b1-a250-1d2b02e7be34.md) · *ft*
 - [How long can Nvidia stay ahead of Chinese competition?](c24a9b6c-1664-4e46-affb-0c0dc16e3c4a.md) · *technology*
+- [Call for entries: Africa’s Fastest Growing Companies 2026](8cd19c95-1b3b-4a4f-8df2-3e99a5e1b201.md) · *markets* (technology)
+- [Super styles that bend the rules](2eeb28f4-2dc1-4b18-8d04-55fed31db603.md) · *ft*
+- [Zürich’s winemakers step into the spotlight](2d195521-a6e9-4e56-b760-5a97300cfb4b.md) · *ft*
 - [Dubai is moving towards Danish-style living — can it work?](f6f38132-4d13-40cf-a990-ee5865875a3e.md) · *ft*
 - [KKR prepares for private credit boom in Japan](5cca35c8-5fb4-4972-89a7-7d70c03411a6.md) · *markets*
 - [Russia’s hybrid war is ‘only the beginning’, warns Danish PM](4c03d08e-4a05-4d98-8d09-2927c74a211a.md) · *technology*
@@ -26,28 +32,39 @@
 - [Greek customs broker caught with €3mn cash in China-linked fraud probe](2210756e-6472-47e2-b3c3-aaebe5d61885.md) · *ft*
 - [AI is not killing jobs, US study finds](c9f905a0-cbfc-4a0a-ac4f-0d68d0fc64aa.md) · *technology*
 - [Is a bad economy good for art?](4e03dec1-2bfd-432c-90b0-b2a0e63b3d9b.md) · *ft*
+- [Black hole stars challenge our idea of the universe](e6b1e978-cd72-499b-a16d-c3971b120649.md) · *ft*
 - [Jellycat toymaker plans £110mn pay for owners](6de169be-8066-4a06-b6a3-0c125e8281b6.md) · *ft*
+- [James Anderson warns Nvidia’s $100bn OpenAI bet echoes dotcom bubble](395dad75-9704-434b-b09c-93505f418b7e.md) · *markets* (technology)
 - [Indonesia’s tycoons line up to buy ‘patriot’ bonds](543c2fb5-b447-4762-bccc-57ffcc54df39.md) · *markets*
 - [AI and Europe’s quest for a $1tn company](8585026e-5609-4417-b540-03b2f85d8652.md) · *technology*
 - [Veteran dealmakers team up for new fund focused on family-owned firms](c8496141-beee-4c17-8a30-ab4d8191c192.md) · *markets*
 - [UK seeks to keep £5bn bitcoin haul after money laundering convictions](9b01336e-fb87-4d7e-be86-69e1acb405c1.md) · *markets*
+- [Europe will lose out to China in e-trucks without EU action, warns industry](cb24c7ae-6613-462f-8872-1af84ba853a3.md) · *ft*
 - [The trillion-dollar deal boom](bdadf0dd-bbea-403e-8a32-266c8fbb5935.md) · *ft*
 - [US government shuts down as lawmakers fail to reach deal](a4c2e813-b2c6-452f-ae25-862cf50510e5.md) · *ft*
+- [Transcript: Spotify has its leadership on shuffle mode 🔀](a5c7c6cf-dc55-4d27-bab1-ffee1fa39c59.md) · *ft*
 - [‘We’re not going to be bullied’: Democrats wage risky shutdown battle](bde53e63-e13a-4dae-9199-9ccccea7104d.md) · *ft*
 - [Denmark’s Frederiksen warns EU ‘running out of time’ to meet Russian threat](c37ffb78-99bd-4fab-8023-39292c2ff332.md) · *martin-wolf*
 - [Does GDP growth minus AI capex equal zero?](603be7d5-13ac-4047-9854-24db5f0f0802.md) · *unhedged*
 - [FTAV’s further reading](8713a22a-bc0a-4284-8490-5f52f10ab09f.md) · *alphaville*
+- [EU simplification drive gets tangled in its own red tape](95a908c8-9f04-406a-b31a-6f3adbed9607.md) · *ft*
+- [Stablecoin surge will preserve US dollar dominance, says Donald Trump Jr](b3fa2647-df40-4ccd-9283-18edc8321870.md) · *markets*
 - [UK house prices rise more than expected in September](16555841-fa54-47f5-9a84-25566c22f5ed.md) · *ft*
 - [Argentine assets hit by new selling amid worries over US bailout](6333a667-bdde-4e74-9dec-37afcb4db89b.md) · *markets*
+- [Keir Starmer says government will ‘look again’ at international migration law](e0dd36ed-c692-4e6e-a663-350eedf83768.md) · *ft*
 - [Joseph Kabila sentenced to death in Democratic Republic of Congo](37251560-f57a-4b11-a2d5-df204dd2f824.md) · *ft*
+- [Taiwan becomes largest importer of Russian naphtha](536c2d90-7dff-486e-a493-6ee2e70bbdb2.md) · *markets*
 - [South Korea raises military spending by most in more than 15 years](dda45f72-e091-41c5-8622-4aff16ee44af.md) · *ft*
 - [Eurozone inflation rises to 2.2% in September](569799f8-ea89-4df5-af5a-c4e6ae2e6023.md) · *ft*
+- [Keir Starmer finally shows conviction — but way forward is still missing](86185559-f832-47b4-b6db-3f9cdbb7ec8f.md) · *ft*
 - [McLaren Racing chief Zak Brown paid £37mn after F1 triumph](b8a11d18-0f69-48b7-9f6c-fa1e62ead427.md) · *ft*
+- [UK’s PPE Medpro win unlikely to guarantee recovery of £122mn, lawyers warn](998e455c-dfa0-40f1-aa77-beacef5aca91.md) · *ft*
 - [The worse the UK economy, the better for employers at Budget time](c0665fd5-1961-407a-9bbc-f56693f3a165.md) · *lex*
 - [Bridge: grand slam bid at crucial stage of Teams match — but was it the correct action?](2cdd39d6-2d83-46c3-becf-3921a9f59deb.md) · *ft*
 - [Recipe: The simple tomato pasta that chefs cross London to taste](f68467c4-2239-42e0-bb3a-268df323f3b6.md) · *ft*
 - [The new stablecoin regime](eb013c4e-ed53-498b-9d75-2b5d9c7ecc65.md) · *markets*
 - [The thirst trap: do you need to take electrolytes?](5cbc1d30-89f5-4811-8f4a-795285a66881.md) · *ft*
+- [Stablecoins could cut reliance on bank lending, BoE governor says](2c422616-bbae-4200-a8c5-98b028e71509.md) · *markets*
 - [€2,000 bonuses and free parties: hotels enter Poland’s fertility fight](7926a53f-acf8-432c-9015-952d859d6a29.md) · *ft*
 - [Touria El Glaoui blazed a trail for African art. There’s still a long way to go](6f847f1c-a381-4957-b852-1648d242844e.md) · *ft*
 - [Sarah Myerscough opens a beacon of hope for the ‘crafted arts’](affd9ce7-885e-41ac-9a4b-f1938591e1ff.md) · *ft*
@@ -55,8 +72,11 @@
 - [Five stars for 11,000 Strings played on 50 pianos in New York — review](82ee2587-1ce3-4141-8007-37246b16d4c5.md) · *ft*
 - [How the Tories might live again](4598782a-3d88-4d39-bad5-ae4258a00c37.md) · *ft*
 - [An AI chart crime compendium](63089151-97bd-43f6-a12e-959a0bb486c1.md) · *alphaville*
+- [David Beckham’s media group pays out more than $80mn in dividends](6ed92e9a-d16b-4dab-921c-1e8e8b5adcbc.md) · *ft*
 - [Owner of Gail’s and PizzaExpress bids for Costa Coffee](058ceb4d-be02-42c6-99e2-a26333908cbd.md) · *markets*
+- [Stephen Fry’s Lady Bracknell is irresistible in The Importance of Being Earnest — review](7a361e38-eac1-414e-a064-f856be54b788.md) · *ft*
 - [US government shutdown unlikely to prompt deeper Fed cuts](f39adc7d-854c-42a1-a6e3-fab62a1be8dc.md) · *ft*
+- [UK makes new attempt to access Apple cloud data](d101fd62-14f9-4f51-beff-ea41e8794265.md) · *technology*
 - [Meta to mine AI interactions to help target advertising](22f7afc3-8ac0-4ca1-9877-fd3f8ddcc986.md) · *technology*
 - [US naval build-up bolsters Venezuelan opposition, leader-in-hiding says](ecba37a2-8977-4bcc-bcf3-118075bd9124.md) · *ft*
 - [Ed Miliband tells Elon Musk to ‘get the hell out of our politics and our country’](ae4f792f-c5be-41dd-a643-2282923bfdb4.md) · *ft*
@@ -70,14 +90,21 @@
 - [Supreme Court blocks Donald Trump from immediately firing Federal Reserve’s Lisa Cook](0430b348-d7da-439c-aa31-f8c0fedec9d3.md) · *ft*
 - [A long-awaited plan for ending the war in Gaza](c849b5ef-842d-4d6f-87b9-d7cc3371b224.md) · *ft-view*
 - [Brussels backs Trump-style tariffs on cheap Chinese steel](8e841112-3e25-47c2-a74b-3fc2d6244f03.md) · *markets*
+- [16 ways to show your stripes](5249765a-7647-418b-b29b-68ab0a68bf1e.md) · *ft*
 - [Cursed Daughters by Oyinkan Braithwaite — three generations of women bound together by a dark fate](0592298a-16c3-4ed3-8e27-c6ed68f654ec.md) · *ft*
 - [It’s zero hour for the zero-coupon convertible bond](f91f5f2d-e3c1-45bc-b859-6c3f97b09762.md) · *lex*
+- [Graduate recruitment: how bad is it?](b78f4d83-a0f5-4946-b6f9-7accba2e1989.md) · *ft*
 - [Lisa Cook to remain Fed governor until at least January 2026](41386791-88df-4d5d-a372-2c56608ad3b8.md) · *ft*
 - [BP’s new chair signals more asset sales and demands faster restructuring](1d7b7d9e-8bd5-4ab4-bd67-85c4370644b6.md) · *markets*
 - [Diversified Energy to switch primary listing from London to New York](6f555877-7308-4878-8de8-2ae233afd9a5.md) · *equities*
 - [At Paris Fashion Week, all eyes are on Dior](35124476-496d-4874-a963-1c4f1d81e78a.md) · *ft*
+- [Soul searching over threat from Reform dominates end of Labour conference](99d1a715-c608-47b8-963e-55b8837a16fe.md) · *ft*
+- [Deutsche Bank hit by London lawsuits from five former bankers](ac4c3b02-841f-4fd1-829b-1d565d81fd06.md) · *ft*
 - [Going back to the 1970s won’t save Mexico](2f9deac2-b688-49c3-a5c3-b3ec4fc99232.md) · *ft*
 - [Only three UK companies declare foreign influence in new register](7409fa2c-89d1-46cb-a6f2-04fea670c5b9.md) · *ft*
+- [US government remains shut as senators fail to agree funding plan](fa441a70-d369-4d0a-8a3d-f31732d650a2.md) · *ft*
+- [US pledges to defend Qatar against ‘any attack’](5da37b9f-d08e-4210-8564-bb39e558cfdc.md) · *ft*
+- [Pope Leo contradicts Trump and calls for action on climate change](58c19d8a-a1a5-4c8a-bd6e-c7f212d1090a.md) · *ft*
 - [Data centre developer Fermi surges on US market debut](5e314dbc-e92c-4382-aac6-eb32f0599950.md) · *technology*
 - [UK set to exempt newly listed company shares from stamp duty](3204e0a0-212f-482f-b9e9-24dc2899b57f.md) · *equities*
 - [Hamas confronts its final red line](4762f1ae-f248-4a1e-ad93-53ce1cfa5664.md) · *ft*

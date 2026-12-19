@@ -1,6 +1,6 @@
 # 2025-06-25
 
-177 articles · [June 2025](../README.md)
+180 articles · [June 2025](../README.md)
 
 - [Letter: Renault boss is an inspired pick by Gucci owner](2321ba3b-66ee-401b-b4c5-707b218d8b18.md) · *ft*
 - [Letter: Rate-setters divided? Just calculate the median](b4b407b3-cf20-4740-97e3-9473dd394526.md) · *ft*
@@ -93,6 +93,7 @@
 - [America’s retreat from the world stalls again](3e22ec65-7ea7-43b8-9a9a-b82070cbff5f.md) · *ft*
 - [Keir Starmer bats away welfare rebellion threat as ‘noises off’](e9d6a25b-1a9e-4901-b16b-0125b344a638.md) · *ft*
 - [Russia no longer needs Iran’s help to sustain the war in Ukraine](ac24e38c-d679-44e5-8d29-ef2f0f815873.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](064da2a4-21ee-44e5-8856-571518577a6b.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](06cdbe47-b57b-4054-b4b1-5d0857877d01.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](06f93ffc-12e4-4b9f-83c2-7106fde85aa1.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](11805851-6923-42a0-9137-ab91b92f27e5.md) · *ft*
@@ -127,6 +128,7 @@
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](9b3f4d47-88df-4fd3-a217-06a59682a4a4.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](9c832ab8-f2b3-4d24-8607-b77b9141aa92.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](9ed7f030-9757-442a-a555-1940f8fc0ff1.md) · *ft*
+- [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](9fad9659-0f69-4146-80f1-6bb8301ce825.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](a2069647-7146-4dcb-b18a-48bb622c620b.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](a9dc127f-553c-4756-bfd8-c6ec69f34db5.md) · *ft*
 - [Nato summit as it happened: North American and European leaders agree on 5% defence spending target; Trump affirms US commitment to Article 5](b0f6f661-10fc-43c9-8865-eaf28a7c1443.md) · *ft*
@@ -170,6 +172,7 @@
 - [Asda sinks to £600mn loss as it struggles to regain ground](b10ee68d-e4f7-4bab-b081-a67557ae4b7c.md) · *ft*
 - [Federal Reserve unveils plans to reduce capital rules imposed after 2008 crisis](4c347075-242b-42c4-b27e-81c287d13a8d.md) · *markets*
 - [Nato promises historic rearmament shift in bid to win over Donald Trump](b9109961-a05c-4052-9d6e-63b320e802a0.md) · *ft*
+- [The incredible shrinking fish: how evolution of Baltic cod helps them dodge nets](5bf6d2d0-a3d0-40cc-a1d1-3320557ecbaa.md) · *ft*
 - [Nvidia shares hit record high on renewed AI optimism](926f1d7b-48d8-46ac-aca7-9acb81e02c13.md) · *equities*
 - [Donald Trump brands Zohran Mamdani a ‘100% Communist Lunatic’](c6acafe8-c58d-49e4-a033-a337fe0a3fb2.md) · *ft*
 - [Morgan McSweeney: Labour’s election fixer under fire as welfare rebellion looms](fee4fe50-a4ba-47a7-8bb8-11ee892b0249.md) · *ft*

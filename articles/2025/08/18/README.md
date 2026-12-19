@@ -1,10 +1,12 @@
 # 2025-08-18
 
-127 articles · [August 2025](../README.md)
+167 articles · [August 2025](../README.md)
 
 - [Letter: Brutal subjugation of the Baltics is lesson for Ukraine](2442a769-c95f-472e-bbfe-c0f4a93d24ea.md) · *ft*
+- [Letter: A loophole overlooked in inheritance tax](2514f6c0-cc10-4bf2-b601-87c541e06124.md) · *ft*
 - [Letter: Nuclear boom needs more than financial optimism](02de6238-e65d-4bda-934a-99568516d97c.md) · *ft*
 - [Letter: Young Kenyans could get really mad, deservedly so](dc3034ff-3081-49ee-8f03-f8338fb0802a.md) · *ft*
+- [Letter: Recalling Stanley Maude’s entry into Baghdad in 1917](ac9984c8-1a88-4991-a075-af17a0120fb3.md) · *ft*
 - [Letter: Contradictory messages on twin Panama ports story](4c13c317-d2e2-4dd3-860d-4a9bae07bf0d.md) · *ft*
 - [Letter: Languages teaching in schools: what’s gone wrong?](5abf83ad-9909-463c-8f68-8e241f90b3e8.md) · *ft*
 - [Letter: How music-backed securitisation can strike a bum note](05368db3-fecd-45d0-9cd7-be4e48c187fb.md) · *ft*
@@ -12,6 +14,7 @@
 - [Being an angel investor is tougher than it looks](fe5878eb-f777-475c-86ae-5a4785608da2.md) · *markets*
 - [FT and Schroders Business Book of the Year 2025 — the longlist](b64257f1-2949-42e9-85a1-a115bdfc7d11.md) · *ft*
 - [Why Russia’s wartime economy is starting to crack, with Elina Ribakova](d29432bc-c64f-46d7-9b71-7ad90d0cac08.md) · *ft*
+- [Trump pressure lights fire under Mexico’s ‘powder keg’ ruling party](d2138a80-8916-42c8-ae95-f5c239367672.md) · *ft*
 - [Marie Antoinette, fashion’s first influencer](2fe5dfe0-0048-482e-8596-45bbb73735a4.md) · *ft*
 - [Calvin Klein’s designer is picking up where its founder left off](9b540e70-d96c-4fc1-bb1f-a854cbff0f8f.md) · *ft*
 - [Cut from a new cloth](3edde8e8-1159-4a33-ae50-78b9314d8862.md) · *ft*
@@ -28,31 +31,45 @@
 - [Bookmakers ‘scaremongering’ with complaints about UK gambling tax rises](416c2f74-c976-4c59-96ab-ccac0902adbc.md) · *ft*
 - [London’s IPO drought: why City bankers are pivoting](74db8359-a76e-4a65-a424-5624d7af22d6.md) · *equities*
 - [Does HR still need humans?](e356d8e6-2f68-4fe2-9f17-bc930e6d0996.md) · *technology*
+- [What can really cure deflation in China?](6646888d-6555-47aa-a4b8-f36519340c59.md) · *markets*
 - [‘I almost fell off my chair’: Investors lose billions on meme stocks as ‘pump and dump’ scams multiply](38c9815b-8ccc-40d5-bcbf-cfdb8b73ffa6.md) · *equities*
 - [The Second Map podcast tells the neglected story of the war against Japan — review](a273a036-80ce-46cd-903d-e56ed3d755d4.md) · *ft*
+- [Child safety campaigner hails early impact of UK’s Online Safety Act](47e4f4db-42f9-4611-b440-2d92c709db1c.md) · *technology*
 - [Citi raid on JPMorgan investment bankers reaches double digits](537018c0-0d04-4229-82b4-95809aac0e0e.md) · *ft*
 - [Apollo’s insurer points finger at rivals over potential conflicts](0e583022-0650-4079-957e-3377ec958411.md) · *markets*
 - [Ørsted: the wind giant hit by Trump, credit downgrade and fearful investors](6256b7bd-4cd4-4457-a61e-2b62fdfa0942.md) · *ft*
+- [Zelenskyy’s Oval Office mission: court Trump and secure Ukraine’s future](41c329f5-5a4d-4704-ae7c-a69874b8b082.md) · *ft*
 - [Art of Fashion: the autumn/winter 2025 issue](49d2b38d-8541-4abd-a3c9-2b413fbaa2c5.md) · *ft*
 - [Qantas hit with Australia’s largest industrial relations fine over Covid job cuts](495522f7-516d-4bce-9c56-c5b6cd05a2ff.md) · *ft*
 - [Transcript: Zelenskyy goes back to the White House](60bb20a6-e39e-4639-b872-7b333fb70bbc.md) · *ft*
+- [Bolivia votes ruling leftists out of presidency after 20 years](dccf800f-21ca-4c99-af96-a16f1c2fac25.md) · *ft*
 - [Restrictive US interest rates are fighting loose financial conditions](4553e232-8ed8-4a57-8889-26c16995d188.md) · *ft*
+- [Transcript: Why Russia’s wartime economy is starting to crack. With Elina Ribakova](438e6f4b-dda6-4c93-bc8d-0c72aa9f6416.md) · *ft*
 - [FTAV’s further reading](396c6500-86dd-492c-bd52-30fcb5a0b7c0.md) · *alphaville*
 - [Tech utterly dominates markets. Should we worry?](2a984f31-5c91-4301-91a6-8a62f3adc714.md) · *unhedged*
 - [Build-to-Let Down](936fc009-ad67-4bcd-b2e2-67448019854c.md) · *alphaville*
+- [Zelenskyy goes back to the White House](870cd07c-8f07-431b-931d-be20f04e1a5f.md) · *technology*
 - [Battle of Orgreave: my reflections on a long wait for justice](b4b1ebb7-d994-434f-8c3d-d13849eb6c9c.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](029b8bb5-0859-4412-bd43-d27154b01255.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](03017f93-96b7-4ca3-bc1c-d354a130cb21.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](03768119-789e-4c65-bdcc-dbffc1e3f427.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](09f2ee2b-27c0-48e0-a0d8-6fcc9a95562c.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](0c715f02-00cd-4ef6-860e-04e581a43b3d.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](13016420-cb0f-4329-93c1-0497a8c76a1d.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](14cd4f30-d247-4718-89cf-3fa2553ebd09.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](193e1b3d-bf09-4f30-a5e7-7943a93cb3ed.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](1d2eb8c0-66d2-44d7-9041-891ac50d5c51.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](1ddf31d2-2083-432e-aabc-a2daa562646a.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](2afac1e6-1373-41b9-a8d6-6a6cd5051abf.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](38bad026-4865-4bc7-8aef-caf94427b10b.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](3ca53eca-e9e7-4dbc-9c21-814567624edc.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](3f2c0d1c-d029-4826-8ec7-d1e1f31d9dc2.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](40241168-fbbd-4567-acf0-ab3c4e48c443.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](45b9c315-c682-43d9-bf43-82e51dc19bbe.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](45d11a27-306f-4c83-b3f4-e8b0c7f582e5.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](463a4533-83da-4703-ac03-f7618e79e5d0.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](4748a0ba-b82b-43f0-a1dc-d114ed9694de.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](4825e48e-ba28-4064-abdd-9ca6be68f064.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](4837d5e5-0088-4cf0-86df-a4185353dbd0.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](50dc6351-c725-475e-b3fa-d21902768ec7.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](53a8c68a-84c2-4b8f-a50b-04c01c682f4a.md) · *ft*
@@ -60,6 +77,8 @@
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](6016d5e5-b52c-4be3-b33a-b600ae23518f.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](6109a681-24aa-4e27-89d5-628e1352033e.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](6380288a-31d0-4858-acab-a58cc73bd682.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](63b5a7d6-eb8a-49be-a958-61a71c2538dc.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](6a13fdf7-2993-43a0-8d95-0c7d5716c79b.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](6ffa7798-ce70-46e2-be09-1aaa037dc605.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](7b72a10c-b598-4ce1-b3d9-46966d97a323.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](7bd23af4-4968-4f74-87aa-89e95eaba92b.md) · *ft*
@@ -72,17 +91,27 @@
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](9010b5e2-5e84-4435-b3a1-3dbb212f67f8.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](9533fc92-ede8-458a-8f24-79514bf0804d.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](9601649b-5816-479a-b921-11bd378740e2.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](9677d392-23a3-426d-8450-f12aa0cf20bd.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](97c9ed5f-96e6-4431-bed7-d7620213fe21.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](99e61742-71d1-4d56-a490-0589267d7bbd.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](9d68c26f-ff9b-4748-91cc-5aae0f01e66e.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](a3cc79f0-9d5a-4b88-90f2-155709ebb469.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](a593fdeb-c36a-4017-91f2-d64d9298109a.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](a663c4e8-19ca-4619-bed8-bbd19fe923b3.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](a8d954df-5cc1-49a9-baa9-caf818485e67.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](ab1954da-8f91-4e0c-9669-0e18a1b1c6de.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](ad4f82a6-e761-4e15-830f-eb4b507ce4ec.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](adcb5c3a-a247-4954-a21e-de33c17eef03.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](b014682e-fb34-4576-a2e4-ea737d166ee6.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](b03cd395-3ad9-4a01-a995-377dfc684d51.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](b3faefc8-4c3d-43d8-8f67-5e7b9a49d5ee.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](b5015308-b9aa-4bed-a678-27c88e3ba136.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](b8555c60-370a-43c2-84eb-df711c3ce8a9.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](c2755c70-3394-4e2a-adfe-54c456a5b4a0.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](cd258aed-3940-48e2-b652-6f6b5176c3bf.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d2d99a19-be8c-4a77-8269-e80e579c0c91.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d301c947-0c64-41ab-9f90-54f6500e23c7.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d7d33269-730a-4570-8527-50710e789389.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d8cdd6c9-6cb7-41a0-bf03-a5d144ce0316.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](db075a38-9871-487d-b107-4ec3b23e749e.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](dc4c799c-486d-4f86-8386-d6f39770fb95.md) · *ft*
@@ -90,7 +119,10 @@
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](deb7ea3b-c561-46ce-a3c8-2a4e8f3e0447.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](ee574f99-c354-41ff-8924-f2baf58e0aba.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](f0947ab7-15e1-40f9-8dc7-8f2396644ac7.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](f47e654b-6a31-4548-91fc-a4ea25da95b2.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](f7faed01-0d53-48a7-ad8a-7e1b632680e6.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](f92d442f-816a-457e-a8c5-0cf94acf29d0.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](fc4dd6f9-39d8-4805-a950-cb72a155a781.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](fd589385-11cd-48ea-b176-a32ba4635bdd.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](fd61a531-2c11-441e-afa5-2f4026f54c7a.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](fe46b39d-7470-405e-8338-850c52485258.md) · *ft*
@@ -99,10 +131,17 @@
 - [Greyhound — a dismaying journey through an altered, atomised America](20897112-f960-4f15-b6a4-ab189dee2a52.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](794de1cf-8fe2-4a2c-8bd7-e6b551f65e09.md) · *alphaville*
 - [Javier Milei faces headless opposition in Argentina](e6fa296e-fe44-4084-ad27-05808c62524c.md) · *ft*
+- [How to narrow our knowledge gap on China](c62e2662-aef2-4fbb-917f-be3f2068da34.md) · *ft*
+- [India struggles to escape the Trump tariff trap](13dc1b88-21cd-49b7-aad0-0321e3ce3c25.md) · *ft*
 - [Chess: German star, 20, outclasses Indians in Chennai as world champion Gukesh fails again](c0d8e3b8-17b4-4f99-a819-09bef0f03106.md) · *ft*
+- [The boss is back](605b329f-622c-4307-ba50-29895a2b29a1.md) · *technology*
 - [Sanjeev Gupta lines up BlackRock on deal to buy key steel business out of insolvency](ae61a045-5624-41b5-aaea-01be5d52ec9a.md) · *markets*
+- [Merit-based hiring can make America’s civil service great again](6f61af54-5438-4c20-acf1-8a40c0669abd.md) · *ft*
 - [Donald Trump says DC is a ‘horror show’. How should Democrats respond?](55d4376a-0415-426f-a54f-344480800e59.md) · *ft*
 - [Hong Kong’s busy bankers give its office market a lift](ad9fdb64-474e-4100-a383-801495adcf18.md) · *lex*
+- [Norway considers selling stakes in international companies over West Bank activities](1800e4d3-11ba-4a6a-996a-e8c79c462dfa.md) · *ft*
+- [The Expansion Project — a mysterious day in the office](d8d52503-1cd1-475a-bef8-24a948f91fd5.md) · *ft*
+- [Steamy, spellbinding dancing in Scottish Ballet’s Mary, Queen of Scots — review](d61c1ea0-8f6a-4862-9a5a-26e46b061f2e.md) · *ft*
 - [The merger that is setting a benchmark for AI](3d59700b-7fd1-4741-bc6a-79f61e0f648b.md) · *technology*
 - [Terence Stamp, actor, 1938-2025](41ef3eaf-6bcb-402d-8c35-d38686bedba4.md) · *ft*
 - [Novo Nordisk halves US price of Ozempic](825a4fb6-1f41-4f89-b2fb-5d344f48afa1.md) · *ft*
@@ -127,5 +166,6 @@
 - [SoftBank to buy $2bn in Intel shares as it grows American investments](97769020-6229-4f03-825b-89de4e4f3436.md) · *technology*
 - [Letter: Anglo-Russian ties and the decline of language learning](8ffd16b9-68ab-4d1c-8017-48273ee081e3.md) · *ft*
 - [Letter: UK mustn’t be distracted by the super-CEOs debate](a3d7915c-e2a3-4882-835b-7744ef6054eb.md) · *ft*
+- [Letter: Recalling Saatchis’ brilliant Foot pump inflation poster](e287b1b1-62bd-4c2c-9e44-cabf69faa32e.md) · *ft*
 - [Letter: Was EU naive not to have anticipated Alaska summit result?](f4eaf46b-0d07-45e2-9522-ff67a9212d72.md) · *ft*
 - [BHP posts lowest profit since start of pandemic](671bb9d2-f87d-42e1-943d-1cfa5d085faf.md) · *markets*

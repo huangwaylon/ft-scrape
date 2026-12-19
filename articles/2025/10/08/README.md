@@ -1,6 +1,6 @@
 # 2025-10-08
 
-97 articles · [October 2025](../README.md)
+114 articles · [October 2025](../README.md)
 
 - [Japanese stocks blossom ahead of time](ab7bb263-ad0d-4577-8f73-b93276656c15.md) · *equities*
 - [Nobel Prize in physics won by researchers into quantum mechanics](2af9a3ec-f81b-4bda-96d1-52c2714136dc.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Britain’s best option is to phase in a land value tax](3f4f9dda-c769-4f44-b3ca-8aede7b26e4f.md) · *ft*
 - [Letter: Russia fits most definitions of a predatory superpower](316a3cfd-9661-4e3d-8b03-3d0858d38c4b.md) · *martin-wolf*
 - [Letter: A remarkable City career](1ca75249-d310-4482-949b-13e6074bbe90.md) · *ft*
+- [Ecuadorean president’s car attacked in protest over diesel price](94632548-34e9-4c73-bf5f-f2b9332259fd.md) · *ft*
 - [Vietnam upgraded to emerging market status by FTSE Russell](692704cc-a25b-455f-9ccc-9bde02da3c51.md) · *equities*
 - [Transcript: Gold now! Gold forever! Only gold! Gold! Gold!](48cda0f9-0422-4091-8f90-7f2810319920.md) · *ft*
 - [Gold price tops $4,000 for first time](ed7f86e8-d12a-4c0a-a7d6-8400bfde6140.md) · *markets*
@@ -20,9 +21,12 @@
 - [Introducing Untold: Toxic Legacy](073e3907-f179-4fef-aa54-495e9384bda1.md) · *ft*
 - [Carmakers are falling back in love with petrol](5543a32c-7054-4cb8-a04e-0b949d67a02a.md) · *ft*
 - [The economics of birth control. With Martha Bailey](abd2577b-260f-44c5-82c6-c08a8ece20a1.md) · *ft*
+- [Elon Musk and the end of a telecom tycoon’s dream](bfebb5bd-439c-462e-94ff-11e9347de12b.md) · *ft*
 - [Mission to Mars: Elon Musk's 'Starship' Enterprise](ec0a9776-8035-4863-9144-b08eb035337b.md) · *technology*
+- [US-listed data group under scrutiny for work in occupied Ukraine](6c47edf8-1f57-41cd-b4ab-92fc2a6a46cd.md) · *ft*
 - [Why carmakers are falling back in love with petrol](a0cf0792-bfb7-427c-b13a-b59166deb1c4.md) · *ft*
 - [Insurers balk at multibillion-dollar claims faced by OpenAI and Anthropic](0211e603-7da6-45a7-909a-96ec28bf6c5a.md) · *technology*
+- [Electric scooter makers find opportunity on India’s clogged streets](579f84d1-388f-4ae9-a98b-52b1134ecefd.md) · *ft*
 - [Global investors stage cautious return to Chinese start-ups](c753e570-78ef-4a6a-9cdd-bdb7efa5ad50.md) · *technology*
 - [NWSL’s Jessica Berman: ‘Women’s football is a movement, not a moment’](36da4420-fb34-48be-9fa2-48c96740a84b.md) · *ft*
 - [Jane Birkin: the original It Girl](5f9dec4f-52c0-493d-a2f9-d902a1735546.md) · *ft*
@@ -32,6 +36,7 @@
 - [St James’s Place unveils low-cost funds after sweeping overhaul of fees](1725c72a-a7ef-4a81-bb9c-c4a1db7b2dda.md) · *markets*
 - [Recipe: Ginger pork that’s ready in 10 minutes](5392c4a6-8ee4-46dd-a710-cd39048aa532.md) · *ft*
 - [US aid cuts were ‘long overdue’, Zambia’s president says](6878c3b9-195d-4c0a-808f-bbfa17c12161.md) · *ft*
+- [Let’s end Eurostar’s monopoly on cross-channel rail](8ea47bb1-6bac-4377-9e68-2b4cc121604f.md) · *ft*
 - [I need to make staff redundant — how can I do it fairly?](0d19f6ac-4796-464e-af73-8e498ef96b42.md) · *ft*
 - [European satellite group Iceye weighs new funding at $2.5bn valuation](08883786-3e75-4a44-b7cc-451704ebcf87.md) · *technology*
 - [Western arts institutions embrace Saudi Arabia’s riches](8b044ad3-221b-4682-a117-cc2f7a3d8d00.md) · *ft*
@@ -39,8 +44,10 @@
 - [Will the British Museum’s £2,000-a-head ball become a fundraising fixture?](43869d54-9630-48bd-b16a-6ac0c908faa0.md) · *ft*
 - [The populist shadow hanging over central banks and QE](055fc5ae-9ecd-48b3-a36d-fd3cb7fcc68e.md) · *ft*
 - [The Royal Society should be protecting science, not Musk](d4eb987a-a3df-4c81-8675-d4005bd6c1b7.md) · *ft*
+- [Cocoa price tumbles to 20-month low as record rally ends](b6ce5520-b72b-40fc-8ccd-c688f47d9e26.md) · *markets*
 - [Give Britain a break: its economy is dull, not disastrous](9ce79821-8510-4704-9389-0648d71092de.md) · *lex*
 - [Peter Hargreaves to step down from Hargreaves Lansdown board](9411b56c-9988-4476-96a3-b83504e70b25.md) · *markets*
+- [First Brands pain hits UBS](1ee188cf-4b69-4b0b-8ff4-ec1de03ca217.md) · *ft*
 - [Brace for a market melt-up](306f371a-5e2b-4a4e-999c-ed483ca33203.md) · *equities*
 - [EU pressure builds on Belgium to allow use of Russia’s frozen assets](6c2dace9-a3be-485a-bf79-59e361709764.md) · *equities*
 - [Transcript: Elon Musk and the end of a telecom tycoon’s dream](1a7af4eb-17c3-4256-b056-5c2d7901a4bf.md) · *ft*
@@ -56,6 +63,7 @@
 - [SoftBank to buy ABB’s robotics unit in $5.4bn deal](4080ecae-0654-4597-9596-025c373874c3.md) · *technology*
 - [Verisure shares jump 21% on debut after raising €3.2bn in listing](8d8ba743-bf9c-4ce2-b2b1-b1f3d85b07d9.md) · *technology*
 - [French PM sees ‘convergence’ in last-ditch budget talks](856dabef-e9eb-4200-a31f-c9f871c892ab.md) · *ft*
+- [Toxic legacy: uncovering the threat of lead poisoning](1d2f5790-6e26-42fc-8402-aacc5a2d9617.md) · *ft*
 - [Thank the Tories for keeping Robert Jenrick out of high office](f58858fe-22fe-4e86-a820-eebaffac342e.md) · *ft*
 - [Leonard Blavatnik injects another $587mn into DAZN as losses narrow](ab6e47ae-7f91-41c7-9206-a44da4653aa7.md) · *ft*
 - [Slowing wage growth in Japan supports case for slower rate rises](410dc55e-1cc5-4c1f-9c8d-0d6790efe9b3.md) · *ft*
@@ -74,15 +82,19 @@
 - [Why pension funds are still pushing for climate action](fd810878-4370-4424-8a98-385367028c40.md) · *markets*
 - [UK government prepared to pay more for drugs bought by NHS](dd11cc82-a558-4012-9f33-ea5bf8e250ce.md) · *ft*
 - [Jefferies reveals $715mn fund exposure to First Brands invoices](8d474079-657c-4baa-b69e-f2d80f7d9fc9.md) · *ft*
+- [New Saudi carrier Riyadh Air to launch with London service](431ce383-348f-4f4a-9bd3-321043e5fb19.md) · *ft*
 - [Donald Trump looms large over Nobel Peace Prize](df530fcf-917d-44af-981b-021f99ff2ee6.md) · *ft*
 - [Adrian Lester revels in swordplay and wordplay as Cyrano de Bergerac — review](89780e1d-81b7-42b0-872e-7ade7b97917a.md) · *ft*
 - [US tariffs are still *checks notes* around 10 per cent](c8f0bc1d-33e0-4960-b60e-bb978db9d5c0.md) · *alphaville*
 - [Ari Emanuel bets AI will boost leisure time with three-day working week](44b9bbc2-2bb0-4b7a-8361-83eb94f134f8.md) · *ft*
 - [Narendra Modi opens Gautam Adani’s $2bn Mumbai airport in sign of Indian tycoon’s rehabilitation](5def2900-1736-4b4a-b96b-78c5480dab8b.md) · *ft*
 - [Youths arrested over Kido hack linked to attack on hospital and food supplier](3aa27e59-7b18-46b9-86f8-f93d81a7ff7a.md) · *technology*
+- [IAG and Ryanair bosses slam ‘continuous’ French strikes as ‘impossible’ for airlines](8c70cef0-1235-414d-83ec-fbb13911edcc.md) · *ft*
 - [Collapse of China spy case shows ‘UK can be bullied’, says trial witness](9dc8a998-5eca-4eb6-9e97-63d18db65371.md) · *ft*
 - [The flawed Silicon Valley consensus on AI](34748e3e-92d1-4b42-9528-f98cf6b9f2f2.md) · *technology*
 - [James Comey pleads not guilty to charge of lying to US Congress](e7537d10-ce94-4cc9-82f3-8b80b53315ae.md) · *ft*
+- [PepsiCo chief under pressure as activist Elliott pushes for change](bec609c9-2dbf-40f1-8975-3abbbb30d687.md) · *ft*
+- [Hargreaves Lansdown denies responsibility in Woodford investor lawsuit](f4d84f2e-8b81-4cb0-b85d-388c9fc45fe6.md) · *markets*
 - [Discord at the Venice opera house](1cd3c924-15d5-4e95-b659-38d8c303abfc.md) · *ft*
 - [Match your accessories for a more curated look](3a2afc11-cff7-437e-b362-1a0aed36f459.md) · *ft*
 - [Are you a lost leader?](04b78216-c7ae-462b-a4d2-b5babb7c628a.md) · *ft*
@@ -91,11 +103,16 @@
 - [Merger-shy US regional banks are finally taking plunge](9855ed0a-f313-4aae-a204-093d295fdf90.md) · *lex*
 - [The Conservatives’ long road back to credibility](e6635f3c-42d7-428c-a021-ef7cb634ecaf.md) · *ft-view*
 - [Elon Musk settles former Twitter executives’ lawsuit over severance pay](1ade0d43-ac3d-4768-8c8c-fc14c73cf4a6.md) · *technology*
+- [Should stamp duty be scrapped in the UK?](df62d9ae-9207-4959-842f-002b70b034f6.md) · *ft*
 - [Fed officials were cautious about inflation as they agreed rate cuts](2379592b-ad44-4030-8ae9-e6e8200cad6a.md) · *ft*
 - [Emmanuel Macron to name new French prime minister by Friday](209a36cc-1097-447c-94a6-e9f693cb84a6.md) · *ft*
+- [Fed’s September minutes reveal hawkish minority](13d3a34b-e68f-4003-ad2b-30c007a7a45f.md) · *ft*
+- [The Celebrity Traitors TV review — a starry cast keeps the back-stabbing alive](b6995025-df2a-41d9-a4fd-6aed542d1834.md) · *ft*
 - [India’s digital ID a ‘massive success’, says Keir Starmer](ce22e78c-4a0c-49ca-a658-f2167df7f31d.md) · *technology*
 - [Italian MPs from Meloni’s party call for ban on Islamic face coverings](d9a0f6f5-d882-48b4-92af-9cf7a20ae1a0.md) · *ft*
+- [FirstFT: Israel and Hamas agree to first phase of Gaza peace plan](b5677fd1-3aec-45e0-9661-e9c8e3d488a5.md) · *ft*
 - [FT Crossword: Number 18,182](a0628c76-2039-4240-bbdb-f518228efb85.md) · *ft*
 - [Victoria Beckham TV review — joyless Netflix portrait needs more spice](ead5515d-0f19-45b7-9651-3493a583ae48.md) · *ft*
 - [UK sales and rental listings fall as uncertainty grows over Budget](5846bfe7-ae4c-4cc6-85b6-4c1e88b665c3.md) · *ft*
+- [Britain increases reliance on gas imports as domestic supply falls](eb33c077-c0de-4631-ad05-9cd4fc4f637e.md) · *markets*
 - [What is antifa, the ‘terrorist’ group targeted by Donald Trump?](133b829c-346d-4261-97fb-ff466899306f.md) · *ft*

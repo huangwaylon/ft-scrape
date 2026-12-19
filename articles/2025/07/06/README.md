@@ -1,6 +1,6 @@
 # 2025-07-06
 
-46 articles · [July 2025](../README.md)
+48 articles · [July 2025](../README.md)
 
 - [US industrial groups pivot to data centres amid AI boom](7e4145d1-c614-4a81-bbb2-104e717bd3b1.md) · *ft*
 - [Everybody Loves the Sunshine — Roy Ayers’ 1976 track is still a summer favourite](855b1da7-17f2-4403-bcd9-f7e952ad19d6.md) · *ft*
@@ -34,10 +34,12 @@
 - [Ministers to launch £500mn scheme to help struggling families](4cecbe07-827c-4789-a2ca-13b6269fe29e.md) · *ft*
 - [How to really make America healthy again](e211bed7-953f-4ec9-9790-d9efef634bfa.md) · *ft*
 - [Iran’s supreme leader appears in public for first time since Israeli attack](8e4f08c8-5da2-4d21-904f-f9e0dc4d259e.md) · *ft*
+- [Tony Blair’s staff took part in ‘Gaza Riviera’ project with BCG](0b1bc761-c572-4b61-882a-fb4467259dcd.md) · *ft*
 - [Donald Trump threatens extra 10% tariff over ‘anti-American’ Brics policies](93398b2a-fd6e-4389-b85b-74a709726738.md) · *ft*
 - [Donald Trump’s tariff deadline looms](a7446e79-2192-4d48-b594-73423524b965.md) · *ft*
 - [Benjamin Netanyahu and Donald Trump to discuss new Gaza deal at White House](223832bc-ad79-48f1-bb42-8dc5309b8495.md) · *ft*
 - [Texas floods toll exceeds 80 as search for missing girls continues](bd9e88cc-af37-4ba9-8b7c-9012d0b7e25d.md) · *ft*
+- [Israel strikes Yemeni ports soon after Houthi attack on Red Sea vessel](e08ab9e5-99be-449b-abe6-e65e5d18cf55.md) · *ft*
 - [China reroutes exports via south-east Asia in bid to dodge Trump’s tariffs](d3941234-2eeb-476c-9a8c-249a35c8b7fa.md) · *ft*
 - [FirstFT: China re-routes exports to avoid Trump’s tariffs](db4cb196-f2ac-4f56-b818-f1241a372e83.md) · *ft*
 - [FT Crossword: Number 18,100](e1774c55-1aac-4a3a-89c0-f57505bd0dc7.md) · *ft*

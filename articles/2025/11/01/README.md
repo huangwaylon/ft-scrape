@@ -1,10 +1,45 @@
 # 2025-11-01
 
-6 articles · [November 2025](../README.md)
+41 articles · [November 2025](../README.md)
 
+- [Letter: Why take a cha cha chance on Merlin Entertainments](6da3326d-5fdf-4d56-8084-f5850f579d91.md) · *ft*
+- [Letter: Royal Lodge finances — MPs should do the maths](661dc04d-4a81-4279-bd80-6b84bc839947.md) · *ft*
+- [Letter: The plot to overthrow FDR](384cab18-6460-4099-b088-dfe738846cdf.md) · *ft*
+- [Transcript: A former ambassador on what Trump wants from Venezuela strikes](e9a3a919-aa52-4b71-a7c8-06ff4a01d27e.md) · *ft*
+- [Beam me up: the otherworldly home of sculptor Adam Barker-Mill](127dfe72-ac24-45b4-b81b-51ee7dbb9c7f.md) · *ft*
+- [Real Madrid’s £200 shirt kicks off new front in fight for fan revenue](63247605-6e2e-426f-9421-c029e9bf18bf.md) · *ft*
+- [From here to Eternithaus – the Berlin landmark that continues to inspire](83245c7c-4f09-4d0a-b505-022ff7b1f3e9.md) · *ft*
+- [The crafted home: modern mosaics to last 1,000 years](bffaa44a-16a5-47fd-aef5-70ebfeb954c6.md) · *ft*
+- [Felicity Jones: ‘There’s a lovely freedom in being someone else’](aa0a01ba-dc39-4096-b341-7dbec34d5389.md) · *ft*
+- [Our love affair with ancient Egypt will never die](4fc9cc97-52e2-4140-ab6a-f6c4bc306625.md) · *ft*
 - [Spotify and Netflix perfected the business of distraction — and now we’re paying the price](0a902be8-bb47-48c2-a24e-e5c361b1190a.md) · *technology*
+- [William Dalrymple: rediscovering the ancient wonders of eastern Turkey](ad63a4f6-ac86-4c6c-b5e4-1b21dc91ebee.md) · *ft*
+- [Friendship: the best investment we can ever make](12e02b41-1b71-44ff-8830-e44fca343bd5.md) · *ft*
+- [Noura Mint Seymali: Yenbett album review — smouldering Mauritanian griot music](fb74f621-b0d2-468b-b2c9-a7924177d272.md) · *ft*
+- [‘One of my picks of the year’ — Jay Rayner reviews Starling in Surrey](f145d20c-e6cb-4c54-a0d0-a2aa814aa590.md) · *ft*
+- [The men who stared at mushroom clouds](1fca6893-7dfe-43e3-b7ec-c00e3d4ad0b6.md) · *ft*
+- [What’s the secret to a successful new wine region?](877e6505-4395-44a2-9f17-9f889dd55e7e.md) · *ft*
+- [Annabel Goldsmith, society figure, 1934-2025](a6d03c0a-dc70-4401-8702-345136d0c8a1.md) · *ft*
+- [Chamber Works by Ernest Kanitz album review — dreamy music from an Austrian émigré](715a1e14-5447-4034-9e72-e95c36be18fc.md) · *ft*
+- [He rescued the Michael Jackson estate. Can he save the star’s legacy?](f425ca55-e6a3-4111-b55b-1b8cd46b6401.md) · *ft*
+- [Egyptian president Sisi to inaugurate new mega-museum](57ff73e7-9fdc-42ff-81fe-14860a6039d3.md) · *ft*
+- [The step-count conundrum](ba167510-fb80-4c6c-ae51-00e138d98791.md) · *ft*
+- [Broadband operator saddled with £1bn debt pile tries to find buyer](e98b0ffd-8999-4bca-ab55-eff081b2069a.md) · *ft*
+- [The cosmopolitan conservative](9875ce01-58d1-4c16-91bc-bbc5a45fadae.md) · *ft*
 - [Safety strategies for a bubble market](af887742-efec-408e-924a-8b3cf7450828.md) · *equities*
+- [Michael Jackson estate paid $2.5mn to complete settlement with accusers](c6f1e15c-e084-4c13-b717-744db61b93ad.md) · *ft*
+- [Populists of the left and right unite behind the politics of easy answers](21ef6579-1845-466c-847a-739d6decd284.md) · *ft*
+- [Jihadis encircle Mali’s capital as they close in on power](36fa9f1b-74f5-445f-bdf6-25cad52d911b.md) · *ft*
 - [Mega-brewers keep investors’ coffers topped up](a07e343f-b0df-4924-aae1-c5ada7368f66.md) · *lex*
+- [Boots sued for alleged copycat neck pillow](ce3251d6-6a1b-4ad1-a6e1-d5fd1ed726b9.md) · *ft*
 - [China signals easing of Nexperia semiconductor export ban](32c29626-703e-43c0-b8f5-2197c165effb.md) · *technology*
 - [A finance chief joined the Trump administration. Then his company unravelled](7afcce7c-b7b8-44e2-888b-90a3e42b6499.md) · *technology*
+- [Poor Americans face food aid delay during government shutdown](32b8bd54-ce88-43d2-ad2d-07f0f5e351bf.md) · *ft*
+- [HTSI editor’s letter: reinvent your life, your home – and your lunchbox](514a7434-b817-4bcd-8127-0c892083eec7.md) · *ft*
+- [Dutch centrists come roaring back but far right remains strong](5dbb6ac8-c786-4d2e-b517-f7259fccd076.md) · *ft*
+- [Surge in offshore bond sales as UK investors look to cut tax bills](28f8848c-1f65-4199-aca5-ab479671e2b4.md) · *ft*
 - [Berkshire Hathaway offloads $6.1bn of stock](bfaac196-fbc5-4c4e-bfe0-a78a63149cb4.md) · *equities*
+- [Gulf states will invest in Lebanon if Hizbollah disarms, says top US diplomat](975b6182-3ad2-469d-ae18-ec82d64e19e0.md) · *ft*
+- [Donald Trump threatens Nigeria with military action over violence against Christians](d0c7c8e8-a7d4-48a6-b263-5006a2632159.md) · *ft*
+- [Sunday Number 117: World Puzzle](e62fafe7-8433-459e-86c9-f8ae15ea3bab.md) · *ft*
+- [Two arrested after mass stabbing on train in Cambridgeshire](b8240a58-8b1b-46be-b31c-2b6b1d2731ea.md) · *ft*

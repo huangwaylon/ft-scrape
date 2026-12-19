@@ -1,6 +1,6 @@
 # 2025-07-01
 
-100 articles · [July 2025](../README.md)
+102 articles · [July 2025](../README.md)
 
 - [Europe hit by extreme heatwave](b19ec31d-91e6-4595-8a6f-dcfcbbfdef38.md) · *ft*
 - [India buys more US oil to appease Donald Trump as tariff deadline looms](400ca8a9-c130-4acb-a731-8effa229b991.md) · *markets*
@@ -46,6 +46,7 @@
 - [Renault takes €9.5bn loss on Nissan stake](193f3cc6-5a71-4c6e-b3f4-7daa879d610c.md) · *ft*
 - [Taiwan’s currency jumps as life insurers rush to hedge against weak US dollar](2e687f23-d05a-4d65-b6f1-ff52effd5e96.md) · *markets*
 - [Labour braces for biggest rebellion of Starmer era over welfare reform](2be99c25-2094-45ec-8937-332757fb89f4.md) · *ft*
+- [Thai court suspends prime minister over leaked call](150c28ea-7e02-4912-b016-52d42081fce1.md) · *ft*
 - [Landmark DNA study charts blood ageing caused by cancer drugs](7ed09e6c-2914-4a69-adf4-2de31e604faa.md) · *ft*
 - [Eurozone inflation rises to ECB’s 2% target](0064e7c6-2826-4a62-9495-c04d07fa7870.md) · *ft*
 - [Bridge: Cue-bid of opponent’s suit tempts partner to bid odds-on slam](28bc4706-6c68-4395-9c3c-83872b2c7813.md) · *ft*
@@ -54,6 +55,7 @@
 - [Labour may avoid defeat but it has lost the policy argument](aa9f3c3d-ec39-4fc9-a10f-54ddb838df2d.md) · *ft*
 - [Hyundai seeks to ride Chinese coat tails to grab market share in Europe](855e0080-400c-4dfb-aab6-d6ac900722cb.md) · *ft*
 - [US Senate overwhelmingly rejects plan to stop states regulating AI](77d2de10-b31b-4543-acdf-ff92f9993455.md) · *technology*
+- [Donald Trump’s big, beautiful act of self-harm](119fd6f2-3c63-40a8-8fe8-3474f4dd1f71.md) · *martin-wolf*
 - [Trump has brought ‘sense of urgency’ to ending Rwanda conflict, DR Congo says](f1c94754-297d-4ae7-a691-c6fb46039efe.md) · *ft*
 - [When the president wants a ‘low rates guy’](44699a68-66ff-47cc-8ba2-b5ba78d9fc3f.md) · *alphaville*
 - [June inflation at target gives ECB room to pause in July](2cbdbb2f-b9d9-4414-a8bd-ef18b40e7814.md) · *ft*

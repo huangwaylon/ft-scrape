@@ -1,20 +1,59 @@
 # 2026-01-08
 
-20 articles · [January 2026](../README.md)
+68 articles · [January 2026](../README.md)
 
+- [Correction: Sinochem’s Pirelli shares](7e438fa4-8d93-4f70-af0b-2f8885e49790.md) · *ft*
+- [Letter: Nuclear (con)fusion](b9685280-80c8-45f2-833f-9a8c1407c335.md) · *ft*
+- [Letter: One more reason the AI bubble is on track to pop](0e768bcf-0793-4b6f-bc63-468bffc7ed48.md) · *ft*
 - [China hacked email systems of US congressional committee staff](44f730c4-7de3-4a09-88dd-41ea9c373dcb.md) · *technology*
 - [Samsung forecasts record profit and signals sustained AI boom](6deae58c-29ae-4a52-b42b-0f41802edccf.md) · *technology*
+- [Marco Rubio’s Venezuelan gamble](2a85fc8d-b250-459f-a3a2-c62307d8795e.md) · *ft*
+- [Alleged scam tycoon arrested and sent to China](8ddd2c94-41a7-4b36-b018-fee12afd8d70.md) · *ft*
+- [Donald Trump to meet Colombia’s Gustavo Petro in dramatic détente](bc7437d7-9aed-4ec8-b013-f1b0e80acb8b.md) · *ft*
+- [Venezuela’s crumbling oil infrastructure](def270c5-50d6-4205-aa73-be6892e5f768.md) · *ft*
+- [Top private equity groups capture largest fundraising share in a decade](8573eb5f-47d6-45a0-b44c-904d8c8a7e1f.md) · *markets*
+- [If Wes Anderson did a stationery shop...](2b65a0a3-a1a2-4a5d-9ac2-a240dff50939.md) · *ft*
 - [Self-employed and landlords not ready for new tax rules, warn experts](3ba19a4f-81c1-42eb-b435-7891ec28256d.md) · *technology*
+- [Bayer’s ambitions boosted by relaxation of EU gene-edited crop rules](975e8fd8-6e42-4ba7-bf38-5780a01aa71f.md) · *ft*
 - [Trump cuts to academia risk ceding AI lead, warns Microsoft scientist](3cf97a0b-b194-4d72-9dee-f8710b2d7476.md) · *technology*
 - [Berlin in the dark: a power outage shakes Germany](c91dee2f-7cbd-47e0-bba7-15b8c7e8b83e.md) · *technology*
+- [British business faces a rude activist awakening](51a0d88b-8e5a-4618-991e-28ba4c0f3b86.md) · *ft*
 - [Stablecoins could shake up global payments — but not with technology](a7472a61-0ad5-4207-aece-796a01f4b74b.md) · *lex*
+- [Stanley Wong: ‘I’m a Buddhist; moving from Hong Kong to Kyoto felt right’](caf0c90e-2217-4ac8-b392-c5424fe522be.md) · *ft*
+- [The next Fed chair shouldn’t party like it’s 1999](1d7db3ad-a058-416d-946d-babbb493b35e.md) · *ft*
+- [Donald Trump’s imperial Venezuela folly will leave America no richer](807390fb-9528-4771-ad7a-be6b87b8f639.md) · *markets*
+- [How Donald Trump could take control of Greenland](2f060be5-5ba1-4442-b5c8-698d02d429c6.md) · *ft*
 - [Investors ditch proxy advisers at their own risk](be7594d4-ea1e-4432-8b5e-cb288184b353.md) · *lex*
+- [Apollo co-founder Josh Harris leads $1bn fundraising at Bruin Capital](74f6f33f-ebe4-425f-9e52-103ae5bf8425.md) · *markets*
+- [Big copper shortage to pose ‘systemic risk’ to global economies, warns S&P](9d69ce4d-648e-44f9-812d-ecb811b751e5.md) · *markets*
+- [Donald Trump’s Venezuela action raises threat for China’s oil supplies](f64826fa-5c36-4fb3-8621-ee0b9d9a1ff5.md) · *markets*
 - [FTAV’s further reading](160bba99-c493-4a7e-93c3-d75ad7045d24.md) · *alphaville*
 - [Bank mergers reconsidered](a58beb6f-7534-4fbb-ae8a-778356a9d00e.md) · *unhedged*
 - [Nvidia on China and Asia’s data centre financing](d2c00415-e5bb-4704-a6c7-1e97831a0b61.md) · *technology*
 - [Interest-bearing CBDCs? Sort of(ish)](8970b742-2832-4a1b-8c4e-a2bc70e25df3.md) · *alphaville*
+- [Tesco and M&S ring up strong Christmas food sales as Asda struggles](d7cc6031-bf9f-4b86-908c-7c350c8fed0e.md) · *ft*
+- [Greenland’s future must be decided by island and Denmark, Starmer warns Trump](745aa7d9-31eb-4cbc-bfca-08acfd8d4440.md) · *ft*
+- [Saudi Arabia accuses UAE of smuggling out Yemeni separatist leader](9df69cf4-20c7-4370-ac6d-76cd9c2c5fe6.md) · *ft*
+- [Greggs warns of flatlining profits as short sellers circle](7ab5e9b8-45fe-4ba2-97f2-41d417561ce3.md) · *ft*
+- [Which smartwatch works for you?](83c87fd6-ca46-497e-a55b-d60de0692348.md) · *ft*
+- [Could a self-help hit transform your management style?](13f3ba13-ca5f-427f-a222-dcbad75f1538.md) · *ft*
+- [Weak November wage data will not sway Bank of Japan from gradual tightening](19535604-5459-4d4d-8c7d-c9da4f47ef19.md) · *ft*
+- [Brevan Howard profits slump as hedge fund misses out on macro trading boom](4f388320-ba99-4678-8936-075086e494f1.md) · *markets*
+- [HSBC settles French dividend trade probe for €300mn](8ea9effd-551c-45cf-a2b1-1d0cae95bf76.md) · *ft*
+- [Strategic supplication is Europe’s only Trump policy](1439dce5-00a5-4010-bd9a-385a918bac1b.md) · *ft*
 - [The AI Shift: Agentic AI is coming for quantitative research](91836acb-ab0c-4680-9dcf-c4de9e9917c5.md) · *technology*
+- [Lebanon says it has completed first phase of Hizbollah disarmament](bc0e54b7-ed70-47b2-a79f-80700b669603.md) · *ft*
+- [Orphans theatre review — a compelling revival of Lyle Kessler’s menacing three-hander](14ce8f99-eef2-49e4-8c62-98f4b7ed4854.md) · *ft*
+- [Blackout in Ukraine leaves 1mn without power in freezing weather](d0b501d1-6979-45fe-ad26-a7bd8ce96194.md) · *ft*
+- [Lazarus — David Bowie from 1980s nadir to creative renewal](f08df311-ccb2-4389-859f-9f026cf542e3.md) · *ft*
 - [For now, autonomous vehicles still need humans](ce5b7d8d-f3b7-4a82-8461-ff5c49628d62.md) · *technology*
+- [‘Wildcatters’ race for Venezuelan oil deals ahead of wary western majors](34b476fe-ddc8-4cfb-b1cf-acf8ffde5ca5.md) · *markets*
+- [Moscow says US seizure of Russian tanker risks military escalation at sea](7369b0d4-0f8d-4214-a0de-ba8e3a47b2f8.md) · *markets*
+- [FCA to implement four-point ‘traffic light’ system to show pension fund performance](2458e8dd-080d-41b6-8c6c-58c0fc03bcde.md) · *markets*
+- [FT quiz: the week in news](d6407948-3df8-4cf4-b3b6-30485c62f58e.md) · *ft*
+- [The most feared man in Venezuela vows to ‘battle’ the US](0c73c29c-f4ce-44c3-9ea8-f6265c065635.md) · *ft*
+- [Giant film review — boxing biopic stars Pierce Brosnan as coach to Prince Naseem](a25a9dcd-73c1-4228-a6f4-3665cafc5719.md) · *ft*
+- [Oh, Canada film review — Richard Gere plays a patriarch confronting death and his past](dff38ff5-28d7-44d8-81c9-539a3dd4d192.md) · *ft*
 - [Terry Smith tells investors not to expect returns every year](268418d6-7303-4640-bdce-296d9b396732.md) · *technology*
 - [The future of PCs in the age of AI](8e025895-cd24-4c99-a901-3161959fa041.md) · *technology*
 - [Greenland-linked stocks jump amid Trump takeover threats](523a6271-c77d-4d98-a6a1-7df4ab79325e.md) · *equities*
@@ -22,3 +61,12 @@
 - [Starmer vows action against X over Grok’s AI sexualised images of children](f62e2830-7901-42b2-8ca5-c81cfcb7142c.md) · *technology*
 - [Putting the US AI boom(let) in perspective](918fbc46-56a9-4225-b2cd-77fb4a532218.md) · *alphaville*
 - [Private equity should polish up its good-neighbour credentials](32f708af-2929-4fc0-9562-537e3d47bd03.md) · *lex*
+- [JD Vance defends ICE killing of woman in Minneapolis](a31656fc-eab2-4620-8a57-b5158bced0ae.md) · *ft*
+- [Glencore and Rio Tinto resume talks on $260bn mining megadeal](33b05a8b-9de0-4e70-8530-7237df1bf0d9.md) · *markets*
+- [Venezuela starts release of ‘important number’ of prisoners](cd5fc5c4-5c0f-42f1-9419-ff416979627d.md) · *ft*
+- [Merck in talks to buy cancer drugmaker Revolution Medicines for up to $32bn](93b4e80d-724a-4384-9e39-f6ff9474373a.md) · *ft*
+- [UK to exclude financial services from push for closer EU alignment](8d9aca04-5675-4d38-bf22-1fcb2f1a862b.md) · *markets*
+- [UAE cuts funds for citizens keen to study in UK over Muslim Brotherhood tensions](f256cc27-b80f-4fce-88cf-e80cb2451ef5.md) · *ft*
+- [FirstFT: Glencore and Rio Tinto discuss mining megadeal](3c9f8007-6692-457e-8d44-2ae461f7f156.md) · *ft*
+- [Trump says US housing agencies to launch $200bn mortgage bond-buying spree](0bf6b04c-8c21-40f1-8960-d76b033450fd.md) · *ft*
+- [Iran hardens crackdown on protests](0e1762e0-8aa6-44b5-977c-0865ecdcbb7d.md) · *ft*

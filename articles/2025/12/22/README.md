@@ -1,14 +1,45 @@
 # 2025-12-22
 
-10 articles · [December 2025](../README.md)
+41 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,246](77752ef4-2bc6-4dbb-a736-1878ce7068b8.md) · *ft*
+- [Letter: Whale oil or fossil fuels — both are catastrophes](97fba304-8a2c-48f8-8a6a-daac680ff2f3.md) · *ft*
+- [Letter: EU Digital Networks Act is test case for single market](1269347c-7fc9-41e9-814c-2cc9ae092ad1.md) · *ft*
+- [Letter: ‘Doppelgänger’ economies don’t capture Brexit reality](73e4949b-044c-411f-8bf2-3852be3c4a56.md) · *martin-wolf*
+- [Letter: What an apt name for Meta’s new AI model!](5555173a-4bc6-4a8c-9234-8471400b2ef3.md) · *ft*
+- [Letter: The minimum wage has been a UK policy success](48304932-9ae7-4acc-bc6e-d600a87a7a25.md) · *ft*
+- [Tech Tonic: Defying death](db86efe0-902d-446c-878d-68b374cc6edf.md) · *ft*
 - [The stock market winners and losers of 2025](0f5daafb-ac66-48f4-85cb-ebf63369ef66.md) · *equities*
+- [London’s best new restaurants of 2025](d2ffc108-3cd5-4dd9-9dc1-e34a2eb195d4.md) · *ft*
+- [Diary of a garden rescue: Patrick Grant heads to the blacksmith](0b271695-094e-46d6-8eb8-95ab8c4e7641.md) · *ft*
+- [Is Switzerland losing its place in the world?](3e04ace0-f16a-4d6b-b910-4f037e2ccfb4.md) · *ft*
+- [BoE alternative scenarios failing to bring clarity to rates policy, economists warn](71cb3860-55c4-4271-b65a-ac0ae0faa0b9.md) · *ft*
 - [Europe’s banks turn to private equity for M&A without tears](31ea0d4b-59d8-45dc-8875-fc07761fce3c.md) · *lex*
 - [US mortgage lenders insure against artificial intelligence screening errors](9317776f-c7fb-4798-86f2-8edd1fba9274.md) · *technology*
 - [What David Ellison can learn from a hostile bid battle of his father](b06b03e4-4ee1-4cb8-9f9b-bd300b94ba29.md) · *technology*
+- [Binance allowed suspicious accounts to operate even after 2023 US plea agreement](5d8af345-d593-47b1-85ae-758ee60e9a89.md) · *markets*
+- [Apollo cuts risk and stockpiles cash in preparation for market turmoil](b315e80e-9e8a-4693-b860-bf87574cfa36.md) · *markets*
+- [UK cannot ignore deep-sea threat from Russia, head of Navy warns](3518c4c2-4589-4d25-b4bd-6f5608c0720a.md) · *ft*
+- [Hawkish Fed overtones not expected to last long into 2026](f70b31fb-8a81-4c69-920c-03254c5df67e.md) · *ft*
 - [The best of FT Alphaville, 2025 edition](c5e120cd-494e-4eef-a620-35fed8d62d27.md) · *alphaville*
+- [The asset management year in review](3f616958-4719-485c-9757-4d909327b193.md) · *ft*
 - [The year in review (part one)](ddf7aef6-b466-40f5-b456-5618a703cffc.md) · *unhedged*
+- [North Sea operator Harbour Energy buys Gulf of Mexico oil company LLOG for $3.2bn](b19202d2-c0e0-4d24-aa2d-4cde9220f303.md) · *markets*
+- [Russian general killed in Moscow car bomb](2976e516-262b-4ac8-b99d-b2c7cc93ef95.md) · *ft*
+- [China hits EU dairy industry with levies of up to 42.7%](02f13379-a996-4849-a597-7be95c4beadd.md) · *ft*
+- [Gold and silver hit record highs on geopolitical tensions](99899de1-bb19-4a5b-8432-cbd8009c55e3.md) · *markets*
 - [Don’t forget the other hostile bid battle in US media](74bf1cdb-c9d5-44a8-81c8-adbcb546913a.md) · *lex*
+- [James MacMillan’s Christmas Oratorio — a spiritual journey filled with emotion](6e165219-7582-42ba-8dc1-e649df235e43.md) · *ft*
+- [When F Scott Fitzgerald’s Christmas wish came true](dfe8f1fe-bf38-45e9-8f47-5ba64eaab3ff.md) · *ft*
+- [When We Are Married theatre review — JB Priestley’s classic comedy gets an exemplary revival](8e61d040-6a2d-414a-8153-ba4e5b49be7f.md) · *ft*
+- [Pink Floyd reunite two sections of ‘Shine On You Crazy Diamond’ for a masterpiece of epic proportions](13b10460-1eb1-4bee-b7a2-905d94b35919.md) · *ft*
+- [Larry Ellison gives $40bn personal backing to Warner Bros Discovery bid](4df74892-456a-47aa-a80f-77d1360571a2.md) · *ft*
+- [HSBC hires former Citi executive who clashed with Andy Sieg](733ab6c2-e5b8-4daa-8bb8-153a9b8250b6.md) · *ft*
+- [Middle powers face a new age of uncertainty](9fb8a447-5693-4316-9041-7955b241591d.md) · *ft*
 - [Social media is taking us back to the Salem witch trials](73028419-e054-4a5b-818e-80cded847d45.md) · *technology*
+- [Bowie: The Final Act is a sketchy and unfocused affair — film review](318e0e3d-35b7-4056-9e67-1ac542ab728d.md) · *ft*
 - [Alphabet agrees to buy Intersect for $4.75bn](1fefa00c-408f-4b46-a54e-44b95fc21630.md) · *technology*
+- [The year of the tariff](774e7180-48b6-4813-969d-845462f5838f.md) · *ft*
 - [Britain’s bargain takeover market](9cd7aa77-8eaa-4f63-8e34-7835b620a6ad.md) · *ft-view*
+- [Canada names Mark Wiseman as US ambassador](657f1736-8d19-4707-a8a2-fcdd4d3ed271.md) · *ft*
+- [UK exporters increasingly dissatisfied with EU trade terms, survey finds](b3d32e58-fbc8-415e-8c96-2c2a0a680f99.md) · *ft*

@@ -1,15 +1,50 @@
 # 2025-10-18
 
-11 articles · [October 2025](../README.md)
+46 articles · [October 2025](../README.md)
 
+- [China’s crackdown on unregistered churches angers US](26a6a6e9-329d-4bce-9e25-1c37138e0933.md) · *ft*
+- [Transcript: How Stephen Miller is defining Trump’s second term](cc109754-6014-46e2-bb47-a750532c5bf2.md) · *ft*
+- [Art Basel Paris 2025](ff8159fb-a221-47b2-b03b-50847ee9a4ac.md) · *ft*
 - [Brahms: Ein deutsches Requiem album review — weighty seriousness](0344d68b-933f-4fa2-9d9a-ce8cd67e8c74.md) · *ft*
+- [Beyond the tulip — what else to plant for spring colour](62048a69-f515-417d-82ba-00b67e2ca813.md) · *ft*
 - [Mythical, sculptural and wiggly — autumn’s furniture debuts](66547107-686f-44f7-beac-8723de90a0ec.md) · *ft*
 - [Every Screen on the Planet: The Secret story of TikTok — a power grab, one clip at a time](e29b8e1d-b716-4fae-be77-70566b3fefe2.md) · *technology*
+- [Marina Warner: Can stories help us face our worst fears?](8213e513-c3e9-45f3-9669-ce32d8eea3d9.md) · *ft*
+- [Yakir Arbib and Conti Bilong: Afro Baroque album review — clattering rhythms](3b468b20-9737-466b-bc8d-3781ffd43596.md) · *ft*
+- [How Jack Holden remade The Line of Beauty for the stage](de456962-7189-464f-8039-dd313f3e8ed4.md) · *ft*
+- [Yo dice! Shaking it up at America’s largest board-game convention](197145b5-cdae-4eb1-b24e-4766cfeecad2.md) · *ft*
+- [My pilgrimage to the home of Lego](d60f75b6-664c-4a38-8e2e-509b279d04fe.md) · *ft*
+- [How to be a ‘good gringo’ in Mexico City](ff89529e-a3a7-4fe6-8a9d-9cc8dcac8356.md) · *ft*
+- [A reassuringly good Anglo-French neighbourhood restaurant — Jay Rayner reviews Brasserie Constance, Fulham](d20dbbf4-324f-4cb0-94c9-ce39b4e2a02c.md) · *ft*
 - [La Fille mal gardée is a comic masterpiece — and an accident waiting to happen](acc2441a-b672-409b-936a-01bc297f00de.md) · *ft*
+- [Mobb Deep rapper Havoc: ‘Hip-hop is a contact sport — it’s not for the faint-hearted’](d51b41fc-755d-453d-847f-ac468fa013fc.md) · *ft*
+- [How our brightest minds get trapped in the City](f01c0d6d-9546-4c3d-b1f0-18adc301ce11.md) · *ft*
+- [Chianti Classico remembers its roots](79a8eb80-b1de-48e8-b236-7f68e0aa890d.md) · *ft*
+- [Lynsey Addario: ‘Does it matter if a war photograph is beautiful? I need to get people to pay attention’](90cb68dd-6d19-4b4f-af0f-52ce17dd2b8d.md) · *ft*
 - [An unlikely couple, a doomed affair and their €64mn ransomware scam](6cfaa72b-67e2-4f48-9521-cb7262bf35d9.md) · *technology*
+- [Talent, luck or hard work: which matters most in the creative life?](1a4fda41-0866-4383-89c3-d97435c519ab.md) · *ft*
+- [Vestas shelves Polish turbine plant amid weak European demand](981c399e-a4a1-4107-9601-0a4740e583e8.md) · *ft*
+- [Younger workers: it's time to turbocharge your pension](464e6b8a-ff7e-435b-9a50-f7b4fb6fd3e7.md) · *ft*
+- [Reader callout: have you had your home insurance claim rejected?](fbf34b21-b9c3-4635-926b-fae947236480.md) · *ft*
+- [Enter the season of the witch](1e9e05cd-99c8-4024-b444-0b3e1d0d620c.md) · *ft*
+- [Cycling fashion group Rapha prepares for long climb back to profit](8b55d109-1507-4cfe-a752-1451f802aa96.md) · *ft*
+- [Trump and the return of Great Man theory](2b4b89f3-8594-47d9-9947-75ae41b1d45b.md) · *ft*
 - [The remarkable redemption of St James’s Place](4c62ab5a-1caa-4c06-a53f-56ae469d7c05.md) · *markets*
 - [Trump had to choose between Israel and Qatar. He chose Qatar](addc8c16-4d41-45a6-9573-78f175df73b8.md) · *ft*
 - [Why luxury EV sales are still in first gear](c5cff2d7-b682-43c2-852f-f7852b4c8b08.md) · *lex*
+- [Why are parents behaving so badly on the sidelines?](74406a56-4367-4e48-8fb5-2b502771f4c8.md) · *ft*
+- [HMRC steps up pursuit of unpaid tax on crypto gains](508ae3e5-5529-4851-ada4-04744716f116.md) · *markets*
+- [Royal London and M&G to enter Europe’s active ETF market](eb78e886-c552-41a2-a482-8fd8e09d2d54.md) · *markets*
+- [Free the government’s hands by taking back its fiscal brain](16472c25-9645-4b4d-ae5f-50f90dab68ec.md) · *ft*
 - [Could AI help identify skill in fund managers?](23992b20-f00f-4fba-b466-01a7476a1744.md) · *equities*
 - [Apple boosts sporting ambitions with $700mn F1 media deal](daa1fb2d-3328-466b-97b4-6f1fe5815b69.md) · *ft*
+- [Hamas returns bodies as fragile Gaza ceasefire holds](98ab4c27-27e4-47f8-a927-082d05dd682c.md) · *ft*
+- [The prisoner Israel won’t free](75e7d19a-09c3-4f18-9ffc-be02be82fb8e.md) · *ft*
+- [HTSI editor’s letter: unleash your inner environmental activist](130b5f0a-c495-4946-8b3b-5fee7604341e.md) · *ft*
+- [Europe slowly awakens to its entry into US-China wars](f03d5f8b-08fe-4294-baab-ccce4b4f99b3.md) · *ft*
+- [Morocco’s ‘Gen Z’ activists renew protests](46f52aca-c1d3-4db1-9d1c-b18759247bd8.md) · *ft*
 - [Blackstone says Wall Street is complacent about AI disruption](35d80b4d-eecd-424b-9350-8da138036d7e.md) · *technology*
+- [Donald Trump aims to topple Venezuela’s leader with military build-up](bd217091-84bb-4af2-b08b-9d9556dbb6d6.md) · *ft*
+- [Bailey warns of long-lasting growth drag from Brexit](4d35b1cf-089f-496d-a1de-555149d3eb4e.md) · *ft*
+- [Kering closes in on €4bn deal to offload beauty division to L’Oréal](49ffdf9e-b971-4285-b63c-90e2e371d112.md) · *ft*
+- [Sunday Number 115: US Puzzle](bc356f39-f73a-4455-ba6e-8e40178ae31e.md) · *ft*

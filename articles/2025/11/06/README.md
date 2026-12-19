@@ -1,27 +1,105 @@
 # 2025-11-06
 
-23 articles · [November 2025](../README.md)
+101 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,206](76a36d87-1704-435d-8fc2-8648beaf61b4.md) · *ft*
+- [UK minister says ‘lessons learned’ after Ajax armoured vehicle declared safe](26ab4928-8af2-4316-826c-cb8b551eba23.md) · *ft*
+- [Letter: What Gulliver discovered about perils of immortality](cc17ab59-b478-4f1e-9f1b-1b8239e3dd4b.md) · *ft*
+- [Letter: The ‘can-do’ confidence in evidence at Sizewell C](49a2c06d-7678-4acc-9424-94f34d193d41.md) · *ft*
+- [Letter: Memories of the British Council library in old Mumbai](d083212b-0833-4d5c-bc10-80d97f091b14.md) · *ft*
+- [Transcript: Supreme Court questions emergency Trump tariffs](63836d7e-33c4-41fb-9af3-4fde38968546.md) · *ft*
+- [Donald Trump and autocracy in America](4bbfbfe8-f0fc-4242-a5c8-7f37f4d012a9.md) · *ft*
+- [Backlash leaves diversity executives facing career uncertainty](21c21cd2-4bb3-4e02-9dc8-d2849ca61457.md) · *ft*
+- [DEI isn’t dead, it’s just reincarnating](307c3919-3880-4019-8b20-4d7b07496e43.md) · *ft*
+- [Why Latin America can’t quit oil](f85a5c80-6a06-4883-b784-223af5467f36.md) · *markets*
+- [Zalando’s diversity and inclusion advances are by design](48822628-705d-4412-820f-dedcaef6f27c.md) · *ft*
 - [London should embrace its status as a haven for dull IPOs](0a916a58-a99b-46d5-9b70-76c6d0ac5c27.md) · *equities*
 - [Are bubbles good, actually?](e860d0b3-1b06-40fb-ae0a-0070a4f5e4bb.md) · *technology*
+- [Postcard from Manchester: a Landmark Trust retreat at the heart of railway history](364c335c-4e72-4498-9b49-8c83ae31396f.md) · *ft*
 - [China’s flying taxi leader aims to launch airport services within 3 years](c0f8fbc4-32fa-4ab3-94aa-0e8f73c67f95.md) · *technology*
+- [Javier Milei defies calls to float Argentine peso freely](b22f4076-3cb9-400c-98b3-071058219b9a.md) · *markets*
+- [Rosalía: Lux album review — a daring journey from the rave to the opera house](8e0319e2-88db-4bb3-b268-9beba215dc47.md) · *ft*
+- [Switzerland is crossing the crypto Rubicon](636531c8-89e9-489d-8de8-84ce43128955.md) · *markets*
+- [Santander to appoint insider as next UK boss](ac97cfce-064b-43a9-80ff-9b11131fa2bb.md) · *ft*
 - [Shares in rival robotaxi start-ups tank after Hong Kong listings](01214cfd-4583-4e83-b411-bd955be58bb0.md) · *equities*
+- [Brussels tweaks budget overhaul in bid to stave off parliament rebellion](4e01edbb-40c3-47d2-b8db-5185e2816250.md) · *ft*
+- [Singapore bank sets aside record $470mn provision for Hong Kong property loans](275e8716-8f03-419a-94b3-bcc402939e20.md) · *ft*
 - [Why the Fed’s balance sheet may grow again](3cd43bba-35ca-4b23-8c1c-c8aa1824f341.md) · *unhedged*
 - [The US training humans and robots making AI](bd39df47-9bac-49ce-b1a2-dc38c76e4d55.md) · *technology*
+- [Diageo cuts sales and profit forecast on lower US and China demand](f9422f7a-5387-4b57-a741-23b9c01d73ea.md) · *ft*
+- [Europe risks ‘health sovereignty’ by underpaying for drugs, says AstraZeneca](6c6a99de-140e-4118-9868-f56149305e40.md) · *ft*
+- [ITV blames late Budget for sharp fall in advertising](e9d56e0d-0759-49e6-8f8e-30c0cdcc302c.md) · *ft*
 - [FTAV’s further reading](30422940-ea5f-4075-bfec-5396acec77ea.md) · *alphaville*
 - [AI pioneers claim human-level general intelligence is already here](5f2f411c-3600-483b-bee8-4f06473ecdc0.md) · *technology*
+- [Wood Group shares jump after five-month suspension ends](a8dba7d6-6301-4b32-bb69-b36e909d086b.md) · *ft*
+- [Modest pay growth unlikely to shift the dial on Bank of Japan rate rises](932cf850-2283-4805-a50a-0bbcc25632d6.md) · *ft*
 - [Utah’s First Brands whale even leased the office furniture](b49270da-91bf-47f3-8f2d-c065c3400bf9.md) · *alphaville*
+- [UK construction activity falls at fastest pace for 5 years](8416d37d-f37b-4fea-8b3a-f8b62ec07872.md) · *ft*
+- [Accounting firm BDO and two former partners fined £6mn for misconduct](0d8f8431-f5ba-4df3-98e4-c9ba3df90ddc.md) · *ft*
+- [What makes a bad book](a5751c25-07f6-41bc-9ff3-3e7a9fe407a2.md) · *ft*
+- [The US can’t force Asian countries into its trade camp](62e54b1e-1558-4692-b825-c4a6d08f8bc4.md) · *ft*
+- [The quest for an anti-Trumpian economic consensus](f990f9ad-d4e9-4b28-b010-db9f65785681.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](1bec2d64-3d14-4d3c-b388-647cd804f36a.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](240dad3d-01c2-4937-9034-fbeca63f5907.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](29a53953-e7b9-4192-b730-47475d0e2fa4.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](2d261918-f383-4eb0-843d-a519e313055b.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](3f28b178-bcda-4ad3-b2e7-3ff6bf7419c5.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](49261840-2346-4cee-a25b-81560c99251b.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](4e49409c-1ee6-4572-9690-5a954dc05d34.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](62b82a92-da3e-4bcc-8483-89cc726c6d7f.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](63087dac-7d89-41f6-a420-0846b3612c92.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](69f0c5f7-f214-43a5-9679-da6f9e221636.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](774a0223-912d-4008-a9d2-15fbea2a0b09.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](9558b6ff-3fa9-4da9-80bb-67be07e1f153.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](9f3ebd01-39b0-4023-b32e-c389e5a4106e.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](a0941827-3e40-4a95-b926-47c5102d3edb.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](a1012b62-56ce-4ce8-a816-bd2cfbd39366.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](a8ae9520-8651-46b9-9f7e-e144db4cbd4c.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](ab8122f1-b691-42b0-b108-5bae6a7517df.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](b9a705e2-457c-4b95-97c5-7fccd5b6e71c.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](bd6a8cc5-5ec5-4091-8bb4-ee8ba841520d.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](c504156f-ce44-4740-8b14-085270a91aae.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](d613fc80-6acb-4070-90d0-707e0aed2774.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](d7c6a4c1-bba0-400d-b558-9a2efe549812.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](e47c6434-1e24-44c0-81cd-3925b5af7374.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](ed28c65d-be2a-4337-a7bc-653cd2c25ac9.md) · *ft*
+- [Donald Trump steps up military threats against Nigeria over attacks on Christians](1d065078-d513-4547-b4f3-805ec17ee4cb.md) · *ft*
 - [Your next job interview could be a fantasy simulation](f9872b1a-5726-41fb-88e5-2ea870102b3b.md) · *technology*
+- [How virtual power plants could meet data centre energy demand](8eeb23ce-3588-4104-9fce-b5ff395e310b.md) · *ft*
+- [The Silver Book by Olivia Laing — love, illusion and Italy’s movie maestros](507b0d34-9a01-4a56-a5d4-f27609ffae80.md) · *ft*
+- [David Lammy under scrutiny over his account of accidental prisoner releases](1769a516-5d9e-4cb5-b6aa-e1ef2e3f8c93.md) · *ft*
+- [Death by Lightning review — elegant Netflix drama tackles the life and violent death of a US president](af52b5cd-0c0c-437b-a5c0-5e2b3bd157d5.md) · *ft*
 - [The AI Shift: should LLMs be allowed in the classroom?](057cbea2-2b84-45a3-a9d8-ca59986d47ae.md) · *technology*
+- [Bank of England opts for dovish hold](2baff734-b632-4c77-ba8f-5f8209c3fea4.md) · *ft*
+- [The inescapable logic of Labour’s choices](00a57168-d04d-49cb-a8f9-71c3cc25e46f.md) · *ft*
+- [Somali pirates board first ship in 18 months](95a4250f-1a92-4f3b-82b5-1b21a4f2828e.md) · *ft*
+- [Life insurer Brighthouse agrees to $4.1bn takeover by Aquarian](253e930c-05b4-4a44-9136-126d49d434f7.md) · *markets*
+- [Louvre spent too much on art and not enough on security, audit finds](15f300e9-2f04-4885-8d81-40aaaab57423.md) · *ft*
+- [Crypto exchange Coinbase fined €21.5mn by Ireland’s central bank](21f15153-5f72-4860-97be-74b6c1ad0a60.md) · *markets*
+- [Carmakers slam UK’s plan for EV pay-per-mile tax](8c8552f2-13e3-417e-a90d-b55074f95fe6.md) · *ft*
 - [Tesla shareholders approve Elon Musk’s $1tn pay deal](47ac6557-7ded-4f63-a767-173459a4df68.md) · *technology*
+- [Donald Trump and Republicans react to ‘shocking’ election results](a2518def-9c44-47c9-aa07-5619e1d6d2cc.md) · *ft*
 - [‘Best way to describe the market is bonkers’](8e21d389-64bb-42cc-b52d-48203837979f.md) · *alphaville*
+- [Number of British workers underpaid by employers falls sharply](c3c682dc-fe73-42fe-aa55-86a0f6a5c4f8.md) · *ft*
+- [Baillie Gifford winner Helen Garner — ‘I’ve been walking around like a stunned mullet all day’](7c34728f-7e1f-43be-86d0-3ef413976a3c.md) · *ft*
 - [Who’s right about AI: economists or technologists?](60dfa917-c5e6-4b9b-9cdb-a30692a29527.md) · *technology*
+- [Greece deepens US energy ties with first gas exploration deal in 40 years](a13acf49-c33c-474e-9f91-016fb49a1a9f.md) · *markets*
+- [Novo Nordisk challenges Pfizer to raise offer for obesity biotech](52216b29-9f22-4338-85a7-eacfc33103a1.md) · *ft*
 - [Force AI firms to buy nuclear-style insurance, says Yoshua Bengio](181f6706-1b23-4691-96bd-db3ae2e3e6bf.md) · *technology*
 - [US stocks slide as tech jitters return](a05ce491-9b32-4de9-b878-b34805a861a3.md) · *equities*
+- [The Choral film review — Ralph Fiennes leads an immaculate cast in wartime choir drama](2c667901-ac23-489c-a28c-d38636883b5b.md) · *ft*
+- [Train Dreams film review — Joel Edgerton and Felicity Jones in a lyrical tale of rural American striving](e958c682-ef34-406e-aaae-d24191b48143.md) · *ft*
+- [Anemone film review — Daniel Day-Lewis’s magnetism can’t save his son’s directorial debut](4a590ff8-3153-400e-985e-965200af7614.md) · *ft*
+- [The Marbles film review — documentary puts Parthenon sculptures under scrutiny](60e8b7f0-9547-4c9f-bcd5-06739159267f.md) · *ft*
 - [Fried chicken wars shake up fast-food pecking order](76696ef0-eef2-4d82-9285-191b18c54a16.md) · *lex*
 - [Why are people being mean about Egan-Jones?](cf2aa75c-96b4-4212-80c4-bd8968087936.md) · *alphaville*
+- [US adds silver and copper to ‘critical minerals’ list](446ebefe-1b8e-4e2d-9bff-6110fcac2dfc.md) · *markets*
 - [Sequoia’s shake-up may be a VC turning point](1d8f4e92-bda6-4bc6-8aa6-3315b416b053.md) · *technology*
 - [A horrific massacre in Sudan](9472414f-0a42-4bdb-8195-f423354ac22e.md) · *ft-view*
 - [A good boss is hard to find when industry dynamics reverse](fa2215f4-50b2-4c33-991b-415db346d872.md) · *lex*
+- [Messina Group seeks to sell stake in lobbying firm co-founded by Peter Mandelson](658079a2-41c5-414f-b36b-218b3451aef3.md) · *ft*
+- [DIY data](e0680faf-bdf6-4738-9b78-c723002cf2e2.md) · *ft*
 - [Sam Altman says OpenAI is not ‘trying to become too big to fail’](5835a5a3-36db-41d7-9944-d9823dbdffc5.md) · *technology*
 - [Maker of Grand Theft Auto again delays release of latest version](f0f4b57d-1fe9-4db7-9db1-4361662c3824.md) · *technology*
+- [Gunvor drops bid for $22bn of Lukoil assets after US moves to block deal](19e5e9ce-781b-450f-aac0-f11bb404fb9b.md) · *markets*
+- [US money market risks new bout of stress, Wall Street banks say](f4702f27-a632-459c-b518-aece20f1665e.md) · *markets*

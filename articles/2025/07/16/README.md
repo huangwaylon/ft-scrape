@@ -1,6 +1,6 @@
 # 2025-07-16
 
-109 articles · [July 2025](../README.md)
+111 articles · [July 2025](../README.md)
 
 - [Letter: BCG’s Middle East work could deter top talent](50e4850d-2df6-452d-a01e-ebd9290e681a.md) · *ft*
 - [Letter: Surfing a heatwave](b62f165e-01d3-49b8-ae5e-f390ebb4bce0.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Nato plan is chance for a networked defence system](2998163b-bb65-48ff-a115-a4835c18f1da.md) · *ft*
 - [Letter: Britain must learn from Greece and cut spending](61d37779-e635-498d-993f-adcbb82e789e.md) · *ft*
 - [Letter: Texas flash floods hold lessons for next time](aa8b393f-1257-4434-9ea2-8f51b8d3dc04.md) · *ft*
+- [Letter: Put children’s wellbeing above corporate profit](c91b7809-385c-47fa-b578-3bd6bb2be72d.md) · *ft*
 - [Letter: Weakening EU deforestation law sends a dangerous message](349a4ca1-c723-4b97-b86f-ad7503b6e02d.md) · *ft*
 - [New York’s Zohran Mamdani wins over some of the city’s business elite](f172fc63-422f-4016-a0b7-ac155eb50f81.md) · *ft*
 - [Tree vandals sentenced to more than four years](93aea569-a23c-4f29-b7d4-ddef57e8b0ff.md) · *ft*
@@ -17,6 +18,7 @@
 - [Inside BCG’s Gaza work scandal](c46c8384-5769-4223-a1c2-e6671744aeca.md) · *ft*
 - [Iran’s rival factions trade accusations after Israel war](d1ca58cb-7243-4fd1-803e-de4ee61a36fd.md) · *ft*
 - [GM’s Korea plants leave Detroit carmaker fully exposed to US tariffs](0a4cf785-f872-43fa-95d6-cc580361aadb.md) · *ft*
+- [‘Guests want to feel transported’: how to decorate your holiday rental](0646db34-c861-4d6d-b15e-0edd33c749e4.md) · *ft*
 - [How a decade-old Italian scandal landed at door of Deutsche Bank’s CEO](165edc5b-3b74-4036-ad89-576843dc61c6.md) · *ft*
 - [We Are Green and Trembling — the haunting, hallucinatory story of Antonio de Erauso](7c0709fa-7d34-4c2b-ab09-22bf6230d906.md) · *ft*
 - [Investors rage over Vietnam’s alleged breach of power contracts](dc3ea035-bdeb-4cb8-978f-834cb958b61e.md) · *ft*

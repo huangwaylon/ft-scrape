@@ -1,6 +1,6 @@
 # 2025-06-30
 
-100 articles · [June 2025](../README.md)
+101 articles · [June 2025](../README.md)
 
 - [Letter: Erdoğan’s pain? Try again](f5eefa71-d8b7-41dc-899c-11aa04e96003.md) · *ft*
 - [Letter: Eurobonds are a bridge for capital to flow into Europe](286f05a0-94bc-4acb-abaf-4a7b0ed112a5.md) · *ft*
@@ -14,6 +14,7 @@
 - [See a physio, quit the fizzy drinks: employers intervene to stem ill-health exodus](deab2dc4-b202-408c-b4ef-a5dc5cacef54.md) · *ft*
 - [Chilean left picks communist presidential candidate in face of far-right surge](0d201c3f-5aaf-41ed-a633-af9adb41a36f.md) · *ft*
 - [Canada scraps tech tax to advance trade talks with Donald Trump](4cf98ada-7164-415d-95df-43609384a0e2.md) · *ft*
+- [Transcript: US banks are hungry for deals](d8edf9d6-1abe-4ba0-a5ca-dada256d0f77.md) · *ft*
 - [US banks are hungry for deals](0fb717da-cb79-4ecc-9474-bf449f80cc90.md) · *ft*
 - [Liberty’s Japanese love affair – a 150-year-old relationship in retail](e2971661-7f43-4cfa-b212-aca177235f3f.md) · *ft*
 - [Hot properties: six island homes in the British Isles](5af54283-0474-4d1a-9c3e-7e2262419ead.md) · *ft*

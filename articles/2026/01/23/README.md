@@ -1,24 +1,55 @@
 # 2026-01-23
 
-20 articles · [January 2026](../README.md)
+51 articles · [January 2026](../README.md)
 
+- [Letter: The sans-culottes didn’t believe in dry January!](7a56e668-3802-43cb-9341-dc1ba0c60e5a.md) · *ft*
+- [Letter: A ‘headache’ UK can exploit during its G20 presidency](3d67bf4c-89ff-4503-908c-ccf682f9a10b.md) · *ft*
+- [Letter: Nobel Prize: the original non-fungible token?](4001256e-705b-4e16-a3b1-d9ac296f82eb.md) · *ft*
+- [Letter: Recalling Turing’s debt to Polish cryptologists](47ee92f9-39a8-4778-9dbe-5359d531c6c4.md) · *ft*
 - [India’s economy looks reassuringly boring as budget nears](aa839008-099c-467c-92d4-a9b9ca0dbd56.md) · *technology*
 - [TikTok finalises Trump deal to stay online in US](b905cb50-3093-4273-b097-4cedc835fadd.md) · *technology*
 - [Trump’s TikTok deal is a gift to China](59b91fc8-03a1-48df-9821-e2fdff24bd33.md) · *technology*
+- [Why China’s women are having fewer babies](843416e9-749a-4737-bc10-fed664db0325.md) · *ft*
+- [Deconstructed watch: Andersen Genève Split Seconds Worldtimer](5bc1bb70-796e-4555-a2bb-6216d73f1ee0.md) · *ft*
+- [Why contemporary jewellers are gaining ground at Tefaf](8a0b9575-45f2-44ce-be35-fffcd79a709d.md) · *ft*
+- [Traceable gold brand targets growth after deal with net zero mine](c6b7f9f2-96a5-48c1-9ac3-ac6ae9a8a5d1.md) · *markets*
+- [The enduring allure of the Dakar Rally for watchmakers](a3a3ef52-a553-42b3-b785-a1e075c699fb.md) · *ft*
+- [Executive shuffle dominates annual LVMH showcase](02065e7e-f891-4009-b2b0-f03394ec1b4b.md) · *ft*
+- [Bank of Japan warns over rapid rise in bond yields as Takaichi dissolves parliament for snap poll](dd223012-dbec-4895-a32a-e0395d2bfb80.md) · *markets*
+- [Trump’s divisive 'Board of Peace’](7540aca9-1a33-448f-9621-949468a7de17.md) · *ft*
 - [The economy in 2026: What risks lie ahead? With Gita Gopinath](bff5274a-b015-4533-b796-664eba3b16dd.md) · *martin-wolf*
+- [All about eaves: inspired ideas to transform your attic](82db7ee5-4e18-4d45-8c46-dcc86b75b36f.md) · *ft*
+- [‘Poetry is my true métier’ — Blake Morrison on Afterburn](2eebf771-dfa5-4520-8cce-ae5c12352d70.md) · *ft*
+- [Can Israel’s opposition unite to defeat Netanyahu?](76b8230b-4b8b-4626-9d1d-f82e9630cebf.md) · *ft*
 - [EU green rules fail to boost funds’ ESG credentials, research finds](75355371-12a7-4063-9e41-cdd305d2abfe.md) · *equities*
 - [AI isn’t to blame for rising US electricity bills — but it soon will be](99866ae7-d1b8-4455-be70-bfd590f52cc8.md) · *lex*
 - [What business should be thinking about post-Davos](deb0b172-0e47-410c-b458-d4319877bcd6.md) · *gillian-tett*
 - [China’s fear of ‘selling young crops’ spurred review of Meta’s Manus deal](9496e2bc-f67a-4db7-b5af-f760fedeb666.md) · *technology*
 - [Netflix says Paramount bid ‘doesn’t pass sniff test’ as Warner battle intensifies](0542086a-f921-4e24-8b7c-df5777ef126d.md) · *technology*
 - [Crypto security company Ledger plots $4bn New York listing](380bde8c-9952-4302-83be-e0440855b8ff.md) · *technology*
+- [Do your retirement goals suffer from money illusion? Mine did](c160b06a-55eb-44f9-8898-ba981b602901.md) · *markets*
+- [Revolut scraps US merger plans in favour of push for standalone licence](908e261f-2b78-4798-8aa2-aff2e828d31a.md) · *markets*
 - [Donald Trump’s tariff ‘shock regime’ tests Wall Street’s mettle](cb1a8211-ac60-4cb2-b68f-955f3d0f98f5.md) · *equities*
 - [The (not-so) big Burnham bonds beef](4792417f-3eb3-4d84-af1d-3bd31993b5ce.md) · *alphaville*
 - [The Japanese yield panic](c1fb7620-aea6-49a9-b3d4-dd5d06f7c8fa.md) · *unhedged*
+- [UK business activity stronger than expected in January](8548b6f6-42c5-4f84-980d-8cce097cd0cd.md) · *ft*
+- [Ukraine must give up territory for war to end, Russia insists ahead of talks](40275f2f-e57d-479c-9ebc-8f0325d0cde6.md) · *ft*
+- [Bank of Japan delivers hawkish hold in January](116decec-84eb-432e-8424-7af13580dd94.md) · *ft*
 - [FTAV’s further reading](d9230100-80e5-4624-8f84-05bbc1278eff.md) · *alphaville*
 - [Shares in Czech ammunition group surge 31% on stock market debut](9796dc0a-6d51-4ce4-b67a-0c63ca3adf8e.md) · *equities*
+- [It’s snowdrop season. Here’s where to get your fix](6f7bb11f-b1e7-4b43-bb3e-19629fd92a30.md) · *ft*
+- [‘This won’t be easy’: the NFL’s plan to win over global fans](f1019e8b-a26a-4d12-9f77-029583a85558.md) · *ft*
+- [Do I still have to give up my seat on trains?](245b1008-ffe0-4f51-8e46-e2fad363d856.md) · *ft*
 - [FTAV’s Friday chart quiz](851111f9-eee3-4ef6-9b55-d4c9469aebfc.md) · *alphaville*
+- [FT Weekend Magazine Crossword Number 777](9c7978dc-58ab-4e42-be81-080c157832c6.md) · *ft*
 - [A better CAPE ratio](84b8a579-8634-47de-a421-a1eb39c8577d.md) · *alphaville*
+- [Mark Rutte, Europe’s Trump whisperer-in-chief](fe1aad9e-3bd0-48e0-98fa-33fab2fb91dd.md) · *ft*
+- [Starmer condemns Trump’s ‘appalling’ claim that Nato troops avoided frontline combat in Afghanistan](5e93ead5-5fa7-4cce-9c62-802c976fe4c3.md) · *ft*
+- [Would-be parents grapple with the unthinkable in Guess How Much I Love You?](1f1c9b12-cedc-4342-ada5-55659048c880.md) · *ft*
+- [UK and EU to renew talks on defence fund access](2be694a4-cab6-4907-aa27-8c5d5169277b.md) · *ft*
 - [The dystopian world of Donald Trump](2d508ca0-c8b6-4a59-985f-952ac20d5034.md) · *ft-view*
 - [Why credit card upstart Brex is selling out to Big Plastic](a009f986-f3c3-493c-965c-47f182ae62c1.md) · *lex*
 - [The Taco trade has eaten itself](5c1a2e77-6f41-4241-ad3e-66139f6dfac8.md) · *equities*
+- [Nigel Farage attended Davos as adviser to Iranian-born billionaire](7b405c28-f5b9-4bbd-b309-57243bc19ddf.md) · *ft*
+- [Goldman Sachs paid CEO David Solomon $47mn in 2025 as its stock soared](dc1b4c6c-8274-405c-8e61-f089cb211907.md) · *ft*
+- [The Traitors 4 finale — the most chaotic series yet, except for its master tacticians](6f0f96ea-8db3-4957-951f-00bd1042414e.md) · *ft*

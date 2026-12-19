@@ -1,27 +1,100 @@
 # 2025-11-27
 
-23 articles · [November 2025](../README.md)
+96 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,224](f76449d7-5877-4c8e-a7be-71e189ff4307.md) · *ft*
+- [Japan needs to end its dangerous debt delusion](fc79f9b2-59ab-43af-be60-aafb642f797f.md) · *markets*
+- [Letter: Let’s spend on deterrence now, rather than war later](fa73e4ab-b737-4414-9fff-33e5aed3cefa.md) · *ft*
+- [Stranger Things’ high-stakes final season is an escapist pleasure](a7fd4c6f-4eaa-4152-b7fc-b8a76132c180.md) · *ft*
+- [Transcript: Defying death — The origins of ageing](11e797f7-d6e0-43b2-8fec-85748f2f5a35.md) · *ft*
+- [European business schools gain from US pain](f85930aa-435d-4a14-b7ce-d803e76f240b.md) · *ft*
+- [Death toll hits 94 as Hong Kong reels from worst fire in decades](605707d6-f947-4ee9-9d6b-52d5f16ee9a9.md) · *ft*
+- [Transcript: UK Budget boosts taxes to all-time high](8b93fcdb-11a9-4593-854a-f1ed9e0862cb.md) · *ft*
+- [The voice of moderate America](4af0b526-f820-4af1-a0ae-ce0aa7c16284.md) · *ft*
+- [UK Budget boosts taxes to all-time high](63a51ff9-854e-40a6-b09d-f13709823e67.md) · *ft*
 - [Relx thrives by swapping journals for data](c7f17507-d36d-43c7-9a96-aa66534cf278.md) · *technology*
 - [AI video start-up takes wide-angle view to boost growth](215df8da-717b-4e5f-ac66-c02e142e6ad6.md) · *technology*
+- [Coface exploits data to foresee corporate failures](c33d04fc-01cb-4a4c-88a8-e2d7056dd0c9.md) · *ft*
+- [Coal stalwart follows old customers into low-carbon technologies](35593aa9-82ea-48f8-8bec-69b40301e221.md) · *ft*
+- [Female watch collectors carve out a space for themselves](a5026dd0-7ee9-4237-8c0a-ff28320fe882.md) · *ft*
 - [Data centre ‘monstrosities’ face community opposition in latest US hotspot](7f3950ad-9e9c-4c8d-bd37-755de1ca4b59.md) · *technology*
 - [China’s tech giants take AI model training offshore to tap Nvidia chips](96fe9898-a3a4-4a33-be1d-da06bdb6cb2b.md) · *technology*
 - [How Scottish campaigners are using AI to battle rural planning applications](810a1604-d2a4-4f6d-a266-35c07f970321.md) · *technology*
+- [Convatec revives itself after post-private equity slump](334c8b8f-b95c-4c5a-a6b0-382c23e3dba9.md) · *ft*
+- [Swiss politicians decry ‘gold bar diplomacy’ in Trump trade deal](36c94522-78c8-4520-9efd-9e4800fd38d0.md) · *ft*
+- [Turner and Constable face off exhilaratingly at Tate Britain](db7f2299-4fee-4a84-865e-25dfe9a3fc19.md) · *ft*
+- [How weight-loss drugs changed Thanksgiving](10b4882c-4f5e-4d68-9060-a49ebc9a0381.md) · *ft*
+- [Business school teaching case study: the First Brands Group collapse](e737866a-2329-4c6c-96f8-b176c27049c9.md) · *ft*
 - [Reinvention Champions turn challenge into opportunity](774a17f9-4c75-4f0d-8870-ccb169005ba6.md) · *technology*
 - [Agentic AI is the hacker’s new accomplice](9966d9e8-7fd3-4324-b57e-f02763795d29.md) · *technology*
+- [EU’s frozen-assets loan plan risks rattling markets, Euroclear warns](d870b430-e887-4a2a-9e73-187b60a2a63a.md) · *ft*
 - [Leonardo to unveil ‘Michelangelo Dome’ air shield system](4b2bf3ff-ace0-4d99-bcb3-74d19862d601.md) · *technology*
+- [France isn’t ready to send its children into battle](4d4816eb-9dcd-4482-8e0e-dcda299ec7ce.md) · *ft*
+- [Emmanuel Macron to relaunch French military service](48d1567d-c029-4122-8ec3-6562ef80ae55.md) · *ft*
+- [Tether: the $180bn gold whale](62a6150a-5b4c-4cc4-b175-9c80e2074e5c.md) · *markets*
+- [Transcript: The voice of moderate America](67a0af5c-9141-40dc-b999-5d0bef6ac105.md) · *ft*
+- [Bank of Japan faces finely balanced December decision](496e1e4e-cb8d-435e-b4bd-f72ce7b26bc2.md) · *ft*
 - [Belgian minister warns about ‘dangerous’ frozen asset loan for Kyiv](2ccf6cda-701f-41dc-bbed-2fd42d82a0a0.md) · *equities*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](0f796e6b-60db-455e-9ae0-58962d49d565.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](1a7108f0-f22d-4ac7-9533-c34c523170e9.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](38cb9ee0-46d8-4a44-96a7-2f97bfa2f8dd.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](6402bf8e-c6fa-4d10-b48f-b89e57051f37.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](710008a9-71eb-4a6a-9ee7-0716ea700b1e.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](77adedce-2ca1-42f9-a38f-a94be79397d5.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](8988ae3c-d73a-4cb1-bfb5-442349ef4d4b.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](8e73a7c0-174f-49ed-8c1f-4c816cd575b9.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](90317b8a-14e0-4170-874d-774e1dc8d54d.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](99dc2439-223a-41f4-a02b-f6e966570183.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](aca9338e-1ac4-4993-aa38-7a360eeb7a07.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](b4e228b2-56e7-415a-af8c-107dae4804b0.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](cd63a1bf-6d3c-4a68-a1f3-c8d569d9d41e.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](d4ed4ff0-54d4-4236-b029-9c3d7ec6e1c9.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](d5b71485-f612-4fcf-a744-31d4fd2724d0.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](e056c41f-0481-4dba-a107-edbc87a1c20a.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](e3e9a36f-6565-4899-980f-58908800dc78.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](e7175321-bd30-44b1-bef9-2cb1e443aaeb.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](ea780d2d-cc26-49b3-bbf0-c7c76bf25ad6.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](eec684a6-f317-4ea5-9a08-3b6c9f16bb70.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](ef47eea4-5041-4a09-931a-fa3964c56d78.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](f3c50c51-1682-424c-b214-a0e981da8527.md) · *ft*
+- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](f51f3ffd-eafb-4905-b171-41bb0b29291a.md) · *ft*
 - [The man who changed Foxconn and graphite ambitions in the US](1690832c-eaed-4f83-b52b-cb363199a4b6.md) · *technology*
 - [FTAV’s further reading](9513b77a-2c05-4711-ab46-c232e209a9dc.md) · *alphaville*
+- [JPMorgan to build new Canary Wharf office tower](11358be2-1fd7-4cbc-a584-948c79576b02.md) · *ft*
 - [China Vanke’s bonds plunge on fears of waning state support](6f18f918-113d-4e58-94a2-0abb61d81233.md) · *equities*
+- [Reeves has reassured the bond vigilantes but tests to come](de604e54-b9ea-48fa-9766-e31386067629.md) · *markets*
+- [Dad and Dolly – how an 89-year-old man with Alzheimer’s became a style icon](72d58023-84ce-4e3a-a62c-77593bd7e531.md) · *ft*
+- [UK gambling groups warn punters will bear the brunt of tax rises](4ecf130d-4253-4929-b12d-b8aab727bfd9.md) · *ft*
+- [The shows to see during Miami Art Week](b9787587-f37d-40f1-9f6b-451ad9b80884.md) · *ft*
+- [Wake Up Dead Man film review — Knives Out series turns to God and Scooby-Doo](f5523c2b-1525-460a-bc14-aa661607610d.md) · *ft*
 - [Can technology help us defy death?](c0ea340b-d785-4a30-b3ef-5dac13341078.md) · *technology*
+- [The OBR’s carelessness has damaged us all](b1afea24-70e8-46c6-8991-fbec0f5ee4e4.md) · *ft*
 - [The AI Shift: Is AI about to break polling?](1298a2cd-5623-480c-b30e-ff81fc5c788d.md) · *technology*
 - [Morgan Stanley thinks you should short Oracle](d2fd7846-9e79-431c-a91e-06cea8c809b6.md) · *alphaville*
+- [European gas hits 18-month low amid Trump-led Ukraine peace talks](98db9d31-a53e-4c5b-8df0-6ac5dfbf96c5.md) · *markets*
+- [SEC probes Jefferies over First Brands](86d90ce5-5800-4514-a757-f46a38aa521d.md) · *ft*
+- [UK expected to scale back proposals to limit jury trials](26b171fc-8c97-402a-89c1-d738294cdee1.md) · *ft*
+- [Europe must be a rulemaker, not a rule-taker](a7ef36e6-7288-4e12-b80a-085acd6a722f.md) · *markets*
 - [Taming the four horsemen of the infocalypse](ae156d04-d724-49f2-b9ad-b288e405b1c2.md) · *technology*
+- [The hot air of Trump’s tariffs is approaching a ceiling of cold reality](5fa74b26-8386-4d4a-bfdd-a775c3eab054.md) · *ft*
+- [Venezuela bans six airlines amid US tensions](6c270c07-f2f1-4913-88f7-052a8eb84cd0.md) · *ft*
+- [Monte dei Paschi CEO under investigation for alleged market manipulation](65425da8-91ef-4a37-bc63-dd60d782e816.md) · *markets*
+- [OBR chair under pressure over early release of Budget report](e67cfc6a-623a-4988-978a-951f544e4da1.md) · *ft*
 - [Bubble talk has not damped Silicon Valley AI rush](99786fdb-d1c3-428b-8bd7-2ba0b127ade4.md) · *technology*
+- [Donald Trump threatens sweeping immigration crackdown](cd4beb68-eb34-4747-ba97-e2874fd51d4e.md) · *ft*
 - [This $166bn US retailer may just be the anti-tech stock](b63d4fcb-0ca1-4414-a021-94c6c55ff8a7.md) · *lex*
+- [Tycoon denies funnelling missing Trafigura millions to wife or companies](abf7c4c3-75e8-4677-9b4a-64a880665d39.md) · *markets*
 - [Steroid Olympics backers try for a superhuman feat of finance](6c596d89-035c-45c5-bdc2-eca7654996f0.md) · *lex*
+- [Blue Moon film review — Ethan Hawke is mesmerising in Richard Linklater’s chamber drama](c744ec80-cb90-4523-acc1-fd83e02c9410.md) · *ft*
 - [How to create the perfect home cinema](5eebb1d1-00d1-4449-bcbd-5fe3a56f7164.md) · *technology*
+- [Rachel Reeves to rush pensions tax raid into law to reassure markets](eec4d6e3-6c80-42f9-aa1c-fcbcf37e98dc.md) · *ft*
+- [Labour retreats on ‘day one’ rights for workers](3391dd3c-e8e4-460c-9e6c-38890dee5305.md) · *ft*
+- [The Budget’s unusual ‘winners’](6287a75b-e200-4bd1-a0a1-c63e87f2e51d.md) · *ft*
+- [Ballet Black brings the darkly comic story of a serial killer to the stage — review](11fe4fbb-5fe9-443c-abb3-20acb90ac872.md) · *ft*
+- [Deutsche Börse launches €5.3bn bid for private equity-backed Allfunds](4cbd905d-4ebc-4e79-a99a-721652cbbfab.md) · *markets*
 - [The UK’s new gambling tax ups the odds of M&A](1ae654eb-868f-4389-9d43-7966d4f2afcc.md) · *lex*
 - [Walmart reinvents itself as a growth stock](b2598589-a43f-4e8d-a111-e51adbe6f9c8.md) · *ft-view*
+- [European nations to fund military-grade surveillance network in space](4d61c690-f78c-4aa1-8259-35025fb6c2d7.md) · *ft*
+- [Debt and austerity remain risk for UK government after tax-raising Budget](a2cd2655-c68c-45e8-a3b6-3d0c685df8ff.md) · *ft*
+- [FirstFT: Warning over private equity’s push into 401ks](f7221aa8-ffc2-440d-b7e7-cbc00807ba80.md) · *martin-wolf* (gillian-tett)
 - [Belgium says using frozen Russian assets to fund Ukraine will endanger a peace deal](320b66d1-0ff9-4cb7-bffd-47fbefcf3608.md) · *equities*

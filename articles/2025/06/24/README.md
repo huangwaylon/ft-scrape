@@ -1,6 +1,6 @@
 # 2025-06-24
 
-98 articles · [June 2025](../README.md)
+99 articles · [June 2025](../README.md)
 
 - [Letter: Pension fund decisions should not be a free-for-all](555afc99-3c4f-436c-a70c-0dffccfed486.md) · *martin-wolf*
 - [Letter: Coal might have staying power but the phaseout is under way](1e6a0068-acb8-4f9e-9a07-d2d026c72a1a.md) · *ft*
@@ -70,6 +70,7 @@
 - [Showmanism review — Dickie Beau’s ingenious lip-sync show is a spellbinding tribute to theatre](38715a0a-5e75-4113-b649-7b10f607ab7b.md) · *ft*
 - [Tesla threatened with fine in France over ‘deceptive’ claims](4402c45b-c98f-4250-b783-f704c7ca4d28.md) · *technology*
 - [Labour’s industrial policy can succeed where Biden failed](d0590e17-a7a0-4a68-869c-e9ad70ba50a7.md) · *ft*
+- [How Donald Trump brokered a shaky Israel-Iran ceasefire](022c8beb-8930-46fb-bdf6-f8059b8d99b1.md) · *ft*
 - [Wall Street lends a hand to green energy — at a steep price](793b1e2e-1b3c-454b-bddd-000390c46ac0.md) · *lex*
 - [EU readies retaliatory tariffs to secure better trade deal with Trump](3d336a84-ac59-45ee-b857-8a01fc7cd806.md) · *ft*
 - [A test for global public health](bf946925-e8d4-464b-8b7a-8b70ef0dca2a.md) · *ft-view*

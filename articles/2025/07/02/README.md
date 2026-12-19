@@ -1,11 +1,13 @@
 # 2025-07-02
 
-101 articles · [July 2025](../README.md)
+108 articles · [July 2025](../README.md)
 
 - [Letter: Nato needs better measure for defence expenditure](7991cde4-8f74-4721-a491-abfd6a01e373.md) · *ft*
 - [Letter: FedEx founder’s influence is evident everywhere](fcc0daae-53c4-46f6-95a1-32f1b8521646.md) · *ft*
 - [Letter: The slippery slope to nuclear proliferation](23d01c69-68d4-4217-a184-3ae1b5d272f1.md) · *ft*
 - [Letter: Climate, home insurance and unfair burden sharing](26a03bdd-bf2e-416d-b075-1fdae4095d9c.md) · *ft*
+- [Letter: Texas tennis memories](4f4dda9d-bf50-4b1c-bfd6-9d72bc2be813.md) · *ft*
+- [Call for entries: High-growth companies Asia-Pacific 2026](5c9cd050-5130-4f10-b2d9-94a126261056.md) · *ft*
 - [Is Donald Trump’s ‘big, beautiful bill’ a political curse for Republicans?](35bf4104-1435-49ce-bd60-04aed880c9eb.md) · *ft*
 - [Letter: Airports are missing a trick](42df6388-45ef-44b5-949c-8702f01c1e7b.md) · *ft*
 - [Letter: What the Dalai Lama’s birthday means for China](188ec8f7-471e-4ae3-b1bd-582467b32667.md) · *ft*
@@ -41,6 +43,7 @@
 - [Kennedy is a shot in the arm for the anti-vaccine movement](6710e1da-c5ed-4f5d-9d59-814d17f7984d.md) · *ft*
 - [EU to exempt heavy industry from carbon tax on exports](47ada854-9a94-4528-b916-f9926cf4ec42.md) · *ft*
 - [Life sciences plan delayed over pricing battle with pharma industry](216f12c0-d709-41ce-ba09-d570025332a9.md) · *ft*
+- [Swedish AI start-up Lovable nears $2bn valuation](01bc8e7e-6c45-4348-b89f-00e091149531.md) · *technology*
 - [Matthew Freud sets up sale of PR firm with help from George Osborne](0018285e-dcf4-4217-92c0-3efafeaad136.md) · *ft*
 - [EU blocks Britain’s attempts to join pan-European trading bloc](0cb56d25-b08a-42cc-83bf-2979208a6745.md) · *ft*
 - [European junk bond sales hit record as investors cut US exposure](7c6fa795-6e6e-457c-bc0e-54fbd2c5a65a.md) · *markets*
@@ -64,8 +67,10 @@
 - [EY broke US audit rules on Shell mandate two years in a row](3c64ed46-fc82-4ce3-ae63-7d26036e2cec.md) · *markets*
 - [UK benefits bill will keep rising without NHS reform](4610af5f-071d-40fe-af75-2b132d434afc.md) · *ft*
 - [Ukraine summons top US diplomat after Washington halts some arms supplies](b69e327d-95a3-487d-a9b6-6a72ef48ba61.md) · *technology*
+- [UK Supreme Court divorce case sets precedent for dividing up assets](0aaf4005-91d8-472b-9837-2695811564e0.md) · *ft*
 - [Recipe: Ravinder Bhogal’s spicy watermelon salad is a hot day hero](36b967ec-dbb7-439c-9201-a1634386db58.md) · *ft*
 - [The ‘we’re still dancing’ quote of our time](7ed3ddc7-0229-40c6-87a6-d0946760a165.md) · *alphaville*
+- [On the streets with New York’s ‘rat tsar’](aec06444-4df4-43ac-8e80-49ac57bec609.md) · *ft*
 - [Trump shadow hangs over global development talks](33fe0b3f-02bf-4ac1-b51d-d9d31f3ebce8.md) · *ft*
 - [Love Forms — the alchemy of great fiction](a34feedf-d336-419f-a7f4-ecd69ff3b148.md) · *ft*
 - [Keir Starmer is preferable to his party](e68dafea-c18b-4fb5-a554-c51996669473.md) · *ft*
@@ -77,6 +82,7 @@
 - [Satellite backed by Google and Bezos to track methane is lost in space](9d2a2842-09e8-4d14-addf-cbac4adaf95e.md) · *markets*
 - [Tesla deliveries fall for second straight quarter](a69b7147-f2b3-417f-9fb3-34e2766cf26e.md) · *ft*
 - [America must not defang Europe’s new tech law](dc03021b-07c9-4960-9b5c-9a92325474d7.md) · *technology*
+- [Sean ‘Diddy’ Combs acquitted of sex trafficking and racketeering](69fb4238-7ac6-4cd2-bad5-400416828f1c.md) · *ft*
 - [Which UK taxes are expected to rise in the autumn Budget?](3ee64db7-f622-42c4-a6f6-aa57a5b16a02.md) · *ft*
 - [Bumble chief criticises staff for ‘freaking out’ over London job cuts](d1f8e7f1-dbf2-4a85-8a59-f42febecb5de.md) · *technology*
 - [Donald Trump says US has struck trade deal with Vietnam](69260592-2c59-4750-a6a9-229fe0f84145.md) · *ft*
@@ -100,6 +106,7 @@
 - [Armour maker Kevlar targeted in $2bn private equity race for DuPont assets](c256e7c4-6db0-41c7-8b02-a7fd499b2563.md) · *ft*
 - [How Goldman Sachs won big in the Fed’s annual stress test](bb658ce5-95a8-4888-a253-8f3b8ea10f36.md) · *ft*
 - [Private healthcare groups criticise ‘minimum’ waiting times for NHS operations](b301aaf3-0c57-4056-85a8-42cbaed972c2.md) · *ft*
+- [FirstFT: OpenAI and Oracle sign record cloud deal](a402bd59-a541-4b13-89c9-743032088715.md) · *ft*
 - [FT Crossword: Number 18,097](9c465f9b-a462-4895-a5b1-d1e570720982.md) · *ft*
 - [OpenAI signs $30bn data centre deal with Oracle](b4324903-ff53-48c2-bf71-4151cd4f68d0.md) · *technology*
 - [Apollo-backed Athora buys UK’s Pension Insurance Corporation for £5.7bn](8202d3cb-5399-416a-8920-9c44187efae0.md) · *markets*

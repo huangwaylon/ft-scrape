@@ -1,7 +1,8 @@
 # 2025-07-11
 
-118 articles · [July 2025](../README.md)
+122 articles · [July 2025](../README.md)
 
+- [Letter: Let us avoid the wrath of stymied graduates](7a9990d1-b616-4b78-b5b9-c5ecd846c530.md) · *ft*
 - [Letter: Tugendhat’s donor link raises questions on policy](4965478c-b4d4-457e-b01c-7c1d8176172a.md) · *ft*
 - [Letter: Machines are running the show for recruiters](e924afdd-2a91-4c3e-9cee-6ac2d11ce7ac.md) · *ft*
 - [Letter: Rashomon effect explains shifts in crowd wisdom](ed2e5a75-7b95-4ac8-85d3-2c6c26f80a60.md) · *ft*
@@ -29,6 +30,7 @@
 - [Italian pension fund’s big bet on Mediobanca raises concerns of government meddling](c4ad64de-7b65-4868-a965-e811fb14d09d.md) · *ft*
 - [How Africa’s independence movements found their voice in a corner of Manchester](d1995c1b-6309-47df-969b-4b1ad0bd1004.md) · *ft*
 - [Houthi attacks halt ships’ Red Sea return](9b40f3e4-34ee-471b-b9d9-f43083d38ebd.md) · *ft*
+- [Britain and Europe need to get serious about air conditioning](50f69324-8dc8-4ef1-b471-d78e260adae0.md) · *ft*
 - [From obliteration to resurrection — Vanished by Sadiah Qureshi](67d8f560-cfa8-44ae-8008-6efd280d4de1.md) · *ft*
 - [Mix Tape — cassette sparks a love story spanning decades and continents](38842fb7-d09e-47f2-b94a-60f214059802.md) · *ft*
 - [US needs to prepare markets for the risk of a Chinese invasion of Taiwan](0a9c0367-aec8-4abe-ae80-670d3b1bc8f7.md) · *equities*
@@ -45,6 +47,7 @@
 - [FT Magazine summer arts special](160b46bc-261f-4d9b-8686-b4b5d44346c2.md) · *ft*
 - [Transcript: Big Pharma markets left in a ‘patent cliff’-hanger](836b6fc7-d37f-466d-a8a9-d0514856bee8.md) · *ft*
 - [Japan’s sluggish underlying trends raise bar for normalisation](b6e70e05-5e0b-4e76-b631-bd2619470acd.md) · *ft*
+- [Why Kallas’s aid deal is a major victory for Gaza and the EU](3dc8c81e-c00f-449a-a196-313450ddc966.md) · *ft*
 - [Why copper tariffs are different](b4c23713-4d50-4779-bba7-53194992f52c.md) · *unhedged*
 - [FTAV Q&A: Steve Berkley](13560631-452f-4c61-bca7-44b07755a469.md) · *alphaville*
 - [UK economy unexpectedly contracted 0.1% in May](08002acf-52eb-4fb1-a93b-0b2974a1182c.md) · *ft*
@@ -92,6 +95,7 @@
 - [Amazon’s annual deal fest is no longer all about the bargains](323f659e-a9f2-4960-940e-e038834f97f6.md) · *lex*
 - [The France-Italy spread has flipped](fb68de9f-69c2-4aac-946e-b7f662c9d649.md) · *alphaville*
 - [Friedrich Merz’s coalition hits first crisis over supreme court nominee](03ac0346-44be-4868-8ad0-c8cda4da110e.md) · *ft*
+- [When in drought . . . planting for a parched summer](c798b564-9340-4e0e-8e89-84358176480e.md) · *ft*
 - [Does the US have Dutch disease?](95a77bb1-10c5-4dbc-ad8c-213c17131332.md) · *markets*
 - [Directors’ Deals: Nelson Peltz cashes in £25mn of Unilever shares](d4dd384d-9eaa-46ab-87cc-8352e4c196cb.md) · *ft*
 - [Trump’s immigration agenda follows the trade template — for good and ill](f9b96df3-0a1c-4941-85a5-3b0dfe2e6ad9.md) · *ft*

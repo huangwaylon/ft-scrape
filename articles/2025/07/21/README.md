@@ -1,6 +1,6 @@
 # 2025-07-21
 
-95 articles · [July 2025](../README.md)
+97 articles · [July 2025](../README.md)
 
 - [Correction: Asylum application figures](23218603-d10c-4b31-97e5-cc952a523721.md) · *ft*
 - [Letter: Peripheral alarmism misses the deeper story](2f6ab6f3-fd98-49c6-b04f-9c2d3892aba5.md) · *ft*
@@ -51,6 +51,7 @@
 - [US embassy in China warns exit bans risk straining bilateral relations](ea593965-8ade-420c-99c3-a206ff28afe0.md) · *ft*
 - [Ryanair weighs registering new Boeing planes in UK to avoid tariffs](c9277be9-9ce9-4ddc-b340-577f585edc3f.md) · *ft*
 - [Wise co-founder urges investors to block US listing in row over voting rights](e7163b8e-2648-4501-96ab-2fcf4b5614f5.md) · *markets*
+- [Stellantis swings to loss as Trump tariffs hit Fiat and Jeep maker](4a91a764-20a4-493f-ac72-56a804cc731c.md) · *ft*
 - [Russia’s drone swarms pierce Ukraine’s defences at record rate](1a19df67-3453-4a16-abf1-9fda36142f4b.md) · *ft*
 - [X slams French criminal probe over alleged algorithm ‘manipulation’](21818d23-71d7-45a4-ae8c-e7940f5d9e00.md) · *technology*
 - [Political earthquakes beneath UK’s infrastructure plans](09ce48ce-5fe4-41d1-9b44-d7ec73714d2e.md) · *ft*
@@ -76,6 +77,7 @@
 - [UK to introduce standards regime to fine ministers over post-office jobs breaches](0ff209c8-00ef-43f8-a06f-2010eb6bda01.md) · *ft*
 - [Wimbledon tennis expansion plan clears legal hurdle](ac96168d-8524-41e2-a7ef-6c58b97c5ee8.md) · *ft*
 - [Scott Bessent calls for probe into ‘the entire Federal Reserve institution’](54ebd697-9725-4344-8109-204e02fa1c53.md) · *ft*
+- [Sing Street review — this 1980s musical has moments of pure bottled joy](827a6010-8b1e-4118-a4c3-bdee18433242.md) · *ft*
 - [The Spinach King — the tale of an agricultural dynasty and its dark secrets](4382064b-84b7-4d88-90be-99dcc2442086.md) · *ft*
 - [All-night stock trading: not worth getting out of bed for](2a3d33bf-c9e2-473f-9f6f-7f7cdeb969b6.md) · *equities*
 - [OpenAI and UK sign ‘strategic partnership’ in investment push](5ef3b1e2-20d0-4365-8e15-a816d49bc5c8.md) · *technology*

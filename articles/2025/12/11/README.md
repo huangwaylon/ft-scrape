@@ -1,27 +1,90 @@
 # 2025-12-11
 
-23 articles · [December 2025](../README.md)
+86 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,236](eff313ca-7873-4608-9b53-78cf36c35945.md) · *ft*
+- [Kenrex theatre review — a small-town murder becomes a blistering one-man show](bd197981-cd19-45dd-9684-4da0dc195872.md) · *ft*
+- [UK energy costs likely to halve by 2050, says system operator](25ad418f-6961-417b-825e-2071c1e693f2.md) · *markets*
+- [Trump has just accelerated Europe’s electric vehicle reckoning](b39022b5-7a23-4360-96a2-e76be8a13681.md) · *ft*
 - [Google DeepMind to build materials science lab after signing deal with UK](b20f382b-ef05-4ea1-8933-df907d30cc2c.md) · *technology*
+- [Coca-Cola taps insider as new chief executive](34f2e0da-1929-499c-b557-5bb9438e9bc2.md) · *ft*
+- [First Brands financier Raistone nearing sale](62a1bba6-a5b0-40c6-b2b4-593189119b5c.md) · *markets*
+- [Letter: Why the world’s poorest farmers matter](7fb4c012-e430-408e-8f9f-4e206f44894d.md) · *ft*
+- [Bolivian ex-president Luis Arce arrested in corruption probe](03c341ba-210d-4195-87a9-621084a1fa26.md) · *ft*
+- [Australian teen social media ban comes into force](e6e9e983-a01f-4695-b025-7126f863f369.md) · *ft*
 - [Taiwan probes leaks of vital chip technology](a30cd04b-ca3a-405c-826b-28a3b2de9d94.md) · *technology*
+- [Carmakers sound warning over EU’s ‘very dangerous’ local sourcing rules](02a52b64-4dc5-49f6-b2bb-b31b5addf1c7.md) · *ft*
+- [Sick of CGI? The puppet maestro of ET and Alien knew the secret to true movie magic](2c53b8a4-3f2f-4951-854d-ad9c76017087.md) · *ft*
+- [Walking with bison in ‘the Yellowstone of Europe’](93d94c5b-d066-424f-90d1-335e0f24ef81.md) · *ft*
+- [Born to give – the philanthropic urge of Phoebe Gates](fbcc97ee-aee9-4dc1-80cd-c1d4ccd6132c.md) · *ft*
+- [Inside the failed green revolutions at BP and Shell](c6d7d225-f322-4e88-b7e3-2ca2beecd495.md) · *markets*
+- [Starling eyes UK acquisition to boost corporate lending](a489e85c-7418-43e9-9a1b-cef7335405e9.md) · *markets*
 - [How UK real estate companies can repel private equity bargain hunters](f2ef36a2-9da7-489f-a57a-6b42b22074c5.md) · *equities*
+- [Beware rushing into private credit deals, warns Canadian pension giant](7e022188-bfbd-4eb5-9f7e-ec6e49cfcf85.md) · *markets*
+- [UK pledges to spend extra £1.5bn on NHS medicines as part of Trump tariff deal](19b0e69f-3a06-4db1-94a9-f3fa6f59feff.md) · *ft*
+- [Where the Netflix vs Paramount battle stands](1d7270a8-25e8-479f-96b4-b26c3d860aca.md) · *markets*
+- [How China racked up a $1tn trade surplus](cc04b14e-577b-4668-8897-dea96e60199f.md) · *ft*
 - [FTAV’s further reading](54db55cd-f185-4c2a-b18d-6d0862c841ab.md) · *alphaville*
+- [Greece versus Belgium as Eurozone finance ministers pick their new chief](85010d74-c3c7-45b8-a64c-edbe45f3f4e8.md) · *ft*
+- [Biotech boss urges pharma to move on from ‘weight-loss Olympics’](0b9551b1-79e5-427f-90ff-c99305de6448.md) · *ft*
 - [The Fed is stuck](507f01b8-48a2-440e-9921-c73317a0378a.md) · *unhedged*
 - [Yes, the BoE thinks about QT value for money. But does the MPC?](84e7ed3f-4467-4c05-94dd-aad1802186c5.md) · *alphaville*
+- [Transcript: Business Book of the Year — Author Stephen Witt on Nvidia’s rise](08c8b9de-cf91-4c7c-a10d-cf15a09af48a.md) · *ft*
 - [AI giveth and taketh away and nuclear gets hot](bb55eba1-8f89-41cc-bbcc-ef258169c868.md) · *technology*
+- [Man Vs Baby TV review — Rowan Atkinson grapples with childcare in second Netflix outing](f47dc148-41c8-4f27-af3f-a2b73d68443d.md) · *ft*
 - [The 10 best worst hostile takeover offers ever](baf7dd4f-1ebd-4dc6-819a-b1eee477dd34.md) · *alphaville*
+- [ECB considers ditching AT1s to ‘increase quality’ of banks’ capital](b859ca27-c23e-4323-81dc-37da80244d23.md) · *markets*
 - [S&P 500 closes at record high as consumer-led rally blunts Oracle slide](e4ae8299-e0a4-4e36-8c8f-d59b22202284.md) · *equities*
 - [Why media titans are duelling to get Batman on the balance sheet](92f61103-82f2-47b7-9fc5-8c33cd609bb0.md) · *lex*
+- [Pakistan sentences former spymaster to 14 years in prison](860c8fdb-f125-414d-9024-ab852ad99155.md) · *ft*
+- [NHS warns of ‘worst-case scenario’ as flu cases in hospitals soar](5d791b45-6534-4ca9-a842-8913d7eff9ad.md) · *ft*
 - [Who needs a priest when you have a chatbot?](afa543a8-6d5f-4990-8efa-31c2f888edc0.md) · *technology*
+- [Five print sales for five good causes](6201946f-6ffb-41fe-9466-3f76b3fe5ff8.md) · *ft*
 - [‘Hollywood is shocked’: Warner Bros sale looms large over movie industry](9a6183f3-4d02-4add-85ec-69f337697616.md) · *technology*
+- [Mexico imposes tariffs of up to 50% on Chinese goods](fa7c8a5b-b074-42f0-84a1-a09cbaba4c2a.md) · *ft*
+- [China leads objections to Donald Trump’s carve-out on global minimum tax](318daa72-8629-45e2-9179-51721e03739d.md) · *ft*
+- [Evensong by Stewart O’Nan — a bittersweet portrait of ageing in America](7eb7fbf7-d000-4b76-ae2d-bd01e3c0bdca.md) · *ft*
+- [Can the nuclear renaissance overcome Nimbys?](27752ef3-27d0-4ea9-a881-193ddf7cd972.md) · *ft*
+- [Fackham Hall film review — period drama parody is perfect for panto season](dcf0a7b1-f52c-40c2-84cd-0fa87560b07e.md) · *ft*
+- [EU trims exclusivity window for new drugs](3d0f70a5-426a-4ab1-ad8c-fe180a1c5b92.md) · *ft*
+- [Freedom for Venezuela coming ‘soon’, says opposition leader](d27010f4-9646-43e2-ac52-1471678ae428.md) · *ft*
+- [Eli Lilly shot helped patients lose 29% of body weight](51b70635-0fc5-4dd2-b698-14c939f98d93.md) · *ft*
+- [A Brexit survival strategy that shows Starmer’s days are numbered](2d0003db-2c46-4926-9d47-0bd6723a9c9e.md) · *ft*
 - [The AI Shift: How to read the news](ac275231-2b7d-4730-90b2-5b26a3cd5150.md) · *technology*
+- [Schneider pushes regional shift as data centre boom lifts outlook](1f704bdc-cba8-4607-be6c-3956c80ea0fd.md) · *ft*
+- [UK bankers warn on plan to use Russian assets for loans to Ukraine](7e90d3be-687c-4348-a663-132576f98086.md) · *ft*
+- [Bulgarian PM Rosen Zhelyazkov and government resign weeks ahead of entry to euro](3d259fb5-1248-415f-8f6d-d7ff5b6d2448.md) · *ft*
 - [Private capital-backed Mollie buys GoCardless for €1.1bn](7904647c-91ea-4e90-b496-5d249a7a5d91.md) · *technology*
 - [The mind-bending complexities of quantum investing](03346767-0e1b-4b68-8a56-ec81b3b31000.md) · *technology*
 - [Europe must be ready when the AI bubble bursts](0308f405-19ba-4aa8-9df1-40032e5ddc4e.md) · *technology*
+- [Building energy resilience in an uncertain world](45d4962d-b4d7-49ac-959a-82a1dbee059f.md) · *markets*
+- [Donald Trump calls for larger cuts after Federal Reserve reduces interest rates to 3-year low](9e735a52-5c19-4e57-91e0-e003874b0ec6.md) · *martin-wolf*
+- [How to bring UK energy costs down](fdd78be5-d452-412d-948d-2edf0738c883.md) · *ft*
 - [Disney to invest $1bn in OpenAI](37917e22-823a-40e2-9b8a-78779ed16efe.md) · *technology*
 - [Cisco finally did it](b27ae706-6244-4337-81cd-5204bd2b9a00.md) · *alphaville*
+- [Hundreds of ‘high value’ artefacts stolen from Bristol museum](321a6183-bb3a-47ca-a5c0-2824edd124d6.md) · *ft*
+- [Wes Streeting calls for better ‘storytelling’ from ‘technocratic’ Starmer government](ce0fefeb-d408-47fa-bf84-085db0b6afac.md) · *ft*
+- [Natixis and Generali end talks over asset management tie-up](ef20a8ba-f4f0-4ac6-8242-fb8114edbe1b.md) · *ft*
+- [Post-Brexit skilled work migrants will give £47bn fiscal boost over time](10daa0e9-d57b-4ccd-9bdc-87d321283398.md) · *ft*
+- [Tax relief cut puts VCTs at risk next year, industry warns](0c8fe04e-b8d3-4848-8163-69ab0b30c64d.md) · *ft*
+- [Greek finance minister chosen to chair Eurogroup](8bc3c52e-9b86-4dd8-b4d0-b9107ff503ab.md) · *ft*
+- [Charity starts with a slogan shirt](6d30c7a9-5216-4ff9-8b66-8069ff64f72c.md) · *ft*
+- [The Tale of Silyan film review — storks, scavenging and rural striving](8dff54a2-a880-44ed-86d5-228b8d2b0868.md) · *ft*
+- [Mind the gap: what the Railways Bill doesn’t tell us](b60ce28d-bd1e-4a81-a484-188ae960007f.md) · *ft*
+- [US trade deficit shrinks to smallest since 2020 as gold exports jump](41a9f325-9c17-4fb2-b4cf-064296d14042.md) · *markets*
+- [UK asylum appeals backlog jumps 37% over a six-month period](1a6cdb22-3838-47fb-aaa5-25fa534d38f7.md) · *ft*
+- [Football fans condemn ‘betrayal’ over ‘extortionate’ World Cup ticket prices](0b0619d5-a3dd-4d5b-b6be-5eb542efaaaa.md) · *ft*
+- [Trump pushes for ‘free economic zone’ in Donbas, says Zelenskyy](746f1c06-6dbb-4ae2-86a4-916acbfdecf2.md) · *ft*
+- [China signals concern over falling investment](a87e30e3-c228-4f9c-80eb-2c341a9cb1b3.md) · *ft*
 - [Oracle investors cast doubt on its knack for divination](cbe49143-97e6-4a09-a0fa-b2e4688fd21d.md) · *equities*
 - [Warner battle offers two different plotlines for Hollywood](9263a290-c545-4a51-a113-aff5b541e20b.md) · *ft-view*
+- [Europe’s rocky relations with Donald Trump](1d48386d-a197-41e2-943c-a43a5293913e.md) · *ft*
 - [Russia, US and UK emerge as lowest-cost hubs for fake online accounts](12105e19-208b-44ad-986d-398e68fc2270.md) · *technology*
 - [Get ready for a spectacular IPO boom from the big beasts of Silicon Valley](6f00e8f7-7a23-4c77-8c2c-18294408276f.md) · *technology*
+- [Marsalek’s missing millions: the unravelling of a secret Libyan empire](a2c153ba-b733-480e-991a-9623d40f5bda.md) · *ft*
+- [HSBC axes 160-year-old management scheme in bid to cut costs](d7a52989-f9da-4947-8c24-47ac1a519254.md) · *ft*
 - [Lululemon shares jump after chief Calvin McDonald announces departure](e6044d92-0834-445b-96fc-a527986de1ff.md) · *equities*
+- [FirstFT: Jensen Huang named FT Person of the Year](975e974c-3d53-46dd-8186-5fd42643f395.md) · *gillian-tett*
+- [Crypto entrepreneur Do Kwon sentenced to 15 years in prison](1bacfc09-6a29-4be9-8da8-ed0960e0c774.md) · *markets*
+- [Free school projects in England to be scrapped to fund special needs education](a2bdca09-ebf0-40cc-8a6e-10b0fbf8c5d1.md) · *ft*
+- [Sanctions and seizures: Trump turns up the heat on Venezuela](d1edbc39-524f-43c3-938a-56ee3143109b.md) · *markets*

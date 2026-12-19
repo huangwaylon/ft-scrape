@@ -1,22 +1,44 @@
 # 2026-01-12
 
-18 articles · [January 2026](../README.md)
+40 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,265](b2009ad6-9306-4246-9503-abb90fe57e8f.md) · *ft*
+- [Letter: Tighter drink drive rules: a fresh blow to rural Britain](ec2360de-d526-470d-9af6-41656605ac82.md) · *ft*
+- [Letter: When ‘lies sound truthful and murder respectable’](78412017-b5d8-449a-b8f2-d017602c89f2.md) · *ft*
+- [Strategy diehards keep faith in company that ‘the market doesn’t understand’](5922c37e-ce37-4c32-9b20-c41db44ce4a9.md) · *markets*
+- [Young Africans turning on liberation parties, says Mozambique’s opposition leader](b13afa26-9923-46f0-a463-716e1448cc44.md) · *ft*
+- [Defence jobs boom as Germany’s arms companies go on hiring spree](6d2503cc-c7e8-4c2f-a6c5-07998e1d9b40.md) · *ft*
+- [Friedrich Merz under pressure to ease ‘firewall’ against Germany’s far-right](8d407c88-78ed-47ad-82dc-2e446a7e7249.md) · *ft*
+- [Private equity backers offload record amount of old fund stakes](8d6d421b-1065-4619-9059-68e0679959e8.md) · *markets*
+- [How to make the fluffiest pancakes in the world](909b2161-1671-40b2-a7d1-ba2741be226e.md) · *ft*
 - [An analogue native’s guide to digital success](0ac3fd16-bd45-4451-bb6c-64e5047408e3.md) · *technology*
 - [The risky bet by AI start-ups](748a8ede-d388-4fa1-8d56-613eca386cbc.md) · *technology*
+- [India needs to import more capital and export fewer workers](999a8dd3-a494-4bf9-892f-22446b9de73b.md) · *ft*
 - [Tiny satellites take Glasgow to the stars](2332ea18-65cd-409f-b0b9-61ddd77b6d4a.md) · *technology*
+- [Wind chiefs warn of global ‘spillover’ from Donald Trump’s green crackdown](2fbba1aa-5cc1-4a44-a74b-46d206f60000.md) · *ft*
+- [‘I don’t want to live in an American empire’: Greenlanders bristle at US threats](20cbe59e-0ab9-4027-b1ff-b5d738f1bc49.md) · *ft*
+- [Japan’s PM Sanae Takaichi weighs calling snap general election](606da230-0532-4715-bcf3-ca09611f041f.md) · *ft*
 - [FTAV’s further reading](9e4f192e-3610-4a3c-b731-84e222f43db9.md) · *alphaville*
+- [Asset Management: Bumper payday for hedge fund titan](1020bc44-7f2a-485c-8aad-c2f94b01e6cd.md) · *ft*
 - [Criminalising the Fed](21b5418c-0c55-4a10-94ac-cb4faeafea32.md) · *unhedged*
 - [Gold hits record high and dollar weakens on Fed independence worries](09aa1ffc-3776-4c72-8342-47d4d1bd5186.md) · *equities*
+- [Labour’s electoral strategy debates are a distraction from governing](41b03ffa-78e2-4510-88d9-c1b9dc74166a.md) · *ft*
 - [UK to outlaw non-consensual intimate images after Grok outcry](8eec6d77-c72e-4e8f-a6b5-ce82575e71c6.md) · *technology*
+- [The gloves are off in Trump’s fight against the Fed](a5a66e9d-7c4f-4d7b-a40a-670dc761c0a5.md) · *ft*
 - [Bill Pulte: Agent of Chaos](d3b17ee1-7f2f-470c-a4d7-272874b5367a.md) · *alphaville*
 - [China’s ‘Are You Dead?’ app checks in on growing cohort of people living alone](e92d62d4-26db-40f9-8d4e-a2a84c2e51ec.md) · *technology*
 - [Dina Powell McCormick appointed president and vice-chair at Meta](1255421d-4634-4258-9ea0-c2365010a862.md) · *technology*
 - [Nvidia and Microsoft back AI breakthrough for gene therapies](29ec4303-cb70-48b5-a28c-320a7062cdd3.md) · *technology*
 - [M&S might just serve up something fresh in 2026](1ff93b6a-0458-46c4-925f-f9cce84bbb95.md) · *lex*
 - [Alphabet hits $4tn valuation on AI hopes](02d44794-815f-40dc-9b49-0e10432147a9.md) · *technology*
+- [Investing in America Forum](475c91c8-2796-4676-b74e-cf899d3cc532.md) · *ft*
+- [Former Federal Reserve chiefs attack Department of Justice probe into Jay Powell](970c725e-d42e-495d-b9e8-ae59fc326206.md) · *ft*
+- [Hargreaves Lansdown hires Vanguard executive as new boss](fd8d28f2-8c99-4cfb-864b-0a02eba9134e.md) · *markets*
 - [And the winner is . . .](8b4ccb14-505d-4bc5-b0e9-89f2f6483c26.md) · *alphaville*
 - [Get your ‘Free Jay Powell’ T-shirts here](92e25389-21f8-4986-aa07-a8069e6be6dc.md) · *alphaville*
 - [Donald Trump hits banks where it hurts: their credit card divisions](83e3b7de-49f7-4b33-81ad-a595a0b12079.md) · *lex*
 - [Donald Trump’s foolhardy assault on the Federal Reserve](fefa9450-08ac-41da-8524-42b6ddfc2c85.md) · *ft-view*
+- [Is UK immigration set for ‘net zero’?](a17fdb36-f8dd-4316-a3e8-884c1ddc3aa0.md) · *ft*
 - [Pirelli tries to back out of Chinese investment cul-de-sac](56f8a16a-d48e-4504-a271-7170ddceace1.md) · *lex*
+- [Keir Starmer and Rachel Reeves talk up the UK’s economic prospects ahead of Davos](6cead6f9-88cd-4d7f-a3ae-006eb4ae8194.md) · *ft*
+- [Top Republicans denounce justice department’s criminal probe into Fed chair Jay Powell](0af6d453-84dc-46bc-90b6-711242adde73.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-07-08
 
-136 articles · [July 2025](../README.md)
+140 articles · [July 2025](../README.md)
 
 - [Musk launches new America Party](dfe49d7c-3c5f-4751-b12c-dba19157e0a7.md) · *ft*
 - [Letter: Billion-dollar question](6941dd1b-d71e-4429-ba72-82914131df5f.md) · *ft*
@@ -37,6 +37,7 @@
 - [Why driverless vehicles just can’t quit humans](d5ccd04d-b91a-4dde-b84b-305d93618c1f.md) · *technology*
 - [EU pushes to fill Ukraine’s $19bn budget gap next year](70e5047c-43a8-43cd-bfeb-8cec9abef8b2.md) · *ft*
 - [Government urged to help private sector fund defence industry](19695ace-523f-4c3d-864f-0ee1f15f1f23.md) · *ft*
+- [Onshore wind projects still scarce in England despite planning reforms](0bd69f7d-534b-42fb-a3a1-d5008d6ed942.md) · *ft*
 - [UBS grants ‘goodwill payments’ to clients hit by Trump trading losses](c8816f71-112c-40f2-a11f-aacd3229c1aa.md) · *ft*
 - [China’s weaponisation of rare earths is a new kind of trade war](77eabb2b-e422-4863-86e1-1a6948ecf368.md) · *markets*
 - [Private equity abandons early recruiting after Jamie Dimon fightback](cca6a7f9-2319-4a57-b6e5-800e6f5aff6d.md) · *markets*
@@ -79,6 +80,7 @@
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](99718aad-0c4f-43d4-a844-d2273461d58a.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](9c775ffa-827c-4206-845d-400a2466b19b.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](9dfc5648-3485-4bf8-884c-1c49dbbb06c4.md) · *ft*
+- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](b096cd4c-b524-4dfb-9af7-7b1094d6e2ac.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](b694ff12-84a3-45eb-b0e8-f7275bae9088.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](ba8007fd-2606-4c7e-8fc2-bd691b872d3b.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](cb9de8a1-531d-4001-9da7-e89fe03c23ab.md) · *ft*
@@ -98,6 +100,7 @@
 - [My Mom Jayne TV review — documentary explores the person behind the Hollywood pin-up](05a2203f-31f5-4163-b12a-7afeaccb4dc9.md) · *ft*
 - [Can a $20bn refinery make Mexico’s energy ‘dream’ come true?](40c40115-6b16-404a-b863-118e47b88b22.md) · *markets*
 - [Post Office ‘maintained the fiction’ that Horizon IT system worked, inquiry finds](0695206e-60f8-4565-a46f-c7158639f61c.md) · *ft*
+- [M&S turned to FBI for help after ‘traumatic’ cyber attack](83d362a3-7c11-4c8f-bd33-ff45454cea72.md) · *technology*
 - [Who should deliver the monetary message?](208229ec-5f28-4970-b5a8-94cd28abd3b5.md) · *ft*
 - [8 weird and wonderful things to love from JW Anderson’s relaunch](f8dc8913-419c-40c3-8346-a13aa4eaaedb.md) · *ft*
 - [Wall Street turns more bullish on US stocks despite Donald Trump’s tariff threats](6b0dd7d3-479d-4487-8ab4-2d33046f060d.md) · *equities*
@@ -123,6 +126,7 @@
 - [Macron urges Britain and France to move on from Brexit and work ‘side by side’](202d0333-29d2-409b-b2a4-690067d7aee6.md) · *ft*
 - [The Hong Kong stock market’s tentative revival](7e2492dd-c4ae-4905-ba6d-090de7ca8636.md) · *equities*
 - [What is on Rachel Reeves’ menu for raising UK taxes?](62abdc40-89cc-406b-ad1b-59df39a3de8f.md) · *ft*
+- [UK Statistics Authority chair to step down after ‘systemic’ failures at ONS](d02f764b-5e7b-4309-b8b6-2197186ccec1.md) · *ft*
 - [Superman film review — fun-ride with an appetite for ugly politics](f70b263a-76a9-44d1-aebd-76c0e3492591.md) · *ft*
 - [SpaceX heads to $400bn valuation in share sale](c4a7eb14-1f3e-4b14-8e04-abe52c317dd6.md) · *technology*
 - [Three surprises that might spook the markets](eeef761f-5fcc-47b3-acc2-65a0c22cbbfb.md) · *markets*

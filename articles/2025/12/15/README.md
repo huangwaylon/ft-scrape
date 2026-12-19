@@ -1,22 +1,66 @@
 # 2025-12-15
 
-18 articles · [December 2025](../README.md)
+62 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,239](d43f0970-8821-4f0a-b48d-7f673419937e.md) · *ft*
+- [UK can ‘lead the world’ on crypto, says City minister](ad394659-4004-40be-a2a5-76271dd8371c.md) · *markets*
 - [UK plans curb on freeholders blocking broadband cabling in flats](609f6fce-f89e-4aba-8274-d84a5630e675.md) · *technology*
+- [Letter: Trump’s data haul makes dangerous assumptions](7f9d9613-81f6-44ed-b6aa-21e39049c72b.md) · *ft*
+- [Letter: Reparations loan looks like legal game-playing](c7778cf5-1c1f-4342-9b13-7c803a72905a.md) · *ft*
+- [Letter: America’s surveillance state has its upsides](b8a8676c-3f88-42e3-9ddb-a0db9c8ee79d.md) · *ft*
+- [Letter: Westminster manoeuvring: take a comic opera punt!](c441806c-0090-46d0-bc6d-f60ee870fa72.md) · *ft*
+- [Letter: Hegseth invokes fog of war from his office in Virginia](5935c223-0d44-444c-9d43-3e9f2381203c.md) · *ft*
+- [Hong Kong convicts Jimmy Lai in landmark national security trial](0aecbfaf-80b8-43c3-bcf0-de6cbffdbf24.md) · *ft*
+- [Whistleblowing in the UK, Ep. 2: Is it ‘British’ to pay whistleblowers?](057ce39f-c425-449f-9679-c6620260c526.md) · *ft*
+- [Brompton counting on pricier bikes to fuel recovery after sales drop](c1c7f7e8-ff9c-4622-a155-e481c0aac741.md) · *ft*
+- [Marguerite Le Maire – maker of magnificent rugs](20166f37-2a04-4586-a76d-9d3144e39b3c.md) · *ft*
+- [Labour’s re-election hopes rest on the private sector](5add052e-8b4c-42bc-a876-75aa9ed992c5.md) · *ft*
+- [Bitcoin investor plans Caribbean community — with its own court system](cd171921-a0f5-49d9-a383-41a37e34dbb4.md) · *markets*
+- [The elite British private school that lost its way in Singapore](3513f610-c85a-4373-b3f3-ce91e11e5ccf.md) · *ft*
+- [How to protect your home from festive break-ins](07348ec1-88fc-4d1b-a378-f8f5fd84c904.md) · *ft*
+- [My London: Prue Leith’s go-to addresses for eating, drinking and food shopping](656146ab-d242-45a0-8334-57e2bfa4493a.md) · *ft*
+- [Afghan data breach victims take first step in suing UK Ministry of Defence](42a3b061-0424-43ac-9443-1f97788d2ecb.md) · *ft*
 - [The four ‘O’s that shape a bubble](ff72f64b-fc58-4f11-9b75-e30f99031936.md) · *equities*
+- [Kenya sells ‘crown jewel’ of state assets to raise cash](637e5e04-8ead-42f9-8636-da9c94f4b94b.md) · *ft*
+- [Amadeus TV review — a rip-roaring update driven by decadence](c14e5ac0-c67f-46ea-b35f-df90135ee159.md) · *ft*
+- [Investors will have to wait until new year for clear data on US economy](5ee82ed0-6bed-470a-84cc-9dfb3e44f897.md) · *ft*
+- [Why the ‘stablecoin supercycle’ could rewire banking](29b419dc-34ec-4411-ac7e-ed8c37a43212.md) · *markets*
 - [Trump assault opens EU rift as leaders split on US strategy](294c24e6-0647-4ebb-ab08-278061e8fe19.md) · *technology*
 - [Europe faces do or die week on Ukraine and trade ambition](57f0c4ac-de71-45bf-a89b-152cdbc35390.md) · *equities*
 - [FTAV’s further reading](1950817c-eb3a-4132-bfc2-c28477ee8e85.md) · *alphaville*
 - [RMP = QE?](dcef3303-a38c-4ed9-a11d-4e18c31f1335.md) · *unhedged*
 - [How related are CCC’s unrelated parties?](5e0dab0c-b313-405c-a0ac-1747fb27d0b1.md) · *alphaville*
 - [Roomba maker iRobot swept into bankruptcy](239d4720-aee4-443d-a761-1bd8bb1a1923.md) · *technology*
+- [EY investigated by UK watchdog over Shell audit](f96ced7a-6a2f-4204-923b-e0e11e64be15.md) · *markets*
+- [‘Hero’ who tackled Bondi gunman draws global praise](f31cfea0-de17-4d83-8b14-92545db5eb44.md) · *ft*
 - [Ukrainian start-up to make drones in Germany in new export drive](fbc17f05-f01a-4d87-b125-32a849f0cfb5.md) · *technology*
 - [UK to push for nudity-blocking software on devices to protect children](0ef79775-eadf-4cc9-b32c-e97b0eff816f.md) · *technology*
+- [US backs $7.4bn critical minerals smelter to counter China](d885ab55-b4f8-4c8f-a213-94f2778863ac.md) · *markets*
+- [Hikma chief steps down after profit forecast cuts and factory delays](e441469a-7719-4c11-b64d-665c6881e2ec.md) · *ft*
 - [Invesco’s QQQ outreach will continue until consent improves](0dbabf48-ccdd-45bf-b24e-65fa7535debb.md) · *alphaville*
+- [EU will lose face if it rejects Mercosur deal, warns trade commissioner](fcaf1ab6-69c8-4aa9-a104-c4f918f7747d.md) · *ft*
+- [Donald Trump stiffs farmers and China stiffs Donald Trump](7aca9333-32f0-4bd5-9d5b-41ff03743727.md) · *ft*
+- [Doctors to go ahead with pre-Christmas strikes in England](530751f7-ae9c-4b6d-9573-88edb7019c0c.md) · *ft*
+- [Chess: Carlsen wins $2mn Freestyle Tour as Fide gestures peace](7dc40887-54b0-4dc0-b8b9-d6b1a3603d2f.md) · *ft*
+- [Brussels imposes sanctions on oil trader Murtaza Lakhani over Russia allegations](15640af8-9569-496b-b469-9908ad33b4de.md) · *markets*
+- [Brussels plans to scrap 2035 combustion engine ban](0e16b6ea-bf46-4ea6-820e-244b7a5bae1d.md) · *ft*
+- [Reform UK pledges to cut 68,500 civil service jobs](dac815f6-5355-4989-b8b3-1c45f622e4bd.md) · *ft*
+- [Fed decisions distorted by ‘phantom inflation’, says Stephen Miran](7d375109-9471-450b-8530-a6147ff7068e.md) · *ft*
+- [Ukraine claims strike on Russian submarine with underwater drones](4a8ba3f9-cfdd-445e-984e-e3d1ff1d845e.md) · *ft*
+- [Bondi attacks show old hatreds are flourishing again](4209b12c-08da-4f2d-9a09-07b5efa6b218.md) · *ft*
+- [Critical minerals should not be stockpiled for military use](42ab497c-c606-4b0d-883e-3c1455382abf.md) · *markets*
+- [Chile’s conservative landslide gives Trump new Latin America ally](d886b72f-dcea-4234-9098-c4014dcf2964.md) · *ft*
+- [‘We feel badly let down’: pubs say they will be hit hard by UK tax rise](0bbb1d65-5af3-4406-a786-5746eed15bc3.md) · *ft*
 - [And the FTAV charts quiz winner is…](542fb1b2-049d-4128-ad64-0eab1cf6c08c.md) · *alphaville*
 - [Lessons from Roomba: sometimes being first mover sucks](44e0d194-d33e-4eaa-b149-ad0c75e167a8.md) · *lex*
 - [Can roadside stalwarts AA and RAC flag down a new set of investors?](d70b11f8-ef59-496e-8270-a865806a87c5.md) · *lex*
+- [Donald Trump says Ukraine peace deal ‘closer than ever’ after talks in Berlin](24b9f90f-ee39-4fde-9efb-559c0cc8596c.md) · *ft*
 - [Australia’s tragedy and the global rise of antisemitism](9bf41418-2b7d-4949-8f98-2121f5f608ed.md) · *ft-view*
+- [BlackRock loses second Dutch pension mandate over sustainable investing concerns](1f967f69-2b66-4aa7-92e2-acd1275f2820.md) · *markets*
 - [German parliament suffers suspected cyber attack during Zelenskyy’s visit](8ca64b0a-2b9a-4736-8df4-2b1c6c4693e8.md) · *technology*
 - [Why China’s robotaxi industry is stuck in the slow lane](09bba894-5150-406b-8962-7bcc4c80b31a.md) · *equities*
+- [Ford to take $19.5bn hit as US carmaker overhauls EV strategy](93e352c0-4fee-49e4-9f0d-a86e4d2aeb47.md) · *ft*
+- [Steve Cohen wins approval for New York City casino project](c79c3955-085f-451c-9b24-8ad24b824afa.md) · *ft*
+- [FirstFT: Western brands tap private equity partners in China](2c1a2841-fcc2-4ea4-979c-c9b4586320e5.md) · *ft*
+- [UK agrees trade deal with South Korea just weeks ahead of deadline](22422209-083a-4438-ad5a-12da810448c3.md) · *ft*
 - [PayPal applies for US banking licence](420e25da-d8a3-4da1-8852-c4786c4c04f4.md) · *technology*

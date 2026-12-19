@@ -1,10 +1,11 @@
 # 2025-06-28
 
-56 articles · [June 2025](../README.md)
+57 articles · [June 2025](../README.md)
 
 - [FT Crossword: Polymath number 1,341](13f647e2-af36-4517-a4d0-04ad07a9ebf5.md) · *ft*
 - [Letter: Attenborough’s support could stop bad hare days](7451053f-9751-465c-a5d5-201ffafbdc58.md) · *ft*
 - [Letter: Money isn’t the only goal](3203ed47-cae3-4b27-9d24-2a614fafc1c0.md) · *ft*
+- [Letter: Ahuja’s piece is spot on; semicolons are powerful](606783fa-5a3e-4e0c-b6e7-7a8d2b768bcd.md) · *ft*
 - [Letter: ‘God Only Knows’ review was an almighty choice](43b6d89c-7cfd-4f17-a4c6-d0d9b34fb684.md) · *ft*
 - [Letter: Even monogramming a towel can be precarious](8164ddde-63ed-4ec5-a5fa-4574760ea029.md) · *ft*
 - [Letter: Scepticism is wise reaction to the claims of IT leaders](eab921fb-6fdf-41c5-a5c5-1c3d5b7d3d31.md) · *ft*

@@ -1,17 +1,44 @@
 # 2025-12-29
 
-13 articles · [December 2025](../README.md)
+40 articles · [December 2025](../README.md)
 
+- [Donald Trump and Volodymyr Zelenskyy talks fail to deliver breakthrough on Ukraine peace deal](f88fd9e5-df0e-45d6-af8e-29b5f53a41a4.md) · *ft*
+- [Letter: Trump trade tsar’s ‘protectionist nostalgia’](3796bda6-b3e7-4697-bef4-5096c8757917.md) · *ft*
+- [Letter: Takaichi’s escalator antics I’ll leave to ‘Japan hands’](8b965b3c-735b-4c35-98b6-d4227f833fd1.md) · *ft*
+- [Europe’s largest defence groups set to return $5bn to shareholders in 2025](79c31767-ccac-4669-a299-3d2e9b797c6d.md) · *ft*
+- [Why dealing with past trauma is crucial for leadership](b439f79b-3759-4bd2-895c-ea279fb19278.md) · *ft*
+- [What does the future workspace look like? It depends where you sit](b7aeb849-6214-49a2-bb20-dc2cb1c9fbdc.md) · *ft*
+- [Trump and Zelenskyy tout progress on peace but ‘thorny’ issues remain](6fb0c8de-edbf-42a7-bb26-6a722801ecb6.md) · *markets*
+- [Should you have a library in your loo?](2e55fb26-3ba1-4b4f-b2d3-b765a2dbfe31.md) · *ft*
+- [The vanishing world of Cairo’s master tailors](80175a4e-5040-4a8a-bbf4-b6a5e04e04e2.md) · *ft*
+- [‘Capital of capital’: how Abu Dhabi rose as a sovereign wealth power](711e670c-4832-49cb-8b10-5018103ec785.md) · *ft*
+- [‘Hospital at Home’ scheme aims to revolutionise NHS care](13e61375-9036-43b5-9bdc-ff69ddd4ff33.md) · *ft*
+- [Copper prices rise by most in over a decade](29bc6bce-7188-43f2-9f15-6894cf7aa754.md) · *markets*
 - [Saudi Arabia goes after critics of rising cost of living](e8e27671-b208-4eff-b16e-90a301914274.md) · *technology*
+- [Trump-linked crypto venture fires auditor after FT inquiries](342d01b2-bf0f-47d7-bb61-0f1aa0997ffd.md) · *markets*
 - [Why don’t UK banks lend more? Ask their customers](8e5b5f62-ad85-4c9b-9c35-a3fd62e2075c.md) · *lex*
+- [UK needs £800bn of new funding by 2040 to meet defence pledge, says report](77380765-7212-45fd-b4ef-4ea7cb4baee2.md) · *ft*
+- [Arnaults’ buying spree boosts sluggish market for luxury homes in Paris](da7dbbec-61f8-4ea0-a948-cce7cd28caf5.md) · *ft*
 - [The rise of the side hustle](799fa043-407a-498b-a22d-ae677f514216.md) · *technology*
 - [The AI boom is not a bubble](f2294add-f53a-4112-b284-29843a023b6f.md) · *equities*
 - [How diamonds are powering a new quantum revolution](0b309cd2-aa74-428e-b37b-067665ef17ea.md) · *technology*
+- [Benjamin Netanyahu to meet Donald Trump as differences over Gaza grow](31c4282f-9b46-41ab-9595-3b41762d307d.md) · *ft*
+- [Transcript: Trump and Zelenskyy tout progress on peace but ‘thorny’ issues remain](e497efa0-f975-4e04-b6ee-a133ae58c344.md) · *ft*
+- [How our forecasts of central bank rate decisions fared in 2025](6c0741dc-5536-4ffb-afa4-88072901e2f7.md) · *ft*
+- [Bauxite miner Axis launches $29bn claim against Guinea](3ef783f3-87f3-4910-a678-9f7210eef94f.md) · *markets*
+- [Ukraine and the battle for Trump’s mind](8c23a7b0-0463-4f7e-93fe-cf86b2fff389.md) · *ft*
 - [What will shape 2026? You asked, FT Editor Roula Khalaf answered](f5e8e5dc-843f-4489-9ea8-36f8c494f830.md) · *technology*
 - [Mini nuclear reactors are already losing their glow](567a1cbc-5030-4e7f-854f-b7eb9ca6b762.md) · *lex*
 - [US stocks eclipsed by rest of world in 2025 as investors diversify](10a8a099-5719-42ce-a2eb-edc3045a632f.md) · *equities*
 - [Delivery start-ups finally get the K-shaped economy they need](80381028-7aaa-441b-9b7e-6a97ec1e66cf.md) · *lex*
+- [The events that defined world politics in 2025](a76fc207-d63f-4deb-9f43-7a69da4b8856.md) · *ft*
 - [SoftBank strikes $4bn AI data centre deal with DigitalBridge](ad04d01f-1526-4114-ad95-6784bb2c827c.md) · *technology*
 - [Why people love neurotic robots](618c2136-2c7f-4b15-9ec9-d4d23a9403f0.md) · *technology*
+- [Lululemon founder calls for board overhaul at struggling fitness brand](e46824b3-e80f-4c63-9ab0-69aad4f651dd.md) · *ft*
 - [The human cost of a world without rules](9b76779c-9a90-477a-8814-393a09bb7da9.md) · *ft-view*
+- [Iran’s currency ‘turns to ash’ as economy spirals](7295df7f-5e4b-4fe6-a266-7390c71412f5.md) · *markets*
+- [Donald Trump confirms US carried out strike on ‘dock area’ in Venezuela](c68fe25d-2462-4ed9-8159-1f3bbdc07a54.md) · *ft*
+- [FirstFT: Private equity firms sell assets to themselves at record rate](c30e6882-b583-47d8-a364-7dd0e50d60db.md) · *ft*
+- [Actors Idris Elba and Meera Syal receive New Year honours](ec28ca3a-3020-434b-99f3-2c1c3f381e66.md) · *ft*
 - [UK’s Octopus Energy to sell stake in tech unit Kraken at $8.65bn valuation](eaad78f4-b52c-4116-ad1b-3e79694ebeed.md) · *technology*
+- [Letter: From lobster boiling to the chicken on your plate](acfdf3c4-c521-47d4-a22f-02340b4b0714.md) · *ft*

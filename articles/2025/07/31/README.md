@@ -1,6 +1,6 @@
 # 2025-07-31
 
-150 articles · [July 2025](../README.md)
+153 articles · [July 2025](../README.md)
 
 - [Letter: How to mitigate future financial meltdowns](eca13a22-7a60-41a0-b937-75e43a7ef1c8.md) · *ft*
 - [Tech investors should beware the ‘Field of Dreams’ fallacy](50dcf187-4056-432b-8cde-cd296d6996cc.md) · *lex* (technology)
@@ -32,6 +32,7 @@
 - [Transcript: Making sense of a wonky GDP reading](83bc869a-8b84-45af-9ba2-aeb2b5367e9b.md) · *ft*
 - [US trading partners rush to sign deals before Donald Trump’s tariffs hit](9affdfec-2b2d-4cea-a97d-27910972d9a6.md) · *ft*
 - [Bank of Japan governor says US tariff deal a ‘big step forward’](f4ae3922-f708-4a58-82a6-a1745842e072.md) · *ft*
+- [‘Shame on them’: StanChart chief attacks companies ditching ESG pledges](87185527-ad57-4bff-b517-813d7183089f.md) · *ft*
 - [FTAV’s further reading](bb3d946f-07d0-41fe-8e6f-45d56168fe17.md) · *alphaville*
 - [The FOMC and the luxury of dissent](d94e5384-9eba-48b7-99c1-401cc2079148.md) · *unhedged*
 - [Demand for gold remains buoyant despite record high prices, says WGC](6449e34c-2dba-4b44-b5c9-6c916696cf39.md) · *markets*
@@ -90,6 +91,7 @@
 - [Trump trade as it happened: Global markets take US tariffs in their stride](569c7b24-d2f2-45f0-83a0-18bd7b89f3b1.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](57c7a2b3-a4da-4bb4-9c55-eb50bc01d67d.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](5a8b48ca-546b-43cf-ae3f-73f806e02ea9.md) · *ft*
+- [Trump trade as it happened: Global markets take US tariffs in their stride](64776963-b696-45b5-bb20-7a1a168d5bd7.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](65ab293d-9e76-4563-b524-14409199c956.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](6d65f7c1-541c-4e52-8556-19e647760579.md) · *ft*
 - [Trump trade as it happened: Global markets take US tariffs in their stride](7422bb61-2787-4293-b8a3-468daf8a1aa6.md) · *ft*
@@ -126,6 +128,7 @@
 - [NHS supplier NRS Healthcare on verge of collapse](edaa02cc-0f22-4351-b311-416641e17019.md) · *ft*
 - [UK’s largest offshore wind farm receives approval](27511ff6-e7e2-4ce4-8e0e-34aad2599c81.md) · *ft*
 - [Pakistan court sentences 108 opposition figures to 10 years in prison](d4fb35e0-7ea6-4f7c-afb3-de2c848a12af.md) · *ft*
+- [China and the rise of the new global city](6c5d968e-f526-442b-a372-af630cb9fab0.md) · *ft*
 - [Academic freedom in America is in danger](73c3594c-f5bb-4377-bf8c-5107206c47ca.md) · *ft*
 - [Western nations warn of growing threat from Iranian intelligence](60efaa9f-4c6b-4e70-98a6-70a85e87d25a.md) · *ft*
 - [Happy Gilmore 2 film review — Adam Sandler’s foul-mouthed underdog is back](a861b8ec-a983-4522-b2e0-7f06a9cf1506.md) · *ft*

@@ -1,53 +1,113 @@
 # 2025-10-22
 
-49 articles · [October 2025](../README.md)
+109 articles · [October 2025](../README.md)
 
+- [Letter: Cross-party MEPs call for Russian reparations loan](bf9c760a-b187-48b7-bd24-ca367cc90891.md) · *ft*
+- [Letter: The contradiction at the heart of the green transition](c2a7f81f-ed3a-494a-807c-a9e5e7902820.md) · *ft*
+- [Letter: Let’s have more honesty from UK on China spy case](ea495792-5733-472b-aa51-d384c27d2132.md) · *ft*
 - [Sequoia COO quit over Shaun Maguire’s comments about Mamdani](8e6de299-3eb6-4ba9-8037-266c55c02170.md) · *technology*
 - [Letter: A financial innovation that’s as old as the hills](040847dc-1ad4-4563-8cbc-f317038f7444.md) · *ft*
+- [Slowdown hits Big Tobacco in Asia’s cigarette stronghold](ea4cfbd0-6a4f-433e-901e-0054c28862bf.md) · *ft*
 - [Toxic Legacy, Ep. 1: Silent Danger](18091612-436b-4f6e-9ed1-f0da6e6a9bbb.md) · *ft*
+- [Can the world’s largest listed hedge fund rebound?](1a99c53b-df0c-434f-b5f9-988c71789992.md) · *markets*
 - [Mission to Mars: Bad science fiction](d0d7112d-a6ed-49e4-97c0-04a060dbabc2.md) · *technology*
 - [Flying cars will lift Chinese EV maker’s image more than its profits](46881ba1-efaf-4a4f-a64d-5cf819266e98.md) · *lex*
 - [Inside Oklo: the $20bn nuclear start-up without any revenue](cdf09f0e-d673-41f4-8faa-fe795a2b872e.md) · *technology*
+- [Ted Leonsis of Monumental Sports & Entertainment: Taking the regional route to global growth](fa82cbf8-4d36-4173-b4ee-ea70bcd190ce.md) · *ft*
 - [Could UK property tax reform take the fun out of dinner-party chat?](a4dce831-212e-446b-a5a2-c72ce009158d.md) · *ft*
+- [Abu Dhabi’s competition for the global rich takes a new form: divorce law](f6bd971e-eab9-4b5b-86a4-434f67bfaaa8.md) · *ft*
 - [Style secrets of the Roman woman](fad7377d-4469-433e-8968-bee7752e12d4.md) · *ft*
+- [Charles Spencer: ‘good taste’ and your taste are not always the same thing](32f0d963-f6eb-4029-9e98-98ce4569983c.md) · *ft*
 - [The fallout from the AI-fuelled dash for gas](dfd87d3d-a386-4706-a4ba-9f9274760111.md) · *technology*
+- [The quest to live longer and defeat death](68958af4-7103-452c-83ec-2e85f17abf4f.md) · *ft*
+- [The video game that asks players to stay tuned](690ccf20-f2a7-4fba-bf99-8f8950a1cb85.md) · *ft*
+- [HS2 link to West Coast Main Line delayed for four years](ae083314-1a16-4c19-94db-0548b7b0d15b.md) · *ft*
+- [Starbucks slowdown creates bad blood with landlords](bcf969b8-a801-45a8-abf5-3218cedce34a.md) · *ft*
+- [Recipe: Sweet-salty fish-sauce-glazed chicken wings that are guaranteed to impress](a9327a23-7dce-4ccb-bced-30a881f0d056.md) · *ft*
+- [Hongkongers in UK rue rockiness of ‘lifeboat’ after threatened visa changes](8b91b642-f368-4282-9cac-ed0daf29174a.md) · *ft*
+- [Treasury expected to close tax loophole used by Shein](f432a943-cbd0-4184-8fa0-2e3d2d32cbae.md) · *ft*
+- [Hedge fund Lone Pine launches long-term fund to combat market volatility](51fcc9b8-3af7-45c5-a111-758d44f73358.md) · *markets*
 - [Transcript: Toxic Legacy — Episode 1, Silent Danger](f1a2951a-bfed-44b7-96bc-05db6c50d5ba.md) · *ft*
+- [US and Qatar issue energy and trade threats to EU over climate rules](05ecdd19-a779-4b69-8609-c7f04ca49314.md) · *ft*
 - [London gold association calls for city to revive plans for futures contract](1722102c-29dd-4173-9981-daa322ddb124.md) · *markets*
+- [What bet should business make on the Arctic?](38a701df-cf4c-4e8d-aa05-b81f4d96bc0b.md) · *ft*
+- [Trump administration under growing pressure over Argentine intervention](0954a93f-066a-4153-b3ea-d5304e55e57f.md) · *ft*
+- [US pharma price probe raises threat of new drug tariffs](bce66d6e-57f7-40a2-8225-06a8f50ff657.md) · *ft*
 - [Bubble-talk is breaking out everywhere](ce8bc257-5f06-4005-bd36-b094a9b91938.md) · *equities*
+- [US politicising South Africa trade talks, foreign minister says](8c54d457-6fad-4381-86b2-64298b76469b.md) · *ft*
+- [Why the ‘thrifty gene’ hypothesis is back](41203b8e-e39f-4183-91e4-5c091cb0d238.md) · *ft*
+- [LBOs and activists for the corporate have-nots](cd3d6c9b-3ef5-4051-8424-7ea3228e3b2f.md) · *markets*
+- [Rethink ‘terrifying’ warnings over buying shares, says Lord Mayor](931c9d37-3dc6-40b0-8a9b-311dae5c2d6f.md) · *markets*
 - [Transcript: South Africans question future of Black empowerment policies](6e5104b3-d2b7-440d-92cf-248c0491d2a8.md) · *ft*
 - [Steve Bannon and Meghan Markle among 800 public figures calling for AI ‘superintelligence’ ban](d8bdd05d-f7aa-42ae-b880-5bbfc3a6ddb4.md) · *technology*
+- [Why is the US supporting Argentina’s currency?](e9925d10-5376-4062-be42-4b0fd8792f1b.md) · *markets*
 - [Transcript: Can the world’s largest listed hedge fund rebound?](06c12124-72c2-40c6-8b45-02748031f711.md) · *ft*
 - [Transcript: Mission to Mars — Bad science fiction](3e48f40d-9965-4ecf-882c-d288b62377f2.md) · *ft*
 - [Belgium proposes ‘real time’ drone mapping to detect hybrid threats](cfbc6134-3a2d-4606-a0c7-37937339fa54.md) · *technology*
 - [Transcript: Japan’s next move](d5bccc63-552b-498a-aed4-2e7319d98413.md) · *ft*
 - [Shadow banks’ unknown unknowns](984b0ab3-0d9d-4630-aae1-b481e73bfada.md) · *unhedged*
 - [FTAV Q&A: Mark Sobel](2608bceb-4bae-4b2a-8e22-46bb2b5ad325.md) · *alphaville*
+- [Eurostar places €2bn order for double-decker trains](ecefe123-8b26-4be4-b2ce-73ee140286fa.md) · *ft*
 - [Jaguar Land Rover cyber attack estimated to have cost the UK £1.9bn](6f2923b3-2a4b-4c9b-9cde-eb5f0d5b9ce3.md) · *technology*
+- [UK inflation unexpectedly holds steady at 3.8% in September](aa0e8c7c-848c-40cc-a818-efd3ad40fffd.md) · *ft*
+- [Federal Reserve to keep cutting but pace depends on labour market weakness](40bc3644-cba3-4765-b116-22c8fab3d644.md) · *ft*
+- [Barclays suffers £110mn hit from Tricolor collapse as bank’s profits fall](6c364f69-c217-48f7-afc5-f6d346245c1b.md) · *ft*
+- [Heineken sales hit by falling demand for beer](b20c2339-a982-456e-9384-d84728839571.md) · *ft*
+- [Positive UK inflation surprise raises possibility of a November cut](7b63627a-880a-4d0d-945d-39481d1673c0.md) · *ft*
 - [FTAV’s further reading](4769a839-f989-4478-9d38-e9007ccdd0d8.md) · *alphaville*
 - [Adidas raises profit target as retro trainer boom boosts earnings](66563059-9c39-4d9c-971b-b508cd7b4fdc.md) · *ft*
+- [Police reform could take lessons from the classroom](e108f400-1cd6-4a7b-bf45-1dc37373ad99.md) · *ft*
 - [Successful AI adoption needs workers in the loop](d42fa720-1585-4a7e-830b-b17ee2ca0d6d.md) · *technology*
 - [Trump administration on track to narrow deficit, Treasury analysis finds](f14eff58-7111-4788-8722-6efb8e8d9e66.md) · *ft*
 - [Why has US jobs growth been so anaemic?](344eeb4a-9fc2-4783-a7d2-0c511b90cade.md) · *alphaville*
+- [Princes Group sets lower valuation target for London IPO](6513e004-857b-4a41-962d-3dab3f42dd2d.md) · *markets*
 - [Second chair candidate pulls out of UK grooming gang inquiry](7cd0e685-d36c-4f5f-9798-c8390e5fbeaf.md) · *ft*
 - [Would you share your top holiday tips with us?](ff951602-2f64-4d31-a5a7-548b6c96591d.md) · *ft*
 - [In the age of AI, what should your kids study at university?](24332e6e-513e-489e-adc3-9527449a4027.md) · *technology*
 - [How employers can prevent AI ‘work slop’](88245052-1e68-41e1-9678-fcbbc5889e93.md) · *technology*
 - [European equity markets are working better than you might think](1182c054-de38-4e74-b906-fd154404ee63.md) · *equities*
+- [Keir Starmer is underselling his green energy strategy](eccc749b-0b2a-407c-8839-0368c95e4d4b.md) · *ft*
+- [Dream cleavers: the woodworkers reviving the art of riving](0aff2832-7ff5-4a99-880d-73cc232e8a01.md) · *ft*
 - [Politics not tech makes the world go round](519a7fc9-5ccf-493e-876c-0656c8f00cd4.md) · *technology*
+- [Safe Space theatre review — meaty debut takes on campus politics](d4d807aa-b3d6-4922-bff6-53e37d8b7646.md) · *ft*
+- [NatWest and Lloyds scale back new lending to broadband challengers](f5d66def-6943-480e-bb90-6f5bc714718d.md) · *ft*
 - [The grossly underestimated hedge fund bid for Treasuries](e149afbd-5090-4482-b872-3585446cd1ce.md) · *alphaville*
+- [Australia is rethinking its climate doomsday](4482d611-072d-4e0b-8387-d2696b81b8f4.md) · *ft*
 - [Why is Rachel Reeves targeting the tax affairs of professionals?](dd061da9-a612-449c-a489-a952d9c3a5b0.md) · *ft*
+- [UK aims to fast-track third runway at Heathrow](39ca2b76-b0bb-4a48-a7b3-8a264b77d6dd.md) · *ft*
 - [Barclays deserves more credit for its two-headed turnaround](37ac3b6b-24fa-44a4-a086-e42ead30e0db.md) · *lex*
 - [Google and Apple face stricter UK rules on mobile platforms](2c19c17a-b184-4e05-95de-2274a7f1ca76.md) · *technology*
+- [Greece arrests suspects posing as farmers to tap EU funds](8c346b82-4068-4c4e-acba-d7971b14f733.md) · *ft*
+- [Israel must allow UN to provide aid in Gaza, says ICJ](dc24bba9-e291-4340-b8f8-0c33ce7e7dd2.md) · *ft*
+- [Politics should not apply cash-era laws to crypto donations](c01c35b6-01b8-4cfc-85c7-34b69500b8e1.md) · *markets*
+- [Scientists unveil pigs gene-edited to resist swine fever](dd389d6e-6fde-40f1-becc-cc2c165426d7.md) · *ft*
+- [Reader callout: are you struggling to withdraw your pension lump sum?](d588535b-640e-4fe7-af64-52bc7a4e94e7.md) · *ft*
 - [Google claims ‘quantum advantage’ that promises drug discovery breakthroughs](f535c23e-9a55-43e6-be28-f686b1d62e72.md) · *technology*
+- [Keir Starmer backs calls for scrutiny of Prince Andrew’s rent-free lease](003919ce-99e8-4606-9d38-a42481e5da91.md) · *ft*
+- [Investors bet on Argentine peso devaluation after weekend elections](a4ac78be-ad69-4e54-8e8b-9692d11d07e6.md) · *markets*
+- [Laila Gohar confects a sweet celebration in Bukhara](942e29dc-a770-4ec9-bf6f-3051b77b0887.md) · *ft*
 - [The Maids, Donmar Warehouse theatre review — Jean Genet’s drama becomes a vicious satire of the TikTok age](a95b7760-5960-4129-8ffe-77291b200cb8.md) · *ft*
 - [How to revive your team — and your tech rollout](c7ea489e-f992-4c68-99bd-a71a84255907.md) · *technology*
+- [BDO chief pledges fight over ‘falsehoods’ on First Brands work](9b618c6c-ea4b-44b0-b229-8025aeb43c80.md) · *ft*
+- [Kering adds to hope of luxury recovery as it stems sales declines](16570303-9ced-47fc-8a01-10182ef6fafb.md) · *ft*
+- [Lawyers and accountants warn Reeves against tax raid on partnerships](ab17390a-8595-4de1-b3fa-219e408e926b.md) · *ft*
+- [UK watchdog sues crypto exchange linked to billionaire Trump backer](5f629cbd-687c-4198-9cdb-431c13f88df2.md) · *markets*
 - [How to run a global business in a re-globalised world](0940aa70-8d28-4c0f-bbc4-d394a6a6ef9b.md) · *technology*
 - [PepsiCo shouldn’t bottle its restructuring](3ec8c09a-c254-4814-b6cc-9892be57a173.md) · *lex*
+- [Tariffs are a weaker weapon than Trump thinks](afdd9fd5-ba70-42e8-8046-c03c053c528b.md) · *markets*
 - [Trump’s victory for fossil fuels in shipping](b2487eca-c319-4200-b14e-1fde9a19b80e.md) · *ft-view*
+- [Farage: Reform UK’s crypto support is ‘a trade that works for both of us’](ac885b92-4e55-42be-9c71-bd5ec87210e4.md) · *markets*
+- [UK borrowing costs fall in boost for Rachel Reeves](20d8566b-94e0-440c-a756-bf54ba11550d.md) · *markets*
 - [OpenAI prioritised user engagement over suicide prevention, lawsuit claims](47b00423-1060-43c9-8c28-23631cb7a4d1.md) · *technology*
 - [Reddit sues AI search engine Perplexity for scraping its data](8a3da2aa-bfc1-4847-862d-978ff1ba24c9.md) · *technology*
+- [UK regulator rejects calls to slash bank capital rules on sovereign debt](a28321fd-88be-44d8-a937-645425d26e30.md) · *markets*
 - [Tesla profits drop more than a quarter despite record car sales](8476bce8-fa5c-4476-bfff-e7cc742a105a.md) · *technology*
+- [Citi board names Jane Fraser as chair and awards her $25mn bonus](e307a32a-7921-4b47-87bb-f82c4e53fc4b.md) · *ft*
 - [US widens campaign against alleged drug traffickers to Pacific](649621f7-e4ec-408a-9c7f-1814928d9c9c.md) · *ft*
+- [US imposes sanctions on Russia’s Rosneft and Lukoil](7bcc7206-db12-4aab-b84d-7e02e1a1400f.md) · *markets*
 - [FirstFT: US puts Russia’s 2 biggest oil companies under sanctions](b602da38-5cb7-4aa7-a426-23b622f51d1f.md) · *ft*
 - [Elon Musk really deserves that $1tn bonus package](2bcd5e08-30ef-43bf-bd5c-f205df0f946d.md) · *lex*
+- [FT Crossword: Number 18,194](136d1c83-6c79-4236-ab5b-5972933556de.md) · *ft*
+- [Prince Andrew faces eviction from his stately home](2a2c8ef5-84fa-4176-8776-944449c76f27.md) · *ft*
+- [Blair think-tank urges Labour government to review UK’s 2030 clean power pledge](bfa93c0a-dc4c-4559-97c0-e25f6e1916f0.md) · *ft*
 - [Andreessen Horowitz lines up $10bn for next wave of tech bets](92262343-b4e0-406e-8a01-2199d45d719e.md) · *technology*

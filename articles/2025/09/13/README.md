@@ -1,13 +1,17 @@
 # 2025-09-13
 
-37 articles · [September 2025](../README.md)
+54 articles · [September 2025](../README.md)
 
+- [Federal Reserve governor Lisa Cook listed contested home as vacation property](e32d66f4-c7a7-4bac-8a7b-21a412fa5aa8.md) · *ft*
+- [Japan’s ruling party run by ‘grandads’, says leader of ultraconservative Sanseito](95c698d0-c119-43dc-9451-7d2311b35857.md) · *ft*
 - [Credo review — sublime orchestral album marks Arvo Pärt’s 90th birthday](4022bb49-fe70-4cb5-b2ca-b708a46be87f.md) · *ft*
 - [The secret Venice garden putting down new roots](aea5f2af-efd2-451e-a8c6-99b7d047ad49.md) · *ft*
 - [‘Josephine Baker liberated women’s bodies’](abbde807-f8b9-4e9b-b0c3-5193d0074265.md) · *ft*
+- [Costanza Pascolato’s insider guide to São Paulo](2714e0ad-0ee2-461d-887c-4839d3b971aa.md) · *ft*
 - [The West by Georgios Varouxakis — a journey from Plato to Nato](c8911f86-e2e4-42d2-9862-d2f3e2507be6.md) · *ft*
 - [Will shareholder voting make a comeback?](e28481f7-e39e-451e-be0d-ff1b2fcaf2e2.md) · *markets*
 - [The crafted home: replica antiques with the integrity of the originals](44925c3b-e7b4-4e1e-99bd-ecf4c764ce80.md) · *ft*
+- [Hans Ulrich Obrist — the man who curated the world](c2853ead-00c8-430d-b10f-9b1919f75868.md) · *ft*
 - [Can buying homes with cryptocurrencies move out of the fringe?](2ed22367-553d-4ea4-a35b-cedb0a7eddbb.md) · *markets*
 - [From immortal jellyfish to elephants: scientists probe secrets of long-lived animals](72fe4b7d-c3c3-49b6-8315-6216ca7b3789.md) · *ft*
 - [John Taylor: Tramonto review — a twisting trio jazz album packed with detail](17fb3f02-ecad-411b-b352-9d0049327c9e.md) · *ft*
@@ -20,7 +24,14 @@
 - [A glimpse of a lost world: Michael Palin in Venezuela](bae80fce-5141-454a-87cf-9dcc624e7b34.md) · *ft*
 - [The crumbling seaside palaces at the centre of Britain’s asylum crisis](706898a7-5b93-40cb-9c16-a8f90f88c0a3.md) · *ft*
 - [On the hunt for the UK’s feral fruit](21644a4a-5338-4610-8aef-15a5835874ca.md) · *ft*
+- [From Yuval Noah Harari to Celia Imrie — highlights from the FTWeekend Festival 2025](4bab087a-c440-4f76-8b5c-ef2ac34e672b.md) · *martin-wolf* (gillian-tett)
 - [‘Half of UK adults unaware of upcoming pensions shake-up’](6723e419-0e79-40c0-a76c-65e1752a8aaa.md) · *ft*
+- [Trump and Murdoch, kings of shamelessness](dc6bb745-03d2-4052-afa9-d8779d772442.md) · *ft*
+- [The rise of the western refugee](35531c54-c3b0-40cc-89ef-9a24335a9d1b.md) · *ft*
+- [The V&A’s Bowie Centre is a thoroughly Bowie-esque act of reinvention](13230ee1-eb2e-4082-90ca-e1ee1e4f16bc.md) · *ft*
+- [Javier Milei stumbles into crisis ahead of Argentina’s crucial midterms](9c0c5a18-2f4e-4b91-a585-cac95a34c2e4.md) · *ft*
+- [AI ‘hit squad’ set up to drive Whitehall efficiency struggles to hire top talent](a47b71a5-dca1-439d-8a0c-e18d6b0d1df3.md) · *technology*
+- [A tiny Southall restaurant, whose chef feeds Bollywood — Jay Rayner reviews Apna Punjab](e52b8b9a-b1a3-4c0f-867a-279564fffa16.md) · *ft*
 - [‘Boomerang kids’ and an age-old problem over rent that’s getting worse](ab825ef5-30b6-4c56-b6b1-a97348d8f97f.md) · *ft*
 - [Stop talking about wealth taxes — make these reforms instead](59f12358-a672-4f5d-a9f5-38e45e7f113c.md) · *ft*
 - [Labubu has nothing to fear from Wakuku or Lafufu](b972f0f7-8f13-4e18-9991-8e22fa118625.md) · *equities*
@@ -28,6 +39,8 @@
 - [France and Britain are in thrall to pensioners](d419bd2d-a6ba-44a5-a93a-1276f3e5d2d7.md) · *ft*
 - [Nestlé investors call for chair to step down over executive turmoil](bd0695c7-d327-45d8-9c4f-9b04e82721d5.md) · *ft*
 - [The battle for Armani: will his anointed suitors swoop on late designer’s empire?](fc1d761c-4747-464a-b9e9-e9f7496c8a20.md) · *ft*
+- [Transcript: How the Supreme Court can change the course of Trump’s presidency](9e506932-4a06-4236-a98f-3bd3dfb42acd.md) · *ft*
+- [House & Home City Living Special 2025](aaee6d8b-62c9-4493-a0fb-ea886dae43c6.md) · *ft*
 - [Is British horseracing nearing its breaking point?](0fae58f3-07ea-4c0e-afa3-f0dd627d7058.md) · *ft*
 - [Medline readies IPO in coming months in test of investor appetite](79e77be3-53fe-4eb7-9d4a-15f14bf62cf0.md) · *markets*
 - [HTSI editor’s letter: what’s in style this season?](0b5078d9-510b-436d-957c-c3a6b1c38b15.md) · *ft*
@@ -35,7 +48,11 @@
 - [US listings market bursts back to life with busiest week in 4 years](9fb98802-e3ea-4675-bc52-5d1bbacfb04a.md) · *equities*
 - [Sainsbury’s in talks to sell Argos to China’s JD.com](5eb863d8-11d1-46e1-9577-3562fd2b3128.md) · *ft*
 - [School philosophy class. Radical or reactionary, bitter spinster or witty feminist: will we ever know the real Jane Austen?](ad94bb1a-d51c-4242-9793-8cd38550ea5f.md) · *ft*
+- [School politics class: Donald Trump ally Charlie Kirk assassinated in Utah](e95d959d-8f50-40fe-a8f1-f85934953971.md) · *ft*
 - [Schools IB geography class: Africa’s largest dam triggers alarm down the Nile](1830e051-cba3-4735-b92b-cec7ce129cfc.md) · *ft*
 - [US High School Economics class: Apple launches skinny iPhone as it holds prices despite tariff costs](c275afc3-f5de-4729-9f67-5a8b70f695d5.md) · *ft*
 - [US High School Economics class: Is Norway too rich for its own good?](0b7d8bea-ff6d-41e8-b40e-d825c5e7d6d7.md) · *ft*
 - [US High School Economics class: Do central banks really have more gold than US Treasury bonds?](2326a565-39b4-4a9a-84c7-263bd3b8a1d6.md) · *ft*
+- [US High School Economics class: The troubling decline in conscientiousness](e1d31bc3-92ad-4b28-86e5-a79b9869f41f.md) · *ft*
+- [Tariffs and fentanyl issue cloud prospects of Donald Trump-Xi Jinping summit in Beijing](b6fb9c02-e5d5-426b-906c-76225258ad59.md) · *ft*
+- [Sunday Number 110: Numbers Puzzle](5ae48cf1-8d3d-4953-803d-22fd2179190b.md) · *ft*

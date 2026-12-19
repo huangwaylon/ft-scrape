@@ -1,26 +1,90 @@
 # 2025-11-07
 
-22 articles · [November 2025](../README.md)
+86 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,207](779a508b-c19e-40e8-8a2f-f2b52407763a.md) · *ft*
+- [Delegates gather in Amazonia for Cop 30](665bd766-ff33-465a-b698-561bd854aaa7.md) · *ft*
+- [In charts: the issues dividing Britain](41efa3f3-297d-4960-852e-45291a19a6c0.md) · *ft*
+- [Letter: Labour’s manifesto? More like Reeves’ letter to Santa](b98083af-866f-43b3-bc33-28ae62c6fb23.md) · *ft*
+- [Letter: Incentives matter in US, the UK and ex-communist bloc](5871d9b6-40e5-4d30-80f8-4ecd652e5db8.md) · *ft*
+- [Letter: Fixing Britain’s tax system](51e6e67e-9c26-4c75-8cbc-9f2009c8d918.md) · *martin-wolf*
+- [Letter: Trounced by troncmasters](e291e9a1-7f74-4c43-8852-fa500156c328.md) · *ft*
+- [Letter: So this is how water groups reward good behaviour!](bf68b90b-c003-4e45-a8bc-2764619252df.md) · *ft*
+- [Letter: A decisive step towards building a financially confident nation](ca7be28c-7c6f-412d-bea7-72a2183b52a3.md) · *ft*
+- [KKR doubles down on India investments](272f0046-7d14-4163-b3ac-3313ab745f87.md) · *ft*
+- [Kazakhstan to be first nation to join Abraham Accords since start of Gaza war](25a078f2-5e3e-4ffc-9496-6eb882fbb2d7.md) · *ft*
 - [Elon Musk celebrates $1tn Tesla pay vote victory](1062c6cb-c56d-4525-be57-28cadf273cea.md) · *technology*
+- [The 900-page book that China watchers count on](06611bfa-5705-4f58-9ed1-5d4c869769b3.md) · *ft*
+- [China’s exports fall for first time since ‘liberation day’ trade tariffs](28c01c84-7415-4595-97a0-ffb79ee462bf.md) · *ft*
+- [Transcript: Hungary looks to Trump for sanctions exemption](6eff0ac1-8b2e-4eac-976c-d2c5a5de8c89.md) · *ft*
+- [Hungary looks to Trump for sanctions exemption](80d6f91b-1369-4da0-93a9-05d4994498d0.md) · *markets*
+- [Holiday hiring in US expected to fall as consumer spending slows](a864983a-8896-4a31-ae42-23731715df51.md) · *ft*
 - [When oil prices fall, here’s who’ll hit the acquisition trail](e70ef451-4372-408a-b7f2-f662a9f995a9.md) · *lex*
+- [US backs Brazilian mine to help loosen China’s grip on rare earths](9e258536-4c49-4a3a-b8a4-513a266d15c4.md) · *markets*
+- [UK military top brass mix with defence executives at luxury Alpine event](5d6f3183-c8c0-4dc0-9d11-c1deac5e4ad9.md) · *ft*
+- [Fashion designer Ulla Johnson talks taste](1a2c1822-e6e4-469f-80f4-b7b2aaa21582.md) · *ft*
+- [EU demands UK pay into budget as part of relationship ‘reset’](89635a56-1436-498c-bded-f185342ad619.md) · *ft*
 - [Beware the three Ls: leverage, liquidity and lunacy](f142e341-c618-42e6-8f45-46aa60d42e41.md) · *equities*
 - [Anglo-Teck gatecrashers should bide their time](9b1ea0e8-c1bf-4eb5-a7b6-09306b90f67c.md) · *lex*
+- [COP makes me excited about emerging companies again](eb4d4641-683d-436f-9a43-d15b91f85664.md) · *ft*
 - [EU set to water down landmark AI act after Big Tech pressure](af6c6dbe-ce63-47cc-8923-8bce4007f6e1.md) · *technology*
+- [‘We have to keep the City competitive,’ says first Lady Mayor](f7af0b5e-571f-46ed-bd97-92f7463acc64.md) · *ft*
 - [Why American-style polarisation is spreading across the west](50603d73-49fe-4d2d-b9e9-5cfe39be0353.md) · *technology*
+- [Macquarie profits hit by weak performance in linchpin commodities unit](155a3ee4-901d-4dde-87b5-33a3d7977d2a.md) · *ft*
+- [Orban goes to Washington seeking oil deals with Trump](83a49e17-795e-4428-bd43-0666636c5626.md) · *ft*
 - [Pressure on the Fed](5fe466e5-75b9-4923-a236-f76bdce69f48.md) · *unhedged*
 - [FTAV’s further reading](79af86ec-778d-480a-92ee-9ca683ff439f.md) · *alphaville*
+- [UK house prices hit record high as October growth outstrips forecasts](9141f486-19d6-4ac4-a13d-674d9d3ed19d.md) · *ft*
+- [IAG says US market is improving after summer air travel slowdown](e13acdf0-3b22-49a6-b8a5-c1fdec2c468e.md) · *ft*
+- [Pluribus review — Vince Gilligan’s apocalyptic new sci-fi is thrillingly unpredictable](de76d918-9206-40e6-a9e6-dc8aa086842f.md) · *ft*
 - [Rightmove shares tumble as it steps up AI spending](4ac8bb83-a59c-4b45-b57d-902771db8724.md) · *technology*
+- [17 presents for fashionable women who can’t resist Alaïa](ea6abd17-7203-4ebf-9f5e-5b8f0d8861de.md) · *ft*
+- [Jamie Laing’s insider guide to Chelsea](962f9341-57d2-45f0-91ab-3b4db3671d19.md) · *ft*
+- [23 stocking fillers by independent makers](19e8f8c0-15c1-46e4-a763-3bc92ddee37a.md) · *ft*
 - [15 gadgets for tech heads – who love Jaws and juicing](29d4244c-dd54-4260-b49b-bf96b894ccd9.md) · *technology*
+- [16 gifts for foodies – with a small side of kitsch](d5b1184c-cc32-417f-919d-fe82b45e125f.md) · *ft*
+- [Retro food is back. Can you stomach a second helping?](37644dc6-bc37-417b-b5be-a1f6d3693baf.md) · *ft*
+- [16 gifts for art lovers who like a lick of gilt](ecbf8235-35a3-4f61-9b9f-9fc3d5f7a517.md) · *ft*
+- [Why local democracy must not flag](7768cec5-c7a7-4306-80b0-b3fc9fa3df19.md) · *ft*
 - [AI’s awfully exciting until companies want to use it: Rightmove edition](74e31d3e-4b50-43b2-9aa2-e53f41b776a8.md) · *alphaville*
+- [What if your nest gets fuller (not emptier)?](32cb22a7-2fcd-4884-b395-2e702e6bf511.md) · *ft*
 - [Nexperia chip exports from China have resumed, says car parts supplier](7c282652-6502-495f-9a1a-d8476cf160d3.md) · *technology*
 - [EU must pay up to €5.6bn a year in interest if no agreement on Russian assets, Brussels warns](380cbb77-9eb7-4ff4-85dc-028d6368995f.md) · *equities*
+- [Mini Crossword Number 83](98042dbf-ea68-4f16-8031-fdb11baf3133.md) · *ft*
+- [FT Weekend Quiz: Jack Nicholson, Tim Nice-But-Dim and Harry Potter](6a18fdc8-5519-437a-bf89-7bb0a908dcc3.md) · *ft*
+- [Binary Puzzle Number 83](6284535e-91ad-4a09-ade9-cdf68416be30.md) · *ft*
+- [FT Weekend Quiz solutions](9e3c247d-4d59-4083-986a-2a26d1687a4c.md) · *ft*
+- [Word Circle Number 83](ef105bdb-be8c-4b98-87b5-da0925c81517.md) · *ft*
+- [Can I make more money working for myself?](02076f10-8da0-4e42-8e6c-9bf2d37fa952.md) · *ft*
+- [What China’s clean energy push means for the developing world](26b1aa94-477b-4e06-bd39-db551f3b0286.md) · *markets*
+- [Tigers Between Empires — chasing tails in the battle to save big cats](8ff6c7e8-e35c-4c5e-8f40-60c5bad6ebaa.md) · *ft*
+- [Bridget Riley: ‘I want my paintings to make people feel alive’](dc741457-0b0e-44f8-8a5a-837734b211de.md) · *ft*
+- [China’s most advanced aircraft carrier enters service in challenge to US](f90dbd3f-e2fe-4e9a-a707-79d21ba94d9a.md) · *ft*
 - [FTAV’s Friday chart quiz](6410addc-5070-4c48-8eb9-4ccde660cece.md) · *alphaville*
+- [The legacy of Nuremberg and the future of international justice](50661fee-1406-4ce5-951b-14f15cd456be.md) · *ft*
 - [As credit market turns out lemons, car dealerships start to sour](7fb080d6-e434-46e2-a27b-0fb19a430ea4.md) · *lex*
 - [Tech stocks suffer worst week since April after $800bn AI sell-off](8c6e3c18-c5a0-4f60-bac4-fcdab6328bf8.md) · *equities*
 - [Maybe some repo ructions could be a good thing?](f62363ee-3424-436e-a596-bc9584db8703.md) · *alphaville*
+- [Give children the financial education they need](ab1a8672-be1e-47d5-b22c-af5148743b0e.md) · *ft*
+- [UK soldiers treated for hearing concerns after operating ‘safe’ armoured vehicle](a301161c-342a-4248-b253-23d26eb0ffc2.md) · *ft*
+- [It’s time to stop passing the parcel on welfare](eb0c2d17-81b5-4741-a9fd-3f1dcbbfc8cc.md) · *ft*
 - [How to curb China’s grip on rare earths](24ecf1e2-b221-42e9-9ebb-43e9a856eef5.md) · *ft-view*
+- [Has Trump passed his peak?](7913d3ad-9e87-4640-8ea8-0593f6647ccb.md) · *ft*
+- [Directors’ Deals: Whitbread duo sell ahead of Budget risks](f2516c25-e964-4bd4-80df-76db142f869b.md) · *ft*
+- [First Brands wins court approval for $1.1bn rescue loan to avoid liquidation](6a8b1336-ad80-4866-a459-c484d27b6465.md) · *ft*
+- [Income tax rise in manifesto’s ‘spirit’, say Labour figures](421f581e-0803-44ab-a333-e8c5fc684264.md) · *ft*
+- [The politics of breaking manifesto promises](9e5655f7-85fe-4157-8ef4-709c238efa77.md) · *ft*
 - [ITV’s kitchen sink drama may yet have a happy ending](e6ed726d-2d08-497e-8064-25979b6a0b42.md) · *lex*
 - [Snap crackles while Pinterest pops, but both are a solid bet on AI](012b3524-19d4-4ecf-a1de-a782ca86355a.md) · *lex*
 - [Sequoia’s ‘imperial’ Roelof Botha pushed out by top lieutenants](0f16e194-5e9b-4486-988e-6f90f927b153.md) · *technology*
+- [Does the Democrats’ election sweep change anything?](89a477f0-1ba5-4989-87ad-f3fe157df8ca.md) · *ft*
 - [Tech moguls turned away as Lisbon airport hits private jet limit](90f518e1-907a-4526-9cc1-e405f3ac7be1.md) · *technology*
+- [James Watson, co-discoverer of DNA’s double helix, dies aged 97](283fc6c1-8de8-422c-9cf6-5b7971f42436.md) · *ft*
+- [Pete Hegseth issues warning to big US defence contractors](dba5d81d-aa4a-48c8-8f13-3fc516efff18.md) · *ft*
+- [Letter: The best office I ever had](68faaa68-f762-4316-b659-7eeac0307519.md) · *ft*
+- [Letter: In tune with the paintings](2b6ff0b4-6a84-4d86-8759-1dd81e752213.md) · *ft*
+- [Letter: America’s Catholic right has a paradoxical stance on EU](e6de366f-d684-4ed0-aa23-240d779bfd21.md) · *ft*
+- [Letter: Remember the physics at play in pursuit of longevity](8fdb8a11-c5f7-4a9d-9206-edccdeb53849.md) · *ft*
+- [Letter: Apple glut galore](b42643d2-cd58-4529-a8e7-16c40856165e.md) · *ft*
+- [Letter: Earring inspiration from an illustration of Ratty](46385874-b97b-47dd-be1c-d787d5857015.md) · *ft*
+- [Reeves plans £2bn Budget raid on UK retirement savings](556ba05c-6a30-4d8c-834d-7125856215e4.md) · *ft*

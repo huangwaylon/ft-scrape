@@ -1,27 +1,73 @@
 # 2025-12-19
 
-23 articles · [December 2025](../README.md)
+69 articles · [December 2025](../README.md)
 
+- [Oh, Mary! turns US history into a ridiculously funny melodrama](2df69292-94a4-40e6-9ec0-5a60fcd312be.md) · *ft*
+- [EU discusses using frozen Russian assets to fund Ukraine war effort](9e6a5893-0bb2-4c84-b8b8-9d8a8db2e7f1.md) · *ft*
 - [TikTok says Chinese owner will retain core US business](7a778d46-8bf8-4b11-af4e-5e5bd891cb9d.md) · *technology*
 - [China boosts AI chip output by upgrading older ASML machines](d10398db-b8b4-40f3-8c6d-b340470f5f3c.md) · *technology*
+- [India’s parliament clears full foreign ownership in insurance](b98e2376-414e-4c6a-a61a-9de121d195af.md) · *ft*
 - [EU agrees €90bn loan to Ukraine after frozen Russian asset plan fails](e5691048-696b-44cd-8a0a-50b917e3d62a.md) · *equities*
+- [Letter: MPs’ pension scheme has junk bonds but few equities](53c0dc68-e22b-4e7d-a707-6c9467c68897.md) · *ft*
+- [Letter: Unintended consequences of western green retreat](04d2bda0-3b98-4734-ada6-7964c9fb9ff8.md) · *ft*
+- [Letter: Meloni must be careful not to overplay her hand](086368c0-0fba-485a-a3e3-13f347a84861.md) · *ft*
+- [Japan raises interest rates to highest level in 30 years](cbaaff02-9c62-4f5f-8e02-d38798df4196.md) · *markets*
+- [India’s bid to rival the Chinese navy](c0caa3d6-ddd3-4be8-bca8-b3321c519cb6.md) · *ft*
+- [Transcript: Three numbers that matter](6b4e63f9-094b-4af3-9e50-8a3571e3be47.md) · *ft*
+- [Claer Barrett on spending wisely during the holidays](6e9bce2a-dfd0-43cb-b6ff-4a562e0f6ae3.md) · *ft*
+- [FT News Briefing: How to spend wisely this holiday season with Claer Barrett](d642f1f0-8664-4d2b-acd9-1d336bc45927.md) · *ft*
+- [Behemoth bills are causing hold-ups in the Lords](f49abbf9-0612-45f8-93a0-90ac07f27618.md) · *ft*
 - [America Inc’s new boardroom trend: the chief exiting officer](7b494cea-7739-49d7-b572-5c3c89c890d7.md) · *lex*
 - [Tether-owned firm sells crypto miner to companies run by its founder](352fc0e3-0f0d-4e72-abe6-dd992b040caa.md) · *technology*
 - [WPP’s Cindy Rose prepares radical reset in turnaround ‘mission’](3eb36aed-8366-4db9-8ea0-e7484416dc43.md) · *technology*
+- [Time to find sustenance in a renewed flowering of botanical art](60091354-9332-4965-ae6b-2222d120e82b.md) · *ft*
+- [The 10 best films of 2025](f8f8f336-e672-4dca-9d4d-fc0d5ce46659.md) · *ft*
 - [Prediction markets and the casino mentality of 2025](ec80c969-5c7b-4919-a13c-652c60a4237a.md) · *gillian-tett*
+- [Angela Hartnett: ‘The secret to a Christmas roast? Less is more’](4a346bd9-fbbf-45c3-a1dc-52c2232eef17.md) · *ft*
+- [The Brexit implementation fiasco](42b36057-5996-4a2d-9d76-82362bbb6453.md) · *markets*
+- [BP’s activist era begins](2f88497f-2358-425a-b42c-c83b07e9c0fd.md) · *markets*
+- [Transcript: Claer Barrett on spending wisely during the holidays](c71c4f32-ab9a-432e-ad80-1def8b3fc454.md) · *ft*
+- [Sony takes control of Snoopy in deal for majority of Peanuts brand](c258258f-7fc0-4aaa-8a7e-051eb62f363d.md) · *ft*
 - [Which genius from history would have been the best investor?](5d2166f5-965b-45b2-a604-9f0a6fc19a35.md) · *alphaville*
 - [EU turns to joint debt for Ukraine after botching Russian asset loan](52da3c9a-65fa-4376-96c3-0e8521280cdf.md) · *equities*
 - [FTAV’s further reading](ae460a8c-2118-4376-bb47-8c1aa9dacd21.md) · *alphaville*
 - [Inflation: little to trust](e6a06098-baa2-4d86-b2a7-84fd6af05b90.md) · *unhedged*
+- [UK regulator launches investigation into WHSmith following accounting errors](4873cda6-b8e1-4c4d-a5ee-d12183376664.md) · *markets*
 - [How Friedrich Merz’s EU summit plan on frozen Russian assets backfired](e6d408d6-a7fc-44d8-b7ab-9751c8e53914.md) · *equities*
+- [Bank of Japan delivers a hawkish rate increase](f1bb1c65-f6a1-4574-b3fa-66e2c2ff7716.md) · *ft*
+- [Germany’s multiyear recession will only fade slowly in 2026, Bundesbank warns](509901c4-1c5e-463a-a019-e0b4de97e9f6.md) · *ft*
 - [China blamed for UK government cyber attack](fc7ebe87-8099-45f8-a8c2-2cf1c0b7dd83.md) · *technology*
 - [Management consultants’ new gravy train: buying other companies](c4c5f0a5-2eb9-41fd-8bf3-fd8be9e019cc.md) · *lex*
+- [France will not agree budget by year-end, says prime minister](923a7172-d9d9-4db6-8ed0-e15dacb0e856.md) · *ft*
+- [Word Circle Number 89](148a8828-7ae1-4c9a-8018-16c7cc9f69ef.md) · *ft*
 - [Haven’t we met before?](2b66a732-0089-459c-acad-f2b99bc38eaf.md) · *technology*
 - [FTAV’s Christmas charts quiz](2245bc06-651a-4c2f-bb7e-8fc9178da985.md) · *alphaville*
+- [Europe shows its commitment to Ukraine — but not unequivocally](b346ff29-4c1c-4dcb-b05d-56586fdc71e6.md) · *ft*
+- [FT Weekend Quiz: biathlon, James Chadwick and SMH](cb1c1525-a22c-4f4f-90e8-ac81dae6c367.md) · *ft*
+- [Can Genoa steal a march on Milan?](0128c3e9-892d-4a67-9916-6cabad4c743e.md) · *ft*
+- [Ukraine’s wartime battery boom](5c7071f5-6e64-4953-bb87-6b63306bd67d.md) · *markets*
+- [FT Weekend Magazine Crossword Number 773](8581b9f5-89ff-4b91-a75a-309e24832935.md) · *ft*
 - [Person of Interest 2025: the longlist](6d1e1434-ddca-44cc-af66-8422fee0b0bf.md) · *alphaville*
 - [Lululemon should roll out the red yoga mat for Elliott](66ee150a-b08b-4af4-b080-338fe5bbf9ba.md) · *lex*
+- [Space scientist Maggie Aderin-Pocock: ‘We’re on the cusp of something really exciting’](06958bb3-4221-4732-8928-31d58eab99be.md) · *ft*
 - [Brazilian air taxi Eve completes first test flight](57101acc-7628-4a1e-8e2e-c273b2107cb8.md) · *technology*
 - [Prediction markets barely make money; sportsbooks make money](1ac03f57-bd5d-4196-85ff-4bd96dc69e0d.md) · *alphaville*
+- [Satellite images track Donald Trump’s squeeze on Venezuela](234a7494-daf4-43df-902e-444237a308dc.md) · *ft*
+- [UK electoral commission slams delays to local elections](03ca33da-e38f-4474-a95b-d2ab9abdae24.md) · *ft*
+- [Europe risks a self-fulfilling prophecy over the threat from Russia](f3b75869-6bb0-4c45-ae51-855066a7f13a.md) · *ft*
+- [It’s beginning to look a lot like holiday job season](e6588873-d548-41e4-8eab-5e95f831049e.md) · *ft*
+- [Jamieri, a Georgian treasure trove in Brooklyn](dff9c69c-1e8c-489d-be03-f70a320e540f.md) · *ft*
+- [Brussels sprouts offer cheaper Christmas trimming as UK food costs surge](39d3e41d-f53c-43b3-aa07-53089a43a607.md) · *ft*
+- [Christmas trimming](7ee41e03-7b10-4cf4-a401-455af73d80f8.md) · *ft*
+- [Directors’ Deals: Board buys in as SSP continues on road to recovery](5d4b33c1-1eb6-44b6-a89d-d5b4c4695fce.md) · *ft*
+- [The SEC is heading into dangerous territory](5cbea88e-e092-45b3-8b4c-afa26f350f50.md) · *markets*
 - [Stockpickers: Berkeley Group, Victoria, Goodwin](0b42844b-0e9a-4924-bf1a-947127984229.md) · *equities*
 - [Don’t believe the fake gloom about London](dd7925a6-94bb-4c45-8b20-09de4074a878.md) · *ft-view*
+- [UK rules out using frozen Russian assets to aid Ukraine](d899e28f-40f4-4031-aa51-8bb0bea9c7b4.md) · *ft*
+- [Quizmas special: Political Fix’s 2025 nerd-out!](af3dca7b-0829-4f06-ac60-adc37fb87ef3.md) · *ft*
+- [Reform UK donor told ‘lies’ in testimony, according to High Court](f9986243-44a3-44f8-bc6f-517154d09625.md) · *markets*
+- [Congress’ healthcare fight carries big consequences](42956400-c476-43ff-9d37-8484292e2c61.md) · *ft*
+- [HSG buys Italian footwear brand Golden Goose for €2.5bn](909acc08-dd8e-4ac8-824e-b18b5bb1720d.md) · *markets*
+- [US Christmas tree growers boosted by Trump tariffs](9649b7d7-1478-4ee4-86bb-e5df1fcd7350.md) · *ft*
 - [Roomba rival Roborock bets on AI to clean up market for robot vacuum cleaners](9e8dbb4e-8892-4a46-a75e-47a0facf2cc7.md) · *technology*
+- [US justice department releases cache of Epstein files](485d7f51-4868-4c9c-b158-54a3eb2245bf.md) · *ft*

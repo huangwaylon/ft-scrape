@@ -1,6 +1,6 @@
 # 2025-08-07
 
-140 articles · [August 2025](../README.md)
+147 articles · [August 2025](../README.md)
 
 - [National Institute of Economic and Social Research warns Rachel Reeves of tax rises to come](f7442cef-79a1-46a4-be58-4184b6c69e07.md) · *ft*
 - [Donald Trump says Hassett and Warsh are leading contenders for top Fed job](a0e7c56f-a6b7-4031-9ebf-28a2dec05abf.md) · *ft*
@@ -29,8 +29,10 @@
 - [BCG consultants modelled relocating Gazans to Somalia](2206da63-4f50-4b74-9f1d-3cbf6b43e0e4.md) · *ft*
 - [The kernels of truth in reports of a millionaires’ exodus](0a24be5e-395e-43db-a91f-4b4f02d99f1a.md) · *ft*
 - [The UK ditched its Rwanda plan. The EU is reviving it](e38a5400-5e45-49b7-92bd-569fa3c3e1a0.md) · *ft*
+- [What unrestricted internet access did to Gen Z’s love life](ed9d547d-7914-4966-99b5-a165b49382fa.md) · *ft*
 - [The PE rainmakers down and out in London](bfa4d7c7-fec9-4e3f-9d53-c37f4432e723.md) · *markets*
 - [An insider’s guide to the Edinburgh Festival Fringe 2025](0f00add2-b432-4d33-9349-b7d20dc7f93c.md) · *ft*
+- [Swiss urged to bring Fifa chief off bench in Donald Trump tariff row](fc3e402e-0f50-458e-80c6-5c9cd5023d3e.md) · *ft*
 - [UK crypto investors hail regulatory changes as ‘pivotal moment’](25de4af3-135e-4370-9fd3-2ae0406f6be8.md) · *markets*
 - [European boss of Lotus to leave after U-turn on UK plant closure](5ae1652f-bfec-4e8a-ba29-81eed200e5fd.md) · *ft*
 - [It takes a brave CEO to sell the company’s crown jewels](6faf43f3-1a83-459b-aa5c-383d34ed6e9c.md) · *lex*
@@ -46,12 +48,14 @@
 - [Rheinmetall order growth slows amid change of government in Berlin](dffd2b61-dca2-4635-b0a1-c6c47c260baa.md) · *ft*
 - [TSMC’s trade secrets and Trump’s chip tariffs](d82687e2-703e-4507-9a10-1c70ef00955d.md) · *technology*
 - [Narendra Modi tells Indian farmers he will ‘never compromise’ in face of 50% US tariffs](fa6f6892-f42f-4801-9fe9-6b02d5d69717.md) · *markets*
+- [Maersk brushes off US tariffs to lift outlook](6f028a18-779d-4b52-9b7d-63ab3473b666.md) · *ft*
 - [Elon Musk to introduce ads to X’s AI chatbot](3bc3a76a-8639-4dbe-8754-3053270e4605.md) · *technology*
 - [SoftBank’s $2.9bn profits buoyed by Nvidia investment](01198b2a-75fe-47ef-8440-fd521dcf4996.md) · *technology*
 - [EY beats BDO to win lucrative Revolut audit contract](0e1c16a6-f4b3-4c56-b47a-8769f1fa827a.md) · *markets*
 - [Donald Trump and Vladimir Putin to meet in coming days, says Kremlin](e61efa87-51db-4fed-b2ef-c2e3cb46cf60.md) · *ft*
 - [Israel’s security cabinet approves Netanyahu plan to occupy Gaza City](29c3803c-7f06-401a-87a9-6ff8b5e28d77.md) · *ft*
 - [The costs of living longer and dying later](107ad422-8d7a-4f78-92c6-61fd2df80bb4.md) · *ft*
+- [Renewable energy winners emerge from Trump’s big tax bill](61bc431a-b12e-4555-84ce-27fb16cba2ac.md) · *ft*
 - [The skirt of the summer? Take it to the maxi](bf6c5cc2-f9a3-4ad7-bc7c-1c51444018ad.md) · *ft*
 - [The magic of childhood in the Netherlands](7a66685f-df17-4987-88f0-9acc7f4ec64c.md) · *ft*
 - [CEO of law firm behind £36bn BHP suit abruptly replaced](c38f23cd-3ab6-4314-aa1f-a56182bf19dc.md) · *ft*
@@ -85,6 +89,7 @@
 - [As it happened: Bank of England cuts rates to 4% in tight vote](d23965d0-7584-4872-85ad-9b3a69271fa0.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](d7c57426-a121-4450-a646-27db36402f68.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](d8c3f5a7-2924-4687-97cc-8bb5c0fa7249.md) · *ft*
+- [As it happened: Bank of England cuts rates to 4% in tight vote](e016c0a1-70c4-4115-997c-0c51052d52ae.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](f29caf0b-8ef3-4f9a-a348-84e9e27f3511.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](f391040b-b4a8-43ec-a578-b7531cc9afce.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](f7c3d90c-5f3c-40ea-b1a2-bc800acade54.md) · *ft*
@@ -95,6 +100,7 @@
 - [The Unworthy by Roy Jacobsen — a fierce and moving portrait of teens at war](7ed07c23-f5fc-411c-8559-73f931507c65.md) · *ft*
 - [How more efficient data centres could unlock the AI boom](cb970062-5311-477b-8e43-93b67c2fd79c.md) · *technology*
 - [Holiday Inn owner hails end of ‘peak turbulence’ as profits rise in spite of tariffs](0a2dfcbb-f6c6-410b-91f5-d620b8094fcc.md) · *ft*
+- [China beseeches officials to hold fewer meetings and write shorter reports](3730151a-1348-4d34-a580-5476cb280814.md) · *ft*
 - [Eli Lilly obesity pill disappoints and gives boost to arch-rival Novo Nordisk](4ca30822-26a9-4a2d-8a19-3a07238ac182.md) · *ft*
 - [The rise of the ‘ludicrously capacious’ man bag](dd524328-ba39-4f8a-9d21-bd04403a7021.md) · *ft*
 - [Spain shuns US F-35 jets as tensions grow with Washington](6578fc01-4314-4a02-9969-5e7cebc8e1f0.md) · *ft*
@@ -142,3 +148,4 @@
 - [FirstFT: Swiss gold bars hit by tariffs](7b7ff1f9-ed7b-432d-aeb7-bc4e52acf97a.md) · *gillian-tett*
 - [What is Apple’s $600bn US investment pledge?](cf48ff44-9220-4c69-9c1f-ed0e1381c1a6.md) · *technology*
 - [FT Crossword: Number 18,128](72e559f7-cf64-4125-8407-d90acefcb9c2.md) · *ft*
+- [English universities face hit from overseas student levy](2ab1675d-5290-4819-b407-75ec31e8b425.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-02-20
 
-35 articles · [February 2026](../README.md)
+36 articles · [February 2026](../README.md)
 
 - [Nvidia and OpenAI abandon unfinished $100bn deal in favour of $30bn investment](dea24046-0a73-40b2-8246-5ac7b7a54323.md) · *technology*
 - [America must share the benefits of AI leadership](7ef86dcb-c39b-45ed-a4dc-57f4b7428a74.md) · *technology*
@@ -30,6 +30,7 @@
 - [Tides of tax drive high earners to offshore bonds](db35103c-df61-46db-a523-ff651eeb65fa.md) · *markets*
 - [The giant void of nothingness where US financial regulation used to sit](b5d9920c-25f8-4799-bd32-39f07ae97fee.md) · *alphaville*
 - [US GDP growth falls sharply to 1.4% rate in fourth quarter](93dd6f14-47ec-42e7-9506-46e6d6ad69e2.md) · *markets*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](88dbcc3b-f42e-46b2-9fdd-26bfd3853a95.md) · *ft*
 - [How BrewDog got punked](0aedebd1-9566-4528-991b-273b219319d6.md) · *markets*
 - [New York Knicks spin-off puts quirks of sports M&A at centre court](95dce95f-b22c-4ccb-a244-f0c946dbc6ce.md) · *lex*
 - [How Palantir captured the Ministry of Defence](5207928a-13e8-4832-8c6f-2e78740c16c9.md) · *technology*

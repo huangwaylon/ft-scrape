@@ -1,6 +1,6 @@
 # 2025-08-04
 
-93 articles · [August 2025](../README.md)
+95 articles · [August 2025](../README.md)
 
 - [Letter: In age of AI, language skills can make or break careers](03d3b5dc-80c2-487d-a6ac-5e081e7ba1e7.md) · *ft*
 - [Letter: NHS ‘free at point of use’ is a model that’s had its day](e4617123-c98c-486f-8715-49b94e365dcd.md) · *ft*
@@ -11,12 +11,14 @@
 - [Letter: China is rooted by what works at an urban scale](2ae9bfb3-7e69-4517-9c3a-7dc2587bfffb.md) · *ft*
 - [Letter: Jazz veteran who refuses to become just a heritage act](3c699b6f-4a96-45f1-bc85-d1fe6616741e.md) · *ft*
 - [Letter: Why is Britain adding to its Byzantine reporting framework?](2fd4da90-6fd8-4cdd-9dc9-32ade6018ed5.md) · *ft*
+- [Donald Trump to appoint Federal Reserve governor and labour statistics chief this week](988da5d0-8ed4-457d-9e33-24b6e6054054.md) · *ft*
 - [We can’t get Gwyneth for every business with a horny CEO problem](600229af-203b-44a4-96e1-9b7a70973de3.md) · *ft*
 - [On mental health, airline pilots call for support not suspicion](428838f3-6c4d-427e-a003-29af7888377f.md) · *ft*
 - [Brazilian environment minister battles over new law gutting deforestation protections](5b50e064-080b-4f01-bd2b-19091c5d3693.md) · *ft*
 - [Development funding is in crisis. What now? With Mark Suzman](3a6ce5c1-b5d4-4b8f-baea-ddba6d7a6a0c.md) · *ft*
 - [Wall Street digests bitter economic data](c5ec7faa-c3b8-4c9f-97f3-d19592bb9b0c.md) · *ft*
 - [Photographer Merlin Daleman chronicles Britain’s ‘act of defiance’](8a9d45a0-d494-49ba-bfef-f363338596c2.md) · *ft*
+- [From a fallen angel to demonic deals and deities — the best new science fiction](1c6b5da6-2c33-42bf-accf-bb168812e3a4.md) · *ft*
 - [Shoved into vans, slashing tyres: Ukrainians balk at conscription](9a8e3c7f-2822-4d5e-a65b-9949ffe6631f.md) · *ft*
 - [Revealed — the first William Morris designs in a century](914a710f-3f3d-424d-a751-5d298e464e84.md) · *ft*
 - [Where to find London’s tastiest jerk chicken](664a36de-e7d3-46ee-9d05-d9bd656f957f.md) · *ft*

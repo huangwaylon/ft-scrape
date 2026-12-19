@@ -1,9 +1,10 @@
 # 2025-09-01
 
-68 articles · [September 2025](../README.md)
+85 articles · [September 2025](../README.md)
 
 - [Letter: Trump vs Fed: a warning from the 14th century](c0eee0fd-79de-47a2-822a-cb5e0995cc1f.md) · *ft*
 - [Letter: Financial education at school boosts prosperity](8c57f38c-8795-4e99-83b8-1d5ae23c048b.md) · *ft*
+- [Letter: Say ‘thank you’ to AI and humans will appreciate it](dad46b58-6308-4704-9036-ca890d8f6ce9.md) · *ft*
 - [Letter: The UK would strengthen the Quad democracies](2e312483-bf4c-4eff-832a-727728073294.md) · *ft*
 - [Letter: Parliament a museum? It could be an art gallery too](f46a4371-9dba-4d4a-b529-bf80bbe52a0c.md) · *ft*
 - [Letter: Labour’s Lords reform shows an ideological bent](49a9fa86-7082-4f8d-be02-8c7110519c19.md) · *ft*
@@ -16,17 +17,21 @@
 - [The masters in management in charts: what ranking data tells us](afbee5e9-2216-4a31-8954-5db0b6b44993.md) · *ft*
 - [School geography class: Wisconsin meatpackers face labour shortage after Trump orders migrants home](4ce49a83-f9c6-43f7-82bf-ceaeb1ccfc4e.md) · *ft*
 - [The world’s newest petrostate heads to the polls](673f71cb-e3d3-4ef5-b7c1-4ea186e7dd38.md) · *ft*
+- [Apollo bust-up heads to New York trial](f4ba359d-8d56-44c2-aed5-730ff644e217.md) · *markets*
 - [China rules business must help pick up pension bill as population ages](401fc2de-2e3e-479d-a939-233dd9bf37fd.md) · *ft*
 - [I gave up on the idea of a ‘forever home’](cc6a16b1-f881-4091-8ff6-af9e47ea1496.md) · *ft*
 - [How the Trump administration gutted America’s disaster relief agency](33e392f5-c79d-4db6-a1b6-b4e50f4922f0.md) · *ft*
+- [Why AI won’t take my job](0b56a85d-e71e-49c4-802f-316ed83cb386.md) · *technology*
 - [Five of the best eateries in Lagos, by restaurateur Aji Akokomi](61594501-a5a5-478c-ada3-0a29763610f6.md) · *ft*
 - [Davide De Giglio turned Rhode into a billion-dollar brand. Where will he take Umit Benan?](cbbe2868-cae6-41b7-a338-17d70164c79e.md) · *ft*
 - [Call for entries: FT1000 Europe’s Fastest-Growing Companies 2026](0922005f-3887-4361-a27e-fef3eec2d352.md) · *ft*
 - [Maha: Making America Held to international standards Again](c9ffc5ce-b45a-4cec-a974-f0841189af91.md) · *ft*
 - [Oracle billionaire’s institute gives Oxford major grant for AI vaccine research](e21af386-2171-4d2d-a4a6-9d52761261ff.md) · *technology*
+- [Transcript: The world’s newest petrostate heads to the polls](43d686f5-a70c-4e75-8500-5d096db30d8e.md) · *ft*
 - [Saudi-backed Savvy Games seeks multibillion-dollar China deals](c1123ba6-76d7-4c1e-8a4e-aa98fa697f41.md) · *technology*
 - [Instant Classics podcast brings the ancient world to life — review](fd949b93-42a5-4fad-a438-4726b8229b4a.md) · *ft*
 - [Stablecoins could trigger taxpayer bailouts, warns Nobel economics laureate](445e7fb6-1ec8-47f3-b74d-87f7960e85d6.md) · *markets*
+- [French business warns of recession risk as political turmoil deepens](cb72fdc3-5f0c-46ae-87dc-9f7d8a4e0cdf.md) · *ft*
 - [Jefferies among private credit investors exposed to US auto company invoices](9be3b615-65cc-4b82-ad18-fb429852369a.md) · *markets*
 - [Investors underestimate Donald Trump’s threat to the Federal Reserve, economists warn](be7070f5-1db3-4831-974b-f6698ea91da1.md) · *ft*
 - [US chipmaking curbs hit Samsung and SK Hynix](fd77488c-d5f3-4677-ba90-cc7e8de74333.md) · *technology*
@@ -41,8 +46,10 @@
 - [Kemi Badenoch’s Stanford dispute offers Tory plotters a quick kill](934b9f25-3170-4b02-8ee2-de659511fdb9.md) · *ft*
 - [Some more thoughts on the ARKK-Bullish trade](6017df40-55d0-4ae5-90d2-5319e1774830.md) · *equities*
 - [Ursula von der Leyen’s plane hit by suspected Russian GPS interference](3c330f87-71c4-4db9-8259-f5c132c1f0d3.md) · *ft*
+- [Keir Starmer announces major Downing Street shake-up](5557953a-9064-44f1-8d8f-b08d90772e05.md) · *ft*
 - [I Fought the Law TV review — Sheridan Smith is outstanding in compassionate, real-life drama](e153731b-ba67-48fb-bd33-9fce82b33540.md) · *ft*
 - [The best new pet tech](251173ac-f87b-4aa3-b740-97532e998ef5.md) · *technology*
+- [UK lenders approved most mortgages for six months in July, says BoE](fc89a851-e0e8-4bd7-9992-c9308eb13a70.md) · *ft*
 - [Citadel’s options fight is a battle for the new Wall Street order](26026345-4d11-4702-86f8-d6deaf322819.md) · *lex*
 - [Ask a Stylist: can I wear lace trim without looking like I’m in a négligée?](3121e68e-bdec-476d-ac66-213356e5722f.md) · *ft*
 - [Israeli banks plan giveaways after anger over wartime profits](dd863b51-c289-497c-b8e7-3031afff828d.md) · *ft*
@@ -50,23 +57,33 @@
 - [Turkey ends ban on short selling as stocks recover from political crisis](b88501e9-61b0-4a15-b716-e7090ac13fed.md) · *ft*
 - [McLaren F1 team owner valued at more than £3bn in stake sale](0c677a38-dfbc-468f-ad08-6dfee77648cd.md) · *ft*
 - [EU officials criss-cross the globe for trade deals](129d9255-093b-45c0-afdf-43716bee7700.md) · *ft*
+- [Speed chess gets a boost as UK Blitz title attracts large entry](224fc581-10e2-478a-a6b1-baa55949e348.md) · *ft*
+- [Trump’s fawning cabinet and the threat to US democracy](4052d80c-b09a-413d-bdc9-990b54293107.md) · *ft*
 - [Narendra Modi hails India’s energy ties with Russia despite US anger](f4ed9315-cc8e-4d97-b571-0c940b63b68b.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](2b0ddbba-8e06-4515-9e25-726919fbef88.md) · *alphaville*
 - [Rachel Reeves is running out of time](a2c52b1c-1c66-46d0-9fd6-1979fca9d037.md) · *ft*
 - [Great Lakes ghost ships emerge, courtesy of the quagga mussel](2683ebff-4c40-46c0-93de-0701729d2b16.md) · *markets*
 - [Keir Starmer seeks to get a grip on UK economy with new hires](fdb34d62-b640-4f8c-9b81-39d45685fdd0.md) · *ft*
+- [Royal Mail returns to profit for first time in three years](efcbdba8-bbd1-4651-811e-e55676cfd519.md) · *ft*
 - [Revolut to allow staff to sell shares at $75bn valuation](e158a5fc-6500-48c2-9d98-722cf6812456.md) · *markets*
 - [Liz explains the coup](30e52188-6104-48f0-b3b6-1da630563cf0.md) · *alphaville*
 - [The real significance of the US court ruling on tariffs](81be473e-7270-4138-900c-52c240c80a38.md) · *markets*
+- [Israel committing genocide in Gaza, say scholars](470b61ff-aa1c-487f-a9ae-477b5c142a53.md) · *ft*
+- [US shareholders fail to pass any green proposals for first time in 6 years](72ef8ca4-605e-4502-b0ee-f9e12c88a4d1.md) · *markets*
 - [Trump calls for more Covid vaccine data to stop CDC ‘being ripped apart’](7fd181dc-3c03-41d2-84b8-fa01278af457.md) · *ft*
+- [Reform UK calls for end to ‘egregious’ council pension fund fees](f325a41d-bd4d-45a4-9159-0ff76471c823.md) · *markets*
 - [Gold price surges after Trump’s pressure on Federal Reserve](d0c79387-3dce-4b7d-9581-66808b653863.md) · *markets*
+- [Andrea Camilleri brought Mediterranean light to even the darkest crime stories](da513286-8b36-4ad4-b838-80115fc3cf66.md) · *ft*
 - [The Jury: Murder Trial is gripping television, but what does it tell us about the legal system?](88f72a2a-d0bb-4c6b-94fb-b44684fdefb4.md) · *ft*
 - [How Novo Nordisk failed to protect its GLP-1 patent](7509365c-2db9-4e0a-80fa-79b03d2c4f13.md) · *ft*
+- [Trump family’s World Liberty Financial token falls in trading debut](1299fb31-b224-49df-9266-306bbb37b047.md) · *markets*
 - [Is the shareholder always right? It’s complicated](da77fb2e-ef91-4d0e-b815-690147e8400a.md) · *lex*
 - [A strong case for the EU-Mercosur trade deal](a974866e-0150-4f96-9587-d08d55772edc.md) · *ft-view*
 - [Nestlé dismisses CEO Laurent Freixe after probe into ‘romantic relationship’](c541820a-3922-4d23-b87b-4f2eb197c6b6.md) · *ft*
+- [From Blair to Putin to Starmer: PR chief Tim Allan’s CV](a0a84cd0-5434-49e0-94b3-319bd367dbb1.md) · *ft*
 - [Companies snap up bargains in Hong Kong’s prime office rental market](a7487eaa-b04d-4647-a044-e9c16672a3c1.md) · *ft*
 - [FirstFT: China and Russia sign pipe deal](4f942c22-d41e-4660-aacd-abc39a97dea9.md) · *ft*
 - [Summer spending by England’s Premier League clubs hits record €3.5bn](bf621702-8ea6-4460-8e88-8fed8c77d566.md) · *ft*
 - [FT Crossword: Number 18,150](24004225-5bbb-4153-9a64-d7398e21c0e8.md) · *ft*
 - [European banks push for lower cross-border hurdles](864022d4-49ca-4dd8-948f-440fb6b43864.md) · *markets*
+- [Chinese renminbi strongest against dollar since Trump’s election win](39250aa4-8e7b-4c8a-ac34-6de8353542f0.md) · *markets*

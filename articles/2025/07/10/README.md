@@ -1,6 +1,6 @@
 # 2025-07-10
 
-117 articles · [July 2025](../README.md)
+120 articles · [July 2025](../README.md)
 
 - [Letter: To the manor born](f335950f-1b23-440b-9a33-32223ff7b24c.md) · *ft*
 - [Letter: Gaza work was disavowed and partners exited](8e7613f4-b420-45e1-ad94-7edd5b8db6e7.md) · *ft*
@@ -46,6 +46,7 @@
 - [Europe just years away from uncrewed fighter jets, says defence start-up Helsing](71001435-4fd8-49f0-b9ed-bf3a9d48afbc.md) · *technology*
 - [Transcript: Global copper market weighs Trump tariff threat](9c7820e8-37b2-4c46-a06a-d588eba4777b.md) · *ft*
 - [News-powered hedge fund group Hunterbrook valued at $100mn](8531db94-907d-4361-a1d8-a70ec1eef1bb.md) · *technology*
+- [Texas floods show why a warmer world will need more sirens](f9d9605d-02d7-4476-b109-23957b9c201c.md) · *ft*
 - [The UK’s Apollo-backed insurance juggernaut](7d0fdea8-cf34-41d5-a14b-05db22f226a5.md) · *markets*
 - [Transcript: Putin steps up summer offensive against Ukraine](ef899f3a-3f93-4aef-824a-ecdd75f6dcc0.md) · *ft*
 - [The UK labour market, creaking or cracking?](786d24ce-80e0-42b5-a6b5-dd9eb55ce01d.md) · *ft*
@@ -58,6 +59,7 @@
 - [Foxconn eyes Japan-made EVs and China’s AI evolves](fe452c09-0ad7-4738-9a85-ee9aa7413bae.md) · *technology*
 - [UK abandons zonal pricing plan for electricity](765a2e1e-fcf1-4221-b975-321357c4949b.md) · *ft*
 - [Legal & General agrees up to $20bn private credit partnership with Blackstone](bbe4cf3e-0148-4084-bd8b-09a5d5504d81.md) · *markets*
+- [Jupiter buys charity specialist CCLA in £100mn deal](32d1befb-d753-4eb1-ad0b-403a2f0d1c37.md) · *markets*
 - [Russian missiles and drones pound Ukrainian capital ahead of Rome summit](ee34055d-ee20-410f-9cdd-08b69496417e.md) · *technology*
 - [Jake Berry’s defection signals Tory party is in deep trouble](1d92a45b-9546-46c5-bc5e-d751e722d3c4.md) · *ft*
 - [Deloitte and Azets probed over audits of collapsed UK fintech Stenn](7d981aac-e1aa-4a92-b71a-f544b3c007bc.md) · *ft*
@@ -87,6 +89,7 @@
 - [EU pushes ahead with AI code of practice](32a3c83d-64ed-4c83-a5d3-a6cd89b087ba.md) · *technology*
 - [World Food Programme reviews partnership with BCG over Gaza work](b0c8b498-2373-48d7-aab1-617135376f39.md) · *ft*
 - [Portugal restarts plan to privatise airline TAP](3ffceddf-6b78-4de7-b713-686abc5f1631.md) · *ft*
+- [Childproofing the internet is a bad idea](846e8253-85f0-4666-9655-d9689eb0843f.md) · *technology*
 - [Quinn Emanuel files suit over unpaid $30mn fee after winning merger fight](896165b0-4fd0-4ddd-b1ac-bda0b06305bc.md) · *ft*
 - [Apocalypse in the Tropics film review — how Bolsonaro gained and lost power](52162b75-6ff8-48e7-a9ed-4d239b1cc9be.md) · *ft*
 - [Pavements film review — a parallel dimension opens up in richly inventive rock-doc](c7cc424d-904d-4fa2-be8c-cb27206ce7c1.md) · *ft*

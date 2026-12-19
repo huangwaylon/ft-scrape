@@ -1,19 +1,42 @@
 # 2025-10-25
 
-15 articles · [October 2025](../README.md)
+38 articles · [October 2025](../README.md)
 
+- [Small steps towards an alternative reality](f9d2d7f8-7294-423c-8c12-fa4c67acc9b9.md) · *ft*
+- [Ben Pentreath: is it really so mad to move to a remote island?](b917b4b4-dba7-43ad-9f8f-eef966040263.md) · *ft*
 - [Plan your autumn getaway with HTSI’s travel issue](c2d31893-3510-43c6-9093-f55b9c8e28e4.md) · *ft*
+- [How a tiny US gun shop won — and botched — a $1bn Ukraine contract](87d0a494-96f4-4898-ac78-a4571695222e.md) · *ft*
 - [We’re being too gloomy about UK stocks](f525204b-41ed-49e0-a63c-04efc81c295d.md) · *equities*
 - [Europe struggles to catch up in race to stockpile critical minerals](1d885281-aec8-432a-a2dd-9cccbb9c5df7.md) · *markets*
+- [A modern marriage of ornamented ceramics and Arts & Crafts architecture](a45da4d7-a13d-4b99-9679-b2bd9324c4c9.md) · *ft*
+- [Hôtel Nord-Pinus in Arles, Picasso’s favourite, is back](07c25490-eaa8-4c2e-be6a-458987be8f33.md) · *ft*
+- [The key to Kandinsky? Listen to his paintings](79312be9-e8f5-445e-a021-e72d328e8e11.md) · *ft*
+- [Makaya McCraven: Off the Record album review — studio-quality live jazz sets](3b6e2507-4212-489b-bc3e-ed22cc76d9fe.md) · *ft*
+- [Wayne McGregor on embracing AI — and why we should all think like dancers](d1ce47c3-2a11-4402-aa7b-9cb5a7739959.md) · *ft*
+- [Palestine 36 director Annemarie Jacir: ‘This is the origin of where we are today’](f6b0f1d1-51f5-49d0-8ca4-af19351ff372.md) · *ft*
+- [The best affordable wines for Christmas 2025](0ae37ce3-a985-4f58-beb1-93056c14c965.md) · *ft*
+- [Of spongers, spendthrifts and billionaires](5fbb9872-4c59-4129-9193-a2934afcddf5.md) · *ft*
+- [Hong Kong’s new highs – a traveller’s guide](ff44baad-fcc5-442f-ad0f-1c415797ef22.md) · *ft*
 - [He was a top executive. He blew the whistle — twice](89224f66-7167-4b05-8896-f3424fcd0ea3.md) · *ft*
+- [Thames Water paid £20mn to cover KKR’s due diligence for abortive bid](0d9c651d-0be1-43fb-bb21-236dea4a333f.md) · *markets*
+- [Raise bank equity or keep rolling the dice](7e5ce062-e9e9-43e9-ab64-75df4fd2102d.md) · *markets*
+- [How fan power is reshaping pop](35ffb134-0778-4374-ab09-667af3f2a2c4.md) · *ft*
 - [UK banks should prepare to share their profit picnic](ff6a5c16-9448-489b-bca7-10146fc2245b.md) · *lex*
 - [The lo-fi charm of the audacious Louvre heist](d0e3e9bf-c146-4c7d-acec-e204fcabbf1e.md) · *ft*
+- [Daniel Naroditsky, chess grandmaster, 1995-2025](e45d91f9-e2e7-4ba3-a068-43203c2c616d.md) · *ft*
 - [The Temu theory of populism](891b2fc6-d2ee-47cc-bdc4-1b5d8be0bcf2.md) · *ft*
+- [Why does the sinking of the Titanic still captivate us so?](9131a963-ea95-4fc1-9dc6-b58c537602fd.md) · *ft*
 - [Starmer needs to get serious about governing — and quick](94e0bde1-61dd-4115-88eb-30ed1519251b.md) · *ft*
+- [Tony Blair Institute undertakes restructuring as losses mount](119684b9-c810-4014-92c7-a6097c5e454c.md) · *ft*
 - [Where does the Prince Andrew scandal leave the British monarchy’s credibility?](7e82af2f-2cea-47e5-91d9-005ee7ac8d01.md) · *ft*
 - [Transcript: Who’s benefiting from Trump’s presidency?](7e04e706-19ac-4daa-95ff-bad361f7ed53.md) · *ft*
 - [Amazon’s sports strategy unboxed](386b307d-3821-4dbb-90f0-5ab65d947dc3.md) · *ft*
+- [US and China kick off trade talks ahead of high-stakes Trump-Xi summit](219b23f2-a189-4137-a58e-acd0f60f4ed0.md) · *ft*
+- [Keir Starmer’s government has hit rock bottom, senior minister says](2290c701-db11-4e56-bee5-d67ab9f28992.md) · *ft*
+- [HTSI editor’s letter: should I tell you about my favourite holiday spots?](9830194e-4693-49a5-af8e-38c49832c481.md) · *ft*
 - [‘Where the hell is the market risk?’ Scott Bessent takes on his critics](96ac2e66-77cb-43ed-804a-15b0ac078633.md) · *ft*
+- [‘We’re going to kill them’: doubts grow over legality of US strikes in Caribbean](667c19ab-e59c-4b1f-8a11-4af00ae44162.md) · *ft*
+- [Hard-left candidate secures landslide in Irish presidential election](0501b34e-5538-4382-9b09-1f9a9ebca6a0.md) · *ft*
 - [China upgraded missiles using UAE technology, Biden spies said](a1882789-d283-4bf9-a3df-19b1b7ce9799.md) · *technology*
 - [TotalEnergies ready to restart $20bn Mozambique LNG project](4209c834-4292-4ae2-b6ab-dcabb28fd3c2.md) · *markets*
 - [Sunday Number 116: News Puzzle](3b295aff-eb88-4464-8abe-6d9b5d94edce.md) · *ft*

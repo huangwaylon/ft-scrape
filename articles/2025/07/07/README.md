@@ -1,6 +1,6 @@
 # 2025-07-07
 
-92 articles · [July 2025](../README.md)
+99 articles · [July 2025](../README.md)
 
 - [Why it is vital that you understand the infrastructure behind AI](8452bf94-9a41-4040-913f-ef1a462d6ea6.md) · *technology*
 - [Letter: State pension parsimony](b91251c5-dee7-4d16-ae15-48417d6c0ab2.md) · *ft*
@@ -8,18 +8,23 @@
 - [Letter: Plea to trade secretary on steel imports intervention](15dd089b-0690-4a71-b8b6-ba5e02b83834.md) · *ft*
 - [Letter: What UK could learn from Sweden’s equity markets](746467fa-44d8-4524-8579-f38c33b61abb.md) · *ft*
 - [Letter: The Palestinian cause, from Allenby to Glastonbury](3b3fe637-9cc3-4048-a27b-b98a7da25c1d.md) · *ft*
+- [Letter: The contradictions at the heart of Washington’s dollar policy](5cef27a5-bb7d-4490-882f-3a6ea7abefd6.md) · *ft*
 - [Mindful jewellery gains traction in post-pandemic age of reflection](5bdea4ac-5982-4b72-b84c-c91ec8d7d4d1.md) · *ft*
 - [Revived Urban Jürgensen pushes to regain place at horology high table](43fc07be-98ff-410a-99a0-ad822ebb9e73.md) · *ft*
+- [Industry takes harder line on synthetic gemstone trade](91d49ad5-d76d-4058-adb3-10fed638ad7a.md) · *ft*
 - [A growing movement: mechanical watches aim to unlock female demand](6c27ad16-9c45-4ba0-b0e1-67c1296d7807.md) · *ft*
 - [Crystalline gold gains extra sparkle for collectors](8639aabb-ef3a-4b15-83e5-7d02fd41741c.md) · *markets*
 - [Jewellers return to salt and pepper diamonds for a dash of individuality](21d00d2a-1e73-4e6a-9c0f-9086465900de.md) · *ft*
+- [Silver shines through for jewellers amid high gold prices](47fddc39-8496-46b1-bfc6-3eea703938c1.md) · *markets*
 - [High jewellery keeps its lustre with timeless themes](5f6ee00e-4d68-4600-b8ec-d48b64554f85.md) · *ft*
+- [How football became a sales kicker for watchmakers](4648c7ac-6b01-4139-8a30-6c5ec526b945.md) · *ft*
 - [Taken on trust: the art of the one-off jewel](5b8330bc-637f-4332-80a0-b92ec4bb25c0.md) · *ft*
 - [My Favourite Pieces: Carmen Borgonovo’s love of charms — like parts of her soul](a94d6589-0db1-4616-9575-84f95b19c6ca.md) · *ft*
 - [Prestige branding deals usher in sport’s luxury era](9f9990d3-62fc-4696-a934-c0c292e06616.md) · *ft*
 - [Houses link up to burnish jewellery growth at Kering](ec12fea8-88a6-4696-9e21-0981d4d6f42e.md) · *ft*
 - [Birmingham buffs its credentials as international jewellery hub](79d55258-57e3-4a6f-b247-365a8cf0934f.md) · *ft*
 - [Deconstructed watch: A Lange & Söhne Minute Repeater Perpetual](95357f11-0e3f-43fc-94ae-47ff768680b0.md) · *ft*
+- [Silberstein’s return promises era of playful watch designs](ce446537-d5b1-4605-af62-aca02ca5e425.md) · *ft*
 - [On-the-job learning upended by AI and hybrid work](071089b8-839a-4f96-af79-394c08a146d1.md) · *technology*
 - [Attention is our currency: we need a punk media strategy](1131647b-5249-4552-aacf-1c81dab9bfe0.md) · *ft*
 - [Donald Trump calls Elon Musk a ‘train wreck’ as feud escalates over third party](c0a8e36d-559e-4306-ab4e-ad1066a1a241.md) · *ft*
@@ -46,6 +51,7 @@
 - [Transcript: US stocks — rally or overcorrection?](8ba8fdaf-f52d-41d8-a468-7bb06ff04731.md) · *ft*
 - [The roots of the British malaise lie in a sick economy](8a4995cd-1f4e-4d39-a20f-880122a80853.md) · *martin-wolf*
 - [Forcing pension funds to buy UK assets is ‘form of capital control’, says Lloyds boss](1933035e-cf36-4372-bbf1-c237acc225f5.md) · *ft*
+- [Post-Brexit export drive hampered by UK trade finance rules, ICC warns](9508ae4f-0b02-48be-83cd-9e7d8e881bb1.md) · *markets*
 - [Independent labels appeal to EU over Universal’s $775mn Downtown deal](1c6315ba-1369-41b2-9ea1-5c31077a0a50.md) · *ft*
 - [FTAV’s further reading](af653d7c-2e43-4397-8487-bd26ff7ce3c7.md) · *alphaville*
 - [EU still divided over Trump tariff response as deadline looms](f544468c-d842-467d-a9e0-aaaaa7260cab.md) · *ft*
@@ -72,6 +78,7 @@
 - [Russian transport minister fired by Vladimir Putin ‘dies by suicide’](98e20172-2d9c-4918-a247-9cba294c04f3.md) · *ft*
 - [Downing Street leaves door open to higher UK taxes on the wealthy](3357384d-a04f-4f38-ac49-9770ce882a48.md) · *ft*
 - [Tesla shares sink after Elon Musk says he will launch new US political party](b69a2f75-9e36-4cca-b8cc-5ead166408c5.md) · *equities*
+- [The power of randomness](2a4fb079-5733-40b6-ac64-8d3b6b702a81.md) · *technology*
 - [Volodymyr Zelenskyy vowed to replace US envoy criticised by Trump allies](d20e1430-8328-47b8-9429-8ca54f41d153.md) · *ft*
 - [AI data centre group CoreWeave strikes $9bn deal to buy rival Core Scientific](7a304ced-f737-4ecd-959f-b72e45fa9f2f.md) · *markets* (technology)
 - [The Nine Jewelled Deer review — Buddhist fable becomes an irksome opera](0d5e6eb6-b506-4f1b-80e4-14a0290a91d0.md) · *ft*

@@ -1,16 +1,55 @@
 # 2026-01-05
 
-12 articles · [January 2026](../README.md)
+51 articles · [January 2026](../README.md)
 
+- [Transcript: Trump plans to ‘run’ Venezuela. What now?](8efc1ea2-0fa8-4597-b5e7-87ae9a2a6ad1.md) · *ft*
+- [Trump plans to ‘run’ Venezuela. What now?](cdfa0a94-dacc-41a3-9965-06b827c6cdaf.md) · *markets*
 - [AI start-ups take on Google in fight to reshape web browser market](5d566029-6aee-4627-a665-81108a1eb70e.md) · *technology*
 - [Why the melt-up is still on](cb840ba1-7e4b-4c6c-9e15-e72becfc6d3a.md) · *equities*
+- [‘I would marry that fridge’: the cult of social media kitchens](1c1576fd-67b6-4ef3-9667-8175837bfd23.md) · *ft*
+- [US asset managers break M&A spending record](13d0d6c8-dede-4333-a83e-5633dc6192f1.md) · *markets*
+- [French far right courts business leaders as it prepares for power](2070a7df-74d9-4e65-8352-0e3d6a4de2bd.md) · *ft*
 - [The AI debt boom does not augur well for investors](d36f3392-9a73-476a-9357-8ff311bb04da.md) · *technology*
+- [Asda and Morrisons’ private equity owners raise £6.5bn in property deals](52dcd047-6f3b-4180-953f-751f3708e227.md) · *markets*
+- [The woman with Donald Trump’s nod to lead Venezuela](4b87b114-1d16-46ea-ab75-cb511d441431.md) · *ft*
 - [The US is losing its battle to break up Big Tech](869aae15-4c37-48a6-9a8b-d80b5d40db6a.md) · *technology*
+- [What is Trump’s plan for Venezuelan oil?](c077e768-05d3-4305-907c-7ca21a6e50e1.md) · *markets*
 - [FTAV’s further reading](d7869138-b0a0-447c-b408-df6995d66a69.md) · *alphaville*
+- [Bridgepoint agrees to buy former KPMG restructuring unit at £800mn valuation](a14d7f39-2d22-47ad-b3d3-76a2f25196b0.md) · *markets*
 - [Trump, Venezuela and the limits of the Taco trade](7adb1f03-4ff4-4ccc-b25b-26b299f84659.md) · *unhedged*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](014b1a5b-bb0a-46ec-b4b3-e832d44b8b3d.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](06babe22-3e73-4b35-a853-6d111b04bdb4.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](0b7a1d68-b2e0-47b4-a4d4-388b25e70578.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](239b902a-61c5-4060-80b2-9d7ab0b3c061.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](264a49a0-8810-4d50-8b33-5e74a198bc14.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](2e08b005-430e-4998-8f76-d162d660dd3f.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](524f251c-9ca6-4caa-941b-409829e0b7a4.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](6f13f0d8-65de-4f18-a9da-2d94b967784c.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](6f85a1ad-b54b-442c-b119-667d0aad7587.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](801c21a7-ebc9-4cdb-bf23-ae7e1ee57483.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](9a2c625d-ca96-4dad-b18d-e3bbfa3abfec.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](9f70bd77-227f-4257-b803-23d1a4f094ce.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](b0c1529b-7024-4862-af62-18fc3046e205.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](d3d7fce9-df7e-4813-ba91-66d0485add2c.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](d474bd04-79fc-485c-83d5-1a6887b6b81e.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](da2186b7-8221-4802-8bbe-bfd94d2ff4a9.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](eef23a1f-463c-417e-abce-a152c85f7257.md) · *ft*
 - [Trump’s Venezuela punt could turn into an oil-drilling own goal](b6d029d3-51cd-4cb5-9173-c24bae327daf.md) · *lex*
 - [The ECB gets speculative](4f19b3e9-a41a-4168-a01b-62140ab9b789.md) · *alphaville*
+- [What happens next in Venezuela?](6e98e541-83a7-4523-9910-62f6d11625f2.md) · *ft*
 - [And the FTAV Christmas charts quiz winner is . . .](e821c228-722e-4a0d-a1c3-39ae36a54641.md) · *alphaville*
+- [The Traitors series 4 — smash-hit show tweaks format to exquisite effect](1a661100-3750-43a7-88cf-c9405deee2ac.md) · *ft*
+- [Chess: Carlsen fumbles pieces but still wins another double world crown](53ff2916-9dbb-45a3-9cca-344177ff56fa.md) · *ft*
+- [The Chinese way of death](84d0a12c-6ba3-40fe-b7ce-c5cf1bad14ca.md) · *ft*
+- [US wins exemptions from global minimum corporate tax rules](7d8ef500-a650-4e3f-8130-29e2509de461.md) · *ft*
+- [Volodymyr Zelenskyy removes Ukraine’s top spy in reshuffle](b1a59e4b-b338-468f-8aee-4b68a5152371.md) · *ft*
 - [The pitfalls of sell-side research in the Trump era: Venezuela edition](bbc48f15-d2e3-4607-93ab-ffab910550d1.md) · *alphaville*
 - [Interpath sale suggests there’s still a case for making the Big Four smaller](1e9bc9fe-0ae6-488c-b74b-f34b1ec58f5c.md) · *lex*
 - [Britain’s prime ministerial carousel](3e3ff326-4db9-4de6-b067-fdbd701173f6.md) · *ft-view*
+- [‘Donald Trump highway’: how one China ally is courting the US](b6e5e639-567e-4fb6-a7d2-7accb35d6155.md) · *ft*
+- [Goldman Sachs investment becomes flashpoint in consulting firm legal row](1539fcd2-ee23-4904-abb7-2e52c9559436.md) · *ft*
+- [US reduces number of recommended vaccines for children](4505df7f-dbe3-419a-aa8c-c2a0b40a75f8.md) · *ft*
+- [Venezuela launches wave of repression after US seizure of Nicolás Maduro](b3a2763a-3987-419e-bcf1-11432f747182.md) · *ft*
+- [Letter: Not a good start to 2026](ec1c8831-9e1c-449a-9130-5f99b971adbe.md) · *ft*
+- [Letter: Sandwiches and bookends](fb7b8ca7-ff29-4d95-b082-072eaff8463b.md) · *ft*
+- [Letter: Pope Leo’s ‘excellent choice’ for New York archbishop](bb9ce469-07bd-44c8-8061-b0ae4d07829d.md) · *ft*

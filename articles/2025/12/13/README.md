@@ -1,15 +1,46 @@
 # 2025-12-13
 
-11 articles · [December 2025](../README.md)
+42 articles · [December 2025](../README.md)
 
+- [FT Crossword: Polymath number 1,365](c3ad64e6-88e8-4fab-a191-981920dad133.md) · *ft*
+- [Sterling’s slide against euro pushes up cost of continental ski trips](4a2befd4-3d18-45ee-b7b4-ab8094fedd4e.md) · *ft*
 - [US lawmakers question basis for allowing sale of Nvidia H200 chips to China](16472de4-f901-4e37-9181-f3656a260cf1.md) · *technology*
+- [Letter: Let’s hear it for anarchist academics](b0b2f3c1-70ee-45f0-a429-41fab8a75c2a.md) · *ft*
+- [Letter: Cake or biscuit, m’lord?](e6d9f4f2-8c5f-4930-9190-b0aff2666c52.md) · *ft*
+- [Letter: Nostalgia for the kindnesses of milk snatcher’s Britain](1238840f-543e-42b1-8de6-5bffeb2b6005.md) · *ft*
+- [Letter: Klee’s polyphonic painting: was it better than music?](d6e891b5-de52-415b-877c-9f65f47c5ecc.md) · *ft*
+- [Letter: Central banks resemble the drunk in Minsky’s parable](15310c25-a727-4e60-8042-5459938bab7c.md) · *gillian-tett*
+- [Letter: Autism sufferers face stark levels of under-diagnosis](a07574a9-d8da-4ffd-85e9-944018d28367.md) · *ft*
+- [Letter: Ireland’s Tidy Towns slogan](11fb0df2-4519-42a7-a947-320cecc1d6a9.md) · *ft*
+- [Letter: A novel that swaps cosy Oxford for Paris embassy](1a4c807c-7310-48dc-8f9a-6fa03c861da9.md) · *ft*
 - [Australian users flock to new platforms after social media ban for under-16s](c901bac6-6b7f-4e7b-85e3-93df19f9270b.md) · *technology*
 - [Regulators intervene over Euronext’s plans for ETF settlement](57ad7a1e-246a-4a21-bc9d-1bf9c21b659c.md) · *equities*
+- [Move over monogram: personalised homewares now tell a story](9c0b7354-4a0d-4fef-aa76-165d8b065c19.md) · *ft*
+- [HTSI editor’s letter: how to give it this holiday season](84cf6926-baff-4be3-b3d2-efe33b5496a7.md) · *ft*
+- [Lessons from my own Traitorish experiment](37301f20-9dd1-43e3-958c-28dbf1c4da65.md) · *ft*
 - [London’s private members’ club scene is growing. Just don’t call them clubs](6aad433d-822d-4dc0-b4f7-777b84a69eea.md) · *technology*
+- [Green Knowe, the house that inspired a children’s classic](e3569630-f753-4a35-9126-5f1c01d333c4.md) · *ft*
+- [Deer Valley celebrates the ‘largest ski resort expansion in history’ — but can it keep its cachet?](1c12b8ae-b572-46e0-ac93-0b44ffe9a898.md) · *ft*
+- [The small gestures that connect us](39f7eebb-5670-4f86-a159-7a6d3b753068.md) · *ft*
+- [Why did horror game Horses frighten the censors?](8bd03d5d-3389-4775-8dfa-1e52dc9018e4.md) · *ft*
+- [A restaurant that restored my faith in tasting menus — Jay Rayner visits Vetch in Liverpool](3c4ba9b7-e81e-4f48-ad36-31e7356e512a.md) · *ft*
+- [Four unexpected weekend breaks to book for 2026](e8865edc-4b65-46fe-b178-7b106dfdc315.md) · *ft*
+- [Jamie Lee Curtis: ‘My gift is that I have a joy of life’](2ba79a23-2813-43f6-8ca4-dbdc3bccefc6.md) · *ft*
 - [Is there an AI bubble and will it pop next year?](21f59bee-8747-4a44-b992-336ef4c5157f.md) · *equities*
 - [Could America win the AI race but lose the war?](12581344-6e37-45a0-a9d5-e3d6a9f8d9ba.md) · *technology*
+- [The bench](cd595e6d-2a5c-4a80-bb28-a792a391b512.md) · *ft*
+- [Is now really a good time to start investing?](d823a957-fe25-4f26-8a46-f9f4221a2bb8.md) · *ft*
 - [LinkedIn and the great gender swap](7a20ee85-bb4e-4204-9416-a3d1a9de1cd8.md) · *technology*
+- [How redefining special needs rocked education](8252a3bf-f3a5-4cbf-baeb-237a8d5b022b.md) · *ft*
+- [Machado’s risky gambit in escaping Venezuela and relying on Trump](b3919653-d8f6-4a57-a503-92753078c840.md) · *ft*
 - [Taxes take the shine off pubs’ festive narrative](3d2bce2b-6208-4d3f-9be7-23f9210fa2aa.md) · *lex*
+- [Jailed for gene-editing, a notorious scientist is not done yet](139928f5-2d71-4784-bfaa-bd80183a5cfc.md) · *ft*
+- [The other kind of migrant](d210dbd5-73b5-482c-be04-38d0ff629fff.md) · *ft*
+- [Rubio is not alone in going to war over fonts](f337cc68-dc64-4191-b504-b6a46f09a7ce.md) · *ft*
 - [Apollo took bearish software view with bets against corporate debt](137bfe82-3e52-418b-9d4f-930978b2532e.md) · *technology*
+- [Transcript: US uses private data to track immigrants](a35cda08-cd6a-410c-a913-d4dcbb05dad1.md) · *ft*
 - [Chart of the Week: The fashionably late Federal Reserve](1602193f-c807-4394-aa22-a750aaf7450a.md) · *unhedged*
+- [Transatlantic rupture](2f0ad717-2f2c-4940-acfe-b93b75976ffa.md) · *ft*
+- [Two US soldiers and a civilian killed in Syria](51f72b21-acce-4993-835d-3b3e656948fd.md) · *ft*
 - [The downfall of Do Kwon](6d6c88c6-b26c-45b3-bc99-98211af55504.md) · *alphaville*
+- [Elite college sports group nears $500mn private capital deal](591042d5-3067-4b8c-9e54-5fb734bfd4f2.md) · *ft*

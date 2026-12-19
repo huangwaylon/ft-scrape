@@ -1,11 +1,12 @@
 # 2025-07-13
 
-43 articles · [July 2025](../README.md)
+44 articles · [July 2025](../README.md)
 
 - [Vietnam got an early trade deal with Donald Trump. Was it worth it?](e5f23433-e435-4c81-88c3-4285b12f0d6a.md) · *ft*
 - [Ireland begins complex forensic dig to locate 796 babies](bfbfa383-76d0-4a2c-8849-070685c6398a.md) · *ft*
 - [‘Truthiness’ and why people love a good story](a849a83e-e817-4137-b945-b0a831f0a81d.md) · *ft*
 - [Ghost Riders in the Sky — spooky cowboy classic was based on a real-life tragedy](b311dba1-d50e-4512-982f-b7416a691ffa.md) · *ft*
+- [‘Rory mania’: Local hero boosts golf as Northern Ireland hosts Open](3c5b6543-b0b3-4444-9624-b142e71a8a51.md) · *ft*
 - [Ex-Sequoia partner closes in on $400mn European tech fund](3d5c80c7-27f7-455c-a8a3-2a3f965278d6.md) · *technology*
 - [Wealthy turn to life insurance to soften blow of new UK inheritance tax rules](cb630fa5-f2d0-4d79-b67a-9eff1a3d952c.md) · *ft*
 - [How mining companies are adapting to newly assertive African states](8d298d6c-ab26-4de5-a159-55f6ad9fdf16.md) · *ft*

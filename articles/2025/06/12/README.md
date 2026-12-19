@@ -1,11 +1,12 @@
 # 2025-06-12
 
-154 articles · [June 2025](../README.md)
+160 articles · [June 2025](../README.md)
 
 - [Correction: British American Tobacco revenues](c05ceda3-16dd-49fc-ad7b-4e8e981c898f.md) · *ft*
 - [Correction: Brian Tyler Cohen](334578dc-8872-4eb8-a979-70330559f685.md) · *ft*
 - [Letter: AI will give teachers time to do what they do best](dbb136b1-d7b7-4130-8b75-aa65ee250f77.md) · *ft*
 - [Letter: End for Africa’s ‘big aid’ model could be a positive](1a0cfc3c-00f2-4aa0-805e-9795992a0603.md) · *ft*
+- [Letter: What sets Buffett apart](68d94732-62f3-470d-b31a-555959f929f9.md) · *ft*
 - [Letter: One thing’s for sure, Golden Dome will lead to a nuclear arms race](85f1e7d7-52a8-46d3-8d33-e6efdca647b3.md) · *ft*
 - [Trump deploys marines in Los Angeles](2d4c5cff-70be-46a1-bc56-8c0767a79730.md) · *ft*
 - [South Korean investors bet new president can end market’s long-standing ‘discount’](5ee12c61-b561-4c36-9c16-77a397adda4f.md) · *equities*
@@ -44,6 +45,7 @@
 - [How to slash government debt-to-GDP](b117bead-3af0-471d-ac34-ed8ec76ac21c.md) · *alphaville*
 - [UK economy suffers worst monthly contraction since 2023](b085d5d7-72a5-4a94-9a1b-1c7430285646.md) · *ft*
 - [Benjamin Netanyahu defeats vote to dissolve Israeli parliament](c6b47250-723c-4351-85e5-791bd5591f89.md) · *ft*
+- [Donald Trump ready to enact key parts of US-UK trade deal within days](d5a37823-b67d-40cb-aea5-dc67e4a5cb51.md) · *ft*
 - [A ‘Made in USA’ win and the race for Nvidia graphics cards](95598ae8-f04c-426d-9911-58d0cf50aaf8.md) · *technology*
 - [EDF to buy London-listed EV charging company Pod Point for £10mn](9f591ceb-c2df-4920-826a-d7f4a10b5abd.md) · *ft*
 - [Poundland sold for less than a pound](31c6338d-74c8-4c71-ad20-337beade4c71.md) · *markets*
@@ -54,6 +56,7 @@
 - [Afreximbank accuses Fitch of ‘erroneous view’ over exposure to losses](7b046563-82a5-40fb-98ab-1028acad149b.md) · *markets*
 - [Meet Christian ‘Chrigel the Eagle’ Maurer, king of the mountains](3ea25d82-ea32-48fc-aed6-6ed5a171de43.md) · *ft*
 - [The strongman’s MO](1d57892f-913b-4bbe-8d74-1cbadd2c8851.md) · *ft*
+- [England’s social housing funds ‘less generous’ than £39bn settlement suggests](92a18fb0-7df1-4007-a51d-05249f6214cb.md) · *ft*
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](13a3b65d-0921-41be-9439-9337420a43dd.md) · *ft*
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](2141aad7-e9fe-47f3-b27f-4fa663bc13c8.md) · *ft*
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](2914f1f2-bb7f-4e3e-b7c2-c7a03c4ff1bc.md) · *ft*
@@ -78,6 +81,7 @@
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](88a57027-e7a8-493d-a792-377635bd64eb.md) · *ft*
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](89bcd9d3-0d71-419e-9969-e5fa1574831f.md) · *ft*
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](8a5b3480-63c9-4d65-9905-054d307e108e.md) · *ft*
+- [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](8c181989-8da7-4e01-a802-7ffa18764f85.md) · *ft*
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](9be6ebe5-3855-48d0-9785-0a2888a49e4c.md) · *ft*
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](9ca4c403-b5fe-4268-b643-c9c7520c0d92.md) · *ft*
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](ac574c5d-146d-4b28-a413-3bcedf80374d.md) · *ft*
@@ -102,6 +106,7 @@
 - [Air India crash - as it happened: Airline confirms one survivor in incident that killed 241 passengers; Crash brings Boeing’s 787 Dreamliner under scrutiny](f65bf734-836f-493f-ab46-54ed450f7c22.md) · *ft*
 - [Chinese carmaker Xpeng develops advanced chips for VW cars](094e755d-448d-405e-aa01-f768584c4a16.md) · *technology*
 - [Dollar sinks to 3-year low on Trump tariff threat](437a6438-742a-42fe-97ff-b427448ce0f6.md) · *markets*
+- [Echo Valley film review — Julianne Moore and Sydney Sweeney star in delightedly twisty thriller](9af67aca-20fd-4015-a11c-6e7dab552be3.md) · *ft*
 - [‘I was brought in to be bold’: the women driving change in Danish design](d0062992-7f01-45dd-afd2-fff147b30a19.md) · *ft*
 - [The Benefactors by Wendy Erskine — a Belfast teeming with voices](3e4c67a9-48ac-4de2-ac4b-9629d087c3a2.md) · *ft*
 - [Six of the most surprising, provocative and inspiring works in Basel’s Kunstmuseum](d316e2dc-4733-42ca-b8ed-bd998d4ebbb1.md) · *ft*
@@ -116,6 +121,7 @@
 - [KPMG fined for breaching audit independence rules](e86c2565-8e55-4041-84f6-0839ee1f63d4.md) · *ft*
 - [How Trump is using Los Angeles to expose Democratic divisions](cc07c0f2-f466-4ff7-a1fb-2c23addaf1a9.md) · *martin-wolf*
 - [General Atlantic follows Apollo in halting early recruitment of bankers](f1f4fed6-b259-4e23-ac9d-bccea1ed5323.md) · *markets*
+- [Can We Be Great Again? Jeremy Hunt’s plan to put Britain back on top](8e20cdb3-3dad-4012-91c2-68faec8edc29.md) · *ft*
 - [Wise’s move to New York is an emergency for the UK economy](eab616c2-fddd-480f-bab1-84911f177bf4.md) · *equities*
 - [Universal Music inks joint venture with Hollywood agent Patrick Whitesell](b9f611f4-13e5-4e25-b5be-8fd1343ae86b.md) · *ft*
 - [Strengthening EU defence won’t undermine the transatlantic alliance](c8cca281-7190-4fbf-a657-eaa79bc93642.md) · *ft*

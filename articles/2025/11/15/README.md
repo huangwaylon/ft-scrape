@@ -1,8 +1,43 @@
 # 2025-11-15
 
-4 articles · [November 2025](../README.md)
+39 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,214](f67c352a-eff9-4652-ba8a-08ca300dfade.md) · *ft*
+- [FT Crossword: Polymath number 1,361](b82c804c-f733-4dd3-9d5f-981e06a440f6.md) · *ft*
+- [Indonesia’s Prabowo Subianto accused of whitewashing Suharto era](2478d516-05cc-4ff7-8128-7feec294b6c4.md) · *ft*
 - [Apple intensifies succession planning for CEO Tim Cook](0d424625-f4f8-4646-9f6e-927c8cbe0e3e.md) · *technology*
+- [Transcript: Maga fractures over far-right interview](353ac330-7e58-4fad-9de9-9af38ba24226.md) · *ft*
+- [Who was the first algorithmic composer?](b549b411-749b-4e6e-8dc8-15e63d95eaf1.md) · *ft*
+- [‘It’s the soundscape of war’: pianist Hania Rani on reviving the music of a Warsaw Ghetto prodigy](23b30c63-fe3c-4662-a7b5-8040c4bff8c9.md) · *ft*
+- [Porsche ‘Ferrarification’ push backfires with $300mn US lawsuit](c3650dd4-fee8-459c-86ce-efe11b5d6a49.md) · *ft*
+- [Lucile Hadžihalilović on The Ice Tower — her witchy French alternative to Wicked](8132490f-ce6b-4e8a-bf89-6252a52bbc52.md) · *ft*
+- [Designer Gergei Erdei is reinventing the antique](84d847f0-4500-4032-9526-d1498d898a41.md) · *ft*
+- [Who invented dragons?](8be566a3-bc73-462b-88a8-1b6dcd6027a8.md) · *ft*
+- [A thrilling introduction to the food of Hunan — Jay Rayner reviews Fiery Flavors in Southwark](073de0d6-bf77-44ba-843c-590e6e6d3424.md) · *ft*
+- [I had no business buying a derelict cabin — but rebuilding it changed my life](cb138d6e-8988-454d-b390-4037657e36bf.md) · *ft*
+- [The captivating, revelatory world of Christopher Williams](a68dc256-1f4a-4529-94a4-dea0bbd06a17.md) · *ft*
+- [The boundless thrill of a tiny restaurant](b4115b08-0f1f-4d8f-82d1-c42a194529d3.md) · *ft*
+- [China left with tomato paste mountain as sales to Italy collapse](deea888f-c63f-4004-9b33-12165946f482.md) · *ft*
+- [Have you switched to private yet?](85aeafa7-f27b-4a0c-98e2-a67f439240ae.md) · *ft*
+- [How a Victorian doctor pioneered photographic portraits of the mind](b2a20451-e618-43cc-a7b4-f588550d2500.md) · *ft*
+- [Inside the war over Bangalore Palace](2d47badf-81e5-4c78-ae2d-d0d616812937.md) · *ft*
+- [Amazon climate scientist Carlos Nobre: ‘This is an enormous risk for the entire world’](28f1a67c-331e-4081-b2b3-5f2d325d38c7.md) · *ft*
+- [Free reader Q&A: How will the Budget affect your finances?](5fa64788-5cbe-41d1-a611-56840d53df97.md) · *ft*
+- [The fantasy of political assassin as hero](4c869320-0ee9-4708-9db3-78c17453d4ee.md) · *ft*
 - [Companies still need IPOs](97554239-fa8b-43a2-a003-754b045f1e2c.md) · *equities*
+- [The 2mn barrel divide: IEA and Opec at odds over oil demand](f99588b7-5e9a-4ed0-adcc-f31426db0f27.md) · *markets*
+- [Kim Yong-nam, North Korean politician, 1928-2025](31693a8c-94bc-42b6-a4c7-5067cc9cf283.md) · *ft*
 - [Skims puts a $1bn price on keeping up with the Kardashians](719ca164-bb59-42e8-b547-6cfda07c7f78.md) · *lex*
+- [Bags of cash and a gold toilet: the corruption crisis engulfing Zelenskyy’s government](e244a251-4bb1-439a-8c35-2cdabdc2f880.md) · *ft*
+- [House & Home Ski Living Special 2025](614d5242-66f1-434d-b323-fef1b84c0100.md) · *ft*
+- [AJ Bell rules out offering new private market funds](0d4ccb00-ae2d-4fa4-b075-a04cfffce445.md) · *markets*
+- [Number of Isa millionaires hits 5,000](d3a14799-133a-47be-8568-7005655120d2.md) · *markets*
 - [AI has delivered a chart hit — but what do we miss?](55e930e4-20a9-4588-9385-c911c92d076a.md) · *technology*
+- [HTSI editor’s letter: are you a Type-A type?](2b60cb96-dd88-41f5-8f50-b6983d9a6fca.md) · *ft*
+- [Tanzania in turmoil after ‘Tiananmen Square moment’](351593a7-e5d0-42a8-8a1f-328ccee40ddb.md) · *ft*
+- [Germany risks squandering a golden opportunity](096b7930-3535-4ac9-8eb5-fb7b50f33bc0.md) · *ft*
+- [US retailers try to handle change after penny’s demise](c68c8bc9-423a-4633-943b-ab999638cda0.md) · *markets*
+- [School politics class: Donald Trump signs spending bill to end longest-ever US shutdown](53b6e034-83dc-4e07-82af-efdd4cb63ee4.md) · *ft*
+- [School geography class. Iceland’s glaciers: the disappearance of a frozen world](8ad70c0e-c9a2-4b46-b4af-3cbfff3a5feb.md) · *ft*
+- [Ex-Fed official to face ethics inquiry over stock trades](368c2f6c-0fb7-425f-a299-0f827da23529.md) · *markets*
+- [UK to curtail asylum seekers’ automatic right to accommodation](83b677d0-23f8-4769-9c97-02451794985e.md) · *ft*

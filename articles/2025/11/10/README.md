@@ -1,27 +1,96 @@
 # 2025-11-10
 
-23 articles · [November 2025](../README.md)
+92 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,209](19daa856-50ff-4288-8ac6-6e45ae2d5b10.md) · *ft*
 - [AI will lead one in four big UK businesses to cut staffing, research shows](8a531a49-0a01-47eb-9ec2-2262169ccec1.md) · *technology*
+- [Letter: Ireland should not be party to EU Russian asset seizure](4430a28d-14eb-4700-ad6a-e664da95dd56.md) · *ft*
+- [Letter: Bloody Sunday victims’ families are the real heroes](3289e4f3-f610-419e-8397-672eae58c192.md) · *ft*
+- [Letter: Woodstock anthem redux](5918f29b-97ab-4642-a2ab-ba276169c998.md) · *ft*
+- [Letter: Gates presents developing countries with a false choice](b5f1a227-f1d5-4650-9270-24912d7263af.md) · *ft*
+- [Senators take first step to end US government shutdown](66869481-4189-438b-9c16-94560861c08f.md) · *ft*
 - [How an idea to zap mosquitoes led to Australia’s most valuable defence stock](805d80d2-1e1b-4829-876c-bc26d2c66f9e.md) · *technology*
+- [ANZ slashes $19mn of executive bonuses after bond scandal](37161e33-46fa-4a76-a062-8b7654a80912.md) · *ft*
+- [The Bethlehem Project: An immigration raid divides a community](fbf5f476-9816-491e-8e38-1f1f4b8a06bb.md) · *ft*
+- [The Paris agreement is not perfect but don’t write it off](4b883a9c-e230-4158-8f1b-8bb84d74216a.md) · *ft*
+- [Geopolitical tensions loom over UN climate talks in Brazil](56eff37a-2ae2-498a-850f-f0a4b9d2c07d.md) · *ft*
+- [EU faces rift over carbon border tax revisions](aaca6a81-6bbe-4410-8d56-f92f188e1024.md) · *ft*
+- [Italy’s Nato defence spending pledge clashes with mounting debt](e15b9dbd-a70d-41d2-a7c7-d10365d99cd7.md) · *ft*
+- [UAE turns to cloud seeding in bid to secure its water future](97609a5f-cb3a-41b1-b0d0-edc2e18e38ed.md) · *ft*
+- [India’s grid deadlock threatens green power rollout](99500bcb-c425-428a-b61b-19782cedb9ec.md) · *ft*
 - [Trump’s climate denial must not halt global progress](d0c25a97-cb18-4e7d-aeb3-8f5a93b9b2c1.md) · *martin-wolf*
+- [Iceland’s glaciers: the disappearance of a frozen world](c99d8c00-6274-42d9-93d2-0c2ca6885132.md) · *ft*
+- [UN carbon trading confusion damps demand](ee61df3a-2084-4ef8-bb79-031a6753ff6e.md) · *ft*
+- [How Brazil plans to make the Amazon pay](a7851cd7-abf2-4680-b942-38a741dd3267.md) · *ft*
+- [Swiss finance shrinks as regulators tighten grip on prized sector](35f2cb8e-9bb5-4d32-a95a-3cc3e4f2fcf3.md) · *markets*
+- [South Africa pushes for fairer funding of the energy transition](629de250-6e39-4ee8-a506-2a3e07147d4f.md) · *ft*
+- [Electrification is the key to energy efficiency](7258379d-e424-420e-b651-a018e3e926dd.md) · *markets*
+- [Show me the money: $1.3tn climate finance ‘road map’ faces COP30 test](56c8ad7b-9574-4971-94d8-67505dfbd16c.md) · *ft*
+- [Trump’s clean energy cuts hobble solar and wind build-out](282b4712-4a3e-4ec3-b90c-b40ce1e528aa.md) · *markets*
+- [Climate finance feels the chill as net zero alliances unravel](25524d56-263d-4a6d-a0b7-92e4feac2ead.md) · *markets*
+- [Ani Dasgupta: there is hope despite the climate backlash](ef78c29f-1bdc-440b-a814-f3095f5a1c10.md) · *ft*
+- [From humble to haute: London’s bean obsession](44b9d510-9521-489b-a395-66b24fb1a20c.md) · *ft*
 - [Crushed by capitalism? There’s a video game for that](5b223e7a-3161-4f03-a577-557e9947618b.md) · *technology*
+- [‘We cannot survive — there is no new land.’ Why Scotland is not building enough homes](05433b0b-7d7e-4204-bf3f-83c697121260.md) · *ft*
 - [‘People like dealing with people’: Reed boss on the challenge of AI in hiring](dd90036e-6f78-49fd-8f14-20fd80bf675d.md) · *technology*
+- [FT readers: who are the most influential people of 2025?](daa1b5be-a012-4e54-b312-e15ca8e0ca12.md) · *ft*
 - [Europe’s defence start-ups in funding shortfall despite looser bank policies](1860f4b3-fda1-4320-8f55-0791acf5bd05.md) · *technology*
+- [Scarpetta returns, Oedipus goes to gangland and Nordic noir gets a twist — best new crime books](39987538-1568-4797-9fca-1c57382e8860.md) · *ft*
+- [‘Anything but a formulaic ski chalet’ — Portia Fox’s modern twist](438f2450-cecc-45c7-90eb-761859b6777b.md) · *ft*
+- [Affordable French brands are luring customers from ‘big luxury’](27611c92-45a5-4be8-add3-59fa26da3f97.md) · *ft*
+- [The world is struggling to halt climate change. But can it adapt?](caf9895d-63b7-4410-969a-2cee05910213.md) · *ft*
+- [Iran-backed militias seek to tighten grip on last bastion of Tehran’s axis](e024f289-b231-46a3-a009-13e604fe2ca8.md) · *ft*
+- [US employers face mounting lawsuits over retirement fund fees](fdadac79-fe43-4122-ba9d-72c20406cefe.md) · *markets*
+- [Strangers share their hopes and fears in A View From A Bridge — podcast review](715d24c8-4afb-4731-8fc9-9cbb67245f4f.md) · *ft*
 - [From AI to ROI: some positive evidence](0439c98f-158a-4667-9bbe-2ef86e0ef670.md) · *equities*
 - [Robinhood wants to allow amateur traders to invest in AI start-ups](72783021-f778-4d6d-80b3-f91d8c7ae364.md) · *technology*
+- [Can the US break China’s grip on rare earths?](1af222f5-fcbc-4530-bcbf-9f886ed9ecb1.md) · *markets*
 - [A lesson for UK boardrooms: you get what you pay for](0c33a05e-800d-4467-b9a5-fba153916425.md) · *lex*
 - [UK cyber insurance claims tripled in 2024, says trade body](1624a504-0076-4c15-839a-7cb7f7bd04b5.md) · *technology*
 - [The disturbing victory of Old Labour over New Labour](b88e6cce-f2f4-46fb-9278-65497ab540cd.md) · *martin-wolf*
+- [Muted global business turnout at COP30 reflects subdued mood](60fe7b9e-cbf1-4bf7-bcc8-b92a3a22c663.md) · *ft*
+- [Indonesia names former dictator Suharto a ‘national hero’](ac27223d-b30e-4c40-bf25-557a2e1c6380.md) · *ft*
 - [FTAV’s further reading](024e6468-13a0-49e6-99ba-2f06150b5d53.md) · *alphaville*
+- [Asset Management: Hedge fund Millennium’s landmark stake sale](9ca66639-a190-4df2-a1aa-4385738e80bd.md) · *markets*
+- [Farmers and regions win carve-outs as Brussels blinks in budget stand-off](eb3a3f84-dee1-401c-8d46-91f82489b952.md) · *ft*
+- [Transcript: Senate secures breakthrough on US shutdown](84bc19cf-0bd9-4f99-8c9b-7c09b98a442b.md) · *ft*
 - [Credit cockroaches revisited](ef8be464-7697-45d3-bb0f-854ed8a977f7.md) · *unhedged*
+- [Diageo names former Tesco boss Dave Lewis as chief](83113082-98bc-4be8-a8fc-5a9c2849e538.md) · *ft*
 - [Global markets rise as US senators move to end shutdown](fca83dc8-385a-4218-864e-c0f00a82ac27.md) · *equities*
+- [To fix the BBC, focus on competence and cash](676c3c30-aee5-427f-afa8-f12cb917e26c.md) · *ft*
 - [Lenskart makes rocky trading debut after debate over valuation](65776e0e-95c5-4b5f-a448-40955fe1b9d7.md) · *technology*
+- [Bank of England dilutes planned rules for UK stablecoins](e839b1ee-b8f4-4e5c-9cb2-5df5bdcb3ccd.md) · *markets*
 - [Rating the rating data of credit raters](d97e1e86-1e90-4c5c-b972-052d43a360f6.md) · *alphaville*
+- [In charts: ten years since the Paris climate accord](872bd709-ade6-41f7-88c6-afab043b2016.md) · *ft*
+- [How to nurture the sculptural, frosty magic of a winter garden](afac4475-9047-464d-80e8-1ce8ff41b72b.md) · *ft*
+- [Chess: World champion Gukesh knocked out of $2mn World Cup](2730472d-12c7-4970-8ffc-7f54cfd20268.md) · *ft*
+- [Shell abandons floating North Sea wind farm projects](b9d01447-04f7-4ee4-9f75-93f3be2a9d3b.md) · *ft*
+- [Syria’s President Ahmed al-Sharaa visits White House for historic Trump meeting](ee14afc3-99c0-4ec5-b29a-e4f163b9f631.md) · *ft*
 - [Saylor vs Chanos: a short story](bb751b21-c009-4891-8d7e-7cf78f04b57c.md) · *alphaville*
+- [Senegal’s foreign bonds plunge as government rules out restructuring](84f9676a-f135-4cc4-a21d-f8769d59c1d0.md) · *markets*
+- [Bank of Japan’s summary of opinions indicates growing consensus for rate rise](2e19b823-68d2-4c00-a0df-507a4e18cf71.md) · *ft*
+- [What lessons to take from last week’s Democratic victories?](9e06e8ba-4549-4254-8984-bdf49ca043f6.md) · *ft*
+- [Barrick raises dividend and vows to settle dispute with Mali’s junta](eeddc592-79d8-481e-96bb-5449e88110ac.md) · *markets*
+- [France’s Nicolas Sarkozy freed from prison after 3 weeks as he awaits appeal](9caa58ff-1f52-4c2f-a939-4773f0f5219f.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](3fd60eb9-993f-4406-8535-1e75a0d88ef0.md) · *alphaville*
+- [Pfizer shows hardball mettle needed to win in 2025 M&A](fe5f70ca-ebae-4113-aad4-c9da719e6073.md) · *ft*
+- [Rachel Reeves signals she will break manifesto pledge with Budget tax rises](a50292e5-d74b-4472-9154-865e581bc712.md) · *ft*
+- [Book of Lives by Margaret Atwood — the champion storyteller tells her own tale](dc481984-d482-4466-835d-f0f85c9f257a.md) · *ft*
 - [The State of AI: here comes the energy crunch](fecd5860-97c4-44be-a2a2-4127388abbc1.md) · *technology*
+- [Former Glencore traders plead ‘not guilty’ to West Africa corruption charges](0788bc94-dbce-41e1-b38e-d14521391f8b.md) · *markets*
+- [Stepping into Chicago’s folded map](72fe58eb-b6fc-431f-8aa9-804b4457d513.md) · *ft*
+- [Ukraine raids top officials as energy sector scandal unfolds](ac5c8f2c-a318-4938-beee-4985533673fc.md) · *ft*
+- [German leftwing disrupter Sahra Wagenknecht steps back from namesake party](4a4ca3f0-1a4f-4950-b4c0-3d66241b59da.md) · *ft*
 - [How ‘Drastic Dave’ can revive Diageo](848523e5-1d41-4251-8ab9-7c36a4a48d68.md) · *lex*
 - [Higher dividend taxes in Budget risk hurting small business, wealth managers warn](a3977458-5fec-4fec-bcbc-dade35c5c49c.md) · *equities*
 - [Crucial lessons for the BBC](406ea226-9ab5-4400-8b37-ba9fe475f9fe.md) · *ft-view*
+- [Cap on UK salary sacrifice benefits is ‘short-term’ choice, warn experts](11602ac1-44fc-4b58-8b17-af5e851f5c95.md) · *ft*
+- [US sanctions on Russia will not work unless Trump steps up enforcement](89d9bc79-dba6-4ec2-8bc3-612b68ebf9c9.md) · *markets*
 - [UK airports will be disrupted by ‘organised’ drone attacks, warns regulator](eed5ea40-3d46-453c-b422-98a6d2e2b8c4.md) · *technology*
+- [Warren Buffett says he is ‘going quiet’](b862426a-955e-4ef5-a116-31dbe1f6e35e.md) · *markets*
+- [BBC faces ‘existential’ threat after exit of top executives](28b40d2f-f4e0-4976-87ca-584a0938076c.md) · *ft*
+- [Lloyds used data from 30,000 staff accounts in union pay talks](7d3d3e88-206a-49db-aaa3-085f1c28f8d6.md) · *ft*
+- [FirstFT: AI investor jitters spill into bond market](a12e07b2-e622-4179-9a4a-7b9d9fde5f16.md) · *ft*
+- [Ineos files EU anti-dumping cases against cheap plastic imports](6b73a191-df42-4d49-b385-23802a4db520.md) · *ft*
+- [Letter: Blair too was wrong to stick with Tory ‘tax and spend’](6085617a-47e7-4e33-aa61-557446fd22b8.md) · *ft*
+- [Letter: Sports gaming can’t ignore prediction market upstarts](cbeb9aa6-8965-43f7-bebc-02fa60259aaf.md) · *ft*

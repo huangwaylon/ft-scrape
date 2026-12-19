@@ -1,6 +1,6 @@
 # 2025-07-28
 
-143 articles · [July 2025](../README.md)
+148 articles · [July 2025](../README.md)
 
 - [Letter: Apostrophes are not computers’ only blind spot](69eb86cc-b6fe-465b-8a88-55fec9d1553f.md) · *ft*
 - [Letter: A bit of telephone etiquette I find useful to this day](c1c7514b-bbdb-483f-ba7d-de90ec22253e.md) · *ft*
@@ -58,6 +58,7 @@
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](3c95f2cf-a28c-4af4-9a92-5e27d5a95fcc.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](3fc5e724-6d4b-4744-b4a2-400e2d533abc.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](41e22687-bec2-4c28-984d-d033d8e39e1b.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](52971176-936d-470e-a140-8d3a78f6c7f4.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](5386cad8-95b6-4269-81fa-40263b1e5ba1.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](5b86d94a-bb7b-4a5e-a2cc-6f05398bb50c.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](5bae73d6-f964-49b9-9846-be7e338abc0d.md) · *ft*
@@ -65,6 +66,7 @@
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](694c3d53-7225-4b4c-83ed-22c06bb8862d.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](6bd939d6-4799-4cac-8f6c-18c8d7ff1acf.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](71c089cc-247b-4d7d-a444-3142366b840a.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](7479ecec-c309-4043-b210-a75a25a1e76e.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](86369414-335c-4d2e-babb-d450c1ebc4e7.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](886252e7-b7ae-4df3-8436-c9b41af67046.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](88e2ec01-9a2e-40d8-928e-4828db3cefa0.md) · *ft*
@@ -79,6 +81,7 @@
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](b1f6c3ab-9c7b-4f01-86d1-ca608bcbb3b4.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](b3524e70-1274-4329-9892-9931bda8b4b3.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](b76fb11f-d136-49c4-abfd-7f901da2867d.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ba6e2a5c-02a0-4ea0-aba2-ab18931c4d02.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ca4ae18d-a0c0-4799-a90e-a5bd6b8a89a3.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](cbaef8e8-41e4-4934-ae76-4e9ad93de576.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](cedb97c9-9075-4504-bfcd-efd383aacccf.md) · *ft*
@@ -92,8 +95,10 @@
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ef992810-2560-4827-9b14-66a1b893dbfd.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](f745d9f0-4ecf-4fae-9a6b-ba823775c997.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](fbf6d25a-7696-4324-8370-7f210132a573.md) · *ft*
+- [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](fd4d425e-9f16-420b-a3cb-aa74f6182222.md) · *ft*
 - [EU-US trade deal as it happened: Germany’s Merz says agreement will cause ‘considerable damage’ to bloc’s economy](ffaf13e6-4833-4ab9-8381-384b254750f9.md) · *ft*
 - [How Britain got serious about sport](af5c678b-3518-4108-bc4c-e8a81639d262.md) · *ft*
+- [Arkansas governor leads charge to break up US pharmacy companies](4093e28a-d041-4dc5-a3b6-208fea2e5496.md) · *ft*
 - [Heineken blames supermarket price disputes for falling beer sales](fb0d035a-eea5-4f4c-9253-acf8afab7e4d.md) · *ft*
 - [Trump tells Starmer to cut taxes and curb immigration in order to beat Farage](b83f86ba-d776-4610-9d59-5dee7bec97cf.md) · *ft*
 - [The super-cool of chilled soups](43088b0c-b9e2-46de-a37f-5ac808503233.md) · *ft*
