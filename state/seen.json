@@ -3131,5 +3131,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "5905c640-2359-11e0-8389-00144feab49a": {
+    "firstSeen": "2026-12-19T09:16:11.991Z",
+    "feed": "world",
+    "title": "From the archive: ‘Tell them I’m not a bad guy’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
