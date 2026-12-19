@@ -1,6 +1,6 @@
 # 2026-12-18
 
-82 articles · [December 2026](../README.md)
+83 articles · [December 2026](../README.md)
 
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -84,3 +84,4 @@
 - [Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief](d0759818-9e46-4a9e-9f31-a156aa89bf61.md) · *home*
 - [Cambridge university chancellor investigated over sexual misconduct allegations](a1911d95-dba4-4042-a1d8-c72cb88084d8.md) · *home*
 - [US soldier who bet on Maduro capture convicted in Polymarket trading case](3178036f-87d0-46f1-a764-baf274cf7a27.md) · *home*
+- [Donald Trump holds meeting with feuding cabinet members Howard Lutnick and Scott Bessent](e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b.md) · *home*
