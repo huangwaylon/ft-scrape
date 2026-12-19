@@ -2939,5 +2939,69 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "2f6caf55-1b77-4907-af05-e55d350cd152": {
+    "firstSeen": "2026-12-19T05:16:03.050Z",
+    "feed": "home",
+    "title": "The big cultural quiz of 2026",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a6e21723-1d79-45e6-90d9-bf56e62b7efb": {
+    "firstSeen": "2026-12-19T05:16:03.050Z",
+    "feed": "home",
+    "title": "Be a Buffett of ideas",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7b1ee53f-9ab6-4ac1-a88d-46a024da71a3": {
+    "firstSeen": "2026-12-19T05:16:03.050Z",
+    "feed": "home",
+    "title": "Santa Claude is coming to town. No more checking it twice",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "202cfe5f-3def-45c1-9deb-e1f3fe1e5642": {
+    "firstSeen": "2026-12-19T05:16:03.050Z",
+    "feed": "home",
+    "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "55a2d8b7-437c-41b7-9ade-4e391baae4cd": {
+    "firstSeen": "2026-12-19T05:16:03.050Z",
+    "feed": "technology",
+    "title": "For a brief moment, a blue bucket promised a more wholesome world",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "85a32ded-39cb-4f80-9375-9a19f7bc26a5": {
+    "firstSeen": "2026-12-19T05:16:03.050Z",
+    "feed": "technology",
+    "title": "The FT stock picking game reaches a thrilling conclusion",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d7491da8-a436-4b0d-908e-59c7ea689690": {
+    "firstSeen": "2026-12-19T05:16:03.050Z",
+    "feed": "technology",
+    "title": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c8957bce-8be5-4fad-8567-1c4384f098da": {
+    "firstSeen": "2026-12-19T05:16:03.050Z",
+    "feed": "technology",
+    "title": "How AI is warping the job market for software developers",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
