@@ -1,6 +1,6 @@
 # 2026-02-19
 
-100 articles · [February 2026](../README.md)
+108 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,298](fa19c434-6eb5-4586-b0ea-359caf40b281.md) · *ft*
 - [Is an AI price war about to begin?](37c91e08-d13a-45a7-a3a7-acb43fa5522e.md) · *technology*
@@ -14,6 +14,7 @@
 - [Letter: China’s aluminium smelter relocation will be profound](a7e3a9a3-1565-467d-bd51-56a63877bee3.md) · *ft*
 - [IMF calls on China to halve industrial subsidies](296d19ab-1e30-43c3-9df0-460070acc9a1.md) · *ft*
 - [Blue Owl permanently halts redemptions at private credit fund aimed at retail investors](b2f299f6-2a82-4a43-bcbf-86cac3937550.md) · *markets*
+- [South Korea’s ex-president escapes death sentence in martial law trial](ef281426-e417-4675-9f5c-6d8bdaabb987.md) · *ft*
 - [Chrystia Freeland on how to negotiate with autocrats — and allies](681fe81d-81f5-48b0-b8bd-b5d578dcc8d2.md) · *ft*
 - [Can bankers be fired for demanding sleep?](7b8ce9c1-9f75-493f-a475-0f8339600023.md) · *ft*
 - [Bafta to reward ‘human creativity’ as film and TV grapples with AI](25517882-92bb-46d0-b2f0-91e96a6675e2.md) · *technology*
@@ -25,6 +26,7 @@
 - [Hampstead’s retro cafés fight back against a revamp](f2b64bb6-cc27-4a24-a7a2-a05449344f48.md) · *ft*
 - [Hedge funds in face-off over debt of European chemicals casualty](9d2ca15e-c696-4529-acae-c083dd6fb341.md) · *markets*
 - [ETFs push at SEC limit in rush to buy private stocks and debt](0918c68a-7f5e-4170-b35c-31f84fbadd7a.md) · *equities*
+- [The classic car industry is running out of mechanics – StarterMotor has a solution](cf78fd99-cffe-4f15-9589-4311a00c6b0a.md) · *ft*
 - [FT ranking: Europe’s leading start-up hubs 2026](ab05487c-72f9-4c1c-9acf-07768693b105.md) · *technology*
 - [Are prediction markets superior to financial markets?](f898acde-f34d-4ee3-8f20-28465ddfcb70.md) · *markets*
 - [Why UK small-caps might benefit from global shift by investors](47c94035-172a-431f-876a-02ddc9c67465.md) · *equities*
@@ -37,6 +39,7 @@
 - [The Secret Agent — this multi-Oscar-nominated film is a mischievous one-off](d7a70700-af45-4c80-b383-b52bf3c1c493.md) · *ft*
 - [JPMorgan in talks to be banker for Trump’s ‘Board of Peace’](b1017a2c-03b1-4d78-9b7a-d2dd6ae7ed23.md) · *ft*
 - [Turkey launches Ramadan food price crackdown](4fa507a0-86e8-4f1a-867d-98c07a5b0f2a.md) · *ft*
+- [The Wall Street grind goes on trial](58a635d5-3b8a-47f7-a51a-e06b6bdc1cfb.md) · *ft*
 - [The cost and benefits of Zlatan Ibrahimović](c845274f-d12d-4024-ad5c-4e1c64cd5b8a.md) · *alphaville*
 - [Transcript: Chrystia Freeland on how to negotiate with autocrats — and allies](5b06a276-c293-4124-bd77-e98ff814a871.md) · *ft*
 - [Transcript: Can bankers be fired for demanding sleep?](834e306c-09ee-4a7c-86c2-ef2ce41d38f6.md) · *ft*
@@ -47,6 +50,7 @@
 - [Dollar doldrums](ef0de568-8f34-4025-b2b6-aa9366d1b925.md) · *unhedged*
 - [Airbus blames engine supplier Pratt & Whitney as it trims output target](4e0a103e-94d7-49d1-a283-1f2485a0d7e8.md) · *ft*
 - [Renault warns of lower margins as it fights back against Chinese rivals](c3c928b6-6a43-474a-8555-ec381297b466.md) · *ft*
+- [Centrica pauses buybacks as earnings slump 40%](289ef89a-93e5-494b-a023-3ecf3ce93262.md) · *ft*
 - [FTAV’s further reading](95b17cb4-7af4-4c3f-9928-cbe8c91ff50f.md) · *alphaville*
 - [Air France-KLM takes €90mn hit from de-icing fiasco](7557dae1-261e-46c0-b9a6-eb8222b56f06.md) · *ft*
 - [How LA’s neighbourhoods fit together, mapped by locals for visitors](742d65e4-c90a-4429-8423-d3c8ea63adce.md) · *ft*
@@ -74,16 +78,20 @@
 - [UN investigators accuse Sudanese paramilitary of ‘genocidal’ atrocities](a492df61-c510-4d66-a723-361de24ef1ba.md) · *ft*
 - [How Hamilton Lane extracted more money from its ‘NAV squeezing’](a7d54b3b-fa9a-4385-9ab8-30b905f75cb1.md) · *alphaville*
 - [The Conservatives’ foundational sin](0fe4b47e-2c75-4ebc-9dbd-bd939661894d.md) · *ft*
+- [The race to avert a US-Iran war](7b6e8aa1-45aa-4304-a58f-34368801c8d0.md) · *ft*
+- [Kevin Hassett calls tariff report from Federal Reserve economists an ‘embarrassment’](d33e99ab-5f2e-4938-abc5-938f39613e82.md) · *ft*
 - [Mandelson-founded advisory firm Global Counsel to go into administration](ad5d5713-70f9-443d-b53b-f43c5136200d.md) · *ft*
 - [Repsol aims to triple Venezuelan oil output after securing US permit](8b2037bf-0950-42e4-999f-e7df5bf8c7dd.md) · *markets*
 - [How ‘homeland’ put America on the path to illiberalism](f07389e6-cbbd-4f2b-b3bc-ece55201dc27.md) · *ft*
 - [Fifty years after her debut, Anne-Sophie Mutter is in her prime](56feec0f-53e1-48c3-ab51-da40567d1380.md) · *ft*
 - [Brawler by Lauren Groff — fight, flight and fleeting moments of light](d05b0b70-31d2-4498-a746-2a57a49b0f95.md) · *ft*
 - [Europe’s resurgent peripheral economies](f80d079f-24b6-4073-a1c3-4eb7fb07cea5.md) · *ft-view*
+- [Marylebone property prices are ‘defying gravity’](a7cc8446-e6c2-476a-a5cb-105479878733.md) · *ft*
 - [French far left under pressure after killing of far-right protester in Lyon](a5ed7aed-4bbf-45b4-9a1d-d4d9eeb5d0e2.md) · *ft*
 - [Did India get a good trade deal with the US? You asked, we answered](b51f3b53-ff53-4908-b48b-95403b53b515.md) · *ft*
 - [The Moment — Charli XCX plays herself in on-brand mockumentary](ef9c7317-cdd4-42ce-8838-b292c01bd583.md) · *ft*
 - [Good Luck, Have Fun, Don’t Die — Pirates of the Caribbean director turns to the future of AI](44b45671-8afc-4eec-aa36-7090efceabc3.md) · *ft*
+- [Hotel Exile: Paris in the Shadow of War — rooms with a view of history](ec636841-e174-49b2-9f57-d96b6b2cce72.md) · *ft*
 - [Reform’s reality check in town halls across the country](7e517701-0000-40de-b383-55d9a5e1910f.md) · *ft*
 - [Private credit stocks slide after Blue Owl halts redemptions at fund](cdca18df-473c-4c66-a6db-d9be32bf9d88.md) · *markets*
 - [Nestlé is finally changing its recipe for the better](0927967f-693f-41f0-b246-b00d63819fe2.md) · *lex*

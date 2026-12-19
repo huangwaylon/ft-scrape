@@ -1,6 +1,6 @@
 # 2025-12-12
 
-114 articles · [December 2025](../README.md)
+117 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,237](25507fc5-74b1-42db-a378-076c4d26d811.md) · *ft*
 - [Matthew Bourne’s gorgeously staged The Red Shoes returns — review](495300e9-45b3-4e99-a1ff-688c091f5f6f.md) · *ft*
@@ -16,6 +16,7 @@
 - [Donald Trump threatens federal funding cuts for states with ‘onerous’ AI laws](a114351c-2f4f-4688-96d9-5ae1af777420.md) · *technology*
 - [Microsoft and Amazon’s multibillion-dollar bets on India](d564ba34-7514-43ca-90db-b4fa01737a10.md) · *technology*
 - [Australia lets foreign investor raise stake in key defence group](bac6a0b0-b737-4f2f-a453-5b5286ea09b8.md) · *ft*
+- [Trump orders increased scrutiny of proxy advisers ISS and Glass Lewis](2761e827-ae53-4a54-a6d3-da0b58834de6.md) · *ft*
 - [Thailand to hold early elections after PM dissolves parliament](bd02127d-1686-4850-bb31-93a29966f0d2.md) · *ft*
 - [The data breach that hit two-thirds of a country](df4042fa-3e56-410f-b905-4aed8fd434ac.md) · *technology*
 - [Political Fix Live: Labour’s year in review](74fac54e-90c7-4dba-b1a9-48b748ca706b.md) · *ft*
@@ -38,6 +39,7 @@
 - [Wifredo Lam — the Cuban modernist who bridged Europe and the Caribbean](8561f3a3-d5fc-41ac-aee4-a55c4195753a.md) · *ft*
 - [FT Person of the Year: Jensen Huang](11a018f4-95e0-41c2-99d8-aff105328a0b.md) · *technology*
 - [EU plans special parking rights for ‘Made in Europe’ small cars](466722eb-b34c-433b-9953-1f5b8fcffadf.md) · *ft*
+- [The Serbian mining town where copper is everything](7556d226-ea90-4e78-9983-fc4d115a461d.md) · *ft*
 - [Why Maga hates Europe: Trump takes the culture wars across the Atlantic](db1c00d8-1118-474e-8230-c7139b981556.md) · *ft*
 - [Rivals eye options as bidding war for Warner Bros escalates](5c7c24c3-095b-4b48-a29a-26ad0572dc8d.md) · *ft*
 - [Apollo moves fast-growing lending unit out of buyout division](9a34679e-8dff-425b-aef1-b709ac6230bc.md) · *markets*
@@ -78,6 +80,7 @@
 - [Architect Diébédo Francis Kéré: ‘My life is serendipity’](a28668d1-5b4f-4d58-a4a7-fcb23ce0575f.md) · *ft*
 - [Into the Woods — a five-star revival of Sondheim’s fairy-tale mash-up](9da2a948-bb09-4c48-9cf3-969d00f35e62.md) · *ft*
 - [Italian government receives two bids for ailing steelworks](babcb23e-8fbb-456b-a658-a7e2f8fad01d.md) · *ft*
+- [Analysts’ Views: expectations for December’s meetings firm but 2026 will bring uncertainty](08e7e42c-c5e1-4498-82b3-0ca068ec2d66.md) · *ft*
 - [Top Fed officials warn central bank must not be complacent on inflation](e938260d-45f1-4777-9fb6-3e500e62ad64.md) · *ft*
 - [Big tech’s ‘elite victim complex’](bb8e995d-930d-4912-87b1-c6fa1080bb7f.md) · *technology*
 - [‘JPMorgan has crossed a line’: How Altice’s debts ensnared US banking giant](b934d78b-6662-494a-8eb9-7a956f198465.md) · *markets*

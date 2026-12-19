@@ -1,6 +1,6 @@
 # 2026-01-26
 
-100 articles · [January 2026](../README.md)
+103 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,277](083504fd-ec68-47c2-8b0f-5dd24300e9f5.md) · *ft*
 - [School geography class. The trouble with maps: Greenland’s allure for Trump is based on an illusion](1954d6c1-7fca-431a-beab-8a4bd2c53d95.md) · *ft*
@@ -18,6 +18,7 @@
 - [Market inefficiency reconsidered](efdf2ba2-b0c9-4329-a6f4-76b3ab15f64e.md) · *unhedged*
 - [Dollar sinks to 4-month low and gold soars past $5,000 as yen leaps](76fd82ae-8546-49ef-9774-cef6397f131f.md) · *equities*
 - [Transcript: Trump’s bid to remake the world order](a1af6831-bb48-414e-a8c1-31065658b9fb.md) · *ft*
+- [Trump faces backlash on immigration crackdown after shooting](db2e4a71-18c1-415c-b9e3-186fee8f93ce.md) · *markets*
 - [The old-school fashion shoots luring the Instagram generation](9613389f-3070-4a95-8477-a6abd315efec.md) · *ft*
 - [Hargreaves Lansdown overhauls fees as competition escalates](60ddd296-6be8-4222-b31e-5873ba4c322b.md) · *ft*
 - [Sanctioned Iranian banker amassed €400mn European property empire](c28d7274-6bba-49c7-bddb-4a4bb100ef97.md) · *ft*
@@ -96,9 +97,11 @@
 - [Trading 212 sold crypto-linked securities without authorisation](aa086b23-f87c-41d9-a9a8-19758bad918c.md) · *markets*
 - [With Burnham blocked, Starmer’s biggest threat is now Streeting](c470e759-3c32-4819-8c16-ec25d5245463.md) · *ft*
 - [Alcohol health warning plan sparks drinks industry outcry](eb76ed38-60e0-4eaf-8e5d-9d2bc0bd217d.md) · *ft*
+- [Pubs to get 15% cut to business rates bill after government U-turn](51172017-af4e-4351-b8f3-d17d8bd2cc8a.md) · *ft*
 - [FTSE Russell aims to ease path for overseas groups to join City’s blue-chip index](a90f88fc-cb0e-4f36-8990-5d6df2a364d3.md) · *equities*
 - [US natural gas prices soar to highest level in three years after winter storm](0ba591dc-e86b-4521-8bc8-7b730bf629bf.md) · *markets*
 - [Former Citigroup executive sues bank over handling of sexual harassment claims](6b539d0f-d469-40ad-a967-5d712221038a.md) · *ft*
+- [FirstFT: White House signals shift over immigration crackdown](ff87c253-7d99-4789-9a58-5dda25089805.md) · *ft*
 - [Donald Trump to raise tariffs on South Korea to 25%](9982c233-22a7-4677-b55e-47cd14c7ad55.md) · *ft*
 - [‘Humanity needs to wake up’ to dangers of AI, says Anthropic chief](c3098552-7204-4a93-844c-1b8569c9dcb2.md) · *technology*
 - [UK government caps ground rents paid to freeholders](81e95e72-b59e-44b4-9639-e33c407b1ad7.md) · *ft*

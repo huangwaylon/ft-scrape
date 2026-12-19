@@ -1,42 +1,119 @@
 # 2026-04-17
 
-38 articles · [April 2026](../README.md)
+115 articles · [April 2026](../README.md)
 
+- [Clarification: Catholic population](f58a7dcc-dc6f-4106-ac53-c21e8e2df6b3.md) · *ft*
+- [Letter: Negotiating Japan’s baffling new cycling rules](d199350a-a7fd-4466-b41c-87a25a8aa772.md) · *ft*
+- [Letter: Events create problems, but crises create excuses](ea6bf5f2-f4a8-4eca-b976-9fc429ae60e5.md) · *ft*
+- [What’s really behind Modi’s big parliamentary overhaul?](c06dbd59-f0ce-475a-a142-fd8d8863f5b2.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](13a08498-3fac-4822-a4de-91d96ee1c8df.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](1955de17-f945-49c7-a46d-810cc869b0ce.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](2003bebd-be44-4f10-aa0c-6bc84bd57826.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](2dd322db-3d9a-404d-b40b-f5ab2a90b10b.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](34a39ef2-7507-41d8-ae2b-0f5f34cac177.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](58463d87-4425-456c-ad1f-6ce3d10ef090.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](5f4ae248-a61c-41e1-9525-294af0542dc2.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](648b3cbd-349e-4b41-87fd-63046c346747.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](694ad496-29b2-443f-a4c0-9cd40aaccdad.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](6eec174d-0d34-4d62-8fdf-efc270a9e959.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](75bc74c6-bbc6-4f3a-a23d-ed0fc2ce3565.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](79ca1b87-3c8c-404a-8ad6-7c80a9fbbffe.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](891c1e58-921f-4bf8-9ab1-dbb448ac1480.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](8ac66e1e-bb4f-4da7-b3a8-8c7641078dc6.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](8af05e47-4e88-466a-b9dc-6f843015182f.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](8d889d31-4c5f-494e-8968-c79a97d873bf.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](8dda3135-73b9-487a-bfee-8f70d7e7c916.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](94dd4c01-dcf1-45f8-a5a3-fcd46b738c45.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](9f0170b9-046d-49d4-9414-d2f032ef4c00.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](a215ad86-dad0-43f8-bcc2-c2c89d2d612e.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](c05a4a78-cd54-4ab1-87f0-5bcd0337fc75.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](cdb6aaee-3cec-4456-8106-5c9279d02392.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](d479b75d-9a25-41c9-a882-c90f85ea96b5.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](d78ccf54-2315-4413-aabf-76686233c314.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](f269c3b6-9e1d-4538-b56c-0e39381f7618.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](f49dd05d-7d2f-4777-9346-cb2975a5b2bb.md) · *ft*
+- [Middle East war Day 49 as it happened: Iran says Strait of Hormuz ‘completely open’ to commercial shipping for the duration of ceasefire, which came into effect, between Hizbollah and Israel](f57a7a00-1761-44ad-accf-0d53d02521d6.md) · *ft*
 - [Will the energy shock change global trade imbalances? With Brad Setser](5a6382c3-ee71-4b25-b3fe-002265f96bde.md) · *markets*
 - [Fresh challenge for US Treasuries dominance](aa9d3b98-c8e5-49ea-9a88-36e75543b95b.md) · *markets*
 - [US’s status as lowest-cost dollar borrower challenged as investors shun Trump risk](ad217964-bcc9-468a-868f-810e118a4fbc.md) · *markets*
+- [City of London urges Swiss airports to give UK travellers e-gate access](add253a7-e609-4bd5-af56-b00cc318bde7.md) · *ft*
+- [It charges in five minutes. But can the Denza Z9GT EV crack the competition?](c90e4e4d-0b37-45ca-82fd-f2b9a580018e.md) · *ft*
+- [What will a new horticultural reign mean for London’s Royal Parks?](1975dcba-3800-4601-b6bd-bf2c4b8d6a4f.md) · *ft*
 - [The white-collar defence lawyers with nothing to do](befa71e1-fcf1-4c02-9662-a572543ddcbf.md) · *markets*
+- [Along Brittany’s wild coast — in the footsteps of Guy de Maupassant](cad344d2-0050-4ea8-b6ec-bd4448afa2ce.md) · *ft*
 - [Data centre delays threaten to choke AI expansion](f2bae708-f5c3-49b0-99c0-e4a11552427b.md) · *technology*
+- [Come Closer album review — a Chemical Brother chases new highs in collaboration with Aurora](dd72db43-533d-4a37-85ca-2b1d4fe95c0c.md) · *ft*
 - [Scramble for biodiesel as price drops below regular diesel for first time](a122c6f4-f148-4bb3-98fc-0824aae43e31.md) · *markets*
 - [The US private credit firm betting on a lucrative World Cup trade](234f6329-1021-43a1-8d87-a9a5e8403e7b.md) · *markets*
+- [Japanese doctors warn Iran war threatens medical supplies](252d5e9c-3f5e-4758-86a6-e2ad9e790319.md) · *ft*
+- [Addison Lee drivers in UK take income hit after Emirates business-class slump](2d076ff5-880e-4ff4-ab4a-befdd4f33578.md) · *ft*
 - [Welcome to the age of hoarding](046315f2-d178-41f2-81e7-75fa2d842ada.md) · *gillian-tett*
 - [Inside China’s probe of Meta’s ‘conspiratorial’ $2bn Manus deal](30383351-763e-4863-a8aa-12cac1dec4c2.md) · *technology*
+- [Recruiters hit by hiring slowdown in Europe](ec6dba23-79e5-4028-8f0b-3b91e6114350.md) · *ft*
 - [Why Coutts is making an unexpected play for video games](b4cf0513-5508-472d-8ed9-8260315a96e0.md) · *lex*
 - [UK farmers face tough choices as war pushes up costs](0b9a07d1-551b-4155-bd72-0e3841fe7e3f.md) · *markets*
+- [Merger rules to favour scale and innovation, says EU competition chief](f968e064-27d6-4bd0-b394-6ccd73406fa9.md) · *ft*
 - [Why we must shield our children from social media](128b2e15-eb46-4083-80be-704b170d9600.md) · *technology*
 - [Humanoid robot chases wild boars off the streets of Warsaw](69730377-19cc-43e3-94d9-e3f0246654f6.md) · *technology*
+- [How Trump turned Iran into a stationary bandit](bef7a20f-13fc-42da-a9d0-a9d709bc3e32.md) · *ft*
+- [Benefits of Labour’s ‘halfway house’ Brexit policy not clear, says election expert](75b8b734-391e-4a4b-a158-9aa9f9e03bad.md) · *ft*
 - [Wall Street banks start trading derivatives to bet on pain in private credit](54076a09-7a66-44f3-8e70-343f6d601e50.md) · *markets*
 - [Latest AI models could threaten world banking system, financial officials warn](5760b56a-ec83-46da-a301-4b0e8c73c238.md) · *technology*
 - [Europe embraces mega M&A](c4e1825f-a56f-4bd3-b402-0631458ea8f9.md) · *markets*
+- [Jardines and CK Hutchison pursue Hong Kong supermarket megadeal](41b4faec-065a-430d-85e6-e345f2d64878.md) · *ft*
 - [Systemic risk or BUST?](fcdbd5d6-5ef3-4b00-963f-d61fbd999e9a.md) · *alphaville*
+- [Transcript: Boing! Springtime for the markets](fc80a598-8080-4f19-b759-1c2aebc86801.md) · *ft*
 - [Uber expands its stake in Delivery Hero in €270mn deal](386404bb-b1ce-426a-93b5-d7502790ad8c.md) · *technology*
 - [What kind of rally is this?](4aef2f3e-0cf2-469c-b4f4-a7fbe45b2a0c.md) · *unhedged*
+- [French telecoms groups in advanced talks over €20bn deal for Drahi’s SFR](e37dbce0-6331-4f09-bef9-ab9628240324.md) · *ft*
+- [Transcript: Will the energy shock change global trade imbalances? With Brad Setser](0c113cdf-51d3-47a6-9e8f-7a4b884effe0.md) · *ft*
+- [Gautam Adani overtakes Mukesh Ambani as Asia’s richest man after Iran war hits oil](997c6169-d1c0-42f2-9f09-c6ab4d12ac4a.md) · *ft*
+- [Keir Starmer blames ‘unforgivable’ Foreign Office for Mandelson vetting fiasco](c49c3c31-1c33-4236-87ab-aefd9bb4c7ee.md) · *ft*
 - [Are global trade imbalances just ‘one really big surplus’?](30e59f44-647e-496d-a4fa-ac3595dcb6f2.md) · *alphaville*
 - [FTAV’s further reading](24bfdd81-7a7e-4e19-8d43-5184be3237ee.md) · *alphaville*
+- [London office landlord Workspace warns of ‘substantial’ profit hit](c01d42bd-fa1f-4800-bec2-90dfa747daea.md) · *ft*
 - [Energy independence could make America more aggressive](2c2c6f08-d5c0-41e5-ab0c-1605dba64582.md) · *markets*
+- [Taylor Swift shared her love story with a mine-cut diamond](1d0d1ec8-8c39-4d1d-848e-c17d8a468cec.md) · *ft*
 - [Is it wrong to beg for freebies?](dcfc68a4-3473-4ffe-a178-edf3650bc3f9.md) · *technology*
 - [Deutsche Bank alerts regulators to potential Russia sanctions lapses](14f5c788-eb64-4033-8df8-ca33174b724e.md) · *markets*
+- [Threat of ‘unprecedented’ Spurs relegation dominates Premier League run-in](a8280350-52d5-4942-9b22-6d27fda7b576.md) · *ft*
+- [Word Circle Number 105](3d594c48-f15e-4dc1-9663-5c176f9a682e.md) · *ft*
+- [Binary Puzzle Number 105](2fe9d488-8a05-4ad4-a57f-79ba3a004df7.md) · *ft*
 - [Rivian pitches big carmakers on software deals](bf67c82c-4bdb-4640-a6e0-e75d8391902d.md) · *technology*
+- [Mini Crossword Number 105](b0ac1cb2-e29b-4ce4-9cbc-2399b4630b70.md) · *ft*
+- [Famesick — the ecstasy and heartbreak of being Lena Dunham](2cb7056d-e580-4c6d-8c5f-e9f6886e2904.md) · *ft*
 - [Green energy’s fossil fuel problem](d521676d-5dce-4855-a189-71f40dfa8e30.md) · *markets*
 - [Anthropic chief Dario Amodei: ‘I don’t want AI turned on our own people’](9e0e0fc6-ab7d-4b69-a8b1-5a972b82fb06.md) · *technology*
 - [Total comp: $4.6mn. Of which furniture discounts? Uh, $900k](afa4f683-0003-4c51-a4b6-303bd4a4bcd7.md) · *alphaville*
 - [The main reason I’ve bought equities again](8b98b87e-4c90-41e2-9ee1-7685ec80d990.md) · *equities*
+- [FT Weekend Quiz: Larry Hagman, Federico García Lorca and Norman Bates](67410908-8dd2-422e-8fc9-c9ff326dd87b.md) · *ft*
+- [FT Weekend Magazine Crossword Number 789](259f7877-6d45-48ca-a33c-d692870970a1.md) · *ft*
+- [Labour lambasted over defence](207146f5-4729-465f-93cf-7d479fdd22b6.md) · *ft*
+- [Lebanese stream home as fragile Israel-Hizbollah ceasefire begins](e878fae5-447d-4770-83b2-075d03e5202b.md) · *ft*
 - [FTAV’s Friday chart quiz: improv edition](9501fffc-d83f-4f99-995f-8eecac3246e0.md) · *alphaville*
+- [Labour lambasted over defence](a855ffcc-7114-4037-bc65-38a007ceadd5.md) · *ft*
+- [Counterterror police investigate fourth incident claimed by Iran-linked group](b29e18db-372b-41a4-9cfe-bf9311ff95aa.md) · *ft*
+- [Auguries from Hungary](1bcb6654-76c2-412d-a468-e1f249ad5dea.md) · *ft*
+- [Lloyd’s of London to end flagship diversity event](e17cf25a-4c75-4139-abe5-44630d7a6615.md) · *ft*
+- [What Warsh should do at the Fed](ff5a3548-fba3-45d9-96b3-3d65f022438d.md) · *ft*
+- [EU prepares for jet fuel sharing as supplies dwindle](494c1181-7bc3-42f3-b1af-c1dff3f62886.md) · *ft*
 - [MFS collapse prompts surge in national insolvency rates](2326b52c-9dc4-43d4-8e1f-f61429ff365b.md) · *markets*
 - [Oil falls as US and Iran declare Strait of Hormuz open to shipping](bb35fb5a-0df2-427c-8da0-5b55a0cdd97e.md) · *equities*
+- [Allies of Olly Robbins defend handling of Mandelson vetting](58c01bc9-12bf-440c-9a91-01c130a6a9c1.md) · *ft*
 - [Strait up](e938fe50-82eb-4ea5-822d-2b5499f573fc.md) · *equities*
 - [Investors look through the turmoil](a3a5296d-23fa-4014-9f8a-9305b1d68406.md) · *equities*
+- [Stockpickers: Concurrent Technologies, Tesco, Churchill China](5c112d20-d322-4f93-9024-94d54413a073.md) · *ft*
+- [The Starmer-shaped hole where a prime minister should be](03a609b7-7a87-4e8a-8970-626a176c35c1.md) · *ft*
+- [Four Iran-linked probes in four weeks: the puzzle facing London’s police](4c3334f4-9e64-4fbd-a9bd-f1836bff20d5.md) · *ft*
 - [Intertek is going to be broken up: the question is by whom](d2bac4c7-e8d6-43af-a623-96d0de600d5f.md) · *lex*
+- [Return of Mandelson scandal leaves Labour MPs in despair](47513301-e385-47e4-8dc0-2a8db6f954f6.md) · *ft*
 - [The risks of Mythos are no myth](f07ffad1-8453-48c9-b801-2fcb0c0daf58.md) · *ft-view*
 - [Months-old start-up Recursive Superintelligence raises $500mn for self-teaching AI](a92bf04b-bbac-400f-9554-5b1c70957ad4.md) · *technology*
 - [Blue Owl co-founders no longer pledging shares for personal loans](a90dce4c-764c-4b72-8411-685479f46eed.md) · *markets*
+- [Inflation expectations are only crumbs of comfort for now](afd27624-caf2-40ee-8075-6aeddaf850d2.md) · *ft*
+- [Letter: Welsh heroine is on display in all her glory](32b3dee0-c42a-478c-9424-2e0ae9490df7.md) · *ft*
+- [Letter: Taking up arms comes with legal ramifications](48bf7baa-b458-46e0-b5f9-dc79ab342279.md) · *ft*
+- [Letter: Pilgrim paths are no longer roads less travelled](61099b9d-af40-4e95-9aab-8515b695fad9.md) · *ft*
+- [Letter: Time to take note of retail cyber hack’s significance](94dc2cfd-36f7-47e7-8a07-39488810788b.md) · *ft*
+- [Letter: Sound of dissent still acts as a clarion call to action](0c221565-669b-4415-b093-2f5589953bcb.md) · *ft*
+- [Letter: Trump should pontificate on a king, not an antipope](00b90b6b-32da-4452-aec5-310be6e9bd21.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-12-11
 
-109 articles · [December 2025](../README.md)
+110 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,236](eff313ca-7873-4608-9b53-78cf36c35945.md) · *ft*
 - [Kenrex theatre review — a small-town murder becomes a blistering one-man show](bd197981-cd19-45dd-9684-4da0dc195872.md) · *ft*
@@ -60,6 +60,7 @@
 - [China leads objections to Donald Trump’s carve-out on global minimum tax](318daa72-8629-45e2-9179-51721e03739d.md) · *ft*
 - [Evensong by Stewart O’Nan — a bittersweet portrait of ageing in America](7eb7fbf7-d000-4b76-ae2d-bd01e3c0bdca.md) · *ft*
 - [Can the nuclear renaissance overcome Nimbys?](27752ef3-27d0-4ea9-a881-193ddf7cd972.md) · *ft*
+- [La Stampa journalists strike in protest at Agnelli family’s sale plans](d3b3a6cf-6ced-453a-856d-4fdd8edfdad8.md) · *ft*
 - [Fackham Hall film review — period drama parody is perfect for panto season](dcf0a7b1-f52c-40c2-84cd-0fa87560b07e.md) · *ft*
 - [EU trims exclusivity window for new drugs](3d0f70a5-426a-4ab1-ad8c-fe180a1c5b92.md) · *ft*
 - [Freedom for Venezuela coming ‘soon’, says opposition leader](d27010f4-9646-43e2-ac52-1471678ae428.md) · *ft*

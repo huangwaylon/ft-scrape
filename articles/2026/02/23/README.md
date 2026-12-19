@@ -1,20 +1,26 @@
 # 2026-02-23
 
-78 articles · [February 2026](../README.md)
+91 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,301](bc951946-b069-4fae-b206-3bb773b34913.md) · *ft*
 - [Conservatives’ focus on voters lost to Reform overdone, analysis suggests](7590bb2c-7647-4379-a549-abdab4be4bfa.md) · *ft*
+- [Share of UK companies with low productivity higher than in 1997](2f396a29-0b54-4da5-bf86-1879708bb44a.md) · *ft*
 - [Letter: Wagner: the only composer on the DMT wavelength](23ecc618-bcd8-44c1-b111-a4cc37ae47ea.md) · *ft*
 - [Letter: Maga’s Delors effect](cf5e614d-c993-4260-9d00-8e06a942efb9.md) · *ft*
 - [Letter: AI’s shortcomings — evident with every email](7b87bc3b-fc7c-4ed3-bfee-2658f626e129.md) · *ft*
+- [Letter: Tories have always shied away from the hard choices](e5e01a2f-f463-46a6-b825-c251daf13db0.md) · *ft*
+- [Letter: Positively Orwellian](cf5360c7-0251-4863-914c-d72c895aec3f.md) · *ft*
 - [Letter: Fiscal responsibility is the Conservatives’ lodestar](c911fe63-2f30-4e66-aa72-3598bc6c4eef.md) · *ft*
 - [Letter: A defence loan can be a deterrent and offer investors a return](a2597575-a52f-4411-9956-51ec5c336100.md) · *ft*
 - [Japan mines Pacific Ocean mud for rare earths to counter China’s chokehold](a811c4dc-bb93-42aa-983a-4c0363073e37.md) · *markets*
 - [School economics class: UK swings to record £30bn budget surplus in January as retail sales surge](745d952f-65aa-4384-b608-94df54729ac4.md) · *ft*
+- [School politics class: UK ban on Palestine Action ruled unlawful](a735fc63-4f6a-49e4-ad5c-ba9230358c79.md) · *ft*
 - [School IB Geography class: India and the true cost of coal | FT Film](d3c40f37-10ba-4de1-9452-0f34ae5fdb9f.md) · *ft*
 - [School IB economics: White House moves to ban institutional investors from buying single-family homes](7f6185a3-35a5-4b1c-a627-60e796b3a33c.md) · *ft*
 - [We call it the Starmer strategy. The buck starts here](84af9298-e201-4f3c-a41b-971d25b1bf1e.md) · *ft*
+- [The fallout of Trump’s tariff setback at the Supreme Court](a06e0eca-c16c-4d81-a84a-81da9188767a.md) · *ft*
 - [Renting can be fun — but can I stomach the uncertainty?](b6abb27d-91b1-45e8-80c5-5c359a55df78.md) · *ft*
+- [MPs and peers call for all UK children to be screened for lead](ee6039ff-de01-4331-a46a-e5c8dda7423c.md) · *ft*
 - [Korean ‘ants’ pile into leveraged funds to profit from stock market boom](19c32691-beba-46cc-9d93-c63b7f68cc1f.md) · *markets*
 - [Lebanon eyes sale of gold reserves to rescue banks and the economy](af424904-c661-4f47-b729-b7adf86f5b38.md) · *markets*
 - [Christine Lagarde receives €140,000 from BIS despite payment ban for ECB staff](b70b22f5-aec2-4613-a5bf-50b05bd2f30e.md) · *ft*
@@ -23,6 +29,7 @@
 - [Behind Trump’s truce with China](12a6a1d0-383f-4b24-8d16-7af763ba56f2.md) · *ft*
 - [Is your face on trend?](9829e0fc-e225-4563-b3de-e1dedb8af560.md) · *ft*
 - [Data centres seek credit ratings to unlock billions in funding for AI push](e0d9d5f2-c09d-426e-af03-193b488b7b1e.md) · *markets*
+- [Europe and America are locked in a struggle over ‘western civilisation’](a03b0476-ac72-4516-9c9f-bd1268186de1.md) · *ft*
 - [Gold enters the storybook stage](fadd45c6-e13e-4cbd-9fd8-e967cf113366.md) · *markets*
 - [Schroders chief vows to keep wealth manager Cazenove after £9.9bn takeover](787bc6b2-cc37-40d6-8ca3-f26709eae60a.md) · *markets*
 - [US banks enjoyed record profits of $300bn in 2025](8fc14314-7300-41f1-acb6-bc525bf2157a.md) · *ft*
@@ -30,7 +37,9 @@
 - [Ways to save liberal democracy — the pick of the latest political books](f6739f0c-bf6a-46e9-94f6-253a4737e768.md) · *ft*
 - [William Hague: Britons in their 60s are the ‘luckiest generation’ in history](7202f1c9-7640-4ff3-b9f5-a23099fc893a.md) · *ft*
 - [F&G sells life reinsurer to create company led by Blackstone veteran](030c6eff-494e-49ea-8560-67f7f3335140.md) · *markets*
+- [Fuel shortage threatens US nuclear resurgence, warns top supplier](717ed9ab-d6c0-4d4f-b2c6-386edfa5e71c.md) · *ft*
 - [Is the sale of Schroders really so bad for the City?](f9e21b0d-fbe5-41c3-96d8-b3e10658bb9c.md) · *markets*
+- [Transcript: The fallout of Trump’s tariff setback at the Supreme Court](045b56bf-2758-424d-94c5-3e4533493433.md) · *ft*
 - [Private equity logjam hits record as firms struggle to sell](2d512944-43de-4902-a51c-084737e994bb.md) · *markets*
 - [Does Europe need more private credit?](b7e18ca9-5dbc-4c0b-b363-092bc91b36bd.md) · *alphaville*
 - [Schroders will keep wealth manager Cazenove](88e63db6-6307-4a65-aa07-3b15e50df0cf.md) · *markets*
@@ -39,6 +48,7 @@
 - [Blue Owl and private credit’s structural problem](5ba631de-e609-4dc4-afd2-09bb71b7dd02.md) · *unhedged*
 - [Stocks slip and gold gains as global trade faces new Trump tariff threat](46199805-8572-4cc2-84c2-8db7f6621769.md) · *markets*
 - [Johnson Matthey slashes price on sale of key unit to Honeywell](ead4ecfa-dcb2-4b24-b3eb-1150e36e3898.md) · *ft*
+- [Labour can no longer rely on the ‘ethnic minority vote’](42b33c54-ade4-4a7c-a294-ed7a14b49b9d.md) · *ft*
 - [Novo Nordisk shares drop 16% after poor trial results for new obesity drug](979a4c4b-47f9-4b9f-894a-8ed7385c0b6a.md) · *ft*
 - [US universities lean on endowments as costs rise and funding cuts bite](5f24cbb5-c76b-4aa3-9c70-0ff54b5d0cc9.md) · *markets*
 - [AI threatens enterprise software companies, says Franklin Templeton CEO](323dd99c-4224-44f2-919e-e72b49d0a74d.md) · *markets*
@@ -46,6 +56,7 @@
 - [Donald Trump’s new cancel culture](8cc957ef-d889-493a-88f9-d383439f69e9.md) · *ft*
 - [Gilead to buy cancer drug developer Arcellx for up to $7.8bn](c588aaef-05ff-40fa-89e4-175d27ccc206.md) · *ft*
 - [How I vibe coded an app that passes the AI productivity test](071b2770-5106-4530-a290-2a5eba06c8b2.md) · *technology*
+- [Trump’s tariffs are not dead yet, with Michael Froman](998f5da1-3476-435f-9cbe-2aae83a356ca.md) · *ft*
 - [Deloitte shake-up of global structure set to trigger UK leadership race](d3e01007-7fd8-4a1a-84ad-26e13ee11ddb.md) · *ft*
 - [The Supreme Court sends tariffs on a turbulent descent](51f74834-6570-4a4d-bfe9-c9c8c4bb174f.md) · *ft*
 - [Trump’s new interest in war will end badly](73eb8491-9726-4599-880e-62d319da5348.md) · *ft*
@@ -70,8 +81,10 @@
 - [Mexico took down drug lord by tracking his girlfriend](82012a4c-2cfa-49f2-b833-11632c78761f.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](622c050d-0bc8-475c-a196-ce2d4b908ec2.md) · *alphaville*
 - [US north-east hit by power outages as winter storm pummels New York](cf44535c-7248-4136-8d6b-f500408b0b19.md) · *ft*
+- [Favorita — Michelle Steinbeck’s ambitious feminist revenge fantasy](97583a89-b81d-4dd1-a6c8-827025b0d500.md) · *ft*
 - [Donald Trump’s own private UN](df5825fa-7428-4406-a52e-6cc0726c90fc.md) · *ft-view*
 - [Moody’s alert cites gap in data centre accounting for Big Tech companies](3ff9a481-8be3-4dd4-9a00-ea809f3485fd.md) · *technology*
+- [US sues Coca-Cola bottler for all-female casino networking event](0d5bca8a-3dc7-4d36-9241-81c1876114a8.md) · *ft*
 - [‘Labour are now irrelevant here’: Greens eye Manchester by-election victory](450a6dba-c0ac-45f6-a876-e09b046e7abb.md) · *ft*
 - [Panama hands canal ports control to Maersk and MSC after ejecting Hong Kong group](a2a97a04-b8bd-4088-8f58-ac17adb9bf85.md) · *ft*
 - [What the leveraged loan market can tell us about the software sell-off](49bcdbd5-6c62-45a7-aca9-7ddb06078d6b.md) · *alphaville*

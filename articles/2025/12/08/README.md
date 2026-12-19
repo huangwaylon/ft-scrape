@@ -1,6 +1,6 @@
 # 2025-12-08
 
-102 articles · [December 2025](../README.md)
+103 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,233](0d40b2b2-e8f3-4fc9-8c12-e7e3e6743638.md) · *ft*
 - [Britain’s grid overhaul means hundreds of energy projects unable to connect this decade](99132eae-4255-499a-81a1-f5fade37562e.md) · *ft*
@@ -46,6 +46,7 @@
 - [FTAV’s further reading](a2c285b5-62c2-4823-80e0-acb3a4edccdd.md) · *alphaville*
 - [Anglo American ditches executive bonus plan linked to $50bn Teck merger](07e796b2-e550-4b8b-be93-7b02cb59a7d3.md) · *ft*
 - [Police review claims that Nigel Farage breached campaign spending limit](d7e46dba-429d-4ff4-a346-de921ffe6c59.md) · *ft*
+- [October wage data helps case for a December Bank of Japan rate rise at the margin](f87be99f-9283-4460-83a9-2b302abab5a6.md) · *ft*
 - [L’Oréal bets on beauty injectables by doubling Galderma stake](2e8dbc00-ced7-43e9-af4a-fefdb68480b2.md) · *ft*
 - [TotalEnergies merger creates largest UK North Sea producer](5f33855f-acc6-4d41-99cd-db889f1d2046.md) · *markets*
 - [Keir Starmer’s Substack is a good move poorly executed](cf756743-1e52-48a0-9841-8d7c5d6c66c1.md) · *ft*

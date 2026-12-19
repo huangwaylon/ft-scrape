@@ -1,40 +1,73 @@
 # 2026-05-08
 
-36 articles · [May 2026](../README.md)
+69 articles · [May 2026](../README.md)
 
 - [Tech boom brings emerging markets and their rich cousins closer together](4c4df3f4-3108-41f4-a6e0-d3aa6be20481.md) · *markets*
+- [Letter: Meta AI or FT headline writers? Take your pick](59b56dd5-c125-49ba-a7a4-af4ba2a16c32.md) · *ft*
+- [Letter: Apple’s debt stance rooted in financial pragmatism](f92f2a50-eae6-4ad5-b71a-945525522883.md) · *ft*
+- [Letter: Why Russia’s presence at Venice Biennale is so vexed](86bd2cb0-6f38-4805-8a42-baa832edbeaf.md) · *ft*
+- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](47ee3042-49b4-4675-ba49-75383aec91fd.md) · *ft*
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](90225b9c-707c-4877-931d-5022d1ed583f.md) · *markets*
+- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](b3b295c5-5988-433e-a6c5-6cdbff908079.md) · *ft*
+- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](bd32d282-3323-4bb0-b5b3-8b9351b97925.md) · *ft*
 - [Multinational back offices choke India’s IT services](7edb491f-ff5b-4e49-9e48-3705df75ff6b.md) · *technology*
 - [Koreans flock to pay with their faces](f48b4605-1aa9-4549-9197-fc1c2a361b90.md) · *markets*
 - [Macquarie’s commodities boss paid more than CEO as profits soar](3785a37f-3409-4b3e-b2fb-6b4200c4375e.md) · *markets*
 - [Billionaire James Packer among backers of Architect’s OnlyFans deal](378da9d5-513c-4bb3-82b9-35484b95beed.md) · *markets*
+- [Trump sons back $1bn vehicle targeting sectors championed by US president](d73183b6-d610-4caa-949d-186cbd59c970.md) · *ft*
 - [Why is Shoji Yamasaki pretending to be a discarded piece of paper?](00e38002-c79a-46c5-a768-ff68ae17ea7d.md) · *technology*
+- [Tulip mania at Longwood Gardens is filled with tips to take home](c1cf8c39-3494-4954-8ce4-5f74ba9a1404.md) · *ft*
 - [Anthropic weighs deal for near $1tn valuation as revenue surges](a40cafcc-0fa4-4e70-9e24-90d826aea56d.md) · *technology*
 - [Big Tech’s $725bn AI spending spree sends free cash flow to a decade low](b3dfaba9-17a2-4fac-90fe-4ab3ca7c9494.md) · *technology*
+- [Across Spain aboard a lavish hotel-on-wheels](453090a6-e529-4aed-9630-3a8765fc6724.md) · *ft*
+- [How Hizbollah fought back](993bcad3-c3f9-4826-b5d2-4ce0078336bf.md) · *ft*
 - [Investors dump Indian assets as energy shock sends rupee sliding](a448dcf4-a4eb-4752-8633-63d497a6a9a2.md) · *markets*
+- [Best new thrillers — five pacy tales of money, mafiosi and betrayal](c78c5c8a-7651-4b57-89ec-073219cec9ea.md) · *ft*
 - [Humans still matter more than AI in finance](c0aec3de-b553-4089-b5d3-074c5b83be57.md) · *gillian-tett*
 - [US businesses urge Trump to intervene over new EU consumer rules](f2728750-9c2c-48fa-92ba-9e67203b964d.md) · *technology*
+- [Can art triumph in a Venice Biennale marked by protests?](6e81211d-5039-4d46-800b-e2445a682da9.md) · *ft*
 - [Big money, hot markets and ‘blissful ignorance’ at Milken](f7d2c1b7-7076-4945-ba36-47e81479d0ed.md) · *markets*
 - [World Cup madness](42b242c6-8b21-49c3-b712-1795a3cd4af6.md) · *alphaville*
 - [FTAV’s further reading](09404fb7-28cb-4013-8e75-66149c8a82fe.md) · *alphaville*
 - [Quarterly reporting: when is less important than what](e767bc68-e762-4ad6-9b74-e6b8b824a820.md) · *unhedged*
 - [Nintendo raises Switch 2 prices as profits disappoint](192d1a62-0309-435e-b1b4-32a0a4b13b12.md) · *technology*
+- [Transcript: GameStop’s wild bid for eBay](0567712a-26c7-43f3-a48c-0f83719aef0d.md) · *ft*
+- [Labour MPs call on Keir Starmer to quit after heavy election defeat](8958faa6-cbde-499b-8016-b89ef857a22b.md) · *ft*
+- [Commerzbank to cut 3,000 jobs as it seeks to fend off UniCredit](4e296e47-b682-4eac-9585-f04cdc693f35.md) · *ft*
+- [Buy local? At The Locavore Variety Store you can’t do anything else](f58a97c5-b583-4f54-8a75-f06eeffc7661.md) · *ft*
+- [Brady Corbet and Mona Fastvold on filmmaking, melodrama and marriage](2f378e55-f93b-41b0-af05-7e5d83abe979.md) · *ft*
 - [Donald Trump says Iran ceasefire holds despite exchange of fire](71a32858-e7b4-45a5-aa63-1ff53ff9aeaf.md) · *markets*
 - [March wage growth in Japan supportive of June rate rise](4cf79258-4289-47fa-b19a-46370b46791c.md) · *markets*
+- [Taiwan defence budget falls short of president’s ambitions to deter China](48e56592-e5b5-4335-8b40-361411f950df.md) · *ft*
 - [We read CZ’s ‘memoir’ to protect anyone else from having to](6cda0c82-9d8c-46e7-b761-3d965d284bde.md) · *alphaville*
 - [Uber-backed electric bike start-up Lime files for $2bn IPO](6622a3fa-5dbf-4790-90c3-618a70f7f11c.md) · *markets*
 - [The energy shock is not all about price](bba96591-1928-4f71-9fa8-a3a92da92bf5.md) · *markets*
+- [‘Savvy the Squirrel’ has missed a trick](0531c10d-9649-4fd0-989e-f4c86286cceb.md) · *ft*
 - [Will AI help the Fed conquer inflation? With Austan Goolsbee](cb8c2f3c-235f-4a04-b4bc-bb18c48e11cf.md) · *technology*
 - [The fusion power race is heating up](a8a41287-441e-435b-a5c7-1a57075906a4.md) · *markets*
+- [Five things we learnt in the UK elections](393fdc2e-53bb-4a52-a6cd-bc3531a2c2eb.md) · *ft*
 - [Local branch of IT firm wins prestigious FT Alphaville Pub Quiz](52c64a57-9f79-4695-9d6e-f05fd9bd921d.md) · *alphaville*
 - [Gilts gain as Keir Starmer clings on after local election losses](3ff804ec-7536-432b-b443-ce8c7b63fa9d.md) · *markets*
 - [UBS boss warns of European decline with ‘over-regulation across the board’](68adb016-2964-4379-92f5-bd43993e9de8.md) · *markets*
+- [US labour market stable in April](2bcaf369-ce39-45f5-9631-35eba1028a49.md) · *ft*
 - [Chris Hohn’s hedge fund slashes $8bn Microsoft stake in warning over AI disruption](ac5d90a9-b010-4529-9616-706420920681.md) · *technology*
+- [UK grapples with fallout from deadly hantavirus outbreak on cruise ship](d687fd27-96fa-4121-9050-bd2a8755b19d.md) · *ft*
+- [Cyril Ramaphosa risks impeachment vote after ruling on burglary probe](d88cb529-0f33-4129-a34b-68ed27caaa25.md) · *ft*
 - [David Einhorn wants ladies in ‘sexy party clothes’ at his hedge fund party](3a19252d-ea24-4027-ae1d-3f2c982340c2.md) · *alphaville*
+- [EU prosecutors probe France’s Jordan Bardella over alleged misuse of funds](aa433301-2a15-4e0d-b79f-c818dba0df93.md) · *ft*
 - [FTAV’s Friday charts quiz](e57f3813-71dd-4778-a1a5-6348d4648a00.md) · *alphaville*
 - [Markets are banking on the ‘Bliss trade’](60f60089-9486-481c-859c-f29b8ccbbd90.md) · *equities*
+- [Election special: snap analysis](2e03d7ff-77d1-47e9-a44a-d0b22bffe307.md) · *ft*
+- [Welcome to the era of five-party politics](4989fcf8-aa2d-46f0-8fb1-0aa76f47be03.md) · *ft*
 - [‘The risk of $5 gasoline can no longer be dismissed’](17ed835f-be7c-4961-afde-14d31baebfcc.md) · *alphaville*
+- [Pentagon publishes dozens of files on alleged UFOs](515802c2-4f80-42ab-a734-32984c3be28a.md) · *ft*
 - [While AI pumps up portfolios, some companies sound the alarm](9fc6274f-8455-4728-bda7-d2ced906bdd6.md) · *equities*
+- [Wales and Scotland turn to independence parties](7a3cad18-8d3a-416c-8adf-efc0d6730768.md) · *ft*
+- [Starmer clings on as Burnham lies in wait after Labour’s dire elections](af82b92b-2f39-4558-ae6e-4575058974d3.md) · *ft*
 - [Directors’ Deals: Pan African chair sells amid the gold bull run](7cf57324-c3bb-4cd8-a0c5-66e5571dffc3.md) · *markets*
 - [How politicians should talk to bond markets](9ea48101-6925-4488-af71-2f04eaf5e424.md) · *markets*
+- [Strait and narrower](28233206-79b5-4bd7-bd86-45631c7d2ca8.md) · *ft*
 - [LNG carriers test Iran blockade in Strait of Hormuz](ee5b1b48-3e10-47ad-bde0-b7a8c384ba0d.md) · *markets*
+- [Greens score some urban goals but undershoot the wider target](6b42a131-aca6-43d3-872b-6cfb54134217.md) · *ft*
+- [Letter: Not everyone lives by the S&P and Topix](0454af82-bf1d-40f3-97de-2c9a0e7bf6b5.md) · *gillian-tett*
+- [Letter: A happy convergence of Shakespeare and spring](3ffcca4e-148b-4256-9bf2-b3e30a443c76.md) · *ft*

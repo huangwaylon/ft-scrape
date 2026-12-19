@@ -1,6 +1,6 @@
 # 2025-12-10
 
-170 articles · [December 2025](../README.md)
+172 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,235](805760fa-5447-4caa-9c10-b42a613db7bd.md) · *ft*
 - [Netflix bids for Warner Bros](960be8a5-0711-4313-a706-2aa39f09300a.md) · *ft*
@@ -85,6 +85,7 @@
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](d52fe535-e532-4c31-8c6f-c5aca855b911.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](db9bcf30-8263-40d8-be7f-797f10228814.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](e86e7be9-dc9b-4881-b6c5-204cf2d16858.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](ef7d89a5-5c28-46b2-9246-e5dcd82c4bdb.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](f71d7bb8-e35a-4dcf-b660-80cd8e76f742.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](fc4d0688-295d-4edb-a45e-981f44b1f5f1.md) · *ft*
 - [EY hit with new investigation by UK accounting watchdog](5fcd37b8-39e9-474a-a223-6611097db84d.md) · *markets*
@@ -120,6 +121,7 @@
 - [Brussels raids Temu in foreign subsidy investigation](657c50e3-e6d2-4f33-a92a-c4d2977c0e2a.md) · *ft*
 - [Have you hit the silver ceiling at work?](2a6e182d-94a2-40ed-a9f1-9ab0dbf6fc4c.md) · *ft*
 - [Leon heads for administration as co-founder plans to cut jobs and outlets](7202090f-da6d-43c7-b164-df79b2111859.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](06570616-ce9d-49c1-9447-e0da88b58015.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](16748a0e-2e7e-4520-98a0-da048a84da7b.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](17a60904-d4ef-4fe1-b9de-c11e2f024647.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](31a3e27b-4e03-4a6d-b49f-27d0918d17af.md) · *ft*

@@ -1,44 +1,98 @@
 # 2026-04-28
 
-40 articles · [April 2026](../README.md)
+94 articles · [April 2026](../README.md)
 
+- [Correction: Vella Ramasawmy](54366370-2bc6-44f4-84eb-3a40b16319f2.md) · *ft*
+- [Rivian CEO’s $403mn pay package dwarfs those of top US car bosses](aabef226-0a42-4cde-9cc1-687e0f4a9d3a.md) · *ft*
+- [Letter: The message of Germany’s new defence posture](89562643-67b2-4cfa-942e-67da8448206a.md) · *ft*
+- [Mexico arrests potential successor to drug kingpin ‘El Mencho’](4fa85f44-e8e5-4d0b-9d6a-f75ad3cdb3fa.md) · *ft*
 - [Reliance’s profit growth dented by global oil upheaval](12fd48db-41e3-4c4c-8490-5f64f6518b62.md) · *markets*
 - [Bank of Japan holds rates and raises inflation forecast on Iran war turmoil](1b9a0a39-d9e8-4815-9edb-1d46adabf6ac.md) · *markets*
 - [Private equity deals where the seller is also the buyer](541dd514-bad3-491f-9309-862a4dc6c633.md) · *markets*
+- [Lubaina Himid’s art is haunted by a vexed question: who gets to belong in Britain?](2a58b8b4-66a9-4928-af6a-e3e1b7f58559.md) · *ft*
+- [What mending a suit taught me about masculinity](e4773230-5211-48d7-96fc-a64d875d8b17.md) · *ft*
 - [The great American data centre divide](ba4e8e02-11e9-437c-b6a9-89778647a6cc.md) · *technology*
 - [After conquering nickel, Indonesia sets its sights on aluminium](cf80e859-ee81-4dd2-8f6c-a408ea13798b.md) · *markets*
+- [Why investors are chasing US biotechs with Chinese characteristics](ad55ee0c-ae32-42df-8e64-a2690454be8d.md) · *ft*
+- [Will voters trust Labour to clean up Croydon?](b9e8fec5-c0d4-4adf-94e3-8b0f65e94983.md) · *ft*
 - [Alarm spreads among road-builders as Iran war bitumen shortage bites](01d880b3-1e89-4b38-9040-66866271fc89.md) · *markets*
 - [Wall Street banks boost Treasury holdings to highest level since 2007](bdbfeee1-6780-4df7-9c42-34b9bc07f233.md) · *markets*
 - [Rivian is bringing software-as-a-service to the road](def2d5b5-e495-423f-ac79-73c12f20c7c6.md) · *lex*
 - [Middle East war boosts ship-tracking app as millions follow maritime traffic](ce709b05-7e96-418a-bcf4-d089f0e57112.md) · *technology*
+- [Mexico City seeks new rent controls in gentrification wave](053378f0-8222-49cc-b4b0-fd0f84ce09c8.md) · *ft*
+- [European airlines seize on jet fuel crisis to lobby against passenger perks](4004f61e-23a1-428a-b43a-7d2ac4af17c4.md) · *ft*
 - [Iran war shows Latin America has left its original sin behind](1cda459a-d7f5-4a79-b0a3-ad7b82a16a7e.md) · *markets*
+- [Italy clashes with Switzerland over medical bills from nightclub fire](bea25688-c647-4d63-bb2e-daac58bda081.md) · *ft*
 - [Milken family office alumni raise $4bn to target private capital upheaval](4bd56a80-948c-4749-a3ce-4cb1ae4ddfc5.md) · *markets*
+- [The real lesson of Reform’s war on the history curriculum](977af7be-f69f-483b-9026-e5b60b24cf0f.md) · *ft*
+- [Bank of England expected to hold rates steady despite inflation risk](af27c888-4128-4b1a-9137-290bb20953b6.md) · *ft*
 - [Abu Dhabi state energy group to invest ‘tens of billions’ in US push](e48d4c9b-36b8-476c-81a8-faccb1a981c0.md) · *markets*
+- [Iran’s hardliners clash over talks with US](53a428c7-5242-4e90-ba87-71730128379a.md) · *ft*
 - [World’s biggest battery maker CATL to raise $5bn](9a824616-7ea6-4cd8-93df-266173efb015.md) · *equities*
+- [Two Spirit Airlines creditor groups back Trump bailout plan](8ac0973c-198c-4359-a06a-68ee3fffb60f.md) · *ft*
+- [EU to bless state aid surge as capitals plough cash into energy handouts](6689c947-fa92-4cef-9866-cf1e48fcbbc3.md) · *ft*
 - [Much ado about the 1974 ‘petrodollar’ deal](a65efb54-306b-49ad-9920-40d59b195623.md) · *alphaville*
 - [Wall Street is getting twitchy on oil prices](016fc404-becc-4f80-a4b5-3257cf01d1d5.md) · *unhedged*
+- [Europe’s pharma industry risks lagging behind US and China, says German drugmaker](e204d356-96cf-4aa3-97ae-328a8c07981a.md) · *ft*
 - [BP warns against windfall taxes as Iran war helps profits hit 3-year high](189a9248-d724-4128-b53a-b7afb33bcac4.md) · *markets*
 - [Oil price climbs above $110 for first time in three weeks](0244cd6d-b0da-435c-9c84-7ff4f37ec9ec.md) · *markets*
 - [FTAV’s further reading](9deb4d3d-33e0-4afc-b89e-765ef8b44161.md) · *alphaville*
+- [Bank of Japan holds rates with hawkish guidance](daa29d4c-3303-47c8-8fa4-d14cca4b2f2a.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](0a8c9e49-8741-415e-b602-e27d0b73814c.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](168c9906-2ecc-4ecd-a9be-ed86ed69ef00.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](1e37ffe8-a68e-40eb-b195-7d9373bdf268.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](3f31b5a9-c08a-43af-86e4-b5afc110225e.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](436984fe-1775-406e-9390-b8920df78fd0.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](4f573f50-e54c-4cde-9d7e-f4ad92b98ca8.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](6b48c75e-207a-449f-89db-b300b369f518.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](6f2482c1-92ee-4059-9f93-1a828bc06f15.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](abaea53d-1909-4119-a701-3bf14c6f2ed0.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](bb164628-9a2c-4e85-ab23-df51516c5c2c.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](de6b4794-f090-41ea-b8f7-ea8a715f0c1c.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](e90f8ed9-1bcf-4f82-a3ac-04b90aec9110.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](eaacde18-e768-4ffe-a108-5cca71030318.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](eb872cb1-620e-41c0-917a-1075998233f8.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](eee3df2e-2a33-44a8-b60b-c08446967561.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](f5c32551-2552-4d90-b820-46eecb1ffbc3.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](fa79daa3-2084-4fac-951c-160e3ebdba23.md) · *ft*
+- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](fe661805-69ec-43d5-b77a-65ae0ded8846.md) · *ft*
 - [Export restrictions on critical materials up fivefold since 2009, says OECD](275bb86a-a656-4584-90a4-60fdfb2afc01.md) · *markets*
 - [‘Half-amused, half-ashamed’: the employees facing phone bans at work](d752aa8a-a489-4d57-96f6-4ae10e7d706c.md) · *technology*
+- [Starmer wins Commons vote to avert probe into Mandelson scandal](e564ba59-1e9f-45fd-8ce4-d7576f31a656.md) · *ft*
 - [Grant Thornton US to buy Australian sister firm as part of global spree](1230721b-5591-40b2-ac6c-f8d75e6e89ed.md) · *markets*
 - [First ‘autocallable’ ETF launched in Europe](07b7dcb1-c672-465b-9228-391d72613803.md) · *equities*
+- [BYD profits drop by more than half as Chinese sales slow](a6e1fb2e-5ad2-494e-ae49-a27acb50ccfe.md) · *ft*
+- [Calder: Dreaming in Equilibrium is an elating playground of floating forms](0b3d9d54-48cd-4c98-bbf7-7aad1c8e15a1.md) · *ft*
+- [A South African artist’s act of mourning was banned from the Venice Biennale — now it’s back](c4720735-5dbb-4716-8f13-b2ce79336320.md) · *ft*
 - [Argentina’s energy economy booms amid Iran shock](01ba12b1-f78d-4b5c-9d40-2e4874065df9.md) · *markets*
+- [Get used to the long Iran war](efa894e5-2431-4238-a920-3075dad1afdb.md) · *ft*
 - [Spotify shares slump as investors fret about impact of price rises](667c9a09-8496-4bc3-97ec-e3502a28bfc9.md) · *technology*
+- [German births fall to lowest since postwar records began in 1946](0fc74904-5dc2-436e-84b6-86be4df855c9.md) · *ft*
 - [Irish bet on gas from kitchen scraps hits policy snag](6d80a086-b16d-4706-a667-332ceca41963.md) · *markets*
+- [Music groups BMG and Concord to merge in $14bn deal](f509766f-5fc1-460a-a056-76c743203fda.md) · *ft*
 - [UAE to leave Opec in blow to oil cartel](8c354f2d-3e66-47f1-aad4-9b4aa30e386d.md) · *markets*
 - [Reddit may need to sell its soul for scale](71d0e503-9d68-4bad-9119-48c43c2c4bc6.md) · *alphaville*
 - [Individual investors keep up climate pressure on UK banks](7519b31b-4efb-40b3-a44b-d705af78095a.md) · *markets*
+- [Downing Street rules out temporary rent freeze](aca68c66-df84-42df-9cfb-a5ce0f02e3a1.md) · *ft*
 - [China poised to restart exporting jet fuel, diesel and gasoline](58ef4bfe-42a9-47f4-b5d3-ca2aba55f054.md) · *markets*
+- [PR executive tried to ‘get rid’ of documents despite legal warning](03e909da-0cb3-4c0f-a835-fe8c7144ce4c.md) · *ft*
+- [Malina review — Ingeborg Bachmann’s bleak and twisty novel gets musical premiere](fff58de6-ab99-4169-ac71-8b54dad393e8.md) · *ft*
 - [CVC weighs €9bn bid for Italian payments group Nexi](7747e0b3-ae46-4614-a457-47ec79f7081c.md) · *markets*
 - [Spirit Airlines’ dismal prospects could soon be everyone’s problem](5260882c-b8a4-4ab7-b03e-fdb894b83500.md) · *lex*
 - [RAC pumps the brakes on £5bn London IPO](ac43d2f6-13e2-4509-b4df-91f130d33ba7.md) · *markets*
+- [Germany to accelerate defence spending well ahead of Nato deadline](ea83015e-d26c-428f-bbbb-00a745a443a5.md) · *ft*
+- [Trump administration launches Disney probe after Jimmy Kimmel’s Melania joke](aaac7dfd-a85d-491b-bf84-6982ec9a81b8.md) · *ft*
 - [Beijing’s blunt message to its tech sector](5e29c2c6-c433-4296-b40c-4bb61cd3242f.md) · *ft-view*
 - [Elon Musk claims Sam Altman ‘stole a charity’ in OpenAI trial testimony](a6a987e0-fd93-49c5-a161-2e217c3817b8.md) · *technology*
 - [US soldier pleads not guilty over prediction trades on Maduro capture](7600501b-284a-4607-bc1e-f8ae69a2d9e9.md) · *markets*
 - [Brown-Forman’s choice: straight-up or with an M&A mixer](eddb214d-fc49-4552-acd2-92a9f4bfaf7b.md) · *lex*
 - [OpenAI expands Amazon deal after Microsoft loosens exclusivity terms](f159dd74-56a5-404b-ae54-ab4bab98b2c3.md) · *technology*
+- [US ambassador to Ukraine to leave over differences with Donald Trump](33d5d8d4-a7db-4647-9751-c21de8ebecb8.md) · *ft*
 - [Bill Ackman hits lowest end of target in second IPO push](4330628f-f990-4dfd-af42-b9d73ff64317.md) · *markets*
 - [Gloom and boom](2d177001-192e-420a-b888-6f0101f1b418.md) · *markets*
+- [Starbucks reports sharp sales rise despite weak US consumer sentiment](e6a2c3ac-342f-4e85-8c86-9432d10a0828.md) · *ft*
+- [UK ministers gain power to force pension funds to invest in British companies](7beea881-a105-4197-bf58-6719917b448f.md) · *ft*
+- [Ex-FBI head James Comey charged with threatening Donald Trump’s life](69fc75c8-39c4-4bc1-925d-fb94847e3a5b.md) · *ft*
+- [Pernod Ricard ends pursuit of Jack Daniel’s maker Brown-Forman](a4c94c42-1f6f-4d45-964f-5a7910e61c79.md) · *ft*
 - [Goldman Sachs stops bankers using Anthropic’s Claude in Hong Kong](aa3a7a19-ab94-4069-aea4-e192ab9abc41.md) · *technology*
+- [Lift maker Kone strikes €29bn deal to buy TK Elevator](9ba7ed83-5cb8-4e9e-aaff-0a69c187a131.md) · *ft*

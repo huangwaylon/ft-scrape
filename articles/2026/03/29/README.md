@@ -1,9 +1,10 @@
 # 2026-03-29
 
-35 articles · [March 2026](../README.md)
+56 articles · [March 2026](../README.md)
 
 - [Sunday Number 138: News Puzzle](d25241f7-4f83-4e25-8049-2df628f2c078.md) · *ft*
 - [Indian conglomerate Vedanta to split in five next month](951cd2b2-b965-42c0-9b19-a6641b95c063.md) · *markets*
+- [Philippines ‘between rock and a hard place’ over surging energy prices](436edf55-9b19-4ac7-9004-94eb13581c51.md) · *ft*
 - [South Korea weighs inheritance tax based on book value, not market prices](b8b01813-bd6b-493f-876b-8a7f1df2291b.md) · *ft*
 - [Police arrest man after car strikes ‘multiple pedestrians’ in Derby](37707b35-dc9b-4711-b8a7-75ef83e2f863.md) · *ft*
 - [Somebody That I Used to Know — the hit that proved too much for its maker](5c808ae2-6ff8-461f-afc3-fde59376dc5b.md) · *ft*
@@ -20,20 +21,40 @@
 - [The hunger for ‘content’ is keeping us culturally stuck](0d963580-eabd-40e2-8805-776893b61cc6.md) · *technology*
 - [Ministers explore triggering break clause in Palantir’s NHS contract](2d2b1af1-edea-4fd0-a081-3811e34bc52e.md) · *technology*
 - [The Pentagon-Anthropic dispute is a test of control](35e58efe-8601-4c33-af91-007659b679cc.md) · *technology*
+- [US High School Economics class: The cost of America’s sports betting habit](c779c718-486e-4174-95f2-33213539f7b0.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](051a26be-8bbb-4f00-9ea2-8fec54cd7512.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](06bd9ca7-af73-4a4e-9d6a-2750e7db0edf.md) · *ft*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](21607fce-182d-45d1-bcf2-d2a78f9339cb.md) · *markets*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](340e385a-6323-4222-982c-44ec54f1dc39.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](3dd66504-7e44-4699-952d-bf7879882207.md) · *ft*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](3fc61b0f-a526-41bb-aac6-b5365cd2e818.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](409dc7e8-f3d4-472f-a324-6210b495a91f.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](4cd154d9-a621-4d65-a7e4-70c798a11ca5.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](4e474148-e505-4b4f-8d1f-17cd0e2430ca.md) · *ft*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](52c53c85-9ed6-49c9-8888-050332665e89.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](6bc4ab7a-0391-4d13-8cba-e87ceee35fe2.md) · *ft*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](7d6f8b37-445c-452e-bb7d-29a60712969c.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](7fd7b94d-253b-4637-bfc8-2402fecbe1d2.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](906bafe9-3245-41cf-978c-8b86833d2fc2.md) · *ft*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](9d63f9c7-5455-49d7-b886-c95862423375.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](b6e8952c-4bc7-44f5-9136-dbbeeee5ad08.md) · *ft*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](cc275b14-f2ce-462c-9240-25253797710f.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](d2e09074-3fc3-416c-ae01-5192652f25dd.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](d6c5fdaa-5796-4e93-99cc-f01ecce6cbd4.md) · *ft*
+- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](ed982384-7c08-44fa-8d9f-ca0961ed77ea.md) · *ft*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](f7087b92-16e7-4f34-8420-0efddcb7b6a2.md) · *ft*
 - [Iran’s aggression will bring Gulf countries closer to the US](d36bee82-d905-4e10-8bcd-7960ce832406.md) · *ft*
 - [Social media has been put on notice](dd7606e1-8350-4d88-8026-7afaaf5a23a5.md) · *ft-view*
 - [The Iran war will cement China’s superpower status](47edd17c-366f-42e4-b0cf-c20e065210d2.md) · *markets*
 - [Thousands of construction places at risk as English college funding pressures mount](cba1f2ab-0be1-4780-ab7f-26d8c297a1bc.md) · *ft*
 - [Eli Lilly signs $2bn deal for AI drug development with Hong Kong biotech](4efaf8cd-d415-46bb-8fb9-367e4eb3a781.md) · *technology*
+- [Iran war exposes split in Donald Trump’s base at conservative activists’ conference](47116831-7607-4c25-a217-6aee332d56e3.md) · *ft*
+- [School IB economics: US oil groups warn they will need guarantees to invest in Venezuela](b2d0f6c1-86a5-40e0-bf66-791d8a76d5a5.md) · *ft*
 - [School geography class: The geopolitics of the global oceans treaty](b16dda9b-fe34-4209-8194-f06f3f2be31a.md) · *ft*
 - [EU offers UK ‘emergency brake’ on numbers for new youth mobility scheme](4eaabc93-31dd-4cfc-b141-975e821253c3.md) · *ft*
+- [Middle East war enters fifth week with no sign of negotiated truce](c9bcd0af-223c-4042-b374-ad96a8af22a3.md) · *ft*
 - [Distressed-debt funds target private credit downturn as ‘greatest opportunity’ since 2008](8c3514be-8c7b-4d13-a59a-dd8a23fb8c40.md) · *markets*
+- [Switzerland’s wine-making president pushes to restrict imports](ad0b4f8f-e253-4737-a7f5-35e845237051.md) · *ft*
 - [Avoid energy protectionism, UK chancellor will tell G7 allies](52541a81-f64d-4eaf-8201-ec2928269aee.md) · *markets*
+- [FirstFT: Trump says US could ‘take’ Iran oil](660349aa-be8a-469b-8a8c-8c8d4eb60c8f.md) · *martin-wolf*
 - [Donald Trump says US could ‘take the oil in Iran’](3bd9fb6c-2985-4d24-b86b-23b7884031f5.md) · *markets*

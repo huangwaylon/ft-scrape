@@ -1,9 +1,12 @@
 # 2026-03-13
 
-65 articles · [March 2026](../README.md)
+122 articles · [March 2026](../README.md)
 
+- [FT Crossword: Number 18,317](72d33745-1027-46fd-b408-46763354731f.md) · *ft*
 - [Why China’s renminbi push matters even if it never rivals the dollar](77f8cc0d-7aef-46a2-8460-67a05760a41c.md) · *markets*
+- [Canada launches tens of billions in Arctic military investment](74511d2a-91e3-4daa-a1c7-2252e19bbe73.md) · *ft*
 - [Letter: Blunt visa crackdown is bad for all UK universities](0bed2963-5fcf-4827-9dd6-5d58e433ed13.md) · *ft*
+- [Letter: Donkeys of war — the Brits helping the Ukrainians](5bfa9db7-a1c7-4356-9707-8dd4856aa3e3.md) · *ft*
 - [Letter: Pensions — from Bismarck to Pennsylvania Railroad](baa05029-bf31-42bc-aa3e-865987112d83.md) · *ft*
 - [Letter: How Jenny’s Side Party kept the Royal Navy shipshape](a2ef5929-7608-45c8-971a-648441ad043f.md) · *ft*
 - [India opens the door to China](484adcbd-0f6e-44e2-a860-02ece8705fb3.md) · *ft*
@@ -13,18 +16,28 @@
 - [Iran war tests Xi Jinping’s plan to build China’s stockpiles](afed783c-b076-4da9-b229-e3bc055bdb87.md) · *markets*
 - [Transcript: Is AI (finally) making us more productive? With John Burn-Murdoch and Sarah O’Connor](82f299e4-1b6b-41e9-ad8b-53a0d836c123.md) · *ft*
 - [Carlyle overhauls European private equity team after poor performance](247da046-afbe-4c3c-9ef3-02073cc61dd2.md) · *markets*
+- [Ms Banks: South Ldn Lover Girl album review — this UK rapper deserves mainstream recognition](ac4d887b-5e3d-4df4-a45f-f6a95d8f484c.md) · *ft*
 - [For staff and managers, viral success isn’t always much fun](8f5bbddf-3c2f-4bef-8cd9-46e365af047a.md) · *technology*
+- [How to save the liberal dream](27c9857c-e5cc-419c-8e60-6d6e7b65e9cb.md) · *ft*
 - [Five-minute bets are the new craze sweeping crypto markets](af1f4bba-f129-499d-96b6-d85d30083df5.md) · *markets*
 - [European businesses warn Brussels over push to end reliance on US tech](95fe93ef-2439-4519-834e-eb1ac7dd0a04.md) · *technology*
+- [A wine-lovers’ weekend amid the vineyards of rural Alentejo](50582f91-cf90-4bc4-8676-d2c12fe8edf6.md) · *ft*
 - [Bitcoin investor offers Nevis residents $100 a month if libertarian city approved](c7339a1b-2a39-4546-9a42-66cec35a5897.md) · *markets*
+- [HS2 rail executives in last-ditch talks to renegotiate contracts](033046b2-ea4b-491e-bb2a-5a512206dc94.md) · *ft*
 - [Gulf states lose $15bn in energy revenues since start of war](041bd1f6-f27b-41fd-a051-9ff337985cae.md) · *markets*
+- [The irrepressible Nigel Farage](3aca829d-d523-484b-a5b8-744642ec5f70.md) · *ft*
+- [Who should win the Oscars this weekend? Vote now!](3b1e8251-36af-4ad2-87c7-2edca6858ebc.md) · *ft*
 - [Should investors worry about a 2008-style shock?](d8d1397e-143f-4c28-b872-1efebfa86cef.md) · *gillian-tett*
 - [David Hockney’s thrilling hymn to the seasons](1adc4f31-d7d5-48b6-80f7-2e88c2684889.md) · *ft*
+- [‘The law changed around me’: top Sudanese students blocked from UK universities by visa ban](4493a07e-25c7-4423-9f83-da95a1304bcc.md) · *ft*
 - [EU must stick together against Trump’s hostile tactics, says top diplomat](1b9cf85e-e1ae-4892-a255-9ca042af4f37.md) · *ft*
 - [Oil price shocks create many losers, but some winners too](bffd00bb-ff47-4f88-bcee-c7668435f6a6.md) · *markets*
+- [Rachel Reeves to make new push for greater single-market access](111fbe8d-db64-4433-b3dd-fc8b95d0022d.md) · *ft*
 - [How spreadbetter IG went from fringe to FTSE 100](7b063bd5-3bb2-423c-b8da-2982d95ea544.md) · *lex*
 - [Stranded travellers charter private jets to return to Europe](e93618d4-bd2f-4b1f-a670-145b3c25015c.md) · *ft*
 - [FTAV’s further reading](bf1f3f3e-af94-4292-95d6-0993bfea81fb.md) · *alphaville*
+- [Transcript: US-Iran war boosts Russian oil revenues](a510fba9-e2c9-400b-88e7-e9482d3a04fc.md) · *ft*
+- [The Iranian school bombing and the information war](c0d36dc5-9668-4607-bccb-3c423e6d3865.md) · *ft*
 - [The illicit Iranian oil hiding in plain sight](7f8e97fa-12e6-41e1-9ada-cc292961a4c8.md) · *markets*
 - [Adjusted EBITDA and the masking of leverage](ec56ed92-15b8-4a6b-b88b-182836ad9d2b.md) · *alphaville*
 - [EU chief diplomat warns of ‘chaos’ and open-ended Middle East war](184a6b3b-3efe-4d0d-82a0-1625176e433a.md) · *ft*
@@ -32,38 +45,82 @@
 - [Gulf oil shock deepens crisis for Asia’s petrochemicals industry](cb21c436-3bcc-4211-8f92-8041e5a1c698.md) · *markets*
 - [UK economy unexpectedly failed to grow in January](69cd2900-3dbc-4b69-8a1e-0f479f2cfd90.md) · *ft*
 - [FTAV’s Friday charts quiz](1528f565-55d5-41ec-abdd-1c3ebbc66bdd.md) · *alphaville*
+- [Poland’s Eurosceptic president vetoes EU funding for defence](da80dd64-f475-409e-b9ea-1ad979e1a40d.md) · *ft*
 - [Hong Kong plans to ‘name and shame’ lawyers and auditors for sloppy IPO work](ba5aa21f-19ec-446b-be25-c291e7c20a1c.md) · *markets*
+- [The visions of Giangiacomo Rossetti](116944d9-28e5-4b7e-ad2f-d578544e3e18.md) · *ft*
 - [High student fees plus poor funding model will satisfy nobody](a067667f-a5a3-4112-86cf-bf5cbf1523bd.md) · *ft*
+- [Style secrets of a French criminal defence lawyer](4453f926-698f-4a55-8e24-af98e675a0d3.md) · *ft*
 - [Is Jonah Freud’s Reference Point the sexiest library in the world?](2da58c6d-df8b-4979-80a9-0b150b0cc111.md) · *ft*
 - [Top Delivery Hero investor threatens to seek leadership change](e907b84c-8b49-4e00-82ce-48f14242b61a.md) · *technology*
 - [Binary Puzzle Number 100](b24e5e09-6aa8-4a84-a035-63d03a707ea0.md) · *ft*
 - [Should I go to the reunion?](6d529aa9-1c60-47a7-96cc-cc4162305f4e.md) · *ft*
+- [The best memento of 2026 is a restaurant matchbox](27989b65-f349-4499-b19f-242e6268aa52.md) · *ft*
+- [Tanzania tycoon plans to ‘shake up’ top African media conglomerate](76803b2c-e520-4669-9c10-75d8f7df1e26.md) · *ft*
 - [Are markets heading for a shock? You asked, Katie Martin answered](4cede290-e742-44d7-ac4d-9f3eb24d5d90.md) · *markets*
 - [Cancelling the UK national debt, £1.7mn at a time](da00909d-cec6-4c82-b2b6-ef18fffbc4c3.md) · *alphaville*
+- [FT Weekend Quiz solutions](d5243cb6-6f5c-4459-bad8-576a185b9b92.md) · *ft*
+- [FT Weekend Quiz: Laetisaria fuciformis, androgenetic alopecia and Monopoly](6dfdc74c-0aa3-4d8b-82e8-1b73cc554ebc.md) · *ft*
+- [Is Paris ready for the super-rich?](43a8b5d7-c0df-4904-a2ce-361f46a3d1ce.md) · *ft*
 - [King Charles’s green Davos in a Tudor palace](6241e8cb-f5e1-4d08-b722-7d75b3991f6f.md) · *markets*
+- [Gentleman Jack review — Northern Ballet’s lesbian love story has a real sexual charge](6f78d817-54fe-49b3-b791-a7ea0eec6c62.md) · *ft*
+- [Editor Margaret Busby: ‘You choose your battles’](f7bc8bff-7c56-4075-bdbf-94b56613ddbc.md) · *ft*
+- [China’s BYD takes on Porsche and BMW with 5-minute ‘flash charging’](9858bdd3-5bd0-419d-8037-eaef6d26aa7b.md) · *ft*
+- [UK and Ireland pledge joint exercises to protect cables from Russian spy ships](60e5b686-df74-4c45-a5f3-946e3d2850be.md) · *ft*
 - [France and Italy open talks with Iran in hope of securing safe Hormuz passage](96b8e0a4-9ecb-4e07-a96d-7debcfe3bfa6.md) · *markets*
 - [How Iran’s fightback surprised the US](0c085046-6cfa-4832-a764-d79f41225b1f.md) · *technology*
+- [Bored of peace](a1316ccd-bbc7-49bd-9d96-d9d794ed6446.md) · *ft*
+- [US economy ended 2025 on weaker footing than previously thought](bc78b0c8-d9d5-44ea-b772-06f85d57bad3.md) · *ft*
+- [Mandelson mess and Middle East U-turns](e7f6e883-663c-4fcb-949f-1629a8b4cd5d.md) · *ft*
+- [Cuba in talks with US on energy blockade](9ca1d9bc-2f66-4f06-b744-db35ccc9436c.md) · *ft*
 - [The dangers of doing business while Deutsche](4e1a3172-6dcb-4317-9b7e-5277bb2ccb52.md) · *alphaville*
 - [Hot January PCE inflation will keep Fed on hold](fb494ce4-a5fa-4ad1-be64-a0e841704a67.md) · *ft*
 - [Private credit has half the ingredients of a financial crisis](080d60c0-b1a0-4f45-8ade-05ccfc260ff6.md) · *lex*
+- [Photo shows Mandelson and former prince Andrew together with Epstein](2aab61ff-12ab-444a-817a-002bc6e879ab.md) · *ft*
+- [Iran’s leaders hold nationwide rallies in show of strength](07baf62d-8e62-47ac-80bd-a7cc42abc8c9.md) · *ft*
 - [Oaktree plans to buy South Carolina insurer after 777 Partners collapse](9a1265f0-ef25-4eed-b522-0a3814bd670e.md) · *markets*
 - [Iran and the rising perils of AI in warfare](5d294db8-6917-4085-ba8a-3afbc439b999.md) · *ft-view*
+- [How Labour should deal with the backbench rebel alliance](cb41c499-82ef-4081-b7d5-a3f8e8b9e9da.md) · *ft*
 - [Elon Musk pushes out more xAI founders as AI coding effort falters](e5fbc6c2-d5a6-4b97-a105-6a96ea849de5.md) · *technology*
 - [Companies House suspends online filing after glitch put personal data at risk](afddb9c3-bf48-4d49-91a2-61ae8acc44b8.md) · *technology*
 - [An Iran shock will further damage fragile inflation psychology](b9fd1d20-b82e-4114-828c-2284f6095117.md) · *ft*
 - [Greenland’s foreign minister resigns amid tensions with US](473cd529-bf81-4a08-b31c-b064f4f0fc73.md) · *ft*
+- [UK petrol trade body in dispute with ministers over ‘inflammatory’ comments](e51bdfaa-60ba-4374-8863-e104e2196cd0.md) · *ft*
+- [US job openings show little sign of imminent labour market collapse](4363e5b0-90f2-44a5-9518-2381e6b514a2.md) · *ft*
 - [Show me a leader who doesn’t love a crisis](8b1be6ef-81bc-448e-a4a4-515aa5f5d262.md) · *ft*
 - [More young people to be offered state-funded jobs in push to solve ‘Neet’ problem](5ca5b77c-0d2e-4d47-ab4b-3a1c76b7302f.md) · *ft*
+- [Directors’ Deals: Unite chair buys in as the student body trails off](a9f77499-c1e8-4634-a86d-4721787c5c14.md) · *ft*
 - [Wall Street warns Iran war will trigger prolonged energy crisis](e5d1f192-c9f1-448f-9aa4-528d6e867cd2.md) · *markets*
 - [The oil price war](e21a55b0-1678-4611-94ff-d9b6d429ed4c.md) · *markets*
+- [The economic fallout of the Iran war](34533f70-0bdf-4151-9269-3748f0dcf29e.md) · *ft*
 - [Odey told receptionist he was in ‘deep trouble’ after she alleged he tried to kiss her](07b11a04-9bad-4829-b82c-5cb7b5a10072.md) · *markets*
 - [F1 set to scrap races in Bahrain and Saudi Arabia amid Iran war](a8815139-b6ef-48ea-8ce3-52e00a7b0b47.md) · *ft*
+- [US judge throws out justice department subpoenas to Federal Reserve, citing ‘thin’ evidence](e4da6f70-6f68-4d95-aa7b-fef90ab90d82.md) · *ft*
+- [Transcript: Mandelson mess and Middle East U-turns](2da8f1f9-6192-4b61-a9d9-d83f4b667368.md) · *ft*
 - [Nvidia prepares AI ‘inference’ chip launch to counter rising challengers](849fab2d-0d04-411d-8fbb-7fe3b515f5bf.md) · *technology*
 - [Elon Musk’s $134bn claim against OpenAI rests on ‘numbers out of the air’, judge says](cef962a0-f6f2-4f05-ba66-5795aa05104d.md) · *technology*
 - [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](0b384a80-d594-4b1e-a35d-54ae4a83c433.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](0c659139-e683-46d5-89bc-ffee90d32e0e.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](1241eab1-1979-466f-bebb-405456f188df.md) · *ft*
 - [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](124c6e88-8979-406d-8c07-6d7a6fd1080b.md) · *ft*
 - [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](1b5c4303-a217-474d-8274-889ba6618396.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](209c1f63-4a23-4114-a52e-eb293e62107e.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](2715ee36-f656-4fdf-8a29-540891d8dc58.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](297da1e5-d1e5-49b0-8588-88d102c45215.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](2b087476-d3d2-41f1-9de7-54bde0acd77d.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](2f1d6a8d-9bc7-4e07-89ef-da21091863c8.md) · *ft*
 - [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](2fe21856-f892-4005-aef1-2f0201df90f5.md) · *ft*
 - [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](34ca5c7d-7644-4d97-b117-f3cf9eeb10dc.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](53c018fa-a3db-4016-a1c4-94b03fd51d16.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](56b1c268-50de-4616-be11-af8a9c1bd006.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](63f9a9ed-6aba-444b-aeef-ff5bc5503541.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](6a554750-bdf1-4004-be9c-45c5b243d364.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](7d37e81b-79e5-4075-95c4-693feb8abd57.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](7e33ab01-d76c-4848-ac5d-5be269f8f611.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](9dbdc1cd-a4a6-46e0-b9a9-64734b1502aa.md) · *ft*
 - [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](a47a423f-33f6-4766-a723-262e452810a9.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](aea2325d-775c-4dde-b4ac-f3ab2ee11b39.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](c8893b9f-4529-43b5-97ce-7e7393f289d3.md) · *ft*
 - [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](d1b23f3e-a976-4ff1-a653-4155e7a8695e.md) · *markets*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](e25a98c0-74d6-4c85-88ff-25b8bdad07f4.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](f06362cd-870b-4ebf-a921-d9a181ee0652.md) · *ft*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](f32443ca-238a-40ac-b462-411bc1d9ac14.md) · *ft*

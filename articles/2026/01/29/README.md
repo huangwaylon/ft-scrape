@@ -1,6 +1,6 @@
 # 2026-01-29
 
-105 articles · [January 2026](../README.md)
+122 articles · [January 2026](../README.md)
 
 - [UK vehicle output hits lowest levels since 1950s as companies weigh defence shift](584c178c-8092-4bac-ac0b-49d94925d277.md) · *ft*
 - [How Singapore Inc became a safe place for investors](70095c6a-2d1f-4625-b9af-b0ce57996bbe.md) · *ft*
@@ -14,13 +14,18 @@
 - [Keir Starmer tells Xi Jinping that UK wants more ‘sophisticated’ relationship with China](db6ce84e-c597-4fbe-baed-419b03200831.md) · *ft*
 - [Indonesian stocks tumble as Goldman warning adds to MSCI concerns](ae6fd19e-df76-4855-8a1c-2e1099a91851.md) · *equities*
 - [OpenAI in talks to raise $40bn in investments from Nvidia, Amazon and Microsoft](17046de4-80e4-451d-b1ba-176d89d5cdbe.md) · *technology*
+- [Sony and Singapore’s sovereign fund to partner up in music venture](49b128f5-391d-45de-b5dc-86e7759e813a.md) · *ft*
 - [Bill Gates: AI, aid cuts and the fear of speaking out](0ef99a14-2b8d-45ec-86a2-d5fc8c822c10.md) · *technology*
+- [Investors love heavy metal](3a963ba4-077a-4c78-a274-3f5e3ee35f89.md) · *markets*
+- [The Bethlehem Project: America's affordability squeeze](931b13aa-6d6e-415f-8816-bdf6c1bdd475.md) · *ft*
 - [‘Frontline journalism and filmmaking as we know it is dead’ — documenting the war in Ukraine](96e97a37-ffd8-4ad7-84ad-f55ea3e93206.md) · *ft*
 - [Pay for mid-tier accounting partners soars to record level against Big Four](b269cc40-1e7c-4d12-b2c8-d78f8c975f0b.md) · *ft*
 - [Hedge funds pile into EU carbon permits ahead of supply squeeze](df3a098e-7c59-452d-a9dc-9543ea2dc317.md) · *ft*
+- [Postcard from Italy: a ‘palazzo of pop art’ opens in medieval Mantua](dfb4577d-809c-407f-a6a2-798023efb7b6.md) · *ft*
 - [‘I wouldn’t dare take these drugs’: how China supplies untested peptides to the west](b15407bd-7b86-45c3-9780-0c92117ccbfb.md) · *ft*
 - [Fatboy Slim: ‘Records are a window to the soul’](0080e899-2193-4a77-bbd1-4b924f96a57f.md) · *ft*
 - [The world’s greatest reading rooms: London’s British Library decoded](6c05e986-ea79-408d-8b67-81d9663eaf8c.md) · *ft*
+- [George Sand was as maverick in the garden as she was in her novels](d3eae531-d562-451f-aac9-e718d3b4d36c.md) · *ft*
 - [How shopping chatbots might transform retail](9de227a5-2bc1-4730-88b1-dbbb5b559ee8.md) · *technology*
 - [Russian oil income drops sharply as sanctions bite](ebf1c6d1-bb83-4eed-9aa9-4761294c451d.md) · *markets*
 - [Recall of baby food challenges a sector where safety comes at a premium](50d238bc-7960-4a42-a51e-d3ec40679784.md) · *lex*
@@ -29,6 +34,7 @@
 - [Immigration crackdown hits tequila sales as Hispanic consumers in US stay at home](52883e04-c810-433e-989f-282afc62dd0b.md) · *ft*
 - [Trump’s armada: the US military force assembled against Iran](c1218f3a-0e56-43d3-bd8e-c5ab911394db.md) · *technology*
 - [Companies urged to bypass ‘fit note’ system with health plans for sick staff](dfab7b37-b104-4b21-ba8c-4fd9f8fde1e9.md) · *ft*
+- [Zach Bryan and the American curse of the supersized album](ed7652c0-d2ce-43ed-b8b5-3a724c5dc77f.md) · *ft*
 - [Prada cuts ties with over 200 suppliers after labour abuse audit](8fa53e73-68c7-4c90-ad6b-167fc046f228.md) · *ft*
 - [Europe and the UK would lose more than the US in a trade war, research finds](c8e9d41f-62d1-4f2e-8ba5-0b2b7faadbec.md) · *ft*
 - [Cuba has ‘15 to 20 days’ of oil left as Donald Trump turns the screws](f15ac8c6-c76b-40a1-bb41-95abbed7d8aa.md) · *markets*
@@ -38,6 +44,7 @@
 - [The abandonment of Labour’s moral crusade](1683e024-1513-43b4-886f-3c110ea7ab4f.md) · *ft*
 - [Transcript: Bill Gates — AI, aid cuts and the fear of speaking out](fed5fa4c-aed7-4b9d-a1a7-f8703bdb5fdd.md) · *ft*
 - [Who’s the real cockroach: bankers, lawyers or private equity?](0c5c48e0-9581-4edb-81b5-0f8226471138.md) · *markets*
+- [Transcript: Investors love heavy metal](264d6c80-c93a-4924-ada9-19059e1f0d19.md) · *ft*
 - [India and the true cost of coal | FT Film](269e980c-4bca-4243-bf13-145cec8a9255.md) · *ft*
 - [Japan’s market moment helps Nomura turnaround](36e9a272-d402-477b-800a-0735a5ec6426.md) · *ft*
 - [Central banks rein in gold purchases as investment demand soars](dfa4a98f-680a-41a3-bd79-8b69e807599b.md) · *markets*
@@ -52,7 +59,9 @@
 - [Lloyds profits surge as push to boost smaller business lines pays off](bcbaacb6-df84-4a6d-9cae-19906b0deff2.md) · *ft*
 - [EasyJet chief blasts EU’s ‘lunatic’ cabin bag proposals](87e283de-2e19-42c3-a775-7f79591702eb.md) · *ft*
 - [Bridgerton series 4 review — yet more forbidden love, finery and heavy breathing](73410109-d345-489a-b33d-2aa47b798962.md) · *ft*
+- [St James’s Place booked £22bn in new business as investors braced for Budget](4bb55def-51d5-4238-b25d-ac42e68cc2f7.md) · *ft*
 - [Ocado suffers blow as Canadian partner shuts distribution centre](115e3aab-4033-4fcf-992c-f3ca06e00a0d.md) · *ft*
+- [3i shares surge as private equity group hails improvement at discount retailer Action](f7ccce55-b04f-4234-b135-8d589130d9ab.md) · *ft*
 - [Gold and silver fall from record highs in metals market whiplash](28f59fc3-1af1-45c5-b973-483916456105.md) · *markets*
 - [Why the Tories should move back to the centre](9928f2c4-38d7-4d5e-a38b-ca292e2d79ba.md) · *ft*
 - [Video: Why is gold hitting record highs?](5f6db900-dff1-47e3-867c-94f05bb88f28.md) · *markets*
@@ -63,22 +72,29 @@
 - [The ‘Little West’ takes on the new world order](fcb5e616-a0dd-4df7-8643-4c7cbc7cbb95.md) · *ft*
 - [Make mine a Wallbanger: the return of the OJ cocktail](c36e957f-90d5-4a1c-ae95-d63fe8d561c0.md) · *ft*
 - [The left-behind economy and what to do about it](91def526-e08f-4f00-8335-7c16a6873910.md) · *ft*
+- [Police arrest fifth man over fires at properties linked to Keir Starmer](13a64bc7-471b-4d19-a1a0-a6f1bac2107a.md) · *ft*
 - [Fed will be on hold until mid-year](f514bc32-ceff-4351-a248-788bf75219b6.md) · *ft*
 - [SAP suffers biggest fall in five years amid concerns over cloud business](9a8eddbb-9307-43cb-886c-9c94be46e890.md) · *equities*
 - [Big tech’s $680bn buy-now-book-later problem](0dbfe94f-2136-432c-b075-4587092dee58.md) · *alphaville*
 - [Tesla lurches into the Musk robotics era](6a6cfa00-6f51-4abc-bd68-1738580bd2c5.md) · *technology*
+- [The prisoner of Downing Street](f2e9a815-dc8d-4e3e-ada5-36bce90d2548.md) · *ft*
 - [Christo and Jeanne-Claude dreamt up the world’s largest sculpture — will it ever be made?](a0c57671-7ab0-4552-8b1a-bd3bf4d43901.md) · *ft*
 - [GE Vernova thinks data centres could lower utility bills — eventually](e0f0fd28-2a8c-4003-8619-532515fcfefb.md) · *technology*
 - [Sundance Film Festival 2026 — a heady mix of sex comedy, art-world satire and American communists](1ded2ddc-d159-4be7-b959-50be402d8095.md) · *ft*
 - [Crisis and fashion collide at Paris couture](fc3ca939-8ff9-4ec5-9163-1210ee2e80ab.md) · *ft*
+- [Blackstone lines up ‘one of largest IPO pipelines in history’](e5c73976-46af-49e6-987d-ee34b11d0e4a.md) · *markets*
 - [It’s time we had a proper debate about funding university education](6143b57d-67e5-4f40-9ed4-0a7496b1c2b6.md) · *ft*
 - [The AI Shift: Could AI make — rather than take — jobs?](d8e0d8ad-8a7c-4960-9847-085569fe87b6.md) · *technology*
 - [Backlight by Pirkko Saisio — a Finnish masterpiece of autofiction](fb0cd3af-d0f2-4d0f-a5c8-a631a1609ddb.md) · *ft*
+- [China rolls out the red carpet for Keir Starmer](0ac69fd8-e2ab-4a94-8c64-05ed3c621ab1.md) · *ft*
+- [US plans ICE drawdown in Minnesota after outcry over immigration raids](9b88c0bf-b86d-44ec-ac9a-e3a80af7f6ee.md) · *ft*
 - [Jay Powell urges Federal Reserve successor to ‘stay out of elected politics’](3a9a2bb1-3002-4cec-8148-de4c9f7174f8.md) · *martin-wolf*
 - [Is the UK on the cusp of a productivity revival?](e4cf44c8-3c3d-4286-ab69-b603618aeac8.md) · *ft*
+- [How elite college finance clubs pave the way to Wall Street](4d1b3603-9d94-46d0-b70c-1dc28e5f7cc1.md) · *ft*
 - [Homicides in England and Wales at lowest level for nearly 50 years](a7cb5e02-ed29-4c7c-b6d1-b0129d294e6c.md) · *ft*
 - [EU says ‘forever chemicals’ ban could save €110bn by 2050](daf30db2-d1d0-42eb-8da8-3e50f6979f9b.md) · *ft*
 - [Don’t bet on dollar dethronement](a3262db1-73b7-4be6-9d02-d67dee0e9830.md) · *markets*
+- [US to pay monthly Venezuela ‘budget’ from oil proceeds via Qatar fund](6f657b18-9780-46ac-9d75-d13529155448.md) · *markets*
 - [Want to solve deepfakes? Ask citizens what to do](76de7546-171a-4106-a17a-8782dac60b55.md) · *technology*
 - [Why US stocks don’t care a jot about Greenland, trade wars or global aggro](7e750810-ec88-4eee-8352-faf59f1fc1b3.md) · *alphaville*
 - [Companies reap $22bn from Trump’s immigration crackdown](c74170d3-237d-459c-8642-bfd71530897d.md) · *technology*
@@ -87,6 +103,7 @@
 - [Ex-Casino chief Jean-Charles Naouri found guilty of corruption](67789794-8fca-4040-8eac-f097b896dcab.md) · *ft*
 - [First Brands founder and brother indicted on US fraud charges](90e0fb6a-8c0e-46fe-8c91-cf658c80c771.md) · *markets*
 - [In rural sonic horror Rabbit Trap, no one can hear you scream — film review](bfa91a21-b8bb-48da-aa41-6257b301882f.md) · *ft*
+- [Is This Thing On? film review — Will Arnett turns to stand-up comedy in charming crowd-pleaser](53670c38-d9fa-4ea2-be45-47d0ff93795d.md) · *ft*
 - [Nouvelle Vague film review — Richard Linklater pays tribute to cinematic mischief maker Jean-Luc Godard](4a92c5a4-2073-44fd-b460-5687b5aa72ac.md) · *ft*
 - [Shelter film review — what if Jason Bourne had an English accent and less hair?](25ec32b8-74d3-4bdb-b4e3-17a104920da6.md) · *ft*
 - [Labour’s gamble to turn AI threat into opportunity](6ee1fb1e-168f-49e5-b006-2119197489ea.md) · *technology*

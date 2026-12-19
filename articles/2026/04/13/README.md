@@ -1,37 +1,89 @@
 # 2026-04-13
 
-33 articles · [April 2026](../README.md)
+85 articles · [April 2026](../README.md)
 
+- [Correction: Stefano Pessina and Ornella Barra](c3545c19-279f-453e-bb08-7eafe0472dc9.md) · *ft*
+- [Letter: Jaw-dropping cuts in physics departments](2cee80f5-ea8c-434d-adaf-bbf78306bed9.md) · *ft*
+- [Letter: Europe ignored lessons of the 2022 energy squeeze](25724458-2497-43a7-8be6-b53ec7312d66.md) · *ft*
+- [Letter: Insolvency lawyers — they can always afford the rosé](70f7f1ea-2b8b-4582-a861-9ff33fbee95e.md) · *ft*
+- [Letter: Last word to Scott-Heron’s poem ‘Whitey on the Moon’](946f81e6-7d61-4a1e-8f63-91949e7d3d09.md) · *ft*
+- [Letter: Why UK defence investment recalls that IBM adage](ea610786-c183-4282-b002-56d69ee7381c.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](1765664d-77ca-49fc-8ddf-5db625906e33.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](1fd3fccb-2e2f-4df2-9585-1a505c1f72bd.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](33cd153b-a88c-4e03-ae4c-3a5af16fc238.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](33d11e15-9328-4228-8ea4-4a61381de907.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](3b0e6954-c385-4dcf-ab7b-6df4322d50a9.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](3db01531-1afa-47b1-b958-dd0ad89e593f.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](4fefa60a-5bda-422e-baba-3d84a0867d5d.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](5bdb3f5b-1892-4e3d-9128-e0b08b7db8eb.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](6d41e245-2179-4248-9b92-86ab71161be8.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](79edf873-454c-4acd-981a-6e1a18f0240d.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7f42e120-a697-4c3d-b099-0293cfc1d32d.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7f833c6f-f3af-489b-be31-f10fdc273721.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](80c06935-f459-4e3c-a708-54d58f242838.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](8e89c33d-f137-4ce8-9592-d630b35900e4.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](8fafcb99-33f4-46ed-ba7e-b3e5fda8215b.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](9490476f-50e5-4a86-8d69-d8ba9b9d2a79.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](a2d84831-436a-46ae-8bcd-de905c0de6ae.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](b60442b8-fe88-4760-b74f-0f9913dfba95.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](bed52790-6f16-4c78-a59a-df00a6aca57c.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](c1464dbe-5ce8-4711-aac4-6ee5d6949301.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](df8d7524-4e8e-4ea2-9496-e637d624e50f.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](eaac8b3c-f296-433f-94f7-f25563aca958.md) · *ft*
 - [Breaking cover: the future of the business book](4651ae29-51b2-416c-89bd-3427617b131a.md) · *technology*
 - [The less technically literate might be a touch concerned that your AI escaped](75efd2ab-9576-42e7-a3f8-2fea6ba5958b.md) · *technology*
 - [Meta builds AI version of Mark Zuckerberg to interact with staff](02107c23-6c7a-4c19-b8e2-b45f4bb9ce5f.md) · *technology*
+- [Carmakers’ new weapon to tackle EV range anxiety](d9949c01-fdf1-43ce-b3e8-7c382d3870f6.md) · *ft*
+- [Sotheby’s offers to pay sellers interest as art market struggles](b240451c-ab9a-4115-b8f3-106e70d90f84.md) · *ft*
 - [UK state-backed fund Nest invests £450mn in US private credit](bfe772e3-1a6f-426c-af9a-53432e5d5d85.md) · *markets*
 - [Bets against US stocks will have ‘wind at their backs’, says Carson Block](83b4d584-686b-4228-a59e-79f15c7510b7.md) · *equities*
+- [Luxury retailer Mytheresa has sights on Middle East growth despite conflict](57c5d3b8-cc31-48fd-9a7d-838040b5b7bc.md) · *ft*
+- [Boss of state-controlled Poste Italiane defends €10.8bn bid for Telecom Italia](db784cec-bd80-46da-8333-281a1c7dedf3.md) · *ft*
 - [Who lost the UK bond market?](4b258818-4935-4507-b554-bccc5fd05b66.md) · *markets*
 - [We are stuck in a currency doom loop](5cf684f1-d198-40aa-8d4c-2e2bbb5873f0.md) · *markets*
+- [UK government urges companies to work with it on protecting undersea cables](6a6815c5-b74e-4bc8-8c01-952c01319d69.md) · *ft*
+- [Five UK water companies spent more than £32mn on appeal to raise bills](0094ee82-c50a-4c76-a29c-3e529e4c9b0c.md) · *ft*
+- [How the Federal Reserve could shrink its balance sheet](44fb0bdf-aa95-4cf1-9e1f-98b6d2a549a9.md) · *ft*
 - [The risks of Donald Trump’s Strait of Hormuz blockade plan](54003e09-03dd-4a45-90d3-98354f8aadfb.md) · *markets*
 - [Bill Ackman plays to the market](1bc0c71c-6e1d-418d-8cde-bc8412419c40.md) · *equities*
 - [Private credit has calmed the credit cycle](616b55d5-219b-49bf-906b-3d8e479f8d13.md) · *alphaville*
 - [Oil prices are a growth problem](0552f788-a0f6-4bf1-b12a-493d389ee664.md) · *unhedged*
 - [FTAV’s further reading](38c697a2-9c2c-425a-a195-f9ef158caffd.md) · *alphaville*
 - [New EU competition official to hold line on Big Tech despite Trump pressure](5781c054-9190-4ed0-8f91-3af94a6c313e.md) · *technology*
+- [Hungarian elections offer lessons for UK’s Labour](ae028dca-3976-426f-b4f2-6a8f11d0db0d.md) · *ft*
+- [Keir Starmer defends fast-tracking EU rules into UK law](71e9ce36-0255-4a7b-a1f1-7d8c9cb69748.md) · *ft*
+- [EU ties €35bn fund release to Hungary’s break with Orbán era](7c8b5371-313f-4db6-aec8-0d19c5535f8c.md) · *ft*
 - [Why time is on Iran’s side](2f1cbc7d-eeab-40e4-b940-61bf8b1e7959.md) · *markets*
+- [Goldman bond traders take shine off bumper quarter](35f3b97a-988d-4925-b550-74cda0e28717.md) · *ft*
 - [The AI build-out is powering global goods trade](ad169119-4a62-437b-b6ec-70819b1e8b4f.md) · *technology*
+- [When did marriage become the stuff of horror?](a5b900ba-1b3e-461e-89c5-60bde9d0c218.md) · *ft*
 - [Battery giant CATL is no longer just a play on electric vehicles](561260cd-bea0-421c-bbce-babed3d4cf7b.md) · *lex*
+- [What happens now in Iran?](461bdf3e-7b9c-4d35-b3ac-c2c3ea7331f5.md) · *ft*
 - [Bank of England wins US approval for new way to rescue failed lenders](4a07d101-38f6-4ae3-8bcd-011b0b7370a1.md) · *markets*
 - [And the FTAV charts quiz winner is…](c259a034-5905-4983-b12d-a6a1a1c892c7.md) · *alphaville*
 - [Opec production falls more than a quarter as Iran war hits oil exports](2d538fd5-0acd-4403-8372-798efa96dd4f.md) · *markets*
 - [AI chatbots misdiagnose in over 80% of early medical cases, study finds](b10002fc-5fff-4e4d-bf64-0502b2d09bb1.md) · *technology*
 - [Files proving legitimate expenses ‘disappeared’, ex-Opec chief tells court](059ba2ae-7681-44bc-8a4f-9761499150b1.md) · *markets*
+- [Retirement could be the most social time of your life](fb2174f1-4fa3-4640-9644-6710d3267082.md) · *ft*
 - [Hungary’s election could support Europe’s revival trade](e2ad3853-dfe2-4bf3-9647-6ef584e8e8fc.md) · *markets*
 - [Robot-Proof — can the next generation keep a step ahead of the machines?](2f1c72f1-e1bc-42b2-9b71-1cd6ad3a39d6.md) · *technology*
 - [Goldman Sachs retains knack for spinning anxiety into gold](ec5d9079-5668-474d-b096-f11b8e580839.md) · *lex*
 - [Farage and Kwarteng’s bitcoin treasury company has just one non-executive director. Who is she?](400ebdfb-b751-4328-93b6-53bb7d4a809e.md) · *alphaville*
 - [The end of the Viktor Orbán era](74129743-5c8e-4090-9c1e-39d169408d5b.md) · *ft-view*
+- [Former Lafarge chief sentenced to six years in jail for financing terrorism](54b1480f-43b8-4ef7-9319-d0e133b77194.md) · *ft*
+- [Mark Carney’s Liberals secure majority in Canadian parliament](cc3961cc-89e7-4928-8daa-fa746c278867.md) · *ft*
 - [Donald Trump deletes ‘Jesus’ post after backlash from allies](d3ba0017-981e-4ef8-b0e9-fc3276d5161b.md) · *technology*
 - [Oil supply crunch intensifies as last Hormuz tankers reach refineries](bcd72d2a-79cc-48db-a149-076cbca22a24.md) · *markets*
 - [Bain & Co vulnerability exposed by hacker a month after McKinsey](e73ddecf-8c41-4ecb-ada3-77a163c8d69f.md) · *technology*
 - [Wall Street watchdog says private credit is ‘not a systemic risk’](9bde1fe8-059c-4c68-bf19-5ef7a36eab22.md) · *markets*
+- [FirstFT: Predictions of an ‘exceptionally strong’ earnings season](3cea33c7-7192-4b7e-a6a5-c31a54b954ea.md) · *ft*
+- [Rachel Reeves tells Gulf expats: come to ‘safe harbour’ Britain](35d396e7-5590-4c65-9989-0c136e937fd7.md) · *ft*
+- [Jeweller shines light on UK’s endangered diamond craft](4fd9d6f1-9f05-4169-ae76-fc35719eecf8.md) · *ft*
 - [Recycled gold reflects shifting values for jewellers and buyers](73f39811-c3ae-41cd-8fe3-75d5a7c690d8.md) · *markets*
+- [Chanel puts a luxury spin on ’90s gaming nostalgia](e9d780e2-0a54-484a-848c-f74a1ee8be0f.md) · *ft*
 - [Jewellers take a shine to alternatives as precious metal prices soar](c7d3ae57-02ac-4fdc-b67c-d46708bd0ac3.md) · *markets*
 - [Gold’s surge puts margins under the spotlight](a18ae560-d0c4-444c-a3b9-6e05288ff778.md) · *markets*
+- [The chequered history of Steve McQueen’s Le Mans watches](cef6c017-b9b1-4d7a-87d1-ce7a668fbdd3.md) · *ft*
+- [Audemars Piguet puts traditional decorative skills at centre stage with artisanal unit](affd2f3b-5805-4bb6-8705-d178950dc6e5.md) · *ft*
+- [Deconstructed watch: Van Cleef & Arpels Midnight Jour Nuit Phase de Lune](9e72df13-c009-4287-82da-eec4d31b1799.md) · *ft*
+- [The Rolex Oyster is 100 – it’s fresher than ever](f74e7228-d655-4538-92fc-3c5f5d3da240.md) · *ft*

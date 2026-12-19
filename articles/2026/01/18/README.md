@@ -1,6 +1,6 @@
 # 2026-01-18
 
-40 articles · [January 2026](../README.md)
+41 articles · [January 2026](../README.md)
 
 - [Sunday Number 128: Numbers Puzzle](56637b7a-53a6-4430-b469-e6a3cafe8ca9.md) · *ft*
 - [School politics class: EU demands ‘Farage clause’ as part of Brexit reset talks with Britain](81218fe4-85b7-4223-9aea-dfe0112a87cb.md) · *ft*
@@ -18,6 +18,7 @@
 - [Tehran after the protests: patrols, propaganda and despair](941878e6-a33d-44b7-9f04-fb4e9b117a78.md) · *ft*
 - [BlackRock says ‘new regime’ of volatility is pushing clients to private markets](02532b1e-8eee-47e2-ba11-f4ac50ec3775.md) · *markets*
 - [How to say goodbye to the chief executive, UK style](0ee5a313-6570-485d-ad3b-a742eb050722.md) · *lex*
+- [Crypto industry turns against US bill it had pushed to regulate digital assets](b4cce714-c275-4dff-b00d-c6c96f36d289.md) · *markets*
 - [Europe already ‘at war’ with Russia, says Latvia’s central banker](16b95175-6b23-4544-86e5-4d9c6662d6b4.md) · *markets*
 - [Beijing pours cash into Belt and Road financing in global resources grab](ab8ef57c-66b6-456b-9c20-e5d8896fa759.md) · *markets*
 - [Former AOL chief says ‘big money’ will dictate future of media](5265ae96-b277-4f02-acf8-5ee663dec4d8.md) · *technology*

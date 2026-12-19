@@ -1,9 +1,11 @@
 # 2026-02-14
 
-46 articles · [February 2026](../README.md)
+56 articles · [February 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,374](8dab3b80-53b8-404d-9d92-f1304696644e.md) · *ft*
 - [FT Crossword: Number 18,294](da21ac47-5b0c-4c80-8196-2ada48068e1b.md) · *ft*
+- [Letter: It wasn’t the archbishop’s wonderful garden after all](2063c195-12a5-4c18-8c17-90a480756f5b.md) · *ft*
+- [Letter: Not the first red-headed Irishman to grace No 10](5b5b6f29-fe31-4e1e-a5bb-04835a2a0363.md) · *ft*
 - [Letter: How grease guns kept the Victoria Line running](277de39d-a607-4520-a9ae-2289eb359f20.md) · *ft*
 - [Letter: Meloni’s fresco rendering just part of a long tradition](705292b3-b534-4510-9519-3abdc78d9c96.md) · *ft*
 - [Letter: Prediction markets should take their cue from 007](3480ba0f-0524-426a-b166-4c1055d3c8b1.md) · *ft*
@@ -14,23 +16,29 @@
 - [Pressure mounts on head of US homeland security as agency’s funding set to lapse](9f10eaa8-8ac0-4f58-9c5f-9a94c61fea0b.md) · *ft*
 - [TSMC’s US investment plans at heart of $250bn puzzle for chip sector](b715b003-1d10-46d4-a02d-1c5969d0dbf8.md) · *technology*
 - [Transcript: Trump’s starring role in the Warner Brothers fight](6b2de3a1-22b2-46d9-8d0d-5152f05bddf1.md) · *ft*
+- [Introducing 'The Kink Machine: The Hidden Business of Pleasure'](68e257db-c777-4792-9cf9-99ad56c22b56.md) · *ft*
 - [Fashion’s new joy – the HTSI SS26 style special](75828821-de06-42c8-88b4-fa0fb85d6560.md) · *ft*
 - [Pakistan tax authorities turn to social media to crack down on evasion](1267962c-9fad-4003-b1f0-641d2512ef3c.md) · *ft*
 - [Samuel Hunt, co-founder Moth Drinks: ‘We learnt how to fail fast’](e6833a1e-a231-443c-b58f-8a8bcbb22bba.md) · *ft*
 - [‘Companies are not cows to be milked’: French businesses grapple with profits surcharge](b7a1028b-5fac-47b3-a88e-e150ec985a2d.md) · *ft*
 - [There may be no finer place to see photography than Rotterdam’s Fotomuseum](d613f15a-eec9-474a-9623-8ac0a789ad88.md) · *ft*
+- [Led by donkeys: through the Cévennes in the footsteps of Robert Louis Stevenson](a9a6e13e-0ed6-4737-9a88-f822c6f08810.md) · *ft*
 - [Inside the Miami penthouse of Carmen Busquets, queen of ecommerce](ab0ecb15-e7a2-4609-936b-7ec615501172.md) · *ft*
+- [Daniel Blumberg won an Oscar for The Brutalist — now he’s reviving the music of the Shakers](fe5e3ff7-140a-4612-8b19-0b34a23b0d85.md) · *ft*
 - [HH: Helenio Herrera by Richard Fitzpatrick — football’s most notorious superstar manager](522d6ae5-5164-467d-921a-c9c83bea8edd.md) · *ft*
 - [Collect fair 2026: ‘Craft reminds us that good things are worth the wait’](9ff33660-dce2-42f1-814c-895ee73171f1.md) · *ft*
 - [Noodle soup so good it should come on prescription — Jay Rayner reviews Sông Quê Phở in Shoreditch](3bb48886-a9e0-45f6-bef5-130cc87a35b5.md) · *ft*
 - [The British Museum’s Samurai show proves the brush is mightier than the sword](0734d489-34f2-42d7-991e-785aa1102c29.md) · *ft*
+- [Indelicate, confrontational, essential — the National Portrait Gallery’s Lucian Freud show is a marvel](4ace1d4b-18cc-4174-a5bc-4ae7171fb6ab.md) · *ft*
 - [What use is culture in a time of war?](aed50bca-c89a-4ff7-9bb3-67e653195e6e.md) · *ft*
 - [A closer look at Gwen John: deeply pious and quietly radical](df664f4a-7c26-4f4f-96d4-135e48bc6504.md) · *ft*
 - [How to map a fractured world](acf2aaac-a0f8-4053-9f65-f2471d3298e6.md) · *ft*
+- [The FT contest that challenged readers to redraw Europe’s borders](79a4df3f-c7fc-4247-add2-574f73785299.md) · *ft*
 - [Why has one of Bordeaux’s best recent vintages got cheaper?](4c2c2c5b-42d9-4f3e-bc1c-50fcbf616ec5.md) · *ft*
 - [StanChart’s Bill Winters learns half a lesson from Jamie Dimon](28d2067f-f8b4-47a9-abd5-9ee77785a3d5.md) · *lex*
 - [If you want a great meal, act like a Michelin inspector — Insider’s Notebook](9a289932-a417-441b-967b-0e0db314d165.md) · *ft*
 - [Liberals should mourn the passing world](3dd3f37b-a783-4f12-a837-764e9f429b01.md) · *ft*
+- [No sex please, we’re Brontë scholars](dc8c904e-5c51-46e6-84dc-0bc2bf73ed23.md) · *ft*
 - [The star investor and sports data pioneer disrupting Scottish football](a0deff7e-1e20-4513-bca3-aa0fc143c046.md) · *ft*
 - [Travelling with your family? Here’s the best kit](c46da715-effe-429b-b838-f064753bc4ab.md) · *ft*
 - [Here’s the stupid thing about romance scams](90911726-f7c8-40c6-a326-b0f776cb88a7.md) · *markets*
@@ -43,8 +51,10 @@
 - [How to survive forty days of rain — and counting](410cdd53-afa9-4e30-add1-b7afa2a6f373.md) · *ft*
 - [Keir Starmer calls for western alliance to be ‘remade’](beee83f7-6e88-4e49-87c4-802d9dff9053.md) · *ft*
 - [Amazon’s Andy Jassy bets on $200bn AI spending drive to revive AWS](905df663-8c47-4e88-b6ff-24dd4bd46290.md) · *technology*
+- [Tottenham Hotspur: big club, low wages](e6876d90-447a-49e1-aeda-2b103a2c8e99.md) · *ft*
 - [Rubio tells Europe that US will not abandon transatlantic alliance](ad264479-52bb-4a63-bc87-e40d6f0a01c0.md) · *ft*
 - [Chart of the Week: A much-needed Beveridge](1ee26667-0934-4341-9387-ad9d58d56fb1.md) · *unhedged*
 - [Six Wall Street bank chiefs bring in combined pay of $250mn in 2025](62b8713f-cd72-4838-b8ac-708b91b2830f.md) · *ft*
+- [HTSI editor’s letter: an ode to joy](0ec61bdc-21a0-4b9e-84c1-37913396cda2.md) · *ft*
 - [Zelenskyy insists elections can only take place two months after a ceasefire](c4a0a5e7-1678-4303-b621-a447bca69d64.md) · *ft*
 - [Craft beermaker BrewDog puts itself up for sale](a5b88548-cf2d-4492-bb67-f1b7db3eed0c.md) · *markets*

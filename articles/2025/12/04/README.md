@@ -1,6 +1,6 @@
 # 2025-12-04
 
-119 articles · [December 2025](../README.md)
+120 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,230](1a7bfd53-2d0e-4898-b8b2-5146672cf037.md) · *ft*
 - [AI-generated music tops charts](215c9e56-80aa-46f8-bcc2-00f9d876c7f3.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: A king too easily flattered](1e85782a-561f-4831-a200-70d7bcb3fc5e.md) · *ft*
 - [Letter: Real test for a new investment model is after the honeymoon](b954e62e-a4e9-4a17-933d-b5ed8ad6a03c.md) · *ft*
 - [Abu Dhabi sovereign fund accuses US private equity firm of self-dealing in lawsuit](dd9fe502-b81d-4895-a6cd-ee7c42df73cd.md) · *markets*
+- [Pentagon watchdog finds Pete Hegseth’s Signal chat use put troops at risk](077aeb52-3636-4cc1-a484-ddccc2346b21.md) · *ft*
 - [Japanese 10-year bond yields rise to highest level since 2007](9818c1f0-c6b6-44b4-9a63-deeeca528365.md) · *markets*
 - [US halts plans to sanction Chinese spy agency](61016803-baf5-4be5-8350-e0cc5ca4ab26.md) · *ft*
 - [How will a rise in Japanese interest rates affect global markets?](12c35477-5843-4d15-9808-e9563a497648.md) · *equities*

@@ -1,12 +1,13 @@
 # 2026-01-06
 
-79 articles · [January 2026](../README.md)
+82 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,260](cc952ff3-82ad-4d4f-8df9-f5f8b417037e.md) · *ft*
 - [Chinese brands boost new car sales back above 2mn in UK](f2dda545-8a2a-4247-8886-ff463ffeecc8.md) · *ft*
 - [Letter: Why AI’s growth impact looks less propitious](72a5d97f-e09f-4d3e-bbe6-2cb1acfae9ac.md) · *ft*
 - [White House seeks to reassure Republicans over Venezuela’s future](74be0d45-c755-48dd-af1d-6d4c8f297747.md) · *markets*
 - [India will grow in 2026, but will Indians be better off?](d3f3bc66-b920-4ccc-be81-1d83ee0bdcf1.md) · *ft*
+- [China’s influence in US backyard tested by Nicolás Maduro’s downfall](9d53fc43-6352-4ee5-891e-c067d00305ba.md) · *markets*
 - [The investors eyeing Venezuela’s oil](5d76670c-398e-41b6-823e-264c1308ebb5.md) · *markets*
 - [Councils rely on ‘sticking plaster’ extensions to meet planning targets](10d39515-a3ff-42e6-aca9-6e8adf0ebe62.md) · *ft*
 - [Power grid jobs boom as UK energy shifts away from fossil fuels](281a5a46-b1a6-4ba3-868f-4745a0d2e1b0.md) · *ft*
@@ -60,6 +61,7 @@
 - [Investing in America Series: Los Angeles confronts its cost, climate and competitiveness challenges](89c42fbd-d74c-4b1b-8bf6-8a5afa7c332d.md) · *ft*
 - [Fund managers prepare for ‘reckoning’ in US tech sector](48d9c100-0ec6-4edf-9395-eb44879ea5c6.md) · *equities*
 - [Keir Starmer tells ministers to work ‘as a team’ amid leadership speculation](5ac7887e-9c29-4e21-9242-5a9e263156c5.md) · *ft*
+- [UK pubs call on Starmer to provide urgent financial support](b5f1a43a-a290-49a4-9b51-d9db9568d47b.md) · *ft*
 - [Versant’s stock market debut makes dismal viewing for Netflix](ad3f6902-042e-4ed2-8b5c-2441cfab8b9f.md) · *lex*
 - [Amgen swoops on UK cancer biotech in deal worth up to $840mn](44b0aee0-38c4-4e85-b36f-fa9592eacba9.md) · *ft*
 - [The best books to understand events in Venezuela](fc478b24-d1dd-480b-992d-ac43448a1830.md) · *ft*
@@ -74,6 +76,7 @@
 - [Water boss blames working from home for Tunbridge Wells shortages](4dbeeda4-28af-4ffc-896f-384f542fcfc1.md) · *ft*
 - [Imperialism and the markets](d662c317-6cd9-43d8-b040-4e1f1062b58d.md) · *markets*
 - [Transcript: Imperialism and the markets](4f702859-e071-4327-957b-56ce697df24e.md) · *ft*
+- [Private equity firms launch delayed recruiting drive after summer outcry](356e2222-e99d-4b12-82a3-a7d043db731c.md) · *markets*
 - [Nvidia steps up H200 chip production for Chinese market, Huang says](ae4f28a0-39f9-48e6-bdf4-09321b03c236.md) · *technology*
 - [US says using military is among ‘options’ to acquire Greenland](28485ea3-68ce-4897-8b74-b728d54b5479.md) · *ft*
 - [Elon Musk’s xAI raises $20bn in funding round that doubles valuation](f87bde18-ffd4-4e47-a5c8-a3e2099e08f9.md) · *technology*

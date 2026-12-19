@@ -1,24 +1,33 @@
 # 2026-02-25
 
-118 articles · [February 2026](../README.md)
+151 articles · [February 2026](../README.md)
 
+- [FT Crossword: Number 18,303](29edfdbf-3c73-4505-aeb4-c70b69c2b94b.md) · *ft*
 - [UK AI start-up Wayve raises $1.2bn from carmakers and Big Tech](181aee87-4815-4a0e-805f-c1d04f0c2f36.md) · *technology*
+- [Channel Tunnel freight trains to restart after London depot deal](f816cb89-5afe-403e-90e1-a88ca2a865e4.md) · *ft*
 - [First UK baby born from womb transplant](adc3492f-5829-4ab8-811f-2e5f44a2182e.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](016fac71-4d71-4168-a26f-ec4ae34fbbbc.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](050fbfff-c4dd-4e64-a48f-4bdff331057d.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](05302dd9-a5af-4e07-ba44-641c5fcf9902.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](1396ab07-5589-4c2d-ba22-6da0aa9f80d4.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](219992c8-ffc5-4e13-a035-5f653c50b553.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](24fbc43e-e50c-4e3c-add3-d0d6273d7008.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](29efb535-6819-4731-8967-ece4552c7e13.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](2c129606-29a7-4cc2-ab8d-63f773564d48.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](3520d9d3-d450-4449-a0db-8715f4976f46.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](382025e0-052f-488a-bb86-9c50eb89c60b.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](3ae6c090-83ac-473a-b3df-9d321f9a50aa.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](405f9683-4299-4a0b-b91c-5cfe1b74505f.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](42b14d9c-3f76-4d2d-824f-57e001df8463.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](4613fd17-c343-4095-a3c3-060afc62a725.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](4b9a4c91-670a-42ac-951b-3409da3c0901.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](4f40878a-539c-42c8-931f-7e6aa82e19d5.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](4ff50f7f-9528-4fe9-8280-292a84f9dc72.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](5925f5da-4d90-4dde-9d85-1a768f24d5ae.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](610031a5-fdcf-4509-b012-c7a727319d11.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](61788043-5c78-4654-88e7-f5469a214869.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](64478466-5abc-452d-ad75-33edc41cf2df.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](660aaa5a-e8b2-435c-b864-376366ee9188.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](680fee8f-aa98-4a39-8e99-1e8bbb64b7e3.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](6837328c-68e7-44ff-9c29-56fe6ebe4173.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](7183809c-b19b-4851-bf86-e71290ad8ba0.md) · *ft*
@@ -29,38 +38,57 @@
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](789a6ab0-1400-4b6d-870b-45268f0acdc6.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](7c3ceab2-aa73-46ed-99d9-435ccf9e20e3.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](87b49d57-36e1-4b5a-9450-887776758dea.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](8a19bba5-ae9f-4b42-a5ae-a15045b38b29.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](8b4d01ad-d5bb-4766-a6f3-fe4ca62f696b.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](919472f9-a40d-4546-92a8-2415d461d218.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](9a253772-de8d-4007-bb90-17671406d41d.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](9a49599d-f1ef-440d-ad85-81d6f1ba627f.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](9c10f104-4cb3-476e-838e-57eedbf5f96d.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](ae38db51-8885-44d5-9dca-59d621156a6d.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](b98b6275-fe5e-4755-95b7-2a5896fb24ae.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](c0f2887d-7372-49a5-ac02-288e465d697b.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](c10bbb5e-d119-47de-9698-6768a4593de7.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](c19c67ca-8e9b-4c07-b4a9-7599a0ff25bd.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](c5486c27-df36-4395-852f-c7edb61e05bc.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](ca289eb0-0da6-4331-9265-eb236a26387c.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](cbc29aef-a964-4452-8c62-f39f7daae2de.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](d13d1538-52cb-4946-affc-51cbe8b6f267.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](d1ff5e44-8267-4bf8-8ae5-57487a32890c.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](d5fca6fa-5be7-4ec5-82f8-8c65da1dd6e6.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](d8fae9fc-db78-4c1c-8265-d6d51e00bd0b.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](e9dda21e-9663-437e-9d4d-30e5213ba364.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](ea8d5b8e-9467-4089-b1dd-0848377252ce.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](ebebae81-5895-41af-8ea0-96dc76fb1cf3.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](ebeda497-c098-4d26-9e9b-e1da8de67b9c.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](ecd64f90-ddca-4970-af3a-9c6c5e63e8f1.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](ed64b25e-1392-4cc9-ba5e-280b5dcf62ac.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](f1133ba1-f565-4569-b1ed-11962b97422d.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](f19c00e7-106c-49d0-ab53-3a067e5e77dd.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](f1da129c-e54b-4e0f-9d4d-57935b89f4da.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](f23d0b0e-5380-4d59-97e8-bb0f27cbe51e.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](fe249cd7-067b-4340-a6d4-a8400bfa697a.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](fff9006d-b9bf-483f-9774-974ca4393372.md) · *ft*
+- [Letter: Sir Humphrey would not recognise these minutes](41017a22-c013-44f9-a359-eb18e4770e7a.md) · *ft*
 - [Letter: Making the most of AI is a matter of mindset](02d55248-5863-4874-aea4-bf4153692959.md) · *ft*
+- [Letter: Guess who I just spotted in the Salomon’s canteen](1b205975-6f43-4e93-b852-2aceec6db216.md) · *ft*
 - [Letter: Michael Metrinko and the fall of the Shah](62728f61-127f-423f-b612-e860a1ae1724.md) · *ft*
 - [Amazon AI lab chief to depart amid leadership shake-up](d72bde2b-4f1a-4f0a-a747-03244c4d06ac.md) · *technology*
 - [Top Democrats demand Donald Trump justify motivations for potential Iran attack](0fa86c96-46d5-44fa-9fdc-e53e5f5c1332.md) · *ft*
 - [Australian and New Zealand dollars surge as traders position for global interest rate rises](92101fcd-84b8-4485-ab4a-ac4eed81635c.md) · *markets*
 - [South Korea baby bump grows](35ff55e1-eed5-4391-8b49-5380f5897f24.md) · *ft*
 - [Artificial intimacy: A teenager’s last conversation](a3fb8596-e4a3-4784-8c7f-6b6afc716d75.md) · *technology*
+- [Companies reap $22bn from Trump’s immigration crackdown](bb397b6e-a2c0-4367-b594-338107f8b316.md) · *ft*
 - [Canada’s defence companies battle for billions in historic military build-up](72701b37-2295-4c62-a991-a1b5888c82ee.md) · *ft*
+- [US role as global talent hub in doubt amid Donald Trump’s visa crackdown](c8114fd1-771b-49ac-98c3-a8acf6177626.md) · *ft*
+- [Musician Nell Mescal on heartbreak, Haim and her big brother, Paul](11dd1c79-65dd-4a35-8212-296a251c470e.md) · *ft*
 - [Streetwise — Lloyd Blankfein’s memoir of his turbulent time at Goldman Sachs](2324be9f-e753-4168-b1cc-93781b62e530.md) · *ft*
+- [Inside Venice’s Peggy Guggenheim Collection, 75 years on](e047c125-9cf8-4cd4-9e5d-3ee2d8e257ae.md) · *ft*
 - [Green ammonia boom wanes as carbon incentives fade](e4ee355a-6b10-4dee-934f-e40417e1c888.md) · *ft*
+- [How Trump is pushing India to hedge its geopolitical bets](e80380b2-980d-4f85-ac8d-1f527cdbdcb0.md) · *ft*
 - [Novo Nordisk Foundation backs quantum computing and life sciences beyond Denmark](8896a881-5246-4bfd-a989-8e6612026bcf.md) · *ft*
+- [Belgian diamonds lose US tariffs exemption](fca1de46-8f91-4d4b-94aa-1fe69c2cb6f9.md) · *ft*
 - [Klarna shows the perils of running a bank like a tech company](c28774a4-5dd8-4170-bcdb-2a1781844636.md) · *markets*
+- [Sophie de Stempel on the intense, unnerving experience of being painted nude by Lucian Freud](784d0282-b746-4fc2-ac7f-98c5e6b0276c.md) · *ft*
 - [Merz steps up scrutiny of arms procurement amid spending angst](420c906f-33fe-4c98-acd2-1152f21c1443.md) · *technology*
 - [Recipe: sauerkraut and pancetta soup for bad weather](abb8d968-0db4-40ab-8499-0f9052085102.md) · *ft*
 - [The refreshing power of disagreement](f94c83f6-8d30-49c2-8280-b71af8095b4e.md) · *ft*
@@ -69,12 +97,14 @@
 - [To raise low birth rates, we must help mothers](7391479c-a60e-42d1-b293-8ce848cf4f56.md) · *martin-wolf*
 - [Ex-Airbus chief says German decision to work with France on fighter jet a ‘mistake’](c242fa78-1170-4b3f-befa-78bd3f9d0038.md) · *ft*
 - [NHS in England to be set targets on getting people back to work](69430d69-78e2-4b3b-a0dd-f71678129eed.md) · *ft*
+- [The elusive grail of blood tests that spot cancer early](1949429e-b8f8-4345-8d03-c0ff8d3468c3.md) · *ft*
 - [Private capital’s insurance binge](31aa5e55-73cf-44ed-b1d8-5221948a931e.md) · *markets*
 - [European investment banks’ killer year](6a73f3e5-82b5-4f76-9f22-b752b7a08fb7.md) · *ft*
 - [Transcript: Artificial intimacy — A teenager’s last conversation](71ff16c4-be90-4bf0-ac80-0763f68f55dd.md) · *ft*
 - [HSBC shares hit record as bank accelerates cost savings and lifts target](828398ac-0289-4550-acd4-e9bbbbeb9efc.md) · *ft*
 - [Green shoots in the private equity winter?](b6f8b348-2c7a-4665-a216-6d95ec811256.md) · *alphaville*
 - [Ukraine’s EU accession by 2027 ‘unrealistic’, says Austrian minister](aaf0b05c-fa55-40b3-8a4a-6398fe00d9ec.md) · *martin-wolf*
+- [Friedrich Merz urges China’s Xi Jinping to reset trade relations](14ffb38d-498a-49a9-8b96-b7dc70f672c1.md) · *ft*
 - [FTAV’s further reading](3c81a510-c296-4872-8247-0748d32550d5.md) · *alphaville*
 - [The AI doomers aren’t done yet](d88b9342-4700-4628-b4c9-636df862504e.md) · *unhedged*
 - [Transcript: European investment banks’ killer year](86339def-c350-49bf-a9f6-310e968f692c.md) · *ft*
@@ -94,6 +124,7 @@
 - [Catastrophising credit?](62d922c9-bac8-4de5-bda9-55bfc29919bc.md) · *alphaville*
 - [Private equity makes risky $1.1bn bet on hospice care](24aab74f-b4d4-4712-995f-d4ff82bc3745.md) · *markets*
 - [Old books find a new audience in the age of viral reading](1e4b3693-560a-4d7c-bcdf-cceb823bee35.md) · *ft*
+- [Resident Evil Requiem review — a game of two halves, both of them terrifying](66a994ad-c76f-4599-95f6-87aed7f15692.md) · *ft*
 - [South Africa hails ‘turning point’ as debt set to peak](24efe74b-14bf-4a7d-a524-3bc27389f4a2.md) · *ft*
 - [Becoming a citizen is bittersweet in today’s Germany](14385ad9-82f6-4d1c-9528-e06ec1cfb2f8.md) · *ft*
 - [German MPs cut contracts for kamikaze drones backed by Peter Thiel and Daniel Ek](22f01b30-3a9f-468f-baa7-1021e4c86e56.md) · *technology*
@@ -104,6 +135,7 @@
 - [Putting data centres in space is even harder than it sounds](e82fe86c-058c-4175-ac57-f6976d6e0329.md) · *technology*
 - [Sort your people out — before you spend big on AI](df90949e-92a3-4922-bbe8-daf7ff3ea315.md) · *technology*
 - [First Solar shares slide as tariff and demand woes bite](ecebdbcf-b2a7-431d-81ae-9fe491f76539.md) · *markets*
+- [Claudia Sheinbaum pushes Mexican election overhaul](ea9b2d1e-b543-43cc-92b3-cc7a1f92dcd4.md) · *ft*
 - [UK business secretary urges EU to stop ‘putting up barriers’](05e0053f-ba44-4f1a-9236-710f3beaa903.md) · *ft*
 - [Switzerland to pay Crans-Montana nightclub fire victims $56,000](9baea99a-904f-48c5-a746-c1ff22c78be4.md) · *ft*
 - [UK investors unable to put crypto products in Isas from April](1445c7b3-dfcc-4c12-b23c-550c4a4845d8.md) · *markets*
@@ -113,6 +145,7 @@
 - [EG Group to sell French forecourts to billionaire co-founder Zuber Issa](b5134a15-d4a2-4cb5-b7b7-75b34314f13b.md) · *ft*
 - [Memory chip boom leaves PC and smartphone makers in the cold](5ea536ac-85a7-4e42-ab4f-2c6b6fd3d7e2.md) · *lex*
 - [Defence and AI spending sends global debt to record $348tn](1308bb13-d67e-4541-8e8c-48eba49127d3.md) · *markets*
+- [New single-pill HIV therapy promises boost for long-term virus survivors](4fe55a54-0d89-4dca-9724-cc22044dc0fa.md) · *ft*
 - [CME halts trading on flagship metals market for more than an hour](d3fe28d9-ec71-45fb-8574-de4922d04482.md) · *markets*
 - [Salesforce chief dismisses ‘SaaS-pocalypse’ fears of AI overtaking business software](b74b8227-d7cb-4976-ba95-a3a27b79cbdd.md) · *technology*
 - [Brazilian politicians found guilty over assassination of Rio councilwoman](bcf64b52-8531-4456-a26f-c4cc5d7275b7.md) · *ft*

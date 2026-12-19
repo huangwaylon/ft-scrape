@@ -1,6 +1,6 @@
 # 2026-01-11
 
-47 articles · [January 2026](../README.md)
+48 articles · [January 2026](../README.md)
 
 - [Sunday Number 127: US Puzzle](0630a09b-1b30-4690-81b7-46ae81587ccf.md) · *ft*
 - [US could ease sanctions on Venezuela next week, says Bessent](c4fa621f-7605-4f07-8a7c-090c77a32f9c.md) · *markets*
@@ -42,6 +42,7 @@
 - [Donald Trump vows to cut off Cuba’s oil supply from Venezuela](f844ce4a-82b3-4ca0-969c-679f9ce3018b.md) · *ft*
 - [UK private equity firms sharply increase use of offshore funds](dbf8be42-e133-415b-8de4-ded493ecbfd6.md) · *markets*
 - [Britain in talks with Nato allies over increasing presence in Arctic](6c5dd056-a2c8-4cbd-be1e-d614c61ecf82.md) · *ft*
+- [Danish officials hope to calm the conversation over Greenland](422302a5-3818-4534-a6ec-af36490e4d5a.md) · *ft*
 - [School geography class: Britain in talks with Nato allies over increasing presence in Arctic](e566ba10-51cd-4686-a8dc-8762edc2c79b.md) · *ft*
 - [School IB economics: AI will free households from chores and boost hidden productivity, says OpenAI](5a25bc5b-dae0-415a-86ea-463a4daf5a25.md) · *ft*
 - [‘Hundreds’ more agents heading to Minnesota, says US homeland security secretary](89d7f1c2-96be-4d8f-900b-456b7d2d85e2.md) · *ft*

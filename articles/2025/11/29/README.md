@@ -1,6 +1,6 @@
 # 2025-11-29
 
-54 articles · [November 2025](../README.md)
+55 articles · [November 2025](../README.md)
 
 - [FT Crossword: Polymath number 1,363](6de087cf-7673-4ad4-b82e-20271c163f84.md) · *ft*
 - [FT Crossword: Number 18,226](175e965b-8400-4fa2-b0ce-12969a482350.md) · *ft*
@@ -35,6 +35,7 @@
 - [‘We need to step up our game’: H&M caught in the middle of a fast-fashion battle](b7e9d0f2-e59b-447c-a859-72ea00230d8e.md) · *ft*
 - [Five well-loved Christmas recipes](35eaaae5-e0e3-4a44-ad12-547a9ddeba0c.md) · *ft*
 - [A tax on ambition: what Gen Z thinks of the Budget](d3624c46-e1ac-47c0-a410-30b6be7fc99c.md) · *ft*
+- [Nigella Lawson’s Christmas 2025 gift guide, plus 82 more very good presents from £3.95 to £2,950](cfa9e2ce-380a-44cf-8404-bf7d5284b922.md) · *ft*
 - [The coup de grâce for woke](3a3bb856-5922-4d49-b697-4eba033051dd.md) · *ft*
 - [How the pope went pop](0b60dd08-9bc7-488e-b789-5b2636bb7b15.md) · *ft*
 - [Dan Driscoll, the unlikely Ukraine envoy with his eye on the Pentagon](005c1ee0-7f68-4a8e-9a24-0b5801923da0.md) · *ft*

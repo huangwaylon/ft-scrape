@@ -1,24 +1,32 @@
 # 2026-06-03
 
-37 articles · [June 2026](../README.md)
+47 articles · [June 2026](../README.md)
 
 - [Why Richard Nixon torpedoed the global monetary system](525db61f-bd67-42f6-9af8-7e6338e56d22.md) · *markets*
 - [AI Labs: Zuckerberg’s $100bn gamble](cf4ef84e-811e-423b-a29b-037f9d361cdf.md) · *technology*
 - [Tim Hayward: I built the Jaguar E-Type of computer keyboards](6bfd6860-31e0-40d9-9cc0-15daea278f71.md) · *technology*
+- [England’s coastal homes are falling into the sea — should we save them?](e5973a11-341d-4b62-998c-e8e5c49fa52c.md) · *ft*
+- [What happens when heat pump installations go wrong](83d3342b-55dd-4414-8ccc-e7c25423550e.md) · *ft*
 - [‘Close to the Terminator narrative’: the dawn of self-improving AI](7cc7800f-18ed-47d8-9539-221ae3e16182.md) · *technology*
+- [The last glove makers of Naples](1b8e87a5-586a-4508-8d18-369e91512df1.md) · *ft*
 - [Will the Middle East crisis save Jim Ratcliffe’s Ineos empire?](d9a037e8-cc1d-46a8-bd32-219af741edf8.md) · *markets*
 - [Index investing will evolve with mega IPOs](ca3a0302-da58-42cd-b070-c00629ed33e1.md) · *markets*
 - [The AI boom gives 1990s IT brands a second crack at youth](9f8b9962-7674-442f-82d2-dc457135e023.md) · *lex*
 - [A guide for the perplexed on AI](7cbc3986-be9f-4568-a3e5-fbd3b987f2e9.md) · *martin-wolf*
 - [Inside Alexandr Wang’s bid to revive Meta’s AI edge](d26faf9d-6ef0-4480-ab80-bac6a36fe173.md) · *technology*
 - [Swedish business bristles over EU interventions](a748a540-741b-40b4-a0a0-259a7f604948.md) · *equities*
+- [Can the rush for vaccines slow the latest Ebola outbreak?](1d19fe6f-75da-479f-8135-af802903d4a3.md) · *ft*
 - [Andrew Left’s fraud conviction leaves Wall Street asking: what are the rules?](07bd20ef-d95d-431b-922b-6b03c4be2b31.md) · *markets*
+- [New York Knicks title run gives besieged owner a rare reprieve](fbcb7327-820f-4ee3-aac9-73c72f45bb87.md) · *ft*
 - [How can the UK catch up on stablecoins?](bf8d333f-50b0-46eb-902e-b512bcb5bd3a.md) · *markets*
 - [FTAV’s further reading](b4d3b6ac-92b3-40c5-8dc5-bbe5c1115334.md) · *alphaville*
 - [Your chance to buy alleged MFS fraudster Paresh Raja’s Ferrari](eb04d695-8965-434d-b78a-dc8634f84501.md) · *alphaville*
 - [Hyperscalers and the equity tap: more to come](c9d562d6-1448-4a40-8198-0cb1f0dc2032.md) · *unhedged*
+- [School IB business management class: Airlines draw up contingency plans over jet fuel shortage fears](37cccfe7-06b3-488d-bfef-fb6fe18c3e74.md) · *ft*
 - [Partners Group limits withdrawals at private equity fund for wealthy individuals](c41346b0-05be-4d57-9d14-e90a018f5e25.md) · *markets*
 - [Mobile gaming companies lash out at Brussels](0c1d9ab8-d75e-41f8-a9aa-1913a849a665.md) · *technology*
+- [Unilever CEO defends food deal saying staff ‘not paid to be lazy’](2936a27d-263b-495b-ac4a-94f9966621a2.md) · *ft*
+- [Author Lisa Hilton: ‘Venice is no good for committing adultery’](6b6f5325-7e72-43b7-a86b-f35e500bb057.md) · *ft*
 - [Sorry Marc, it’s just not that big](dcc7c956-858c-4fed-9820-f87f73f7bf8d.md) · *alphaville*
 - [Meta bets on AI agents to unlock WhatsApp revenues](1cc27b92-4ad0-4c62-9d8c-a58900f9a1d4.md) · *technology*
 - [Vanguard fund becomes first ETF to top $1tn in assets](8ef1cf70-c6bb-47ea-9f6b-94dd394e8795.md) · *equities*
@@ -33,9 +41,11 @@
 - [UK government urges companies to share data about AI effects on workforce](837cd1be-548d-4a64-8d78-a42d65a9afe5.md) · *technology*
 - [Europe’s tightrope walk on tech sovereignty](fe3f7f31-a1e8-4645-bedc-ed45fc42e8fa.md) · *ft-view*
 - [Donald Trump’s Iran war drains US oil stocks to lowest level since 2004](d0be73c8-b8d8-4ffd-874e-e97a6ecffef7.md) · *markets*
+- [Fed’s Beige Book highlights weak consumer and reliance on AI build-out](930784a7-4f5c-4d8c-83d0-c60267db7f98.md) · *ft*
 - [Senior official from Germany’s AfD meets top Kremlin associates](50bed197-f30b-443e-85e0-5631315e893e.md) · *markets*
 - [Elon Musk’s SpaceX pitches investors $1.78tn valuation in historic IPO](95286aa1-ee55-4a45-86b8-951cc0fb23a8.md) · *markets*
 - [SpaceX wins tax exemption for $55bn AI chip plant despite local backlash](86b2440a-60ce-4a5b-94ba-a6a4456ae574.md) · *technology*
 - [Japanese hardware stocks are having a moment — again](f6404a95-f1b3-430c-ba85-490121df9487.md) · *equities*
 - [Broadcom suffers $285bn rout as revenue outlook disappoints](c8d506d3-7e81-49be-bb72-24ae289b9240.md) · *markets*
+- [Republican-led House deals blow to Donald Trump over Iran war](6fbbc60c-155c-42a7-81b6-50e24e0bb706.md) · *ft*
 - [Hedge fund DE Shaw extends investor lock-up for up to four years](f7270182-3c89-45a1-a670-39cf543847a4.md) · *markets*

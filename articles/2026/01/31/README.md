@@ -1,6 +1,6 @@
 # 2026-01-31
 
-46 articles · [January 2026](../README.md)
+66 articles · [January 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,372](fa1729da-a3e8-4d24-b315-148ecf6cdc44.md) · *ft*
 - [FT Crossword: Number 18,282](8b321887-d81b-46ec-b3a3-bc9b5b519a66.md) · *ft*
@@ -10,40 +10,60 @@
 - [Letter: It’s not just the ultra-rich buying up village pubs](7841c490-6354-4826-a496-c6743ed46793.md) · *ft*
 - [Letter: Brexit: a different result with compulsory voting?](4ac304a2-7f80-421a-90d2-63776f5bbeef.md) · *ft*
 - [Letter: A Catholic’s answer to transcendental meditation](c00e5564-e8be-4d96-aa29-fc6d9b08ad41.md) · *ft*
+- [Letter: Deng was ruthless in culling rivals from start of his reign](c38fba87-5ede-44be-9db2-96fa67e8d8a3.md) · *ft*
+- [Letter: Boards need clearer criteria to ensure AI investments deliver](f1673de8-4eb6-4bb1-8302-a0fa2135bedb.md) · *ft*
 - [Venezuela’s Delcy Rodríguez announces amnesty for political prisoners](9cfafd21-d8d7-471a-9e55-2e023e487cfc.md) · *ft*
 - [Kevin Warsh’s desire to shrink Fed’s balance sheet sets up clash with Trump, say investors](0d6c67f6-37ef-4973-ade1-2f8e7610fb39.md) · *markets*
+- [US Senate passes bill to fund government amid battle over ICE tactics](3772f653-ff06-41e6-b23c-8c79e75ac08b.md) · *ft*
 - [Singapore’s public housing model meets the limits of its success](2333c0fc-32df-41d5-9696-ed2d90181c7a.md) · *ft*
 - [Swiss wine growers seek to limit European imports](4b2cd6b9-b2fb-4c27-a78d-a8a5d40d0075.md) · *ft*
+- [How much do you really need to spend on curtains?](4ad5d823-475f-4d28-b052-6950a157905e.md) · *ft*
 - [‘This is what sanctions look like’: the film showing Saddam’s Iraq through children’s eyes](5f8960ec-1ebb-48b7-bd1f-6aec9ebfe9fc.md) · *ft*
+- [Confessions of a stately-home obsessive](af07b95e-7a11-4b25-ad0d-a2e4e1535980.md) · *ft*
 - [Mexico in Trump’s sights as drug ties to Venezuela loom large](69204b12-1760-4ab2-aa52-39ef18182994.md) · *ft*
 - [Attacking the Space — how data revolutionised rugby](5da8e883-62aa-4df1-b4a7-697527490611.md) · *ft*
+- [Robin Hutson, founder of Pig hotels: ‘There’s nothing like the feeling of earning your own money’](e3218d1c-87ef-4d78-97a3-a0502353ee84.md) · *ft*
 - [Simone Bellotti – the brand whisperer at Jil Sander](92596b6a-ba6d-4052-87be-e340ce9c42ea.md) · *ft*
 - [The perfect spring adventure: walking through history on Turkey’s Lycian Way](c3d45b4e-fd08-4126-8d00-e4e75af59971.md) · *ft*
+- [Art Basel Qatar 2026](21f3bfa4-4bd4-4c6c-a026-c8e95471dba2.md) · *ft*
 - [The investment bubble that has already burst](6d5aab8f-2325-4a5f-a05a-90f09d1f4cf1.md) · *ft*
+- [‘The late-night hideaway London needs’ — Jay Rayner reviews Dover St Counter in Mayfair](c8f37331-6d11-4912-8127-f613e380f384.md) · *ft*
+- [The wine grapes to watch in 2026](02014c84-fd58-4bca-a7f2-6342dad94be8.md) · *ft*
+- [How blended families can avoid an inheritance argument](506fa5a8-e888-4f7c-b110-280f6c23528a.md) · *ft*
 - [‘He set paint free’ — a new show explores Cezanne’s final flourish](b226da4e-6aaf-41d3-8435-8a5daf2345c6.md) · *ft*
 - [Director Kip Williams: ‘The writers I’m drawn to are prophets’](0c42d8f9-ddc7-4ea4-9536-e0262b9f90ca.md) · *ft*
 - [Qatar’s Sheikha al-Mayassa: ‘We’re a very conservative society, but we’re tolerant’](de1dbc6b-5de3-43a8-9c93-712818e8fc7e.md) · *ft*
 - [China’s genius plan to win the AI race is already paying off](68f60392-88bf-419c-96c7-c3d580ec9d97.md) · *technology*
+- [He’s a high-level go-between business and diplomacy. Nobody appointed him](655611f7-2fbb-4d09-9fe1-2aa7712d185c.md) · *ft*
+- [Why Trump’s crackdown on big investors in housing may backfire](f694a60f-2780-4a0a-9bc9-0c8314e36d86.md) · *ft*
 - [Gen Z trend for ‘admin nights’ is worth following](54f27b36-946b-476f-9ae9-cb70b261bbe1.md) · *technology*
+- [Miner Chemaf emerges as first test of US-DR Congo minerals deal](7210159b-8243-46a3-b58f-9124fd92c743.md) · *markets*
+- [Can cheap oysters save the restaurant economy? — Insider’s notebook](57f361f9-b6d2-4c75-b390-71313c903816.md) · *ft*
 - [Nestlé and Danone hit by backlash over contaminated baby formula](3711d718-a31d-4fc4-ae16-78dbf6044a04.md) · *ft*
 - [How economies forget](fba0f841-5bfe-49b5-b686-6bc7732837bb.md) · *ft*
 - [Inside and outside opera’s culture war zones](c66c1df8-5533-410a-b729-d76a3d23532f.md) · *ft*
+- [Marilynne Robinson: The killings in Minneapolis](6f9080ca-035d-4843-b877-f72b80aa184c.md) · *ft*
 - [Beauty and the beastly](bd1ca6f5-5b94-4e32-8918-e63b305e2d1d.md) · *ft*
 - [Sarah Mullally, the first female Archbishop of Canterbury](d165d0a9-b104-48cf-bbb8-df660f75359c.md) · *ft*
+- [FT bonus survey: your last chance to enter](e737e197-43fb-487d-9aae-cc107981c17a.md) · *ft*
 - [The Hamnet wars](bcf99216-d61f-4dbd-86f3-fa9be33edaf8.md) · *ft*
 - [How the world fell in love with climbing](0223e553-a420-4f6f-9ff2-f02ee1415c0a.md) · *ft*
 - [Rémy Cointreau to cut China dependence as cognac slump drags on](8f68e061-3de9-4253-a90f-6c7cdcfea849.md) · *ft*
 - [The Tories have forgotten what it takes to prosper](ff868260-98eb-49a7-b3e6-c4aa40b87c14.md) · *ft*
 - [Guatemala says it can win ‘war’ on gangs](6cbf06b5-c20b-4e43-8de9-c08140b2cf7a.md) · *ft*
 - [For accountants, the ‘squeezed middle’ is a sweet spot](cdd9e7f7-b5ec-4464-8d23-1d65c09ebba0.md) · *lex*
+- [How steep is Trump’s democratic backsliding?](b474855e-66b0-4e6e-9b73-7e252bd88938.md) · *ft*
+- [Transcript: Trump’s immigration climbdown. Plus, a new Fed chair?](96dacc0b-391d-4fad-a0d7-6cb451404301.md) · *ft*
 - [France pushes state workers away from Zoom as Europe eyes tech decoupling](4914b8d9-4066-4d5d-ade0-50364b3c68e4.md) · *technology*
 - [CVC’s sports strategy: from F1 to cowboys](015cd111-e93f-4069-a540-965303d225eb.md) · *ft*
 - [How Kevin Warsh won the race to become Donald Trump’s new Federal Reserve chair](e29721dc-2a70-42b8-9fdc-c1e93792c359.md) · *ft*
 - [Chart of the Week: Will metals lose their lustre?](f353376f-695c-4053-9c2d-5cbc58904d34.md) · *unhedged*
 - [HTSI editor’s letter: don’t hold your breath](6adf2c46-00b5-4081-b08f-cc0c3e10efbe.md) · *ft*
+- [Businesses fear blowback from Saudi-UAE rift](c8bba149-8ce2-4ed7-b7a6-dd0e214f1600.md) · *ft*
 - [Kevin Warsh’s nomination as Fed chair to spark rethink of bank’s role](5c1af439-a1a1-4684-b27e-21a527abe676.md) · *ft*
 - [Workers are ‘friction-maxxing’ to resist AI](fd5e65df-83c7-42f3-9658-377c99df42d1.md) · *ft*
 - [Fly-on-the-wall film makes Melania a lightning rod for criticism](5d90d172-a0d0-432d-a693-327532e2e1b8.md) · *ft*
+- [How Peter Mandelson’s Jeffrey Epstein links were exposed](608af6ec-54fd-48a9-88e7-7ee31f12ae94.md) · *ft*
 - [Ford held talks with China’s Xiaomi over EV partnership](678a173f-0387-46a0-a1c2-b28c4f8a64d4.md) · *technology*
 - [Waymo finalises $16bn funding round at $110bn valuation](94663caf-6c98-4883-b3f0-cc763a3b95ff.md) · *technology*
 - [Bitcoin price slides to lowest level since 2025 tariff shock](faeb72a0-62ce-4d60-968e-5b932ea9c7e4.md) · *markets*

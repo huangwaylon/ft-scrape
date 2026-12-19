@@ -1,7 +1,8 @@
 # 2026-05-12
 
-42 articles · [May 2026](../README.md)
+55 articles · [May 2026](../README.md)
 
+- [Letter: The unhappy historical parallels of UK pension law](f40982fc-2048-4e26-a2d9-a22757b259a3.md) · *ft*
 - [India’s workers quit city life over impact of Iran war on gas prices](06830b71-0142-4da0-adb6-454be8b7fa7c.md) · *markets*
 - [Will investors embrace China’s humanoid robot champion?](721e3bed-285b-46d4-8151-8cf28cb5ef50.md) · *technology*
 - [Amazon staff use AI tool for unnecessary tasks to inflate usage scores](8ee0d3ef-9548-422d-8ff1-ebd48ad4b2ca.md) · *technology*
@@ -20,6 +21,14 @@
 - [The Trump Trade 2.0](b7e35c05-6dff-447b-88b7-480a36eff057.md) · *unhedged*
 - [South Koreans should all get an AI bonus, says presidential adviser](fefa0641-7fb0-4d78-81c8-0180f1b618ed.md) · *technology*
 - [Two ex-Carillion finance directors fined by accountancy regulator](0e4afd5a-f08b-497f-8b19-256ed2cbbf10.md) · *markets*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](48c83d6a-b813-4e47-b626-db384b29bbff.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](49dd73e4-9c63-4394-981e-55783279589e.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](89b2b169-65df-4fa0-b9e4-36a323b36234.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](9400dc0d-fd5f-48dc-b232-d048dcf25521.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](9930aa64-38fa-4e97-87cf-e10842623f95.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](caa24dd1-15aa-4c73-acd1-ea7354d54870.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](da24ee50-121e-4f30-83b3-5df76b19550a.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](e7bcf007-d11d-4429-bc89-eae1b74394f3.md) · *ft*
 - [UAE gas plant hit by Iranian attacks will not be fully repaired until 2027](ca7434f9-28f0-4a36-a8c1-1bd2c46c8154.md) · *markets*
 - [Japanese snack maker goes black and white on Iran war supply crunch](3b40f017-16c7-4540-874a-58227071f636.md) · *markets*
 - [UK borrowing costs surge as Starmer leadership crisis rattles bond markets](4bd1dadd-3a1c-4adf-b255-0b03f7e8c36d.md) · *markets*
@@ -28,6 +37,7 @@
 - [Ebay rejects $56bn GameStop bid as ‘neither credible nor attractive’](554f76a6-218d-4f88-bcad-9c52623ef533.md) · *technology*
 - [Pimco vs Apollo: public aggro over private prices](0ddb7022-ddf2-40bc-8fd3-9a9f11010202.md) · *alphaville*
 - [Why Americans dread AI](637f5664-44eb-4527-8369-9eec320cfdf0.md) · *technology*
+- [Don’t mess with central bank independence](46d8fac2-a90d-45d8-9a64-bc2483cf5963.md) · *ft*
 - [Delivery Hero chief to step down amid activist pressure](7353c6f8-3569-40b2-9cc5-020a06b92788.md) · *technology*
 - [Panasonic battery business boosted by expected EV gains for Tesla](1dcc4707-732a-4d3e-9dfb-cedfd4b38081.md) · *technology*
 - [‘How long can the gilt market act as the UK’s political police?’](1c5dcde8-3e0b-4eec-8aec-86b7ebdb15e8.md) · *alphaville*
@@ -43,4 +53,7 @@
 - [Elon Musk made ‘hair-raising’ demands for control of OpenAI, Sam Altman testifies](e3341337-a598-49f3-9593-f2f326e048ae.md) · *technology*
 - [Can GameStop buy eBay?](050e68b0-cca3-4d07-9c66-fedd22fd4cdd.md) · *markets*
 - [China’s big tech groups miss out on AI stock market frenzy](cba72e03-e47d-4d59-b59b-7dc4259b1265.md) · *markets*
+- [Starmer clings to power after four ministers resign](87c4bea0-421f-4cdc-b5b5-98221a9142f5.md) · *ft*
+- [FirstFT: JPMorgan reshuffles its top bankers](6571c130-dc4f-4448-a732-007a888e1605.md) · *martin-wolf*
+- [FT Crossword: Number 18,371](2fc80679-25d1-4756-9e3d-4b9b68ee3423.md) · *ft*
 - [Ad ban for lab gems is diamonds’ best friend](e23897ed-dad0-4e7f-9e58-a80b3038e355.md) · *markets*

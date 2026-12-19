@@ -1,6 +1,6 @@
 # 2026-01-23
 
-120 articles · [January 2026](../README.md)
+124 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,275](5981e776-55e4-4682-9c33-4c3805e62b6c.md) · *ft*
 - [UK consumer confidence marks 10 years without a positive reading](66eb1b1b-7fdd-46d1-bd5b-dc5c1245381a.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Fan’s heretical plan to make VAR more part of the game](86a0b6f1-034b-4989-af5b-f099afb90677.md) · *ft*
 - [Letter: Recalling Turing’s debt to Polish cryptologists](47ee92f9-39a8-4778-9dbe-5359d531c6c4.md) · *ft*
 - [Letter: Bank of England is right to reduce capital requirements](61d14bac-792d-4d30-a86c-6c4c1c86ebc1.md) · *ft*
+- [Trump launches his ‘Board of Peace’ at Davos](2bf0caea-3f7a-4e99-a973-4e443709f4d4.md) · *ft*
 - [India’s economy looks reassuringly boring as budget nears](aa839008-099c-467c-92d4-a9b9ca0dbd56.md) · *technology*
 - [TikTok finalises Trump deal to stay online in US](b905cb50-3093-4273-b097-4cedc835fadd.md) · *technology*
 - [Trump’s TikTok deal is a gift to China](59b91fc8-03a1-48df-9821-e2fdff24bd33.md) · *technology*
@@ -36,6 +37,7 @@
 - [A set-jetter’s guide to: The Night Manager](08049be0-f2cf-4e3f-9b3c-d39ce9b389cc.md) · *ft*
 - [Mercy film review — An AI Rebecca Ferguson puts stolid Chris Pratt in the dock](28c5c8fa-c3f0-4bac-9323-d7da8a3b7576.md) · *ft*
 - [‘Poetry is my true métier’ — Blake Morrison on Afterburn](2eebf771-dfa5-4520-8cce-ae5c12352d70.md) · *ft*
+- [Hedge your bets for pre-spring planting in 2026](8f929375-48b9-4afd-a5d6-3dcaa3a6158e.md) · *ft*
 - [The world’s best florists: the HTSI readers’ choices](b9c92e89-4057-4fd8-bfa3-d123e4a3e373.md) · *ft*
 - [Can Israel’s opposition unite to defeat Netanyahu?](76b8230b-4b8b-4626-9d1d-f82e9630cebf.md) · *ft*
 - [Big US gas producers are methane super emitters, environmental groups’ data shows](200995c4-3d34-464a-8685-a9aac4d2bb4f.md) · *markets*
@@ -99,6 +101,7 @@
 - [Britain’s golden middle power opening](b9a2f576-1dff-481b-b11b-50e5d762d4b3.md) · *ft*
 - [Gold records best week since 2008 as Greenland crisis rattles dollar](6d7ab91c-fc2a-4766-8ebd-3108c5446946.md) · *markets*
 - [Ministers set to delay key elements of special needs education reforms until next parliament](e1aa67e6-4b1c-46c5-9515-1fa08ae3d254.md) · *ft*
+- [Investment platforms and building societies clash over new Isa rules](341217cc-adf7-4168-b4b7-f1878ff42204.md) · *markets*
 - [Would-be parents grapple with the unthinkable in Guess How Much I Love You?](1f1c9b12-cedc-4342-ada5-55659048c880.md) · *ft*
 - [UK and EU to renew talks on defence fund access](2be694a4-cab6-4907-aa27-8c5d5169277b.md) · *ft*
 - [Concerns over the new Chinese embassy are overwrought](308eb605-e311-4803-9598-dba5f22727f9.md) · *ft*
@@ -115,6 +118,7 @@
 - [Nigel Farage attended Davos as adviser to Iranian-born billionaire](7b405c28-f5b9-4bbd-b309-57243bc19ddf.md) · *ft*
 - [Decoupling from Trump’s America](ed081984-836a-443c-ab0b-69462848e686.md) · *ft*
 - [Trump’s bid to remake the world order](d88255bf-e9c4-47bf-8205-0e5b59e5f597.md) · *ft*
+- [What should I invest in this year? You asked, Stuart Kirk answered](5cd7781d-5f39-4f2a-9ef4-f56d29934f04.md) · *markets*
 - [‘There’s no free lunch’: How Wall St learned to live with Trump’s barbs](0b06b987-66c6-45d7-983f-9b60368042e5.md) · *markets*
 - [Goldman Sachs paid CEO David Solomon $47mn in 2025 as its stock soared](dc1b4c6c-8274-405c-8e61-f089cb211907.md) · *ft*
 - [Rothschilds join the ranks of the super-rich buying up British pubs](ede1382e-4844-425e-b34e-97d805e717aa.md) · *ft*

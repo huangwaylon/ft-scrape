@@ -1,28 +1,62 @@
 # 2026-05-05
 
-33 articles · [May 2026](../README.md)
+69 articles · [May 2026](../README.md)
 
+- [Letter: Sagan’s ‘Pale Blue Dot’ — why it merits re-reading](345f840d-5e97-426e-8e27-d104dbcf35fa.md) · *ft*
+- [Holiday makers face cancellations and surcharges in face of airline fuel shortages](a2d90bc7-847d-4bc2-87fe-c73ea66969c4.md) · *ft*
+- [Australia becomes a trade deal champion to counter Donald Trump and China](6fe66fe6-3392-4bec-b81d-eafb7aa78e18.md) · *ft*
+- [Middle East war hits the Indian economy](dc7aaeb5-c72f-4ef1-8cc7-919cbfc88853.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](02629e88-f304-4496-aa5a-6de5bc2b7189.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](2e483f6e-4ecc-4063-acac-9e2509ccda98.md) · *markets*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](8dcdd483-db9c-4356-81b3-318e8db1c435.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](cb7cc4da-ee88-48d2-8fab-7917b201aefa.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](ce8b539d-6474-4ec4-b2ac-b43671261414.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](cee1b919-d621-46d3-826e-8fbfc1815958.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](e7c1f4b2-6f4f-4b62-a6a2-d7adfa98b1d5.md) · *ft*
 - [Disney’s new CEO faces first challenge](d9fba510-a610-45ad-b202-1926f008fb45.md) · *technology*
+- [EU Commission spending on energy consultants jumps 400% over decade](586c175a-80d8-439e-9183-b5851361963a.md) · *ft*
+- [Private equity firms face reckoning as £31bn broadband push turns sour](c99feda2-e700-4207-a761-30f71f1cdec8.md) · *ft*
+- [Where to enjoy asparagus season in London before it disappears](1dae31f0-fbe8-40f5-a10f-6bad11d88f15.md) · *ft*
+- [Calling all foodies who can’t face cooking. There’s a delivery service for you](e2d3560a-d04e-48bc-b438-b66d94b4199a.md) · *ft*
 - [Fortress expands in US legal market with personal injury law firm deal](08dec3e1-7a18-4d48-94e8-f91e3531d276.md) · *markets*
 - [Why the Schroder family sold up](6af0dab9-39d0-4024-adb5-e3f6ac0254c6.md) · *markets*
+- [Shell lobbying EU over rules on how green its green hydrogen must be](15f3ee96-49aa-4407-8935-7d8cb56a7d31.md) · *ft*
+- [Starmer loyalist urges prime minister to go further on tax](ba19293b-12a4-454c-b9dc-aeadf208ad6a.md) · *ft*
+- [R&A CEO: You would not design golf the way it is set up today](b778680c-9554-4138-bfc7-35186cf2f075.md) · *ft*
 - [Welcome to the Great Hunkering Down](77ab3a01-35b3-49d5-b297-0408e1850bc0.md) · *technology*
+- [Rachel Reeves clashed with Scott Bessent over Iran war criticism](85f851c6-3cc2-44ee-b527-5a1136f851e7.md) · *ft*
 - [Why the Iran war might not spur a faster transition to low-carbon energy](2dc28c0c-ff06-4eea-bd19-60939c0da9bb.md) · *markets*
+- [How Germany’s Merz torpedoed his plan to contain Trump](2dd4b92c-4764-4bc5-a3a6-1418e0ccec58.md) · *ft*
 - [Consumers face more pain as companies threaten price rises](f2d0d112-6e04-4f88-878e-30cb34ce1c2a.md) · *markets*
+- [How not to defeat antisemitism](5cdfa840-06c9-4493-a54f-3175d889225e.md) · *ft*
+- [Golf must be careful of soaring prize money, says head of R&A](03cd7899-6f4b-4d05-8601-fa21d20fa144.md) · *ft*
 - [Quantum computing moves closer to drug discovery with enzyme study](6d51a62c-433b-4334-a713-995c1ef1255c.md) · *technology*
+- [Transcript: Disney’s new CEO faces first challenge](57ba52e2-1648-4706-b410-e2723f4eea49.md) · *ft*
 - [Join FT Alphaville for drinks this Thursday from 9pm at Market Place St Paul’s](78639475-5a87-4e3b-9b6d-b58400634a4e.md) · *alphaville*
 - [FTAV’s further reading](69ef3294-d714-4a9c-8692-6d3d388f104c.md) · *alphaville*
+- [Trump’s threats give EU pause for thought ahead of US trade deal vote](80285a2f-e765-49fe-9f18-a6304acb723e.md) · *ft*
+- [Australia bucks global trend and raises interest rates](be456f7f-ec53-4a9c-9cdd-59a0904579fc.md) · *ft*
 - [Great expectations (for earnings)](83eadcbf-41f4-4feb-a7ee-c8a2a7adea8f.md) · *unhedged*
+- [Vodafone to take full control of UK mobile operator in £4.3bn deal](93996213-44f5-4961-a9b4-e453ccb1e8d6.md) · *ft*
+- [AB InBev says ‘cheers to beer’ as it reports first sales rise in 3 years](26c294a5-8254-4b39-b2ae-068bf1e67209.md) · *ft*
+- [Anti-racism movement is not ‘muted’ — it has been left to shrink](83654e42-977c-4aa3-91fb-13fa4b6ef41d.md) · *ft*
+- [Volodymyr Zelenskyy calls Vladimir Putin’s ceasefire appeal ‘cynical’ as strikes continue](c5de8705-9b6d-4532-8909-a765723f832f.md) · *ft*
 - [US bankruptcy fights are heading to London](8ed5c126-a98f-4743-9b8f-086e26026569.md) · *markets*
+- [Padel is a new cash cow for farmers](d823b560-971a-4b47-b9d0-24570122b69f.md) · *ft*
 - [How a beer tax fuelled an Australian debate over energy exports](2c553105-a23e-45eb-aff6-4e2c6cc16ac1.md) · *markets*
 - [The growing risk of a ‘non-linear spike’ in oil prices](8ebecab1-552e-4e12-96cf-c36d738aeb2e.md) · *alphaville*
 - [UK long-term borrowing costs hit highest level since 1998](755ebf5e-566a-4209-811e-f277a456fa6f.md) · *markets*
 - [Google, xAI and Microsoft agree to US national security reviews of new AI models](c4435dd4-00c0-4270-aab9-3c7ce1ae45f6.md) · *technology*
 - [Coinbase to cut jobs and rebuild the group as an ‘intelligence’](537d5e8e-9f33-481f-826c-e6744582f294.md) · *markets*
+- [Romanian PM loses confidence vote as Socialists team up with far right](d6626774-3582-4670-9d75-d654c0a85c31.md) · *ft*
+- [Labour urges Greens to expel candidates who have spread ‘antisemitic hatred’](043f616a-6f66-48f9-84ea-0ffcfb911f7a.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](1c8622ce-5606-498d-8d9d-f31d5c153f73.md) · *alphaville*
+- [Fragile US-Iran ceasefire on even shakier ground after latest strikes](5576efcb-03f1-4bf5-904c-9914850b24ee.md) · *ft*
 - [Glencore zinc smelter hit by deadly explosion](358dcf7c-a457-4e52-a5be-0e0a3e2765a5.md) · *markets*
 - [Defence group CSG rejects short-seller’s IPO disclosure claims after shares slide](3510474d-9f24-48c6-9169-05c77fb3acee.md) · *markets*
+- [Does the art market need AI?](31eb80e2-97b1-4825-9e06-84969565e18d.md) · *ft*
 - [KKR at 50: ‘It used to be easy in the old days’](adab7c6b-04e8-4a38-9da9-1aa09b3fc77d.md) · *markets*
+- [BioNTech to cut fifth of workforce as it winds down Covid vaccine production](0fbc1119-4864-4904-8bd9-3af960696ba6.md) · *ft*
 - [Meta and Zuckerberg sued by publishers over ‘massive’ copyright infringement](079ef5b2-5c68-435f-9f67-e02bd9073610.md) · *technology*
 - [Norway to reopen three gasfields closed down last century](cd4c728d-ef3b-4f17-bca5-414703974ad6.md) · *markets*
 - [SEC moves to scrap quarterly reporting requirement](3560d1e3-8271-453f-84d6-4a875b9efd98.md) · *markets*
@@ -31,7 +65,9 @@
 - [Bypassing the Strait of Hormuz](ce817c4b-f950-4a65-b182-9ab5c770e2cd.md) · *markets*
 - [JPMorgan and BlackRock bosses play down talk of AI bubble](ce8a1b9d-1427-472f-9585-294c7af2e0fb.md) · *technology*
 - [Global oil reserves plunge at record pace as Middle East war strains supplies](3beeb26f-6c35-46a9-b116-42edbe6552fd.md) · *markets*
+- [When rare viruses return](9e2d46b4-b19d-4f8e-aa2d-fba33a6b8cfb.md) · *ft*
 - [Public and private markets vie for gains from AI job disruption](48ed933a-94de-43cc-a2ff-773ee0adae4a.md) · *lex*
 - [Meta plans advanced ‘agentic’ AI assistant for consumers](5b48360c-53f2-444a-80a8-f7034750fd62.md) · *technology*
 - [Are AI stocks the new railroad bonds?](f9cad13c-0635-4a30-b286-c2713fd6ebca.md) · *markets*
 - [Apple reaches $250mn settlement over delayed ‘AI Siri’](f2c6a27e-8ed9-487c-9384-7e0f0dca3061.md) · *technology*
+- [Transcript: Are AI stocks the new railroad bonds?](298e5e10-64bc-40f6-8fea-ec5db9002c1e.md) · *gillian-tett*

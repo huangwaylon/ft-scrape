@@ -1,6 +1,6 @@
 # 2026-01-07
 
-103 articles · [January 2026](../README.md)
+105 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,261](0043a98e-0823-4fda-a484-9f403fde9dd8.md) · *ft*
 - [Trump topples Venezuelan President Maduro and vows to take control of the country’s oil sector](86e26122-b14b-4e55-919d-606f22b566b2.md) · *ft*
@@ -9,6 +9,7 @@
 - [Why winning the UK matters for BYD](e2ab91ec-47be-49d3-8c1a-9adc0cfb9a6f.md) · *ft*
 - [China reviews Meta’s $2bn purchase of AI start-up Manus](62f8f2c5-95c7-4437-b0f1-b8ecd507c330.md) · *technology*
 - [Letter: Shakespeare’s three spectacular investments](ac0693d0-80c0-4b6d-9fef-3f7e1d24b1da.md) · *ft*
+- [Letter: Keats and insomnia](8e94145c-03bf-4512-945e-85083047dc71.md) · *ft*
 - [Letter: Data delays ought to fuel bubble worries](2f896f82-93df-416a-bcd4-9b8803a95701.md) · *ft*
 - [Letter: In today’s world, EU can be a beacon of democracy](ca4be1f7-7668-4fea-9fcf-eaef0578e600.md) · *ft*
 - [Letter: Maduro’s get-out-of-jail card](2efc6b20-84bd-458a-9aa5-d3237b98c30e.md) · *ft*
@@ -105,3 +106,4 @@
 - [ICE officer fatally shoots Minnesota woman in her car](dcf1e269-70f9-40d9-92b4-e064a08976cd.md) · *ft*
 - [JPMorgan to take over Apple’s $20bn credit card portfolio from Goldman Sachs](07b1da7c-bac1-4d79-b281-1d2eaaabdea7.md) · *technology*
 - [Donald Trump calls for 50% increase in US defence spending by 2027](d1ed595d-b7c6-40d2-b99d-d1dbe17b213e.md) · *technology*
+- [Trump family’s World Liberty crypto venture applies for US banking licence](468c5f3a-0ab9-4756-85e2-22adb948db62.md) · *markets*

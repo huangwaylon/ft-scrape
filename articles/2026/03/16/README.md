@@ -1,50 +1,108 @@
 # 2026-03-16
 
-82 articles · [March 2026](../README.md)
+154 articles · [March 2026](../README.md)
 
 - [MPs and peers call for major review of UK financial regulation](4dd35bfc-0ff1-4d4f-a8f9-6feb5ce0bdcc.md) · *markets*
+- [China’s answer to Amazon launches rival European ecommerce service](17035508-d34c-4c54-afc5-621adad26d98.md) · *ft*
+- [Letter: A retirement age of 70 is not so daft after all](87e6133f-f394-4ab9-a653-e5df8b024cd1.md) · *ft*
 - [Letter: What AI lacks is human capacity for scepticism](0c61dacc-bc80-4370-a296-4c6f4f2c0506.md) · *ft*
+- [Letter: Where will the wealthy expats move to now?](e05dde41-8c71-44e1-a4b3-91076d557402.md) · *ft*
+- [Letter: Let’s call out American hypocrisy on free speech](f43e5fe6-ddc6-4d20-9eaa-4ce504327d50.md) · *ft*
+- [Letter: EU energy independence must include biomethane](cbfe6f4a-09c2-4150-91ac-e70fd7b91541.md) · *ft*
+- [Letter: Artificial intelligence set to drive gigification of the workforce](96758e2a-bf0c-481d-a52e-ace1b384ec0a.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](049d7e70-1e64-49fc-a755-c944a5fdf27d.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](062f3dc4-5cef-4b4e-929a-89b84b1f23f6.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](089255b4-94c5-407c-8e38-6ce6baab34ab.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](0a2b642e-b9fa-47c9-9bda-f26f922fd9e1.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](0d328258-ce64-4a20-80ff-ef454d3e3d6a.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](0ea5f779-8c23-4e63-8e9f-0f85406fc2ea.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](11b47e3e-fcda-4e8b-a79b-279e1aa13900.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](14924f62-e54f-48d5-b616-84a4ad2b6552.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](14f5ddf5-e8eb-45fa-9db6-e3e2b58f4aab.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](1d0f4cec-f60c-4564-a090-c7a0e50e7e28.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](1db49cba-fd06-435b-bccf-a1cd8b73192e.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](22d438db-415e-4f50-bcfe-c7acd8d96d6b.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](273716bd-d0bb-44fe-ab17-73ab0098fe0a.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](2b677ff9-2b5a-4649-9e3a-c328983a694b.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](2db9047e-081e-48dd-989c-4129281ba6a5.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](35a07cb7-109c-47a5-a85d-7701fa7becf4.md) · *markets*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](3832f6e1-486d-430d-afe7-c3136918174a.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](3ccece60-9bf7-48fb-b984-7389ceb4625b.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](518f0801-b4b5-4e91-9f67-c9cd4034af93.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](5fcb10e8-b101-4d49-82b8-04ecfce4c24e.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](67d0ebea-54b1-45c1-9e70-7ed7353e073e.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](69dc9033-5a4d-43d3-b17a-50dabe5ac7ef.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](6a1b6194-dea8-40b3-a2bf-75d57330847a.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](78e5d80b-7fad-4d89-b53f-c9fb2d95bc5b.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](7be74ea2-034a-4afe-8966-ae42b4c7b11d.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](875c1f8b-4d18-4115-9dfb-4f53abb426fa.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](8b1b7aea-88f1-44b7-b40a-92e86dd55da2.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](8dc515d6-39c4-41dc-a13a-7afda5d624e2.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](94f83d7a-249e-4718-ab72-c604f121fdeb.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](9fb7aeb0-2a05-4bbd-a8a1-60fc4b7e5257.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](a71524d3-5890-4382-966a-71c54122d1cf.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](ae12e6d3-fa83-4bf7-acc2-319cfab94757.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](ae7133eb-bbc5-42e6-9164-9c27287d5c3d.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](afb62083-a586-4893-9386-32ecc301664d.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](b39c040a-ad59-496e-8c3f-dcbe15e86175.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](b39de0f0-0663-4a3a-9f02-770d662e34b7.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](bb913c6b-4209-417d-9c56-5cac2a527dfe.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](bed773b6-425e-458a-aa09-4f719c713b7d.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](c62a517b-32d5-46e4-b80e-05ea83fa1280.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](c95440f7-31d0-4aae-b7f3-87036b2c6652.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](de466c73-bc3e-4913-8fbf-7dda829fb10a.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](deb6262d-358c-47d9-bdb7-dd8ab395be78.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](e4e4840f-970c-4027-8b2b-bc9e6c760c87.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](e5ca98c8-11d1-4442-9120-86d62f551329.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](ed48c19f-4f63-497c-abee-5610afefe20e.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](eecabba9-b777-427f-9fc8-f6ee6d6d07af.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](f30b4d46-da48-42a7-86f2-e6f5441f0f59.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](f51a812e-c616-433d-a8cf-8c6df5ee1012.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](f8437967-d284-4348-814d-4632d0f715fc.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](f992dacc-30c7-4e5b-9f17-040160f25e43.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](facd1ca0-3b1e-4cc4-bc9d-f18d90076168.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](fd8721b5-7692-463a-8888-83b4dd1dddfb.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](fe3a6010-5dde-42cf-ab38-f3d89f575f2c.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](ffb90ff5-2300-403c-8d71-da79a2ed0f96.md) · *ft*
+- [Donald Trump throws US-China reboot off course with threat to delay Xi Jinping summit](1c827f40-8d0d-4c21-ad5d-3ba8a4a8def9.md) · *ft*
+- [China’s economy rebounded ahead of Iran crisis](660df1e6-0ab4-47ac-9c2f-dd0ed659b647.md) · *ft*
 - [School IB business management class: European alternatives to Visa and Mastercard ‘urgently’ needed, says banking chief](fd6c561a-2d23-4527-8a00-2803ab2eea20.md) · *ft*
+- [School sociology class: Rachel Reeves to slow down increase to youth minimum wage](e90e03b6-ab8a-43bc-8488-dab35ad7db5b.md) · *ft*
 - [School politics class: Government overcomes backbench rebellion to pass jury plan](1ef098b2-a654-4f97-ab40-0373053cabb4.md) · *ft*
+- [Introducing Untold: Opus Dei](2ce91b88-2d4b-42f9-ba85-53df59fa359a.md) · *ft*
+- [New York’s textile scene is having a moment](bf746680-277c-4cca-afa8-e395c19953f3.md) · *ft*
 - [School IB Geography class: Iran war risks global food shock as fertiliser supplies cut](57fd613d-0c5f-4fb9-8ab0-b46923b6d49d.md) · *ft*
 - [School economics class: The breakaway African state building Coca-Cola plants and Emirati ports](ac3acb43-bb54-405f-b046-4bd4cbc547ed.md) · *ft*
+- [The highs and lows of the 2026 Oscars](8a235e80-2319-4fdf-9e9b-786257c59ba6.md) · *ft*
 - [US shale producers not yet tempted by $100 oil](7beacad1-754d-4044-998b-f363899b8c5f.md) · *markets*
 - [Digital devices are dumbing us down, multiple studies indicate](dcd93593-11a3-439a-ab00-577db850cbb4.md) · *technology*
 - [Highly skilled workers have been training AI — that comes at a cost](23c70905-147d-4213-8c30-c43e3bde7fec.md) · *technology*
+- [Accountancy’s partnership pipeline risks running dry](4672e688-19b2-4fd9-9cd9-e18f50d6141d.md) · *ft*
 - [Big bargains and ‘white knuckle’ buying: inside the rise of TJ Maxx](9c8c7b85-818f-4901-ab7a-e176308fb770.md) · *ft*
 - [AI poses risk of surge in cheating in online MBA programmes](b51ea512-e39d-4a20-95e3-21fe36ffca27.md) · *technology*
+- [IE Business School seizes top spot in FT’s Online MBA ranking](c54aa376-d66d-42db-a0e7-b327ff231472.md) · *ft*
 - [Singapore warns of illicit funds in popular low-tax investment vehicles](e32e0819-1664-4e86-b1e1-31fb346ec106.md) · *markets*
 - [Mexico’s beaches tainted by record influx of seaweed](ef1870fb-5a7e-44ad-bc56-5a0c0a21bbdd.md) · *ft*
+- [Iran war reawakens global inflation fears](d4f1c4a8-ed5f-4f2a-8b70-436b93f9052b.md) · *ft*
+- [Is this London’s poshest dustman?](2685decd-c171-4319-960c-be9c82c31b33.md) · *ft*
 - [Stories from the earth, sea and skies — four of the best new books on the environment](83efdf60-7f4b-45df-80cc-df9c79ce7ffb.md) · *ft*
+- [UniCredit’s Andrea Orcel draws level with UBS chief Sergio Ermotti after record pay deal](edd7f2b7-b7ef-4690-86e0-408f4cbc6a4f.md) · *ft*
+- [Always judge a restaurant by its bread basket](333c2445-d11a-4bcd-b7d2-5dd89cef9e7c.md) · *ft*
 - [Business leaders call for housebuilding push to boost London economy](12130121-a3e0-4d3c-b901-e7ad4c2a2c7d.md) · *ft*
+- [Boards must feel they can think for themselves](7e588df9-4a21-4f66-8f77-c40f7b2f5d0e.md) · *ft*
+- [Activist plots London market return 16 years after dealmaking ban](b0d69842-2e40-4941-a472-aea4e5ac2b7d.md) · *ft*
 - [Energy groups press UK to boost gas storage after Iran war price shock](6c2f50fd-c494-4018-a147-ce7750d348d0.md) · *markets*
 - [India’s restaurants stop deep frying food as gas crisis bites](d3fc82a6-abf3-4ab9-ab03-09aea1407d5e.md) · *markets*
 - [Private credit is key to keep Main Street moving](8b8698b0-987a-479a-8e35-fef5533e3be0.md) · *markets*
+- [Syngenta to build $130mn agricultural science centre in UK](46264274-930b-4a41-9d9d-02e1f0b3625a.md) · *ft*
 - [Retail investors pull billions from private capital’s credit gold mine](3103e960-5e54-4cff-a439-b61a77ab21bd.md) · *markets*
+- [Benjamin Netanyahu’s rivals compete to outdo him over Iran](60f00488-ca8f-4bba-b1b1-2b81b7ec2598.md) · *ft*
 - [Canadian pension funds count cost of private equity slump](1dcd44b2-e08c-4d95-99b1-065c84852528.md) · *markets*
 - [Was Revolut’s banking licence worth the wait?](b601b464-a60a-4d12-8c43-b366b949ce0e.md) · *markets*
+- [Unforgettable looks from the Oscars red carpet](2ed195ef-2a88-4719-a304-cfac32d8ace2.md) · *ft*
 - [The UK is struggling to achieve its aims on clean energy](13426cf5-aae2-4826-9700-12f1b4fc96be.md) · *markets*
 - [Rachel Reeves must tackle ‘badly broken’ student loans, Cambridge chancellor says](dc86ce80-86ab-45a1-83ff-abf7cc3a1fb2.md) · *ft*
+- [Transcript: US shale producers not yet tempted by $100 oil](c2d4b8d0-a349-4eb9-8f8f-a1781358d93d.md) · *ft*
 - [Canadian pension funds hit by private equity slump](4312fe00-9257-4cb9-8812-41fbee9c1128.md) · *markets*
 - [India seeks greater ‘chemistry’ with EU capitals as ties deepen](1f7d6555-db58-40d4-8a66-3363db091e77.md) · *ft*
 - [2022 redux?](26ccce4a-9cf2-4640-b22f-0c91104b3e50.md) · *unhedged*
@@ -54,8 +112,10 @@
 - [British Airways cancels Dubai flights until summer](dcbf9a60-8662-4404-9d27-4f8b81f4bd57.md) · *technology*
 - [UK should avoid using subsidies to cap energy costs](3360b337-6c7e-4e63-8241-7740a76912b2.md) · *ft*
 - [Hellish new planet identified beyond solar system](2bc3a043-acee-42e8-95fb-819a4d9eed8d.md) · *ft*
+- [Thames Water creditors offer £6.55bn in new debt to take formal control](64a6456c-6f33-49ce-a3ab-72b434ae8337.md) · *ft*
 - [Wall St underestimates private capital problems, says top credit hedge fund](f77b2891-5d83-47a1-a328-1b526073a266.md) · *markets*
 - [‘One day chicken, one day feathers’: why US shale producers are not cheering $100 oil](90b8c6bc-ab59-4e4c-8b3c-ab5117d48804.md) · *markets*
+- [Five handy gadgets for EDC (everyday carry) enthusiasts](5de6e752-0f7a-4f7e-968f-86486e08726e.md) · *ft*
 - [Is Hong Kong’s art market (slowly) bouncing back?](7855a215-6e29-4197-bed1-f45a13cf214f.md) · *ft*
 - [Et tu, S&P 500?](59adbe42-ca30-47f3-9cda-5415945e9368.md) · *alphaville*
 - [Donald Trump starts putting his new tariff wall together](4b406828-3966-4c5b-a17b-fc612fc4fce7.md) · *ft*
@@ -63,24 +123,36 @@
 - [AI is spreading disinformation in war and markets](ceb33440-e0bd-46da-9be0-d4ac27d5a19a.md) · *technology*
 - [What do we really gain from no-cry onions?](e09f4061-25b1-4d0f-83fd-d4b1a7473f86.md) · *ft*
 - [Reeves to pledge £1bn for British quantum computers](70513b0c-b3cf-4db2-8103-7c9f14b63c10.md) · *technology*
+- [Donald Trump launches fresh attack on UK’s ‘terrible’ Iran war stance](7b790f92-43eb-4471-a672-9949816ae21e.md) · *ft*
 - [Prolonged Iran war threatens to magnify economic pain, BIS warns](1191abf0-9de7-488e-b42f-35aa10059416.md) · *markets*
 - [CRH to ditch London listing entirely following New York shift](235b9c0d-f1ff-49a5-a408-c915dc3327c1.md) · *equities*
 - [And the FTAV charts quiz winner isn’t…](c6261c0c-40e1-42ed-a0fd-774b989d6e5a.md) · *alphaville*
 - [Chelsea FC fined £10mn for secret payments during Abramovich era](e2050394-5d4c-458f-bf3b-7b1358c19d17.md) · *ft*
+- [Race for fusion intensifies as UK opens flagship project to investors](b21a5e34-b5d3-4462-a30a-7704b7b520bd.md) · *ft*
 - [UK plans to curb powers of financial services watchdog](3a65980c-fda6-4ed0-bb84-b14675443beb.md) · *markets*
+- [Poland to use EU money for drone defence despite president’s veto](954710e7-2c15-4ec9-9e84-b28d323eb898.md) · *ft*
 - [Chess: Edinburgh schoolboy, 15, upsets English favourites to win British Rapidplay](d7c34db8-e0ae-4d3c-b93a-1d8770818ea4.md) · *ft*
 - [Bank of America settles lawsuit alleging it benefited from Epstein ties](b87c516f-efb6-4d9b-be17-bccc97f4f717.md) · *ft*
 - [AI world models need to understand cause and effect](5e8a8567-fcc4-4863-8473-4a5964f93acb.md) · *technology*
 - [Labour must not lose my generation of voters](53f66cdd-0ca1-45db-bdc0-a74e6b52c651.md) · *ft*
+- [Pat McFadden vows to press on with UK welfare reforms in bid to boost employment](9219fecc-4f12-4c79-bf06-e4516894396c.md) · *ft*
+- [BBC seeks to have Donald Trump’s $10bn lawsuit thrown out](a4c14c9f-9bec-4988-ac18-963b7ad16bd6.md) · *ft*
+- [White House chief of staff Susie Wiles diagnosed with breast cancer](efe86228-e02d-476c-b996-d2df9642601f.md) · *ft*
+- [The Other Bennet Sister TV review — a sweet-hearted sideways take on Pride and Prejudice](b7fb395c-75aa-43e2-8875-390798e7b57a.md) · *ft*
 - [LME halts trading in ‘technical outage’](8f2c2878-72b1-4325-8a68-c028fe76ca63.md) · *markets*
+- [Biggest Nato allies reject Donald Trump’s Hormuz armada demand](ab860148-6d39-403b-a810-a906bd9ce414.md) · *ft*
 - [Andrea Orcel’s brash M&A tactics inch UniCredit closer to success](d0b23509-7189-4fd4-804d-6abd40cdbde0.md) · *lex*
 - [Opus Dei: inside a controversial Catholic group](596f62c4-530d-4e9d-992c-80dd8bacbd3d.md) · *ft*
 - [Iran earns oil windfall as US turns blind eye](35e815ef-46f3-4169-a39d-cc6bafdfbc1c.md) · *markets*
 - [Trump’s coalition of the unwilling](6e7fa5d6-8e85-4cb9-94f4-44339d53dc0f.md) · *markets*
+- [Video explainer: Five ways the Iran war could end](eba6a308-013e-4fd9-bae8-3a26e5628c3b.md) · *ft*
+- [Close Brothers plunges as short seller claims it understated UK car finance risks](e2386fb4-c8a9-44b5-9086-eb156d07dc7d.md) · *ft*
 - [Nvidia’s Jensen Huang predicts $1tn in AI chip revenue over 2 years](205591d9-2785-4897-808c-739dc223b3d0.md) · *technology*
 - [Cuba hit by nationwide blackout as energy grid collapses](ebc459c6-6cb5-46db-8fac-41b6a288977f.md) · *markets*
 - [EY executive takes another top post at US audit regulator](f1896ef0-021d-4319-bdd9-c3d1ce64f3cf.md) · *markets*
+- [Angela Rayner aims to reassure investors with City charm offensive](a1ff7cdd-1ba9-422b-8890-8445d97796b3.md) · *ft*
 - [US diesel prices soar to almost $5 as Iran war pinches global supplies](978ce866-76a3-47b2-9219-9ee8ec0e587c.md) · *markets*
 - [The SEC is looking for a new head of ‘enforcement’](964c6b34-0102-4378-bf5f-5e6e5809a2bc.md) · *alphaville*
 - [Congress may have picked on the wrong brokerage](e2e9b37a-ab77-4ac1-9aa9-c1c5cf7f47bc.md) · *alphaville*
+- [FirstFT: European allies reject Donald Trump’s Hormuz armada demand](5e3ce0c4-aa25-46f7-995b-395804768557.md) · *ft*
 - [Reeves to say she will back compulsory purchase powers for Oxford-Cambridge corridor](3c4e8071-808c-458f-ad2a-76c6bc167878.md) · *technology*

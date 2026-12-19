@@ -1,8 +1,9 @@
 # 2026-01-10
 
-57 articles · [January 2026](../README.md)
+58 articles · [January 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,369](026d4d26-424c-4b8b-892b-8a44f98ca9ee.md) · *ft*
+- [FT Crossword: Number 18,264](c0de7372-57dd-466e-935d-b0acd0b5beec.md) · *ft*
 - [Correction: JPMorgan’s forecast of AI investment’s contribution to US GDP growth](50611047-e30f-4520-a704-1292c66e8a11.md) · *ft*
 - [Letter: Don’t dismiss the corrosive impact of lower-level crime](ee4f4d99-30fb-4e51-bf8e-00575e8ddb26.md) · *ft*
 - [Letter: Good to see large shoe sizes are not a footnote](44a96cc4-67a3-48b7-8df2-821bcfc9981e.md) · *ft*

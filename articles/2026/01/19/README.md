@@ -1,9 +1,10 @@
 # 2026-01-19
 
-148 articles · [January 2026](../README.md)
+152 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,271](5198916e-7dba-4ec1-bf10-18087d531386.md) · *ft*
 - [Chris Hohn beats hedge fund rivals with record-breaking $19bn profit](c670fa3a-05d8-41e5-9701-8239a9c7206f.md) · *ft*
+- [House prices jump across Britain as sentiment rebounds after Budget](5a449880-0276-442e-b56a-cae505b15bed.md) · *ft*
 - [Rachel Reeves hails ‘golden age’ for City of London after easing of listing rules](e3c9ac38-58c1-4762-91e2-3396946dc0e0.md) · *markets* (equities)
 - [UK Treasury to review wasteful spending by Whitehall departments](2c4871e3-a7c9-429e-a8d4-8cdcb656940d.md) · *ft*
 - [Letter: Silence is golden](ec5fb9d1-8926-4531-a1ae-0544b6019008.md) · *ft*
@@ -50,6 +51,7 @@
 - [How could Trump’s Greenland tariffs hit individual EU countries?](5c85d4af-4874-43cc-a1f5-f3f1f6664c70.md) · *ft*
 - [Is Venezuela’s ‘compliant’ new regime sustainable?](2e9fbac8-4464-42f4-a86e-c781327d76f3.md) · *markets*
 - [Transcript: EU readies retaliation for Trump’s Greenland threat](8932a9fd-d5a4-4a78-ab73-5e6d742a2fa4.md) · *ft*
+- [Investors pull billions from private credit funds](77f986f6-e187-48eb-9c04-d8d912631637.md) · *ft*
 - [Europe braces for the transatlantic relationship’s toughest week](f58ec815-4e4b-4ac2-b266-1f4cd0c50d30.md) · *martin-wolf*
 - [FTAV’s further reading](8e247c88-c715-4c0f-87ce-8dfd43c2be2d.md) · *alphaville*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](0ab3b712-5558-4385-b91e-92809e90fec1.md) · *ft*
@@ -69,7 +71,9 @@
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](54b5ca3e-a0b7-4fb2-98dc-e081adeed5dd.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](5b6dbb8f-1250-470d-b862-bd070cd71ba5.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](65583dcb-7e3e-418b-add4-f9eaee4a9df6.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](6d384fab-919d-4a96-b668-851e9370908c.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](6f6f4e44-6fa3-41cb-b47c-57101b33ed8d.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](71c6cdfb-740a-445a-9a67-610785bba6d6.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](73072dec-2a99-4dcc-8b37-62ff1a8fa3c6.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](74a5d285-26ea-4f8d-afa2-6bb4b24a7164.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](7660752c-d1a3-48d5-adc1-bc460a5a6430.md) · *ft*

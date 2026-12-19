@@ -1,6 +1,6 @@
 # 2025-11-07
 
-126 articles · [November 2025](../README.md)
+127 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,207](779a508b-c19e-40e8-8a2f-f2b52407763a.md) · *ft*
 - [Delegates gather in Amazonia for Cop 30](665bd766-ff33-465a-b698-561bd854aaa7.md) · *ft*
@@ -113,6 +113,7 @@
 - [Sequoia’s ‘imperial’ Roelof Botha pushed out by top lieutenants](0f16e194-5e9b-4486-988e-6f90f927b153.md) · *technology*
 - [Does the Democrats’ election sweep change anything?](89a477f0-1ba5-4989-87ad-f3fe157df8ca.md) · *ft*
 - [Tech moguls turned away as Lisbon airport hits private jet limit](90f518e1-907a-4526-9cc1-e405f3ac7be1.md) · *technology*
+- [The UK’s rich tap their social circles to borrow millions quickly](f51546a5-08a8-496e-904a-edc90c4ea3c7.md) · *ft*
 - [Transcript: To tax, but who to tax, that is the question](090df884-e19e-44b9-8d6b-885ec90c4600.md) · *ft*
 - [James Watson, co-discoverer of DNA’s double helix, dies aged 97](283fc6c1-8de8-422c-9cf6-5b7971f42436.md) · *ft*
 - [Donald Trump orders probe into meat groups amid affordability backlash](049654fd-800a-4ab7-bb20-16d8d9a3ca0f.md) · *ft*

@@ -1,13 +1,19 @@
 # 2026-01-30
 
-121 articles · [January 2026](../README.md)
+159 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,281](0c30e5b4-b948-4f84-b7a8-7c3395e7a5c9.md) · *ft*
+- [HSBC targets Hong Kong IPOs after missing out on listings boom](77686338-b041-4fd1-8612-7d1d097b8cb9.md) · *markets*
+- [Correction: Lord Jason Stockwood](496a6467-1cca-415f-ac26-4e9af07b93d0.md) · *ft*
+- [Letter: China on Ukraine: ‘We’re impartial and objective’](83fa255d-c420-4bea-a5e2-e1898726d393.md) · *ft*
 - [Letter: The scenario that economic warfare experts fear most](0302a889-a6ba-4ee7-abda-63ab4fc1177c.md) · *ft*
+- [Letter: EU and Russia — how the cyber battle lines are drawn](5d70e6b0-ea72-41b7-a561-3be2b79d00b4.md) · *ft*
 - [Letter: January is the start of a wave of riotous nature](a4ba7dc2-27ee-4420-877c-b555226284de.md) · *ft*
 - [Letter: A portfolio manager’s portfolio manager](4dba631a-cf92-473e-adc6-47f5bb43362f.md) · *ft*
 - [Letter: There’s a lot of hype around small modular reactors](085e92e6-2f7f-4381-9416-0aa59fa3a36e.md) · *ft*
 - [Letter: Why investors might demand a higher equity risk premium](206d55fa-932c-4671-80e1-237c2e3a102b.md) · *ft*
 - [US shutdown avoided despite stand-off over immigration enforcement](4b9a6a44-a1f4-43c8-8ef2-05acb64fb3a9.md) · *ft*
+- [Donald Trump preparing to nominate Kevin Warsh as Federal Reserve chair](e227d99a-3144-465a-8108-209fb7d433cb.md) · *ft*
 - [US threatens to ‘decertify’ Canadian aircraft as rift with Ottawa deepens](4c3331b9-3c83-4292-a5b8-86b4d62ebf69.md) · *ft*
 - [Donald Trump sues the IRS and Treasury for at least $10bn](7488b3d8-600d-46a4-9fa9-115449b4ed55.md) · *ft*
 - [School politics class: Thanks Donald, Europe will take it from here](07477e70-36c2-4893-bf83-344043d177de.md) · *ft*
@@ -20,6 +26,7 @@
 - [Blackstone lines up huge IPO pipeline](ac45aaab-c09c-4ac9-bc3e-db0f3f9d8337.md) · *markets*
 - [Sophia Al-Maria quit the art world. Now she’s back for one last job](13596b0d-3ddb-4d87-a89b-508b2444a581.md) · *ft*
 - [Gaming’s most masochistic skill? Mountain climbing](8d23a14a-aa1f-4ef7-9577-070d6004a1e6.md) · *ft*
+- [How SocGen dragged itself back from the brink](2b9579c9-b972-4a36-9f01-51f49856271c.md) · *ft*
 - [The trees to plant now for a hot, dry future](e7f39f22-3553-4d60-bd0f-5f69f20fd69b.md) · *ft*
 - [Bike lanes vs narcos: French mayors step up fight against drug gangs](3b85a319-14f1-4e55-bff4-facaa0abefeb.md) · *ft*
 - [Chase Cohl: ‘My style icon is John Lennon’](9066389b-7d35-43e4-8273-6fc26eb96656.md) · *ft*
@@ -30,15 +37,22 @@
 - [Hedge funds’ correlation with stocks sparks fears over lack of crash protection](8c1d9cfe-1d8f-45d5-9ab1-57fb203a170c.md) · *equities*
 - [Syria plots mobile phone auction to lure international investors](fc933eb6-c1f3-4fc7-b256-16c230bc9d5e.md) · *ft*
 - [Europe needs to put its money where its mouth is](1ad4c559-ef18-4a11-8cd0-8e880f25a29f.md) · *gillian-tett*
+- [The employees secretly working a four-day week](a9f405d6-7d9c-4d64-8c6c-6e9d4e592882.md) · *ft*
 - [The music industry’s cautious embrace of AI](a6b657ef-1034-4748-92fd-e24b37fb726e.md) · *technology*
+- [Anomaly in UK rental reforms would leave thousands paying stamp duty](c260f622-05ee-4a69-9167-891944cfa518.md) · *ft*
 - [Emerging markets make roaring start to 2026 as dollar slides](bba310b2-af62-4460-83ed-63cfcc110f1f.md) · *equities*
+- [Arab and Muslim powers mount last-ditch effort to avert US-Iran conflict](a56fa080-b7c1-4350-afe8-c2429daf9814.md) · *ft*
 - [OpenAI’s too-big-to-fail fundraising](e267b50a-c0bf-4955-9dc8-bf0327dc9253.md) · *technology*
 - [Big US companies set to lay off at least 52,000 workers as jobs market cools](9953b207-ba0b-4672-9e26-0d0b6f6fa190.md) · *ft*
+- [London’s high land prices need ‘market adjustment’, says housing minister](9daeece5-0d17-40ae-82b6-e2b2d81fd189.md) · *ft*
+- [Trump shifts on immigration raids but Minneapolis vows to fight on](ab0c50fb-afef-4b38-bf8b-29f4140f315d.md) · *ft*
+- [Transcript: How big a deal is the EU-India trade agreement? With Nicolas Köhler-Suzuki and Ajay Srivastava](b47cac78-adbb-4b88-8314-69452490996f.md) · *ft*
 - [Transcript: The incredible shrinking dollar](88c4db2a-7644-4f49-b117-6e9219ef8c71.md) · *ft*
 - [Hasbro’s (alleged) house of cards](b1f26726-957f-4dcb-8182-f3306aee98a9.md) · *alphaville*
 - [Putin’s week-long ‘ceasefire’ will test Kremlin’s appetite for peace](ff3712b9-58f4-4d8c-957d-f13e0c30eff9.md) · *gillian-tett*
 - [Meta, Microsoft and the tyranny of small differences](1a0726c0-c907-49a2-a3e0-095f8d3c571e.md) · *unhedged*
 - [FTAV’s further reading](993ca0e2-bd62-4a4f-b152-787333a1c015.md) · *alphaville*
+- [AstraZeneca strikes $4.7bn China deal to boost weight-loss drugs pipeline](c919380d-3f08-4dde-98e2-64e50b7da293.md) · *ft*
 - [Volodymyr Zelenskyy blames European states for Ukraine air defence gaps](031ee418-f0cf-4919-8e59-63daf47314a5.md) · *ft*
 - [French government blocks Eutelsat asset sale to EQT](e8c5ee5d-602e-4ce0-8954-cc35c50cc2e4.md) · *ft*
 - [Labour lacks the data and modelling to justify its judicial reforms](bb5a0a54-3339-4591-b750-c61c1a3c096b.md) · *ft*
@@ -47,41 +61,57 @@
 - [BoJ faces upside risks to the pace of tightening](c8707fdc-031e-46cc-b9b0-6c7a8c7d8c06.md) · *ft*
 - [Eurozone economy unexpectedly grows by 0.3% in fourth quarter](a54142c6-b193-467e-b1a0-579dddb14aa2.md) · *ft*
 - [FTAV’s Friday chart quiz](a9b12f94-cad2-47bd-9ac9-fef164cae604.md) · *alphaville*
+- [Abu Dhabi folds assets worth $263bn into new wealth fund controlled by crown prince](d3f1db11-c7cb-4fde-9d17-6f9e6c1d5a7a.md) · *ft*
 - [Gold and silver prices plunge as rally goes into reverse](d3260ce9-94b5-4200-80a2-3d90e9031d98.md) · *equities*
+- [Swatch shares jump on forecast of ‘very strong’ growth in 2026](3a8293db-a9c9-4629-90b7-d0d74441cc7c.md) · *ft*
 - [UK services sector holds out hopes for China boost after Keir Starmer’s visit](6d15022a-b4a7-4b5e-8d55-8852d534e13b.md) · *ft*
 - [Word Circle Number 94](7b32fcf9-177f-4d82-8e5c-3a0d8267a684.md) · *ft*
+- [Should I hire someone with designs on my job?](9cbb6dc7-de3a-4409-9fde-aeac7c0cf989.md) · *ft*
 - [Binary Puzzle Number 94](6a09ec25-9193-402c-a83c-93463590f1b5.md) · *ft*
 - [Mini Crossword Number 94](e6ef0954-1d4d-48e2-8c8a-59982a8638d3.md) · *ft*
+- [16 hot tools for the workout cool-down](527fdf0f-86e2-47a8-aaef-7d41108c8b7f.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](0a8234b7-774d-495e-b6a7-28fe7b8b5c27.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](0e8263df-d3d5-4cd1-9c23-1fe221f9bbe2.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](1a27d93a-b015-4430-8615-922ef0ec7627.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](1c8770ea-09db-439f-8552-50983f7018df.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](1fb5c4e7-841d-4b97-841c-273757324c75.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](35e8e6f8-e4cb-4822-9df1-039481c28b98.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](37a554b2-b3a0-4014-9303-63933da94eae.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](3b093417-4970-448a-ad0d-1684f62ce369.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](4147a182-485b-439c-9080-94614fa03f0e.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](44a83c3f-1725-46f3-8ff0-883d9ef89e37.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](44c9a2a4-afdd-478b-a794-a901db307244.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](465672a8-54cd-4946-8fbd-315a70743837.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](4f125cf1-7439-4dbf-94e2-76d3a67416ee.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](50bde837-5856-47af-ba40-579a520da852.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](746106ca-95cf-41cf-a550-5bc1a696c68a.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](8ed93e93-6929-4a68-9bd4-6ce496577228.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](990cacac-fb83-4779-9412-e653b89f50d1.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](9927224a-3607-4860-b8e6-832e5bb2141c.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](9f031cb7-c46e-431e-97c2-f8ccd567009d.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](a656591f-226b-4f42-888e-255a4d04d4b7.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](a99973ff-903e-495b-8f7e-b79f2f12b1e3.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](b32955e7-5a9f-4042-b7a6-5a913ebec6f3.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](b4cbce10-be42-4cea-96c0-db5aae93ea83.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](c641e44b-6bd9-4011-8706-71ddde4d99ff.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](caf0e958-4058-47df-8cee-695792191f97.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](cb3c93a5-a499-4f5c-986d-6d7fe6e35eb3.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](cf7517c3-bf49-471f-9e19-d827d2cf731b.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](cff940a3-a784-4f80-b741-c043243a0713.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](d5cf6e27-3b0e-4aea-b5f2-6433b7ad939f.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](d665bdf1-b42b-4626-a539-2e040f781cb5.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](dc6faea3-48a8-477b-9d6d-6da4e0cd7ffc.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](e893dcea-1854-41c2-9291-575899eac0f1.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](e8aa519b-cb4f-476b-b9e2-5a6de66bf9ad.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](ec48f3d6-f137-49f5-871b-b52d2f02df6c.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](f959bbdd-89ce-4fa7-acca-0c91d473ad6d.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](fcfc4026-d0e2-45c7-87a8-834f9fdbcbcf.md) · *ft*
+- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](feb03a9d-348c-4f2a-8a03-19cd4776ce07.md) · *ft*
 - [Chevron pledges tight rein on Venezuela spending as US pushes oil majors to invest](bb96f8b9-8364-467b-ba1a-423d3030f541.md) · *markets*
 - [Marian Goodman, gallerist, 1928-2026](4e252de7-1091-4a60-9c29-8602cccf4756.md) · *ft*
 - [Donald Trump nominates Kevin Warsh as Federal Reserve chair](a08f1b78-4816-4ff1-819c-e67e59c8d767.md) · *ft*
 - [FT Weekend Quiz: Beyoncé, Trainspotting and Los Angeles](8fcb0f26-3fa7-464c-9a26-b4433aeb894e.md) · *ft*
+- [FT Weekend Quiz solutions](f8e33f8a-3cdb-4587-ace6-a715dc38ce42.md) · *ft*
 - [Custody by Lara Feigel — who gets to keep the kids?](719d75e6-3041-46e3-8d17-5aaf1bbfc6ac.md) · *ft*
 - [Bryn Terfel is an intensely felt Boris Godunov in the Royal Opera’s sturdy revival](29a0f51b-612b-4050-8b50-35a2f1a878d1.md) · *ft*
 - [Who cares about carbon accounting? ExxonMobil](37ad36c2-2efe-40a2-a288-2516f986ce67.md) · *ft*
@@ -91,7 +121,9 @@
 - [Eurozone economy better than expected in final months of 2025](a351ed89-c2d2-4453-a9f5-ec258d4ed527.md) · *ft*
 - [Kevin Warsh, the Fed chair nominee shaped by the 2008 financial crisis](2030acc1-4026-4ad1-81bc-12754389f71d.md) · *ft*
 - [Syria’s Kurds to end self-rule after deal with Damascus](d3c271f5-f9ce-4449-a60b-052f4ca09a5d.md) · *ft*
+- [Actor Riz Ahmed: ‘I want to tell my own stories’](a52b6b45-63d1-4b80-8dea-efb5fee711ba.md) · *ft*
 - [How not to short gold](5bb90955-64e9-4034-ad26-f0c96cb06362.md) · *markets*
+- [Kevin Warsh will pivot Fed to conviction economics](167c5c6b-97de-41da-911f-4f4f8193e620.md) · *ft*
 - [Kevin Warsh is the presumptive Fed chair](bf601fe0-1bc7-41f9-bf45-9eb0ae4dad40.md) · *ft*
 - [What FT commentators think of Kevin Warsh as Fed chair](fe8ab7d7-fd51-4358-b476-720d082287b9.md) · *martin-wolf*
 - [Arise, shadow Fed chair Stan Druckenmiller](c215ea2a-5087-4e17-b16b-c1b3efce2991.md) · *alphaville*
@@ -109,10 +141,13 @@
 - [Israel and South Africa expel envoys in escalating dispute](91969aef-5160-46e2-a1d4-4d62bf20e91f.md) · *ft*
 - [Jeffrey Epstein sent thousands of pounds to Peter Mandelson’s husband, emails show](c950f80a-3946-4986-b7ec-e0c61e628049.md) · *ft*
 - [We will use EU summit to further unwind Brexit, vows Keir Starmer](a1fda037-da95-4556-afe9-2b2bfef9aac6.md) · *ft*
+- [Clean cooking start-up files for insolvency after clash with Kenya](dc8d168f-23dc-4f41-9526-bd703e7d8921.md) · *ft*
 - [Revolut’s Storonsky reverts residency to UK after filing error](56798063-990e-4fc5-8240-a624889f5ebc.md) · *markets*
 - [New Dutch government to raise ‘freedom’ tax for defence](cd27e744-b52c-4b4b-baee-2a54b396c5f9.md) · *ft*
+- [Epstein emails on Bill Gates released by justice department](cb16718c-7e03-4d0e-ba29-a3c5604dbab0.md) · *ft*
 - [The next Fed chair still has a lot to prove](18784bcd-e812-4ec9-8e7c-cb84c750f32c.md) · *ft-view*
 - [The memory market melt-up is only getting wilder](fe9c74eb-7207-4206-8963-be1f06a06cb5.md) · *alphaville*
+- [Directors’ Deals: Fintel insiders boost their exposure to the tune of £855,628](6ecd4242-ebae-4c59-89c9-373c427fbcae.md) · *ft*
 - [Stockpickers: Ilika, Microsoft, GE Aerospace](cbdee34e-29b6-44f3-aaf4-176bed411340.md) · *technology*
 - [Ronnie Scott’s has had a revamp – take a first look](8c408edc-b730-4161-9210-db94253a9b51.md) · *ft*
 - [Elliott exits lucrative AC Milan bet in €550mn refinancing](fc1947ae-2554-4f93-8257-35f05b0e24f6.md) · *ft*
@@ -121,5 +156,8 @@
 - [Warsh cycle](4e8939eb-c235-49a1-981f-c8b935dbadf5.md) · *ft*
 - [Drax manager questioned public statements on wood sourcing, tribunal documents show](6913f97d-9065-42dd-b01f-d75f084e5278.md) · *ft*
 - [Trump’s immigration climbdown. Plus, a new Fed chair?](e88c77ed-39fd-4afc-a1c5-93c98f2c1628.md) · *ft*
+- [Transcript: Chinese whispers — at home and abroad](f8536698-eb27-4ce0-ba33-58073b32ff38.md) · *ft*
+- [Starmer’s China trip thaws relations with Beijing but spurs criticism at home](78c96247-cebc-4cf1-af5c-5ea53ec32492.md) · *ft*
 - [Donald Trump nominates economist Brett Matsumoto to head statistics agency](3acdf81d-c94a-4438-a35f-23cfa75ca3b4.md) · *ft*
 - [Epstein helped former Prince Andrew pay off member of ex-wife’s staff, DoJ emails show](d9c81261-a7ac-40ae-956c-a8a9b6e57ab8.md) · *ft*
+- [Veteran EY partner appointed to lead US audit regulator](99741594-0fb9-416d-bdd7-d0d6faa2283a.md) · *markets*

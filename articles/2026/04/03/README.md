@@ -1,26 +1,52 @@
 # 2026-04-03
 
-22 articles · [April 2026](../README.md)
+48 articles · [April 2026](../README.md)
 
 - [Oil cargo prices surge as fears of supply shortage grip market](a121ee37-dc4f-44da-a6fe-ecbcd71110f3.md) · *markets*
 - [Robert Armstrong on coining the Taco trade](4e3e20c3-5ccf-44ce-9a62-037ff9305c32.md) · *markets*
+- [How US anti-vaxxers found they were not immune to pushback](905a4d2a-6f8a-444d-b104-8b92eee1d918.md) · *ft*
+- [Self-Help from the Middle Ages — how to cure your lust, sloth and avarice](1d100e72-57ed-479c-bc31-f4b14c0a0c23.md) · *ft*
 - [Fund managers snap up bonds on growth threat from Iran war](397d5395-90d4-40db-8130-740b9bc91f5b.md) · *markets*
 - [Kenya enters rare earths race with Mrima Hill deposit](358f1fdc-d19b-4cdc-b1f9-84b9d2cabb3c.md) · *markets*
+- [Step into the immersive ‘endless summer’ interiors trend](6790b025-83d3-43d0-969e-04ee22157b13.md) · *ft*
 - [Prediction markets: the hunt for the new ‘dumb money’](9b038375-66c1-4c30-80a3-49176e5137dd.md) · *markets*
 - [Insurers turn to catastrophe bonds to offload data centre risks](6aa06e07-b881-4a6c-bfcb-f1ac413cf353.md) · *markets*
 - [How Nelson Peltz chalked up another corporate break-up at Unilever](2152c265-d58c-4309-972a-64bd2ba06b2a.md) · *markets*
+- [Venezuela’s Delcy Rodríguez erases images of past leaders](463e814b-2ddb-4655-8680-802458477351.md) · *ft*
 - [Easter eggs stay pricey even as cocoa prices plunge](f6d4343a-1997-4717-bba8-be149c7e7947.md) · *markets*
 - [Credit investors flee to safety, pulling nearly $14bn from junk bonds this year](45c12697-4d59-4027-80b7-b0c565020d43.md) · *markets*
 - [Leading UK climate scientists warn against new North Sea drilling](5059e45b-3a3c-4cf4-8b44-6cadc92e8422.md) · *markets*
+- [UK gender pay gap widens at Clifford Chance and McKinsey](d9890c7f-bd24-402b-a78a-eb8b799703b9.md) · *ft*
 - [Europe must prepare for ‘long-lasting’ energy shock, EU warns](7d3a6810-b571-4730-aa35-f7bfcacdc242.md) · *markets*
 - [Keir Starmer’s cost of living tsar calls for rethink on fuel duty rise](05d3776b-5cf9-4a0f-94af-1c7e1c56d034.md) · *markets*
 - [The hedge fund billionaire battle royale](7584224e-0a6c-469a-8bf0-1a71fd49f188.md) · *markets*
 - [What’s going on with dollar debt?](c5a34c74-416c-4c90-8fc3-60a1c94d7cd5.md) · *markets*
 - [Trust fund battle shows the limits of the UK’s retail investing culture](dd17d0fc-8ac1-475a-99ac-6f38d0061443.md) · *markets*
+- [The art of the deal eludes Donald Trump in Iran](0f9f2038-7274-4d73-b55e-d8d2f88ee951.md) · *ft*
+- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](14247058-56cf-4322-840a-45ffed7e82fb.md) · *ft*
+- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](19109bb4-205b-43c2-9085-a24c26a14546.md) · *ft*
+- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](2ccde560-69cc-4f14-9756-063b0aef49d3.md) · *ft*
+- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](37f13bee-adce-4832-aaa8-d0304cdbc725.md) · *ft*
+- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](425a3162-4c39-468a-9b53-c5e1ceb98373.md) · *ft*
+- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](af06bf61-5110-453b-a059-11a4acd3bafc.md) · *ft*
 - [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](c860846e-e7e9-42cf-9c26-15ca516169b0.md) · *markets*
+- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](f64c6c92-470d-4a8f-b9aa-79afef3087a2.md) · *ft*
+- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](f8ab05bf-7693-4822-a8a4-43b897da7335.md) · *ft*
+- [23 ways to wear neon](6414a0a1-41a9-44c4-af4d-c7f7ec0b756b.md) · *ft*
+- [French-owned container ship and 3 Omani tankers pass through Strait of Hormuz](b8f995fc-b292-451e-8c9e-3f77c66e070f.md) · *ft*
 - [Turbulent markets fuel record year for Alex Gerko’s XTX](4bd40966-8f9c-4d8a-ae1e-7919316b23c2.md) · *technology*
+- [Rachel Reeves’ ‘mansion tax’ to hit about 160,000 homes, says fiscal watchdog](5f8080aa-6c9d-4106-b359-9c20089c9ee1.md) · *ft*
 - [Investors are betting on AI chaos. History suggests otherwise](76ea6878-d11c-4118-ad98-3b361fcdbb01.md) · *markets*
+- [Management consultants are ruining UK universities](5032f1bd-7196-4636-82b6-16ed040f99f1.md) · *ft*
 - [An inspiring new race to the Moon](bd0d4e04-f26d-4a91-86f8-4aa84f159615.md) · *ft-view*
+- [Author Jay McInerney: ‘I went from being a nobody to being somebody’](ce0fee9e-a403-4d02-907c-e5be322289f4.md) · *ft*
 - [Forget Trump, I’m now fully invested again](35b9db30-e119-4d0d-81c0-b5d05f8a90cb.md) · *equities*
+- [Trump’s poll ratings should worry Republicans](3d01c928-4c4f-4032-9fbf-055cf714586f.md) · *ft*
+- [War deal](231a6269-930f-4c37-8f1c-5af71ed58eb3.md) · *ft*
 - [It’s far too easy to get sucked down a conspiracy theory rabbit hole](688bc0cf-eae3-48fc-a94b-f3d57ec0c61a.md) · *technology*
+- [The great Wall Street relocation that never quite happens](5d2e6897-11e1-4427-a340-7900b0bc6558.md) · *ft*
+- [One year since ‘liberation day’](139d565a-9d9b-4f85-ac89-7d81f282cb73.md) · *ft*
+- [US judge upholds block of subpoenas in criminal investigation of Jay Powell](4741ed38-61c0-4f49-89f3-def3c3e18ced.md) · *ft*
 - [Meta-backed data centre seeks $3bn for campus with novel financing](390545d7-148d-4e88-a56a-ade079a9ed5e.md) · *technology*
+- [OpenAI chief operating officer takes on new role in shake-up](d82b6277-fdd3-4914-a500-2bb39f4a114b.md) · *ft*
+- [FT Jumbo Crossword: Number 18,336](c144c12a-4874-4923-921c-458d855a9af4.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-01-05
 
-124 articles · [January 2026](../README.md)
+125 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,259](faa5e07d-dc06-4498-94a0-e8186d981f1c.md) · *ft*
 - [Letter: West Nally’s Olympics: setting the record straight](b7697f3c-cbd1-4a5a-8cfd-13b33a49e0a1.md) · *ft*
@@ -98,6 +98,7 @@
 - [Baltic countries on alert after series of suspicious undersea cable outages](36bcbfe7-3420-4e1f-a24c-c7c5ef17229b.md) · *ft*
 - [Novo Nordisk launches US price war over weight-loss pills](92d1e079-aac5-4321-9ff7-6d1520bc7096.md) · *ft*
 - [The Chinese way of death](84d0a12c-6ba3-40fe-b7ce-c5cf1bad14ca.md) · *ft*
+- [The year ahead in US politics](87631a91-c038-45b2-a6e3-ee3443c79482.md) · *ft*
 - [US wins exemptions from global minimum corporate tax rules](7d8ef500-a650-4e3f-8130-29e2509de461.md) · *ft*
 - [What is Keir Starmer doing about the cost of living?](19197369-2bc6-4f57-9d05-0b412fd60271.md) · *ft*
 - [UK broadband operator sold to distressed debt specialist](2ca2006f-dfdd-48ce-81c3-1c851c3f3f0d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-11-21
 
-123 articles · [November 2025](../README.md)
+125 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,219](2c0e0703-eba0-4b59-a840-e7d712d1e05e.md) · *ft*
 - [UK consumer confidence drops as public braces for a ‘difficult’ Budget](79a10385-3116-41ed-9efe-98c71f7e9853.md) · *ft*
@@ -50,6 +50,7 @@
 - [US open to dropping EU food tariffs to lower domestic prices](4e55871c-c6c2-4ae3-8dcf-214e7d94fb46.md) · *ft*
 - [The bear case for 2026](d8aec181-3547-4c20-bfc8-a7a74b8fbda7.md) · *unhedged*
 - [Transcript: Did globalisation kill neoliberalism? With Branko Milanovic](7229f955-7cad-493f-b996-182d2f226b11.md) · *ft*
+- [Lawrence Summers’ extraordinary fall from grace](ed977895-0751-4dde-95db-ffd759e0d590.md) · *ft*
 - [UK borrowing overshoots expectations and retail sales dive before Budget](6e1b9b80-868a-4902-9537-dd0bc9ff203b.md) · *ft*
 - [Reliance stops buying Russian crude at major refinery to comply with US sanctions](92e3e6c6-62d2-4c98-8af0-8bac2768592e.md) · *markets*
 - [Transcript: Nvidia’s crazy day](a040d305-e530-4237-adf7-7f6af3f1c1aa.md) · *ft*
@@ -63,6 +64,7 @@
 - [The obsessive fascinations of Alec Cobbe](a5c879e4-3c4e-4662-9168-50ac9cf74a40.md) · *ft*
 - [What to serve at your drinks party? An expert guide](f723c243-9cc1-437a-8ca8-86636b3ad7d0.md) · *ft*
 - [The King’s Troop, an obscure unit of British pageantry, still puts on a show](8a9d7833-27ae-48ce-b835-fd5c406d18e9.md) · *ft*
+- [Ukraine faces choice of losing ‘dignity’ or American support, Volodymyr Zelenskyy warns](069843a4-7f8b-4fb8-a2f5-dc4be258c23c.md) · *ft*
 - [Lessons from Japan’s investing drive for fellow cash-loving Britons](18d1c3f5-b82e-4941-8a47-8d083b052db4.md) · *ft*
 - [Parsing Fed rate-setters’ views ahead of the December meeting](c2b99065-9684-4fad-9caa-e592a15bcdd9.md) · *ft*
 - [How do I learn when to shut up in meetings?](5a0dffc4-7362-41a8-a551-f28d3b22f291.md) · *ft*

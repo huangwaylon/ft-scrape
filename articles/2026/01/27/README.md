@@ -1,19 +1,25 @@
 # 2026-01-27
 
-88 articles · [January 2026](../README.md)
+105 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,278](620c60c9-ebc5-4d88-aea8-e5b68c9d9bda.md) · *ft*
 - [Take That TV review — the rise, fall and rise again of one of Britain’s biggest boy bands](1a0fe915-5d9d-4e3a-8ea7-748d66c28121.md) · *ft*
 - [UK shop price inflation rises to its highest level in nearly two years](d66b63d1-a871-4989-ad0e-244126a4cb0b.md) · *ft*
 - [US health insurer shares fall on proposal to reduce increase in Medicare payments](cd12e11b-6bae-4238-8fc8-e93944578f6f.md) · *equities*
+- [China’s Anta Sports agrees to buy €1.5bn stake in Puma from Pinault family](6ebbab53-8d27-46eb-be1c-197e08f12717.md) · *ft*
 - [Suella Braverman in latest Tory defection to Reform](0ce1ab31-77e8-4e3e-9955-4042497943c1.md) · *ft*
+- [EU to announce ‘mother of all’ Indian trade deals](c9ad35ce-43f3-48c4-b572-7b63fd148dc9.md) · *ft*
 - [Letter: When AI goes wrong and regulators come knocking](489fcc83-53ea-464f-896a-34daf636d40b.md) · *ft*
 - [Letter: Why extending the life of Sizewell B is a no-brainer](48cbfb91-2f25-4b9a-b033-f0946b9359a6.md) · *ft*
 - [Letter: Raphael’s unicorn](7706f30f-bf7b-4bb6-bd28-cc872e6ab45a.md) · *ft*
 - [Letter: America’s declining empire — more Vienna 1914 than Suez 1956](43feb1d5-dc69-4b5e-bfee-7bd1a7402f4a.md) · *ft*
+- [Ford and General Motors in talks with First Brands over rescue financing](e450f865-48ac-40cd-82a4-8581d67139f4.md) · *ft*
+- [Kirkland & Ellis quits as counsel to Altice USA amid Wall Street pressure](a2554f59-b546-44c7-81d4-dfcacb7b2680.md) · *ft*
 - [Why Asia’s currencies have slumped against the dollar](5aa3d80a-e5f0-48c4-9d90-c3085a8254a4.md) · *markets*
 - [US and Japan flirt with joint currency intervention](5cc765e7-f269-41a6-aa6e-84526fab990c.md) · *technology*
 - [The timeless, effortless style of John F Kennedy Jr](dd07894c-7d0f-466b-b746-3461c8807924.md) · *ft*
 - [Business school teaching case study: The promise and pitfalls of biodiversity offsets](22f975a9-68a3-4b80-a0e2-20931504413e.md) · *ft*
+- [Are you breathing properly?](9ea74388-d888-4255-bece-a844ae690801.md) · *ft*
 - [Mike Pompeo-linked mining group pursuing up to 10 copper deals](9bfb84bd-41af-4e9b-ace9-7c6d5bfebb5b.md) · *markets*
 - [Michael Bloomberg tops up climate spending to beyond $3bn](69d6bf8a-bfc7-490d-8529-27301ffc17de.md) · *markets*
 - [How MG got a polish under its Chinese owners](13df45ac-588d-40bb-8bff-27edfe3b5d8d.md) · *ft*
@@ -28,10 +34,13 @@
 - [Big Tech’s borrowing spree raises fears of AI risks in US bond market](8264122b-cb6b-4af5-85b8-3789c3ae3a78.md) · *technology*
 - [Israel to seek new security deal from US, official says](7438e876-9f17-4f8c-9f49-eae85f6f5a9e.md) · *ft*
 - [Netanyahu’s government hosts antisemitism conference with European far right](3eb816d7-1bda-4ab9-9617-470f22c20940.md) · *ft*
+- [US links security guarantees for Ukraine to peace deal ceding territory](8ca0d4fd-fdfd-4aa3-a3a2-90be00d55b9d.md) · *ft*
 - [KPMG partners jostle for top UK job as boss seeks elevation to global role](aad92ea6-da1c-42b6-88cc-5f0f5d12c5da.md) · *ft*
+- [Next’s coming challenge is life after Simon Wolfson](a8ef536c-31d0-49aa-9870-cd486bc6c102.md) · *ft*
 - [What does it take to complete a Mahler cycle? Vladimir Jurowski has the answer](381e984d-6fb4-4bef-bc16-272813839caa.md) · *ft*
 - [Europe is finally waking up to the Trump threat](4b48c0d5-a4f2-410d-a482-4b988e611a6f.md) · *ft*
 - [Government plans to tighten scrutiny of Chinese influence in UK](9bfe5659-751b-43b2-b69d-93d49c845e99.md) · *ft*
+- [UK launches £20mn fund for military tech start-ups](e19b01df-3ef3-4510-8594-86d58a907260.md) · *ft*
 - [Carney, Trump and the power of a good speech](1b23eeb6-03a2-42c8-9d02-60c672ad6298.md) · *ft*
 - [Private credit firms sell debt to themselves at record rate](c071fa65-5517-4224-90c9-d73718165367.md) · *markets*
 - [Transcript: US and Japan flirt with joint currency intervention](e0ae526f-760c-474d-96ee-edb8b68e7740.md) · *ft*
@@ -54,14 +63,19 @@
 - [UK needs far faster EV charger rollout to hit 2030 demand](611599ea-9e61-4366-881b-d66126f9f185.md) · *ft*
 - [Business Books: what to read this month](690ed6ac-c775-494a-8528-9439b17eb84e.md) · *ft*
 - [US health insurer stocks plummet on Trump Medicare spending plan](02bc222e-4a66-4440-adb8-517c3ebdc0c0.md) · *ft*
+- [A History of Modern Syria — the people at the heart of their own story](7ffe99ef-a186-4e5e-9076-8d4fc45e5df7.md) · *ft*
+- [US solar sector navigates loss of crucial tax credits](7704e28a-5ec3-4921-acc7-bbbd1fb97980.md) · *markets*
 - [Donald Trump, the Fed and Newton’s third law of motion](86226073-0ae8-4fca-97a6-bf021e04aabe.md) · *ft*
+- [The Chinese company that went from contract shoemaker to betting on Puma](b0b0308d-caca-46a4-acb1-9d0cc35f2212.md) · *ft*
 - [Andy Burnham’s Manchester and its rapid revival](606d9768-2beb-4e91-9fd6-7bda2d32aaec.md) · *ft*
 - [Boeing reports highest quarterly revenue since 2018](38836a1d-1308-4bcd-9973-78124b145b65.md) · *ft*
 - [Venezuelan insiders and exiles tussle in Madrid](05560864-27b2-451b-9662-c72f96ff358a.md) · *ft*
 - [Who’s been buying all the gold?](a2539a6a-284a-40be-a77c-b91ed5bb2a65.md) · *alphaville*
+- [Spain’s unemployment rate falls to lowest level since 2008](ee2b05f2-3cf1-4d45-874d-3552a5f43555.md) · *ft*
 - [UAE launches ‘sovereign’ open AI model to counter Chinese rivals](465c717b-af26-48c1-a530-e9e6d313f96a.md) · *technology*
 - [ICE backlash intensifies amid immigration crackdown in Minneapolis](f137ef58-0b12-4f09-902c-4ab61eccf80e.md) · *ft*
 - [Fed set to hold rates ahead of renewed focus on its independence](0e01754b-049a-433e-a601-ada24e703064.md) · *ft*
+- [Nigerian military officers face trial over alleged coup attempt](98f0d763-89f1-4c08-9bbc-c48f7d2edb8b.md) · *ft*
 - [Reform UK picks Matt Goodwin for Gorton and Denton by-election](550c3c74-36a0-427a-bc13-16e6b99c1330.md) · *ft*
 - [Top UK universities increase their reliance on China for overseas recruitment](9db6f60d-2229-4cbd-985c-72e789a453d2.md) · *ft*
 - [Sadiq Khan in push to boost London’s nightlife](11670965-3dd5-4041-b31b-1b6f8793c943.md) · *ft*
@@ -73,12 +87,15 @@
 - [Iran delegates emergency powers as threat of conflict with US looms](47d478e7-c2de-4ed6-8e60-e74c0becde3f.md) · *ft*
 - [What to do when no relationship is special](ab6015e5-aca7-4fd9-96f3-89631b6e6ea6.md) · *ft*
 - [Nomura-backed crypto group Laser Digital seeks US banking licence](74b07307-d105-4ce4-9f9d-25b35f242a7e.md) · *markets*
+- [Ralph Fiennes directs his first opera with Eugene Onegin in Paris](444678a3-25d3-414b-9c28-76b836175361.md) · *ft*
 - [Discord by Jeremy Cooper — offbeat](588be7c5-9b7e-49fb-b7a6-5a9d1f9705c9.md) · *ft*
 - [Luxury stocks fall after LVMH delivers mixed results](fa032c0e-c334-4b4f-8aef-b2fbb98c8504.md) · *ft*
 - [Criminal justice reforms will undermine trust in the system](0bc055ea-1bee-421d-8a2d-1a03aa09ae2e.md) · *ft*
+- [Former Labour MP charged with sexual assault](873e39c5-36cb-403d-afb6-ddcb02dc8996.md) · *ft*
 - [CVC deal brings American-style alternative investing to Europe](8057242a-da8f-499d-9ab8-c79988632005.md) · *lex*
 - [US consumer confidence plunges to 12-year low](79ebdce7-6fe3-4221-8d17-b36281f61953.md) · *ft*
 - [Intervention will not reverse yen weakness](a36ed1c8-9c13-48cd-beeb-c1e9d4619dca.md) · *ft-view*
+- [Former Opec chief enjoyed ‘life of luxury’ in UK thanks to bribes, court told](49073fe8-839d-4517-a716-9b4816e138a4.md) · *markets*
 - [Anthropic doubles VC fundraising to $20bn on surging investor demand](5e6ee0d4-a313-452c-baac-27b45f5f2de5.md) · *technology*
 - [Donald Trump backs Kristi Noem as pressure mounts over deadly deportation raids](1e5c105b-1373-479d-8a52-6d0a54aaa360.md) · *ft*
 - [CD&R targets $6bn Indicor exit in drive to return cash to investors](d689e02e-0cc7-4b7f-a788-cb7546ec407c.md) · *markets*

@@ -1,10 +1,20 @@
 # 2026-05-28
 
-38 articles · [May 2026](../README.md)
+53 articles · [May 2026](../README.md)
 
 - [Nvidia chief Jensen Huang to join board at prestigious Beijing university](1c567fe9-6df9-4313-902c-c8c65782c19e.md) · *technology*
+- [Record heat for May](ca0a674a-e934-40b5-bbe5-b67f78e84c0b.md) · *ft*
+- [Letter: Oil futures’ pricing masks true extent of energy crisis](89ed82b0-ff96-4609-bad5-d1bcebcb6f94.md) · *martin-wolf*
+- [Letter: Burnham’s bid for No 10 baffles this party member](277c3d1c-a8df-4437-8d94-f2189d60de48.md) · *ft*
+- [Letter: A climate silver lining?](0218e3df-a822-4bc6-9213-c5a053f4b2f6.md) · *ft*
+- [The backlash against AI](c978842e-58e3-4639-bd3b-92ef2d8a4527.md) · *ft*
+- [The parents seeking out quirky preloved children’s clothes](5851e9b8-29cb-4457-972a-a8c5a59512b5.md) · *ft*
+- [Europe’s Climate Leaders 2026: interactive listing](1d4be2a3-e986-40e1-96a4-2ef732ed143a.md) · *ft*
+- [Luciano Giubbilei’s Casa Newton is a Tuscan fairytale](cfe95a13-96b7-411c-8e76-2597307471e9.md) · *ft*
+- [EU must change accession system to cater for Ukraine, enlargement chief says](03be3d61-fc51-4e1d-a595-6c82ab0d0bc5.md) · *ft*
 - [America’s hegemonic glory is under threat](1f088eae-d116-4eca-93b8-283a4695ce71.md) · *markets*
 - [Ukraine is turning the tables](7beeff28-27b4-417a-b1ef-43298f736f00.md) · *technology*
+- [Nicola Sturgeon under scrutiny over embezzled SNP funds](58138094-2edc-4bcd-8c44-2f21ab5c10d2.md) · *ft*
 - [Superdrug IPO would put lipstick on a drab UK retail sector](cb4e00c1-3bfc-4f68-80a5-6b3256bcdf4a.md) · *markets*
 - [SpaceX and the Zuckerberg discount](e0485f5a-e50a-4dea-9e42-3dc38d82111b.md) · *technology*
 - [Rouble’s strength piles pressure on Russian war economy](e04025b9-f53e-4afa-9944-f787bb58125d.md) · *markets*
@@ -12,21 +22,26 @@
 - [Kirkland & Ellis to spend $500mn building its own AI technology](1825bb59-7b28-460d-b009-ee3cea5dbac3.md) · *technology*
 - [Chip stocks race towards biggest gains since dotcom era on AI demand](48cdf575-5509-4b50-a54d-1b767e41be47.md) · *equities*
 - [Exxon fracks its blue state exit](3c9d2424-bd71-4190-98d4-db32f6626ef4.md) · *markets*
+- [Analysts’ views: forecasters dispute market view of likely policy at Fed and Bank of England](5b08f298-f66e-4bd1-a5ea-dea3d7b9b1b1.md) · *ft*
 - [Senegal’s increasingly domestic debt crisis](d345d751-4207-48af-af7d-4e6842b17c3e.md) · *alphaville*
 - [Semiconductors: supercycle or superbubble?](6a46db1b-4012-48fe-8150-14fdf4dcc8af.md) · *unhedged*
 - [FTAV’s further reading](8c801fe9-1e5c-461f-a87a-9e3b40f8b1e9.md) · *alphaville*
 - [AI boom squeezes optical tech and Huawei makes a chip comeback](0d9fe3e2-904f-494c-b10d-6292aebc334c.md) · *technology*
 - [Ousted BP chair hits out at ‘lies’ over his conduct](5befcbca-876a-43bd-adde-a9da7732d218.md) · *markets*
 - [Payments group accused of being ‘Chinese backdoor’ moves staff out of China](b0b16d69-15f6-4c35-bbb4-65633fe863a5.md) · *markets*
+- [A tale of two EU-US comparisons](8bdb63a2-b205-4c21-80b0-4f079236d111.md) · *ft*
 - [Iraq faces summer blackouts](f121e88a-46c7-42e2-a19e-82f5f3df53ac.md) · *markets*
+- [Colombia’s erratic leader refuses to be a lame duck](d7b898c9-85bc-413e-9738-fb0533145019.md) · *ft*
 - [EU fines China’s Temu €200mn for failing to prevent sale of illegal goods](5beb72de-4c60-4f43-89c6-f36f5d7d5e05.md) · *technology*
 - [What made the DoJ go after this particular prediction market insider?](393182f4-26bf-437d-8e82-c9a4bd10ea65.md) · *alphaville*
 - [Ex-SJP partners allege wealth manager took clients without paying](c7f80db3-87f6-49e8-af4c-39998b873fee.md) · *markets*
+- [Garsington’s La traviata is a cut above the average](a2b86ced-335f-4082-9152-5583cd47c8b2.md) · *ft*
 - [Who decides which jobs AI will take?](8ddc4bcb-b2d7-4e0a-b8d2-0f0dc7374f85.md) · *technology*
 - [Ousted BP chair Albert Manifold clashed with company secretary before removal](646c2cbb-dbe4-45a3-a650-2c372a8328f4.md) · *markets*
 - [Why you should enter the FT’s new stock picking game](f46e8fd5-aa43-4357-8331-95a698c4ea61.md) · *markets*
 - [The Pope disrupts Silicon Valley](e98d7451-19ee-472e-9b92-8938eab0e205.md) · *technology*
 - [BP should never have made Manifold chair](bb2e4ffd-c9b1-4f8b-b7cd-66058da2d259.md) · *markets*
+- [Power Ballad film review — Paul Rudd and Nick Jonas in a catchy music comedy with feelings](9d1d5ac3-ecc0-483e-9a04-21fdafd9f8be.md) · *ft*
 - [Germany shifts on EU oversight of financial services](c7507d54-768a-49ab-95e9-06ac13e94966.md) · *markets*
 - [EU wants crisis powers to seize control of chip supplies](9d7d6204-4fc7-4f1d-af05-473c3649efcd.md) · *technology*
 - [SpaceX IPO boldly steps into the unknown of AI economics](f757f67f-a7b4-45ec-a42e-026b986631e0.md) · *markets*

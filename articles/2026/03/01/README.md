@@ -1,6 +1,6 @@
 # 2026-03-01
 
-206 articles · [March 2026](../README.md)
+291 articles · [March 2026](../README.md)
 
 - [Sunday Number 134: News Puzzle](d16c30e0-9479-4395-adf2-1cc99de2653e.md) · *ft*
 - [UK must restore ‘dynamism’ in labour market, says Tony Blair Institute](88dc83b1-4a9b-45ed-85a5-8ddfe9642531.md) · *ft*
@@ -8,6 +8,8 @@
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](00a0fefe-1c1b-4449-a6d4-3846fac50a14.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](01ee0a72-00c1-4fad-88c1-6d45b0873a2e.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](038b0b81-b074-41be-8e3b-e24f9022ca5d.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](042ab19a-936e-4ca4-bdd2-3881f9f94b86.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](065bada4-7bca-49c1-946a-3802aece2318.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](0723c4c1-ed2a-40ee-a76e-425890a7600b.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](07dae27c-ec2d-4323-aace-6d84bfe97c8d.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](0c342176-684c-4f73-8aac-4fa066152305.md) · *ft*
@@ -15,6 +17,8 @@
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](0ec799cf-5498-469b-9c07-b103db0274a4.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](0f3cef34-3c26-4198-89de-0ccce640e96f.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](0fb37232-2e29-412a-938d-9e4433b1ea16.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](118b0d8c-9a41-4fa8-8957-1782584057c3.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](12a21df7-1ff5-4e27-b388-c3764c5b6e98.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](13201c69-316a-4ac4-a2d1-74cce3f400ad.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](139cf7a4-3c85-43c9-bc84-c255af034ce9.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](189e10d4-1913-4721-9d5b-6d7ef7aeb78d.md) · *ft*
@@ -25,39 +29,61 @@
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](374fedc3-0fa5-49c4-a009-ccba1bb7c9cc.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](3761d653-fa58-4b19-a9f6-cab1d7380d7d.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](37e51709-fbcb-4814-9c1d-f03216166267.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](395b46bc-eb52-4265-9d05-8c47b732cbd1.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](3a5fed96-6757-489d-8d76-c44efd8b1172.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](3c386b52-ac16-4dc8-bddc-ce779af0aff9.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](45e8b275-aa05-4dc8-b5cb-abca99bb241b.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](4bc890b8-4656-41b8-b5ee-31dc37acab01.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](4cdea13f-951a-4923-8ebd-d2e9f2372c12.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](55acf18b-6e8f-4e28-99b6-a798c62bda22.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](5659a10e-0f39-47d2-9c63-45b62a1cb466.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](5a2cc858-b88d-4a4d-b906-86e0d4a87d12.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](5aff3d52-4ce2-4e9e-9609-cf3b9a10bb44.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](5f696954-ffb4-412a-a47f-f66cbb8d012a.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](6a306b4f-cd78-4af0-a849-3fe3f2b0aff8.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](6a9236ef-dedc-4173-b50a-13d65e322bbd.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](6e1170c0-4584-419c-9656-1aaa3f52e4d4.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](6e4d6f13-7c93-4d50-ae39-565fff5d9971.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](74ef7755-e99a-4592-9382-2142784f2f43.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](75a81bab-68d5-4cfa-b3dc-be59fa2220a2.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](7613537d-2bea-4067-9ff0-05ed08819bc4.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](76a444be-f72a-43d3-ba24-ccfb2b103c7e.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](7856b96c-7987-4c57-b595-dd96e78df5c1.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](7e5f1dba-a044-443c-a0bf-bc4d71e22a85.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](7ee8b0f9-bbb4-4694-a6b1-7a154af302e5.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](86c4fcc8-b161-4527-a5b5-a0b5d56fd87a.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](8721bdb8-4f7d-440f-aa41-8585ae2fb752.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](8d5c5f8d-f227-4359-a9aa-45af7d909531.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](932c6ed2-ed80-4780-a3ba-2a61c19f17cf.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](967e8032-628b-498b-9c8e-04273e799890.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](9ac82684-f349-4358-a69c-0c1ccad23862.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](9c4e090a-f8cd-477d-b3ad-edbc9d3c3c40.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](9db8930f-bb1b-4db3-95c8-3b1224dc3912.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](9f34276c-8641-4990-b610-bbd61b39a996.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](a4401b38-ff13-428c-9fb9-7a500c8e2b8c.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](a45e565d-4495-4d7a-a5b1-b7b7cf52568c.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](a4ed29e4-0086-40cd-8cee-92d30c28cfcf.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](a617e5e8-511d-46ba-954f-13620a348d70.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](b1189351-9054-4e17-869d-532cf624331e.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](b1e38f68-4746-41cc-a132-1071ce0bf27e.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](b3327900-7331-4880-be09-db1d0bdefb78.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](b56afe6f-0078-41c5-bf13-9d4644d7750e.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](b6313854-b235-434a-b6ca-ed81e5cca143.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](b7c64341-2b33-48b9-ad4e-420c0a94f11d.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](b84f71eb-dab2-495d-9557-6c1c2b8978d3.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](bbf413ee-0d5f-4a74-a308-e041c470712a.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](be8a4b43-907b-4e88-85a6-9919d46614ab.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](c23fc1a5-0e2b-4e4a-b305-48c36973c310.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](c3d0ab06-ad82-4000-bc02-3dcb4197082e.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](c77ff4d6-e862-44b8-92d7-fd0ebd44f14f.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](c9876265-9af3-47a8-a467-958181808486.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](caaf1c49-c767-47be-b19d-835f4f397a76.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](d1353d50-2c3c-4db7-adb3-d5e8d3d1437d.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](d5a925c0-1274-45ca-b125-5bbe18b4d8b9.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](d61a4b23-7c9d-47bf-8017-6a3459689148.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](d6463c76-f189-4682-a955-1b34acd3b59e.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](d6aa960e-2f2d-40e9-9a37-c4deda5afbd1.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](d9842cb3-32c4-4cc0-8669-ded376880b1a.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](db5021f0-6c92-4266-912a-1acb02ea6595.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](dba19ab4-67dc-4ed3-86f1-16b0b443cd0f.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](dc0108ac-8bf2-439f-9b25-8c82c5b3b7ab.md) · *ft*
@@ -68,12 +94,16 @@
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](e406a154-0e1d-4c1f-b4a9-283fb2e37254.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](e45d7dc2-6a5b-4cd8-ab9f-9d6a539df327.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](e688ab75-5312-4b9b-acbf-54d72c6eddb4.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](e7516ab6-37f2-4924-b84e-52eb0d8b7394.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](e8414e80-a8bb-42ee-86cc-c43346d2438b.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](eb04dcb8-ce08-41ea-8999-a3698215b68e.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](ef248baf-3b45-4504-a687-c353c142afd0.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](ef901c3c-1cf6-48af-8730-8914c132d6e3.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](efd624d3-4ca0-451f-ace2-850ca19be13b.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](f0bee0d8-0a17-44e3-9e49-9ccbcca2f6c1.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](f279c5f1-506d-449d-80b5-37c54b31dee3.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](f461f698-8fd7-4d7e-a4f5-b16b553c942f.md) · *ft*
+- [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](f471ed26-181b-4772-baba-eeb1b9545b06.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](f5cea6ec-da77-4327-814b-a9727056395f.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](f93c7868-6d56-4703-b8f9-5d7f6b1b2d65.md) · *ft*
 - [Middle East war day 2 as it happened: Oil flows through Strait of Hormuz dry up, Opec+ plans to raise output](ffd5effb-737c-49cc-b002-6f101b888ec1.md) · *ft*
@@ -86,13 +116,16 @@
 - [Japanese retailers wrestle with Chinese tourist boycott](5f83efe9-3332-4146-89c6-154fa7f5db88.md) · *ft*
 - [South Korea prepares to open door to foreign workers to cope with shortages](eeb032db-dad5-442d-953d-7e4c6023b5fe.md) · *ft*
 - [What a chocolate company can tell us about OpenAI’s risk](3970e901-63e1-4fce-a9ee-736ed8075117.md) · *ft*
+- [Why it makes sense for women to work for women](c9fb697d-5bd5-4e5a-b1ba-d6c3e12a880b.md) · *ft*
 - [Tony Blair Institute trained Gaza technocrats for Trump’s ‘Board of Peace’](49f7bd5e-b370-415e-a8b2-1688186ba537.md) · *ft*
+- [The former African minister in ICE detention](84eaf134-ce9c-4299-9016-7314ddae32e7.md) · *ft*
 - [Lower rates or higher thresholds — how Keir Starmer can make student loans ‘fairer’](407d963d-fb05-422f-9df5-16d3815c6757.md) · *ft*
 - [Mastercard hires Whitehall veteran to bolster push for key UK contract](aee1424a-0d83-49bd-9a92-658e60fddf22.md) · *ft*
 - [The cost of UK higher education doesn’t add up](a3a5b910-9973-4a5b-85fe-ea2a9ddd179c.md) · *lex*
 - [Nigel Farage calls for new restrictions on voting after by-election loss](743da6fd-851e-48da-a02b-9e8ee6db6464.md) · *ft*
 - [Will US payrolls strengthen the case for rate cuts?](2487f357-daf2-44ed-8e2a-42287c221598.md) · *markets*
 - [Janet Truncale cuts staff and trims costs in her first year as EY boss](210149e7-de9a-4975-ad45-0c167bfb9b66.md) · *ft*
+- [Britain’s rising tax on ambition](19c6803e-962d-47fa-8c8d-00fbf1eb9dcb.md) · *ft*
 - [Air travel heavily disrupted following Iranian strikes](5fcfaf76-54e6-41f1-860b-0ca6c6380395.md) · *ft*
 - [Trump has no realistic plan for Iran’s future](437130e7-ed4e-4919-8bf3-ac38c2eed6af.md) · *ft*
 - [What will war in Iran do to the global economy?](31bfc01b-42a8-45f1-85d3-8f973595a456.md) · *markets*
@@ -100,6 +133,7 @@
 - [Iran war will test the vulnerability of oil markets](c213a1d1-333e-447a-b6cd-b2ed896bf477.md) · *markets*
 - [Oil prices forecast to jump despite Opec+ pledge to raise output](160cfda1-fe72-4efe-93b0-042be5dd2014.md) · *markets*
 - [Trump’s epic gamble in the Middle East](e71429a4-c69e-4487-94ff-af5394c831c0.md) · *ft-view*
+- [Keir Starmer will let US use UK bases for attacks on Iranian missile sites](b988499b-1a89-4e56-b0cf-19d5a8ac7111.md) · *ft*
 - [After Khamenei, who rules Iran?](6fe57836-7392-471f-875d-293c7f2db7d4.md) · *ft*
 - [Military briefing: Iran’s new retaliation strategy](f2eae858-a5a4-4c49-9526-e1757a2d55e2.md) · *technology*
 - [China solar boom helps energy emissions fall slightly in 2025](bf9d4b24-909d-49f2-8d3a-65e7cbd93e52.md) · *ft*
@@ -107,56 +141,89 @@
 - [China’s National People’s Congress set for high-tech and low growth](57061fe1-9236-437a-b2c4-28b0ab92f726.md) · *ft*
 - [Business school professors’ picks](ad10ad2a-a3a3-450a-aaff-7900d795fd3a.md) · *ft*
 - [FirstFT: Widening war in the Middle East](b941da01-2dd8-49ce-9c9a-9f9030b2538d.md) · *martin-wolf*
+- [School politics class: Supreme Court torpedoes Donald Trump’s tariff regime in check on executive power](8cf35bba-d26f-48ad-815e-b2b11f979a66.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](018013e0-2d4f-4b2f-b4e5-110e9c13b0b3.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](01ef764d-e7d6-4bea-9fb3-485106f2ca98.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](04c51c42-fc49-4907-9402-a694e6ead65c.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](056e6419-4e57-4acd-a2dc-2b60db764f72.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](066da730-2da4-47ef-be6f-968e3eaf32cc.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](085bc0da-1a47-4057-bd80-1e41eb800f26.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](0cd6e595-9222-474a-839d-93b8aa791529.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](0fd2b843-49cd-4a52-baad-08fcf18dd47f.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](132c7869-d94c-4ce1-9aa1-33dbdf11c094.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](13fba32b-287d-4afb-856f-9b12078596f3.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](176c980e-a9b1-48d0-85c0-7802d47e854a.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](18c7e457-8c2e-4749-9510-b55a22232f31.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](19286bec-c810-49a6-bebf-3614d6f661ae.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](194e017d-bc20-4aa4-996d-00d06416e6ba.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](1c1820ba-0d6e-4202-b16f-867cce98d5c3.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](1caedb56-477c-4fc0-91dc-7935ca81854b.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](1cf99e22-f6cb-49d2-ba49-c0393dc9285c.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](20b8c985-3c2f-4d12-b816-88b276e8c1ba.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](2228de76-7eb7-44d3-a6d5-e23e2c58f06b.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](24238a3c-12a4-4b20-8284-795c5959efc0.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](2507b71b-89f1-4e48-8087-e590bf47d08f.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](2536f556-0111-447c-bbb9-2e0e7725f320.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](25ddfdfa-f6a5-4794-9f57-87caa14cfbd4.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](28655035-5166-4fde-83ff-de178172f08d.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](2a0458cd-b911-48f9-b8d0-00826f01710d.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](2af5e43e-8b24-4279-937e-3595cbe26712.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](2c096153-a774-46f7-ac95-5bd4caab092b.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](2cf56bae-fe0f-4452-82cc-a9e4a52358ac.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](2ed63b58-8a41-42ab-93bd-0a99d1bedd3c.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](32d9bad4-2683-4fef-ace7-48edd33366ef.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](33554f6a-c7a2-4c6c-886c-dcb438063cec.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](33f77f6c-fff6-4cbc-9091-d5238ce8a322.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](393b4961-e456-4950-9dac-d1bc36547a5b.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](3b39e4cb-4386-47d4-bb38-384eb5afbfe4.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](3bae16af-b6a2-4ac2-bf9e-3b4b42b63ded.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](3c99041a-f3b7-4f8d-814f-ff0252e45d65.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](3e345d66-3ea9-490e-a018-2dd64e5fbf95.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](3e8028b9-7304-49b4-a01a-ebe57fb5af7b.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](3f1e5c2b-1989-4413-9005-eb5f48479b8e.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](41c0e372-2836-43cf-abf0-2fe6373be7e0.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](47ecc28a-423d-40f3-be1d-dedab04298f9.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](48f450b1-0fcf-49c6-9f36-badfa7c0c94d.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](493177bf-c446-47de-b6e2-df86e27a90fb.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](4c1eca6a-b857-4a5c-9fda-15058271eb69.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](4d08715d-9ec3-49fe-ae6c-819a9a228987.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](4ee84a23-4817-4e37-b729-de8c72008de9.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5038c396-4b1b-4c38-bf92-1f4d886bdd51.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](510fc6b2-f1b7-4588-b979-df728231faae.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](53116621-97a8-4e92-ab97-0b9f7596eee1.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](58107ebd-4f8d-40bf-a157-d72010ebe5b4.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5b98699d-5d02-40e7-9994-34bb7faf0c05.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5bacfdf5-3b7d-41f3-9f6f-3a22548d77d4.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5c67f491-3346-4da8-a7d6-c4a8ecf6eff5.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5ca2acd8-6707-42fd-9bb2-b07aaaa2d336.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5d940c95-1914-4241-98da-59a2db75ee83.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5ea224d1-cc30-4b5c-bfb0-d5275c219655.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5eaf690a-4b45-425f-a094-606f08fa1555.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5ed2be8d-1f4f-45c6-a3c3-c81ecb8db337.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](5ff924ca-7766-4626-aaec-e479033ba46a.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](60d95289-d4a7-45b3-8eb3-969c279cb47a.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](61f5dc97-f664-404f-aca2-ca4ba6954f40.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](63bb8d82-7db4-48ef-91d9-bb48b71f80fa.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](6415ea36-e009-4ea2-8f4f-b2c158431e82.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](65dc240d-f0e0-48ec-a9fc-650663d31daf.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](6b08d266-d7fc-40b2-a53e-b3e9ca6ea8b3.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](6ded6571-3537-4ea6-b47c-a14599fe7fab.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](6f60b563-cd8b-4430-a7e1-dc8eea2f8ac3.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](701d25e6-53b9-417b-8965-e3ed1d3de768.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](70b7aede-f710-476e-99cd-cbcb7ffa198e.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](712d1231-fd99-402c-b3bc-6b051b4bddaa.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](72f8f912-a85e-4430-83e5-197a61bc9a05.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](748bab8a-f6d1-4ac8-a495-084ed1f3f682.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](76b0c07d-2bc2-4588-9efd-eb2dfce53b38.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](770fc236-5f0e-4f79-bfca-56199516817b.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](776775a3-eb2d-40ce-b8f5-7f9d8843edc8.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](782d6684-39cb-477e-a7b7-158bcb6b05a3.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](78af3284-10ed-47f7-baf4-42d3c883681c.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](7b2a44a1-20a9-438a-abc8-1f5c9d283d7c.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](7b9f77f8-6daa-447d-91c8-f052efc74103.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](7de0177d-9364-404e-b5fc-1a248ec468f2.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](7e5d8cb6-bd95-4155-a5e5-0cca1ae045ea.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](7e83accc-7ac3-4e2d-9e31-768056ef3aa1.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](837e47f4-f520-4520-9b07-4dd48cd2c40e.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](86c27b80-fdd7-49ce-bbfc-a4637ac7ed79.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](87ffb756-711c-47bf-9d03-e012da52b333.md) · *ft*
@@ -168,11 +235,15 @@
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](95ab90f9-79c1-4b62-a6d8-13802293add0.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](96bbafe2-311d-436d-ae66-9ffde4336aae.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](97caa5b8-2e68-4750-a5f6-00396863feff.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](97f5cad4-16b0-4d86-8663-0b6e578cea86.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](988e268f-d47f-4b0b-a041-f9975971157c.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](99cdaaf8-42c0-421b-8312-4d62061dfba1.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](9d0c8df7-dfd6-48c8-9ec6-c1a958fb50f1.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](9f0ea8dc-4516-46e0-888a-fa91908ee861.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](a08ebfd2-f69b-4042-a8da-6cfef75148b4.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](a0adec4e-b04e-43eb-b4cc-e1bd77b556f7.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](a0bfccaf-53dc-4b2a-a712-0397e6fc1766.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](a3cb7e86-5f89-4114-be22-c88902f9be17.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](a7b43ac4-b3b7-4c6c-9271-424aab6b7f3c.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](a8a25ec0-0637-4c25-b910-1473318f1401.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](a8dc58b5-96b7-43a6-98dc-c8d4ed373b98.md) · *ft*
@@ -180,29 +251,43 @@
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](b064bbf9-d332-46c4-b6fe-7e97d3d55721.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](b4805133-0b6b-4370-841b-aea6305f41a8.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](b63c07e3-960e-4307-8a0d-23054c8485f6.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](b844ee2e-ad51-446e-a316-49c8f716225d.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](b9e7b99f-b225-48cb-a3c0-9ba5e611bc81.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](baba4f16-6458-47a3-8d57-3da1cf3b28e4.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](bcc194d6-62bd-4c5b-af33-de35bf5e89fc.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](bfa669c8-b806-4b98-8f9a-4e62bd9af150.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](c02bfbc1-68ee-4b4f-9d1b-aa3e2daa4e47.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](c0814a63-fa50-42ca-96ad-ccb47047e4f4.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](c4eed2e1-9962-42ac-85a6-f7a314b3fdbc.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](cbc292bc-1b0a-419a-bb21-ec0ed615c291.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](cd16abf8-b96d-481f-866a-d40991583e33.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](cd41eed5-37bc-4151-8712-fe47c78716d4.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d195998a-cba6-4924-afc1-399aba76af1c.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d4cc1af2-246a-46bb-aa13-d5ec437b1464.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d4d2801c-32b9-4c23-a98c-22adf0cf196c.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d5834070-b6c3-4587-b7ed-fb93c2298801.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d62ca713-6179-404f-a81d-7bc3663021f1.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d63d110e-f3ef-404b-84be-b487fc41a480.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d727fd79-ba40-4ab1-9a1e-e333956a682e.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d7d5b279-de2b-435e-b884-236d8b5ce685.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](d7e4e696-7a73-4fa4-ada3-e3727876d22f.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](dd78b9fe-f843-424c-9393-71fd0c4ceac4.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](de2542eb-5d6c-4722-8424-e3ae7029d4b7.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](e16cff1b-6f15-4088-baf6-3773c47269ca.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](e1cf8a8f-94fa-4033-824c-6a35db51389c.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](e22e2ec0-4717-47ad-a0e2-926f2900ff5b.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](e5b27a81-2128-4b9b-8742-a934b87fbf60.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](e6c90c04-9d9a-4e7c-b246-7bbe64052392.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](e8b5caf8-3ef6-4fb1-ac07-db02b0fb60ee.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](ea3a931a-4a36-4b89-8a44-9234f746e9e4.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](ebd217fe-6e29-40c7-9447-858889ba0048.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](ec81082f-27a4-422c-b708-b9df332174a0.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](ee16ed96-3475-4c70-a3b2-a9dbdb9a7d8e.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](f00dd8f7-9ca4-42af-a6c2-7c7e1fa1491e.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](f2b7893e-e1cd-464d-8c1f-a75b735ac4ee.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](f3286661-6517-442e-b699-e7e45f30ba09.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](f8d2c863-ddeb-418d-b867-6b78db3a833e.md) · *ft*
+- [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](fb9ad4a8-5192-43cc-a701-6ab9996079c4.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](fef94538-aa97-4f96-98b0-df1dbc5a6d3c.md) · *ft*
 - [Middle East war day 3 as it happened: Rubio says US launched war on Iran because Israel planned to attack, oil closes higher in first session after strikes](ff49b18d-a6c1-4e35-88e1-355e83b0fa72.md) · *ft*
 - [School IB psychology class: The refreshing power of disagreement](f933334e-59b8-4446-8cf9-7e50dba27975.md) · *ft*

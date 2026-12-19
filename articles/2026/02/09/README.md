@@ -1,7 +1,8 @@
 # 2026-02-09
 
-104 articles · [February 2026](../README.md)
+121 articles · [February 2026](../README.md)
 
+- [FT Crossword: Number 18,289](14489fd3-4bf5-4860-b39c-3fdbdb8b065d.md) · *ft*
 - [UK universities told to step up defences against intimidation by China](888a441e-4969-4a68-8af6-873d04a4439b.md) · *ft*
 - [Correction: student loan](b38f5adf-323d-4fec-92fb-1490a4fdb932.md) · *ft*
 - [Japanese stocks soar to record after Sanae Takaichi’s landslide election win](13556ff7-89be-463f-8dbd-a16540a47dab.md) · *markets*
@@ -11,6 +12,7 @@
 - [Letter: Recalling the deadpan quote of Captain Renault](929ab191-587f-420c-afe7-6c0fa8c835f2.md) · *ft*
 - [Letter: Indonesia’s president is right to invest in children](ff47d7d8-82c3-4f12-b942-d9ba2f298823.md) · *ft*
 - [Letter: Warsh’s inflation stance — bending it like Bernanke?](81df3556-2de1-4267-923f-3b26188d3a11.md) · *ft*
+- [Letter: Diagnosis of how British biotech could do better](d57d63c0-c01f-454c-951d-1866815dd4ba.md) · *ft*
 - [Letter: Colombia’s guerrilla violence: from bad to worse](9f7c0f55-c765-47d5-b0cc-9871afa07eb7.md) · *ft*
 - [Letter: China plays long game in the currency wars](3de7ce67-043d-411f-9ac8-eba8a31963bc.md) · *ft*
 - [‘They want their pound of flesh’: bank bosses push strict return-to-office mandates](f1f95f01-bd05-4a92-9222-4ddd3d356bb1.md) · *ft*
@@ -19,11 +21,14 @@
 - [‘It feels like a betrayal.’ Germany’s painful estrangement from the US](ef3c7456-93e9-4245-b435-91bf216c423a.md) · *ft*
 - [The CVC conundrum: fund investors love it, public markets don’t](ec537774-f51d-4001-aaf2-850a8e9ffde5.md) · *markets*
 - [The best roses for romance and resilience](40118170-5574-4cf1-afa0-d5b15dbbed01.md) · *ft*
+- [Millions of women in England limited to one round of IVF on NHS](cd560417-8e6b-40fc-b23c-e305fe9fb753.md) · *ft*
 - [A panoply of intriguing new crime novels that do not disappoint](655a4c36-a4e3-4468-8a8f-c170e287af7e.md) · *ft*
 - [Japan LLC has been trading its way out of a fiscal hole](f7d3f20c-b303-4f6c-b4a0-8ee8906ae155.md) · *alphaville*
+- [FT correspondents and writers’ top romantic spots in their cities](86d6673f-829e-432b-bed1-82241e28b200.md) · *ft*
 - [Three ways European banks are finding their mojo](4578dec3-8385-466e-90d3-368454914516.md) · *ft*
 - [Global watchdogs to probe private equity ownership of audit firms](b9b5b743-5d2b-4743-a40f-de2ae4ca8dd4.md) · *markets*
 - [US embassy in London denies visas to executives over minor offences](a38dd4ce-08ce-48d8-b112-47167e4a703c.md) · *ft*
+- [Novo Nordisk faces more gloom from price cuts in crowded anti-obesity drugs market](15c687db-610a-48d6-bd8e-7049c4a77603.md) · *ft*
 - [Me and my wardrobe – take a tour of four fabulous fashion closets](c344a2f6-220e-4391-bc8a-46c3d87e4344.md) · *ft*
 - [Bash All Day, Buy All Night](b081357c-abc9-4c7a-87e1-8353504f6939.md) · *markets*
 - [European alternatives to Visa and Mastercard ‘urgently’ needed, says banking chief](fcc215bb-b7b8-4a62-87ed-03f603eb3d14.md) · *markets*
@@ -39,17 +44,21 @@
 - [Pick-up in Japan wage growth paves way for near-term rate increase](d4373416-fb18-4eee-a2f2-1fc48d1203c4.md) · *ft*
 - [FTAV’s further reading](2160a5da-2824-4845-a925-fe9cd5281604.md) · *alphaville*
 - [Gilts stabilise after cabinet voices support for Keir Starmer](32614126-b836-4719-a681-acb4718e4928.md) · *markets*
+- [Israel expands powers in occupied West Bank](ee9ce1eb-18dd-494f-a58a-436e373589a8.md) · *ft*
 - [UniCredit’s stakes in European rivals boost its profits](8b92375d-1649-4f68-b582-f2e48b9cdbe8.md) · *markets*
 - [What went wrong with the Starmer-McSweeney approach?](f20e8420-b410-4079-85e5-efcd14822f01.md) · *ft*
 - [There’s no such thing as too many rings](c344b0e3-142e-48f1-a3b5-63364ab7b284.md) · *ft*
 - [Sanae Takaichi targets changes to Japan’s constitution after landslide election win](e629aed9-28de-4ca0-8f2b-041442b02565.md) · *ft*
 - [Starmer’s communications chief quits as pressure grows on PM](e7771f66-a219-41de-8295-ec10b5ebe457.md) · *ft*
 - [Apollo says it avoided pain of PE peers by steering clear of software holdings](7302e0ba-43a5-4e46-8d23-c98bb7ced025.md) · *markets*
+- [Bad Bunny’s Super Bowl halftime show puts pizzazz before politics — but still irks Trump](9777d287-7084-4204-8770-2a9c9a1d1386.md) · *ft*
 - [Crux by Gabriel Tallent — the thrills and spills of friendship](e9762565-f13e-4232-974c-1f192f12179c.md) · *ft*
 - [Novo Nordisk sues Hims & Hers over copycat weight-loss drugs](ea4dfb58-7f5b-49b5-bfc5-ee6f84e5369a.md) · *ft*
+- [ENO’s fairground-themed Così fan tutte fizzes with fun](c8beabcf-b5b8-4233-9882-5a911cc86de3.md) · *ft*
 - [How CEOs are grappling with the geopolitics of trade](9fb5b5dd-e374-4d97-bfea-f8f780823acb.md) · *ft*
 - [A post-Trump restoration is still possible](b491c7a9-dd82-4752-a2f0-36454c729c61.md) · *ft*
 - [The market meltdown in data companies is profoundly wrong](da5eef0b-68c0-45ba-946e-68477d0cc103.md) · *technology*
+- [King Charles says he will help UK police investigate brother’s links to Jeffrey Epstein](647dc3f4-a45b-43e3-9b7a-1f58d3b12c9f.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](04061c80-1365-48ae-8cc3-3ca131236e4d.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](05848246-fa0d-443f-b467-7396ebb8638b.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](0b59cf3a-4ff3-493b-b164-7e8fe69d0b6f.md) · *ft*
@@ -60,6 +69,7 @@
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](343c2231-0f40-46de-aa01-025d81a7936d.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](3afa4262-a4d3-4666-a617-2458101f2ad2.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](43339163-9443-4995-9eda-7a9ecca31982.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](43d15c34-4a18-4170-8baa-3d9bcdea82fe.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](464123b0-382d-4560-b4e7-c17856d06e07.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](4a436be8-4faf-4504-9391-4e233332ddc2.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](5b0e4aa9-bb44-4b1d-9977-cdba5f16903d.md) · *ft*
@@ -71,15 +81,20 @@
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](93132b62-78a5-436a-8203-deebc8afb273.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](a48ba3bd-efa0-4500-b3f6-26d9056578d3.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](af585a47-e3e9-487e-bb24-9821dd78cebe.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](b934bb69-f28e-4836-94fe-cba4ff0a9f59.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](bb6ca5fd-dc43-44e6-8a2a-10834ce8c6b6.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](bd9dc88d-7614-4645-ae40-97bfd3a62696.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](e3a8dc48-4e10-4b65-9389-1fb259c90b07.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](e7e0c43a-0996-478e-96dd-d7472b414bdf.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](f0b0db67-5f41-449d-8768-4552a2f92437.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](f43e44b2-9b3a-41e1-bc4e-f5b067706713.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](f447f93f-4cae-43f5-8a9f-22adc56928a3.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](fa4686b3-e1e5-4bb7-a6bd-32942e6fb5ce.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](fd21388a-e2d2-40ec-9520-dcda23009dfd.md) · *ft*
+- [French central bank governor to step down early](f7207116-a485-431e-9a8a-163e2d92cde5.md) · *ft*
 - [Shipping giants have learned right lessons from past storms](36101f12-d27f-440a-9e44-6000484599b5.md) · *lex*
 - [America must follow China in treating data as an asset](897fca33-0505-4f68-972d-e0191ef4629a.md) · *technology*
+- [Are corporate boards missing in action?](a47d781e-8d15-4389-8f30-c34d752d2b2b.md) · *ft*
 - [Ex-General Atlantic executive in $1bn fundraising drive for ‘hypergrowth’ companies](0b961a9d-d4a7-43e9-b8a0-65ab97d4dc3d.md) · *technology*
 - [Will jobs and prices leave the Fed room to cut?](59320ef6-cd81-475b-9e79-c6da23d41610.md) · *markets*
 - [After Takaichi sweeps Japan’s election, watch these two sectors](02502cc6-caee-4e67-9c1f-dc87f71c4df7.md) · *lex*
@@ -90,6 +105,7 @@
 - [Premature access to Reeves’ fiscal statements more extensive than thought, review says](f95c8b97-177c-477f-bb62-ba9a65e162cd.md) · *ft*
 - [Keir Starmer’s inconvenient truth](2e804ab3-6548-4658-8cbb-6a80f607f31a.md) · *ft*
 - [Michael Grimes returns to Morgan Stanley after Trump administration stint](7d960fcc-c80f-4c12-8b8e-1fd41fc7a444.md) · *technology*
+- [Chess: Carlsen showcases his class as world stars compete in London](f9ca0bd9-7421-4989-b90f-96e51751e574.md) · *ft*
 - [Greystar nears £500mn London build-to-rent deal](b58933ea-bd68-4062-8b03-6a9b56bf108e.md) · *ft*
 - [The changing physics of the Arctic are the real defence threat](b44f12c2-7468-45e9-ab6a-7ddd18658405.md) · *ft*
 - [De Beers likely to be sold to consortium, Anglo chief says](68836ab8-1fde-4923-ae63-450574ad85bd.md) · *ft*
@@ -98,6 +114,7 @@
 - [Sanae Takaichi’s historic opportunity in Japan](1336d350-5b2a-4da3-b098-02a2d0dd5d7c.md) · *ft-view*
 - [English councils to receive at least £5bn for special needs education overspend](322cbef0-ca0e-4e64-ac54-9d1f4c28beb4.md) · *ft*
 - [Japan’s election paves the way for faster tightening](298574e4-707d-4ec3-b48e-d349c9d008ad.md) · *markets*
+- [Misconduct in public office: the offence that rarely ensnares politicians](a9cf0359-2bb5-45e0-a6ae-53b2ce521b9a.md) · *ft*
 - [Starmer stumbles on as rivals balk at killer blow](26151c0e-5eec-4a1c-b651-a19d427588ac.md) · *ft*
 - [Starmer defies call to quit as UK prime minister](4f7091c2-4f27-49b3-a25e-9735b2f6e5da.md) · *ft*
 - [FirstFT: Howard Lutnick under pressure to resign](35a2e600-142c-4690-a720-df76178390d6.md) · *ft*

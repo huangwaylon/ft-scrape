@@ -1,17 +1,27 @@
 # 2026-01-28
 
-110 articles · [January 2026](../README.md)
+144 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,279](80c98898-4a15-4b3a-af93-0ad67221201e.md) · *ft*
 - [UK’s deadline for paying IHT on pensions poses ‘huge problem’, peers warn](05141300-4658-4305-af6c-6123571a4353.md) · *ft*
+- [Archer Daniels Midland pays $40mn to settle accounting investigation](b6062199-b443-4fc2-9032-5c49670327b2.md) · *markets*
 - [Gold price breaks all records as investors seek safety](f12a38cb-bf19-4f1f-b09b-53fbc62dc159.md) · *ft*
 - [Letter: Touché from the Balts](d4bd577f-1c8d-4553-882c-a869583b4e18.md) · *ft*
+- [Letter: PM to Beijing, cap in hand](e517e146-3734-4361-b05d-eb037460d2a7.md) · *ft*
+- [Letter: The business case for online prediction platforms](463b10b2-21ce-4ed8-abff-7839e35306f3.md) · *ft*
 - [Letter: Trump vowed to ‘stop this carnage’. Remember that?](3b9c9b3a-d5b3-4b7a-8c4f-a3b5bb0dbbec.md) · *ft*
+- [Letter: An unfair asymmetry in how fraud cases are covered](fded36f4-4d1c-4de3-b810-4360b1ea99a5.md) · *ft*
 - [Letter: How climate goals skewed incentives for Shell and BP](e100def4-6d7b-48c6-be5b-04242cb09bcf.md) · *ft*
 - [Letter: Grade inflation charge can’t be levelled at Durham](3ad692fb-f8a7-4c70-a456-4d2022edd94c.md) · *ft*
+- [Letter: Bertrand Russell on Marx, and our hate-filled politics](e2992774-2438-4688-b3b4-f81a86fe5ad9.md) · *ft*
+- [Letter: China’s shrinking population isn’t a problem](1002def8-4d78-405a-bc5e-e538e5e1e625.md) · *ft*
 - [How Donald Trump was forced to back off his harshest immigration tactics](c1385bd6-93c9-4da0-975a-d0020bec32a9.md) · *ft*
+- [Star Kirkland & Ellis partner’s future in doubt as firm sides with PE in legal tactics dispute](a7ce1a5c-fcca-4499-834c-d94384f054d3.md) · *markets*
 - [AI will not lead to mass layoffs, says head of India’s largest IT services company](bb33580f-143e-47a3-9a9e-34fe2045dba6.md) · *technology*
+- [‘Dirt cheap’ shoppers become Japan’s key voters](06eae215-fd73-40e2-aac6-51fb61d46661.md) · *ft*
 - [Indonesian shares plunge after MSCI warns on market’s investability](baf0b704-dd86-42e1-a6c3-d6bbba94fc3c.md) · *equities*
+- [Transcript: Can Wells Fargo make it in investment banking?](fb4ceda7-cb58-4160-a2dc-eae488f36754.md) · *ft*
+- [Can Wells Fargo make it in investment banking?](5eab2fb6-8a27-42de-aeba-c1ccf7783191.md) · *ft*
 - [US health insurer stocks call in sick](7739e57a-dbcd-426a-bd84-edd9579a2675.md) · *ft*
 - [Trump’s ‘New Gaza’ vision collides with devastation on the ground](98265a0f-e337-4f36-885b-302c9881a3fc.md) · *ft*
 - [Lobster’s on a roll in Milan](9523d266-2628-4f3d-9278-62620164ca1f.md) · *ft*
@@ -22,7 +32,9 @@
 - [How private equity’s pioneer in tapping retail money lost its edge](7b9e7575-f35b-4bd8-a901-f3af3525d753.md) · *markets*
 - [FJDynamics’s James Wu: Building robot farmers](8e6c58eb-9133-4574-8bbc-d4476289021b.md) · *technology*
 - [The rise of the ‘National Health State’](cb763b6e-3c1f-4c9a-9fdb-5188fb102f68.md) · *ft*
+- [Six Senses London has landed](1f568af1-0912-4937-8a22-693a37a404c2.md) · *ft*
 - [Investors bet on ‘hot’ US economy heading into midterm elections](8cbb2664-7795-4286-a795-99181df151fc.md) · *ft*
+- [The end of the world as we know it (but I feel fine)](aec1e2a2-e687-4c85-8b31-7e6fdb6184aa.md) · *ft*
 - [The Russian refinery Germany is racing to save from US sanctions](9515019f-30c6-49e2-8278-da4ceca98c4a.md) · *markets*
 - [A winter feast from Rowley Leigh and family — with recipes](95e8be63-7885-4bfc-b0dc-a5171cc65df9.md) · *ft*
 - [Google scuppers service comparing YouTube viewing with TV and streaming audiences](9493ee78-e18b-41ae-8719-8d1380e1e63d.md) · *technology*
@@ -31,6 +43,7 @@
 - [Nato without America: Europe ‘thinks the unthinkable’](4e1c2056-e1be-4074-af15-5b69aed2738a.md) · *ft*
 - [Tether scores $5bn windfall as gold price rockets](329900cb-80e5-4b75-8937-34774430da51.md) · *markets*
 - [SpaceX weighs June IPO timed to planetary alignment and Elon Musk’s birthday](0ee356cb-5c77-4686-9392-260520369122.md) · *technology*
+- [ECB would need to act if euro keeps gaining, says Austria’s central bank governor](de789f2d-c707-47e2-85e9-8d58a6a9dade.md) · *markets*
 - [Xi Jinping’s purge of top general sends China’s military into uncharted waters](3751c839-a9e1-4828-8e4f-0c6d9bb7e20c.md) · *ft*
 - [The reality of a world after rupture](b784dc0f-abbb-4d02-b78d-89c69b8082be.md) · *martin-wolf*
 - [Raising the state pension age: will more Britons work until they drop?](18dfedc8-7dca-4481-af78-6ae116a49361.md) · *ft*
@@ -39,7 +52,10 @@
 - [The comeback of European and UK growth stocks](ef2f86d9-a3f8-491c-8754-03799f25b422.md) · *equities*
 - [Swiss franc surges to decade high as traders seek last ‘reliable’ haven](4eb0c9cc-3d81-4860-b59a-7696305ce48f.md) · *markets*
 - [Investment in Europe’s chemicals sector plunges over 80% in 2025](6d7dee96-4d6f-431c-a229-b78f9298f1ef.md) · *ft*
+- [Fish pile up at European ports as new digital system falters](53a977de-ddaf-4b2c-b19a-e2e08af38e0a.md) · *ft*
+- [The private equity giant in Zug facing a test](e27583bb-47b5-420b-ab40-4b10b905da3a.md) · *markets*
 - [‘European army’ needed to ensure continent’s safety, says Spain](7a143bb5-cd22-45f4-bf0a-190f304e7372.md) · *martin-wolf*
+- [Transcript: US health insurer stocks call in sick](63830e10-79fc-45b8-9c83-62fea18e2066.md) · *ft*
 - [SoftBank close to agreeing additional $30bn investment in OpenAI](238a89ce-61c8-445b-98c8-aac0567e3716.md) · *technology*
 - [FTAV’s further reading](3f98883f-84be-451f-b74f-91f4f76b2ff0.md) · *alphaville*
 - [Rick Rieder is a massive dove](0d56fe0e-ba99-476f-be91-cf5eefb9dd7a.md) · *unhedged*
@@ -72,13 +88,18 @@
 - [Silver squeeze leaves solar panel makers feeling the heat](2c210e5a-d0fb-44be-87cc-8a9ded55baf6.md) · *markets*
 - [Starbucks’ US sales increase for first time in two years](273ac257-b84c-42a1-8e8d-e0cfbd75739a.md) · *ft*
 - [Germany cuts growth forecasts amid slow recovery](1269e622-2452-41dd-abef-4fceec966d72.md) · *ft*
+- [Hermès, Dior and Vuitton recalibrate luxury menswear in Paris](8f6b9ccf-362e-4a88-b0c9-7a303c064866.md) · *ft*
 - [KPMG’s UK partner pay tops EY and PwC for first time in a decade](17f0aada-30b2-46ef-84c2-dc563e22c486.md) · *ft*
 - [Termites are slowly feasting away at the foundations of the dollar’s dominance](093332b0-1502-4668-b4e1-32b7e30cb172.md) · *alphaville*
 - [S&P 500 tops 7,000 for first time](321eb05e-47a5-454c-8c46-fa22b4296957.md) · *equities*
+- [ONS revamps UK inflation measure with supermarket scanner data](8cf0e781-a28a-4b49-bfbc-3df1ace0cc44.md) · *ft*
 - [Protecting children from social media is not moral panic](a240caf9-f45e-48a2-8d26-dfda1dd171dc.md) · *technology*
 - [Scott Bessent says Trump administration is still pursuing ‘strong dollar policy’](e3fd65cd-a319-4cc1-a74b-5daa7f63799c.md) · *markets*
 - [Scientists link 22 genes to deadly risks from common virus](815dd3d9-f83b-448d-af52-ca6da6c9cd03.md) · *ft*
+- [Stellantis resets bets on US classics: $13bn push to revive Jeep and Dodge](d3040b7d-5f71-4217-aca5-5bcd155dda39.md) · *ft*
+- [The precious metal feeding frenzy](004ad702-c7d1-4f02-9f5d-9194d0dc668b.md) · *markets*
 - [Grindcore is the new hustle culture](d0b7aafa-8498-4554-8bd9-e8a56e136096.md) · *technology*
+- [Paul Taylor’s witty, characterful dancemaking returns to London](1474c5cf-65e5-4e3f-bc79-9a580f4d3842.md) · *ft*
 - [Cable Street — rousing musical about a community resisting fascism could not be more timely](eab68529-01ff-49f9-9681-589e8281fd27.md) · *ft*
 - [The case for luxury’s recovery is still in one piece](6e407478-b230-4e24-95fa-b5c73b35f63b.md) · *lex*
 - [Ford’s move to expand ties with China battery giant CATL angers US lawmakers](9ce6ac8b-3c90-4ff0-a68c-d3aed51c2940.md) · *ft*
@@ -88,19 +109,30 @@
 - [America’s shift to an insider economy](1d3b1f8c-7968-4dcd-8982-9295da15a186.md) · *ft-view*
 - [Apollo real estate trust sells $9bn loan book to group’s insurer](b2f8b3f6-257e-4a48-909c-673d31b9bb48.md) · *markets*
 - [Japan’s finance ministry isn’t a massive macro hedge fund](b88a384a-4597-4f00-8266-d770ffcaee1e.md) · *alphaville*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](018286ec-a0db-4f9b-a713-afbd4fb65fa1.md) · *ft*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](02dc6a45-a8d4-4bdc-9dc7-b11d6af6c0da.md) · *ft*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](0463923d-bbc8-4626-afbd-b2c997b1dd85.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](12109723-a7ef-4e11-a96b-18311a685498.md) · *ft*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](1d490061-8ab0-4235-b6c8-057686ee6415.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](22a12fee-a683-4acc-ac89-c3e322a23c9a.md) · *ft*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](44223151-b285-4e38-a00f-220b7e9aab1c.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](582ba068-f8f0-43b8-924e-8e032ec3a5f9.md) · *ft*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](5a00f047-6c6e-4d32-92c2-2c47dd17ec27.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](5d41f830-6681-4dcf-a0b3-24a1602f525b.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](65b8f701-2834-4e01-9d0e-ddd04abeb91b.md) · *ft*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](67895eff-5ffb-4681-a679-d73b26201a99.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](6a630fc2-a562-4fb1-94ad-088fdb907d4d.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](879bede0-df65-4676-b2f0-4f92d8ae1e70.md) · *ft*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](8ff7ca3a-d242-43ae-b05b-72e6d2d594b8.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](aa899b51-ece7-437c-b67b-4bc4e59ca6e7.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](beaa0532-6c99-4a4d-b029-d1b5c8dccf51.md) · *ft*
+- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](c0f0612b-726b-4d90-9e74-cbf465ceff4f.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](d088bce0-167f-4f33-8bfa-6f44ec435bd0.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](f5e524dd-f8ab-4833-a4a8-3079a683b087.md) · *ft*
 - [Ex-Opec head confronted tycoon over his threat to ‘take her down’, court hears](c9493f82-a57f-4961-a89a-604ba6a4dbfa.md) · *markets*
 - [Illicit crypto flows surge to record $158bn](36869e3e-35d9-4abd-8a41-a7d691be39b2.md) · *markets*
+- [Talks with US over Chagos Islands deal have reopened, confirms Keir Starmer](9c6d74da-fa9d-4824-bdf5-a771819c2713.md) · *ft*
+- [German bank hit with lawsuits after deposit boxes ransacked in heist](042be6ea-03dc-4fb8-8a2c-364fef6ba591.md) · *ft*
 - [Federal Reserve holds rates and removes dovish guidance](c329cb7f-ca5a-405a-a24a-e907bc600932.md) · *ft*
 - [ICE agents involved in shooting of Alex Pretti placed on administrative leave](6dcf1b10-b01b-43f1-8446-4c9d84e77452.md) · *ft*
 - [Universal basic income is needed to cushion blow from AI job losses, says UK minister](3ebc4947-c7f7-4d79-ab69-6dad430d054b.md) · *technology*
@@ -109,6 +141,8 @@
 - [Tesla scraps models in pivot to AI as annual revenue falls for first time](78d53ce6-a731-496c-8d8b-e53bc35f49a8.md) · *technology*
 - [Microsoft’s AI spending and disappointing cloud growth overshadow strong profits](42f83ef4-dac0-4319-8522-0d0f6449fe7c.md) · *technology*
 - [Meta’s record sales boost shares 10% despite massive spending plans](d1e5a35e-4e8b-4e5d-af4e-9e19dca51de8.md) · *technology*
+- [FirstFT: Tesla accelerates AI pivot](dd0dad69-3c4b-4f76-a14f-dc91083874a4.md) · *ft*
 - [UK and China to share intelligence over people traffickers in the Channel](77a946b2-8dbe-4a99-9d5c-1ab7a6e63c4e.md) · *ft*
+- [US crypto industry raises record war chest for midterm election campaigns](78e8d1bd-f0d7-4a02-b30a-b1c4b810d364.md) · *markets*
 - [Meta and its peers are everything, everywhere, all of the time](8beb9e00-5e7b-48ab-b2b6-bf3759343a03.md) · *lex*
 - [Trump officials met group pushing Alberta independence from Canada](11dc2140-6a5d-4536-b766-52c920affcc7.md) · *ft*

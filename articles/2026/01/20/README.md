@@ -1,6 +1,6 @@
 # 2026-01-20
 
-166 articles · [January 2026](../README.md)
+168 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,272](39a49430-e4e9-4aff-a324-0044f9ea3a6a.md) · *ft*
 - [Housing affordability improves for the UK’s first-time buyers](ea7db2b6-1824-4ebb-b9ac-1d6693b34c74.md) · *ft*
@@ -27,6 +27,7 @@
 - [Ausländer by Michael Moritz — a Holocaust story with echoes in the present](9da42c47-429b-49e0-87ea-42d08e052fd8.md) · *ft*
 - [TikTok owner ByteDance targets Alibaba with AI-led cloud drive](3732a646-da35-4437-bfde-7f9efc2725ff.md) · *technology*
 - [‘It’s nice living around artists’: can a new affordability equation influence property developers?](fd311a07-d7ba-4b0f-960b-114c2bf3d5bb.md) · *ft*
+- [Hardship and hubris collide in China’s two-speed economy](30a36338-b1ed-473f-b93b-a0d555609736.md) · *ft*
 - [Where to find London’s best chai](be6461ca-e234-4b81-bb3e-5efe9cdde027.md) · *ft*
 - [Treasuries could be Europe’s best defence for Greenland](7d64364f-467d-43a1-aece-c0e7b96a3315.md) · *markets*
 - [Chinese carmakers take aim at UK to supercharge global EV ambitions](63d49834-fcc6-496f-a2fd-8bf5bb330bbe.md) · *ft*
@@ -71,6 +72,7 @@
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](406e5d2e-bb9d-43e8-8961-df824ea59ec0.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](41b24ecd-8cbe-4586-aa08-2a4f00febf03.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](41dbb7a6-ab78-4969-b940-a6d04477e6ee.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](44d858a9-ad8f-4501-914e-7ea7e8329494.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](4872e2e1-a094-4f78-8b0d-2571c62034f4.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](500d9508-72a2-4b04-a225-33adbbf8af78.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](50aa6c23-d04e-4ca2-aa7f-31a365aadd98.md) · *ft*

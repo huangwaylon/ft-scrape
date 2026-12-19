@@ -1,6 +1,6 @@
 # 2025-12-15
 
-90 articles · [December 2025](../README.md)
+91 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,239](d43f0970-8821-4f0a-b48d-7f673419937e.md) · *ft*
 - [UK property asking prices down £2,000 from a year ago](aee1bd24-c079-4d5d-b0f7-b8176fe70bf4.md) · *ft*
@@ -44,6 +44,7 @@
 - [FTAV’s further reading](1950817c-eb3a-4132-bfc2-c28477ee8e85.md) · *alphaville*
 - [RMP = QE?](dcef3303-a38c-4ed9-a11d-4e18c31f1335.md) · *unhedged*
 - [How related are CCC’s unrelated parties?](5e0dab0c-b313-405c-a0ac-1747fb27d0b1.md) · *alphaville*
+- [Rob Reiner’s son Nick arrested after deaths of filmmaker and wife](cf9e481e-a316-4b97-a454-044b2cae6716.md) · *ft*
 - [Roomba maker iRobot swept into bankruptcy](239d4720-aee4-443d-a761-1bd8bb1a1923.md) · *technology*
 - [EY investigated by UK watchdog over Shell audit](f96ced7a-6a2f-4204-923b-e0e11e64be15.md) · *markets*
 - [‘Hero’ who tackled Bondi gunman draws global praise](f31cfea0-de17-4d83-8b14-92545db5eb44.md) · *ft*

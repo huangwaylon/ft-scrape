@@ -1,6 +1,6 @@
 # 2026-01-22
 
-154 articles · [January 2026](../README.md)
+157 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,274](f8440e77-6856-4cd3-8aea-2477343cf7cb.md) · *ft*
 - [Our Town — Michael Sheen excels in Thornton Wilder classic to relaunch Welsh National Theatre](594bfa0a-bb74-43f3-9130-aced133c6875.md) · *ft*
@@ -15,6 +15,7 @@
 - [Transcript: Mark Carney on a world in rupture — and what comes next](027bcab3-8dd7-40b8-b09f-dd7d42b01247.md) · *ft*
 - [Supreme Court appears sceptical over Fed firing](cc4a2d1a-fd38-4c3f-8de8-a1bb9687c595.md) · *ft*
 - [Tech in 2026: Silicon Valley’s power plays and players](fde6657f-ff0d-4b92-b16b-3cf0472ada58.md) · *technology*
+- [European governments turn to short-term borrowing as pension funds retreat](60367289-9336-4b0f-8358-de7af630e7a3.md) · *markets*
 - [For architect Kulapat Yantrasast, the point of a building is the experience](81ec5f39-6d7a-4478-8589-1e4a17708a20.md) · *ft*
 - [Can a new boss sweeten outlook for world’s largest chocolate maker?](8145e128-8035-4cf1-ae7e-7804f57e4471.md) · *markets*
 - [Poland upgrades navy against Russia’s Baltic threat](0ea8e8f9-68cd-42f6-9a14-6deaf11d3084.md) · *ft*
@@ -41,6 +42,7 @@
 - [Trump’s ‘forever’ Greenland deal with Rutte leaves Europe without answers](f63ceb58-7525-4ea0-bd7a-a2d9fb047d23.md) · *technology*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](05b81d08-e848-43d6-9f7f-dda45d1460ff.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](0ad38114-cb6f-4a37-bbaa-b9acd0eb5aab.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](0af6ea42-105b-4303-acc5-247f4c21515d.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](0f5c09b1-9dd1-4df0-b4d8-ed8c97404341.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](1073fd1a-6bc3-4825-ab43-7273ef27fe7f.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](18b0fcb0-0f2a-4b53-9a53-3793d44103cf.md) · *ft*
@@ -94,6 +96,7 @@
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](e90ffef1-4b76-4770-a653-67681ea83d94.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](ee4ac1eb-80ca-4820-9417-d798b17dedde.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](ef6f4aba-4ffe-4655-9aa4-c6d615776ba1.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](f6950bae-af4d-4224-bcf4-776c532fd3f0.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](f78a2e10-8903-48f5-87bf-28d2d5b1815c.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](f797e887-34e4-4c69-886d-255acca16b20.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](f9129370-3b4c-4c6d-9e1f-47de89026a60.md) · *ft*

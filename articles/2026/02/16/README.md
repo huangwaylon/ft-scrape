@@ -1,6 +1,6 @@
 # 2026-02-16
 
-73 articles · [February 2026](../README.md)
+87 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,295](b79fdf0c-989d-4711-9bcd-ad3d58a6ec42.md) · *ft*
 - [OpenAI hires OpenClaw founder Peter Steinberger](45b172e6-df8c-41a7-bba9-3e21e361d3aa.md) · *technology*
@@ -18,14 +18,18 @@
 - [Being retired shouldn’t mean working for free](ad99be3e-aa2e-4de5-b6bc-8684058f1c30.md) · *ft*
 - [Are Anthropic’s new AI work tools game-changing for professionals?](92dfd571-8d34-42f1-8be8-dce126998e37.md) · *technology*
 - [Charting the course: the MBA in data](a5c945cb-39eb-4526-ba0b-e5b4f5d68e5f.md) · *ft*
+- [MBA study story: an Olympic medallist tests his mettle](a2b869e2-5837-421d-b9ee-6e5fbd53d3e4.md) · *ft*
 - [Study advice: how to rise above MBA pressure](255885bb-6e56-45be-9c10-9958060b92ce.md) · *ft*
 - [What can MBA students learn from a wilderness trek?](e667c79d-6f32-498c-966c-8c7af4bde685.md) · *ft*
 - [Why teaching business ethics matters more than ever](03c6ff74-85d6-4e02-bc49-f8ce659fe3df.md) · *ft*
 - [How to find the right MBA](ee0905f0-ddd7-4711-a043-f2450fa2bc8c.md) · *ft*
 - [Business schools search for clear AI guidelines](3659b953-8a3a-4e13-b322-c973a545b836.md) · *technology*
+- [What I learnt from my MBA](eaeb8a4f-dd24-4ac7-9ef6-da2b5e562179.md) · *ft*
+- [MIT Sloan tops FT Global MBA Ranking for the first time](414d2b8c-20d4-4892-a730-255c0af7edb8.md) · *ft*
 - [Transcript: What’s with Wall Street’s weird sell-offs?](fb04dc57-8ead-49f2-80db-18a27d33c986.md) · *ft*
 - [What’s with Wall Street’s weird selloffs?](bc629ad9-c5a1-471c-8a47-ed9fdf6d2ba4.md) · *equities*
 - [Are we killing birds with kindness?](e240e04b-f556-4b94-b524-22739f17bdc1.md) · *ft*
+- [America under alien alarm and Egypt after the apocalypse — the best new science fiction](c56407d0-65ea-4f98-8b4b-3a3a1b48d76d.md) · *ft*
 - [The Glucose Goddess’s guide to Paris’s best savoury breakfasts](e6309f93-3277-4c3b-91c9-08db9706768e.md) · *ft*
 - [US carmakers spooked by Chinese rivals gaining foothold in America](6192e7c1-2b0c-4a63-b66d-a23e6ba8c9e6.md) · *ft*
 - [The LA fires changed these artists’ lives — a year later, they’re still dealing with the fallout](b88121c8-f04f-45b1-9c22-e4514b8d4e89.md) · *ft*
@@ -37,6 +41,8 @@
 - [US offshore wind farms try to withstand the force of Trump’s wrath](2674c939-fbe4-4e30-ab46-da038c533e57.md) · *ft*
 - [Schroders sells out to US rival](7d0d3c62-2b0e-4f7b-86e9-312e0323c565.md) · *markets*
 - [The 1,000 tonnes of uranium in the crosshairs of Isis](11f4bbdf-51ed-4ac4-80fb-1d6872f1abc6.md) · *markets*
+- [EU tones down criticism of Viktor Orbán ahead of election](8625e8fb-1fa7-4f0e-a4fb-01fefdcd2e78.md) · *ft*
+- [The best skincare under £30 – as recommended by a beauty expert](0a097786-09b9-4087-8837-0005afdf02b1.md) · *ft*
 - [Getir founders sue Mubadala for $700mn over break-up of assets](64729378-9a91-4c4f-bd4c-f51fd9b78b1f.md) · *technology*
 - [Student loans show that hard policy choices will only get harder](131f0e09-88ed-4597-8408-e76a50e36618.md) · *martin-wolf*
 - [EU cross-border banking deals jump to highest since 2008 crisis](cef569ea-f8ed-4a5d-89d5-d9f1865c854a.md) · *markets*
@@ -48,19 +54,27 @@
 - [Warsh’s war on the Fed balance sheet](9b0c3d50-f397-4879-9161-75d0042370c1.md) · *alphaville*
 - [Fractured US relationship muddles EU-Nato ties](462d2d1c-4748-415f-88c7-6da1f041a8b9.md) · *ft*
 - [School politics class: Starmer too ‘weak’ to sack Streeting, prime minister’s allies admit](513ef9bc-0baf-4a36-b059-f5ae30065c36.md) · *ft*
+- [School economics class: The challenges of a weight-loss economy](374033c0-e34b-4de9-92d0-14696773b94a.md) · *ft*
 - [Trade is now about strategic survival](cbfd9e57-7957-4413-a5c4-4884554a6377.md) · *ft*
+- [Business school professors’ picks](f69d1c7f-7248-42a7-9916-eddf45ccf926.md) · *ft*
+- [Weak Japan GDP will not put BoJ off further tightening](ced8637d-e5f3-47c6-ade7-023b62840f88.md) · *ft*
 - [In a time of war, UK must not starve the BBC](3ebf9301-94c9-4a14-92f8-643450f3bbc1.md) · *ft*
 - [Will Chinese ‘involution’ do to robots and AI what it’s already done to EVs?](d47fc46a-12fb-4f2e-8bf5-e97b68dbecf0.md) · *alphaville*
+- [The Face — from Narcissus’ glimpse in the river to the cosmetic surgery industry](14a9c871-8563-4b49-bb91-8879dfdccfb3.md) · *ft*
+- [Why Rubio failed to repair the transatlantic rift](5c6df36a-50c6-4832-8def-0aa351b17647.md) · *ft*
 - [Marco Rubio says Viktor Orbán’s leadership is ‘essential’ to US interests](929c5c6f-b98a-42ce-84d0-844f2e10df29.md) · *ft*
 - [UK proposes audit changes to attract Chinese listings](480dc22d-c0d5-40f6-a0b9-5a5809e50d0b.md) · *markets*
 - [Bashing Trump’s tariffs is slowly becoming a bipartisan sport](7b7223c3-1890-42fe-a1ec-6dfc22507032.md) · *ft*
 - [Fund managers take most bearish stance on dollar for a decade](18a8c7e6-c3d5-4f57-ad0f-58463ede2bd2.md) · *markets*
 - [Chess: Carlsen beats Caruana to win Freestyle crown, his 21st world title](4d5d74c9-5a39-47fd-a2f7-d655f829ad72.md) · *ft*
+- [Cabinet Office to probe think-tank’s investigation into journalists](11d5d367-3ad4-4f19-b333-cef811304988.md) · *ft*
 - [Carillion’s ex-CEO drops challenge to his fine for misleading investors](ee7d9153-26ef-4d7a-8a40-d7a24f875c5d.md) · *markets*
 - [Iran launches naval drills as tensions with US rise](d5877afe-78e0-4c8c-953d-9de8c0bf66da.md) · *ft*
+- [UBS ordered to give Credit Suisse shareholders access to valuation documents](319eec3a-b0d3-4318-9174-a20b44abec78.md) · *ft*
 - [Souping up data centres could give industrial firms an extra AI boost](2a92d031-9b29-47b5-b001-50bde4c5dcf8.md) · *lex*
 - [Software group Pinewood plummets after AI sell-off scuppers £575mn deal](438b5e5e-7a4e-4add-b68b-927837bc2269.md) · *markets*
 - [Starmer cancels plans to delay 30 local council elections in England](fb82b59a-7ebb-40f2-ac88-da9dfd31dbbe.md) · *ft*
+- [Ed Miliband strikes clean energy deal with California’s Gavin Newsom](9cc9a2c6-2135-4924-aa79-47ffc10eb724.md) · *ft*
 - [And the FTAV charts quiz winner is…](b62ed01b-580c-4b47-b13f-4dc8322a1162.md) · *alphaville*
 - [Africa needs its own credit rating agency](0671e4f5-e0d3-47e3-ad7c-509b9e785687.md) · *ft*
 - [It’s time for the great and mostly pointless yearly analyst bake-off](adeb9e6b-aa2b-48e7-9b3c-86fb921fe639.md) · *lex*

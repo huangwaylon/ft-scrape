@@ -1,9 +1,10 @@
 # 2025-12-23
 
-81 articles · [December 2025](../README.md)
+82 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,247](4ac340ee-5e72-4382-9158-364a56bc32e4.md) · *ft*
 - [Donald Trump announces ‘Trump-class’ battleships for US Navy’s ‘Golden Fleet’](ed6bd83d-331d-466b-b87e-2e0f1c28f898.md) · *technology*
+- [US intercepts another Venezuelan tanker](435c6b5a-35a5-49f3-bc0a-ffac8ab5a1c5.md) · *ft*
 - [Best of Letters 2025: Turbo blurbo](810e3548-2c2b-40eb-a3fb-353339a868db.md) · *ft*
 - [Best of Letters 2025: The ‘tell’ was the patch on Buzz Aldrin’s spacesuit](9a3c54a4-c909-4532-b6dd-6ee73c93c146.md) · *ft*
 - [Best of Letters 2025: Perhaps we can take a cue from chimps’ behaviour](db89ab12-3ffe-40f4-a7b0-a08428243abf.md) · *ft*

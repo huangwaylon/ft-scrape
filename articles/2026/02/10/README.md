@@ -1,10 +1,11 @@
 # 2026-02-10
 
-86 articles · [February 2026](../README.md)
+95 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,290](129dc707-4eb3-4917-946d-a5064b02ba55.md) · *ft*
 - [Rising share of UK public in favour of tax and spending cuts](28c4a1c7-dcd2-4581-96b6-5992b581967d.md) · *ft*
 - [January sales spree fuels UK retail spending growth](2e5ea0b7-d0b7-43a5-8272-0ae73bae904e.md) · *ft*
+- [China steps up dangerous air encounters near Taiwan](66a59c7c-5a22-482c-9363-71cb016ceb01.md) · *ft*
 - [Letter: Ensure culture is the main beneficiary of a tourism tax](7d5e57aa-dedc-460f-9ed1-f4aaef3d7239.md) · *ft*
 - [Letter: Wall Street’s trawl for talent shows jobs market is failing](414e1b98-ad23-4e89-bf6f-29f902cdaa63.md) · *ft*
 - [Letter: Social media platforms’ audience data has to be trustworthy](91bdf0ad-45a8-45db-aafe-92f32d03bf55.md) · *ft*
@@ -21,9 +22,11 @@
 - [Subletting platforms are on the rise: win-win or lose-lose?](764dd2ac-a128-45ba-885e-62d9d90f3f86.md) · *ft*
 - [I love wrinkles (as long as they’re not mine)](e841e55f-80fe-4ae1-af0a-4dc2538e5659.md) · *ft*
 - [Is this the way the world ends?](e79fc6dd-554f-451b-a9f3-ed4b24f69218.md) · *technology*
+- [EU must reform ‘obsolete’ emissions trading system, warns BASF boss](226c1883-e74b-4a9a-85d0-fde02ac79779.md) · *ft*
 - [Top bosses depart Canadian pension fund after Thames Water fiasco](bf423077-2904-4498-bcee-626441cbbd2a.md) · *markets*
 - [Britain is falling behind in the European space race](5dcf0858-571b-4d17-b8ab-421379a5f544.md) · *ft*
 - [Investors pour billions into Europe’s AI and defence start-ups](523ee7a9-489a-4f68-8aae-3f98c336b479.md) · *technology*
+- [Russian army casualties in Ukraine surge](ce74d2d8-5562-4e6d-9e5f-041b017b5d39.md) · *ft*
 - [Timing of England’s school holidays is ‘pretty bizarre’, says Ofsted head](f5cb6fcd-ba01-4e19-871b-d8832237bd8e.md) · *ft*
 - [Investors sour on listed credit funds over AI hit to software sector](2c373617-123b-4c10-9acd-6ea929887a8a.md) · *markets*
 - [How Santander took a $12bn gamble on cracking the US](5c08f6ca-7c1a-442e-8f6c-591c4d50426f.md) · *ft*
@@ -52,6 +55,7 @@
 - [Pricing the known unknowns from Japan’s election landslide](ad50beac-6509-49cc-a178-09a963b2fc00.md) · *markets*
 - [AI will boost games not break them, says ‘Clash of Clans’ maker](8fa26b93-0f00-4ef5-b765-7004febb6014.md) · *technology*
 - [WhatsApp wins right to challenge €225mn EU privacy fine](1f283670-27da-4579-9111-658d0498e4dc.md) · *technology*
+- [Bice, the Milanese fashion canteen turning 100](521a1c34-9b78-4e1f-8977-647aa260bcad.md) · *ft*
 - [Manufacturers pivot from EV batteries to storage as AI boom drives demand](8b0ad90c-9efc-42cb-8dc0-53f77bf0a612.md) · *technology*
 - [Hyundai ‘ready to fight’ Chinese rivals in Europe](04a3f19a-aafb-411b-9b3a-b82d5c6a375d.md) · *markets*
 - [Chappell Roan drops Wasserman after release of Ghislaine Maxwell emails](9d80325c-a38f-4d92-a79d-263078f8a1e7.md) · *ft*
@@ -73,18 +77,23 @@
 - [McKinsey hands over control of controversial in-house asset manager](8db9712d-7080-4673-8e05-1c6993b3ca69.md) · *markets*
 - [Vitol CFO to retire from commodity trading giant](47d8b516-e13e-401a-a2d3-c68d0b5866d8.md) · *markets*
 - [Ferrari reassures investors with better than expected forecasts](e6d68d35-f801-4414-8788-9ea861b1997d.md) · *ft*
+- [Non-working partners risk limbo with UK migration reforms, analysis finds](ca148466-4e76-4d6c-85b1-55aba6309254.md) · *ft*
 - [Russia’s shell output soars as it prepares for ‘next war’, warns Estonia](7b5ec575-da49-4a40-ab30-dd11ef3dee8b.md) · *ft*
 - [Try the bitten lip – spring’s big new beauty trend](0631163f-4c57-4d88-9362-3d4dddbf5e39.md) · *ft*
 - [Goldman Sachs CEO says Donald Trump’s populist policies should aid growth](f443b4a1-2efd-4481-82b3-5467cf5f81e5.md) · *ft*
 - [Daniel Ek and Peter Thiel-backed start-ups win German military drone contracts](eea27ca8-75e4-4d8a-90e7-bbf98d90ece1.md) · *technology*
 - [Howard Lutnick says he visited Jeffrey Epstein’s island in 2012](500bff5b-fba8-4fcd-a672-762141882441.md) · *ft*
 - [Emerging economies shine despite US volatility](067dc48b-f5a5-4604-a1c9-d1c728ba2a73.md) · *markets*
+- [Trump threatens to block opening of new border bridge with Canada](3f117bec-9b07-4523-8a05-97746f3eeb98.md) · *ft*
 - [Paramount creeps towards the inevitable: more cash for Warner Bros](8e4ddac5-9d17-4732-857b-248e5a4c02d3.md) · *lex*
 - [The shingles vaccine may have a dementia upside](52117152-1fa0-4fa3-8309-050c8815e0b4.md) · *ft*
+- [Tesla files criminal complaint against German union representative](07e9123f-1c53-4767-b7fe-c03d5b2cb192.md) · *ft*
+- [Former Daily Mail editor Paul Dacre ‘reduced to rage’ over hacking claims](41e42713-85b6-4888-b14b-aa8ca009dbaf.md) · *ft*
 - [US brokerage shares slide in latest sell-off driven by new AI tool](1c63983f-5ff0-4b70-ad55-7e4334f59422.md) · *markets*
 - [Canadian pension giant halts deals with DP World over chief’s Jeffrey Epstein ties](c813601e-e8cb-4eb9-b1de-6ca504bb689f.md) · *ft*
 - [What Takaichi's win means for global markets](8ffc0378-4244-4117-adb8-00d7d3bbb3fd.md) · *markets*
 - [Transcript: What Takaichi’s win means for global markets](da56221d-fb96-46a8-8380-8ba6d7969832.md) · *ft*
 - [Ford’s EV woes continue to plague carmaker despite writedown](03f9a4b1-63b3-4229-af8c-58691b2d139c.md) · *ft*
 - [UK electricity will cost more in 2030 than after invasion of Ukraine, warns Centrica](c6bd1db4-3bd5-4471-99d2-bf57b15a96e8.md) · *ft*
+- [FirstFT: Ukraine prepares to hold elections](d9389b99-f168-4e32-8247-bbfc206f3779.md) · *martin-wolf*
 - [Mattel shares plummet 31% after toymaker’s holiday sales falter](7df8de7a-4a9c-4434-9c39-5a5b01931f50.md) · *ft*

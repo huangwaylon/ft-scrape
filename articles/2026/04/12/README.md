@@ -1,18 +1,50 @@
 # 2026-04-12
 
-14 articles · [April 2026](../README.md)
+46 articles · [April 2026](../README.md)
 
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](0b851f8d-e15e-4deb-bb16-bb10508dea44.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](29f4d003-dbae-4479-ac1f-bbb0a5d67ad2.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](51cfb762-a160-404e-875c-4034d4594bc2.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](55e4467b-19c3-433e-851c-2966f60c9f84.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](6c084de6-4cb7-4184-9e42-a36e0b1822ef.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](8bb87171-60f1-425b-b3ab-fc6403f6c839.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](98eb66f0-443f-4c7b-a3e7-f71083f2b0a1.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](a697f697-922b-43aa-b7be-07c34defeb8d.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](a9376bf5-3ceb-48ac-84c6-10fbed9d9b85.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](d7573c1d-909c-425b-9c76-d109ed0c2bce.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](e1d44141-3300-4bee-868e-e20567b1f481.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](e641e261-fc34-4f98-8994-6b8a92c4ae4b.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](e6971309-71ae-4cec-afc2-de5be62c9389.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](e798db2e-86d9-4675-98a4-61a99ab81351.md) · *ft*
+- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](f72dbf82-0777-4c8c-a6a9-1c1f6e0052d6.md) · *ft*
+- [US and Iran fail to reach deal after marathon talks](9ba4f9b7-8c8a-440c-87bf-f4de8b785f9f.md) · *ft*
+- [The historic Iranian palaces caught up in US-Israeli strikes](ae2855d8-f4e3-4138-ad14-d5bee53a804f.md) · *ft*
 - [Will Google’s TurboQuant algorithm hurt AI demand for memory chips?](12eaae3a-e1b8-47a0-9006-70fe319b130a.md) · *technology*
+- [Tropical Chinese island bids to be world’s largest free-trade hub](df99ad23-1cd6-41db-acb3-f8b5a6e5e131.md) · *ft*
 - [Wall Street banks set to report $40bn trading haul as Iran war rekindles volatility](7dfb2398-f414-4c82-927c-5db4d34cb5da.md) · *markets*
 - [How will AI change the org chart?](f580228a-bc8a-4450-a159-b19727380d8a.md) · *lex*
+- [A giant leap for jargon](56fd21cc-a189-4dfe-95ef-587f138810ed.md) · *ft*
+- [Trump is ‘leader of chaos’, says Polish parliament speaker](ed856de0-d0c1-48cf-8f6b-373de895d4b2.md) · *ft*
 - [Aston Martin shares and bonds sink to record lows over cash crunch fears](d6f10ced-34b9-4b62-8875-bfc046f88174.md) · *markets*
+- [Brexiters turn their backs on Donald Trump after Iran chaos](385a0e01-bc77-42fc-85da-32ecd89b9110.md) · *ft*
 - [Commodity traders lost ‘billions’ in early days of Iran war](3baeeff3-8c7e-4fcd-b704-3ddde3abdbcc.md) · *markets*
 - [Social media is for picking up vibes, not information](d8fd8966-d360-4329-b003-33d1beb3533b.md) · *technology*
 - [Robinhood excludes some prediction markets over manipulation fears](84ddcfaf-f16a-481e-9986-c3e8af5653ac.md) · *markets*
+- [Hungarian voters turn out in force for biggest test of Orbán era](d02a7d7e-c194-4cd2-b5d4-334efc506ca5.md) · *ft*
 - [Leonard Green Partners to buy construction consultancy for $3bn](f356348e-3fbf-43f0-a4e3-9a0e942cb46e.md) · *markets*
 - [How to make shoplifting a crime with consequences](77a96190-4b8d-4fd2-a922-588ec122ac9f.md) · *ft-view*
 - [Elon Musk hits legal losing streak ahead of showdown with OpenAI’s Sam Altman](5fc6429e-2e6a-4be5-a81d-c188536cee0d.md) · *technology*
+- [Donald Trump has not done enough to tackle soaring housing costs, real estate billionaire says](cea7411f-7550-4fd1-bac7-4c1b5502a76a.md) · *ft*
+- [Is Iran war fallout hitting US wholesale prices?](55aad81a-2f0c-473c-89ec-504d0e55fd36.md) · *ft*
 - [UK financial regulators rush to assess risks of Anthropic’s latest AI model](ec7bb366-9643-47ce-9909-fc5ad4864ae5.md) · *technology*
+- [How to deal with NHS doctors in revolt](b7d226e3-ed33-475e-822d-c3f6bcb1469f.md) · *ft*
+- [Iran nuclear stand-off hardens after 2 decades of failed deals](ac5af73f-82a6-42a0-81e1-2a657df66e99.md) · *ft*
+- [Cancer drug licensed by GSK from China posts promising trial results](67afa8b1-58e6-4295-9927-ac1b5ddb863e.md) · *ft*
+- [Donald Trump announces naval blockade of Strait of Hormuz as Iran peace talks fail](49fb7745-e938-4fd2-a1a5-924a8e80782c.md) · *ft*
 - [Could US pensioners be swallowed by the next credit wave?](f61e00bf-ecc4-4e73-a6ab-46d49402a444.md) · *markets*
 - [Lidl stirs up mobile market with discount phone plans](52b9ba96-e86c-4ddb-ac1f-726051420fd2.md) · *technology*
 - [Oil prices soar above $100 a barrel as hope fades of end to Iran war](4dbf076f-004b-4244-8579-2aca3e60e05c.md) · *markets*
+- [Inflation and growth set to dominate IMF and World Bank meetings](febfc6a2-fccf-4ffe-a82e-9d4ed4827154.md) · *ft*
+- [School politics class: The madness of the Madman Theory](bd724edb-92a1-42a7-ac0d-708507afb99a.md) · *ft*
+- [FirstFT: Oil price surges ahead of Strait of Hormuz blockade](54272e29-98b4-43d6-8bb3-7aeaeaa32e4c.md) · *ft*
+- [FT Crossword: Number 18,344](85b8a3b4-7c44-4eb1-a269-dc008e65eef3.md) · *ft*

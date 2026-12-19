@@ -1,24 +1,42 @@
 # 2026-03-27
 
-55 articles · [March 2026](../README.md)
+97 articles · [March 2026](../README.md)
 
+- [Transcript: Opus Dei, Ep. 1 — Whistling](0ba6797e-d1c1-470a-b9ab-31f5462d5967.md) · *ft*
 - [Pernod Ricard and Jack Daniel’s owner in talks to combine operations](24385f9d-e66e-403e-a911-e79dcc444025.md) · *ft*
+- [Letter: My kit bag solution for influencers and glampers](4385922f-8928-4a55-8059-7e0c084baf5d.md) · *ft*
+- [Letter: Crypto should not have access to Isas: here is why](8799cb7a-3e43-4f0f-bb2f-b6cedb9a194a.md) · *ft*
 - [Letter: Washington’s empty threats over LNG sales](b7d97fe8-0d90-4e1d-b0ef-ce366a6e697f.md) · *ft*
+- [Letter: A diet of petty despotism, violence and endless sports](4000cba4-0bd1-4bfc-adea-0af184bbfd10.md) · *ft*
+- [Letter: Drinks brands do well to avoid gendered gimmicks](52d0bafd-4c97-470b-83af-edc7b16d0e65.md) · *ft*
+- [Prashant Ruia: I don’t think our investment decisions in the past were bad](6df853f6-31b3-491e-8fb9-41e7ed34d04b.md) · *ft*
+- [The global economy is Iran’s hostage. Can it be released? With Edward Fishman](604b2593-4f24-420e-a022-76202c978b45.md) · *ft*
 - [Hong Kong woos asset managers with potential tax cuts](f46b1f0c-485d-499f-aa54-b41469056d6e.md) · *markets*
 - [Lessons for rich families from a private banker](e6460f2d-9835-4ee2-a805-cdcccb97da7a.md) · *ft*
+- [SocGen ditches ‘shadow’ trading floors in favour of work from home](27a2614a-fc21-41ab-af43-3e1bbeb1c81e.md) · *ft*
+- [Meet Jonny Bruce, gardening’s newest blossoming talent](698bb1ee-415f-479a-8c68-eeb636fb4fb5.md) · *ft*
+- [Nation of Strangers by Ece Temelkuran — no way home](7f6aa6cd-40f1-4e35-a6bf-2e7b06f4b11b.md) · *ft*
+- [Raye turns everything up to the max in This Music May Contain Hope](2ad125ec-9424-4718-a3d6-a9de93d9f4aa.md) · *ft*
+- [The 12th Earl of Shaftesbury talks taste](125d5dab-87a4-4c39-8647-a59536e631cc.md) · *ft*
+- [How Italy’s oldest bank turned on its saviour CEO](929e686f-bf11-4a41-a3fc-f5585e7bc6f6.md) · *ft*
+- [A parador for the party isle of Ibiza](8cabc7a2-600b-45f5-8a3c-5f9bbe579950.md) · *ft*
 - [Echoes of history: what the oil shock means for your money](37ab11f7-2ba0-4d76-a5b5-e3dec460628e.md) · *markets*
 - [Molecules are taking their revenge on services](6e282895-8b68-41c9-8bef-a74de83d374d.md) · *gillian-tett*
 - [Private markets are developing their own Magnificent Seven](cd6c8cce-7e3b-4a49-a8c1-e5d261170986.md) · *markets*
 - [UAE pushes for international force to reopen Hormuz](aeb1cf6c-edde-486e-b437-94bbd4437912.md) · *markets*
 - [Keir Starmer set to make Sadiq Khan a lord](6ea06de7-dae8-4711-931d-012159730e4f.md) · *ft*
 - [German ‘city of peace’ wrestles with weapons pivot to save VW jobs](492f0b10-210a-4c00-b81a-9da54cc36020.md) · *ft*
+- [How MI5 gets into the minds of young terrorists](cce72e55-ec9c-4cb8-a36b-6ef307f4953e.md) · *ft*
 - [Ships forgo cargo to carry fuel as Iran war sends prices soaring](44c0b1bf-f8aa-459f-bc2e-69b5a3a733e8.md) · *markets*
+- [How Iran is seeking to cash in on the Strait of Hormuz](cde4af2e-8ef3-422a-9197-325dac194190.md) · *ft*
 - [The global food crisis unleashed by the war](27e07c19-723a-4fce-adab-82538c350e74.md) · *markets*
 - [Reform UK figures braced for electoral damage from Trump links](c07b1941-d271-49b5-9244-e72695501a00.md) · *ft*
 - [UK watchdog hits Bank of London with new client freeze](243dda45-5981-4f3f-aa81-15de1a1e8e77.md) · *markets*
 - [Equitable and Corebridge look to crash Apollo’s party](17827e61-c629-45cf-ac6a-22fb21a9d27c.md) · *markets*
 - [UK ministers to push ahead with capped ‘mandation’ powers on pension schemes](ee6cb1a3-4943-4fa6-b302-c3965458ed52.md) · *ft*
 - [The new Disney CEO’s horrible first week](9ff5697f-2237-49a4-8deb-e525771dda9e.md) · *technology*
+- [Transcript: Hong Kong woos asset managers with potential tax cuts](b063b2a0-4afe-4fa1-9bb2-beb437ac70c1.md) · *ft*
+- [China scales new heights with world’s longest outdoor escalator](0df760da-e46e-48a6-bb31-d255c66ff2f0.md) · *ft*
 - [Everything you always wanted to know about credit (but were afraid to ask)](286bf3e2-ff8a-41ca-a594-67deed955d76.md) · *alphaville*
 - [Transcript: The rout in UK and European bonds](b60a258a-b08b-4a1c-aa88-2c4d54cc0d2c.md) · *ft*
 - [FTAV’s further reading](ab178a17-d6e3-40e9-b8f3-5214fc4690e7.md) · *alphaville*
@@ -26,34 +44,58 @@
 - [Transcript: The global economy is Iran’s hostage. Can it be released? With Edward Fishman](58dfd70a-d97f-4063-bdfb-c730e9fbe61d.md) · *ft*
 - [Private credit’s stale pricing problem](a8337bf7-7b9d-4b8e-8ac3-6a30a8d2e907.md) · *markets*
 - [Lloyds IT glitch exposed thousands of customer accounts](03e76c7e-14bf-421b-a74a-1af02ce16b27.md) · *markets*
+- [I joined an Easter procession for the fitness... and stayed for the faith](edb8780c-7500-4112-a6bf-a7fcab908676.md) · *ft*
+- [A tourist tax is a better way to fund museums](2cba7377-3353-4709-8a36-fbb06bc9d3de.md) · *ft*
+- [Matthew Macfadyen is in his iconic era](d0f2ade0-51ef-451a-a2e2-bf406d480357.md) · *ft*
+- [Word Circle Number 102](081240d4-9517-45b0-bc27-ef0ee28b42d9.md) · *ft*
 - [Is intermittent fasting the best way to lose weight?](e15a317c-a2d3-4fd3-9d3e-5ecc40caac85.md) · *ft*
+- [Binary Puzzle Number 102](ea7a14cb-28e2-4eca-a2a5-aea0704aaf3d.md) · *ft*
+- [Mini Crossword Number 102](381707e4-785f-4d37-b869-aed37f3e83e4.md) · *ft*
 - [18 ways to swing into spring](bd7121f1-76db-46c5-a13c-36726e9073d4.md) · *ft*
 - [FTAV’s Friday chart quiz](f379167d-787d-4b58-8df2-02395066e4c1.md) · *alphaville*
 - [FT Weekend Quiz solutions](99a856cc-bcc0-4e72-b9b6-07d7db00096a.md) · *ft*
+- [FT Weekend Quiz: Jan Murray, atomic number 29 and Odysseus](6342b253-807f-46d0-b76f-e605f7c511e9.md) · *ft*
+- [Britten’s Turn of the Screw gets a vivid, atmospheric staging at the Royal Opera](0346aa2a-cfca-425b-ae55-5ebe3afcb1c0.md) · *ft*
 - [Unlike Donald, I don’t know when to press the button](da3e427e-dc91-4104-827f-ff79288a5bfb.md) · *markets*
 - [Oil market chaos will supercharge the electric car shift](f9f58e28-0ce4-4640-8813-0abc31e466c5.md) · *markets*
 - [FT Weekend Magazine Crossword Number 786](144db183-010c-4606-a550-be65140d3a44.md) · *ft*
+- [Business books: what to read this month](b6345848-2257-4f65-bbbb-bb923b306f42.md) · *ft*
+- [Bank of Japan normalisation set to continue amid Iran inflation threat](c7613cce-486f-4f07-8129-7faf4ea877f6.md) · *ft*
+- [Israel deepens invasion of Lebanon](6e4f0211-1191-4ca7-8bb6-b4e5282c463d.md) · *ft*
 - [Nestlé pushes ahead with €5bn Perrier and San Pellegrino deal](48b2fbfe-925d-4c88-88d5-3f864c7081af.md) · *markets*
+- [Death row lawyer Bryan Stevenson: ‘Hope is our superpower’](4c17235e-ae41-4d18-a1e9-5974abad49bd.md) · *ft*
 - [Inflation hits the stomach, again](c5d00bb4-8c3e-4eaa-8bee-59467c84174b.md) · *alphaville*
 - [The case for keeping Starmer](0d9bbdf1-98da-493f-b87e-d692fbdcae3b.md) · *markets*
 - [What is Mark Rutte smoking?](fd35d028-3611-43c3-996b-8a400cb08294.md) · *martin-wolf*
 - [Stocks and bonds slump in tandem as Iran shock leaves investors ‘nowhere to hide’](9b9b3121-851e-4cf9-bdcf-af8b17ee53c7.md) · *markets*
 - [Asda boss dismisses Rachel Reeves’ petrol profiteering claim as ‘nonsense’](732ceb5a-e489-42a2-81fb-667059e3d56c.md) · *ft*
 - [European jet fuel supplies under threat as Iran war halts flows](4951005c-359a-41c0-b062-8b4b86951c5d.md) · *markets*
+- [BYD profits battered by China’s brutal EV price war](f251bd25-ef1d-41b8-8e4a-a8a0a742750c.md) · *ft*
 - [Lloyds faces £66mn car-finance lawsuit from 30,000 consumers](a9db85f2-2854-4041-8b04-f8e63697f2b2.md) · *markets*
 - [Time to tackle the rank absurdities in UK energy policy](adfa1335-f12c-41d1-ac2f-d9895c8ab288.md) · *markets*
 - [Xerox copies a cheeky habit from debt restructurings past](0b4dd0a9-d3d5-4f7c-8d68-d500af86bf2d.md) · *markets*
+- [Saudi Arabia cancels building contracts for desert ski resort](fdce70c8-c333-4ab6-b43c-41ffe91409a9.md) · *ft*
+- [UK police end investigation into alleged voter fraud in Manchester by-election](8c6c4ff0-68d9-4e08-a9a5-a317742d112e.md) · *ft*
+- [Can Starmer get his government back on track? You asked, we answered](fed23eb4-a4a3-41a1-8e4b-0d62d23e66e9.md) · *ft*
 - [Blackstone in advanced talks for aerospace parts maker Senior](367c5250-f409-4bf1-9fc0-b3c84df82ae1.md) · *markets*
 - [US seeks to scrap offshore wind projects in exchange for fossil fuel deals](a73e04be-ebf1-44cf-9876-f4b521f009b7.md) · *markets*
 - [What the Iran war teaches America’s adversaries](267f4f7f-eab9-42c4-ae5a-042247c400cf.md) · *markets*
+- [War forecasting](e730327d-5951-42f9-ae5d-859738ce1db2.md) · *ft*
 - [US appeals court overturns $16bn Argentina ruling in blow to Burford Capital](1fcd7bd6-5512-479e-8587-31766fbaa095.md) · *markets*
 - [John Proctor is the Villain review — The Crucible seen through the eyes of #MeToo-era schoolgirls](84f9336f-39c7-433b-b095-355eae869216.md) · *ft*
 - [A helium shortage could be the next Hormuz headache](8d715a36-ddb0-4dec-95c9-9a9b1214d873.md) · *alphaville*
 - [When dependence on America becomes a vulnerability](7660b905-3923-489b-a80c-e2f07c0d767b.md) · *ft-view*
 - [Google nears deal to help finance multibillion-dollar data centre leased to Anthropic](af949b0b-3e24-4eaa-9a52-0a841ac1ff22.md) · *technology*
+- [Iran seizes assets of public figure ‘traitors’ over dissent](5206b202-6ddc-4844-bd01-88854e4f7f73.md) · *ft*
 - [The Trump coin and lessons from the Ostrogoths](9f58019f-a83a-448f-89e2-26e54a8b451a.md) · *markets*
+- [Directors’ Deals: Rausing augments his long-standing stake in Ocado](395cf7cb-6eb8-4ca8-aa1c-8482ca1e6027.md) · *ft*
+- [How has the global economy changed since ‘liberation day’?](a2127804-bd1d-47d2-9e5b-8d31a907c8ca.md) · *ft*
 - [UK diesel stockpiles at risk, warn traders](b20bd209-0f76-486a-8ad5-d2fb7f539b24.md) · *markets*
 - [Memory chip stocks shed $100bn as AI-driven shortage trade unwinds](e4e15692-187e-4466-832e-ec267e792292.md) · *technology*
 - [Ares appoints administrators to owner of French football club Lyon](93a7d416-0a6c-4bf3-8787-ae34c4349a20.md) · *ft*
 - [At what gold price does Tether’s USDT become balance-sheet insolvent?](a9c03d18-1c22-4102-a362-f0ec21791e75.md) · *alphaville*
+- [How markets may be affecting US military action in Iran](05eaed5a-a8ea-4bd7-ba07-925460259d4c.md) · *ft*
+- [Gulf officials seek to calm investors as war rattles confidence](c5ea85a8-e08b-4773-9c07-2e10c6fce73f.md) · *ft*
+- [Transcript: The case for keeping Starmer](4b79b085-613d-4158-a23c-1ac6de57b4f0.md) · *ft*
+- [KPMG to cut almost 600 UK jobs as slowdown persists](f968bf7f-ad09-4748-a201-5f8ab1deaf11.md) · *ft*
 - [Global markets recoil as Marco Rubio warns war in Iran could stretch for weeks](4f095d4b-46cb-4ed6-90cf-aa560fba2bc1.md) · *markets*

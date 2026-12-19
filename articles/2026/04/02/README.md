@@ -1,38 +1,78 @@
 # 2026-04-02
 
-34 articles · [April 2026](../README.md)
+74 articles · [April 2026](../README.md)
 
+- [Letter: Let’s press ‘pause’ on the contactless revolution](275cf931-9af5-4f42-8d13-9e82ac3b674b.md) · *ft*
+- [Letter: A librarian’s lament](6d9a2c38-793c-4cb6-a7d6-f350166f5ffe.md) · *ft*
+- [Letter: An entrepreneurial lens on the AI jobs crisis](4ae1857d-df8e-42bf-93d7-0ada026fa0af.md) · *ft*
 - [US Treasury calls in regulators for talks on private credit risks](09f4fa70-d3e6-4abc-bc95-234afe7111f4.md) · *markets*
 - [FT ranking: The Americas’ Fastest-Growing Companies 2026](3d3b5406-b7e6-4ef0-8b50-cf02904589cb.md) · *technology*
 - [Donald Trump threatens to hit Iran ‘extremely hard’ in coming weeks](3af1d6e5-2a61-47f9-af65-efeb1b859ab9.md) · *markets*
+- [Trump says the Iran war may be ending soon: mission accomplished?](22c4b88c-093c-43f2-94e0-1b14db1f43e6.md) · *ft*
+- [Hurvin Anderson’s melodic landscapes steal the show at Tate Britain](ace32faf-3aee-459f-97ce-b91bee650ca6.md) · *ft*
+- [The Lake Como Edition: a classic palazzo gets a mid-century makeover](eb85d53d-d7df-477d-a5dc-98e8a08de066.md) · *ft*
+- [Wear in the World: And the bride wore white](f9e9b986-2887-489c-9929-537499f49e0f.md) · *ft*
 - [Muskism: A Guide for the Perplexed — how tech turned to oligarchy](33940b40-b60b-47d4-99af-c9e24320809c.md) · *technology*
+- [Why the Vatican is at war with Maga](aab3b70e-4cf0-4b6d-a089-fcd8ccd3e54a.md) · *ft*
+- [How did I end up here? — Nigella Lawson’s first FT column](48198cee-407c-4675-adb5-b5cf7e2d6cbb.md) · *ft*
 - [Apple at 50: how Asia fuelled its rise to the top](95fda471-0694-4445-8222-30e09b03887b.md) · *technology*
+- [Auctioneer Phyllis Kao talks taste](2a88a285-9d38-4983-bc0a-9db294d9117e.md) · *ft*
+- [UK has ‘limited’ defences against ballistic missile threats, warns ex-RAF official](8c6a9f8f-7902-4f7a-b683-188ad4601c35.md) · *ft*
 - [UK bank capital rules are becoming a drag on growth](87691d0f-5b09-40f3-aa73-2c7ebe035a7f.md) · *markets*
 - [NHS staff boycott Palantir’s data platform over ethical concerns](dbb67083-bd1d-46e9-b196-1438d54c5795.md) · *technology*
+- [Trump’s protectionist Nixon redux takes a darker turn than the original](32156bd2-7716-4aa7-969c-18d0492d46d6.md) · *ft*
 - [The global wave of energy rationing](a9f56d68-4cdd-47f7-873e-ca6ac0ea8962.md) · *markets*
 - [Car park collapse is a warning to leaseback-loving retailers](0eaf3fcd-b342-4301-9474-f90cdeb8eab0.md) · *lex*
 - [Poolside hunts data centre partners after CoreWeave deal falls through](24168508-e2a1-447d-b1a0-44a0be0c0550.md) · *technology*
 - [Gulf states consider new pipelines to avoid Strait of Hormuz](880664d8-e110-4760-8b00-aa3141a770ff.md) · *markets*
 - [From Lockheed to European start-ups, arms makers jostle for Iran war orders](3861fc36-dedc-48ec-97e4-aa9c1477a514.md) · *technology*
 - [World’s top energy traders wrongfooted in early days of Iran war](22e7678b-e7ec-4bf0-8258-906eaa2d7a42.md) · *markets*
+- [Italian football chief quits after World Cup humiliation](f2efd280-a9c9-4720-80fe-ad3684565e3e.md) · *ft*
 - [Vulture funds circle private equity](bfed8977-3064-49da-8242-f80778dbd7a8.md) · *markets*
+- [Transcript: The shifting geopolitics of Trump’s tariffs](956b3cdd-6618-4569-9304-2cd30bdef1c8.md) · *ft*
+- [Transcript: Trump says the Iran war may be ending soon — mission accomplished?](65b0cbba-17f3-4658-ac45-cd9eddcc4fe9.md) · *ft*
 - [A peek into who owes what and to whom](4021f7e2-91c2-4760-8789-3d2025b8f2b3.md) · *alphaville*
 - [Buckling up for the stagflation trade](86ae7261-bb21-4770-b1da-f42cacb20bba.md) · *unhedged*
 - [FTAV’s further reading](cc95af03-0a97-4ff7-a1f6-e83f868ee340.md) · *alphaville*
 - [Everything rises and BYD capitalises on oil crisis](b0d7a10a-bb14-46bc-b943-55ca5c65964c.md) · *technology*
 - [India’s central bank makes it harder to short the rupee](9fd5635f-26d4-488b-906e-5568338f512d.md) · *markets*
+- [Air France-KLM and Lufthansa battle for stake in Portugal’s flagship airline](693ccdd1-8d3f-4a31-923d-4ffc7bd72123.md) · *ft*
 - [KPMG cleared by UK watchdog over audit of gambling group Entain](af212527-eee0-4275-ae3c-c15a22504fc4.md) · *markets*
+- [Pakistan and Afghanistan hold peace talks in China](52e806a4-63cb-42a6-a3e9-610534e903be.md) · *ft*
+- [The UK’s unpleasant energy exposure](c8bd9631-39e2-4fec-b6e7-0600eff869f7.md) · *ft*
+- [The Super Mario Galaxy Movie review — ungainly sequel plumbs the depths of a neon hell](3ecab10d-a4e3-424a-a0d8-a3cd8c49cb38.md) · *ft*
+- [‘End of an era’ as ECB’s emergency pandemic stimulus unwinds](e9686934-6dcc-4db2-a17d-3476029e60f0.md) · *ft*
 - [Much ado about marshmallows](eb37569d-0a2b-4df6-bd11-4d0c4e81cdc9.md) · *alphaville*
+- [Five sparkling alternatives to champagne](8a72ab12-15cb-48ac-83f9-9aac16bc2a20.md) · *ft*
+- [Nick Candy sells Chelsea mansion for more than £275mn](8daf99ca-2e0c-4aae-b434-5c10cf89f1f3.md) · *ft*
+- [Farage sacks Reform UK housing spokesperson over ‘everyone dies’ Grenfell comments](48e51b80-9501-411d-8ed6-3392d9c93d84.md) · *ft*
+- [A $750mn solar fund provides lifeline for capital-starved US projects](893893eb-eaac-4011-8866-75e145d8b5ed.md) · *ft*
+- [Can UK house prices survive another economic shock?](196697a9-f5d7-471d-8a95-415666be4929.md) · *ft*
 - [Revolut fined in Italy over misleading fee information in adverts](0cb5fe60-434e-4790-9915-3d8b1968e4ec.md) · *markets*
 - [Another peek into Two Sigma’s amazingly messy civil war](57a1d458-069b-44c8-998c-40d99a742849.md) · *alphaville*
 - [Will AI make it harder for non-graduates to climb the jobs ladder?](becb8ed5-ffaa-4c08-ba56-c4d3e468de09.md) · *technology*
+- [Transcription by Ben Lerner — the contested ground between fact and fiction](db58f731-0252-4235-83f5-97d9be5bc71d.md) · *ft*
 - [AA attracts interest from EQT as it prepares for £5bn sale](f631e5ba-87b3-4afd-8f00-5351cec5437c.md) · *markets*
+- [Goldman and Citi tell Paris staff to work from home after thwarted BofA attack](eee3f933-36f1-48f4-ae09-98b50bfab386.md) · *ft*
 - [Blue Owl struck by $5.4bn of redemption requests](f4320148-3d81-4bd0-9ab6-053a5bade188.md) · *markets*
+- [UK, Italy and Japan sign first contract with industry for fighter jet project](c5b18380-b11d-4e90-af41-e07fa0908e1a.md) · *ft*
+- [Tesla reports weaker than expected 6% rise in global deliveries](c83d90a0-c8f6-43bd-8a8e-76951961d241.md) · *ft*
 - [Microsoft launches ‘mid-class’ AI model as compute limits bite](e511dfce-555d-4bce-90fd-d09db7529d96.md) · *technology*
+- [City grandee Ian Cheshire favourite to be named Ofcom chair](bdcccae0-5a99-4642-b920-b29d5d6a1068.md) · *ft*
 - [Investment trusts call for UK rule change to frustrate activist investors](c2846aed-5ccf-4dab-8e0b-52263b6bb365.md) · *markets*
 - [FTAV’s Friday* charts quiz](0d959e71-95a8-489b-8e9c-ddc97c2ce7c9.md) · *alphaville*
+- [Fuze film review — a tick-tock thriller driven by an unexploded London bomb](4b3b1720-256c-4eb8-af25-b3e696686fd5.md) · *ft*
+- [Kim Novak’s Vertigo review — a fabled figure emerges from film history on her own terms](927f05df-a9fa-411e-a6c6-ada15afe9b7e.md) · *ft*
+- [Les Liaisons Dangereuses — Lesley Manville adds heart to a glittering, icy production](36dda8e2-55b4-487c-90cb-6a4a197adf56.md) · *ft*
 - [MPS turmoil could turn it from predator to prey](3b19fba9-7107-4f93-86d5-3505ea2189d8.md) · *lex*
+- [Trump taunts drive Starmer into EU’s arms](18250d55-a274-4a65-a998-58b8bebeda52.md) · *ft*
+- [Donald Trump fires US attorney-general Pam Bondi](533ecec7-713f-46f1-a2a2-cbd9a659299f.md) · *ft*
+- [UK urges pharma companies to invest after reaching drug pricing deal with US](4bc868a1-bd4d-4d80-b8dd-064a4b87a4bb.md) · *ft*
 - [Hackers steal $280mn from decentralised finance crypto exchange Drift](727f016a-3d64-49c7-8988-a249b5ace138.md) · *markets*
 - [SpaceX IPO is Musk’s biggest financial moonshot](ad4daba0-8dd2-48ee-a09f-2b6eabbc1c62.md) · *markets*
+- [Trump administration announces new tariffs on pharmaceuticals](25ecf952-2fca-4ac0-9f72-69949c929a62.md) · *ft*
 - [OpenAI acquires popular tech talk show for ‘low hundreds of millions’](4fe4972a-3d24-45be-b9fa-a429c432b08e.md) · *technology*
 - [How an energy crisis unfolds](74f073d3-450f-4038-b13f-9a53c984251c.md) · *markets*
+- [Transcript: Trump taunts drive Starmer into EU’s arms](fea17155-e75b-44d7-a342-110c2b249f37.md) · *ft*
+- [FirstFT: Credit investors flee to safety and pull billions from junk bonds](47dc1782-a0bd-4821-9ccb-3f6e2d84c1d7.md) · *gillian-tett*
+- [Marks and Spencer demands urgent action by ministers to tackle ‘brazen’ UK shoplifting](52ba8264-ebce-4b54-bd2b-a669190c2520.md) · *ft*

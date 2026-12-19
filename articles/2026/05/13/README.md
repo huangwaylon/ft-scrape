@@ -1,10 +1,11 @@
 # 2026-05-13
 
-45 articles · [May 2026](../README.md)
+63 articles · [May 2026](../README.md)
 
 - [Will Chinese companies still move to Singapore after Manus crackdown?](8774ab60-e94e-4386-b8f9-e89caaa5d11f.md) · *technology*
 - [AI Labs: Google DeepMind plans its comeback](139a9794-5a23-435f-9564-9bea54ae9114.md) · *technology*
 - [Why money is the biggest shared hallucination in human history](d9fc38d8-5811-428e-804c-d1c31033e027.md) · *gillian-tett*
+- [Crunch time for Rio Grande do Sul, Brazil’s ‘gaúcho’ state](0d222459-7501-4cfb-94b4-f71003e9b90b.md) · *ft*
 - [Amazon’s Panos Panay: We’re not necessarily going after a phone](99ab7093-d680-40ad-baa7-1c32302bb363.md) · *technology*
 - [Call for entries: UK’s Fastest-Growing Companies 2027](074dfb1f-3aef-4527-af20-94e293ea0a4b.md) · *technology*
 - [Porto Alegre nurtures growing list of new technology ventures](606613f9-f965-4e18-9fad-91054a23d513.md) · *technology*
@@ -19,18 +20,32 @@
 - [MUFG seeks to offload risk tied to $2bn of private credit loans](580f7625-56a0-4858-91da-f7698bd7e672.md) · *markets*
 - [Why global imbalances matter](1bbd3463-1022-4c98-9840-df9b671a3d41.md) · *martin-wolf*
 - [BuzzFeed and GoPro learn nostalgia does not pay the bills](2932ffbd-cae3-4760-988c-f3dd318c3e30.md) · *lex*
+- [Correction: Heard and McDonald Islands](ebc4faa4-6596-4981-b661-e6f415fa38e6.md) · *ft*
 - [MSCI to cut some of Indonesia’s biggest companies from global indices](9536c89a-e778-41a6-b408-b30df0a58c6d.md) · *equities*
+- [Letter: The leisure illusion](dbf46c07-5850-4e28-ae56-08566696cd53.md) · *ft*
+- [Letter: Northern Ireland electoral maths adds a further twist](a94c9c00-14cf-44df-bc0c-cebe6afc8a39.md) · *ft*
 - [Miami got NYC’s billionaires. Will it get their businesses?](668b3c95-ad9e-484b-b57c-cbc8e3988127.md) · *alphaville*
+- [Rich northern states demand strict rule-of-law conditions for next EU budget](80f3f7ea-b861-41ea-b0d2-b94ceebfade5.md) · *ft*
 - [FTAV’s further reading](1a560812-3372-43c7-9dd9-5c81ba0b1f44.md) · *alphaville*
 - [Disinflation disappears](2e3f38a8-4415-4349-845f-c67425178863.md) · *unhedged*
 - [India more than doubles tariffs on gold imports](99e57544-97a6-4a39-aa2f-13dce681038b.md) · *markets*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](01d1bcf7-e809-4543-80d9-57ee87edd127.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](0b6a250a-b2a6-47eb-9e6d-5ef918ee4cb6.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](30ea8b45-9185-4f42-a89b-a00af91ea2e7.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](44438bb4-5a04-40af-8cd8-a1620cef868f.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](7a068472-fb8d-4251-83d8-467e90be0f38.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](c8ea8859-6a36-4b46-82d9-d184a204e31f.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](cf17ef01-029e-4b46-b495-a0ff80050e49.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](fa43abfb-c301-4ce9-b005-fef9adab10c1.md) · *ft*
 - [Intertek set to agree £10.6bn takeover by private equity group EQT](eed61c87-d37d-4a05-8239-c814165688c1.md) · *markets*
 - [Defence tech start-up Anduril doubles valuation to over $60bn](000673dd-1832-438d-b5e7-b3ec17944b17.md) · *technology*
 - [SoftBank profits surge on $25bn gain for OpenAI stake](85b9fe04-0d70-482e-bd27-9c87c1ebfc01.md) · *technology*
 - [IEA warns of further ‘price spikes’ as oil inventories plunge at record pace](c5ac196f-d141-4710-ab54-4c50216ab900.md) · *markets*
 - [BYD says ‘flash-charging’ will help its EVs take market share from petrol models](ce9a2318-287c-4c07-89ae-3d8582ed5501.md) · *technology*
 - [GameStop makes big bet that governance doesn’t matter](374419d6-78a2-4f0e-b030-484a87c02bea.md) · *lex*
+- [Vistry’s shares plunge as discounted house sales erode profit](89da6b4d-ce4c-4444-9bdb-891d3b2d3dbe.md) · *ft*
 - [Why scrapping quarterly earnings is a bad idea](8a42a683-2f1a-41b9-a9f4-5efed4e967ac.md) · *markets*
+- [Architects are taking their design cues from kids](0e6e8e1c-d112-403f-ad70-c06131c791da.md) · *ft*
 - [The rise of the American corporate gerontocracy](f24dc56a-7f03-437b-9ab2-b612bbe80a33.md) · *alphaville*
 - [How the dream of a non-profit OpenAI died](26fbe8ab-4a21-44d4-be60-11f416d104a2.md) · *technology*
 - [US sells 30-year bonds at 5% yield for first time since 2007](11233902-2054-4ed5-b647-26402e7b58bd.md) · *markets*
@@ -44,6 +59,9 @@
 - [Italy’s Ludoil agrees to buy Beny Steinmetz-linked Sicilian oil refinery](8562cf9a-aa4a-4fe3-b669-b522d1c1588b.md) · *markets*
 - [Shares surge in debut of power producer favoured by Trump energy agenda](fd5ca76d-23b7-42b5-a09d-0a1fd7d1de01.md) · *markets*
 - [Saudi Arabia launched strikes against Iran](bbab4ea7-bb54-47fd-98c9-bb66fb52c78f.md) · *markets*
+- [What can we expect from the Fed under Kevin Warsh? You asked, we answered](a53c2628-094b-4524-95d8-4eab1f48ce15.md) · *ft*
 - [UK regulator pushes private credit groups to share more data](e455b060-a5e6-4e6e-83e3-bf9bab1ac495.md) · *markets*
+- [FirstFT: Xi Jinping issues Taiwan warning in talks with Donald Trump](c7298d14-cfd6-4899-b354-ae7f5d4d0815.md) · *ft*
 - [Nationwide to crack down on payment message harassment](3d706661-9efe-45ec-a195-b41ce8633ab9.md) · *markets*
 - [AI chipmaker jumps to almost $70bn valuation in IPO](4848fbef-d9af-46ee-b6ef-ad344a7a3814.md) · *markets*
+- [GameStop’s Ryan Cohen threatens to take $56bn eBay offer to shareholders](e11c447d-6ee7-46a0-a593-894076c3f36c.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-12-19
 
-100 articles · [December 2025](../README.md)
+101 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,243](9352695a-f0b9-4eb4-80d0-afd3822583e7.md) · *ft*
 - [Oh, Mary! turns US history into a ridiculously funny melodrama](2df69292-94a4-40e6-9ec0-5a60fcd312be.md) · *ft*
@@ -47,6 +47,7 @@
 - [UK regulator launches investigation into WHSmith following accounting errors](4873cda6-b8e1-4c4d-a5ee-d12183376664.md) · *markets*
 - [How Friedrich Merz’s EU summit plan on frozen Russian assets backfired](e6d408d6-a7fc-44d8-b7ab-9751c8e53914.md) · *equities*
 - [Bank of Japan delivers a hawkish rate increase](f1bb1c65-f6a1-4574-b3fa-66e2c2ff7716.md) · *ft*
+- [Will Sharpe is a very modern maestro](dca4a33c-f0e3-4001-baae-38a9d64dca56.md) · *ft*
 - [Unpopular Labour is running out of opportunities to change its fate](6552de67-58e3-4a6a-befc-5003c3657cba.md) · *ft*
 - [Germany’s multiyear recession will only fade slowly in 2026, Bundesbank warns](509901c4-1c5e-463a-a019-e0b4de97e9f6.md) · *ft*
 - [The billionaire ex-Enron trader trying to upend US drug policy](74b9b550-4bb6-4b53-b229-5da85a6693c0.md) · *ft*

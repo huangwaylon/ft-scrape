@@ -1,12 +1,14 @@
 # 2026-06-04
 
-35 articles · [June 2026](../README.md)
+42 articles · [June 2026](../README.md)
 
 - [Falling Chinese oil imports ‘shield’ global market from higher prices](ef6f00c5-4f2d-4fd3-a6cc-f65081bb1248.md) · *markets*
 - [The thorny question of work-life balance in European start-ups](d8be5090-8b2f-46ce-a108-675d70b7ba8b.md) · *technology*
+- [Americans explore possibility of move to Europe](e45f2d6a-c1b1-475f-890d-50d95257eb2f.md) · *ft*
 - [Challengers test defences of legal tech stalwarts](8514e586-96a9-4e74-b8c6-893a629ce5e4.md) · *technology*
 - [Russia could use drone edge to threaten Baltics, warns Latvian general](a8a6d038-e130-4637-a49f-49e50bf119a6.md) · *technology*
 - [Trump’s empire of debt](cd812bd4-a08e-4147-a845-3ad8a932d748.md) · *markets*
+- [Nigella Lawson: How to rescue sad summer produce](b713222b-e97d-4418-baac-59bb5002e32f.md) · *ft*
 - [World Cup sparks betting battle between bookmakers and prediction markets](19bc092b-e4ef-4b83-b21e-359b26c1e9ed.md) · *markets*
 - [Big Four stronger than ever as UK audit clampdown eases](e7d28061-c028-40a5-8eaf-fe3a1d033d57.md) · *markets*
 - [Javier Milei: Argentina invites AI to free itself](f93022fe-43f7-437d-abd8-06c457c0a43c.md) · *technology*
@@ -33,7 +35,12 @@
 - [Goldman Sachs expects SpaceX’s AI revenue to increase 100-fold by 2030](516cd0e5-a402-4b6c-8035-d688dc5f0cf4.md) · *technology*
 - [The coming equity surge will test the US bull run](e8485830-d993-4257-affb-94e0467fa6d5.md) · *markets*
 - [SpaceX IPO shows Musk’s genius is in mythmaking](625ae455-3b7b-454e-82f3-b22414459cc0.md) · *markets*
+- [Masters of the Universe film review — He-Man detoxed for the age of the manosphere](aa859dab-1958-4de6-9368-4ade071b4550.md) · *ft*
+- [Tonight the Music Seems So Loud by Sathnam Sanghera — To George Michael, with love](04ef77a4-7c83-4654-a685-1a029d90bf50.md) · *ft*
 - [Tech groups find a new way to monetise AI hype: selling volatility](d6c1b19e-f28d-404c-b9c3-62f43848b9c1.md) · *markets*
 - [Bitcoin tumbles after Strategy sale unnerves crypto traders](06bb85c7-ab3c-4cc2-bdcf-679976b6e901.md) · *markets*
 - [US National Security Agency using Anthropic’s Mythos for cyber attacks](d02d91b3-2636-454e-9442-dc7e69f51815.md) · *technology*
 - [Big energy getting bigger](ab04db62-3a9a-467c-8dd2-fda069906cb2.md) · *markets*
+- [FirstFT: SpaceX lines up retail investors for record IPO allocation](5869a321-e721-404f-a534-3d28066036a3.md) · *gillian-tett*
+- [FT Crossword: Number 18,392](fdd6f9f6-ea0c-4e6b-be7e-0cf927ac96a2.md) · *ft*
+- [Andrew Mountbatten-Windsor earned rent by subletting Royal Lodge properties](4b52f54d-9773-401b-bb1d-fc8f56cb3d5d.md) · *ft*

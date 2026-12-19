@@ -1,6 +1,6 @@
 # 2025-10-13
 
-186 articles · [October 2025](../README.md)
+187 articles · [October 2025](../README.md)
 
 - [Correction: Car finance mis-selling scandal](0450a779-3cd6-4d08-9515-5bf99ffd5f44.md) · *ft*
 - [Correction: Pledged investment](71ed2c0c-ae50-443b-92e1-b7943d0a5adf.md) · *ft*
@@ -26,6 +26,7 @@
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](317b2563-fded-4ae1-8c17-0ca74754a621.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](33834f5b-a101-405f-bf6c-8ec3d8b1cce9.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](35f9ada2-2b14-4cda-b679-fdd9e6ccaebd.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](397a3ce0-1c6f-407f-a993-f9a405b41a5e.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](44b0fcd2-97a6-4d90-bff9-40ef13a8a98c.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](47918a64-529a-482b-88d6-8c05e748c412.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](47a31019-5804-4659-b28c-b5beeeca6063.md) · *ft*

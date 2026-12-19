@@ -1,12 +1,13 @@
 # 2026-02-20
 
-138 articles · [February 2026](../README.md)
+162 articles · [February 2026](../README.md)
 
 - [Nvidia and OpenAI abandon unfinished $100bn deal in favour of $30bn investment](dea24046-0a73-40b2-8246-5ac7b7a54323.md) · *technology*
 - [Andrew Mountbatten-Windsor arrested by Thames Valley police](65846bd0-c152-4b2f-82a6-1464862321b1.md) · *ft*
 - [Correction: India’s working-age population](8325a338-5b1a-4663-82cb-1ddc4a6f934a.md) · *martin-wolf*
 - [US justice department hangs banner of Donald Trump at headquarters](6eca9b40-a775-470f-83f0-a6f72e616230.md) · *ft*
 - [Letter: A progressive tax system? Up to a point Lord Copper](0abb8125-ad4d-4cbf-94b9-6a544cf6944c.md) · *ft*
+- [Letter: Undesirable consequences of crypto’s taste for T-bills](2571ca51-dc6b-4d68-87a5-45887a182d8b.md) · *gillian-tett*
 - [Letter: It’s not rocket science](2d24e7e1-18d4-4d4a-95ba-f2b6f8e4487a.md) · *ft*
 - [Letter: UK aid pivot raises questions for Africa](90fbd8d4-0056-4046-acce-3b2af02e2cc6.md) · *ft*
 - [Letter: Indonesia’s nickel market intervention: an explainer](39889add-6497-4860-93cb-3152e59401ed.md) · *ft*
@@ -24,8 +25,10 @@
 - [Comedy on prescription: the NHS trial turning patients into stand-ups](c880d9f3-6040-45d8-91f2-03ec10461f77.md) · *ft*
 - [Dave Lewis plans executive overhaul at ‘fat and happy’ Diageo](cb0fb809-6b6f-4417-9164-e4e19c9cee85.md) · *ft*
 - [How to make a hospital hospitable](2bef2795-0c17-4c7d-9f8b-9b27d30163dc.md) · *ft*
+- [Thanks to Dior, silver pin cushions are back on point](b1359185-868f-4f9c-8ac1-deb77e8a1d6f.md) · *ft*
 - [The genius and joys of pelargoniums](89b1823b-f69d-4b89-bc0d-9efe0094a2d5.md) · *ft*
 - [The rainforest retreat in the midst of a megacity](ec46db1d-abc7-4955-a4fc-8a4829c9c53b.md) · *ft*
+- [The ANC’s sudden embrace of South African business](c08a1125-bd51-4fab-967b-04a9054f9751.md) · *ft*
 - [Amazon service was taken down by AI coding bot](00c282de-ed14-4acd-a948-bc8d6bdb339d.md) · *technology*
 - [Row brews over ‘savvy squirrel’ campaign to drive UK investment](e4f8e22d-11cd-43fe-8b6a-35d1bd72ffd5.md) · *markets*
 - [Aggreko owners target $12bn valuation with US listing or stake sale](0bce673b-ddb2-4892-98b7-453dca4d6339.md) · *markets*
@@ -47,14 +50,18 @@
 - [US and Indonesia finalise trade deal to cut tariffs](876cd65e-99af-41c7-9a4b-eb05448c2612.md) · *ft*
 - [FTAV’s further reading](6b7d632b-bb00-4072-90e9-df378b6635b2.md) · *alphaville*
 - [Nobody knows very much about where alpha comes from](88e3794a-cb83-4af9-ab00-28cbb9872742.md) · *unhedged*
+- [Anglo American writes off half the value of De Beers](13357dd7-ffb3-4c1e-b2b3-4b6985e8fc1d.md) · *ft*
 - [UK swings to record £30bn budget surplus in January as retail sales surge](03a830d8-6baf-4f22-8e14-758ec449b291.md) · *ft*
 - [Firm underlying inflation keeps BoJ normalisation plans on track](ce9b34db-2da1-402f-84e6-1dc523ca5642.md) · *ft*
 - [The ONS wants Auntie to know that field agent impersonation isn’t clever, cool or funny](8114e868-6c10-464e-b7c4-99bb082eb5c3.md) · *alphaville*
 - [Aston Martin sells its F1 naming rights for £50mn while warning on larger loss](6c4173ff-cfd4-4642-af6f-58a4a6dd3957.md) · *ft*
 - [Fashion month’s hottest ticket? A watch party with Lyas](d82aae5f-a83a-43cf-9494-46d39185d07b.md) · *ft*
+- [Hollow pledges infect British politics](9462fd15-a10a-4321-a4c2-e12eea3343a3.md) · *ft*
 - [Sexy shearling to wear now](2e8501f0-50be-4a5d-aba0-0da61fff2cc0.md) · *ft*
 - [A dash of ‘schmuck insurance’ could help Netflix win Warner Bros](d5d3d2a1-75d4-4260-aec5-bf83c0f6e015.md) · *lex*
 - [Starmer explores removing former prince Andrew from line of succession to British throne](11132602-1161-4311-ba54-8f730d262889.md) · *ft*
+- [Binary Puzzle Number 97](04be95fd-d487-491e-ab85-9a31b4190e9a.md) · *ft*
+- [Word Circle Number 97](f5e29a25-e961-46ce-8fce-e25adab8ffd3.md) · *ft*
 - [Can AI improve my personal life?](4b6974b4-75f4-4a2f-a33e-b049fd072b59.md) · *technology*
 - [Mini Crossword Number 97](268eb5df-f0ff-424d-9532-cdaab5acab54.md) · *ft*
 - [Email blunder exposes $90bn Russian oil smuggling ring](4310f010-2b3c-493e-ba0a-26dc6d156b2e.md) · *markets*
@@ -65,6 +72,7 @@
 - [EDF pushes back Hinkley Point C start-up by another year](3a1ccd4b-1faf-40e9-a53a-f7961cf16d62.md) · *ft*
 - [Reader callout: Do you use AI for retirement planning?](07ffcc97-207b-4488-8bf6-87813dde83d1.md) · *technology*
 - [Tides of tax drive high earners to offshore bonds](db35103c-df61-46db-a523-ff651eeb65fa.md) · *markets*
+- [Nobel chemistry laureate Frances Arnold: ‘Whole swaths of science are just going to die on the vine’](99232357-408e-46ab-812d-27fd3f5f9678.md) · *ft*
 - [The giant void of nothingness where US financial regulation used to sit](b5d9920c-25f8-4799-bd32-39f07ae97fee.md) · *alphaville*
 - [Axel Springer backs new Telegraph bid from Dovid Efune](7da3da34-e93c-40ad-9beb-7f6e504fb585.md) · *ft*
 - [Carlos Acosta’s Don Quixote review — bravura tricks bring sunshine to Birmingham](f5e5ea2a-8eca-4a82-bb80-7a649973145c.md) · *ft*
@@ -77,6 +85,9 @@
 - [Iran preparing proposal for US, says foreign minister](14c01257-f4dd-4f5a-ae10-e7134462135d.md) · *ft*
 - [Hungary blocks €90bn EU loan to Ukraine days before war anniversary](9bb03b35-2bf5-44fb-b02e-0dbbc3b87b7f.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](034a6058-e2a4-4d1c-8039-c0378e6590cc.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](04b735a1-e36f-439c-ac1e-7283fc8c6799.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](06850869-7974-493d-8ede-93d8749dedb8.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](180cd319-7ef4-48e6-bb04-720c2cda01e2.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](1a1c1bd5-6fc7-414c-8d07-62e05a861a06.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](1a628ad7-a7e9-4724-9d86-569dc8cd4f4d.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](2e876839-12d6-41eb-a19a-58bdec6958ac.md) · *ft*
@@ -87,13 +98,17 @@
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](45c8e768-c969-4545-ab23-74170f37ff7a.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](45ef7b01-fcab-4569-8937-f255087e1b1e.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](4f9a50ac-71cc-4984-ad78-fad031baa97a.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](500dd1e7-4f20-477f-9166-dbd96cf00883.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](52317ca4-c98a-462e-b3ad-b254920e6c24.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](541dc427-10b9-449a-8280-71e91901db46.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](5f068309-6af3-4c42-a006-a61531c6267e.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](63a95ac0-d8e1-47b9-ba9a-6d88ae4a6170.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](655215ae-ee0f-4402-b94b-1ac2048d6a40.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](66c22c68-74e5-4b8b-8dd1-d3f9c061a0f0.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](679ebc23-bc0d-47ea-9845-7525d0f9d3cf.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](689896bf-5d4e-44c2-9f8b-d88c70914e8d.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](715dae48-0447-476f-8377-ea13ceecc27b.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](76c329bf-23b1-4c15-aacb-785f869acf6c.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](7894aba6-1c17-4c1e-bb8d-f4a07c235e1b.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](7a3453ff-ac75-4183-bf08-31c943d1912a.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](7dd8bd0a-acf4-48d6-8f74-18d565359aeb.md) · *ft*
@@ -105,11 +120,13 @@
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](982ee953-7c8b-41f3-abbd-369c0e6e403c.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](a0c0b575-3480-4179-91ab-551fbdfc8951.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](a13d7a3a-dff1-4efe-a4e3-49f326dbcecf.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](a8d6f029-7411-4fc3-97d2-485e2f1fdbce.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](a8ead363-b760-475a-893a-0119b559d577.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](a9e90f29-1641-49ae-bcf7-143c989d06e2.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](acc17547-f55b-447c-bafd-a68fc3610bb7.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](c0eefba4-dfa5-4727-8c1a-41f980c79088.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](c49e59e0-8d9b-422c-9e46-a5f15fbe320f.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](cba43df3-8a31-4f4a-b0d9-8bcb06bd55da.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](d00d0663-8716-4323-bda3-2cbfb5b30285.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](d00e4da0-af95-4492-9915-494611acfcb0.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](d409b573-15c1-4286-89dd-eb35478296d6.md) · *ft*
@@ -120,8 +137,11 @@
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](e17d08ee-ac06-40ce-a5cc-69704c47e5a2.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](e300bd2a-e714-433d-ad48-6ade89ea074e.md) · *ft*
 - [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](ecf269f4-8ed0-4335-bddd-cfd06d04136d.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](ed9abe64-c5d8-4016-91ae-c4c098b2a6c9.md) · *ft*
+- [Trump tariffs as it happened: Supreme Court rules sweeping levies illegal, President vows to impose 10% global tariff](ee4993ad-6e6a-4fee-b0e5-7dc657aa9658.md) · *ft*
 - [How BrewDog got punked](0aedebd1-9566-4528-991b-273b219319d6.md) · *markets*
 - [New York Knicks spin-off puts quirks of sports M&A at centre court](95dce95f-b22c-4ccb-a244-f0c946dbc6ce.md) · *lex*
+- [Anderson Cooper, the veteran anchor, leaves the set](8342107a-6cf4-4ccf-9833-221e32682e2e.md) · *ft*
 - [How Palantir captured the Ministry of Defence](5207928a-13e8-4832-8c6f-2e78740c16c9.md) · *technology*
 - [Supreme Court’s tariff ruling has mixed implications for the Fed](af9329a1-562b-4dcf-b6f8-f57d386c5632.md) · *ft*
 - [Too hot to hold](c960dd3a-4659-46bc-9718-34578292690c.md) · *ft*
@@ -132,11 +152,15 @@
 - [First shares set to trade on London’s new private markets platform](f59d22bb-e382-4e53-a13b-fe643ce03e62.md) · *markets*
 - [Corporate America demands refunds after Donald Trump’s tariffs are struck down](07a295a3-e323-4a96-af48-ba8d01ab059a.md) · *ft*
 - [Main Street banks are pushing into markets and trading](37889be3-2ace-4855-96aa-be34eb0bb80f.md) · *ft*
+- [Directors’ Deals: Hilton Food’s executive chair bets on better times ahead](24f51fa4-a737-4dcb-b1a6-dd11b9abbbd7.md) · *ft*
+- [Starmer’s government hasn’t practised what it preached](d214147a-8595-4f30-afe9-00dda901e6c1.md) · *ft*
 - [Stockpickers: BHP, BAE Systems, NatWest](697912fc-c949-4202-b4ec-37d8a3e242c7.md) · *ft*
 - [Cambridge academics revolt over plans to close university’s vet school](67556713-711b-4588-9a3a-05837659e9b7.md) · *ft*
 - [Andrew Mountbatten-Windsor arrest highlights vagueness of rules for royals](f855da8c-0371-4e9f-8fe2-11e046de95a7.md) · *ft*
+- [Parents to lose free choice of schools under special needs education reforms](dd46dba4-fc46-4cae-b1ab-d004a7217ded.md) · *ft*
 - [What comes next after the top US court struck down Donald Trump’s tariffs?](4d97c617-50ec-4152-9d5f-15688279ef90.md) · *ft*
 - [Maha’s big reversal and a Scotus decision on tariffs](86164fa9-03e8-4c4d-a1a3-92f2e8e3c0f5.md) · *ft*
 - [Transcript: Farage against the machine](e064f79d-01c1-4f9c-8f7f-b42b98995ec3.md) · *ft*
 - [Golds in short supply for China at Winter Olympics](c919bb73-e3b7-493a-a192-c0852dcc43c7.md) · *ft*
 - [Hedge fund Saba offers to buy stakes in Blue Owl funds at steep discount](b43ab192-01ee-40ca-9580-c701f6f4ee77.md) · *markets*
+- [Supreme Court torpedoes Donald Trump’s tariff regime in check on executive power](d05f755c-57b4-472c-a4e7-12ed062c8944.md) · *ft*

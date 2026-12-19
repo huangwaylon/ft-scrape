@@ -1,16 +1,55 @@
 # 2026-04-14
 
-33 articles · [April 2026](../README.md)
+109 articles · [April 2026](../README.md)
 
+- [Letter: Moonscape resembles kaolin country of Pink ’Un](944db759-4be9-45c9-91db-bb5b3ad385b9.md) · *ft*
+- [Letter: Your analysis left me with one urgent question](a2f666ab-af41-4f4e-99a1-65bf3feabeb9.md) · *ft*
+- [Trump blockades Strait of Hormuz](590b70e7-d2e2-4bc9-8dba-a102f3723130.md) · *ft*
+- [Letter: Case even more compelling for longer-dated UK gilts](27042999-c8d6-4de4-84fa-4a68a9be9b89.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](0463969c-6e06-4408-b688-15abf22ceb59.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](110bdbde-105c-4737-823d-1b6ae2d90fa8.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](12176133-0b73-436c-9009-12f46bb927a7.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](174eebf4-0208-4e60-851c-53bcb88b8e5a.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](237b63cf-f342-426c-b2c6-3ecee5103bc9.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](31aab721-9276-40c2-b077-f44a89fd7673.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](365c3816-19a1-494b-abb1-997f72ac22e5.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](4c72c3fe-e32e-46a3-9429-2ba4fb775079.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](54310628-51a2-4823-88fb-a47795d914f9.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](5c25229e-b738-4b9c-b1e9-c97b106aac86.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](6f52fab2-0e62-4df5-91da-de9ee893e593.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](72fdf6a1-2dfb-43d6-84c9-111e4bbff26d.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](7570eddb-c9f4-4b81-aff3-a07ec1246d99.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](7a0b9576-be08-419f-81c1-d9356cdcc32f.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](a1cacaf7-96a9-4de2-9755-0f678cce236b.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](a6c79bf4-5020-426f-b637-b25376e06541.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](bb8bf4c4-2643-4935-9872-5949d3ac3eb1.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](bcb980ca-c390-47d3-a92e-75cfcea0243a.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](d1c56f66-775d-47e7-9d8b-f37815dfb632.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](d594233b-41dc-4221-a33b-2a630651c54d.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](d9428122-36bc-4596-b477-4177419393e9.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](eb1b94b3-e600-4590-a6bb-5fc2c496b857.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](f0917763-bf80-4338-b5e9-1c79b68067c7.md) · *ft*
+- [Middle East war day 46 as it happened: US stocks close higher after Trump floats new US-Iran talks within days](fe899e9b-1b20-435f-be59-89bf6034d1db.md) · *ft*
 - [Will Tata Sons be forced to go public?](7f37e251-5a1f-4ffc-a78c-7ca527951956.md) · *markets*
+- [Singapore tightens monetary policy as energy shock hits Asia](b5a5d5aa-d106-4914-82e7-30a95af22e69.md) · *ft*
+- [China’s exports slow as Middle East turmoil weighs on trade](9cb95187-f525-43a8-bd4d-b631e4da8336.md) · *ft*
+- [Russia’s war-driven tax squeeze pushes small businesses to the brink](42f1da2e-45b6-45f2-ac2e-057590ce76e0.md) · *ft*
+- [Geopolitical upheaval spurs family offices to open global branches](77db56b6-d680-4859-9e5a-fb6dab14018f.md) · *ft*
+- [Smoother! Blonder! Sharper! John Frieda’s 50 years in haircuts](ebd00032-1c65-481b-8505-f366022c5f22.md) · *ft*
 - [Private credit exposure turns investors away from US life insurers](14cf1ad5-a897-4a91-aaf3-f93d61c8c6c6.md) · *markets*
+- [Parents and schools need to better equip young Britons for work, former minister says](b4ab3ec6-35cf-4e7f-a3ae-ca7dc67ad06a.md) · *ft*
 - [How Donald Trump’s ‘Project Vault’ risks upending strategic minerals market](65de5438-234a-4da3-9dbd-44b6eb0bda23.md) · *markets*
+- [Orient Express Venezia: the most spectacular suites in La Serenissima](bd9c5722-032b-41a8-8fa3-e59b7077a1bb.md) · *ft*
+- [Ask a stylist: flats have finally got comfy and cool. How do I choose?](200ec6d2-78a4-4da0-9693-ae650e45fd98.md) · *ft*
 - [Senior NHS officials warned staff over criticising rollout of Palantir platform](ff701533-aa19-4ab0-80ff-70c9420f37d9.md) · *technology*
 - [Life inside Iran’s internet blackout](9a2e17e9-3d66-407f-81c4-fae8a6ceae10.md) · *technology*
 - [Corporate America set to deliver bumper earnings despite Iran war](0b014fbc-e9c9-407d-b8a2-6eafae0507fe.md) · *equities*
 - [Young trader who made $250mn on Russian crude sets sights on Guyana](c58370ba-0d31-4320-ad33-7c2236bd23c8.md) · *markets*
 - [OpenAI investors question $852bn valuation as strategy shifts](04ac7917-940b-4606-be5f-9eb895a7d982.md) · *technology*
+- [JD Vance takes on ‘poisoned chalice’ of Donald Trump’s foreign policy missions](f56823aa-0aa5-4d22-8498-24fc6826c7fc.md) · *ft*
 - [Mythos and the cyber security risk facing all states](4334460f-b599-4578-8840-d1c7ecf01e08.md) · *technology*
+- [Wall Street’s deal machine sputters](05b9aca5-e539-436b-bf77-bc258cbc6726.md) · *ft*
+- [Transcript: OpenAI investors question its valuation](e01dabe1-ed82-4430-9ba1-401073adbdf7.md) · *ft*
 - [‘There is only one QQQ,’ prays Invesco](45d7adc5-9f13-49c4-9387-218dfe2e058e.md) · *alphaville*
 - [Small caps revisited](5149e6be-0207-4196-8489-b67ff36eb621.md) · *unhedged*
 - [The Vix indicator of the time to buy](c5247ccd-d85f-46e2-bf0c-9c31f7eb65c4.md) · *markets*
@@ -18,13 +57,42 @@
 - [FTAV’s further reading](dba2b291-b001-4db2-9986-ccb538e8f81a.md) · *alphaville*
 - [Wallenbergs rescue Swedish green steel project with €1.4bn funding deal](8d24f94a-8e34-4cc7-92b9-a948b89b3958.md) · *markets*
 - [European Central Bank seeks to break insurance ‘deadlock’ in push for banking union](45e5baff-1c42-439d-b003-bb57d99e30fa.md) · *markets*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](00bceb96-4c41-4ceb-9879-a3833b298046.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](0709a6c9-f0ab-499f-aeb3-8ca20cfeb99d.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](11ee5362-90d6-4bd4-ae61-2eef246c7c01.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](1e490a58-a4b9-467c-beea-735470acdfbd.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](45c0bfae-4be2-4162-9bfb-7741dfb6c3b4.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](55e3d1c2-d370-4de5-bf3e-7867120e97dd.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](712c8719-7345-48d9-9543-a1191743e8aa.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](7b70649b-3c33-4a5e-922f-f2e392145d80.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](8bd8bf8d-8e5a-4b68-96cf-3de65b632195.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](ba9511d9-fe26-4cc9-96f4-549e036e83b7.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](c753a407-329b-4d8d-9606-fd554dbaba56.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](cae6c16b-3707-4033-89bd-831257a5aa59.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](e8acaa67-cefe-4b79-bae5-71bb9a396bb2.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](ec4f0226-993b-42cb-b528-c5cde630adbe.md) · *ft*
+- [US bank results as they happened: JPMorgan and Citi post bumper profits as Iran war boosts traders](fe22083d-1c88-43fb-99aa-6c8aa00dbcc2.md) · *ft*
+- [Xi Jinping says world in ‘disarray’ as Spain pushes China to help end Iran war](ca9dd7f0-efbb-4cc2-87de-27054a68bbdd.md) · *ft*
+- [A place to drink wine in New York for every occasion](30af9687-c917-43e8-b362-82eaf3b67703.md) · *ft*
+- [Is the office bar back?](715d3caf-e9a8-4944-b694-f56d44b94fae.md) · *ft*
 - [The priciest barrels of oil in history?](cd3e38c1-5f86-4b91-aa4a-03441d68027f.md) · *alphaville*
 - [Europe’s carbon pricing scheme under scrutiny as energy costs soar](7e83adf6-d233-453f-bff2-72377c6308ea.md) · *markets*
+- [Israel poised to seize Hizbollah’s ‘capital of liberation’](33e31a68-ef31-4a3f-81ac-423c723dc64d.md) · *ft*
+- [Axel Springer’s Telegraph deal waved through by UK government](98296ba1-15e9-4e56-9e8b-d2c592b2fa0f.md) · *ft*
+- [Rolls-Royce targets 100 ultra-wealthy buyers with customised electric cars](26782e9e-46dd-4673-af50-eacd845b0e02.md) · *ft*
 - [Global oil demand plummets by most since pandemic, says IEA](1ca89670-06e5-4bf0-be1c-ce69e6fd1ab1.md) · *markets*
 - [BP’s new chief executive to reset company into two units](16def9f2-a814-40a2-92d3-c357cfa8f8ee.md) · *markets*
 - [Amazon agrees $11.6bn takeover of satellite group Globalstar](b0a8051a-bc63-4d57-908d-f6d767bd7e01.md) · *technology*
+- [Trump signals hope for Iran talks despite US blockade of Hormuz](f59b8773-003a-4421-b621-b68619b3079b.md) · *ft*
+- [IMF cuts UK’s growth forecast by more than any other G7 nation](6f350603-1f57-4e03-893f-c6eb08a979b9.md) · *ft*
 - [Iran war could slow global growth to weakest since pandemic, IMF warns](e1bbc729-5203-4164-b423-563f7a282e41.md) · *markets*
+- [Latham partners pocket record $8.7mn average pay](a2d01f84-dc24-4595-9be4-800e78809ff5.md) · *ft*
 - [UK regulator bans unauthorised Martin Lewis adverts for car finance claims](7132a97b-7038-4f37-8d1b-3c13f4e529a7.md) · *markets*
+- [UK chancellor Rachel Reeves hits out at Iran war ‘folly’](5aac2394-3720-4723-b75a-4db51804b2d1.md) · *ft*
+- [UK migrant workforce grew strongly last year despite weaker hiring](8002d952-cb7b-41b3-97d1-3e191744fe9c.md) · *ft*
+- [Donald Trump says Giorgia Meloni lacks courage](284f10e1-f5d5-4378-b771-cc4002edee59.md) · *ft*
+- [Fuel price protests spread to roads across Northern Ireland](3386554f-20b7-4a7d-b205-95093a1648d4.md) · *ft*
+- [Gucci slump deals blow to Luca De Meo’s Kering turnaround](cb06838c-f368-482b-9bb3-960d0235b790.md) · *ft*
 - [BlackRock profits jump as it draws in $130bn](418c5be3-7292-4a49-bfbe-ca570a436cc4.md) · *markets*
 - [The US is at risk of an oil shock too](af07a12a-4341-4f6b-ad87-559d489c41a6.md) · *markets*
 - [Ad giant Publicis is less ‘Mad Men’, more ‘The IT Crowd’](03a0adcd-f5c0-4b85-83e1-94f6de2408b5.md) · *lex*
@@ -33,5 +101,13 @@
 - [Elon Musk is officially free to roam in Texas](87ac2aff-446e-4ed8-b41e-0cc4f9a669b8.md) · *lex*
 - [Space ecstasy](03cad782-bf94-49cc-b448-8fcafca7632e.md) · *markets*
 - [Kevin Warsh is very rich, or possibly very, very rich](2df21771-8684-4814-8816-ab84773f94ee.md) · *alphaville*
+- [Strait of Hormuz tankers stop or turn around amid US blockade](c61897ff-3ed2-4c19-ad31-41440f802f9f.md) · *ft*
+- [Milei’s inflation fight stalls in Argentina](f069b68a-0f24-4d41-9cb3-3da5ec109287.md) · *ft*
 - [The ‘deep fried’ stocks more expensive than Nvidia](19778ef0-a271-4fb5-98c1-259b9ad948fe.md) · *markets*
+- [Transcript: Space ecstasy](718b2998-5b08-47ee-9203-f4e136fb5227.md) · *ft*
+- [FirstFT: China shares satellite technology with Iran](eafa86e2-2a7a-46fa-9c19-2cb4189884d6.md) · *martin-wolf*
 - [OpenAI releases new cyber security model to limited group of customers](cf3d62e0-1b6c-4e69-b5f7-facaca586dbf.md) · *technology*
+- [FT Crossword: Number 18,346](f8055346-aa47-412a-b638-92be3e5ff076.md) · *ft*
+- [Pastries, but not kebabs, fall foul of UK junk food advertising ban](2cbec230-4c9b-4ca4-aadd-2275f9edf371.md) · *ft*
+- [UK’s Help to Buy housing scheme mainly benefited higher earners, says think-tank](0f416253-ef6e-4eb2-849c-e45d9078dccb.md) · *ft*
+- [V&A East — an ungainly building but a miraculous museum](fa46a38b-a492-424a-b3b1-67aba3f6616d.md) · *ft*

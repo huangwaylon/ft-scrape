@@ -1,18 +1,42 @@
 # 2026-03-21
 
-24 articles · [March 2026](../README.md)
+50 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,324](37d75a75-9dba-4660-961f-b6e6fffe4e0a.md) · *ft*
+- [FT Crossword: Polymath number 1,379](ec9cc250-84e0-4351-b804-ce325d42979d.md) · *ft*
 - [Letter: Let’s hear it for herrings](8bc51cdf-4a8f-4605-951c-67c0e0a09bd8.md) · *ft*
 - [Letter: ChatGPT’s Excel moment](f584de52-9101-4665-a2cf-4513f37017a6.md) · *ft*
+- [Letter: Dating the English fondness for boarding schools](96ddc517-2e72-4a51-a8ef-a714326396b5.md) · *ft*
+- [Letter: Trump’s unhappy lot at movie memorabilia auction](7afd2e6d-995f-4581-b5cf-4e187cb16181.md) · *ft*
+- [Letter: AI weapons are no longer the stuff of science fiction](7574e313-9e97-4008-a8ab-238f3d2880f0.md) · *ft*
+- [Letter: It’s a brave reader who dares to take on Kant](ffa3bc70-a20e-4c14-a588-9d0687a81acd.md) · *ft*
+- [Letter: A gentleman relished](f542e0ed-d8ee-400d-bca4-b3ffa1e03ba1.md) · *ft*
 - [Amazon-backed nuclear reactor group X-energy files for IPO](22d28650-5536-4446-92ba-b094f56d13fa.md) · *markets*
+- [Taiwan concerned by depletion of US missile stocks during Iran war](b52df43d-9eed-477c-9c01-d19ca2233cbd.md) · *ft*
+- [Japan’s bullet trains shift to cargo as seats go unfilled](aaac943e-34ee-4b05-9ef4-ff112341cc52.md) · *ft*
+- [Picture this: weird and wonderful ways to hang art](f0ab4e21-e68c-4b6b-b9a8-e03c75a14c07.md) · *ft*
+- [The Vineta: Palm Beach’s new beacon for billionaires](b0b94297-7cd1-4c27-943d-017753c91606.md) · *ft*
+- [Megan Nolan asks: why do we still cheat?](f4fb8286-4fb5-4f37-80ec-198389863d1a.md) · *ft*
+- [Underland and Pompei: Below the Clouds — the films venturing into the dark realm beneath our feet](0ef15ef5-234d-41d0-9e99-16e6ce06a8ee.md) · *ft*
+- [‘Russia is a country dominated by the culture of criminals’: filmmaker Sergei Loznitsa on the legacy of Stalinism](6f7f0e13-edf5-4d38-84f4-d1f75741c73c.md) · *ft*
 - [Cargill uses AI to get more meat from the bone as beef prices soar](9089e369-92f4-48dc-ac09-46b6a62035a6.md) · *markets*
 - [Architect Shin Chang’s guide to Kuala Lumpur](cfe11e78-2d1f-47a3-9495-bba5f370c430.md) · *ft*
+- [Is it ever right to give one child more money than another?](c00684d2-e9e2-4cd5-9cfa-7ce6095d8ea8.md) · *ft*
+- [Playwright Kimberly Belflower: ‘Has a lot changed since #MeToo? Not really’](7a6028e3-0078-4623-96bc-1b55e9d28509.md) · *ft*
+- [How the internet has changed the way myths are made](4225012a-9722-4e91-bc93-73bcaa1887e3.md) · *ft*
+- [Why does everyone have a ‘dad eggs’ story?](223439a8-572f-463f-b5fa-6af25c1b374d.md) · *ft*
+- [Cecily Brown: ‘Painting happens very quickly; often I don’t know if it’s working’](a784c877-2121-42ca-b3af-3631a86679e8.md) · *ft*
+- [Can Jemima Kelly recreate Martha Stewart’s mythic midnight dinner party?](7a2284b1-7c37-40f4-ac07-d1666d04f5ac.md) · *ft*
+- [‘Vladimir’ and the enduring appeal of campus satire](280654f6-4cc8-4903-91fb-0491bbdb2d79.md) · *ft*
 - [Britain must be more vigilant to the risk of sabotage by hostile states](720543d3-bdfc-4008-b64d-5a8abbdb0d61.md) · *technology*
 - [Games we play as children echo through our adult lives](93e44058-9c6d-4d33-bae2-63db734db94a.md) · *ft*
 - [Aston Martin could do with a carpool companion](04cedb22-94bb-4292-bd82-8e9f19abe403.md) · *lex*
+- [Tokaj is so much more than a sweet wine](50d99f57-0d45-4a4b-acd2-ad6d60ea17b6.md) · *ft*
+- [Ten Thousand Things, the cult New York jeweller you need to know](a148431c-7e88-4a02-bd3d-c4c52bd6eb6d.md) · *ft*
 - [Is Britain ready for US-style religious politics?](ffc85800-1daa-4ea6-959b-0856b0553db7.md) · *ft*
+- [History is tragically repeating itself in Lebanon](4ddb419b-0f60-425d-8046-e85d03b2cda7.md) · *ft*
 - [EU member states urged to lower gas storage targets due to Iran war](f88c6a42-7a83-4fd1-8231-5bc7befa5fca.md) · *markets*
+- [Life insurance sales surge in wake of Reeves’ inheritance tax shake-up](3652b1c7-c2ac-4fad-8445-5f7949852b3f.md) · *ft*
 - [Uber fights to stay in the robotaxi race](34239099-540b-48e9-bef8-0ad10f8ff4f6.md) · *lex*
 - [Iran war raises the risk of a bond market shock](46962f7d-5ee9-4813-a53c-2961a82bf82d.md) · *markets*
 - [Iran launches 10mn rial banknote as war triggers dash for cash](f84e45ec-8be0-4a7d-a0fb-1fc2faa621bd.md) · *markets*
@@ -24,5 +48,7 @@
 - [US fertiliser bosses cash in as Iran war boosts shares](3dedd998-228e-4a24-b813-df324b4a25fa.md) · *markets*
 - [Canada’s oil producers in line for C$90bn windfall from Iran war](81fa6ad2-7971-4177-9230-5cdb96e91004.md) · *markets*
 - [The Iran war has made clear Europe’s role as bystander](fed98972-9f46-421f-9415-154afbc6f9b5.md) · *ft*
+- [HTSI editor’s letter: an ode to the odeon](a03c4454-ec08-49be-b5c5-d5ae6cf0d30b.md) · *ft*
 - [OpenAI to double workforce as business push intensifies](7ffea5b4-e8bc-47cd-adb4-257f84c8028b.md) · *technology*
 - [Jay Powell extols ‘independence and integrity’ after latest attacks by Trump](2bbf78eb-3e3f-4dbe-a404-2cde327e043d.md) · *ft*
+- [Robert Mueller, former FBI director who led Trump inquiry, dies at 81](368059cb-ad49-495e-aefb-01288bd45a15.md) · *ft*

@@ -1,12 +1,13 @@
 # 2026-02-26
 
-103 articles · [February 2026](../README.md)
+113 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,304](c16fb898-6568-4eb4-be0b-e2e6d62b8688.md) · *ft*
 - [Top European football clubs lost more than €1bn last year](38ea1548-6bbf-4200-b5e3-7e07b55cdd3e.md) · *ft*
 - [Iran to offer ‘commercial bonanza’ to US companies](27f02d44-a223-4934-8f2b-7cfd8772b181.md) · *markets*
 - [UK far-right activist Tommy Robinson visits US state department](032d4977-3f86-4872-b2ab-486d13fd501e.md) · *ft*
 - [Peter Mandelson arrested to prevent him escaping to the Virgin Islands according to Commons Speaker](3469d5c7-0e80-4e7e-a9aa-33ff6fb61021.md) · *ft*
+- [Letter: Gaza or Iran: Britain can be fickle on international law](451aada1-129c-4eed-99de-9449e9e6db86.md) · *ft*
 - [Letter: Reform UK should learn from the BNP experience](0f1a7dc8-5413-4093-b49b-185975c99000.md) · *ft*
 - [Letter: How joke idea turned into a potential tool of abuse](c0206c7d-3de4-49e8-9cc9-eb66d55bac2e.md) · *ft*
 - [Letter: It won’t be easy for EU to weaponise its chokepoints](26bd0b26-cbf2-4715-af34-eec1d39f603a.md) · *ft*
@@ -21,11 +22,16 @@
 - [The battle for the world’s most coveted elements](de4de90d-0a15-471c-a55e-103cac6a3b96.md) · *ft*
 - [Human skills ‘matter even more’ for early consultancy career roles](a7d79ba0-11a2-479c-92ec-c420252ac798.md) · *ft*
 - [Consultancies give police a hand to tackle new forms of crimes](3602d559-1b10-4ae6-8f37-0159d1ddeebb.md) · *technology*
+- [Big consultancies risk believing in their own ‘magic’](6031dc46-7914-4a0b-a143-e5e1933ed01e.md) · *ft*
+- [‘Selling a dream’: the French nuclear start-up that ran aground](a782639d-1ac1-4252-a7ef-e8052925bbce.md) · *ft*
+- [UK universities turn to Duolingo to test foreign students’ English](66a72257-2142-4188-8cb3-725c86b9fd9e.md) · *ft*
 - [The Silicon Valley billionaires spending big to write America’s AI rules](c1823595-d0f6-49a4-8a10-3d91c92da8f6.md) · *technology*
 - [US should not be the default IPO choice](b5f81c59-3c2c-4fff-9e17-4bc4c4e5558f.md) · *markets*
 - [Should I settle my loan charge dispute with HMRC?](8bdb389f-adfd-4582-915d-485bee44a9e4.md) · *ft*
+- [Suzu Hirose, a former child star in Japan, is going global](ae9ef6ca-6677-4509-9f1b-e75a3bd54bcb.md) · *ft*
 - [A history of humanity in 140 objects](baa4282a-f40f-499e-a4cd-89b04d7599a3.md) · *ft*
 - [Volkswagen in robotaxi push to challenge Waymo and Tesla in self-driving race](8ee5c17c-1eb2-41d6-9a7f-288ea9e66a45.md) · *technology*
+- [Is it time to cash in the family silver?](b71b0284-b118-4ef4-8784-a3118103a0c5.md) · *ft*
 - [Looking for Miami’s literary heart? It’s at Books & Books](184ce6aa-ab76-4bd9-ab7c-a13a5bad6f1f.md) · *ft*
 - [Do America’s carmakers have a plan for survival?](b081a885-8187-4e5e-a8cc-9f8db716a694.md) · *ft*
 - [UK government debt sales set to fall for first time in four years](d082b3ab-99d2-4726-8da8-ec9b843a7373.md) · *markets*
@@ -49,6 +55,7 @@
 - [FTAV’s further reading](40d73f06-67e3-4b8f-88a0-c8c24f1b7abb.md) · *alphaville*
 - [The Halo effect](d638092b-48b7-4351-9b8d-3bbd5b7fdfcd.md) · *unhedged*
 - [Nasdaq wants to fast-track founders and let index trackers hold the bag](cdf3cbb8-a2b5-439e-b8a8-691782cd763b.md) · *alphaville*
+- [WPP plans to cut £500mn a year in costs in sweeping overhaul](ef857ce9-128a-40a2-887b-93d794bb3635.md) · *ft*
 - [London Stock Exchange Group plans £3bn buyback amid Elliott pressure](dda35fc6-292b-4ffc-8869-bc3abe41dc51.md) · *equities*
 - [China’s latest chip push and AI fever in India](4a0d4199-735f-420c-a466-c2674817c786.md) · *technology*
 - [Rolls-Royce boss defends state aid bid for new engine despite share buyback](4b1a2538-f86a-4509-8cad-ee1a82856de2.md) · *equities*
@@ -75,6 +82,7 @@
 - [British politics gets religion](51d185c5-ca29-43bb-b062-7817b197ec9b.md) · *ft*
 - [The AI Shift: Do we really know which jobs are most at risk from AI?](8d3b02a3-c929-46a1-b79e-dbcdb1d10e15.md) · *technology*
 - [Sadiq Khan pushes ahead with Oxford Street pedestrianisation](37b3e0f6-c671-4264-9a5b-79653c9707a4.md) · *ft*
+- [UK citizenship applications surge as Reform vows settlement crackdown](b2a817a8-9924-44dd-9be7-1490df9929f6.md) · *ft*
 - [Wall Street turns to complex trades to dodge AI ‘implosions’](dede31ed-6b85-4e12-b9c9-3bfbd4449d75.md) · *equities*
 - [Gulf petrostates rush to export crude amid fears of US strike on Iran](f5563121-d6e7-4c26-ba31-7a09993753d2.md) · *markets*
 - [Hong Kong stakes its claim on the global gold trade](c4414852-ae4a-4f2c-bb2d-12fe745b7f36.md) · *markets*
@@ -82,8 +90,10 @@
 - [UK immigration officers accused of scheme to steal thousands of pounds from migrants](e004d920-f146-4274-b056-d4fca721b5d0.md) · *ft*
 - [The challenge of pricing AI’s impact](599fb2c0-67fa-4d43-9efb-0da3c63dc660.md) · *markets*
 - [Tech stocks dip as Nvidia results fail to quell AI spending fears](62e713ad-ffdc-4898-8492-481815d1aff0.md) · *markets*
+- [The Testament of Ann Lee film review — Amanda Seyfried hymns the Shaker founder in musical biopic](6a340b40-1aed-4130-8766-bc21511aa466.md) · *ft*
 - [Palestine Comedy Club film review — a search for laughter amid checkpoints, restrictions and war](2d478188-7c63-4068-bfb3-4da969ab15e5.md) · *ft*
 - [FT quiz: the week in news](761bb366-bef7-476d-8af6-126d20f6653d.md) · *ft*
+- [English Premier League to launch streaming service in international shake-up](100bcff3-b3ee-4bf9-8ff1-d17fa138c7a4.md) · *ft*
 - [Fashioning the Crown by Justine Picardie — couture and the royals](fbf0fa2c-7c61-4ae2-a952-6354133c32ab.md) · *ft*
 - [AI and the crisis of confidence in the British state](fb52e81c-237f-43d0-a07d-3bd5580ca518.md) · *technology*
 - [Trafigura award climbs to $700mn after court victory against Prateek Gupta](1aaa5069-e5a8-4a57-b3b7-1bd3fdff1fed.md) · *markets*

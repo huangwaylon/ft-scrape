@@ -1,14 +1,18 @@
 # 2026-03-02
 
-66 articles · [March 2026](../README.md)
+85 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,307](a4b106dc-8e54-4a47-acf5-1fcfc1cb87bf.md) · *ft*
 - [Letter: An industrial wardrobe change on climate policy](862bff78-d8e0-41b8-90ef-934f3caf947e.md) · *ft*
 - [Letter: How artificial intelligence is reshaping consultancy](73f8ae86-e3a6-4e60-b379-5e6233a63a0c.md) · *ft*
+- [Letter: Imran Khan, the politician — at the top of his game](9c33899c-e0e9-4552-bc1c-40933629929f.md) · *ft*
+- [Letter: Labour must focus on high value-added businesses](934d72c7-8591-4dc4-83e5-1c0c353c324c.md) · *ft*
 - [Letter: Lower rates seem likely in a more ‘productive’ economy](92c98298-acd2-4b53-bca0-acc1ffe18e0d.md) · *ft*
 - [Letter: Warm plaudits for Starmer from an unlikely quarter](0cb93b14-b90f-4e6d-8ab2-8dedef5b543b.md) · *ft*
 - [Letter: Some perspective on America’s medals tally](7b4aba29-8657-46f2-88ac-949ca3ca491b.md) · *ft*
+- [Letter: The dilemma of reopening Taiwan to mainland tourists](0544e1ee-ba5b-419e-848a-72fb50c6ed26.md) · *ft*
 - [Nissan CEO Ivan Espinosa: ‘So many things happen every morning it’s scary’](90e2beb9-99fd-4ec5-b1dc-720590c819d4.md) · *ft*
+- [Transcript: War in Iran — What comes next?](d09aded7-8593-4ac4-af13-624889eb5a67.md) · *ft*
 - [War in Iran: What comes next?](2759bf3e-f060-4802-9806-705142cb29d6.md) · *ft*
 - [Africa should not pick sides in minerals race, says Zambia](c41f101a-fdfa-4cb4-ab58-a9d82e146a7b.md) · *markets*
 - [The EU’s climate retreat problem: punishing early movers](1f602553-15e0-471c-b295-2179a7a0d802.md) · *ft*
@@ -17,29 +21,40 @@
 - [12 SOS essentials for an adventure getaway](260b6794-7787-49f5-88d5-65470323d4a6.md) · *ft*
 - [In charts: how Donald Trump became a military interventionist](e9905f8d-27d1-446a-90aa-fc296495eb49.md) · *ft*
 - [Suit up! A specialist’s guide to antique armour and weaponry](63064b10-e837-496f-9c42-44b7a12bb52b.md) · *ft*
+- [My top five Thai restaurants in London, by chef Kim Ratcharoen](e83db7ea-6f55-47d5-8bfa-334670981740.md) · *ft*
 - [Spain’s Moeve bucks green hydrogen gloom with €1bn project](32cc5c08-0fbe-46e6-9781-b5b01d897258.md) · *ft*
 - [Blacklisting Russian paramilitaries will not work on its own](58f862ae-b4a9-4d92-ad9b-835d9e79424d.md) · *markets*
 - [What will be in Rachel Reeves’ spring outlook for the UK economy?](e36ff0a2-7f27-4c71-8cae-e3f58822fc0f.md) · *ft*
 - [Sony battles £2bn lawsuit claiming UK PlayStation users are overcharged for games](264e27d9-04bc-4e99-b66b-f3838835d7c3.md) · *technology*
+- [The best new debut novels — ghosts, down-at-heel aristos and a dead pingpong prodigy](735f477a-1363-4066-a3f8-60beaf32908e.md) · *ft*
 - [The ‘stick or twist’ moment for UK banks](cfab0e64-6dcd-4af2-93f0-aaafe7539c7d.md) · *ft*
 - [Starmer’s cost of living tsar calls for ‘interventions’ to help households](cb69f0a4-87cd-487e-9122-0fc02baffdeb.md) · *ft*
 - [Who will back rate cuts on the FOMC?](3b5642ae-3ab8-4f8c-91a4-eee32c98ab3c.md) · *ft*
 - [Retail investors shun private credit funds after Blue Owl gating](ea11d307-73af-4403-840d-b47dffce9cd0.md) · *markets*
 - [The great British electricity puzzle](86fdb9e4-3db4-4e4f-8e47-580a1fad231d.md) · *martin-wolf*
+- [Barclays blocked transactions linked to property lender MFS months before collapse](4f1e97ac-57a5-4e06-91bb-537e270217d7.md) · *ft*
 - [Top academics warn UK physics cuts threaten effort to boost economy](a235657d-172a-43ad-b840-0ca4d3c37b19.md) · *ft*
+- [People are complacent about risk of financial crisis, says Lloyd Blankfein](6f711748-f6ea-4788-a89a-db743c63f137.md) · *ft*
+- [Banking upstart Barrenjoey merges to make a mini-Macquarie](8b7315ca-d4ad-4b96-bff7-cab09a74c09d.md) · *ft*
 - [FTAV’s further reading](41c23153-b74c-4f0a-a0a0-0c00196f8a54.md) · *alphaville*
 - [Europe struggles to find its voice as Trump plunges the Middle East into chaos](dba72c4e-3007-475a-ad13-db447c8c04e4.md) · *ft*
 - [The war and markets](460a7be0-e391-46f4-9182-a2cabc7d2e93.md) · *unhedged*
 - [Gas prices soar as Iranian attacks force shutdown of Qatari production](dac7a77d-e0f4-4f52-a3d4-55b145e67347.md) · *markets*
+- [BYD’s February sales fall by most since pandemic](e4cd4b82-e0ee-4aa0-8dff-e2e76776f148.md) · *ft*
 - [What does the Iran conflict mean for global central banks?](f95b80cb-c3c8-4fb3-875f-977e999f975b.md) · *markets*
 - [UK regulator investigates hotel chains over data sharing](d0f6b9b5-794a-4485-a952-6dea02d99801.md) · *markets*
 - [Mark Carney and Narendra Modi target Canada-India trade deal by year-end](0a35bd03-46f7-429f-8279-c94c262c2584.md) · *ft*
 - [Backing war abroad has little electoral upside at home](e5def95f-de4f-40f4-a1ba-66a218c2e5cc.md) · *ft*
+- [What does a £3,400 apron say about modern feminism?](2cefe1a7-7822-4f09-99f9-d04859c39961.md) · *ft*
 - [Just how high could oil go?](374aa904-e942-46e7-9640-fea285ad0940.md) · *alphaville*
+- [‘Half of Dubai is booking’: expatriates drive to Oman and Saudi Arabia to find flights](7ecea3fe-295d-4592-abf2-206da6f6b8ca.md) · *ft*
 - [UK mortgage approvals fall to lowest level in 2 years](4fc7b4b3-ab39-408d-8209-e7ce484d2851.md) · *ft*
+- [‘Chess Messi’, 12, chases youngest grandmaster record in Moscow](4eaae373-5cb2-4022-875a-0a21aaeacb62.md) · *ft*
+- [On lead, Britain is the laggard of the developed world](bbd50420-b92e-473e-a454-53cae8380070.md) · *ft*
 - [A Beautiful Loan by Mary Costello — self-discovery steeped in literature](dc3a4862-3a6a-4483-90d4-37893992fcd6.md) · *ft*
 - [The smooth rise and rise of Bruno Mars continues with The Romantic](80c04d11-bb44-4e24-9eaf-817c1ad5d53d.md) · *ft*
 - [Papers, please: how anti-terror rules caught antique dealers in a red tape nightmare](961f8ff6-b2bc-45f7-b82e-ef20014ab0ba.md) · *ft*
+- [Starmer rebukes Trump, saying UK does not back ‘regime change from the skies’](bcc8b46a-c09f-4481-bd13-4d5290b080b3.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](19fe472e-fc8d-44b6-aae7-cf848c95f58a.md) · *alphaville*
 - [Trump ponders Plans B to D after his favourite tariffs are taken away](eb225575-a085-4182-a431-30f18b420bd3.md) · *ft*
 - [Bahrain’s Alba to buy Europe’s biggest aluminium smelter](31bc78fb-cdbd-47c4-bbf2-655bdc06fb23.md) · *markets*
@@ -48,12 +63,14 @@
 - [France offers to deploy nuclear deterrent across Europe for first time](45d90eeb-5084-4c22-8d4a-9fdb223759fb.md) · *ft*
 - [BlackRock’s GIP and EQT make $33bn bet on electricity demand](c19ace3b-c951-4fa1-a29f-1e0dddbfb25f.md) · *technology*
 - [Lebanon plunged back into war as Israel targets Iran-backed Hizbollah](480ac5f5-ac70-40bd-81a6-f5d3bbabe3a8.md) · *ft*
+- [Iran attacks show US haven status is in peril](a8c8cfbd-b5fa-4c61-b72a-38531b029623.md) · *ft*
 - [How western navies can keep the Strait of Hormuz open](bd9e1a9d-ae4b-4733-87d3-022d6f2c61eb.md) · *markets*
 - [Can the US build ships again?](de1f45aa-a00f-48f4-a88b-98abb8039315.md) · *ft*
 - [Investors turn to gold, not bonds, as haven from war in Iran](b4adbb39-c01e-4136-8df6-538e2242c43a.md) · *markets*
 - [SpaceX lines up Starship launch next year as Elon Musk targets $1.5tn IPO](de219ce9-75d1-4559-b6d5-b37ae26175f0.md) · *markets*
 - [Iran war is upending gas markets](8a9f8e82-eb8c-420f-b27b-a428f0107641.md) · *markets*
 - [‘Equity punks’ wiped out in BrewDog’s £33mn sale to cannabis company](f1ffc2ac-b022-4b6d-9111-ca0f78381d25.md) · *ft*
+- [Elliott amassed £200mn exposure to collapsed mortgage provider MFS](266c8a95-be19-4e0b-9443-6237e0068569.md) · *ft*
 - [Nvidia-backed ‘open’ AI start-up courts investors at $20bn-plus valuation](07073c8f-7176-471c-ac69-ef1458845fb2.md) · *technology*
 - [Hormuz crisis is a wake-up call for complacent gas consumers](0bd22934-e4ee-4d8f-b874-582c884c9c30.md) · *markets*
 - [Inside the plan to kill Ali Khamenei](bf998c69-ab46-4fa3-aae4-8f18f7387836.md) · *ft*
@@ -62,9 +79,11 @@
 - [AES’s private equity buyers pull off the self-leveraging buyout](4ca0fc2b-9af3-4fe7-a5fd-e79457e6d436.md) · *markets*
 - [France’s groundbreaking nuclear offer to Europe](732a786d-2e7e-40b9-aab4-7a38d43f492b.md) · *ft-view*
 - [Hedge funds rethink emerging market bets after US-Israel strikes on Iran](25d61973-30a0-4290-940d-8a51fd79b0be.md) · *markets*
+- [UK private equity investor plots closure of up to 80 former WHSmith stores](6d68de2a-325b-42a6-8547-f0991a723fcd.md) · *ft*
 - [Video: who is running Iran after Ayatollah Ali Khamenei’s death?](32e55ad9-e1b4-410b-8d24-584006ae82dd.md) · *ft*
 - [Donald Trump drops battle against law firms over punitive executive orders](5f711e77-a5eb-4b2c-90a3-6b6a565aa375.md) · *ft*
 - [Keir Starmer has his ‘Love Actually’ moment and stands up to Donald Trump](5d74b563-694c-4c90-bba6-9c9f2dc71ee5.md) · *ft*
 - [FirstFT: Stocks and bonds tumble as Middle East war spreads](7f6e92de-ead6-48c6-91c0-108c8da0b1ac.md) · *markets*
+- [The escalating Mideast conflict — in maps](1247fe38-2dc9-4219-b74f-bd755661a525.md) · *ft*
 - [Blackstone’s flagship private credit fund hit with wave of redemptions](7dadc5b5-d5d2-40d6-9ee0-abcb03e0a598.md) · *markets*
 - [Correction: Retractions made in 2024, not 2025](99d83c88-2337-4c63-8f43-263a405dec99.md) · *ft*

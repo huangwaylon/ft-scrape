@@ -1,6 +1,6 @@
 # 2026-06-17
 
-41 articles · [June 2026](../README.md)
+49 articles · [June 2026](../README.md)
 
 - [Mukesh Ambani’s Jio set to file for IPO as hopes grow for end to India’s listings drought](446baa8e-100b-4530-b53f-b3ba993025ed.md) · *markets*
 - [Now is not the time to weaken the UK’s bank rules](66fac5eb-ad6a-42c0-b84e-6ff8ef8e7b3c.md) · *markets*
@@ -11,10 +11,12 @@
 - [We have to manage the AI revolution](59024744-50bf-43f7-9d79-738deabc7a60.md) · *martin-wolf*
 - [Wartime jolt pushes buttons on renewable power](f716bf02-9827-418c-a1ac-28736fe1c2b6.md) · *markets*
 - [The long way back from the Iran energy shock](b2294b72-94ce-4ea0-ba0e-53f4272fe894.md) · *markets*
+- [How will a judge value my business?](9574334c-a04c-4d79-bbfd-c630415d08ab.md) · *ft*
 - [AI and tech groups not in ‘a bubble situation’, says Schroders CIO](a4d540c8-f854-447c-89f7-932f72f832a3.md) · *markets*
 - [VW resorts to sealed bids to avoid conflicts in $10bn engines sale](915e37ce-1a6f-462c-9613-60ea9eb37c5c.md) · *markets*
 - [The oil shortage is ending — and now comes the glut](d7297fc7-6362-4481-addb-53733e1c83b5.md) · *markets*
 - [Defence not likely to be a panacea for European carmakers](0bc85809-0a9f-4110-bf8d-a3c276f12a60.md) · *technology*
+- [How can we know if plants or fungi have really gone extinct?](6bdf07c1-df9b-41fb-9a9f-7292f8c4b279.md) · *ft*
 - [Jeff Bezos backs UK start-up CuspAI in $400mn funding round](4c479227-567c-435e-a4d3-795dd957b347.md) · *technology*
 - [Investors pile into bullish dollar bets as ‘US exceptionalism’ trade returns](c2369546-6857-47fe-84bb-30f4290c9bb5.md) · *markets*
 - [Amazon backs AI start-up developing models to simulate physical world](1e0365db-a363-4d73-9960-23d25420e9f5.md) · *technology*
@@ -24,19 +26,25 @@
 - [FTAV’s further reading](a8850a6a-e045-4738-870f-0f73ea559c9c.md) · *alphaville*
 - [Trump adviser pushes power-sharing plan for oil-rich Libya](f5c43a41-3fa1-486e-a592-7933bc1bdcbd.md) · *markets*
 - [Middle East peace deal could herald oil glut next year, says IEA](43a47462-3102-4f77-a2fe-d9cf1217ac2f.md) · *markets*
+- [Bosses must master the detail without losing the vision](c85c88a8-f12a-47ca-b2f8-aa1b5eeccb39.md) · *ft*
 - [Buying Cursor could be SpaceX’s Instagram moment](16833c61-52ad-41f2-9d18-63b7298295b1.md) · *lex*
 - [The electric vehicle transition gets heavy](8bc04116-06f4-43b7-a4e7-a37bb19058f9.md) · *markets*
 - [Rathbones and Investec merger stalled regulatory checks](453238fb-c106-4ed2-8581-520aefbaa577.md) · *markets*
+- [Starmer avoids Trump spat at what might be his last G7 summit](5ab3614e-62b6-436f-b03f-c68d5a16452c.md) · *ft*
 - [Huntsman and Olin struggle to crack the formula for persuasive M&A](c9936f3b-0c84-463e-84a2-8af6da3acafe.md) · *lex*
 - [Tech’s private subsea cables are a threat to everyone else](f0d87ccb-57a7-4169-a1ae-2b7643f59cc5.md) · *technology*
 - [Thoma Bravo hands Medallia to lenders in one of private equity’s biggest losses](ae4b6c77-9b3d-46fb-a7fc-59f072e7291b.md) · *markets*
 - [CME chief Terry Duffy to step down after reshaping global derivatives trading](a8f5ff57-5870-4c07-91b5-a0487e339ea1.md) · *markets*
+- [Best summer books of 2026: Science fiction and Graphic novels](ca03faf7-f50f-48d3-a7d0-3648409870eb.md) · *ft*
 - [Rheinmetall to partner with US satellite group to boost German intelligence capabilities](ec1997e3-345f-46f0-b1dc-415aa043c207.md) · *technology*
 - [AI medical tools match or surpass doctors for advice](734a45ee-86c4-47e1-8323-569bc14dcdd7.md) · *technology*
 - [Trump administration to pay $765mn to scuttle offshore wind projects](209c4e7d-d41a-4f1b-a5ee-6582af7af2b2.md) · *markets*
 - [Why (happy) humans still matter at work](a4e5edf9-295b-410f-975d-bb46e1245a4e.md) · *technology*
 - [To avoid backlash, tech giants must share their AI wealth before it’s too late](588ad229-1874-46dc-ad60-87f62b259fd3.md) · *technology*
 - [Activist investor Toms Capital targets Devon Energy after landmark merger](0bf1aef6-d2a3-4a60-a6f8-d47c993f1c02.md) · *markets*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2085a1eb-6b5b-40af-bb53-b9728bceb2cd.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](4a2235f3-0de1-466e-aaa7-1c1c39d06fd8.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](6647d710-a001-4e29-87c1-6ec4bc1e67fe.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](76c16d57-8546-412d-9b76-0e55e6a79348.md) · *markets*
 - [Anthropic chief tells G7 leaders to ‘resist the temptation to splinter’ over AI](573925dd-6d41-4185-810d-2b848195903d.md) · *technology*
 - [The risks of borrowing from China’s economic playbook](b5d664c4-88c1-4db4-b198-46db6da94f11.md) · *ft-view*

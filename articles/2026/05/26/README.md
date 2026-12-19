@@ -1,13 +1,16 @@
 # 2026-05-26
 
-32 articles · [May 2026](../README.md)
+42 articles · [May 2026](../README.md)
 
+- [Letter: England’s careers guidance experts await the call-up](a427fc45-a00c-4031-a6b6-842124d42119.md) · *ft*
 - [The UK’s best-performing bank is probably not the one you think](b1da64d9-5380-4803-84af-2246e9c00e2a.md) · *markets*
+- [Bond Street’s loss is Sloane Street’s gain in London’s luxury retail landscape](a06d385f-81c7-425f-a2f5-bc3388887c6c.md) · *ft*
 - [The predatory advance of surveillance pricing](0c180430-0294-4086-84ab-901573e71e39.md) · *technology*
 - [Apple has an innovation gap. Will its new CEO fill it?](d16f3ae6-8e27-4293-8bef-6bda7a9706d2.md) · *technology*
 - [Call for entries: Europe’s Leading Start-up Hubs 2027](42feca33-b84a-49ab-b944-d05789f2d4a7.md) · *technology*
 - [Deregulation hands top US and UK banks $1.3tn](9db7a522-17a2-40c9-a0e5-ee250992be06.md) · *markets*
 - [Monzo spends heavily on ‘refer a friend’ rewards to boost market share](23de626c-0359-462a-b06b-ce7fe7095a89.md) · *markets*
+- [How the EU’s plan to turbocharge Italy’s economy fell flat](152088a1-9615-4485-9669-fb8300f60b13.md) · *ft*
 - [UK could join €4bn EU start-up fund this year, top official says](f83bdcd4-c8b2-467a-ae16-c7af45393650.md) · *technology*
 - [Spotify chief defends AI-generated music](dbdec57b-1e24-455b-b9e8-81fd3efe85da.md) · *technology*
 - [AI stories aren’t inevitably ‘not art’](2d08b0c7-3ffe-49a8-9f89-ba204cb196f4.md) · *technology*
@@ -18,18 +21,25 @@
 - [ByteDance offers AI team special stock to fend off poaching](557561df-4b72-48e8-89cb-239829de694a.md) · *technology*
 - [More takeaways from an S-1 for the ages](f471fed4-0aee-44b4-8828-d6887c4978f2.md) · *alphaville*
 - [Fewer households should be exempt from energy bills, says regulator](6133859e-c3da-4fa2-9db7-3669a8d8d103.md) · *markets*
+- [Botivo – the zero ABV hero](5ec41528-979a-4d7b-bd16-5da9e0c64a11.md) · *ft*
 - [Ford’s convenient comp comp](d16d24f4-79aa-4715-a8f1-44c37eff771c.md) · *alphaville*
+- [Sonny Rollins, saxophonist, 1930-2026](aaeb6c74-f741-4548-9993-43e2bcf43908.md) · *ft*
 - [ECB says private-credit fuelled AI boom poses risk to financial system](7ecdff9f-4f3a-40dd-b984-9860097dd083.md) · *markets*
 - [Hedge funds are AImaxxing](66fc88ec-af0d-452f-a535-193d9d5279f8.md) · *alphaville*
 - [Today’s windfall is a warning for state oil companies](0d0cf3ff-d02f-4981-812d-eef198b92b97.md) · *markets*
+- [Chess: Injured Firouzja beats Carlsen in round one of Norway Chess](39d17dc7-5035-4661-937d-68305ebbc56c.md) · *ft*
+- [Top ECB policymakers lay groundwork for June rate rise](e9f01829-1c6a-4200-a7fd-c1c8ceae8304.md) · *ft*
 - [AI tools lead to ‘clear racial disparities’ in job hiring](5c442b38-6989-461a-988e-653f7a275eee.md) · *technology*
 - [And the FTAV charts quiz winner is . . .](3cd5a54a-b599-4231-a20c-d0da9e252797.md) · *alphaville*
 - [UK law firm Pinsent Masons reprimanded by court over AI error](5ba4690b-8b98-43b3-ba0b-f2ec5591a572.md) · *technology*
 - [Iran starts to restore internet access after months-long blackout](a9a3a9e5-854a-4ccb-af03-d73f69ed0cd6.md) · *technology*
+- [Senior Reform UK figures clash over immigration plans](d372c2b2-0022-4693-b31a-a0bb998c61a7.md) · *ft*
 - [BP is deeply dysfunctional, but it could be worse](1f53a603-34ee-453c-a3a6-f7eca164679a.md) · *markets*
 - [Chipmaker ETF rides AI excitement to quickest $10bn valuation on record](95415dfc-904e-4ce5-a457-f50041c07ec9.md) · *markets*
 - [US and Iran: the art of the possible](05acac95-51c8-41d5-b280-8df4324e05f7.md) · *ft-view*
+- [Brussels set to open in-depth probe into JD.com’s takeover of Ceconomy](662aac0e-54c8-45be-9ed3-7fdbffb1d4f0.md) · *ft*
 - [SpaceX nears lift-off](a401b0c0-fcc0-4bae-9f57-e8d5c0957a70.md) · *markets*
+- [Tony Blair criticises Labour’s Andy Burnham for leftwing ‘delusion’](0e97b33c-0861-463f-acb7-13eeedf2979f.md) · *ft*
 - [UK imposes sanctions on crypto exchange tied to billionaire Justin Sun](704c7605-e0ac-4ce1-b24b-ba85359a757f.md) · *markets*
 - [BP removes chair Albert Manifold after claims of bullying](d293ff5e-462f-43d1-a2e0-b144caa52203.md) · *markets*
 - [BP removes chair Albert Manifold after claims of bullying](e63db59c-ed38-4930-b320-3b2481bf8e60.md) · *markets*

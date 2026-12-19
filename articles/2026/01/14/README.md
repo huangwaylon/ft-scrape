@@ -1,6 +1,6 @@
 # 2026-01-14
 
-117 articles · [January 2026](../README.md)
+118 articles · [January 2026](../README.md)
 
 - [US justice department launches probe into Fed chair Jay Powell](e76705f6-a6b3-43a5-b13c-052ec0f6a92b.md) · *ft*
 - [FT Crossword: Number 18,267](ee9fd97c-90e6-40b5-82ee-d8f78dc9e6e9.md) · *ft*
@@ -60,6 +60,7 @@
 - [FTAV’s further reading](4868f5f9-7045-4caf-bc8e-df0ea42cbf17.md) · *alphaville*
 - [Nuclear weapons are now ESG compliant](f789a262-e774-41b2-8f36-0995650e6a16.md) · *alphaville*
 - [Progress on (half of) inflation](0c889a34-4b4e-440b-a3d4-825f4916e27a.md) · *unhedged*
+- [New Zealand central bank chief rebuked over support for Federal Reserve’s Jay Powell](6d504080-40b7-4388-8435-dcbdccdea6da.md) · *ft*
 - [IMF presses governments to step up support for workers displaced by AI](7e2ae3ad-4cfb-4e3f-a370-702781899e05.md) · *technology*
 - [BP takes $4bn-$5bn hit on green energy business](46293ef9-d90a-40bf-a0cd-c58d3a83cdbe.md) · *markets*
 - [Record UK offshore wind auction boosts plan to decarbonise by 2030](0dd16df2-64b0-407a-bbfd-c939dfabc3f8.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-01-21
 
-191 articles · [January 2026](../README.md)
+194 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,273](18c0d1af-0758-4cb8-97e7-ec97fef22eba.md) · *ft*
 - [Why neither Asia nor the US has produced a rival to ASML](e47375fb-8c9f-4a4f-8526-8d46ededb805.md) · *technology*
@@ -25,6 +25,7 @@
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](1369a45e-e39b-4aaa-a347-b1800da7fd31.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](1483f0fb-7e8c-4f65-9bf8-569a15b755f3.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](1d24046e-e660-4262-9fda-7aeeff68a711.md) · *ft*
+- [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](1e285099-aba3-4a3b-acc4-895e47e251cb.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](24f69a54-92a5-479f-8c8f-143aa49c1a13.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](260fa363-d1d6-4368-8976-822fdfdc4c4f.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](2a49f44b-2055-4c1f-86b0-df8e833e589f.md) · *ft*
@@ -58,6 +59,7 @@
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](8f4f86d9-021e-41c1-9e4f-431ba5ae8bed.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](9104e78d-9546-452a-a39f-a4ab41ae01b0.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](93b7beeb-f89c-4031-85ff-8f31456f0598.md) · *ft*
+- [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](95089e18-20e9-410f-8405-e5c3aab42a86.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](98131501-fe87-44b4-b832-fa8daad65cf1.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](99df7265-c730-448b-a691-1286daac90ca.md) · *ft*
 - [Greenland news as it happened: Trump drops European tariff threat as he touts ‘future’ deal, US stocks rally as trade tensions ease](9adf9f0a-04a1-45d6-ba22-a5ec515a717c.md) · *ft*
@@ -144,6 +146,7 @@
 - [FTAV’s further reading](43811604-f48f-4251-ba65-dda5c62e5244.md) · *alphaville*
 - [Maybe we’re all doomed. Or maybe Japanese bonds are getting cheap](d271736d-4bd4-4d2a-a50a-16b7079a240a.md) · *alphaville*
 - [Indonesia revokes mining and plantation permits after deadly floods](ec2b7ece-c50a-4780-bb97-bd68d40834ac.md) · *markets*
+- [Higher UK inflation in December mostly erratic](c68e9d7a-661b-415b-90a2-6d853911ed5c.md) · *ft*
 - [Aberdeen outflows triple as asset manager blames Budget ‘uncertainty’](9a711d5d-e9a8-4522-9596-ddb564a2f59b.md) · *markets*
 - [Premier Foods’ profit outlook lifted by strong Christmas performance](2cba2bbc-1f1c-4549-8351-f64b4de55c34.md) · *ft*
 - [Nigel Farage apologises to watchdog over late declaration of 17 payments](b2bf724f-1862-409d-8f32-7183f2c94acc.md) · *ft*

@@ -1,43 +1,86 @@
 # 2026-04-23
 
-46 articles · [April 2026](../README.md)
+92 articles · [April 2026](../README.md)
 
+- [Partitions and permit delays: the UK law firms sticking with China](ce490046-9727-496c-9e58-544a372443e1.md) · *ft*
+- [Correction: American Civil War](702a80a7-78f9-4ab0-995c-2a837c557aac.md) · *ft*
+- [South Korea’s star central banker comes home](382e4dfb-78f7-434c-a2b2-9de966fce5ea.md) · *ft*
 - [Nvidia supplier SK Hynix hails ‘structural shift’ after another record quarter](eea7a8dd-9fe1-44c2-8848-e0730e02c6d5.md) · *technology*
 - [SpaceX and Tesla are on an inevitable collision course](6ca9125f-f6fa-47ed-9a3b-5202757c02e9.md) · *markets*
 - [Will energy security fears change the global energy market? With Daniel Yergin](4749801a-1ebf-48d7-ab6c-537f5a7fc96f.md) · *markets*
 - [The AI digital divide](f3e8765e-2947-4f48-8aca-2b069f2aeaf8.md) · *technology*
+- [Brussels set to lure Iceland into EU with fishing policy exceptions](eea7f28b-2c4e-44b9-8c52-8723741b18a7.md) · *ft*
+- [Business degrees are booming in the UK. Who is profiting?](e199ae71-f4a2-4abd-9444-de47c456b7ae.md) · *ft*
+- [Beyond Marrakech — and into the Atlas on horseback](81e1993c-88c2-4a64-81ba-81750d9ba42d.md) · *ft*
+- [Magnus Nilsson’s restaurant was awarded two Michelin stars. Why is he now serving £12 lunches?](c8edf296-9a60-4d35-b9a0-1250f8e5522b.md) · *ft*
 - [War still weighs on stocks despite the S&P 500’s rebound](484dbf65-3e6f-44ab-816d-9b68c3611b94.md) · *equities*
 - [Talking Classics — Mary Beard makes a passionate case for fun as well as relevance](0afb428e-a557-4b75-8a4d-9b966f8c58bd.md) · *martin-wolf*
 - [‘The last thing we needed’: US farmers hit by spiralling prices due to Iran war](c3b70fde-3e8a-4661-a4cb-7dc1564f43b1.md) · *markets*
+- [It’s a ‘sontaku’ world — we are just living in it](2fcaac18-3c01-40d6-be15-58365a873172.md) · *ft*
+- [The secret diary of a middle power](cac5870b-5507-4130-b4fd-a1c60d0ed6f3.md) · *ft*
 - [High earners race ahead on AI as workplace divide widens](0873e3cb-cb02-4b47-941f-14da74149670.md) · *technology*
 - [Republican US senator warns of ‘political cost’ for supporting AI](3fd0a5d9-99cd-41a1-af79-7987c73d9fd3.md) · *technology*
 - [UK could save £2.5bn by helping banks to buy gilts, says Barclays](e351c513-ef18-4fbe-8406-c297efbad8e2.md) · *markets*
+- [House of Fidelity — the dynasty at the heart of the investment powerhouse](d8d9f0e5-d26d-4d6b-97c0-c6374ea0a6d5.md) · *ft*
 - [Quant pioneer Martin Lueck warns against handing over trading to AI](48afd7b9-43b7-4776-8b65-7f5bb2f97c3a.md) · *markets*
+- [Nelson Peltz’s son builds first public activist stake in Intertek](6153dca4-ce70-4dfd-946e-811cc1d4794b.md) · *ft*
 - [Private equity courts OpenAI and Anthropic](693d3077-7416-4bb7-8826-31e4692db4d2.md) · *markets*
 - [Private equity firm L Catterton launches fund with top athletes](799a742d-ded8-4d23-9e03-c3bc61c36bd2.md) · *markets*
+- [Escape from Hormuz: the oil tankers running the Iranian gauntlet](836ea939-c1a0-4943-8608-71dc3d4d838d.md) · *ft*
 - [Japan moves to block foreign takeover deal on national security grounds](1db673a1-7158-4834-8a73-5d01f6f2da9d.md) · *markets*
 - [The UK became less unequal as doctors became less well-paid](8f271c82-9070-4596-91b3-984b5ba879bb.md) · *alphaville*
 - [A vibe check from commodities pros](b5e276b2-9ec6-47d5-bf2f-49f7f52c6d10.md) · *unhedged*
 - [FTAV’s further reading](57b4f360-e73e-4b62-8e96-4c6cf08231dd.md) · *alphaville*
+- [US rate cuts will be postponed the longer the energy shock lasts](c5279360-826e-4ab1-b686-d031de9edb16.md) · *ft*
 - [Beijing’s auto bash and Coupang under scrutiny](7cd1ed04-6121-4263-b936-d5d020e5111c.md) · *technology*
+- [Foxtons suffers 35% slump in house sale fees](08a343b5-60ab-4cef-996e-88071a755278.md) · *ft*
 - [Man Group hit by single $6.1bn redemption](e2695567-11b0-416c-8bc5-2b779e942699.md) · *markets*
+- [Economic pessimism plagues UK youth](b8ed59fd-a791-475d-aab1-2a4027b58f10.md) · *ft*
+- [UK business activity rose more than expected in April](f0209b31-f3c7-44d4-9dcd-ff6569d9b071.md) · *ft*
+- [Eurozone faces ‘deepening economic woes’ from Middle East conflict, survey suggests](cbbd4612-9984-433a-b32b-61aee1337e0d.md) · *ft*
+- [PwC fined $166mn by Hong Kong regulators over Evergrande audit](29ecdb51-0b86-4c42-a101-e344c811d088.md) · *ft*
+- [Europe’s resistance to Chinese investment has stalled](f0820769-294a-4d4e-8282-d76937f3e4ae.md) · *ft*
+- [Pimp your drink with cut-glass crystal](d30cafbe-8140-4dbd-8a7b-71295655ff3b.md) · *ft*
+- [Britons are now working like Americans](b9ac3fd6-b3c6-4497-b03f-208bcec3966c.md) · *ft*
+- [The politics of terror](cfe7310a-bc20-4f25-8ea5-b55431f64d96.md) · *ft*
 - [DeepSeek targets $20bn valuation to stop poaching of staff](f7c65d8e-aed1-4767-9ea3-9715cb8a24e0.md) · *technology*
 - [Toxic rain falls on Russian city after refinery blaze](1b29527a-6c94-4516-aa5b-c60fb889a296.md) · *markets*
 - [French weather service alerts police to tampering after suspicious Polymarket bets](89be7df3-b7b8-4b4a-8b88-e24e877b439d.md) · *technology*
 - [Will someone please please write a properly apocalyptic forecast about the UK for The Telegraph to parse?](ba8a0311-6ee0-4b81-b9c7-442a4fcc2c22.md) · *alphaville*
 - [Can the carbon removals market keep pace with the AI boom?](790585d4-30e7-4acb-acf2-44965042e6e8.md) · *markets*
 - [Anthropic and Freshfields agree deal to create legal AI tools](99c6303e-f8d0-441e-b869-6d9496874b64.md) · *technology*
+- [Devotions by Lucy Caldwell — stories that wrestle with the biggest question of all](eaf4186a-4095-4f13-9503-99612478e1cb.md) · *ft*
+- [How did a film about kabuki break box-office records in Japan?](ada9725c-479e-4604-8267-260310f81a3b.md) · *ft*
+- [Esoteric Ebb and how games gave in to the joy of reading](36b2f9d7-b55d-4b66-8f9b-522c3b0f03c7.md) · *ft*
 - [Blackstone pulls in $69bn despite slump in private capital returns](4e650fc0-c6ee-41db-a65e-8ad86071d82a.md) · *markets*
+- [Cabinet Office head says Olly Robbins refused to give her Mandelson vetting documents](db174015-2b77-48ec-b607-65268b5c5714.md) · *ft*
 - [How worried should Wall St be about the stablecoin threat to deposits?](172d717c-ca98-453c-9c44-f13e2342e231.md) · *markets*
 - [Medical data of 500,000 people in UK for sale on Chinese site](2022ff7b-ec38-4a03-90a3-d80a33133118.md) · *technology*
 - [Half of EU banks bereft of female executives](d90393f8-805e-4aa2-98a3-e4f1e1f2a15b.md) · *markets*
 - [Will AI widen inequality between workers?](81d56337-1f9c-4378-bfcc-4a4caf5b9b25.md) · *technology*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](04443931-c718-4b09-9a56-02f3dcb893af.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](11b01fa7-0a6f-42c6-b2ae-7135df91d8ce.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](2050fef0-acc9-45fe-8481-073b31f333ea.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](45c3dce4-6e77-4b22-8fcf-52a4048dc79f.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](4becedf4-9f86-43eb-8ef7-78e2cd56e54f.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](730f572b-edf7-4633-bdfd-1707f16d445b.md) · *markets*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](7e854257-b575-47a5-8856-edd200c5f419.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](b2ac443b-e9e6-46cf-99f9-31cc5f90a7fd.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](bf4f1894-0358-4b44-bf0d-d309ae2ecec0.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](e47cd962-80ba-4630-949c-8b96a15e1638.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](f77024a5-61fe-4072-9687-b1965e8dadc6.md) · *ft*
+- [US-Iran war hits new stalemate with shaky ceasefire deal](023332d2-c0d3-4d1f-9b05-413c39cc1642.md) · *gillian-tett*
 - [BP suffers heavy defeat in investor climate vote](eeaac3fe-399c-46bc-9838-2d325d4d3eb8.md) · *markets*
 - [White House accuses China of ‘industrial-scale’ theft of AI technology](abde4e1e-c69a-4cc4-ad96-d88308314298.md) · *technology*
+- [Bernard Arnault warns Middle East war could spiral into ‘global catastrophe’](f620ab8c-bdf6-4684-b129-4f30a0d6efaf.md) · *ft*
 - [US asset manager Voya Financial faces sale pressure from activist fund](1cae4c4a-2217-4aeb-bf69-4649794671a4.md) · *markets*
 - [Peter Thiel-backed start-up Stark expands into defensive drones](83471489-7a28-403e-a96e-d59381de02bf.md) · *technology*
+- [FT quiz: the week in news](1fd0daca-874a-4920-a7cc-6c13f276e16a.md) · *ft*
 - [Tesco and Sainsbury’s wisely stock up on market share](878da697-1e64-4cf8-813b-55862e33e882.md) · *lex*
+- [Exit 8 film review — Japanese horror riffs on the nightmare of commuting](e82391c3-d475-4409-8e7a-01346a233841.md) · *ft*
+- [The Last Spy film review — a veteran CIA operative tells all](897de332-b441-4480-b055-d3ef503ec707.md) · *ft*
+- [KPMG to axe 10% of US audit partners](ab4f15df-4a5d-41ce-95aa-e3cbc8489409.md) · *ft*
+- [Korean Messiah — how Christianity shaped the Kim personality cult](46ed0447-43cf-4465-9522-2403fe30997f.md) · *ft*
 - [Microsoft to offer 7% of US staff voluntary redundancy for the first time](f5776fd6-22f3-43d1-806b-9858b64cfd18.md) · *technology*
 - [UK in talks with Anthropic over Mythos access for banks](fe563a8e-e269-4a6b-a577-8ed16a805a7b.md) · *technology*
 - [The welcome return of German military might](c1ba98cf-0cab-4021-937f-2ea7ace72693.md) · *ft-view*
@@ -47,4 +90,7 @@
 - [Intel shares surge on AI boom to surpass dotcom bubble high](37261470-d1aa-4a3b-8a13-abec38f34523.md) · *technology*
 - [US shale bosses resist boosting oil output over Iran war ‘chaos’](273c0321-0678-4ac0-9ccc-432301865b4c.md) · *markets*
 - [AI brings Foxconn a chance to cut its reliance on Apple](886ba974-e931-42b6-831e-d4190be9bac9.md) · *lex*
+- [Ken Griffin’s Citadel criticises Zohran Mamdani for using his penthouse to sell New York tax plan](29216b36-2507-4aa0-9432-959bd155a053.md) · *ft*
+- [FirstFT: Poland’s Donald Tusk casts doubt on US defence pledge to Europe](9d588852-5c05-4815-a7cb-1d42c6ccca7f.md) · *gillian-tett*
 - [US soldier involved in Maduro capture charged over $400,000 prediction-market bets](43bc927b-683d-417e-aa13-a9b4a933418b.md) · *markets*
+- [FT Crossword: Number 18,354](a7010c24-7f0e-4759-b4cf-9fbf06f3c0df.md) · *ft*

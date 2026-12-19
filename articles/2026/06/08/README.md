@@ -1,9 +1,11 @@
 # 2026-06-08
 
-35 articles · [June 2026](../README.md)
+42 articles · [June 2026](../README.md)
 
 - [Chips, ships and guns: South Korea booms on AI race and global conflict](208d2ed8-78f3-471f-839a-55d69a3a8a9b.md) · *technology*
 - [Wall Street rebounds as traders race back into chip stocks](2f0f727b-5315-445c-b8f1-6aa65bd7474c.md) · *markets*
+- [How to chair a board in the post-governance age](20462c50-f0bf-4d2a-870b-15c2df2c364d.md) · *ft*
+- [Are people really making $500k a month on ShopMy?](11f3e2f3-0e92-4464-bbc5-31c0ecd97a00.md) · *ft*
 - [SpaceX IPO will not break capital markets but add to strains](0afe31df-9f7a-4768-9c58-825bcafa9258.md) · *equities*
 - [Software buyout deals collapse to lowest level since pandemic after AI rout](c7db2d6e-8dec-4de0-9f1c-f73f7e905387.md) · *markets*
 - [Hg-backed Gen II targets $6bn sale](8e88675d-919b-4f72-9da9-7a9640957784.md) · *markets*
@@ -14,20 +16,25 @@
 - [We must not grant AI agents legal personhood](b8cc4bf4-6d3c-4974-8428-9a091983c473.md) · *technology*
 - [A ‘big bang’ reversal of Brexit is both unrealistic and unnecessary](1d6953e2-2b63-4564-9b19-3f56eb8b825d.md) · *martin-wolf*
 - [The World Cup offers pubs a chance to change the story](3b4bd285-b53c-482b-9164-d14edefe6f8d.md) · *lex*
+- [What the MPC is really debating at the Bank of England](646cb006-c58d-4384-8d9d-b00d3304aaea.md) · *ft*
 - [UK AI start-up PhysicsX hits $2.4bn valuation following Temasek-led deal](b2d891c9-3715-484f-9417-f9d4574e1c29.md) · *technology*
 - [Has Strategy lost its nerve?](a3f2bddf-b1b0-45c2-b800-401b9540a2c9.md) · *alphaville*
+- [Intesa gatecrashes rival’s bid for Monte dei Paschi with €30.6bn offer](64cdd219-a131-46a0-946b-36922bbf4767.md) · *ft*
 - [Did jobs just kill the bull market?](86503ff9-3535-48bf-bc2d-75d8dafb02f1.md) · *unhedged*
 - [FTAV’s further reading](9d07091f-758f-4064-b4a5-9f259b9dd169.md) · *alphaville*
 - [Elon Musk’s SpaceX courts retail investors](08b662ba-8bcc-4f62-af93-8fef21803ce2.md) · *markets*
+- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](292a8feb-a25a-4dd0-b9b3-7f82961cb018.md) · *ft*
 - [Blackstone looks to sell $2bn of stakes in private investment funds](98ccabf5-229f-4a47-b125-7c4538a6ee3f.md) · *markets*
 - [Five ways to boost your motoring experience](3923b862-702e-42fc-9f05-991759e0db45.md) · *technology*
 - [Those World Cup economic impacts in full…](2ae9ebd5-f50c-4790-882d-d358d5977aae.md) · *alphaville*
 - [Why private equity in football can still be a winning proposition](3e2700d2-df21-4c68-baf7-78645f2bb6dc.md) · *markets*
 - [Uber’s pursuit of Delivery Hero faces fresh challenge from Saudi start-up](f66cd84b-eabf-4c3e-9f18-d480054b3e3a.md) · *technology*
 - [FCA seeks High Court injunction against Neil Woodford over new online service](e1078c34-d1f4-400f-9735-47522c5c1d10.md) · *markets*
+- [Berlin pulls plug on Franco-German fighter jet](c13f2931-f2b5-49f7-93ef-b605c22547de.md) · *ft*
 - [WhatsApp accuses NSO of fresh Pegasus targeting](3eb6f792-e8a2-47a6-b997-030e2af02efd.md) · *technology*
 - [And the FTAV charts quiz winner isn’t…](3bb18c99-0d65-45e6-96c1-11dc61cfad71.md) · *alphaville*
 - [We need to learn how to argue with AI](d2d8f531-2833-4edc-9107-7bb73d9f0c4b.md) · *technology*
+- [Brexit: A Very British Civil War review — a maddening account of how we got here](fa984a22-556a-4d9b-830b-6d7fd51e9574.md) · *ft*
 - [The incredible shrinking influence of Putin’s Russia](7d05294f-24d4-4d38-8692-b04b616d3256.md) · *ft-view*
 - [Sam Bankman-Fried seeks Trump pardon](7b976fd2-d93d-4af6-b030-0d1aceec3a30.md) · *markets*
 - [Intesa’s bid for Monte dei Paschi di Siena restores some sanity to Italy’s M&A scene](12f3254d-97c5-4fe5-9e99-43566c8cb912.md) · *lex*

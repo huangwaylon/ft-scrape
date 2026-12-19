@@ -1,7 +1,8 @@
 # 2026-05-11
 
-29 articles · [May 2026](../README.md)
+45 articles · [May 2026](../README.md)
 
+- [Letter: Dual-class privileges are undermining Grifols](eca9ab32-108c-409b-b4d8-412ec1ea2578.md) · *ft*
 - [We cannot have the AI model advising clients. They might think they don’t need us](4511349d-06c4-440a-8eb0-c3f5a53b62ef.md) · *technology*
 - [China fixes currency at 3-year high ahead of Trump-Xi meeting](37fa551b-c4b3-44fb-ad71-3ba4aa448e50.md) · *markets*
 - [Britain’s bridging loan woes rattle US private credit firms](32f419d5-293c-427b-bb2a-77d730775e0e.md) · *markets*
@@ -16,18 +17,33 @@
 - [NHS to grant Palantir contractors ‘unlimited access’ to patient data](8ce1b9be-1d51-466b-90de-54bff1a504ca.md) · *technology*
 - [Europe’s oil majors reap up to $4.75bn from trading on Iran war volatility](f4030665-d5dc-4afd-8e62-9b2ee8a8ad0f.md) · *markets*
 - [FTAV’s further reading](ba915481-be6f-4d10-8c24-97fcab6cfcfe.md) · *alphaville*
+- [Why a strong Ukraine and a clear EU mandate are key to any Putin talks](9fe01e6d-0ced-41fc-9ec1-39212b771ef4.md) · *ft*
 - [US jobs: two in a row](cb924d85-46d6-4a10-84a5-1293eafc4c6f.md) · *unhedged*
 - [Narendra Modi calls on Indians to tighten belts amid Gulf crisis](39a9e8c8-432d-46c9-9875-cc0bfa5c380f.md) · *markets*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](2959fc5a-c7c8-43db-9222-bf8dd53ee698.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](5f11c5c9-43f4-4335-af4f-38318cd3676a.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](9a6675ac-7d78-4d59-b6b8-51d3f5c80ee6.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](c3f4d069-d015-41ec-8659-6738d4ffd214.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](d767b033-4037-4284-9705-1425d7dd3bf5.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](f226b902-3347-46be-b87e-8ae8676d3a6c.md) · *ft*
 - [Why are oil prices not higher?](ae621e63-0be6-4818-9bec-eb1188737a1a.md) · *alphaville*
+- [Wash by Erica Wagner — the man behind the Brooklyn Bridge](40b96131-843e-41d2-9df9-d6a0c0643af5.md) · *ft*
+- [Henry Moore: Monumental Nature at Kew Gardens — a startling, stunning summer meeting](427358b7-ec3e-4d9f-932b-10a400dbf9e4.md) · *ft*
 - [How does Jane Street’s trading haul stack up against the hedge fund elite?](4ff0d771-8a40-4990-a624-23f080a9a6d6.md) · *alphaville*
 - [And the FTAV charts quiz winner is…](ffb3ff85-9d59-4873-9a94-06256a343f1b.md) · *alphaville*
+- [Sony strikes almost $4bn deal to buy Blackstone’s portfolio of music rights](0640f6f8-f7d0-405c-9372-a6dbfe44523c.md) · *ft*
+- [German energy group Eon seals takeover of UK supplier Ovo](f2d21d53-6ec1-45fb-a2f4-4053666a05b9.md) · *ft*
 - [Fomo is a poor motivation for EU tech policy](417b6566-3b90-43e1-b78c-799030a9c39c.md) · *technology*
+- [Transcript of an interview with Luis de Guindos](159f6468-6273-4c26-a98c-344da5bf64d2.md) · *ft*
 - [Saudi Aramco warns fuel stocks heading for ‘critically low levels’](92e2b3bd-40e5-4a9e-a6c4-c8fa9de83386.md) · *markets*
 - [MFS owner accused of ‘plundering’ company to fund ‘lavish lifestyle’](bc8f610f-d175-4bda-afed-337a7290e5c2.md) · *markets*
 - [Ex-Spanish football star Gerard Piqué fined €200,000 for insider trading](04d3de6d-7660-48ee-9b95-87a01db415d8.md) · *markets*
 - [GameStop’s bid for eBay is wild — and it might just work](88d1b396-9cf9-4f29-9ac1-5664334d515d.md) · *lex*
+- [What Victory Day means to Russia now](dfba2601-9bcb-4d49-b316-dc8a27bfd5f9.md) · *ft*
 - [Polarisation and partisan redistricting in the US](31ca8918-0212-4c74-8748-72f877558672.md) · *ft-view*
+- [Adviser fees hit $80mn and counting in Spirit Airlines bankruptcy](c0a47768-f28b-40ad-9260-052cfb6f5f52.md) · *ft*
 - [US considers suspending fuel tax as Iran war pushes up prices](94b62354-1966-4d8d-95b7-2749ed5a21ff.md) · *markets*
 - [Hudson River Trading generates $6.4bn in first-quarter trading revenue](e2859530-7b8b-4f42-ac32-afd451aff570.md) · *markets*
 - [Satya Nadella says the attempt to remove Sam Altman from OpenAI was ‘amateur city’](0a88f439-ba2a-4d6b-8ca4-0554a7c85c50.md) · *technology*
+- [FirstFT: Starmer vows to fight on](4b6498a3-4ef1-43f0-a1a6-207bc79286e3.md) · *martin-wolf*
 - [BYD and peers make strides in every market but their own](30ac33e0-c70f-437b-b780-e4234e9f2369.md) · *lex*

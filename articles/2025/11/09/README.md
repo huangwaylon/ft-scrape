@@ -1,6 +1,6 @@
 # 2025-11-09
 
-42 articles · [November 2025](../README.md)
+43 articles · [November 2025](../README.md)
 
 - [Sunday Number 118: Numbers Puzzle](9d661d7e-78f0-4ba8-92ca-2721fecbd57e.md) · *ft*
 - [Private equity steps in as Europe’s last industrial groups splinter](b2861b49-f10d-4f12-b8c6-d866bb4eb84e.md) · *markets*
@@ -23,6 +23,7 @@
 - [Dollar volatility tumbles as currency markets move past ‘Trump shock’](c81711f8-c5df-464b-95cc-3e66f86ee989.md) · *markets*
 - [Exxon to ‘pace’ low-carbon spending blaming weak demand and bad policies](f61fe8b7-5412-403c-86d7-d2997efdd408.md) · *markets*
 - [EU climate rules risk energy security, warn gas suppliers](cb9c9303-6cf2-495b-87c3-0f10c7c88874.md) · *markets*
+- [What will corporate earnings tell us about the health of the US economy?](5b7d8dc8-642e-4474-8f8f-521d47b01287.md) · *ft*
 - [Here’s what a new US-Mexico-Canada trade deal should look like](191e3601-9838-45cb-a976-c265ea9a9263.md) · *ft*
 - [Keep the COP process alive](73073bc0-a59c-4cd2-9ecb-e8c3f4b4fb82.md) · *ft-view*
 - [Is human imitation the right goal for technology?](1e5ecce9-d402-41ab-8575-f186f5474349.md) · *technology*

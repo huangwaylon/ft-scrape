@@ -1,8 +1,10 @@
 # 2026-05-14
 
-37 articles · [May 2026](../README.md)
+48 articles · [May 2026](../README.md)
 
 - [Private equity cools on India amid lofty prices and economic jitters](e587528e-bc99-4c53-bd72-022e5fa4ec0a.md) · *markets*
+- [Letter: Europe’s courts must apply product liability rules consistently](96546055-8e45-44fd-81b3-a10292c67802.md) · *ft*
+- [A 900-year-old Burgundy château becomes a lavish hotel](82f1d664-5bd7-426c-b9c8-c4d3ef9b22d5.md) · *ft*
 - [Tech groups score win on clean energy rules for gas-powered data centres](2ed922bb-266f-45cc-8930-c4ab5422bf95.md) · *technology*
 - [China turns to US for help as Iran war upends plastics industry](93e173fd-6f6e-4bbc-bdce-eea3f2724f5e.md) · *markets*
 - [Will L&G be the City’s next domino to fall?](7edfdf49-e1c9-4904-8571-c5c3040634b3.md) · *markets*
@@ -17,8 +19,10 @@
 - [Treasury repo investments could be another route to a slightly smaller Fed balance sheet](bcb00263-72c7-4644-a8b6-2f194ecfde37.md) · *markets*
 - [FTAV’s further reading](4abf0547-bba9-409e-b52e-3fac4cd0c6de.md) · *alphaville*
 - [Mortgage refixing, longer lags and eggs](2e7cadaf-fe79-437e-a2bd-0db65f634f47.md) · *unhedged*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](8b789428-e5ad-471d-92d2-fcdadc5b40b1.md) · *ft*
 - [Swap lines are geopolitical infrastructure](615dc4c4-70c4-40e9-b927-2e2324c1f8a3.md) · *alphaville*
 - [3i shares tumble after sales growth slows at discount retailer Action](21708cbd-921c-4f60-96dc-d99c6b833a28.md) · *markets*
+- [Angela Rayner says she has been cleared over tax affairs](674745b6-b0e2-434e-93a3-3afab34010b6.md) · *ft*
 - [War disruption grows and data centres go to space](85a5794f-d72b-41eb-85be-ad68c8ba08a7.md) · *technology*
 - [Revolut prepares to launch private bank as it woos wealthy](4cb8fd3d-b981-4323-b1ab-a75f7542b305.md) · *markets*
 - [Cuba runs out of diesel and fuel oil](bc369299-2048-4d28-b5aa-c3227c9fb0b7.md) · *markets*
@@ -28,12 +32,19 @@
 - [Is an AI spending plateau on the horizon?](7b3f3142-c0f1-47a9-a011-15897dfe50d8.md) · *technology*
 - [Klarna breaks even for first time since blockbuster New York IPO](86b2c7fd-a377-454e-82db-65e2c7cd2537.md) · *markets*
 - [AI desperately needs more adult supervision](03006ba6-4309-4aab-bd0f-275ba608fe5f.md) · *technology*
+- [UK first-quarter growth ‘probably part illusion’, analysts warn](d53546c2-37e9-46d0-8fe9-c9120d0aac6e.md) · *ft*
+- [Tate & Lyle shares leap after £2.7bn Ingredion takeover bid](eb5eb26f-8780-41ad-af12-2b7783c82546.md) · *ft*
 - [Turkey scraps inflation target as economic strains deepen](a3ce446a-0ae7-42ce-8bb7-c98e26c5e6cf.md) · *markets*
+- [Donald Trump’s China trip melds corporate interests and communist pomp](d555a25b-9373-4dab-9cf3-44de9b52df1b.md) · *ft*
 - [US audit regulator weighs deep cuts in Trump administration overhaul](f5c56c66-2896-4ef1-9a6a-49c59e76f23e.md) · *markets*
+- [Robert Jenrick’s wife was lawyer for donor at centre of illicit funding row](53e6f32b-0763-4a7f-b64f-a32045e5ebc6.md) · *ft*
+- [Orphan film review — historical drama grapples with cruel realities](f4e66c32-3b48-43e6-aae7-312efb032a55.md) · *ft*
+- [Trump should go for ‘no deal’ in Beijing](a045be5d-ade6-4626-ad2f-54c7f393ff8f.md) · *ft*
 - [Burberry tried to be Louis Vuitton; it should aim lower](dc8b27fa-6d6e-45a8-b2ff-8edda94e2d68.md) · *lex*
 - [Searching for the UK’s ‘plonker premium’](5a81eb50-19c0-43df-bcef-4e7c19233957.md) · *alphaville*
 - [Elon Musk tried to ‘tie OpenAI in knots’ with baseless lawsuit, start-up’s lawyer says](7146fb5b-18e3-4577-8dbf-aad0219a29fe.md) · *technology*
 - [Ford shares surge after launch of power unit for data centres](3788778f-ea93-4811-80a8-4c8f4c5c0b1f.md) · *markets*
+- [Burnham’s return to Westminster will not be so easy](9e91a001-bb30-4b7c-9b93-ea1bd8c0ebe3.md) · *ft*
 - [Why Labour cannot ignore the gilt market](1db8726d-e3a6-4c70-88d9-f981621093ad.md) · *markets*
 - [SEC settles Adani case as US authorities move to end actions against Asia’s richest man](4d9bfc38-9f14-42a5-8962-6f6ce83f3eb0.md) · *markets*
 - [OpenAI considering legal action against Apple over iPhone AI deal](e6505cf8-9e86-4053-bd34-6ed376c74443.md) · *technology*

@@ -1,6 +1,6 @@
 # 2025-11-04
 
-224 articles · [November 2025](../README.md)
+227 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,204](4a71c72e-3ec0-47b4-bb43-7a4fae315c37.md) · *ft*
 - [Call for ban on forever chemicals in UK drinking water](e5d84e39-bf05-454e-8f88-6c463173a760.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: Artificial intelligence may not be amenable to détente solutions](790869ad-5c6d-4b16-87c4-a7d6ae1aaec6.md) · *ft*
 - [Has Narendra Modi’s big tax reform worked?](95437723-ce40-467c-b98a-3e19e7ba5837.md) · *ft*
 - [The dark side of Japanese convenience stores](786642f4-32d4-4f92-a5d0-8a363c2f7212.md) · *ft*
+- [UBS chair warns of ‘looming systemic risk’ from private credit ratings](73ee8c6d-3c04-425e-9d2c-ecbf2f376a4f.md) · *markets*
 - [Pfizer plays hardball in weight-loss drug fight](514ace01-3304-4ee9-887a-48e1047d03e3.md) · *ft*
 - [Will England’s finest homes with fishing rights reel in the ‘right’ buyers?](9204c5ef-3fa6-423e-b40b-ebd9faa4e4a5.md) · *ft*
 - [Why Football Manager just keeps winning](a4f4860f-4eb9-4498-9b9e-d6a5aae4cfbb.md) · *technology*
@@ -80,6 +81,7 @@
 - [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](b3bf7698-e596-4bce-8fe2-5c7ed753d909.md) · *ft*
 - [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](c6573666-ec23-4605-acef-1f30e7b19a75.md) · *ft*
 - [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](c7f69c41-ba86-4574-9e56-199aa6f4d778.md) · *ft*
+- [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](cd6fef5d-246c-4bf7-a164-fae0a2e777bc.md) · *ft*
 - [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](d0adc31f-d85e-41fa-9eab-6bf79a6c6031.md) · *ft*
 - [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](d65e3a95-232c-4c39-9bde-2da8340d6b59.md) · *ft*
 - [Rachel Reeves’ speech as it happened: Chancellor pledges to build bigger cushion in Budget to ‘withstand global turbulence’](d8d84793-5236-4ae8-9179-6bbecef004a9.md) · *ft*
@@ -91,6 +93,7 @@
 - [EU moves to prevent ‘Trojan horses’ from joining bloc](9493f85b-528b-4b75-98c3-027a3724748a.md) · *ft*
 - [How many ‘bragawatts’ have the hyperscalers announced so far?](2b849dbd-1bef-4c26-aa11-2cb86750d41e.md) · *alphaville*
 - [Telefónica shares fall on dividend cut](9783efee-0df0-467b-812a-81ee9171ba93.md) · *ft*
+- [Inside England’s broken care economy](d5c4bb0e-09f7-4082-93a5-ccbabc51f899.md) · *ft*
 - [Bridge: Can your system help you to reach the best contract here?](b234d76f-ccc6-45da-9d3b-4d2bc93bfe68.md) · *ft*
 - [Reeves insists she will not resign if she raises income tax in the Budget](75c67ea8-2123-4864-adf9-ea1d2469af3f.md) · *ft*
 - [Israel pushes forward bill to hand government more control of media](6796b4f0-df86-4bb9-ac5b-9d605547bff1.md) · *ft*

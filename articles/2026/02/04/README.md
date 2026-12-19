@@ -1,15 +1,18 @@
 # 2026-02-04
 
-102 articles · [February 2026](../README.md)
+121 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,285](a10fe5d8-8586-4892-8e86-85f79f2d8926.md) · *ft*
 - [Peter Mandelson quits Lords in wake of Epstein files revelations](1702d337-67e5-4580-b936-036ebb6de6bb.md) · *ft*
 - [Can Tesla make its own chips?](51ea8ce1-e088-4c37-bcc5-8dd2edacda94.md) · *technology*
+- [NHS drugs deal with US to cost £1bn over next three years](624bf05e-5a37-4b17-96ec-3f64c0a624fa.md) · *ft*
+- [Use more AI and video hearings to fix English courts system, report says](2399d905-ef5e-4363-b71f-cddc30ea6dca.md) · *ft*
 - [Letter: Where mortality is recast as an engineering problem](a54226e9-4bba-428b-8712-16da9ba8781a.md) · *ft*
 - [Letter: Waking up and getting out of bed: there is a difference](095660d5-5d32-4b9e-9ecc-19ba08e993bd.md) · *ft*
 - [Letter: From Champagne fairs to the Hanseatic League](d761e951-9fd7-4a2f-9333-e83985738c32.md) · *ft*
 - [Letter: Tennyson’s ‘Tithonus’](430dadca-d550-4653-b963-c10c463d9af4.md) · *ft*
 - [Letter: Nations should spurn calls for food self-sufficiency](3430888b-a4ee-4d7c-9d13-b8d31bf1e4b2.md) · *ft*
+- [Letter: The question for Europe’s military space ambitions](7817024e-8b50-4314-a13a-9aee0a683392.md) · *ft*
 - [Letter: AI economy still needs the ‘human in the loop’](25fa9579-fc1f-425f-9333-b290e628f642.md) · *ft*
 - [Saif al-Islam Gaddafi, son of former Libyan dictator, killed in attack](8b707c0e-ad69-41df-bda9-ea3b8efcac93.md) · *ft*
 - [Can Sanae Takaichi govern Japan on star power alone?](b9fbaa33-73ef-4f12-b62c-3aa0da05a259.md) · *ft*
@@ -21,10 +24,12 @@
 - [How the Federal Reserve might change under Kevin Warsh](cc3e794b-6928-4529-b4e2-f167ff0b3c98.md) · *ft*
 - [Hong Kong’s Island Shangri-La hotel: beyond the grand entrance](e7cf5fe4-e729-48b3-85cf-10ae96c66411.md) · *ft*
 - [The far-right leader behind Erdoğan’s high-stakes peace plan](65449baf-ccd9-4609-876d-2deab8f8745f.md) · *ft*
+- [Mandarin Oriental Hong Kong: six decades of star power](84a4a165-37cb-4e9e-b2f4-ee62510bf757.md) · *ft*
 - [01.ai's Kai-Fu Lee: Why China will beat the US in consumer AI](5d71bb69-25e0-4425-8ac8-635b7a8abb68.md) · *technology*
 - [Lanson Place Causeway Bay: gently glamorous, eminently practical](700c48dc-84be-4e0a-b190-7b2d4933ee2d.md) · *ft*
 - [How US foreign aid cuts put garment worker rights on a precipice](facaa184-dda1-4e29-a697-645dc3304945.md) · *ft*
 - [Rare earths customers in rush to find alternatives to Chinese suppliers](cf4625ec-e679-4505-86e4-b20a132a574f.md) · *markets*
+- [How Africa Works by Joe Studwell — how to change the economic trajectory](a926967b-fe02-40ce-8fbf-777177a307e6.md) · *ft*
 - [Upper House Hong Kong: an elevated take on quiet luxury](6da8ee52-4ec9-475e-9918-71b0e9d2c334.md) · *ft*
 - [From arms to orbit: Rheinmetall’s expansion unsettles rivals](a326b178-4389-40f7-9979-a1b878e94c3d.md) · *ft*
 - [Russian spy spacecraft have intercepted Europe’s key satellites, officials believe](cd08c49c-658e-49c9-9a15-234f2bfc2074.md) · *technology*
@@ -33,10 +38,13 @@
 - [Why absolutely everyone is peddling an AI application](837b4b5d-a67b-4fde-98d9-e4c3a516f8d0.md) · *technology*
 - [Helene Schjerfbeck at the Met — Nordic gloom with bursts of dazzling promise](3c373805-e88b-464c-8c23-46116f4bf60f.md) · *ft*
 - [Inside Tekla’s empire of sheets](e6d77295-9b0b-4c6d-a210-9754d12790e7.md) · *ft*
+- [Inside Rosewood Hong Kong, the world’s top-ranked hotel](41d9b914-58f5-4560-83ec-0610cd95ec98.md) · *ft*
 - [The Regent Hong Kong: making waves again](8eec4fc7-7815-4d7f-bd10-c94d059e19f3.md) · *ft*
 - [How can I protect my children’s inheritance?](ee65edf1-6c31-4928-b5fe-e28c6db1463d.md) · *ft*
+- [‘The game is over’: critics of Iranian regime seize on killings to push for change](91d37abd-84ec-44e6-8198-2198f58448d8.md) · *ft*
 - [Recipe: The unlikely alchemy of adding rice to your meatballs](c65e0fd0-ccf0-4619-958e-1ad7ec762400.md) · *ft*
 - [Amundi says it will cut exposure to US over coming year](20d0d30f-c36d-4839-ba56-351327b7410f.md) · *markets*
+- [Who killed the British flat?](113967a7-2639-415d-b926-4b07493fccdb.md) · *ft*
 - [Banks seek out new buyers for Oracle data centre loans](90aa74a5-b39d-4131-a138-367726cb18fb.md) · *markets*
 - [The tyranny of targets](86c56f0b-b9ec-430b-a6bc-bf5f6a138864.md) · *ft*
 - [Tether retreats from $20bn funding ambitions after investor pushback](3f7f0306-4bc2-43e1-8370-ea251229e5b6.md) · *markets*
@@ -45,13 +53,17 @@
 - [The Treasury market is treading in dangerous waters](c1229d2e-b871-4419-b9ed-7a9589c5a296.md) · *markets*
 - [Transcript: How the Federal Reserve might change under Kevin Warsh](4f1fce06-c267-4b4b-8545-78a883af8c3c.md) · *ft*
 - [New Nestlé boss plots overhaul to reignite growth](c8b8dbf0-fd73-43c8-84fe-adcd724cad25.md) · *ft*
+- [LIV Golf to be lossmaking for rest of the decade, CEO says](ded4730f-4258-49fa-b871-13b5647eaa68.md) · *ft*
 - [Transcript: The Muskverse enters a new era](0b013fa8-e53c-4078-a35d-f9c861b221b2.md) · *ft*
 - [Mediobanca’s top private bankers decamp to Deutsche Bank](13905709-2473-444f-b8e6-915bc5134353.md) · *ft*
+- [The central bank of Elon Musk](06cdd2d9-7b3c-44fc-b462-27f34b120595.md) · *ft*
+- [Where to stay in Hong Kong](71e78aae-5305-4e74-9ecb-2cfda90cc90f.md) · *ft*
 - [Epstein files show art market financialisation in full flow](89ba6d71-77b6-4dbe-83bd-1d1e95a414d1.md) · *alphaville*
 - [Ukraine peace talks resume even as Russia breaks temporary ceasefire](03fba31c-cdcd-4717-bcca-9bb27e467704.md) · *ft*
 - [UBS profits rise on cost savings from Credit Suisse takeover](95faf5f9-381a-4c9c-a92f-43a6d5d9bbe4.md) · *markets*
 - [FTAV’s further reading](feffe4d3-b142-41aa-822b-2f0fea426a84.md) · *alphaville*
 - [Market concentration is nothing to worry about](eb54c7bb-d653-4844-b7eb-8a3b5225f7f1.md) · *unhedged*
+- [Zurich agrees £8bn takeover for UK insurer Beazley](033584e8-63f7-482c-b616-c2421381e015.md) · *ft*
 - [Carlsberg sales volumes hit after losing San Miguel UK licence](cf71dee5-1705-428a-b8e8-9ae5e5bc90a8.md) · *ft*
 - [US tech stocks hit by fresh wave of selling as chipmakers Qualcomm and AMD tumble](4254946f-2425-40a2-a8b3-abb3e7d7d016.md) · *markets*
 - [Starmer engulfed in leadership speculation as he backtracks over Mandelson papers](e4f5f18d-6f6c-45f7-ab99-1cbaaeb98bd7.md) · *ft*
@@ -59,12 +71,15 @@
 - [Senators push $70bn funding deal to support Donald Trump’s critical minerals agenda](6c6d9f28-4eaa-4f0b-8197-9b52af4275e9.md) · *markets*
 - [Eurozone inflation falls to 1.7% in January](6b6284a7-8d46-477b-94b3-ca5f9ddb38cf.md) · *ft*
 - [Indonesia’s richest man launches buybacks after worst stock rout in decades](18b51f2f-e421-4a2c-b78f-b9ae4edb4ff3.md) · *markets*
+- [Iran should prepare for ‘meaningful’ negotiations with US, Rubio says](3352d8d5-600e-46e7-b9fc-5deffc192c3e.md) · *ft*
 - [Fashion embraces the duvet day](618d0f0b-56e0-4b18-81e3-d07db0e1e762.md) · *ft*
 - [Eurozone inflation falls below target in January](8efc83ac-0774-4aaa-bdef-a7c559be9040.md) · *ft*
 - [Ford in talks with Geely to use spare plant capacity and platform sharing](9d94491b-cfb8-4c9e-bffc-70cab2ee1375.md) · *ft*
+- [FT Innovative Lawyers Europe 2026 open for submissions](8aa4dc97-cb6c-48aa-8cb9-5b1f2fe3fa6d.md) · *ft*
 - [Disney’s new CEO beat ‘100 rivals’ to the job. Can he win over Wall Street?](6caf64a5-f88f-4c73-9831-e56b90b38841.md) · *ft*
 - [Should prediction markets welcome insider trading?](a46741cd-9bbc-4fd4-9a5d-9f860d36023c.md) · *markets*
 - [Our Better Natures — the dissatisfactions of domesticity](f7796c2d-40c0-4a6f-b937-f317740104e7.md) · *ft*
+- [How central should religious buildings be to new town planning?](4e414532-249e-49cb-8e7a-ac463a9ae86e.md) · *ft*
 - [Pressure grows on Keir Starmer’s chief of staff over Peter Mandelson ambassador appointment](7a1669c5-4915-49f6-9fa7-583d1385405c.md) · *ft*
 - [Uber hits 200mn users as profits fall short](3f066086-696b-4911-aacb-43f8ee6e30dc.md) · *technology*
 - [Brookfield steps up succession planning with new asset management head](8ce19cd8-2e28-403e-8a1c-e5e36a41fb1b.md) · *markets*
@@ -83,10 +98,12 @@
 - [‘We made a lot of money working together’: Jeffrey Epstein’s in-house trader revealed](649886ce-877e-4aac-80d5-57e1d6422028.md) · *ft*
 - [How the Bank of England can improve its decision-making](2da25d99-54dc-440d-b416-d0d0aef5c799.md) · *markets*
 - [Trump’s border tsar announces withdrawal of 700 federal agents from Minneapolis](720dd96f-7122-471a-9765-9357ff0825a6.md) · *ft*
+- [British companies set to gain access to €90bn EU loan for Ukraine](17f017f0-9d1a-459c-80a5-131099932909.md) · *ft*
 - [How Anthropic achieved AI coding breakthroughs — and rattled business](fd134065-c2c6-4a99-99df-404d658127e6.md) · *technology*
 - [Not all software faces the same threat from AI](b5d423fc-7dcd-4711-9303-ef2102684c5e.md) · *lex*
 - [Ron DeSantis lashes out at ‘harmful’ AI in break with Trump’s White House](3a9d14fc-004a-4713-a834-b16d0779a2ac.md) · *technology*
 - [Washington Post axes up to a third of staff to tackle ‘financial challenges’](77e1c899-c29f-4853-a584-0924d9aaf55e.md) · *ft*
+- [Is DEI dead?](dcb58dc2-c495-46d8-8bd8-e640a1f59ed3.md) · *ft*
 - [Extreme views on the next US jobs report](3b9b9cbb-61d3-4a56-8c7a-b802ea17455c.md) · *alphaville*
 - [The most interesting thing about Melania’s documentary? Donald Trump](3d443258-bb32-41ee-bc1d-d787899e4d6a.md) · *ft*
 - [South Africa’s Democratic Alliance leader John Steenhuisen steps down](f71a488d-7954-4f12-9826-5783fe5c32a1.md) · *ft*
@@ -98,9 +115,11 @@
 - [First Brands founder Patrick James pleads not guilty in company’s collapse](4db39d59-e4c7-4f86-bc8c-a727525183a6.md) · *ft*
 - [Britain’s inequitable student loan system](82f5f8c1-4061-4b68-8c07-3e64e996b6b1.md) · *ft-view*
 - [Kirkland & Ellis lawyer sought use of Epstein helicopter after securing plea](12f17f99-fffc-4746-8ff5-1d94d6eddd55.md) · *ft*
+- [Nigel Farage calls for EU to investigate Peter Mandelson’s time in Brussels](48c61cda-0c7b-4af9-a5d4-2aa6bcc5e6b1.md) · *ft*
 - [Orbán orders courts to drop lawsuits against his government](fbc70dba-66c0-4b07-9840-d8e2ab2b9a8d.md) · *ft*
 - [Epstein advised former prince’s team on proposed deal with Cantor Fitzgerald](08a49618-e4e5-41fc-a957-e780b400a91a.md) · *ft*
 - [White House seeks critical minerals trade zone to curb China’s dominance](27fc8a66-3bbb-409f-8f54-93bce8d67b85.md) · *markets*
+- [Hedge fund run by Chris Rokos ends talks with Mandelson on advisory role](f638307f-8fc2-4193-a6b7-8551a3bfde27.md) · *ft*
 - [Google set to double AI spending to $185bn after strong earnings](22d97d8e-1101-4b1b-8a28-66054dfa363a.md) · *markets*
 - [Arm CEO says AI software sell-off is ‘micro-hysteria’](39aa0fd6-957e-48a5-bb91-d503ed441ff6.md) · *markets*
 - [FirstFT: Tech stocks hit by AI concerns](8dfc1ca1-c7dd-427d-81cc-69c34464a97f.md) · *ft*

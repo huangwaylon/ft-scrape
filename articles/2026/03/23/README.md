@@ -1,80 +1,185 @@
 # 2026-03-23
 
-76 articles · [March 2026](../README.md)
+181 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,325](d16bba01-0e8f-4b06-bc7f-4874b3525249.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](0370bdef-7d02-4179-9fca-f33725621cd2.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](03a51ff9-b536-4600-8660-39f9ef1c5662.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](06db9d82-01f3-49ba-951c-3bb784ae4eb2.md) · *markets*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](0f6f85ba-188d-4e93-870f-b56f456cdc11.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](19b850b8-3ad9-4c84-a422-40eba5b0890f.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](1b470203-9465-416f-92e8-3c8891522854.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](1d93c39f-bbb7-4d8e-9ec2-1247a1adf0ea.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](23b1bec7-3458-4c46-bee7-f0862c140450.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](28ac4905-783a-4b6c-8850-5680458f44ea.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](2b6d145d-66f6-4f1a-8e00-56d8f53b2266.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](2d9e0a19-a8a6-40a2-96f8-5e66bf876ef6.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](2f563122-725b-4ca5-a7c3-4b97b575d5a3.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](379d347d-2300-4cb4-b1fe-2b711ff67fff.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](3a225a48-8784-40a7-98f1-feba550dcfbf.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](40f9f8e0-3180-484d-910e-116a5c918ad1.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](4491a239-8b5d-4194-a6ef-a0fac8f37d19.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](46043c0a-94ca-45da-9037-d54178516c59.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](480e711e-8ce1-46c4-a0cc-5911406dea69.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](4c6f208f-11fb-4c4c-9c45-6f93eb3db22e.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](4cf6c6b9-79a2-495b-af5a-5c5ed3126fcf.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](4d2ba195-4ee9-47d0-9155-9a47f268023b.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](4ea6c3ea-4382-413d-9c2e-8c80eff79415.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](51a70b49-4e65-47b9-9518-763d96ca00fb.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](5a169306-c5d0-4f2e-a24b-c89c0842da1d.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](5d9d4383-495c-4be5-9e93-e864eed3eee6.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](5f7ecd50-19b6-43be-a30a-fdeaa307fc96.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](7b15e81f-c161-42d6-a886-3c3a18b8dc9c.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](7c7fa85b-bd98-4515-b1a2-2a9d7e33e02f.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](7f056afb-ada8-4a43-8ef6-f08951aa3c4f.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](80c99dae-08d6-4b70-b42f-0870062ee8c6.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](8303ebd8-801e-4f49-bb33-00014a1c8614.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](88c4bf9c-f834-4532-a671-43b6aa591b6e.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](8a8fd2d8-64a9-4b1d-953b-34e93c9e1eaa.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](8f756c13-6d43-41e8-9af8-5d4ac97b78f9.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](990dba32-c45b-439c-a74c-ba41ff6d204b.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](aa6b5942-42c7-48d4-ba3c-cc8970830151.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](aabf354f-597a-4670-9a0c-26f977979d53.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](ade6ba05-16c0-4a06-bea1-e526c2658eab.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](aec528eb-b00c-484f-a59c-b8809ddcb67f.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](b19c280e-4301-4e36-9ea6-a62b90439bc8.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](b287c055-dd9a-4ce1-80eb-8d59dcad7b02.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](bdbde42b-0f36-4a4a-ab57-20f3652fdeb8.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](c2fa73dd-3f34-4de9-8e0c-57bf33eafc01.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](cf86d274-52ad-450c-8798-25e4cbda200b.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](cf9e85c8-e499-49c6-92a3-02b73f181e7d.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](d486e7d7-96fb-4a1f-b869-81761dbb51ad.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](d4ad02d9-23fa-4403-a79b-6cb8ac34c484.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](d7d6b841-92fc-4e47-9aee-27ca754b9c6d.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](de3da97f-0125-43a8-a92b-22c95e885ff2.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](de6f8389-b02f-4750-a549-afc175d71630.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](dff8a78e-124f-42eb-bb0c-7cd56e7fffb7.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](eab4562b-9869-4ff0-b0fc-4f0185ed1b47.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](f2628c95-3be7-4405-a73e-8c1c3e026efe.md) · *ft*
+- [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](f97afe83-e364-4960-82a7-3d9455110763.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](fc1c1a2f-4520-4a93-93e3-5a2490c10553.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](fdb9caa2-08f2-4c31-a06f-e40d4dc81d95.md) · *ft*
+- [France’s far right notches up mixed results in local elections](92b109a7-bf2f-450e-95be-6aa1b8e20678.md) · *ft*
+- [Letter: French emperor’s maxim on unpredictability of war](287f4cd9-35eb-4664-807f-fd4db42409e2.md) · *martin-wolf*
 - [Letter: Latin America’s fintechs must focus on SME loans](aab65b92-f4a5-4b6d-a663-7910f22e3d5e.md) · *ft*
+- [Letter: Glossing that glitch](fcad75ba-aa45-4627-a95a-135646a3bc52.md) · *ft*
 - [Letter: The trouble starts when we ask AI to be subjective](cfc6f397-4b92-494c-843c-3f19db3c72b5.md) · *ft*
+- [Letter: Prediction markets — now the pushback](9181c738-a9b8-4bb8-82c1-eae29d1d5ab2.md) · *ft*
+- [Introducing Untold: Opus Dei](8527fb2b-1e3a-4f7b-ab00-fa4f8de40694.md) · *ft*
 - [Why performance reviews need a makeover](c3d40d72-3c91-4dbe-9c48-a8f2940cc147.md) · *technology*
+- [Donald Trump risks getting bogged down in legal action over new tariffs](e8870e53-b95d-4e28-836f-5e6b18e118e0.md) · *ft*
+- [Strait of Hormuz crisis poses fresh threat to global food, energy](1a744831-51fe-4176-b8d1-78b77be4872a.md) · *ft*
 - [Crackdown or land grab? The Asian leader targeting resource companies](d3ad4188-b55d-4b1c-8c60-9f7bee950281.md) · *ft*
+- [Could the 2026 World Cup make circular fashion covetable?](9ee573d5-c70c-4726-b116-47b702a7e521.md) · *ft*
 - [Addison Lee boss urges minimum price for London robotaxis](aa5d039d-b641-4777-88c2-0f367894fc72.md) · *technology*
 - [Senegal tapped €650mn of undisclosed borrowing in bid to avoid default](fbd695d1-bfa9-48d1-b79c-ff569e9f1c93.md) · *markets*
+- [How Viktor Orbán’s oligarchs reaped billions in public contracts](70c20ff6-9778-4f97-902b-d3c859b59339.md) · *ft*
 - [UK energy supplier flags growing debt burden as Iran conflict drives up prices](90231c65-46b0-4ca7-9f38-47f457322532.md) · *markets*
 - [Solo investor Air Street raises $232mn to chase hot AI bets](c9e5d053-7b5b-47ed-9027-f8bfb3793bb9.md) · *technology*
+- [The regime ‘caravans’ keeping control of Iran’s streets](03dea9fe-12f7-447b-a1af-3746f15e34ae.md) · *ft*
 - [We turned an 85ft water tower with ‘a wild magic’ into a family home](ec173401-f6eb-45c0-833a-0ff97198b3a3.md) · *ft*
+- [Memo from Paris: controversy and gastronomy at France’s biggest farm show](cc2f46d4-4078-475d-99f4-cf01f548ab5d.md) · *ft*
 - [Military briefing: the high cost of using fighters to down Iranian drones](56e44d7b-4077-4785-87f6-5027a0beca66.md) · *technology*
+- [On the run from dictators, murderers and the Vatican — the best new thrillers](9201e5ac-39ab-4e4d-ab29-b519eac14c64.md) · *ft*
 - [Meet the TikTok realtors selling £20mn mansions on their socials](8ddb225f-260e-4212-a26d-621f6592b208.md) · *ft*
+- [Can David Ellison pull off Hollywood’s megamerger?](39e48b19-4ac9-4a36-ba1b-c7d914e85065.md) · *ft*
 - [The ghost bankers haunting the City](49b4a087-eb98-4839-a5b0-90064c01d689.md) · *ft*
 - [‘It’s always Putin’ behind every EU migration crisis, official says](775150ca-4eb4-4761-837d-047c3e8b18c7.md) · *ft*
 - [Oceans take in a lot of heat as Earth’s energy imbalance hits record](e8390d64-63d3-4d27-9c73-6a59dda2045b.md) · *ft*
+- [UK home insurers to lose money on underwriting in 2026, analysis predicts](1b978c8e-cbcf-4012-956e-7c60effc7a76.md) · *ft*
 - [Iran war is a risk to the flow of Gulf funds around the globe](bdc2ad8c-d22f-44b5-aec4-14740f810a66.md) · *markets*
+- [BTS, the world’s biggest boy band, return from military service with Arirang](d3ad91f7-071f-4bfb-b497-3b31e4d16b3e.md) · *ft*
+- [The Shakespearean animus of Botín and Orcel](8c18b92b-5caa-4afb-bc59-e9e8bae2d74e.md) · *ft*
 - [America keeps bailing out Trump](a6d0083d-ef46-4940-965e-2dfaeecd5bc4.md) · *markets*
 - [London police chief warns of ‘sustained threat’ from Iranian state plots](64501ee1-1e48-4506-9f26-b8836764fb31.md) · *ft*
 - [Keir Starmer to bring forward EU rules legislation in King’s Speech](b0316ac9-e013-41f8-985d-5394284ff397.md) · *ft*
 - [Trump’s Iran playbook was written in the 1980s](ee756503-5100-49d2-8b34-8a4a08ac3c9f.md) · *ft*
+- [Danish PM rides Trump Greenland dispute into election resurgence](a6ca1cd1-b74f-4ed5-a10b-87c95c0f44df.md) · *ft*
+- [China battery trio gain $70bn as Iran war sparks ‘paradigm shift’](b122ca1f-fc99-4749-9764-f1998b84dd07.md) · *ft*
 - [FTAV’s further reading](c271903b-78e4-4cca-a7b6-acaa8f405fb3.md) · *alphaville*
 - [Wall Street’s big private capital problem](14adbdd8-ef0a-40a9-afb9-cd3d233586f4.md) · *markets*
 - [Nscale’s credit history (slightly chipped)](6c82786d-4159-44a1-8070-0f429daa8891.md) · *alphaville*
 - [Gilts: blame the hedge funds?](829a7ead-bbc0-4108-9136-a4fbd79ab34d.md) · *unhedged*
 - [Gilt yields surge to highest level since 2008](28cab6bf-d289-443d-917e-040e96c0717e.md) · *markets*
 - [Danone to buy meal-in-bottle maker Huel in €1bn deal](ad3d4b3f-6e19-4ef1-b0fa-6a70498ad00b.md) · *ft*
+- [UK looks at supporting vulnerable households after surge in energy prices](8014da60-1532-4879-acfc-f047ea2a6222.md) · *ft*
+- [Flights disrupted after crash at NY’s LaGuardia airport kills two](91af438c-9b87-4ed8-bc51-114cb2de7c38.md) · *ft*
 - [Berkshire Hathaway to take $1.8bn stake in Tokio Marine](0ef092c4-01bf-4331-8fbe-99bd15ed5f27.md) · *ft*
 - [BlackRock’s Larry Fink warns AI may intensify wealth inequality](58602814-8138-4a14-a32e-d82dec2d472c.md) · *technology*
 - [Goldman Sachs now reckons that oil could take out the 2008 record of $147](360ca227-4d2a-41a4-a05f-41baedc0f7d2.md) · *alphaville*
 - [The best tech for tricking out your home office](8fd7a3ea-d1cc-4101-b53b-84353132fe2c.md) · *technology*
+- [US looks to invite Belarus president Alexander Lukashenko to White House](69675c86-d1ff-4bbf-a55a-a480421bd165.md) · *ft*
 - [Four Nations Chess League heads for climax as 12-year-old bids for master title record](9d9f9356-2413-424b-9aaf-2df6f968478a.md) · *ft*
+- [How attacks on ‘most-favoured nation’ weaken the unfavoured WTO](1878b49a-ebda-40f4-82a4-2aa7c485691f.md) · *ft*
 - [OnlyFans owner Leonid Radvinsky dies at 43](3451dc9c-dc09-435e-b32e-8e6feed87ab3.md) · *technology*
 - [Markets rebound after Donald Trump postpones attack on Iranian energy](95d42d92-cedf-4849-a669-a53d2179b257.md) · *equities*
+- [The politics of cricket in Pakistan](6367fdc5-9c38-4107-9edc-e2e9cff54f63.md) · *ft*
 - [When does corruption have an impact on markets?](f2b5a0f1-8222-4a67-b91a-60d18230e688.md) · *markets*
 - [Thanks for playing gold](e41ff913-1f68-4b11-954f-a6a7ab561e0f.md) · *alphaville*
 - [UK reviews free childcare thresholds as spending hits £9bn](e010a4e1-aca3-4899-b9ae-78dc6d01b859.md) · *ft*
+- [The BBC is a victim of benign neglect](4c8bc425-9598-447c-aa65-f24230f5d9a3.md) · *ft*
+- [Pakistan steps up as go-between in Trump’s Iran crisis](dc7ba7ef-9e45-48ee-8ba6-88dfab66b2c1.md) · *ft*
 - [Giorgia Meloni loses justice referendum](427b2a76-f382-4c48-9453-79ba3db5b1ab.md) · *ft*
+- [Economics for the real world — a provocative new playbook, plus India’s growth story](c751c425-3243-468f-8608-43cc1b312e24.md) · *ft*
 - [Gilead Sciences buys autoimmune biotech Ouro Medicines for $2.2bn](81528c31-c735-41b7-b042-81a811a76877.md) · *ft*
 - [Iranian attacks on Strait of Hormuz an ‘act of terrorism’, says head of UAE’s Adnoc](1a56c386-d0cc-48f5-9063-8bac7b1000f9.md) · *markets*
+- [The Pitt TV review — HBO’s superlative hospital drama lives up to the hype](49f46ea4-401b-421f-a373-19c2689c0073.md) · *ft*
 - [Elon Musk verdict suggests US shareholders are stepping into the regulatory void](e8391ea8-144d-46ac-af34-6e2b56e34a09.md) · *markets*
 - [And the FTAV chart quiz winner is . . .](76ace62b-234e-42a6-9b8f-fbc2717c29ea.md) · *alphaville*
 - [US to pay Total $1bn to switch from wind to oil and gas development](ae51ca5e-b45d-4a31-952b-e7c611b0e5b6.md) · *markets*
 - [Europe’s biggest telecoms disruptor takes on . . . suburban England?](5daab450-1776-4d82-90e1-5a0d2cf9412c.md) · *alphaville*
 - [The other Trump foreign adventure](84789174-578e-4896-a41a-14826995cf69.md) · *ft-view*
 - [Markets wrong on UK interest rate rises, say economists](a34164e7-e110-4845-8907-16a5722ece12.md) · *ft*
+- [Donald Trump plays up prospect of diplomatic end to Iran war](3301675e-97c6-4904-a434-0be4aa3bf615.md) · *ft*
 - [Italy’s mail-to-telecoms national champion gets a thumbs down](12e85880-dd5d-4992-9b6d-6c0bd879c53e.md) · *lex*
+- [Can Donald Trump do a deal with Iran?](8c43c8f0-b6df-4807-a688-4643bc7a8746.md) · *ft*
 - [Beauty group Puig surges 13% after disclosing Estée Lauder merger talks](644a7f5c-ec48-49b8-bcb7-8ede2051ffcc.md) · *ft*
 - [Apollo caps investor withdrawals from flagship private credit fund](d315cb1c-1e1e-479c-a6d4-b3a817fead3e.md) · *markets*
 - [Traders placed $580mn in oil bets ahead of Donald Trump’s social media post on Iran talks](1171d623-3709-4f6e-8ded-a5df4ec57696.md) · *markets*
 - [FirstFT: Japanese bank SMFG explores buying US investment bank Jefferies](31c93bdd-440c-480b-a36f-f090620f4688.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](09b815fd-d967-4835-b42f-b4a3109eb844.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](0f770084-1413-4099-9286-1a319cfd4b63.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](165ef4b0-0279-4ba7-b735-72de4e24fdba.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](17a04756-ef82-440d-81ab-c9e2c8e21fc4.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](18481772-c89d-44d7-b185-1b166d09e00b.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](1e8e04b2-17f1-4f20-b81d-6de021743f6f.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](26cc4ad2-448d-4b26-9926-7ec9b68a37d2.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](332e23d3-313c-48d1-b9e0-af5d1fcc3e31.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](3637eec5-9b4d-4ad3-8dd2-108ffbd6b917.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](3f4c0714-fa8e-47b3-9641-4af182a70eda.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](417e8d8c-1511-440c-8359-83af38bfdccb.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](44bc6a88-02de-4ab6-afbd-2bc47702336c.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](4f5ed5cb-8e58-47aa-afba-ef5e174b85f5.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](504d8662-7239-4fae-af81-c8a0b1a0a9a0.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](533add79-d095-4eda-90dc-af03d04d24d5.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](5536fc13-5cbe-4626-9287-2015f6b513b8.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](5c3d2194-25ac-4e27-b254-0f391d5f9fa8.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](5f5c2986-fbb9-48f7-a261-08e0fd96fd83.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](6e06bf6d-5b52-4c55-9689-d2f1b5a210ad.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](6eeffbb2-6d35-4bb6-b79c-15c46d7c28dd.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](7d37440f-1968-4309-8d75-a0b370890ec4.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](7f66a6e8-af20-44a9-a911-2da57e859cc2.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](901a09f7-d78d-4a7a-9d74-8639d2e0f082.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](90937068-dada-44cf-adf8-c07969f62668.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](a4b13a0e-6654-491a-bb57-fb6647af76e3.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](a5bc0358-975c-4386-a2ca-ec58092981d4.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](a664479f-ff9e-4aa1-968d-2e75aa9fe8d0.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](ab28b256-122d-4818-bc7b-4dbe70c41ce8.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](b6722f5f-f0d9-43fd-b123-ad2b95c47905.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](bae9477c-194f-4c93-9ad6-f4a718144d27.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](c0baa6ee-f064-4ce1-a786-fa8c0e2c0f1c.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](c1d126f7-3839-458b-a615-0039c8b44c94.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](cb91e638-6026-4485-93a9-43a1529edfa7.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](ceee0821-8581-4363-83a2-a0b44d082279.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](cf7bbb73-ca9b-4eaf-9176-b7f264f83626.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](d9647428-fcfd-4361-9e3e-b8c1d1a46765.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](de890cfc-f9ae-4983-97c5-e2831320ac39.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](de929d0b-15e0-4941-a8c1-f1135a37d996.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](e3883c37-401d-4a12-a9d9-feacb348a31e.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](e3e9fd8c-a89b-494c-954a-c4a1aa6ab4dd.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](e42edbaa-f081-4cde-a84e-452456873962.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](e9903656-ff9e-47bb-a7f3-c5b9313f63d9.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](f01db8b8-e62f-40d6-a2b1-4adf01361c79.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](f1e47054-bb2e-4f04-ac3f-c3b18fe8fbaf.md) · *ft*
+- [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](f7fea88b-34a7-4469-a4b5-d42cafd3aec8.md) · *ft*
 - [Middle East war day 25 as it happened: Iran says ‘non-hostile vessels’ can transit the Strait of Hormuz, Donald Trump said Iran was ‘talking sense’ in negotiations with the US](f9f0980b-385d-4ad2-b242-3b89666282a5.md) · *markets*

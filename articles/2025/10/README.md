@@ -1,6 +1,6 @@
 # October 2025
 
-3250 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+3251 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -22,7 +22,7 @@
 | [2025-10-16](16/) | 122 |
 | [2025-10-15](15/) | 103 |
 | [2025-10-14](14/) | 138 |
-| [2025-10-13](13/) | 186 |
+| [2025-10-13](13/) | 187 |
 | [2025-10-12](12/) | 54 |
 | [2025-10-11](11/) | 54 |
 | [2025-10-10](10/) | 138 |
@@ -36,6 +36,6 @@
 | [2025-10-02](02/) | 106 |
 | [2025-10-01](01/) | 117 |
 
-**By section** (an article can be in several): (none) 2332 · markets 336 · technology 272 · alphaville 96 · lex 68 · equities 64 · ft-view 27 · unhedged 23 · martin-wolf 22 · gillian-tett 13
+**By section** (an article can be in several): (none) 2333 · markets 336 · technology 272 · alphaville 96 · lex 68 · equities 64 · ft-view 27 · unhedged 23 · martin-wolf 22 · gillian-tett 13
 
-**By source**: sweep 2700 · listing 550
+**By source**: sweep 2701 · listing 550

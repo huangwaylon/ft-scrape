@@ -1,6 +1,6 @@
 # 2026-02-15
 
-28 articles · [February 2026](../README.md)
+29 articles · [February 2026](../README.md)
 
 - [Sunday Number 132: Numbers Puzzle](c6102549-68ef-4423-a8af-bed6b14bc761.md) · *ft*
 - [India seeks to broker consensus on global ‘AI commons’](690c9e4c-3d0d-4337-8755-4391f3e7e843.md) · *technology*
@@ -28,5 +28,6 @@
 - [Trump leans on Utah Republicans to scrap AI safety bill](b04fc3d5-c916-4ac8-ab4f-a65a9f4e60c5.md) · *technology*
 - [Yes, we should preserve western culture but not like this . . .](9fbc4ae4-c279-44fa-9d59-d49bc970c4ac.md) · *ft*
 - [Russia’s Wagner Group pivots to European sabotage, say western officials](dbd1d803-ab37-43f1-920f-fce74952313a.md) · *ft*
+- [Trump’s ‘Board of Peace’ gathers in Washington for first meeting](0a744a58-bca2-4f64-8535-751ce1cbfa1c.md) · *ft*
 - [FirstFT: Russia’s Wagner pivots to European sabotage](d961e403-d954-45dc-96cb-d01d9af98443.md) · *martin-wolf*
 - [UK to tighten online safety laws to include AI chatbots](15917aa4-2d40-49be-85c3-da395b16e7f1.md) · *technology*

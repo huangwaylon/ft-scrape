@@ -1,26 +1,37 @@
 # 2026-02-21
 
-37 articles · [February 2026](../README.md)
+50 articles · [February 2026](../README.md)
 
+- [FT Crossword: Polymath number 1,375](aa5aa625-82d0-4ead-8ff2-2a5058987943.md) · *ft*
 - [FT Crossword: Number 18,300](c12af493-6659-4504-b98e-798f3c56f6e7.md) · *ft*
 - [Letter: Keeping it brief](616876a7-22e3-4d58-973a-69b661b5023d.md) · *ft*
+- [Letter: Mandelson, Epstein and the intra-elite divide](c3b3eedb-0988-4f14-87c1-628140c12318.md) · *ft*
+- [Letter: Don’t forget NM Rothschild is a German-émigré firm](648c05ae-0223-47b0-bbda-a6475b2f6251.md) · *ft*
+- [Letter: Miniature map reading](80da6e1e-af0b-4ae7-b844-c7ca64db5b41.md) · *ft*
+- [Letter: Glad to see you didn’t join the ‘Hamnet’ cynics](d26ea568-e4e6-4c16-969c-1a321721ddca.md) · *ft*
 - [Letter: Mandeville’s fable — a sting in the tale?](32179f9c-5b72-45f8-b507-5ea084a27114.md) · *ft*
+- [Letter: How the Rollaboard has normalised overtourism](531e577e-1aa1-4b33-ad76-55f38fe790f5.md) · *ft*
+- [Letter: Betting on elections is ripe for corruption](01842c22-5a65-42ec-a843-0a087eacfc7c.md) · *gillian-tett*
 - [Letter: A Family affair](0fd862d3-2e98-46f5-a040-5976d49a5b65.md) · *ft*
+- [Letter: Why Sweden’s project to redesign its banknotes backfired](a6809bb7-c7dc-4291-839e-3bbe633832c0.md) · *gillian-tett*
 - [Bridge owner donated $1mn weeks before Donald Trump attacked rival, filing shows](81b3b824-9b5e-4047-98f0-f8fd99a0315f.md) · *ft*
 - [Bonus: Greenhouse’s Daniel Chait on standing out in a tough job market](c01aa89e-5fb1-46c9-99c0-29b9fd2c5c9e.md) · *ft*
 - [Gainsborough: The Fashion of Portraiture — a fabulous jewel box of a show](1a2ae446-8a6e-4e80-a98e-bbd66d4f6a77.md) · *ft*
 - [Lessons from a flower farmer: ‘Listen to what you like, and then fill your life with it’](84f9d5dc-da8b-452e-a44f-70ab1e12b42f.md) · *ft*
 - [How to sum up Spanish wine in six glasses (none of them sherry)](c68ebaae-7f9b-4037-8405-2faac971910b.md) · *ft*
 - [High tax rates overshadow bonus season in the City](d3c861fa-ca18-415b-b98e-bfe464920c1a.md) · *ft*
+- [They clone polo ponies, don’t they?](4f1429bb-515a-4503-811f-cffaba7f068e.md) · *ft*
 - [Beauty entrepreneur Terry de Gunzburg auctions her museum-worthy collection of art and design](f1962656-adb6-4635-8b0f-5850b79dece8.md) · *ft*
 - [Swimming with seahorses on Mozambique’s Bazaruto archipelago](e4c4224f-70e8-48e9-90d0-c4d052e9fef7.md) · *ft*
 - [The Porter’s Table, London: A brand extension too far for Guinness — restaurant review](58e0ef78-f727-4c74-9b4a-280b7a92a532.md) · *ft*
+- [What one day of eavesdropping in London taught me](a3fa07c3-bc03-4987-8fd0-0e00b1c309f4.md) · *ft*
 - [Deluge revives concerns about European food price rises](8504b1a8-dcf6-43b7-8816-fdaac8b30f12.md) · *ft*
 - [How tech turned against women](60e2a900-8999-46cc-8107-4f468f442aae.md) · *technology*
 - [This Winter Olympics has been a crash course in being human](6b538735-96b4-45a9-a1dc-0cce1a044d82.md) · *ft*
 - [The value of tenderness](43cd03ab-ebe2-4963-a861-c58a3d9bac27.md) · *ft*
 - [Now 150 years old, can Bangkok’s Mandarin Oriental still compete?](27e31429-0e9f-4467-ab2b-69f16abf5687.md) · *ft*
 - [Dinosaur wars in the Gobi desert](b8e0b827-bbfc-41b0-aa90-d0a45165a0b7.md) · *ft*
+- [Nearly 6,000 entrepreneurs quit UK in past two years, say wealth managers](f2f03212-c483-40ad-a534-5f6fa8e98379.md) · *ft*
 - [The man who saw too much](77670792-4ec4-4ce6-aa4d-476733813a52.md) · *ft*
 - [The haven asset status of US Treasuries is eroding](33dfaee5-b846-4372-bfad-ecee7674ffc6.md) · *markets*
 - [Yacht boom propels $700mn-plus Stonepeak marina deal](2a588350-a7f7-460f-900e-812a779d7cde.md) · *markets*
@@ -36,6 +47,8 @@
 - [What Friedrich Merz is going to tell Xi Jinping](53999ab8-50ef-4719-8ff4-038a4890c3f2.md) · *ft*
 - [China’s AI labs unleash new models and bubble tea to lure in customers](a3f9cd15-0217-4a5d-85b2-89738a5fce70.md) · *technology*
 - [France says EU has the tools to hit back at Trump over tariffs](b1177a90-56ed-4936-8a02-a72424df510d.md) · *ft*
+- [Iranian students mount further anti-regime protests](312e8986-1ce9-4251-b1ef-f208a9ae0506.md) · *ft*
+- [Trump raises global tariffs to 15% in wake of Supreme Court loss](8b1e0364-092e-4b8c-8391-23b59840e74d.md) · *ft*
 - [What does Trump’s latest tariff threat mean for his previous trade pacts?](b7c1eb3e-7469-4aab-8909-9d3616a291a5.md) · *ft*
 - [US ambassador Huckabee sparks outrage across Middle East over Israel comments](465e624c-e107-4d99-a96d-55ef4ec43bb1.md) · *ft*
 - [The BBC’s Walsh Sisters adaptation takes the bite out of Marian Keyes’ novels](bb08fde4-8946-4ae7-a360-4dc3986f2df0.md) · *ft*

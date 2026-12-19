@@ -1,6 +1,6 @@
 # 2026-01-17
 
-61 articles · [January 2026](../README.md)
+62 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,270](67aa03f0-6593-4af0-9b54-1dad40e8db1f.md) · *ft*
 - [FT Crossword: Polymath number 1,370](5721d6fa-a20b-4f98-9602-5a84338bf6ea.md) · *ft*
@@ -43,6 +43,7 @@
 - [Afcon and the power of a footballing diaspora](9d47e4f1-b068-45b8-b94d-d6b9b1e221fc.md) · *ft*
 - [How to deal with a bad bonus](913d98bf-15ca-47b6-b1f5-71129a82eaef.md) · *ft*
 - [Which shade of yellow should you use this year?](e558a428-3d78-4c9e-aa14-20314c176558.md) · *ft*
+- [Iran’s road to revolt](3aece075-9801-4959-a25d-c05d2cd72fcc.md) · *ft*
 - [Monzo to hand TS Anil expanded role after investor backlash](7d4e11d3-f30e-4c33-bedc-908cf221cffc.md) · *markets*
 - [Brussels in move to bar Chinese suppliers from EU’s critical infrastructure](eb677cb3-f86c-42de-b819-277bcb042295.md) · *technology*
 - [Former Nato chief attacks Trump’s ‘gangster’ talk on Greenland](9dd480eb-5969-495b-b1fe-b108eb602e2a.md) · *ft*

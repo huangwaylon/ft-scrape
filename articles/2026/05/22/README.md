@@ -1,11 +1,16 @@
 # 2026-05-22
 
-29 articles · [May 2026](../README.md)
+49 articles · [May 2026](../README.md)
 
 - [Global buyout funds to exit China’s data centres with final $1bn deal](c6ded5c6-6343-4e9b-a170-7232ab28f63e.md) · *markets*
+- [Letter: There’s more than one form of PR voting system](281714d4-20c0-4030-9c59-37af7a22ed37.md) · *ft*
+- [Letter: Indigenous peoples need a say in the climate debate](5316a783-27a2-4263-963b-d3cbe99228e8.md) · *ft*
+- [Can African countries mimic Asia’s economic success? With Joe Studwell](2adb4750-80b8-494a-94da-154c86d8264c.md) · *ft*
 - [Blockbuster IPOs to take Wall Street by storm](41d65ac2-c2b7-440e-8abd-a336ad035e4c.md) · *markets*
 - [Sir Ben Ainslie: ‘Sailing’s going primetime’](ba190a4f-4568-4a58-91b6-05ac466d14ec.md) · *markets*
 - [Crypto industry braces for quantum computing threat](99c1c1e7-1a1c-479c-9fc8-e21aea5c3f0e.md) · *markets*
+- [How England’s vulnerable children became a gold mine for investors](cc7f28f5-68d8-4083-bca1-538514871dbe.md) · *ft*
+- [Breathing new life into Britain’s gas holders](0964b1c6-b66a-4916-95b2-a16ca5333043.md) · *ft*
 - [BMW, SpaceX and the value of a vote](13aa8271-c0bf-4ea2-902b-9772dc8b4437.md) · *markets*
 - [The fragile maths of Uncle Sam’s energy self-sufficiency](2a434351-b37f-410f-90af-3e68fd771bab.md) · *markets*
 - [Brookfield among PE suitors circling Gulf fertility firm](175d7014-a61a-499f-860b-a69b6b1d470c.md) · *markets*
@@ -14,20 +19,35 @@
 - [France says countries wary of tapping more oil reserves](dae2e100-e623-4765-9a05-06cae0d37837.md) · *markets*
 - [JPMorgan looks to offload exposure to $4bn in private equity-linked loans](dc63cb21-afdb-4f0e-8667-86fc89f45a03.md) · *markets*
 - [The Musk banker who took a back seat to Goldman Sachs](96b82dc9-b3e5-4acb-adcd-f84046b85214.md) · *markets*
+- [Bank of England will only raise rates this year under energy shortages scenario](40d3e67b-508a-451e-b232-bf7e2b5d19a6.md) · *ft*
+- [Transcript: Can African countries mimic Asia’s economic success? With Joe Studwell](40315e52-d9d5-43ee-a98a-b19061950252.md) · *ft*
 - [A bitcoin miner spent $860k armouring vehicles for its bosses, a fact for which we have very little context](71d7486d-89b5-48ac-8f94-857578c0a03b.md) · *alphaville*
 - [FTAV’s further reading](22414bcd-b97e-41c7-8ccb-0eb9fd6bd046.md) · *alphaville*
 - [Carson Block: ‘Maybe the dumb money is the smart money’](58919bd7-37f6-40fd-a63a-efde27d253ed.md) · *unhedged*
 - [Shipping exchange argues Strait of Hormuz is not closed in lawsuit defence](d2cb463e-fa6e-47c1-9d78-77fd0e72b228.md) · *markets*
+- [Ladies First film review — Sacha Baron Cohen leads outdated riposte to the patriarchy](e6eb41e2-8507-4d68-82c0-2771b2e5ba22.md) · *ft*
 - [Rachel Reeves would like you to order off the kids’ menu](074bbce7-7527-4b38-b836-b336e5c5622a.md) · *alphaville*
+- [Inside the technicolour world of Jack White](ca12c2c6-47ac-4d74-96b2-3411836e8c07.md) · *ft*
 - [FTAV’s Friday charts quiz](c7ae436b-15ec-4261-9556-26512baf16d6.md) · *alphaville*
 - [Gilt relief rally sends yields to biggest weekly drop since 2023](7131f9e0-46b5-4a31-90f2-277ee2337f09.md) · *markets*
 - [China cracks down on illegal cross-border securities trading](c6b15d3a-a4b6-42c4-8804-84d5efe4b81f.md) · *equities*
 - [CVC consortium launches €10.9bn offer for Italian drugmaker Recordati](b16a0afe-d017-465e-94a3-c20e449d82b1.md) · *markets*
+- [What is Labour’s ‘soft left’ anyway?](6d537187-8ffc-4af6-85d9-c55b8860dcdd.md) · *ft*
+- [Ponies review — Emilia Clarke and Haley Lu Richardson star in witty cold war caper](3291db2a-00f5-4abd-9a98-3046bc4ff7c8.md) · *ft*
 - [If you think you understand bonds, you don’t](e7258e06-7be0-4578-80d1-994f27ba3c2b.md) · *markets*
 - [A gargantuan energy deal for the AI age](d70509da-493c-4648-921f-8a8a9a98395c.md) · *markets*
+- [Turkey seeks to calm investors after opposition ruling sparks sell-off](35a55cb3-6f78-4f09-8e6c-62bf80566deb.md) · *ft*
 - [How the British army simulated World War 3 in Charing Cross Tube station](53b33c4f-7e1e-496e-8f6b-e363aa1ba759.md) · *technology*
+- [Andy Burnham says land in the UK is ‘undertaxed’](a7435acf-d4f9-46b0-815d-69cbf8130fa7.md) · *ft*
+- [France seeks to join UK-German long-range missile plan](c4238437-b064-451a-9900-4c56cf1977d7.md) · *ft*
+- [Apollo makes £1.5bn bid for London-listed Bodycote](a411db9f-1c78-42f9-bd88-d3b7b1dff8ee.md) · *ft*
+- [America’s ‘simultaneity’ nightmare](3292bc37-91e8-4b23-83f7-d131fd7ee198.md) · *ft*
 - [To infinity and beyond, with the SpaceX IPO](0e5ab16c-957e-44d6-aa16-fe23412ef6df.md) · *markets*
 - [The boutique bank that eschews blockbuster bragging rights](d8f5a076-a87c-4427-a043-24387e1170a2.md) · *markets*
 - [BrewDog co-founder to attempt comeback with ‘Second Best’ beer brand](cc479c63-1734-4411-b68f-680b6f3c31ab.md) · *markets*
 - [The risks to the legacy of Barney Frank](0a69e869-11ba-429d-94be-2801ec5133d4.md) · *markets*
+- [Tulsi Gabbard resigns as Donald Trump’s US intelligence chief](a347267d-c4f8-4ff6-9704-68cc153db4cd.md) · *ft*
+- [India’s viral ‘cockroach party’ challenges Narendra Modi](2bfed8a4-8ea0-4627-b7a8-e9ca46945239.md) · *ft*
+- [Transcript: Game on — All eyes on Makerfield by-election](0877f02f-516c-45b6-a0c1-63333273b6b0.md) · *ft*
 - [Trump administration to make foreigners leave US to apply for green cards](5d4c3de6-07d9-436e-8822-2dbafd10774a.md) · *technology*
+- [FT Crossword: Polymath number 1,388](dfb0f3c4-39b4-4bb3-8468-7b283198f042.md) · *ft*

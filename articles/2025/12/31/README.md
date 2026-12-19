@@ -1,6 +1,6 @@
 # 2025-12-31
 
-61 articles · [December 2025](../README.md)
+62 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,255](f11388ac-6248-4ad9-b548-8e4e5d87b805.md) · *ft*
 - [Correction: Bill Bailey](e014447b-3cb0-4a4a-9f5f-fa873a76e754.md) · *ft*
@@ -63,3 +63,4 @@
 - [How the UAE-Saudi Arabia alliance ruptured](2097d5e6-5e59-4af8-bcda-3707d8e9f9ef.md) · *ft*
 - [US sanctions four traders it says are shipping Venezuelan oil](ddcdb2af-48a5-457f-a306-0dae538e9c74.md) · *markets*
 - [Keir Starmer says he is frustrated at pace of change in New Year message](d75aa177-9447-4acf-92c7-516b5446d273.md) · *ft*
+- [Trump scraps National Guard deployments to Chicago, Los Angeles and Portland](e089e559-93e9-45d1-9e96-9ac7535e7e53.md) · *ft*

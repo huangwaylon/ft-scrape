@@ -1,43 +1,110 @@
 # 2026-04-09
 
-39 articles · [April 2026](../README.md)
+106 articles · [April 2026](../README.md)
 
+- [Correction: Brené Brown](526980fe-8bdf-4ea7-8519-e4a6de2ca411.md) · *ft*
+- [Ceasefire announced with Iran still in control of Strait of Hormuz](8e3ef566-eeb0-442c-83e3-122f8354f1cc.md) · *ft*
+- [Letter: Mullally’s pilgrim path is unlikely to be that of Becket](78bd8c5c-28f8-42b7-b39a-a0631ce58533.md) · *ft*
+- [Letter: Supermarkets see sale and leaseback as a useful financing tool](9d47553e-cf33-467e-8cde-cca365292930.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](023494c3-28bd-42af-966b-95f09dd14319.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](113190da-0654-4170-ad35-7e553ea25d6b.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](1a6bbe3c-e10f-4f58-91ad-c4276ff95cac.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](1ba3b195-3065-43dd-8763-fea045fdf04b.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](1bcdd36e-b42e-48cc-8034-c89e74224a76.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](2a8703ab-c3e6-422f-8a4a-30287e24ffc9.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](3d569999-a960-4535-a69b-a3ff79275d12.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](43315df9-a73d-4879-bf01-b2d00f44a125.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](458bd740-ca29-49cc-839e-e955937c0e82.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](4e8c8aa8-0c0b-4af3-9bf8-04a6f5a27bac.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5b8bf8ba-2eb1-4294-85e2-1efb25ea9841.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5e6ff4b8-ce7f-4b97-8bd8-31f858dc54c2.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5fa84873-0c45-462d-9f8b-3adbc9f0a164.md) · *markets*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](67710412-abfb-40fd-8d7d-ac047686bd50.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](6947555f-720c-4639-87d5-ef739d3ec121.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](701873f3-754a-4c63-8010-16b67c0f9936.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](7461e9bc-5209-4c5f-bc54-aa168459b0f5.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](8ace9484-9c24-4089-815d-a97b7c8ae8a0.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](9636b857-34db-45ec-a13d-d6a702bbf713.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](a7b51880-c48e-457c-a892-0d825f94677c.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](a9f4ccbd-8711-4114-b7e9-a73bcb9000d7.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](abee199d-18cd-4359-9d83-2c6291373865.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](ae543040-5291-4032-b2a4-adf6198eaddd.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](b07d6bdf-0bb1-44e5-bf1f-2691f56aa2a6.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](b4da9c2b-4e9c-4439-9bd5-6ff537c35f6a.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](bed0d81e-5e16-4ee9-9dbd-8f04c55b7415.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](c336dbae-20a1-4893-8e49-7b6edf44dd28.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](c609669c-6093-4a28-be39-3d056894c332.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](cbcad5bb-5750-4902-8de4-e0d31f5a6cc3.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](e42596ea-f68a-431b-b933-883c6e1e3f10.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](ee874038-3258-4702-923a-802621cb19f3.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](f65d23f8-476b-4c6d-af0a-b9362f389483.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](fbda8cbf-400e-42b0-919f-458737de76b5.md) · *ft*
 - [BlackRock’s ambitious India shake-up falls short](b7510eda-20ef-4d94-933f-3c8ea31b041f.md) · *markets*
+- [Communists say this Indian state is a success. Will voters agree?](d17ccc55-6020-4d39-98e7-8e54087ec463.md) · *ft*
 - [The oil market navigates a shaky ceasefire](927a3c96-e2ff-4835-a844-b292874698bd.md) · *markets*
+- [How long will the Iran energy shock last? With Chris Giles](db0117b2-9c8a-43cb-a97e-ee5f87989186.md) · *ft*
 - [Nike’s comeback may not come all the way back](66594b23-ccb5-411f-b4ba-1dc85a7ffce6.md) · *lex*
 - [Oh! What a weird war for investors](9547cf6d-1924-4b2a-a836-c6a0a3c15acf.md) · *equities*
+- [‘It’s not at all the palazzo I imagined’: Valeria Napoleone moves to Milan](0d4cd88e-e478-4dc9-bf49-56122686bed6.md) · *ft*
+- [Reform UK donor runs company linked to sanctioned Iranian conglomerate](c0c9c617-9003-4e00-a7c6-e87b56a56bf3.md) · *ft*
+- [Inside Jay Osgerby’s cathedral of wood](0a6e942a-f1e3-4c64-9d69-4825e061eadc.md) · *ft*
+- [‘A toxic environment for children’ — inside the beauty ‘cosmeticorexia’ battle](a88d8a39-502c-4049-af43-6a7bcc50c4bd.md) · *ft*
+- [Have Hungarians had enough of Viktor Orbán?](9aa38707-f4dd-4902-95af-9c9f68c67142.md) · *ft*
+- [Is the BoJ ready to take Japan back to reality?](200d5b7b-bd73-414e-b6d5-e2e449d46f13.md) · *ft*
 - [Iran war has exposed the weakness of the dollar](ace89a7d-39f1-4901-ab32-fdb8ab2b86aa.md) · *markets*
+- [CLSA curtails flagship Tokyo forum because of its Chinese parent](b5424612-b152-4793-b169-a652c133f52a.md) · *ft*
 - [US oil exports to hit record as Iran war triggers race for supplies](c7499763-5630-4ab9-9d10-0e22ab88e674.md) · *markets*
 - [White-collar industries bet on a secret weapon against AI: trust](72c20f77-e85d-49cb-84ef-4b676244d1c5.md) · *technology*
 - [UK becomes top destination for US jet fuel after Gulf flow squeeze](7702fdae-4ef3-45bd-b33f-96b9e43d195f.md) · *markets*
 - [Shipping stalls as Tehran dictates terms in Strait of Hormuz](0ce6a1a0-08b0-4b2b-9634-e5c03c4fbbcd.md) · *markets*
 - [Investors sought to pull $20bn from private credit funds in first quarter](3513f9df-18dd-4ea4-ae20-3523988c106c.md) · *markets*
+- [Donald Trump, Mukesh Ambani and a $300bn mystery](3fde1337-8927-4f54-b7ec-53ca2a9c159b.md) · *ft*
+- [Transcript: The oil market navigates a shaky ceasefire](e11da379-80af-4577-9a7f-a8e53a5502ed.md) · *ft*
 - [Tariffs are Trump’s perpetual leverage machine](5f805a4d-f186-4761-9266-4bed85580901.md) · *alphaville*
 - [Arm chief Haas in line to lead much of SoftBank’s international business](7c61190d-e0dd-4ccf-994c-a8af273f5e9c.md) · *technology*
 - [FTAV’s further reading](05ee3373-d054-42ab-8670-9cbbd6d3a4b6.md) · *alphaville*
 - [The ceasefire bounce](f3ca59b9-4c99-4a41-9e7d-5f1db0209e16.md) · *unhedged*
+- [Transcript: Is it possible to negotiate with Iran?](46237a9a-93fa-4b37-8baf-b815fc52d99b.md) · *ft*
 - [Apple’s foldable snags and OpenClaw coming to smart glasses](63f8c66f-d429-4ff2-adcf-b28f58f45661.md) · *technology*
+- [Big Mistakes, Netflix TV review — a chaotic crime comedy from Schitt’s Creek’s Dan Levy](108701e7-28b2-4cce-8e34-1508b8615826.md) · *ft*
 - [OECD urges governments to rapidly unwind costly fuel duty cuts](e77bf078-7cc3-4bd7-a0a5-b09cb6b7a61b.md) · *markets*
+- [Capping student loan interest rates is a step in the right direction](dd0c3383-447c-4ce2-884b-12a3b9797fd5.md) · *ft*
+- [7-Eleven owner delays US listing in blow to turnaround plan](03e91356-c075-4366-9a5b-29d73f29659d.md) · *ft*
+- [The creeping feeling that life is getting too long](374daee1-6c0b-4dcf-bcbb-e178d2db17fc.md) · *ft*
+- [Reopening the minimum wage debate](1ece1558-0ddb-4159-a0dc-c276826807f3.md) · *ft*
+- [Simone Bodmer-Turner grew an all-white line of tableware](5477533e-1a15-42a2-adf5-012690ad5cf4.md) · *ft*
+- [BA to reduce flights to Middle East when services resume in July](cc405e1c-051b-4c72-bc35-d2fa86240ea8.md) · *ft*
+- [Father Mother Sister Brother — Cate Blanchett and Adam Driver star in droll multigenerational triptych](87f81bad-f69c-49a4-ae3f-66778bdfebd8.md) · *ft*
 - [The climate showdown between Big Oil and US states](2f4bdc70-0ced-45b3-ad33-09185fb1569f.md) · *markets*
 - [UK exposes covert Russian submarine operation](5886e003-0b9f-4921-b9ed-e07514fe22a3.md) · *technology*
 - [Pimco to DC: please stop talking about a Fannie-Freddie IPO](2fafcd14-0fbc-4c7e-8bd5-43a3e20654d9.md) · *alphaville*
 - [The AI job loss story is all about bundles](b69f8599-eaf1-477a-a5a8-60a715e56a04.md) · *technology*
 - [OpenAI halts Stargate UK data centre project](124189b9-8b2b-4d62-a94b-8a91673ea378.md) · *technology*
 - [EU to relax methane rules to secure energy supplies](bf577c80-e3d0-463e-87ee-cc029add0b79.md) · *markets*
+- [The Middle East ceasefire deal is fraying. What’s next for Trump?](af80f9ba-f34b-437f-bbf3-0ec701af9749.md) · *martin-wolf*
+- [Scaled-back digital ID scheme can combat populism, UK minister says](e70fb1be-28a3-4954-9241-f4f50200b144.md) · *ft*
 - [Listen up: AI’s communication blind spot](e085f027-60cc-4079-9d79-54f70836e29a.md) · *technology*
 - [Uzbekistan prepares to list state assets in London](132b900f-6cb5-4def-b262-4b0f35a082a2.md) · *markets*
+- [Unilever acquires vitamin gummies brand Grüns in wellness push](0a22049c-78de-4020-a5c3-d03e925cea66.md) · *ft*
 - [EU urged to create €10bn-€65bn fund for natural and climate disasters](a149226e-65b7-4d70-ae5c-f0f24236802f.md) · *markets*
 - [The chips chokehold that could end the AI investment boom](f1af8c86-4e6c-4531-b229-32e25011ddb0.md) · *technology*
+- [California Schemin’ — a stranger-than-fiction tale of Scottish hip hop hoaxers](56458116-4394-42f1-8216-a9bd50223245.md) · *ft*
+- [Outcome — Keanu Reeves redeems tone-deaf comedy about the woes of stardom](5a98c775-10f5-403f-b60e-eb9d7f8a861c.md) · *ft*
 - [The quantum computing race is wide open](053c8c39-9836-47e5-90f5-4798b3cf4c7c.md) · *technology*
 - [London mayor takes aim at social media companies over disinformation](4f954158-18ac-465b-b88f-271e3ac287eb.md) · *technology*
 - [Elon Musk’s grip on the future of US space exploration](3ba71056-3c01-4768-81db-2be5e36a7d49.md) · *ft-view*
+- [Trump officials deny threatening Vatican over Pope Leo’s criticisms](1e172f5e-b45a-422e-a5aa-70e8bba506d6.md) · *ft*
 - [Will Donald Trump end US financial dominance? You asked, Alphaville answered](dddfdd0b-2dc2-4151-98b8-662687744167.md) · *markets*
 - [For Oura and Whoop, health has a reasonable chance of being wealth](1362f461-8a07-4521-b5f1-88350405fdde.md) · *lex*
+- [FT quiz: the week in news](36153c77-ea68-461f-88e7-3a348a897c01.md) · *ft*
+- [What has changed?](826b8f82-5c47-4b0f-8558-02f4475c7fda.md) · *ft*
 - [North Sea oil prices hit record high as Iran keeps hold over Strait of Hormuz](f04ad855-81e3-49c5-827e-d3c4acb901c9.md) · *markets*
 - [xAI sues Colorado over first state AI anti-discrimination law](55e8cba9-d09c-4f94-b710-4ab447b987f9.md) · *technology*
+- [Italian government moves to oust Leonardo chief executive](2766689f-e849-4980-9ef9-1abe6bf538ec.md) · *ft*
 - [Venezuela passes mining reform law as it seeks private investment](736e3938-bc2a-4b5a-94c5-bbd9cfe1eb9f.md) · *markets*
 - [China lures home its top AI talent from Silicon Valley](b167c6d3-b982-482a-98c3-5303a7b80c6a.md) · *technology*
+- [The biggest threat to China’s global champions is not Donald Trump](a4a02c0e-ccf1-4c2b-ae02-2f6f6e276ffe.md) · *ft*
 - [From bingo to Melbourne flower show: Humanitix uses ticket fees as ‘engine for good’](411b421d-f4cf-4ffe-b0b8-36c934be3cbb.md) · *technology*
+- [EU trade deal set to change India’s wine industry](cfe96257-e795-460a-96c8-1cee716d4925.md) · *ft*
 - [Singapore listings remain scarce despite strong equities performance](494521fd-b8ff-4a22-a3da-a1a73d66b53d.md) · *markets*
 - [Asian start-ups evolve to reshape industries with AI](2c8f4699-55e5-4cf6-a805-2e074ef7495e.md) · *technology*

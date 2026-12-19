@@ -1,6 +1,6 @@
 # 2026-02-12
 
-99 articles · [February 2026](../README.md)
+117 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,292](3a452c06-fed6-4399-8784-b1f4ee3b2c5f.md) · *ft*
 - [UK takes key step to digital gilt issuance this year](1bb8991c-83c1-45fb-9666-1321e4c24b0d.md) · *markets*
@@ -21,9 +21,12 @@
 - [Does ROI add up for the MBA?](95aafafa-0614-4807-ae9e-06865b9d10ce.md) · *ft*
 - [A wacky US jobs report](8a4a150f-cd77-4686-94e9-d7e14db7e68f.md) · *ft*
 - [Trump's predatory foreign policy](a57a0cb4-d9b4-4463-92b3-9140bc3e73e3.md) · *ft*
+- [Red Dawn Over China: How Communism Conquered a Quarter of Humanity — brutality behind the propaganda](e4b864c0-f53b-48a1-91f6-bc4bbe515884.md) · *ft*
 - [How private equity’s big bet on software was derailed by AI](954ed03b-4119-4412-be9f-59f68b537a95.md) · *markets*
 - [Weight-loss jabs push sugar price to five-year low](b2ca2ce6-e4df-4999-8435-43920dd25a46.md) · *markets*
 - [The fading hopes of Europe’s telcos](00c165ee-613b-4fa0-91cb-98cf55e7acd0.md) · *ft*
+- [How Walter Iuzzolino sold the UK on subtitled TV](0eb183dc-301b-4bdd-9a28-0260d456539f.md) · *ft*
+- [Bright bags to beat the winter blues](6c2ad496-3884-4ae8-bca7-583169ceacd7.md) · *ft*
 - [At New York Fashion Week, female designers are changing the game](afd79ede-dcb9-4887-8fa1-3b6cab189827.md) · *ft*
 - [Eugène Atget at the ICP — an incomplete picture of a photography master](00386f78-a4db-49f7-be4d-5d323d550e86.md) · *ft*
 - [Lebanon’s divisive banking bill jeopardises reform agenda](72446912-fa9f-4802-bc3b-18a21c9aaec5.md) · *ft*
@@ -33,14 +36,19 @@
 - [Four partners leave EY after independence rule breach on Shell audit](7a9d9465-81b2-4443-9311-38e52c021595.md) · *markets*
 - [Toyota bets on financial discipline to survive China’s EV onslaught](236cd744-d583-4a7c-863e-6271f08b8f9c.md) · *ft*
 - [From Spitfires to drones: the UK defence tech cluster harnessing its industrial past](c5bd8f1c-283f-4cef-aca3-cd5e1c1cc5b4.md) · *technology*
+- [Donald Trump prompts global surge in people viewing US as a threat](268b16d9-c920-4bd5-b2b8-9283dab0df8d.md) · *ft*
+- [The real Greenspan lesson for Warsh on inflation](70dc5068-1718-474d-a225-e1ab6df3b40b.md) · *ft*
 - [Does the weight-loss revolution show up in the data?](0de44a07-528d-4515-9fb4-f6636d9c4230.md) · *ft*
 - [The WhatsApp moment for money is here](7b604dc2-5e9a-45bc-9711-0b1d3d7342fd.md) · *markets*
+- [US and Iran showing flexibility on nuclear deal, says top Turkish diplomat](d6bb9e1b-a27d-4381-8aab-bd0fe613da90.md) · *ft*
 - [Picking through $1tn of hedge funds with universities attached](4287eba7-63eb-4d1d-ba10-cdb56d8a5520.md) · *alphaville*
+- [EU needs a ‘big bang’ on regulation, says top official](53df0084-299c-46b1-9850-32e2657ec4f3.md) · *ft*
 - [Transcript: A wacky US jobs report](e1e12f03-c25a-4af2-a84c-2a2e8c695e24.md) · *ft*
 - [Private equity’s doomsdAI moment](b8343f05-0327-4de5-80b4-2d65082b67f0.md) · *markets*
 - [Transcript: The predator in the Oval Office](6c110da1-9cc8-4134-883b-6d2a09fd514a.md) · *ft*
 - [ANZ shares soar as Nuno Matos’s cost-cutting shows early promise](a333cdc1-732f-4f14-a7dc-3027543111a6.md) · *ft*
 - [FTAV’s further reading](cd924363-0159-4400-963b-e6989a6ee83e.md) · *alphaville*
+- [EU leaders gather as industry demands competitiveness fix](cf5d7248-dcfd-4bcf-8f5c-15f68b90b5f1.md) · *ft*
 - [Reason for hope on jobs](22c49821-66f3-45af-8be8-cb21c82adc4e.md) · *unhedged*
 - [UK economy grows just 0.1% in final quarter of 2025](8d77df48-ae4f-4c14-be04-13406221db48.md) · *ft*
 - [Schroders agrees £9.9bn takeover by US investment manager Nuveen](17b8a2e7-e5bd-4dca-8e3a-45435d3162ad.md) · *markets*
@@ -53,8 +61,11 @@
 - [Hermès sales boosted by strong US demand](9eb9abf6-26fc-49b1-9fa0-408ee39b0179.md) · *ft*
 - [Mexico seizes huge cocaine haul in rare joint action with US](10956f67-e1d1-45d9-bcdd-2e480f670e11.md) · *ft*
 - [Magnum ice cream sales slide ‘reignites’ fears over weight-loss drugs](f1ecd89f-c9f9-4ab0-b375-60163c3e7d1b.md) · *ft*
+- [The Labour Party has become devoid of purpose](1f5ce448-e46a-48f9-91d5-e63d87e63a09.md) · *ft*
+- [The rich world evades hard choices on immigration](8fdd3e7f-e683-42dc-aaa1-d13819750a01.md) · *ft*
 - [The US cannot be trusted to lead a critical minerals coalition](bd8188b7-8a30-462c-92a2-786895a3b2ad.md) · *markets*
 - [Reflections on (Fed) regime change](286f9f87-e83e-497f-b4be-edb518daf203.md) · *martin-wolf*
+- [Pink make-up to fall in love with](0b01e6f6-d9d9-49b5-958d-5850d02eef1a.md) · *ft*
 - [Life in a depopulating world](ace08d41-ee4a-4f9e-9330-45d7cc95b3a1.md) · *ft*
 - [How to buy a law firm if you’re not allowed to buy a law firm](9f0033b5-8481-4d3f-8e1b-af6751a6b494.md) · *markets*
 - [Alphaville’s annotated thoughts on the Schroders takeover](cef6cacb-e6c3-475a-b189-3b68f09df8e5.md) · *alphaville*
@@ -62,6 +73,7 @@
 - [Hot property: five homes for sale in Bavaria](f7248509-2c4b-4861-a06f-61f8d31da230.md) · *ft*
 - [SFO drops case against London Mining over disclosure software issues](0fe2cac3-0794-4bd4-9acb-31b35b463312.md) · *ft*
 - [Brussels breached EU law over €10bn for Hungary, court adviser says](e541048c-4a3b-4318-be42-c8b1cec0f7cd.md) · *ft*
+- [EU must avoid ‘war’ with member states over deregulation, Belgian PM warns](b3d3e266-8ba2-4c2a-b2bf-ce36d3257e3b.md) · *ft*
 - [Jim Ratcliffe says he is ‘sorry’ for offending ‘some people’ with immigration remarks](410a1f6f-d417-4069-a05c-cab29ce48169.md) · *ft*
 - [The Disappearing Act by Maria Stepanova — from the belly of the beast](f2fa10bf-6339-4376-9284-27715e8db985.md) · *ft*
 - [Belgian police raid European Commission over sale of properties](4012f545-592e-4f6d-9974-262be99ac88b.md) · *ft*
@@ -84,11 +96,14 @@
 - [Little Amélie or the Character of Rain film review — watery animation with lashings of mystico-kitsch](681e387c-8a41-40b2-b107-df61bd515f50.md) · *ft*
 - [Rally in corporate bonds prompts ‘bubble’ fears](e87f04d5-9a19-4776-b0bc-3a78770be894.md) · *markets*
 - [US stocks fall sharply as tech sell-off resumes](513ddbc1-0b68-4200-bb2e-ce920fa601aa.md) · *markets*
+- [FT quiz: the week in news](2818b356-2144-4fd3-a1c0-0b373e20ef6b.md) · *ft*
 - [France bets on nuclear as climate policy fractures across Europe](1ff2c7f1-5d12-4a42-a32d-e1ec93b67148.md) · *ft*
 - [Political crises lead to ‘perma-purdah’ in Whitehall](efecb0b0-da30-40ec-87b6-6883fbf1f391.md) · *ft*
+- [L’Oréal hails upswing in US and China as beauty market recovers](09cd093a-15af-48c3-bc9c-2d7859e4d32e.md) · *ft*
 - [Mattel’s surprisingly weak sales toy with investors’ patience](69c379ae-3970-417e-91c8-79426b6fa138.md) · *lex*
 - [The ONS vs Industry](12c694bc-776a-4192-8148-6da322ddf76f.md) · *alphaville*
 - [Donald Trump’s border tsar announces end of Minnesota immigration crackdown](ece592b2-30e2-4f86-9ca2-84125678ef26.md) · *ft*
+- [Paramount enlists top WBD shareholder in push to derail Netflix takeover](46d0c77b-f964-49c6-ad99-d787be61676b.md) · *ft*
 - [Why the AI attack on software has unnerved so many industries](39c5a2d4-01d0-46ce-8943-0591ff9ee77e.md) · *technology*
 - [Starmer urged to go slow on replacing ousted head of civil service](43e9c706-51e9-42d4-ad84-f7a6054d126a.md) · *ft*
 - [Some bad news](d1daba02-dc8a-4624-a148-41bd8d645049.md) · *alphaville*
@@ -96,8 +111,11 @@
 - [US undermines democracy to promote Maga to the world](7a48eaa7-1374-443d-8430-d19330b2e533.md) · *ft-view*
 - [UN climate summit to woo business investment as Turkey takes the baton](4d10659b-7987-4c74-a423-5c197e392e35.md) · *ft*
 - [Anthropic raises $30bn at a $350bn valuation in latest funding round](d21f4583-a05d-4a94-8404-f1e02a332283.md) · *markets*
+- [Saudi Arabia appoints new investment minister](e573ea4f-3cd5-4cef-8b7b-a27ba2f39701.md) · *ft*
 - [Donald Trump scraps legal basis underpinning US climate regulation](b01d0376-0d7f-4885-9714-836fdeef9ede.md) · *ft*
 - [What is Nuveen and why is it buying Schroders?](5051bdef-a841-4c41-86bc-6eb0a0fdb267.md) · *markets*
 - [Is AI creating jobs?](3fa77e49-67b8-4c9e-972f-13d7e202c5f1.md) · *markets*
+- [South Africa to put soldiers on streets in two biggest economic hubs](4a95e9c3-02c7-4d9a-a5e3-742c8bd4ea39.md) · *ft*
+- [FirstFT: Top Goldman lawyer to quit over Epstein links](b889de67-a4be-4952-9419-f3d98f026838.md) · *gillian-tett*
 - [Citigroup raises chief executive Jane Fraser’s pay to record $42mn](02c7a976-0289-4ffe-88b5-b40ff2b5dd5f.md) · *ft*
 - [US and Taiwan sign trade agreement to seal chip investment](c7e1c546-1adf-479f-84f2-99ac0940d7b8.md) · *ft*

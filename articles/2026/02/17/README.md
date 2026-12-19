@@ -1,18 +1,21 @@
 # 2026-02-17
 
-74 articles · [February 2026](../README.md)
+85 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,296](fcbaa992-d480-4140-b97c-a59181545c5b.md) · *ft*
 - [A Hymn to Life — Gisèle Pelicot’s story of survival, courage and grace](1a8f0f96-ed30-4f4d-944a-03eec9108937.md) · *ft*
 - [EU privacy watchdog opens probe into Elon Musk’s X over sexualised AI images](3c720c9b-d2b6-41b3-a7b7-960b5f1fb94b.md) · *technology*
+- [Starmer promises increase in UK defence spending](62ce4383-9550-4e44-a4a9-29fda440ef74.md) · *ft*
 - [India seeks a ‘Delhi Declaration’ on AI](f4d6ef7d-9a26-4e43-9cf8-ad3874993e12.md) · *technology*
 - [Correction: Mark Cheverton](e6b56ae2-03f9-4aa9-a18b-5b216a046939.md) · *ft*
 - [Letter: Small-cap investor’s one piece of advice](955b0153-3428-40a5-844b-da0276a8eb09.md) · *ft*
 - [Letter: What about a drug to cure our shopping habit?](3461f9b2-3272-4fc5-adb2-d11fe13ddd97.md) · *ft*
+- [Letter: Retired insurance broker’s thoughts on advent of AI](b30e4949-2bd1-4753-be29-bec5b3a13028.md) · *ft*
 - [Letter: Brussels must address the climate footprint of long-haul flights](854da576-7ad1-4710-9358-5531e962982f.md) · *ft*
 - [CBS turmoil deepens as Cooper quits and Colbert defies lawyers](01079bc7-6b79-41da-a4be-3147394ee4f2.md) · *ft*
 - [Danaher strikes $10bn deal for medical device maker Masimo](da25dd17-0e28-4ad1-bc38-a8be2ab88368.md) · *technology*
 - [Emmanuel Macron meets Narendra Modi in India as blockbuster fighter jet deal nears](7e02fbc4-11db-4407-8fbd-a18f9cf9871b.md) · *ft*
+- [Transcript: Orbán draws US support ahead of Hungary’s election](6d7f4997-5a3f-4cf8-bd97-5ce98f5e36a9.md) · *ft*
 - [Orbán draws US support ahead of Hungary’s election](43b8ca28-51e1-4445-b2ae-3469fb02b9a0.md) · *markets*
 - [Software isn’t dead, but its cosy business model might be](8784de75-861f-4460-b8c3-6937f626dbd1.md) · *lex*
 - [Poland extends war reparations campaign to Russia](ba2d11d9-271b-4960-93e3-e352879be4dc.md) · *ft*
@@ -23,6 +26,8 @@
 - [Why rivers in the far north of the world are turning orange](2ffab7c1-07a7-4fbb-812a-3d69dc0c2aea.md) · *ft*
 - [From cats and dogs to Erdős: AI groups chase progress through maths](cf0d9308-03d2-4e2c-bc03-d73b0bf9f71a.md) · *technology*
 - [So you lift weights. Should they be heavier?](a8c4d6b3-ae48-4106-9eda-02c6a2d7e95a.md) · *ft*
+- [Seurat and the Sea at the Courtauld — revelatory pictures from an artist who lived too short a life](3359b24b-69f1-4fbf-aa8b-d3e470745530.md) · *ft*
+- [Can Rachel Reeves solve the Bank of England’s inflation problem?](11fca04a-3f5c-4342-85c6-b29c87a71422.md) · *ft*
 - [US markets and the economy are heading into uncharted territory](94112b05-ac15-4ab2-89d4-c546f597e5b0.md) · *markets*
 - [Big Oil executives under pressure to spell out growth plans](f0a90353-811a-48c5-b6c7-12d8091e897e.md) · *markets*
 - [We have to stop calling some jobs ‘low skilled’](0409a7b4-8a23-4a3a-bf31-f7aba9c9b606.md) · *technology*
@@ -49,19 +54,25 @@
 - [Investors expect ‘Warsh trade’ to weaken dollar, BofA survey shows](ad497e09-7200-40c4-ad8f-1ce81e4bf289.md) · *markets*
 - [German population set to shrink 5% by 2050](7b15f616-a06a-4290-abab-0c4cb698c9a7.md) · *ft*
 - [US investment grade credit markets care about the tech wreck, just not very much](fa1f3070-ec7d-470d-9ed9-9229a8a4213e.md) · *alphaville*
+- [Who’s who in Reform UK’s top team](c7b22e21-9515-412e-91c3-cb7a82084240.md) · *ft*
+- [No queueing please! How to keep art world VIPs happy](c12a7008-17db-44ed-a9d9-65b8f0efae1f.md) · *ft*
 - [Canada’s oil industry pivots to Asia as US trade tensions simmer](20bf0a82-622f-4426-8d9a-97781ce2a4ec.md) · *markets*
 - [Warner Bros throws ownership battle open by giving Paramount a week to up its offer](251fec8a-b4ea-44e7-abd2-e471f268e3a8.md) · *ft*
+- [Trip by Amie Barrodale — postmortem parenting](1a153fcf-4616-45d8-b910-9744bee5940a.md) · *ft*
 - [ENO’s Rise and Fall of the City of Mahagonny goes for the jugular](01201417-c1be-4ef6-a1be-0eed18915605.md) · *ft*
 - [The US economy is turning](1faba8de-7fcf-480f-8509-aa528708dc19.md) · *ft*
 - [Former prince Andrew agreed to help strike $8bn cash-for-oil deal between UAE and China](cb9f7c14-17d9-4c1b-bbcd-4ff1d915f28a.md) · *ft*
 - [Rheinmetall wins approval for Italian munitions expansion after years of wrangling](9ba2cfbe-de67-49ec-b632-7b15f4ac6dc1.md) · *ft*
 - [Bridge: Take time before playing key suit to analyse possible distributional layouts](a2951c2f-c907-48b3-9b4c-24b6e795dc72.md) · *ft*
+- [Robert Duvall, actor and director, 1931-2026](ab083f49-b98f-417c-a282-7e445cd82735.md) · *ft*
 - [Have we hit peak dollar bearishness?](89b950ae-c991-4730-b615-969f91547afc.md) · *alphaville*
 - [FT long read: The Broker](b7afd6ca-bc11-4602-b990-db38fd3175cc.md) · *ft*
 - [Bayer aims to settle Roundup claims over alleged cancer links for $7.25bn](7e52e363-6875-4763-94ec-cb9220e637dc.md) · *ft*
 - [Russia is using monuments to peddle misinformation](cfc08cc4-9935-4451-9965-0e55b9436b33.md) · *ft*
 - [US charges two ex-executives at private equity-owned group with fraud](95af2355-b564-44f8-a0a2-74abf1eb7f3f.md) · *markets*
+- [Ghosts of fashion past define New York’s catwalks](d3b1108d-be49-4131-959d-90f17a7e2824.md) · *ft*
 - [Data leak at Abu Dhabi finance summit exposes politicians and business leaders](b86cefd5-90e7-410b-bf58-09b9fde307cb.md) · *technology*
+- [Mexico’s school textbook author refuses to leave desk four days after sacking](b4808fbf-3125-4133-8bad-5a889d248480.md) · *ft*
 - [Donald Trump escalates assault on US consumer protection agency](e0ab096d-b78c-42dc-8e8b-c7b5900e6d42.md) · *markets*
 - [Labour’s own goals on jobs](8c6f53e0-2ba0-40ff-a5ad-e76c296c3703.md) · *ft-view*
 - [Air pollution directly linked to Alzheimer’s risk, scientists say](35c5904e-c1bc-452c-9f38-29b6b1b77066.md) · *ft*

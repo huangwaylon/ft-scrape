@@ -1,48 +1,112 @@
 # 2026-04-24
 
-44 articles · [April 2026](../README.md)
+108 articles · [April 2026](../README.md)
 
+- [Donald Trump suggests US could buy Spirit amid bailout talks](b3ea70f0-dfe0-4da2-8a40-66d36405c376.md) · *ft*
+- [Energy prices rise in wake of Iran war](54a74f9a-fe60-4f36-a41b-af1c51653feb.md) · *ft*
+- [Letter: Kluge’s change of heart on postwar cinema](e908b6d8-9252-4697-800f-b5fc7a4ce330.md) · *ft*
+- [Letter: The questions I would put to Trump’s Fed chair pick](1254375b-f544-4235-9dbb-dc51fc5db766.md) · *ft*
+- [Letter: Former UK envoys warn on Israeli West Bank annexations](e44df3c8-3641-4b18-b412-50ef4b83f6e5.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](077770ae-a319-45cb-9a61-179af10f93cf.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](14ec881c-6a22-4967-9e27-90281c468074.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](1b3ad9c7-1644-4d9b-a154-2f9d9451723f.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](1c63d90f-30ab-4e00-bb7a-b62a833c40ac.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](3921925c-3012-4dc3-8a1e-d7d9fec75e4d.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](3a9dbc60-7a3d-4d97-aa35-1d3cecca44af.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](55fc0d05-992f-469f-97bd-0995efa4aea8.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](61f6580d-f40f-4e73-a9e2-f4e087c7d111.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](7e019c89-fb68-4d15-9502-b78f217c6903.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](80e3f8d4-6d14-4196-a43c-372efa568462.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](99911f98-4769-440a-9f1f-c8526abca7f2.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](9d064e86-61ef-4e22-90b4-376ad06d7aad.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a0b83a1d-78d3-4097-a5a7-fbc11b250f5e.md) · *markets*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a55c70da-a087-42f9-9335-8c20913fe518.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a7187fa1-a651-4033-b068-ba80cf3e2494.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](aaa6a76c-9a18-4601-8222-0497d4e65cbf.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](e9af6b49-905c-4589-ac5d-315803b5423d.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](f150de96-19d8-44e5-94e1-47718a1d1f96.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](f2bafd7d-b2ef-439e-a97a-8ee72e0c084c.md) · *ft*
+- [Half Man TV review — a gruesomely compelling new drama from the creator of Baby Reindeer](2bfc902d-65ee-4b8d-a00c-a420858a136b.md) · *ft*
 - [Price of access to Trump’s memecoin VIP reception plunges](3430c2c1-e75e-43bc-8d86-293b4e377d24.md) · *markets*
+- [Brilliant plants for balconies — and other small spaces](10bfb0ca-2768-4662-8d1d-6fb7513de054.md) · *ft*
+- [Donald Trump and the remaking of America’s media order](ea10b519-a805-461e-8a8d-3ee1751939bc.md) · *ft*
 - [Singapore turns to Russian fuel oil as war restricts Middle Eastern supplies](b935bad0-2088-48b9-bfb3-a9ef0467e658.md) · *markets*
+- [How Long Gone’s Chris Black talks taste](6c2e77e1-3503-4b50-9c4c-0d6f7b9c9514.md) · *ft*
+- [The Violence — Adriana Ramírez’s exceptional story of her grandmother’s Colombian war](e2b20485-6a8a-4496-8bef-3fbcea516a1a.md) · *ft*
 - [China’s own Mythos is coming — America must prepare](ea8c8161-5b86-409b-93cf-5e778300d87e.md) · *technology*
 - [The danger of weaponising dollar swap lines](aa7b9fe2-662b-42a4-b9b4-1f6675a30519.md) · *gillian-tett*
 - [Mercuria to invest in smelters and mines as it expands metals push](263d0241-0190-4474-b86e-4117936ef2b9.md) · *markets*
 - [Goldman Sachs leads record renminbi borrowing by US banks](e83da9f6-f065-46ad-ad21-e677550b7b0c.md) · *markets*
 - [Morgan McSweeney held talks with Google DeepMind over AI project](c3a31801-be53-4b73-9a62-d71ac81110c9.md) · *technology*
 - [Consumers turn to AI for investment decisions](b4144509-b1f3-4b28-b6b0-5a463462c3dd.md) · *technology*
+- [Europe’s M&A dreams face a German political test](225abbeb-e51a-4b08-be65-65ba01a74c11.md) · *ft*
 - [The limits on Scott Bessent’s Treasury swap lines](c8490305-c430-4f30-bb1d-04178a5ed27a.md) · *markets*
+- [Chair of UK’s biggest trainer retailer quit after plot to oust CEO backfired](f9ddd5c6-14c3-4c4e-8904-8166a3360ce9.md) · *ft*
+- [Reform UK candidate was ‘diplomat’ for Hong Kong](477e904f-838f-4c7a-ab68-a930d35df6d5.md) · *ft*
+- [Why Switzerland and UBS are set to fight again](6a25c86a-46b4-4538-9ded-2a426422c8f8.md) · *ft*
+- [Bank of Japan to postpone April rate rise amid Iran uncertainty](d89b8117-37cb-4d6f-90cb-88b36b9a7fd9.md) · *ft*
 - [Strategy’s teetering financial tower](ea814e1f-b595-4a7c-a518-2d02e2b409e4.md) · *alphaville*
 - [FTAV’s further reading](7733807c-bed5-4473-86ba-fd9d03b48e5e.md) · *alphaville*
 - [The dollar swap puzzle](e1475a20-727a-42f7-8b3c-7500a5a05402.md) · *unhedged*
 - [Cohere and Aleph Alpha agree $20bn transatlantic AI tie-up](4492c0d6-855b-4164-9ae5-f4d855a95f1e.md) · *technology*
+- [Marte Mei van Haaster – the supermodel pioneering sustainable design](ba60b7ff-3f73-4b2e-82a0-99f4df2ede61.md) · *ft*
+- [Inside designer Bill Bensley’s fantastical Chiang Mai home](995d1b58-438c-4c35-8dd4-fb5f462f1ac2.md) · *ft*
 - [Green fertiliser project challenges industry’s reliance on natural gas](caf98175-6cf3-4d17-b604-0b8faa33e600.md) · *markets*
 - [How The Americas’ Fastest-Growing Companies find a way to thrive](6f4b58f2-3901-43a0-94eb-4700e8f00aac.md) · *technology*
 - [Innovative tech shakes up wealth management in Canada](569a04c1-a6d7-4035-8b50-62c04640f140.md) · *markets*
+- [18 ways to get the MJ look](d359f338-55ef-4beb-9526-e1f8cda092a3.md) · *ft*
 - [AI and defence companies dominate US growth investment](c65bae99-5ea7-49c4-81a7-e119ca745174.md) · *technology*
 - [The companies thriving in turbulent times for IT and software](44729a26-8615-4371-8830-7d135f7e1a86.md) · *technology*
 - [Therapy company mixes emotional and artificial intelligence to top ranking](aa2f2471-4616-4f1d-baa0-75fffec57362.md) · *technology*
 - [ECB steps up its challenge to Visa and Mastercard](db125c22-0af1-4967-b067-28a6d8997a96.md) · *markets*
+- [Mini Crossword Number 106](632a1589-f97a-4771-84f6-3af91e97da33.md) · *ft*
+- [Michael Tilson Thomas, conductor and composer, 1944-2026](ab0e8d70-a9cb-476d-9735-9d9240b304d5.md) · *ft*
 - [Collapsed Century Capital lacked approvals, administrators find](f3b4b0a3-88d1-4247-b7f4-2050d5ea4bc0.md) · *markets*
 - [BP’s ‘relentless simplification’ drive sparks transparency concerns](c313d036-2756-4bba-9ed1-dcc1df85df5e.md) · *markets*
+- [Lotus unveils plug-in hybrid in latest luxury car pivot away from electric](03bfdb35-84e2-4713-90ea-03c473b6d047.md) · *ft*
+- [Underlying inflation remains on track for Bank of Japan rate normalisation](0d0de4c2-dc5a-45a0-81b6-58960aa9751b.md) · *ft*
 - [How quickly can Gulf oil start gushing again?](8f5ab7ed-ea8b-4568-acaa-100eec753959.md) · *alphaville*
+- [UK attorney-general: ‘I’m optimistic we’re going to win the next election under Keir’](f6ee0d1b-7d23-4d72-9a0d-fbd9573f9424.md) · *ft*
 - [Why do I have so much in UK equities?](4d0d1363-ea1d-40d4-941c-93186b73989d.md) · *markets*
+- [FT Weekend Quiz solutions](3c247ff5-e369-47a9-aacf-712863194569.md) · *ft*
+- [FT Weekend Quiz: Patti Page, All-American Prophet and Consignia](4093c155-3144-42c9-acae-4ea2e780a579.md) · *ft*
+- [FT Weekend Magazine Crossword Number 790](e1136291-b130-4761-a056-a395885c4ecc.md) · *ft*
 - [Big Four’s shrinkage at the top presages weakness at the bottom line](33857eed-4e7b-4786-8412-f30a7557c411.md) · *lex*
 - [FTAV’s Friday charts quiz](643a8dfb-444a-4008-a492-8f376cce7db5.md) · *alphaville*
 - [Asian refineries slash output as Iran crisis chokes crude supplies](99ecb528-5c33-4504-aa34-4fd53e275c1b.md) · *markets*
+- [US prosecutors drop criminal probe into Federal Reserve chair Jay Powell](3588428b-ddcd-4505-b4bd-d6bcae33b5d1.md) · *ft*
 - [Should you be worried about private credit? You asked, we answered](639f6d70-85bd-43ba-8baf-c56f6986513f.md) · *markets*
 - [The golden age of arbitrage has begun](c4669693-0c5b-4733-99f7-173f18cfa843.md) · *markets*
+- [The Price theatre review — Henry Goodman brings Arthur Miller’s play to a high shine](aeac6f64-9a35-4816-bdec-0c51610c51bb.md) · *ft*
+- [Judge sanctions woman who sued Leon Black in Epstein-linked case](2616768e-19ae-4585-b247-a81e927daf9d.md) · *ft*
 - [Investors push for higher yield on $14bn of Oracle-backed data centre debt](e9682adb-f29a-4169-8bf0-19e299e906e2.md) · *markets*
 - [Google to invest up to $40bn in Anthropic](366c73dd-4006-4ce6-9816-5004447d30b8.md) · *technology*
 - [UK Biobank says security checks not imposed because of ‘harms’ to research](99dcafff-f4e9-4361-8d59-e765ca9fc6f0.md) · *technology*
 - [US health secretary’s son launches investment fund tied to health movement](2cf36d19-ebd8-4c99-bb6f-d32abb7e0aba.md) · *markets*
+- [Sovereignty of Falklands ‘not in question’, says Number 10 after leaked US memo report](b2d76a38-7014-4a99-940a-f02cf4c191a2.md) · *ft*
+- [Directors’ Deals: finance chief sells ICA shares ahead of exit](d9da0cde-0907-4240-95d8-6edc5b1c3aeb.md) · *ft*
 - [Stockpickers: Elixirr International, M&C Saatchi, Associated British Foods](3dcdd53d-5331-424a-a504-dbe987285bce.md) · *technology*
+- [London’s luxury hoteliers lose sleep over fall in Middle East visitors](cd09462a-60b7-4868-af9c-f4554fe7794e.md) · *ft*
 - [The Apple juggernaut and the AI roadblock](2d1805b1-8750-4120-ad50-3fdbe8791836.md) · *technology*
 - [Private credit won’t spark the next financial crisis](5e8c7a7e-d9be-43ce-be0d-cc92c4304fb1.md) · *markets*
 - [Amazon-backed nuclear developer X-energy surges 27% in trading debut](905d06cf-9b28-494a-be26-4a64f8269b73.md) · *equities*
+- [Sidestepping](50e574ee-1716-4553-a90e-7743b63d5735.md) · *ft*
 - [Trading firm Jane Street doubles annual revenues to $40bn](c889e07e-db83-499a-93d2-c2a8c83766cb.md) · *markets*
 - [AI data centre emissions vastly underestimated, UK admits](0c8bc0a9-63e5-4739-a91e-f07189b45f20.md) · *technology*
+- [EU opens Mandelson fraud investigation](4409f143-edef-4f1a-9b71-44ab5e695f9d.md) · *ft*
 - [The narrow path to a US-Iran deal](e96dd18e-eca6-454c-8055-91b975e62154.md) · *ft-view*
 - [Boots hopes its upcoming IPO will be bigger, bolder, more beautiful](a5e348ae-c23f-43d2-9454-c3ef1d044420.md) · *markets*
+- [BA forced to downgrade thousands more loyalty scheme members after ‘error’](60eebca5-1cf2-4183-a9b5-cc62830da8f3.md) · *ft*
+- [Keir Starmer promises imminent laws to ban IRGC](0d7b0fd1-8e7c-404d-988d-15b31e91c1eb.md) · *ft*
 - [A non-comprehensive list of companies that made less money than Jane Street last year](544f9f1c-7aca-41cc-bfdc-0b66e47d2843.md) · *alphaville*
 - [US stocks race ahead of Europe as Wall Street shrugs off energy shock](199c4082-9c97-4f59-bdb0-8b1f53abb11a.md) · *equities*
+- [Transcript: The Mandelson-Starmer saga stumbles on](b3f2cd03-884f-4662-b346-06e4a514249f.md) · *ft*
+- [German regulator clamps down on UniCredit ads amid takeover bid for Commerzbank](46324d58-f634-4caf-b3f0-93aaf6818148.md) · *ft*
+- [FT Crossword: Polymath number 1,384](85affc43-51e2-4c26-8c89-3ee914f24fe0.md) · *ft*
+- [Letter: First city of capitalism and globalisation — Potosí](8948d33f-d9ab-4b58-b74a-4c47df8128d1.md) · *ft*
+- [Correction: Maya Matsuura](49976e3d-5af2-48ca-b44f-603da7d8982b.md) · *ft*
+- [Letter: True grit](9416396e-a5b1-46b2-87e7-547464a6af62.md) · *ft*
+- [Letter: Long life — The Beatles to Keith Richards](ceea2f76-8179-4f13-881c-bded2593c868.md) · *ft*
+- [Letter: O’Brien and McInerney on prosecco vs champagne](d03394a5-0e68-4e28-85d4-e5bd31caacee.md) · *ft*
+- [Letter: Popes normally condemn the sin and not the sinner](2833b063-c122-4164-8597-bc5cdd7c2c22.md) · *ft*
+- [Letter: Meyerowitz’s elusive art of photography](a98693cc-dc02-4468-b8b4-5328b8ccbf84.md) · *ft*
