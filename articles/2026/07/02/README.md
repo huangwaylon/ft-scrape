@@ -1,29 +1,43 @@
 # 2026-07-02
 
-62 articles · [July 2026](../README.md)
+90 articles · [July 2026](../README.md)
 
 - [Letter: British defence contractors need clear demand signals](9cf2aa55-2282-443b-97d8-a6fd9d5deac5.md) · *ft*
+- [Letter: ‘One in, one out’ devolution](2677b9e8-af0e-4f77-850e-2965d8992e13.md) · *ft*
+- [Letter: Remember, the euro was the UK’s biggest opt-out](04dfb3c8-bdb0-4381-b9d1-46512487de5f.md) · *martin-wolf*
+- [Letter: The right lesson to draw from New York’s AI power squeeze](99ed2ee8-8038-4042-b93f-de0ae28e6807.md) · *ft*
+- [Report shows Trump earning $1bn from cryptocurrency](2b49280b-1ba2-4e90-bc4c-f67615456e85.md) · *ft*
 - [‘China’s Instagram’ targets male users as RedNote readies for IPO](bed4b1c8-6345-4a89-b356-4479783a9157.md) · *markets*
 - [Sony is first console giant to stop making physical games](c1a7b7de-2d82-469b-80d5-0f9ef0e95420.md) · *technology*
 - [UBS bets on the US](ad5e1a23-8a13-4cb2-ae04-a53cde75ff09.md) · *ft*
 - [Fresh ways to wear florals this summer](23400d40-65c6-43e6-8b06-6e15d1d3241e.md) · *ft*
 - [Argentina angered by prospect of oil boom in Falklands](ce25f41d-49e2-42e3-956e-dab0de9301e4.md) · *markets*
 - [City on the Edge — can San Francisco’s soul survive techno-capitalism?](e9a5639c-eaad-4c24-997b-1cdf9348851d.md) · *technology*
+- [Gallerist Maria Ana Pimenta is bringing São Paulo to Lisbon](1612ab8a-d22d-4831-a0ce-8230cd8138e9.md) · *ft*
 - [AI is helping workers sue their bosses. It may be breaking the system](f2b02e7d-c3ca-42d0-a575-ea1f62550900.md) · *technology*
 - [Digital finance could spur Eurozone integration](64dfac6c-c9c2-461e-a4c1-28281b2ff35f.md) · *markets*
 - [The stablecoin bandwagon is getting crowded](fccf725b-24fb-4bc6-8d45-369b029b4f80.md) · *markets*
 - [Battery start-ups see ‘crazy’ demand to smooth power surges in data centres](55c10ef1-1589-47b2-9fa8-a2a04f5cf316.md) · *technology*
+- [Turkey’s defence industry is booming. Europe is in its sights](cf393586-7138-4670-abe8-1a55e642b1b6.md) · *ft*
 - [Nigella Lawson: The cool case for using more mint](0f32e5ee-6cf8-40ec-bf64-330f32f1ad41.md) · *ft*
+- [BAE’s next-generation combat jet lifted by defence funding boost](f9459ff5-617f-4577-af85-fcef3c2f593e.md) · *ft*
 - [How to lift Europe out of high-tech mediocrity](07e842e2-3f37-4539-b69a-a3d778e83e0c.md) · *lex*
 - [The battle to stop a prized collection of art from leaving Mexico](b5882593-4978-4d93-9600-7c065575bbf9.md) · *ft*
+- [Can Kevin Warsh tame the Fed’s $7tn balance sheet?](86f9a870-8198-47aa-a89f-56e7f148b9fb.md) · *ft*
+- [Why Americans are about to pay so much for their July 4 hot dog](30af48c1-9746-4a75-879b-0e897dd4f78f.md) · *ft*
+- [The economics of women’s weight](a7a9bfbf-9743-473b-897f-6a91ad3fa0a9.md) · *ft*
 - [EU weighs weaker data centre climate rules in win for Big Tech](21358a9a-b93b-443c-8a68-6fed89c8b3a6.md) · *technology*
+- [How US egg producers gamed prices while blaming bird flu](11c97ccc-5795-42ac-9170-a7e2878a4524.md) · *ft*
 - [HMRC’s clampdown on the corporate structure that saves City firms millions](796ac0bc-cc37-461d-8821-b04b8626138a.md) · *ft*
 - [Bending Spoons takes private equity public](9134dd39-7dcb-4903-9adb-50ae137c633a.md) · *markets*
 - [Bank of England to push ahead with plan to limit hedge fund leverage](ea2f743d-c98e-4ae8-882a-a49bce5fae08.md) · *markets*
 - [Andy Burnham’s team looks to revamp UK’s AI strategy](5f2fce3c-7ae7-48e6-9d95-5ad7f49328df.md) · *technology*
+- [Transcript: UBS bets on the US](b54bb08a-2c12-4d9d-9270-8f80c9d5013a.md) · *ft*
 - [OpenAI proposes handing Trump administration 5% stake](7c803eab-8e80-4431-9a87-e943bf00e00b.md) · *technology*
 - [FTAV’s further reading](f914035d-c9f1-4ec6-aa90-af14fa328868.md) · *alphaville*
+- [Chanel acquires luxury Parisian shirtmaker Charvet](9a33846d-f24f-4f3f-a279-635df505c1b7.md) · *ft*
 - [What are the rules on insider betting, really?](8f5cc51e-95c6-4c44-ac76-6ce57b1370dc.md) · *alphaville*
+- [Pay more for defence to get goodies from Trump, US tells Nato allies](3b13f052-a045-41aa-950b-12e7f90ce7b9.md) · *ft*
 - [Chinese energy group’s shares triple in Asia’s biggest IPO this year](a5ebd692-f63c-437f-a561-b45ceb178a3f.md) · *equities*
 - [Woah-oh, we’re halfway there](2bb1e60b-92d9-42d1-90b4-e412272b1296.md) · *unhedged*
 - [Madonna is back on the dancefloor with newfound purpose in Confessions II](ad48b835-ab6f-4eb1-97f5-f5d9060e32e2.md) · *ft*
@@ -31,15 +45,22 @@
 - [AI’s big questions for humanity and Japan’s start-up mojo](47852145-0002-4b3e-9e11-19efe98a610e.md) · *technology*
 - [Google loses appeal against record €4.1bn EU fine over Android](b2eb8225-54fd-4e6f-889e-d48fcb84faf4.md) · *technology*
 - [Russian drone campaign mapped Nato air defence gaps, study finds](49ed0040-7f5d-402d-b42d-1d8eab27114c.md) · *technology*
+- [What Hammersmith Bridge could teach Andy Burnham](171169ba-c72b-468c-bfe2-32077796d131.md) · *ft*
 - [Forvis Mazars fined £600,000 for ‘pervasive’ audit failings](4601b4df-36e0-4d18-b04b-b69751ee5269.md) · *markets*
+- [Beijing plane crash pilot suffered from ‘insomnia and anxiety’, say police](41d9164f-8158-4a89-90ce-59415056d4e1.md) · *ft*
 - [Yet another ‘quant tremor’ strikes systematic investors](d569983b-c7dc-4783-b75d-d1e2d9f287ee.md) · *alphaville*
 - [What could your seed packets grow into?](6b539030-899e-4736-b36d-ceefc624d919.md) · *ft*
 - [How AI could make markets worse](348a2525-8401-44c3-ba65-46c5458127a9.md) · *technology*
 - [Fear, loathing and ice cream pricing](419d600c-5998-4f65-8d53-b53dfc459970.md) · *ft*
 - [A guide to flowers you can actually eat](16ad4dc3-7115-4524-b3d8-39255331f1ea.md) · *ft*
+- [Moscow hockey match shows limits of Trump-Putin thaw](ee0cfdba-9689-4c68-bc05-ee460be401d2.md) · *ft*
 - [Narendra Modi and Sanae Takaichi meet in the shadow of Chinese pressure](9240e19a-8a7e-4213-8ac4-b03c16120cd7.md) · *ft*
 - [The Invite film review — Olivia Wilde and Seth Rogen fumble hilariously in mid-life sex comedy](06f9be9c-9ffc-487c-b39f-c56ebf15a266.md) · *ft*
+- [A tour of the world through bite-sized fiction](128e1ac8-b247-4c72-95da-b8f3e00a16ce.md) · *ft*
 - [US energy regulator sets ultimatum for data centres](5055a170-69d9-4eb6-ad93-be953bbad263.md) · *technology*
+- [Friedrich Merz unveils €10bn tax cuts to revive German growth](05b780d0-a08b-45f4-8210-e3d83f73832a.md) · *ft*
+- [Andy Burnham and the politics of nostalgia](174355b4-6e59-4675-b838-fd84877b9391.md) · *ft*
+- [Spain immigration amnesty draws 1.2mn applicants](90e98114-8f6a-4468-9ede-19b22d394cc2.md) · *ft*
 - [Amid a glut of Wagner, the LSO’s white-hot Tristan und Isolde stands out](a6d47524-e05d-4700-8d7e-fc1b150ad3bc.md) · *ft*
 - [The AI Shift: How capable is AI? It depends what you’re worried about](40a8abaa-cdb1-4568-b1a6-28219696a1c0.md) · *technology*
 - [UK car finance compensation delayed as tribunal pauses scheme](43e848b0-dd0d-4db2-a32d-0e2c30a219d4.md) · *markets*
@@ -48,9 +69,15 @@
 - [How Donald Trump earned more than $1bn in crypto ventures](0caeeae7-8bac-4b57-a13f-a457a61cf5fe.md) · *markets*
 - [There will be no more games like Minecraft without maths](ecb19335-a6ad-4cb5-936f-5ccb23805b34.md) · *technology*
 - [Eliminate ‘personal pricing’ and you risk harming consumers](e8a52d2a-9b48-45ac-8044-9143a014c3ef.md) · *ft*
+- [Tesla deliveries rise 25% as Europeans seek escape from high fuel prices](d4d19d9b-3576-4a28-b972-3007b6cb0bdc.md) · *ft*
+- [Morgan McSweeney: ‘I felt guilty about what I’d done to Keir’](3d0a7027-39fe-4fcb-afc5-532bbb6279c5.md) · *ft*
+- [Has the Iran war changed the world order? You asked, Gideon Rachman answered](c1fd3bf3-20a1-44f0-8a6c-861a1db469be.md) · *ft*
+- [Birds of War film review — a love story shaped by war and revolution](3b89bd6d-fa9f-4e2f-86d7-c67b2100f882.md) · *ft*
 - [Altman’s AI safety proposal: let us win, or everybody loses](5e92ffa4-c164-4fdd-8219-de08053d4076.md) · *lex*
 - [FCA criticises investment firms for unintelligible disclosure documents](18ead4af-5dfc-4a49-83e0-2e69ee28023b.md) · *markets*
+- [Vatican schism puts Maga Catholics under pressure](6b6caf0c-4c17-4612-a8cc-67c376b4bd70.md) · *ft*
 - [Spotify deletes streams of chart-topping song after suspicious Kalshi bets](2e10851c-9f47-410d-b46e-2a617118b05a.md) · *technology*
+- [Teenage rapists given stricter sentence after public outcry](4fee941a-7ad8-4440-85da-0de5239b2d75.md) · *ft*
 - [Apollo struggles to sell Hispanic grocer after US immigration raids hit sales](556a939d-b080-4fc4-a799-2807c465ea29.md) · *markets*
 - [The chip rally is tightening tech’s grip on Wall Street](3b44b33f-40da-43e4-98a7-10658e82a781.md) · *technology*
 - [Pubs to stay open until 5am for England’s World Cup match](de7b4c8d-d7a8-436c-a127-0be7e5a0251e.md) · *ft*
@@ -63,4 +90,5 @@
 - [Lockheed in lead to buy naval tech group Ultra Maritime in $3.5bn deal](5599eca5-5b23-4a10-a1fb-03db2d18bc69.md) · *markets*
 - [Blackstone’s QTS ends Virginia data centre project after protests](671fbc14-9cc5-4177-932b-b96ae32cb7d3.md) · *technology*
 - [FT Crossword: Number 18,416](9412d79a-c449-411f-9a85-cf4db4cbe8d2.md) · *ft*
+- [UK finds lost US Declaration of Independence copy after 250 years](4fd21282-82f3-443c-9270-c1efb401fe97.md) · *ft*
 - [‘Heat dome’ and storms over eastern US send power prices soaring](76de196b-175f-4f5b-b10c-cc17bb2948d1.md) · *ft*

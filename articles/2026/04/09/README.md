@@ -1,20 +1,24 @@
 # 2026-04-09
 
-145 articles · [April 2026](../README.md)
+166 articles · [April 2026](../README.md)
 
 - [Correction: Brené Brown](526980fe-8bdf-4ea7-8519-e4a6de2ca411.md) · *ft*
 - [Ceasefire announced with Iran still in control of Strait of Hormuz](8e3ef566-eeb0-442c-83e3-122f8354f1cc.md) · *ft*
+- [Letter: Forget Beijing and Moscow, the threat is closer to home](14b5c54f-ec69-44d4-9527-8e90960cd6c2.md) · *ft*
 - [Letter: Mullally’s pilgrim path is unlikely to be that of Becket](78bd8c5c-28f8-42b7-b39a-a0631ce58533.md) · *ft*
 - [Letter: A plea for politicians to be more like scientists](befe2495-3653-4018-99fe-9ba447be33cd.md) · *ft*
 - [Letter: Supermarkets see sale and leaseback as a useful financing tool](9d47553e-cf33-467e-8cde-cca365292930.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](023494c3-28bd-42af-966b-95f09dd14319.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](113190da-0654-4170-ad35-7e553ea25d6b.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](1589b225-1c65-4972-8164-a845f6269f65.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](1a6bbe3c-e10f-4f58-91ad-c4276ff95cac.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](1aa50bca-6c68-41af-817c-07930c59e39e.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](1ba3b195-3065-43dd-8763-fea045fdf04b.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](1bcdd36e-b42e-48cc-8034-c89e74224a76.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](26ca23a8-e511-476d-a940-6dfce81f4bee.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](27776402-a3ea-4fc6-8ac9-71a870330522.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](2a8703ab-c3e6-422f-8a4a-30287e24ffc9.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](39068f0b-20ce-4d30-ada6-f7f321bf26dc.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](3d569999-a960-4535-a69b-a3ff79275d12.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](3f657d60-d248-46a1-92d9-44c571603452.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](43315df9-a73d-4879-bf01-b2d00f44a125.md) · *ft*
@@ -22,21 +26,29 @@
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](4e8c8aa8-0c0b-4af3-9bf8-04a6f5a27bac.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5814adb0-500d-4df7-9eb2-1040af0a20c5.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5b8bf8ba-2eb1-4294-85e2-1efb25ea9841.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5e32b5e6-643a-446f-9d20-f6b4c66350d2.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5e6ff4b8-ce7f-4b97-8bd8-31f858dc54c2.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5fa84873-0c45-462d-9f8b-3adbc9f0a164.md) · *markets*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](60d83363-36d8-4ef6-bb66-87c06f85e2cb.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](6104067a-aea8-4f56-b5ce-58c6f2e02e4f.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](6292228d-b7a8-4015-99e9-b7f5e5a4f5cc.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](631bb3b6-cf19-4f60-aa23-73afed44f613.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](67710412-abfb-40fd-8d7d-ac047686bd50.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](6947555f-720c-4639-87d5-ef739d3ec121.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](6be7db83-197d-49e2-b546-a1b82f268022.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](701873f3-754a-4c63-8010-16b67c0f9936.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](7461e9bc-5209-4c5f-bc54-aa168459b0f5.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](7e3fa3f7-3a2d-4f79-a97e-4b75f3af9edc.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](82c0e034-bad8-4b60-9250-1a5855d80ec2.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](82ecdd4b-32f5-4e84-9ad3-5a3c763b820c.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](85a1fda6-c858-4435-bd86-a593b000db68.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](861f5511-b30e-4067-a92d-fc101f9ec932.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](869bce94-85e1-4865-91d4-69f8a92b05ac.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](8a212359-9255-4dde-81c9-002302526431.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](8ace9484-9c24-4089-815d-a97b7c8ae8a0.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](905462dd-f47a-48bf-9806-1008894237c8.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](9636b857-34db-45ec-a13d-d6a702bbf713.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](a07aed46-94aa-42d7-8c6f-12b9bea2cde8.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](a7b51880-c48e-457c-a892-0d825f94677c.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](a9f4ccbd-8711-4114-b7e9-a73bcb9000d7.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](abee199d-18cd-4359-9d83-2c6291373865.md) · *ft*
@@ -48,11 +60,15 @@
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](c336dbae-20a1-4893-8e49-7b6edf44dd28.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](c609669c-6093-4a28-be39-3d056894c332.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](c62ab304-b5af-4cc2-a743-f575a1f24a5f.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](cb23fcc3-864a-4461-b8c6-2c90ca49e4be.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](cbcad5bb-5750-4902-8de4-e0d31f5a6cc3.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](da708077-373b-4530-a905-2c9e05860c96.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](e3d12439-6de2-44b5-bd73-0befb2c984b6.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](e42596ea-f68a-431b-b933-883c6e1e3f10.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](ea5cec6f-f029-4975-b0ac-1a65a0abd68a.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](ecf37b6e-62a1-4c34-bad0-4b065ddb0d1d.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](ee874038-3258-4702-923a-802621cb19f3.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](f48b2294-3aa4-4bc2-a966-90439b47e1c7.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](f65d23f8-476b-4c6d-af0a-b9362f389483.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](fbda8cbf-400e-42b0-919f-458737de76b5.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](fd232cb9-dcf1-423e-85df-b79a3039bfe0.md) · *ft*
@@ -71,6 +87,8 @@
 - [‘A toxic environment for children’ — inside the beauty ‘cosmeticorexia’ battle](a88d8a39-502c-4049-af43-6a7bcc50c4bd.md) · *ft*
 - [Clair-obscur — visions of light amid the darkness at Paris’s Bourse de Commerce](7fd5e7c8-1b08-49a1-af2c-49647df0a410.md) · *ft*
 - [Have Hungarians had enough of Viktor Orbán?](9aa38707-f4dd-4902-95af-9c9f68c67142.md) · *ft*
+- [The case for trade, remade](5105dd3a-a970-4a78-98ef-762a44300be6.md) · *ft*
+- [Game developers have always dreamt of playable movies — now it might become reality](cd9071bb-f20e-46ef-8e29-cc70b2acc26a.md) · *ft*
 - [Is the BoJ ready to take Japan back to reality?](200d5b7b-bd73-414e-b6d5-e2e449d46f13.md) · *ft*
 - [Iran war has exposed the weakness of the dollar](ace89a7d-39f1-4901-ab32-fdb8ab2b86aa.md) · *markets*
 - [CLSA curtails flagship Tokyo forum because of its Chinese parent](b5424612-b152-4793-b169-a652c133f52a.md) · *ft*
@@ -86,6 +104,7 @@
 - [Tariffs are Trump’s perpetual leverage machine](5f805a4d-f186-4761-9266-4bed85580901.md) · *alphaville*
 - [Arm chief Haas in line to lead much of SoftBank’s international business](7c61190d-e0dd-4ccf-994c-a8af273f5e9c.md) · *technology*
 - [FTAV’s further reading](05ee3373-d054-42ab-8670-9cbbd6d3a4b6.md) · *alphaville*
+- [Europe nervously eyes fragile Iran ceasefire as energy crisis rumbles on](b4b8de1d-49a9-4b19-808f-5b26070422c1.md) · *ft*
 - [The ceasefire bounce](f3ca59b9-4c99-4a41-9e7d-5f1db0209e16.md) · *unhedged*
 - [Transcript: Is it possible to negotiate with Iran?](46237a9a-93fa-4b37-8baf-b815fc52d99b.md) · *ft*
 - [Apple’s foldable snags and OpenClaw coming to smart glasses](63f8c66f-d429-4ff2-adcf-b28f58f45661.md) · *technology*
@@ -100,6 +119,7 @@
 - [Simone Bodmer-Turner grew an all-white line of tableware](5477533e-1a15-42a2-adf5-012690ad5cf4.md) · *ft*
 - [BA to reduce flights to Middle East when services resume in July](cc405e1c-051b-4c72-bc35-d2fa86240ea8.md) · *ft*
 - [Argentina’s glacier law review opens door to mining push](e8fd65b3-bb81-4544-8b62-af8932fbbd37.md) · *ft*
+- [Britain is in the grip of the fed-up-niks](e6b882d8-ed5a-4e00-81ab-962f757cd7b7.md) · *ft*
 - [Father Mother Sister Brother — Cate Blanchett and Adam Driver star in droll multigenerational triptych](87f81bad-f69c-49a4-ae3f-66778bdfebd8.md) · *ft*
 - [The Palm House — Gwendoline Riley’s novel of toxic men and flawed mothers](55cb24c1-b5fa-42a3-9ff9-5151279ce595.md) · *ft*
 - [The climate showdown between Big Oil and US states](2f4bdc70-0ced-45b3-ad33-09185fb1569f.md) · *markets*
@@ -120,6 +140,7 @@
 - [The chips chokehold that could end the AI investment boom](f1af8c86-4e6c-4531-b229-32e25011ddb0.md) · *technology*
 - [Mutiny: The Rise and Revolt of the College-Educated Working Class — the overqualified fight back](2248835b-2fb1-4a9d-ae13-3f299500241b.md) · *ft*
 - [California Schemin’ — a stranger-than-fiction tale of Scottish hip hop hoaxers](56458116-4394-42f1-8216-a9bd50223245.md) · *ft*
+- [Malcolm in the Middle: Life’s Still Unfair — Bryan Cranston and Frankie Muniz return for comfortingly silly reboot](588e6e3a-861b-43c8-bbab-b38815e6750d.md) · *ft*
 - [Outcome — Keanu Reeves redeems tone-deaf comedy about the woes of stardom](5a98c775-10f5-403f-b60e-eb9d7f8a861c.md) · *ft*
 - [The Stranger — breathtaking Camus adaptation examines the cost of life](be768d27-1f3d-4e0a-948e-58e1d33f2329.md) · *ft*
 - [Chinese carmakers double share of UK market in March](ce9d33d6-dded-4927-806e-e10bf5691ae8.md) · *ft*

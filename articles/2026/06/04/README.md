@@ -1,12 +1,14 @@
 # 2026-06-04
 
-76 articles · [June 2026](../README.md)
+95 articles · [June 2026](../README.md)
 
 - [South West Water fined £1.85mn for water contamination](4733d11b-0597-45a3-9027-cd235629cd90.md) · *ft*
 - [Letter: City grids aren’t just for squares — look at Glasgow](49a40a96-7110-4ed2-852b-fd06ebaf63a1.md) · *ft*
+- [Letter: To beat China on trade, the EU must up its game](d6c14713-c39c-4c2a-ba5a-b9526d3cda55.md) · *ft*
 - [Letter: Poor retention is at the heart of the NHS staffing crisis](bf9184c9-19a4-4a33-886c-a5c08b134226.md) · *ft*
 - [Falling Chinese oil imports ‘shield’ global market from higher prices](ef6f00c5-4f2d-4fd3-a6cc-f65081bb1248.md) · *markets*
 - [Mideast war: The view from Tehran](0047c51e-1f58-45f3-8b4f-700d6487031c.md) · *ft*
+- [Why foreign investors love Boston](df4135b2-e82f-411d-a4eb-33c78ba24312.md) · *ft*
 - [The thorny question of work-life balance in European start-ups](d8be5090-8b2f-46ce-a108-675d70b7ba8b.md) · *technology*
 - [European engineering employers try to close big gender gap](d2f8b354-8079-4a32-a79b-8f78a098d30c.md) · *ft*
 - [Boston leads list of best US places for foreign businesses in FT-Nikkei ranking](3fb85af1-d581-4f43-b962-a1d79160cdec.md) · *ft*
@@ -15,11 +17,14 @@
 - [Americans explore possibility of move to Europe](e45f2d6a-c1b1-475f-890d-50d95257eb2f.md) · *ft*
 - [Challengers test defences of legal tech stalwarts](8514e586-96a9-4e74-b8c6-893a629ce5e4.md) · *technology*
 - [Can Paros avoid becoming the new Mykonos?](aa167354-82c5-479f-8863-1c28fe4c315a.md) · *ft*
+- [Boston tops FT-Nikkei ranking as global companies seek skilled workers](ced9c711-1180-42f4-88af-55585f207ead.md) · *ft*
 - [Defence companies climb FT ranking of top European employers](45bd3085-7d4a-4216-8b6a-12134fb77330.md) · *ft*
 - [Russia could use drone edge to threaten Baltics, warns Latvian general](a8a6d038-e130-4637-a49f-49e50bf119a6.md) · *technology*
+- [Donald Trump’s pledge to unleash a ‘golden age’ of US manufacturing sputters](573913be-f4e6-444e-9e55-65fe57f5286f.md) · *ft*
 - [Trump’s empire of debt](cd812bd4-a08e-4147-a845-3ad8a932d748.md) · *markets*
 - [The Typing Lady — short stories distil the essence of Ruth Ozeki’s fiction](91238e71-ad06-4f09-a21b-02cacc2f6a7d.md) · *ft*
 - [A radical change at Winchester College... female boarders](66b085f4-d3cc-438f-8406-2e3903b439c8.md) · *ft*
+- [Meet the women behind London’s new gallery scene](de629ec4-d787-4543-9f81-df0bf0112ba8.md) · *ft*
 - [Nigella Lawson: How to rescue sad summer produce](b713222b-e97d-4418-baac-59bb5002e32f.md) · *ft*
 - [World Cup sparks betting battle between bookmakers and prediction markets](19bc092b-e4ef-4b83-b21e-359b26c1e9ed.md) · *markets*
 - [City of London office rents close in on West End highs](5f0e17b0-7bd9-4d18-8663-82681dcf7034.md) · *ft*
@@ -27,6 +32,7 @@
 - [Javier Milei: Argentina invites AI to free itself](f93022fe-43f7-437d-abd8-06c457c0a43c.md) · *technology*
 - [France’s €110bn AI boom tests Emmanuel Macron’s tech ambitions](8be3cb2e-c65e-4bef-a085-744e99a9dbd1.md) · *technology*
 - [How investors need to adapt to a new era of ‘spikeflation’](95bd0d7e-2845-404a-a8d8-3457661c3e7a.md) · *markets*
+- [How we compiled the 2026 FT-Nikkei Investing in America rankings](f68d6b58-2dd3-4a9c-81e1-fcc31ef3ca2d.md) · *ft*
 - [Could YouTubers save Hollywood?](126f7b26-86a1-46da-9db2-9d54caecbf20.md) · *ft*
 - [Donald Trump and Benjamin Netanyahu replay 1982 Beirut stand-off](83f87128-5b38-4398-aea5-b2ba19a88ca3.md) · *ft*
 - [Anthropic’s relentless race to the top](e17665ea-c5ca-428a-839c-be5c1eacc35c.md) · *technology*
@@ -44,35 +50,48 @@
 - [Japan’s bonds](6d67410c-0445-4d3b-abb1-42489e2b9af6.md) · *unhedged*
 - [Nvidia’s CPU move and China’s EV makers go solid](f357cb1e-f387-4087-80ec-51f37afb1bfb.md) · *technology*
 - [Partners Group prepares to cap withdrawals at US fund for wealthy individuals](33a78e0c-39ea-4a72-b188-b19f753247e7.md) · *markets*
+- [Darren Jones told Mandelson he was ‘so sorry’ he was sacked as US envoy](593b8cfe-1509-4054-ab0f-01e547ccbe81.md) · *ft*
 - [Disparities between ethnic groups are not always cause for alarm](e3de7929-6baf-4432-8306-62d8b01c6566.md) · *ft*
 - [Americans lead AI data centre backlash, global poll finds](ed07dc6c-aabe-4e4d-a508-4d2b4f24a852.md) · *technology*
 - [Rémy Cointreau shares bounce on plan to revive cognac sales](998e8295-74bb-4f60-a7f1-7b6f9d69e9ae.md) · *ft*
+- [Have you got a case of ‘dessert stomach’?](2f55cf9e-6897-4a63-a2f2-f20079c118ea.md) · *ft*
 - [A Labour battle for ideas would be a public service](62e11773-8bf2-4f6d-bec8-ee5a603dad97.md) · *ft*
 - [Governments are scared of tackling the immigration dilemma](c57b1cd1-923e-4fec-8884-9a93ffb67871.md) · *ft*
 - [Trafigura warns oil at ‘inflection point’ as Iran war stokes bumper half-year profits](6e357d8a-d370-4501-beef-fa2445f3a557.md) · *markets*
 - [The rise and rise of the IMF’s mysterious ‘other’ reserve currencies](2493d93d-b5a4-4d20-adaa-ee1d6bebef86.md) · *alphaville*
+- [Reform UK given another £3mn by crypto billionaire Christopher Harborne](091c6713-5f3f-4c5c-8616-8a3ea38cf3cc.md) · *ft*
+- [Lex Greensill banned from UK directorships for 9 years](dc01cb00-f774-49e3-ac37-b9c79e2e0adb.md) · *ft*
 - [Lithium start-up EnergyX plans ‘Battery Mecca’ in Texas](f8bcc95f-f6b1-4235-a294-ad458c9265c2.md) · *markets*
+- [Time to put Egyptian architect Hassan Fathy back on a pedestal](347bf1bb-d7dc-4a85-9ab8-43eb400444a3.md) · *ft*
 - [How AI has de-skilled translation](75bc43ed-6a57-4f77-929c-83238f5cfe60.md) · *technology*
+- [What if Andy Burnham loses?](680cbe3f-c067-411f-b7dd-cf461e9e664d.md) · *ft*
 - [Blackstone caps withdrawals from flagship private credit fund](4eca0255-27e7-47cc-8ebf-c9cc00c62e29.md) · *markets*
+- [The forgotten crash of 1873 and its lessons for today’s AI frenzy](8272e526-cdb2-48fb-8124-cd9fe70ce235.md) · *ft*
 - [Israel and Lebanon agree to implement a US-brokered ceasefire](5a0033b0-ae2f-409b-9a6e-d17eff04e67c.md) · *martin-wolf*
 - [The Gulf states and Ukraine need each other](4f6572ed-aa76-4370-bc0a-f686b8b323f7.md) · *technology*
 - [Europe is finally flexing its innovation muscles](326aa9fd-dcb3-4e3b-a775-61b28e7e12f6.md) · *technology*
 - [US plans cuts to Nato’s rapid response force](a2174b1c-1231-41b6-a064-e7ba89ce388c.md) · *ft*
 - [Betfair targeted gambling addict, court hears in landmark case](1c2379dd-2a2a-40a7-8832-fd646895b420.md) · *ft*
 - [Goldman Sachs expects SpaceX’s AI revenue to increase 100-fold by 2030](516cd0e5-a402-4b6c-8035-d688dc5f0cf4.md) · *technology*
+- [The case for raising UK interest rates is growing](821b704c-57f9-4431-a364-37c7eef47e9f.md) · *ft*
 - [The coming equity surge will test the US bull run](e8485830-d993-4257-affb-94e0467fa6d5.md) · *markets*
 - [KPMG’s global bosses refused to probe Australia whistleblower claims](b47d3af8-4750-49a3-88a9-9df9bfbe3a89.md) · *ft*
 - [SpaceX IPO shows Musk’s genius is in mythmaking](625ae455-3b7b-454e-82f3-b22414459cc0.md) · *markets*
 - [UK taxpayers suffer from ‘permafrost’ of allowances frozen for decades](9f013891-5831-4044-b692-4a979f73c666.md) · *ft*
 - [Masters of the Universe film review — He-Man detoxed for the age of the manosphere](aa859dab-1958-4de6-9368-4ade071b4550.md) · *ft*
+- [Acting film review — Sophie Fiennes’ crystalline study of the profession makes your head spin](5059be96-2e3b-46f0-96a2-299957da7285.md) · *ft*
 - [Tonight the Music Seems So Loud by Sathnam Sanghera — To George Michael, with love](04ef77a4-7c83-4654-a685-1a029d90bf50.md) · *ft*
 - [Erupcja film review — Charli XCX adds charisma to story of friendship rekindled in Warsaw](f4d448e3-8160-4e19-9d1f-d0bb3cb74014.md) · *ft*
 - [FT quiz: the week in news](78748728-6a2e-4846-a7d6-d4b5c552d6c2.md) · *ft*
+- [Private schools in England lose 20,000 pupils in first full year of VAT on fees](688914f0-c0c7-4765-8d67-e151314cae83.md) · *ft*
+- [Marjane Satrapi, French-Iranian cartoonist, 1969-2026](d1e87746-350d-4514-9133-97241f6a7cdd.md) · *ft*
 - [Tech groups find a new way to monetise AI hype: selling volatility](d6c1b19e-f28d-404c-b9c3-62f43848b9c1.md) · *markets*
 - [HSBC placed under formal investigation over Lebanese central bank scandal](2f4c6b4f-c8eb-4be1-b041-22ac2a7b282d.md) · *ft*
+- [Mandelson investigation may take more than a year, says top UK prosecutor](3fb1f2ba-529a-4fd6-923f-237b63e2df89.md) · *ft*
 - [Ultra-processed food harms tied to content not manufacture, review says](9915a36a-d140-488c-b15b-cbeafcc015e5.md) · *ft*
 - [Bitcoin tumbles after Strategy sale unnerves crypto traders](06bb85c7-ab3c-4cc2-bdcf-679976b6e901.md) · *markets*
 - [US National Security Agency using Anthropic’s Mythos for cyber attacks](d02d91b3-2636-454e-9442-dc7e69f51815.md) · *technology*
+- [Trump family’s planned luxury resort sparks protests in Albania](99dbf922-ddf7-4016-942f-ebdc026b5813.md) · *ft*
 - [Big energy getting bigger](ab04db62-3a9a-467c-8dd2-fda069906cb2.md) · *markets*
 - [Burnham confirms he will seek to replace Starmer as UK prime minister](40881578-9d19-4edc-a6f5-544190ccaf59.md) · *ft*
 - [FirstFT: SpaceX lines up retail investors for record IPO allocation](5869a321-e721-404f-a534-3d28066036a3.md) · *gillian-tett*

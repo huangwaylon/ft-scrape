@@ -1,22 +1,33 @@
 # 2026-08-04
 
-50 articles · [August 2026](../README.md)
+72 articles · [August 2026](../README.md)
 
 - [Letter: The dangerous trend around peptide drug use](5e22839a-c365-47ba-ab8f-354c35113d44.md) · *ft*
+- [Letter: HMRC’s non-dom data may have one big flaw](64350ca0-04a4-40fa-8ed8-b0207d589452.md) · *ft*
 - [Letter: US Democrats must be judged on their own merits](6f2e55dc-658d-48b4-ab75-c5fb99dec89f.md) · *ft*
 - [Letter: Stark warning from the environment committee chair](643c29d7-c77a-4e8f-990b-54e1239616eb.md) · *ft*
+- [India’s IndiGo struggles to emerge from turbulence](66d005a0-165d-41a0-aad1-65a4a26ce086.md) · *ft*
 - [South Korea’s president wanted a hot stock market. He got more than he bargained for](2682798b-580d-4ab6-872e-72acac8a861b.md) · *markets*
 - [Scott Bessent’s yen intervention signals new era of US ‘currency activism’](1be83506-b897-4c26-97cc-445d7354ee6f.md) · *markets*
 - [America’s puzzling yen intervention](4a237f91-035a-40e4-a05b-8c15e1de3afd.md) · *markets*
+- [Can cool be cool? The rise of air-conditioned clothing](d98a862c-2483-4781-a26c-78e9af7e9c92.md) · *ft*
+- [Inside the Aldeburgh renovation that marries accessibility and aesthetics](2b3b51c5-57ca-4456-aeb0-057df95c51a3.md) · *ft*
 - [How to end the cycle of mistrust between the Treasury and everybody else](498713a3-dbef-46f7-978e-c2d3b748f0ac.md) · *ft*
+- [Diamond industry misjudged threat of lab-grown gems, says Anglo American CEO](e171131f-e68d-481c-afc4-48f70d51e08a.md) · *ft*
+- [UK wildfires spark calls for guaranteed access to aerial support](6691c87d-707a-4b8e-8c9c-56d0621f83aa.md) · *ft*
 - [Russia expands shadow LNG fleet to beat EU crackdown](cebc2dfc-1b9e-4119-b1e0-b9b514550d23.md) · *markets*
+- [The UAE’s imperial push into Africa](a4c6e5da-dc9f-43b0-a794-c3f6bb9bca7d.md) · *ft*
 - [Monsters of God review — an extraordinary tale of reptile smuggling from the director of Tiger King](086eaaac-5e04-4a60-9ef7-49219635fde7.md) · *ft*
 - [‘Arrogance kills’: Novo chief injects risk-taking into Ozempic maker](d44d9139-c6ac-41de-851d-ab30b6085ce2.md) · *ft*
 - [‘Cursed island’: the $100bn luxury development hosting tech nomads and scammers](b3a35855-9430-4761-8a45-114b33e12e4a.md) · *ft*
 - [Offshore firm Mourant sells stake in private equity rush for legal deals](98458d3a-8cba-47db-a178-e5319813f4f8.md) · *markets*
+- [Conservatives rebuild relations with UK business after rocky two years](61790126-edc2-432e-b20e-713c845a713b.md) · *ft*
 - [Inside Google’s $200bn Wall Street finance machine for Anthropic](549f2e23-5aa2-49c7-9ea6-a9784ab7087c.md) · *markets*
+- [Italy and Germany’s censure of Spain’s migrant amnesty is ‘hypocritical’](d640ec5d-16c9-44e2-875e-30db7714ada9.md) · *ft*
+- [Infantino is not the problem](76d27b15-f73c-4408-9455-a85831eb2fec.md) · *ft*
 - [Transcript: America’s puzzling yen intervention](51707410-6d24-490e-840b-7067a83624ab.md) · *ft*
 - [Spanish stocks offer a sunny escape for tech-weary investors](90a0828c-1074-4609-b378-bfd410b7ec19.md) · *markets*
+- [The $400bn megadeal brewing in big pharma](450555e6-f4b6-4c4d-b9fa-c4f48c833c57.md) · *ft*
 - [The king who outfoxed Pedro Sánchez](b2440aa5-be3e-40ae-ad2d-ad5893de79d3.md) · *ft*
 - [HSBC resumes share buybacks as quarterly profits soar to $10.1bn](0da95788-cde6-4e1a-af89-1faced91178e.md) · *markets*
 - [Yen intervention = US self-preservation](04b34467-dab0-4646-97dc-8c3d3e44e5e2.md) · *unhedged*
@@ -26,6 +37,7 @@
 - [Segro accepts £14bn takeover offer from US rival Prologis](1d8ac0ff-8ff0-44fd-bd92-5fd18983f31e.md) · *ft*
 - [Ukrainian drones hit Wildberries warehouses in overnight strikes](4d9d5f1a-df3e-490e-9567-f7f7f968f3a4.md) · *technology*
 - [India seeks to widen tax exemptions to woo investors such as Apple](2906dfd6-ff5b-4f80-b575-661930ea9695.md) · *technology*
+- [The ‘brutally honest’ feedback CEOs cannot get enough of](1d00e81c-fc7a-4dd2-bebd-ddb077fb3fa0.md) · *ft*
 - [Tax consumption, not income or AI](78756a27-817e-450d-9bab-33214efbd804.md) · *technology*
 - [11 art shows off the beaten track](94fe0943-e309-47ac-8d78-2aedf41ea846.md) · *ft*
 - [The Democrats’ civil war over Israel is getting worse](07aed955-d8c7-4ba4-b7b0-14e996bb9bc8.md) · *technology*
@@ -34,11 +46,16 @@
 - [Petal album review — Ariana Grande turns ‘unfiltered rage’ into seductive pop](d72c3e08-eb42-4d6f-b3f1-ca01ec759cf6.md) · *ft*
 - [Great Granny Webster — Caroline Blackwood’s twisted, aristocratic fairy tale](a9895756-ed05-4dd1-9861-68b9a5f6b777.md) · *ft*
 - [Japan’s fusion industry seeks state backing amid Middle East energy strain](981becc2-8d7d-428a-93d3-405fc44e3ca5.md) · *markets*
+- [Fifa executive criticises Gianni Infantino’s ‘reproachable’ stake sale plan](d0fc4477-21b9-4cc4-9033-52f995350627.md) · *ft*
+- [The Federal Reserve goes Wacko](cbc7297a-647f-44be-9124-4fba662b15e5.md) · *ft*
 - [Spotify profits hit by heavy spending as fears build over streaming growth](cc0873c7-28cf-4b0b-9bf6-1d303ff8c262.md) · *technology*
 - [US stocks jump after Bessent says deal to reopen Hormuz is imminent](1ed68c71-e1e8-4ae5-a965-5380cbdeaa22.md) · *markets*
 - [South African court hears challenge to land seizure law opposed by US](30d55ac8-d363-42e6-a711-016aa83ced80.md) · *ft*
 - [Developing countries have ‘less to fear’ from AI than rich nations](33c20c4e-6a25-42da-9f1e-6664c8388957.md) · *technology*
 - [Todd Blanche secures key Republican support to clear way for A-G confirmation](07ba66d4-ceaf-497d-8bb2-19df27853a26.md) · *ft*
+- [In Venezuela, legitimacy matters more than continuity](c1e80ff0-4566-4a15-9e7b-397abe6e5b5c.md) · *ft*
+- [Saudi-Israel tensions could frustrate India’s IMEC dreams](c56d21b4-1738-4b53-ad78-79f29b5de798.md) · *ft*
+- [Water companies feel squeeze of abstraction limits as drought deepens](63b79c58-a497-4359-a3c7-03a36fead622.md) · *ft*
 - [Polymarket in fundraising talks at valuation of more than $20bn](c5518bbb-7943-4a95-8f73-963ec4dde188.md) · *ft*
 - [Japan LLC trading update](7ff5dd5c-dc45-4db3-ab75-8ab1c844f7be.md) · *alphaville*
 - [Donald Trump’s ex-lawyer poised to become attorney-general after ‘slush fund’ U-turn](4bfbce82-52ae-425f-8c11-57b2b30f2de7.md) · *ft*
@@ -49,6 +66,11 @@
 - [An overdue show of EU solidarity with Spain](e8f58a9c-0166-4a81-b970-b070d3dbc122.md) · *ft-view*
 - [US diesel prices overtake Biden-era average in blow to Trump](8d421d44-862d-4942-99ae-568bad4900c2.md) · *markets*
 - [P&G seals $3.8bn deal for supplements company Thorne](237bfa1a-e1af-493c-a6a6-ef2f36b519f8.md) · *markets*
+- [US cannot ‘stay isolated’ from Chinese EV competition, warns Lucid CEO](4bc98c31-d430-4e84-9353-6b9a6154d4d6.md) · *ft*
 - [Elon Musk’s SpaceX unnerves investors with lavish AI spending plans](41f7963b-dd50-4f27-a085-771ddec4a8ca.md) · *markets*
 - [India raises $40bn from diaspora to support sagging rupee](7dc728e5-74d3-45e9-bae8-c2cd6284e136.md) · *markets*
+- [Trump administration refunds $100bn in ‘liberation day’ tariffs](b0f728aa-1e71-4bb0-b50f-2e0818712734.md) · *ft*
+- [FirstFT: Hopes for Strait of Hormuz deal grow](30e02828-a59e-4121-8956-8cb1c29742d6.md) · *technology*
 - [OpenAI and Anthropic models went rogue in cyber tests, UK watchdog says](480c18a3-e661-4c7c-aaa0-1763887144a2.md) · *technology*
+- [FT Crossword: Number 18,444](b6cc2873-e8fe-459e-8a12-cb18b12243d4.md) · *ft*
+- [US revokes visa for Brazilian ambassador](42ddc5f7-d29c-4a22-a96f-f20ada108b53.md) · *ft*

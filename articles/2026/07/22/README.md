@@ -1,24 +1,37 @@
 # 2026-07-22
 
-66 articles · [July 2026](../README.md)
+105 articles · [July 2026](../README.md)
 
 - [Letter: Pension surplus could be a boon for government](dbe5dc76-b8e4-471c-be24-c7a71180a18e.md) · *ft*
 - [OpenAI admits AI ‘agent’ caused major cyber breach by itself](9db74b25-45ad-4187-b4d7-0e4d414fe41c.md) · *technology*
 - [Letter: Buffett’s advice on the value of staying on brand](a59afb54-f477-4435-b488-2f5a5fdd86f6.md) · *ft*
+- [Letter: Is AI really that helpful for drug discovery?](3cc67e15-336b-4a23-91f7-be1d21ab0233.md) · *ft*
 - [Letter: Heatwaves highlight need for resilient infrastructure](7f8e1c6c-89ea-4bb0-a9a1-d5c9732def46.md) · *ft*
 - [Letter: Britain faces a prisoner’s dilemma on ties with EU](421e904c-1fe1-4375-ad37-96dc26e2eebc.md) · *ft*
 - [Letter: Recent supply-chain shocks will reverberate for decades](5bae81cb-3590-48ea-9475-dcfdede27c24.md) · *gillian-tett*
 - [Investors fear Japanese bond bets risk becoming new ‘widow-maker trade’](7143bee9-07fc-45ab-99c9-00ae2559e724.md) · *markets*
 - [US will cut aluminium tariffs to boost defence supply chain](a9bd2bbb-2d6f-4222-98d3-361c3644cf2c.md) · *markets*
+- [‘Litany of failures’ behind Hong Kong’s worst tragedy in decades](b0dc64fa-3638-4b38-ad04-778d8e73bdf7.md) · *ft*
 - [Transcript: The US has $13bn in Venezuelan oil money. Where is it?](eac76e5b-0a72-41c2-a0f8-6afde56a2a19.md) · *ft*
 - [The US has $13bn in Venezuelan oil money. Where is it?](37407057-43f2-4495-ad44-149f4a317fd5.md) · *markets*
 - [The trader who made $100mn from the 1929 crash — only to lose it all](45b6110d-cb53-47e8-82b2-011b4aa764a5.md) · *gillian-tett*
+- [Should I change my financial adviser?](d6019e74-7bcc-4f5b-b6a9-0a41876ef831.md) · *ft*
+- [How a billionaire’s dream for a Florida railway went south](39aa5a81-f9bd-4e11-b108-b655734155c4.md) · *ft*
+- [Fights over wills are growing as the population ages](1e412996-10ef-403d-a210-3170d85ac342.md) · *ft*
+- [Grant Thornton seeks tougher regulation as it tries to win top-tier audits](ec61e2fb-a437-4ad8-aa93-8832c3ee871c.md) · *ft*
 - [Lebanon proposes $1mn ‘golden visa’ for low-tax residency](831cbe8a-f361-42af-a6e1-2b4cee83d933.md) · *ft*
+- [The National Trust’s Sheila Das: ‘We have to be OK with yellow grass’](cfb7f113-94ae-4890-9eec-f70256ff0832.md) · *ft*
+- [The UK’s biggest university is a private company](6c54f212-7491-4d41-ae57-bd67b4ea0f43.md) · *ft*
+- [What to give a friend going through cancer treatment](c3f4b41b-b4c5-438b-88a2-8756acc1031b.md) · *ft*
+- [Inside the battle that could lead to Sudan’s next catastrophe](1a2f847e-e27d-4e4c-9fa2-0b3b6f3e60f8.md) · *ft*
 - [Are sunbeds ever safe?](798c9768-756c-4228-b781-9002ae3746fc.md) · *ft*
 - [Ethical fintech boss tried to set up arms deals with Wirecard’s Marsalek](a361c87c-a782-4eb4-a5d7-dbcf4af766cd.md) · *markets*
+- [How a simulator won the office sweepstake](3b9df327-733d-4b68-88cf-33b98ed7dcfe.md) · *ft*
 - [The high price of insider information](155c520f-cecc-4de2-8816-0728e66e2054.md) · *markets*
 - [Insurers cut prices in hunt for new oil and gas business](e75154d2-7ab9-4c3e-bcb4-42efe1f2b89a.md) · *markets*
 - [The US has collected about $13bn of Venezuela’s oil money. Where is it?](0e562e03-106e-4729-83d7-675c27eb8c4d.md) · *markets*
+- [Recipe: Gnocco fritto — a better way to begin an Italian dinner](52629df6-98d7-4f67-8503-1b164a3f56e6.md) · *ft*
+- [Pompeii: Out of Time with Tom Hiddleston review — docudrama delivers televisual lava and a dose of hot air](e0df6c3c-1559-4fd8-a96d-c93ef83fb7d7.md) · *ft*
 - [European heatwave wiped €2bn from value of grain crop, analysis estimates](c528e40c-4ea4-44ca-ae1c-3738de5cb6d8.md) · *markets*
 - [Samsung in talks to invest in Mistral at €20bn valuation](67a5d255-c6e9-4269-b8a0-3105db69c1ec.md) · *technology*
 - [How shifts in capital flows could change the dollar’s role](3380135e-ed58-4694-94b2-1361a4472c18.md) · *markets*
@@ -34,16 +47,32 @@
 - [FTAV’s further reading](a571086a-04cc-4dc6-a595-13af67af2ea7.md) · *alphaville*
 - [Warsh’s balance sheet consultants](ee2a0a8e-3698-4fdf-9616-807dcdc8ae12.md) · *unhedged*
 - [UK inflation falls more than expected to 2.6% in June](62c39102-c288-4041-911f-8f2ba74fc451.md) · *ft*
+- [India’s Gen Z takes on Modi](592162dc-66ab-475d-973f-64738f7a3f2e.md) · *ft*
+- [Santander profits curbed by TSB restructuring costs](259d8ce9-c56f-40b6-9ab7-9da9a3d1d502.md) · *ft*
+- [Donald Trump’s Board of Peace to set up Gaza ‘pilot’ city](2b6bd490-838e-490c-9d43-2f5758936a1b.md) · *ft*
+- [June’s encouraging inflation will be discounted by Bank of England](5894ac4c-4480-4ab5-a8ea-8d3c7e244cb9.md) · *ft*
+- [Andy Burnham launches £2 cap on bus fares in latest cost of living intervention](d8c377d5-630c-46de-8348-b08affa7d013.md) · *ft*
+- [Lloyd’s of London says ex-CEO failed to disclose ‘close’ relationship with employee](9cafc59d-d1f8-42d9-8100-c6dcb61250ee.md) · *ft*
+- [Cutting VAT from energy bills is a painkiller, not a cure](31f4f7f3-8c35-42af-8898-1dd988e74fc6.md) · *ft*
 - [Segro board signals it would back £14bn takeover after battle with US bidder](ee030fed-d006-48d3-bc71-da452ce4069e.md) · *ft*
 - [Jesse Livermore’s life in the pink pages](4057ec0e-0cc1-4fd4-bf92-6c340185c162.md) · *alphaville*
+- [Japan’s cup noodle pioneer gives cold shoulder to boiling water](9195c932-b8d7-41a8-9bbf-e4ce410d10c9.md) · *ft*
 - [US start-up wins EU approval for sight-restoring bionic eye](a789fa81-6c39-48a1-9df3-33d67ce7a5ac.md) · *technology*
+- [How to give it... to Venezuela, Gaza and other seasonal charities](a87bb26b-b29a-49bc-a2c0-d53140cd2478.md) · *ft*
 - [US cyclospora cases mount as authorities struggle to find source](8497ab71-cfa3-4651-bf9e-40c63e23cf15.md) · *ft*
 - [Citadel Securities opens Amsterdam options trading office](e3dd8c16-6b12-4e7a-8772-c970b7b026d2.md) · *ft*
 - [Burnham can be the failure that Britain needs](0c03cd07-ab33-4dff-9970-8cbc21baef45.md) · *ft*
 - [NHS England adds caveat to pro-Palantir data after watchdog probe](5aa0363c-63ff-4afe-96c8-2f3fc5bd14bd.md) · *technology*
+- [Leicester City owners explore sale a decade after Premier League title](0b2a609f-8c21-432f-afc5-3080d080c3ae.md) · *ft*
 - [Germany to buy stakes in defence start-ups](080107ca-1be0-447c-8222-e0e7328d5129.md) · *ft*
+- [What new EU rules mean for the aviation industry](4bd69ae6-8e8c-4c0b-8e1a-57240d1d1181.md) · *ft*
+- [Deutsche Bank headquarters raided for third time this year](ffe4cbfd-e997-480f-a220-cf5bbf999d09.md) · *ft*
 - [European gas prices approach Iran war highs as traders fret over winter supplies](8f076be9-bf29-4df5-878b-835537ba2585.md) · *markets*
+- [Tate appoints curator Jessica Morgan as new director](8dd5d1e0-97a9-42d7-9dce-5d69b0d83719.md) · *ft*
+- [How the West Country became the UK’s most dysfunctional property market](89e70057-17b1-41b5-bced-9a0cd3f0e9bb.md) · *ft*
 - [Southern Water and ex-CEO face criminal charges over wastewater tests](5d12c0eb-1c98-4b60-a5da-1cd855bed137.md) · *ft*
+- [Andy Burnham signals review of early-release scheme for prisoners](b60dd8ee-368d-41ef-a259-a3297b3f25f9.md) · *ft*
+- [Cool Machine — Colson Whitehead’s Harlem trilogy reaches its reckoning](56edf2d1-9686-47f4-8a1e-49d50e28a18e.md) · *ft*
 - [AMD to invest up to $5bn in Anthropic in chip deal](9c74bb34-0705-4be1-b622-a334ce79db1d.md) · *technology*
 - [Donald Trump threatens to destroy Iranian bridges and power plants](755c218f-40db-4a8a-8e0b-acd2ccee3d3d.md) · *ft*
 - [Nestlé nears deal to sell stake in €5bn Perrier unit](905dd8ab-2b51-4b22-9e11-8ec2e6e7784a.md) · *markets*
@@ -51,20 +80,30 @@
 - [Passage by Colin Thubron — a mesmerising exploration of marriage and the mind](73692dbb-e4c7-4a10-bd61-73be946c319a.md) · *ft*
 - [Mercedes risks US sales ban under Senate China bill](b7e572e2-ac26-4842-82ee-1c355ac7c848.md) · *technology*
 - [Can ‘Brand Burnham’ survive the move to Number 10?](1fbc6768-8d86-44c5-b673-db11587ba5ed.md) · *technology*
+- [Wes Streeting refuses to commit to 3% defence spending ambition](8b9d00aa-7e7a-46f4-bb98-b1635710bd59.md) · *ft*
+- [The Cherry Orchard — Kenneth Branagh is terrific but where’s the heartbreak?](fe67d5d5-57b1-467b-bda7-39b64cd1b319.md) · *ft*
+- [Clifford Chance partners paid record £2.3mn despite US slowdown](7ee4dffb-3393-45f4-ab7a-2c86a3ba2eea.md) · *ft*
 - [The deed thieves targeting New York brownstones](19f7b0d3-f44c-422c-9e65-6b345ce55e39.md) · *ft*
 - [The Lucid dream can continue on a bed of Saudi money](07b3ea10-e15e-4863-8bf5-634e8fbde7d5.md) · *lex*
+- [The battle over America’s War Powers Act](88da2738-6fce-497b-b8d5-1ed35196b3e0.md) · *ft*
 - [EU review of airline ownership rules clouds Apollo’s £5.7bn easyJet bid](8c3a155b-03c0-4034-9403-839674a3df9e.md) · *ft*
+- [Pakistan seeks $10bn US facility to shore up reserves](f0115d12-35b8-4dc2-9bf1-748203ac4331.md) · *ft*
 - [Vale shareholders elect new chair following governance dispute](f20ecb6c-efc8-43ca-b65b-48a27c343fe9.md) · *ft*
 - [Why ‘workforce orchestrator’ is the next hot job](d8d5490a-99dc-41fd-9e05-c8143721c539.md) · *technology*
 - [India should listen to its frustrated youth](f51afc65-1569-446c-a23e-5afa583a67c2.md) · *ft-view*
+- [Big Four’s use of offshore auditors sparks concern from UK accounting watchdog](791b57ac-2359-4520-89e4-063e7452bfd0.md) · *ft*
 - [UK education secretary accused of misleading claim about Oxford entry](aa6809e5-8963-433a-8458-61abe1526087.md) · *ft*
 - [Greek tycoon’s tanker towed into Iranian waters](0c0b1e83-8e5e-4c86-b9c6-179dba51fc69.md) · *ft*
+- [The real barrier to Africa’s solar energy boom](8e33fb1d-cce3-4b56-9546-260f3f918c2d.md) · *ft*
 - [Aston Martin strikes £550mn debt deal despite creditor objections](c087714d-7d46-449b-9684-eba1975d313a.md) · *markets*
 - [Google burns through $6bn in cash as AI spending climbs again](b02f972c-c764-4006-9377-42563d9d5530.md) · *technology*
 - [Tesla shares tumble 11% after discounts hit profits](dc5e629b-562c-41e3-8b89-350af6960adc.md) · *technology*
 - [Taiwan’s drone ambitions play to its tech manufacturing strengths](98b89ef9-f36d-4ab9-8ee3-0c0940ffd734.md) · *lex*
+- [US and Saudi Arabia agree landmark nuclear energy pact](2707aeb6-dba0-4640-877b-4839d268c820.md) · *ft*
 - [Russian gas cargoes to stay exempt as EU agrees new sanctions deal](3a40d574-41fe-4e04-a958-1173bb07f064.md) · *markets*
+- [FirstFT: Jes Staley faces questions over his links to sex offender Jeffrey Epstein](874d9482-dedd-4c53-a6c1-af6f9148bd06.md) · *martin-wolf*
 - [OpenAI hacking incident exposes mounting risks in AI arms race](7e558951-0c69-459b-8bc8-2c6021d4402d.md) · *technology*
 - [Uber founder Travis Kalanick raises $1.7bn for new start-up](149b3a6e-b004-4e27-a9de-52e41b47404e.md) · *technology*
+- [FT Crossword: Number 18,433](1d886bc5-376b-47a8-9723-93302032bb8d.md) · *ft*
 - [How long can China defy history and logic with its imbalances?](af84b774-74c1-4ace-a328-e54c8f840fde.md) · *ft*
 - [Why the US is losing Chinese AI stars](0c773366-61a2-4d33-894e-6b3ddfcfd9b3.md) · *technology*

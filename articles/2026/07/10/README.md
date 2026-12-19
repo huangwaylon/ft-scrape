@@ -1,13 +1,23 @@
 # 2026-07-10
 
-77 articles · [July 2026](../README.md)
+107 articles · [July 2026](../README.md)
 
+- [Main parties refuse to contest Clacton by-election](ee346671-f7ca-4b6b-b3b0-ef0e920d6292.md) · *ft*
 - [Correction: Declaration of Independence](d31448fa-bc2f-4c2f-8fe9-b32670a49ad6.md) · *ft*
 - [Letter: Let’s make sure data centres are sitting pretty](a2344f38-3bb9-4a23-b826-2df07df6e4b7.md) · *ft*
+- [Letter: How to make the triple lock sustainable](c4fb2baf-3867-4050-8755-ba03c9668af4.md) · *ft*
+- [Letter: Ireland should recuse itself from key EU negotiations](8a1d69a7-f42d-4de5-96bf-3c3492260a2f.md) · *ft*
+- [Letter: Defence spending needs smarter funding models](271d62a7-9909-4bf3-ae27-dfda17981b29.md) · *ft*
+- [Letter: The hidden costs of net zero will keep electricity prices high](bb6eadc4-f4c9-4d77-bd57-aaa24564068b.md) · *ft*
 - [Meta runs afoul of the Indian government](5ce70e5e-6146-444e-a772-55a55ccb89d2.md) · *technology*
 - [Tencent leads deal to unwind Meta’s $2bn Manus acquisition](0d04378d-d71b-4225-b31a-70504e358480.md) · *technology*
+- [World Cup stirs up colonial past](1bb9a3a6-a71c-4beb-9833-c8fc88a401bd.md) · *ft*
+- [The economics of weight loss, with Rebecca Diamond and Claer Barrett](ed3ca26f-123d-426d-a629-055f46b50b79.md) · *ft*
 - [Ships on Taiwan maritime blacklist also have North Korea smuggling ties](7b570ffb-55b1-4532-8127-05f25269f566.md) · *ft*
 - [The Man Who Walked Out of the Sun — the life and legend of cricketing ‘lion’ Garry Sobers](ef26200f-c6c1-4902-91d3-9c069c43832a.md) · *ft*
+- [The luxury square that shows London’s mansions are not selling](1daad2c2-fd9e-4fc8-af16-22a1c5775fd1.md) · *ft*
+- [Tarot! Renaissance Symbols, Modern Visions — spellbinding visions of the fortune-teller’s art](acabc1cb-f2cd-4168-9d28-439033989170.md) · *ft*
+- [How to protect gardens and pots from heat shocks](81b1b6c7-6de2-4589-8a1f-60130493a14f.md) · *ft*
 - [Reformation listing presents ‘acid test’ for fashion brands](d4c7f7f6-fbcb-4444-a617-e41d9b9fadc1.md) · *markets*
 - [The man Trump wants to run the DoJ](8f24f3a4-2c7c-4288-8e11-711500be427b.md) · *ft*
 - [How the French fell for wellness](47889715-036f-4367-ac66-362121045693.md) · *ft*
@@ -23,8 +33,10 @@
 - [HSBC seeks buyers for risky Hong Kong property loans](1faf3134-933f-4526-a790-b15dbc3210eb.md) · *ft*
 - [Pro-Palantir data has litany of errors, English hospitals admit](977aeda7-c055-44b7-8fb7-df1570849035.md) · *technology*
 - [Founder of energy group DCC blasts board for backing takeover ‘on the cheap’](7e97139f-4b7a-4a72-bc33-1311e4cb20ad.md) · *markets*
+- [UK pharmacies report high demand as weight-loss pills go on sale](5bb61b31-e168-41a4-b7f1-278122d001ee.md) · *ft*
 - [How AI changes the rules of engagement for sports viewers](2fffaa09-7748-437f-9d58-f5e0e563e858.md) · *lex*
 - [The secret of Spain’s impenetrable World Cup defence](891dd84d-b02e-4718-826f-77a38c223753.md) · *ft*
+- [Transcript: World Cup stirs up colonial past](687335f7-23c5-4e7f-9133-2692d5f1e877.md) · *ft*
 - [Wall Street’s giant memory windfall](eca588b0-2729-4c8e-8319-ee1d9eee4d95.md) · *markets*
 - [Transcript: The economics of weight loss, with Rebecca Diamond and Claer Barrett](3ecc8859-7b3f-42fd-9ab0-d9806c687715.md) · *ft*
 - [Can an AI ‘superforecaster’ beat the market?](1c991bec-ede2-42ba-b6f5-334fd474f94a.md) · *technology*
@@ -40,31 +52,48 @@
 - [IEA warns of petrol and diesel supply crunch](54261075-72c5-4b47-9d53-8c94738201e3.md) · *markets*
 - [I have smoked about 250,000 cigarettes. This is how I quit](8bc82ad7-625e-44a6-b582-4ffdfee72a07.md) · *ft*
 - [A mountain runner’s guide to Mallorca](280fde73-eb60-402d-a323-9234c4d5e620.md) · *ft*
+- [The hottest rave this summer? Just add caffeine](5a2563bc-bdb3-4fbd-a9b5-e83b69e23429.md) · *ft*
 - [Jemima Kelly seeks peace at an alien sound bath](3a47d8cf-cde6-4598-ac02-9ba7d1563d37.md) · *ft*
 - [Bayer sells stake in contraceptives business to Apollo in €3bn financing deal](2ac9c03f-f810-4514-a11e-5802e86c0d12.md) · *markets*
 - [FTAV’s Friday chart quiz](1e161b39-f3ae-4a8c-aa38-a5387dc57656.md) · *alphaville*
+- [What’s the etiquette for a WhatsApp street group?](a334e83e-8924-4789-9976-98b0639b9f96.md) · *ft*
 - [EU warns Meta over Facebook and Instagram’s addictive feeds](e5afb1d5-d9e9-4b55-951f-6285e01ab716.md) · *technology*
+- [Have you joined the tartan army?](83fccdab-b5c8-4c84-a9c7-5b529f9e38d2.md) · *ft*
+- [Delta reports record demand but falling profits as fuel costs hit results](2a25d6d6-874a-4861-9876-7964e97f230e.md) · *ft*
+- [Mini Crossword Number 117](f4f59211-db45-4899-a10d-5e6b77158327.md) · *ft*
 - [Word Circle Number 117](fb366229-3ba7-48fb-a7a1-07ef80f04f5b.md) · *ft*
 - [Binary Puzzle Number 117](b631fbc5-174b-498a-ad1d-4f60d81fb009.md) · *ft*
 - [The fastest way to find out the World Cup score? Old-fashioned radio](7f2f6140-2db7-4fa8-a78e-88f0cbe441e3.md) · *technology*
 - [The Mulai — an extraplanetary experiment in language and identity](dfbd58ca-9680-4de5-b873-4830bac0509d.md) · *ft*
 - [How Charleston became a magnet for creative entrepreneurs](f857cc62-c0a1-41c0-ae63-fbeb14bcfd47.md) · *ft*
 - [The billionaire dreaming of AI data centres in the desert](2f46b60d-fef3-48bb-93ba-45bc71df8703.md) · *markets*
+- [What does America mean to you? FT readers respond](71859961-4c4e-4110-a8e6-ed6c0ef2eec9.md) · *ft*
 - [China claims rocket first as it catches booster in floating sea net](211f093c-2666-4f6c-a7fe-ee92f6f78795.md) · *technology*
 - [Passive flows -> active woes?](2f744d02-cf06-4fec-b4d1-271854270da7.md) · *alphaville*
+- [Classicist Emily Wilson: ‘Odysseus is a different kind of conman’](3edbfdf4-cb20-4393-9d5d-ffc1dd241ca4.md) · *ft*
+- [Robota theatre review — adaptation of a 1920s sci-fi thriller is as mechanical as its name](45316fae-fbf2-4a1d-bfdc-deecc43deea7.md) · *ft*
 - [Kelela effortlessly switches from jazz to indie rock with New Avatar](cbdd71be-21db-4fe0-9d1d-d5b168b34c89.md) · *ft*
 - [Farage in a fix; Burnham unbeatable](ac705a54-2c5f-4950-aca8-6b38f2a04729.md) · *ft*
+- [FT Weekend Quiz solutions](90651980-8849-4de8-bdf8-01f7884d19e1.md) · *ft*
+- [FT Weekend Quiz: Charlie and the Chocolate Factory, Portugal’s national airline and Oscar Wilde](8c880cf2-0500-4ce3-8c06-704f424395a8.md) · *ft*
+- [FT Weekend Magazine Crossword Number 801](ccb13e7d-9830-4214-be1c-45949a839e85.md) · *ft*
+- [A summer of art in Britain’s stately homes](7dd2f769-2807-418f-91a9-eb14418ad0bf.md) · *ft*
+- [Lear theatre review — gender-defying production is lucid, lurid and profound](1c678abd-4443-4e64-88c8-9d260dbc5ac8.md) · *ft*
 - [Ryanair plane makes emergency landing after window breaks](8546fc0d-e556-438d-9ab1-16b467dda215.md) · *ft*
 - [Inside the secretive Fifa committee that suspended the US red card](2f15c24e-4284-42b6-a1d1-834fad62f8bc.md) · *ft*
 - [Iran is seeing through Trump’s bluff](0f454436-6e63-4726-b284-04146e33bf0e.md) · *ft*
 - [What are Nigel Farage’s allies doing in ‘beautiful’ and ‘cheap’ Montenegro?](d6cb1fbf-0bf9-4219-9593-50c79348caa4.md) · *markets*
 - [Shein wins Chinese approval for long-awaited IPO](ccf814fb-d8fe-46f0-b6e4-de8cbe06e028.md) · *markets*
 - [UK regulators to scrutinise top US cloud groups](87895bfb-df47-49c7-a339-e5e849b9b271.md) · *markets*
+- [Don’t underestimate Farage in this Very British Farce](d3d33ae8-5060-44c6-97e3-78be90663fe0.md) · *ft*
 - [SpaceX listing ‘lays groundwork’ to attract UK retail investors to IPOs](faa11fec-9ac5-40cb-a0f4-96a5c1e5f678.md) · *markets*
 - [Peace out](12673431-fa0d-41a2-a1e4-77e0dd64f58a.md) · *ft*
+- [Carmakers fight off bulk of multibillion-pound UK ‘dieselgate’ case](f988528f-9cb2-4925-9515-86af5304c18b.md) · *ft*
+- [Donald Trump says US has agreed to continue talks with Iran](b04aea1d-cd15-4e4e-ac8e-d39be1f542a9.md) · *ft*
 - [Circle wins licence for some US banking activities](21ea4940-52a5-4cf9-8d14-f809a47ca38b.md) · *markets*
 - [Nato’s carnival of Trumpian caprice](7e42d7fb-5d11-49b0-bc53-b2655f86b924.md) · *ft-view*
 - [Mass immigration is not the silver bullet economists think it is](1b934ad7-7ea8-477a-8baf-fcb82bb643ca.md) · *ft*
+- [World Economic Forum trustees clash over leadership reforms](5159f92a-08d7-4300-9795-01e2992a721b.md) · *ft*
 - [Asha Sharma, the outsider handed the Xbox controls](5b20b409-3f5c-4856-9769-aa3a8d78c786.md) · *technology*
 - [Investors sell longer-dated AI debt amid Big Tech borrowing spree](28380abc-72f9-4287-8d36-2823c73358ce.md) · *markets*
 - [Apollo’s profitability challenge: turn easyJet into Ryanair](ae1663ce-7487-4844-ba05-70933a42e3ff.md) · *markets*
@@ -73,6 +102,7 @@
 - [Billionaire Xavier Niel could be the jolt Vodafone needs](b93b6144-4e80-43f2-a368-a58bf663b309.md) · *lex*
 - [‘It’s all about the number’: how Apollo gazumped Castlelake’s easyJet bid](3ed65968-cca2-4e13-aaa7-298a0ffacf44.md) · *markets*
 - [UK to sign up to €60bn EU defence loan scheme for Ukraine](3c8b250f-535e-44ae-99c6-dc300125d68d.md) · *ft*
+- [Transcript: Farage in a fix; Burnham unbeatable](da8d8fc1-4b1c-418a-82ce-c81d0727e525.md) · *ft*
 - [US sends team to Beirut to shore up Israel-Hizbollah ceasefire](c82586af-60ca-476f-9961-f8b6b5e791ff.md) · *ft*
 - [Jeff Bezos-backed fusion start-up to become first to go public](1f0bdc93-5ee8-41d7-aaf8-11df73a9847c.md) · *markets*
 - [Apple sues OpenAI alleging theft of top-secret information](5054739e-7f97-455c-910a-dd8a8150fed2.md) · *technology*

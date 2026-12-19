@@ -1,30 +1,40 @@
 # 2026-09-03
 
-47 articles · [September 2026](../README.md)
+67 articles · [September 2026](../README.md)
 
 - [Letter: Try the Tokyo Metro method of reading the FT](c99930f7-0c6e-4242-8a5a-f83b19553e18.md) · *ft*
 - [Letter: Battle of the food delivery apps will not be won in the kitchen](06829414-d3d1-4723-aa6d-9f10644e3a26.md) · *ft*
 - [Law firms seek bespoke differences in legal AI](c0c8ae73-27fd-4828-aa48-72cdae6613ff.md) · *technology*
+- [Masters in Management now or MBA later in a tough job market?](0319c442-4ab1-4f73-8a30-b623a9590a99.md) · *ft*
 - [Will Bessent’s ‘economic D-Day’ break Iran?](48a27aeb-7961-4adc-8b21-1e2c8c24644a.md) · *ft*
 - [Uber teams up with driver unions to fight robotaxis](ad77043e-101b-41aa-8b8d-83fcdf4434aa.md) · *ft*
 - [Uber and Big Taxi unite in battle against Waymo](84171f91-5f39-4878-bbc5-e4e6262c4321.md) · *technology*
 - [‘It’s a total game-changer’: AI enters the household](6fc3bfad-cb65-483a-b29c-84d494bd15b6.md) · *technology*
 - [VW, Amazon and others name blacklisted groups among potential suppliers](70fdf5c3-6b3a-494d-a141-85aba60d14d5.md) · *markets*
+- [The Newer World — Sebastian Barry’s novel of the Black American slave experience](a44220ed-f93a-47a6-8a06-9d8eb667c6aa.md) · *ft*
 - [The case for eating blood (sausage)](f83b0de6-c2ab-47fe-b5a1-dbc2485b035d.md) · *ft*
 - [For sweltering Britons, rising energy prices could spark a shutter boom](575b676e-6ece-480b-bf0e-901af9471015.md) · *lex*
+- [Sweden’s election frontrunner vows green reset](b6b02edc-980d-45c8-96d1-c4f53cb41daa.md) · *ft*
 - [‘A fascinating combination of chemistry and poetry’: Nigella Lawson on the magic of baking](048f6e67-d911-4c93-aedd-fbe67e5c0ed5.md) · *ft*
+- [The fatal car crash that spurred Vietnamese Gen Z protests](5948cb6b-b80d-4808-9336-ba56ffa86b4f.md) · *ft*
 - [KPMG warned Guggenheim unit over deficiencies in internal controls](70e8e4e6-def9-4683-9aa3-4bf7351474e4.md) · *markets*
+- [1898 Porter’s House, Ghent — a boutique bolt-hole with just four bedrooms](ba5ad2c0-9220-4a3d-a168-7afd52976b9c.md) · *ft*
 - [Gold’s run isn’t yet done](589bc3d6-998e-48a9-b863-050fe1044f45.md) · *markets*
 - [How AI can put out its PR dumpster fire](115c886f-23e4-4a8d-9656-5d7fc9480803.md) · *technology*
 - [VodafoneThree to launch debut TV service in challenge to UK rivals](b44fcdbd-4c0e-4032-b81a-98e309991388.md) · *technology*
+- [‘Exit tax’ on UK entrepreneurs ruled out by business department](0dac70dc-1098-478d-aa30-cf6c59f86c70.md) · *ft*
+- [James Orr and the gospel of the new British right](c2d02f83-a5a0-4c46-adad-1bd8b70b7ea1.md) · *ft*
 - [The new rivalry on Wall Street](a9d4cdad-c1bf-4bac-be2b-79d152041b76.md) · *markets*
 - [Yen surges as traders bet on Japan interest rate rises](22abbb77-1344-4871-9692-97a779b1ba77.md) · *markets*
 - [FTAV’s further reading](d30b278a-4f73-4d37-932f-43821cb10b82.md) · *alphaville*
 - [More on the 60/40 portfolio](f2f05059-8fbe-47b9-8976-c85bb119bbd0.md) · *unhedged*
 - [Why does it even matter if SoftBank’s an investment holding company?](2d69802f-cdea-4884-ac53-e20001495ada.md) · *alphaville*
 - [Shein shares sink almost 9% on third day of trading](b2d099c5-696c-4c00-87cc-3848e552763a.md) · *markets*
+- [Green Party leader Zack Polanski to stand in seat vacated by Keir Starmer](65c80957-5b37-4ec5-863d-386865796092.md) · *ft*
 - [Nobody likes data centres and chips, chips, chips](0b1794c0-cba0-4762-90fa-24c7a53f8928.md) · *technology*
+- [PMQs cannot change Andy Burnham’s political reality](1b749103-a006-4fc4-91e2-222d99dc1280.md) · *ft*
 - [Where does Charlotte Rampling get her jackets? Autista](e6cfc978-d662-4b07-9e01-764739ba287d.md) · *ft*
+- [Friedrich Merz sidelined as party fights far right in regional poll](51afa87f-7452-4c5c-8beb-7eed624f6f22.md) · *ft*
 - [‘People are going to get screwed’: Pennsylvania voters unite against data centres](8252d574-ae2a-4403-9cf9-031295ba67f5.md) · *technology*
 - [How AI forces us to rethink the economy](96e8d67a-6f8c-4389-9ab8-d9309f51634e.md) · *markets*
 - [Luxury gym Equinox in refinancing talks to shred debt and bulk up cash](68feb37d-1ec3-4c00-8726-4aac0231cf4c.md) · *markets*
@@ -35,11 +45,18 @@
 - [Entain exits the FTSE 100 in surprisingly good shape](eb7058a5-133e-4fef-b484-4cd965c0022e.md) · *markets*
 - [Is AI affecting what people choose to study?](9183a122-10b7-4707-a728-b61ab50da378.md) · *technology*
 - [Nvidia to buy open-source AI platform Hugging Face for $13bn](776dcb01-75cd-44df-bc52-63ca76d5718d.md) · *technology*
+- [Treasury yields fall after top Fed official signals support for rate hold](0a332e3c-e596-4f64-976a-d7746f91a9a9.md) · *ft*
+- [Javier Milei dials up Argentina’s claim to Falklands](2e08ef04-b75f-4511-9587-0fbe9b991e37.md) · *ft*
 - [Blackstone stands firm with cap on private credit outflows](41017d78-2d1c-4a41-9dee-c9237179d616.md) · *markets*
+- [Watch fairs mushroom in face of industry gloom](ba3edfef-011d-4413-b34e-99ac3a86d983.md) · *ft*
+- [How state control of companies can drive innovation](24dd9e25-5752-4fbc-8070-b75ae39bc29d.md) · *ft*
 - [Andy Burnham raises concerns with Emmanuel Macron over ‘Made in Europe’ scheme](278167ea-e88d-4cf5-b49c-6b043719f429.md) · *ft*
 - [Revolut wins provisional US banking licence](d6c24b34-1520-4dc4-8996-83eab8e81941.md) · *markets*
+- [VW risks downgrade to ‘junk’ without sweeping cuts, warns top investor](f128e38b-e7bf-4376-b3fd-6dbe871c7fad.md) · *ft*
 - [Erykah Badu is as impressive as ever on ‘Before the World Blows’ — album review](32e6ab4c-6077-4015-a99c-1ea90b01b875.md) · *ft*
+- [Sophie Okonedo is wonderfully complex in A Month in the Country at the Donmar — review](da97dd1b-d629-4409-bb2f-46e844fc6457.md) · *ft*
 - [Giorgia Meloni’s enviable stability — and missed opportunity](29f6cc60-3a46-4d64-af65-d0506cbe2f6b.md) · *ft-view*
+- [Tory plan to fund defence risks rise in homelessness, say charities](dc2f9b7f-6d14-4b15-8ce9-fe2cc86d81f6.md) · *ft*
 - [We need to keep an eye on surveillance pricing](e8f415d4-ba08-4247-98a9-91e0745c391b.md) · *technology*
 - [Hugging Face attack is a wake-up call about the risks of AI](1a1f6c54-8dbc-4446-a6dc-45a060b7cdc8.md) · *technology*
 - [Nvidia’s $13bn deal cements its $5.5tn advantage](89d4575d-c0ca-4ac9-ba2c-5e6016244055.md) · *lex*
@@ -48,4 +65,7 @@
 - [OpenAI says it has overtaken Anthropic with its latest AI model](55ab40c0-59e2-4c0b-97c9-4f4f5a71a8bb.md) · *technology*
 - [Dear Brits, please save more](bd24a8d5-36a3-4a10-ab31-f7f37552fc90.md) · *markets*
 - [Microsoft challenges data centre costs after pledging to protect ratepayers](f86672dd-5ee5-46f6-8419-3c959814dd1c.md) · *technology*
+- [Fifa accuses Uefa of running a ‘smear campaign’ against it](892cbd69-1430-4fe0-bc17-e74efe888aff.md) · *ft*
+- [US charges ICE agent with lying about shooting of Venezuelan immigrant](1fed215c-49a6-4ac2-91ee-221972e0a10a.md) · *ft*
 - [FirstFT: Markets await US jobs update](3f4183c5-72cd-49fb-b4dc-ca3a12287763.md) · *ft*
+- [FT Crossword: Number 18,471](e9794922-304f-4202-8f39-b202ba9990aa.md) · *ft*

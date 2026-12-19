@@ -1,30 +1,76 @@
 # 2026-10-28
 
-38 articles · [October 2026](../README.md)
+93 articles · [October 2026](../README.md)
 
+- [Letter: FRC probe of Man City hardly inspires confidence](9ac8b6fa-64cf-41bd-bc43-3374471aa81d.md) · *ft*
+- [Letter: Europe’s task is to own the next tech breakthrough](a4869067-639a-4061-8952-5b7342fcaac2.md) · *ft*
 - [SK Hynix profits soar amid roaring AI chip demand](44c35ed7-aa46-4d45-91f5-2773f00ae6be.md) · *technology*
+- [South Korean ‘tilt’ towards Russia alarms European allies](91f45684-1e10-4aa1-b1d5-019fc41ff1c5.md) · *ft*
 - [China rushes to shore up markets as AI trade sours](2bb82c45-04b2-4ccc-9002-f54483fb044e.md) · *markets*
 - [Shares of Ambani’s Jio surge 27% in India’s biggest IPO](32f2864d-c122-4d83-b0c5-8d2f1fcc63bd.md) · *markets*
 - [FT Weekend Fest: Tech to save democracy](02e4a585-2101-4a2c-b16c-ba719567eb51.md) · *technology*
 - [Can economics help explain Europe’s deadly witch trials?](5c209497-658a-46a5-8185-8836bf160e1c.md) · *gillian-tett*
 - [What a local ceasefire means for the Russia-Ukraine war](77d0bba5-264d-4c2e-bdbc-d8493b1b4a25.md) · *markets*
 - [Anthropic’s seven founders tighten grip ahead of blockbuster IPO](24a35e41-2641-4cec-97f5-a974412f9952.md) · *technology*
+- [New York members’ club battles distressed debt fund over prime Milan site](947e51cf-0878-441a-8603-322009b705c1.md) · *ft*
 - [UK defence ministry spent £186mn more on Palantir than value of public contracts](5c237fb3-23ba-4c1a-9257-fd66b9d42d6c.md) · *technology*
+- [FT Ranking: Europe’s Long-Term Growth Champions 2027](14740b3a-2797-414e-8498-1f835dd36bfb.md) · *ft*
+- [Diwali dressing is evolving . . . and going global](1e1a80ed-43cc-4428-9533-0455b4d3790a.md) · *ft*
 - [AI maths advances raise fears over security of global encryption](694dbd7b-7096-47fe-b134-5275a1fb7b87.md) · *technology*
 - [ETFs use ‘perps’ to offer bets on private companies such as Anthropic and OpenAI](b5407b4e-3f63-451b-95b9-d7162ed3d0bf.md) · *markets*
 - [‘I want this over so much’: weary US voters face deluge of election ads](40ba9df7-cb00-4717-814d-55f86983bc00.md) · *technology*
 - [Can an investor be too big to care about ethics?](b0e32e1b-20f2-46f1-a931-6b1acfeb242e.md) · *markets*
+- [When a trick or treat turns deadly](17078446-25bc-4b18-a6da-34b7508d43a1.md) · *ft*
 - [Glencore boss flags bumper year on asset sales and trading boom](d300d22b-09ec-4ab4-9aa2-e9d18d683766.md) · *markets*
 - [We are living in the age of cartoon science](4eca07ed-c30e-46fe-b780-fe0ab1ffd893.md) · *technology*
 - [Flutter’s fall is a cautionary tale for US listing wannabes](24aabf53-6827-4214-aba4-3239f9828b19.md) · *lex*
 - [Britain needs a coherent economic strategy — can Healey deliver one?](95dabc01-47da-4f9f-ad0b-19cdc966fed6.md) · *martin-wolf*
 - [TPG pursues $5bn acquisition of UK data centre group Ark](e2aafede-771a-4fd0-b9fb-67c0bbb828ed.md) · *technology*
 - [The secretive quant titan](29ab9e0a-47a0-4789-b32e-86308a47eb53.md) · *markets*
+- [Israel’s election: what happens next?](4f122702-3765-4e9f-a94f-4b786bc2af15.md) · *ft*
 - [This is a very interesting time for trashy credit (and all those who love it)](856aa6be-5543-493c-8d2e-a78c6b772f61.md) · *alphaville*
 - [FTAV’s further reading](a5e6aaa1-2870-45a3-a33f-c3745a05551a.md) · *alphaville*
 - [The AI bubble already popped — in China](6abfda69-f4f7-45d5-922c-f4b65a72bcdc.md) · *unhedged*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](05c2a73c-0787-4896-95a5-4d83d4a91227.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](0803b5bd-93e4-4629-b2f8-d5985437d9e9.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](10f4543d-7dad-475f-953d-48af8e2ec6db.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](18013524-f60d-49e1-8fb5-2acc5f75ef45.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](3e895b66-f7f5-4546-87c4-94364ae4afb2.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](40d99af7-e172-4df4-adf3-e8c762e52642.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](43bb11be-d76f-4a82-991a-268e02aaf3c1.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](44d4c775-b387-47cb-9656-5d459bf2c2dd.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](46754125-8347-4105-92df-8586859b9c37.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](46dc6786-cdc8-40bc-b301-696983b21047.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](4f409c95-9938-460a-9bbe-51fc65a583e2.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](64b60441-a60a-4f8f-9f2b-fe19ebc1a6f7.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](652dbad0-b431-4717-9d2b-7febd7f2952c.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](7d448e26-bf35-42bf-b849-fde9ecdde9da.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](7e6e26b8-e7a2-4dc1-9bb1-2d8b583f2d55.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](8100ac87-db49-4687-82c9-66133fc7524d.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](8a88a7f3-02e4-47aa-abab-c66cb36f8ed4.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](90337be1-08d4-42c0-bd5e-8ec2b9f28965.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](947740b9-5306-421a-8348-171e51cb65fc.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](96e6b6e2-eeae-46b0-b0ac-51a9a15f8ad5.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](998fa6d9-7399-484f-a8e2-78019ade5109.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](9db95754-1953-4f70-a44f-ce5a21f30171.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](aa186c80-fc4b-43c3-a372-f760de1726e4.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](aef3705e-a8a6-4dfd-9267-98d3bc21cbb7.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](b90725f9-3ac6-42f8-be68-839a5c7dc2f7.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](ba73aeab-b462-4abb-9e62-cff96beecbe1.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](bb5c6ecb-5d5c-4ece-9924-479c51adeeca.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](c28c00ae-d05a-4a8c-b9c3-af7872fbc4b5.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](cbfcac8e-9f02-4715-b610-e6af20a5e11c.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d006e825-a3df-4741-abae-b304e3bdecbb.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d91a2f32-5a22-48b0-97c8-daaa3b5b51ec.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f50f747e-8938-4ba9-a88f-280f0a70813c.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f7362686-47e0-41e9-8b4d-bafe8ff78e3b.md) · *ft*
+- [Lancashire, Devon and Surrey to have elected mayors as Burnham pushes devolution](c1660131-5502-4a10-88b0-f3b3ae659e28.md) · *ft*
 - [CATL’s next bet is bigger than electric cars](68dac805-791f-42cd-a865-8d66af90558d.md) · *lex*
+- [The ECB needs a smooth transmission and a smooth transition](66bc5487-04aa-4699-a010-c446c536cf48.md) · *ft*
+- [The great American investment boom](8c40598a-a946-4901-a59c-c513689a5351.md) · *ft*
+- [Seven of the best new hotel restaurants](cbd42be5-239f-4989-852a-aa4980f83f74.md) · *ft*
 - [Iranians face energy squeeze from war as natural gas runs short](77e4e4a5-a041-4d59-9d8c-0a7af9ef6d25.md) · *markets*
+- [Are catastrophe risk modellers ‘fudging the numbers’?](0207da02-ec80-4675-afcf-8658bc1f4d90.md) · *ft*
 - [We read Liz Truss’s book so you don’t have to](7df6f936-b7c5-4ea3-9b9b-81c33706d945.md) · *alphaville*
 - [Serbia and the power of the ballot box](c3272845-85cd-40ea-b945-9204ce2d6d0c.md) · *ft-view*
 - [European gas prices jump above €100 on fears of Iran war escalation](afe6e244-8433-4371-a26f-7aacbc9b8dcd.md) · *markets*
@@ -32,11 +78,20 @@
 - [JetBlue tries to sweet-talk an unforgiving bond market](0713e1f0-770d-438e-b330-b5279f2f98af.md) · *markets*
 - [John Healey avoids bond market wobble with ‘uneventful’ first Budget](d7788234-ffaf-49a5-9528-cff0a1685fe9.md) · *markets*
 - [Mubadala Capital dealmaker to launch his own venture fund](e9827543-51c9-451b-b180-e7e2276aa957.md) · *markets*
+- [What the Budget means for your money](b12b9119-6ed2-40a0-bbb9-1af06f19f79b.md) · *ft*
 - [Bank of England able to take UK Budget in its stride despite slippage in deficit reduction](4fe7b495-a682-4f69-a385-a02c892db0d7.md) · *markets*
+- [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](30b2b305-1bdd-4b62-8f91-ea30e6f2f141.md) · *ft*
 - [Risky business? Why failure may be the new normal](0cd47fb7-6de2-476f-a557-6f9647c9de88.md) · *technology*
 - [Why small-fry Budget measures can still have a big impact](98d360d8-0f03-424b-a2e0-63629bea2974.md) · *lex*
+- [Cash Isa U-turn a ‘victory for common sense’ say wealth managers](bdd62d6d-6fb5-45f8-9b40-6d1fde402834.md) · *ft*
+- [Sovereign wealth funds to be taxed on UK property investments](c99b96ff-9a5f-477d-9056-7c5cf2afa3a9.md) · *ft*
+- [UK living standards will flatline this decade, says OBR](eb7ac014-33a2-43e6-a2dd-55b141886197.md) · *ft*
 - [Britain’s Budget buys time but ducks the hard choices](089b0e61-32bc-4f43-90a4-ceeb693c2dea.md) · *ft-view*
 - [Healey fiddles while the UK stagnates](2d14dcd5-090b-4995-b4ab-d2123b145445.md) · *martin-wolf*
+- [Chancellor’s Budget placates markets but delays crunch decisions](165e3954-19cc-469e-9eab-1557953bbb19.md) · *ft*
 - [Oracle rallies after telling investors its AI bet will pay off sooner than expected](fb08df06-da63-4e94-822d-a47b94616871.md) · *technology*
+- [Healey praised business. The feeling was not mutual](1c9a9c4d-5f84-40e7-bd2f-fe55e9e0d3a7.md) · *ft*
 - [Microsoft blames data centre delays for lower capital expenditure](93f53cb4-1fc8-4ca5-aa91-186b77b03d92.md) · *technology*
 - [Alphabet shares tumble in $500bn rout](eb386156-5bf9-4edd-80f2-803fdee1e33d.md) · *markets*
+- [Donald Trump calls for Alaska Democrat to be banned from Senate race](7526e915-2590-4b42-85df-20bb89040db8.md) · *ft*
+- [North Korean labour advertised online to Russian factories](cd2d6011-3c25-464f-bb81-2ef6d2c88f27.md) · *ft*

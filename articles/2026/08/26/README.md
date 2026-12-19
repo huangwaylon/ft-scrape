@@ -1,42 +1,85 @@
 # 2026-08-26
 
-38 articles · [August 2026](../README.md)
+81 articles · [August 2026](../README.md)
 
 - [Deloitte to pay Trump administration $21.5mn to settle ‘discriminatory’ practices investigation](33304634-1594-487c-9031-5fdf7adf5652.md) · *ft*
+- [Lindsey Graham’s sister wins South Carolina primary with Trump backing](5bd905f6-5460-4e76-890f-20746a4c16a8.md) · *ft*
+- [South Korea challenges China for Arctic sea route to Europe](3b4c4dc2-3b26-4973-b1c3-4286bc072bb2.md) · *ft*
+- [Letter: Better to be asked why you’re leaving, than when](69e69bb5-f579-4768-91ce-9fd3f2e4c1a5.md) · *ft*
+- [Letter: Budget airlines already pay for most of their emissions](1dfecb95-77ba-4c21-937b-a10d32d2cab2.md) · *ft*
+- [Letter: A more positive take on the Strait of Hormuz crisis](ae99a8a6-df36-4e4c-9ced-d63850974156.md) · *ft*
+- [Letter: The French connection](3f5b075e-6292-4bce-8c53-3381ac05589a.md) · *ft*
 - [China’s YMTC aims to overtake Samsung and SK Hynix in flash memory race](1b1c357f-6a1c-4ce3-bb47-980c3de4d3d2.md) · *markets*
+- [Letter: Red-baiting has long been used as a US political scare tactic](cb2b32d0-34c9-45e7-8816-54f7d0d2129a.md) · *ft*
 - [The risks of investing $7tn in AI data centres](0de90cbc-befa-4c0f-bef3-e60e538eb270.md) · *technology*
 - [The ‘Sheriff of Wall Street’ who exposed bankers’ lies](702361b2-14d6-4bf0-8498-fd330744fe53.md) · *gillian-tett*
 - [The bankers cashing in on Italy’s wealth boom](73134cc3-2ff4-43db-8d49-019bf1abb385.md) · *ft*
+- [Interpath chief fined over confidentiality breaches before sale by KPMG](969ed389-3ed8-46ec-ac4f-8a491b5a96f9.md) · *ft*
 - [‘It seems crazy’: SpaceX’s orbital data centre bet tests physics and finance](41e60b41-5f13-4d72-8dfc-9bab83f57fb3.md) · *technology*
+- [How do I navigate the ownership of our family business?](16f5b916-cb2f-4fd3-abb9-d4a65d2e3a8a.md) · *ft*
+- [It is time to think about updating your trust](9a608c9d-1d20-4f63-a69f-a04b78cdbf3d.md) · *ft*
+- [Hot property: five homes for sale on France’s Île de Ré](da2f13e8-7253-48c9-9cd5-3de5f49cdb6c.md) · *ft*
 - [Granola’s Chris Pedregal: people are starting to question what’s actually useful](e2d697ec-1f8e-450d-8492-cf396ad01ad2.md) · *technology*
 - [How chicken conquered the world](6cbabfff-c549-42ce-b4a8-4a6535bf165b.md) · *markets*
 - [Berlin’s defence push draws global groups to set up shop in Germany](2fe2913f-24b7-4074-9278-3253b5b8a61e.md) · *ft*
 - [Launch date for London robotaxis slips amid TfL uncertainty](a30e563e-0bbb-45ed-a7b3-55ff595d4e66.md) · *technology*
+- [‘A very uninspected part of human behaviour’: what oligarchs can teach us](d607db45-057e-4ace-9761-ab865feb8666.md) · *ft*
+- [Rob Armstrong’s guide to wearing colour](fa2462dc-d3e6-4084-8d59-ad9bc639b55b.md) · *ft*
+- [Britain can’t afford to fail on social care reform](435b12f7-9fee-4f33-9f07-076074b8bc3c.md) · *ft*
 - [Institutional investors back Blackstone and KKR funds for wealthy individuals](6b355049-3122-4167-8a8a-ce37da73463d.md) · *markets*
 - [Note to the prime minister: you won’t find the future in the past](3d97a6f6-3c71-4e2d-acb9-371e0ca09c52.md) · *ft*
 - [The multiplying risks of financing data centres](9cb63980-cd43-419d-a7e5-42039b9fd01e.md) · *technology*
+- [Will Andy Burnham’s northern vibes put off southern voters?](904416db-c0e9-46ba-942c-ce77169420b7.md) · *ft*
+- [Andy Burnham weighs allowing mayors to block ‘right to buy’ for council homes](c3dc6390-8d37-47b5-9687-bb77e149a6d5.md) · *ft*
+- [Random is as random does](8dda77e2-626f-49b8-9f18-c68162c454fc.md) · *ft*
 - [Saga’s over-fifties holidays are finally turning silver into gold](128f65ff-f4ee-4adf-b045-1fe496ee6490.md) · *lex*
+- [Primeval and Other Times — Olga Tokarczuk’s exhilarating, genre-defying fairy tale](5faad16a-0ac2-4310-9e39-4f66c5375bdd.md) · *ft*
 - [Why today’s markets are not as contradictory as they seem](c96c25c1-b27c-4c08-a2ba-21821b39dd78.md) · *markets*
 - [Ignore Jane Austen, income investing has big drawbacks](624ae50c-3501-4f03-8ee8-a79d1c64a374.md) · *markets*
+- [Fuchsia Dunlop’s mostly make-ahead Chinese feast](dcc9e095-92ca-40cf-98f7-33c07a2b80d9.md) · *ft*
 - [Insurers pile into deals allowing banks to offload default risk](04bad7f3-1b5d-4982-9967-229886be0beb.md) · *markets*
+- [British Business Bank’s small business loans hit £4bn](d910845e-a886-45a8-a43e-4ca1c5afa4e0.md) · *ft*
 - [Scott Bessent’s bond intervention puts US Treasury on collision course with Fed](a50df99b-0621-44ea-a7c7-c9c685e2eba1.md) · *markets*
 - [Shein: from TikTok haul to IPO stall](12aa9298-ea67-4099-89df-4d1b0489cb74.md) · *ft*
 - [Nvidia’s $200bn ‘balance sheet-as-a-service’](9a6947bf-9d4e-4489-80b9-2178ea657a67.md) · *alphaville*
+- [Spain’s Ceuta crisis festers as Madrid faces allegations of failing to tackle fallout](53157379-e404-4798-bc86-dd76927e0497.md) · *ft*
 - [Prediction markets revisited](ccc16455-b316-4c36-86c3-93c01ac3bfa6.md) · *unhedged*
 - [FTAV’s further reading](3a1e302b-bcfd-4bdb-afd4-cb18678acb21.md) · *alphaville*
 - [UK household energy bills to hit three-year high from October](c89182ba-283f-43ae-abda-7828bfcef07a.md) · *markets*
 - [Bill Gates calls for ‘human reserved’ jobs to protect labour force from AI](42c449c6-03f6-4097-9eae-e119447e8aa5.md) · *technology*
+- [Macquarie dumps KPMG after Australian data scandal](303655df-662d-4d40-8a5d-9ced4da71c13.md) · *ft*
+- [Argentines struggle to repay debts in Javier Milei’s painful economic overhaul](21080ecd-b261-4b35-994c-20d510fbf3d6.md) · *ft*
+- [Why pissaladière is the perfect taste of late summer](b6c0ee0d-7cb2-4379-8aca-d4ba4df48d8f.md) · *ft*
+- [Bridge: Aggressive bidding at both tables leads to match-winning hand](5f597ff6-b957-40a1-9911-431e483e8708.md) · *ft*
+- [The battle to redraw the global tax map](6f756f69-0790-405d-b044-2b1dfb8cc6d4.md) · *ft*
+- [The Dog Stars film review — Jacob Elordi plods through Ridley Scott’s vision of post-apocalyptic America](5e99155b-9596-4e04-9dae-4f728028f8fc.md) · *ft*
+- [The end of Trumpsplaining](ea6efd7b-83c3-40ed-803a-e86402aa3aeb.md) · *ft*
 - [Ukraine awards Elon Musk medal as it seeks Starlink approval](7ee0ae41-db32-453d-ac30-80660ee9b60f.md) · *technology*
+- [Samsung must pay Swatch $11.6mn over copycat smartwatch apps](230aa124-18ae-4d43-8444-78ab4a87471b.md) · *ft*
 - [Iran war approaching Ukraine-style stalemate, says shipping boss](e9b2231e-79b0-40b3-a72e-6c594839e157.md) · *markets*
+- [Mark Walter’s group insists there is no ‘fire sale’ and ‘no fraud’](70949883-f543-4444-a330-503b8e4c141a.md) · *ft*
 - [Meta to pay up to $18bn to settle children’s social media harm case](21dcbd96-ee57-445c-a9ba-0938c49b91c0.md) · *technology*
+- [London is worst area in England and Wales for heat-related deaths](56750716-10a5-4c43-88bc-ed69f591da28.md) · *ft*
 - [Vanguard and Victory Capital bet on scale as fund industry consolidates](1809a163-07b8-46fd-b056-7ee25d5023d4.md) · *markets*
 - [‘Cool Britannia’ is back — but it needs patrons](b0b33689-a7e4-4788-9611-52592fc46f52.md) · *ft*
+- [Slightly hotter than expected PCE inflation keeps Fed’s September rate rise in play](c6a15b69-fc74-406e-a006-9e669e11aea0.md) · *ft*
+- [Fed set to be data dependent in the months ahead](0ebde4be-b080-4c64-97a5-6daa2f33299a.md) · *ft*
+- [CIA chief makes rare visit to Moscow](d7b89b34-8961-484d-b776-707520e942c5.md) · *ft*
 - [A Slow Fire review — disturbingly apt play for a time of UK national emergency warnings](f6e7f2bb-126c-4b9c-a1f4-bf577bd459b4.md) · *ft*
+- [Andy Burnham seeks to bridge gap with nervous business community](284f83f5-b6af-41a9-909d-26ca5693e5a9.md) · *ft*
+- [Watch out for recruitment scams](c85d0399-aa2e-42bb-97fc-c2f1818b0a3d.md) · *martin-wolf*
 - [Charting the trillion-dollar TAM wars](5b479f2e-6b34-4373-b65b-531b92bac816.md) · *alphaville*
 - [Dolly Parton’s lessons for business](c36f89d0-0d53-41f6-a0eb-89c5921e14df.md) · *lex*
 - [El Niño’s looming threat to the global food system](46bfb72c-6bb5-449b-ba81-87868d44526b.md) · *ft-view*
+- [Heat dome leaves US Southwest facing ‘dangerous’ temperatures](ab090526-171c-4e85-b70b-65999fdc5c43.md) · *ft*
 - [Ministers tell Bank of England to boost innovation in digital currencies](7650d84f-4750-48c4-9a9e-ca899e608931.md) · *markets*
+- [US designates Palestine Action a ‘terrorist group’](d9b7300a-d67a-4a64-871b-70e5a89d23af.md) · *ft*
 - [OpenAI says it took a week to detect its AI models had hacked Hugging Face](3fc189d6-28e7-4a2b-b77e-5c94bf513955.md) · *technology*
+- [RedBird nears deal for Puck at $250mn valuation in latest digital media bet](99278383-22eb-4d42-85fd-5dcc8917be84.md) · *ft*
 - [Nvidia forecasts 70% sales growth fuelled by relentless AI boom](72908915-5e4a-457c-8c3a-aee8917a664a.md) · *technology*
+- [‘We got attacked’: Canadians unite in fury against Donald Trump’s latest tariff salvo](615a1b65-3949-4297-a87a-e0d23fbfcecf.md) · *ft*
+- [FirstFT: Nvidia projects 70% strong growth next year](0176cab1-04f8-4535-84d2-8e9df271ff02.md) · *ft*
 - [Anthropic agrees $45bn AI data centre deal with UK start-up Nscale](0ec76ba3-5f7f-4085-88fb-acf21954bc85.md) · *technology*
+- [London homebuyers need an extra £35,500 in deposit to make up for mortgage rate rises](f677daaa-2291-4e29-ba74-ccd7f5af52bb.md) · *ft*
 - [Nearly half of young Britons wrongly think AI financial advice is regulated](d29976d8-ee70-4217-bfbd-0847f0bf0dde.md) · *technology*
+- [Dating, delinquents and the power of second chances](14a302c1-0bf0-41d9-a502-3df169c0db42.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-04-24
 
-154 articles · [April 2026](../README.md)
+166 articles · [April 2026](../README.md)
 
 - [Donald Trump suggests US could buy Spirit amid bailout talks](b3ea70f0-dfe0-4da2-8a40-66d36405c376.md) · *ft*
 - [Energy prices rise in wake of Iran war](54a74f9a-fe60-4f36-a41b-af1c51653feb.md) · *ft*
@@ -15,6 +15,7 @@
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](077770ae-a319-45cb-9a61-179af10f93cf.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](089d8e87-bf2b-46b0-b47c-bd5d747081c5.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](14ec881c-6a22-4967-9e27-90281c468074.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](168e5ca0-6ff3-4ddd-923a-0b6d440daa52.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](1b3ad9c7-1644-4d9b-a154-2f9d9451723f.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](1c63d90f-30ab-4e00-bb7a-b62a833c40ac.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](3844801b-ac84-4fd9-b434-f9744377bc98.md) · *ft*
@@ -25,9 +26,11 @@
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](4f4ab6b9-d278-43dd-887c-1b3c80bff75e.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](55fc0d05-992f-469f-97bd-0995efa4aea8.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](61f6580d-f40f-4e73-a9e2-f4e087c7d111.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](6fe02e97-0158-4037-98b1-65876cecccb2.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](7da29bb2-1909-405e-a429-edee96cb0b7f.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](7e019c89-fb68-4d15-9502-b78f217c6903.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](80e3f8d4-6d14-4196-a43c-372efa568462.md) · *ft*
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](91a8e344-a86b-4067-b6d8-fdce6af6d5e6.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](99911f98-4769-440a-9f1f-c8526abca7f2.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](9d064e86-61ef-4e22-90b4-376ad06d7aad.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a0b83a1d-78d3-4097-a5a7-fbc11b250f5e.md) · *markets*
@@ -42,6 +45,7 @@
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](f1bf3294-46c0-45c6-b131-7c151d8b4685.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](f2bafd7d-b2ef-439e-a97a-8ee72e0c084c.md) · *ft*
 - [Weak monsoon to deliver double economic blow for India](5a3139c1-6048-4fc5-8d96-31963c9a9874.md) · *gillian-tett*
+- [Transcript: China Shock 2.0](bc3d0cb2-1f3a-4dee-83cf-74ccf3a7f6b1.md) · *ft*
 - [BP’s major setback](ac1d4299-7946-4501-80f8-214e7d7081f5.md) · *ft*
 - [Half Man TV review — a gruesomely compelling new drama from the creator of Baby Reindeer](2bfc902d-65ee-4b8d-a00c-a420858a136b.md) · *ft*
 - [Price of access to Trump’s memecoin VIP reception plunges](3430c2c1-e75e-43bc-8d86-293b4e377d24.md) · *markets*
@@ -54,6 +58,7 @@
 - [KPMG and EY demote partners in end of job-for-life model](7de5ef19-88c5-459f-bff7-d27d55d685c6.md) · *ft*
 - [The Violence — Adriana Ramírez’s exceptional story of her grandmother’s Colombian war](e2b20485-6a8a-4496-8bef-3fbcea516a1a.md) · *ft*
 - [China’s own Mythos is coming — America must prepare](ea8c8161-5b86-409b-93cf-5e778300d87e.md) · *technology*
+- [Swatch’s governance under watch by investors](bea63aa2-4e75-4dff-b526-923001d708d1.md) · *ft*
 - [The danger of weaponising dollar swap lines](aa7b9fe2-662b-42a4-b9b4-1f6675a30519.md) · *gillian-tett*
 - [Super League architect Andrea Agnelli makes comeback as sports investor](0bc898ba-761b-47bb-88ad-20802812840f.md) · *ft*
 - [‘It’s a democratic issue’: assisted dying legislation runs out of time](d85d8344-9b39-4d2d-b57e-c8a662089e63.md) · *ft*
@@ -72,12 +77,16 @@
 - [Banks charged sharply different fees for access to Anthropic investment](62b8159b-1cf1-4dd8-9352-cde0021dec61.md) · *ft*
 - [Transcript: BP’s major setback](703078df-4ff8-47f8-b0ef-01484bc18efd.md) · *ft*
 - [Bank of Japan to postpone April rate rise amid Iran uncertainty](d89b8117-37cb-4d6f-90cb-88b36b9a7fd9.md) · *ft*
+- [EU must be ‘very patient’ with Hungary’s Magyar, says Tusk](630861b3-40a6-453e-afe1-c6b9c78b2cba.md) · *ft*
 - [Strategy’s teetering financial tower](ea814e1f-b595-4a7c-a518-2d02e2b409e4.md) · *alphaville*
 - [FTAV’s further reading](7733807c-bed5-4473-86ba-fd9d03b48e5e.md) · *alphaville*
 - [The dollar swap puzzle](e1475a20-727a-42f7-8b3c-7500a5a05402.md) · *unhedged*
+- [Transcript: Will energy security fears change the global energy market?](54f1ec58-7954-4218-9cee-2339c5116c23.md) · *ft*
 - [Cohere and Aleph Alpha agree $20bn transatlantic AI tie-up](4492c0d6-855b-4164-9ae5-f4d855a95f1e.md) · *technology*
 - [British retail sales rose 0.7% in March as motorists stocked up on petrol](a634ba5d-dd73-4f87-acf9-aaa1142a2645.md) · *ft*
+- [Porsche sells stake in Bugatti owner](89ca5164-ba81-430d-83be-92e3ae393cc6.md) · *ft*
 - [Marte Mei van Haaster – the supermodel pioneering sustainable design](ba60b7ff-3f73-4b2e-82a0-99f4df2ede61.md) · *ft*
+- [Lack of political direction from No 10 has created a vacuum](ff9c926f-9d06-4c4b-8c27-665f02920ecc.md) · *ft*
 - [Inside designer Bill Bensley’s fantastical Chiang Mai home](995d1b58-438c-4c35-8dd4-fb5f462f1ac2.md) · *ft*
 - [Green fertiliser project challenges industry’s reliance on natural gas](caf98175-6cf3-4d17-b604-0b8faa33e600.md) · *markets*
 - [How The Americas’ Fastest-Growing Companies find a way to thrive](6f4b58f2-3901-43a0-94eb-4700e8f00aac.md) · *technology*
@@ -90,6 +99,7 @@
 - [A garden lover’s guide to County Laois, by Catherine FitzGerald](b0e699ba-8bf7-467c-b661-f7e18cfa8ce1.md) · *ft*
 - [Is my SUV large enough?](f9cf94a6-b208-47f7-9ab5-43fac47d4214.md) · *ft*
 - [ECB steps up its challenge to Visa and Mastercard](db125c22-0af1-4967-b067-28a6d8997a96.md) · *markets*
+- [Word Circle Number 106](99c4f9e6-a00c-4734-9573-710e5a06ee10.md) · *ft*
 - [Mini Crossword Number 106](632a1589-f97a-4771-84f6-3af91e97da33.md) · *ft*
 - [Is it time to pave over London’s golf courses?](1380e702-89a0-4272-a4e2-16d2c8fad095.md) · *ft*
 - [Binary Puzzle Number 106](c5dbd45f-9f8d-4066-aa33-dfae45ab09ea.md) · *ft*
@@ -101,9 +111,11 @@
 - [Underlying inflation remains on track for Bank of Japan rate normalisation](0d0de4c2-dc5a-45a0-81b6-58960aa9751b.md) · *ft*
 - [How quickly can Gulf oil start gushing again?](8f5ab7ed-ea8b-4568-acaa-100eec753959.md) · *alphaville*
 - [UK attorney-general: ‘I’m optimistic we’re going to win the next election under Keir’](f6ee0d1b-7d23-4d72-9a0d-fbd9573f9424.md) · *ft*
+- [Hey, Good Morning, How Are You? — an unsettling story of art and ageing](27503d5b-1897-43df-8250-09d51b7f60b1.md) · *ft*
 - [The Mandelson-Starmer saga stumbles on](f4bc5b15-3c99-431b-a03d-14a1caedddd9.md) · *ft*
 - [Why do I have so much in UK equities?](4d0d1363-ea1d-40d4-941c-93186b73989d.md) · *markets*
 - [FT Weekend Quiz solutions](3c247ff5-e369-47a9-aacf-712863194569.md) · *ft*
+- [Mandelson row is a cold shower for civil service relations](6be55885-bc5f-4010-ad6e-73c89a154c1b.md) · *ft*
 - [FT Weekend Quiz: Patti Page, All-American Prophet and Consignia](4093c155-3144-42c9-acae-4ea2e780a579.md) · *ft*
 - [FT Weekend Magazine Crossword Number 790](e1136291-b130-4761-a056-a395885c4ecc.md) · *ft*
 - [Big Four’s shrinkage at the top presages weakness at the bottom line](33857eed-4e7b-4786-8412-f30a7557c411.md) · *lex*

@@ -1,19 +1,31 @@
 # 2026-10-22
 
-38 articles · [October 2026](../README.md)
+62 articles · [October 2026](../README.md)
 
+- [Fears of AI bubble bursting mount](943f3c73-30a0-4404-8a70-9d4639612289.md) · *ft*
+- [Letter: France’s riots and foreign interference](2b8d28b5-f19b-4ad4-95a1-0159b9630f1f.md) · *ft*
+- [US High School Economics class: Marina mania: super-rich compete for superyacht slots](8e97f15b-fe90-4e2d-bbc6-ccbf0305e90b.md) · *ft*
+- [Letter: A question they probably wouldn’t understand in Silicon Valley](72c81e40-590d-45a2-8861-51825d0aa94f.md) · *ft*
+- [US High School Economics class. France: between the bond market and the barricades](c9345115-7851-48f1-8007-b7886a93023f.md) · *ft*
 - [Australian iron ore miner warns of production slowdown without China deal](835e37e2-d4a4-4428-ab96-583640cf42bd.md) · *markets*
+- [Are we sleepwalking into a third world war?](aa873f0f-464d-4fc5-a630-1f1a968796bb.md) · *ft*
+- [The Imperial, Bloomsbury: a modernist landmark brought bang up to date](afec0819-6240-4690-b534-53a853ea7628.md) · *ft*
 - [Turkey markets $10,000 drone defence](0fd3ac93-7cf2-4978-a1db-2a7afa607cbc.md) · *technology*
+- [How architects Michaelis Boyd became masters of disguise](12df1b75-d572-44a3-8bae-ac2babe7619a.md) · *ft*
 - [Accountants fear £1.2bn hit from UK plan to exempt midsized groups from audits](490cfe91-f63c-430f-9f1f-418cb09dea4d.md) · *markets*
+- [Schwarzenegger urges nuclear power for California to ‘terminate pollution’](7e3f94f6-d3d7-41b7-8d74-b98b5385516f.md) · *ft*
 - [AI and inflation: how worried should central bankers be?](68b04a9b-714e-4a5a-8dde-d9d7b8a65197.md) · *technology*
 - [The career costs of non-competes: ‘Your striker is sat on the bench’](9d30a5b7-17ea-4236-944b-63b3b047b260.md) · *technology*
 - [A dangerous threat to UK company rules must be scrapped](d64695ae-09ab-4fe6-bc68-44085edc2bc2.md) · *markets*
+- [Highland Spring billionaire’s property empire hit by loan defaults and creditor action](7f93f4b4-beca-4566-ad60-900910d31320.md) · *ft*
 - [Politico and Telegraph owner pitched deal to buy European arm of TikTok](171220b9-8d8e-4d82-a866-f9aaf258e0fb.md) · *technology*
 - [Big private equity backers call for greater scrutiny of sweetheart deals](531d1ff7-c0b5-427a-87d1-9372c3cf87d3.md) · *markets*
+- [Armies of lawyers prepare to stop interference in US midterms](9cabd687-ea06-41f4-93ac-f5e16a54ccb6.md) · *ft*
 - [India mounts costly defence of rupee](4577cc43-d98b-43fc-8183-72777286ab80.md) · *markets*
 - [‘Eat. Sleep. Securitize. Repeat.’](7092a3c3-e62d-47d8-bb2d-757e38fd2346.md) · *markets*
 - [Websites taken offline in race to patch PHP security flaw](d438af1e-a48c-4aeb-8c84-00cdb5e741e3.md) · *technology*
 - [Guess these gilet prices and we’ll predict which bank you work at](2588749b-272c-48c8-836a-0a6b0ed9090b.md) · *alphaville*
+- [EU scrambles for seat at the table in Ukraine talks](480f2d4a-a3a4-423e-8be1-a039a6b16fc6.md) · *ft*
 - [Hyperscalers and how to rate them](9b1d9f37-bab2-448a-8a1a-e41c12bf9952.md) · *unhedged*
 - [FTAV’s further reading](58d2d1dd-0749-4b14-a46b-739d65e163a8.md) · *alphaville*
 - [Barclays to cut 5,000 jobs as bank steps up AI adoption](e83591cd-13d4-4358-aee9-c500930bfd36.md) · *technology*
@@ -23,19 +35,31 @@
 - [Europe’s underrated digital trailblazing](120fad19-1279-4e3c-8f60-2319acc21d11.md) · *markets*
 - [Europe’s bracing reality on US bond yields](92e1700d-7990-4c6a-bd3f-63685df2fdf6.md) · *markets*
 - [Malcolm Wiener, financier and scholar, 1935-2026](1d24bf32-faef-4d28-ade1-2242c754249f.md) · *martin-wolf*
+- [Hot property: five homes for sale in Boston](057670d7-c917-41b8-97c2-f45ac3b3241e.md) · *ft*
 - [Why climate could soon move back up the global agenda](e6185f87-0f7a-4e95-80db-94462133c266.md) · *markets*
+- [Blackstone cuts property valuations as higher rates hit returns](df7c95d7-72d1-4cec-87f6-9f7968ac3e5e.md) · *ft*
+- [Fatherland film review — the past is never past in Paweł Pawlikowski’s spare Thomas Mann story](0f7c842d-26ab-4514-9af5-3db95c9114d6.md) · *ft*
 - [How are AI agents changing work inside Anthropic?](a5432bf6-44fc-494c-94c0-f3ab66419d4a.md) · *technology*
+- [Possible Love review — South Korean labour politics inspire a near-flawless film](fbcbdebc-497c-4254-8cfe-77467539f184.md) · *ft*
 - [A bond is like a party balloon](7cd54d93-eff8-413a-896a-4fe5583147d7.md) · *alphaville*
+- [Europe’s moderates must stop treating politics as a spectator sport](b97d2ce4-43b0-4551-8ad8-059abb9d3f3e.md) · *ft*
+- [Macron warns some protests will be banned](43f3144f-7aa8-4821-b5c6-0da470b9af34.md) · *ft*
+- [ECB on course for another rate rise in 2026](93852564-cae6-41f6-aa79-8db53e2b7774.md) · *ft*
 - [Shell and Exxon’s $8bn UK chemicals unit put up for sale](2d4876ae-c707-4df5-a3ae-ae3268343ef2.md) · *markets*
 - [Barclays stands out from the crowd for the wrong reasons](a7957ed9-0124-451d-ba34-5e015c58e351.md) · *lex*
+- [Donald Trump’s tourism push fails to lure visitors](9ddd1583-9296-4264-8ddd-dbf11469def9.md) · *ft*
 - [Britain secures gas supply from Belgium before winter crunch](a88ac504-4d86-4f27-a1e9-cf63db032ab5.md) · *markets*
 - [‘Know Your Agent’ will be the new rule of the AI age](5116beca-1b6e-418e-99d7-462339b3b57e.md) · *technology*
+- [Ali G: Who Iz I? film review — is the arch-prankster too tired to shock America?](7747ab1a-39ae-4602-8171-9548ba81814b.md) · *ft*
 - [Would you take out a mortgage backed by bitcoin?](42176f60-b2fd-431c-9f2c-e7e015b07315.md) · *markets*
 - [Creditors to Sanjeev Gupta’s first UK steel plant appoint liquidators](63ed58ac-f9ef-41b7-a172-dc540337b698.md) · *markets*
 - [Steve Cohen takes Hertz for a defensive spin](c514f3c5-b174-4a92-ab45-aa19ddc63fc1.md) · *lex*
+- [Number of UK founders choosing to sell not scale hits eight-year high](52b728a2-3075-4310-bffb-4f17b587724d.md) · *ft*
 - [Starlink saga shows why Europe must catch up in space](73986a48-b513-458b-b8ea-f9e11ed3e941.md) · *ft-view*
 - [US to fund speculative nuclear fusion venture backed by investors with ties to Trump](d774c15e-22e4-4873-9a1d-92d6561290f9.md) · *technology*
+- [Breaking down the bond market](0dd7dd7b-386f-4d3d-ad77-790c2986ebbe.md) · *ft*
 - [UK waters down ‘fit and proper’ rules set up to hold bankers to account](0a5c7582-133c-4e24-8e3d-daa30f5dad56.md) · *markets*
+- [Airfares will not return to pre-Iran war levels, American Airlines warns](d114ce00-f30d-41c6-ac03-71209aa62ee2.md) · *ft*
 - [UK urges public and business to better prepare for emergencies](925486f3-1dd4-462a-ba1b-794efd2d6429.md) · *technology*
 - [OpenAI trims valuation target to $1.25tn after pitching higher price](bb564eb1-79d4-4694-aa24-1155202a9abc.md) · *markets*
 - [US Treasury proposes tighter rules on investing in sensitive Chinese tech](f57a1f1c-60ce-432d-a901-673ae7d1241e.md) · *technology*

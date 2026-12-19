@@ -1,10 +1,18 @@
 # 2026-06-30
 
-82 articles · [June 2026](../README.md)
+106 articles · [June 2026](../README.md)
 
+- [Clarification: John Van Reenen](5a1d5234-721c-498e-82ad-f6bc45176628.md) · *ft*
+- [Letter: UK electoral experience at odds with Meloni’s claims](d7d75117-1c55-45fe-a6a9-d0fc9f043948.md) · *ft*
+- [Letter: Horns of a dilemma?](247d6ab8-2193-4a10-885e-27d6c3e3e92a.md) · *ft*
 - [Farage attempts to justify large donation from Christopher Harborne](ff6a2b4e-a3d0-4dcf-9b11-e239f5f06af1.md) · *ft*
+- [Letter: Chocks away on Brussels’ biometric border chaos](4e64eab2-a19f-42d9-acb0-9c445933029a.md) · *ft*
+- [Letter: EU should resist calls to water down its methane regulation](62d71626-4e5d-4b07-994a-a3c0b6a765d9.md) · *ft*
+- [Amazon is now the biggest foreign investor in India’s AI sector](3dcdbc00-2be8-4c94-90cc-c8f4ce81a7e3.md) · *ft*
 - [Yen weakens to 40-year low](51a7198d-b00b-4e68-9c8b-1b5fbbdcf510.md) · *markets*
 - [EY employee charged with accessing Australian prime minister’s bank details](3522c311-4601-4349-95a0-e5893888e60a.md) · *technology*
+- [The young Chinese choosing life in ‘ghost cities’](510b7c6c-04b4-4ba0-a6bb-5208de76572e.md) · *ft*
+- [Ukrainian tycoon injured in Monaco bomb attack](7455e85b-7389-49dd-b7c8-f145f79e7f0b.md) · *ft*
 - [AI drives a boom in new games but big developers dominate](4a4b3f61-e646-421f-bbf5-f5626994e9b7.md) · *technology*
 - [Businesses face up to budget-busting AI bills](811247b5-c42d-4bf5-8bfd-c73d85f70293.md) · *technology*
 - [Why AI can transform pharma — but nature cannot be hurried](24b23156-382f-4b20-bdec-cbd072cafe2c.md) · *technology*
@@ -15,10 +23,13 @@
 - [AI speeds the march of China’s factory robots into new sectors](b4649cba-c74b-4cee-b342-0adf6c937705.md) · *technology*
 - [US Supreme Court blocks firing of Fed governor](bc7263bb-6aa2-4ecb-9e4f-e5dd856e3639.md) · *equities*
 - [Private developers lag behind public sector in fixing cladding issues](fbd18e98-9cbb-4ebc-9789-5d1745cc9df9.md) · *ft*
+- [Zoë de Givenchy’s new tableware is serving Versailles](6c0dbb82-7de4-4737-b3c9-a61ed3e5232a.md) · *ft*
 - [Private equity fund investors turn to debt-like deals in downturn](4675b8bb-4047-458a-be01-90c2aff29219.md) · *markets*
 - [Quarter of UK water groups underspend investment allowances as network creaks](551e64c9-adc3-4a1b-a2e5-3718a1404191.md) · *ft*
 - [An insider’s guide to the world’s best hotel shops](ca579557-2342-418e-8343-832eed8faa97.md) · *ft*
+- [The siren call of the nautical jewel](50caaf1c-dc75-4ad6-bcd4-87b5d227cdb6.md) · *ft*
 - [How Elliott is becoming the hedge fund industry’s new ‘Tiger cub’ factory](b5fc43da-45b1-4e56-a278-6edbeba04b7d.md) · *ft*
+- [When Groove Armada met regenerative agriculture](c6e03b18-3c38-4b22-a46e-8f0b0f69630d.md) · *ft*
 - [Heavy corporate AI spenders add staff faster than peers](8026eac6-16ad-467d-b8c3-c48c5af684e6.md) · *technology*
 - [Magnificent Seven stocks shed $2.2tn in Wall Street tech rotation](b90bdfcb-d773-42f7-bb5f-52dbd28b2174.md) · *equities*
 - [What would multilateral ‘AI arms control’ look like?](7aa4b53d-2e07-4971-9e30-8b0c63eb4ff2.md) · *technology*
@@ -26,32 +37,44 @@
 - [Elle review — Legally Blonde prequel is sickly sweet and stifled by nostalgia](c24fe9b1-8c1c-48d0-9d02-a57038d03bba.md) · *ft*
 - [Judges dismiss appeal to block mass claims over UK motor finance scandal](38d42d46-0bb5-4526-bc8c-32601072d637.md) · *ft*
 - [France’s diverse football factory and the struggle for national unity](248b1c95-6574-476e-9616-3a75fcce3040.md) · *ft*
+- [Putin ties himself to ruling party as war fatigue bites](2d3ab150-1253-4dc5-9319-8bbea467ffaf.md) · *ft*
+- [Labour can reform welfare without ‘high noon’ showdown, says Pat McFadden](75570d0f-39ac-42bc-8258-622a0813fc52.md) · *ft*
 - [US Supreme Court blocks firing of Fed governor](ea739335-1770-47c8-b4b6-537b481a8770.md) · *ft*
+- [Paul Singer’s activist hedge fund factory](a5412a68-6fe7-442f-b7cb-18aa925c693d.md) · *ft*
 - [Analysts’ Views: hawkish Warsh fails to spur Fed rate rise predictions](e544b9d6-0d4a-46ae-a8bf-0d14ae6da9df.md) · *ft*
 - [EU must choose which sectors to protect or face exodus, warns Covestro chief](0b7f5f75-73aa-4330-906a-eb38e3ffca3f.md) · *ft*
 - [EU and China buy time to avoid trade fight as Brussels demands deficit cuts](7a7aea1f-fbf8-4640-9a19-df545b00efb8.md) · *ft*
 - [FT Alphaville’s AI Prediction World Cup: Post-group update: Predictions are predictably hard](0ef42910-1dd7-4cba-a361-9e34df58488c.md) · *alphaville*
+- [Scottish Power calls on regulator to securitise bad UK energy debts](ae20ebe9-004b-40b2-8ab5-be985f3eae67.md) · *ft*
 - [FTAV’s further reading](25c15e1b-0698-4c1b-b786-deaf2f5f7131.md) · *alphaville*
 - [Figuring out the Fed in the ‘say less’ era](3bf7ec7e-63e4-4fd6-b43c-15259c48f3ad.md) · *unhedged*
 - [Sainsbury’s sales growth slows as consumer caution hits retailers](e30e3dcb-2506-4c48-bb70-7cdf9f6cfb8d.md) · *ft*
+- [Barclays buys Canary Wharf HQ for £750mn](9ec62f66-f4bf-4c36-9558-2b4aa3b7ff83.md) · *ft*
 - [Germany’s shock World Cup exit sparks reckoning](8fbefc96-7a0a-4559-bf64-03eb02040b5f.md) · *ft*
 - [Tech founder sentenced to 10 years in prison for Chromebook ‘corruption’](b002e0ec-5b05-4093-8bc7-3017693a1fc0.md) · *ft*
 - [EU to increase steel tariffs on trading partners](f7cc6193-7587-4ee1-8648-27ec0612cefa.md) · *ft*
 - [Local government is a mess. Here is what Andy Burnham must decide](9caeda06-c042-4680-bbd0-20b91a9de104.md) · *ft*
 - [World Bank drops climate finance target under US pressure](e025a4a1-7b24-4331-af03-70aa9a60e492.md) · *ft*
 - [The cult of Spring Court, the ultimate tennis shoe](e1f8ec59-fe53-4b70-80bf-34a1879774cf.md) · *ft*
+- [‘People don’t like change’: Mike Soutar’s advice for CEOs](478c8b83-87c2-46a1-840f-c57c4055174e.md) · *ft*
+- [Comcast’s ‘amicable divorce’ unwinds Hollywood’s corporate experiment](b6c4e4db-b8f4-4ff3-bf85-71c8a8d032df.md) · *ft*
 - [Apple and Google app store fees targeted by UK competition watchdog](2c82a371-e97a-4167-98cb-3d32d513f707.md) · *technology*
+- [America’s stillborn 250th birthday](1278f6d8-7e56-40c2-a255-0798ba96e360.md) · *ft*
 - [Battery metals futures heat up as volatility stirs markets](441173ae-125a-4c4a-baa5-97ec0fa6e2d0.md) · *markets*
 - [Gold heads for worst quarter in more than a decade as retail frenzy fades](ca75b117-f085-45be-95c1-7397d3b0797a.md) · *markets*
+- [Nigel Farage’s pay from gold dealer doubles to £22,500 an hour](9ae36caa-27c6-448b-9e26-c28002e2b63e.md) · *ft*
 - [16 summery ways to spend it in July](2f4b1523-5b28-4a96-b647-8e86d71d2a21.md) · *ft*
+- [Trump, the Fed and footnote 8 in the Lisa Cook case](c642640d-b9c2-4f7a-a5b3-1d6a35be7259.md) · *ft*
 - [Bridge: Obscured additional chances often transform contracts: learn by example](21589ff6-e894-47a2-b0d6-17fe9bf293a4.md) · *ft*
 - [Tech CEOs want AI rules — it may be too late](4e177a5c-5e47-4376-bc5f-09dfaa23c419.md) · *technology*
+- [Ukraine argues it can legally attack Russia’s shadow fleet](d0f82c05-c35f-4e0f-b452-f61dc8a7e697.md) · *ft*
 - [Donald Trump touts Supreme Court win after day of mixed rulings](e6731bd8-4359-437a-b7a1-723debf9ba4f.md) · *ft*
 - [Rio Tinto agrees new financial terms for $18bn copper mine project](e976c76a-05ff-4fc4-99f1-2c204553516d.md) · *markets*
 - [Trump ally seeks to emulate Putin to stay in power in Serbia](c13f64f7-8715-48ad-8a0a-9031a924e6ee.md) · *ft*
 - [BP deputy chief to leave company in latest upheaval at oil major](17f90a69-7c33-4b6b-a92d-eb944a101251.md) · *markets*
 - [Dressing for a warming world at Paris Men’s Fashion Week](8add6dce-b468-458b-a5c1-5287b16d354a.md) · *ft*
 - [Britain has an Oxbridge innovation problem](0180de36-7bae-4521-bcd4-aefb36cb882f.md) · *alphaville*
+- [US Supreme Court rejects Trump’s bid to end birthright citizenship](8ee00f84-762c-48a5-ac21-774e216977fa.md) · *ft*
 - [US labour demand remained firm in May](c0992852-b7f1-4f09-aef7-b630cd0dc61d.md) · *ft*
 - [KNDS struggles to convince investors to back IPO at €12bn-plus valuation](0280107c-af01-4726-8fe1-0ec21b4e5b73.md) · *markets*
 - [UK weighs intervention in Paramount’s $111bn Warner Bros takeover](a3956609-e4e3-4734-a1b4-76b484656299.md) · *ft*
@@ -82,5 +105,6 @@
 - [Alcoa strikes $4.8bn deal for South32’s alumina and bauxite assets](2ea39c2c-7b8e-4ce5-8d98-1c8c1050105c.md) · *markets*
 - [Apple’s Tim Cook holds ‘constructive’ talks with EU tech chief over ‘Siri AI’](807d25c3-f4ac-4402-b815-3aa91018237d.md) · *technology*
 - [Donald Trump made more than $1bn last year in return to presidency](dab0dd71-2d95-4838-b0df-e942f9cc5dec.md) · *markets*
+- [FT Crossword: Number 18,414](041072d1-28e9-433e-bb41-2c06350b5ad0.md) · *ft*
 - [Letter: Graduate earnings’ data is linked to degree choice](8318afb8-41ed-4692-a78d-fae79f986c42.md) · *ft*
 - [Letter: Pension triple lock is not an issue of sustainability](a8ab53d2-7311-4667-9033-5ef0259efe17.md) · *ft*

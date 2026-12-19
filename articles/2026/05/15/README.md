@@ -1,6 +1,6 @@
 # 2026-05-15
 
-148 articles · [May 2026](../README.md)
+166 articles · [May 2026](../README.md)
 
 - [US-China tensions add to growing complexity of disputes work](304a49e7-0b2b-4f35-99e0-5bf4a47c6be6.md) · *ft*
 - [Japan Inc sets its sights on global peers](395680cf-24e9-4ec5-a681-ef810e673072.md) · *ft*
@@ -10,6 +10,7 @@
 - [The growth of ‘build-your-own’ legal AI tools](cd92f4f8-cc5e-40cb-8fef-f909f81b7355.md) · *technology*
 - [Japanese text opens new legal tech chapter](8357fdf3-7131-4be8-aeb5-be5a25eeddb7.md) · *technology*
 - [Fallout from China housing slowdown grinds on in offshore courts](38df2dfe-0204-43a0-a232-92775ad3097c.md) · *markets*
+- [US law firms rethink their strategy for Greater China](24b3a9a7-7e41-4505-8b44-e63b04a385a9.md) · *ft*
 - [Australian law firms are taking a lead on navigating best use of AI](63e1f03f-9b98-4c02-a268-08e6713bd561.md) · *technology*
 - [A record of imagination and skill in unusual deals](fea72141-81b3-48e6-bd6a-7bab67d5f9aa.md) · *ft*
 - [Business of law: case studies](5a6d10b2-edae-496e-842b-d536f0cc9b9e.md) · *technology*
@@ -18,16 +19,21 @@
 - [Anthropic agrees terms of $30bn funding deal at $900bn valuation](9deae3c6-716d-4f4d-8b09-434d8519f847.md) · *technology*
 - [Tech firms set for growing sales amidst privacy fears](9b3b087b-ce74-4a75-ad42-2e0e77cee94f.md) · *ft*
 - [Letter: Before AI stories, how did you fill your pages?](0f7a2594-2741-4edf-b8c0-71e0ffc3e70f.md) · *ft*
+- [Letter: Ministers miss a trick in utilising the NHS App](8cd914bf-26c3-4fc0-8c00-d8ad466011be.md) · *ft*
 - [Letter: Banks in danger of putting capital into stranded assets](fd623387-a3aa-4537-b2bd-8585deefd6b4.md) · *ft*
 - [Letter: America’s deficits are not quite as benign as described](a169169b-a3df-4c17-83a1-bf31a2bc76a1.md) · *ft*
 - [Letter: The British electoral system — a case of plus ça change?](0195cfeb-d4ff-4df5-85dc-b1128dea3529.md) · *ft*
 - [Letter: The Met’s risk management approach to art restitution](a1f421cf-8381-464d-9e55-72f5cd67e4f7.md) · *ft*
+- [Letter: My debt of gratitude to the CNN anchor](ead4e84a-1b30-4781-9264-6dba9b421b20.md) · *ft*
+- [Letter: Streaming platforms offer brands a chance to improve TV ads](cdebd073-3dbd-48e1-9f5d-160818c2f089.md) · *ft*
 - [Is it time to worry about India’s foreign exchange reserves?](a665b727-4a08-4ee3-8c0f-a67055e52a1b.md) · *markets*
 - [Obscure Japanese stock measure widens on global hunt for AI winners](f9bffe4e-30ca-44a5-ab2f-0ed85fbf00a7.md) · *markets*
+- [The London craft hub providing ‘therapy’ for jewellers](2db48681-a4e5-428b-a692-1db81228f7c3.md) · *ft*
 - [Jewellers delve into the Dalíesque with dreamlike pieces](3ae9dbc4-991c-4f7e-bf27-ad310310f11d.md) · *ft*
 - [The draw of the sketch to illustrate the jeweller’s process](443cb7d0-df54-4c93-aa5e-1424454e857f.md) · *ft*
 - [A fine jewellery collective courting the international spotlight](6e0dd76e-f57c-4148-9292-c498c6a7f200.md) · *ft*
 - [The Belgian jewellers seeking an angle on Antwerp’s fashion fame](d851e9e1-b779-4584-afce-47c63306b289.md) · *ft*
+- [Why a watch is like a building: the lasting influence of modernism](0af0d273-3045-4c9f-acf6-bbf4bf5e4806.md) · *ft*
 - [Gulf conflict puts focus on local luxury buyers](8e8e97b6-d3a3-4206-b2b2-8e0709c389fe.md) · *ft*
 - [My Favourite Pieces: the family links underpinning Henry Holland’s jewellery collection](5a839e67-ec4d-4022-a002-9a4fd2815828.md) · *ft*
 - [Watch brands on the ball for World Cup kick-off](62875bc8-8886-4514-bf69-a00abb9d3904.md) · *ft*
@@ -43,6 +49,7 @@
 - [Boeing shares slide as Donald Trump’s China summit deals disappoint](b433d23a-ae67-488e-9ef6-78c83f443763.md) · *ft*
 - [Donald Trump undecided on Taiwan arms sale after summit with Xi Jinping](66933e51-e06d-475c-aed2-f808f9443dea.md) · *ft*
 - [What Big Tech wants out of Trump’s China visit](327865cb-ea06-4740-a7dc-390ffcebb999.md) · *ft*
+- [Should economics have fewer taboos? With Alvin Roth](a38b1b82-0aa1-4b68-baff-fb90fa0d73b3.md) · *ft*
 - [The reawakening of Juan-les-Pins, the Riviera’s sleeping beauty](c4549975-b64d-4644-a5af-2fac677a624e.md) · *ft*
 - [Photographer Matthieu Salvaing: my crazy, beautiful Camargue](9c6af29c-536f-4191-9af3-29207c70d72a.md) · *ft*
 - [Treat the Chelsea Flower Show as a spectacle, not a shop window](956e061a-0c12-4e1c-b311-380c0150457a.md) · *ft*
@@ -88,14 +95,20 @@
 - [Ozwald Boateng wants to tailor your bedtime](a1be7fcf-65c0-4129-b048-58fa3b95e01c.md) · *ft*
 - [The pure happiness of the walking holiday](fecfc571-a666-4008-8d99-ce1acae1acde.md) · *ft*
 - [No good outcomes for Starmer](d1b11416-2bc9-4092-85d8-bb2d884ee9cf.md) · *ft*
+- [The new cool of Phnom Penh](e5cb835a-ed1e-4507-a7f4-a170f9207309.md) · *ft*
 - [How to host an ‘English safari’, with the Public House Group](dcd3fc64-3b88-4836-bf66-4a8b645c5c90.md) · *ft*
 - [Chasing Utopia review — former Google exec warns against AI in measured documentary](6999a9cc-3669-467b-92d8-a3ee999968ea.md) · *technology*
+- [Yemen prisoner swap boosts Saudi push to keep Houthis out of war](7ad9cfa0-037c-4e32-bbe0-9b6f8734bfbb.md) · *ft*
 - [Schroders plans to exit China mutual funds business after just three years](af307ee3-1b50-436e-a2a2-70a197ab5c4d.md) · *markets*
+- [Rise and brine – 23 olive-inspired buys](b99b49b6-6ab8-4df8-9fdd-24876a26a216.md) · *ft*
 - [Is culture really as good for you as a workout?](64d98a2f-28ad-433a-9844-10068ad132e2.md) · *ft*
 - [Burnham eyes Labour crown as Starmer clings on](7a8ae90b-a754-4e63-a53e-030edfc0b411.md) · *ft*
 - [Elon Musk’s X promises stronger action on illegal hate and terror speech after Ofcom probe](ef82f383-81c0-4dbd-8a1c-81f9020b6761.md) · *technology*
+- [The folk singer whose voice was stolen by AI — and how she fought back](4bb4347b-1c58-4eb1-9b2e-2003b5cb2edb.md) · *ft*
 - [Binary Puzzle Number 109](e13b4e12-f2e3-4a95-819c-6a6de2bd6e0d.md) · *ft*
 - [Mini Crossword Number 109](8025a94a-b4f6-4777-b0b5-8a43bda939ec.md) · *ft*
+- [Said the Dead by Doireann Ní Ghríofa — a seance at the asylum](defa9bc9-e9f2-46c3-86a3-57918648d114.md) · *ft*
+- [Word Circle Number 109](e7ac2ff9-641a-4c3c-8bc8-6e7d6a6c708c.md) · *ft*
 - [A first look at the reopened Benton End garden](c51c318d-7c22-4daf-aa52-8d91ed7599de.md) · *ft*
 - [WallStreetBets versus the SEC](9cc70c08-6ee8-41ee-9be2-194b2de9deff.md) · *alphaville*
 - [The dawn of 24/7 solar power](b5c53f48-0f8c-4ef8-9152-53feffe60461.md) · *markets*
@@ -106,10 +119,12 @@
 - [Trump discloses hundreds of millions of dollars in trades in first quarter](f9213bec-28ca-4930-bae8-1379abc851f7.md) · *ft*
 - [FT Weekend Quiz: en brochette, Ben Solo and Slow Horses](b2992f8a-85f1-47c8-b849-de9136672973.md) · *ft*
 - [FT Weekend Quiz solutions](f73e0916-b02a-4260-b753-ab2cc5065749.md) · *ft*
+- [Britain’s padel boom attracts novice investors](26b507ee-e5db-4101-a13b-dd8447bbf302.md) · *ft*
 - [FT Weekend Magazine Crossword Number 793](e2ddc324-80aa-46b4-a503-b880b78998ac.md) · *ft*
 - [Labour’s faultlines are back with a vengeance](1ecb7b9e-bdc2-4671-ac88-9da63697e165.md) · *ft*
 - [BoE’s Pill votes for a free return path back to earth](8a47c39e-4ac2-424b-b2d1-e0513ae0cc8e.md) · *alphaville*
 - [Russian missiles used in deadly strike were built this year with western parts, says Ukraine](c48c2190-f0f3-485d-a0bb-da56fe8c094d.md) · *ft*
+- [Gerrymandered America](78e27853-9b26-4e69-83e8-6c8901aa5a60.md) · *ft*
 - [Global bonds tumble on fears of inflation shock from Iran war](02015e49-fe11-488f-9e45-9fe70943d155.md) · *markets*
 - [Starbucks to take $400mn charge as it cuts more corporate staff](2ae677ec-73be-4be1-8158-f56633cf0708.md) · *ft*
 - [Nobel laureate Al Roth and the economics of organ sales](4795aab2-542f-4a07-a6d5-e1c671845b47.md) · *alphaville*
@@ -117,6 +132,7 @@
 - [Are we thinking about AI and productivity all wrong?](197acda2-028f-484e-9489-140443289bbf.md) · *technology*
 - [What did Donald Trump achieve in talks with Xi Jinping?](7ae6a01d-df8d-4148-8424-27272e63939d.md) · *ft*
 - [FTAV’s Friday charts quiz](7e2fb3e8-cb91-4428-9ba2-0da79f95d1e4.md) · *alphaville*
+- [Germany’s Friedrich Merz says he would not want his children to move to US](123f2c88-459a-4991-afb6-bbaa0dbe97fd.md) · *ft*
 - [Voters expect a prosperity our politicians cannot deliver](6f81f991-7c09-46ea-8c88-18fc0436d0df.md) · *ft*
 - [Small financial group close to Trump family plots $200mn Venezuela Spac deal](7e477ce5-2096-4650-82ec-537febaea054.md) · *ft*
 - [All of a Sudden film review — three-hour care home drama is already a Cannes standout](c501338f-4c3f-43de-9b4c-a328132f3dba.md) · *ft*
@@ -128,6 +144,7 @@
 - [Peru run-off pits autocrat’s daughter against leftwinger](5332646a-8c75-4c4b-9b97-e664ebdf9bd1.md) · *markets*
 - [Party time for stock markets cannot last for ever](87c5ebda-a18e-4eeb-8298-d13bdacf4d50.md) · *markets*
 - [Directors’ Deals: Softcat finance chief buys in ahead of AI boost](64e73404-dec9-49cd-9292-4a4e60a15e48.md) · *technology*
+- [Stockpickers: Victrex, Marston’s, Vodafone](c8e02e5f-b7fd-4293-9186-0cc3671b9967.md) · *ft*
 - [A cold peace between the US and China is good enough](63aa35fe-91cf-45db-ba11-2d2e2b23b2a0.md) · *ft*
 - [Xi, Trump and the Thucydides trap](09e3a61b-505d-4685-a2fe-99a446f0a865.md) · *ft-view*
 - [Crypto CFDs are here save the City, apparently](69d381ff-162d-44ae-beac-f5166017c944.md) · *alphaville*
@@ -142,6 +159,7 @@
 - [FT Crossword: Polymath number 1,387](20d6b45d-bb39-4880-b4af-bdfae607a359.md) · *ft*
 - [Letter: Markets don’t exist in a liminal cosmic space](86ccc488-63b2-4afd-9a37-2892d4675a06.md) · *gillian-tett*
 - [Letter: Doing the Vatican rag!](0e2114d1-bb58-4159-8cab-eacdbc6cef5c.md) · *ft*
+- [Letter: New York Metropolitan Opera’s fickle fans](1cd8d6a2-fbce-4ed7-8165-dbc1c5ececc2.md) · *ft*
 - [Letter: So who will be licensing the Trump trademark?](b6e5dacb-7bcd-4d44-9613-cd99767f0e66.md) · *ft*
 - [Letter: Putting the cost of the Iran war in some perspective](3eb07ec5-b54b-4439-b636-718f32846179.md) · *ft*
 - [Letter: How student dissertations are now alarmingly shallow](479a88bb-e007-43a7-b05a-0d5ddcba6487.md) · *gillian-tett*

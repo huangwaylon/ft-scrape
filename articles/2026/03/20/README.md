@@ -1,6 +1,6 @@
 # 2026-03-20
 
-160 articles · [March 2026](../README.md)
+161 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,323](be533230-c8d1-48bd-9c26-4e1b4dc52fd9.md) · *ft*
 - [Supermicro drops 33% after co-founder charged with smuggling Nvidia chips to China](d605ebac-bfae-4cec-a7d9-8696f2a5d748.md) · *technology*
@@ -42,6 +42,7 @@
 - [Edward Jones insists AI will not replace its $2.5tn financial adviser network](255db77a-a48e-4952-b135-c6db334ded63.md) · *technology*
 - [The case for slicing up consumer conglomerates further](3b9c6e0e-e147-4c49-8601-6d7c074109ff.md) · *lex*
 - [Could the US really release more of its strategic oil reserves?](2b002c54-1f05-4366-a0cd-23dcb4e11f12.md) · *alphaville*
+- [Big Brother is watching at JPMorgan](af9de7e7-381d-43ea-8422-68411ec9cfc9.md) · *ft*
 - [Transcript: The ‘Armageddon scenario’ for gas markets](83d9e1aa-decd-491c-9c40-4a558770baf9.md) · *ft*
 - [EU agrees on review of emissions trading system as energy crisis bites](34cc13d5-df6e-4621-a459-0f63f79f2070.md) · *markets*
 - [Interest rates take fright](20436045-b303-4f92-9647-91208661a186.md) · *unhedged*

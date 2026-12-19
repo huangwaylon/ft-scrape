@@ -1,31 +1,41 @@
 # 2026-06-08
 
-72 articles · [June 2026](../README.md)
+97 articles · [June 2026](../README.md)
 
 - [Chips, ships and guns: South Korea booms on AI race and global conflict](208d2ed8-78f3-471f-839a-55d69a3a8a9b.md) · *technology*
 - [Letter: Past lessons on helping young people into work](225658f1-05c5-4e31-9366-91cdc3546c2b.md) · *ft*
+- [Letter: Little wonder American youth is turning to the left](d8bc8d94-052c-441b-b0d6-767109045753.md) · *ft*
 - [Letter: How the UK can fund a homegrown AI champion](f4324aeb-9c73-4e5b-b0b6-3b54b382fa4e.md) · *ft*
 - [Letter: A bold proposal for Anthropic’s flotation](66b28487-20a2-4eac-924a-43d35662e599.md) · *ft*
 - [Wall Street rebounds as traders race back into chip stocks](2f0f727b-5315-445c-b8f1-6aa65bd7474c.md) · *markets*
 - [Explosions heard in central Tehran as Israel and Iran trade air strikes](092e2c2a-2f3e-4139-83e8-06e066f76946.md) · *ft*
 - [How to chair a board in the post-governance age](20462c50-f0bf-4d2a-870b-15c2df2c364d.md) · *ft*
 - [Xi Jinping lands in North Korea for Kim Jong Un meeting](1a538fdf-a404-4ef6-97f5-92be9176ee2e.md) · *ft*
+- [China’s President Xi visits North Korea to talk nuclear programme](4a2e3b9d-46cb-4853-acfa-5f1d1b3405a3.md) · *ft*
 - [Berkshire-owned railroad blasts rival mega-merger](5f3f13f8-8ad1-489e-b3ce-123c42c48841.md) · *ft*
+- [I tried on 54 swimsuits and bikinis so you don’t have to. These are the best . . .](1a78c148-5d31-498e-b594-9e4767fb71d5.md) · *ft*
 - [Are people really making $500k a month on ShopMy?](11f3e2f3-0e92-4464-bbc5-31c0ecd97a00.md) · *ft*
 - [SpaceX IPO will not break capital markets but add to strains](0afe31df-9f7a-4768-9c58-825bcafa9258.md) · *equities*
 - [Software buyout deals collapse to lowest level since pandemic after AI rout](c7db2d6e-8dec-4de0-9f1c-f73f7e905387.md) · *markets*
+- [How Helen Frankenthaler became America’s grande dame of abstraction](3dc3f6a2-48ca-4a2a-aa86-45da89b742eb.md) · *ft*
 - [What to tell your children about climate change — four notable new environment books](a5d866fa-c37d-4c1a-b6f0-b10e35e4f07e.md) · *ft*
 - [Hg-backed Gen II targets $6bn sale](8e88675d-919b-4f72-9da9-7a9640957784.md) · *markets*
+- [Will the UK embrace electoral reform?](abd034c8-596d-4316-9d2b-a212edd90320.md) · *ft*
 - [New AI espionage powers trigger Putin camera scare](6f4d806c-eb22-4c32-8352-b82692d30e9f.md) · *technology*
+- [Ebola and jihadis threaten Africa’s oldest national park](1560124d-d3fa-4184-873b-c609dae8f00e.md) · *ft*
+- [The Obama Presidential Center — what is this forbidding monolith trying to say?](40bdafa9-b429-4c60-bd86-d24954852dcf.md) · *ft*
 - [Steel tariffs will delay housebuilding, warns UK construction industry](d6f9d15e-2309-4340-bc63-abbdb69f2c1e.md) · *markets*
 - [European drivers cut back on fuel as energy price shock bites](1a5d0e28-26c2-4baa-a932-3efc4de0699d.md) · *markets*
+- [Top health official had close ties with Palantir partner at time of NHS contract](747ea340-2170-4567-93a0-7fd4b32885c5.md) · *ft*
 - [OECD chief urges governments not to go it alone on digital taxation](3bd21dcb-d291-4e8c-8038-27874ad56a04.md) · *technology*
 - [Alice and Steve review — age-gap comedy is likeable but confounding](a5816560-74e3-4720-a501-c774f9a018a2.md) · *ft*
 - [We must not grant AI agents legal personhood](b8cc4bf4-6d3c-4974-8428-9a091983c473.md) · *technology*
 - [A ‘big bang’ reversal of Brexit is both unrealistic and unnecessary](1d6953e2-2b63-4564-9b19-3f56eb8b825d.md) · *martin-wolf*
 - [The World Cup offers pubs a chance to change the story](3b4bd285-b53c-482b-9164-d14edefe6f8d.md) · *lex*
+- [United Airlines boss puts Rolls-Royce ‘in the doghouse’ over contract spat](15746b64-47bd-4be3-b275-bd2ea662f016.md) · *ft*
 - [What the MPC is really debating at the Bank of England](646cb006-c58d-4384-8d9d-b00d3304aaea.md) · *ft*
 - [UK AI start-up PhysicsX hits $2.4bn valuation following Temasek-led deal](b2d891c9-3715-484f-9417-f9d4574e1c29.md) · *technology*
+- [Fashion designer Nili Lotan’s Tribeca](e77383bd-4444-4dda-8122-cec579e0e253.md) · *ft*
 - [Has Strategy lost its nerve?](a3f2bddf-b1b0-45c2-b800-401b9540a2c9.md) · *alphaville*
 - [Intesa gatecrashes rival’s bid for Monte dei Paschi with €30.6bn offer](64cdd219-a131-46a0-946b-36922bbf4767.md) · *ft*
 - [Did jobs just kill the bull market?](86503ff9-3535-48bf-bc2d-75d8dafb02f1.md) · *unhedged*
@@ -35,6 +45,7 @@
 - [Elon Musk’s SpaceX courts retail investors](08b662ba-8bcc-4f62-af93-8fef21803ce2.md) · *markets*
 - [Armenians back pivot from Moscow in Pashinyan election win](ca11d1cc-086d-4d2e-b837-1118692a19a4.md) · *ft*
 - [Raiding infrastructure budgets to fund defence stores up trouble](a1a0b1c0-cf5a-4285-baee-68edb01f0c5f.md) · *ft*
+- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](0d7b1537-da47-497f-9721-786b2f181f91.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](0f71b2ab-dce3-45b9-9679-bf899f264270.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](292a8feb-a25a-4dd0-b9b3-7f82961cb018.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](2c916bfe-b956-43ea-83db-b43c0dd5143c.md) · *ft*
@@ -42,17 +53,29 @@
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](38815a5a-9f08-4e46-b967-7a41755074f9.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](5c7ec710-e208-4a4d-b137-3776af711975.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](7999c308-f59c-4afe-a404-538457c666eb.md) · *ft*
+- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](8fab8266-b4dd-436b-b082-871cbc68f887.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](8fd3f468-1b9c-499d-9cca-c71b1358d8e5.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](aaa6f3c5-2997-4496-b6d4-5db78e9d77ea.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](b781785a-a2ad-4b1f-9353-18c67d5f9230.md) · *ft*
+- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](c7846f62-9972-429a-9c4a-44474ed94125.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](d97c7243-19a2-49da-9e10-a565a2204bc0.md) · *ft*
+- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](e1a6d80e-afdd-4e9f-a3d2-618ff990b481.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](e24e0756-c31c-43fc-b5da-835bc1eb04dc.md) · *ft*
+- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](e59540c2-ddd9-49c4-ab43-882c460a4fb3.md) · *ft*
+- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](ec44ec56-3ddd-4c9f-92d9-bceb6ef2f891.md) · *ft*
+- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](efe3ee1b-acc0-4721-813a-a13b327d9d09.md) · *ft*
 - [Blackstone looks to sell $2bn of stakes in private investment funds](98ccabf5-229f-4a47-b125-7c4538a6ee3f.md) · *markets*
 - [Five ways to boost your motoring experience](3923b862-702e-42fc-9f05-991759e0db45.md) · *technology*
+- [Canada tries to edge back into US trade talks with Trumpian sales pitch](f59a4a99-6eef-4b42-b3eb-a70136d9e887.md) · *ft*
+- [Switzerland weighs Franco-Italian alternative to US air defences](730666c8-0821-4e7f-a928-74a3ff973492.md) · *ft*
 - [Those World Cup economic impacts in full…](2ae9ebd5-f50c-4790-882d-d358d5977aae.md) · *alphaville*
+- [At this year’s Art Basel, only the spectacular will do](1d7af7ac-3377-42f5-9140-3695671930eb.md) · *ft*
+- [Netanyahu’s grand strategy is coming apart](bcef9707-aba6-42d2-8d35-3bd8c4fa9c9c.md) · *ft*
 - [Beastie Boys’ Mike D is on his first solo tour — is it sure shot or sabotage?](02c44b2c-1ffd-4e9b-9c1c-f96f174160b7.md) · *ft*
+- [Donald Trump’s replacement tariff wall continues to rise](ed7c8cb6-821e-47f3-80c0-463f4bca6e3e.md) · *ft*
 - [Why private equity in football can still be a winning proposition](3e2700d2-df21-4c68-baf7-78645f2bb6dc.md) · *markets*
 - [Turkey probes 95-year-old Rahmi Koç over ‘derogatory’ joke](2024187e-581e-4cef-a4d1-0807ac833eb6.md) · *ft*
+- [People are starting to eat the rich](2e700167-3972-46e7-8caf-cdb09323dd88.md) · *ft*
 - [Uber’s pursuit of Delivery Hero faces fresh challenge from Saudi start-up](f66cd84b-eabf-4c3e-9f18-d480054b3e3a.md) · *technology*
 - [FCA seeks High Court injunction against Neil Woodford over new online service](e1078c34-d1f4-400f-9735-47522c5c1d10.md) · *markets*
 - [Berlin pulls plug on Franco-German fighter jet](c13f2931-f2b5-49f7-93ef-b605c22547de.md) · *ft*
@@ -60,6 +83,7 @@
 - [And the FTAV charts quiz winner isn’t…](3bb18c99-0d65-45e6-96c1-11dc61cfad71.md) · *alphaville*
 - [Lebanon’s intractable crisis pulls Israel and Iran back towards war](7a96137c-63ce-4115-a362-f36fe68a1469.md) · *ft*
 - [We need to learn how to argue with AI](d2d8f531-2833-4edc-9107-7bb73d9f0c4b.md) · *technology*
+- [London mansion with mystery owner close to £190mn sale](25d17fa6-dbb4-42c5-9a5a-837b7c3a2d27.md) · *ft*
 - [Atonement theatre review — ambitious adaptation can’t match Ian McEwan’s masterpiece](bb0d7367-4424-46c8-bfa9-0c2d901693c6.md) · *ft*
 - [Brexit: A Very British Civil War review — a maddening account of how we got here](fa984a22-556a-4d9b-830b-6d7fd51e9574.md) · *ft*
 - [Israel and Iran halt counterstrikes](700c27f3-6768-4c7a-86bc-ca847de9df55.md) · *ft*
@@ -72,5 +96,6 @@
 - [Apple unveils ‘Siri AI’ in challenge to rival chatbots](28205edf-baeb-4b97-a89d-e9f4838ff6ff.md) · *technology*
 - [Why Singapore wants to create an Asian BlackRock](5e8b0cb5-af9e-4960-a268-18979ea06279.md) · *markets*
 - [OpenAI files to go public in blockbuster Wall Street listing](a347e00a-2952-41ad-9f12-88c01ba199d6.md) · *markets*
+- [FT Crossword: Number 18,395](09d07830-b713-426e-93e8-97e62eaae9c2.md) · *ft*
 - [Unpaid carers could get maternity-style ‘right to return’ to work](abea5595-8e8e-406e-9eff-98e82d8e085f.md) · *ft*
 - [Apollo and Blackstone raise $35bn in chip financing deal for Anthropic](c49e0eff-0776-4103-8eaf-1b049fbf9d3f.md) · *markets*

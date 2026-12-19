@@ -1,22 +1,48 @@
 # 2026-09-05
 
-18 articles · [September 2026](../README.md)
+44 articles · [September 2026](../README.md)
 
+- [Letter: How incuriosity was the making of Mussolini](94549ada-3087-4257-96fe-79017d791044.md) · *ft*
+- [Letter: New Jersey — ‘birthplace of American motion pictures’](4d346b2d-9643-47f8-922f-09283123a7a6.md) · *ft*
+- [Letter: An insight into why richer nations want more services](c95abed0-69f2-4acf-810f-658689e71ddd.md) · *ft*
+- [Letter: Was that a Moses message on front door security app?](c338107a-311b-4b69-966e-a2b787c8a1c1.md) · *ft*
+- [South-east Asia choked as Indonesian wildfires and volcanic ash spread](0f3b5dea-b0d9-49ec-9b06-a86e389c4fbd.md) · *ft*
+- [Extended chat: Top US trade official defends Trump’s record](301d0c66-38fa-4020-acf4-fc9f5547e783.md) · *ft*
+- [Twin guest bedrooms are now twice as nice](b927dc61-03a8-43cc-8505-9e9979dfe532.md) · *ft*
 - [‘RAMageddon’ hits consumer electronics as AI drains chip supply](ea9a9dcc-b1df-49b0-b80c-f320161b9efa.md) · *technology*
+- [Nick Foulkes and Diana Picasso ask the bullion-dollar question](b4610a61-2296-4303-b7c8-b9002e1e9f49.md) · *ft*
+- [Where to stay in New York this autumn](031df523-ced3-4d0e-b34b-dde45e37abba.md) · *ft*
+- [How 9/11 changed the Manhattan skyline forever](2f1fcb00-e616-4eac-9ba5-d5f753d57196.md) · *ft*
 - [EU counterterror envoy urges pressure on social platforms over youth extremism](18900164-fa33-4d6d-a39e-6898043cd62f.md) · *technology*
+- [Queen of crime, queen of the camera — the revelatory photography of Agatha Christie](1dbd16e2-5ca1-4f87-8910-629be6407e4f.md) · *ft*
+- [What happens when the future gets old?](6c42b0bf-ae6b-4461-9339-efa53c14d6a5.md) · *ft*
+- [Why open a London jazz club in 2026?](e174b6da-8e87-41db-9ca3-3539d32ad142.md) · *ft*
+- [‘Some Italians will be furious about this. Let them rage’ — Jay Rayner reviews Celentano’s in Glasgow](bfe56b2d-321a-426f-9fb8-68d79cf6a61b.md) · *ft*
 - [Gadgets to get you off your phone](a85483f0-c507-468e-a2a6-1fab11bfa093.md) · *technology*
 - [The repo market is the ‘dark matter’ of finance: powerful and perilous](8a7e8202-d800-4fb1-a8f0-eeb4536578f7.md) · *markets*
 - [Meet the office influencers](535b7f38-4528-404c-afad-7aa1cef40918.md) · *ft*
 - [US Republicans revolt against Flock AI surveillance as tech backlash intensifies](b207536e-6def-4080-878f-d0eba61d11e0.md) · *technology*
+- [HMRC considers criminalising ‘reckless’ tax mistakes](676ae308-3609-4fb8-881f-0e5e3a1af0ca.md) · *ft*
 - [Jay Rayner: the British genius of things on toast](50555a66-1704-40ad-a093-c1c97796fd41.md) · *ft*
 - [Rerun or sequel? Naomi Klein and Astra Taylor on end times fascism](bd134250-00d8-4bfd-bf4b-d32479ac0fed.md) · *ft*
 - [‘In search of a better time’: a Gen Z response to digital slop](32006b7d-3a33-43b1-9297-d66551dd9f75.md) · *technology*
+- [The Gloria Steinem I knew](013487b2-c312-4d96-81e0-48da1d6f3945.md) · *ft*
+- [Camaraderie and nostalgia: how Germany’s far-right AfD is winning the east](bf518b6c-ca5c-49d3-b16a-4aa5bcf25ed9.md) · *ft*
 - [The other side of the 1990s](845a0760-cf73-4e06-b378-233123361a50.md) · *ft*
+- [What would Socrates have done with the new Dyson toothbrush?](3c2b0af5-2d09-4ead-a089-82287f63d11c.md) · *ft*
 - [The gloves are starting to come off in markets](d3f7a1a1-7fc1-4349-a202-a6fee6ef4a5b.md) · *equities*
 - [Uber picks a side in driver vs robotaxi wars: its own](18639405-0e49-44e5-be69-cd7988cbdf27.md) · *lex*
 - [Ryanair’s cuts have done other airlines a favour](37186fb1-5b49-4242-a7c1-4ef06ecfc811.md) · *lex*
 - [Jefferies fund caught with $500mn exposure to second alleged invoice fraud](6bde3e74-9a7c-4528-9b9c-42a14eec0414.md) · *markets*
 - [Design special: London 2026](f418efa4-40ac-45e5-9a1c-593790610920.md) · *ft*
+- [The NBA drops the hammer on Steve Ballmer](9876d74e-ab17-4b15-a129-2de0c030b1b7.md) · *ft*
+- [Masked protesters block Dover port roads](53751b68-5af6-42ec-9d93-bf3daee6acdd.md) · *ft*
+- [Europe Express: faces of the ‘new right’](dd2069b2-9fa0-4b87-95dc-cd7ee75f3096.md) · *ft*
 - [Treasury sell-off piles pressure on weakest US borrowers](6e096712-5abe-48c5-8e4d-c0042f947639.md) · *markets*
+- [‘Sowing doubt’: Trump’s attempt to change voting causes chaos for state officials](47ac914f-ab0e-441b-9152-9ef06dc17741.md) · *ft*
+- [Jenrick seeks to get Reform back on track with tax pledge](82c20c2f-a3d2-45c0-be50-2bed0bfb52b0.md) · *ft*
 - [US strikes three Iranian oil tankers in response to attacks on warships](7c7c07db-cde5-474d-9a20-8e2c2f273d4e.md) · *markets*
+- [Russia-Ukraine peace talks could begin next year, ex-MI6 chief says](4826a106-9cd4-45bc-8436-69e2519d0205.md) · *ft*
+- [Trump and Musk Super Pacs boost spending on midterm elections](d8fa06e5-5929-47c9-815c-47d2221fc9e9.md) · *ft*
 - [US regulator sues ISS as it steps up scrutiny of proxy advisers](ecab45a4-6786-4151-a998-f64279457435.md) · *markets*
+- [Sunday Number 161: World Puzzle](a817b9da-f760-40b0-a7e9-1ee87ea3c878.md) · *ft*

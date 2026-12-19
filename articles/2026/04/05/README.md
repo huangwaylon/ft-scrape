@@ -1,6 +1,6 @@
 # 2026-04-05
 
-27 articles · [April 2026](../README.md)
+28 articles · [April 2026](../README.md)
 
 - [India’s Narendra Modi faces pressure over Iran war in tough regional polls](71c1cbf2-bbcd-45f5-badb-2b1fafaa60d1.md) · *ft*
 - [Business leaders now have ‘permission to be the assholes they are’, says Brené Brown](d296b140-4018-45d0-8770-e5e1a00db698.md) · *ft*
@@ -8,6 +8,7 @@
 - [Good news for CEOs with foreign accents](7a5c9f8d-9bd7-4f43-8091-250d289e0434.md) · *ft*
 - [‘Police were never designed for this’: Pioneering UK force rethinks approach to domestic abuse](4d007319-e171-40eb-bbb1-989d03656434.md) · *ft*
 - [US payments group with $20bn market value aims to boost UK truck electrification](58d6787e-847c-4138-973e-fe2a7237146c.md) · *ft*
+- [Renters’ Rights Act brings big changes to UK property market](a06b749f-b914-49fe-9dcb-6b70aa3e3cc6.md) · *ft*
 - [Campaign to curb cars in Berlin sparks uproar ahead of election](8ac85c84-7947-4ed0-8c41-12733b71c88d.md) · *ft*
 - [Zimbabwe’s ‘Crocodile’ leader eyes role as president for life](8b0c2a98-2bce-4557-bf5d-20b144ee54f6.md) · *ft*
 - [UK courts Anthropic to expand in London after US defence clash](6bfd7b59-5e63-4a4d-ab55-7c2bd39b05a5.md) · *technology*

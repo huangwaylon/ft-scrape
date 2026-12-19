@@ -1,6 +1,6 @@
 # 2026-03-21
 
-62 articles · [March 2026](../README.md)
+65 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,324](37d75a75-9dba-4660-961f-b6e6fffe4e0a.md) · *ft*
 - [FT Crossword: Polymath number 1,379](ec9cc250-84e0-4351-b804-ce325d42979d.md) · *ft*
@@ -37,6 +37,7 @@
 - [Why does everyone have a ‘dad eggs’ story?](223439a8-572f-463f-b5fa-6af25c1b374d.md) · *ft*
 - [Cecily Brown: ‘Painting happens very quickly; often I don’t know if it’s working’](a784c877-2121-42ca-b3af-3631a86679e8.md) · *ft*
 - [Can Jemima Kelly recreate Martha Stewart’s mythic midnight dinner party?](7a2284b1-7c37-40f4-ac07-d1666d04f5ac.md) · *ft*
+- [Several projects in Starmer’s flagship ‘new towns’ programme deemed unviable](40858363-2ae8-4155-971d-7b30e3f816ba.md) · *ft*
 - [The new old world](a42eab06-4e4a-4a7d-8b96-51b832da379b.md) · *ft*
 - [‘Vladimir’ and the enduring appeal of campus satire](280654f6-4cc8-4903-91fb-0491bbdb2d79.md) · *ft*
 - [Britain must be more vigilant to the risk of sabotage by hostile states](720543d3-bdfc-4008-b64d-5a8abbdb0d61.md) · *technology*
@@ -56,11 +57,13 @@
 - [Energy crisis upends Rachel Reeves’ growth plan amid hints of recession](b018297a-9736-4a07-9b3c-0c06abdfbbe4.md) · *ft*
 - [Iran lets grain ships through Hormuz to shore up food supply](ff30a226-33cc-45fd-9614-1bf34767732d.md) · *markets*
 - [Transcript: The AI revolt in Maga-land](9c1eea5e-a8a0-4c79-b394-fab5541037c9.md) · *ft*
+- [Sir James Dyson tackles rugby](832db966-ae06-4015-85d7-22e4d7495465.md) · *ft*
 - [Chart of the Week: Global rates show deeper war fears](9ed954dc-2ddc-4fc7-8639-458945a4a13b.md) · *unhedged*
 - [US fertiliser bosses cash in as Iran war boosts shares](3dedd998-228e-4a24-b813-df324b4a25fa.md) · *markets*
 - [Canada’s oil producers in line for C$90bn windfall from Iran war](81fa6ad2-7971-4177-9230-5cdb96e91004.md) · *markets*
 - [The Iran war has made clear Europe’s role as bystander](fed98972-9f46-421f-9415-154afbc6f9b5.md) · *ft*
 - [HTSI editor’s letter: an ode to the odeon](a03c4454-ec08-49be-b5c5-d5ae6cf0d30b.md) · *ft*
+- [How the FTSE grew comfortable with bumper pay for bosses](0175aacf-864d-4e29-ab9c-dc555b39c759.md) · *ft*
 - [OpenAI to double workforce as business push intensifies](7ffea5b4-e8bc-47cd-adb4-257f84c8028b.md) · *technology*
 - [Jay Powell extols ‘independence and integrity’ after latest attacks by Trump](2bbf78eb-3e3f-4dbe-a404-2cde327e043d.md) · *ft*
 - [Robert Mueller, former FBI director who led Trump inquiry, dies at 81](368059cb-ad49-495e-aefb-01288bd45a15.md) · *ft*

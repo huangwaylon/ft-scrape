@@ -1,36 +1,59 @@
 # 2026-09-21
 
-39 articles · [September 2026](../README.md)
+65 articles · [September 2026](../README.md)
 
+- [Letter: Another benefit of homegrown companies](3d6a430c-5df9-4dcf-9ab9-2014ba546b82.md) · *ft*
+- [Letter: Why Brazil has such a beef with EU import bans](5dbd2ddc-eabc-41f2-8864-b02a411c806a.md) · *ft*
+- [Letter: Irish golf links — a legal snail’s trail for Trump foes?](0c7d82c5-9dcb-4299-a526-64613dffa427.md) · *ft*
+- [Letter: Science fiction becomes climate change reality](f17b105a-e3e0-4b95-a14a-b0df24f224e8.md) · *ft*
+- [Letter: Navigating without GPS? I did exactly that in the navy](51a3caef-6f47-4bd2-9a1e-8d5a9017ffc2.md) · *ft*
+- [Letter: Warsh accedes to the inevitable in raising rates](ed5337fa-d98d-4f93-84fc-f71cb280f438.md) · *ft*
 - [Scott Bessent hails US-China AI dialogue ahead of Trump-Xi meeting](d29d769e-039c-4d11-9152-e63ccd397b32.md) · *technology*
 - [Nik Storonsky’s plan for Revolut: a global bank with ‘effectively zero risk’](df52a49a-ab6a-4997-a609-169e830a26fa.md) · *markets*
 - [Investors need to know you are ahead in the race to destroy humanity](780c0432-22ea-48a6-9346-4f3f3687ac1c.md) · *technology*
+- [Where do the A-list eat now?](70751e2a-8af8-4eaf-b94a-d18ccd932a60.md) · *ft*
 - [Grant Thornton boss defends private equity ownership](3ce6132f-d2c0-4bdd-b995-628aa2da25d2.md) · *markets*
 - [Fed and BoE step up scrutiny of bank exposure to trading firms after Jane Street loss](f1d9d398-0666-44cf-96f4-390e6c3f5173.md) · *markets*
 - [Lex in depth: Anthropic at $2tn isn’t far-fetched](01a7b883-452c-4902-b40e-e3957de5d89e.md) · *technology*
+- [The Strangers by Naomi Alderman — the monsters in the garden](b1da7a99-bb1d-4ccd-bac8-12c3a2ca48ba.md) · *ft*
+- [The cartel civil war tearing apart a Mexican state](f2dca0b0-6387-4022-8dba-dc8015823dfe.md) · *ft*
 - [Why the world’s hottest stock market is a national liability](6f0ceb7d-597d-4c83-ac8b-0fe7c8bd74f9.md) · *markets*
 - [Fuel subsidies weigh on public finances as energy crisis deepens](2cf96368-8f17-4b5d-88e0-9c5e4058ffe4.md) · *markets*
 - [AI in finance must be policed differently](fdb3a153-4b10-4ac0-987a-c4e0b02a5b3a.md) · *markets*
 - [Carlyle’s stalled Lukoil deal leaves refineries idle in tight market](708699ba-442b-46a2-9de7-805fb3ddaf24.md) · *markets*
 - [Volkswagen ejected from European blue-chip index in blow to crisis-hit carmaker](188611f3-2536-4bed-a2c0-bbc074e6f783.md) · *markets*
 - [Octopus still won’t give investors their money back](13cb8980-e8fa-4848-953f-8aa6e98ca219.md) · *alphaville*
+- [Vienna and Rome spearhead red tape bonfire to boost EU competitiveness](9bb5f4e4-0dc5-4e89-98d5-14e9a4c4dd91.md) · *ft*
+- [Pakistan arrests Imran Khan’s sisters ahead of planned protests](25b425db-9675-41f4-8fc2-f4ebe2287443.md) · *ft*
 - [Nepotism at Berkshire](9f3fd7bc-ca51-4401-8f63-b6b25e88621f.md) · *unhedged*
 - [FTAV’s further reading](3b646756-12bc-442f-b77b-6583cee6de46.md) · *alphaville*
 - [Trafigura to float supertanker arm in first IPO of a business](a1c9d298-8af9-4cf4-9c47-e2eb50cd03d9.md) · *markets*
 - [Chinese rare earth shipments to US drop ahead of Trump-Xi summit](eeef7db4-b26d-426f-896b-f7b95bb84223.md) · *markets*
 - [Rising bond yields should prompt central banks to tighten further](984d32cd-184a-4334-8b40-93608c8c0fbc.md) · *markets*
+- [Banks face regulatory barriers to rapid AI reform, says SocGen chief](23398237-6cfb-436a-bb68-b991dc415088.md) · *ft*
 - [SoftBank launches one of biggest junk bond deals to fund OpenAI bet](4e7004b7-d262-40c8-b979-fdf7f237adda.md) · *markets*
 - [Meta leads tech rally as oil prices fall](18f9e0ac-b7d9-4648-803f-3e894990c626.md) · *markets*
 - [Digital euro makes debut in wholesale financial markets](9f57e612-1068-43ab-889a-febad1602c4a.md) · *markets*
 - [How TikTok creators are cashing in on the Lindsay Clancy murder trial](1053717b-be89-4044-bf43-59603247dd3f.md) · *technology*
 - [Donald Trump presses Volodymyr Zelenskyy to stop hitting Russian refineries](adb80fa3-b54a-4b3d-8ed2-0ebe55a5e05e.md) · *markets*
+- [CNN, MS Now and Politico to sue Trump administration over White House ban](63140a82-8af6-4af8-90bd-0325c5724e74.md) · *ft*
 - [Meta gives union access to recruit UK staff for first time](f9ddd64e-1656-4a15-a67a-f68087cefa79.md) · *technology*
 - [Saudi wealth fund presses LIV Golf’s saviour to prove its commitment to tour](b0125efa-396b-4650-be90-a8a5a7fc51e6.md) · *markets*
+- [Trump and Xi are the wrong men at the wrong time](aa1dbf18-eaa3-411a-9bf0-52c99adcb7a8.md) · *ft*
+- [Gulf states urge reset with Iran as conflict drags on](2a0d724d-b2be-4539-a4ab-30ba919cd253.md) · *ft*
 - [There’s room in space for more than just Elon Musk](b605dc28-567d-4d8e-8489-0be69aef0e45.md) · *lex*
 - [And the charts quiz winner is . . .](36175b45-b177-448c-95d0-3221d539ab89.md) · *alphaville*
+- [Trump vs the US Supreme Court](be0ac16e-2357-45f8-8f4f-42c009e70a6f.md) · *ft*
 - [Stop asking AI CEOs what society needs](adbbbf54-330a-47f8-9d4f-d808cc030d96.md) · *technology*
 - [Where are the biggest market risks? You asked, Katie Martin and Robert Armstrong answered](79976fed-30c3-46e7-ba90-59e0633575d5.md) · *markets*
+- [Mittwoch aus Licht review — Stockhausen’s bonkers opera takes flight in Berlin](21699448-ca5e-4af4-9fc1-b485ca14125c.md) · *ft*
+- [Germany’s Merz hits out at ‘destructive’ forces as he fights for survival](e40691e8-e96e-444a-baf7-ae3dfef99bce.md) · *ft*
+- [China accuses ousted top generals of ‘disloyalty’](378926f5-0494-4f5e-8bd1-e1775980ab82.md) · *ft*
+- [Ingestible battery offers potential relief for stomach conditions](e705f3f0-bc66-4251-bede-e9c63318c2a5.md) · *ft*
+- [Spanish PM’s wife to stand trial over corruption charges](2f8ea519-9e2e-4ab2-9061-18729503ff24.md) · *ft*
 - [Federal Reserve will need to be ‘aggressive’ on inflation, says top official](e173bec6-352b-4b51-b3a4-382a9229bc86.md) · *technology*
+- [Changing leader is not the panacea many Lib Dems think it is](f3092492-9e70-4987-a359-22e31f93b77b.md) · *ft*
+- [Youth review — Sharon Horgan’s sex comedy about life at 50 digs for deeper meaning](c6850b2e-b92f-4cc1-9c06-76bf1860c97e.md) · *ft*
 - [US data centres ‘are short six NYCs of electricity’](f29de45a-3d32-4d9f-90cd-615f7466c1de.md) · *alphaville*
 - [Novo’s prospects beyond weight-loss drugs look surprisingly lean](c586a8c2-4772-4a90-85a5-5ca879a32442.md) · *lex*
 - [OpenAI joins call for US-led global AI standards](4e502288-b611-4193-acdb-46ef34b1e3b0.md) · *technology*
@@ -40,4 +63,7 @@
 - [World’s biggest derivatives exchange finally set for $46bn market debut](23da023b-8be8-433d-9b11-49bc825076c9.md) · *markets*
 - [France calls on EU to take immediate action to lower energy prices](07c05f00-5c05-4b6d-837b-17118b266ecd.md) · *markets*
 - [Burnham to call for global effort to control threats posed by AI](697c5196-3aa4-4c59-bad9-a455bcc1858f.md) · *technology*
+- [FirstFT: How a Kremlin-backed forgery scheme fooled global banks](b77f3320-6ff0-4be6-a480-a755c754f7d8.md) · *ft*
+- [FT Crossword: Number 18,486](8336886b-9d02-4817-a49d-5130c8038d55.md) · *ft*
+- [UK workers to receive two weeks of unpaid leave for bereavement](5fe15334-a5b8-49c5-aa89-935ad68a8749.md) · *ft*
 - [SoftBank’s $50bn data centre group slows IPO](4a80f076-d1bb-4492-a854-0833d981d5f4.md) · *markets*

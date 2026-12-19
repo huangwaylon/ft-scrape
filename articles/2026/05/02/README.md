@@ -1,6 +1,6 @@
 # 2026-05-02
 
-49 articles · [May 2026](../README.md)
+52 articles · [May 2026](../README.md)
 
 - [Is China decoupling on food?](637215a5-4814-49c4-ae24-c6a96adb56cf.md) · *ft*
 - [Why markets are surging in spite of war](286f4b2c-27a6-4f99-a62c-8ec092823483.md) · *markets*
@@ -23,8 +23,10 @@
 - [Libya reaps oil bonanza from Iran war price surge](99bc2349-5991-4d9a-8453-9246c666a24d.md) · *markets*
 - [Sentosa, London: An essential Singapore chilli crab pilgrimage — restaurant review](187668d3-ee3e-4aed-906e-0c6362344361.md) · *ft*
 - [‘I’m fighting two wars. One against the Russians. And one inside myself.’](95f501d0-1493-47b0-8ada-dc7c942036c9.md) · *technology*
+- [How a lawless Istanbul neighbourhood weathered a decade of political shocks](1b4d5776-f72d-4466-9e5b-a6e623a9e4c4.md) · *ft*
 - [Zurbarán at the National Gallery — devotion, sumptuously dressed](fb748ad0-fb50-4c70-aa29-10aac8ab5544.md) · *ft*
 - [South Africa now has a power surplus, says Eskom chief](79aa1056-1303-4bf8-8968-b444509cd21b.md) · *ft*
+- [Donald Trump’s Iran war withers Kenya’s roses and strands its tea](3b0438dc-7d8a-4564-9ce6-9d66b735eaae.md) · *ft*
 - [The luxuries I can’t give up (even as prices rise)](9aaeb0c9-3963-4b88-862b-6a34470c6bdf.md) · *ft*
 - [Dividend payments from UK companies up ‘over a fifth’ on last year](2c8dfbf3-cb8b-4507-9bf2-5937638cbb4d.md) · *markets*
 - [Paranoid parenting in the age of AI](0de94232-0e64-447f-ab5f-f46d0fdabd8c.md) · *technology*
@@ -36,6 +38,7 @@
 - [Ruth Slenczynska, pianist, 1925-2026](60c85de9-368f-4510-b444-d8ec5a0324df.md) · *ft*
 - [Theatre investing could benefit from a venture capital mindset](d8dabcd8-880e-4550-8b18-b92682aaa02c.md) · *lex*
 - [Wall Street traders post triple the gains of European rivals](232bc04a-d2b9-42a2-a38f-eca48c734eb4.md) · *ft*
+- [Top arts donors split over UK museums charging foreign tourists for entry](eaeb9bd3-2bb8-4629-bc25-0492f71a0395.md) · *ft*
 - [Meta stock might look cheap if it weren’t for Mark Zuckerberg](85732906-e384-4706-be04-644023d18121.md) · *markets*
 - [The problem with healthy life expectancy](766eee31-d73d-441d-8772-6fd426d2b7e2.md) · *ft*
 - [Farage accused of ‘conflict of interest’ over £5mn gift from crypto investor](6a56c3fb-07c9-42c2-902a-3b6294640b0a.md) · *markets*

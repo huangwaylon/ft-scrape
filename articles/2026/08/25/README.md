@@ -1,20 +1,37 @@
 # 2026-08-25
 
-41 articles · [August 2026](../README.md)
+76 articles · [August 2026](../README.md)
 
 - [Pakistan seeks US funding in shift from reliance on China](9e1158f8-bf37-41cc-9db1-e3e79834b5d0.md) · *ft*
+- [Tokio Marine plots multibillion-dollar deal after Berkshire takes stake](875bc9d9-4bcf-4494-94b2-993dfe44d8e1.md) · *ft*
 - [Big Indian corporations want a piece of the booming gold-backed loan business](8a6b85f1-2df8-40b1-bc2e-8faecb8a8214.md) · *markets*
 - [Correction: Moderna](e33a990b-7fce-46ab-9b84-92fc03aed665.md) · *ft*
+- [Letter: Here’s a fact ignored by almost all the tech world](99e175bc-726c-497b-8448-f35b7166ceab.md) · *ft*
 - [Letter: Gucci’s catwalk tightrope between affordability and aspiration](8ceaae89-fa03-4b61-b773-b9fd1c321918.md) · *ft*
+- [US threatens Iran’s economic partners](fffd04c9-88fd-471b-b65b-e75583f89317.md) · *ft*
+- [Britain needs to pay more attention to its crumbling churches](81382794-bc46-49c8-b06b-5d6a5a2ca191.md) · *ft*
+- [US affordability tracker: the data that will define the rest of Trump’s presidency — and the 2028 election](71dccbca-4a1f-485a-9790-28cc527cdb82.md) · *ft*
+- [Chinese wind turbine manufacturers target Europe despite political obstacles](48a0f1e7-25e3-42fb-a8ad-98e81dedc4f6.md) · *ft*
 - [Germany’s car parts makers switch gears as industry shrinks](9378985b-b865-4eb0-9cdd-b09047d9cecb.md) · *technology*
 - [The old asbestos town at the heart of the rare earths race](a40460fa-88fa-437f-99c6-828b2636f300.md) · *markets*
 - [The little-known French company trying to unseat Palantir in Europe](f4a1aa36-761b-4b5a-86a4-4be9abc5cd46.md) · *technology*
+- [The Gen Z-ers saving their parents’ fashion shops on TikTok](8b38b07d-d3b8-4a67-a748-275d05c153e7.md) · *ft*
+- [Does your home need mothering? Call the house doula](37405027-4f7a-4d7c-8603-93f020f79e06.md) · *ft*
 - [Will robotaxis clog up Britain’s cities?](1d47308d-5dcb-4238-b142-156bdb3d4f7a.md) · *technology*
+- [Sarah Creal makes make-up for 40-plus skin. Everyone wants in](560f77c6-c970-492e-9664-37028b3690c3.md) · *ft*
 - [Swimming in the shadow of Scottish castles](126eeb20-a403-46cf-8ec0-680c10dd84ad.md) · *ft*
+- [Want shiny, manageable hair? Maybe you need a mask](cc2b3ce8-3953-408b-a25d-705049a7eff9.md) · *ft*
 - [Private equity growth funds attract record first-half inflows as sector rebounds](35a82994-31cf-4aaa-b0ee-03002a53fe0b.md) · *markets*
+- [The HTSI autumn beauty special](ad7ee9fe-fa9c-4b86-b1e1-d347f3411dba.md) · *ft*
+- [Fresh faces: six make-up tricks to try now](0adda55e-1569-4ed6-902e-0d1ee2204d31.md) · *ft*
+- [The threats to ‘Swiss Made’](db7494b8-c590-4a50-8644-211d154a8f7b.md) · *ft*
+- [The seven stages of a facelift](e9b9f2d5-79c0-4c61-ae71-d70208068a2c.md) · *ft*
+- [10 hot new haircare products to buy now](a56403b3-aff2-4f33-a4e1-a01ff03275f2.md) · *ft*
 - [US grain farmers face worst crisis in decades as Iran war sends costs spiralling](acb64e29-a3ce-4282-82b0-6b7b5dd4f63e.md) · *markets*
 - [NatWest plots push into US market](940339db-b5b5-4b53-95e6-cfbc42eb6c06.md) · *markets*
+- [Superpowers are discovering their limits, says UN chief](5d54c148-861e-45f3-b867-821705c212a7.md) · *ft*
 - [China could rescue the oil market again — if it wanted to](7b7d407c-98b8-450f-a8d4-3776608ae67b.md) · *markets*
+- [Austerity denial and the mystery of Britain’s shrunken state](910288e8-5ad1-4f09-90fb-36c3efe275e0.md) · *ft*
 - [Iranians queue for petrol as US blockade bites](e08d7f0e-f9fb-45a4-a1ef-025a75a5b776.md) · *markets*
 - [JPMorgan relaxes restrictions on borrowing against SpaceX shares](d18b330f-1cc2-4f83-9720-5ab5b13981e4.md) · *markets*
 - [Transcript: US threatens Iran’s economic partners](25cb5fd1-afba-4368-ac65-128430e1271c.md) · *ft*
@@ -22,24 +39,42 @@
 - [Is Northampton an emerging market?](c8f9886c-8b23-472a-aa43-58907668bb1f.md) · *alphaville*
 - [The problem with buying the dip in bonds](121a5db7-f9b9-42c4-b216-542cc4114fe5.md) · *unhedged*
 - [Nvidia employee charged with smuggling advanced chips into China](af815e45-b132-4db4-96bc-428f8e0b76f3.md) · *technology*
+- [OnlyFans owner received $700mn in dividends before his death this year](8472a7c3-64bb-4526-9aea-9c98c1af0e2a.md) · *ft*
 - [FTAV’s further reading](d66a71ea-e181-4579-85c7-00760d4a3166.md) · *alphaville*
+- [Lego invests in software-enabled bricks and other products to power growth run](31efbed6-15f0-4e8b-87bd-0fc3ed0c4f6b.md) · *ft*
 - [Bessent gets Drucked](9d61ca14-6939-4efa-a6fe-0ec1b283d77a.md) · *alphaville*
 - [UK backs Devon tungsten mine in effort to secure critical mineral supplies](d8162910-af1e-4a8a-93e5-a3309252337d.md) · *markets*
 - [And the FTAV Friday charts quiz winner is . . .](b532ed0f-af32-4b56-8a5a-f13d4b6eb8c4.md) · *alphaville*
 - [Another drone found at Leipzig airport as Germany warns of ‘unscrupulous’ attacks](d926671a-4f27-44f3-a2bf-4a0743c67534.md) · *technology*
+- [Andy Burnham set for first meeting with Trump in September](18c7de31-a049-4533-bbeb-6ba6e2a096b2.md) · *ft*
 - [Aston Martin creditors file for information ahead of UK suit against carmaker](c63adc81-43ca-4f2d-9593-95fda8813a16.md) · *markets*
 - [Deutsche banker charged with embezzling €600,000 from wealthy clients](42323310-3dba-4703-9aa4-77ae40d6c3d0.md) · *ft*
 - [How extreme weather threatens energy security — from jellyfish swarms to ‘Super El Niño’](3e54336f-cffc-44b7-947d-59f6e4999de1.md) · *markets*
+- [Germany on track for strongest GDP growth since 2022](6b396499-d71d-4e8f-b2a4-66318b1d9426.md) · *ft*
 - [Store water and tinned food to prepare for emergencies, UK citizens to be told](5811d9e6-f48d-43ac-bc05-c273287a27d0.md) · *technology*
 - [Jackson Hole could further formalise emerging Fed-Treasury accord](2a5ddf7f-ca14-4073-af2b-eaf79ffbabe8.md) · *markets*
+- [Scott Bessent fires warning shot at Iran’s economic partners](b7a62337-c0f8-41f2-b4d4-7afbe6d63af1.md) · *ft*
+- [Can Donald Trump’s ‘economic D-day’ force Iran to capitulate?](b6009dd2-7e97-4bbc-941d-cd0b8fc046b6.md) · *ft*
 - [Waymo picks Munich for first EU robotaxi launch](21ef2743-2cc2-41ef-8329-84adce69d975.md) · *technology*
 - [Boss of Trump Jr-backed start-up donated to Republicans after winning US contract](7a889a33-1af5-4704-a57f-7890d169d94e.md) · *technology*
+- [Canada announces $20bn retaliatory tariffs as US trade war escalates](7ced71c2-03b8-4569-a68d-14624a7e83f2.md) · *ft*
+- [Sizewell C nuclear project suffers setback after road building delayed](7a83b577-8d67-4435-9798-1e53d7fad4e9.md) · *ft*
 - [The drip-drip US debt crisis](7588a11f-ff57-4c1a-b4cf-2a55a6d8c6b2.md) · *markets*
+- [Foot Locker owner plunges after warning nervous consumers are cutting spending](1b066355-4412-43bd-b832-74956d3c0a52.md) · *ft*
 - [Trade disruptions give container shipping a temporary reprieve](8f106270-037a-45e7-a3f0-fd1e4d884205.md) · *lex*
+- [My Brilliant Career review — raucous Netflix adaptation is a period drama with oomph](0dd7b367-b643-4196-a72e-6e386f314d01.md) · *ft*
+- [Could nuclear fusion become economically viable?](9a1f39cf-e622-4c68-bb80-0fb93bcec3ec.md) · *ft*
+- [Iranian tankers gather off Sri Lankan coast](ef62e345-2a76-46b4-8a69-9d02a306126b.md) · *ft*
+- [Iran and Oman edge towards deal on Strait of Hormuz](b3e4d264-55f0-485e-8e1a-0ba0cbe006b6.md) · *ft*
 - [How First Brands’ billion-dollar rescue hit the skids](d290366c-160e-419e-8685-668cd1fcabfb.md) · *markets*
 - [America’s economic war on Iran has a China problem](3bce2d44-0067-455a-9b8d-d5e1a27fbf0a.md) · *ft-view*
+- [Imran Khan may not survive Pakistan prison, son says](940ed0e8-f746-418c-b6f6-98f62d010007.md) · *ft*
 - [European LNG prices surge to highest level since 2023](8f1a392a-b43c-4124-916e-61695fffa0da.md) · *markets*
 - [AI to fuel global growth as investment spreads beyond US, IMF says](6a76e78b-c493-409a-8694-6fa4ba9a674e.md) · *markets*
+- [SpaceX commits $100bn to Louisiana space base](0c59f1d7-2197-406b-ba9b-6592c12bcb3d.md) · *ft*
 - [Bombing the bond market](bc1bb7db-12e6-475a-bb65-c29baabe070c.md) · *markets*
 - [Reform UK pledges to cut data rules and curb liabilities for non-executives](64fe84f0-0b78-4c8b-a220-1aa2466179f6.md) · *technology*
+- [Transcript: Bombing the bond market](f6543df3-aa19-4ee4-9edd-9a18c706a78f.md) · *ft*
+- [Syria’s Kurds dissolve military force and integrate fighters with Damascus](0909f58d-ccfd-4da6-add2-d8b9f420b4c7.md) · *ft*
 - [US audit regulator scraps investor advocate role as Trump-era revamp accelerates](8f387dc3-44a3-423d-8b69-c0864513a493.md) · *markets*
+- [FT Crossword: Number 18,462](6209b3b0-53de-4424-823d-9133245425dd.md) · *ft*

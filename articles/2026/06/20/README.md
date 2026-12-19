@@ -1,31 +1,43 @@
 # 2026-06-20
 
-37 articles · [June 2026](../README.md)
+53 articles · [June 2026](../README.md)
 
+- [Best summer books of 2026: Roula Khalaf and other FT journalists pick their favourites](93e4e3a9-197d-47bf-916c-6058e4b6c873.md) · *martin-wolf* (gillian-tett)
+- [HTSI editor’s letter: summer’s great escapes...](13293cd7-c6e9-4be9-80f2-175bbe671b79.md) · *ft*
+- [Cue Point, London: Low-and-slow Texan technique meets the fragrant flavours of Afghanistan — restaurant review](a5c05e53-3188-4079-bc56-6cc1bc231cc8.md) · *ft*
 - [Mallorca’s Club de Mar has had an €82mn glow-up](b7d91f73-86b7-4c53-b1dd-6079aaf83b40.md) · *ft*
 - [The Merchant’s Table – turning a dying craft into a dinner-party essential](659fcf06-6f55-4319-8a80-c667075c2e2b.md) · *ft*
+- [Gold, ox bile and garlic: the wonder and weirdness of recreating Louis XVI’s bed](17a792f7-f9b6-4c9c-adcb-f1e49b2e5742.md) · *ft*
 - [America’s intractable air traffic problem](72f5347b-1f66-46e3-afd3-d10a039aadcd.md) · *ft*
 - [Rural gay love story Cactus Pears is a quietly radical moment for Indian film](71b031dd-de74-42df-b36b-f6a89a2c8672.md) · *ft*
 - [The rise of the remorseful homebuyer](0f54c386-dde7-4cc8-b1db-a10de3927187.md) · *ft*
 - [Billy Waters dazzled Regency London. Why did he die a pauper?](e7e22922-b13e-4979-8c2d-e60268e0d745.md) · *ft*
 - [William Dalrymple: the enchanting Italian island with echoes of a lost civilisation](a7f52d58-91b0-4d74-895e-bd24a8babe01.md) · *ft*
+- [The Canadian artist fact-checking US military history](2fdd88df-8e23-47bd-aa36-920ddf698c6f.md) · *ft*
 - [UK investors need to stop buying rubbish stocks](2c57be46-7aaf-4366-bcb2-c9ecc9a8584a.md) · *markets*
 - [Beer can boost ‘spiritual or mental’ health, says Kirin president](f97a3ea9-29c5-42bb-bf4e-d4f6929b40d1.md) · *ft*
+- [Dive into the HTSI Escape issue](5e828e5f-9c24-41c7-a50b-e2cc9a792ef0.md) · *ft*
+- [Should I pay off my child’s student loans?](6266c18e-92f4-46ba-accc-2f750727d682.md) · *ft*
 - [Three hotels right at the water’s edge](16de87da-4bed-4811-9127-47639567a1ff.md) · *ft*
 - [Why are we not talking to one another?](471e1de6-3818-4b5f-8897-85bdb7eae905.md) · *technology*
+- [Sherlock Holmes and the mystery of his endless afterlife](004cb7b5-b5db-4f25-a9d0-0f9d5c5a9dc3.md) · *ft*
 - [Working the phones at the department of small debts](f1568c11-9d43-4dc0-bb8a-9bdc6be8ef4c.md) · *ft*
 - [The cooler corner of Côtes du Rhône](a76bca08-7fd0-41c8-a974-4684e4ca9eb7.md) · *ft*
+- [Can we learn to share nicely in a restaurant?](f160e1f6-7a6a-4a35-b79d-2dc304b47f25.md) · *ft*
 - [Fertiliser prices tumble as traders look beyond Middle East disruption](e13f54a4-433c-4ab8-a70a-a38c7279de92.md) · *markets*
 - [Alternative for Germany revives Nazi-era attacks on Bauhaus](a9bb98e2-b39d-4f76-9708-eaa926697432.md) · *ft*
 - [The window for peace in Ukraine won’t be open forever](7b1ff72b-5a67-46b9-81c6-9e3855b99a34.md) · *ft*
 - [Take our phones too! Let’s add adults to the social media ban](6df7bd8b-9825-4f90-90a0-37f9a628ee9d.md) · *technology*
 - [Why dignity is the measure that matters](4b57127a-357a-46ef-a0ee-4da37a624e3a.md) · *ft*
+- [Nigel Farage’s Brexit rallies were funded from the EU budget](e6372589-0015-4b91-b2b6-6581c3937c5a.md) · *ft*
 - [Using AI for financial advice? Proceed with caution](8e84e72d-6098-4378-80c1-2053ac1a8365.md) · *technology*
 - [ChatGPT moved my cheese: AI is unsettling the self-help shelf](d5be7d15-570f-4a4e-ac4e-8dd2e1948b0b.md) · *technology*
 - [Did we all get Orientalism wrong?](ee9caa66-c755-40ef-8fe1-19ccb15bb04a.md) · *ft*
 - [Big Tech is stoking unrest in the UK. Why?](0f3e33d2-0b9e-481d-a911-245d8cc01a9c.md) · *technology*
 - [This year, the Oscars of the food world wasn’t really about food](34cd135d-ec73-466e-8005-91fd3667c941.md) · *ft*
 - [Harry Potter has ruined Britain](8d7a7830-593c-4135-ad00-0f2454a19cf7.md) · *ft*
+- [Abdullah Ibrahim, musician, 1934-2026](646cd48c-648d-43cf-a0cf-9475fe1db48b.md) · *ft*
+- [Burnham camp divided over chancellor pick as UK finances worsen](4f4b1142-96bd-4a02-a7ae-6166ccb54e2b.md) · *ft*
 - [Rathbones’ blunder boosts banks in the race for the UK’s rich](38b74f7b-a075-4a5a-a8b6-647d20faa6d3.md) · *lex*
 - [Europe’s stocks offer a peace dividend their US peers can’t match](13deea29-7603-4c6a-bbf1-1beb57f1d149.md) · *markets*
 - [How Latin American World Cup jerseys became a political football](2738cd41-0b9b-4965-9087-e4c57e038777.md) · *ft*
@@ -34,8 +46,12 @@
 - [Will football in America stick?](091fbcd7-b4d6-4df3-b0d0-779ddf387624.md) · *ft*
 - [Chart of the Week: The new Fed chair effect](fdc6c97e-c1a2-4c28-8147-a58ec6231082.md) · *unhedged*
 - [Did Anthropic talk its way into an AI export ban?](16ace46c-aeac-40c9-8598-3c01fa4481cb.md) · *technology*
+- [Renault to abstain on Nissan board appointment](70eff4ca-12c3-41e6-a584-9c9229b2698a.md) · *ft*
 - [Iran says it closed Strait of Hormuz after Israel and Hizbollah exchange fire](fad77f6e-b1db-460a-a0c8-c2fd132932f5.md) · *ft*
 - [Pedro Sánchez’s wife ordered to face corruption trial and surrender passport](1ca7cd4f-8b93-46d1-81ae-2c506da275b0.md) · *ft*
+- [Keir Starmer could announce exit next week, some ministers believe](e586d110-34cf-47c6-8a05-68750ee425dd.md) · *ft*
 - [Rahm Emanuel says Trump ‘got schooled’ by Iran in bad ceasefire deal](3be5a96f-f22e-4b8e-898f-fe10c2f84058.md) · *ft*
+- [Tens of thousands of Albanians join ‘Flamingo Revolution’ protest](68048f2c-9f87-415f-849d-175690c72487.md) · *ft*
 - [Zelenskyy returns Polish state medal in escalating dispute with ally](e19012a8-d5ee-472f-a319-12c1a5f64a4a.md) · *ft*
 - [Stabbing attacks in Edinburgh investigated as anti-Muslim hate crimes](6508981a-8287-4bf3-81f8-26df7944f2ed.md) · *ft*
+- [Sunday Number 150: US Puzzle](ae8649ab-9a1c-48e8-8287-747d7e82022a.md) · *ft*

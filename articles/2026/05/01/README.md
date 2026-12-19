@@ -1,6 +1,6 @@
 # 2026-05-01
 
-114 articles · [May 2026](../README.md)
+121 articles · [May 2026](../README.md)
 
 - [Huawei’s AI chip sales surge as Nvidia stalls in China](b82fa156-d1db-40e5-bce5-3c5f8f54069b.md) · *technology*
 - [More and more jobs at risk of replacement from AI](432d7ed5-f85b-446b-9103-b82759771038.md) · *ft*
@@ -15,13 +15,16 @@
 - [War, inflation and how central banks are handling it all](0c554442-6567-4a25-9468-3fe54b01317a.md) · *ft*
 - [How will falling fertility rates hurt the economy? With Melissa Kearney](2dcbe5d2-7fb0-4862-b8b6-7fc9627d67f7.md) · *ft*
 - [Introducing: The Story of Money](4db7f5a7-3699-4e19-8298-960a06bf34ce.md) · *ft*
+- [The quiet magic of Helene Blanche’s yarns](267e3864-7324-4c7b-b25a-ec1f7813b206.md) · *ft*
 - [Elevator companies hope subsidies in China will lift their prospects](22156ebb-c572-49e5-9a5d-224e13ce5a56.md) · *ft*
 - [Venice Biennale 2026](fb6678c4-e1a9-4727-b3b1-f9154b7b4d6d.md) · *ft*
 - [Trump adrift: the president’s second term is at risk of foundering](105062fa-b38b-455b-babf-0692abf6f062.md) · *markets*
+- [Reform UK ran a council for a year. Things went badly](3c059192-9a75-485e-b7cd-541ba2fae729.md) · *ft*
 - [Todd Boehly’s insurer wins reprieve on rules to close capital arbitrage](c448bbee-cc81-46f3-a784-41a982dd9eb5.md) · *markets*
 - [Postcard from London: My ‘Race Across the World’ — without leaving the capital](d2a6e2dc-84fb-4c84-b2e1-6fcfeb0a5efa.md) · *ft*
 - [Alexander Calder’s sculptures offer much for the gardener’s eye](e49aa6d6-835a-4ebd-8aa0-dc9f49a08258.md) · *ft*
 - [From Lady Chatterley to Marilyn to Dua Lipa, books are in rude health](4f0b16cf-2f89-43e8-9411-46cf5cf3648e.md) · *ft*
+- [Has taste in music been hijacked?](9c261e51-1651-43e4-b4d2-d41363c7fc7e.md) · *ft*
 - [700 rental homes ‘hit the market every day’ as British landlords sell up](334184c6-225f-41b0-b907-5f8441517fa6.md) · *ft*
 - [PwC will drop cover for weight-loss drugs from employee health plans](8f3b462e-a4dd-489d-90d9-0733f1390bec.md) · *ft*
 - [Volodymyr Zelenskyy’s push for EU membership strains ties with allies](4641fc30-6fc9-43d4-bc84-7ea0521a79b1.md) · *ft*
@@ -84,6 +87,7 @@
 - [Big airline bosses’ confidence should trouble their investors](b033d8b7-73f8-44c6-98c5-483952e8dc71.md) · *lex*
 - [Reader callout: Are you part of the UK ‘brain drain’?](f04ba4ba-efa5-4ca9-9391-dcb1f57d3dc6.md) · *ft*
 - [Jihadis blockade Malian capital as offensive gathers pace](fb218ffa-7c70-48e6-9db3-7d13f600a974.md) · *ft*
+- [Superdry co-founder found guilty of rape](59d560ff-feef-4c64-b749-a534cbb73a9b.md) · *ft*
 - [Sardinia has a longevity conundrum — can foreign residents help?](9414397d-24d2-4cb6-8c70-c5689d760121.md) · *ft*
 - [FTAV’s Friday chart quiz](51e99ba0-f2c1-49ea-ad61-540e07ebfd45.md) · *alphaville*
 - [Oil market 1 month from crunch point as global reserves dwindle](b26ba4ce-4324-4ea9-926d-caf036f20832.md) · *markets*
@@ -92,8 +96,11 @@
 - [MBZ, the Emirati sheikh who shook up the Gulf](e6476f57-2b15-4f99-92f4-ab88156eae64.md) · *ft*
 - [The irresistible rise of authorial AI](ba8a6b0b-7e43-4ef6-b981-c819d106286e.md) · *ft-view*
 - [A Midsummer Night’s Dream review — Globe’s inventive production is irresistible fun](411d7882-70fd-4212-b5e6-ed959a76471d.md) · *ft*
+- [Tesco argues equal pay claim disregards ‘economic reality’](9fd5fca7-05ee-4823-bc37-b807479a648e.md) · *ft*
 - [The shrinking of Jewish life in Britain](f9ee299c-8d57-4914-bf25-e88ca8f3939a.md) · *ft*
+- [What will Trump’s war on Iran mean for global trade? You asked, Alan Beattie answered](c8af039b-fb0a-409e-a7e7-a1b5b7b5f6b9.md) · *ft*
 - [Stockpickers: Tracsis, Keystone Law Group, Card Factory](5e488ed1-7658-4e41-a563-32d41e4b4abe.md) · *technology*
+- [How tough does an investment banking boss need to be?](8cf46b79-f6e6-42b1-b9e0-d6e6ce3a97b5.md) · *ft*
 - [Transcript: Labour braces for ballot box bloodbath](f678785a-0d3c-43f3-9fbb-065dca23c62f.md) · *ft*
 - [Directors’ Deals: Costain’s finance chief sells after deferred share award](f75415dc-01e3-4360-8cbc-0f34043ba07a.md) · *ft*
 - [Ultra Electronics agrees £15mn deal to avoid prosecution by UK SFO](b9cc2191-716e-40fa-b4d0-3c25676e9409.md) · *ft*

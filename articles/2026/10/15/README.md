@@ -1,20 +1,33 @@
 # 2026-10-15
 
-42 articles · [October 2026](../README.md)
+63 articles · [October 2026](../README.md)
 
+- [Correction: Apollo investment](92fc8b08-5339-4c93-8c2f-fb350d6a31fe.md) · *ft*
 - [Treasuries rally as investors seek shelter from AI turbulence](cf5f1209-da29-4ce1-b425-0e83818bf9ec.md) · *markets*
+- [Brazil abolishes six-day workweek in win for Lula](7f14509d-5807-4fff-b4a2-74f5429aaec2.md) · *ft*
+- [What’s at stake in the Saudi-Houthi conflict?](1fadb40f-45eb-4744-9b9b-deb12758daf7.md) · *ft*
 - [Zelenskyy doesn’t mince words about Trump](a8b8965d-0e90-4226-89ad-14ba5e6ec10a.md) · *technology*
 - [Yoti comes of age as demand for digital ID grows](dd32b46d-9bbc-414e-92fb-a4bc121614dc.md) · *technology*
+- [Want to guide your fortune from beyond the grave? Try a letter of wishes](5fc20343-6e2f-4230-af16-c5f3a913d3a3.md) · *ft*
 - [Neobanks beat other fintechs to profit thanks to SME lending gap](b7ddb6bf-c486-4e18-9c2b-b7a16029b3c5.md) · *markets*
+- [Fried chicken bucks UK fast-food trend](6b4a90a3-d5da-43ad-b213-8ff9879c5943.md) · *ft*
+- [Growth companies chase grey pound](5f998eb7-78e4-4d3c-9a3b-2306b9908ec7.md) · *ft*
+- [The gangs, the guns and the battle for Brazil](ae352ce0-06cf-4493-97e6-2881271b344f.md) · *ft*
+- [Why the people matter more than the pitch for growth companies](d20cfdec-7474-4a57-8b5f-5e90de795853.md) · *technology*
+- [Gustave Fayet’s art collection was the glory of Paris — now it dazzles again](f371949c-23af-4dcc-aff2-42bdc80d3dc6.md) · *ft*
+- [How to buy a vintage watch](cb6e4116-c536-476d-8e24-e6ceb9164806.md) · *ft*
 - [Investor appetite for data centre IPOs is reaching its limit](99be8a0c-dc81-4798-a55a-f8b6054fe672.md) · *lex*
 - [French debt worries spill into stocks, driving biggest underperformance since 2010](69bfdf93-cbba-477c-9fb0-5978d1d4f506.md) · *equities*
 - [Farmed salmon now being raised on chicken](8f1e2cc9-4e2a-48f0-9750-251585e345d3.md) · *markets*
 - [Oil majors face $32bn dilemma over Iran war windfall](9d70cd3f-abd3-4e40-b644-156444cec446.md) · *markets*
+- [EU carmakers go retro to fend off Chinese rivals](2174fa8e-5b5e-4b1c-9a92-7afc3b9a52c3.md) · *ft*
 - [How AI mega-rounds make life harder for VC firms](26db5bb2-9d81-4c62-aeac-c0dfef4c79e6.md) · *lex*
+- [Zelenskyy defies Trump as Ukraine resumes strikes on Russian refineries](4d79b52f-1f0d-4739-82ab-7ecfb4251326.md) · *ft*
 - [FCA plans to embrace AI to automate financial regulation](3a9364ec-6930-4877-a1a2-c053dd689760.md) · *markets*
 - [Investors predict new record price for gold within two years](7761de04-7fac-4f7b-bddb-8457e425b642.md) · *markets*
 - [London’s gold market enjoys the Trump effect](bbb1d399-e91c-4600-9882-ea93e1f96ac9.md) · *markets*
 - [General Atlantic’s IPO ambitions](d9353431-e9ba-4b34-a277-ab1510120ef8.md) · *markets*
+- [US inflation again set to be a crucial factor for the midterms](1a125f04-4de5-4840-a580-81ff06dc0c40.md) · *ft*
 - [Macro analysts: in aggregate, not useless](f3c93f16-28f0-4f67-a5e5-b3f6fae7bfd3.md) · *alphaville*
 - [CPI comes in hot, AI goes cold](789307ae-5109-465c-9b79-7ce71308f0d2.md) · *unhedged*
 - [FTAV’s further reading](c9ddcef8-a149-4273-a883-d6b33ef53bfa.md) · *alphaville*
@@ -26,12 +39,18 @@
 - [Second activist pushes for sale of UK self-storage company Big Yellow](0d33f7c8-91e6-4a65-bf13-6447de9d2097.md) · *markets*
 - [Russia suspected of striking two tankers in Nato waters](f0975e34-5d18-4840-ae09-b998dd35d09e.md) · *technology*
 - [The AI Shift: Can AI help experts get their message across?](2a744ab5-e40c-49f3-a9dd-2feee4cff4d8.md) · *technology*
+- [Germany’s Friedrich Merz vows to fight on: ‘We are the firewall’](da781749-f146-48a7-9b5c-83911addabae.md) · *ft*
+- [Calls to scrap employer national insurance for under-25s rejected](7604138c-a7c0-485c-b5ac-d86b16590276.md) · *ft*
+- [Labour to end power-sharing with Green councils that back ‘Zionism is Racism’](c8721dd3-6744-4849-960f-6654cef1e80b.md) · *ft*
 - [Private equity interest endangers London float of former DS Smith business](1ca17b0c-24f3-4c54-94b9-0b0526941efe.md) · *markets*
 - [Investors dump data centre bonds as AI borrowers face ‘Darwin moment’](678bcd31-6c2a-447b-a68c-ce6dec220bbc.md) · *markets*
 - [Tokenomics: smart strategies to deal with the costs of AI and infrastructure](3effd703-591f-43c5-828e-dd11839653eb.md) · *technology*
 - [The future energy mix](d3a07d72-0f99-40b6-a1ad-97ecc91af81f.md) · *markets*
+- [Thames Water’s senior creditors near deal with rivals to avoid court challenge](cbfd494d-cc11-4162-8618-77cc2caa806b.md) · *ft*
 - [Anglo American chief says tech giants show ‘deep interest’ in mining stakes](15d18ed4-543d-4004-ae38-f429a118daab.md) · *markets*
 - [Monte dei Paschi should try the ‘just say maybe’ bid defence](33aca8da-f22c-41e5-8255-289ae7d58ee7.md) · *lex*
+- [NAZA film review — Israeli accounts of assault on Gaza make brutally hard viewing](f624d88b-2fca-44ca-a2e2-242430cfa207.md) · *ft*
+- [777 Partners’ Josh Wander pleads guilty to fraud charges](0a436452-c1a1-492a-b5be-92848ed5e6e7.md) · *ft*
 - [Mercuria adds first copper to US Project Vault stockpile](37d24217-acd8-4f84-a298-4f1ccc359a27.md) · *markets*
 - [In AI-dominated markets, LatAm debt is a diversifier](086b7a80-acdd-48d2-bd5c-a04bad812264.md) · *markets*
 - [What happens when AI can read our minds?](45ea3dd0-080d-49a2-86e9-df0148929bf4.md) · *technology*
@@ -39,8 +58,10 @@
 - [Risk of an AI crunch for stock markets is rising](5dd8b17e-b0a3-4b14-9d83-aba2627e635d.md) · *markets*
 - [Criminals stole $90mn of crypto by hiding password readers in USB-like devices](70f69253-6017-4259-95c9-48bf0e088b40.md) · *markets*
 - [Harvard’s endowment returns surge on back of AI and SpaceX investments](50c694da-c485-4176-853b-daf643eabb5c.md) · *markets*
+- [Commercial goods blocked from entry into Gaza](f60aaf56-a712-43a4-971d-6f1c8815bafa.md) · *ft*
 - [Anthropic grants non-profit METR ‘employee-like’ access to monitor AI risks](a3a389d2-7796-4f40-98d3-8986f26f6513.md) · *technology*
 - [The AI boom stumbles](dd74f024-4eeb-44e3-9f62-5338ba7a863c.md) · *markets*
 - [Meta and Apple team up on AI model tailored for Mac computers](3568dbda-ac85-45b3-815a-3a8ec853a78d.md) · *technology*
 - [Trump weighs easing restrictions on Russian and Iranian ‘shadow fleet’](6dfa9879-589a-4af3-9374-b546a945a219.md) · *markets*
 - [Netflix replaces chief content officer in effort to arrest declining share price](9187726d-0f4c-4f05-b421-b5fc656522b9.md) · *technology*
+- [Nineteen people injured in accident on French side of Channel Tunnel](bdb3cd9f-5a70-467d-a063-a9831f2be35a.md) · *ft*

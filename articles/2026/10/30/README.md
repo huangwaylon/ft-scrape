@@ -1,11 +1,15 @@
 # 2026-10-30
 
-40 articles · [October 2026](../README.md)
+53 articles · [October 2026](../README.md)
 
+- [Letter: Red tape, not tax, is stifling Britain’s entrepreneurs](861a721b-48d0-48ab-aaa9-b2e254eb88ff.md) · *ft*
 - [Binance rushes to recover customer money after $6.3bn heist](c7f5e395-c3a9-430e-b757-5014527b4d49.md) · *markets*
 - [India could become digital colony without sovereign AI, says Sarvam’s Vivek Raghavan](b662e99e-764c-42cc-a2df-391214b2a56f.md) · *technology*
+- [China’s homegrown cosmetics contenders face battle to glow up](1ccb1f17-c255-4e84-93a7-5c65278ab364.md) · *ft*
 - [US tech stocks tumble as concerns over AI spending intensify](3ba953ae-84bb-4de4-959e-baec3e908fb3.md) · *equities*
+- [Bank of Japan says 2% inflation goal reached after decades of deflation](874acd68-948c-44e6-be8d-a509d6d133fa.md) · *ft*
 - [Alphabet’s brutal day on the stock market](4ca8c7a2-1b83-4bfd-92d4-a17261d0b325.md) · *martin-wolf*
+- [The trouble with small nuclear reactors](da1af660-c1d0-4c8b-8f94-e84052344448.md) · *ft*
 - [Executives play catch-up as AI governance risks evolve](1f353024-5cad-47f9-a2da-8a6097b8f461.md) · *technology*
 - [AI tools aim to support staff without judgment](50b7ed72-30d0-4120-b271-f3003068db9a.md) · *technology*
 - [Judgment replaces expertise for leaders in the age of AI](a898fc98-b983-49d6-817a-6dc33ab41162.md) · *technology*
@@ -18,24 +22,33 @@
 - [Inside the make-or-break AI mega-project behind Nscale’s $35bn IPO](ee86c4b6-1fe4-467e-8f18-9c08df288aff.md) · *technology*
 - [Killer App — Pavel Durov and the story of Telegram](f006c111-e683-4dbb-8104-40a8df131ee6.md) · *technology*
 - [Spotify aims to launch AI music remix service early next year](50286bd0-7158-4347-81d8-011cd164f75b.md) · *technology*
+- [Patients use AI-doctored photos to access weight-loss drugs, pharmacies warn](e990e689-04ac-4328-a5d3-191afc370cdc.md) · *ft*
+- [The former family homes targeted by anti-migrant protests](bbd077da-2328-4be5-97b6-a2a9ea516519.md) · *ft*
 - [Oil spills from Iran’s tanker attacks wash up on UAE beaches](2ae8d419-e495-4aa9-9b00-361770a32242.md) · *markets*
 - [The story of Anthropic in three numbers](fe539e51-61d4-49e8-ab1f-65fd19a74b66.md) · *markets*
+- [Senior judge reprimanded for ‘misconduct’ over slow decisions](94512286-35c6-482b-986a-d5e9835d55e4.md) · *ft*
 - [What moves hyperscaler stocks?](e7f0fb01-fc76-4330-9015-e53096585a5a.md) · *unhedged*
 - [A half-dozen Halloween charts to haunt and horrify investors](8d03cff5-3ed0-44c7-840b-b8414b1248bc.md) · *alphaville*
 - [FTAV’s further reading](e25ccc25-0135-4733-aecb-88bd43eeab3c.md) · *alphaville*
 - [French economy shrinks 0.1% in third quarter](6f879bc5-be07-4a66-afea-bcbe73723a9f.md) · *markets*
 - [BP’s profits surge to record on high fuel prices](979e4cd0-1683-4a9f-a528-bb03c1b4ad45.md) · *markets*
+- [NatWest posts weakest profit growth among big UK banks](120e7ad5-53e9-45ca-b953-6cbd264622fd.md) · *ft*
 - [Never tweet — Zervos edition](da306706-8ff1-4b7b-a04d-aa43311230b2.md) · *alphaville*
 - [Big Tech sheds nearly $900bn in rout over soaring AI spending](c695558e-11e6-494c-aeee-0f9fb5c75afc.md) · *markets*
 - [ExxonMobil and Chevron post bumper profits and warn on diesel supplies](e934d2dd-9d6c-4099-95a5-1c300ed28cbb.md) · *markets*
 - [If you think Triple-C bonds are having a rough time . . .](caf2d108-bb04-47ff-bcfa-53cca632c63d.md) · *alphaville*
 - [Binance’s $6.3bn heist is the biggest . . . but not the first](95d38ca9-9a70-4982-a797-cdad2afa3acf.md) · *markets*
+- [What’s wrong with my gilet?](ba710964-8ffc-44c5-baa3-d9a92284ad13.md) · *ft*
 - [How North Korea became a hacking superpower](46c03338-63d5-43fc-a946-ebcbe9e1c07a.md) · *markets*
 - [FTAV’s Friday charts quiz](0e8ed203-f896-4f9b-a600-82a865104c99.md) · *alphaville*
+- [No One Tells You: The Last Years of Edna O’Brien — candid revelations by her own son](773a9c71-4ea4-4c79-be9b-f0bc24424864.md) · *ft*
 - [Europe’s EV transition accelerates](a6629e05-5afc-403a-b305-67966854c7e3.md) · *markets*
+- [Iran hits Hormuz tanker with limpet mines in apparent tactical shift](66ba3e98-26f5-46f1-9af3-5854364b4e9f.md) · *ft*
+- [Weight-loss drug pioneer Lotte Bjerre Knudsen: ‘The food industry has to listen’](c920d800-a22e-4f4e-a592-5fc361b0955e.md) · *ft*
 - [Did Anthropic value itself at $1.2tn in August?](60fb40ed-f1bf-416e-982b-1b9b80582ab4.md) · *alphaville*
 - [Partners plans to halve withdrawal limits on strained private equity fund](e42fabdb-2fa1-47ef-a014-9873639c40ae.md) · *markets*
 - [What we know about the $6.3bn Binance hack](58fee10f-8a99-4e8b-835d-ddba5e434ce3.md) · *markets*
+- [Should Wagner save the world or simply entertain?](8a6de225-c584-45f2-a206-a05a5a377096.md) · *ft*
 - [CD&R pursues buyout of $40bn card processor Global Payments](da16af06-4431-4ced-9c3e-a0753d8c45c9.md) · *markets*
 - [Anthropic may not secure investment-grade rating after IPO, Blackstone tells investors](59383c7f-8d82-493f-bf01-d2e862a1018f.md) · *markets*
 - [Apollo and Thrive capitalise on private equity’s generational shift](95480c09-5018-4400-b9c1-f2d53373a47c.md) · *markets*

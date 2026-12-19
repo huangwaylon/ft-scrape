@@ -1,6 +1,6 @@
 # 2026-03-12
 
-173 articles · [March 2026](../README.md)
+180 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,316](f7d27302-b760-4170-942e-d0e971214858.md) · *ft*
 - [Middle East war darkens outlook for UK house prices, survey says](4a2801d5-a088-4e12-9d31-3b19c2ad5795.md) · *ft*
@@ -31,7 +31,10 @@
 - [Investment fund questions valuations in Blue Owl’s private credit portfolio](d0014b3a-94bf-4f78-8f47-64fca522e373.md) · *markets*
 - [‘Men retire, women get fired’ — the quiet crisis gripping museums](e0536455-aff0-4b48-aefc-04969974c5c7.md) · *ft*
 - [America risks financial credibility with payments deficit obsession](bcf27243-e16b-4e89-9624-0b4834c07ad4.md) · *markets*
+- [Which chokepoint wins in a game of geoeconomic Top Trumps?](b9f1b5ed-3bd4-4e03-9f11-a9681127befc.md) · *ft*
+- [Should you lie to your kids about their Junior Isas?](56fc0f99-6262-4300-83fb-a173fbb65172.md) · *ft*
 - [The Iran war’s shadow front: Iraq](d848b651-a010-4cfe-9ef7-5bb63d3be73d.md) · *ft*
+- [Military briefing: the closest US-Israel war yet](8d0105cf-e7af-47d5-8757-8447d1986010.md) · *ft*
 - [FTAV’s further reading](d6ab60d7-1267-4e78-b49d-37c72790d980.md) · *alphaville*
 - [Hizbollah isolated at home by war with Israel](037f1db8-1183-498e-9c25-4239e574cf15.md) · *ft*
 - [The Holy Rosenbergs — a Jewish family grapples with the Gaza war in Arthur Miller-esque drama](32f06df6-0e41-4371-b579-61011347d3e3.md) · *ft*
@@ -58,6 +61,7 @@
 - [Honda warns of first annual loss since going public in 1950s](ab76efc1-14ff-411f-951f-bf80539b4def.md) · *ft*
 - [FCA warns it will take action on mis-selling of ‘second charge’ mortgages](a983951a-31ba-4d3d-9a57-b7076cde7ae9.md) · *markets*
 - [BBC faces real-terms funding freeze for World Service](7daac8b5-efc2-4622-a894-520f4c7da97a.md) · *ft*
+- [Keir Starmer is more at home in foreign policy](55a358ed-e75f-468b-9b61-973f812c370a.md) · *ft*
 - [Iran war is causing largest disruption in history to oil supplies, says IEA](32726bce-ec4e-4251-8f33-10c15806fbc6.md) · *markets*
 - [Middle East conflict disrupts events and travel companies](d6f68ea0-7bf3-4b06-9df6-a7c1cb4c0c41.md) · *ft*
 - [Thanks for playing the Brent](54d6eb37-cbe6-4640-976b-c525803597f1.md) · *alphaville*
@@ -85,10 +89,12 @@
 - [Pressure grows on Starmer over Mandelson due diligence](ffe4de88-16a2-42ff-bdd3-bf3ad902591c.md) · *ft*
 - [British politicians have the wrong kind of money on the brain](664e0dc4-11cc-4670-92bf-deb358a5a2be.md) · *ft*
 - [Silence is not golden when it comes to science and AI](0c63d02a-393c-43d8-8176-deccbd455c29.md) · *technology*
+- [FT quiz: the week in news](66fde5e6-785e-4aff-8cf2-1b2455a18754.md) · *ft*
 - [Crispin Odey fails to exclude sexual misconduct allegations from court case](a38056ff-12eb-4e65-810e-e20594f6c88d.md) · *ft*
 - [Everybody to Kenmure Street film review — how Glaswegians stood up to UK immigration police](f9e62b93-5c3e-4ec5-90ee-e414dac5e3b9.md) · *ft*
 - [Resurrection film review — delirious oddity will make you wonder if your popcorn has been spiked](3ca2d57d-f842-4bc1-80b7-6a48edf0740a.md) · *ft*
 - [The Love That Remains film review — rapturous portrait of an Icelandic family in the wake of separation](87884273-672b-4e62-8625-6457fc465257.md) · *ft*
+- [Russell Maliphant and Alina Cojocaru beguile in a miniaturist evening at Sadler’s Wells East](c5cf391b-f4e9-4f04-9917-f4f5c80bf0d5.md) · *ft*
 - [The AI cheating question dividing universities](7ba4f8bd-b69e-43ce-a829-9dcfc1ceef55.md) · *technology*
 - [Democrat Jim Clyburn to seek 18th term in Congress at age 85](a22570bb-b628-470e-bf9c-217e2b70cc96.md) · *ft*
 - [UK government under fire over ‘bungled’ crypto Isas policy](8cad0e71-8826-4873-b018-cc3274465bb2.md) · *markets*
@@ -164,6 +170,7 @@
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](d1960386-cadd-4b82-8f94-97995858227c.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](d213e507-905e-440b-987e-66bfc1acdffe.md) · *markets*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](d3d96a49-6972-42aa-a5b9-454fdb13485e.md) · *ft*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](db9bd9f9-b9ac-4d30-b0ad-d9e445f28b84.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](ddd92c68-7fd1-42ab-9327-d2999f8b6494.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](e05b2e00-5e1d-4de5-b7be-e411913f3352.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](e36be9e6-15a7-4473-b8d7-64f083fb6c53.md) · *ft*

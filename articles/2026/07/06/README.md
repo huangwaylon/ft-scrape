@@ -1,31 +1,43 @@
 # 2026-07-06
 
-65 articles · [July 2026](../README.md)
+91 articles · [July 2026](../README.md)
 
 - [Letter: Why fear is stalking law firm boardrooms](a01ddd55-a862-4a27-9ab3-47dffba367f8.md) · *ft*
 - [Letter: US devolution is on a wholly different scale](1a4d69d8-d404-41b4-b896-6da0833ab9b9.md) · *ft*
+- [Letter: ‘Manchesterism’ is no neoliberal fairy tale](232a9947-58b7-400b-8452-f0d3d0adfc86.md) · *ft*
 - [Letter: AI gives poetry a bad name](56381336-fc3c-4c9a-9a01-34fffd4d0890.md) · *ft*
+- [Letter: This reader welcomes Jpegs’ art world takeover](abec6f96-18de-4db8-a2d0-c7eb2817819f.md) · *ft*
 - [Letter: A reminder that New York City is not the US](4b82764a-45df-4a95-a234-ad496fb4d1a6.md) · *ft*
 - [Letter: Swift’s ‘A Modest Proposal’ vs Zuckerberg’s jobs memo](3c391967-364b-4145-9b72-a90a4d3760b5.md) · *ft*
+- [Letter: The right kind of growth is key to economic and climate justice](5e51eb0e-02e3-4350-ad06-0de730755eff.md) · *ft*
 - [Converting car plants to make military drones will fail, warns Japan defence titan](31de8d91-4dd4-4dc0-a802-80dabd6ef9a2.md) · *technology*
+- [Australia’s far-right firebrand seizes the spotlight](ee900a08-206a-468a-bd4e-165f51927bbe.md) · *ft*
 - [The industry outsiders carving out jewellery niches](8dc649ff-512e-43f0-a6e4-c5c0657a46db.md) · *ft*
+- [London showcase spotlights emerging jewellery talent](c72a1380-3621-4835-a7b2-98b199115852.md) · *ft*
 - [Vintage dealers strike rich seam with upcycled jewellery](6258023d-1a20-40c3-b9bd-dfc0d53dd5d3.md) · *ft*
 - [Collectors’ ‘moment of discovery’ drives up watch auction prices](761190af-12f2-482e-8106-b96b569f8553.md) · *ft*
 - [Industry pushes to restore sparkle of natural diamonds](4426aef1-5c7d-4162-ba3c-f079659b2226.md) · *ft*
 - [How medallions came to symbolise a modern-day search for meaning](756256ba-edce-474a-b5d1-35f81f1e6857.md) · *ft*
+- [How luxury brands put the performing arts centre stage](fa134e7c-1313-4f54-a7e4-bf000d2f47b2.md) · *ft*
+- [My Favourite Pieces: Tania Nawbar’s love of meaning in vintage watches](eef246f9-55f7-4ad1-863e-bee7aa6efdb1.md) · *ft*
 - [High jewellery boosts desirability to outshine luxury sector](158c17f1-45df-4083-a4d3-706017cedad5.md) · *markets*
 - [Zenith ‘double-signed’ watch points to premium ambitions](d19d6791-6f56-4d26-8dfc-89588107335b.md) · *ft*
 - [The reality check of leaving the abstract world of finance](73d411c3-421a-41b1-8332-3237e38f28be.md) · *ft*
 - [Gemstone colour naming clouds collectors’ market](dddedb34-d2c5-48ac-9f9d-4fd8ecaa80ba.md) · *ft*
+- [Sky is no limit for makers of starry watches](19ced2b8-721d-4ef4-8059-771fa51b9a8b.md) · *ft*
 - [FTAV’s further reading](b7103969-78d2-44d8-8348-b6be668c24ae.md) · *alphaville*
 - [London’s push for AI sovereignty](d55da957-60f5-4b9b-bd14-220ed173cc0e.md) · *technology*
 - [Investors must be wary of the earnings bubble](64aa80ed-47a0-441d-8337-58874ee3f623.md) · *markets*
 - [The Cartier Crash becomes a $2mn watch](7873f596-a5f4-4c7f-8b4c-649a2d2b4c3b.md) · *ft*
 - [US regulator’s change of tack comes with risk of obscuring audit flaws](e7b5ae12-dbe1-4f88-978d-b5a6aaf4a0a6.md) · *markets*
 - [Shipowners turn to dirty fossil fuels and nuclear power as green hopes sail away](2eb36e45-68de-4510-bec1-73da9db98480.md) · *ft*
+- [Inside the NHS hospital trialling psychedelics to treat depression](0a2da1de-1333-4d7c-a755-c8ebb3fbbc56.md) · *ft*
+- [Gardening for birds — how to plant an avian oasis](8a75e49f-36f6-4b0b-83d7-6980c2f89e0a.md) · *ft*
 - [A security guard selects the best jackets for braving summer storms](248d8d4c-5a47-46f8-a33d-349030f2ef6c.md) · *ft*
 - [Son remakes SoftBank in his own image](a29a698c-3fb6-4e6f-ab02-1b7843786066.md) · *technology*
+- [Virginia wine is very good, actually](e0f5c2ee-ef0b-4da1-a85c-ccd33cf3d4c2.md) · *ft*
 - [Cost, speed and scale: How drone warfare is rewiring west’s arms production](f67994f3-b3ef-4a94-a70e-29c5263a3cc3.md) · *technology*
+- [Toronto nude spot emerges as unlikely flashpoint over Canada investment](3065dde2-452a-4455-a176-f7ded484b86b.md) · *ft*
 - [Big investors commit billions to private credit despite turmoil](ea275bbd-e411-4db5-a9d2-415666f2a923.md) · *markets*
 - [UK ministers changed stance on biofuels after officials’ US lobbying tour](d4b53746-0e71-4443-a9c7-83b1052a4058.md) · *markets*
 - [Baillie Gifford pursues ‘voluntary exits’ under new strategy](bdde0d3f-6d1a-4738-a5fa-61985b4b3c76.md) · *markets*
@@ -35,14 +47,25 @@
 - [Transcript: London’s push for AI sovereignty](e4f41bd8-54a2-48e2-a7bc-18a30eabb153.md) · *ft*
 - [How the Iran crisis undermines the Bank’s QT programme](de19097f-856f-45af-9c94-bde1d246bd5f.md) · *alphaville*
 - [The great wealth transfer rattling Wall Street](2d74dbae-10f2-46bd-9749-922391110186.md) · *ft*
+- [Erdoğan’s crackdown on comedians and journalists casts pall over Nato summit](80edd636-44a2-41f3-870e-f360bcfc495e.md) · *ft*
 - [SaaSpocalypse deferred](a31ee44a-a425-429c-bbba-c241dda79009.md) · *unhedged*
 - [Honeywell spin-off Solstice targets AI supply chain with $14.5bn deal for Element](2d0945c1-570d-4684-b5bd-78392c547c79.md) · *technology*
+- [Russia hammers Kyiv with missiles and drones on eve of Nato summit](3d6595b7-6317-469b-b30f-05bb3bdb0072.md) · *ft*
 - [Bellingham and Kane see England through after high drama at Azteca](ca365a54-fdff-47ce-862f-afbc7a59907e.md) · *ft*
+- [Sky agrees £1.6bn ITV deal as UK broadcasters take on streaming rivals](613523ab-275e-49e7-9320-32b29d03beee.md) · *ft*
+- [Ocado paves way for exit of boss Tim Steiner after succession clash](1c9d5674-bceb-4ede-992b-d4fc6ea9739f.md) · *ft*
+- [Novartis to buy UK biotech Myricx Bio in $1.5bn deal](0f6c9728-dd67-4403-9274-f2187082ce5e.md) · *ft*
+- [China fires ballistic missile into Pacific nuclear-free zone](c52f0a98-2e6a-4acc-a668-d4ce442c4aba.md) · *ft*
+- [To improve policing, fix its talent problem](130c050a-5bd9-4b60-a40c-1144420bec14.md) · *ft*
 - [CVC sells marina business for more than €1bn as yacht market booms](e62dd759-78ac-4d7f-8ea9-766581a0a47e.md) · *markets*
+- [Millions to attend funeral procession for Iran supreme leader](d8e54381-6b42-46e5-8094-364ebe13d68c.md) · *ft*
 - [How concentrated is the market behind Micron mania?](b3666d16-38e9-47b6-a519-44648377dc8e.md) · *alphaville*
 - [Infantino defends Fifa integrity after Trump intervention over banned player](cb52a128-54c0-4183-ae0e-6fd292d1d7e5.md) · *ft*
 - [Lionel Messi, Serena Williams and the obsession with Goats](e22bc633-afaa-4d4c-9992-6184242b3943.md) · *ft*
 - [Accabadora review — opera set in a Sardinian village confronts thorny ethical questions](ffd78979-c56b-4bfd-812a-0e998a6d78a6.md) · *ft*
+- [Downfall of a King — the extraordinary tale of Juan Carlos’s self-destruction](687a718a-8e40-447b-9920-e727dd610c4e.md) · *ft*
+- [Chess: Carlsen reaches 15 years as world No 1 and closes in on Kasparov](64e68a53-f7dd-44c1-a71a-d8febfeb8ebe.md) · *ft*
+- [Putin is running out of options](f36a2f4a-c692-46fb-afd2-504372f83caa.md) · *ft*
 - [How two hedge fund managers helped revolutionise US football](75aaa61e-b054-4c5a-b949-3b7780c6d8d2.md) · *ft*
 - [Erdoğan rival shuttled between trials as Nato meets in Turkey](3cc257fe-a30f-429b-9e0e-aea601eb8c60.md) · *ft*
 - [Nato backs Ukraine’s push to hit Russia harder, says Finnish president](b5590af8-b60e-4270-90cf-862d0a5e28cd.md) · *ft*
@@ -54,11 +77,13 @@
 - [Defence groups strike $8bn of maritime tech deals](7f74fbea-89fa-4444-b092-fccfae4c0cea.md) · *technology*
 - [Hamas says it will dissolve Gaza civilian governing arm](c741a035-d8ce-4fc1-a616-ed6224775468.md) · *ft*
 - [Judge rules insurers do not need to pay out over Nord Stream pipeline blasts](c8ca63f6-fd8d-49f2-8b4f-5bef2da6aa77.md) · *ft*
+- [Top Federal Reserve official backs Kevin Warsh’s rethink of forward guidance](52030e91-cac4-4ea9-b518-35a50bb8273d.md) · *markets*
 - [‘Battle in the sky’ will decide outcome of war with Russia, says Zelenskyy](6ca8de40-15e4-470e-a258-6dd2d8d9d83e.md) · *technology*
 - [And the FTAV charts quiz winner is…](b1c71b12-f539-44f0-a4e4-c79bd74568b1.md) · *alphaville*
 - [China steps up oil purchases from Middle East as prices fall](09ab8bf7-07ae-4c9c-b0c5-31200659f08b.md) · *markets*
 - [Burnham must avoid Starmer’s Trump mistake](04203081-63df-4d8f-bcd8-43db5f7f83d4.md) · *ft*
 - [The flaws in Trump’s Venezuela strategy](617b4563-0f9d-44f0-b471-1b9659cd0e69.md) · *ft-view*
+- [The UK could help end Sudan’s civil war](e9587ecf-674a-43c9-8e2a-0917f0044a68.md) · *ft*
 - [The next frontier for defence companies is the deep blue sea](0782f819-6c82-4bc1-aca7-550270cc8449.md) · *lex*
 - [Fifa’s red card scandal crosses ‘Rubicon’ on to the pitch](aae94a36-1d3a-435f-bfd9-e059e5789ea0.md) · *ft*
 - [EasyJet’s sale could be surprisingly good for its rivals](58536664-df37-40f3-a74f-2fda5507c757.md) · *lex*
@@ -66,4 +91,5 @@
 - [Who started it?](ef9630ee-74f1-4f4c-9773-2f0652d62726.md) · *alphaville*
 - [Canada chooses Germany’s TKMS for landmark submarine contract](ca6a89f8-6ccb-43fd-9368-97dc5f2ac0be.md) · *technology*
 - [FirstFT: How Europe would fight without America](5c0f1775-f3d5-4f0b-a59a-641402ac6c78.md) · *ft*
+- [Graham Platner to ‘reflect’ on US Senate campaign after sexual assault allegations](c183570f-2351-46d6-8877-5c415167999b.md) · *ft*
 - [Samsung shares tumble 10% despite record quarterly profit from AI boom](db4f9501-046c-4683-b59c-03b5a5ebfafb.md) · *technology*

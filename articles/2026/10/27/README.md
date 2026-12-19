@@ -1,16 +1,26 @@
 # 2026-10-27
 
-30 articles · [October 2026](../README.md)
+51 articles · [October 2026](../README.md)
 
 - [Channel 4 strikes streaming deal with Disney](ae3a1dfb-d7ba-4c88-a6da-cb28b2a1139a.md) · *technology*
+- [Flávio Bolsonaro says he was ordered to surrender passport](ae37754c-6200-425d-8f8f-ce0b0f7cc250.md) · *ft*
 - [Tech stocks gain as AI trade revives](a4f9f81e-df30-4669-9eca-865d9d14e441.md) · *markets*
+- [Transcript: Anthropic details ‘existential risks to humanity’ in IPO filing](9c6d2dda-b75f-4f51-b3a1-3adfccd68f3e.md) · *ft*
 - [What does human inquiry even mean any more?](064d657d-1808-4287-a6ae-7f2d34c79ec3.md) · *technology*
+- [Vaim Hotel — Jon Fosse checks back into his world of dislocation and strangeness](8f2ff601-4f6f-4664-a879-1421b5128cd1.md) · *ft*
 - [Slough has become the data centre capital of Europe. Now it wants its reward](d92ede23-75c3-4549-bec2-7fa4be979786.md) · *technology*
+- [The best business hotels for under £400 per night](83fd8793-6637-4251-8f98-e9d0ff809136.md) · *ft*
+- [Inside Donald Trump Jr’s Mongolian hunting trip with a Kremlin-linked businessman](f41fc704-c9e6-42de-b800-d43cabe61947.md) · *ft*
+- [Beware the political cost of economic insecurity](4c7afa74-96a0-4064-879d-7d2620585608.md) · *ft*
+- [When the Alighieri jeweller had a creative block, time helped her heal](1951c334-49eb-41cb-9995-77e9a33cab20.md) · *ft*
 - [How long can lawyers keep squeezing their clients?](cf954c9f-48dc-4e30-a03a-6fb2ec4dafa6.md) · *lex*
 - [Ex-Merseyside police officer lands $400mn valuation for AI venture](65a113b4-2a45-49cf-9e68-93f42151166e.md) · *technology*
+- [The Audacity review — Silicon Valley-based comedy-drama takes potshots at tech billionaires](2ab8601d-b587-4164-84e2-948d8657d597.md) · *ft*
 - [Where auditors can lift their game](59bc903b-9ccd-4d86-8529-7ea9d83344e9.md) · *markets*
+- [Israel election turnout highest in decades](87d81352-5086-44bd-a5bb-797582e2d07c.md) · *ft*
 - [Three Russian diesel tankers steam for US — including two under sanctions](d847744f-cfa5-4dc5-bdd2-faeee0b584f7.md) · *markets*
 - [Lula faces a fiscal reckoning after Brazil’s market rout](0231b234-14dc-4ff0-8263-e1063b0a25d5.md) · *markets*
+- [France must ‘cure ourselves’ without more spending, says finance minister](167fd08f-2f01-46ee-a419-074e22ffd1a8.md) · *ft*
 - [UK stocks are a haven in a more uncertain world](75645b2b-b092-47b5-8c62-a931dc645006.md) · *markets*
 - [Insurers bullish on private markets even as government bond yields rise](26aea932-a70f-4d6a-bb41-b37079658652.md) · *markets*
 - [Bank of England orders review of Revolut’s product approval processes](ea6d6d50-57c0-4b21-a05f-df5efe020c24.md) · *markets*
@@ -19,11 +29,20 @@
 - [Anthropic’s constitutional order](69a623e0-8605-4b1d-b147-770649efb53a.md) · *unhedged*
 - [What makes a project ringfence? For Metlen, it’s complicated](a39295a1-b91d-4b35-9d0f-056bfc320483.md) · *alphaville*
 - [FTAV’s further reading](fd09ca8f-a70d-42bd-8737-b4accd296e28.md) · *alphaville*
+- [Jordan launches air strikes in Syria after church attack](de1f5ce6-f432-4e7b-9cb5-9fa87bd08cf9.md) · *ft*
+- [US voters and Trump’s overflowing swamp](51dbeefc-442b-4aac-b48b-042a0d6862a0.md) · *ft*
+- [EY defies consulting downturn to pay UK partners record £870,000](5d818f91-72af-4970-964b-3a29f9cd551a.md) · *ft*
+- [Why the world went batty for Rye and its $60 bread](9979fecf-e18b-4ca0-b6bc-3224696f20c4.md) · *ft*
+- [Can we restore morality to world politics?](8872a5cb-4fa5-4fab-8ccb-043bf4f9d2d5.md) · *ft*
 - [UK considers forcing data centres to invest locally to meet new AI ‘covenant’](336f8f7c-1a39-403d-8c68-dfca5ff1a2bb.md) · *technology*
+- [Is UK energy policy entering a new era under Burnham?](a05636e1-5b59-442c-9d58-da0c5f8cf73c.md) · *ft*
+- [Vladimir Putin lectures Nordic leaders on Russian history](a384acd1-c90c-4b71-bf7d-6c6e00bf9822.md) · *ft*
 - [GM to switch listing from NYSE to Nasdaq as it accelerates AI push](01467514-66c1-4375-9906-45a47b949270.md) · *markets*
 - [Anthropic and the AI cluster effect in fundraising](689a2114-57c5-4391-a335-dc97e5716610.md) · *markets*
 - [Iran threatens South Korean shipping group over Hormuz transits](171ffdaa-e3e7-41b9-a4c6-09c9ace3f719.md) · *markets*
 - [How good is the iPhone Duo?](c1a57bb1-4db0-406c-ae55-a55f5aa928d8.md) · *technology*
+- [US insurance regulators back down on credit ratings scrutiny](4a12c55c-40d1-4e91-990b-3adc51b85912.md) · *ft*
+- [EU pressures allies over looming Ukraine funding crunch](8aba217f-064f-4193-89fc-3565bd2ee910.md) · *ft*
 - [There is more Oxford Street can do to get tills ringing](44ff901d-8087-4a2a-989d-7bfe05ae7d9e.md) · *lex*
 - [Anthropic, Meta and the K-shaped company](0b7db9a1-8279-4025-8c2a-44a1010828f4.md) · *markets*
 - [The limits of hedging the AI boom](0b0ae366-c1e0-4c35-8cad-c924a23d33e7.md) · *markets*
@@ -32,3 +51,5 @@
 - [Washington discusses Russian deals for US oil majors in Ukraine peace talks](d703aaae-f607-4b30-9830-ac2a25472d44.md) · *markets*
 - [Elite consulting firms raise starting salaries for first time since 2022](dcfaf62f-497d-4db0-bb2d-a55e0b749750.md) · *technology*
 - [How much is Anthropic really worth?](d144a865-285a-490e-be11-f924ada8cbc7.md) · *markets*
+- [Benjamin Netanyahu ahead but no clear winner in Israeli election](6dab34da-a039-46e6-9547-0c7213a00001.md) · *ft*
+- [Transcript: How much is Anthropic really worth?](d4771d0e-11ad-4ddb-b6fc-02dc3cd5534d.md) · *ft*

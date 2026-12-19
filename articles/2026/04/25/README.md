@@ -1,12 +1,15 @@
 # 2026-04-25
 
-37 articles · [April 2026](../README.md)
+46 articles · [April 2026](../README.md)
 
 - [The billionaire MSC ‘captain’ handing over his fleet](359d16d3-06e5-430e-b52b-fb606f663900.md) · *ft*
+- [Costa del Sol vs the Algarve: which golf destination is best for property buyers?](fb3c20da-1425-4d21-abe0-f391ad1a2c04.md) · *ft*
 - [Five easy-to-fix buys that might last you forever](5edad923-163e-462f-83bf-dce6f28683a8.md) · *technology*
 - [There are 77,760 ways to stuff a cabbage. Which is yours?](7c54f583-857b-4aaa-89c0-35343d751cca.md) · *ft*
 - [Anatomica Paris – menswear for the disciplined dresser](9c6939e4-b33b-4495-ba2a-cbec93ad6c27.md) · *ft*
 - [You should be so lacquer](a3d2a6a7-b434-451d-99aa-6a1f6e1368e9.md) · *ft*
+- [HTSI editor’s letter: how many jobs do you do?](31724a05-d1b9-411a-b1bb-2f31a8733075.md) · *ft*
+- [Jancis Robinson’s A-Z of 21st-century wine — part three](69edcde2-d83b-447d-9a26-889901844bc0.md) · *ft*
 - [Can I choose my next car without crashing my finances?](8b8f6fc0-4448-40e7-bcd3-f5427f4e622b.md) · *ft*
 - [Aboard the Orient Express Corinthian — the world’s biggest sailing ship](18df57d5-2b51-4259-9c2c-8c5a1f3331b5.md) · *ft*
 - [In pursuit of an itinerant spring](5d25f611-15a1-454e-afbf-dc1978336316.md) · *ft*
@@ -15,12 +18,16 @@
 - [How to trace a queer family history](bc4955db-36e1-4c7b-9e49-ff2bc8a5288b.md) · *ft*
 - [The Music Is Black: A British Story — V&A East Museum’s debut is an irresistible hit](d54ecd51-196f-4afa-920b-449894f2c408.md) · *ft*
 - [Five ‘big dressings’ to rescue bland salads](415b6007-5cb7-40d7-8698-d2e7255a0d45.md) · *ft*
+- [Ava Pickett on rewriting Tudor history: ‘I wanted it to feel dangerous’](ca40eb02-0a6a-4d50-9e1c-6daec499e7d8.md) · *ft*
 - [The incredible double life of a spyware salesman turned spy](fef3bc59-358a-4e43-aef1-e61194d8b908.md) · *technology*
 - [My interminable night with a noise and nuisance team](b17e081b-ebac-4cfc-a4fb-d5eed92c4ce5.md) · *ft*
 - [Criminals loved his cop show. Now he’s lifting the lid on casinos](ae4669b0-656c-4ac2-9ac5-dc04786327d0.md) · *ft*
 - [House & Home Golf Property Special 2026](d8a966bb-d56b-4736-af84-0d8c8c310fbb.md) · *ft*
 - [Deliveries of food and goods into Gaza fell after Iran war began, officials say](d099897b-00b1-48d3-86c8-bb887167f4c4.md) · *ft*
+- [Pro-independence parties bank on rethink of UK ‘status quo’ after May 7](4795501a-37d3-4954-8294-4e0cbf32d30c.md) · *ft*
 - [From Anthropic’s Mythos to the Birkin bag, scarcity sells](78a2a363-a3e2-44a4-b3df-7f2f68c6f302.md) · *lex*
+- [Is the Scandi ethos of Janteloven broken?](e5079c0f-1fb1-40b3-b2f1-00f223147c46.md) · *ft*
+- [Banks brace for tax raid if Starmer is ousted](9c6b31a0-6490-41e6-af47-424d0dbc8877.md) · *ft*
 - [Have you got a God complex?](5db1dd13-bb81-4780-b9b0-195cb15929ed.md) · *ft*
 - [There’s no such thing as the petrodollar](be345914-7b4b-4264-bcbd-6e5e33b798c7.md) · *markets*
 - [Are your kids ignoring your money advice?](a41da683-e67b-4880-b719-612e5ea8dc65.md) · *ft*
@@ -28,7 +35,9 @@
 - [No edge, no hedge: why markets are stuck](fff7a84f-83bf-45af-9a3d-78e0cf181539.md) · *equities*
 - [Peru grapples with selecting new leader amid ongoing election chaos](d1f1185a-0521-4196-b07c-00e100b05183.md) · *ft*
 - [What the AI ‘jobpocalypse’ narrative misses](f55c4eba-6e10-4283-8eae-e9f475048b37.md) · *technology*
+- [Power is draining away from Starmer’s Downing Street](82b60c91-4015-4136-8c63-685af833f8c1.md) · *ft*
 - [The mystery of good judgment](d5991809-9991-4c12-9ccb-bbd9e90d3c50.md) · *ft*
+- [Robert Skidelsky, economic historian, 1939-2026](f530cf03-bc4c-44e1-86e0-44c4cdc4017f.md) · *ft*
 - [Chelsea’s troubles and the limits of ‘smart money’ in sport](e9aea6ab-273c-4e1c-a81a-2a42377c6073.md) · *ft*
 - [Chart of the Week: The S&P just doesn’t care](1d66ad69-8183-47a8-831b-c762356ca0e5.md) · *unhedged*
 - [Defence stocks give back gains as investors buy rumour but sell war](1c9c4694-2ed3-4aac-8f64-2cbc5fb0e7cc.md) · *equities*

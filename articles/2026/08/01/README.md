@@ -1,31 +1,49 @@
 # 2026-08-01
 
-28 articles · [August 2026](../README.md)
+46 articles · [August 2026](../README.md)
 
 - [Letter: Is PM behind productivity push at the FT crossword?](b7fa1bba-1173-414d-9a1f-3a7e6becc867.md) · *ft*
 - [Letter: Supermac and the perils of autocorrect](e0c22db8-2e6f-4b59-94cb-cc685dfa1f2b.md) · *ft*
+- [Letter: Tall task facing Tate’s new director](24fcc8ca-5c56-47d1-a6b7-ab9036fa82d9.md) · *ft*
 - [Letter: An entrenching of Britons’ attitudes to their politicians](eecfd552-2354-4ca8-a317-cfe9d6c624c1.md) · *ft*
+- [Letter: The exquisite gardens that Nolan left out of his film](74a22e0c-6021-4c80-aeeb-7b1672e712fb.md) · *ft*
+- [Letter: Linking Claudius’ stammer to the Anthropic chatbot](e9026f24-b7ae-4bc2-a53b-565b3e662b1e.md) · *ft*
 - [Letter: Cockroach volte-face](059a1cec-ccb4-42a9-b08d-f02b4b18218a.md) · *ft*
+- [Best of Letters 2026: Hockney’s theory for why Proust loved long sentences](a5f6201d-bb8b-442e-a8dc-954e578a1328.md) · *ft*
 - [Letter: A demographer’s personal take on China’s one-child policy](c4d09b34-9f34-487c-ae4d-2569c9c8b4fe.md) · *ft*
 - [Why South Korea’s won was world’s best performer in July](1b8a5bf5-d043-4a28-a606-801a00bb8082.md) · *markets*
+- [Trouble at lunchtime as Hong Kong private club spat escalates](da564e49-d7bb-48c9-a5d9-b847b596b23e.md) · *ft*
+- [The Park Hotel Kenmare – a Kerry institution now has a Kyoto spin](5a1e94a5-2d0e-4ea0-abec-d62ad8e3482d.md) · *ft*
 - [AI’s ‘cookie banner’ moment: EU labels come for the bots](19ff059b-1d02-4f0e-9b34-ce96edb0cb13.md) · *technology*
 - [How Mexico became a surprise cornerstone of America’s AI boom](ac3274ac-86ca-46ac-bc7b-029fb9dcd173.md) · *technology*
 - [Olivia Morris shares her secrets to a colourful coastal garden](2a89c3b3-0eaa-42df-b3c6-d3f4abdf9a46.md) · *ft*
 - [How the West End’s landlords are preparing London for Saudi summers](818bb542-3777-4c9f-9f25-535199563fb3.md) · *ft*
 - [Jay Rayner on how Anthony Bourdain turned kitchen life into modern myth](6dafda81-6f1f-4414-b0f4-4a4093872685.md) · *ft*
 - [Get your fix of 1066](a6ddd9b6-d461-4c04-b804-5524538c084b.md) · *ft*
+- [Monica Vitti — the Italian screen goddess who was far more than a muse](97065c1a-efda-4b26-b9cd-55f62e95fd5e.md) · *ft*
 - [Fish Market — the reggaeton rhythm that could bring a billion-dollar industry to its knees](44d41e8a-7848-4382-9d4b-b968b85a012e.md) · *ft*
 - [Alan Cumming: ‘This ain’t your granny’s Pitlochry’](e1c890bb-f02c-4e1c-963a-56275adc0b0a.md) · *ft*
 - [The end of ‘The Magnificent 7’: the problem with stock nicknames](2ac61eb8-8d28-42f8-8a60-6159f3b3913e.md) · *equities*
+- [The great American cheese ambassadors get to work](adebd684-3104-433e-9d94-aeba0a5e0a37.md) · *ft*
+- [Even Ukraine’s dead must flee the Russian advance](1d75978f-7813-46dc-86aa-67d08204c0ba.md) · *ft*
+- [Jay Rayner reviews Oudh 1722: ‘Some of the best Indian food in London’](9b6ae8b8-8c73-41a8-8a78-3400d3e79f79.md) · *ft*
+- [Sorry you were late. Here’s my invoice](0c4fe0ea-0892-488f-8981-29e200e3f51b.md) · *ft*
+- [Fruit spirits: the taste of a place, bottled](e7931624-7238-43e1-a5af-1b62de69cfdf.md) · *ft*
 - [The summer that changed me](d52949f1-a460-48e9-811f-0c37bac00ae8.md) · *martin-wolf*
 - [Humbling times for markets](e41dadef-c473-48ff-9fa5-30b56d40af34.md) · *equities*
+- [Gunther von Hagens, anatomist, 1945-2026](d1ec0677-c80a-424f-878f-e96d3973f08d.md) · *ft*
+- [Venezuela divided over US-brokered election talks](a7c97a31-0d4b-4578-acb6-3406d04003ba.md) · *ft*
 - [Is Lloyds Bank’s techie boss a secret AI contrarian?](44d14a83-45b2-4d2e-94f0-8eb86dceab86.md) · *markets*
 - [Higher earners warned over taper tax trap on pensions](f7b1e230-72a4-49b7-8339-2f693d7ebef5.md) · *ft*
+- [Abhijeet Dipke, the face of India’s victorious ‘cockroach’ protests](dabd9888-b7ed-4c06-9986-e6705835ef31.md) · *ft*
+- [Labour has harmed universities as much as Trump, London School of Economics head says](e14d11b4-d4c9-41f1-b5c6-1b2e349fa9ed.md) · *ft*
 - [Greece’s island fires expose risks of tourism boom](ca97d754-a509-43eb-b7ce-df91e4e1edb8.md) · *ft*
 - [Situational Awareness got the future right but misread the past](20af5836-51b0-4a37-a820-9de1583a18b4.md) · *lex*
 - [Surging UK stocks prompt flurry of trades on investment platforms](92c4d77e-7a32-48e9-af5a-88243945b2a5.md) · *equities*
 - [Andy Burnham grabs the narrative in first fortnight of power](75fb1035-542b-43f3-88d4-ba8d4053d919.md) · *ft*
+- [Special edition: Wall Street’s wild week](65f46ae0-8a3a-4f43-bc85-5eb9938d2d09.md) · *ft*
 - [Chart of the Week: Kevin Warsh spooks long bonds](42257873-e801-49b8-967f-a15ea1129541.md) · *unhedged*
+- [EU ministers to discuss Spain’s migrant crisis after Sánchez hits out over criticism](1b3f09b5-897e-4b7a-9949-2c4d9a32929e.md) · *ft*
 - [Massive US tungsten discovery could run into Nasa roadblock](6abf82dc-6b66-4fc7-8bf7-aa196dbd8e97.md) · *markets*
 - [Burnham says devolution plan paves the way for a written UK constitution](72e4bd53-2e4f-420a-aa44-4de486a0ab19.md) · *ft*
 - [Spain pushes migrants home as Ceuta vents over ‘invasion’](a551d1be-80a1-4d3c-8498-b1f82fdb0e41.md) · *ft*

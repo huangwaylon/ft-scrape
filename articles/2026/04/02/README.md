@@ -1,17 +1,20 @@
 # 2026-04-02
 
-87 articles · [April 2026](../README.md)
+92 articles · [April 2026](../README.md)
 
 - [Letter: Let’s press ‘pause’ on the contactless revolution](275cf931-9af5-4f42-8d13-9e82ac3b674b.md) · *ft*
 - [Letter: Europe cannot escape the contagion in private credit](c652327c-a7ac-46c6-ad02-f085bb652977.md) · *ft*
 - [Letter: A librarian’s lament](6d9a2c38-793c-4cb6-a7d6-f350166f5ffe.md) · *ft*
+- [Letter: Home Office overkill?](0ccd8138-9919-414e-b150-bdbf994943fa.md) · *ft*
 - [Letter: An entrepreneurial lens on the AI jobs crisis](4ae1857d-df8e-42bf-93d7-0ada026fa0af.md) · *ft*
 - [US Treasury calls in regulators for talks on private credit risks](09f4fa70-d3e6-4abc-bc95-234afe7111f4.md) · *markets*
 - [US readies new pharmaceutical tariffs](8524ba50-89a1-4c30-b007-b1dd3d3cfdb9.md) · *ft*
 - [FT ranking: The Americas’ Fastest-Growing Companies 2026](3d3b5406-b7e6-4ef0-8b50-cf02904589cb.md) · *technology*
+- [Transcript: Opus Dei, Ep. 2 — Formation](22ad7dca-d53d-427f-93e3-e1b47ce8b890.md) · *ft*
 - [Donald Trump threatens to hit Iran ‘extremely hard’ in coming weeks](3af1d6e5-2a61-47f9-af65-efeb1b859ab9.md) · *markets*
 - [Trump says the Iran war may be ending soon: mission accomplished?](22c4b88c-093c-43f2-94e0-1b14db1f43e6.md) · *ft*
 - [Economic warfare: lessons from history, with Mark Harrison](240466f3-2191-49d4-b269-e757d5d8d697.md) · *ft*
+- [The shifting geopolitics of Trump’s tariffs](9bf215ae-96aa-4093-b9e0-d47c82167696.md) · *ft*
 - [Hurvin Anderson’s melodic landscapes steal the show at Tate Britain](ace32faf-3aee-459f-97ce-b91bee650ca6.md) · *ft*
 - [The Lake Como Edition: a classic palazzo gets a mid-century makeover](eb85d53d-d7df-477d-a5dc-98e8a08de066.md) · *ft*
 - [The architects taking the quaint out of cottages](5ece098a-f715-417d-9b5b-ceb9171b1460.md) · *ft*
@@ -73,9 +76,11 @@
 - [Kim Novak’s Vertigo review — a fabled figure emerges from film history on her own terms](927f05df-a9fa-411e-a6c6-ada15afe9b7e.md) · *ft*
 - [Les Liaisons Dangereuses — Lesley Manville adds heart to a glittering, icy production](36dda8e2-55b4-487c-90cb-6a4a197adf56.md) · *ft*
 - [MPS turmoil could turn it from predator to prey](3b19fba9-7107-4f93-86d5-3505ea2189d8.md) · *lex*
+- [How we made it: Sahara dust reaches Europe](0f78551e-e074-4062-bad6-9d673e5ae397.md) · *ft*
 - [Trump taunts drive Starmer into EU’s arms](18250d55-a274-4a65-a998-58b8bebeda52.md) · *ft*
 - [The case for Trump’s tariffs looks strong a year on from ‘liberation day’](35f79237-630c-4b04-8e5a-57394ad2b2f6.md) · *ft*
 - [Donald Trump fires US attorney-general Pam Bondi](533ecec7-713f-46f1-a2a2-cbd9a659299f.md) · *ft*
+- [FT quiz: the week in news](90e0e23c-aa59-4f88-8362-c06ad818529a.md) · *ft*
 - [‘Big bang’ of animal life may have begun earlier than thought](c54c59a2-0fd9-4148-ba07-74b804cef5c7.md) · *ft*
 - [UK urges pharma companies to invest after reaching drug pricing deal with US](4bc868a1-bd4d-4d80-b8dd-064a4b87a4bb.md) · *ft*
 - [Hackers steal $280mn from decentralised finance crypto exchange Drift](727f016a-3d64-49c7-8988-a249b5ace138.md) · *markets*

@@ -1,14 +1,16 @@
 # 2026-05-08
 
-138 articles · [May 2026](../README.md)
+151 articles · [May 2026](../README.md)
 
 - [Tech boom brings emerging markets and their rich cousins closer together](4c4df3f4-3108-41f4-a6e0-d3aa6be20481.md) · *markets*
 - [Letter: Meta AI or FT headline writers? Take your pick](59b56dd5-c125-49ba-a7a4-af4ba2a16c32.md) · *ft*
 - [Letter: I’ve learnt that university is not for everyone](fc41369d-2224-4185-a8c2-31209992df02.md) · *ft*
 - [Letter: Apple’s debt stance rooted in financial pragmatism](f92f2a50-eae6-4ad5-b71a-945525522883.md) · *ft*
+- [Letter: Europe has other reasons for its quarrel with the US](7913ce00-451f-4b95-aad1-1866d8eb6a5d.md) · *ft*
 - [Letter: Why Russia’s presence at Venice Biennale is so vexed](86bd2cb0-6f38-4805-8a42-baa832edbeaf.md) · *ft*
 - [Letter: Pharaonic erasure had one consolation for Ramesses](cc15fa5b-9fe5-4beb-9512-700f1e430681.md) · *ft*
 - [Letter: The case for mandatory allocation of pension investments](4a73b190-0b80-4a17-a4d6-cd0b07370b43.md) · *ft*
+- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](18576620-2a6e-494c-94e8-1cfda1e205a7.md) · *ft*
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](3553f218-2e31-4f92-a6f2-d1db71676e56.md) · *ft*
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](3fb32c72-accd-4c63-8e2b-3525eaf106cf.md) · *ft*
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](47ee3042-49b4-4675-ba49-75383aec91fd.md) · *ft*
@@ -25,6 +27,7 @@
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](b46c5b7e-adba-4429-9172-87c0eec9a759.md) · *ft*
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](bd32d282-3323-4bb0-b5b3-8b9351b97925.md) · *ft*
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](bf69c83a-77a2-4649-bfdf-e72fe01d6c21.md) · *ft*
+- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](cdf43248-0c16-46c2-98de-f4150d31afcf.md) · *ft*
 - [Transcript: The Buy America trade](00056af0-9290-4c01-b398-a75e821f04a0.md) · *ft*
 - [Multinational back offices choke India’s IT services](7edb491f-ff5b-4e49-9e48-3705df75ff6b.md) · *technology*
 - [Koreans flock to pay with their faces](f48b4605-1aa9-4549-9197-fc1c2a361b90.md) · *markets*
@@ -32,12 +35,15 @@
 - [Macquarie’s commodities boss paid more than CEO as profits soar](3785a37f-3409-4b3e-b2fb-6b4200c4375e.md) · *markets*
 - [GameStop’s wild bid for eBay](d65ead02-e112-47a0-8a88-89c5ab60b87f.md) · *ft*
 - [Why do great wines smell like s**t?](368ee408-89f0-4527-8907-21268bcd3706.md) · *ft*
+- [Frieze New York 2026](c59fb0c5-fe1a-49dd-8271-6f58755673ac.md) · *ft*
 - [How GSK is rebuilding its cancer business](ae053d2c-de07-47a8-92fa-3310b20eae19.md) · *ft*
+- [Britain’s fraudbuster is on the ropes](7b94e6c0-2af6-4015-a8ae-873f2ea0a0e7.md) · *ft*
 - [Billionaire James Packer among backers of Architect’s OnlyFans deal](378da9d5-513c-4bb3-82b9-35484b95beed.md) · *markets*
 - [Trump sons back $1bn vehicle targeting sectors championed by US president](d73183b6-d610-4caa-949d-186cbd59c970.md) · *ft*
 - [Why is Shoji Yamasaki pretending to be a discarded piece of paper?](00e38002-c79a-46c5-a768-ff68ae17ea7d.md) · *technology*
 - [You can wait ages for a Rothko — now five have come along all at once](cab49830-0c34-43ab-939c-b28ef90443eb.md) · *ft*
 - [Tulip mania at Longwood Gardens is filled with tips to take home](c1cf8c39-3494-4954-8ce4-5f74ba9a1404.md) · *ft*
+- [Express Yourself — a tribute to women from the queen of pop](47ee55f4-74d6-431a-9a2f-a17b68cce8db.md) · *ft*
 - [Anthropic weighs deal for near $1tn valuation as revenue surges](a40cafcc-0fa4-4e70-9e24-90d826aea56d.md) · *technology*
 - [Trump’s generational boost to US savings should be expanded](cf96a55d-ca1c-4116-b668-fb1c4831b4fd.md) · *ft*
 - [UK private schools see jump in interest from pupils leaving Gulf](f2741afb-fe06-45fc-8614-53486ace6115.md) · *ft*
@@ -71,18 +77,22 @@
 - [My vicious cycle – Carol Sachs’ 15-month odyssey on wheels](20c3a542-5a8b-4452-99b2-51c4428453dc.md) · *ft*
 - [Brady Corbet and Mona Fastvold on filmmaking, melodrama and marriage](2f378e55-f93b-41b0-af05-7e5d83abe979.md) · *ft*
 - [Tommy Dorfman has found the perfect fit](4ff23b73-92ba-476c-905e-8fd6579c49a1.md) · *ft*
+- [What is the future of UK politics? You asked, we answered](695dd4d9-c2f9-4b27-acce-8f40d528be29.md) · *ft*
 - [Remarkably Bright Creatures film review — Sally Field and an octopus shine in sugary tale](1b8f57b5-cb58-40b5-a7cc-b24f38716fba.md) · *ft*
 - [Donald Trump says Iran ceasefire holds despite exchange of fire](71a32858-e7b4-45a5-aa63-1ff53ff9aeaf.md) · *markets*
 - [March wage growth in Japan supportive of June rate rise](4cf79258-4289-47fa-b19a-46370b46791c.md) · *markets*
+- [How can I speak ill of the dead?](c160f8d8-90bd-4455-ad5e-46ee4a15ad8e.md) · *ft*
 - [Jonathan Anderson’s guide to London Craft Week](f5d7b2e0-74db-40d5-bf67-01cf59eef693.md) · *ft*
 - [Pokimane, go! How Imane Anys became one of the world’s top streamers](818731f2-d6b6-4047-b3bf-e796fc48e5f0.md) · *ft*
 - [Taiwan defence budget falls short of president’s ambitions to deter China](48e56592-e5b5-4335-8b40-361411f950df.md) · *ft*
 - [We read CZ’s ‘memoir’ to protect anyone else from having to](6cda0c82-9d8c-46e7-b761-3d965d284bde.md) · *alphaville*
 - [Uber-backed electric bike start-up Lime files for $2bn IPO](6622a3fa-5dbf-4790-90c3-618a70f7f11c.md) · *markets*
 - [Binary Puzzle Number 108](b8ab3fb6-13ac-4d0f-9304-e11d3a55fca9.md) · *ft*
+- [Mini Crossword Number 108](e85061d9-3db8-431a-86e8-5638b803d5a9.md) · *ft*
 - [The energy shock is not all about price](bba96591-1928-4f71-9fa8-a3a92da92bf5.md) · *markets*
 - [‘Savvy the Squirrel’ has missed a trick](0531c10d-9649-4fd0-989e-f4c86286cceb.md) · *ft*
 - [Dark is the Morning by Rupert Thomson — a question of infidelity](909229a7-de85-4ee0-b722-9a2cb7295ac3.md) · *ft*
+- [Word Circle Number 108](0ea0a73b-38d3-494f-a0ba-ea781f0ee292.md) · *ft*
 - [Jonny Greenwood, Shye Ben Tzur and the Rajasthan Express deliver irresistible follow-up Ranjha](ad2ff6a4-3b69-4216-8dfb-a7d3c1c8fc9c.md) · *ft*
 - [Will AI help the Fed conquer inflation? With Austan Goolsbee](cb8c2f3c-235f-4a04-b4bc-bb18c48e11cf.md) · *technology*
 - [The fusion power race is heating up](a8a41287-441e-435b-a5c7-1a57075906a4.md) · *markets*
@@ -90,7 +100,10 @@
 - [Christian nationalist pastor Doug Wilson: ‘I’m starting a fight’](8e32df23-fd49-4705-9666-ed0f66646988.md) · *ft*
 - [FT Weekend Quiz: animated Disney film, Boyle’s law and a fake Bible verse](8f3d83dc-c955-48e1-b2e7-4e19e8650c65.md) · *ft*
 - [FT Weekend Quiz solutions](dc1c310b-919b-40ed-bef8-d2d148c1a3a3.md) · *ft*
+- [FT Weekend Magazine Crossword Number 792](1f97a953-8d02-437e-a5db-a061aa0ee80a.md) · *ft*
+- [Reform UK up close](31f3ef3b-7aa2-46e7-a1db-7acc0212c16b.md) · *ft*
 - [Local branch of IT firm wins prestigious FT Alphaville Pub Quiz](52c64a57-9f79-4695-9d6e-f05fd9bd921d.md) · *alphaville*
+- [US adds 115,000 jobs in April as labour market shrugs off energy shock](245e5c30-0a0b-43cd-b4b5-13f023c0b42d.md) · *ft*
 - [Gilts gain as Keir Starmer clings on after local election losses](3ff804ec-7536-432b-b443-ce8c7b63fa9d.md) · *markets*
 - [UBS boss warns of European decline with ‘over-regulation across the board’](68adb016-2964-4379-92f5-bd43993e9de8.md) · *markets*
 - [Premature obituaries for populism](8477bd25-0777-493e-8b66-02157fe30fd6.md) · *ft*

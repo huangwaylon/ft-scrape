@@ -1,6 +1,6 @@
 # 2026-04-26
 
-39 articles · [April 2026](../README.md)
+45 articles · [April 2026](../README.md)
 
 - [Trump rushed offstage at White House correspondents’ dinner after shots fired](a5b3add2-eee6-41d8-9353-f1bdc2b77398.md) · *ft*
 - [Good news for business travellers](56acca43-5d36-4eee-8c03-17b4e9ab6e5d.md) · *ft*
@@ -20,6 +20,7 @@
 - [Why bank taxes might be back on the table in the UK](9a7a6121-1e9c-4349-8b1c-6773a1738d91.md) · *lex*
 - [Jeff Bezos’s AI lab in talks over taking London office space at King’s Cross](c0e16cf8-b44b-435f-9b07-83d8f011693a.md) · *technology*
 - [US motorists skimp at the pump as Iran war keeps petrol prices high](97261fc6-47cc-4d0b-929c-cd8d700a0512.md) · *markets*
+- [UK high streets rebound as TikTok generation brings in-store buzz](cd20162b-f742-4e82-9c1d-175f27c0291f.md) · *ft*
 - [The Iran war shock for developing nations](4dbb8d92-a6a5-4420-9741-b50111454fa9.md) · *ft-view*
 - [Britain acts richer than it is](640e6174-fc5f-4fda-be36-7c2b9eb36a7d.md) · *ft*
 - [What signals can investors expect from the Fed?](7b18aa80-4ba1-4458-a246-81393fa2c25c.md) · *ft*
@@ -31,10 +32,15 @@
 - [Alleged Trump shooter was targeting US officials, authorities say](2f922f3f-8232-4541-bfeb-66697b1d8790.md) · *ft*
 - [Nigel Farage targets Barnsley, a town transformed by Labour](32aa5d5d-9174-4c79-9eef-01223611f709.md) · *ft*
 - [Sabastian Sawe is first person to win a marathon in under 2 hours](c77a8a7a-8163-4344-87f4-8e2aca44a72d.md) · *ft*
+- [Senior Republican clears path for Kevin Warsh’s confirmation as Fed chair](03751277-6712-476e-86d5-0b0bc23963b6.md) · *ft*
 - [Starbucks, Nashville and the new corporate geography](fdfa313e-4aec-48f0-ba25-088c4204f55e.md) · *ft*
 - [Benjamin Netanyahu’s biggest rivals merge Israeli political parties](3bdeac99-19b2-45df-b0bb-a79e187f1c16.md) · *ft*
+- [Canadian red tape is worse than Trump tariffs, say industry groups](952d2b5b-21e5-479b-8db0-c88a4470a263.md) · *ft*
 - [King Charles White House visit tests special relationship](d8b66ddd-66fb-43ad-a740-52395067d526.md) · *ft*
+- [Trump and the recurring assassin](8c6b2e4e-8096-4087-9082-6ca4548f1045.md) · *ft*
+- [Trump says shooting incident shows why he needs new White House ballroom](95af64ee-9ede-4ad6-9cd5-cfc09acc630f.md) · *ft*
 - [Michael Jackson biopic is hit with audiences despite critical backlash](4407fd76-75a4-4ac4-87ea-aa0ce51fc0bc.md) · *ft*
+- [School IB economics: US hotels slash summer room rates as World Cup demand falls short](b93f9a3f-a06c-496b-9bf7-361c83fcfac2.md) · *ft*
 - [School politics class: The Mandelson fiasco reveals the true nature of Starmerism](f4e3d1f1-1c7e-4073-b775-b9b14cf13f07.md) · *ft*
 - [FirstFT: Alleged gunman to appear in court](770dd6ce-3d9e-4dda-8cee-6d0198a363c6.md) · *ft*
 - [Business school professors’ picks](f49fa30c-c066-4696-8b40-f0cfeaf39ad7.md) · *ft*

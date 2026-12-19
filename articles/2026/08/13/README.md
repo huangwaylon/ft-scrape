@@ -1,41 +1,76 @@
 # 2026-08-13
 
-44 articles · [August 2026](../README.md)
+81 articles · [August 2026](../README.md)
 
+- [Trump avoids danger of assassination by leaving cabinet on decoy plane](21989990-c385-4700-ad48-12ac968e9ee7.md) · *ft*
 - [Letter: Britain can’t build without knowing what it owns](6a2abb85-8cb3-4b64-9037-5b89e9b76e0e.md) · *ft*
+- [Letter: A cat, two birds, one stone](9ca03571-47da-4767-b97a-573f475ae7ff.md) · *ft*
 - [Letter: The NHS duty of candour has no chance of success](352d21e5-28f2-403f-9b5b-67e0e3203024.md) · *ft*
 - [Letter: Italy shows there are limits to the populist experiment](1036b724-0ce0-4940-82c9-acdd095aeb76.md) · *ft*
+- [Donald Trump loses his favourite press secretary as Karoline Leavitt exits](34350ae5-d266-48e1-83fb-72ecd3e1524d.md) · *ft*
 - [Digital gold, copper and uranium: prospectors stake bets on metals-crypto fusion](de7ded5c-23d4-44ac-8b21-bf7f5cdfefda.md) · *markets*
 - [Rio Tinto gets $1.8bn bailout for Australia’s biggest aluminium smelter](92f69c81-f15f-409f-877d-0cc61f4ef697.md) · *markets*
+- [Iran’s growing strategic ambitions](58a3ffe6-458d-4749-8ffe-89a5406ee275.md) · *ft*
+- [Anthropic’s anticipated $2tn IPO](977e89df-edab-499c-8218-6277065f2fdf.md) · *ft*
+- [How Ma Rainey became the Mother of the Blues](195269d2-c2a4-48cb-b875-f9641c2ad96f.md) · *ft*
 - [US race to compete with China on lithium runs into water battles](7b3ca0ab-4253-4447-84da-5af93f6d296d.md) · *markets*
 - [Chava, a temple to shirts in Mexico City](200e0dbf-7b4f-43a1-9cef-1156cd66764f.md) · *ft*
 - [Zambia’s election becomes battle over copper windfall](69e53395-303f-4652-aae1-3469a164b946.md) · *markets*
+- [Andreas Angelidakis: ‘It’s something between a Palm Springs bungalow and a pagan cave’](273f00b6-f000-4651-a56a-293a1422cc19.md) · *ft*
 - [Wealth managers cut fees to win AI’s paper millionaires](aa0ca006-5af4-4f94-9789-3e56f9f53e1d.md) · *technology*
+- [The Spectre of Pep — has football reached peak Guardiolismo?](7fa9d282-6049-40f3-b3a2-226b9ec33ed5.md) · *ft*
+- [Style war: inside Wall Street’s battle to revive J Crew](7d443952-1cfb-4254-a615-188c25849789.md) · *ft*
+- [La Tour d’Argent Tokyo: how a French legend took root in Japan](10da5a4e-d6cf-4ff4-a8a9-2bcdd1e7a828.md) · *ft*
 - [How Aston Martin showed bondholders the hard shoulder](e07b9e5e-2970-438b-8997-986f00346f45.md) · *markets*
 - [Trump is taxing the dark matter that pays America’s way](7ff4321e-3f96-4f7b-8f2d-4fefa4773a5d.md) · *technology*
+- [Women buy their own diamonds now, says Swarovski boss](93dcc888-6998-48a5-86f7-3303e0770f12.md) · *ft*
+- [What your out-of-office really means](46caeb96-13a3-4231-ae9a-7230225d09b7.md) · *ft*
 - [Alarm bells are ringing for investors on climate](71907c96-b99b-4d74-8065-3b48a3752183.md) · *markets*
 - [Shock Wisconsin vote triggers doubt over US election polling](fcfacc72-8ed8-4bb4-ab23-16986abf0f5a.md) · *ft*
 - [Anthropic investors bet on $2tn valuation in record IPO](840ac156-af1c-4a82-b260-ae791072fcfa.md) · *markets*
 - [A reality check is needed on Arctic shipping](531b41af-3913-4ad4-baa2-7f0f55188bf8.md) · *markets*
 - [Everybody loves Nvidia — but then, they can’t afford not to](8cd394ef-c829-4905-bced-33250966c70b.md) · *lex*
 - [Trump’s DoJ to target taxpayer theft after retreat on white-collar crime](145f1b61-0a68-45b4-afb8-62fc74381ce4.md) · *ft*
+- [Total cost of privately educating a child in the UK rises to £216,000](091b214d-231b-414a-8f3e-9ef9fc021926.md) · *ft*
 - [Legal AI start-up Legora seeks funds at more than $10bn valuation](8202960d-ec90-4709-96e0-ab9cbddb5258.md) · *technology*
 - [Russian ghost fleet tankers use ‘Mad Max’ nets to fend off Ukraine’s drones](f2f2a881-1d4d-47db-a7d9-c6c50ee29a6a.md) · *technology*
+- [Wall Street’s basketball billionaire mess](c0805c3c-0c3b-4a72-8fd7-999a3c0a992e.md) · *ft*
+- [Transcript: Iran’s growing strategic ambitions](56ca4472-acad-4cec-a416-e87ce6149ee1.md) · *ft*
+- [Transcript: Anthropic’s anticipated $2tn IPO](d0d920d1-0e49-4a01-9c95-0e2fc710b633.md) · *ft*
+- [The battle for control of India’s $280bn Tata Group](525d9d60-f902-4b89-ad34-ba96d03be97e.md) · *ft*
 - [The hyperscalers’ exploding ‘purchase commitments’ reach $1.5tn](1fbe47a6-bbf1-4de1-973b-8ce5baea591d.md) · *alphaville*
 - [FTAV’s further reading](3fc16b44-8463-4235-87e8-057a350397a8.md) · *alphaville*
 - [‘The most difficult dilemma’](d8b52073-c847-48c9-b432-50e989c4b8f0.md) · *unhedged*
+- [UK economy grows 0.4% in second quarter](f35f8c3d-3c9f-4209-b8a7-e4038dfc528f.md) · *ft*
 - [TSMC and Sony team up, China’s AI stocks swing](13136ebc-21d9-43c1-bc8e-789ba7973188.md) · *technology*
 - [Back to school for South Korean ‘ant’ investors](1ad56cc8-747e-4e2c-8e4a-f0144450b4c4.md) · *markets*
 - [Sun, sea and bombs in Odesa](d0464e03-c3fd-4e8b-9ffa-573762e97e16.md) · *markets*
 - [Can Roxen’s ‘electric watercraft’ challenge the Jet Ski?](30498761-99cf-46d9-8f03-a27c9618fe51.md) · *technology*
+- [Sanae Takaichi slams Vladimir Putin’s visit to disputed Pacific islands](1545729c-d9c0-431b-a045-eb71cdd0c261.md) · *ft*
+- [Etna by Paul Yoon — the horrors of war through a dog’s eyes](6c15eb0b-0cc2-4657-b0c1-8d628b3865ee.md) · *ft*
 - [Price of niche rare earth jumps on fears of renewed Chinese export controls](395650e6-7963-428b-9d86-b39c36453f5d.md) · *markets*
+- [Postcard from Northumberland: an off-grid whisky trail](52406f88-da53-4482-b213-2344594cee80.md) · *ft*
 - [The right must fight its own woke wing](fdf1b9fc-3179-409e-9f07-949a78392f4b.md) · *ft*
 - [Canary Wharf Group sells SocGen office in £625mn deal](382b1d01-8bfe-4933-a460-819bbc32eb59.md) · *ft*
 - [The AI Shift: Has AI made it harder for Gen Z to find jobs?](fd3ddfd1-e66d-45eb-a2ab-c9208ca4b3f9.md) · *technology*
+- [Tony film review — a funny, sun-kissed take on the making of Anthony Bourdain](9442a227-5f2f-4fcf-8898-72d5b1789571.md) · *ft*
+- [Frasers buys Harvey Nichols for £40mn as Mike Ashley pushes into luxury](8e6cecd4-f0ce-4463-a238-37ecd73cbc81.md) · *ft*
+- [Fierce Trump ally Leavitt shocks Washington and leaves White House](fc7afa9c-6a99-4cb2-8982-da230d2845dd.md) · *ft*
+- [How Jason Arday’s appointment became a reckoning for Cambridge](b1ae24bd-af8b-4d98-985a-85213213b5f0.md) · *ft*
+- [Starmer allies warn John Healey against blowing ‘strong’ economic inheritance](1f609a52-8b6e-4bc9-a851-c05c099c7029.md) · *ft*
+- [In charts: Private schools widen lead over state rivals on A-level results day](c8b5605f-209c-4513-9111-1ccc00f3a07e.md) · *ft*
+- [Andy Burnham warns water companies against treating customers like ‘blank cheque’](01c3117d-1c8b-4b57-b271-aea0ed607adc.md) · *ft*
 - [Axes of Evil: office space edition](a547d965-eb3b-412a-9896-7d5cc37eb054.md) · *alphaville*
 - [Israeli settlers besiege Palestinian homes](e7aee58f-a068-468d-b584-49807b413016.md) · *ft*
+- [Retail parks are the real threat to the British high street](36ec3c60-43b4-4c94-9a7b-8b5dba798ee8.md) · *ft*
+- [Lady film review — Netflix reality show meets surrealist satire](8a11201e-4eac-45c0-8530-ed29b81e107f.md) · *ft*
 - [Steal This Story, Please! film review — portrait of a reporter still willing to ask awkward questions](2b57b7dd-8592-49cc-96ea-b6453a89c511.md) · *ft*
+- [UK government considers aid for drought-hit farmers](09c1ed51-8e69-4e39-bab3-392e1e9f9f6b.md) · *ft*
+- [US accuses more than 40 countries of helping China avoid Donald Trump’s tariffs](5d5ed2dd-8326-4cad-aac3-5816448ceccf.md) · *ft*
+- [Carly Simon is undaunted on first album in 18 years](646da12e-7e2c-4b7a-899c-d15451be9999.md) · *ft*
+- [Probe into UK train derailment after 20 people injured](3b67ce5d-3f1a-41a8-8d87-7356876ede14.md) · *ft*
 - [Trump enlists US tech groups for cyber privateering push](a468c20b-cf1d-4a36-87b8-4eb15666e6c4.md) · *technology*
+- [Seoul soars past Dubai as world’s busiest international airport](f3f3c945-6a75-4663-b8ec-d5251438c1c5.md) · *ft*
 - [Nearly 14,000 crypto holders face security risk after data breach](a91356ef-67bd-4bd9-947b-b272423f1318.md) · *markets*
 - [Recovery in wind energy is picking up speed](4acd29fb-3e64-4474-a116-1cd50f6e9dae.md) · *lex*
 - [AI has opened up big holes in cyber security](c78f18d3-fd4f-47ee-b34b-e5bdaa2fb9c6.md) · *technology*
@@ -43,6 +78,8 @@
 - [Billionaires are taking over sports teams — and that’s a risk for fans](9eca25f2-85ca-4654-a02e-ccbc638ff9eb.md) · *markets*
 - [EY vaults from bottom to top of Big Four US audit quality league table](2f713878-37c6-4224-9b60-0082bb79290f.md) · *markets*
 - [US sells 30-year bonds at highest borrowing costs since 2001](9c9c948f-dc8b-4385-a9b9-4b98dc1eadd9.md) · *markets*
+- [UK houses caught up in wildfires during hottest day of the year](b293b66c-8719-4956-9e76-9468dfeaa890.md) · *ft*
 - [Hot Stoxx summer](c76aac48-affb-43c6-924f-bcf532117e0f.md) · *markets*
 - [FBI seized phone of Guggenheim executive in probe of Mark Walter’s business empire](c92400d8-15d8-44fb-a069-37c29141c5ae.md) · *markets*
 - [FirstFT: Iran war pushes up mortgage costs for borrowers](a650dbf4-1028-428f-a4cd-e4ee91f3498a.md) · *ft*
+- [FT Crossword: Number 18,452](08affcb8-3e67-4e66-8a42-2851248b0368.md) · *ft*

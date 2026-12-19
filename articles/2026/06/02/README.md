@@ -1,12 +1,16 @@
 # 2026-06-02
 
-77 articles · [June 2026](../README.md)
+99 articles · [June 2026](../README.md)
 
+- [China’s housing market could have further to fall](f5f3046c-4024-4ab9-927c-46b22c7fc43a.md) · *ft*
+- [More Mandelson revelations in latest WhatsApp government release](e18f64da-03c7-40c0-82d7-546f3fb0f2e8.md) · *ft*
 - [Short seller Andrew Left found guilty of securities fraud](1293e4bc-847b-4f83-9934-bea69fb540ee.md) · *markets*
+- [Court ruling against Google could change online ad sales in India](675a9316-aecd-4030-894e-f534cdf17bbb.md) · *ft*
 - [Tencent moves closer to launching AI agent for China’s most-used app](0030504e-6f65-445c-9379-7b75924051c6.md) · *technology*
 - [Activist fund Elliott calls for sale of Australia’s largest gold miner](befbf8d6-b566-4068-ae69-587ff849ccff.md) · *markets*
 - [What Berkshire’s life after Buffett looks like](bb1d4990-1910-4702-b67b-69a0fef616bf.md) · *technology*
 - [Melanie Grant, Victoria Beckham’s skincare guru, has landed in London](459efc45-1515-4855-acd3-c5d0e442aea0.md) · *ft*
+- [Europe’s maverick? Spain defends its robust rejection of Trump policies](e895a471-a344-419d-b8bd-dc521f3f7b1c.md) · *ft*
 - [India Inc gears up for opening of nuclear power to private sector](29f16d70-fac9-4c03-837e-5c2d3d765e35.md) · *ft*
 - [Top AI labs expand research into machine ‘consciousness’](53e14bcc-788c-4959-b260-7aee363594bc.md) · *technology*
 - [US convertible bonds set for record year as issuers harness AI boom](159fde75-7ad7-452f-a385-574655558da0.md) · *markets*
@@ -18,17 +22,24 @@
 - [Emmanuel Macron’s Versailles glitz masks a fading economic legacy](5e5ba8c0-b841-4c37-872a-4097721a8140.md) · *ft*
 - [Sea of tents in heart of Beirut lays bare Lebanon’s crisis](597a5501-c583-4868-b3e5-4137e2d0dbf5.md) · *ft*
 - [US start-up plans to drill for lithium under VW and BMW battery factories](f3d28b04-8013-4fe4-8d86-731f5ad7630f.md) · *markets*
+- [Blair has shone a spotlight on Starmer’s growth delusion](580e94aa-1561-4d11-9a68-62cb9d272729.md) · *ft*
+- [How did Spain’s unemployment rate converge with Finland’s?](eec2ec91-6e1f-4b6e-b59d-d5718a82a5be.md) · *ft*
 - [America’s AI boom is carrying more than investors admit](d62da0d0-41ab-4d04-86d6-548d90629aaf.md) · *markets*
+- [US in talks to expand nuclear capable deployments in Europe](1a32ad0f-c8b3-4b91-a931-5dc053c6c214.md) · *ft*
 - [Greek tanker operator Dynacom readies vessels for possible opening of Hormuz](71bccb03-860d-45b0-9ea5-77d2adb3d0b6.md) · *markets*
+- [What to watch in Tuesday’s US primary elections](4ebd6b00-07f6-40c6-aed1-67d3a3c93bb6.md) · *ft*
 - [Castlelake: the private credit lender taking a run at easyJet](93d4d0b7-d275-4c5d-8274-a70cb7e56830.md) · *markets*
+- [Transcript: What Berkshire’s life after Buffett looks like](615d43f7-ad25-44f5-959d-4c9394e5f991.md) · *ft*
 - [EasyJet’s summer sale reaches Wall Street](696e7363-9c46-4b5e-98a5-26701e032e5c.md) · *markets*
 - [FTAV’s further reading](624e9707-2429-4830-961a-a75d7ae2287f.md) · *alphaville*
 - [This will be an absolutely mammoth year for IPOs. Probably](6173ce09-32bb-404c-98f2-c8ad6f6f0e69.md) · *alphaville*
 - [IPO boom, market doom?](ec8324c1-f55b-4ea0-8372-e32c6fca0386.md) · *unhedged*
 - [British Land picks Canadian pension fund executive as next boss](d6d9b6f0-f444-44a4-bb3e-497f0ad02b3f.md) · *ft*
+- [What does a very strong El Niño mean for the climate?](c4116af1-50a0-4155-8ca7-cdedda27475d.md) · *ft*
 - [Russia launches deadly strikes on Ukraine](c4b230e7-a24e-4625-9218-d8d1ce487f34.md) · *ft*
 - [Scottish EV start-up plans new UK plant in 2027](498b90d3-cad1-4221-9b14-a281f6957754.md) · *ft*
 - [Gold replaces US Treasuries as world’s top reserve asset, ECB says](87ef8f25-eb81-4eed-919c-fe5b49a1ac2c.md) · *markets*
+- [EU to relax budget rules to allow energy spending](3790314f-7f21-4eb3-8845-c47f1ae92de0.md) · *ft*
 - [Mandelson files fire up row over taxes ‘to pay benefits’](5f616e06-5fea-4df0-b9c4-b2be8944166e.md) · *ft*
 - [Minister condemns riots after UK rightwing leaders call for ‘rage’ over student killing](1f9cf0bb-8e11-4808-a66b-08326d09d324.md) · *ft*
 - [Canada’s Maple revolutionaries in pensions feel the strain](18db06c3-c6b4-4033-ae20-e5a5daedcd05.md) · *markets*
@@ -36,20 +47,26 @@
 - [Eurozone inflation rises to 3.2% in May as ECB prepares to raise rates](9b7b03f2-c71e-4424-855d-f147a0a5d8e5.md) · *ft*
 - [Sports drinks that actually taste good](9c4ba301-a1b8-4faa-a94d-d449885aa36b.md) · *ft*
 - [China’s hunt for US tungsten escalates global critical minerals race](9a57ca27-d2eb-4a9c-a0e1-6a857a3bfcd9.md) · *markets*
+- [US boosts nuclear fuel supply chain as Russia import ban looms](25c0be5e-1fdd-400c-9bc3-0d51b97a6697.md) · *ft*
 - [US rice farmers spy a lifeline in crisis-hit Cuba](aede5e50-1aa7-4a60-924f-5faf10dbfe5c.md) · *markets*
 - [Higher core inflation in Eurozone sets up ECB tightening in June](7843b0f5-594f-483a-94e7-06fec32baa61.md) · *ft*
 - [Google’s $80bn equity raise adds to that giant AI sucking sound](2fe1fff9-f619-4a25-9b30-05bdc3bdea70.md) · *lex*
 - [Hot property: five homes for sale in Lake Maggiore, Italy](092a8bfb-8ffd-4676-8f2a-4b400246ec5b.md) · *ft*
 - [Oil industry faces ‘gruesome’ demand shock from Iran crisis](8c77c6c4-7822-418f-b44c-b8b41c093c56.md) · *markets*
+- [Castlelake to hunt partner on easyJet bid to navigate EU ownership rules](477976eb-ba78-4eb9-bb2f-7f0ece80448f.md) · *ft*
 - [The Proxies 2026: A celebration of substantial corporate perks](a5866f09-e091-400b-aa89-e2c0c1415a99.md) · *alphaville*
+- [Ex-SNP chief used false invoices to cover up his £400,000 embezzlement](0d47d8ee-7505-4347-9350-8283727bc90a.md) · *ft*
 - [Martin Wolf honoured by European institutions for defending ‘open and united’ Europe](ce07b10c-cdb4-45b6-b495-83042b631eaa.md) · *martin-wolf*
 - [Why young America is trending socialist](d6b1adcc-a614-4af8-8aa4-56d5c39a42a0.md) · *ft*
 - [Let’s stop mismeasuring inflation](06726549-4c30-45a8-872d-67c34a958e01.md) · *martin-wolf*
 - [Events group Hyve sold to private equity firm Hellman & Friedman for $1.8bn](c6c9d713-b05d-4d86-a16a-ed1fd002adba.md) · *technology*
+- [UK pushes ahead with zero-hours crackdown despite business warnings](5c0d2cbb-5381-4ff9-b04c-940045ad6d3d.md) · *ft*
 - [Anthropic to expand Mythos access to more than 15 countries](19ea9ed4-3dd0-43aa-9877-729d44e620e8.md) · *technology*
 - [Adnoc plans new UAE pipeline to bypass Strait of Hormuz](d604f90a-3570-446b-bf05-ec2a713a9856.md) · *markets*
 - [Donald Trump appoints real estate heir Bill Pulte as head of US national intelligence](e9c93603-3793-436f-a4f1-34ecd2b3fb9b.md) · *ft*
 - [Ed Miliband calls for UK to cut greenhouse gas emissions by 87% by 2040](1724bcd1-c7af-457e-a830-36248f629801.md) · *ft*
+- [Jolts data shows US labour market is in stagnation not freefall](daac6435-6cb4-4f91-b9ef-c4eea7433a6e.md) · *ft*
+- [Greek shipping tycoon Evangelos Marinakis ready to pay Strait of Hormuz transit fees](c8f57429-d099-44f9-bdf5-d6c0f968a927.md) · *ft*
 - [Wise money laundering probe hits at fintech’s fundamental flaw](e48ff55f-fc0b-45c4-975a-6bd5ed594a3d.md) · *markets*
 - [Gunvor offices raided by Swiss prosecutor as part of bribery probe](197c00cb-ac74-410d-9370-a5d23b066954.md) · *markets*
 - [Alan Cumming opens his Pitlochry Festival Theatre season with charming musical Once](b1c1a34c-ff47-47db-9b26-ca9c761b7359.md) · *ft*
@@ -62,6 +79,7 @@
 - [Cuba’s unavoidable reckoning](75225cf2-8822-41ee-a7cc-9bf8a05a340d.md) · *ft-view*
 - [South West Water fined record £1.9mn after parasite outbreak](ebfc75d8-3012-48f6-8466-de96895352bb.md) · *ft*
 - [BP held talks about selling £2bn of UK North Sea assets to Ithaca](4ecf7da6-c643-47c7-abc7-d4283c8e333c.md) · *markets*
+- [Mexico rebukes US ambassador in growing narco spat](e2b1ecff-4f80-4c37-a7d8-e7cb7e266445.md) · *ft*
 - [Goldman chief David Solomon sees ‘more greed than there is fear’ on Wall Street](09d94a90-a228-4c86-b01c-f9cb99d4e3a8.md) · *markets*
 - [Microsoft targets Anthropic with new model releases](e8b86648-61b3-4b48-8bd4-a50f03de92d8.md) · *technology*
 - [Seven states sue US for paying $1bn to make TotalEnergies exit wind power](d4f25b34-ce45-4321-a4ee-cb5879f7a57a.md) · *markets*
@@ -75,7 +93,11 @@
 - [Palantir should not have ‘significant role’ in UK public data systems, MPs say](dd351a10-5269-40d8-a8e1-9df34d13868e.md) · *technology*
 - [Fewer than one in 10 Britons to secure ‘comfortable’ retirement, report says](77d3c191-69d2-4492-a3ea-2cc795d6edb9.md) · *ft*
 - [Correction: Nvidia’s market capitalisation](1ef6dc8d-680a-46c0-9d6b-95abc87e9865.md) · *ft*
+- [Correction: Simon Dodd](d11c48ab-f32a-4869-a66d-5431121a79b4.md) · *ft*
+- [Letter: Invoking Fowler’s defence of the split infinitive](910aaccf-63b5-4061-99c9-efdae60de3f7.md) · *ft*
 - [Letter: The weakness of Australia’s preferential voting system](ebeba11c-2fa7-40b7-932f-52c571900c07.md) · *ft*
 - [Letter: In AI, it’s not all about who can automate the fastest](60e7308b-053d-4d7d-a02c-8e9f75ba66bc.md) · *ft*
 - [Letter: Why churches now face quiz nights and cake sales](2618ef64-73f2-4219-9562-64ac7fa86580.md) · *ft*
+- [Letter: Fall in value of retirement flats tells its own story](59143e40-af88-4390-806c-2f698b7a2a6b.md) · *ft*
+- [Letter: Try this thought experiment on ChatGPT](8f2946d3-7ec3-4272-ab78-10f6375336b6.md) · *ft*
 - [Letter: McKinsey bets on consulting’s future](72155c1d-1129-4e38-962a-4d304a3e677e.md) · *ft*

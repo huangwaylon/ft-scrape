@@ -1,10 +1,12 @@
 # 2026-04-06
 
-130 articles · [April 2026](../README.md)
+157 articles · [April 2026](../README.md)
 
 - [Letter: Housing: call to arms from English city council leaders](58fc82d8-7d66-4a2a-ab42-2374810262d2.md) · *ft*
+- [Letter: How culture conditions the public’s resistance to AI](ec4b170d-6699-4e69-af5b-dcf2fd3f499d.md) · *ft*
 - [Letter: Bollywood and the politicisation of Indian film](c7d3732a-14a0-4bf8-9c5c-7853862855e7.md) · *ft*
 - [Letter: Iran stories can remind us of our common humanity](0e45499f-a5c3-44fb-a0d7-e73964b87b28.md) · *ft*
+- [Letter: Even Oxford is allowed to keep its Port Meadow](555e62d4-dc7d-4f93-b296-1e51aaedad2d.md) · *ft*
 - [Letter: Gig economy road test for Indonesia’s motorcycle taxis](3f75f6f4-8367-4714-b60d-f39543b92508.md) · *ft*
 - [Letter: Threat to desalination plants has ripples across the region](b9bc7038-0c99-4d7d-9fe5-42640e6343be.md) · *ft*
 - [Neurocrine bets nearly $3bn on deal for insatiable hunger treatment](6642c09c-12df-4724-8ed4-a28c32b9b2b7.md) · *ft*
@@ -16,8 +18,12 @@
 - [Let technology explore what the voters really want](4df5c927-00d1-43dc-9731-b1fac4980dca.md) · *technology*
 - [In defence of the rich — and other new economic books](a4acff6c-2f3c-4b23-83a0-ac0688112306.md) · *ft*
 - [Deutsche Bank chief earns bumper share returns as rebound bet pays off](680c720b-6b00-4231-bf1a-f20cc54733eb.md) · *ft*
+- [Here comes the (vintage) bride](e678bdcb-e3c8-423a-83c0-9bcdfc3d66b7.md) · *ft*
+- [China and Europe launch rare joint space mission](a2fd6a17-4e0a-4db8-b0f4-9a1289f220b3.md) · *ft*
+- [Meet Coolnvintage – the Land Rover evangelists](cdb94082-5cfe-436e-8381-e938640e31a2.md) · *ft*
 - [AI has arrived in auditing. Are regulators ready?](14062aaa-251d-414f-8978-8d7d8f5311e3.md) · *technology*
 - [Bosses can help ease Britain’s sickness crisis, says former John Lewis chair](83529c20-eff5-478c-81e9-92d29b91793f.md) · *ft*
+- [Power-starved Cuba deepens reliance on Chinese solar tech](8ea8cbf5-4980-49cf-a757-32e68390e27f.md) · *ft*
 - [Private equity buyouts slump as AI fears and war dent dealmaking](52ba3545-72ae-4bb6-86dd-1f892adccecf.md) · *markets*
 - [‘We’re at a tipping point’: the defence boom set to reinvigorate Plymouth](e121e294-25bc-4ab1-98ff-b6f8de85bdc6.md) · *ft*
 - [Ukraine’s drones dent Russia’s war-fuelled oil windfall](d49e288f-b74e-44a8-a2f3-ec87f7cb5c27.md) · *markets*
@@ -29,25 +35,34 @@
 - [Trump family-linked investment group backs spa company offering medical screening](d075f22c-1794-42e3-83d6-020ff2b4ef4f.md) · *ft*
 - [Why this oil shock is different](2b6afabf-6193-4339-b084-a0fb927a8f1d.md) · *markets*
 - [Darren Jones steps back from Downing St role as Antonia Romeo’s influence grows](5285ced7-401a-4e04-beab-e725bdf1928b.md) · *ft*
+- [Bank of England divided on how to tackle energy-induced inflation](93040200-0a51-40d0-b7b7-355fd592331d.md) · *ft*
 - [Transcript: Counting the costs of Trump’s immigration crackdown](6d29418d-dfb1-4adb-9063-1ad1f4cf63db.md) · *ft*
 - [Have markets already tightened the screw enough?](d81ef16e-2d05-4536-9580-4bb1af91b705.md) · *ft*
 - [FTAV’s further reading](a3f1bbc5-4f60-492b-8052-55c8b950bd44.md) · *alphaville*
 - [US employment: more sludge](65d2617f-ebee-488f-9407-aacab8f38e5e.md) · *unhedged*
 - [Fast fashion’s offcuts are fighting back](1e4daee7-e253-4c1b-8af4-c8777777a9d8.md) · *lex*
+- [Take the 90-minute drive from Los Angeles to Ojai, but don’t try to change it](ba060653-13b1-4b8f-a015-66189e14c134.md) · *ft*
 - [Should phones be allowed in restaurants?](d6a4cd58-3708-48b3-adb4-5cb5b0a88c27.md) · *technology*
 - [Jamie Dimon warns private credit losses will be larger than feared](58df968f-de4d-4a00-87b6-0b790057f9d3.md) · *markets*
+- [Trump is hastening Britain’s return to the EU](b02b631a-2064-4373-9d55-53c8558a14c9.md) · *ft*
+- [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](1ac57fc1-8202-42fc-8f0e-5ffd711d44c1.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](1e98ffd7-d904-454e-aeb5-429a9af9cdc6.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](35e373ec-72fc-4199-9dd2-559e9b1b1740.md) · *ft*
+- [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](403fe8a0-5219-441a-bf21-5a0322282555.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](41bbd617-9c8c-4713-8960-1d8cc665299b.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](43f8ea8a-d8a9-444c-82c5-8a0358c948ed.md) · *markets*
+- [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](4b094a90-1cbb-4823-8736-8a72cded9138.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](4f77b6e0-7253-4547-a852-5eb090e23f79.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](516aae29-d197-42da-af92-1cb23dcc6662.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](56801be2-492f-4471-88b4-bb79b600530d.md) · *ft*
+- [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](58f6a1f7-6e97-453b-ade3-d9e65682aeac.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](641ca2db-3219-4a91-ab19-176d4d9ddcc7.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](67bcc35e-c8eb-4b51-ba41-0be6ce785cbc.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](67cdab12-88df-4c63-8a30-765bd8fb16e6.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](6f803159-6625-4b90-bda4-4fee821f93da.md) · *ft*
+- [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](743175d5-c6f4-4876-971b-7f21472a674a.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](74d8af7d-d5b8-4fed-9ce0-9b4aaab45183.md) · *ft*
+- [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](7a30ed2c-8b8a-4d2a-99f2-1f7d55cb960a.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](7c8097f8-5ad9-4763-a796-d6beba32fa3a.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](7ee84790-b034-44d5-9734-a345e656ed95.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](8f36d30d-a7a3-4aa3-a7fd-7a56ddde12a3.md) · *ft*
@@ -59,13 +74,17 @@
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](bd54eced-274e-48ed-9f95-19919941374b.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](c1be060d-57cc-4f65-9671-965e54bea59a.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](c601d39b-c57f-419f-a6e1-2aae10f4ac6c.md) · *ft*
+- [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](d532ebac-4cd2-4da1-9c9b-8224bfe74106.md) · *ft*
+- [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](d7726a9f-91a5-49db-91c6-d4163117602d.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](f028c896-f01e-4a6f-8b70-9ebd92ef386d.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](fd3250a9-7863-44bc-909c-9c731bf4b8b2.md) · *ft*
 - [Middle East war day 38 as it happened: Iran calls Trump’s threats against infrastructure ‘delusional’; oil prices jump](fd554b1b-6efd-4eae-a9de-7b0cb3768265.md) · *ft*
 - [Chess: Sindarov, 20, heads for glory as Uzbek star stuns Candidates with 6/7](d9852ebe-0b5a-4d69-9e8f-55889348d70c.md) · *ft*
 - [Britain needs a plan to invest in defence](469a267e-7ea9-41b8-a180-0b99969ce0e9.md) · *ft-view*
 - [Jan Morris by Sara Wheeler — ‘a woman different to any other’](6ada17f2-a420-46aa-aebb-ebf0748f8b74.md) · *ft*
+- [Sales of used EVs surge in US as petrol prices pass $4 a gallon](5436f549-52da-4d6d-85ba-955203f5c2f2.md) · *ft*
 - [Saudi Arabia charges record premium for its oil](04f5d454-28cd-4b26-b3b3-16ca94b9fb82.md) · *markets*
+- [When will Americans take the blame?](d7e9cd8f-97d4-47b0-9c34-7209b6f5ac77.md) · *ft*
 - [How the EU made Viktor Orbán](e04b3228-5199-4df7-b5ef-d3540f12ad2a.md) · *ft*
 - [The UK is turning the energy crisis into a political mess](29614329-0009-44a8-958d-9076492cfde7.md) · *ft*
 - [UK to host meeting on safe passage through Strait of Hormuz after war](8a86004e-c1c2-4c58-aa38-4e77b7650960.md) · *ft*
@@ -78,6 +97,7 @@
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](08d505b6-a5b4-4b47-9242-8777d93df30d.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](163a5e0b-9755-42ab-8f30-f16b5164cc3e.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](1fca3ec0-be3b-453c-8996-298e3b90ecfc.md) · *ft*
+- [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](235e73ff-bbf4-4bcf-a937-4628a2c34c39.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](3006079d-4534-4c4c-9a1e-ab7ab6bf8151.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](3f01d00d-624d-4693-a82b-8286ff8ed402.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](3fa3144a-3749-4381-bbc4-f8a9aaff21c5.md) · *ft*
@@ -92,22 +112,28 @@
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](6b82ae2f-d700-4527-910c-1880bc40bd90.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](6d80d564-2a3b-423f-a87c-2b44d1a7bef6.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](70ecc76a-2cc9-40d1-a8f0-04952a71bb56.md) · *ft*
+- [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](73c7c99b-afdb-4848-9adb-9a2e67276870.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](78286c9e-1079-403c-b2e2-e86d344f7e69.md) · *ft*
+- [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](7aa96b31-d3e0-4b7e-be68-152958a72170.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](7cef4f10-0a38-417c-9203-a4681c3e562f.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](7e8f723d-2fb8-4877-b1b8-e055488ecaa5.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](8301a83c-b8d3-46e8-b6db-7f8449048074.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](833e4492-9adb-4e9c-a46e-5868c589bed1.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](852efe56-37dd-43b7-9657-166229366d1a.md) · *ft*
+- [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](866e0a28-7c19-4b7f-8293-9305c4e503cb.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](873cd52e-e485-4361-97eb-09f3e5146b98.md) · *ft*
+- [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](88b80254-ccdc-4137-950a-7f170bb19908.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](89d85ea3-d2a3-4947-946d-86e88c693c49.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](8d496d94-de5a-43b3-8da0-c5389ef3b222.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](8db9ebf2-5c1d-4a2d-b358-4723619c10f8.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](8dc6f0f5-b24d-4ebe-bffa-0f6c531af04f.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](8f99ddb6-ceee-4cdb-b4ad-5172326cce00.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](960ea0b3-d26e-49f3-9b9b-da656ca6c8f4.md) · *ft*
+- [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](9db7297a-8031-493d-86fa-9565e98bb64d.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](a5199da8-f988-49c8-830b-13454cc50d5a.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](a67f8868-a9d0-4df6-9aa3-0c7202854f1a.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](a872ccdf-df5e-464d-9821-fb4e78555cf4.md) · *ft*
+- [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](ae7129d5-ae82-45f1-8a26-0d826ca7d676.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](b6653d47-1fa7-4fb1-b30a-b92039f6e911.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](c6df5ba4-58c3-4a51-9c7f-609b23149e7b.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](c83911e2-8bfd-47b6-8861-0a0bd939b760.md) · *ft*
@@ -127,6 +153,7 @@
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](edd8c50e-4b07-49d9-9358-d5de80bdd52f.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](ef974ce7-61ae-4fb1-9655-2a38758f57b6.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](f0c9e8be-6e51-4297-9231-205fafc7c976.md) · *ft*
+- [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](f245d65e-0258-489f-8a61-77eb01b43630.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](f7007d3d-7287-4f3f-a417-be4e0866fbc6.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](fb512666-cd1a-48d1-8611-a8720ea3dd37.md) · *ft*
 - [Middle East war day 39 as it happened: US and Iran announce two-week ceasefire that will open Strait of Hormuz](fba6ed9d-0823-4dbe-940f-8bf6d2a19763.md) · *ft*

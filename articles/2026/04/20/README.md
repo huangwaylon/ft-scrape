@@ -1,6 +1,6 @@
 # 2026-04-20
 
-142 articles · [April 2026](../README.md)
+160 articles · [April 2026](../README.md)
 
 - [Correction: Waymo’s marker share](889c002e-78b2-4a25-b0bd-2f4b0d5793af.md) · *ft*
 - [Letter: When vinyl becomes the best subscription model](572d947c-f68f-42cf-9fcb-8274206bdf34.md) · *ft*
@@ -8,13 +8,17 @@
 - [Letter: Chatbots, power and a modern-day Castle](f9bc00e0-8cd2-4529-9a69-1bcb5930e87d.md) · *ft*
 - [Letter: A harsher view of economic ‘resilience’](8cc3ee3d-1217-4251-9afa-bcfe4b8576ab.md) · *martin-wolf*
 - [Letter: Companies need experts, not watch-borrowers](b0721432-3fe3-4e5e-a334-970e69596b48.md) · *ft*
+- [Letter: MacArthur and Jobs were not small beer in Tokyo](7bfa85cb-0aa0-4b93-b763-54cc7f2aaeac.md) · *ft*
 - [Letter: Pilgrims discover love at first bite in Lough Derg](7ccd3798-e223-4d63-a3bb-7d83c7d9a3c1.md) · *ft*
+- [Letter: Do not overlook the external forces driving Sudan’s conflict](57eb05f6-d631-4abb-b31f-d6f0e8d6e7bb.md) · *ft*
 - [China does have one powerful lever to boost consumption](d078c7e6-9489-40f1-9ce1-1bf1bb495edf.md) · *ft*
+- [ECB frontrunner Hernández de Cos is most qualified candidate for top job, economists say](29fc4cd8-1c93-4d76-b2a3-1fb7c0d9f4aa.md) · *ft*
 - [Brussels’ plan to ease the energy crisis](58648f36-54a5-437f-945a-12ecac5a2814.md) · *ft*
 - [What will drag the financial system into another crisis?](5a648eba-6677-47c8-89a6-71e2fb4d6fce.md) · *markets*
 - [Who is liable when artificial intelligence makes mistakes?](51b55431-30e8-4eb3-9730-f5e89c24ad56.md) · *technology*
 - [Banks are seeking to use AI as a tool for both protection and competition](9df8a402-abf2-4882-bc14-dd162e5c73f2.md) · *technology*
 - [Geopolitical shocks highlight the need for diversity in cloud providers](9a4131e4-e9d6-4dfb-a400-28bb8037fab6.md) · *technology*
+- [Why dads are learning to braid hair in the pub](958a26a8-225f-413a-953c-cd0f0af457f6.md) · *ft*
 - [Risk management must evolve to remain fit for purpose](72fd7de4-85ce-454b-a17c-4c93790b3da9.md) · *technology*
 - [Transatlantic divide widens over investment approaches to ESG](1dd5ff12-2ce0-4103-8457-ad777d0977e4.md) · *markets*
 - [New technology is increasing the speed and depth of cyber attacks](954a44c6-cc11-49dd-b95a-dba61438b532.md) · *technology*
@@ -39,6 +43,7 @@
 - [LACMA’s new David Geffen Galleries — insanely expensive but utterly astonishing](3ac8128e-56e9-4ca4-9fb8-12cb2b985eb6.md) · *ft*
 - [Transcript: Opus Dei, Ep. 4 — The closest tabernacle to the White House](571a3562-05db-452b-9f1f-632ba77ca49f.md) · *ft*
 - [Private credit gets the once-over](e57dd6d6-30b1-4e1f-a537-1eb9c4968065.md) · *alphaville*
+- [Why Moscow-friendly Radev is unlikely to become Bulgaria’s Orbán](76df4cdf-d001-43f1-9173-1fc09cd11722.md) · *ft*
 - [Wealth advisers made billions from private capital fees](f09f479b-430c-4eb6-b236-1ed08c9c07c3.md) · *markets*
 - [US stablecoins pose danger to emerging markets, say central bankers](7623a445-e9ac-4166-b2be-e250834a1466.md) · *markets*
 - [FTAV’s further reading](44221e8b-0f8f-4d95-8742-1993d50b111f.md) · *alphaville*
@@ -75,20 +80,25 @@
 - [Middle East war day 52 at it happened: ‘Highly unlikely’ Iran ceasefire will be extended if no deal reached, Trump says](b02f0fe1-2a57-405e-a7e8-49842cdda482.md) · *ft*
 - [Middle East war day 52 at it happened: ‘Highly unlikely’ Iran ceasefire will be extended if no deal reached, Trump says](b791d16f-2421-4439-988a-c8f4cea2f693.md) · *ft*
 - [Middle East war day 52 at it happened: ‘Highly unlikely’ Iran ceasefire will be extended if no deal reached, Trump says](bc4451d4-227a-4271-b986-90a549ce5f7b.md) · *ft*
+- [Middle East war day 52 at it happened: ‘Highly unlikely’ Iran ceasefire will be extended if no deal reached, Trump says](cf37e462-b78b-4ac6-8aa9-201c11e32145.md) · *ft*
 - [Middle East war day 52 at it happened: ‘Highly unlikely’ Iran ceasefire will be extended if no deal reached, Trump says](e40eeed9-881a-4e80-a1a4-5d17e181256e.md) · *ft*
 - [Middle East war day 52 at it happened: ‘Highly unlikely’ Iran ceasefire will be extended if no deal reached, Trump says](e53fa110-b931-4b83-8c03-55353917d9c2.md) · *ft*
 - [Middle East war day 52 at it happened: ‘Highly unlikely’ Iran ceasefire will be extended if no deal reached, Trump says](f04f7e71-a8c2-4830-bd7d-cff73e88eb96.md) · *ft*
 - [Middle East war day 52 at it happened: ‘Highly unlikely’ Iran ceasefire will be extended if no deal reached, Trump says](f988a882-e467-402e-a39d-e82df74e42c3.md) · *ft*
 - [Japan downgrades tsunami warning after strong earthquake](2840bbee-d440-40c8-b339-3c2ad2296dbf.md) · *ft*
 - [Merz and Commerzbank attack Andrea Orcel’s ‘hostile tactics’ as takeover battle escalates](39959aa7-c5f3-4fad-8466-c0ecda31e24b.md) · *ft*
+- [The Mandelson affair is about the government’s judgment, not process](1ca6de4b-a178-41f8-ba2c-499393457c3f.md) · *ft*
+- [China sends warships to Pacific as Japan tensions grow](61f8e267-ffd9-4650-a6e6-b42386c78ab1.md) · *ft*
 - [Keir Starmer was told to vet Peter Mandelson before appointing him](9f8d01dd-4ef8-475e-8b76-9cb0e325fb60.md) · *ft*
 - [Reform UK vows to deport hundreds of thousands of refugees](b9d94e12-dafb-4aee-b3a9-d495e2a76f47.md) · *ft*
 - [Introducing a tweet-based measure of inflation expectations](b23a220f-9b39-4a22-b27e-6fdc5f4b79f3.md) · *ft*
 - [Five techy wedding gifts that go beyond the registry](52917eae-f58b-4969-ab3b-5eb7948b4892.md) · *technology*
+- [Is this Paris’s chicest crash pad?](c5803ac2-9eca-456e-8730-4c93c0443d3d.md) · *ft*
 - [Netflix’s Reed Hastings: an icon of good leadership and bad governance](3123bbcf-12e7-4f19-8596-7cb6201fe312.md) · *lex*
 - [Hoax — what the fake news of the Enlightenment age tells us about misinformation today](a8028e90-a871-4c5e-9f9b-79af076c18ea.md) · *ft*
 - [France and Germany plan ‘symbolic’ EU membership benefits for Ukraine](d44b90f3-cc5c-4681-b5e6-6a3b70936204.md) · *ft*
 - [Giorgia Meloni hit by backlash over migrant ‘repatriation bonus’ for lawyers](87b8a7f0-94c2-4765-9353-5c0e9268c69e.md) · *ft*
+- [The trade resilience that’s doing Trump a favour](d0256a30-abc8-44ab-adab-5834e6e1370c.md) · *ft*
 - [Royal Ballet’s Wayne McGregor tribute Alchemies fails to produce gold](1d3ee65c-d52f-4860-896f-ebeac14def19.md) · *ft*
 - [The Iran crisis has not yet peaked](84566148-26de-4bb7-9d7c-d943c4c904ca.md) · *ft*
 - [Do dogs belong in Paris?](d3df983a-6ff6-4b9b-8e55-1605e577af36.md) · *ft*
@@ -98,19 +108,25 @@
 - [World’s most valuable chess score sheets sold at Sotheby’s for £140,800](ee20c229-cc92-405b-8894-80ffc951b459.md) · *ft*
 - [ENRC sues for more than $168mn over botched SFO investigation](07b388f7-f53c-4393-9afc-3e73201c7c07.md) · *ft*
 - [Washington-backed rare earth group to buy Brazilian miner for $2.8bn](8bd0a7bf-2ff1-4a50-8a1b-7d3feca59e45.md) · *markets*
+- [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](015e660b-73e3-40f8-924c-2825a37ec5ec.md) · *ft*
+- [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](0b7f5bbb-c583-4839-ad02-52209cb65fbc.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](1451073e-d644-4368-9286-3298d5a0a468.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](1e0b7b87-c8b8-420c-9ced-0cb367725038.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](23c07fc0-e33f-45f8-b61d-f5b0c0fb0ca0.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](2e4b2f0d-03f2-4678-a529-c1ed1b8e1ae3.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](3fbac4fe-d3f1-4455-b9a9-fca56702c956.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](4113963f-c4ff-469f-8a9f-184ab74a5899.md) · *ft*
+- [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](4b2502d0-af93-4909-be98-810485f44e7d.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](52af5b0f-9d95-4408-9017-f306d922375f.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](6dd2d705-214a-4c7f-a70a-2d89e286d30d.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](734f7f24-d6a0-4257-8963-1ca325cb2ecc.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](7988a493-2ea0-4ef7-b42a-ca318e778f2f.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](9f8d7dbe-b853-4712-be63-2eed6c03cebe.md) · *ft*
+- [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](a285220a-0a4b-4495-bcbd-96c55178a2e9.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](a5bf3826-5ba0-4016-b14a-aeda13e51c0c.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](b4157d11-b037-4496-b5f0-08848e31082f.md) · *ft*
+- [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](bda1a348-eaa8-40a7-9120-76a71f6f4c0d.md) · *ft*
+- [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](c5c132c9-0904-4c65-8c6f-0d68a1c9ae52.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](d38e72c6-4e05-4472-a692-1cc56335f8a9.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](dd14c2fb-2ae3-41c0-8f94-9011e64adcee.md) · *ft*
 - [Mandelson scandal Day 1 as it happened: Starmer says ‘deliberate decision’ made to withhold vetting information from him](e30664ed-2b4c-41d9-a59a-83caee07a0b8.md) · *ft*
@@ -121,6 +137,7 @@
 - [Heathrow can raise airline fees to pay for third runway bid, regulator says](b4f8ff60-d7ed-4f64-9bc2-70605c936116.md) · *ft*
 - [Shares in data centre hopeful Fermi plunge as top executives quit](cf10c7b5-a3b5-41aa-8d54-96b40628aa78.md) · *technology*
 - [Stolen rare books returned to Whitney heirs decades after theft](92386873-a9a8-4e94-a74f-3e9a5c536347.md) · *ft*
+- [Sex, lies and the trials of being Gen Z — the best new debut novels](e8927be8-3be5-466c-86ea-ebaa9f06d1d8.md) · *ft*
 - [The European right is pivoting away from America](cba21e81-4c89-462c-90df-981e9ba676a1.md) · *ft*
 - [Trump’s social media posts have transformed oil trading in Iran war, says Citadel](23b14d1b-8efa-4346-ab06-30db101e7748.md) · *markets*
 - [America’s coming revolt is in the ‘wired belt’](08ac1335-6fa5-4f62-ab51-0451d9e155d4.md) · *technology*
@@ -143,4 +160,5 @@
 - [FT Crossword: Number 18,351](dcee8959-ccda-4a2b-bc45-b66d4094f6a2.md) · *ft*
 - [Ex-Foreign Office head to accuse Number 10 of pressuring him over Mandelson appointment](0537f106-64f6-42a4-a9e5-d17a6c81cdca.md) · *ft*
 - [Letter: Swiss laying claim to their own drone technology](cef1f2f6-83ce-48dd-bcd1-02a19458328e.md) · *ft*
+- [Letter: Mayfly — a better metaphor for a private credit crisis](8869af44-cb52-41ee-8630-26e0c065736a.md) · *ft*
 - [Letter: Pigs that attack humanoid robots — whatever next?](6c408ba0-00b6-4dcc-8950-182bb743e2ef.md) · *ft*

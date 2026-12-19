@@ -1,18 +1,22 @@
 # 2026-04-07
 
-75 articles · [April 2026](../README.md)
+88 articles · [April 2026](../README.md)
 
 - [Trump swearily threatens Iran infrastructure](b3f8ef97-5d28-40cb-99b7-586570657d39.md) · *ft*
+- [Letter: Tracing the origins of Jobs’ obsession with quality](db319e25-afbe-4057-94fc-0aa9aea5a0fb.md) · *ft*
 - [Letter: If museums are to charge foreigners . . .](34c2fd9c-0480-42a5-9dd9-c76174cba3eb.md) · *ft*
+- [Letter: What explains parents’ vaccine hesitancy](f1fa0dfa-4994-4223-bd60-6ea613d1c4f1.md) · *ft*
 - [Anthropic in chips deals with Google and Broadcom worth hundreds of billions](28757ce7-0d9f-4ffb-bb91-16dc83f2cf6a.md) · *technology*
 - [Letter: Small island states want a say in new world trade architecture](e5ba10e0-defa-4827-a902-43680addb700.md) · *ft*
 - [Samsung forecasts record profit on AI boom](82f8d137-49db-446a-8945-f98bcda42628.md) · *technology*
+- [What is going on at India’s HDFC Bank?](af367739-4aac-4493-af51-b73d54bc4331.md) · *ft*
 - [M&A megadeals belie weaker activity ahead](4446c394-545d-4064-abac-59ce5cbeb9d3.md) · *lex*
 - [China lends Cuba a helping hand](b2479f63-4ddd-47f0-8ce7-ce61d41bbf8e.md) · *ft*
 - [UK considers testing AI models used by banks](3053b547-5e55-4520-9b95-828c417a5d79.md) · *markets*
 - [The Lifetime Isa is squashing the hopes of first-home buyers](1cb7ca40-b21e-4306-a3e6-91405e241412.md) · *ft*
 - [The high street brands tapping luxury suppliers](509ba06f-de7d-4e9a-9616-963440f760d8.md) · *ft*
 - [Where to eat in east London, by restaurateur Dom Hamdy](1e16dbf7-8dab-4a4c-98d2-d45861748108.md) · *ft*
+- [Israeli embrace pitches Somaliland into regional maelstrom](c10c6342-dffa-4ede-84b3-faf4d38880a7.md) · *ft*
 - [Say no to a ‘camera on your face’, says Meta smart glasses rival](30390769-2dc1-4573-8d2e-2e8359b2ee39.md) · *technology*
 - [New UK agency to tackle abuse of labour market rules](019e7595-a1b6-4f53-b5e3-63b864d59d38.md) · *ft*
 - [Europe’s rearmament meets reality: the story of a failed frigate project](124c9dfc-18da-49fa-aab5-6389dce833ae.md) · *ft*
@@ -22,6 +26,7 @@
 - [China offers diplomatic immunity in bid to host oceans treaty](d631be6c-f31d-4d20-8986-9cc5300dd1d1.md) · *ft*
 - [The Bolsonaro dynasty plots its comeback](7d8bf6d3-d0e2-4d43-832c-462a798c9412.md) · *ft*
 - [UK pubs and restaurants face ‘permacrisis’ after energy shock](a246f17b-d99b-4074-9fb6-5ff5266463ae.md) · *ft*
+- [Can the Iran war save Keir Starmer’s premiership?](a0265610-bfc4-4198-9ffd-c21d52fb473a.md) · *ft*
 - [US counts cost of equipment destroyed in Iran war](9632cfaf-2ae1-4768-894f-3b7a0ddf1bea.md) · *ft*
 - [Europe’s fossil fuel dependence poses risks to price stability](6fa21bdb-1387-4fb8-afc9-3d0b53affa58.md) · *ft*
 - [The future of global trade won’t depend on the Strait of Hormuz](2c895663-16d5-4b7a-8c9b-45204c362c84.md) · *ft*
@@ -38,15 +43,21 @@
 - [FTAV’s further reading](84201610-a8a1-4a52-94b6-e96cdddb22ae.md) · *alphaville*
 - [Don’t forget the Mag 7](d033ce6d-9a19-4a9b-98c7-c7b023949c4f.md) · *unhedged*
 - [Bill Ackman’s Pershing Square offers to buy Universal Music in €55bn deal](3322139e-5df5-4a4a-a6d2-ec42ca6a3c4b.md) · *ft*
+- [Vietnam swears in its most powerful leader in decades](b274b67c-9fd1-4d29-8edd-2038e612ef0f.md) · *ft*
 - [Taiwan opposition leader makes ‘peace’ trip to China](a80dd18a-4c5d-42ca-8159-0f7691d445a9.md) · *ft*
 - [Better public transport alone will not solve UK’s growth dilemma](b6d2e93b-27f5-4c35-871d-953b17e2c22a.md) · *ft*
+- [Doctors’ demands could cost NHS up to £30bn a year, says Wes Streeting](a04088cb-4933-4d95-b7e5-8d1c88400c03.md) · *ft*
 - [Ramdane Touhami is making the world’s most beautiful stationery](16f3911b-8082-4280-b42b-715f236e4436.md) · *ft*
 - [Say cheers to the no-frills cocktail](3c2113a0-6108-4720-aef1-0e74281ec798.md) · *ft*
+- [Citi sets aggressive targets for bankers in wealth management unit](eb00f768-9026-4de1-a6ee-3b76d7ce97e6.md) · *ft*
 - [Italian government poised to replace Leonardo’s CEO who oversaw order surge](fd9e6cc3-bf02-433f-bece-2c7a6d084ecf.md) · *ft*
 - [How the Iran war will reshape our energy future](e77ad834-c9ae-4479-9747-7016283d9e72.md) · *markets*
 - [The Iran war shock is about half the size of Covid-19](b5f95d26-338e-4779-a0a4-28aa99796f45.md) · *markets*
 - [Lessons for the AI revolutionaries from Francis Bacon](0a8fbd81-6129-467e-9941-a1fc73cf10c6.md) · *technology*
+- [Chasing Freedom — Simukai Chigudu on the trail of Rhodes and Mugabe](b5f16b32-ca4b-43db-b6d0-d11efbdbde9d.md) · *ft*
 - [Blackstone and Tinicum agree £1.4bn deal for UK aerospace supplier Senior](3f17a7cc-5f1b-46c6-8575-bd3179fdf71f.md) · *ft*
+- [Kanye West banned from entering UK after antisemitism dispute](892ae79d-bb63-44ab-bc52-6cf00bfe9009.md) · *ft*
+- [Trump presents Iran with new ultimatum](d73e9418-6ce8-4495-98d6-1c8d85fc6394.md) · *ft*
 - [How will the Iran war impact China? You asked, we answered](d0a02760-aeaa-47d1-a1fb-a96d2cadfacf.md) · *ft*
 - [Abu Dhabi’s Mubadala Capital raises almost $1bn for latest Brazil fund](d1ed7133-718a-4418-aff2-4b93ebb9daad.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](9263ad17-52dd-45ba-8f64-86d29916bee5.md) · *alphaville*
@@ -66,11 +77,13 @@
 - [Russian military hackers reroute British internet users’ traffic](d7e3294c-0a0e-4598-8687-93f5490d0cc5.md) · *technology*
 - [Aldermore Bank put up for sale after owner attacks UK car finance redress scheme](b8b5d312-ab9a-4ee0-b9ad-37c25b4cd959.md) · *ft*
 - [Sudan’s grassroots groups — a model in the midst of war](e9fcf5ce-dbb1-4fa7-b7e1-827fb1845f6d.md) · *ft-view*
+- [UK businesses to increase use of dynamic prices, BoE survey finds](9ac2227e-1b88-4310-98cd-477b444e668b.md) · *ft*
 - [Bill Ackman strikes a chord with Universal bid](8a78a437-0741-4b81-b386-90bcb33c9553.md) · *lex*
 - [Anthropic rolls out cyber AI model days after source code leak](59249643-a221-4494-bcb5-62e5f4fedc8e.md) · *technology*
 - [Unions prepare for UK public sector pay push as inflation bites](65ce2486-9c07-4ccd-bc9b-d3f5c2993baa.md) · *ft*
 - [One in eight British residents has left UAE since Iran war, data shows](3fcc3dbf-3b9f-4639-8034-ded8fbee5ea0.md) · *ft*
 - [Guns and butter and credit](8f321444-2927-40df-89cd-12d437077cf9.md) · *markets*
+- [FirstFT: Trump and Iran announce 2-week ceasefire](13578e0f-7218-4a80-b824-ac4ad318f860.md) · *martin-wolf*
 - [Trump allies play down Iran ‘genocide’ threats as critics warn of war crimes](9467201c-c0a5-438b-a288-8595f0e439f3.md) · *ft*
 - [Transcript: Guns and butter and credit](86db4810-c441-404e-b116-a7674b81cd4e.md) · *ft*
 - [FT Crossword: Number 18,340](9f523881-abf6-44dc-8650-a3ac6ddf8e2b.md) · *ft*

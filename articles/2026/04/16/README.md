@@ -1,10 +1,11 @@
 # 2026-04-16
 
-143 articles · [April 2026](../README.md)
+150 articles · [April 2026](../README.md)
 
 - [Letter: AI means more, not less, in-person verification](6cdce675-9320-489c-8288-00333cc82628.md) · *ft*
 - [Letter: Audit: aligning legal reality with regulatory rhetoric](a0a39d45-8495-494e-b7c7-d218fb8262c2.md) · *ft*
 - [Letter: A Spurs Trump card](1be46375-5451-426b-be87-50236d527e6c.md) · *ft*
+- [Letter: Can the EU be stirred from its bumbling slumbers?](da34e06c-11d7-46d9-b217-43592599722e.md) · *ft*
 - [Letter: Traders’ callousness seems detached from reality in time of war](4bf318ad-6387-4860-9f7b-7d98de55ec4d.md) · *ft*
 - [Trump claims AI meme of him as Jesus was really depicting him as a doctor](74c18d36-2942-4631-8441-6c7f8c82df48.md) · *ft*
 - [Thomson Reuters faces growing pressure over US immigration work](fe3d1ad7-ffd3-40f3-a35a-4d00a351687d.md) · *technology*
@@ -14,9 +15,11 @@
 - [How the world is preparing for oil shortages](69188574-fd2b-4a59-8348-09b7f530d57d.md) · *markets*
 - [The Danish house that was built on a bookcase](365b4679-f1a0-42a8-8ca4-a8c7564fe71b.md) · *ft*
 - [The tax-focused hedge fund craze taking over Wall Street](fad9d0ca-0b7a-4c22-8cfe-fb26fea9219b.md) · *markets*
+- [Paul Klee: Other Possible Worlds — a new narrative for the prolific modernist](33d45c3c-bc1b-441e-9d22-58e4d003f369.md) · *ft*
 - [How diamonds became a guy’s best friend](dfdcf758-e204-48e9-9647-92599db4826f.md) · *ft*
 - [Behind the scenes at Zürich’s ultimate fine-dining experience](64096e11-456d-4346-a6b5-4ccaeec70368.md) · *ft*
 - [a16z’s Martin Casado: It’s not that hard to build AI models](01eacc3a-b461-4271-8c62-032c71dd90ba.md) · *markets*
+- [Badenoch or bust: Tory campaign rallies behind ‘leader with a backbone’](dd670daf-4bd5-4e31-a027-1121a1defd1b.md) · *ft*
 - [‘$20bn in 20 minutes’: the man turning Donald Trump into a global deal machine](2a7f4575-8c94-4258-9ff4-6b6c74815d07.md) · *ft*
 - [The NHS should keep Palantir for patients’ sake](4ceee73c-b816-490c-a2ca-fc3896f5f51b.md) · *technology*
 - [Pensions drawdown: can the 4 Per Cent Rule survive stagflation?](d6a0aaca-949c-420d-9431-ec9c170e6a05.md) · *markets*
@@ -28,10 +31,12 @@
 - [The 48-year old memo at the centre of a debate over whether Trump can unseat Jay Powell](07476cf0-7dbf-43a1-b29c-1c0c75783518.md) · *ft*
 - [The Wizard of the Kremlin film review — a weird and wayward portrait of Putin’s rise](4bbcc352-0258-4667-9e19-ca8c64783683.md) · *ft*
 - [Nato in ‘turf war’ with EU over defence spending](00ea4f9b-65f1-4080-b526-9783fa8a4f83.md) · *ft*
+- [Sotheby’s achieves $53mn profit after years of losses](cb412ad3-01d7-4f11-9a20-752e093d305b.md) · *ft*
 - [Deterrence costs and we will all have to pay](bfea33f7-a736-4a4c-94b2-5a5eb56b7163.md) · *ft*
 - [UK pushing to take part in EU’s multibillion-euro tech fund](3a322455-343b-4781-9587-5a9d3eef6990.md) · *ft*
 - [DR Congo to stockpile critical minerals with new reserves](d0f19c7c-2f5c-4865-a326-e4765bbcec58.md) · *markets*
 - [Hermès bumps up against luxury’s scarcity paradox](d2834609-51e1-4972-bbb4-95db2e01b6af.md) · *lex*
+- [Nissan held talks with China’s Chery on building cars in Sunderland](20a7ea63-c184-4bc3-af82-e9baa057f028.md) · *ft*
 - [UK lenders begin cutting mortgage rates after month of turmoil](eaf5d1ab-3776-448f-8146-50ddfc02832a.md) · *ft*
 - [UK defence ministry left to foot £200mn bill for Ukraine mission](05ae19ce-165c-415f-ab34-c163f82f454d.md) · *ft*
 - [Spain’s Repsol wins back control of Venezuelan oil operations](622a60db-6e0f-40bb-835c-8542bd83d72a.md) · *markets*
@@ -84,6 +89,7 @@
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](25d286a0-df45-448c-9e90-5dce350624b4.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](28c1efe2-13d2-4eb3-b0a6-db5035eace36.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](34bc9d3a-222f-445f-be60-91d4c0a9d306.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](3ba4086d-df7c-444f-8060-af3c1d661a5a.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](3e3e26ae-15dd-4470-9914-b68344069110.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](47ed2d57-cb04-43f9-8645-2b4bd5eb70a3.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](59c7023b-f14e-4a72-8896-e765f0120346.md) · *ft*
@@ -141,6 +147,7 @@
 - [Boing! Springtime for the markets](c889465f-c070-4d4a-8cb9-3af35fe79668.md) · *markets*
 - [Netflix founder Reed Hastings to step down from board](1c89d041-f46f-4190-b9b0-3565c0cdd079.md) · *technology*
 - [New York City’s super-rich complain about Mamdani’s tax on second homes](02ac0f4c-5c81-4f87-af3a-28b0a35a5046.md) · *ft*
+- [FirstFT: Talks to secure strait as ceasefire takes hold in Lebanon](e00d57ef-b8cc-4f20-b6a6-e9c51381c614.md) · *gillian-tett*
 - [School sociology class: Can the traditional British tabloid survive the digital age?](cab0dc82-0642-446e-8542-7d77d0fe3e38.md) · *ft*
 - [Former EY employee sues firm over dismissal after viral Israel speech](1ae1f06b-909d-4d01-af72-56504c839379.md) · *ft*
 - [FT Crossword: Number 18,348](a7477db6-ab7c-44ed-9a7c-c5b78ed6e4fc.md) · *ft*

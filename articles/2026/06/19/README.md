@@ -1,18 +1,22 @@
 # 2026-06-19
 
-95 articles · [June 2026](../README.md)
+120 articles · [June 2026](../README.md)
 
 - [Trump signs peace agreement with Iran](13e56ba1-897d-4bf6-b7a4-cf133309f170.md) · *ft*
 - [Correction: Widows and financial advisers](1f84d9a9-6451-466c-8d81-624bfcdb9085.md) · *ft*
 - [Letter: Lessons learnt from Revolut’s Irish success](e4fa226a-0601-4c48-9cd0-ad2b02347be3.md) · *ft*
 - [Letter: An emotional rollercoaster this voter wants to avoid](5a1ae93c-2bf8-4a0e-87a7-cd33bbd92c88.md) · *martin-wolf*
+- [Letter: Brexit — 10 years on](19dbf489-a469-45ff-8cd6-ba92a0fe5fde.md) · *martin-wolf*
 - [Letter: China’s push west is visual storytelling at its best](23417228-6aa0-45a1-8c38-15636e6ed226.md) · *ft*
 - [Letter: Mr Spock’s wise counsel](84552945-795e-4b62-a453-adf24ab628ff.md) · *ft*
+- [Letter: BBC licence fee is at root of the broadcaster’s woes](c0ee3163-f58a-466b-a26f-ed337ac92467.md) · *ft*
 - [Letter: Governments face a huge risk if Anthropic gets hacked](3f0e0d0c-8a7f-42ab-b28c-06c74eff2183.md) · *ft*
 - [MSCI flags investability concerns in Indonesia over transparency](177aab18-c0d4-4219-8279-0c5a355f946b.md) · *ft*
 - [India’s late monsoon has economists, investors and farmers worried](7adf060d-f859-4222-94f4-d95b177c33bb.md) · *ft*
 - [US launches trade investigation into Germany’s spending on new medicines](ef3e7973-aa6f-454b-8a77-ae48de18aa34.md) · *ft*
 - [Xi Jinping wants China to boost demand. Why isn’t it working?](7db72916-3f9f-42c6-bd28-b5c7f51ed573.md) · *ft*
+- [A complicated World Cup for Iran’s diaspora](3659e87a-e5ef-41b8-bddb-b67ff6185f99.md) · *ft*
+- [What Andy Burnham now needs to do to become prime minister](5b3fbf20-a242-4623-b5b3-401a330c6149.md) · *ft*
 - [China wanted western tech. Now, the tables have turned. With John Minnich](4ca2cc65-7488-4e82-bcae-bd81a4b87e55.md) · *technology*
 - [Best summer books of 2026: Politics](59fbbcdf-269f-470e-919c-20f5692ea6a9.md) · *ft*
 - [From human urine to worm manure: unusual fertilisers boosted by Gulf conflict](6279fd40-4c86-4730-9f2a-5a5ef078e478.md) · *ft*
@@ -20,9 +24,13 @@
 - [‘We created a monster’: companies rein in AI usage as costs strain budgets](1d37cc08-e0aa-45a4-a45d-4ad282529314.md) · *technology*
 - [‘Hawkish shift’ in US rates upends global currency bets](9d0f7f40-0a65-4188-9752-a69baab12176.md) · *markets*
 - [Whistleblower kidnapped after explosive South Sudan revelations](5056352e-5b45-446e-bdbe-de41bc28246b.md) · *ft*
+- [The Maharaja of Jaipur talks taste](08c3965b-2a63-4274-ad41-89abbc8c7232.md) · *ft*
+- [From NFL champions to World Cup hosts: inside the Kansas City Chiefs’ plan to go global](a31f6526-dab6-44fe-bef3-ff3b7da599cd.md) · *ft*
+- [In search of a summer adventure? Triglav is calling](cf8c4f72-7528-449f-b329-38c07f2dd9a4.md) · *ft*
 - [Insurers seek to define ‘war’ as risk rises of global power clashes](c0d09278-9a02-4e2b-9963-eae60110fa12.md) · *ft*
 - [Tower Research Capital muscles in on fast-growing fixed-income ETFs](ac9b1a01-16fb-43e0-9e6d-1bb5037d180c.md) · *markets*
 - [PwC UK boss Marco Amitrano wins bigger role in international shake-up](cd7f770a-62f3-4094-b271-dc3b1de1b21b.md) · *ft*
+- [Graham Coxon clings to the reliability of rock on Castle Park — album review](e7487094-06d6-4f19-85c9-a8a76b2b36e1.md) · *ft*
 - [AI is turning Nintendo and Sony products into accidental luxury goods](c1d00925-39b9-43ac-88c7-abe13d1d3f84.md) · *lex*
 - [Netflix open to more deals with traditional TV](1a2b866a-ebb1-45e0-82c3-636237bb097c.md) · *technology*
 - [Stockpickers: Castings, Tatton Asset Management, Boohoo Group](77e4ff68-c01e-414e-b72e-651a26a7090f.md) · *ft*
@@ -33,12 +41,15 @@
 - [Iran’s ships head homeward to Gulf for ‘business as usual’ after US deal](143ba926-c6d3-4ce9-96a3-4b355e0c1eab.md) · *markets*
 - [German electricity grid equipment maker SGB-SMIT in early IPO talks](660b1366-acbb-4f9b-910a-6f1062653bff.md) · *markets*
 - [The tech giant mining Wall Street for AI cash](6db5b580-58ac-4c7e-83ca-7c9fb11a347e.md) · *markets*
+- [Transcript: Kevin Warsh’s first remarks](6ddaef03-baec-4b6d-ba5c-1bc4cb2594da.md) · *ft*
 - [Donald Trump made Iran’s stocks great again](ef857abe-d24c-449d-85c8-cf4d8cf9f968.md) · *alphaville*
+- [Rich EU states ‘not an ATM’, Austria warns as budget battle begins](f9ecc935-6edd-4768-934b-47db76f7c77f.md) · *ft*
 - [Andy Burnham’s landslide win should worry Nigel Farage](e3f04bcf-809d-462f-9d77-180d97964b02.md) · *ft*
 - [FTAV’s further reading](8adf5d92-ac10-43cb-864b-87e5d99bbdd9.md) · *alphaville*
 - [A reprieve for gilts](94bc7408-5be8-48a5-a0c0-b07712ce8694.md) · *unhedged*
 - [Transcript: A complicated World Cup for Iran’s diaspora](07ff85dd-4caf-4421-828e-65c5379117a3.md) · *ft*
 - [Starmer under growing pressure to quit after Burnham’s by-election victory](095b3f3d-8c66-46fa-bb2a-1b8186f3f054.md) · *ft*
+- [KPMG’s new chief apologises for treatment of Australian whistleblower](97ccefc6-8338-4ba2-bbd1-2a5d9c1787d4.md) · *ft*
 - [Transcript: China wanted western tech. Now, the tables have turned. With John Minnich](6f535527-2d49-4a7c-9bb5-31bafef6bbfa.md) · *ft*
 - [Soft Japan inflation will not ease BoJ fears of falling behind the curve](46d416f1-73c5-414f-ae76-3927854d0f35.md) · *ft*
 - [UK’s May borrowing surge lays bare fiscal hurdles that Andy Burnham would face](1e92b976-7190-4595-9053-ea2e13c3719a.md) · *ft*
@@ -50,12 +61,16 @@
 - [Reaching a nuclear deal with Iran will be much harder than in 2015](8c4d2158-c681-4c44-92f2-b05476d8eaed.md) · *ft*
 - [Can anyone stop Andy Burnham from becoming Labour leader?](3f595fed-ee0a-4524-8fcc-e1ee2e853eda.md) · *ft*
 - [EU official’s outreach to Russia backfires](e8b5bd9f-c664-4455-be03-b4be6bb153f0.md) · *ft*
+- [Why don’t we take Father’s Day seriously?](d33f08ef-affb-4f2b-91f9-f66aa19d5d30.md) · *ft*
 - [How to host a Bangkok barbecue, with Luke Farrell](3882dc01-b02c-4903-b86e-18225949817a.md) · *ft*
+- [Oh, buoy – styles that stay afloat of the nautical trend](e2474500-6ea1-45dc-8cfb-fcc218a2e629.md) · *ft*
 - [Asda losses widen to nearly £1bn](4c03f1d5-3e4f-44cd-9f0b-1d56c0e1ffc5.md) · *markets*
 - [What makes a joint venture? For Metlen, it’s complicated](822f160f-c059-4a3a-b27c-1eb053d7c2e6.md) · *alphaville*
 - [Mini Crossword Number 114](2e4f30dc-6385-4d6b-8d70-82dbd13c0684.md) · *ft*
 - [The future according to Opec](70b1fd1a-7589-4314-befd-9854e218ef87.md) · *markets*
 - [Best summer books of 2026: from our own stable](e9b1483d-cae2-401e-b07a-de6d053ca882.md) · *ft*
+- [Word Circle Number 114](6abbe5ad-c16f-4f06-a4d5-731acc37f1a9.md) · *ft*
+- [Binary Puzzle Number 114](b306df0c-ca4e-4d93-bfca-8ce582c58944.md) · *ft*
 - [Anti-aircon? How to stay cool sustainably](683daf16-726c-4264-822e-b5b8464318f1.md) · *ft*
 - [SNL UK gave them their big break — but these new comedy stars are still hustling](15712b2c-45c6-4b96-a910-1f9802cb83e4.md) · *ft*
 - [Iran to seek ‘insurance fees’ for passage through Strait of Hormuz](e1068044-5124-47d9-81ba-c4a3efc16384.md) · *ft*
@@ -67,25 +82,34 @@
 - [FT Weekend Quiz: The Dukes of Hazzard, Laurus nobilis and Saint Helena](b47c06d8-acf8-45ee-af93-97b520f11d9d.md) · *ft*
 - [FT Weekend Quiz solutions](7206bfbf-524a-40d7-b258-635c303c5573.md) · *ft*
 - [Medallia’s collapse turns private credit into a private equity problem](f2add1ea-ed58-4925-8904-340ad1117043.md) · *markets*
+- [FT Weekend Magazine Crossword Number 798](8c5390ee-37d1-45f2-b8e7-6e49653bf687.md) · *ft*
+- [Andy Burnham will need to play a new card now](0e045c30-10b9-4243-8bc9-028781497e63.md) · *ft*
 - [Giorgia Meloni accuses Donald Trump of pandering to west’s enemies](f68fc9f4-ba49-472b-ac56-9b2d9236da53.md) · *ft*
 - [FTAV’s Friday chart quiz](3e2820f1-5077-4393-a115-a89329757a6e.md) · *alphaville*
 - [How to lose a war in three easy steps](0ba6b511-649e-4a29-bb99-f824584ec93d.md) · *martin-wolf*
 - [Iran deal brings little relief for inflation-wary central banks](6a06bd52-3c74-43d1-a048-6e8b9790c56d.md) · *markets*
 - [Israel and Hizbollah agree ceasefire](ad95de96-4849-479e-b4e5-c5f15fcad581.md) · *ft*
+- [The Knicks’ victory points to the value of scarcity](e563f3a9-563e-48f6-b947-416bbc0df3e2.md) · *ft*
 - [AbbVie closes in on nearly $11bn deal for biotech Apogee Therapeutics](cb5e94aa-1687-47fe-b55a-82e273e8b1bd.md) · *ft*
 - [Cuba passes ‘urgent’ reforms to liberalise economy under US pressure](f3532214-5707-41fe-bde6-8235b67f9e86.md) · *ft*
 - [Warsh’ed and clean](9c74c863-0010-41ac-8c44-81e4ad5370bd.md) · *ft*
+- [45 Years — Gabriel Byrne and Geraldine James are exquisite in a subtle dissection of married life](0275791b-084f-4bde-88e4-d67f0f1354a3.md) · *ft*
 - [Top civil servant apologises for breaking lobbying rules over Palantir partner](b8ee92f0-4c32-4746-9429-c6d39d768846.md) · *ft*
+- [‘Beware small states’: why Lebanon endangers the unfinished Israel-Iran war](bd4c29d7-8893-4007-8fff-0c4db216d06c.md) · *ft*
 - [The best books of 2026 so far — picked by FT readers](b07183bf-afd2-4659-9d7a-e98c95197403.md) · *ft*
 - [Britain needs a Labour contest, not a coronation](192c8b95-07ec-4d1f-b84d-1ca66d27baef.md) · *ft-view*
 - [School IB TOK class: The trials that quietly changed our lives](59e44eba-9871-496c-9f46-6cba45019e0e.md) · *ft*
+- [Directors’ Deals: Greencore’s non-executive chair spies a bargain](9c61b142-9ac9-40fd-bfbe-7662f497b638.md) · *ft*
 - [Gold coin salesmen orchestrated plot to set up rival, court finds](ee9b45d2-88db-4136-a95c-7230fdaede7b.md) · *markets*
 - [School politics class: Donald Trump drops $1.8bn ‘anti-weaponisation’ fund](20eed7c0-4c46-4516-8dda-cab48475c9fc.md) · *ft*
 - [Germany’s financial watchdog removes three Berenberg bosses](c7c3708d-3727-41e3-b615-6159508fef13.md) · *ft*
+- [Third Heathrow runway would add just 0.05% to UK GDP, government finds](44b48a15-1f7b-44fa-803c-27659b3d2690.md) · *ft*
 - [Unseating Starmer: Burnham’s next move](94552bf1-8a57-4844-9a05-effeb4d22c12.md) · *ft*
 - [How Andy Burnham won Makerfield](5e8fa908-cea8-4c7d-af35-dd163cb41a3e.md) · *ft*
 - [Labour MPs fear they will lose their seats if Starmer remains in Number 10](dec7903b-8a5e-4de7-b8a9-656eed78cd90.md) · *ft*
 - [Transcript: Unseating Starmer — Burnham’s next move](b7e92147-cfee-4ced-9fe9-1bcce78a6578.md) · *ft*
+- [Trump accepts Qatar jet as new Air Force One despite ethics concerns](2bb0efd9-fe82-4943-ab5f-ac80682bee00.md) · *ft*
+- [Nine people in critical condition after fatal UK train collision](5a5c77ba-ae31-43ff-9e97-d8d1b4e768d8.md) · *ft*
 - [FT Crossword: Polymath number 1,392](77ab0ac9-f7c4-4f36-bcae-3cfa675054f4.md) · *ft*
 - [FT Crossword: Number 18,405](b85791b2-688b-41da-9b01-db14237ed8d4.md) · *ft*
 - [UK unveils prototype missiles for Ukraine with no US components](78d880ee-f5cd-4f58-ba8d-da8f2193d95a.md) · *ft*
@@ -93,6 +117,7 @@
 - [Letter: Even a goldfish would know Ballinasloe is not in Britain](350cfcb5-78da-45e4-9d77-701153325205.md) · *ft*
 - [Letter: What links Nehru, Mother Teresa and Emperor Babur?](bf4788ed-36aa-45f4-8d78-1aad9fbc8366.md) · *ft*
 - [Letter: One reader’s ‘Neet’ solution](bdb0317b-b881-4d49-880a-38cb19275644.md) · *ft*
+- [Letter: Palantir’s NHS deal — the constitutional conundrum](cebec066-022d-4fcd-b5ff-a114429c5d38.md) · *ft*
 - [Letter: Crossword serendipity](1349a21e-52c9-4a25-a641-c0f7f82c8b17.md) · *ft*
 - [Letter: English football underdogs](3eab152b-0e96-41ad-affb-22756fcd2205.md) · *ft*
 - [Letter: With Ebola, PPE is again just a procurement detail](6302935b-f058-410f-a6bb-3e27248c5f5e.md) · *ft*

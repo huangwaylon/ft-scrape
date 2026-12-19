@@ -1,6 +1,6 @@
 # 2026-04-15
 
-139 articles · [April 2026](../README.md)
+162 articles · [April 2026](../README.md)
 
 - [Correction: remove moral hazard](b0ca7bca-faed-40e2-ba14-19f0ccf31c23.md) · *ft*
 - [Letter: The bionic 84-year-old having the time of her life](629cb5c4-65b8-4038-8b58-cb386934e3e5.md) · *ft*
@@ -8,12 +8,15 @@
 - [Letter: Student watches a financial crisis unfold in real time](99cc7087-6bde-45ce-afd4-a79b7c0fcca4.md) · *ft*
 - [Letter: Oxymoronic ID card plan](1f8dc7b2-4b2a-49a4-a8b4-cbd8f344d63b.md) · *ft*
 - [Letter: Best employers report has methodology shortcomings](5469ce7e-22f9-4b8e-8308-9fbfc753ed46.md) · *ft*
+- [Letter: Britain’s cyber security head on frontier AI models](9469b567-0f86-4c6f-9ce3-a2a28e4f7cad.md) · *ft*
 - [Letter: Zug — as peaceful as its lakes and alpine vistas](c78f3345-6e40-4f15-af41-1c887639dc10.md) · *ft*
+- [Letter: Japan needs fiscal austerity not an increase in rates](cccd2592-95cc-4e17-a2f6-362d0cb36ffa.md) · *ft*
 - [Letter: Courts are conflating event, prediction and derivative markets](bb084b21-5476-4ef7-a7a2-f170b3a35336.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](07c09cfd-0353-4bf7-aec7-4d1546e3b3c2.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](0a4bfb33-81dc-4cdc-ac11-246134bfd4f7.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](0bdcbeb5-dbe6-437b-a341-b021a10b97ee.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](1681d81a-cd33-46cf-bfb6-93533bdae95d.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](19f59bd1-6b1a-4b60-a8f0-869560389712.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](1aac771f-df5e-486a-a256-111efcc55565.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](2182d327-3816-418a-9da0-984759254b96.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](222e5ce7-0a29-458e-846b-864cf6ff9146.md) · *ft*
@@ -22,23 +25,33 @@
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](35016b8d-19f0-42a4-be4b-7befea634a9c.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](380c8627-3629-4aa6-acf4-4fd97d644908.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](40218940-4f0f-4aee-9209-2fb713eea736.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](4fe291bd-0008-4b59-85d1-3ee8c9b33c88.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](546ec778-6e20-47c4-b160-7ba3f871ede7.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](5fa7cb55-26d4-47b9-b9d2-f55e33a25bb6.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](69112649-57c4-41bb-b382-20376ee4bd19.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](6aa476b4-b145-4795-84df-b1cfb1523a33.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](764c8961-b88a-4c1e-b894-fbf3de37a998.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](77cc9286-6589-4d4b-a031-8a0422b1b318.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](79425365-9f36-42b3-8ee2-882a682281f2.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](835a4f35-5161-4e1d-af99-b46ccc6e838d.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](8c0a7a38-801b-4d98-9e72-9c346a79a680.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](8ce909ed-261d-4550-a6b2-531f4f64abb7.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](8fc6e89c-9710-4eb5-9c04-6d7794394bdd.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](9042e832-3677-4b25-8119-226aff82ccd1.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](985e24f0-28bd-482f-a9b6-40fe06cdcea6.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](a15a4d92-8827-4889-a62b-fbc59529e010.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](a940ef1f-c2e2-4dbf-a8f5-093296d93249.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](af9a1792-387d-42ce-afbb-2f852a45091f.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](b09e2215-3409-424b-9d56-28262ca652d4.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](bca05e2e-a02a-4084-b3a6-46f569da0ed2.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](c3a67f98-355a-413a-8112-dfe7fc8a78b7.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](c4f793b4-8752-441f-89db-9507d5884d4b.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](c8d93419-daaa-4480-a17c-e9e7b6b50267.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](ca7bc416-d2ca-4a8a-92d2-cf917c08b053.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](cf838d76-ec19-4236-96eb-d59557b7ef03.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](d182e198-faaf-48bf-8876-2c1995d38ee4.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](dc936671-9461-436c-8aba-4c058b72e3e1.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](dcf1f54a-bcb3-473d-b947-ced382105de5.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](df47224c-2a12-480d-87de-72022bea2bef.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](e10fae21-984b-413e-9812-b5f63ae526dd.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](e735e606-f7fc-4efd-8a09-0e24685b5472.md) · *ft*
@@ -46,6 +59,7 @@
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](edf8da76-204d-4a1c-88bd-d2cc52996864.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](f19e7ef1-25ad-478d-8a1f-20b620eca68d.md) · *ft*
 - [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](f7f7a207-08b7-486e-acd3-fd17e9afffa9.md) · *ft*
+- [Middle East war Day 47 as it happened: Trump raises hopes conflict cound end quickly, Lebanese officials said efforts were under way to reach a ceasefire between Israel and Hizbollah militants](fc39bb61-6979-41dc-913a-d27040f1b1f5.md) · *ft*
 - [Kirkland & Ellis set to poach top Wachtell distressed-debt lawyer](81588cbf-cde8-4572-a13e-ad9aa5bafba0.md) · *ft*
 - [Maine becomes first US state to pass data centre construction ban](4deedaf0-23e4-4ec1-9b10-b50d63615a93.md) · *technology*
 - [PwC plans overhaul of consulting business](c6908cbd-88d5-41a2-8b9b-c9023c26ceeb.md) · *ft*
@@ -53,6 +67,7 @@
 - [Your engagement ring memo: size matters](6306e4d7-294a-464d-b521-9f307429ac30.md) · *ft*
 - [For marathoners, sunglasses are the new super-shoes](20abe5f0-d49f-44b1-990a-0be64a23ca97.md) · *ft*
 - [Hot property: five homes for sale in Big Sur, California](d67a2979-6f1f-45e2-9b0f-700b17471469.md) · *ft*
+- [Old water filters putting health at risk, warns watchdog](841bb5e8-3f90-4fe6-a11b-a1ef4615ef64.md) · *ft*
 - [Private healthcare in the UK: helping or harming the NHS?](cc443c43-f7c4-4545-87ad-5ddd4d91bd00.md) · *ft*
 - [China shock 2.0: should Europe welcome Chinese investment?](873ac1ea-8924-4600-b67d-0c078b917b55.md) · *ft*
 - [Big Tech’s $300mn election war chest rattles Democrats](7529e4cd-e336-4b75-917b-84f91bc48437.md) · *technology*
@@ -62,10 +77,13 @@
 - [Oil shortages are coming, and with them some difficult questions](25bbef28-bec2-4e08-8adf-eb2c849dfb67.md) · *markets*
 - [‘Bifs’ replace ‘Piigs’ as Europe’s bond market whipping boys](d2d32518-1622-4c45-9ada-569b67c8e4b6.md) · *markets*
 - [US hotels slash summer room rates as World Cup demand falls short](7fd5e051-f45a-48e9-85f1-047a7defd7ab.md) · *ft*
+- [Recipe: Chicken and brothy peas — a light, bright, French(ish) dinner win](515d48ca-5609-4721-87e1-f2652e24d051.md) · *ft*
+- [So you've stolen a Matisse — what do you do next?](0c5a643e-9da0-4eb6-9896-ac279cc493f1.md) · *ft*
 - [The mix of chaotic politics and a resilient economy can’t last](32a16d56-41c6-4d13-bbc4-7ea908b6ceae.md) · *martin-wolf*
 - [Iran used Chinese spy satellite to target US bases](1fddd2cd-1294-4e9c-a17d-5ea06b399355.md) · *technology*
 - [The CEO chatbot era is coming](782b1eee-5a64-4b2d-8cbf-35c5eb4c534e.md) · *technology*
 - [Can the traditional British tabloid survive the digital age?](ac2e5ac3-5d19-49f4-b958-578a5e265e3c.md) · *technology*
+- [Fallout from vicious Sudan war spills across borders](75152bb8-ab6c-41a4-8caf-87b79d6394e3.md) · *ft*
 - [Keir Starmer plans May relaunch with King’s Speech](2c50b596-5383-444d-8436-f9e88aaf308a.md) · *ft*
 - [Amazon enters the space race](dfefd5fa-0362-477b-a9ef-aaf312655b5d.md) · *ft*
 - [Strikes at Lufthansa threaten efforts to capitalise on Gulf disruption](54363b3e-ee11-49ea-ad03-29b25dcbc1ba.md) · *ft*
@@ -80,6 +98,7 @@
 - [Australia’s richest person ordered to pay rival mining families royalties](cb8ea13d-552f-469a-896d-e093f3141c86.md) · *ft*
 - [ASML raises 2026 outlook on AI chip boom](729b49cc-b897-496d-93ca-2792b247577d.md) · *technology*
 - [Standard Life buys Aegon UK for £2bn](7f93c030-fcdb-4248-a7f0-fbcbb0223f30.md) · *ft*
+- [Hermès shares tumble on weak sales as Iran war hits luxury demand](f39be06d-1e07-4334-89d0-ae58add04e42.md) · *ft*
 - [AA fined £5mn over hidden driving lesson fees](af221787-1805-4708-a6d7-a41292a8516b.md) · *markets*
 - [FTAV’s further reading](cebb2d73-eb24-4d4b-aa32-c7c569ffbdc4.md) · *alphaville*
 - [Grim truths from the Southport killings inquiry](8097209f-253b-4aaf-8496-197e70cd2063.md) · *ft*
@@ -89,6 +108,7 @@
 - [Six iconic designs to buy now](985bb08f-82f6-4a14-9a46-61ce2c0a4f77.md) · *ft*
 - [The wedding party – a fashion story in New Orleans](b58191c3-ee5a-4b32-a515-296aeb86d330.md) · *ft*
 - [Banks’ soaring exposure to trading firms creating ‘inherent fragility’, warns S&P](942b091b-add3-4ffd-911a-6a9d9738f2ea.md) · *markets*
+- [Donald Trump warns he could rip up trade deal with UK](2cbe9668-d858-468c-86cc-08fd3dc725f3.md) · *ft*
 - [South Africa selects apartheid-era negotiator as US ambassador](f16cde6d-c34c-4924-bcd4-27ee1225d79f.md) · *ft*
 - [Margo’s Got Money Troubles TV review — Elle Fanning stars in coy OnlyFans comedy packed with A-listers](64398762-fb9d-435e-bd05-c7787f12bbce.md) · *ft*
 - [Leïla Slimani: ‘This novel was very, very, very difficult to write’](3860b493-1312-4821-8717-2aa4263e6b53.md) · *ft*
@@ -104,6 +124,7 @@
 - [IMF tells EU to stick to fiscal rules in energy crisis](77affb98-e086-454e-aa4a-9dc822e112d3.md) · *ft*
 - [Rachel Reeves should avoid big energy support package for households, IMF says](dfece037-6d66-4ad7-bed4-f5c80dfd9787.md) · *ft*
 - [Allbirds is turning into an AI compute provider, because of course it is](a4b63cc1-2d1c-44c8-a22a-425cf0efb5cf.md) · *alphaville*
+- [People in England’s poorest areas live less than 50 years in good health](85de9ce1-37f1-4983-af72-30bf05363a49.md) · *ft*
 - [Largest US banks spend record $33bn on share buybacks](67d444ab-bfcf-49a1-ae46-ff6e78bc8c64.md) · *equities*
 - [Trump threatens to fire Jay Powell and refuses to halt criminal probe](d0ac6c5f-c1c5-43cb-8f1f-eb3bea48eca3.md) · *ft*
 - [America goes from roommates to boommates](6a0ef325-4bbb-4425-bcf3-b7674d11f33f.md) · *ft*
@@ -127,6 +148,7 @@
 - [Magyar is up against the clock in Hungary](8800d445-17d0-4927-a2e1-f6e00f839f8e.md) · *ft*
 - [United plus American won’t make US airlines great again](3864f5f6-8cae-4485-a449-7b8069e0bf88.md) · *lex*
 - [Ad agencies settle US probe over alleged boycott of online platforms](049a56d2-145b-4d24-9569-43edde25013c.md) · *markets*
+- [Saudi Arabia’s PIF on verge of cutting support for LIV Golf](76dfb7ee-ebf4-4030-8c8f-1c0c23ef5b67.md) · *ft*
 - [Amazon satellite deal takes battle of the billionaires into orbit](a5654bd7-e533-4672-b18d-6f4ced5badbe.md) · *lex*
 - [S&P 500 hits record high as markets surge back from Iran shock](7d30723d-f2b1-4d02-a9f0-76ccedb0f7ad.md) · *equities*
 - [‘Megadeals’ defy market fears and volatile geopolitics](b1c621f3-5f76-4ece-8115-820bfb15da4b.md) · *ft-view*
@@ -137,6 +159,7 @@
 - [US jury finds promoter Live Nation monopolised concert ticketing markets](3c47e563-6c90-45bf-b870-73cbfc471360.md) · *markets*
 - [Ceasefire with Israel expected ‘soon’, say Lebanese officials](6d977b3a-1349-4d27-9d8b-ede7faabcb81.md) · *ft*
 - [UK business urges more action on energy bills as ministers set out £600mn scheme](05cc62fe-9eb4-4333-abb0-9783bdad7613.md) · *ft*
+- [Goldman traders wrongfooted as Iran war upended interest rate expectations](1f2d514d-4418-4b77-a3f5-2181080b670c.md) · *ft*
 - [FirstFT: Venezuelan oil starts to flow](18231e4c-c60b-486c-a8f9-7822cff4e935.md) · *ft*
 - [Goldman president warns private credit funds are not marketed properly](3e91f018-d9c1-4ef4-a416-f80c97d930d8.md) · *markets*
 - [FT Crossword: Number 18,347](f6060911-9c21-4859-842a-168087c8607c.md) · *ft*

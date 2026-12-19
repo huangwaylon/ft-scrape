@@ -1,10 +1,14 @@
 # 2026-06-03
 
-71 articles · [June 2026](../README.md)
+105 articles · [June 2026](../README.md)
 
+- [Judge orders Trump name removed from Kennedy Center](a481ff20-e509-457c-8f88-2bc6845ff1a5.md) · *ft*
+- [One killed and dozens hurt in Iranian strike on Kuwait airport](54b8e0a6-beba-47a8-82a8-28cae47275f3.md) · *ft*
+- [Indonesian tech entrepreneur fights corruption charges](88cafb12-ea05-4f4e-a9f8-53d501a9f497.md) · *ft*
 - [CBS fires Scott Pelley after clash over ‘60 Minutes’](4a40cb15-2ee4-45cc-9156-2db6c00d09bf.md) · *ft*
 - [Why Richard Nixon torpedoed the global monetary system](525db61f-bd67-42f6-9af8-7e6338e56d22.md) · *markets*
 - [AI Labs: Zuckerberg’s $100bn gamble](cf4ef84e-811e-423b-a29b-037f9d361cdf.md) · *technology*
+- [How Deutsche Bank got its groove back](d1498591-8c65-42a0-9998-076edfda47df.md) · *ft*
 - [Tim Hayward: I built the Jaguar E-Type of computer keyboards](6bfd6860-31e0-40d9-9cc0-15daea278f71.md) · *technology*
 - [England’s coastal homes are falling into the sea — should we save them?](e5973a11-341d-4b62-998c-e8e5c49fa52c.md) · *ft*
 - [What happens when heat pump installations go wrong](83d3342b-55dd-4414-8ccc-e7c25423550e.md) · *ft*
@@ -16,50 +20,80 @@
 - [The last glove makers of Naples](1b8e87a5-586a-4508-8d18-369e91512df1.md) · *ft*
 - [Will the Middle East crisis save Jim Ratcliffe’s Ineos empire?](d9a037e8-cc1d-46a8-bd32-219af741edf8.md) · *markets*
 - [Trading firm revenues soar to $114bn after push to take on Wall St banks](e85bd3b5-8953-478b-986e-8d19e20ea233.md) · *ft*
+- [Iran peace deal would not derail case for ECB rate rise, says central banker](06ab112d-81b8-4b9f-9cbc-496256b39815.md) · *ft*
+- [Kevin Warsh set to revamp Federal Reserve’s signalling to Wall Street](130d83b7-9479-4ca8-8793-c4684c732296.md) · *ft*
 - [Index investing will evolve with mega IPOs](ca3a0302-da58-42cd-b070-c00629ed33e1.md) · *markets*
+- [Recipe: A Palestinian salad that makes scraps the star](c0884a02-b974-4c47-a5e7-f1b440e7b776.md) · *ft*
+- [How can we persuade our daughter to have a prenup?](16171820-147a-416c-9ba2-775b81ae33f6.md) · *ft*
 - [The AI boom gives 1990s IT brands a second crack at youth](9f8b9962-7674-442f-82d2-dc457135e023.md) · *lex*
 - [A guide for the perplexed on AI](7cbc3986-be9f-4568-a3e5-fbd3b987f2e9.md) · *martin-wolf*
+- [The UK is stuck in a rollercoaster queue](d8636bfa-2816-415f-af57-7f902faefb34.md) · *ft*
+- [Kazakh billionaire under SEC scrutiny seeks to build European digital bank](4fac72a9-1dd6-4e08-a7a0-85c602c07959.md) · *ft*
 - [Inside Alexandr Wang’s bid to revive Meta’s AI edge](d26faf9d-6ef0-4480-ab80-bac6a36fe173.md) · *technology*
+- [India’s ‘cockroach’ party founder plans protests over exam furore](94c40bc7-a3b4-4274-90ca-6a4454d5e766.md) · *ft*
 - [Swedish business bristles over EU interventions](a748a540-741b-40b4-a0a0-259a7f604948.md) · *equities*
+- [Hungary secures more EU funds than it can spend](7db5e02b-4181-47e5-a3aa-5e94c3159d8e.md) · *ft*
 - [Can’t afford a Klimt? Now you can bet on it](164c851e-1ef9-4368-8e51-dcf193b80d13.md) · *ft*
 - [Can the rush for vaccines slow the latest Ebola outbreak?](1d19fe6f-75da-479f-8135-af802903d4a3.md) · *ft*
 - [Andrew Left’s fraud conviction leaves Wall Street asking: what are the rules?](07bd20ef-d95d-431b-922b-6b03c4be2b31.md) · *markets*
 - [New York Knicks title run gives besieged owner a rare reprieve](fbcb7327-820f-4ee3-aac9-73c72f45bb87.md) · *ft*
 - [How can the UK catch up on stablecoins?](bf8d333f-50b0-46eb-902e-b512bcb5bd3a.md) · *markets*
 - [The risk manager who revived Deutsche Bank](76056178-02fd-42d1-932c-0096f22268df.md) · *ft*
+- [Transcript: AI Labs — Zuckerberg’s $100bn gamble](57742bbc-97f5-4966-8d33-c348b8f076ce.md) · *ft*
+- [Transcript: How Deutsche Bank got its groove back](da3ae8c7-6ee3-40d7-aeed-d1502e9c0670.md) · *ft*
+- [Brussels unveils sweeping plan to boost Europe’s digital sovereignty](1056546f-7239-4b67-b040-0b6aa4f5fb58.md) · *ft*
 - [FTAV’s further reading](b4d3b6ac-92b3-40c5-8dc5-bbe5c1115334.md) · *alphaville*
 - [Your chance to buy alleged MFS fraudster Paresh Raja’s Ferrari](eb04d695-8965-434d-b78a-dc8634f84501.md) · *alphaville*
+- [Transcript: Why Richard Nixon torpedoed the global monetary system](8e989e89-8f56-4d38-bbef-1f098250945f.md) · *gillian-tett*
 - [Hyperscalers and the equity tap: more to come](c9d562d6-1448-4a40-8198-0cb1f0dc2032.md) · *unhedged*
 - [US proposes tariffs of at least 10% after forced labour probe](b2a48b50-7c7c-423a-b558-eee0821f3469.md) · *ft*
+- [OECD warns of ‘dark scenario’ if Gulf energy crisis drags on](c79f9b4a-4793-4fe9-b031-81c56511893c.md) · *ft*
+- [B&M profits drop 47% in tough turnaround year](6a49d767-1d34-425d-961f-f01299d4a1b7.md) · *ft*
+- [School IB Geography class: The power struggle in the world’s narrow seas](fa040e6c-535f-46fb-a1eb-16e387094a77.md) · *ft*
 - [School IB business management class: Airlines draw up contingency plans over jet fuel shortage fears](37cccfe7-06b3-488d-bfef-fb6fe18c3e74.md) · *ft*
 - [Partners Group limits withdrawals at private equity fund for wealthy individuals](c41346b0-05be-4d57-9d14-e90a018f5e25.md) · *markets*
 - [Mobile gaming companies lash out at Brussels](0c1d9ab8-d75e-41f8-a9aa-1913a849a665.md) · *technology*
+- [New Danish government to cut corporate tax](975cbaf0-af2e-4ab9-812c-4c0d0b4a9624.md) · *ft*
 - [Bridge: playing partner for fewer points opposed to more, results in disappointment less often](eae2e80c-9ff0-4101-9b98-95198fb1f486.md) · *ft*
+- [Molly Alexander is putting the chic in antiques](1713f089-2f2d-4408-9981-8ecad193a970.md) · *ft*
+- [How football’s ultimate underdog Haiti returned to the World Cup](6ffa29e7-5dba-4c37-b4cd-c937ca351028.md) · *ft*
+- [Steve Hilton leads California governor primary](e3df0e9d-b77c-4de8-bdd0-d76bb59162a2.md) · *ft*
+- [Ukraine strikes St Petersburg as Vladimir Putin’s forum gets under way](10463041-88a8-48f9-b337-34ffb01d5e9d.md) · *ft*
 - [Policing minister says ‘wrong calls’ made amid anger over Henry Nowak murder](780a8144-e538-4af3-b02e-0b325306d505.md) · *ft*
 - [Unilever CEO defends food deal saying staff ‘not paid to be lazy’](2936a27d-263b-495b-ac4a-94f9966621a2.md) · *ft*
+- [Lunch-break Botox: executives turn to ‘tweakments’ to get ahead](3089e2a9-27d8-4176-ab9b-582f659ddd11.md) · *ft*
 - [Can batteries halt India’s coal power growth?](dc3461f9-de46-4bd7-a75b-d189d193224d.md) · *ft*
+- [The Serpentine Pavilion — a perennial note of pleasure in Britain’s architectural landscape](f67b8313-79c3-481c-9972-f70eec22a7fd.md) · *ft*
 - [Author Lisa Hilton: ‘Venice is no good for committing adultery’](6b6f5325-7e72-43b7-a86b-f35e500bb057.md) · *ft*
+- [Nigel Farage gambles on playing to the far right](b51f600b-4383-48fb-8f63-40a1ef76e56d.md) · *ft*
 - [Turkey’s frozen frontier with Armenia starts to thaw](53d57ec8-557c-4b0c-af89-8a2847b2cf71.md) · *ft*
 - [Sorry Marc, it’s just not that big](dcc7c956-858c-4fed-9820-f87f73f7bf8d.md) · *alphaville*
 - [The home climate fixes that can survive the populist backlash](b4cd85e1-1919-4544-ab6e-bd1462e5b6bd.md) · *ft*
+- [UK to spend £1.3bn supporting Bedford theme park project](eebd26e8-794e-4462-b1ae-bd8c36a7f4e7.md) · *ft*
+- [Warsh needs to separate his roles at the Fed](0b191fbf-8b4a-44a0-b9ac-2ddbb46afafc.md) · *ft*
 - [Meta bets on AI agents to unlock WhatsApp revenues](1cc27b92-4ad0-4c62-9d8c-a58900f9a1d4.md) · *technology*
 - [Vanguard fund becomes first ETF to top $1tn in assets](8ef1cf70-c6bb-47ea-9f6b-94dd394e8795.md) · *equities*
 - [Google upsizes historic equity raising to $85bn to back AI spending spree](85299cdd-d9b3-4b40-8d10-73fc9ddb4573.md) · *equities*
 - [Nissan signs deal with China’s Chery for Sunderland car production](7a80347d-93f2-4563-b42c-a1652d252ee7.md) · *ft*
+- [Trump’s tariff threats spark political storm in Brazil](96a0039e-9336-4851-b107-49db6e45a33b.md) · *ft*
 - [Tweaks to the BoJ’s balance sheet plans in June could follow bond volatility](9e88604c-ac66-4665-8655-3be64db5dbd9.md) · *markets*
+- [The garden that’s raising the bar in the Bahamas](e0baa40a-37c7-4c88-b598-f0299956227c.md) · *ft*
 - [War Horse gallops back on to the stage in a stunning revival — theatre review](25fe81b8-ded0-4aa4-ad0c-a6609990f578.md) · *ft*
 - [Former UBS private credit fund says law firm helped defraud it of $145mn](28bddaf2-75c1-46c1-bea3-3be61d545230.md) · *markets*
+- [Scott Bessent says US inflation jump will be ‘short-term blip’](b8d9c334-f7c5-4806-b2db-75dda9ae6613.md) · *ft*
 - [MP sues Elon Musk’s xAI in UK test case over fake sexual images](2f5d890e-9987-43cd-86d2-52acb3738985.md) · *technology*
 - [Gulf states in talks for oil pipelines to bypass Hormuz](2842a164-bd15-4d76-be8b-b4f52321f57a.md) · *markets*
 - [Employers step in to fill the AI education gap](a6ee67b1-bff8-4140-ad2c-249f460779a6.md) · *technology*
 - [UK government adviser urges clarity on Palantir access to NHS patient data](ffd79730-3266-44df-a633-2615d9225704.md) · *technology*
 - [Starmer pushes ‘bucket list’ policies as fatalistic mood descends on Number 10](d14d5eca-5cfb-41a1-afd2-b659008a3fc0.md) · *ft*
 - [Ebola spreads to new areas of DR Congo as outbreak widens](ed4818b4-2fdc-4750-af80-1a0f52f67462.md) · *ft*
+- [Keir Starmer blasts Elon Musk for trying to ‘whip up division’](368d0d8d-8d6b-4060-bd7b-17c0034cf174.md) · *ft*
 - [Barclays hopes to boost UK economy with enlightened self-interest](1de07bd9-d7c5-42ef-8c50-f1212edcc094.md) · *lex*
 - [UK government urges companies to share data about AI effects on workforce](837cd1be-548d-4a64-8d78-a42d65a9afe5.md) · *technology*
 - [Europe’s tightrope walk on tech sovereignty](fe3f7f31-a1e8-4645-bedc-ed45fc42e8fa.md) · *ft-view*
 - [Donald Trump’s Iran war drains US oil stocks to lowest level since 2004](d0be73c8-b8d8-4ffd-874e-e97a6ecffef7.md) · *markets*
 - [Fed’s Beige Book highlights weak consumer and reliance on AI build-out](930784a7-4f5c-4d8c-83d0-c60267db7f98.md) · *ft*
+- [UK Treasury set to take control of fighter jet spending after defence ministry mishaps](f910fdc1-5721-41b7-8727-d5fb1f4ff4e0.md) · *ft*
 - [Saudi wealth fund replaces foreign CEOs with locals](0336d33d-0a7a-451c-8bf2-7c7dbe83f903.md) · *ft*
 - [Senior official from Germany’s AfD meets top Kremlin associates](50bed197-f30b-443e-85e0-5631315e893e.md) · *markets*
 - [Elon Musk’s SpaceX pitches investors $1.78tn valuation in historic IPO](95286aa1-ee55-4a45-86b8-951cc0fb23a8.md) · *markets*

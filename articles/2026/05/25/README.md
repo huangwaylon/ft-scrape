@@ -1,12 +1,14 @@
 # 2026-05-25
 
-50 articles · [May 2026](../README.md)
+56 articles · [May 2026](../README.md)
 
 - [Letter: Foggy Bottom indeed](1a893bad-adc4-4cc7-a808-dfa213a093b7.md) · *ft*
 - [Letter: Pension funds should not be raided like piggy banks](a817b7ea-589a-46c4-a328-1e36a9756a9a.md) · *ft*
 - [Letter: How the City confused metrics with meaning](3a8fe3bd-b902-4a2e-94f5-e3119841c7b9.md) · *ft*
 - [Letter: Issues triggered by Trump’s anti-weaponisation fund](bb531d9a-ee9a-472a-991d-f4ebd6be6fc5.md) · *ft*
 - [Letter: Crying out for a Crosland](54af2773-5cda-43d3-8bb3-e98286ddac66.md) · *ft*
+- [Letter: The Great Summer Savings scheme’s free museum offer](d78c93ae-37a8-41e4-8a41-01c0ec0b4e58.md) · *ft*
+- [Letter: Miliband’s quixotic net zero obsession](52951a54-023b-4c05-8827-aba310698fe3.md) · *ft*
 - [Letter: University and technical education are both part of the solution](5d381db5-13cc-4b2c-9f32-9ab73a2bf078.md) · *ft*
 - [AI fever and off-exchange boom grip Japanese retail traders](2cf9dacf-08ee-4a3b-bfbe-ba6b8f3c955b.md) · *equities*
 - [From “What Next”: How “Tax the Rich” Went Mainstream](e54d436f-bd54-4257-80ca-801083697129.md) · *ft*
@@ -15,6 +17,8 @@
 - [Tech giants need oversight to protect national security](b5dfdd31-ccc3-4f49-a166-3aa9f8621f12.md) · *technology*
 - [An ‘architect’ of style: the fashion legacy of Diane Keaton](f6c80d09-9ce0-4b4a-9b28-06b4262232bb.md) · *ft*
 - [Europe’s dealmakers warn of EU merger policy confusion](b27a9d69-d394-42e8-ace4-2e17b1aa9e86.md) · *ft*
+- [A puzzling death in London and a tradwife’s downfall — the best new audio books](cd0a5079-1299-4705-aeae-bbc7e60fb9f1.md) · *ft*
+- [Why do architects hate washing lines so much?](9f607b6d-1ab3-4573-abd7-519fc41d9690.md) · *ft*
 - [Can Exxon build the world’s biggest carbon capture business?](1ec1834b-3dd6-4872-b2e8-1f249618f8bc.md) · *markets*
 - [Say hello to the invisible hob](a904d361-3ad5-4ca9-83e7-956da1bbe2d6.md) · *technology*
 - [Duke of Norfolk to host Reform UK donors as Farage seeks to widen appeal](ebb7696a-fd26-4cef-82c7-b59cb9dd9bc6.md) · *ft*
@@ -25,6 +29,7 @@
 - [US consumers face looming spending squeeze as Trump tax rebates fade](60c7a1ea-9b8a-4f11-b3cb-109fade74e48.md) · *ft*
 - [HS2 paid consultancies £65mn last year in run-up to project ‘reset’](b8c90e6e-6509-4b56-8d09-7a04f3fb6545.md) · *ft*
 - [Investors can no longer rely on a ‘policy put’](dcdba95d-c997-4744-8883-018db8874679.md) · *markets*
+- [Paul McCartney, the Peter Pan of pop, reckons with old age on The Boys of Dungeon Lane — review](a9c8dbac-663f-401a-b8a4-9ea251482a13.md) · *ft*
 - [The infantilism of an ‘ungovernable’ Britain](a1334546-73e9-4149-bb13-6f0999b5db91.md) · *martin-wolf*
 - [Christian conservatism and secular liberalism clash as Fjord wins Cannes Palme d’Or](60cdc00b-fe24-46f3-b858-45eda00dc9e1.md) · *ft*
 - [Jardines signals pivot with $2.4bn Australian radiology deal](05f0337a-6f2d-401f-ba25-a31ac3dd0660.md) · *markets*
@@ -37,6 +42,7 @@
 - [Italian state-backed bank to raise stake in payments group Nexi after CVC weighs bid](338792ab-878e-4d6f-afda-38cd285158d7.md) · *markets*
 - [Peter Murrell pleads guilty to embezzling £400,000 from SNP](27959ef1-e121-4178-955c-22c42e00167e.md) · *ft*
 - [UK defence secretary’s plane has GPS jammed near Russian border](a4bcea94-5a13-4449-8687-bd4833dc281c.md) · *technology*
+- [Iran is beating Trump at the art of the deal](24cd5d27-34f9-4286-bfdc-984843c25683.md) · *ft*
 - [Two LNG tankers pass through Strait of Hormuz](9d2cdd87-5f4c-4ce1-a2d1-610729dd4aa9.md) · *markets*
 - [Counting the cost of New York’s sky-high food bills](d78bb2ef-c104-4173-ba38-3c0307bf0c91.md) · *ft*
 - [The 19th-century guide to running an effective meeting](a01dd0e8-b8da-4783-aff1-0cde33782071.md) · *technology*

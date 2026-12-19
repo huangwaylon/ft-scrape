@@ -1,38 +1,90 @@
 # 2026-09-25
 
-34 articles · [September 2026](../README.md)
+86 articles · [September 2026](../README.md)
 
+- [Letter: The bankers who promote these ‘drivel’ valuations](bcfe479b-b398-4632-972a-66ef84fdcc50.md) · *ft*
+- [Letter: California wealth tax would not be the first such US levy](c4d2c6ca-0adc-4a5b-8270-6d13e77c0ded.md) · *ft*
+- [Letter: Smart glasses: let’s regulate now, and ask questions later](c92eb424-2a72-4d50-8bac-5fa389c0e2ff.md) · *ft*
+- [Letter: Anglophone robot fear is a Frankenstein inheritance](6c6abfc9-c6ed-4a4c-a656-dfb30b800bbe.md) · *gillian-tett*
+- [Letter: Ethics of science cannot be separated from who funds it](3e1c3930-6b98-4fe6-b8a3-fb33de490586.md) · *ft*
+- [Iran offers US new seven-day ceasefire proposal](917a9cba-6afd-4ba3-8742-2b7601ecc2ba.md) · *ft*
+- [Indian stock market will double in five years, says Motilal Oswal’s Raamdeo Agrawal](dbe10037-caf0-475c-b05e-692df41c31eb.md) · *ft*
+- [Transcript: Bond bombshell](63fda535-d4e9-4702-8b35-d5bdc6b3cb50.md) · *ft*
+- [How to be a middle power in a superpower world. With Jenny Bates](f2f1e432-e949-49e1-bcc0-97f4ede8b466.md) · *ft*
 - [Can quantum turn ‘magic’ into money?](ae9eedd2-4530-47e4-be4b-242d0e2a6253.md) · *technology*
+- [Europe’s pivot to rearmament calls for action from lawyers](f58d8c8d-b99c-42c0-bab6-f17d1f2ffc93.md) · *ft*
 - [Legal advisers on private capital deals pick up the pace](9ca7fff7-3162-4923-a1c3-0b0043ac20ef.md) · *markets*
+- [Pharma deal fever boosts flurry of highly complex mergers](f0e181e9-c6df-4a3d-95bf-21f602b7c293.md) · *ft*
 - [AI wrecking ball fractures billable-hour fee model](937d6708-d085-476b-ac8f-1a2154f00b2c.md) · *technology*
 - [AI pressure grows for law firm business models](2390e0c8-7211-4140-90b9-83518a72334b.md) · *technology*
+- [The curious case of Issey Miyake’s Madame T stole](d80c4870-6644-4940-add1-94d68d55f8d2.md) · *ft*
 - [Oilman Scott Sheffield: ‘We’re warming. I see it here in this ranch’](4bbac5c4-07ef-45af-a263-59a55a819713.md) · *markets*
 - [AI shakes up in-house legal teams’ work practices](7bf86647-32f0-4f0c-b46b-2f4d690fa51e.md) · *technology*
+- [Practice of law: case studies](18100905-9c67-4395-adca-373fd254d652.md) · *ft*
+- [Wall Street boutiques balk at Saudi Arabia’s HQ rules](8b1b398d-da7d-4dda-aa64-b7a42c59fd7e.md) · *ft*
+- [Dodge City — Patrick deWitt’s wild, witty road trip across 1960s America](d73e0950-825e-4518-9dda-1fb78718c040.md) · *ft*
+- [What Burnham means for business](684d54f5-5f31-4f77-9e52-ba4f71aa0510.md) · *ft*
 - [The cheap new AI model taking aim at OpenAI and Anthropic](456884ea-2558-4648-8036-a77b73733430.md) · *technology*
 - [Maga base recoils as Donald Trump goes all-in on AI](e8a815e6-a105-42ea-938e-352b8c8d5c3b.md) · *technology*
+- [The man who has been walking home since 1998](43bc246e-67c6-491a-992f-dc8791e5dcf0.md) · *ft*
 - [How can we tackle AI’s financial risks?](065dd0d6-804d-4609-8964-e0af05a4603e.md) · *gillian-tett*
+- [EU urges UK to raise tariffs on Chinese cars to avoid ‘made in Europe’ barriers](5453be91-7bd9-4097-9e83-870354d3a248.md) · *ft*
 - [Blackstone’s insurance plans will help London, if not its old guard](ff849846-8b3f-4d1f-8bbe-9d25be83225d.md) · *lex*
+- [David Beckham takes $51mn dividend as World Cup deals lift earnings](7273f2f9-e630-479d-a1b7-ba29cbb96b5e.md) · *ft*
 - [No product, no problem: investors place big bets on AI neolabs](5308cce5-ba65-45e8-b9f4-59ea8b3cd900.md) · *lex*
 - [Brussels pushes Donald Trump to maintain ‘free flow’ of diesel](91684f96-6c7b-4b25-8486-d810d2088f9e.md) · *markets*
+- [Peter Hargreaves: Britain cannot afford to lose more ‘big taxpayers’](88526316-f378-4e59-ae52-75dbffdbe049.md) · *ft*
 - [The shale wildcatter lambasting Exxon](e2658a67-32f7-4444-b0f1-e0e8eddd2d59.md) · *markets*
+- [Transcript: How to be a middle power in a superpower world. With Jenny Bates](ede2c796-00d8-45cd-939f-2845113479d8.md) · *ft*
+- [Bank of England to raise rates in November if energy prices remain high](eb8cd27d-cffc-4d43-bf4e-7a46943a0f68.md) · *ft*
 - [Donald Trump raised weak yen with Sanae Takaichi, Japan finance minister says](901ccfbc-6ddb-4fb3-b74d-1f337efca9ff.md) · *markets*
 - [SpaceX pivots away from space](0fd15797-ac89-4222-a4bb-03a6a1330f48.md) · *alphaville*
+- [Brussels warns capitals to tackle energy crisis or see far right take power](5ccabdf1-3b10-430b-b1a4-b3acddccfbf9.md) · *ft*
 - [Bonds can keep falling](b8817c5a-fc54-4add-bd5c-d1247729b95d.md) · *unhedged*
 - [US bond sell-off pushes long-term yields to highest since 2004](c5af4151-2c14-481b-8145-f5ec1f43a3f4.md) · *markets*
 - [FTAV’s further reading](4d9a6492-bd8c-43ca-bca8-309aa8f43ab6.md) · *alphaville*
+- [The dangers of devolution dogma](067a98e2-4a72-49b2-ac7f-3897305650bd.md) · *ft*
 - [ArcelorMittal to shutter Ukraine plant after Russian strikes kill workers](218f8e15-8c1e-4ed4-9d51-7879faca8e73.md) · *markets*
 - [US seizes bank accounts of payments group linked to Tether](1477567d-64b0-431a-b707-e2a4f5a9f8dc.md) · *markets*
+- [Swan Song: Diana, My Sister — Charles Spencer’s vengeful biography](710804fa-5fcc-4864-8885-e333c17cdb40.md) · *ft*
+- [How do I avoid bookshaming?](82d77a5f-a96c-497e-8631-cf0720c30fc4.md) · *ft*
+- [Should an iced coffee really cost you the job?](476700b2-3054-471a-86b6-a411a6995703.md) · *ft*
+- [Mini Crossword Number 128](93d2473a-ca37-4727-8ba4-2f7697e29ea7.md) · *ft*
+- [Julia Jacklin only gets better with rewarding album The Gem](db491595-a093-4e7d-9cd2-a41ad42f122c.md) · *ft*
+- [Gilla Band demand complete attention with latest album Pugnello](4b5a6fe3-8aff-44ac-b5ac-09e75eacdda8.md) · *ft*
+- [How to give your garden the ‘wow’ factor](c1a78fa4-572d-421c-ade5-e8ab8789275e.md) · *ft*
 - [Russia targets Ukraine’s data centres](7fbecb15-c396-49d2-8cab-1518809a7b2b.md) · *technology*
+- [BASF makes takeover approach for chemicals rival Evonik](35a3a327-bb57-4070-942f-5988be564072.md) · *ft*
+- [International Criminal Court is insulated against US sanctions, says deputy prosecutor](702d053a-0100-4160-9996-0b5d8502d512.md) · *ft*
+- [Will Burnham call a snap election?](d0541f2b-f15c-4975-9c44-14f1dbd32b73.md) · *ft*
+- [FT Weekend Quiz: Salman Rushdie, J D Vance and Matt Bellamy](51a6217e-d2fe-4af0-afe0-3fb362fa9117.md) · *ft*
+- [FT Weekend Quiz solutions](39baf27a-909d-4654-9227-b56615c36037.md) · *ft*
+- [Former US intelligence chief Avril Haines: ‘Trump trusts his gut more than the expertise’](8f1030c3-9ad0-45b2-86bf-71d8dec27be4.md) · *ft*
+- [FT Weekend Magazine Crossword Number 812](186795d0-1ad6-49f7-a7ff-966552ea5c1b.md) · *ft*
 - [Bitget crypto exchange hit by $390mn hack](14aed3cb-492e-45c1-b217-869790b6130d.md) · *markets*
+- [Trump is not going to drop Canada](7c43f989-6902-4979-b36b-a6211930f4ce.md) · *ft*
+- [Private equity-backed Florida railway company Brightline files for bankruptcy](ad2f9563-7853-4a6a-b46c-fe6afeccbbc0.md) · *ft*
 - [Lawyers join microchips on the list of data centre must-haves](07a246f8-d81d-4b43-9aa3-16153fc0fac9.md) · *lex*
+- [UK graduates paying 50% more of university costs since 2012](82933f2b-84ec-467f-9bd0-b36b41a849cd.md) · *ft*
 - [Bill Gates warns AI could cause ‘a billion deaths’](1ade33b1-b5eb-43bb-9ee4-2272ec91fa5b.md) · *technology*
+- [Pope makes rare address at France’s Élysée Palace](1cc67221-b54e-4ff9-a499-01209c7999d8.md) · *ft*
 - [France’s Goncourt literary prize pulls novel over AI concerns](b002f3d7-1303-416b-aeab-d8bda1e40182.md) · *technology*
 - [FTAV’s Friday chart quiz](df673db6-ffef-4c06-b2d1-b9b4f1e43869.md) · *alphaville*
+- [English National Ballet’s Rhythm Riot shows flashes of brilliance](39a27b8c-db29-40ea-9945-db654fab128d.md) · *ft*
+- [Manchester City found guilty of breaching Premier League rules](2f820ff9-28c2-4e53-9948-6be009a8a23c.md) · *ft*
 - [What’s next for the global economy? You asked, we answered](db266f36-c6d3-4368-8633-290e2c35e54d.md) · *technology*
+- [Mozart’s first major opera — now with cocaine and Succession-like intrigue](cf93cd96-c0d2-4b87-951c-3795f010b7c9.md) · *ft*
+- [The case for talking to China is not a case for détente](08b4cf3d-3418-4159-b641-533fdb305d3e.md) · *ft*
+- [US Supreme Court lets Donald Trump vet voters’ immigration status](469c3f85-ee58-41ed-8289-33866a72549a.md) · *ft*
 - [What an AI maths breakthrough means for human discovery](f9d5e0af-0106-4909-a854-7bd69cbb74ab.md) · *ft-view*
 - [OK, so where are all these data centres?](4c3f75a2-c2f9-4ef7-9895-21daf5e92dfe.md) · *alphaville*
+- [Directors’ Deals: AstraZeneca’s Soriot in a major show of faith](4deafc9c-981b-4fd8-9f74-da0e8fce9651.md) · *ft*
 - [Bond ructions point to new danger zone in markets](4acbdc1f-d898-4966-b865-924470de0066.md) · *equities*
+- [Yields up](44ea845f-7048-4c98-b061-c9df7983af16.md) · *ft*
+- [Andy Burnham under pressure to signal shift on Labour’s EU ‘red lines’](a1614884-7c8c-4320-bf61-4eaaa8f6960b.md) · *ft*
 - [Soaring bond yields ‘not even close’ to cooling red-hot US economy, investors say](bcf0715b-4292-428e-80ec-e6702d430aa4.md) · *markets*
 - [Blackstone’s top private equity executive prepares exit for possible public service move](c1ab1254-bf38-43ca-aa22-02a09d6e2b73.md) · *markets*
 - [Walmart chief rules out personalised pricing as AI transforms retail](632e21a3-b889-4423-a1d9-be16b3e680bd.md) · *technology*
 - [OpenAI says governments among ‘dozens’ of organisations hacked by its agents](651024b1-d1ce-40c1-acae-a92c3505d3f1.md) · *technology*
+- [FT Crossword: Polymath number 1,406](5e812079-bc3d-49fb-90c9-c24d65670022.md) · *ft*
+- [Cape Town offers best-value winter sun for UK tourists, despite strength of rand](fb8c1290-c72a-4fb3-a3ea-c55cf86b00ff.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-03-25
 
-185 articles · [March 2026](../README.md)
+186 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,327](8402c413-99e1-4574-852f-53fac7228009.md) · *ft*
 - [Letter: Trump opens a Pandora’s box he cannot now close](7d413288-e488-4f16-8e61-c311a083f3b1.md) · *ft*
@@ -49,6 +49,7 @@
 - [We must not underestimate the peril for democracy](c4c1dc52-4e85-4eba-9ba3-e704a0827558.md) · *martin-wolf*
 - [Transcript: Gold hasn’t been acting like itself lately](1898c4ec-919b-4109-9cfb-298b84328fb3.md) · *ft*
 - [Bank of England not as hawkish as market thinks](5b82c64a-c6bf-4b43-bafb-b79780a6e99f.md) · *ft*
+- [Germany’s finance minister faces ‘Schröder moment’ amid regional election fallout](2fa03b48-a0cc-41be-a1a2-c0194a62fc7e.md) · *ft*
 - [Transcript: Private credit’s public reckoning](5efc5805-86bc-4be6-8e88-c389a39232ba.md) · *ft*
 - [FTAV’s further reading](7337008d-82e8-4374-94c9-11829b8d4037.md) · *alphaville*
 - [What’s moving long-term interest rates?](f213194f-9764-4367-89c3-e157b51e41a8.md) · *unhedged*

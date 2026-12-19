@@ -1,12 +1,13 @@
 # 2026-03-28
 
-105 articles · [March 2026](../README.md)
+108 articles · [March 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,380](0eb6772f-0386-4ecc-a7c6-d1831477954d.md) · *ft*
 - [FT Crossword: Number 18,330](012b0827-926f-47ff-8d04-f6fef39c30cf.md) · *ft*
 - [Letter: Faulty muscle memory](abc1cb77-cce7-4a88-b5ee-c545fbef9222.md) · *ft*
 - [Letter: The gap in your egg map](4cd2380d-ea7f-4d31-ac16-982fdb851fd7.md) · *ft*
 - [Letter: English boarding schools and Catholic Emancipation](ed07b970-4752-421c-80a8-9e3885d050e7.md) · *ft*
+- [Letter: McSweeney’s ‘misfortune’](f9fd22a3-ce7e-466d-91ae-e56165a6d88a.md) · *ft*
 - [Letter: The dangers of escalation](0c1a82de-aa6c-4557-afe9-190688797218.md) · *ft*
 - [Letter: The touching banalities of life under the bombs](64034520-e0f8-49ba-b08c-0624e180abec.md) · *ft*
 - [Letter: How international law solved two Baltic disputes](26e4a4b6-e320-44c1-8317-ae4bcb7a3944.md) · *ft*
@@ -29,6 +30,7 @@
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](56f690ae-5534-498f-b3bc-dba549b38749.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](5db75681-cdba-4361-a1fe-fdca669ebd5a.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](64a1a2bb-a994-4845-8765-eb5dd8dcb112.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](66268e44-65c7-44a7-b59c-c033d613850d.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](69abd19d-0c26-43ce-91d3-918c15efb1fd.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](6f9cb65b-af40-4056-b233-aa970a0515ec.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](71a81449-4999-4dc9-bd16-9d38e64c9158.md) · *ft*
@@ -56,6 +58,7 @@
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](e2b3c49f-b247-4fa6-935b-16619b01758a.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](e349ff61-383c-401e-8648-24b34a96873a.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](e688a06c-bbab-4760-a00a-d7743a34eac1.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](eaa81c06-8817-4258-be81-37e3260effeb.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](edba1c8a-faac-487b-b640-c517ec06dd28.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](f54c044e-e665-46df-9ff3-26b1dab4e706.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](fb8e7f66-5d46-463c-88c3-c530b5ee2295.md) · *ft*

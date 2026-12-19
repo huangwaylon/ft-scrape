@@ -1,6 +1,6 @@
 # 2026-03-16
 
-182 articles · [March 2026](../README.md)
+188 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,319](8d42cedf-0f38-4268-9ea9-bc23dbcefc44.md) · *ft*
 - [MPs and peers call for major review of UK financial regulation](4dd35bfc-0ff1-4d4f-a8f9-6feb5ce0bdcc.md) · *markets*
@@ -40,6 +40,7 @@
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](69dc9033-5a4d-43d3-b17a-50dabe5ac7ef.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](6a1b6194-dea8-40b3-a2bf-75d57330847a.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](6d274b13-1006-45c2-81e4-11741aba2add.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](76c8248d-24fe-43fc-a0ba-8ecd1f2716d7.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](78e5d80b-7fad-4d89-b53f-c9fb2d95bc5b.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](7be74ea2-034a-4afe-8966-ae42b4c7b11d.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](875c1f8b-4d18-4115-9dfb-4f53abb426fa.md) · *ft*
@@ -84,6 +85,7 @@
 - [China’s economy rebounded ahead of Iran crisis](660df1e6-0ab4-47ac-9c2f-dd0ed659b647.md) · *ft*
 - [School IB business management class: European alternatives to Visa and Mastercard ‘urgently’ needed, says banking chief](fd6c561a-2d23-4527-8a00-2803ab2eea20.md) · *ft*
 - [School sociology class: Rachel Reeves to slow down increase to youth minimum wage](e90e03b6-ab8a-43bc-8488-dab35ad7db5b.md) · *ft*
+- [‘One Battle After Another’ wins Best Picture at Oscars](64c90d4e-e2cc-41b5-b8c5-ca55e3c612b3.md) · *ft*
 - [School politics class: Government overcomes backbench rebellion to pass jury plan](1ef098b2-a654-4f97-ab40-0373053cabb4.md) · *ft*
 - [Introducing Untold: Opus Dei](2ce91b88-2d4b-42f9-ba85-53df59fa359a.md) · *ft*
 - [New York’s textile scene is having a moment](bf746680-277c-4cca-afa8-e395c19953f3.md) · *ft*
@@ -97,6 +99,7 @@
 - [Accountancy’s partnership pipeline risks running dry](4672e688-19b2-4fd9-9cd9-e18f50d6141d.md) · *ft*
 - [Rising prices push US car ownership costs to breaking point](faf8a545-5116-43aa-b60d-5bd932018f8a.md) · *ft*
 - [Online MBAs and EMBAs triumph with more experienced students](4d30b8d9-2803-4806-9823-d20388f415c9.md) · *ft*
+- [The cost of America’s sports betting habit](64bacf9f-bf9e-4190-9fad-97fe3a2ded4d.md) · *ft*
 - [Big bargains and ‘white knuckle’ buying: inside the rise of TJ Maxx](9c8c7b85-818f-4901-ab7a-e176308fb770.md) · *ft*
 - [AI poses risk of surge in cheating in online MBA programmes](b51ea512-e39d-4a20-95e3-21fe36ffca27.md) · *technology*
 - [IE Business School seizes top spot in FT’s Online MBA ranking](c54aa376-d66d-42db-a0e7-b327ff231472.md) · *ft*
@@ -154,6 +157,7 @@
 - [And the FTAV charts quiz winner isn’t…](c6261c0c-40e1-42ed-a0fd-774b989d6e5a.md) · *alphaville*
 - [Chelsea FC fined £10mn for secret payments during Abramovich era](e2050394-5d4c-458f-bf3b-7b1358c19d17.md) · *ft*
 - [Race for fusion intensifies as UK opens flagship project to investors](b21a5e34-b5d3-4462-a30a-7704b7b520bd.md) · *ft*
+- [Why Donald Trump is obsessed with this Chicago-based shoe label](b6544f19-06e2-4efe-8a77-30591ed74b99.md) · *ft*
 - [UK plans to curb powers of financial services watchdog](3a65980c-fda6-4ed0-bb84-b14675443beb.md) · *markets*
 - [Poland to use EU money for drone defence despite president’s veto](954710e7-2c15-4ec9-9e84-b28d323eb898.md) · *ft*
 - [Chess: Edinburgh schoolboy, 15, upsets English favourites to win British Rapidplay](d7c34db8-e0ae-4d3c-b93a-1d8770818ea4.md) · *ft*
@@ -179,8 +183,10 @@
 - [EY executive takes another top post at US audit regulator](f1896ef0-021d-4319-bdd9-c3d1ce64f3cf.md) · *markets*
 - [US says two of its three Gulf-based minesweepers are in Malaysia](e8c8e0f3-2561-4617-8957-70b5db08510e.md) · *ft*
 - [Angela Rayner aims to reassure investors with City charm offensive](a1ff7cdd-1ba9-422b-8890-8445d97796b3.md) · *ft*
+- [‘Millionaires’ factory’ Macquarie finds next lucrative target on its doorstep](ef13f723-630f-407c-8997-eb5f3905d2c0.md) · *ft*
 - [US diesel prices soar to almost $5 as Iran war pinches global supplies](978ce866-76a3-47b2-9219-9ee8ec0e587c.md) · *markets*
 - [The SEC is looking for a new head of ‘enforcement’](964c6b34-0102-4378-bf5f-5e6e5809a2bc.md) · *alphaville*
 - [Congress may have picked on the wrong brokerage](e2e9b37a-ab77-4ac1-9aa9-c1c5cf7f47bc.md) · *alphaville*
+- [Donald Trump asks to postpone summit with China’s Xi Jinping due to Iran war](be66297c-dd84-4dc8-914b-698e46261b0a.md) · *ft*
 - [FirstFT: European allies reject Donald Trump’s Hormuz armada demand](5e3ce0c4-aa25-46f7-995b-395804768557.md) · *ft*
 - [Reeves to say she will back compulsory purchase powers for Oxford-Cambridge corridor](3c4e8071-808c-458f-ad2a-76c6bc167878.md) · *technology*

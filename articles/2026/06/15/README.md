@@ -1,9 +1,12 @@
 # 2026-06-15
 
-97 articles · [June 2026](../README.md)
+114 articles · [June 2026](../README.md)
 
 - [Correction: SpaceX’s Starship](6aa79607-7327-4bbf-89a9-94e3429f06ef.md) · *ft*
+- [Letter: Reversing Brexit — why the conditions look right](0769e79f-1f54-4c87-b077-08d9e70120f6.md) · *martin-wolf*
 - [Letter: In the end productivity is more than a measurement](658dec10-5f09-437b-9b39-6a48a577a158.md) · *ft*
+- [Letter: Our blind faith in an East African groundnut scheme](76f0b472-ecff-45da-b112-c312d9c3606e.md) · *ft*
+- [Letter: What happens once you give AI agents legal identity](9451b5e9-035e-46e4-bafd-ede04dd13d8b.md) · *ft*
 - [Letter: Targeting Woodford feels like FCA points-scoring](c4d7501f-cba6-47e9-9356-8c17cfffcd87.md) · *ft*
 - [Letter: Enzo Ferrari’s anvil](81d6bd3f-f95d-44d7-9f2b-226e44b6dab0.md) · *ft*
 - [Letter: The rich will always use the tax code to their advantage](7afa6769-d318-4d46-99db-c790fec396d2.md) · *ft*
@@ -33,15 +36,19 @@
 - [‘Time kills a deal’ more than ever in a slow housing market](721a73f2-a155-4fdb-af3d-7485a42cb610.md) · *ft*
 - [James Perse made the perfect T-shirt. Now he’s selling the lifestyle to match](3193c902-f3a6-49da-b905-02273617b732.md) · *ft*
 - [The winners of Brexit](0a4b2f49-71aa-4728-846a-48a82747dfaa.md) · *ft*
+- [Call for entries: UK’s leading management consultants 2027](cc0c2045-1b53-4ea7-b129-079ce7ce49b7.md) · *ft*
 - [eToro exploring acquisitions amid push into traditional banking services](9777caf3-bc14-487b-a379-f75f870e8474.md) · *markets*
 - [The populist case for ending easy money now](285ea07c-9781-44c8-ae22-55c1fd93af55.md) · *ft*
+- [‘It burns Jeff up’: Blue Origin’s rivalry with SpaceX](00db424b-be85-404f-a083-59ad551ad20d.md) · *ft*
 - [Stocks surge as US-Iran deal ignites global rally](8a6849de-b27c-4680-a80d-42b85b0e77eb.md) · *equities*
 - [Britain’s return to the EU is only a matter of time](37af5cdb-b7f6-42c9-8ad2-b2ef759e5cf8.md) · *ft*
 - [Legal AI start-up Legora to double headcount](51b43d91-ae82-4142-9ff6-3252720e2906.md) · *technology*
 - [Lessons from Ireland’s Revolut revolution](d46d909c-f7b1-4f3a-b953-61ce1516096b.md) · *markets*
 - [BBC news teams to lose hundreds of jobs in radical downsizing](630c8ade-472e-4b6b-9075-5c20c964357a.md) · *ft*
+- [Olivia Rodrigo’s new album proves pop can still surprise](d0f4b7e0-6fba-472b-96ec-09ba921c25c3.md) · *ft*
 - [The inescapable return of an old financial framework](3d2d7f0f-3f74-42c8-a5f2-6edada85673a.md) · *markets*
 - [Anxieties over inflation risk mount ahead of Bank of England rate-setting decision](5a3ec700-da75-4be9-ae48-88b31fc30256.md) · *ft*
+- [How UniCredit won support for its lowball Commerzbank bid](ba1f26e3-365f-44a9-978b-70dbf8985212.md) · *ft*
 - [Ukrainian drone campaign chokes Moscow’s lifeline to Crimea](0ea7f48c-172c-443f-9896-1e77c2a8d065.md) · *ft*
 - [Transcript: US, Iran agree ceasefire deal as Trump heads to G7 summit](49314518-bdda-434a-a3d0-f7a4fe250015.md) · *ft*
 - [How SpaceX hit its $2tn valuation](efa5d392-572f-4fb9-acb4-4b2a48824c9a.md) · *ft*
@@ -49,6 +56,7 @@
 - [The spectacle of SpaceX trumps DCF models](de6e6cc8-81e7-4d06-96e4-1919e33847c4.md) · *alphaville*
 - [SpaceX: no crying at the casino](8e4af8b4-34df-427d-9ae5-0944c3bc2ad7.md) · *unhedged*
 - [FTAV’s further reading](095139f6-b310-4321-8c6a-b0e634a5023b.md) · *alphaville*
+- [Silicon Warsh chairs his first FOMC meeting](7f2fd9ce-d6e4-48b9-ab9e-09af25025eaf.md) · *ft*
 - [China summons Walmart chain Sam’s Club over food safety issues](d6906175-52f0-4d37-8ee4-748637fa510b.md) · *ft*
 - [Russia damages historic Kyiv cathedral in massive missile strike](fd7bb364-f9a3-4935-805d-27c5f4648b1a.md) · *ft*
 - [Elliott presses Bunzl for buybacks after building stake](67e6fdd2-f4ff-4813-88e5-04a82f558338.md) · *equities*
@@ -56,6 +64,8 @@
 - [The Iran war in seven charts](f09468d7-a3c4-4956-9a54-9584501bdda3.md) · *ft*
 - [Social media ban reveals Keir Starmer’s coherence problem](45414f93-7896-4322-8669-f1d869f688ab.md) · *technology*
 - [Losers in ‘creditor-on-creditor violence’ left with crumbs](9936ccbf-1b7f-48e2-9c09-8eea8ea574b0.md) · *markets*
+- [Investor support for executive pay rises even as awards rocket](31c38563-28f1-44a3-9ecf-2b5a802f8209.md) · *ft*
+- [Let’s get digital – watches go back to the future](1e706182-9fcb-455e-9cff-f6f5d7c79591.md) · *ft*
 - [Iran deal leaves Donald Trump fighting a war at home](306284ac-0551-4c36-8299-cfd7fb7f4f52.md) · *ft*
 - [A fragile Iran peace follows a war without victors](95008806-065f-40a6-a487-41824a403d94.md) · *ft*
 - [School sociology class: Parents force Starmer into embracing social media ban](34bdc0b5-119b-4281-811b-f82e24ded93d.md) · *ft*
@@ -65,7 +75,10 @@
 - [Global imbalances need not lead to trade wars](0e78efc2-4b88-4810-84dc-97d157eaa11a.md) · *ft*
 - [Best summer books of 2026: Art, Architecture and Gardens](111dda37-0072-4e1e-95d6-27033c97b685.md) · *ft*
 - [How Sigmund Freud transformed modern art](b8c83ccd-c0fa-422f-9036-c3ab6d59fc3b.md) · *ft*
+- [Monetary Policy Radar preview: BoJ’s June meeting](037073f3-2055-4a00-8f23-aff3ccfb0800.md) · *ft*
+- [Roy Hattersley, Labour politician and writer, 1932-2026](3373c649-cda9-4cbd-b3b6-fe93f8b35bad.md) · *ft*
 - [Fox to acquire streaming platform Roku for $22bn](9be374f2-3c20-435c-86a9-d919b0bf973b.md) · *technology*
+- [The world’s middle powers struggle to chart an independent course](0bf80399-d1b9-43da-a3c5-8bdf29e65c19.md) · *martin-wolf*
 - [France in talks with UAE as defence plans with Germany fall apart](ba5407fb-bbff-4606-ace7-c0664bebb2cd.md) · *ft*
 - [Arson targeting Keir Starmer properties originated in Russia](dd79d6eb-44e4-4365-8c6e-a4fd64b211c8.md) · *technology*
 - [How will the UK’s social media ban work?](3759c05f-176e-44b0-989e-c5e9511ab825.md) · *technology*
@@ -74,6 +87,7 @@
 - [Your opening repertoire — and how I got my best result in international chess](c9d8173f-d188-4261-bd22-62eecd945d11.md) · *ft*
 - [Graham Platner and the politics of authenticity](69c6f513-21d5-4ff1-b999-869974e84670.md) · *ft*
 - [Best summer books of 2026: Music](33cda00b-63c2-4704-9c40-7f1377814792.md) · *ft*
+- [Benjamin Netanyahu faces domestic backlash over US-Iran deal](9a6886c8-2ab3-4341-a5e6-a6cfc1be7386.md) · *ft*
 - [FT Alphaville’s AI Prediction World Cup — update](ce992051-05f4-40cd-a515-1ccd615f9e40.md) · *alphaville*
 - [UK would be blocked from rejoining ‘wounded’ EU, says Jean-Claude Juncker](48a47a39-6365-4368-acbe-fcf2f6e368b8.md) · *ft*
 - [Chipmaker Nvidia seeks to raise over $25bn in first bond deal since 2021](c0e7cc58-e309-4f47-b466-d577c06cbeec.md) · *markets*
@@ -90,10 +104,13 @@
 - [How the US-Iran deal came together](adb68e67-3d04-4a60-af30-dd9b1faee62b.md) · *ft*
 - [Average US petrol price falls below $4 on deal to reopen Strait of Hormuz](ff17e2a2-7744-4e19-9e1d-23bc5892191c.md) · *markets*
 - [Can the market rally continue? You asked, Rob Armstrong and Katie Martin answered](248b1364-6972-4fdb-8d16-e9095b539cc0.md) · *ft*
+- [Trump administration considers $300bn fund for Iran if deal is upheld](088c14d3-f708-44d8-a306-7996aa5211de.md) · *ft*
 - [ConocoPhillips set to sign deal with Syria to revive gas production](d63c5138-bf81-4c7d-b39a-434499d09c8f.md) · *markets*
+- [US billionaire owners of Crystal Palace explore sale](4b9d3f9e-822f-478f-9b65-c22ba719950e.md) · *ft*
 - [FirstFT: $300bn reconstruction fund to rebuild Iran](b6cbba15-9b4e-44ef-84e4-e5a5f031df36.md) · *ft*
 - [FT Crossword: Number 18,401](f8e769ae-3cc4-44c8-80f6-3b622ae3b5e7.md) · *ft*
 - [Clarification: Sagittarius A*](ff85b53a-99ef-4e4f-b3ca-68a87f9a898c.md) · *ft*
+- [Correction: Redalpine](6c4ac98e-bc39-4eec-bf96-d7c1834fa08f.md) · *ft*
 - [Environment secretary casts doubt on £10bn Thames Water rescue](9d9cc597-fdbf-4466-86ae-0bdcefbaf80e.md) · *ft*
 - [Letter: AI-assisted coding’s meaningless metrics](734d7178-94a7-4139-918d-7df9f4df4b65.md) · *ft*
 - [Letter: What Unilever’s chair said about quarterly reporting](950b3f22-2d3e-4147-a3e0-3eb8f2623456.md) · *ft*

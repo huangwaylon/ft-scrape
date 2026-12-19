@@ -1,10 +1,23 @@
 # 2026-09-12
 
-17 articles · [September 2026](../README.md)
+38 articles · [September 2026](../README.md)
 
+- [Letter: Some office influencers keep shtum for a reason](e19546a0-2321-4b40-81fb-5cd5f8b47b6d.md) · *ft*
+- [Letter: Is Austin weirder since Big Tech’s arrival?](7e335e13-ccf3-4f54-b762-4ff46a5f563a.md) · *ft*
+- [Letter: Imagine my horror at seeing AI’s rash of dashes](25c9bc21-5b0f-4857-8c56-51343e4b688a.md) · *ft*
+- [Letter: Reform UK policy chief’s remarkable ignorance](e386aab2-14b2-4c72-b82c-da8d000a5efd.md) · *ft*
 - [Why Dante put bankers in hell and James Joyce didn't](a54c23ee-c144-4dc6-9cc9-0a52efe6c40d.md) · *gillian-tett*
+- [The offbeat remaking of Singapore’s Jalan Besar](a510fe42-691c-423f-959e-c47de34bf40f.md) · *ft*
+- [The end of Up — factual TV’s towering achievement](04b6e9e3-d844-4bdf-8ab5-86b0f4f4ec95.md) · *ft*
 - [How can we fix the finances of Gen Z?](a6c5578b-08ae-4134-8e4b-832f28bcfcdb.md) · *markets*
+- [Hard to Handle — the posthumous single that invited the world to party](cebd279a-837b-4ab4-94f3-6c534f7d628f.md) · *ft*
+- [The magic of Margate](177127f0-179b-4d09-be81-949c08bf7f50.md) · *ft*
+- [Paul Theroux: ‘I’m not an angry old man. I just feel lucky. I still feel vital’](9f13dbee-f504-4861-bae3-d687e379ea12.md) · *ft*
+- [Reuben brothers donated office space to Reform candidate for London mayor](2a37eff5-43bd-42c4-822b-af03f8fe4788.md) · *ft*
 - [The civil war in Data Centre Alley](b275be74-6841-4f84-ac24-f2b121f5b9ea.md) · *technology*
+- [The Ritz-Carlton purge, a $1.3bn demand and nine years trapped in Saudi Arabia](50f38214-3a0a-4d6f-9838-c93611d21a0c.md) · *ft*
+- [House & Home City Living Special 2026](25438bb7-3743-4c91-9816-b84306bc4f83.md) · *ft*
+- [Africa redraws the map](8295eeea-0114-4de2-b250-0a1f4b3b544f.md) · *ft*
 - [The perils of prediction markets](34a0b3fa-1cd4-4743-8e28-3996836610ca.md) · *markets*
 - [Joseph Stiglitz’s ‘progressive AI agenda’ for the economy](49c0e553-c439-47cf-a2a0-22e729ed77ef.md) · *technology*
 - [Booming Brics payments systems seek more cross-border links](294b1de0-b055-4703-b3f6-975f179aad54.md) · *markets*
@@ -12,10 +25,18 @@
 - [European investment in LatAm stocks hits 15-year peak](6a5f7e88-d778-41d7-b53d-d9ac49f52f99.md) · *equities*
 - [Exorbitant tennis tickets are the price of the sport’s success](ac02d67e-4576-48d9-b50f-69b38294ae67.md) · *lex*
 - [South Korea arms itself to protect chip secrets from foreign spies](6fa49d3c-e7b9-4bcd-9eb1-b737ff0c552e.md) · *technology*
+- [Why the British glass industry could be Number 10 North’s first major test](4ee10e45-072d-40bc-a773-bcaa5539c7af.md) · *ft*
 - [High oil prices could force ECB to raise rates further, warns top policymaker](a83e620a-bb72-478a-ac77-10635ec653bd.md) · *markets*
 - [Nick Train’s trust offers buyback in bid to boost weak share price](36dbe7cd-baa9-4474-9d31-14af67278a14.md) · *markets*
 - [Windshield megadeal could fix Europe’s broken IPO window](0e25f645-4e80-4299-a6b6-c09c7d459871.md) · *markets*
+- [We are setting up a generation to fail at school](724f8ecb-1e2b-4c7f-bbb6-14239abd50dd.md) · *ft*
+- [LIV Golf’s bleak future shifts to the courtroom](d5584fd7-cc24-4d3e-813f-c65f041e2d0e.md) · *ft*
 - [Chart of the Week: the long shadow of quantitative easing](be8d08d3-e3c1-413c-ab6e-5a38b19ce4b6.md) · *unhedged*
+- [Trump says united Ireland ‘inevitable’ and ‘a very cool thing’](70bd4f6c-a5f4-4e59-b773-614f0a5efd58.md) · *ft*
 - [India’s central bank tells Tata Sons to take conglomerate public](6a173e7c-cfe8-4ab8-8c8f-b90871cc907e.md) · *markets*
 - [Larry Ellison cancels $7.5bn Oracle share sale](05e61eb8-9273-4b9a-a356-47f525b7d506.md) · *technology*
 - [Rivals Altman and Musk rally behind Dario Amodei’s call for an AI slowdown](31220b59-b0c6-401c-a146-2b7b5d138837.md) · *technology*
+- [School economics class: Protecting Tower of London views would make skyscrapers unviable, City warns](53b44d0a-d5e5-49bc-b381-b0e515bf7b74.md) · *ft*
+- [School economics class: The best, worst and strangest ways AI is really being used at work](2dca32c6-3c00-448d-9729-4fbdb7acee3c.md) · *ft*
+- [US High School Economics class: US government debt hits $40tn as borrowing rises at historic rate](b9d4c8aa-a18d-4afa-8837-33bcf6e628f0.md) · *ft*
+- [Sunday Number 162: Numbers Puzzle](b54ab9a3-9245-4aaf-a219-86261e33b772.md) · *ft*

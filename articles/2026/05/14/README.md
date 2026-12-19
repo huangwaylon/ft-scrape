@@ -1,6 +1,6 @@
 # 2026-05-14
 
-136 articles · [May 2026](../README.md)
+162 articles · [May 2026](../README.md)
 
 - [Nigel Farage faces parliamentary investigation over undeclared £5m gift](4a6382c1-186f-4657-9b5f-49ad67d32b3f.md) · *ft*
 - [Private equity cools on India amid lofty prices and economic jitters](e587528e-bc99-4c53-bd72-022e5fa4ec0a.md) · *markets*
@@ -25,9 +25,12 @@
 - [EDF: Europe’s nuclear hope](4c48679b-edc3-4f81-b5be-9768fa2e63e5.md) · *ft*
 - [A note from Trump and Xi’s couples therapist](dffabcfd-8018-4c9e-b4ca-b93f82358c8b.md) · *ft*
 - [The Christophers film review — Ian McKellen and Michaela Coel have superb chemistry in art-fake comedy](9dda2b7d-20ba-4fe8-9934-455ecbee40e9.md) · *ft*
+- [Wes Streeting: the confident performer with a mixed record of reform](211a8f21-afd5-41c7-bb1d-afcbdabcf030.md) · *ft*
+- [The luxury industry’s many contradictions](ae084426-5991-4b43-80bc-8ecb6e0f9bb5.md) · *ft*
 - [Ukraine arms maker launches satellites to cut reliance on US](06570a4f-b5c0-473a-b8fe-3275b9f7d543.md) · *technology*
 - [Bank of England set to water down stablecoin rules after industry pressure](8a17d769-4e8a-4655-8aec-a683e7147322.md) · *markets*
 - [Self-report fraud and walk free, New York prosecutors tell Wall Street](6344b5be-e48c-48b8-8fea-d86e6c4c4aec.md) · *markets*
+- [Artist Zineb Sedira on her love letter to African cinema](0fec5d94-c9bf-4f6e-acf2-0a3bb5e61180.md) · *ft*
 - [UK’s financial ambulance-chasers are running out of road](22770250-aac7-4a41-a910-a17cee9f7d13.md) · *markets*
 - [How Walmart is taking over empty drugstores to speed up deliveries](2f3c18ef-0665-42d5-ac22-2b9db71f6978.md) · *ft*
 - [Transcript: Germany’s far-right boosted by stance against Iran war](6a954bb4-b1ea-4156-9770-a767f55fcb2e.md) · *ft*
@@ -46,33 +49,49 @@
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](0a3d37a9-26d3-4e77-bb88-67039f35faa1.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](0dd43396-148f-4c48-a898-436aa7b15513.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](176dab91-522e-4d06-a4b6-a0f8e0f35fc0.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](2dca5cac-21a6-4a8e-9678-6c457553b16f.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](42807260-cb74-4bb1-810b-ca5faf12eb24.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](558bacd1-dd7d-48c9-8e1b-c8a376e88185.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](5c1458f1-52f0-4e66-9ee1-003103a3648f.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](5c5f7b59-a039-4a3c-8501-ada4b484a4bb.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](5da56e96-49dc-4367-b4ff-3164e6953e29.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](658ed2ac-f845-4b1c-a0c1-66f0af8cc8e5.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](6cb4042a-5eb3-4d0a-bfbd-87a49d100de9.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](7a9b3150-69ff-41bf-a16b-4753ebd09657.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](802bcaa5-bdbd-40ef-8cf1-264d6a069714.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](8303580f-27f3-4b85-addf-9b9cce014b96.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](876e5002-7459-46e8-ba3f-86ab5f87e068.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](89b34c2e-9d8e-4aa1-8ea8-cada1f836139.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](8b789428-e5ad-471d-92d2-fcdadc5b40b1.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](91faeeb8-b179-4e01-ba55-a0cef138beaa.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](96b424bc-2ee7-4575-a047-882f1c6cdb82.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](9c399857-9089-431e-b22d-7ff49b369618.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](a281bf24-b41c-4ccb-9b3b-94c157b632be.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](a86ba4bd-9967-4ba2-a6ab-71e4c20edb6e.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](ad55243c-91b3-46d4-90bd-b9ad1e174c8d.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](b5bc2d08-d126-4d96-9bb1-ae19c24a2e75.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](b9b578c9-2c65-46ce-b6b6-c6c1193a4616.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](c2a2dd80-d599-4b56-b5ab-76608eeb00bf.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](c5e84395-6fe3-4e4a-a199-00738dac0031.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](c7629cfd-493e-44b8-a7e9-d8435b8aea53.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](e15b1384-61f5-4f8f-8c09-d090e9b30e1d.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](e4c46035-5de9-4d45-9e6b-e3217a899f2b.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](e816d956-aaed-4684-aa7f-e4de76bdcd97.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](e8383d83-abb0-4879-b421-92ed7c4a70e7.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](f61db208-7351-4aa5-ab5b-72b30fa79047.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](f63fac2a-9c60-40b5-8675-7791a8ddc642.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](f87c315f-0053-40b0-bfdb-0bac45474679.md) · *ft*
+- [Starmer crisis day 4 as it happened: premier appoints new health secretary](fe790236-589f-4ca5-b2a9-655f5160c5c3.md) · *ft*
 - [UK economy grew 0.6% in first quarter despite Middle East energy crisis](c27cc9ec-efe5-4227-9f34-edadea11003b.md) · *ft*
 - [Xi Jinping tells Nvidia, Tesla and Apple CEOs that China will ‘open wider’](013a9dd3-8835-4a0e-839e-ca8ed539233d.md) · *ft*
+- [Russia pummels Ukraine with missiles and drones as ceasefire collapses](813e84b3-65af-4182-a015-8c93ab806045.md) · *ft*
 - [Swap lines are geopolitical infrastructure](615dc4c4-70c4-40e9-b927-2e2324c1f8a3.md) · *alphaville*
+- [UK first-quarter GDP gives Bank of England no urgency to cut rates](f691fcb4-a784-4de5-84b8-fadffa58cb4f.md) · *ft*
 - [3i shares tumble after sales growth slows at discount retailer Action](21708cbd-921c-4f60-96dc-d99c6b833a28.md) · *markets*
 - [Burberry returns to profit as turnaround gains ground](6daed965-3010-4e0c-aa09-c99725472851.md) · *ft*
 - [Angela Rayner says she has been cleared over tax affairs](674745b6-b0e2-434e-93a3-3afab34010b6.md) · *ft*
 - [UK landlord Landsec says occupancy levels at 20-year high](ffd4951c-b623-4ad3-bfde-562f2207c8e0.md) · *ft*
+- [Vessel seized off UAE coast and heading for Iran](794e619a-1b45-4d15-83fb-15299ac7de06.md) · *ft*
 - [War disruption grows and data centres go to space](85a5794f-d72b-41eb-85be-ad68c8ba08a7.md) · *technology*
 - [Keir Starmer’s fate hinges on individual acts of nerve](ca837beb-8e4a-4bec-983f-3e860befab1f.md) · *ft*
 - [Revolut prepares to launch private bank as it woos wealthy](4cb8fd3d-b981-4323-b1ab-a75f7542b305.md) · *markets*
@@ -92,12 +111,15 @@
 - [Britain isn’t ungovernable. It’s just been badly governed](e885a94e-a233-4f7d-a33c-6044cde41128.md) · *ft*
 - [Is an AI spending plateau on the horizon?](7b3f3142-c0f1-47a9-a011-15897dfe50d8.md) · *technology*
 - [Dutton Ranch TV review — Yellowstone sequel serves up full-bodied soapy fun](79b1cd82-97fb-42b9-bb8a-4e0ea7532d37.md) · *ft*
+- [Palestinian president Abbas moves to tighten grip with role for son](6bf3087b-df99-4c53-b4a5-be27cb97d28c.md) · *ft*
 - [Klarna breaks even for first time since blockbuster New York IPO](86b2c7fd-a377-454e-82db-65e2c7cd2537.md) · *markets*
 - [AI desperately needs more adult supervision](03006ba6-4309-4aab-bd0f-275ba608fe5f.md) · *technology*
 - [Uprising — Tahmima Anam’s novel of rebellion is her finest to date](f6555252-3aaa-4b83-b43f-cbdfb873c185.md) · *ft*
+- [Paul Simon continues his magnificent return from retirement at London’s Royal Albert Hall — review](995cc473-4c3b-47fe-a12d-de819c609b74.md) · *ft*
 - [China warns UK over nationalisation of British Steel](8761aa1d-2258-4888-b40d-c22a024bda05.md) · *ft*
 - [UK first-quarter growth ‘probably part illusion’, analysts warn](d53546c2-37e9-46d0-8fe9-c9120d0aac6e.md) · *ft*
 - [Kevin Warsh’s confirmation ends turbulent contest for Fed chair](afb57ddb-ace0-44b6-a083-d4c4232a9b2d.md) · *martin-wolf*
+- [Renault’s European manufacturing better than China’s, chief says](1f3f5ee7-6252-4b07-8bce-d0a25ac43dfc.md) · *ft*
 - [Tate & Lyle shares leap after £2.7bn Ingredion takeover bid](eb5eb26f-8780-41ad-af12-2b7783c82546.md) · *ft*
 - [China’s Weichai ousts management at Italian yachtmaker](925c5b51-6627-4959-b21c-e1d169f6b9bd.md) · *ft*
 - [UK halves funding to flagship global climate fund](98dc9a60-3260-43b4-abab-356bd5a8b41c.md) · *ft*
@@ -106,6 +128,7 @@
 - [Turkey scraps inflation target as economic strains deepen](a3ce446a-0ae7-42ce-8bb7-c98e26c5e6cf.md) · *markets*
 - [Donald Trump’s China trip melds corporate interests and communist pomp](d555a25b-9373-4dab-9cf3-44de9b52df1b.md) · *ft*
 - [US audit regulator weighs deep cuts in Trump administration overhaul](f5c56c66-2896-4ef1-9a6a-49c59e76f23e.md) · *markets*
+- [Vladimir Putin replaces critic in region bordering Ukraine](335403c3-af59-4a25-acb4-a3d06510f844.md) · *ft*
 - [El Niño is not the real problem here](24a2d2f6-0846-477f-b066-f7075c69c7c4.md) · *ft*
 - [Estée Lauder heir hands gallery and $135mn Klimt to Metropolitan Museum](db016b61-ab18-4fa0-837d-46e4e04debb8.md) · *ft*
 - [Robert Jenrick’s wife was lawyer for donor at centre of illicit funding row](53e6f32b-0763-4a7f-b64f-a32045e5ebc6.md) · *ft*
@@ -118,8 +141,10 @@
 - [Made in America — Tulsa Ballet make their UK debut in lively mixed bill show](92ad56a3-c2f9-4968-9b7e-20b5f6ce8f60.md) · *ft*
 - [Orphan film review — historical drama grapples with cruel realities](f4e66c32-3b48-43e6-aae7-312efb032a55.md) · *ft*
 - [Normal film review — Bob Odenkirk goes full John Wick in shoot-’em-up comedy](5f334e79-3b55-478e-9c19-fe897f1c3c15.md) · *ft*
+- [Weimar, the cultural beacon swept up in the storm of the Third Reich](92acb119-df09-42f6-b584-5104f5478a3c.md) · *ft*
 - [Trump should go for ‘no deal’ in Beijing](a045be5d-ade6-4626-ad2f-54c7f393ff8f.md) · *ft*
 - [Lebanon and Israel to meet in Washington as ceasefire nears end](76548d0a-6d22-495e-86cb-a9ba98016a58.md) · *ft*
+- [Who is Andy Burnham, Labour’s charismatic chameleon?](9dd44b54-2271-4687-a146-064f35fe9936.md) · *ft*
 - [Jaguar Land Rover swings to an annual loss after cyber attack and US tariffs](91664edf-d2bd-498b-bbdc-dfc3a26d7dfc.md) · *ft*
 - [Israeli leaders threaten New York Times with lawsuit](ca42599f-2365-4b38-ace1-4eb7725b2e5b.md) · *ft*
 - [Burberry tried to be Louis Vuitton; it should aim lower](dc8b27fa-6d6e-45a8-b2ff-8edda94e2d68.md) · *lex*
@@ -130,6 +155,7 @@
 - [Why Labour cannot ignore the gilt market](1db8726d-e3a6-4c70-88d9-f981621093ad.md) · *markets*
 - [SEC settles Adani case as US authorities move to end actions against Asia’s richest man](4d9bfc38-9f14-42a5-8962-6f6ce83f3eb0.md) · *markets*
 - [OpenAI considering legal action against Apple over iPhone AI deal](e6505cf8-9e86-4053-bd34-6ed376c74443.md) · *technology*
+- [Banks line up to back hospitality billionaire Tilman Fertitta’s deal for Caesars Entertainment](56c1d9a0-54c5-4dfd-abda-aec0085fb0e6.md) · *ft*
 - [What’s bothering bonds?](3c123961-58ae-40bf-8dc8-b6a6c85d2577.md) · *markets*
 - [Starmer braces for leadership challenge by Burnham](97767e7d-6697-4249-98d7-47ed1d94ea76.md) · *ft*
 - [FirstFT: Iran dominates second day of Trump-Xi talks](cb8f72d6-8798-412a-9b4d-db777f2b6c72.md) · *gillian-tett*

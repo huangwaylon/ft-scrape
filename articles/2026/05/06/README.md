@@ -1,6 +1,6 @@
 # 2026-05-06
 
-148 articles · [May 2026](../README.md)
+156 articles · [May 2026](../README.md)
 
 - [Letter: Invidious comparisons with the cult of FDR](7f570542-c860-40f3-97b4-8bb2bcff24c4.md) · *ft*
 - [Letter: The 4Ps marketing mix](ca1ec5f8-a57e-4778-af26-05e2d1cd31f5.md) · *ft*
@@ -14,6 +14,7 @@
 - [Iran unleashes new wave of drone and missile strikes across Gulf](5bf3646b-f3c2-4783-ab61-35bc56554ccf.md) · *ft*
 - [Toyota switches on to electric vehicles to counter Chinese threat](5c321fb2-ae4c-46fa-a762-ec0bd0a2f516.md) · *ft*
 - [US pauses ‘Project Freedom’ as Trump seeks way out of Hormuz impasse](5f7ba94e-8a42-4f36-8c4c-19be932c8f66.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](0522d3f6-d1f4-4072-8737-9aff1817a0b0.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](1387ac22-8a48-49ba-871b-ea7ffadfbc10.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](15ac5aa7-b201-47c6-b340-d21a5aaf3306.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](1e1125e2-8861-40d9-baa4-2fc08b57eaf6.md) · *ft*
@@ -45,7 +46,9 @@
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](e1003662-ad96-4938-ac22-96da0e37f76f.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](e7ee37cf-3635-4e20-bf9b-eea5f52e66e5.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](ec782fa9-395a-47d5-8b55-8e692b8cfd70.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](f17e1573-a1cd-45a8-a2e4-2eaed2447f63.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](f739cdab-6cbd-4b49-b8d2-9f8bc39ffaeb.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](fe1c82af-d7f4-47df-832a-b77e907b5b96.md) · *ft*
 - [Could the US scrap quarterly reporting?](a164ec5c-b874-45cc-84cf-237b5e9997aa.md) · *ft*
 - [AI Labs: Are Anthropic really the good guys?](beaacb93-3a70-4ae0-a4e0-ae31359702c9.md) · *technology*
 - [Start-ups complain they are helping British military modernise on the cheap](9209a903-d33a-4c6d-9a90-32a3e05cd964.md) · *technology*
@@ -72,6 +75,7 @@
 - [Can Europe develop an alternative to US Tomahawks?](8a5367b0-ed49-4cee-b01b-4b891df8cc91.md) · *ft*
 - [Jeff Bezos shakes up Blue Origin staff incentives ahead of SpaceX IPO](8f8265bb-4305-476a-bce0-64dcbab1bda6.md) · *markets*
 - [Recipe: Asparagus with crab mayonnaise might be the quickest, tastiest lunch of the season](1a6c0f78-857b-4252-867f-1578eca0f822.md) · *ft*
+- [Don’t let the taxman grab the tax-free cash from your pension](d594e560-b99c-494e-9466-fd02915756c7.md) · *ft*
 - [Imbalances are back on the global agenda](72ab51ed-8dcc-46c5-8457-6944d98bf280.md) · *martin-wolf*
 - [Conned by a chatbot](eb6f5398-6635-4938-b890-625e7c8d3af2.md) · *technology*
 - [Vodafone’s slow-burn strategy is starting to pay off](86326c67-306c-4ffe-805d-7b7b169ee86b.md) · *lex*
@@ -82,6 +86,7 @@
 - [Transcript: Could the US scrap quarterly reporting?](86423006-b42d-4a19-b4dc-cad0648b52d0.md) · *ft*
 - [Private equity benefits as spending on social care providers jumps 20%](d4898db3-20a2-4d27-b754-e102324c8d74.md) · *markets*
 - [Kravis and Roberts on KKR at 50](f52559cf-0639-4746-8326-78c1b83da2d9.md) · *markets*
+- [When money went rogue: banking in 19th-century frontier America](52b70d47-1832-4db2-837a-f72779c54cae.md) · *ft*
 - [Samsung Electronics hits $1tn value on AI euphoria](4239a9e1-854d-4ae1-9792-a4a11d7ae5e8.md) · *equities*
 - [Transcript: AI Labs — Are Anthropic really the good guys?](49a9304b-18af-4249-9b0c-1362f8e79f84.md) · *ft*
 - [Fast-moving indicators are now showing the effects of the Gulf war](1851ca20-e96d-40ab-9b84-8b153d37951a.md) · *ft*
@@ -93,9 +98,11 @@
 - [FSB raises alarm over private credit vulnerabilities](4b76eceb-0eb2-4311-93ab-b5ca94b2ed30.md) · *markets*
 - [China calls for Iran war ceasefire and Hormuz to reopen in meeting with top envoy](f932425a-5023-426e-ae89-1521dbbfc07a.md) · *ft*
 - [Lufthansa flags €1.7bn hit from rising jet fuel prices](87f47345-b26b-4118-85f6-fc23e6e7685f.md) · *ft*
+- [Novo Nordisk says US peptide craze boosting Wegovy weight-loss pill sales](627a884c-8757-42f9-9004-688f6a2c507a.md) · *ft*
 - [Diageo sales boosted as drinks distributors prepare for World Cup](f0c1182f-5b4a-4ff1-8339-5ddeca1e5caf.md) · *ft*
 - [Kingfisher boss to replace Frans Muller at Dutch retailer Ahold](10762d66-d789-4360-b026-e9dc98797a23.md) · *ft*
 - [Transcript: When money went rogue — banking in 19th-century frontier America](8e97870d-c2c7-4255-8bbd-8f4c05fcad9d.md) · *gillian-tett*
+- [Green Party leader admits he was wrong to claim he was British Red Cross spokesperson](d7660cf3-28bf-4281-9abd-17e42e93dbd9.md) · *ft*
 - [Row over Green candidates’ comments lays bare party’s real danger](bb62b86b-a51b-4547-9b81-99aea6bf3e56.md) · *ft*
 - [UK watchdog launches probe of claims management companies](38c98772-f4eb-4e59-a493-605c9815d869.md) · *markets*
 - [North Korea formally drops goal of reuniting with South](7d795bbc-7c8e-46c9-8705-2f06c58eb961.md) · *ft*
@@ -113,6 +120,7 @@
 - [Bridge: Trump pulling takes second place to more important play](c5a96752-d459-4cfd-83ce-e81680407611.md) · *ft*
 - [AI ‘losers’ should be compensated through retraining, says ex-cabinet secretary](d1b0671f-2388-4f04-a7e9-ea1d5a9cff31.md) · *technology*
 - [The second world war fixation gets the US into trouble again](50a5b173-f7db-4371-945d-767c93d9809a.md) · *ft*
+- [Rosalía reaches saintly heights at London’s O2 Arena — review](eb461774-85b0-4f81-8633-5ec82a9ee150.md) · *ft*
 - [Why We Think What We Think — the deeper forces that shape our beliefs](82e7c74c-0fdb-475c-94ed-c658914ea4fc.md) · *ft*
 - [CNN’s Christiane Amanpour airs concerns for news channel’s independence under David Ellison](97261309-8f56-4246-ae91-fb9f2b1744b6.md) · *ft*
 - [PayPal, Mastercard and Visa probed over alleged UK antitrust breaches](c84f04db-026f-438e-a7a2-a23a6c8719cd.md) · *markets*

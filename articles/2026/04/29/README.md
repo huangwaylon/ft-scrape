@@ -1,13 +1,15 @@
 # 2026-04-29
 
-158 articles · [April 2026](../README.md)
+179 articles · [April 2026](../README.md)
 
 - [Trump questions UK claim on Falkland Islands](5c045803-4bfb-4b6d-a359-35d270b1aed0.md) · *ft*
 - [Letter: Here are three things the Fed is actually good at](822d5931-9f0b-45c7-8d43-01284eb9a3cf.md) · *ft*
 - [Letter: Bots on the board. Are we ready to take such a step?](c785feed-344c-4ec0-ade9-890f302c3688.md) · *ft*
 - [Letter: Subsidies do not explain China’s industrial progress](28a8fbdc-6b4b-4484-bf4b-0690027100bb.md) · *ft*
 - [Letter: Palantir’s NHS software has measurable benefits](ba4bb457-c8f6-4848-a386-62a2264f4e23.md) · *ft*
+- [Letter: Stablecoins’ role in settling sports bets](34784792-dec0-401f-bda3-7d15935858bc.md) · *ft*
 - [Letter: Recalling the Lavon Affair — two years before Suez](a4dc7061-9689-4f0a-b9e1-6d66bee9a599.md) · *ft*
+- [Letter: The remarkable recovery of the Keats-Brawne letters](4b10bb16-8f6f-4ff7-b76b-33d2db9b2974.md) · *ft*
 - [Letter: Public should be better informed why foreign aid matters](7bbfb0ff-48b8-4796-8477-7dc96889da2a.md) · *ft*
 - [Powerful Indian female leader prepares for showdown with Narendra Modi](c14c85c9-9e45-4546-96e2-a138b880d750.md) · *ft*
 - [King Charles subtly rebukes Donald Trump despite show of unity](f9299dd4-4b9a-4a4a-8e11-675bdab4d773.md) · *ft*
@@ -20,6 +22,7 @@
 - [Apple’s next chief John Ternus confronts break from China playbook](aae8d62e-5720-4f6a-8f63-459e136551a1.md) · *technology*
 - [Have we gone too far with British declinism?](984bb967-fe60-4a4c-aeb8-e13229cce4d6.md) · *ft*
 - [How Citi’s $52mn hire was forced out of JPMorgan over his behaviour](e45c2c21-babe-4fd9-85f1-2b2b3aa38872.md) · *ft*
+- [Britain’s top furniture designers are made in Milan](0f11de10-2edd-4f0b-a687-c5a4bcc64b92.md) · *ft*
 - [Gallerist Gordon VeneKlasen: ‘I wanted to go anti-minimal’](28faa5a1-5987-4df0-b781-182e01e90644.md) · *ft*
 - [‘I wanted to make her proud’: Venice Biennale artists on realising the late Koyo Kouoh’s vision](bdecbc9c-471a-4d14-9fdf-20276d4f3a23.md) · *ft*
 - [How Jay Powell repelled Donald Trump’s attacks on the Federal Reserve](f3df5b5b-6421-43f0-a340-c57210ff329a.md) · *ft*
@@ -49,32 +52,40 @@
 - [How Vis Raghavan landed at Citi](6584b0fc-ea9e-4a0d-80ea-dde8b1063545.md) · *ft*
 - [China’s Mao-era regulator in a stand-off with Meta over AI](a71a1ecf-a238-4827-800b-ee486f07d409.md) · *technology*
 - [FTAV’s further reading](62ff753d-f0cb-4fc7-a3ce-84874e256def.md) · *alphaville*
+- [EU to take Hungary to court over Orbán-era retail tax](5e951c47-a272-4838-82d8-af8cea86af59.md) · *ft*
 - [UBS trading gains fuel 80% profit surge](c6f04c41-d71c-479f-9def-f24e6ee3b14f.md) · *ft*
 - [A quick taxonomy of fund finance](43514039-2280-4a00-a6b3-a025a959ac4f.md) · *alphaville*
 - [Opec without the UAE](09a255dc-b34f-4d42-a23a-696dc3a24448.md) · *unhedged*
+- [Lloyds profits soar 33% as higher interest rates boost income](1ff9b5f3-b4f0-4915-89d5-1530a6ac9c91.md) · *ft*
 - [EU takes action against Meta over failure to protect children on social media](65e9c42b-d0ee-4511-96e7-2784a7d4e240.md) · *technology*
 - [Total profits jump 29% as war drives oil price surge and trading gains](86a02358-3050-4d3d-aaad-ebce1402cba2.md) · *markets*
 - [Aston Martin secures £50mn cash injection to shore up balance sheet](679aaec2-1c95-4019-9d8c-b9f18d31cb0a.md) · *ft*
+- [Why the Mandelson scandal matters](ec7e2b8a-dae2-4313-8b65-15e6c340bdef.md) · *ft*
 - [CVC pumps cash into Lipton as €4.5bn tea deal comes off the boil](923eb9c7-ec39-4ffc-afa1-30ee1d8cc136.md) · *markets*
+- [Chinese wind turbine maker accuses UK of ‘politicisation’ over product ban](3e07f0e2-b255-48ee-9f02-298805f9cbf6.md) · *ft*
 - [Adidas profits boosted by early World Cup sales](e5c96b2c-7856-42bf-853f-41285eb8d1a8.md) · *ft*
+- [Transcript: Hitting the Buffers — The 1873 railway bust that broke one of America’s greatest financiers](2a59a2f6-a16d-4d1a-8821-c1ec6d1ab132.md) · *gillian-tett*
 - [Vladimir Putin pares back Victory Day parade over fear of Ukrainian strikes](b8c32f5f-9611-4713-8825-58a703a5bd5d.md) · *ft*
 - [Volkswagen rolls out cheaper EVs in battle with Chinese carmakers](04f5c0c6-b095-495e-b97c-8e0a1984ce37.md) · *ft*
 - [How OpenAI’s $500bn data centre venture Stargate has shifted shape](664a57e2-dffa-401e-81ad-55129ffb0e89.md) · *technology*
 - [Bank of England cracks down on UK insurers’ offshore pension transfers](e67e12e3-b2eb-40d4-a2e3-5a3534c8054b.md) · *markets*
 - [DCC rejects £5bn takeover bid from KKR and Energy Capital](98eaa63b-72a5-4451-93e1-d819f096aca4.md) · *markets*
 - [The Proxies 2025: Where are they now?](896c44b9-c44d-4d7e-8445-584cc0ee9081.md) · *alphaville*
+- [Matthew Wong’s rhapsodies in blue claim their place in art history](3f7ab471-1140-41d1-b878-9eb3a3c8d0a1.md) · *ft*
 - [Why electricity markets are stuck on the gas price rollercoaster](6edb4b18-3a42-4407-9a0b-4cfb42dd0bfe.md) · *ft*
 - [Lululemon founder casts doubt on new chief as proxy fight escalates](e48a4fbd-25e7-47b2-b076-83b843c0222b.md) · *ft*
 - [China’s CIC considers selling Heathrow stake over third runway cost worries](9459d5b5-39bd-4339-a75e-3821bb3625c9.md) · *ft*
 - [The Met Opera is struggling to keep the lights on — and the Iran war is a new blow](a3e82152-61b9-43e0-884a-70217bbfdc76.md) · *ft*
 - [Kazakhstan’s ex-deputy PM describes UK company as ‘criminal enterprise’ at tribunal](0c442edc-530b-4115-8782-968c6d3bada2.md) · *ft*
 - [Met chief calls for greater condemnation of attacks on Jewish targets after stabbing](77f48e5a-62ec-48b1-857e-c0b32b3ed55a.md) · *ft*
+- [King Charles, America and the futility of growth](f26275f6-b6f4-4f8b-9542-7aff9e93748b.md) · *ft*
 - [Farage accused of breaking Commons rules by not disclosing £5mn gift from crypto billionaire](5da2fdb2-bbe6-4874-82bd-4a872d4fb924.md) · *markets*
 - [Mercedes and VW challenge FCA motor finance compensation scheme](87c2fc42-1372-4da5-a08d-f8e8a49e713c.md) · *markets*
 - [UAE’s Opec exit will drive down oil prices in future, warns Moscow](76d81f7d-8d41-492f-9e6d-c0fbb3318164.md) · *markets*
 - [University of Sussex wins High Court battle on free speech](c43d31fe-7387-4080-9c5c-6f5c5890be16.md) · *ft*
 - [German and Spanish inflation rises less than expected in April](cd9bb4c2-7597-4b7f-9d61-378c755493b0.md) · *ft*
 - [Australia’s drive to get more blood flowing](e44aa6d1-2373-4905-a12c-1d3e811164e1.md) · *ft*
+- [AstraZeneca revives Cambridge investment after UK agrees to pay more for drugs](dd3b8baa-e7fd-40fa-a015-567164f23e30.md) · *ft*
 - [France leads way in plans to shift away from fossil fuels at summit](eb4cdfff-6219-4733-bd97-9f99792c05c2.md) · *markets*
 - [Can US trading partners still rely on the rule of law?](2f564b86-23bf-4a48-94a8-9812642d459b.md) · *ft*
 - [The problem with falling house prices](6e2c6c3f-1693-4483-a37a-da553d1590be.md) · *ft*
@@ -82,6 +93,7 @@
 - [Oil tops $120 as Donald Trump signals extended Hormuz stand-off](243b9344-bab3-4129-bbec-825e97d661f4.md) · *markets*
 - [UBS’s bumper profit both helps and hinders its case on capital rules](d20eb122-68ff-4a23-b35e-c78d4c27b6f1.md) · *lex*
 - [EU warns Hungary and Slovakia on fuel price discrimination](9bfd255b-cd4d-4ad6-9e24-d06966452372.md) · *ft*
+- [Warsh can bring a much-needed trade-off on rates to the Fed](a1843dbc-e038-416c-b915-d87950dcfc5f.md) · *ft*
 - [Uber adds hotel booking with Expedia in ‘super app’ push](c42365d4-2526-40ab-a148-a314f66d1a04.md) · *technology*
 - [Starmer arson suspects ‘recruited’ on Telegram by Russian speaker, court hears](b3d6144e-9d9e-4966-bff0-5c15a9e02c59.md) · *ft*
 - [Wild Scottish salmon catch drops by 40% in one year](af094836-2144-46f0-8079-2554e4fdd1f6.md) · *ft*
@@ -121,12 +133,15 @@
 - [The twilight of Opec](a7b57a52-e50b-43cf-940a-2bd34e61979f.md) · *markets*
 - [Donald Trump and PGA Tour reunite under gold statue at Doral](bed52801-7b92-4349-ada3-3e2d5ff82742.md) · *ft*
 - [Franco-German tank maker launches probe into bribery allegations ahead of €20bn listing](0b9e28eb-9b65-4386-91ba-b0f0423fb845.md) · *ft*
+- [Reeves defends record as chancellor as cabinet reshuffle rumours grow](b31421d4-9e1a-4276-a49f-54b7edcd7307.md) · *ft*
 - [Build data centres in Scotland not London, says Britain’s energy grid boss](7f854820-f4b7-468a-9fac-1c45a2493084.md) · *technology*
 - [Donald Trump’s Iran war has cost $25bn, Pentagon says](1414942a-b314-443e-8bbc-8c13fa011d8e.md) · *ft*
 - [Elon Musk says he was ‘a fool’ to fund the launch of OpenAI](4fac437f-a4cd-42ac-b1ae-f39957b7a42f.md) · *technology*
 - [Federal Reserve holds rates as three hawks oppose ‘easing bias’](4b1a6a99-a112-44a5-a2b9-76e24121367a.md) · *ft*
+- [Andy Burnham backs borrowing outside fiscal rules to boost defence spending](ffb70a01-ccfa-4370-b982-431c7a32a30d.md) · *ft*
 - [Italy seeks compensation from Switzerland over nightclub tragedy](5261cb46-39fc-4f75-879e-7f3192f1d342.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](1471b635-4162-4318-8a84-19272cfaaa71.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](15d372c4-6f30-4f83-be2c-7a1b74d8db8b.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](1e977b0c-bd76-4533-9717-4471bf7d0942.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](34542325-af02-4097-bd77-00d35485de13.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](52b270b0-380f-4290-a1e7-b7558e1515aa.md) · *ft*
@@ -138,22 +153,28 @@
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](8d122ef7-e186-406f-bd6d-e9589c66e8a6.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](8e849b76-8d75-4db6-aa7e-84ae08edc1b0.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](8eb0daa8-866b-43cb-b550-93a5ef983099.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](925dc794-2496-48d4-86d7-3bfcfe81eff5.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](96d35c70-b795-4b17-9c29-76e10dc180a8.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](9bad9c0b-e803-42b6-b974-7e5cbed3bf19.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](9e8450fe-2873-4386-a2b9-770c3641a26b.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](a78b70c1-ca94-45db-9421-51850a141cac.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](a809465e-f828-4ea7-ab2e-476201f2eccb.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](ad4ef42c-5b14-4a9e-8079-3f01e78f9b7f.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](aef0c66c-2443-4c83-b49c-123942377c37.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](b1ede7de-5e7a-4c61-835a-67720bf6e691.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](b45f3b31-ea67-4ab6-8f2e-06ac3a24dad3.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](b934037d-7fc6-4f93-acdf-a3ec75f45acc.md) · *technology*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](cd890bc9-8e60-4951-b754-81e7398d9a44.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](d3c39af5-b290-4a4f-84c9-9f15c95c2272.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](dba1cb75-e1ae-47df-badc-a3e0a3a8137e.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](dc7f61d3-9266-418f-8d92-0175920e1a3f.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](e529ee5c-4bfc-44f2-a09a-30114fb28d9c.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](e83afe1e-6f9e-40e4-a15d-48b7088d276b.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](f4a6490a-71b5-496a-a103-9ce3676ef144.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](fe998e45-ca95-4e7b-8b5f-90d73b563514.md) · *ft*
 - [Google told staff it is ‘proud’ of Pentagon AI contract after internal backlash](e2f5f0a7-fa24-430f-b7f8-27b78041ea8a.md) · *technology*
 - [Jay Powell vows to remain on Federal Reserve board as he warns over attacks by Trump](61435876-6e33-478f-a8eb-62ec32eb5a2f.md) · *ft*
+- [FirstFT: Google pulls ahead as Big Tech AI spending targets surge](bc269ad5-d531-4c67-9e03-2e6268ce9c1e.md) · *ft*
 - [Donald Trump’s $1mn gold card visa fails to excite the world’s wealthy](30f61f42-3024-4a02-bc13-0aa3823cf2f0.md) · *ft*
 - [Bill Ackman’s Pershing Square USA slides on Wall Street debut](ca9692a5-383c-4eb3-b553-3969f4c69cfc.md) · *markets*
 - [Big Tech’s earnings get ever bigger, and ever less useful](a4d5010e-3d69-4a68-a3d0-943aaa5af42a.md) · *lex*

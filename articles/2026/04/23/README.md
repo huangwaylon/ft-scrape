@@ -1,6 +1,6 @@
 # 2026-04-23
 
-129 articles · [April 2026](../README.md)
+140 articles · [April 2026](../README.md)
 
 - [Partitions and permit delays: the UK law firms sticking with China](ce490046-9727-496c-9e58-544a372443e1.md) · *ft*
 - [Correction: American Civil War](702a80a7-78f9-4ab0-995c-2a837c557aac.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Delors’ adage tested by the surge of the populist right](d2778d38-b2fc-44dd-98f4-2d1868afdd57.md) · *ft*
 - [Letter: The dangers of attributing thought to a machine](3bac1dda-846e-4122-b4ce-027687c13d71.md) · *ft*
 - [US Navy secretary fired amid Iran blockade](e2553227-d5d9-46dc-81c4-ca0066b13ad0.md) · *ft*
+- [Trump extends Iran ceasefire](97e13ffd-264f-4b5e-96f0-2a660f02bd64.md) · *ft*
 - [South Korea’s star central banker comes home](382e4dfb-78f7-434c-a2b2-9de966fce5ea.md) · *ft*
 - [Narendra Modi battles for control of India’s Apple heartland](b453ff27-3555-4065-a1a7-7b8abb527286.md) · *ft*
 - [Nvidia supplier SK Hynix hails ‘structural shift’ after another record quarter](eea7a8dd-9fe1-44c2-8848-e0730e02c6d5.md) · *technology*
@@ -16,6 +17,7 @@
 - [Will energy security fears change the global energy market? With Daniel Yergin](4749801a-1ebf-48d7-ab6c-537f5a7fc96f.md) · *markets*
 - [The AI digital divide](f3e8765e-2947-4f48-8aca-2b069f2aeaf8.md) · *technology*
 - [The best finds from Milan Design Week](fc590196-d8af-420e-bb2b-4e9fe3bb0530.md) · *ft*
+- [That sweater isn’t fooling anyone, big guy](b41b1f9b-1bab-4649-9af6-6411d3af0ea5.md) · *ft*
 - [Brussels set to lure Iceland into EU with fishing policy exceptions](eea7f28b-2c4e-44b9-8c52-8723741b18a7.md) · *ft*
 - [Business degrees are booming in the UK. Who is profiting?](e199ae71-f4a2-4abd-9444-de47c456b7ae.md) · *ft*
 - [Beyond Marrakech — and into the Atlas on horseback](81e1993c-88c2-4a64-81ba-81750d9ba42d.md) · *ft*
@@ -42,15 +44,19 @@
 - [Transcript: The AI digital divide](44863897-f5c2-474d-91cf-85044d388fcb.md) · *ft*
 - [Transcript: Trump finds it’s easier to start a war than to end one](a4c6ac40-e8f5-409a-8297-0af9a10af6c0.md) · *ft*
 - [The UK became less unequal as doctors became less well-paid](8f271c82-9070-4596-91b3-984b5ba879bb.md) · *alphaville*
+- [EU leaders to grapple with energy crisis as Brussels pleads for calm response](b1262c19-7b60-4005-9063-0f12bcdf934c.md) · *ft*
 - [A vibe check from commodities pros](b5e276b2-9ec6-47d5-bf2f-49f7f52c6d10.md) · *unhedged*
 - [FTAV’s further reading](57b4f360-e73e-4b62-8e96-4c6cf08231dd.md) · *alphaville*
 - [US rate cuts will be postponed the longer the energy shock lasts](c5279360-826e-4ab1-b686-d031de9edb16.md) · *ft*
 - [UK public sector borrowing hit £12.6bn in March as Iran war strains finances](6dfa7e3c-e2b7-476d-bbb6-b68672a04de0.md) · *ft*
 - [Beijing’s auto bash and Coupang under scrutiny](7cd1ed04-6121-4263-b936-d5d020e5111c.md) · *technology*
 - [Sainsbury’s and WHSmith warn Middle East war will hit profits](9607fdb9-cf1d-4b2f-9b89-6aa5cde0a371.md) · *ft*
+- [Nestlé sales held back by infant formula recalls](89a6ae35-2aa2-4e66-9454-2c48408dd679.md) · *ft*
 - [Foxtons suffers 35% slump in house sale fees](08a343b5-60ab-4cef-996e-88071a755278.md) · *ft*
+- [L’Oréal hails ‘lipstick effect’ as crises drive sales of small beauty comforts](a1be76ce-3bcf-41d8-ba3f-06f4e938a294.md) · *ft*
 - [Man Group hit by single $6.1bn redemption](e2695567-11b0-416c-8bc5-2b779e942699.md) · *markets*
 - [Economic pessimism plagues UK youth](b8ed59fd-a791-475d-aab1-2a4027b58f10.md) · *ft*
+- [US to speed up payments for new medical devices](9df3b222-6616-4b4c-bff1-63e672e63196.md) · *ft*
 - [UK business activity rose more than expected in April](f0209b31-f3c7-44d4-9dcd-ff6569d9b071.md) · *ft*
 - [Eurozone faces ‘deepening economic woes’ from Middle East conflict, survey suggests](cbbd4612-9984-433a-b32b-61aee1337e0d.md) · *ft*
 - [PwC fined $166mn by Hong Kong regulators over Evergrande audit](29ecdb51-0b86-4c42-a101-e344c811d088.md) · *ft*
@@ -81,6 +87,7 @@
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](11b01fa7-0a6f-42c6-b2ae-7135df91d8ce.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](2050fef0-acc9-45fe-8481-073b31f333ea.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](24fba75c-ee8d-410f-98af-fb0d1bffed08.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](3174b14e-7a10-4434-bc17-c63f48afb100.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](45c3dce4-6e77-4b22-8fcf-52a4048dc79f.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](4becedf4-9f86-43eb-8ef7-78e2cd56e54f.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](68f59d6d-435e-4033-af78-cfa206fa7413.md) · *ft*
@@ -88,19 +95,23 @@
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](749a7a42-78a4-496a-b69a-92b5ca368d56.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](76f01fed-f1e7-4eea-ade0-e6d85100b94c.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](7e854257-b575-47a5-8856-edd200c5f419.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](80ea480b-482b-47c6-9108-965166a0e374.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](97eae6c1-43e2-46a7-ba1a-d9c720656a1a.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](b2ac443b-e9e6-46cf-99f9-31cc5f90a7fd.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](bf4f1894-0358-4b44-bf0d-d309ae2ecec0.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](c55d731d-74ed-411f-a8cd-1dced9791c0c.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](c6326d0a-7020-44d9-aecf-75b26f9bc94e.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](cab28179-7d3d-45a9-b36e-a4b97f01db98.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](cae9cfff-c3eb-4ef1-9d02-d9417b6f8e55.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](cdbbec83-9418-4136-83bc-5a84b16aef2c.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](e47cd962-80ba-4630-949c-8b96a15e1638.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](ef9601fa-5593-4914-ad5a-116b2ec6a9b4.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](f3b0e754-4c16-4cca-8fe5-19164c2c6048.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](f77024a5-61fe-4072-9687-b1965e8dadc6.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](fc870e51-c9ad-45ac-a6c2-01eeba3375fd.md) · *ft*
 - [US-Iran war hits new stalemate with shaky ceasefire deal](023332d2-c0d3-4d1f-9b05-413c39cc1642.md) · *gillian-tett*
 - [BP suffers heavy defeat in investor climate vote](eeaac3fe-399c-46bc-9838-2d325d4d3eb8.md) · *markets*
+- [UK consumer confidence falls to lowest level in more than two years](91bba1e2-525d-47ee-ae03-b710388deb56.md) · *ft*
 - [White House accuses China of ‘industrial-scale’ theft of AI technology](abde4e1e-c69a-4cc4-ad96-d88308314298.md) · *technology*
 - [Bernard Arnault warns Middle East war could spiral into ‘global catastrophe’](f620ab8c-bdf6-4684-b129-4f30a0d6efaf.md) · *ft*
 - [US asset manager Voya Financial faces sale pressure from activist fund](1cae4c4a-2217-4aeb-bf69-4649794671a4.md) · *markets*

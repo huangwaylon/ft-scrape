@@ -1,9 +1,10 @@
 # 2026-04-18
 
-53 articles · [April 2026](../README.md)
+59 articles · [April 2026](../README.md)
 
 - [Bonus: A US shale pioneer on the Middle East war](3209c42d-ca07-4475-801b-eeb864f49a0e.md) · *markets*
 - [Yeehaw! Dozie Kanu’s cowboy furniture for Knoll](3f4b8d5c-9c79-4d59-be0b-07b587932861.md) · *ft*
+- [Yo! Sushi founder: ‘Life’s kind of been lived on the edge’](6adef6c1-75cd-4fbf-87f0-25b890a58c08.md) · *ft*
 - [Could 2018 champagne be the best vintage yet?](60e4a9b6-1330-45df-8496-9c75ab0478f6.md) · *ft*
 - [Estate agent listings are a great subject for conceptual art](81c8e978-277b-4e4b-a52c-3f0dad40be51.md) · *ft*
 - [HTSI editor’s letter: from here to matrimony](bff6bdd1-e7a7-4d65-8248-2970a2d9aa18.md) · *ft*
@@ -35,11 +36,13 @@
 - [The declining appeal of the Hong Kong expat](b1f029f7-c4d5-445e-9fad-3158528a711f.md) · *markets*
 - [Three-quarters of UK sole traders and landlords miss digital tax launch](440dd866-afcd-4fe3-bede-f5084af9de2f.md) · *ft*
 - [Investors pile into Hungarian assets in bet on closer EU ties](50c94642-d8cc-42fb-a257-5e7e72716c6e.md) · *markets*
+- [Vladimir Putin’s ‘Trojan horse’ ahead in Bulgarian election](6bad205e-7b22-4332-b4d6-bc71be179a31.md) · *ft*
 - [Defence dithering is harming the UK](6e34837b-385f-477e-ac98-8781fe8fc1d4.md) · *ft*
 - [The return of Londonophobia](ba3b3ed8-4f6f-486e-aa8c-fbec8a87ffd6.md) · *ft*
 - [Asha Bhosle, Bollywood singer, 1933-2026](e163d617-bbe8-4086-8ea0-a3a9d2ae05b6.md) · *ft*
 - [Pope Leo XIV: the pontiff at war with the White House](8997f6b2-99b8-41db-b22e-67898ef87c25.md) · *ft*
 - [The key trends of Watches and Wonders 2026](947c683c-69a4-4efe-b664-4518a0758266.md) · *ft*
+- [Bandage dresses and sellout shoes: Big Luxury’s bid to reinvent itself](d0a97faf-58d4-4d08-9675-a23ab2b52bee.md) · *ft*
 - [London’s riverside properties tell conflicting stories about UK market](13d6ad20-f0b1-4e23-9c45-7c493592b45c.md) · *lex*
 - [Boom in UK ‘staycations’ as war puts holidaymakers off overseas travel](bb3a8410-bc2b-4f62-86c1-0fefc181f164.md) · *ft*
 - [Why higher pay hasn’t made young adults feel richer](b61f60a3-d4d7-46d9-aa6f-dd78dffe71f5.md) · *ft*
@@ -47,11 +50,14 @@
 - [Is the Saudi sports boom over?](600e2baa-fbf1-4ed5-94c3-d2d3a6ae629f.md) · *ft*
 - [Can Trump finally make a nuclear deal with Iran?](7a06181a-310f-4ccb-98e8-3e5c920141d4.md) · *ft*
 - [Chart of the Week: Are Treasuries losing their haven status?](2101b62c-e37f-42ab-a08d-242c9ed4d382.md) · *unhedged*
+- [The battles ahead for Hungary’s new prime minister](ed5bf3a2-78ed-42d8-8b86-f7f5b3a55ee9.md) · *ft*
 - [Iran claims ‘strict control’ of Strait of Hormuz and says it will not be fully reopened](b45b0ebe-7f8c-40f3-a804-303aba404e22.md) · *ft*
 - [New kind of boom for US oil patch: Wall Street securitisation](5449419d-aa3f-4ca7-99a7-9215dc80d401.md) · *markets*
 - [Trump family’s World Liberty crypto venture faces investor backlash](ac47ca32-e526-4a5a-bb30-5b3efebe8e0d.md) · *markets*
 - [Anthropic’s Mythos AI model tests limits of global cyber defences](b9e79c53-9f14-4b7a-b250-d7a230ca8433.md) · *technology*
+- [Economic pain from Iran war will hit poor countries hardest, officials say](4e163a6e-c151-47da-9e3a-35ce5cd0dd06.md) · *equities*
 - [Burnham allies identify fresh path back to Westminster](2310ab87-db53-4293-9f34-8b3a5331911e.md) · *ft*
 - [Directors’ Deals: Departing Trainline boss increases stake](ac39715e-34d0-4b34-a4b6-b964db72fd8d.md) · *ft*
 - [School IB economics: Beijing urged to let renminbi strengthen](9ebd58e2-6fb6-4818-92a8-f6b72bdcd60b.md) · *ft*
+- [School politics class: Keir Starmer defends fast-tracking EU rules into UK law](501f1737-49fb-4f6f-ab25-b477737b27b7.md) · *ft*
 - [Sunday Number 141: Numbers Puzzle](d496f11a-df2e-4b38-9e7f-ee90ae0cdd5f.md) · *ft*

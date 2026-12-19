@@ -1,17 +1,26 @@
 # 2026-07-09
 
-66 articles · [July 2026](../README.md)
+93 articles · [July 2026](../README.md)
 
 - [South Korea’s AI chip boom separates the haves from the have-mores](908a1949-fe57-4708-8e65-fa3d7cd56ddb.md) · *technology*
+- [Marine Le Pen ordered to wear electronic tag as part of embezzlement conviction](cbb4954c-99fe-4bc7-b737-b6df1266e913.md) · *ft*
+- [Democrats race to salvage US Senate bid after Graham Platner scandal](7ea93e06-3b20-45ac-b8e6-f067866b6d4c.md) · *ft*
 - [Letter: Take the fizz out of politics](7f91206d-b21f-4085-be7c-c18da50a833c.md) · *ft*
+- [Letter: The real problem is planning capacity](904e4f07-1a02-4649-b83e-5fe0004de642.md) · *martin-wolf*
+- [Letter: Northern exposure](511af489-3226-4244-9921-ab1e6ec194af.md) · *ft*
 - [Letter: Mathematics opens doors across industries](1b5d0c1b-cebf-49d5-b8c0-d1d6c8cc27d4.md) · *ft*
 - [Letter: Britain is still dependent on the kindness of strangers](39c8f9c2-cfaa-44dc-806c-8d50a5efcf12.md) · *ft*
 - [What would a far-right government in France look like?](b6829eb6-0c88-4875-8574-169c48903cd5.md) · *ft*
+- [The cost of a broken ceasefire](e9cce308-d31c-4154-9e0f-15a61511dc78.md) · *ft*
 - [Ghost of 1997 financial crisis still haunts world’s best-performing stock market](f401f981-c2c8-4dfe-8363-d3d4c1a8d3ab.md) · *markets*
+- [The agony and the ecstasy of Lorenzo Musetti](6e9c0a80-9430-4a0a-8f8c-92fe6c4aba63.md) · *ft*
 - [Chinese companies use rare earths ban to squeeze out foreign rivals](541e9027-1e3b-49d8-bfdb-4b54fba1a97e.md) · *markets*
+- [History is the luxury in Sarah Stanley’s 17th-century Cornwall retreat](d9df544e-df10-4ab5-bf11-e902e4ae081a.md) · *ft*
 - [Users by Beeban Kidron — how to make Big Tech behave better](e72abe8a-9fa4-44be-ba9d-c31728e05cc0.md) · *technology*
 - [Postcard from Paris: joining the party brigade at the Firefighters’ Ball](bd07af81-e0e9-458d-9b08-7c8837fb18f9.md) · *ft*
 - [What would Wagner think of the Bayreuth Festival in 2026?](681a82ab-23c0-452f-86f3-43c7edd415cc.md) · *ft*
+- [Who wants to tax a billionaire?](bf1892d7-f9ef-479c-a1fb-f8dcb9efa328.md) · *ft*
+- [Ministers look at restricting cash payments as disability benefits bill soars](7a2f3b3e-e7de-4f7b-ab72-26b38abe6f3b.md) · *ft*
 - [Why AI financial advisers have a leg-up on their old-world rivals](b7c098f6-0e95-45b4-be71-9781321b94af.md) · *lex*
 - [Iran’s new order takes shape after Khamenei burial](fee898fa-1888-4131-9e63-f3868cd3f176.md) · *ft*
 - [Private assets could work for retail investors — at the right price](2221f54b-1660-4adf-a574-581bd6cda601.md) · *markets*
@@ -21,20 +30,28 @@
 - [Horsepower: former F1 executive launches equine venture](ddfbc39e-42c3-45bd-81c1-eb37e0ad24a2.md) · *ft*
 - [Iran war windfall puts Big Oil on collision course with Trump](aa2bacf1-4a2a-447b-b7fb-6620fab03cf1.md) · *markets*
 - [Blackstone and TPG seek more than $4bn for Hologic unit to unlock cash](1096b05f-13c1-466c-90c1-54dc2d0728aa.md) · *markets*
+- [The superstar banker pay problem](979ee191-6777-41ac-b2a5-afa64cad4331.md) · *ft*
 - [Transcript: The cost of a broken ceasefire](b76c183a-cf01-4030-9a1c-d691609eff51.md) · *ft*
+- [Transcript: What would a far-right government in France look like?](6f50f12e-5074-492a-aa1d-04ad0c8a2a9f.md) · *ft*
 - [European banks ❤️‍🔥 synthetic risk transfers](42a357e5-bbb3-4168-8f57-8bc921da59dc.md) · *alphaville*
+- [Trump’s hot-cold messages on Greenland leave Europe in the lurch](c53c1e10-5a0e-41a7-a584-08a6a0068e58.md) · *ft*
 - [Why isn’t the Fed raising rates?](bf23ce92-f2a1-4e71-975b-ab8486315e6f.md) · *unhedged*
 - [FTAV’s further reading](7286c915-6f07-42b6-8311-e0d147ae010b.md) · *alphaville*
 - [Hong Kong’s Mideast pivot and China’s AI persona woes](1ce77001-dc0d-44a9-bfd4-0dbb10ec27e5.md) · *technology*
 - [Little House on the Prairie, Netflix review — a gripping new take on the beloved saga](2fdb9f08-babe-4b2e-bbdb-87098ab9418a.md) · *ft*
 - [World’s largest meat group JBS scraps a key climate goal](2d82d126-f634-487c-add8-8622e57b2af2.md) · *ft*
 - [Farage’s finances risk derailing his project to own the British right](11f452b7-9961-4f6d-8148-017bcad47ee0.md) · *ft*
+- [Eurostar orders trains that can cope with 55C ‘Saudi’ summers](b9ed4857-18bc-41c8-b24e-806534a35c23.md) · *ft*
 - [Germany strikes deal to buy US Tomahawk missiles, Merz says](1a5e39e8-7291-4c29-bbe5-c95c9cddc566.md) · *ft*
+- [Hugo Boss urges shareholders to reject Frasers’ €2.7bn takeover bid](15deb8fe-2561-441a-a316-63a80439d8db.md) · *ft*
 - [RayJay thinks SpaceX will soon be worth $10tn](4adb53a9-a905-4153-ac3b-85b2036b76ee.md) · *alphaville*
+- [Europe’s ‘China shock’ panic is ill-informed](5817f869-7b5d-4260-87b3-1500750172e0.md) · *ft*
+- [Around the World Cup in seven days](64b16d44-42d6-4191-9e4d-9cf68aaa9b30.md) · *ft*
 - [An athlete’s guide to healthy feet](d827b1cd-1fa5-42cf-b752-b0c0dae85081.md) · *ft*
 - [China could be the US tech hedge](0306bdaf-4465-4c3c-94e2-44f2c53373e2.md) · *equities*
 - [Bonnie Tyler, singer, 1951-2026](221cb005-80fb-49a1-9323-0d10ff86ff19.md) · *ft*
 - [Devolution has no easy answers on ‘fairness’](f4aa1c46-120b-4c24-876f-836cc07ba178.md) · *ft*
+- [At the world’s largest photography festival in Arles, anxieties about truth ring loud](a3a83d51-4bdb-492e-acd6-cc58a9b47b88.md) · *ft*
 - [Are deep reservoirs the next frontier in the US shale revolution?](387d60c6-43b7-4800-aaa3-853386a87c25.md) · *markets*
 - [The First House by Avni Doshi — darkness in the domestic](fbb37c11-3e88-4406-9b9d-278a4847b262.md) · *ft*
 - [Labour MPs push for permanent ban on crypto political donations](b6e1ca13-b401-4557-aeef-85527ab0bdd7.md) · *markets*
@@ -43,22 +60,31 @@
 - [French commissioner pushes for ‘Buy European’ in public procurement](aafbb53c-ace9-4c40-b3d6-9743995ccf54.md) · *ft*
 - [Chemicals companies hit out at UK science funding cuts](6389f355-d540-4ebd-8959-e3bb38cbc9f2.md) · *ft*
 - [PepsiCo warns of ‘rising inflationary pressures’ for US consumers](2c932eab-2743-44c6-8338-6e9df7660ca3.md) · *ft*
+- [Futureproofing fantasy fashion in Paris](36079e39-dd13-4457-b630-72444aab7336.md) · *ft*
 - [Argentina repays $4bn as Javier Milei’s government shuns global markets](3f4b3fc3-8fd2-43b0-aa22-da7b5b24fc5a.md) · *markets*
 - [Wall Street set for bumper $140mn payday from SK Hynix listing](592f39a2-2f15-4b6a-8506-8c28530b213b.md) · *equities*
 - [US strikes Iranian railway bridges on route to city of Khamenei’s burial](4b1df8e8-cc24-4991-a900-cde0d25f0f68.md) · *ft*
 - [Shoot the People — photographer turned activist Misan Harriman steps into the frame](f8dd78df-57b1-454f-89e1-fd2f80070aa5.md) · *ft*
 - [US renews Iran strikes after Trump declares ceasefire ‘over’](3e46e14a-1b13-435e-bd9a-eaa7d5015e7d.md) · *martin-wolf*
+- [Minutes from the ECB’s June meeting confirm rise in inflation risks](885b1c1a-17a2-4180-b0eb-51c331713018.md) · *ft*
+- [Peking duck dispute heightens EU-China trade tensions](1a4765e3-07c3-4633-bd9f-e01c31474d7b.md) · *ft*
+- [‘Very North Korean’: hundreds of Labour MPs back Andy Burnham for leader](d37940d1-9993-49cd-9f76-cf69cd6f71dd.md) · *ft*
 - [Regulator to block 24/7 oil contracts over volume concerns](f08daac7-fe99-4026-853a-8ea807538e99.md) · *markets*
 - [CME launches new product to simplify controversial Treasury bets](2d8ca3f0-6bff-40d9-9b74-a1831e887a77.md) · *markets*
+- [Polestar chief says globalisation for carmakers is over after US sales ban](b647f063-2c23-4fa5-9e82-e88e59108156.md) · *ft*
 - [How much is AI hacking your emotions?](806d4eb3-fe0b-496f-804a-b4a444e94896.md) · *technology*
 - [Computacenter shares rise as FTSE 100 new entrant taps into AI boom](28095772-f994-45a9-991f-2cd5f509bddb.md) · *technology*
+- [Moana film review — an entirely needless live-action remake? You’re welcome](ea416766-9c74-4ffc-89d9-7601e33e4f30.md) · *ft*
 - [Business model in terminal decline? Try a round of golf](085367b8-0b1c-4f24-a89d-b13550e8b51b.md) · *lex*
 - [World faces growing diesel supply crunch as Russia cuts off exports](48959ee1-ccb9-48dc-8d85-1422a63ec234.md) · *markets*
+- [Ukrainian spy accused of killing Monaco hit woman shifts blame](53a3611b-f64c-41af-a7db-b31731edd43e.md) · *ft*
 - [Britain’s unsustainable mental health bill](64d78562-b31d-4cdd-9596-ae19d2114071.md) · *ft-view*
 - [Microsoft’s early AI lead has become a test of faith](753bd818-524a-46f3-9026-e2fae74c2167.md) · *technology*
 - [Suspicious trading before 41% of takeovers sets new UK record](2478afc6-e7af-4ebe-8d87-e7bf0f4f3052.md) · *equities*
 - [There is no grand plan on Iran](e5df56dc-70d3-49b0-82f4-3ae3af644a8e.md) · *ft*
+- [A timeline of Nigel Farage’s £5mn gift and his return to politics](20fa0b54-e45b-46f3-8914-8bdeedb2abd4.md) · *ft*
 - [Gazans flock to World Cup screenings](ced3e93e-a90c-42ea-86f6-b8fdb773e2bd.md) · *ft*
+- [Andy Burnham apologises for Labour’s Gaza war stance](6fe42d7e-c267-48d3-87d1-b51cc4d86d03.md) · *ft*
 - [Carlyle to sell $2.6bn data centre power unit to EQT for fivefold return](a66c1d90-682b-480a-8fc3-fb7b7e2f1873.md) · *markets*
 - [Tory shadow chancellor promises tax cuts](6c37a444-fe93-4d37-8a85-640fd80bf976.md) · *ft*
 - [Kevin Warsh picks ex-BoE chief Mervyn King and tech boss Marc Andreessen to reform Fed](e45a34e0-cd96-4b72-9ff3-380efc28a705.md) · *ft*
@@ -68,3 +94,4 @@
 - [Police investigate £500,000 in Reform UK donations by mother of Farage aide](f80bfc5c-51fd-4af1-9d43-0667e76d89bd.md) · *ft*
 - [SK Hynix’s US shares jump 13% on Nasdaq debut](33133a86-925e-4395-9f60-35e2a4052500.md) · *markets*
 - [FT Crossword: Number 18,422](542c40b6-3d69-45bc-ab78-d20b2ff210e4.md) · *ft*
+- [Multinationals still avoiding UK tax after US opts out of reforms, MPs warn](8399d358-dcc9-4744-bc54-f6b80e1bfa43.md) · *ft*

@@ -1,8 +1,11 @@
 # 2026-09-10
 
-40 articles · [September 2026](../README.md)
+65 articles · [September 2026](../README.md)
 
 - [China warns bankers not to flood IPO market with ‘low-quality’ companies](012b9a34-445d-483c-a6c6-1fbd52e60731.md) · *markets*
+- [Letter: When economic courses taught ‘sado-monetarism’](8dd9ebe5-5af0-4f3a-8293-dde6a1a58532.md) · *ft*
+- [Letter: Could Trump and Congress hatch a new grand bargain?](821cb513-4ae0-4817-9f0d-50fb7003510f.md) · *ft*
+- [Will South Korea follow through on $350bn deal with Trump?](81f74c91-7fdc-4d6b-a7e3-cd3b510cecd3.md) · *ft*
 - [Climate outlook is ‘not pretty’ after oceans break heat records for 100 days](3014e9d7-ba03-4c19-a6f1-04fcc06ed279.md) · *ft*
 - [US-China borrowing costs diverge to widest level ever](258d6f1d-07a5-4c78-9c21-9867d8817077.md) · *markets*
 - [AI rewrites the venture capital playbook](fcc7671a-beac-48a9-93ec-35fda4d41d38.md) · *markets*
@@ -10,8 +13,12 @@
 - [City of London set to drop century-old rule against logos on buildings](32aac474-952c-4b1f-8b5b-231123ba78be.md) · *ft*
 - [Moonshot capitalism: AI rewrites the venture capital playbook](0c440134-686f-4b55-ab35-2afe4e6a3f91.md) · *technology*
 - [EU social media ban to test fragile truce with Donald Trump](efa63c8b-bd31-4c32-afab-00096281e692.md) · *technology*
+- [Milei’s great free trade experiment](75b94026-82a1-449a-acf2-f04dcec55d81.md) · *ft*
 - [Fans, franchises and the big four: how private capital is targeting elite sport](8acfb405-b58c-40db-b879-7dc03efe0595.md) · *markets*
 - [The battery price war is playing into CATL’s hands](29d0d34e-9a21-450d-ab07-f3744437926c.md) · *lex*
+- [Denmark’s women on the edge: new fiction from Dorthe Nors and Helle Helle](305b8f26-8413-486c-8c61-a0749bad8c5c.md) · *ft*
+- [An IPCC stand-off risks a historic climate rupture](2bec9e2f-1542-4b9f-b675-9da42b708c16.md) · *ft*
+- [The woman behind the Cotswolds’ most talked-about clothes brand](d92c2966-4cb0-4629-a09d-0ee63d10c0db.md) · *ft*
 - [Oil shock revives interest in clean hydrogen](4c61ab58-e410-4f7f-b314-83b66deb3c84.md) · *markets*
 - [London hedge fund Arini hit by Europe’s thorniest credit trades](a62199d1-9388-4735-a4f0-db519c84eb79.md) · *markets*
 - [The new rainmakers of European private equity](b77c5dd4-f9b9-451a-b184-2061288a4894.md) · *markets*
@@ -22,6 +29,17 @@
 - [*SOLD OUT* FT Alphaville’s Art of the Chart show returns 15 October. Tickets are £5, get them here](ca7bee53-270c-4b80-9297-b4fe7af50222.md) · *alphaville*
 - [Huawei vs Apple and Musk ‘Chinamaxxes’](731b626e-b040-40cc-aa6b-c8b9d2246b57.md) · *technology*
 - [Prediction markets ‘rife with insider trading’, warns EU watchdog](58e9a70f-29c2-4f44-8531-00fc399ebbe0.md) · *markets*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](1891ce2a-7a9d-429b-a5c9-1d1cc2462514.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](2020f0c0-d34d-48f9-83cd-431c0891a7e8.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](35a1ef4d-ddd7-449f-b7d8-5f392c4a2443.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](38f7d627-6a20-4c12-bc34-b41951c34ee0.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](6d92dd5f-16c8-4ce2-a315-c2002811b5ac.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](c033be01-0931-4e44-a21c-8e521f9aeb26.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](d9a2b97a-fdbe-442a-9272-858c417630c9.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](dc03b45d-ee0d-4092-af23-97bd839787fc.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](e959f892-7366-4741-871b-d1aabc1843b1.md) · *ft*
+- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](eca79572-33a3-4498-ab24-dc9c0b1151a9.md) · *ft*
+- [Hard left holds key to Germany’s first far-right state premiership](890dc1c8-f5f1-46d2-a4fa-1a9df3667f37.md) · *ft*
 - [Franklin Templeton turns the tide as Western Asset crisis recedes](3382efba-83fe-41b2-aaab-c3c50d5f7df4.md) · *markets*
 - [Latham & Watkins buys Nvidia servers to set up in-house AI systems](a2aaa848-92c3-4f7a-b758-5858bfb29e70.md) · *technology*
 - [UK banks don’t have a windfall to tax](718a525e-d6d8-4944-b149-95c57212c168.md) · *lex*
@@ -31,14 +49,21 @@
 - [How to teach the next generation in the era of AI](bb42e8fa-aa7e-4410-9f7b-42cd6115d8fb.md) · *technology*
 - [Saudi Arabia cuts oil output to lowest this year on Houthi threats](683a6973-ad54-42e1-8b53-f0e294d15022.md) · *markets*
 - [What we learnt from OpenAI’s hack of Hugging Face](9faf688d-9192-418e-b7d3-c2202526e85e.md) · *technology*
+- [European Central Bank raises interest rates with hawkish guidance](a98cb11f-e665-46ee-9ac5-0f85ec73e3b2.md) · *ft*
 - [Global bond sell-off reignites as oil jumps to $109](49e8c693-0064-4ef9-917f-5f2be97458fc.md) · *markets*
 - [Burnham’s devolution project needs strong local media too](7072bdc1-49d0-47c3-875b-4b1508e24481.md) · *ft-view*
 - [America is losing its captive creditors](a441ea66-329a-4f42-8e50-3ff140958e53.md) · *markets*
+- [Oasis: Don’t Look Back in Anger review — the Gallagher brothers are heralded as messiahs in concert doc](2b99d173-02aa-49b4-8a31-3b947b9134af.md) · *ft*
+- [Ourselves Alone: a partial glimpse inside Ireland’s Sinn Féin](a3cb053b-08eb-43c5-8cc4-9c4c22fbf529.md) · *ft*
 - [Vantage Data Centers seeks $2bn in loans from Pimco and PGIM](e7a8a9fa-0dc2-41df-890c-9628efac54fd.md) · *markets*
+- [Reform candidate for London mayor said Tories ‘should have borrowed and borrowed’](f9969f50-b2bb-4a8b-933b-1e39932d6e27.md) · *ft*
 - [Say goodbye to the SaaSpocalypse and hello to the RenaiSaaS](6508d169-35b1-4e56-a29a-57911d9123d8.md) · *lex*
 - [British man admits inventing fake takeover bid for Canadian oil explorer](d3fe6f10-d03e-4580-b033-1fd39f9f8f97.md) · *markets*
+- [Mahmood demands ‘effective police action’ ahead of UK anti-migrant protests](f1542280-1e6e-40ea-ac7f-83a5866a19f2.md) · *ft*
 - [Apple’s big goal after foldable iPhone](cc99c301-8c5d-4014-889e-8eb374d993f9.md) · *technology*
 - [Stanley Druckenmiller says US borrowing costs still ‘a little low’ despite surge in yields](7410c56e-5350-48f8-a5e6-24f37c1581e9.md) · *markets*
 - [Oil, yen and egonomics](d4f7e9df-ca83-4e85-be23-5e5342aaf1e9.md) · *markets*
 - [Oracle’s data centre revenue surges as AI strategy accelerates](9df99d0b-6ef6-4530-8771-8b220f740e74.md) · *technology*
+- [FirstFT: Remembering the victims of 9/11](41fcad5f-054c-4b8b-8796-bcccaf9ae489.md) · *gillian-tett*
 - [Anthropic says it stopped scientists potentially developing bioweapons with AI](845cf3bf-59c5-4e53-a45e-e11d2339df9d.md) · *technology*
+- [FT Crossword: Number 18,477](21ad05d8-764f-4280-bfc4-b4466201e9b7.md) · *ft*

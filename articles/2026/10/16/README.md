@@ -1,33 +1,56 @@
 # 2026-10-16
 
-29 articles · [October 2026](../README.md)
+52 articles · [October 2026](../README.md)
 
+- [Letter: Badenoch gives this closet Tory reasons to be cheerful](c60c70b6-ee93-4f1c-b749-57ba73d55b2c.md) · *ft*
+- [Letter: Germany’s problem with influence-peddling former politicians](0fdab2e6-69fa-44b6-8826-d0361bca18b1.md) · *ft*
+- [Transcript: The AI boom stumbles](47dad10b-4e07-4acb-98fc-287aa94f6d0c.md) · *ft*
 - [Investors fret over AI debt](77408519-ecb1-4ab8-bde6-c6fe2bf48344.md) · *martin-wolf*
+- [Lessons in communication for Kevin Warsh. With Chris Giles](cec01eed-5b14-4784-9ccf-1cac07f6309d.md) · *ft*
+- [Art Basel Paris 2026](f2261560-a453-4d44-9459-02fe3efdae5a.md) · *ft*
 - [Why is the fintech boom failing to improve fin-lit?](4dfcf1ba-0b8e-4198-b0a4-e975ebde9066.md) · *markets*
+- [The espresso pot test of Italian capitalism](1eee5ed8-48dd-4c2e-9eba-a407d98b6a38.md) · *ft*
 - [Business school teaching case study: Balancing AI capability and control in cyber defence](f9397434-8c9e-4595-ac09-ec28726fd128.md) · *technology*
 - [Airlines should give up their fuel-hedging dogfight](2839679e-f329-41f0-a252-93444e81252c.md) · *lex*
 - [The secret fight around financial flows](9585ba4d-5036-4f5d-9656-0dc4f6bdee4e.md) · *gillian-tett*
+- [How Trump’s America fell in love with UFC](56d14d34-955a-41e9-90da-5eda7d179509.md) · *ft*
+- [Canary Wharf developer George Iacobescu overseeing new London skyscraper](dcab1c7f-00aa-4194-bdb1-0a0c6712e4e8.md) · *ft*
 - [Anthropic assigned highest junk credit rating in June](5a310aee-f555-4266-874c-b1b4db20186d.md) · *markets*
 - [Why law firms should resist the lure of the AI spin-off](0ce2a031-5c81-4b48-a4b1-d19585fd3a66.md) · *lex*
+- [Young people to receive less cash but more job support under Milburn welfare plan](c6e911dd-440b-4852-925c-448faeb52d98.md) · *ft*
 - [Wall Street’s AI wobbles](6a1ecb1a-a998-4cbb-be54-22df550a66ee.md) · *technology*
 - [The data centre IPO debacle that sparked a market meltdown](537c9a68-7b6f-41a7-80ff-acac5c52e80d.md) · *markets*
 - [So. About next year’s earnings . . .](d36787c1-f0b0-4445-8237-90eb4d521081.md) · *alphaville*
+- [Bets on Fed rate hold in October strengthen after Warsh comments](95a8e05d-fc20-441d-b271-64e87fe41f76.md) · *ft*
 - [Hiding from the everything trade](6533c873-29df-453b-9ac4-7b17e5a3576f.md) · *unhedged*
 - [FTAV’s further reading](fca7f5ff-94c8-4c78-90cb-d458fd27724a.md) · *alphaville*
 - [G7 economies plan simulated AI attacks on banks as cyber fears rise](ce1b9236-1e53-47f1-b1f9-443a9f430b0d.md) · *technology*
+- [Antoine Billore – the cheekiest boy in antiques](83a8155d-a4f5-4ef8-96af-502ca8f4a279.md) · *ft*
+- [ELV Denim is bringing a couture touch to Sanderson offcuts](06d33c3b-d06c-47da-837b-a6b1c81f621d.md) · *ft*
 - [Big Tech stocks suffer biggest weekly drop since ‘liberation day’](4c4f03f4-f878-4bd6-8128-5be7e3bb8ca1.md) · *equities*
 - [Sizing CoreWeave’s ‘unlimited’ insurance capital](6b9b0cb6-2d47-46e4-bc00-febb182a5af7.md) · *alphaville*
+- [Word Circle Number 131](62977ce7-35d9-41b9-a52e-f6c08f613764.md) · *ft*
 - [The once-obscure tech at the heart of the green energy trade war](bc221890-6718-4792-967c-9828e96f38af.md) · *markets*
 - [Shareholders should have a say on making AI safe](8540ec79-705b-4ee0-b7d3-ce041d757ecd.md) · *markets*
+- [World’s oldest gunmaker expands American foothold after boardroom tussle](4dffb678-9d90-46fa-b98e-40f988057984.md) · *ft*
 - [Starlink spectrum deal piles Elon Musk’s plate ever higher](b3979904-2252-4934-9cff-729a815cb4b0.md) · *lex*
 - [China unveils draft export controls on AI technologies and chips](e0a1295c-4492-4fdd-aaf5-55678a9ef9bf.md) · *technology*
+- [Albania PM refuses to resign as student protesters attack government buildings](24ea259d-da7a-4f5e-bb86-86b33e629a48.md) · *ft*
 - [FTAV’s Friday charts quiz](4ad90130-8f3f-4770-8567-f5cb51497386.md) · *alphaville*
+- [Carmakers face smaller cut in UK EV sales targets](6fc92bd5-e79f-42a9-833c-74b8fffcf1a7.md) · *ft*
+- [UAE had ‘clear incentives’ to influence Telegraph coverage, watchdog finds](44934b4f-f01b-45c1-9c51-ec4566e662a9.md) · *ft*
 - [Lufthansa exploring sale of software assets in €1bn deal](800db28a-9176-4ca3-9334-69ede9a2b3ef.md) · *markets*
+- [You Can See Everything film review — Elizabeth Holmes documentary is a mind-bending revelation](312bd81e-1fe6-4b88-a9a5-f6889980039c.md) · *ft*
+- [India police detain ‘Cockroach’ leader again to head off new protests](15922d6d-421a-4b33-a329-45443491e1be.md) · *ft*
 - [Citi becomes latest US bank to restrict AI agents from accessing accounts](f49c8e39-f07f-4177-9948-aabe55e5ed91.md) · *markets*
 - [Apple set for UK legal fight over iPhone tap-to-pay rules](d05f87bf-225b-43f9-86e6-2f9537cd75c6.md) · *markets*
 - [Can consultants reinvent themselves once again?](ff9756a6-6339-47ca-ae9b-efd00e019fe3.md) · *ft-view*
 - [Alexandr Wang, Meta’s AI wunderkind](7477e462-c899-4841-a5cf-c01706e23982.md) · *technology*
 - [Stockpickers: Bytes Technology, YouGov, Softcat](3b431be8-e758-42ef-b957-bdf8ef702529.md) · *technology*
+- [Trump’s press secretary Katie Zacharia fired after five days](ae21e5e0-6696-4cd2-877c-7d269b3bcf48.md) · *ft*
+- [Olly Robbins wins payout over Mandelson scandal sacking](5b9c0cfa-849d-40a2-92bf-0bd2e2b58871.md) · *ft*
 - [It’s nearly FT Alphaville’s 20th birthday. We did a chart show to celebrate!](95e1b194-7dab-4f69-87b4-27535772cf18.md) · *alphaville*
 - [Oil hits five-month high of $110 on new escalation in Middle East](8ee22d89-03eb-48dc-99a5-27555373a89c.md) · *markets*
+- [Transcript: Burnham — straight-talker or loose cannon?](f1e709e3-e0eb-47fe-844b-de658942c40b.md) · *ft*
 - [Apple blames ‘extraordinary’ demand as foldable iPhones sell out](7b236286-ca1d-4063-a728-7f968a638b8f.md) · *technology*
+- [Healey says new Heathrow runway would boost ‘growth’ despite Burnham wavering](d2d5efc6-e2e6-4342-a402-ada4b6c042ef.md) · *ft*

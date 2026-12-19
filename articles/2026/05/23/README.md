@@ -1,10 +1,13 @@
 # 2026-05-23
 
-39 articles · [May 2026](../README.md)
+50 articles · [May 2026](../README.md)
 
 - [SpaceX launches redesigned Starship in successful pre-IPO test](ae78c11f-9aef-4ae8-976d-a70db5b4aa91.md) · *technology*
+- [Senegal’s president sacks prime minister after power struggle](0e540e7a-31ff-437a-9671-c2e6307963db.md) · *ft*
 - [For sale: the private world of Martin Margiela](ad25bd5e-435b-420f-af5e-ddcadf4d323a.md) · *ft*
 - [Room with a view: the Florentine home of Bec Astley Clarke](f4e9e999-497a-4fe2-9aac-3c7d1ba1b0ae.md) · *ft*
+- [HTSI editor’s letter: get the juice on London’s most exciting new hotel](da1c4f2e-7894-49ac-bad4-fe304d7360fc.md) · *ft*
+- [Britain’s EV boom hits second-hand bump in the road](0c81cbb2-bd96-48b1-bac5-b97ab6f56762.md) · *ft*
 - [Weleda Skin Food is 100. It still looks terrific](9c050b57-a460-49d5-905f-b9054dbe8af0.md) · *ft*
 - [Mexico’s World Cup haunted by 130,000 ‘disappeared’ people](cdae546e-7142-4501-af26-8b5a3e4be786.md) · *ft*
 - [Twin Peaks on Prozac? Inside the world of designer Chloe Redmond Warner](7608dfc7-0892-4662-971a-14bd302aef29.md) · *ft*
@@ -13,8 +16,10 @@
 - [The blissful Italian lake hidden in Como’s shadow](5e6bf262-bdb3-4b22-84e7-891512693177.md) · *ft*
 - [Yuppies by Dylan Gottlieb — the strivers who reinvented New York](83aabe8f-f148-4644-a87b-19ccd1b57f11.md) · *ft*
 - [Breezy aperitivi: Sweet, bitter and fizzy summer cocktails — with lots of ice](95d91962-98ad-46b0-8eec-5fb87386e803.md) · *ft*
+- [‘I really should return for the full, big-ticket experience’ — Jay Rayner reviews The Cocochine, London](c787ec78-c353-4e01-88e7-673bf3d1e761.md) · *ft*
 - [The unprecedented cost of being a grandparent](a1025dca-de56-4715-b8a8-a3dc31e87d6c.md) · *ft*
 - [The rare midnight photos that might reveal the ‘real’ Marilyn Monroe](5e1814fa-220f-4ebc-9916-6ebeb24b0035.md) · *ft*
+- [How the smallest country to qualify for a World Cup did it](519816cf-0a58-4fff-bdc3-00fa17e7a0bf.md) · *ft*
 - [No one wins a trade war. Or do they?](50006f16-9eaf-410d-847c-3f32593d4d95.md) · *ft*
 - [PerfectTed co-founder: ‘It’s a big no to performative late nights in the office’](292d245b-114c-44de-9027-deff7a71f44d.md) · *ft*
 - [The new arms race in computing power](5aecd7b6-652f-4edb-b666-71f3f50fc43e.md) · *technology*
@@ -29,15 +34,21 @@
 - [Superdrug owner shrugs off volatility to press ahead with $30bn dual listing](52677cd0-7edb-4c77-8a8b-7ea252e9eeba.md) · *markets*
 - [Get ready to take sides in Big Tech’s giant IPO bake-off](f11e025d-bc28-49ac-a8ca-a881275f4f2b.md) · *markets*
 - [The AI revolution has turbocharged M&A](20aed12e-b196-44f8-8a9d-54ba5e37979f.md) · *technology*
+- [US crime and mortality is declining fast — what can the rest of us learn?](f4da6ec3-c56b-4b0b-b8a1-62ca7b0e6bed.md) · *ft*
 - [As Burnham kicks off campaign, Starmer fights to stay in the game](f742162f-24d3-4e12-871f-396f7830ec5a.md) · *ft*
 - [Swatch and Audemars Piguet’s collab provides a much-needed pop](ee775809-b4df-4856-bbe9-6294bbf16ac0.md) · *lex*
 - [Bond slump stirs vigilante fears](e16e6cdf-e824-4bc1-a199-e42746e602bb.md) · *markets*
 - [Boards of Canada fuse esoteric knowledge and science on Inferno — album review](af214775-519b-4c94-8db7-6b5207cc70bd.md) · *ft*
 - [BYD’s long and winding road towards the F1 grid](566af9d9-db4c-4e01-9e3c-dd1e3cc06374.md) · *ft*
 - [SpaceX, OpenAI and Anthropic IPOs set to test limits of AI boom](ae9bb47d-bd1d-473c-b4c5-abae0420cc12.md) · *markets*
+- [Marco Rubio combats Cuban-American backlash as he seeks Havana deal](b3eff5d9-10e9-407c-ab6b-1daeeed63a3c.md) · *ft*
 - [US oil producers increase output to capture price surge from Iran war](d0fc0074-86f1-46ec-bf80-9bbb6abb2c24.md) · *markets*
 - [Delivery Hero reveals Uber takeover bid at €10bn valuation](6d5df0df-74b3-4be9-a1ec-27322e1c3184.md) · *technology*
+- [US and Iran move closer to extending ceasefire by 60 days, say mediators](0f6f9962-c6c4-4c75-bba2-8b103edfbc85.md) · *ft*
 - [Starmer urges TNT to screen Champions League final for free](9095be50-5a7d-47fe-b68c-260b5ebb9de4.md) · *ft*
 - [US warns Japan of severe delays in Tomahawk deliveries due to Iran war](406bc3bb-068b-4f4c-b064-23082e8a9f70.md) · *ft*
+- [Two Weeks in August review — BBC’s sun-soaked melodrama is vicious, voyeuristic fun](414839a8-45f2-4559-b5f7-4020b1091b17.md) · *ft*
+- [Donald Trump says deal with Iran to reopen Strait of Hormuz ‘largely negotiated’](a27cc653-71ee-4668-8fcf-562fd7c9b93f.md) · *ft*
+- [Sunday Number 146: Numbers Puzzle](60e1a73d-34ae-41de-9e32-b471f11d84aa.md) · *ft*
 - [Russia hits Ukraine with hypersonic ‘Oreshnik’ missile](334b2b9e-10c5-4292-aa53-c1c0589f1413.md) · *ft*
 - [Suspect killed after gunfire exchange with Secret Service outside White House](a4b3f6e0-c0e7-4a80-b5ea-7d8dd4dd4de8.md) · *ft*

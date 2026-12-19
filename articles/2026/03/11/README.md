@@ -1,6 +1,6 @@
 # 2026-03-11
 
-218 articles · [March 2026](../README.md)
+231 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,315](898ae591-df9a-4fe6-9a5e-00a0dea10980.md) · *ft*
 - [UK government does not know what it spends on consultants, say MPs](f7fffc8e-1b5b-4466-9e73-f870e6fdb1ac.md) · *ft*
@@ -27,6 +27,8 @@
 - [Artificial intimacy: Prescribing robots to combat loneliness](feea43cd-0b54-4029-918d-fea2c2405a8c.md) · *technology*
 - [Good pay and prospects enhance tech sector’s pulling power](3ee0589e-49d7-4313-83d7-19b84a57a082.md) · *technology*
 - [Enabling autonomy and creativity in the age of AI](c8eaac63-c68a-4975-adee-f0e443944f26.md) · *technology*
+- [UK employers brace for workers’ rights reforms](15a70534-35ee-4bf1-bf4a-7f5811c2761d.md) · *ft*
+- [Ringing endorsement: the return of service bells](54a1cbfc-5e21-429d-af36-8ee8ea244dc7.md) · *ft*
 - [UK consulting firms draw recruits with Ōura rings and promise of upward mobility](f43362e9-99d1-432e-8c27-ea63057014d5.md) · *ft*
 - [Ask a stylist: how do you pack for business travel?](7bfd1821-830b-422b-b9c4-a95f51a54ac9.md) · *ft*
 - [Cambridge university comes first in employer ranking](6ce8bb29-824b-4ce5-a459-2ead769737e2.md) · *ft*
@@ -35,6 +37,7 @@
 - [Pushing private assets: are Europe’s investors at risk of a mis-selling scandal?](1d4e689d-9876-446f-8e81-6400bcf8d5f0.md) · *markets*
 - [Recipe: The only hummus recipe you’ll ever need](9a1c34e7-0cc0-4ce6-9b59-da2061c6eaf3.md) · *ft*
 - [People on controversial UK student loan plan each owe over £40,000 on average](366de11e-d967-41e1-afa7-dc714c7a1180.md) · *ft*
+- [Impala, London’s hottest new restaurant: an exclusive first look](7f1b3781-f8fa-40c7-a4c4-9477e5f036c6.md) · *ft*
 - [Rising sulphur prices carry whiff of unintended consequences](fe806576-66a4-49a5-9e4a-ddece14aad00.md) · *markets*
 - [Kremlin backs covert campaign to keep Viktor Orbán in power](34df20f9-487b-4cb6-9dc9-d676d959d1ed.md) · *ft*
 - [Fresh smart-casual menswear for spring](42529cb3-3432-487b-9614-cd6cb8e53129.md) · *ft*
@@ -81,6 +84,7 @@
 - [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](05ebc9e1-c69b-41a1-9f99-c0c004d244b8.md) · *ft*
 - [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](1643418d-150d-42db-b80a-e8f3955fe50a.md) · *ft*
 - [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](17e20167-c532-419c-8238-a459931e489a.md) · *ft*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](28bbe843-0a08-43df-8aa8-166af0c9c5d1.md) · *ft*
 - [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](2d607a16-de92-4371-a4af-6222ae765795.md) · *ft*
 - [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](2fcc55b1-90a3-4157-9ee9-5a370553f35b.md) · *ft*
 - [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](33951557-4e09-46a7-a6e6-d3ce3765bc55.md) · *ft*
@@ -118,6 +122,7 @@
 - [Japan to ‘act first’ to release oil reserves over Iran war fears](ffc35d71-2596-4472-9332-1fcaa123eeae.md) · *markets*
 - [The lucrative private equity pay scheme under challenge](e318bd2c-256c-45b0-8613-d261e7f39855.md) · *markets*
 - [Keir Starmer accuses Kemi Badenoch of U-turn on Iran war](ab357ccd-6754-4395-831b-2ed0f0a10d9e.md) · *ft*
+- [February US CPI data suggests firmer PCE inflation ahead](b6e5b392-eea5-4eb4-aa4a-a9d00c3afe1b.md) · *ft*
 - [Iran official says new supreme leader is ‘fine’ despite absence from view](81045b77-c3e8-4266-ade9-6a5282b79740.md) · *ft*
 - [China and Russia are capturing the global space sector](5b35fcb0-d51b-4cc7-a5ae-ffa883bd933f.md) · *technology*
 - [EU weighs lifting Russia sanctions against oil trader Niels Troost](30eabb8f-cd46-4549-b84a-ad5273269920.md) · *ft*
@@ -152,6 +157,7 @@
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](08e9fbf8-9841-48f5-8a0c-341f3bfce85d.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](0f8102a4-1ce9-4dfe-a25f-721efc01e709.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](13e1b75e-73ff-47f8-9cff-824cde70a287.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](1792ef38-da0c-481b-acd5-6c91f4c19394.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](203655d4-248c-499d-820a-cd8daab3cea6.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](23309139-a7ef-4e88-b8eb-f25811d86fc2.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](2753a0e2-92d5-48ee-b727-b4deaa453f47.md) · *ft*
@@ -164,6 +170,7 @@
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](40ba4b34-bc76-423d-aca7-4e262ce3d238.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](422603d1-d917-46e6-9c9e-8a74f1336989.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](42d15475-52eb-4370-ac07-8701108203f4.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](4602927d-540e-46e8-8f1e-134698a48217.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](48a9f9a8-b7fa-4bea-8f89-7aae9076e04a.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](4b075f55-dbaf-4465-95e8-a6a32b8dee13.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](4c7212a6-730e-4db9-b07d-64a11092f0ef.md) · *ft*
@@ -180,19 +187,24 @@
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](7c36ace2-e9eb-48b0-b65d-e614c27e42cb.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](7d2a18af-f75e-4318-b060-6c8d0c386a4e.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](7d2b07e8-9ed9-4574-bc75-d37266a89f15.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](83360a74-ab9a-4cfa-9728-7125c899ed98.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](83569e51-7688-49ae-8bd5-28698c4d170b.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](83a29a61-cef5-4ec1-ad60-48105d974689.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](83ff3cef-80f9-43a6-876e-cc2dfb338cba.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](843498be-4c4f-4566-ab30-95a1fcd65d7a.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](871b2a21-4f84-4c62-a845-8abaa541d799.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](87a06d69-7cb2-4aaf-82ff-da0bf8be43d4.md) · *markets*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](883d9a12-c877-4efd-ba05-6740a7ad9f3b.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](8c6019a6-3e90-412a-a30e-76ef707dec2f.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](8d899d33-1803-4140-9b6b-a7d51ddd9445.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](91b3fe8c-5dbc-4b2c-be59-3e20dc1bf725.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](95ef350b-2924-4ff2-a243-6da525484124.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](962b63dc-e77c-4fa2-8eb4-5f244dddcdd4.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](9be1b8eb-f9bb-41e0-9c23-a40b2275af19.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](9c3f81e2-1e4b-4286-9f0f-ab1048c954ce.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](a30b09bc-c91c-48b7-bf87-2682b2ce54fa.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](a897d41b-1af3-4216-ad06-7fd50010db17.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](ab7d0bbc-e22e-4b2d-bb34-57f366a0b962.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](ae1534ba-d30a-456e-a9f7-dda18fa3b322.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](b68c4595-d5b9-4694-96a5-49b64a2c83c8.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](b81a29a5-4d91-4611-a1ec-667f32f183b2.md) · *ft*
@@ -216,6 +228,7 @@
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](ed865f78-8d84-4a0b-9ea3-f8d962ea20b6.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](f1986e54-8349-4a11-9202-6997d5f13c6f.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](f74eb777-9103-46b0-a68b-2defd1ec2638.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](f83e6cca-ca08-445d-a8f5-f7a8d4c15631.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](f8c5581d-ec53-413a-afe9-5f417c3aea18.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](fb02f413-f0c1-4901-b4f2-260f01ee16dd.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](ff727bb8-4ab6-4211-b6da-856a9d9e0ab7.md) · *ft*

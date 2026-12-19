@@ -1,19 +1,49 @@
 # 2026-08-22
 
-15 articles · [August 2026](../README.md)
+45 articles · [August 2026](../README.md)
 
+- [Letter: How artists responded to the Franco-Prussian war](ac716b90-4562-43a3-8e7c-8c2dd5a012c0.md) · *ft*
+- [Letter: Don’t blame cats if they look for a second lunch](dfb6eee3-b080-4a75-991e-b465f3a3746f.md) · *ft*
+- [Letter: Modular housing may not be the panacea](dbfb104a-7896-4df2-be58-cd9961a65532.md) · *ft*
+- [Letter: The troubling vocabulary of machine consciousness](3c30957b-4178-4328-8145-b076e918cd4f.md) · *ft*
+- [Letter: Please, keep thoughts out of reach of the office bossware](c41ca722-f947-4db1-ad05-0c2cf941dd56.md) · *ft*
+- [Letter: BoJ’s wrongheadedness — a record without parallel](edf433cc-8f13-4440-b4d0-8690a1bea3f5.md) · *gillian-tett*
+- [Letter: Swarovski should try treating women with less condescension](0bde8d4e-2abd-4440-ac34-0f5ea4638bb2.md) · *ft*
 - [China’s robots rock, box and mix drinks. Can they outperform humans?](e16ded89-b618-4952-a0ab-96ef11d06582.md) · *technology*
+- [Why is architecture so afraid of colour?](90e19951-dd04-49d2-9dc4-fc9694d9e5ab.md) · *ft*
+- [Germany becomes Europe’s largest regulated cannabis market](6541cb37-1bc7-4f52-a8ef-f503d13be4ce.md) · *ft*
+- [Matthias Lilienthal: ‘At the moment, I hate nostalgia’](7d8022e4-e87c-4d46-8b28-e24e033a445c.md) · *ft*
+- [How de Gaulle united France — again](c313b3d5-f5b7-47b8-87f2-3434f8137155.md) · *ft*
+- [Why more young workers are leaving the UK behind](744eb696-823c-4157-ba36-422606c070ae.md) · *ft*
+- [My summer on a plate](412a2208-0c98-489e-aefe-08cc0969019a.md) · *ft*
 - [How Germany’s doctors, lawyers and dentists got burnt by private markets bets](00342102-98ee-47a7-b2cf-7878b9131afd.md) · *markets*
+- [What makes the most expensive paintings so expensive?](280f7e93-207a-4bbc-b81c-86e197b4fa4c.md) · *ft*
+- [Where to catch the late-summer sun](b16593dc-bb4f-4307-8530-d731ca3a748b.md) · *ft*
+- [Jon Ronson’s chilling foray into the manosphere](73e3b0e5-1f5f-4421-9f7b-fc2c3ebd432a.md) · *ft*
+- [The age of the populist financial scam](bacf81cc-3340-417b-bb6d-c1dc89fb3a34.md) · *martin-wolf*
+- [The strange hunger of hospital life](501856a5-6a71-4bc6-bc06-130d431d1af2.md) · *ft*
+- [The logos replacing gambling groups on football shirts](4709af27-5da9-4b12-bacc-32cc1a65a602.md) · *ft*
+- [The age of authentic perfection](56ddad9d-2f9b-49c8-9c41-a9f839e8bbd6.md) · *ft*
+- [On the road back to routine](7f1c3bbd-2e33-4c21-bb76-e4b0433ae8b9.md) · *ft*
+- [The fight to save England’s rivers](9399b276-d8b7-401f-a615-d46a32235b3e.md) · *ft*
 - [EU slips further behind US in race for critical minerals](c6220205-ee40-4b71-95c0-d53399a17cd1.md) · *markets*
+- [Escentric Molecules – the OG anti-fragrance – now has its own anti-store](4e1761a4-4a83-4056-8785-7d287d3fd014.md) · *ft*
 - [Why rivers, not lakes or seas, make the best companions](a7a706c8-7bba-4365-bb39-80163dab92b8.md) · *ft*
 - [Qatar cuts state spending at home and abroad as war shrinks economy](efe10069-cbe3-4071-a091-26afa74fb4b3.md) · *markets*
 - [This Oak House renovation is #NancyMeyersCore approved](e518497b-efae-4781-9b74-2b0b0709dfe0.md) · *ft*
+- [UK recruiters rebound despite European jobs weakness](fcb0d335-1025-4245-ac86-580969622d60.md) · *ft*
 - [Who counts in Trump’s America?](7c9cd212-58c6-44e1-b515-022271e4390d.md) · *gillian-tett*
 - [Edinburgh festivals demand more money from Scotland’s first tourist tax](ecf78c16-4b85-4cfe-9b34-dc9cf9f699bc.md) · *ft*
 - [Klarna’s stock crash shows the price of being a small fish in a big pond](73755e41-8a6d-4fb4-9f4e-5d768450fc54.md) · *markets*
+- [Europe’s fatal beauty](ff65daca-59bb-48f2-a6d1-e177a6409459.md) · *ft*
 - [Big running shoe brands are regaining their lead](48ec5bfd-c0ca-4cf8-8b97-3d73225b8258.md) · *lex*
 - [Mark Walter’s unravelling empire tests the insurance trade behind private credit’s rise](2099aab6-2492-4b86-b028-38e103d9104d.md) · *markets*
 - [Bossing the bond market around never works](b9e7a620-1018-4004-a3b0-3c85d494d21d.md) · *markets*
+- [Our rivers: a photography special](39abc701-3a5d-4fbb-8e1f-9aeedaeddf5f.md) · *ft*
+- [Is sport safe from AI?](ad87fbc6-831a-4a8e-84d8-bd62cf373ac0.md) · *ft*
+- [Russian ‘double-tap’ attack on Ukrainian shopping mall kills at least 16](a7837e1c-6865-42bd-9902-3d4c4b7f37ef.md) · *ft*
 - [Chart of the Week: Who owns government bonds?](b48dd083-0cdb-4f48-8be3-c73c000e3cdf.md) · *unhedged*
 - [Lula turns to Donald Trump as unlikely ally in Brazil’s clash with Marco Rubio](da43f854-8083-4ec1-86da-76b47c84e64a.md) · *ft*
+- [Mark Carney says Canada ‘at war’ with US over trade](e3b5c236-bd5f-45c2-8ddf-5279a7375d3f.md) · *ft*
+- [Israel’s Syria strike may have been bid to provoke Turkey conflict, US envoy says](d770cdbf-46b1-4928-9ec7-e1155db679d2.md) · *ft*
 - [Sunday Number 159: Numbers Puzzle](f192c08d-2b91-4c1d-a4a9-9a20a004e469.md) · *ft*

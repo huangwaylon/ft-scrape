@@ -1,34 +1,60 @@
 # 2026-08-19
 
-41 articles · [August 2026](../README.md)
+70 articles · [August 2026](../README.md)
 
+- [In wake of Clacton by-election Farage parliamentary investigation resumes](6b98d20c-b687-4b9f-a4ac-623ea429e0a7.md) · *ft*
+- [Correction: Christian Balshen](61336a74-e9dd-417e-a337-08a58595f31d.md) · *ft*
+- [Letter: SMEs like the flexibility zero-hours contracts offer](3c6b9c78-1461-4703-8f13-2596ec1ffc3b.md) · *ft*
+- [Letter: The best developments will foster a mix of building uses](7353ccce-5594-4ee4-8fce-50fbbd06a591.md) · *ft*
 - [Letter: Markets will always punish strategic ambiguity](6d187a01-9bf9-4de6-b05a-d871482247bc.md) · *ft*
+- [Letter: A self-deprecating comic catchphrase](1a921eba-67d7-4e30-9e39-1d28678b0063.md) · *ft*
 - [Chinese humanoid robot maker surges 600% in trading debut](14cd8246-7fb1-4f8f-81b4-8de11ced79e5.md) · *markets*
 - [China eases limits on Nvidia H200 chips as AI race escalates](6c5650fb-969d-4d4e-80d6-8d11002a8cf7.md) · *technology*
 - [Mohammed: prophet, trader . . . and capitalist?](18a827cb-d8b0-4cfd-a84f-bb6576085d80.md) · *gillian-tett*
 - [Borrowing costs hit multi-decade highs](8405e5ab-949e-4ddc-9acb-a6a27ced6b04.md) · *markets*
 - [Canadian pension giant turns to Blackstone and KKR to seal infrastructure megadeals](d5a10e15-3760-4b22-b41e-65dee212c411.md) · *markets*
+- [Should I sign a prenup to protect family assets?](231a4f4b-98c2-4e6a-90ad-95c2003c55cd.md) · *ft*
+- [South Asian art’s biggest problem? Fakes](552fb3e2-6891-408d-bf3a-6845b8b78442.md) · *ft*
+- [Ask a Stylist: which tops will keep me covered and cool at work?](8de875d1-f421-4ac4-8367-c888c988116c.md) · *ft*
+- [Le Marne – the Piedmont hotel where fitness meets gastronomy](08c554c0-d336-40f4-aea4-2b9cdcd2e115.md) · *ft*
 - [Postcard from Kansas: my pilgrimage to the centre of America](3533debc-cec9-4cc0-a484-9a198b82606d.md) · *ft*
 - [BlackRock and Oaktree take keys of top supplier to Hollywood studios](739b7e0a-01e0-4798-966d-f1d60e62647b.md) · *markets*
 - [Kazakh tenge soars as foreigners pile into government debt](17625ee5-4bcc-4ef4-aec8-6e4b513e223a.md) · *markets*
+- [Mass expulsion was once a taboo idea in Europe. Then came Maga](34a99573-0fa1-422b-9263-147f9ed7be6c.md) · *ft*
 - [When brands lose their magic](59ed10fc-0e58-454c-9f93-d4d258ccfd9c.md) · *ft*
 - [Global food security may be collateral in Ukraine war](a2e965ee-31be-40ad-ab13-75861b6df838.md) · *markets*
+- [The key inflation signal for investors](ec2e966d-a281-42a2-9ceb-b14b3be2f4d0.md) · *ft*
+- [Recipe: A peach-perfect warm-weather salad](aa8aa0de-c7ce-405d-a101-e2b0d34e0d26.md) · *ft*
+- [Venezuela abandons Nicolás Maduro to fate in US jail](51d68f38-df09-4f78-bb80-02a4b4684235.md) · *ft*
 - [Revolut to let Nik Storonsky borrow up to $250mn against his stake](a1e7a6e3-f7b9-4ed4-a823-b5e6274aab9b.md) · *markets*
 - [Can Mexicans be weaned off an addiction to cash?](6af7701e-a9ab-4a9f-bb67-ca7ab8f78fff.md) · *markets*
 - [Travel e-sim boom threatens mobile industry’s roaming cash cow](64ede483-c179-42fa-8fd2-f13b13cbd8ad.md) · *technology*
+- [Why Britain needs a Messi budget](117e3a76-0b5c-4e99-a6da-3421cb8d5da7.md) · *ft*
 - [Private credit’s mounting strains](ade8f80e-a5aa-4696-a6ca-40865c77229f.md) · *markets*
 - [What high streets can learn from the success of retail parks](de2449f0-c6be-42df-9650-b61a42547651.md) · *lex*
 - [Transcript: Mohammed — prophet, trader . . . and capitalist?](926c85f5-846a-4447-b363-854c12f77bbf.md) · *gillian-tett*
+- [Transcript: Borrowing costs hit multi-decade highs](b32856c1-c157-4b76-bcd9-9b3d126b5ea9.md) · *ft*
 - [Craig Wright, academic publishing phenomenon](fe3a8ce6-e348-4588-aba0-bb88650f87b9.md) · *alphaville*
 - [Singapore unveils tax cuts for asset managers amid global talent tussle](6b62e9fb-d2e4-4739-9b71-8771d7e36a2d.md) · *markets*
 - [FTAV’s further reading](7775e64c-10aa-41bc-b670-c895e0bd3a41.md) · *alphaville*
 - [The defence stocks aren’t defensive](8f896be1-dd04-4476-ae70-8d67a6627ccd.md) · *unhedged*
+- [Chinese carmaker Chery to open UK R&D centre](bba9ad75-bc9c-4ca3-af41-77e6714fdce1.md) · *ft*
+- [July inflation keeps BoE on course to hold rates in September](a888e3d8-e0c3-40ea-96fb-cd3e22e9e6d1.md) · *ft*
 - [Sweden’s EQT buys Australian rugby league club in first sports foray](032f5586-b958-41b3-a21e-6799269bd589.md) · *markets*
+- [Democratic socialist unexpectedly wins Florida primary](115fc315-66f3-4eee-b717-4105f13f4d9a.md) · *ft*
+- [Carlsberg buoyed by alcohol-free beer and soft drinks](2365d125-6160-4a24-8bb6-14b01f035b97.md) · *ft*
 - [Is AI really responsible for recent job cuts?](0dc14b44-96f6-4b1f-921a-8cba8030eafc.md) · *technology*
+- [I quit Coca-Cola. What should I drink now?](a8c93a14-d5f7-435a-ae3c-7d8e43e3e6b5.md) · *ft*
 - [UK software group Pinewood agrees £545mn PE takeover by Ridgeview](b36d4655-b05f-46a9-87b2-145437dbdc3b.md) · *markets*
 - [The US economy is running hot](0632931b-1c3b-4ef8-aa18-038afe5d7761.md) · *alphaville*
+- [Gen Z band Westside Cowboy eschew smartphones for big feelings — album review](51249a1b-77c0-4744-8734-adc6e939c6b0.md) · *ft*
 - [We need to rethink how we pay for water](8b4a32a0-f14b-4069-a2e5-5e4d55b0906d.md) · *markets*
+- [British free speech group hit by unease over Maga links](c15ce62d-fc69-4c2f-ae3b-0dc4dac8a49a.md) · *ft*
+- [Moderna shares nearly triple on skin cancer vaccine success](a98a77e2-5156-4189-b971-974a7e60130f.md) · *ft*
+- [France to expel two Iranian officials in diplomatic dispute](9d9d4388-2b90-48c7-8294-9c2183ba6ba6.md) · *ft*
+- [Investigators discover track ‘irregularity’ near site of UK train derailment](ec9afdc4-5fc8-4333-83a7-80b25e1009bb.md) · *ft*
 - [US Treasury to boost long-term bond purchases in bid to steady market](777c9014-2f12-45cf-8224-6bbe808c62cb.md) · *markets*
+- [Israel to probe troops over killing of Palestinian child Hind Rajab](bfbc93ef-36e0-4ec0-b9ef-a84691fd41c5.md) · *ft*
 - [Price of olive oil doubles in five years: how UK inflation has hit shoppers](7a9c6019-bd0b-44b4-9a2d-db02ee881266.md) · *ft*
 - [Moderna’s cancer shot: exciting for investors, inconclusive for patients](d8ff1233-01ff-496d-aa18-91233c1db051.md) · *alphaville*
 - [Putin pledges help for Wildberries warehouses hit by Ukraine](bed337a0-8917-4026-a406-b5ed832f36e6.md) · *technology*
@@ -36,6 +62,7 @@
 - [Google strikes $12bn AI chip deal with Marvell](0fdb094c-fc03-4d3c-8da6-bd11af88ff63.md) · *technology*
 - [Why recruiting is going retro in the age of AI](eeaee74a-3852-441e-81df-f7c4177dd863.md) · *technology*
 - [Humanoid robots don’t deserve their superhuman valuations](ba2a65de-7b9a-4938-bde6-91d41722ea08.md) · *lex*
+- [The US munitions crisis goes back further than Iran](d7c1c90d-8b85-4044-a6b0-2a085f96714e.md) · *ft*
 - [Grain prices surge after Ukraine war chokes off seaborne exports](91f17b0f-9c31-483e-b828-d90dad931a2f.md) · *markets*
 - [Don’t mess up London’s knowledge economy](d30247d9-6e9e-4c2b-a6fc-9e751a9f7110.md) · *ft*
 - [Private credit risks remain at large](b58c7ea1-1b97-4f1f-b19d-2544041ec0a8.md) · *markets*
@@ -43,3 +70,5 @@
 - [Stripe to buy start-up OpenRouter in $8bn deal](6e83ce44-1bff-4a07-86ad-5355c0d240ff.md) · *markets*
 - [US government debt hits $40tn as borrowing rises at historic rate](673f8c35-1433-479f-803f-0597cbe7ef74.md) · *markets*
 - [Hudson River posts $11.4bn trading windfall as it seizes on market tumult](6a9f79b8-d47c-4cd2-b4ed-1ac77bd75576.md) · *markets*
+- [FirstFT: Backlash over law firms’ ‘crazy’ early hiring](832a6431-5af9-4dd5-aa72-1d4f570527cf.md) · *ft*
+- [FT Crossword: Number 18,457](79b80f5d-793c-4069-8381-f9f04f8d04fe.md) · *ft*

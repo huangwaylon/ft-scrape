@@ -1,18 +1,26 @@
 # 2026-10-09
 
-39 articles · [October 2026](../README.md)
+57 articles · [October 2026](../README.md)
 
+- [Letter: Why public procurement is a double-edged trade tool](49ea027f-6f19-4edc-9629-85d79fc60dc1.md) · *ft*
+- [Transcript: Is France too blasé about borrowing costs?](f115f3ff-4c68-47ce-9da8-883ff3797e0c.md) · *ft*
 - [Australian data centre operator pulls $5bn IPO](205ef7a5-321f-46e3-8097-d055bf1f6b3b.md) · *markets*
 - [SoftBank wants Gulf money to expand AI bet](f9b00f7e-874a-44f5-9344-6fc262fa90bc.md) · *markets*
+- [Working in insurance guarantees a wide range of careers](9a5b52a4-ea89-45d0-a0cb-148ff0ebc015.md) · *ft*
+- [Cash in or branch out: how to get started as a banker](af381748-358b-492e-b270-4dc824ab3431.md) · *ft*
 - [Competition for best entry-level finance jobs intensifies](b48ab3b0-b65a-449f-90e1-6eddedb067f7.md) · *technology*
 - [Asset management hirers seek personality and skills](c5a56603-be96-41bc-a00f-562f0407bedd.md) · *markets*
 - [Crypto companies linked to Trump-backed firm in $141mn legal battle](e08fbdee-8268-4eb8-99b4-5f7089749d59.md) · *markets*
 - [Cheap AI ‘deepfakes’ give new twist to US political attack ads](42fea52e-a4de-4613-b409-ca52d0a2aac2.md) · *technology*
+- [Dan Pearson talks taste](c934f02a-ab72-463d-ba83-8a9eaed094a0.md) · *ft*
+- [Who will crack the Gen Z art market?](f3863792-4f41-4eab-8572-a5760017888c.md) · *ft*
 - [Institutional investors challenge PE fund model with direct deals](2f320dca-b1a0-4451-ab8f-73640edd06c0.md) · *markets*
+- [Israel’s ‘scorched-earth’ ceasefire in Gaza](fca64ddb-d787-4369-9b81-95199f1510a5.md) · *ft*
 - [Kremlin-backed money launderer named London fintech in payment network](1273931a-238d-45a9-85b3-5c847e79b5ea.md) · *markets*
 - [Why bank stocks are falling despite surging interest rates](83993bb2-35dd-4ae1-a4b2-8b6c3762a84b.md) · *lex*
 - [US 10-year Treasury yields risk hitting 6% for first time since 2000, Pimco says](a752a86c-cf05-4152-b842-2ae6b6bf3fe0.md) · *markets*
 - [Some much-needed American optimism on Europe](c0bec605-c948-4249-be2d-a76e0e60203b.md) · *markets*
+- [University students will have to meet minimum entry standards to access loans](e7b87569-f660-4c96-8313-5af5b2bcb86a.md) · *ft*
 - [The energy crisis is changing what investors want from oil majors](7b354a5d-9702-407a-a4bc-8703c6ba7b72.md) · *markets*
 - [Five ways to tell if market trouble lies ahead](7acb5862-cde5-49b4-a5f1-5f6e6977a9c7.md) · *equities*
 - [Why Starbucks and Chipotle really don’t belong together](4dabb3fd-70fd-46f1-9773-f38411ecb162.md) · *lex*
@@ -21,23 +29,33 @@
 - [FTAV’s further reading](b2efb147-5380-4d78-b648-cc5e442d1ce1.md) · *alphaville*
 - [Hedge funds as systemic risks](c1a8b8f4-7508-49bc-990b-3ecc5a4f20ee.md) · *unhedged*
 - [Most countries unprepared for bank failures, watchdog warns](ca31d01f-d5a0-4bd4-bcc2-4aaa68f4ca22.md) · *markets*
+- [The LA home that became the peak of Hollywood chic](89122aa9-23ac-4278-adca-18687c2aac8a.md) · *ft*
 - [FTAV’s Friday charts quiz](4597f34b-f376-4c45-9379-24e79a724053.md) · *alphaville*
+- [German spy agency under pressure from allies over ‘treason’ scandal](20efce56-8ef3-475d-8084-26e5ab942f5e.md) · *ft*
 - [EU countries to overhaul financial market supervision](77b79f83-9dd1-49b1-be59-b5ca3c2ad5fd.md) · *markets*
+- [Number of people caught in UK’s £100,000 tax trap doubles in four years](baa39f13-36d8-4fb5-8bbc-a67249c900d4.md) · *ft*
+- [Is my dog a racist?](5a0fce1a-9210-4025-863c-d67b7f1a5df6.md) · *ft*
 - [Japan declares cyber space emergency as attacks soar](2d4333d1-8119-44a4-a5a5-2ee9ef2544fa.md) · *technology*
 - [The struggle to fix Africa’s debt crisis](78cfa32b-b117-4c49-b061-72519878cd54.md) · *markets*
+- [Germany Rearmed — a historic shift back to military power raises alarm](21b41e8f-3df3-4c77-8bdc-b71b7b3c8df5.md) · *ft*
 - [*SOLD OUT* The FT Alphaville Pub Quiz returns to New York City on 17 November](bf03380a-3193-4342-b300-bcbfd8f51187.md) · *alphaville*
 - [Former Deutsche Bank star trader has rate-rigging conviction quashed](d16e8abb-ce63-4ed4-b2f2-3a0805e9cab1.md) · *markets*
 - [Computer scientist David Silver: ‘Where are we going without AI?’](462c303b-b96c-4262-a7ca-e9ae7e440828.md) · *technology*
 - [Ukraine strikes Russian tech giant’s data centres](b90417e7-4d32-48cc-a508-5d405e7cd2ee.md) · *technology*
 - [Death-spiral finance: altcoin edition](c84a0307-714c-4279-9073-caad985cce63.md) · *alphaville*
 - [The ECB will sit on the sidelines during France’s debt sell-off](084bf164-ee7b-4744-a869-4dea488459f8.md) · *markets*
+- [No peace, no quiet](eab7e6ea-7391-48cb-a1d8-e34821b9bde5.md) · *ft*
 - [How to shield your portfolio if AI goes ka-boom](ee329e29-aec9-4876-829e-022683f425f8.md) · *equities*
 - [Iran attacks tankers beyond Strait of Hormuz](83b817d5-df71-41a6-bef5-3db55a3a89cf.md) · *markets*
+- [Götterdämmerung at Paris Opera pales in comparison to the protests happening outside](55949b8a-e224-4988-b139-adbfd0d50083.md) · *ft*
+- [Get used to multi-party politics, it’s here to stay](b35a575d-ff53-4580-8946-9054d7aeb388.md) · *ft*
 - [The wisdom of prediction markets](88485f17-cb90-46cc-a302-6c87b29622c1.md) · *equities*
+- [Directors’ Deals: CMC directors buy in as choppy markets boost trading](543a0c0d-f893-407e-b9bc-55e2d91dca40.md) · *ft*
 - [Stockpickers: Avingtrans, Tesco, JD Wetherspoon](873b1b9c-5e5c-4f34-9b96-6250ffd26783.md) · *equities*
 - [Donald Trump pressures Mexico for energy deals in crunch trade talks](dda61be8-88bd-4ebc-bde5-ba440308d518.md) · *markets*
 - [The remarkable resilience of the global economy](af3454c2-c425-4d4f-bac9-3e073bbfc1a7.md) · *ft-view*
 - [Hurricane Isaias kills at least two and disrupts US oil and gas production](f7d90625-0d78-44b2-927f-d63f4dbc5e8d.md) · *markets*
 - [Trump agrees deal with Putin for Russia to release diesel on to global market](84ca76fd-0eed-4fb6-aea4-f72638a9d9c8.md) · *markets*
+- [Flydubai co-pilot planned 9/11-style attack on Tel Aviv airport, UAE says](8f5225d4-539c-40e2-b9f5-19c1b5d6222d.md) · *ft*
 - [The hazy OpenAI growth metric driving Wall Street](62653892-2333-4953-a8d5-cfd760ae3257.md) · *technology*
 - [Why OpenAI’s revenue numbers really matter](58e684a0-b8ed-4d7a-a2d6-6bf739cb2fa2.md) · *lex*

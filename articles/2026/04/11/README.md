@@ -1,8 +1,9 @@
 # 2026-04-11
 
-70 articles · [April 2026](../README.md)
+79 articles · [April 2026](../README.md)
 
 - [Historic Nasa Moon mission returns safely to Earth](8f92c5ae-49af-4a63-a5e6-66a571ea990c.md) · *ft*
+- [Transcript: A shaky ceasefire](3da33df8-75bb-494f-b1f7-01867afc6c07.md) · *ft*
 - [Can design make people feel at home?](e38187d4-d411-4640-9d23-aa1a2bcb4643.md) · *ft*
 - [Monument – for massive furniture with even bigger gravitas](53de6267-cee6-4960-9dd2-22b33f6e6e01.md) · *ft*
 - [Is your shower too boring?](68c29bbb-eb81-4b65-a55e-dd2032694328.md) · *ft*
@@ -13,8 +14,11 @@
 - [HTSI’s spring design special celebrates the singular view](7d476f0c-7115-4f39-b4fb-d4999316a764.md) · *ft*
 - [HTSI editor’s letter: meet the design obsessives](7ebe34cb-b425-4497-aec7-92bf4ca4f63c.md) · *ft*
 - [Clients’ barrage of AI-generated queries risks pushing up lawyers’ fees](744d2c77-a34e-4ca0-9f0e-ce8cdcdee483.md) · *technology*
+- [The story behind an almost forgotten 1950s feminist fantasy classic](412ac1f5-3734-4445-a36d-ad186fbd643d.md) · *ft*
+- [Other, Bristol: Is this the best city in the UK for indie restaurants? — review](ffcaa3a9-68eb-4737-8058-2c29b6fb32eb.md) · *ft*
 - [Across the altiplano to Bolivia’s city of silver](a7e80f7a-4f30-41f9-b80e-0a16e38348df.md) · *ft*
 - [Dubai: Conversations in a crisis](c9029475-b7cc-419c-823b-4caf78247ecf.md) · *ft*
+- [Girls on film](77def2c6-e1af-4f9d-80ba-53f6fb0dbfb5.md) · *ft*
 - [The invitations we consider in our lives](708a91cd-ad02-4fda-8bb8-417a8fb49e7c.md) · *ft*
 - [‘Fortress China’ shows cracks as Iran war strains supply chains](f201105e-cb6c-49ca-9c40-26eb52b41607.md) · *markets*
 - [The return of Baby Reindeer’s Richard Gadd: ‘I’m a big fan of art as therapy’](7f8e8f3c-aba8-4452-a837-544ad98afedc.md) · *ft*
@@ -33,6 +37,7 @@
 - [The tragedy of leisure](b91b739e-2164-463c-a8e0-54b59650a9f9.md) · *ft*
 - [UK households turn to solar panels as energy bills bite](5b45c7cc-2745-43ad-8809-bada96703ff9.md) · *ft*
 - [The UK police’s latest problem: crowds of unruly teens](def1709c-7f1e-403e-93a1-7ed2cfd91166.md) · *technology*
+- [Yet more reasons to look on the bright side . . .](f9e6dbaf-8c15-44d5-b754-f482bfb4ca3d.md) · *ft*
 - [BP’s proxy fight exposes bugs in shareholder voting machine](c5d544c6-2e24-4853-b113-f2239851057c.md) · *markets*
 - [Mortgage borrowers seek shorter-term deals as market volatility saps confidence](5234ae7e-4386-47c3-b623-ff2f8a6f42cd.md) · *ft*
 - [Royal balm will not rescue the Anglo-American relationship](870d19ed-6a39-4f30-8b41-9f011e65b68d.md) · *ft*
@@ -44,6 +49,7 @@
 - [The damage wrought to the Middle East’s oil and gas supplies](f7e61ecd-59cb-4be0-92c4-94198e60ba76.md) · *markets*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](06939f16-c0af-4143-86ad-3b6621caa996.md) · *ft*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](07c31500-f447-435f-9635-b36d9a240f4d.md) · *ft*
+- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](084c7f12-bdd4-49a6-9c88-56454a1c6eb9.md) · *ft*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](1f233893-998a-4c98-9821-7dab7ef9f8e3.md) · *ft*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](2b2dd984-36e6-4f61-bdb7-c11f1a923dd3.md) · *ft*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](2e156dbd-4293-42a9-b6ad-e9ff79624362.md) · *ft*
@@ -63,9 +69,12 @@
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](a53964a0-e2ae-4ea3-98cf-20859606f967.md) · *ft*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](beb75691-5f03-490c-b566-8823c73f84c9.md) · *ft*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](c529bee9-3333-4ab7-b0bf-16e8edef00fb.md) · *ft*
+- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](cb6d76b1-4352-468e-a741-20059b155bd8.md) · *ft*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](d5c00c1b-0807-4f94-b181-4f3a50937540.md) · *markets*
+- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](f0550810-df8d-40bf-acc9-684207e95d9b.md) · *ft*
 - [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](f67c12bc-114d-4fb8-9bfc-e4210b4cd250.md) · *ft*
 - [Superyacht hyper-personalisation helps Sanlorenzo sustain sales boom](61930c9a-ebb2-4a64-bc50-b984de443a7c.md) · *ft*
+- [NFL’s media rights stand-off hits a plot twist](7db28af4-2bd2-4a38-a887-0d979089a32b.md) · *ft*
 - [South Africa’s ANC looks to shore up power as local elections loom](6e9da11a-ecaa-4e7b-9a45-31e001fedac6.md) · *ft*
 - [Chart of the Week: The S&P 500’s woes in Trump 2.0](163e88e9-a8c5-4540-9d77-d5ba620a42ff.md) · *unhedged*
 - [German far right pledges migrant deportations and Russian school exchanges](93d8aceb-110b-45c2-89a4-e833beab4b14.md) · *ft*

@@ -1,17 +1,25 @@
 # 2026-06-09
 
-77 articles · [June 2026](../README.md)
+101 articles · [June 2026](../README.md)
 
+- [Correction: Steve Bannon](b73a7b04-ca7c-4cea-be62-fc96090f6208.md) · *ft*
 - [Letter: Ageism in advertising](e855898e-ee52-4fd6-86bc-401f92ad9e0a.md) · *ft*
+- [Letter: Software coders suffer too](893fd072-6fbc-4d81-b337-cdd8d88340b7.md) · *ft*
 - [Letter: AI allows sellers to peel away consumer anonymity](c1aaea9b-551e-49c5-a213-f3ef555b0719.md) · *ft*
 - [Letter: UK wealth exodus wave has crested but the tide has not turned](efe5d56d-386c-4d6b-bc80-8c3818ad7992.md) · *ft*
+- [‘Old people and children are quite similar’: China’s silver economy shines as births plunge](21af91fc-bc15-451a-ad01-5ed4a67dac48.md) · *ft*
 - [Has India lost the AI race? Not entirely](1f456605-4d56-40d3-a3f7-16ad75045f27.md) · *technology*
+- [Chinese exports climb as AI boom fuels trade](703878be-0a8e-469e-9688-c22061e4bae3.md) · *ft*
 - [Israel’s war strategy strains relations with US](c82cd896-7a95-465c-a0a6-3fce3faa9df9.md) · *markets*
 - [Fifa faces empty seats as 180,000 World Cup tickets hit resale market](ac26baee-691d-4e77-9fbf-756aaa463b63.md) · *ft*
 - [Fintechs offer fix to Africa’s financial problems](ca6c59eb-341f-4d9b-b6a6-050ab3e9951c.md) · *markets*
 - [Africa’s manufacturers struggle against the odds](aee42d33-4913-4390-864c-49f2de32540e.md) · *ft*
+- [Trading app drives change in Egypt’s investment culture](0af662bf-1672-40c5-bbd2-e9898f6ea001.md) · *ft*
 - [MC Escher — the mathematical visionary who had trouble with numbers](c331ced6-b5aa-4fa9-88f4-7bec2c212349.md) · *ft*
+- [Kenya Airways: riding out storm after storm](732e6736-4954-4b77-82bc-928e3282225d.md) · *ft*
+- [Max Beckmann’s granddaughter on living with his paintings — and the artist’s love of cartwheels](ec064b2e-7fb5-4507-af38-6daad374e36f.md) · *ft*
 - [The unlikely corporate winners of AI](5ede9d4d-3989-49b5-a282-4722c8d8fc59.md) · *technology*
+- [‘Age of electricity’ lights the path for Sun King’s solar success](635957a4-7212-45fa-a399-89e5cea867f6.md) · *ft*
 - [How Violette Serrat sold her French beauty secrets to the world](7f9a64e5-b0d0-460c-835c-9fa56773a9ce.md) · *ft*
 - [Hungary deploys AI to track alleged Orbán corruption](0c4406da-4ffa-4de9-981a-d5117559cc35.md) · *technology*
 - [Is your home ready for the ‘highlight of the astronomical year’?](c88341a6-ace4-4a74-8358-167ea1914bfc.md) · *ft*
@@ -30,8 +38,13 @@
 - [There is a simpler option for making AI pay its way: tax it properly](318620d3-c6b0-417c-9483-c2065ff8b6a3.md) · *lex*
 - [How the Natural History Museum became Britain’s most popular attraction](25202b0a-72f9-4cfe-ba92-5e7e1f26b8f8.md) · *ft*
 - [Why the film industry needs franchises like Star Wars](2371b204-c37c-4471-93a0-31a48e3c361d.md) · *ft*
+- [Canadian premier who defied Trump urges him to seal trade deal](a93e3d01-b810-41b3-98b9-800c897f8bf1.md) · *ft*
 - [Gender divides emerge as big factor in Burnham by-election](fc237625-8a6e-46b9-8243-190516ab3eb3.md) · *ft*
+- [Italy’s World Cup of banking drama](cb904c2e-c7d6-4357-bb18-00689fd19624.md) · *ft*
 - [Why are we still arguing about the industrial revolution?](f8379b23-f029-4274-b508-5452d965ad28.md) · *technology*
+- [Who calls the shots? Trump and Netanyahu clash over diverging goals in Middle East war](64213988-ec72-462d-b9b6-e56acebb85df.md) · *ft*
+- [Transcript: Israel’s war strategy strains relations with US](798186f5-7da7-4f0d-baa6-c33d9f85eae4.md) · *ft*
+- [How Italian banking’s comeback kid fell victim to rival bidders](bb6af61f-9208-4738-874a-c74f3a7aa6e4.md) · *ft*
 - [EU capitals to rip apart ‘sacrificial lamb’ first draft of new bloc budget](4e9b2c0f-f979-40b6-82c2-360fe68ee7a2.md) · *ft*
 - [What Aristotle can teach us about AI-enabled quantitative investment](d9420326-c0ea-43f9-8ffc-a6d4a461e64e.md) · *alphaville*
 - [We’ve died and gone to volatility heaven](8b339aea-3a57-48d0-96b5-9e7da87ca253.md) · *unhedged*
@@ -44,6 +57,7 @@
 - [Christopher Bailey acquires Burleigh pottery](fdd5e7bc-70aa-4234-a948-e59380a9ccec.md) · *ft*
 - [Drug gangs harness tech in arms race with Europe’s police](1b1333ca-55e6-4012-a92a-1797f0f6f2a1.md) · *technology*
 - [Airbus plans German-led alliance to replace doomed fighter jet](b326330d-41fa-45df-ab3d-7826b16bf7c9.md) · *ft*
+- [Will Keir Starmer fight or fold?](a3fdcb1a-901d-47ac-82c2-ed92f4eaf597.md) · *ft*
 - [Oil market defies predictions of summer supply crunch](78638fc1-8780-4521-9ad1-0793e11604ef.md) · *markets*
 - [So long Tate & Lyle, stock market trivia titan](0f11d7d3-1104-4d32-91f4-8f5ceb861745.md) · *alphaville*
 - [Bubblegum gems are summer’s sweetest trend](1ce03d36-c0bf-4da4-83dd-ef12bca31cab.md) · *ft*
@@ -52,6 +66,9 @@
 - [Which collagen will work best for you?](b0915ebb-f46e-43f6-aa6a-78144d4e76d5.md) · *ft*
 - [How Poland’s Orlen kept supplies flowing during the Middle East war](aa40de26-9424-40e1-a02f-dc8097745357.md) · *markets*
 - [Real Madrid and the dangers of mixing fans and finance](424f292c-df34-4fd1-9b2e-f88c95cdecf3.md) · *ft*
+- [Welcome to the era of the $5mn-plus home swap](6ba75dcc-e20b-4494-8c8d-8c5fee0040e2.md) · *ft*
+- [Star City review — paranoid Soviet space thriller is fantastically tense viewing](7a04af9b-75ee-4c4f-9c84-e04228dd3f73.md) · *ft*
+- [Jpegs transformed the art market — was it for the better?](db380ae8-6609-4ab6-b3aa-6257ff719595.md) · *ft*
 - [Trump is becoming Jimmy Carter](c6e506e0-4b95-437b-8fad-ac436a71c3de.md) · *ft*
 - [Neil Woodford’s W4.0 hits out at FCA’s legal threat](21ee53bb-21e2-4553-801a-418c6a0fcfde.md) · *markets*
 - [How to Rule the World — Stanford’s lucrative bond with Silicon Valley](8897224a-dbe4-4616-a48e-fd7a77e1985c.md) · *technology*
@@ -60,6 +77,9 @@
 - [EU considers suspending rise in Russian oil price cap](a61e339d-7387-4f21-acb0-851732f2d6f5.md) · *markets*
 - [Lessons from Germany’s (entirely predictable) UN Security Council defeat](02125b2b-f560-47d5-8910-c1568aecf05e.md) · *ft*
 - [Brussels orders Meta to open WhatsApp to rival AI agents](dda5bc48-d2ef-40ce-98f7-920bb8cf65ca.md) · *technology*
+- [Boots in talks over $10bn sale as owners look to ditch IPO plan](46dc04b8-c5b8-440f-8924-b7ee0b51e131.md) · *ft*
+- [Maureen Lipman gives a tour-de-force performance — but Allegra hits the wrong note](d72d2b65-5a9a-4bf1-bce0-b6032f1fb132.md) · *ft*
+- [The Vivisectors — campus novel meets omen of environmental doom](69a6f64c-8acb-4669-b374-87e433f2c912.md) · *ft*
 - [Disclosure Day film review — the truth is absurdly out there in Spielberg’s new alien romp](f0c398c8-4abe-4e7c-b815-a1ae21a2e4f5.md) · *ft*
 - [The Fed is going to have to rethink its global role](5510c113-22f1-4234-897a-bdd5e97e9946.md) · *ft*
 - [Nasdaq slips in volatile trading as 2026 high-flyers pull back](13d4845a-f278-489b-ab89-a2e9e6a79ede.md) · *equities*
@@ -68,13 +88,17 @@
 - [GSK’s $10.6bn cancer deal will lead to more](a2d62793-934a-48c7-8098-30aac2d9f301.md) · *lex*
 - [Oil slides as US official says Hormuz transits are ‘meaningfully’ climbing](c7e5bbbd-65ed-4678-baee-a4b63123e0e5.md) · *markets*
 - [Keir Starmer to tell ministers to quit if they back Andy Burnham](56bae666-52f8-42ed-846c-abe65c94eb2d.md) · *ft*
+- [Do black holes do more than devour matter?](39af5a8f-b291-4ae7-bce9-daab1b5cc91b.md) · *ft*
 - [The hard truths about England’s receding coastline](78067073-fa05-416e-80e9-065dcee17427.md) · *ft-view*
 - [Why are investors so jumpy?](e7b70df7-2632-4f7e-9462-c22b8e3a4e51.md) · *markets*
 - [Pope Leo meets Trump foe Bad Bunny](57f19d5c-0f6e-4302-8c03-1a19abb34dd3.md) · *ft*
 - [Taiwan’s opposition leader tells US and China not to use her country as ‘pawn’](4f667f6f-efd0-4c3f-ab49-9f0d1099a8ba.md) · *ft*
 - [GM bets on sodium battery tech to challenge China dominance](6a26c6e1-ec55-4a6a-8ddc-18405ca52c9a.md) · *ft*
 - [Apollo hunts for Japanese life insurer to boost growth](7462744e-530e-459b-a89f-581a242bc0f9.md) · *markets*
+- [Magistrate shortage threatens English court reforms, MPs warn](6e66b4c4-d9f3-468c-8557-a5303f6da49c.md) · *ft*
+- [Social media platforms warned over role in fuelling Belfast riots](4b62b71c-949a-4600-b03c-813636cf9071.md) · *ft*
 - [Letter: US universities will require more than a court ruling](9e818715-ef7e-4bdc-aa97-6b3be14a38f3.md) · *ft*
+- [Letter: EU not eager to replicate Switzerland’s arrangement](7c497411-3836-4c7e-b04e-efff63c7a4cf.md) · *martin-wolf*
 - [Letter: Why audit reform is vital to Britain’s capital markets](93b7d7bd-ce0f-40d0-b5ea-d099059a0cb0.md) · *ft*
 - [Letter: Fifa gets off lightly in your analysis of its finances](f5b8ec55-da1d-4cb6-9fe0-30f380b08165.md) · *ft*
 - [Letter: Hedgehog banknote appeal](1fa24381-a976-4310-9af4-877d64c3aca1.md) · *ft*

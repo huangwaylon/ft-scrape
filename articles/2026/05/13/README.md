@@ -1,31 +1,37 @@
 # 2026-05-13
 
-137 articles · [May 2026](../README.md)
+152 articles · [May 2026](../README.md)
 
+- [Rift in Labour Party as calls for PM Starmer’s resignation increase](a7ee2fe8-7da4-42b4-9798-ab602dc461f0.md) · *ft*
 - [Donald Trump’s plan to discuss Taiwan arms sales with Xi Jinping rattles Asian allies](156bf437-b5a8-40de-98c5-1ffe47d88b70.md) · *ft*
 - [1MDB financier Jho Low asks Donald Trump for a pardon](86010fcd-8161-49dd-a267-1e08eb919911.md) · *ft*
 - [Will Chinese companies still move to Singapore after Manus crackdown?](8774ab60-e94e-4386-b8f9-e89caaa5d11f.md) · *technology*
 - [JPMorgan reshuffles investment bank chiefs amid wider shake-up](113ddfa2-7322-45f2-ac10-59bb1b302444.md) · *ft*
 - [Transcript: UK bond vigilantes ride again](772e8cef-7823-4ad8-a80a-3df0bce6871a.md) · *ft*
 - [AI Labs: Google DeepMind plans its comeback](139a9794-5a23-435f-9564-9bea54ae9114.md) · *technology*
+- [UK bond vigilantes ride again](ae6c129d-c934-4334-92d0-629c3ed39e9d.md) · *ft*
 - [Why money is the biggest shared hallucination in human history](d9fc38d8-5811-428e-804c-d1c31033e027.md) · *gillian-tett*
 - [State rebuilds after ‘monstrous’ rains amid risk of repeat](877b3161-ecd0-413d-9670-b9ad7f0211b4.md) · *ft*
 - [Crunch time for Rio Grande do Sul, Brazil’s ‘gaúcho’ state](0d222459-7501-4cfb-94b4-f71003e9b90b.md) · *ft*
 - [Brazilian wine aims to make its mark on world stage](9e8eeef9-aca7-4cc2-84a9-03f4db3fdceb.md) · *ft*
 - [Rio Grande do Sul’s farmers battle ever more extreme weather](1b55747c-33c6-4e43-8e24-4ca294237353.md) · *ft*
 - [Amazon’s Panos Panay: We’re not necessarily going after a phone](99ab7093-d680-40ad-baa7-1c32302bb363.md) · *technology*
+- [Rio Grande do Sul sits at sharp end of Brazil’s demographic shift](b6ef9690-33f7-4814-9620-5cb53ae38e7a.md) · *ft*
 - [Call for entries: UK’s Fastest-Growing Companies 2027](074dfb1f-3aef-4527-af20-94e293ea0a4b.md) · *technology*
 - [Porto Alegre nurtures growing list of new technology ventures](606613f9-f965-4e18-9fad-91054a23d513.md) · *technology*
 - [Diary of a garden rescue: Patrick Grant goes tree hugging](ab324498-b66f-4cae-9ed5-56e9b2592828.md) · *ft*
 - [Brazilian gunmaker Taurus eyes shift from civilian pistols to military contracts](0f39167b-fd66-4146-80ed-2265aaa21299.md) · *ft*
+- [Airelles Palladio has arrived on Giudecca. Can it conquer Venice?](f28dd338-bdbf-4a45-be50-4014cfd7d206.md) · *ft*
 - [JPMorgan is finally rolling out its consumer bank in Europe](41c4c05b-9850-44cb-ba70-029f2cadbed1.md) · *markets*
 - [Hormuz crisis prompts hoarding of vital supplies](cb1bc242-a00b-4ec6-b5f2-6a1c0ae3b519.md) · *ft*
 - [Hormuz closure stalls construction projects as material costs soar](aa8971d8-5240-4c11-9c16-7da75e212982.md) · *markets*
 - [The Iran war and the future of cheap flights](a8f9aa9b-94f7-4188-8c53-e18b614c373f.md) · *ft*
 - [Euroclear plans to accept HK-traded Chinese bonds as collateral](d2d0b529-9596-4695-ab57-8c5942f0e41b.md) · *markets*
+- [Vladimir Putin and Volodymyr Zelenskyy cool on US-led peace talks](09273889-e9b5-4317-b989-911c84df36fa.md) · *ft*
 - [Private credit isn’t the problem — concentration is](a3409d5d-4e75-4a3b-9f4d-6791c0118c2b.md) · *markets*
 - [UK inheritance tax plans for pensions could cause family disputes, experts say](6238f133-c3a7-4b96-aa25-8f4ec2551111.md) · *ft*
 - [Jeff Bezos’s Blue Origin weighs first external fundraising](3715879c-35ac-400d-9e01-7171fd76b86c.md) · *technology*
+- [Recipe: A teabag is the secret ingredient in this midweek salmon supper](b0c5108c-9513-428e-8b63-a815a4ba8783.md) · *ft*
 - [Data: you don’t know what you’ve got till it’s gone](46d7c52d-9ef6-4a44-a241-a1eaab64a321.md) · *ft*
 - [Europe’s few AI plays soar as US tech frenzy goes global](adabe0fe-3418-4f06-8c08-98db21250a49.md) · *equities*
 - [Why artists’ love for opera will never die](b4aa8efe-49a5-424e-9cf2-a32756acc97a.md) · *ft*
@@ -41,18 +47,22 @@
 - [BuzzFeed and GoPro learn nostalgia does not pay the bills](2932ffbd-cae3-4760-988c-f3dd318c3e30.md) · *lex*
 - [Correction: Heard and McDonald Islands](ebc4faa4-6596-4981-b661-e6f415fa38e6.md) · *ft*
 - [MSCI to cut some of Indonesia’s biggest companies from global indices](9536c89a-e778-41a6-b408-b30df0a58c6d.md) · *equities*
+- [BoE chief economist becomes an outlier on the Monetary Policy Committee](0cac5e89-42cb-4e21-a71a-da4cf5188631.md) · *ft*
 - [Letter: The leisure illusion](dbf46c07-5850-4e28-ae56-08566696cd53.md) · *ft*
 - [Letter: Here’s a plan to get HS2 back on the right track](5d5d7644-901f-4dce-b02c-30d84ce6ab3d.md) · *ft*
 - [Letter: Ruminating on wealth and favour — and the afterlife](754d0461-cb3f-4899-81f5-a30fea3cf7a8.md) · *ft*
+- [Letter: Any move to PR must be put to a referendum](e36fd5b3-23ec-44f1-ac25-4ed9bb4f55f4.md) · *martin-wolf*
 - [Letter: Northern Ireland electoral maths adds a further twist](a94c9c00-14cf-44df-bc0c-cebe6afc8a39.md) · *ft*
 - [Letter: Reasons to question an original hypothesis](f2dc4c06-4775-4e12-9df3-8de37039ea80.md) · *ft*
 - [Letter: Dollar-denominated debt didn’t help the Mexicans](770d5bb4-c306-49f3-8dcf-ab9c0d995c53.md) · *ft*
 - [Letter: Carbon impact of turning US farms back to prairie](26c37e50-4624-4198-af34-48b603db2936.md) · *ft*
+- [Letter: A mistake markets make when they value software groups](75ebaeb0-e250-4030-93b9-25fb517109ca.md) · *ft*
 - [Miami got NYC’s billionaires. Will it get their businesses?](668b3c95-ad9e-484b-b57c-cbc8e3988127.md) · *alphaville*
 - [Rich northern states demand strict rule-of-law conditions for next EU budget](80f3f7ea-b861-41ea-b0d2-b94ceebfade5.md) · *ft*
 - [FTAV’s further reading](1a560812-3372-43c7-9dd9-5c81ba0b1f44.md) · *alphaville*
 - [Disinflation disappears](2e3f38a8-4415-4349-845f-c67425178863.md) · *unhedged*
 - [India more than doubles tariffs on gold imports](99e57544-97a6-4a39-aa2f-13dce681038b.md) · *markets*
+- [Transcript: Why money is the biggest shared hallucination in human history](122b53cc-98b1-4cff-9051-40feb5568d07.md) · *gillian-tett*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](01d1bcf7-e809-4543-80d9-57ee87edd127.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](0b6a250a-b2a6-47eb-9e6d-5ef918ee4cb6.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](2adc217b-103c-4f0a-aaaa-9da2c2043eed.md) · *ft*
@@ -100,12 +110,14 @@
 - [Trump cuts to grocery subsidies bite US food companies](df832d87-0cd7-4918-a578-cf089c81711a.md) · *ft*
 - [Made in Sarajevo – the Bosnian craft boom](16a139a0-540e-4fec-ae10-3160c43545fa.md) · *ft*
 - [Wary China braces for Donald Trump’s visit](127e16f5-f8e7-49e8-85b5-69323911485d.md) · *ft*
+- [EU to force rail operators to sell tickets for rival services](a42a145d-9ae9-42ad-a70b-c7a9da568972.md) · *ft*
 - [Architects are taking their design cues from kids](0e6e8e1c-d112-403f-ad70-c06131c791da.md) · *ft*
 - [The rise of the American corporate gerontocracy](f24dc56a-7f03-437b-9ab2-b612bbe80a33.md) · *alphaville*
 - [How the dream of a non-profit OpenAI died](26fbe8ab-4a21-44d4-be60-11f416d104a2.md) · *technology*
 - [Czech arms group tests Berlin and Paris with offer for stake in tank maker KNDS](53c7d604-3c8a-4eeb-bcd6-b71359f922b7.md) · *ft*
 - [Nigel Farage faces investigation over £5mn gift from crypto billionaire](3ac372a0-412c-43ae-a294-8f7779c0b45b.md) · *ft*
 - [Badenoch is underpriced to become prime minister](d0f2d8c9-2799-43bf-8f6d-c1939e59ee2b.md) · *ft*
+- [Donald Trump demands Xi Jinping ‘open’ China to US business](2b82d07e-20fe-46b6-82a5-46fb425551ce.md) · *ft*
 - [Poland accused of helping ICE deport Ukrainians from US](74bafa10-9e13-4c6c-aead-5ec668723812.md) · *ft*
 - [The indelible appeal of tattoos](37f0594c-0eea-47ae-973d-77c761270ad5.md) · *ft*
 - [What was in the King’s Speech?](4017ceef-7122-4bbe-8975-6221c88e0736.md) · *ft*
@@ -122,9 +134,12 @@
 - [New York cuts transport prices to World Cup matches it is hosting](64d0d203-4b9f-494d-8a06-aea0cf74b276.md) · *ft*
 - [Brown-Forman’s $17bn bid rejection leaves a bitter taste](23eb0905-45b0-4ecc-b12a-5bd9fbb0b40f.md) · *lex*
 - [The battle for the soul of Labour](b0f90ec3-8094-447e-9cf1-96019978c5f6.md) · *ft-view*
+- [Neanderthal dentist drilled into decayed tooth almost 60,000 years ago](6ff0b2de-2717-4648-b058-b68a78edd628.md) · *ft*
 - [Italy’s Ludoil agrees to buy Beny Steinmetz-linked Sicilian oil refinery](8562cf9a-aa4a-4fe3-b669-b522d1c1588b.md) · *markets*
 - [Shares surge in debut of power producer favoured by Trump energy agenda](fd5ca76d-23b7-42b5-a09d-0a1fd7d1de01.md) · *markets*
 - [Saudi Arabia launched strikes against Iran](bbab4ea7-bb54-47fd-98c9-bb66fb52c78f.md) · *markets*
+- [Xpeng in talks with VW about buying a factory in Europe](c2586266-b18d-49c2-99b6-e151eec312f1.md) · *ft*
+- [Senate confirms Kevin Warsh to succeed Jay Powell as Fed chair](2f1a9453-d062-45a4-9991-9a9552542e25.md) · *ft*
 - [What can we expect from the Fed under Kevin Warsh? You asked, we answered](a53c2628-094b-4524-95d8-4eab1f48ce15.md) · *ft*
 - [How could a challenge to Starmer’s premiership play out?](8035196d-47eb-4705-b5a8-2420324b794b.md) · *ft*
 - [UK regulator pushes private credit groups to share more data](e455b060-a5e6-4e6e-83e3-bf9bab1ac495.md) · *markets*

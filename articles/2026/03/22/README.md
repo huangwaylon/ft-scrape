@@ -1,6 +1,6 @@
 # 2026-03-22
 
-82 articles · [March 2026](../README.md)
+83 articles · [March 2026](../README.md)
 
 - [Sunday Number 137: Numbers Puzzle](afba0a53-b7b8-4958-ac9f-63088be9c464.md) · *ft*
 - [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](0b8b9a23-edb9-4d42-a726-045a01273fc4.md) · *ft*
@@ -70,6 +70,7 @@
 - [Pakistan and Afghanistan tensions reach breaking point](2b7f2a46-2025-4656-9568-d68ef9af0e1c.md) · *ft-view*
 - [Are investors betting on stagflation?](44584af5-a4ec-470d-8880-1323c4be21da.md) · *equities*
 - [How the Iran war could derail the AI boom](df3f208a-2512-4a75-b2f3-d3bd27bae2e8.md) · *markets*
+- [Cuba hit by second nationwide power outage in a week](fbe02716-7512-4a5b-aa7b-fe9b9477a41c.md) · *ft*
 - [War with Iran has exposed American fragility at sea](a492b155-d8c4-4c7d-93ab-6a0d40e74489.md) · *ft*
 - [Starmer adviser calls for temporary UK energy profit cap](d2aca8fa-1b73-4345-891a-be8b4b08729c.md) · *ft*
 - [School politics class: Biggest Nato allies reject Donald Trump’s Hormuz armada demand](4059e789-5396-4a81-8ebf-a74b752fd70f.md) · *ft*

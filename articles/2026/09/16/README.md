@@ -1,38 +1,86 @@
 # 2026-09-16
 
-34 articles · [September 2026](../README.md)
+82 articles · [September 2026](../README.md)
 
+- [Letter: ‘The most valuable cargo ever brought to US shores’](f39ec83d-8aea-4b9a-9945-caa8e349f03f.md) · *ft*
+- [Letter: America’s costly exercise to persuade allies to build their own AI](25667fa7-3ee6-40cc-91ff-06224e50e3cf.md) · *ft*
+- [US charges five people linked to Russian ‘assassination network’](30b8d485-dfce-4b0e-912b-d32a4b5f9018.md) · *ft*
 - [Why the US and China are at odds on AI threats](83023f2f-0c12-4239-bf27-99d8e378ec5d.md) · *technology*
 - [FT Weekend Fest: Is the AI boom a bubble?](1f32a85c-7866-4b09-b70e-051a94265e5e.md) · *technology*
 - [Meet the Fuggers: Europe’s richest family ever](91070dcd-5b35-44f1-8941-60efaefc2c47.md) · *gillian-tett*
+- [Iran’s hidden leader stirs unease at home](ffe402ca-564a-457f-a861-18083a361e50.md) · *ft*
+- [Hedge fund warned ousted lawyer to settle £36bn BHP dam collapse claim](6ec74be5-9e4c-49c0-a9dc-d3a0ae324a17.md) · *ft*
+- [The unravelling of Missoni](2e3ad452-cd81-4df0-8eec-09112033ea37.md) · *ft*
+- [How Switzerland turned tax competition into a national sport](c11fd1dd-8783-4894-9f53-109d7edf376f.md) · *ft*
 - [Can our children still prosper in the age of AI?](b59fa5e0-c0e7-4c3f-856d-9cfd11f878ed.md) · *technology*
+- [Postcard from Athens: the capital has history, culture — and some of Europe’s best birdwatching](393eaee8-e968-40dd-bc3f-8a0ac9d37157.md) · *ft*
+- [A top London lawyer wants to create ‘the California of Europe’ in the Algarve](a4d98da2-12e2-4c6a-a60c-46aaeb69ff2a.md) · *ft*
+- [US billionaires line up to bankroll Republicans’ election push](2285c111-b103-4b04-96c7-fe26a3c04c3e.md) · *ft*
 - [A hotter planet meets dearer money](9e7aa9ce-6c02-49fc-9224-62fb5767f1b1.md) · *markets*
 - [‘Buy British’ military procurement is a poor way to defend the realm](3a216d29-6ed0-46a2-9835-2d9b427b7e88.md) · *lex*
 - [AI can forecast the future. Should we let it?](4d69377c-a2b6-4c20-a485-3dbbafc6daa3.md) · *technology*
+- [Ørsted boss says Europe must act on ‘unfair’ Chinese wind turbine makers](786b8ce5-3a11-4e34-b811-41ec165f5916.md) · *ft*
 - [Crispin Odey judgment is lesson for firms over ethical failings, warns FCA](90fd247a-69a0-4066-aa9d-f51a3e659434.md) · *markets*
+- [Transcript: FT Weekend Fest — Is the AI boom a bubble?](37d65049-fd13-4e5b-8dbb-fee57af5b316.md) · *ft*
+- [UK looks to ‘land drones’ to transform beleaguered Ajax fighting vehicles](3c38362f-70c3-4275-bcfd-bea41a2bf473.md) · *ft*
+- [Fed should defy Donald Trump with rate rise, top economists say](f62e467a-bcb6-423d-96f2-b2b1e08faaa8.md) · *ft*
 - [With AI, ‘I told you so’ will be too late](9dd894cd-dddd-4388-ac00-dbd14d40dc52.md) · *martin-wolf*
 - [Sullivan & Cromwell discovers private equity](69a2a7a0-ecd2-4d05-915c-55a6352889ff.md) · *markets*
+- [Transcript: US billionaires bankroll Republican election push](d2008942-ae1b-4461-b697-87d1790e6480.md) · *ft*
 - [World’s best-performing sovereign wealth fund expects equities pullback](6b6a27bd-2725-4591-be8a-fda643c2ac5c.md) · *markets*
 - [The BoE’s three balance sheet problem](3401a104-598d-4145-a03b-8bb08b2d7165.md) · *alphaville*
 - [FTAV’s further reading](85f684e6-15df-4015-a626-73a5e2f2b438.md) · *alphaville*
 - [AI debt vs Treasuries](033b21e7-b5d5-4511-ae01-53edaa4e051e.md) · *unhedged*
+- [Slow Horses series 6 — the droll spy thriller is reliably brilliant TV](dc1b30e2-2506-4a69-8f38-70c531d02cc3.md) · *ft*
+- [Road fuels push UK inflation higher in August](97496b98-c749-4fde-88be-4ac95030a8c8.md) · *ft*
+- [Ursula von der Leyen backs Canada’s ‘associate membership’ bid](8fed428e-7bcc-435c-9487-cb4e6a795328.md) · *ft*
 - [EU to restrict social media and chatbots for children under 15](410db291-f133-4d72-b883-b2d5a32abbf8.md) · *technology*
+- [Scrapping triple lock on pensions need not wreak political damage](2262cdb5-aaab-4a24-8017-a16f154dc3d7.md) · *martin-wolf*
+- [Hugo Boss names Mike Ashley’s son-in-law as new chair](96e80f6b-f4b6-4873-9d05-ab8740b1fd96.md) · *ft*
 - [What are the risks of using AI to draft my will?](c9f54d41-6617-480b-82ca-d5ffcb11669d.md) · *technology*
+- [Conner Ives talks taste](2078898b-4095-4289-aa84-0d67b3645318.md) · *ft*
 - [Scientists test new (and old) navigation systems to end GPS dependence](bad109a9-1a34-4663-9dd8-e757b3f38c62.md) · *technology*
 - [The Extended Farageverse is coming together](7727d99d-dce5-48e9-aebd-7d09ab3aa608.md) · *alphaville*
 - [Hormuz crisis threatens to undermine long-term LNG demand](31f41c2e-084b-4bdf-a548-bf3d1139dbbe.md) · *markets*
+- [Farewell to Eden by Sebastian Faulks — a plea for peace](53839b23-b3dc-46b5-856f-22f5396fa5d0.md) · *ft*
+- [Golden Boy — Josh O’Connor delivers a calculated performance in Clifford Odets revival](214ad92c-cafd-4cda-85e1-cb1a9519df53.md) · *ft*
+- [Lucie Rie and Hans Coper, two potters united by a shared ambition](74012b94-6530-4c3b-a80e-d5dce7d6e835.md) · *ft*
+- [Timeless Tintoretto review — the Italian artist who brought Heaven down to Earth](f90f34e2-3ad5-4034-b328-ad54e8a5aaf7.md) · *ft*
 - [AI bosses’ safety push sparks rift inside OpenAI and Anthropic](d085adc5-977b-4c7e-9641-9824d1d345d3.md) · *technology*
+- [The British right’s patriotism problem](d29a4116-0511-4a85-b005-b1b4b110cdcd.md) · *ft*
 - [Chinese oil prices hit record highs after attacks on Saudi pipeline](3a88d016-9575-4c11-bd34-14606964a867.md) · *markets*
 - [Anthropic’s mother of all risk factors](29f0dac0-0523-46c4-a573-cd681a69b445.md) · *alphaville*
 - [AI must not outrun safety controls, DeepMind co-founder warns](0fc3ae6d-732e-4f08-950e-8669b1fcfd8e.md) · *technology*
 - [Scientists grow human brain tissue in mice](b36ab062-dfe2-4d20-b584-f3d8739c44a6.md) · *technology*
 - [Oura will struggle to justify pulse-racing $16bn valuation](8abe8957-83c1-475a-b6d0-556d094f474d.md) · *markets*
 - [This is good for AI!!!! Aaargh!!!!](1b95b8c0-3563-4c3d-93f2-9d4d9fe3bc2e.md) · *alphaville*
+- [Resident Evil review — a video game movie with the propulsive thrill of . . . a video game](9bcd4e37-9257-4982-af61-127ff52b2f73.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](018dcc00-70f3-48de-8568-9dee0732852a.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](0840bad3-1f0d-4271-995d-0df6b78a03f7.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](30d4977c-9d9f-40aa-97fa-21a3cfdd44a9.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](414f1019-ad2b-4017-9426-229d2bfcd737.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](4f46f8bd-9567-4912-993b-1470f64fb62d.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](54ed8631-66ee-4bbb-a0dd-2e9de73618ba.md) · *ft*
 - [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](61b5fbae-9dd6-4980-bd1f-effe54b72d84.md) · *markets*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](638601db-1235-47cf-b553-2f05fab9367a.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](89bf259d-d627-448b-b355-21320131e646.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](9ce08c09-bec3-4d5e-9b08-66ecdfd744ec.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](aadf49f2-71b6-445d-8f49-834b50e6e90b.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](afffc693-b13f-461e-afe3-ddfa8db298ab.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](b87407ec-7b77-4548-9385-099160d2176f.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](bc9d372a-d9b7-429f-af4e-0edeaf24f6be.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](ca258ee0-168f-45ca-becc-78d512780faa.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](e92249fe-79d4-41c6-8d34-7bc81d01b3bd.md) · *ft*
+- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](ed2a443e-e101-42d8-a70f-8ccb9f91b5fe.md) · *ft*
 - [AI is creating ghostwriting jobs on LinkedIn](7a5e15e4-799a-4476-ba9f-018b1d82c76f.md) · *technology*
 - [Turkish stocks slide in ‘fund run’ as investors withdraw $1bn](3f9013b1-11a8-4dbd-a985-b0577fd95313.md) · *markets*
 - [Britain’s unsustainable pensions lock](d4368014-a79f-4887-a839-1fc43b52fca1.md) · *ft-view*
 - [Trump oil ally Harold Hamm to invest in Venezuela](7be92efe-13d6-4d02-9f77-0e8229b3b8fa.md) · *markets*
 - [Hackers demand Revolut pay $3mn ransom after data breach](d1f2c9bd-26ce-4e87-9da4-fe0238bd531d.md) · *markets*
+- [Federal Reserve raises fed funds rate with likely more to come](b990fc74-9efe-4de0-a6ca-64427e6e4f84.md) · *ft*
+- [FirstFT: Warsh defies Trump](d719d59e-cb2a-4488-a4cf-2f291a85e9ca.md) · *ft*
+- [Mark Walter and Todd Boehly sell Chelsea FC stakes to Clearlake for £950mn](a9099b59-b5ed-47e2-bdf3-ae26f5dd7317.md) · *ft*
 - [US passes bill targeting importers of Russian oil](42ab32f0-8c22-4912-a928-c73552305b7e.md) · *markets*
+- [‘Life-changing’ breast cancer drug now available on NHS in England](e1f59abc-6ecf-4cef-80aa-75d201f731d0.md) · *ft*
+- [FT Crossword: Number 18,482](4a0c7dd3-b1fe-45b4-bd2b-ec17541eb28d.md) · *ft*
 - [Holtec pulls IPO over ‘perfect storm’ in AI sector, founder says](5f4a4fce-72bb-4ea6-862b-1da1234d5b25.md) · *markets*

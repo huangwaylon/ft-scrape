@@ -1,6 +1,6 @@
 # November 2026
 
-867 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+942 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -28,13 +28,13 @@
 | [2026-11-09](09/) | 28 |
 | [2026-11-08](08/) | 14 |
 | [2026-11-07](07/) | 10 |
-| [2026-11-06](06/) | 39 |
-| [2026-11-05](05/) | 43 |
-| [2026-11-04](04/) | 35 |
-| [2026-11-03](03/) | 31 |
-| [2026-11-02](02/) | 26 |
-| [2026-11-01](01/) | 10 |
+| [2026-11-06](06/) | 42 |
+| [2026-11-05](05/) | 62 |
+| [2026-11-04](04/) | 52 |
+| [2026-11-03](03/) | 59 |
+| [2026-11-02](02/) | 32 |
+| [2026-11-01](01/) | 12 |
 
-**By section** (an article can be in several): technology 322 · markets 314 · alphaville 84 · lex 49 · equities 41 · unhedged 24 · ft-view 19 · martin-wolf 8 · gillian-tett 6
+**By section** (an article can be in several): technology 322 · markets 314 · alphaville 84 · (none) 75 · lex 49 · equities 41 · unhedged 24 · ft-view 19 · martin-wolf 8 · gillian-tett 6
 
-**By source**: listing 867
+**By source**: listing 867 · sweep 75

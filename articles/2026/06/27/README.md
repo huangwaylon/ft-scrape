@@ -1,33 +1,46 @@
 # 2026-06-27
 
-40 articles · [June 2026](../README.md)
+54 articles · [June 2026](../README.md)
 
 - [Trump administration allows some access to Anthropic’s Mythos](4b578b5c-258a-48f5-a5e9-15eef5659573.md) · *technology*
 - [Apple seeks to buy memory chips from blacklisted Chinese company](d72a25e2-7bde-4aa9-bd8d-0c4f3d6cb2cb.md) · *technology*
+- [Charlie Gladstone: ‘My father looked backwards — we’re looking forwards’](7b0cdf18-b260-401f-bc48-13b1a4101064.md) · *ft*
 - [The HTSI watches and jewellery special summer 2026](11cd5112-d986-4db9-91b9-10fed7dfed23.md) · *ft*
 - [Enter the mega gem](d102eab5-a8e5-4c3a-8627-b8aace90fdea.md) · *ft*
 - [HTSI editor’s letter: how I learned to love jewellery](b79ef4b4-3001-4a9f-a443-eb6422239259.md) · *ft*
 - [The crafted home: ceramic furniture that’s uniquely unorthodox](131ce696-d6a1-4e61-ba31-2fcad6177f04.md) · *ft*
+- [In Rome, Diana Molayem is putting her faith in holy jewellery...](54172630-d18f-4264-8a09-b74d359f1c42.md) · *ft*
 - [Madrid: the growing pains of a superstar city](8955cbef-afe8-4c9f-8381-b279c7f4c2c0.md) · *ft*
+- [Can our (very distracted) pop critic learn to listen again?](8da2caf5-bfe4-47f9-929f-c46e9fe41663.md) · *ft*
+- [Kazuo Ishiguro on his love of train films: ‘People might call it an obsession’](b3124b41-27b8-4133-ad67-c6da19819f0e.md) · *ft*
 - [My moment on the Tour de France’s greatest stage](15b3c506-417a-4b2e-b5f0-bfbfaac1616f.md) · *ft*
 - [How a Lebanese love story was forged in the shadow of war](d106acd9-cfd4-4aea-bb78-6eac66083872.md) · *ft*
+- [The Oresteia’s Rosie Sheehy: ‘I’m dealing with low-level panic all the time’](faddafc6-16ea-47e0-ab38-9144375be8b5.md) · *ft*
 - [Michelle Wolf on escaping finance for comedy, the US for Europe and hate from Trump](4f4736e8-2ce9-4cf8-8d5f-c2bca866335b.md) · *ft*
+- [‘Clever, laser-focused cooking’ — Jay Rayner reviews Teal by Sally Abé](ea8cac0d-0eeb-4226-8297-cfa90f3ad9f6.md) · *ft*
 - [Argentina plots ‘golden passport’ scheme to pay down debts](2f32bd0f-ea86-4ff6-858a-475f3ce8f6ad.md) · *ft*
 - [The £700 white burgundy was good. Better yet were the least expensive bottles](2beadf8b-992d-4a14-aa10-965ef6694ab6.md) · *ft*
+- [How will the ‘King of the North’ tax the wealth of the south?](08039dd6-0863-4836-806a-921151e398a1.md) · *ft*
 - [The Nazi files shedding new light on family secrets](22295531-bf83-4ba9-9c34-d5f04a73ca9e.md) · *ft*
 - [The lonely torture of Wimbledon dreams](f76aea5b-bb0a-44a7-abde-3aa7127673cc.md) · *ft*
+- [The search for thousands of activists missing in Dhaka’s ‘House of Mirrors’](e4311309-1a6f-46c6-beaa-5b4095f6748b.md) · *ft*
 - [Why your finances are heading for a summer of uncertainty](57e5e08c-504d-4a0c-8bfa-b38d5ccb9eb0.md) · *markets*
 - [Dubai travel ban targeting MFS owner Paresh Raja lifted](e07b02b6-60f0-4c9c-815a-1df0f6c7d16a.md) · *ft*
 - [Utility boss warns US faces blackouts due to power supply shortfall](14d2e591-7cd5-4456-904f-1b7fdc5cbc1a.md) · *ft*
 - [Shorts-wearers of the world, unite!](74644e89-5b34-4bc2-8c1b-fce08b5ba3d4.md) · *ft*
+- [I’ll always defend cyclists — but it’s anarchy out there](ba1df81f-8eaf-4d22-973d-8c3e4f2c26a2.md) · *ft*
+- [The struggle over Wimbledon’s finances](bcc27254-3b96-4872-a743-65d62f8cf31a.md) · *ft*
 - [Trump’s power is waning. But is Trumpism here to stay?](47163aeb-07e0-4314-9488-13acb28b0f6b.md) · *ft*
 - [Abelardo de la Espriella, Colombia’s new Trumpian tiger](ec1f4ef3-1a8d-41f1-9071-dd8dbbd10e71.md) · *ft*
+- [Indian snack giant Haldiram’s cooks up European expansion](61b2e5e4-7080-4a04-b134-a7df78d3b046.md) · *ft*
 - [Greenspan and the important art of Fedspeak](3fe2e511-533f-4e32-9575-0f16bec625cd.md) · *ft*
 - [Burnham catches a bit of luck with gilts](53bb6634-2e9b-45ed-a505-4242a7342ac7.md) · *markets*
 - [Extreme heat elevates national security risk at London climate week](d96518b8-e8e0-4e80-bac7-a286108fcc40.md) · *ft*
+- [Ocado major shareholders mount rearguard action to save CEO Tim Steiner](60a5e029-4c68-4a4f-be19-80902b686306.md) · *ft*
 - [Baltic states urge EU to speed up ban on Russian oil imports](573aa813-43c1-4c2c-aa1d-72f05af960ab.md) · *markets*
 - [Luxury may be in the doldrums, but perfume passes the smell test](8a88235d-93ab-48ad-a748-278585b8c3cc.md) · *lex*
 - [Clive Davis, music executive, 1932-2026](07912c3b-b5ba-4ca3-b12e-1958db4f178a.md) · *ft*
+- [EasyJet’s top shareholders hold out for £5.3bn bid from Castlelake](fbf9a002-cd8a-432e-91b7-df08f2cefd3e.md) · *ft*
 - [Turkey launches security crackdown ahead of Nato summit](427fe950-f992-44f0-9831-ff57ff4c344f.md) · *ft*
 - [UK government split over new ‘golden visa’ scheme to woo super-rich](7ec350b9-ba64-4dc5-bc0c-7719cae58dcd.md) · *ft*
 - [Beijing police say pilot who crashed into China’s Citic Tower was killed](190beede-1d8b-4a22-8437-ef8c48d01828.md) · *ft*
@@ -37,6 +50,7 @@
 - [QuidelOrtho looks to sell testing unit as PE circles healthcare companies](404f832c-89cf-49f7-a546-b0e4eb965f15.md) · *markets*
 - [German carmakers embark on historic job cuts as Chinese rivals flood market](b68964c9-f3d0-48e8-8873-8f463834936c.md) · *ft*
 - [New York’s socialist insurgency raises alarm among anxious Democrats](831d18c4-7272-4543-bcfc-d134df238dd7.md) · *ft*
+- [US insurance rulemaker suspends investment risk designations after cyber attack](1b397558-117e-463b-914d-9a62e4484605.md) · *ft*
 - [UK’s Bridgepoint buys real estate unit in $1.4bn bet on US property](567ba6a4-809f-4e8e-a8f3-03855beb9a48.md) · *markets*
 - [Venezuela earthquake death toll climbs amid anger over slow response](d9021458-083a-4086-9da0-8639b6e176e1.md) · *ft*
 - [Javier Milei’s top aide resigns over corruption scandal in Argentina](db091e41-ea8c-4aac-b76c-b303f799d191.md) · *ft*

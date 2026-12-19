@@ -1,6 +1,6 @@
 # 2026-05-03
 
-43 articles · [May 2026](../README.md)
+45 articles · [May 2026](../README.md)
 
 - [Trump says he is reviewing Iran peace plan but would consider new strikes](fb1aae4a-ec0c-48ed-bf0a-6639071499d3.md) · *ft*
 - [Canada’s TMX aims to spur mining listings boom in Australia](a5ca62bd-7e04-4f1c-9714-3fa4af18b126.md) · *markets*
@@ -25,10 +25,12 @@
 - [There is method in the market’s madness](adbcd764-fe3d-4662-acbb-35db34616050.md) · *markets*
 - [America’s political identity crisis](68f5fb2d-6434-47f2-bc5a-2115dd3c82a3.md) · *ft*
 - [Lebanon needs help to secure its economic recovery](79eeb92a-da05-42b7-9a31-25785c03059c.md) · *ft*
+- [Starmer ‘won’t accept deals’ to quit Number 10, allies say](5c62f152-0816-4750-8d2a-bc9dd58db3f3.md) · *ft*
 - [Trump administration cites national security to widen clampdown on wind farms](74d8cf6f-aa17-4a24-a621-e26b1bad2e1e.md) · *ft*
 - [US pullback on long-range missiles leaves Europe exposed](9651dfac-90c7-416f-bfcc-dfb1eaf0a9f7.md) · *ft*
 - [Banks seek to offload risk to avoid ‘choking’ on data centre debt](08aba5e4-5834-4e79-a48d-989a2c5bad0f.md) · *technology*
 - [Trump’s strategy of accommodation with China is a historic mistake](1445c85a-7b3e-4daf-b68b-2a95a4c6aa24.md) · *ft*
+- [British local elections set to be crucial moment for Starmer](f257e581-e8ba-4838-99b0-fd6bbc95618c.md) · *martin-wolf*
 - [Dubai food conglomerate IFFCO set to go into provisional liquidation](5da22110-795a-4c16-bb70-fae0dfbbd0e2.md) · *ft*
 - [Business school professors’ picks](76e3b3b2-0fbb-4ed9-85a1-a3fb044e6d40.md) · *ft*
 - [Business school professors’ picks](e25f5bc3-bcb1-4bdb-8572-c566139c2f54.md) · *ft*

@@ -1,15 +1,45 @@
 # 2026-09-19
 
-11 articles · [September 2026](../README.md)
+41 articles · [September 2026](../README.md)
 
+- [Letter: A Manhattan I made earlier](988b1341-f50d-42d7-a6a5-f362ccaf2005.md) · *ft*
+- [Letter: When being a Cern veteran comes in handy](a305af9c-a2ee-4ef9-bfc5-dc289718ccbe.md) · *ft*
+- [Letter: Appealing windfall recipe](0c1761e5-8809-44eb-b360-aa7b7327e031.md) · *ft*
+- [Letter: Curious message to send women in the workplace](d5df197d-8205-4348-962d-01f669a40389.md) · *ft*
+- [Letter: How UK should approach the AI sovereignty debate](7c8fd6ac-f5da-405e-9265-619537afbf2d.md) · *ft*
+- [Letter: A bailout that ensured Tung’s compliance as Hong Kong leader](c23f6c45-9386-4557-8e61-bb4c655aebf1.md) · *ft*
 - [Google’s Gemini hacked three companies in new AI safety incident](158740d1-fde7-4dbc-a282-5830c3201189.md) · *technology*
+- [Paramount in talks to settle antitrust lawsuit blocking WBD deal](e0e384b8-aa4c-4948-b4ee-7bdff414641b.md) · *ft*
+- [Richard E Grant: ‘Terror is a great motivator. I like that’](d96d452f-9da0-41b3-a248-b8b8d0caf382.md) · *ft*
+- [Jemima Kelly: my week at Rafa Nadal’s school of padel](4e59f62f-bf3d-4284-8d1c-032ab86c3301.md) · *ft*
+- [Fiona Shaw on the new Sense and Sensibility film: ‘I was brought up in the 19th century’](55f006f0-2de4-41bc-a949-d1146e7bf018.md) · *ft*
+- [What to drink when comfort is called for](b1f8ee98-f708-416a-80be-edaffd362b54.md) · *ft*
+- [I’ve covered wine for 50 years. Here are 50 ways it changed](b4317f3f-ba01-4547-bf69-98628d7ebe7b.md) · *ft*
 - [Brussels rebuffs calls for EU-wide digital services tax](e5a76494-71df-4ee0-a85f-b28f2c94ded6.md) · *technology*
+- [Is not saying ‘I love you’ bad parenting?](ec1817f2-ba1e-4dad-9d97-4700b960ec67.md) · *ft*
 - [US state department under pressure to disclose Venezuelan oil takings](05887f92-c777-48ab-8efa-9a39e7e18a9f.md) · *markets*
 - [Investors warn Anthropic could struggle to sustain revenues post-IPO](96d0a206-a37b-4166-b78d-b27ed24f7d57.md) · *technology*
+- [Can seven puddings make a roomful of friends?](e3a0ab67-8b8a-4cb7-a3d9-25944249d0bb.md) · *ft*
+- [Directors’ Deals: Applied Nutrition executives garner £19.2mn in share sales](2d0524ad-7e14-4af4-a058-8311b4069bf6.md) · *ft*
 - [Five ways the Iran energy shock is wrongfooting the world](09c2e11c-1632-42e3-8fc6-809468b7f87e.md) · *markets*
+- [The legacy of Emmett Till](38b807a6-462b-49c6-9969-bdafdb73ee2c.md) · *ft*
 - [Australia has a secret weapon in the race for AI compute](9cd59652-3e31-4ad0-942f-3eb744ec7893.md) · *lex*
 - [Housebuilders aren’t the only ones who benefit from ‘Help to Buy’](64ee1dec-7b98-40b1-8f50-5fa6bb760cfd.md) · *lex*
+- [Passport to Piddington: a short history of micronations](81064dde-d1eb-49db-ba38-b6e28f334798.md) · *ft*
 - [How should investors position for the robot apocalypse?](129a5052-ac31-4975-8a88-91ce09740a0b.md) · *equities*
+- [South Africa’s ANC fails to register 181 local election candidates](a82a42a4-8f80-4569-a706-e7278c088d4d.md) · *ft*
+- [The Anglo-French moment](b6c4501e-76fe-4559-a3c3-6ad7aa07eaa5.md) · *ft*
+- [Emma Bonino, Italian politician and activist 1948-2026](d1714339-d54c-4e45-8989-0c2f4246b9b2.md) · *ft*
+- [Unpacking the real fiscal costs of immigration](124c1cf0-4885-495c-a907-a5217d589f9d.md) · *ft*
+- [The colour of flavour — an autumn food and drink special](2eba881e-033a-485f-8b2e-46f2d5a1542c.md) · *ft*
+- [Thirty years of buy-to-let: does it have a future?](77f042f0-80c2-40ad-a4d1-9da0367827ee.md) · *ft*
 - [AI chatbots give wrong answers to financial queries ‘most of the time’](c0cd359d-df84-4208-a789-ffa864b43666.md) · *technology*
+- [Admit it — is this your worst financial habit?](d6f2132e-bc98-44cb-add0-aa306909ce6b.md) · *ft*
+- [Over-80s turn to annuities as rates climb](12ea81a9-d806-4997-b0da-ddec093bbe20.md) · *ft*
 - [Chart of the Week: Higher rates, meet indebted consumers](4d6a552e-67de-4c62-a928-c3e7b48827fc.md) · *unhedged*
+- [Mark Carney takes his investment pitch from ‘Maple Davos’ to Strasbourg](4e7be0a6-a1fd-4161-9656-faff899e938f.md) · *ft*
+- [Forget ‘associate member’, Canada can forge collective resilience with the EU](0f972258-ee7d-4742-816a-b1dd7fa29d0e.md) · *ft*
+- [Houthis launch missile at Saudi capital in escalation of hostilities](07fd42b5-0610-470c-8fb8-4840b5401271.md) · *ft*
+- [Michael Marra wins Scottish Labour leadership election](3d23b523-e4ae-4917-99bd-9bb5cddf42c2.md) · *ft*
+- [Toronto film festival is full of treats — but no clear awards frontrunners](af1c1aee-0e14-4894-b7ec-9d012d9416de.md) · *ft*
 - [Trump announces ‘AI Force’ as alarm grows over technology’s advance](bcbfe352-9e9f-4ef5-81b2-2e01505b8477.md) · *technology*

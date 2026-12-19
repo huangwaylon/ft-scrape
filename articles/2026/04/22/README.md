@@ -1,6 +1,6 @@
 # 2026-04-22
 
-153 articles · [April 2026](../README.md)
+165 articles · [April 2026](../README.md)
 
 - [Letter: Spare a thought for private jets and yacht marinas](be899d05-9806-4939-b5a0-32e33b272beb.md) · *ft*
 - [Letter: Why Anglo-Saxon business mindset struggles in the EU](61b3583a-8605-46a4-a935-b05749cadf1e.md) · *ft*
@@ -27,6 +27,7 @@
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](4c988feb-8e14-4d86-b464-997b9ea9aff3.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](4e424202-3618-4f36-ad5d-a5e8b9d13ac8.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5932e2ac-1dfa-47d4-ba58-c8e2a78917f6.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5bb47244-8f80-43b5-ba2d-e9b5709964f5.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5c745ff1-2a5d-4188-bc58-2a9dca6fe2f7.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5faa2145-5f66-4525-a58e-3aa736451b9e.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](82a8e615-8a16-4cd1-ba99-6670111b535b.md) · *ft*
@@ -55,10 +56,12 @@
 - [Senators grill Kevin Warsh in Fed chair hearing](4fec1eb2-06b4-419c-bebe-51d69f3cc1ed.md) · *ft*
 - [They are history’s geniuses. But were they any good at investing?](c0fb7ea3-2b99-4659-9710-9a5c7351be66.md) · *gillian-tett*
 - [Trump finds it’s easier to start a war than to end one](ec5d497d-ceeb-43dd-a5d8-372dc4b65f89.md) · *ft*
+- [The real transatlantic divide is about more than Trump](e2fe4cce-d159-4d47-86c1-bc0bc1cdafbf.md) · *ft*
 - [How Trump is bolstering his Gulf force](f8d621b7-5eeb-4596-9805-3dd8b9f736d2.md) · *technology*
 - [UK pension funds face ‘huge’ costs to sell private assets](c2df3627-f2f9-4141-b848-e578c0888f68.md) · *markets*
 - [Dalí, Picasso and beyond: Madrid’s Reina Sofía museum, reframed](95541928-1d28-4536-a98c-b1e886d5f954.md) · *ft*
 - [In the kingdom of Troye Sivan](5c2d241e-341d-45e2-af4b-833725e55098.md) · *ft*
+- [How Nestlé’s pioneering China business fell into disarray](7ec9b427-5bff-42d3-8893-357e3e7e03bb.md) · *ft*
 - [US coal producers squeezed as Iran crisis lifts demand and costs](9fdf7479-e71b-4a48-9926-08241e7eb191.md) · *markets*
 - [Pennsylvania’s chipmaking comeback left in limbo under Donald Trump](4ed3ab7a-94eb-450c-bfbc-0c470ce369f2.md) · *technology*
 - [Six lessons from history’s greatest financial crises](0bd796c9-bc0e-43ab-bedd-d0294c2efd17.md) · *markets*
@@ -78,7 +81,9 @@
 - [Keir Starmer’s growing list of apologies](fbb89db5-feb8-4c4e-8cd7-5ba2a7871112.md) · *ft*
 - [ECB has ‘luxury’ to wait on interest rate rises, says top policymaker](5978f69a-83c3-43dd-98c4-d9d95eb542c7.md) · *ft*
 - [US trade chief urges allies to pay more for critical minerals](7c5a8936-9726-4892-9532-d63b07831537.md) · *markets*
+- [The pollution data they don’t print on your water bill](ff7ae188-fcac-459d-9f96-aca60280980e.md) · *ft*
 - [The Swiss bank that crossed Scott Bessent](db9d9822-d81b-4601-aeee-192f3ad01d8d.md) · *ft*
+- [The politics of trust in science](2c6b14e1-7177-4283-9b81-ba0b73f0a2bc.md) · *ft*
 - [Hacks season 5 TV review — a sweet send-off for a once exquisitely vicious sitcom](54bccf24-eacb-4b77-bef0-bdc414c08072.md) · *ft*
 - [Transcript: Senators grill Kevin Warsh in Fed chair hearing](be64d34b-7b9d-4173-b2f9-fd488129a7f9.md) · *gillian-tett*
 - [Reebok plans hundreds of China stores to capture activewear boom](1a82e67c-7b7c-44f1-8a2a-e4b185392980.md) · *ft*
@@ -90,11 +95,13 @@
 - [FTAV’s further reading](0f2181b1-be64-48cf-b629-64cebe72b724.md) · *alphaville*
 - [UK inflation accelerates to 3.3% in March as petrol prices jump](4502cf82-07f2-4fe4-84a6-ac253360b476.md) · *ft*
 - [Transcript: How ancient Mesopotamians solved runaway debt](711b47c1-2e94-4190-8454-df13d7c6782b.md) · *gillian-tett*
+- [Transcript: They are history’s geniuses. But were they any good at investing?](55d6d601-503c-4919-b519-ba639ad9a361.md) · *gillian-tett*
 - [Fuel prices push UK inflation rate up in March](103013f5-7263-40e7-b1c1-660e1ac3d66e.md) · *ft*
 - [Dettol maker Reckitt hit by Russia sanctions and weak Europe demand](6ffffd2e-36d0-41f3-ba60-c247ac946f47.md) · *ft*
 - [Russia to suspend Kazakh oil flows through key pipeline supplying Berlin](3738ba48-b4e2-493d-96b1-0a80b4e2c4b8.md) · *markets*
 - [Mandelson scandal is like a persistent illness for Starmer](10bf189b-1ef4-4a54-ba54-e6c4745ef718.md) · *ft*
 - [Keir Starmer challenged in cabinet over Peter Mandelson scandal as ministers step up criticism](8fea1e8f-185f-4701-a4ca-c06930d72ae6.md) · *ft*
+- [Taxes on wages hit decade high across OECD countries](4a03f845-4456-4878-bb15-921db843a115.md) · *ft*
 - [UK taxes on wages rose more than in any other rich country in 2025, says report](541b34d3-5398-4a79-bfe6-97bf33770e86.md) · *ft*
 - [Tui cuts profit outlook as Iran war makes holidaymakers cautious](9ea8b044-9448-4b72-906a-9bbb5a95748d.md) · *ft*
 - [Can eco ethics become par for the golf course?](ba717abd-5825-4618-a68b-6521613a5a99.md) · *ft*
@@ -107,6 +114,7 @@
 - [Why we’re all going bananas for banoffee pie](9f93e797-6563-4b75-abaf-0e588e2d4f48.md) · *ft*
 - [Germany to take on ‘more responsibility’ for Europe’s defence](826c0570-b254-467a-8bba-e124e927c732.md) · *ft*
 - [Dollar gives up bulk of war gains as traders abandon bullish bets](22018f09-2edf-4e40-b9d4-1255c20dbc90.md) · *markets*
+- [Wide view on Whitstable: building a house filled with poetry, sea and Turner’s skies](ba9ccb52-6bdf-44f4-81ff-8a85175d1e75.md) · *ft*
 - [Marcel Duchamp at MoMA has all the warmth of a meat locker](2c10833e-de9d-48e4-a63f-0f3e53631fdc.md) · *ft*
 - [Who will pay the rising costs of disaster insurance?](57682ad6-fbfe-486e-8fbe-bc4c5b1867da.md) · *ft*
 - [Balls, boats and billionaires: Como 1907’s lifestyle brand aspirations](dfd3320f-492c-478c-81f1-e1b47ec58d7f.md) · *ft*
@@ -114,6 +122,7 @@
 - [Max Loppert, classical music critic, 1946-2026](4395a1f2-cbaf-4df7-9d10-62d416da9dc2.md) · *ft*
 - [Britain’s desperate need for Keir Badenoch](8868aa94-64a1-4196-ac7f-090ce4cf5561.md) · *ft*
 - [House prices in London’s wealthiest boroughs suffer double-digit decline](ce63f06f-351c-41c6-9cc8-e1d4273bc3c4.md) · *ft*
+- [Boeing regains delivery lead over Airbus as revenues jump](6f818cb4-e8f3-4e7e-b081-5d7bca66d114.md) · *ft*
 - [The military man trying to save US-Iran peace talks](eb2215d1-df7f-41fb-b23b-a0bdb2f970bd.md) · *ft*
 - [Apple controls the tech sector’s Strait of Hormuz](a2d7f523-753e-4ea0-8efd-cb52640ce97b.md) · *technology*
 - [Eni founder’s heir clashes with Meloni government over name use](7eaa4fd8-d1d8-41d0-807c-3590de15b229.md) · *ft*
@@ -123,6 +132,7 @@
 - [The Resistible Rise of Arturo Ui theatre review — Mark Gatiss owns the stage in Brecht’s parable of fascism](4be278c2-47f7-46b2-b475-a795358eac98.md) · *ft*
 - [Switzerland hits UBS with proposed $20bn capital increase](c9ba52cb-c862-45ed-abb5-e0b599e17888.md) · *markets*
 - [EQT warns AI fears will stall sales of private equity software stakes](dd8dd03d-f276-4788-b9d8-e6b9a096f193.md) · *markets*
+- [Reform UK undercuts Labour and Tories for its first ‘Business Day’](43fa89de-02f4-4e45-9f76-457c76b9e126.md) · *ft*
 - [No dosa today: India’s cooking gas crisis](4b9ab34a-191e-459d-90a8-ce148888ffed.md) · *markets*
 - [UK financial watchdog raids crypto traders’ properties in London](a9ff8dce-1e89-424f-984f-7dd06f58929a.md) · *markets*
 - [AI robot outplays humans in table tennis milestone](9860f042-3332-4534-9b1a-fa9f57b8347e.md) · *technology*
@@ -142,6 +152,7 @@
 - [Drahi’s €20bn SFR deal is a masterclass in hardball negotiation](cc70c0d9-7a45-4c10-a24a-82ff6c78cea7.md) · *lex*
 - [EU rethinks opposition to Arctic oil and gas drilling](aa0cb637-05ac-4f01-a046-fb31a87387d6.md) · *markets*
 - [CVC-led group closes in on £1bn Standard Life pensions deal](2f07f4e8-b7d7-44cc-8b4a-ee928d963894.md) · *markets*
+- [Chelsea’s US owners sack another head coach](a1d28a23-9e87-45ef-bd43-a91985a2a665.md) · *ft*
 - [Crypto billionaire Justin Sun sues Trump family’s World Liberty Financial](d8ba5daa-2af8-4242-b875-e4ebb4d9dbb8.md) · *markets*
 - [US allies in Gulf and Asia have requested swap lines, Scott Bessent says](c6581d09-b86e-4372-8f14-d0153f8a7bf5.md) · *markets*
 - [Builder.ai founder Sachin Dev Duggal accused of receiving siphoned funds](ea32d3f2-2cc2-44a6-9bed-db0f783df9bc.md) · *technology*
@@ -154,4 +165,5 @@
 - [FT Crossword: Number 18,353](2f13fe04-7bb7-4206-a2aa-25b8fd6a2bdd.md) · *ft*
 - [Isa confusion clouds UK’s launch of retail investing campaign](f6d71c97-f84b-4bd9-8383-3f2c54710c97.md) · *markets*
 - [Not even Iran war’s oil shock will help China reflate](ca9fce70-0b59-4b8c-a16e-1177fbde131f.md) · *ft*
+- [Argentina’s economy records sharpest monthly contraction under Javier Milei](b26b853c-aa68-44c7-b34f-2feaf3cbbb4b.md) · *ft*
 - [Intel lifted as Elon Musk says his Terafab will use its latest chipmaking tech](86fa539b-dfbe-4f29-a60e-8d572e9ddbce.md) · *technology*

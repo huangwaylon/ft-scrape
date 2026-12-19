@@ -1,35 +1,93 @@
 # 2026-09-29
 
-31 articles · [September 2026](../README.md)
+89 articles · [September 2026](../README.md)
 
 - [Singapore places bigger bet on chips](f1c7da54-a762-4c62-bb4c-0ce4fe536900.md) · *technology*
 - [OpenAI axes next model citing safety issues](488cb467-3cb7-4d06-9a5f-c0749c729d91.md) · *technology*
 - [Anthropic warns of ‘existential risks to humanity’ in IPO prospectus](c7685a7e-7745-4cbc-8053-4958d0ea449b.md) · *markets*
+- [Will Adani get an airline?](43089a1f-409a-44ea-870d-e9a348e0b102.md) · *ft*
+- [Marco Rubio says UK air base incident involved ‘foreign actor’](262f5234-3d66-4187-a844-b52c29cb0e9b.md) · *ft*
 - [Nvidia turns to insurers to offset AI risks](d5cd5ec3-cdeb-443c-a389-feee35ac8105.md) · *markets*
 - [European banks push to recapture fees from BlackRock and Vanguard](1140b9cc-6e2a-4890-99dc-9aad1326e616.md) · *markets*
+- [Non-profit model won’t fix water industry, says boss of non-profit utility](6b1f1fb5-7b26-4cc8-b9e0-f112eefd9c97.md) · *ft*
+- [PAD’s next-gen gallerists are luring a new wave of collectors](71eb6cbf-9580-4e02-8914-881068ff6ac9.md) · *ft*
+- [In a chichi Sydney suburb, a reuse and restore rebuild is making waves](7f55a761-70e5-496c-a130-743a36d546d6.md) · *ft*
+- [Stations by Louise Kennedy — love, friendship and the complexities of youth](3b6a13bb-160c-48c8-881d-482b7debe61d.md) · *ft*
+- [A field guide to functional mushrooms](b51698f2-d7ca-4b3f-a9a3-e02bc35cea45.md) · *ft*
 - [Oil price and US Treasury yields in tightest relationship since 1990](f894f69a-9e2b-4c3f-bf5d-c5c4dc0e6197.md) · *markets*
 - [UK tech founders urge Andy Burnham to curb non-competes to match US rivals](930465de-0cf3-4a2b-99a4-f632852df5f9.md) · *technology*
+- [The booming business of insuring against US gun violence](5ad7c42c-b95d-47b8-8dfd-896c1deda1df.md) · *ft*
+- [Harry Potter and the British business of international schools](6586deaa-d2e3-4e5f-83ef-c64eb57b7832.md) · *ft*
+- [Starbucks retreats from green goals amid drive for $2bn in cost cuts](f537987f-e88e-4f60-93bf-74e838235b2d.md) · *ft*
+- [UniCredit’s Andrea Orcel moves to seize control of Commerzbank within months](2b6db828-897d-46cf-ba64-e3e8560b5f4e.md) · *ft*
+- [What ‘Choosin’ Texas’ tells us about Burnham’s social care obstacles](1f92357c-374d-4f24-a6f4-373fdeb3ffe3.md) · *ft*
 - [A meeting a day keeps the robots away](4aad6056-761f-42df-ab65-683a15cf40dc.md) · *technology*
 - [Why a £10bn Monzo takeover could be good for the UK](f8a5e2b8-33f7-4c83-8ef3-ca91c7fa1df7.md) · *markets*
 - [Private equity wrestles with its own generational wealth gap](8415255e-3828-4b0b-941b-6415cffbcf28.md) · *markets*
+- [War — Sienna Miller and Dominic West battle it out in bombastic divorce drama](22e80450-778c-4161-8c60-e582f900e80b.md) · *ft*
+- [Big money, bigger problems in Big Law](e4231435-4d6d-438d-9632-ab215784b2d5.md) · *ft*
 - [Nvidia turns to insurers to spread the risk of AI build-out](d6a9f5df-08d0-4f80-ad2d-5d8a17e2cc82.md) · *technology*
 - [Rolex was for crypto, Ferrari is for AI](796167ab-ba0b-4476-b505-516b7d896e40.md) · *alphaville*
+- [Brussels’ protectionist turn spooks bloc’s free-market stalwarts](27fb5d30-1fb6-4f30-937c-ff5c598eaaa5.md) · *ft*
+- [Australia raises interest rate to highest level in 15 years](5c1dc583-5c88-4e91-a6b8-b62a6b33f74c.md) · *ft*
 - [FTAV’s further reading](6dc0716f-9a9c-4c3e-903a-2b497eb5190c.md) · *alphaville*
 - [Rethinking the dollar](3976a165-960a-4f04-98e4-6c39386ef785.md) · *unhedged*
+- [Toyota’s China sales tumble as high fuel prices deter buyers](dca18a96-e1b4-46a0-b1e3-67dc1c5ad199.md) · *ft*
 - [Shell-led consortium backs $23bn expansion of LNG Canada project](364d5454-876d-42ef-8f30-759e1ebdb026.md) · *markets*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](0288fedd-4d2e-4d1a-a0f3-c2875aed3492.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](3276e413-ba99-472a-bb1e-f444874b9c53.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](3e771b7c-eec2-49d9-b6e9-21a34581e6b5.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](49073bba-6846-4615-a896-99baf478b4ff.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](49d7fe59-4c09-44d5-bdd5-6068bceb1fd8.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](5f410d4d-5eb9-4623-9ef7-4442d565c342.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](61fae384-5f5a-4bc8-aae4-f8f2786823bf.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](64816c78-a707-42e4-bb3f-2f199e29eac3.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](6b40ad73-3153-4541-9b9b-27795b192cb1.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](7145e74f-bfc7-4d73-9416-a1f9cc7a7fc1.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](74fd96d5-f064-4da3-9840-545ac061855e.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](75f40b34-d519-445c-9e1e-224644553c7f.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](8153858b-f2fb-4ee4-a9ef-08b26e8147e5.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](8f6cad21-cb6b-4b53-aa59-da20c0a0da93.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](9198653a-0283-4315-b8a2-bf295c8c063c.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](936afcec-750c-442e-8a02-044528bae04c.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](a3f05217-6c5d-43c0-bfcb-eb9262abbddc.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](a74e6d9c-f5f0-43b2-9829-993b18a2b61b.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](b68f2c9e-979b-4e64-badb-bb277a17dd15.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](ccae7df1-9cda-42c1-9349-5cff345b6289.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](dae094af-58ae-4640-b811-12d3f83a1cdd.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](df0c4347-f16a-45d8-bb8e-89e8b72cc8c4.md) · *ft*
+- [Novo buys rights to Chinese weight-loss pill in $2.6bn deal](ea8f48de-d2e4-4c0b-bccf-1f310660d8c7.md) · *ft*
 - [Julius Baer shares hit record high after Swiss regulator ends probe](dfcb291a-d8e7-441d-9d1f-28106a9749e6.md) · *markets*
+- [Russia behind arson attack on defence company, says Estonia](c269b475-b37a-4fe8-b138-849d8525ff59.md) · *ft*
+- [More than 100 Israelis go on rampage in Palestinian town](4f5680c7-8c87-4e1f-99b2-beaa6655a2ec.md) · *ft*
+- [Wings of desire – how the fast-food staple went gourmet](208761c9-ef47-4685-a851-76e356a4ae5e.md) · *ft*
 - [‘Translation and connection are different things’: why languages still matter at work](57b7bde7-099d-4cba-9275-01a3bc088d95.md) · *technology*
+- [Le Monde Béryl is pumping up New York](1ae07fc9-dfce-4cb3-a216-a8e8bfeb74b9.md) · *ft*
 - [Smart ring start-up Oura delays IPO](7ffd0cd4-716f-40f3-976a-62a2e737bb3d.md) · *markets*
+- [Grant Thornton takes on Big Four with £40,000 graduate salaries and ‘golden hello’](4d9eed56-c410-4e88-98a9-2420bedb5195.md) · *ft*
 - [Who is driving the massive surge in repo borrowing?](df11786e-4b07-45d6-b8ef-8e74f0d189ad.md) · *alphaville*
 - [Why a UK-backed tungsten mine is supplying the US defence stockpile](0cd95b53-4b99-42c9-9b3e-b1074ed88e12.md) · *markets*
+- [M&S strikes beauty deal with LVMH’s Sephora](45821693-370b-4246-8887-f79874197ae9.md) · *ft*
+- [A Republican midterm defeat will not be an earthquake](7b9df85a-59ed-4863-9682-1c5b868fd3af.md) · *ft*
+- [Breaking a central banking taboo](a060e1f6-e669-4657-af63-701053709c2d.md) · *ft*
 - [Apollo and Oaktree sue Patrick Drahi over US telco restructuring](85de7143-a93b-4dbb-b2f3-856d407ba08f.md) · *markets*
 - [Aliko Dangote’s $16bn oil refinery project paused by Kenyan court](5bb621fa-2c18-4384-80ab-4a72e51b139a.md) · *markets*
 - [Average UK diesel price set to reach £2 a litre within days](807daf90-94e6-40a3-b446-20a4395b42d4.md) · *markets*
 - [Donald Trump praises tech bosses’ ‘self-regulation’ of AI](a8c1d14d-97aa-4b09-8162-adbcac1d0029.md) · *technology*
+- [Watchdog warns about Fed’s ‘deficiencies’](a9c20616-cef2-453a-9fa4-1d96f9f859d9.md) · *ft*
+- [China unveils mortgage subsidies to boost economy](fa48c931-bafd-487a-b5a5-eff93fdcf53f.md) · *ft*
+- [Barclays waters down return-to-office mandate after staff backlash](5a1da44f-27c8-485c-a1ed-169a361d2b38.md) · *ft*
 - [US 30-year Treasury yield hits highest since 2002](c8693313-7750-40c7-892a-101ab16dec70.md) · *markets*
+- [Low-hire, low-fire US labour market is no worry for Fed rate-setters](525c4aa1-2d36-47e4-b3ec-2d8f6ebf9060.md) · *ft*
+- [Andy Burnham sets up battle lines on social care and Europe](2cb65c90-e8ee-43fa-84a1-16a6834e168e.md) · *ft*
+- [Spain seeks to ban ‘vulture funds’ from housing market](fd7a84a4-fb33-499c-8f8d-d8b6002db3f0.md) · *ft*
 - [Snoop-and-scoop poses a real threat to science in the AI age](dd502d68-9959-4c62-bbb2-ec590f253f28.md) · *technology*
+- [Man City found to have artificially boosted finances by more than £900mn](8d7f90d6-8d3a-4b11-8b51-090265278a31.md) · *ft*
 - [Middle Eastern oil exports rise to highest level since Iran war began](26c54c8c-931c-4d84-9cf3-fd3e9b5e215d.md) · *markets*
 - [Sam Altman says OpenAI will delay its IPO until it overcomes safety concerns](211d10ae-cf9e-481d-99ed-0321d2eb0676.md) · *markets*
 - [Andy Burnham’s ‘jam tomorrow’ vision](95854630-e639-4240-9598-564b996f30c5.md) · *ft-view*
+- [Suspect in RAF Fairford incident called 999 shortly before arrest](e9b18367-5144-4775-8ddd-d1d133672db0.md) · *ft*
 - [An ode to stock picking](97d0b8b3-86b8-4b2b-b603-f322da9343b4.md) · *markets*
+- [Australia battles black market for cigarettes after decade of tax rises](d2916f8b-c53b-4c64-a9f8-37807bf5383f.md) · *ft*
+- [FirstFT: Donald Trump holds crunch talks over diesel export ban](38edf5d4-31df-4250-a6b7-691b844b22e0.md) · *martin-wolf*
 - [Shein’s pain is high street retailers’ gain](89e9da3b-6d52-467a-aed0-2aaebaf680c1.md) · *lex*

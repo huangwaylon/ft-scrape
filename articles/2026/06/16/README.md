@@ -1,28 +1,42 @@
 # 2026-06-16
 
-87 articles · [June 2026](../README.md)
+115 articles · [June 2026](../README.md)
 
 - [UK to ban social media for under-16s](d62b6b2e-253a-4b1d-b859-5763f226a315.md) · *ft*
 - [How has India dealt with the economic hit from the Iran war?](ea7c0776-4604-49a5-a6a6-b9ccb8ba491f.md) · *ft*
+- [China retail sales sink for first time since Covid](f0238d1d-8b35-4686-84f7-cdf90a628ebf.md) · *ft*
 - [How the AI boom turned a buyout deal into one of history’s most lucrative](22bc5436-d5a1-4d03-b8c0-5840f1e3a515.md) · *markets*
+- [Bank of Japan raises rates to 1% for first time since 1995](1e887867-8533-423b-977c-c019759f7787.md) · *ft*
 - [OpenAI spending hit $34bn last year ahead of planned IPO](e15b0d7e-ff6b-4f16-ba7a-4068feddb828.md) · *technology*
+- [Transcript: Investors celebrate US-Iran deal](34d80f18-c0ad-4506-9551-c9653c0613ed.md) · *ft*
 - [Investors celebrate US-Iran deal](e7d665aa-3a2b-457d-b2ee-4da7afbd527f.md) · *equities*
 - [Carol Shanahan is playing eternal snakes and ladders](0e9d95cf-9f04-45c4-844b-5ffbc09291d9.md) · *ft*
 - [It is the people you don’t know that might prove the most useful](37459c02-16e5-488f-b34e-69c509b00493.md) · *ft*
+- [‘I will set the rules’: the rise of Aparna Purohit](bd0d27e2-dee9-4a0d-8196-04211b144093.md) · *ft*
+- [Job-hopping can pay, but the employment market is changing](fd94f9cd-3791-4233-a071-72770012469d.md) · *ft*
+- [Sudden hair loss prompts tough choices for women](5d73ebea-d916-4c30-bf7c-aa0a929f29c8.md) · *ft*
 - [Menstrual leave is more common, but it raises complex challenges](9ce4a9f0-652e-486d-aec0-c0bb37d856c3.md) · *ft*
+- [Nordic fertility support measures are not working](f7e28f68-c8f7-4a20-b018-9f280b42fda3.md) · *ft*
 - [London’s independent designers pivot to bespoke](40c3bc32-e747-4a10-9f2a-40f7e58f0998.md) · *ft*
+- [Where to find London’s most exciting Brazilian food](c50bb1f6-4359-4da5-a80d-689f8742c8d9.md) · *ft*
+- [Newly wealthy women can be underserved by financial advisers](8ace190d-0f62-4a4b-a5e7-e3f5d15a905c.md) · *ft*
+- [Is cold-water swimming good for you, really?](35401587-8b6e-4b5e-9356-8386a36490a9.md) · *ft*
 - [Why young artists are painting like old masters](b3a50a1f-8c8c-4fda-8d0d-745706d56cf3.md) · *ft*
 - [The reclusive heirs in line for billions when Europe’s top tankmaker lists](a7123e93-beda-4ede-a96c-58b584b67498.md) · *ft*
 - [HR must manage AI bots as well as humans, says Accenture executive](bbf57e46-51ef-4013-8f09-8391fb69e6f1.md) · *technology*
 - [Best summer books of 2026: Environment, Science and Technology](4951332f-7ce0-4500-a297-542fc6668a17.md) · *ft*
 - [Hedge funds bet against European carmakers on Chinese competition fears](a1a4f63d-c244-4195-9b3c-8b8954edf640.md) · *markets*
+- [Speakers are turning the style up to 11](0f802565-b091-4f8a-9ead-1be97e3537ac.md) · *ft*
 - [The world is more dangerous. Why is risk cheaper?](3cae57bd-c2d8-4ed5-87a8-644a27c86d93.md) · *markets*
+- [Europe’s Leading Patent Law Firms — 2026 ranking](76489703-44e6-458e-874a-0a4114405819.md) · *ft*
 - [Why is America’s capital of cheap retail becoming so expensive?](2f52edaf-51bf-461a-92a4-ae7362f8c2f6.md) · *ft*
 - [Private equity bosses warn of AI threat to bets on law and accountancy](d368d0b8-9264-408b-b0af-0f0b660e1c8f.md) · *markets*
 - [Europe’s AI champion Mistral vulnerable to Russian disinformation, study finds](9703cd44-a966-42ff-bd2e-bfd3bcbc22bb.md) · *technology*
 - [US-Iran deal must be ‘material’ for Strait of Hormuz to reopen, tanker giant warns](9dfe2dd2-2d52-445f-a223-147d6509a76f.md) · *ft*
 - [The darts business scores with the Luke Littler effect](acf721a9-4529-4b88-ad43-388afdee593e.md) · *ft*
 - [Palantir NHS claims rely on just a few hospitals](a3e94197-87a8-4ba5-8a6d-4b7193993af9.md) · *technology*
+- [EU could fund migrant detention centres abroad](e775b6e5-a3a6-4c4f-8754-5fff634f1ecf.md) · *ft*
+- [Free Nelson Mandela TV review — outstanding documentary traces the long fight against apartheid](ff13ae8a-824d-4899-84cd-196dfaf1afd2.md) · *ft*
 - [Platner and Starmer remind us that character matters in politics](d8f1d26c-8d80-40db-ab78-37f18d6adaec.md) · *ft*
 - [JPMorgan plans Chase expansion into Europe’s largest markets](8e69c8b4-accf-4a69-a1a2-60688111e29a.md) · *markets*
 - [Can France’s World Cup team rival Brazil’s all-time greats?](a7957718-8348-4076-b4e6-353d6cebd1da.md) · *ft*
@@ -30,6 +44,7 @@
 - [Will there be a peace dividend for markets?](ff9ca3f4-c82b-4d8a-93f0-df4c58bd2e53.md) · *markets*
 - [The human brain is not a machine](37aca277-f7f4-41b8-ac8a-0850bae2e2e5.md) · *technology*
 - [Shadow fleet tanker seized by UK linked to Tate Modern sponsor](199fb7b0-a4be-478e-b68a-2fae4f6eb98d.md) · *ft*
+- [Andy Burnham plans to give Starmer ‘space’ to resign after by-election, say allies](0881dc9b-39d8-4b2c-be9d-4d57f308140e.md) · *ft*
 - [AI fuels private equity’s biggest ever windfalls](19dc0b10-0910-449e-9736-184b999b253d.md) · *markets*
 - [Economists bet on higher rates as Kevin Warsh takes reins at the Fed](ee4e7722-5488-4c22-ae04-fce60440c28c.md) · *ft*
 - [Monetary Policy Radar preview: BoE’s June meeting](59bff6d1-ed72-4fbb-9c30-fc0a228689b7.md) · *ft*
@@ -50,27 +65,37 @@
 - [India blocks Telegram in bid to halt exam fraud](06803444-ff1e-479c-876a-a07690b81ada.md) · *technology*
 - [Rachel Reeves ‘hopes’ to fund defence without tax rises](8c3ea100-2dd8-43f9-ae75-c51c191042b8.md) · *markets*
 - [If Brussels starts a trade war, Beijing will finish it](d2cc2b13-fb04-4b7e-a567-6f47b710afb1.md) · *ft*
+- [World Cup’s smallest host city aims to become a global sports hub](0da31657-78e4-44e6-b7a0-f8a75477f83e.md) · *ft*
 - [An everyman’s guide to oysters in 2026](ea6b9364-4254-4c5a-b33a-bf74da302763.md) · *ft*
+- [What to drink with oysters?](afc28c18-1d95-4eaa-a90b-d22b1a8d2320.md) · *ft*
 - [SpaceX leapfrogs Amazon to become world’s fifth-most valuable company](17153f13-b0c8-4331-8f97-32a19a5e966e.md) · *markets*
+- [This time, Trump and Netanyahu have really fallen out](e14a6abe-f6fa-43d0-bbef-22139953e7b9.md) · *ft*
 - [About that White House UFC crypto prize](e2a5dfb6-83bc-4263-bc29-a1ba0f8bf7ac.md) · *alphaville*
 - [Who will pay for Canada’s proposed west coast pipeline?](b980e66e-0f12-4fa4-b4ef-4151fc908fff.md) · *markets*
+- [Why summer opera is falling for Monteverdi](c4dc7d91-9272-460b-9130-ff88914b3a8a.md) · *ft*
 - [‘Philanthropy isn’t an act of kindness, it is a power’ — collector Anastasia Bukhman](d6612794-32b8-43af-832c-01d3349bead9.md) · *ft*
 - [Best summer books of 2026: Literary non-fiction and Poetry](6921a7c4-4b63-4c49-8476-b6b20ea6b908.md) · *ft*
+- [EU lawmakers approve long-delayed US trade deal](2ff4bdef-e372-4f11-9af1-e84d4ac85392.md) · *ft*
 - [Bunzl can create enough excitement to rebut Elliott’s proposals](cec46054-64d0-4c04-9274-19b0bf218170.md) · *lex*
 - [The robust Eurozone economy](b8c37c5a-18cd-49e1-9b29-f461c865c55b.md) · *ft*
 - [EU resists banks’ plea for major overhaul of capital rules](6ebc366d-1a3d-4b61-8f57-5de1020098d9.md) · *markets*
 - [Ericsson chief to step down after stabilising scandal-hit group](7106edfb-6fb0-450e-86b2-7cccdca961d9.md) · *ft*
 - [Keir Starmer vows to fight for his job if leadership challenge launched](04a87a82-c7ac-4927-9ec6-666291a143a9.md) · *ft*
+- [What the DoJ’s probe into Gavin Newsom signals for 2028 presidential election](9eab848a-9b18-4a04-aaba-2d79d403ebbc.md) · *ft*
 - [Yum Brands sells struggling Pizza Hut in bet on faster-growing businesses](f0100928-2a0d-45ad-8422-acb2563576df.md) · *markets*
 - [Donald Trump says Syria should fight Hizbollah instead of Israel](12df7e82-1f5f-4202-8f42-fe224cbd87c0.md) · *ft*
 - [France’s spy agency replaces Palantir with local rival](5d243755-5fe7-499c-9978-6171aab96062.md) · *technology*
 - [Oil sinks below $80 as traders bet Strait of Hormuz flows will return](45340e55-aa6a-4302-a606-a869f5cb6189.md) · *markets*
+- [Bridge: Be certain of what you require before undertaking trials](beda04d4-ef11-44c2-bae5-e84aa1dccafc.md) · *ft*
 - [G7 leaders agree to increase sanctions on Russian energy](a7b956d0-97ce-4a54-ba1d-e1c6eee9a293.md) · *ft*
 - [UK-EU summit set for July 22](2e1946ea-14c8-4880-9419-90d11aef506e.md) · *ft*
 - [Best summer books of 2026: Sport, Health and Wellness](78396c43-dd77-4810-b222-99088e069787.md) · *ft*
+- [Ministers seek to limit costs of next UK offshore wind round](2b520074-abe0-4ee3-9262-cd7b6d9ef3b2.md) · *ft*
 - [Russian warship fires warning shots towards yacht in English Channel](ddbc8071-3d83-4c44-8ab4-13ac39e46636.md) · *ft*
 - [‘A referendum on oil and gas’: Britain’s other big by-election](2628752c-6ec4-4482-893c-7174c47875fd.md) · *markets*
+- [Toy Story 5 film review — a movie for screen-addicted kids or anxious parents?](ab555eaf-e3aa-4527-973a-143c56eaa8d1.md) · *ft*
 - [Whistleblower says JLR told him not to record alleged fire risks in Range Rover Evoque](b34a0ca7-031e-44ee-a6c1-92dd5e0cdf49.md) · *ft*
+- [The new German military question](dc3215da-9e16-4910-94b3-2885b89767c5.md) · *ft*
 - [Snap defies investor pressure with ‘Specs’ smart glasses launch](f0912c3f-a11d-4517-b61a-5d2f649d89bb.md) · *technology*
 - [Adobe paints a vivid picture of investors’ software pessimism](b45b603b-675f-487d-972b-30d2a971fa41.md) · *lex*
 - [US and Europe discuss access to AI models after Anthropic dispute](5962a34a-9b0a-4aac-bea7-60419f2c28c9.md) · *technology*
@@ -85,7 +110,10 @@
 - [Poland and World Bank agree end to development loans](ebc512a9-09e9-42c7-8cfb-b2e0fc6db6f1.md) · *ft*
 - [FirstFT: Donald Trump faces backlash over Iran deal](8c736b73-a281-4414-b53a-bc48859b02b2.md) · *martin-wolf* (technology)
 - [FT Crossword: Number 18,402](536a16d6-9e51-433b-a5c9-5e499d007463.md) · *ft*
+- [Correction: UniCredit’s takeover bid for Commerzbank](a1b12162-89d0-4bbc-9b62-4e19fe89a0f4.md) · *ft*
 - [Letter: Isn’t it time to relax rules on tenures of CEOs and chairs?](b6883d08-9ffa-490b-9e28-678b150933f9.md) · *ft*
+- [Letter: Breakthrough ideas remain key to the investment cycle](ca800417-f4c0-4136-9091-1061f4811195.md) · *ft*
 - [Letter: A good company secretary is more than a note taker](78fe36ff-877d-4a2e-962b-7b936e43b16a.md) · *ft*
+- [Letter: OECD-mediated talks on digital tax are fool’s errand](28b4f762-dc59-4e71-944d-4e8db3b7df5a.md) · *ft*
 - [Letter: Pinocchio to ‘Star Trek’ — the journey to become human](334f9a61-01a9-4d7e-9ae3-b8e5ee98d216.md) · *ft*
 - [Letter: Where a circular economy is no longer an indulgence](f21988e1-46cb-4b30-af35-ed6f27257601.md) · *ft*

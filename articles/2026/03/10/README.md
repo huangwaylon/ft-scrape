@@ -1,14 +1,16 @@
 # 2026-03-10
 
-268 articles · [March 2026](../README.md)
+281 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,314](3fded560-071c-487a-b41a-8427162e44e3.md) · *ft*
 - [Mongolia presses Rio Tinto to rewrite ‘unfair’ terms of $18bn Oyu Tolgoi mine](b4586b9e-1143-4729-ac9d-2b32aa983e6f.md) · *markets*
 - [White men will have ‘fewer board seats’ in future, says UK diversity chair](2ef678ea-843c-45a1-abec-f81f48e7b8d2.md) · *ft*
+- [Letter: Coastal erosion’s real cause](2366bc51-c5df-4a73-a15c-43b0f3032339.md) · *ft*
 - [Letter: A question for the professor from the roadie mum](61eed095-7391-479f-a2d0-1cd94c1b3018.md) · *ft*
 - [Letter: Why ending lead pollution is no longer a pipe dream](cfa0fed8-f0a3-49c1-8022-23dcbc95b739.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](0060e519-557c-423d-9759-b951b2815757.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](00b704cf-d053-453a-a10a-5f2a610daaa0.md) · *ft*
+- [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](00f95587-afb6-4bb8-8619-b3b4de8538ac.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](05ea06cd-f010-4613-9dd5-c0f82093bb65.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](0604b1ca-f739-47c1-8228-5c82abd255c5.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](08283fa2-34fb-4a0f-a453-9f7c1a5be83c.md) · *ft*
@@ -31,6 +33,7 @@
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](35c149a6-8fee-4b56-8e41-e6dca6f9e295.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](37aff952-ca57-4386-aef7-f6776cbca97e.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](38a19079-5d13-428b-b3e9-b0f01ef7797e.md) · *ft*
+- [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](3a2f0f5d-7bfd-43cb-ae6b-53cf715cbbf2.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](3c99d890-d2a3-4a47-93db-dd0bcf2c16ef.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](41578de9-dbd2-4863-aa1b-bdf0a156d53c.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](430eb60b-ca3b-41de-8f2d-9b01940850ad.md) · *ft*
@@ -55,6 +58,7 @@
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](7d03aecb-e6ba-45c4-a4dd-92574a52e6e2.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](80314ce1-2ea6-4d51-8306-5a7ca739e29c.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](81edea13-9ffc-4dfa-bc7d-0a68a44795f0.md) · *ft*
+- [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](852988ec-3344-4180-afdf-e2c0885e3ec8.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](85a9da78-e802-42ac-94f7-ea212efff600.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](86116943-cfe6-49fb-ae5f-c9b88c96cbed.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](8ea1d28d-e9df-4a6f-85b9-c6af27df475f.md) · *ft*
@@ -85,14 +89,17 @@
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](d37c38db-9985-4952-b7af-242c4f9b136d.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](d3f81d5c-5c41-4def-9f5a-d3df0e0f1a90.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](d495ee4c-ab62-4ce2-acbf-1476212e894f.md) · *ft*
+- [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](d6968e7c-0769-479d-95fa-4015497d906c.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](d77db0fd-fae0-4af1-be50-dc44b0f590f5.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](d8041de0-41c2-4a6b-8812-835f2bc191f1.md) · *ft*
+- [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](db9daf33-e473-491e-9fbc-410bbf4f0d2f.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](ddd5bf24-b618-4f13-ad2a-3298c6154200.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](dfbcd028-e6ca-48ba-abdd-4ca9c87ae178.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](e5b93fdd-ef1f-49c5-8e23-d209bd77bf6e.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](e8bb487b-f9f1-4dc3-b223-6baf017f90f3.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](e935349e-64d7-4b19-a7c4-3d30d505f7fd.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](ea9068f1-ccb5-422e-aa86-5ab2da44be4f.md) · *ft*
+- [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](ec9e63f9-5c80-4682-a44c-df02bfcdb1da.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](eef2a103-c798-4442-9545-dc1e934943b0.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](f1087d70-b635-44c2-80b5-5191ec698989.md) · *ft*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](f70acd28-8af4-48cf-8db8-b3bfb31670b7.md) · *ft*
@@ -113,6 +120,7 @@
 - [Poland to build EU’s first anti-drone shield](1e3915d7-f9b4-4890-8069-c9e313ec8b3e.md) · *technology*
 - [Standard Chartered to double number of Singapore bankers serving wealthy Chinese](716253b0-762b-4578-84f2-01354e71b2c4.md) · *ft*
 - [Among the trees — how to restore forests for our own future](8cec0ada-f0cc-4c23-ac73-8b8c728a7a17.md) · *ft*
+- [Britain’s safety net isn’t set up for a widespread jobs shock](771a7577-0002-4300-9226-eaafa45339e4.md) · *ft*
 - [The world’s most expensive properties are supercharging their security](0bc47501-b348-49dd-9865-d5698f715018.md) · *technology*
 - [How a clean cooking pioneer combusted](302d2e77-f9da-4629-9df0-d8fbdc4005ae.md) · *ft*
 - [Hinge CEO: Our algorithm doesn’t judge on attractiveness](32af07ca-213c-422b-a7a4-a1ae04e023d0.md) · *technology*
@@ -191,6 +199,7 @@
 - [Oracle shares rally as it reassures investors over its AI data centres bet](fc6db12e-4518-4515-b278-22f37605bfff.md) · *technology*
 - [Government overcomes backbench rebellion to pass jury plan](50803145-f863-4919-8ceb-c8a706be21ec.md) · *ft*
 - [UK deploys first warship to Cyprus after scrutiny over delays](64a7fecc-3671-4744-bad8-4b7385beb248.md) · *ft*
+- [Transcript: Wildest day for oil ever](90395966-36d5-48ae-af7d-2dfcd1638625.md) · *ft*
 - [Israel rejects Lebanon’s request for ‘cessation’ in fighting to allow for talks](e6a01a17-1c56-487f-bcc0-c448edb87332.md) · *ft*
 - [FirstFT: Companies rush to sell debt as war fears ease](32dc08c0-7d68-479e-b7e1-f58a3b4aa3f8.md) · *martin-wolf*
 - [Microsoft backs Anthropic in legal fight with Pentagon](4efa382a-3c77-4515-bb0f-ab5f0450037e.md) · *technology*
@@ -202,6 +211,7 @@
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](2437a3a1-d4d2-477f-8e54-8bf8a2b4cf5b.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](24716b4c-bb9a-4e77-b181-f3c6ff151449.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](2bdfaf05-fad8-4057-bf4c-e6426fdcbdbc.md) · *ft*
+- [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](2c1faa1b-7131-46ce-a01a-fd5c00a16ffc.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](3145324a-5729-441f-afb6-ef74c02d4d5a.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](342acd74-fe7b-49d4-ab4e-17c04168d959.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](3f9ad104-7353-4d61-abbc-7726ed5e13be.md) · *ft*
@@ -223,6 +233,7 @@
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](6ca5ed83-5936-43f0-8b91-cd92b61ad343.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](6f2f07f4-d553-4a1c-a036-f9b1bf15d236.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](7040c7a5-1c32-4e42-b84b-e3f8410302c9.md) · *ft*
+- [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](7299fcbc-9f23-4c57-99fe-402dfa14fe18.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](72f9a05f-aea6-4ec3-9faf-0693f1c8fa10.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](737102f5-5cfd-423d-be97-8fe555c55919.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](7409921f-2e66-4b02-a7db-a1d465e200c4.md) · *ft*
@@ -244,6 +255,7 @@
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](a3fc0fe8-1014-4554-99a9-d415be8c3e5c.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](ac297bfb-178b-4ef3-90bb-e8d41e0bd087.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](ad111a3e-ee44-4614-8be1-bef695cdc51b.md) · *markets*
+- [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](af0508f9-e9d6-4a11-a1a5-3044d65145fe.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](afcfd56e-b3ec-4c16-a0c7-0dffd547a78a.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](b38f1aa0-775b-4744-af36-060504653ae5.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](b6c34e32-dc2f-459c-a808-1761dda2fe82.md) · *ft*
@@ -265,6 +277,7 @@
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](e083f715-1d8c-4519-a1ad-389139656709.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](e238632d-cd35-481d-b227-0a70dc8c842d.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](e2439393-3218-4692-b01e-7f1f4f6e7046.md) · *ft*
+- [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](e817a721-b234-4b1e-aef0-1a07c5d44a93.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](f46fda7f-79b5-4583-849d-d4f6eef34bf8.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](f69d0054-39d1-41ea-9be1-d1f6d31fb01d.md) · *ft*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](f8439072-9a66-4694-9126-c7f999ad43df.md) · *ft*

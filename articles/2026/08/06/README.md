@@ -1,46 +1,83 @@
 # 2026-08-06
 
-44 articles · [August 2026](../README.md)
+81 articles · [August 2026](../README.md)
 
 - [Glencore takes a smart shortcut to triple nationality](a0c3fad0-77ab-4893-b9ee-c22719d4631d.md) · *markets*
+- [‘Every dollar is mobile’: California’s rich snap up New Zealand ‘golden visas’](1cf8821e-7ffa-4620-89f9-f56c11a6298e.md) · *ft*
+- [Letter: A high street conundrum](bb0d21c9-c6d4-474e-b17d-cb30c6c66209.md) · *ft*
 - [How Ukrainian drone expertise is helping Colombian narcos](2edf52d3-6a00-4e6c-b3e7-c13858a7ff14.md) · *technology*
+- [Wanted: Polish truck drivers](75af4431-56ef-4601-a781-d29ce448a1dc.md) · *ft*
 - [Colombian narcos head to Ukraine for drone expertise](ef6c76d8-4872-401d-8647-b60ee43e0df3.md) · *technology*
+- [A Child of My Own film review — the stranger-than-fiction tale of a faked pregnancy](ab74812d-f039-4607-a9d6-91e8975d2c88.md) · *ft*
 - [Big Tech bets AI’s future will be spoken](b7d917d4-9304-4dfe-99bd-db19fafd5238.md) · *technology*
 - [‘People are going to kill me’: how Haitians got caught in Donald Trump’s crosshairs](dee0188b-54b5-4bfe-b9cf-9c4893d9c7f2.md) · *ft*
+- [Faraway Sag Harbor, The Hamptons — from motel to luxury retreat](f7b4e3a8-6855-49a5-a8f1-ccdd7e2736ba.md) · *ft*
 - [Stop assuming GDP is an indicator of prosperity](285bf286-07c3-49b1-9b6d-7df9664e73c0.md) · *ft*
 - [Indian perfume brands scent global success](a0de69a4-616f-4b60-bbe7-63195bc7a60c.md) · *ft*
+- [The one climate issue uniting Greens and Reform in Kent](6fe70fa1-1173-4f7b-9eb9-d8ad9b2f5694.md) · *ft*
 - [Biggest US law firms explore selling stakes to private equity](475d573a-886d-4b75-b07c-f74c38b093f2.md) · *markets*
+- [Jim Ratcliffe’s Ineos doubles down on European chemical sector shares](5c9b566a-b0b1-473c-86d4-16aff1627953.md) · *ft*
 - [The executive trying to monetise Trump’s posts](33303552-64c0-444f-8d43-e853cfd09a41.md) · *technology*
 - [The EU is finally changing on banks: this is how it needs to deliver](0b86e59e-6386-4e04-b581-a9486ecc2ead.md) · *markets*
 - [Inside Intel: how America’s chip champion came back from the brink](77ece212-2768-4abe-9af1-b40a0db27c8f.md) · *technology*
 - [Ares scales back blockbuster private credit vehicle after valuation pushback](76646dc7-c24b-45fb-8667-9617714a122b.md) · *markets*
 - [Scammers pose as watchdogs to exploit EU crypto rule changes](b0b7db1d-5c9e-42d7-8aed-176e0acd00a9.md) · *markets*
 - [Who needs consultants in the age of AI?](0d600619-6521-4de2-963e-c6f44f6e5468.md) · *technology*
+- [Despot or conquering hero? Revisiting the rule of India’s last great Mughal emperor](aa3b6f86-38b7-459d-9c21-a1ea1a23dd7c.md) · *ft*
+- [Iceland to demand fisheries control in any EU membership deal](938851c7-2fa9-4e2c-912a-ca4971f796c2.md) · *ft*
+- [At least half a dozen senior NHS leaders linked to Palantir](2c741c41-403a-4157-b118-d6ccb9ce9aa8.md) · *ft*
 - [Citadel ‘makes a killing’](2c94a7a2-abaf-45f9-9e1c-c7e469287ee7.md) · *markets*
+- [The Shards review — Bret Easton Ellis’s glamorous horror novel gets the Ryan Murphy treatment](8cf7156f-a018-48b4-8d87-159f9a16904c.md) · *ft*
+- [Transcript: The cockroach rebellion in India](5133e936-a257-4541-b708-a9141732f5ad.md) · *ft*
 - [BP North Sea exit presents wake-up call on Scottish energy](1e041e56-e2b6-4320-9dd7-1db8fdd7bc9c.md) · *markets*
 - [Transcript: How Ukrainian drone expertise is helping Colombian narcos](5103d5c2-ecce-401c-9cc9-3db84b00c1b5.md) · *ft*
 - [The trends in central bank research papers](2a348cff-9946-40c4-8268-d0ff8d970447.md) · *markets*
 - [More moaning about UK monthly GDP](95c0b20c-0f9e-492b-9c0d-64b451654415.md) · *alphaville*
+- [Insurance and bank stocks slide amid China tax crackdown fears](7252ef68-a886-4cd0-a450-b5a6cff3a526.md) · *ft*
 - [Is the AI trade back?](b3a21bd2-e92f-428f-a81e-8299f5502dea.md) · *unhedged*
 - [OpenAI says Apple’s trade secrets lawsuit aims to stop employees leaving](d9e9cbbe-8443-4c10-821a-1834e4965236.md) · *technology*
 - [SpaceX makes a splash and China scores a memory win](d76f582a-4304-4e65-8877-cf069424e1f5.md) · *technology*
 - [FTAV’s further reading](4c849c74-887f-4393-80b4-b6a1118feeeb.md) · *alphaville*
+- [Wizz Air warns high fuel costs may wipe out profits](838c0c6c-5902-4777-958e-68ca2ca14f6c.md) · *ft*
 - [Rheinmetall cuts sales outlook after Germany scraps warship project](e01af175-e9bb-4059-b8c9-4248c2791c57.md) · *ft*
+- [WPP shares jump more than 25% as overhaul begins to bear fruit](8bfaa274-25de-4d57-b4b7-6494989eb1d2.md) · *ft*
 - [SoftBank’s $8bn gain on Intel stake helps Japanese group beat expectations](b214e9c8-615b-400e-8c53-97f16d0ddcec.md) · *technology*
+- [Why can’t a bathroom be curtained, carpeted and cushioned?](2d1ae55c-f83a-4b3a-b447-667323456900.md) · *ft*
 - [How not to do an M&A league table](4822d451-d850-48c2-b30d-35bf6667a005.md) · *alphaville*
+- [Only 1 in 7 of England’s rivers, lakes and estuaries meet ecological standards](91fd7e49-6fdb-4f49-bd2a-c72e2f380911.md) · *ft*
+- [Diageo boss Dave Lewis stakes revival on canned cocktails and Guinness](a4271da3-ed2e-4d1e-bef2-dc58d82ad45c.md) · *ft*
+- [Both Trump and young Americans are warming to China](53920df1-f6b4-4214-9936-b9eed83d3548.md) · *ft*
 - [US public pension funds and business groups clash on SEC climate risk disclosure shift](9d38db74-98a5-46ee-b9ed-4e553ff41025.md) · *markets*
+- [Where Are the Kings — Donal Ryan’s soul-piercing novel of adolescent grief](cbb64101-4cfb-44b0-8ee8-793c40d0c2b2.md) · *ft*
+- [Kevin Warsh to stick with lean Fed messaging despite market backlash](debe096f-ec89-424f-a8ca-d3843ef53549.md) · *ft*
 - [Could over-investment in natural gas drive up US electricity bills?](5fb71aeb-f4a3-484b-b958-89842252c59b.md) · *markets*
+- [Russia targets Maga influencers ahead of German state vote](5a6340ac-0850-4fc0-a3eb-261a1f7e78d4.md) · *ft*
 - [The good, the bad and the green of Badenoch](4b3f2499-6f1a-46df-81c0-fbcb651b2c60.md) · *ft*
 - [ConocoPhillips chief Ryan Lance to step down after 14 years](15857866-5274-41cc-90a6-b4f696c60a13.md) · *markets*
 - [The confounding ‘compounding’ of ‘compounding’](00cc32f2-f392-40af-9484-decc85b7e9fe.md) · *alphaville*
+- [Referrals to Prevent anti-radicalisation scheme jump after Southport attacks](0e960930-db68-48dc-ba74-af2c253f78d7.md) · *ft*
 - [Europe must create an AI money-mobilisation machine](8a3c87ca-53e0-4ce0-9c9d-c1f9c461f6b0.md) · *technology*
+- [Paramount agrees safeguards for UK approval of $110bn WBD deal](15663487-0501-405f-9c2a-d87368a2fffa.md) · *ft*
+- [Carlos Acosta: Myths and Modern Masters — a display of the star’s enduring powers](0efd9935-b86a-458c-a351-be5a7e441581.md) · *ft*
+- [Abdul El-Sayed defeats establishment candidate in Michigan’s Senate primary](510ed26f-165b-4961-8a46-b9064775ab67.md) · *ft*
+- [EasyJet agrees to £5.7bn Apollo takeover as Castlelake backs away](9110ffe1-0737-4bb6-8e95-c7603b0e2fba.md) · *ft*
+- [Mike Ashley says Harvey Nichols is in a ‘death spiral’](d14cac62-bd68-44e5-8fb5-0637b412fdf7.md) · *ft*
 - [Today’s retro revival is more than a longing for the past](95dcf5d1-7e70-442f-a8c0-a381ec856e02.md) · *technology*
 - [Congress should hold Trump’s feet to the fire on chips](2be98761-ca44-49ad-af3e-5204af338a64.md) · *technology*
+- [Love Me Tender film review — Vicky Krieps is brilliantly restrained as a mother fighting for custody](c791367a-1057-4bf8-837d-1240e2d1ff17.md) · *ft*
+- [Middlemen by Laura B McGrath — literature’s power brokers](45bd25fe-d403-4b20-ad22-aae5b840be1a.md) · *ft*
+- [Rail users face further disruption after Manchester power cut](030898ed-4fa2-4669-9970-c587c669ee4f.md) · *ft*
+- [Uefa doubles down on World Cup boycott in effort to oust Gianni Infantino](a71ca216-2e96-4c43-b269-11c8210e9a31.md) · *ft*
+- [Donald Trump allowed to delay release of financial details in $10bn BBC defamation case](b7a47cff-29e3-45a7-a0c0-5f41ab72f49e.md) · *ft*
 - [Google seeks a sharper focus in AI after Hassabis move](f860d189-7def-4c7a-8ce3-4e96b3371d1f.md) · *technology*
+- [Honeywell Aerospace shares plunge on failure to overcome supply constraints](3989b6a0-ba02-412b-8f35-b6817c3e42f6.md) · *ft*
 - [The shrinking space for democracy in Africa](0aee7523-09d7-4831-bc20-711d7191822e.md) · *ft-view*
 - [Airtable’s cut-price sale is just the start for software also-rans](8b2d8925-7fb9-44c8-8093-48442455ebe0.md) · *lex*
 - [AI creates first synthetic viruses](5ab33fb4-2636-4bb0-aa0e-3da6a8f71838.md) · *technology*
+- [California sues DuPont over alleged effort to avoid ‘forever chemicals’ liabilities](77f00cf3-f2e6-4dcb-bf0d-1631ca45dd9c.md) · *ft*
 - [Mexico deploys hundreds of troops to secure avocado heartlands](f6f53b98-9661-4d50-bf25-b32738643cac.md) · *markets*
+- [Argentine company accuses US of meddling in Huawei project](051e6fbf-e796-4b92-9c6e-7b85c74e8edc.md) · *ft*
+- [The Economics Show: China wanted western tech. Now, the tables have turned.](82a178f5-810d-45a4-a47a-f15b2faf4c7b.md) · *ft*
 - [Jane Street in talks to shift its $11bn in debt to investors including Pimco](80f5fede-a34a-4069-a751-f9523e3c6e00.md) · *markets*
 - [FirstFT: All eyes on the US jobs market](9c99a309-e133-4882-8cea-f21aa1eea0e1.md) · *ft*
 - [Google’s AI shake-up boosts Brin as DeepMind’s Hassabis steps aside](1453e9c2-4922-482f-8720-0bafd7e07df7.md) · *technology*

@@ -1,6 +1,6 @@
 # 2026-03-18
 
-238 articles · [March 2026](../README.md)
+240 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,321](bd505a37-7210-47e7-ad7d-e65d95b80cd7.md) · *ft*
 - [UK price gap between first-time properties and bigger homes at record high](d2c3ea11-a462-47ea-aed4-825e9ba55d87.md) · *ft*
@@ -20,6 +20,7 @@
 - [Li Ka-shing builds cash pile as Hong Kong family empire looks to its next deal](2837d522-27ac-4959-ba8b-44b235535f3a.md) · *ft*
 - [The AI craze that has its claws into China](e242006d-1a8b-403e-9977-74693f7339a9.md) · *technology*
 - [Best of: How the diamond industry lost its sparkle](16f78e7f-19c9-4293-bdd4-433b9bc03501.md) · *ft*
+- [How Saudi Arabia’s bet on Iran backfired](a71d7ad2-35ad-4146-afa6-e54569d34609.md) · *ft*
 - [Introducing Untold: Opus Dei](aa017c9c-da11-4ec1-945f-507febdaa032.md) · *ft*
 - [Transcript: How Saudi Arabia’s bet on Iran backfired](3f8f44fe-09c2-4467-8fc4-c2f1ee22bae4.md) · *ft*
 - [Move to unblock Nigeria’s oil sector hints at progress](a51c010c-8086-46a0-929f-339636f21e57.md) · *markets*
@@ -206,6 +207,7 @@
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](94eea82b-f22e-460c-9fef-1c2d528e6808.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](952acded-b00a-46d5-b627-b55abfe09730.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](9817bd49-f1d3-46e4-bcea-040d067292a7.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](9bc275e6-50fd-4ac4-a6de-53210d3fc7af.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](9c20808b-444f-4eb9-9140-43262eb4022d.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](9dda62f7-bee2-4534-93d6-6bcec22fed76.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](a6279c5d-220d-4d42-9969-8ad3385be0ff.md) · *ft*

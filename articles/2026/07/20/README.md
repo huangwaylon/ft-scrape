@@ -1,16 +1,26 @@
 # 2026-07-20
 
-87 articles · [July 2026](../README.md)
+167 articles · [July 2026](../README.md)
 
+- [Correction: Eleanor Lightbody](e1cb8470-ec28-4b2e-a549-f08a32aefdb1.md) · *ft*
+- [Letter: Demand for nuclear is not the same as delivery](860b5162-a7a6-4e6a-8d26-bf19668ede37.md) · *ft*
+- [Letter: A better way to prepare students for work](75091f52-96b6-4ea6-830e-145c9e4adfbb.md) · *ft*
+- [Letter: No 10 North must learn from Wilson’s DEA](89fb5e7a-e297-48d4-9621-b3d433015cdc.md) · *ft*
+- [Letter: Some jobs are always going to need people](227e9952-a78a-49e8-bbce-16b493a5e72c.md) · *ft*
 - [Letter: If Wagner had chosen Rio](f572054c-a195-4207-881e-76bba4db2dcd.md) · *ft*
+- [Letter: America’s first peoples deserve remembering](c1aa430a-c16e-4a15-857e-fa43236d11b9.md) · *ft*
+- [Letter: Judge candidates by their policies, not their platforms](42b2ed84-77ea-4248-b65e-80324fd44506.md) · *ft*
 - [The AI revolution takes on the world’s most cyclical industry](97eeb736-f8af-4839-8511-3d0354c8b34c.md) · *technology*
+- [Spain outplay Messi’s Argentina to reach World Cup summit](9f8b8f8d-cc2e-45a3-b4fb-3f57fb415c16.md) · *ft*
 - [Expedia CEO’s defence against AI: ‘People are happiest when they’re planning the trip’](5abfc75f-f00b-465e-ab73-9c93f10412df.md) · *technology*
 - [Oil touches $90 after Iran hits tankers](52e98fc4-32e3-4ed9-90fd-dcbba6188df5.md) · *markets*
 - [Andy Burnham’s first day](a5ed4699-a156-42f2-acae-57807c2f9505.md) · *ft*
 - [AI supercharges the cyber hacker’s toolkit](c3e6a250-e785-4c15-b6ea-01e21c895b84.md) · *technology*
 - [‘Synthetic insider’ attacks raise stakes for corporate cyber defence](67fe2b44-2041-4ee1-b606-5def4d717407.md) · *technology*
+- [How peptides became longevity medicine’s hottest frontier](f0f66461-269c-42ab-876e-b1ec9dfe3cb9.md) · *ft*
 - [Cyber attacks expose supply chains as ‘weakest link’](e8784cf3-6df5-46aa-8c37-e51d1695239f.md) · *technology*
 - [Morgan Stanley cashes in on AI boom with debt deals](e2a3ea85-e4f2-4344-ac70-8410333e8749.md) · *markets*
+- [Nigel Dunnett’s garden at Hospitalfield has never looked so good](30d7cf38-eb64-432f-a7e2-19ca1ba758ba.md) · *ft*
 - [Growing threats prompt rethink over cyber insurance](32ee6571-47ad-4f96-962d-675bdb4edbce.md) · *technology*
 - [The new cyber threat: young, western and reckless](aa35a35d-c5e7-4f16-82bd-5b7aecfe0557.md) · *technology*
 - [Surge in ransomware hacks deepens divide over whether to pay](b6e983d6-ed7e-4d84-bbdb-1faed0650802.md) · *technology*
@@ -20,71 +30,141 @@
 - [AstraZeneca highlights rare diseases in $80bn revenue push](159edf3d-4b88-4597-a8ef-a5fb955d2712.md) · *ft*
 - [The new Fed boss is tight-lipped. That might upset the markets](a02aa9b1-85e0-4db7-afad-7da4b99b7a31.md) · *markets*
 - [Coffee drinkers turning to whole beans as prices soar, says Lavazza](99bcda06-731d-49a8-bda2-ad4335bdca37.md) · *markets*
+- [What has the overhaul of HMRC delivered so far?](b70b3f8c-9c2e-434b-b33b-0d8e7a410a49.md) · *ft*
 - [Chinese helium ban threatens supplies to Europe](892872ad-fb56-4774-abae-4d2880922635.md) · *markets*
 - [An odyssey through Metlen’s interconnected solar empire](4e2f85ae-0b7d-4b31-aef1-abf8a7474e34.md) · *alphaville*
+- [What to expect from Andy Burnham’s ‘crucial’ first 100 days as UK prime minister](e876a37b-e508-489b-a0bd-4bb99eaba8fe.md) · *ft*
+- [Iran’s currency tumbles on renewed conflict](3b659fcd-77ce-4e63-aa46-8cb648735f13.md) · *ft*
+- [The man running against Benjamin Netanyahu](19668ee2-0ba5-4960-a25b-62d3fb88d91a.md) · *ft*
 - [Burnham must remember the first rule of government](8e01440b-1a90-4ab2-a67e-fba7deee1ac8.md) · *martin-wolf*
 - [The Five-Star Weekend TV review — Jennifer Garner drama is as sweet and frothy as a gingerbread latte](3aaa330a-7b3b-4f84-b085-e3f48cc72f41.md) · *ft*
 - [UK pension insurers raise exposure to opaque private credit](82e9b2fc-0dd8-4560-837c-2e7695457783.md) · *markets*
+- [Sinaloa cartel founder handed $15bn forfeiture order and life sentence](a803297d-ddd1-40a7-8bdb-c0bd50c3b546.md) · *ft*
 - [Training AI models might be the chance for a workplace power play](5ef2674d-0770-4713-8acf-c8b8f0995b5b.md) · *technology*
+- [Arthouse hotel, Glasgow — a city classic reborn, with art at its heart](1a4d1541-fc88-4cb3-9402-762f64b9ad66.md) · *ft*
+- [Transcript: Andy Burnham’s first day](8a92e3e2-88cc-45ae-bfa9-1e849709a2f7.md) · *ft*
 - [FTAV’s further reading](29a22ffc-ff20-44c2-b2e9-c1a7b28646e3.md) · *alphaville*
+- [Trump Media’s pitched fee for early access to posts](07ec1df0-7ded-45e0-aad9-9dde31d6ba15.md) · *ft*
 - [Paris and Berlin set year-end deadline for options to reform EU’s diplomatic arm](7a1a9e9b-7919-4f3a-b84b-0cab584a04bb.md) · *ft*
 - [Portfolio construction in the shadow of the AI bubble](9523ead6-6599-4ed0-9b14-dfa70fd1b180.md) · *unhedged*
+- [Ryanair profits fall 34% as Middle East war hits ticket and fuel prices](307d051d-01d6-4064-a0ec-0c0ea28f8ddb.md) · *ft*
+- [Segro rejects £13.5bn bid by US rival Prologis in latest takeover twist](fc5b45df-9d69-400b-8ca2-949f827fad49.md) · *ft*
+- [Samsung Biologics buys Swiss peptide maker for $1.8bn](715da6d5-bd8a-4419-b45c-8cfb02d847be.md) · *ft*
 - [China’s ‘national team’ buys shares worth $9bn to prop up market](e6e3acd7-81a2-471c-9be1-a7f7558d639b.md) · *markets*
 - [As it happened: Andy Burnham’s first day as UK prime minister](024619fe-05a4-40bb-aa12-a15725fcee0d.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](0527df1b-46cf-4eeb-a0ab-dca21c71fe34.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](07dbe77d-f9c3-460d-adad-62d7c2713f26.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](08c65824-2f6b-4b62-a0d9-46afe065d747.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](0b87b226-b2c7-4051-8686-22d14bf75198.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](0f38f5f2-83af-46e5-b4dc-29ff31afb0a1.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](1266d044-a855-4008-87b3-4403826f2c52.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](1838dad3-cbca-45dd-bd70-be2e8cf11a2e.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](18999328-6207-4459-b888-90062101b542.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](190d5f01-b544-4c0f-ae8f-46b8e570a103.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](1ab6706f-a5b9-417a-a701-5f421d8b4168.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](1c86b23a-ffd8-4de7-9fdc-f6940be95f39.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](1da06caf-00ed-4114-a2d8-884521899b0a.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](220b472f-4f0a-43ea-b231-b5c049b0443d.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](23b5e759-46bb-4413-894a-20e8a59f2893.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](24ef9134-cb5d-47de-8ea6-a7e724f55ac2.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](2c9e6eec-9d77-414c-a5bf-f12137e1dfc6.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](2ded29fa-f3c1-427a-bfda-8f5946b9fc55.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](35021d30-6cd3-422d-8b80-88821d561e55.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](35e88ddd-b41f-4d0f-82c9-8beb012222fb.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](373a1836-95aa-4fd2-a853-ee3f019d0790.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](3765a1ca-a061-451a-a74b-ddc6be0171cb.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](37f9ff5d-c668-436e-8ba4-6d05c05d45e5.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](453f669f-3c58-44b1-b7b3-5c81be89db3b.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](46a40351-93a3-425a-a4f8-aa7fa9b0c74e.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](470d8c12-f898-43d0-a55f-a5ffc6fb92de.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](4732075d-9e18-4cf3-ae0f-72e897b5a8b1.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](4a8a9233-56b0-4b6e-83b6-4adf7eac52af.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](4ebd8bdd-33c2-4224-87ac-ca3a55eb52e4.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](525408fd-a792-4e1c-8653-7241b6c191a5.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](5462b390-a77e-4aad-aeb1-ea32f653f3d8.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](572236f7-45ee-42fe-b3fb-f7650a0af457.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](5bc10456-9e65-4e27-a963-60411777aebb.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](5f2034a3-2579-4943-810d-41756ddcc9a1.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](63371e6b-03c6-41f7-93ff-e10f0869d145.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](68b81165-b851-4750-8675-77efcb249d28.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](6ef9829a-b279-478c-9569-bb931f09a4e4.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](6fa8630a-9db0-4774-a6ba-380ccbdb6585.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](7a546f5d-6e0a-4d55-afc8-6ee0e104a09f.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](7b840678-7f8c-4594-89d4-5c1b7c0f854a.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](7c3f772a-f53f-4e01-a474-fcf0c826538c.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](7ce26ddb-a802-4452-9744-f8b2ec67d2d6.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](7fb6737f-83c9-47e3-9d34-f83f01d2b7e4.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](81f5a8cd-1692-4c43-881c-2ae62275609e.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](8545aac5-9db4-492f-aa62-efe695321aaa.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](8575f7eb-5285-42f0-adc5-76cd75bd8852.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](86a9a013-bbc2-4378-b3c0-8bde65b3d117.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](86ac1148-7929-4dce-8bfa-70f4adc5c0c9.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](8e6fe80e-bc70-4ed4-b546-677da4753dc2.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](90b35e73-ba2f-4025-a442-a8503ec060a3.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](96c94e2b-5d91-47e8-8dcf-1dbd46d4594d.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](9b0fa042-668f-409b-a006-93cf8f285827.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](9b409afc-4757-4698-80c4-5977f8fab7a3.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](a21f366a-313c-4a72-aebf-e8ff14523a3c.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](b645a052-002d-4ef7-91a4-7b23afe585e3.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](b8c8ab9a-f21b-4f4c-8a5d-12e4f98263c2.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](c0a310d5-a38b-4fe9-9a21-d52c40ce9245.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](c1f90282-c6b9-42a8-bc10-715b0f21e075.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](c35c272c-cc64-4834-bb01-bcaa93ca7214.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](c529d382-b34d-425e-8921-e26ab801db4e.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](c70998a8-128d-450d-b654-9179d3de936c.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](c7930558-c128-4e26-9cf1-6ffb096223f2.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](cae83010-d323-4306-8a35-3488fac8c83b.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](cbf40e58-6aba-4817-accc-9a52b2a6deb3.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](cd84ed25-a86e-4435-9dd0-40914554797b.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](cdaa6678-98e6-4d23-b861-54bcc09c0c3d.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](d11c6483-7662-4bc9-a8ee-351304f6ce8c.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](d53d6ae5-0b69-4258-8710-bc01bb9e1838.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](d696c492-0a82-4fa0-b27f-4a48fbe3793b.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](da0613cd-d880-4afe-a873-a9f55738961e.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](dbc40709-37ab-48e0-a876-96d15f6ed57a.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](dc5b8dcf-8745-4c16-a846-55b5d57129b0.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](de045f4d-4373-4144-8655-c643efc260df.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](df70a20c-bf81-423a-bc20-25649c2aad75.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](e3a03da5-02d6-43b9-af7c-a4f4888d588a.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](eb3ce60e-7a9c-4118-a36b-0107e2f5861d.md) · *ft*
 - [Lockheed seeks European production for cheaper Patriot missile](f567af77-801a-48b2-ba59-cf033f599701.md) · *ft*
+- [Bad cabinet appointments will steal Andy Burnham’s precious hours](dadcd609-1f27-405b-a7b6-348456abbcab.md) · *martin-wolf*
 - [How the UK can be cleverer about stamp duty](f1b94dc3-112a-424d-93ea-569f4869c259.md) · *lex*
+- [Indian police battle ‘Cockroach’ protesters with batons and tear gas](7b19969f-3c3c-4e45-9eb4-aac02519ad46.md) · *ft*
 - [And the FTAV charts quiz winner is . . . .](e8d257d6-0706-41c2-90b2-1aef80b9743d.md) · *alphaville*
 - [EU fines AliExpress €550mn for failing to prevent sale of illegal goods](13c385e7-600f-471a-858e-6f1970802a10.md) · *technology*
 - [The World Cup half-time show — a Fifa fever dream that united the world in bafflement](18389d8a-340d-432d-9e5f-1fe7f5c54e56.md) · *ft*
+- [The Federal Reserve’s independence is still under threat, warns Rebecca Slaughter](1197682a-c72d-4ae2-a8f2-f0fd3f867439.md) · *ft*
 - [Trump is slipping into an Iran quagmire](59f83b04-3c5a-41f3-b0b6-9238dd4186b8.md) · *ft*
 - [Anduril launches helicopter strike drone](cc727d6a-7f82-4359-a27f-f54c3bee8039.md) · *technology*
 - [Donald Trump orders the ceremonial changing of the tariff guard](cf5268f5-6329-4570-bad0-8e697899997b.md) · *ft*
+- [Ariadne auf Naxos at Glyndebourne delivers full-throated, impassioned singing — opera review](f314282c-8961-4ed0-ab66-97f6c8fa1294.md) · *ft*
 - [The ‘decayed’ impact of Trump’s Truth Social bombs](7e8f44cb-946f-448d-96d5-4b7d6e193403.md) · *alphaville*
+- [Chess: Five favourite opening traps](ecee142f-5aab-4616-83b4-e35a29e48aab.md) · *ft*
+- [Zelenskyy’s crisis deepens as ex-defence minister rejects offer to return](51dad580-487a-43d4-8427-cdd764cbe8f5.md) · *ft*
 - [How I got into Berghain, Berlin’s notoriously selective club](c31a7fec-d757-481a-a6d8-3d414803db4b.md) · *ft*
 - [Yemen’s Houthi rebels threaten blockade against Saudi Arabia](97389cc7-7c83-496e-a2d2-72a1eb574281.md) · *ft*
 - [UK businesses are not deepening their use of AI, suggests ONS data](1ab00e18-995a-4cda-b76b-00ba6c043863.md) · *technology*
 - [Why Mullin is struggling to keep ICE out of the headlines](c45ba698-6b6a-4880-8b36-d81fa61c3cee.md) · *ft*
 - [First night of the BBC Proms review — Yunchan Lim’s virtuosity crowns a solid start to the season](1fd857fd-7607-4bec-8629-ca92344ede32.md) · *ft*
+- [The Middle East needs its own Helsinki Act](348530f8-994f-49ce-ae77-3e5d520c7794.md) · *ft*
 - [US petrol prices climb back above $4 as Iran war intensifies](522fc69e-77df-40fd-8ab4-6726b866d289.md) · *markets*
 - [Don’t blame colonialism for Africa’s trade woes](5ae43650-a99e-4175-a1e6-e0d63f3027d3.md) · *ft*
+- [Labour has handed Burnham a blank cheque](c28acecc-7fa1-44ce-b343-c282cb23fe47.md) · *ft*
+- [Ebola death toll rises to 930, as outbreak spreads at record pace](f2125fe6-0d51-47f2-b4b3-def15179da1e.md) · *ft*
 - [US probes insurers owned by billionaire Mark Walter over asset disclosures](5e79b5d1-6b2a-4d9d-8b46-6980e861856d.md) · *markets*
+- [Andy Burnham becomes UK prime minister promising ‘unity and positivity’](ffbf8a50-e497-4ab6-a2d3-d94277f4a087.md) · *ft*
 - [Gilts under pressure as investors brace for higher spending under new PM](b7cc3ea9-c89c-4f94-8ce0-3786034a6ddc.md) · *markets*
+- [Donald Trump to meet Lebanon’s president as US pushes ahead with peace deal](13092f23-4b2f-4e62-8aa9-76ab465a667c.md) · *ft*
 - [US judge pauses Paramount’s $110bn Warner Bros acquisition](ce24c3cb-4643-43f1-8cfd-688056a434ec.md) · *markets*
+- [Burnham surprises Labour MPs by choosing Healey as new chancellor](740f0449-f367-46e0-92a6-43251f56f974.md) · *ft*
 - [Andy Burnham’s tenure begins with troubling signals](948861e2-3064-47b7-848b-0bdd633a6c00.md) · *ft-view*
 - [Big Tech’s AI backstops risk ignominy](e9563a0f-0a93-4a38-87e1-32b7898522d8.md) · *lex*
 - [Who is in Andy Burnham’s new cabinet?](05b20ea3-425b-49da-886e-fd0ac9270fe7.md) · *ft*
+- [Man charged with Ann Widdecombe murder](9f36df1b-cc5b-4391-ae91-562cf85a58a3.md) · *ft*
 - [US to hit Canada with 50% tariffs on wide range of goods](0b507e93-877f-4cf7-904b-639eb390c4bf.md) · *ft*
+- [FirstFT: Trump prepares to meet Lebanon’s leader](7875b77a-fede-4472-93d2-a5f2c3f630eb.md) · *ft*
+- [Six things we learnt from Andy Burnham’s choices for his top team](5874d7d9-7684-4732-b415-dae96c0ad73e.md) · *ft*
 - [FT Crossword: Number 18,431](1498d8f5-6aee-41b1-a0c6-cdcdbaf18dd2.md) · *ft*
 - [London Stock Exchange plans to launch round-the-clock trading next year](11a512f3-22b8-407f-b913-7ebea1c90d03.md) · *markets*
 - [JPMorgan boss Jamie Dimon warns of ‘consequences’ if Andy Burnham taxes banks](b41aea5a-e374-49ef-9d74-938916de7dec.md) · *ft*

@@ -1,11 +1,12 @@
 # 2026-05-12
 
-127 articles · [May 2026](../README.md)
+147 articles · [May 2026](../README.md)
 
 - [Correction: proceeds from IPO](8501d56e-4166-41a3-bff9-04b6998bea97.md) · *ft*
 - [Letter: The unhappy historical parallels of UK pension law](f40982fc-2048-4e26-a2d9-a22757b259a3.md) · *ft*
 - [Letter: Simple pleasures of reading in the bath](05acfcd3-1a42-413d-ad27-f6b1e5e97cf1.md) · *ft*
 - [Letter: Australia’s masticating marsupials and the SFO](e622a887-919b-4890-877f-a7d230266a00.md) · *ft*
+- [Letter: Musk vs Altman — beyond the billionaire feud](cf4c499a-6767-467d-b9c4-65d455eb3044.md) · *ft*
 - [Foreign investors’ exit from India at record high](b64c331b-76f3-4326-807c-3513e6d862b6.md) · *ft*
 - [India’s workers quit city life over impact of Iran war on gas prices](06830b71-0142-4da0-adb6-454be8b7fa7c.md) · *markets*
 - [Will investors embrace China’s humanoid robot champion?](721e3bed-285b-46d4-8151-8cf28cb5ef50.md) · *technology*
@@ -17,6 +18,7 @@
 - [The ranking: Africa’s Fastest-Growing Companies 2026](d2ac4808-202a-43fc-b0ad-3cea25176e62.md) · *ft*
 - [The boss of Italy’s defence champion fell foul of politics — and the army](84d40adf-17ac-42d0-bf6e-2ed56f11c892.md) · *technology*
 - [How war hit the Gulf dealmaking machine](405dc8b8-6f34-412e-8603-f1bca854d239.md) · *ft*
+- [The world’s best hotel breakfasts](adb6ffc8-d8b8-4a9e-b9c4-ffebb8c3ec41.md) · *ft*
 - [Siri Hustvedt: ‘Grief doesn’t stay the same, even though it doesn’t go away’](b289dda3-f25e-4a11-b9c1-54faa9cd0a63.md) · *ft*
 - [Copenhagen’s coolest breakfast? A cheese roll](a125b679-7821-4c30-8681-4b16b59eb2ae.md) · *ft*
 - [A man’s guide to summer casual for the office](6c53d400-241e-4d16-af36-bf6f992bb7b2.md) · *ft*
@@ -24,12 +26,15 @@
 - [Why DS Smith’s global cardboard box merger fell apart](52e11a5d-4989-4180-ae16-f4578d1d9d17.md) · *ft*
 - [HSBC convenes meeting of UK banks over climate risk](1719802c-4d7e-41d8-8d9a-64e9dcbacdc8.md) · *markets*
 - [We are living in the age of asymmetry](5fefc72b-aded-46d6-b509-1904204ca8b0.md) · *ft*
+- [Vocal Break — the power of the female voice, from Rosetta Tharpe to Cyndi Lauper to Billie Eilish](32552e0d-7fe1-4623-b72b-37efbcbf53e7.md) · *ft*
 - [Five London areas together paid more inheritance tax than Scotland and Wales](3bfe4a3e-08ce-4b89-aaff-00ee6a2220d9.md) · *ft*
 - [Hedge funds bet on biofuels to profit from Iran oil price shock](d6a00598-3c42-4d0d-ae6a-82ea8f086f0c.md) · *markets*
 - [The military company running a ‘parallel state’ in Cuba](9f9c1336-b524-494a-ac00-862ec50b89f1.md) · *ft*
 - [Oil majors return to Alaska as US state becomes ‘world’s hottest play’](269cf8eb-d303-4656-b1a1-fc276db55a3f.md) · *markets*
 - [France presses EU to crack down on platforms like Shein and Temu](b1fdbad1-2793-4975-a10b-74bb928d3b13.md) · *ft*
 - [The UK strategy for the City needs more ambition as market share slips](2933fa44-685e-4474-82ee-f08c1c851058.md) · *markets*
+- [Germany’s far-right AfD sees surge in support after it criticises Donald Trump’s Iran war](de3adb63-a00c-4255-a0d1-28c72f3cfc88.md) · *ft*
+- [Wrestling With Trump review — is the president’s political strategy based on WWE?](7d829f99-14ab-456b-82dd-10127061fe74.md) · *ft*
 - [US communications regulator targets Chinese tech for security risks](48f0cc68-dfae-48d7-8950-c8c72c2ebe93.md) · *technology*
 - [Why personalised pricing could be a good deal for shoppers](d1d80e80-08ed-43c1-86e9-4ca04f0edb3f.md) · *lex*
 - [The Gulf’s dealmaking machine sputters](038658d3-d97f-40fc-b1aa-39e2fc89fc87.md) · *markets*
@@ -49,10 +54,13 @@
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](1f40c294-02c0-4cbd-9452-e016a49a1793.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](22dcb2a5-79a6-4eaf-882c-54788286cebe.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](23c72d70-8b2b-45d9-aafc-dab3d743fa91.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](2492f23f-bc70-4395-8f89-af20fcb0c9eb.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](2f6e9d8f-a4ad-4887-9536-4cb803987ed9.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](37231588-b75b-4e2a-bd35-1967a1dd6d8f.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](47511323-8a5c-40c2-bebb-d92690085856.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](48c83d6a-b813-4e47-b626-db384b29bbff.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](49dd73e4-9c63-4394-981e-55783279589e.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](5a992513-ed6d-4f61-bcd2-a39b386e0a25.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](5fee722d-d6d1-47d5-9676-49f603f6e190.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](64206627-acd1-46c1-bc9b-b788ee3e5cdc.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](67f7cc8b-dbc3-4186-a97b-603a69619091.md) · *ft*
@@ -62,13 +70,16 @@
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](89b2b169-65df-4fa0-b9e4-36a323b36234.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](8e941f9f-cddd-4867-b07a-29b585617df5.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](9400dc0d-fd5f-48dc-b232-d048dcf25521.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](95fa97d0-a114-4973-9aa7-729a4edda283.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](9930aa64-38fa-4e97-87cf-e10842623f95.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](9d1dcf6e-6890-4b34-b70c-387abaf0eaf7.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](aee3e68a-3a47-4207-89a4-86f4d6d0c6cf.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](af05a2f9-eaa0-40f4-8be8-b7c9c6725e9c.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](af87141b-d853-4451-9139-e74c3a4361ba.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](b050a083-7496-43b9-ad28-6ed6ff804df7.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](b5e4ba22-cbdd-41b6-9d3a-f7bedcd0ee8a.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](c0384dbe-b901-45e1-87f0-8e2681ff7507.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](c2455a7b-8cb5-42f9-9515-6ae664341e26.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](c2afdb50-4125-413e-b7d1-c1a33fb42df1.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](c6fd3d7b-c879-45e3-a276-8cbe76eaaa50.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](caa24dd1-15aa-4c73-acd1-ea7354d54870.md) · *ft*
@@ -76,6 +87,7 @@
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](da24ee50-121e-4f30-83b3-5df76b19550a.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](e6b4a56b-48b7-4657-aea5-5027bc804dbb.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](e7bcf007-d11d-4429-bc89-eae1b74394f3.md) · *ft*
+- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](ee9cf887-30ef-435e-9a2a-552abe176262.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](f6e85dc2-f280-4e99-8335-4d9ad9dee619.md) · *ft*
 - [UAE gas plant hit by Iranian attacks will not be fully repaired until 2027](ca7434f9-28f0-4a36-a8c1-1bd2c46c8154.md) · *markets*
 - [Japanese snack maker goes black and white on Iran war supply crunch](3b40f017-16c7-4540-874a-58227071f636.md) · *markets*
@@ -85,6 +97,7 @@
 - [Keir Starmer’s leadership enters final fractious phase](c7401569-e6eb-4d7f-a4f8-9f1895b885c6.md) · *ft*
 - [Canary Wharf returns to profit as office values recover](dcdb8a02-4729-452f-aa6d-a3d9389cee41.md) · *ft*
 - [Keir Starmer’s premiership in charts](5b8ebf4c-a953-4c1c-b766-08152e655833.md) · *ft*
+- [EU to stockpile key drugs to avoid repeat of pandemic-era panic buying](7c07683d-6b41-4213-859e-6e1d8e96ff32.md) · *ft*
 - [Labour’s turmoil is now uncontrollable](5018d3d4-5f0e-4533-95f8-b7f59cf70c94.md) · *ft*
 - [Bank of Japan minutes suggest next move to come in June](5082dacf-3965-40d4-a200-41d15626040e.md) · *ft*
 - [Chipmaker Cerebras joins OpenAI’s inner circle — for a price](3f77f8ad-16b8-4f97-ae55-0bd2e31122fa.md) · *lex*
@@ -93,15 +106,19 @@
 - [What’s the secret to a perfect schnitzel?](fe2785ce-1bc0-4c47-a699-8fa3bab0a1c1.md) · *ft*
 - [Ebay rejects $56bn GameStop bid as ‘neither credible nor attractive’](554f76a6-218d-4f88-bcad-9c52623ef533.md) · *technology*
 - [Pimco vs Apollo: public aggro over private prices](0ddb7022-ddf2-40bc-8fd3-9a9f11010202.md) · *alphaville*
+- [Israel to push for death penalty for perpetrators of October 7 attacks](b9fe5609-b197-4522-a00c-39a448d9dcb8.md) · *ft*
+- [Alive With Ghosts review — Chris Potter’s thrilling new album inspired by abolitionist John Brown](7f91c307-edd8-4d7b-9d3c-42a1fbe55f29.md) · *ft*
 - [Where do garden designers buy their plants?](ac6cb6b6-92ac-46e8-b7a1-1ea958727678.md) · *ft*
 - [Can Europe ‘seize the opportunity’ in nuclear fusion?](2b1b041f-644f-437c-a770-e29026d039db.md) · *ft*
 - [Why Americans dread AI](637f5664-44eb-4527-8369-9eec320cfdf0.md) · *technology*
 - [Don’t mess with central bank independence](46d8fac2-a90d-45d8-9a64-bc2483cf5963.md) · *ft*
 - [Delivery Hero chief to step down amid activist pressure](7353c6f8-3569-40b2-9cc5-020a06b92788.md) · *technology*
 - [EU countries spend barely half of €577bn Covid stimulus](349290c3-5ee9-4130-81f5-3b60d8b2ba6e.md) · *ft*
+- [US inflation jumps to 3.8% as Donald Trump’s Iran war sends petrol prices soaring](ce609605-8f82-42d7-8364-5ca5fbfb02cb.md) · *ft*
 - [Panasonic battery business boosted by expected EV gains for Tesla](1dcc4707-732a-4d3e-9dfb-cedfd4b38081.md) · *technology*
 - [‘How long can the gilt market act as the UK’s political police?’](1c5dcde8-3e0b-4eec-8aec-86b7ebdb15e8.md) · *alphaville*
 - [How the Supreme Court undermined one of Trump’s superpowers](eebddda1-1e0e-4058-95c4-dac834ae43a4.md) · *ft*
+- [Russia cuts growth forecast as Putin’s war economy runs out of momentum](30d82390-b30f-41c7-a3dc-f4768126d99e.md) · *ft*
 - [Higher US CPI inflation adds pressure on Fed](a7ea72f6-efc9-428c-a893-2cca8358b709.md) · *ft*
 - [Hayek family defeats activist investor’s latest push to join Swatch board](339cbb3a-8bc8-4ab1-9b26-2e24875ab83e.md) · *ft*
 - [Ukraine nears deal with Pentagon to test drones in US](461ec432-e647-405f-a027-6dbf4ca4fa3b.md) · *technology*
@@ -111,12 +128,15 @@
 - [Hunger & Thirst — Claire Fuller goes darker](7f641fa7-ae9f-4576-b7bb-6e214ddfaa57.md) · *ft*
 - [Bridge: Should you ever leave your opponents to play quietly in a part-score?](59d82177-0fd7-4b54-bc83-0329c093e012.md) · *ft*
 - [CME plans to launch futures market for AI computing power](3e6b81e3-954d-4ac1-936b-00ea865bc98d.md) · *markets*
+- [Allianz argues lawsuit against Palestine activists is ‘appropriate’](330458b3-1de1-4066-9905-6fdc9bba58a6.md) · *ft*
 - [Donald Trump postpones beef tariff cuts over fears of hitting US cattle farmers](a2ccb28b-8f85-4d09-a241-2076ca8cd789.md) · *markets*
 - [Group linked to Trump sons asks US for extra $400mn for tungsten mine](80b47fe6-f752-4f5e-9507-fe0d14934e72.md) · *markets*
 - [How architecture can save lives](201f77ec-53af-4af8-ab46-8a4fecbc70af.md) · *ft*
+- [A short history of Labour Party coups](842e3fab-6e63-4284-9abc-9190240fab87.md) · *ft*
 - [The Iran war dilemma for central bankers](71a233c3-cfea-41e8-860e-69df8de96c1f.md) · *ft-view*
 - [Blue Owl retail fundraising evaporates amid private credit concerns](d04547c7-6315-4998-928d-2708670f4e01.md) · *markets*
 - [A reluctant Intertek risks testing investors’ patience](5fb83d49-c051-46f1-bb76-6431a9ff51fb.md) · *lex*
+- [Stellantis and Ford turn to partnerships to tackle Europe woes](585e96cc-3ac5-4132-a112-3da75bdb984f.md) · *ft*
 - [Elon Musk made ‘hair-raising’ demands for control of OpenAI, Sam Altman testifies](e3341337-a598-49f3-9593-f2f326e048ae.md) · *technology*
 - [Starmer survives perilous day in Number 10 as rivals hold back for now](771723fe-cb96-4ab8-a216-3e57f2590b41.md) · *ft*
 - [Can GameStop buy eBay?](050e68b0-cca3-4d07-9c66-fedd22fd4cdd.md) · *markets*

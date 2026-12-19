@@ -1,12 +1,14 @@
 # 2026-11-06
 
-39 articles · [November 2026](../README.md)
+42 articles · [November 2026](../README.md)
 
 - [China’s block on SoftBank deal fires the starting gun on the robot wars](77b31f52-0485-414b-be6a-198d71fabc1a.md) · *lex*
 - [Blackstone doubles lock-up periods for some Asian investors](97215edc-736f-45f3-84ee-c1ae0c89493a.md) · *markets*
 - [US lawmakers summon Jensen Huang over Chinese spying concerns](20119746-a285-482e-a0ae-336ce13b26bc.md) · *technology*
+- [Letter: An issue Democrats in the new Congress can’t duck](4fee0dcf-a5b9-4e4f-9c33-eb784a658397.md) · *ft*
 - [Japanese stocks post biggest one-day fall since ‘liberation day’ chaos](b77ebe43-a017-4e63-af84-5bdec8f47648.md) · *markets*
 - [Why investors soured on the Democrats](f49c25d4-d77c-415d-b25b-5aaf7aaaac4a.md) · *equities*
+- [Skepta’s The Fork and Knife confirms him as the elder statesman of grime — review](56ecb651-b932-4741-a565-a407538e9ce4.md) · *ft*
 - [Iran-linked ships hover over subsea cables after threats](492b2c62-8e15-47b3-bf24-842ae62e7217.md) · *technology*
 - [The AI gamble strains for more cash](4e0dbca4-5917-483f-b524-8b8a2b4c54b2.md) · *markets*
 - [Britain’s gas use set to surge due to data centres](eb1621c8-e50d-4974-b1e4-d175813ee8a7.md) · *technology*
@@ -16,6 +18,7 @@
 - [FTAV’s further reading](95763dcc-eb50-4adc-b973-fd0ab789b796.md) · *alphaville*
 - [The sell-off gets deep](4ea585dd-6532-4839-a042-c9d1ad2e23f7.md) · *unhedged*
 - [Is the AI stock bubble finally bursting?](e185d576-c4a6-4fb0-aa03-deda69c900c8.md) · *markets*
+- [Markets moves as they happened: US stocks recover after tech rout](436375b0-f7e2-4878-a2ca-0f0a6377ab14.md) · *ft*
 - [Markets moves as they happened: US stocks recover after tech rout](642b32dc-e3a1-4df8-ae91-5c84bdeb89e0.md) · *markets*
 - [FTAV’s Friday charts quiz](eab3c04c-421a-42fe-af5e-b3a9d5530da6.md) · *alphaville*
 - [Tesla to axe Cybertruck as Musk shifts focus to robotics and AI](8ec923a8-a581-4995-a92c-c08e16bf2e98.md) · *technology*

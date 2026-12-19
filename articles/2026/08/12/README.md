@@ -1,38 +1,81 @@
 # 2026-08-12
 
-34 articles · [August 2026](../README.md)
+77 articles · [August 2026](../README.md)
 
 - [Letter: Unfair to expect families to solve the care conundrum](9b381aa1-6cfb-4d8d-a6d9-2b7bcfd0f2a1.md) · *ft*
+- [Letter: US-UAE ties rest on more than the lobbyist’s dollar](20d4b85a-fe54-485f-9d6d-fe6cbe8d0c68.md) · *ft*
+- [Letter: Britain and Ukraine can make Europe a force again](fd5425f7-ff15-4237-806c-46e466216a80.md) · *ft*
+- [Letter: Hong Kong clubland antics](7666b8f3-9c02-43c4-8a04-ea6131f3cc86.md) · *ft*
+- [Letter: Shorts and matching stockings were de rigueur](36ebf99e-2b84-4c73-a534-b350e2750e4e.md) · *ft*
+- [Letter: Paying herders to graze sheep is cheaper way to fight wildfires](cbb3816f-1266-4cd2-95a4-e630fbbc7474.md) · *ft*
+- [India plans to tighten rules on foreign-funded NGOs](c7ac41f1-d755-4024-9101-e206dfbcddd7.md) · *ft*
+- [Partial eclipse to be seen in UK](9079735b-560a-42ef-9a1b-d3de2057da78.md) · *ft*
+- [Top US Democrat demands briefing on secret mission to extract Donald Trump from Turkey](2af69d91-5fef-4e6e-b2f5-3297aeb65e5b.md) · *ft*
+- [Singapore Airlines loses almost $800mn on Air India bet — with more pain forecast](5ed01c06-573f-4864-bc11-6cea70593197.md) · *ft*
 - [US asks Ukraine to stop strikes on tankers using Russian port](7eaba120-111a-4beb-b3fa-e367199c9891.md) · *markets*
 - [How a stock market crash gave birth to modern antisemitism](8ca6984c-b55e-4acd-9a40-98074d6e7ecb.md) · *gillian-tett*
+- [Chinese students in the UK pressured by criminal gangs, expert says](3d165c6a-9822-4dfd-93ea-2eb9bcd12c5c.md) · *ft*
 - [Farmers move to night shift to beat the heat](618a3ed2-caab-4c58-9685-39cbba874e3b.md) · *markets*
 - [Europe’s carbon mechanism is a tariff by another name](99bbb4e9-32de-40cb-aa15-537937d70889.md) · *markets*
 - [Why gamers can’t get enough of ‘friendslop’](5224b14f-465c-43a9-8f95-1ec9bb559264.md) · *technology*
+- [The mother of all professional wardrobes](7bbfc48c-74fd-48e4-bdad-d6b1c9cf0914.md) · *ft*
+- [How a bad trade pushed a US mortgage giant into a $2bn lifeline](20f44f32-6566-4373-b6d8-9551be58d762.md) · *ft*
+- [What to plant to light up summer evenings](d36e4a0a-88b2-4707-b447-5eb7e0d5da8f.md) · *ft*
 - [South Africa’s Eskom targets data centre ‘gold rush’ for its power surplus](107b354b-ba03-44f2-9939-517cbcc11cd0.md) · *technology*
+- [Is my architect liable for extra costs?](2f9ffe4c-b307-4f32-a8f8-c1c8759bbf5b.md) · *ft*
+- [Israel’s campaign to make southern Lebanon ‘unliveable’](25bc2df2-7ab8-4b1a-a30f-2fe4d47806ce.md) · *ft*
+- [China’s great jobs squeeze](a3803e70-cb4d-444f-a31e-05be2f2c44f6.md) · *ft*
 - [Is it too late to save liberal democracy?](ff77bb63-b1a3-4c9f-81ba-09eced8700e3.md) · *martin-wolf*
 - [‘Time billionaires’ are hungry for risk — will it be their undoing?](81275343-db07-430d-9cc3-26fdee31f150.md) · *ft*
 - [Private equity can score top marks with education deals](add47783-31f8-486f-b073-d547aafe6de0.md) · *markets*
 - [JD Vance asked Ukraine to halt strikes on tankers using Russian port](725b4d15-bd8d-4083-a04e-db016338af2e.md) · *markets*
 - [Revolut cuts back WeWork access for premium customers after price rises](13ca1246-faa7-4a0e-8117-439aee14d3d7.md) · *technology*
+- [What top chefs eat to stay cool — a recipe special](cccb9004-b89e-4469-974d-7b56ac9861ea.md) · *ft*
+- [Britain needs more investors, not higher taxes on investment](14b245d4-281a-4a9f-b1a8-a2cb252f4335.md) · *ft*
+- [Poorer Americans are struggling to make ‘ends meet’, top Fed official says](56c300d3-3632-476e-96d6-da84d4558bda.md) · *ft*
+- [Transcript: US asks Ukraine to stop strikes on tankers using Russian port](4b54db5c-c97f-477c-afec-b624c1b10fa5.md) · *ft*
+- [How AstraZeneca’s $400bn deal unravelled](a96c07f8-0b61-4322-b5ef-1ae5b445706f.md) · *ft*
 - [China-linked hackers hit Taiwan in unprecedented ‘autonomous’ AI cyber attack](7d2ab3e0-9085-48f6-b38a-d90260d58795.md) · *technology*
 - [Business development companies are paying more to borrow. But why?](acd38b11-0cd7-40c2-a779-e26c95b59048.md) · *alphaville*
+- [Taiwan hits out at China over naval drill with Indonesia](e0ca4cab-c8ba-47d6-9465-13e2d73285fc.md) · *ft*
 - [FTAV’s further reading](08ef25cc-c51d-457f-84c5-33303c6ed118.md) · *alphaville*
 - [Kevin Warsh’s monetary hall of mirrors](d3c55471-0e3d-4798-8355-2b661880d8b9.md) · *unhedged*
+- [Tata chair to step down as succession row escalates](89c3c50c-1fc5-4673-b67d-ddc0b824c6c5.md) · *ft*
+- [HSBC’s global insurance head steps down](57e3a478-f9d5-444f-91ae-12838b1f1929.md) · *ft*
+- [World witnesses one of nature’s greatest spectacles: a total solar eclipse](007b5ff6-e8fe-47f6-ba34-40cd6520e9fd.md) · *ft*
+- [Burnham urges retailers to stop selling disposable barbecues amid wildfires](c9d5c256-0e93-4978-b312-354cb7bd7487.md) · *ft*
+- [Bridge: In this variation of a standard play, timing is indeed everything](50554fa9-31a0-417b-90bd-67ed6dd5a6e2.md) · *ft*
+- [Why Andy Burnham could be tempted by an early election gamble](c4c5cbb1-4b7c-4d29-b382-b38c494dcecc.md) · *ft*
+- [Bank of America commits $250bn to US projects in boost to ‘America First’ agenda](99c86e8e-02d5-4c7c-9eef-27ad9bb5b7c6.md) · *ft*
 - [Vestas shares soar as wind turbine orders bounce back](17de7308-9e97-405a-ab5e-9b0dddab36b4.md) · *equities*
+- [Cambridge says it will carry out independent probe into Arday appointment](14430047-c8b9-4e7b-89db-aed36244ad71.md) · *ft*
 - [Colombian earthquake disrupts vital coffee export route](dfa69996-4427-4eef-8c60-a97a562debf5.md) · *markets*
+- [Zhu Rongji, reforming Chinese premier, 1928-2026](62198cc0-044a-42a0-91c5-3e5159f29465.md) · *ft*
+- [British skies are growing too hot for swifts](f0bce55a-ede1-418c-af5e-ffa6cfaac2ca.md) · *ft*
 - [Who is Anthropic’s auditor — and why should we care?](b93d8030-203b-4445-b4a7-49e52d9b17a5.md) · *alphaville*
 - [How will El Niño hit the world economy?](4469e5f8-1839-45a5-9e1d-b63ea58b8763.md) · *markets*
+- [Why must a socialist also be woke?](1b0a8ed9-d55a-49ea-971e-39e01e588632.md) · *ft*
+- [Claudia Rankine’s Triage explores a harder America under Trump 2.0](f5664076-5b54-4551-b8da-247149d5e61d.md) · *ft*
 - [Switzerland pushes ahead with post-Credit Suisse crackdown](de0e971c-0223-4d52-9f52-b703ef5ac467.md) · *markets*
 - [Scotland’s North Sea oil revenues drop by 12%](dc0d5a3f-8bcc-483e-8787-18fd27ddab3f.md) · *markets*
+- [US inflation falls to 3.4% in July](52727749-4360-4463-8822-dc3bfd8ef279.md) · *ft*
 - [Goldman Sachs to acquire ETF provider Neos for up to $2.3bn](ca40af31-2446-45e7-8e6a-7554d759a6ca.md) · *markets*
+- [The west has given China the keys to the medicine cabinet](5924d083-b5a4-4f95-8c2d-400f2b914159.md) · *ft*
+- [How the Other Half Loves theatre review — Alan Ayckbourn’s marriage farce is toe-curlingly enjoyable](9499af52-0ac6-4b86-893f-c937b55b01fa.md) · *ft*
 - [America’s largest home lender falls out of the hamster wheel](0a4794fa-7112-436f-a311-9077fcba14b8.md) · *alphaville*
+- [July inflation decline does not mean Fed’s September rise is off the table](d76aabd7-55a1-43d8-b87a-0f812815a28a.md) · *ft*
 - [Smile, you’re on camera: when the boss wants to read your mood](a44e8854-3f42-46bb-81e3-613dea89b802.md) · *technology*
 - [Greenland oil wildcatters delay controversial drilling plan](c14d737a-a148-49da-8cb5-ba223c8a9fc5.md) · *markets*
+- [Investor Nelson Peltz prepares bid for US burger chain Wendy’s](422010c3-ac6e-427f-88cf-e6c878b96637.md) · *ft*
 - [Poor numeracy is a blind spot in the age of AI](813b7646-3d3d-4f38-9b02-3c1fc564dc30.md) · *technology*
+- [‘Glorious 12th’ kicks off UK shooting season as debate rages about its future](c25a1ce8-7fed-48ce-8dc5-9853d33d0f87.md) · *ft*
 - [US press groups sue Donald Trump over fast access to Truth Social posts](3309f3ea-c633-4727-887b-540a929d63e7.md) · *technology*
 - [China is winning the race for the Ice Silk Road](c24d71f7-d270-486a-be6f-55b0a97f6850.md) · *markets*
 - [The Amazon of used cars gets a balance sheet tune-up](21c7d2e9-29ff-47f7-ae06-173a1f1d3684.md) · *lex*
+- [Crackdown on zero-hours contracts could cost UK groups up to £3bn per year](699929b6-ce31-4d0b-9828-c0fe96e59d9d.md) · *ft*
 - [Mark Walter’s insurers rush to unwind affiliated investments](ab5f7160-68f5-4396-a5a2-f97f770e8634.md) · *markets*
 - [Karoline Leavitt to step down as White House press secretary](3da49f90-75a1-4a01-bc6e-0716d57c1ddc.md) · *ft*
 - [Wall Street giants bet Nvidia’s AI chips will defy the laws of finance](3b522281-0119-47c9-a95a-f2c8d04e6212.md) · *technology*
+- [FirstFT: Anthropic investors bet on $2tn valuation](ec651ee9-0f3c-411a-9cde-d326acf89cee.md) · *technology*
+- [FT Crossword: Number 18,451](6ec1892d-fc03-4f8d-9798-de2e7b332761.md) · *ft*
 - [North Sea oil producers told to speed up well closures](673027dc-ab4a-49ea-96d4-55e4dde8c0c2.md) · *markets*

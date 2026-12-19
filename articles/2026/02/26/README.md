@@ -1,6 +1,6 @@
 # 2026-02-26
 
-125 articles · [February 2026](../README.md)
+130 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,304](c16fb898-6568-4eb4-be0b-e2e6d62b8688.md) · *ft*
 - [Top European football clubs lost more than €1bn last year](38ea1548-6bbf-4200-b5e3-7e07b55cdd3e.md) · *ft*
@@ -21,6 +21,7 @@
 - [Drone swarms and deal fever: consultants cash in on Europe’s defence pivot](2dedb65f-fecc-4a86-9b38-0cf604b5dbd0.md) · *technology*
 - [AI consultancy start-ups cut ‘red tape’ to speed up tasks](df068853-4bb9-4c5d-8aeb-f3d4b04157d1.md) · *technology*
 - [Consultancies prioritise the human touch](a7efddbd-05b5-4c2a-bd52-083f19fc6dd8.md) · *technology*
+- [Wear in the World: Mar-a-Lago hats are Maga hats for the wealthy in Palm Beach](c396555c-c226-4256-a667-5521e1f40034.md) · *ft*
 - [The battle for the world’s most coveted elements](de4de90d-0a15-471c-a55e-103cac6a3b96.md) · *ft*
 - [Human skills ‘matter even more’ for early consultancy career roles](a7d79ba0-11a2-479c-92ec-c420252ac798.md) · *ft*
 - [Consultancies give police a hand to tackle new forms of crimes](3602d559-1b10-4ae6-8f37-0159d1ddeebb.md) · *technology*
@@ -28,6 +29,7 @@
 - [‘Selling a dream’: the French nuclear start-up that ran aground](a782639d-1ac1-4252-a7ef-e8052925bbce.md) · *ft*
 - [UK universities turn to Duolingo to test foreign students’ English](66a72257-2142-4188-8cb3-725c86b9fd9e.md) · *ft*
 - [The Silicon Valley billionaires spending big to write America’s AI rules](c1823595-d0f6-49a4-8a10-3d91c92da8f6.md) · *technology*
+- [HSBC board earns almost £1mn more despite botched chair search](9c02b970-b704-42bd-abb9-f096bfd7fe96.md) · *ft*
 - [US should not be the default IPO choice](b5f81c59-3c2c-4fff-9e17-4bc4c4e5558f.md) · *markets*
 - [Should I settle my loan charge dispute with HMRC?](8bdb389f-adfd-4582-915d-485bee44a9e4.md) · *ft*
 - [Suzu Hirose, a former child star in Japan, is going global](ae9ef6ca-6677-4509-9f1b-e75a3bd54bcb.md) · *ft*
@@ -112,6 +114,7 @@
 - [Iran and the chimera of capitulation](99a5f753-7c50-4b88-a42a-e438b31ab7fb.md) · *ft*
 - [Victory Capital sparks bidding war with offer for Janus Henderson](1a1f3db4-fb72-426e-8f7f-e41c582bfadf.md) · *ft*
 - [Britain’s great data centre balancing act](05f182a9-7402-4613-9ef3-eea9a5d9f543.md) · *ft-view*
+- [Fall in UK net migration threatens to carve deep hole in public finances](7408ad00-e4eb-41c7-8849-36061bc0eac1.md) · *ft*
 - [US and Iran make ‘progress’ in nuclear talks, mediator says](fb27e869-54de-4dea-8d4a-da6d73a5421b.md) · *ft*
 - [What went wrong at PayPal](fde9504e-39ad-421e-a715-9db34d7e7067.md) · *technology*
 - [Hillary Clinton accuses Republicans of ‘political theatre’ in Epstein probe](15994c57-25fb-4267-865c-e30711a24568.md) · *ft*
@@ -124,6 +127,8 @@
 - [Sales fall short of expectations at online betting group Flutter](7fca5686-882b-4b2a-8915-fdc25fefa115.md) · *technology*
 - [Bayeux Tapestry to be sponsored by Belarus-born hedge fund billionaire](1772ab52-4618-4d6b-a4f6-696d9850e3c4.md) · *ft*
 - [Paramount clinches Warner Bros deal after Netflix walks away](fdb3478b-a124-403e-ab39-0d0b33493294.md) · *markets*
+- [FirstFT: Netflix shares surge after abandoning Warner Bros bid](3f71ba2f-aaf0-455c-8a3d-39813f592c83.md) · *gillian-tett*
 - [US warns it will axe all Anthropic agreements without Pentagon deal](11d27612-d6c5-4cf7-94dd-f65603549b7f.md) · *technology*
 - [Jack Dorsey’s Block to cut workforce by ‘nearly half’ as it leans on AI tools](50b9952e-ec3b-4fae-874f-c5e8424fcb96.md) · *technology*
 - [Private credit fund managed by KKR reports jump in troubled loans](06213ba6-5634-4c1c-b949-07013824c79f.md) · *markets*
+- [UK orders review into Epstein’s use of RAF bases](18ff7b2d-1722-4549-aedf-d7e8ee64228a.md) · *ft*

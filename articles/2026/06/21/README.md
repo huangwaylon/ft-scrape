@@ -1,14 +1,17 @@
 # 2026-06-21
 
-32 articles · [June 2026](../README.md)
+45 articles · [June 2026](../README.md)
 
 - [Puff stuff: Our favourite recipes with flaky pastry](cc28bd35-9b61-438a-b0df-47c062ba7525.md) · *ft*
 - [Cancer drugmaker Revolution Medicines says sale not a priority](3b1e5908-1cf4-4cc8-ade2-f0636a90739c.md) · *ft*
 - [Employers invested in returnships. Now they are ditching them](41683288-424e-452a-a736-65765504b65f.md) · *ft*
 - [Insurers reach for Latin dictionary to rebrand practice that angered Trump](a42a75dc-8bb7-46c2-8231-cb3937d13200.md) · *ft*
+- [‘You’re dead’ — Europe’s SpaceX fights back against Musk prophecy](40f95cf8-3a94-4a57-a02c-f67023b9447f.md) · *ft*
 - [The divisive white candidate for mayor of Africa’s richest city](d3826c3c-9881-4e04-aeca-7c2098c7b101.md) · *ft*
 - [Freedom! ’90 — a plea for artistic independence that became an anthem of reinvention](053e24cf-425e-48e8-a3c3-1bf189474e23.md) · *ft*
 - [Bangladesh ‘doubles down’ on push to claw back missing $230bn](fd96c7fd-e0eb-4cd1-9371-fd6f3f369db5.md) · *ft*
+- [Minnows steal the show at the World Cup](a72c54bf-f67a-4f2e-8b3a-543f00fdc030.md) · *ft*
+- [Finally, a use for corporate bullshit](1795c467-761d-4cfc-8fe9-a6dbb888ba7b.md) · *technology*
 - [Vladimir Putin’s war machine sputters in drone age](b409d72f-ccff-4952-8b71-dfd62d75a1cd.md) · *technology*
 - [Holiday bookings surge in markets hit by Iran crisis](4b389a01-871f-4d6f-85f1-6263a51dd5cb.md) · *ft*
 - [Workers are emerging as the next big AI logjam](8fcd0d88-cee9-43e0-9af8-addd250edd4c.md) · *lex*
@@ -18,19 +21,29 @@
 - [UK telecoms groups introduce ‘kill switch’ to cut phone theft from stores](786de887-a970-4b43-9de1-670c57ab0923.md) · *technology*
 - [US and Iran conduct tense peace talks in Switzerland](c1014643-940c-4874-998a-0a52eb517c49.md) · *ft*
 - [Michael Bloomberg arms green lobby for fight against oil interests](5d02676c-60cb-4d11-b719-9ece20d11849.md) · *ft*
+- [Keir Starmer on brink of quitting as UK prime minister](ed96e673-8d46-4dec-aebc-d69863b9e801.md) · *ft*
 - [Rejoining the EU is no panacea](c5db4c04-0db7-4eec-a671-c022ad4b5025.md) · *ft*
 - [Will Andy Burnham’s by-election win put pressure on gilts?](ef90a1d9-605f-4818-bf2c-dfa70bd24860.md) · *markets*
 - [Ukraine warns Belarus of ‘consequences’ over drone equipment](dd2868ef-b9a2-4b6e-ab52-e4d87a9a75d2.md) · *ft*
+- [Reform UK has a new set of problems](1cf6beda-6e00-46a5-941d-8bb9ebf0cb34.md) · *ft*
 - [King Charles to be first monarch to disclose personal tax bill](af9dd4a4-f9f1-43f6-bfb3-9782c96fa17f.md) · *ft*
 - [Electricity ‘reselling’ adds £99mn to consumer bills](353ffd92-aa07-42f8-9382-5ce243c2c68c.md) · *ft*
 - [Why Giorgia Meloni turned on Donald Trump](1adcac1d-d2d3-4a62-855d-7dd56319edbf.md) · *ft*
 - [We need to talk about Brexit](102b1b7b-59dc-4150-8312-af6360e07d47.md) · *ft-view*
 - [Michael O’Leary in line for €150mn payout in latest Ryanair contract](a113ebe0-6133-42ac-9ec7-adc73fd6ef01.md) · *ft*
+- [Ed Miliband would be ‘noose around neck’ of job creation as chancellor, union boss warns](a6f68243-bf9b-4557-b6a7-ef7664aa5cc6.md) · *ft*
 - [Back-stabbing myths are driving the US and Europe further apart](4a9be9b8-4cac-49d5-8e08-cb750007b2db.md) · *ft*
 - [Starmer mulls podium moment after Chequers retreat](7852c1e4-9629-4a67-bf36-7177bc711e34.md) · *ft*
+- [A nation still divided 10 years on from the Brexit vote](0b0092ea-1fcd-4463-9e3b-c3d2a45d349f.md) · *ft*
 - [Wars trigger $12bn venture capital rush into defence tech](cb535f43-d2b7-4d14-82fe-abdd14765dfe.md) · *technology*
 - [Kevin Warsh’s push to axe Fed guidance may lift US borrowing costs, investors warn](6a9330ad-a2db-494b-bf61-7dd417ab9c9a.md) · *markets*
+- [UK statistics agency admits fresh error over key jobs data](137b9379-de54-4411-8729-bc41e000345a.md) · *ft*
+- [Building materials group CRH agrees historic $8.5bn deal for Arcosa](6c95c41b-7bf1-4adf-84e9-08356f8a4981.md) · *ft*
+- [Philippines fears China may move to seize full control of disputed atoll](d5191b00-dccb-465e-8afb-e61cc8260f93.md) · *ft*
 - [India plays ‘whack-a-mole’ with online financial influencers](79ef658b-e5df-48cf-9e0a-f520dfed8836.md) · *markets*
+- [School IB psychology class: Couples navigate their new money dynamics](155a0b11-2e0d-4764-af22-617208b80f0b.md) · *ft*
 - [School IB Geography class. From human urine to worm manure: unusual fertilisers boosted by Gulf conflict](96b2354d-58b1-45d6-a988-0b76abcd2b62.md) · *ft*
 - [FirstFT: Starmer quits as UK prime minister](9f3997f6-11b5-4360-aaed-0622f127a780.md) · *martin-wolf*
+- [School politics class: UK defence ministers resign as row over military spending escalates](ca0fb189-7f5b-46d3-8083-94a640e3c538.md) · *ft*
 - [FT Crossword: Number 18,406](c0883cc3-6e0d-4f77-a647-55b5cde6725e.md) · *ft*
+- [Rightwing populist ‘El Tigre’ wins Colombia election](49294716-56be-40a4-ba31-b4e376ccb47f.md) · *ft*

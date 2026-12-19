@@ -1,6 +1,6 @@
 # 2026-05-04
 
-98 articles · [May 2026](../README.md)
+99 articles · [May 2026](../README.md)
 
 - [Letter: How London galleries were better in the Victorian era](159e18ca-b27c-4f22-9c39-949c8c078008.md) · *ft*
 - [Letter: It’s a ‘moral obligation’ to help younger generation](81074e47-bbab-42a3-8bda-9dcfaff5e4a8.md) · *ft*
@@ -59,6 +59,7 @@
 - [Is the US truly resilient to the energy market strife?](0cd5badd-a870-4c27-abf2-4d2e7bc6ba30.md) · *alphaville*
 - [African economies are more resilient than ever](d84cc813-777b-4729-9784-7c6d2bdb04aa.md) · *ft*
 - [The Last Movement — a beautiful portrait of Mahler, a genius all at sea](c635b379-0751-4edb-b1fa-208cd35e6e66.md) · *ft*
+- [Olga Fröbe-Kapteyn — the artist who built an archive to decode dreams](27f357e2-cc27-4ec8-8c3d-8d9ad1634d10.md) · *ft*
 - [The perilously high stakes for the next UN leader](28a32c50-2ae7-452a-818d-822895b1ce61.md) · *ft-view*
 - [FTAV’s further reading](f3e82875-dd4e-4e7b-85f6-7fb6afcd4309.md) · *alphaville*
 - [Blackstone and Goldman among backers for $1.5bn joint venture with Anthropic](01b31619-66ff-4a9d-8927-533296ae2b51.md) · *markets*

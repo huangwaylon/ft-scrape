@@ -1,7 +1,13 @@
 # 2026-07-03
 
-72 articles · [July 2026](../README.md)
+96 articles · [July 2026](../README.md)
 
+- [July heatwave on its way](5ddc37a4-11b7-43d2-83f9-22435aeee722.md) · *ft*
+- [Letter: The ONS permanent secretary’s right of reply](ac7af825-651d-4007-b98a-4eac3818ad69.md) · *ft*
+- [Letter: With stablecoin, no two issuers pose the same risks](8bcebf3c-08fd-4dc0-9528-9748775118f1.md) · *ft*
+- [Letter: Where’s the UK visa route for start-up entrepreneurs?](f6a6d1cf-5a5f-4aa6-b72a-4fcede052e08.md) · *ft*
+- [Letter: European rearmament and the role of dynastic capital](cf473a3b-643d-4526-8462-ba884e464ffb.md) · *ft*
+- [Letter: Malaise is structural and cross-party, as is the fix](8366a3e5-ea1a-40ea-866a-6faed8331cbc.md) · *ft*
 - [Letter: Britain’s AI sovereignty lies with work frontier labs won’t do](7f92bfb9-8e04-49ba-b2d9-86094f7a5795.md) · *ft*
 - [Canada unveils plans for new oil pipeline to break dependence on US](e5ffb51d-40ee-4274-b6f2-2eb6cd5c4f89.md) · *markets*
 - [‘The brakes failed and they’ve crashed the car’: how the Big Four’s wheels fell off Down Under](f0f852ef-637e-4be7-8eee-e3ad2b767cf4.md) · *ft*
@@ -9,8 +15,10 @@
 - [Why didn’t the Iran war cause a recession? With Tyler Goodspeed](8b8a47e5-3fe7-426e-b744-93acda3db8d0.md) · *markets*
 - [What wealth meant to Americans in 1776](6bc0c5e4-697f-480c-a905-ea399a2d46fb.md) · *markets*
 - [Japan’s fiscal expansion puts the BoJ in a difficult spot](9746292e-7f7c-42af-8d09-64c8bd3fd939.md) · *ft*
+- [Albania’s flamingos meet the Trump family bulldozers](55fe7ae6-c973-4382-a0b5-2cbdbcdc587b.md) · *ft*
 - [When food and fashion collide](63f4048b-1766-4459-9449-ff3d8f0c8b9d.md) · *ft*
 - [’Tis the season to discover the UK’s hidden garden gems](dc3524a0-2311-4ea6-b6d4-96afbcdb5025.md) · *ft*
+- [All hail the King of the North! But which north?](0da0a85f-ff66-41a5-b711-aa429cbaf88a.md) · *ft*
 - [Turning a four-bed into a two-bed? An artist upturns Mumbai style](b4898063-65cb-4208-a5bb-4987de15d18b.md) · *ft*
 - [Would you eat a marmot?](2f6a9eea-9be6-4c2f-885e-ab711a7a4e9a.md) · *ft*
 - [Photographer Nick Knight talks taste](3d23a539-9eee-4173-b5df-f061017e27c2.md) · *ft*
@@ -30,8 +38,10 @@
 - [Anthropic moves to close loopholes that allow Chinese access to Claude](ad033063-60f9-4c0c-8d8a-9193a83e6f60.md) · *technology*
 - [England-Mexico ticket prices soar to $36,000](c40423b9-d469-45e0-bb1f-7a543c74f376.md) · *ft*
 - [Ocado shareholders call for removal of chair Adam Warby](51fdcaf3-0102-4b44-a852-9a10a387681c.md) · *ft*
+- [Burnham’s devolution push to boost Treasury’s northern outpost](7ac4ac60-8fef-45bc-8b07-48b1bbd17801.md) · *ft*
 - [Surging Wall Street profit forecasts fuel fears of ‘earnings bubble’](1d3da122-c043-4e51-bb95-ac68d41ab838.md) · *markets*
 - [Apollo’s grocery aisle mess](c33d07f9-038e-4a65-8a64-788cda170271.md) · *markets*
+- [Transcript: Germany’s twin crises: football and the economy](9d7de2ae-10a9-4a4c-a4e5-de3d305626a7.md) · *ft*
 - [Transcript: Halftime for the markets](17f069e7-c0d3-493d-b640-b35596f2d0a8.md) · *ft*
 - [FTAV’s further reading](ae5e2910-8ace-459c-a696-99d3f7ab35c7.md) · *alphaville*
 - [Why the ‘oil price’ isn’t always the oil price](94f26703-92cb-4720-9746-9db38fdc2ed5.md) · *alphaville*
@@ -39,27 +49,39 @@
 - [The June jobs report was a blip — we hope](9be2c49c-a5fb-483d-99f8-81c8fa1e9753.md) · *unhedged*
 - [Silo’s sleek season three delves into conspiracy and cover-up](a199596f-f7a6-48cb-b934-e5c5766ecb19.md) · *ft*
 - [Brent could fall to $60 a barrel by Christmas, forecasts Citi](30f0195c-6283-4a70-aab0-929b026c9b70.md) · *markets*
+- [China steps up claims over sea east of Taiwan](6ac24ea6-50c2-4e25-92b7-79d52edc0b8b.md) · *ft*
 - [Starling Bank to cut jobs to simplify operations as profits dip](89a83296-66be-43d8-a587-49bd7c1e9e92.md) · *markets*
 - [Why fashion fell for Omer Gilony’s tablescapes](6592ff3e-2bf1-4652-bbc0-f1141432d9b6.md) · *ft*
+- [Geranium – beauty’s favourite ingredient](78b67afc-f122-47dd-a8f9-52170501abda.md) · *ft*
+- [Andy Burnham’s council homes plan poses thorny delivery question](70693727-c30d-446e-a0a0-7675f3dfe8e6.md) · *ft*
+- [David Austin’s empire of rose](2f0a9be3-cbeb-4bbe-b05a-3d61ddf81065.md) · *ft*
+- [How to host the Bruton art set, with Merlin Labron-Johnson](b8c10233-e47e-415d-ab0e-e069f146006a.md) · *ft*
 - [Hamish Powell gives a botanist’s guide to London](36f8faf4-c12a-416f-9764-32601158257f.md) · *ft*
 - [Taking the measure of the UK as a financial service centre](c0563746-2614-4753-af74-efb9ea10d7d8.md) · *alphaville*
 - [Top official recuses herself from NHS Palantir contract decision after business links](9ea6f458-ce0c-458e-8300-201030cf846e.md) · *ft*
+- [German tank supplier buys UK company that helped make Spitfires](2cf5586f-2835-4230-a74e-079f6749889a.md) · *ft*
 - [Iran begins mourning for Ayatollah Ali Khamenei under tight security](a23d758d-3b48-4ea4-a08c-5dba88543d08.md) · *ft*
 - [This is nuts upon nuts. When’s the crash?](8e9337f8-9191-48e9-9289-a8defda89431.md) · *alphaville*
 - [Donald Trump’s $2.2bn windfall invites comparisons with global strongmen](b12df253-c0c8-4956-bfd9-4df88133e620.md) · *ft*
+- [Binary Puzzle Number 116](3256d81e-4fbe-41a1-a3ac-bd8d001d5737.md) · *ft*
 - [La Source Vive — architect Patrick Bouchain’s swansong in Évian](50e59e7c-efb8-4ef6-923d-a6066f79ba7d.md) · *ft*
+- [How to sell your home in a slow market](9b6d385c-5069-4918-88bc-7558be896bda.md) · *ft*
 - [Europe’s dilemma over Chinese car plants](520ec72c-c69e-4648-8b08-8883d57f4867.md) · *ft*
 - [Labour MPs jostling for jobs under Andy Burnham discover fresh passion for devolution](7d89cbb7-87c3-47ea-8e2a-86cf26e67e04.md) · *ft*
 - [Laying off cigarettes boosts Big Tobacco’s financial vitals](a541c1ac-95bd-4f70-a59f-2b6c0977507e.md) · *lex*
+- [Power to the North: Burnham’s big idea](ecc376b0-5436-47a0-b0c0-802c95924285.md) · *ft*
 - [FT Weekend Quiz: Bruce Springsteen, DNA and Al Capone](5ebc2e69-6c41-4cf9-a952-9a6dcbb3abcd.md) · *ft*
 - [FT Weekend Quiz solutions](3c70cc05-7f96-483b-820f-8674f528d061.md) · *ft*
 - [FTAV’s Friday charts quiz](2175bf6f-f060-4d62-814b-e7f33f453e97.md) · *alphaville*
+- [FT Weekend Magazine Crossword Number 800](6f0422d1-8952-42f3-8907-dbac56466a05.md) · *ft*
+- [Monaco bomb suspect is a woman from Ukraine](5fdf37f2-9217-4490-beaa-7e1baab4b94c.md) · *ft*
 - [John Roberts, the US chief justice playing the long game](054c4a16-e7b6-4bed-a0d0-7ee0ae3e1251.md) · *ft*
 - [Brussels rebuffs UK request for ‘decision-shaping’ role in EU](c5b0cc1b-5e6f-429d-a9b2-d1c9d0668683.md) · *ft*
 - [‘It’s whack-a-mole’: how Europe’s smart border melted down](3ed70f64-7443-4241-ac0f-38eabe218913.md) · *ft*
 - [UN warns of impending ‘catastrophe’ as paramilitaries close in on Sudanese city](54f5b6f7-fe00-42c6-b402-9679de916269.md) · *ft*
 - [Trump will oppose heavy US AI regulation, says outgoing tech adviser](5128e476-db8b-48ac-a8fb-0f16d0f5c2ed.md) · *technology*
 - [Wealth managers use ‘deliberate obfuscation’ over fees, industry chief warns](9e5b963c-6a5f-41bb-b6af-6d749f217075.md) · *markets*
+- [Failings on defence leave Britain cruelly exposed](4eed932c-8b79-4ffd-841b-28673d306cfa.md) · *ft*
 - [Forecasting recessions? GLWT](f036ed94-76f3-48e3-9963-82ef7eabe9db.md) · *alphaville*
 - [Donald Trump doubles down on support for Venezuela’s Delcy Rodríguez](25ede586-fee0-415c-b13a-60b0bf4d61a0.md) · *ft*
 - [Artists allege ‘epic betrayal’ by collapsed fund that pooled works](57e4f80b-d6fc-4091-aa67-c49cac4aa5cb.md) · *markets*
@@ -74,3 +96,5 @@
 - [Romanians sentenced in London for Iran-directed attack on journalist](12d30929-9e32-4344-80fd-fc53fc43ff8d.md) · *ft*
 - [Top investors oppose £5.7bn private equity bid for energy group DCC](8e4e34b4-f41d-4e79-9151-7f28bc66650a.md) · *markets*
 - [Conservative Keiko Fujimori wins knife-edge election in Peru](82327fa5-345a-49f9-b760-54a5c0938a14.md) · *ft*
+- [Andy Burnham says he will retain UK’s pension triple lock](09cfd5af-b3d6-4f27-9337-de90b802150e.md) · *ft*
+- [FT Crossword: Polymath number 1,394](3d506e02-7d0b-4778-a184-0656dd29ef75.md) · *ft*

@@ -1,11 +1,17 @@
 # 2026-07-01
 
-65 articles · [July 2026](../README.md)
+88 articles · [July 2026](../README.md)
 
 - [White House lifts ban on Anthropic models](137ddb71-852f-438c-ad76-25e2dc43486b.md) · *technology*
+- [Letter: How Europe leverages its financial power to re-arm](a864fa25-7bd2-43c4-8a4c-94924262fe5a.md) · *ft*
 - [Letter: The choice is always between guns and butter](edea5d9b-6c64-4787-a561-f6f7463fc84d.md) · *ft*
 - [Letter: An impossible to prove economic counterfactual](f6680898-4bbe-4be2-b4be-c34ed0d850c9.md) · *ft*
+- [Letter: Why the poorest towns are unmoved by Brexit largesse](d01b1910-f5fb-42e4-a9fb-f51ce209b33f.md) · *ft*
+- [Letter: Right royal grudge match](d5009142-cc64-4eed-8eab-3a75c35c1b65.md) · *ft*
+- [Letter: For America, this is the Iran war fairytale ending](a5be6c27-0a0c-4171-9f7b-99c910ac27a0.md) · *ft*
+- [Letter: Could the challenge of robotics see China re-embrace Marxism?](a6010411-9483-4ed9-9380-4b4cb7eafeb6.md) · *ft*
 - [Starmer announces UK defence budget increase](ad6f1243-8147-42fb-91a8-2c3b0ef29b13.md) · *ft*
+- [US Supreme Court asserts its independence from Donald Trump](2ac7b4ec-aa72-4893-9713-87968da038a0.md) · *ft*
 - [Chinese carmakers’ hunger for chips boosts national self-reliance drive](dc7b4dfb-b279-4740-ae71-862a9e267aa9.md) · *technology*
 - [Shares in Uber-backed Lime climb after it raised $167mn in IPO](5d9eee57-f08c-4b28-a9d5-57578fbc1f8f.md) · *markets*
 - [World Cup tickets and crypto sales: five things we learnt from Donald Trump’s financial disclosure](b96ab721-90bf-47bf-90a1-941fd8faabc5.md) · *markets*
@@ -14,21 +20,31 @@
 - [Rewiring sport: How technology is helping athletes break barriers](ee5eec71-d0b4-4509-8788-c26a93ca222d.md) · *technology*
 - [‘We have to kill diesel’: China’s e-truck rival to Tesla seeks $2bn US Spac deal](a082999b-87c1-4283-b71f-842cb7b2c39e.md) · *ft*
 - [Uniqlo’s plan to dominate global fashion](3d9fcefd-f07f-47e2-a92e-32ee41c0443d.md) · *ft*
+- [Swiss novelist Christian Kracht: ‘I decided not to be a cynic any more’](8eaa3421-607f-4f18-8cb3-2c88c2718f4c.md) · *ft*
 - [AI jitters give Indian IPOs a moment to shine](f532cf72-adba-452f-83a1-c64458041016.md) · *lex*
 - [Why Britain’s electricity prices risk remaining high](3d62dc10-1b99-4166-89d5-82f4fda9737b.md) · *ft*
 - [NatWest sued for £250mn by firm linked to Thurrock council scandal](77ec3cdc-a431-4ee3-ab80-95c44703a485.md) · *ft*
+- [Inside Le Lappe – Remy Renzullo’s first hotel](aeff4c6c-7544-400a-a8a9-620f06d798c8.md) · *ft*
+- [The Swiss are ‘sole-searching’ about a shoe](168a6e4b-c329-4e4c-848f-3bf67a529804.md) · *ft*
 - [What will murder the bull market?](19fa80bb-1c8e-44ac-bfba-ba8da321be6d.md) · *markets*
 - [Erdoğan’s assault on democracy is a threat to Turkey’s allies](f89e648a-a06b-4ae1-9fb0-12d30e00cd6d.md) · *ft*
+- [Should I buy a leasehold flat or wait?](bc7a1aaa-9726-49ca-be9a-fbf31d4676f5.md) · *ft*
 - [KKR plots entry into UK and European pension buyouts](bcb1aacc-73d8-4cda-a94f-820b637fc4be.md) · *markets*
 - [Are we invulnerable or just plain lucky?](7d732c78-8d3d-4e10-a3a1-4e0c79e36d36.md) · *martin-wolf*
 - [US fossil fuel power spending to beat China for the first time in decades](acb5e57a-c438-4258-8070-d8b6a4a26f2c.md) · *markets*
+- [Recipe: A Philly cheesesteak to celebrate America’s birthplace](99d52f6a-3f98-4e81-8a9d-d31718ed3cff.md) · *ft*
 - [Small fraction of EU crypto groups hold licence as new rules come into force](e19a0352-f76d-4293-870b-9ed5e01050fd.md) · *markets*
+- [AI and crypto wealth driving private jet boom, says Flexjet](31cd2c1c-fb5e-44e8-9cc5-2367274b81dd.md) · *ft*
 - [Germany woos Trump with plan to make US weapons in Europe](e9b71e3f-8f99-477a-87b3-0985e5bbf081.md) · *ft*
+- [What Andy Burnham’s clothes say about his politics](1260a713-8e13-4a5a-babf-3bbb4a0236db.md) · *ft*
 - [How would Andy Burnham’s ‘Number 10 North’ work?](aa23415f-79f9-4afc-ad00-d4433aae6d64.md) · *ft*
+- [Angela Rayner left on sidelines of Burnham’s march to Number 10](f147f357-a3e7-4fb9-86de-08d0da966bdb.md) · *ft*
 - [Wall Street’s $60tn nepo baby boom](6932434a-e4a4-45e2-8620-aacece3e0948.md) · *markets*
 - [Transcript: Why Indonesians are souring on Prabowo](bc0af0c0-0a3b-4234-b3c6-7a08f0782317.md) · *ft*
+- [Transcript: Rewiring sport — how technology is helping athletes break barriers](b03faf2a-ffd9-4108-a469-bcaafb668799.md) · *ft*
 - [Democratic socialist wins Colorado primary in blow to party establishment](36b9c745-5934-48b0-a505-f45d196ad632.md) · *ft*
 - [FTAV’s further reading](fd34891b-b896-4579-b5a4-33b41e47740f.md) · *alphaville*
+- [India expels thousands of migrants in dead of night](bfca910c-7685-4c89-97ba-a84f9e25cc52.md) · *ft*
 - [European armies already filling holes made by US withdrawals, says Rutte](e78af1e4-d331-4f28-9bd7-1d5de77f086f.md) · *martin-wolf*
 - [Japan’s ‘Mr Yen’ keeps market guessing on currency intervention](6752b294-812e-48ea-a1c4-404953ead4fb.md) · *markets*
 - [Transcript: The 1980s Garfield buyout that changed corporate finance](2d2c4901-9430-4904-bb21-f0ee9ba90ec0.md) · *gillian-tett*
@@ -36,15 +52,20 @@
 - [CEOs beware — here comes the algo tone police](9eb844fa-408f-439a-bdd9-75be7cca6f8b.md) · *alphaville*
 - [UK watchdog launches probe into hotly anticipated broadband deal](791104d3-67ec-4365-83b1-c7a53d72be73.md) · *ft*
 - [Eurozone inflation falls more than expected to 2.8% in June](c4408588-ca9c-4c9f-b058-c8e2d0cc39e5.md) · *ft*
+- [BlueCrest warns UK is bad for business after losing £200mn tax battle](6b8cd156-c5bb-4cce-8c54-818fd19fab96.md) · *ft*
 - [Getty scraps $3.7bn Shutterstock merger after UK watchdog order](9638e870-b667-46ca-b430-0dfd11df9c94.md) · *markets*
 - [Trump’s contradictions mangle a complex history of US trade](ec007c89-a71a-4e55-a91d-129cf5d429fd.md) · *ft*
+- [We’re still silly for the lily pad](e277bb69-a66e-4559-99d4-551fb7c89ccf.md) · *ft*
 - [ABF sugar profits hit by Strait of Hormuz closure](b21b1d66-5f1a-4c3f-a63f-03de3cc7af2e.md) · *ft*
+- [Pancakes and holograms fail to draw crowds to Trump’s ‘Freedom 250’ fair](fc6d20d0-f6eb-4927-8e60-2306dfde5638.md) · *ft*
 - [UK competition watchdog to widen probe into childcare market](2f626cfa-0ad0-4253-be21-1694d0668f54.md) · *ft*
 - [How China’s green tech could boost its global finance ambitions](89813dec-8b83-40cf-aec4-fb2b3134ca5e.md) · *markets*
 - [What Medallia’s faceplant tells us about private credit](7db5dff0-7b8a-4920-8676-8bd12e2649b4.md) · *alphaville*
 - [‘They will come back at night’: migrants flee South Africa vigilantes](d28f9252-a214-4fd1-9b33-09c6fa9619f9.md) · *ft*
 - [A Golden World — pearls, parrots and Tudor England’s American spoils](501fc32f-422f-4c55-be3c-8e94c6864384.md) · *ft*
+- [Lloyds scraps Halifax brand](20fadb50-fe12-4f77-a06e-c776780bca20.md) · *ft*
 - [Google ordered to pay Klarna $2bn antitrust damages](1f30ea07-63f7-4c74-b5d2-acf313177778.md) · *markets*
+- [Soprano rescues woeful production of I Puritani at Royal Opera House](552b8650-1939-4ea9-9844-e26674ea331c.md) · *ft*
 - [UK flood reinsurer pushes to cap claims and lift premiums](bf05df98-ce95-4ee0-b694-caeea8600b9a.md) · *ft*
 - [Self-drive start-up Wayve to be first big test of London’s Pisces market](10c0f880-7727-4f65-96c0-a4307e450fc9.md) · *technology*
 - [Scientists unveil synthetic cells to power low-carbon factories](7ccf2008-24b0-40ff-a910-ade5a239810c.md) · *technology*
@@ -52,8 +73,10 @@
 - [Through saints and symbolic visits, Pope Leo gets his message across](93302222-e652-4035-8c1b-73e763e4e929.md) · *ft*
 - [Syria’s president Ahmed al-Sharaa appoints new parliament](5c2c4680-abfc-42e7-80e3-31754ae15078.md) · *ft*
 - [Kevin Warsh vows ‘no changes’ to Fed independence](e6b33b7c-c730-4818-b132-fc5f52845065.md) · *ft*
+- [Kevin Warsh confident AI will generate ‘productivity-based growth’](05dd7853-6fab-4a22-8644-8b3f1522f5ad.md) · *ft*
 - [Russell Tovey gives a tour de force performance in sweaty-palmed chiller The Guilty](11bcb401-0aeb-4373-a688-d21fc703b767.md) · *ft*
 - [Donald Trump blocks long-term renewal of North America trade pact](2c7b4dc8-1b1c-49f4-b51a-0dee0c1d216a.md) · *ft*
+- [By attacking immigrants, South Africa is destroying itself](a95dbb80-fb98-4c85-8b8b-cfc1f6e7d70c.md) · *ft*
 - [Saks’ retail rebirth depends more on Gucci than Wall Street](e175afe0-4220-4ba0-8cb9-ab2985a3dd88.md) · *lex*
 - [Sam Altman: This is how we can make AI safe for everyone](0c2e1077-f658-4b3d-9040-602615c961ca.md) · *technology*
 - [Zelenskyy urges EU to impose sanctions on Russian-owned alumina plant in Ireland](0c4f7c99-61d9-4be9-a842-10295699cc8e.md) · *ft*

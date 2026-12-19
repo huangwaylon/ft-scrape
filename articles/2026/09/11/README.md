@@ -1,23 +1,42 @@
 # 2026-09-11
 
-40 articles · [September 2026](../README.md)
+73 articles · [September 2026](../README.md)
 
+- [Correction: S&P rules](bf82586b-172c-4ec4-9494-206ab03489c8.md) · *ft*
+- [Letter: Northern Europe taxes retail portfolios differently](d54eda70-7583-4cd2-98eb-a28671367fab.md) · *ft*
+- [Letter: What you need to know to understand Trump](3e201cc2-9666-49d0-b7e7-76a0719ddb9d.md) · *ft*
+- [India’s Adani bids for foreign airports](aacd46fb-0316-4638-a40c-dc2a80d80d78.md) · *ft*
+- [Jane Street becomes leading block trader in Asia after Segantii demise](a2dcd05d-2bcd-40a4-adc6-cbbff016222f.md) · *ft*
 - [Will US debt burst the AI bubble? With Ruchir Sharma](ae62ee2d-386e-4a5f-9756-ff5333c4e92c.md) · *technology*
 - [Europe’s difficult choices on AI](f054f927-b512-452a-b494-ea53f5ac1079.md) · *technology*
+- [UK universities fail to win over Reform](a314f95f-38d5-4d67-9045-7ad9d87954d2.md) · *ft*
+- [Our family ‘coolcation’ in Sweden’s Arctic north](341ce111-647e-4e5b-952f-9e5d237a1572.md) · *ft*
+- [Poems of hope and resilience by Wendell Berry and Ada Limón](69ae2882-ef74-465c-bd0b-3bf1133c2adb.md) · *ft*
+- [Sanctions loophole lets UK insurer cover tankers carrying Russian gas](403933ff-4c4b-4809-b863-d61d0e061729.md) · *ft*
+- [As Hollywood stars stay away, Venice lets the darkness in](8fb58105-d0b3-4ca6-97f3-74bdf5928556.md) · *ft*
 - [Why Warsh is starting to bite back](98bfd632-8778-4c48-97a0-ef78b11299cc.md) · *gillian-tett*
+- [The cocktail hour: a drinker’s case for a proper ritual](5ee8b9fa-8d1a-42e3-90c2-6e1c74535611.md) · *ft*
 - [EU looks for new path to tap Russian assets for Ukraine](de71f35d-37b2-4d4b-ae4a-489d454b74bf.md) · *markets*
 - [Virgin Media O2 owners target £600mn in cost cuts](56a0085d-460d-45a1-a5a9-7dc862e826c0.md) · *markets*
 - [Scott Bessent fails to break ‘fever’ in US bond market](dd4cc4a0-844e-486a-b99c-b379d457019b.md) · *markets*
 - [Elon Musk’s gas turbines could shake up the backlogged sector](38e0e6c6-0775-4f05-89e4-c02bbcf7008a.md) · *lex*
+- [Iran and Gulf states to meet in push for Hormuz deal](df2d9bcc-59f9-4122-aa4d-2020bef77e0e.md) · *ft*
 - [Private equity’s ‘Waiting for Godot’ era continues](4c4f948d-dedf-4eb1-addb-73581cc455e7.md) · *markets*
 - [Bond markets stabilise after global sell-off](2c9ce5b0-32ae-4460-aa89-9c80eb05ee41.md) · *markets*
+- [Transcript: Will US debt burst the AI bubble? With Ruchir Sharma](2980df94-8968-48b5-89f8-05ffaed20a7b.md) · *ft*
+- [Transcript: Oil, yen and egonomics](94bf3599-080e-4f3a-a7d9-10d6ec5f758b.md) · *ft*
 - [How big is the open-model threat to AI hyperscalers?](48588acb-8026-4c8e-aac7-8b5588294dbf.md) · *alphaville*
+- [Macron shoots for the moon with pitch to Europe’s struggling space sector](819e34f5-7ba7-4cb3-942f-012d5fc501ce.md) · *ft*
 - [FTAV’s further reading](d8848ef1-e707-4b92-b46e-e3c289a6df19.md) · *alphaville*
 - [Oil is scary again](a525a00f-231f-4376-9ca6-645ed956ea69.md) · *unhedged*
 - [Scott Bessent’s intervention risks damaging BoJ’s credibility, bankers warn](f7ca7904-b0d8-428b-9bf7-883740ba9922.md) · *markets*
 - [UK economy unexpectedly grew 0.4% in July boosted by AI surge](e1aacb1c-45d1-4d21-b5e9-0166c12c54cd.md) · *technology*
 - [US diesel hits record $6 a gallon on Iran supply shock](ebfa69a3-323b-450d-8bfd-0b12e01d2a5b.md) · *markets*
+- [Artist Quentin Jones’s Brooklyn brownstone is her biggest collage yet](a764ded7-cbbd-4efb-a6f0-dde60aa1c321.md) · *ft*
 - [Citadel hands international equities leadership to Elliott veteran Nabeel Bhanji](41fb2ff1-fb84-4ae4-8668-59d46842dcdb.md) · *markets*
+- [The HTSI women’s AW26 fashion special](67be9e3d-064e-408d-ba8f-41335edfe86e.md) · *ft*
+- [The perfect impracticality of the ‘wow’ shoe](95717e6f-2cc0-4d25-856d-2817008806ac.md) · *ft*
+- [Andy Burnham’s blind spot](91a15b04-e7f5-4a44-8a2d-4bf1dfeffb20.md) · *ft*
 - [IEA warns of ‘lost period’ in global oil demand](ab6f6433-1f23-4153-a02b-7984d14734c6.md) · *markets*
 - [Houthis used Anthropic AI to try to build ballistic missiles](8310cf56-ce60-4e6e-8254-5bb470e9a880.md) · *technology*
 - [KPMG under investigation over audits for Prax’s State Oil arm](7aa19beb-db39-46dd-8979-0c32c51ed53b.md) · *markets*
@@ -25,14 +44,26 @@
 - [Anglo nickel deal tests EU resolve over Chinese control of resources](1dbb63ef-359b-410e-8e86-5cd2df59fc3d.md) · *markets*
 - [The day that blew America and the world off course](b9a48a1b-5896-46fb-91a1-d7beb18a64b7.md) · *ft-view*
 - [Ex-Goodwin lawyer pleads not guilty to insider trading in London](7274da64-f1ad-47aa-811f-680f76d3b18c.md) · *markets*
+- [Mini Crossword Number 126](2c1354ff-51b2-4878-bd24-23bbef013982.md) · *ft*
+- [Binary Puzzle Number 126](d23e0f24-30e0-4d4b-959b-1d0f024064df.md) · *ft*
+- [‘Manchester is an opportunity’: but for whom?](e396d7c6-9301-49e3-9e5d-6348650a1a98.md) · *ft*
+- [Word Circle Number 126](a1b3b212-62db-4367-9e8a-ac8ba32236fb.md) · *ft*
 - [Time to start taking AI risks seriously](bcffd7aa-d9fc-4ae3-bf3e-c121d50a7d6d.md) · *markets*
+- [AI: Is Britain prepared?](4fccbee7-49a3-4d4f-887a-db8b44c6e0c3.md) · *ft*
 - [The day Warren Buffett saved Salomon Brothers](03686827-1e80-4796-90ad-8e2d5318c0a5.md) · *alphaville*
 - [France’s debt interest bill to jump 25% this year](d470e9dd-760c-46ae-93ec-014b59160b37.md) · *markets*
+- [FT Weekend Magazine Crossword Number 810](570781ea-c0fa-442b-b27a-2b43de2c39c0.md) · *ft*
 - [Houthis seize Red Sea islands in lightning offensive](976fa0d6-ed09-4a6f-be02-ff4317b45f40.md) · *markets*
 - [Kevin Warsh under mounting pressure to raise rates as US inflation persists](24646e74-9506-4718-b1be-789208db86d9.md) · *markets*
 - [Claude thinks I’m an investment dunce](970b007d-3ce9-452a-bba7-f0163be0522f.md) · *markets*
+- [Reader callout: What is the outlook for buy-to-let investors?](f08d9848-ca55-4e39-af14-91e770d39a5d.md) · *ft*
+- [18 buys for frill seekers](b4d887bc-28bf-4f8c-ae1f-b13fe43d96af.md) · *ft*
 - [What we still haven’t learnt from 9/11](686b06a7-a041-49dc-88b1-2607a3ba8e11.md) · *technology*
+- [Higher than expected core CPI gives Fed enough to tighten](25102821-d86d-4ef0-a858-903e270df3f9.md) · *ft*
+- [Monetary Policy Radar preview: BoE’s September meeting](cf77ca45-6e16-4232-836b-714293619822.md) · *ft*
 - [Why the AI race has its creators fearing human extinction](b7fe0fe0-0463-4f55-9590-0a7d08d8fe66.md) · *technology*
+- [Military jet triggered UK’s latest air traffic meltdown](e070149c-70a4-41ee-a829-0630abb2ce35.md) · *ft*
+- [Michelle Dockery is riveting as Helen of Troy in Bloodsport](dca1a15b-517e-4d6c-90f7-e1ac46db8f4c.md) · *ft*
 - [UK delays Jackdaw gasfield decision until after by-election in Starmer seat](b087d8e6-db04-4db6-8308-7275a40df5fb.md) · *markets*
 - [FTAV’s Friday charts quiz](3ad0a45f-ae93-4854-8b61-b933a93ee159.md) · *alphaville*
 - [Directors’ Deals: Shell’s upstream boss takes advantage of valuation uplift](cde3c168-5522-4d38-a6c3-454ef36aa0d4.md) · *markets*
@@ -40,5 +71,7 @@
 - [JPMorgan cut off Situational Awareness lending after AI losses](916eea1b-d483-49e1-9a70-53b4df8f9870.md) · *markets*
 - [Trump’s $5,000 dividend is bad corporate finance](645b8e7d-39d6-4500-b761-c9a2edbc1a37.md) · *lex*
 - [Saudi Arabia shuts East-West pipeline that bypasses Hormuz after attacks](3bafb3ae-ba94-44f0-984c-ec7c9f54a5e0.md) · *markets*
+- [Court strikes down Trump administration order keeping Michigan coal plant open](6d760b53-15ea-432c-961e-e28a7f712def.md) · *ft*
 - [Early SpaceX investor Atreides hires co-CIO of Lone Pine](282a7b82-49b1-48ce-b645-737da2ff093a.md) · *markets*
+- [Transcript: AI — Is Britain prepared?](036518d8-9cde-4ccf-8a50-a3695440bc28.md) · *ft*
 - [Larry Ellison to sell up to $7.5bn worth of Oracle stock](25b1abb0-790f-4315-9b0c-530d959a086f.md) · *markets*

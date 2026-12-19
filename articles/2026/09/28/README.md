@@ -1,31 +1,70 @@
 # 2026-09-28
 
-27 articles · [September 2026](../README.md)
+66 articles · [September 2026](../README.md)
 
+- [Letter: California grafting](bdba396c-7c0c-4bee-a41e-dbe1bdc2ae67.md) · *ft*
+- [Letter: Switzerland’s wealth tax is nice earner for the cantons](0c843af5-c3a9-4d5f-b667-12936f89d88d.md) · *ft*
+- [Letter: Seafarers share little of the shipowners’ good fortune](c96187d0-0e49-4b78-9ccb-ff1ba8839ed5.md) · *ft*
+- [Letter: Dire warnings around SEC reporting rule change are overdone](8a9d5b51-82d4-41dc-bce3-28a4677c4b4c.md) · *ft*
 - [Donald Trump hosts Anthropic CEO Dario Amodei at White House](fb3aa961-fa28-4dd0-a2ea-cdb03ac8258d.md) · *technology*
 - [Australia’s biggest gold miner rejects $27bn takeover bid](bce81a18-05cf-43a6-9c86-b3238b732230.md) · *markets*
 - [ASML chief: ‘There is only one company making those machines’](bc0385ea-17d9-4d28-a79b-acba04b394e1.md) · *technology*
 - [Rich turn to borrowing against private equity holdings as payouts slow](4838f5d1-44e4-414e-a092-c738db47d7b9.md) · *markets*
+- [How London became the property market’s black sheep](f9c197e8-e163-4ffe-8563-3fe4e9c76f89.md) · *ft*
 - [The post-Enron auditor reforms are being rolled back](2ef0c2fa-9626-4785-94cd-65fbf5be5741.md) · *markets*
 - [AI hyperscalers are transforming debt](00f94018-e658-4545-b16e-1bc00e19b754.md) · *markets*
+- [Why is fashion fascinated with prosthetics?](92fbe38a-75e1-4835-9b38-46f20f82ceb3.md) · *ft*
 - [Why investors think Panama will overcome Trump threats](b782f295-c8d7-4e72-9987-a24ede2b1fd4.md) · *markets*
+- [An LA bartenders’ crawl across the city’s best drinking dens](59aa8bff-4d4b-4201-8652-28dcf1fa99d4.md) · *ft*
 - [The bargain between shareholders and companies is being eroded](8b7f5c50-7ab5-46e1-96c7-e48c010f615b.md) · *markets*
 - [Kremlin pressures Russian businesses to pay for drone defences](957f68f9-9f74-4857-9773-d3be3ef3f305.md) · *technology*
+- [The Pope and the EU’s holy founding father](6fe783e2-6472-4b66-b126-7f85c8ffef99.md) · *ft*
+- [General Motors warns on US market as carmakers seek ‘safe haven’ from Chinese rivals](b4dde6f6-f91f-4d3e-8ce1-ab8be69dab47.md) · *ft*
 - [A message for the chancellor: the time is now ripe for tax reform](aa0a3458-b69d-423d-9654-9ad45c8432d9.md) · *martin-wolf*
+- [US and China agree $60bn low tariff regime for goods from foie gras to camels](b1ba7dd2-3e3a-4944-b637-ff7db3b636e1.md) · *ft*
+- [Analysts’ views: forecasters see further insurance increases in 2026](c3cebf7d-43fd-4962-b4ec-b55bcbce4c2a.md) · *ft*
 - [Bond sell-off deepens and oil rises as Iran-US deal hopes fade](d751ad99-531d-4990-9a4c-ee89a9fc1b2d.md) · *markets*
 - [The Bank of England’s balance sheet has already stopped shrinking](1a442c17-ef23-478b-8aed-1bca65cbb45f.md) · *alphaville*
 - [FTAV’s further reading](0903a8bc-69f1-4abd-a18b-94e20f5efa12.md) · *alphaville*
 - [Helen Thompson: “I don’t think we’re ever going back.”](5ae5d8d0-f387-46ac-b07b-45cd5b4b6c70.md) · *unhedged*
+- [‘Xi got face’: China relishes equal treatment from Trump](8ac777fc-882e-4781-826b-272d72d468a0.md) · *ft*
+- [Shares in UK housebuilders surge on new Help to Buy scheme](964a6d85-a6d9-4017-90ef-30ffcd8d7f8d.md) · *ft*
+- [Five men arrested over alleged RAF Fairford terror plot released on bail](571a3103-ec01-464b-ab39-0c0da58d9524.md) · *ft*
+- [School IB psychology class: Should an iced coffee really cost you the job?](b4daa73f-697c-4b55-aa43-cdf1badc8620.md) · *ft*
 - [TotalEnergies boosts buybacks and dividends as oil prices surge](1cd3310e-da01-49da-9a3c-8029d59f5761.md) · *markets*
 - [And the FTAV chart quiz winner is . . .](b43739dc-eb98-4bf4-ae4e-a966139ce6f0.md) · *alphaville*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](00874004-9f32-4701-ac7d-783bf0f15315.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](525d8ce9-4474-4da8-a35a-35bb9fb4360a.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](54c84708-5e06-4ab6-8a13-5ec1057f6acc.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](5c75dd58-2e00-4a5d-8d46-df0b10060be8.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](7761f1ee-0310-4f8d-bac1-f3e5f2354d45.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](78b11811-6e8a-4604-92b2-5a4a6eb5c516.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](79417bb5-c323-40ed-b828-674b01308f18.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](8a6a431a-e55b-4be4-9b5c-46b8bce57967.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](a6cfaf75-d0e0-405d-b568-6eddfc13e80b.md) · *ft*
+- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](b623a9a7-d603-46cc-855c-fd17c71baf67.md) · *ft*
 - [Burford Capital could gain up to $1.4bn from Apple patent defeat](13051aaf-3e1e-41ff-9e0d-b48ff9a0249e.md) · *technology*
+- [How much? The realities of rising home renovation costs](4cf7fc4e-0fc3-4a44-8710-4299c719cc6a.md) · *ft*
 - [What is the AI capex breakeven rate?](f83b44e9-406b-4004-9fdb-83357c3ac977.md) · *alphaville*
+- [Steve Reich at 90 — birthday celebrations begin for the trailblazing American composer](f33e1ce8-58f8-43ca-a5ed-116501a3f11e.md) · *ft*
 - [Nvidia launches record $150bn share buyback](88e87863-4cf6-4c4e-8858-f0099db350d4.md) · *markets*
+- [Tru theatre review — an intimate evening with Truman Capote grows tedious](843bd598-2633-4ffb-8b89-f4e926f26cf2.md) · *ft*
+- [Blair-era money is ‘not there now’, Healey warns Labour](8840071d-3867-45e2-bf25-ce24655e69ba.md) · *ft*
+- [The money vs message election](a2bbb03f-d628-4ea4-8e1d-f5f3b677d536.md) · *ft*
+- [MFS owner blames Barclays for collapse amid fraud allegations](2fbf264c-20c1-408e-b5a7-eb8b99dfccfb.md) · *ft*
+- [Without a resilient economy, central banks have limited choices](4aa021c0-7ffc-4570-b4ba-2f90c2d24653.md) · *ft*
 - [Shein shares sink after profits disappoint in first results since IPO](e1696e1f-a54e-4e2a-bbfd-2273f26704cd.md) · *markets*
 - [Meta launches enterprise AI business seeking to cash in on vast spending](fbe0a48f-4d33-42eb-8d2c-79f662c88678.md) · *technology*
+- [La Vestale should be a revelation. The Berlin Staatsoper’s season-opener fails to convince](00d2cfea-362f-4260-8d7f-1e5a20a3a1ea.md) · *ft*
 - [David Zervos, Scott Bessent’s new adviser, has opinions](2194d34f-a57e-4ace-b2b3-d78a7ddd1281.md) · *alphaville*
 - [Russia’s escalating hybrid campaign against Europe](533fc709-72f8-44bb-bd0d-c52bb2fb8886.md) · *ft-view*
 - [BASF should take another crack at chemicals M&A](074a2198-cb97-4c92-8520-f99ad8dce754.md) · *lex*
 - [AMD to buy Fei-Fei Li’s AI start-up for $8bn](33344fa5-6a25-4d72-8934-528526dd89bd.md) · *technology*
+- [Software glitch will delay US approval of newest Boeing 737](387f15e0-6c42-478e-9da1-e9bfe5ad7127.md) · *ft*
+- [HSBC moves to bolster Hang Seng by cleaning up balance sheet](ffa65213-3178-454c-9d7d-c8ae8d64124f.md) · *ft*
+- [Burnham vows to break with ‘politics as usual’ by tackling UK’s biggest issues](51c0928d-019b-4a1f-9c3a-1c9a2174f760.md) · *ft*
 - [US Treasury threatens crackdown on Wall Street tax-avoidance strategies](7c6d87b1-d7d9-49c3-b842-2600928fba38.md) · *markets*
+- [Letter: Private equity’s patience must create value](f92d4749-d84f-4e39-8973-919b2d2c8276.md) · *ft*
+- [Letter: When technology solves problems we don’t have](e9c957a6-a60b-48f0-a1f5-75073192cc9f.md) · *ft*
+- [Letter: Investing for the future should not just be for the wealthy](74305d46-01e7-474b-a35e-93672d9a1a5c.md) · *ft*
 - [Pope Leo criticises Nvidia’s Jensen Huang over AI safety](5c627794-766b-49db-ab96-7532731e7084.md) · *technology*

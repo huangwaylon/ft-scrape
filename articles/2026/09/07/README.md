@@ -1,12 +1,21 @@
 # 2026-09-07
 
-37 articles · [September 2026](../README.md)
+58 articles · [September 2026](../README.md)
 
 - [Letter: Ukraine chicken baron’s environmental footprint](b874ca40-959a-4841-99c8-929384684351.md) · *ft*
+- [Letter: At this rate satire won’t survive his presidency](656091f8-9150-4bd1-b70d-8d0ce6ddc01f.md) · *ft*
+- [Letter: Governments and Big Tech must act as one on AI challenge](56788cf5-657f-4ea5-be34-cb847a8c1a1d.md) · *ft*
+- [Thermo Fisher CEO: ‘Society broadly embraces the breakthroughs’](e92ba149-cdf4-4e77-93e9-085ace0d5aab.md) · *ft*
+- [The masters in management in charts](9bfb8625-9962-4fd8-8c06-15e162110d4a.md) · *ft*
+- [European business schools dominate FT Masters in Management ranking](e1be5ce1-aaf3-4177-a1b3-1e55eccaac40.md) · *ft*
+- [Masters in Management 2026: Cems and Qtem programmes](15dffc0a-0e3a-4557-9500-ed50af47feab.md) · *ft*
+- [A foldable iPhone: John Ternus’s first test as Apple CEO](b8ef3757-6889-455e-9d5f-3c5cc55bf9ce.md) · *ft*
 - [ArcelorMittal faces green steel price test at flagship low-carbon plant](d6b990f3-7cd8-49b6-b310-53356ea14c90.md) · *markets*
 - [Kirsty Godso, Hailey Bieber’s trainer, talks pain, positivity and perfect abs](25e3ae62-c0ae-4a6f-8aff-9dc1beb6a99b.md) · *ft*
 - [Russia’s uranium push raises concern over nuclear fuel supply](b7117775-81cc-4649-8235-1330891b2276.md) · *markets*
 - [Big US university endowments outperform S&P 500 index](9aa8805c-8b6a-4dfc-9e61-f5181ce07fc8.md) · *markets*
+- [The citizen scientists tracking England’s polluted waterways](a5e58e66-25c1-449f-a0bf-ca9a18b67307.md) · *ft*
+- [Cape Town has the design talent, it just needs more support](c8b0fa8c-714d-4563-8f3b-545ad56a5da5.md) · *ft*
 - [Keeping it in the family — five books by debut authors](75e48a9a-32e2-4c08-a8d0-9226af46c6c5.md) · *ft*
 - [Why Chicago’s theatre scene deserves top billing](61b2dc04-05cb-4951-b2ff-1a4fe39f2b67.md) · *ft*
 - [FNZ: the Credit Suisse spinout haemorrhaging cash](738f043b-9d26-401c-aee6-7a64a257fda2.md) · *markets*
@@ -17,7 +26,9 @@
 - [Venezuela-US oil deal risks violating local law, say experts](85960069-75fb-4997-9ff7-9b641ec997cd.md) · *markets*
 - [EssilorLuxottica overhauls management after rift with founder’s son](c94548ff-615d-49b5-87e6-1d5cd61f1537.md) · *ft*
 - [Narendra Modi fails to dull gold’s lustre in India](7c0f6eeb-ed05-4bd5-86e7-ff3b1466e196.md) · *markets*
+- [China pumps $54bn into banks and insurers](8012b60e-c74e-49bc-9200-d37f13b4a135.md) · *ft*
 - [Could the DMO take the BoE’s long gilts off their hands?](b08623a1-a976-4c5f-b247-0935643124fb.md) · *alphaville*
+- [Guggenheim unit warned over internal controls](aa7371f6-5f88-4a14-a5d3-aab04a8a6705.md) · *ft*
 - [EU to table ‘Buy European’ public procurement rules to push out China](f8e97cdb-6edb-4cb1-ae38-b3c0ceeba485.md) · *ft*
 - [FTAV’s further reading](96e09c24-9587-41fc-9824-fb751f61be40.md) · *alphaville*
 - [Everything is awesome](b122bc9f-9f51-46b8-9f42-dba9fb29244c.md) · *unhedged*
@@ -25,12 +36,18 @@
 - [Port demonstrations prompt questions for authorities and government](35b0a1b7-f524-4f49-9e87-ee25d75c8b14.md) · *ft*
 - [Iran to raise petrol prices as US war triggers shortages](15d59180-ea46-4441-9c45-d6be584ae911.md) · *markets*
 - [AI computing demand may never be sated, says CEO of Nvidia partner Iren](27c07fd7-dc7d-42ec-9b89-38bb14cc1676.md) · *technology*
+- [Republicans fear Trump has turned toxic on the campaign trail](3edf3717-4737-424c-9162-d330851edcf6.md) · *ft*
 - [US voters reel as fuel prices hit Labor Day record high](da937483-cda9-4417-9257-540c680696c3.md) · *markets*
 - [Saudi Aramco oil facilities hit in new strikes](9ffb0fb3-51f6-4aa8-9270-a949196bf441.md) · *markets*
+- [China’s Global Strategy Under Xi Jinping — the plan to shift power from the west](ace61021-f3be-47a7-9117-b9f0c63d40d1.md) · *ft*
+- [Martha Argerich dazzles with the Munich Philharmonic at the Proms](188ab99f-60d0-4b01-8ab8-6c118e8eebc5.md) · *ft*
+- [Jay-Z brings three decades of New York swagger to London — review](52bd8838-b0a8-4e05-a574-4f4a38487ad7.md) · *ft*
 - [Canada is fated to try to do deals with Donald Trump](d7139a47-2882-4e4c-8c8d-78e3a9a17c03.md) · *ft*
 - [Yen surges to six-month high as traders stay alert for signs of intervention](d86643d2-c98c-4e19-b066-c97b50819b7e.md) · *markets*
 - [US shale pioneer takes fracking to Australia’s remote gas frontier](4f3d6511-782b-4f10-9459-823a5ba7c669.md) · *markets*
 - [Deutsche Bank settles €152mn lawsuit with former executive](eb18eb97-8e68-4d9d-b77c-0b0dedd47c59.md) · *ft*
+- [A German election result heard around the world](06f51592-d259-4f53-b74c-31279414674d.md) · *ft*
+- [‘Chimerica’ is now a chimera — and global stability is the victim](8c5c7c44-c9fd-4326-b09a-9f58e3f144b9.md) · *ft*
 - [And the FTAV charts quiz winner is…](380e0539-c591-4b51-bfa1-91079b18de3a.md) · *alphaville*
 - [Law schools tell students to put AI away](8ddd3668-5858-45c3-b34f-a6bafc678187.md) · *technology*
 - [Oil closes in on $100 as renewed supply crunch looms](c8167dc7-f472-4846-8005-ee18b23736a8.md) · *markets*
@@ -39,3 +56,7 @@
 - [Africa’s richest man seeks to raise $1.6bn in continent’s biggest IPO](cc750a77-fd63-40e9-be6e-99bd7c9a96a5.md) · *markets*
 - [Pricey oil is laying the groundwork for its own decline](f7f164ea-83eb-44d6-93e5-ecec8b2648d9.md) · *markets*
 - [Germany’s Merz is running out of time](63573658-c54d-44ef-87b8-cfecb1dd1f3c.md) · *ft-view*
+- [Donald Trump calls for Bombardier boycott as Canada hits US with tariffs](a7011878-b0b7-4e7f-8f5a-e7d9d662fd47.md) · *ft*
+- [India’s biggest private sector bank grapples with leadership vacuum](84296a52-8730-456a-b062-f3b8ef847edc.md) · *ft*
+- [UK competition watchdog seeks to work with MoD to curb bid-rigging](3b554034-a3e8-43f7-a3f8-27828cf2ed17.md) · *ft*
+- [Letter: Big Tech needs journalism](cf439e0f-0ce3-4978-955f-8f5989807d46.md) · *ft*

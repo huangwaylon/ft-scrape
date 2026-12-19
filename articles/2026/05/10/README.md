@@ -1,6 +1,6 @@
 # 2026-05-10
 
-43 articles · [May 2026](../README.md)
+49 articles · [May 2026](../README.md)
 
 - [Women at the sharp end as AI takes over administrative roles](946650d6-f61f-4b98-8bb5-c0020c8a205f.md) · *technology*
 - [Retail investors cool on private equity as jitters spread](5150683e-08f5-4e28-b203-d460d4382512.md) · *markets*
@@ -13,9 +13,11 @@
 - [The court of king Farage](7f765fad-d028-449f-9906-068f16903668.md) · *ft*
 - [Australia’s ‘petro-diplomacy’ eases fuel shortage fears](b824ef26-75aa-43b9-8cb2-5ac25bd51895.md) · *markets*
 - [Buckle up: plane tickets could still get much more expensive](b9785da0-3930-4ac3-aa5a-4368b9397e40.md) · *markets*
+- [Germany in fresh push to buy Tomahawks after Trump row](c64f6c88-36f8-4721-a201-4cd77992fa90.md) · *ft*
 - [Goldman-backed Lendable plots US expansion after outpacing banks on loans](82da8449-7672-4d9c-a0c3-bccfa90b5a2c.md) · *markets*
 - [European carmakers take €8bn hit from Trump tariffs](bc9b78d2-cb92-4607-b9a0-f10c330f24d3.md) · *ft*
 - [Africa’s richest man eyes Kenya for new refinery](ecabee35-a16f-4f71-b05e-c8fb716f7fca.md) · *markets*
+- [More than half of US voters disapprove of Trump’s handling of economy — FT poll](d08de75e-4a62-4475-9754-7f6d186f7eeb.md) · *ft*
 - [OpenAI trial lays bare rivalries behind start-up’s $852bn rise](c68bd831-434d-486c-86df-54d0369391ef.md) · *technology*
 - [Saudi Aramco profits rise as oil price surge and pipeline offset Iran war hit](19c03559-1ed6-49bd-b2c1-98961d768f83.md) · *markets*
 - [Arsenal fans face 10-fold rise in Champions League final flight and hotel costs](816008e3-665e-4782-acc3-b65f137fb7a3.md) · *ft*
@@ -30,11 +32,14 @@
 - [Keir Starmer faces fight for survival as calls to resign escalate](dbb69e78-de9c-451c-bb2a-d7eda8ebe959.md) · *ft*
 - [Organisers of antisemitism march defend move to invite Nigel Farage](53c842b0-2801-40ec-afb6-a127d448771c.md) · *ft*
 - [Trump’s war has given China an economic opening](27ecd13b-c544-4304-8f76-0f2d4ed296e1.md) · *ft-view*
+- [Is this Keir Starmer’s last chance to turn words into change?](2e2b685f-b69e-4a1c-8550-8ae65033f19c.md) · *ft*
 - [Keir Starmer to promise ‘urgent’ change as he fights for his political future](99c8774e-e6ba-408a-82a8-9ab8ab5138ff.md) · *ft*
 - [There can be no Labour revival if Starmer remains](21b215ee-0681-47be-bbf8-bce2aa6b4290.md) · *ft*
 - [School IB psychology class: The trials that quietly changed our lives](e9dcce87-1a6a-4c29-924e-045f592a4d52.md) · *ft*
 - [Trump embarks on two-day visit to Beijing](76bdf230-b4a2-439b-bfcc-d604c2610d92.md) · *ft*
+- [School IB Geography class: Warming seas are brewing extreme weather in months ahead, scientists forecast](069e0db7-d238-422d-8982-0f2a96a07e98.md) · *ft*
 - [School economics class: UK supermarkets ask competition watchdog to rein in Aldi and Lidl](7560a786-b8fd-4b1e-9389-a61149c687e6.md) · *ft*
+- [US High School Economics class: The great American data centre divide](42d79be7-8b37-4b4d-b364-eaf1fe3d057a.md) · *ft*
 - [School sociology class: High earners race ahead on AI as workplace divide widens](c6c8f01f-f645-4789-b467-0e5d40a4f343.md) · *ft*
 - [School politics class. Trump adrift: the president’s second term is at risk of foundering](fbc1fcf2-bc95-46f5-8ec5-dd3e66a9385d.md) · *ft*
 - [School IB economics: Lessons from your petrol pump](310b6f5f-817f-49de-8df5-b0fd7d571aae.md) · *ft*
@@ -44,4 +49,5 @@
 - [Donald Trump to press China’s Xi Jinping about Iran war at summit](09c91701-114b-45e9-9aa1-767ef95a5217.md) · *ft*
 - [FT Crossword: Number 18,369](22ab1091-a02c-4dab-9e4e-0497530e0aca.md) · *ft*
 - [India’s cricket cash machine faces a slower run rate](eefd9475-b48c-4c74-87f5-046e376d8072.md) · *ft*
+- [Rivals Season 2 TV review — beloved bonkbuster shows its serious side](1ff93a93-92cb-4d06-bf7e-a1e91a88f51c.md) · *ft*
 - [UK government unit targets £99bn of investment from Australian pension funds](c372fe8d-57a6-473b-8c6e-67760b24b352.md) · *markets*

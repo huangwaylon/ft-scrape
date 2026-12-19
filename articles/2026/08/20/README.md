@@ -1,43 +1,72 @@
 # 2026-08-20
 
-39 articles · [August 2026](../README.md)
+68 articles · [August 2026](../README.md)
 
 - [Donald Trump proposed reviving the Keystone XL pipeline. Does Canada still want it?](28a39ff4-cc0b-4a32-93d7-d5fbc8a4bcb9.md) · *markets*
+- [North Korea launches missile barrage after dismissing Donald Trump’s overture](d15d68d5-291b-44d2-8fdf-3afc95308e9e.md) · *ft*
+- [Letter: Oddly dated watch piece](097fac7f-8da1-447c-84ea-985dc8b35686.md) · *ft*
+- [Letter: Democracy and high finance is a two-way street](c462c233-a665-4bbf-a1bb-3cb5342df5e0.md) · *ft*
+- [Letter: Vietnam must do as much for its SMEs as for its conglomerates](f8c4b91b-4325-4d64-af72-b7f1531054c0.md) · *ft*
 - [Who is really buying China’s humanoid robots?](26735a23-315f-47ef-8cf2-6c6ea9713998.md) · *technology*
+- [The box that built globalisation](b88c3466-4525-4e16-b3fe-e10e713a2025.md) · *ft*
 - [US Treasury tries to soothe the bond market](4c345a70-24d4-451f-8423-68eb32b3b654.md) · *markets*
+- [The making of the modern Middle East](645f53f7-033b-49e7-9ee6-8d2eaf818871.md) · *ft*
+- [Meloni and Maga: a cautionary tale](41e4528d-0d87-4be3-9c59-46f37cec8136.md) · *ft*
+- [David Hockney’s life-defining friendship — and the art it inspired](0c99d0df-5fdd-4a6c-9989-826c8c01d53d.md) · *ft*
+- [Nearly nine in 10 leasehold flats still on the market after six months](f1d8ba1d-d3eb-453b-b2b7-45e1c299291f.md) · *ft*
+- [The growing cost to the UK of the nuclear deterrent](e1d82f18-0555-445b-b595-72c54d1dc940.md) · *ft*
 - [The UK power system is stuck between a rock and a hard place](57a4cf95-e510-4349-804e-81e7679ccac7.md) · *lex*
 - [The slow sucking sound of AI](6181c22c-731a-4044-9720-fc4e0d500403.md) · *markets*
+- [Top US law firms hit by backlash over ‘crazy’ hiring of first-year students](d70655c1-63b8-4142-aae8-82db916bc045.md) · *ft*
+- [Blood clot discovery upends consensus about how wounds heal](403a9b07-dd0e-4c1c-a4a3-5dd9a3470d13.md) · *ft*
 - [UK finally showing signs of productivity growth, say economists](6c358cee-d7ec-4542-9c1b-f922b13d48ae.md) · *technology*
 - [Exorbitant hotel prices are here to stay](e8b4cd5b-3927-4afb-b254-c7837b583d44.md) · *lex*
 - [UK internet age checks have boosted rogue adult sites, says Pornhub](295c2eba-da29-434d-84e0-e9de3b0b1cc2.md) · *technology*
 - [Demand for tankers soars as Gulf oil producers search for ways to export cargoes](a8056598-14dd-4a9e-a21d-ad68e9891cc1.md) · *markets*
 - [Private equity’s escapades in the legal market](65d1e0f3-f056-49dc-907a-b76a7f2794c8.md) · *markets*
+- [Hong Kong’s CK Hutchison seeks $1.5bn from Panama in canal ports dispute](1e4824c8-446a-4c96-9d35-b3bc0b20596a.md) · *ft*
 - [Singapore police look into iron ore trader Radiant World](91e95fcd-00ac-45d0-a4cf-a28a941f8a2c.md) · *markets*
 - [140 years of banking crises and bailouts](bcc9a461-b131-4676-8c55-f822152e1189.md) · *alphaville*
 - [FTAV’s further reading](32f71c02-9abd-4c5b-8f74-9b31303bf386.md) · *alphaville*
 - [Big Brother Bessent is watching you](f8880b82-7283-4a3c-b000-06e5d0c87993.md) · *unhedged*
+- [Founder of collapsed Chinese property giant given life sentence](895d78fc-ce60-4cb6-a8d5-db3ab01d1ebf.md) · *ft*
+- [Working in Starmer’s Number 10 was ‘unbearable’, says Sue Gray](b1e9ad81-7600-4ee3-8651-7891796d767e.md) · *ft*
 - [Google’s China shift and the battle over AI models](63781160-8d91-4e88-802c-6c8aac41d32a.md) · *technology*
 - [JD Sports warns on profits as US sales tumble at ‘King of Trainers’](06a70904-23ee-494c-a48b-070fdbcd7113.md) · *equities*
+- [Zack Polanski remade the Greens — but at the risk of a backlash](c000ba8f-2642-4099-80b6-5b7e227adf72.md) · *ft*
 - [Growing number of GCSE students failing English and maths resits](f72bb58c-d0a9-43a5-adaf-a68338a1db1e.md) · *ft*
+- [Dr Anna Persaud: how to get the best night’s sleep](56852f3c-ab1b-4def-a956-9a480a7a89ca.md) · *ft*
 - [Lyn Harris: the secret to a sellout scent](c8f21b48-ad50-4922-9ded-7c02eecaa6dc.md) · *ft*
 - [Trump is losing his war of independence on rare earths](201a86a6-3597-4efb-b575-39172c729fe1.md) · *markets*
 - [Art of the seal: Trump-aligned oil group touts ‘sealskin diplomacy’ on Greenland](a26812af-663c-486a-9955-bb392763403c.md) · *markets*
 - [Harold Hamm launches multibillion-dollar plan to drill Argentine shale](2e59ab7f-ed8f-4cbe-9faf-b2cb408768d5.md) · *markets*
 - [‘Treasury demand has become materially more valuation-sensitive’](f72df19f-29f2-4330-8e27-c69919d56972.md) · *alphaville*
 - [Walmart shares tumble as sales growth slows to six-year low](79f1f638-1fd5-40e1-845b-b4a787a12883.md) · *ft*
+- [Coyote vs Acme film review — Looney Tunes alum finally tastes success in live-action debut](e1de1b44-f367-4f68-bd46-197309f0918e.md) · *ft*
 - [Europe, the secret outperformer](90bd90e5-5161-4f56-8dfb-e737479fbb99.md) · *equities*
+- [& Sons film review — Bill Nighy wails and gnashes in family drama but Imelda Staunton steals it](693b500e-5bdb-4208-9182-de84788424a0.md) · *ft*
+- [Djokovic vs Jordan: getting into the minds of sporting GOATs](40fdc4d1-53d8-4def-b1a1-3fda6c4f8553.md) · *ft*
 - [US long-term bonds slide as Treasury secretary Bessent’s intervention fails to soothe investors](0c01cdd9-93e8-469c-8f09-a6d68c91fbc3.md) · *markets*
+- [Investors cut bets on US and UK interest rate rises](93992d7a-e20d-4f35-a958-c7a9f3b84c02.md) · *ft*
+- [America’s national debt hits record $40tn](6aea64b8-9e9b-401a-9582-7753cbef17c5.md) · *ft*
 - [From balloons to pans: in praise of useful tech](49c3c96c-cda1-466a-a0a6-8275e889ecc4.md) · *technology*
 - [Western oil refinery closures set to continue despite war shock](eae8bbc5-7946-4fdc-8e0a-3215f7e56dd2.md) · *markets*
 - [Moderna breakthrough brings back memories of pandemic mania](a355db7d-19f6-469a-a528-8376ca4db5ce.md) · *lex*
+- [Trump’s South Korea defence flip reminds Japan that it has no Plan B](fe17490c-084c-4e25-beae-225a0b6c3ad2.md) · *ft*
 - [On Time by Jim Al-Khalili — at the border of science and philosophy](3a049006-658d-41b2-a7d7-1e39481af928.md) · *ft*
+- [Monte dei Paschi launches twin takeover bids to create €70bn Italian bank](ecafb9a8-b9a6-48a4-8d3c-a626b26fe82b.md) · *ft*
 - [Stripe bets that an AI world still needs middlemen](b536b114-8a82-41ef-8e44-42df0716dd03.md) · *lex*
 - [Nvidia looks well placed to benefit from the next stage of the AI boom](b388be2e-67bd-4056-abd2-234e17819a98.md) · *technology*
 - [The US Treasury is buying long bonds, but not very many](150aa8bf-54d1-448f-bdc9-14152ce3d76c.md) · *alphaville*
 - [Today’s China could learn from Jiang and Zhu](47c8bc3b-c1b6-4fae-add9-e55898778936.md) · *ft-view*
+- [Brazilian municipalities join BHP and Vale dam collapse payout scheme](8bce59a1-d0e7-4f66-b2bd-da45de5a3c4e.md) · *ft*
 - [Quant hedge funds suffer worst day in 2 years as Treasury boosts buyback and Moderna shares leap](d3fbfcb7-ce89-4b46-8267-c2fed9c67134.md) · *equities*
 - [Guggenheim loan trades in distressed territory after investor call](7069ffff-9534-489d-bf25-9965a1bc48bc.md) · *markets*
+- [Tory peer’s free speech group urged JD Vance to lobby UK government](402d716a-0cf1-46e6-b09b-e37d6ea428a5.md) · *ft*
 - [Heatwaves and waterways](da9d84b1-9c67-4d56-890c-ce667db2be3c.md) · *markets*
+- [Ludwig series 2 review — cosy crime drama doubles down on the quirk](33423a43-9125-4a92-8c09-f1855e699528.md) · *ft*
 - [FirstFT: Scott Bessent’s bond buybacks lift gold and bitcoin](130f404e-6303-49a8-89d6-3368e3fc70b6.md) · *markets*
+- [FT Crossword: Number 18,458](1bfcacaa-ce50-4a61-b379-6523c7e1f769.md) · *ft*
+- [UK consumer confidence rises to highest level for two years](50665033-4aed-43b0-a2e6-5c15c04e8c19.md) · *ft*
 - [What is Scott Bessent doing with the $32tn Treasury market — and will it work?](14b25583-c64d-4a97-9f6d-359908638e28.md) · *markets*
 - [Founder who blamed $300mn fraud on head injury sentenced to prison](dfa7c084-f997-4d76-82cb-6d45f543dc3c.md) · *technology*

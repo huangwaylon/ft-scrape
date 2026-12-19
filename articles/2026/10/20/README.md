@@ -1,34 +1,57 @@
 # 2026-10-20
 
-30 articles · [October 2026](../README.md)
+53 articles · [October 2026](../README.md)
 
 - [BYD is playing the long game in Japan](74ca38b0-368b-4b86-ad4a-78c7578f42e1.md) · *lex*
 - [China’s villages pay the price for Beijing’s AI ambitions](51a0afc0-65f3-4a51-b1af-5c6fb40a313e.md) · *technology*
 - [Ambani looks to pull off India’s biggest IPO](94f983a8-aa6b-4153-8796-f0b46b046ed0.md) · *markets*
+- [Activist Starboard targets Honeywell spin-off Solstice after failed megadeal](f8ea12f4-a55d-4f46-a409-5cffd093ab6a.md) · *ft*
 - [South Korean data centre builder tumbles 32% on trading debut](cddafc0a-1ae6-467b-84b8-34c172002b6a.md) · *markets*
 - [Can Big Tech calm investors' AI jitters?](b41c0be4-b20f-48de-8bbd-b854f3b637bd.md) · *technology*
+- [The Asian designers breaking the hype cycle](2a2b401e-2fcf-4e69-a057-4875146d9b0b.md) · *ft*
+- [Marina mania: super-rich compete for superyacht slots](1a9396dc-9acb-4b0b-8427-35ef6832870c.md) · *ft*
+- [Oh, what a beautiful ceiling!](ef2839af-53fd-4a71-a2e0-35bb2d122595.md) · *ft*
+- [Britain’s £100,000 tax trap](248b7408-b4cd-46aa-a829-a54c618e31fe.md) · *ft*
+- [New puzzle games, from brutally hard blocks to a noirish twist on The Traitors](5dcf3dfb-6ef5-4cfb-aea5-37adeb42727b.md) · *ft*
+- [Hire more young people or face higher taxes, ex-M&S chief warns bosses](d56a2be6-7636-4dd1-9256-e3c51e844108.md) · *ft*
 - [Google executive dismisses European fears over US dominance of AI](2202b6a7-9645-4a0f-995b-40f3e939fbac.md) · *technology*
 - [The unlikely winners from Trump’s Iran war](cfa976d5-e320-4ee8-8c86-84733471a4a1.md) · *markets*
+- [Can Africa outgrow China?](4702e72d-ba3c-43c4-92e7-1dffccddcd16.md) · *ft*
 - [AI debt worries spark surge in default insurance trading](6dd31584-064c-4015-bf5d-e5747799ccd5.md) · *markets*
 - [The battle of the knee replacement robots](dce5c4bf-0839-4910-b3bc-abe6d948d8b9.md) · *technology*
+- [Is Andy Burnham’s devolution push an agenda for growth?](ab15fa33-1dfc-46a0-b9d4-58153233005c.md) · *ft*
 - [Microsoft gives data centre hopefuls a pre-IPO reality check](0751ec3e-48d5-462c-a8d0-eca325daf1f3.md) · *lex*
 - [Japan ‘months’ from running out of critical rare earth as China squeezes supply](ebd3244a-9120-4773-b55f-41df77f60c93.md) · *markets*
 - [What has actually battered the bond market?](e5585991-c884-4b22-867e-5d70efbb0a87.md) · *alphaville*
 - [Waiting for good IPO](6c6fb412-5eca-4ed3-8b3d-f1c367712c5c.md) · *unhedged*
+- [Alberta voters reject separation from Canada](8afb4e0b-302b-445c-8dde-4c5b091b808e.md) · *ft*
 - [FTAV’s further reading](fc55a650-74f2-4197-8f2f-89b5f3a4cc7c.md) · *alphaville*
 - [It’s time to give individual shareholders direct votes on climate change](dcc245d8-2dca-4892-a9fb-2bddfa69ed35.md) · *markets*
+- [Restore forces Nigel Farage into an ugly race to his right](5772046b-556c-4a88-9973-1ea30e6de1d9.md) · *ft*
+- [France extends curfews in some cities as restrictions quell unrest](7bd4ac59-61e6-4604-a96a-26e7096bf768.md) · *ft*
+- [Palazzo d’Italia, Tangier’s timeless trattoria, enters a new era](69f7e8a3-7f79-431b-9d23-c123ef7d5712.md) · *ft*
+- [‘All of us come with complicated situations’: how to handle taboo topics at work](bdc428e0-bdaa-4cd1-af1b-b4ac4642a4bc.md) · *ft*
+- [UK to deploy jets to defend Saudi Arabia against Houthi attacks](59a3252c-3ea6-4e1e-bcc7-fef15cce16da.md) · *ft*
 - [HSBC reviews Palantir holding in $9bn Islamic fund](f3d80441-2ab4-4ccb-bf8c-e2b6c040f238.md) · *markets*
 - [How the Hormuz crisis could trigger a global ‘food shock’](52fab4c1-0561-43ce-bc3c-0d43f6e217c5.md) · *markets*
 - [UK banks hit by Google Cloud outage](c88b07df-d30e-401a-aca9-4b054d6dfd7b.md) · *technology*
 - [Do not worry too much about European gas prices](31df1d21-159c-4c24-be0a-566c00c2d100.md) · *markets*
 - [Is CoreWeave the Silicon Valley Bank of 2026?](4fb42dd7-a72c-4e20-9e7c-cdc9d3215159.md) · *alphaville*
 - [Gilt market catches up with peers as investor worries over Budget ease](31f86452-c16a-4fbf-b393-bb5282c1cb59.md) · *markets*
+- [A lively Frieze Week has London gallerists dreaming of a Brexit U-turn](4bdd83cf-463d-48b5-9816-729158ba6728.md) · *ft*
 - [Why globetrotting retail banks are back in fashion](d8603ad4-e9a4-43e4-9419-a0eb53e298f3.md) · *lex*
+- [Finnish president hails progress in talks about ending Russia’s war in Ukraine](a068036c-a752-4267-9a2f-a95190ef619f.md) · *ft*
+- [NatWest tells 30,000 staff to spend more time in office](85fb6c79-d1fd-493b-9ef5-597400919252.md) · *ft*
+- [Sullivan & Cromwell to double London office space as US firms shake up UK legal market](f2020597-aec5-4de4-a169-c89ecb7246ca.md) · *ft*
 - [Britain’s budget should build on its economic resilience](8be29348-e112-462f-96eb-44a699ca61a6.md) · *ft-view*
+- [Merz warns over Berlin plans to seize landlords’ property](82f99b04-144d-4f2a-b23e-d5a3c0674f3b.md) · *ft*
 - [Audit regulator takes control of inquiry into Man City accounts](eb8c6c38-3362-49cb-bfd6-4e164d82966d.md) · *markets*
+- [Carrefour blames French riots as it cuts profit forecast](e02cdb95-e438-4cc1-ace7-fbef5943beff.md) · *ft*
+- [Who are the Black Bloc?](f97755f2-8b07-47bf-9c14-7963a701c9c3.md) · *ft*
 - [UK bets on a boring budget](50be6960-c609-4849-94bc-7084afc89255.md) · *markets*
 - [Netflix gives downbeat outlook as streaming hits dry up](1b5d97dc-535a-42d9-ac0e-2c00e91c0aed.md) · *technology*
 - [SpaceX and Tesla boards explore potential merger](f2a2a578-5a2e-42ff-b4c9-8bafff271b37.md) · *technology*
 - [UK approves development of Jackdaw gasfield in North Sea](9cfa52b2-77cb-4b53-ad74-badd53f24fc6.md) · *markets*
 - [Joel Kaplan to step down as Meta global affairs chief](850f15c9-5833-4acb-a65c-c17ca88a5fde.md) · *technology*
+- [FT Crossword: Number 18,511](8448b767-f9fd-44c7-a863-1a9a5146b6e1.md) · *ft*
 - [Pensions invest £11bn in UK private markets despite challenges](98abe089-3c07-4ce3-8ba5-6b6353520c68.md) · *markets*

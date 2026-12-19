@@ -1,12 +1,23 @@
 # 2026-10-05
 
-38 articles · [October 2026](../README.md)
+63 articles · [October 2026](../README.md)
 
+- [Flávio Bolsonaro takes commanding lead in Brazil election](028da85c-0e1f-4f1b-ad04-eac78c4f18c0.md) · *ft*
+- [Letter: Clairvoyance or déjà vu?](1253f08e-f84e-417c-9553-423c27a087cc.md) · *ft*
+- [Donald Trump rages as Supreme Court appointees fail to do his bidding](858173c2-1869-4d77-9ecf-2b3b37a0d74d.md) · *ft*
+- [Estonia shifts troops closer to Russia in ‘active defence’ push](0293497e-e4b5-473e-be49-67d1fc005fae.md) · *ft*
+- [UK businessman given senior role at group linked to Kremlin money-laundering operation](b3c46770-f6c2-437a-acee-bd1cee447c95.md) · *ft*
+- [New offices in London are full of empty bike racks, complain developers](151f2423-b5a9-4541-9397-d85d1a2c8c1b.md) · *ft*
 - [Shipping groups seek counter-drone protection after wave of attacks](8da80a16-6c9c-4422-92e0-856c7df3d8bf.md) · *technology*
 - [Why a booming economy is not helping Trump](8f4525eb-ce7c-4323-9dda-698aa1e8521a.md) · *technology*
 - [Global pension funds cut US equities over AI concentration risk](18e475be-1012-43e9-a0ff-ef0181b772ad.md) · *equities*
 - [Audit watchdog reviews rules to guard against private equity conflicts](01b55406-0d07-4e88-ba6e-5b478b32b1f1.md) · *markets*
+- [Reform UK’s Robert Jenrick faces fresh accusation from campaign donor](38a54e10-d1ba-48c8-8b4c-e9775eedd957.md) · *ft*
+- [Can you beat the S&P 500? Sign up for the FT stock picking game](c2c6a470-b1c9-4f98-af3a-65983371e6b8.md) · *ft*
+- [EU to limit Ukraine’s access to farming subsidies if it joins bloc](8463aa5f-d9c0-46f4-bd58-a7f1ee5a83ca.md) · *ft*
 - [Sony Music steps up fight against streaming fraud](51aed058-f8e0-4426-b92a-790b7863d350.md) · *technology*
+- [Transcript: The Tories go back to basics](27720f87-708c-4668-aada-4e6ff90376a8.md) · *ft*
+- [Extreme heat is raising risks for pregnant women, survey finds](f9439ec0-f591-42b8-b376-015be62aad24.md) · *ft*
 - [UK urged to embrace cheaper AI models](5008b743-8af5-460f-a950-54aa80989f23.md) · *technology*
 - [Banks will lobby Healey for capital rules cut, says senior MP](6296da53-a9e3-4441-ae6d-f579b3c1b414.md) · *markets*
 - [What’s really going on with AI token price deflation?](96184ef4-05be-467c-9d9c-745e21dad31a.md) · *alphaville*
@@ -14,21 +25,34 @@
 - [FTAV’s further reading](98a0463f-f670-4c12-bd11-48121d670b28.md) · *alphaville*
 - [The jobs market is still fine](b26c324e-0384-4c6a-9ccd-56b1cf0939b8.md) · *unhedged*
 - [Euro slides to 17-month low against dollar](8b19b9f7-9237-47bf-bc50-d8b78aa7fe24.md) · *markets*
+- [Spanish Prime Minister Pedro Sánchez calls snap election](866dea03-4cee-4009-b130-6f7a191336c4.md) · *ft*
 - [Sanae Takaichi tells markets to ‘rest assured’ over Japan’s spending plans](49526246-46ac-4154-942f-3d4d705f1652.md) · *markets*
 - [Saudi Aramco chief warns world’s oil stockpiles are ‘scarily thin’](53e88a8d-65b5-445e-82ee-aee253a32094.md) · *markets*
+- [Former prince Andrew seeks judicial review of police searches](7a00c5b9-62b5-4101-a5f0-ebf828dc6a90.md) · *ft*
+- [Greens’ anti-Zionism motion narrows potential base of support](31a03cac-da1e-47ff-b261-e91f6d0b5e77.md) · *ft*
 - [Nvidia’s $20bn licensing deal with Groq faces lawsuit from jilted engineers](93ee425d-9ac7-4543-8cc9-fef2e0670787.md) · *technology*
 - [Yemen launches push to retake territory captured by Houthis](a48af44e-84fb-4ce9-b7ce-d1895d0a0f05.md) · *markets*
 - [Norway is first to propose temporary ban on AI glasses in public places](a3528806-c774-4dea-aec8-5415516a1365.md) · *technology*
+- [How the booming US healthcare economy is penalising patients](7dea96bb-12ca-44fd-81c1-395fb8060395.md) · *ft*
 - [A Chinese billionaire reckons with the limits of building AI across borders](91741bbc-9626-41fc-8320-9ab9adbd8631.md) · *technology*
+- [UK business secretary weighs up tariffs on Chinese EVs](0f48c61b-a490-4bdc-8473-bab6705e5b61.md) · *ft*
 - [Bond turbulence means it’s time for the ECB to put QT on hold](e0dfef01-4933-4ab9-8927-d08115f4822c.md) · *markets*
 - [Big Oil goes to US Supreme Court over pivotal climate damages claim](4d2078c4-4773-4d4c-8544-c17169362579.md) · *markets*
+- [Beverly Buchanan: the rediscovered talent with a taste for the ramshackle](39b1f78d-506d-4337-a476-258969e0c4c3.md) · *ft*
 - [One person is now a quorum at the SEC](3120782c-1ea0-4fdc-9462-0a4b4658f70f.md) · *alphaville*
+- [Donald Trump’s diesel export coercion will not strengthen the US](94e56abb-83ed-4eb5-b0cf-db9252b4cf62.md) · *gillian-tett*
+- [Nobel Prize in medicine awarded for light-based brain mapping](817cd33a-5091-4726-b5e8-e46376011f79.md) · *ft*
+- [Putin’s nuclear threats no longer work](b49f5459-92fc-4b91-92c4-d8f2a6f87893.md) · *ft*
 - [What is driving the global bond sell-off? You asked, we answered](d51a78a8-67d8-45bd-b32c-1eafe39a0794.md) · *markets*
+- [Sainsbury’s held merger talks with smaller rival Morrisons](5f235c48-9a4e-4bb6-a454-0915abc2d5df.md) · *ft*
 - [What people in AI really think about regulation](c8cf8739-837e-4bb3-9fd9-bb54c02b7289.md) · *markets*
 - [Brazil’s markets surge as investors bet on Flávio Bolsonaro election win](47965ed4-5c40-4c91-ab1e-418aa75bb42a.md) · *markets*
+- [Germany and France agree on last-resort tool against trade threats](4416101f-5072-4ee0-aa12-5b1daf25b31b.md) · *ft*
+- [David Ellison sticks with Mark Thompson as CNN boss amid Trump attacks](17ca0b3c-604e-4690-b58a-f65dfce15b5d.md) · *ft*
 - [The dangerous myth behind AI agent hacks](7afaf77b-b027-4a0f-8d53-5e88e7d6f5e4.md) · *technology*
 - [Giorgia Meloni seeks to trademark her voice to counter AI deepfakes](f30f83da-96d0-45bf-8fb6-36550d2b9f7d.md) · *technology*
 - [Citi to speed up promotion path for junior bankers as hiring war heats up](41b567dc-50e9-4c41-95bb-e295caaf2340.md) · *markets*
+- [Kemi Badenoch’s pitch goes some way to assuaging British business concerns](711333ba-67a9-480c-bf65-a3e484a6406b.md) · *ft*
 - [And the charts quiz winner is…](126e56d2-c4a6-477f-a1d4-dadbe1013fb4.md) · *alphaville*
 - [French central bank head warns country at risk of being ‘strangled by interest rates’](74c3cc77-1593-4c49-90f9-0d92fa3a2418.md) · *markets*
 - [Schneider’s bet on a new world clashes with finance’s old rules](cb80c53b-714a-4807-9a1c-ec8233d0ad0e.md) · *lex*
@@ -39,4 +63,5 @@
 - [When a label costs you $4bn in market cap](ddcb3e51-4bff-4419-ac2e-01cc632b6f03.md) · *alphaville*
 - [McKesson and CD&R strike $5.8bn deal to buy infusion services provider](0bc54eaf-d545-4591-bb7c-ec3cbc1cb89a.md) · *markets*
 - [Wall Street banks launch record $60bn chip deal for Broadcom and Anthropic](5b9c8ce3-d07c-46f9-8cea-cbc4e7f8ccca.md) · *markets*
+- [FirstFT: Le Pen lays out economic plan for France](1d152b5b-decb-41c3-a197-8de1d1ca26fc.md) · *ft*
 - [FCA to examine how it treated whistleblower who died by suicide](4087c789-a7ed-4365-bd35-9127bc58c3ae.md) · *markets*

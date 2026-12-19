@@ -1,6 +1,6 @@
 # 2026-03-02
 
-89 articles · [March 2026](../README.md)
+91 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,307](a4b106dc-8e54-4a47-acf5-1fcfc1cb87bf.md) · *ft*
 - [Letter: An industrial wardrobe change on climate policy](862bff78-d8e0-41b8-90ef-934f3caf947e.md) · *ft*
@@ -40,6 +40,7 @@
 - [Banking upstart Barrenjoey merges to make a mini-Macquarie](8b7315ca-d4ad-4b96-bff7-cab09a74c09d.md) · *ft*
 - [FTAV’s further reading](41c23153-b74c-4f0a-a0a0-0c00196f8a54.md) · *alphaville*
 - [Europe struggles to find its voice as Trump plunges the Middle East into chaos](dba72c4e-3007-475a-ad13-db447c8c04e4.md) · *ft*
+- [Berkshire Hathaway’s new chief still committed to dealmaking](9c3cb6d1-ffed-45b2-81b6-66b8d493c310.md) · *ft*
 - [The war and markets](460a7be0-e391-46f4-9182-a2cabc7d2e93.md) · *unhedged*
 - [Gas prices soar as Iranian attacks force shutdown of Qatari production](dac7a77d-e0f4-4f52-a3d4-55b145e67347.md) · *markets*
 - [Toyota bows to Elliott in $38bn buyout battle](3223f235-8889-4b0b-92f1-2a0c911b554a.md) · *ft*
@@ -48,6 +49,7 @@
 - [UK regulator investigates hotel chains over data sharing](d0f6b9b5-794a-4485-a952-6dea02d99801.md) · *markets*
 - [Mark Carney and Narendra Modi target Canada-India trade deal by year-end](0a35bd03-46f7-429f-8279-c94c262c2584.md) · *ft*
 - [Backing war abroad has little electoral upside at home](e5def95f-de4f-40f4-a1ba-66a218c2e5cc.md) · *ft*
+- [Ares to inject £115mn into TalkTalk as potential bidders explore options](24a8b390-b4ad-4830-b0a9-5221c15c2fca.md) · *ft*
 - [What does a £3,400 apron say about modern feminism?](2cefe1a7-7822-4f09-99f9-d04859c39961.md) · *ft*
 - [Just how high could oil go?](374aa904-e942-46e7-9640-fea285ad0940.md) · *alphaville*
 - [‘Half of Dubai is booking’: expatriates drive to Oman and Saudi Arabia to find flights](7ecea3fe-295d-4592-abf2-206da6f6b8ca.md) · *ft*

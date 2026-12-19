@@ -1,6 +1,6 @@
 # 2026-03-23
 
-238 articles · [March 2026](../README.md)
+239 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,325](d16bba01-0e8f-4b06-bc7f-4874b3525249.md) · *ft*
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](025f3eb8-386d-4f17-95a6-7df65772020d.md) · *ft*
@@ -143,6 +143,7 @@
 - [Lionel Jospin, former French Socialist prime minister, dies at 88](7f6a2bba-2ba2-49f1-ae4d-635122c8301f.md) · *ft*
 - [The best tech for tricking out your home office](8fd7a3ea-d1cc-4101-b53b-84353132fe2c.md) · *technology*
 - [US looks to invite Belarus president Alexander Lukashenko to White House](69675c86-d1ff-4bbf-a55a-a480421bd165.md) · *ft*
+- [Netanyahu is gambling with Israel’s future](4e35167f-a7c2-4d4e-b2e4-cc9d863eec2d.md) · *ft*
 - [Four Nations Chess League heads for climax as 12-year-old bids for master title record](9d9f9356-2413-424b-9aaf-2df6f968478a.md) · *ft*
 - [How attacks on ‘most-favoured nation’ weaken the unfavoured WTO](1878b49a-ebda-40f4-82a4-2aa7c485691f.md) · *ft*
 - [OnlyFans owner Leonid Radvinsky dies at 43](3451dc9c-dc09-435e-b32e-8e6feed87ab3.md) · *technology*

@@ -1,29 +1,56 @@
 # 2026-08-24
 
-33 articles · [August 2026](../README.md)
+63 articles · [August 2026](../README.md)
 
 - [Letter: It’s odd how we wish robots to look and behave like us](a65a10ae-d6ce-4808-b82a-36e23633f973.md) · *ft*
 - [Letter: Scots regeneration tool that England is now adopting](73379880-7772-4915-918e-2380f7e6ddf0.md) · *ft*
+- [Letter: The Commonwealth should call out Zambia](3ad8e23d-b830-4507-be18-e13f487eed65.md) · *ft*
+- [Letter: Peruvian anchovies and Nixon’s run-in with El Niño](31984f2c-99eb-4ec0-a6f6-93711927c9f5.md) · *ft*
+- [Letter: Woke used to mean being alert to prejudice and discrimination](cf479de9-8377-4e94-8941-535495027192.md) · *ft*
 - [Shein seeks $27bn valuation from Hong Kong IPO](1d310566-94ee-48e2-acfa-25de646fc41a.md) · *equities*
 - [Warsh heads to Jackson Hole as economic worries mount](fbf5757e-dd16-4861-b37e-907f570403d6.md) · *ft*
+- [Germany must ditch doubts over private capital, says investment tsar](7c88554e-8e08-4d9e-a696-daeb82817876.md) · *ft*
+- [African nations join the space race](fb2e6718-161c-4f40-8a98-983dc61d1ab2.md) · *ft*
 - [US widens AI-driven investment gap with Europe](77b94c4a-4b4b-4983-9138-7db6926150f4.md) · *technology*
+- [My summer without running water](5319217c-77de-47ad-a5cc-1c46fb70e7b9.md) · *ft*
 - [UBS concern over private markets push by manager of $1bn sustainable finance fund](d6e40d1a-8d0c-44da-befb-9ed35de38f8a.md) · *markets*
+- [Hanneli Rupert, the Richemont scion building a Davos for craft](fd0353fe-f401-4c3a-aef7-54340e3b1b42.md) · *ft*
+- [Where Venice Film Festival insiders go after the credits roll](7850481c-2eec-4288-8051-a4dfa05b8e5b.md) · *ft*
+- [Black September by Sandro Veronesi — a boy’s own story](04084806-e573-4281-b935-1ac9a73cbf9f.md) · *ft*
+- [How climate is driving new geostrategy](4a26bc38-1634-4804-81f7-11124c1e3008.md) · *ft*
 - [A ‘democratised’ financial crisis is still a crisis](f3f51071-3c6e-49ee-a984-92d8d7af99b2.md) · *markets*
 - [Shell draws Exxon interest in $8bn US chemical assets sale](d6f1eb66-1684-4b4f-8e4f-cc429d5dd4b0.md) · *markets*
 - [AI is coming for your glasses](3f25f892-2de2-40e6-9592-a7ac18682c6c.md) · *technology*
 - [UK statistics agency turns to AI to cut costs and improve data](b153db68-a361-4217-9cc5-b766a15c1922.md) · *technology*
+- [Transcript: Warsh heads to Jackson Hole as economic worries mount](29ecbe80-c4a6-4a92-94ff-40977f6bf325.md) · *ft*
+- [Singapore offers parents $55,000 in effort to boost birth rates](5eda0f29-259a-4aeb-b845-15646473fa55.md) · *ft*
 - [Analysts’ views: forecasters continue to see Fed and Bank of England on hold this year](35c2bdcf-110e-456a-a3c1-ba973837b9b9.md) · *ft*
+- [KPMG Australia cuts hundreds of workers and partner pay after audit scandal](3e747114-ed56-488b-bd17-1763d2d57d69.md) · *ft*
 - [The great re-equitisation and the dollar](7f8574f5-f909-4226-b96f-5d5d9a5f0798.md) · *unhedged*
+- [Thames Water creditors plan board shake-up if utility avoids nationalisation](f160c7b8-d322-4b5f-b5c9-f6861c62e3db.md) · *ft*
 - [FTAV’s further reading](edeb19be-e89c-4f86-8a9f-8875dfa4817e.md) · *alphaville*
 - [Bitcoin is great (for systemic theft of aid money)](38d95298-8b9b-486a-96d3-0c6616972abb.md) · *alphaville*
+- [Policing needs independence — but politicians must still set priorities](7fbcf7e0-7a44-4b07-9ea1-f16b5f4946e7.md) · *ft*
 - [Hedge fund Saba takes on Baillie Gifford in new board battle](9425f056-89c0-4a6b-80c7-0de6c527d916.md) · *markets*
 - [Iran threatens 46 ships in Strait of Hormuz transit crackdown](9ebcd1d7-9959-468b-af96-987ef5bf83a8.md) · *markets*
+- [The new world order? Every man for himself](2e51b70d-fc3c-4bd5-be08-9c4dd46dca32.md) · *ft*
+- [60 years of the Notting Hill Carnival – a soundtrack](cfa26a77-d8d2-4e0c-a374-546642b440be.md) · *ft*
+- [South American trade bloc mounts dealmaking push](ec7c91bb-358b-44ad-bced-8c901f7339e2.md) · *ft*
 - [Chess: Wesley So wins over $100,000 at Sinquefield Cup despite nine draws in a row](bfb3feda-4bd7-4207-ad5b-e20a402f0907.md) · *ft*
+- [Hang Time review — Zora Howard’s powerful play depicts the brutality of racial violence](3502f8f2-ea3e-49d5-ac28-84686dddcd5f.md) · *ft*
+- [Cold Sunset — the entertaining return of William Boyd’s reluctant spy](f1727461-4923-4893-a625-8c63a0714d2a.md) · *ft*
+- [Ukraine hits Russia’s second-largest online retailer](353032d0-4031-40fe-83ab-958d473401f0.md) · *ft*
 - [An offer Canada could only refuse](c806d2ce-efed-47a0-9abb-508e218b62b5.md) · *ft*
 - [Harry Potter and the risk of geopolitics](02c73478-c32b-44e5-baab-f81b9db98f04.md) · *alphaville*
+- [French finance minister warns tax on big businesses may be extended](91b3e407-daca-40b3-8572-47cf3de9dd1a.md) · *ft*
+- [Revisiting the Lockerbie bombing, 37 years later](895d08d0-5cb9-45f4-9a90-cbfdd164a0dd.md) · *ft*
+- [High asset prices, not low interest rates, are driving inflation](7a9f5756-bf18-4a42-80d1-653c955447aa.md) · *ft*
+- [US plans nuclear-powered merchant fleet to challenge China’s shipbuilding dominance](bb60f5f1-bf4c-439e-b78b-3b018062c400.md) · *ft*
 - [Reform UK’s ‘Farage Fest’ went ahead without permission from council](21190130-bb8e-460e-b64c-ef1532f6c673.md) · *ft*
 - [As dieters slim down, protein prices bulk up](34c145b1-651a-4725-a65f-ea594a49ea06.md) · *markets*
+- [Donald Trump says US to increase tariffs on Canadian cars to 50%](52978bad-2b91-41e3-be94-7fb6776fbb91.md) · *ft*
 - [How Shein’s IPO lost its shine](5c8aaa6d-5170-4688-beeb-f1319e5ff29e.md) · *markets*
+- [Canadian businesses fear ‘vortex of downward pressures’ from Donald Trump’s tariffs](7522bdde-49f8-4bf0-a930-6591b40eb5e4.md) · *ft*
 - [Shipping industry warns small battery exemption increases fire risk on vessels](2efb4e7f-9091-4d3a-9e9c-7ac54c06c328.md) · *ft*
 - [Haribo Kimchi theatre review — four-course Korean meal doubles as a quirky exploration of memory and home](9ac24e8d-b237-4eb3-bd45-33a8d1001daf.md) · *ft*
 - [Meloni wants a snap election to hide her economic failures](dcf20385-21a5-4328-9bc6-98a666caaaf6.md) · *ft*
@@ -32,6 +59,9 @@
 - [Treasury market interventions are only a band-aid](d6c9e705-ef30-4896-880b-8e88941e0f58.md) · *markets*
 - [Andy Burnham rules out early election as he admits UK faces ‘challenging’ financial outlook](b0b233bd-882b-43a9-b55f-e2cf33ec09b7.md) · *ft*
 - [Scott Bessent threatens Iran’s economic partners with more sanctions](67c74e64-5c37-4a5d-ae6c-d3c002f99628.md) · *ft*
+- [Andy Burnham compromises on council homes plan](ab1a870c-4b98-46c0-a2ad-5d149defeb0f.md) · *ft*
+- [First Brands forced into liquidation by bankruptcy court](0ed63607-bf79-41d5-8052-f78eeae99d61.md) · *ft*
+- [Morgan Stanley and Schroders back Australia’s largest venture capital round](fc1581cc-c5e4-47e8-ab38-1d2946aafac9.md) · *ft*
 - [FirstFT: China warns US it could retaliate over Iran sanctions](5162b0a3-e7b1-460d-95a0-9a8e27eddb5a.md) · *ft*
 - [SEC subpoenas Wall Street banks over Situational Awareness](c36d4e57-1ea2-47a5-8f6d-f390369aedc4.md) · *markets*
 - [Shein’s IPO pitch should be more Meta than H&M](0feb9a1f-a66a-45cf-a90d-bf0b43ab97bf.md) · *lex*

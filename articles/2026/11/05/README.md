@@ -1,14 +1,18 @@
 # 2026-11-05
 
-43 articles · [November 2026](../README.md)
+62 articles · [November 2026](../README.md)
 
 - [China’s critical minerals dominance leaves UK ‘dangerously exposed’, MPs warn](9d1f6829-6385-491e-8561-2afd02489190.md) · *markets*
 - [Copper is booming but not everyone is striking gold](6c4d1285-535d-4e86-895b-afddd1d15491.md) · *markets*
+- [Letter: Weil Gotshal piece mistakes symptoms for the disease](dce91f96-08ee-499d-bc2e-ed8961102d7b.md) · *ft*
+- [Australian department store chain enters administration after 188 years](271a287d-2585-42aa-9dc8-4760b979c825.md) · *ft*
 - [China blocks SoftBank’s $5.4bn takeover of ABB’s robotics division](f10c3e24-45e4-47ff-bde2-24a8de90aec4.md) · *technology*
+- [Transcript: Bill Gates — AI bioweapons ‘could be worse than Covid’](b1e5962d-cb53-4baa-9701-0224c221129f.md) · *ft*
 - [Asian tech stocks slide on post-midterm AI fears](21755495-c68a-45a9-90d8-64f698cd1952.md) · *equities*
 - [How will the Democrats’ sweep shape policy and markets?](d0f7a709-3c57-4cd4-8467-4516a58d9749.md) · *markets*
 - [Building a UK answer to Anthropic requires more than tax relief](23fa78e3-7be3-46e1-9ae2-8e0656e1f3d5.md) · *lex*
 - [Morning in America, twilight in the markets](d21e2a87-191b-447d-b81b-edcf7bc2f007.md) · *equities*
+- [UK inflation to peak at 4.4% in 2027, according to FT survey of economists](aa340415-ef92-45f3-a145-6b05f6aac9cb.md) · *ft*
 - [A&O Shearman invests $1.1bn in AI](b832654a-79d1-4db0-9de8-d1a65251539d.md) · *technology*
 - [Russia deepened Iran support with missile launcher deal](19ec7782-9f22-4101-ba55-da88860310bc.md) · *technology*
 - [Thieves revealed how feeble my digital defences were](5a7fe0b8-07f0-4c29-b19a-1480b1978778.md) · *technology*
@@ -19,21 +23,34 @@
 - [Markets surf the blue wave](04094401-1966-4bc1-8aa7-b91ea8bf680c.md) · *unhedged*
 - [China’s ‘swarm’ strategy for the space race](9f5f8b20-8e6c-4332-a137-3193a2137d85.md) · *technology*
 - [Taiwan’s chipmakers shine brightest in living memory](55cfdc9f-e465-4969-b8a5-f0cc52f43550.md) · *technology*
+- [Rheinmetall shares fall 17% as it cuts sales forecast after deal delay](4d0c5a48-3ef7-494d-baf8-063ef9edb2e5.md) · *ft*
 - [Sony profits supercharged by new Spider-Man movie](d72fad65-f3dd-4a32-a9fb-4792d9a99bb6.md) · *technology*
 - [Wall Street bets Democratic sweep will empower moderates in Washington](18739027-d5cc-4e18-825e-d43ac7d1ef9f.md) · *markets*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](24d6ef6a-5fe7-4f82-a7e4-90a34b8db704.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](290cf85b-6d95-4c79-af9b-e2a3d79072f6.md) · *markets*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](3565f8af-e868-4a23-8c52-f74e4d015cbb.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](9b9fcb57-c56d-4434-b141-c0a6ae3b5f7c.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](eda66ebc-45ef-4034-ae85-59a5444a79ab.md) · *ft*
 - [European stocks overtake Wall Street following Democratic sweep](1ca182d6-8d16-4ddb-98fb-cf933b4c3073.md) · *equities*
 - [Democratic landslide raises big questions for US energy policy](bdf4430c-5514-433a-ba04-67b0f9cf0de9.md) · *markets*
 - [German government close to buying half of tank maker KNDS](198d3d9d-b7d4-4c3a-884e-ad7b4e359dfa.md) · *markets*
 - [The AI Shift: What’s the real ROI for AI?](ed9ea00a-cc98-4b12-a300-794dcf1a11cb.md) · *technology*
 - [The onward march of cognitive capitalism](dd91306a-f3cf-43cc-baf2-9a9134fb92c4.md) · *technology*
 - [Battle-tested European drone maker takes step towards €7bn IPO](58106ce0-31ec-4814-b1b4-bba34778e9e7.md) · *markets*
+- [Can a veteran defender of the UAE’s record lead the UN?](145d971b-d8bc-451c-8187-60155442983b.md) · *ft*
 - [Consultancies show that graduates can actually benefit from the rise of AI](fce32d1c-cff0-4c32-95ed-bdca21e8cda5.md) · *lex*
 - [Crude awakening: how oil has fuelled 150 years of conflict](9c6a400c-2207-4b68-8fda-080f1cc30260.md) · *markets*
 - [French bank Crédit Mutuel Arkéa seeks to recover funds after €100mn hack](3f6ef089-f478-4d00-a080-21a88ffd721b.md) · *markets*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](28d17ec1-d013-465c-9197-2019034f4f80.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](52dc2bc1-8e24-422f-af19-e133bfd76434.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](66e2453a-4629-46d7-8e32-4cb47a35f1e1.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](78b7ea36-6484-452c-a5cb-f5479efad0c8.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](7c6ceb4f-d7b1-49ec-9047-0e2e4cd2615c.md) · *equities*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](81968167-4c42-4ada-8796-a92f5bd1c8ae.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](a3f7a2e5-9f51-41af-83b8-2bf36ebb4183.md) · *ft*
 - [‘This time feels different’](58e795a0-af3e-4d49-85b8-d075bde1e358.md) · *alphaville*
 - [AI backlash threatens trillion-dollar data centre boom, say tech leaders](32fd4450-5880-437d-9bd9-df13289ada24.md) · *technology*
+- [Renewable energy groups boosted by ‘clarity’ of US election results](3066017e-996c-4689-9bd8-021eb70b99ac.md) · *ft*
 - [Top private equity dealmaker to quit UK for Greece](6f36556a-01e4-4767-b75d-806cee8e2a06.md) · *markets*
 - [So, about that Anthropic IPO . . .](2fbd60ee-060a-4957-b9c5-3b5a0ce88e1a.md) · *alphaville*
 - [Farewell to ‘SI’, an initialism gone before its time](a66657a8-c77a-4e67-b392-10d0904f31b6.md) · *lex*
@@ -42,6 +59,8 @@
 - [UK prepares to extend Palantir’s NHS contract as it draws up plans for potential replacement](bd35cc23-9c24-4ac5-8754-76ed8dd0c264.md) · *technology*
 - [Tech leaders need an urgent rethink of their political strategy](6b64ea5b-48c3-474f-944b-845163db9b40.md) · *technology*
 - [Hedge fund Walleye hands back capital as it slims down equity business](fb02c333-a439-4acd-b0b6-e50633ce863e.md) · *equities*
+- [Wall Street mega-donors clobbered by Democratic sweep](1338f6b6-81b1-478b-9807-5cfe1fc39113.md) · *ft*
 - [Will Democrats stall the AI boom?](5dedb9bf-bd12-4956-b2b7-ce968e1e1371.md) · *technology*
 - [Wall Street sheds $3.2tn as Democratic midterm sweep triggers brutal AI rout](3d079b3d-580d-400b-bf9c-56af6a08f60f.md) · *equities*
 - [Taking stock of tumbling stocks](77afb479-14ce-4ede-80a6-cc10eb5d9ef4.md) · *equities*
+- [Job adverts will have to publish salaries, ministers say](6a1b17dd-3da2-410b-b64e-fbf111e40336.md) · *ft*

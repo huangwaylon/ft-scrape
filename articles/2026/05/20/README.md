@@ -1,10 +1,15 @@
 # 2026-05-20
 
-88 articles · [May 2026](../README.md)
+112 articles · [May 2026](../README.md)
 
 - [Elon Musk loses lawsuit against Sam Altman](089dc632-4945-4769-8ae8-3740e6297673.md) · *ft*
 - [US to cut troops in Europe](d9b05d2b-7d61-4787-ba3e-f7e3c56fa2f4.md) · *ft*
+- [Letter: Austria is of course completely landlocked](a5ba5533-fd66-43b0-9ab2-0fa853ac9892.md) · *ft*
+- [Letter: Leave electoral reform to parliament, not a plebiscite](8fb47a30-1841-4ec9-84aa-fa491b1426b8.md) · *ft*
+- [Letter: British Steel — the blunt truth](b68a9c25-446c-412c-bb56-036007601873.md) · *ft*
 - [Letter: Metals supply chains — why they’re really security assets](14aaca31-3a3a-434a-a552-1dab30b158a2.md) · *ft*
+- [Letter: New EU consumer rules are not just America’s concern](a2ab35b8-9710-4a9a-8d57-d3bc99785508.md) · *ft*
+- [Letter: A football chair’s gesture that probably backfired](a5944925-19da-4e11-9165-70cdc670f359.md) · *ft*
 - [Letter: I told her ‘get a landline with an answer machine’](8cb08d26-7693-4b97-aa0f-2a526aeb332c.md) · *ft*
 - [Letter: China’s ambitions for its currency need to be taken seriously](bafe1a30-4331-4b56-9c4b-7c9347982447.md) · *ft*
 - [China’s Xi Jinping warns of ‘law of the jungle’ at summit with Vladimir Putin](abe198be-ddfb-41fa-902c-6d80b13bcece.md) · *ft*
@@ -22,6 +27,7 @@
 - [For London’s best live music, go to church](cfc2c976-b8d1-4348-a0f6-aff89334ec5c.md) · *ft*
 - [Ask a stylist: What are the best smart summer hats?](3e43c2aa-9ca2-4172-8513-649ffde9d757.md) · *ft*
 - [The Russian-born entrepreneur shaking up European rearmament](730c8fca-2f51-49b3-9991-7b956ba443fb.md) · *ft*
+- [Nato allies press US for clarity on troop cuts in Europe](fd524192-d96c-4014-802f-bd2937469edb.md) · *ft*
 - [London’s economy loses its lustre](1a3d44fa-a4dc-42d5-808a-fbc0aa254f95.md) · *ft*
 - [The impossible maths of the AI boom](32bf8935-8d21-4689-ae34-8b4d3d5f6d93.md) · *markets*
 - [Hg spins out €500mn of assets from €19bn software group Visma](766353e4-709b-4621-bd26-125580d00400.md) · *markets*
@@ -32,10 +38,14 @@
 - [Maximum Pleasure Guaranteed TV review — sex work scam spirals into a pulpy murder mystery](a0d4f032-c4c9-4fc5-b6c4-5883c88237f3.md) · *ft*
 - [NHS to trial alternatives to GP-issued ‘sick notes’](90776c6f-5c74-4222-9424-dc3da6487540.md) · *ft*
 - [Can geoengineering avert a climate catastrophe?](e36fbb4b-9842-4805-897c-2a73a78665d9.md) · *ft*
+- [A guide to ‘greedflation’](fecab86c-58c6-4ef5-989b-3c11b79f7a9b.md) · *ft*
+- [Chelsea Flower Show: the good, the bad (and the forgettable)](b84f3153-ca46-4d3f-8dda-24de60600f44.md) · *ft*
 - [The energy crisis may just be starting](fb290ca1-4fa0-4309-b406-8c850d0b2449.md) · *markets*
 - [Big Europe and Asian private equity health funds merge to defy AI disruption](4da49f68-6a8d-4e1a-a933-abe10c185ff7.md) · *markets*
 - [UK housebuilders suffer £8bn hit from Iran war](15d4a500-461c-40fe-954a-2be433a36e92.md) · *markets*
+- [David Sainsbury’s £90mn gift heralds a boom in museum mega-donations](03ef996a-1194-4c6e-9045-1e118ddb2939.md) · *ft*
 - [Merger spirits could lift the UK’s languishing mid-caps](a0709307-b374-44fc-8b6a-7ae0bc6ce43e.md) · *markets*
+- [Recipe: A go-to chicken marinade for barbecue bliss](cad003f8-5150-44d5-ae40-07546aef2bbf.md) · *ft*
 - [Marc Rowan accused of misusing Apollo resources for political work](249d8d43-4a75-4c5e-b368-f0cc9c0e1869.md) · *markets*
 - [EU mulls Angela Merkel or Mario Draghi as possible Vladimir Putin whisperer](1dc0f6c9-d06f-404b-ba5b-3cf2588bd467.md) · *ft*
 - [Stock investors are high on hope and low on cash](6b4324db-cdda-440f-8360-0166873f5058.md) · *markets*
@@ -47,33 +57,43 @@
 - [Why the BoE will not ride to the rescue in gilts](5b13edda-6455-498a-8320-a6127b42dab6.md) · *unhedged*
 - [FTAV’s further reading](1e082551-7145-4c71-8c65-dd67632e9ace.md) · *alphaville*
 - [UK inflation falls to 2.8% in April despite Middle East energy shock](0f1c652e-9d44-462f-9b35-9146403beddb.md) · *ft*
+- [Transcript: AI Labs — Sam Altman may make or break OpenAI](ef571ba5-bb7a-4296-819f-4f6077884e9f.md) · *ft*
 - [Deputy UK ambassador to Washington leaves post suddenly](cd4fc295-5e45-4bf7-8081-83d31a921936.md) · *ft*
 - [Commodities powerhouse Indonesia to tighten export controls](ff05fd54-9c36-4fcd-b277-64216609b4d1.md) · *markets*
 - [Jaguar Land Rover plans to develop vehicles in US with Stellantis](96fb2964-e3c8-4a47-8fa9-a6a5543a8dda.md) · *ft*
 - [Euro stablecoin project gains backing of 37 banks](49d1dd42-2450-4f8e-bd4d-dcda5f1a6b01.md) · *markets*
+- [April CPI undershoots Bank of England expectations](d131274d-4c94-40b4-9e73-e627d04c5478.md) · *ft*
+- [M&S boss slams ‘preposterous’ proposal to cap food prices](5636cd5e-2c9e-46e8-97de-e349e241dae8.md) · *ft*
 - [UK eases sanctions on Russian oil refined into jet fuel and diesel](60068372-a271-429f-8b31-ed18f0d3e10f.md) · *markets*
 - [Europe’s biggest office deal since 2022 collapses](56a57f36-dae2-4413-ba18-2a081ad7ef6c.md) · *ft*
 - [China banned Nvidia’s gaming chip during Jensen Huang’s visit](a30c3dd5-9383-4606-a649-fdf19c41c308.md) · *technology*
+- [StanChart does damage control after boss calls staff ‘lower-value human capital’](d022680e-f769-47c6-ae90-b1ff8a802dce.md) · *ft*
 - [Policies that changed Britain for the better](1fa49221-d6f3-4ecc-8195-e86c23ac1a98.md) · *ft*
+- [Transcript: The deal that put the dollar at the centre of the world](79d22584-e25b-48b7-b3e5-963f55dc1543.md) · *gillian-tett*
 - [Indonesia is at a perpendicular intersection of two different roads](9c967e78-4693-4726-800d-3d43f7d422e7.md) · *alphaville*
 - [Oil drops nearly 6% as two China-bound supertankers cross Strait of Hormuz](110b9bb3-ec4f-460d-bfe6-4ffae9a2e945.md) · *markets*
 - [Camping tech to conquer the great outdoors](3581f827-5c15-47f0-97f0-036e77d73c2a.md) · *technology*
+- [Pop your cherry: the fruit that’s in every drink this season](cd5ff4af-9820-4236-8a20-7ce94da8d0ac.md) · *ft*
 - [How can we ensure our children inherit equal amounts?](12b251f5-f616-4dd2-9b79-4765d5adec31.md) · *ft*
 - [Swiss finance faces some awkward questions](20d9a705-5a6e-4144-881b-3f83056b67f1.md) · *markets*
 - [Care theatre review — a bleak study of old age finds meaning in the minutiae](bc20468b-912c-48ce-8bfd-b796bd04ef54.md) · *ft*
 - [Rachel Reeves drops push for food price cap after retail backlash](636b9473-0488-4d72-98ae-55ff008d7221.md) · *ft*
 - [The oil shock is coming for America](77ee10cd-b885-4ca5-bdbd-b58c7dcff166.md) · *markets*
 - [Macron’s former chief of staff approved as new Bank of France governor](df00739d-7178-4a80-b9b2-80374114417b.md) · *ft*
+- [Labour has all too clear a vision](4bf7b4e9-7b34-464f-b9a8-52221621c23c.md) · *ft*
+- [Keir Starmer’s team was updated on think-tank’s investigation into journalists](9c56d2ce-fa55-40a9-a376-00e03bb29115.md) · *ft*
 - [Israeli lawmakers advance bill paving way for elections](58ea5761-aa4a-4098-b657-67d8716d9b77.md) · *ft*
 - [Top London barrister evaded nearly £2mn in tax, court told](a97b81ff-bffe-4cca-99f3-5eb5ff309af1.md) · *ft*
 - [Airbus open to two-fighter jet solution amid impasse with France’s Dassault](f3b1978f-e6ed-48b8-b17a-0fbafed2f205.md) · *ft*
 - [Italy’s biggest bank explores bid for Spanish wealth manager](5e5f3756-3485-40e1-bfa6-092147169f9e.md) · *ft*
 - [Judge probing billionaire Mango founder’s death points to son’s money ‘obsession’](5a344fed-5912-4419-b9d0-c252c3df0b6b.md) · *ft*
 - [The Arctic’s vanishing caribou](884c848a-d682-4ca9-a3a2-5cbe1bfe4710.md) · *ft*
+- [Our Land — a stunning documentary about the ever more inaccessible English countryside](4789f696-5227-4df7-8796-dcf77f9c956f.md) · *ft*
 - [Celebrate your looming obsolescence with our new ‘lower-value human capital’ merch](cce204a5-76fd-4f73-be1f-5dff1582eb77.md) · *alphaville*
 - [Barney Frank, US congressman, 1940-2026](55de23a5-a7c0-4010-b028-2ae2770bf70b.md) · *ft*
 - [Blackstone’s $5bn data centre plan melds creativity and necessity](c7a38667-a59c-42ce-9c22-5222e06b1737.md) · *markets*
 - [This young soprano is the discovery of the evening in Tancredi at Rome’s Teatro dell’Opera](18754373-9749-4a53-beb3-7adcc6f45ab9.md) · *ft*
+- [UK confirms Gulf trade deal in boost for service industries](7c08f1c9-0d5f-44f4-899f-bf922005aefa.md) · *ft*
 - [AI’s adoption problem](d98ad84d-67b6-4d23-9714-5973158ede24.md) · *technology*
 - [Outsider Everywhere — Witold Gombrowicz’s exile in Argentina](425d65a8-1d88-4f7f-ac74-bc3860212a44.md) · *ft*
 - [OpenAI readies IPO filing to list as soon as September](028a169f-cd1c-438b-b50d-df4af6297318.md) · *markets*
@@ -84,9 +104,13 @@
 - [Farage, crypto and the £5mn gift](316da2e5-6978-4d5a-ab54-c97b5c352de9.md) · *markets*
 - [US charges Cuba’s former president Raúl Castro with murder](5e5e7ec7-247c-40f0-a5b4-c60893785496.md) · *ft*
 - [Many Fed officials called for central bank to drop rate-cut signal in April](f3479045-f853-4ddf-b79f-a4ce7ee70bd3.md) · *ft*
+- [Former Austrian intelligence official is convicted of spying for Russia](2e5c3f99-47f3-432b-b30c-7ae7800a1909.md) · *ft*
+- [Minutes reveal more hawkishness than previously thought at Fed’s April meeting](4af468f5-66f7-4fa9-a030-749087000229.md) · *ft*
 - [Nvidia fails to dazzle investors despite lifting dividends](a7aa26d1-1bad-407f-8bff-4ae491cb8ce0.md) · *technology*
 - [Elon Musk’s SpaceX sets out plans for biggest IPO in history](c9713173-6bf4-4406-8152-ae010898ac75.md) · *markets*
 - [US state department watchdog investigates Gaza Humanitarian Foundation](ff2c906a-9575-434e-a72a-086fac1faa86.md) · *ft*
 - [SpaceX is all ’trucked up](f4bc7df8-8559-41f6-a599-84885b522883.md) · *alphaville*
 - [FirstFT: SpaceX lays out plan for biggest IPO in history](51e089e9-b195-4b4c-ab9e-913513aaa137.md) · *martin-wolf*
+- [Reeves cuts food tariffs and children’s bus fares in cost of living plan](3694c56b-3f79-4a06-bdfb-09220e2083bb.md) · *ft*
 - [FT Crossword: Number 18,378](cfa594f3-6ebe-458e-9ba3-4f4328a03c91.md) · *ft*
+- [Pentagon official’s Beijing visit in doubt over $14bn US arms package for Taiwan](aecf40c9-fb61-4958-ae6b-14a471cad680.md) · *ft*

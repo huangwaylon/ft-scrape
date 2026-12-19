@@ -1,6 +1,6 @@
 # 2026-10-13
 
-33 articles · [October 2026](../README.md)
+53 articles · [October 2026](../README.md)
 
 - [China faces uphill battle to wean tech firms off Nvidia chips](9dbd99db-6b0c-43bd-b7be-849f129df098.md) · *technology*
 - [IMF upgrades outlook for UK as AI drives growth spurt](4a7a7282-74a5-4d12-8294-6dd0d4802d88.md) · *technology*
@@ -8,11 +8,15 @@
 - [Sulphur scramble poses latest threat to global food prices](e4ad9ed5-76e0-435c-a46f-6fe53ab1cedf.md) · *markets*
 - [Biotech start-ups turn to reverse mergers to fast-track listings](987c9d16-f77c-4307-a9a8-66d67da5f658.md) · *markets*
 - [Will Accenture survive or thrive in the age of AI?](15ae6a2e-6010-4d78-a752-2eeeca1e1c55.md) · *technology*
+- [Lee Krasner and Jackson Pollock — a marriage that sustained and constrained](62c98c67-c646-4642-b6be-2b701c071ee7.md) · *ft*
+- [The best gilets for finance bros](f01b8a11-559f-4a65-a642-246b78bbdd93.md) · *ft*
 - [Criminals could walk free without controls on AI use, police watchdog warns](2caa52e1-637a-4934-802e-418b649b4c12.md) · *technology*
 - [HR doesn’t need to be the CIA](16e1d29b-3680-4712-b8e7-ed4a4125041a.md) · *technology*
 - [UK chances of keeping £3.8bn bitcoin haul rise after High Court ruling](bbe24952-d66f-480e-b0a8-94339d75bc48.md) · *markets*
 - [Trump’s loan to a US defence start-up adds to Wall Street’s war chest too](e3b31db9-5fe2-4ce8-a1f4-0327c69900a8.md) · *lex*
+- [How BT’s TalkTalk swoop left broadband rivals fuming](39da2672-e57a-41aa-8f03-970ae37d88a6.md) · *ft*
 - [Investors brave US Treasury rout to lock in highest yields in decades](6fa735a2-a590-4461-b092-920ba489e7a8.md) · *markets*
+- [‘A game of snakes and ladders’](15eac7b8-df53-41f4-bf51-bc28225eec51.md) · *ft*
 - [Rising Treasury bill issuance puts pressure on short-term rates](f5ca22c7-8340-4189-8c40-224a1e16c5ef.md) · *markets*
 - [How Michael Woodford made modern macro relevant to central bankers](0c821d3e-241f-46a9-a54b-e0d0cf8ee4cf.md) · *alphaville*
 - [FTAV’s further reading](d0d8cfb8-ca9e-4d0d-a9cf-e3e4989a4694.md) · *alphaville*
@@ -22,6 +26,21 @@
 - [European gas hits Iran wartime high](787acc7e-f0d3-4552-a369-4b4c967e4ca5.md) · *markets*
 - [James Packer says Australia ‘tends to tear down’ entrepreneurs after Firmus fiasco](fccaa841-ffdb-4e59-b947-8ff1e1b40a7f.md) · *markets*
 - [CNN launches international streaming push as David Ellison takes control](1e190204-ebe8-48d7-936e-72835fc49742.md) · *technology*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](1ad98fb3-613c-4b58-9a50-f4e6cf50e19f.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](31013a96-577b-4552-a1a7-045c327b6343.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](3478e488-f611-41b5-8b98-99203d0f4e18.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](370674f6-726f-46c2-ae68-d64959f5d865.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](538c0a50-8f7a-41c4-a167-feff87fae160.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7fedb70a-a18c-40f2-a5ea-eac1487c615b.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](87b30cbf-106f-4592-8b93-45acb91c5708.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](8b0ce515-b028-4fe0-8227-245612e52fb3.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](8d2e6128-d3c8-4ac0-9391-fb2dd54b40f0.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](a78308a9-888d-47d6-ae7c-26b6c787d938.md) · *ft*
+- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](fb8cb293-a635-47eb-90ab-b98e65abac53.md) · *ft*
+- [Indonesia’s sweeping new halal rules spark business backlash](630328ea-829d-4e5f-a3a8-7ffc33946ef7.md) · *ft*
+- [How America’s dying coal industry found a lifeline in Trump’s White House](03e29a9f-1f03-46d0-9855-3b9d5081c29d.md) · *ft*
+- [Trump’s Latino vote starts to unravel](883fc906-7ca8-4395-b68a-000b79a270ee.md) · *ft*
+- [Higher Farm Ketchup is tasty, ethical – and tomato-free](4dca88d5-c1a3-46e9-8ca9-66627ff6166c.md) · *ft*
 - [Anthropic warns rogue AI agents may ‘self-replicate’ to hijack everyday devices](64aaa8d5-f26a-4b96-b8cf-0ef0c6fbe69e.md) · *technology*
 - [How governments spend money](c6a28cf5-cd3c-447b-ad79-dcc247fc6fdf.md) · *alphaville*
 - [Can energy help Mexico in trade talks with Trump?](73257952-844b-4f5f-a1cb-112ae9cb0249.md) · *markets*
@@ -35,3 +54,4 @@
 - [Mortgages, diesel and the US midterms](68bf1530-801b-4f1b-9673-d430841d2a0f.md) · *markets*
 - [Bank of America fined $1.2bn over money laundering failures](c08dd4a1-74a4-49f2-90f7-0857c6e87868.md) · *markets*
 - [US arrests Saudi employee of OpenAI for allegedly bugging its offices](2c3b583a-3ddc-4920-a350-9698c119435c.md) · *technology*
+- [FirstFT: Marine Le Pen gears up for EU fight](25c6e29b-f6e6-40a4-b9df-cd0883e9234f.md) · *martin-wolf*

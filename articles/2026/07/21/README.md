@@ -1,68 +1,130 @@
 # 2026-07-21
 
-64 articles · [July 2026](../README.md)
+126 articles · [July 2026](../README.md)
 
 - [Letter: AI can lend a hand, but it will struggle to replace one](0464934b-090e-4b3b-b2dc-f83ffd7456be.md) · *ft*
 - [Letter: ‘Buy now, pay later’ rules risk punishing consumers](e0a826e3-6b39-4b83-8451-4561f0d9a1de.md) · *ft*
+- [Letter: The true test of Italy’s electoral reform plan](bb4b1dd3-3be1-414c-8dc7-27bdd441b2ce.md) · *ft*
+- [2026 World Cup ends with Argentina losing to Spain](dd6bf146-d701-44ee-bd0c-63a28781adeb.md) · *ft*
 - [Nearly 100 US troops injured in 2 weeks since Iran war resumed](2e137205-df69-47a2-9674-2f4a9deec0d9.md) · *ft*
+- [Letter: Greenspan’s admission and the delicacy of security vetting](99302113-f53b-44a7-ad22-e9b841463a31.md) · *ft*
 - [Indian parliament starts session as student protests escalate](42b65531-8d64-445e-bfdf-0d593d4e8c54.md) · *martin-wolf*
 - [Pro-Trump Super Pac Maga Inc builds $400mn war chest ahead of midterms](c34f57ed-6c8e-4203-983b-6b619848cb3e.md) · *ft*
 - [Revolut to challenge Australia’s Big Four banks](b9746293-767e-44d5-a477-8ecb46414d65.md) · *markets*
+- [Why the dirty martini is London’s new It-girl drink](79dacf01-9463-4e99-9bc3-226cb9747f53.md) · *ft*
+- [Rich people hate giving up control, even if it means paying more tax](28715739-7fdb-4158-86bd-13516ce4c663.md) · *ft*
 - [Employees are scheduling fake meetings to make time for real work](029188a9-440b-42a5-af57-e80cbbad140c.md) · *ft*
 - [Czech central bank chief warns against joining Eurozone too early](30250901-234b-4b48-9402-ed03cf1ff6c8.md) · *markets*
+- [Why Canada isn’t listening to American whining in the wine wars](23a211e3-3db7-47ac-b185-06f506d44aed.md) · *ft*
+- [Biotech deals surge to record as fear of missing out grips Big Pharma](3778ec84-778f-4983-8ad9-85e7dbb5698d.md) · *ft*
 - [What do we do when the household appliances start chatting among themselves?](716d0651-6f1f-4215-9d98-96a5047539cd.md) · *technology*
 - [‘A wild west’: how one Swiss company aims to tame the botox boom](fe63e973-b720-4c9c-bbee-8a91290f1872.md) · *ft*
 - [AI is becoming a geopolitical weapon, warns EU digital chief](ccaf6c42-f94b-4afc-a063-7243b4fb78ed.md) · *technology*
+- [The factory on the front line of Europe’s economic battle with China](dcc76c2a-b463-4c9d-830b-58044b9967ea.md) · *ft*
 - [Gary Stevenson may have been Citi’s most profitable trader… in developed market foreign exchange](5c48b680-daf6-40d2-9522-ad997eb07b63.md) · *alphaville*
 - [Investors bet on AI drug discovery despite approval gap](d75ca6b2-46f5-4343-a364-21a4440f5197.md) · *technology*
 - [The fall of America’s farm superpower](8aa89209-dc0b-4678-9b6a-01029398b304.md) · *markets*
 - [Wear in the World: the hand-painted hats that madrileñas won’t holiday without](32caed4d-c6a6-43d8-aca8-bac7061678e8.md) · *ft*
 - [China weighs tighter export controls on AI models and chips](6049a031-9e9b-464c-97bb-414da04d5a6a.md) · *technology*
+- [Pointers for Burnham on what Britain really wants](c2b74307-569b-448b-a1e6-c73b64d7c90b.md) · *ft*
+- [The five fiscal challenges facing John Healey](c84bb208-127f-4d29-9f1a-a137ec3ba8d2.md) · *ft*
+- [The cult shoes of summer 2026](a7e0e18a-fb97-424d-a18c-bf2e1b60beb3.md) · *ft*
+- [Diageo chair hunts for drinks ‘heavyweights’ in board revamp](5a3fe135-9bdb-4c85-aac5-84b8494a016b.md) · *ft*
 - [The wealthy Londoners betting on a luxury retirement](98cc3d6e-fc41-4bf1-b3fa-ca4fac8dad31.md) · *ft*
 - [Psychedelic drugs are going mainstream](dd268ceb-e664-4e37-b304-e16dd5142946.md) · *lex*
 - [US authorities probe Mark Walter’s insurance empire](a8a14c7e-2b7f-4ded-a48d-efa3338ff4ba.md) · *ft*
 - [Tom Hayes says UBS’s ‘Project Chocolate’ probe shows he was targeted from outset](35bc9320-0232-4d9e-95f4-d81d2e36d6fd.md) · *markets*
+- [Transcript: UK chancellor John Healey inherits tricky finances](8fb20e1f-5c74-4362-a7a1-2ef0410bc27e.md) · *ft*
 - [Linklaters partners handed record £2.5mn payday as Asia business booms](7622bdcb-6106-4d98-a802-addcd49243fa.md) · *ft*
+- [State Ballet of Georgia, Swan Lake review — impeccably rehearsed yet underpowered](b60c00f5-284b-42fd-a02c-067d02be7d6f.md) · *ft*
+- [Ride or Die review — Hannah Waddingham and Octavia Spencer dodge assassins and husbands](77d05e9d-0946-4c7a-86a0-a7c73f56e71c.md) · *ft*
 - [UK chancellor John Healey inherits tricky finances](45ef8443-e5ab-4c61-aed2-e646cb8dc285.md) · *ft*
 - [FTAV’s further reading](c86cb049-5fc1-4ed0-a9c3-2fce8d6a44a7.md) · *alphaville*
 - [EU tech tsar spars with justice chief over new online rule book](7ab44cbc-95cd-4c4e-835c-bf5a58c82b53.md) · *technology*
 - [Adnoc to invest in $6.2bn natural gas schemes as UAE bids for self-sufficiency](9384bfba-55d3-4280-b8a0-85f7cdbeeb5c.md) · *markets*
 - [Broken valuation metrics?](552e32c1-a75a-40fe-a5af-2eba0bebff31.md) · *unhedged*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](0256a57c-0deb-45b8-a681-2a818b979002.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](22d21b0e-05e7-451e-8f2f-897cdd370914.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](274adcd2-98ae-44a0-b7d3-aa40f1cf757e.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](380e60ea-f674-44a3-95f7-1442727c16f8.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](4a11251c-cb16-40a8-8583-0925564cccbe.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](50711c37-cb17-4681-bb52-406cb5a53732.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](564d3fa3-2c4b-43e0-9fd7-4eff10b48277.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](63faac30-1b1b-40c3-ac1a-cf85732e7f6a.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](69e22e2e-9547-4afc-a05c-b5b9243b3cab.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](6e14f2a5-7de2-4514-95df-73fb78e1ef97.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](7700d94a-d204-439a-92c8-027f67320b73.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](78302fd2-ed81-42d5-9fc8-bf55fcf04b45.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](78427e09-00ac-4290-9ead-6d939f606f8c.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](7881a243-b0d3-490e-b50b-2df77098cee8.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](927bc747-0445-48f6-944f-8e8289b54de5.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](9a0ea823-cc63-43e3-a3d1-c184345e153e.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](9ebc34b4-661d-43a0-8f13-50019b07f557.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](a019d2bc-bf78-48a3-b971-4384006f27ca.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](b61d37a9-b2fa-4aff-b228-b43543578c4f.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](b7f5f976-add5-4da3-b03a-84833c9911e2.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](cf267bfe-c465-47c9-a8a9-83f3ea9def80.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](d250cb28-ce71-4e96-b55e-de93015f7ad6.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](e120a308-a5c1-4a27-bcde-ff908ef9831f.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](e1f0f68e-3862-41b8-8150-723aae18c985.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](ee039fba-682a-43fb-9dd2-467a5b294143.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](eea397f2-b38b-4313-be86-f14fe2566ab1.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](f32ffff4-495a-47c4-8a0c-20ee63e9a07a.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](fbc737e6-3351-4270-beb9-10e35e1435de.md) · *ft*
+- [Brazil faces unforgiving economics after election](d47f9b39-9e78-4034-97a2-1ca8e07e27e8.md) · *ft*
 - [Mitie agrees £3.1bn takeover by rival outsourcer OCS](aaee5340-68c3-40a3-840c-3bcbb88edd42.md) · *ft*
 - [Indian asset manager’s debut revives hopes for local IPO market](6320b91d-9eda-41ff-ae76-bb68a52886f9.md) · *markets*
+- [Julius Baer earnings rebound on early turnaround signs](da7084af-5ea5-4472-a1d4-98ffde38a061.md) · *ft*
+- [Continuity and change in Andy Burnham’s new cabinet](35e0aa44-e908-43a4-ad31-f4988f18bc9f.md) · *ft*
 - [Thames Water lenders to offer ‘golden share’ to UK government](da46f288-a9a4-443f-81e2-7b08a054b7b3.md) · *ft*
 - [UK wage growth continues to cool while unemployment rate steady](0423e995-9bfc-4d5f-95fe-c4961c737a52.md) · *ft*
+- [Berenberg alleges accounting manipulation designed to flatter profits](a4fff814-a4f9-4eb5-a774-e52dfe4d7bea.md) · *ft*
 - [Lack of UK jobs growth highlights challenges for Andy Burnham](2e017e40-216c-437d-af7a-ad68ef4fdd29.md) · *ft*
+- [Donald Trump prepares fresh tariff barrage with 10% levies set to expire](c31cdab6-b2cf-4754-9c84-73c3c848bcb3.md) · *ft*
+- [How does she get that glow?](af3e4fb1-f722-4488-a890-e12e0ec8078b.md) · *ft*
 - [Pension funds may regret benchmarking their PE portfolios to stonks](56f4d21f-42b8-45c0-be1a-c168709c8413.md) · *alphaville*
 - [National Grid taps into US AI power boom](39f4842b-7389-485c-9d28-1a199607e56b.md) · *markets*
+- [Why the world trusts China more than America](f3ad032f-3c06-4ed4-82e2-7c2e5e68af26.md) · *ft*
+- [Japan is flirting with its own Liz Truss moment](da400e66-8dbe-4e97-ab89-ab55a90d98cf.md) · *ft*
+- [Novo Nordisk sues Eli Lilly over ‘deliberately false’ weight-loss drug ads](812d7feb-34d6-4f0f-8193-b037aee7ec86.md) · *ft*
+- [How we made it: China’s air pollution clean-up — and the rebound](7235e7c3-d185-4d74-b60c-2bd573491341.md) · *ft*
 - [Six foolish mistakes for the UK’s new chancellor to avoid](9df22dc2-069a-42d1-90ca-5f660e52260e.md) · *ft*
+- [Donald Trump threatens to reignite trade war with fresh 50% tariffs on Canada](c346e82e-4d2c-4a2a-b4c3-64a4aa47d4e4.md) · *ft*
+- [Midnight at the Never Get review — Ben Platt shines as a cabaret singer with an activist streak](14e46414-c634-4ac0-8df5-82112f5f58c8.md) · *ft*
+- [Ann Widdecombe died after being ‘struck 21 times with hammer’](2b150649-6e35-48da-bac8-9fabdd8964cf.md) · *ft*
 - [Bridge: Before commitment to obvious line, seek to test as many opportunities as possible](738e441a-8584-402d-a53c-c784d14eb1ab.md) · *ft*
 - [Axing UK science department risks slower policymaking, say tech leaders](08779c55-de8a-4a91-8200-7e47d71f961c.md) · *technology*
+- [Maker of Mike Lynch’s Bayesian superyacht loses CEO and board as difficulties mount](b7ac70d6-a34e-41f7-8196-d13ce705b843.md) · *ft*
+- [How will UK foreign policy change under Ed Miliband?](e0aaea6b-a8b2-4482-a48c-ef802861b350.md) · *ft*
+- [‘Major’ antitrust demands would destroy Europe space deal, warns Leonardo chief](61ff0520-ca83-4304-a078-865e15634e9c.md) · *ft*
+- [Liverpool FC owner in talks to sell stake to Mittal family-backed consortium](c98495e5-ad15-498a-ab3f-9d3d72341975.md) · *ft*
+- [Bidder accuses Segro of ‘aspirational’ projections to justify rejecting £13.5bn offer](195c21cf-6a8c-4fd8-810c-66d18bc16842.md) · *ft*
 - [Andy Burnham backs away from costly increase to income tax allowance](bfb81988-c973-48cf-babc-a0c65e2814c5.md) · *ft*
+- [Turkish opposition leader to create breakaway party to take on Erdoğan](b8b8ba5f-8991-4c21-abb4-2f6cf25a0cfb.md) · *ft*
 - [The Yahoo Boys — the true stories of four Nigerian online love scammers](b79c6955-011d-4ef9-b8ff-b0039de49c94.md) · *ft*
 - [Andy Burnham’s cabinet: who’s in, who’s out?](0616bdd3-bc3b-45a3-a034-4548e57c190d.md) · *ft*
 - [IEA warns of risk to energy supplies from escalation of Iran conflict](8d98a654-3ccb-4efc-b0f5-50301ac35a18.md) · *markets*
+- [Monetary Policy Radar preview: ECB’s July meeting](0915cb0d-7d8a-4499-a900-0ede1a0bfa3d.md) · *ft*
 - [Kalshi seeks approval for perpetual precious metal contracts](053077e1-ad9d-4d81-ac58-56c0dc6b7335.md) · *markets*
 - [The bear hug is an increasingly sensible way to play UK M&A](6cb57cc5-d5e0-4264-a620-5982c2fcaf08.md) · *lex*
+- [India police detain opposition leader Rahul Gandhi as tensions rise](68c5ee8a-7b24-4402-ae21-05a18382ad74.md) · *ft*
+- [Shares in UK defence groups rise on hopes John Healey will boost military spending](226026f6-108e-45d5-a04b-eeb13be3ed3a.md) · *ft*
+- [Should testosterone be in Hegseth’s build-your-own-warrior playbook?](7fda64dd-4f31-42b1-bd93-1e7a7703449f.md) · *ft*
+- [Rolls-Royce expects Airbus decision on new A350 version within a year](445a4bb8-1fcb-4bba-8c57-24fc7b4cd27b.md) · *ft*
 - [Kazakhstan stops sending oil to key Russian terminal after Ukrainian tanker attacks](4b3ad003-07dd-4b82-a9ac-4bf6e7028844.md) · *markets*
+- [Bill Gates was warned about Epstein links by staff of his charitable foundation](aec7adf3-eef7-454c-b326-733f8748a3f5.md) · *ft*
 - [The EU needs to hold together on Russia sanctions](3015bf23-c554-4de2-89f8-bf897990378e.md) · *ft-view*
 - [Saudi tankers reverse course after Houthi threats](6e28eae4-cd7b-48e8-ae5e-d555de88f428.md) · *markets*
+- [Andy Burnham’s ‘Number 10 North’ is already up and running](477664e9-6b39-4f1e-89ce-5cfaa1268866.md) · *ft*
 - [Oil rises past $95 after Trump threatens further Iran escalation](90facd68-4df7-40c2-9383-e989a02fbe51.md) · *markets*
 - [Transcript: Andy Burnham’s cabinet — who’s in, who’s out?](97f2bee3-10f7-4693-83f9-d4132bfc5283.md) · *ft*
 - [Volodymyr Zelenskyy replaces top Ukraine general after mass protests](500286b4-335b-43a7-bff5-30336d852e96.md) · *ft*
 - [The forecast for prediction markets](8538d586-6ddd-4cf2-b310-c83481e573e2.md) · *markets*
+- [Transcript: The forecast for prediction markets](87840de2-cce7-4dcb-8fcd-0ca6b1ef68b4.md) · *ft*
 - [US Treasury sends warning to hedge funds over ‘tax alpha’ strategies](79d588f8-13fa-4a12-8326-bf9250755de9.md) · *ft*
 - [Meta’s unwinding of Manus shows even forced deals have merits](bdd09ed8-368c-4264-ac9f-936044a10213.md) · *lex*
+- [Donald Trump reinstates direct US flights to Lebanon after meeting Joseph Aoun](dafd2342-4322-46bd-9837-73abff063989.md) · *ft*
 - [FT Crossword: Number 18,432](3c67fdfe-6ca9-41d4-b3e4-d4052e8513f4.md) · *ft*
 - [MPs call on Burnham to extend employer tax break for under-25s](79e78631-50ef-4149-9054-b67325465eb6.md) · *ft*
+- [Japan’s trains are getting much faster as the country embraces moonshots](86a7abb4-69b3-47d6-be95-47e76625380b.md) · *ft*
 - [Donald Trump taps Big Tech critic as chief of DoJ antitrust division](9cff12a5-db1f-4a70-b048-87428c181dbd.md) · *markets*

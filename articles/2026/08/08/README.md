@@ -1,22 +1,55 @@
 # 2026-08-08
 
-18 articles · [August 2026](../README.md)
+51 articles · [August 2026](../README.md)
 
 - [Letter: If you were late, we had a rule on our trading desk](df92dffe-ed2a-44e0-8fa4-40186ca4214a.md) · *ft*
+- [Letter: In defence of Germany’s Sunday closing rules](0a43396b-d494-4708-a9a0-3057dc7fb2b8.md) · *ft*
+- [Letter: How Britain’s Victorian cities lost their mojo](4f2fb80f-e09d-4f12-9d75-962979f48c3e.md) · *ft*
 - [Letter: Sherlock Holmes obsessives](4b87bfd9-1fa8-43d7-988d-99feeda9728e.md) · *ft*
 - [Rightwing populist ‘El Tigre’ sworn in as Colombia’s president](84bc6cc5-a19f-4b23-a907-e493eedd9e9d.md) · *ft*
+- [Letter: I canvassed my friends on their top 10 albums](905b0349-0960-4923-9a8f-241d671b40bb.md) · *ft*
+- [Letter: Saving Mackintosh’s Glasgow masterpiece](7d690bd6-e6fa-4bec-be77-ac49c184d26d.md) · *ft*
 - [Letter: Where pronatalists and proponents of immigration can agree](0c14057a-71d9-4d15-b1fe-1e5ed0bd728d.md) · *ft*
+- [America’s new oligarchy](2472ef5a-798d-4e7b-b4be-020855cf387e.md) · *ft*
+- [Can you ever finish America?](9704e90e-18b1-417d-b7af-b4cb94dc74cb.md) · *ft*
+- [Michael Morpurgo — why I write children’s stories about war](dd481021-b81f-48b4-8884-74f7a4276605.md) · *ft*
+- [Can British bike makers get back on track?](79f4255d-7f61-48d8-8209-c9560a35021b.md) · *ft*
 - [Drag Race built a TV empire out of queer culture — can it conquer Hollywood?](2d98a2c7-3109-496e-96a6-1c94deb357da.md) · *ft*
+- [When on holiday, stay on holiday](189160ac-a79e-4ea2-bcef-39c576acce68.md) · *ft*
+- [An American farewell to China](c2b7e004-3097-4d64-8b68-c48a360a1878.md) · *ft*
+- [Dinosaur hunting in Utah](d31861f8-5854-4d33-bf81-d73e7dd8ca35.md) · *ft*
 - [A short history of valuing stocks](5ef8cb99-deae-4c9a-be1f-be791ae6b1cd.md) · *equities*
+- [Escaping the Blitz, two artists found inspiration and a lifelong friendship](cb216b9b-d604-4436-b61e-c039baaba5ea.md) · *ft*
+- [Does Silicon Valley dream of Philip K Dick?](bdcf7729-3b03-49ec-82fb-b5773fdaa990.md) · *ft*
+- [Do Italians do beauty better?](83814a7d-b314-44c1-a6b7-7aa61d6751f9.md) · *ft*
 - [Killer grids: logical detective puzzles](2f914efb-d6f4-4476-b617-a4da91c08fa5.md) · *ft*
+- [Finally, we can hear Samuel Coleridge-Taylor’s The Song of Hiawatha performed live](ec3e04cc-e5cd-4f58-9abd-fae6843b43e4.md) · *ft*
+- [Five ways to explore the Mediterranean this summer](90fc0434-f471-4a9c-b852-182d84594c72.md) · *ft*
+- [Camp Algebra: a sporting maths puzzle](53cc6c47-9448-49f8-8496-5affb1d6218d.md) · *ft*
 - [Why play is at the core of a meaningful life](7b95cdab-7546-432f-b4a1-6509e7648ec5.md) · *ft*
 - [The joy of cooking imaginary food](9a60eb7c-2662-4767-8de9-dc72d3398d08.md) · *technology*
+- [How to fix Britain’s housing crisis](43af0b33-4c2d-4c10-8948-c77082f70935.md) · *ft*
 - [Stay or go? How wildfire evacuations are changing in an era of big blazes](5a420f7c-7767-41c3-b375-d9ea3f1793b6.md) · *ft*
+- [Killer grids: solutions](edc23250-1865-4646-adec-47db83b84881.md) · *ft*
+- [Dry cider deserves a place in your wine glass](85d10cbc-f287-4ba8-8c01-60b2629d252d.md) · *ft*
+- [State of the nation: solutions](29bec1ff-af58-4eea-b624-997c5101d256.md) · *ft*
+- [State of the nation: a jumbo American crossword](ea1f258a-afe8-48c5-98fd-bc7829dbfcba.md) · *ft*
 - [The US bares its financial weak spot](fb49381a-3e09-4666-85b0-7a171e01394e.md) · *markets*
+- [Burnham urged to rule out changes to pension lump sums in next Budget](5da56bdb-07d5-4ab7-be03-4bf303400a90.md) · *ft*
 - [London’s dejected housebuilders finally catch a break](779cbfdc-e259-4008-8dea-80b23878d6c7.md) · *lex*
+- [Kids, flats and student loans: Why UK first-time buyers are getting older](d9e0c81c-9160-48e7-9309-01f21de5fe5d.md) · *ft*
 - [Sainsbury’s needs a dose of Big Tech’s boldness](0a843a71-8418-4c18-a19d-de47688818e8.md) · *lex*
+- [Credit insurer to cut cover for UK housebuilder Vistry’s suppliers](a93425c1-0fce-45ba-b716-4f943432aa2f.md) · *ft*
+- [Venezuelans take to the streets as country hit by daily blackouts](45730a94-cb43-42cb-ae8f-da0f39f37d67.md) · *ft*
+- [Parents of UK students dig deep to fund university costs](5c74c644-1491-4514-93b5-0a203c3b8a95.md) · *ft*
+- [Six hot takes from Copenhagen Fashion Week](bbc32738-b51b-4004-be55-e923e849f826.md) · *ft*
 - [Games special: puzzles, quizzes, Plato and wizards](e90d8b14-3196-4e7c-a6fe-90545471fb58.md) · *ft*
+- [Gianni Infantino’s fight for survival](d92204d1-e13b-4e90-96b5-8fd2db7436f0.md) · *ft*
+- [US Senate narrowly confirms Todd Blanche as US attorney-general](4f1f4150-3e5b-4015-ad44-5f596e0287a5.md) · *ft*
 - [Chart of the Week: Currency interventions have a mixed record](d2248ee9-edb5-445c-b89b-425e033a19fa.md) · *unhedged*
+- [First Brands urges court to approve bankruptcy settlement](e1f2e2b9-6f52-44fc-a659-e981d2fc923e.md) · *ft*
 - [Landmark crypto bill stalls in US Senate despite $225mn spending push](352a15ac-53c4-46eb-b75e-957f0388dc79.md) · *markets*
 - [Solar eclipse threatens to tighten Europe’s electricity squeeze](06a25d8d-77d8-4dd5-8cd6-a105423544b2.md) · *ft*
+- [Greg Abel finally puts Buffett’s cash pile to work](e164e244-f6de-4e3b-8a67-6bebee1b7bf4.md) · *ft*
 - [Tehran says US must meet new conditions before Iran reopens strait](9a1ab09b-82d7-43c2-b44a-ebb41d352dab.md) · *markets*
+- [Sunday Number 157: Numbers Puzzle](0686a351-349c-4e8f-85a2-e7aad276783e.md) · *ft*

@@ -1,10 +1,15 @@
 # 2026-07-04
 
-30 articles · [July 2026](../README.md)
+51 articles · [July 2026](../README.md)
 
+- [Correction: Kamala Harris](b5f6856c-2273-48b4-878d-46c06326f941.md) · *ft*
+- [Letter: Manchester’s turnaround predates the Burnham era](f832358c-db09-4a3e-9b17-7a37b5e43fe4.md) · *ft*
 - [Letter: Recalling the groupthink of the credit rating agencies](f40f1ec6-1765-4c63-a3de-4db0129c09e9.md) · *gillian-tett*
 - [Letter: HMRC’s echoes of Dickens’ Circumlocution Office](d6f17d56-1b92-4a91-8a82-e3bf6818c036.md) · *ft*
+- [Letter: The 357 steps to Italy’s smallest public library](02222371-2caa-4677-977b-482ec35546af.md) · *ft*
 - [Letter: Warsh could do worse than copy Greenspan ‘Fedspeak’](9321ca39-4b4e-4380-870e-3aeb059c366f.md) · *ft*
+- [Letter: What happens when doctors push the randomisation button](89cd4fb9-07bc-48c5-9745-ec5586547387.md) · *ft*
+- [Trump uses Mount Rushmore speech to warn of ‘communist menace’ in US](46ae86e3-b7a4-4ef6-b90a-bc96214c521c.md) · *ft*
 - [The HTSI flower issue](9446f980-1c2f-41cf-98d2-8bf7898bf94d.md) · *ft*
 - [In search of opera’s next superstar](3a3db265-8fde-49bf-aaa0-17d802ebbce2.md) · *ft*
 - [The rise of the modern classic car](7905a634-2b1c-40cd-8d7f-d736688de660.md) · *ft*
@@ -13,22 +18,38 @@
 - [How to stop a new garden feeling ‘new’](6636baa2-42fb-481d-89eb-a242dfb538cf.md) · *ft*
 - [What happens when an online game dies?](2601f17e-001f-4f84-a9cc-9979ef63b898.md) · *technology*
 - [Why wait for The Odyssey? Homer is everywhere in films](9f502286-b702-4777-aea4-6cde7b37b437.md) · *ft*
+- [21 Moorish buys inspired by the Alhambra](d6d1af16-a065-4e70-a4e1-eadc5e831776.md) · *ft*
 - [Yankee pyramids: how to build a presidential library](b640ab8d-4273-43be-8206-be750c004665.md) · *ft*
 - [Simon Schama: The founding fathers and the battle for America’s future](34eb59fa-fc22-4b03-b9e6-205443d19dd1.md) · *ft*
 - [‘Moby-Dick’ is the Great American Novel of pursuit and destruction](6494edfb-300b-43bf-b25a-2821b2852ed5.md) · *ft*
+- [How Bordeaux learnt to take American wine seriously](332c9530-c34d-47b9-ad39-adeb2e76b897.md) · *ft*
+- [Jay Rayner reviews Appalachia, London: ‘A refreshed take on the London American restaurant’](a2ded5a4-2652-4672-9a19-37957ab2f7f4.md) · *ft*
+- [Children’s minister calls for ‘moral outrage’ as he vows to end profit-driven care](756786f4-a8fa-4b4e-a738-cad463125e48.md) · *ft*
+- [Joseph Joseph co-founder: ‘We built the company from a glass chopping board’](6ea64c00-e54f-450a-abc5-3a6b3c619270.md) · *ft*
 - [A midsummer night’s inferno](1f36cc97-875c-405d-b895-fede135e0cf7.md) · *ft*
 - [As the tech bubble deflates, turn to old-fashioned valuation rules](ba383ce8-e65d-49d2-b236-c88d58b8a875.md) · *markets*
 - [On the strangeness of pledging allegiance to the flag](0a7844b1-c91c-473e-a2f9-29d7c964b1cc.md) · *ft*
+- [The massacre America forgot](46ba4db6-4133-4db2-ac8f-2936273f402c.md) · *ft*
 - [My fellow American: who should be remembered for the next 250 years?](3265b413-f8b6-4ee9-a058-5d6689df9100.md) · *ft*
 - [Won’t somebody not think of the children?](bbd9c82a-7154-40a0-ab7b-4b822f554fa8.md) · *technology*
+- [Ryan Calais Cameron: ‘If no one’s taking risks, how do artists develop?’](4ba9beaf-95c9-46fd-adb5-d99ff640633c.md) · *ft*
 - [Four hotels with great gardens](4c5a4c8d-b474-4fc3-96c9-c832d0ab8458.md) · *ft*
 - [How to win at quitting](fb2f368c-5e81-4f11-8323-b071fa0407c4.md) · *ft*
 - [The heat of the matter](e987766e-e0c7-446f-b15f-5566935a0444.md) · *ft*
+- [Everyone loves apprenticeships. So why can’t Britain create more of them?](1a19a8c6-2472-497a-8f2e-68ace9532804.md) · *ft*
+- [Military drills for store managers: deaths mar Prabowo Subianto’s latest project](b93a2c7e-61f0-4f78-8bfb-cc414d099688.md) · *ft*
 - [Zack Polanski opposed to Greens debating ‘Zionism is Racism’ motion](b48b6405-5ac7-440f-a4f4-3b40b70a217a.md) · *ft*
+- [Taylor Swift and the allure of a big celebrity wedding](29908876-f56c-457b-bf0f-00a25f2a3048.md) · *ft*
 - [Burnham must learn from Starmer’s failures on UK growth](2a04cc0e-ed9f-46cd-8974-99745ef8df7a.md) · *ft*
 - [The quiet Londoner turning into a French football great](9b7a9db9-e5b6-48c6-b0cb-693e0bfb2b4b.md) · *ft*
 - [Lack of data puts England’s ‘mansion tax’ valuations at risk](eba7bbd5-56de-48af-8bf8-17a8c740eded.md) · *ft*
 - [It is investors vs gamers as Sony ditches discs](67d7afb6-117c-4335-815c-72000e610b65.md) · *lex*
 - [Good vibes are masking a reset in markets](4787fc56-f131-4b3b-b90d-c22aa68e7354.md) · *markets*
+- [Penelope Keith, actress, 1940-2026](92033c74-7bdb-4ee4-8b66-8485de75179f.md) · *ft*
 - [UBS makes progress in its quest for mediocrity in the US](05b7f5ad-99e8-442c-aca0-df3ba7c372f5.md) · *lex*
+- [America at 250](7512ee34-e874-4d50-9048-c9d9db43d526.md) · *ft*
+- [Wimbledon: the luxury marketing platform](997085ae-256e-4845-8f71-d7d1eaf3787e.md) · *ft*
+- [How BlueCrest’s Michael Platt fell foul of the UK taxman](dbd16db5-56c0-4bbd-9d1b-435375d1e3af.md) · *ft*
+- [US clean power prices set to soar as AI demand coincides with subsidy cuts](911ad6e1-154d-4d10-a7dc-2bd0fd6fbdc2.md) · *ft*
+- [Iran mourners demand revenge at ayatollah’s funeral](c40471ec-cac8-4ab0-8a77-34ae971a7ffc.md) · *ft*
 - [Sunday Number 152: World Puzzle](af5d3ee5-ee64-4298-ab5b-7a2b3ba3d238.md) · *ft*

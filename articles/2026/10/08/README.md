@@ -1,33 +1,56 @@
 # 2026-10-08
 
-38 articles · [October 2026](../README.md)
+62 articles · [October 2026](../README.md)
 
+- [Tories unveil plan for ‘Britannia Shield’ iron dome](9ca6739c-ca9e-4c70-8b1e-7b38388731a0.md) · *ft*
 - [Voice of experience: in-house legal teams face pros and cons of AI](e69c1760-be9d-40c5-b114-73c6e1d5ff11.md) · *technology*
 - [Oil companies are full speed ahead in the Middle East](6b7e335c-1ce9-48fa-87b0-d5fb91f00135.md) · *markets*
+- [What would a Bolsonaro victory in Brazil mean for the world?](7a60910f-1751-4353-bee0-dae33b74157c.md) · *ft*
+- [Can Democrats win back blue-collar voters? Ohio will answer](e86d2bf9-100f-4722-b845-c3b46d94866b.md) · *ft*
 - [Theo Triantafyllidis: the absurdist artist taking on the tech titans](b43db00f-deab-4c13-ad19-e472e0eda2ce.md) · *technology*
+- [Arthur Jafa’s New York retrospective treads disturbing ground lightly](94b8b252-71ec-44a1-b61f-47d804dab4d4.md) · *ft*
 - [Indonesia sovereign wealth fund calls for stock market transparency](2bded9a6-ca6b-48ab-b29b-ee5b522bfe47.md) · *equities*
+- [Terreno Barrio, Mallorca: a hip hotel in Palma’s coolest quarter](428df5fd-b438-45da-b1e9-2c812deec548.md) · *ft*
 - [How a trillion-dollar hedge fund borrowing spree became Wall Street’s cash cow](d313d0ce-d552-463e-9e84-6fa8c3efeeec.md) · *markets*
 - [Japan’s small-cap cull is an opportunity for AI funds](70b7333c-f746-462f-a973-30a999403b15.md) · *equities*
 - [Palantir’s Homes for Ukraine contract cost UK £5mn for one-year extension](9f5a1496-fe71-484d-b5cc-cc6f27f595a1.md) · *technology*
 - [What is the real price of oil?](5cad1f95-b06d-4ee1-b1c7-0244999337d4.md) · *markets*
+- [Why people don’t want to have children any more](160f902e-60ed-4e8e-9e27-47e9f0bc51e3.md) · *ft*
+- [The fertility clinic on Taiwan’s front line](a6f9e7c6-996e-4a16-915a-d75b21a25c55.md) · *ft*
 - [Oil majors look beyond Middle East war in pursuit of region’s vast reserves](3534cf93-be7b-49ec-bf58-cea84e73cb28.md) · *markets*
+- [Italian parliament approves election law after Giorgia Meloni threatened to resign](ba171091-839a-4d78-86af-8e93a7013d6c.md) · *ft*
 - [Norway lays down a line for EU on AI glasses](177f9fba-841a-4448-ad54-ac621dc58f2a.md) · *technology*
 - [Big investors ‘bottom fish’ in Eurozone bond markets after France sell-off](9cf103ed-548e-4b06-baed-71632abca961.md) · *markets*
 - [Wise to pay customers’ tax bills after errors](681bea76-370b-4cbe-b1aa-239946ae6e4d.md) · *markets*
 - [Crowding out pits sovereigns against AI](bf40e0fb-9542-4ddf-9ac3-c216be55a5a6.md) · *alphaville*
 - [FTAV’s further reading](2ce052aa-6212-4d4d-99f0-6edacd254e4d.md) · *alphaville*
 - [Tips and Linkers](edb717f9-6512-424c-a3a5-50e43239adf8.md) · *unhedged*
+- [Deloitte fined £6mn for audit failures at Southeastern rail operator](f21b32f5-011f-4716-a206-9382fd335fa6.md) · *ft*
 - [DRam demand and dramas are Asian obsessions](b08d5cf8-f4d0-476e-9947-ce8f104e3184.md) · *technology*
+- [British consulate in Jerusalem becomes ‘UK Mission’ after Israel orders closure](a57290ab-eadd-4e12-b8cc-37befed8d3bb.md) · *ft*
+- [Kemi Badenoch’s speech drew a moral dividing line between Tories and Reform](771d64f2-dacf-4c12-83c2-e6bc97c0161a.md) · *ft*
 - [US critical minerals stockpile risks driving up prices, defence groups warn](dbd6e14c-2d47-4f6b-9981-98a42e172097.md) · *markets*
+- [LIV Golf accelerates negotiations with players over plans to revive bankrupt tour](d31ea247-c2c1-439e-83b1-d5b7470a792f.md) · *ft*
+- [Irate farmers should not limit the EU’s geopolitical ambitions](4bfd5cc1-b330-42f1-9906-e6932a92932a.md) · *ft*
+- [Kyiv’s Gunia Project is a celebration of Ukrainian craft](4d273c11-7dac-471b-a4a3-18c2ccd71fc8.md) · *ft*
+- [France’s far right goes woke. Or is it neoliberal?](48991d0c-79df-4222-99d4-4e45c9aa6fee.md) · *ft*
 - [Oil prices jump on tanker attacks and slowing flows through Strait of Hormuz](ec860f96-5a2b-461a-a897-a957860c3dba.md) · *markets*
+- [‘She lets her energy go full throttle’: Hilton Als on Alice Neel’s queer portraits](ac0c2f97-568c-44a2-948e-a315775079c4.md) · *ft*
+- [The crafted home: a master of marble imitation](fabcf3ae-12ce-4fba-ab85-071b9f5148e0.md) · *ft*
 - [Houston start-up aims to loosen China’s grip on critical metal](c4ef549c-0451-4884-b922-23cd24cf35a6.md) · *markets*
 - [The AI Shift: The long-predicted decline in call centre jobs has finally begun](d6417373-a80b-4716-a31e-9c0de08fbe88.md) · *technology*
 - [On the LLMternet, nobody cares you’re a plant](795ffd25-1b11-4531-b4bc-2974d798389c.md) · *alphaville*
+- [The Uprising film review — the Peasants’ Revolt as angry and kinetic action epic](f3804759-8b93-46c9-8fe3-0bd5b647ba84.md) · *ft*
 - [Cyber war won’t be the same in the age of AI](e069daa0-7d33-409f-9e52-1bd7b1cafdb6.md) · *technology*
+- [Russian bomb attack kills dozens at Ukraine bus stop](fb4d6b18-3b72-473c-90a5-3864c1dad27e.md) · *ft*
+- [EasyJet doubles winter flight cuts amid rising costs](e24cfc54-ef45-487c-a94f-948abb60dd65.md) · *ft*
 - [The UK cannot afford to waste its DeepMind dividend](2a3aa11e-b645-4a5a-be4b-24c39861909e.md) · *technology*
 - [Ohio Senate race puts Donald Trump’s record with blue-collar voters to the test](467d5151-91bb-4463-8cda-3fd72b5b2627.md) · *markets*
+- [In One Brief Moment All Eternity — Elif Shafak gives voice to Flaubert’s women](78468105-14d6-4729-9919-4ce12778f43c.md) · *ft*
 - [US avocado giant looks beyond Mexico as cartels meddle with supply](3f0d45e0-18a5-420d-8db4-d8224d87b8e6.md) · *markets*
 - [UK investors face three-month wait to recoup money from property funds](96474d3e-7d61-4327-b6c2-ed37eecad3f8.md) · *markets*
+- [Starbucks has explored takeover of Chipotle in restaurant megadeal](79cef26a-e5e9-41d0-9af2-876dc23a9a7d.md) · *ft*
+- [Goldman Sachs to pay top executives $500mn in special bonuses](212f15c8-a897-4db0-bacf-d1556a11b9ed.md) · *ft*
 - [Repeated US Treasury interventions risk an erosion of credibility](eec1e15d-78b9-4706-a518-2a9db4f37128.md) · *markets*
 - [Microsoft banned from sponsoring foreign workers for US residency](5cfecbba-69ed-42d0-98fd-3ae019144692.md) · *technology*
 - [US mortgage rates rise for seventh straight week to hit highest since 2023](04d6ae65-5d5f-4ed6-9c15-16aa0f4d0713.md) · *markets*
@@ -39,4 +62,5 @@
 - [Is France too blasé about borrowing costs?](67a64928-6278-4a83-8f9c-4ec9dcf26039.md) · *markets*
 - [Burnham pledges to end use of non-compete clauses](297ca864-737c-4112-b368-f21a20cc78d2.md) · *technology*
 - [Amex fined $350mn for failing to flag suspected money laundering](6777c34c-876f-4f72-9eec-d3cddb2f1f45.md) · *markets*
+- [US to publicly execute former soldier by firing squad](0c390d03-427f-40a8-b5cb-d12c8d925d9d.md) · *ft*
 - [US telcos shed $60bn in value after SpaceX announces spectrum purchase](8c3f95ec-2428-4102-9f67-b707f1264c69.md) · *technology*

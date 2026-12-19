@@ -1,11 +1,20 @@
 # 2026-10-26
 
-27 articles · [October 2026](../README.md)
+50 articles · [October 2026](../README.md)
 
+- [Lula is re-elected Brazil’s president in knife-edge vote](7585a18f-88d9-4fcd-882d-ed938c7c9c41.md) · *ft*
+- [Letter: Audit safeguards are not ownership structure alone](74ee2bb6-624c-4689-acae-54ace09be76d.md) · *ft*
+- [Letter: Data centres ought to heed lessons of the early internet](b1ad81fb-c7e6-4c36-83ec-98967314900e.md) · *ft*
+- [Letter: Farmers’ anger is justified, but they must not overreact](280fd4bb-2c81-433c-8197-b2873ce34ff7.md) · *ft*
+- [Letter: Putin is a humanitarian — or at least Witkoff says so](17b04b3d-20cd-4072-9a05-f95afc50cc10.md) · *ft*
+- [Letter: How World Bank gets private capital to low-income countries](95ee8d00-8e5d-4b7d-9e49-a1eed490231e.md) · *ft*
 - [AI has changed banking — but not the lessons I learnt](16a51be0-ddfd-4e45-ae8b-236d6ff99d63.md) · *technology*
 - [Kone tries to limit asset sales as it seeks Brussels’ approval for €29bn megadeal](133c0f88-419e-4c6a-ada2-a911ffd90754.md) · *markets*
+- [Can Pakistan’s military government make the economy grow?](14242b5e-0975-4c7d-92fd-e7c04e87238a.md) · *ft*
+- [Music Against the Night by Yiyun Li — life in a minor key](c8d2cf31-6ab5-47be-b369-e48dfe09a7f9.md) · *ft*
 - [Junk borrowers are stuck between a $2tn rock and a hard place](053a8758-2814-45a5-87ca-0c71ce5f7816.md) · *markets*
 - [Tesla’s AI ambitions take flight as rivals race to keep up](c8db9b39-1922-41f3-b8e9-4488d16f8a2c.md) · *technology*
+- [Why class matters in America](a1a6d129-f271-49de-bdbb-671e660b0749.md) · *ft*
 - [We need to know if AI agents are accessing British services](a2be99e5-b952-495f-9776-1ce7e4f994aa.md) · *technology*
 - [Chinese wind turbine maker builds European firewall from Beijing](fa2bdd53-29dc-4e3f-bbd2-5510da3cd88c.md) · *technology*
 - [‘Do no harm’ — what gilt investors want from Healey in the Budget](244ae9ad-0778-4afe-8b6a-c2b1b9f81771.md) · *markets*
@@ -17,15 +26,29 @@
 - [FTAV’s further reading](275de0d7-81c1-4b83-8734-15eece7bf583.md) · *alphaville*
 - [Singapore to store Saudi Arabian oil in caverns](1baa5eb0-d6e3-4989-beb0-1b29879ff606.md) · *markets*
 - [Meta plans $95bn stock offering to bankroll AI expansion](94e5a0ae-874d-447a-bbfc-cd465a1a7555.md) · *technology*
+- [NHS consultants in England to go on strike in November](fc2e08b6-6adf-48b4-91a2-08d8183804d0.md) · *ft*
 - [Brazil’s currency plunges most since 1999 after Lula’s election victory](bffe028e-838d-4e74-b05e-62f6db4978db.md) · *markets*
+- [Saudi Arabia to increase electricity and water charges](2f6bee27-293f-4a8e-a718-56e14c3d5b28.md) · *ft*
+- [The Cauldron by Simon Sebag Montefiore — how the Middle East became a fiery brew](dfc50238-3672-4a3d-af3a-dd674aea4710.md) · *ft*
+- [Relieving Starlink’s chokehold takes more than good intentions](cf0ec693-fd48-483d-b309-e8b7b48e8f05.md) · *ft*
+- [Can Europe find a third way?](f63aab0f-0c42-4d64-ba38-e2a1dc154f66.md) · *ft*
 - [Anthropic begins countdown to IPO with prospectus filing](f6ecfecd-d797-4d2c-b427-d333297949cb.md) · *markets*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](498e2610-655b-4f90-abf5-f33aa82822bd.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](4b2b9c0e-adfb-4362-800f-950f5b905984.md) · *alphaville*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](4fa84267-d54b-4c63-8b92-876635bdbd6a.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](588a5dc5-2024-4c47-a506-9bbf9a913cae.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](92097fbf-1020-4b0d-8b0d-f669c710b080.md) · *ft*
 - [Should farmers embrace AI?](41acd923-d0ca-4441-9079-ec70f904caa9.md) · *technology*
 - [Plan for AI ‘agents’ to run US companies challenged by lawmakers](d5021cdf-816e-4cb9-bbf9-e4ba816a004f.md) · *technology*
 - [Apollo takes minority stake in Abu Dhabi’s Mubadala Capital](306b6168-e8be-4781-82e3-d5dea8bc4de2.md) · *markets*
+- [Trump’s fresh campaign against wind power puts permitting deal in doubt](8cdadf5d-5859-422d-982a-fab0e9f2a619.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](2c478980-b51a-4cfd-a63d-e55e0a7f67a6.md) · *alphaville*
+- [Donald Trump accused of ‘manipulating’ Catholic bishops for political gain](d8e6fac8-9c71-4e0d-9639-b8cf1d5617b4.md) · *ft*
+- [Nigeria evacuates Ebola patient to Switzerland](083251a0-d5ab-48be-8295-41c9860963fd.md) · *ft*
 - [Why you shouldn’t bother reading the Anthropic IPO filing](d2faa674-766b-4699-83d0-d1f9ed65edbf.md) · *markets*
 - [‘Bold but sane’: what we learnt from Anthropic’s 240,000-word IPO filing](a6c43402-719e-4295-ae5f-541edb0aeb29.md) · *markets*
 - [Lula’s stunning comeback meets fiscal reality](79785581-88c2-49a9-a109-9d5ccafc3c7d.md) · *ft-view*
 - [DWS to honour just 10% of redemption requests at flagship property fund](8868926c-3ee2-45e8-9705-0cb195fcc493.md) · *markets*
 - [Microsoft offers buyouts to 60,000 staff](2ef29406-f2f8-413f-81f6-5ae098c97569.md) · *technology*
+- [Donald Trump offers $1mn reward for tips leading to election fraud conviction](fe3cb92f-bc25-4db7-8fa8-dff3f1f38348.md) · *ft*
+- [Harry Kane becomes first English player in 25 years to win Ballon d’Or](0139bf89-1906-460b-a976-663a36010889.md) · *ft*

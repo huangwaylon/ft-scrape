@@ -1,12 +1,21 @@
 # 2026-08-03
 
-37 articles · [August 2026](../README.md)
+59 articles · [August 2026](../README.md)
 
+- [Letter: What if fossil hunters are only in it for the money?](0acd26a4-ccb2-42fe-876e-9bb579a7f496.md) · *ft*
 - [Letter: Few small companies pay New York business tax](6b770414-ace3-435f-9a8a-800a1c496eb7.md) · *ft*
+- [Letter: PM can legislate for policy he championed as mayor](d38b1b50-9f20-4ef5-9868-314def13bef1.md) · *ft*
+- [Letter: A smart surface solution for our overheating cities](95542610-ab22-4af3-89b9-da690eb3d622.md) · *ft*
+- [Letter: Two conductors who make light of the critics](254a0745-a7f2-4529-8c09-60a83c4e49ae.md) · *ft*
+- [Letter: UK can no longer rely on foreign-owned payments networks](9fa438e5-8da7-4835-9f81-9ba1c8768ebf.md) · *ft*
 - [Japan vows further yen intervention with US if needed](5de204a4-4db6-458c-aa9a-324e6bd5e766.md) · *markets*
 - [Spain’s migrant crisis reopens deep EU rifts](e752b560-064b-4f9b-8284-99fcaae9202f.md) · *ft*
+- [Defence investments will boost wider business, says Daimler Truck chief](a9d7221c-3bde-492d-a649-9d5ac54a4d68.md) · *ft*
+- [14 ways to eat a peach](f618030b-37ca-4a1b-8a39-8f55680e5b91.md) · *ft*
 - [The buyers of £5mn properties don’t look like they used to](95f667a2-9b86-4ef0-af15-9428eb3a728b.md) · *ft*
 - [Wall Street learns to love blockchain](7600731b-4f7f-4d38-a478-3196c565a880.md) · *markets*
+- [The ‘war room’ vowing to stop Israel’s election being stolen](89113439-79d4-42b3-83b9-0c8dab6c38e3.md) · *ft*
+- [Madrid’s Nômade Temple hotel: a cultural hub with Latin spirit](a61a9db5-3d36-4fae-8131-a9eec2723bf1.md) · *ft*
 - [Can capri pants ever be flattering?](7643eac0-4396-4d07-87c7-3cfaa8691cd8.md) · *ft*
 - [Philippe Starck brings ‘modern nostalgia’ to Madrid’s Brach hotel](6b091155-407b-4abf-9169-0e78f9b340c5.md) · *ft*
 - [NHS England to revise Palantir platform data after staff concerns](bc589991-4e3a-4676-98bb-dcfd0e9e4b9d.md) · *technology*
@@ -15,16 +24,25 @@
 - [A second act for high-yield bonds](39f08da6-22cb-4c96-a800-379d105bd46e.md) · *markets*
 - [Ofcom chair launches review of regulator to help rein in Big Tech](69d55b1b-fa3f-420c-905a-6699d28a7b89.md) · *technology*
 - [James Dacombe, 25, triples AI chip start-up’s valuation to $3.3bn](7a8c03c7-1c33-4ba7-a768-a75fa1db9f36.md) · *technology*
+- [How US drinkers fell out of love with Bud Light](2ba4f93d-f258-49cf-9e1e-c3c79e06461d.md) · *ft*
+- [The ‘Trump effect’ is taking a toll on corporate gender goals](370634b6-824c-4052-b1e2-7b1ca83b4eaf.md) · *ft*
+- [US gas guzzlers see off Europe’s EVs in latest round of car wars](bf6b7199-09fe-4f1a-b230-8d2bb6e9e215.md) · *ft*
 - [A digital iron curtain is threatening the global economy](90550cee-2dd4-437f-8bda-b1ff41317d23.md) · *technology*
+- [Furious review — a serial killer thriller powered by rage](504aa71d-653d-4f78-b8f1-56c4ff9e8825.md) · *ft*
 - [French banks warm to election financing in potential boost for Marine Le Pen](34ea6eac-6fad-4edd-b78a-6ff20bc7a63d.md) · *ft*
 - [European wildfire costs this year have already surpassed €3bn](ef7f88ca-3dc0-49c7-b995-05b1de69cc74.md) · *ft*
 - [Beefing with the Big Mac Index](942fa156-1316-47d0-ade1-7fe6efa11840.md) · *alphaville*
 - [Team America: Yen police](f6d563ee-9238-4f82-a848-79f2478326bd.md) · *unhedged*
 - [FTAV’s further reading](c816eecb-d6fd-4817-aa76-739a7ac198d5.md) · *alphaville*
+- [Todd Blanche wins backing of senators after scrapping $1.8bn ‘slush fund’](518d4dea-01b4-4030-85c1-916e91661580.md) · *ft*
+- [Reform UK promises large-scale ‘military operation’ to block small boat crossings](d0fb3d34-cb05-44e5-8fea-ac3753aecb7a.md) · *ft*
 - [Reform’s Richard Tice probed over alleged failure to declare an interest](f2180678-aebb-44c5-b7ad-483db9b5ee28.md) · *ft*
+- [Myanmar releases photos of Aung San Suu Kyi amid health concerns](08b4af67-27d5-4d38-91cd-3ae81250cf59.md) · *ft*
+- [Tao of Glass review — Philip Glass inspires a piece of theatrical magic](eeefae1a-ea0e-4042-bba3-e900b249023c.md) · *ft*
 - [SpaceX’s staggered lock-up release prolongs the pain](6a8c1d6c-63c7-4d3d-8882-eb5c67b2f9e1.md) · *alphaville*
 - [ASML’s hold over the future of chipmaking is weakening](af959faa-115d-4073-b9a2-68d11018d05b.md) · *lex*
 - [Why Burnham is wrong about education and opportunity](547bc3c3-6778-42d3-9bed-fcc3d0c28068.md) · *ft*
+- [Can Democrats win over the working class?](0eec21be-80c4-4fca-991a-32fbd58cc653.md) · *ft*
 - [Struggling to make sense of AstraZeneca-BMS](eddbdc29-5206-4c79-9ea7-f1a06ff040f1.md) · *alphaville*
 - [Time for Andy Burnham to smile on UK science](1419a5f5-1bd7-4b89-b667-45c2789769ef.md) · *ft-view*
 - [Inside the grey market for online accounts](576c1b70-bf51-45d2-a5f0-eca2e9acc256.md) · *technology*
@@ -32,10 +50,14 @@
 - [Apple launches legal challenge to UK attempt to access encrypted user data](2cc9c96a-0e5b-4c33-a95a-3d11072a145c.md) · *technology*
 - [Iranian tanker tolls: totally legit after all?](06f8f1a1-50a1-43d0-a236-c2d65ff38e87.md) · *alphaville*
 - [UBS fined $125mn over lax money laundering controls](03c413f2-6ad5-45d1-b5ac-fdb6ed8b4cff.md) · *markets*
+- [AstraZeneca investors raise concerns over mega-merger talks](6d40c74b-ac40-42f1-9387-957925f48daa.md) · *ft*
 - [AstraZeneca and Bristol-Myers: when Big Pharma isn’t big enough](6282b88a-6f49-40cc-b1d8-5e147e7e37f1.md) · *lex*
+- [Texas law firm agrees $15mn settlement over judicial scandal](c300b4dd-984a-4845-86a1-d1332dafe8bc.md) · *ft*
 - [How big was the American JPY intervention?](e279135e-cd6e-46d4-b80b-2e6b0c0901a9.md) · *alphaville*
+- [Israel’s defence minister triggers row after sacking general on TV](240b0ef7-4ee1-4900-b68e-2a2dc0caa32c.md) · *ft*
 - [Aston Martin creditors threaten legal action after branding rights sale plan](48cd3b97-dc85-4732-8428-58fd8bfe5958.md) · *markets*
 - [Palantir forecasts greater demand from US groups for its AI software](3240e7c4-ba29-4ff3-83e5-cf2b3a5ff0ca.md) · *technology*
+- [Andy Burnham bars serious sex offenders from early prison release scheme](96f5e56c-a8bf-44ca-8750-0448b19e0903.md) · *ft*
 - [FirstFT: Progressives versus traditionalists in Michigan](bbcf5c49-0ca3-4af4-a408-e0a723227042.md) · *ft*
 - [FT Crossword: Number 18,443](5178a892-357b-4dc1-9bae-30fda8c46d33.md) · *ft*
 - [How ‘The Millionaires’ Factory’ might shift under new CEO](2c59d5ca-1a2e-44c8-add2-6eaf74f118d9.md) · *ft*

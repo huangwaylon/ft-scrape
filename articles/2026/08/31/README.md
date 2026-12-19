@@ -1,33 +1,47 @@
 # 2026-08-31
 
-36 articles · [August 2026](../README.md)
+56 articles · [August 2026](../README.md)
 
+- [Letter: Expanded EU carbon border tax is not a reaction to US tariffs](4f9e8d59-1977-4ab3-a1a8-57eda0774f17.md) · *ft*
 - [Alejandro Betancourt: the man who would be Trump’s ‘viceroy’ in Venezuela](9dbf9c9a-b3e2-4701-b584-dca72b349716.md) · *markets*
 - [Cinven private equity co-heads on mis-steps: ‘Let’s move on’](f02b04da-c2f4-4a33-adbc-1ee170426207.md) · *markets*
+- [AI’s threat to consulting](6e17497a-ced4-4117-8b7a-e5bdddc77758.md) · *ft*
+- [The island that built London](241a48e1-27ae-47ef-905f-a2a734757347.md) · *ft*
+- [Mainland Europe seizes edge in global student race](9f8a9a56-8fa9-456a-9b05-561320a9863c.md) · *ft*
 - [Long-term investors turn to shipping as Middle East conflict boosts returns](114a2f47-11b8-4b96-ba6a-ac0d8e4d1393.md) · *markets*
 - [London’s Aim market faces existential crisis](55a5df36-4f1a-4ff3-8986-3a06db58a39a.md) · *equities*
+- [A Life in Lyrics — Freddie Mercury’s richly imagined world](e0454e14-7641-4f9e-a37f-78e058cb23f0.md) · *ft*
+- [Trump’s threats against Canada are self-defeating](fc3fce3b-18d2-4340-ac0f-aa2964aa6147.md) · *ft*
 - [Crypto groups spend record $640mn buying back their own tokens](b3e84c50-c761-4179-beac-68641e61207e.md) · *markets*
+- [Argentina battles flood of contraband goods as Milei opens economy](18f9f4ce-e437-435e-ad8e-a043ea181161.md) · *ft*
 - [The rise of physical AI: can robots save US manufacturing?](fc8f86f2-96ad-4bfb-bba4-75326115aa24.md) · *technology*
 - [Tim Cook’s Apple legacy by the numbers](886acdbf-7a9d-4af3-a2e7-3c4a2e446370.md) · *technology*
 - [UK fintech Allica looks to Sweden to kick-start European expansion](e89c9f04-b574-4a09-b123-02dac8335ba4.md) · *markets*
 - [Labour shelves plan to restrict foreigners buying new UK flats](de28524f-0085-4d2a-90f3-4d555e93c7bc.md) · *ft*
 - [Will financial innovation dethrone the dollar?](1481e787-77dc-4d54-8871-8ffb369e5dd3.md) · *markets*
+- [Romania to lose €770mn in EU funds due to government crisis](9914f45e-4e5c-4f6e-990b-043a65fb7ebf.md) · *ft*
 - [UK investment trusts struggle to keep up the liquidity illusion](febfe4ef-95d4-4bf7-8c48-0fca02671661.md) · *markets*
 - [Scramble for gas assets pushes dealmaking to decade high](c07c2073-5003-4edf-b274-1aafd446730b.md) · *markets*
+- [LIV Golf prepares for imminent bankruptcy filing](5051e92f-371f-4a46-bdee-e8877b68caf8.md) · *ft*
 - [FTAV’s further reading](ff42d33c-9cb9-4707-8250-677af16fb0b6.md) · *alphaville*
 - [Jane Street’s AI bets go sour](bddb9558-a00f-4407-8e77-dbf5549fbd0b.md) · *markets*
+- [Iceland tarnishes EU’s dreams of being a defence and security hegemon](b7d182b3-837f-4161-bd3c-ec9b78b41c45.md) · *ft*
 - [Andrew Bailey warns G20 of danger AI poses to financial system](ed723a59-a889-40e0-b601-0c1f16c92f65.md) · *markets*
 - [Japan’s bonds and yen under pressure after Kevin Warsh’s Jackson Hole speech](1c4f488f-32bc-4b49-a0c8-c55d95f5422b.md) · *markets*
 - [It’s not insider trading, it’s offshore gambling!](5bb22de2-f4ca-4f04-b8c0-85cda99d8576.md) · *alphaville*
+- [Inside Nausicaä, Marc Newson’s groundbreaking gigayacht](e028b7ed-016b-4a2c-a35b-94c2e9a59be7.md) · *ft*
 - [The missing piece in Trump’s oil and gas boom: jobs](f060d145-3c1f-4a91-9ed8-ccc364df9c63.md) · *markets*
 - [Consultants head for an AI showdown — with their own clients](709d7e2d-0c2f-45bc-b559-e7328372cf9e.md) · *technology*
 - [And the FTAV chart quiz winner is . . .](35921f10-fdbd-4ca6-b616-694bdaab50a6.md) · *alphaville*
 - [UK offers homegrown AI start-ups £100mn to improve public services](5a10fc78-9a3e-4f12-81e3-dc843b529948.md) · *technology*
 - [KKR to net giant windfall from $17bn sale of USI to Aon](23125dd8-2d09-4c6a-8e55-3245741fba45.md) · *markets*
 - [Software companies pay steep price to buy time against AI threat](485a3d1c-d282-4921-9dee-c644c5856030.md) · *markets*
+- [The City Without Jews — Douglas Smith on life inside Vienna’s catastrophe](487db354-2a78-4c16-bd1b-5ef189a16dd3.md) · *ft*
 - [ChatGPT faces tougher rules under EU online safety regime](6af706a3-6e63-46c2-926b-85461a355e9b.md) · *technology*
 - [Activist pushes EPAM Systems for buybacks as AI hits its shares](d938c799-a188-4bfe-bf5e-bbaeb208cb8e.md) · *technology*
+- [Reading Festival shows rude health of British and Irish music](7ad8348c-0b90-4cdd-b2e4-e18f61cf7842.md) · *ft*
 - [Happy birthday to the First Index Investment Trust](c0341d15-482e-41a6-abe1-ef3e5e9a0d0b.md) · *alphaville*
+- [Kemi Badenoch sacks Mel Stride as shadow chancellor](f16c178f-b07c-4b79-a8fc-2bf4c70d43e2.md) · *ft*
 - [How climate volatility shakes up companies’ earnings too](e5312a58-4634-4376-b7da-515ffcfaa7f1.md) · *lex*
 - [The politics of data centres](55b21118-4c02-4f43-a2b8-8c38ff46a504.md) · *technology*
 - [Donald Trump says US will hit Iran ‘hard’ as conflict reignites](8b09b3fc-bb61-4d9f-aac6-bcef9883fa16.md) · *markets*
@@ -36,5 +50,11 @@
 - [George Santos banned from prediction platform Kalshi for manipulation](eddde22c-aa99-468d-9fb0-36f3edd6e04f.md) · *markets*
 - [Donald Trump says data centre critics ‘want to end up backwards and poor’](744c448c-858e-4398-85dc-a66cecd02abb.md) · *technology*
 - [KKR is the rare private equity firm that bets on itself](865e4bd5-f960-423c-a1bc-931074c74157.md) · *markets*
+- [Swiss lawmakers call for softer banking regulation in victory for UBS](1bdafff4-3e78-4099-be47-755e6b643408.md) · *ft*
 - [US regulator claims Amazon manipulated advertising prices](bafde798-4860-45bb-9226-633a211e8508.md) · *markets*
 - [Elliott builds stake in French industrial gas group Air Liquide](3d30f551-53af-4fab-8271-3f7fd75d5cfd.md) · *ft*
+- [Supreme Court allows construction of Donald Trump’s White House ballroom to continue](60b3e8d9-df14-422c-b513-9d23850b5291.md) · *ft*
+- [Europeans shun Russian finance minister at US-hosted G20 meeting](16285abd-6bc2-4a38-942c-5206c79f4c4b.md) · *ft*
+- [FirstFT: Global bond sell-off deepens](d39b3d1e-cf49-4990-9991-355f6585ca3a.md) · *ft*
+- [FT Crossword: Number 18,468](7d523f10-673d-4d28-a7bb-82e6d4995bb2.md) · *ft*
+- [Number of UK pensioners paying highest tax rates doubles in five years](3dc98731-c523-4d5e-bc06-a148cc40269c.md) · *ft*

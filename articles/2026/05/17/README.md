@@ -1,21 +1,25 @@
 # 2026-05-17
 
-38 articles · [May 2026](../README.md)
+47 articles · [May 2026](../README.md)
 
 - [The many joys of small talk](d71e5f18-5703-451a-8e9f-907b02c52c84.md) · *ft*
 - [Trump’s pick for Republican primary beats senator who voted to impeach him](e2aca448-a6db-4322-b14f-f461c827f347.md) · *ft*
 - [From leadership to succession, executive courses target wealthy families](a9ef912f-cce8-475d-9889-40cb634d5787.md) · *ft*
+- [Global conflict pushes geopolitics up the executive curriculum](e6dc2f07-7960-4dfc-abbe-6304d886087c.md) · *ft*
 - [The Bethlehem Project has moved to the FT News Briefing](7d4374be-17ec-4119-b222-a773c5106e59.md) · *ft*
 - [The Bethlehem Project: Democrats battle over their party’s future](f48b8eb0-394a-4d6d-abbf-5b13bd622669.md) · *ft*
 - [National Lottery CEO: ‘The scale of this transformation was unbelievable’](4de7af6e-42a4-4db8-a4d5-30b36434e811.md) · *ft*
 - [Our best asparagus recipes](b56925fa-72a4-43b6-8786-f99bdcb0f1e3.md) · *ft*
 - [Chinese AI groups pull ahead of US rivals in video generation race](9804b1de-653b-40b2-bffb-17c76ebebe34.md) · *technology*
 - [Europe’s leaders must stop self-censoring](c4a067dc-dfac-487b-906f-c9bbb73016e8.md) · *ft*
+- [China’s two-wheelers ride EV wave into Europe](bb0341b1-e808-45b4-b5f9-c9b88c04d2ae.md) · *ft*
 - [‘Never-ending’ AI slop strains corporate hacking reward schemes](dbec4441-02dc-4053-8500-85677973d324.md) · *technology*
 - [Patagonia shares lessons on what it learned from hantavirus](e34361e4-8929-44a5-9bf0-254d0f7c67cd.md) · *ft*
+- [Birmingham braces for chaos as multi-party vote leaves council rudderless](f93880e2-bf63-45b6-8fb9-7086fd1a4934.md) · *ft*
 - [Chinese data centre spin-off plans dual IPO in Singapore and US](602baf9f-9e66-428e-baec-6c2850d5fad5.md) · *markets*
 - [How Tottenham went from football’s shrewdest club to the brink of disaster](ce97be4c-095f-4b91-9fa7-3844340c5a58.md) · *ft*
 - [The disintegration of British democracy](345d6b73-6812-4c34-ab4f-9565805e0f05.md) · *ft*
+- [EU plan to slash steel imports will hurt Ukraine, officials warn](501e3207-4a9e-4edb-9a80-812cbfbd4f46.md) · *ft*
 - [Record high Japanese yields trigger bets on repatriation](6e363bc3-3114-4ddf-9f3b-67f031b3ef92.md) · *markets*
 - [How Britain can tackle its mountain of unpaid energy bills](f687a5b7-bc66-44a7-887a-a8c8877c4457.md) · *markets*
 - [Bain Capital closes largest Asia fund after raising $10.5bn](cf65b157-6a10-4525-851b-508333ee94d0.md) · *markets*
@@ -24,6 +28,8 @@
 - [Ukraine’s deadly drone strikes on Moscow ‘entirely justified’, says Zelenskyy](c7e98e0b-90c4-4602-86d7-5a99b1b0b7ab.md) · *technology*
 - [Is the Fed turning hawkish as inflation fears rise?](e92afb1c-6abc-4883-b268-98b91c1a9679.md) · *ft*
 - [Britain gets the politics it deserves](0cb0f4c5-c324-4626-9b5d-cec7726264b7.md) · *ft*
+- [Donald Trump Jr’s VC firm touts ‘patriotic capitalism’ in investment push](712a6afa-23e3-480c-a530-6b79cd08a17c.md) · *ft*
+- [WHO declares global health emergency on Ebola](aa55ba2b-8476-4718-8d28-5f60df6ff19c.md) · *ft*
 - [The future of America’s military industrial complex](713d7483-0ca6-46ae-b287-c501b5d81644.md) · *technology*
 - [In America, wealth taxes mean wealth flight](3423cb74-53c0-4884-b276-104693fd4be5.md) · *ft*
 - [UAE says drone strike caused fire at nuclear plant](c4b786a6-55d4-4689-b19e-48a48f7946e6.md) · *ft*
@@ -31,12 +37,15 @@
 - [Tipping point looms for global energy crisis](f636f726-b185-4f6a-91d2-75ea3d1b9beb.md) · *markets*
 - [The looming energy crunch](08665686-f673-46ca-9dba-fd34e1546e7c.md) · *markets*
 - [Nvidia in the spotlight](ec0583d8-dfe5-4f02-b330-86b6dd27e03d.md) · *ft*
+- [Labour leadership battle threatens to reopen Brexit wounds](86280bc9-eb6c-43b9-ae69-83ce043326f0.md) · *ft*
 - [Publicis to buy US data company in $2.2bn deal as it deepens AI marketing push](fa33f1b3-ea8b-474b-9f75-a70536c8d2cb.md) · *technology*
 - [Business investment growth in UK is less than half pace of US](c182ac84-8d6f-4f2f-a1ba-3961c55fc5f3.md) · *ft*
 - [White House says Donald Trump and Xi Jinping agreed on ‘board of trade’ at summit](aed42b42-0ca2-4104-848a-c8bca33fd837.md) · *ft*
+- [School economics class: The Iran war and the future of cheap flights](8301a132-30bc-451e-bd4b-3aa411f96d06.md) · *ft*
 - [School IB economics: Argentina taps foreign banks for $3bn loan ahead of debt repayment](11459975-5002-440d-9148-87199aba7fcb.md) · *ft*
 - [School IB Geography class: Oil majors return to Alaska as US state becomes ‘world’s hottest play’](5815e383-b1a3-43e5-bf4e-39494ddfe3ed.md) · *ft*
 - [School geography class: The twilight of Opec](75eb7c24-5c91-4f42-ba92-b9c0a8f26fbb.md) · *ft*
 - [FirstFT: Government borrowing costs jump on inflation fears](1fcadeb4-68f8-4ce6-87e2-765e50c6717d.md) · *ft*
 - [FT Crossword: Number 18,375](e10391c3-0874-4824-8170-8367ae19c356.md) · *ft*
+- [Asia is headed towards an industrial supercycle](8f941e6a-8b78-4408-8703-78ef9e61d82a.md) · *ft*
 - [Vox becomes kingmaker as Pedro Sánchez suffers defeat in Spanish regional election](be7186e3-4df7-49b8-99bd-d06b1a5383ac.md) · *ft*

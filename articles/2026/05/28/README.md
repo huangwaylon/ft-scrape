@@ -1,16 +1,21 @@
 # 2026-05-28
 
-77 articles · [May 2026](../README.md)
+102 articles · [May 2026](../README.md)
 
 - [Nvidia chief Jensen Huang to join board at prestigious Beijing university](1c567fe9-6df9-4313-902c-c8c65782c19e.md) · *technology*
 - [Record heat for May](ca0a674a-e934-40b5-bbe5-b67f78e84c0b.md) · *ft*
 - [Letter: Oil futures’ pricing masks true extent of energy crisis](89ed82b0-ff96-4609-bad5-d1bcebcb6f94.md) · *martin-wolf*
 - [Letter: Burnham’s bid for No 10 baffles this party member](277c3d1c-a8df-4437-8d94-f2189d60de48.md) · *ft*
 - [Letter: A climate silver lining?](0218e3df-a822-4bc6-9213-c5a053f4b2f6.md) · *ft*
+- [Letter: Private credit valuation methods may not hold up under stress](3c2e67ff-6e72-426c-8fd3-45d62909063e.md) · *ft*
+- [US and Iran exchange fire amid increasingly strained truce](de9e4ee6-a370-4934-a456-41bd10a60350.md) · *ft*
 - [India’s Narendra Modi drops eviction bombshell on Delhi Gymkhana Club](361e8814-cfbe-4b28-9b0d-cb2baeda5b22.md) · *ft*
+- [How Ukraine’s drones turned the tables](0f1289a4-701e-4ce1-9ad5-eaa4e5146a53.md) · *ft*
 - [The backlash against AI](c978842e-58e3-4639-bd3b-92ef2d8a4527.md) · *ft*
+- [My night at London’s most expensive sushi restaurant](1fd59ecb-7f97-404d-b4fa-4c4a97731d21.md) · *ft*
 - [The parents seeking out quirky preloved children’s clothes](5851e9b8-29cb-4457-972a-a8c5a59512b5.md) · *ft*
 - [No, now is not the time for UK rent controls](ea0319c4-b210-46a6-8cae-6c3d3ff1ce8f.md) · *ft*
+- [China’s farming giant Syngenta says it has no ‘nefarious’ intentions in the US](92a91299-64cc-4fa3-a5d7-cc10561c545f.md) · *ft*
 - [Europe’s Climate Leaders 2026: interactive listing](1d4be2a3-e986-40e1-96a4-2ef732ed143a.md) · *ft*
 - [Luciano Giubbilei’s Casa Newton is a Tuscan fairytale](cfe95a13-96b7-411c-8e76-2597307471e9.md) · *ft*
 - [Five university leavers on what it really takes to land a graduate job](16e2d97b-29e0-4a16-805e-f79ec2b15a5f.md) · *ft*
@@ -24,45 +29,61 @@
 - [America’s hegemonic glory is under threat](1f088eae-d116-4eca-93b8-283a4695ce71.md) · *markets*
 - [Ukraine is turning the tables](7beeff28-27b4-417a-b1ef-43298f736f00.md) · *technology*
 - [Nicola Sturgeon under scrutiny over embezzled SNP funds](58138094-2edc-4bcd-8c44-2f21ab5c10d2.md) · *ft*
+- [Why Europe must embrace tariffs](98768d2d-d9dc-4344-971c-b6496c92a662.md) · *ft*
 - [Superdrug IPO would put lipstick on a drab UK retail sector](cb4e00c1-3bfc-4f68-80a5-6b3256bcdf4a.md) · *markets*
 - [SpaceX and the Zuckerberg discount](e0485f5a-e50a-4dea-9e42-3dc38d82111b.md) · *technology*
 - [Rouble’s strength piles pressure on Russian war economy](e04025b9-f53e-4afa-9944-f787bb58125d.md) · *markets*
 - [How to close AI’s accountability loophole](d93569bf-ab40-46c7-8064-ba958b7bcf07.md) · *technology*
 - [Anger and suspicion as Ebola spreads through eastern DR Congo](24b6d503-47ac-4c2c-9ebf-c87d94e5d647.md) · *ft*
 - [Kirkland & Ellis to spend $500mn building its own AI technology](1825bb59-7b28-460d-b009-ee3cea5dbac3.md) · *technology*
+- [Tank maker KNDS vows to guard against political meddling as it readies IPO](af3b6445-8731-42cb-95c6-9137770bbc4d.md) · *ft*
 - [EU to broaden import quotas and tariffs against China](e28fe696-ac30-4543-a105-febc82789f87.md) · *ft*
 - [Chip stocks race towards biggest gains since dotcom era on AI demand](48cdf575-5509-4b50-a54d-1b767e41be47.md) · *equities*
 - [Exxon fracks its blue state exit](3c9d2424-bd71-4190-98d4-db32f6626ef4.md) · *markets*
+- [Transcript: How Ukraine’s drones turned the tables](98485a7e-f340-4cc9-81c6-63035e788d41.md) · *ft*
 - [Transcript: The backlash against AI](01a61261-f609-4f66-bdd2-0e2d6e1de950.md) · *ft*
 - [Analysts’ views: forecasters dispute market view of likely policy at Fed and Bank of England](5b08f298-f66e-4bd1-a5ea-dea3d7b9b1b1.md) · *ft*
 - [AI boom outweighs Iran war pain, Korean central bank chief says](2d1c6dbb-aef5-4f08-bc5a-20c0aa3c1149.md) · *ft*
 - [Senegal’s increasingly domestic debt crisis](d345d751-4207-48af-af7d-4e6842b17c3e.md) · *alphaville*
 - [Brussels plans to start Ukraine’s EU membership negotiations in June](58c35c77-8ffa-45aa-b5d0-c1cdcd15c668.md) · *ft*
+- [Australia sues Post-it maker 3M over ‘forever chemicals’](96c8fa0f-d274-4a38-b417-a6e1864fc4a8.md) · *ft*
 - [Semiconductors: supercycle or superbubble?](6a46db1b-4012-48fe-8150-14fdf4dcc8af.md) · *unhedged*
 - [FTAV’s further reading](8c801fe9-1e5c-461f-a87a-9e3b40f8b1e9.md) · *alphaville*
 - [AI boom squeezes optical tech and Huawei makes a chip comeback](0d9fe3e2-904f-494c-b10d-6292aebc334c.md) · *technology*
 - [Ousted BP chair hits out at ‘lies’ over his conduct](5befcbca-876a-43bd-adde-a9da7732d218.md) · *markets*
 - [Payments group accused of being ‘Chinese backdoor’ moves staff out of China](b0b16d69-15f6-4c35-bbb4-65633fe863a5.md) · *markets*
 - [Belgian gunmaker FN Browning to buy UK sniper producer](7bf7fc61-9518-4994-b3f5-69ed983de6bd.md) · *ft*
+- [BDO fined £2mn for ‘pervasive breaches’ in audit of collapsed NMCN](e117a00e-fc2f-4171-9db1-5ba13924892e.md) · *ft*
+- [Wes Streeting’s uphill challenge to stop Andy Burnham](a158df15-c961-43ab-9827-bd72ce236fb9.md) · *ft*
+- [Ministers must make fresh push for welfare reform says UK government adviser](8685957d-d259-4261-aea9-fb64ec099ab5.md) · *ft*
 - [A tale of two EU-US comparisons](8bdb63a2-b205-4c21-80b0-4f079236d111.md) · *ft*
 - [Arsenal, PSG and the rise of the capital club](d3d58166-064c-4261-9963-3849847c9d45.md) · *ft*
+- [These statement staircases are next level](4b7f3c3f-3844-4372-b6ef-4cac73f4f0ac.md) · *ft*
 - [Iraq faces summer blackouts](f121e88a-46c7-42e2-a19e-82f5f3df53ac.md) · *markets*
 - [Colombia’s erratic leader refuses to be a lame duck](d7b898c9-85bc-413e-9738-fb0533145019.md) · *ft*
 - [EU fines China’s Temu €200mn for failing to prevent sale of illegal goods](5beb72de-4c60-4f43-89c6-f36f5d7d5e05.md) · *technology*
 - [Farage is facing his own menace on the right](73126c30-8fd1-414a-afa4-9a8b87a3080a.md) · *ft*
+- [Israel attacks Beirut in new wave of bombing](f62d983b-b82c-46a4-9d13-b3a8a568ae17.md) · *ft*
 - [Land — Maggie O’Farrell’s ambitious novel of family, Ireland and empire](c6cc5145-0fea-4590-8ccc-0a7d750707c8.md) · *ft*
+- [Backrooms film review — creepy meme becomes a young person’s nightmare of middle age](b18529aa-5949-44bf-9606-4b191eceb116.md) · *ft*
+- [Trump is pushing Canada and Mexico towards China](5cdd89c6-9259-4c92-a9d7-d01930d5cd37.md) · *ft*
+- [How Texas utilities are preparing for more extreme storms](6a6fb9bc-c8b1-4cca-9448-3f8012e2c87a.md) · *ft*
 - [What made the DoJ go after this particular prediction market insider?](393182f4-26bf-437d-8e82-c9a4bd10ea65.md) · *alphaville*
+- [Meloni spars with defence minister over EU rearmament loans](9e929a78-b7c8-4c02-902d-78a296596448.md) · *ft*
 - [Ex-SJP partners allege wealth manager took clients without paying](c7f80db3-87f6-49e8-af4c-39998b873fee.md) · *markets*
 - [Garsington’s La traviata is a cut above the average](a2b86ced-335f-4082-9152-5583cd47c8b2.md) · *ft*
 - [Who decides which jobs AI will take?](8ddc4bcb-b2d7-4e0a-b8d2-0f0dc7374f85.md) · *technology*
 - [Ousted BP chair Albert Manifold clashed with company secretary before removal](646c2cbb-dbe4-45a3-a650-2c372a8328f4.md) · *markets*
 - [Why you should enter the FT’s new stock picking game](f46e8fd5-aa43-4357-8331-95a698c4ea61.md) · *markets*
+- [Billionaire Tilman Fertitta to buy Caesars Entertainment in $17.6bn deal](86b4d885-0bba-4547-832b-bb2481f3cae9.md) · *ft*
 - [Why Democrats are feeling optimistic after Ken Paxton’s Senate primary victory](7bd79ade-26a6-4064-a93d-c4a327847b24.md) · *ft*
 - [The Pope disrupts Silicon Valley](e98d7451-19ee-472e-9b92-8938eab0e205.md) · *technology*
 - [US core PCE inflation continues to rise](ff56da96-fb1b-4924-9c44-b5442c531022.md) · *ft*
 - [BP should never have made Manifold chair](bb2e4ffd-c9b1-4f8b-b7cd-66058da2d259.md) · *markets*
+- [The Bethlehem Project Podcast: An immigration raid divides a community](60ce0671-a60d-4041-85a9-ec137d09ec7a.md) · *ft*
 - [Tuner film review — Dustin Hoffman and Leo Woodall are pitch-perfect in blissful safecracking caper](b29a0d94-33af-4e3f-b74e-beb3ba6a2e90.md) · *ft*
 - [Power Ballad film review — Paul Rudd and Nick Jonas in a catchy music comedy with feelings](9d1d5ac3-ecc0-483e-9a04-21fdafd9f8be.md) · *ft*
+- [Moss & Freud film review — naked portrait is basis for tame tale of kinship](e0640ce7-6c50-4423-92b3-e5aef3941b1d.md) · *ft*
 - [Germany shifts on EU oversight of financial services](c7507d54-768a-49ab-95e9-06ac13e94966.md) · *markets*
 - [EU wants crisis powers to seize control of chip supplies](9d7d6204-4fc7-4f1d-af05-473c3649efcd.md) · *technology*
 - [SpaceX IPO boldly steps into the unknown of AI economics](f757f67f-a7b4-45ec-a42e-026b986631e0.md) · *markets*
@@ -71,11 +92,15 @@
 - [Britain’s expanding ‘lost generation’](a39bf957-81e7-427c-bb50-b292ee3e086a.md) · *ft-view*
 - [Caesars’ billionaire buyer hopes luck and leverage go hand in hand](427c4fb6-1eb6-4216-8f6e-36abb9813656.md) · *lex*
 - [Washington nearing deal to extend Iran ceasefire, US officials say](89c43161-27c3-4e4d-a5f6-49d895cde3da.md) · *ft*
+- [Birds navigate using ‘gut feeling’, scientists find](27f061cc-881f-4883-98da-a20ff8c40cc1.md) · *ft*
 - [AkzoNobel should avoid painting itself into a corner](85f435ab-c32c-4af3-b2f5-49c8d6979516.md) · *lex*
 - [Anthropic finalises $65bn funding deal to surpass OpenAI’s valuation](fd0aec4a-50d1-4594-b489-7420bd0b4268.md) · *technology*
+- [FT quiz: the week in news](a51b7335-19f0-454f-a6fd-5c2df63d2456.md) · *ft*
 - [Chevron CEO warns oil prices to jump over summer as supplies dwindle](7b3211f8-2bca-4429-9bb6-0fa32f410b4d.md) · *markets*
 - [Elon Musk’s tweet undermines SpaceX’s claims about Anthropic data centre deal](7df0906c-6d9b-4440-b94e-65af0a785f7b.md) · *technology*
+- [Benjamin Netanyahu orders Israeli forces to take control of 70% of Gaza](a05555e9-a6ba-4162-976c-faac6840716a.md) · *ft*
 - [The chip and memory stock frenzy](e6e2228a-1f94-4afb-b165-ce3c2daaa084.md) · *markets*
 - [Amazon scraps AI leaderboard to stop workers chasing usage scores](b1a62a7f-6df5-4c90-94ce-64ce9c9961b6.md) · *technology*
+- [FirstFT: Russia overspends on Putin’s Ukraine war](cc539034-0184-428a-a8ff-df48124f1eaf.md) · *gillian-tett*
 - [FT Crossword: Number 18,386](8771e611-ee2b-477f-9ac1-c38796bc0e4d.md) · *ft*
 - [UK and European passports linked to restricted Chinese investors](d4b90b1e-e93a-4f19-9948-ebf92a58a255.md) · *technology*

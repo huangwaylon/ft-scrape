@@ -1,6 +1,6 @@
 # 2026-04-21
 
-196 articles · [April 2026](../README.md)
+214 articles · [April 2026](../README.md)
 
 - [Letter: Deterrence is not the only strategy to avoid wars](bde2ca83-c6e8-4aa1-acaf-5653465f324c.md) · *ft*
 - [Letter: The squeeze on chocolate companies was entirely predictable](2af0ce98-0f7c-4f2e-b9df-930225107442.md) · *ft*
@@ -8,13 +8,17 @@
 - [Trump’s social media posts are transforming oil trading](f8a1525f-6ccc-42f7-b08f-7b864dd23b93.md) · *ft*
 - [Jeff Bezos’s AI lab nears $38bn valuation in funding deal](87ea0ced-bf3c-4822-8dda-437241570ded.md) · *markets*
 - [Trump allies build record $350mn war chest ahead of midterm elections](01e3925e-bca7-4595-9788-ee64f4e94f5f.md) · *technology*
+- [Japan lifts ban on lethal arms exports for first time since second world war](539bdbe1-a535-44fb-aa7a-2c1fe1828adf.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](00c7935a-9a2f-4a52-9bd4-9a0d6955f42c.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](00fb4b55-a09e-4ebe-a985-cc7e6e65be67.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](079bf700-9810-43f2-8024-bef519535d67.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](0b91a380-d411-40f1-88c6-700c3d8095f7.md) · *ft*
+- [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](0ee882ef-970e-47e9-be9f-0fa5da3ae434.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](18c234e2-019a-448d-bf17-35bb2c146add.md) · *markets*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](193121d9-6462-458f-9951-93ff2eb082b8.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](1c91143d-c552-4fd0-ae44-3734dca749b7.md) · *ft*
+- [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](25f1bd15-50d4-4e55-885b-35ed50353cd9.md) · *ft*
+- [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](25f508e2-f1ed-435a-850b-185c20038f3e.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](2ad0fb1f-2a61-42bd-8171-02343aca4760.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](3008b47e-0bf6-41bc-a3b9-8d1b08e780d9.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](3994cf47-9e91-4cee-b639-aa96e88aac90.md) · *ft*
@@ -43,27 +47,33 @@
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](c876c7c3-03d8-4b78-9334-f8edd917ae06.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](cc4dc7eb-3e41-4154-bc44-60cc4b497390.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](d31cb252-03b2-4bca-88e9-6231d0e79d28.md) · *ft*
+- [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](d3ec82f9-76be-4b01-aa87-d93636e7da49.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](dc30a601-20d0-4594-a961-c03432b302d5.md) · *ft*
+- [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](ed16bf24-f478-4bfd-9e0d-549dd7f8c311.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](f3853437-304b-4096-b748-dace2b81d3c8.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](f3c45cd3-d269-4e8b-a75a-076cd6a5d79c.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](f65fa1a5-ae2a-4a9f-ba7b-1c39d7bdc2cd.md) · *ft*
 - [Middle East crisis Day 53 as it happened: Trump extends ceasefire, Iran accuses US of violating international law over vessel seizure](f7e9d1c5-afae-4560-8fc7-9fe4f1b4dc44.md) · *ft*
 - [MPs chastise Starmer over Mandelson scandal](e174a59e-982d-4350-a5cb-3571b573df82.md) · *markets*
 - [Melbourne’s hottest new hangouts? Wine pubs](64d4ee38-4e8c-4065-a88d-9274670daa54.md) · *ft*
+- [Les Sources de Vougeot: a vintage stay among Burgundy’s grandest crus](d4e6d2da-dd38-4a18-8e22-3602ecea7e96.md) · *ft*
 - [The growing appeal of adjustable clothes](fb6a8488-9317-4f65-9c37-a9c4117b4f77.md) · *ft*
 - [‘Kiss of death’: how the US killed a Swiss merchant bank](861bbb39-9cdb-4e80-933a-46b0d7104e5e.md) · *markets*
 - [UK school meal providers warn against push into ‘the world of lentils’](b1fe582b-d9a7-4b27-a5c2-cd018b251a80.md) · *ft*
+- [Marine Le Pen’s niece seeks rightwing alliance for 2027 French election](40a6192e-4c45-44cf-aa8c-34bf1c89bcd9.md) · *ft*
 - [Home golf simulators are on the upswing](f458d7d5-71bb-4f3e-b3b6-7cb7cbfdd772.md) · *ft*
 - [For sale: a perfect time capsule of Australian Victoriana](5855d36f-c644-45a0-b755-215eb3f18e8b.md) · *ft*
 - [Top US insurance regulator warns of risks from push into private markets](69d486e7-3584-4abb-9b45-fac5e1b453d0.md) · *ft*
 - [Ed Davey tells frustrated Lib Dem MPs the party will ‘keep winning’](22e652cd-5061-4b60-8485-a47749f5d6b0.md) · *ft*
 - [Thom Tillis: the Republican blocking Donald Trump’s pick for Fed chair](9afbd6ad-e5f1-4d66-a9e7-1842f24a6cc8.md) · *ft*
 - [In the age of AI, recruiters need to rethink their jobs](05f7ab72-39c8-48a6-9e27-0df217757029.md) · *lex*
+- [Donald Trump’s ‘Board of Peace’ held talks with DP World over Gaza reconstruction](873b866b-fd17-426d-8cb1-a34566e2e1d4.md) · *ft*
 - [JPMorgan to invest in Europe and UK in expanded $1.5tn security initiative](dd007c3b-1d79-4835-bfae-ea568aec45b6.md) · *ft*
 - [Sotheby’s strikes $100mn debt deal with KKR backed by auction fees](72ecd622-e40c-4937-b31c-c9fc9c7c89d9.md) · *markets*
 - [Babcock’s cheaper warships offer the Royal Navy hope](82fafcaf-7770-41d3-9497-e25ffad27192.md) · *ft*
 - [Too late to turn to Europe?](20070b65-b8f1-4bf4-8b44-78b58ce21195.md) · *ft*
 - [Tackling energy security can no longer be put off](6b4ee95e-d181-437d-ad46-f6db6352aef9.md) · *markets*
+- [Selling Poland’s gold reserves to buy arms is a ‘mirage’, minister warns](eff29fa2-12da-4d98-a0de-c75ee89b6968.md) · *ft*
 - [Will social media addiction go the way of cigarettes?](154d34b6-3e04-456b-af33-ea12c8fa5945.md) · *ft*
 - [Transcript: MPs chastise Starmer over Mandelson scandal](207006bb-8523-4718-8395-efe095aa694b.md) · *ft*
 - [Private credit faces strain as borrowing costs edge higher](47606fe2-108e-4a71-ba2b-9e1b779edda8.md) · *markets*
@@ -82,6 +92,7 @@
 - [UK labour market stable before Gulf war](6bcd345a-45e3-4c47-b556-db82c5f99af2.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](0096461e-f7ff-4e62-9fe8-7f49ec9a8830.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](01322973-6cbc-46d6-9450-726b186a0d75.md) · *ft*
+- [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](0699aafc-13ff-491a-be8f-2d05fa356aa9.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](07638088-1c8e-4583-aadc-6e96a51d8d20.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](2e727e6a-b060-45b0-b9fa-5e6048eeb154.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](2f6b3265-ea27-4144-ace4-b7659f86188a.md) · *ft*
@@ -90,6 +101,7 @@
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](38b6cbb3-8b93-4bec-bf25-d0c2a1e0df46.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](40308889-f679-4282-8612-dc35898f9ae5.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](40c22b99-d508-4349-a73b-8e4bad84b3a3.md) · *ft*
+- [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](5023f923-d6f5-4127-ab10-5f07b1afe246.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](5279d741-66f2-422e-a7f1-3e3e651dbd75.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](5992ef01-c27f-467d-aa93-fb6d362ab864.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](5f4f4072-e4db-4f2f-ae91-50ab1d32920f.md) · *ft*
@@ -98,6 +110,7 @@
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](705f2b7f-2484-4f39-bcfb-519009cd4d9e.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](87583104-fa0f-4488-9d59-78c36aa6d927.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](8b3a49c5-e3af-48e6-bc01-7be0ee33e6ac.md) · *ft*
+- [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](962b3777-2f7d-434f-ad96-2d07412dea3b.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](9f3d0a73-1397-4937-a590-b1bf8ab2d45e.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](a30fea68-b211-48d3-b27a-4840ef674f81.md) · *ft*
 - [Mandelson scandal Day 2 as it happened: Opposition leaders say Sir Olly Robbins’ evidence is ‘devastating’ and ‘damning’ for Starmer](afed288f-b1d7-4485-8dde-b163a4425715.md) · *ft*
@@ -130,9 +143,11 @@
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](0467ecaf-3161-4cf7-bce0-0e644a68d3e4.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](076d6b54-c72b-4f9f-8d32-c93ca7535d3f.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](11b92e40-8e16-4ba6-8f1b-9089885e3c89.md) · *ft*
+- [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](15d09a0c-756f-4fdc-8827-c6e4019e4141.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](175472a7-91c6-4db5-a08c-e029502543f1.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](21500cc9-0721-411f-a5d5-9264893d2ae5.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](25241a15-4f61-4f17-aea4-e7bf930c360a.md) · *ft*
+- [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](29091f3f-7cd5-4d70-b31c-aa8d4665b7d3.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](2e2ce94f-47dc-4293-b3ea-6375a78a3ffb.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](35e67eef-96df-41c6-b071-2e5e4d1041a6.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](4350d188-02e6-4208-9957-89cde7e59754.md) · *ft*
@@ -143,6 +158,7 @@
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](79bb0e91-7ce6-48e9-82ee-5f00e222c4dc.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](7cae7f3d-eb60-4658-bd7b-f57aeb61b8b5.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](851602dd-225d-4296-b381-baa2f1726301.md) · *ft*
+- [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](855b0cc7-6535-464f-b826-dd4ede51101c.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](8a8ca70a-13e5-4237-9c6f-1e6ae5ff5340.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](94c1fdee-36a0-44ae-9d11-e66addc7693b.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](95e2675b-346e-4e80-8b94-1ed44af439ea.md) · *ft*
@@ -155,6 +171,8 @@
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](cfd28ce4-7f0b-4c69-9f62-db47964fc7ec.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](d5a47aae-179f-4751-9c63-69fe286b575a.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](da7b8702-897b-4fc5-afce-133749f970d0.md) · *ft*
+- [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](ea4c3d68-1763-4394-ba76-68a35f808cb5.md) · *ft*
+- [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](ec2a158f-e3b3-47d1-a52c-845e7456ea78.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](ec4ead62-ba39-4979-972d-a0b0c5a00223.md) · *ft*
 - [Federal Reserve hearing as it happened: Senators grill Federal Reserve chair nominee Kevin Warsh on independence from Donald Trump and personal wealth](fbc751a5-2d21-49e5-8290-60ae34a9eda5.md) · *ft*
 - [Reader callout: are you going solar to avoid the energy crunch?](a72963c3-c5ca-4eb4-9971-ba44118b1af3.md) · *ft*

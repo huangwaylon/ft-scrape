@@ -1,6 +1,6 @@
 # 2026-04-13
 
-129 articles · [April 2026](../README.md)
+148 articles · [April 2026](../README.md)
 
 - [Correction: Stefano Pessina and Ornella Barra](c3545c19-279f-453e-bb08-7eafe0472dc9.md) · *ft*
 - [Letter: Jaw-dropping cuts in physics departments](2cee80f5-ea8c-434d-adaf-bbf78306bed9.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Insolvency lawyers — they can always afford the rosé](70f7f1ea-2b8b-4582-a861-9ff33fbee95e.md) · *ft*
 - [Letter: Last word to Scott-Heron’s poem ‘Whitey on the Moon’](946f81e6-7d61-4a1e-8f63-91949e7d3d09.md) · *ft*
 - [Letter: The singularity hypothesis](26c1af5c-6ed9-48ed-94c1-3b58aea258c2.md) · *ft*
+- [Letter: Maslow’s pyramid and the liberating power of AI](2ba5563c-fcdc-4a35-b2e8-9d8c869aefd8.md) · *ft*
 - [Letter: Why UK defence investment recalls that IBM adage](ea610786-c183-4282-b002-56d69ee7381c.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](105a8bff-4539-46b8-8d58-9b200ea67d7b.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](169093d6-3d45-415f-8cb2-1cdf9df2e285.md) · *ft*
@@ -20,29 +21,36 @@
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](33d11e15-9328-4228-8ea4-4a61381de907.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](3b0e6954-c385-4dcf-ab7b-6df4322d50a9.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](3db01531-1afa-47b1-b958-dd0ad89e593f.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](46839c6e-91cb-40be-a553-9358a29d4e2a.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](487569e9-864b-4d7b-a99a-44ce0faf6328.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](4fefa60a-5bda-422e-baba-3d84a0867d5d.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](5bdb3f5b-1892-4e3d-9128-e0b08b7db8eb.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](5d8199c0-279c-4884-b8d0-66ca04c57432.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](6268d776-1df5-4675-9313-dcc10cc76ded.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](6d41e245-2179-4248-9b92-86ab71161be8.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](6e25317d-7d1a-4c5a-ab4b-6fb1b2fdf6a7.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7195ae67-3d45-4e31-b3ae-c68555b6d4b9.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](79edf873-454c-4acd-981a-6e1a18f0240d.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7e10f937-808d-43fa-8025-67ab1e1d9987.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7eb35954-3569-4a27-b7c9-d9ab6c18ecb0.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7f42e120-a697-4c3d-b099-0293cfc1d32d.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7f833c6f-f3af-489b-be31-f10fdc273721.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](80c06935-f459-4e3c-a708-54d58f242838.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](83f92a0b-7ede-4ea4-9914-152b70dea665.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](8e89c33d-f137-4ce8-9592-d630b35900e4.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](8fafcb99-33f4-46ed-ba7e-b3e5fda8215b.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](9490476f-50e5-4a86-8d69-d8ba9b9d2a79.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](964cf677-9529-44cc-bfb6-9054bb40f54a.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](998f33d0-b89f-4b2e-a06a-60720c202872.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](a2d84831-436a-46ae-8bcd-de905c0de6ae.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](a8843e99-7655-4ba8-9b44-a21290aff7bf.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](a987d379-1157-4d91-9ad7-d22d8725c6bf.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](af7bc467-cd19-4b99-b62e-7dc5585013ae.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](b60442b8-fe88-4760-b74f-0f9913dfba95.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](bcd28f07-4f33-4501-8087-1411d60f101e.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](bed52790-6f16-4c78-a59a-df00a6aca57c.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](c1464dbe-5ce8-4711-aac4-6ee5d6949301.md) · *ft*
+- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](c1fbe30a-4f54-4e43-b8be-8678a69e3307.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](d669bd22-23a8-427d-8178-0614e05d1061.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](df8d7524-4e8e-4ea2-9496-e637d624e50f.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](eaac8b3c-f296-433f-94f7-f25563aca958.md) · *ft*
@@ -50,20 +58,26 @@
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](f6ea9ec0-c435-469e-a6cf-45138fbe1ea6.md) · *ft*
 - [Breaking cover: the future of the business book](4651ae29-51b2-416c-89bd-3427617b131a.md) · *technology*
 - [The less technically literate might be a touch concerned that your AI escaped](75efd2ab-9576-42e7-a3f8-2fea6ba5958b.md) · *technology*
+- [Pope Leo says he has ‘no fear’ of Trump administration](5cfc03ff-6966-46fd-a62f-01b2452402dc.md) · *ft*
+- [Hungary ousts longtime prime minister Viktor Orbán](f32467d7-84ad-4bea-b730-8ff3f5216c7e.md) · *ft*
 - [Meta builds AI version of Mark Zuckerberg to interact with staff](02107c23-6c7a-4c19-b8e2-b45f4bb9ce5f.md) · *technology*
 - [Carmakers’ new weapon to tackle EV range anxiety](d9949c01-fdf1-43ce-b3e8-7c382d3870f6.md) · *ft*
 - [Inside the ‘Edwardian’ house built on a London rooftop](1b6e65c8-2038-468d-ac09-8b5b6a1d5a8b.md) · *ft*
 - [Stories of superheroes, spellsmiths and southern gothic terror](9457bf8e-e3d2-4d27-bd3e-caa5fcf138ab.md) · *ft*
+- [‘He knows how to get his way’: Labour’s survivor, Ed Miliband](1f7ec4cb-d63c-4a3e-a6aa-44c46dba2dd3.md) · *ft*
 - [Sotheby’s offers to pay sellers interest as art market struggles](b240451c-ab9a-4115-b8f3-106e70d90f84.md) · *ft*
 - [How Strathberry put Scottish handbags on the luxury map](05904ea6-9ead-4dac-b3a6-6d6846a49b64.md) · *ft*
 - [UK state-backed fund Nest invests £450mn in US private credit](bfe772e3-1a6f-426c-af9a-53432e5d5d85.md) · *markets*
 - [Bets against US stocks will have ‘wind at their backs’, says Carson Block](83b4d584-686b-4228-a59e-79f15c7510b7.md) · *equities*
+- [How to get the perfect pout, according to HTSI’s beauty guru](0d8cb9b8-1ca2-42c4-8ac5-b2b10524f7e1.md) · *ft*
+- [What happens in Sudan will not stay in Sudan](4ff2b813-e347-4373-8355-d19a49af5391.md) · *ft*
 - [Luxury retailer Mytheresa has sights on Middle East growth despite conflict](57c5d3b8-cc31-48fd-9a7d-838040b5b7bc.md) · *ft*
 - [Boss of state-controlled Poste Italiane defends €10.8bn bid for Telecom Italia](db784cec-bd80-46da-8333-281a1c7dedf3.md) · *ft*
 - [Pret A Manger owner JAB books $6bn gain in 2025 from JDE Peet’s sale](d769036d-54b7-4f47-8276-bc16ab592f95.md) · *ft*
 - [Who lost the UK bond market?](4b258818-4935-4507-b554-bccc5fd05b66.md) · *markets*
 - [We are stuck in a currency doom loop](5cf684f1-d198-40aa-8d4c-2e2bbb5873f0.md) · *markets*
 - [UK government urges companies to work with it on protecting undersea cables](6a6815c5-b74e-4bc8-8c01-952c01319d69.md) · *ft*
+- [Weight-loss drugs and Mars bars: Novo Nordisk’s comeback bid](59f18923-8aac-4db4-aba6-6912928254a3.md) · *ft*
 - [Five UK water companies spent more than £32mn on appeal to raise bills](0094ee82-c50a-4c76-a29c-3e529e4c9b0c.md) · *ft*
 - [Transcript: Hungary ousts longtime prime minister Viktor Orbán](165fd70e-7455-4733-a433-b27a4dbd71a1.md) · *ft*
 - [How the Federal Reserve could shrink its balance sheet](44fb0bdf-aa95-4cf1-9e1f-98b6d2a549a9.md) · *ft*
@@ -87,9 +101,11 @@
 - [Battery giant CATL is no longer just a play on electric vehicles](561260cd-bea0-421c-bbce-babed3d4cf7b.md) · *lex*
 - [Southport killings ‘could and should have been prevented’, inquiry finds](75effb2d-2692-454f-924c-5dc575175ec6.md) · *ft*
 - [What happens now in Iran?](461bdf3e-7b9c-4d35-b3ac-c2c3ea7331f5.md) · *ft*
+- [The price of marriage in Switzerland](405df687-2f55-424e-a838-92a3d165bd3a.md) · *ft*
 - [Bank of England wins US approval for new way to rescue failed lenders](4a07d101-38f6-4ae3-8bcd-011b0b7370a1.md) · *markets*
 - [And the FTAV charts quiz winner is…](c259a034-5905-4983-b12d-a6a1a1c892c7.md) · *alphaville*
 - [Opec production falls more than a quarter as Iran war hits oil exports](2d538fd5-0acd-4403-8372-798efa96dd4f.md) · *markets*
+- [Europe’s far right questions merits of Trump ties after Orbán defeat](19335eb8-3c7a-456d-a959-0214e7fe5244.md) · *ft*
 - [AI chatbots misdiagnose in over 80% of early medical cases, study finds](b10002fc-5fff-4e4d-bf64-0502b2d09bb1.md) · *technology*
 - [US judge dismisses Trump lawsuit against Wall Street Journal](0d8df54e-3753-4a0f-8d8d-837475ac2ec2.md) · *ft*
 - [Files proving legitimate expenses ‘disappeared’, ex-Opec chief tells court](059ba2ae-7681-44bc-8a4f-9761499150b1.md) · *markets*
@@ -100,6 +116,7 @@
 - [The Rolling Stones have an outrageously good time on new single Rough and Twisted](7ed32855-5e62-401c-a52b-7c2d95d565eb.md) · *ft*
 - [Robot-Proof — can the next generation keep a step ahead of the machines?](2f1c72f1-e1bc-42b2-9b71-1cd6ad3a39d6.md) · *technology*
 - [Euphoria Season 3 TV review — Sydney Sweeney and Zendaya return for dark and seedy new outing](7f033681-6c45-49d4-9c66-31ed8102d7b3.md) · *ft*
+- [LVMH sales hit as Middle East conflict delays luxury recovery](722821bd-a93f-4a3a-b817-4105ec6c712a.md) · *ft*
 - [Goldman Sachs retains knack for spinning anxiety into gold](ec5d9079-5668-474d-b096-f11b8e580839.md) · *lex*
 - [Farage and Kwarteng’s bitcoin treasury company has just one non-executive director. Who is she?](400ebdfb-b751-4328-93b6-53bb7d4a809e.md) · *alphaville*
 - [The end of the Viktor Orbán era](74129743-5c8e-4090-9c1e-39d169408d5b.md) · *ft-view*
@@ -119,8 +136,10 @@
 - [My Favourite Pieces: the pins that send out a message for Jill Wine-Banks](06fe0bfb-618b-4b20-af24-0fd45b1baeac.md) · *ft*
 - [Chanel puts a luxury spin on ’90s gaming nostalgia](e9d780e2-0a54-484a-848c-f74a1ee8be0f.md) · *ft*
 - [IWC takes its aviation watchmaking into space](ecf574cd-287c-47fa-beff-448a4104f142.md) · *ft*
+- [The hidden attractions of the watch caseback](aef67c4a-1d00-46aa-833c-d72f879a7c3e.md) · *ft*
 - [A photographer’s take on horology and the nature of time](a9881ab6-4c1e-4419-8f1c-1ee2d330fd99.md) · *ft*
 - [Jewellers take a shine to alternatives as precious metal prices soar](c7d3ae57-02ac-4fdc-b67c-d46708bd0ac3.md) · *markets*
+- [Print proves its staying power for jewellery branding](0e638dd9-f8f1-4173-bc17-c76990f3f478.md) · *ft*
 - [Watches and Wonders offers ‘perfect playground’ for young innovators](287e38d0-adf2-4711-bf26-4c375efd9702.md) · *ft*
 - [Gold’s surge puts margins under the spotlight](a18ae560-d0c4-444c-a3b9-6e05288ff778.md) · *markets*
 - [The chequered history of Steve McQueen’s Le Mans watches](cef6c017-b9b1-4d7a-87d1-ce7a668fbdd3.md) · *ft*

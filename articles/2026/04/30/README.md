@@ -1,6 +1,6 @@
 # 2026-04-30
 
-135 articles · [April 2026](../README.md)
+141 articles · [April 2026](../README.md)
 
 - [Letter: Let’s look at aid as shared investment in stability](0cb4be81-e129-48f5-b0be-6dc2f2ea5d41.md) · *ft*
 - [Letter: Science and the liberal elite](151c497f-a7c0-4d59-8c4c-e35fe8f6a82b.md) · *ft*
@@ -30,6 +30,7 @@
 - [UAExit adds momentum to the Opec doom loop](fcfbb75c-1c7e-4031-ab9e-bdcfe3f51a1c.md) · *markets*
 - [UK’s Wycombe Abbey school forced to close China campus](3e5c354d-1310-4b9e-916f-0f7d041b4775.md) · *ft*
 - [Rooster — Steve Carell gets up to mischief in new show from Ted Lasso creator](56c815b6-abcb-4547-984c-b1ee20b74bd0.md) · *ft*
+- [Inflation hits 50% in Iran as war rattles economy](d91c1132-c4ae-4d9d-99bd-142e5a262b6a.md) · *ft*
 - [How Russia lost its way in the Sahara](9b9e68bb-88bc-4079-ab42-d6f19b3227f9.md) · *ft*
 - [Bank of England in stand-off with FCA over trading firms’ capital](64faa5f8-3f70-4131-86dc-fa6e2218bbe2.md) · *markets*
 - [Private equity’s tempest in a teapot](424d4180-f970-4fae-8379-2647c817602e.md) · *markets*
@@ -63,7 +64,9 @@
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](64ea201b-6ea9-477a-8b0e-0fb3708331c6.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](6e028ac5-1fa7-4ade-9e0c-f709c70b0968.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](82096c4d-34f2-40e3-8d50-fa591d345dc4.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](91598a79-2ed4-4778-bd50-96b80f5af77a.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](96adc066-28bc-4090-be48-6b5228a9ff7e.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](98d281b0-d598-4690-9e85-22e6ab67d7da.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](af08ce16-3356-40f0-9a17-c68efecd9604.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](bec2a598-c142-4522-963b-48518d600fdb.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](c920a1a0-a6ac-47e4-b826-72a1c6cc2f69.md) · *ft*
@@ -75,6 +78,8 @@
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](fa05f427-0685-49a4-a7e2-3087ed8cea58.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](fe421b99-6aad-4e65-ad62-31060d8f1495.md) · *ft*
 - [Apple’s new chief and China’s chilling move on Manus](7a3ff7d2-0cf5-469e-8aba-d971cf311774.md) · *technology*
+- [Bondi shooting inquiry warns Iran conflict raises risk of antisemitic attacks](ae83f4f1-277c-47b2-8214-606c938b8920.md) · *ft*
+- [Air France owner increases prices as fuel costs surge by $2.4bn](630c5761-613e-41b9-8abf-7fb2ef59536d.md) · *ft*
 - [Magnum’s mini ice creams ease fears of weight-loss drug threat](f4e10ddb-d04d-42fb-b99d-101d657ecf9b.md) · *ft*
 - [What to expect in the May local elections](7fb57194-afbd-4f43-90c4-c943959aa3c2.md) · *ft*
 - [Puma replaces finance chief as group battles falling sales](ba06532c-aadf-452d-ae23-e71cd3fb5284.md) · *ft*
@@ -86,6 +91,7 @@
 - [Eurozone hit by stagflationary forces](bebb5182-aef6-4fd2-b3bc-9641709666e7.md) · *ft*
 - [Welcome our new robotaxi overlords](45a5187a-21f5-4539-ae08-c378eb93fa17.md) · *technology*
 - [Returns before rigs: why surging oil prices haven’t sparked a Permian boom](a20353a5-4656-4823-bffc-89c5541ffdca.md) · *markets*
+- [The Things We Never Say by Elizabeth Strout — profound and resplendent](53599eca-0b6c-49bf-8a77-0e6c261ee829.md) · *ft*
 - [Bank of England holds rates at 3.75% but says ‘ready to act’](ec99edf3-0b19-46fa-ab35-25625adb5491.md) · *ft*
 - [Belgium in talks with Engie to nationalise nuclear assets](f2ed81e1-ca04-490a-bf72-e76cc84ebaee.md) · *ft*
 - [Citadel Securities is feeling its OATs](7848a474-d7ee-4cc3-873a-f1acb9c532fe.md) · *alphaville*

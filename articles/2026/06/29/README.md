@@ -1,9 +1,12 @@
 # 2026-06-29
 
-90 articles · [June 2026](../README.md)
+134 articles · [June 2026](../README.md)
 
+- [Letter: How UK defence can feed industrial investment](512fe557-ea5a-43c7-b804-a6b64aee8029.md) · *ft*
+- [Letter: Iran agreement should be judged in years, not days](0e913101-425d-45e5-aa44-149d5bd45ace.md) · *ft*
 - [Letter: Three tests for platforms running critical services](c79cb65e-3925-41a8-9d70-874f5cdb0f37.md) · *ft*
 - [Letter: Will the promised AI revenue come in time?](cdeb3852-ff27-4c7a-b3a3-9a955504d6a4.md) · *ft*
+- [Letter: Bill Clinton’s economy: a rare success on all fronts](2b777ab7-3b5d-4575-95bf-fefd86b84565.md) · *ft*
 - [Letter: Run-offs squeeze out the centre in Latin America](2744d16a-c8e4-440d-8efe-47769a91c403.md) · *ft*
 - [Letter: Why Burnham should keep Reeves as chancellor](61042a76-f882-4a76-9887-0806e355bea4.md) · *ft*
 - [US says it has agreed deal with Iran to halt strikes and resume talks](a1dc9209-ec77-415c-baae-e3ddab5c0eb1.md) · *ft*
@@ -15,18 +18,23 @@
 - [Make your garden a home for hedgehogs](57761b18-e2dc-4002-aeab-fc3cabe3e97b.md) · *technology*
 - [‘You saw it get out of hand’: WeWork’s CEO on shedding its frat-boy past](6b2348bf-59c2-41cc-9a6e-0a55e7bc6a7d.md) · *ft*
 - [Have we reached peak Crittall?](8eb3f4a8-33cd-484f-9e9f-b854c54afe88.md) · *ft*
+- [A cold war-set debut, plus a superhero satire turns savage — the best new science-fiction books](40abef4f-d32a-477a-bf3f-0e7eb6d4ca53.md) · *ft*
+- [Japan’s new menswear darlings](68705c8b-c624-43ea-86cf-ad03a08ac1fa.md) · *ft*
 - [Finding Frida Kahlo in Mexico City](e072a26f-d16b-49c7-a814-553550ce2c23.md) · *ft*
 - [Flower Power — a hokey but charming exercise in Sixties nostalgia](f156eeed-9a03-4499-8fb7-908da9abeb60.md) · *ft*
 - [Can the IT sector solve the UK’s growth problem?](31448605-a987-43a6-ad1e-0062e0889d06.md) · *technology*
 - [India within ‘striking distance’ of 8% growth, says top Narendra Modi aide](5ee40df1-5149-4b5d-9284-fdd412dd09ab.md) · *ft*
 - [The leap of faith behind SpaceX’s mega bond deal](93fc9630-c199-4350-85ba-9323fe04f24c.md) · *markets*
+- [Volkswagen’s brutal jobs cull sparks prospect of sale of crown jewels](95650ff3-44b1-4018-8ba4-5702304177e5.md) · *ft*
 - [Gazans turn to clay and rubble to build new homes](917c0223-f027-4d43-be2f-c2a7d25b1995.md) · *ft*
 - [The new AI-based world order](ce505663-9567-40a1-ab9d-91b6bdb90a17.md) · *markets*
+- [UK poised to act over Iran sanction breaches](1e6e7694-9988-43f3-b4b1-073442387056.md) · *ft*
 - [Virgin Media O2 bonds slide as broadband rivals squeeze cash flow](25d510cc-366e-4938-be2b-1553e587684d.md) · *markets*
 - [The ONS: an Outrage of National Significance](fe043c3b-d961-4e39-9206-422bab1b90fe.md) · *ft*
 - [Europe risks starting winter with gas stocks at 15-year low](06304ad6-3841-4d5a-933a-6e750f536eaf.md) · *markets*
 - [Stray Ukraine drones worth the price of hitting Russia, says Estonian minister](f487526b-9646-456b-bccb-001f31090919.md) · *technology*
 - [Westminster braced for another act in Miliband brothers saga](6f7c11d5-ce97-4e9a-b53a-5544357f8caf.md) · *ft*
+- [Transcript: AI wakes up the sleepy US power sector](a373bfb0-f6ce-4dae-a256-5a5de26c0587.md) · *ft*
 - [Indonesians sour on Prabowo Subianto as currency weakens](8a5d4033-553a-422a-b573-4551715510cc.md) · *ft*
 - [Warsh’s Fed communication is adding volatility to rates markets](774f8385-d983-4af6-adcd-4db60e711d3d.md) · *ft*
 - [FTAV’s further reading](c65d2176-fafe-4ffc-8db0-19606155a70c.md) · *alphaville*
@@ -37,40 +45,71 @@
 - [Samsung and SK Hynix plan $600bn chipmaking expansion](86013b7e-41da-445a-981c-075a701dccf6.md) · *technology*
 - [BT and Verizon to combine international operations in joint venture](64ae420b-9341-4a35-ad85-91d465465017.md) · *ft*
 - [China targets more Japanese companies with export controls](9ca19c7e-bd25-4518-81e2-0b133e8dbed6.md) · *ft*
+- [EU sets deadline of October for reduction in trade deficit with China](75313f1b-10c2-4ec8-9e5b-ae098a5f9677.md) · *technology*
+- [British American Tobacco slashes 9,000 jobs](f457d335-eb92-4e1e-8d33-04e5ed2fca8f.md) · *ft*
+- [Britain’s case for meaningful devolution is overwhelming](4a5a4764-8a17-4151-b819-72e3e3d807de.md) · *ft*
 - [Wimbledon tennis stars cancel protest over prize money](dd0d61f2-46e5-4857-ab37-0a5c8e99ca75.md) · *ft*
 - [China grounds light aircraft after Beijing tower crash](343d5926-cfc3-43af-8cbe-3d3b3d194cf1.md) · *technology*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](01f3cc97-4eda-4b13-8554-7f60c6d568e2.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](02b4e94d-2d62-493a-beff-917e8c74ef42.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](07a13903-ea40-44cc-8868-e94775891424.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](09bd3657-f1bb-4fa4-a063-43e89149cd1d.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](0c202377-10b7-41da-840e-2c84df76941d.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](0e0ce466-973e-41d5-81f6-379aedc566fb.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](19068c89-e183-44c2-b6e6-d66ed34e8f4b.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](2b9283b3-a49a-4fa7-96b9-16e2a6eb9648.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](2e49d551-0a70-4015-9774-c944cbde7f16.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](356e58ca-c15d-4eae-8dc6-bdecf17e6062.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](3bbc16e5-c6c2-4b06-886d-817d4d888335.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](3fdc8f30-38c6-4625-877d-bded8018e318.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](4309f477-b6ba-4f54-906a-ea182e319ad9.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](467b5332-2840-42eb-8d0b-0aae9c5c1107.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](5b538c67-e96b-40ea-a8d5-a8ba22047ae8.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](5ff37bde-f2e0-45ec-b23b-c34d0f03587b.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](71b24ff0-75f8-4c40-acf5-ad906e18e22f.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](745c4d1a-b25f-47f3-972f-f025e77e85d6.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](76409253-71c9-4ff3-83a5-340e330a5520.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](822552cc-76a4-4463-9d6a-2f9bf431c5cc.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](88955319-d51a-4e26-94b5-cf9ef4e68449.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](8c98b2cc-4025-4fdc-a286-0873d85610aa.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](8d338dc6-8503-4d04-96d4-a08602788690.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](8d4888f4-fdb0-48f0-bb9a-0d8187150b1b.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](92f5223d-f0a1-4a6c-8102-e86cbf547e18.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](9eac98d2-6034-45cd-8ae8-8f98f2f07eb7.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](a27e4185-3d53-4797-b86e-f242b5bfa649.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](aefbfccb-4ff9-46b8-9dba-b9f202ae627e.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](b135d510-9cab-4fcb-a887-a3e17d8dc6c2.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](c3abe540-d5ac-4db3-aa5e-fd7c47b774af.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](c3f919fc-1c04-407e-ac6e-ed26ee577e71.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](c4a25792-6137-45b0-85cc-ce2692330ac5.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](c8662252-8033-4d92-82ef-9a785f54741d.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](d934d201-06c1-4e5a-aa46-b595e97b8885.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](ddb0f422-c39c-4d4d-940f-e13d47fdba3f.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](e3bb3f09-689b-4a70-bbd8-ca760acd009b.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](e59bbcfd-f2f7-48df-a110-47dba874df79.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](e86dd900-bf5a-44f1-bbf9-d1b6650bd36e.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](e95595e7-9cc3-4636-835c-2f3aca022c81.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](f1845b1b-b120-4565-83d5-f97a0c220d59.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](f884a21f-c09a-4fcf-99b5-3e65533076f7.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](f8e2c5c5-d8e8-46bb-9b51-61abdeec7b66.md) · *ft*
+- [Comcast to spin off NBCUniversal and Sky](a0a56613-b9ac-478d-9e38-f28dbd5097e6.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](46b7e298-0567-4886-818b-2485fd0c7514.md) · *alphaville*
+- [Donald Trump and how strongman leaders fall](a1f9bae6-35a6-4875-ad5a-e5fa3c1de87d.md) · *ft*
 - [How China wriggled free when Trump closed a tariff loophole](d0897dfb-c94d-4b62-be82-7ec05a645726.md) · *ft*
 - [Funboys TV review — deliciously puerile BBC sitcom has already found its voice](aae0b481-9513-493f-bdfd-8374e7c9a914.md) · *ft*
 - [South Africa braces for unrest ahead of anti-migrant ultimatum](54ec5b7d-3d6f-467f-a3f4-3ae30283f207.md) · *ft*
 - [Chess: Your chance to become this year’s British Solving Champion](ea05aad1-8d37-48dc-9bd6-91c41429e6f9.md) · *ft*
 - [Andy Burnham vows to ‘rewire’ British state](10b1ec7e-a6f6-484b-81a9-214764797a3c.md) · *ft*
+- [Head to tail: business grapples with 100% fish initiative](9e75d917-aa0c-4d9f-be98-7ee68f37f902.md) · *ft*
 - [Has the McLaren W1 redefined the supercar?](825d215a-44e1-4f06-a8c9-8dc8e1c7f30f.md) · *ft*
 - [AI money is going to swamp the midterms this year](8f872761-76d9-43c7-bbcd-d313c4732e81.md) · *technology*
 - [Atom Bank sale on cusp of collapse](acfc4ad4-447c-4bb6-aa46-608d5c829943.md) · *markets*
 - [Five things we learnt from Andy Burnham’s speech](abc26903-8463-42d3-9378-3cacefc30622.md) · *ft*
 - [Lebanon’s deal with Israel sparks backlash](5e138e21-9e72-4e3d-b240-c5c3c39355da.md) · *ft*
 - [Orbán hid half of Hungary’s budget deficit, new PM says](532705eb-c723-4e98-bf24-f5b60688ff3b.md) · *ft*
+- [US Supreme Court blocks Donald Trump from sacking Fed governor Lisa Cook](84db4001-8c8c-4dfa-9c6f-b501c38bc2fb.md) · *ft*
+- [Burnham’s Middle England challenge on devolution](8ca4994b-375f-4062-95f1-f57b016eb26d.md) · *ft*
+- [English cricket thrown into uncertainty by Ben Stokes’ chaotic exit](f4cccc3b-a9cb-401b-8868-8ec13abd3873.md) · *ft*
 - [No fan is an island at Bad Bunny’s electric London stadium show](371e34ce-057f-43b9-8d3d-1673875fce5b.md) · *ft*
 - [‘The risk of a deleveraging event is rising’](45a7e7b1-1064-4efe-b5a2-01499f24a1eb.md) · *alphaville*
 - [Burnham’s devolution plan fits the corporate zeitgeist](2136eb2e-1518-467b-8af6-b523c433262e.md) · *lex*
@@ -85,10 +124,15 @@
 - [Bitcoin hoarder Strategy unveils $2bn buyback as share price tumbles](10b75a43-85ee-4bb8-a728-f7ebc8c5d7cb.md) · *markets*
 - [Comcast’s Hollywood break-up marks its GE moment](16b80794-3898-4010-b7d8-5c8cf59dd7ef.md) · *lex*
 - [Resident doctors in England accept pay offer after three years of strikes](a174a9b8-744f-480c-8acf-3cad8cb743e9.md) · *ft*
+- [Former Tory MP pleads guilty to cheating over bets on 2024 election date](87ba7c3a-ecaa-492a-8f18-a368c90e3fcc.md) · *ft*
 - [BT’s turnaround is in the home stretch](a8d3173c-127a-444d-8701-7e2faff6f8a7.md) · *lex*
+- [ECB does not need to fight inflation with ‘same force’ as in 2022-23, Lagarde says](b88c0d88-b4b4-4191-98e4-3edc51a9b41e.md) · *ft*
 - [Supermicro Taiwan offices raided in chip smuggling probe](a033c2fb-6c0b-4d25-9795-a04b95964e23.md) · *technology*
+- [Maersk raises profit guidance as new US tariffs fuel demand](44094a86-b170-448f-8305-55625b16bd29.md) · *ft*
+- [Foreign investors fear Japan is backsliding on reform](18782c9a-27fb-4dc4-a044-f1bc38d9d494.md) · *ft*
 - [FirstFT: The great wealth transfer](20cd94c4-9ffe-4068-84d4-c776e26cfcdc.md) · *ft*
 - [Keir Starmer says some road and energy projects will be scrapped to pay for £15bn defence plan](95020bd5-a717-4fcf-97d4-c218e9f4d500.md) · *technology*
+- [Chinese exile Miles Guo given 30 years in prison for $550mn fraud](daaa2d34-4c46-4ab4-971e-d183e5a0e829.md) · *ft*
 - [FT Crossword: Number 18,413](bbb91215-5d22-49d0-9971-9ca4f3263c77.md) · *ft*
 - [UK regulator waters down landmark crypto rules](c2ace628-7bd9-4f3b-b835-970d6dd930bb.md) · *markets*
 - [Investigation into maternity care in England finds ‘overall system failure’](9ef8b545-079b-4bf9-81ee-c2174c257a3b.md) · *ft*

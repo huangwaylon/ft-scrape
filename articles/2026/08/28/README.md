@@ -1,36 +1,70 @@
 # 2026-08-28
 
-32 articles · [August 2026](../README.md)
+66 articles · [August 2026](../README.md)
 
 - [Met Office warnings of thunderstorms](ff641b07-6aee-467f-b450-94b982405ffe.md) · *ft*
+- [Letter: We need better governance for generative genomics](784b5640-6e8c-4c9c-a8d5-bbece188b712.md) · *ft*
 - [Juspay’s Sheetal Lalwani: payments are all about balancing fraud and friction](c83f1e1a-86fd-41d9-835d-97f2c9d32144.md) · *markets*
 - [China bets on exports of cheap 3D-printed drone killers](547e5366-b476-4695-81e6-579fc452bed6.md) · *technology*
+- [Anthropic wins legal battle with Pentagon in California](ae0441b1-653e-406e-b9e8-7584ffd76f3f.md) · *ft*
+- [The cult $4.99 rotisserie chicken defying inflation](30ac3572-06a9-4718-8043-60b1dee50c40.md) · *ft*
+- [Big Chicken](f43ca249-ad8a-427f-8884-a49070b7587c.md) · *ft*
 - [Watchdog probes law firm over work linked to collapsed lender MFS](71745a1a-fc83-43f5-a29e-18d9a5725b5d.md) · *markets*
+- [Postcard from Spain: the ultimate pilgrimage for carnivores](77dffbc8-a1fa-4507-b299-1dacdcfe76ce.md) · *ft*
+- [The appeal of the no-mascara look](847fe2a4-f1db-4d71-8381-616f6a1959f6.md) · *ft*
 - [Hotel groups expand beyond Med’s swarming coastal strips](239aa5f8-2cd1-41f5-a4df-ab1bcc99158a.md) · *ft*
+- [The irresistible allure of the Korean hanok](fd9513e4-bed3-4463-879f-be1037d2e59e.md) · *ft*
 - [Sunak at 10 by Anthony Seldon — the reluctant prime minister](257f7067-c3d6-435d-87a8-3f7252182975.md) · *ft*
+- [A divine garden in a former coal-mining town](11c7f12f-e838-44b1-8843-49c218dbb424.md) · *ft*
+- [Liechtenstein prince tightens grip in succession shake-up](c25c1bdf-8acf-4ccc-bc67-c31bc9fb83bc.md) · *ft*
 - [Is China’s ‘wise camel’ the winner from the US-Iran war?](42935d28-2998-4c1b-a2f3-82ec0e462ec4.md) · *gillian-tett*
 - [UK venture capital investment rebounds as software and biotech attract funding](25121087-b57c-4a50-ae83-f09399e2e84d.md) · *technology*
+- [Puig’s José Manuel Albesa talks taste](bfdaff1c-07a3-4b53-9b47-7e69e6c197b6.md) · *ft*
 - [Meta’s $18bn settlement shows the wrong way to keep kids safe](ef0e436b-5a9f-4284-8df5-1f6bbddf6167.md) · *markets*
 - [Zero-interest convertible bonds set for record year](8e93c159-2c02-444a-9f22-dcda14bc451f.md) · *markets*
+- [Plan to merge police forces falls foul of Burnham’s devolution agenda](9a60246e-30de-4c12-911a-c57cf31f4ced.md) · *ft*
 - [Transcript: EU policy could ice out closest trading partners](30ef93f4-ebf6-4daf-be82-3c528b0934cb.md) · *ft*
+- [Healey could suffer £4bn headroom hit because of lower immigration forecasts](8faac5d4-af01-4c36-949f-bb059acee910.md) · *ft*
 - [Andy Burnham retreats from backing return of Parthenon sculptures to Greece](7783b779-7ed5-4816-a7e3-38eba4a8987e.md) · *ft*
+- [Sanjeev Gupta’s family takes out £24mn mortgage on Belgravia mansion](dedd5e48-2825-4218-a8bd-16df80fe761d.md) · *ft*
+- [The great junior consultant reskilling](4f5a0247-7f56-48e7-b97e-87fbe8945e49.md) · *ft*
 - [Harvard and the Cloudflare governance fight](a95aebcf-6cfe-418c-8c11-ddf05f3aef4d.md) · *alphaville*
+- [US assesses European allies’ allegiance in pointed Nato questionnaire](75d1b474-7885-42ee-a08b-d221c5e96d1c.md) · *ft*
 - [The US consumer is showing some strain](c377139e-b53c-4043-86b2-36b9d73cde9a.md) · *unhedged*
 - [Healey to shelve his own defence spending target of 3% of GDP by 2030](fc925436-4bcb-444c-b929-83014f6da44d.md) · *ft*
 - [FTAV’s further reading](caf9084f-8166-48c3-abab-0e801dd7a456.md) · *alphaville*
+- [King Harald of Norway dies aged 89](20dcffee-58f9-4e75-a3a1-d76da2998cba.md) · *ft*
+- [Chinese rescue workers reach border crossing destroyed by Himalayan flood](65478d4a-7edd-45b6-884e-144b22b50a0f.md) · *ft*
+- [South Korea to review 310,000 closed missing people cases](d15d2086-49bd-4a44-9508-b4c6e27971da.md) · *ft*
 - [Ministers embraced the ‘world’s safest phone’. Then it unravelled](670b2b1d-7e4c-480e-9ed4-9f7f095d7860.md) · *technology*
 - [‘I am still extremely angry’: the Woodford collapse continues to confound investors](693d9b24-b4d1-42db-a978-3264a27bc83c.md) · *markets*
 - [Have you got 10 minutes?](226f4996-ea11-45ff-bb22-11b602792bb6.md) · *technology*
 - [SpaceX considered as a leasing company](a5c1460d-631a-4c4e-8c51-32536de09b80.md) · *alphaville*
 - [Aberdeen fund takes £200mn hit on failure of UK broadband provider](d3eead8b-7b38-45bd-8fba-489d02a3e440.md) · *markets*
+- [Alleged vandalism on Trump golf course linked to terrorism, Scottish prosecutors say](0d573fd7-ec74-4cb0-a8c2-a86ce6eab5bd.md) · *ft*
 - [Binary Puzzle Number 124](866135bd-ef0a-4f2e-9d04-fe4ec414dd4b.md) · *ft*
+- [Word Circle Number 124](f37a8e0c-e924-454d-bc8b-af9324a47420.md) · *ft*
 - [How batteries are reshaping the solar power business model](3f170d25-190f-4deb-9906-431916b1eb1d.md) · *markets*
+- [Met Orchestra’s magical Proms debut brings an awed hush to the Royal Albert Hall](a46a7b3a-414c-4943-bad5-c037fb903d68.md) · *ft*
+- [Former IMF deputy Gita Gopinath: ‘It’s straight-out protectionism’](f983d0be-e58b-4e61-bd67-59e487dad9fe.md) · *ft*
+- [Violence rocks Ceuta as migrant crisis smoulders](dece2ef6-88cb-497d-a919-0e9e3c2e3b10.md) · *ft*
+- [Why banks find it so hard to manage reputational risk](ffd31938-b94c-448a-a493-950b99d992a3.md) · *ft*
+- [What Burnham told the FT](9ef0db10-548d-44a3-a739-432a9c211bbb.md) · *ft*
+- [FT Weekend Magazine Crossword Number 808](e9a476f9-49b2-4cf1-a2e5-322a4247d95d.md) · *ft*
+- [Trump has put himself on the midterm ballot — should Republicans be worried?](9be1c027-0c94-4cf6-a84f-3193a347858c.md) · *ft*
+- [Gatwick airport water supplies hit by burst pipe](d2d6b13d-b141-499e-9c7a-a7a0caf6cad2.md) · *ft*
 - [Asda hopes fresh tech push can reverse fortunes](0f256a6d-4706-4703-87db-eb0d1a96010b.md) · *markets*
 - [Hawkish Kevin Warsh hints Fed will raise rates if inflation does not fall soon](d15851dc-9177-4bfe-9039-8d9994a2e4b3.md) · *ft*
 - [Walmart to pay $50mn to settle opioid lawsuit with US justice department](d0a485ea-af87-4834-aa9a-3611028a7b6e.md) · *ft*
 - [The age of the e-bike](4791413a-bf31-407f-9ef6-3fbaa153085f.md) · *ft-view*
 - [Warsh settles some nerves at Jackson Hole](646b812e-c9de-49ba-90f3-f9d12205f876.md) · *markets*
 - [FTAV’s Friday chart quiz](5f0af00c-7f75-48fc-b89e-1a31978273c3.md) · *alphaville*
+- [Donald Trump loses bid to challenge hush-money conviction in federal court](14564843-5960-44c6-8683-944422c042a4.md) · *ft*
+- [Warsh the line](0d135ccd-f8cf-4178-a7d8-0a0dfbb705e8.md) · *ft*
 - [Neoclouds show how to amplify risks in AI ecosystems](7af605e0-b528-46f6-b86e-b90b46f03c4c.md) · *lex*
 - [China’s actors written out of dramas as AI doubles ready to take their roles](7117ff02-d495-4936-8f05-fa73a7a5c669.md) · *technology*
+- [Bayeux Tapestry deal could pave way for Parthenon marbles loan, says British Museum head](c0687fe3-a984-4082-927d-e614eb71187d.md) · *ft*
+- [Senior German politicians call for ban on parts of far-right AfD](593c2cde-cf0d-4dcd-a170-9cb1dc9ed896.md) · *ft*
+- [Kevin Warsh spoke — what did we learn? With Torsten Slok](92bf0764-b39c-4332-84dc-693c82b4525e.md) · *ft*
 - [Guggenheim affiliate buys up debt linked to its asset management arm](809cbbe8-c151-448b-91fb-e74d908f73d1.md) · *markets*
+- [FT Crossword: Polymath number 1,402](2e0fe44e-0941-4106-9073-dbc749522b61.md) · *ft*

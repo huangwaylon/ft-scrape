@@ -1,40 +1,61 @@
 # 2026-09-01
 
-47 articles · [September 2026](../README.md)
+72 articles · [September 2026](../README.md)
 
+- [Trump retaliates in Canada trade war by renaming Lake Ontario](0ec999fd-b2eb-4c98-93d4-0c8b0a01cf51.md) · *ft*
+- [Letter: A marketing riposte to saturation by social media](39abeef8-61d0-4fdd-9da8-bcd4bc637a72.md) · *ft*
+- [Letter: Is this Maga’s Saturn phase — when it devours its own?](f552e83a-7ef5-4eda-9d58-48dd1f85766c.md) · *ft*
 - [Letter: Bessent’s defender wrote something different in 2024](c0bebf03-61cd-41e8-b886-6bc5ebde6a5d.md) · *ft*
+- [Letter: Global trade will have to box clever to achieve digital revolution](acf8aa96-645c-4244-87a7-c39bcd9f8d89.md) · *ft*
+- [India media baron Subhash Chandra’s insolvency settlement sparks feud with Mukesh Ambani](d27d7d07-67ae-4b4f-81aa-c6c978957437.md) · *ft*
 - [Shein shares slide as much as 10% in Hong Kong debut](06e22622-3e92-46a5-842f-bfa269687aaa.md) · *markets*
 - [Business schools face demand for higher, ‘human’ skills](537709b9-6ddb-4eb6-bf3d-09d89c1817f0.md) · *technology*
 - [Global bond sell-off deepens amid inflation fears](e6f5f97a-b199-444e-aaec-b8199359b08e.md) · *markets*
 - [How viable is Trump’s oil deal with Venezuela?](140dc968-a23a-4ba8-8119-9b476cbbca06.md) · *markets*
+- [Shortage of radioactive ‘rare as diamonds’ material frustrates nuclear start-ups](836566de-fd44-43c4-9899-28e05b4fbf33.md) · *ft*
 - [Philanthropists love AI. Philanthropists hate AI](34a00dff-ef9b-40b7-9a34-d52243d61579.md) · *technology*
+- [Third of FTSE 350 companies pay less for audits](5b1762e6-a3b9-4853-8547-1181355970b5.md) · *ft*
 - [Call for entries: FT1000 Europe’s Fastest-Growing Companies 2027](8b2206e7-1082-46a0-8277-c0fe64e9b2a4.md) · *technology*
+- [How Chicago became America’s most surprising beach city](7c715880-346d-4d64-94d2-a1b464807a41.md) · *ft*
 - [How Aston Martin’s latest financing sparked a bondholder revolt](241ca2e1-7135-4505-84db-dfa39bde5a1d.md) · *markets*
+- [The tomato show must go on](58fcfb7d-f78c-4455-b6b4-e26dd22c1b2b.md) · *ft*
 - [Revolut’s mission to dominate banking](f9f240f9-4077-421f-b320-6dc895d65fd1.md) · *markets*
+- [WPP cutting up to 1,000 more jobs as AI reshapes advertising industry](91395fb6-1782-41b2-82e5-e2a40d754e3f.md) · *ft*
+- [How Detroit landmark Michigan Central won back its lustre](5f6b0dc5-04ac-404d-8c84-dce07a11ed74.md) · *ft*
 - [Illegal streaming costs UK £1.4bn a year, broadcasters and sports bodies warn](40ea5643-865a-4443-b591-3ecd0458078b.md) · *technology*
+- [British banks crack down on Covid loan defaulters after government pressure](e3a8670f-eaf8-4930-ad34-14a2ee071fe9.md) · *ft*
 - [Wall Street banks push Big Law to cut fees because of AI](5240a6ac-b2e8-4897-a0a4-cbc7fc283bc9.md) · *technology*
+- [Disasters to cost world $450bn a year from climate change and development](b359c765-29e2-4f5f-b72c-cd36668621e1.md) · *ft*
 - [The Meta settlement is regulation by enforcement](34318a35-b2ad-4f0f-af74-c5d09bfcd23e.md) · *technology*
 - [A real-world trial for work in the age of AI](337b3e33-88b9-462d-9dfb-d2f24c8e67d6.md) · *technology*
 - [Can Donald Trump’s 65bn-barrel deal revive Venezuela’s oil industry?](58840205-448b-4d17-9dd7-0313c8b8ed81.md) · *markets*
 - [A bankruptcy brawl on the golf course](986af514-adb7-4fe1-9490-e1ceba63be24.md) · *markets*
 - [Apple’s new boss starts out asset-light and option-rich](0d8cb572-de82-4e67-b745-8200a95545f8.md) · *lex*
 - [This time it really was different](15de7725-234a-448a-9cc6-12500a47aada.md) · *alphaville*
+- [Transcript: How viable is Trump’s oil deal with Venezuela?](4035c9cc-32a8-4864-a2b6-50133f8955c3.md) · *ft*
 - [FTAV’s further reading](476d21cd-f759-4245-a439-f5b1330c8b30.md) · *alphaville*
+- [EU diplomatic chief faces up to calls for powers to shift to Commission](4da00f00-5c75-4eae-b0da-9770a999dedc.md) · *ft*
 - [More Warshology](bcc5aa85-4d23-4a7c-9147-c52aa69027bc.md) · *unhedged*
 - [South Korea unveils record budget increase to cash in on AI boom](9bb0d48d-9715-4e59-a45d-0324590763f9.md) · *technology*
 - [Partners Group replaces chief as fund redemptions weigh on shares](0d5b67bd-a07f-47da-9e9b-505df1b4ff33.md) · *markets*
 - [LSE prepares to launch tokenised stocks in digital markets push](64511a2c-34e7-4f98-be24-9e8427b65027.md) · *markets*
 - [Private equity firms snap up more London-listed companies](28a1331a-3f3d-4010-94d3-e07ab58970d5.md) · *markets*
 - [Ikea cuts prices in Europe by €1.2bn to counter cost of living crisis](d3dc2303-6c8c-4681-b045-25005537f455.md) · *ft*
+- [Eurozone inflation rises to 3.3% in August](1b4d308c-3d49-4794-8280-187615c21876.md) · *ft*
 - [When is an engineer not an engineer?](009a59d1-d797-490c-bbd7-32c95b8acd90.md) · *technology*
+- [Ukraine eases tensions with Poland over second world war exhumations](630c7af3-dab3-47c0-ada3-fd8ed7b75a32.md) · *ft*
 - [Rise in UK borrowing costs piles pressure on Andy Burnham and John Healey](4002eb81-07c0-47d0-a076-a6f6331667b2.md) · *markets*
 - [How to understand the current puzzle in bonds and equities](b189d31a-5e56-471e-91d1-c319aa68f174.md) · *equities*
 - [Shein’s unhappy IPO](66df7f0e-ce6a-4619-8044-fa23423db3e7.md) · *alphaville*
+- [Thames Water should go into administration, says senior Tory MP](fa63c508-c202-4327-b24c-fe0ecc1bd684.md) · *ft*
 - [Why Andy Burnham should say: Jackdaw yes, Rosebank no](cb0c4fc2-29d6-4465-83a1-7d26fbadff3e.md) · *markets*
+- [ECB to raise rates again amid higher Eurozone inflation](99a48c12-cb13-47dd-8a31-fff9a157d7ea.md) · *ft*
 - [Warsh clears up his own mess, but US credibility is still stretched](b0bde505-2093-4d72-9f20-b1db23e08261.md) · *ft*
 - [Oil supertankers hit in Strait of Hormuz](bbbce2e1-6542-4806-9c26-d35e8c3b702e.md) · *markets*
+- [England’s No 1 former Russian grandmaster: ‘Below 2700, chess doesn’t pay’](948358be-3d11-4518-9926-93e48ef5586a.md) · *ft*
 - [US diesel prices soar as Donald Trump hauls in refiners](697253e0-01d3-44fe-85e5-d4d9af207a3c.md) · *markets*
 - [Trump touts data centre build-out despite voter backlash](1ddd0d4a-34bc-4919-a6fb-68dc514b84e9.md) · *ft*
+- [Swiss finance minister hits out at move to water down UBS capital plans](9e63bde5-c677-4ce5-82dc-1a684d9169c8.md) · *ft*
 - [Summer 2026 hottest since records began in 1884, Met Office says](74bf27e2-7f9c-445f-ba2e-9f7280425054.md) · *ft*
 - [Action camera maker GoPro to be acquired after decade-long decline](5f643674-bf2b-48f1-bc3e-a7fe54820c99.md) · *technology*
 - [America can’t win the AI race if the rollout lacks public support](1edf7290-1289-459f-9f72-2a7d7c3da381.md) · *technology*
@@ -43,9 +64,13 @@
 - [Governments should heed the bond market’s warning](fe0fc9bf-e7dc-4fa1-91d2-4d7bad22c3c3.md) · *markets*
 - [GoPro: a totally normal, unremarkable piece of merger activity](e7cc6fc2-74ae-497b-92bf-d8254dd161fa.md) · *alphaville*
 - [Germany blames Russia for Leipzig drone attack](2ca5dfbf-f48b-4ffb-9ce9-9ff3e787a75e.md) · *technology*
+- [Zambian president inaugurated after election violence](fb5f94f5-d78c-44d2-8ff1-5668ae7c50e7.md) · *ft*
+- [Andy Burnham accused of taking Britain back to the 1970s](239063eb-90c2-4086-8db3-a9f11a029209.md) · *ft*
 - [AI hits college graduates in the heart of America’s data centre boom](9334212a-3cc4-426c-9cbe-57cb48033603.md) · *technology*
 - [Warsh and peace](88733fca-fcbe-4b0b-89f0-9785476f4e3a.md) · *markets*
 - [Russia secretly helping Iran develop supersonic cruise missiles](6cf367bc-95b0-4f1f-b149-a25684adefc3.md) · *technology*
 - [US defends Venezuela deal as Chevron prepares to expand operations](45449170-57cf-48f8-85a9-7e353cadde32.md) · *markets*
 - [China’s real robot revolution is not about humanoids](2bb2b670-999d-499c-ad56-47702b3830b1.md) · *technology*
 - [Tim Cook handed $47mn pay deal as Apple’s executive chair](8efaf87c-e5bf-4cfe-8403-16690ed4c265.md) · *technology*
+- [Letter: This will be the next cyber security battlefield](943e0a27-0147-4654-b4e8-551533dcded9.md) · *ft*
+- [Letter: Explainer on the economics of managing a grouse moor](6cf1a4a6-3d13-4d96-8a9f-5a5b6986d7a6.md) · *ft*

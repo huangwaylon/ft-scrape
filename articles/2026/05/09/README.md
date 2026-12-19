@@ -1,6 +1,6 @@
 # 2026-05-09
 
-45 articles · [May 2026](../README.md)
+56 articles · [May 2026](../README.md)
 
 - [US imposes sanctions on Chinese companies for allegedly helping Iran](f0774270-bf41-41da-98ba-b4cb034cbf67.md) · *ft*
 - [Brazil ends IPO drought as Iran war fuels stock market rally](5550f96d-fd10-421e-af53-bdfe597db00a.md) · *equities*
@@ -13,18 +13,27 @@
 - [Lydia Pang on infertility, bitterness and the unexpected gift of failure](a0d1fc4f-0d47-4703-8f76-78f3e902ec63.md) · *ft*
 - [In Connemara, in search of the perfect jumper](812bc6ed-9c0e-448f-89d8-fbcfa468a4cc.md) · *ft*
 - [America’s history in jingoistic merch](70ec0561-8227-4175-b314-4a56a69b8fb9.md) · *ft*
+- [What’s behind the rise of ‘doom spending’?](3776c53b-922f-4ccf-a0a5-42fa83247d0f.md) · *ft*
 - [What Wagner actually sounded like](c19d2dde-04d9-4398-92dd-cb38c5f4be46.md) · *ft*
 - [The worst team in the NBA is perfectly happy to lose](cd341d65-1fc7-4b55-9941-3b388204642f.md) · *ft*
 - [My London: four photographers show us their city](01ff2fd9-c4b8-4bc4-8f19-a4a1aa9ebb73.md) · *ft*
 - [Romano’s and Simpson’s-in-the-Strand: A legendary building restored to its prime — restaurant review](ce088752-3b58-45cf-b427-149a439e835a.md) · *ft*
 - [How to build a ‘gilt ladder’](403c19cb-e450-4cc4-a4b7-80f7e47e594f.md) · *markets*
+- [A feminist history of collage](e553f8de-e514-4bd3-8518-6894e8101fb8.md) · *ft*
+- [Why are foreigners flocking to make wine in England?](877fd07f-21ac-4dc4-90d7-67933b987ea6.md) · *ft*
+- [Thomas Duffield documents a father-son relationship after years of estrangement](ead25f3c-a0d0-4036-a58f-5c76b8ab835d.md) · *ft*
 - [A morning with Shoair Mavlian, director of The Photographers’ Gallery](88919c16-2ec1-4b77-a200-84225247b98e.md) · *technology*
 - [Taiwanese artist Wu Chia Yun on home and homeland](0a54c72d-b2a1-4e31-a419-115f9877d965.md) · *ft*
 - [Ian McKellen and Michaela Coel on art, fakery and how ‘cinema has grown up’](e95b8c4a-4691-46bc-a8a2-23ef508cc630.md) · *ft*
 - [House & Home Wellbeing & Active Living Special 2026](9122a7fd-75d3-40c2-9f5a-bd8e1221a49c.md) · *ft*
 - [Fujianese food deserves to be the next Chinese cuisine to go global](bc88bff5-fd7f-4d59-a367-756acbe108b8.md) · *ft*
+- [UK housebuilders scale back as Iran war and interest rates mute demand](378f3cf1-a3c6-4881-9c41-1b0e98cce9e3.md) · *ft*
 - [The places where we seek wisdom](a5a026d2-dc4d-4801-83ba-c2f441bef128.md) · *ft*
+- [We are living in the age of the middleman](390fae73-8228-46a5-8583-7214fb4d2e1f.md) · *ft*
+- [Why is central London one long pizza queue?](f3d119eb-3d81-44cf-ba55-4fa71bf9aab6.md) · *ft*
 - [Inside the White House’s most inscrutable marriage. (No not that one)](b94b7bab-7bef-4c65-b609-7710648c2085.md) · *ft*
+- [The sailors who keep ‘ghost’ tankers moving](e3f2767a-1da1-4669-ae8c-fe47b7a42896.md) · *ft*
+- [Hannah Barry on turning a Peckham car park into a cultural hotbed](b80ac2d8-5668-46ea-a155-d413043f38bd.md) · *ft*
 - [Trump, Xi and the bid for a ‘grand bargain’ between superpowers](5f510d2e-63b9-42e3-8c3e-46f4f5c72e68.md) · *ft*
 - [Retail investors turn away from commercial property holdings](4cc67005-c680-411f-8069-a23ee75ecdb9.md) · *equities*
 - [Europe’s €14tn cash pile benefits banks not retail investors, BlackRock warns](fa0042b7-029c-46bb-a961-193777fe7d40.md) · *markets*
@@ -32,6 +41,7 @@
 - [Standard Life and CVC square the circle on defined-benefit pensions](d84336f2-e8eb-4fff-99f5-ba360e581b8a.md) · *lex*
 - [The Iranian ‘mosquito fleet’ taking on the mighty US Navy](2e95626f-2f95-470d-9854-5d272d0ef7cd.md) · *ft*
 - [WHSmith’s new owner makes a contrarian bet on the UK high street](732cd961-4684-493e-8a8e-fd37e50a7f57.md) · *lex*
+- [Modi’s extraordinary comeback](f5bdb653-d60b-4ca2-921f-6e33f551fb0d.md) · *ft*
 - [Hendrix and the curse of the charismatic frontman](90eaf409-fa2e-436b-bf54-274ef7dfead5.md) · *ft*
 - [The glory of low expectations](14152ab1-864d-4ff7-8524-afc7b08821b3.md) · *ft*
 - [Photo London 2026](73dccd7d-b360-4689-8c23-7dbca9f39ff6.md) · *ft*
@@ -39,6 +49,7 @@
 - [Chart of the Week: The narrow ceasefire rally](abd225f9-4b02-4eb1-b25c-5f0dca4b690f.md) · *unhedged*
 - [Labour MP threatens Starmer with leadership challenge after election rout](50dccc39-c004-4687-a90d-2974928442b7.md) · *ft*
 - [New York Stock Exchange to open private members’ club on Wall Street](d8e49edb-feb9-4bfb-9f91-f10169c0961d.md) · *ft*
+- [Gordon Brown returns to Number 10 as global finance envoy](cffaea68-799f-4dff-8906-6b94661c198b.md) · *ft*
 - [US wildfires surge to decade high as drought fuels fears of brutal summer](4da67942-bf3f-44c1-b40f-8db98dec1301.md) · *ft*
 - [Iowa pension chief resigns amid concerns about performance figures](ab28b1fe-f213-4f20-830f-617359892ac3.md) · *markets*
 - [Drone start-up Helsing set for $18bn valuation as investors pile into defence](0ca32fa3-cf28-4105-b1f9-ec5bc0c9158c.md) · *technology*

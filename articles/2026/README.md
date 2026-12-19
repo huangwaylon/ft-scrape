@@ -1,18 +1,18 @@
 # 2026
 
-26068 articles · [all years](../README.md)
+31409 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
 | [December](12/) | 741 |
-| [November](11/) | 867 |
-| [October](10/) | 878 |
-| [September](09/) | 977 |
-| [August](08/) | 971 |
-| [July](07/) | 1858 |
-| [June](06/) | 2262 |
-| [May](05/) | 2674 |
-| [April](04/) | 3391 |
-| [March](03/) | 5186 |
-| [February](02/) | 3039 |
+| [November](11/) | 942 |
+| [October](10/) | 1494 |
+| [September](09/) | 1930 |
+| [August](08/) | 1824 |
+| [July](07/) | 2781 |
+| [June](06/) | 3014 |
+| [May](05/) | 3175 |
+| [April](04/) | 3798 |
+| [March](03/) | 5417 |
+| [February](02/) | 3069 |
 | [January](01/) | 3224 |

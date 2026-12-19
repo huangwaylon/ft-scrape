@@ -1,14 +1,19 @@
 # 2026-06-17
 
-98 articles · [June 2026](../README.md)
+134 articles · [June 2026](../README.md)
 
 - [Letter: Why Britain needs a national commission on electoral reform](2faf925b-4ef4-42cb-a68b-cdf900938d68.md) · *ft*
 - [Mukesh Ambani’s Jio set to file for IPO as hopes grow for end to India’s listings drought](446baa8e-100b-4530-b53f-b3ba993025ed.md) · *markets*
+- [‘Humiliation’: Donald Trump battles claims his Iran deal is worse than Obama’s](db14774f-a16e-4996-9cdd-c4d3c2e36a78.md) · *ft*
 - [Top Japan executive sounds alarm over ‘endlessly’ investing in US](dbbfa64f-eb93-4ae9-8f8d-ed1046fb642e.md) · *ft*
 - [Transcript: Why Elizabeth Warren is worried about SpaceX](2e73a9e6-cb69-456b-a6ee-7ae90dbd2589.md) · *ft*
+- [Extended version: Why Elizabeth Warren is worried about SpaceX](1860292c-1cc0-4253-b834-032df1dbcb27.md) · *ft*
+- [The financial scams that brought Albania to the brink of war](5083e285-0ba2-4507-b17c-f6dfa17ff21e.md) · *ft*
 - [How to surf it – in style](7154811a-0055-4ae2-b497-57f056a7637a.md) · *ft*
 - [Now is not the time to weaken the UK’s bank rules](66fac5eb-ad6a-42c0-b84e-6ff8ef8e7b3c.md) · *markets*
 - [Best summer books of 2026: Economics](96e24668-b203-4c78-92dd-99351fc04a09.md) · *martin-wolf*
+- [Which luxury cruise are you?](8da0bfb0-9750-4db9-9970-9dbcf7dc4dde.md) · *ft*
+- [Britain’s hunt for a post-Brexit economic model](293e6111-66cc-440a-8461-0e0d4513d66c.md) · *ft*
 - [Data centre investors navigate geopolitical strife as deals boom](9593ea8d-09a2-4179-ad59-32f355bb6279.md) · *technology*
 - [Art’s greatest subject? Death](296fb733-a112-4ecb-baf7-5ef3d6491604.md) · *ft*
 - [Sequoia’s Luciana Lixandru: Can Europe build a trillion-dollar tech company?](6f1ede29-f92b-4210-9ff0-c6dc9efa729a.md) · *technology*
@@ -17,40 +22,57 @@
 - [We have to manage the AI revolution](59024744-50bf-43f7-9d79-738deabc7a60.md) · *martin-wolf*
 - [Wartime jolt pushes buttons on renewable power](f716bf02-9827-418c-a1ac-28736fe1c2b6.md) · *markets*
 - [What lies behind the new boom in Colombian cocaine](b5c11fa7-a8b6-49ee-944f-d75638c5afa8.md) · *ft*
+- [Can you keep a trade secret?](524c0a6b-4153-44f1-9463-7d0d7b8bec02.md) · *ft*
 - [The long way back from the Iran energy shock](b2294b72-94ce-4ea0-ba0e-53f4272fe894.md) · *markets*
 - [Olympia’s £1.3bn revamp — dazzling and radical, with a touch of Westfield](375be74d-a23a-41ac-adea-f6f70f3d88ca.md) · *ft*
 - [How will a judge value my business?](9574334c-a04c-4d79-bbfd-c630415d08ab.md) · *ft*
 - [AI and tech groups not in ‘a bubble situation’, says Schroders CIO](a4d540c8-f854-447c-89f7-932f72f832a3.md) · *markets*
 - [Why are so many women leaving the art world?](886626c6-dc94-4089-bf6f-4e995f014560.md) · *ft*
 - [Recipe: An easy, weeknight-friendly tart that’s packed with veg](f9672ae6-b856-4687-8638-bccf2f46cc0c.md) · *ft*
+- [EU readies trade relief for Armenia after Russian import bans](82c8ca57-a4ba-4387-a4a9-d6e020317610.md) · *ft*
+- [Giorgia Meloni under fire from far-right’s ‘new Caesar’](0ac836c4-1402-4d31-a8b5-21f6a0255046.md) · *ft*
 - [VW resorts to sealed bids to avoid conflicts in $10bn engines sale](915e37ce-1a6f-462c-9613-60ea9eb37c5c.md) · *markets*
+- [Is this England’s best World Cup team since 1966?](a6995fe9-9459-4e71-8e58-1cf33a5689fd.md) · *ft*
 - [The oil shortage is ending — and now comes the glut](d7297fc7-6362-4481-addb-53733e1c83b5.md) · *markets*
 - [Defence not likely to be a panacea for European carmakers](0bc85809-0a9f-4110-bf8d-a3c276f12a60.md) · *technology*
 - [How can we know if plants or fungi have really gone extinct?](6bdf07c1-df9b-41fb-9a9f-7292f8c4b279.md) · *ft*
+- [‘Made in Europe’ push hits UK plastics recyclers](f0d2f6d1-a987-42e1-a389-82472d9a5435.md) · *ft*
 - [Jeff Bezos backs UK start-up CuspAI in $400mn funding round](4c479227-567c-435e-a4d3-795dd957b347.md) · *technology*
 - [Investors pile into bullish dollar bets as ‘US exceptionalism’ trade returns](c2369546-6857-47fe-84bb-30f4290c9bb5.md) · *markets*
 - [Amazon backs AI start-up developing models to simulate physical world](1e0365db-a363-4d73-9960-23d25420e9f5.md) · *technology*
+- [‘Big spending vibes, small spending commitments’: Andy Burnham’s tricky fiscal dance](32b0a522-383b-4442-9b66-54d7eb709394.md) · *ft*
 - [Elon Musk: Wall Street’s new roll-up artist](0ce5d6f0-9417-42ba-839f-e81dbd62d6ff.md) · *markets*
 - [Why Elizabeth Warren is worried about SpaceX](29be4ec6-7874-402e-b0f0-0ea70a5e61e3.md) · *ft*
+- [Transcript: Extended version — Why Elizabeth Warren is worried about SpaceX](05a8f8f8-df3a-4626-a8c4-908c66be6f79.md) · *ft*
 - [Is Lloyd’s of London the world’s oldest podshop?](ae60efcc-863e-4e0c-8805-26457f8d299e.md) · *alphaville*
+- [EU struggles to find both unity and urgency in China crisis talks](e73b3c80-948c-4ea0-ae9a-d6c153871e7b.md) · *martin-wolf*
 - [Lululemon apologises after Japanese drum controversy at Great Wall yoga event](8243c2e1-fdeb-4b5c-9fc5-3175d5c3d2fe.md) · *ft*
 - [Three is the new two](f17ea104-8386-446a-8169-2ad1250d4186.md) · *unhedged*
 - [FTAV’s further reading](a8850a6a-e045-4738-870f-0f73ea559c9c.md) · *alphaville*
+- [UK inflation unexpectedly holds steady at 2.8% in May](25ce9b8d-bc00-41cf-9f8c-bd526baf2eed.md) · *ft*
+- [Transcript: The financial scams that brought Albania to the brink of war](199b6c9f-fe1a-402f-9ea1-c77ea8cba334.md) · *ft*
 - [Trump adviser pushes power-sharing plan for oil-rich Libya](f5c43a41-3fa1-486e-a592-7933bc1bdcbd.md) · *markets*
+- [Keir Starmer holds out prospect of cabinet job for Andy Burnham](49051ff4-f239-47ba-b457-b7a0e06f3871.md) · *ft*
+- [JLR to target US ‘millionaires and billionaires’ with hybrid and petrol cars](7577741a-7140-4340-9965-7e439b059a61.md) · *ft*
 - [Middle East peace deal could herald oil glut next year, says IEA](43a47462-3102-4f77-a2fe-d9cf1217ac2f.md) · *markets*
 - [Steady UK inflation removes any pressure for immediate rate rise](8c4cbebc-38df-4920-96a5-f1edddf69347.md) · *ft*
 - [Architect Omar Gandhi’s guide to Nova Scotia](95262f3d-da60-4009-b9c5-e73a82ea530f.md) · *ft*
 - [Bosses must master the detail without losing the vision](c85c88a8-f12a-47ca-b2f8-aa1b5eeccb39.md) · *ft*
 - [Buying Cursor could be SpaceX’s Instagram moment](16833c61-52ad-41f2-9d18-63b7298295b1.md) · *lex*
+- [Trump delays confirmation hearing of former SEC head Jay Clayton as US intelligence chief](0ad5210a-3344-44b5-8344-d5a3e7493ce8.md) · *ft*
+- [Europe’s emissions trading system is not working for industry](59ea85a0-355e-4f5c-a3d4-5c3c9df27892.md) · *ft*
 - [Best summer books of 2026: Food, Drink and Travel](f6c85bfa-5148-4eb3-8d72-572ffd305d79.md) · *ft*
 - [The electric vehicle transition gets heavy](8bc04116-06f4-43b7-a4e7-a37bb19058f9.md) · *markets*
 - [Anish Kapoor — a dizzying trip through place and space](7fcea407-0142-4f61-b531-9469fe2dbc94.md) · *ft*
+- [A fresh perspective on Chinese fashion](cd40d0c6-1634-4d92-ba81-775ad55834da.md) · *ft*
 - [Donald Trump says US will not invest in $300bn fund for Iran](c6dbc33e-f12c-4608-bdf2-c8c4b1cdc211.md) · *ft*
+- [Beijing fights back against a catkin fluff invasion](5ce70374-3999-4bdd-b5f9-509b8bd4a6fb.md) · *ft*
 - [Rathbones and Investec merger stalled regulatory checks](453238fb-c106-4ed2-8581-520aefbaa577.md) · *markets*
 - [Starmer avoids Trump spat at what might be his last G7 summit](5ab3614e-62b6-436f-b03f-c68d5a16452c.md) · *ft*
 - [Huntsman and Olin struggle to crack the formula for persuasive M&A](c9936f3b-0c84-463e-84a2-8af6da3acafe.md) · *lex*
 - [Tech’s private subsea cables are a threat to everyone else](f0d87ccb-57a7-4169-a1ae-2b7643f59cc5.md) · *technology*
 - [Thoma Bravo hands Medallia to lenders in one of private equity’s biggest losses](ae4b6c77-9b3d-46fb-a7fc-59f072e7291b.md) · *markets*
+- [Billionaire trader Alex Gerko loses tax appeal at UK Supreme Court](0d8cb50c-f17f-4af6-a5eb-e1f4206e3e96.md) · *ft*
 - [CME chief Terry Duffy to step down after reshaping global derivatives trading](a8f5ff57-5870-4c07-91b5-a0487e339ea1.md) · *markets*
 - [Best summer books of 2026: Science fiction and Graphic novels](ca03faf7-f50f-48d3-a7d0-3648409870eb.md) · *ft*
 - [US retail sales jump in sign consumers are weathering petrol shock](a1cef91a-e590-4b01-a81e-5a1f9488cffe.md) · *ft*
@@ -63,19 +85,26 @@
 - [Why (happy) humans still matter at work](a4e5edf9-295b-410f-975d-bb46e1245a4e.md) · *technology*
 - [Diageo boss Dave Lewis orders executives to cut jobs as restructuring kicks off](d7df5ecb-bd1e-4d1b-8042-f7094b3208e9.md) · *ft*
 - [To avoid backlash, tech giants must share their AI wealth before it’s too late](588ad229-1874-46dc-ad60-87f62b259fd3.md) · *technology*
+- [Five things to know about the high-stakes Makerfield by-election](f0cc7070-863f-4042-b9b4-818a6259ca0c.md) · *ft*
 - [Activist investor Toms Capital targets Devon Energy after landmark merger](0bf1aef6-d2a3-4a60-a6f8-d47c993f1c02.md) · *markets*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](0563ac59-51d8-42c8-a0e8-2f38057c6089.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](057d4382-edd0-4cb5-b95f-5a09d0eb30a5.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](057f6465-7b4c-49f9-9852-6c4c5909088f.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](131441a5-3fb9-45e8-8282-9f6741deccfd.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](159e38a1-9efc-4ad9-90f6-694b27c895c2.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2085a1eb-6b5b-40af-bb53-b9728bceb2cd.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2132dbfd-e94a-4908-8c98-e64989ac7c2a.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](24ce41a3-be3b-47ff-befe-92483981f078.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2a2bac33-ddf3-4fb7-a88a-dc2bb54a7db7.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2aa526a9-17b1-4d3c-a251-3be6b494bf34.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2b07baaf-5d3b-4eb1-8842-8190efd0d8db.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](393e7689-b655-41b1-b6c9-74b86787a646.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](3cd03b0f-25c8-4edb-979f-cc2cd20cf65d.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](3ceb30a3-24f0-4add-8ee0-47bfde7ccbdf.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](4a2235f3-0de1-466e-aaa7-1c1c39d06fd8.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](4b7ff148-2cec-4073-b877-63fc1feb81ee.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](4f37c89e-989e-4e4d-8d90-c6a61dec53c7.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](511a43f8-e75b-4a6d-8e43-83dc171e5b3f.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](5376631a-b1bd-4ba7-a3d4-a11313a203cb.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](5f2d042c-ac35-4ff8-b156-4cef24114695.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](63719128-b13a-400e-a952-51ed0e473ce2.md) · *ft*
@@ -83,10 +112,16 @@
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](76c16d57-8546-412d-9b76-0e55e6a79348.md) · *markets*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](81a33060-143c-437c-845d-8f49de3775e2.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](832322fc-b8d1-410a-ae86-b12e5c626079.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](8cb4609f-532f-4eba-8fa1-d7f07af88d26.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](9634ab68-1f84-4be5-bfbd-28f9c8e7317f.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](a9bde8ae-bbea-4822-8075-0b38e9ea4739.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](aa52fa5e-e427-40d4-8873-c1cee8c38539.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](aaf049f2-014e-428a-9543-c3e2c721a896.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](b0fd9b65-bd1c-4732-a983-c9f36e38ba32.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](b168494c-873a-4a00-a5cb-1622d1119427.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](b3a96e69-58b3-4eec-b482-66d1070863de.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](b4cab896-5336-43cf-b542-0f0834a987cc.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](ba934cff-012a-4a6e-806d-1d72381d772b.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](de3cc97f-9d47-425e-a838-59162dc85d41.md) · *ft*
 - [Anthropic chief tells G7 leaders to ‘resist the temptation to splinter’ over AI](573925dd-6d41-4185-810d-2b848195903d.md) · *technology*
 - [The risks of borrowing from China’s economic playbook](b5d664c4-88c1-4db4-b198-46db6da94f11.md) · *ft-view*
@@ -96,6 +131,7 @@
 - [Crunching the numbers on Warsh’s lil’ statement statement](e22bf189-e598-43c1-a35c-596e46fd6766.md) · *alphaville*
 - [US and Iran sign deal as Donald Trump vows to release frozen funds and ease sanctions](d4f89b6b-c213-4550-924b-a9ae45e24c37.md) · *ft*
 - [Federal Reserve officials tilt towards rate rise as Kevin Warsh era begins](f2463587-91e9-4da4-94b2-9cb9a270b74a.md) · *ft*
+- [FirstFT: Warsh ushers in new Fed era](3a847d1d-ebd6-4ed5-b779-c6fa00daffa9.md) · *martin-wolf*
 - [FT Crossword: Number 18,403](86e218ab-2911-453f-811c-c94b8f52ce75.md) · *ft*
 - [Possible prototype for Stonehenge discovered near historic stone monument](610b39b8-f425-45f4-9290-97f35ef47887.md) · *ft*
 - [Chinese universities gain ground on UK and US in global rankings](c3b449ad-857c-4760-b555-4ec430bb2fa9.md) · *ft*

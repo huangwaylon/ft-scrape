@@ -1,9 +1,12 @@
 # 2026-10-29
 
-42 articles · [October 2026](../README.md)
+58 articles · [October 2026](../README.md)
 
+- [Letter: Lula’s margin of victory is more than double Trump’s](bc81fb4d-f59d-41a9-a9bb-6aa3af3110bb.md) · *ft*
+- [Letter: MSCI owes investors an explanation for its Indonesia warning](c7c3443d-a051-42af-8dce-0ad20091a182.md) · *ft*
 - [Samsung shares slide on lack of detail about investor returns](0d692019-82b6-4d1f-bd4b-8cc85482c976.md) · *technology*
 - [US tech stocks fall after earnings fuel AI spending concerns](1639620b-99e7-47ed-8484-49646816489e.md) · *markets*
+- [The winners and losers in the UK Budget](d43884af-cf02-4be0-a7e6-a2bf332e45ac.md) · *ft*
 - [Will digital technology strike the right chord with musicians?](4836eaaa-dfd3-412e-a3c8-7c11b38f28e4.md) · *technology*
 - [Venezuela’s oil revival threatened by worker shortage](971f0314-d554-4dd5-8af9-ba042fe19662.md) · *markets*
 - [Traditional crops offer a taste of tomorrow](a7d82893-4f09-47af-ac30-417c73de8aab.md) · *markets*
@@ -16,13 +19,19 @@
 - [Healey’s autumn Budget kicks off the gas doom loop](255a6a6c-8181-46a3-be46-04732ac500c7.md) · *lex*
 - [What has caused the bad economic vibes, and does it actually matter?](a3d8efb2-6553-46d6-af48-7886b1a14fa3.md) · *alphaville*
 - [EU can compete with US AI giants, says Brussels’ frontier-model champion](5e343e5c-5e4a-41a7-87b0-4850c77d9aec.md) · *technology*
+- [Hello Kitty gets caught up in Japan-China spat](3ab3e4bb-1fca-42ce-ba8e-f145f8577574.md) · *ft*
 - [FTAV’s further reading](580fd746-85a1-42a8-801c-5fd1993d228c.md) · *alphaville*
 - [The Fed plays for time (but doesn’t have much)](65d84258-7b04-4064-ab76-6610bd522d65.md) · *unhedged*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3cac7073-faae-4805-a2f1-99f9c9c12114.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3cca5aba-84b7-4718-aa01-30248f24c3ac.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](a7768152-ec37-4118-94cc-63053dfc0db6.md) · *ft*
 - [European oil majors lift buybacks as Iran war drives bumper profits](5ded8d57-46f5-406c-a4ce-e58415b8d4ad.md) · *equities*
 - [Alphabet spells out more AI capex, China+1 doesn’t add up](f499d3e6-dca1-4595-9fdf-8479122ca412.md) · *technology*
 - [Any stock dips after the midterms are likely to be opportunities](e48bfc16-c7ab-4185-bb61-44491830a5cb.md) · *equities*
+- [Christine Lagarde to step down as ECB president in February](b9294b91-0eee-413b-bdde-0569f48539b9.md) · *ft*
 - [Polymarket’s Swiss Tony returns](463865ad-6725-40a7-b394-5cd9ba60bb7d.md) · *alphaville*
 - [Rosebank is needed for UK energy security](c09fe386-ea9d-4ee6-8f57-b5b9b7744934.md) · *markets*
+- [How corruption became a top voter issue in the US midterms](2cd96df5-1725-4438-bd86-2b5c97f0f9e7.md) · *ft*
 - [How ‘workfluencers’ became the new buttoned-up breed of content creator](4303c519-5e3b-4eeb-9871-d6a2845ac564.md) · *technology*
 - [DoorDash to acquire Instacart for $17bn](d84d7db1-d18d-49ce-9f60-e42c07a3d67a.md) · *technology*
 - [Can Democrats flip Texas with ‘all of the above’ energy pivot?](1407fb94-ceee-4c7f-bd1d-268f4aa61b20.md) · *markets*
@@ -30,6 +39,10 @@
 - [Security through obscurity is not a good cyber defence](eb2917b8-05e9-4a68-951c-4921c7648419.md) · *technology*
 - [The AI Shift: How is AI changing the way FT data reporters work?](1cc2516d-b718-4e2c-a3b2-1f8bd8acce01.md) · *technology*
 - [US economy beats forecasts to grow at 3.4% rate in third quarter](f2de9f3c-3290-4e87-bbc2-55430025f2ab.md) · *technology*
+- [Housebuilding is the best way to address the UK’s cost of living crisis](00308644-7de4-4a22-bd27-cbeb3ddd11ca.md) · *ft*
+- [ECB holds rates as Lagarde announces early departure](c7c8c7b4-eab7-4ffc-a6bf-f4f79358aa00.md) · *ft*
+- [South Africa blocks anti-foreigner protests ahead of elections](53b633ac-e7ac-4d22-80bf-0fdeb1311562.md) · *ft*
+- [Strong US inflation and growth will keep Fed on a tightening path](2afe7f73-4717-4e26-8257-317f637738b4.md) · *ft*
 - [Palantir shareholders want to know when they’ll get their money back](fbca8eb0-76ef-4e0e-bcc9-c45c8f7d1311.md) · *alphaville*
 - [Two fears will decide the fate of Anthropic’s giant IPO](9fd6faa4-0e06-4b2b-975a-3e6d3a7f3d7f.md) · *markets*
 - [Josh Kushner’s Thrive Holdings to buy home security firm ADT in $15.3bn deal](f88e30a0-1252-4695-97b0-03da22e5fd42.md) · *markets*
@@ -37,6 +50,7 @@
 - [New Jersey governor threatens to block delivery of Russian diesel cargoes](3d9ac5af-d6c7-48f8-a5b4-7b3b22cc243d.md) · *markets*
 - [NYSE owner’s tokenised stock plan hits hurdle as big companies object](b6fe5be5-b508-4fe5-b705-955ae77f208b.md) · *markets*
 - [Investors double withdrawal requests at Partners’ flagship US private equity fund](1ff658df-963e-4b92-9e12-f0cf5517b2ec.md) · *markets*
+- [Councils warn of limbo as ministers set out new delay to shake-up in England](9f5a08ce-1997-4e6c-bf05-b2f61c63edd4.md) · *ft*
 - [Google is eating itself — but it could still eat everyone else too](245107d8-ef54-4b30-a75a-538d055bc6d7.md) · *lex*
 - [The legacy of Christine Lagarde](374ec1a7-8fef-47ce-9723-c1e46f1e1b07.md) · *ft-view*
 - [DoorDash buys Instacart just as AI rewrites the menu](13c96ad2-6aee-4c28-9f3c-d2ad9ca1c3d0.md) · *lex*
@@ -44,3 +58,5 @@
 - [Why the slowdown in Wall Street deals?](0da88a47-1b89-4980-9161-03413e7a8a35.md) · *markets*
 - [Intel shares fall 22% as weak sales outlook dents turnaround](d7540e89-08db-43d3-92e0-3c15dd3a60cb.md) · *technology*
 - [Amazon shares slide on lower Christmas sales forecast](8affd8dd-b783-48c8-86e2-ac4a647fa0f3.md) · *technology*
+- [What killed Weil Gotshal?](98dfc71b-19eb-4194-8c6a-bb6d9b463074.md) · *ft*
+- [Actor Patrick Stewart dies aged 86](95ffe0ed-f879-4629-bba7-73f8a64b575e.md) · *ft*

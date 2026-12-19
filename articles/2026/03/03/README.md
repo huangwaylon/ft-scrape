@@ -1,7 +1,8 @@
 # 2026-03-03
 
-271 articles · [March 2026](../README.md)
+286 articles · [March 2026](../README.md)
 
+- [Subscribe to the Financial Times](03edbd56-f36e-40ee-a9d1-f96a192c5052.md) · *ft*
 - [FT Crossword: Number 18,308](f6a7f717-cf08-4b4a-a7c7-e4a238c21d43.md) · *ft*
 - [Iran executes Khamenei’s plan to spread regional war](02eb660a-3c80-4d6b-9e58-e7411278b0f1.md) · *ft*
 - [Stronger UK public finances can withstand Iran war shock, Reeves to say](0f8b7d9f-eb13-41d3-890d-49a6bbcf3594.md) · *ft*
@@ -13,6 +14,7 @@
 - [Trump launches pre-emptive strike on Iran](b45dd28d-e177-41c3-80a4-bcaf26faba35.md) · *ft*
 - [How the Middle East conflict affects India](7751c06f-1490-4be3-a747-aa1f09e27302.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](02a094c1-7fee-4a55-81cc-c7dcf15e8ad1.md) · *ft*
+- [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](04691b7b-ccb6-42d3-9b33-7117c5d60378.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](10cdd091-da7b-4adc-b6a7-7cb80684bc27.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](11d00776-3ab7-43e3-9e5a-e8cf673d554f.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](11df650b-c149-4f32-8c2f-71b85f5c0553.md) · *ft*
@@ -58,6 +60,7 @@
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](4ec58e56-8018-4e88-b930-8623ed19f009.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](510b493e-6859-4870-8108-9dcb030ba589.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](51d2a906-c9ef-4239-b42f-d846db605c57.md) · *ft*
+- [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](535cc291-3fe9-41ea-a548-feaeccc07d2e.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](5b9585e2-dd83-48c7-8f5b-bd4efa4c98c4.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](6155362c-6f9b-4499-9838-697f904d3fac.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](621cda0d-9440-4dee-9fe8-7174bd225751.md) · *ft*
@@ -73,6 +76,8 @@
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](7c0d811f-244a-439b-a453-ce7f64ebe53f.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](7c187390-1bad-4106-afea-43674e8c52f4.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](7e736cb9-4250-413f-9532-d6fd02d83f8f.md) · *ft*
+- [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](81ced5b7-acc1-4117-942c-7973bb3b42f4.md) · *ft*
+- [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](821c49ca-7be2-4d39-9713-4abeb0d21bcd.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](850dfb6b-8b5c-48f3-8ef7-54c283f6ba62.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](884c11fa-f8df-4c8d-9630-408f7577747b.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](887555ea-ae64-4af2-a439-cc3491f6cac0.md) · *ft*
@@ -106,6 +111,7 @@
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](ba83b137-36dd-4a2d-ae5a-5840f53fd985.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](bc1af96f-bb92-4630-adec-8ae3023a12bd.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](bc729dce-9ad5-4e41-a933-56c1b420b311.md) · *ft*
+- [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](bd14bc60-a09f-4f64-8289-4f8db7834ea0.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](c3b7c4e2-062c-49ec-be17-2c997dbba9c2.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](c7d732c0-f820-4ada-82d5-66e2432180b3.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](c89042cb-e223-4bc2-9bb4-1bfc3c3b631d.md) · *ft*
@@ -135,6 +141,7 @@
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](f4873da7-c670-4888-b3d5-077a58c75cfb.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](f64c6cce-179e-4621-8e60-312f10c5d00f.md) · *ft*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](fa2410e0-00ca-4a76-85bb-a51e773e73c8.md) · *ft*
+- [Donald Trump struggles to explain why he launched another Middle Eastern war](fd31c6ad-39f0-4fae-851c-fadf44f006eb.md) · *ft*
 - [China’s high-rise hog farms go international](28608509-8378-465e-a58d-b92775ce7e5d.md) · *markets*
 - [Balen: the rapper who would be prime minister](ca2d8f18-24c7-4fc5-af7b-a67ead333e0c.md) · *ft*
 - [OpenAI makes changes to ‘opportunistic and sloppy’ Pentagon deal](653fabd7-03da-467a-b2bf-03f226fe2a29.md) · *technology*
@@ -153,6 +160,7 @@
 - [Friedrich Merz to meet Trump after justifying strikes on Iran](b6375dc8-2f55-4cee-9b5b-36b24e37ef36.md) · *ft*
 - [DTF St Louis review — Jason Bateman and David Harbour bond darkly in brilliantly surreal infidelity drama](1a294cbd-34f8-439b-aff9-b8b6cb090b7a.md) · *ft*
 - [B&M tries to win back Britain’s discount shoppers](1498795a-d6da-42a6-9abb-3b5f272a2cc8.md) · *ft*
+- [BlackRock-backed group pushes to close ports deal without Panama assets](9aeac7fb-91cc-47dc-90bb-753a6ebbebb4.md) · *ft*
 - [Biggest energy traders use windfall gains to tighten grip on market](6f1466bf-30f4-4c7e-af3c-bda5be7b1855.md) · *markets*
 - [US media watchdog signals support for Paramount’s $110bn Warner Bros deal](94fa2114-55ab-4a17-b3b5-b0f87c91375c.md) · *ft*
 - [In charts: How serious is the Middle East gas price shock?](78fb84bb-0884-412b-b317-1ac3dbcb060a.md) · *markets*
@@ -171,11 +179,13 @@
 - [What’s a safe asset now?](45ef0b22-1c53-4cf0-8a78-3b6329455e5f.md) · *unhedged*
 - [Stocks and bonds stabilise as Middle East war widens](48a11039-eca6-4af4-89bd-c79b4203aee8.md) · *markets*
 - [GB News takes fresh funding from investors despite narrowing losses](f1190b44-c68f-4658-ab41-d50b232dc0f0.md) · *ft*
+- [Middle Eastern airlines start to fly stranded passengers out of Gulf](a6fe19e2-fe2c-4a9b-ab35-24d129ea9bf2.md) · *ft*
 - [Greens’ second place in new poll puts Labour under pressure](269f7df5-4b87-494e-a46d-d2244d35803b.md) · *ft*
 - [Trump threatens to cut trade with ‘terrible’ Spain and calls Starmer ‘no Churchill’](50c54c51-7ea2-44af-a242-475c66057f07.md) · *ft*
 - [US hits Rwanda’s army with sanctions for ‘violating’ DR Congo peace deal](28a3dd2c-d073-4d00-9e77-603ab23e4c17.md) · *ft*
 - [Eurozone inflation unexpectedly rises to 1.9% in February](672018d2-da8d-4e08-a522-d8766b794c39.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](0785903e-4b75-47fd-a50e-b36965417fe6.md) · *ft*
+- [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](0af28b87-82f6-418f-a692-d2fa7b668123.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](1298b3e1-259c-4062-a998-b80a049b8e9e.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](136f5816-2d8d-4a69-a4bb-9465250d2289.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](21974980-f6cd-4b3c-bae5-128aa8a94759.md) · *ft*
@@ -215,15 +225,20 @@
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](a5db29fa-296c-4e6f-a68e-534d896bca86.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](aae6a039-a6d4-4474-8e3d-3259916e8c11.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](b4f30d28-89da-4dc6-a231-8a66f7a2d005.md) · *ft*
+- [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](b7507d7c-33e7-45b8-9d6a-44572cd9e31d.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](c61f505a-c81c-4eb6-acae-12ddc9a2bce4.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](d17e9896-ed1a-431c-b71f-7c18b548c1eb.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](d5c53eba-fcd6-462e-8c02-a3bc398092ad.md) · *ft*
+- [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](d6530e05-f1c1-4aeb-a27c-90d2e6bcc7db.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](db81e810-6c6f-45a2-b5a1-a873a0d15ff9.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](dc374932-59be-4d93-bddc-78fc90f84533.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](e05343ce-4d53-4245-98a5-1af622e4e116.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](e2b4f678-842f-42e5-a1be-cf8a23c85704.md) · *ft*
+- [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](e2f03643-acd3-44a6-b596-669909e1268c.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](e9b7202f-8ce4-4893-9be0-eeda4b82138a.md) · *ft*
+- [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](eb156d68-22ed-4a74-987e-95eed7eb1247.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](edb4498b-55c5-4ce9-844f-b92c4ffbea84.md) · *ft*
+- [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](f03dd8ef-b970-4187-ac4a-38112292077f.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](f73a40df-cdd4-4383-b33f-185e1506e551.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](f861ad11-bf59-4477-94c7-fa67dba3579b.md) · *ft*
 - [Spring Statement as it happened: OBR warns UK economy could face ‘very significant’ hit from Iran war](f9c9598b-6687-41a5-893a-7c9c8b31e5e9.md) · *ft*

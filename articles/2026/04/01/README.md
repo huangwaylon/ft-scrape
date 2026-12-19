@@ -1,12 +1,14 @@
 # 2026-04-01
 
-137 articles · [April 2026](../README.md)
+158 articles · [April 2026](../README.md)
 
 - [FT Crossword: Number 18,333](2e45f79f-30d5-493e-889f-2773890a8a46.md) · *ft*
 - [Trump unveils plans for his presidential library](5eb45d8f-1222-4852-ba7e-fd21da667ea3.md) · *ft*
 - [Nike shares tumble 15% on unexpected forecast for sales decline](7e360bee-6768-4ca2-9bd0-fc0561cbc2f6.md) · *ft*
 - [Letter: Napoleon insisted on being ‘Emperor of the French’](76d0a226-7029-444d-aeb4-912a8eebef42.md) · *ft*
 - [Letter: A Mancunian’s view of Greens’ by-election victory](0902cd8a-8a06-4e4a-b040-cbbfc77828f1.md) · *ft*
+- [Letter: Checks and balances?](5ec67106-88a0-4323-81d9-72a5c2c42312.md) · *ft*
+- [Letter: Don’t throw diversity baby out with the DEI bathwater](da4843fc-de3a-4198-a1e5-6363ccde30db.md) · *gillian-tett*
 - [Letter: Commercial licensing and copyright is the way to go](ca49022a-e6d7-42aa-a016-b369dc38f3ee.md) · *ft*
 - [Letter: How world trade avoids America’s wrecking ball](df87ac72-a032-4d42-a6a8-6561a53a23dc.md) · *ft*
 - [Letter: Why this could be worse than the 1970s oil crisis](66cb8001-9131-499b-88fa-c13d9165a6e6.md) · *ft*
@@ -14,10 +16,14 @@
 - [Letter: The false comfort of one-size-fits-all child safety measures](c21ac36a-b976-4e2e-ad2d-f9e472e71e1b.md) · *ft*
 - [Donald Trump says US could withdraw from Iran ‘whether we have a deal or not’](77e5184d-9854-4a30-b53c-498223b436a5.md) · *markets*
 - [Chinese government bonds emerge as lone war haven](72215587-4b6c-454c-85ff-6956132705d9.md) · *markets*
+- [Opus Dei, Ep. 2: Formation](072ac16d-ca53-4895-aac1-a83b925801a9.md) · *ft*
+- [Finale: The collapse of India’s $22bn tech star](2a7a3c44-278d-4e8e-8585-bebeaba002d4.md) · *ft*
 - [How a small US business navigated Trump’s tariffs](639d64a9-0011-4f8f-bfb8-bed7a47734dc.md) · *ft*
 - [Nasa’s first crewed mission to the Moon in more than 50 years blasts off](7074cfff-0519-4f6e-bb8f-5f55fa85c6eb.md) · *ft*
+- [The Pet Shop Boys on their life in fashion](2fef0e8b-ec95-4d78-b65b-d6277a759880.md) · *ft*
 - [Inside the German state trying to break free from Microsoft](95bd87c8-a112-49a5-9b80-c280a6bb4283.md) · *technology*
 - [Actor Nikolaj Coster-Waldau’s essential Copenhagen](e6d9deae-c95a-4ed1-92f3-7e8e421472bf.md) · *ft*
+- [When Britain stopped — the almost-revolution of the 1926 general strike](ab087521-8521-4c68-bc0d-64ebd6216e35.md) · *ft*
 - [Buyers are going for the jugular in the UK’s country estate market](e68c3c02-0ea1-4896-bb82-bff56d321851.md) · *ft*
 - [Ex-lawyer emerges as matchmaker to law firms and former colleagues](b28a7355-98e6-4b92-8ae5-a184e8827b2f.md) · *ft*
 - [It’s time to rethink the international cricket calendar, says IPL chair](2b1858e3-67b5-45f0-baa1-a8b398520dd9.md) · *ft*
@@ -42,6 +48,7 @@
 - [High street banks could learn from Revolut’s fee bonanza](7722ca5a-a6d8-481d-b9d0-7ee1429ee535.md) · *markets*
 - [German minister urges nuclear rethink as energy prices soar](96676f06-9cd5-434e-8314-e880ae7f6b93.md) · *ft*
 - [The great unwinding of Unilever](ea185d2f-73e5-4d6f-82f6-fcd28db9b463.md) · *markets*
+- [Transcript: How a small US business navigated Trump’s tariffs](f20cf598-9a12-45f8-b124-2f0df2932326.md) · *ft*
 - [European fiscal support for high energy prices still targeted and temporary](34ccd0a0-8cc9-4cf2-914b-a0bc695bcc83.md) · *ft*
 - [EU warns of prolonged crisis as Iran war adds €14bn to energy import bill](c2d84e2d-51ae-48ea-b7b3-3ac5f908d5c5.md) · *martin-wolf*
 - [Strategy is entering its desperate stretch](f301e770-8c45-481f-80d3-0c95ef0892c2.md) · *alphaville*
@@ -57,11 +64,13 @@
 - [How beads outgrew granny’s jewellery box](2a93268b-df99-490a-a172-2562a5136037.md) · *ft*
 - [Five essential pieces of workout gear](5e9f5553-946b-41d6-adad-ace2f33e67c7.md) · *ft*
 - [Our euro, your solution](84afc98d-f1d6-4b62-846a-3271cd2a2224.md) · *markets*
+- [Keir Starmer signals major UK pivot towards EU after Donald Trump’s taunts](9f3d05e0-d684-40be-8ecb-b8c9e69ddda5.md) · *ft*
 - [The growing crackdown on corporate child exploitation](413053e0-4d8c-4fa1-bb04-e98ca7bfcae7.md) · *markets*
 - [Earnings forecasts up, stocks . . . down](f2694c02-1f02-4bae-9d89-f1591f75e2db.md) · *alphaville*
 - [Europe must pay more for medicines, says Bayer](3c8e4f18-1e40-4c03-aefa-c92330b3562a.md) · *ft*
 - [Iran launches recruitment drive after US invasion threats](d9528edb-e301-4850-9b4e-54c215c8b175.md) · *ft*
 - [US investors prefer Europemaxxing to Europebashing](2d691615-9aa4-4085-8191-9c5c5f558192.md) · *technology*
+- [Trump learns that not everyone has a price](328b187e-384d-4322-83d7-8ad7edaa29d4.md) · *ft*
 - [UK to host coalition talks on securing Strait of Hormuz](758692f8-fd88-41fb-bc45-293a71e945b6.md) · *ft*
 - [The Fed is vacillating as the war continues](47636c43-c905-433a-932f-864a1ce0ad7d.md) · *ft*
 - [Does it really make sense to retrain as a plumber?](df4236df-957a-4b4e-aa64-86cf65134355.md) · *technology*
@@ -71,7 +80,9 @@
 - [Intel strikes $14bn deal with Apollo to reclaim Irish chip plant](50495d9c-fbb1-4551-8afd-ef4e3a5a5c89.md) · *technology*
 - [Chelsea FC posts record Premier League loss](1f28f3f7-6bdf-40a6-8d30-6a0acf41a03e.md) · *ft*
 - [How Mexico’s art world is fighting to keep Frida Kahlo](6bfcb383-d283-4855-becd-fa42eccedbb0.md) · *ft*
+- [France probes Iran links in thwarted attack on Bank of America](4fe36b80-9290-492b-a23b-7587733a0153.md) · *ft*
 - [Shutting Hormuz is a template for China in Taiwan](9372be58-8521-4946-96ee-eb566ccfc851.md) · *ft*
+- [The Drama film review — much-hyped taboo-buster is in fact nervously evasive](ff21853d-c7da-4787-801e-63b4414b81f0.md) · *ft*
 - [US secures rare earths supply as part of $565mn loan to Brazil mining group](1a2e39d0-7433-4d18-8ebe-59ccc80f6762.md) · *markets*
 - [US Supreme Court signals doubts over Donald Trump’s birthright citizenship challenge](2de274a5-72f7-4d5e-8701-7ad0c60522ea.md) · *ft*
 - [Lázár — a bravura saga of family ghosts, secrets and lies](b8f37d1f-7d1b-405f-87ee-ce749b3a6863.md) · *ft*
@@ -91,10 +102,12 @@
 - [LNG powerhouse Australia leans on export strength to weather energy shock](39cc02b4-062c-4878-966e-9e06ab3e6f1e.md) · *markets*
 - [FirstFT: Oil rises and stocks fall after Trump threatens to hit Iran ‘extremely hard’](75ffaa22-cec0-4e45-a43e-26de5d50efd9.md) · *ft*
 - [Amazon in talks to buy $9bn satellite group Globalstar in bid to rival Elon Musk’s Starlink](abace066-fe93-4ff0-8378-d3c3eb49519c.md) · *technology*
+- [FT Crossword: Number 18,334](e44cea33-3cec-4ef7-8aa8-0a5b1387352b.md) · *ft*
 - [Active social media use drops as Britons become more cautious online](0e7fe396-63e4-466d-aecc-ea3949a5e60d.md) · *technology*
 - [Will $100 oil speed up the EV shift?](bc95584a-f5d9-4a59-9ca7-d0ea8c3ae103.md) · *markets*
 - [Feud between Two Sigma founders continues to plague fund](686711f7-b72b-41ce-a2fc-d9579cde5611.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](0a36ddda-d0ea-4e65-a44b-9a3b4e880b7a.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](0d489609-b1d5-4bf4-b9b7-192a152b4574.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](144def86-5efe-408c-832c-9b6434038ee9.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](18e1b404-abc8-4f42-83d1-a38c8666d163.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](1aacd963-9c34-47be-868c-5d48aca89ddf.md) · *ft*
@@ -103,6 +116,7 @@
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](225e4408-6708-40c7-8894-e750770605d1.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](25aa336c-a021-4f53-b701-13bc09260352.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](27f2b420-a21e-4234-bada-96f39cdf276d.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](28baee6c-ed75-4908-b804-82a66449477a.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](2b0c25c7-be73-42b6-b057-86d6ade495bd.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](2bb98dd7-410b-418b-9b83-48117400ea93.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](3399c090-d468-463e-9576-23ac512aa3f6.md) · *ft*
@@ -112,14 +126,18 @@
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](3e8f9cf6-19b8-45d1-afa6-79aa4d2a8d6e.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](4a03d1e7-1516-47ec-9775-47932ae48ec9.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](4cd07adb-9052-4215-8548-05846c4db96a.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](50fff82d-de47-4d79-87c0-01b577173315.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](550b4a37-b290-4f41-b42a-1e5f6572ee21.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](5b4d32b6-f8b9-4ff6-b29e-d5ec80313c22.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](5e5c6c1a-7f42-4fcc-a923-b2f2fa585189.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](61bab94e-9909-4e6e-9ebc-e1b55ea7b234.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](660b414d-1494-4bff-bac2-f3df8212f3b6.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](67350b50-9293-4802-8cfc-3e7f6f45575e.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](689af5ac-2782-4b4f-b3b9-9a79e5388e21.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](6e9dcabc-6cf9-4c4d-b855-1ff384ebdec4.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](6ec19aa1-ed72-4080-b14e-2576b24b8c07.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](7181cef1-6d7c-45bd-85cd-5feafbbd0cfd.md) · *markets*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](72f29c4a-4da7-413f-b7d7-3d51d3fe080b.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](800ed663-379e-4888-971f-77f8c277dd48.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](8673966d-e21a-4668-b7fe-3a6ef7b7a7ad.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](8fd04fe6-7553-4422-b73d-1b42255924ea.md) · *ft*
@@ -136,6 +154,9 @@
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](e0b3743b-6e21-4602-a135-627256ba9fcc.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](e1430f01-671c-4130-a13d-bfd5dcee54b3.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](e217576f-de83-4cd8-b2c9-1eed3c1edee7.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](e636567a-acd7-4452-9dd1-3436882c92d9.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](eaa83bc2-c131-4c92-b4f5-45c27a000e2d.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](f6618572-bd44-4fce-b623-30b332e1d629.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](f66ba880-6366-424e-a08a-712100684fbc.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](f674d9af-4d3a-4954-96f0-7d6a85058563.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](f74810b4-a0f2-4064-a794-1b849fe7d2f4.md) · *ft*

@@ -1,35 +1,72 @@
 # 2026-08-11
 
-31 articles · [August 2026](../README.md)
+68 articles · [August 2026](../README.md)
 
+- [Letter: Why graduates aren’t able to fund their parents’ care](dae5c44e-9324-4ed9-8b89-629cd369399c.md) · *ft*
+- [Letter: Rolling Thunder veteran’s verdict on Trump’s Iran war](39b32e85-74ad-49e1-b568-1f4e19d0cdde.md) · *ft*
+- [Letter: Avoid AI spending driven by fear of missing out](a1e031cb-fe27-48b6-9aad-6521b9c716d1.md) · *ft*
+- [Letter: Morning meeting mirth](bba093e4-4650-42ee-ab27-26a436fe5067.md) · *ft*
+- [Letter: Britain’s early stage companies must be given reason to list](ceabae70-8b46-4e9f-8ccf-c859beac2961.md) · *ft*
 - [Hong Kong set to include trading firms in ‘big bang’ tax reforms](c9c7c2dc-979e-49b2-a57f-77bb461bb7db.md) · *markets*
+- [World’s oceans hit record temperatures](78b4b27f-9f18-4c1d-9d88-8fc4d762cdf8.md) · *ft*
+- [Spain’s migrant crisis exposes serious challenges for young Moroccans](4026d3bb-b3ba-4ac1-b4dc-7368bf2e5d8f.md) · *ft*
+- [Does Africa have too few people?](6069de36-4e15-4b5f-b9e1-dd85c2b29673.md) · *ft*
+- [Why the BoE needs more parliamentary attention](76be8ae0-ecad-4e47-a168-2f2ceaf64eb2.md) · *ft*
 - [The AI threat to India’s IT jobs machine](dee4bd2c-fbad-4713-9b14-22d441967ce4.md) · *technology*
 - [Can a 30-person start-up build Britain’s answer to OpenAI?](02e29d7f-9e3e-4977-a5d3-ea3f2d9efd10.md) · *technology*
+- [The Beverly Hills Housewife — the intriguing story of a Hockney muse](8ac73142-3dfc-4559-a46d-1be37b702422.md) · *ft*
 - [Canary Wharf boom fuels row over council’s unspent developer funds](9254c73f-ac4f-47c0-ba0e-bece705036df.md) · *ft*
 - [The activists battling solar panel cowboy installers](45241ea6-b01e-4077-938c-a47a14d8fcdc.md) · *ft*
+- [Setting sail from Copenhagen . . . on a 1906 schooner](6f50d572-5c14-4085-b7cc-cb81544fb4ae.md) · *ft*
 - [Why chess clubs are sweeping the board](95f7fdf0-6510-4623-a144-9bc393309994.md) · *ft*
+- [The American factory, a romance](ae51df74-5be1-48d3-8efc-e61f12dc9edd.md) · *ft*
+- [Hotel prices in Europe surge before historic solar eclipse](e6ec35d3-ba98-4a58-adc4-2c0e355c9102.md) · *ft*
+- [Spain’s migrant amnesty a ‘very bad idea’, says Swedish PM](7c13bb4b-9f9f-40fe-b77b-b874a8285b92.md) · *ft*
+- [Why Morocco’s ‘forgotten’ young are fleeing to Europe](b6680b19-183d-4758-8e2c-8f7ec0be79a4.md) · *ft*
 - [Banks’ refusal to take on crypto firms risks stunting UK industry’s growth, lawmakers say](291635b9-b401-47ed-a1aa-c9879147b883.md) · *markets*
 - [Carbon tax will hit EU’s budget airlines where it hurts](763128ff-8287-49f7-8369-039822f3bbfb.md) · *lex*
 - [Tony Blair’s son seeks funding for defence tech start-up](6b7c250d-9fe8-4723-b93d-8c3658ef2f1a.md) · *technology*
+- [José Mourinho dishes the dirt and quotes Nietzsche in new Netflix doc](ebaae3f1-2d2c-4703-8bf7-5c40684c3eee.md) · *ft*
+- [German states suspend Sunday truck ban as low Rhine levels disrupt shipping](884d643c-15e6-474d-99ca-6bab23811c7f.md) · *ft*
+- [How investors killed AstraZeneca’s $400bn megadeal](2eb0a79c-f5cd-415c-9f72-3c8d576329c1.md) · *ft*
 - [Nvidia becomes the bank of AI](4c93c894-04b8-49dc-be41-98ae79f540f8.md) · *technology*
+- [EU border checks double queues at major airports](42137dd8-8fdc-4d66-b193-ca52d51bd929.md) · *ft*
+- [Transcript: Spain’s migrant crisis exposes serious challenges for young Moroccans](76e783b1-fba2-494b-bdae-100833e19d46.md) · *ft*
+- [What will Warsh do to favour Main Street over Wall Street?](45af4235-1bd1-4734-966a-1f513d25361c.md) · *ft*
 - [Confessions of a former star M&A reporter](a5d5239c-9206-418c-822a-ace82d47f05c.md) · *alphaville*
 - [Singapore shrugs off Iran war as AI boom buoys growth](7c738ae1-39e5-4094-b224-605dcddaa4e0.md) · *ft*
 - [FTAV’s further reading](5e9812a7-ee70-46c2-9aa3-1a74b33a25de.md) · *alphaville*
 - [Investing in the forgotten lands](c27150f4-24e7-4def-9461-0a4849a0ea81.md) · *unhedged*
 - [Chinese robot maker’s IPO 5,500 times oversubscribed by retail investors](99824437-8173-4320-b84b-242c726ab437.md) · *equities*
+- [Goldman Sachs staff named as suspects in Brazil investigation](248cdbf4-b047-45d3-b543-a343135132b0.md) · *ft*
 - [Donald Trump warns ditching Gianni Infantino would be ‘terrible mistake’](a2dadec1-173f-40a9-89c0-2cf83f78de2a.md) · *ft*
 - [Deutsche becomes first European clearing bank for renminbi](d891285a-e581-45b7-8cb0-80411669c1eb.md) · *markets*
+- [UK police chiefs urge Andy Burnham to prevent early release of officer’s killers](21acee15-501b-45b6-9fc2-4202d9a66c76.md) · *ft*
+- [Possession TV review — Jamaica-set thriller confronts the ghosts of the past](723a99bf-ed68-47d2-a573-f75bb214cd12.md) · *ft*
 - [SpaceX’s ‘very achievable’ $100bn revenue run rate target](d4750e01-78a9-46eb-8f84-16b80f853dfa.md) · *alphaville*
 - [How a darling of the clean energy transition stumbled](908794d7-2c91-44e0-b0b8-d259396a9796.md) · *markets*
 - [Intel investors are banking on a comeback — and then some](97812a6a-b8ae-4b53-9b67-397250bc5c80.md) · *lex*
+- [How to stop Kevin Warsh becoming a lame duck](e4b66f65-ae0d-45cd-aede-8662de3495b1.md) · *ft*
 - [Volatility tumbles as markets shrug off Middle East risks](39fde44e-9a63-401e-8f8e-ddf5d7f512e4.md) · *equities*
+- [China tightens grip on Europe’s car supply chain](9f700b37-ac05-434c-9b70-3a7fe065c87e.md) · *ft*
 - [Humans cannot remain passengers in the back of the AGI car](33094bff-546e-4ac2-a949-af2e9daaa3f0.md) · *technology*
+- [Moderate Democrat unexpectedly beats socialist in Wisconsin primary race](565bd314-0803-40a2-88b3-9070f574d933.md) · *ft*
+- [Why Washington views Abu Dhabi as one of its most capable Middle East allies](de50af68-1d2d-4d03-aa4b-c0f7cdcc61d2.md) · *ft*
+- [Ari Emanuel buys West End and Broadway theatre group ATG for £4.5bn](df4d2721-d84b-475a-8139-d58d7418a881.md) · *ft*
 - [Former Syrian dictator Bashar al-Assad sentenced to death in absentia](14b208d4-1866-4cf2-a09e-424ffd2d9695.md) · *ft*
 - [When trouble strikes, who shadow-banks the shadow bankers?](eae42796-43f5-408b-a735-1873e1fcbbe5.md) · *lex*
 - [Rooftop panels in cities cannot replace solar farms](a061e46e-705c-44f6-a036-20e6cb56d19a.md) · *ft*
+- [Mayflies follows a bromance from 1980s hedonism to end-of-life reflection — Edinburgh Fringe review](08fa63c5-5f80-43f4-abc2-ea8efde1fa5a.md) · *ft*
 - [Will failure in Iran reshape how the US fights?](5bdb67a5-5c53-46aa-8a04-d0480e700ee4.md) · *ft*
 - [Heatwaves push European gas prices close to Iran war highs](42194267-cda2-4dcc-9487-02c5f239e034.md) · *ft*
 - [UK letting agents under pressure from AI-assisted tenant complaints](a87d7d98-92b8-48cc-8b8d-868bb1f79034.md) · *technology*
+- [Deputy PM Matteo Salvini proposes windfall tax on Italian bank profits](3e3de835-0a9e-43cc-bd7a-1043a5cf4266.md) · *ft*
 - [Arday case poses awkward questions for Cambridge](b7ee9a48-8d99-4d47-8234-68218072fa3b.md) · *ft-view*
+- [US judge cites ‘concerning’ irregularities on dismissing Adani fraud case](5010fd54-5982-47c7-801a-e0a354a71c31.md) · *ft*
+- [Moscow releases former US Marine Robert Gilman after four-year stint in Russian prison](c1296b77-a8a4-4cfc-aebc-a2f0d62af25f.md) · *ft*
 - [Why the yen matters](f52478de-29af-41bd-a390-9f8102ac32a8.md) · *markets*
+- [Transcript: Why the yen matters](35d7de3a-aa28-4090-ba44-8be7f9f6b8cf.md) · *ft*
 - [US fires on ship it says violated Iran blockade](ac651a05-9285-4020-85e2-47fcd8936320.md) · *markets*
+- [Panama Canal fees hit record high as El Niño and Iran war choke shipping](38083cb5-3892-40a1-b90f-102109f96b17.md) · *ft*
+- [FirstFT: Vance asked Ukraine to halt strikes on tankers](7cd5f1c5-1097-4bd4-bd00-8006759da28d.md) · *ft*
+- [Households near UK grid upgrade projects in line for lower electricity bills](bae1147c-afcb-468f-821f-a5a49a17f928.md) · *ft*

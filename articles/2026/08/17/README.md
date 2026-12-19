@@ -1,35 +1,58 @@
 # 2026-08-17
 
-31 articles · [August 2026](../README.md)
+54 articles · [August 2026](../README.md)
 
+- [Letter: When harvests fail, effects cascade beyond farm gate](5b834afa-7532-4cab-8cae-3c925f6a17ef.md) · *ft*
+- [Letter: Two statements — one wholly true, one inane](4d42ea7c-39b1-4eb6-9537-15602ad78740.md) · *ft*
+- [Letter: Many leavers could have lived with a confederation](2051f281-27a5-4384-8786-2596701c8c22.md) · *ft*
+- [Letter: UK needs a more considered debate about North Sea reserves](2e9c533b-5cfc-4b0f-a22b-3fecdcf21aac.md) · *ft*
+- [Letter: Does our attitude to Fifa reveal a double standard?](818614ea-6a8d-4371-ad4c-2432e096701a.md) · *ft*
 - [The next China shock will come from open-source AI](2f705a5a-2c4e-4bca-b08a-ed9372ef3b2e.md) · *technology*
 - [Olympus boss tries to beat buyout firms at their own game](db29304b-6a28-4e12-8125-3f9658efb89e.md) · *markets*
 - [The art of the goodbye message](3ffa645f-9e28-40ee-a9d7-cea7148544d1.md) · *technology*
+- [FT and Standard Chartered Business Book of the Year Award 2026 — the longlist](d8f770ab-325c-4655-bddd-e14a3e561362.md) · *ft*
 - [Private credit’s woes continue](50d51030-980d-4bae-908a-3649c55ae197.md) · *markets*
 - [The new AI super-rich are reshaping the market for jets, yachts and cars](ac79a102-1620-48bf-a36b-416aac25de1d.md) · *technology*
+- [Portugal and Spain struggle as EU housing black spots](3163af73-e7d0-4e21-81af-963d6c2fce45.md) · *ft*
 - [Call for entries: The Americas’ Fastest-Growing Companies 2027](2885db4c-64b0-4ca2-a1b3-fc3304504b48.md) · *technology*
+- [Author Helena Attlee: ‘We British live with dogs and cats and junk on every surface’](37734db7-93d6-4302-934b-41430f808c10.md) · *ft*
+- [Melbourne’s W hotel: street art, sushi and a sense of discovery](7e040e1a-7c6b-4cd1-98c9-96d41d6d313c.md) · *ft*
+- [At Melbourne’s Ovolo South Yarra hotel, the volume is turned up to 11](37868b77-e3af-4b69-9657-734f50aaf08b.md) · *ft*
+- [Voco Melbourne Central hotel: refill stations, rib-eye and rooftop views](d5dc1eef-fc71-49a6-9d65-b1a668f50aeb.md) · *ft*
+- [Élisabeth by Éric Rohmer — the novel that foretold the films](8a23d074-fc1e-4f36-ad30-e9e6531ec520.md) · *ft*
+- [Would you pay £100 for the perfect passport photo?](22ce022d-92a0-497a-96a4-4e179915e9f0.md) · *ft*
 - [The wrong lessons are being drawn over worries on public equities](ff2186b0-be40-4b8e-8b5c-80ece92a30b2.md) · *markets*
 - [Air conditioning becomes ‘must-have’ for overheated London office workers](ec594b62-1453-4044-9a0b-129ecdf86150.md) · *ft*
 - [Andy Burnham faces climate test over North Sea oil decision](cc394cdf-ef78-4ec4-ab49-775e1a292751.md) · *markets*
 - [War and climate change drive surge in global shipping costs](2fb7f9b7-58dc-4909-94fa-8e753b7be47d.md) · *markets*
 - [Private credit under strain as troubled loans swell](67acde0d-4154-4332-b33b-2d03d3a86007.md) · *markets*
 - [Higgsfield valued at $5.4bn as Goldman and Intel back AI video start-up](719c8108-f4ae-466b-80f4-96f26558d642.md) · *technology*
+- [Transcript: Private credit’s woes continue](ee4ec137-a1a2-4b98-ac29-2133abd39809.md) · *ft*
 - [Japan’s 10-year bond yield hits three-decade high](1d319839-1c40-4035-b058-5ca2389cafd0.md) · *markets*
 - [FTAV’s further reading](49e5c44c-fa4b-4534-809a-dc91969ba86f.md) · *alphaville*
 - [Broken FIMA](1b767cbb-a71c-47ca-b5ed-a8942cd94e39.md) · *unhedged*
+- [China investment slump deepens as economy shows signs of weakness](09a8a200-e572-486e-9bff-1f57933aebfc.md) · *ft*
 - [A leaderboard of the biggest trading losses of all time](340bf9e7-0e67-4d19-b671-3dc8186efb99.md) · *alphaville*
 - [Andy Burnham exchanged texts with person posing as Trump’s chief of staff](a1079593-c334-444e-84a1-2ef65839f1a7.md) · *technology*
 - [Jared Kushner holds talks with Benjamin Netanyahu after meeting Hamas leader](eea1da3e-1c1c-4957-ad9d-f0372b2694f0.md) · *ft*
+- [What I read on my holidays](848fcc97-7f81-4d6d-89ce-cfa710d8b315.md) · *ft*
 - [People are worried about America’s solvency](e04f286c-f5ed-46d1-8e3f-0bbe4cce4d3e.md) · *alphaville*
 - [And the FTAV chart quiz winner is . . .](6529c240-13a6-4923-bb76-17d2baf2c733.md) · *alphaville*
 - [Meta and BlackRock’s $14bn data centre exposes lenders to insurance gap](adeca274-67a3-4ee8-94f1-f43e4f28be97.md) · *technology*
+- [Ferrari’s first EV auctioned off for record $40mn](3cef717f-c231-420f-8405-0b2f9c416914.md) · *ft*
 - [How online fandom shaped our world](b07952da-9e06-4269-9b6c-c4dccbf5d087.md) · *technology*
 - [Donald Trump’s war on customs fraud will be costly and difficult](83d287ed-43e2-466d-9490-06879efb04fc.md) · *ft*
+- [Barclays shakes up investment bank less than three years since last overhaul](35be5ef3-4ea3-444d-b509-2fb00a9940c9.md) · *ft*
+- [UK government to pay KPMG and EY up to £456mn to train civil servants](b9b1c9d7-a7a1-4b6f-bcb0-910ceb025f2b.md) · *ft*
 - [Nvidia pledges $100bn backing for OpenAI data centre in Ohio](82a4b183-7201-4789-95b7-e39e81c827bc.md) · *technology*
 - [Manchester’s towering ambition shows in its new skyline](a33467c0-ef18-4ff8-9f56-b5c7a79dbc85.md) · *ft*
 - [The realignment of the Middle East](895ca028-33c7-4295-bf8c-13a3121b80ac.md) · *ft-view*
 - [US tech stock correction likely, warn ECB economists](cb4b22ab-4183-4d19-be60-6d2fab86d86d.md) · *equities*
+- [Ebola outbreak becomes DR Congo’s deadliest](9472e6dd-7b51-48e9-91fa-1f59412e0093.md) · *ft*
 - [Monzo chair Gary Hoffman to step down months after shareholder revolt](01b0ac67-3e80-42eb-b0f6-3128f484101a.md) · *markets*
+- [Russia fires economist over Ukraine war warning](a1b720e3-e1e6-4a13-bdb0-9cc27399ceb4.md) · *ft*
 - [ExxonMobil advances Mozambique gas project despite terrorist threat](61b8162e-6c50-4775-8bb5-fff1259a9cf3.md) · *markets*
 - [UK is going the wrong way about protecting pubs](fc94e1f6-3f22-4fb9-b4a5-682c425e4d49.md) · *lex*
 - [FirstFT: Global bond sell-off deepens](8cafeb3f-f11b-41ba-a67c-61072823eeb4.md) · *markets*
+- [Trump administration pauses construction of border wall through Big Bend National Park](6aafe865-0bd0-4b18-bf9e-5073fcd91c35.md) · *ft*
+- [FT Crossword: Number 18,455](4eb1798c-1f6e-4135-a5c6-7c641ffe3573.md) · *ft*

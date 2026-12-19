@@ -1,18 +1,26 @@
 # 2026-07-08
 
-98 articles · [July 2026](../README.md)
+142 articles · [July 2026](../README.md)
 
+- [Letter: When tech becomes a matter of state approval](ecf686e9-0e35-4b6d-ad55-b5ecce8a49d4.md) · *ft*
+- [Letter: What economic statistics miss about people’s lives](e1be88d7-88eb-45b9-b4da-4dcedbfa4493.md) · *ft*
 - [Letter: The UN must be at the heart of AI governance](107ff551-2449-4e99-a730-dcb960fc17f1.md) · *ft*
+- [Letter: Shakespeare knew a thing or two about tax](d26586d6-7a95-4d1c-bae7-3ad3fb09d19e.md) · *ft*
 - [Letter: Nostalgia is no substitute for a bright vision of the future](559007f0-e6da-4dea-a863-9b55bc6ba9c0.md) · *ft*
 - [Apple interest thrusts China’s CXMT into memory chip spotlight](f4ac5c92-03be-4499-b16a-017a7e9ee228.md) · *technology*
+- [Belgium defeat USA in wake of Trump interference](42a3508e-908a-4316-9f92-e2f61daeadde.md) · *ft*
 - [Japan’s borrowing costs soar to 30-year high on debt fears](851aa883-073f-4423-a43e-9b09fdbe7c86.md) · *markets*
 - [Indonesia’s stock market hit with second downgrade warning](dfb44d58-e8da-4f87-a65f-00eb5b1fc63c.md) · *markets*
+- [New Zealand central bank chief hails growth ‘rebound’](4ea668cd-dfb1-44ca-b0a8-6f3d1d8d0327.md) · *ft*
 - [South Sea Bubble: the shoemaker’s son who sparked Britain’s first financial crisis](bcc8752b-c163-4d76-9a2c-3c9aeb11e5c0.md) · *markets*
 - [Rewiring sport: Is tech ruining sports fandom?](ca8dd558-26d2-4c61-a026-4b74a168d487.md) · *technology*
 - [Marine Le Pen’s risky comeback](d4a8bf35-e9ba-4157-b7ef-a30e3d1310aa.md) · *technology*
 - [Electric trucks are coming to a highway near you](505792f3-987e-4c55-8b1a-3e917128c362.md) · *lex*
 - [Why retail investors matter more than ever to investment trusts](f9bf24fc-ce45-484a-aff3-edeb0e31480d.md) · *markets*
 - [Does moving to England affect our US prenup?](95e082ea-1e93-4c10-a40c-4a3e8241bf1f.md) · *ft*
+- [How to look your personal best](ed1053a1-ff40-4cef-b150-a1a36d360ffa.md) · *ft*
+- [Is Europe prepared for a world of extreme heat?](5f069b03-f694-48da-951e-98c5923a14e4.md) · *ft*
+- [Why are so many footballers wearing pink boots at the World Cup?](5529ab13-a78c-44fb-9f84-40260eec241e.md) · *ft*
 - [The price of Palantir’s politics](21038b20-646e-4773-a473-110c2d62ab15.md) · *technology*
 - [How a ‘complexity premium’ is fuelling paydays for megadeal traders](24cb1401-b6fc-47ec-9a73-a6e4e1cde6d6.md) · *markets*
 - [Santander axes top China banker and scraps perks in Asia overhaul](2169b73c-7583-4d28-91d5-6459846ad769.md) · *ft*
@@ -36,45 +44,77 @@
 - [Transcript: South Sea Bubble — the shoemaker’s son who sparked Britain’s first financial crisis](dc41cc98-ffa6-4448-a45b-c10beea95c8f.md) · *gillian-tett*
 - [The BoE vs AI exuberance](f625cb73-d432-4b54-9753-0dc7554048ab.md) · *unhedged*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](039368d2-7595-4e11-bd4f-422c257a4e5d.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](05d21e50-7f79-4cc5-b13b-27d6402bb12e.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](0f007e79-ebd8-4447-92e1-fe9a164d2552.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](15550bc1-cb6b-4e05-84e2-74185da1f26e.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](18734321-4baa-4760-b9df-31d625171e5a.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](1b1f2bb8-6f47-4035-8f26-6ac305d78f14.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](2620e662-c4fb-4e39-9351-c62cd6acc0d5.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](27ae6ebb-1265-496f-a18b-147908e4bb31.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](2ac50940-919b-48b0-93b7-23f4c6808d66.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](3a9e7152-968e-4845-aa98-dc7116c161ca.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](3c1c5fc5-6263-4041-bb8d-0906fb2abe3c.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](408c3517-3cae-47e9-b8f2-8d3e74a28adb.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](4455e24e-9b0d-42b2-a1a6-ede1850755ef.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](456c3532-ad26-46f6-9f0a-0ecdbe48aead.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](463a1066-7607-43f4-b1a7-f85d92929761.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](48c78fbf-2077-42df-ac1b-91e2bc020747.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](4b9ea1d2-f339-48e0-ad59-e174b0f9b8dd.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](4c2b013c-c235-4eff-a53c-467cbde34661.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](4ec1c32a-8cf3-44c6-888b-9532d9c95911.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](4f1241e0-70a9-44a6-836c-13879e374259.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](5dff6c01-3a53-4f6b-b72b-154a7fb63562.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](630e8fb4-9c81-4bea-89b4-3acb4428565e.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](643c7463-3459-47c9-8247-29c550a1fc31.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](6e71c256-c6c1-47b9-a28d-3e1c57caf619.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](6e918ed9-d684-4a78-86be-b98061d305f8.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](78bd691f-e7b6-4444-a37e-758ee92633e8.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](793cd90f-2c49-420f-9f61-f048ce9c61ac.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](7bcb1aed-2e2e-463d-be97-13dda339089d.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](800933dc-7775-4262-b527-c97756815663.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](8983da01-8140-4f49-8750-73c31f6b0f12.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](8ce54f4e-d1ef-4de1-aacb-a0bed7ee33ba.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](a1e8ec5b-8585-45b5-a6b6-23c765ede1c4.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](a4ef7d15-8b0f-444c-9acd-1c606051ec77.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](a9f5908d-3b57-475c-b3f2-70341b944fa2.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](ab05d3e1-69a5-4195-895d-cc15e864ea48.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](acc32eb8-fae0-439c-8189-4711ed08e0cc.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](b02145bd-b90d-44fd-98dd-ba9913f24d4b.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](bbd31f56-e63f-42ba-bf97-fab3522d2142.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](c1c2f2b2-b77b-4cb9-95ae-a4c894c5e682.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](c401efbf-e93e-4346-9a21-ff67f9c926c0.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](c7aa21fa-53fb-412f-b5e2-080a49bd7db8.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](cd0b56af-f72f-48e5-8004-77f814d50e56.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](cf77a8ad-de83-4c70-9161-505488e66d5f.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](d6e9aa51-1705-42b3-9e17-1f596d2d31e4.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](daeac18d-38c7-49e6-8271-29fbe6e09ae7.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](e0c950f8-3966-4324-9f57-342254d5a9af.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](e8d0d00d-523e-4714-b45f-24c0a4d16e98.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](ebf1a6cf-e6a3-46bf-b6c2-6969a74ff81e.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](f2eba81b-f72e-4866-87c1-944a580ef680.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](f5e8726d-49fe-45f9-a4d0-f33ebae37fae.md) · *ft*
+- [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](f927c11d-3ee4-49a3-949a-7a211e75390f.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](fb90a0ac-a272-4062-bdad-19950e94e888.md) · *ft*
 - [Nato summit as it happened: Oil prices rise after Washington steps up conflict with Tehran](fccf7c9c-13e6-4c50-b482-34984e679663.md) · *ft*
 - [FTAV’s further reading](88af2190-1b18-4637-900f-772719f3d46e.md) · *alphaville*
+- [Singapore’s Temasek doubles down on AI and private credit](39e28145-ed1d-493f-bfc3-aeaa0ea88096.md) · *ft*
 - [South Korea falls into bear market as traders fret over AI chipmakers’ prospects](2cb790fc-016b-4b15-a9d8-5b6057592e1a.md) · *markets*
 - [Virgin Media fined £28mn for preventing customers from cancelling contracts](560023db-09d6-49b2-8168-6becb15d57ad.md) · *ft*
 - [Re-election would not put Nigel Farage in the clear](e5d9a138-22df-4919-af3b-3f4ed8bc9297.md) · *ft*
 - [UniCredit secures 48% stake in Commerzbank](aa19cfe8-92a8-46f6-9395-60bb3ec66927.md) · *markets*
 - [Outspoken Chinese economist who doubted official GDP data dies](e201f9f4-e3b2-4c59-8300-e50e9310a554.md) · *ft*
 - [Tesco explores sale of European business](0f3ba8c7-eb96-4c18-a274-b8f8609b8f0c.md) · *ft*
+- [Nigel Farage ridiculed in parliament as ‘farce’ by-election gets go-ahead](13ea13b7-b4f7-4ac9-82a0-47778c31a05e.md) · *ft*
 - [Apple to buy $30bn of US-made chips from Broadcom](1bc10dd1-2aac-472d-b3d8-b76a83fb4abf.md) · *technology*
 - [Five gadgets to help you beat the heat](6d6b0257-ea29-40fe-ba07-2a40fa7b2dcc.md) · *technology*
 - [Family behind top US egg producer reaped $320mn after price surge](b3244fb3-6d23-4805-8f0c-60cda7e9969f.md) · *markets*
+- [The male wellness guide to peptides](4417cf18-d8cd-4ccc-9745-e728e8d69348.md) · *ft*
 - [The Newton’s Cradle of credit today](a109cf2e-22ed-447f-b9a1-460358e38d9c.md) · *alphaville*
 - [Obsessed with: tramezzini — Venice’s addictive signature snack](334e6ddd-e275-4e81-ae01-db7ff2ab644e.md) · *ft*
 - [When Indian artistry meets French couture](9d279e22-3afc-4983-b42b-77b93a910a00.md) · *ft*
 - [Inside the world’s biggest battery maker](7207ddd4-1a1f-4a81-803d-8297c8813ed4.md) · *markets*
+- [The unsustainable upward trajectory of UK debt](d93a3c9e-d439-4797-8591-5a338b99cc86.md) · *ft*
+- [Country People by Daniel Mason — freewheeling fun in the backwoods of Vermont](e17ad454-fb60-4f13-869f-493bda2e58b2.md) · *ft*
 - [The great AI data centre cover-up](7800ba0f-1420-49fe-b260-9838632a19a4.md) · *technology*
 - [Maybe the trusty conglomerate playbook is due a rewrite](bb7dfcaf-b5cd-4701-83b1-df2e4865d6b3.md) · *lex*
 - [Ukraine intensifies attacks on Russian ships in Azov Sea](90700f0e-b345-41bf-8c89-85da57c66a04.md) · *ft*
@@ -83,8 +123,11 @@
 - [Europe must have the financial power to match its economic heft](759a8eab-7574-4ab3-b6a0-32c895ad7e47.md) · *markets*
 - [JD Vance and Mike Pence: two very different views of faith, Republicanism — and Trump](29318b6b-b683-4e62-a991-54975e9f63ff.md) · *ft*
 - [Alphaville LLC initiates coverage of SpaceX with Buy recommendation](1344d22b-ee64-488d-bd02-170fe0c9de2b.md) · *alphaville*
+- [Why the US and Iran are stuck in a cycle of tit-for-tat strikes](6a0166e3-dc5e-4d16-8feb-872ac729733d.md) · *ft*
 - [Scientist proposes tiny satellites to sniff out nuclear weapons in space](bc2fcd5a-317a-4988-a03b-7e16421d8267.md) · *technology*
+- [Segro lays out defence as it battles £12.6bn takeover attempt by US rival](02b5457f-7069-4e5f-9032-f7bfadcc9ce8.md) · *ft*
 - [Trump grants Ukraine licence to produce Patriot missiles](0393e6aa-15e2-45af-ab3e-466b11b4cd78.md) · *ft*
+- [How Trump brought non-alignment back from the dead](354c1cf8-e96a-44f7-a8f5-c477d797d852.md) · *ft*
 - [FCA says lenders want to let ‘foxes guard the henhouse’ on car finance](48e129fd-35f3-4543-bd22-be0b116cbb86.md) · *markets*
 - [Jesus Christ Superstar theatre review — rock musical retooled for a fame-obsessed age](123b9505-14d8-45b1-88ec-d3fb845f71b2.md) · *ft*
 - [Is the legal sector fit for humans?](2905166c-c9b0-4bdd-93f7-bbae9b4b31df.md) · *ft*
@@ -95,6 +138,7 @@
 - [UniCredit’s bid for Commerzbank ends with a win and a puzzle](27760e26-bffb-455d-8386-d3e572bf11f4.md) · *lex*
 - [Warsh’s minute minutes](3bce2dd4-d0fc-4f3a-80a6-730d1065d4d9.md) · *alphaville*
 - [Hawkish Fed minutes indicate some support for rate increases](c95a844a-1a3d-4743-b564-0fb1315f22e8.md) · *ft*
+- [Starmer planning bank holiday if England wins World Cup](cc1e20a7-6629-405d-a37f-ab07181ca77f.md) · *ft*
 - [Sizewell nuclear plant’s life extended as part of UK’s net zero push](939c04ec-0136-44cd-9a41-7475dd00bcfd.md) · *ft*
 - [FirstFT: Big Oil vs Trump](89382e17-17d4-476d-9551-3d1a45b72555.md) · *ft*
 - [US carries out second day of strikes against Iran](ea2d4977-b1d1-44e4-9645-e6d8cd226439.md) · *ft*

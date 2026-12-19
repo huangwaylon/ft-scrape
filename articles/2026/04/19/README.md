@@ -1,6 +1,6 @@
 # 2026-04-19
 
-36 articles · [April 2026](../README.md)
+41 articles · [April 2026](../README.md)
 
 - [Indian weight-loss market becomes ‘bloodbath’ as drugmakers pile in](022ec18d-f3e9-49a1-b97a-872125953349.md) · *ft*
 - [The weird world of work perks](15c380d0-e67e-43fa-bd91-b4bc47a0d24b.md) · *ft*
@@ -19,6 +19,7 @@
 - [Surge in HMRC probes over unpaid VAT by large companies](75e7a380-4859-4f82-9859-c84429b56f92.md) · *ft*
 - [Of course Trump thinks he’s the Messiah — his disciples tell him so](529de651-24b2-4e96-b01e-18cd71b17739.md) · *ft*
 - [Brussels pushes remote working to ease energy crisis](bbc9c31e-cc43-41a6-8fb7-057d44b25a21.md) · *ft*
+- [Germany’s far right at odds over conscription](0a5f4100-42ed-4c70-8e4c-68999eb7886d.md) · *ft*
 - [Wealth advisers made more than $2bn from private capital fees](dbc5aac7-fbfd-466a-aa46-bc562f249cec.md) · *markets*
 - [US investors boost defence exposure as global wars fuel spending boom](4f1334e7-389c-4a99-b5b0-b593fcfe2f6c.md) · *markets*
 - [Lessons from the China shock 2.0](d62fadb7-2fc6-4c6e-b39f-f6bc642d81db.md) · *ft-view*
@@ -27,6 +28,9 @@
 - [The stock market’s new approach to valuation](7227583f-3335-4cc2-a1af-24db59ebe3fa.md) · *markets*
 - [Will Turkey be forced to reverse course on rate cuts?](0468cd78-9225-414c-b65c-6f6ae5924eb6.md) · *ft*
 - [Iran focus of probe into London arson attacks, counterterror police say](ffbaf2da-dcda-47a0-80ca-6355075d96ab.md) · *ft*
+- [The US and Europe are still stronger together](e4c9ee6e-5db5-436f-9b14-a625b9a77145.md) · *ft*
+- [School geography class. Film: India, where coal is king](ab31d2eb-cc68-4bd3-8f3c-6e1c367d6f31.md) · *ft*
+- [US Navy seizes Iranian ship after it breaches blockade](0e51cdea-99df-4913-8c71-03396c4a6faf.md) · *ft*
 - [Is London ready for the Green Party?](4e9cf4ff-c3f8-4049-a897-5957501f97b8.md) · *ft*
 - [Impact of Iran war will hurt US even after conflict ends, economists warn](80436d72-25e1-4a97-be09-3327c2d0af9a.md) · *ft*
 - [Keir Starmer set for tough week of questions on Peter Mandelson scandal](3c6fbda6-273b-42c2-816a-bc3bdba7c117.md) · *ft*
@@ -35,6 +39,7 @@
 - [Business school professors’ picks](4b24f558-8af1-401e-8159-7bbdfdc58b2c.md) · *ft*
 - [Keir Starmer battles for Downing Street future amid Peter Mandelson vetting scandal](e5369e6b-b5d7-4e04-9c43-4adb6d8c231e.md) · *ft*
 - [FirstFT: Hopes for peace up in the air](d9c18992-da9d-4659-9c1c-697ee3e4a5ce.md) · *ft*
+- [FT Crossword: Number 18,350](5c84f90d-7afb-4cc1-a63b-3a033975de3c.md) · *ft*
 - [Property asking prices rise in April despite higher UK mortgage rates](58403b84-6881-4852-b0e8-c2e726f00171.md) · *ft*
 - [Foreign carmakers turn to Chinese technology to remain relevant](b17b605a-ac5d-4456-928b-7c19ea6c05b9.md) · *ft*
 - [School IB business management class: SpaceX boosts IPO ambition with plans to raise $75bn](b9b1f3b3-31b9-4ca5-b7a7-4bb9d77237fa.md) · *ft*

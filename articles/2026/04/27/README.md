@@ -1,6 +1,6 @@
 # 2026-04-27
 
-96 articles · [April 2026](../README.md)
+104 articles · [April 2026](../README.md)
 
 - [Chip toolmaker Tokyo Electron cuts ties with executive linked to Chinese rivals](dcc1b342-0d2a-4c1d-8e69-8d201dd2dec6.md) · *technology*
 - [Correction: Nayla Hayek](d0953285-6692-4609-abc6-9df77b1abccf.md) · *ft*
@@ -32,6 +32,7 @@
 - [Historic climate shipping deal faces ‘real fight’ as talks restart](23cccf8a-3e4e-4807-ad64-ba0b8c85cb3c.md) · *ft*
 - [The tensions behind Palantir’s efforts to transform English healthcare](36a5ae05-bfa2-4e74-af35-8ba9e3d76ca3.md) · *technology*
 - [40 years of Cambridge’s May Balls – how the establishment had fun](beca05a8-2304-4335-8d54-415074107867.md) · *ft*
+- [From Beirut to Dubai, designers show resilience in face of war](09ba56b7-37f8-44a7-b484-a95998e87558.md) · *ft*
 - [Never work with children, animals or escaped AI models](67b13628-7df1-499e-9c20-f3f57210dcd6.md) · *technology*
 - [FT and Standard Chartered Bracken Prize for young authors opens to entries](b378806c-f7d2-446f-a7cc-335eeed7ecac.md) · *ft*
 - [The Christian villages under Israeli occupation in Lebanon](af9a2b9f-b813-4b45-bc56-2076629dfbb2.md) · *ft*
@@ -39,6 +40,7 @@
 - [Top central banks gamble they have time on inflation risks](7205961b-1c20-4699-b491-d9c45b278d1f.md) · *ft*
 - [Can London win back home buyers from the UAE?](098ec51f-b57c-4d6d-a653-ce998c656e33.md) · *ft*
 - [Large UK companies in the dark about how their data is used overseas by AI](dc326668-b565-418f-92d3-e1266ed59f49.md) · *technology*
+- [Unequal Britain can’t work out what to do about it](6944083e-64eb-4fb0-8081-69989b393c12.md) · *ft*
 - [Anthropic investors pay sharply different fees for access](25ac9fa0-2b69-4779-a598-7e095f11d73a.md) · *markets*
 - [Britain’s stealth fighter project faces 10-week funding deadline](8766b40b-7692-4173-8754-fec49180efdc.md) · *ft*
 - [How ‘conflict entrepreneurs’ are inflaming US political violence](b52113b5-5c83-408b-ba2e-b0269290e153.md) · *ft*
@@ -66,6 +68,7 @@
 - [Are Europe and America headed for divorce?](92edf178-dcb7-4768-a511-8999f7b7f08f.md) · *ft*
 - [Should private credit be stressing out insurers?](62ccb51a-bb8c-4a9c-b5c8-1c68f0fc1b6c.md) · *alphaville*
 - [Vinted hits €8bn valuation after EQT-led deal](8410967c-c713-46d1-a5e6-42cfc3b6528c.md) · *technology*
+- [China’s minerals come with coercion but they do come cheap](623f1ee1-d800-499e-a222-26377f9c50ee.md) · *ft*
 - [Pirates on the prowl again off Somalia’s coast](44e1c611-cb5c-4d64-a164-3932f089789b.md) · *ft*
 - [United chief hits out at American Airlines for refusing merger talks](65a1ab8b-1448-465a-82d0-4cd8cc3d2f35.md) · *ft*
 - [Romania’s Social Democrats team up with far right to topple PM](dc834e5f-d014-4c5b-851a-7e3ed7c76466.md) · *ft*
@@ -74,6 +77,7 @@
 - [Shell buys Canadian shale producer ARC for $16bn](2df72d57-8677-433c-b62a-3a2524a8a884.md) · *markets*
 - [Why flying less won’t do much to ease the oil crisis](e5635a9b-07f8-4cb2-83ad-c610b585384f.md) · *markets*
 - [Is Tim Cook’s departure a canary in the coal mine for tech stocks?](1f1feb43-9c34-45d0-84cc-b795df897be7.md) · *technology*
+- [Chess: Candidates winner Sindarov has a hero’s welcome, but when will he face Carlsen?](38b0e72f-d3b0-4626-99e8-c29f3896468f.md) · *ft*
 - [MPs to vote on whether Starmer should be investigated over Mandelson scandal](bf4bbb22-eed9-428c-8506-e81397a4ad53.md) · *ft*
 - [SNP vows to push for new independence vote with or without a majority](6672f983-2147-4410-a972-0bb2bd94cf39.md) · *ft*
 - [Developer says UK insisted on ‘Rolls-Royce’ upgrades for post-Grenfell works](6d2e4bfc-591e-4c96-84f6-1ba108ac1c77.md) · *ft*
@@ -83,6 +87,7 @@
 - [The EU’s methane regulation could spark an energy crisis](bf1b0bb0-eea9-4336-bf5a-fad5117a33c6.md) · *markets*
 - [Russian forces defeated in Saharan stronghold after wave of attacks](e40ba9d0-7430-4545-8c26-c99cde5caf33.md) · *ft*
 - [Google staff urge chief executive to block US military AI use](9270ce04-558c-44e8-816f-a40219cd5007.md) · *technology*
+- [Kneecap swap playfulness for seriousness on new album Fenian](7910bb7c-8c82-495b-944f-c1c7fb9586c0.md) · *ft*
 - [Why London’s teens need more third spaces](89c7382b-eafb-4bc0-baf0-490e9826008c.md) · *ft*
 - [Meta’s Chinese stumble suggests declining tolerance for shades of grey](bb4837d4-9357-4747-bb72-c192c6315ef0.md) · *lex*
 - [Canada launches C$25bn sovereign wealth fund to boost growth](e03d21ab-dec8-4ab1-8c99-200ba6f6c72f.md) · *ft*
@@ -90,11 +95,14 @@
 - [US being ‘humiliated’ by Iran, says German Chancellor Friedrich Merz](0a666824-4686-417c-9c1a-1393942cb3db.md) · *ft*
 - [King Charles and the ‘special’ relationship](7fa062f3-fb30-47c6-8a1e-a559e926a53e.md) · *ft-view*
 - [Wizz Air accuses Gulf airlines of putting politics before safety](b2308b85-8d3a-42a5-bb3f-ffebd7c190eb.md) · *ft*
+- [Police looking into £40,000 donation given to Robert Jenrick](840365ce-5471-4407-bae6-a4bb166f2a94.md) · *ft*
 - [Alleged shooter in Washington attack charged with attempted assassination of Donald Trump](d52e2b2d-554a-4c08-87ef-a7f31420d954.md) · *ft*
 - [German energy group Eon nears £600mn deal to buy UK supplier Ovo](b9a1fda5-ca35-4608-9aad-634de9ec6ee5.md) · *ft*
 - [Blue Owl investors shun cut-price exit offer from Boaz Weinstein](634b8423-277f-437f-a613-7375d56d76dc.md) · *markets*
 - [Britain’s King Charles and Queen Camilla arrive on state visit to the US](11ba1881-9627-47eb-b171-c2802f585b97.md) · *ft*
 - [FirstFT: Oil price rises as US-Iran talks stall](347f9969-bff8-4679-a7f1-dbfb9e22df52.md) · *ft*
 - [US Supreme Court appears split on safety labels for Bayer weedkiller Roundup](6148dd67-2306-4ede-b6bf-ad0820bb5251.md) · *ft*
+- [Paramount and Warner Bros to be nearly 50% foreign-owned after $111bn takeover](be1b28fa-1420-4802-8080-e73f064691c1.md) · *ft*
 - [FT Crossword: Number 18,357](49118d8d-3eea-4962-8202-f510ba48972c.md) · *ft*
+- [Key Labour MPs start to accept need for UK welfare reforms](3152c178-c014-4684-a475-b0d3b474ddde.md) · *ft*
 - [Honda and the power of (broken) dreams](2d089b2f-8bf2-4600-b235-0ef7f601ff19.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-06-22
 
-121 articles · [June 2026](../README.md)
+149 articles · [June 2026](../README.md)
 
 - [Correction: three bidding groups](fc426d76-2eb9-4544-8a76-48d079619e71.md) · *ft*
 - [Letter: New mines are not the only source of critical minerals](0d8d1653-8412-4dfe-99e3-b5e0d9b7184f.md) · *ft*
@@ -9,9 +9,11 @@
 - [Letter: Why traditional vending machines struggle in Japan](b9f7def9-e815-4058-9d3a-1862b0513793.md) · *ft*
 - [Letter: Forget digital, analogue cameras were the real deal](5cd1be72-20f6-4f2b-96c4-fd1cd60d7079.md) · *ft*
 - [Letter: Gujarat was the laboratory for India’s Israel partnership](2c1e3517-3ec4-4bb0-a030-9969277bdb56.md) · *ft*
+- [Letter: Foreign takeovers will be the UK growth engine](0b7ad57a-fe4b-452e-909c-82422ca8f8fb.md) · *ft*
 - [Why sinodollars outweigh the petroyuan](0948fa97-1585-4484-90a5-6df769367dfe.md) · *markets*
 - [Nike CEO on the race to revive the biggest brand in sport: ‘We’re here to win’](8a2d2b92-4ab4-405b-9f3c-63401e17e17f.md) · *ft*
 - [JD Vance claims ‘successful foundation’ laid in US-Iran talks](52ee33ce-3576-4d8c-ac45-bff963074676.md) · *markets*
+- [Starmer on brink of quitting as UK prime minister](af25cf36-2866-401b-9a24-b0aedfae1489.md) · *ft*
 - [ATP chair warns tennis divide leads to billions of dollars in lost revenue](abaa919c-4bc1-47e7-a785-8d468f219afe.md) · *markets*
 - [Bain tests software takeover targets by vibecoding AI replicas](e5bac4d1-b1f8-43a4-bd54-b182d5357af0.md) · *markets*
 - [Wimbledon and its sponsors draw on power of influencers](10262aae-0522-48bb-8614-b627d47daeda.md) · *ft*
@@ -26,9 +28,11 @@
 - [Time to switch off your landing light at night?](91c09e88-c28d-4225-8f4b-53fbb3bd1bdb.md) · *ft*
 - [The price of good intentions](2dc33ffc-0985-442b-9c5f-8ce5773ad469.md) · *ft*
 - [Germany’s spy agency comes in from the cold](50069749-fe38-4a6e-80d4-fe84d53f94a1.md) · *ft*
+- [The Haas Brothers — twins bring their fantastical bestiary to life](ea502876-cd1d-4170-8b2f-a9d772587050.md) · *ft*
 - [Can the Post Office reinvent itself?](a80bfaf4-ea82-4425-a6ef-2f277a23b5af.md) · *ft*
 - [New home builds set to fall short of government’s 1.5mn target, Savills says](09b7f623-22f4-42d1-b23a-f3bdf5f0f4e7.md) · *ft*
 - [How Benjamin Netanyahu’s big moment backfired](e8ea1e5a-f681-4c9b-9549-e7000842054b.md) · *ft*
+- [UK’s out-of-town retail parks ‘effectively full’](490d94d6-0511-4f0c-bf1a-b2c85099999f.md) · *ft*
 - [Ireland says it can secure an EU capital markets deal this year](022cb596-b92a-4fe3-838d-1e536cb95a7d.md) · *ft*
 - [The Great Frog, the punk-rock ringmaker beloved of bartenders](0ce2deca-cb0a-47c1-93ce-733e2e326347.md) · *ft*
 - [Burnham will have to be brave if he wants to get Britain growing again](0f752e27-5268-4a6e-a45d-c48d13fb8ef0.md) · *martin-wolf*
@@ -37,21 +41,31 @@
 - [FTAV’s further reading](f0386ba6-6b7f-4208-84a6-a0dd167e124b.md) · *alphaville*
 - [Do US insurers arbitrage capital regulations with private ratings?](35a5475d-0c90-4b2c-b7d4-a7ceeeea5afd.md) · *alphaville*
 - [Wars trigger $12bn venture capital rush into defence tech](a329df80-799f-4386-b930-8961de61a754.md) · *markets*
+- [Keep calm and carry on with EU enlargement, says Ireland’s PM](377dc964-ce6f-432e-ad1a-7e9b020dc30d.md) · *ft*
 - [Leverage in the financial system, revisited](8c8c090b-4a91-4de6-8d27-80c3372a59e2.md) · *unhedged*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](027fa74e-9baf-43be-9663-c02a80e26445.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](0391de5b-9f40-45eb-b8c8-f4bea4d53df5.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](0427fe6c-80b8-48b1-8d41-00ac02bc0eb8.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](098883f5-314d-46a9-97a5-0edafc04824b.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](0d0d2284-c142-420f-8cc1-4db7649e6bc2.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](10e2abff-eb21-4246-b1cb-fc5d7e0e9363.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](19cd2aae-c9a8-495e-9e3d-fa2e9594dedd.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](2ac0bb98-e869-4598-8698-a76a2e19cd41.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](324fc34d-6bd0-4960-a338-b8d1b7c79fcb.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](341b0bec-ae74-4220-aaa9-e8384772d4c0.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](420a494d-2e7f-492e-9924-f0dd901407bd.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](43ebb132-04d3-4054-ac6b-41a51ab17289.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](4a58424d-c154-4d99-9f30-687ea5f887be.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](4c243cbe-4c85-4b3d-9b59-8856650c3b07.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](4dd88270-b85c-44b3-ad9e-acd045777595.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](4ebe99d9-6e90-4b84-9686-b6461b92a116.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](543fc7f1-3391-4386-93e0-2da2fce817d0.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](57a3b199-4eff-4704-a380-7243d06cd5bb.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](6155c89f-cb73-4c9a-8785-4bb35644a369.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](6cf7937b-7dfe-4dd9-b442-2134160da44a.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](6d901e92-c662-40b0-afd0-72d711a8320e.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](75e6789b-e7d7-45c6-a246-c16757093f76.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](7c657a7c-7e3d-4f84-9a32-dc4e27561d8a.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](7e39dfdd-d99e-4d7d-83df-093a78a74139.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](94be636c-abeb-4d18-b867-167253c54f3e.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](94f0caa1-cdbc-407c-a68e-5d820e985a13.md) · *ft*
@@ -59,19 +73,25 @@
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](a93448b3-f034-496d-8841-f3a496390fca.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](ab04449e-ebe6-4c46-ac4d-a0a2025adbae.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](ab292b0b-81a6-4936-9070-184b669f45e3.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](b19cc164-9673-408d-8a23-2fc3b855643f.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](b4d060f1-4103-4fd0-ab71-485ee55b42a8.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](b541a2a4-87b8-45e0-b91b-ac4cccea1340.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](bf1e7578-5de0-4487-8323-017c7aefcba1.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](bf20404d-8a20-40a3-8903-875b953a578c.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](bfb5c1c6-3881-4c19-9e94-58919cd421c2.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](c09cbeb9-3523-4e73-9267-2a1d771a2313.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](cceb343f-f426-4c10-953f-dba3b1d9e3db.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](d23cf057-48c6-45c4-bb38-067a223745ba.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](d586063a-bf52-4041-adc0-3b357354df26.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](d9e572e0-69a0-40cd-82d0-d8a349369156.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](daf61ac9-87dd-489b-81f0-8e81b67b9f1f.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](e3dbfc30-47e8-4ee5-abf6-60c82a15f0cb.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](e47378e0-b4cd-4815-90cf-84684c528090.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](e929c8ee-c96a-491a-b9b8-a8706ef8d467.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](eb6e5e1d-74ac-455c-8e53-b8fec85c9fc4.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](f939bedd-2f6e-43b3-97a4-32c8d94e2b63.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](fac968a8-ae22-4e1f-ae9e-afe5ed2a55e2.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](fbef0dc2-3362-430c-9fa8-7fc07d2b118f.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](fe8aaec8-0311-4dec-a82c-422f8dcbfc74.md) · *ft*
 - [China restricts trading with some US rare earth companies](a0f13f98-f8f6-4b51-83f2-5a614fe89b4c.md) · *markets*
 - [Robots will replace 700,000 delivery workers ‘sooner or later’, warns JD.com boss](465635e2-633b-4311-afe5-9b3bff8c9240.md) · *technology*
@@ -89,14 +109,20 @@
 - [Burnham poised to succeed Starmer as UK prime minister](71001d5b-4567-4ac3-b4ec-355fa89efaf6.md) · *ft*
 - [Simon Johnson: ‘Nobody needs as many white-collar workers as they used to’](233b76cf-2e30-48bd-96fc-b996ad5e307a.md) · *technology*
 - [AI law firm wins UK court case for first time](b4f8f589-6771-4df5-ac4d-cb15d94991fb.md) · *technology*
+- [Germany’s Strait of Hormuz mission hits delay at Bundestag](5f7d48b8-06e8-4632-9868-bb31c6d590cd.md) · *ft*
 - [Even a partial deal with Iran will help the slow journey to trade normality](2ba4c714-2d2f-4c68-b245-97f28c3cfd88.md) · *ft*
 - [Waiting for Andy: what will a Burnham premiership mean?](a3a5ba03-a881-4823-bc3d-ec965b3761e3.md) · *ft*
+- [Alan Greenspan dies aged 100](e26ebf11-2288-4913-96f3-001f6065755a.md) · *ft*
 - [Hundreds of ships wait outside Gulf for full opening of Hormuz strait](9df718a9-8ee3-4d8b-a9ff-a29263d35a88.md) · *markets*
+- [AbbVie buys Apogee for $10.9bn to acquire inflammatory disease drug](42b5d5d0-0797-43eb-920c-120f68d21f0a.md) · *ft*
+- [Red alerts across UK and Europe as heatwave takes a grip](ceca43a1-a514-416c-a75e-e069afe58071.md) · *ft*
+- [Grange Park Opera opens its four-year Ring cycle with a theatrical Das Rheingold](2079431f-eb8b-4584-966a-9aabda3c96a3.md) · *ft*
 - [A Nobel laureate’s tale of surviving Ceauşescu’s Romania](d481a0de-f175-44d7-9188-0c3c60d0b00d.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](e706b7ff-75b5-4ff9-9d2e-de1c961cb396.md) · *alphaville*
 - [‘Salt is the new oil’](d8f0ac18-c669-43e0-99d4-5e90089d8598.md) · *alphaville*
 - [Spanish government goes after judge targeting Pedro Sánchez’s wife](d3b066b8-0fc2-4900-9ff4-f0a5f83701a0.md) · *ft*
 - [Why does Britain keep changing prime ministers?](cd15556f-8f52-4b7a-8af9-578fdbbaa9c6.md) · *ft*
+- [Josh Hawley and the future of pro-worker conservatism](41c034ba-ef09-4056-860c-91015a9c41dc.md) · *ft*
 - [America’s allies look to declare independence from the US](a718bd51-c56e-4d02-b23f-028c7936bab2.md) · *ft*
 - [Northern Irish politician Jeffrey Donaldson found guilty of child rape](64549557-b8ee-45c1-81b3-211d5b714275.md) · *ft*
 - [So long Starmer, markets found you dull](517973f1-aeb5-4b56-9a24-342a82daf276.md) · *alphaville*
@@ -105,7 +131,9 @@
 - [‘You can’t keep changing prime minister’: reaction to Starmer’s resignation](e0077280-34ec-4aab-9952-8df5bfe7fbc5.md) · *ft*
 - [Exit Starmer, enter Burnham](daf58228-7ae4-45b5-953a-d30aa2b8b845.md) · *ft*
 - [AI-powered threats may succeed ‘within months’, Five Eyes warns](df50c416-9308-46cc-af14-8f069bba9aa6.md) · *technology*
+- [House of the Dragon finally ups the pace for season 3 — TV review](5c8862d8-2bdb-4455-9fa3-890dd39ab84f.md) · *ft*
 - [Britain needs more than better leadership. Here’s how we get it](44a1e662-3acc-412c-b141-36c182384b80.md) · *ft*
+- [How to bridge the impasse over Iran’s nuclear programme](9eac6fd5-7be4-407d-a929-32a1e8bc6685.md) · *ft*
 - [Chevron moves into power production with Microsoft AI deal](57cc533b-08c3-419b-919c-23bec3f248f4.md) · *markets*
 - [EasyJet and its investors hold out for £600mn more from Castlelake](f33b06ea-2c9d-4439-b308-998f6f0341f1.md) · *ft*
 - [The revolving door of Downing Street](fed49d32-4327-42bb-93c0-f80b14df8bac.md) · *ft-view*

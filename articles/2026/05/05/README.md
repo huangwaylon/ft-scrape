@@ -1,14 +1,17 @@
 # 2026-05-05
 
-113 articles · [May 2026](../README.md)
+128 articles · [May 2026](../README.md)
 
 - [Letter: Adding a zero to Virgil’s timeframe](d4721b71-993f-41b7-94cd-13270ce4d2e8.md) · *ft*
+- [Letter: How the City attracts talent is misallocation of resources](768dea32-6360-4617-8ed2-402821e931ec.md) · *ft*
+- [Letter: A simple solution to the issue of museum entry fees](83c9ccf6-c334-4d91-abf7-954f6189aeef.md) · *ft*
 - [Letter: Sagan’s ‘Pale Blue Dot’ — why it merits re-reading](345f840d-5e97-426e-8e27-d104dbcf35fa.md) · *ft*
 - [Letter: ECB’s stance on price stability requires action on rates now](ac4a8bf4-9aa3-4946-9d4f-6a688e693c01.md) · *ft*
 - [Holiday makers face cancellations and surcharges in face of airline fuel shortages](a2d90bc7-847d-4bc2-87fe-c73ea66969c4.md) · *ft*
 - [Australia becomes a trade deal champion to counter Donald Trump and China](6fe66fe6-3392-4bec-b81d-eafb7aa78e18.md) · *ft*
 - [Middle East war hits the Indian economy](dc7aaeb5-c72f-4ef1-8cc7-919cbfc88853.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](02629e88-f304-4496-aa5a-6de5bc2b7189.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](046e4f81-5635-4df5-9b5d-6420d13fdd43.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](0a9306ba-303f-40aa-bde5-2e0c49bc47f1.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](1576b2f6-acd6-4bc7-8b8b-c3e3a325a5a7.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](172d360b-f9c9-4e10-ac67-a10dae2ffbc8.md) · *ft*
@@ -18,9 +21,12 @@
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](59337286-cecf-4eec-849c-a15d234fd6fa.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](661f2eff-1497-4bd4-bf86-3e5fadf3bdf3.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](81319708-ed49-40c8-b7c4-f33e19dc2c6f.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](82c81372-3981-4635-b178-ba614ab58d1e.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](82f6f951-9bc9-46fa-8c2b-55b946a98b3b.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](8dcdd483-db9c-4356-81b3-318e8db1c435.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](972fe450-7362-43a1-b56c-e00881209e03.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](9aeeb769-da47-42c5-978c-2f805a8dde29.md) · *ft*
+- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](b008adf9-553b-48c5-84ab-250e2d39cb55.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](c6450ef2-7440-48ac-9c6d-614bfbd6194a.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](cb7cc4da-ee88-48d2-8fab-7917b201aefa.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](ce8b539d-6474-4ec4-b2ac-b43671261414.md) · *ft*
@@ -32,20 +38,24 @@
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](e9b57793-4572-4bfc-be3e-0bb3f3552fea.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](f842bfe1-f6b4-4700-9fb7-496fa8d08876.md) · *ft*
 - [Disney’s new CEO faces first challenge](d9fba510-a610-45ad-b202-1926f008fb45.md) · *technology*
+- [Slovakia classes hospitals as Nato defence spending to hit 2% target](94a68844-8c6e-4349-8767-83b483bab019.md) · *ft*
 - [EU Commission spending on energy consultants jumps 400% over decade](586c175a-80d8-439e-9183-b5851361963a.md) · *ft*
 - [Private equity firms face reckoning as £31bn broadband push turns sour](c99feda2-e700-4207-a761-30f71f1cdec8.md) · *ft*
 - [Where to enjoy asparagus season in London before it disappears](1dae31f0-fbe8-40f5-a10f-6bad11d88f15.md) · *ft*
 - [‘An existential crisis’: residents pay for Nashville boom](181eaf5e-42cb-418d-a6e4-7d0bbb42be94.md) · *ft*
+- [Solar panel prices rise after China clampdown on producer competition](2c4de08b-7f12-4d08-a19b-a81865abeb10.md) · *ft*
 - [Calling all foodies who can’t face cooking. There’s a delivery service for you](e2d3560a-d04e-48bc-b438-b66d94b4199a.md) · *ft*
 - [The Slovak city fast-tracked to cultural stardom](82e24e4f-2b70-419c-925c-f136f4dcd53f.md) · *ft*
 - [LVMH goes from buyer to seller as luxury’s winter drags on](bc50fc15-9779-4969-9f81-eb834941c625.md) · *ft*
 - [Bubbles, breast plates and only one Bezos: a recap of the Met Gala carpet](41487fc3-7081-4c7d-bebd-f168f7e05158.md) · *ft*
+- [Argentina’s Javier Milei battered by scandals and slowing economy](f565ad16-44ee-477c-84ab-9afb63db8457.md) · *ft*
 - [Fortress expands in US legal market with personal injury law firm deal](08dec3e1-7a18-4d48-94e8-f91e3531d276.md) · *markets*
 - [Why the Schroder family sold up](6af0dab9-39d0-4024-adb5-e3f6ac0254c6.md) · *markets*
 - [Does your home need a doctor?](d78d9825-e664-4c07-839e-70d9bcb795e3.md) · *ft*
 - [Shell lobbying EU over rules on how green its green hydrogen must be](15f3ee96-49aa-4407-8935-7d8cb56a7d31.md) · *ft*
 - [Starmer loyalist urges prime minister to go further on tax](ba19293b-12a4-454c-b9dc-aeadf208ad6a.md) · *ft*
 - [What is at stake in Britain’s elections?](512dad1d-6594-40f9-b6c8-03f9d7986be2.md) · *ft*
+- [Mon Cher Amour — Camus, Maria Casarès and a love story in letters](2742ebd0-c8a6-4f06-970e-f71383c01d91.md) · *ft*
 - [R&A CEO: You would not design golf the way it is set up today](b778680c-9554-4138-bfc7-35186cf2f075.md) · *ft*
 - [Deutsche Bank denies training bankers to manipulate markets](c959dbe1-eb96-414d-adcf-5f17330a195b.md) · *ft*
 - [Welcome to the Great Hunkering Down](77ab3a01-35b3-49d5-b297-0408e1850bc0.md) · *technology*
@@ -66,17 +76,20 @@
 - [Great expectations (for earnings)](83eadcbf-41f4-4feb-a7ee-c8a2a7adea8f.md) · *unhedged*
 - [Vodafone to take full control of UK mobile operator in £4.3bn deal](93996213-44f5-4961-a9b4-e453ccb1e8d6.md) · *ft*
 - [EQT boosts Intertek takeover offer to more than £10bn](cd0b8acb-d1ee-4586-9d1e-565a9901c95d.md) · *ft*
+- [UniCredit’s investments in other banks help lender to record profit](7a9075c2-8a61-4df6-8c2b-77ae440035b6.md) · *ft*
 - [AB InBev says ‘cheers to beer’ as it reports first sales rise in 3 years](26c294a5-8254-4b39-b2ae-068bf1e67209.md) · *ft*
 - [Anti-racism movement is not ‘muted’ — it has been left to shrink](83654e42-977c-4aa3-91fb-13fa4b6ef41d.md) · *ft*
 - [Volodymyr Zelenskyy calls Vladimir Putin’s ceasefire appeal ‘cynical’ as strikes continue](c5de8705-9b6d-4532-8909-a765723f832f.md) · *ft*
 - [US bankruptcy fights are heading to London](8ed5c126-a98f-4743-9b8f-086e26026569.md) · *markets*
 - [Can the meme stock king pull off audacious eBay swoop?](f8e4b918-0b10-45ce-bf22-777c5a7dc1e5.md) · *ft*
 - [The age of the American Pharaoh](aa4a49e7-2e23-44d7-988b-f3394e77e8fc.md) · *ft*
+- [What’s it like to be a pearl? Sci-fi documentarian Stephanie Comilang taps into the non-human mind](8af7fa9a-32d8-4af0-98df-f8b91b835a15.md) · *ft*
 - [Padel is a new cash cow for farmers](d823b560-971a-4b47-b9d0-24570122b69f.md) · *ft*
 - [How a beer tax fuelled an Australian debate over energy exports](2c553105-a23e-45eb-aff6-4e2c6cc16ac1.md) · *markets*
 - [The growing risk of a ‘non-linear spike’ in oil prices](8ebecab1-552e-4e12-96cf-c36d738aeb2e.md) · *alphaville*
 - [Magnus Carlsen defeated in return to classical chess at Malmo](6bd17bec-1f70-4617-b050-b938164fae36.md) · *ft*
 - [UK long-term borrowing costs hit highest level since 1998](755ebf5e-566a-4209-811e-f277a456fa6f.md) · *markets*
+- [Central banks prepare for a long war](f44d3f08-03e0-4810-bc39-2297deca1e89.md) · *ft*
 - [Google, xAI and Microsoft agree to US national security reviews of new AI models](c4435dd4-00c0-4270-aab9-3c7ce1ae45f6.md) · *technology*
 - [Current affairs merge with fantasy on Tori Amos’s new album In Times of Dragons](cf6f00a4-cb74-407f-835b-9e8fac0d2806.md) · *ft*
 - [Coinbase to cut jobs and rebuild the group as an ‘intelligence’](537d5e8e-9f33-481f-826c-e6744582f294.md) · *markets*
@@ -100,6 +113,7 @@
 - [James Murdoch in talks to buy New York Magazine](0ee80994-794e-4cc8-baa9-1583381ea8fe.md) · *ft*
 - [US stock-lending operator charged with $450mn fraud](8e71321f-9823-4dda-9a71-9fdc34920122.md) · *ft*
 - [Uzbekistan’s London IPO brings frontier markets closer to home](b1fb98bd-93c6-49c6-82cc-bcd7a6444675.md) · *markets*
+- [Football referees win tax battle with HMRC](17cb8631-6e09-4578-8a91-b7a09ec1423f.md) · *ft*
 - [Bypassing the Strait of Hormuz](ce817c4b-f950-4a65-b182-9ab5c770e2cd.md) · *markets*
 - [Saudi Arabia boosts defence spending by a quarter](20f9eece-ac02-4ea9-ad88-89edebab483f.md) · *ft*
 - [JPMorgan and BlackRock bosses play down talk of AI bubble](ce8a1b9d-1427-472f-9585-294c7af2e0fb.md) · *technology*
@@ -107,6 +121,7 @@
 - [When rare viruses return](9e2d46b4-b19d-4f8e-aa2d-fba33a6b8cfb.md) · *ft*
 - [Public and private markets vie for gains from AI job disruption](48ed933a-94de-43cc-a2ff-773ee0adae4a.md) · *lex*
 - [Police seek major boost in funding to protect London’s Jewish community](742457df-0f73-4004-b649-94a1a07be8da.md) · *ft*
+- [Macron nominates former adviser to run the Bank of France](30987376-2fa5-46bd-98e6-fe270b1f4922.md) · *ft*
 - [Meta plans advanced ‘agentic’ AI assistant for consumers](5b48360c-53f2-444a-80a8-f7034750fd62.md) · *technology*
 - [Spirit’s demise spurs finger-pointing as rivals survey remains](47d68b98-dfc0-4f9b-bcba-f8150842b15b.md) · *ft*
 - [Are AI stocks the new railroad bonds?](f9cad13c-0635-4a30-b286-c2713fd6ebca.md) · *markets*

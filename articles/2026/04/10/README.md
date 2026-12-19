@@ -1,12 +1,14 @@
 # 2026-04-10
 
-161 articles · [April 2026](../README.md)
+175 articles · [April 2026](../README.md)
 
 - [Correction: WilmerHale fees](c8ba9df1-6bbb-4a47-9b09-cfcf7bf66f99.md) · *ft*
 - [Artemis astronauts prepare to splashdown on Earth](459325c2-af26-4cf6-94be-ef43d9dd5851.md) · *ft*
 - [Letter: A tie-maker’s thank you](223c1af7-6638-48c1-b279-943f1b0906cd.md) · *ft*
 - [Letter: UK signs away its leverage over Mauritius on Chagos](f2e45bba-9463-4744-aab8-be1d9fa9ca5d.md) · *ft*
 - [Letter: Oxfordshire landowner makes case for housing](eaa46465-1f0d-4de4-b3d0-7588a15e41d3.md) · *ft*
+- [Letter: Plea for cooler heads](a6f39fc2-5d96-4d8d-948c-14b70a061f07.md) · *ft*
+- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](02b0be76-b078-4028-82eb-1443c8b224a9.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](06ccf190-7074-46c7-a9c9-c58d324da1b0.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](0b1c1d01-35d7-4f52-bcab-886433bbde28.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](0de87544-5ae7-4333-9ecf-bf1cfa9a5a23.md) · *ft*
@@ -17,11 +19,14 @@
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](1ff298b9-4430-4dae-b396-5f27c06ab435.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](2384dda1-fea0-4e15-bfda-884c0fbd2f8f.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](23ef83d4-5322-4e79-bf24-77713860597f.md) · *ft*
+- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](24ddc3e8-fa9b-45f7-98b4-6a73706bb595.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](4a004972-67ae-4422-b583-2a71248e409e.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](4d8e4a61-eaaa-4288-89d0-8eee113e2708.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](5aa82e97-ec7d-4d1b-b59c-eb1cc017ca9f.md) · *ft*
+- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](5b8ed463-b422-43ba-bf16-dc4465a9d9c9.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](6135b2a0-b704-47bb-b8a6-3848d0c39fdb.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](66c71c7e-470e-42d5-a7f7-53ebb57eed05.md) · *ft*
+- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](752e2dc3-31f6-4e80-a2ea-3fc1c4eda851.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](79a627c9-edfd-4b09-a4dc-4555243c5d56.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](7d70090e-4c37-4ecb-8f66-36b6dfef5974.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](80a95012-019b-456b-b2ce-6cd227871026.md) · *ft*
@@ -29,6 +34,7 @@
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](8ff5b357-c0ce-461a-b495-27d05caeefdd.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](927348ab-c6ef-4163-a55e-f3e70f5a5341.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](97a2cf3d-76d1-49dd-a902-35b83e27480c.md) · *ft*
+- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](97c955d1-d618-41ca-8cd5-b51f3831680a.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](a47dd665-238a-45f8-89a5-7bfbcdd0aa17.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](a84c857f-3520-4980-a148-e385ced33de6.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](a972dc35-947c-4795-968d-a55e9e4f9384.md) · *ft*
@@ -70,10 +76,12 @@
 - [China’s Alibaba shifts towards revenue over open-source AI](b39da303-3188-447b-8b65-3dd8dad8b59a.md) · *technology*
 - [More than half of the US in drought after near-record March temperatures](0467d3a7-0fa9-4895-8feb-6be4343e01be.md) · *ft*
 - [Six lessons for investors on pricing disaster](d51dd10e-2244-4cbf-897f-1959364ce625.md) · *gillian-tett*
+- [What’s stopping you getting your financial act together?](d2a1a2da-b2c4-4fc4-88eb-e69b14592542.md) · *ft*
 - [Iran ceasefire undercuts Benjamin Netanyahu’s election pitch](1f1532b2-a150-4123-8e91-512a0e5e8187.md) · *ft*
 - [UK must act more swiftly to develop stablecoins](69cd65b4-5243-49ef-b3bb-e8920b970fdc.md) · *markets*
 - [What happens when the Green Party governs?](cf1f0a55-7831-4b37-baa8-82a97c1295e4.md) · *ft*
 - [It’s time for private credit’s spring cleaning](517fdf8b-b16f-4ba5-bf2a-83871f85c4cb.md) · *markets*
+- [Canada pushes to join UK-Italy-Japan advanced fighter jet project](d664b704-56a5-4b00-b34c-8da39e82a2a9.md) · *ft*
 - [What Jamie Dimon could learn from the collapse of Northern Rock](23e4da45-58c7-4302-81a6-b9cdf3e4c575.md) · *markets*
 - [Iran war will leave a long-term ‘scar’ on Wall Street, investors warn](aefedeb8-e5a6-4490-bb9f-fa4a973fe71c.md) · *markets*
 - [Nato split over US access to European bases in Iran war](e2347e81-19b2-4cd5-aea4-ff6bacf0e71b.md) · *ft*
@@ -95,14 +103,18 @@
 - [How can I take more pleasure from cooking? You asked, Nigella Lawson answered](7ef39d61-9252-4a49-96dd-3934ca805625.md) · *ft*
 - [Transcript: How long will the Iran energy shock last? With Chris Giles](0b0cf762-474d-4169-b40d-516a808190c6.md) · *ft*
 - [Sang Woo Kim spent a lifetime being stared at. Now he feels seen](4566bf55-9d77-4784-88f0-9c37f625456a.md) · *ft*
+- [Architect Sophie Hicks: my love affair with Seoul](712a4185-95b1-4cb6-8c7b-e3daa5a7df7e.md) · *ft*
 - [Jollof, jewellery and Ridley Road Market – Simone Brewster shares her London](d8783676-cf74-495f-9c05-33fa982bb3fe.md) · *ft*
 - [Heinz Mack is 95. He’s still the hero of Zero](3df6773f-92ba-4767-a8a5-45234a436033.md) · *ft*
+- [The NHS isn’t getting better](91ad3442-0dc0-49dd-b988-0fc8c41a914d.md) · *ft*
 - [Surveying the Middle East’s energy infrastructure damage](73deaed8-4458-426f-955c-00f5be73ce69.md) · *alphaville*
 - [European airports face jet fuel shortages within three weeks](801e46c7-cfb7-43c3-99bd-6a5ca971ceff.md) · *ft*
 - [Jasper Morrison on his ‘Super Normal’ style](d171928e-e1ff-4de4-9457-2236044506a4.md) · *ft*
 - [How can I sound more presidential?](d4231f7e-eb59-4236-af42-9fba9233fc38.md) · *ft*
 - [20 brilliant buys from single-product specialists](86d42d52-7d68-4887-b432-3779509e897c.md) · *ft*
 - [School sociology class: Meta and Google liable for social media harm to children’s mental health in landmark US case](b25d801b-9bdc-437d-91ae-b3162902556e.md) · *ft*
+- [Word Circle Number 104](26e7385f-43d6-4899-b848-cc356d5d6210.md) · *ft*
+- [Mini Crossword Number 104](8a9fbe58-b05b-408c-acd7-3561715a0fb5.md) · *ft*
 - [BP’s Exxon emulation lands it in hot water](212135e1-f66d-4c0e-bd51-8a8fbd3ae3ba.md) · *markets*
 - [FTAV’s Friday charts quiz](2f102e82-819b-4a9a-a046-4c9a55c474d1.md) · *alphaville*
 - [Why is The Newt estate’s owner launching a garden festival?](773147f4-552d-49b0-aa79-0ec4afc24eb8.md) · *ft*
@@ -136,6 +148,7 @@
 - [Directors’ Deals: 3i boss backs US ambitions](44a88d4d-4f7c-4f8c-ad06-c3bdaaffb4ad.md) · *markets*
 - [Stockpickers: Wag Payment Solutions, Videndum, James Halstead](46199778-2325-4007-a544-3d72196473fd.md) · *ft*
 - [European stocks are the losers in the Iran war fallout](6bbe2368-c6fd-42b9-bec8-b531888a29f0.md) · *markets*
+- [School IB economics: Artemis is a throwback to the golden age of lunar exploration](0aafa22c-7bde-4d36-b89e-81146cfc14a1.md) · *ft*
 - [Trump is surrendering America’s moral leadership](f3f8231a-f399-4f51-b95e-2c37dcd3a85e.md) · *ft-view*
 - [Ireland risks cutting off oil supply amid fuel protests, premier warns](eba1baf5-e695-4829-be5b-5030fcb84100.md) · *markets*
 - [Schools IB DP economics](28e75fec-bdab-499d-ad71-799a3227e5f1.md) · *ft*
@@ -144,6 +157,7 @@
 - [Crispin Odey abandons £79mn libel case against the FT over sexual misconduct claims](69666b46-8452-4807-add9-712a0394a53c.md) · *ft*
 - [Why has the UK economy been so badly hit by the Iran war?](b8c27ed5-64bc-4ccd-b9dc-f60f87b96aa3.md) · *ft*
 - [Iran-linked ships dominate Hormuz traffic after ceasefire](6c8d6519-a085-406e-bbcc-ea1f0d95eabd.md) · *markets*
+- [Prince Harry sued for libel by charity he co-founded](c867f4b4-c89d-4d10-96ea-29bb7f0fbe99.md) · *ft*
 - [Lloyds will not take legal action against UK’s £9bn car finance redress scheme](5d234027-2b6a-478a-9a0a-7eda0d8d6ad6.md) · *markets*
 - [Molotov cocktail thrown at home of OpenAI chief executive Sam Altman](46ec2fa5-834d-4e49-81ef-6fb736b7e81d.md) · *technology*
 - [Cyber security stocks fall on worries over Anthropic’s advanced AI tool](f1205b22-ad87-43bb-bc63-da5b69a942ef.md) · *markets*

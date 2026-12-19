@@ -1,19 +1,36 @@
 # 2026-09-22
 
-35 articles · [September 2026](../README.md)
+92 articles · [September 2026](../README.md)
 
+- [UK flights disrupted due to air traffic control glitch](4c84a497-ce65-4c05-a0d7-fc603e93a8a4.md) · *ft*
 - [Philippines’ ube export ban threatens end of purple patch](d16ccf5f-2b17-45ca-a16a-2275c82d23dd.md) · *markets*
+- [Letter: Is Divisia money another reason the Fed raised rates?](f69a7144-c008-4862-92d3-0b221c890bbe.md) · *ft*
+- [Letter: How the first AI war starts](b912cfba-67b2-49c6-bfd1-7f984997be14.md) · *ft*
+- [Letter: A perplexing analysis of Houthis-Saudi flare-up](20c2e2f1-a798-46ab-8a51-da4c456803c7.md) · *ft*
 - [OpenAI sued by Canadian province over role in mass shooting](30d2f29b-e750-4a90-9e8d-b1a7f14e4908.md) · *technology*
+- [Will India’s central bank be forced to raise rates next month?](b714d41d-5703-4ed5-af9f-d6cde1db3de5.md) · *ft*
 - [AI energy demand accelerates China’s quest for nuclear fusion](e6f2c05a-ea91-458c-8842-25913d3e4cac.md) · *technology*
 - [US utility profits come under fire over data centre demand](a7aa2544-c328-40ef-87e2-488975a79f57.md) · *technology*
+- [Why Blackstone’s latest plans at Lloyd’s of London have sparked a firestorm](8576e3d2-6fe3-4bfe-af16-10edb76ac8bf.md) · *ft*
 - [Polymarket presses Europe to treat its bets as financial products](ec52d0ab-3f68-476f-b308-b8e682d9c75b.md) · *markets*
 - [AI staff complain of mental toll over fears of threat to society](60870960-f433-48ca-bc2c-708686a69ae7.md) · *technology*
+- [London’s schools are running out of children](5b019594-5b20-479a-8549-7b564127eb3f.md) · *ft*
+- [Architect William Smalley’s Zen home renovation ‘stretches time’](2a37a33b-0f9b-4763-9971-67ddfd402920.md) · *ft*
 - [Betting on the yen: the risks of the carry trade](f11485ba-39fb-422c-b0ff-5e71e1fe4f44.md) · *markets*
+- [Merz’s woes cast doubt over EU’s €2tn budget deal](3c494ae7-67b3-4ca1-a9e2-f3a8356bc0a4.md) · *ft*
 - [Germany’s economic recovery is under way if politics doesn’t spoil it](b891fa54-b901-45fe-a78d-1161424c0da9.md) · *lex*
+- [Equal pay law cannot ignore the labour market](7405f173-a962-464e-8889-6b68a6fae71e.md) · *ft*
+- [Rate rises should not be ‘the only game in town’](d96c37bb-0b9b-4b2f-a6f7-4dbfce047d81.md) · *ft*
+- [Alison Knowles — the artist who turned lunch into a heroic display](dfc5e74c-0ce7-4225-adc7-f0b47e34236e.md) · *ft*
 - [Deutsche Bank’s asset manager explores curbs on German property funds](d773c1d5-b515-48d7-9713-14c253972e3a.md) · *markets*
 - [Are we developing a distaste for effort?](b30eb538-b5a3-4fb2-bae2-785273bfda1c.md) · *technology*
+- [Vladimir Putin’s ‘war heroes’ form new political elite in Russian parliament](db043fc4-c810-4834-bd6b-878d5960c630.md) · *ft*
+- [Transcript: How a Russian forgery scheme evaded sanctions](3d84cb4d-6dcc-42a5-8a54-3505adc0e867.md) · *ft*
 - [David Ellison slays foes of his $110bn goliath](cfb43c8b-04d4-4c22-b03c-8ba210a7870a.md) · *technology*
+- [Bank of Japan set to maintain new quarterly pace of rate rises](17a26bbd-ef8c-4f97-8485-5b1407bb0b41.md) · *ft*
+- [China’s share of global container exports soars to 40%](51c49052-0799-4920-9189-8399f15c1f51.md) · *ft*
 - [The USS lesson plan](a0d1351f-0f16-4994-a71e-c9b134d70d71.md) · *alphaville*
+- [How France and Luxembourg fatally wounded the EU’s Russia sanctions regime](3cf6c88e-bd65-4d81-a93b-437e00f9ce3f.md) · *ft*
 - [Quiet please, the currencies are sleeping](89ea4c20-b9e2-4875-9439-721ca9ba9fdb.md) · *unhedged*
 - [UK government borrowing surges in blow to Healey ahead of Budget](a17b2217-e49f-432c-8fdb-31e9bc3a4361.md) · *markets*
 - [FTAV’s further reading](9d97d6db-3706-4842-bcdc-3f7c58aa58c1.md) · *alphaville*
@@ -22,18 +39,58 @@
 - [China spends record amount importing over 1,000 tonnes of gold this year](ed38995e-c7be-4703-9775-eb384a037ce3.md) · *markets*
 - [Banks and fintechs gear up for fight over funding of high street hubs](81390c71-f365-4903-b2ad-ee5b1a763e9c.md) · *markets*
 - [US satellite maker Planet Labs opens Berlin factory as military demand booms](dbbfd35f-8f1c-4de8-82a8-4ec19dcdf841.md) · *technology*
+- [Audio Gold: the shop that really listens to London’s audiophiles](4ed1f34e-d0a5-48f2-b508-9e8ee445213f.md) · *ft*
+- [A trip to Nymphenburg, Munich’s porcelain paradise](a9c2ef1e-d497-4186-8fd1-5f284f7921a9.md) · *ft*
 - [Ineos idles three UK chemical plants as gas prices soar](7c176006-9ec9-4083-933f-3d5cf2752e6b.md) · *markets*
+- [Trump is checking out of his presidency](571df338-895b-4c9b-9be3-c1d2b755221b.md) · *ft*
+- [Delcy Rodríguez cashes in on bargain with Trump](c01af46f-378a-468e-bc54-f54e8bad22fa.md) · *ft*
 - [European fusion start-up pushes for local supply chain as US dominates funding](31b63337-0531-47a6-a0ce-83f0dd7f395b.md) · *technology*
 - [Saudi Arabia signals reopening of East-West pipeline](5b4f8738-3b93-40c8-88d6-08c8ea684e83.md) · *markets*
+- [Warburg Pincus and CD&R near deal to buy Canaccord’s UK wealth division](2715d69d-15d1-42af-a5e5-cb2a251a1ff6.md) · *ft*
 - [Pick a stock, just not any stock](193a14eb-5650-48a8-8ead-eb8184fc50f5.md) · *alphaville*
 - [Mercedes-Benz aims to close AI gap with China rivals through Wayve deal](4ed7bccb-7d02-485f-aed6-9e7b0244ac78.md) · *technology*
+- [Republican lawmakers pressure Donald Trump to ban diesel exports](cf151ce7-b284-4f8a-94e9-e27c4228a174.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](12183ab2-402d-4286-b78c-20a751856c64.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](1adb209a-cd01-4876-b888-4ac17342dbf5.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](3bcf3933-1e37-468d-a852-660c23b26eef.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](3f42b97b-7be7-46f5-a437-92ded29fccee.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](517663c6-fe1f-4637-af8b-bcb144fb1d62.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](5c45bb0b-42f3-452d-8179-6a85c7e8f9fa.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](62ad93b9-54d9-43d7-9f40-19cbdc8e8503.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](6d69a39c-ec9c-47e1-bcdf-939cc666f40d.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](750bee8d-46c9-4ce2-bba1-e9ad0d5fb6cc.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](88cf93b5-f1b5-46a2-999a-4e1029f14016.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](8d3a0a74-65a9-4a3d-b375-673fd0ae4596.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](8f7522bf-75b8-4ca1-b041-44a4540c3b3a.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](a582e78a-3ef2-43e2-a543-e07f65bd0a16.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](aa726309-44cb-4710-915a-6ca81f408e46.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](ac089dea-a121-454e-815e-0d9a380acf79.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](b7c94c1b-a552-4275-b2bc-6ac4f4fb80a8.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](cdb1fec1-4f74-4035-9154-d8ca1885e11e.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](d66e6d00-0ce0-4893-ad42-324c42c7832d.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](dacce14d-3f24-44e3-9bd1-4889147824f7.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](e369445e-c5ee-4960-a219-2b1923d00eb4.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](f14bcdce-ded1-4536-94d2-04f3ff372a96.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](f96baef5-94f0-467a-af1e-8ec812c51cd3.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](fbef534e-80ed-419f-a670-2aeda0c67e6a.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](fea79c1e-da32-4e69-9776-1b1c02521458.md) · *ft*
+- [Ed Davey promises £17bn tax cuts as he warns Lib Dems are in ‘fight of our lives’](460dbb45-03b8-466e-98ef-80063b07189a.md) · *ft*
 - [Paramount wins over US states — but can it win over the bond market?](a2d22720-60bc-45aa-8fdc-98863df5261e.md) · *lex*
+- [What does the Budget mean for UK growth and security?](dc2f9def-a889-472e-9403-dbd1991c2360.md) · *ft*
+- [US and Iran hold first talks since June as Donald Trump threatens ‘annihilation’](1434496d-0eaf-4270-8ad3-87724cd3721e.md) · *ft*
 - [Anthropic and OpenAI release cheaper models as price war intensifies](0e50a3c6-9731-4b29-a21e-4e0ff89a595e.md) · *technology*
+- [Bridge: When responding opponent reveals too many values, declarer must seek additional options](dbce7b16-3e25-4eb5-9662-952199718c8e.md) · *ft*
 - [Airtel Money launches one of London’s biggest IPOs in recent years](62a6939f-7e24-492e-bdf6-b9ab9e1d3578.md) · *markets*
 - [US proposes $10bn fund with Arab allies to bypass Hormuz](99ba134a-6252-45f3-b312-07b8752a5a98.md) · *markets*
+- [Royal Caribbean buys 50% stake in Sandals valuing resorts at $6bn](be468cf8-e450-46d8-891f-67bc79ffd7b3.md) · *ft*
 - [Donald Trump rejects ‘globalist scheme’ to control AI in blow to Andy Burnham](0e03521f-c4f1-4242-8fff-0e34a27a26db.md) · *technology*
+- [Booker Prize 2026 — former winners Marlon James and Douglas Stuart on shortlist](57b5ec46-c1c4-4063-a828-017eb60d6572.md) · *ft*
 - [Donald Trump says he would back US diesel export ban](22d1154b-8bea-4f8d-bfc4-5db7761d3612.md) · *markets*
 - [Turkish dismay](43465057-ff09-4ff3-85d2-ebed45bee207.md) · *markets*
 - [US government and Gulf billionaires back Todd Boehly bid for Lukoil assets](152aa77b-977f-4607-8a09-77291f85d2a0.md) · *markets*
 - [Top UK graft prosecutors joined Trump’s Venezuela oil baron during Swiss probe](f2f37449-f9c7-4556-9f97-4cca735980e4.md) · *markets*
+- [Transcript: Turkish dismay](fe316c09-cb6a-4b08-8e39-0f944cbc67dd.md) · *ft*
+- [FirstFT: Oil on track for sixth consecutive day of falls](d85c9ab3-9b77-4b96-9321-c548bbbfd07a.md) · *martin-wolf*
+- [FT Crossword: Number 18,487](2d035472-a527-4d4c-a6aa-9adfed852b74.md) · *ft*
+- [Why EU companies are helping their Chinese rivals](44ef48c9-13a4-4823-aa8f-cc9e2dfb5d17.md) · *ft*
 - [Qantas pushes ahead with new ultra-long flights despite high fuel prices](276f5264-c3e1-418b-8acc-cd3d4f1ed31b.md) · *markets*

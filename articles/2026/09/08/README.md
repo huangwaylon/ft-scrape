@@ -1,6 +1,6 @@
 # 2026-09-08
 
-44 articles · [September 2026](../README.md)
+61 articles · [September 2026](../README.md)
 
 - [Argentina will file criminal case against Falklands oil driller](5a4cac41-4a23-48df-87f3-77db860a8284.md) · *markets*
 - [Huawei drives China’s push to make advanced chips](36333a53-4063-4aad-8df9-8d2f9d0048a3.md) · *technology*
@@ -9,8 +9,10 @@
 - [Offshore borrowing in renminbi hits record high of nearly $150bn](1de12ab6-0343-4113-a832-b0f11c3a9b7a.md) · *markets*
 - [Anthropic and OpenAI bankers push for top-tier credit ratings post-IPO](aa304856-cade-4ad8-a2bf-2dd34fa75b1b.md) · *markets*
 - [Britain’s grid operator gave Palantir contract without inviting rival bids](f6a26a17-985f-4283-99c4-ba5d54e94e7f.md) · *technology*
+- [Obsessed with: London’s stationery boom](505473d6-a2fe-4cb6-ae64-4838f6bb9dcb.md) · *ft*
 - [The world’s $2tn interest bill](4f28ef6c-f727-4d36-88a3-bbdbd13ddfbf.md) · *markets*
 - [EU opens door to bigger corporate mergers](7c53cee9-3066-4722-acf6-17daa2f54631.md) · *ft*
+- [The wild and unexpected delight of being a virtual farmer](3a497ce8-e63c-468e-8778-c03752bbe816.md) · *ft*
 - [‘Apollo premium’ drives up debt costs for private equity giant’s portfolio companies](0facf3c4-147e-4696-9849-d68a4b744bd6.md) · *markets*
 - [Why Japan Inc can brush off interest-rate hikes — and America can’t](462fddd0-850d-46e0-b2e7-5804d483ab52.md) · *equities*
 - [The cost of being Apollo](2f0b8e53-60dc-4d31-b31f-9534908c10ae.md) · *markets*
@@ -24,22 +26,37 @@
 - [Reading scores plummet as ‘digital distraction’ harms students](0b38ab3f-c12a-44e2-8b42-f2d7e5cdc52c.md) · *technology*
 - [DWS embraces Deutsche Bank name eight years after distancing itself](b5cb6500-89be-42a4-a417-e0d252e5e0e8.md) · *markets*
 - [The complicated implications of the spectacular ‘Apollo premium’](98d06e87-83f0-45dc-b69b-418fc789ac96.md) · *alphaville*
+- [The political challenge of Britain’s mounting debt costs](10717d24-c247-4522-b6d6-6e4ea0947cc3.md) · *ft*
 - [Saudi energy facilities hit by wave of Houthi strikes](d9bc67e2-97f4-47ef-8de5-1ae48d841018.md) · *markets*
 - [Will data centres avoid the curse of the mega-project?](9f2c4755-6425-420c-a061-1a76a6da7c6d.md) · *lex*
 - [UK pays highest borrowing cost since 1998 at gilt sale](b23151c3-b4c1-4f96-a801-f3507d907cc7.md) · *markets*
+- [The counterfeit cigarettes made inside the EU](a5092cb2-1625-47b8-b0b2-7bafefdd05da.md) · *ft*
 - [Europe plays catch-up in space](e8273e59-36e9-42a0-a7f0-8df556480c75.md) · *technology*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](4f70f0ab-3a3e-488a-bc57-b5b21129af92.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5a57549f-d67d-4352-b15f-f8a5a2c87953.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5ad0e4c8-1e0c-4b14-a5ec-9d5a5575d69d.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](624d0939-e012-4e91-aa05-403ff31ec657.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](879de504-0906-4c4b-8c7d-5eb412992c50.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](b4d93453-6ced-43c8-be2b-db7fe6124f9c.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](c7a35335-6f6c-42b6-8d38-71194f13665a.md) · *ft*
 - [Innovation is the answer to Britain’s elusive growth problem](53d6b648-ea21-43a9-ba89-f1102462ff9b.md) · *technology*
+- [The yawning gap between ambition and action on nuclear energy](4320e779-73ab-4e56-ad13-9d5e9aa48b3c.md) · *ft*
+- [Ceuta demands EU help over migrant ‘pressure cooker’](a386c753-9f55-4429-b2c9-251d3bff8f58.md) · *ft*
 - [Is it time for Eurozone GDP ex-Ireland?](769abc3f-5e34-41b4-946a-16cab58010a7.md) · *alphaville*
+- [Former Swiss bank lobby chief convicted of bribery and money laundering](700806be-ecba-4c0b-92a9-cc32d7feded4.md) · *ft*
 - [Cerberus nears £1bn deal for Goodwin defence unit](d264136c-8215-4ac6-a1cc-1efeb23ae5cd.md) · *markets*
 - [To safeguard Israel’s future, the UK is right to sanction settlers](ef50aed1-e50c-4cb6-a418-266476fb2829.md) · *ft*
+- [Young Americans have never witnessed a functioning foreign policy](2e97fb28-24cf-4ab0-89b1-454b4f97cdbc.md) · *ft*
+- [UK selects Canada’s statistics chief to run data service](2a69d864-a953-40b1-85ce-b6256ca411fc.md) · *ft*
 - [Apple looks to AI capabilities to drive its new foldable phone sales](944fd36f-8f91-4178-b05a-2b961c44e310.md) · *lex*
+- [Elon Musk documentary hits Venice Film Festival with cold dose of reality](a0b60864-3655-4397-9f4d-e66ae9c57ded.md) · *ft*
 - [Growth in every postcode: good politics, dubious economics](f13d5f54-deaf-4d44-9e8f-e91f5972b064.md) · *ft-view*
 - [Gaming group Evolution’s own report found it made money in banned markets](ef63744c-ab6f-48ad-980b-010bd7c677af.md) · *technology*
 - [UK says it will force tech giants to stop children sharing nude images](c167b64d-aa04-4e6a-9dda-06ad70a36c52.md) · *technology*
 - [Meta unveils AI personal assistant linked to WhatsApp and Instagram](5816292b-c36b-4c22-aa50-2680b9970382.md) · *technology*
 - [Unhedged Live: How Katie was “right all along”](d96465e2-4ce4-42a3-b138-fc1d003af08a.md) · *markets*
 - [Investors led by L Catterton to buy controlling stake in Hyrox](8152db75-ceb6-47be-8434-8ad42c1aaf99.md) · *markets*
+- [LIV Golf files for bankruptcy with at least $500mn in liabilities](08da69fa-ee6e-4667-b039-8d9c2d1538a0.md) · *ft*
 - [Transcript: Unhedged Live — How Katie was “right all along”](23dc5734-d134-4664-a6a8-540a236ffc8f.md) · *ft*
 - [Oil nears $100 as US launches new strikes on Iranian tankers](b460b828-6183-4914-9140-5dfb6d61312c.md) · *markets*
 - [FirstFT: Oil hits $100 as fears rise over global supplies](0715a142-311f-422f-a9dd-9e31bc3d7d61.md) · *markets*
