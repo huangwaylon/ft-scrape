@@ -1,20 +1,51 @@
 # 2026-01-11
 
-16 articles · [January 2026](../README.md)
+47 articles · [January 2026](../README.md)
 
+- [Sunday Number 127: US Puzzle](0630a09b-1b30-4690-81b7-46ae81587ccf.md) · *ft*
 - [US could ease sanctions on Venezuela next week, says Bessent](c4fa621f-7605-4f07-8a7c-090c77a32f9c.md) · *markets*
+- [AIG edges back towards risk two decades after financial crisis bailout](3a576f55-e247-40d9-a294-7016d4664787.md) · *ft*
 - [‘South Korea’s Google’ pitches AI alternative to US and China](973d668a-ebaf-493e-b278-a4f584937d45.md) · *technology*
 - [Top artists call on EU to clamp down on unauthorised ticket reselling](7872b227-ee90-4254-9dd4-c981b1d42a3e.md) · *ft*
+- [Indian oil refiners see opportunity in Donald Trump’s Venezuela action](5d0ff068-e81c-41dd-9f5c-c7866e54a7ab.md) · *markets*
 - [Are quantum computers finally becoming useful?](84a7d11b-21e6-4310-ae78-10de7956fe4b.md) · *technology*
+- [Mandarin Oriental CEO: ‘Guest is God, this is fact’](936aa3bb-57dc-42d5-9799-fd606bc5ea3e.md) · *ft*
+- [Maersk explores boosting ethanol use for its ships to cut reliance on China](5fe10686-7c46-4a93-8372-7c1356659f54.md) · *ft*
 - [How Bain took over a $1.6bn Native American casino in South Korea](d8a84f6d-f227-4698-9e19-ff170791b8c2.md) · *markets*
+- [Leica’s next shot: inside the camera pioneer’s strategy for the iPhone age](19bb12aa-5373-440a-a6bc-d8cf6f36efbe.md) · *ft*
+- [Mary Don’t You Weep — spiritual that became a cry for freedom](6a5f053b-d78f-4b9e-89ef-3c2ee75b7e29.md) · *ft*
+- [EU demands ‘Farage clause’ as part of Brexit reset talks with Britain](3733b2b0-5d1e-47ba-b39f-ac8b113cce65.md) · *ft*
 - [Marine Le Pen’s presidential ambitions at stake in court appeal](176988bf-ed62-4a72-861e-6a27582a9dc1.md) · *ft*
+- [The surprising joys of under-tourism](fc96a52b-7569-4b5d-91c6-950209611141.md) · *ft*
 - [Donald Trump’s assault on US defence industry puts investors on edge](2fc633e0-b8da-4b1a-983a-cb536eb35da5.md) · *ft*
 - [The good news in the UK’s rising unemployment rate](67616c79-210b-46c2-8a4e-b9772d40db1f.md) · *lex*
+- [US corporate bond sales hit $95bn in busiest week since Covid pandemic](43e825c2-d4f9-4cdb-b982-e86ac2e0ac65.md) · *markets*
+- [Venezuela: the Hizbollah connection](70c38500-a6d8-47ea-b58c-b83d4e8b698d.md) · *ft*
+- [Nato silence on Donald Trump’s Greenland threats rattles European allies](d2974417-172f-43f9-a5d5-9f4da48668ae.md) · *ft*
 - [Elite German army unit accused of sexual harassment, drug use and making Nazi salutes](9d20eec7-aa95-4731-b863-2acbb65c652c.md) · *ft*
+- [Digital euro ‘only defence’ against deepening US control of money, economists warn](b0602271-cd43-4a6e-a96d-c8166a05d040.md) · *markets*
+- [Why men should really be reading more fiction](da33f535-9171-4163-a773-ac64c753c6c6.md) · *ft*
+- [Iranians defy intensifying crackdown as Donald Trump weighs options](cb0f5f9e-2b96-46b0-aef3-141cdd3ac37f.md) · *ft*
+- [Saudi Arabia opens $1bn theme park as kingdom pushes ahead with megaprojects](4975c12a-b122-4e96-bf2a-7384fcc40668.md) · *ft*
 - [Beware of overconfidence](eb690c0f-be1b-442b-8f78-4cd63b67a3c6.md) · *ft-view*
 - [Healthcare companies set for deals spree as drug patents expire](7b07a9d5-7254-490b-8ce9-ec2633094d8e.md) · *ft*
+- [Leveraged luxury: fall of Saks Global to scorch US business stars](a8ce5c1a-b6ca-47e4-817a-209dc260d04e.md) · *ft*
 - [Nordic diplomats reject Donald Trump’s claim of Chinese and Russian ships around Greenland](03b25686-bf20-470e-b8b3-06bc7f95cd62.md) · *ft*
+- [The UK needs a detox from fiscal turmoil](78bc27d1-9720-4712-a236-ccf7167760e4.md) · *ft*
+- [Will US inflation figures derail the Fed’s rate cut plans?](d35623ca-dfe7-4fe9-b82a-d480f4a24c60.md) · *ft*
+- [Eight tail risks for 2026](c738e154-e3d9-4fe1-a816-80fd30d1333a.md) · *gillian-tett*
+- [The off-ramps are narrowing for Iran’s regime](b9e85685-4001-4f0f-a2cc-a1b1af6566aa.md) · *ft*
 - [Andy Burnham backs Kemi Badenoch’s call for stricter rules on children and social media](b513df76-14ce-4125-9349-972d393845f4.md) · *technology*
 - [Google introduces personalised ads into AI shopping tools](957c7438-b2e0-4605-a276-caa8a7ec363c.md) · *technology*
+- [Trump Organization deepens Gulf push with $10bn in Saudi projects](c4937ce2-dc1e-444a-8410-5665aa68cb2d.md) · *ft*
+- [Europe should embrace the idea of going it alone](1da08f67-c192-4fd6-b786-e88e1358e237.md) · *ft*
+- [Donald Trump vows to cut off Cuba’s oil supply from Venezuela](f844ce4a-82b3-4ca0-969c-679f9ce3018b.md) · *ft*
+- [UK private equity firms sharply increase use of offshore funds](dbf8be42-e133-415b-8de4-ded493ecbfd6.md) · *markets*
+- [Britain in talks with Nato allies over increasing presence in Arctic](6c5dd056-a2c8-4cbd-be1e-d614c61ecf82.md) · *ft*
+- [School geography class: Britain in talks with Nato allies over increasing presence in Arctic](e566ba10-51cd-4686-a8dc-8762edc2c79b.md) · *ft*
 - [School IB economics: AI will free households from chores and boost hidden productivity, says OpenAI](5a25bc5b-dae0-415a-86ea-463a4daf5a25.md) · *ft*
+- [‘Hundreds’ more agents heading to Minnesota, says US homeland security secretary](89d7f1c2-96be-4d8f-900b-456b7d2d85e2.md) · *ft*
 - [School politics class: Venezuela and the trouble with the Donroe doctrine](8d42061d-58a5-4133-841d-6cd9668528c5.md) · *ft*
+- [US High School Economics class: US economy grew at 4.3% rate in third quarter](a82c137f-397e-4e03-8452-ec20f4b977b4.md) · *ft*
+- [FirstFT: US prosecutors open probe into Fed chair](89f72372-0dc6-46fc-a9a6-b183f95319b4.md) · *ft*
+- [School IB psychology class: Is it time for a digital detox?](34932677-81af-4059-b2c8-827364bd47e9.md) · *ft*

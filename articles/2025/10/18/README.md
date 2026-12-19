@@ -1,6 +1,6 @@
 # 2025-10-18
 
-46 articles · [October 2025](../README.md)
+48 articles · [October 2025](../README.md)
 
 - [China’s crackdown on unregistered churches angers US](26a6a6e9-329d-4bce-9e25-1c37138e0933.md) · *ft*
 - [Transcript: How Stephen Miller is defining Trump’s second term](cc109754-6014-46e2-bb47-a750532c5bf2.md) · *ft*
@@ -14,6 +14,7 @@
 - [How Jack Holden remade The Line of Beauty for the stage](de456962-7189-464f-8039-dd313f3e8ed4.md) · *ft*
 - [Yo dice! Shaking it up at America’s largest board-game convention](197145b5-cdae-4eb1-b24e-4766cfeecad2.md) · *ft*
 - [My pilgrimage to the home of Lego](d60f75b6-664c-4a38-8e2e-509b279d04fe.md) · *ft*
+- [What I learnt from Irish folk singing sessions](39544d9e-e54d-4edc-b246-8f5805bac4f4.md) · *ft*
 - [How to be a ‘good gringo’ in Mexico City](ff89529e-a3a7-4fe6-8a9d-9cc8dcac8356.md) · *ft*
 - [A reassuringly good Anglo-French neighbourhood restaurant — Jay Rayner reviews Brasserie Constance, Fulham](d20dbbf4-324f-4cb0-94c9-ce39b4e2a02c.md) · *ft*
 - [La Fille mal gardée is a comic masterpiece — and an accident waiting to happen](acc2441a-b672-409b-936a-01bc297f00de.md) · *ft*
@@ -47,4 +48,5 @@
 - [Donald Trump aims to topple Venezuela’s leader with military build-up](bd217091-84bb-4af2-b08b-9d9556dbb6d6.md) · *ft*
 - [Bailey warns of long-lasting growth drag from Brexit](4d35b1cf-089f-496d-a1de-555149d3eb4e.md) · *ft*
 - [Kering closes in on €4bn deal to offload beauty division to L’Oréal](49ffdf9e-b971-4285-b63c-90e2e371d112.md) · *ft*
+- [Massive crowds gather across US for ‘No Kings’ protests against Trump](7c5b6e44-0fa1-482c-b490-87a23ff6ba94.md) · *ft*
 - [Sunday Number 115: US Puzzle](bc356f39-f73a-4455-ba6e-8e40178ae31e.md) · *ft*

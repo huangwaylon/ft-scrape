@@ -1,7 +1,8 @@
 # 2025-09-14
 
-43 articles · [September 2025](../README.md)
+46 articles · [September 2025](../README.md)
 
+- [China running out of rubbish to burn as waste power goes into overdrive](3b10a0dc-722e-4887-a282-f2f2bf7e86a8.md) · *ft*
 - [Abandoning the arts in schools is a national scandal](c096d4f8-e48a-4bef-811e-2495a46dea2b.md) · *ft*
 - [Australia emerges as quantum computing player with role in Microsoft chip](3bac2c02-4c59-4010-934d-2c0e2106d74a.md) · *technology*
 - [She Moved Through the Fair — the folk ballad with a dark mystery at its heart](10dd96ee-77f5-408a-bf4f-3f6bd29d556a.md) · *ft*
@@ -27,6 +28,7 @@
 - [How India can trump US tariffs](887c2e2c-8912-4ed7-bece-acfacc4f7e84.md) · *ft-view*
 - [Larry Ellison’s heir takes aim at Warner Bros and at reshaping Hollywood](42663492-cebb-4f62-b932-c0c21c02fae4.md) · *ft*
 - [Marco Rubio meets Benjamin Netanyahu in Israel after Qatar strike](1f81f8df-715c-47bc-bcf0-7a6b9c9dd837.md) · *ft*
+- [US-UK nuclear energy accord unveiled ahead of Trump state visit](c2013846-8ef5-4354-b5e9-2e4fc375b39b.md) · *ft*
 - [Brookfield in talks to buy US landlord from Singapore’s GIC in $10bn deal](a9c71911-874f-4af5-9179-df9a3f7e32f0.md) · *ft*
 - [Will the Fed cut interest rates — and will Lisa Cook have a vote?](7953979d-1060-48d0-b51b-ace4886b666b.md) · *ft*
 - [The west is buried under red tape](484d8c2a-b61d-42f1-9d57-5d2d8c83c6d3.md) · *markets*
@@ -39,6 +41,7 @@
 - [Keir Starmer has until May to turn things around, say MPs and unions](34168a84-6c10-4393-b0d5-033f52d8390a.md) · *ft*
 - [Utah governor blames social media for fomenting US political violence](00d8762f-518d-419b-8230-3aa6bb9e5be7.md) · *ft*
 - [Donald Trump’s UK state visit poses difficult balancing act for Keir Starmer](a35ba0e4-4266-4b18-b7d4-8d59c72d1237.md) · *ft*
+- [Pope Leo criticises pay packages of Elon Musk and other corporate chiefs](be725a43-0974-49c8-8524-fa7d7f60c654.md) · *ft*
 - [Far right makes electoral gains in Germany’s most populous state](b61bfcf0-ea68-4717-b323-748fa496efee.md) · *ft*
 - [FirstFT: Fed split over rate cuts](e228d356-f3a3-4ca9-b1ce-043e6577c8bd.md) · *ft*
 - [Triple dose of Novo Nordisk drug delivers 19% weight loss in trials](581ef56d-8f25-4f04-8386-74d35de0d755.md) · *ft*

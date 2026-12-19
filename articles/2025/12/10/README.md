@@ -1,21 +1,27 @@
 # 2025-12-10
 
-120 articles · [December 2025](../README.md)
+170 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,235](805760fa-5447-4caa-9c10-b42a613db7bd.md) · *ft*
+- [Netflix bids for Warner Bros](960be8a5-0711-4313-a706-2aa39f09300a.md) · *ft*
 - [UK watchdog bans social media ads promising ADHD and autism treatment](7511f62d-f888-4c60-954f-c931cacacafa.md) · *technology*
 - [Home Office lacks clear data on a third of UK asylum claimants from 2023](513ef662-5588-4f86-9f29-acbb3981568f.md) · *ft*
 - [Clarification: air traffic figures](5d679127-ba3e-470c-851f-fd1d11cf2eb8.md) · *ft*
+- [Correction: Robert Jenrick](97c1d27e-f6c7-49c4-a600-54685acb9894.md) · *ft*
 - [China adds domestic AI chips to official procurement list for first time](83c6521e-fe42-49e2-a9fe-eda97168b316.md) · *technology*
 - [Letter: Weinstein’s Saba vehicle is like a bull in a china shop](5a6a835d-7cf2-412b-a430-6e305474126e.md) · *ft*
+- [Letter: The indices that help us understand Britain’s plight](1561be31-afb4-4a69-a182-32fd6e5febf2.md) · *ft*
 - [Letter: When did 25 basis point cut become de rigueur?](ab0af052-ea6a-4fcb-8f23-1fe7fd95b476.md) · *ft*
 - [Letter: When AI masters mixology, let me know](74477938-3fb8-4f55-beaf-4e6322a5480a.md) · *ft*
 - [Letter: Reparation loan idea gets Belgian experts’ thumbs up](3b4e8871-dd39-4615-b6fc-70635b62772f.md) · *ft*
 - [Letter: Gender roles at Christmas](b5dd5188-03e1-45db-8329-6d8a1b55baae.md) · *ft*
+- [Letter: Technology transfer is a one-way street for Xi](45189f4a-20ed-4f49-998e-e3ed32481281.md) · *ft*
 - [Letter: Non-executive directors are already paid too much](98f70064-8365-4d91-91f4-5c94a88139e2.md) · *ft*
 - [IMF calls on China to fix economic ‘imbalances’](9c92aa4b-8018-4ffc-adcd-5c32b8c3f643.md) · *markets*
+- [David Ellison lobbies Warner Bros shareholders to desert Netflix](5b804eb9-6b90-4f60-8bdf-7e4de51e1ad7.md) · *markets*
 - [Donald Trump says prices are falling ‘tremendously’ as voters fret over inflation](6ed46814-1ca5-4432-929c-2cd84d91cf93.md) · *ft*
 - [Transcript: Defying death — The future of forever](a52cd6aa-959e-449c-be23-255337d447a9.md) · *ft*
+- [Business Book of the Year: Author Stephen Witt on Nvidia’s rise](03cc748d-fc90-49c9-bc14-c3847628013e.md) · *ft*
 - [The Wolf-Krugman Exchange: America vs the world](0b7ce3a2-a011-4e32-98f5-b2a59440d4b8.md) · *martin-wolf*
 - [Defying death: The future of forever](be823ab9-9936-43f6-b187-757c314b833f.md) · *technology*
 - [Australia is first country to ban social media for children](df510f08-56ee-4327-9d60-ebc1745daeb0.md) · *technology*
@@ -23,11 +29,15 @@
 - [AI shows potential against resistant bacteria](03d0cbc1-a137-434d-bb2f-4603f48f44c7.md) · *technology*
 - [Insect-borne diseases expand threat despite research](a53415f9-c639-4552-b580-812499bb8b9d.md) · *ft*
 - [UK boosts wastewater tests to raise resilience to germs](b49882ec-e74c-4297-8a8d-9b149b6c0adf.md) · *ft*
+- [Can ‘radical honesty’ regain menswear customers’ trust?](1700d5fa-ee21-4ec3-bbd4-cc457540e3e8.md) · *ft*
 - [Fears for HIV programmes’ future sparked by funding retreat](71121909-1404-46ad-9ce2-2b47a0596e4d.md) · *ft*
 - [The world is losing immunity to superbugs, but we can rebuild it](9ad7eace-24ca-4bfc-b3f4-650603dce557.md) · *ft*
 - [Rethink on tuberculosis programmes forced by foreign aid gaps](31052ff2-7bad-4ffd-9467-ba51cfdf5c0b.md) · *ft*
 - [Explainer: Chagas disease spreads to richer countries](f123a806-0efe-45f7-a434-52cbf038fe2f.md) · *ft*
+- [How Luxembourg tamed the ‘monster’ of a unified EU market](4fa88258-e109-4a03-abfe-5d1c0c3a6880.md) · *markets*
+- [CMA CGM to step up Red Sea journeys as Houthi tensions ease](7201f6b9-babc-46c5-8918-fe05c87039f4.md) · *ft*
 - [Robert Tchenguiz hopes Liz Truss-fronted club will help pay off debt to Reubens](07d3f7a0-dee6-46f3-8c99-5e6536d55a3d.md) · *ft*
+- [What is wrong with the UK’s Ajax armoured vehicle?](272fa129-deee-4bb5-aaa8-bff0a0feddd3.md) · *ft*
 - [Emerging market private credit surges to record $18bn](0e1fbfa3-bf22-4e28-bbfd-c33fa9d264cb.md) · *markets*
 - [John and Hank Green’s vlog is a multimillion-dollar philanthropy machine](9d7902d6-ba05-41ae-802c-0113f1b2f9c4.md) · *ft*
 - [Hydrogen dreams meet reality as oil and gas groups abandon projects](b0981f8a-d115-4779-bbed-75a87316a892.md) · *markets*
@@ -38,42 +48,62 @@
 - [Berenberg made largest unlawful UK political donation with £300,000 for Tories](a5337386-6e29-4a6e-9d0e-8d58597fb23e.md) · *ft*
 - [Should we give our children powers of attorney?](efdd13ea-1c23-4f29-81a2-2f8917506d29.md) · *ft*
 - [Did the Black Death flow from a volcanic eruption?](5e353728-80bd-46bf-82bb-57ab05cf37c6.md) · *ft*
+- [Prep-ahead party snacks to get you through the festive season](056f7a99-f1d7-4f39-ad35-b12bf5ca297a.md) · *ft*
 - [How Jamie Dimon lured a Warren Buffett protégé to JPMorgan](97bf4217-902d-4eab-ae83-18884151b0c7.md) · *ft*
 - [Biotech rally mints huge profits for hedge funds](b3cab315-6ef8-4e8f-9610-6bf6005ca4b7.md) · *ft*
+- [JPMorgan and Fidelity among firms funding UK drive to lure people to invest](feb55969-263e-4edc-a031-9ba206e712bd.md) · *markets*
 - [Why we should give our heirs their inheritance sooner](2bb6483d-6357-4b3f-8264-9e23c66adac4.md) · *ft*
 - [Are UK museums turning American? The Serpentine’s CEO thinks it’s the future](e9ca203e-add6-45b2-b329-a373ffc54fef.md) · *ft*
 - [Meloni’s party seeks to double limit for cash payments in Italy](2c4e6083-0536-4dd0-bb58-9885f242cd63.md) · *ft*
 - [EU races to bypass Viktor Orbán on Russian assets before summit](844ca37f-8c3b-4503-b274-175d6f034476.md) · *equities*
 - [Netflix’s WBD bid is an antitrust drama without a villain](2e56f267-309a-408d-a8e9-1571907f6a46.md) · *lex*
+- [The story behind Liz Truss’s new private members club](b6d2402e-a708-4b90-b3ec-489238db0564.md) · *ft*
+- [Transcript: Australia is first country to ban social media for children](ac5b8a76-331c-414f-b618-61f908366bb6.md) · *ft*
 - [Private equity may regret inviting in mom and dad](c460d4b2-69bb-4340-9ff3-3d708197e954.md) · *alphaville*
 - [‘Vital’ EU-Mercosur trade deal hangs in the balance days before deadline](17394fdf-b2c2-476a-9af9-13f572eeecc0.md) · *martin-wolf*
+- [Transcript: The Wolf-Krugman Exchange — America vs the world](6800776b-0e30-455b-9c88-c41b88648c98.md) · *martin-wolf*
 - [FTAV’s further reading](9a88dd15-7166-446b-bc28-192f95cf9ed5.md) · *alphaville*
 - [More good(ish) news on employment](74ccf3fb-717c-407b-a77e-3348ee9523a1.md) · *unhedged*
 - [South Korean CEO quits after huge online data breach](5629623b-afb4-4ecd-9015-0177310e6d1c.md) · *technology*
 - [Donald Trump pledges to intervene as Thailand-Cambodia conflict flares](4f0e678d-2ff7-4a1e-8fa3-8be35b553585.md) · *ft*
 - [Neither Keir Starmer nor Kemi Badenoch wants to reverse Brexit](007faaaa-711e-4987-b851-c2647bc761ec.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](1c5f6228-3531-4ae7-a3e8-be0d1fa7eec2.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](21f66bd5-0ea3-44cb-be8b-556b4c08abb1.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](3786c981-cb2f-4cc6-a4d0-cf3812f28e32.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](58cc7465-3753-44ac-bc5c-4fb7db4ff565.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](5fb9cd47-c7df-4e9e-a073-b1878f1426f8.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](606c9b28-ea52-45cf-a90c-3e013c4eeccc.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](718e6238-7387-4933-9ccc-c1f2c5b2bd50.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](748c8510-f598-4e06-96a7-2308659f437b.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](8063edc5-d80a-4c84-9a10-bd57f1fdd7d1.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](82044ae5-8140-4210-ade4-4a4fba401cd1.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](95c22cd1-381e-43d4-bfb1-e1871e9678b9.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](980ddce0-2229-4413-9453-e5ccf7b97cdd.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](9b347e8c-5cf0-419f-93f3-c9725f724cba.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](b741ceaf-b37a-42bf-9537-7aaab6195d9f.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](cf154238-484f-4830-b81c-dccf821eb653.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](d52fe535-e532-4c31-8c6f-c5aca855b911.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](db9bcf30-8263-40d8-be7f-797f10228814.md) · *ft*
+- [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](e86e7be9-dc9b-4881-b6c5-204cf2d16858.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](f71d7bb8-e35a-4dcf-b660-80cd8e76f742.md) · *ft*
 - [UK Politics as it happened: Reeves reserves right to ‘take action’ on taxes ‘at any point’](fc4d0688-295d-4edb-a45e-981f44b1f5f1.md) · *ft*
 - [EY hit with new investigation by UK accounting watchdog](5fcd37b8-39e9-474a-a223-6611097db84d.md) · *markets*
+- [Donald Trump’s tariffs intensify strain on US farmers, Deere warns](523ad7d3-acb1-45f1-a165-6658b48e8c8e.md) · *markets*
 - [18 subscriptions that give back](872847d1-2322-4355-8577-a819d358e3e3.md) · *ft*
 - [Saudi-UAE tensions rise over Yemen clashes](09a3a84c-a3e8-45e2-943e-64e08a43d5d5.md) · *ft*
 - [Christine Lagarde says ECB will probably lift growth forecasts](e5b79761-c65e-4192-9c9a-1ee1f6de6e0b.md) · *martin-wolf*
+- [Hong Kong bankers warned to improve quality of IPO paperwork](a023b2aa-4bcf-4d1e-b465-84eff644defb.md) · *markets*
 - [William Hill owner Evoke explores sale after Budget tax hit](3727b358-567d-466c-97e6-621c73cc06cb.md) · *ft*
 - [For ideal winter fiction, embrace the dark side of the season](1ff97bdd-99e6-4151-b07f-38812c3f6871.md) · *ft*
 - [The perils of using AI when recruiting](229983ee-c11f-44fb-8e61-2ac61d8d100a.md) · *technology*
 - [Will prime property’s post-Budget bounceback last?](1147266b-0484-4249-9540-ce6fb17d4448.md) · *ft*
 - [FCA boss promises more pro-growth measures in letter to Keir Starmer](4974ab53-1430-4fee-9dce-c816c4b12633.md) · *markets*
+- [Ben & Jerry’s governance crisis is a uniquely sticky situation](1d067a64-8c7d-4027-8cde-82db984877b2.md) · *markets*
 - [Lebanon’s national reset is working — but we need help](a9a64c72-5f77-4e26-b633-7b8ce785aabd.md) · *ft*
 - [The clash within civilisations](1ed6da0b-a922-4206-bd0f-63af5cc10354.md) · *ft*
 - [Rachel Reeves reserves right to take action ‘at any point’ to support public finances](2c96b4ad-5e6e-4177-b5ed-5d68756afd00.md) · *ft*
 - [Nicolas Sarkozy opens door to Marine Le Pen and French far right](e0366b3d-642b-44ba-b65a-72a2f50864c2.md) · *ft*
+- [Argentina raises $1bn in dollar debt sale as Milei plots return to global markets](6f5fa639-3a88-41fa-a7e5-6b31198f2f25.md) · *markets*
 - [The Royal Opera’s Ariodante shows Handel at the peak of his powers](84e50abc-c994-4742-abde-c6341ff986a1.md) · *ft*
 - [US to require social media disclosure for visa-waiver requests](683b5e44-5f2b-48da-9459-ced5b95d2812.md) · *ft*
 - [Singapore’s latest antisocial scourge is pickleball](e0d8801b-e8f6-4b58-9d2d-814469f358fe.md) · *ft*
@@ -84,41 +114,61 @@
 - [EU finance ministers seek cull of banking and markets laws](aa1417f0-7e3e-4ec1-b740-5910929abb8a.md) · *markets*
 - [UK says Aukus pact must now focus on delivery after US review](5fd13952-bdfc-4c95-abc1-79a48abcb5fd.md) · *ft*
 - [Rachel Reeves warns of lost opportunities if UK’s female founders are overlooked](f84ecbf6-70ba-474b-b95b-1aee2b8363f8.md) · *ft*
+- [Casinos could deal New York’s poker dens a losing hand](da0c0211-a0cf-47c9-a0ce-1532a1f1406e.md) · *ft*
 - [Connolly sexes up the car shoe](3b915499-3d48-4cd8-b090-884ca0268e18.md) · *ft*
 - [Bengal Tiger at the Baghdad Zoo theatre review — a surreal take on the Iraq war](fc7faef8-252a-4de4-af30-843820c079da.md) · *ft*
+- [Brussels raids Temu in foreign subsidy investigation](657c50e3-e6d2-4f33-a92a-c4d2977c0e2a.md) · *ft*
+- [Have you hit the silver ceiling at work?](2a6e182d-94a2-40ed-a9f1-9ab0dbf6fc4c.md) · *ft*
 - [Leon heads for administration as co-founder plans to cut jobs and outlets](7202090f-da6d-43c7-b164-df79b2111859.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](16748a0e-2e7e-4520-98a0-da048a84da7b.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](17a60904-d4ef-4fe1-b9de-c11e2f024647.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](31a3e27b-4e03-4a6d-b49f-27d0918d17af.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](35ae0c6a-5f17-4074-bd67-5d4354b8c14d.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](3cdbd10d-40b8-4f51-97c8-4106930fc37c.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](3e547d0a-ce37-4cd7-b29d-f8eccc9602ab.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](5389532b-bb8c-47f5-9537-076ac7916a3a.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](54e31820-922e-45ed-9be1-4fdec5c1f14b.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](7014310e-5f98-4f8a-8f3d-f81667d9e06c.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](723bed76-a7ad-4e0a-aada-e7bcc77fdc59.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](786dff46-e700-4ea5-bb59-4af3f1dbbfde.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](7a102e46-ccfa-4eef-a236-1e85b6374191.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](7a30a8ca-ba43-46d3-bbb9-796610a13d8b.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](7f2f5084-3b1c-4169-a9ff-4f3084812f44.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](832ed217-3c63-4580-a629-a68dac272bdc.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](88aa63a0-2cd4-427c-995e-c9a484ce363d.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](8d01684c-d109-489f-b281-101116480160.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](9bc974a5-3c91-494d-a71c-5e7c07255f34.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](a7ffc694-2186-4cb8-8a30-3e0117e2f97c.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](b5432351-764a-4510-b20e-b5e51c0a2f58.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](befa02ba-3388-4b5b-8a22-b28de16ace10.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](c4261340-e459-424e-a461-b262b78ccf84.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](d69768e6-fe25-450b-95a2-d02db3ebbc57.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](d84c8b82-6385-41cf-8f97-1b92cfad889b.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](d8fa73f6-e6f1-4540-8fc2-623b4361f944.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](d9b7c6f5-af54-40a8-b336-951ec8ad9c81.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](dd476300-61b9-4a55-83ed-d25d17153862.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](e076a971-a345-4ab5-be56-b453741336d8.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](e728232c-0e7d-4683-a8d7-0f46ad022254.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](f148a557-fc85-483a-8c6c-64b6720992af.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](f8fa10f2-6f93-4e7e-8f46-a79ccc0c83e1.md) · *ft*
+- [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](fced033c-74f6-49c0-a501-3a261786d85d.md) · *ft*
 - [Federal Reserve decision as it happened: Fed cuts rates to lowest level in three years](ffe4481b-5ee7-4c40-af5f-7ab9d4881cde.md) · *ft*
 - [Return to EU customs union would ‘unravel’ UK trade deals, Starmer warns](cbfedc0e-dd9e-4399-85d7-096549e3488a.md) · *ft*
 - [America’s unfortunate backward step on vaccines](6b4d2745-978f-4f3a-8526-b11646716cfa.md) · *ft-view*
 - [Iceland boss included in 25 new Labour peers](4d0a3e9d-88cd-47d7-bf22-b46d6d00e77d.md) · *ft*
 - [Venezuela opposition leader appears in Oslo for Nobel award](ca4af9ad-8144-48fb-a63f-70091ec4d0be.md) · *ft*
 - [Why local constabularies are under threat from Labour’s policing overhaul](614010c4-d58e-43de-ab3c-686f82a6ae08.md) · *ft*
+- [Federal Reserve delivers rate cut with hawkish guidance](7c4a706d-b6c5-4bcf-8594-ab042878319a.md) · *ft*
 - [First US Gulf of Mexico oil leases auction under Donald Trump attracts $372mn in bids](d0d428f7-fab8-47bb-b3d2-b96c2d716426.md) · *markets*
 - [Zelenskyy talks Ukraine postwar plan with Scott Bessent, Jared Kushner and Larry Fink](cc834260-4ae6-44d3-ad70-7c4e2205d0d3.md) · *ft*
+- [Paramount’s Warner Bros bid draws Gulf investors into rare alliance](df1632c1-a5ca-4600-9785-467dbcb63335.md) · *ft*
 - [The big (duration) short](b42b9b28-1eb9-411b-b875-a0d7609d59b7.md) · *alphaville*
 - [UK government suffers fresh setback to flagship workers’ rights legislation](372a93ab-4ee8-4be5-aaa3-14c182227f8f.md) · *ft*
 - [US state attorneys-general demand better AI safeguards](4f3161cc-b97a-496e-b74e-4d6d2467d59c.md) · *technology*
 - [Oracle shares sink as worries swirl over huge spending on data centres](3633f277-d23b-44d0-b818-5fa3a89086cc.md) · *equities*
+- [CVC creates president role as private equity firm prepares for succession](b42ff760-bae4-4d33-950b-ea46a404e462.md) · *markets*
 - [US seizes oil tanker off Venezuelan coast](1f0627d0-a9c4-48d7-9a13-307bc59dea66.md) · *markets*
+- [Federal Reserve cuts rates to 3-year low after fractious meeting](86872584-c844-4d71-af16-60157c1585ec.md) · *ft*
 - [The hidden cost of ultra-cheap solar power](33b4f85c-0767-44d4-afa2-51d85fc5cedb.md) · *lex*
+- [FirstFT: Donald Trump turns up the heat on Nicolás Maduro](7df40033-cbc9-4988-9e6d-b1c3a98cfa9f.md) · *martin-wolf*
 - [Fed to launch $40bn debt-buying scheme after money market strains](6a04be70-6d05-4f03-b4c7-39ceae52bb64.md) · *markets*

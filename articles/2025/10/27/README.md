@@ -1,22 +1,30 @@
 # 2025-10-27
 
-77 articles · [October 2025](../README.md)
+96 articles · [October 2025](../README.md)
 
 - [Legal & General agrees £4.6bn UK pensions buyout deal with Ford](4ffc291d-3bee-4be3-8ef4-d8c353b8fdc3.md) · *ft*
 - [Home Office wasted billions on asylum hotels due to ‘flawed contracts’, MPs say](f6e2348d-2514-4086-bdd7-dd6e46c28c44.md) · *ft*
 - [Letter: In defence of stamp duty](cb15b2af-1b3b-4497-a3db-570ff1156a79.md) · *ft*
+- [Letter: Some advice for graduates from a technology investor](88b2635d-dfe1-4256-a22f-f1b65784c45c.md) · *ft*
 - [Letter: EU decarbonisation — a more pragmatic approach](55a8cde6-8603-4af8-9554-6050c3c3bf0d.md) · *ft*
+- [Letter: Frontier growth or catch-up — UK won’t have to choose](f9e82314-ab4f-4059-a0a7-793966b6872a.md) · *ft*
+- [Letter: The secondary banking crisis didn’t end well either](131de6c8-14ab-4771-b4b7-4575b20e20b8.md) · *ft*
 - [Letter: Invoking wartime leader’s spirit to fix defence frailties](530dfda7-9069-4829-9b54-b2dbb7d2bce1.md) · *ft*
 - [Letter: With no blood washing yet on the NHS, here’s my plan](ff94d9d5-7051-4f7c-b126-ba28b239eb3e.md) · *ft*
 - [Letter: Mozambique shows how aid cuts can sometimes drive reform](89f4b386-6a4c-4500-a4a1-ebb9a250c2d8.md) · *ft*
 - [Argentina’s Javier Milei hails ‘historic’ win in pivotal elections](766f134b-63c3-41b5-8d5b-bda10cd91760.md) · *ft*
 - [Global stocks rally on US-China trade optimism](5d1d38bd-147e-4140-abed-cf548d8d62f3.md) · *equities*
 - [Yes, I’m in Saudi for the money. Why else would I go?](f608205a-bf7c-41ac-a171-aceed4c092da.md) · *ft*
+- [HSBC expects $1.1bn hit from legal fight over Madoff’s Ponzi scheme](91b1da1f-ae4d-4a9b-a4a6-447c1e268c31.md) · *ft*
+- [Once Upon a Time in Space TV review — what can past space missions tell us about the future?](23e1e914-0cbc-4c07-8c48-575bb1f6116e.md) · *ft*
 - [The stage is set for high-stakes Trump-Xi meeting](2dd4dc92-9c59-4bce-9e71-20e4adad5ec8.md) · *ft*
+- [Developing countries at risk from EU’s simplification drive, UN warns](adba5e28-92c1-40ec-88c4-f004e9583800.md) · *ft*
 - [Tuition fee rises may not stop universities in England going under, says regulator](8afaacc8-4970-48af-b67b-dcff3be39a1a.md) · *ft*
 - [Silicon Valley called — the 1990s are back](834487ce-2357-40c4-bf45-34562e522755.md) · *technology*
 - [From rock star memories to the return of Jimmy Perez — the best of winter listening](01aabeb7-af9d-4443-b2e0-9c958d41648d.md) · *ft*
+- [The crypto policy paradox](6a48d042-7baa-4f2f-a01a-f55839f8ddb5.md) · *markets*
 - [The relentless rise of China’s biotechs](c0a1b15b-84ee-4549-85eb-ed3341112ce5.md) · *ft*
+- [Anxious and disillusioned: being young in Trump’s America](45db887f-921a-4d5d-8454-1d097bdd5858.md) · *ft*
 - [Alan Partridge’s new-build home makes him the oast with the most](fb260f34-2f10-45d8-9b86-9481854bd140.md) · *ft*
 - [Can Pakistan’s military strongman fix a failing nation?](9fb7dc91-0678-452f-8865-05ee0a1c0704.md) · *ft*
 - [Tax advantage of UK self-employment at record high, analysis finds](00703334-b00e-4ce9-b9b9-36dad40b8c6b.md) · *ft*
@@ -25,8 +33,11 @@
 - [CEOs don’t call the shots](da0848ee-8ca9-405b-9f09-0745674d7f5b.md) · *ft*
 - [The need to tighten UK fiscal policy is also an opportunity](10444f44-e288-4616-8a60-7dd29b2ac6fa.md) · *martin-wolf*
 - [We’ve reached peak celebrity-podcast — but an exception must be made for Bill Nighy](4ed51eeb-8bca-42ae-be6f-ab59fa9b06f8.md) · *ft*
+- [Ruth Asawa’s astonishing MoMA retrospective draws drama from the everyday](aeafcc03-39ea-4284-a9ad-c5fd40c1036d.md) · *ft*
 - [US government debt burden on track to overtake Italy’s, IMF figures show](34194bfa-b8ea-4301-8212-a554ee721aeb.md) · *ft*
 - [Home tech to soup up your dinner – and your security](2e6fede1-c1a1-4cf8-8e94-4401d608f156.md) · *technology*
+- [Dutch voters eye return to centre after far-right experiment fails](1275e453-a06d-462f-8090-570831ad9611.md) · *ft*
+- [Meloni’s €13.5bn bridge to Sicily hits resistance from auditors court](462157f6-6c6d-4e9c-af4f-4c44a038b816.md) · *ft*
 - [Saab ready to open plant in Ukraine for Gripen fighter jets](9ab0fdf7-3524-4fb9-a0fa-656ce8209ffe.md) · *ft*
 - [The AI rollout is here - and it’s messy | FT Working It](0434c905-dc57-460c-8cbe-de0c7b713ca4.md) · *technology*
 - [Transcript: The stage is set for high-stakes Trump-Xi meeting](81c211c3-f78a-4feb-b328-8de9d7addb75.md) · *ft*
@@ -41,22 +52,29 @@
 - [Lithuania warns it will shoot down suspicious balloons from Belarus](19b17f8c-600f-4e5c-a1f0-f8115891d839.md) · *ft*
 - [How to jazz up your lunchbox](b8b57d93-8bae-4504-aabd-4babf8133cd9.md) · *ft*
 - [EY’s partner pay rises 9% to £787,000 as UK accountants face tax raid](3b0860f5-a824-4d21-9e01-8825f340c02f.md) · *ft*
+- [Wretch 32 brings a rap epic to the National Theatre](ac3a522c-92a4-4ee8-888b-eb2ad80da308.md) · *ft*
 - [Ask an Expert — Will China win the AI race?](af1a6ce3-b0ab-41cc-9b52-3e0a11641f20.md) · *technology*
 - [The Age of Extraction by Tim Wu — an urgent, pessimistic take on the dominance of big tech](e1342a2c-c778-47a7-96f9-0a0fef853bbb.md) · *ft*
+- [Bank of Japan to delay October rate rise](537c2efe-cd0b-46b7-905d-9b5cd9184ec3.md) · *ft*
 - [A desire for the deal is overriding Trump’s tantrum tendencies](a2f37935-f53d-4645-ae8a-14a093ef4b21.md) · *ft*
+- [JPMorgan’s ‘America First’ fund launches with investment in gold miner](e6a6a44f-bd58-4eeb-bbd8-2255a8cdccbe.md) · *ft*
 - [Trump, Xi and the danger for Taiwan](f2de89a3-0604-47bf-bd3e-d301e48855c2.md) · *ft*
 - [World’s oldest president re-elected in disputed Cameroon vote](ce0912fa-0040-4523-ac13-860690777ebb.md) · *ft*
 - [Private loan credit ratings may be ‘systematically’ inflated, warns BIS](9d1f4e49-5edc-4815-9efb-d4ef41756d72.md) · *markets*
 - [How do we reclaim civility and democracy?](c505c3f2-0691-4669-b33e-1f15aab29066.md) · *ft*
 - [Argentine bonds and currency surge after victory for Javier Milei’s party](af4472e0-c0a3-4dca-bb29-bab4f969b624.md) · *markets*
+- [Chess: Daniel Naroditsky’s final games included a classic victory against a world title candidate, but also a troubling defeat](7328012b-d6e6-49fe-b382-db7208641b76.md) · *ft*
 - [Keir Starmer’s visit to Turkey overshadowed by espionage row](586d13ff-00fa-4ef4-82c0-f3f183509895.md) · *ft*
 - [Apollo and KKR inject $7bn into Keurig Dr Pepper](b06df62e-be80-41cf-baf3-8cdc2d7573b0.md) · *markets*
 - [Helping you through the big new BIS insurance report](719bfa1d-1cdb-4c7f-a342-2de55e10a63b.md) · *alphaville*
 - [How a high-end Chinese electric-car maker lost its charge](da27eb9d-21dc-432f-9d23-d668c55e1b72.md) · *lex*
 - [US companies strike $80bn in mergers as Trump boosts dealmaking](2ab682c1-178b-4417-9add-b3337b2a702c.md) · *ft*
+- [Fastballs and free trade: the Blue Jays take on the US in the World Series](f4def94c-5ee7-4ea3-8b51-359b85baae56.md) · *ft*
 - [Blackstone hires Apollo’s European buyout boss](b361827d-be79-4e07-8f7a-4535806a6411.md) · *markets*
+- [Gold falls below $4,000 an ounce as market ‘froth’ subsides](d6c040ca-c885-410b-a6b5-9de5205bc456.md) · *markets*
 - [And the FTAV chart quiz winner isn’t . . .](2a78aa85-9dea-4be1-b172-921c6c11e449.md) · *alphaville*
 - [Nelson Peltz and General Catalyst lodge $7bn takeover bid for Janus Henderson](c13566b1-42c5-4309-b296-3e85fc0a3ae9.md) · *markets*
+- [Russia ramps up its military offensive in eastern Ukraine](05d7d28e-8e9e-49e6-844f-57009ba98a62.md) · *ft*
 - [Nigel Farage calls for parliament-led inquiry into UK grooming gangs](a9cf48bc-9b52-4a15-9b8b-38c6d2a9af58.md) · *ft*
 - [Belgium at risk of turning into a ‘narco state’, judge warns](48275e8c-140e-4126-9c11-4bbe2902fe28.md) · *ft*
 - [Ministers resist pressure to dilute core UK worker rights reform](943aca72-40d3-4b35-9806-c4413f60ebd5.md) · *ft*
@@ -69,6 +87,7 @@
 - [UK offshore wind budget puts 2030 clean energy target at risk, say analysts](13d6622a-5c2e-48f7-b1c9-dc537b4bb175.md) · *ft*
 - [Tom Hayes sues former employer UBS for $400mn](dc0e71a5-49e5-4a24-89d5-441dc38e619a.md) · *markets*
 - [Reeves faces £20bn hit to UK public finances from productivity downgrade](0e2de708-f7b5-470d-a716-93eb3b1ac174.md) · *ft*
+- [As Trump shuns Canada, Carney must mend fences and make his case in Asia](cf019ab4-e24e-4f6e-82ba-f24b4809aef1.md) · *ft*
 - [Javier Milei’s moment? Election triumph hands libertarian shot at reform](fbcf2af4-f4d8-4f8b-bd3d-cfe5265f5c8a.md) · *ft*
 - [China doubles down on industrial policy](e616344a-f372-4fec-9ae9-ef237a82ca1e.md) · *ft-view*
 - [Why China keeps winning the trade war](56862105-01ad-48ac-96bd-907fa5185ea3.md) · *technology*

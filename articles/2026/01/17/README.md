@@ -1,27 +1,65 @@
 # 2026-01-17
 
-23 articles · [January 2026](../README.md)
+61 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,270](67aa03f0-6593-4af0-9b54-1dad40e8db1f.md) · *ft*
+- [FT Crossword: Polymath number 1,370](5721d6fa-a20b-4f98-9602-5a84338bf6ea.md) · *ft*
+- [Letter: Reform UK — an investment proposition?](c6042d59-ec98-406f-8cab-d0bb202cba3b.md) · *ft*
 - [Correction: British government consultant spending](584c4b1f-ec8d-49e8-8938-82d96998236d.md) · *ft*
 - [Letter: What biology teaches economists about queueing](49b37ffb-8e43-4814-b1af-9dd7bc238f4c.md) · *ft*
+- [Letter: When Labour enlists ideas of Dominic Cummings . . .](4f3c2630-3c63-4384-a723-6c34931e8df7.md) · *ft*
+- [Letter: Recalling Sr Brid’s advice to my school debating team](57141100-e612-4985-821d-0c90faca9a25.md) · *gillian-tett*
 - [Letter: US groups pump-prime century-old oil dispute](d722212a-0ebc-42ba-9bfd-33fa97e14b87.md) · *ft*
+- [Letter: Rewilding gardeners still need to eat breakfast](c281a4b1-d6b0-4177-9a53-4f4b57308b0b.md) · *ft*
+- [Letter: Auden’s ‘Roman Wall Blues’](8ef24bad-5968-4a08-8faa-df77378c2c9f.md) · *ft*
+- [Letter: Tables can turn for disruptor technology companies too](b14e49c2-ee10-40b6-a00c-f4f8b119f32e.md) · *ft*
 - [Nvidia suppliers halt H200 output after China blocks chip shipments](02a3eb7c-684f-4e39-87b8-36e9595ef800.md) · *technology*
+- [Retail stampede fuels silver’s wild rally](46999508-88ee-470b-902b-177bacb374da.md) · *markets*
+- [Transcript: Can states stop Trump’s immigration raids?](7286d817-f9b2-4436-9a76-f367f69f41d8.md) · *ft*
+- [I came to Woolf Works a sceptic — now I can’t stop going back](d40f41e5-1171-4f52-855a-bc3d1d483133.md) · *ft*
 - [What Charli XCX did next](f6b99967-51f7-4f34-9062-833def4387f7.md) · *ft*
+- [Four blockbuster shows worth travelling for](fffd2bc7-3662-4e16-ab5f-2f17352990ed.md) · *ft*
 - [In search of deep winter on an Arctic road trip](7b33c8cb-1c2c-4f95-a34a-8c2d89507b55.md) · *ft*
 - [‘Great highs and thudding lows’ — Jay Rayner reviews Poon’s, the Strand](83ae2722-63e1-4707-81c0-088c0a8082ec.md) · *ft*
 - [The world has too much wine. What will happen to it?](0c2b7e45-3d2d-45c1-8e16-f5d117ea5df2.md) · *ft*
 - [Kim Gordon: from Sonic Youth to self-proclaimed ‘sociologist’](3135c5a7-2055-4cb5-ad5b-651f5097d1a0.md) · *ft*
 - [Filmmaker Park Chan-wook on AI, K-Culture and his Oscar-shortlisted No Other Choice](ee7e3750-91b6-4c9b-b5f6-01b1410bf105.md) · *ft*
+- [Giles Miller: ‘The house began to feel like it was waiting for us’](1340d2e7-bc6e-4d70-8e30-427f0997959d.md) · *ft*
+- [Would you take out weather insurance to protect your holiday?](cc1d3dc2-6c40-45fd-a7e0-0e296ada02e0.md) · *ft*
+- [Off the Scales — the impact of weight-loss jabs, from our bodies to the pharma sector](b66e49ee-dfbf-4a8b-8af7-6839dee6f276.md) · *ft*
 - [Upmarket tastes leave UK high street coffee chains out in the cold](f99c37cf-06c0-49c6-89f2-ce933cbd3fc5.md) · *ft*
+- [Have you already started skipping the gym? I don’t blame you](a15bf7f1-52fb-4e53-81c9-79894200a612.md) · *ft*
+- [Colin Davidson and the art of looking harder](0d863f33-8881-4df0-af56-aa8e1d57f976.md) · *ft*
+- [How much does the ‘single tax’ hurt your investments?](28ba4fb0-7b3e-4ef9-8486-39f7b39cab8e.md) · *ft*
+- [What rewatching ‘The Wire’ taught me about nostalgia for a lost America](0e8676f0-6f16-40f7-ab17-f7c35fac7b84.md) · *ft*
 - [Who won big in the FT’s stockpicking competition?](bcca292c-00b1-4e1e-bb59-1db2c4dfa3c3.md) · *markets*
 - [Without my fitness tracker I’d never have run so far. Or behaved so weirdly](effec92e-7191-43b1-ad61-f93839e63770.md) · *technology*
 - [Investors snap up defence and energy stocks amid geopolitical turmoil](c4343e37-1ef8-4c1e-a580-e9024737ced9.md) · *equities*
 - [The dos and don’ts of cooking with a cast-iron skillet](edc50e83-2e91-42bb-ba4e-766e2cc698bd.md) · *ft*
 - [Why has more Maga mayhem equalled ever-higher stocks?](7f0aa635-cfad-4d59-8a96-a926a4a01520.md) · *equities*
 - [Parcel delivery remains UK retail’s weak link](17ba6971-847a-4882-8510-cb2b31f8be1f.md) · *lex*
+- [The merit of a monstrous parent](0007a865-444e-48c5-9292-f3705dcb377c.md) · *ft*
+- [David Webb, Hong Kong corporate governance activist, 1965-2026](f5b0be6f-c26a-4abb-ba3e-81ee0cc4b0cf.md) · *markets*
+- [Afcon and the power of a footballing diaspora](9d47e4f1-b068-45b8-b94d-d6b9b1e221fc.md) · *ft*
+- [How to deal with a bad bonus](913d98bf-15ca-47b6-b1f5-71129a82eaef.md) · *ft*
+- [Which shade of yellow should you use this year?](e558a428-3d78-4c9e-aa14-20314c176558.md) · *ft*
 - [Monzo to hand TS Anil expanded role after investor backlash](7d4e11d3-f30e-4c33-bedc-908cf221cffc.md) · *markets*
 - [Brussels in move to bar Chinese suppliers from EU’s critical infrastructure](eb677cb3-f86c-42de-b819-277bcb042295.md) · *technology*
 - [Former Nato chief attacks Trump’s ‘gangster’ talk on Greenland](9dd480eb-5969-495b-b1fe-b108eb602e2a.md) · *ft*
+- [Who will prevail in the fight on the right?](304a3851-ebcb-43bc-b830-b0b0ab8f6621.md) · *ft*
+- [The right will want a United States of Europe](6dc7fea9-7f2e-44cc-a486-fa10791eb267.md) · *ft*
+- [Ugandan opposition leader Bobi Wine says he escaped police raid](1fb06497-c937-4d57-bb62-3649bb46bf21.md) · *ft*
+- [PGA Tour looks victorious in golf’s civil war](6fa6f59b-068f-4b6b-9301-73b1b1e1c3d0.md) · *ft*
+- [More than 5.5mn people in UK overpay tax to HMRC](2c8d4994-2326-4c0e-8655-000f11fb051b.md) · *ft*
 - [Chart of the Week: So the last shall be first](91314a3d-2bec-475c-a3c6-f210596102fd.md) · *unhedged*
 - [NYC may reinvest in Israel bonds in defiance of mayor Mamdani’s stance](0dad5c9c-3588-437c-90ca-3fcfb0f0e117.md) · *markets*
+- [Private credit investors pull $7bn from Wall Street’s biggest funds](8d7a9c3d-8e1c-40be-915c-7118c4946468.md) · *markets*
 - [Iran’s supreme leader calls Trump a ‘criminal’ after violent protests suppressed](7691f8fd-c5ca-4235-9d37-1fba1e917914.md) · *ft*
+- [China flies drone into Taiwan’s airspace for first time](4b73bf1c-76a4-426f-a335-de8528b24acb.md) · *ft*
+- [Ali Sha’ath: the new Gaza chief who must rebuild the shattered enclave](814f1ab6-31d5-4591-9c83-eeb328c1ea4e.md) · *ft*
+- [School economics class: How the UK ended up building the world’s most expensive railway](e1f8116a-872e-4d7f-92ef-de6e55133b64.md) · *ft*
+- [Rolls-Royce proposes multimillion-pound bonus boost for chief executive](d80b4a04-8c7f-46e2-acb7-cffc192e8b5b.md) · *ft*
+- [Trump to hit Europe with 10% tariffs until Greenland deal is agreed](60552052-78b7-4734-b398-efc87c1d4b17.md) · *ft*
+- [EU and Mercosur bloc sign trade deal after decades of talks](d894fa07-72a5-4081-8311-42127f20ab76.md) · *ft*
+- [Broad mandate of Trump’s Board of Peace sets it up for rivalry with UN](0ee79faa-86d3-4c01-a180-add6e164ac28.md) · *ft*
+- [Subscribe to the Financial Times](d95c5dbb-5863-4420-82a9-87242c62eb3a.md) · *ft*

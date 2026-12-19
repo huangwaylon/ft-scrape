@@ -1,40 +1,86 @@
 # 2026-02-18
 
-36 articles · [February 2026](../README.md)
+82 articles · [February 2026](../README.md)
 
+- [FT Crossword: Number 18,297](823db7f1-6c96-4272-bd6c-4a4196f2e16f.md) · *ft*
+- [John Lewis hands shop floor staff 6.9% pay rise](d9237b2d-c889-4fe0-bfd2-27d7029493dc.md) · *ft*
+- [Letter: The Treasury is having a chilling effect on regulators](841b34c3-fe40-4a45-996a-caf529261c9b.md) · *ft*
+- [Letter: A Mandelson data dump? I say ‘bring it on’](2419cb1a-16b8-4a41-8b78-5ce82403554e.md) · *ft*
 - [Beijing backs brain implant push to rival Elon Musk’s Neuralink](2c72c0e6-147d-4c53-9008-0d47cb63c085.md) · *technology*
 - [Perplexity drops advertising as it warns it will hurt trust in AI](6eec07a5-34a8-4f78-a9ed-93ab4263d43c.md) · *technology*
+- [Warner Bros tells Paramount to make an offer it can’t refuse](dca0cf5c-a155-4ede-a2ef-153d2e7261d6.md) · *ft*
 - [Artificial intimacy: The delusion machine](ee91dc0d-6db6-433c-8eec-31bdb0727f71.md) · *technology*
+- [JPMorgan plans branch opening spree as peers bet on in-person banking](6fd2489e-8bea-4a9b-9781-ef8f9e5a33d7.md) · *ft*
+- [Get ready to wrap – the pashmina is back](3e3ad883-d69b-4122-a991-b4a0f94fec1d.md) · *ft*
+- [The LA artists leading an ‘irresistible resistance’ against ICE](961ddca7-8c5d-4497-903b-4ab13197d9a9.md) · *ft*
 - [British beef farmers face double hit from changing climate](49aedd71-6e96-499d-904e-60b167697bdb.md) · *markets*
+- [US restaurants downsize meals to counter anti-obesity drugs and affordability crisis](8ba1cae7-957d-4e02-a707-14d501e146fc.md) · *ft*
+- [The private sector elite enjoying steak through Cuba’s crisis](abe8a14e-5270-4992-bdb1-e56b8bc74d70.md) · *ft*
 - [Synthesia's Victor Riparbelli: forget everything you know about video](26595ae7-a338-4abf-8b45-1f7e66e34694.md) · *technology*
 - [Eni plots return to oil and gas trading as it eyes rivals’ profits](e5460d73-f1d5-40f0-9ea2-1f5b43600067.md) · *markets*
 - [Brevan Howard’s crypto fund slumped 30% in 2025 amid bitcoin rout](8fc6edbb-adb8-46a2-84f4-e2b0bbc50aa2.md) · *markets*
 - [US copper problem is processing, not supply, study finds](4a81451d-76ea-46a8-9f26-b2e606782b55.md) · *markets*
+- [Gilt investors warn about ‘ruse’ to fund higher UK defence spending](7b75d557-feb4-4a1f-881a-7d52df7da7aa.md) · *ft*
 - [If US regulators won’t hold auditors to account, will the courts?](d45b7451-3967-453f-8e8a-8dc3354b5bc2.md) · *markets*
+- [Recipe: The FT Weekend editor’s go-to crispy chicken and rice](f29a923f-fc31-4a86-8f36-88f7f7d1e101.md) · *ft*
+- [The link between material and moral flourishing is real](1009e6bf-08ad-4b8a-9e14-b37b2d3d0468.md) · *ft*
+- [Hot property: five homes for sale in Rome](33ab60f1-fe61-4ec9-b250-82deeb0e645e.md) · *ft*
 - [Donald Trump’s AI push fuels revolt in Maga heartlands](0c9ec7b1-f9a6-41db-9493-3ff09f6943ef.md) · *technology*
 - [Europe’s creaking carbon tax is in need of repair](4a7e0077-1888-43dc-8516-dca5a17e32f9.md) · *lex*
+- [The art world’s next battleground? Ski resorts](899dd2e5-fae8-4d46-ad0c-81bc8aa9822e.md) · *ft*
 - [Global divisions over energy policy widening, IEA chief says](e12423f9-efbc-42f3-a048-c07bc079f004.md) · *markets*
 - [Why is the UK falling back in love with credit cards?](86b04bac-5720-41b8-9389-8d34a1f1c1cb.md) · *lex*
+- [How can I settle a boundary row with my neighbour?](0edc0754-b114-4377-bff4-4fa502bf9b42.md) · *ft*
+- [Brain drain is undermining America’s scientific edge](853db09a-312b-466e-940e-9680ca31daa6.md) · *ft*
 - [The truth about population decline](0ae26c7b-09ea-4c5c-b337-6db0c357c916.md) · *martin-wolf*
 - [Blackstone, EQT and CVC make offers for VW’s Everllence unit](ef4337b5-4bf7-495a-941f-5001ae60e5e0.md) · *markets*
 - [Church of England pension fund tempts an earthly reckoning](0cba44a0-2c3a-43cf-8ff7-99abec9d2949.md) · *markets*
+- [European airlines call for scrapping of Qatar deal after top official’s dismissal](22b90f79-7ccc-4caa-ba60-6b3a8e8b9d8e.md) · *ft*
+- [Christine Lagarde to leave ECB before the end of her 8-year term](30bcb221-700e-4643-9ed5-dd9432c5be7c.md) · *ft*
 - [Sequoia leads $1bn seed round for ex-Google scientist’s new AI lab](dffe72d0-4064-4412-8ebc-50198a30d40e.md) · *technology*
 - [German drone maker Stark faces political backlash over Peter Thiel links](362b5f64-a773-4901-9c97-cfd31f2ae89f.md) · *technology*
 - [Hollywood’s $108bn cliffhanger](b51f06bf-3430-4777-a13a-3aa5a769fdcd.md) · *technology*
 - [Carmakers to win reprieve in £11bn UK motor finance redress scheme](bc45946e-3751-402c-94b8-947d2fc41717.md) · *markets*
+- [Transcript: How a private equity pioneer lost its grip on the market it invented](dd546473-8edd-4a3f-8aa5-b97716c4a64c.md) · *ft*
+- [US and Japan unveil first mega-projects under $550bn deal](96bc9b3d-150d-4a21-8be9-29bdf45695af.md) · *ft*
 - [Flipping out over the latest attempt to change sovereign bond contracts](18ffe41e-ef7c-42cc-85c1-6f1161b1d4c3.md) · *alphaville*
 - [The software sell-off, part II](4f5a87f6-4461-4132-9795-27bd628dd1d3.md) · *unhedged*
+- [UK inflation falls sharply to 3% in January](5425e44c-8760-4639-9305-2038de8825a9.md) · *ft*
+- [Glencore seeks big-ticket deals after Rio Tinto megamerger collapse](91bec70b-ccf5-4b8b-adc4-98dfe48424c9.md) · *ft*
+- [BAE sales hit record as government military spending rises](4de5c6c6-f20a-4793-9b8d-29def9ad27d2.md) · *ft*
 - [FTAV’s further reading](22b20373-d3ad-4feb-a347-98b69c50ddef.md) · *alphaville*
+- [January inflation data sets UK on the path to hit target in April](574a0568-cb15-4053-b667-f7a520e13c64.md) · *ft*
+- [You cannot sustain high youth employment while raising hiring costs](e48d849c-e4f9-46e6-b15d-c65f424391a0.md) · *ft*
 - [KKR and backers lose more than €1bn in pandemic-era bet on Raleigh bikemaker](acd62c0a-7c99-4864-9d77-f94b66664bda.md) · *markets*
+- [Bars, beaches and bravery – musician Yasmine Hamdan’s essential Beirut](d4591735-d080-44a0-a713-6ccccfaff4d3.md) · *ft*
 - [Australia’s social media ban is a high-stakes experiment](45ed555e-4f14-4b86-8de7-69b8d6a388ec.md) · *technology*
 - [Senegal has a mystery Togolese bond bid](b009e795-617e-4964-af1a-9339936d8e95.md) · *alphaville*
+- [Cricket legends join outcry over Imran Khan’s health in prison](144adeac-724b-487c-b866-ce3c3aeffc5a.md) · *ft*
+- [Six shows to see in Los Angeles during Frieze Week 2026](3f53db66-807d-4f6e-9625-aee6fdc706a1.md) · *ft*
+- [The great mass-market migration by big-name designers](c7617f8a-5983-46a1-968c-762fb6742093.md) · *ft*
+- [‘Not all ultra-processed foods are the same’ — what next for the food industry?](403a997c-a15e-46e3-8c82-9a9b2c72be63.md) · *ft*
 - [Mark Zuckerberg overruled 18 wellbeing experts to keep beauty filters on Instagram](0c6d8ff6-f207-431b-bfb9-1d8b42bb4b6d.md) · *technology*
+- [Europe should treat energy security as defence policy](f9d1402f-0ce0-4c68-8a4d-46c85ba0fed7.md) · *ft*
+- [Maga will regret embracing Europe’s hard right](0baf4e30-3501-4aec-a189-5c49e40908aa.md) · *ft*
 - [Warner Bros battle would be so much simpler in the UK](ad455cd8-5da5-48d7-8926-f49895e9d076.md) · *lex*
 - [Palantir CEO Alex Karp has his head in the clouds](92c3beda-3cb9-4a3b-8563-f869c32bce59.md) · *alphaville*
+- [The relentless rise of liberal tax Nimbys](776ac084-39ae-484e-8848-d6b2a40db3eb.md) · *ft*
+- [UCL students win £21mn over Covid disruption in watershed UK settlement](a0cfc270-4dcc-46a6-a87d-6f002f889ca2.md) · *ft*
 - [Financial Groundhog Day came late this year](2481ab65-831b-4933-9393-42d6e40fa2a2.md) · *alphaville*
+- [ECB succession: the runners and riders](a5ccd82c-e375-4062-af92-88f6cc1e10c7.md) · *ft*
+- [Liberty Global agrees to buy out Vodafone in Dutch joint venture for €1bn](d06635f0-1d8e-49e7-bd90-23922c493c20.md) · *ft*
+- [Warrington council asks government for £354mn to avoid bankruptcy](36b90dd5-9e5c-4636-b717-7b35f7b9206f.md) · *ft*
+- [Trump administration reverses move to block Moderna flu vaccine trial](700beae3-8ead-4833-840b-319de233ce9b.md) · *ft*
+- [New York Knicks owner explores split of basketball and ice hockey franchises](d1b61c16-b881-44fd-a587-79a14cc716e1.md) · *ft*
+- [Donald Trump adviser says NY Fed economists should be ‘disciplined’ over study on tariffs](731f8c9a-bb7f-4388-a551-e63ac6a20a7f.md) · *ft*
 - [Who pays for the US tariffs? The answer may not surprise you](c39db923-50ec-424d-bd8a-5bdc52fbf32b.md) · *alphaville*
 - [AI fever sparks Raspberry Pi meme stock frenzy](824aa5e3-e86f-4da4-bde9-bb705d6ba20e.md) · *technology*
+- [Apprenticeships get a glow up](b5a76fc6-d26d-476f-ba7b-9d30c457a43c.md) · *ft*
 - [Does ChatGPT think you’re Welsh too?](0c91cdce-ddf9-4c1c-9171-395ccf56573a.md) · *technology*
 - [Saudi Arabia’s AI venture Humain invests $3bn in Elon Musk’s xAI](c3b9036e-f385-4b13-9cb0-d12f5848caba.md) · *technology*
 - [An old party touts a new beginning in Bangladesh](ae48e0a3-4947-43b2-a04f-e7550ae54c93.md) · *ft-view*
+- [Trump renews attack on Starmer’s plan to cede UK ownership of Chagos Islands](06e5f12f-f6aa-4a8a-86f8-7f1b2cea3610.md) · *ft*
+- [Texas town blocks ICE detention centre in backlash to Trump crackdown](ec6f2b95-690d-496e-a5d7-376ab4cf15f8.md) · *ft*
+- [FirstFT: Wall Street’s long-hours work culture returns to the spotlight](9f82858d-b461-4c77-8865-bd538c325ccd.md) · *martin-wolf*
 - [When China is chic, European luxury brands should worry](f8399189-35e7-46b6-ba81-68812b68eb94.md) · *lex*
+- [Canada’s Liberal Party inches closer to majority as third Tory MP defects](6796582c-4315-41cd-8a36-8e6b786beaa8.md) · *ft*

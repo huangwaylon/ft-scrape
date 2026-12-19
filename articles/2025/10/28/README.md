@@ -1,16 +1,19 @@
 # 2025-10-28
 
-86 articles · [October 2025](../README.md)
+100 articles · [October 2025](../README.md)
 
 - [Girlbands Forever TV review — a nostalgic trip through the golden age of girl groups](c320f3d9-509d-4c1f-806b-3105951e57e1.md) · *ft*
 - [Lukoil unveils plans to sell its international assets](774be10a-e53e-4f48-ac92-33ac99109e44.md) · *markets*
 - [What is driving the world’s best-performing stock market?](3c4778b7-e84b-45a8-ad9f-8c4debecfb9d.md) · *equities*
 - [Indian stock markets near record high](cf378dcc-1efc-4b40-9537-5e8df0bb2926.md) · *ft*
 - [Donald Trump and Sanae Takaichi promise ‘golden age’ for US-Japan alliance](84e962b4-c8b1-43b6-9fc1-c040808fd703.md) · *ft*
+- [Markets surge on Argentine election results](395d26c9-2f4f-4b86-9e80-65ed2d5ab0bc.md) · *ft*
+- [Catholic nationalists are on a collision course with the Vatican](865c6a81-dc09-40b4-a986-e664c5812de1.md) · *ft*
 - [Inside Rome’s catacombs, a hidden world of history and faith](a63d33af-74b0-4a3c-a398-54f4414108f2.md) · *ft*
 - [HSBC warns on wider risks from private credit blow-ups](611b8dd2-1f46-4d6d-b583-6701700f8b60.md) · *ft*
 - [$100bn stock swings expose ‘fragility’ beneath Wall Street rally](e4b22a0f-2584-47b5-b476-dbd481066d14.md) · *equities*
 - [Why is everyone talking about denim?](e8ff36ed-c549-43b2-bca8-0ad0fe766b71.md) · *ft*
+- [Rachel Reeves’ tax plan could benefit US law firms over UK rivals](c13695ff-c211-4a01-a1ff-a1f6e6540420.md) · *ft*
 - [Home sweet dome: the Moroccan house where Moomins meet Star Trek](1ce4f99d-4028-402f-9b44-3e2b2924674c.md) · *ft*
 - [Apple tops $100bn in services revenue even as legal risks grow](3687fab7-3aea-4f81-9616-ed3d1f7be5b8.md) · *technology*
 - [BT explores new mobile brand to take on budget rivals](05f2f64c-0e20-4268-8cba-dadf08940bf2.md) · *technology*
@@ -18,6 +21,7 @@
 - [Kirkland & Ellis trains lawyers on communication style after investor tensions](ad10900c-7c07-4760-8fa9-d056e3e85838.md) · *markets*
 - [Eight ways to boost your brain](72fe88d8-574b-48d6-9821-7c92802d1cd6.md) · *ft*
 - [Will Trump push south-east Asia towards China?](4d72bb29-2d61-44bd-ae55-cd18eee83b41.md) · *ft*
+- [British crypto company KR1 plans LSE debut as UK warms to industry](59c67f2d-90a5-453d-bf3c-416493d60372.md) · *markets*
 - [Italian pacifists stymie Europe’s plan to boost ammunition production](eb999324-d1eb-41b3-871f-f9d984ecff93.md) · *ft*
 - [The Topgolf twins bring AI to the pool table](b3575b29-49f2-48aa-957e-956ce185ffc1.md) · *technology*
 - [Federal Reserve preview: rates to fall on Wednesday but December’s cut less certain](c6a75a77-2a20-483e-b3ed-671a6d67736e.md) · *ft*
@@ -27,6 +31,7 @@
 - [Big Tuna dives into London’s small IPO pond](4d8b16bb-9aec-47bc-b316-7e22976f3b8e.md) · *lex*
 - [Boris Mikhailov’s Ukrainian Diary is far more than a documentary show](db291fab-3f69-42ed-b897-d6b2f08f3b02.md) · *ft*
 - [Lessons from success: how job prospects improved for the young](a749c297-a707-4958-9088-6ebbe659ccd2.md) · *ft*
+- [China will ‘save’ European auto jobs but devour rivals, warns ex-Stellantis chief](555499db-9ea5-45df-949d-20321556eee3.md) · *ft*
 - [Federal Reserve nears end of QT amid signs of stress in money markets](3c8e1d44-6156-4cbe-86fb-b45c66881cea.md) · *ft*
 - [How OpenAI’s $1.5tn deal machine works](bc2a018a-61e3-4d46-b2e4-67c4bd9cada3.md) · *markets*
 - [Transcript: Markets surge on Argentine election results](452eb286-b6fa-466d-8c8a-f49f7b5c59e3.md) · *ft*
@@ -39,10 +44,13 @@
 - [Venezuela suspends Trinidad gas deals over US military build-up](8d42900e-6bb2-430e-9495-34f7dc138832.md) · *markets*
 - [Letter: How property tax could incentivise downsizing](34c9cbfb-5cd4-486c-a323-e90810566d9e.md) · *ft*
 - [Letter: Africa’s transport sector needs multimodal approach](5e5e2c00-51a8-4e32-8e28-5844bf482829.md) · *ft*
+- [Letter: Road density depends on the statistic you choose](e15081fb-ad98-465b-985c-5e6ff5a27148.md) · *ft*
+- [Betclic owner buys controlling stake in German rival from CVC](1c5217c0-1141-4db4-ab25-f2311712400b.md) · *markets*
 - [Letter: Novo Nordisk’s board revamp tests UK governance standards](2822e941-02fa-444c-8980-038d753e5ba1.md) · *ft*
 - [Keurig Dr Pepper’s private equity shot goes down smoothly](27c80aad-f1bb-48d7-945a-d71fdb002034.md) · *lex*
 - [Nexperia faces ‘existential threat’ after Dutch seizure, Chinese owner warns](fb37b510-8039-4a84-88be-98a74cbbc8c8.md) · *technology*
 - [Correction: Canadian advertising campaign](520e3a83-446d-443c-a20a-af2dae80f7c2.md) · *ft*
+- [Correction: Public Accounts Committee statements](669ead60-5605-4198-a683-d6006b8cf316.md) · *ft*
 - [Amazon to axe 14,000 corporate jobs](106a0ea2-5f76-47c3-b1d6-c6b425b556fc.md) · *technology*
 - [Labour fury at OBR is understandable but misplaced](f1b53cb4-ba83-4b0a-a8f3-65ffab93b299.md) · *ft*
 - [Barclays strikes $800mn deal in bet on US consumer loans](47782937-39d2-42a5-b684-2099a8362e2c.md) · *ft*
@@ -63,6 +71,7 @@
 - [Trade’s contribution to UK GDP ‘stagnated’ since Brexit, warns WTO](8f4d0f1a-599c-4617-a4d6-21ac8736109c.md) · *ft*
 - [Scottish government’s bid to break up rural estates ‘too complex’](cfbbb5eb-5593-40e7-a626-acae44e7d296.md) · *ft*
 - [OpenAI restructuring pushes Microsoft’s valuation above $4tn](74d537c6-bd80-4797-9897-3d5455dfc414.md) · *technology*
+- [Wizz woos business travellers with empty middle seats](b9500185-ec58-4d64-8028-9a7b60b7a1f1.md) · *ft*
 - [British Council ‘selling everything it can’ to survive](af61e4ce-5d10-4300-a84b-1da18dbb2225.md) · *ft*
 - [Apple joins Microsoft and Nvidia in elite $4tn valuation club](cac347b9-279f-4652-9b42-4f01f3b8f040.md) · *technology*
 - [Donald Trump floats Treasury secretary Scott Bessent as new Fed chair](5344084e-3254-4c8c-9ca5-c30447a30d61.md) · *ft*
@@ -81,9 +90,14 @@
 - [From opioids to tainted talc: how Johnson & Johnson lost the trust of consumers](adfffb7a-6a3a-410d-9f8a-fc835d99f26a.md) · *ft*
 - [Big pharma’s scramble over patent cliff will be costly](6a9cb644-e56c-425a-a8d8-45c8eb3f65b6.md) · *lex*
 - [Elon’s antics may have cost Tesla more than a million vehicle sales](2d304a41-d070-4646-8d26-8bfdc451f90b.md) · *alphaville*
+- [Kemi Badenoch warned against turning Tories into rightwing populist party](d6c898de-4fa6-4a66-9af5-d040bfe566cb.md) · *ft*
 - [Venezuela’s creaking military prepares for US strikes](34cc5b3f-881b-4da5-8090-9f433d7a1c8a.md) · *ft*
+- [What could still swing the UK fiscal forecasts for Rachel Reeves?](04ecd7dd-c9ec-4b4d-86b4-2ef826d1595c.md) · *ft*
 - [Britain needs a bold Budget, not just another balancing act](79a9b927-5027-4169-9f5f-12fd1f4f97b6.md) · *ft-view*
+- [What’s on Vladimir Putin’s reading list?](4a790549-8418-4202-9131-55c1f553f61f.md) · *ft*
+- [The vigorous nods of Bessent](e36c0c52-0259-4391-a0a2-bf9c64f8957a.md) · *markets*
 - [What links the Trump crypto empire and a Lancashire-based flooring company?](cb770b18-cd5f-4010-b0f1-bf1d6bfb85d2.md) · *alphaville*
+- [Afghan refugee arrested after fatal stabbing in north-west London](19e11098-0e24-45e7-9e49-a6d2e7709f9f.md) · *ft*
 - [Death toll rises to 119 in Rio de Janeiro drug cartel bust](ca13d397-5e11-4973-9743-7f6d8c0806c4.md) · *ft*
 - [FirstFT: Trump and Xi prepare to meet](09b70978-61b1-459f-9916-8c5cd81acb42.md) · *ft*
 - [UK vows to end illegal gig economy work for migrants](01d92b49-4c13-45ff-8da8-961a1d8cb703.md) · *ft*

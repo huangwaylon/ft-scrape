@@ -1,6 +1,6 @@
 # 2025-09-23
 
-129 articles · [September 2025](../README.md)
+144 articles · [September 2025](../README.md)
 
 - [Flights disrupted as Heathrow struck by cyber attack](eef3d280-0fa3-4808-aae2-59e5daa83012.md) · *ft*
 - [Correction: transposed names](6e637b2f-b94b-49df-b7e5-03c43127b640.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Missing from the missives on rival constitutions](e802d2af-6143-4dda-9a80-381e274d85c5.md) · *ft*
 - [Nvidia and OpenAI are mostly performing for the algorithm](feb2fcb9-9f21-4129-8fbb-597d3c91d661.md) · *lex*
 - [Letter: Arts should again be at heart of the school week](e648441a-875d-4c94-baf0-31010f24e743.md) · *ft*
+- [Letter: UK choice — boost oil and gas imports or ramp up renewables](ed9aa987-dd2b-4c0f-93d6-ed39be505bdf.md) · *ft*
 - [Not quite a death knell: India’s tech sector and Donald Trump's new H-1B rules](0c4d9ad0-3eaf-4f36-bbde-106b73b65edb.md) · *ft*
 - [Oracle’s leadership shake-up](78b41c6f-03f7-4f42-b052-dbf7441b54b2.md) · *ft*
 - [Jemima Kelly: why I joined a witches’ coven](73b1aa73-62fb-455b-b74b-30916b1d94e9.md) · *ft*
@@ -42,16 +43,23 @@
 - [France’s recognition of Palestine lays bare EU faultlines on Middle East war](2ae29821-6e9e-4da1-b5b1-8ce574bbaab2.md) · *ft*
 - [The hidden cost of China’s vast web of industrial policies](be774b0f-95d3-4ac3-b6a5-efcc592258dd.md) · *alphaville*
 - [Cash allocations are not as high as they look](b4a31b77-5bf1-45a3-8b46-8b2b8615f685.md) · *unhedged*
+- [Super Typhoon Ragasa heads for Hong Kong and China’s industrial heartland](e65bd15e-663f-4097-a40e-6904a36f7bd3.md) · *ft*
 - [Denmark does not rule out Russian involvement in drone ‘attack’](531764c7-8a30-44a4-ba57-fae6063007a6.md) · *technology*
 - [How Argentina’s Javier Milei lost the markets and turned to Donald Trump](e5e314d0-31cf-44e0-9167-63a787baac47.md) · *markets*
 - [Reform’s unprecedented plans to redefine belonging and citizenship](0e29224f-9d06-4315-a89f-e334ffbc6d39.md) · *ft*
 - [US lawmakers urge greater military dialogue on rare China visit](ed2882c0-21c1-423a-ae86-e7e780f7242d.md) · *ft*
+- [UK set for highest inflation in G7, says OECD](387b0a47-77ae-455e-bad7-b952c76861f7.md) · *ft*
 - [Federal Reserve has room for three more rate cuts as US growth slows, says OECD](d264df16-58ce-43da-8fff-d70e6584b9a1.md) · *ft*
 - [UK business activity growth undershoots expectations](5a939f6c-799e-4960-90bc-22cf2d5ec2ff.md) · *ft*
 - [B&Q owner Kingfisher confounds short sellers with strong sales growth](15cd70eb-c0dd-44e4-b625-d35a5b25306b.md) · *ft*
+- [Eurozone business activity grows at fastest pace in 16 months despite French weakness](19b31f30-2265-4f91-8b6b-d882445984be.md) · *ft*
 - [Five new books on great filmmakers](f83d661b-af22-48c6-8f2a-06c180abce77.md) · *ft*
 - [Donald Trump’s controversial campaign to deport migrants to Africa](5d7d1812-18c5-47d6-9070-4216c83b8f42.md) · *ft*
+- [EU targets Apple, Google and Microsoft over online financial scams](27c7e693-72c3-41a7-aac1-3bc449ffa2c2.md) · *technology*
+- [European nations to lobby US over postwar Gaza plan](b86fb491-66a7-4cfd-aa89-1f885620f171.md) · *ft*
+- [Community cru: the urbanites making wine in their back gardens](64eee0a4-cd4e-4e96-8587-7853f40195eb.md) · *ft*
 - [Everything we saw at London Fashion Week](f723df0b-7adf-4182-bd9b-b2a26eddb69e.md) · *ft*
+- [Does Donald Trump want control of Venezuela’s oil?](03cb69bf-2c55-497d-ad07-2ca40ec6bfcd.md) · *markets*
 - [UK resists union calls to help Jaguar Land Rover’s supply chain](4982ac5b-2cd9-4c62-81a0-e8a44ad2c504.md) · *technology*
 - [UK tells patients to ignore Donald Trump’s advice on paracetamol](81b00ea0-273a-4a6d-b3d3-9e84a66dad8f.md) · *ft*
 - [Dovish Federal Reserve moves could make a frothy US market frothier](e2be357f-2cbc-4c08-a761-9578cdd3e0a6.md) · *ft*
@@ -64,6 +72,7 @@
 - [US floats ‘large and forceful’ financial intervention to support Argentina](dd857190-73e9-44d3-944c-35f9840e3fca.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](051071f0-5192-4851-a5eb-84b6b65dd14a.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](070843d3-b13c-4d21-8a95-4e83a067bf5f.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](120634ba-586f-4d9f-a3d2-e0e63fe3c84d.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2960a8d5-0d0d-4486-926d-e20cbfed3d84.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2d493d09-aa60-4b3e-a543-be690a113c4c.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2d774f38-0cb1-4305-8737-33878722525d.md) · *ft*
@@ -77,6 +86,8 @@
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](4c0f82e6-686a-4ab1-b01d-e7701a27bd43.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](4fa7003d-9963-425f-be54-de7aaf2dd266.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](59f25b3c-f3c4-463a-8a0e-000a1b7634b1.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](5af9c58c-fd63-4299-aee1-2c87abedb5f1.md) · *ft*
+- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](62228694-cc8a-4c12-9823-0483a8156102.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6798ef04-96b4-4b39-a045-d36f6289cade.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6b6c2d00-a70b-4de8-a266-631bd1546592.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6db4d691-372b-41fb-827d-ba768ca1032b.md) · *ft*
@@ -119,14 +130,18 @@
 - [Eli Lilly boss brands UK ‘worst country in Europe’ for cheap drug prices](a271edb1-08c1-4202-98bc-4485a0339926.md) · *ft*
 - [Autism has no easy answers](72fa4324-1ecb-48f2-b01f-3bf7c8c45483.md) · *ft*
 - [Poland restores China’s main overland trade route to Europe](2ea0aaac-16c8-4754-8266-2e296b6bf853.md) · *ft*
+- [EU fingerprint scanners will not cause delays, Eurotunnel boss says](635eae4f-0051-45e2-a388-1ce5bce2257b.md) · *ft*
 - [Donald Trump assails allies over migration, energy and Ukraine](342cbe8a-f95a-4d5a-a824-524388bc6de9.md) · *ft*
 - [Trump’s self-defeating move on skilled worker visas](6f3859e7-9e45-468c-b15d-e865850fa713.md) · *ft-view*
 - [Booker Prize 2025 — established Gen-X novelists dominate the shortlist](e73fcce0-4bed-4160-9ec9-9470451c5ad7.md) · *ft*
+- [Booker Prize 2025: the shortlisted novels reviewed](ee39157c-519e-47e6-b5bb-512db5cc26e0.md) · *ft*
 - [Hedging the dollar](5666fd63-ccd7-41ee-aef8-2753165b953e.md) · *markets*
 - [Iran rules out negotiations with the US on its nuclear programme](8f168492-574e-47cc-acd1-c7979ba663ab.md) · *ft*
+- [Tennet Germany to raise up to €9.5bn from sovereign funds](f9239c60-a02f-4f62-a87b-0ccd4284e115.md) · *ft*
 - [OpenAI expands Stargate AI project with five US sites](9b6c7db8-9a14-4261-9c18-38ec84d869a0.md) · *technology*
 - [Inside Disney’s decision to bring back Jimmy Kimmel](0b6390d3-818d-40f2-9d3a-2fbf36d65f45.md) · *ft*
 - [FirstFT: Jimmy Kimmel hits out at ‘anti-American’ threats to free speech](7cb3c523-11ee-47df-8bc8-658190a09227.md) · *ft*
+- [Donald Trump says Ukraine can win back all of its territory seized by Russia](f36d52e4-29d2-491f-80ad-faa12ecc7845.md) · *ft*
 - [Starmer’s Number 10 media operation undergoes fresh shake-up](2523e874-ff10-45bb-939b-94fca35faf2f.md) · *ft*
 - [FT Crossword: Number 18,169](d5be87e5-792f-4525-8a55-a7b906c5eccf.md) · *ft*
 - [Tether targets $500bn valuation with $20bn private funding round](0739f8fc-4cfc-48e5-910b-f5375fafce8e.md) · *markets* (technology)

@@ -1,17 +1,46 @@
 # 2026-03-14
 
-13 articles · [March 2026](../README.md)
+42 articles · [March 2026](../README.md)
 
+- [Letter: What about a sauna after church on Sunday?](07d9f9d4-f7da-4762-a0ac-4cd7a7fd2c01.md) · *ft*
+- [Letter: Why verbosity defines the chatbot’s response](a0a7892a-f247-4fc4-bf47-c87da6416c24.md) · *ft*
+- [Letter: Mother’s dinner parties prepared me for life](2e2a36c4-a705-4144-905b-253c2b64874c.md) · *ft*
+- [Letter: Sleep deprivation: not just an issue for junior bankers](a37a5e41-9918-4870-a85f-605c8ea1febf.md) · *ft*
+- [Brazil blocks visit of Trump official to see jailed Jair Bolsonaro](21200555-302e-417d-976e-7cf4ae21876d.md) · *ft*
+- [Trump adviser calls for US to ‘declare victory and get out’ of Iran](a85cb6eb-4b83-48bc-be34-fb76ef5989c3.md) · *ft*
 - [Oil prices in the driving seat as energy shock upends global markets](527d5101-83fe-4f03-a19f-825b73d96c68.md) · *markets*
 - [Artificial intimacy: How to fall in love with AI](889bc0da-5d30-44c8-aade-a9896442fed6.md) · *technology*
+- [How to live the superyacht dream in the Seychelles — for a fraction of the price](3c7a5f74-2346-4ce0-8e82-0cde26cc0d43.md) · *ft*
+- [South Africa finance minister rejects calls to bail out Johannesburg](9b673228-7d54-4663-8aa3-912ecdcb8108.md) · *ft*
+- [Is your Isa strategy up to date?](410f1901-c6aa-434f-a78f-7bfb46c9d7d3.md) · *ft*
+- [Give bigger tax breaks to arts donors, Tate director says](5dd318f8-f76b-4486-add6-8c889a81f505.md) · *ft*
+- [What to do when you own more wine than you’ll ever drink](bea4e545-4e09-4d4d-b699-4fe878b69469.md) · *ft*
 - [How to build a defensive Isa](dab7c39b-9ebb-434b-a1f6-56608d894752.md) · *markets*
+- [Modern professional: how to dress for work now](cedd1f62-55c8-42c8-ab79-d629735d1c9b.md) · *ft*
 - [Deepfakes, wigs and the war on truth](185b3af5-beb4-46fa-a56d-770ce9df55f2.md) · *technology*
 - [AI is dressing up greed as progress on creative rights](48532284-9244-4ee6-be46-f3bde22b7232.md) · *technology*
 - [UK ‘home bias’ drives surge in Isa millionaires, say investment platforms](da167042-3ecf-4356-a6a8-0376e9ad860d.md) · *markets*
 - [Pinterest’s mood board should include a potential sale](9c6d5e93-eab9-420a-b63f-e87d4cf4011a.md) · *lex*
+- [The Noma affair will leave a very nasty taste in the mouth](f3ddd341-ef63-45f9-93b9-3f8aa9280a20.md) · *ft*
+- [House & Home super-prime property special 2026](ee56ab1f-4f59-4287-8179-9a166762841e.md) · *ft*
 - [Are markets being too complacent about the Iran war?](36474089-8b7e-4fc8-aa76-1643796a57d9.md) · *markets*
 - [Mobile internet blackouts hit Moscow as Kremlin tightens control](f9584377-f63f-48c1-ac16-f46450d8c783.md) · *technology*
 - [Sovereign AI is a bet on the economies of anti-scale](7938e68a-22f9-4e83-8f66-302fd8f94297.md) · *lex*
 - [Iran war risks global food shock as fertiliser supplies cut](10543c28-de10-4119-8a2c-8a264dce6539.md) · *markets*
+- [Transcript: The economic fallout of the Iran war](f4c6bbd6-1d08-4218-b95a-0de57ada8998.md) · *ft*
 - [Chart of the Week: Higher oil prices are just a short-term worry](8e847a0f-0133-4220-b33d-9fa0a1eb1023.md) · *unhedged*
+- [Where are the Houthis?](dbd87981-581b-4ede-93c8-853c252db025.md) · *ft*
+- [Donald Trump puts Japan’s Sanae Takaichi under pressure with call to send warships](f21ad35f-bfd2-4c48-929e-3bfc7e5a2d14.md) · *ft*
 - [US oil groups in line for $63bn windfall from Gulf war disruption](37d49e35-8d0e-4ea6-9db8-74183101f204.md) · *markets*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](1114b304-b161-44ba-b43b-564526cea176.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](162d8ce3-2278-4b8a-9a72-4b1bdc33d74c.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](3d5d3a18-d175-44ea-8f3e-07afdde7fd72.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](40a60262-a9cf-4584-af23-f38fed0bbb51.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](476f9b01-1e34-4c19-969d-c124f1417122.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](4b7051d5-0e1b-4d1d-aa26-8100711b4927.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](6b16aa87-c584-4ecb-92eb-f415094ba3ec.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](89be8e50-8efd-41e1-89b3-7c99b74db2d2.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](afe8ecc2-ad78-4693-b388-f36d8dfc6021.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](e2219fa5-c212-4dcc-980c-7605225e28a9.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](ed5c8fb8-3f09-4ac6-949c-6e6ec90cdfdf.md) · *ft*
+- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](f82990e0-664f-4212-b155-169bf2c84379.md) · *ft*

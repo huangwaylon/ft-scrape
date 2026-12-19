@@ -1,51 +1,83 @@
 # 2026-01-06
 
-47 articles · [January 2026](../README.md)
+79 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,260](cc952ff3-82ad-4d4f-8df9-f5f8b417037e.md) · *ft*
 - [Chinese brands boost new car sales back above 2mn in UK](f2dda545-8a2a-4247-8886-ff463ffeecc8.md) · *ft*
 - [Letter: Why AI’s growth impact looks less propitious](72a5d97f-e09f-4d3e-bbe6-2cb1acfae9ac.md) · *ft*
+- [White House seeks to reassure Republicans over Venezuela’s future](74be0d45-c755-48dd-af1d-6d4c8f297747.md) · *markets*
+- [India will grow in 2026, but will Indians be better off?](d3f3bc66-b920-4ccc-be81-1d83ee0bdcf1.md) · *ft*
+- [The investors eyeing Venezuela’s oil](5d76670c-398e-41b6-823e-264c1308ebb5.md) · *markets*
+- [Councils rely on ‘sticking plaster’ extensions to meet planning targets](10d39515-a3ff-42e6-aca9-6e8adf0ebe62.md) · *ft*
+- [Power grid jobs boom as UK energy shifts away from fossil fuels](281a5a46-b1a6-4ba3-868f-4745a0d2e1b0.md) · *ft*
 - [Telegram hit by $500mn Russian bond freeze](36a37387-cb71-4851-a56f-de2571d520d8.md) · *technology*
+- [My Top 10: A tour of Rome’s Galleria Borghese with FT art critic Jackie Wullschläger](2a077315-2ce2-4594-ba7d-94ff164f3b56.md) · *ft*
 - [Defaults on art-backed loans soar in struggling market](45b266f5-a16e-4656-a7cd-b7a1c08f1fea.md) · *ft*
+- [Italy and Pirelli try to end Chinese involvement in tyremaker](c81c84de-f746-4d22-bda2-8c43ccd8c8d7.md) · *ft*
+- [Germany’s baby gap turns childcare shortage on its head](0cc05817-2486-48fc-a52a-a61c6d89f1b9.md) · *ft*
+- [Big (and British) in Japan](b7d0ca51-ebfa-48a2-aee3-396a7ca43166.md) · *ft*
 - [Has Europe learnt to manage migration?](0bc942f9-8d8f-4ec4-9e48-aebe7e5a4412.md) · *ft*
+- [Return to Sarajevo: building a modern sanctuary in the once war-torn city](2d5aa4b9-0135-4a63-98a4-8515f35fd39e.md) · *ft*
 - [Heated Rivalry TV review — lusty gay hockey drama is red-blooded, hot-headed fun](bb18af48-49a6-46e8-8bae-e24b83bcbc23.md) · *ft*
 - [Threatening to strip someone of their citizenship is no joke](0e120e8c-e778-44da-93ff-688cf059b5a4.md) · *ft*
 - [Iran protests spread to neglected hinterlands](5743561b-ea2c-4eba-9494-3adda3513774.md) · *ft*
 - [London office shortage forces big companies to stay put](53363bf1-3431-4019-b3f2-302811853236.md) · *ft*
 - [Donald Trump’s Greenland claim leaves Europe struggling for an answer](c1c8abb1-5c09-46b0-a1d3-68341c4e5d98.md) · *ft*
+- [Showdown in Brussels over competition policy is nearing](2c9cc8e3-0662-4acb-b33e-4769e6a7f8ff.md) · *ft*
 - [Keir Starmer may want closer ties with EU — but will Brussels play ball?](0808d0cb-3104-4767-8d33-aa887d9963ae.md) · *ft*
 - [Railways are a fast track to the soul of India](7f8a30f1-dbe1-438e-9fc4-cc8e74fba6ff.md) · *ft*
 - [Economists favour either Hernández de Cos or Knot as next ECB president](be88bc07-9326-4757-9919-bec4b3058ebb.md) · *ft*
 - [Canyon founder eyes €1bn sales target for troubled bike maker](5b6e419e-cfd6-4950-9a1b-6337839c0cf2.md) · *ft*
 - [The long wait of María Corina Machado](018694dc-7123-4f84-83dd-2d6f4d8de933.md) · *ft*
 - [The problem with AI and ‘empathy’](ef7720f8-a6ff-40f2-9ed8-75617eed3e8d.md) · *technology*
+- [Eni and Repsol fight to recoup $6bn in gas payments from Venezuela](6cf5711c-021a-415f-b32c-8b8bf34a4c82.md) · *markets*
 - [Transcript: The investors eyeing Venezuela’s oil](7aa55b1f-35cc-4c63-b64a-04d53dc6151e.md) · *ft*
+- [The hedge funds playing Venezuela](608da30a-6c25-416a-976d-addb72968661.md) · *ft*
+- [Ukraine’s European allies pushed to make binding promises on ceasefire force](7e0b2f23-4959-43a1-a2d8-130b2650b928.md) · *ft*
 - [The outlook for IPOs in 2026: oversized and over there](d9c1929e-8a2d-4f98-8d3a-38fe789665e5.md) · *alphaville*
 - [FTAV’s further reading](8db03c91-5d2e-427a-860b-b51c83eb4b8a.md) · *alphaville*
 - [2026 predictions, part one](0b59249a-81c2-489d-b424-c15c16a1dd38.md) · *unhedged*
 - [Copper price hits new record amid concerns over supply disruption](e97fec7e-dc8a-4eed-8403-51677fd5da5f.md) · *markets*
+- [Singapore sentences British national to more than 6 years in Wirecard case](9f45f043-4138-48cd-a7ce-b7071b27e39a.md) · *ft*
 - [The short-term politics of Labour’s war on inflation](89451bc0-62a7-4c5f-9919-70945716a787.md) · *ft*
 - [China’s humanoid robots come out fighting](46d5a159-f6e5-4fd3-a08b-e58dd83ca0b1.md) · *lex*
 - [Who’s who at X, the deepfake porn site formerly known as Twitter](ad94db4c-95a0-4c65-bd8d-3b43e1251091.md) · *alphaville*
 - [Bridge: Be clear in your thinking as to why you have made a lead, and resist base temptations](5a13a03a-8658-4a7d-bd04-5ca0dcfd683d.md) · *ft*
 - [What is vagus nerve stimulation, and do I need to do it?](47eaf3fb-d5ec-499b-9d60-281d2d45206d.md) · *technology*
+- [From steel to guns: inside Britain’s newest arms factory](e46fd733-51fd-41ee-86d3-1e54dbc3e8f3.md) · *ft*
+- [China imposes export ban targeting Japan’s military in Taiwan dispute](de081a74-4556-4b6d-aaed-538629ad64e6.md) · *ft*
+- [Mexico risks Donald Trump’s ire with Cuban oil shipments](f04088c3-66af-4d7c-b5fd-df0e423bd837.md) · *markets*
 - [Ukraine’s military holds lessons for its postwar future](a073a1a2-a276-483e-b50b-32c271ca0ee4.md) · *technology*
 - [Inside Trump’s Venezuelan oil gamble](76d56ef6-fdb2-4e96-b142-d1885fa9c3f8.md) · *markets*
+- [Trump really wants Greenland](21f3f75e-9f98-4e23-88cb-eaca05dc16f6.md) · *ft*
 - [How to be a central banker in 2026](fccb8764-9c10-4fbd-af12-bf11e4272913.md) · *ft*
 - [Apple battery supplier takes on Chinese rivals in smart glasses push](2dd66552-681d-4104-b11f-231f27f5cfac.md) · *technology*
 - [A four-letter word that spells doom for Venezuela’s creditors](8736c258-a7f4-4cb8-8f81-1866648b57aa.md) · *alphaville*
+- [AIG picks veteran Eric Andersen as CEO after rocky succession process](f82c89db-b277-458d-8d88-185bc6d21a9e.md) · *ft*
+- [How world leaders are reacting to US capture of Venezuelan President Nicolás Maduro](7b984833-4330-46d4-90e2-e37493eb06d6.md) · *ft*
 - [Europe doesn’t need driverless cars](781c88b6-ec6a-4eda-8963-654391aa914c.md) · *technology*
 - [Accenture buys UK AI start-up Faculty in $1bn deal](a6513c46-5780-41d2-93e8-8b7a7a9dc280.md) · *technology*
 - [Investing in America Series: Los Angeles confronts its cost, climate and competitiveness challenges](89c42fbd-d74c-4b1b-8bf6-8a5afa7c332d.md) · *ft*
 - [Fund managers prepare for ‘reckoning’ in US tech sector](48d9c100-0ec6-4edf-9395-eb44879ea5c6.md) · *equities*
+- [Keir Starmer tells ministers to work ‘as a team’ amid leadership speculation](5ac7887e-9c29-4e21-9242-5a9e263156c5.md) · *ft*
 - [Versant’s stock market debut makes dismal viewing for Netflix](ad3f6902-042e-4ed2-8b5c-2441cfab8b9f.md) · *lex*
+- [Amgen swoops on UK cancer biotech in deal worth up to $840mn](44b0aee0-38c4-4e85-b36f-fa9592eacba9.md) · *ft*
+- [The best books to understand events in Venezuela](fc478b24-d1dd-480b-992d-ac43448a1830.md) · *ft*
 - [France and UK commit to deploying troops under proposed Ukraine peace deal](13b7cb47-3ec5-4542-a3c1-74badfb2b2b4.md) · *technology*
 - [US tracking oil tanker off UK coast linked to Venezuela, Russia and Iran](a699169a-983a-4472-ab23-54bceb9dd2bd.md) · *markets*
 - [Investors in US drillers go all in on the ‘Donroe doctrine’](2e2a95ca-61dc-4f79-8c36-f78016937367.md) · *equities*
+- [KLM warns of de-icer shortage after Schiphol snowstorms](0dd16860-f755-40c6-b66d-5e560a17ce53.md) · *ft*
 - [Iran needs to help itself and change course](0547dbf8-ad67-430a-be76-efc0fcf64168.md) · *ft-view*
+- [US car market shows signs of fatigue as costs weigh on buyers](8455f44a-bdf3-442f-b67e-5494a04a603f.md) · *ft*
+- [Reform UK councils unveil plans for tax rises and service cuts](6837f724-7e8b-43e8-914f-ef22d8358c90.md) · *ft*
+- [Donald Trump says US to take sanctioned Venezuelan oil to American ports](08ca8f8e-6e52-4344-9c0d-2433e98e204c.md) · *markets*
 - [Water boss blames working from home for Tunbridge Wells shortages](4dbeeda4-28af-4ffc-896f-384f542fcfc1.md) · *ft*
 - [Imperialism and the markets](d662c317-6cd9-43d8-b040-4e1f1062b58d.md) · *markets*
 - [Transcript: Imperialism and the markets](4f702859-e071-4327-957b-56ce697df24e.md) · *ft*
 - [Nvidia steps up H200 chip production for Chinese market, Huang says](ae4f28a0-39f9-48e6-bdf4-09321b03c236.md) · *technology*
+- [US says using military is among ‘options’ to acquire Greenland](28485ea3-68ce-4897-8b74-b728d54b5479.md) · *ft*
 - [Elon Musk’s xAI raises $20bn in funding round that doubles valuation](f87bde18-ffd4-4e47-a5c8-a3e2099e08f9.md) · *technology*
+- [FirstFT: US says using military is among ‘options’ to acquire Greenland](7059bc2d-053d-4d69-b196-07235858c983.md) · *ft*
+- [Polymarket refuses to pay bets that US would ‘invade’ Venezuela](985ae542-1ab4-491e-8e6e-b30f6a3ab666.md) · *markets*
 - [Amazon accused of listing products from independent shops without permission](724c2910-76f2-45d7-8f2e-0ac5c82a5ad2.md) · *technology*
+- [Berkshire, AIG and Chubb provided insurance to First Brands executives](a4ab08bd-bf8f-4f73-a7b6-d126703c796f.md) · *markets*

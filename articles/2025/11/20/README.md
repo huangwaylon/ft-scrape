@@ -1,8 +1,9 @@
 # 2025-11-20
 
-87 articles · [November 2025](../README.md)
+118 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,218](3da3a535-2ca6-48fe-afe9-ed469c75e514.md) · *ft*
+- [Chinese manufacturers’ shift to flexibility leaves gig labourers exposed](bd458fb4-5721-4f3f-b429-e4c7fc73f3bf.md) · *ft*
 - [Breaking triple lock could double pensioner poverty, data shows](3632412e-24c5-4d5e-b725-ed73202b69c0.md) · *ft*
 - [India aims to train vast pool of poorly skilled workers](8b522a19-b8df-4946-95ab-0910595e09b0.md) · *ft*
 - [Japan searches abroad for workers despite local hostility](5063e47e-a7f4-4b01-b8e4-b7e2c34bab58.md) · *ft*
@@ -11,7 +12,9 @@
 - [The chipmaking pay revolution buys time, but will not solve scarcity of engineers](0570881b-f61c-4bb8-b396-c52931064fba.md) · *technology*
 - [Robot threat to drivers’ jobs in China heralds wider shift](a4863958-5b9c-4726-bac6-5301bf786835.md) · *technology*
 - [Many English universities to report deficits despite rise in tuition fees](95b49291-c12c-4a25-99ab-bdc5dd98f445.md) · *ft*
+- [Letter: Europe should think and invest as one continent](401b9a01-94d8-4f7a-ad47-650b211ccd27.md) · *ft*
 - [Letter: Time the BBC changed the director-general job spec](dd121fca-37a2-471f-b31a-ada7e107e960.md) · *ft*
+- [Letter: Ireland’s artist welfare has Dutch precedence](f76c72d0-1f18-4065-986f-6dc66a4ae1a2.md) · *ft*
 - [Letter: The case for stablecoins has a dangerous Möbius strip logic](8ba33a36-297d-4d39-9d1d-55ee256c0901.md) · *ft*
 - [Nvidia’s AI supremacy is a weapon that cuts both ways](bd6ff6cd-3f27-49d7-930b-f3d83c0cb6c8.md) · *lex*
 - [Donald Trump signs bill to release Jeffrey Epstein files](115043f0-f93c-4f06-a424-7c44b9c917d1.md) · *ft*
@@ -29,9 +32,14 @@
 - [Vodafone chief bets on selling AI and cyber security to businesses](fa21f188-9a07-40a7-a90a-edb4711336e1.md) · *ft*
 - [Inside the Sims rebellion](9364ef18-655c-4363-b782-3df5b07e5f1d.md) · *technology*
 - [Fun, fearless and free: London’s adventure playgrounds](f50488d8-5ae3-45da-a00d-5aafd52e6ee0.md) · *ft*
+- [Europe’s carmakers risk losing plug-in hybrid war to China on their own turf](8c95bff5-b091-43b7-9d26-a63e4e839757.md) · *ft*
+- [Inside the ‘Lord of Snow’, Courchevel’s new €250,000-a-week super-chalet](b848e9fd-9637-4f90-9c7d-5333be9f36ca.md) · *ft*
 - [The Death of Bunny Munro TV review — Nick Cave adaptation is a beautiful, surreal father-and-son tale](0e920a39-d6f8-4f5c-b553-f017cd698123.md) · *ft*
+- [Rachel Reeves’ gambit](346e13c5-8a3c-46f2-b999-476407db05eb.md) · *ft*
+- [Big Four partner promotions sink to five-year low in UK](1a917e2e-db83-44e9-8bda-4c624f812cf3.md) · *ft*
 - [UBS’s threats to move stateside might come back to haunt it](077f9881-4d49-4631-94ff-95f3fa5461f8.md) · *lex*
 - [Milan’s real estate corruption probe in doubt](10379927-834d-4f78-b1c3-2209823de387.md) · *ft*
+- [Inside Wes Anderson’s world of obsessive detail](c2d8d83c-3493-485f-b715-d94b1335d003.md) · *ft*
 - [Rachel Reeves under pressure to scale back Budget raid on expensive homes](77ac83d4-6f90-4c4a-800a-ced20e9d9f31.md) · *ft*
 - [Don’t trade where you tweet](bd806f22-3526-4bf4-9203-0e195d1a56df.md) · *markets*
 - [Trump’s total boycott of G20 casts shadow over its future](3ab5525b-d56b-4355-aa20-4a2d3a8d1e5f.md) · *ft*
@@ -39,30 +47,45 @@
 - [The matrix: Ellison overtures for Warner Bros kick off bidding war](8e46bd7f-c3f3-4572-af12-12398b0f9fff.md) · *technology*
 - [One police force is taking the fight to shoplifters](38e54e94-4f61-4742-8f3c-7114a5c14ff3.md) · *ft*
 - [French premier expected to fail early budget test](1e335c5d-4bcd-4e8f-b406-0a434b1a927f.md) · *ft*
+- [Elliott scion Gordon Singer made failed donation to Jenrick during Tory leadership race](6467d674-1d3c-4c27-b6cd-b7d654353fed.md) · *ft*
 - [UK’s Jonathan Powell co-hosted events with think-tank linked to Chinese intelligence](ae6630e1-b211-45a0-8c79-9141564483d0.md) · *ft*
 - [Investment bank CICC to acquire rivals as China pushes for consolidation](3afaeb3b-a5c0-4a80-a055-a587ffca58bf.md) · *ft*
 - [Transcript: The bidding war for Warner Bros Discovery begins](01d3ee52-01a5-457e-ae7f-0527d515dccc.md) · *ft*
 - [How’s liquidity in the US life insurance sector?](e7498daf-439a-43ee-9930-4d5f538c3950.md) · *alphaville*
 - [EU leaders try to salvage shreds of multilateralism as US boycotts G20](29562ee9-f2e1-43c4-90d4-e1f9cdcb700a.md) · *technology*
 - [Transcript: Europe’s triple shock — Putin, Trump and Xi](684291e2-f2b4-4b27-8de4-d712c09cb114.md) · *ft*
+- [Channel Tunnel owner cancels UK rail projects over rise in business rates](c4d6ccf4-7915-4500-8953-a8709d93ebde.md) · *ft*
 - [FTAV’s further reading](587d8202-3edd-4fe2-b94e-428cd3c3671a.md) · *alphaville*
 - [The bull case for 2026](a519e240-d6b2-44a1-a97a-5a67c133142c.md) · *unhedged*
 - [AI roils the memory market and Japan’s start-ups level up](57d6d44d-a13f-4b1c-bfa7-78d12bf5988f.md) · *technology*
 - [FCC probes BBC’s edit of Donald Trump’s January 6 speech](0a16aa00-6834-455a-b029-44a2defc9953.md) · *ft*
 - [Nvidia’s lion buy omission](6b1ce190-24d4-4f39-a518-ef9dae5fa2c4.md) · *alphaville*
+- [Did the bombshell BBC memo misquote the misquote?](dea14e77-8320-47a0-bd29-2f7238ab9201.md) · *ft*
 - [Developers explore £500mn build-to-rent sale in London’s Elephant and Castle](3ad09e38-3a20-4041-bf27-c05edc7e94ef.md) · *ft*
 - [BNP Paribas seeks to reassure investors after share price jitters](5d6d93eb-f9e8-4af9-82a2-2907aebf5e4b.md) · *ft*
+- [How South Africa’s underworld infiltrated its government](01dc80e6-ac35-4cd7-980b-1db92729d88e.md) · *ft*
 - [Demographic discontent across Africa is a ticking time bomb](78883cee-8cad-4bc2-b12f-35639bf1fe70.md) · *ft*
+- [‘Why I host a supper club for sex workers’](b83e7861-f087-4950-b66f-731de737478f.md) · *ft*
 - [Donald Trump’s support for pro-AI proposal fuels Maga backlash](e087e732-5f71-4db3-b613-830f3cee313d.md) · *technology*
+- [Germany’s problems are worse than you think](a97f43aa-35f9-43b5-997a-24d26683e9f6.md) · *ft*
 - [The man who weakened strongman Erdoğan](59885709-8829-437f-abab-6e5a595c56cd.md) · *ft*
+- [Tod’s under investigation over alleged labour abuses](6b19b422-b5d3-4ed8-8a0e-d25c7c5e1890.md) · *ft*
 - [Energy dealmaker XRG revamps leadership after $40bn acquisition spree](f3ec8172-96da-4ebf-8fe6-80e1c5893286.md) · *markets*
 - [The Carpenter’s Son film review — Christ’s early life told as gothic horror starring Nicolas Cage](a6d3af5f-ea00-48e5-8044-14984bc93d04.md) · *ft*
+- [Lula, Ramaphosa and Sánchez: We face an inequality emergency](9cc0a156-1778-4fe8-99db-6bd6aebd0dfc.md) · *ft*
 - [Hot Property: six homes for sale in Burgundy](6f193c96-dfcd-4196-997f-d338fb910c4a.md) · *ft*
+- [Could an emerging technology unlock clean hydrogen’s potential?](802f5cea-f49b-4702-8bbf-551618311048.md) · *markets*
+- [Style icon Farida Khelfa: ‘It’s so crazy to have all those clothes sleeping in the closet’](1f2b02fa-bd6f-4ef5-bf1b-8644920c7ae3.md) · *ft*
+- [Best books of 2025: History](a7c7dd0d-b771-45f3-9768-6f54bc0d56f9.md) · *ft*
 - [Walmart to shift listing to Nasdaq as retailer raises sales forecasts](92da275a-c500-4d02-8fbf-70a12e743f57.md) · *equities*
 - [Do we prefer talking to machines rather than each other?](99984e13-7919-4836-a35f-375665931f81.md) · *technology*
 - [What would a Budget extension to the freeze in tax thresholds mean?](77b1f1ef-b6c0-4ae6-b3d8-ff2e93056bf6.md) · *ft*
 - [High earners to be eligible for UK settlement within 3 years of arrival](9b9178ac-f047-4148-a20e-74c741a059cc.md) · *ft*
 - [Europe’s tech sector is evolving fast. Is it fast enough?](6e8706c8-6227-489d-9e1b-d5205697d4e7.md) · *technology*
+- [US adds 119,000 jobs in September but unemployment hits four-year peak](c6a10c68-c570-4cc5-8c22-067162f4a9f2.md) · *ft*
+- [Federal Reserve minutes reveal deep divide over December rate cut](021d20c2-1df9-4e77-a120-1a7f14f6e53a.md) · *ft*
+- [US healthcare group Abbott bets on cancer screening technology in $23bn deal](e1a60b35-8b88-474b-a779-64b35889b12e.md) · *ft*
+- [US ‘has Sanae Takaichi’s back’ in Japan’s escalating row with China](db5c9ca1-e3a5-4db0-b1c6-a95c949a493e.md) · *ft*
 - [September payrolls data unlikely to swing December’s Fed decision](06cb716d-c833-41d8-becf-8d0576f85c19.md) · *ft*
 - [Best books of 2025: Science fiction](a21807f4-5472-4daa-ae4a-9f351afd7283.md) · *ft*
 - [Brussels slashes €6.7bn price tag for UK to join EU defence fund](ba8875e3-1119-4472-b0ba-0dbc302f3370.md) · *ft*
@@ -73,19 +96,27 @@
 - [Donald Trump accuses Democrats of ‘seditious behaviour’ punishable by death over video](d2c94d2b-4df5-44f3-911e-d321937a2e7f.md) · *ft*
 - [FT quiz: the week in news](afdd1ff8-5f55-42f0-a47f-4787cb138ab7.md) · *ft*
 - [Trump flattery will get you nowhere](f883bd4a-05e2-40a4-a923-5dc12c9649c1.md) · *ft*
+- [Ukraine fears US pressure campaign to accept peace plan drawn up with Russia](26beeac1-bbe3-455b-97f6-84cf7c7c86fe.md) · *ft*
+- [The Thing With Feathers film review — Benedict Cumberbatch grapples with grief in overly literal drama](cc7bbb22-8386-44cc-bc4b-31239bb1f858.md) · *ft*
 - [The Ice Tower is the ideal art-house Christmas movie — review](eb0d5c75-ee77-448e-bd32-979b9f1cc370.md) · *ft*
 - [Sisu: Road to Revenge film review — gun-toting Finn flips from Nazis to Soviets](87af934f-c6c3-411b-8f2a-2867d39a063e.md) · *ft*
+- [A clown’s guide to Giffords Circus](af33abab-d98e-44b1-9cda-6c92e5211e90.md) · *ft*
 - [Reeves must avoid awakening the bond market bear](82409278-b17c-48f0-9308-32395317c7b4.md) · *markets*
 - [South Africa claims US has had ‘change of mind’ on G20 boycott](f77be80e-8fd3-45fd-a295-42e96983e78a.md) · *ft*
+- [Neglecting infectious diseases is a market failure](7e9bd070-a99e-4f1f-bff9-3709007104e1.md) · *ft*
 - [China and Japan’s unnecessary dispute](33407c91-4eb5-4f18-b34b-f499e91a5f52.md) · *ft-view*
 - [OpenAI says new GPT-5 model speeds up research in maths and science](d905b63d-05ae-4997-930f-a0a46f8fd113.md) · *technology*
+- [UK government accused of prioritising London in council funding shake-up](3b8c6df1-0f50-422a-bcfa-7959515bcba7.md) · *ft*
 - [Blue Owl’s clever private-to-public deal makes investors see red](79fed4eb-9671-47b4-b645-3acfe0dc0ba8.md) · *lex*
 - [Best books of 2025: Poetry](5ca10a69-d16d-4bc9-b5ca-100837634842.md) · *ft*
+- [Spain’s attorney-general forced out after guilty verdict on media leak](ca65ce6e-c3d3-40f2-aeb6-a3c7d39dfd37.md) · *ft*
 - [Apple will need to move on from the Tim Cook gravy train](718d5bac-8bcb-4aaf-8554-08763b6144e4.md) · *technology*
 - [Lebanon arrests alleged drug lord linked to Hizbollah](1588547f-2052-491e-8e67-fd400b43a9d1.md) · *ft*
+- [Top Fed official warns on risk hedge funds pose to $30tn Treasury market](754ef60f-bbbb-496c-9548-04cde2930730.md) · *markets*
 - [Nvidia's crazy day](1531f40f-f3f0-4aaf-b576-8d2c9d38c031.md) · *ft*
 - [Blackstone targets £1bn sale of Birmingham’s NEC](b3b91633-a043-4cf4-86a3-b7175a109634.md) · *ft*
 - [SEC weighs looser independence rules for Big Four auditors](15abe896-e31b-43bd-86d9-010dca5976fb.md) · *technology*
+- [FirstFT: US peace plan for Ukraine-Russia urges Kyiv to cede land](d8d79645-d415-4251-a115-6138b7372ebb.md) · *gillian-tett*
 - [UK government will buy tech to boost AI sector in £100mn growth push](d4d9d091-5fd7-4c20-a3ca-f68f580f7d6b.md) · *technology*
 - [When Chinese tourists reroute, so do Japan’s investors](9f6699dd-af2d-4cac-af26-35d837c1249e.md) · *lex*
 - [Citigroup names new CFO as part of business overhaul](d60b284a-469a-4290-aa29-f410d2024d34.md) · *ft*

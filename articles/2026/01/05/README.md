@@ -1,55 +1,128 @@
 # 2026-01-05
 
-51 articles · [January 2026](../README.md)
+124 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,259](faa5e07d-dc06-4498-94a0-e8186d981f1c.md) · *ft*
+- [Letter: West Nally’s Olympics: setting the record straight](b7697f3c-cbd1-4a5a-8cfd-13b33a49e0a1.md) · *ft*
+- [Letter: A few inconvenient facts about US tariffs policy](55a185a2-63b5-4585-b9b4-cc0f3751e854.md) · *ft*
+- [Letter: Taco acronym is richer than you imagined](c54d5ed2-901d-447c-b996-8bccf3b38b45.md) · *ft*
+- [Letter: Climate priority is to curb near-term temperatures](b2be3005-548b-40a0-a7c6-e9ceba450bc8.md) · *ft*
+- [Letter: Why Europe is keen to recover discarded magnets](a250b544-f297-4ba1-823f-b6d3235c90bb.md) · *ft*
+- [Letter: When investing in wine, Keynes spurned usual rules](d02838f8-792e-4810-9584-a8470d814ee6.md) · *ft*
+- [Letter: Kennedy knew the risks of boxing USSR into a corner](043d530f-64ac-423d-9c8c-6456ba61341b.md) · *martin-wolf*
+- [Letter: America’s real challenge is its non-tradeable sectors](59591f68-0516-4a15-8cdf-5bcf49719750.md) · *ft*
 - [Transcript: Trump plans to ‘run’ Venezuela. What now?](8efc1ea2-0fa8-4597-b5e7-87ae9a2a6ad1.md) · *ft*
 - [Trump plans to ‘run’ Venezuela. What now?](cdfa0a94-dacc-41a3-9965-06b827c6cdaf.md) · *markets*
 - [AI start-ups take on Google in fight to reshape web browser market](5d566029-6aee-4627-a665-81108a1eb70e.md) · *technology*
+- [How south-east Asia is riding out Trump’s tariff storm](accd73b8-c352-4a64-a879-3f374450ecf9.md) · *ft*
+- [The NYC chefs putting the amaze in omakase](9e4a008d-91f6-4a9a-90c0-8b0be2beba80.md) · *ft*
+- [In finance, there can be too few reasons to leave](81339f30-9bd9-47be-8932-1d63b2972221.md) · *ft*
 - [Why the melt-up is still on](cb840ba1-7e4b-4c6c-9e15-e72becfc6d3a.md) · *equities*
+- [Women’s hair loss is real. Which treatments actually work?](8b6bcc9f-c502-4808-bc02-ffada99a6178.md) · *ft*
 - [‘I would marry that fridge’: the cult of social media kitchens](1c1576fd-67b6-4ef3-9667-8175837bfd23.md) · *ft*
+- [Istanbul’s traditional shopkeepers’ cafés: an insider guide](a0f62f11-9803-4c79-bb49-3ca1a4435dbc.md) · *ft*
 - [US asset managers break M&A spending record](13d0d6c8-dede-4333-a83e-5633dc6192f1.md) · *markets*
+- [Dark deeds of criminal clans, toxic ties and family (mis)fortunes](37cc6b3c-67b2-4b21-9302-69d1f063d591.md) · *ft*
 - [French far right courts business leaders as it prepares for power](2070a7df-74d9-4e65-8352-0e3d6a4de2bd.md) · *ft*
+- [EU recycling backfires as Chinese buyers snap up aluminium scrap](a614b785-5dbf-40d4-a1b5-1597720bdb64.md) · *markets*
 - [The AI debt boom does not augur well for investors](d36f3392-9a73-476a-9357-8ff311bb04da.md) · *technology*
+- [Taxes will need to rise before next UK election, economists predict](bdf5e89c-e284-46a1-b1c9-60544eed4ded.md) · *ft*
 - [Asda and Morrisons’ private equity owners raise £6.5bn in property deals](52dcd047-6f3b-4180-953f-751f3708e227.md) · *markets*
+- [‘Down to the wire’: ECB’s digital euro project faces decisive vote in 2026](99a7b61b-c5df-4794-8c5f-2e3acd291333.md) · *markets*
 - [The woman with Donald Trump’s nod to lead Venezuela](4b87b114-1d16-46ea-ab75-cb511d441431.md) · *ft*
 - [The US is losing its battle to break up Big Tech](869aae15-4c37-48a6-9a8b-d80b5d40db6a.md) · *technology*
+- [Ruchir Sharma: top 10 trends for 2026](fd7ec67a-fdea-4b14-9452-beba468bcf24.md) · *ft*
+- [‘I applaud him’: Venezuelan diaspora hails Donald Trump after Nicolás Maduro’s capture](461939b1-2aa0-47c0-9763-7cf1f54af81b.md) · *ft*
+- [Ex-Chevron executive seeks $2bn for Venezuelan oil projects](67c43f17-dbe4-42b3-be8d-6351ab842b06.md) · *markets*
 - [What is Trump’s plan for Venezuelan oil?](c077e768-05d3-4305-907c-7ca21a6e50e1.md) · *markets*
 - [FTAV’s further reading](d7869138-b0a0-447c-b408-df6995d66a69.md) · *alphaville*
+- [EU deference to Trump contorts response to brazen Venezuela attack](e8239be6-fb07-4301-bad6-986349dcde70.md) · *ft*
 - [Bridgepoint agrees to buy former KPMG restructuring unit at £800mn valuation](a14d7f39-2d22-47ad-b3d3-76a2f25196b0.md) · *markets*
 - [Trump, Venezuela and the limits of the Taco trade](7adb1f03-4ff4-4ccc-b25b-26b299f84659.md) · *unhedged*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](014b1a5b-bb0a-46ec-b4b3-e832d44b8b3d.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](0506eddb-de77-4c38-bcf7-4068462ab4ca.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](051c7fbf-81fb-4875-a3b4-e5315abb5c16.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](06babe22-3e73-4b35-a853-6d111b04bdb4.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](0b7a1d68-b2e0-47b4-a4d4-388b25e70578.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](0f9e7716-b1c9-450b-8ae2-0470e264e63e.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](239b902a-61c5-4060-80b2-9d7ab0b3c061.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](264a49a0-8810-4d50-8b33-5e74a198bc14.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](2e08b005-430e-4998-8f76-d162d660dd3f.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](458611ba-4db0-4d19-8a7a-b81f697fdafb.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](524f251c-9ca6-4caa-941b-409829e0b7a4.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](5db6ca89-4e2f-4dd3-97f8-730a806bc53f.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](6620722c-bb83-4124-bbaa-ae1daaf43e9c.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](6f13f0d8-65de-4f18-a9da-2d94b967784c.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](6f85a1ad-b54b-442c-b119-667d0aad7587.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](723a8449-f26f-40ab-9888-6f9d315b816e.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](7d9ce34b-002f-4279-9590-b00d69aa2aaf.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](801c21a7-ebc9-4cdb-bf23-ae7e1ee57483.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](84715b02-b6fb-42e3-9cc4-1e6059df2d6f.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](8671b44b-8664-4ed2-9a8b-346adae6ffdc.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](8f2ff420-5767-4127-8aca-1376f0801f64.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](9a2c625d-ca96-4dad-b18d-e3bbfa3abfec.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](9f70bd77-227f-4257-b803-23d1a4f094ce.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](a3e0954d-5c6b-4ec0-9019-e0a51a5d19fb.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](a9b747b9-3005-4e59-9dc5-4828cf36ef3a.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](b0c1529b-7024-4862-af62-18fc3046e205.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](b5630bfb-b0bc-477b-a05b-bbc68334c1f0.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](c71f467b-e71c-48a0-851c-fa82bb11c88f.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](d3d7fce9-df7e-4813-ba91-66d0485add2c.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](d474bd04-79fc-485c-83d5-1a6887b6b81e.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](da2186b7-8221-4802-8bbe-bfd94d2ff4a9.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](dc804722-17a6-4aa1-b528-7e1e90da338a.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](e4d84f5f-0e7c-423d-8026-33f78331f06e.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](e59208ee-893e-4c31-8df4-88e6e10b8f8d.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](e6fd9c60-ae24-4f55-ac84-e4daad82b211.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](eb9f7c41-7fef-4dca-95f1-a0fea0de87fb.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](edb90a6e-90ee-4d83-bfec-530de84c9a7f.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](eef23a1f-463c-417e-abce-a152c85f7257.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](f35c64ec-965f-4385-a6c4-9121525bb2f1.md) · *ft*
+- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](f8b2a95e-b657-4f6c-8801-e3981eb15837.md) · *ft*
+- [Deutsche Bank shares exceed book value for first time since 2008](8708d72c-940f-4f44-b5b8-b683e85fdcda.md) · *ft*
 - [Trump’s Venezuela punt could turn into an oil-drilling own goal](b6d029d3-51cd-4cb5-9173-c24bae327daf.md) · *lex*
+- [Moment of truth for Britain’s Trump diplomacy](b2e8bf80-dc5c-44e8-8912-2bd39b824861.md) · *ft*
 - [The ECB gets speculative](4f19b3e9-a41a-4168-a01b-62140ab9b789.md) · *alphaville*
+- [Why mobility training is this year’s fitness tip](6a9f3fa3-bd8d-431a-8fc2-9972f6e6c241.md) · *ft*
+- [US oil baron Harold Hamm sets sights on Javier Milei’s Argentina](d5e00752-a8e2-4ec8-9189-d320918e86d3.md) · *markets*
+- [Manchester United sack head coach Ruben Amorim after 14 months](55707d4d-5c2a-4367-b691-4a2d4245ea60.md) · *ft*
+- [Eight cute things to buy for 2026](72de913a-44d1-45df-8a5c-10b0fe923841.md) · *ft*
 - [What happens next in Venezuela?](6e98e541-83a7-4523-9910-62f6d11625f2.md) · *ft*
+- [Venezuela and the trouble with the Donroe doctrine](dcd8aa7d-630b-45b0-889c-07c3e8052804.md) · *ft*
 - [And the FTAV Christmas charts quiz winner is . . .](e821c228-722e-4a0d-a1c3-39ae36a54641.md) · *alphaville*
 - [The Traitors series 4 — smash-hit show tweaks format to exquisite effect](1a661100-3750-43a7-88cf-c9405deee2ac.md) · *ft*
+- [Brussels’ misguided beef with veggie burgers](5d92fd38-37c1-4883-9156-364a05ab9178.md) · *ft*
 - [Chess: Carlsen fumbles pieces but still wins another double world crown](53ff2916-9dbb-45a3-9cca-344177ff56fa.md) · *ft*
+- [Trade Secrets returns to the predictions game](0f955b1f-da33-4f7f-86ee-5090933a2ece.md) · *ft*
+- [Controversial Teesworks project pays shareholders record £30mn dividend](6119ed7f-e537-4663-be1c-0d6e1ceb63a8.md) · *ft*
+- [Baltic countries on alert after series of suspicious undersea cable outages](36bcbfe7-3420-4e1f-a24c-c7c5ef17229b.md) · *ft*
+- [Novo Nordisk launches US price war over weight-loss pills](92d1e079-aac5-4321-9ff7-6d1520bc7096.md) · *ft*
 - [The Chinese way of death](84d0a12c-6ba3-40fe-b7ce-c5cf1bad14ca.md) · *ft*
 - [US wins exemptions from global minimum corporate tax rules](7d8ef500-a650-4e3f-8130-29e2509de461.md) · *ft*
+- [What is Keir Starmer doing about the cost of living?](19197369-2bc6-4f57-9d05-0b412fd60271.md) · *ft*
+- [UK broadband operator sold to distressed debt specialist](2ca2006f-dfdd-48ce-81c3-1c851c3f3f0d.md) · *ft*
+- [Has India truly entered a higher growth phase?](c5a9c1a1-3eb0-47e9-9e78-2df4a85a4920.md) · *ft*
 - [Volodymyr Zelenskyy removes Ukraine’s top spy in reshuffle](b1a59e4b-b338-468f-8aee-4b68a5152371.md) · *ft*
 - [The pitfalls of sell-side research in the Trump era: Venezuela edition](bbc48f15-d2e3-4607-93ab-ffab910550d1.md) · *alphaville*
+- [Mao Fujita brings pristine pianism to the Wigmore Hall](64878053-4ac6-47a1-ae37-d1092eadb730.md) · *ft*
+- [Hedge funds profit as Venezuela’s bonds surge](9403c523-b618-493e-85f9-441d433f47b3.md) · *markets*
+- [Phillips 66 to buy UK’s Lindsey refinery but will not reopen it](26285fba-dcb9-40f8-a209-c916784603f7.md) · *markets*
+- [Minnesota governor Tim Walz drops re-election run after fraud allegations](9928fede-e1cc-4361-9b47-787b0f2a0a05.md) · *ft*
+- [UK looks to promote short-term Treasury bills to retail investors](dc43fc7c-b88c-49f1-b45d-a03a1a458bf6.md) · *markets*
 - [Interpath sale suggests there’s still a case for making the Big Four smaller](1e9bc9fe-0ae6-488c-b74b-f34b1ec58f5c.md) · *lex*
 - [Britain’s prime ministerial carousel](3e3ff326-4db9-4de6-b067-fdbd701173f6.md) · *ft-view*
+- [Nicolás Maduro tells US court he was ‘kidnapped’ and is innocent](2a914748-490e-4275-99fe-342cb5f83e82.md) · *ft*
+- [Starmer criticised for not querying legality of Trump’s Venezuela attack](da909792-063f-4f57-9d5d-8aa994f1522c.md) · *ft*
+- [Microsoft and McKinsey pay up to $1mn each to back Donald Trump’s Davos hub](97e2dbea-8781-4e0e-99d7-ccb50b883f43.md) · *ft*
 - [‘Donald Trump highway’: how one China ally is courting the US](b6e5e639-567e-4fb6-a7d2-7accb35d6155.md) · *ft*
+- [FirstFT: Venezuela launches wave of repression](bd134d65-bba2-4b59-97b3-7c1b5964d158.md) · *ft*
 - [Goldman Sachs investment becomes flashpoint in consulting firm legal row](1539fcd2-ee23-4904-abb7-2e52c9559436.md) · *ft*
 - [US reduces number of recommended vaccines for children](4505df7f-dbe3-419a-aa8c-c2a0b40a75f8.md) · *ft*
 - [Venezuela launches wave of repression after US seizure of Nicolás Maduro](b3a2763a-3987-419e-bcf1-11432f747182.md) · *ft*
 - [Letter: Not a good start to 2026](ec1c8831-9e1c-449a-9130-5f99b971adbe.md) · *ft*
 - [Letter: Sandwiches and bookends](fb7b8ca7-ff29-4d95-b082-072eaff8463b.md) · *ft*
+- [US oil refiners gear up for comeback of Venezuelan crude](574fb50d-e26c-4d20-ba7a-99e9831f292c.md) · *markets*
+- [Letter: Europe faces a culture war to undermine its model](9da7c27e-adcd-4c29-841c-e8df170e2cbc.md) · *martin-wolf*
+- [The drugs case against Maduro](56d01b95-86b4-4fc7-ac21-b08e2471cf85.md) · *ft*
+- [Letter: Remembering that other disaster beginning with V](16eb686b-665d-419a-a30c-584abad5c75c.md) · *ft*
 - [Letter: Pope Leo’s ‘excellent choice’ for New York archbishop](bb9ce469-07bd-44c8-8061-b0ae4d07829d.md) · *ft*

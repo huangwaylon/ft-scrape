@@ -1,6 +1,6 @@
 # 2025-09-29
 
-146 articles · [September 2025](../README.md)
+158 articles · [September 2025](../README.md)
 
 - [School IB economics: Gatwick ‘very committed’ to second runway after £2.2bn plan is approved](a3cae49b-f35d-406a-85fc-12590b56c09c.md) · *ft*
 - [School IB geography class: Rethinking the energy transition](82983ebb-321a-48fc-bf44-4b2da06ae0d1.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: Africa’s reasons to be cheerful](0d087c5f-cec6-4fe0-9cd7-cb7148d4c374.md) · *ft*
 - [Letter: Britain’s Budget needs a bold long-term plan](0aabfb16-8695-48ab-aef5-22c03dc5bcaf.md) · *ft*
 - [Letter: Two-state solution in south Asia also didn’t bring peace](bbd21863-8932-4fd9-9940-01400db845ad.md) · *ft*
+- [Letter: Music to make American hearts miss a beat](f9e94791-c826-423c-bfc5-af64f4360947.md) · *ft*
 - [Letter: US and UK have chance to shape the future for digital assets](de47f85d-4ea5-44b7-9c10-4611085221d6.md) · *ft*
 - [School IB global politics class: Russia breaches Nato airspace in Estonia](7fcee419-22d1-4967-8a22-789d09fc8e47.md) · *ft*
 - [School politics class: Don’t let Farage turn UK into Trump’s America, Davey tells Lib Dems](926232d7-e579-4748-aa65-e134152ab867.md) · *ft*
@@ -35,6 +36,8 @@
 - [How Vibram’s ‘toe shoes’ became trendy](83c236ad-bf58-4e65-a762-87634933e8a5.md) · *ft*
 - [Advisers claim HMRC ‘smoke and mirrors’ over use of AI to assess R&D tax claims](2f094269-ceaa-4cca-bb9c-343c3575eeea.md) · *technology*
 - [Stephen Miller: Donald Trump’s ‘prime minister’ executes his plan to reshape America](6754d817-57c5-4c8a-9b18-e9c686e100c8.md) · *ft*
+- [How pressure from Trump is demoralising the US’s top financial prosecutors](f369f07f-c9f9-4e15-ad18-9661b03f53b3.md) · *ft*
+- [There’s serious money to be made from cyber hacking](4f23d0b0-508a-4834-9331-5adcdea377be.md) · *technology*
 - [Meet the man charged with fixing Citi’s investment bank](f43f36b7-17c2-4fc0-9990-761097c6b513.md) · *ft*
 - [Heavyweight, one of podcasting’s greatest creations, is back — review](a15812d4-837d-4428-b78e-23f037a8d630.md) · *ft*
 - [The ‘tradwife’ fantasy](2132502a-565c-4538-8a13-d1c665ebf365.md) · *ft*
@@ -51,6 +54,7 @@
 - [Moldova’s pro-EU party defies wave of Russian pressure to storm election](9f3ab082-6a72-4181-9c3a-4978061a6352.md) · *ft*
 - [How top traders are paid more than $100mn](1ef705ef-d98f-4c28-8b7b-ae8944ea231d.md) · *ft*
 - [Inflation is more than tariffs](33540d03-0fb0-4d9d-ae5f-522c0eb273ed.md) · *unhedged*
+- [AstraZeneca to elevate New York listing in blow to London](17e4cef3-d3f4-4334-94ae-2416bc26c30c.md) · *ft*
 - [GSK chief Emma Walmsley to step down after eight years](6af988b5-682e-4eae-a684-ee94bf346c32.md) · *ft*
 - [FTAV’s further reading](7609b379-5382-4487-91b2-059d490dfe3a.md) · *alphaville*
 - [Doubts deepen around Keir Starmer](c177107d-8fce-45a2-8141-e7821c6e37c3.md) · *ft*
@@ -59,10 +63,12 @@
 - [Swift to launch blockchain in response to rise of stablecoins](2d7983fd-7529-4984-8d3c-73cb87e6e12c.md) · *markets*
 - [The graduate ‘jobpocalypse’: Where have all the entry-level jobs gone? | FT Working It](62e7cf87-1ebe-41fd-9d15-dd0a75ad4d86.md) · *technology*
 - [LDP elections will not derail Bank of Japan normalisation](97a51a4e-f636-4410-9bb5-2f754a5cd0fe.md) · *ft*
+- [Return of the chocolate mega mousse](b0c227fd-d89a-49dd-b157-47fc1a67621e.md) · *ft*
 - [Grant Thornton US buys sister firms in France, Spain and Belgium](63fa6cf8-96b7-4270-8116-7189d4794880.md) · *markets*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](00948afb-4b48-4c09-b569-ac8ae1804c4c.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](1429a500-72a9-4d76-a119-85c0e45fc8b7.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](1b69a29a-59c9-41d6-8625-72b83dc34d4e.md) · *ft*
+- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](23081528-74ca-4547-b79b-4c9b9021bb45.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](25558c91-c08c-4f67-986a-47db3d1162fb.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](2f299ff6-eb34-4283-8ae0-9d6f39c5fa53.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](373b73ef-4cce-414f-b3c2-6ef7c486cb30.md) · *ft*
@@ -80,6 +86,7 @@
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](7d699c09-ae48-47a9-a9e0-e1a2196f8ec0.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](888efe67-b8a4-4625-bc01-5043227f444a.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](a21e1fde-2e2d-4efe-8093-91d86a6313a2.md) · *ft*
+- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](aa43e243-7e49-4fed-9faf-a2fc40e2d223.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](b330539b-4c61-4c30-b9eb-be3de30b6325.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](be2af7bd-799a-4032-9476-f0a7931f6eea.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](bfcbd701-4f9c-4a96-b629-6cfdc0fe5976.md) · *ft*
@@ -89,6 +96,8 @@
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](d8b5af1a-f240-4878-a223-9b5a551b30ea.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](dfa2799e-0362-46a7-a668-52257a298137.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](e60a51f1-68be-4b18-81f8-9ec2ce92e442.md) · *ft*
+- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](eecd5a76-5337-4751-812d-3be62c34fe5e.md) · *ft*
+- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](f2af17a3-a65c-4b4f-bf79-1202441f4142.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](f6c4ada4-a587-434a-abe2-187447cf3375.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](f9011886-b179-48fb-9c17-3314907858f7.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](fd9c4d0e-0436-4732-8dbe-dce122916aa5.md) · *ft*
@@ -109,6 +118,7 @@
 - [USA takes on India in battle aiming to take chess mainstream](d3edf24a-daba-4b90-8b8c-37e48aa68e52.md) · *ft*
 - [Germany and Poland must bury the hatchet](2471d110-eba2-4b1c-963a-44da1dd7a126.md) · *ft*
 - [Trump’s H-1B ju-jitsu](8c474d8f-17ed-46a1-b422-c9d5867482f2.md) · *technology*
+- [US and Eurozone central bankers divided over stablecoins](64123e43-1d70-4b78-abc8-e1a5f7969c5a.md) · *markets*
 - [Ask an Expert with Gideon Rachman — Can peace prevail amid global conflict?](bb76c248-4adb-4f6c-b64b-bfd554632697.md) · *ft*
 - [Cannabis stocks surge after Donald Trump highlights senior healthcare benefits](d56613a7-ddf7-4375-902a-398924b85a74.md) · *equities*
 - [And the FTAV charts quiz winner is . . .](5e4c1429-6416-4888-a831-4dc789f1c66e.md) · *alphaville*
@@ -135,6 +145,7 @@
 - [Strategy’s incredible shrinking bitcoin purchases](88f974b7-197a-4be8-90b6-36ab3aaafeea.md) · *alphaville*
 - [Labour must brace for decisions that are ‘not cost-free or easy’, Starmer to say](f776c54e-b9c1-4d14-9afe-b6677a7f02f8.md) · *ft*
 - [FirstFT: Megadeals return](dfbf0d5d-ea7b-4d96-bc8d-bd59774b1311.md) · *ft*
+- [US vice-president JD Vance warns US government is ‘headed to a shutdown’](30875a60-3474-4bfc-8240-13fd6ea33390.md) · *ft*
 - [What happens when the US government shuts down?](ea902413-f866-4456-a4f8-ac1cd25de5c6.md) · *ft*
 - [YouTube pays $24.5mn to settle Trump censorship lawsuit](8084f3c1-9436-4305-9147-9ea10044448f.md) · *technology*
 - [FT Crossword: Number 18,174](7bd259e3-5cc0-4a84-8d63-ba8d46cd5b91.md) · *ft*
@@ -144,6 +155,7 @@
 - [Deloitte UK’s revenues fall for first time in 15 years but partners’ pay rises](d3aae9a8-2f7f-4c74-90bd-20f07dd68be1.md) · *ft*
 - [‘Lost the plot’: Tony Blair’s Gaza role prompts incredulity and some hope](527b520b-fc99-4651-b9d0-f5b505480ac5.md) · *ft*
 - [Letter: TikTok ‘compromise’ feels typically Trumpian](b6bb8c46-25d5-4290-81e3-81c3ecfd3001.md) · *ft*
+- [Letter: You need a landlord’s permission to sublet](9e9e4d6d-ee31-43ed-b390-456968ec9be7.md) · *ft*
 - [Letter: Business owner questions the UK workers’ rights bill](f4b097ee-9e8f-464f-9e49-1682e1688e7d.md) · *ft*
 - [Letter: Guinness dynasty dilution](1eff02b0-74f1-4700-a18a-cbd195cdadf5.md) · *ft*
 - [Letter: Where Kirk stood on several important issues](e18d8836-bf7a-4303-9652-1fef3d90705a.md) · *ft*

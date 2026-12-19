@@ -1,6 +1,6 @@
 # 2025-09-30
 
-138 articles · [September 2025](../README.md)
+146 articles · [September 2025](../README.md)
 
 - [China’s Alibaba is a late entrant to the AI pantheon](398db24e-78db-413e-bc3f-f635824c7221.md) · *lex*
 - [How Jared Kushner brokered the $55bn takeover of Electronic Arts](61cef75e-ceba-43ee-80e3-040756c6154f.md) · *technology*
@@ -15,8 +15,11 @@
 - [Kaori Tatebayashi’s green-fingered ceramics](a0943043-629f-4068-95e4-572fe120581d.md) · *ft*
 - [Is your gut all tied up?](85cc1ca5-6fef-47c9-ab78-36d95131c595.md) · *ft*
 - [‘Where there’s chaos, there’s opportunity’: the new investor swooping on UK high streets](6b803a58-8940-47ae-bdb7-ff480e48d058.md) · *ft*
+- [Art, land and buildings worth £1bn spared UK inheritance tax](d9fc7faf-20bc-4a92-97bf-c1651aed3267.md) · *ft*
+- [Lessons from a Victorian schoolhouse renovation](faa90bb3-64c6-4c6c-a709-996004802287.md) · *ft*
 - [Chinese EVs threaten Japan’s dominance of south-east Asia car market](e33a2cbf-9a7e-4964-8914-c129d2947654.md) · *ft*
 - [Are you ready to relive teenage angst in a video game?](dfec325d-f73b-4e2f-b236-199e41e3de70.md) · *ft*
+- [Solar shines in the rush for power in Africa’s largest petrostate](35bb88d9-1693-45da-a13c-bd271d5bfe6e.md) · *markets*
 - [Elon Musk hit by exodus of senior staff over burnout and politics](21ec5a5f-0e9a-49b9-b64d-9ebc88e70aa7.md) · *technology*
 - [How Nvidia’s Jensen Huang became AI’s global salesman](179cc3bb-9d03-49a4-af20-049b03875379.md) · *technology*
 - [How FT readers take their coffee](76e0d294-5f43-4633-84df-a777ef639073.md) · *martin-wolf*
@@ -67,6 +70,7 @@
 - [Labour conference as it happened: Starmer delivers keynote speech to the party](9d57fe95-756f-4ace-be91-1189ec8472ff.md) · *ft*
 - [Labour conference as it happened: Starmer delivers keynote speech to the party](c98192c3-7d54-44f8-89ea-fae9159e8a1a.md) · *ft*
 - [Labour conference as it happened: Starmer delivers keynote speech to the party](d2920ead-eebf-45e7-a885-432053386f94.md) · *ft*
+- [Labour conference as it happened: Starmer delivers keynote speech to the party](d2a0e3fe-9749-462c-b3f1-e359b855ed77.md) · *ft*
 - [Labour conference as it happened: Starmer delivers keynote speech to the party](dcab07a1-c91a-4781-bec2-163b1d3ad228.md) · *ft*
 - [Labour conference as it happened: Starmer delivers keynote speech to the party](e6609a76-3e47-41b4-910f-8c708206b863.md) · *ft*
 - [Labour conference as it happened: Starmer delivers keynote speech to the party](effef2c0-6dee-4e9a-94cf-ff2075f7560d.md) · *ft*
@@ -75,6 +79,7 @@
 - [Fortress co-chief executive dies, aged 51](e1f96091-273d-469c-b862-8393eedf6a5c.md) · *ft*
 - [Israeli far right hits out at Benjamin Netanyahu over US-backed Gaza peace deal](3e753192-12f3-4552-b606-96ea723fa17c.md) · *ft*
 - [Brussels wants Europe’s savers to put more money into the stock market](860c1114-0812-4b82-8e3d-9a94fea2eb40.md) · *ft*
+- [Surging US power cost threatens clean energy sector, investor says](a2b24d19-3962-43eb-a9b7-4cd01f0de297.md) · *ft*
 - [Marseille’s smartest homeware store? Welcome to Œuvres Sensibles](827a9915-8796-49be-b422-b6fccb625c45.md) · *ft*
 - [Coty explores sale of Max Factor and Rimmel as $12.5bn beauty bet backfires](d6cb2b95-8502-4cb8-b391-2fa5d173bf4f.md) · *ft*
 - [Building without bodies](362d4eb2-ac10-4b76-960a-a11a18495851.md) · *alphaville*
@@ -105,11 +110,13 @@
 - [A world with two predatory superpowers](f836b4e2-38d7-4ffb-b526-2a777988b0ff.md) · *martin-wolf*
 - [Ministers block single pool for pension funds in England and Wales](caeaf81c-a764-44a0-a0e6-d04c3b7611d3.md) · *ft*
 - [Donald Tusk tells banks to accept higher taxes to fund Poland’s defence](a70a4dcc-0955-4d4a-9c6f-20ddd4cf8aa8.md) · *ft*
+- [Scientists use cloning technology to swap DNA in human eggs](2b4a5680-e6f6-4ed0-ab24-988927cb56de.md) · *ft*
 - [Billionaire Barry Silbert seeks to shake legal woes ahead of Grayscale IPO](73fd877f-2544-483a-8fd5-c2adcf3e25eb.md) · *markets*
 - [Boeing held early talks with Rolls-Royce over engine for 737 Max successor](2fdca020-797a-490e-adf0-929f703ab661.md) · *ft*
 - [Donald Trump says US cities should be used as military ‘training grounds’](c23292f8-c69f-4162-8c78-83258a55b8a2.md) · *ft*
 - [US labour demand holds steady in August](27f98335-3188-4e46-a8d9-c3dad6ce5c71.md) · *ft*
 - [US announces direct-to-consumer ‘TrumpRx’ drug sales programme](8d201c91-4574-4237-9c3b-9c367906962e.md) · *ft*
+- [Scotland passes bill that aims to boost housebuilding while shielding tenants](9cc84aaf-dd9e-4cc3-94ee-0b624db8a7b4.md) · *ft*
 - [Keir Starmer urges Labour to launch ‘patriotic’ fight against Reform](8b90035e-8071-4c8a-90cf-cc54a0ed1102.md) · *ft*
 - [The joys of the Train Wreck Memoir](2d7c968a-343a-4bbd-93b7-3eae1242bdfa.md) · *ft*
 - [How Donald Trump’s Gaza deal came together](7c80077b-4045-4feb-a286-24cf643436c9.md) · *ft*
@@ -118,6 +125,7 @@
 - [Real estate agents huddle for warmth amid frozen home sales](ce4f7126-59dc-4c69-9f87-c2798c1e1939.md) · *lex*
 - [Maga-tinged melee casts a shadow over the Ryder Cup](7690794b-811e-40ab-803d-d500e586a71f.md) · *ft*
 - [SEC clears way for ETF share classes in challenge to US mutual funds](d791850b-7e49-4514-8448-dae76490160c.md) · *markets*
+- [Brussels raids Sanofi in flu vaccine antitrust probe](abb47eae-18f2-4063-bdd7-49dfa6aa530e.md) · *ft*
 - [Upbeat mood at Labour conference defies gloom about polls and the Budget](a5426a9b-ffe5-4a60-ab06-4bba62daaca5.md) · *ft*
 - [Keir Starmer finds some passion](50aafe22-2d97-44f5-95d4-17a5e9bcf2f0.md) · *ft-view*
 - [BoE needs to take care to reduce inflation without hitting jobs, rate-setters warn](1ea38afb-543a-4c6b-a6a2-96f7df95c541.md) · *ft*

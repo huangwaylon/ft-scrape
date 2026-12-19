@@ -1,8 +1,9 @@
 # 2025-10-11
 
-53 articles · [October 2025](../README.md)
+54 articles · [October 2025](../README.md)
 
 - [First Brands boss weighs resigning under pressure from lenders](e0005479-726c-4d4d-be06-2454e9ab2bd9.md) · *ft*
+- [Transcript: Is Donald Trump the president of peace?](0374ef14-6731-41ab-a7f4-acc2f16e7fee.md) · *ft*
 - [UK dieselgate motorists prepare to go to court against carmakers](036df06f-f3d5-4e99-8033-9db21d924356.md) · *ft*
 - [Frieze Week in London 2025](d2c19fc1-4dcd-47d9-bacc-c46c218b11bc.md) · *ft*
 - [From the medina with love — the Moroccan rug’s comeback](156c635e-d869-4082-b9af-3df2dbb67a14.md) · *ft*

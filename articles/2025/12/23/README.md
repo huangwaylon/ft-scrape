@@ -1,27 +1,47 @@
 # 2025-12-23
 
-55 articles · [December 2025](../README.md)
+81 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,247](4ac340ee-5e72-4382-9158-364a56bc32e4.md) · *ft*
 - [Donald Trump announces ‘Trump-class’ battleships for US Navy’s ‘Golden Fleet’](ed6bd83d-331d-466b-b87e-2e0f1c28f898.md) · *technology*
+- [Best of Letters 2025: Turbo blurbo](810e3548-2c2b-40eb-a3fb-353339a868db.md) · *ft*
 - [Best of Letters 2025: The ‘tell’ was the patch on Buzz Aldrin’s spacesuit](9a3c54a4-c909-4532-b6dd-6ee73c93c146.md) · *ft*
 - [Best of Letters 2025: Perhaps we can take a cue from chimps’ behaviour](db89ab12-3ffe-40f4-a7b0-a08428243abf.md) · *ft*
 - [Best of Letters 2025: Music to make American hearts miss a beat](b92bcf67-afaa-4381-9066-511e21df7055.md) · *ft*
+- [Best of Letters 2025: Tariffs — a good example of the less versus fewer rule](cccdf329-4dbb-4f1c-9c0d-4f4cf2921ddf.md) · *ft*
 - [Best of Letters 2025: Characteristically Chinese](5e81014c-7312-44af-b3bc-c4989eb0ecae.md) · *ft*
+- [Best of Letters 2025: VE Day: it felt different for those behind Iron Curtain](861e6abd-693f-47ef-a1fe-cb6f052f9d36.md) · *ft*
+- [Best of Letters 2025: What happened to London Underground etiquette?](5f12f3e1-32f2-4d83-bfcd-c3260dd110b6.md) · *ft*
+- [Best of Letters 2025: Look! A Mr Collins chatbot](669428f6-240a-4cc7-8ea5-5e6b6b7406c3.md) · *ft*
+- [Best of Letters 2025: The US is desensitised to child homelessness](743b3cca-5f1d-4984-a183-655b4ae68d37.md) · *ft*
 - [TikTok’s Chinese owner plans $23bn AI spend to keep pace with US rivals](9f550bb6-5708-41e3-aef6-ce8d7bb405ad.md) · *technology*
+- [Novo Nordisk weight-loss drug wins US approval as a daily pill](c8630c2a-321a-4a25-ad19-7c2b571c77f7.md) · *ft*
+- [More H-1B visa chaos](d1204b5e-d3c5-4968-ba24-1a2ec6a6d91d.md) · *ft*
 - [Caviar and foie gras? China is becoming a luxury food powerhouse](e020def9-e455-44fb-bedc-b3b4fc28c304.md) · *markets*
 - [Political Fix: Labour's year in review](65e8cdbe-1572-46ff-b92e-09b288aef082.md) · *ft*
+- [Is Christmas as good for the UK economy as it used to be?](fa98dcea-4948-4fe9-8006-661785264db4.md) · *ft*
 - [The prison island where Turkey locked its past](1764223a-47a6-443c-98dc-bcd41b0176bc.md) · *ft*
+- [Russia’s wage growth slows as wartime economy cools](5554ae15-4d8b-4df1-afa6-f8d3e982fff0.md) · *ft*
+- [House prices fall in half of London boroughs](a33f4f58-a7c0-43ae-bc99-e8652976b969.md) · *ft*
 - [Hats off!](80379d95-5fde-4d1e-8139-440ffe9c22b5.md) · *ft*
+- [Jürgen Habermas: Germany’s political and cultural phenomenon](9f89f333-294a-459f-80fa-686576fb1c4f.md) · *ft*
 - [Norwegian architect firm Snøhetta is reaching for the skies](a0921050-dcd5-4f17-8161-bfa2f312a429.md) · *ft*
+- [Schooling joins casualties of Gaza war](4cbf5579-f13b-4696-b2ac-cd6619ab8c84.md) · *ft*
 - [Year in a word: AI bubble](3e411742-b6bb-40c2-9432-4ee6f562af8f.md) · *technology*
 - [AI debt boom pushes US corporate bond sales close to record](faa3d747-9a32-4219-93eb-a93c10502f06.md) · *technology*
+- [John Elkann’s year to forget: a pile-up of problems from family to Ferrari](81c45730-dc41-4985-9de8-6dd6aa7cdd89.md) · *ft*
 - [Europe’s largest shipbuilder calls for standardisation of vessel specifications](6e1d1c92-0faf-4ea9-b185-b87da6d7bf44.md) · *ft*
 - [Christmas Day theatre review — a raw, discursive study of British Jewish identity](b80d9855-5c99-451d-b6a2-b8b931058269.md) · *ft*
+- [Dynastic Jewels combines stunning stones with compelling stories](348705d6-f1cb-489b-8848-b220a209b8cf.md) · *ft*
 - [Nuclear fusion is a brainteaser for investors as well as scientists](a9485f2a-7d67-4d43-8d2a-789970da2ad6.md) · *lex*
+- [Private credit firms pile into consumer debt as risk-taking mounts](1583928d-08ec-4ae3-ab2f-ab07d9669fcf.md) · *markets*
+- [60 watches we loved in 2025](d8bacb52-7cbb-4885-9593-247b8173ff2b.md) · *ft*
 - [America’s risky bet on hydrocarbons might hurt it in the AI race](73e02356-adbd-4054-bd6e-bd6c8489f094.md) · *technology*
+- [Venture philanthropy can transform small charities](3c246367-e2b7-4735-8d83-8cdb6cbd2303.md) · *ft*
 - [The good, the bad and the ugly of Britain’s labour market reforms](ceb1269a-d7c3-43c1-899e-7e9d744cc4bc.md) · *ft*
 - [‘A stream of negativity and abuse’: why are Labour MPs still sticking with X?](5b0e3ea9-acc9-4dcc-85fe-2273ea8abb86.md) · *technology*
 - [Whisky galore: Donald Trump’s tariffs and cost of living pressures create glut of undrunk Scotch](db41452e-2f9a-4262-ada5-b4f6d7a49508.md) · *ft*
+- [EU moves against cheap plastics imports as recycling plants shut](9354d4d5-9e5f-4ab0-94f4-e2819c59366c.md) · *ft*
 - [Ares Management chief eyes private equity as group’s next target](919c696f-8f23-49f2-aced-70642fea367e.md) · *markets*
 - [The ECB is on hold for an extended period](88eaeb39-a383-4117-978e-baffb1818c9e.md) · *ft*
 - [Dotcom tycoon to bankruptcy court: the fall and fall of Robert Bonnier](728d7c77-f037-48b3-9a81-d112791d8b62.md) · *alphaville*
@@ -40,20 +60,26 @@
 - [Buckingham Nicks — a long-unavailable blueprint for the Fleetwood Mac sound](8061727f-9e32-4af2-a051-f5746cf27777.md) · *ft*
 - [ERG bid gatecrashed by Kazakh businessman](3df5ccb9-2279-46ad-b64d-c038999e75fb.md) · *ft*
 - [Jeffrey Epstein appointed Jes Staley and Lawrence Summers as executors of his will](cff3b2aa-9a98-45e6-bc56-82eb4c90e1ff.md) · *ft*
+- [Panama Canal ports deal at risk after China’s Cosco demands majority stake](76768978-0ca7-4600-bc8f-aeb033aeb993.md) · *ft*
 - [UK government forced into climbdown on inheritance tax for farmers](cb5dbf7e-aee7-4a53-99fe-73d21c5dc8a8.md) · *ft*
+- [US economy grew at 4.3% rate in third quarter](fea44f00-6e54-4bd0-b722-6b029ad4411c.md) · *ft*
 - [Israel’s defence minister pledges to resettle northern Gaza](bde93c94-6c88-4fbd-b906-3c9594703c23.md) · *ft*
 - [Melting chocolate prices are a festive gift for the sweet-toothed](cb22f416-b9cf-4672-93a5-8a57ff1fd9c4.md) · *lex*
 - [US economy hotter than expected in third quarter](805a6dc7-6195-4101-a407-920f890f8ace.md) · *ft*
 - [US accuses China of unfair chip trade practices](a1274e4a-baf3-4f63-82f6-2758af1aa745.md) · *technology*
 - [Epstein files appear to show former Prince Andrew asked Ghislaine Maxwell for ‘inappropriate friends’](782edbd9-be90-4947-981c-41cbf6116ae8.md) · *ft*
 - [What links the Trump crypto empire and Burkina Faso’s stablecoin plans?](ddc2b71b-7134-4863-a096-6256f17ddfe0.md) · *alphaville*
+- [We take some questions](93b6e570-7301-47b0-828f-50fb32059172.md) · *markets*
 - [Narendra Modi turns his focus to reforming India’s economy](9823cd31-9c2c-43ea-aaef-116dfe4cc7cc.md) · *ft*
+- [Transcript: We take some questions](84b92eac-201d-4525-ac4a-602ac2ece3a0.md) · *ft*
 - [FirstFT: Trump replaces H-1B visa lottery with a ‘weighted’ system](711a5928-1633-4b33-b4dd-dc7a0d246e43.md) · *ft*
+- [Correction: US book sales](9eb814dd-de1f-4d9d-8890-3bcf721ae861.md) · *ft*
 - [Letter: This will surprise Istanbul](8fc5ee89-6e4b-4647-9895-c57436922b69.md) · *ft*
 - [Letter: Laugh’s on Louisiana](0ccd751d-31da-4359-8358-716da10857ab.md) · *ft*
 - [Letter: Don’t discount a Santa rally](145e4fbf-eb79-425d-9a49-85ae93ba5499.md) · *ft*
 - [Letter: Whovillian hallucinations](5ec6feb9-2656-4481-bd0f-67fd0f62ac44.md) · *ft*
 - [Letter: Nimbyism has been great for those who have a house](785ae216-0026-4cb6-a40c-1ad7c54b20f6.md) · *ft*
 - [Letter: New York’s ability to reinvent itself is crucial](158a0fc3-a4d2-4433-b703-cdc90c4c369d.md) · *ft*
+- [Letter: Your account of Lai’s trial is ‘hoodwinking’ readers](808e0e67-f7d8-4481-a1e0-350d4e6dff9c.md) · *ft*
 - [Letter: Snoopy, the financial crisis and a shooting in Sarajevo](f189aba9-94b1-4022-bd29-7408d456059a.md) · *ft*
 - [Letter: Is Wilson’s gold handover to Brezhnev not a precedent?](c73f77ac-b723-4f88-a4d2-37e10e90c023.md) · *ft*

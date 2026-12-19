@@ -1,13 +1,75 @@
 # 2026-03-08
 
-9 articles · [March 2026](../README.md)
+71 articles · [March 2026](../README.md)
 
+- [Sunday Number 135: World Puzzle](9aff334d-9016-4dc4-97e7-d58e0fddd06e.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](09de463f-e616-46be-940c-3a1b4f61f312.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](0ac07b06-eba1-44c6-aa46-7da9b8bd2d40.md) · *ft*
 - [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](0b7b81e2-6b0c-4e3c-81cb-0d6f3fd60682.md) · *markets*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](14003872-eeae-4e69-99bd-bad3e6738154.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](14ee0a09-840c-45e4-bd1d-8fd01d120dde.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](22f1d3b3-2788-4bbb-8d6e-99382420d649.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](286da218-5827-477e-b763-46c56c49e41e.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](2e1c384f-d33b-431c-9ac0-e24b400e9532.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](2e960a44-98e5-4469-acf1-9e69f1b315ea.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](39c2dfa8-9f44-4d29-a278-4d590eb3c699.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](43f53b47-9783-43b2-9686-2c9baefea18d.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](495cc90b-2205-41e7-8861-9ae9c454ea0d.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](52e081a6-71fe-4b76-af61-e6ed0030c835.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](57343205-a645-425c-814c-6182434dfac2.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](5a068677-f349-49a8-8762-bbd21434adc3.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](62fd7d56-b18b-42f2-ac9b-2b77fa1be281.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](64a92cb4-36c9-4f0f-ad42-9e6627caa175.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](66a65804-c6b7-4d7d-a0aa-a393d512a7be.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](6e316ee3-1ff8-40fa-ba29-db081d5f9d7d.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](7115ad91-b0f1-468d-b757-79a057dd0013.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](862ed398-3504-4d8b-9dd7-0ff00abeb7a3.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](864b8d94-1a85-43b4-9b70-67736ff29289.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](8eae1cf4-1c83-4ed9-81e4-f09d73bf4d26.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](ac6621f2-c25a-47e0-9049-0826279b3b39.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](b17fc211-2476-4c01-acb4-bced38cee062.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](b25c8290-ceab-4a26-9a3c-8734bf946532.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](b9581345-25e1-4f65-a6c8-b725ccce7494.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](bb50f604-cfff-440a-9003-35960bca103f.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](bd9f5005-998c-4f96-82c4-fddc5084ed8d.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](c1f6071f-7f33-409e-9139-59860557be4b.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](c5c4857a-f88e-49c1-ba79-be2150013d37.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](c9077d50-bd4e-4659-99c3-8819b907a1b7.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](cadafe90-a0c5-41e7-a073-2be30568e0ee.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](dded1dcd-7028-4cd9-8cf6-97cae8903e5f.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](dfdd4975-6713-42f8-b9e3-85c3223efff4.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](e63c59d9-20a0-4f05-9680-5f8a9872472c.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](ec31555a-e831-4de7-98cc-b6e63ee1ad42.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](ec94811d-f634-412d-94e8-e012c0cb1348.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](ee773f7e-7833-450f-81cf-661edbd45053.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](f145f228-bb1e-4a95-8141-09193b9945d8.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](f68edac3-bb3f-47d0-8bdf-907bfc8bce82.md) · *ft*
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](f6afb53d-2ec6-4097-b171-53b7a78a7972.md) · *ft*
+- [Rapper-turned-politician sweeps to victory in Nepal](63a03711-d2b6-488f-a01f-0335863692fd.md) · *ft*
+- [Why it’s time to end the grim march of the touchscreen](bc23a126-61de-4dc1-b5e8-13bc688d16c6.md) · *ft*
+- [The hunt for Iran’s ballistic missile crews](b2b316ca-3484-4c6c-89e9-dc4c1633bc7f.md) · *ft*
 - [Samsung seeks AI deals to challenge Apple’s smartphone lead](3752d058-d3ee-41a4-b702-d49ae7f61b5c.md) · *technology*
+- [Crackdown on overseas students delivers blow to London campus](aa845112-58a6-48c5-9278-35e809465607.md) · *ft*
+- [Mexico drug cartel chief’s ‘narco-ledger’ shows ties to authorities](0899e051-59f6-4da8-aee2-5da153205c01.md) · *ft*
 - [Car insurance bills are going up before they go down](4aaf3a1e-30c8-435b-a1f9-357e049773d8.md) · *lex*
+- [‘It’s our moment’: rival exiles lobby the US to lead Iran after the war](a5b2e71a-a60f-4e88-b041-bba1030eb4c7.md) · *ft*
 - [KKR eyes multibillion-dollar sale of data centre cooling company](b1784f74-7a91-4e04-b507-cc5b13920f51.md) · *markets*
 - [Why California’s plan to tax billionaires is misguided](7a70e187-53e6-4916-8ff4-24e2d9778998.md) · *ft-view*
+- [Iran war muddles expectations of likely Federal Reserve interest rate cuts](176a8568-5982-459a-a36a-d2cbf577568a.md) · *ft*
+- [Yvette Cooper defends UK’s ‘cool-headed approach’ on Iran after Donald Trump criticism](48215964-a959-4d40-8726-01643fd21833.md) · *ft*
+- [Should we aim for a frictionless world?](f0930702-0af3-4da0-bff3-3127ca0c845c.md) · *ft*
 - [Will US inflation change the outlook for interest rates?](6e1a2cab-ab1b-4315-8112-abb4f4212e00.md) · *markets*
+- [Europe’s impotence extends to energy](a6bec11f-e522-4caf-908b-f0cac664b1a9.md) · *ft*
 - [Oil surges past $100 a barrel for first time in four years](56a01aa5-98af-48f0-b580-89e7bb4f59f6.md) · *markets*
+- [Latin America’s lithium triangle is now in the hands of the right](0276e510-cbf2-4d9f-a790-a55d6667d9fc.md) · *ft*
+- [School IB Geography class: Five ways demographics are transforming the world economy](d3cc87e4-f6d1-4758-8198-3a9d36d067c9.md) · *ft*
+- [Switzerland votes to end ‘marriage penalty’ in historic tax referendum](9d4d9285-09cd-4da3-871b-b66a71db8d96.md) · *ft*
+- [School IB economics: US petrol prices surge as Trump’s Iran war triggers inflation worries](45112b28-bae0-4721-8743-ca258f2cdd41.md) · *ft*
 - [Iran crisis stokes fears among UK farmers over higher fertiliser costs](cfb63d33-22c3-48cb-b9fa-37d224b78c74.md) · *markets*
 - [Phillips 66 changes board to avoid new proxy battle with Elliott](9d7ae224-0f3a-4654-8174-b5b3ee166f0a.md) · *markets*
+- [Economic reports to be overshadowed by escalating Iran war](9d1def03-985f-434d-908e-beea6f20b3e6.md) · *ft*
+- [Donald Trump raises stakes in Iran by weighing deployment of US ground forces](8cc179e7-e674-44f4-9728-f8438564d072.md) · *ft*
+- [German chancellor’s party suffers narrow defeat in key regional election](5e3630ee-8353-44b5-97f5-de6bba7e2a20.md) · *ft*
+- [Business school professors’ picks](784d8146-0a50-4083-84f1-ffb269be5bcb.md) · *ft*
+- [School geography class: Why rivers in the far north are turning orange](7214ab8d-180c-4cf4-a2dd-c54c50c27d66.md) · *ft*
+- [Iran’s choice of Khamenei’s son as supreme leader signals continuity of hardline policies](65af8f74-ebc9-4886-a91c-059288a0c729.md) · *ft*

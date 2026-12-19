@@ -1,59 +1,88 @@
 # 2025-12-04
 
-79 articles · [December 2025](../README.md)
+119 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,230](1a7bfd53-2d0e-4898-b8b2-5146672cf037.md) · *ft*
+- [AI-generated music tops charts](215c9e56-80aa-46f8-bcc2-00f9d876c7f3.md) · *ft*
 - [How Brendan Nelson became HSBC’s stop-gap chair](c84325e6-44c2-4b13-a815-b1898cd87bd4.md) · *ft*
 - [First Brands financier says ‘a lot of people made a lot of money’ from bankrupt group](40e93423-b551-478c-ab0d-447a62dcfda5.md) · *ft*
 - [Letter: Could Zelenskyy obtain a judgment against Russia?](1571afa7-52aa-406b-9b57-ed333dd3d64a.md) · *ft*
 - [Letter: Ukraine conflict, as viewed from a Punjab standpoint](14d1c682-4608-4639-87e0-31d87a26063e.md) · *ft*
 - [Letter: Settled migrants feel bias persists a generation on](c8a0e25c-8a2f-4b0a-8631-057eded22672.md) · *ft*
+- [Letter: A king too easily flattered](1e85782a-561f-4831-a200-70d7bcb3fc5e.md) · *ft*
 - [Letter: Real test for a new investment model is after the honeymoon](b954e62e-a4e9-4a17-933d-b5ed8ad6a03c.md) · *ft*
+- [Abu Dhabi sovereign fund accuses US private equity firm of self-dealing in lawsuit](dd9fe502-b81d-4895-a6cd-ee7c42df73cd.md) · *markets*
 - [Japanese 10-year bond yields rise to highest level since 2007](9818c1f0-c6b6-44b4-9a63-deeeca528365.md) · *markets*
+- [US halts plans to sanction Chinese spy agency](61016803-baf5-4be5-8350-e0cc5ca4ab26.md) · *ft*
 - [How will a rise in Japanese interest rates affect global markets?](12c35477-5843-4d15-9808-e9563a497648.md) · *equities*
 - [Transcript: Wall Street frets over Hassett as potential Fed chair](4c8ea579-e0fa-4105-885d-4b6c8a13ac6a.md) · *ft*
+- [Splits in the Maga movement](36584a55-de3b-495b-918e-07caeadedb26.md) · *ft*
 - [Wall Street frets over Hassett as potential Fed chair](cbf26fca-a94a-4be0-bb5e-b7a24ab151dd.md) · *ft*
+- [Desert Vintage founders Salima Boufelfel and Roberto Cowan on gifting and gratitude](ec638d8d-b3d5-4f01-b383-d97e4c8df559.md) · *ft*
 - [How Abu Dhabi’s economy came to be dominated by IHC](9b7acb88-f9a6-4762-8a9d-5ed6adcb2ebd.md) · *ft*
+- [Merlin Labron-Johnson, the Michelin-starred chef who bakes gifts](debe1573-2109-4ee4-94d1-ef491da54828.md) · *ft*
 - [Designer Paolo Carzana: ‘Anything that involves the senses, for me is an amazing present’](ed1581b5-74b4-4ac6-b8fd-b996fdabf4f9.md) · *ft*
 - [Campbell Addy: ‘Christmas is usually a day of rest and reflection’](4012e01a-7ca0-4feb-a1d1-7510375ade58.md) · *ft*
+- [Artistic director Eiesha Bharti Pasricha on making Christmas meaningful](a1c98508-4631-4781-8beb-2850a9b0a81c.md) · *ft*
+- [How to create a festive table that’s a feast for the senses](14f2dad4-926b-4a9c-b1fe-1455edaee574.md) · *ft*
 - [The FT Style team’s stocking filler selections](ffcfea7f-c0ec-4b71-8b6c-9601ea1ead10.md) · *ft*
+- [A bartenders’ guide to the best cocktails in Washington](c43a4a9e-76d7-4fc6-9750-9aef6c4e9fd7.md) · *ft*
 - [Designer and retailer Anya Hindmarch on how to gift to a large family](67c1cf3f-1fe4-4423-8bef-28fc78651de6.md) · *ft*
 - [How executive pay went galactic](01bdfd4d-4d1c-49cc-876a-587e25b274cc.md) · *ft*
 - [‘What’s beautiful about the language is how phonetic it is’ — Ólöf Arnalds on returning to Icelandic](9d339904-c180-4580-9b9f-8c198ab94cf6.md) · *ft*
 - [UK universities restrict recruitment of Bangladeshi and Pakistani students](7b98c0b2-7327-495b-815e-65af5a172499.md) · *ft*
 - [The UK stock market concentration problem](761bb68f-6273-4948-a798-c4c219d73550.md) · *equities*
 - [Bending Spoons raids the digital graveyard for paranormal returns](c9209862-7ddb-49ff-8f73-1a9c28c24136.md) · *lex*
+- [EU climate chief criticises China, India and Saudi pushback on carbon tax](5675563c-b1d5-47b5-858b-69653248e852.md) · *markets*
 - [Donald Trump announces ‘historic’ peace treaty between Rwanda and DR Congo](d0d64bc4-678f-4879-9a8c-d2d4d1f7f67f.md) · *ft*
+- [Does the BMW 3 Series still deliver?](af2ce2ba-9e29-4452-aa1a-742b3a410ec4.md) · *ft*
+- [Kyle MacLachlan: ‘David Lynch was just beautifully silly. He loved the banter’](74162aca-56df-49e2-942d-d5b48694ded2.md) · *ft*
+- [Why the Taliban is coming in from the cold](ae886e91-c601-4019-a712-323fa94efbb4.md) · *ft*
 - [Budget airlines plan Ukraine return](7c8f0adf-a6d0-42bf-972f-8b74fcee0061.md) · *ft*
 - [EU launches antitrust probe into Meta over WhatsApp AI policy](66f20eec-1734-4eea-9ca3-7ac1d88258ab.md) · *technology*
 - [China takes the baton in the humanoid robot race](39c06adf-1895-426e-8648-727844fc91a4.md) · *technology*
 - [Europe exhausts legal tricks on frozen Russian assets](263f6ce6-df42-443a-8c38-788672c08ccd.md) · *ft*
 - [Fallen Angels joyously propelled by booze and sexual abandon — theatre review](51639e16-a972-4bc7-bd13-3e20fa0b4b23.md) · *ft*
+- [France must cut spending to tackle deficit, urges state auditor](f35a6036-2c65-467f-a30d-4f8330dbde74.md) · *ft*
 - [HSBC’s chair search ends where it began](6dfaf8dd-8fd8-44b9-8e9b-859ecf62fb4d.md) · *ft*
 - [Bill Gates warns aid cuts risk big increase in child deaths](e3f00645-63ee-469e-aa0a-8e82c442519a.md) · *ft*
+- [Emmanuel Macron warns of ‘disintegration’ risk to world order in Xi Jinping meeting](06644ede-7690-479e-8bc9-fb469325ba78.md) · *ft*
 - [Transcript: Defying death — The longevity lab](65dae18e-7732-43b8-ac75-7f8b6612b4bf.md) · *ft*
+- [Transcript: Splits in the Maga movement](3afeb45f-d730-4725-904b-7ca1c63be941.md) · *ft*
 - [Luxembourg lashes out at Germany and Brussels over border checks](98903dbe-c076-4a91-bb54-8dd7212d68bd.md) · *ft*
 - [Why the vaporised Austrian century bond was actually a great bet](d2d48077-d939-4df0-8e49-8e33e786a4cd.md) · *alphaville*
 - [South-east Asia’s EV acceleration and Japan’s data centre bottlenecks](be0a240f-dd45-47ea-bf74-0173eabcf2be.md) · *technology*
 - [Stocks’ irrational rate-cut rally](b886ec91-982b-4719-ac58-9d7f3f8e2b5c.md) · *unhedged*
 - [FTAV’s further reading](bfe4816b-4f8a-43eb-b550-224405c7e475.md) · *alphaville*
 - [New Rio Tinto chief to cut costs and sell assets in push to boost profits](3393664c-8f2b-4327-b4f0-f7af03d07427.md) · *markets*
+- [Reform UK receives record £9mn donation from Christopher Harborne](db73535f-7d9d-4586-b53a-a690d3b0e36d.md) · *ft*
+- [Ofgem green lights £28bn investment in UK energy infrastructure](986d9985-021a-4cf2-a67b-24970e9f1773.md) · *markets*
+- [‘Too hot to handle’: climate change pushing Arab region to limits, says WMO](8e4d3ea5-4b51-499a-9788-65a0ccd71b6e.md) · *ft*
+- [The Abandons review — Gillian Anderson and Lena Headey face off in Netflix’s overblown western](0113e7db-d6fd-497f-b0f4-bf787895d831.md) · *ft*
 - [Inside the Burberry bounceback](766d298a-9abc-4070-81c9-355de841b793.md) · *ft*
 - [Ofcom levies first £1mn Online Safety Act fine against porn site provider](abe78aa2-6e62-419b-925c-9818e86e7179.md) · *technology*
 - [AJ Bell boss warns over ‘absolutely bonkers’ Isa charge](4fce16fe-f204-4191-b551-cb94137708e0.md) · *ft*
+- [China says it is ‘actively’ issuing rare earths general licences](ed8e3aa7-810e-4dbc-bdd6-0003f67f73c8.md) · *markets*
 - [Formula milk changes underscore importance of evidence-based policy](3695a467-9ddd-4db5-bfa7-6a383a98f730.md) · *ft*
 - [Steve Witkoff to meet Ukrainians after fruitless Vladimir Putin talks](ab4d5d26-2936-44a6-be8e-4035a51d3b9b.md) · *ft*
 - [UK government orders review into rising diagnoses of mental health conditions](b48108bf-d219-4e6e-85db-d1458718202f.md) · *ft*
 - [Upper Crust owner reviews struggling European rail operations](b2f87426-d1c4-47ed-81f7-1207493f487d.md) · *ft*
 - [Italian writers decry fascist rehabilitation at top book fair](833f03c0-8fc0-4d35-9bf8-52a7eee168d5.md) · *ft*
 - [Soaring growth puts India’s central bank in tough spot](b35789cd-8032-4b2f-a1fa-1bf4b2a9a31b.md) · *ft*
+- [Government criticised for delaying four mayoral elections in England](d01ddf19-871c-486d-862b-250992b716cb.md) · *ft*
 - [Frasers labels Boohoo’s £222mn pay plan ‘a corporate disgrace’](070ed070-9167-40e5-a2fc-5fec655653c2.md) · *ft*
+- [Analysts’ Views: Fed will cut in December but 2026 uncertainty remains high](496b5da7-444e-42eb-b99e-13a05ca01c55.md) · *ft*
+- [UK businesses cut jobs at fastest pace since 2021 while builders report steep downturn](4530e83f-acd0-4440-8cc8-9fdc163ca7d4.md) · *ft*
 - [New York Times sues Pentagon over new press restrictions](b44668d7-e93d-409f-9d5c-dc340ace6df3.md) · *ft*
 - [Palaver by Bryan Washington — a beautiful, hopeful story of pain and redemption](858b9198-6853-4290-bbe1-e54bc4bd4625.md) · *ft*
+- [It Was Just an Accident film review — Jafar Panahi’s revenge drama is the work of a master](1b99dbbc-35e2-44c5-ade9-5297b22551d6.md) · *ft*
 - [Why energy traders are sceptical of the data centre build-out](959f4d98-f13e-41d2-9dea-7ced5774aa24.md) · *markets*
+- [UK workers set to get unlimited compensation for unfair dismissal](12e264ad-31b5-43cf-912e-4e6124615a67.md) · *ft*
 - [Etsy witches face a tough business spell](f29374a4-c25a-4a42-b004-9aec59bca23c.md) · *ft*
 - [Labour is slow-marching working people to populism](1052957c-90ef-4e00-b599-e45643c5c8e4.md) · *ft*
 - [The AI Shift: Why are there still so many radiologists?](f2e03bd9-af67-45c4-8e1e-79978b5bc48f.md) · *technology*
 - [Vladimir Putin authorised operation that led to 2018 novichok death, inquiry finds](b5167d01-3b97-4753-81c3-a9e738ba79a7.md) · *ft*
+- [City watchdog rules out market abuse probe into Rachel Reeves](2f3e9fbd-7ac7-4551-965f-95ada2331b0b.md) · *ft*
 - [Brussels backs softer regime for gene-edited plants](db37645e-777f-440f-b4a6-e0a6b53f8b30.md) · *ft*
 - [Bank of England to consult major private credit groups on stress test](745c5aff-3875-4c2f-a17e-52cffe34b4ba.md) · *markets*
 - [Wall Street raises alarm about Donald Trump’s frontrunner to lead Federal Reserve](98f29c92-191f-4ed0-b09a-d5dcf859f392.md) · *ft*
@@ -63,18 +92,29 @@
 - [Lloyds Bank pushes for AI and blockchain to transform UK homebuying](4a00faef-5af5-4c99-9878-53b1783c193a.md) · *technology*
 - [The US may be running the wrong AI race](45615c0a-952d-49b6-b2e0-c35d3826768f.md) · *technology*
 - [Big Four maintain stranglehold on biggest UK audits](1ba62163-030f-4e69-bd26-69670df54ce0.md) · *ft*
+- [Americans head to dollar stores as affordability crunch pinches consumers](8fbfde16-70e9-482b-8c58-2f836db5fa9f.md) · *ft*
 - [Whoever controls digital wallets will control the future](df996352-1614-40ca-979c-797be02f4717.md) · *technology*
+- [Aberdeen takes on Stagecoach’s pension scheme in ‘landmark’ deal](bd0abfb5-7354-47af-9a76-d585c69eeb8b.md) · *ft*
+- [BP in advanced talks to sell $8bn Castrol unit to US group Stonepeak](6072a863-e2f2-4a28-938e-9337d9843e3e.md) · *markets*
 - [The résumé inflation report](81b85b34-8b2c-4fdd-b0b7-a495c1747988.md) · *alphaville*
+- [Federica Mogherini resigns from College of Europe amid fraud probe](8345791a-9cd6-40fa-ad93-21fe80e1e85d.md) · *ft*
 - [Meta plans to slash metaverse spending as Zuckerberg shifts focus to AI](d8e798a8-65db-44f1-8490-035b50303ee3.md) · *technology*
+- [Lead developer of major Scottish carbon capture project to sell stake](9192bbce-d364-454d-9488-849b46a5dadb.md) · *markets*
+- [FT quiz: the week in news](029d6caf-1c2f-41ee-8613-255a810ca263.md) · *ft*
 - [Jacinda Ardern’s rocky premiership made movie in Prime Minister — film review](be8d26bc-8a45-4d11-8108-60ceeca7159a.md) · *ft*
 - [Cover-Up film review — what is the price of exposing America’s most terrible secrets?](527760ae-c82b-4283-b773-56ecf2759d94.md) · *ft*
+- [Take an architectural tour of Cairo with Salem Charabi](407f4123-90da-44d3-9bf0-496079cd8656.md) · *ft*
 - [Eternity film review — retro afterlife romcom is a little stiff](9816b2f8-eafb-46ab-bbda-52982a1c1d60.md) · *ft*
+- [NHS under pressure to reduce number of private sector operations](f438753f-9343-485b-968d-44d5b7cc4082.md) · *ft*
 - [OpenAI’s ‘code red’ moment](780b9b62-81ca-4a1f-bb1d-0226d0a719a8.md) · *technology*
+- [FCA to grant provisional licences to financial start-ups to help them launch faster](1ee6b2fa-d6ca-4691-9691-c7148aa81b60.md) · *markets*
 - [UK pension funds sell UK equities shocker](2f2f0878-cbb5-46b2-96ee-325b3f55d3a6.md) · *alphaville*
 - [Farage brands BBC ‘despicable’ after tense clash over antisemitism allegations](7db6a618-cc0c-4a4d-8d93-666675b1a38d.md) · *ft*
+- [Four countries to boycott Eurovision after Israel retains place](65c4bc22-9cd0-4bca-8d3b-5f1e25ad85df.md) · *ft*
 - [Pete Hegseth is unfit to lead the Pentagon](5dd72971-79e9-4ac8-8f2d-e230fb25c3b9.md) · *ft-view*
 - [Private equity’s hot ‘continuation’ trade leaves some feeling singed](afd9959b-0d9c-4702-8404-5d2aae1785c3.md) · *lex*
 - [Trustpilot shares plummet after short seller alleges ‘mafia-style’ practices](5b0765ef-5a81-4388-8d0f-9f3cd2e04c3d.md) · *equities*
+- [FBI arrests suspect in failed January 6 pipe bomb attack](3b162994-7541-40ba-bbfb-1bb435ce1e84.md) · *ft*
 - [US senators seek to block Nvidia sales of advanced chips to China](0e4e4799-b340-4cee-bdbc-6a6325f77eac.md) · *technology*
 - [US admiral defends second strike on alleged drug boat in Caribbean](02f57860-8102-477a-afed-830bf64a7576.md) · *ft*
 - [A satanic list of inflationary factors](a3d233ae-4943-49b8-9d68-4ce2dc0ac44c.md) · *ft*

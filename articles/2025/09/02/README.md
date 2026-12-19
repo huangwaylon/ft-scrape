@@ -1,10 +1,11 @@
 # 2025-09-02
 
-95 articles · [September 2025](../README.md)
+99 articles · [September 2025](../README.md)
 
 - [Homegrown robots help drive China’s global export surge](cf427f83-89b2-4912-8f79-0f367ab6e553.md) · *technology*
 - [India’s GDP growth number hides economic troubles](e4ed53c7-9f0f-45dd-99ba-6be6c94f30cc.md) · *ft*
 - [Letter: Stablecoin adoption has been good for the dollar](840b5a88-ac14-4145-9901-1ffbba39bd56.md) · *ft*
+- [Letter: Echoes of Louis XIV in US](5a795833-5028-41f9-b1e5-5a71ff4a8e6f.md) · *ft*
 - [Letter: Hope plays a vital role in fending off populists](a1b55900-9990-464b-b015-58623657bace.md) · *ft*
 - [Letter: Power-hungry data centres require sustainable solutions](9a0f8cea-bc38-4187-996f-8202e62ec8d4.md) · *ft*
 - [Graduates turn to masters in management in tough jobs market](ae684969-085d-45a3-aca1-3b9551dcda15.md) · *ft*
@@ -47,12 +48,14 @@
 - [Russia says China has agreed vast new Siberia gas pipeline](52d3b560-7ee7-4aad-aebf-21270d661ced.md) · *markets*
 - [Monte dei Paschi adds €750mn in cash to Mediobanca takeover offer](75596fa0-a071-4be0-ae94-a5675778b172.md) · *ft*
 - [Pound falls as UK long-term borrowing costs hit highest level since 1998](ca7c4ca5-029e-4675-b7bb-702e6a1c5f8f.md) · *markets*
+- [CEO of Goldman-backed CityFibre to step down after £2.3bn refinancing](b8ce2fd3-cfb4-45e2-925f-53ab26dbb871.md) · *ft*
 - [Rothschild strikes deal for Middle East business as banks chase wealthy clients](451c9cc2-c26b-44f5-b2f5-f1f25dfaad22.md) · *ft*
 - [Starmer considers digital ID rollout in bid to tackle illegal migration](8fb84dce-f902-435b-8832-45fbc5994ace.md) · *ft*
 - [Keir Starmer’s new star players won’t fix manager’s strategic drift](03226829-2788-4599-8dde-17ee89123392.md) · *ft*
 - [How much does it cost to feed a bank regulator?](28ea83b6-65b7-4979-8b3d-82c90bf0ecac.md) · *alphaville*
 - [Software becomes the next frontier for building quantum computers](51f293fb-4e43-415b-80a6-516c7b2932ea.md) · *technology*
 - [Eurozone inflation rises to 2.1% in August](e9d7295f-9d93-453a-910a-d5861fe74a70.md) · *ft*
+- [US group’s acquisition of top UK wealth managers heralds new consolidation push](08101ac3-aaf5-4f54-9d0e-334e8427880b.md) · *ft*
 - [A European deterrence force is a prerequisite for peace in Ukraine](ad46d49a-a909-48fa-97e0-3e2f66d3f877.md) · *ft*
 - [How JD Vance’s hometown fell foul of Trump’s clean energy cuts](d11fab1f-cd00-4e5f-9474-d5d6e9a7dc77.md) · *ft*
 - [Eurozone inflation remains steady, keeping ECB on hold](e281c3be-9cfe-43dc-91c1-6a96bd42fa29.md) · *ft*
@@ -85,6 +88,7 @@
 - [US curbs TSMC’s tool shipments to China](30f0041d-9095-45fc-84d4-e235f3f1ee43.md) · *technology*
 - [Nestlé’s CEO ousting makes case for corporate ‘veep’](4b5d9f4e-145e-44ed-a904-9a0714250406.md) · *lex*
 - [Kraft Heinz break-up won’t bring home the bacon](caa5815b-dcb8-4c30-ae55-3a4af418799d.md) · *lex*
+- [AI start-up Anthropic valued at $170bn in expanded funding round](c701ea30-0454-4c7d-a88d-1cf63eb9f008.md) · *technology*
 - [Russia’s reckless jamming of GPS systems](0da88c58-6427-4feb-80d9-0718a7b7f141.md) · *ft-view*
 - [UK in advanced talks to build warships for Denmark and Sweden](c84e2df3-2cc0-453c-9f11-b1db1ba99b28.md) · *ft*
 - [OK, Doomer](15264fde-0491-4e33-b27a-c40596ab2ab5.md) · *ft*

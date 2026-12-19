@@ -1,41 +1,69 @@
 # 2025-12-06
 
-37 articles · [December 2025](../README.md)
+65 articles · [December 2025](../README.md)
 
 - [FT Crossword: Polymath number 1,364](b8e0baf5-7cf3-4add-8dac-545adf1761b6.md) · *ft*
 - [FT Crossword: Number 18,232](a6949aa2-0e27-4406-adcd-a086b4078163.md) · *ft*
 - [Letter: Why the Democrats have a big hill to climb](44fa52d5-fc22-4b50-ba82-9386c70cb71a.md) · *ft*
+- [Letter: Where Engels fears to tread](4ae2684b-0072-4a56-943e-b4ef0ae6bd24.md) · *ft*
+- [Letter: In Ireland they consider August the start of autumn](683a1bcb-91b8-4d70-8e2e-440e0e01a1bb.md) · *ft*
 - [Letter: A room with two views](9e3aba4e-e27f-42ff-b2d7-78382fe93ae4.md) · *ft*
+- [Letter: AI versus art connoisseur — there’s really no contest](697acf55-83ec-4fa4-9c65-75d9ef42261e.md) · *ft*
+- [Letter: In the Holy Land, religion poisons search for peace](c855b97a-dcb9-42d5-a7ae-66ff3bf151d0.md) · *ft*
+- [Letter: That takes the biscuit](ea279193-c28b-4731-afbb-4aa6e89925d3.md) · *ft*
+- [Letter: Mick’s way with words](f089a047-ea49-4b07-8e5e-557097aa2b56.md) · *ft*
 - [Letter: UK asylum reforms lack a credible development commitment](f4818060-fa66-40c3-823f-bf8fffdc8f8b.md) · *ft*
+- [Frank Gehry, architect, 1929-2025](d174729a-cc3e-41e5-b892-552d61a7bf23.md) · *ft*
 - [Netflix leans on $59bn bank loan to fund Warner Bros takeover](f82583ba-03ec-4cca-9560-a7a2e1d55574.md) · *technology*
+- [Will the EU’s bid to use frozen Russian assets hit the euro?](0642cfc4-b24b-484c-9e63-6eec61daec6f.md) · *markets*
+- [Transcript: Trump’s plan to give babies money](bc29f40f-8140-4345-99bb-a885bf8c1af4.md) · *ft*
 - [Goodbye to all flat — how to create a garden where plants and wildlife thrive](a2fac67f-293f-40dc-a17c-ecd17b199dba.md) · *ft*
 - [Have yourself a very handmade Christmas](78af1be4-bb40-42ef-af12-456f967ce29e.md) · *ft*
+- [‘It is too beautiful to be painted’ — how Venice left Monet spellbound](6dd8137f-2985-4f3d-b58b-b0e920080b9c.md) · *ft*
 - [The gifts that top gardeners really want](e9d5099e-9352-4de1-90f3-6eb07dcb21e8.md) · *ft*
 - [Birds of a feather: how I became friends with a robin](1d0f7061-391f-4f29-a0f0-9724d2d22e6a.md) · *ft*
 - [The sorry history of US policy in the Middle East](28c3b5c8-ef1a-4a12-9aa2-7589aaf6207c.md) · *ft*
 - [Yes, DC is actually a great place to party](1743c29b-590a-4ec0-8bfa-0b6bb879b58f.md) · *ft*
+- [25 practically perfect gifts for babies](6f1d167e-452a-4c98-9ca2-c5f569490870.md) · *ft*
 - [Dana Arbib’s glass menagerie](7c7efb9a-0511-46a5-ad43-c8c7965dba4e.md) · *ft*
 - [HTSI editor’s letter: the making of a British icon](a2f3909a-f5dd-492b-bfb8-2e3dee9cb698.md) · *martin-wolf*
+- [Four city openings going big on glamour](399f5aa4-be1c-40e5-b08b-4b4f8dfa12df.md) · *ft*
 - [Can Wayve make London a self-driving city?](67c3cbad-330d-4dfa-8483-2b96c5b36430.md) · *technology*
 - [Travel writers’ discoveries — and disappointments — of 2025](38996905-024e-436f-aae8-1dd06f7ca9a0.md) · *ft*
+- [Dove Ellis’s debut Blizzard has echoes of Jeff Buckley](a6f93c51-d750-4d14-a5d3-1fb2d5d9c40a.md) · *ft*
+- [How to make the perfect Irish stew?](fac33b18-5dfe-4fd7-b9f7-d92baad583c1.md) · *ft*
+- [Investment trusts need to prove their relevance again](181f7594-b1ee-40af-9358-b22b71b5831b.md) · *markets*
 - [Who killed Mozart?](3f0d78a9-0d80-409a-9774-f9aba372cf77.md) · *ft*
+- [Saba shock: how investment trusts are adapting to new realities](84a70cd1-a4ff-4507-b3e7-ea9b710e2918.md) · *ft*
 - [The best red wines for Christmas 2025, from £10.95 to £230](bfd23f47-8ec7-4b61-b630-839b6575eaed.md) · *ft*
+- [De La Soul return diminished in numbers but not spirit — album review](dd9b7970-8f58-4ecb-9d34-1e8e2c12684a.md) · *ft*
 - [House & Home Festive Special 2025](7fd3c8df-a35a-485e-aa48-7ab6ab758d97.md) · *ft*
 - [Felicity Kendal on love, loss — and the ‘gentle genius’ of Tom Stoppard](8c3906f9-f267-4e0b-b1c3-bc7a1d2c4b39.md) · *ft*
 - [Are investment trusts the best route into private assets?](27709a7b-9211-47b9-bd91-c8a234ab4fbf.md) · *markets*
+- [Trump’s Republicans turn on Speaker Mike Johnson as party unity frays](16d11e15-8fbb-4e7c-a0b9-6991a03a9a3d.md) · *ft*
 - [Don’t get hung up on investment trust discounts](6e4f9a67-040a-4426-85d0-41108e70b1ab.md) · *ft*
 - [Maga’s strange rage against Europe](ccbe643d-bbdf-4bc2-9635-9f7690405ec4.md) · *ft*
 - [I’ve been caught out by a Ring doorbell — have you?](34377e07-8032-4037-8c26-e357b0dfe082.md) · *technology*
+- [It’s work party season — here’s a survival guide](ee952810-4e43-438e-99a4-fbb03bccce33.md) · *ft*
+- [Ukraine, Europe and the new economics of war](98640358-c166-4f1b-a1da-b37170aabf99.md) · *ft*
 - [Mega is trumping Maga in stocks](6a0859c0-91e1-4c3d-bd38-741a34ffe8da.md) · *equities*
 - [Russian tourists diverted from Venezuela to Cuba amid US strike threat](0fe8d7eb-da59-4416-9b0e-30f30aa3f9f7.md) · *ft*
+- [Should captains always go down with their ships?](e59e4a51-d746-4625-938d-fcb1e419d9bc.md) · *ft*
 - [Boaz Weinstein’s tilt at UK investment trusts succeeds — though not on his terms](127ae3d1-03a9-4d00-9989-bc1ec219b120.md) · *lex*
+- [Hans-Jörg Rudloff, banker, 1940-2025](55477b7c-3655-43e8-9b7c-f294aaa8a25e.md) · *ft*
 - [Deutsche Bank to move into Revolut’s Canary Wharf headquarters](ffaad361-2249-4b02-9e6e-a150547e5ecb.md) · *ft*
+- [EU plans strategic overhaul to fix energy grid bottlenecks](a22e8997-17b0-4762-9de2-c0b4df499bae.md) · *ft*
 - [Glencore’s copper pitch: buy in or buy me](545bb739-07be-4e36-b28b-057b42e6e4ea.md) · *lex*
+- [Cash in stocks-and-shares Isas could be taxed at 20%, industry warns](0f972baa-f571-4f18-bbbd-b6382938c466.md) · *ft*
 - [Leaders and laggards in a strong year for FTSE 100 stocks](f69dcacb-a5e4-4b83-83a8-23f446279c2e.md) · *equities*
+- [Why Americans are feeling poorer even though they’re not](3fa9b486-1cc2-4bc7-9557-552266570362.md) · *ft*
+- [Investment trusts 2025](c57aa6ae-40a9-45b9-919c-10547f9be91d.md) · *ft*
 - [Private equity courts German football royalty](83691d95-6f33-4c49-aa59-faeea2118fc0.md) · *ft*
 - [Chart of the Week: The yen-yield break-up](252331fc-309b-4068-b15e-916943cf3fb9.md) · *unhedged*
 - [Climate rift opens between Amazon and rivals in row over data centre power](4bbde527-f107-49ff-a875-9d8d3e3a8a10.md) · *ft*
 - [Surging gas prices worsen affordability crisis for Americans](21525d60-8346-418a-a3cd-30d8ea82c0d9.md) · *markets*
 - [UK bankers hail coming ‘off the naughty step’](92f6590d-39f5-41bb-9288-66afae459a86.md) · *markets*
+- [Scottish Tory peer defects to Reform at Falkirk rally](8b4b0994-4abe-4f20-9f90-012c9f70df9d.md) · *ft*
+- [School politics class: Starmer rules out rejoining EU customs union but steps up ‘reset’ efforts](4069a451-a47e-473f-8fbf-36aef77000a8.md) · *ft*
 - [US High School Economics class: The housing crisis is pushing Gen Z into crypto and economic nihilism](446d63e7-3a31-4f80-a63d-3f590b771904.md) · *ft*
 - [US defence secretary says Monroe Doctrine is ‘stronger than ever’](720bf98b-c35e-4af3-af93-43171d775645.md) · *ft*

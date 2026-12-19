@@ -1,14 +1,42 @@
 # 2026-03-16
 
-40 articles · [March 2026](../README.md)
+82 articles · [March 2026](../README.md)
 
 - [MPs and peers call for major review of UK financial regulation](4dd35bfc-0ff1-4d4f-a8f9-6feb5ce0bdcc.md) · *markets*
+- [Letter: What AI lacks is human capacity for scepticism](0c61dacc-bc80-4370-a296-4c6f4f2c0506.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](049d7e70-1e64-49fc-a755-c944a5fdf27d.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](0a2b642e-b9fa-47c9-9bda-f26f922fd9e1.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](0d328258-ce64-4a20-80ff-ef454d3e3d6a.md) · *ft*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](35a07cb7-109c-47a5-a85d-7701fa7becf4.md) · *markets*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](3832f6e1-486d-430d-afe7-c3136918174a.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](3ccece60-9bf7-48fb-b984-7389ceb4625b.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](5fcb10e8-b101-4d49-82b8-04ecfce4c24e.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](875c1f8b-4d18-4115-9dfb-4f53abb426fa.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](9fb7aeb0-2a05-4bbd-a8a1-60fc4b7e5257.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](ae7133eb-bbc5-42e6-9164-9c27287d5c3d.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](c62a517b-32d5-46e4-b80e-05ea83fa1280.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](c95440f7-31d0-4aae-b7f3-87036b2c6652.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](de466c73-bc3e-4913-8fbf-7dda829fb10a.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](deb6262d-358c-47d9-bdb7-dd8ab395be78.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](e4e4840f-970c-4027-8b2b-bc9e6c760c87.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](f30b4d46-da48-42a7-86f2-e6f5441f0f59.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](f51a812e-c616-433d-a8cf-8c6df5ee1012.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](f8437967-d284-4348-814d-4632d0f715fc.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](f992dacc-30c7-4e5b-9f17-040160f25e43.md) · *ft*
+- [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](fe3a6010-5dde-42cf-ab38-f3d89f575f2c.md) · *ft*
+- [School IB business management class: European alternatives to Visa and Mastercard ‘urgently’ needed, says banking chief](fd6c561a-2d23-4527-8a00-2803ab2eea20.md) · *ft*
+- [School politics class: Government overcomes backbench rebellion to pass jury plan](1ef098b2-a654-4f97-ab40-0373053cabb4.md) · *ft*
+- [School IB Geography class: Iran war risks global food shock as fertiliser supplies cut](57fd613d-0c5f-4fb9-8ab0-b46923b6d49d.md) · *ft*
+- [School economics class: The breakaway African state building Coca-Cola plants and Emirati ports](ac3acb43-bb54-405f-b046-4bd4cbc547ed.md) · *ft*
 - [US shale producers not yet tempted by $100 oil](7beacad1-754d-4044-998b-f363899b8c5f.md) · *markets*
 - [Digital devices are dumbing us down, multiple studies indicate](dcd93593-11a3-439a-ab00-577db850cbb4.md) · *technology*
 - [Highly skilled workers have been training AI — that comes at a cost](23c70905-147d-4213-8c30-c43e3bde7fec.md) · *technology*
+- [Big bargains and ‘white knuckle’ buying: inside the rise of TJ Maxx](9c8c7b85-818f-4901-ab7a-e176308fb770.md) · *ft*
 - [AI poses risk of surge in cheating in online MBA programmes](b51ea512-e39d-4a20-95e3-21fe36ffca27.md) · *technology*
 - [Singapore warns of illicit funds in popular low-tax investment vehicles](e32e0819-1664-4e86-b1e1-31fb346ec106.md) · *markets*
+- [Mexico’s beaches tainted by record influx of seaweed](ef1870fb-5a7e-44ad-bc56-5a0c0a21bbdd.md) · *ft*
+- [Stories from the earth, sea and skies — four of the best new books on the environment](83efdf60-7f4b-45df-80cc-df9c79ce7ffb.md) · *ft*
+- [Business leaders call for housebuilding push to boost London economy](12130121-a3e0-4d3c-b901-e7ad4c2a2c7d.md) · *ft*
 - [Energy groups press UK to boost gas storage after Iran war price shock](6c2f50fd-c494-4018-a147-ce7750d348d0.md) · *markets*
 - [India’s restaurants stop deep frying food as gas crisis bites](d3fc82a6-abf3-4ab9-ab03-09aea1407d5e.md) · *markets*
 - [Private credit is key to keep Main Street moving](8b8698b0-987a-479a-8e35-fef5533e3be0.md) · *markets*
@@ -16,23 +44,37 @@
 - [Canadian pension funds count cost of private equity slump](1dcd44b2-e08c-4d95-99b1-065c84852528.md) · *markets*
 - [Was Revolut’s banking licence worth the wait?](b601b464-a60a-4d12-8c43-b366b949ce0e.md) · *markets*
 - [The UK is struggling to achieve its aims on clean energy](13426cf5-aae2-4826-9700-12f1b4fc96be.md) · *markets*
+- [Rachel Reeves must tackle ‘badly broken’ student loans, Cambridge chancellor says](dc86ce80-86ab-45a1-83ff-abf7cc3a1fb2.md) · *ft*
 - [Canadian pension funds hit by private equity slump](4312fe00-9257-4cb9-8812-41fbee9c1128.md) · *markets*
+- [India seeks greater ‘chemistry’ with EU capitals as ties deepen](1f7d6555-db58-40d4-8a66-3363db091e77.md) · *ft*
 - [2022 redux?](26ccce4a-9cf2-4640-b22f-0c91104b3e50.md) · *unhedged*
 - [FTAV’s further reading](fb05df26-3136-43a7-b6a1-b56506754af9.md) · *alphaville*
+- [UniCredit launches €35bn Commerzbank takeover offer](950b9187-45b9-464c-9d34-6ad667b03525.md) · *ft*
+- [Belgium’s prime minister calls for EU to normalise ties with Russia](4ce01938-a671-4433-83a7-dada2b3bac01.md) · *ft*
 - [British Airways cancels Dubai flights until summer](dcbf9a60-8662-4404-9d27-4f8b81f4bd57.md) · *technology*
+- [UK should avoid using subsidies to cap energy costs](3360b337-6c7e-4e63-8241-7740a76912b2.md) · *ft*
+- [Hellish new planet identified beyond solar system](2bc3a043-acee-42e8-95fb-819a4d9eed8d.md) · *ft*
 - [Wall St underestimates private capital problems, says top credit hedge fund](f77b2891-5d83-47a1-a328-1b526073a266.md) · *markets*
 - [‘One day chicken, one day feathers’: why US shale producers are not cheering $100 oil](90b8c6bc-ab59-4e4c-8b3c-ab5117d48804.md) · *markets*
+- [Is Hong Kong’s art market (slowly) bouncing back?](7855a215-6e29-4197-bed1-f45a13cf214f.md) · *ft*
 - [Et tu, S&P 500?](59adbe42-ca30-47f3-9cda-5415945e9368.md) · *alphaville*
+- [Donald Trump starts putting his new tariff wall together](4b406828-3966-4c5b-a17b-fc612fc4fce7.md) · *ft*
 - [Companies House says system update is probable cause of security breach](631f0ffe-90c1-4c13-ac4d-19e61c0f11f3.md) · *technology*
 - [AI is spreading disinformation in war and markets](ceb33440-e0bd-46da-9be0-d4ac27d5a19a.md) · *technology*
+- [What do we really gain from no-cry onions?](e09f4061-25b1-4d0f-83fd-d4b1a7473f86.md) · *ft*
 - [Reeves to pledge £1bn for British quantum computers](70513b0c-b3cf-4db2-8103-7c9f14b63c10.md) · *technology*
 - [Prolonged Iran war threatens to magnify economic pain, BIS warns](1191abf0-9de7-488e-b42f-35aa10059416.md) · *markets*
 - [CRH to ditch London listing entirely following New York shift](235b9c0d-f1ff-49a5-a408-c915dc3327c1.md) · *equities*
 - [And the FTAV charts quiz winner isn’t…](c6261c0c-40e1-42ed-a0fd-774b989d6e5a.md) · *alphaville*
+- [Chelsea FC fined £10mn for secret payments during Abramovich era](e2050394-5d4c-458f-bf3b-7b1358c19d17.md) · *ft*
 - [UK plans to curb powers of financial services watchdog](3a65980c-fda6-4ed0-bb84-b14675443beb.md) · *markets*
+- [Chess: Edinburgh schoolboy, 15, upsets English favourites to win British Rapidplay](d7c34db8-e0ae-4d3c-b93a-1d8770818ea4.md) · *ft*
+- [Bank of America settles lawsuit alleging it benefited from Epstein ties](b87c516f-efb6-4d9b-be17-bccc97f4f717.md) · *ft*
 - [AI world models need to understand cause and effect](5e8a8567-fcc4-4863-8473-4a5964f93acb.md) · *technology*
+- [Labour must not lose my generation of voters](53f66cdd-0ca1-45db-bdc0-a74e6b52c651.md) · *ft*
 - [LME halts trading in ‘technical outage’](8f2c2878-72b1-4325-8a68-c028fe76ca63.md) · *markets*
 - [Andrea Orcel’s brash M&A tactics inch UniCredit closer to success](d0b23509-7189-4fd4-804d-6abd40cdbde0.md) · *lex*
+- [Opus Dei: inside a controversial Catholic group](596f62c4-530d-4e9d-992c-80dd8bacbd3d.md) · *ft*
 - [Iran earns oil windfall as US turns blind eye](35e815ef-46f3-4169-a39d-cc6bafdfbc1c.md) · *markets*
 - [Trump’s coalition of the unwilling](6e7fa5d6-8e85-4cb9-94f4-44339d53dc0f.md) · *markets*
 - [Nvidia’s Jensen Huang predicts $1tn in AI chip revenue over 2 years](205591d9-2785-4897-808c-739dc223b3d0.md) · *technology*

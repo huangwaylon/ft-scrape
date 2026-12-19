@@ -1,50 +1,120 @@
 # 2026-01-16
 
-46 articles · [January 2026](../README.md)
+116 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,269](803acefe-cd2a-4ae4-b7f9-e34c42e917cb.md) · *ft*
 - [The Rip film review — Ben Affleck and Matt Damon take radical swing with cop thriller](bd0db2ac-f345-4fa3-9808-b85ac13a5d6a.md) · *ft*
 - [Thousands without water in Kent and Sussex](dd96beee-4ef6-4220-9e85-24a2b8ab08e0.md) · *ft*
 - [Mother of one of Elon Musk’s children sues xAI over sexual images](519aba5f-13b6-4156-9271-d9e7fca3bbaa.md) · *technology*
+- [Letter: Machines can deliver the blunt truths friends avoid](a0c4a624-2090-42fe-822a-b7dbff990b5c.md) · *ft*
+- [Letter: Artists as connoisseurs](b2bb8758-a5e7-4147-b4ab-77a4d980fba8.md) · *ft*
+- [Letter: Digital bookkeeping is a chore, SME leaders say](4832c25a-9220-45b9-9fdd-16b656eb808c.md) · *ft*
 - [Letter: Claims made for UK trade deals are delusional](d70d3365-fdcf-4ee6-b30b-bdd44af4d871.md) · *ft*
+- [Letter: The parallel woes of PMs and Man Utd managers](a0e8681d-f9f8-4d72-8018-293b2608c3ee.md) · *ft*
 - [Letter: The economic case for coalition government](422f48c7-e319-400a-9260-f709a6fe09f6.md) · *ft*
 - [Letter: How the British Academy dealt with a Cambridge spy](77aee220-d328-4ee4-8a77-a28391574aa4.md) · *ft*
+- [Letter: Central banks must confront the original sin of monetary easing](0cb2d571-14b2-4b9a-b7db-8e102e5195dc.md) · *ft*
+- [Donald Trump’s first Venezuela oil sale deal goes to megadonor’s company](da74c248-fb36-4ff1-8fb2-d2dd1e00fde8.md) · *markets*
+- [Job prospects for Indians dim at home and abroad](89b08a17-115c-4530-8f04-1c2c71ac0cc2.md) · *ft*
 - [Donald Trump calls for emergency energy auction to make tech giants pay for AI power](9b3d179e-129c-4aa1-a5c0-1cc1703b0234.md) · *technology*
+- [Sauce of deals? Century-old Japanese brand gets taste for M&A](b85479d2-933d-4dfc-8031-4ca42853d462.md) · *ft*
+- [Canada and China slash tariffs as they mend ties after years of dispute](9eeff245-2081-4f97-bc8e-6bbdaf59074e.md) · *ft*
 - [Social media companies purge 4.7mn accounts after landmark Australia ban](e8542783-d21a-45eb-87c6-302d74bb6849.md) · *technology*
+- [China’s state iron ore buyer flexes muscles](70a491f9-5415-4929-b579-b21ccf1f050c.md) · *markets*
+- [Bewitched by the romance of a Belgian garden](40b26e2d-f73e-42f8-ad5c-10f10d39d46c.md) · *ft*
+- [A weekend on whisky’s treasure island](6b334e63-db34-44d4-b24f-85cdc717069b.md) · *ft*
+- [Adidas Foundation highlights sport’s social value as Yeezy controversy fades](23260f09-a399-4725-817f-d73a9ea45f0e.md) · *ft*
+- [Everything you need for a cycle adventure](098b1ba0-2f06-49e6-bf7b-54b0c20a9680.md) · *ft*
 - [Is the US about to screw SWFs?](2ff4d282-6dfb-403b-9082-c74d10ee97f0.md) · *alphaville*
 - [Agatha Christie’s Seven Dials TV review — a star-studded and moreish murder mystery](6abdda88-1253-4d99-addf-51ad43dbc491.md) · *ft*
+- [Do you really need specialist clothing for padel?](6eb6409e-06c5-4e3d-8a4f-e8f8ad546f40.md) · *ft*
+- [German far right courts Donald Trump and Maga in hunt for powerful friends](7550667b-567a-4b09-9d52-d35c8eb819f9.md) · *ft*
 - [Our bodies, ourselves — We Are Movement by Wayne McGregor](e1cc52ef-b2da-4403-84a3-179ce15a1f39.md) · *ft*
 - [Why Japan’s fiscal paradox matters](a609b461-5302-4606-b5f9-fd4b1f1802a2.md) · *gillian-tett*
 - [Ohio accounting firm under scrutiny over First Brands audit work](8b01d3a3-b7a1-45d8-bccd-aa40c0c8f1ec.md) · *ft*
+- [EU and Australia wrangle over food imports in push to seal trade pact](85c56240-1652-4180-ba06-b5ad44b78192.md) · *ft*
+- [A less independent Fed raises risks to a key crisis tool](2ba80e1f-5959-4a9e-88ce-107ec5fecb63.md) · *markets*
+- [Trump is making the world fall in love with China](658e3fc5-4a43-4dd5-8942-cf2f7fe3a686.md) · *ft*
 - [Chinese asset manager hits Rmb1tn ETF milestone as ‘national team’ supports stocks](ccd8ec99-e9f0-43d5-a619-3538c125c0a3.md) · *equities*
 - [Washington moves to strip sovereign wealth investors of US tax perk](de1968ab-3db3-4aa6-8489-35e7cdb81be7.md) · *markets*
+- [‘Maga has gone Maoist’: corporate America reels as Trump turns interventionist](36ab31dd-6cb6-4b1e-b15d-32eafdcea556.md) · *ft*
+- [Can Mark Carney Trump-proof Canada’s economy?](19169eb4-bb65-4887-bfbb-69a09ffa12aa.md) · *ft*
+- [Robbie Williams delivers an irrepressibly enjoyable album with Britpop — and sets the nation a task](63b355f1-18ce-4c86-9536-6e7b01581a01.md) · *ft*
+- [Monte dei Paschi chief at odds with billionaire investor over Mediobanca](40e30e14-ec52-4ac7-8144-5614f25b52a2.md) · *ft*
 - [Economists throw down a challenge to UK banks: prove us wrong](9a2d62ba-caac-40a9-9d60-c7a0ea4582dc.md) · *lex*
 - [EU ‘membership-lite’ plan for Ukraine spooks European capitals](a42ea7ba-af22-4133-b1d3-e2fdf561c7ba.md) · *ft*
+- [How Iran’s regime retook the streets](d1848379-0bc0-453a-a748-b02f8ea1b3f0.md) · *ft*
+- [France warns US that Greenland seizure would endanger EU trade](0b35932b-eb39-465b-b49e-342946d8e14b.md) · *ft*
 - [BBC to show programmes on YouTube in landmark deal](cdcfbec7-1472-4161-a29f-71426333bd40.md) · *technology*
 - [Undercutting NHS pricing system to appease Trump would be ‘huge backwards step’ for medicines watchdog](4a903571-5ac7-44e4-b8b7-4191339748f2.md) · *ft*
+- [Investment banking’s liberation year](c6c3f434-0bd0-490f-974f-237cd13ea160.md) · *ft*
+- [Transcript: China’s state iron ore buyer flexes muscles](c6014908-f689-44bd-8244-210ab46365df.md) · *ft*
 - [FTAV’s further reading](0e27ad25-5f88-4676-9c69-2c75021244f9.md) · *alphaville*
+- [Why Ukraine’s peace plan is forcing a reckoning on EU enlargement](f980eb7d-c6c1-42f7-91ca-168f6d361578.md) · *ft*
 - [Buffett-backed Japanese trading house to buy US gas producer for $7.5bn](88d296f6-148a-44ce-907f-61534b8787f7.md) · *markets*
 - [Transcript: Stock picking champs 2025](239c20ea-b2e2-4ceb-8b6b-e715acc133ba.md) · *ft*
 - [The risk to gold: global sanity](d3deb338-1fb4-4eeb-bbfb-881e5fc82e92.md) · *unhedged*
 - [EU urged to copy UK’s growth mission for financial regulators](69ef0462-a475-41db-a2c5-275b74c098ab.md) · *markets*
+- [Tories are squandering chance to show why they are not Reform](4d459a5d-3ef2-41cd-a1da-2be78b9aa503.md) · *ft*
 - [Is it time to buy a racing car simulator?](103954d8-d979-4335-ae87-634fc29cf7e8.md) · *ft*
 - [FTAV’s Friday charts quiz](0ff8e01a-edec-4273-880b-e4670fbb7963.md) · *alphaville*
+- [Mini Crossword Number 92](89e7f8f1-5886-425c-a953-ae9217265c13.md) · *ft*
 - [Word Circle Number 92](d6187050-f41f-4193-ade6-972a5e6001e5.md) · *ft*
+- [Binary Puzzle Number 92](a759fa37-a24d-4ac1-a01d-060d5b5a2a66.md) · *ft*
+- [Do our politicians need better backstories?](2886e1cd-3ecf-46f0-a747-653fb168eab5.md) · *ft*
+- [The most dazzling signs of the Zodiac](bbfb2ec9-2ba4-40f2-a35e-c75ceb11c509.md) · *ft*
+- [South Korea sentences former leader Yoon Suk Yeol to five years in prison](4eedf45a-be42-41ae-8399-24f8aa56a7af.md) · *ft*
+- [US accuses EU of seeking cheese ‘monopoly’ in South America](1442abbb-2d06-4d5e-9951-3b1bcb211fa1.md) · *ft*
+- [UK lenders cut mortgage rates in race for new year buyers](be22605d-d0f3-41e7-adfd-b0e308faddab.md) · *ft*
 - [Nigel Farage to attend Davos conference he derided as ‘jaunt’ for ‘globalists’](aed4270b-60f9-4f4f-bc49-7d09fac340db.md) · *ft*
+- [FT Weekend Quiz solutions](9c3196b4-a1f0-467f-941c-ef921d678507.md) · *ft*
+- [Cape Fever — a simmering battle of race and class](0c3a0bfe-0310-47c8-9f11-8c6e85c60762.md) · *ft*
+- [US green energy growth is proving hard to kill](b52c3b1e-ee08-427a-ae93-ab75e2d5417d.md) · *ft*
+- [Sault are led by a mysterious mastermind — but how does their music hold up?](8f38d7c6-e1ab-4ae4-b234-9d8fe7b37dc8.md) · *ft*
+- [FT Weekend Quiz: Anti-Corn Law League, Dave Ball and Romeo and Juliet](e35e1b8e-39ef-4c21-8798-d4859c91b65f.md) · *ft*
+- [FT Weekend Magazine Crossword Number 776](90f135f2-5e6e-445b-99d9-5dac956718ee.md) · *ft*
+- [Is residential regeneration around train stations on the right track?](7eb25237-44c9-495f-a73a-294ce7917dfb.md) · *ft*
 - [Museveni on course to win seventh term as Ugandan president](a533cf7a-9c67-45b9-abf6-a9e89f319735.md) · *ft*
+- [Porsche suffers biggest sales fall since 2009](21760d4a-7150-43c5-b090-bd050c571d7e.md) · *ft*
 - [What caused UK retail’s tilt to gilts?](7d52d989-3ef2-4514-9c48-2fa5ca5647ba.md) · *alphaville*
+- [Colombian ex-president Juan Manuel Santos: ‘Maduro didn’t have Chávez’s intelligence’](2d8ccde2-e7a0-4913-b739-40224872fd2f.md) · *ft*
+- [Akram Khan’s Giselle review — a masterclass in physical control](ab2cda4a-e44b-4b1b-a7d1-38d86a9e6841.md) · *ft*
 - [Tories are ‘getting act together’ after Robert Jenrick defection, says Kemi Badenoch](b0ae5cc8-f112-48d8-8c87-0dfcea763e4f.md) · *ft*
+- [Disloyalty and defection: the Tory-Reform psychodrama](0ae1e452-acb7-44d6-a84e-623be1d4082c.md) · *ft*
+- [Lower rates and higher fiscal deficit will boost US growth in 2026](36cddb97-4376-44f2-a27a-de243480a6b1.md) · *ft*
+- [Why Bannon is targeting Ireland](1c574f10-441b-4983-865e-5fa6529ffe08.md) · *ft*
 - [Walmart overhauls executive team in ecommerce push](70e1a20a-1513-4acb-822e-37508590323d.md) · *ft*
+- [Morocco run to football final eases tensions over hosting 2030 World Cup](f4058eb9-a5c2-4be8-8d87-7a2c2f4e1db7.md) · *ft*
 - [UK ministers draw up options for ban on social media for children](acbe5ffd-4bc2-494d-84a4-94a785c3f77b.md) · *technology*
+- [To transform Iran, the west needs patience not over-reach](36258864-3996-4c5d-882e-18df767db611.md) · *ft*
+- [Populism makes managing global economy harder, Andrew Bailey warns](4da5be40-9807-40d2-8c11-56af67f055a2.md) · *ft*
+- [Powell struggle](6df86ed7-d2d4-47cc-96d6-6d790d22b98a.md) · *ft*
+- [UK’s Supreme Court president to retire from role next year](2272b161-26d5-43a3-8790-60221d60c7b3.md) · *ft*
+- [Donald Trump says he wants Fed chair contender Kevin Hassett to stay in White House job](ef716145-8e4b-461d-8b09-b61160f7f9d2.md) · *ft*
 - [How much TV is too much TV?](12f57e3c-c824-4c4c-bab0-7cd9321a8be7.md) · *alphaville*
+- [Ask an Expert with Claer Barrett — How to organise your finances for the year ahead](6462ffa4-adad-4f50-ba85-5ab9ca0cd9a6.md) · *ft*
 - [Mercuria profits hit $1.3bn as bets come good and it pays almost no tax](4ad46815-da46-496f-bc8f-ca6e673aec3b.md) · *markets*
+- [West Midlands police chief retires amid row over Maccabi fan ban](fbda428e-1263-4b57-b194-077b18e1fcea.md) · *ft*
+- [America is courting the old crises](ace5549f-468e-4ddb-adf3-88dd495cd1ea.md) · *markets*
 - [OpenAI brings advertising to ChatGPT in push for new revenue](ec1656cd-e07b-48ed-92a8-26c7fe517899.md) · *technology*
 - [Stockpickers: Games Workshop, Knights Group, MS International](1c49f504-fb42-4d14-9967-7a7caed30787.md) · *ft*
 - [Directors’ Deals: Diageo insider digs deep as strategy debate continues](de82e68b-ebb7-49fc-85e2-e3e8fb859d57.md) · *ft*
+- [Death of a dream: Saks’ crisis exposes luxury department store woes](9d997311-fbc3-4f7a-a362-cc18db92f735.md) · *ft*
+- [Is Britain ungovernable?](06cfd51b-9e64-42dd-9966-2a0ca8cae461.md) · *ft*
+- [Reform UK seeks court order to prevent delays to local elections](3f72c9bc-716a-4cc0-9fea-d0e37713777b.md) · *ft*
 - [The ‘big man’ era of football managers is past](de6f1ea3-1c41-4ba6-9975-69e855cfc65e.md) · *ft-view*
+- [Donald Trump threatens tariffs on allies over opposition to Greenland plan](8c804726-aecb-4d48-b532-91334be8cd1b.md) · *ft*
 - [The threat to the global economy from Trump’s war on the Fed](77f43154-8ce1-45ab-bcfd-23b77ee06f21.md) · *ft*
 - [‘Sadness’ and ‘betrayal’ in Newark after Jenrick’s defection to Reform](c0c64853-c006-4012-b7ec-eca1e0bd2def.md) · *ft*
 - [CIA chief met Venezuela’s interim leader Delcy Rodríguez in Caracas](fcf7ad4f-c490-43a2-808f-06e842b0ec98.md) · *ft*
+- [US floats expanding Gaza ‘Board of Peace’ to other global hotspots](34617296-0816-4e94-b807-7cef5f90e4a1.md) · *ft*
+- [Introducing 'Business History': Young Warren Buffett](7abae854-7403-4b10-829b-63cd48abeccf.md) · *ft*
 - [AI voice start-up ElevenLabs in funding talks at $11bn valuation](5bb87485-7641-4577-8b64-144a1553d42e.md) · *technology*
+- [Doctors’ strike helped forestall NHS winter crisis, say health leaders](c9282c14-2f43-4801-a5cd-cffc64aa2fd5.md) · *ft*
+- [Can states stop Trump's immigration raids?](b65a7847-57ec-4b69-a8c5-bccb027aedf1.md) · *ft*
 - [Car glass repair group Belron in early talks for €24bn IPO](43698c1f-a56f-46af-8a24-bdd3e06df423.md) · *markets*
+- [Transcript: Disloyalty and defection — the Tory-Reform psychodrama](70899c42-cb2a-415c-87c0-7a86e47dea01.md) · *ft*
 - [Japan’s rally doesn’t reflect the economy, but might reshape it](868d7f34-accb-4e45-91b6-24e66d718613.md) · *equities*
+- [Donald Trump names Tony Blair, Jared Kushner and Marc Rowan to advise Gaza ‘Board of Peace’](e98e3cbd-9653-44a8-b9e7-daa467ddc945.md) · *ft*
+- [US Supreme Court to hear Bayer’s appeal against weedkiller lawsuits](1c95bd41-9bb8-4911-bede-650e953b00cd.md) · *ft*
+- [Paracetamol safe for pregnant women despite Trump autism claim, study finds](18ac00eb-0ab4-478c-9a5b-e4c4c5b47d1c.md) · *ft*

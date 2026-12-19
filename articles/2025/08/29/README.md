@@ -1,6 +1,6 @@
 # 2025-08-29
 
-123 articles · [August 2025](../README.md)
+129 articles · [August 2025](../README.md)
 
 - [Correction: adult UK population](086c5a36-c63c-4523-b5ce-861b6dcda711.md) · *ft*
 - [Letter: Blocking retail investors is restricting opportunity](0089ed5c-d2f3-45b8-b9be-c3e80f91ef0e.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Property tax reform: not just overdue, but inevitable](434c81e9-c685-4e04-9730-e6aae4befb3f.md) · *ft*
 - [Letter: Private finance alone cannot replace aid budgets](0672a82d-a148-412d-a0dc-1c744c7e33c8.md) · *ft*
 - [Letter: One reader’s turbulent relationship with Copilot](165a7f2b-2586-4337-9cfa-aeeef6d15140.md) · *ft*
+- [Letter: Irredentism remains the populist weapon of choice](d0c0430b-0a06-45e2-adc5-ed159246b331.md) · *ft*
 - [Letter: Shareholders should stand up to White House’s chips deal](6d7a4f55-99eb-43a7-bd4b-a4af1294b7d0.md) · *ft*
 - [McKinsey’s Vivek Pandit: India’s GDP growth at risk without Trump trade deal](5ffd6317-a608-4ff6-a5d1-60d685927285.md) · *ft*
 - [European imports of Asian jet fuel hit record during peak summer season](3abe381e-2494-4664-b225-3a0d0cff7382.md) · *markets*
@@ -23,7 +24,9 @@
 - [Milan’s expat ‘explosion’ brings new buzz to Italy’s financial centre](f33a01dc-f873-4c62-886f-f69562fb2e46.md) · *ft*
 - [How to invest in global stocks — and not rely on US-heavy indices](53f6b384-b9d1-4ed8-91b7-afb72f5729e3.md) · *equities*
 - [‘Massive’ oil reserves? Donald Trump’s energy plan baffles Pakistan](937b5b1e-6e8f-430e-aaa0-164447b8f333.md) · *markets*
+- [San Francisco without the rich: a photo-essay](e7bac4f8-f5d4-437a-8b33-657be8c26ab0.md) · *technology*
 - [The HTSI Beauty Edit: eight everyday essentials](c40d69d8-f457-4b28-a11e-4b2a7277d42a.md) · *ft*
+- [The HTSI Beauty Edit: 10 grooming products for men](a7e0a315-407a-4a42-9ff5-f47446cbae72.md) · *ft*
 - [Postcard from Norway: riding the twilight express](205ebc89-0769-48c0-a8f4-adc3563bb5fc.md) · *ft*
 - [How long can Airbus keep its edge over Boeing?](929073a9-c012-4774-8080-5f7e69dcdea1.md) · *ft*
 - [How to manage US asset dominance in portfolios](ff89a6da-6b19-4aa3-bf94-c71c2faa5139.md) · *equities*
@@ -55,6 +58,7 @@
 - [The last interview with Giorgio Armani](c133673d-26c4-4e13-9c3a-bfa87879811f.md) · *ft*
 - [El Salvador gives school children military haircuts in slide to authoritarianism](56900935-6d1b-44ed-963c-c5a2aaaf73d5.md) · *ft*
 - [Indonesia’s president calls for calm as protests mount](895845db-a786-4e1c-9fd5-ed194ef833af.md) · *ft*
+- [Thai court dismisses prime minister over call with Cambodian ‘uncle’](cccf8053-ed51-46df-97d0-e74f7ffade51.md) · *ft*
 - [Billionaire Ambani says he will list India’s largest mobile network next year](887ef8f8-c92c-4b09-97ec-095291f2e6b8.md) · *markets*
 - [Is pedantry doomed?](fd817d97-548b-40b5-9f8d-494e4a6562e3.md) · *ft*
 - [Zuckerberg’s AI hires disrupt Meta with swift exits and threats to leave](110786e7-6443-4dff-adee-0ac02c55aaa6.md) · *technology*
@@ -65,8 +69,10 @@
 - [The mysterious, massively lucrative, multibillion-dollar ARKK trade](0cd4a7b0-6ffb-41e8-817f-7a5fb7807376.md) · *equities*
 - [What Chinese customs data tells you about Africa’s energy future](db0402aa-9b12-4996-bafb-37e4f00f785d.md) · *ft*
 - [Empty Vessel — a narrative of neoliberalism stretched beyond plausibility](dac660d0-3eab-4789-b62d-9e72d1de5b83.md) · *ft*
+- [Thomasina Miers: ‘Our family sabbatical was more than I dared hope for’](db7251da-137d-43eb-a9c9-a27221ad2716.md) · *ft*
 - [Lebanon’s PM calls for global funding as it pushes to disarm Hizbollah](83709f3a-0a0c-41de-a1f2-ec05f12d4f78.md) · *ft*
 - [How to design the perfect playground](a17f9915-f1ad-4200-b1d8-4e9a48d6cbf2.md) · *ft*
+- [National Theatre director Indhu Rubasingham: ‘If I wasn’t scared, I wouldn’t be doing my job’](61cd7074-46fd-40ab-9338-8cf758b0e8dc.md) · *ft*
 - [Indian rupee tumbles to new low on Trump tariff concerns](9f4a9e61-698e-4c71-8cd0-314484ec1991.md) · *markets*
 - [FT Weekend Quiz: Alfred Hitchcock, Mikhail Sholokhov and Joe Exotic](bd1c60f8-6126-4e1e-9c7d-62f59c2a5da8.md) · *ft*
 - [Mini Crossword Number 73](3b34d29f-6a19-4638-ba76-c9c53081364b.md) · *ft*

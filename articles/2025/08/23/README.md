@@ -1,7 +1,8 @@
 # 2025-08-23
 
-43 articles · [August 2025](../README.md)
+45 articles · [August 2025](../README.md)
 
+- [How to rebuild global trade](fa3d43c4-fa26-4fe6-9a4b-603b09bfbcd8.md) · *ft*
 - [We Want the Funk TV review — how the groove fuelled a cultural revolution](4d8ac675-d8ae-44fb-baeb-a75e08759f7b.md) · *ft*
 - [My summer party – HTSI readers share their celebrations](10a86836-c4e1-443c-b587-cfa0716209b1.md) · *ft*
 - [In defence of the bank holiday](6d2876d1-078d-43b8-8048-28062c1440f3.md) · *lex*
@@ -14,6 +15,7 @@
 - [Lunch with a rock star, cooked by a star chef — Jay Rayner visits Pip in Manchester](19784696-ce28-41a3-ab53-15282a2dbe91.md) · *ft*
 - [‘Pulpit Blues’, a new story by Vinson Cunningham — inspired by the art of Lorna Simpson](f6d69213-4c18-41c5-937f-d5f6b6baabf2.md) · *ft*
 - [Four photographers rewrite the past — and imagine the future](9d316219-bfc1-4e7f-845e-15c39a394491.md) · *ft*
+- [Why learn French when your phone can do it for you?](7e49af9a-49a8-4761-a9a3-82dbedac2e70.md) · *technology*
 - [Laufey: A Matter of Time album review — old-school vibes from an Icelandic Gen Z star](6c4e8902-1394-4057-aa13-5c31491f6f6b.md) · *ft*
 - [Gaming enters its period drama era — but does historical accuracy matter?](9c903a7d-c1e0-4916-adc3-e6df60037e30.md) · *ft*
 - [How pubs won Gen Z over](cdf2b8e8-c613-4c37-90e1-3b0cd83e9959.md) · *ft*

@@ -1,11 +1,12 @@
 # 2025-09-17
 
-131 articles · [September 2025](../README.md)
+137 articles · [September 2025](../README.md)
 
 - [China trials its first advanced tools for AI chipmaking](8fd79522-e34f-4633-bc87-ef0aae2d9159.md) · *technology*
 - [Robert Redford, Hollywood icon, dies](b1954a4c-2f08-43ad-8ce6-a315b43501b0.md) · *ft*
 - [EU companies hit by renewed delays to Chinese rare earths licences](3193ddc3-fe9c-4349-8f2b-5cc76cbb48d8.md) · *markets*
 - [Trump shifts power from shareholders to bosses](7ca16566-2540-467c-b7b6-ed5207c585b4.md) · *ft*
+- [Is there a future for the ‘Amazon of Africa’?](cb8b0515-4554-4d33-9c3f-9c248a6f5404.md) · *ft*
 - [Guy Ritchie’s new smoking barrel? English whisky](65a58677-6eff-4b21-b489-29a0e882e417.md) · *ft*
 - [In charts: What Donald Trump’s tariffs mean for India’s economy](6d84550a-59ef-4b74-92b9-8d08b1e57f91.md) · *ft*
 - [Saudi Arabia cracks down on music ‘lounges’ after conservative backlash](2714824e-a68d-41f8-b8ca-06f9e5e8c83f.md) · *ft*
@@ -23,6 +24,7 @@
 - [Trump’s quarterly reporting move is the wrong idea at the wrong time](6c34814c-715b-4e45-915e-bb3a38948bcb.md) · *ft*
 - [Europe turns to Ukrainian tech for ‘drone wall’ against Russia](060875fe-95cc-4cbb-bec9-654422b045fa.md) · *technology*
 - [Should I hire an art adviser?](9d4699eb-4481-468d-b272-f9599031b507.md) · *ft*
+- [The debt landscape has flipped](b2d44ad5-62bc-4dc4-9bbc-90633fa596c6.md) · *markets*
 - [Socialists raise the pressure on Macron’s new prime minister](de63d520-df1a-413c-ac7c-df42e1d6a1a8.md) · *ft*
 - [Democrats hit out at plan to curb investor lawsuits against US companies](76e29fce-b705-4f86-ada2-dac72e849187.md) · *markets*
 - [Foreign investors in US assets rush for protection against swings in dollar](2a5ddef1-3392-4bd4-8449-d1dd51cc37ec.md) · *markets*
@@ -104,6 +106,7 @@
 - [Abu Dhabi’s Adnoc abandons $18.7bn bid for Australian group Santos](1036d62e-7cdc-4b27-a24c-5447d9c15f79.md) · *markets*
 - [Qatar sovereign fund invests $500mn in Canada’s Ivanhoe Mines](218644e0-3e3d-4caa-8598-8359a8e8f58b.md) · *markets*
 - [There are still too many concerns about the UK’s assisted dying bill](bf895b8d-e15a-4453-8545-2e6968c84bba.md) · *ft*
+- [Private equity group CVC steps up succession plans ahead of next fundraising](e47028bd-2900-4f6a-9c8c-43091e7ec3f4.md) · *markets*
 - [Top Tories call for probe into dropping of China spying case](7ea77157-6e9f-4dbf-829f-ca056898a9ba.md) · *ft*
 - [Robinhood gives armchair investors a new way to roll the dice](a39d0a2e-950c-4a54-b339-4784f7892720.md) · *equities*
 - [RedBird IMI scraps plans for ITV Studios bid](438165e7-994c-4eff-a722-79bc7fff6900.md) · *ft*
@@ -119,10 +122,12 @@
 - [Why ‘human agency’ is the new AI buzzword](6611d95f-9aeb-413b-90cc-939732d15633.md) · *technology*
 - [Deutsche Bank’s asset manager kicks off sale of data centre business](e4155b5d-c71b-4d47-80c0-903060ecc7d1.md) · *markets* (technology)
 - [SEC allows public companies to block investors from class-action lawsuits](5a41852a-8405-44b8-bd43-578d2b718040.md) · *equities*
+- [Eight hot tickets at this year’s London Film Festival](eef6d538-d3fa-42ea-aac4-e3e799f0f165.md) · *ft*
 - [DeepMind and OpenAI achieve gold at ‘coding Olympics’ in AI milestone](c2f7e7ef-df7b-4b74-a899-1cb12d663ce6.md) · *technology*
 - [Bean counters take the weak pulse of the economy](e0b48ac6-a70d-4671-bce9-3bb79d63edbf.md) · *lex*
 - [Say hello to the ‘Bonk Income Blast ETF’](8bdc2b3d-97a2-40aa-89cf-9826f490e59d.md) · *alphaville*
 - [A Brazilian court decision that bolsters democracy](671577a8-ab27-4ebe-b192-5e8e52b7890e.md) · *ft-view*
+- [UK talks to join EU defence fund stalled over participation fee](0f2b0d0d-4169-42f2-9134-59c650d9aa96.md) · *ft*
 - [US tech groups answer Starmer’s call for AI infrastructure spending](33f57896-09a5-440f-b618-09f41833f39e.md) · *technology*
 - [Federal Reserve cuts rates by quarter point and signals more to come](f1d4522b-331e-45d5-b676-24dc5b8e3c92.md) · *ft*
 - [Federal Reserve delivers regular-sized rate cut with dovish guidance](c6e6f774-d009-4dc3-aaa5-6e11d87f8117.md) · *ft*
@@ -130,6 +135,7 @@
 - [Doubts raised over whether France-UK migrant returns deal is workable](8d6ae370-ea08-47b5-9189-4ee7a0463ed7.md) · *ft*
 - [Novo’s Wegovy pill close to matching injectable version in weight-loss trial](44ceb964-cb6a-44b4-817e-d3c2a26d4ba4.md) · *ft*
 - [FirstFT: Trump ally votes for half-point cut to US interest rates](141a3356-ee28-44d1-875b-c187a7dbeabd.md) · *martin-wolf*
+- [Donald Trump soaks up the glory of his second UK state visit](d344311f-aa55-44b9-a52d-2ce72b8b6256.md) · *ft*
 - [FT Crossword: Number 18,164](33709773-7a0e-45cb-b8a8-80b1538cf4b4.md) · *ft*
 - [Argentina props up peso as crisis roils President Javier Milei](d22c4708-f05a-47ac-b028-b13d7cba68c9.md) · *markets*
 - [Disney’s ABC pulls Jimmy Kimmel’s show over Charlie Kirk comments](4d59dfa7-3aef-4804-992c-a147e60e38c6.md) · *ft*

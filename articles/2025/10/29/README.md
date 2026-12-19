@@ -1,6 +1,6 @@
 # 2025-10-29
 
-116 articles · [October 2025](../README.md)
+149 articles · [October 2025](../README.md)
 
 - [Rachel Reeves faces £20bn budget black hole](84f7bf87-bede-4bfc-a613-783a7fcb70af.md) · *ft*
 - [Hedge funds invoke antitrust laws in new frontier of distressed debt wars](a674a1cd-946b-4c1e-998a-5e6da6673598.md) · *markets*
@@ -9,33 +9,48 @@
 - [Nvidia supplier SK Hynix has already sold next year’s chips on AI boom](64e7dfb0-b32c-417e-b411-efc9098e1e3a.md) · *technology*
 - [Donald Trump says he will cut fentanyl tariffs imposed on China](3b788e7f-8a90-41fd-9cf5-8dcff8de74d0.md) · *ft*
 - [$12bn of debt: How First Brands Group collapsed](165fecb3-61f0-4783-bb88-9a472f1b3158.md) · *markets*
+- [Toxic Legacy, Ep. 2: Painted Over](36aa77ad-b995-4b93-927d-c42f1c782fab.md) · *ft*
+- [OpenAI’s long-awaited restructuring deal](f0018123-b66f-4abd-8f24-046973e07c80.md) · *ft*
 - [FT Ranking: Europe’s Long-term Growth Champions](9b6df37f-63a8-4327-93c6-321d1b412e50.md) · *ft*
+- [Transcript: The vigorous nods of Bessent](d828a724-1556-4725-a4b0-b652ef962f0e.md) · *ft*
 - [US versus China: a test of strength](c747197c-5a28-4435-b437-62daa4791973.md) · *ft*
 - [JPMorgan seeks to join front rank of retail banks in Germany with Chase launch](cbb88532-59b7-42a5-a5eb-1b152326711c.md) · *markets*
 - [Deregulation will pour extra fuel on the private credit bonfire](fddbcf03-f89c-451f-b882-6386d23ba368.md) · *markets*
+- [Freed Palestinian prisoners recount beatings and abuse in Israeli jails](d4e7e20f-e975-4b10-8dfc-5c0eb5b3fb11.md) · *ft*
 - [The Flatiron reborn: a pie-shaped slice of sky-high living](8ac61ec8-8bb2-4ba6-8d6c-3ccebb2c11bc.md) · *ft*
 - [Who will be Donald Trump’s next Federal Reserve chair — and what will they do?](88c7be12-abc0-4ecf-8f39-9684b1fe95ca.md) · *ft*
 - [Hedge fund tactics fuel Europe’s market for non-existent debt](b9041f2c-0300-4b6c-a6f2-794602d490f7.md) · *markets*
+- [Alireza Razavi on living in a modernist masterpiece in Paris](ba0e3103-c7aa-4743-984d-3f4863d45586.md) · *ft*
 - [Wine-tastings and white-sand beaches on Australia’s ‘most luxurious walk’](9f5786e6-265c-48f3-baca-401216e857c5.md) · *ft*
 - [It’s not about the food — Jay Rayner on the secret of a great restaurant](d75aa130-b350-4ff6-bc6d-6047d6847ad3.md) · *ft*
 - [Dead famous: The ghosts of Paris’s Père-Lachaise cemetery](1b4f13c1-02cb-4672-9f66-435d48d80bac.md) · *ft*
 - [I fear for my bling on the mean streets of London](28579747-5fe8-496b-a71e-56a5a6ba98b9.md) · *ft*
 - [Gates Foundation skews global health agenda after US retreat, study says](d2c6dcf9-0023-4fe1-a146-162051457002.md) · *ft*
 - [German start-ups set for deal on kamikaze drones alongside Rheinmetall](6945a079-e97d-4f28-b0b1-918f4fd8ee13.md) · *technology*
+- [Can I force my ex-partner to contribute financially to our child?](15465c31-097f-46d1-a068-84a2e44bc30f.md) · *ft*
 - [Slovenia plans to attract Chinese investment with ‘panda bonds’](8f91e50c-1faf-4288-b192-3c6f327b88c1.md) · *markets*
 - [Revenge against the banking nerds is near](0b7f6551-3662-404a-820e-df0995c16575.md) · *technology*
 - [Citi probe did not interview women who complained about executive’s conduct](be4ab80a-40f8-4cb2-81a3-cde101b5fa7a.md) · *ft*
 - [The global boom in solar — with or without the US](c4068478-c091-4e87-a3cd-5bfc71281ec8.md) · *markets*
 - [Samin Nosrat cooks chicken and chocolate cake chez Honey & Co](54070941-3e9b-474e-834b-efa0717d5895.md) · *ft*
 - [FirstGroup warns of competition appeal if Manchester train service rejected](4b2f6e63-8fe8-4d5a-bd4b-7ed128bb1fff.md) · *ft*
+- [The art market enters its ‘safety first’ era](f582f53b-d325-4150-b4b8-0145c694c636.md) · *ft*
+- [Phoenix in talks to raise more than £1bn to bolster its pensions buyout business](4e59f708-bf06-4c6d-9e7b-daac6dbc7b1b.md) · *markets*
+- [EU pressed to back critical minerals projects as China tightens grip](b6f87925-fe6d-43a5-a2c1-f8006fc8024e.md) · *markets*
+- [Cheaper, greener power is on the way](8bf14af2-8c22-4731-ad06-4a36277dff74.md) · *ft*
 - [If fraud is like cockroaches, beware the next infestation](8006b8b4-bc06-4504-bdc9-eb6f7c0e2688.md) · *lex*
 - [Sudan siege ends in bloodbath despite pleas for mercy](19d7f37b-cffe-4bf1-a64c-a88535ae017c.md) · *ft*
+- [UK must fix ‘systemic R&D weakness’ or lose big projects, report warns](82e6b7bf-afbe-49dd-907e-1d9b91c6e928.md) · *ft*
+- [Lakshmi Mittal’s energy joint venture bought Russian oil transported on blacklisted ships](52999650-6a10-4666-a5f7-a58c236bff62.md) · *markets*
+- [Transcript: OpenAI’s long-awaited restructuring deal](85ab6e09-57af-4fdf-abc2-f09d01f8f023.md) · *ft*
 - [‘Fire K&E’: the PE investor revolt against Kirkland](15e36364-7578-4aef-821e-856b18f98939.md) · *markets*
 - [Scott Bessent calls on Japan to let central bank fight inflation](2c5e23f9-d261-477e-9931-4095cef9da8d.md) · *ft*
+- [Transcript: $12bn of debt — How First Brands Group collapsed](edf951cc-8ab0-4d05-a10d-c9e59eaf5345.md) · *ft*
 - [It’s a junk rally](67fbf464-497b-4a79-9d45-fc64046f6c7d.md) · *unhedged*
 - [Is it really a bubble?](e65579d3-f513-44f4-91e0-246fefe66e4c.md) · *alphaville*
 - [Why the far right is expected to win Dutch elections but not to govern](18ad99b1-e79b-4123-9c27-66f943c48ac9.md) · *ft*
 - [FTAV’s further reading](663980d8-fcb2-4a59-96b5-bf64b84e2fc6.md) · *alphaville*
+- [UBS to appeal against court decision on Credit Suisse bond wipeout](7ca5f674-22b3-4bc5-813b-eebc9948924f.md) · *ft*
 - [Deutsche Bank reports record third-quarter profits as trading booms](3e9b13e1-61b2-4d07-bdcb-3171a19313f1.md) · *ft*
 - [Down Cemetery Road TV review — Emma Thompson plays a sharp-tongued detective in sprawling thriller](3f816367-532a-4ef2-a207-116e4f496c19.md) · *ft*
 - [Letter: Probably not the best way to boost the economy](75bc510a-6521-4c2e-9a93-767f48eda9a5.md) · *ft*
@@ -46,12 +61,17 @@
 - [Letter: AI is giving voice to the anonymous little people](2946fdb9-67f7-4125-adfa-719b28a1c993.md) · *ft*
 - [Letter: An analysis of Britain’s trade success with Asean](09ad1e3f-f0f9-41cb-8acb-38577d8a4116.md) · *ft*
 - [Letter: Road-building talk takes me back to the 1980s](f6352d8a-febd-4c71-9a29-b4c14d66ce45.md) · *ft*
+- [Mercedes-Benz profits slump as revamp costs and US tariffs take toll](6bef3f2b-9f17-481f-8da0-ebe008a32304.md) · *ft*
+- [Letter: Germany ignores the supply side at its peril](c1b21d6b-2eee-440d-b814-f654f8b300b1.md) · *ft*
 - [Letter: Dollar’s dominance is determined by US clout in global finance](f5440743-85c6-43bd-8c72-51dbb6f859af.md) · *ft*
 - [US set to speed up approval for some generic drugs in blow to Big Pharma](42fc1c2b-d7eb-408b-b0a7-51650a5cd631.md) · *ft*
+- [Labour best placed to become ‘Stop Reform’ force — if it improves](c908ef03-5f13-409d-97a2-9f17cb884db7.md) · *ft*
 - [US shutdown clouds economic outlook](5779b5cd-167c-4adb-9f89-1d08f13956ce.md) · *ft*
 - [US workers hit by slowing income growth](3a815437-2022-4c1a-9c7e-784dae4c66f2.md) · *ft*
 - [Israel says it will resume Gaza ceasefire after IDF strikes kill more than 100](2a409cee-562f-4879-9de5-d7c111b96804.md) · *ft*
 - [US and South Korea seal trade deal](59851cb3-c983-4d81-a1fc-a9c0189304cf.md) · *ft*
+- [Hurricane Melissa hits Cuba and Haiti after causing huge damage in Jamaica](b495b10f-220f-4d27-96f5-9242df7f9d24.md) · *ft*
+- [Aston Martin benefits from Jaguar Land Rover cyber attack](c08f7ade-94f0-4de7-b17a-b6b1ac4ab5fc.md) · *ft*
 - [OpenAI’s chief Sam Altman gets a licence to play the field](32e86970-321e-4489-9d88-6581a465d98f.md) · *lex*
 - [Nvidia becomes world’s first $5tn company](62933c70-261c-4b7a-a045-3f9f9cceccd7.md) · *technology*
 - [Gel manicures are bad. What do we do now?](811e5782-f792-42c4-bda2-1040497d378e.md) · *ft*
@@ -71,6 +91,7 @@
 - [AI start-up Character.ai bans teens from talking to chatbots](64065ad7-2f41-44b2-b58c-f5c122f5b923.md) · *technology*
 - [First ‘envoy’ for north appointed as Rachel Reeves looks to boost regional growth](d799ae54-7487-4a94-95a0-586bb6750d7d.md) · *ft*
 - [Keir Starmer refuses to stand by manifesto tax pledge](8b3cfd09-35ef-469b-bdb0-5d7502b6718d.md) · *ft*
+- [Epping sex offender received £500 to co-operate with deportation](bb1969e6-aee3-4b8d-a8b8-d11300d4050a.md) · *ft*
 - [‘Cable cowboy’ John Malone to step down from media and telecoms empire](1f9f4ed2-70e1-4c5c-9971-3200c9d4c672.md) · *ft*
 - [Booming US gas producers identified as top polluters in environmental report](f2e61232-9416-4bd9-a958-790338410187.md) · *markets*
 - [Morgan Stanley to extend reach into private groups in deal for EquityZen](a8c81bbe-ed9c-4e19-b3d6-0d53ac7fdef4.md) · *markets*
@@ -83,12 +104,16 @@
 - [EU to probe sale of Anglo’s nickel business to China-backed MMG](2aca3f8b-6cd7-4386-8c23-3aaf4f4eea15.md) · *markets*
 - [There are still spaces left at our NYC pub quiz on 11 November. Did we mention the prizes?](90e9180e-215b-4a4f-9ec6-8e758773f5dc.md) · *alphaville*
 - [20 ways to play the check](be9b3858-b223-4fca-83eb-6a2c587ca9a1.md) · *ft*
+- [Are we surrounded by narcissists?](ad0ab890-f49f-4c00-ad6e-c488bb4ba2dc.md) · *ft*
 - [Mittal joint venture says it has stopped buying Russian oil](d646b6c7-385c-4e05-aa5b-d126d21dd9cb.md) · *markets*
 - [Crown Estate under fresh scrutiny over Prince Andrew mansion lease](e86b7671-2096-488c-9c3e-86f25cf40358.md) · *ft*
 - [Germany’s fading economic opportunity](6fa19aff-503d-4fd8-a5dc-cafc06aa23ff.md) · *ft-view*
 - [The bridge that bursts Britain’s public spending myths](f0861743-bd84-4190-b7fd-d3b9fa6899db.md) · *ft*
+- [Sad, sexy, profound — Heart the Lover by Lily King](faad7fdc-9627-4934-b85e-3f1908109074.md) · *ft*
 - [Federal Reserve trims US interest rates by quarter point but casts doubt on December cut](dd938de1-f8c3-4e5f-b58b-412ac80579fd.md) · *ft*
+- [Trump administration quietly pays overdue WTO fees](e87a62d5-65be-4246-b7b1-290e34770f81.md) · *ft*
 - [Plan to cap ground rents causes concern among UK landlords](4ce56221-7940-4542-bbd9-e6178877e25e.md) · *ft*
+- [Powell says December cut not “foregone conclusion”](369b95b0-4e28-4c4d-8c66-6422fd394020.md) · *ft*
 - [Frank Bisignano’s increasingly great escape](075e268d-1ec9-47e0-bd78-dec2d9f95004.md) · *alphaville*
 - [Airbus sticks to jet delivery target despite supply chain disruptions](f50482bc-0d3d-43e0-8537-161f62bc000a.md) · *ft*
 - [Fiserv’s Argentine adventure results in tears](148bceaa-eaa3-4ffc-8278-da784cbec595.md) · *lex*
@@ -101,7 +126,9 @@
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](4c00b165-d432-425c-a5fb-96d88795181d.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](4cbfdc16-3307-44e1-8cff-10347d9e3c73.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](58f960df-3b6e-4553-b758-231df5e2c551.md) · *ft*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](5c7f0062-848f-45ed-a143-e4682c62afc6.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](5e8dbd9b-4b90-4148-aa2e-d0ec264f5037.md) · *ft*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](783990b1-ebf6-4623-a4eb-b9631e9316a3.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](82122092-8ecd-4641-acc9-067b8dbcf4e0.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](88477ecd-2b7d-49b3-a4ca-2c8d9dde203c.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](955571d9-b144-4570-9ce1-5173cc96e735.md) · *ft*
@@ -109,9 +136,15 @@
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](acc29643-e6b3-4e57-adef-4414460128e0.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](b3dc33b4-15a3-4dd3-95be-944e4944ba81.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](bcda8fb3-64b6-4d34-8d7e-102daeba5a34.md) · *ft*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](beaaadd2-51b8-47c9-bf87-9340a8130ae5.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](c07f1bfd-586d-4783-9e49-ba214c30ac77.md) · *ft*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](c7f2da8a-25a0-40aa-a122-bd09087c66cb.md) · *ft*
+- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](da0e250e-8cfc-476d-968c-fb8913168034.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](ff152c43-02ed-464e-b1da-cd1b97bbec51.md) · *ft*
 - [Thikra is an intriguing swansong for the Akram Khan Company](c70ab691-d5b3-4134-8b73-9a93fc8b1193.md) · *ft*
+- [Rachel Reeves looks at early scrapping of windfall tax on UK oil and gas sector](3a44080e-3331-4cdd-9c3c-408225e3632f.md) · *markets*
+- [Starbucks arrests sales decline as turnaround builds steam](eb78abea-5ee0-47db-8179-69551d87aee4.md) · *ft*
+- [Netherlands swings to centre after far-right setback](53e79e6a-3b86-430e-a490-c1e2798b1fdb.md) · *ft*
 - [Chipotle lowers sales forecast as consumers curtail dining out](ea85973a-980d-4ba7-b647-396b78667cdb.md) · *ft*
 - [FirstFT: US and China agree one-year trade deal](3182ab0a-cc4d-436d-abc9-11ae602d9e8a.md) · *ft*
 - [Exxon cancels briefing on progress of $30bn Mozambique gas project](383c5e31-3365-4cfa-bbdc-f9a9836b04b8.md) · *markets*

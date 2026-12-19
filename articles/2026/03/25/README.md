@@ -1,49 +1,87 @@
 # 2026-03-25
 
-45 articles · [March 2026](../README.md)
+83 articles · [March 2026](../README.md)
 
+- [Letter: Trump opens a Pandora’s box he cannot now close](7d413288-e488-4f16-8e61-c311a083f3b1.md) · *ft*
 - [Pentagon appears to be ‘punishing’ Anthropic in violation of free speech, judge says](68f6a495-72a5-4dad-9696-8f7a893e3569.md) · *technology*
+- [Letter: Confluence of forces behind green energy’s attractions](0016fe43-d9b1-4205-b789-b601f19cc39b.md) · *ft*
 - [Canada and Norway move to capitalise on Iran war oil price surge](982bc5d7-e539-45ce-8e28-52b604790d83.md) · *markets*
+- [Democrat wins election in Donald Trump’s Mar-a-Lago district](d63336c1-851f-4ab2-a68a-8473576a23ad.md) · *ft*
 - [Musk lawyers try to bar judge over LinkedIn ‘like’ cheering legal defeat](c53cfaa8-8db1-49b1-b877-3ac7b2095966.md) · *technology*
 - [Private credit’s public reckoning](e6ad5687-6c5f-4d1e-9121-2f12464ea9b2.md) · *markets*
 - [China reviews $2bn Manus sale to Meta as founders barred from leaving country](d9123d9d-c807-41d6-8a17-80ff1111834a.md) · *technology*
 - [Bathhouses to rice crackers: Japan’s small businesses suffer Iran war energy crunch](6d0adb2e-22a2-454f-b9ea-9a177dc07157.md) · *markets*
 - [Gold hasn’t been acting like itself lately](92bf4753-47d3-40d0-b3f6-a1d6a14697c6.md) · *markets*
 - [Tumbling gold price puts ‘haven’ status in doubt](dbb810ae-0886-40fa-9f2c-e4676eec299c.md) · *markets*
+- [Surge in students taking foundation years in UK as questions raised over outcomes](fe41f840-7dc6-4f35-aa70-88aea15addee.md) · *ft*
 - [The Infinity Machine — a deep dive into the mind of Demis Hassabis](100d89bb-1b8f-4ca3-bcda-46f802112c04.md) · *technology*
 - [BNP Paribas muscles in on the Japanese buyout market](d8dd2a30-3d0f-4286-bfef-4133a1b6b0c8.md) · *markets*
 - [Europe needs more private credit, not less](48d54a43-7fec-4036-a00f-4ad33b8bdb5b.md) · *markets*
+- [Germany’s Haub family revives $2bn listing plans for OBI and Kik retail businesses](8e607e6a-bc73-4d4f-99c1-15a61bb13b51.md) · *ft*
+- [What’s fuelling India’s art market surge?](052a3337-8603-413d-89d8-3490b44db823.md) · *ft*
 - [Companies speed up debt raising plans amid market volatility](747a6191-0320-4c21-a80c-cb9627c45e07.md) · *markets*
 - [Oil and gas companies seize the chance to lobby for Arctic drilling](1bb72cf7-5fc6-4ee9-ae76-73f7937407f1.md) · *markets*
 - [European airlines hold off jet fuel hedging in Iran war gamble](6d4dc223-3295-49bb-8b35-041a5e6a96b6.md) · *markets*
 - [Estée Lauder — Puig mix-and-match would be hard to absorb](5acc4bb9-bb3e-442f-80dd-be8de53b32bd.md) · *lex*
 - [Italian PM Giorgia Meloni looks for gas supplies in Algeria](61ac03a0-83b9-4f02-99cd-b2a19885450d.md) · *markets*
+- [Nato chief riles Europe by backing Trump’s war in Iran](6e0b65e1-df3c-41cc-aec1-628dd925f94a.md) · *ft*
 - [We must not underestimate the peril for democracy](c4c1dc52-4e85-4eba-9ba3-e704a0827558.md) · *martin-wolf*
+- [Transcript: Gold hasn’t been acting like itself lately](1898c4ec-919b-4109-9cfb-298b84328fb3.md) · *ft*
 - [FTAV’s further reading](7337008d-82e8-4374-94c9-11829b8d4037.md) · *alphaville*
 - [What’s moving long-term interest rates?](f213194f-9764-4367-89c3-e157b51e41a8.md) · *unhedged*
 - [Que Sora, Sora](5acd6554-fb76-4d44-9037-47995b8746b9.md) · *alphaville*
 - [African economies brace for fuel shortages as Iran conflict hits energy](25959ede-3d9b-4d3e-8218-b878cc2f9a32.md) · *markets*
+- [The rise and rise of the factory conversion](087cfd3e-c7ca-44ce-b52e-98e358bf968f.md) · *ft*
+- [How the chandelier swung back into fashion](82a7b3c0-90eb-4c09-9a7c-d98b3767fc5e.md) · *ft*
 - [Hedge fund Caxton extends losses to $1.3bn as Iran war rocks markets](21191b60-c5fc-4c49-be1f-87c0beafb016.md) · *markets*
 - [This is nuts, when’s the crash — AI cow collar edition](a299f667-8448-45e7-a040-17091f9139b7.md) · *alphaville*
+- [London house prices fall for sixth consecutive month](0ae454cb-285f-47a2-8f42-7e589ab8e307.md) · *ft*
 - [Russia reaps fertiliser windfall from Iran war](615309d5-5aa1-42a7-bb34-09d7f29c7d79.md) · *markets*
+- [Why the Bank of England will not raise rates this year](dec09230-e2bc-44d4-be5c-1b53fe4d0284.md) · *ft*
+- [‘Just call us the Antwerp Six’](ac593cb4-0b98-4f43-8660-746e93a60c0e.md) · *ft*
 - [The ever-changing tune of BlackRock’s Larry Fink](d8f32e06-2618-4c9a-96f5-ce9d3f60ba52.md) · *markets*
 - [Apple rolls out UK age checks for iPhone users](c36dc645-8cd4-4e69-a9ce-3a0ac4071264.md) · *technology*
 - [Accountancy regulator eases supervision of UK audit firms](fff404a2-cc61-4189-8210-d712ec53cccc.md) · *markets*
+- [There is a solution to the income tax ‘cliff edge’](e8f10ba1-e555-45c9-8c46-8ef77aa38854.md) · *ft*
+- [How a US assault on Kharg Island could unfold](187deed0-f1c0-4eb0-a017-ac59dc30750a.md) · *ft*
 - [PDD’s magic money machine keeps turning](5a75ee7c-101f-468e-bd2b-d2bf35caf71f.md) · *alphaville*
 - [Crispin Odey says he was ‘the victim’ and denies trying to silence woman he groped](8997e030-bc94-4a69-a38a-c93c5f75f07e.md) · *markets*
+- [The problem with doomsday deadlines](32564d69-fd83-4342-8c11-160ca0ca85b3.md) · *ft*
 - [Donald Trump taps Silicon Valley billionaires for policy advice](339d236b-0a60-4250-a4b5-25e2de51cee9.md) · *technology*
 - [KKR and GIP among bidders for Patrick Drahi’s multibillion French fibre network](b8424c5e-74e8-405b-97d3-387c34af5641.md) · *markets*
 - [ECB warns Hungary’s seizure of Ukraine cash risks euro credibility](71982da9-c7b3-472c-9260-8402648bfa4b.md) · *markets*
 - [Markets were not made for Trump’s never-ending ping-pong](ccdbf058-c395-416a-9e69-212cd52463d3.md) · *markets*
+- [Henry V theatre review — resonant RSC production interrogates the price of conflict](96691591-8ffe-4825-b458-6ddbf3c9bd3f.md) · *ft*
 - [Germany’s Uniper warns EU methane rules will hit Europe’s energy supplies](b8de67ac-b245-4a01-8211-af56d4f3a21a.md) · *markets*
 - [How the pandemic changed work](58db8cdd-dbf5-436d-be03-ecb487548e55.md) · *technology*
 - [UK carbon dioxide plant to reopen over fears of shortages linked to Iran war](802d0319-21ea-4793-a0f3-5fcc0b5cd5c8.md) · *markets*
 - [Meta and Google liable for social media harm to children’s mental health in landmark US case](d3d80bd4-d2b1-4522-9752-4071df5b4c0a.md) · *technology*
+- [Fed up with train delays, Germans are betting on how late they’ll be](72839510-58de-4291-bf25-f3a34f0a5059.md) · *ft*
 - [Tokenised stocks are coming, and ideally nobody will notice](8dcec0bf-69d5-4847-bf3f-65a58e5ab725.md) · *markets*
 - [Elliott offers Synopsys a masterclass in throwing its weight around](d85e6147-2373-4bea-8e3b-3169e1a15213.md) · *lex*
 - [Senegal defends use of derivatives in €650mn of undisclosed borrowing](dafe4ced-857e-4045-b0ca-fa941f49affe.md) · *markets*
 - [The other Strait of Hormuz shock](de9ada11-81be-4d31-825b-54d72bdef03b.md) · *markets*
+- [British employers to be required to report ethnicity and disability pay gaps](22401378-8ff2-45e1-b31d-5a0d66af92c0.md) · *ft*
 - [Russia sending drones to Iran, western intelligence says](d5d7291b-8a53-42cd-b10a-4e02fbcf9047.md) · *technology*
+- [Monte dei Paschi revokes chief executive’s powers](0d8aab39-20cb-4159-b114-1f5bc30fd904.md) · *ft*
 - [Republicans back Iran war even as voters feel ‘Biden-level’ petrol price pain](44d96671-06bf-4279-beb5-c2796fa3e383.md) · *markets*
 - [SpaceX boosts IPO ambition with plans to raise $75bn](37a14f36-77f6-413e-a4d5-b05cefbddfb1.md) · *markets*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](05dc3e83-6227-4886-9f51-98ef0738df15.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](05f9ba7e-1553-46d1-a79e-582f7e6ec639.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](09b8e942-7db4-4bd5-a7a0-d7823f4a8572.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](0cee1548-a38e-40c7-b519-22d6ba9457f0.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](1cf7d452-85b2-4a77-8efd-035abdd526e5.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](1d92ecc5-f810-41f3-9dc1-465acbdd9a5b.md) · *markets*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](25264758-e8d7-4337-b7b4-e45bd451e2a0.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](31abd70d-d380-48dc-8bb9-bb1ebedc7a2f.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](61ce4f17-661c-44c4-9344-f921e855af52.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](6506da33-4363-4674-88c0-5c5ab7aa80ff.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](77bfeba8-4278-48fb-ab97-383067eea793.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](83828bc4-e15b-43f5-bcc4-36fb9d4d39e9.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](9bf6c79b-5093-4649-8372-6090dff9a45e.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b11405df-73b0-433f-a729-360cfbc08666.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b1e1c558-636f-49b1-9829-a74ce9c8f479.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b298243d-260c-4fe3-bd72-1d486b74565a.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](cfdd8aea-1b4d-4aaa-890d-d61a0eeade2b.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](db95d495-1818-4ea2-9196-eb085aa14c4d.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](ecab1ab8-f617-45be-ba41-06be7d52ece6.md) · *ft*

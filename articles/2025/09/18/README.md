@@ -1,6 +1,6 @@
 # 2025-09-18
 
-140 articles · [September 2025](../README.md)
+150 articles · [September 2025](../README.md)
 
 - [Correction: European Commission funding](a44ee237-8135-484f-a2a3-3a40cf6a92dd.md) · *ft*
 - [Letter: Self-assessment tax returns: a nightmare for expat Brits](0de6b948-e163-47dd-8b9c-445e46f18549.md) · *ft*
@@ -8,12 +8,16 @@
 - [Letter: Characteristically Chinese](391e241f-c51b-42a9-9053-1022dfb3b81b.md) · *ft*
 - [Letter: Why Wall Street unofficial data story resonates with Turks](61e9a6ac-70cc-4650-9b34-e8ace4946824.md) · *ft*
 - [China’s flying car start-ups take their case to the skies](181b631b-a84a-4e4d-b2b2-69ff81de551c.md) · *technology*
+- [In Charlie Kirk’s name: Trump officials signal move to limit free speech](336c171c-f49e-41e5-81c1-9018a6949d2c.md) · *ft*
+- [Trump makes second UK state visit](509b2e95-d498-43aa-a34a-72052254a32d.md) · *ft*
+- [New York Times chief warns Donald Trump is deploying ‘anti-press playbook’](a2b3b54b-73b4-45b4-a1cb-73cadce46d60.md) · *ft*
 - [Santos shares slump after Abu Dhabi’s Adnoc abandons $18.7bn bid](9017a597-893e-476a-bc74-fa31361afdc3.md) · *markets*
 - [Mark Zuckerberg promises new smart glasses will unlock ‘superintelligence’](cec6cc7d-26e7-4cdf-9068-b86f810ad69c.md) · *technology*
 - [The Fed changes course](c74fd58d-a42c-4eae-a1da-09adc722171e.md) · *ft*
 - [Russia’s drone incursions put Baltics on alert](ebf63427-9a5c-45aa-b01e-32d7ca5296e5.md) · *ft*
 - [With the Law on Our Side — Lady Brenda Hale examines how Britain’s courts do and don’t work](4c85d719-f732-4981-b11b-8b2ee0a6ffeb.md) · *ft*
 - [Trump tariffs on EU medical devices will drive up US patient bills, industry claims](308e2718-90b4-4143-87dd-d398269f073c.md) · *ft*
+- [Guns and butter: Russia chooses both](8a3d3fcd-f530-4c03-97fe-a172185f9f62.md) · *ft*
 - [Runway’s Cristóbal Valenzuela: ‘A new wave of actors will do things not possible before’](b7ea4469-d6d3-4203-ac65-8e3afcc17e27.md) · *technology*
 - [Exxon and Chevron beef up energy trading to take on European rivals](7d104314-8fe6-478c-a510-46606a16d9f4.md) · *markets*
 - [Why the Rolls-Royce Phantom is still king of the road](bfaee678-8554-4f19-9410-468319a65f30.md) · *ft*
@@ -51,11 +55,13 @@
 - [Apple eyes foldable phones and VinFast pivots to Asia](0b000b79-fe7e-4097-bc4d-20959c2e1255.md) · *technology*
 - [Switzerland’s Roche strikes $3.5bn deal to buy US drugmaker 89bio](bdcd53d5-047b-48a8-94c6-2c2311a1453a.md) · *ft*
 - [Retailer Next warns UK economy faces years of ‘anaemic’ growth](23e54934-dbf3-44f8-91bf-631bd48bbb0a.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](04c6d35e-33be-47e4-b744-0bc9fd7ad742.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](069d60e2-d46f-4613-8048-5237a805a7a6.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](20614858-c98a-46f1-b862-c59babb94178.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](31a5a4ce-5542-41f7-b059-ec4468b4887e.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](376adf4b-ec98-4fa3-bffb-6d7c69b9ee6f.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](37fa8e6d-1e72-4ab8-80d4-a6768d06eac0.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](3e6e9e5f-0710-493a-bc30-8539e8491f40.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](42385ba0-362b-4c97-91e0-118d3b48ad51.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](490d9eda-32ba-4a6a-b0ba-c6a238e71422.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](4a6f861e-105f-4bf3-91cb-b6fb85204ccf.md) · *ft*
@@ -71,6 +77,7 @@
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](aed437da-ae2e-4ec7-aab3-9fc7c4ac073a.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](afcfbd5a-a922-4b58-9cf8-b5c7852764e5.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](befbc41f-4fcc-452a-9097-9b08a90ed9b8.md) · *ft*
+- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](c37236b3-8154-46de-9d4f-70e68ded9204.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](c7b44a9a-abfb-4da8-970d-029e690417da.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](ec07a1c0-d626-4b6f-a6c7-6a90510f635b.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](fd47783d-a5f1-4d24-a307-947d6c332a6a.md) · *ft*
@@ -82,6 +89,7 @@
 - [Deliveroo CEO to step down after DoorDash takeover](549ad1ac-ff85-48ee-9f39-ed20940be070.md) · *technology*
 - [Continental’s spin-off starts first day of trading at lower than expected price](6a202759-8e66-4bfa-8e08-f6d61132022f.md) · *ft*
 - [Octopus Energy to spin off technology arm Kraken](1eb0d477-05d8-4920-ad72-909a9854fac8.md) · *ft*
+- [Chile’s plummeting births take fertility rate below Japan’s](315f7420-104a-40f5-ad2e-12520cb095ad.md) · *ft*
 - [The threats facing Poland](3df096cd-5a0d-4632-be5d-753faa573b40.md) · *ft*
 - [How to pack it: HTSI’s perfect case edit](ab66c60e-6aa3-403f-aa8f-cb018634f12b.md) · *ft*
 - [Eric Trump says crypto can ‘save the US dollar’](0d40abd6-70e3-4332-80e4-aa852cb9f026.md) · *markets*
@@ -105,11 +113,13 @@
 - [BoE signals crackdown on offshore reinsurance risk in pensions](da91df70-4652-486d-946a-f04c20fc96fa.md) · *markets*
 - [UK police arrest three people on suspicion of spying for Russia](c4c0981f-8e5a-40da-bfb9-b77c2fe917ea.md) · *ft*
 - [Donald Trump receives royal welcome ahead of talks with Keir Starmer](74013e9b-8322-4bd4-8482-f3124a260b67.md) · *ft*
+- [Youth-focused news group co-founded by Will Lewis receives Qatari cash injection](eb2deeed-0919-4ac6-88af-b2046ff43349.md) · *technology*
 - [AI models must adapt or die](8192467e-e9d7-4c0a-ab0d-59bd6351a1bb.md) · *technology*
 - [Why it might be the time to repeal the Fed’s dual mandate](0fdb84da-8cc5-46d7-84be-e9488752edd7.md) · *ft*
 - [Melania Trump’s state visit hat let her hide in plain sight](a5c5e6c1-43b8-4240-9d9b-ed600db01168.md) · *ft*
 - [Donald Trump’s adventures in Windsorland](b1199ed4-d6c5-41df-9a9f-e7f7e5fd346a.md) · *ft*
 - [Arbitration doesn’t work, but there’s a better way to attract foreign direct investment](ef828174-78e8-4d5f-83d4-1db43ec2cbe6.md) · *alphaville*
+- [Briton charged in US and UK over major cyber attacks](54ee56ad-8d04-4a14-a7cd-1c414a38ff6f.md) · *technology*
 - [FT quiz: the week in news](4a978566-7f82-4df4-8241-0fdd6773c02d.md) · *ft*
 - [An ailing strip club exposes the perils of skimpy finances](c3c03666-4cb3-47c6-b445-04c4228b6e59.md) · *lex*
 - [A Big Bold Beautiful Journey film review — Margot Robbie and Colin Farrell star in a sugar-sweet romance](8e46ffa4-6995-4ea5-ab12-c61ba31b4603.md) · *ft*

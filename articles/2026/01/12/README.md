@@ -1,43 +1,104 @@
 # 2026-01-12
 
-40 articles · [January 2026](../README.md)
+101 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,265](b2009ad6-9306-4246-9503-abb90fe57e8f.md) · *ft*
+- [Share of London homes sold at a loss higher than anywhere else in England](dbefd2d9-149d-45b0-88d5-886bd1952c02.md) · *ft*
+- [Police chief calls London ‘extraordinarily safe’ as murder rate hits historic low](52b03928-9eae-4392-81d2-b6b302086706.md) · *ft*
+- [Correction: Elizabeth Dickinson](dd84847e-348e-4562-812c-4351f1a4ca97.md) · *ft*
+- [US prosecutors launch criminal investigation into Federal Reserve’s Jay Powell](a4230e9a-504a-4e39-87bc-9450e2b71287.md) · *ft*
+- [Letter: The womanising Hawkeye would have understood AI](e05d8bff-6184-4551-88d2-b587170da966.md) · *ft*
+- [Letter: A baby boomer wealth cascade? Don’t bank on it](518d3221-7a7b-4379-adff-b0f7ba28ee41.md) · *ft*
 - [Letter: Tighter drink drive rules: a fresh blow to rural Britain](ec2360de-d526-470d-9af6-41656605ac82.md) · *ft*
 - [Letter: When ‘lies sound truthful and murder respectable’](78412017-b5d8-449a-b8f2-d017602c89f2.md) · *ft*
+- [Letter: Bold works of art you can only see in Harlem](4785e4d6-3aea-4232-ba53-751225fa0991.md) · *ft*
+- [Letter: Luxury consumers want more than just branding](42a48d1c-fda2-4175-9ece-8091f5323880.md) · *ft*
+- [Letter: A Greenland-Denmark fallout is EU’s big risk](67bddf07-99e9-4f5a-8d76-bcbd9b4ad04f.md) · *ft*
+- [Donald Trump says US ‘looking’ at military operations in Iran](62f8d723-fcb2-4712-8b61-a13e967f642a.md) · *ft*
+- [Donald Trump threatens to block ExxonMobil from Venezuela](5a97cb9f-548d-4480-a3c1-713beb61b8d9.md) · *markets*
+- [Transcript: US opens criminal investigation into Fed chair](0e573ac5-7327-4552-80b6-64c5b55c205f.md) · *ft*
+- [US opens criminal investigation into Fed chair](505d31c3-f923-4a6d-af16-89c718644887.md) · *ft*
 - [Strategy diehards keep faith in company that ‘the market doesn’t understand’](5922c37e-ce37-4c32-9b20-c41db44ce4a9.md) · *markets*
 - [Young Africans turning on liberation parties, says Mozambique’s opposition leader](b13afa26-9923-46f0-a463-716e1448cc44.md) · *ft*
+- [How luxury fashion houses are becoming full-blown Hollywood producers](cf3dcb35-846b-474d-b0ec-8cc232514f29.md) · *ft*
 - [Defence jobs boom as Germany’s arms companies go on hiring spree](6d2503cc-c7e8-4c2f-a6c5-07998e1d9b40.md) · *ft*
 - [Friedrich Merz under pressure to ease ‘firewall’ against Germany’s far-right](8d407c88-78ed-47ad-82dc-2e446a7e7249.md) · *ft*
 - [Private equity backers offload record amount of old fund stakes](8d6d421b-1065-4619-9059-68e0679959e8.md) · *markets*
+- [The secretive powerbroker with a tight grip on corporate Spain](708bbf41-a174-4c04-b96d-c6cfeca2a805.md) · *ft*
 - [How to make the fluffiest pancakes in the world](909b2161-1671-40b2-a7d1-ba2741be226e.md) · *ft*
+- [Portuguese food is stepping into the spotlight in London](d78b3893-515c-4984-81f6-818ac09fc99d.md) · *ft*
+- [Wall Street heads for best investment banking year since pandemic](f3d79af1-b55a-4c86-b39a-41bf3cec77d1.md) · *ft*
 - [An analogue native’s guide to digital success](0ac3fd16-bd45-4451-bb6c-64e5047408e3.md) · *technology*
+- [UK competition watchdog cleared every merger in 2025 after government pressure](e8cd577b-ea1d-4d30-8709-273310a24ea5.md) · *ft*
 - [The risky bet by AI start-ups](748a8ede-d388-4fa1-8d56-613eca386cbc.md) · *technology*
 - [India needs to import more capital and export fewer workers](999a8dd3-a494-4bf9-892f-22446b9de73b.md) · *ft*
+- [McLaren wins $2bn cash boost to ‘go offensive’ and expand model range](d0efb764-ce8b-45e0-8501-6758d1aaeeba.md) · *ft*
 - [Tiny satellites take Glasgow to the stars](2332ea18-65cd-409f-b0b9-61ddd77b6d4a.md) · *technology*
+- [Trump’s new ‘great game’: mining, mapping and mercantilism](0d2a957d-8897-4054-ba04-b6ea22e199e7.md) · *ft*
+- [A Ghost in Your Ear, Hampstead Theatre review — high-tech horror that gets under the skin](bb1b1ed8-0f23-40d3-a45e-b17c9efde3c9.md) · *ft*
+- [The reinvention of America’s shopping malls](734a43af-0921-4046-822c-ee9e17692613.md) · *ft*
 - [Wind chiefs warn of global ‘spillover’ from Donald Trump’s green crackdown](2fbba1aa-5cc1-4a44-a74b-46d206f60000.md) · *ft*
+- [Patrick Drahi revives sale of stake in German broadband network](0783b2eb-3e90-44ce-8c9f-ee79b78e013d.md) · *ft*
+- [Why Italy is turning its insurance giant into a pawn of power politics](a93c4998-823a-4c64-b38d-443f8e0e81f6.md) · *ft*
 - [‘I don’t want to live in an American empire’: Greenlanders bristle at US threats](20cbe59e-0ab9-4027-b1ff-b5d738f1bc49.md) · *ft*
+- [From winter chillers to what Paul McCartney did next — the best new audio books](170b5fb8-868a-459b-9f23-3d2bca704160.md) · *ft*
 - [Japan’s PM Sanae Takaichi weighs calling snap general election](606da230-0532-4715-bcf3-ca09611f041f.md) · *ft*
+- [EU loans-for-arms payments to start in March, bloc defence chief says](53bf1038-97e1-4b79-bac0-2901e963c3cf.md) · *ft*
 - [FTAV’s further reading](9e4f192e-3610-4a3c-b731-84e222f43db9.md) · *alphaville*
 - [Asset Management: Bumper payday for hedge fund titan](1020bc44-7f2a-485c-8aad-c2f94b01e6cd.md) · *ft*
 - [Criminalising the Fed](21b5418c-0c55-4a10-94ac-cb4faeafea32.md) · *unhedged*
 - [Gold hits record high and dollar weakens on Fed independence worries](09aa1ffc-3776-4c72-8342-47d4d1bd5186.md) · *equities*
+- [Heineken chief van den Brink to step down](a1673071-ea5d-46de-94cc-9a089c15b74f.md) · *ft*
+- [British Land chief to depart for role at GIC-backed developer](c9295f70-622e-4c70-a483-f7ea880a1c01.md) · *ft*
+- [UBS warns Swiss government to water down bank capital plans](31bbd8d0-d804-4489-89b3-01adae2dcc9b.md) · *ft*
 - [Labour’s electoral strategy debates are a distraction from governing](41b03ffa-78e2-4510-88d9-c1b9dc74166a.md) · *ft*
+- [UK to compensate tortured Guantánamo detainee](be98b912-bc4d-442a-9d94-3e2630980412.md) · *ft*
+- [Ex-Moderna executive to lead UK health data service](8315e70e-82fe-4170-b05a-b658b454a400.md) · *ft*
 - [UK to outlaw non-consensual intimate images after Grok outcry](8eec6d77-c72e-4e8f-a6b5-ce82575e71c6.md) · *technology*
+- [The mega-rich are flocking to Washington DC](372af786-2525-489f-9297-f6a3716a69ce.md) · *ft*
+- [Nadhim Zahawi defects to Reform UK](be92400b-c18c-42df-bb76-f749ac9a1b12.md) · *ft*
 - [The gloves are off in Trump’s fight against the Fed](a5a66e9d-7c4f-4d7b-a40a-670dc761c0a5.md) · *ft*
+- [Shares in US credit card issuers slide after Donald Trump calls for 10% rate cap](5b1ea851-5613-48ae-a8a7-5653855d507e.md) · *ft*
+- [Former Polish justice minister granted asylum in Hungary](a947ac05-b490-4481-be2a-65e6e32d0f55.md) · *ft*
+- [Eric Lu’s controversial Chopin Piano Competition win was deserved](473f1fb8-a1c6-4c68-92d7-87e3fbe341f5.md) · *ft*
+- [Europe needs to think the unthinkable on Nato](56907500-b6f6-4511-a423-368837a2182f.md) · *ft*
+- [EU has tepid zeal for geoeconomic challenges to Donald Trump](8a818ae9-ffef-449f-8d08-1571f3cd1296.md) · *ft*
 - [Bill Pulte: Agent of Chaos](d3b17ee1-7f2f-470c-a4d7-272874b5367a.md) · *alphaville*
 - [China’s ‘Are You Dead?’ app checks in on growing cohort of people living alone](e92d62d4-26db-40f9-8d4e-a2a84c2e51ec.md) · *technology*
+- [Chess: Hastings seeks a sponsor for historic centenary tournament](ce3c6f7b-f3d3-40af-951e-c82e2863c65e.md) · *ft*
+- [Bobi Wine: Ugandans must not allow another stolen election](ec219bd7-8b71-4e57-99dc-7e120772d765.md) · *ft*
+- [The next Fed chair is . . . Donald Trump](59e72013-5e97-4895-b5cf-2df8f5e3ba68.md) · *ft*
+- [What will China do now?](e78f1ca4-ff66-4f5a-bc42-b88ea777b207.md) · *ft*
 - [Dina Powell McCormick appointed president and vice-chair at Meta](1255421d-4634-4258-9ea0-c2365010a862.md) · *technology*
+- [How Iran’s economic pain sparked explosion of unrest](770dc40f-66be-4542-a584-3b6144117314.md) · *ft*
+- [Paramount threatens proxy fight in battle for Warner Bros Discovery](42fefbc1-064e-48ee-8fda-c5a598620540.md) · *ft*
+- [What is behind the criminal investigation into Jay Powell?](91fc1f90-f1b4-4419-a729-b0c2c18287a9.md) · *ft*
 - [Nvidia and Microsoft back AI breakthrough for gene therapies](29ec4303-cb70-48b5-a28c-320a7062cdd3.md) · *technology*
 - [M&S might just serve up something fresh in 2026](1ff93b6a-0458-46c4-925f-f9cce84bbb95.md) · *lex*
 - [Alphabet hits $4tn valuation on AI hopes](02d44794-815f-40dc-9b49-0e10432147a9.md) · *technology*
+- [UK armed forces not ready for ‘full-scale’ conflict, says military chief](551e8df2-dc3b-4a99-b89d-4aa93c5c22f1.md) · *ft*
 - [Investing in America Forum](475c91c8-2796-4676-b74e-cf899d3cc532.md) · *ft*
 - [Former Federal Reserve chiefs attack Department of Justice probe into Jay Powell](970c725e-d42e-495d-b9e8-ae59fc326206.md) · *ft*
+- [Pentagon invests $150mn in US gallium company to secure strategic supplies](00b2ba44-9f20-4d41-9b01-3df9dde5dae7.md) · *markets*
 - [Hargreaves Lansdown hires Vanguard executive as new boss](fd8d28f2-8c99-4cfb-864b-0a02eba9134e.md) · *markets*
+- [Cypriot government engulfed by corruption scandal](d3cc7094-6df9-4229-a6f0-63735f2ff509.md) · *ft*
+- [High Noon theatre review — Forrest Gump screenwriter pens takedown of Trump’s America](1b6888a7-744d-4a30-90bf-7595d21f0b93.md) · *ft*
 - [And the winner is . . .](8b4ccb14-505d-4bc5-b0e9-89f2f6483c26.md) · *alphaville*
+- [In charts: why Rio Tinto and Glencore are in talks about a megamerger](ea763876-7f3d-4544-8aca-f51cac2a0865.md) · *markets*
+- [Airbus narrowly beats reduced 2025 target for aircraft deliveries](3d39d36a-c951-471f-b735-17790fa69ea8.md) · *ft*
 - [Get your ‘Free Jay Powell’ T-shirts here](92e25389-21f8-4986-aa07-a8069e6be6dc.md) · *alphaville*
 - [Donald Trump hits banks where it hurts: their credit card divisions](83e3b7de-49f7-4b33-81ad-a595a0b12079.md) · *lex*
 - [Donald Trump’s foolhardy assault on the Federal Reserve](fefa9450-08ac-41da-8524-42b6ddfc2c85.md) · *ft-view*
+- [UK looks at ways to soften jury trial reform after backlash](6f4ebe98-629c-497f-b554-9e45b1c2f40a.md) · *ft*
+- [US High School Economics class: US prosecutors launch criminal investigation into Federal Reserve’s Jay Powell](9c5d7d9d-27f9-4f2f-a24f-1e50e3c973bc.md) · *ft*
+- [US High School Economics class: Former Federal Reserve chiefs attack Department of Justice probe into Jay Powell](7098321b-3af4-4e94-8f0a-9fc5e2048412.md) · *ft*
+- [Italian steel plant demands €7bn in damages from ArcelorMittal](5b9d1a8a-792c-426d-81d2-6d0e469f29c2.md) · *markets*
+- [Justice department’s probe into Jay Powell galvanises Fed leaders to repel Donald Trump’s attacks](c5bfbc6d-cd05-4f53-b3b0-5a2de80c139a.md) · *ft*
+- [FirstFT: Republican backlash against Powell investigation grows](3763b35a-1442-495e-822a-733f5fa8acdd.md) · *ft*
+- [Top US commander says China still exerting military pressure in Asia](aacdaec6-a7a5-41ee-8b35-1fcc28ef96b8.md) · *ft*
+- [US High School Economics class: Shares in US credit card issuers slide after Trump calls for 10% rate cap](166ddd46-19c8-4716-8c36-3d26420a941f.md) · *ft*
+- [Tories vow to defend ‘vital’ role of UK fiscal watchdog](2c5ced18-51b6-465d-8cc7-800467df4d26.md) · *ft*
+- [Donald Trump announces 25% tariff on countries ‘doing business’ with Iran](c266f78d-1b53-4aa5-99ff-1726a5126a23.md) · *ft*
 - [Is UK immigration set for ‘net zero’?](a17fdb36-f8dd-4316-a3e8-884c1ddc3aa0.md) · *ft*
 - [Pirelli tries to back out of Chinese investment cul-de-sac](56f8a16a-d48e-4504-a271-7170ddceace1.md) · *lex*
 - [Keir Starmer and Rachel Reeves talk up the UK’s economic prospects ahead of Davos](6cead6f9-88cd-4d7f-a3ae-006eb4ae8194.md) · *ft*

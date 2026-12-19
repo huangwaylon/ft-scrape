@@ -1,6 +1,6 @@
 # 2025-10-05
 
-58 articles · [October 2025](../README.md)
+59 articles · [October 2025](../README.md)
 
 - [Nato spending growth lifts small French defence firms](d9ee8ec6-2264-4a7d-9133-88c1c48dd380.md) · *ft*
 - [US and investors gambling on unproven nuclear technology, warn experts](8a18e722-3efa-404e-9f2a-709eed877f18.md) · *technology*
@@ -58,5 +58,6 @@
 - [Letter: For Trump, every day is an airing of his grievances](f88321fb-2f74-4905-85a8-d9145fdaeec9.md) · *ft*
 - [Letter: Here’s why the UK needs its workers’ rights bill](8e38b861-0ad5-45bd-8e23-0ebba743e22a.md) · *ft*
 - [Letter: Bottom-up approach to the public finances](8e10cda5-8dbc-4f85-881a-083c338df7f3.md) · *ft*
+- [Best of Letters 2025: Rugby’s Troubles one-liner](d1190c24-6dfd-4e56-b0c4-9e02682e3b59.md) · *ft*
 - [Letter: Nothing new under the sun](a6602bdd-4491-441c-8a44-441478b3df5e.md) · *ft*
 - [Letter: What would de Tocqueville make of Maga’s ambition?](85ff3ff0-cc83-4ae8-b33d-5e1e1d7a0118.md) · *ft*

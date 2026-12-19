@@ -1,6 +1,6 @@
 # 2025-08-31
 
-41 articles · [August 2025](../README.md)
+43 articles · [August 2025](../README.md)
 
 - [Nigeria enters campaign mode — with elections two years away](0653d2fc-b7b4-4d52-83b5-a48c9919e8f8.md) · *ft*
 - [Bitcoin boom spurs newly wealthy to splurge on luxury travel](da4e36d8-fb82-454f-8448-4db0752ffa68.md) · *markets*
@@ -19,6 +19,7 @@
 - [How FT readers are faring in the Football Game](ee5b2444-9b20-4a38-81a8-6cbe3bf3df2a.md) · *ft*
 - [UK advertises contract to run Erasmus scheme](c79dab61-d3eb-4c6f-9682-fa38f39e6055.md) · *ft*
 - [How a rural exodus stoked Europe’s deadly wildfires](16bc3ff9-83dd-454c-8560-68a0af74a1d1.md) · *ft*
+- [JPMorgan poaches record number of senior bankers](3d613989-5662-461d-a987-49ee02ad6ca5.md) · *ft*
 - [13 watches for track stars](7db20db6-01c2-43d1-b12b-617c6802c430.md) · *ft*
 - [‘No room for complacency’, warns top ECB policymaker after traders cool on rate cuts](763f04b8-5670-4b55-960f-a11a1c53da86.md) · *ft*
 - [Shipping companies seek non-Chinese finance to dodge steep US port fees](0464fa65-3e0e-4e08-9eb4-09c054bcf720.md) · *ft*
@@ -27,6 +28,7 @@
 - [Britain’s Labour government is failing working people](b3fd8bb9-ba90-4576-a2f6-6f67bc3cc24d.md) · *ft-view*
 - [Is Trump’s mission in Venezuela to fight drugs or to topple its leader?](66251e3a-662e-4427-904d-2dc4304c36b5.md) · *ft*
 - [Wealthy Americans pour record sums into private credit funds](0b3cd961-f748-4c0b-8298-e9329820e244.md) · *markets*
+- [Wisconsin meatpackers face labour shortage after Trump orders migrants home](f055fee3-87b0-4ca0-af5a-ea964a6c6d21.md) · *ft*
 - [Tories pledge to extract all remaining North Sea oil and gas reserves](c8a46e34-1599-4771-ad3c-5ddd4932c3e9.md) · *markets*
 - [Will the next US jobs report make a Fed rate cut more likely?](62fc0f17-2ac5-4024-8a1d-f807a4d7b668.md) · *ft*
 - [Warnings from the citadel of economic orthodoxy](7c1b9427-8062-49f2-995c-b06fcad32159.md) · *ft*

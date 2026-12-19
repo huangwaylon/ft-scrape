@@ -1,6 +1,6 @@
 # 2025-08-25
 
-67 articles · [August 2025](../README.md)
+72 articles · [August 2025](../README.md)
 
 - [Letter: Stop flooding the zone, a child of ’89 urges the FT](f6f508fc-7250-487e-86a7-2a23fc41f69e.md) · *ft*
 - [Letter: Intel’s minority investors will rue a government stake](ed54f55e-5896-42c2-800c-ec7dfb2c74a6.md) · *ft*
@@ -11,6 +11,8 @@
 - [Letter: London gold market more than proves its mettle](fee9b886-9955-4547-bab4-a5aa206ecc67.md) · *ft*
 - [Letter: Merit-based hiring is just an excuse for a purge](85b6e865-8ee6-4d11-807b-c41a8549c69f.md) · *ft*
 - [Schools IB geography class. Africa’s energy inequality: the challenge of bringing affordable, reliable access](7765cb65-7faa-4228-a40b-7f7478fb8a1b.md) · *ft*
+- [Inside DHL’s AI upgrade: ‘Love it or hate it, you have to work with it’](ce09786f-2481-44fe-957c-f7bb0b43e284.md) · *technology*
+- [Jerome Powell triggers market bets on a September rate cut](cce91d33-8c97-45a3-9b7e-4c2292fa2ce6.md) · *ft*
 - [How Asia is coping with Trump’s tariffs. With Mari Pangestu](d7a51979-d035-47b2-a987-38c526f17632.md) · *ft*
 - [Trade war deepens decline in China’s economic powerhouse province](488ee3c4-7545-4c2f-a42b-ae32dcc421a0.md) · *ft*
 - [The ultimate status symbol? A big family](a4025e93-7552-4f8f-8ce2-e785a7d950a4.md) · *ft*
@@ -20,6 +22,7 @@
 - [Publishers race to counter ‘Google Zero’ threat as AI changes search engines](f7a0eb8e-ff5b-42ae-b882-4815dbb38653.md) · *technology*
 - [London’s IPO drought: advisers bank on a bounceback](1a878393-e6e2-4caf-a185-29164ceede84.md) · *markets*
 - [Inside the Waldorf Astoria New York’s spectacular resurrection](1faaa5e2-9500-4817-bdc0-37aba2da024f.md) · *ft*
+- [Keir Starmer braces for last-gasp Tory bid to save hereditary peers](5f97f9af-4b2c-4a44-ba47-b0ca29e604d8.md) · *ft*
 - [Europe is selling its soul to Trump](75609ba4-cc61-4556-8ca2-09381da721e9.md) · *ft*
 - [What Israelis and Palestinians can learn from Bosnia](b48b52f7-1bc0-4f34-9928-3cc7026f1b6a.md) · *ft*
 - [Wealthy UAE residents look to snap up prime London property](4a5b93e4-a11b-4eea-960a-7423903c1663.md) · *ft*
@@ -44,6 +47,7 @@
 - [FTAV’s further reading](1ea9953f-b129-4277-9bff-be7f520cc715.md) · *alphaville*
 - [Mark Carney seeking more friends and influence on his latest Eurotrip](7c74b65f-8870-4647-babb-bd1145a1bdf0.md) · *ft*
 - [Evergrande delisting marks end of era for China’s property sector](1b11a168-8a19-4ba2-ab5d-b51fcf3bed1e.md) · *ft*
+- [Ørsted shares plunge to record low after US government halts project](6e660aac-e88a-42b8-91fe-8099b5f13b96.md) · *ft*
 - [UK gender pay gap understated for past two decades, report finds](4cb19300-0586-434c-8291-a77126789357.md) · *ft*
 - [Germany vows support for Kyiv despite unease about boots on the ground](2179fa33-9483-48fb-a877-2fa0448cc3b5.md) · *ft*
 - [Klaus Mäkelä leads Royal Concertgebouw in best orchestral playing of the BBC Proms so far](de763e2a-3605-4f08-9ef2-b0acf072367e.md) · *ft*
@@ -59,6 +63,7 @@
 - [Trump’s Intel deal is a threat to US economic liberty](2ddbfdc4-e200-4f0c-ae18-91a598695ea8.md) · *technology*
 - [Israeli forces kill 5 journalists in Gaza](323aa431-1830-4921-b36f-b5128530c89a.md) · *ft*
 - [Donald Trump says he wants to meet Kim Jong Un again as he hosts South Korean president](a228206a-a761-4947-a3cb-4913280e9cce.md) · *ft*
+- [François Bayrou risks French premiership in confidence vote next month](89ad297d-137d-468c-9960-2ac80279b9ea.md) · *ft*
 - [JAB’s big coffee merger leaves everyone else with the dregs](6c8d74b1-512f-4936-8063-885f15c88883.md) · *lex*
 - [Porsche shelves plans to produce own batteries as EV demand slumps](a88d666c-361b-4ef7-ab26-cc070b5040cc.md) · *ft*
 - [Elon Musk’s xAI sues Apple and OpenAI over ChatGPT and iPhone integration](f4f8e341-0b28-4b53-85e6-3961ade0c881.md) · *technology*

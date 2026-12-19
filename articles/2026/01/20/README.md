@@ -1,55 +1,170 @@
 # 2026-01-20
 
-51 articles · [January 2026](../README.md)
+166 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,272](39a49430-e4e9-4aff-a324-0044f9ea3a6a.md) · *ft*
+- [Housing affordability improves for the UK’s first-time buyers](ea7db2b6-1824-4ebb-b9ac-1d6693b34c74.md) · *ft*
 - [Stop ignoring AI risks in finance, MPs tell UK regulators](d6a7c795-1cb2-4bca-98c2-6894bdf01029.md) · *technology*
+- [Top UK civil servants in line for bumper bonuses](cd0ca552-bd0b-4e0a-886a-17ae5b36b56c.md) · *ft*
 - [UK would be ‘foolish’ to pursue customs union with EU, business secretary says](73c80adc-776a-4738-950a-9c08ef08d759.md) · *ft*
+- [Long-awaited audit reform bill scrapped by UK ministers](d16bb7e7-9be7-4b04-b940-058747bb9de2.md) · *ft*
 - [UK drops target for international student recruitment](a23ce31a-d096-4294-975f-f4e92d12b54a.md) · *ft*
+- [Scott Bessent questions Europe’s ability to agree a strong response to Greenland tariffs](9f518c00-ce6c-46d0-8ffb-d32275e945d8.md) · *ft*
 - [Letter: Mid-market buyout groups need to prioritise pricing](4d920866-f02e-4cd6-b335-43898a9c3f49.md) · *ft*
+- [Letter: My brother will take umbrage at the misnomer](606ba452-dd8a-41fe-bdc1-2448d149ad09.md) · *ft*
+- [Letter: In defence of Ireland](75e95f22-8876-45aa-ae88-e793a7995980.md) · *ft*
+- [Letter: Protecting children’s wellbeing online should not be optional](7aad3984-bee3-4b00-823c-fb12c88799a6.md) · *ft*
+- [Trump complains to Norwegian PM about not winning Nobel peace prize](6bfb4a39-8cc0-4bab-a006-ef64c8d8f441.md) · *ft*
 - [Tata’s defence division seeks growth in Africa and Europe](6c6352f2-2a57-4506-9e90-3a26fe014d21.md) · *ft*
+- [India’s supreme court delivers tax shock for foreign investments](646ea239-8d53-4f77-9735-c427f6c844c3.md) · *ft*
+- [Japan’s 40-year bond yields surpass 4% for first time](68349aa9-9b4e-44a2-abd4-f1964308cf29.md) · *markets*
+- [China's birth rate tumbles to historic low](ae0112d9-c013-43a9-bb57-4081b69a360e.md) · *ft*
+- [One of the world’s most important shoppers is selling (some) clothes](68d22761-f7df-4d31-82c8-b006e2d3f330.md) · *ft*
 - [Saudi banks borrow abroad at fastest ever pace](c5a49529-639c-42d7-b9ba-c611d756623c.md) · *ft*
 - [New carbon tax will hurt British industry say steel, cement and chemicals groups](875644ab-ab13-4d24-b2ca-fe33eeaec270.md) · *ft*
+- [EDF seeks return to heyday to help power Europe’s nuclear renaissance](38bbf426-222d-44fa-8a36-7d70a8e6350b.md) · *ft*
+- [Nigel Farage seeks meeting with UAE president to boost profile and build ties](58856ec6-baeb-4b5c-be5d-df7b632d6240.md) · *ft*
+- [Ausländer by Michael Moritz — a Holocaust story with echoes in the present](9da42c47-429b-49e0-87ea-42d08e052fd8.md) · *ft*
 - [TikTok owner ByteDance targets Alibaba with AI-led cloud drive](3732a646-da35-4437-bfde-7f9efc2725ff.md) · *technology*
+- [‘It’s nice living around artists’: can a new affordability equation influence property developers?](fd311a07-d7ba-4b0f-960b-114c2bf3d5bb.md) · *ft*
+- [Where to find London’s best chai](be6461ca-e234-4b81-bb3e-5efe9cdde027.md) · *ft*
 - [Treasuries could be Europe’s best defence for Greenland](7d64364f-467d-43a1-aece-c0e7b96a3315.md) · *markets*
+- [Chinese carmakers take aim at UK to supercharge global EV ambitions](63d49834-fcc6-496f-a2fd-8bf5bb330bbe.md) · *ft*
+- [Greenland is ground zero for Arctic ‘Great Game’](3bc80cb4-e08b-427e-81fd-a7ad5689f4a5.md) · *ft*
+- [The reality of trying to make US manufacturing great again](33eae8e0-e724-4161-8ed9-7a0ff7d816b8.md) · *ft*
+- [Three Ireland owner in talks over sale to Liberty Global](c8427848-fd99-4796-ae3a-2b9d6c22520e.md) · *markets*
+- [Why are so many companies reinventing job titles?](fcfbfcb2-1bfc-4e9c-9489-4379e1aa0976.md) · *ft*
+- [EU states spurn €74bn in unused Covid recovery loans](92168da8-f822-4b3b-adc5-3f0f6b45987a.md) · *ft*
 - [David Lynch’s first love was art — now his unsettling paintings and photographs are revealed](e70118c5-fbfb-4c66-b750-74e06d6e56f2.md) · *ft*
 - [Tech titans lined up for Trump’s second inauguration. Now they’re even richer](674b700e-765d-44e0-ba30-13b0c6c5abf1.md) · *technology*
+- [The hottest new restaurants of 2026](959fc640-257d-4555-b4aa-80b4528a5717.md) · *ft*
 - [European defence newbies come to market at sky-high valuations](138e4015-5a8b-4802-8e45-3a76ba399bc5.md) · *equities*
+- [Intergenerational strife is a losing political strategy](89f0564e-2bb8-426e-b98c-f94c3a8a2a8d.md) · *ft*
+- [Why we have the calendar all wrong](ade9d171-1d2e-46e3-a5e1-186ba041e96c.md) · *ft*
+- [Donald Trump’s fury over the Greenland deployment of a few European troops](80d6b1e1-e17c-4ed4-aa3e-b9a50196eb72.md) · *ft*
+- [Britain has spent little extra on conventional armed forces, experts warn](209b4023-e6c0-408b-b2c6-821fc360212c.md) · *ft*
 - [Steel magnate Sanjeev Gupta’s prosecution over accounts put on hold](6360ad68-c98c-4565-90fb-2f3fb3c9a141.md) · *ft*
 - [Transcript: China’s birth rate tumbles to historic lows](d7e1c288-1c80-484f-bd83-bf5b206852b8.md) · *ft*
 - [Davos goes hostile](0e79c225-0874-4adf-810c-74465f480fe9.md) · *ft*
+- [Rachel Reeves asks businesses to pitch UK as alternative to US at Davos](5a80285c-7c3f-4123-9e62-fcf270e053c2.md) · *ft*
+- [Tensions likely between new government and the Bank of Japan](83a0cdd3-7f20-4da1-b330-b83f89c55910.md) · *markets*
+- [Trump’s ‘Board of Peace’ invitations bamboozle EU leaders](49f6c6fe-bc9b-4c1a-b316-071fb9dd02cd.md) · *ft*
 - [Greenland: Taco or Fafo?](2b63ca10-66fb-4d92-b75b-93ba48e11668.md) · *unhedged*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](04f85575-828c-478d-a469-6f317a6488be.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](067ea47f-65dc-40ba-b169-c8cead8f2021.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](095c6348-938b-4a9f-a9a0-626ac1017305.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](0b549d3f-fed1-445c-87c8-9851201deab9.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](0cde3022-66e2-4e8c-8920-6917e356b99c.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](0cec19ef-7fab-47cc-a4d9-f066263e5578.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](0d4c8203-c289-46ec-ba93-e27f2117383e.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](20f95f9a-00ac-4650-9d82-cf962b660b0a.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](24cc9969-4aa2-482c-9a76-166cae3e990a.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](29c6b3a9-ee57-49e2-ad76-646878e74b75.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](2b1a3cfe-8669-47eb-8157-4313e0358e3a.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](2e32c45e-6cf8-4c02-bd20-4bde0d932d71.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](30da8873-6c9a-4a4e-af75-5c9864431399.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](31004718-762f-4d25-95b0-4a6e9d6f7344.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](330387cd-82b7-49cd-a045-965e19ffd491.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](36844fb9-3505-4f2e-9af6-ecfbca6dfbea.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](3abd0516-f7b2-4daf-bc14-b8e04b207888.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](3d782596-d8c1-428a-ac00-95f62b6e761b.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](406e5d2e-bb9d-43e8-8961-df824ea59ec0.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](41b24ecd-8cbe-4586-aa08-2a4f00febf03.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](41dbb7a6-ab78-4969-b940-a6d04477e6ee.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](4872e2e1-a094-4f78-8b0d-2571c62034f4.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](500d9508-72a2-4b04-a225-33adbbf8af78.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](50aa6c23-d04e-4ca2-aa7f-31a365aadd98.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](52631740-a859-41ef-926a-0e1dce11fd0c.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](533c8bca-451b-4d8c-8fe2-c58b14fe47d6.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](552ec09c-500b-407a-85b3-5599a5b15fbb.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](55bf4079-7e24-4b39-b507-cb14247a81a8.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](5653edb5-c29e-4964-9649-514dac3817bf.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](59e95ea5-5df3-45bf-bf60-a5441036d334.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](5bc128fa-bca0-44c6-9187-c9191340921e.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](5dcf50f4-90ec-4470-8032-563270f143f1.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](6469cb63-2ded-44bf-8fa9-0ad81525823b.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](6c80947f-0121-45ea-bd27-4bd0001a9365.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](7106282a-9a5e-41b1-8962-55f5972889d9.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](7d33dc32-cd25-4d1d-a611-74e7119ab99a.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](7d860187-5655-4909-8412-18db4ad0143b.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](8d6eac18-7282-4d8f-a3fb-09f1cdddc1d9.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](95a822ce-bfce-4ae4-bedf-ca5165ba95fd.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](97ee5c70-faab-4ca8-9b35-99fff3bf6237.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](9de527fa-eee8-474d-a089-6560fde85021.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](9fd24ab4-ac0d-4d4d-84fd-47d130398ed2.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](a545daee-aed4-48f4-a36c-9bdd18bd3729.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](ace59edf-48ee-4445-8d8b-3b22b9c693f9.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](ad4c8a09-0080-47f4-9043-950decc72d4c.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](b1f9e56b-8d16-4aaf-89c6-53b3510d9732.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](b38374e1-6a1a-4dfd-aee4-a4f2c009428f.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](b8eda31a-859d-4710-a78d-af3cc9cd59b0.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](b9a3fb3e-48db-46f4-ad12-23059a8713bc.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](c7dd8ac4-91e2-45ac-8e5d-babaf0435783.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](c83b655f-d1ce-4314-ac5f-45e47a5e2071.md) · *ft*
 - [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](ca96b602-913f-48ef-8c3c-6b53a6add575.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](d86be6db-9df2-45c3-bb21-2bcd9ee35c83.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](e1c90d7c-3aac-4576-8430-1ee5074a761d.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](e4a70d5e-0d00-4c2c-ace0-88ab21116955.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](ea537bdd-e439-4d62-ade5-4be5a5d3aa88.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](f1e87d19-784d-4866-8879-cd5957f5b255.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](fc45d19f-94b2-40d4-b46c-a267fa25265a.md) · *ft*
+- [Greenland news as it happened: Tension mounts between US and Europe; US trade rep concedes tariff row has complicated EU relations](ff5ae124-98bb-4e8e-8889-02cf59ef55ce.md) · *ft*
+- [Donald Trump criticises ‘stupidity’ of UK’s Chagos Islands deal](fc4eda20-0129-4a02-878f-0fcc49a5defe.md) · *ft*
+- [Indonesia’s rupiah falls after Prabowo Subianto nominates nephew to central bank role](8326616f-7508-44e2-b79f-34af6eb6cfaf.md) · *ft*
+- [UK private sector wage growth cools to 3.6% as employers cut headcount](9bb2c50c-3c96-4275-b6c0-8c954edc3922.md) · *ft*
 - [FTAV’s further reading](b19275be-243f-4651-9353-a283e2aeb4d7.md) · *alphaville*
+- [GSK to buy US biotech behind food allergy drug for $2.2bn](80a5f5fc-59e0-4969-803e-7fd50e4812ba.md) · *ft*
+- [The Cotswolds has become a global property brand](2c74d006-5bef-4ee7-89c1-b808caa28e96.md) · *ft*
+- [Russia knocks out Kyiv’s power, heating and water](49518cbe-ff28-48c6-86fc-b729b4c05e44.md) · *ft*
+- [Elon Musk asks followers if he should buy Ryanair](c3266418-9035-4fe5-8af7-69c1098ad9bb.md) · *ft*
+- [UK labour market continued its slow decline in final months of 2025](cc652160-6b6c-402a-adbf-25c3aeb73eca.md) · *ft*
+- [Britain is underprepared for this crisis](b0583ed1-2d5d-4a14-b052-cb4cb0961252.md) · *ft*
 - [Renault to team up with French defence group to make drones for Ukraine](6474a1a9-4a88-4f76-9685-f8ccb080d5d9.md) · *technology*
 - [Independent to take over operations of London’s Standard](e8093d62-5280-414f-b8d9-62b6c742a606.md) · *ft*
 - [Physical AI: robotics are poised to revolutionise business](3449e77c-721b-4fc9-8082-c584d8f74848.md) · *technology*
+- [Fracking pioneers look overseas as US shale revolution goes global](97142bb8-cd79-4c61-bc96-286949a4164b.md) · *markets*
+- [America’s barbarians inside the gates](dedebe06-bc23-4eba-a878-d36eaf5c6e21.md) · *ft*
 - [UK approves China’s ‘mega’ embassy in London](52c04197-4f6c-4a71-9c0f-82fc5eaecf24.md) · *ft*
+- [Plan to overhaul CMA’s merger process sparks ‘cronyism’ fears](1b4aac3c-0740-49bc-b257-7be454f6bf36.md) · *ft*
 - [Microsoft chief Satya Nadella warns AI boom could falter without wider adoption](2a29cbc9-7183-4f68-a1d2-bc88189672e6.md) · *technology*
+- [A Shellshocked Nation — how Britain remade itself between the wars](6bef6f8e-7092-41e9-9eba-e5944b0b0cf2.md) · *ft*
 - [Why the calculus for fertiliser production in Europe has changed](17cbd17e-5ad4-4efa-adc8-1013e0d50772.md) · *markets*
+- [Netflix switches to all-cash offer in battle for Warner Bros Discovery](4f80bf6a-5e50-4623-b37f-80528080ed1f.md) · *ft*
+- [Why Bulgaria joined the Eurozone](8eea6dd2-4151-4ce2-8350-ce39a8fc907c.md) · *markets*
 - [Why China has so many robot IPOs](6687d2c0-a493-4681-833e-dbb1aae1a17d.md) · *technology*
 - [InterContinental Hotels and the occasionally delightful inefficiency of markets](8324fe21-a143-4ef2-a999-f466a275ac3c.md) · *alphaville*
 - [Bank of England governor warns of market spillovers from Trump’s actions](8c0ad9b5-3311-410c-9bb4-734b128ab0f2.md) · *ft*
+- [Israel bulldozes UN agency for Palestinian refugees](c36a11cf-2e69-46c3-9fab-f1bdace2aa39.md) · *ft*
+- [Greenland: the good, the bad or the ugly?](a91560d9-63c0-4969-8da1-c43d85061834.md) · *ft*
+- [LA fires dominated insured losses of $127bn in 2025, says Aon](bc5fa1ea-c11f-47bb-a085-ec85cc6a4448.md) · *ft*
+- [Steal TV review — Sophie Turner’s high-octane anti-hero proves pensions are far from dull](eb06b863-1aa3-41f4-ad45-92636fe11b42.md) · *ft*
+- [Isis fighters escape Syrian prison after government and Kurdish forces clash](34125329-f726-48e2-8062-736657a9c8f9.md) · *ft*
 - [Keir Starmer’s leadership under pressure from Angela Rayner and Andy Burnham](309ab2cb-70a2-4dfc-ade5-4a573d137d5e.md) · *ft*
+- [How Donald Trump turned mockery into a weapon of diplomacy](31763f10-62d0-480b-9d4e-76b234daa966.md) · *ft*
+- [Trump launches attack on Starmer as UK-US tensions mount](159bc866-1f2a-44eb-8bff-ff7c73749def.md) · *ft*
+- [Helen of Nowhere — the call of the weird](0b4f1eef-396d-4d76-b318-041b4fe17d2e.md) · *ft*
+- [Dressing for an uncomfortable world at Milan Men’s Fashion Week](9be63025-76b9-4266-86df-f60ef4e23054.md) · *ft*
 - [Pharmanovia switches auditor ... again](8a5429ed-bed1-46f5-951a-716f49baa601.md) · *alphaville*
+- [UK in ‘strong position’ to avoid further tax rises, says Rachel Reeves](221a7418-1fc2-4753-830f-33bd8c178c6b.md) · *ft*
 - [Scientists unveil crawling robot hand that can grasp multiple objects](39d6fd07-4202-4404-8f78-38a77caf79a0.md) · *technology*
 - [Trump is erasing the global economic order](0a2fadfe-db3e-40c9-8711-4c4072ce3559.md) · *martin-wolf*
 - [Bridge: Can your system bid the thin, but almost lay-down slam here? If not, why not?](a4af2fae-b2e8-468d-be90-fc17aa49669c.md) · *ft*
 - [Opposition leader Bobi Wine urges Ugandans to reject ‘fake’ election results](63e5f212-f557-41f8-9926-6349d2aa92c7.md) · *ft*
 - [Ukraine offers allies combat data to train AI](ab121d67-c823-40d4-808f-861f42145404.md) · *technology*
+- [Zurich to launch Lloyd’s of London syndicate as backup for Beazley bid](e2ffd131-95d7-421f-8107-e1b687c635b6.md) · *ft*
 - [Neither Musk nor WiFi would improve Ryanair](32abe3b5-4771-480a-9721-b1bc7a4ba347.md) · *lex*
+- [Fired Moët Hennessy worker acquitted of defamation](99322ef4-a340-490d-9be7-c685788db732.md) · *ft*
+- [Max Mosley offered to ‘tempt’ phone hacker to provide evidence against Daily Mail, court told](13e08784-2e40-48ff-b2c4-37ebd152937d.md) · *ft*
 - [Dollar and US stocks fall as Donald Trump says ‘no going back’ on move for Greenland](6292304a-b4b3-4f04-89bb-f05861b40cb8.md) · *equities*
 - [UK government plunges into deep waters with Kraken investment](aa2f6750-6854-44e6-adbf-a31cb80ba7f1.md) · *lex*
+- [Howard Lutnick: Why the Trump administration is going to Davos](a675b8af-46b7-4f93-a616-41f0a002c22e.md) · *ft*
 - [Takaichi’s electoral roll of the dice](34f882cc-0f3c-4844-9723-f674a754e2bf.md) · *ft-view*
 - [Paramount needs a cash spoiler to clinch Warner Bros](dbcb3b85-b891-4e9f-8e36-9628f000125c.md) · *lex*
+- [Trade wars, real wars and the markets](b7f38d24-9da3-4c39-877c-b082f6eeaa1f.md) · *ft*
 - [Netflix highlights industry competition as it seeks Warner Bros deal approval](def024d2-1e44-4912-b79f-891b3eefa440.md) · *technology*
+- [FirstFT: Greenland stand-off looms over Davos](91b02add-eafb-4d2e-a9b0-e4d18e506219.md) · *martin-wolf*
+- [Transcript: Trade wars, real wars and the markets](68f7c5a0-9903-4e61-842c-fd0794a0338c.md) · *ft*
 - [US regulator appeals Meta’s antitrust win](ef7b57cf-d2e7-4cfb-be24-1b5e1bdc3452.md) · *technology*
+- [UK tilts insulation subsidies towards solar panels and batteries](ee646243-a332-4eb6-ba86-003a7054e52f.md) · *ft*
 - [Trump insists Greenland is his](e021f12b-d2a0-4637-ac0f-4e3dae5a8843.md) · *ft*
+- [Mark Carney warns of ‘rupture’ to global order as Donald Trump rattles allies](7d9609d4-14cd-4b0c-b48c-0b3f2e4f6611.md) · *ft*

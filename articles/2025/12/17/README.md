@@ -1,33 +1,53 @@
 # 2025-12-17
 
-67 articles · [December 2025](../README.md)
+114 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,241](88f874ae-5122-4e1b-8a1a-c0ac7cdf841b.md) · *ft*
 - [UK driving tests agency will not hit key waiting time target until 2027](8d61ac81-2264-4cf2-898d-7b5c9a52d084.md) · *ft*
 - [UK backs £150mn package for Ineos’s Grangemouth chemical plant](57292676-de85-400d-8428-783408f59d5e.md) · *markets*
+- [UK plans to remove curbs on litigation funders to broaden access to justice](50990c82-7338-4e3e-a813-cb5cae292f0f.md) · *ft*
+- [Letter: My philosophy tutor had little time for superstition](ffef8583-0ec8-4146-9457-70bde1c370eb.md) · *ft*
+- [Letter: It doesn’t feel like business rates are at a 34-year low](b5d8ac2c-ca6a-4cef-899f-dcde7fdb546a.md) · *ft*
 - [Letter: Brussels is creating a green spaghetti bowl of regulation](076945ae-e7cb-4336-b0c5-a0fb33432a6e.md) · *ft*
+- [Letter: Steps the UK must take to improve its energy system](7045da66-c25c-4263-af44-b8107db425d6.md) · *ft*
+- [Letter: Singapore’s disciplined balance-sheet management](26dc41ba-2bee-455e-93a4-2b43991765a4.md) · *ft*
+- [Letter: Full metal dust jacket](6a5c8525-3c6a-4ce1-8223-52f7b5caacd7.md) · *ft*
+- [Letter: Ministers misdiagnose rise in Neets as a laziness issue](3bee988f-be4a-4497-8dcd-ddc5fe919c50.md) · *ft*
 - [Letter: The EU’s trailblazing investment funds regime](0911a03f-bdff-48d9-b3e8-f265bb89cadb.md) · *ft*
 - [Waymo in talks to raise funds at $100bn valuation](1cbb934a-f8c8-45a0-a300-efbd4ed8aaca.md) · *technology*
+- [Donald Trump orders blockade on sanctioned oil tankers off Venezuela](acb5d41e-e488-4fc3-9caf-ab054b79dc4d.md) · *markets*
 - [High-profile figures pictured in newly released Epstein photos](a49ab357-e72a-4c07-9cd3-80856b171e46.md) · *ft*
 - [India’s central bank governor signals rates to stay low for ‘long period’](55cd3608-7f2a-485a-be17-37735947d619.md) · *ft*
 - [JD Vance touts Donald Trump’s economy to shift message on cost of living](a03d9bb4-16c3-4343-a667-5ef5dbdc6b64.md) · *ft*
+- [Investors pile into Venezuelan debt in regime change bet](a8beec5e-0c3f-4fb7-8780-6eeaa6c0f1ab.md) · *markets*
 - [Amazon in talks to invest more than $10bn in OpenAI](4217107e-2c98-4b78-9961-67d75237fac4.md) · *technology*
 - [The Wolf-Krugman Exchange: Power, plutocracy and political economy](203870f7-7d68-4173-a62a-49149da8375a.md) · *martin-wolf*
 - [JPMorgan swaps cash for Treasuries](68cfb67f-d3a4-4e7d-bd55-9ee9d42c110d.md) · *equities*
+- [The quiet success of Fidelity Investments](fab03427-5f19-4d7b-9282-e8d63a5f671c.md) · *markets*
 - [Fei-Fei Li of World Labs: AI is incomplete without spatial intelligence](d8fec7b5-f64a-4c5b-8439-6b8fe557be95.md) · *technology*
+- [Polish broadcaster plans Maga-backed international TV channel](fec67146-0654-4104-a2cc-d354feb0e6c1.md) · *ft*
 - [Toilets for all — the architects transforming London’s public loos](73092e70-9c9c-43cc-bb85-f8fe0e152dfd.md) · *ft*
 - [The American company seeking to counter China in Africa](4f344f2d-11a1-4acd-bfce-98028a43aa3f.md) · *ft*
+- [‘He would turn us against him’: Trump’s tariff reductions alienate ranchers](947b7af9-20de-42d9-abd8-ab46766a4802.md) · *markets*
 - [JPMorgan pulls $350bn from Federal Reserve to buy up Treasuries](15b52695-3b3f-4e98-b321-47680dee6c4a.md) · *markets*
 - [The hot hotel openings of 2026](a111cc36-dd6b-4d73-acd1-40ae3f12738d.md) · *ft*
+- [Villa Beer, Josef Frank’s modernist masterpiece reborn](abbb3534-f47a-4c09-a87c-a7529f79d254.md) · *ft*
 - [Artist Marie Hugo’s Camargue home is filled with the most celebrated of ghosts](70fcbae4-aa58-4246-8a7c-4cc1f4b49fb3.md) · *ft*
 - [Inside Mark Zuckerberg’s turbulent bet on AI](cd3c6867-2f73-417d-a299-fb91a57bfe08.md) · *technology*
+- [Why more dissent is now vital at the Fed](af2b3966-ed16-4a2c-b8ec-b4f680a023ae.md) · *ft*
 - [Our best Christmas recipes from this holiday season and years past](6051a40a-aea3-466b-8c7b-6033faf93506.md) · *ft*
 - [Recipe: Anna Tobias’s ginger cake](3b802e70-0b0d-494f-ada7-8a21d6a3778c.md) · *ft*
 - [Taylor Swift: The End of an Era TV review — is the pop goddess a good employer?](13a18227-f91c-44ac-bbc9-2d696d35f8b1.md) · *ft*
 - [Japan bids farewell to pandas as row with China deepens](87be797e-da8a-4241-b077-595a029efba2.md) · *ft*
+- [The hypocrisy of US complaints over X’s EU fine](9444075d-9063-40f3-a113-586774ab068d.md) · *ft*
+- [What are FT readers’ Christmas food essentials?](feb77efb-1b40-4b65-bc0a-94cc1175ed2d.md) · *ft*
+- [Is Longchamp’s Le Pliage the most popular handbag on the planet?](65cb41fd-b10d-4f4c-baeb-a12f5efe52d8.md) · *ft*
 - [How can I ensure my ex-wife brings my children home?](a6b0469a-9ba5-4439-8321-97e3966d1e7d.md) · *ft*
+- [Monzo shareholders push to oust chair in revolt over CEO’s exit](1487940f-03ed-40b9-a19e-da1b657ff37a.md) · *markets*
 - [What happens if AI data centres slip the ‘surly bonds of earth’?](cc07f853-4f1d-4e69-8bfb-9220175656ab.md) · *technology*
 - [Germany approves €50bn in military purchases](30fbb68d-aaaf-405a-b50d-a275d10ce59a.md) · *ft*
 - [UK will complete review of EV sales targets ‘as quickly as we can’ says minister](ba33a0d1-4fa6-4a20-9cd7-fb805575f279.md) · *ft*
+- [Giorgia Meloni’s European moment comes with a price](df9a6948-d312-4bef-9589-cca2a37c56ff.md) · *ft*
 - [When giving to charity engage your brain, as well as your heart](6a7d9102-8770-4fb1-a003-24718de0a164.md) · *ft*
 - [German fintech hits €12.5bn valuation in deal backed by Peter Thiel](f5f3bfeb-79cc-4eff-8999-1cecd6360003.md) · *technology*
 - [The worried investor’s guide to 2026](494676c5-d499-455e-b38a-a5fe02ba0ac8.md) · *equities*
@@ -36,25 +56,47 @@
 - [‘World’s refrigerator’ runs hot and Arctic melt turns rivers orange](76031069-24cd-4f04-ba6e-e32d296236de.md) · *ft*
 - [The Shell-BP deal that wasn’t](9ab09337-7292-4877-9f10-78f4f6368aba.md) · *markets*
 - [Transcript: JPMorgan swaps cash for Treasuries](4dc7ec0a-4054-4c71-ab2f-6815723b456e.md) · *ft*
+- [Transcript: The quiet success of Fidelity Investments](a73d2ef6-2125-47b2-bf81-f1dc07d1edca.md) · *ft*
 - [Leaders brace for ‘three-shirt’ summit to push through Ukraine loan](507e9139-1ad9-4dc0-ba69-6ded3b64eacc.md) · *equities*
+- [Coal demand reaches new annual record as US output rises](8fa03c95-6c48-4d91-a1e6-00dfa17de3fa.md) · *markets*
 - [FT journalists pick their favourite non-FT articles of the year](72d0c559-3d04-44b9-8acc-86d858aab4c6.md) · *alphaville*
 - [The economy is fine and everyone hates it](ab37dde9-f42e-42d7-b6bd-ac7596eb3663.md) · *unhedged*
 - [UK inflation falls more than expected to 3.2% in November](8df2d884-f6c7-4f72-89fb-8906292ba08a.md) · *ft*
 - [FTAV’s (conventional) further reading](8df7f199-4543-43bb-93a6-a9ace7650977.md) · *alphaville*
+- [Transcript: The Wolf-Krugman Exchange — Power, plutocracy and political economy](68fb934f-3d4c-497e-8ef7-590302c02574.md) · *martin-wolf*
+- [Slowing UK inflation in November clears last hurdle for December cut](a778d860-ee78-453a-80fb-517575143ea6.md) · *ft*
 - [Bondi Beach massacre renews fears of Isis-inspired attacks](a2cfa8de-ab68-410a-a455-3e947b7bfe10.md) · *ft*
 - [Interest rates explain UK’s high turnover of prime ministers](704c29e3-fdd8-4784-9ec9-6aea6f7f5d1d.md) · *ft*
+- [Britain to pay £570mn to rejoin EU’s Erasmus student exchange programme](222cb6e9-ccbf-4b3f-bdd9-4ddddf795689.md) · *ft*
+- [Diageo to sell Kenyan drinks business to Japan’s Asahi in $2.3bn deal](c4bafd59-d6db-4e35-ba15-0c6a26d37394.md) · *ft*
+- [Christie’s turns to millennials and luxury goods as art market struggles](393a07d8-977b-470a-8a3b-44e94473cc6e.md) · *ft*
+- [EU admits carbon border tax ‘too clunky’ as it closes loopholes](e801aeb7-5810-46cc-8073-67b3f38d7658.md) · *ft*
 - [My 10 favourite bars, by Alice Lascelles](eac32a9c-1f37-47cc-bcfd-afbcd59a92f8.md) · *ft*
+- [How Home Depot became the front line of Trump’s immigration raids](f9590ce2-9816-4bc1-b36c-8987bb0b3605.md) · *ft*
 - [Leftwinger wins race to lead Britain’s largest trade union](26024a16-a6ab-4e9a-b0db-3dd63524471a.md) · *ft*
+- [What should I cook this festive season? You asked, we answered](13dd7825-80f2-4d1d-b908-bc7d26289213.md) · *ft*
+- [London property prices fall at fastest pace in nearly 2 years](e85575b1-c5ba-48e2-a40d-21b2119fe9be.md) · *ft*
+- [Former EU lawmakers lose case against pension cuts](ff9f1b97-8697-48f0-8bfd-7b797e187428.md) · *ft*
+- [Investment banks expect UK borrowing costs to fall further in 2026](c9a5352f-71aa-4fa8-bb84-21c7383114a2.md) · *markets*
 - [South Africa arrests Kenyans working at US-run Afrikaner ‘refugee’ centre](82df2c26-600a-42c2-9a95-bc030542abe0.md) · *ft*
+- [Is the ‘energy transition’ a real thing?](203a19ab-7007-4a02-ad8a-4ffeb4ad2f39.md) · *markets*
+- [Warner Bros board urges investors to reject Paramount’s ‘inferior’ $108bn bid](35621088-51bd-48af-b11a-b3ee2eecc21e.md) · *ft*
 - [Keir Starmer moves to transfer £2.5bn from Roman Abramovich’s Chelsea FC sale to Ukraine](660d540c-8e6b-45c6-8f75-dce22a75670a.md) · *ft*
+- [US prosecutors charge Tricolor executives over ‘systematic fraud’](c65d1a96-6458-475a-b4ff-a6ad65018bbd.md) · *ft*
+- [Twelfth Night is an uneasy mix of daftness and darkness — review](2c6a078e-4284-449b-862d-89668f656f58.md) · *ft*
 - [Oracle’s $10bn Michigan data centre in limbo after Blue Owl funding talks stall](84c147a4-aabb-4243-8298-11fabf1022a3.md) · *technology*
+- [Vladimir Putin predicts European ‘swine’ backing Ukraine will lose power](52c0b594-d299-4473-a35e-9a9235267d92.md) · *ft*
 - [When business and democracy don’t mix](36c23306-6ad4-4d06-bd4f-e5c2e3e51491.md) · *ft*
 - [Monzo board should stand firm on its chief executive switch](821fcc29-1345-4634-8d9c-bafc7dd36a3e.md) · *lex*
 - [The AfD’s love-in with Maga](44d2bc4c-f045-469c-bc4b-48642cf506d0.md) · *ft*
 - [UK to shift more research funding into AI and video games](cbb102c9-dd94-479b-9c2d-bbeea2183666.md) · *technology*
+- [KKR nears Viridor stake sale to Equitix](9be71249-5c53-4100-a39f-1cdc417223cd.md) · *markets*
 - [UK should relax salary requirements for skilled worker visas, advisers say](762d39c6-d374-491c-a787-8431a2d2bbeb.md) · *ft*
+- [Varun Chandra out of running for UK ambassador to Washington](c5c88f46-991e-4809-9e00-b4146a6da749.md) · *ft*
+- [Bridge: A pass, followed by accurate use of slam convention, leads to the optimal Grand](74e56d4e-31b2-41f3-9b87-3be397918d46.md) · *ft*
 - [Fed governor Christopher Waller says rates could be cut by as much as a full point](b0495ea7-a6ee-470d-b9ef-e49c2006d058.md) · *ft*
 - [BHP hit with £189mn legal costs demand after ruling on dam collapse](d593bb36-3104-4e7f-b7c1-8362cdabde7b.md) · *ft*
+- [Scientists shed new light on Alzheimer’s warning signs](526cdf38-eed6-471b-93f8-704e9a231c83.md) · *ft*
 - [Open source could pop the AI bubble — and soon](353adf48-a5d6-4ea0-b5d7-9a94b141213a.md) · *technology*
 - [US tech stocks slide as Oracle data centre setback reignites AI concerns](ce60f74f-ccc8-4bde-bbec-842041ecf8e7.md) · *equities*
 - [Cinven CEO and CFO step down amid risk of ban over price gouging](0968e55f-2701-4c7b-a3ca-70a024368895.md) · *markets*
@@ -62,10 +104,15 @@
 - [How Costa Coffee went from hot property to tepid brew](52c41751-f7c2-426f-9667-7356d163c00b.md) · *lex*
 - [US defence act passes in rebuke to Trump administration’s stance on Europe](9bbfd46c-8fb7-4f31-9014-f88b2a00831f.md) · *ft*
 - [Six wealthy areas in London and south-east given green light for sharp council tax rises](c28efa52-9b12-44dd-9a63-0eea85c8fdca.md) · *ft*
+- [Inside the Paramount-Netflix brawl for WBD: 10 takeaways from new filing](aa528df7-1fab-414e-b93d-9480bd67ef21.md) · *ft*
+- [US Congress repeals Syria ‘Caesar’ sanctions](5160a1e0-82da-47d9-bc43-574b7e74222c.md) · *ft*
 - [Jimmy Lai’s conviction is ominous for Hong Kong](fa7ade7b-eac5-46f6-a4c6-01fec73ca9a2.md) · *ft-view*
 - [Elon Musk makes an unhelpful cameo in Warner Bros buyout](c8005769-85e7-4f5c-ac86-e8954c834491.md) · *lex*
 - [Lula threatens to walk away from EU-Mercosur trade deal](f1476035-4ffb-4a30-90a2-058b44553095.md) · *ft*
 - [CEO of Roomba maker iRobot says previous management was ‘in denial’](786d8989-99bf-4761-88a5-89cf94861d1e.md) · *technology*
 - [Who matters in the battle for Warner Bros?](38d6b9ed-994a-4d0c-98ed-7535a918994e.md) · *technology*
+- [FirstFT: US offers Taiwan $11bn of military support](d1d02f51-4c70-4843-ae24-395d95512f4b.md) · *ft*
 - [Amazon overhauls AI team as chief declares an ‘inflection point’](f3092c2d-f428-4ff4-bdbd-9a27b12bcae2.md) · *technology*
+- [BP replaces chief executive Murray Auchincloss after less than two years](802414de-72a1-4db1-9886-f21ccd6cca66.md) · *markets*
 - [Nasdaq vs stock scams: the flesh is willing, but the spirit is weak](e39a2e23-362d-44b1-9c6e-01b1467ff1b2.md) · *alphaville*
+- [Student competition: conflict resolution ideas](1745507b-3e0d-4868-8854-97f5992b41de.md) · *ft*

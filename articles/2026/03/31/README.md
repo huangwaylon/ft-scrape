@@ -1,35 +1,79 @@
 # 2026-03-31
 
-31 articles · [March 2026](../README.md)
+75 articles · [March 2026](../README.md)
 
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](0eeb3e96-c134-478c-a551-d2ec1bfed4e4.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](1d12d398-a7ea-45c5-a3e9-f04f19c71324.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](25fe94c5-b690-49ec-92d2-fc81c78b811a.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](3c6f78c5-c564-4658-84f8-d899aae598bd.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](3ec81a1f-a6ad-46eb-ad2e-528505a925b0.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](575957ab-5086-494a-a737-f2131e0961a0.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](58de81c6-299b-4e11-9517-6b3b913b2e2e.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](5e52650f-cb50-4cea-b951-1708b986ab12.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](619198b6-622e-4ee7-a8ca-cb8c01cb05c4.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](694f2116-b520-46e3-9031-21f604b57bc4.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](70ea1dbd-0898-4d84-bfa4-74db61f870c5.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](76b979a0-4b53-4b21-a6a4-57172ecf1ec8.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](a6dd4bd7-41de-4931-b50c-57caea11d76a.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](ad5d5168-b99b-4c71-971d-572825879b02.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](afb94cc8-ac05-4507-a1d2-88ce3c21a7b7.md) · *ft*
 - [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](b2c83041-9291-41ac-9377-257d8b1b53ad.md) · *markets*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](e528f411-0d78-414e-9714-9ba9c95be8e1.md) · *ft*
+- [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](f766473e-3c7d-4977-aa45-11b02fdfe306.md) · *ft*
 - [India struggles to stem the rupee’s fall](480a835a-0ba8-4670-bc60-702cec5000f6.md) · *markets*
+- [Letter: What picking on Cuba tells us about America](eb60fb82-fa16-47b1-8aff-1b3c524722ce.md) · *ft*
+- [US trade representative slams WTO after ecommerce tariff talks fail](342ffa35-719b-4fa7-9232-bd0aee966d1a.md) · *ft*
 - [Fallen hedge fund Pelham Capital plots back-to-basics comeback](5d5badd0-3a5f-48e8-867c-8b6659bf410a.md) · *markets*
 - [Top energy developer warns on overbuilding power supplies for AI](8f7bf88b-95f1-4304-8e6e-8c5a28f9b654.md) · *technology*
+- [Is it curtains for Bollywood?](f1d6c668-c086-4392-8806-1b5cbad55e6c.md) · *ft*
 - [‘C-Reit’ gives global investors a route out of Chinese property](4ab40778-e59b-4619-af6f-9904a487c0f0.md) · *markets*
 - [Iran’s hackers go to war](f2562e46-2b23-4553-9488-6c7549207539.md) · *technology*
+- [Poetry in ocean: encounters with Vancouver Island’s awe-inspiring marine life](a412e9d7-f032-4c97-bee3-c036d0b1f24f.md) · *ft*
 - [When did democracy become an investment bubble?](b6388546-8487-42df-9fbe-f9fb6ac6f98c.md) · *markets*
+- [Free museum entry is the mark of a civilised city — and one of the best things about London](7b2d3578-f3ad-4a3e-96cb-adb90ed34b7e.md) · *ft*
 - [UK chip start-up Fractile seeks to raise $200mn to challenge Nvidia](07590da1-ee27-421f-b60a-387f8c6f4b61.md) · *technology*
 - [BlackRock to boost investment in NHS property](1cdcf217-2fb3-4ccb-aacf-08295403f6c4.md) · *markets*
 - [Why do politicians want AI to go faster?](1ef171a4-7068-4b0f-b8bd-8183c5d760b5.md) · *technology*
+- [Transcript: The rocky legal future of Trump’s tariffs](fd2a3c77-c908-4fa2-8a0e-8ed4eb767548.md) · *ft*
 - [Foreign central banks sell US Treasuries in wake of Iran war](1c4189e9-36af-4779-b862-d868cf2aff76.md) · *markets*
 - [Private capital’s great disappointment era begins](b46395e4-261a-483e-84cf-66af70a0ec1d.md) · *markets*
 - [FT Alphaville’s toy Collateralised Whatever Obligations](ade591f3-d607-47a2-8140-38683d66ae96.md) · *alphaville*
 - [FTAV’s further reading](a36ade4f-de10-4aed-b7df-268ce8d8eb04.md) · *alphaville*
 - [Inflation worries become growth worries](61167460-cc96-48f9-bee4-d454220876a1.md) · *unhedged*
 - [Raspberry Pi profit surges as AI boom lifts demand](5c167591-80bb-4290-ae66-7d04112cbd1c.md) · *technology*
+- [Lib Dems borrow from Macron playbook for May 7](8f9c4075-8b08-46ff-b769-9e5b1c0e630f.md) · *ft*
 - [Sports law firm behind Chelsea sale sells stake to private equity group](ab272d57-636a-4419-8107-54b8a4309252.md) · *markets*
+- [Eurozone inflation jumps to 2.5% in March](bcfbdf24-bfc4-4efb-ba95-ec999b0900e4.md) · *ft*
 - [Whoop hits $10bn valuation as health tracking takes off](0a1e069c-adfd-4ea7-9472-0ff64bb63e25.md) · *technology*
 - [US presses UK and allies to secure quantum computing supply chains](ed96f112-a7ec-48db-b43b-fe01902a7394.md) · *technology*
+- [Hot property: five homes for sale in Provence](bafe24c6-017f-478a-9127-04854cf0f3b2.md) · *ft*
 - [Why the helium shortage matters for chipmakers](cda276a7-f610-4c0b-b984-52419f62e8ee.md) · *technology*
 - [Microsoft faces UK watchdog probe over business software](e20d9706-3cf9-4104-b554-a744f8a72f0d.md) · *technology*
+- [The ECB’s three-pronged monetary strategy](5a1577a7-c5a6-4ae6-af56-354361976d37.md) · *ft*
 - [Oil soars 60% in March as Iran war chokes global energy supplies](5a5b3220-d260-4355-baa5-1986ac1523fb.md) · *markets*
+- [King Charles to visit US in April despite Donald Trump’s attacks](442f2f40-c254-4c8c-b838-b68ef268b9f6.md) · *ft*
 - [Nvidia invests $2bn in chipmaker Marvell to boost AI networking](e23bc33e-757e-46bc-acad-e89647351324.md) · *technology*
 - [Huawei comeback loses pace as cloud and phones falter](af7e4c2e-cf9b-41d2-8c0c-935126c3ac7e.md) · *technology*
+- [Donald Trump’s presidential library to feature soaring tower and golden statue](610e84c7-be7b-42f9-8959-d6b6e6dd9a66.md) · *ft*
+- [The Beginning Comes After the End by Rebecca Solnit — everything is connected](af06cb87-3a3c-4020-8e5f-98a9a98425b8.md) · *ft*
 - [US audit regulator pledges to rewrite oversight rule after industry backlash](bea2e7c6-6106-4d4e-a8e6-27ec2420b152.md) · *markets*
 - [Price controls make a troubling return to the mainstream](d272c711-178c-4c73-a397-5b8fac200e5f.md) · *ft-view*
 - [Unilever’s Marmite deal with McCormick looks unpalatable](c43dfd51-ca8e-4c83-bfc2-cedde7a09d0d.md) · *lex*
 - [Is this social media's tobacco moment?](5a7324b8-d553-46b2-8c6d-26c2a73a43dd.md) · *technology*
 - [OpenAI raises $3bn from retail investors as part of record funding haul](89dd9814-e0f3-4464-9a06-58686e85c76e.md) · *markets*
 - [Iran war gives Chinese exporters chance to grab global market share](5c353173-5c60-4ec0-8920-409caf77c4d7.md) · *markets*
+- [FirstFT: Blockbuster quarter for megadeals](600e45c2-74ec-4bb5-ab29-93fe103c88e9.md) · *martin-wolf*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](02129492-090a-48de-9c7a-1486b5f16e83.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](1d4dcedf-cd15-4a09-9e37-740853dbd514.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](1d6f6089-5c59-4c59-b4e8-00c65c8f0435.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](237374c3-09cb-403d-b93b-1d998f485af9.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](240ac02d-840b-47bc-a1b5-df5758928fc1.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](2e7a8658-f49b-4444-ad63-964550a96450.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](5e391ace-2f84-4212-ac42-bee6ea7dc4c5.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](a32115c2-1cdf-488a-9a6c-307e70432862.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](a32f239f-c10a-42f9-ab42-00ce5d75e49e.md) · *ft*
 - [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](bd91441f-28fc-4c35-8ff1-10ec6141148c.md) · *markets*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](c5b4f4fe-1259-4d59-a6d3-226b25741987.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](ea7c04ca-7d84-4635-8aca-d0635f1d75f6.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](f745af4d-ff03-4c27-81df-e74440c7b639.md) · *ft*
+- [Middle East war day 33 as it happened: US and Iran spar on status of talks as stocks rally](f9981d3b-f217-47f6-8aaf-de8ad3a2e80c.md) · *ft*

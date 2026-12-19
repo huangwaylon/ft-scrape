@@ -1,6 +1,6 @@
 # 2025-08-27
 
-92 articles · [August 2025](../README.md)
+96 articles · [August 2025](../README.md)
 
 - [Trump moves to fire Lisa Cook](0484b31e-e52a-45dc-b3b1-e6cc2b29f9a1.md) · *ft*
 - [Elon Musk’s Starship carries out successful space mission after multiple failures](ab13b79d-fa53-44c5-96e4-a076ffa17927.md) · *ft*
@@ -16,6 +16,7 @@
 - [Whitehall hands out AI contracts worth £573mn in efficiency push](70559d0c-5fb7-472e-b7c5-3735c6ba2da7.md) · *technology*
 - [Why India’s contemporary designers are going global](23e9a8a5-d22a-45b9-affa-68a0a6ae66c7.md) · *ft*
 - [Crypto goes mainstream in Venezuela](dc68b9c5-e2f7-4403-8887-e2895265afb0.md) · *markets*
+- [Where to watch women’s sports in London](83620237-c77a-4ad9-9233-9e4aa55d8038.md) · *ft*
 - [General Catalyst’s Hemant Taneja: AI investors are navigating ‘peak ambiguity’](2757870b-dbbf-4603-9fc3-7ccd03ffc8da.md) · *technology*
 - [The Last Titans: Churchill and de Gaulle — the best of enemies](3a97cebd-cb1a-45ef-ae5f-dc6cba75acba.md) · *ft*
 - [After the shock of war, Iranians yearn for change](bf5fe305-408c-4bd8-a585-de3a6ffb3a02.md) · *ft*
@@ -30,6 +31,7 @@
 - [Apollo extends £40mn in racehorse-backed debt to football super-agent](3eac84ab-ae6e-4fdd-b55f-965f0e334f50.md) · *markets*
 - [Private equity finds new way to deal with its deadline crisis](58e95295-c1c3-4376-9055-90bd98b8838d.md) · *lex*
 - [Viola’s Room, The Shed review — a labyrinthine fairytale from Punchdrunk](51f49341-a1aa-444f-8645-6738b70a5259.md) · *ft*
+- [Botswana appoints Lazard to advise on De Beers transaction](2b1b2f0f-5b9d-4119-a330-ff5de3a0ba6c.md) · *ft*
 - [McCartney- and Zuckerberg-backed Yoto doubles sales of screen-free kids’ speakers](fbd8dbbc-3b47-45d6-a380-1e973c61d903.md) · *technology*
 - [Recipe: So long ratatouille, hello caponata](6b53a1f3-b456-4eeb-aef2-b08e5b7fec4a.md) · *ft*
 - [Markets need rules — crypto is no different](1409633b-4a67-4eef-84c0-65988d78e7ba.md) · *markets*
@@ -42,6 +44,7 @@
 - [UK conciliation body Acas looks to AI to help settle workplace disputes](7d9809e4-3400-4941-9542-9af211d09c23.md) · *technology*
 - [Microsoft talks set to push OpenAI’s restructure into next year](b81d5fb6-26e9-417a-a0cc-6b6689b70c98.md) · *technology*
 - [EU moves to shield aluminium from Trump tariff blow](29cc0af7-3626-432f-bebf-1877f181c1c0.md) · *markets*
+- [Jack Straw says the UK should ‘decouple’ from the ECHR](b94d5b8d-b234-4199-b820-ea82bfe9292b.md) · *ft*
 - [Trump forces billionaire to fold](da737bc5-49b0-46c5-b645-6af6b894fd9f.md) · *ft*
 - [Japan’s ‘ninja stealth rally’ draws in global investors](029b78b7-094a-4543-a9b9-e64bd4fb7e87.md) · *equities*
 - [US tariffs on India hit 50% as Donald Trump-Narendra Modi ties sour](bc3a60cf-c039-4b5f-bbbe-97f22e8a9edd.md) · *ft*
@@ -90,6 +93,7 @@
 - [Ukraine launches lithium project to advance minerals deal with US](8d9a3810-4a09-4448-965c-ad568d8e7e6a.md) · *markets*
 - [AT&T’s return to dealmaking looks like the right call](906e8af9-0374-4965-88fe-baccc3aaa20b.md) · *lex*
 - [Lib Dem leader to boycott UK state banquet for Donald Trump in Gaza protest](c9c8e203-cc3d-4f7a-9800-1011f9ddf0c7.md) · *ft*
+- [Javier Milei evacuated from campaign event after stones thrown](019f3ae7-daba-4642-aa16-20afe3eecbe5.md) · *ft*
 - [Nvidia growth outlook hit by China uncertainty](5286cc04-276d-46b2-b647-60108a58db7e.md) · *technology*
 - [FirstFT: Nvidia posts strong results despite China uncertainty](23a736c2-92e4-412f-a2c6-afebd6461a5c.md) · *ft*
 - [FT Crossword: Number 18,146](750b5d3b-3955-4c19-8a36-7b53ea2c56c2.md) · *ft*

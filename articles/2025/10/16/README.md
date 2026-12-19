@@ -1,6 +1,6 @@
 # 2025-10-16
 
-116 articles · [October 2025](../README.md)
+122 articles · [October 2025](../README.md)
 
 - [Trump bails out Javier Milei’s Argentina](43b42a42-401b-42f1-b51b-bb7654b407d4.md) · *ft*
 - [Letter: Property levies, a haiku](9e20f089-f0ec-4b31-a5b0-c74e2a4b0fb0.md) · *ft*
@@ -26,9 +26,11 @@
 - [Saudi Aramco chief warns of global oil shortage if industry fails to invest](698b826a-8d14-4eef-bca6-f84634965080.md) · *markets*
 - [The Tomahawk missiles Trump is considering for Ukraine](654a4d90-8b49-4aff-a05c-fc7a9f842432.md) · *ft*
 - [Why China still loves its 5-year plans](75bfa7d3-d604-48cb-a7f9-2ac2474d1cfc.md) · *ft*
+- [UK local authority pension giant warns against more merging of assets](5641bccd-85f9-4464-8d0d-a6347e65a32f.md) · *markets*
 - [A new model of emerging market investing](5be16a57-bd63-4a9a-97f2-d637fec96f7a.md) · *markets*
 - [‘Of course it’s a bubble’: AI start-up valuations soar in investor frenzy](59baba74-c039-4fa7-9d63-b14f8b2bb9e2.md) · *technology*
 - [Trump’s war on the enemy within may reward the enemy without](fafe7543-4f38-4d5e-8493-c7a1e5e510fe.md) · *technology*
+- [Reform UK forced to reject slew of unlawful donations](539232fb-7e78-472b-987f-10cba0c4680e.md) · *ft*
 - [The Other Girl — Annie Ernaux’s letter to her ‘angelic’ dead sister](ba6a45b2-d5e4-4e25-93e8-9ff1b33708bd.md) · *ft*
 - [What Nobel economics prize winners teach us about growth](1d39ead5-a683-4702-9c02-0c4a22094aff.md) · *ft*
 - [Big investors scale back risky bond exposure after storming rally](2667cba1-5a44-4463-b20b-c2216c7899d8.md) · *markets*
@@ -63,6 +65,7 @@
 - [The AI bubble is a bigger global economic threat than US tariffs](716d0f75-2e79-477e-b1e4-934c332e56f2.md) · *ft*
 - [The smart money in public finance](0eda42af-64e1-4de1-b88c-ac619c590cc8.md) · *ft*
 - [The even greener jeans guide](664a965f-b2c4-4dc2-94ad-9d6adcf7a1ad.md) · *ft*
+- [US and Canada weigh revival of ‘zombie’ Keystone XL pipeline in trade talks](953e5e23-30f9-4ce8-a8aa-e976a6fbeb64.md) · *markets*
 - [French PM Sébastien Lecornu survives no-confidence votes](ffbe45fe-ef7f-4ac2-bd25-a629501a5123.md) · *ft*
 - [Pick-up trucks and public executions: Hamas emerges from Gaza’s ruins](5fbe2388-90ce-49ea-968e-141184a0a26a.md) · *ft*
 - [Britain is inviting its companies to emigrate](6d956e0f-af16-4bb8-a5d7-4f0a8a20988d.md) · *markets*
@@ -73,6 +76,7 @@
 - [Could virtual power plants ease the strain on US power grids?](12b4c460-3ae5-4f0f-a4f5-4ab12ad84244.md) · *ft*
 - [Ikea boosts US production as Trump hits furniture makers with hefty tariffs](76aa25a4-50c2-4fb8-8120-8ddcd84f6853.md) · *ft*
 - [Testimony in China spy case ‘more than adequate’, says ex-CPS head](fef3a6ec-6d16-4cdf-8f63-8b1becce418d.md) · *ft*
+- [UK lenders report first fall in mortgage defaults since 2022](8af1c9f8-12be-470c-8556-46c180b06f12.md) · *ft*
 - [Israel to allow Turkish rescue workers into Gaza](264fbb71-570c-4d35-84ef-338c8af32b67.md) · *ft*
 - [China attacks UK efforts to ‘smear and defame’ it over spy case](5e449d3a-ea1b-4fcc-9a3f-bfec1742ba13.md) · *ft*
 - [How Beijing’s collateral play can rattle the creditor-borrower balance](b248e496-aad8-463e-944d-c264f41b5859.md) · *alphaville*
@@ -86,6 +90,7 @@
 - [London mayor celebrates birthday on superyacht owned by sports tycoon](b192dfe3-2ac1-408d-b8a9-473277b72295.md) · *ft*
 - [D’Angelo was a singular singer who reached the heights of soul, funk and R&B](099e767b-40c8-4f47-b8f9-5e8ac5f111aa.md) · *ft*
 - [AI’s double bubble trouble](da16e2b1-4fc2-4868-8a37-17030b8c5498.md) · *technology*
+- [The untold power of land: territory as the world’s most enduring asset](cb9090a3-52f1-4916-935c-5a3c6cd6ae3b.md) · *ft*
 - [How the world’s latest Gen Z revolt ended in a coup](dced6a73-6dd9-4e53-a3c5-4fc49a405e5d.md) · *ft*
 - [Jan Marsalek’s grandfather spied for the communist bloc, new evidence shows](9f2484ad-f71b-45f0-9be0-f461d36ab120.md) · *ft*
 - [Donald Trump says he will meet Vladimir Putin in Budapest](9502303b-f103-406b-9df2-886e449bd9a6.md) · *ft*
@@ -115,6 +120,7 @@
 - [‘Hopeful and imaginative’ retirement housing wins top UK architecture prize](d707ecf6-d02e-4ba5-a433-699e54b42e19.md) · *ft*
 - [FirstFT: Jitters over the health of US regional banks trigger stock market sell-off](118441d8-3f8f-40fe-b1f7-29cdabc9438a.md) · *gillian-tett*
 - [Banks tap Fed lending facility in sign of short-term market strains](60663a88-6a86-41b7-afb1-0c4c5d08f53c.md) · *markets*
+- [US admiral overseeing Caribbean attacks to step down](5e64d185-060c-4633-9bfa-d3a3901f4191.md) · *ft*
 - [777 Partners co-founder Josh Wander charged with fraud](a6e75b4d-b14a-4e8b-a6dd-3e08cc294647.md) · *ft*
 - [FT Crossword: Number 18,189](49caac7d-9d43-47cb-a049-a07be869d00b.md) · *ft*
 - [Banks failing to curb rise in romance fraud, says UK watchdog](40b2acf3-9c69-485b-9352-d117c42f41a3.md) · *technology*

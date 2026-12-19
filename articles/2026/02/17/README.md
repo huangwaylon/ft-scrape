@@ -1,34 +1,78 @@
 # 2026-02-17
 
-30 articles · [February 2026](../README.md)
+74 articles · [February 2026](../README.md)
 
+- [FT Crossword: Number 18,296](fcbaa992-d480-4140-b97c-a59181545c5b.md) · *ft*
+- [A Hymn to Life — Gisèle Pelicot’s story of survival, courage and grace](1a8f0f96-ed30-4f4d-944a-03eec9108937.md) · *ft*
 - [EU privacy watchdog opens probe into Elon Musk’s X over sexualised AI images](3c720c9b-d2b6-41b3-a7b7-960b5f1fb94b.md) · *technology*
 - [India seeks a ‘Delhi Declaration’ on AI](f4d6ef7d-9a26-4e43-9cf8-ad3874993e12.md) · *technology*
+- [Correction: Mark Cheverton](e6b56ae2-03f9-4aa9-a18b-5b216a046939.md) · *ft*
+- [Letter: Small-cap investor’s one piece of advice](955b0153-3428-40a5-844b-da0276a8eb09.md) · *ft*
+- [Letter: What about a drug to cure our shopping habit?](3461f9b2-3272-4fc5-adb2-d11fe13ddd97.md) · *ft*
+- [Letter: Brussels must address the climate footprint of long-haul flights](854da576-7ad1-4710-9358-5531e962982f.md) · *ft*
+- [CBS turmoil deepens as Cooper quits and Colbert defies lawyers](01079bc7-6b79-41da-a4be-3147394ee4f2.md) · *ft*
 - [Danaher strikes $10bn deal for medical device maker Masimo](da25dd17-0e28-4ad1-bc38-a8be2ab88368.md) · *technology*
+- [Emmanuel Macron meets Narendra Modi in India as blockbuster fighter jet deal nears](7e02fbc4-11db-4407-8fbd-a18f9cf9871b.md) · *ft*
 - [Orbán draws US support ahead of Hungary’s election](43b8ca28-51e1-4445-b2ae-3469fb02b9a0.md) · *markets*
 - [Software isn’t dead, but its cosy business model might be](8784de75-861f-4460-b8c3-6937f626dbd1.md) · *lex*
+- [Poland extends war reparations campaign to Russia](ba2d11d9-271b-4960-93e3-e352879be4dc.md) · *ft*
+- [A ‘token Yank’ at Lloyd’s of London and the legacy of US litigation](ced59da0-acf1-40cb-af51-303672ac59ce.md) · *ft*
+- [Should you have a television in the bedroom?](8ae667ed-4976-441e-9d5c-fedf24ad3afa.md) · *ft*
+- [Greta Waller on being a painter and paramedic: ‘It’s a sickness. I have to do it’](ce6cf4fd-f4c5-4119-bbc0-e6f6365079a3.md) · *ft*
+- [Bomb scares fuel Viktor Orbán’s anti-Ukraine election campaign](a8dc5792-53c1-4a35-86b0-7d2574e82765.md) · *ft*
+- [Why rivers in the far north of the world are turning orange](2ffab7c1-07a7-4fbb-812a-3d69dc0c2aea.md) · *ft*
 - [From cats and dogs to Erdős: AI groups chase progress through maths](cf0d9308-03d2-4e2c-bc03-d73b0bf9f71a.md) · *technology*
+- [So you lift weights. Should they be heavier?](a8c4d6b3-ae48-4106-9eda-02c6a2d7e95a.md) · *ft*
 - [US markets and the economy are heading into uncharted territory](94112b05-ac15-4ab2-89d4-c546f597e5b0.md) · *markets*
 - [Big Oil executives under pressure to spell out growth plans](f0a90353-811a-48c5-b6c7-12d8091e897e.md) · *markets*
 - [We have to stop calling some jobs ‘low skilled’](0409a7b4-8a23-4a3a-bf31-f7aba9c9b606.md) · *technology*
 - [Perhaps we should all be banned from social media](8c37e33a-3e3b-4f5e-bb17-ea66c996f236.md) · *technology*
 - [Bank CEOs party like it’s 2007](77a57b48-a5f4-46d6-bfd7-7f88f6ac3256.md) · *markets*
+- [US labour supply concerns gather force](38540f31-2332-4e59-a45a-d1f348b6b6ec.md) · *ft*
+- [Thinking Sideways — can chess help us make better choices in life?](26e83dde-7ff5-4d92-9783-a3d4d98bce86.md) · *ft*
 - [AI’s electricity demand is fuelling inflation, crimping consumer spending and slowing economic growth](a644bdcf-cbbe-427b-883c-3ad034353bbb.md) · *alphaville*
+- [Canada pitches itself as Europe’s ‘supplier of choice’ in face of US rift](896752ab-9980-44d5-9db2-45a863731dee.md) · *ft*
 - [The housing market is not getting much better](6b0c1115-3bea-4198-bcc0-919f6245e258.md) · *unhedged*
 - [Japan’s largest toilet maker is undervalued AI play, says activist investor](4252e45f-75fb-4dfc-aebe-72de48b7fb8e.md) · *technology*
 - [FTAV’s further reading](c5f8f0b9-d412-46db-8072-42c4c13f8227.md) · *alphaville*
+- [UK unemployment hits post-pandemic peak as wage growth cools](241a6480-70d6-4780-a8a4-508793e218dc.md) · *ft*
+- [Bank probe reveals Adani associates’ secret investments](79c73a9c-65ac-425b-bc16-1ef2d3f55ca5.md) · *ft*
+- [UK private sector pay growth close to target levels in December](6923e5d8-87d4-4a98-910d-d41b752b680d.md) · *ft*
 - [The limits of age-based policymaking](04c1e772-9cac-4809-82a2-722802675cd7.md) · *technology*
+- [Iran and US report ‘progress’ in nuclear talks](f5ab8d7b-24d5-45ad-adbc-45dfcccdbbc5.md) · *ft*
+- [Jesse Jackson, US civil rights leader, 1941-2026](f81e9528-53eb-42a0-8724-49d67caaa02b.md) · *ft*
+- [Reform UK names Robert Jenrick as ‘shadow chancellor’](4d83db00-ae59-41b4-a351-7c9321261b85.md) · *ft*
 - [Global regulators fret about banks’ rising use of credit risk transfers](1ba66f46-c81c-4173-a098-31af4f9c9d84.md) · *markets*
+- [It’s Gavin Newsom’s show for now](97cc9890-256b-4559-9626-779d9999cbb3.md) · *ft*
 - [HR teams are drowning in slop grievances](afc335fb-8f32-458f-9b6f-431021774002.md) · *technology*
+- [Holiday Inn owner predicts World Cup will reverse US tourism decline](d7edea13-6843-4329-a2a6-95b1c0005ff3.md) · *ft*
 - [Investors expect ‘Warsh trade’ to weaken dollar, BofA survey shows](ad497e09-7200-40c4-ad8f-1ce81e4bf289.md) · *markets*
+- [German population set to shrink 5% by 2050](7b15f616-a06a-4290-abab-0c4cb698c9a7.md) · *ft*
 - [US investment grade credit markets care about the tech wreck, just not very much](fa1f3070-ec7d-470d-9ed9-9229a8a4213e.md) · *alphaville*
 - [Canada’s oil industry pivots to Asia as US trade tensions simmer](20bf0a82-622f-4426-8d9a-97781ce2a4ec.md) · *markets*
+- [Warner Bros throws ownership battle open by giving Paramount a week to up its offer](251fec8a-b4ea-44e7-abd2-e471f268e3a8.md) · *ft*
+- [ENO’s Rise and Fall of the City of Mahagonny goes for the jugular](01201417-c1be-4ef6-a1be-0eed18915605.md) · *ft*
+- [The US economy is turning](1faba8de-7fcf-480f-8509-aa528708dc19.md) · *ft*
+- [Former prince Andrew agreed to help strike $8bn cash-for-oil deal between UAE and China](cb9f7c14-17d9-4c1b-bbcd-4ff1d915f28a.md) · *ft*
+- [Rheinmetall wins approval for Italian munitions expansion after years of wrangling](9ba2cfbe-de67-49ec-b632-7b15f4ac6dc1.md) · *ft*
+- [Bridge: Take time before playing key suit to analyse possible distributional layouts](a2951c2f-c907-48b3-9b4c-24b6e795dc72.md) · *ft*
 - [Have we hit peak dollar bearishness?](89b950ae-c991-4730-b615-969f91547afc.md) · *alphaville*
+- [FT long read: The Broker](b7afd6ca-bc11-4602-b990-db38fd3175cc.md) · *ft*
+- [Bayer aims to settle Roundup claims over alleged cancer links for $7.25bn](7e52e363-6875-4763-94ec-cb9220e637dc.md) · *ft*
+- [Russia is using monuments to peddle misinformation](cfc08cc4-9935-4451-9965-0e55b9436b33.md) · *ft*
 - [US charges two ex-executives at private equity-owned group with fraud](95af2355-b564-44f8-a0a2-74abf1eb7f3f.md) · *markets*
 - [Data leak at Abu Dhabi finance summit exposes politicians and business leaders](b86cefd5-90e7-410b-bf58-09b9fde307cb.md) · *technology*
 - [Donald Trump escalates assault on US consumer protection agency](e0ab096d-b78c-42dc-8e8b-c7b5900e6d42.md) · *markets*
 - [Labour’s own goals on jobs](8c6f53e0-2ba0-40ff-a5ad-e76c296c3703.md) · *ft-view*
+- [Air pollution directly linked to Alzheimer’s risk, scientists say](35c5904e-c1bc-452c-9f38-29b6b1b77066.md) · *ft*
 - [A new era of US antitrust-lite leaves investors little better off](e381cd2f-2d29-4210-b598-1951745f31f7.md) · *lex*
+- [Introducing 'Behind the Money': Can Wells Fargo make it in investment banking?](73bb034f-0f2f-4029-9a2c-855941532e0f.md) · *ft*
+- [Peruvian Congress removes interim president José Jerí](a0702bee-0396-4873-b7f4-3d0e11a61d21.md) · *ft*
 - [Nvidia secures multibillion-dollar Meta deal as it battles chip rivals](d3b50dfc-31fa-45a8-9184-c5f0476f4504.md) · *technology*
 - [SEC urged to investigate Apollo over Epstein ties](9f96ca88-2cee-4ca1-a076-58cf3440ac55.md) · *markets*
+- [FirstFT: Lagarde to step down early as ECB head](040da9a9-1085-41dc-a8aa-c178ad0814ec.md) · *martin-wolf*
+- [Berkshire Hathaway energy unit sells power assets in rare disposal](1f0191b8-a77b-4d8a-9fdb-304d21c7b1f5.md) · *ft*
 - [Behold, the story of the Fed balance sheet in a single chart](cbe2d1e9-8a8a-443e-9cfb-95f3b238b656.md) · *alphaville*
+- [The Tony Blair Story TV review — former PM gets a grilling in a gripping docuseries](62da0b66-92e4-44b5-9da6-0fb8da82f463.md) · *ft*
+- [Dracula — Cynthia Erivo ricochets between characters in an outstanding one-woman performance](10674190-104b-4346-a8b6-1c944675287e.md) · *ft*
+- [Met making ‘inquiries’ into claims over Andrew’s protection officers](86fb51fc-9590-42ae-8c4e-3a15c9796ece.md) · *ft*

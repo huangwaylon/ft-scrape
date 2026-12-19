@@ -1,43 +1,129 @@
 # 2026-01-15
 
-39 articles · [January 2026](../README.md)
+125 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,268](e66d285f-aceb-4394-828f-22dd8d4f1b00.md) · *ft*
+- [Labour makes yet another policy U-turn](d6656d32-f55e-4230-a8a5-04aab04423c7.md) · *ft*
+- [UK estate agents’ optimism on home sales highest in over a year](a6f4bd7d-3c23-4ff1-be4e-4cf12c41fce2.md) · *ft*
 - [Disability benefits could be reformed to get more people into work, says UK minister](7742b9e1-8468-45a7-823d-e412199cd598.md) · *ft*
+- [Heathrow boss calls for faster runway approval to meet 2029 start date](b012328f-93b8-41ef-a491-69efaf1159dc.md) · *ft*
+- [Letter: Good advice to readers suffering sleep disruption](98f5fcb5-27f3-44f1-9530-cf9d96963ec3.md) · *ft*
+- [Letter: In settings like healthcare, empathic AI is safety issue](b8410827-b8c1-41bd-918b-c690c92d50eb.md) · *ft*
+- [Letter: Whitehall sitcom reboot](0bd17042-4f87-483a-9e0f-624d7a80f89d.md) · *ft*
+- [Letter: Eurotunnel is example of how to build new railways](cca344f3-f6ef-491b-b43b-c927f6baa806.md) · *ft*
+- [Letter: Does Denmark have a ‘rare earth’ of its own — in shipping?](e2b88602-16a1-45b0-9a84-6c34d2939a61.md) · *ft*
+- [India tells delivery companies to stop promising 10-minute service](8ac7c6e9-ce7d-4d6c-b186-e832935e7c49.md) · *ft*
+- [Rio Tinto and BHP team up for iron ore savings in Australia](4c6cb803-dc4e-455b-a338-c1e1a99317db.md) · *markets*
+- [Second person shot by US federal agent in Minneapolis](fac53d41-2919-4bed-acec-4c45d2070605.md) · *ft*
+- [Why Japan’s prime minister might call a snap election](4321dd0d-130a-4722-9fd5-f48ad81cc200.md) · *ft*
+- [Sudan: inside the world’s worst humanitarian crisis](713b19d9-506e-4ca2-87a7-7dd34c69c784.md) · *ft*
 - [Flames of desire: 100 candleholders that break the mould](15478678-e433-421c-9d05-5f4de18184ae.md) · *ft*
+- [Kalshi and Polymarket race to crack ‘parlays’ as stakes rise in sports betting](56304201-db2d-46e7-9113-7edfd6e39453.md) · *ft*
+- [China pushes coal-fired power projects alongside renewables](103a731c-91cc-45bc-8769-ee4cadf3ce40.md) · *ft*
+- [Inside the race to build the next generation of jet engines](d0f29855-fdb7-4356-8f9f-94eecf42664b.md) · *ft*
+- [Hijack season 2 review — Idris Elba moves from the air to underground](5ba5e008-4d71-4bcb-aff1-29e961d1b312.md) · *ft*
 - [Postcard from Italy: a trip to the outer limits of dining with the latex-clad chef](6ce3d58d-d10a-4bc0-a7c7-8a4d1cc02f9c.md) · *ft*
+- [Aussie rules: the rise and rise of A-beauty](382913c9-79a4-4020-820e-0d5d56870e60.md) · *ft*
+- [A vibrant rebuke of midwinter — Gabriele Münter at the Guggenheim](1a2a8365-3af8-41ec-95a8-caf850a3730e.md) · *ft*
+- [Do maps distort our view of the world?](06dbf3bb-4546-40ed-97d7-482ef20c94a1.md) · *ft*
+- [The UK nurses struggling to make ends meet](0d3fe7a9-3062-4985-8416-e48813faf731.md) · *ft*
 - [Wall Street trading champs give sports betting the ‘old college try’](d4cd5549-d062-4285-b264-d583d3887991.md) · *lex*
+- [Marston’s US activist calls time on pub group’s board](f69fd3fa-9a96-4d4d-a022-47f35c91ab99.md) · *ft*
+- [Would a ‘mild zombie apocalypse’ be a good thing for the UK economy?](f15dcd00-3672-4e5e-8043-b57f3d5fd480.md) · *ft*
 - [An unreliable America is making Japan turn to drumstick diplomacy](ada80313-6fd4-47a8-bef9-10f0b57188ec.md) · *ft*
+- [Asda hit by debt sell-off after Christmas sales slump](6ff6290e-0d04-44c7-87e1-93b17d063c29.md) · *markets*
 - [Apple sits out AI arms race to play kingmaker between Google and OpenAI](8033b1bc-4ffe-47ed-baf0-5abea6a1322a.md) · *technology*
 - [Donald Trump’s ‘unpredictable’ policies to fuel multiyear shift from US, Pimco says](9b2f8903-4350-45a5-a915-a58b6f9b35fb.md) · *markets*
+- [Can Europe still afford its generous state pensions?](9c3c1ec8-9ccf-46bb-977d-e877dcf564e6.md) · *ft*
+- [Wikipedia may be the largest compendium of human knowledge ever created, but can it survive?](513761bb-3b6c-4b32-9931-a34f01047558.md) · *ft*
 - [Bank of England accused of making ‘mistake’ in loosening capital rules](4f158502-9cc0-4813-bc2d-a2017fd752bc.md) · *markets*
 - [New York luxury office market booms as groups seek high-end amenities](699ca691-2fc0-467e-a79a-43f1f9fbdb90.md) · *ft*
 - [London learned the hard way. Is California next?](a303661f-68c9-434e-ad0a-da887599fd2f.md) · *ft*
+- [Transcript: Sudan — inside the world’s worst humanitarian crisis](b605e3e5-fe83-46c8-a5c6-8c216656eed4.md) · *ft*
+- [Transcript: Why Japan’s prime minister might call a snap election](ff514fda-aa2f-488e-99fe-59ff88a8443a.md) · *ft*
 - [FTAV’s further reading](810cf058-b4ab-489b-bffd-7398c5c0d873.md) · *alphaville*
+- [Europe sends troops to Greenland in attempt to ward off US threat](047a267d-3644-46b4-9848-85dce4678363.md) · *ft*
 - [TSMC to boost capital spending as demand for AI chips surges](a3b4c1ac-f26a-44bd-a605-25603b2a0669.md) · *technology*
 - [Whose fault is fiscal dominance?](25d38678-b8c5-44a9-b9ad-f159dd1af559.md) · *unhedged*
 - [The UK’s online retail habit is bigger than we thought](31280db6-f639-4bdc-aef5-cf62c554fa23.md) · *alphaville*
+- [Transcript: How the Fed fights back, with Don Kohn](542c6c5c-a160-400d-977f-d469fc945585.md) · *ft*
+- [Scott Bessent warns South Korean won’s weakness ‘not in line’ with economy](f64364bc-36a1-42e4-88f3-9f90248f14fd.md) · *markets*
+- [Cartier owner Richemont’s sales boosted by high-end jewellery demand](0796e66b-e793-4a4e-aff1-9036921db1f0.md) · *ft*
+- [UK economy beat expectations to grow 0.3% in November](2a7e4534-b97a-4abd-ba5d-c689c2ec7802.md) · *ft*
+- [Home furnishing group Dunelm sinks 17% on weak Christmas trading](7fb203b0-3957-4d2f-929e-0a99420dd12c.md) · *ft*
+- [German economy grows for first time since 2022](e49c5d67-6253-4253-9a9e-3f4bf721619d.md) · *ft*
 - [Supply chain snags and TSMC’s big spending](15da3d21-25c0-4b39-81c0-a9db7a1e8ea8.md) · *technology*
+- [Labour’s muddled thinking on police reform](0ac29823-319b-4b98-b811-f3530d72a883.md) · *ft*
 - [Oil prices tumble as fears of US action in Iran ease](9cbf6010-3e10-4806-a889-6ecf216fd136.md) · *markets*
 - [Beige Book confirms US tension between inflation and jobs persists](29a2b2b1-6b65-4c16-9d5a-02ca0a35d8be.md) · *ft*
 - [Fundsmashed](caf7486a-4e33-4fb9-82e5-48bb6768419a.md) · *alphaville*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](0249ff58-2d7b-450b-bb7e-a2c33f7249c5.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](050bbb80-ee8d-4460-ad50-b1e06f954d19.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](0b537981-b047-4029-8e2e-5954af1a0ec7.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](0e5cf9e5-961f-4f23-b5f2-294fcb55fe72.md) · *ft*
 - [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](0f7f76f8-d108-4e29-9166-eab372e76d26.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](1534aa4d-4d10-4937-aaaa-2e382811875f.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](25103c0c-d685-4756-9a3f-6c8451dd9b31.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](316f0a35-3843-478d-aeb9-7a76c5370438.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](37f23d2b-6b45-4e83-91c7-ed5058dfe902.md) · *ft*
 - [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](3a1fa438-3e72-430d-bdda-bee225899e6e.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](462a81b4-cba3-4a7c-bad3-1a3703d75b01.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](524cfbe4-9d6c-4440-a4fe-b7f29b42dd50.md) · *ft*
 - [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](5d02a4e2-d9c2-4fc4-b995-98e7c87ac8ba.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](5d36c6e2-cd2f-471c-ad23-5e246b0ae45c.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](6298b827-032d-4d0d-86f4-2e5fbfa78612.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](6e556ab8-8f11-4b7a-9a76-3e5332bed881.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](7096564f-afbe-471c-a7b7-4b87bbf338ba.md) · *ft*
 - [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](90e74a0f-34fb-4dd8-b2e4-a84d071ba683.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](9b1c3115-191f-4eb6-bd31-2e65f5d306b3.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](ac5e2871-da32-45fe-af64-4346c6c3c704.md) · *ft*
 - [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](b74695ba-6928-493e-be61-2d856d88e256.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](cda5fcb1-1e7a-41ad-9649-aec2e0a15d17.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](e808054c-e28c-4077-b369-50bbca9b6f12.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](ecb8736e-abb0-4d47-8989-b734dac3bd86.md) · *ft*
+- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](f37cb1f8-8dcb-4065-bf25-2432ceff5b3c.md) · *ft*
 - [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](f6e041b2-6771-48df-9b92-ac83758e22ce.md) · *ft*
+- [The impotence of Europe’s governing elite](b387e2b9-7606-44ff-ba6c-ca70092e8817.md) · *ft*
+- [Europe must turn the tables on Putin before talking](74097e42-6d10-48d2-a8ae-e9744e056161.md) · *ft*
 - [Rich countries’ greater use of AI risks deepening inequality, Anthropic warns](3ad44e30-c738-4356-91fb-8bb2368685c4.md) · *technology*
 - [German AI start-up Parloa triples its valuation to $3bn](d0436edf-008a-4852-8e30-54e41f244bc1.md) · *technology*
+- [Robert Jenrick joins Reform UK after being sacked from Tory shadow cabinet](991213ae-dab4-44ad-86eb-48045f97de96.md) · *ft*
 - [Japanese opposition parties unite in challenge to Sanae Takaichi](d2075b64-10a3-4753-9522-b8f286934e0b.md) · *ft*
+- [Military briefing: Ukraine’s elite units dash to repel Russian frontline advances](708aa803-e350-4961-b7ef-a0b878c179c2.md) · *ft*
+- [Revolut, Visa and Mastercard lose UK legal challenge over fee cap](90c00ca5-2d1d-4bb8-aaa9-5fa40c9f974f.md) · *markets*
+- [28 Years Later: The Bone Temple film review — the zombie saga’s most enjoyable entry yet](2cb5aaa1-9813-4727-9b9e-0cec0f48d616.md) · *ft*
+- [Halliburton expects speedy return to Venezuela and plays down risks](950ea628-ce0c-46d2-bff8-522ff9605b59.md) · *markets*
+- [Vigil by George Saunders — Faulkner meets ‘Citizen Kane’](778c6136-898f-42f4-9331-b585cb863e2b.md) · *ft*
 - [A warning shot to our tech overlords](b5ac5abe-667a-4244-aea2-6b1c183f1cce.md) · *technology*
 - [The AI Shift: why do men use AI at work more than women?](62c25961-b162-4061-86b7-cb65a713ab74.md) · *technology*
+- [Middle East governments believe US-Iran tension has ‘de-escalated’](df0c0833-59f6-45d6-a74f-008b46756e72.md) · *ft*
+- [Maersk resumes shipping through Red Sea after ceasefire](b8256a46-f99f-458d-8b1f-ba3f99656a17.md) · *ft*
+- [Nato troops to be in Greenland on ‘more permanent’ basis](1dfa8153-1d2b-4a60-a5eb-aba0695be287.md) · *ft*
+- [Jenrick’s sacking is both threat and opportunity for Badenoch](89bebb48-6e89-4c95-bdb1-03a3e4376c12.md) · *ft*
+- [US-Iran tensions have ‘de-escalated,’ Arab governments believe](90390673-bf37-4b0f-ae8c-c8f3a6aa91ab.md) · *martin-wolf*
+- [Head of UK’s Serious Fraud Office retires halfway through tenure](65c84431-857e-4317-ae2e-be6503c58d16.md) · *ft*
+- [BlackRock assets surge above $14tn after record quarter](a1b78279-4ff1-4208-a12f-786c736e5cf1.md) · *markets*
 - [Venture capital’s ‘spray and pray’ playbook lowers AI barriers of entry](762d000b-cac0-4d5f-8c18-af82035eef16.md) · *technology*
+- [Labour to avoid risk of 10 council losses by delaying May elections](b6808beb-a40a-4a6f-975d-d6593eec2cdf.md) · *ft*
+- [Venezuela needs predictability — not predation](8427cd6a-4a8f-44a9-b4f1-afdfe1ed0977.md) · *markets*
 - [Britain’s business rates system is not fit for purpose](39422550-aa7e-41b8-b405-80a300d65324.md) · *ft-view*
 - [SpaceX partner EchoStar struggles to reach escape velocity](014abd57-0045-4dd4-9fb5-0a4d77dab7e1.md) · *lex*
+- [UK lowers threshold to bring older reservists back into service in event of war](d174a7e9-a3f5-435b-9434-34d6738effe4.md) · *ft*
+- [Lebanon’s bonds rally on bets that Iran’s influence could be weakened](8c1470cc-a72f-4eac-8e70-0040ca9d98ab.md) · *markets*
+- [Donald Trump threatens to deploy military to Minnesota after ICE shooting](5dc6426c-e6c7-47f9-8a79-c04393971a0a.md) · *ft*
 - [Small nuclear reactors are worth the wait](025cfe98-9d3d-4adb-8081-4fdf5950b0f8.md) · *technology*
 - [How Iran’s Islamic revolution devoured itself](14da829b-4e71-4369-9037-915f504ab4d7.md) · *ft*
+- [The Voice of Hind Rajab film review — Gazan girl’s last words become a film of impossible urgency](91717b76-b582-41d9-b859-3e114b5e3455.md) · *ft*
+- [Rental Family film review — Brendan Fraser exports his charm in Tokyo-set feelgood drama](76c29e89-f319-459a-9d24-39152ee0d050.md) · *ft*
+- [Whitehall’s blame game: ministers vs mandarins](c6653195-671c-46d2-8f89-f1339fa73360.md) · *ft*
 - [FT quiz: the week in news](b300d8ed-64f3-40ab-953c-a84f7e6f6398.md) · *ft*
 - [Solomon’s third act at Goldman Sachs may be the most dramatic](ccea5c83-9626-453f-9731-fda885ed2fdb.md) · *lex*
+- [Goldman and Morgan Stanley investment bankers ride dealmaking wave](265dd109-bbc6-4542-9f0a-3b5db7aa1784.md) · *ft*
+- [Betrayal, plots and a mole who derailed Jenrick’s defection to Reform](029c20d8-77f4-4739-8465-08949092be3f.md) · *ft*
+- [Rise in top grades at English universities sparks alarm](69354429-5d7b-4e1e-9df0-82698256669f.md) · *ft*
+- [Stock picking champs 2025](5fec1875-84b1-4bde-af91-995e97962c20.md) · *markets*
 - [US and Taiwan strike trade deal tied to $250bn chip investment](d3465ce9-ee23-44e4-82f5-9c9c6c990c57.md) · *technology*
 - [Samsung rides the chip slipstream — but that’s not as good as leading the pack](060395fd-34af-431c-8142-a6c29828b07c.md) · *lex*
+- [FirstFT: Canada and China rebuild relations to fit new world order](b4d44cf7-84c9-40cb-a179-c2e355687080.md) · *gillian-tett*
 - [Venezuela’s opposition leader gives her Nobel Peace Prize medal to Donald Trump](bd789480-53df-4027-92b6-5ec0421825f6.md) · *ft*
+- [Lucasfilm’s Kathleen Kennedy to step down after rebooting Star Wars franchise](d19b26f4-2e4f-467e-9bc6-812964ed82c6.md) · *ft*

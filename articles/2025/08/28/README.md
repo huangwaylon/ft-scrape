@@ -1,6 +1,6 @@
 # 2025-08-28
 
-96 articles · [August 2025](../README.md)
+104 articles · [August 2025](../README.md)
 
 - [Weight loss drug users face major price rise](49877a49-f6b5-42bd-9a90-e8dc7a36c42c.md) · *ft*
 - [Letter: Manufacturing cuts could harm consumer demand](9557f067-ed2c-40fa-9bd5-b64db3fb078f.md) · *ft*
@@ -10,8 +10,11 @@
 - [White House says it fired US health agency chief after her refusal to step down](104ee9d6-25ea-43df-9e11-0870569eb5a3.md) · *ft*
 - [Letter: A Rutlander’s plea for relocating UK parliament](64ab6f55-93a4-4d3c-acef-fdf94e5ff9fc.md) · *ft*
 - [Letter: How 5G networks can ease robotaxis’ journey to profitability](0db82e0e-6be5-449d-9877-a271810561fd.md) · *ft*
+- [World’s best performing sovereign wealth fund bets on Europe over US](ba559f94-9e95-49f3-b9bc-831482c8bc79.md) · *markets*
 - [Transcript: Donald Trump’s new favourite billionaire](2ff71aab-33a3-4834-8997-968b8fb270ce.md) · *ft*
 - [Taiwan’s Trump problem](25418852-f756-4fcf-b5b6-931004e292ec.md) · *ft*
+- [Donald Trump’s new favourite billionaire](ad8f73a5-15e3-407b-8ec1-df1fc97a1d3a.md) · *ft*
+- [Hedge funds’ insurance binge threatens catastrophe cover, warns Munich Re](573a537c-adf7-4373-a8cd-4ef60513eb23.md) · *ft*
 - [UK banks brace for losses on loans to broadband challengers](cb9ee386-74dd-4408-9402-99e0ce6a0852.md) · *technology*
 - [Saudi Arabia’s financial hub finally takes shape](60910cab-ff11-40a8-ab4e-c9a3d56c7c71.md) · *ft*
 - [An art world insider’s guide to Seoul’s best museums and galleries](b3ac908e-6d3a-4225-b988-f9d3819a5811.md) · *ft*
@@ -20,6 +23,7 @@
 - [From widows to CFOs: how women navigate inheriting wealth](749d8fbe-432b-442c-aa1c-67ef91a093de.md) · *ft*
 - [‘Full of bugs’: how the world’s biggest carmakers fell behind in software](d5d5b7fb-30fc-4f32-86d2-7499bcc433b6.md) · *technology*
 - [Why Labour has to woo business all over again](b10315b2-ee14-46b6-a159-3a5ba3bde9ff.md) · *ft*
+- [WHSmith backs CEO as it probes damaging accounting errors](703cad52-8c94-44b0-8603-7e4cea9bd281.md) · *ft*
 - [The perils of vibe coding](5b3d410a-6e02-41ad-9e0a-c2e4d672ca00.md) · *technology*
 - [The Roses film review — Olivia Colman and Benedict Cumberbatch unite for a marriage most foul](a1728350-0d9d-42b3-8704-47666189a7ff.md) · *ft*
 - [London’s rush for external CEO hires highlights succession planning concerns](66939615-bc22-4384-b403-81f7761633ee.md) · *ft*
@@ -39,11 +43,13 @@
 - [FTAV’s further reading](5e2cd1cb-de8e-4e4f-a2eb-3f6e1afd30fe.md) · *alphaville*
 - [Rare earths miner targets US investment to rival Chinese supplies](f088167c-d4bf-43e8-bcc5-d6aff8e33d6d.md) · *markets*
 - [Higher-order headaches lurking in the financial system](748a7552-f76a-4696-a3a9-19239b74d1b2.md) · *alphaville*
+- [FCA opens investigation into Drax annual reports](368c29c7-27fd-4fed-8fcc-94ce56f1c958.md) · *markets*
 - [EU mission and British Council in Kyiv hit in deadly Russian attack](3485170e-1e26-4f6c-8d2d-ebc03a86ea57.md) · *ft*
 - [Nvidia’s $50bn China opportunity, TSMC dumps China tools](787fe358-eb4d-4363-b020-a79d2759930d.md) · *technology*
 - [Singapore threatens lashes and long jail sentences for illegal vape imports](3d720a0a-3a82-4b3b-9efa-360b7eeeeab7.md) · *ft*
 - [Nvidia’s exuberant valuation is a tomorrow problem](d5fbf8e0-4be2-4f88-a8f6-b285f677a721.md) · *lex*
 - [Bankers learn they are fired via accidental email asking them to return laptops](590e4f40-442d-456a-ba1c-5922113f9a33.md) · *technology*
+- [Can Labour pull off a comeback?](aae19acc-c18e-4b39-b8ef-d0f3f1db5044.md) · *ft*
 - [Keir Starmer launches Downing Street shake-up](407cee53-3485-40a8-a022-6879518b5d5e.md) · *ft*
 - [Advertising group Dentsu explores sale of international business](cc3dbb7b-183e-4577-8593-ea63cacd1bc6.md) · *ft*
 - [Israel launches air strikes and ground raid near Damascus](88e92d8e-cb7a-412e-922e-a5ade9c6cf58.md) · *ft*
@@ -62,6 +68,7 @@
 - [AI start-up Lovable receives funding offers at $4bn valuation](a97dd70c-e6ba-41b1-909d-90436a41d5f2.md) · *technology*
 - [AI is opening up nature’s treasure chest](26fe6011-e937-44df-a279-9c1906e57ef2.md) · *technology*
 - [Exxon escalates attacks on EU’s ‘high-regulation’ climate policies](18335e6a-1ffd-4df2-8cd4-e5108da137b1.md) · *markets*
+- [Ineos sells fashion group Belstaff to Castore as it reorganises its consumer interests](a9139220-638f-4604-a3ba-88e3d1eb8bd2.md) · *ft*
 - [The lucrative business of deportation flights](a3e506ba-a401-4a9f-aec4-848ec54f281a.md) · *ft*
 - [Sports shoe sellers are heading for a stumble](60a224f6-79f2-4b53-903b-770416092713.md) · *lex*
 - [ECB minutes highlight bigger downside inflation risks](674877cb-a7e8-456e-bb2b-d64e1ae506ef.md) · *ft*
@@ -81,6 +88,7 @@
 - [FT quiz: the week in news](6c32a7bd-59fe-4999-961c-5da53858ecae.md) · *ft*
 - [The knotty problem of business rates](13bfb0e5-1162-42e6-b670-9b41d89c786d.md) · *ft*
 - [Trump envoy admits calling Lebanese journalists ‘animalistic’ was ‘inappropriate’](fbb58b20-1853-4045-aa18-d1477ee9cb95.md) · *ft*
+- [Nuclear fusion developer raises almost $900mn in new funding](56e46e48-a0ff-4432-8a78-c5335556c24f.md) · *technology*
 - [British farmers brace for second year of poor harvests](73763ff0-641b-48db-9c26-ff7196e1e8b2.md) · *ft*
 - [Germany’s national security council isn’t up to the task](8ea150c3-16e2-4df8-a267-f628ecb98158.md) · *ft*
 - [China gains from Trump’s alienation of India](fbbef8f7-106f-40b0-8c96-555fa1af4802.md) · *ft-view*

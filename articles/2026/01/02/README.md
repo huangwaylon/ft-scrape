@@ -1,41 +1,69 @@
 # 2026-01-02
 
-37 articles · [January 2026](../README.md)
+65 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,257](e98ca9ff-c6bf-4694-91a3-4bae8e3f3d7d.md) · *ft*
 - [Correction: Andy Hubble](f32747f3-e14c-45b9-b785-38bd70c5bc41.md) · *ft*
+- [Letter: Livin’ ain’t always easy in leaseholder-managed flats](d4d95da0-af47-4b88-881d-c06ece9a1e08.md) · *ft*
 - [Letter: End of letter delivery is like a return to hieroglyphics](fe07bf8e-0d05-4d9c-86dc-9c77c1acfddd.md) · *ft*
+- [Letter: EU should protect workers, not old car technologies](fab11e13-7ff5-4dd4-8043-5111b170037d.md) · *ft*
+- [Letter: JMW Turner, more a Buffett than a Jane Street intern](e306db7b-7403-4c99-b557-48b42a9eba51.md) · *ft*
 - [Letter: Sprouts on the menu would trigger a canteen stampede](d1377657-69a0-4081-acb6-b39028fbb2d0.md) · *ft*
 - [Letter: Here’s another argument for splitting BP into two](92228c68-27fa-46ac-bf6f-6c6ed74cb523.md) · *ft*
 - [Letter: UK needs Norway-style national service to fight rise of populism](f84dba63-fc1d-4169-950d-60cd260c0b04.md) · *ft*
 - [A new year of opportunity beckons](08738930-e992-4bd3-88d8-df39cbddf81f.md) · *ft*
 - [Dating apps turn to Asia as swipe-right fatigue takes hold in the west](6269bc1f-0380-4150-8bad-8ead98ba1b48.md) · *technology*
+- [Transcript: Predicting 2026 — Will the Magnificent Seven tech stocks continue to diverge?](8324def3-3ed7-42e8-98fa-cb4ed724c134.md) · *gillian-tett*
+- [Swamp Notes: Is the US economy really K-shaped?](c2fb9f21-d888-40b8-ac65-6802e67ed9e6.md) · *ft*
 - [Predicting 2026: Will the Magnificent 7 tech stocks continue to diverge?](d55ffdc1-6a22-489e-9c41-eb5d635f1dc1.md) · *equities*
+- [Behind The Money: How First Brands Group collapsed](dd70a745-0986-47e0-99a9-0a2555ad34f2.md) · *ft*
 - [A pragmatist’s guide to growing box, yew, cotoneaster and myrtle](45623954-6535-4e47-bf66-9c54761906dc.md) · *ft*
+- [The companies driving hopes of a London IPO revival in 2026](60f8d98c-4ad9-4950-abcf-117802bf5007.md) · *markets*
+- [Aesthetic surgeon Dr Costas Papageorgiou talks taste](62ea768d-2ff5-404a-81ee-009ce91d94bc.md) · *ft*
+- [The Bayeux Tapestry is a thrilling depiction of war and political transformation](c6573e75-5c0c-4050-853d-ddf9e5d85c47.md) · *ft*
+- [Luxury discounting on the rise as years of price increases bite](9553baf3-7cfc-40c2-b6bd-1871844af800.md) · *ft*
+- [Are you sure you want to leave the UK to avoid inheritance tax?](7586a7e1-ee4c-485b-a584-9ab9e2875ccd.md) · *ft*
+- [Christine Lagarde’s pay is 50% higher than disclosed by ECB](c7cd22f0-efe5-40de-a448-fa9075926a6a.md) · *ft*
 - [Why supermarkets are taking a bigger slice of UK pizza night](e0bc0ce4-46d0-4022-ab8e-591273e92759.md) · *ft*
 - [Europe has ‘lost the internet’, warns Belgium’s cyber security chief](854fcad0-0d39-438b-975b-adf9d8b89827.md) · *technology*
+- [Prices for lab monkeys surge on China biotech boom](9036fb08-51ce-4008-b7b0-3321ea8f3ce7.md) · *ft*
 - [Why China is doubling down on its export-led growth model](079f2014-ed56-4137-89ee-561d7a8226cf.md) · *ft*
+- [Climate action faces key tests in 2026](33ba41ba-4b57-4fb0-b16f-baa03358fc59.md) · *ft*
 - [Why we should know what we don’t know](d8b26855-c6d8-4d76-b9f2-663e90548d6c.md) · *gillian-tett*
 - [What are politicians talking about?](6587862d-4c7b-444d-aaeb-7e37a4c811d2.md) · *ft*
 - [The silver linings that could give Keir Starmer some economic cheer](e14be26e-2d92-45af-9f2c-245e8d8a11bf.md) · *ft*
 - [Poverty, mistrust and antisemitism — Berlin Shuffle by Ulrich Alexander Boschwitz](1666b61c-ab93-4067-933e-fb8184e1b811.md) · *ft*
+- [UK financial watchdog closes 100 probes to sharpen enforcement focus](85def7e8-a326-43f9-b78e-24a4747c6eb7.md) · *markets*
+- [Iran protests put president’s reform agenda to the test](6f079a18-78bc-4e12-b6d5-957526761298.md) · *ft*
+- [Home Counties most affected by VAT on private school fees, data suggests](c9790a94-5110-4369-b866-22f6e537a6f8.md) · *ft*
 - [Five big finance questions for 2026](68862129-4c42-4c1b-9230-20a1dbe83c0d.md) · *markets*
 - [FirstFT: Trump warns Iran that US will ‘rescue’ protesters](f4ec3012-0756-439b-8a62-ac7ab85b28d0.md) · *gillian-tett*
+- [Donald Trump warns Iran that US will ‘rescue’ protesters](1aa432f5-1d01-4fcd-b6d9-c17d67d01ea5.md) · *ft*
 - [FTSE 100 tops 10,000 for first time in new year rally](86286e3f-f206-437a-a634-af630d616090.md) · *equities*
+- [Seven sensational new beauty spaces](ece9cdd2-35fa-4835-b952-f58ea14638ab.md) · *ft*
 - [The captivating depravity of Jack O’Connell](21fd0b1a-d72c-4c79-8fa5-f9f0bf6f03a5.md) · *ft*
+- [21 super (tasteful) sex toys](c95794ec-f31d-4752-ba84-2275b011b81d.md) · *ft*
 - [Why I fell for transcendental meditation](6a831839-1ea1-408e-b725-58a26b3324d3.md) · *ft*
 - [UK house prices rise less than expected in 2025 as growth slows](3c7f2d89-140e-495d-a2ff-766dc3f37a0e.md) · *ft*
 - [FTAV’s further reading](7d4a0793-cde6-44c5-a584-f7586d0c8f36.md) · *alphaville*
 - [I Puritani, Metropolitan Opera review — riveting singing despite dizzying distractions](5e346fe9-c465-4ab6-a96d-92ce7b886f62.md) · *ft*
+- [UK investment platforms to cut fees in effort to woo customers](15d5edec-3493-457e-99ab-d135fb039027.md) · *markets*
 - [Sparklers appear to have caused deadly Swiss bar fire, authorities say](9a086350-35b6-4e22-b6c4-e67b21d1744c.md) · *ft*
+- [Criteria for weight-loss jabs on NHS tightened in large parts of England](7ddd7ddf-facc-4f68-a07b-474ca206a49d.md) · *ft*
 - [Three questions AI needs to answer](a221f976-6b06-4916-9b87-96e63213d8a2.md) · *ft-view*
+- [Urban foxes — friend or foe?](19c10278-45c2-4ef2-abad-5f34e21a5d01.md) · *ft*
+- [Ørsted seeks injunction against US government over project freeze](e4338787-1d7d-4143-bbeb-336b3a934ce0.md) · *ft*
 - [Want a long-term equity market return forecast? Just think of a number between six and seven](534a5f26-1fd5-4dc3-a361-02509709229d.md) · *alphaville*
 - [The quest for quiet in a dangerously noisy world](2698d1c8-48e8-48aa-916e-aafa6dee1558.md) · *technology*
 - [Computer scientist Yann LeCun: ‘Intelligence really is about learning’](e3c4c2f6-4ea7-4adf-b945-e58495f836c2.md) · *technology*
+- [A year that will dictate Starmer’s fate as prime minister](2a0bef58-ad84-47dd-a093-178fd49552c7.md) · *ft*
 - [Tesla loses EV crown to China’s BYD](c1c5f811-7b3f-4011-8e1e-cccb5aa80313.md) · *ft*
 - [Millennium and Citadel deliver double-digit returns but trail smaller rivals](46bffc59-dabe-4c7d-ae26-c11536394dc3.md) · *equities*
 - [Volodymyr Zelenskyy overhauls Ukraine’s security apparatus](73140502-f8e1-427e-b70a-04e2489cae67.md) · *ft*
 - [Pouches give Big Tobacco a shortlived pick-me-up](9524d488-5f64-4f04-9034-5f28d39ca85c.md) · *lex*
 - [Elon Musk’s AI chatbot generates child sexual images](0747a53c-19b6-4ed9-8eea-88c327f27fe6.md) · *technology*
+- [Say cheers to these nine lo-alc beers](abba54a6-0452-47b9-9a83-d3d2347ffea6.md) · *ft*
+- [The biggest predictions in politics next year](5715f1bd-e4a7-4485-84c2-2d1695ff3809.md) · *ft*
 - [What a Soros theory can tell us about the AI boom](2ae4ac28-c496-4e02-ae7e-40bedf41a8b8.md) · *equities*
 - [UK watchdog opens probe into Tyson Fury-backed claims management firm](e9f61cd1-3a4e-42d9-bfe9-7d41799a6bd3.md) · *markets*
 - [HSBC files bankruptcy petitions against senior members of Barclay family](1baed2f6-dd47-488e-8baf-77c5262e1bae.md) · *ft*

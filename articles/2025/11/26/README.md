@@ -1,16 +1,20 @@
 # 2025-11-26
 
-192 articles · [November 2025](../README.md)
+333 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,223](60c2fe23-9180-464a-a34c-41a9603035f8.md) · *ft*
 - [The AI cycle will crack first in Asia](1f112411-2ea6-41f0-941d-982d99792eea.md) · *equities*
 - [Rachel Reeves presents her 2025 Budget](ab361994-0d90-48d8-b456-6f1d7c85ac87.md) · *ft*
+- [Letter: Time to ask what those on the frontline think](d95f7d54-afdb-4bb4-b749-92448be1e2fc.md) · *ft*
 - [Letter: Dress code tips get this reader hot under the collar](a7c3f0eb-30e2-42f5-b743-7ac06329111b.md) · *ft*
 - [China leapfrogs US in global market for ‘open’ AI models](931c8218-a9d7-4cbd-8b08-27516637ff41.md) · *technology*
+- [Letter: Broken promises from Cicero to Bush to Reeves](6620cc77-9a51-4155-b4fa-b5d2261ad0aa.md) · *ft*
 - [Letter: Three leaders who should look to their own record](bc1d2afb-748c-41c2-a9eb-523013a25099.md) · *ft*
+- [Letter: Where Trump imperils his soft power advantage](a618b037-05ed-4d6d-85c4-36810104e3c7.md) · *ft*
 - [Letter: Why stablecoin failures could happen again](c489e377-0f43-405e-9a94-9b5383342527.md) · *ft*
 - [Trump administration slashes Medicare price for Ozempic and Wegovy](46152712-53f5-4664-acdf-e545dc7ddee8.md) · *ft*
 - [Letter: Tidal power: the very definition of resilience](1ce2001c-3e60-487d-a742-ae5d893109e7.md) · *ft*
+- [Letter: UK migration reforms risk adding unnecessary complexity](ef6fc63d-8d93-4f5f-8404-676ac319eb0d.md) · *ft*
 - [Correction: Palestine Action legal challenge judges](8a487dcb-ab84-493e-b4fc-2299ca4ef51e.md) · *ft*
 - [Voice trading makes a comeback in $30tn Treasury market](e23fccca-605f-4c38-b03c-7724e7221117.md) · *markets*
 - [Google closes in on Nvidia in the AI race](0ecde706-b79c-4616-a234-b2cbb5c970a0.md) · *markets*
@@ -19,136 +23,249 @@
 - [KKR, Bain and private equity’s push into Japan](f99e8778-766b-48a4-b1cc-7b7b97a4640a.md) · *ft*
 - [Is Formula E the future of racing?](a3fda496-6314-43af-99c0-416fc419d784.md) · *ft*
 - [Inside the largest perfume archive in the world](826cbed2-e8f4-4667-85d3-013872065483.md) · *ft*
+- [At peak season on Miami Beach, here’s where the locals go](7405fbf3-045b-46b7-8680-d607c8cf80c2.md) · *ft*
 - [Volkswagen job cuts slow as fewer staff agree to leave](3e485efe-6c6d-4668-91be-3c3179f7aa98.md) · *ft*
+- [Budget 2025 calculator: how Reeves’ tax changes will affect your money](54cb448c-f1a2-46ce-914e-75728ef390ae.md) · *ft*
+- [Ghosts of the golden age of the Mediterranean](8118f731-0c86-4810-b21f-3eedc2acc594.md) · *ft*
 - [Donald Trump’s affordability problem: in charts](126f1aba-227a-4725-b3fc-aa054b3d62ab.md) · *ft*
+- [Scions of Iran’s revolution call for reset with the world](6b11c4ba-d12c-4bee-ae68-7857ea53c2be.md) · *ft*
 - [Robert De Niro: ‘the sky’s the limit’ for Nobu residences](297763aa-91ac-4594-81f4-1e75d31e2aa5.md) · *ft*
+- [Cecilia Vicuña lost her precious paintings in exile — and learned to begin again](5b631217-bbd1-4be9-bb2e-65905cee96d2.md) · *ft*
+- [Who says management consultants can’t be literary heroes?](a7c2e587-a6cf-4a74-87b5-6838d188e9f1.md) · *ft*
 - [Smart balls, sensor-laden shirts, and the quest for granular sports data](657d9b28-fe19-4c44-9a57-04eefb5f215f.md) · *technology*
 - [Crypto hoarders dump tokens as shares tumble](53473a9f-e801-4280-a78b-8e6e00bcac78.md) · *equities*
 - [US personal injury firms lead effort to bring private equity into legal sector](474697db-e84f-49ce-9099-eb9d7d2d04b7.md) · *markets*
 - [Should I make a career move to the UK?](699515d7-5304-42af-9151-54f77d66141d.md) · *ft*
+- [The costs of India’s hunger for cheap steel](c9f4b3af-b72e-4402-a678-77df4b7fa0a7.md) · *markets*
 - [The fatal flaw in using bitcoin as a currency](a18c310a-d533-4d03-bb25-53cb11337dd1.md) · *markets*
 - [Don’t worry about another leveraged gilt market blow-up](381edc26-e2bb-4fcb-b2d4-98b78d1d4f6e.md) · *alphaville*
 - [Poland plans drone shield after rail blast blamed on Russia](ebdda2c3-dda1-40c4-bfed-a6fa45c9af7d.md) · *technology*
 - [China is making trade impossible](f294be55-98c4-48f0-abce-9041ed236a44.md) · *ft*
+- [South Africa’s Zumas feud over alleged trafficking of recruits to Russia](17d9d294-3cba-4c28-a417-b8d4bd1dfa07.md) · *ft*
 - [EQT set to hand debt-laden French nursing home company to creditors](e6a466e3-c9dd-4eda-adf9-533af3bf6f46.md) · *markets*
+- [Climate urgency means bypassing COP is necessary, says COP30 boss](959937d6-d9af-46ab-b7ea-cbd4f183080c.md) · *ft*
 - [Britain’s wealthiest are voting with their feet](3559287e-bfa5-424f-a482-62e04a3fa8b0.md) · *ft*
 - [Can a drone wall really work?](7a706ba6-95e2-48c7-be04-b47b767cddd1.md) · *technology*
+- [Stephen Friedman on why he is closing his New York gallery](9d3d5908-ee57-4dc3-8e2a-37108b256564.md) · *ft*
 - [Fall in Chinese investment suggests Xi Jinping’s ‘anti-involution’ drive is biting](008738a8-2626-401a-8c79-832492d914ce.md) · *ft*
+- [Transcript: Google closes in on Nvidia in the AI race](b8624437-f611-410b-827a-491a48af9166.md) · *ft*
 - [Venture Global says Shell waged ‘campaign’ to damage its LNG business](afc01cfc-69f0-4369-b8a8-98f4ee871d1c.md) · *markets*
 - [Transcript: What are the hedge funds shorting?](c01d23b4-39b9-48e2-81fe-020432a24437.md) · *ft*
 - [French authorities and European parliament tighten screws on Shein](59a2a351-bb90-402e-afd5-394c576a5965.md) · *technology*
 - [Can South Korea’s hot streak continue?](c530b044-a33e-435f-8665-ad2f6ff2537a.md) · *unhedged*
 - [As it happened: Reeves unveils her second Budget](054f6365-2674-4074-a81a-ee577e82f378.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](0593b984-12c4-497e-b793-cda8fccf9ff0.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](05a5f40a-e2da-4c51-8903-5bcccccc0484.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](05df6c24-8363-47c3-b4d4-1bc6a8bf9c5e.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](066b677e-a7c5-499a-bd6f-f5c2da395990.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](06c547ae-a3f6-4e5b-ac6e-bf4a2612775c.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](087028cb-1cbf-463f-9f2e-bb458229277f.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](0ad1a4d7-c6a9-47f6-93b0-5aa497b520eb.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](0ad230a3-da12-4e9e-be38-afedf77d7360.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](0badbf2a-7884-4db8-b6de-27c08258d4ab.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](0de53c1d-6faf-4d6a-8091-75754f676869.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](10398d35-4d52-4646-94ec-3e70827e5ee2.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](10a18c7d-6fd4-4632-ba5d-b8c1c71b0a2f.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](10ddd3df-6e93-4f36-8c21-72c003cb0f75.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](11025ac9-6a57-4a64-8f27-1c4610a6ea64.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](12e2a08f-f09c-4b41-aba7-84a4f5c0eec5.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](13297617-cce0-47f8-8b5b-678383255123.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](13b6381a-d78f-4c5b-91f4-4d44f9c04280.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](16d8142f-2cb8-4ff5-b6ad-7ffd7dd241ac.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](189a4799-3439-49cd-9b49-e8ed61fd0529.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](1a293ffd-d986-4f46-9ecf-224fd8462227.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](1a833e89-c603-491a-9e93-b3ae4439639d.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](213e7e9a-89a2-4b66-a809-fc1db9b0ca7a.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](214c9977-593c-491b-a336-9cacd834f5cd.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](215b83a3-b260-439b-8946-7b4589293d53.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](227af5a7-d657-4637-9cc8-3844dc13edb1.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](24b7525a-db65-4c63-8468-4ba01263e88f.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](24cae8fb-374f-4783-9692-04d5ed4ae9cf.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](2519f4bd-580d-4b70-8fba-9413575d7806.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](2633a34b-ebff-4afe-b91a-2fbc0ab209b5.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](2728e9f9-9202-44a7-9d43-5c43576ff58c.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](27337b33-dbb1-4b20-ad1e-6e97f8eee016.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](2779cc25-cc36-406e-b52f-6fae56a07b74.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](2990ff37-ce34-4ab3-a351-948b233bd554.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](2bfb5546-c67a-4319-ad74-0e05dca6d3b1.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](2c2f4798-189e-40f5-ac0d-8cec7285f8a0.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](2f2fdd51-8339-45f6-bb36-7962c3b13e28.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](308c33e2-ef8e-4437-8e44-9ba8272e0917.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](33c423e8-6e0e-413d-a819-43ac2b5ab9d8.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](33d66406-311c-43af-9983-ef923434f571.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](3423af13-050e-445c-8608-daea34f7aef7.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](365226c8-cf08-4704-a5ab-d63992e0914e.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](367ee7c1-d974-41b3-80a3-27668d209684.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](371265f3-7826-40b6-8cb7-1942db63d8eb.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](38fff253-76e9-41a5-b1eb-aea1db432233.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](3b56519c-5049-4858-8032-c9f71b432bdf.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](3b82bddb-4a61-4153-9872-2c8723e0ab37.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](3c950489-389f-4fea-939c-d39792dfd39f.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](3c9e046a-97ef-476e-ae65-f6bf5154a7b0.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](3cd9c136-220a-4565-990e-b275f177fc31.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](3ce9f918-9461-429c-a588-ee77d378176c.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](3e726aac-957a-4e6b-a42b-e36a067f3a52.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](3f618771-dfc3-4c3a-a023-7afaa799bd37.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](4014ca7e-8147-4c2d-b4dc-023016937286.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](4015f6a5-b2a6-4c3a-8480-6f4c9b18db9a.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](413b7a85-0298-4aa5-b104-d0cd22b7d74d.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](414b447c-b936-4d9d-8a9a-a571b25326f1.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](41a3d96c-b05d-4472-a34c-a92b1ae45671.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](41f1fb49-42d1-428d-bdfd-3959f44985be.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](421bb5be-a758-46bb-bad8-00add65348d2.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](4347ddd2-33c4-4a86-95ee-cbd6a49f5f4e.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](44b6f833-1d8c-4e91-9a90-7ae4e2f86e16.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](474597a1-e165-42db-a43f-b806af2ae3ca.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](475e8117-0483-47e5-a16f-54fec62985e4.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](4b6d6369-4093-4bba-9234-46540c47dc67.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](4bb80073-7be7-4d4f-abd4-a9e4b522e15c.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](4bebdd5e-6d45-49a8-b94e-5d9508e2e033.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](4d91d1d4-ec76-405b-97d0-9d91545dab71.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](5636b240-acd1-4975-802d-5b16c7b9a71f.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](5763ec6d-27d1-4e68-baeb-00ee1ffada1a.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](57f97552-35d5-4282-a1bf-77745d927a5c.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](59b65b8d-58ab-4069-8edb-c1ad84a57b4e.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](60534b6d-615a-4847-84ba-e7917e64cdf1.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](607c514b-3054-4a13-9dc1-bfe4ad52901e.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](60df11ed-bafa-42fc-b7fd-9c9af3431b4f.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](626534e5-7f22-4a3c-9198-42554407ad1c.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](639b9026-357f-46a0-91ec-3f5340c42922.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](6424babc-7be1-426a-a8bf-db9c4f9ee672.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](64510a4d-8e3b-4658-a0b2-be0aa7b97fc5.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](654b7c0c-f506-4ac6-b042-07c127d539d0.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](66b0e7d8-5882-45de-8d7d-8cd6196d4244.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](67ecf67e-3e84-4f62-9c26-f7dc2e5d1836.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](680334f8-fd15-45a1-b71f-c80f073833e4.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](6b0da737-1886-4488-9c84-ac116ea78f2f.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](6bc411f8-c473-41fe-be81-fc2995dd29b3.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](6cb6ccb3-265f-4e20-ac42-c50e2126ee74.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](6cd933d2-0901-42e0-b10f-483a22f70cf6.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](6d5dd712-94f8-4db3-8885-bfea46d0350d.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](706f3349-cb87-4909-add0-ec42ac08881d.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](718273fa-9fb9-46d5-aedc-61fc3318a6fd.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](71c727d9-0f0e-47da-a659-6f4c1e9bcbb1.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](723ab62f-38a5-46b1-a94d-e711c5480ebd.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](73510d57-03d2-4194-8745-8385546b30c6.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](744d5bd8-5f1a-46f3-a742-3827e6d4758b.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](7797e0e8-7a3a-4918-a312-afe911b20975.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](781eefce-52bb-42a1-96b1-09871582bb8d.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](78f5bdb7-1a74-4e87-b9c2-d9969e5de733.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](7a79c7eb-f894-4e0c-b74a-a9039d880489.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](7c4e51cb-04fe-4014-8486-698a2199ebca.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](7db3ea34-a357-46c1-9350-c59af3392f27.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](8016d454-3a78-4827-82e0-f7a2f0561571.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](80805fe5-3614-4463-8cc0-8d8604c5d4f6.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](8254aed3-2088-44f1-abe9-eb2246f4ce4b.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](86ba21b6-1939-4043-af44-af847f4cc2db.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](87028e7a-1862-4777-a7ff-f7b778909a02.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](8781573d-5c51-4528-9de9-f230cd7c9197.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](8795e5de-3aac-4af3-b1a1-ed280d97191c.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](87e619fa-989f-4180-8462-8748d509585a.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](8f8005d4-b1c8-4aa9-b03b-b2558ac4bfd0.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](90ab3663-4d11-4519-a42c-a8ab41d11654.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](9237957d-ed27-4b2c-b514-17065a1dc1b9.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](93c177ad-a94d-43b6-a79e-44cac3e7adf4.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](93dc4b25-26fc-4ed9-b1c1-1bd598c769ac.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](957024df-b2e1-42e9-a81a-9a630a731d47.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](97077668-87db-4b3d-ab5f-92e6658ed52e.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](97207b3d-e98c-4969-a816-ffb0fd4a2557.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](981fb24e-a44e-40cb-ae5e-964e928a69f9.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](99f1a8b2-da4e-4ef3-adca-39751a3ad26b.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](9a4c524d-a830-465c-af01-7260e04c9e8c.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](9b50948d-8c37-40c9-be5a-e88ce370c01a.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](9bee8b3a-3656-4081-9751-fa2dad41a1bf.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](9c3a69ae-9c9b-4076-83b9-ff0aa01300a7.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](9f06a80f-f3be-4702-bac6-8406e4cbecf9.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](9f804b67-3642-4c70-bc39-26c88d6c9d3f.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](a064e55f-2fcc-4907-9929-dc5f7dcb1948.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](a0f682cf-6ebf-448d-8a4d-e9d329d23b6e.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](a1321e0b-0e9b-41d5-9d84-da0e0ff571cf.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](a13fdfaf-1715-4a2c-bcda-1c8696c9f095.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](a23a25fb-2a55-4b6e-bf5d-e0a777ca8b95.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](a42a2090-2247-45c5-8ec6-868d1e9c3ee6.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](a8564df3-889d-45cb-835a-fbb28cc9aab1.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](aaf77c0c-0c02-4717-9966-9257cfdeef56.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](ad7da281-21ff-4473-93c0-ca708d91330b.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](af141c51-0b2a-4e60-a1a8-5b1f8af35064.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](af786262-0452-4416-b2b8-3cac95b90ea5.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](af8c75cf-489a-47a4-b22c-0024a56bafd8.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](b11622b1-a1ad-4f60-ad04-e2d3855226a6.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](b18d2bd7-1525-49ce-b83e-130a18274274.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](b25bb532-7baa-4e79-8061-d51dcfd0717c.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](b2a5173b-5168-4ea3-934e-4971c90c4e86.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](b6415ec4-9c41-48ab-ba0a-614006904607.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](b7a4e08b-75a6-4ee6-af23-5238b67820dd.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](b946f7d0-807d-4d7f-812a-d61fef9a7963.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](b979a3f0-1cc2-42c4-9fa2-4344ee795183.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](bbf64d6c-5696-48ac-8cf4-06ca6ec6dc32.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](bc45a6a3-15c8-474c-807b-4ecaedf0ff42.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](bcf329fd-8448-4ca6-a888-63676ac56512.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](bd287d82-b484-4682-8736-ccac9f224d90.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](bedd2847-ee62-4a22-bb18-3b764a263f82.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](bf60fe84-8754-4ff9-b093-bcd4ea010309.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](c03d78b3-8601-41cf-9f0e-d061852fa7bc.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](c04064ee-32b8-4dc9-9c06-def1a859d7ab.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](c24f03c2-c891-4a0d-87d6-e7bc1905c344.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](c4b14545-8a7f-47b0-97c5-ba854b311db1.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](c4c9bffa-6e22-446f-981e-87ef5e458c11.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](c582bce7-5543-46a9-af79-e4da63f4d805.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](c7a4db66-d995-4b7a-a3b6-96ac799bc7a8.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](c9536e7e-1f7e-41d6-b2ab-74db555c514f.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](cafad70d-5ef6-49bc-89b4-232410bbb51c.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](cc3a6741-692b-435c-a2f4-aab13b738d4f.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](cdd2b4aa-b705-4bc4-8806-cdae86b82e2d.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](cfa8a526-5e4b-4eba-8e0b-38c91b28ded3.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](d0a55198-4a21-4aa1-8e5c-3711ab279fca.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](d0c6d760-ef85-4da2-a634-21af9246e082.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](d25bbc2b-33f7-4c6f-9069-b7db942c57ba.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](d5c6d8b5-3fac-4fa2-a1b8-47f18b753f8a.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](d61d66bc-25ec-42f7-acc3-cf533750bea5.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](d62ffe9b-245d-4e2c-bc1a-707bbe1bd05d.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](d7e3862b-c574-4ebc-b7c4-22b4c2ce6606.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](d7f43524-851d-4c2e-a066-af3866e2d01b.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](d9357d39-6368-415b-b442-45fb1498007b.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](dbae58b2-8fb9-4e36-ad90-8c0681c50a38.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](dbd12ac6-eed1-4cae-ab8f-bf85e8603c1b.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](dcba7a9d-0eb1-4537-b24d-0e8fad38a7da.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](def32ab7-9eb4-45fa-8cf9-35f0f11b79ee.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e0fe331e-4b1b-4d48-8dc7-40721eead7ac.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e16ae8cc-f073-4b00-b1d3-5cf9bee7be87.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e1a88122-8ea0-4512-a199-f803c70242ef.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e25dfc7c-bc77-4ac0-b41f-c722a9e973a1.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e462d9bb-9e45-4fb2-93cd-5c1ff7c29afe.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e771f0b1-a384-4f97-9ff1-929449b1b602.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e82b9d65-4ccd-4794-9d48-c0bbd4ddd8ea.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e8a16312-9088-4a85-b296-4c36dadc8f81.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](e981ae9d-ca60-4d25-83c7-d758e43addeb.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](eaf91f76-225a-4b7a-ab56-2ca19c625200.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](eb1260af-53bb-4342-9534-003e8ea1a778.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](ebeef14f-9fcc-4812-82f2-05060120bc6d.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](ec0928be-1c7c-431a-85bf-11c24ff2714c.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](ec0d5982-b19a-48e3-882a-8e57e9186ea6.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](ecaf06a1-d10a-425b-be1b-c003a4e7591c.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](ee4ec1ba-1da6-4326-a6f4-80579b6c2476.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](eea93979-3fb3-4e67-8dc8-8f001a576a0e.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](f01688d0-0557-472c-8439-18d8c52d020a.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](f07d112c-0228-46ec-9393-fb812af4fe49.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](f309ef58-b609-4bd3-88b6-24941cf85d71.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](f368a85c-d922-4744-8282-c685a98bbd47.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](f4f0ad44-9ef8-45a5-81ae-2ebd616a7031.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](f5353e6b-4877-4378-a788-c787f2b9f991.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](f56ae400-5e04-465f-ad14-eb05435ef26e.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](f5b91b0d-09cb-449e-b6b0-c0948edcc7e4.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](f740e5ec-e224-4c04-ab03-df18aca87023.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](f748017d-00e6-48a8-9ddd-37796a23ac49.md) · *ft*
 - [As it happened: Reeves unveils her second Budget](fa90870e-d320-41d9-a5d1-67235d678d68.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](fe6dbb3e-b433-4760-996d-49927f187807.md) · *ft*
+- [As it happened: Reeves unveils her second Budget](ff4d9164-82c5-4542-9734-3b7a012de749.md) · *ft*
 - [FTAV’s further reading](8ed75772-85f4-4a8d-a3f0-4da55f075dcf.md) · *alphaville*
+- [Trump defends envoy Witkoff after leaked details of talks with Kremlin](8467569a-9d0d-4f71-9d11-230ddc5324b2.md) · *ft*
+- [Transcript: The Wolf-Krugman Exchange — Trump’s ‘vibecession’](dea39a4d-a12d-45d5-b28d-f58deb9b5c68.md) · *martin-wolf*
 - [How Greece’s recovery can be an inspiration for Europe](965a000c-5ea1-4852-bf51-fdc2f7e00f51.md) · *ft*
 - [‘Fomo’ is driving ‘stretched’ US tech valuations, ECB warns](82100215-18d0-4850-8dcd-d9745ad342d0.md) · *equities*
+- [Three ‘Heathrows’ of growth: the unstoppable rise of Middle East airports](72c69485-7488-4bf9-9c49-83fc692b67c9.md) · *ft*
+- [Taiwan to spend $40bn on weapons to counter China](ff83ea9d-fd4d-4f10-9efd-80784ed604d4.md) · *ft*
+- [Labour heads for trouble as its second Budget echoes first](e00fbd04-5e5e-4c5c-b896-a0b255eb4240.md) · *ft*
 - [Government presses UK telecoms bosses over mid-contract price rises](94138edb-acf8-4cfd-a136-a6e0987dc31e.md) · *ft*
 - [Kalshi hit as Nevada judge deems platform is subject to gambling laws](2f07aed7-58b0-45d3-87d4-c3c883a616fa.md) · *ft*
 - [Bridge: Player takes control of bidding and play, and records triumph](d19a9b73-c7f2-4016-9e1d-95c73f9de590.md) · *ft*
@@ -159,38 +276,62 @@
 - [This underwater art park is on a mission to revitalise coral reefs. Is it more than a feel-good idea?](1742b916-4021-4936-a788-dec6ef1dcdcc.md) · *ft*
 - [A Fictional Inquiry — in the footsteps of a man of letters](e345c662-6b4b-4726-981e-7e389e949140.md) · *ft*
 - [DEI-linked pay awards drop sharply](a7640355-001e-41de-a95b-3e5c777e69dd.md) · *markets*
+- [Jimmy Cliff, 1944-2025 — Jamaican singer who helped bring reggae to a global audience](02176d2a-eb37-4fa3-9338-267306f64677.md) · *ft*
+- [UK Budget 2025: Tell us what you think](c7ee7c64-d073-489c-b824-a4e7e500bdb1.md) · *ft*
 - [OBR Budget forecasts leak, gilts briefly go parabolic](3e98ff98-5f58-4106-973b-f3ae23a4f518.md) · *alphaville*
+- [Budget in brief: what you need to know](9bd42e94-d7cf-491b-8c5f-0301559d97ad.md) · *ft*
 - [Rachel Reeves’ Budget raises UK tax take to all-time high](f8a8ad84-e351-4c7b-aa90-e5ce2bf665b4.md) · *ft*
+- [My Bloody Valentine whip up a sonic maelstrom on the London stage — review](d2374147-9aae-4df1-aab8-16b527354d89.md) · *ft*
+- [UK ministers approve £750mn Marlow studios development](4a353e45-4ccd-4342-b71b-9b7df3088c02.md) · *ft*
 - [Nigeria’s problem is bigger than Trump thinks](e0f05941-8a5d-40c2-9d36-7aaf164e10f2.md) · *ft-view*
 - [France takes legal action against AliExpress and Joom over childlike sex dolls](e596612a-9ed1-446c-9ad4-2eef20fc5ac5.md) · *technology*
+- [UK savers and investors hit by Budget tax raid](9f270e81-715c-4f09-8ea3-528586ba9fe0.md) · *ft*
+- [Russia pursues peace deal — on its own terms](3742ca9e-a111-49e2-8e4f-756fe57049e9.md) · *ft*
+- [FT Alphaville is (also) on Substack](2bca9562-bb57-45f7-a54b-d28a70a767d7.md) · *alphaville*
 - [Chancellor swoops on landlords and wealthy homeowners](7c367b3d-4d68-4158-8102-a0ed0933ae89.md) · *ft*
+- [Budget 2025: what it means for your money](fd56c297-7ae7-4a84-865b-50552f40b0ca.md) · *ft*
 - [BoE can cut rates despite a looser Budget than expected](4e684961-8d04-44d4-bb4d-bcdffb77dbb4.md) · *ft*
 - [North Sea oil and gas groups given go-ahead for new drilling](ce022c59-1fd4-4bb8-a19e-6f3cda97a696.md) · *markets*
 - [Tether gets junked by S&P](086f8e0b-7730-470c-bf6d-3a979066a823.md) · *alphaville*
+- [Trafigura star trader plotted fake nickel scheme, Prateek Gupta tells court](9de048a7-056d-4ce3-97c4-4c82baf9fe4e.md) · *markets*
 - [Holy cow, the OBR finally used timely data in its QT forecast](5fe932e8-1a86-4347-aa5a-2e9fa3dedb49.md) · *alphaville*
 - [Altice USA bridles at an outbreak of creditor-on-creditor congeniality](d292e206-282c-4738-9509-1c59e09c8c6e.md) · *lex*
 - [How not to botch a Budget: lessons from the corporate world](d7841ace-61ba-4c99-8330-4bef41968d8d.md) · *lex*
+- [Painful choices on welfare still lie ahead for Rachel Reeves despite tax rises](5bb53ae4-8a9e-4dbd-90fd-ad2dd73f55d4.md) · *ft*
 - [Citi reshuffles deckchairs but investors would rather it made waves](f48bf7f4-2fef-4ba8-b0e0-9af3a64c2016.md) · *lex*
 - [A horrid Budget for the ‘Henrys’](81fc322d-5202-4635-bc00-c648419b76d1.md) · *ft*
 - [S&P downgrades Tether’s assets to lowest level](974926ba-d295-4679-a4ed-7846b7f4242e.md) · *markets*
 - [Budget exposes Labour to charges of being ‘high tax, high welfare’ party](fbb2a927-6987-437d-af4c-78b5356c9441.md) · *ft*
 - [Vatican posts rare budget surplus after years of deep deficits](7970a4e3-60d9-4d94-85a4-95a2f9ad7dd9.md) · *ft*
 - [Industry sceptical of cash Isa curbs](b95e287b-1421-4c70-9974-6edf50301a4c.md) · *ft*
+- [NYC comptroller urges city pensions to pull $42bn mandate from BlackRock over climate](c6bc9275-8c1a-4e27-9d88-7c74c5ed20f6.md) · *markets*
+- [Ex-Jefferies banker charged with insider trading by UK watchdog](8b24a417-0874-451f-9346-7a99a96c9986.md) · *markets*
 - [Coffee, terraces and trees: how offices are sprucing up](adf5f26d-28dd-4b78-b4dd-a38ccfd3bd5f.md) · *ft*
 - [Rachel Reeves doubles down on wishful thinking](e1b1ecc1-5741-4acb-81fa-0c6328b17a81.md) · *ft*
+- [UK fuel duty set to rise for first time in 15 years](4d0c9eb2-d4d1-401b-95b6-c9cb8262e2cc.md) · *ft*
 - [Podcast: The Wolf-Krugman Exchange returns](23d68537-ddea-4bed-9057-5b42cb042801.md) · *martin-wolf*
+- [Palestine Action is part of UK’s long tradition of direct action, High Court told](8fd8bc4f-6737-4437-9319-0ee820c067fe.md) · *ft*
 - [Vanguard plans to buy more gilts as UK Budget calms investor nerves](2f645b90-ce4a-4981-ba66-2bb63b1b942e.md) · *markets*
 - [Budget 2025: personal finance expert views](495b3343-e756-43ea-936f-957557f2f90d.md) · *ft*
 - [Reeves’ fiscal ‘smorgasbord’ was a dish best served early](903c2d5d-59b7-4181-a27a-f600f87a5ecf.md) · *ft*
 - [Reeves leaves Britons poorer but no wiser about Labour’s strategy](24f61c72-c658-499f-bc99-215de000b449.md) · *ft*
+- [The new nuclear age needs to make the right business case](0f18721b-5460-4cab-8b36-dc254129241a.md) · *ft*
+- [Private jet passengers flying to UK face fourfold increase in tax](f49d6ebe-3aec-405a-bc02-5ee3b177f743.md) · *ft*
+- [Millions face lower pensions after salary sacrifice changes](e0729c11-768a-407f-a9d9-859e34a858be.md) · *ft*
 - [Retailers ‘very pleased’ as Reeves backs off Cycle to Work scheme](91cc0fd1-9265-4d58-a839-54be3b1a3b70.md) · *ft*
 - [Pets at Home chews through investors’ goodwill](ec261015-ff0f-49da-9d47-42e304c76827.md) · *lex*
+- [‘Steroid Olympics’ organiser to go public in $1.2bn Spac deal](b8136182-a8d5-4054-9a36-b437992423c9.md) · *ft*
+- [Online gambling operators hit with steep tax rises](790548ab-c7bc-4479-b6cc-3eef7041e1b5.md) · *ft*
 - [Fiscal watchdog under scrutiny after Budget day errors](4489fe24-8364-4c00-9765-6d535ee05759.md) · *ft*
 - [A tax-raising British Budget with no long-term solutions](58164dc0-826d-43f4-8e34-736edca8c7cd.md) · *ft-view*
 - [Rachel Reeves’ case of risky risk aversion](47373348-1cd6-4932-b106-1d09d673aeca.md) · *martin-wolf*
 - [UK could be hit by gas shortages in 2030s, energy system operator warns](7c5bd445-c458-42f8-93cd-9d8d932c227f.md) · *markets*
 - [Threshold for repaying student loans to converge with minimum wage](13a07318-c206-4ab4-8782-7cf13b9e3c2c.md) · *ft*
+- [Freezing of income tax thresholds to drag millions into higher rates](427e114a-b46c-49cf-8971-494b007de095.md) · *ft*
+- [‘Spend now, pay later’: Rachel Reeves’ Budget delays the fiscal pain](ea8550fa-8701-4a1c-85b2-567b421ce212.md) · *ft*
 - [US suspends Afghan visas after National Guard shooting](04702277-7a5d-4b14-a634-35bb1686e6bf.md) · *ft*
+- [Beige Book shows US labour market deteriorated in November](a7434883-0ad0-42ab-ada1-54731fc2112b.md) · *ft*
 - [Megadeals hit record as Wall Street’s animal spirits roar back](d4bf5a2b-b7bd-4cf8-92d6-d8559effd129.md) · *markets*
 - [Fire in Hong Kong apartment complex leaves 44 dead and 279 missing](cf5b78a6-05b2-4342-a792-4a37230ee7af.md) · *ft*
+- [FirstFT: The woman pushing for looser lending rules in the US](06cac983-e49c-4bec-97e7-1270967389bf.md) · *ft*
 - [Campbell’s fires executive who criticised its food in recording](47444ad2-03ef-4064-8d06-cd752d1e383c.md) · *ft*

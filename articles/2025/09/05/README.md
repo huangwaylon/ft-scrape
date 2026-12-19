@@ -1,6 +1,6 @@
 # 2025-09-05
 
-209 articles · [September 2025](../README.md)
+210 articles · [September 2025](../README.md)
 
 - [Giorgio Armani dies at 91](8634b0a6-fa90-4878-9abf-d3855759fa36.md) · *ft*
 - [OpenAI set to start mass production of its own AI chips with Broadcom](e8cc6d99-d06e-4e9b-a54f-29317fa68d6f.md) · *technology*
@@ -135,6 +135,7 @@
 - [UK politics as it happened: Cooper becomes foreign secretary in cabinet overhaul after Rayner exit](fb99834a-b5a5-47a0-b313-6972db7bf2aa.md) · *ft*
 - [Deconstructed Watch: Caballero by Singer Reimagined](2ab85365-e356-4d4a-bb09-f8820281457f.md) · *ft*
 - [Reform UK plans to overhaul City of London regulation](0c9781db-f01e-438e-b9f3-d959d2043a76.md) · *markets*
+- [US agents raid Hyundai-LG site as Trump migrant crackdown escalates](750a3d08-bd1c-4dc7-bc57-ee48bccede7c.md) · *ft*
 - [Between The Waves — Britain’s post-empire problem with Europe](3722eab5-0e4d-4fb9-aa7a-397607e38580.md) · *ft*
 - [Why Gen X was London’s luckiest property generation](00008e7c-0112-4d70-b181-d6409c7b4403.md) · *ft*
 - [Should I fly the flag?](1588a492-cbc3-465d-8009-1d33569d381e.md) · *ft*

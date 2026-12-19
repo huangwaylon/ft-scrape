@@ -1,6 +1,6 @@
 # 2025-10-10
 
-134 articles · [October 2025](../README.md)
+138 articles · [October 2025](../README.md)
 
 - [Financial institutions warn of Artificial Intelligence crash](460d2117-fd84-4af3-9329-31299a71c469.md) · *ft*
 - [Letter: Grand Duke flummery has no place in the FT](8be3aa68-089d-48d2-a964-952b81f1eb0d.md) · *ft*
@@ -57,6 +57,7 @@
 - [Taiwan accelerates ‘T-dome’ missile plan against China threat](ce0b5993-8097-4028-af97-4c63effb1144.md) · *ft*
 - [Transcript: AI peak is peak AI](fee5e37c-a400-4441-bc88-4f432af2efde.md) · *ft*
 - [Inside the studio with the madcap interiors masters](a19b577a-8da0-48a7-a39e-15670fd031c3.md) · *ft*
+- [Gustaf Westman – inside the Instagram interiors sensation’s ‘chaotic’ world](e956876e-6e54-4615-9077-9897c8c03845.md) · *ft*
 - [Inside Charley Vezza’s surrealistic world of laugh-out-loud furniture](7baea19f-969b-4f8f-aeaf-bbf1d4ff76db.md) · *ft*
 - [Carsten Höller wants us to slap each other (for fun)](4cf12fb5-d664-421e-9824-7699d81131d0.md) · *ft*
 - [Berry Dijkstra builds giant furniture towers. Why does he love a pile-up?](907eed4d-0ae7-4da2-9f2b-1b5566db5979.md) · *ft*
@@ -72,6 +73,7 @@
 - [Stockpickers: Tesco, CVS, JD Wetherspoon](49fccfb3-3ea5-491c-b459-0032b593188d.md) · *ft*
 - [First Brands Group: dude, where’s my cash?](dfb31393-b35f-482f-be6c-b692a53ca25d.md) · *alphaville*
 - [Ferrari aims to rev up investors with an EV like no other](b8fa9721-48ba-420d-b310-3f16dd2fd8e7.md) · *ft*
+- [News from the slopes — plus 12 things to buy skiers this winter](ecd4d764-8c3c-45b6-bfe0-74e21df87184.md) · *ft*
 - [Binary Puzzle Number 79](0a71d7ee-9490-4493-b745-b6b66711f204.md) · *ft*
 - [Why artist Alice Adams — aged 94 — is finally getting her moment](3d636106-5e1f-49b6-8dfb-bff5181ec045.md) · *ft*
 - [From lindens to ‘Barry Lyndon’ — an Irish castle adventure](b6c9b52f-0842-4f8e-910d-5340fb767241.md) · *ft*
@@ -115,7 +117,9 @@
 - [Trump’s deal ended the war — but hasn’t yet delivered peace](d7d13e93-ad53-4085-a37a-d97c28e56824.md) · *ft*
 - [How OpenAI put itself at the centre of a $1tn network of deals](4e39d081-ab26-4bc2-9c4c-256d766f28e2.md) · *technology*
 - [Keep Kemi Badenoch to stop us looking like Chelsea FC, say Tory donors](adbd9511-4062-4bb8-a452-69a47a441b45.md) · *ft*
+- [China’s Ming Yang to invest up to £1.5bn in Scottish turbine factory](7f01554a-2973-4b9c-b995-0dac058c6f3c.md) · *ft*
 - [How domestic deadlock brought Jupiterian Macron back to earth](a3b49534-4e09-4e9c-bfd6-6c5f6a9adef3.md) · *ft*
+- [Denmark to spend $8.7bn on F-35 jets and bolstering Arctic security](8bfc1893-4f8b-460c-9794-b02347ce74db.md) · *ft*
 - [Is Donald Trump the president of peace?](f9a1db67-ceb5-4498-a817-c7ee2d2588fc.md) · *ft*
 - [Trump administration starts firing workers laid off in government shutdown](67730450-9223-49c4-b438-5c5d730b81c8.md) · *ft*
 - [Macron reappoints Sébastien Lecornu as French prime minister](52c7ff7f-362a-4bc6-b4b8-03464fa3daf6.md) · *ft*

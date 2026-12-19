@@ -1,6 +1,6 @@
 # 2025-09-04
 
-136 articles · [September 2025](../README.md)
+140 articles · [September 2025](../README.md)
 
 - [Zack Polanski shifts UK Green party to left as he is elected leader](509bcc1e-61eb-48e1-978f-f9b813f5c1b0.md) · *ft*
 - [Letter: A markets analysis that’s logical and also intuitive](2427ac6a-882c-496d-8838-292783e3271e.md) · *ft*
@@ -27,6 +27,8 @@
 - [From skibidi to rizz, why the internet loves slang](8501ac73-e919-4ad4-a517-852888d46617.md) · *technology*
 - [A financial meltdown in Africa will affect the world](cb995b17-4f41-4a79-9a19-29b4f0711ed8.md) · *ft*
 - [Business school teaching case study: when to speak up for democratic values](7bf8f996-651f-484d-9eff-8eac4852a1f1.md) · *ft*
+- [Who would dare to cut and paste Shakespeare?](5e7c5cb9-2d42-47d3-b9e6-e8afe88a3c13.md) · *ft*
+- [UK chief executives shun Reform’s Birmingham conference](9233ec5d-32fd-4661-ae13-2ba41b02b690.md) · *ft*
 - [Brad Pitt’s Plan B to launch UK business as Europe lures studios](1caa2c30-df66-47c9-8df1-0903c66d2b82.md) · *ft*
 - [Drax juggles two problems: pellets and unpopularity](fd744786-4c99-4c28-86c1-966856f68148.md) · *lex*
 - [If AI lifts off, will living standards follow?](887531bf-646a-46b5-a821-649d3948a574.md) · *technology*
@@ -39,6 +41,7 @@
 - [Europe split over troop pledges as talks on postwar Ukraine force begin](25bb8cca-9e9f-4982-bf09-1e4300b7824b.md) · *ft*
 - [Markets want credibility and stability as the UK Budget nears](b38dec05-5697-408a-a54b-fbe0b4ac1ef1.md) · *markets*
 - [The villains of the Venice Film Festival? War and corporate power](20d02e67-78ea-421b-9041-8dd2be8d68bd.md) · *ft*
+- [Trump unshackles the US banking industry](7e44e486-c6f3-4dfc-b790-3a72e1b7d775.md) · *ft*
 - [Transcript: AI helps Google dodge a bullet](293a2613-8154-4fe8-98f9-9cb3e06c9449.md) · *ft*
 - [Bond investors count on Trump tariff revenues to rein in US debt](1fe9664a-4cb8-409a-93d4-653d4c7329a2.md) · *markets*
 - [Are Ukraine’s ‘coalition’ allies willing to turn words into action?](601835a0-cbcb-4965-b64c-984e86d6e476.md) · *ft*
@@ -69,6 +72,7 @@
 - [The curious incident of the Conservatives in the night](a7416c8b-ad14-4c73-ac6d-daba0fcee7ed.md) · *ft*
 - [The Lack of Light — an epic, edge-of-the-seat tale of friendship and political chaos](8b5fa0f8-a9b1-4ef7-9353-bcc9f7db9d61.md) · *ft*
 - [How Sabrina Carpenter’s Man’s Best Friend deploys laughter and libido](51642020-71d9-4652-a1a9-ebf268577083.md) · *ft*
+- [Nuclear roadblocks could hinder the EU’s climate goals](51f1f429-21a6-4b60-a920-95ef6ccd349d.md) · *ft*
 - [Investing in classic cars is playing with the wheel of fortune](eb9540d1-0bb6-4a89-a055-cf82558262b3.md) · *ft*
 - [How ‘neural fingerprinting’ could analyse our minds](151fc3e4-ef6d-4ae6-b3dd-33b16e62f849.md) · *technology*
 - [Berlusconi media group takes control of German broadcaster](a66f44fe-8c71-41b5-8661-0a492e2769b8.md) · *ft*

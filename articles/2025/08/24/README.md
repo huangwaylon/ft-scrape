@@ -1,6 +1,6 @@
 # 2025-08-24
 
-34 articles · [August 2025](../README.md)
+37 articles · [August 2025](../README.md)
 
 - [Sony is building a vast games empire: can it keep control?](d5859ffc-c4d7-4480-98a6-c1cff07af299.md) · *technology*
 - [Baby, Please Don’t Go — haunting delta blues became a hard-rock staple](7d8d7925-dff3-4951-b5b5-10cff47adcf3.md) · *ft*
@@ -15,9 +15,11 @@
 - [Gulf tourists flock to up-and-coming holiday destination: Russia](f68bd9f6-72fa-4d94-b211-d07dff23bfa4.md) · *ft*
 - [What a bunch of clunkers](d34c2b6d-6dce-414e-b8e3-87ca0f7a623b.md) · *ft*
 - [The world’s best souvenir shops – the readers’ choices](0eb2e9cf-853b-41e8-a436-1c61ccfe5cca.md) · *ft*
+- [Toniebox maker says US tariffs will open up shelf space for quality toys](05d65265-fa90-4d7c-837a-10cd89a6d436.md) · *ft*
 - [Wall Street tries to put a price on team spirit](2ed00ea4-c2d6-42c6-8cf6-2e40ec420367.md) · *lex*
 - [‘We have nowhere else’: Palestinians dread Israeli assault on Gaza City](c5215e06-ef2e-4e58-8153-07ff2fff2fa1.md) · *ft*
 - [Asbestos, gold and spiralling costs: Bundesbank weighs abandoning Frankfurt headquarters](e9d68958-cf19-4a24-aa2e-f35be4af3182.md) · *ft*
+- [UK sets out overhaul of asylum appeals process as protests continue](4aa858c4-54da-4a4d-830e-9be193fd92e5.md) · *ft*
 - [US food groups plead for relief from Donald Trump’s tariffs](e4ed107a-f4d4-42b8-abf4-3070fe58f69f.md) · *markets*
 - [Canary Wharf’s new lease of life](279be314-ef68-491d-a1cd-745f765c2487.md) · *ft-view*
 - [Will US inflation data support investor hopes of a rate cut?](6376fe84-b09d-4905-bce3-03e22d280674.md) · *markets*
@@ -33,6 +35,7 @@
 - [Great power clashes loom over Nvidia and Ukraine](df8e78a7-ead9-4e67-a8cf-2210f96a6909.md) · *ft*
 - [Tougher community penalties to replace short jail terms in England](910d8049-87e3-4c8c-b84d-83af815f6122.md) · *ft*
 - [China’s triple stock markets are too much of a good thing](75bd91e3-895a-4475-be75-eb43adb68e3a.md) · *equities*
+- [FirstFT: Investors back New York office space revival](fe685057-445c-4e15-a306-db8a4f2d8418.md) · *ft*
 - [France summons US ambassador over antisemitism claims](cce5d41e-4f9c-4e27-bb3b-1e9fd784cbc2.md) · *ft*
 - [FT Crossword: Number 18,143](641664b7-08d1-4aa6-b6ec-5148606472e5.md) · *ft*
 - [Keurig Dr Pepper strikes €16bn deal to buy European coffee group JDE Peet’s](123afb47-c2ad-4593-b490-e01d0c28af2f.md) · *ft*

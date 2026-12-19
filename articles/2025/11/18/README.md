@@ -1,15 +1,18 @@
 # 2025-11-18
 
-81 articles · [November 2025](../README.md)
+104 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,216](aa7ebfde-ba66-473a-ab3d-d385e9c9d9de.md) · *ft*
 - [Labour channels Reform with radical new asylum policy](e97c4563-694d-4ff1-8438-d343fc4c1176.md) · *ft*
 - [UK raises bank deposit guarantee to £120,000 to keep pace with inflation](0aef79c4-95ee-408e-959b-14805b48a075.md) · *markets*
 - [HSBC board at odds over candidates to succeed Mark Tucker as chair](2bc0585e-cfa3-43aa-9bcd-c5037d433643.md) · *ft*
 - [Stuff happens in market](05c56708-1472-4dea-8e88-4c4050472659.md) · *alphaville*
+- [Correction: Childlike sex dolls on Shein and AliExpress](c3650934-bf2b-4ff9-955c-1b272c4804a3.md) · *ft*
 - [Calpers adopts new approach to assess risk and returns](6a715c58-4f58-4576-914f-84a17401d221.md) · *markets*
+- [Trump backs F-35 sale to Saudi Arabia ahead of crown prince visit](befd81b5-40aa-4cd8-8eea-01b958cbb691.md) · *ft*
 - [Donald Trump bets there’s ‘nothing to hide’ in pivot on Jeffrey Epstein files](49d3c36c-cf20-452a-ad46-b7c1c3913c4d.md) · *ft*
 - [Letter: Lula’s climate leadership sits on oil production tightrope](f6db83bc-7b01-4fa4-b537-1f9e52d60ceb.md) · *ft*
+- [Letter: Brexit rerun — the solution that stares PM in the face](fc0fd928-2aec-4e5f-99ed-765511528595.md) · *ft*
 - [Letter: UK parents fear changes in Cycle to Work scheme](402dfa1d-96d6-483d-a8c6-20943ce93e1d.md) · *ft*
 - [Letter: What Brazil’s hosting of COP30 says about its green credentials](05091433-22d2-4941-8614-c2f83a0da407.md) · *ft*
 - [India persists in buying Russian oil despite Trump threats](117ae7f3-1852-44cc-bbce-c707b62b8f66.md) · *technology*
@@ -18,6 +21,7 @@
 - [Crypto’s 2025 U-turn](a9adf105-2255-4cd3-af3b-1c0c0efcd204.md) · *markets*
 - [European defence groups look to flotations as they chase market rally](6d7a441c-1b27-42d9-b91b-6d05f1a9f4d3.md) · *markets*
 - [No-bother black-tie – yours for £1,100](6b3feb3b-1d12-491e-8a9f-3e7fb61cf736.md) · *ft*
+- [The surreal 45-day trek at the heart of Nato’s defence](0a07238e-3657-4d1b-8460-35cfc6f8cd66.md) · *ft*
 - [Ex-partner of sanctioned oligarch sells London flat for £26mn less than original purchase price](9ee5af51-d101-4fbe-ba21-c92bdbb5d6c5.md) · *ft*
 - [Larry Ellison scales back £10bn Oxford science institute in leadership rift](ae2cfbd4-0aa2-4437-8bcd-bfb00c6f8454.md) · *technology*
 - [Best books of 2025: Environment, Science and Technology](af555e42-198c-45aa-adb8-3f21b1cb83c0.md) · *ft*
@@ -33,28 +37,36 @@
 - [UK government’s housebuilding target under threat as councils face exodus of planners](c27b283a-9bd1-40f0-aabd-99e107fa6244.md) · *ft*
 - [What nostalgia for the 1990s leaves out](9bf61823-922b-4142-a3c7-d58fcbc26f61.md) · *ft*
 - [The Berlin Apartment game review — move into a new home and its many past lives](880e7cfc-cbd4-4fe5-b77f-f84bb15abfbd.md) · *ft*
+- [Supercomputers to take on superbugs in new venture to target drug-resistant microbes](85252c42-0834-487c-9287-3446f838b58e.md) · *ft*
 - [The great British revival of Mr Kipling cakes](50faa0b9-589a-4eda-b435-3f00c479b8f1.md) · *ft*
 - [Crypto market sheds $1.2tn as traders shun speculative assets](6b171d3e-4a9e-4e2d-aafc-3b4047e44f32.md) · *equities*
 - [UBS to USA: ‘May I meet you?’](cdc79d9d-a54c-41c8-ace6-9ad6cd1973d4.md) · *ft*
+- [US government needs overhaul to compete with China, panel says](854259de-09f6-4676-a4d7-2042866d7c4c.md) · *ft*
+- [Transcript: Crypto’s 2025 U-turn](205b8380-9a35-42e3-87f7-bad36d8b007d.md) · *ft*
 - [‘Baby Shark’ creator Pinkfong pops in trading debut](d79a36bb-e985-43d5-843d-4a7199d2bafb.md) · *markets*
 - [Calls to abandon fed funds targeting are growing louder](4e48e055-c0db-465f-a748-010fd4b0ecb9.md) · *markets*
 - [Philippine ministers resign as graft scandal escalates](03991844-8d24-466e-8c4f-0db88fb9a43c.md) · *ft*
 - [Struggles of the world’s ‘second lung’ put one of the most beloved crops at risk](79396af3-58d5-4db2-9e4d-57221505102d.md) · *markets*
+- [Amundi to take 10% stake in ICG as it pushes into private credit](3366d980-fd19-4558-9e45-0c8c374cfe3d.md) · *markets*
 - [France and Germany circle the wagons on EU-made AI](f9472a61-bc73-4b9e-9435-04d04e09e929.md) · *technology*
 - [Oracle is already underwater on its ‘astonishing’ $300bn OpenAI deal](064bbca0-1cb2-45ab-85f4-25fdfc318d89.md) · *alphaville*
 - [How much of the market is AI?](1edc4113-4282-474d-928b-4b84b7f2044e.md) · *unhedged*
 - [FTAV’s further reading](d0e66af4-6ff5-42db-afe0-21037e8abab3.md) · *alphaville*
+- [UK competition watchdog launches crackdown on online pricing tactics](d7944d3d-4837-4207-8359-855fb8fd7d94.md) · *ft*
+- [Dulux owner AkzoNobel agrees $25bn merger with paint rival Axalta](b6836bc9-24d2-4175-950f-d9470c6442d9.md) · *markets*
 - [Elliott builds stake in gold miner Barrick](9dd79826-ad8b-4e54-b9b2-05f5288534d6.md) · *markets*
 - [Crest Nicholson says profits hit by Budget uncertainty](03b2a379-42f5-4bfd-83ea-837f419319ef.md) · *ft*
 - [Defence of Labour asylum policy reveals backsliding on racism](37b00112-6e60-4a8a-979a-7c2aabb9b29a.md) · *ft*
 - [EU plans to restrict aluminium scrap exports](7f6aab51-0c5c-4b8b-9f1e-8050999daa5d.md) · *markets*
 - [Net migration to UK fall faster than thought from peak, new figures show](686b2fd0-dbdd-486c-93fb-6d79cbc06427.md) · *ft*
+- [Merry Ex-mas? Megan Nolan on the curse of the festive break-up](8ec58007-c532-4b8f-b809-51626f006bce.md) · *ft*
 - [Home Depot cites US job and affordability fears as it cuts outlook](31b9c3d5-9669-4f79-ac32-bb38fd99f9ef.md) · *ft*
 - [Fund managers warn AI investment boom has gone too far](e2d93034-ef3b-4259-9ab1-c45396ca59b3.md) · *equities*
 - [ExxonMobil to close Scottish chemicals plant with loss of 200 jobs](2a26b556-2aad-4bd2-92f0-edbc9818699c.md) · *markets*
 - [Irish finance minister Paschal Donohoe resigns to take role at World Bank](43a7d89f-fae5-4ac8-828d-6432a5cfb8ad.md) · *ft*
 - [How Phyllis Kao became the art world’s unlikely style star](4bf60428-d255-4029-9534-0760d4612b59.md) · *ft*
 - [Canada’s Mark Carney boosts LNG projects in ‘nation-building’ push](c6793d58-1b7f-48b4-a3db-11ea5c9bd924.md) · *markets*
+- [Best books of 2025: Literary non-fiction](ca6525bd-6288-4e5e-95f4-60296cd2f836.md) · *ft*
 - [Trump’s little British helpers](8c07f5fc-0cbb-4e12-b5c4-93291f293aeb.md) · *ft*
 - [Fintech Klarna records loss as it expands into conventional lending](4154eb8e-06e1-4152-8b51-99e30bd8324a.md) · *technology*
 - [The unhealthy state of US price statistics](3c521e97-48c8-4f98-b016-d0dd6b0454c5.md) · *ft*
@@ -67,19 +79,30 @@
 - [Callaway sells stake in Topgolf driving range unit to private equity](4eca5834-826e-4bee-9b39-11be9691835e.md) · *markets*
 - [Poland blames Russia-linked operatives for rail explosion](f27578cf-1b70-4ccb-9c27-9c46018bfa64.md) · *ft*
 - [Crypto, but government crypto — with Agustín Carstens](7dbc173e-6993-4966-9493-03c99e03befd.md) · *alphaville*
+- [Best books of 2025: Sport, Health and Wellness](5f6fc2d9-ecb7-49a9-9f4e-bc9eb83c5b59.md) · *ft*
+- [Ocado shares sink after key customer Kroger scales back partnership](0f076005-541c-4c11-99ba-4c3ec301b978.md) · *ft*
 - [US tech stocks slide as traders fret over ‘frothy’ AI valuations](72c35b5a-f75f-493d-ba86-a35d8d1f3490.md) · *equities*
+- [Bridge: Risk ignominy for chance at triumphant defence](e846c613-d7b7-4fff-a2be-6d27119ff08a.md) · *ft*
 - [Microsoft and Nvidia to invest up to $15bn in OpenAI rival Anthropic](2f82a42c-7b41-40a4-b549-bce7805166f3.md) · *technology*
+- [Wicked: For Good film review — Oz origin story darkens with witch hunts and mass delusion](baf2dbe3-dc76-4edc-90b8-f597e7590e83.md) · *ft*
 - [Meet the $50mn ‘experience designers’ for the 0.01 per cent](d0799c70-b01b-4ca8-8406-06cf36397ec0.md) · *ft*
+- [Syria starts trials of suspects accused in sectarian massacres](adb6b5b0-bcda-45f2-8827-d5410b754cfe.md) · *ft*
 - [Axes of Evil: McKinsey squares the circle](8514e0a3-8ff5-4454-878e-b31e0a86adcc.md) · *alphaville*
 - [Donald Trump says Saudi crown prince ‘knew nothing’ about Jamal Khashoggi’s murder](dc1160aa-6ae3-409f-ad1b-7115c8e8ebf0.md) · *ft*
+- [Starmer urges cabinet to work as ‘one team’ and ignore distractions](25473e77-7305-4384-ac43-5e6a46a2c360.md) · *ft*
 - [Budget measures on energy bills will not sway BoE view on interest rates, says Huw Pill](eb7f99cc-325e-4d4d-bc7b-f1a127f11cdd.md) · *ft*
 - [Altice corruption probe deepens as French police conduct raids](2336d6d6-38fe-4b7f-951d-72258c9f0826.md) · *ft*
 - [Meta wins US case that threatened split with WhatsApp and Instagram](f3206cf5-82d3-4b38-9999-907448b5a6d0.md) · *technology*
 - [Denmark is a flawed model for UK asylum policy](d1659813-a2de-4e95-8b1b-b2227ed949c0.md) · *ft-view*
 - [AkzoNobel does a lacklustre job of painting by numbers](f62e32a8-ef44-4003-8cce-2de1ed1200cb.md) · *lex*
 - [Judge rules Purdue Pharma must pay $7bn in bankruptcy settlement](3b939048-7893-4686-9fbf-061f4f7ff4c1.md) · *ft*
+- [US Congress approves bill to release Jeffrey Epstein files](a1e71b91-41f8-4508-b6bb-87dbb0df81e5.md) · *ft*
 - [Big deals in Big Pharma](42f41d7f-e002-42b7-a3d7-aaf2ce77600c.md) · *ft*
+- [Green groups sue to block Trump’s first oil lease auction in US Gulf](697cf69f-2718-42a4-93d4-f87da708d050.md) · *markets*
+- [UK ministers accuse Exxon of lack of engagement over efforts to save Scottish plant](1682d401-0777-49a7-a528-727f8290cff3.md) · *markets*
 - [Nintendo borrows from Apple’s product playbook](01c20e37-cfce-4146-b03d-abf04c2b3511.md) · *lex*
 - [Tales from beyond the bubble](2d3ae898-95be-4289-8945-9b2dfd3b4d01.md) · *alphaville*
+- [FirstFT: Iranian nuclear experts made secret Russia trip](cb31baf5-d62a-41ae-bf2a-f66f8bcc7e28.md) · *martin-wolf*
 - [Transcript: Big deals in Big Pharma](fb60908a-d54f-44a2-824e-8c0a43d1645a.md) · *ft*
 - [Rachel Reeves asks UK regulator to investigate private dental charges](c97e1e3d-cd49-4c97-a2e0-7f2ed9861e94.md) · *ft*
+- [‘Things happen’: Donald Trump recasts Jamal Khashoggi killing as Saudi prince arrives with deals](f9edefef-9352-4e16-9200-501d9a70c719.md) · *ft*

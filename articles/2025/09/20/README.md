@@ -1,6 +1,6 @@
 # 2025-09-20
 
-43 articles · [September 2025](../README.md)
+48 articles · [September 2025](../README.md)
 
 - [China cracks down on use of live-streaming and AI to sell religion](3f0f240b-c002-4726-a757-01ded711a5a8.md) · *technology*
 - [US military conducts third fatal strike on alleged drug smuggling vessel](c4cff377-5c2a-4f2f-8a75-f30499e32a35.md) · *ft*
@@ -16,22 +16,26 @@
 - [The truth about immigration](43dad7d6-3042-4697-b266-4252eba78ce3.md) · *ft*
 - [Your phone gets stolen. Your crypto may be next](dfbc9ef7-9832-4845-8ea3-c7021506447e.md) · *markets* (technology)
 - [What type of coffee nerd are you?](8e542fb0-d007-45b8-ad10-0c856307bb43.md) · *ft*
+- [Kerry James Marshall at the Royal Academy — positive, potent Black figures in engrossing narratives](287638d9-fd30-4ad8-a235-6af1618293f6.md) · *ft*
 - [How to look like a gentleman this autumn](ad76b533-9b87-42ce-afaf-315ce0f4568b.md) · *ft*
 - [What if Putin and Xi live forever?](c1730723-11b1-4c9d-97a0-078de98cbaf5.md) · *ft*
 - [Robert Plant: ‘I’ve so much more to learn, to steal from, to be’](9cd9efc0-5e8f-4ef0-89ac-414ff451cdf9.md) · *ft*
 - [This is for Everyone — Tim Berners-Lee’s manifesto for a better online world](13e4fad3-9fa1-4534-b84e-aafed97ae073.md) · *technology*
+- [What parents should tell students about money](688f0f22-ab2b-4e07-9f0b-e6b200fd9b2a.md) · *ft*
 - [How Costa Coffee became the great neutral space of British life](cf744d94-27b3-4029-9c0e-80e500c83e61.md) · *ft*
 - [How James Hoffmann became king of the coffee nerds](9d13c95e-a9f9-4b2a-abd5-f094852d226e.md) · *ft*
 - [Ed Sheeran returns to ‘big pop’ on Play — album review](e9530c82-9ac0-4389-9ed8-50bdff3cc3ee.md) · *ft*
 - [A lot of learning is a dangerous thing](9b071b7a-7cef-4244-ab2c-8d4394fd5abf.md) · *ft*
 - [Real Warmth album review — Joan Shelley reflects on family, politics and climate change](3c32fd40-d8cb-47d9-a159-a7889f24d13d.md) · *ft*
 - [A bluffer’s guide to bean speak](c18c6d03-6c31-4ad3-b5d4-a2e6a1e5a8a5.md) · *ft*
+- [Imogen Poots on acting, sex and love: ‘I’m obsessed with the idea of desire’](1c2cbc41-58f4-43df-91b6-79427324b077.md) · *ft*
 - [How to tax the British people (if you could start from scratch)](95f73ea8-6169-46a4-af2a-19d23dc7631f.md) · *ft*
 - [Dubai property boom shows strain as flippers get buyer’s remorse](b3a806c3-0834-4c6c-be22-c60a3f7ae69d.md) · *ft*
 - [Pension panic grips Generation X](9c65a041-c3fd-492e-9d59-0672a979fe1d.md) · *ft*
 - [Lola Young: I’m Only F**king Myself album review — unfiltered and headstrong](d1f85e87-3475-48de-83a2-d50bd76f560e.md) · *ft*
 - [Why a vaulting triumph is also a giant leap for Japan](abcd2b00-a8d8-4809-9949-bd4f9bd75389.md) · *ft*
 - [Premium economy lifts airline profit more than passengers](29e15aa0-a0b8-46cc-91c4-868875f7daa9.md) · *lex*
+- [AI will disrupt equity research from the bottom up](137ed8ea-5711-4b11-8458-44152fb44990.md) · *technology*
 - [In the midst of tariffs, spare a thought for the crafters](52d2a953-92a6-4956-bd2c-cd0d6a059905.md) · *ft*
 - [‘It’s our South Africa moment’: the growing global boycott of Israel](0a844acf-36c2-4313-8d0a-181ae220221f.md) · *ft*
 - [Transcript: The future of corporate America under Trump](c6872200-f681-4ea7-b8b9-4a105d23df43.md) · *ft*
@@ -42,6 +46,7 @@
 - [Advertising giants change tune on climate as industry grapples with AI](df2057e0-9c55-47d5-a0d3-4c68ac122dce.md) · *markets*
 - [South Africa’s ‘Iron Lady’ to run for Johannesburg mayor](2f3574af-d657-4f1d-a3e1-e4cbe01e7ba1.md) · *ft*
 - [Canadian pension group to invest £2.5bn in UK property debt](e01fffc4-bf56-4e72-a5a6-737540a2db4d.md) · *markets*
+- [Former top civil servant in running to replace Peter Mandelson as US ambassador](8d1f4570-fa33-42c5-9644-ab1e3486a8ed.md) · *ft*
 - [Companies rush to issue emergency guidance after Trump launches H-1B visa fee](9822b5ee-4d3e-4e73-bbf4-be382d2fada7.md) · *technology*
 - [Sunday Number 111: US Puzzle](c05613a1-8a04-4403-a5e3-d5da252e54f6.md) · *ft*
 - [Pentagon places restrictions on reporters in return for access](bc33271f-8651-488b-baf0-50ea793016c7.md) · *ft*

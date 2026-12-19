@@ -1,10 +1,19 @@
 # 2026-03-11
 
-51 articles · [March 2026](../README.md)
+103 articles · [March 2026](../README.md)
 
+- [Louis Theroux meets the men who peddle outrage in Inside the Manosphere](bfa3ceb0-9a6a-4d58-9cfc-2b08314d0c9d.md) · *ft*
+- [Letter: Better to play it safe?](502f298a-b9d8-4fb8-9bca-903429b6b9d9.md) · *ft*
+- [Letter: Locking away carbon will give us breathing room](11f554ef-421d-4a80-9930-5eb2be87fb73.md) · *ft*
+- [Letter: The role of stuffy offices in Britain’s low productivity](8f018991-de18-4d7e-9588-5ecc10e8f002.md) · *ft*
+- [Letter: A corollary to the UK’s ‘strength in services’](4c549da8-860f-405c-b0c4-01c790285816.md) · *ft*
+- [Letter: Oil and gas volatility shows up in energy bills](10604b3c-9c1f-4eb2-ac7d-5b61abf0fcd9.md) · *ft*
+- [Letter: Lack of workforce buy-in may hamper AI adoption](dccaf67a-a14a-4b8e-b7d3-1a41e3df0c63.md) · *ft*
+- [Strait of Hormuz closure drives up energy prices](11cfe959-994e-417e-aa16-7bd22abd46b4.md) · *ft*
 - [How a US official’s deleted post sent oil markets on a wild ride](26f34fbf-226e-4957-beda-a9dbd2e0477a.md) · *markets*
 - [Trump says India’s Reliance will back first new US oil refinery in 50 years](9ead6309-ca6d-4f24-b765-360b840bc01b.md) · *markets*
 - [Oil-poor Asian countries push 4-day weeks and car pooling](a46b54e4-7d52-4aa6-b5c3-8217d3ee536d.md) · *markets*
+- [Introducing Untold: Opus Dei](04e1007c-bb0a-48bc-9529-35db9fd21d3d.md) · *ft*
 - [Wall Street and crypto battle over the future of money](3f7f13fc-7032-4b35-8967-0aa376ef7b1f.md) · *markets*
 - [Corporate America grapples with huge oil price swings](c3027686-cc40-4dce-b540-cbef651632a4.md) · *markets*
 - [Artificial intimacy: Prescribing robots to combat loneliness](feea43cd-0b54-4029-918d-fea2c2405a8c.md) · *technology*
@@ -12,11 +21,14 @@
 - [Enabling autonomy and creativity in the age of AI](c8eaac63-c68a-4975-adee-f0e443944f26.md) · *technology*
 - [Pushing private assets: are Europe’s investors at risk of a mis-selling scandal?](1d4e689d-9876-446f-8e81-6400bcf8d5f0.md) · *markets*
 - [Rising sulphur prices carry whiff of unintended consequences](fe806576-66a4-49a5-9e4a-ddece14aad00.md) · *markets*
+- [Kremlin backs covert campaign to keep Viktor Orbán in power](34df20f9-487b-4cb6-9dc9-d676d959d1ed.md) · *ft*
+- [Iranians rethink the price of regime change](4e048ed0-9bba-4392-8cee-7f1337c0b211.md) · *ft*
 - [How lenders missed red flags on MFS’s ‘refinancing merry-go-round’](1c1144d1-bad1-4575-a00e-0431dbab0c8f.md) · *markets*
 - [Drones, lasers and radars: Middle East war spurs hunt for cheaper air defence](1d283f95-0f06-48be-8181-a79e254e0faf.md) · *technology*
 - [JPMorgan marking down loan portfolios of private credit groups](389a0003-d8de-4afd-9de9-be6e9fc6888c.md) · *markets*
 - [How to fight deepfakes](dd95e880-241a-4fd6-9f83-b49176b005e7.md) · *technology*
 - [UBS’s new private equity deals confront an old problem](c2f4d5b8-cca8-4ef5-b939-bc64f69946e2.md) · *markets*
+- [Lloyd’s of London says it will still insure ‘basically anyone’ in the Gulf](2e25cb5b-f5d2-45dd-9688-52ed86212278.md) · *ft*
 - [Gulf disruption chokes sulphur flows supporting swaths of global industry](dd2498cc-d221-4645-9fae-34d1d832c15d.md) · *markets*
 - [The economic consequences of war with Iran](dab7d625-77f8-40ff-aeb9-451f81772125.md) · *markets*
 - [FTAV’s further reading](f982f7c2-aa8c-4e2f-922a-5c13f539d958.md) · *alphaville*
@@ -25,26 +37,46 @@
 - [How the war in Iran changes our scenarios](628aed21-6aa0-470e-8ade-cff19bf8c1d3.md) · *markets*
 - [RIP Wilshire Indexes. And all wannabe index disrupters?](df26b41a-1bc1-4c00-84b6-deb7e403316e.md) · *alphaville*
 - [Does private credit have a credit quality problem?](529d8936-301f-4b31-bdd4-2b60aea42d0a.md) · *unhedged*
+- [Porsche explores new premium models to drive turnaround](89ea2c06-7216-4c11-8468-a1fdffceaee4.md) · *ft*
+- [Rheinmetall investors to get bumper dividend from booming arms sales](3333f30c-2d70-41b8-91f3-27f350abacc3.md) · *ft*
 - [IEA preparing record release of oil reserves](894b1636-caaa-4f30-a171-549f5bd00738.md) · *markets*
+- [Peter Mandelson’s appointment as ambassador was ‘weirdly rushed’, Starmer aide warned](61088b66-8e53-4536-9245-d8557be708d9.md) · *ft*
+- [EU threatens to cut Venice Biennale’s funding over Russia](1571a26b-5bb3-42c9-a375-693796df9b94.md) · *ft*
 - [Hedge fund Caxton loses more than $600mn in Iran war fallout](f47e1478-7b4b-4dd3-8037-6643549ac737.md) · *markets*
 - [Europe explores capping natural gas prices](52d1bc56-d998-429e-b0c7-0260c94645b2.md) · *markets*
 - [CVC warns of lower performance fees after flagship fund struggles](52fdb7e2-2b7d-4ac3-90d5-21446b5f16f3.md) · *markets*
 - [Met will call for new laws unless tech groups do more to combat phone theft](cfa7a108-6e0a-430b-be9b-e2d8cd0ee59c.md) · *technology*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](17e20167-c532-419c-8238-a459931e489a.md) · *ft*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](33951557-4e09-46a7-a6e6-d3ce3765bc55.md) · *ft*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](46755249-adda-49f1-b426-1cff1f37cc93.md) · *ft*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](4b28ddb0-06c0-4744-bdd4-e5af8aa560f7.md) · *ft*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](509d6be3-2e48-4b68-b165-7d5db852d8bf.md) · *ft*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](7c125b7f-1442-4433-9187-329ad86ffbbe.md) · *ft*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](8bbfc7ea-e125-4c78-821f-6fbf793f9990.md) · *ft*
+- [As it happened: Mandelson appointment ‘weirdly rushed’, top Starmer aide warned](8e3b648a-98c8-4933-8436-c1650878f4e3.md) · *ft*
 - [What the Iran war will mean for emerging market economies](6e6c6f0f-6ca1-4f5e-9035-9b49928c1e5e.md) · *markets*
 - [Bank of England fines Direct Line £10mn for overstating capital](42691d7b-bf8c-41be-a4ef-3f6c8d40740a.md) · *markets*
 - [Nvidia strikes $2bn deal with AI cloud provider Nebius](6552f428-31ec-4132-bc42-8cba1e1a08cb.md) · *technology*
 - [It’s IPF takeover voting day. Do you know where your shares are?](707f1b94-4f14-47fc-9903-fda8af0a0124.md) · *alphaville*
+- [Nearly 500 mortgage deals withdrawn by UK lenders in two days](6843a5e1-2121-4a66-a19c-b8e36723a8fd.md) · *ft*
 - [US inflation holds steady at 2.4% in February](0cfb0ab4-07d0-4d92-a544-cdff09f532b4.md) · *markets*
 - [Investors seek shelter from Iran war in US tech stocks](fdcb1506-cba9-4cb1-bdfb-6c892d143e27.md) · *equities*
 - [Oil fears hit Asian stocks harder than profits](b18cc6ff-ab6f-4bd4-b89e-be69af2eed11.md) · *equities*
 - [Revolut secures full UK banking licence after four-year wait](b4df4126-351e-4424-9707-8a12ca6b79a6.md) · *markets*
+- [Playwright Alan Bennett: ‘I have a fear of books’](4db504f1-ba99-490d-a54b-46f9e3204a1b.md) · *ft*
 - [Japan to ‘act first’ to release oil reserves over Iran war fears](ffc35d71-2596-4472-9332-1fcaa123eeae.md) · *markets*
 - [The lucrative private equity pay scheme under challenge](e318bd2c-256c-45b0-8613-d261e7f39855.md) · *markets*
+- [Iran official says new supreme leader is ‘fine’ despite absence from view](81045b77-c3e8-4266-ade9-6a5282b79740.md) · *ft*
 - [China and Russia are capturing the global space sector](5b35fcb0-d51b-4cc7-a5ae-ffa883bd933f.md) · *technology*
+- [EU weighs lifting Russia sanctions against oil trader Niels Troost](30eabb8f-cd46-4549-b84a-ad5273269920.md) · *ft*
 - [IEA releases record oil reserves to counter Iran war energy shock](9b623bca-bc3a-4081-b1c7-f57d83ea225e.md) · *markets*
 - [Goldman executive says private markets clients ‘glad’ about Iran war ‘distraction’](9232dbce-0255-4949-8c4c-ea58d86a4166.md) · *markets*
+- [In LA’s ‘Tehrangeles’, Trump’s war is popular](ddb7193b-c92a-4892-a4eb-123779fd19bf.md) · *ft*
+- [James Blake: Trying Times review — the electronic balladeer believes love is the solution](7d065277-af3f-4a2d-a5c4-9c4474903da9.md) · *ft*
+- [How do you deal with workplace uncertainty?](0e154488-4cf5-4027-9313-a952397d94c4.md) · *ft*
 - [Intel shareholder claims board gave US a stake to avoid Trump’s social media attacks](55069559-56da-4468-9151-70872f66203a.md) · *technology*
 - [Turbulence tests South Korea’s stock market revival](b159b1da-946e-4e0c-91f0-cb430ac8d0a0.md) · *markets*
+- [Iran to pull out of men’s football World Cup](50e27514-5d04-4870-85dc-d615b1085907.md) · *ft*
 - [Nasdaq finds SpaceX’s gravitational pull hard to resist](f11082cb-02ac-4840-a1f7-5c43597eab3f.md) · *markets*
 - [Energy shock will force business rethink, says State Street chief](d2142fe3-7f59-4018-b25a-9003d552dfdf.md) · *markets*
 - [Investors demand steep concessions in Salesforce’s $25bn bond deal](cb01cf27-60a0-4542-862e-88a9e30c170a.md) · *markets*
@@ -52,4 +84,24 @@
 - [FirstFT: Oil back to $100 after new attacks in Gulf](4e809fd6-b66d-48be-baf2-436bcd07e901.md) · *markets*
 - [Donald Trump’s Iran war tests US voters’ patience as petrol prices rise](9900ad7b-722f-4578-91b2-398bfb5bc06b.md) · *markets*
 - [Oracle prepares for job cuts as it hails efficiencies from AI coding tools](ce1c8fd9-5aae-4026-a883-aeba00b6e9e0.md) · *technology*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](04a67fcf-ffc9-4572-acfb-b60b12ddcd0d.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](08e9fbf8-9841-48f5-8a0c-341f3bfce85d.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](13e1b75e-73ff-47f8-9cff-824cde70a287.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](2753a0e2-92d5-48ee-b727-b4deaa453f47.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](3da10061-f003-4190-8e7b-b391d4ab13e7.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](422603d1-d917-46e6-9c9e-8a74f1336989.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](42d15475-52eb-4370-ac07-8701108203f4.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](48a9f9a8-b7fa-4bea-8f89-7aae9076e04a.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](6af1bab6-1a19-4f79-a0f9-96da7c6acd17.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](83569e51-7688-49ae-8bd5-28698c4d170b.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](83ff3cef-80f9-43a6-876e-cc2dfb338cba.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](871b2a21-4f84-4c62-a845-8abaa541d799.md) · *ft*
 - [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](87a06d69-7cb2-4aaf-82ff-da0bf8be43d4.md) · *markets*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](962b63dc-e77c-4fa2-8eb4-5f244dddcdd4.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](b68c4595-d5b9-4694-96a5-49b64a2c83c8.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](b81a29a5-4d91-4611-a1ec-667f32f183b2.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](c0a0db32-a2fb-4dbb-bda8-97945d4c5f3a.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](c4fc65d4-2bbe-42a6-b9e6-196fa7bb5ba2.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](d43dff79-aa11-433b-8e68-0cccea22f549.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](f8c5581d-ec53-413a-afe9-5f417c3aea18.md) · *ft*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](ff727bb8-4ab6-4211-b6da-856a9d9e0ab7.md) · *ft*

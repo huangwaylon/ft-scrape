@@ -1,31 +1,58 @@
 # 2025-11-29
 
-27 articles · [November 2025](../README.md)
+54 articles · [November 2025](../README.md)
 
 - [FT Crossword: Polymath number 1,363](6de087cf-7673-4ad4-b82e-20271c163f84.md) · *ft*
+- [FT Crossword: Number 18,226](175e965b-8400-4fa2-b0ce-12969a482350.md) · *ft*
+- [School politics class: Budget exposes Labour to charges of being ‘high tax, high welfare’ party](ec4c2f94-98d9-45b8-a578-99ffdca45a36.md) · *ft*
+- [The 2025 Budget: what does it mean for your money?](78d4ef71-2712-4e44-9f94-bc1ea00a9d15.md) · *ft*
+- [The data that shows Christmas is starting earlier than ever in the UK](e255e726-57fb-4628-a3da-5023651bbba0.md) · *ft*
 - [Venezuela’s wily ruler digs in to defy Donald Trump](b6c8b7cd-68dc-4653-9446-862c8d88ebe3.md) · *ft*
+- [A music lover’s guide to Portland, Maine](2b8b7e22-161a-4fd1-a5df-36c7739516b9.md) · *ft*
 - [Is a sauna worth the sweat?](eb54469f-56bc-47d5-bd59-1d05c7de1090.md) · *ft*
 - [Maga has taken DC power dining to a whole new level](0702a2be-c22f-4890-85cb-f769b8f0e090.md) · *ft*
+- [Art Basel Miami Beach 2025](3138e816-c4fe-4c02-9153-584724307ded.md) · *ft*
 - [Tiny treasures: the best bud vases for winter blooms](6162f681-1c44-45ca-b3d6-ccf6b67df0df.md) · *ft*
+- [Seven ‘shoppable’ design exhibitions for surprising seasonal gifts](a25bffa1-fb2a-4f71-91e4-0aa9446a4d2c.md) · *ft*
+- [Benin City’s $26mn Museum of West African Art — and why it was hit by protests](c1f98084-7b6d-40aa-adc1-ad36e11dc1ab.md) · *ft*
 - [Is AI killing the art connoisseur?](8f073fe5-21bf-4559-8965-5784bb36aba3.md) · *technology*
 - [Iranian director Jafar Panahi on why he must return to the country that imprisoned him](2a650449-863e-48f5-957a-1134a3cfb0e9.md) · *ft*
+- [Víkingur Olafsson: ‘People talk about classical music as being old. I think of it as being young’](a7e8147b-689e-4f95-b498-bc8576c3478e.md) · *ft*
+- [Meet Portugal’s newest retirees: elephants](060a274b-09dc-4c65-9166-61c920127f84.md) · *ft*
+- [The best white wines for Christmas, from £11.50 and up](376e4da7-acfa-45fe-92da-b361cc9e7c26.md) · *ft*
+- [How Christmas recipe gurus became secular saints](47cfb9c4-74e5-4254-b42b-f74ac5f02459.md) · *ft*
+- [Help! I’m addicted to luxury advent calendars](5b5bd884-e17f-4e11-a70d-343f7f77b63a.md) · *ft*
+- [Grind coffee founder: ‘Keeping founders poor doesn’t help anyone’](fd437244-e260-4dc1-b8d4-de16e80eae33.md) · *ft*
 - [Charging elephants and snoozing gorillas: Jemima Kelly’s Ugandan adventure](4a57bb13-9bcb-4dcf-88e3-8b1bc0f0d78f.md) · *ft*
 - [Liberalism can win back the working class. Here’s how](96aadc56-d99e-463a-b95c-d5cab088cacc.md) · *ft*
+- [The experts’ guide to the Christmas food and drink that really matters — and how to get it right](1443ccfa-eb34-4467-8a0b-06c272aa463d.md) · *ft*
+- [Hizbollah reels as Israeli assassinations test ‘strategic patience’](ab09487b-6af1-490d-997c-01566f800728.md) · *ft*
 - [EasyJet’s taste for luxury flies the flag for the package holiday revival](279ca9b0-12e7-4f18-87ea-b20e951cbf56.md) · *lex*
 - [The lovelorn bards of London](db398db8-5311-430d-986e-fdc7a7bd69a5.md) · *ft*
+- [Swatch activist lambasts Omega owner’s ‘worst-in-class’ governance](623cc35d-2d54-4aa8-a6f3-66586c45f1b7.md) · *ft*
+- [Jay Rayner shares two of his best festive recipes](76590ade-292e-4fa1-8c82-c99097789e86.md) · *ft*
 - [Fill your boots before Budget tax changes kick in](7529ca87-2b60-4f3f-9141-d60d57292799.md) · *ft*
 - [‘We need to step up our game’: H&M caught in the middle of a fast-fashion battle](b7e9d0f2-e59b-447c-a859-72ea00230d8e.md) · *ft*
 - [Five well-loved Christmas recipes](35eaaae5-e0e3-4a44-ad12-547a9ddeba0c.md) · *ft*
+- [A tax on ambition: what Gen Z thinks of the Budget](d3624c46-e1ac-47c0-a410-30b6be7fc99c.md) · *ft*
 - [The coup de grâce for woke](3a3bb856-5922-4d49-b697-4eba033051dd.md) · *ft*
+- [How the pope went pop](0b60dd08-9bc7-488e-b789-5b2636bb7b15.md) · *ft*
 - [Dan Driscoll, the unlikely Ukraine envoy with his eye on the Pentagon](005c1ee0-7f68-4a8e-9a24-0b5801923da0.md) · *ft*
 - [Loan charge write-off ‘penalises those who settled early’](aa99b74f-2e46-4f99-b5ad-18c9e01b6399.md) · *ft*
+- [Lenders gear up for loosening of capital rules by Bank of England](4132b041-94de-4850-8151-532f4e8a7ef4.md) · *markets*
+- [This Budget’s tax decisions will haunt the government](f658b3e8-2b47-45db-a85b-f5d8f0157985.md) · *ft*
+- [‘Too little, too late’: advisers to the rich react to UK Budget’s non-dom tax cap](82cd3071-4679-4153-8d78-f053fdd8adae.md) · *ft*
+- [The UK should enjoy the calming of the bond vigilantes](004ee512-9c75-4b08-8795-08f1130ff199.md) · *markets*
 - [Hybrid-car believers should bet on platinum’s renaissance](c2a1e1eb-65ca-47f0-ae66-c37ae598274b.md) · *lex*
 - [School IB computer science class: Can a drone wall really work?](66e89b71-a07d-4b88-a071-6f4b8d796007.md) · *ft*
 - [Transcript: Is the US economy really K-shaped?](1447f58c-f41b-49e5-a67c-a9e1de50bfc2.md) · *ft*
 - [The steroid Olympics make their pitch to investors](d4267172-8098-4d98-b421-e84badc421bb.md) · *markets*
+- [Home Office delays plan to house asylum seekers in military barracks](d9d5b61d-3697-4073-a673-f2914ed11514.md) · *ft*
+- [HTSI editor’s letter: how to find your people](4c09b7b5-b50e-4eff-95e0-78908547ef74.md) · *ft*
 - [A Thanksgiving Turkey of a peace plan](d4275d1d-5a7a-40e4-bc6f-6cba7b8b36cc.md) · *ft*
 - [China launches nationwide high-rise inspections after deadly Hong Kong fire](8bf428d4-b675-4296-963a-1b43ece6e739.md) · *ft*
 - [Donald Trump says Venezuelan airspace is closed](8acf0e8d-8383-48f3-a273-40712400f99d.md) · *ft*
 - [Chinese parts supplier takes stake in leading Russian drone maker](e907c2fa-2d3b-4269-bc6c-b2fee4d9f688.md) · *technology*
 - [Gold rally dents sales at China’s jewellery retailers](2a27ca70-71e5-4e4f-b98c-aef315d14ea5.md) · *markets*
 - [British playwright Tom Stoppard dies](bd272b9f-387b-46d3-a256-9c1f67e943a9.md) · *ft*
+- [Britain’s economic outlook: what did Rachel Reeves know — and when?](d92afed0-577b-4af2-90b9-c3c87e3205ed.md) · *ft*

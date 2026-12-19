@@ -1,9 +1,12 @@
 # 2025-09-19
 
-128 articles · [September 2025](../README.md)
+138 articles · [September 2025](../README.md)
 
+- [Correction: Charlie Kirk quote](96947c0a-3c14-4c1d-9ba4-ae9ec792b20d.md) · *ft*
 - [Letter: Reeves should target both regulations and regulators](3c13f61a-7ea6-497d-bb3f-e05ed8ff6c85.md) · *ft*
 - [Letter: What’s your beef with our S&P scorecard critique?](3b465dd9-f41f-4ef9-98ef-a43f9b4230e9.md) · *ft*
+- [Letter: How Britons shake off the DeepMind Success Paradox](3721caac-5788-41eb-b7bd-5d6c8e783624.md) · *ft*
+- [Letter: Hydrogen needs to back enabling technologies](2260f4f1-27d8-4c31-b562-dcd4add9e2cd.md) · *ft*
 - [Letter: Sizewell C is buildable and ‘bumblebees can fly’](c179d616-dff6-45e9-b46e-41701ba7f810.md) · *ft*
 - [Letter: Starmer’s workers’ rights bill recalls chaos of 1970s](0203d484-79e1-4563-83f5-f094846d90bd.md) · *ft*
 - [Letter: Politicians should think before undermining UK house prices](6fbd0f40-928a-4bbd-8f69-2e8be98f6a55.md) · *ft*
@@ -20,8 +23,11 @@
 - [Ukraine reconstruction efforts challenged by lack of precedent](77fd1a79-b4de-46ad-a2a2-63c72a144faf.md) · *ft*
 - [Do rivers and whales have legal rights?](d8edcb7d-fea5-464f-9f8f-1dbf43904f91.md) · *ft*
 - [Why law firms want to recruit more data scientists](0b89c694-e481-4e58-b8e5-c63c22a5ff00.md) · *technology*
+- [AI brings fixed-priced future nearer for law firms](f94ad6b1-44fe-409b-a06c-3328d3513df4.md) · *technology*
+- [Companies’ legal teams feel the AI spark](e4609b0a-15f1-4256-8056-3364d991ec59.md) · *technology*
 - [AI medical tools downplay symptoms in women and ethnic minorities](128ee880-acdb-42fb-8bc0-ea9b71ca11a8.md) · *technology*
 - [Iran to start growing legal opium after Taliban crackdown](ada1569c-19a7-4f6d-a50e-c7af0499ed17.md) · *ft*
+- [Postcard from Melbourne: up close with the world’s smallest penguins](0a670e3b-2562-4a4f-8a7d-6aead37bbfdf.md) · *ft*
 - [Is America entering a new era of McCarthyism?](54bee7cc-b0b4-4acb-9776-9ad6d39f3400.md) · *ft*
 - [Business of Law: case studies](029f714e-8d94-4a79-b265-9c3b97bcb79e.md) · *technology*
 - [If Russia Wins: A Scenario — a stark warning of Nato’s need to deter Putin](5290aa68-1412-4e88-95c0-11e8b1a4dd0c.md) · *ft*
@@ -31,6 +37,7 @@
 - [Practice of law: case studies](96385d3c-e83c-4cb6-8d8b-a2d4a355c520.md) · *ft*
 - [Getting dressed for fun and dominance](cf19be2b-999d-4894-bb89-10888acea0c9.md) · *ft*
 - [As globalisation retreats, art biennials are booming](ce1648af-bb9a-419e-b9ff-61e6ce94e24b.md) · *ft*
+- [The OBR is not to blame for weak growth](f87292b4-2cb9-4fee-a84c-75937afd4ad8.md) · *ft*
 - [Oil market brushes off predictions of supply glut](9ae07ec1-401a-420d-828b-171dc6ecfa86.md) · *markets*
 - [How drones have transformed the nature of war](2333ab30-6cc5-4542-98bf-0880e2340ed8.md) · *gillian-tett*
 - [World Bank seeks to boost firepower by offloading loan risk to investors](d786af1d-d1af-4fa2-819c-05e57f20a39e.md) · *markets*
@@ -44,6 +51,7 @@
 - [What is a mansion, anyway?](98100cfd-2865-4538-ba22-fe44a38f99b4.md) · *ft*
 - [Deutsche Bank chief Christian Sewing set to face multimillion-pound lawsuit](a47f780e-8db6-47cf-9390-1aef9c5485e3.md) · *ft*
 - [Charlie Ergen’s $10bn denouement](37eb6e88-c8c4-44e2-9aca-a237797224e7.md) · *technology*
+- [UK households prefer cash, as they plough record sums into Isas](2d8a0a48-d675-48cb-a4a3-211215038c6c.md) · *ft*
 - [Forget high energy costs. The UK can be a winner in AI data centre boom](ce8544cf-7c5b-48c3-b3d4-64790791572e.md) · *lex*
 - [Transcript: Nvidia throws rival Intel a lifeline](760c5c44-c7e1-4443-9fa7-f8d854e1975b.md) · *ft*
 - [Europe Innovative Lawyers Awards 2025: the winners](525532e8-f099-4888-b97b-120ec03dd79c.md) · *ft*
@@ -97,6 +105,7 @@
 - [Trumpery, pageantry and the ‘special relationship’](0be2385b-1239-45f5-a7fb-57be7229cc34.md) · *ft*
 - [AI: what will become of the truth?](b41735ae-3206-44c3-bab3-4e8cf28675bd.md) · *technology*
 - [The bulbs to plant now for a stunning spring display](2a3dee62-4834-436a-a205-279ab9dc1f27.md) · *ft*
+- [24 ways to upgrade your athleisure](72d232de-abed-4408-9b83-59fc96a8e8fd.md) · *technology*
 - [Mandelson did not declare flights paid for by Epstein in 2003](4cf6fd08-833b-45e3-b912-ddc7ee919113.md) · *ft*
 - [Germany considers dropping France from flagship fighter jet project](29f56fd5-d831-43a2-b7be-216918231f09.md) · *ft*
 - [Democrats round on Kamala Harris for dishing dirt in campaign memoir](e23c24a7-58ed-490c-9ea6-2713aff274c3.md) · *ft*
@@ -115,6 +124,7 @@
 - [The meltdown at Nestlé](ef4cc73d-474c-4d40-ac0f-7eb6218c7fa9.md) · *ft*
 - [The future of corporate America under Trump](816f7c26-4f68-4013-bee2-eea051eaafdc.md) · *ft*
 - [Trump to add $100,000 application fee to H-1B foreign worker visas](f6bfaefe-647b-4d73-bb83-bb8e7194f499.md) · *technology*
+- [Keir Starmer set to unveil digital ID scheme](f2b333ba-3157-473f-b831-9eb7856c1edd.md) · *ft*
 - [Transcript: Trumpery, pageantry and the ‘special relationship’](dfc2e8f4-acf4-4419-bae3-52dc5943d1b9.md) · *ft*
 - [Argentina spends $1bn to defend peso as President Javier Milei’s crisis spirals](270d9987-9b42-4ccf-83e8-cb6fe57faab7.md) · *markets*
 - [First Brands debt plunges as worries mount over US car parts group](44cde1b4-49d7-43b7-beef-a3bc46e36262.md) · *markets*

@@ -1,27 +1,42 @@
 # 2026-04-01
 
-36 articles · [April 2026](../README.md)
+56 articles · [April 2026](../README.md)
 
+- [Letter: A Mancunian’s view of Greens’ by-election victory](0902cd8a-8a06-4e4a-b040-cbbfc77828f1.md) · *ft*
+- [Letter: Why this could be worse than the 1970s oil crisis](66cb8001-9131-499b-88fa-c13d9165a6e6.md) · *ft*
+- [Letter: It takes a Soviet citizen to make case for democracy](86111912-3ccf-4e15-b495-bdddcd499160.md) · *martin-wolf*
+- [Letter: The false comfort of one-size-fits-all child safety measures](c21ac36a-b976-4e2e-ad2d-f9e472e71e1b.md) · *ft*
 - [Donald Trump says US could withdraw from Iran ‘whether we have a deal or not’](77e5184d-9854-4a30-b53c-498223b436a5.md) · *markets*
 - [Chinese government bonds emerge as lone war haven](72215587-4b6c-454c-85ff-6956132705d9.md) · *markets*
+- [How a small US business navigated Trump’s tariffs](639d64a9-0011-4f8f-bfb8-bed7a47734dc.md) · *ft*
 - [Inside the German state trying to break free from Microsoft](95bd87c8-a112-49a5-9b80-c280a6bb4283.md) · *technology*
+- [Ex-lawyer emerges as matchmaker to law firms and former colleagues](b28a7355-98e6-4b92-8ae5-a184e8827b2f.md) · *ft*
+- [Finally, there is good Mexican food in Washington DC](9bcf0cc0-c5ed-4686-81bd-d015537e12a9.md) · *ft*
 - [Apple at 50: the roots of a tech revolution](080062ff-e555-4e88-860c-a693b2148259.md) · *technology*
+- [Coffee chain Blank Street in talks to raise more than $100mn in fresh funding](799cf820-40a2-48a4-a8a7-2b582ad211ac.md) · *ft*
+- [The ’Burbs TV review — Jack Whitehall and Keke Palmer star in rebooted Eighties comedy-horror](36659f77-76b1-45f0-9f0e-08205d37098c.md) · *ft*
 - [Record number of megadeals agreed in first quarter of the year](4c004e97-e582-4f47-89ea-83c126d0df9d.md) · *markets*
 - [Oaktree’s path puts private credit choices into relief](165a1111-4bd2-4a5f-83e2-46f931ffb592.md) · *markets*
+- [One battle after another: Netanyahu’s new security doctrine](6d0e66bf-4982-430a-821b-d27dfa1b0a3e.md) · *ft*
 - [Ploughshares to swords: a call to arms for industrial Europe](5ac8e14b-90d8-44ba-9756-78975c877136.md) · *lex*
 - [Reasons to be bullish on gold](daf29b16-5f97-42af-b7c0-8e9ca78c8e95.md) · *markets*
 - [Lessons from your petrol pump](a57159d7-6204-411c-b0af-1bb1dc3e6d4b.md) · *markets*
 - [‘Desperate’ Asia turns to Russian oil amid Iran energy shock](c6d988ed-de4f-49d9-97c9-bfebc51be3e2.md) · *markets*
 - [California’s fuel needs ‘left in the lurch’ by Iran war](01b4ae28-0f13-4a32-90ef-afc4dc095cfc.md) · *markets*
+- [Silent cells could mean no more scars](db8c035e-79ce-42d7-9910-6e1cdc295f85.md) · *ft*
 - [The global economy turns out to be more resilient than we had feared](87272792-03e3-4124-a376-1a4baadfd5b2.md) · *martin-wolf*
 - [High street banks could learn from Revolut’s fee bonanza](7722ca5a-a6d8-481d-b9d0-7ee1429ee535.md) · *markets*
+- [German minister urges nuclear rethink as energy prices soar](96676f06-9cd5-434e-8314-e880ae7f6b93.md) · *ft*
 - [The great unwinding of Unilever](ea185d2f-73e5-4d6f-82f6-fcd28db9b463.md) · *markets*
 - [Strategy is entering its desperate stretch](f301e770-8c45-481f-80d3-0c95ef0892c2.md) · *alphaville*
 - [FTAV’s further reading](86bad24b-2d0d-4208-93c3-e79bb8867177.md) · *alphaville*
 - [The disappointing dollar](a18ddb6a-1887-484e-ab9f-ed706d0d4a5c.md) · *unhedged*
+- [Transcript: Finale — The collapse of India’s $22bn tech star](49cc8d0c-f9de-481b-b61f-fde0703f6cf5.md) · *ft*
 - [BP should be ‘simpler, stronger and more valuable’, new CEO tells staff](5510fc9b-e336-4c69-a428-4a843acc1839.md) · *markets*
 - [Airlines in crisis mode as Iran war hits jet fuel supplies](c7bb398b-1362-41f2-b09c-91a8e881c3d5.md) · *markets*
+- [Berkeley shares tumble as housebuilder cuts profit forecast and halts land purchases](d42e59f7-3d35-4927-92c9-597e2a02f1a6.md) · *ft*
 - [A spokesperson could not be reached for comment (possibly because she doesn’t exist)](05c9515a-d183-4e9f-aab9-8b3c6899ff25.md) · *alphaville*
+- [Iran war shock is intensifying risks to financial system, says BoE](132a728a-75e7-4545-a70c-66801924360b.md) · *ft*
 - [Our euro, your solution](84afc98d-f1d6-4b62-846a-3271cd2a2224.md) · *markets*
 - [The growing crackdown on corporate child exploitation](413053e0-4d8c-4fa1-bb04-e98ca7bfcae7.md) · *markets*
 - [Earnings forecasts up, stocks . . . down](f2694c02-1f02-4bae-9d89-f1591f75e2db.md) · *alphaville*
@@ -29,12 +44,17 @@
 - [Does it really make sense to retrain as a plumber?](df4236df-957a-4b4e-aa64-86cf65134355.md) · *technology*
 - [Mooted Pernod-Jack Daniel’s merger should age well](85f817f3-867e-4d24-a25f-4ad2851c2e96.md) · *lex*
 - [Intel strikes $14bn deal with Apollo to reclaim Irish chip plant](50495d9c-fbb1-4551-8afd-ef4e3a5a5c89.md) · *technology*
+- [How Mexico’s art world is fighting to keep Frida Kahlo](6bfcb383-d283-4855-becd-fa42eccedbb0.md) · *ft*
 - [US secures rare earths supply as part of $565mn loan to Brazil mining group](1a2e39d0-7433-4d18-8ebe-59ccc80f6762.md) · *markets*
+- [Forget wellbeing programmes, get staff volunteering instead](ff7792d2-61f0-4b26-9a0c-ff6c3e20f15e.md) · *ft*
 - [Snap’s activist captures the future of shareholder rights](3f34df57-1098-4a6b-9886-f2b1b641b43e.md) · *lex*
 - [Labour must get out of its own way](22beca6b-294c-4483-8705-4688ba608f33.md) · *ft-view*
 - [SpaceX filing kicks off largest IPO process in history](c212f37a-031c-4475-b728-da053820a1bb.md) · *markets*
+- [Spanish defence group chair quits after M&A clash with government](38009e4f-0d38-4968-9061-d424dcdef4f0.md) · *ft*
 - [LNG powerhouse Australia leans on export strength to weather energy shock](39cc02b4-062c-4878-966e-9e06ab3e6f1e.md) · *markets*
 - [Amazon in talks to buy $9bn satellite group Globalstar in bid to rival Elon Musk’s Starlink](abace066-fe93-4ff0-8378-d3c3eb49519c.md) · *technology*
 - [Active social media use drops as Britons become more cautious online](0e7fe396-63e4-466d-aecc-ea3949a5e60d.md) · *technology*
 - [Will $100 oil speed up the EV shift?](bc95584a-f5d9-4a59-9ca7-d0ea8c3ae103.md) · *markets*
+- [Feud between Two Sigma founders continues to plague fund](686711f7-b72b-41ce-a2fc-d9579cde5611.md) · *ft*
+- [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](225e4408-6708-40c7-8894-e750770605d1.md) · *ft*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](7181cef1-6d7c-45bd-85cd-5feafbbd0cfd.md) · *markets*

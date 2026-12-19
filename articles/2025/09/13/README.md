@@ -1,6 +1,6 @@
 # 2025-09-13
 
-54 articles · [September 2025](../README.md)
+56 articles · [September 2025](../README.md)
 
 - [Federal Reserve governor Lisa Cook listed contested home as vacation property](e32d66f4-c7a7-4bac-8a7b-21a412fa5aa8.md) · *ft*
 - [Japan’s ruling party run by ‘grandads’, says leader of ultraconservative Sanseito](95c698d0-c119-43dc-9451-7d2311b35857.md) · *ft*
@@ -21,6 +21,7 @@
 - [My father, the salesman — a photo essay by Janet Delaney](d67f7a49-74e2-47c4-9118-5c30c117a1df.md) · *ft*
 - [Spear phishing: the ‘boss scam’ that targets new starters](0024bd51-6ef0-4f01-b9fb-88aa381f029e.md) · *technology*
 - [The artist who befriended Marie Antoinette, and me](3d79cfa0-52a1-4a94-ab38-ffbe1124b75b.md) · *ft*
+- [How chatbots are changing the internet](feb0c8cf-b347-4731-bc12-78bfb69dca36.md) · *technology*
 - [A glimpse of a lost world: Michael Palin in Venezuela](bae80fce-5141-454a-87cf-9dcc624e7b34.md) · *ft*
 - [The crumbling seaside palaces at the centre of Britain’s asylum crisis](706898a7-5b93-40cb-9c16-a8f90f88c0a3.md) · *ft*
 - [On the hunt for the UK’s feral fruit](21644a4a-5338-4610-8aef-15a5835874ca.md) · *ft*
@@ -43,6 +44,7 @@
 - [House & Home City Living Special 2025](aaee6d8b-62c9-4493-a0fb-ea886dae43c6.md) · *ft*
 - [Is British horseracing nearing its breaking point?](0fae58f3-07ea-4c0e-afa3-f0dd627d7058.md) · *ft*
 - [Medline readies IPO in coming months in test of investor appetite](79e77be3-53fe-4eb7-9d4a-15f14bf62cf0.md) · *markets*
+- [Antitrust chief Teresa Ribera under pressure as EU merger reform drifts](9e51aecd-5d04-4cef-a7af-630ea83a9488.md) · *ft*
 - [HTSI editor’s letter: what’s in style this season?](0b5078d9-510b-436d-957c-c3a6b1c38b15.md) · *ft*
 - [Pressure mounts on Starmer after more details on Mandelson scandal emerge](d31c441d-2758-44f2-839b-4c36100f15b4.md) · *ft*
 - [US listings market bursts back to life with busiest week in 4 years](9fb98802-e3ea-4675-bc52-5d1bbacfb04a.md) · *equities*

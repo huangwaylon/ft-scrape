@@ -1,6 +1,6 @@
 # 2025-08-18
 
-167 articles · [August 2025](../README.md)
+171 articles · [August 2025](../README.md)
 
 - [Letter: Brutal subjugation of the Baltics is lesson for Ukraine](2442a769-c95f-472e-bbfe-c0f4a93d24ea.md) · *ft*
 - [Letter: A loophole overlooked in inheritance tax](2514f6c0-cc10-4bf2-b601-87c541e06124.md) · *ft*
@@ -55,6 +55,7 @@
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](03768119-789e-4c65-bdcc-dbffc1e3f427.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](09f2ee2b-27c0-48e0-a0d8-6fcc9a95562c.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](0c715f02-00cd-4ef6-860e-04e581a43b3d.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](0d2c9bd5-2076-48c1-a466-cf055050766c.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](13016420-cb0f-4329-93c1-0497a8c76a1d.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](14cd4f30-d247-4718-89cf-3fa2553ebd09.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](193e1b3d-bf09-4f30-a5e7-7943a93cb3ed.md) · *ft*
@@ -71,6 +72,7 @@
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](4748a0ba-b82b-43f0-a1dc-d114ed9694de.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](4825e48e-ba28-4064-abdd-9ca6be68f064.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](4837d5e5-0088-4cf0-86df-a4185353dbd0.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](4a699bde-96b1-416c-9c50-a525bc91a5cc.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](50dc6351-c725-475e-b3fa-d21902768ec7.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](53a8c68a-84c2-4b8f-a50b-04c01c682f4a.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](5a40c44d-87db-4824-912e-3285881b7c8d.md) · *ft*
@@ -85,6 +87,7 @@
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](7bef190c-4953-493b-b690-2bad782dc70e.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](803d2653-dce6-40ca-883f-a61865e35cf1.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](847927c0-e4b0-4319-be92-547ece42060b.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](85d7f1c7-2363-4dc3-8df6-ef1766405185.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](860b347d-20c3-4c0a-9488-07ef6782358c.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](88d5c3fe-1b4e-4a32-b4bc-2c23199467be.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](8ef382f2-d1bf-4253-8a48-01df590c884f.md) · *ft*
@@ -111,6 +114,7 @@
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](cd258aed-3940-48e2-b652-6f6b5176c3bf.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d2d99a19-be8c-4a77-8269-e80e579c0c91.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d301c947-0c64-41ab-9f90-54f6500e23c7.md) · *ft*
+- [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d6300d0d-ef0a-4819-8f91-e467971a7ed6.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d7d33269-730a-4570-8527-50710e789389.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](d8cdd6c9-6cb7-41a0-bf03-a5d144ce0316.md) · *ft*
 - [Ukraine summit as it happened: Donald Trump says US to co-ordinate Ukraine’s security with Europe; Moscow-Kyiv direct talks expected](db075a38-9871-487d-b107-4ec3b23e749e.md) · *ft*

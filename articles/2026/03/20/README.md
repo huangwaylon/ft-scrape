@@ -1,42 +1,74 @@
 # 2026-03-20
 
-38 articles · [March 2026](../README.md)
+70 articles · [March 2026](../README.md)
 
 - [Supermicro drops 33% after co-founder charged with smuggling Nvidia chips to China](d605ebac-bfae-4cec-a7d9-8696f2a5d748.md) · *technology*
+- [Letter: Fragility of global supply chains laid bare by the war](300687cb-13fa-4132-bc32-b363df5a4ca3.md) · *ft*
+- [Adani’s win against Vedanta in takeover fight leaves shareholders with nothing](24d429f5-c054-419e-ba43-16ef4d55c342.md) · *martin-wolf*
 - [China cracks down on fuel and fertiliser exports](3033f98c-f69a-4628-8806-3fe5a3ccda3b.md) · *markets*
 - [The ‘Armageddon scenario’ for gas markets](81262bb3-0bf4-42d5-b41c-cd91bb316844.md) · *markets*
 - [Introducing Untold: Opus Dei](bf8f3d9a-9fb6-45e9-8684-1a2919da0f25.md) · *technology*
 - [AI sell-off’s worst-hit company grapples with ‘SaaSpocalypse’](206df66d-09ac-46b6-a3c6-a25aaf07eb8a.md) · *technology*
+- [Lessons from China’s industrial dominance, with Kyle Chan](4bf16bb7-b3b3-417d-a016-1de53fc756a9.md) · *ft*
 - [The black-box funds fuelling insurers’ private credit binge](908273c0-5eea-435d-a178-5449a95b8e10.md) · *markets*
+- [Have protest songs lost their voice?](204e71c3-a980-4e42-b9cd-f6805a0e3c42.md) · *ft*
 - [JPMorgan deploys tech to monitor junior bankers’ working hours](5ee9d5f1-9b9b-4aee-8712-111e873e241a.md) · *technology*
+- [Qatar’s gas empire comes under fire](25f1a787-29e1-40f3-afa1-f7edd00500f8.md) · *ft*
 - [Airlines draw up contingency plans over jet fuel shortage fears](1d65be52-df93-41e3-869e-3194bc24f6a0.md) · *markets*
 - [The war over tail risks is in full swing](f20feee2-0c85-4138-9c41-86b691b74a06.md) · *gillian-tett*
 - [Meat cargoes bound for Gulf stranded as conflict hits Eid trade](20f7a188-5cd1-48f6-a01a-6bca7c61131d.md) · *markets*
+- [Will Saturday Night Live work in the UK?](81419719-2848-48aa-b399-a02c80b8fdb6.md) · *ft*
 - [Edward Jones insists AI will not replace its $2.5tn financial adviser network](255db77a-a48e-4952-b135-c6db334ded63.md) · *technology*
 - [The case for slicing up consumer conglomerates further](3b9c6e0e-e147-4c49-8601-6d7c074109ff.md) · *lex*
 - [Could the US really release more of its strategic oil reserves?](2b002c54-1f05-4366-a0cd-23dcb4e11f12.md) · *alphaville*
 - [EU agrees on review of emissions trading system as energy crisis bites](34cc13d5-df6e-4621-a459-0f63f79f2070.md) · *markets*
 - [Interest rates take fright](20436045-b303-4f92-9647-91208661a186.md) · *unhedged*
+- [War threatens outlook for UK public finances as borrowing overshoots](0b53228d-92d2-4f90-903a-ab803e3a6bc6.md) · *ft*
 - [FTAV’s further reading](a55b56f8-4ffc-430b-bd24-6438dba82730.md) · *alphaville*
+- [JD Wetherspoon warns profits to miss forecasts as costs rise](798c499d-a047-4fc6-9fd8-d1eb399e84e3.md) · *ft*
 - [Anthropic showdown fractures Donald Trump’s pact with Silicon Valley](1b4b56b7-a032-4ac8-8c15-fdac3c7a8531.md) · *technology*
 - [Maybe the real Bank of England surprise is that they agreed with each other](1712218c-f672-4599-872e-6050796020fd.md) · *alphaville*
 - [IEA calls for working from home, driving slower and flying less to tackle energy crisis](f6ebd241-b2a6-4d56-ac8a-ef186203c1af.md) · *markets*
 - [UK borrowing costs reach highest level since 2008 as economic hit from war mounts](1e77f7ce-1c93-4852-9970-297636a7d9cf.md) · *markets*
+- [Can Jane Austen help my teenager?](dbaf5473-5d17-4e6e-9364-1d914460a657.md) · *ft*
+- [Six shows to see during Art Basel Hong Kong 2026](a63dc39c-99f6-40a8-bed3-76dad93639b0.md) · *ft*
+- [City Like Water — drowning in oppression](49cd96e8-119a-4bc1-88ef-44f0fa48d8a0.md) · *ft*
 - [Is it time for me to buy equities again?](c239e097-c15a-456f-bbeb-44486db0c722.md) · *markets*
 - [Mistral CEO: AI companies should pay a content levy in Europe](d63d6291-687f-4e05-8b23-4d545d78c64a.md) · *technology*
+- [FT Weekend Magazine Crossword Number 785](4912d79d-770c-4bf3-aad0-1f4c04584c92.md) · *ft*
 - [UK regulator to probe collapsed mortgage lender MFS](786ac62a-4638-4dab-994b-d154f7839b15.md) · *markets*
+- [RedBird founder Gerry Cardinale: ‘We’re putting our money where our mouth is’](37f6dce5-7cd5-4bd7-a917-cfa972931db3.md) · *ft*
 - [Iran war is the greatest threat to global energy ‘in history’, warns IEA](09524a74-db3c-4aef-b4f7-51eda3068320.md) · *markets*
+- [Transcript: Lessons from China’s industrial dominance, with Kyle Chan](fd18976a-c278-4f91-8332-7381e482e343.md) · *ft*
+- [Rahm Emanuel and the 2028 ‘ideas primary’](922c4774-731a-4f2c-870e-2ca026b173ab.md) · *ft*
 - [FTAV’s Friday chart quiz](114d26c0-07c6-4f5c-bc6e-78948b7bb950.md) · *alphaville*
 - [Goldman’s chief warns private credit risks show cycle ‘has not been repealed’](98d780c4-a965-46be-bdbf-c29445e76900.md) · *markets*
 - [Why is the Iran crisis pummelling the gilts market?](ac3f765b-786b-444b-ad89-2b2aecb44ece.md) · *markets*
 - [Donald Trump urges narrow AI regulation amid fierce Maga backlash](c8b02fc9-e7d4-48a6-914b-0535d1372951.md) · *technology*
+- [Rayner leads Labour revolt on immigration plans in new test for Starmer](8404071c-c225-4edd-ba2f-e018a8d92590.md) · *ft*
+- [Hedge fund Pharo sues landlord over ‘intolerable’ building works noise](d1bc73d7-7bbd-4eb5-888f-b2ec82a892a8.md) · *ft*
+- [Strait talking](61376e4a-5b3c-4445-8f2f-0fd2f99455b8.md) · *ft*
 - [Retail investors aren’t crazy for Farage and Kwarteng’s bitcoin business](f9849a1a-7d8a-4806-babd-b32c4d3105c5.md) · *alphaville*
 - [Investors start to bet on US interest rate rises amid inflation fears](63d642a9-2499-4969-af15-8bc282e4ce43.md) · *markets*
+- [Rivals launch mocking ads to capitalise on Hargreaves fee backlash](bd1c5612-6d2d-4917-8486-55357e8955e6.md) · *ft*
 - [How the oil shock might spread](271ddc47-2f19-4da0-b1b8-2f4a3f059945.md) · *markets*
 - [Why Wall Street is scouting college sports stars](62a0af46-ea7d-4a96-ba4f-4ceba9df7f9a.md) · *lex*
 - [Iran war will scar the global economy](2897893a-2b0b-417f-9a11-3e2ab3ae8ab4.md) · *markets*
+- [Directors’ Deals: IAG insiders divest ahead of war-induced sell-off](79612da6-77bc-413d-8ce7-d82f4629d343.md) · *ft*
 - [A bet on Bill Ackman’s new listing is complex](b891f54f-6a81-4872-b772-79f60283d495.md) · *markets*
+- [British Airways owner IAG threatens to walk away from bid for TAP](1a614fea-1932-43bf-9744-472b2b89b42f.md) · *ft*
+- [Airline industry hit by biggest crisis since pandemic](797851d2-ce7e-4ea4-a5bb-de2c6fcc7a06.md) · *ft*
+- [The AI revolt in Maga-land](ed10e28c-2776-4c46-89ac-97e90d6efbd2.md) · *ft*
 - [Flagship Blackstone credit fund posts first monthly loss since 2022](3443dee2-25ff-4a09-b93a-00e3370af48a.md) · *markets*
 - [Can Europe break free from US tech dominance? You asked, we answered](18aed4ff-365d-43a4-bbff-e9156f9b3ea3.md) · *technology*
 - [Elon Musk defrauded Twitter investors during buyout, jury finds](88161509-efe4-4b7b-8465-d66645b445d0.md) · *technology*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](3cc609d9-f653-49dd-b62e-e4e6d637c2f7.md) · *ft*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](550ce228-24f8-4774-8434-705c6c3b1064.md) · *ft*
 - [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](5c38c404-9f3b-4108-be97-019d043cddd0.md) · *markets*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](6bd3e9ad-1448-4009-80be-f045b0ce5acd.md) · *ft*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](6c081f75-9445-44ea-94b0-cbbb4a838aa1.md) · *ft*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](841085f2-0684-452b-97fc-b355d81b51e4.md) · *ft*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](99d84a15-e148-47e0-92ac-1b5c84bbd6f4.md) · *ft*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](ce0bedd2-470b-4caf-8868-ff2b71329984.md) · *ft*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](f342fc26-689c-4834-a906-d2ee70841af5.md) · *ft*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](f54e92d5-3d66-4db4-bf8c-83d40835c26a.md) · *ft*

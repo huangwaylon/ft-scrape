@@ -1,6 +1,6 @@
 # 2025-10-08
 
-114 articles · [October 2025](../README.md)
+115 articles · [October 2025](../README.md)
 
 - [Japanese stocks blossom ahead of time](ab7bb263-ad0d-4577-8f73-b93276656c15.md) · *equities*
 - [Nobel Prize in physics won by researchers into quantum mechanics](2af9a3ec-f81b-4bda-96d1-52c2714136dc.md) · *ft*
@@ -50,6 +50,7 @@
 - [First Brands pain hits UBS](1ee188cf-4b69-4b0b-8ff4-ec1de03ca217.md) · *ft*
 - [Brace for a market melt-up](306f371a-5e2b-4a4e-999c-ed483ca33203.md) · *equities*
 - [EU pressure builds on Belgium to allow use of Russia’s frozen assets](6c2dace9-a3be-485a-bf79-59e361709764.md) · *equities*
+- [Pimco and BlackRock tell Reeves to build bigger fiscal buffer](734554df-ade6-4643-934a-46e1d4cce1d5.md) · *ft*
 - [Transcript: Elon Musk and the end of a telecom tycoon’s dream](1a7af4eb-17c3-4256-b056-5c2d7901a4bf.md) · *ft*
 - [Indonesia’s financial buffers under pressure from Prabowo Subianto’s spending plans](41e95ca8-7ddd-4b62-8342-e6e7d1a49f59.md) · *ft*
 - [FTAV’s further reading](0f79d0ea-e784-492c-b3a2-fe2b3f0498f8.md) · *alphaville*

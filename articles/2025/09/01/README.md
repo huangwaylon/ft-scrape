@@ -1,6 +1,6 @@
 # 2025-09-01
 
-85 articles · [September 2025](../README.md)
+87 articles · [September 2025](../README.md)
 
 - [Letter: Trump vs Fed: a warning from the 14th century](c0eee0fd-79de-47a2-822a-cb5e0995cc1f.md) · *ft*
 - [Letter: Financial education at school boosts prosperity](8c57f38c-8795-4e99-83b8-1d5ae23c048b.md) · *ft*
@@ -16,10 +16,12 @@
 - [Letter: India must negotiate to avoid further pain from US tariffs](ceba91b3-faf1-48c0-8712-2844c44bfd4e.md) · *ft*
 - [The masters in management in charts: what ranking data tells us](afbee5e9-2216-4a31-8954-5db0b6b44993.md) · *ft*
 - [School geography class: Wisconsin meatpackers face labour shortage after Trump orders migrants home](4ce49a83-f9c6-43f7-82bf-ceaeb1ccfc4e.md) · *ft*
+- [After globalisation: What's next for a fractured world? With Neil Shearing](0eadec9c-48fa-4b6e-8143-070b35467805.md) · *ft*
 - [The world’s newest petrostate heads to the polls](673f71cb-e3d3-4ef5-b7c1-4ea186e7dd38.md) · *ft*
 - [Apollo bust-up heads to New York trial](f4ba359d-8d56-44c2-aed5-730ff644e217.md) · *markets*
 - [China rules business must help pick up pension bill as population ages](401fc2de-2e3e-479d-a939-233dd9bf37fd.md) · *ft*
 - [I gave up on the idea of a ‘forever home’](cc6a16b1-f881-4091-8ff6-af9e47ea1496.md) · *ft*
+- [‘Boards are needier than ever’: London’s PR firms adapt to growing corporate angst](55c2f209-2ed5-41d9-8953-3e763faf92f4.md) · *markets*
 - [How the Trump administration gutted America’s disaster relief agency](33e392f5-c79d-4db6-a1b6-b4e50f4922f0.md) · *ft*
 - [Why AI won’t take my job](0b56a85d-e71e-49c4-802f-316ed83cb386.md) · *technology*
 - [Five of the best eateries in Lagos, by restaurateur Aji Akokomi](61594501-a5a5-478c-ada3-0a29763610f6.md) · *ft*

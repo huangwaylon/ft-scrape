@@ -1,6 +1,6 @@
 # 2025-10-07
 
-97 articles · [October 2025](../README.md)
+100 articles · [October 2025](../README.md)
 
 - [Latest French Prime Minister resigns](27afbf23-a8be-43b7-9583-96baf6fd3a30.md) · *ft*
 - [US government to take 10% stake in Canada’s Trilogy Metals](8951435a-b759-4f4a-bc08-c539dd9f315a.md) · *markets*
@@ -39,6 +39,7 @@
 - [OpenAI’s computing deals top $1tn](5f6f78af-aed9-43a5-8e31-2df7851ceb67.md) · *technology*
 - [A wholesale change in regulatory philosophy is needed for UK markets](d28061af-eec4-4173-a79b-4f33ee27270e.md) · *markets*
 - [Drop in class action cases sparks warnings over litigation funder curbs](936dc38c-11eb-4d53-860a-b987a48bf1f0.md) · *ft*
+- [At Paris Fashion Week, a celestial new start for Chanel](a596af76-7ea7-40d1-9ace-9a03a7e91148.md) · *ft*
 - [Jefferies, side letters and a $12bn collapse](e4c70cbf-b79e-4e84-888f-8ddff534cb86.md) · *ft*
 - [Transcript: OpenAI’s circular deals](a604b85f-bc9e-432d-9143-e94dac717583.md) · *ft*
 - [FTAV’s further reading](7df3c8aa-606e-4dfc-8044-32c69ed48d89.md) · *alphaville*
@@ -47,6 +48,7 @@
 - [Hurrah for US bank mergers](0f9cbb19-a5b2-43cd-94d5-11d7e640c308.md) · *unhedged*
 - [*SOLD OUT* The FT Alphaville Pub Quiz returns to London on October 23. Here’s how to get tickets](1bad903a-4b3b-47eb-9754-1f88a7653667.md) · *alphaville*
 - [Did the UK prioritise trade over national security by dropping China spying case?](69de0a55-f99b-4a56-9e2f-4a4e14933691.md) · *ft*
+- [Emmanuel Macron ally calls on French president to quit early](003f2a67-6f7f-42a9-96b6-e19fa91bb239.md) · *ft*
 - [Robert Jenrick says UK ministers should have power to pick judges](cfda9188-5f6d-4df4-b506-7da68bd554c3.md) · *ft*
 - [Jaguar Land Rover to restart UK production after devastating cyber attack](a0a0fa1f-77ff-43b9-9d49-d8a755541347.md) · *technology*
 - [Why the Tories are trapped in intellectual drift](37c8ce48-a1cc-4aff-a5b5-e255bea19c8e.md) · *ft*
@@ -64,6 +66,7 @@
 - [Why everyone is talking about food inflation](de31dc95-a0cd-432a-b403-f2ff26a6cdb8.md) · *ft*
 - [Bridge: Overbidding and misguided defence convert uneventful part-score into victory for opponents](606a349b-c0d4-4504-bd37-96b2296e632f.md) · *ft*
 - [Hymns to the heyday of the department store — when shopping was absolutely fabulous](e7b6ec0b-149c-4e58-9c16-9dad2e2cfb0f.md) · *ft*
+- [NYSE parent to invest up to $2bn in prediction platform Polymarket](9437b5b5-59c0-44a3-8b25-58b3b4aa1b0c.md) · *markets* (equities)
 - [Do Paris fashion designers want to dress real women?](78170e75-8ff0-4b96-8e0a-ee75981d42cc.md) · *ft*
 - [Trump threatens new tariffs on truck imports. Will he follow through?](c651419f-a089-4fe5-b1a6-4ea2f739c6a4.md) · *ft*
 - [France’s political crisis leaves budget plans in disarray](cbca30b0-4a33-4105-9729-7050c031220e.md) · *ft*

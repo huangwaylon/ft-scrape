@@ -1,6 +1,6 @@
 # 2025-08-22
 
-110 articles · [August 2025](../README.md)
+113 articles · [August 2025](../README.md)
 
 - [Letter: A tax Reeves could consider](d9c23758-15c9-4460-8d50-4cd49e079450.md) · *ft*
 - [Letter: Navarro is unfair to cast India as Putin’s war enabler](e85b6e1b-93b2-44e5-9c19-b0c267438f83.md) · *ft*
@@ -15,6 +15,7 @@
 - [The return of ‘pump and dump’ stock scams](dd06d4a6-69c6-4f25-a70f-a51fe780cf23.md) · *equities*
 - [Long Story Short — Netflix’s Jewish family comedy is a bittersweet masterpiece](ebcf4f00-a9d9-462e-8fb6-734f980ba712.md) · *ft*
 - [Are curtains the new doors?](ef81259a-e0e5-479f-8b5c-76ebc58468f6.md) · *ft*
+- [Fortress JPMorgan: Jamie Dimon’s monument to American finance](e9f8ab1e-56c4-45aa-aab2-67c8abe2d99c.md) · *ft*
 - [Macron’s €800mn Louvre makeover plan](107c999c-c440-4ce6-bc2d-f3242eebff39.md) · *ft*
 - [Indira Gandhi and the Years that Transformed India — democracy vs authoritarianism](3f18b0bf-9814-4c10-87d0-0537c67c9d74.md) · *ft*
 - [OpenAI and Anthropic clamp down on investment vehicles](452c7260-8510-4ffc-9cae-19446af3d553.md) · *technology*
@@ -27,6 +28,7 @@
 - [The US tourism slump that never happened](49e31013-67eb-4ab0-9b7f-618cf4474496.md) · *ft*
 - [Santander signals Wall St ambition with Spac mandates](5c61e548-1f2a-4fca-95e3-51bee2c09211.md) · *markets*
 - [Wrexham commercial revenue set to rival Premier League clubs’](9e9c67f9-fa26-42f0-940d-44d48fe105ba.md) · *ft*
+- [Directors’ Deals: OXB chair buys into £60mn placing](3587cd66-8bc3-4ede-b41d-e4b8a316c8c2.md) · *ft*
 - [Jefferies tells senior bankers to collaborate for biggest bonuses](4a519aa5-cfa1-4637-9ee2-5ed58ef19a08.md) · *ft*
 - [Bank of Japan on course for one more rate increase in 2025](ebe57381-96ce-4c4b-9a51-b59d0e0027e2.md) · *ft*
 - [Chicago’s new casino is a gamble in more ways than one](157aac5a-24ef-481a-9cb6-01994b9c1542.md) · *lex*
@@ -58,6 +60,7 @@
 - [FTAV’s Friday charts quiz](dba30dc2-5902-41ff-abdd-2ff9e2b86f16.md) · *alphaville*
 - [TikTok to lay off hundreds of UK moderators as it shifts to AI](d277c456-4518-4994-8afd-c45a399db342.md) · *technology*
 - [Postal services to stop sending low-cost parcels to US as duty exemption ends](c987166c-7714-4159-a5d0-34527bb1194a.md) · *ft*
+- [Global hunger monitor declares famine in Gaza](90aaed53-027b-4eed-be93-89632f0d2ea5.md) · *ft*
 - [Binary Puzzle Number 72](ea6110c9-9cf9-48aa-ae7b-c33d101b08de.md) · *ft*
 - [Word Circle Number 72](a2d0be47-5b75-4b32-9d82-4fb006cf4b7e.md) · *ft*
 - [Development finance: how to get more bang from fewer bucks](592ea0ea-557f-4db9-bb2b-4c8ac02d6f8a.md) · *markets*

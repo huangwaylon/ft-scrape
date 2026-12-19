@@ -1,6 +1,6 @@
 # 2025-08-20
 
-90 articles · [August 2025](../README.md)
+93 articles · [August 2025](../README.md)
 
 - [Trump deploys National Guard in Washington DC](0259ae19-80e4-4ae8-9ead-8074ef487459.md) · *ft*
 - [BHP and Rio Tinto lobby Donald Trump over US copper mine after new delay](f01a2a75-ee6e-4078-9e5f-3fafdb6b806f.md) · *markets*
@@ -20,6 +20,7 @@
 - [Scott Bessent bets on stablecoins to bolster demand for Treasuries](1914c189-b4ed-46dd-adde-106b08a68183.md) · *markets*
 - [How we made it: southern Europe’s wild summer](f2eb4aa3-9776-4b85-86f0-681a062dd8c3.md) · *ft*
 - [Thoma Bravo secures leeway to hand slice of private equity deals to other investors](9b14663f-7ee9-4705-ac78-a1e9eb3322a7.md) · *markets*
+- [New Royal Opera music director Jakub Hrůša: ‘This is not fast food — it’s a slow-cooking process’](fea44fd0-872e-4647-81f7-3ccb9893bd3a.md) · *ft*
 - [Manchester United ‘trading off its history’ as commercial growth engine falters](3a6e8b11-5d50-4036-8174-4f3754fdd523.md) · *ft*
 - [Indian bank billionaire calls for support to counter US tariff ‘shock’](0a65067b-c446-49b3-9546-0e9a8889aa09.md) · *ft*
 - [Investors warn of ‘new era of fiscal dominance’ in global markets](8478aaac-0d16-4c52-8d8c-caad02785d20.md) · *markets*
@@ -29,6 +30,7 @@
 - [Can I challenge my solicitor’s fees?](ecd8f446-17fd-44e8-bc47-be2354667d86.md) · *ft*
 - [Bank rally puts Shawbrook’s IPO ambitions in reach](a9002595-fa50-48c7-9109-6c5269f5698d.md) · *equities*
 - [Spacs are back: no crying at the casino](f49376e0-80a7-4793-976d-f25f9bba5b39.md) · *ft*
+- [Recipe: Crab pasta, two ways](17bffe6d-8d62-43a4-8fea-1d4bbacca377.md) · *ft*
 - [Europe’s rich watch Norway’s election debate on wealth taxes](0d853ed3-d1bc-4a6d-a892-b46a32c54d86.md) · *ft*
 - [Transcript: Is the market too concentrated?](2652beb6-c6b8-488e-b189-c1ec926d584b.md) · *ft*
 - [Is Laura Loomer the Maga world’s Trump-whisperer?](0cab22ae-0b2b-4306-a3dd-8dea7ba2cedc.md) · *ft*
@@ -53,6 +55,7 @@
 - [China military parade to show off hypersonic missiles and autonomous weapons](30feb466-c974-4eee-a805-8135468faff5.md) · *technology*
 - [Figma rival Canva valued at $42bn as IPO rumours swirl](fbf2c84c-81bd-4349-88ca-efbff5fb3c89.md) · *markets* (technology)
 - [Strategy on school sites must look beyond today’s baby bust](5ac00c33-e1df-46c0-92ae-1fc055cd5148.md) · *ft*
+- [Israel to call up 60,000 reservists ahead of Gaza City invasion](34df5836-2c2f-4f4f-90d1-174797e53c0b.md) · *ft*
 - [Bridge: when dummy’s trumps offer salvation, preserve them carefully](05a6bf76-e03b-451e-8904-1bd0018122ae.md) · *ft*
 - [Target shares drop as retailer picks insider to lead turnaround drive](d26c5c71-ae8c-4ea9-a9ef-d32dda2c7830.md) · *ft*
 - [JPMorgan and MUFG near $22bn data centre financing deal in Texas](00261ab8-64d8-43a4-99d9-35a2017dbe2b.md) · *markets* (technology)

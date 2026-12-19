@@ -1,57 +1,152 @@
 # 2026-01-19
 
-53 articles · [January 2026](../README.md)
+148 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,271](5198916e-7dba-4ec1-bf10-18087d531386.md) · *ft*
+- [Chris Hohn beats hedge fund rivals with record-breaking $19bn profit](c670fa3a-05d8-41e5-9701-8239a9c7206f.md) · *ft*
+- [Rachel Reeves hails ‘golden age’ for City of London after easing of listing rules](e3c9ac38-58c1-4762-91e2-3396946dc0e0.md) · *markets* (equities)
+- [UK Treasury to review wasteful spending by Whitehall departments](2c4871e3-a7c9-429e-a8d4-8cdcb656940d.md) · *ft*
+- [Letter: Silence is golden](ec5fb9d1-8926-4531-a1ae-0544b6019008.md) · *ft*
+- [Letter: Where investment funds are located is separate issue](f40c6e3d-eeee-41df-9ccb-1f6825c18639.md) · *ft*
 - [Letter: This should be the focus of Europe’s diplomacy](0abeb140-86f5-490e-a1ba-efc92538a9a6.md) · *ft*
+- [Letter: Santayana warning became the EU founders’ leitmotif](3b8fe6fb-d510-4e3c-b8e9-8aeb06a534a4.md) · *martin-wolf*
+- [Letter: Asking for an upgrade to a better seat got me thinking](c04d1cf4-f839-4af3-a10a-e96922519a4a.md) · *ft*
+- [Letter: A British military presence on Greenland is a win-win](3d1ef9e1-6e7a-4500-ba6c-0739c3bcc75a.md) · *ft*
+- [Letter: Brussels has surrendered its strongest negotiating cards](a1a353ed-d22b-4a98-9d94-726aadaa37c9.md) · *ft*
+- [Letter: Consultants hire for AI fluency, not grunt work](4bd67ed9-2adc-4a36-bbe9-fe79ad303824.md) · *ft*
+- [China’s GDP grows 5% in 2025 as exports offset weak domestic outlook](5fc6effd-29a0-4dca-a409-fd11a3160fdc.md) · *ft*
+- [Rare Communist conclave plots Vietnam’s course through Donald Trump’s tariffs](c66fc474-cc89-4802-9993-5ef1e911c675.md) · *ft*
+- [Elliott rejects Toyota Motor’s latest $34bn take-private offer for subsidiary](2940644c-acfd-431c-a888-5861ad684bd3.md) · *ft*
+- [China registers lowest number of births since records began](a294436d-9d74-49f5-873e-22ba7a83365b.md) · *ft*
+- [It’s time to activate the nepo network](88393119-1d17-4d2d-8758-9b25e5055a2b.md) · *ft*
+- [EU readies retaliation for Trump’s Greenland threat](773780bb-a375-44cc-a047-64f1901a8107.md) · *ft*
+- [Trump’s shock and awe vision for US power](5ce777fc-e2fe-4a95-8f1e-85b46f960e6d.md) · *ft*
+- [Stimulus from defence spending could prove elusive](3da4352d-1e5e-401d-a6a2-ff909ff5fc96.md) · *ft*
+- [Trade Armageddon has failed to materialise](28c725de-3cef-4475-9dcb-82f213f64c92.md) · *ft*
 - [AI’s impact on jobs is set to become more pronounced](267037e8-a71f-4025-acca-f441fe712212.md) · *technology*
+- [Cranes return to Johannesburg’s skyline as hopes of recovery stir](ae59b91c-16df-45ea-85ab-a312355f7574.md) · *ft*
+- [Multilateral world under threat as Trump takes aim](3c11f40a-3538-4de7-8ade-4b04655ca6cb.md) · *ft*
 - [The dangerous triumph of neo-mercantilism](cd68b35f-f00d-4a7d-a9be-56c639dd6b91.md) · *martin-wolf*
+- [Do bosses still need a private office?](ed28488f-ca46-4b61-b01c-d80fdeabd888.md) · *ft*
+- [Why Copenhagen is a vintage shopper’s dream](c2a1f074-300e-44bb-8edd-5a8f9d1bc23a.md) · *ft*
+- [Germany is reigniting cautious optimism in Europe’s economy](5efbdc56-bf86-45c3-9679-d5d1d39de11c.md) · *markets*
+- [UK should relax EV targets to support auto sector says report](4d1d46ce-647f-4f4d-bd87-2783ef2ae761.md) · *ft*
 - [Europe’s AI ambitions are running into a markets plumbing problem](45b39cea-c931-4fe7-b173-c5d64d94ed19.md) · *technology*
 - [A long history of reinvention on the Davos ‘magic mountain’](7bbea810-0f6a-4054-8b0e-2fc1e10bb24d.md) · *ft*
+- [Norway’s oil fund defends push to water down net zero](dedb200b-8cf4-407d-8e92-593d7a4dca8a.md) · *ft*
+- [Hot property: five homes for sale in Edinburgh](82c022f6-3504-46ad-bbb2-69bf72b9d1fd.md) · *ft*
+- [How long should a fashion show be?](47762f7e-8194-4ae6-a55d-83b914184261.md) · *ft*
+- [Gen Z protests show level of youth frustration](8edfe87e-c3b9-4a1f-ace6-cd904f19f138.md) · *ft*
+- [How to speak Davosian — for beginners](ab4f0109-7735-412e-aa81-fdffc94674ed.md) · *ft*
 - [Will lion’s mane improve my attention span?](b6840ab3-dd65-45fc-8041-069602f23223.md) · *ft*
+- [Nationality is no longer irrelevant for global CEOs](dcff161c-6fbd-45d8-899d-9ace43df3cdd.md) · *ft*
+- [Carlsberg’s ‘core’ beer brands drop to less than half of sales for first time](aa97d117-70c9-46c1-be72-6e8d04938f8b.md) · *ft*
+- [Nicolás Maduro ousting boosts demand for Latin America political risk cover](f94bb806-bda2-4113-aa62-b01257399fe5.md) · *ft*
+- [The Asian migrant workers propping up Greenland’s economy](ae6f0468-ccf1-45ad-806f-343f8e0b3c13.md) · *ft*
+- [UK taxpayers exposed with creditors set to take over struggling broadband provider](41a3cd6e-5a44-4a58-aa04-e7927f34828f.md) · *ft*
 - [Trump’s attack on the Fed should galvanise the GOP](daa32259-983c-4dad-a56b-cf844adf1f49.md) · *ft*
 - [Europe risks driving Belarus closer to Putin, says freed opposition leader](3a0f83f7-f99c-4ea4-8c12-8af408ecf84a.md) · *ft*
+- [The deadly force of floods and the welcome return of wolves — new environment books](bbff7c0a-0110-4531-8987-cedc7e9d65d6.md) · *ft*
 - [How could Trump’s Greenland tariffs hit individual EU countries?](5c85d4af-4874-43cc-a1f5-f3f1f6664c70.md) · *ft*
 - [Is Venezuela’s ‘compliant’ new regime sustainable?](2e9fbac8-4464-42f4-a86e-c781327d76f3.md) · *markets*
+- [Transcript: EU readies retaliation for Trump’s Greenland threat](8932a9fd-d5a4-4a78-ab73-5e6d742a2fa4.md) · *ft*
 - [Europe braces for the transatlantic relationship’s toughest week](f58ec815-4e4b-4ac2-b266-1f4cd0c50d30.md) · *martin-wolf*
 - [FTAV’s further reading](8e247c88-c715-4c0f-87ce-8dfd43c2be2d.md) · *alphaville*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](0ab3b712-5558-4385-b91e-92809e90fec1.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](0e6786f7-fd40-4b4a-8f78-2858ca3f6c1a.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](14ea1a9e-03a6-4e74-8b18-c136ec120592.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](2ab29f06-07d7-4f34-9ed2-7a9383d95e28.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](2c4be40c-ddf7-4ec1-8a89-c9afc44c49d7.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](30605e06-dce8-4697-85b0-827d1ef7a196.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](3089bd6f-95fd-44c6-b8ed-7352b0671d6b.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](329015e6-0b95-4120-911d-30109d5df6e9.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](34620ead-0ce0-42c7-8ee6-9d463ca93924.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](48078750-772e-4c96-adc6-5e8b32b19b64.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](5197f29e-cb3e-4df7-bbf9-1c6b63430f6c.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](52beacb7-7ef2-451b-9002-7b62c80de528.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](544743ad-2955-471b-b1c8-6d54a124a8ad.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](549c1d97-21b4-4851-9495-775e970f5fca.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](54b5ca3e-a0b7-4fb2-98dc-e081adeed5dd.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](5b6dbb8f-1250-470d-b862-bd070cd71ba5.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](65583dcb-7e3e-418b-add4-f9eaee4a9df6.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](6f6f4e44-6fa3-41cb-b47c-57101b33ed8d.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](73072dec-2a99-4dcc-8b37-62ff1a8fa3c6.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](74a5d285-26ea-4f8d-afa2-6bb4b24a7164.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](7660752c-d1a3-48d5-adc1-bc460a5a6430.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](841da582-140c-4d17-8e06-950d98732fd3.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](89d98a2c-2c49-4cc5-9996-c860bcfa75bd.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](8a118287-b26e-4975-b652-72dc796ab3ee.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](8c892a0f-9966-4e79-a6fb-d9e2156ef292.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](8d2b76e7-4450-4859-8128-866bc7cbfb90.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](9622a9c4-a5b7-48bc-bb9f-e35742182d4f.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](98a2006f-8ee7-4008-a5b5-2a143ebcaefb.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](9a72f956-27da-4d86-98c5-fca012308025.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](9fc8636e-cbe8-45e5-8c80-ddaea303c5b9.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](a043a9d2-14a1-422c-9ce6-5b429e0e92dc.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](a43a1bc7-d254-463d-945c-354c9770bf41.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](a4e6d871-a441-48ea-9f4f-588f8d9decb0.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](a69e3006-5190-431e-84b1-117738dad752.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](aeba85a6-7059-4de7-ac49-13c640ff651d.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](aec9f62c-f13a-41d8-8035-c5f03863588f.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](b4c6d2bc-ab38-432e-8f2c-21ca6a749d1c.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](c524f88b-a346-4351-809b-2cc121d39bc7.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](c8a44f97-09fc-4518-99e7-45ce83861bec.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](d0155825-d595-457a-a188-4282fad3dd81.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](d3fdbdfe-d007-4591-a924-1ef38d5278b7.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](dcb3bba1-dcfe-4eb0-8b99-5f8af7e6b0ae.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](dff9880a-5323-4caf-b614-adcb5d0c4c29.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](eda94e52-d6fc-4ea4-9d0e-4238daf479df.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](edb76f30-67c2-41d7-8974-7724481adf0f.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](f071b8c4-1ef7-4f75-bc22-c29ec8f06e62.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](f9b20cbe-ab97-4884-9037-087cdd14bcc7.md) · *ft*
 - [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](ff5376d4-ec32-40f1-b46f-55f6c4115b28.md) · *ft*
+- [Europe reacts to Greenland threats as it happened: Denmark deploys more troops as economists warn of growth hit](ffefa0a2-1c74-4b1b-93b6-801a68d6c87c.md) · *ft*
+- [WHSmith appoints Leo Quinn as executive chair](29e8e80f-c64c-4d99-a717-6c7f914227f0.md) · *ft*
 - [Will it be another plane weird UK inflation print?](fdadad68-92be-45fb-a575-42b139ec76fc.md) · *alphaville*
+- [Japan’s Sanae Takaichi calls snap election for February 8 in bid for ‘major policy change’](5d6de78f-10a0-4883-8437-c05b9562ab37.md) · *ft*
+- [Spain train crash kills at least 39 and injures more than 150](59396758-a000-4ffc-afdd-2868e454fbcf.md) · *ft*
 - [Donald Trump links Greenland pursuit to failure to win Nobel Prize](ff647840-3d00-45d1-a5b2-6f0a926a9b6c.md) · *ft*
 - [Defence policy falters when given the wrong prompt](5abaa9fa-b872-48e4-9c11-b942dcc4347d.md) · *ft*
 - [IMF warns global economic resilience at risk if AI falters](2af4d92a-452c-4d35-ab55-3afce930f98a.md) · *technology*
 - [Private equity group CVC strikes $3.5bn partnership with US insurer AIG](3da99a61-da4d-4d39-a051-8eab313ac5f1.md) · *markets*
 - [Trump has invited Putin to join ‘Board of Peace’, Kremlin says](4b163bdc-cfec-4971-b527-38b752ee3954.md) · *ft*
 - [Student loan reforms risk hit to US university tuition revenue](9b5273e0-f555-42bf-bfda-0b04e0f05015.md) · *ft*
+- [Starmer says he does not think Donald Trump would use military force to seize Greenland](0c7e13f7-b0ba-4bef-a255-a3902ed55142.md) · *ft*
 - [Could Europe really leverage its $12.6tn pile of US assets?](beeaf869-ca12-4178-95a1-bfb69ee27ae4.md) · *alphaville*
+- [What would EU’s €93bn retaliatory tariffs against US cover?](fb6089a1-77bd-4785-b54e-d9ec9a93cffd.md) · *ft*
 - [Prince Harry accuses Daily Mail of ‘terrifying’ privacy intrusion in phone hacking trial](33d56ce5-b563-477e-ac8e-7a969a08c801.md) · *ft*
+- [Lawyers are ‘endangered’ in Donald Trump’s America, international group warns](cf5d1556-b2c3-454a-94f5-ddcf48f72a0c.md) · *ft*
+- [What are the big hits at LVMH watch week?](52344709-4fdd-4d5e-89ea-df3556c759db.md) · *ft*
+- [A$AP Rocky: Don’t Be Dumb — superstar disrupter delivers madcap sprawl of an album](141a0deb-fc38-4d90-9bea-eadde1c1d3df.md) · *ft*
 - [A trade war over Greenland won’t guarantee victory in the wider battle](7033459b-6dd8-4f46-84e8-bbbd8ec6bd94.md) · *ft*
+- [New US tariffs threaten European growth outlook](0a319e61-1b98-4f4b-88c2-b17a49405d5c.md) · *ft*
+- [French PM to extend tax on big companies to appease the left](3cf93b31-518a-4a5b-893a-e8dca39e5096.md) · *ft*
+- [The great oil head fake](3c7830fc-9649-4e29-b992-f99c6edadaca.md) · *markets*
+- [Trump’s Arctic ambitions torch the most important US asset](9f7361f4-e88a-40f5-a0b4-05a33b237e29.md) · *markets*
+- [Zurich goes public with £7.7bn bid for UK insurer Beazley](dab5a3b3-787c-4436-a83a-fc6f9d5bda9b.md) · *ft*
+- [French government seeks €95mn in damages from Greybull over steel plant collapse](0c14987f-e559-44d8-b547-7996f78c94a5.md) · *ft*
+- [Germany opens €3bn electric vehicle support scheme to Chinese automakers](6ce89cf8-83fd-4e05-ae14-8a396df07df0.md) · *ft*
+- [Occupied America](1a19b027-6b24-4848-8f5f-39bbda229d91.md) · *ft*
 - [Dollar slips as Donald Trump’s Greenland threats reawaken ‘sell America’ fears](4e5440f3-e0e8-44c1-83b4-a7a131647278.md) · *equities*
 - [When should senior drivers no longer get behind the wheel?](ad8c6171-8775-4934-a40a-2153f02938c7.md) · *ft*
 - [Far-right Israeli minister attacks Trump’s plan for postwar Gaza](dccdd0b2-430b-4db6-9f21-00eeaf5ea633.md) · *ft*
+- [Europe’s rightwing parties squirm as Trump threatens tariffs](d41c5eb5-4ec7-431d-ab16-bdc8ac9cc67c.md) · *ft*
 - [If fielding one bid is tough, try fielding 12](82ff61cc-612a-4c39-af8e-3e9a4e3587f9.md) · *lex*
 - [Combating disinformation must not be confused with censorship](c0f705d0-9368-48b7-a6bc-13e6d4a2c9e4.md) · *technology*
+- [‘Chess Wimbledon’ opens with game blunders and an environmental protest](59316a11-c163-47fd-aa54-f68a60ce732c.md) · *ft*
+- [Woolf Works review — Wayne McGregor’s lyrical triptych still dazzles](fe5261cf-6723-4a82-b60f-e438d9d375a0.md) · *ft*
+- [End the ‘psychodrama’, Kemi Badenoch tells Tory MPs after defections to Reform](121a1b0b-7e6e-4457-9123-6c7e203f446f.md) · *ft*
 - [From ‘Taco’ to the ‘Donroe doctrine’: a year of Trump 2.0](e12c51d8-1208-4248-8775-e5cbf2298d19.md) · *ft*
+- [A Knight of the Seven Kingdoms TV review — Westeros rediscovers its sense of fun](2fcd11f5-7f6e-4b58-a532-56081fc1a3fb.md) · *ft*
 - [Amazon gets a dressing down in luxury store Saks’ bankruptcy](e70b78ef-8d57-43ca-9f3f-c37f65147a9d.md) · *lex*
 - [UK government to take £25mn stake in Octopus Energy’s tech arm Kraken](6d29dab0-c18d-4244-ba89-c5a4bb40e516.md) · *technology*
+- [Italian fashion designer Valentino dies aged 93](6bc44647-7eeb-4f1b-9b44-295ecdd1002d.md) · *ft*
+- [Croatian central bank governor elected ECB’s second-in-command](25fa0397-70d3-47a0-85e8-eda2f495378d.md) · *ft*
+- [Danish troops land in Greenland as tensions rise](1ef936c1-43c5-4166-96f3-8876346ccaaa.md) · *ft*
 - [And the charts quiz winner isn’t…](b48a0e01-ca6c-4b06-b48e-c766049cd701.md) · *alphaville*
 - [How to talk Trump down from his Greenland blackmail](9491690c-1ba6-4b2a-898c-d385d3843878.md) · *ft-view*
 - [Bad news: Zurich’s Beazley bid is a symptom of London getting cleaner](8e714c91-feab-4516-9191-8fdcfa5a8c1d.md) · *alphaville*
+- [UK set to approve Chinese ‘mega’ embassy after inclusion of security measures](74270ef7-a1f1-4f19-b3aa-3a0ff2a63986.md) · *ft*
+- [FirstFT: Trump doubles down on his Greenland comments](8c2c9704-5558-4ba5-a648-af231aa93e5b.md) · *martin-wolf*
 - [UK government considers social media ban for children](15298c8c-d937-419c-8c9d-191589302704.md) · *technology*
+- [Subscribe to the Financial Times](29766349-1aa3-4eea-b453-e7488acf3155.md) · *ft*

@@ -1,34 +1,53 @@
 # 2025-11-30
 
-30 articles · [November 2025](../README.md)
+49 articles · [November 2025](../README.md)
 
 - [Sunday Number 121: News Puzzle](bf97749c-d76f-44da-b681-75dad1a214df.md) · *ft*
 - [School IB psychology class: Fathers and sons — a two-minute television fable](b4c8e35e-da2e-4324-864e-4540fab12f54.md) · *ft*
+- [China services activity hits 3-year low while factory slump persists](d6470584-f019-499c-bd27-839d2373f7f6.md) · *ft*
 - [The Wolf-Krugman Exchange: Trump’s ‘vibecession’](4c1b5c84-b4c8-47ad-9673-1c3452504124.md) · *ft*
+- [My Generation — how the Queen Mother inspired one of pop’s great youth-rebellion anthems](8eb5a028-78f6-41e4-9134-6236562a46f4.md) · *ft*
 - [Why the influencer economy deserves its fan club](551d1261-d1dc-4dc0-a530-559e48aaf944.md) · *lex*
 - [19 ways to fake it through winter](80fbe580-3ab2-413f-8093-bc9ca49bbb3d.md) · *ft*
+- [Trump is driving Africa to ‘look inwards’ for growth, trade bank says](86e973c8-6254-4027-9572-5a9fb59b85e8.md) · *ft*
 - [How time became money: clocks, capitalism and wealth](696d9ced-9022-49bc-9cd9-501fce897146.md) · *technology*
 - [Logitech CEO: ‘The mouse built this house’](ceab860d-92ff-45ab-9d94-3acd293a8627.md) · *technology*
+- [Morgan Stanley and Goldman dominate Hong Kong equity deals](58155300-5c0d-47ce-90fa-2350cd43ffff.md) · *markets*
 - [Infrastructure investors push for deals with big oil and gas groups](2b9b9061-0a25-4c78-ba4d-7a26a8ab2859.md) · *markets*
+- [A Cornish treasure chest of modern British art](fb00c148-393e-4354-87fa-facdd42efaf6.md) · *ft*
+- [What stand-up comedy taught me about work](d0096b29-af48-493c-aa91-d3627cd6113f.md) · *ft*
 - [Health minister says UK should cash in on NHS patient data](0531e76b-a800-450f-8a10-ac5ada1b2695.md) · *technology*
 - [Could the ‘JFK model’ keep down the cost of Heathrow’s third runway?](91dc5476-027a-452f-a58a-e7ab7e26136b.md) · *ft*
 - [Hondurans vote in tense election as Trump says ‘democracy is on trial’](9adcdee7-d1e9-40d9-a048-57040476a0a2.md) · *ft*
+- [Auto industry braces for EU’s ‘backdoor ban’ on petrol vehicles in 2030](4848a56e-a7a9-4219-8d47-194c44da6a28.md) · *ft*
 - [Leave me alone, AI](1e93adc5-4186-4775-a289-d684865da2ce.md) · *technology*
 - [Insurer pulls back from cyber market amid rising hacks and price war](2305872e-383e-4063-93f3-864b06663a77.md) · *technology*
 - [Swiss voters reject 50% inheritance tax for super-rich](f03fdcf8-d032-40ef-9ea1-ff32c182df8a.md) · *ft*
 - [OpenAI’s lead under pressure as rivals start to close the gap](8881062d-ff4f-4454-8e9d-d992e8e2c4e3.md) · *technology*
+- [German Mittelstand in turmoil after breaking taboo on meeting far right](9c2f73bc-47fb-4d4a-b92e-cafddd4d8f09.md) · *ft*
 - [Companies swamped by 3,000 hours of paperwork to tap EU climate funds](07970763-ad7a-452a-b3f5-82d6d3939ada.md) · *ft*
 - [Doge, crypto and the end of the lol era](80e4c6f2-faa5-491e-a12c-4ab65cc7eb82.md) · *markets*
 - [Keir Starmer to defend Budget after Rachel Reeves accused of misleading public](980ae0f2-2de9-4bb3-bd4f-d43877c32109.md) · *ft*
+- [‘A full-blown crisis’: Americans brace for a surge in healthcare costs](beec76df-8e6d-4238-bae2-e51683b62aa4.md) · *ft*
 - [Europe needs a plan for decoupling from America](89f172bb-0d60-47b0-ae56-853d25c52db8.md) · *ft*
+- [How sticky is US inflation?](1463ecee-869a-4728-b992-c43c3f443382.md) · *ft*
+- [Labour has already broken its manifesto commitments](8911169a-ccad-4f8a-ae92-963cca775f6d.md) · *ft*
+- [Ukraine says it held ‘difficult but productive’ talks with US on peace plan](feea78a5-364a-4296-895b-a68323fe4944.md) · *ft*
 - [Tom Stoppard, playwright, 1937-2025](e8aa4c33-83f8-46b1-a957-38a4ace79e62.md) · *ft*
 - [The EU should play its Russian assets card](7c1e68dc-305d-4d5b-b68f-e48c46827328.md) · *ft-view*
+- [Benjamin Netanyahu asks Israeli president for pardon to end corruption case](800512dc-ebc1-4fee-b6cd-0e65bbd62dea.md) · *ft*
+- [Hong Kong fire death toll rises to 146 as China authorities warn over unrest](d2e63f8c-1cd4-4b6d-bfda-5eaa7414e929.md) · *ft*
+- [Airlines avert travel chaos after rushing to install software fix on A320 jets](c6ffce7b-872d-449c-b8a9-d1c1c4b1c9ea.md) · *ft*
 - [AI doesn’t add up if you neglect the mathematicians](b05318d1-12e5-49f1-9950-47e8b0f809ae.md) · *technology*
 - [US strike on Venezuelan vessel could be war crime, say lawmakers](16a45061-99a6-4db3-a361-6d960d32335c.md) · *ft*
 - [UK party co-founded by Jeremy Corbyn decides to keep Your Party name](95a468f1-50a3-48e9-8c56-bc194965b671.md) · *ft*
 - [Accenture dubs its 800,000 staff ‘reinventors’ as it adapts to AI](668944f0-4fb5-4d0a-a86a-93a0ffd0e57e.md) · *ft*
 - [Rubio faces a Nato grilling on Ukraine-Russia peace talks](aed5efc1-85dc-4467-90ea-5b4c08582a46.md) · *ft*
 - [Nato considers being ‘more aggressive’ against Russia’s hybrid warfare](dbd93caa-3c62-48bb-9eba-08c25f31ab02.md) · *technology*
+- [School IB business management class: How Warhammer won](72297bf5-02e8-4295-a087-3b47265bb396.md) · *ft*
+- [School economics class. A tax on ambition: what Gen Z thinks of the Budget](81c074c9-3118-4d33-9972-e2f1f4252ba5.md) · *ft*
 - [School IB economics: Saudi Arabia plans new alcohol shops to woo foreigners](ea35759c-495d-4575-8315-ae50cdc77cd3.md) · *ft*
+- [FirstFT: Market sell-off marks start of a new month](16372ac3-303d-473e-bb13-8918a0dca2f3.md) · *ft*
+- [Starmer launches fresh push for welfare spending reform](1794e059-71e4-4159-be4b-902a20a1bec6.md) · *ft*
 - [Business school professors’ picks](f9f2cb7e-1012-4108-81dd-dfe698ac129b.md) · *ft*
 - [Paddington The Musical brings the stowaway bear gorgeously to life — review](aeec46f3-406c-4b39-bf9f-e5deb3b2df77.md) · *ft*

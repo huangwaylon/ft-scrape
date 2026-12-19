@@ -1,6 +1,6 @@
 # 2025-09-21
 
-41 articles · [September 2025](../README.md)
+43 articles · [September 2025](../README.md)
 
 - [US High School Economics class: Iran proposes slashing zeros from currency after decades of decline](f8245086-33a8-45ab-9ac7-d49b08cfb760.md) · *ft*
 - [School politics class: Tory MP Danny Kruger defects to Reform UK](d64acb4b-6496-4a19-9eab-db1b2ecadc09.md) · *ft*
@@ -39,7 +39,9 @@
 - [Ed Davey appeals to business to help halt the rise of Reform UK](f02f1e4f-6dc2-495d-8ff4-5d1350670280.md) · *ft*
 - [Starmer, Macron and Trump prepare for high drama at the UN](a22a4158-1335-49fe-8565-35d2396f3b12.md) · *ft*
 - [Donald Trump hails Charlie Kirk as conservative ‘martyr’ in memorial service](146850b0-b297-4d24-85f6-495a68a9912c.md) · *ft*
+- [Trump’s H-1B visa fee to hit US employers with $14bn annual bill](c51fc02c-0859-4908-9c3d-c3c1d12550c4.md) · *ft*
 - [Gatwick ‘very committed’ to second runway after £2.2bn plan is approved](2e7eeb60-5c6e-4866-b849-b4e312aa93b8.md) · *ft*
 - [Murdochs and Michael Dell part of TikTok buyer group, says Trump](a6e8b916-6c63-42c0-8dc3-d2956746d22b.md) · *technology*
 - [FirstFT: Confusion after White House makes changes to work visas](711b5eed-ad3e-41f9-80c9-c50176d22f8d.md) · *ft*
 - [FT Crossword: Number 18,167](dea8a619-42fe-4341-8140-2d94ba9c472f.md) · *ft*
+- [NHS hospital productivity rebounds in boost for Rachel Reeves’ spending plans](b83a5d27-3f60-44c8-9b0f-24b40178daef.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-10-14
 
-134 articles · [October 2025](../README.md)
+138 articles · [October 2025](../README.md)
 
 - [Macron appoints Sébastien Lecornu as PM — again](a9cd3a54-3b5b-4f75-b454-b2ba9ef468d9.md) · *ft*
 - [India to ease rules for diaspora investments in stocks](a02a1101-fe6c-4f0e-b457-13db1f1c86cb.md) · *ft*
@@ -33,6 +33,7 @@
 - [Founder at centre of $12bn First Brands storm resigns](a13c70e9-ca96-4d3c-8967-c90179176d57.md) · *ft*
 - [Scott Bessent slams China: ‘They want to pull everybody else down with them’](fbc5f7bc-b36c-4a12-9c5e-a3f0c19aad12.md) · *ft*
 - [Letter: A return to Conservative principles can win elections](837e69b5-2f89-4fe7-a52a-9d060b33c334.md) · *ft*
+- [Letter: Sticking with Badenoch](8a308a4f-4d0b-434c-8744-87d161213acd.md) · *ft*
 - [Letter: Davos must open doors to those forging new economy](72738165-9c01-49bd-bb9d-9f3f7cc66305.md) · *ft*
 - [Letter: Banx’s Chicago cartoon elicits laughter then sadness](6d50630c-eb62-4bdc-822a-d1db2714a8f1.md) · *ft*
 - [Letter: Why tariffs are no cure for the US trade deficit](9e30c668-34ff-4b3b-8888-2c12de68261b.md) · *ft*
@@ -62,6 +63,7 @@
 - [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](410e6e1e-d66b-498e-b515-56ee901ce2dc.md) · *ft*
 - [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](45596024-ce0e-4259-9c40-5481b6413cf2.md) · *ft*
 - [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](45d48f24-779b-4203-8424-b28f53789aad.md) · *ft*
+- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](5995d31f-819c-467f-baa8-229c6cadcec0.md) · *ft*
 - [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](59b50713-dddd-441d-b040-f215f259ede8.md) · *ft*
 - [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](626722ed-2da8-4be8-ae85-cfded6704edc.md) · *ft*
 - [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](69eaf7e4-8ad6-4530-a090-69b51141558f.md) · *ft*
@@ -90,6 +92,7 @@
 - [Jean Nouvel’s new Fondation Cartier is a subversive vision of a museum](8156f5df-55ac-431e-81d4-76b03a7f0bbc.md) · *ft*
 - [Archie Norman to stay at Marks and Spencer until 2029](dc463d0f-db02-4338-9cd3-4409e30badba.md) · *ft*
 - [UK toughens English language rules for immigrants](ea3f4c73-593b-4829-a5ec-671fb2c6cc3b.md) · *ft*
+- [US-China déjà vu all over again](73434f3d-6698-4e19-917d-94bb106907a9.md) · *ft*
 - [EU fines Gucci, Chloé and Loewe €157mn for price fixing](dbf0cf1b-64d8-4851-a1c1-29137b043c7a.md) · *ft*
 - [Italy defeat Israel 3-0 in tense football World Cup qualifier](22c09a7c-a9b3-4fee-a4f4-1e6890fd5ae8.md) · *ft*
 - [English National Opera’s Albert Herring delights in Britten’s quick-witted music — review](9d81b456-7224-4c91-9ed3-3728e5157b75.md) · *ft*
@@ -135,4 +138,5 @@
 - [Glass Lewis to end benchmark voting recommendations on proxy issues](7860f94c-7b1c-49c9-9f4c-a561ee39ee31.md) · *markets*
 - [FirstFT: Top financiers warn of eroding lending standards](8f3f0259-c854-440c-bdf9-405744c68abd.md) · *martin-wolf*
 - [Donald Trump says US support for Argentina is ‘gone’ if Javier Milei suffers election losses](c1cfe06b-5b57-4ffd-97b4-46d7faeb8185.md) · *ft*
+- [FT Crossword: Number 18,187](84c9dfde-2d89-45a3-a3c4-8d7d094ebb7c.md) · *ft*
 - [UK employers cut graduate hiring for second consecutive year, survey finds](149a50ee-0d3f-4d51-ab87-3b0430aa9df3.md) · *ft*

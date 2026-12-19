@@ -1,27 +1,52 @@
 # 2025-11-06
 
-101 articles · [November 2025](../README.md)
+182 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,206](76a36d87-1704-435d-8fc2-8648beaf61b4.md) · *ft*
 - [UK minister says ‘lessons learned’ after Ajax armoured vehicle declared safe](26ab4928-8af2-4316-826c-cb8b551eba23.md) · *ft*
+- [Number of unfilled primary school places in England hits record high](9be6a075-ef7d-4a66-9a2b-2f97373f4d63.md) · *ft*
+- [More prisoners on the run after mistaken release](f27edf3f-1ca8-47a6-bb5b-7672c304e999.md) · *ft*
+- [Letter: Unseemly land grab is crypto’s Halloween fright](a6d4a81a-88d7-429e-989b-f533cdde3a64.md) · *ft*
 - [Letter: What Gulliver discovered about perils of immortality](cc17ab59-b478-4f1e-9f1b-1b8239e3dd4b.md) · *ft*
+- [Letter: The late Queen’s wise words](b16cc3d9-7400-4a53-bc8b-539a287846d2.md) · *ft*
 - [Letter: The ‘can-do’ confidence in evidence at Sizewell C](49a2c06d-7678-4acc-9424-94f34d193d41.md) · *ft*
 - [Letter: Memories of the British Council library in old Mumbai](d083212b-0833-4d5c-bc10-80d97f091b14.md) · *ft*
+- [Reeves poised to unveil Budget plan for EV drivers to pay per mile charges](9f90dee4-8afc-4623-90e9-bc5252874849.md) · *ft*
 - [Transcript: Supreme Court questions emergency Trump tariffs](63836d7e-33c4-41fb-9af3-4fde38968546.md) · *ft*
 - [Donald Trump and autocracy in America](4bbfbfe8-f0fc-4242-a5c8-7f37f4d012a9.md) · *ft*
+- [Trump’s diversity retreat leaves European companies walking a tightrope](6fd88ef7-e378-400c-9a92-47090c375535.md) · *ft*
 - [Backlash leaves diversity executives facing career uncertainty](21c21cd2-4bb3-4e02-9dc8-d2849ca61457.md) · *ft*
+- [Investors back European resistance to Trump’s attack on DEI](15f6f58a-f38a-4e46-ace8-c62422bda9a4.md) · *ft*
 - [DEI isn’t dead, it’s just reincarnating](307c3919-3880-4019-8b20-4d7b07496e43.md) · *ft*
+- [Out of Hitler’s Shadow by Tobias Straumann — from write-off to take-off](020cb658-58ce-4021-b352-c2afef8948cc.md) · *ft*
+- [Small but perfectly formed: the timber-lined flat that’s an experimental ‘test bed’](e6eb8b51-ef19-428a-851b-75959333914d.md) · *ft*
+- [Europe should learn from Italy](1a1f0646-55a0-49ea-a959-fcfd1b1d26b8.md) · *markets*
 - [Why Latin America can’t quit oil](f85a5c80-6a06-4883-b784-223af5467f36.md) · *markets*
 - [Zalando’s diversity and inclusion advances are by design](48822628-705d-4412-820f-dedcaef6f27c.md) · *ft*
+- [GSK’s retreat on diversity targets felt by employees](6eebacba-b108-4237-bcce-cce196fc94ba.md) · *ft*
 - [London should embrace its status as a haven for dull IPOs](0a916a58-a99b-46d5-9b70-76c6d0ac5c27.md) · *equities*
+- [Vedanta shifts copper mines to US entity to tap Trump mining push](a841ea4c-4af6-4b71-af7d-3bce45e4c86d.md) · *markets*
 - [Are bubbles good, actually?](e860d0b3-1b06-40fb-ae0a-0070a4f5e4bb.md) · *technology*
 - [Postcard from Manchester: a Landmark Trust retreat at the heart of railway history](364c335c-4e72-4498-9b49-8c83ae31396f.md) · *ft*
+- [Uptown dunk: Zürich’s top fondue spots](eb0eb3bc-c86a-4773-897f-cb30a36d3f2c.md) · *ft*
+- [This season’s high jewellery is lush, plush and extra-bold](db87a097-c4a2-4d75-a995-e60008e966d9.md) · *ft*
+- [Leverage creeps into gilts market as insurers seek to boost returns](427aaaa7-4ded-44c1-97ff-7c4a253bc15f.md) · *markets*
+- [KPMG axes ‘busy season’ overtime pay for junior auditors](4831e9ea-62b6-4413-9594-92db9a2ccada.md) · *ft*
 - [China’s flying taxi leader aims to launch airport services within 3 years](c0f8fbc4-32fa-4ab3-94aa-0e8f73c67f95.md) · *technology*
 - [Javier Milei defies calls to float Argentine peso freely](b22f4076-3cb9-400c-98b3-071058219b9a.md) · *markets*
+- [Japan’s adventures in Trump’s irrational-rational land](5a467411-c78d-4f08-a378-e5bcc03f5522.md) · *ft*
+- [US adds ‘poison pills’ to Asia trade pacts to counter China](73f2dc53-b222-4244-b503-ef00e31b501e.md) · *ft*
 - [Rosalía: Lux album review — a daring journey from the rave to the opera house](8e0319e2-88db-4bb3-b268-9beba215dc47.md) · *ft*
 - [Switzerland is crossing the crypto Rubicon](636531c8-89e9-489d-8de8-84ce43128955.md) · *markets*
+- [RedBird taps Apollo to fund £500mn Telegraph takeover](856e3101-75e1-44e9-ad44-4db4940b171a.md) · *markets*
+- [Think-tank linked to Reform UK says Britain is heading for debt crisis](db1e5232-46c3-49a8-b725-2615c8fb1196.md) · *ft*
+- [The UK breakthrough fuelling a $10bn bidding war](e3eb6c9a-71f2-46fc-a157-6d632e77b834.md) · *ft*
 - [Santander to appoint insider as next UK boss](ac97cfce-064b-43a9-80ff-9b11131fa2bb.md) · *ft*
+- [Supreme Court questions emergency Trump tariffs](c11dc533-c934-4321-b819-855ff7882ed4.md) · *ft*
 - [Shares in rival robotaxi start-ups tank after Hong Kong listings](01214cfd-4583-4e83-b411-bd955be58bb0.md) · *equities*
+- [The inevitable politics of ending quantitative tightening](112c462c-7793-43a8-9383-adbcb588d6d2.md) · *markets*
+- [China borrows as cheaply as US in dollar bond market](e8571c4d-de75-444b-a946-38de43e687e2.md) · *markets*
+- [Transcript: Donald Trump and autocracy in America](2e80bb6e-d1d5-4605-a4f0-39dfb1d49c69.md) · *ft*
 - [Brussels tweaks budget overhaul in bid to stave off parliament rebellion](4e01edbb-40c3-47d2-b8db-5185e2816250.md) · *ft*
 - [Singapore bank sets aside record $470mn provision for Hong Kong property loans](275e8716-8f03-419a-94b3-bcc402939e20.md) · *ft*
 - [Why the Fed’s balance sheet may grow again](3cd43bba-35ca-4b23-8c1c-c8aa1824f341.md) · *unhedged*
@@ -33,38 +58,69 @@
 - [AI pioneers claim human-level general intelligence is already here](5f2f411c-3600-483b-bee8-4f06473ecdc0.md) · *technology*
 - [Wood Group shares jump after five-month suspension ends](a8dba7d6-6301-4b32-bb69-b36e909d086b.md) · *ft*
 - [Modest pay growth unlikely to shift the dial on Bank of Japan rate rises](932cf850-2283-4805-a50a-0bbcc25632d6.md) · *ft*
+- [Why Rachel Reeves won’t raise income tax](54803787-c454-433e-b03a-96fc95805d90.md) · *ft*
 - [Utah’s First Brands whale even leased the office furniture](b49270da-91bf-47f3-8f2d-c065c3400bf9.md) · *alphaville*
+- [China ‘stability’ buoys global trade as Maersk defies Trump tariff fears](cbacc9e8-d918-4e2d-aed5-f9f105f35567.md) · *ft*
+- [JPMorgan hit with record fine from German finance watchdog](fd511cbc-d04f-43ea-aa15-e17ef96803af.md) · *markets*
 - [UK construction activity falls at fastest pace for 5 years](8416d37d-f37b-4fea-8b3a-f8b62ec07872.md) · *ft*
 - [Accounting firm BDO and two former partners fined £6mn for misconduct](0d8f8431-f5ba-4df3-98e4-c9ba3df90ddc.md) · *ft*
 - [What makes a bad book](a5751c25-07f6-41bc-9ff3-3e7a9fe407a2.md) · *ft*
+- [With Knives Out, Daryl McCormack has made the cut](2ca46126-709a-43a8-96e0-a47687da1bd3.md) · *ft*
 - [The US can’t force Asian countries into its trade camp](62e54b1e-1558-4692-b825-c4a6d08f8bc4.md) · *ft*
 - [The quest for an anti-Trumpian economic consensus](f990f9ad-d4e9-4b28-b010-db9f65785681.md) · *ft*
+- [Brussels opens probe into Deutsche Börse and Nasdaq over derivatives](dbe8d247-cf84-4cb9-9921-16ef0778be2a.md) · *markets*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](10884220-1f6d-48d9-9e9d-134d46c73e46.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](1bec2d64-3d14-4d3c-b388-647cd804f36a.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](1d5a5dda-bb0e-4ece-8a83-a1730d43f493.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](240dad3d-01c2-4937-9034-fbeca63f5907.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](262bb388-af24-445f-966b-b543ea5059dc.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](294a293b-7e27-4ef7-9746-bd395b34bc72.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](29a53953-e7b9-4192-b730-47475d0e2fa4.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](2c921f4c-f4ba-4a6e-be64-ea2b23e9df84.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](2d261918-f383-4eb0-843d-a519e313055b.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](2ed70bce-c9bb-47ef-ae8d-4282082042fc.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](34a7d02c-fadf-43f4-94d7-d9b1d9800d8e.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](39de0c52-f681-4148-b290-3bb0ea5e6b4f.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](3cee114b-9471-4246-86b1-99e7c53b0aae.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](3f28b178-bcda-4ad3-b2e7-3ff6bf7419c5.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](49261840-2346-4cee-a25b-81560c99251b.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](4bae88e9-4bee-4384-8fe5-50cbfdbbfec5.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](4e49409c-1ee6-4572-9690-5a954dc05d34.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](50a2df67-c1f3-42ac-a36c-29cbe03ab078.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](556b2eb5-199c-4419-9bae-05dbf10a8d1c.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](62b82a92-da3e-4bcc-8483-89cc726c6d7f.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](63087dac-7d89-41f6-a420-0846b3612c92.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](6332126e-a6dd-43d7-9b71-43753c61e890.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](69f0c5f7-f214-43a5-9679-da6f9e221636.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](6dbdff19-c158-455f-a61b-1e903e370675.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](774a0223-912d-4008-a9d2-15fbea2a0b09.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](818206ab-b77c-4f57-b492-50badcda4e9e.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](88ec2a53-7c46-4f04-88ee-d427735e83d3.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](89e62936-61db-4612-b142-14264831eab3.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](9558b6ff-3fa9-4da9-80bb-67be07e1f153.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](9f3ebd01-39b0-4023-b32e-c389e5a4106e.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](a0941827-3e40-4a95-b926-47c5102d3edb.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](a1012b62-56ce-4ce8-a816-bd2cfbd39366.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](a2e061a8-fef9-4f5c-afab-51189fd2bb78.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](a8584548-7b1b-4985-bca0-7d02ff34bdb7.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](a8ae9520-8651-46b9-9f7e-e144db4cbd4c.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](ab8122f1-b691-42b0-b108-5bae6a7517df.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](b6c8a6c5-6572-40d5-bf5b-f419c23827ad.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](b9a705e2-457c-4b95-97c5-7fccd5b6e71c.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](bd6a8cc5-5ec5-4091-8bb4-ee8ba841520d.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](c504156f-ce44-4740-8b14-085270a91aae.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](c875b0b5-37d5-42c0-ad84-75e447af0afb.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](c8a8b479-9bde-4b79-ad16-e133b198dc44.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](d613fc80-6acb-4070-90d0-707e0aed2774.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](d7c6a4c1-bba0-400d-b558-9a2efe549812.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](e2ac485f-6bf9-4e5e-9fd9-7e9ac14cf4cd.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](e47c6434-1e24-44c0-81cd-3925b5af7374.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](eba57e08-b3d1-4290-81a3-69d4833ad7e1.md) · *ft*
 - [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](ed28c65d-be2a-4337-a7bc-653cd2c25ac9.md) · *ft*
+- [As it happened: BoE keeps rates on hold at 4% in knife-edge decision](f2ee75b1-888b-4717-b127-9fff2e551465.md) · *ft*
 - [Donald Trump steps up military threats against Nigeria over attacks on Christians](1d065078-d513-4547-b4f3-805ec17ee4cb.md) · *ft*
 - [Your next job interview could be a fantasy simulation](f9872b1a-5726-41fb-88e5-2ea870102b3b.md) · *technology*
+- [Die My Love film review — Jennifer Lawrence dazzles as a new mother on the edge of madness](ab442883-ea10-41c5-a8a6-c88b789b467b.md) · *ft*
 - [How virtual power plants could meet data centre energy demand](8eeb23ce-3588-4104-9fce-b5ff395e310b.md) · *ft*
 - [The Silver Book by Olivia Laing — love, illusion and Italy’s movie maestros](507b0d34-9a01-4a56-a5d4-f27609ffae80.md) · *ft*
 - [David Lammy under scrutiny over his account of accidental prisoner releases](1769a516-5d9e-4cb5-b6aa-e1ef2e3f8c93.md) · *ft*
@@ -75,31 +131,56 @@
 - [Somali pirates board first ship in 18 months](95a4250f-1a92-4f3b-82b5-1b21a4f2828e.md) · *ft*
 - [Life insurer Brighthouse agrees to $4.1bn takeover by Aquarian](253e930c-05b4-4a44-9136-126d49d434f7.md) · *markets*
 - [Louvre spent too much on art and not enough on security, audit finds](15f300e9-2f04-4885-8d81-40aaaab57423.md) · *ft*
+- [Air France-KLM profits fall despite Canadian booking boost](bbf1d833-9660-49ff-922e-baf06ff86c0f.md) · *ft*
 - [Crypto exchange Coinbase fined €21.5mn by Ireland’s central bank](21f15153-5f72-4860-97be-74b6c1ad0a60.md) · *markets*
 - [Carmakers slam UK’s plan for EV pay-per-mile tax](8c8552f2-13e3-417e-a90d-b55074f95fe6.md) · *ft*
 - [Tesla shareholders approve Elon Musk’s $1tn pay deal](47ac6557-7ded-4f63-a767-173459a4df68.md) · *technology*
 - [Donald Trump and Republicans react to ‘shocking’ election results](a2518def-9c44-47c9-aa07-5619e1d6d2cc.md) · *ft*
 - [‘Best way to describe the market is bonkers’](8e21d389-64bb-42cc-b52d-48203837979f.md) · *alphaville*
+- [It’s no surprise mistakes were made — prisons are in chaos](6d4920ba-c906-44fd-8efd-b0c49dd6b747.md) · *ft*
 - [Number of British workers underpaid by employers falls sharply](c3c682dc-fe73-42fe-aa55-86a0f6a5c4f8.md) · *ft*
+- [Nancy Pelosi to retire from politics](bc2c9e12-27fb-41c4-a406-b49e0a5b69c1.md) · *ft*
+- [Qatar to invest $30bn to build Egyptian beach resort](56b96511-5afe-4982-9dd0-0c86cbc6285d.md) · *ft*
 - [Baillie Gifford winner Helen Garner — ‘I’ve been walking around like a stunned mullet all day’](7c34728f-7e1f-43be-86d0-3ef413976a3c.md) · *ft*
+- [Bank of England keeps rates on hold at 4% in knife-edge decision](8ae7781b-729a-4226-aae3-4e70aebbe995.md) · *ft*
 - [Who’s right about AI: economists or technologists?](60dfa917-c5e6-4b9b-9cdb-a30692a29527.md) · *technology*
 - [Greece deepens US energy ties with first gas exploration deal in 40 years](a13acf49-c33c-474e-9f91-016fb49a1a9f.md) · *markets*
+- [FT quiz: the week in news](a7b98a6b-2a1d-46f4-be93-809210d971a4.md) · *ft*
+- [War is pushing us to a drug resistance tipping point](978b768c-ccd4-4770-b391-7026db423c1e.md) · *ft*
 - [Novo Nordisk challenges Pfizer to raise offer for obesity biotech](52216b29-9f22-4338-85a7-eacfc33103a1.md) · *ft*
+- [Germany’s Friedrich Merz backs protectionist measures on Chinese steel](a02d777d-be33-4b9b-87bd-7d7cd0b54763.md) · *ft*
 - [Force AI firms to buy nuclear-style insurance, says Yoshua Bengio](181f6706-1b23-4691-96bd-db3ae2e3e6bf.md) · *technology*
+- [UBS to liquidate funds with substantial First Brands exposure](4d413bd2-3daa-4ffd-983f-c58130adee99.md) · *ft*
 - [US stocks slide as tech jitters return](a05ce491-9b32-4de9-b878-b34805a861a3.md) · *equities*
+- [Mozart gets a reality TV makeover in La Scala’s Così fan tutte — review](a2bd1cf7-2ec9-4928-92ed-8e807627ea3b.md) · *ft*
 - [The Choral film review — Ralph Fiennes leads an immaculate cast in wartime choir drama](2c667901-ac23-489c-a28c-d38636883b5b.md) · *ft*
 - [Train Dreams film review — Joel Edgerton and Felicity Jones in a lyrical tale of rural American striving](e958c682-ef34-406e-aaae-d24191b48143.md) · *ft*
 - [Anemone film review — Daniel Day-Lewis’s magnetism can’t save his son’s directorial debut](4a590ff8-3153-400e-985e-965200af7614.md) · *ft*
 - [The Marbles film review — documentary puts Parthenon sculptures under scrutiny](60e8b7f0-9547-4c9f-bcd5-06739159267f.md) · *ft*
+- [US to slash prices of obesity drugs offered on Trump website](6cff3b48-2b00-4845-9987-1f05d0f0d156.md) · *ft*
 - [Fried chicken wars shake up fast-food pecking order](76696ef0-eef2-4d82-9285-191b18c54a16.md) · *lex*
+- [Bankers see off Chancellor’s raid but remain vigilant](3dc717f1-0ef9-479c-9c25-6137d75b746c.md) · *ft*
+- [Trump cannot manifest Middle East peace](50055f82-b483-4927-bda5-d4ba1f4c8b68.md) · *ft*
 - [Why are people being mean about Egan-Jones?](cf2aa75c-96b4-4212-80c4-bd8968087936.md) · *alphaville*
+- [Ukraine fails to secure restructuring of controversial growth-linked bonds](235dd15c-f51f-4a80-9946-a01294a9d26c.md) · *markets*
 - [US adds silver and copper to ‘critical minerals’ list](446ebefe-1b8e-4e2d-9bff-6110fcac2dfc.md) · *markets*
+- [Deputy Labour leader says party must keep its promises on tax](6edab41f-5fc9-4a1f-b6e2-cc532252555c.md) · *ft*
 - [Sequoia’s shake-up may be a VC turning point](1d8f4e92-bda6-4bc6-8aa6-3315b416b053.md) · *technology*
+- [Ukraine jails Russian soldier for life for executing prisoner of war](0ae0d496-b1c3-43c8-85ea-74a6996059e5.md) · *ft*
 - [A horrific massacre in Sudan](9472414f-0a42-4bdb-8195-f423354ac22e.md) · *ft-view*
 - [A good boss is hard to find when industry dynamics reverse](fa2215f4-50b2-4c33-991b-415db346d872.md) · *lex*
+- [Israel carries out wave of strikes on Lebanon](d8bbd5d1-b72e-4803-bf29-b42f81ab7a34.md) · *ft*
+- [Rachel Reeves considers less dramatic cut to cash Isa allowance](289775ee-d2ec-434f-8989-f37232dac60c.md) · *ft*
+- [Sky in talks to buy ITV television business for £1.6bn](1dc356c0-4eb5-42ea-9a7b-8b579de01892.md) · *ft*
+- [UK interest rates coming closer to levelling out, BoE governor says](f81ae052-9723-45b3-a026-9ae5d79d2363.md) · *ft*
 - [Messina Group seeks to sell stake in lobbying firm co-founded by Peter Mandelson](658079a2-41c5-414f-b36b-218b3451aef3.md) · *ft*
+- [Global divisions over Trump-led fossil fuel push laid bare at climate leaders’ meeting](f9be2788-26f5-49bb-b9db-1bebf23cf47d.md) · *ft*
 - [DIY data](e0680faf-bdf6-4738-9b78-c723002cf2e2.md) · *ft*
+- [FirstFT: EU to water down AI law after pressure from US](c853a7b3-9e62-4c27-a514-c607cda0c65e.md) · *gillian-tett*
+- [Germany moves to strip Dutch shipbuilder of lead role on warship project](04b4372c-d2a1-4791-9855-461326f889a2.md) · *ft*
 - [Sam Altman says OpenAI is not ‘trying to become too big to fail’](5835a5a3-36db-41d7-9944-d9823dbdffc5.md) · *technology*
+- [Solar power producer Pine Gate blames Trump’s cuts in bankruptcy](aa875ca1-fdbf-4d17-8453-54e2537bccf3.md) · *ft*
 - [Maker of Grand Theft Auto again delays release of latest version](f0f4b57d-1fe9-4db7-9db1-4361662c3824.md) · *technology*
 - [Gunvor drops bid for $22bn of Lukoil assets after US moves to block deal](19e5e9ce-781b-450f-aac0-f11bb404fb9b.md) · *markets*
 - [US money market risks new bout of stress, Wall Street banks say](f4702f27-a632-459c-b518-aece20f1665e.md) · *markets*
+- [Three biggest US airlines to cancel hundreds of flights due to government shutdown](32748e0e-5da6-4c1f-8f89-f824dac41e51.md) · *ft*

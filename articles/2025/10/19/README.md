@@ -1,10 +1,11 @@
 # 2025-10-19
 
-46 articles · [October 2025](../README.md)
+50 articles · [October 2025](../README.md)
 
 - [Chinese tech giants pause stablecoin plans after Beijing steps in](8bc1fcfa-8c69-4de0-b6cb-ab6f7117558b.md) · *markets*
 - [US warns Hamas is planning attack on Palestinians in Gaza](dd5f0651-e410-4404-abe1-492a6a10a255.md) · *ft*
 - [We chose a Boomer holiday: three millennials opt for an OAP escape](e67c4e61-2084-4275-a09c-244be4d55df6.md) · *ft*
+- [Laura Jackson: cool girls go on cruises](0ccc07bd-09bb-4437-be7f-c8e07e066cb1.md) · *ft*
 - [Fun watches to indulge your inner child](e5401905-bb4e-4b75-a524-5836cda702a2.md) · *ft*
 - [Love on the links: the couple who swing together, stay together](572de6f6-07c8-4aca-86ed-272acf46e2db.md) · *ft*
 - [So You Want to Be a Rock’n’Roll Star — The Byrds took a swipe at the first manufactured boy band](3f62439c-5430-4e17-b72a-8ecb9a8510f9.md) · *ft*
@@ -14,6 +15,7 @@
 - [Why I swapped the Med for a flowerbed](ea6b3b8e-8158-4c58-806c-0c0970cb423f.md) · *ft*
 - [Offshore wind buffeted by economic and political storms](056f2ab0-aaca-4cc0-85d4-876ca843abde.md) · *ft*
 - [Ivory Coast warns citizens over surge in election disinformation](1a764c58-a15f-4497-a801-a693126fc114.md) · *ft*
+- [Labour braces for defeat in Caerphilly by-election](5e77c6d7-bc74-44db-b1c5-772479682bae.md) · *ft*
 - [Food industry at ‘tipping point’ amid demographic shifts, says Danone boss](20b3acf2-0783-469a-9a76-54e8711953bb.md) · *ft*
 - [AI is killing the magic](d003cdfc-aded-4a9d-9a24-e1aff5261cfa.md) · *technology*
 - [Apple’s biggest iPhone overhaul in years ignites upgrade frenzy](be3f6853-286b-4296-9cef-fd0a9da624f8.md) · *technology*
@@ -25,6 +27,7 @@
 - [Apollo’s Marc Rowan says Europe ‘at war with itself’ over finance regulation](221e5dd4-6d99-48fb-af4d-4326fe61c37a.md) · *markets*
 - [Pakistan and Afghanistan agree ceasefire](a7f9d76e-7e25-4bfc-86e5-5637ff4e7ee0.md) · *ft*
 - [Israel launches strikes on Gaza and pauses aid as ceasefire comes under strain](740c7d42-fa8f-4bec-908c-3fefb959def8.md) · *ft*
+- [‘Superforecasters’ tend to beat the market](595250d1-2a07-40aa-b980-2f0da9c5eb20.md) · *markets*
 - [Gen Z is the new force in global politics](7716d45b-7bbb-4c56-9399-498a4d0a4c4a.md) · *ft-view*
 - [French police on manhunt after thieves steal royal jewels from Louvre](546d58bb-8dcd-4d99-9fac-890709d955b3.md) · *ft*
 - [Betfred threatens to close all 1,300 UK high street shops if taxes rise](3641f944-38cc-4ed5-853a-03fab3ac4e4e.md) · *ft*
@@ -46,5 +49,6 @@
 - [School IB economics: How the battle over leaf blowers became a front in US culture wars](145e25b2-bc46-4eef-8d11-f77fa35f75f6.md) · *ft*
 - [School politics class: Kemi Badenoch announces plan to leave ECHR](df559253-c7fd-475c-968d-aa6e7b33e187.md) · *ft*
 - [FT Crossword: Number 18,191](5f12a71b-ceae-42dd-848e-cfb230e9e19d.md) · *ft*
+- [UK profit warnings rise as business blames trade tariffs and policy shifts](1b10f580-0e5a-49fa-9293-04a38a37516a.md) · *ft*
 - [Pension giants announce £3bn of investment in UK private markets](e9559afe-2261-4c63-899d-06c0d778bd9f.md) · *markets*
 - [Business school professors’ picks](2ffc34e6-4093-433b-af36-bc05ebb725ae.md) · *ft*

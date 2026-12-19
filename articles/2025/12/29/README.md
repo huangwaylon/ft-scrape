@@ -1,21 +1,37 @@
 # 2025-12-29
 
-40 articles · [December 2025](../README.md)
+66 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,253](375950e1-5b3e-4bf5-9296-d5ddfd5f5513.md) · *ft*
+- [Letter: A solution to the cost of sending Christmas cards](3dd15fc8-8f67-4970-9e34-bbfc29cd23dd.md) · *ft*
+- [Letter: Don’t forget nuclear’s role in powering Chinese AI](e59a1ca6-f95f-4910-bbc3-e712c3323926.md) · *ft*
+- [Letter: The economist’s blind spot](d4f8a43c-f290-462f-bf37-26999b47f638.md) · *ft*
+- [Letter: Biathlon quiz question](e12e0595-a93f-4c0c-9c18-deee939f82c3.md) · *ft*
 - [Donald Trump and Volodymyr Zelenskyy talks fail to deliver breakthrough on Ukraine peace deal](f88fd9e5-df0e-45d6-af8e-29b5f53a41a4.md) · *ft*
+- [Letter: US Greenland envoy pick augurs badly for the Arctic](32ea6243-8f3d-40dc-95dd-57f9b66f706a.md) · *ft*
 - [Letter: Trump trade tsar’s ‘protectionist nostalgia’](3796bda6-b3e7-4697-bef4-5096c8757917.md) · *ft*
 - [Letter: Takaichi’s escalator antics I’ll leave to ‘Japan hands’](8b965b3c-735b-4c35-98b6-d4227f833fd1.md) · *ft*
+- [Letter: Climate leadership requires a realistic approach to transition](d05ab102-50b5-40f3-8b57-4aecb57e7483.md) · *ft*
+- [The wildcat traders and US contractors piling into Pakistan’s antimony](deba26df-9ae0-4c16-986a-dd8c2accbecb.md) · *markets*
 - [Europe’s largest defence groups set to return $5bn to shareholders in 2025](79c31767-ccac-4669-a299-3d2e9b797c6d.md) · *ft*
 - [Why dealing with past trauma is crucial for leadership](b439f79b-3759-4bd2-895c-ea279fb19278.md) · *ft*
 - [What does the future workspace look like? It depends where you sit](b7aeb849-6214-49a2-bb20-dc2cb1c9fbdc.md) · *ft*
+- [China launches military drills around Taiwan](fd7c69e5-b3cf-4b4f-927a-fb7f0c2cdc93.md) · *ft*
 - [Trump and Zelenskyy tout progress on peace but ‘thorny’ issues remain](6fb0c8de-edbf-42a7-bb26-6a722801ecb6.md) · *markets*
+- [Accounting body scraps remote exams to combat cheating](52e70f3e-d0e8-462c-8ac1-f08a684dfca2.md) · *ft*
 - [Should you have a library in your loo?](2e55fb26-3ba1-4b4f-b2d3-b765a2dbfe31.md) · *ft*
 - [The vanishing world of Cairo’s master tailors](80175a4e-5040-4a8a-bbf4-b6a5e04e04e2.md) · *ft*
 - [‘Capital of capital’: how Abu Dhabi rose as a sovereign wealth power](711e670c-4832-49cb-8b10-5018103ec785.md) · *ft*
 - [‘Hospital at Home’ scheme aims to revolutionise NHS care](13e61375-9036-43b5-9bdc-ff69ddd4ff33.md) · *ft*
+- [Eight maximalist homes we love](e35fb98a-29fe-4078-9ff0-00c2978c2f2b.md) · *ft*
 - [Copper prices rise by most in over a decade](29bc6bce-7188-43f2-9f15-6894cf7aa754.md) · *markets*
+- [Ken Burns: ‘I’m embarrassed that, as a country, we don’t grasp our history’](666f438a-83b7-440b-818a-a36851d69f58.md) · *ft*
+- [The Score by C Thi Nguyen — more than a numbers game](94463c8d-45e7-42e2-a247-af77f223e1e9.md) · *ft*
+- [Cities on screen: Istanbul in nine films](e7278458-f929-47f3-aed5-ee5ccbb028f1.md) · *ft*
 - [Saudi Arabia goes after critics of rising cost of living](e8e27671-b208-4eff-b16e-90a301914274.md) · *technology*
+- [Why don’t companies target over 55s as consumers more?](046ca54e-b1e2-4940-a21f-c5e23ee13544.md) · *ft*
 - [Trump-linked crypto venture fires auditor after FT inquiries](342d01b2-bf0f-47d7-bb61-0f1aa0997ffd.md) · *markets*
+- [Year in a word: Taco](8b755d28-8d6d-4d24-80c5-0f2d39d2583c.md) · *markets*
 - [Why don’t UK banks lend more? Ask their customers](8e5b5f62-ad85-4c9b-9c35-a3fd62e2075c.md) · *lex*
 - [UK needs £800bn of new funding by 2040 to meet defence pledge, says report](77380765-7212-45fd-b4ef-4ea7cb4baee2.md) · *ft*
 - [Arnaults’ buying spree boosts sluggish market for luxury homes in Paris](da7dbbec-61f8-4ea0-a948-cce7cd28caf5.md) · *ft*
@@ -25,20 +41,30 @@
 - [Benjamin Netanyahu to meet Donald Trump as differences over Gaza grow](31c4282f-9b46-41ab-9595-3b41762d307d.md) · *ft*
 - [Transcript: Trump and Zelenskyy tout progress on peace but ‘thorny’ issues remain](e497efa0-f975-4e04-b6ee-a133ae58c344.md) · *ft*
 - [How our forecasts of central bank rate decisions fared in 2025](6c0741dc-5536-4ffb-afa4-88072901e2f7.md) · *ft*
+- [China signals tolerance for stronger renminbi](0dfded3d-c3b4-4a25-b18c-b04b9610fd1f.md) · *markets*
 - [Bauxite miner Axis launches $29bn claim against Guinea](3ef783f3-87f3-4910-a678-9f7210eef94f.md) · *markets*
+- [Winter fuel was Labour’s defining mistake](5920b93c-497d-4b2a-9962-d50e2f2c700c.md) · *ft*
 - [Ukraine and the battle for Trump’s mind](8c23a7b0-0463-4f7e-93fe-cf86b2fff389.md) · *ft*
 - [What will shape 2026? You asked, FT Editor Roula Khalaf answered](f5e8e5dc-843f-4489-9ea8-36f8c494f830.md) · *technology*
+- [Joyful things to do in January](bf839ae5-2005-426e-8050-4e84c8a3c076.md) · *ft*
 - [Mini nuclear reactors are already losing their glow](567a1cbc-5030-4e7f-854f-b7eb9ca6b762.md) · *lex*
+- [A year of trade drama and the plot twists yet to come](e9192041-c69e-43bd-ac3d-d746d2176283.md) · *ft*
+- [Chess: Carlsen wins World Rapid crown after dramatic recovery from disaster](5f1ce674-87e4-458e-b6d6-26dccb25b91f.md) · *ft*
 - [US stocks eclipsed by rest of world in 2025 as investors diversify](10a8a099-5719-42ce-a2eb-edc3045a632f.md) · *equities*
 - [Delivery start-ups finally get the K-shaped economy they need](80381028-7aaa-441b-9b7e-6a97ec1e66cf.md) · *lex*
 - [The events that defined world politics in 2025](a76fc207-d63f-4deb-9f43-7a69da4b8856.md) · *ft*
 - [SoftBank strikes $4bn AI data centre deal with DigitalBridge](ad04d01f-1526-4114-ad95-6784bb2c827c.md) · *technology*
+- [Deadly derailment in Mexico revives allegations of rail project corruption](0a8ea6a6-fed6-4307-8871-07bf8a2547c7.md) · *ft*
 - [Why people love neurotic robots](618c2136-2c7f-4b15-9ec9-d4d23a9403f0.md) · *technology*
+- [Silver price tumbles as record-breaking rally goes into reverse](b9cad28d-b786-431a-a10f-a377dbf1a868.md) · *markets*
 - [Lululemon founder calls for board overhaul at struggling fitness brand](e46824b3-e80f-4c63-9ab0-69aad4f651dd.md) · *ft*
 - [The human cost of a world without rules](9b76779c-9a90-477a-8814-393a09bb7da9.md) · *ft-view*
+- [Volodymyr Zelenskyy calls for 50-year US security guarantee for Ukraine](c4905a11-eb31-4c59-82ed-fc309fed4165.md) · *ft*
 - [Iran’s currency ‘turns to ash’ as economy spirals](7295df7f-5e4b-4fe6-a266-7390c71412f5.md) · *markets*
 - [Donald Trump confirms US carried out strike on ‘dock area’ in Venezuela](c68fe25d-2462-4ed9-8159-1f3bbdc07a54.md) · *ft*
 - [FirstFT: Private equity firms sell assets to themselves at record rate](c30e6882-b583-47d8-a364-7dd0e50d60db.md) · *ft*
 - [Actors Idris Elba and Meera Syal receive New Year honours](ec28ca3a-3020-434b-99f3-2c1c3f381e66.md) · *ft*
 - [UK’s Octopus Energy to sell stake in tech unit Kraken at $8.65bn valuation](eaad78f4-b52c-4116-ad1b-3e79694ebeed.md) · *technology*
+- [Donald Trump renews threats to sue Jay Powell for ‘incompetence’](32f80b05-3c8f-46eb-8283-0cc40090c798.md) · *ft*
+- [Letter: Earth’s regenerative capacity has its limits](ed024981-0aef-41ab-a04d-5092c319241a.md) · *ft*
 - [Letter: From lobster boiling to the chicken on your plate](acfdf3c4-c521-47d4-a22f-02340b4b0714.md) · *ft*

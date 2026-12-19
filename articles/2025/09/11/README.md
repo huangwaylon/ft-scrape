@@ -1,7 +1,8 @@
 # 2025-09-11
 
-112 articles · [September 2025](../README.md)
+113 articles · [September 2025](../README.md)
 
+- [France gets another Prime Minister after confidence vote](3b6c8527-0cfb-49ae-84c9-028b76341716.md) · *ft*
 - [Charlie Kirk’s killing and the ‘despicable violence’ of US politics](e12e693a-d2df-42c1-8936-26b1dfe086a8.md) · *ft*
 - [Spinal Tap II: The End Continues has comedy riffs, sweetness and too much perspective — film review](1211ae19-eaa1-4a5b-81dd-f038a4d76818.md) · *ft*
 - [Correction: 80,000 French police](94ed67d7-efe3-4add-bccb-9a20234838a8.md) · *ft*

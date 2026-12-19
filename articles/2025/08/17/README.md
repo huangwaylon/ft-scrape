@@ -1,7 +1,8 @@
 # 2025-08-17
 
-30 articles · [August 2025](../README.md)
+31 articles · [August 2025](../README.md)
 
+- [Japan’s bomb shelter upgrade opens doors for century-old office supplier](bcf0e7b9-0831-4b6c-a558-28435a88e380.md) · *ft*
 - [The small east German bank that cannot drop its far-right customer](106be167-85fd-4e0f-b116-74ad1eadc158.md) · *ft*
 - [Burford Capital seeks to buy equity stakes in US law firms](119455b0-4563-4a8f-9999-be281c070ed1.md) · *ft*
 - [Rainy Night in Georgia — Tony Joe White’s 1969 track became a magnet for cover versions](ca058596-0f92-4300-be80-2f42f457cb95.md) · *ft*

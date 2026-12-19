@@ -1,19 +1,44 @@
 # 2026-01-18
 
-15 articles · [January 2026](../README.md)
+40 articles · [January 2026](../README.md)
 
 - [Sunday Number 128: Numbers Puzzle](56637b7a-53a6-4430-b469-e6a3cafe8ca9.md) · *ft*
+- [School politics class: EU demands ‘Farage clause’ as part of Brexit reset talks with Britain](81218fe4-85b7-4223-9aea-dfe0112a87cb.md) · *ft*
+- [Embrace the Fomo, wear sensible shoes and never take a cab: FT writers share their Davos tips](047e7859-1afe-4bc0-ac81-6b3bbb29f66f.md) · *martin-wolf*
+- [Brazil and US eye rare earths deal](401a9e84-3034-4375-bf39-56b92500c7aa.md) · *markets*
 - [Prince Harry prepares for High Court showdown with Daily Mail publisher](42abdd54-4155-4e7f-963e-72f01ed2846f.md) · *ft*
 - [European defence stocks surge as Greenland tensions mount](0bea2bf7-d053-4be3-a6cb-b1ef59da871b.md) · *equities*
+- [Denmark’s investment fund has ‘huge appetite’ to invest in Greenland, says CEO](07f9879b-9f06-4b81-b41f-7822ed3797c4.md) · *ft*
 - [China battles price wars in fight against deflation](a33b4f60-5351-4cfd-a838-4adaa324fc54.md) · *technology*
+- [Drinks makers left with lake of unsold spirits as demand drops](9e6f024c-63b5-493f-bb35-6c1c05e90e55.md) · *ft*
+- [Black Magic Woman — Peter Green’s blues track became Santana’s signature](4d1af356-79d4-470e-a35e-f04f080ec42c.md) · *ft*
+- [Can India be luxury’s next big thing?](1f3f3068-712b-4096-ab55-15af887ca527.md) · *ft*
+- [The dark truth of CEO silence on Trump’s climate retreat](3e483888-ad64-4e67-9745-b8a723c6652d.md) · *ft*
 - [VAR is making football fans more and more miserable](31d97893-9b24-430b-8e2a-35d380d9c55b.md) · *technology*
+- [Tehran after the protests: patrols, propaganda and despair](941878e6-a33d-44b7-9f04-fb4e9b117a78.md) · *ft*
+- [BlackRock says ‘new regime’ of volatility is pushing clients to private markets](02532b1e-8eee-47e2-ba11-f4ac50ec3775.md) · *markets*
 - [How to say goodbye to the chief executive, UK style](0ee5a313-6570-485d-ad3b-a742eb050722.md) · *lex*
+- [Europe already ‘at war’ with Russia, says Latvia’s central banker](16b95175-6b23-4544-86e5-4d9c6662d6b4.md) · *markets*
+- [Beijing pours cash into Belt and Road financing in global resources grab](ab8ef57c-66b6-456b-9c20-e5d8896fa759.md) · *markets*
 - [Former AOL chief says ‘big money’ will dictate future of media](5265ae96-b277-4f02-acf8-5ee663dec4d8.md) · *technology*
 - [Sequoia targets major Anthropic investment](53220829-2ab2-471c-9a00-30d24beb8d48.md) · *technology*
 - [Why the UK needs a credible Conservative Party](e1b4e617-75af-4714-bb51-49556f39a5f8.md) · *ft-view*
+- [UK parties unite to condemn Trump’s tariffs threat over Greenland](cfea5caf-e9ee-4bb2-a475-077930eb4332.md) · *ft*
 - [Will the Bank of Japan react to political upheaval?](73c711ee-955c-456d-82d4-b3222435f8f8.md) · *equities*
+- [US drugmakers threaten to withhold products from Europe over prices](098813a5-c35f-45b6-b0b4-0bbdea549cce.md) · *ft*
+- [Financial literacy will be central to the UK’s future prosperity](becf9e90-ac46-4552-bde8-88ee45955969.md) · *ft*
 - [China will clinch the AI race](d9af562c-1d37-41b7-9aa7-a838dce3f571.md) · *technology*
+- [France urges EU to use most potent trade weapon in response to Trump Greenland threat](1f1c6adc-fbd4-404a-b3f5-e9eebf600af1.md) · *ft*
+- [Inside Larry Fink’s bid to revive scandal-hit Davos](f8a5c4e8-8706-4c29-96b7-fb6cd4eb8cb4.md) · *ft*
 - [Russia unleashes ‘energy terror’ in bitter Ukrainian winter](ec1b1203-b298-44af-ad85-32e89007d42b.md) · *ft*
+- [Europe must not appease Trump on Greenland](26428440-672f-4f13-a804-01dee8a330fd.md) · *ft*
 - [Syria announces ceasefire with Kurds](861482eb-a816-4738-8291-56fdf04ef096.md) · *ft*
 - [Davos CEO: What the private sector can teach the world about co-operation](e0eff2ae-1fc8-448f-8690-0351ecd005d0.md) · *ft*
+- [‘It’s about trust’: Donald Trump’s fresh tariff threats push Europe to harden its stance](d13bf047-3051-4b40-9c07-8bb7b3552673.md) · *ft*
+- [Bessent says Europe is too weak to guarantee Greenland’s security](4128365f-37d9-4f69-b916-1bc0d1bae040.md) · *ft*
+- [Donald Trump set to steal the limelight at World Economic Forum](43b4d3c1-5614-4f61-bf95-27e88435214b.md) · *ft*
+- [EU readies €93bn tariffs in retaliation for Trump’s Greenland threat](b2872a49-3d43-4a55-a483-de7b19e8e436.md) · *ft*
+- [US justice department says it is not investigating ICE agent over shooting](d7b0fcf3-1fd5-4bad-9d9b-78a878590a79.md) · *ft*
+- [FirstFT: Gold soars and equities sink after Trump’s Greenland threat](6dc1d54c-c4db-4805-861d-3c74b2cfdb96.md) · *martin-wolf*
+- [Business school professors’ picks](77f731f5-f186-4dd8-8c9f-cb108399775b.md) · *ft*
 - [Another shadow Tory minister jumps ship to Reform UK](e5ccf385-bce0-4dc2-8199-db1e2bddf331.md) · *ft*

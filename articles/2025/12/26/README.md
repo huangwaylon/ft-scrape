@@ -1,33 +1,52 @@
 # 2025-12-26
 
-31 articles · [December 2025](../README.md)
+50 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,250](1243fb70-2a9f-4901-a085-12b77f9a42c7.md) · *ft*
+- [Donald Trump says US struck Isis targets in Nigeria over attacks on Christians](f095460e-ec99-4a63-84a5-e24ce0436cf7.md) · *ft*
+- [Transcript: Martin Wolf speaks to Christine Lagarde — Europe’s ‘existential crisis’](f603111a-af22-4090-8aeb-15b87c5b6c89.md) · *martin-wolf*
+- [Sentimental Value film review — awards-tipped drama of family and artistic tensions](e2b46d70-8d96-408e-ad8d-ffacd9ce5168.md) · *ft*
 - [The Housemaid film review — Sydney Sweeney and Amanda Seyfried do battle in erotic thriller](2d1c28ef-ec47-4206-9746-7d53d5820206.md) · *ft*
 - [Transcript: 2025 — a year of chaos and confusion](1e628806-8922-4ea7-a08d-7fa115ef9bce.md) · *ft*
 - [Political Fix: Quizmas special](47d3d0e1-3639-4b40-a13a-177dd4f88a81.md) · *ft*
+- [Unhedged: Markets had an incredible year. Can that continue?](66a071bd-3053-451a-9650-b36bfeb635cf.md) · *ft*
 - [How weight-loss jabs are changing life in the City](2164f23c-9602-4bcd-9c39-f310861dfd48.md) · *ft*
 - [Year in a word: Groyper](64e57952-18c6-4ddd-9cc7-4787063f964c.md) · *ft*
+- [Why we find comfort in rituals wherever we are](48d35b89-ac83-4f2e-a54c-6ec9aa6ef4f4.md) · *ft*
 - [Donald Trump’s second term tests deeply polarised Congress](f3ef5278-d733-424c-8d0a-eab6e7342a88.md) · *ft*
 - [Raids and recriminations: luxury’s ‘Made in Italy’ label is coming apart at the seams](2c902f90-5e66-4bea-9f2b-16d3eaf9edaf.md) · *ft*
+- [Robert McNamara: tearful architect of the Vietnam war](5b598ae8-9b07-4d3a-8978-da9c98a19e82.md) · *ft*
+- [The quest to save Cape Cod’s forgotten modernist masterpieces](f1a16690-8b8c-4df3-8626-a19d8b7d4076.md) · *ft*
 - [The FTSE 100’s worst and best performers in 2025](22053b83-a584-42f6-a3fc-1bf5d53c9b90.md) · *equities*
 - [Ancient trade in Persian carpets imperilled by western sanctions](824a6139-37a2-4558-b9c5-5e8bf3a8c1ee.md) · *ft*
 - [How tax trackers influence wealthy Americans’ holiday plans](1767f3d6-acc3-40f8-9382-411bad89485e.md) · *technology*
+- [Bayeux Tapestry set to be covered by £800mn UK Treasury indemnity](ec9ac8eb-adce-43b1-914d-c2a7a381bf0d.md) · *ft*
+- [A set-jetter’s guide to: Amadeus](7d561570-9f02-48d0-90cb-723f3b337378.md) · *ft*
+- [Should I hand over my socials to Donald Trump?](b8a6c34d-5dbf-48e8-867b-24910ee680ed.md) · *ft*
 - [UK aid sector braces for spending cuts in 2026](f388c2cf-d081-4e48-8ec5-7facc4faad4f.md) · *ft*
 - [China isn’t just dumping cheap goods anymore — it’s sending caviar](461009e1-ec74-47ab-ae6b-72a32474df31.md) · *gillian-tett*
+- [Solar power surplus in Spain triggers ‘discount season’ for plants](5b0572e3-51f1-4d00-a7c5-b99737e1184f.md) · *ft*
+- [A Medellín cartel kingpin’s mission to recast his legacy](76b238b7-6aa1-4eb9-aab2-d56316b1a3cf.md) · *ft*
 - [AI boom adds $500bn to net worth of US tech billionaires in 2025](9dcd770a-1ca7-4533-980c-08c5704c9670.md) · *technology*
 - [A Love Story from the End of the World — tales of ecological catastrophe](ed6a33d3-ccd8-4674-a7d3-759300adfe35.md) · *ft*
 - [EU will lose ‘race to the bottom’ on regulation, says competition chief](e04e2098-187e-47a5-9442-543a8b19a03a.md) · *technology*
 - [Cocktails in a can: the new frontier for drooping drinks giants](8d54d06d-c6fc-46a3-a31e-2697f57e94b2.md) · *lex*
+- [Is your health hack worth it? We ask the experts](d6daa9fb-0105-46bc-88c4-77a07280ded6.md) · *ft*
 - [Five cultural fixes in five smart cities](5b571735-bc3d-452d-8d1c-762d08d5c5e1.md) · *ft*
 - [The greatest kitchens in the world, as seen in HTSI](7f030b63-cb0d-4db4-9268-17c35fd6e876.md) · *ft*
+- [Word Circle Number 90](e33c6978-a548-465f-ba62-8d5d44a9a8d6.md) · *ft*
 - [Binary Puzzle Number 90](c8b6dbfb-99ab-4374-bc6a-b93be3934506.md) · *ft*
+- [Black economic empowerment has failed — except on the rugby pitch](4e4544fc-8f03-4df5-b26a-d028cbd9e783.md) · *ft*
+- [Mini Crossword Number 90](63880455-1e43-4853-9139-dd97bbac92ac.md) · *ft*
+- [FT Weekend Quiz solutions](2dde6313-5f02-4909-883a-9383c1538704.md) · *ft*
 - [Populists attack London because it is ‘progressive and successful’, says Sadiq Khan](2e88fca7-098f-4f53-864b-a12c1153777c.md) · *ft*
 - [The malaise of multilateralism](2d82e88f-e714-42eb-b4dd-e3749097c0dd.md) · *ft-view*
 - [FT Weekend Quiz: Cimex lectularius, electron and Meghan Trainor](c6d7e18b-f550-418a-8ba0-4c201e61ea58.md) · *ft*
 - [FT Weekend Magazine Crossword Number 774](342015a2-5af5-4817-8c3d-67f41a6c9ba6.md) · *ft*
 - [Volodymyr Zelenskyy to meet Donald Trump at Mar-a-Lago this weekend](45911654-f5c1-428c-8fec-75fd8acdd1f6.md) · *ft*
 - [Spy chief Andrew Shearer: ‘I’ve never seen our agencies so stretched’](6f45e2da-b004-4040-acdc-64c63fbada5f.md) · *technology*
+- [Global dealmaking hits $4.5tn in second-best year on record](46b87305-4bd7-4e64-81f9-ad6b9a9bc429.md) · *markets*
+- [Mosque bombing in Alawite district in Syria leaves at least 8 dead](9a9539e6-97f5-426d-be95-0e589eaab6c6.md) · *ft*
 - [Pressure grows on Target as activist investor builds stake](91dc7dde-6768-4ce3-b30b-fc5a1b5ef9ac.md) · *ft*
 - [Why humans should be more like hedgehogs](b89c3c6a-ade9-4dd9-b3d1-37cb398f87ca.md) · *ft*
 - [The relentless rise of YouTube](9e75eeb8-b6e6-4a90-b015-2732fa9a8774.md) · *technology*

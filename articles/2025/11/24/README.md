@@ -1,13 +1,22 @@
 # 2025-11-24
 
-71 articles · [November 2025](../README.md)
+110 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,221](00e2c828-186d-493c-99b4-ddaa80f547b9.md) · *ft*
 - [UK is costliest country to build new nuclear power, government review warns](467b8b30-6d6a-4230-8d42-12391558a617.md) · *ft*
 - [US and Ukraine report progress in talks on peace plan](12637528-8c94-4105-a0d8-c53712046435.md) · *ft*
 - [Letter: C is for crypto, climate change and Canute](1ea609f6-0af6-41cc-9136-507f3e1b52a4.md) · *ft*
 - [Letter: Support Ukraine via grants](6c7059b9-7db6-4aa7-a45b-11d96f704309.md) · *ft*
 - [Letter: A cat-and-mouse game of attackers and defenders](0fb4625a-51fa-4d82-a144-c06ce082e608.md) · *ft*
+- [Letter: The cultural stigma around not knowing your numbers](0d7dbb4f-8164-41f1-8e0c-0d7473e357f4.md) · *ft*
+- [Letter: Verbal inconsistency](985c410a-c8f0-4904-8506-07ba4670606b.md) · *ft*
+- [Letter: How to discourage Russia from fighting future wars](3270cc03-7364-4cd0-8853-8d847208c2f4.md) · *ft*
+- [Letter: It’s game, set and match if you own a debenture](76f78478-445a-4e15-8ddd-0cb17d0b9dab.md) · *ft*
+- [Letter: One of the clearest explanations of the total portfolio approach](2bbcc9cb-b292-4421-87ab-02f1fc7ea289.md) · *ft*
 - [‘We’re physicists who are also capitalists,’ says quantum CEO](998f51a3-aba2-4c81-9157-8860ff20c3ce.md) · *technology*
+- [European business schools in charts](ff82ee81-de8e-4fc9-bb4f-79dc798f2e0c.md) · *ft*
+- [Indonesia’s GoTo replaces chief and paves way for merger with rival Grab](c56f260c-cc42-44e0-a206-3d9ba02dc878.md) · *ft*
+- [Coming soon from Tech Tonic: Defying death](4715ea01-4453-4185-9714-b6feb2d6af36.md) · *ft*
 - [The scramble for a Ukraine peace deal](dda5884a-91d2-4c20-830f-99a7a96f20c5.md) · *technology*
 - [European capsule start-up races to build SpaceX rival](507ec01a-a653-4b5b-b87d-e037431655d9.md) · *ft*
 - [Açaí superfood from the Amazon fuels the ‘bioeconomy’](8328a1e1-d38c-4cb0-a2a7-c6deba3d93f4.md) · *markets*
@@ -15,23 +24,38 @@
 - [First look: Fulham Pier Hotel, west London’s new riverside boutique stay](8d7a6a6b-d2c2-4e45-ad16-0e5784243bad.md) · *ft*
 - [Civilisations: Rise and Fall — a gripping, very BBC-ish study of the collapse of ancient worlds](e9018ebe-1cab-41a1-8d42-da99c2901678.md) · *ft*
 - [Asteroids, explorations of the subconscious and maritime mythology — the latest science fiction](03bf7e9a-62e2-4488-acd7-d896963bde5c.md) · *ft*
+- [Nick Foulkes’s favourite watches – and clocks – of the year](2ffd667b-a23f-4e16-86e2-d021a324fe61.md) · *ft*
+- [Why are middle-aged people so obsessed with scaffolding?](06ecfd26-4d46-4a32-a89c-8f7b4956c829.md) · *ft*
+- [How to crack The Nutcracker](5414f7af-3697-429e-9822-beac33e3329b.md) · *ft*
 - [Former WPP boss Mark Read set to become Kantar Media chair](dd68b487-a24e-4dc7-b8e3-de7056f6a118.md) · *technology*
 - [How UK ban on Palestine Action became a legal battle over right to protest](aea5e303-dbb1-4eca-9e1d-a590038042d7.md) · *ft*
+- [FT seasonal appeal: why financial education has never been more crucial](be8e3e94-aea9-442b-859f-9b043b54944d.md) · *ft*
+- [The one-upmanship driving CEOs](e032ed5c-b2b8-4d01-a5e7-a032a529ee25.md) · *ft*
 - [Car parts chief warns of job losses from ‘Darwinian’ competition in Europe](b340ccb3-199b-4e1c-ab48-784ec0c77c17.md) · *ft*
 - [How to get the UK out of its economic hole](17e11e17-a84a-4575-9ff2-723d6e01b6f0.md) · *martin-wolf*
+- [‘Keir Starmer is not on the ballot paper in this election’, says Welsh first minister](ad9210f6-b148-40c4-a126-9131d75ce486.md) · *ft*
 - [EU to tighten investment rules to stand up to China](a7190e3e-8656-401e-8645-f342d1a63793.md) · *technology*
 - [European banks offer investors sweeteners as rally fades](3ebbc347-a4d8-47fd-918a-6bb6ad331c10.md) · *equities*
 - [Lex in depth: Could the banks revive Britain’s economy?](4c03066c-8325-432c-8eed-66d84b114ec3.md) · *ft*
+- [Transcript: The scramble for a Ukraine peace deal](fa373378-20cb-4d96-b34a-e50101c6c58f.md) · *ft*
 - [Global fund groups to reach $200tn in assets by 2030, PwC says](f781c5cd-e231-44cb-be2a-86c285850220.md) · *markets*
+- [Europe holds the line as US steps back from Ukraine ultimatum](d057fb02-06e8-4b11-97b5-049faeaabd72.md) · *ft*
 - [Global industry to hit $200tn by 2030](4fa13ce0-9f5f-46bd-b85d-e489217df852.md) · *markets*
+- [Business school professors’ picks](60277c87-feef-40c7-b859-7daf9df21ee0.md) · *ft*
 - [Howard Marks: ‘People are shakily optimistic’](562c5ca1-ae42-4c2f-811a-1494a7376bb5.md) · *unhedged*
 - [FTAV’s further reading](66352890-a326-48dd-aa20-ba44d711d3b6.md) · *alphaville*
+- [School politics class: US Congress approves bill to release Jeffrey Epstein files](9fbc8c98-3236-4df6-873d-d580aea81bca.md) · *ft*
 - [School IB economics: US adds 119,000 jobs in September but unemployment hits four-year peak](4132f636-ebe6-4a30-8ced-575213f6b3f2.md) · *ft*
+- [China’s Li Qiang pushes developing country alliance on rare earths](4c19bbf7-2459-4395-853d-993dee253d5b.md) · *markets*
+- [Julius Baer hit by $184mn loan writedown in blow to turnaround plan](52fa64ad-6bbc-4195-8597-014f193288ec.md) · *ft*
 - [The Trump team’s tortured path to a Ukraine peace plan](b37b94ec-8b3d-4449-b466-b346af7622cc.md) · *ft*
+- [The missing piece in Labour’s rail renationalisation scheme](47ab49fe-6d6f-41ad-8a79-d77327ba1265.md) · *ft*
 - [New AI model enhances diagnosis of rare diseases](bc49e334-776b-41d0-a9be-fb0c29c54853.md) · *technology*
 - [Israeli defence minister freezes military appointments in October 7 dispute](c822483b-115a-44da-8aec-49d3c62c9ba7.md) · *ft*
 - [Business secretary pinpoints lack of funding behind UK brain drain to US](2f4775c2-fedd-4053-bc1a-7821596b7a9f.md) · *ft*
 - [US criminal immigration cases overtake drug and fraud prosecutions](620f6737-7108-486a-bf3a-364ad4d6a627.md) · *ft*
+- [The booming Moomin mug mania](6cb9348f-4f60-4395-b92a-e81160db37e2.md) · *ft*
+- [Law firm Cohen & Gresser in talks to sell stake to private equity](9487e94f-fa82-4cea-aec3-ebc10ef44d43.md) · *markets*
 - [Luxury group Zegna elevates CFO as it plans fourth-generation succession](845b8acf-07dc-48bd-9f4f-3ffa5b87f03a.md) · *ft*
 - [Novo Nordisk shares slump after drug failure in Alzheimer’s trial](ecab2442-79ac-48b6-87c7-8716b9c4124a.md) · *ft*
 - [UK life insurers clear stress tests as private capital influx raises concerns](689d78df-127f-4d31-a646-d9400207ac22.md) · *ft*
@@ -39,15 +63,24 @@
 - [Maybe the S&P 500 will triple?](a7f1f427-c84e-45de-980c-234570305561.md) · *alphaville*
 - [Amazon’s X-energy gets backing from Jane Street as investors bet big on nuclear](59d9b7d5-e34b-4131-b80f-815208a2d4cc.md) · *technology*
 - [Bayer soars on promising trial results for stroke prevention drug](ff8c225a-90fe-4c0e-a2cf-83877ed9a824.md) · *ft*
+- [How China made cities less noisy](ee4be9a6-a8c9-4881-b02d-fbd668e689d8.md) · *ft*
 - [Bryan Cranston is superb in a stupendously well-acted All My Sons — review](0c8bce80-b04b-48c2-a0d2-414d10eb3389.md) · *ft*
+- [Chess: Bodhana, 10, wins UK Women’s Blitz Championship](33191a3d-9d51-4bbb-8859-e4aa4cd326bd.md) · *ft*
 - [The G20 has a mission but not a role](2f65ad4c-fc38-4cdb-bf7f-e1de40ac3845.md) · *ft*
 - [Coming soon: The Wolf-Krugman Exchange: One year of Trump](16ea29fa-a9e8-4a36-9fa2-8ebd8b76e41a.md) · *ft*
+- [Muscly people show slower brain ageing, study finds](b735a78a-8a29-4aa2-a1da-20e42bb1cef9.md) · *ft*
+- [Radiohead rework their songbook in inventive ways at London’s O2 Arena](5387637b-e288-4d53-9390-26c93477a28f.md) · *ft*
+- [Chinese exporters charge Russia more for war supplies](8f48960d-8d6a-4064-9d32-b456d516a4cc.md) · *ft*
+- [Summers, Epstein and the future of the Democratic party](d94bc4c5-8cc1-4d17-b172-1c95d8b5bdfe.md) · *ft*
+- [Skye Gyngell, pioneering chef, 1962-2025](b3a7ae9c-95c0-4df9-b1ee-7fd4eb74d728.md) · *ft*
 - [What US hedge funds are shorting right now](a081aa60-eaca-4413-ba15-489762154c57.md) · *alphaville*
 - [US and Ukraine draft new 19-point peace plan but defer biggest decisions](883e5a47-430c-4fc2-85ee-cd6af9bb599d.md) · *ft*
+- [The UK Budget explained. You asked, we answered](40fb425d-d2d3-4f13-92e7-82b0c28538ed.md) · *ft*
 - [Telefónica proposes cutting 5,000 jobs in Spain](f6363d13-a8fd-479b-bc02-e1637f36627d.md) · *ft*
 - [A Life in Letters by John Updike — a personality revealed vividly](3c3d6bb1-1f92-4bf2-9ef4-6e986a717a39.md) · *ft*
 - [US tech stocks notch biggest jump in six months as rate cut bets fuel rebound](bea68366-f644-44f8-a38d-0c041e4a646d.md) · *equities*
 - [Rachel Reeves to cut annual cash Isa limit to £12,000 in Budget](c134a925-7edb-4cff-bc9c-ea5563a753eb.md) · *equities*
+- [Binance founder Changpeng Zhao accused of facilitating payments to Hamas](0aea27d8-89a8-4f33-8bfa-2441a16f2b4d.md) · *markets*
 - [Prisoner 951 review — the BBC’s Nazanin Zaghari-Ratcliffe drama is utterly, deliberately infuriating](b45685b8-6058-4b11-a9d4-5dc0176c32e2.md) · *ft*
 - [Board member Robbie Gibb denies plotting coup at BBC](3df2fc45-b916-41b7-9079-588bd7a7eb72.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](50c00ece-987c-4974-986d-0a7cbbf7c05c.md) · *alphaville*
@@ -62,14 +95,20 @@
 - [Coming soon from Tech Tonic: Defying death](1561b437-1a60-4a47-b5e3-0f1d728da9db.md) · *ft*
 - [Barrick reaches settlement in gold mining dispute with Mali](76dbc8d2-e6ee-4eea-b963-578fa243008f.md) · *markets*
 - [BHP’s fleeting Anglo bid shows race for copper is heating up](f4e39088-8ffa-445c-90c3-aa11682b6a37.md) · *lex*
+- [Why ‘Henrys’ are turning their back on the Tories](cb8559af-aca9-427c-b0e7-47b30c637227.md) · *ft*
 - [The death of the diplomat in Trump’s America](ad6e4bd5-db45-4cdf-90bc-a70ee3185171.md) · *ft*
 - [Howard Lutnick warns EU to relax tech rules if it wants lower steel tariffs](19912b20-582d-46fe-90a5-ee208a28f4df.md) · *technology*
 - [US judge dismisses charges against James Comey and Letitia James](62f53191-72d2-43e8-8341-034bcacedb8b.md) · *ft*
+- [School IB Geography class: Japan approves restart of world’s biggest nuclear power plant](f45ec0e4-e4bc-43d7-9688-b52ae65ceca2.md) · *ft*
 - [School IB TOK class: Small steps towards an alternative reality](7880131b-a7dc-44a2-8621-9a63acd25cd7.md) · *ft*
 - [BHP’s failed bids for Anglo lay bare mining group’s struggles to find growth](1e1c7c07-b7ce-4b5d-a38a-2fbfbebb3f8d.md) · *ft*
 - [What the UK Budget needs to get right](e6005479-6402-48aa-90bc-a0728b253333.md) · *ft-view*
+- [Business seeks action as UK politicians set out stalls at CBI conference](530b3dfd-57ea-4cc8-b09c-0cbdeea99a54.md) · *ft*
 - [What will be in Rachel Reeves’ second Budget?](2efe20a3-8743-4a72-8cae-65144a7c9283.md) · *ft*
+- [Pentagon threatens US Senator Mark Kelly with legal action over ‘seditious’ video](4c125132-5342-46c2-8999-758642ef15de.md) · *ft*
+- [Rachel Reeves asks banks to praise her plans as they escape Budget tax raid](b5854b53-1e4e-4794-af7e-204128be1d2b.md) · *ft*
 - [Activist’s hammer attack left police officer ‘stunned’, Palestine Action trial hears](1b40f76e-3ccd-4963-b398-ec461f9cf3ac.md) · *ft*
+- [FirstFT: Deutsche Bank questioned over so-called netting practices](6a49592a-0099-410e-a4f3-1e92772452b8.md) · *ft*
 - [UK supermarkets set to be hit by higher business rates after Treasury U-turn](d41fa424-fa4a-4ec6-adf6-0b1184b9b17d.md) · *ft*
 - [NHS centres to be built using private finance in England](33cd6644-d40f-4782-bb3f-ad2f14ceb371.md) · *ft*
 - [Spotify to raise US prices in first quarter of next year](fb490480-5d9a-495f-8c23-f34149bbcadb.md) · *technology*

@@ -1,6 +1,6 @@
 # 2025-09-07
 
-56 articles · [September 2025](../README.md)
+57 articles · [September 2025](../README.md)
 
 - [School philosophy class: How to be a great thinker](f37348b6-b120-4b82-89db-f5e3a530e24a.md) · *ft*
 - [UK faces mounting stockpile of used EV batteries](cc5ef169-fac1-4af0-9b99-1edd360325e4.md) · *ft*
@@ -24,6 +24,7 @@
 - [TfL warns of severe disruption from London Underground strike](9a619b27-c2a9-4bf2-9613-636f8be0165e.md) · *ft*
 - [Niche Asian exports wilt because of Trump’s tariffs](e3c73f64-714a-4875-8de1-2dd3c0c4c34d.md) · *ft*
 - [Japan’s prime minister quits to make way for new leader](f312a028-fdb3-493d-8942-7664712c8802.md) · *ft*
+- [Russia launches record mass drone attack on Ukraine](9cb8ae97-29da-4ae0-b790-69238e9680cf.md) · *ft*
 - [South Korea charters plane to repatriate workers after US battery factory raid](05dcb7bc-cfee-4c14-893a-5c9de5b7cede.md) · *ft*
 - [Asylum seekers to be housed in barracks as Keir Starmer seeks to tackle immigration](b9da61ac-b77f-4170-b5fd-d48e2b553624.md) · *ft*
 - [Americans face biggest increase in health insurance costs in 15 years](9af0c46d-4665-49ae-b153-15ce7d65ca55.md) · *ft*

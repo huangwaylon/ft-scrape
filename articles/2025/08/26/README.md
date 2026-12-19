@@ -1,6 +1,6 @@
 # 2025-08-26
 
-78 articles · [August 2025](../README.md)
+80 articles · [August 2025](../README.md)
 
 - [FBI raids home of former Trump adviser John Bolton](ede67bd2-c730-4ece-af83-0229654aaf57.md) · *ft*
 - [Donald Trump says he is firing Federal Reserve governor Lisa Cook ‘effective immediately’](0caecc8d-3f48-4088-bc1a-6f4087c331c9.md) · *ft*
@@ -44,8 +44,10 @@
 - [India holds firm as Donald Trump’s punitive tariffs loom](eb370ef6-1043-4a8a-8779-7a71834f751a.md) · *markets*
 - [Australia blames Iran for antisemitic firebombing attacks](ae638fac-e86e-4639-ba14-88cb311575c4.md) · *ft*
 - [Reform UK unveils plans to deport hundreds of thousands of migrants](5885fdff-cb03-406a-b499-5b5b3df8e4b4.md) · *ft*
+- [Cash alone won’t fix Britain’s rising crime problem](68ad2c24-6045-42f6-b81f-27e387ddd40a.md) · *ft*
 - [French assets hit by prospect of government collapse](3772f5a7-5ef3-40d5-b883-5c4464b4a4f8.md) · *equities*
 - [Pray for the US Treasury market](b7d41de8-d896-465a-a1b8-2fd4843275e7.md) · *alphaville*
+- [Donald Trump moves to fire Lisa Cook. What’s next?](10713fb9-3aa1-4a29-beff-9da2cc9278da.md) · *ft*
 - [Let’s torque: the rise of the sculptural necklace](67aebda9-b86d-4be9-a1e1-1df262d745f0.md) · *ft*
 - [Israel to keep troops in Syrian territory, defence minister says](0a0b7caf-f874-4ee7-b04d-e436c26c4106.md) · *ft*
 - [Eli Lilly’s weight-loss pill meets target in key diabetes trial](78e99a27-9b63-4c42-80c4-3459c737db9b.md) · *ft*

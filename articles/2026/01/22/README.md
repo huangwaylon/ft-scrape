@@ -1,57 +1,158 @@
 # 2026-01-22
 
-53 articles · [January 2026](../README.md)
+154 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,274](f8440e77-6856-4cd3-8aea-2477343cf7cb.md) · *ft*
 - [Our Town — Michael Sheen excels in Thornton Wilder classic to relaunch Welsh National Theatre](594bfa0a-bb74-43f3-9130-aced133c6875.md) · *ft*
+- [Trump demands Greenland in speech to world leaders](c06ab7b6-d6c1-49a6-ab91-1964d18791cc.md) · *ft*
+- [Letter: Changes to the UK’s drug price regime long overdue](67f134f4-129e-4729-96d9-edf8db2b3c4f.md) · *ft*
+- [Letter: So this is how the president rebrands his Board of Peace](dfe9b30b-800a-4d1a-aec1-db81891fc751.md) · *ft*
+- [Letter: Hindu calendar gets it right](25fc8cd6-e8e7-4292-ba7a-ca478d32c5fd.md) · *ft*
+- [Letter: How US companies leave themselves open to state interference](76de4883-3fe1-49e7-9f4d-0d643a7358a7.md) · *ft*
 - [South Korean leader celebrates ‘Kospi 5,000’ moment as stock market soars](238f5fd4-e8f6-4eb0-9e3d-78066d6ccbe8.md) · *equities*
+- [Nuclear lapses overshadow reactor restarts in post-Fukushima Japan](0bb511ab-80dc-44c2-ab06-d0e587c8367e.md) · *ft*
 - [Mukesh Ambani’s Jio listing set to headline record year for Indian IPOs](1fceb9aa-8f32-4095-a115-aa490898b0e2.md) · *equities*
 - [Transcript: Mark Carney on a world in rupture — and what comes next](027bcab3-8dd7-40b8-b09f-dd7d42b01247.md) · *ft*
 - [Supreme Court appears sceptical over Fed firing](cc4a2d1a-fd38-4c3f-8de8-a1bb9687c595.md) · *ft*
 - [Tech in 2026: Silicon Valley’s power plays and players](fde6657f-ff0d-4b92-b16b-3cf0472ada58.md) · *technology*
+- [For architect Kulapat Yantrasast, the point of a building is the experience](81ec5f39-6d7a-4478-8589-1e4a17708a20.md) · *ft*
+- [Can a new boss sweeten outlook for world’s largest chocolate maker?](8145e128-8035-4cf1-ae7e-7804f57e4471.md) · *markets*
+- [Poland upgrades navy against Russia’s Baltic threat](0ea8e8f9-68cd-42f6-9a14-6deaf11d3084.md) · *ft*
 - [Japan lacks AI stars, but one chipmaker still shines](13c5ac7d-c19d-48b5-9b91-2ce1caf57c67.md) · *lex*
+- [How to fill your winter garden with scent](865ee111-ce30-4ae7-8b13-bea6e8f484ff.md) · *ft*
+- [My Cortina: An insider guide to the 2026 Winter Olympics hotspot](a59aa591-99ce-4467-8eac-1e307d05738f.md) · *ft*
+- [Donald Trump’s removal of Maduro clouds fate of Elliott’s Citgo deal](27387730-f26d-4e0b-a8d2-62e4f12d1821.md) · *ft*
+- [Israel set to sell defence company stakes to offset war costs](f1a0cb21-2c68-4d1e-93da-854a9959297a.md) · *ft*
+- [A cruise up the Congo](453d9ba3-7dc1-49b7-8cbb-2c5901ae587c.md) · *ft*
+- [Ivanhoe Atlantic eyes US IPO after winning rail approval](44269a95-8b34-4065-b412-dec16db3cc84.md) · *ft*
 - [Phoenix, Scottish Widows and Royal London circle insurer Aegon’s UK business](31b1a9a4-c3c4-4a7d-8f70-eddc5fe1b6bf.md) · *ft*
+- [US companies expand protection services for top executives](b94d0519-7a07-4504-a88a-04c027d65c21.md) · *ft*
+- [Carney’s new global order needs a huge shift in political will](5dcbc846-5f32-4076-909b-94b5ef87895c.md) · *ft*
+- [Debt and disruption: South East Water’s creaking infrastructure and finances](534a58ad-eacd-4ed4-83e0-7e4edc0c054a.md) · *ft*
+- [The cardigan is cool again. Here are our favourites](c26ed5e2-8b5e-4083-9ec7-f4a8db3a9689.md) · *ft*
 - [The great graduate job drought](c89496b1-bc8d-425e-b86b-ec89402410e4.md) · *technology*
+- [The Broken China Dream — how Xi turned back the clock on reform](995ede15-ce6d-40b2-aef2-6ac50b7a0837.md) · *ft*
+- [Trump’s Greenland pivot leaves Europe flummoxed](fb90d690-f22c-49ab-8ebc-22e2e8f757f3.md) · *ft*
+- [Carmakers spurn Brussels’ ‘made in Europe’ bid](2c7addc6-4d07-4480-b552-3ff3429fbe4c.md) · *ft*
+- [Art of the deal: Greenland edition](52132415-f246-470b-8cdc-da2fdcd09817.md) · *ft*
+- [Transcript: Tech in 2026 — Silicon Valley’s power plays and players](e89459df-d2bc-48cf-a899-77b59ebda4a8.md) · *ft*
 - [Transcript: Supreme Court appears sceptical over Fed firing](2c6f261d-77a7-4c18-bb39-45e610c56668.md) · *ft*
 - [European pension funds: Assemble!](452b1a87-ae9a-49fc-9381-82a637ebc40b.md) · *alphaville*
 - [Trump’s ‘forever’ Greenland deal with Rutte leaves Europe without answers](f63ceb58-7525-4ea0-bd7a-a2d9fb047d23.md) · *technology*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](05b81d08-e848-43d6-9f7f-dda45d1460ff.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](0ad38114-cb6f-4a37-bbaa-b9acd0eb5aab.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](0f5c09b1-9dd1-4df0-b4d8-ed8c97404341.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](1073fd1a-6bc3-4825-ab43-7273ef27fe7f.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](18b0fcb0-0f2a-4b53-9a53-3793d44103cf.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](1ff2e599-b425-45af-9220-96c8323ddff6.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](2195f80d-8e92-4260-8820-770a6c183e3d.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](2a2911a4-ad81-45f0-ac8d-471d22f14595.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](2d493171-6fbc-4939-9245-0fa9b883c87e.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](2e4e2ec4-b429-41a0-920c-c6f4d085af5e.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](31fe637f-b533-47a5-9b07-beedcc2f327d.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](39191fce-d704-4788-bdba-f38acb02a6c7.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](3c5e84b4-4e9f-4bed-a0c8-2d41de52497d.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](3ef125b5-2ae0-497a-b4a0-55022e9de83a.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](3f1a04f8-71d1-4b08-8cdb-f49475aa2da2.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](420d6ded-087a-4023-bbb2-67c0a13e78ed.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](4e8bfca2-22e5-4e70-9c2f-60ca95965c85.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](52a3edd8-1e02-441e-8f24-4b5b48426ac4.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](52d5c5ac-7b6f-4e9e-9ab4-606ccb7f6e5d.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](52ff873b-13ec-409e-b437-5708ff0163a0.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](5438e84d-fe50-413f-8622-b014c5e6ed32.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](559e149d-6554-49f5-9db8-ef63decd028c.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](5aab8df7-97fd-47fb-9183-9c4c981d09f3.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](5bdfa079-fe67-4319-972d-898d4ddc78bb.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](60a421c6-0008-4b34-b14a-c931643422fc.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](67ae6d37-10f8-48ef-ace2-c58a8a5d4c2b.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](67d0985d-b0a8-4e0d-8c61-c04a5d412c59.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](7398f2ce-43b2-40af-982f-ba72b104d8bd.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](81d39746-e2a6-45d2-af91-833c34fb5139.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](8327b3de-409b-4425-8308-158f79e54358.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](87693224-ef02-47e4-8921-423d3db09106.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](8a57243d-610f-4b5a-adfd-f457a399ecea.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](8c6399bf-184e-4bb8-9cc4-7efe3e91d94a.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](8dfc5cd7-4a48-48dd-8873-ccd4ce26c762.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](8ff1cfe4-4d2c-4ddb-9218-34762928443d.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](939bc0ca-b1a2-431a-8869-6740497d536e.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](93e2a016-d8d4-4006-b8fb-d70e7d56dd37.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](9534f84b-ee50-41ce-8a90-a6152331d0fd.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](9c02d895-d22c-4bba-b969-55d57ca1995b.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](a10e2e65-200e-4d06-9421-d1c502f90386.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](a1196ab0-d677-4ff1-9c9e-04cfee0c051c.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](a618166c-4791-461b-abed-d6fe1109a20b.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](a66119a7-6ad4-4f76-834e-b14e1f38461b.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](b4cd36b9-4cff-4f17-b942-0dfd8617de32.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](bbe9f39d-f9ca-4e25-b3eb-35ac90912b40.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](c702f298-5937-4a8e-b90b-16bca0b12088.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](c7a6a2b1-b5fc-435a-8886-a04a35f6b22a.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](c81c6094-fe65-4a6b-a6e9-8a118e3242ca.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](c8c44416-a688-42d2-94ae-57e22c880330.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](d0b110ce-c93b-4db5-8cd1-40e298cbec16.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](da5e47bb-12b3-422b-9322-00d8e0d95804.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](e0a93ea9-7ef0-46f4-ae23-a3bb8df822d3.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](e90ffef1-4b76-4770-a653-67681ea83d94.md) · *ft*
 - [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](ee4ac1eb-80ca-4820-9417-d798b17dedde.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](ef6f4aba-4ffe-4655-9aa4-c6d615776ba1.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](f78a2e10-8903-48f5-87bf-28d2d5b1815c.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](f797e887-34e4-4c69-886d-255acca16b20.md) · *ft*
+- [Greenland crisis as it happened: EU aims for ‘stabilisation’ of trade ties with US, as Trump unveils ‘Board of Peace’](f9129370-3b4c-4c6d-9e1f-47de89026a60.md) · *ft*
 - [The case for higher inflation in 2026](685ea881-657b-4741-a12c-5f027bb44d02.md) · *unhedged*
+- [EQT to buy UK’s Coller Capital for up to $3.7bn](45fca5a4-4422-4c24-8f26-afc3392afcbe.md) · *markets*
 - [FTAV’s further reading](b9fc40d7-151a-4bf1-81f7-cc6c32a7ba2f.md) · *alphaville*
+- [UK government borrowing lower than expected in December](d92234e4-df09-448b-815a-b28817136339.md) · *ft*
 - [Surprise, surprise and supply chain shifts](ee710a36-00c4-4635-9c14-5d438e4e2281.md) · *technology*
 - [B&M cuts full-year outlook as new chief clears old stock](2eb1aaaf-8734-453c-88f9-872d3a152a0f.md) · *ft*
+- [Beazley rejects Zurich’s £7.7bn takeover offer](43e40698-385e-4622-ace4-49d80aca7820.md) · *ft*
+- [Young’s targets move to main market after record festive season](fc939df5-61a2-4e5b-b505-b379731b2386.md) · *ft*
+- [Trump’s Davos rant should alarm Starmer](8dd40767-8698-4526-aad5-ee4fab44dd19.md) · *ft*
+- [The opaque Iranian military force tightening its grip on power](a52ba531-3cdf-44d7-826b-12b62adc86c7.md) · *ft*
 - [Thoma Bravo doles out hard truths about software pay](2dd141c5-570e-40ee-a29f-e54b8449c2f7.md) · *lex*
+- [Help! I’m a tooth grinder](b4292d6d-4fe5-4238-8845-be4df3a7b283.md) · *ft*
+- [How Trump turned international relations into a real-estate game](d59c8d44-36e5-4c82-a3af-b4b81970a965.md) · *ft*
 - [No FT, No Index (part 2)](fc504668-caef-473e-a0b0-c21b45a03b44.md) · *alphaville*
 - [So you tried to buy a country . . .](3fb72493-61aa-477c-8893-6928cc23e3a2.md) · *ft*
+- [Keir Starmer’s allies ready to block Andy Burnham’s bid for Westminster comeback](7066b1e8-30f9-4bf4-a3bb-cd4b02d0472c.md) · *ft*
+- [Big Tobacco is turning into Big Nicotine](701f58d2-66f8-4dfb-91de-f49dadecc24e.md) · *ft*
 - [Davos, off the record](bdca375c-10fe-43bc-9a24-754353bb8530.md) · *ft*
+- [‘I don’t like banks very much’: Farage defends plan to end BoE payments on reserves](acbe693c-4ad8-43af-8571-fed031fe4aad.md) · *ft*
+- [Glyph, by Ali Smith — brilliant writing that responds to the way we live now](dd4a0ac6-7b2c-4321-b4e8-bdb082e5ab35.md) · *ft*
+- [Trump’s crusade against offshore wind dealt legal setback](3156c054-6ba9-47ba-bf88-65a3350c9340.md) · *markets*
+- [No Other Choice film review — downsizing turns deadly in Korean black comedy](a08bf630-3a0a-4912-aad7-89d7e4add042.md) · *ft*
+- [Farage’s tactical mastery and strategic gaps](a4443ebd-64dc-4df7-843f-1f0b26422e03.md) · *ft*
 - [Vanguard cuts UK exposure across £52bn fund range](7d52615d-8abc-42a9-9dcc-111b10c15319.md) · *equities*
 - [UK’s broadband ‘altnets’ need some serious rewiring](a27bee11-bad7-48b5-98f7-11525a97e58d.md) · *lex*
+- [How to interpret US inflation data](2516fc95-da06-4621-ab5a-faee128883f4.md) · *ft*
+- [‘Thank you, Tony’: Blair’s ‘Board of Peace’ role prompts Trump praise and Westminster anger](32687646-f278-4bae-bade-3a2d79588d42.md) · *ft*
+- [Thanks Donald, Europe will take it from here](fe36182a-f7d9-4f15-a401-2fa7df32968a.md) · *ft*
+- [Donald Trump’s rollercoaster day at Davos eases threat of transatlantic trade war](888aadf6-6ce4-48f4-8c51-731251b71e52.md) · *martin-wolf*
 - [The AI Shift: What millions of job ads reveal about AI displacement](7fbc1871-2b84-4973-813b-b48a1c097a69.md) · *technology*
+- [Private equity moves deeper into US law with personal injury firm deal](afddc923-9fd3-452c-b515-d24960b1259c.md) · *markets*
+- [Jared Kushner sets out $30bn vision for ‘New Gaza’](b6ad9dde-d034-4cfa-a9d0-e799f8360d9d.md) · *ft*
+- [Nato chief and Donald Trump discussed revamp of US-Denmark military deal](706b7233-9e16-4f64-970e-5732988969e5.md) · *ft*
 - [French supertax on wealthy raises only a quarter of planned revenue](85aeb788-b1d0-4247-bd6d-bc0751ec13a4.md) · *ft*
+- [UK civil servant in charge of Ajax armoured vehicles sacked from role](91103519-eacd-45f6-be86-15ddd589dc02.md) · *ft*
 - [Elon Musk’s SpaceX lines up four banks for blockbuster IPO](55235da5-9a3f-4e0f-b00c-4e1f5abdc606.md) · *technology*
 - [Oscar nominations 2026: Sinners blessed with record-setting 16](ec8ff533-7b35-43ff-8e2c-22c2046367b9.md) · *ft*
+- [US pushes Russia and Ukraine towards direct talks in Abu Dhabi](73186d16-d356-4433-af22-535ac2727e0e.md) · *ft*
 - [From bored of peace to the Board of Peace](14995028-168c-46a6-9aba-6a7a54d15557.md) · *ft*
+- [PCE inflation stays above target through November](347a6a31-da8a-4758-95d6-910ee68fd590.md) · *ft*
+- [Universities lead the way to a new relationship with China](0c9d44a4-59c4-406a-8c12-1b440c33a29a.md) · *ft*
+- [Number of police forces in England and Wales to be reduced significantly](d05fe34c-c1c3-4a6f-80c4-3d18d43e8183.md) · *ft*
 - [FT quiz: the week in news](93b655fb-08b5-413b-b2c6-78cff3b87931.md) · *ft*
 - [France seizes Russia-linked oil tanker in Mediterranean](25976671-3f7b-4e09-a837-62b1a61dc2e0.md) · *ft*
+- [Sanctioned oil trader sues ‘brazen conman’ over alleged CIA swindle](a471ebb2-5d5c-488a-866a-133265a1bd4a.md) · *markets*
+- [Donald Trump sues JPMorgan and CEO Dimon for $5bn over debanking](da3b880c-fcab-47d8-a40c-9e6755616e94.md) · *ft*
 - [Data centre suffers setback after UK government admits planning error](888c756f-4de1-4b71-a0cb-05db1098f976.md) · *technology*
 - [AI advertising wars are finally breaking out](21455358-3cc1-4459-940f-b7798679b0da.md) · *technology*
 - [EU leaders fear for US relationship despite Trump climbdown](58cbcac1-f9ae-4ed1-9a69-e005d9fdd37b.md) · *ft*
+- [‘Everybody is trying to capitalise on the chaos’: The race to replace Starmer](4c1a4601-3790-401f-b2f2-9e42b1bb939c.md) · *ft*
 - [Trump’s alarming threat to invoke the Insurrection Act](fa6a6e7d-801a-4f67-b892-4ecc5e65fc17.md) · *ft-view*
 - [EU leaders push to implement Mercosur trade pact](a9342e79-6a27-4cc5-aeec-fd512c0e89a0.md) · *ft*
+- [Venezuela’s lawmakers back oil sector reforms](e78a8e53-3997-47a2-8812-261a19e14d6a.md) · *markets*
+- [Taco FTW](842dc6af-d292-4a56-809a-3231893e6922.md) · *markets*
 - [Intel shares drop 17% as supply issues limit growth](847efe3b-44c5-44cc-9529-16bb01e21484.md) · *technology*
+- [Ford and GM get US permission to set up banking units](a2a6bbf6-f841-466f-b8f5-c190bd9ed923.md) · *markets*
+- [FirstFT: TikTok strikes deal to remain in the US](4c13efb7-8d6e-4518-af5c-32eab324736b.md) · *gillian-tett*
 - [JPMorgan boosts Dimon’s pay to record $43mn](340ee8ce-46fe-4107-ac9b-595fbb16ca1e.md) · *ft*
 - [Flatter Trump or fight him? Smart billionaires do both](b0f16c20-5b82-40ee-866e-11131df0d229.md) · *lex*

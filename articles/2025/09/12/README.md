@@ -1,6 +1,6 @@
 # 2025-09-12
 
-122 articles · [September 2025](../README.md)
+123 articles · [September 2025](../README.md)
 
 - [Nasa discovers possibility of life on Mars](9ed95989-151f-4626-bf0f-c50331b6befc.md) · *ft*
 - [Letter: Good to see the return of the rectangular put-down](70a15c2e-e93a-4043-8950-6019e3195105.md) · *ft*
@@ -96,6 +96,7 @@
 - [Starmer hit with wave of Labour anger after Mandelson sacking](19891730-f620-436c-ac61-568377302626.md) · *ft*
 - [Directors’ Deals: Aviva chief executive raises stake](5c1a6a49-2843-4b7f-9359-ca4d4e769963.md) · *ft*
 - [Stockpickers: Computacenter, Mobico, Funding Circle](1f1e4aee-c582-4e60-a739-b34627422bc1.md) · *ft*
+- [The strains on the private equity model are showing](f86c522f-4e49-48fc-abe4-c6dcfb02fa25.md) · *markets*
 - [Larry Ellison, the tech world’s great survivor](19b2735f-b91e-4cc6-94cc-32322c21eb77.md) · *technology*
 - [‘Data like you wouldn’t believe’: the rise of unofficial US economic reports](d0d3fa3e-cd43-43db-a4e4-10de2f9ebb88.md) · *ft*
 - [Armani’s flair suits fashion better than finance](dfa9e55d-8d2c-49eb-885a-45390d70fa38.md) · *lex*

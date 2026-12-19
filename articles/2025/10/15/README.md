@@ -1,6 +1,6 @@
 # 2025-10-15
 
-98 articles · [October 2025](../README.md)
+103 articles · [October 2025](../README.md)
 
 - [Scientists warn first climate tipping points have been breached](0bdcd5ad-84cf-47c2-957c-47bf794af51d.md) · *ft*
 - [US revokes visas of individuals who ‘celebrated’ Charlie Kirk’s death](ca7d1cf7-cfa7-4457-9c14-84f2284d71ca.md) · *ft*
@@ -9,6 +9,7 @@
 - [CME’s Middle East trading volumes jump as hedge funds rush to Dubai and Abu Dhabi](8baac0f0-837e-4777-806f-b2004efdaae5.md) · *ft*
 - [Transcript: Investors turn to private economic data](a5e376bc-7b9b-4510-ae01-953ab79f06af.md) · *ft*
 - [The meltdown at Nestlé](6fde8b37-458e-4611-b878-da2959766ce4.md) · *ft*
+- [Investors turn to private economic data](822beb8e-d57d-46ac-9ff1-b249a6e0f246.md) · *ft*
 - [Mission to Mars: The new space race](911df706-0aa7-4235-97c3-cb35b7d3d7c1.md) · *technology*
 - [OpenAI makes 5-year business plan to meet $1tn spending pledges](a169703c-c4df-46d6-a2d3-4184c74bbaf7.md) · *technology*
 - [Philanthropy can help mitigate Budget inheritance tax increases](115a38c3-5b13-4945-bac9-72ba8ad5951f.md) · *ft*
@@ -25,6 +26,7 @@
 - [We can restructure debt for humanitarian ends](f48dc28c-8f42-4745-9b3a-9710597baaa4.md) · *markets*
 - [Recipe: Chicken paprikash is your new chaos-free dinner crowd-pleaser](35799c48-a4a6-4002-a359-d89bd129492b.md) · *ft*
 - [We need a new monetary-fiscal settlement](36405985-839d-41f1-9839-c4d841b5b161.md) · *ft*
+- [Crackdown or capital grab? Turkey state fund controls 1,000 businesses](5c1382f3-cb3e-4a32-8a95-efac9317e9cd.md) · *ft*
 - [Gerhard Richter at Fondation Louis Vuitton review: a provocateur who duels with everyone](2d97af14-9592-435a-a56f-98e486f4e5ad.md) · *ft*
 - [Murdaugh: Death in the Family TV review — Patricia Arquette is regal in southern true crime saga](290502bb-5527-4c99-912f-0e4fa969e292.md) · *ft*
 - [How long can Mexico’s president straddle populism and pragmatism?](4ca40b9a-a831-487a-8aad-b131899920bd.md) · *ft*
@@ -33,6 +35,7 @@
 - [Private capital titans convene in London](3bde7bf7-d627-4ce6-9729-28c8b47c35bb.md) · *markets*
 - [Venezuelan bonds surge as Trump administration ‘plays hardball’](c7605414-10f5-427a-bc98-0a03161d5fad.md) · *markets*
 - [Can Tesla stay a trillion dollar company on just two models?](b3d1875f-c2c3-4b9d-86c6-cb20bb94a87b.md) · *ft*
+- [Top US financiers sound alarm on lending standards](f1b61807-c199-4fee-9bd4-dea738e1a0ac.md) · *ft*
 - [Transcript: The meltdown at Nestlé](4fd302b6-a4d2-4e95-8f61-9f4157cf84ee.md) · *ft*
 - [Good Budget and inflation news needed for the Bank of England to cut again this year](8d8c12fe-0363-4d70-9019-0abaa156ed7c.md) · *ft*
 - [Central banks have been buying a squillion tonnes of gold, promise](6144f373-f217-423e-b7c4-e872ff323fbe.md) · *alphaville*
@@ -52,6 +55,7 @@
 - [Letter: Pioneering pop video](9f91e49c-a5eb-4007-bc36-cc15b407fdc3.md) · *ft*
 - [Letter: EU must resist pressure to water down anti-deforestation law](a0396c7f-4d56-405a-a2fa-08ebdaa8a3e9.md) · *ft*
 - [Stellantis plans $13bn US investment to beat Trump tariffs](25264131-a308-4c55-9303-0bbb6b6b1a7c.md) · *ft*
+- [Britain has lost control of its borders, home secretary admits](dc92efc5-3863-4a2f-9344-6df869f48031.md) · *ft*
 - [Rachel Reeves suggests spending cuts and tax rises on way](288f85d2-0c6c-47ac-9fc1-0aa9be538f3d.md) · *ft*
 - [UK data centre start-up Nscale strikes $14bn Microsoft deal in push for IPO](7fa46fcb-c2a2-4960-88d4-5da7f9d13ae1.md) · *technology*
 - [Crypto futures go mainstream but will institutions buy them?](178add63-8d12-4a10-a9b6-6231943bcbb5.md) · *lex*
@@ -68,6 +72,7 @@
 - [Freshen up your autumn look with a belt](c0ed02c0-7476-4c11-b08f-cef0f4644a59.md) · *ft*
 - [Why green growth needs creative destruction](d424060c-df20-4ffa-b672-4be50b05974b.md) · *ft*
 - [Raila Odinga, Kenya’s veteran opposition firebrand, dies aged 80](5afbb0ad-9bc4-4758-9cf4-0b169704ff24.md) · *ft*
+- [Spy case witness statement reveals UK desire for ‘positive’ relationship with China](b58fff7f-65ed-470c-bcbd-9371f4b78bf3.md) · *ft*
 - [It’s CPI day — where’s CPI?](51213085-0932-43fb-b9e7-3167b166bb84.md) · *alphaville*
 - [Marina Abramović’s Balkan Erotic Epic is a grand and elemental experience — review](c70a26c1-e5c3-4c76-82b4-2076a529e146.md) · *ft*
 - [BlackRock, GIP and MGX in $40bn data centre takeover to power AI growth](f7f0457a-df43-44a2-bfa8-4e3d7dbcf2b8.md) · *technology*

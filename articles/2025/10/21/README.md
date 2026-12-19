@@ -1,6 +1,6 @@
 # 2025-10-21
 
-106 articles · [October 2025](../README.md)
+108 articles · [October 2025](../README.md)
 
 - [Maccabi Tel Aviv says fans will not attend Aston Villa match in UK](07adb986-d809-43de-8447-468bd12156ce.md) · *ft*
 - [Letter: America’s plan for skilled visas is already happening](4444473c-f710-4969-993e-7a275daa4e7f.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: The big lesson of Italy’s railways liberalisation](a0c984fe-bf0d-4e5d-b0eb-55876040ad6b.md) · *ft*
 - [Letter: How to make investing more straightforward](a6fe0f87-5f33-465c-a6c9-66868d613d91.md) · *ft*
 - [BHP sees ‘resilient’ commodity demand despite slowdown in China](a0423150-c8f5-4efa-847a-bdbb9c3db8de.md) · *markets*
+- [HSBC taps former NatWest executive to lead UK business](6354d031-5029-40a8-97d2-f5d2027f6b57.md) · *ft*
 - [Japan’s transformational coalition deal](1b78295c-53d7-4cf1-b04a-c05cdb80d5b9.md) · *ft*
 - [How safe is melatonin?](72521828-719c-4913-ae8e-844fc2ce265f.md) · *ft*
 - [Introducing Untold: Toxic Legacy](6ed50186-aae6-45f8-9b94-b2a21a68f6a5.md) · *ft*
@@ -85,6 +86,7 @@
 - [L’Oréal chief says Chinese market stabilising as beauty giant eyes more deals](f8ed4fbe-3657-4d23-bd51-23ac353a26a8.md) · *ft*
 - [The US forces threatening Venezuela](dc10dbae-14e6-4819-97ef-9df7cd1a2d01.md) · *ft*
 - [Kim Jones is betting big on Asia](62d0f1b5-db8b-44bc-9093-b2f543cd6bdf.md) · *ft*
+- [Lawyers and accountants push back against UK anti-money laundering reforms](4deb8a5d-003c-446d-b0ad-38b18aa71c2b.md) · *markets*
 - [A bold plan to close Britain’s skills gap](51d3809a-8eaa-4d38-a9db-f36544adafbb.md) · *ft-view*
 - [BCG appoints new chief risk officer after Gaza aid controversy](5a93aae7-d76d-4aa2-88ac-dde54141305f.md) · *ft*
 - [ITV shares sink after John Malone’s Liberty halves its stake](64973ed1-d0bd-4a39-b4f3-dda6819f78a2.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-09-22
 
-86 articles · [September 2025](../README.md)
+94 articles · [September 2025](../README.md)
 
 - [Letter: A sixties bus ride with aid workers bound for Kabul](97d345cc-f919-47f6-9120-bfcff05ce8aa.md) · *ft*
 - [Letter: No UK banks rank in the global top 10 for AI talent](65eb5622-fb1d-40e3-bd25-8159d2f34ff0.md) · *ft*
@@ -8,10 +8,12 @@
 - [Letter: Custom-branded uniforms? Still to catch on in the UK](64b39de1-efbc-4594-9045-eea566cd8818.md) · *ft*
 - [Letter: Western powers need new Palestinian rallying cry](627de51a-bbcf-40c3-8d69-e187f7264ca7.md) · *ft*
 - [Transcript: The ugly truth about Trump’s ‘beautiful tariffs’. With Martha Gimbel](9a758884-fff8-4c30-acf7-3656b2fcd83b.md) · *ft*
+- [Business school professors’ picks](a0a11d55-7a81-4a84-8e64-943dea1a5e1c.md) · *ft*
 - [School economics class: How to tax the British people (if you could start from scratch)](8ea152d4-6f6e-4a6e-ba96-c7f6803f0f18.md) · *ft*
 - [School IB computer science class: Why memory chips are the new frontier of the AI revolution](bee99570-9669-4c2d-b104-3fff9bbf7fde.md) · *ft*
 - [Pfizer seals up to $7.3bn takeover of weight loss drugmaker Metsera](aee4a71c-7ad6-4cde-852f-720a97542fac.md) · *ft*
 - [Letter: Tenerife hotelier has good news on the Ryanair front](aee0224b-4f86-47ab-9308-f41782220ce8.md) · *ft*
+- [Letter: Gaza — a canary in the capitalist coal mine](c22fa08f-e064-4df8-b0e9-4431634298ec.md) · *ft*
 - [Letter: Could Major’s merger suggestion come to pass?](ac424c41-58fc-4d97-a41e-d9dc9ac100f1.md) · *ft*
 - [Big Tech is losing a battle with Brussels](a588d698-c97b-4f6a-b53d-aa497526097d.md) · *technology*
 - [The Stand revisited and a Faustian pact — the best new sci-fi books](0bd8d909-01f5-475c-b608-3fe201b89765.md) · *ft*
@@ -37,15 +39,18 @@
 - [The Sidemen management group secures funding for global expansion](9e7e3955-dd9e-4e0f-b22c-fca01a480485.md) · *technology*
 - [Transcript: Big Tech is losing a battle with Brussels](68ee8a30-5eab-4875-8c0b-0e6890b5ff48.md) · *ft*
 - [Executives found guilty of fraud in Singapore Wirecard case](8c51f6b6-6d93-4d03-9607-8aafe471b265.md) · *ft*
+- [A woman or the next generation: is Japan ready for a different sort of leader?](4f524505-026e-465e-9c1a-8c8caa1f5a4d.md) · *ft*
 - [FTAV’s further reading](cc084d5e-a9e3-4778-b7d3-eeee0b6cc22e.md) · *alphaville*
 - [Dutch reject next EU budget in early skirmish over bloc funding model](5b705546-4134-4cb7-9ce8-dfeae462560c.md) · *ft*
 - [Private market firms warn of mis-selling](5e49f59e-97d3-41b4-b589-138e9a070da8.md) · *ft*
 - [How broad is the rally?](ef370246-5d65-424e-ab40-a947f76fb9b4.md) · *unhedged*
 - [Indian IT shares fall over fears from Trump’s $100,000 H-1B visa fee](cdb95bc1-84c0-45a2-81f5-738b778453fd.md) · *technology*
+- [North Korea sets conditions for renewed talks with US](2c78334f-cbff-403c-9d36-5dd9d3c6efe0.md) · *ft*
 - [FTAV Q&A: Srikanth Jagabathula](ba4eeacc-8b6f-4acc-b3ac-3f2764d3cec7.md) · *alphaville*
 - [BBVA raises offer for Sabadell to €17bn](66f1c6a8-59a9-4a8d-bb01-34b892a9bc77.md) · *ft*
 - [Nigel Farage vows to ditch indefinite leave to remain for migrants](4e1641eb-89f6-4c26-b190-cc9151e520dc.md) · *ft*
 - [Israeli ministers call for West Bank annexation after recognition push](c86cb087-da8c-4e4f-926c-40804b3992e2.md) · *ft*
+- [Lib Dems cannot afford to stop the stunts](a5dc985d-1b3a-454e-88e0-ea163005e8ac.md) · *ft*
 - [Middle East royals invest $680mn in London property developer Regal](1b26a1dc-2d0a-4ba6-aacc-ed8f54cb4ced.md) · *ft*
 - [Olivia Laing on Danilo Donati, ‘the secret magician of Italian cinema’](4b2ee9ab-59c0-4cc6-bb5e-21372efc0732.md) · *ft*
 - [Bethlehem: a barometer of Trump’s America in charts and maps](ec8b67ed-a7de-40f9-bf43-b368a5b12758.md) · *ft*
@@ -54,8 +59,10 @@
 - [Friedrich Merz picks new German investment tsar and railways chief](0e3ee583-243a-4716-b6b7-108eeafdbdab.md) · *ft*
 - [UK under pressure as BMS sets US-level price for schizophrenia drug](0913ee5f-1631-4e1b-8bd8-99ce2c9dd64f.md) · *ft*
 - [Happy 40th birthday to the Plaza Accord](9d2ddbd4-e447-487f-91c5-e367a85ea285.md) · *alphaville*
+- [The Weir theatre review — a magnificent revival of Conor McPherson’s modern classic](ed9131df-5f4b-4e9e-8d76-e6ae5f0d667d.md) · *ft*
 - [A Nordic noir home worthy of Bergman](9bb19312-0a7a-43b1-ade1-c633c27d3718.md) · *ft*
 - [DR Congo to end cobalt export ban in favour of quotas](89293fb8-69f0-4581-9d5d-29d2bb9e6165.md) · *markets*
+- [Traditional US trade lobbies are being left out in the cold](89f7c75c-431d-4435-a81b-caeeaa2d5ad7.md) · *ft*
 - [Chess: what’s your Fischer number?](82adc940-7e1d-45ec-87f2-1856b542f118.md) · *ft*
 - [And the FTAV charts quiz winner is…](58d10364-2f2c-41b2-a01a-73adb35de4f3.md) · *alphaville*
 - [Putin is playing a dangerous game with Nato](2ee21b5c-24fc-400e-a51d-2c197d09c471.md) · *ft*
@@ -83,6 +90,7 @@
 - [Disney to return Jimmy Kimmel’s show to airwaves after brief suspension](89344efb-0418-48f1-b0c0-cb5e16dd569f.md) · *ft*
 - [Supreme Court decision on Donald Trump’s firing of Lisa Cook looms over the Fed](c7b91795-46d7-4377-8830-8f21c89af0c6.md) · *ft*
 - [FirstFT: Donald Trump to meet Argentina’s Javier Milei for finance talks](43d2df6b-1938-4a6b-b748-afcbfd1408c8.md) · *ft*
+- [France recognises Palestinian statehood and calls for end to Israeli war in Gaza](2aee8308-6644-40e8-bc19-3d74ae349dc6.md) · *ft*
 - [FT Crossword: Number 18,168](cece2cb4-f58e-449a-9fac-20826dedc4cf.md) · *ft*
 - [Rachel Reeves urged to break Labour manifesto pledge and raise income tax](df3959e4-39ec-42df-bb37-f3825991db34.md) · *ft*
 - [Dealing with insurers is more stressful than events causing claims, says Which?](5e044ece-b76b-4dea-8964-a981744ab2ab.md) · *markets*

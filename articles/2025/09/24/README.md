@@ -1,6 +1,6 @@
 # 2025-09-24
 
-111 articles · [September 2025](../README.md)
+118 articles · [September 2025](../README.md)
 
 - [Trump links autism to Tylenol](8c37723c-4f25-41c9-8a95-ce12106b7206.md) · *ft*
 - [Transcript: Hedging the dollar](a916bcf4-7858-4575-8bf6-a3da023b9728.md) · *ft*
@@ -10,8 +10,10 @@
 - [Letter: It’s black hole baloney](016e72f3-9809-474f-a408-6ac9b82549cf.md) · *ft*
 - [US companies love AI. But can’t say why](1a592bc8-03d6-46a3-90a4-5ed8c0561e77.md) · *technology*
 - [A subprime auto lender collapsed. Wall Street has questions](3fec94bc-0fc2-493d-8276-5dde445fcc60.md) · *markets*
+- [China’s economy vs the world. With Michael Pettis](8ee51064-4427-4f92-b01b-a8f96144b1ca.md) · *ft*
 - [Scotland’s electric trains spark optimism for a greener railway](c6175859-9cd9-4aaa-831e-346e540d8184.md) · *ft*
 - [Why a hotter Mediterranean is a problem for sailors](c64c0e05-3ead-422e-bbf4-27ac3f06653b.md) · *ft*
+- [SailGP: high speed racing series wins over investors](b17931f9-7532-40f9-8d01-c1b96d23b04d.md) · *ft*
 - [Big banks unwind Hong Kong retreat as dealmaking booms](60900d56-7412-4d6e-89ab-9a4b84fbdbd0.md) · *ft*
 - [Can the world’s largest listed hedge fund rebound?](35811f33-0832-4a60-8c4d-8ab986a1faf1.md) · *markets*
 - [EU hired advisers on ‘forever chemicals’ who worked for manufacturers](a0be090f-a376-4cb0-8ef7-58254d080d0c.md) · *ft*
@@ -19,6 +21,7 @@
 - [Bigger, new-build superyachts selling despite market downturn](aa21e3c7-ad0f-4be7-aaac-fde720f28ef5.md) · *ft*
 - [We will frock you: inside the starry world of costume house Cosprop](c369ecb3-5e98-496c-9093-36bd74d8bb87.md) · *ft*
 - [E1 speedboat racing circuit banks on star power](31f86071-a8db-402c-a71b-a495e29fef3e.md) · *ft*
+- [High stakes of offshore sailing are an exacting test of leadership](9911a97d-0052-4664-8c3a-6aba19d24510.md) · *ft*
 - [Nett Hier! What Baden-Württemberg has to teach us about viral marketing](f9b306d3-518c-49c7-9905-240b8d8dfa0d.md) · *technology*
 - [New Zealand woos the wealthy with ‘golden visa’ changes](76ca455c-3b16-4413-8738-3f17431d125b.md) · *ft*
 - [Matt Smith’s killer instincts](90782951-473c-4ee0-ba47-e383372fbe29.md) · *ft*
@@ -72,6 +75,7 @@
 - [Nigel Farage declines to rule out link between autism and paracetamol use](429193b3-26d5-44d6-8f42-9b0a6a6e9ab5.md) · *ft*
 - [Bridge: draw the right number of trumps at the right moment](3876c042-425f-4a05-85f1-4caf3fa01545.md) · *ft*
 - [Who’s the baddest of them all?](fca0de83-e70b-4ea5-92bd-67a661a97f24.md) · *ft*
+- [BT chief raises concerns over ‘government-inflicted costs’ ahead of Budget](48dc159c-c5d0-4f73-947a-ed1783f3c45d.md) · *ft*
 - [Ukrainians take little hope from Donald Trump’s warm words](1830eeb3-a49f-4c50-b74f-a2783b47821a.md) · *ft*
 - [Europe’s necessary appeasement of Donald Trump](7d4866b6-28a9-4e69-9288-4e970447ffe7.md) · *ft*
 - [Angola seeks to buy minority stake in diamond company De Beers](7b0b6880-d7c0-4b7f-b185-cd969c08dea2.md) · *markets*
@@ -89,6 +93,7 @@
 - [FBI investigating deadly Dallas ICE shooting as targeted violence](e9572fe6-5bd5-4c8d-9a87-52eb647d0c99.md) · *ft*
 - [One Battle After Another film review — Leonardo DiCaprio turns leftwing guerrilla in best film of the year so far](9ddf0451-c569-49fa-aa7e-264afa25c442.md) · *ft*
 - [European tech hopefuls receive transatlantic boost](4ae11bec-cd43-4a08-834a-29d8c67809af.md) · *lex*
+- [Dublin’s real-life houses of Guinness](570127af-39a3-4b03-8060-f4b4d5077d5e.md) · *ft*
 - [MSNBC to show Sky News reporting after Comcast cable spin-off](9fa6a1c5-c723-4c9b-a0c5-8f55f6158379.md) · *ft*
 - [How to exorcise Argentina’s economic demons](5a747a2a-84bd-45cd-a5a5-3eb8014d9aaa.md) · *ft*
 - [South Korean investment in the US is now in peril](7c41e51f-5cab-4b0e-8e9d-5db1a4cd6030.md) · *ft*
@@ -104,6 +109,7 @@
 - [Rachel Reeves must ‘invest in London’ in Budget, says Sadiq Khan](631b1332-16d7-486d-8a24-babefe1d9e9b.md) · *ft*
 - [The battle for US media freedom](aa6d25a9-eeb1-4b9f-9e88-b9262dfff0e0.md) · *ft-view*
 - [Top Federal Reserve official warns against quick series of rate cuts](3af292a8-6e02-431e-a8b6-007aa99030e8.md) · *ft*
+- [Transcript of an interview with Austan Goolsbee](a4731db9-e326-43fb-8d33-1ab2dc660fca.md) · *ft*
 - [Plans for high-speed rail line in northern England suffer fresh delay](e6236087-e6d5-45d3-8d29-fe9a6d7484bc.md) · *ft*
 - [UK wants to end pricing feud with drugs companies, says science minister](47158365-8d96-4388-9c29-173a51a8792e.md) · *ft*
 - [Citigroup to sell stake in Mexico’s Banamex for $2.3bn](6a9cae1d-9f1b-43a7-a721-e2e4eb1fd33b.md) · *ft*
@@ -112,4 +118,5 @@
 - [Xi Jinping sets out conservative climate goal for China over next decade](440432f1-8045-43d1-972e-6864ea71de2f.md) · *ft*
 - [Donald Trump pledges to prevent Israeli annexation of the occupied West Bank](e5224c8b-c3af-46fe-8577-cd9c89992f98.md) · *ft*
 - [Andy Burnham launches thinly veiled bid to replace Keir Starmer](7b4a26ec-281e-4936-a1db-875add1f927e.md) · *ft*
+- [FT Crossword: Number 18,170](76ffde83-08db-49a7-b389-de9253b34b37.md) · *ft*
 - [Business cannot ‘carry cost’ of fixing UK workforce health crisis, warns BCC head](ea18b047-15c5-4f8b-9092-fa5747bc0080.md) · *ft*

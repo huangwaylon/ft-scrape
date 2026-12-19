@@ -1,6 +1,6 @@
 # 2025-09-09
 
-101 articles · [September 2025](../README.md)
+103 articles · [September 2025](../README.md)
 
 - [Trump signs executive order to rebrand Department of Defense](5bc3dc38-1f6e-4f64-918b-c054213e1f34.md) · *ft*
 - [Letter: Could immigration change the Irish question?](ec186694-c01d-477c-acdd-815fd6c6c469.md) · *ft*
@@ -73,6 +73,7 @@
 - [Up to 14mn car loans likely to meet compensation criteria, FCA says](ed45913c-4e45-4e76-aa0b-010ba707b4c4.md) · *markets*
 - [US hiring growth revised down by 911,000 jobs in year to March](6a9c93f6-9ee7-422a-9851-6a41d2b07c03.md) · *ft*
 - [Who’s who in Jeffrey Epstein’s birthday book](d0294fd9-5836-4b2d-8c96-bf467a5f7844.md) · *ft*
+- [Shareholders back Anglo’s ‘once in a generation’ deal with Teck Resources](43699918-cbbe-46b5-96ae-78c33c35a387.md) · *ft*
 - [The US labour market is still pretty warm](0a303c18-ee8f-46b1-8f99-3dbd917db6a1.md) · *ft*
 - [Starmer must not let his standards push be derailed](c7b16cfd-5935-47a4-a8fa-516de4854ce5.md) · *ft*
 - [Israeli president Isaac Herzog to meet Keir Starmer as calls grow for tougher UK action](eb8d5ce5-6c98-4742-b248-c9eaae75ef50.md) · *ft*
@@ -88,6 +89,7 @@
 - [Macron appoints ally Sébastien Lecornu as France’s prime minister](32222752-64e7-4045-803c-27c9db73f6c2.md) · *ft*
 - [Trump administration lays out its ‘Make America Healthy Again’ strategy](4e753ff2-ea99-4485-afa6-e72ae5b9ada6.md) · *ft*
 - [Nvidia-backed AI start-up Reflection nears deal for $5.5bn valuation](2d742d50-5b16-49f8-ae61-8f6adaf15dc8.md) · *technology*
+- [Bonus ep: How the UK is navigating the Trump era](2fbbfbfb-9b01-42c2-b3c2-9b243d4e9703.md) · *ft*
 - [Apple launches skinny iPhone as it holds prices despite tariff costs](07ff31dc-1f5d-4e7a-8735-eb4c9ed48081.md) · *technology*
 - [Live from the FTWeekend Festival in London](8fa33631-edcc-4f88-ae04-f0bf6fe42a28.md) · *markets*
 - [Keir Starmer tightens grip on UK economic policy with powerful ‘Budget board’](0121924c-b2ec-4bad-bfda-9fffffa56639.md) · *ft*

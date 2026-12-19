@@ -1,37 +1,55 @@
 # 2025-12-20
 
-37 articles · [December 2025](../README.md)
+56 articles · [December 2025](../README.md)
 
+- [FT Crossword: Polymath number 1,366](17c1610c-5b16-4d13-993a-0cc0ff7f7980.md) · *ft*
+- [FT Jumbo Crossword: Number 18,244](9f5a4d48-a3f6-4b54-9ee4-ae8608cc789b.md) · *ft*
+- [FT Crossword: Number 18,245](7d4326ed-a349-4d12-a7ee-87a47251617e.md) · *ft*
 - [Letter: AI comprehension test](e119f265-a138-4c46-adf5-19f4424ab4fb.md) · *ft*
+- [Letter: Think of central bankers like celestial navigators](e8105422-dbd4-428b-9ac8-2a95baf2ad24.md) · *gillian-tett*
+- [Letter: Nato’s Narva scenario](3e17a857-7c6c-480e-b835-1ea5d6e0b68c.md) · *ft*
 - [Letter: Ruskin put ‘seeing’ ahead of talking and thinking](0751e4ec-89b1-48cd-9118-7fc71642b007.md) · *ft*
 - [Letter: What Trump has in common with Gramsci](6bed3625-c1a8-4ee2-8018-1d5516fda77b.md) · *ft*
 - [Letter: How to engage children with a love for reading](9d224d4a-77de-4844-ae7b-65402e53f668.md) · *ft*
 - [Letter: Arkwright’s almshouses](59eac358-53ce-4d68-a4ec-157adb0a247e.md) · *ft*
+- [Letter: Volcker’s twin advantages — height and a taste in cigars](6408315a-0ba3-41a6-9f67-07694d67c359.md) · *gillian-tett*
 - [Letter: No need for nostalgia for the art connoisseurs of the past](621efc01-d069-499c-bd36-96cd35dbc0db.md) · *ft*
+- [Transcript: Quizmas special — Political Fix’s 2025 nerd-out!](bb99dd2a-6e22-4a3a-9430-a8e42f842a03.md) · *ft*
 - [Australia confronts grief and discord in wake of Bondi Beach massacre](11fa7a69-b4d0-4826-9f87-f9f68366a0bb.md) · *ft*
 - [What we know about the new Jeffrey Epstein files release](9cd16b30-d2f0-4da0-acdc-6ff53ed06a68.md) · *ft*
 - [Australia’s biggest pension fund to cut global stocks allocation on AI concerns](4be26ef3-3f06-44c0-8878-60370336581c.md) · *equities*
 - [Transcript: Congress’ healthcare fight carries big consequences](8767ac9a-3a8d-47dc-bc65-9579ff430658.md) · *ft*
 - [From the Grinch to the Christ Child — my top five Christmas heroes](c49e243d-e449-4542-99d1-08ad0a9e4215.md) · *ft*
 - [Learning Yoruba with my daughter](f45145a8-eb15-4ae6-89b5-ae58be4aef3b.md) · *ft*
+- [Patchwork, but make it wood](b1fa6880-6cef-494e-ac7f-3fded5eedb68.md) · *ft*
 - [Year in a word: Tradwife](d8ade7f4-5b4f-48fb-980b-47cc733b6f03.md) · *ft*
+- [Great cheddars to gorge on](e69cd9a5-3a1b-4b63-b472-32af77e39b7b.md) · *ft*
 - [HTSI editor’s letter: take a bow 2025](28cb0d60-9d4b-4478-be1c-442e5eddf357.md) · *ft*
+- [When the shopping arcade sparkles back to enchanted life](e6cd8975-7410-4008-9f40-65784af665b4.md) · *ft*
+- [Visiting Hamnet country — and it’s not Stratford](3014a2b0-12ab-42c6-a743-24ff520755d6.md) · *ft*
 - [The money lessons we wish we’d been taught at school](06eb04ab-2af5-4d31-8429-bb57b8214036.md) · *gillian-tett*
+- [FT writers on their most thrilling musical discoveries of 2025](5d59715f-db50-4216-a5f4-d9add4b14d2d.md) · *ft*
+- [The Crystal Palace Dinosaurs are getting a glow up](24514916-4e83-4903-8cd2-164392c45922.md) · *ft*
 - [Pitting Nimbys against Yimbys is a bad idea](f4563769-d564-4871-844e-9567ea007daa.md) · *ft*
 - [What to give to Richie Rich](76b3162c-e5c9-434c-9285-8295747a4e1c.md) · *technology*
 - [Neom Wellbeing founder: ‘The entrepreneurial skill is to defer to other people’s expertise’](1f01faed-ef87-4a15-9a07-4af43c1bff19.md) · *ft*
 - [Can ChatGPT help with a midlife crisis?](8b6e0a41-f3d1-474d-9d69-d5e0b897907b.md) · *technology*
+- [Katherine Rundell on the secret history of unicorns](5f8bef1a-431f-4bad-9e56-4569d66e1602.md) · *ft*
 - [Have we reached a tipping point on public debt?](bee3d60f-adfd-49d2-9e82-a7e35ecf867a.md) · *markets*
 - [Three TV addicts on the best (and worst) shows of 2025](b6bd468f-68f2-433e-83fd-f5656f76da7a.md) · *ft*
 - [My sherry amor – a love affair with Spanish wine](7a994945-f2e1-46c2-b407-1e93e1842522.md) · *ft*
+- [‘An Unexpected Volume of Calls’, a short story by Denise Mina](9ede1b1b-1ea7-4a43-9494-f05825d00cdf.md) · *ft*
 - [Year in a word 2025](9bee0847-c9c5-423a-a674-37501cdaeaeb.md) · *ft*
 - [Struggling vintage champagne market begins to fizz again](1b7ae5ee-1752-4b18-acfb-05415cb67442.md) · *ft*
 - [Here comes the sun: light amid the UK gloom](925e025e-214a-4b04-96e2-d7a66c70e145.md) · *ft*
 - [What wines are worth cellaring?](2ab723b7-3347-4e3c-b35a-c3689e98a6ba.md) · *ft*
+- [Can a sacramental winery in New York get its groove back?](9855dfe6-be4b-41f0-b089-52f34cf8877f.md) · *ft*
 - [The case for denial](ce7f5696-ea62-4759-a89d-3f0f09b12b25.md) · *ft*
 - [Leather tabards. Pork scratchings. Flaming desserts — Jay Rayner reviews Rosi, London](e0503bf2-9b52-462a-97a4-3f5c2ab5cc15.md) · *ft*
+- [Director Josh Safdie on Marty Supreme and the ‘urgency of dreaming big’](e71e75cf-bcb9-4664-ae5f-2b8e3c8d2754.md) · *ft*
 - [SpyGPT will shake James Bond’s world](39259536-db7b-4daf-9081-4402c0dd5ce7.md) · *technology*
 - [Inside the secret supply chain fuelling America’s wars](d7f95899-d634-43c9-adac-da8da67f3cdb.md) · *ft*
+- [EU plan to relax petrol car ban dismissed by Fiat maker](7d329ac4-2b09-4285-bf6f-5ce063ec01d9.md) · *ft*
 - [Gold funds shine after year of record highs](988894fa-790e-428a-81d7-a988edc01bec.md) · *markets*
 - [Elliott’s bookshop gamble is turning into a page-turner](8c935c0e-e576-44ea-b315-bfbf89473f4b.md) · *lex*
 - [Epstein files release leaves Trump facing fresh row over limited disclosures](d45702ed-ea92-40e1-958c-777d33779567.md) · *ft*
@@ -39,3 +57,4 @@
 - [Sports business stories to watch in 2026](21ccba68-6af3-49dc-8d46-04e1f98a5894.md) · *ft*
 - [Chart of the Week: America’s current account woes](c26fbd0b-d27e-4ff5-be43-fbceea9d5267.md) · *unhedged*
 - [Robey Warshaw partners share £40mn profit](bbe87541-7230-495a-8903-b9004eed107c.md) · *ft*
+- [US justice department under fire for removing Trump image from Epstein files](a1a1bf4f-96f7-4280-842e-ccdf10de291d.md) · *ft*

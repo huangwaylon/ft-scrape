@@ -1,6 +1,6 @@
 # 2025-09-27
 
-54 articles · [September 2025](../README.md)
+55 articles · [September 2025](../README.md)
 
 - [Transcript: An FCC insider on Kimmel, TV and free speech](8fb72b86-bcf2-4770-9ad8-302d7f89b968.md) · *ft*
 - [Vote for the FT News Briefing in the Signal Awards!](2ca65c6f-2278-4e90-a496-a57477446e22.md) · *ft*
@@ -27,6 +27,7 @@
 - [The HTSI autumn arts special: heroes and villains](188c6124-4a96-471b-85b8-c720dc2ad161.md) · *ft*
 - [Geese: Getting Killed album review — roiling rhythmic energy](79bc77a9-8f75-400a-903d-2ebc134d99ef.md) · *ft*
 - [Olivia Dean takes it to the next level with The Art of Loving — album review](07f08926-2fe0-4601-a859-076ac74b8151.md) · *ft*
+- [Did the ancients get better sleep than us?](eea371b0-229e-4896-9779-7b9729afb803.md) · *ft*
 - [Why is German Kabinett so underappreciated?](fa0ad8b3-58ed-40f1-b182-ef8a1b987c63.md) · *ft*
 - [Ringo Starr: ‘The Beatles are still selling records — we do billions of streams a year!’](9570d412-9b6d-40db-95fd-e47a0c5a2439.md) · *ft*
 - [‘A cheery slap about the chops’ — Jay Rayner reviews Island, King’s Cross](9acd3b68-f607-45af-aad3-77cc639e1c3b.md) · *ft*

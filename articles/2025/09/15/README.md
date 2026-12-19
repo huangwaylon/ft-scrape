@@ -1,6 +1,6 @@
 # 2025-09-15
 
-105 articles · [September 2025](../README.md)
+107 articles · [September 2025](../README.md)
 
 - [Letter: Speaking up for cyclists everywhere](87925816-bfec-424a-8726-7c7b5cf2fe78.md) · *ft*
 - [Letter: Consensus-seeking is EU’s rational survival strategy](3c0dcc82-d74a-40d3-a3e3-65af1a3e8050.md) · *ft*
@@ -16,6 +16,7 @@
 - [For god’s sake, spare me from business hotels with personality](af9e39a2-1fce-4425-acc3-55491cdeb961.md) · *ft*
 - [Welders, engineers and data scientists: your country needs you](6303f45e-0a4c-4bc8-bae0-a39d66002851.md) · *technology*
 - [School geography class. From immortal jellyfish to elephants: scientists probe secrets of long-lived animals](ed420452-38be-415a-bea2-68202153fa49.md) · *ft*
+- [Can China stop its EV price wars?](5f73d241-41f6-45d7-b8dd-1b35f2dd1349.md) · *ft*
 - [School economics class: UK economy failed to grow in July](4e265ddc-120a-4ce5-a6c6-e47d826cf398.md) · *ft*
 - [Turkey’s opposition is under siege](39d50065-188d-44b5-97f5-ca9bc60f2d7a.md) · *ft*
 - [The niche debt tool at the heart of Apollo’s private credit machine](44599f08-816e-436d-bc11-195ba08adfe1.md) · *markets*
@@ -40,6 +41,7 @@
 - [Fed set to cut interest rates as Jay Powell faces dissent over slowing economy](af41b26c-f3fc-4a20-a744-23fccadd0c27.md) · *ft*
 - [UK fintech SumUp explores listing at up to $15bn valuation](cac3e013-617b-4ffe-87ec-2ef577d22a2e.md) · *markets* (technology)
 - [India’s push for EU trade deal hit by basmati rice dispute](c82120a1-5387-4dd4-b9ff-d84dbae27441.md) · *markets*
+- [Crypto groups hit out at Bank of England plan to limit stablecoin ownership](d80b21d7-2c7b-4727-ace9-4f752c057c7b.md) · *markets*
 - [US campuses seek a safe space for debate after Charlie Kirk’s murder](b1c5b371-15e0-406a-84d8-6a471e06caba.md) · *ft*
 - [Transcript: Turkey’s opposition is under siege](a54821ce-c3ea-4ce7-8328-f2caf8dc445e.md) · *ft*
 - [Pop Mart shares decline by most since April as Labubu shine starts to fade](68fc56eb-0922-4402-ac1a-4b8a03dfa668.md) · *ft*

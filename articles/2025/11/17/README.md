@@ -1,6 +1,6 @@
 # 2025-11-17
 
-78 articles · [November 2025](../README.md)
+110 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,215](09f3a84a-7944-467d-abeb-41d5575077e3.md) · *ft*
 - [Letter: Perhaps the Royal Mail might like our number](6bde3ded-13d1-4c66-8818-c3644f721961.md) · *ft*
@@ -9,18 +9,28 @@
 - [Letter: The OBR’s problem is not a lack of transparency](dcf9e236-6a78-4f00-8f04-a3f95a460af0.md) · *ft*
 - [Letter: Essay about fake research leaves me with a question](65db5b32-2973-482d-a342-1488b47bbdb4.md) · *ft*
 - [Far right poised to win Chile’s presidency](4d9abd84-b792-4b60-a59a-390192a8c8c5.md) · *ft*
+- [Trump floats talks with Maduro as US raises military pressure on Venezuela](e11a8212-114d-486e-a55d-9d462a98b5e7.md) · *ft*
 - [Letter: Are China’s AI classes a risk for the communist state?](b5833b89-82c5-4b1e-ace7-c03d75f8f009.md) · *ft*
 - [Letter: A confusing prescription for ‘balanced trade’](56f258e4-a45f-44de-a61c-9589e869a996.md) · *ft*
+- [Letter: Britain’s chance to reform its savings culture](f0e547e4-dc7e-4f60-a9ba-ebf44ffa7e47.md) · *ft*
 - [EU set to reject Indian demand for carbon border tax exemption](5bea1899-3c51-44c5-82bd-43e9b16b1122.md) · *ft*
+- [The absurdity of bankers’ retirement fund targets](6d2b9803-4f2a-485a-ab36-39551ad37822.md) · *ft*
 - [Business school professors’ picks](128ae0cb-04de-45e3-9682-256fb00390ae.md) · *ft*
+- [Japan’s economy shrinks as US tariffs weigh on exports](9968a19f-79ad-43f2-9cb0-3290eeca210e.md) · *ft*
 - [School IB economics: Elliott’s litigation fund behind UK lawsuit against Rightmove](1d2c63f8-58ee-4777-b718-dac2b39e1a83.md) · *ft*
+- [Donald Trump backs vote to release Jeffrey Epstein files](017744aa-b1d3-49fa-aac3-620264c0aca7.md) · *ft*
 - [Tourism stocks plunge as Japan-China tensions soar](565fbc48-9d11-48cb-bf8f-a1b5961a8bbe.md) · *equities*
 - [UK bond market wades through Budget uncertainty](efc144ce-063b-4385-8003-59f6d25b619f.md) · *markets*
 - [How to style a blazer](963f38b2-102b-42d8-9d30-be83f1586f61.md) · *ft*
 - [A very ‘Alice in Wonderland’ farmhouse renovation](ddef385c-15f9-4149-934d-0e6c31b926e1.md) · *ft*
 - [UK cyber ransom ban risks collapse of essential services](3dc82018-2d3a-444e-8400-07d4c27a7665.md) · *technology*
+- [Dare you enter the world of New York City psychics?](a7dafbe1-5dcf-40e5-82c5-62ad4366c17e.md) · *ft*
+- [Best books of 2025: Business](e3f152d3-9c84-48b5-85eb-b070c3367069.md) · *ft*
+- [Best books of 2025: Crime and Thrillers](6b46a74a-9ca5-46c5-bf8b-d895fabdeacf.md) · *ft*
 - [Best books of 2025: Audio](68b3fef7-6b85-4fbf-b0f1-7fa2885c87c5.md) · *ft*
+- [Swiss investors push for UBS to settle over Credit Suisse bond write-off](72b88524-305c-4768-966c-d91be9cede7a.md) · *ft*
 - [The revival of deep-sea drilling in the Gulf of Mexico](61eb395b-f28c-4add-b8af-b99d68ee6f86.md) · *markets*
+- [Europe needs to act now on its metals vulnerability](98d0dddd-ef28-4690-ab0a-df778635a3e9.md) · *markets*
 - [Elections watchdog examining Labour drinks receptions with businesses](6fd3a149-e54c-47d4-a906-98afd16d62be.md) · *ft*
 - [‘Not desperate’: Novo Nordisk’s new boss defends strategy](c9ede80a-026c-4587-9283-32cd0c636f45.md) · *ft*
 - [Spain’s deficit to fall below Germany’s for the first time in two decades](6b8d897b-fa82-43ca-b37d-9b1651f1ed77.md) · *ft*
@@ -29,11 +39,15 @@
 - [Number of new foreign students in US falls 17% over visa worries](7a4860bc-061c-40d0-bf3b-2385977b84d7.md) · *ft*
 - [Trump should not offer Saudi Arabia one-sided security guarantees](d11a0e64-bab4-405f-9239-2341ed83ef5c.md) · *ft*
 - [Private credit pushing reinsurers into riskier business, industry warns](057bdd08-2d77-404b-a262-f19ddcf503cc.md) · *ft*
+- [Adrift is the nail-biting story of a fight for survival at sea — podcast review](0fd9a6ef-c114-425a-90ce-357d1181f3d7.md) · *ft*
 - [UK to launch first lead poisoning screening study of children after FT investigation](f2bba700-8399-4777-99ba-c68f16b427b9.md) · *ft*
+- [Goldman Sachs on brink of best M&A performance in 24 years](54a3fe7e-f1da-4a93-88e8-ea2714f32e7f.md) · *ft*
 - [Run on stablecoins could force ECB to rethink interest rates, warns top policymaker](d6dd3640-7790-4598-ad1c-9838419c4c4c.md) · *markets*
+- [Ministers to kick off search for new Ofcom chair](6ab2facb-8a7a-4657-8884-e6c99280db99.md) · *ft*
 - [Berlin and Paris discuss scrapping joint fighter to focus on air ‘combat cloud’](e0cc4893-d1c3-45a4-9e3e-d35cedd4b46d.md) · *ft*
 - [UBS vs Switzerland: time for pragmatism](6222092e-7ed6-48ef-ae5a-20166a3be86a.md) · *markets*
 - [Gore points finger at Saudi blocking tactics at UN COP30 climate summit](f165b3fa-7bab-43a7-9455-a672dcf9fd28.md) · *markets*
+- [Read the full transcript: FT interview with Olaf Sleijpen](ce33ad0c-2d96-45d9-8d3e-205f424149eb.md) · *ft*
 - [Transcript: UK bond market wades through Budget uncertainty](0ed556fa-d5e0-40f8-b9dd-f2b80d8f365a.md) · *ft*
 - [BlackRock takes on hedge fund giants](a8f53dea-66a7-41dd-a2f5-3a08ac8643d5.md) · *markets*
 - [Rich EU states draw up their red lines for high-stakes budget negotiations](34c2033d-2023-4a7b-9d85-48e906b0ae8d.md) · *ft*
@@ -49,34 +63,52 @@
 - [EU warns of costs if no deal is agreed to use frozen Russian assets for Ukraine](a3b05d71-3fbe-4a2b-8fbc-be31da48cc03.md) · *equities*
 - [France to take legal action against Greybull over steelmaker’s collapse](c58605a2-f3a8-415a-bd98-c0e4be637c2a.md) · *ft*
 - [TotalEnergies buys €5.1bn stake in Křetínský power projects](ba9a0047-5d88-4d1a-8e8d-937e31cf6344.md) · *markets*
+- [Poland blames sabotage for blast on major railway line](485fe3a9-3b8f-4ab6-b84e-7e80a4e41c65.md) · *ft*
+- [Councils in England to lose power to block large housing projects](e14f9e40-d905-4cfb-933f-adac04fa989c.md) · *ft*
+- [Swiss economy shrank ahead of US tariff deal](a11e6e11-64e3-41e3-986f-59d9f9148164.md) · *ft*
 - [Ashurst and Perkins Coie agree transatlantic law firm merger](8288b928-3b26-4f1c-bc07-0bb6430fa098.md) · *ft*
 - [FT Alphaville is finally getting a Substack](0cbe3b24-1a20-4ea0-9c94-5df08856a822.md) · *alphaville*
 - [Best books of 2025: Art, Architecture and Design](f896b8f3-b768-4050-bd95-eea6ccd28a79.md) · *ft*
 - [UBS chair talked to Scott Bessent about moving bank to US](fc270cb0-a7ad-4fc9-823f-c76c4e352034.md) · *ft*
 - [Donald Trump’s gunboat trade deals show a tariff campaign reaching its limits](8f784a6c-a5e4-496d-a255-e74705e7064f.md) · *ft*
+- [Chess: World Cup of chess reaches final stages amid controversy](3b7fccee-b76d-4abd-b5d2-5a74c9a7f995.md) · *ft*
 - [Deutsche Bank lays out plan to become ‘European champion in banking’](352e1db6-4b35-434f-8464-0e801aba79f7.md) · *ft*
 - [The scramble for Europe is just beginning](307c73cc-3fb7-4165-8455-53c14f4390fc.md) · *ft*
+- [Ecuador voters rebuke pro-Trump president](594c5bc1-140e-4f5b-bbf8-7c183a271858.md) · *ft*
+- [Ukraine plans to buy 100 French Rafale jets](d2b321ba-d825-4a85-92cd-a2b17ba92412.md) · *ft*
 - [Royal Ballet’s Perspectives caps a vintage week for London balletgoers](32052a0d-68a9-4ac1-bf43-65a3ea22d4b8.md) · *ft*
 - [Investment Association warns UK government over Isa reforms](7eed419e-faff-434d-a994-ee842bc9c724.md) · *equities*
+- [Trump family and Saudi partner unveil tokenised Maldives resort](ddf70e4f-8d1d-474c-b079-a90022a7f0ee.md) · *ft*
 - [J&J buys cancer drugmaker Halda for $3bn in latest biotech deal](714fc83c-2fd0-47cc-b9ff-d57872fa5836.md) · *ft*
 - [‘I’m nervous’: Klarna founder challenges trillion-dollar spending on AI](61ce397b-968c-403e-aecf-16d4b2ff08cd.md) · *technology*
 - [Epstein and immigration will unravel Trump’s coalition](150d47e9-2346-488d-a1ac-989dca6a6aa5.md) · *ft*
+- [India agrees first big LPG purchases from US amid stalled trade talks](b560299f-d153-400e-9599-6ba25a29993e.md) · *markets*
+- [Porn Play theatre review — a funny, bleak take on a very unsexy addiction](8dab60ea-3fac-4dee-81ac-c39be68ec813.md) · *ft*
+- [Germany lifts weapons freeze on Israel in response to Gaza ceasefire](b3d7a61b-362a-455b-ab7f-03a87b092e11.md) · *ft*
 - [Best books of 2025: Classical and Pop Music](2f2ddeb9-6848-46d2-8bdd-d2303eb9c2fe.md) · *ft*
 - [Why Ireland is paying its artists to create](15a6d3b9-81c0-46c6-a4b7-f881b5eeadad.md) · *ft*
 - [Trafigura claims it was victim of ‘systematic fraud’ by tycoon Prateek Gupta](839c79f1-de27-4a53-950a-2d90f4375853.md) · *markets*
 - [Private credit rating agency fights back against one of the market’s greatest threats: the FT](ebd25e99-117a-4e93-9a61-639ae0d8677c.md) · *alphaville*
 - [Lorde strives for rawness and intimacy in London’s vast O2 Arena](17462614-da04-4da9-92e6-282b276d5554.md) · *ft*
 - [Donald Trump’s 50-year mortgages are poor deal for homebuyers](96ac2564-1616-468d-bdde-4bf70b3d72ec.md) · *lex*
+- [A nuclear meltdown at Zaporizhzhia would imperil the entire region](93130cd5-211c-4ba1-9303-0a550ddac93f.md) · *ft*
 - [A classic Dunhill lighter, just like Daddy used to use](53742623-c16f-490e-9086-343d379a3fa6.md) · *ft*
 - [The State of AI: the new rules of war](af07c179-15b1-4786-b971-34ae1e12af59.md) · *technology*
 - [Amazon joins Big Tech bond rush with $12bn debt sale](fc924871-e80f-46ea-aa8f-fe4ad5ce1c32.md) · *technology*
 - [US probes firms that borrowed $400mn from private credit giant HPS](a9e7bfa0-1e60-4bf4-b403-d566c3ca8644.md) · *technology*
+- [UK to ban resale of tickets above face value for live events](e76df64b-b5ff-4e6d-9064-53233073908c.md) · *ft*
 - [And the FTAV charts quiz winner is…](4b4d4cf6-c0e4-4901-b134-0606e862bce7.md) · *alphaville*
 - [Labour’s hotchpotch Budget plan](f4acf21f-fe8a-4800-ad1c-710994650cc0.md) · *ft-view*
 - [How Britain’s migration crackdown compares with Danish model](b5c0a4f1-56a5-44e2-a5f1-e52221215e7b.md) · *ft*
 - [Struggling WPP needs to separate the rough from the smooth](70aa8289-ab26-43db-9953-7a72a0bb24d0.md) · *lex*
+- [The Fed’s delicate balancing act over liquidity](471d2c3a-0a63-4989-b22c-62e3f5fa6f5f.md) · *markets*
+- [Reform council cuts back on litter picking and gardening in bid to fill shortfall](66febc64-23f3-4e3c-8563-6bf0b8df2e81.md) · *ft*
+- [Wood Group investors back cut-price takeover by UAE’s Sidara](22d0fb54-3d8b-4488-8ca5-ef9cabe79895.md) · *markets*
 - [UK to step up child deportations as part of asylum reforms](5fbc8fd4-0621-4f9a-8247-03ce33589c15.md) · *ft*
 - [US regulator will permit companies to exclude shareholder proposals from proxies](4e61bd55-d217-4a37-8fe0-affd9b5793ac.md) · *markets*
 - [Fed’s Waller calls for December rate cut to bolster labour market](935ff9f7-0a8d-4c74-b348-5ac1db8a8a3e.md) · *ft*
+- [FirstFT: Crypto market’s $1tn sell-off](6ea6ac42-486e-4f61-a2d1-69d3ce549a4c.md) · *ft*
 - [Lawrence Summers to step back from public roles over ties to Epstein](bfd4af20-630b-4aec-b091-e61e4ab8795d.md) · *ft*
 - [Badenoch to accuse Labour of raising taxes to fund bloated welfare bill](9000516a-9e9b-4b03-b3b2-d7f215bb3463.md) · *ft*
+- [UN Security Council approves US-backed proposal for Gaza](a18f1d96-371d-429b-9ea0-ea51c2751231.md) · *ft*
+- [Foreign nationals should ‘bear the brunt’ of cuts, says Reform UK as it seeks to save £25bn](fc2e693d-dfc7-43b2-954b-7a0ace5a4458.md) · *ft*

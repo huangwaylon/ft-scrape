@@ -1,22 +1,28 @@
 # 2025-09-16
 
-117 articles · [September 2025](../README.md)
+129 articles · [September 2025](../README.md)
 
+- [New US bill could damage Indian tech’s outsourcing model](5e9cdd4b-08dc-412a-bb61-f55dea372641.md) · *ft*
 - [Top sensor maker Hesai warns world not ready for fully driverless cars](1cea9526-17a8-4554-a660-1c1e6d69676b.md) · *technology*
 - [Will the US and China make a trade deal?](3510822c-e9de-4873-adf2-6a2052c7f24b.md) · *ft*
 - [Switzerland’s US tech ‘whale’](60a9898b-9bb5-4349-a5c9-0ed7e0d55a77.md) · *markets* (technology)
 - [The five big decisions you’ll need to make about money](af6714ad-9105-4064-bca7-686470bb2ec0.md) · *ft*
+- [The best way to build a budget](e923a8e7-f34d-4863-b24a-6a0285966588.md) · *ft*
 - [How to find the best home for spare cash](5a94dc4c-3600-4cdc-8496-0aa9b51cb2d5.md) · *markets*
 - [How to buy a financial umbrella](841f7062-ff1e-43b5-840f-e219dc85116d.md) · *ft*
+- [Will we ever see another boutique like Granny Takes A Trip?](64a96f0e-0a06-49e0-b334-f6bb77eb995c.md) · *ft*
 - [The smart way to manage a savings account](e8a75da5-8e88-4984-96d5-2db041dee510.md) · *ft*
 - [Japan set to make subsea cables a national security issue with support for new fleet](8bf18101-4afa-4110-aad8-66fc76c4c70a.md) · *technology*
 - [Don’t fret about debt: the basics of borrowing](7998293b-36a8-43d1-9dc3-919694917f57.md) · *ft*
+- [Can Tokyo tempt finance workers to manage its trillions?](2a3be8db-2eea-4dca-8758-5c89864ad645.md) · *markets*
 - [The first steps to starting up your own business](e987101c-db46-4a2f-bf07-4208880a2c85.md) · *ft*
 - [How to deal with finance on socials](9d64c18d-9516-4438-a9ed-8de9432f2c68.md) · *technology*
 - [Banks tighten debt terms as squeezed UK universities refinance loans](87525b79-459e-4f68-b1b3-013178d246c2.md) · *ft*
 - [Speaking My Mind by Leo Varadkar — a political leader’s exercise in catharsis](5cbbbdfa-cc0b-4d4e-92a9-e8803b14a56d.md) · *ft*
 - [The left’s radical plan to fix housing in Paris](76fbd82f-b0bd-4dd0-81d1-fc6c15ec64ff.md) · *ft*
 - [Could my British teeth be killing me?](a125aa8b-7f8b-4366-81f6-806e4e935447.md) · *ft*
+- [Aluminium prices driven higher by global supply squeeze](d85e407c-1bf1-43bc-afff-dee8a504ed58.md) · *markets*
+- [Russian hackers target Polish hospitals and city water supply](3e7c7a96-09e7-407f-98d7-a29310743d28.md) · *technology*
 - [Space start-ups jostle for Nato billions](22c249e3-e249-4635-bb85-8668ecba61de.md) · *technology*
 - [Five New England homes for fall splendour](2a0e3ef4-7238-49f4-881c-e27430ddece5.md) · *ft*
 - [South Korea resists US pressure to finalise ‘Japan-style’ trade deal](837369d7-0db3-4c8e-855d-486d335d453b.md) · *ft*
@@ -46,6 +52,8 @@
 - [UK wage growth signals inflation-busting increase in state pension](5abc2f28-4775-4b49-90ca-c7e5024e03f8.md) · *ft*
 - [UK labour market continued to loosen in August](40832575-b251-4b6c-be94-84f8f986c486.md) · *ft*
 - [Jupiter poaches Royal London’s investment head as part of overhaul](214dec5b-5d21-4fd9-bbe9-9e5014ff5025.md) · *markets*
+- [Beijing says TikTok’s US app will use Chinese algorithm](550e4680-89e7-4b59-bb5d-2064cd6799c7.md) · *technology*
+- [Danny Kruger’s bet on Reform deals blow to Tories](01dd644a-9a42-44ce-9c6f-59e5d18d007e.md) · *ft*
 - [Ask an Expert: What’s happening in UK politics? — you asked, we answered](5cf14670-6ad9-4394-a600-e5c3f5ca4dd1.md) · *ft*
 - [EU economy falls behind global rivals due to ‘complacency’, warns Mario Draghi](a7c2d0fc-6e32-4a19-8cb3-e16f81d2d1eb.md) · *ft*
 - [Why quarterly earnings will go the way of the dinosaurs](de527ea7-04c1-4b82-af14-517d96ad1e36.md) · *lex*
@@ -59,11 +67,13 @@
 - [Franklin Templeton predicts slowdown in investment management deals](d2924ee5-6978-4e17-a1c7-ba49b8266a47.md) · *markets*
 - [Billionaire Carlos Slim’s growing presence in Mexico’s energy sector](429d1a81-9ebe-4f58-9bef-2f73ce3dd094.md) · *markets*
 - [The Bank of England’s gilty secret](544ee743-fe9d-4944-b23e-f13b3e78e4f7.md) · *markets*
+- [Industrial strategy needs more than ‘superstars’](3a919be7-306c-4f0e-a54d-fb714b00009d.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](07fcbc11-55a8-411f-9ce9-89a5f0843d56.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](11b419d5-5c8f-4216-8b4b-7517eebf7e37.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](13ee6b6d-ec33-4262-8766-f805c320ae88.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](26972d32-8d85-47c6-b486-3129259ca06d.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](37482aa9-48d6-4c14-b2c2-2ab40e52cfa7.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](3d16e54e-97be-46c4-a548-932798042b68.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](4ace25ed-a973-4c85-813a-2093ae420a21.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](4ae6c7ab-db51-4a73-b37c-d660e61f610c.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](4cf15bfa-3ce5-4e6b-9b7c-d794aa5cda6f.md) · *ft*
@@ -72,6 +82,7 @@
 - [As it happened: Donald Trump arrives in UK for second state visit](5818ce84-73fb-4ad2-84aa-2ccd29a2a9af.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](5c25793d-3a23-4f11-98cc-fed3bdef59b8.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](7bef068e-5c0f-4244-9503-b56fc56b8d9d.md) · *ft*
+- [As it happened: Donald Trump arrives in UK for second state visit](7de8c364-43bf-46fe-852d-d5681cf0272b.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](835bd0d9-2df8-4808-8449-d5cadba7e588.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](89805441-5289-4393-8185-34f9bed8f3e3.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](8c6efff6-124c-4817-a83c-7096a0396e60.md) · *ft*
@@ -114,6 +125,7 @@
 - [FirstFT: China bans tech groups from using Nvidia chips](a218fa2d-e172-4785-a938-07124729fe6a.md) · *ft*
 - [US begins review of trade deal with Canada and Mexico](8bd947d1-3616-4c01-9674-605bc950dddd.md) · *ft*
 - [Fired labour statistics chief calls Donald Trump’s attack on US data agency a ‘dangerous step’](dc6be071-ebd5-4b73-82a0-62435cedea26.md) · *ft*
+- [FT Crossword: Number 18,163](dfa36d3c-153e-4bc0-84bb-ac88738044e1.md) · *ft*
 - [Senior UK official asks whether pause in pharma sector spending is ‘co-ordinated’](847be024-f7dc-440a-b0b5-72d1f0f1051c.md) · *ft*
 - [Robert Redford, American actor, director and environmentalist, 1936-2025](7fd24ab0-38b7-4565-a6dc-1b8521f6bddc.md) · *ft*
 - [Half a million sales collapse a year due to ‘antiquated’ homebuying process](2d5fbe64-8962-45d7-8a3d-5604959228f9.md) · *ft*

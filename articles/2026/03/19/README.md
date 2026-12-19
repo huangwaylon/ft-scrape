@@ -1,16 +1,20 @@
 # 2026-03-19
 
-42 articles · [March 2026](../README.md)
+71 articles · [March 2026](../README.md)
 
+- [FT Crossword: Number 18,322](2a51cfba-0b3e-4c03-b370-e5d71e2fbe11.md) · *ft*
 - [UK to protect steel industry with new import tariffs](3b82ca8e-e6c9-4beb-a334-b1c8a0dea297.md) · *markets*
 - [AI is moving from answering questions to taking action](b58742fc-19be-437e-96f7-31508dc317bc.md) · *technology*
+- [Letter: Sports betting’s problems are best tackled in the open](b912814a-34c6-453e-bf0d-debc6bd7afae.md) · *ft*
 - [Indonesia faces fuel fears as half its population travels for Eid](628f8749-f7ec-4bf1-8856-e0d72c8bab4a.md) · *markets*
+- [Bank of Japan postpones rate rise after Middle East war erupts](3d404845-88db-46d3-877c-e4c4221223c2.md) · *ft*
 - [PwC US boss says partners who resist AI have no place at the firm](cd365ae8-0f9c-4c33-8ee0-7fad89abd125.md) · *technology*
 - [European manufacturing misery? Some sectors have never had it so good](a892277b-e419-4543-bea8-04cfdd052856.md) · *alphaville*
 - [Apple supplier Murata starts US-China rare earths decoupling](42252fe0-008d-48e1-912e-b925a382c70e.md) · *markets*
 - [Tired of sports betting? Take a punt on babies](392782fe-78e7-4cfd-8ebc-c0a4b89cf1ea.md) · *technology*
 - [Calls for probe after ex-Army chief pressed minister to buy drones](5db81cb6-fac5-4d86-93ff-973f8b54a645.md) · *technology*
 - [When it comes to your pension, don’t believe the hype about private equity](b7f146ad-3f78-4190-ab0d-e706fd9a0ce4.md) · *markets*
+- [US exploring tying naval escorts in Strait of Hormuz to government insurance](4f3d0c64-42e6-438e-882a-1158532751b1.md) · *ft*
 - [Scale is not everything in asset management](5769bfab-e672-44bd-a6cf-286bf93f7e62.md) · *markets*
 - [Economists have caught the AI bug](b46fa7c5-1dcd-4d08-96fd-7d5ef7915524.md) · *technology*
 - [Why bank cards may be heading the way of the cheque book](a2fb48d0-c099-45ee-b4a9-009b8734f442.md) · *markets*
@@ -19,7 +23,11 @@
 - [The Fed can only wait and wonder](278fe91f-c4d6-4a71-81c0-d0103252b3f1.md) · *unhedged*
 - [A test for chip testing and SoftBank’s stumble](ab2c1bb5-b248-4c14-b181-08659dccc9fe.md) · *technology*
 - [FTAV’s further reading](bff83115-50f9-4f45-84be-17d2cc88648a.md) · *alphaville*
+- [Transcript: The heavy cost of the war on Iran](a53089ed-00a0-4dc4-af1c-abfb948499f1.md) · *ft*
+- [British right must not allow prejudice to be masked as principle](16095282-24d4-4dba-af82-0a4892d9166d.md) · *ft*
+- [Deloitte tax boss put forward as only candidate in UK leadership vote](4ac09fa1-d4a0-48e1-adc6-2915514cb995.md) · *ft*
 - [Uber strikes $1.25bn deal with Rivian for robotaxi fleet](9e09df32-cfc7-4a9e-9acd-fab25653a25c.md) · *technology*
+- [Dead Man’s Wire film review — truth-based 1970s kidnapping thriller is murderously taut](19582157-1059-4249-a9d4-bf31030439aa.md) · *ft*
 - [Net zero expectations slip to 2070 for some energy executives](d4a12a72-18d0-4bd6-bd83-b6a98bcab9c7.md) · *markets*
 - [Gilts sell off after Bank of England warns of inflation risks](c0a967b6-19d0-4e50-9a8e-8ae510d43d08.md) · *markets*
 - [BofA apologises for bet against European private credit](363a2bc3-566a-4cc2-b69c-28db1782816e.md) · *markets*
@@ -27,11 +35,15 @@
 - [‘Demand destruction has begun’](205bf040-cc91-40ac-a0fa-f43cd8fa9f99.md) · *alphaville*
 - [Stocks and bonds tumble as investors price in ‘protracted energy shock’](3f4a6ad4-9216-4b5c-830f-11854787bb52.md) · *equities*
 - [‘Armageddon scenario’ for gas markets as Qatar hit by missiles](5b66d91f-f94a-4ea1-b90f-ce62ccb15d50.md) · *markets*
+- [Len Deighton, writer, 1929-2026](32e4c2d6-9afe-41e4-ac95-48aa8443633f.md) · *ft*
 - [EQT-backed vet group IVC Evidensia readies IPO](6ac80891-28f0-43bf-8380-1c5b870e89b7.md) · *markets*
+- [Cyprus leader calls for ‘frank’ conversation on future of UK military bases](8b82d432-9e5c-4d82-911f-2aa6228567e2.md) · *ft*
 - [US regulators slash Wall Street capital rules to boost bank lending](5282dc9b-d5f0-4bb3-95ee-be15801c41fa.md) · *markets*
 - [Trustpilot deserves a more favourable appraisal](c4d4ea22-7602-4e99-9385-c3aea2c30322.md) · *lex*
 - [AI travel agents? Bring them on](b517a815-355f-4b10-b5b3-c554f9923c76.md) · *technology*
+- [Peers vote down UK ‘mandation’ powers on pension scheme investments](33086f14-194a-4ff0-90f6-ef60c00df578.md) · *ft*
 - [Trump administration says it is not considering oil export ban as prices surge](126efbff-251b-4a0f-8031-29864385d7fe.md) · *markets*
+- [The UK must accept it is no longer a global power](878954aa-d1d0-404b-836d-ee5398e1d753.md) · *ft*
 - [Iran allows handful of favoured ships through Strait of Hormuz](d2198c3a-520b-4e88-aad4-d83a03b4f7be.md) · *markets*
 - [Tokens may soon drive the AI economy](b7f681a5-fef8-4156-bbfa-88f9c93e08b4.md) · *markets*
 - [Europe needs to prepare now for an extended energy shock](5b9df1a3-9418-4ecb-846e-11a032042e6c.md) · *markets*
@@ -43,4 +55,21 @@
 - [India’s central bank battles to protect rupee from Iran war fallout](56162e25-17dd-4db7-ba76-98fca2700923.md) · *markets*
 - [China curbs ‘low-quality’ listings to cool Hong Kong IPO boom](1010c46f-419b-4342-91c9-715b599cf508.md) · *equities*
 - [US-Israel strikes have destroyed Iran’s ability to enrich uranium, Benjamin Netanyahu says](096fe3d9-df18-4fcc-8355-01877fc40553.md) · *markets*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](05d34235-2fe0-4721-839f-01d4076bcee7.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](1936cf4b-dfb7-44e0-8efe-39db95dec2b1.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](1b2a070b-259e-4de5-bf53-0af23878bf86.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](1e8c3f86-3135-4515-97da-f09340d9d13b.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](34801ade-224e-44d1-b3eb-cdd68b54af19.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](4dbd0487-93ac-4560-b263-a2afa87c2dfe.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](4ecd4afc-43fc-41dd-82d1-0ea3c0e54c1e.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](5418b618-8674-4863-aca6-87d117edc401.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](61a30ef6-9c13-4fec-8054-7eabad5f98c5.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](84d6c236-ec34-4ad3-876a-eac4eadb3369.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](86cd18c2-f5e9-4373-88ba-399ef257157d.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](9b01ff9b-aa9f-4889-ad2a-18771645fde4.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](9ca3ae70-4415-4ef7-827e-657b2b8203d3.md) · *ft*
 - [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](a2b593db-93c2-47d6-9d1d-60f56f8cd61f.md) · *markets*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](c5e288a1-55df-486e-9d6b-aae08885ec6f.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](d65bdfb3-fb5a-4f9a-9f13-4ef407b6965b.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](ecb9172d-e9e3-4c9b-b8db-77fe4e6e7815.md) · *ft*
+- [Middle East war day 21 as it happened: Trump considers ‘winding down’ US military operations, Pentagon orders thousands more troops deployed to region](f37c9934-0fcd-4817-b5cc-588d288017c3.md) · *ft*

@@ -1,24 +1,33 @@
 # 2025-10-24
 
-112 articles · [October 2025](../README.md)
+130 articles · [October 2025](../README.md)
 
+- [Letter: What shiny toy hubris tells us about 1929 crash](d97542f3-0ce7-4cee-9cb2-89e821cc65bf.md) · *ft*
 - [Letter: Following the logic of the Oval Office card trick](c90415b7-6f98-420f-b15f-f250ec24bff2.md) · *ft*
+- [Letter: Ill health is not a side issue in Britain’s welfare debate](7b2ad70e-51c9-489b-bfc1-e4d70a42f667.md) · *ft*
 - [Letter: European securitisation fears are unwarranted](e80846ac-543a-4fe8-a767-dde3f3adcede.md) · *ft*
 - [Letter: Will this be the president’s most destructive legacy?](f99176b9-216a-45eb-8299-e1f1f4872bb3.md) · *ft*
 - [Letter: The deliberate chill effect of ICE agents’ over-reach](14b5c58b-3627-48df-bf64-649460ee4412.md) · *ft*
+- [Letter: UK is right to prioritise trade ahead of hunt for Chinese spies](2c273333-21cf-4704-9ef7-92b9768f9bad.md) · *ft*
+- [India’s banking sector gets its largest foreign investment yet](dfeda2f1-6f6f-43e0-9156-f36f9307876e.md) · *ft*
 - [Labour suffers seismic by-election defeat to Plaid Cymru in Wales](d9977aea-f167-49ec-a714-2753f0f23755.md) · *ft*
 - [Overseas renminbi lending surges as China steps up campaign to de-dollarise](4577100f-8b71-4647-8e7e-fead115d9552.md) · *markets*
+- [Australia’s ‘rock star’ rare earth miners profit from US-China tensions](eb13319a-8270-4003-9e6f-c82fecdaf7e9.md) · *markets*
 - [Trump says he is ending trade negotiations with Canada](72c04f48-d221-487b-9858-1a35a577d880.md) · *ft*
+- [Trump’s Russian oil sanctions shake energy markets](343fb083-c1b0-4b0b-a572-396fe350c7b1.md) · *markets*
 - [The disappearances haunting Tanzania’s election](a0b553c7-f1c1-4575-ad14-351db51638ca.md) · *ft*
 - [Hot property: five homes for sale in Transylvania](6fb0f007-e42b-4d2d-a87d-adbf5785cc54.md) · *ft*
 - [Steakhouses chop portions and raise prices as cost of beef surges](fc830fd0-495d-4f18-867d-d1ccd900d107.md) · *ft*
 - [Can Fidelity keep its grip on America’s investments?](2630f80f-12f0-468f-88f8-49a9766a96ef.md) · *markets*
 - [Pension funds scoop up ex-private equity executives](990cae02-dd6d-436e-9d12-6051436ca332.md) · *markets*
 - [The courtesies, costs and consequences of private healthcare](726abe05-7cb6-4589-9a9e-1f259137540e.md) · *ft*
+- [US ‘wellness’ industry scents opportunity to go mainstream](ed42f322-53b6-4b5c-94c1-ceba5029094f.md) · *ft*
 - [The Trump Supremacy](13772e91-de69-48df-9a51-1c27dae44fc1.md) · *ft*
+- [Blackstone-backed theme park giant under pressure after debt sell-off](38b278bc-e31f-409f-973c-0e4e878089bf.md) · *markets*
 - [‘We put our fortune in a Vipp bin’](20162ecb-5480-40c9-8a1b-475fe9e29ed0.md) · *ft*
 - [Viktor Orbán’s Hungarian elite humbled by maverick mayor](bf7fbf65-e8f5-4013-a69f-e65ac92074eb.md) · *ft*
 - [UK considers easing late payment rules in blow to small suppliers](c4ed250f-0c87-439a-a6cd-891ac319d88b.md) · *ft*
+- [Japan’s Kirin to seek buyer for Four Roses US whiskey line](9ef36a83-2551-4b31-a473-3ee49400b0d0.md) · *ft*
 - [Downing Street ‘vipers’ nest’ causes civil service dismay](e7c6c94e-7d7a-42fe-b9a1-eef00ab2182b.md) · *ft*
 - [America’s risky bid to make Argentina great again](6965ed28-4fb0-47dd-8a76-a8c3c39a9ca8.md) · *gillian-tett*
 - [Will AI lengthen lifespans or shorten them?](eac9e5e4-5401-4411-9a69-c037b609c0cb.md) · *technology*
@@ -63,9 +72,12 @@
 - [FT Weekend Magazine Crossword Number 765](8792776d-f3ed-414c-ade9-2d12fe71270e.md) · *ft*
 - [Reform UK’s ‘Doge’ unit yet to carry out any council audits](0f914855-b597-4168-a6a2-6b1f0f987d6a.md) · *ft*
 - [US inflation rises less than expected to 3% in September](1d108859-6ad3-467e-84b6-d6c9f3480571.md) · *markets*
+- [Japan’s Sanae Takaichi steps up defence spending ahead of visit by Donald Trump](61f63a45-e21c-4cda-9020-18ee0edf5ea7.md) · *ft*
 - [Why Latin America looms so large for Trump](3c3a13f4-1bf4-451a-804e-1f0cb58e9132.md) · *ft*
 - [Sheffield Wednesday football club placed into administration](a7a924be-9fd8-40be-ba7f-a349feb9e54f.md) · *ft*
 - [FTAV’s Friday chart quiz](0dbcb796-4821-4009-a11b-a0e02e64b53d.md) · *alphaville*
+- [Labour humiliated — but could tactical voting save it from wipeouts?](fed0f768-f965-40a1-9e1f-05ef0fd91d74.md) · *ft*
+- [Benign September inflation firms up Fed cuts](597b601e-2f8f-4804-9168-d9ee69302fcd.md) · *ft*
 - [Official removed word ‘enemy’ from witness statement in collapsed UK-China spy case](3e670a55-c1f7-4934-87a2-b909d84d39c8.md) · *ft*
 - [Italy considers increasing taxes on Airbnb-style rentals](ac0b8a9a-502e-495c-a605-3892f196f64b.md) · *ft*
 - [German foreign minister cancels China trip amid mounting tensions](2d6b86a1-0411-4eea-94a3-23e8991fccfa.md) · *ft*
@@ -85,9 +97,11 @@
 - [South Africa and Nigeria removed from money laundering ‘grey list’](7f4eb3cf-6a33-4ac9-886b-8a217bcd1375.md) · *ft*
 - [Arab states push back on Tony Blair role in overseeing postwar Gaza](1f794239-858b-4c7a-bdf4-717c140baf11.md) · *ft*
 - [Trump clears way for new China tariffs and hits out at Canada](a0f47d0c-964d-491f-a88d-05c120c868f7.md) · *ft*
+- [Beer’s value as ‘social lubricant’ is important in health debate: Heineken boss](e86d431e-ece0-4861-8858-de89b34a4332.md) · *ft*
 - [Labour fears of voter backlash grow as Reeves looks at income tax options](6c3fbe9f-7607-49ea-8ff3-2bcf7b21de45.md) · *ft*
 - [Federal Reserve makes US bank stress tests less onerous](58808389-3087-4a06-b3f0-21b36b6d05b8.md) · *markets*
 - [Canada’s PM Mark Carney courts Asia to cut economic dependence on US](6b18c86b-fb1d-49fd-a674-b9fbdee0c8be.md) · *ft*
+- [The rise of the eat-at-home economy](60b3decf-d7bc-44ab-a621-f9d874224190.md) · *ft*
 - [Labour’s Welsh humiliation marks a realignment of UK politics](b659fa0b-23a2-4117-bf3a-7a7f7458d4ba.md) · *ft-view*
 - [Nuclear treaties offer a blueprint for how to handle AI](767d1feb-2c6a-4385-b091-5c0fc564b4ee.md) · *technology*
 - [Starmer under growing pressure from party after historic Wales defeat](bab3bd22-788a-4919-bff7-f94c2cfb2c0c.md) · *ft*
@@ -99,17 +113,21 @@
 - [Trump flattens East Wing as donors bankroll gilded White House project](1f737c7c-74ee-4b8f-b601-ad83dae6d801.md) · *ft*
 - [US stocks hit fresh highs after softer than expected inflation figures](f686f0db-87fd-4a06-bb5a-aa5d4213e328.md) · *equities*
 - [US sanctions Colombia’s president over alleged drug trafficking](3b8b759d-623c-4a6d-8be0-813781ba3320.md) · *ft*
+- [Democratic leader Hakeem Jeffries backs Zohran Mamdani for NY mayor](b7e0e88a-1b2c-4f13-8647-a998d75dfa0a.md) · *ft*
 - [Transcript: Budget, boats and a by-election](1d934496-ded9-44eb-8d9e-f477b78e097c.md) · *ft*
 - [JPMorgan asks court to end legal fee payments for Charlie Javice](c2e0b370-48fa-411c-95a0-01df12df1130.md) · *ft*
 - [Columbia leans on endowment to offset Donald Trump’s funding cuts](64bee795-99fa-4d54-bb62-f87a5b38bdd5.md) · *ft*
 - [X’s advertising boss leaves in latest departure from Elon Musk’s businesses](9a11ffa8-aa4c-40d4-982e-ede163b8a0b2.md) · *technology*
+- [FT Crossword: Number 18,196](f02fd105-941d-4fae-b8ef-217b54759b46.md) · *ft*
 - [FT Crossword: Polymath number 1,358](16ea0e93-c2d5-456d-b294-046130badf04.md) · *ft*
 - [Cutting cash Isa limit could lead to 60,000 fewer mortgages a year](ac88c9c1-d492-4b37-bed7-92a7562135d8.md) · *ft*
 - [Letter: Uncanny timing](d79a90e7-7b5e-4448-9483-a636f10ef2d3.md) · *ft*
+- [Letter: Primatologists prefer hominids to pongids](3fdf81a1-2796-444c-b877-e3c2b4979d94.md) · *ft*
 - [Letter: Out with the new, in with the old](2382bf0a-c9b5-4f6c-831b-2cf216441220.md) · *ft*
 - [Letter: The story of Reagan watching ‘The Day After’](a09176af-bb0f-49c4-a172-636ba70a7e46.md) · *ft*
 - [Letter: How non-doms could ride to Reeves’ rescue](922f720e-7920-4ac3-8327-829dc1f29304.md) · *ft*
 - [Letter: Future of AI shopping — but has anything really changed?](b977a4f1-476c-4683-969a-1bfb50ea2276.md) · *ft*
+- [Letter: Befuddled by 9 Across](310145d1-c4fd-440c-9ebd-84421cb6f8ec.md) · *ft*
 - [Letter: The Krugerrand offer I now wish I had accepted](83a4c04c-b34f-4044-aaa7-f2aaef40217b.md) · *ft*
 - [Letter: New York mayoralty race and the prisoner’s dilemma](a10aeda2-bb99-4810-8ece-dd271dc15313.md) · *ft*
 - [Letter: Farage’s vanishing act](4f11f0d1-f7a2-4d26-a0c0-1258582a607e.md) · *ft*

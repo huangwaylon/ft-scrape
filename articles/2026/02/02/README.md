@@ -1,23 +1,81 @@
 # 2026-02-02
 
-19 articles · [February 2026](../README.md)
+77 articles · [February 2026](../README.md)
 
+- [FT Crossword: Number 18,283](f275d378-d6c4-45dd-bd57-651efbaaff70.md) · *ft*
+- [How HSBC fashioned a $600bn debt machine](3329ee04-b5d5-4393-a00c-640d6358ef92.md) · *ft*
+- [Correction: US B-2 bombers](2eb2cf74-15f2-4c05-80ea-f1cca0bcc33a.md) · *ft*
+- [Donald Trump to shut Kennedy Center for 2 years of renovations](8cdc0be2-a957-40f9-8731-7b1718ced693.md) · *ft*
+- [Letter: Flooding was an issue in postwar new towns too](8b370fd8-0823-44a7-814b-6b3fab7f80f9.md) · *ft*
+- [Letter: Reform will get my vote if it sorts out council pensions](043a2754-ea3e-49c6-8dd5-2f187a3a4747.md) · *ft*
+- [Letter: Sony devotee questions company strategy](237a6ebe-caac-43c0-84d5-e8f175087096.md) · *ft*
 - [Gold and silver deepen historic slump](e830a2cd-604f-4207-8ab8-fefafc6b5d70.md) · *markets*
+- [Have you considered hiring a chief bullshit officer?](283c09d5-ae53-49b0-8fd9-4208453a99ac.md) · *ft*
+- [Transcript: What would Kevin Warsh’s Federal Reserve look like?](9132288f-f481-4db6-85ed-0d7008934cd6.md) · *ft*
+- [What would Kevin Warsh’s Federal Reserve look like?](5a359a73-df12-4dfc-ae21-57f6676c4e64.md) · *ft*
+- [What happened to hype brands?](ddc9ac0e-a4e9-426b-90eb-67bae53579a1.md) · *ft*
+- [The stablecoin war: Wall Street vs crypto over the future of money](0fe2232a-4689-4296-b4cd-8c07c326c48c.md) · *markets*
+- [A world without nuclear arms control begins this week](fd1d2e57-dce7-489d-956a-22b839cfadd8.md) · *ft*
+- [Starling targets US expansion by selling software to other banks](a42dfbfe-886d-433d-81ed-077d73adf900.md) · *markets*
+- [Private equity group’s £1bn sale of UK accounting firm collapses](ae1a4a7a-2f97-4686-9cb3-812a2d89e91f.md) · *markets*
+- [They jettisoned downsizing for rebuilding and upsizing](7e81e284-04bd-4990-9600-562b1719cea1.md) · *ft*
+- [Gods, dogs and dreamlike states — the pick of new poetry books](a4c27854-b7cd-490e-b53c-6d820790a52c.md) · *ft*
+- [The best place to see live music in New York is actually upstate](30c7a758-452d-4d08-b0ea-a35af3f06f24.md) · *ft*
+- [UK Treasury offers up to £100,000 exit packages to cut hundreds of jobs](2f7107b4-8005-4af2-b433-9cde3f0bb88d.md) · *ft*
+- [A playful and tempestuous Tempest at the Sam Wanamaker Playhouse, London — review](8994fabb-c39b-4a82-9e7d-bc2317f4b95a.md) · *ft*
 - [The dilemmas for the UK created by a rupturing world](a8705e20-1c99-47a3-b86c-4346db79a8a3.md) · *martin-wolf*
 - [Europe’s oil majors prepare to cut billions in shareholder payouts](b4f22a34-8ad1-4062-b395-aa71cd7be130.md) · *equities*
+- [FCA hits PE-backed insurer with growth cap over governance concerns](2a5ab0bc-0102-4298-9008-a23851e29aa7.md) · *markets*
+- [Argentines snap up Lego and Apple computers as Javier Milei opens economy](36f27806-6d16-4de7-88f3-6f7c54764cbd.md) · *ft*
+- [Markets are set to test Warsh](f7ec1405-307d-488f-80da-3585f3652b2e.md) · *ft*
+- [Bank of England expected to hold rates amid conflicting signals on UK economy](0309a81a-8306-413a-8b18-b2df2f0d0921.md) · *ft*
 - [The ‘deep-fried’ stocks that spurred a market meltdown](e96efe7b-5fd4-4a66-a898-b529b23e2642.md) · *equities*
+- [Private equity retail pioneer faces stiff competition](041b603c-e9be-4530-9d75-207b3fa22556.md) · *markets*
+- [EU eyes fee for UK arms producers to benefit from €90bn Ukraine loan](af70a8e2-d8c4-4990-a043-83489f2b5133.md) · *ft*
 - [An oral history of the Fed’s Covid-19 crisis](cb9a5177-3933-4fe8-9fa0-dbcb6f1fa274.md) · *alphaville*
 - [FTAV’s further reading](270606a6-5a04-4aa8-af3a-1af12e331144.md) · *alphaville*
 - [Kevin Warsh: you have to make a bet](057a215b-763c-450d-931c-4a92f9cc4ec1.md) · *unhedged*
+- [Julius Baer profits drop after credit losses and Brazil business sale](bf802c66-fa84-46d3-bf25-83fe2926ba74.md) · *ft*
+- [UK house prices record modest rebound after December dip](b986e035-5d57-41ec-a293-c4533d521c5a.md) · *ft*
+- [Ikea assembles China strategy with closure of seven big stores](d143489b-bfac-4ff1-a6d2-00bb89fd30e0.md) · *ft*
+- [Hawkish summary of opinions suggests near-term Bank of Japan rate rise](63fcb55c-779f-4375-a47a-36a11dbdbba9.md) · *ft*
+- [The bigger problem with Labour’s botched business rates U-turn](53344ba4-cbb9-4dff-92a7-6120fbe79eee.md) · *ft*
+- [Toyota has ‘no intention’ of raising $34bn take-private offer after Elliott challenge](d1b579e2-660a-4806-82c5-dde9c03a85df.md) · *ft*
+- [What do the Jeffrey Epstein files reveal about Peter Mandelson’s finances?](6d475ad4-308e-4bcb-9c8c-7c3f1716be48.md) · *ft*
+- [India weighs lifting foreign ownership cap in state-owned banks](68f0492d-ad9c-4c33-b1c6-f1f051037213.md) · *ft*
+- [ICE agents hate being filmed](4c1e7c8d-94a3-4af0-8e52-1a1c71fe6c70.md) · *ft*
+- [Peter Mandelson leaked sensitive UK government tax plans to Jeffrey Epstein](fdf7afe9-9ad3-4325-8843-f590dcdd7e57.md) · *ft*
+- [Germany arrests five accused of smuggling western tech to Russia](bb6cfaf6-b83f-45ba-9f24-4513268de6fa.md) · *ft*
+- [Disney warns of hit to US theme parks as foreign tourist numbers fall](5230100f-dfbd-428a-a554-f671e46ba3db.md) · *ft*
+- [Reform UK admits Kent council’s Musk-inspired cost-cutting drive found little waste](fc3cade5-271b-4db3-8650-0067907603ee.md) · *ft*
+- [Chess: Abdusattorov exorcises ghosts to win Wijk aan Zee](ff0fcf7d-fc37-4a1f-a447-0a487fbf05dc.md) · *ft*
+- [Oil tumbles as US-Iran tensions ease](6c429c67-2fe2-4c97-a787-3fc9c589bf41.md) · *markets*
+- [Norway’s elite engulfed by Epstein scandal](deb9c336-fe01-47ce-a1a1-bdda049b94ad.md) · *ft*
+- [EU’s geopolitical gesture is too cheap to be credible](efa38253-5d95-4245-b5ff-74edfba3cd5b.md) · *martin-wolf*
+- [Russia shifts focus to Ukraine’s transport routes](83ef3379-5226-4603-9b9b-f22c98cab8e5.md) · *ft*
 - [Why Chinese electronics makers are betting on a TV revival](510e084f-79dc-41f2-b78e-9b107b204ddf.md) · *lex*
+- [Devon and Coterra agree merger to create $58bn US shale group](1945c0ed-df44-45f0-8e7a-fabcc0f9bc50.md) · *markets*
 - [Strategy’s long road to nowhere](da5ec232-6435-4ff9-ae8f-759ccfc93bfe.md) · *alphaville*
 - [And the FTAV chart quiz winner is . . .](354098b3-dbe4-4919-9376-0ec4af58b7fb.md) · *alphaville*
 - [The ‘lipstick effect’ now has a counterpart in the cake aisle](12fd5e72-ce4c-4036-92c3-4d7de30a4830.md) · *lex*
+- [One Hyde Park residents win legal battle over £35mn in building defects](2757b67e-7991-465f-8b5c-0aadc03ee1f0.md) · *ft*
+- [Can the Midwest stop Maga?](1909fade-aa64-4c20-80ac-72dd59002f8d.md) · *ft*
+- [Jeffrey Epstein asked for Snow White costume weeks before Jes Staley email](6a760873-606b-46b9-8cdc-af23b8b8ce2e.md) · *ft*
+- [The melting of North America’s ancient ice roads](d2372a74-9465-4e90-9ec3-ae764215487a.md) · *ft*
+- [Monetary Policy Radar preview: Bank of England’s February meeting](0da63bd6-cf68-4574-8cec-9744574b8c15.md) · *ft*
+- [Castel Group’s chief in limbo amid bitter feud with controlling family](e6ca4d98-57de-47ac-94d6-31b8ccf4e19b.md) · *ft*
+- [China is the main beneficiary of Trump’s Arctic antics](e5e9c46e-ed7e-46dd-9b3b-691ec3137390.md) · *ft*
 - [Live reader Q&A: Are US markets and the economy as strong as Trump claims?](c33069f5-1fcd-409e-bc2a-6bbd4780243d.md) · *markets*
+- [This Rembrandt lion could make art market history — with help from Jeremy Irons](19bbb954-e934-4559-bd0c-442724d7b5ab.md) · *ft*
 - [Human connection still needed in credit investing](b42f8c28-8a63-4f75-828f-fa15c03dd210.md) · *technology*
 - [Xi’s ominous purge of his top general](c58e5e08-504f-40ae-a485-f2367b1db805.md) · *ft-view*
+- [Trump to slash India tariffs after Modi ‘agrees’ to stop buying Russian oil](72f1947e-20aa-4a46-bd29-c2f563f24054.md) · *ft*
+- [American brands have lost their cool](32762810-35b2-43ca-bd8c-502b95b73b83.md) · *ft*
 - [Odey claims UK watchdog was under ‘political pressure’ before banning him](3e21fa4c-ad38-47f7-9b49-29e15f0d8ddc.md) · *markets*
 - [Devon Energy’s merger with Coterra looks a little too defensive](f53dd2a1-1fbf-41cb-b57f-568a2c174c7d.md) · *markets*
 - [Oracle raises $25bn in bond offering despite concerns over rising debt](8a9d3dba-b046-4597-b533-471428554550.md) · *markets*
+- [Rachel Reeves takes aim at Donald Trump in call for UK and EU to speak with one voice on trade](2ddcd456-aa87-4002-8b7e-56299df46d18.md) · *ft*
 - [Palantir shares jump as US government and business contracts power growth](99fdde76-a545-4a31-b1bb-0034a4e902f0.md) · *technology*
+- [FirstFT: SpaceX buys xAI in $1.25tn deal](0ce5004d-1df2-4d1f-ab61-c13769b872a0.md) · *ft*
 - [SpaceX buys xAI in $1.25tn deal to unite crucial parts of Elon Musk’s empire](8ee76f65-74d9-4679-a2b0-cd8fc3721a8d.md) · *technology*
+- [Tech billionaires fuel Donald Trump’s record $429mn haul ahead of midterm elections](5038f2b1-6334-4d28-85e6-312d06796ca7.md) · *ft*

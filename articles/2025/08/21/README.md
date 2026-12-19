@@ -1,6 +1,6 @@
 # 2025-08-21
 
-92 articles · [August 2025](../README.md)
+96 articles · [August 2025](../README.md)
 
 - [Chinese ‘dim sum’ bond issuance on track for record year](e5e96699-ebc1-4196-aca0-6f727c77a49c.md) · *markets*
 - [China turns against Nvidia’s AI chip after ‘insulting’ Howard Lutnick remarks](b8e30c54-b71c-4113-8b3e-8f54bc36587d.md) · *technology*
@@ -45,9 +45,11 @@
 - [Nvidia’s outlook in China and Japan’s power chip problem](30c13c06-fcba-444b-96fc-cbe17f2969e8.md) · *technology*
 - [Hostage TV review — Suranne Jones and Julie Delpy go head-to-head in nimble political thriller](6ee7f9ef-c1f5-476f-8adf-a14b8a3f56c9.md) · *ft*
 - [US-South Korea nuclear reactor tie-up proposed amid accusations of ‘slave contract’](9c74b7e9-259c-4730-97e1-c17c269b42ef.md) · *ft*
+- [Taiwan raises defence spending by 23% under US pressure to counter China threat](e1675414-14f8-4b64-895a-4cbb5ace0f1b.md) · *ft*
 - [US factory in Ukraine hit in largest Russian air attack for weeks](7b59d9fc-5197-4f2e-8b47-5f18eb6bf074.md) · *ft*
 - [UK asylum applications hit record 111,000 in Starmer’s first year in office](c10e76a3-4cf0-4e5a-bf2a-68becf0f8bd2.md) · *ft*
 - [Gender gap at GCSE falls to lowest level since 2000 as resits surge](d69337b6-c6a5-4eca-ab5a-349430b81113.md) · *ft*
+- [Broader UK education would serve young people better](1b3ca769-203b-49d4-a15f-01652d46ec73.md) · *ft*
 - [Everyone suddenly wants to be a telecoms group](3ad0af2b-d8c2-4a89-8f38-8a87cae894c4.md) · *lex*
 - [Canary Wharf Group’s offices add £10mn in value over first half](f44c452c-0414-4098-b558-e06f59a0f0df.md) · *ft*
 - [Surprise uptick in Eurozone activity bolsters case for ECB to hold rates](86d60af5-84f1-48a8-bf40-18b1c3771b29.md) · *ft*
@@ -55,6 +57,7 @@
 - [Constitutional debt wrangles — redux](1f95ae95-1c74-40ae-ba0c-b633f541a536.md) · *alphaville*
 - [Ukrainian man arrested in Italy over Nord Stream attacks](4fe489ce-a211-49c3-b12f-2739cc80bac7.md) · *ft*
 - [Italy outraged over men sharing intimate photos of their wives online](60b6fcf6-1090-4c3d-9467-f962b6054774.md) · *technology*
+- [Will expanded access to US federal lands spur oil and gas output?](eecfbac8-b6e3-4f58-96e2-029d361b67d3.md) · *markets*
 - [Helm — climate-led fiction with the UK’s only named wind as protagonist](3c5ce249-5b28-4137-8054-4f1e2fb70b70.md) · *ft*
 - [EU races to secure lower US tariffs on car industry](90aee728-b7f1-4380-a278-9a7ffbe3b353.md) · *ft*
 - [US retail giant Walmart warns Donald Trump’s tariffs are pushing up costs](fd81c050-2236-4dc0-900c-57f61ab08235.md) · *ft*
@@ -87,6 +90,7 @@
 - [US could meet critical minerals needs from mining waste, study finds](29cd7909-a842-45d4-9009-e8891303a99b.md) · *markets*
 - [UK summons Israeli ambassador over approval of settlement project](19515881-d87b-468e-90b5-08ec8226af1d.md) · *ft*
 - [US justice department calls on Federal Reserve to sack governor Lisa Cook](6cd08c78-e61e-4ee5-93a6-0f5b811db9ac.md) · *ft*
+- [FT quiz: the week in news](453ab7b3-5d8a-47bd-bd3c-3e89ecebc479.md) · *ft*
 - [The new pump and dumps](55f90f72-5583-40dd-93e3-a5049bdc3c2a.md) · *ft*
 - [Taiwan weighs return to nuclear power amid AI surge and China fears](49ce54ce-97f4-4b5f-8c59-d61107548d08.md) · *ft*
 - [Asian Development Bank to lend $300mn for Pakistan copper project](e5162362-9d98-4724-bcb0-bd0a654b4797.md) · *markets*

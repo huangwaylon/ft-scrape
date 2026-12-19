@@ -1,33 +1,109 @@
 # 2026-01-29
 
-29 articles · [January 2026](../README.md)
+105 articles · [January 2026](../README.md)
 
+- [UK vehicle output hits lowest levels since 1950s as companies weigh defence shift](584c178c-8092-4bac-ac0b-49d94925d277.md) · *ft*
+- [How Singapore Inc became a safe place for investors](70095c6a-2d1f-4625-b9af-b0ce57996bbe.md) · *ft*
+- [Correction: Matt Goodwin](6c47d5bc-072a-487d-a186-fc66266eda8a.md) · *ft*
+- [Letter: In age of AI, what should a university course give you?](4cb61fd8-f06f-4b81-a0f4-b9bc31e3f4f2.md) · *ft*
+- [Letter: ‘The Star-Spangled Banner’ now just makes me tear up](70e9d88f-e6ca-4f93-885f-ba68aca46345.md) · *ft*
+- [Letter: A scandal that ruined the Ulysses S Grant presidency](cf9b7e24-f69e-45b8-8fb7-347dd7d97962.md) · *ft*
+- [Letter: How to stop battlefield drone innovation leaking to the enemy](99147812-fe0a-4298-b730-21bbe37c1f68.md) · *ft*
 - [Fintech PicPay owned by Batista beef barons hits $2.5bn valuation in New York IPO](b357dbde-be35-4d12-9c91-ab2011f3efca.md) · *equities*
 - [Tesla’s Japan victory is more retail than revolution](4dda1048-63ea-4ec5-8647-43474e67e850.md) · *lex*
+- [Keir Starmer tells Xi Jinping that UK wants more ‘sophisticated’ relationship with China](db6ce84e-c597-4fbe-baed-419b03200831.md) · *ft*
 - [Indonesian stocks tumble as Goldman warning adds to MSCI concerns](ae6fd19e-df76-4855-8a1c-2e1099a91851.md) · *equities*
 - [OpenAI in talks to raise $40bn in investments from Nvidia, Amazon and Microsoft](17046de4-80e4-451d-b1ba-176d89d5cdbe.md) · *technology*
 - [Bill Gates: AI, aid cuts and the fear of speaking out](0ef99a14-2b8d-45ec-86a2-d5fc8c822c10.md) · *technology*
+- [‘Frontline journalism and filmmaking as we know it is dead’ — documenting the war in Ukraine](96e97a37-ffd8-4ad7-84ad-f55ea3e93206.md) · *ft*
+- [Pay for mid-tier accounting partners soars to record level against Big Four](b269cc40-1e7c-4d12-b2c8-d78f8c975f0b.md) · *ft*
+- [Hedge funds pile into EU carbon permits ahead of supply squeeze](df3a098e-7c59-452d-a9dc-9543ea2dc317.md) · *ft*
+- [‘I wouldn’t dare take these drugs’: how China supplies untested peptides to the west](b15407bd-7b86-45c3-9780-0c92117ccbfb.md) · *ft*
+- [Fatboy Slim: ‘Records are a window to the soul’](0080e899-2193-4a77-bbd1-4b924f96a57f.md) · *ft*
+- [The world’s greatest reading rooms: London’s British Library decoded](6c05e986-ea79-408d-8b67-81d9663eaf8c.md) · *ft*
 - [How shopping chatbots might transform retail](9de227a5-2bc1-4730-88b1-dbbb5b559ee8.md) · *technology*
+- [Russian oil income drops sharply as sanctions bite](ebf1c6d1-bb83-4eed-9aa9-4761294c451d.md) · *markets*
 - [Recall of baby food challenges a sector where safety comes at a premium](50d238bc-7960-4a42-a51e-d3ec40679784.md) · *lex*
+- [‘Das glut’: why Germans are handing out free potatoes](1554408c-c630-4f92-bf48-220ed518f91f.md) · *ft*
+- [Do markets make us moral?](3c332044-69ca-490a-b710-47c312e1191c.md) · *markets*
+- [Immigration crackdown hits tequila sales as Hispanic consumers in US stay at home](52883e04-c810-433e-989f-282afc62dd0b.md) · *ft*
 - [Trump’s armada: the US military force assembled against Iran](c1218f3a-0e56-43d3-bd8e-c5ab911394db.md) · *technology*
+- [Companies urged to bypass ‘fit note’ system with health plans for sick staff](dfab7b37-b104-4b21-ba8c-4fd9f8fde1e9.md) · *ft*
+- [Prada cuts ties with over 200 suppliers after labour abuse audit](8fa53e73-68c7-4c90-ad6b-167fc046f228.md) · *ft*
+- [Europe and the UK would lose more than the US in a trade war, research finds](c8e9d41f-62d1-4f2e-8ba5-0b2b7faadbec.md) · *ft*
+- [Cuba has ‘15 to 20 days’ of oil left as Donald Trump turns the screws](f15ac8c6-c76b-40a1-bb41-95abbed7d8aa.md) · *markets*
+- [Takaichi’s great election gamble](9fb65b7e-ad9e-4325-ae84-983ae4a0116b.md) · *ft*
+- [The UK needs to press ahead with digital gilts plan](f566f9c7-bd8b-4201-8692-1815dc47860f.md) · *markets*
 - [Germany plans satellite missile detection system to cut reliance on US](c775b46e-9359-4fc5-89be-3cc21683addc.md) · *technology*
+- [The abandonment of Labour’s moral crusade](1683e024-1513-43b4-886f-3c110ea7ab4f.md) · *ft*
+- [Transcript: Bill Gates — AI, aid cuts and the fear of speaking out](fed5fa4c-aed7-4b9d-a1a7-f8703bdb5fdd.md) · *ft*
+- [Who’s the real cockroach: bankers, lawyers or private equity?](0c5c48e0-9581-4edb-81b5-0f8226471138.md) · *markets*
+- [India and the true cost of coal | FT Film](269e980c-4bca-4243-bf13-145cec8a9255.md) · *ft*
+- [Japan’s market moment helps Nomura turnaround](36e9a272-d402-477b-800a-0735a5ec6426.md) · *ft*
+- [Central banks rein in gold purchases as investment demand soars](dfa4a98f-680a-41a3-bd79-8b69e807599b.md) · *markets*
 - [There might be good reasons for Britain to build data centres. Job creation isn’t one of them](1a48f0db-b667-4746-83eb-0c4c04e2584f.md) · *alphaville*
+- [EU to impose new sanctions on Iran as France backs IRGC terror listing](9744942d-2f35-45f2-94df-5a4256945dc7.md) · *ft*
+- [Deutsche Bank reports record quarterly profits](1cbb0d4a-1491-4403-90b5-b660b64a95f6.md) · *ft*
 - [FTAV’s further reading](43c6bd94-a6fd-437c-ab71-a1d997cfd706.md) · *alphaville*
 - [The Fed is done cutting until something changes](0c3ef555-00ba-428b-bcf4-d34862788e7c.md) · *unhedged*
 - [Tesla’s car-lite shift and an app to die for](ae95cbc1-a8ed-4cd4-b4f2-c977f1f596fc.md) · *technology*
 - [Top chipmakers warn AI-driven supply squeeze will worsen](e56dd467-7a4d-437d-b7f8-f0ef2320b1ee.md) · *technology*
+- [Carlyle strikes tentative deal to buy Lukoil’s international assets](59c44622-2be4-41d8-9954-8c3c93490986.md) · *markets*
+- [Lloyds profits surge as push to boost smaller business lines pays off](bcbaacb6-df84-4a6d-9cae-19906b0deff2.md) · *ft*
+- [EasyJet chief blasts EU’s ‘lunatic’ cabin bag proposals](87e283de-2e19-42c3-a775-7f79591702eb.md) · *ft*
+- [Bridgerton series 4 review — yet more forbidden love, finery and heavy breathing](73410109-d345-489a-b33d-2aa47b798962.md) · *ft*
+- [Ocado suffers blow as Canadian partner shuts distribution centre](115e3aab-4033-4fcf-992c-f3ca06e00a0d.md) · *ft*
+- [Gold and silver fall from record highs in metals market whiplash](28f59fc3-1af1-45c5-b973-483916456105.md) · *markets*
+- [Why the Tories should move back to the centre](9928f2c4-38d7-4d5e-a38b-ca292e2d79ba.md) · *ft*
+- [Video: Why is gold hitting record highs?](5f6db900-dff1-47e3-867c-94f05bb88f28.md) · *markets*
 - [European defence is so hot right now](a6202c6d-6f67-4001-ab54-8858a78bbff9.md) · *alphaville*
+- [Glencore boosts copper output and reserves as Rio deadline looms](0f38d01d-55ff-412f-8702-ce5d7ea63ff3.md) · *markets*
+- [Oil surges past $70 as US-Iran tensions rise](64a88c2f-1401-49da-b1e9-7c2dc0aba251.md) · *markets*
+- [EU lists Iran’s Revolutionary Guard as terrorist group](40c2c73c-76fe-405d-ad4c-422dfb23c8db.md) · *ft*
+- [The ‘Little West’ takes on the new world order](fcb5e616-a0dd-4df7-8643-4c7cbc7cbb95.md) · *ft*
+- [Make mine a Wallbanger: the return of the OJ cocktail](c36e957f-90d5-4a1c-ae95-d63fe8d561c0.md) · *ft*
+- [The left-behind economy and what to do about it](91def526-e08f-4f00-8335-7c16a6873910.md) · *ft*
+- [Fed will be on hold until mid-year](f514bc32-ceff-4351-a248-788bf75219b6.md) · *ft*
 - [SAP suffers biggest fall in five years amid concerns over cloud business](9a8eddbb-9307-43cb-886c-9c94be46e890.md) · *equities*
 - [Big tech’s $680bn buy-now-book-later problem](0dbfe94f-2136-432c-b075-4587092dee58.md) · *alphaville*
 - [Tesla lurches into the Musk robotics era](6a6cfa00-6f51-4abc-bd68-1738580bd2c5.md) · *technology*
+- [Christo and Jeanne-Claude dreamt up the world’s largest sculpture — will it ever be made?](a0c57671-7ab0-4552-8b1a-bd3bf4d43901.md) · *ft*
 - [GE Vernova thinks data centres could lower utility bills — eventually](e0f0fd28-2a8c-4003-8619-532515fcfefb.md) · *technology*
+- [Sundance Film Festival 2026 — a heady mix of sex comedy, art-world satire and American communists](1ded2ddc-d159-4be7-b959-50be402d8095.md) · *ft*
+- [Crisis and fashion collide at Paris couture](fc3ca939-8ff9-4ec5-9163-1210ee2e80ab.md) · *ft*
+- [It’s time we had a proper debate about funding university education](6143b57d-67e5-4f40-9ed4-0a7496b1c2b6.md) · *ft*
 - [The AI Shift: Could AI make — rather than take — jobs?](d8e0d8ad-8a7c-4960-9847-085569fe87b6.md) · *technology*
+- [Backlight by Pirkko Saisio — a Finnish masterpiece of autofiction](fb0cd3af-d0f2-4d0f-a5c8-a631a1609ddb.md) · *ft*
+- [Jay Powell urges Federal Reserve successor to ‘stay out of elected politics’](3a9a2bb1-3002-4cec-8148-de4c9f7174f8.md) · *martin-wolf*
+- [Is the UK on the cusp of a productivity revival?](e4cf44c8-3c3d-4286-ab69-b603618aeac8.md) · *ft*
+- [Homicides in England and Wales at lowest level for nearly 50 years](a7cb5e02-ed29-4c7c-b6d1-b0129d294e6c.md) · *ft*
+- [EU says ‘forever chemicals’ ban could save €110bn by 2050](daf30db2-d1d0-42eb-8da8-3e50f6979f9b.md) · *ft*
+- [Don’t bet on dollar dethronement](a3262db1-73b7-4be6-9d02-d67dee0e9830.md) · *markets*
 - [Want to solve deepfakes? Ask citizens what to do](76de7546-171a-4106-a17a-8782dac60b55.md) · *technology*
 - [Why US stocks don’t care a jot about Greenland, trade wars or global aggro](7e750810-ec88-4eee-8352-faf59f1fc1b3.md) · *alphaville*
 - [Companies reap $22bn from Trump’s immigration crackdown](c74170d3-237d-459c-8642-bfd71530897d.md) · *technology*
 - [Microsoft sheds $360bn in market value as AI spending spooks investors](c7e23f07-70b3-43a7-8e1d-040ca93d6d90.md) · *equities*
 - [Lloyds and Deutsche show the good times can continue for Europe’s banks](006818ed-c4ca-469b-bcc0-eccec33b703e.md) · *lex*
+- [Ex-Casino chief Jean-Charles Naouri found guilty of corruption](67789794-8fca-4040-8eac-f097b896dcab.md) · *ft*
+- [First Brands founder and brother indicted on US fraud charges](90e0fb6a-8c0e-46fe-8c91-cf658c80c771.md) · *markets*
+- [In rural sonic horror Rabbit Trap, no one can hear you scream — film review](bfa91a21-b8bb-48da-aa41-6257b301882f.md) · *ft*
+- [Nouvelle Vague film review — Richard Linklater pays tribute to cinematic mischief maker Jean-Luc Godard](4a92c5a4-2073-44fd-b460-5687b5aa72ac.md) · *ft*
+- [Shelter film review — what if Jason Bourne had an English accent and less hair?](25ec32b8-74d3-4bdb-b4e3-17a104920da6.md) · *ft*
 - [Labour’s gamble to turn AI threat into opportunity](6ee1fb1e-168f-49e5-b006-2119197489ea.md) · *technology*
 - [Apple buys Israeli start-up Q.AI for close to $2bn in race to build AI devices](49f4e2e4-3a68-4842-be67-879409d06aa1.md) · *technology*
 - [A rescue mission for the rules-based order](2907bc3e-9492-4218-9186-0586daffe7b4.md) · *ft-view*
+- [Germany signals joint fighter project with France may not deliver jets](6f65417d-8e4c-48ff-a2c3-4437d881ae1c.md) · *ft*
+- [Mercedes-Benz boss says Howard Lutnick urged carmaker to move its HQ to US](2f7982f7-b370-48e9-a8a6-15922d85788c.md) · *ft*
+- [Coterra and Devon near tie-up to create $60bn US shale group](7969a462-5ecd-421c-a518-c2afb90fa2ee.md) · *markets*
+- [Donald Trump says Vladimir Putin has agreed to suspend attacks on Ukraine’s capital](f8e8cbcb-0ba8-45f0-958e-1f00ad458737.md) · *ft*
+- [FT quiz: the week in news](545fa21b-e99b-4f87-b471-db6a7a541e2b.md) · *ft*
+- [Weight-loss drugs linked to risk of pancreatitis, UK regulator warns](2418ca2c-6648-4187-985d-e99c90b835c1.md) · *ft*
+- [Starbucks set to open thousands more coffee shops globally](a1190de1-570e-4472-8505-e5e65921c52d.md) · *ft*
+- [Norway’s $2tn wealth fund stress tests effects of climate shocks and AI correction](a8263c83-cc22-4ac2-9b34-0185d015eab6.md) · *ft*
+- [Albertan separatists accused of ‘treason’ over Trump administration meetings](7e8af6ea-6c04-4782-a19a-2708364a56e6.md) · *ft*
+- [The incredible shrinking dollar](89e88c16-3766-45f7-83b0-ff30264b4e8a.md) · *markets*
 - [Apple’s blockbuster iPhone sales power record $144bn quarter](53f1033e-a479-4365-a13c-2e4ec2631402.md) · *technology*
+- [Judge appears reluctant to intervene in dispute over Charlie Javice legal fees](aeef5601-f15f-4f6d-8bc2-157a3eb09524.md) · *ft*
+- [FirstFT: Donald Trump preparing to nominate Kevin Warsh for Fed chair](078efe44-4684-4a3f-b89c-6e2e98ff363f.md) · *ft*
+- [First Brands at breaking point as it scrambles to avoid liquidation](20f58dc6-0cb6-4289-b3cd-ec60e468ad26.md) · *markets*
+- [US moves to open Venezuela’s vast crude reserves to Big Oil](71faf4c0-6d76-47ca-a72e-59f0bf95aecf.md) · *markets*

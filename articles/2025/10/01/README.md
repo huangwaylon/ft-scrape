@@ -1,6 +1,6 @@
 # 2025-10-01
 
-116 articles · [October 2025](../README.md)
+117 articles · [October 2025](../README.md)
 
 - [Letter: Hoarding bitcoin could make buying bread tricky](36f9639e-040e-4abb-8c45-5a551d075478.md) · *ft*
 - [Letter: Mistake to play down oil’s role in UK energy security](14c1d181-7edc-466f-811f-9d6c3ad3acee.md) · *ft*
@@ -65,6 +65,7 @@
 - [The new stablecoin regime](eb013c4e-ed53-498b-9d75-2b5d9c7ecc65.md) · *markets*
 - [The thirst trap: do you need to take electrolytes?](5cbc1d30-89f5-4811-8f4a-795285a66881.md) · *ft*
 - [Stablecoins could cut reliance on bank lending, BoE governor says](2c422616-bbae-4200-a8c5-98b028e71509.md) · *markets*
+- [Eurozone inflation in line with expectations bolsters rate hold case](caaf8cca-bdb8-4328-99fa-9e65a385a7fe.md) · *ft*
 - [€2,000 bonuses and free parties: hotels enter Poland’s fertility fight](7926a53f-acf8-432c-9015-952d859d6a29.md) · *ft*
 - [Touria El Glaoui blazed a trail for African art. There’s still a long way to go](6f847f1c-a381-4957-b852-1648d242844e.md) · *ft*
 - [Sarah Myerscough opens a beacon of hope for the ‘crafted arts’](affd9ce7-885e-41ac-9a4b-f1938591e1ff.md) · *ft*

@@ -1,15 +1,57 @@
 # 2026-02-07
 
-11 articles · [February 2026](../README.md)
+53 articles · [February 2026](../README.md)
 
+- [FT Crossword: Polymath number 1,373](2697786d-af48-443c-8260-5f8777cf4ef6.md) · *ft*
+- [FT Crossword: Number 18,288](1391b75a-533e-49df-a19f-03d91081826e.md) · *ft*
+- [Letter: Mantel, a stickler for detail](483e0777-fd4b-4213-8373-424bf8521f7b.md) · *ft*
+- [Letter: Let’s invest in the human intelligence we already have](819e2ec1-ab02-467c-bb0f-3916aa875958.md) · *ft*
+- [Letter: For those with a family tree more like a bramble bush](64eec2b1-33c7-4e0a-935b-6005b5c938d8.md) · *ft*
+- [Letter: Customer service offers a path to grow the economy](079a9110-cca4-45f3-b215-c2308594bffa.md) · *ft*
+- [Letter: Ecclesiastical musings from top of a London bus](51ff7395-624c-4aa9-9619-b0cb57cadba1.md) · *ft*
+- [Transcript: The political cost of America’s surging electricity bills](9aeee67a-a0c3-4220-b2ca-d612dc26505d.md) · *ft*
+- [Italy targets 19 medals but injury woes hit home team](1abbf515-9010-4f00-b2f1-be44168e3c22.md) · *ft*
+- [Eve Muirhead: Olympian turned Team GB manager](8336d319-ed35-4951-a75d-1c7670d7963e.md) · *ft*
 - [Do you miss your Walkman?](d7dda98f-a1a6-42a7-bf0b-2742d924dbad.md) · *technology*
+- [The pessimist who became a prophet](7804e304-2604-4376-9d3f-2310386c20e7.md) · *ft*
+- [Scotland faces its own revolt on the right](1cd06aba-db5b-43cb-9b80-4af1103e2c13.md) · *ft*
+- [Olympic infrastructure: the struggle to create a lasting legacy](50e1ca6c-e0a1-4703-8067-12731bad370e.md) · *ft*
+- [Winter Games 2026: the athletes to watch](825d34b8-febf-468d-a0b4-76091122cc7d.md) · *ft*
 - [The three-way race for Brazil’s rare earths heats up](4a6a6245-b2b1-44d6-9a22-bacdf8e9b44e.md) · *markets*
+- [FIS aims to boost Alpine skiing with Disney+ and ESPN documentary](523678e1-798a-41b4-8a09-8a90e7d350e8.md) · *ft*
+- [Milei clashes with Argentina’s powerful unions over labour reform](97f334da-e3a4-4f86-b04c-bea3d248aad5.md) · *ft*
+- [Big Big Train enter prog-rock’s fanciful realm with concept album Woodcut — review](49460bbd-7d57-4007-9c46-26b1d3e27a71.md) · *ft*
+- [A brand new Olympic sport brings fresh life to an ancient resort](d55101b1-02af-49d7-98b4-5962925c9bcd.md) · *ft*
+- [‘Handmade, instinctive, intimate’: behind the scenes at Aardman animation studio](31eea7c3-9dcb-44a6-9d25-9e3aeaa8ef32.md) · *ft*
+- [There’s an art to thinking like a conspiracy theorist](13f7229f-97b5-4cc4-a535-e16e2d51f6a7.md) · *ft*
+- [AI disrupting traditional careers may not be bad for children](4a499162-df64-44e8-ad31-c13e96344767.md) · *ft*
+- [Jeff Buckley’s musical legacy is louder than ever](33feb3e4-1fad-4390-881a-69b575c38773.md) · *ft*
+- [Ocean Vuong on photographing his brother: ‘Unlike writing, the camera can only say yes’](64816da6-09d0-4c36-bae6-2b757bafb9ce.md) · *ft*
+- [‘I doubt I will eat better than I did here’ — Jay Rayner reviews Mezzogiorno, Westminster](2ee2bece-5a2f-4ade-9b6f-5fec6b7ef234.md) · *ft*
+- [Farmer J founder: ‘There are easier ways to make money than becoming an entrepreneur’](2223e9b5-b1fb-41fe-8c40-6b51cb587c3c.md) · *ft*
+- [A glimmer in the dark](b53989c3-3e52-4b06-98e4-d880bb8cfc07.md) · *ft*
+- [Mandy, Indiana are angrier and more effective than ever on Urgh — album review](26050ea2-e8f1-4858-9fbf-f8c91f42ffda.md) · *ft*
+- [For fashionable wine, look to the Loire](9d6a76a7-ffcd-444b-bd38-2116f2dc4238.md) · *ft*
+- [Anselm Kiefer, master of spectacle, on the lost women of history](ad5672c8-e61e-4ef0-b91f-c79bb7b2c2a2.md) · *ft*
+- [The biohackers who want to fix their vision without resorting to glasses](9f8de57d-44e5-4179-bf3b-2607731b943f.md) · *ft*
+- [The treacherous business of screen-to-stage](88444704-f6af-400a-8bc2-e4fa6e8278b9.md) · *ft*
+- [Starmer faces questions over visit to Palantir office alongside Mandelson](5bba355e-b8e3-4bc3-b440-750a23f8d48c.md) · *ft*
+- [Chocolatier that inspired Roald Dahl closes historic London shop](feff7359-6841-4d93-85d4-2e22d4c429d8.md) · *ft*
+- [The Trevi Fountain is not just a cultural vending machine](fc180ba7-d62c-411a-9945-090d4afc0eaf.md) · *ft*
+- [Should you overpay your mortgage — or invest the money instead?](d0947c2c-dfc3-4bc5-b54e-d7fffa6cedbb.md) · *ft*
+- [How the NFL became America’s true national pastime](8656b757-c6ec-40cc-a2d1-a23cb089892d.md) · *ft*
+- [Mandelson and the two elites](ce83b6de-811f-4985-b40b-fe4f558ad26a.md) · *ft*
 - [Lloyds Bank can afford to add some Wall Street swagger](4da033d5-1ad8-474b-b85f-c0ebe9189b27.md) · *lex*
 - [Mexico’s extortion crisis casts a shadow over Super Bowl avocados](0d640d47-201e-46ec-964a-98f09f78e14c.md) · *markets*
 - [Tech wreck signals a market reset](df69f37b-0929-45d0-b357-5db7ed5c2678.md) · *markets*
 - [US and India reach interim trade deal](183a5155-7114-47bc-8eea-b7516f4d3c73.md) · *markets*
 - [‘Hermès orange’ iPhone sparks Apple comeback in China](e2d78d04-7368-4b0c-abd5-591c03774c46.md) · *technology*
 - [Retail investors pull money from UK equity funds for tenth year in row](a67d1c61-b687-44e8-9c2c-75c5cbe32f37.md) · *markets*
+- [How the Patriots spent big and returned to the Super Bowl](324801a0-4801-4d10-9f5b-2769e5ce8e3a.md) · *ft*
 - [Chart of the Week: A diverging Magnificent Seven](5676a4bd-c7d8-47f1-84f7-82c006cfc2ca.md) · *unhedged*
 - [Can the US crack the formula for ending bank runs?](3ec341d6-fe63-436e-a512-4d9aad678ce1.md) · *markets*
+- [HTSI editor’s letter: how to sleep it](483ce5f0-9717-4632-bbce-a43194ceac92.md) · *ft*
 - [NatWest nears £2.5bn takeover of wealth manager Evelyn Partners](86448994-375d-4a2d-8776-ff59efd2dfcd.md) · *markets*
+- [Hims & Hers abandons copycat weight-loss drug in face of FDA probe](3d4f88e9-33aa-4e1d-81af-ae6954598d63.md) · *ft*
+- [Japan goes to the polls after shortest election campaign in postwar era](1d6762c2-7bbf-4457-8799-2bcb694478e1.md) · *ft*
+- [Will Lewis steps down as Washington Post publisher and CEO after job cuts](5fa62c89-ebf2-4e2e-beb0-d09cfce22d81.md) · *ft*

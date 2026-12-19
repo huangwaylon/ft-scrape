@@ -1,12 +1,15 @@
 # 2025-10-12
 
-48 articles · [October 2025](../README.md)
+54 articles · [October 2025](../README.md)
 
+- [Australia battles ‘superweeds’ threat to key wheat exports](d8fc2fcf-6e1a-40d1-ba8d-551ffdaed8f7.md) · *ft*
 - [China blames Donald Trump and US for escalating trade war](ce034c1b-97bd-4a79-a4e0-c62cf91aa233.md) · *ft*
 - [Ready for some light entertainment?](b9326abc-787b-41df-bc61-e4dac73a785a.md) · *ft*
 - [Five books to read to understand Istanbul today](67e16404-cba6-4fd8-8b47-da7ecb51619f.md) · *ft*
 - [Chinese stocks race ahead as reforms take hold](69ed9631-1a69-43fd-a455-89fe2b19a30d.md) · *equities*
 - [Would your speech make a professional’s top 10?](24a0d55c-ae73-4b71-9a88-5449a96a1325.md) · *ft*
+- [Svenskt Tenn, the home of Scandi maximalism](7b1c8556-9cee-4f18-ac5b-c374546e99d5.md) · *ft*
+- [Employers called out for ‘knee-jerk reactions’ to staff social media posts](2fdacb75-7bcc-40b6-b4e9-079e881ae565.md) · *ft*
 - [I Want to See the Bright Lights Tonight — Americana with a dash of Englishness from Richard and Linda Thompson](fd3888b4-bbdb-4ddb-97a8-fba0537f71c7.md) · *ft*
 - [Ivory Coast plans to turbocharge its economy with street-naming campaign](687a9518-0edc-4e2c-bfd6-ceff06bce353.md) · *ft*
 - [‘This is existential’: Donald Trump’s tariffs drive US car sector into turmoil](55d76579-b794-46f6-aa4d-41588d9fd44d.md) · *ft*
@@ -44,8 +47,11 @@
 - [FirstFT: Hamas releases remaining living and dead hostages](9bbee148-801f-4a95-99ae-e47a7b925e08.md) · *ft*
 - [Business school professors’ picks](4af1fde9-c5f4-47a7-bdfd-eee0875f31a1.md) · *ft*
 - [Dutch government takes control of Chinese-owned chipmaker Nexperia](605e5456-9437-47ff-be6a-edc5c82810f2.md) · *technology*
+- [UK planning to be speeded up with new powers for ministers](d3194a2a-e80f-4a83-8993-0d801df688fc.md) · *ft*
 - [US High School Economics class: Why carmakers are falling back in love with petrol](30621ee5-1f48-4ec7-85bc-f9a9705bab5c.md) · *ft*
 - [US High School Economics class: UK pledges to defend steel industry after EU says it will raise tariffs to 50%](4290cdcd-1c18-44d2-bdf5-ac5e28138589.md) · *ft*
+- [US High School Economics class: Lessons for the Fed from my time at the helm of Argentina’s central bank](4e3fefd7-6bfc-46c1-8cc2-cae62fa293b8.md) · *ft*
+- [FT Crossword: Number 18,185](0246a346-e5fb-4a52-91e6-18e4353f0d3d.md) · *ft*
 - [Reeves must fix the tax system to raise tens of billions of pounds, says think-tank](37635864-3518-43ae-a90c-bd8c2d550d1c.md) · *ft*
 - [School IB geography class: Can vertical farming overcome its growing pains?](f8811910-5254-45f9-9dec-df7649c258de.md) · *ft*
 - [School IB computer science class: Elon Musk’s xAI joins race to build ‘world models’ to power video games](b48b6777-1e39-4970-a8af-698f08b89d3c.md) · *ft*

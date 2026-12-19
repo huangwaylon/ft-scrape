@@ -1,6 +1,6 @@
 # 2025-10-20
 
-92 articles · [October 2025](../README.md)
+97 articles · [October 2025](../README.md)
 
 - [Letter: Leaf blower noise? That’s just the tip of the iceberg](80dd4b55-e548-487a-a722-4954813f1ff5.md) · *ft*
 - [Letter: Universities can’t legislate their way back to openness](9f926ae6-bd6f-4420-a873-a1a73aae2cec.md) · *ft*
@@ -26,6 +26,8 @@
 - [Oatly blames ‘doom and gloom’ climate talk for US sales slump](7f8f2793-8194-413b-b15f-40139416dd08.md) · *markets*
 - [Let the kids live with the antiques — real treasures were made for real life](db3a39e4-ef2b-4428-873b-0f109a42d973.md) · *ft*
 - [Trump’s tariffs hand surprise win to London Metal Exchange over New York rival](27256fc1-32ad-477e-af5e-b63ceae8047b.md) · *markets*
+- [Obsessed with: quince, autumn’s unsung hero](fbb39083-7040-4fbd-8bfe-915d49d3ea58.md) · *ft*
+- [The costs of Trump’s campaign to censor climate science](2df1e0c5-f347-4cb3-abfb-b97996e24562.md) · *ft*
 - [Why gold and stocks are partying together](f54be5f0-7d6b-43b5-8aad-a4b9d7e3cae5.md) · *markets*
 - [Canada tells pension funds to invest at home in age of ‘economic nationalism’](209a1396-77b8-4082-be8c-42bc670ce9ee.md) · *markets*
 - [Zofia Rydet: portraits that preserved a disappearing Poland](5788c624-62c1-4c8a-a71d-2a0616c9accd.md) · *ft*
@@ -43,7 +45,9 @@
 - [Fela Kuti: Fear No Man podcast review — epic portrait of the Afrobeat pioneer](2737c238-9bea-4e2e-a4e1-7d8f943ebd99.md) · *ft*
 - [Russian tech workers rethink UK ties after settlement rules change](1003bcc5-be71-40e0-8317-ef2c3962bdb2.md) · *ft*
 - [Rare earths shares soar as US and China battle over export controls](755d7413-c71a-4a6e-bbe9-2b821032bdee.md) · *markets*
+- [Transcript: Why Beijing still loves its five-year plans](a3ac8254-e5ea-4ecb-995b-786d32bc20e5.md) · *ft*
 - [Early peanut exposure found to cut food allergy risks](bf0ca8ac-15fa-4f55-a71d-a86a0a31a792.md) · *ft*
+- [How short sellers got burnt by retail investors](3d7e7194-c98f-4de2-8cea-b34542363d8e.md) · *ft*
 - [Europe reels as Trump warns Zelenskyy that Putin ‘will destroy you’](d3c47be0-f553-4138-adda-a3619b7a0140.md) · *ft*
 - [Japan coalition deal paves way for Sanae Takaichi to become first female PM](b066069a-703b-429d-b58c-6610982a6043.md) · *ft*
 - [Luxury goods and investing in the K-shaped world](07239c11-b7cd-49d7-9262-a7fbcb8771d0.md) · *unhedged*
@@ -66,6 +70,7 @@
 - [The approaching cold war trade stand-off between Trump and Xi](6aaf982a-1090-498f-9cd7-117e1a962964.md) · *ft*
 - [Chess: England’s Bodhana, 10, defeats a former world champion](3eacfe83-2faf-4c49-bc99-b9a974d05d69.md) · *ft*
 - [China is well positioned for a trade showdown with Trump](c2fd550d-cbca-4e39-a9a5-29a1e9d902c4.md) · *markets*
+- [Europeans rush to Volodymyr Zelenskyy’s defence after tense Donald Trump meeting](d26d9203-7ca6-4477-a251-7d4c81f195a1.md) · *ft*
 - [Senior Tory MPs urge Keir Starmer to block China ‘mega’ embassy plans](62ff6fd3-acb5-4a35-8cd1-6effdda78af3.md) · *ft*
 - [Scientists invent eye implant to help blind patients see again](c2e8cb34-7d09-4360-9647-b7cbb09f0a5d.md) · *technology*
 - [XTX discrimination case against Mazars over billionaire Russian owner dismissed](e7e2a290-1ba8-41ac-b6e5-ab82f18e4bcd.md) · *markets*

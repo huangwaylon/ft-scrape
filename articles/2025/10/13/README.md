@@ -1,9 +1,10 @@
 # 2025-10-13
 
-172 articles · [October 2025](../README.md)
+186 articles · [October 2025](../README.md)
 
 - [Correction: Car finance mis-selling scandal](0450a779-3cd6-4d08-9515-5bf99ffd5f44.md) · *ft*
 - [Correction: Pledged investment](71ed2c0c-ae50-443b-92e1-b7943d0a5adf.md) · *ft*
+- [‘The Stella show’: the executive at the heart of BYD’s global push](2b89d36b-d992-4b7b-b57a-0095e8ba9c65.md) · *ft*
 - [Letter: Pension funds should not need to justify home bias](011d18b6-194e-4069-878e-10fb5c3129c0.md) · *ft*
 - [Letter: Giving Russia a financial reason to negotiate](69aca446-4758-4286-bfc5-4b1c49fb5ccd.md) · *ft*
 - [Letter: The AI race: heads China wins, tails US society loses](6656d72b-02af-41de-a89a-46d8e4a75ff2.md) · *ft*
@@ -16,6 +17,7 @@
 - [Jefferies says First Brands losses can be absorbed](130ca792-1bf8-43f9-abb3-edfbaf009f5a.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](02472dec-915d-4d81-b7d1-c2c1324ba221.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](10398b22-1b6a-4613-914d-a369148ba215.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](12ce8ac9-6007-4aa3-933b-7ad8f2b6987f.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](1e23430e-70d6-4378-b70d-eee83c75928f.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](2199bea5-aec7-466b-8661-eedcf960e59a.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](23520d3c-7676-4b06-802b-506b091ea719.md) · *ft*
@@ -35,11 +37,14 @@
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](59a7da50-ea7b-473c-9aa5-35a0685bfc06.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](5fa8bd71-a202-4835-aaef-b51a55694fd1.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](6977f4fb-9de8-4313-8a66-00774119d4fe.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](6b8dc0dc-6e74-409e-ae13-739ab9dc96aa.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](6dac105c-3f71-438b-89ec-3cb290b1f551.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](6e6b8497-e4ee-49ec-b6ff-d963994d9a12.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](6f1b62d6-f515-4390-b514-c8f9c7ae62a0.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](724b1e2b-1545-4bf2-af0d-156c5cb7b2c3.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](768c648f-67cb-4429-b8f2-f35131e2d985.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](7c6cd804-69de-4480-82f2-f5cc9a09bbd1.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](7db9c8d2-226e-47f1-b366-ab353dce9bd1.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](843b3074-e77b-4293-8c70-43df98f049df.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](85164fc4-605c-4f3a-9820-3d48c2f505f8.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](8553bb6f-3e25-430e-bf4b-b1996ee6f4da.md) · *ft*
@@ -58,6 +63,8 @@
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](aea12ead-f17c-4b2f-8097-3db7ba64144a.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](b150c82f-7389-4488-8c7a-a783c559669c.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](b30fd462-6383-4d91-ba70-3c4611edb875.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](b3aeee28-fce1-4ea3-846f-36425b230016.md) · *ft*
+- [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](bb720c86-361e-4452-8b22-7d63f3ee98d1.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](c519a275-4788-4816-9f19-2ee738055e20.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](d52016cb-72de-4fb3-ba52-c43ff50048d2.md) · *ft*
 - [Gaza as it happened - Trump says next phase of peace plan has ‘started’ after Hamas releases Israeli hostages](d6493581-653f-4c2e-82fe-25c64413522b.md) · *ft*
@@ -97,6 +104,7 @@
 - [Javier Milei’s upstart party fields motley crew for Argentina’s midterms](7b453801-0804-4f0a-ac59-b549db311988.md) · *ft*
 - [Russia pays Europe’s saboteurs in crypto, says Polish official](21579555-bf32-4b22-930d-79387bfe8817.md) · *technology*
 - [Marc Maron changed the podcasting landscape — now he’s hanging up his headphones](b5969d46-8fc3-4344-8c15-a339692dcd73.md) · *ft*
+- [Canada eyes sectoral trade deals with US as Donald Trump seeks pre-election wins](522166a6-03ff-4aa5-b734-ff598cd2467f.md) · *ft*
 - [Mining billionaire warns over ‘breakdown in international order’](5ff6329a-4b68-467c-b1ff-f4016d99e71f.md) · *markets*
 - [S&P warns on US insurers’ growing bet on private credit](c68d5a70-9ac3-43dd-8857-310cb3fb3f5c.md) · *markets*
 - [Court ruling seeks to cool creditor-on-creditor violence](f4fe9c06-fae5-454e-aba0-d50762191b5a.md) · *markets*
@@ -114,15 +122,20 @@
 - [National Lottery billionaire Karel Komárek creates €16bn gambling giant](24964539-bd89-4c15-bd1d-0e00902857a8.md) · *ft*
 - [Which promise should Labour break?](f1f5b07c-949c-42a5-9cb2-4b1ad4ed5787.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](05146e54-9116-4d0c-bb2b-eb0efd2490bd.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](188c5ab5-847c-4f6a-8d85-5e2e68c6a2b9.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](40a71c39-bdfd-4689-b3c7-91200f5f133b.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](4b2c1092-5280-4ee1-b8ce-62450c993c87.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](5d8aabfe-a0af-466e-af6a-4786304804ff.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](79360af8-b24a-4c4d-87c8-ecc2f9fed114.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](7be5a343-490f-48d6-bec7-e17c084def07.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](7d15234f-c2b4-47a3-a5ca-d42582cd798d.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](81fe93cc-c7eb-462c-b48c-020346347f9a.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](c96300ab-1d0a-4b09-b151-463f41b352da.md) · *ft*
+- [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](ccfe57bd-696b-4458-abc0-874101652707.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](ebaa497a-b104-4717-9ba6-953114722c07.md) · *ft*
 - [Nobel Prize for Economics awarded to Joel Mokyr, Philippe Aghion and Peter Howitt](f392e6bd-f207-40b6-8b9a-59947d5670ab.md) · *alphaville*
 - [Hamas releases all 20 living hostages as Israel frees Palestinian prisoners](c233932d-5a8b-40df-ad11-439e40a59398.md) · *ft*
+- [Big Yellow shares soar on Blackstone takeover interest](9e083155-7ed2-415f-8169-323b81faa932.md) · *markets*
 - [Economics Nobel Prize awarded for explaining innovation-driven growth](9b845160-f44b-4865-94f7-1bf21e25596e.md) · *ft*
 - [Paris has fallen for the peanut butter latte – thanks to Buddy Buddy](70ad695f-087b-4908-ad85-7c7e7d2cae4c.md) · *ft*
 - [JPMorgan backs ‘America First’ push with up to $10bn investment](255681a2-51d1-4c0f-b23d-feb1d203d021.md) · *technology*
@@ -150,6 +163,7 @@
 - [Nigel Farage tells crypto conference ‘I am your champion’](a12fb65d-25e3-4bf9-8459-7ee52e694dab.md) · *markets*
 - [Donald Trump to meet Volodymyr Zelenskyy in Washington on Friday](fe9e2704-c39d-42e7-8bcb-dc9ae9748a3e.md) · *ft*
 - [The Nuclear Age by Serhii Plokhy — why nations want the bomb](cc855ca3-7cc6-4832-a1ab-a5915b8af5c9.md) · *ft*
+- [Chopin-mania grips Poland as pianists battle it out](389ccadd-ec43-42e0-a597-97283b3525a9.md) · *ft*
 - [Idealist and/or materialist theories of economic growth](b8aa960e-e8b1-40a0-946f-d2e5d2c5012c.md) · *alphaville*
 - [Ministers say civil servant made evidence decisions in failed China spy case](0639bb9f-bc54-4112-989a-22932b1c4de3.md) · *ft*
 - [How can Nigel Farage and Reform UK balance the books?](6ec6e6f8-f8eb-436a-906b-1c071dbe7307.md) · *ft*

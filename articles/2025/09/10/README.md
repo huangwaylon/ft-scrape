@@ -1,6 +1,6 @@
 # 2025-09-10
 
-114 articles · [September 2025](../README.md)
+115 articles · [September 2025](../README.md)
 
 - [China’s car wars take their toll on BYD](a0c0b62d-dd2a-49fb-810a-a5750ab7f713.md) · *lex*
 - [Lachlan comes top in Murdoch succession battle](37cfc8ef-d4f6-477e-b50d-d27df7e8485b.md) · *ft*
@@ -33,6 +33,7 @@
 - [Our charity auction is back: bid for lunch with a top FT journalist](2179a8db-000a-4ec9-886a-1541d0126a4b.md) · *martin-wolf* (gillian-tett)
 - [Should I sell my home to pay for care fees?](1a9c9097-8d31-4ac7-8716-63951631beaa.md) · *ft*
 - [Shares in bitcoin hoarders sink as ‘crypto treasury’ mania sours](ad063ed3-4c69-40e6-a478-40e0061d1b3c.md) · *markets*
+- [The art market is gloomy — so why do Japanese galleries look rosy?](3c160972-cd38-4cfd-8051-09f02dbdec8b.md) · *ft*
 - [There has never been a better time to learn how to pickle](f9c158ab-6a98-4db4-b574-a1a3527c3d1b.md) · *ft*
 - [Indonesia counts the cost of idiosyncratic leadership](9a46da24-6fa1-479c-b689-2c0a7300180b.md) · *ft*
 - [Maga vs AI: Donald Trump’s Big Tech courtship risks a backlash](d6aac7f1-b955-4c76-a144-1fe8d909f70b.md) · *technology*

@@ -1,26 +1,66 @@
 # 2026-01-24
 
-22 articles · [January 2026](../README.md)
+62 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,276](45ceb5dc-a206-4385-902d-ee445bd8be03.md) · *ft*
+- [FT Crossword: Polymath number 1,371](6777a10f-e2b2-4aa3-90fc-5c7705a7cdde.md) · *ft*
+- [Correction: Sweden and Finland transposed](62597a11-adc1-40f9-9065-581174749ac2.md) · *ft*
+- [Letter: How did Fitzgerald turn out those Pat Hobby stories?](c37f24b7-39b9-410e-9d05-9b2530c88d76.md) · *ft*
+- [Letter: Europe’s dinner table divide](eafd4749-eb9d-4ba1-9895-ba5002182e34.md) · *ft*
+- [Letter: Healing for hedgehogs](e093c28f-0c29-4f0f-ab4f-e40a7c16c2ad.md) · *ft*
+- [Letter: EU groupthink manifests itself as polite silence](ecf765d1-6110-420d-abcf-9255ec015b19.md) · *ft*
 - [Letter: Magazine piece that has reader up in arms](9f34c536-4f4b-4c04-a5b6-44d425c9069a.md) · *ft*
 - [Letter: Corner shops repurposed as ersatz fulfilment centres](c3f52b6c-4ca5-4af6-be2f-6dcfde918b99.md) · *ft*
+- [Letter: Language learning, from Chomsky to Kubrick’s 2001](9ca04d0a-716c-44c7-bcf0-967e1b98bb64.md) · *ft*
 - [Letter: A job for a monstrously risk-averse regulator](ceab2dab-7455-4fef-ac31-d8ed2d184f34.md) · *ft*
 - [Letter: That’s one way to serve up breakfast at Cliffs of Moher](5eaf3bda-4bf6-4a7f-a131-3a2f6898234b.md) · *ft*
 - [Letter: Let the Fed do its job without Maga meddling](c73ed8c2-951f-4ebe-9382-bfb51c04dc3d.md) · *ft*
+- [US unveils national defence strategy to counter China in Indo-Pacific](a0153971-1e92-4ff8-b603-e393e7b6c93f.md) · *ft*
+- [Robert Macfarlane: We have ushered in an age of loneliness — but Earth must not be silenced](e51d4e9d-9cf5-47b3-951d-31df306618da.md) · *ft*
+- [‘You gotta have a little fun, right?’: Beverly Glenn-Copeland on making music in the face of dementia](69c3e961-5d4c-45fc-b2c0-c7992e3e6f4d.md) · *ft*
+- [Crypto Isas are here — but are they a good idea?](b589f4f4-6f0d-4be8-a11e-d678ec55cc9a.md) · *markets*
 - [Joan Semmel: In the Flesh — nudes, sexual gratification and unapologetic ageing](80062171-e2b4-406d-91ce-5612fb6a8d19.md) · *ft*
+- [What art should I hang in my embassy? Top ambassadors reveal their soft power secrets](ad7307b7-3ff7-4e36-8d42-4bb1bdb31dea.md) · *ft*
 - [A shout-out to grout with graphic dynamism and cheeky charm](2fc8614a-d41e-4b38-8380-a45f74dd07c7.md) · *ft*
+- [The Persian by David McCloskey — a vivid tale of spies, lies and the Iran-Israel shadow war](6e52b8e4-0afa-443e-9ef5-05c256af4c5f.md) · *ft*
+- [Mamdani’s rent freeze is not the fairytale in New York he hopes for](312d1551-a422-49b4-9190-9dd652227648.md) · *ft*
 - [Nails Inc’s Thea Green: ‘I look at the founder more than the business idea’](5e792afb-9a8f-43e7-82d0-4ff0c2f67054.md) · *ft*
 - [How Arsenal played the long game to return to football’s elite](8e4e9872-ca9f-49d3-a300-ef3f14bb17c0.md) · *ft*
+- [Van Morrison turns his attention to the blues in Somebody Tried to Sell Me a Bridge](eba5be48-f754-451f-9814-67a2ac4717b1.md) · *ft*
+- [How the pop-up lost its buzz](e108f198-9d4f-48aa-8369-e52cbf6a50f2.md) · *ft*
+- [A difficult year for Burgundy](83b0835f-adf9-4130-98f5-38681eea2caf.md) · *ft*
+- [‘The play we need now’ — how images of Auschwitz staff at leisure became Here There Are Blueberries](5cafb652-86e6-49b6-a533-958e52e1639e.md) · *ft*
+- [Remember those innocent days of 2016?](537dcdf2-fee0-430b-aaef-ca7617e545ee.md) · *ft*
 - [Who are the teachers shaping our lives?](6dbe7ebb-3965-4c0a-9106-91e8c2dbca87.md) · *ft*
 - [The rise of the answer machines](6f843938-007d-4925-8753-6c94613a068d.md) · *technology*
 - [The pub that refused to die — Jay Rayner reviews The Highland Laddie in Leeds](b327b370-7496-4a4a-8df4-4f1a93a5b692.md) · *ft*
 - [Adapt, shrink or die: the global crisis in humanitarian aid](8600db26-80e0-43c7-8d95-914d83665966.md) · *ft*
+- [My weekend at Wuthering Heights](d1f36de1-dc06-4ddc-8733-21e0f54bd8d5.md) · *ft*
 - [Zurich’s £8bn bid for insurer Beazley produces some spurious claims](666900db-f8c9-4f7d-97c2-37b36c33bb8a.md) · *lex*
+- [A liberal in illiberal times](4c1676f1-9b2b-429d-9e61-e318c29552c7.md) · *ft*
+- [Cigno Mejorada, a hotel where modern and Maya collide](8e09de50-82ee-4dbd-8428-3a84e83938c3.md) · *ft*
 - [Greenland, America and the end of Atlanticism](5657be61-33f0-424d-b11e-431b3f74d5ce.md) · *ft*
+- [The Beckham family feud is bending our minds](4593f39e-acbe-4d4f-8f0c-0896cd261ae0.md) · *ft*
 - [Banks poised for bumper bonuses this spring](e560a94e-89f7-496f-a932-6a544f6eeec7.md) · *technology*
+- [Will student loans be the next mis-selling scandal?](277ae912-e927-4b85-9220-573b100abc37.md) · *ft*
 - [A Sundance insider guide to Park City, Utah](7e92fdeb-65af-420e-aed2-1474f01dc95f.md) · *ft*
+- [US banks need to cut their credit card rates](0d01fcbb-4d47-41fa-9bf9-a34aef79ead3.md) · *ft*
 - [Notes from Shanghai’s underground](0d00030e-3e94-4295-9836-710b763f4581.md) · *ft*
+- [Pope Leo to meet BHP and Vale bosses to discuss ethical mining](32504cb5-530f-49dd-b7c1-1cb94b1fdfe2.md) · *ft*
+- [Starmer’s dilemma: America or Europe?](6956a7de-dcc6-47d9-b8ed-b4c55f87b753.md) · *ft*
 - [Banning under-16s won’t fix social media](c6980fc4-97b6-40bf-a3d0-c40c3a6cac56.md) · *technology*
+- [The fiery criminal defence lawyer seeking Colombia’s presidency](2a8d7f3a-82a5-4878-a642-079a7162a8d1.md) · *ft*
+- [Syria’s Kurds on the defensive as US turns its back on former allies](8591f985-33b3-4118-90b1-6fc02f04e835.md) · *ft*
 - [DeepMind chief Demis Hassabis warns AI investment looks ‘bubble-like’](a1f04b0e-73c5-4358-a65e-09e9a6bba857.md) · *technology*
+- [The NBA’s pitch to Europe](9b6a23ab-d99e-476f-9f69-3f2679bd1edf.md) · *ft*
+- [Xi Jinping takes sole operational control of army as China probes military leaders](a065b8e9-c246-4d2f-bc47-425ba2a7e871.md) · *ft*
 - [Chart of the Week: The zero-sum labour market trap](ed314eb5-38ce-4aee-b781-a4adab94f173.md) · *unhedged*
+- [Is the US economy as hot as Donald Trump thinks?](e3bdd4de-690d-4e19-865b-622354fca8c7.md) · *ft*
 - [The recruitment company training AI to do your job](0cab0fcd-e355-40e8-83a3-2ad5066d7b48.md) · *technology*
+- [Who can take the credit for taming Trump?](eaf22fc5-092a-45c9-abfa-682c5cb172f5.md) · *ft*
+- [Q&A: The challenges for post-Maduro Latin America](ac4f939a-a047-4d8a-9d33-8c84141e4fb6.md) · *ft*
+- [Donald Trump threatens 100% tariffs on Canada if it seals trade deal with China](cfba49b6-feb6-4982-b61d-6ec6cba5c845.md) · *ft*
+- [Andy Burnham announces bid to stand for Westminster seat](2085c014-b214-46ef-bdd6-82243b6bd17c.md) · *ft*
+- [Federal agents shoot man dead in Minneapolis](3d855ba7-3e96-4512-b34c-6ff87ade6c12.md) · *ft*
+- [Snowstorm knocks out power and grounds US and Canadian flights](875708c1-a682-48b1-a000-d327d0b05362.md) · *ft*
+- [US to invest $1.6bn into rare earths group in bid to shore up key minerals](0a337dc3-5a12-4c82-87b5-f2340378006c.md) · *markets*

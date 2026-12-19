@@ -1,35 +1,96 @@
 # 2026-02-13
 
-31 articles · [February 2026](../README.md)
+92 articles · [February 2026](../README.md)
 
 - [Blair think-tank calls for end to ban on new UK North Sea licences](de8ab774-901f-491f-9863-00996f6b4730.md) · *markets*
+- [AI socialising with itself](f7279d81-661f-443e-a9c7-ab043258708c.md) · *ft*
+- [Letter: Poland’s education system](28783a77-ba14-466c-abc6-2ed739fbcdf6.md) · *ft*
+- [Letter: The case for taking direct equity stakes in companies](97d3d7c6-88eb-4d2b-a586-b6cc11e28f54.md) · *ft*
+- [Letter: An opportunity where AI, drones and satellites meet](ddaf5ca3-d861-484e-9c4b-9d17a69b17fc.md) · *ft*
+- [Letter: A valuable insight into why China backs Putin](eed3751c-5c0a-46d1-b1bc-0ffe729cfef8.md) · *ft*
+- [Letter: It looks like these turkeys are voting for Christmas](cba6a72c-e739-4341-9ea3-79637cfa08e6.md) · *ft*
+- [Letter: Costa’s ‘masterclass in political rebranding’](3533c3d8-82d4-4033-af33-07ae3866fe06.md) · *ft*
+- [Letter: Private credit can ride out the tech storm](084dcc5d-3573-49f0-a62f-8e20097feb11.md) · *ft*
 - [An important election for India — in Bangladesh](9880fc08-4bea-44f7-a6c4-2b3178e11360.md) · *technology*
 - [Australia counts sheep with AI to help farmers sleep easily](715fca08-b496-404a-bd6a-aa7124c4b1b8.md) · *technology*
+- [Trump’s state department nominee Jeremy Carl grilled by US lawmakers over social media posts](24404f62-531e-4b68-9b29-d9bcce70804c.md) · *ft*
 - [Broker Clear Street postpones IPO as AI fears roil US stocks](e0c71b94-b761-496c-a251-f106cbb9353a.md) · *markets*
+- [Bangladesh dynastic heir defeats Islamist challengers in post-uprising election](3b3ca149-4f17-44e9-a3f1-c1285f577876.md) · *ft*
+- [Trade bellwether Singapore says global ‘fragility’ will hit economy](c5cbc591-ea11-4245-b0a8-766a5d84ed10.md) · *ft*
 - [Private equity’s workaround to buy law firms](6d4719db-a274-457c-9d48-a919374f3838.md) · *markets*
+- [The campaign to bring back the Shah of Iran](ffc92252-4307-473f-a840-66ba5b2e2dfd.md) · *ft*
 - [Google warns EU against ‘erecting walls’ in tech sovereignty push](0847914c-be27-4573-8600-8cdb54e604b7.md) · *technology*
 - [PwC UK applications jump 35% in graduate jobs drought](915a32cf-d62d-4caf-b539-8525e52257ad.md) · *technology*
+- [FT Globetrotter readers’ top solo Valentine’s Day tips](d98f1bdf-0e77-4b65-b469-276ec20e827f.md) · *ft*
+- [Will pressure from Trump cause Cuba to finally buckle?](8140ecea-7293-4528-b06c-a0615bf25862.md) · *ft*
+- [The new lodge revealing a greener side of Jordan](9bc7d729-9123-4763-9625-b2dcd46ee1a9.md) · *ft*
 - [Crypto’s battle with the banks is splitting Trump’s base](67188f14-04da-4ad0-81c5-d913cfe85043.md) · *markets*
+- [Net zero is ‘not a political choice’, says UN climate body lead scientist](06d6867e-0094-41f8-b2cc-9b3eda4726f6.md) · *ft*
 - [Wall Street hunts next casualty from AI threat to white-collar work](40d04966-d526-4314-9c2a-c721c88aaab1.md) · *technology*
+- [How London unwittingly killed housebuilding](05faba7d-cb8e-470b-b35f-271517b99d92.md) · *ft*
+- [Who would be a FTSE 100 chair?](3ededf1d-7bc0-411a-8248-b61232ac567e.md) · *ft*
+- [Venezuelans optimistic after US intervention, poll finds](d9936aff-98e8-436e-ad68-50d883513509.md) · *ft*
+- [How to give and not feel taken for granted](589a9d33-39e6-4f39-afd9-2c55a168f5cf.md) · *ft*
 - [Bankers push to avoid US regulator taking charge of British supervisor](228fa18d-8b67-4152-9604-39f89375250f.md) · *markets*
+- [Schroders boss told Treasury £9.9bn sale was ‘good deal’ for UK](02335d3c-82ef-4e0a-a332-aba285e6573b.md) · *ft*
 - [Schroders is the defining deal of a glass half-empty UK](a9b425f6-6efb-4ca8-b765-5a190d9d9774.md) · *markets*
 - [Donald Trump plans to roll back tariffs on metal and aluminium goods](f2eff736-12de-4c33-9826-847d2fdf8be3.md) · *markets*
+- [Transcript: Private equity’s workaround to buy law firms](18f4c0af-0d7d-45d5-a558-c361b9963975.md) · *ft*
 - [The Schroders dynasty is swallowed by US retirees](73319845-e46e-4626-9540-ffa3f55873a8.md) · *markets*
 - [FTAV’s further reading](23504c46-b05e-423e-8847-e3e5c15e1a18.md) · *alphaville*
 - [What must happen for the world to stack RMB](4b083c59-c44f-4407-a142-ed03d596cc83.md) · *alphaville*
+- [Von der Leyen touts two-speed Europe to press ahead with economic reforms](dd176f4f-81e6-4d8a-ba2e-8b2b9ef09a77.md) · *ft*
 - [The software sell-off (part one)](d5fb92b7-02fa-4c16-93f5-aa1bea70f095.md) · *unhedged*
+- [Heathrow feels crowded because Britons and EU travellers ‘keep crashing into each other’, says CEO](5dcd7e85-f8ee-4e5a-9606-9e316cc23d53.md) · *ft*
+- [NatWest profits rise 25% as bank strikes biggest deal in decades](86c2e6bf-15c7-46a8-88aa-49ffe30c284b.md) · *ft*
+- [How should you navigate global economic risks this year? You asked, Chris Giles answered](26ee1e92-2a00-43b5-833b-4f66c0074d9c.md) · *ft*
+- [How to wear a mini? Keep it short, short, short](54c8bf96-1113-4ef1-b3e9-c39d63786e1a.md) · *ft*
+- [Keir Starmer’s hiring mistakes create a culture of drift](0964496d-93a4-420f-94ce-be6fc5f3b389.md) · *ft*
+- [10 outfits with fringe benefits](42c5b43c-39bf-431c-8bac-36c6cca622e6.md) · *ft*
+- [Advertising group Dentsu replaces chief after worst annual loss](893afd1b-5d65-475a-bbcf-62ae9525a560.md) · *ft*
 - [Saudi Arabian games group nears $6bn deal for ByteDance’s Moonton](27f468d5-84ff-415e-8890-89cc53958535.md) · *technology*
+- [UK ban on Palestine Action ruled unlawful](ed064c1a-9237-407b-813a-70f4fa48b129.md) · *ft*
 - [FTAV’s Friday charts quiz](313d6cb7-3b97-4f6f-8a4d-41243620f564.md) · *alphaville*
+- [Word Circle Number 96](108ede22-efc4-45ac-9804-2aee5262d661.md) · *ft*
+- [Mini Crossword Number 96](607c5bea-1132-4ac8-a584-f003b2697452.md) · *ft*
+- [Chinese real estate mogul revives empire with new ventures in US](bb408c17-7fbb-44e5-9df8-af4b489424bf.md) · *ft*
+- [Should restaurants crack down on the elderly?](c0bf5570-c1a3-4ea3-ac96-ea27c320eab2.md) · *ft*
+- [The V&A celebrates the avant-garde artist in Schiaparelli](39404506-279b-4a25-b3e6-5c11f528b9c0.md) · *ft*
+- [18 ways to wear pearls](a568b82f-f640-44c9-ba09-970e4abff5aa.md) · *ft*
 - [ECB economists question Ireland and Luxembourg’s grip on asset managers](61df68b5-9ba7-4485-8109-779918b5d4a2.md) · *markets*
+- [DP World boss leaves company after Epstein emails](548f8ce5-b9e3-4b5f-97ac-0105039d7d14.md) · *ft*
+- [Britain in stand-off with France over funding for cross-Channel cables](b69f0e95-2a79-4a99-b2a4-568252d3fcb5.md) · *ft*
+- [Office-to-residential conversions are in decline — but is that so bad?](b2394e0e-1575-4907-aa10-fb55a0afd539.md) · *ft*
+- [The Cancelled Prime Minister — Ramsay MacDonald, Labour’s charismatic and unloved leader](34aaf724-46db-4d18-ae65-06516011bb0f.md) · *ft*
+- [Some Bright Nowhere by Ann Packer — whose death is it anyway?](938727b7-ffd5-478f-bcab-8e5e8d9990b9.md) · *ft*
 - [EU carbon pricing tussle has global implications](ba6478a3-b16c-490d-b0f6-fc498f922154.md) · *markets*
+- [FT Weekend Magazine Crossword Number 780](7e5b33c8-3039-4f16-942b-a90e26be67e9.md) · *ft*
+- [UK elections poll tracker](ec11dcb6-4f53-4215-a1a1-0b72b4bc7e29.md) · *ft*
 - [Central bankers aren’t getting along](49bcd332-563e-4926-8cc0-cd2493205e63.md) · *alphaville*
 - [Ukraine’s no man’s land is the future of war](9c7542d4-1b2b-4062-b53d-bb02b5f12851.md) · *technology*
+- [Charli XCX’s Wuthering Heights has shuddering strings and pounding beats but proves unsatisfying](842c66f8-e43a-4754-888a-e7d535941f0d.md) · *ft*
 - [Private credit’s toughest prizefighters just want to get along](f237e35f-7722-420c-8798-066c26b69110.md) · *markets*
 - [EG Group targets $1bn fundraise in US IPO](81e325bf-d026-4457-b7b9-8b8d36af57ff.md) · *markets*
+- [Pam Bondi vs the courts](d748855b-e415-4c19-9958-af8931dd0506.md) · *ft*
+- [Mandarin mayhem](1635a356-892a-4d93-bc0b-c283fa17cdb5.md) · *ft*
+- [The case for a larger monetary regime shift in the US and Japan](f94bc554-c25b-4dd3-bde7-a7338d83b443.md) · *ft*
+- [Plans to tax cash in stocks-and-shares Isas to be watered down, investment sites expect](3d567e1a-ff57-4862-8741-4787b34a0c7c.md) · *ft*
+- [Friedrich Merz holds talks with Emmanuel Macron over nuclear deterrence](6ea334ce-9c6e-4415-8710-acc6ac939799.md) · *ft*
 - [US concludes Alibaba and BYD have links to Chinese military](c80ce7a7-983b-447c-88c2-de5db4cb2e0a.md) · *technology*
+- [Once reviled, now celebrated, London’s Southbank Centre is a genuine civic wonder](93a02591-5445-489e-abee-c7ac202c107f.md) · *ft*
+- [Goldman Sachs chief David Solomon ‘reluctantly accepted’ Ruemmler’s resignation](25e34b67-be8b-4781-b9c4-38bd9317fe6d.md) · *ft*
+- [The Shitheads theatre review — a Stone Age tale of thoroughly modern tribal warfare](00d5d481-207b-4ec0-bd15-b30decace5a1.md) · *ft*
+- [Rubio skips Ukraine meeting with European leaders in Munich](fdd602f0-317a-429f-b122-7898257dd804.md) · *ft*
+- [Both Britain’s main parties are sinking in the electoral quicksand](a590f707-e076-4267-a637-75a22404c68e.md) · *ft*
 - [Politics is now driving the dollar](7bd2f678-d511-431e-8732-62639ec2763f.md) · *markets*
 - [Stockpickers: Barclays, BP, Dunelm](940cb338-2668-4dd9-b06c-888b2def76a9.md) · *markets*
+- [Marco Rubio, Trump’s diplomat](c33b4f0c-1d5e-4610-8f80-251e03d6c669.md) · *ft*
 - [Directors’ Deals: Experian chair buys shares as AI fears bite](e9e9efd3-e92c-4b13-8579-e94044ee6438.md) · *equities*
+- [Canada missing climate targets after ‘slackening’ under Carney](429b24c1-995b-4735-9f2a-2d16ada1432f.md) · *ft*
 - [The challenges of a weight-loss economy](2d73a61b-6328-41af-ad01-279a7195de42.md) · *ft-view*
 - [Why ads are coming to your AI chatbot](c9acd1f7-4864-4bd7-9ada-d2e13f05b906.md) · *technology*
+- [Trump’s starring role in the Warner Bros fight](3699ed37-4339-48a1-92b8-b21b3cf385fc.md) · *ft*
+- [Donald Trump says regime change ‘the best thing that could happen’ in Iran](0eb72baf-38cd-471b-877c-5dd489775b05.md) · *ft*
+- [Transcript: Mandarin mayhem](d42a596d-c36d-476f-a6aa-a256c7e49b29.md) · *ft*
 - [What the truck just happened to transport stocks?](d52b97ba-8199-4877-b210-e7575cbdcaf2.md) · *alphaville*
+- [Gates Foundation ‘sullied’ by Epstein link, chief says](2ecd2da1-5479-4c0d-85fa-c7d514901ef8.md) · *ft*

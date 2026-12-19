@@ -1,6 +1,6 @@
 # 2025-10-09
 
-156 articles · [October 2025](../README.md)
+157 articles · [October 2025](../README.md)
 
 - [Texan National Guard set to be posted in Chicago](37142d31-67a5-4722-a120-81b39b4e0e7a.md) · *ft*
 - [Letter: NHS reform is the key to unlock UK life sciences](19311c4b-4de2-4638-bd28-17fb3f99ab90.md) · *ft*
@@ -143,6 +143,7 @@
 - [Trump’s militarisation of law enforcement](9a262a6a-d0a1-4b2a-9325-ef2c51443b2e.md) · *ft-view*
 - [Early cancer clues found in multiple blood protein changes](e3fc8557-de39-4fdd-b195-dad341ab9c07.md) · *ft*
 - [US justice department launches inquiry into First Brands](9eec3cbf-264b-4cae-bf5e-311b83fef7fc.md) · *markets*
+- [Former top British official says China is a threat to UK national security](ee5803b1-9317-4696-b9f3-d4e29f2d6a0b.md) · *ft*
 - [AI peak is peak AI](ae674704-c945-4f29-acf6-b4c983207583.md) · *technology*
 - [US Treasury intervenes in Argentina’s currency market](778e4609-772b-4edd-83d2-d8915f1c4628.md) · *markets*
 - [Tata Group ‘fighting multiple fires’ after cyber attacks and boardroom splits](7505d77d-b831-4373-a9b3-9de132e012dd.md) · *ft*

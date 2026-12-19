@@ -1,20 +1,92 @@
 # 2026-01-27
 
-16 articles · [January 2026](../README.md)
+88 articles · [January 2026](../README.md)
 
+- [Take That TV review — the rise, fall and rise again of one of Britain’s biggest boy bands](1a0fe915-5d9d-4e3a-8ea7-748d66c28121.md) · *ft*
+- [UK shop price inflation rises to its highest level in nearly two years](d66b63d1-a871-4989-ad0e-244126a4cb0b.md) · *ft*
 - [US health insurer shares fall on proposal to reduce increase in Medicare payments](cd12e11b-6bae-4238-8fc8-e93944578f6f.md) · *equities*
+- [Suella Braverman in latest Tory defection to Reform](0ce1ab31-77e8-4e3e-9955-4042497943c1.md) · *ft*
+- [Letter: When AI goes wrong and regulators come knocking](489fcc83-53ea-464f-896a-34daf636d40b.md) · *ft*
+- [Letter: Why extending the life of Sizewell B is a no-brainer](48cbfb91-2f25-4b9a-b033-f0946b9359a6.md) · *ft*
+- [Letter: Raphael’s unicorn](7706f30f-bf7b-4bb6-bd28-cc872e6ab45a.md) · *ft*
+- [Letter: America’s declining empire — more Vienna 1914 than Suez 1956](43feb1d5-dc69-4b5e-bfee-7bd1a7402f4a.md) · *ft*
+- [Why Asia’s currencies have slumped against the dollar](5aa3d80a-e5f0-48c4-9d90-c3085a8254a4.md) · *markets*
 - [US and Japan flirt with joint currency intervention](5cc765e7-f269-41a6-aa6e-84526fab990c.md) · *technology*
+- [The timeless, effortless style of John F Kennedy Jr](dd07894c-7d0f-466b-b746-3461c8807924.md) · *ft*
+- [Business school teaching case study: The promise and pitfalls of biodiversity offsets](22f975a9-68a3-4b80-a0e2-20931504413e.md) · *ft*
+- [Mike Pompeo-linked mining group pursuing up to 10 copper deals](9bfb84bd-41af-4e9b-ace9-7c6d5bfebb5b.md) · *markets*
+- [Michael Bloomberg tops up climate spending to beyond $3bn](69d6bf8a-bfc7-490d-8529-27301ffc17de.md) · *markets*
+- [How MG got a polish under its Chinese owners](13df45ac-588d-40bb-8bff-27edfe3b5d8d.md) · *ft*
+- [Reform in ‘ferocious battle’ with council officers over pension cuts, says Richard Tice](9b10ea33-19e2-4c52-941d-f999aa4e0a4b.md) · *ft*
+- [Inside the rammed-earth home that breaks new ground on many levels](9dae7141-613e-4bd5-b8a8-6f9f3af39d00.md) · *ft*
+- [How Nato is preparing for war in the Arctic](4130ee07-5586-47bc-8631-f0d055e63ce7.md) · *ft*
+- [Can anything halt Latin America’s lurch to the right?](18bdd093-cb18-4883-bd74-5971565e98b9.md) · *ft*
 - [UK sofa retailer emerges as unlikely winner from Trump’s trade war](4b82ee63-7f68-4f60-9184-11cad76f63fd.md) · *lex*
 - [The EU’s capital market strategy must support innovation](98b19a01-e0cd-4334-9b6c-99973a160a66.md) · *equities*
+- [‘Tories: the sequel’: Starmer’s plan to use defections to attack Reform UK](599203ef-25d5-406e-b143-fdac4470e2c9.md) · *ft*
+- [Football regulator vows to look ‘very closely’ at debt-funded takeovers](d2468fb3-61b6-42da-8b73-78bda21f7316.md) · *ft*
 - [Big Tech’s borrowing spree raises fears of AI risks in US bond market](8264122b-cb6b-4af5-85b8-3789c3ae3a78.md) · *technology*
+- [Israel to seek new security deal from US, official says](7438e876-9f17-4f8c-9f49-eae85f6f5a9e.md) · *ft*
+- [Netanyahu’s government hosts antisemitism conference with European far right](3eb816d7-1bda-4ab9-9617-470f22c20940.md) · *ft*
+- [KPMG partners jostle for top UK job as boss seeks elevation to global role](aad92ea6-da1c-42b6-88cc-5f0f5d12c5da.md) · *ft*
+- [What does it take to complete a Mahler cycle? Vladimir Jurowski has the answer](381e984d-6fb4-4bef-bc16-272813839caa.md) · *ft*
+- [Europe is finally waking up to the Trump threat](4b48c0d5-a4f2-410d-a482-4b988e611a6f.md) · *ft*
+- [Government plans to tighten scrutiny of Chinese influence in UK](9bfe5659-751b-43b2-b69d-93d49c845e99.md) · *ft*
+- [Carney, Trump and the power of a good speech](1b23eeb6-03a2-42c8-9d02-60c672ad6298.md) · *ft*
+- [Private credit firms sell debt to themselves at record rate](c071fa65-5517-4224-90c9-d73718165367.md) · *markets*
+- [Transcript: US and Japan flirt with joint currency intervention](e0ae526f-760c-474d-96ee-edb8b68e7740.md) · *ft*
+- [Private capital’s consolidation fever](42fba70f-3ad7-448c-8a06-712447ca1b42.md) · *markets*
+- [UK politicians call for competition review of Netflix bid for Warner Bros](4e4b2e9e-afed-43ad-9320-351b97df2254.md) · *markets*
+- [The ECB will hold until it is pushed away from its ‘good place’](a6d78bf7-ed76-484e-a449-d8139a14d340.md) · *ft*
+- [EU set to clinch long hoped-for trade deal with India](2d2078d8-a844-4581-af63-9789462b4dad.md) · *ft*
+- [School geography class: The cost of America’s nuclear revival](435706df-198c-4008-a1f1-f036045284c8.md) · *ft*
 - [Trying to change our minds about gold](d68e758f-ad2a-4040-93fa-0b125a5984a3.md) · *unhedged*
 - [FTAV’s further reading](a3fe1f4c-920a-4a2c-8d4d-bbbb69830f4a.md) · *alphaville*
+- [Yen steadies as Sanae Takaichi starts Japan election campaign](0da606ae-c25a-4d3b-864a-67e898f4b861.md) · *markets*
+- [EU and India seal trade pact to slash €4bn of tariffs on bloc’s exports](b03b1344-7e92-4d0d-b85e-5ed92fc8f550.md) · *ft*
+- [Chef Roy Choi’s food guide to LA: ‘The city takes time. You have to allow it that time’](4b48fc0e-68c5-4761-938b-e387b3263097.md) · *ft*
+- [Tories should be glad Suella Braverman has gone to Reform](ffd2ef90-5dec-4a54-b14d-743e103a5864.md) · *ft*
+- [William Hill owner’s shares slide after trimming profit outlook](ac719e89-2b53-4453-b40b-08eed1285890.md) · *ft*
+- [How a killing on ‘Eat Street’ forced Donald Trump to change course](84fd0274-0bb2-4b79-836c-6628cc643750.md) · *ft*
 - [The tech ‘courtier’ steering Trump on AI to Silicon Valley’s delight](9f715d84-f1e7-4825-b3f5-a80e23d88453.md) · *technology*
+- [The house of Grenson has a foot in both camps](693392e5-9f4f-4d8f-8128-11e14473b1d8.md) · *ft*
+- [European EV sales overtake petrol for first time in December](1d3b0b16-7f05-4853-94ae-34fa0d633e1e.md) · *ft*
+- [UK needs far faster EV charger rollout to hit 2030 demand](611599ea-9e61-4366-881b-d66126f9f185.md) · *ft*
+- [Business Books: what to read this month](690ed6ac-c775-494a-8528-9439b17eb84e.md) · *ft*
+- [US health insurer stocks plummet on Trump Medicare spending plan](02bc222e-4a66-4440-adb8-517c3ebdc0c0.md) · *ft*
+- [Donald Trump, the Fed and Newton’s third law of motion](86226073-0ae8-4fca-97a6-bf021e04aabe.md) · *ft*
+- [Andy Burnham’s Manchester and its rapid revival](606d9768-2beb-4e91-9fd6-7bda2d32aaec.md) · *ft*
+- [Boeing reports highest quarterly revenue since 2018](38836a1d-1308-4bcd-9973-78124b145b65.md) · *ft*
+- [Venezuelan insiders and exiles tussle in Madrid](05560864-27b2-451b-9662-c72f96ff358a.md) · *ft*
 - [Who’s been buying all the gold?](a2539a6a-284a-40be-a77c-b91ed5bb2a65.md) · *alphaville*
 - [UAE launches ‘sovereign’ open AI model to counter Chinese rivals](465c717b-af26-48c1-a530-e9e6d313f96a.md) · *technology*
+- [ICE backlash intensifies amid immigration crackdown in Minneapolis](f137ef58-0b12-4f09-902c-4ab61eccf80e.md) · *ft*
+- [Fed set to hold rates ahead of renewed focus on its independence](0e01754b-049a-433e-a601-ada24e703064.md) · *ft*
+- [Reform UK picks Matt Goodwin for Gorton and Denton by-election](550c3c74-36a0-427a-bc13-16e6b99c1330.md) · *ft*
+- [Top UK universities increase their reliance on China for overseas recruitment](9db6f60d-2229-4cbd-985c-72e789a453d2.md) · *ft*
+- [Sadiq Khan in push to boost London’s nightlife](11670965-3dd5-4041-b31b-1b6f8793c943.md) · *ft*
+- [Dollar slides as Trump says he is not concerned with its recent decline](04c785c0-9ca4-4a85-a279-d95c9d8f1f80.md) · *markets*
+- [Carbon-free flying by 2050 is ‘pie in the sky’, say aircraft leasing chiefs](78a64de3-d22a-45d3-9df6-4567f6189eac.md) · *ft*
+- [Star Fidelity stockpicker William Danoff to retire](3a35466c-c9f9-4fbd-9b71-a406cad64f19.md) · *markets*
 - [Hargreaves Lansdown’s price cut fuels retail investing race to the bottom](ddac11f5-016c-446f-b477-03beadf2ccb0.md) · *lex*
+- [Canada’s oil industry thrives as sales to China soar](26622a73-b231-40bb-bbb0-54aefa5071b6.md) · *markets*
+- [Iran delegates emergency powers as threat of conflict with US looms](47d478e7-c2de-4ed6-8e60-e74c0becde3f.md) · *ft*
+- [What to do when no relationship is special](ab6015e5-aca7-4fd9-96f3-89631b6e6ea6.md) · *ft*
+- [Nomura-backed crypto group Laser Digital seeks US banking licence](74b07307-d105-4ce4-9f9d-25b35f242a7e.md) · *markets*
+- [Discord by Jeremy Cooper — offbeat](588be7c5-9b7e-49fb-b7a6-5a9d1f9705c9.md) · *ft*
+- [Luxury stocks fall after LVMH delivers mixed results](fa032c0e-c334-4b4f-8aef-b2fbb98c8504.md) · *ft*
+- [Criminal justice reforms will undermine trust in the system](0bc055ea-1bee-421d-8a2d-1a03aa09ae2e.md) · *ft*
 - [CVC deal brings American-style alternative investing to Europe](8057242a-da8f-499d-9ab8-c79988632005.md) · *lex*
+- [US consumer confidence plunges to 12-year low](79ebdce7-6fe3-4221-8d17-b36281f61953.md) · *ft*
 - [Intervention will not reverse yen weakness](a36ed1c8-9c13-48cd-beeb-c1e9d4619dca.md) · *ft-view*
 - [Anthropic doubles VC fundraising to $20bn on surging investor demand](5e6ee0d4-a313-452c-baac-27b45f5f2de5.md) · *technology*
+- [Donald Trump backs Kristi Noem as pressure mounts over deadly deportation raids](1e5c105b-1373-479d-8a52-6d0a54aaa360.md) · *ft*
+- [CD&R targets $6bn Indicor exit in drive to return cash to investors](d689e02e-0cc7-4b7f-a788-cb7546ec407c.md) · *markets*
+- [How does a gold rush end?](8f3026b5-70b7-4b7b-9070-1db85a5160eb.md) · *markets*
+- [Transcript: How does a gold rush end?](605b0d5e-386d-4fc5-9f52-dc90d802dcdf.md) · *ft*
+- [Citi seeks to move harassment claim against top executive to arbitration](4e1b334a-688d-436e-b72b-49ad072843cb.md) · *ft*
 - [UPS to cut up to 30,000 jobs and close facilities as Amazon shipments drop](a0762a0d-e71d-4f4f-8748-d083c25b587c.md) · *technology*
+- [FirstFT: US consumer confidence sinks](2779d2ea-5683-4e0f-aba1-fd73ebe13d10.md) · *martin-wolf*
+- [Argentina’s Javier Milei clashes with billionaire CEO over protectionism claims](785cd1d2-9083-4193-b6e2-a544a539ee50.md) · *ft*
 - [Octopus Energy urges Starmer to ‘embrace’ Chinese technology](0741966d-f5e6-4978-9606-5caa4632ae7d.md) · *technology*
+- [Italy clarifies ICE’s role during Winter Olympics as public backlash grows](859536a7-5343-4820-b235-58a9e049fb56.md) · *ft*

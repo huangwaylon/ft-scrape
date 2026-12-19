@@ -1,12 +1,16 @@
 # 2025-12-02
 
-76 articles · [December 2025](../README.md)
+125 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,228](88b81d80-4db6-494a-b469-9abd94f091ed.md) · *ft*
 - [Chair of OBR resigns in wake of premature publication of Budget economic forecast](6aeb9895-f85d-41e8-8bae-82d40a04d329.md) · *ft*
+- [Half of jury trials in England and Wales set to be heard by judge or magistrates](3fab1f31-2272-44e3-bbce-e8aa8ea87744.md) · *ft*
 - [Apple replaces head of AI with executive poached from Microsoft](bb261377-fbf8-488b-8d3e-9b92cf8a78e1.md) · *technology*
 - [Vladimir Putin’s visit ties India in knots](c9b6df5a-61f5-42f0-8552-417fe822d6f1.md) · *technology*
+- [Letter: Some brands have greater exposure to an AI bubble](705486eb-8ebb-4acf-ae64-4dcaa788a740.md) · *gillian-tett*
 - [Letter: How ‘mansion’ levy can be made more progressive](16672795-f232-475e-a690-e768760988ed.md) · *ft*
 - [Letter: Swiss exceptionalism](235b97e6-c864-4855-8564-3aa8c239690a.md) · *ft*
+- [Letter: UK young professionals must think before becoming tax exiles](d4a16448-2d26-4807-9a06-e4e0a0995d55.md) · *ft*
 - [Correction: Thomas Bayes](eaaee814-419a-459c-8b64-4e8281ea1cd1.md) · *ft*
 - [China draws in Europe’s businesses despite alarm over competition](af2fc0e7-f60e-4663-8497-673fc5abf1fc.md) · *ft*
 - [School IB global politics class: Benjamin Netanyahu asks Israeli president for pardon to end corruption case](2dd8666f-ee18-4d99-956c-90feee939907.md) · *ft*
@@ -15,66 +19,111 @@
 - [Our US art critic’s top ten favourite works in Washington DC](15561b18-a044-4588-92d0-92e185721790.md) · *ft*
 - [New finance needs a new kind of Treasury note](47b40d79-dfeb-4148-95d0-69d3372fb2de.md) · *markets*
 - [Council tax rise cannot be ruled out, says Reform UK’s top local government figure](7dd2f06b-cf05-4d61-b369-fb563cb693d8.md) · *ft*
+- [One Aladdin Two Lamps — Jeanette Winterson pens new book with customary flavour and force](6d003aa6-6969-4809-8e91-019a5f86ed1e.md) · *ft*
+- [Is the future of British high fashion with its high street?](ddadc6bf-e77c-4ee3-ab25-77fde262dd43.md) · *ft*
+- [Business school teaching case study: A cereal for growth](0bad6e0b-c01c-44cd-8b04-85e38445dec6.md) · *ft*
+- [Zara clothes reappear in Russia despite Inditex’s exit](8fed141a-c500-42bd-9f98-baf8b32402cd.md) · *ft*
+- [Meet the women who made London the divorce capital of the world](255aa3a8-5e30-44e4-ac1a-0edcc2bbdf1a.md) · *ft*
+- [Will the next blockbuster drug come from China?](3bfe96d3-593c-498a-9da4-0c1ed359ff74.md) · *ft*
+- [North Sea executives tell Rachel Reeves windfall tax is weighing on investment](f61a91dd-1c92-4547-9948-3f020b6bdf2c.md) · *markets*
 - [Jemima Kelly tries reiki – the treatment with ‘joyraising’ powers](d7c53d28-4ae2-47dc-ba40-9a8183649aef.md) · *ft*
 - [EQT weighs higher charges on large investors thanks to retail cash](c2583646-41a2-4fbe-b7d4-411502d580e5.md) · *markets*
 - [UK pension funds dump US equities on fears of AI bubble](9d90d557-48e5-4f4b-a927-88071cef8ea9.md) · *equities*
 - [Videos are the new start-up pitch decks](50f88b82-adc3-4b00-bab6-4f4ad8653730.md) · *technology*
+- [Europe should repeal the directive that’s killing growth](039868b5-d2d2-43d0-a2e1-aa654529d9f0.md) · *ft*
 - [The billionaires and the bank boss: Italian prosecutors take aim](77c7d753-0ffa-44f9-86b2-3b43bab0ac08.md) · *ft*
+- [Adanola’s affordable leggings are chasing Lululemon](666775f5-7e1b-4345-a241-019f36ec0bb7.md) · *ft*
+- [The hardliner who wants to make Chile great again](248bb38f-8e3d-47f4-b0f7-1aa677842195.md) · *ft*
+- [Designer Paul Smith: ‘Beautiful houses are best left alone’](b68cb3aa-646b-4a5a-af19-8db6d234723f.md) · *ft*
 - [UK Budget’s energy price cut won’t stop bills from rising](4a161630-a32b-4427-bd66-b6cabb3c6744.md) · *lex*
 - [Let me count the ways in which Labour isn’t working](b0ed2b64-ea71-4854-b4f8-4d540a794e40.md) · *ft*
+- [Brussels rejects Dutch request to dump manure on fields](04321157-09e6-4cc1-9c75-a6846ecd71a0.md) · *ft*
 - [Giorgia Meloni’s party pushes to declare Italy’s gold ‘property of the people’](123cab66-6b63-4964-9989-91cc7cc40f40.md) · *markets*
 - [ECB refuses to provide backstop for €140bn Ukraine loan](616c79ee-34de-425a-865e-e94ba10be788.md) · *equities*
 - [Fall in board pay drives fears top directors will shun London](e97e1bd9-154d-4c26-ac7a-9212e8a7b5c2.md) · *ft*
 - [Britain’s brokers provide evidence of a knee-high market recovery](f1fdea9a-3eb9-49f4-9eac-27f2eb708a15.md) · *equities*
+- [Transcript: Swiss prosecutors file charges against Credit Suisse and UBS](8fc25bd7-ed43-4a22-b18b-f87da7c74766.md) · *ft*
+- [The probe gripping Italy’s banking industry](1699df40-9583-42c8-a4e5-107e4073380e.md) · *markets*
 - [FTAV’s further reading](248088a7-74f9-4529-9eba-440d948e22b3.md) · *alphaville*
+- [EU can produce twice as many electric cars as needed, says study](c1bd43ba-73a9-444e-8e0c-8b1f04a6606d.md) · *ft*
 - [Checking in on the US consumer](c0e3f8c1-cd8b-4fb4-a36b-187a41e0984c.md) · *unhedged*
 - [Demand for Japanese bonds reassures jittery markets](8e191c52-a86c-4099-bbb8-05db76d06802.md) · *equities*
+- [BoE lowers capital requirements for UK banks as they pass stress tests](bf67cd85-998a-4383-8199-a13d0691ad0b.md) · *markets*
 - [UK house prices edge higher despite Budget uncertainty](430691e0-2c45-4cec-9fa7-9549d206605b.md) · *ft*
 - [India demands installation of government app on all smartphones](fe70b9ec-755b-44c6-a024-edbf4e178e52.md) · *technology*
+- [Just Eat Takeaway chief to step down weeks after Prosus deal](596ee19d-dc2d-4ad3-be17-3b7b2f8b1e94.md) · *ft*
+- [Budget foundations starting to wobble](85144230-0c01-49fe-8abc-6cffc617b8e9.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](12d3bbc1-e037-458d-be9c-894a4d3c7c45.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](1c8298e6-3ee8-4a6c-be04-0a6bb97a0b4e.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](2af486cf-0a63-4645-bfc8-20324b64a79d.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](2c225bf5-a5cb-406f-b013-0e5bb7815041.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](2e0e26c7-b6ff-41e2-8e7a-c311fb14cccb.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](31597e9c-c34b-466e-9b3a-1f05af4a32fd.md) · *ft*
+- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](3196c06e-4f6b-4bed-aae2-8e29ed6e21ea.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](4752d4c9-bbdf-4f26-ac43-d117cda41b7a.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](48c29b11-deca-423c-bfbd-06968f43867d.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](59e0ef06-4cf4-4130-aa0a-51dd7f109dad.md) · *ft*
+- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](6fe87eeb-b36d-4683-86de-82c9db970664.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](7fdb722b-880c-49b7-ad2a-53e4effe9184.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](84cbf2fd-9dc2-45c0-893a-18cdb1abd301.md) · *ft*
+- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](9742fe9c-d9a4-4522-94cc-10b7a6b9754b.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](b0d5a0c2-4114-43be-84ba-bd83c9b68d7b.md) · *ft*
+- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](cc70c3d0-a863-4f8a-8d3b-8c82eb94dadd.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](d035f1db-5c6b-496f-8e89-c1a83ba19a48.md) · *ft*
+- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](dd258820-3b53-4425-b154-833d5b8d69c9.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](df0c6ce5-a646-41f0-ae29-4a183af44b13.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](ecc9413e-78cc-4216-9e02-69050533db02.md) · *ft*
+- [Vladimir Putin accuses Europeans of sabotaging Ukraine peace push](c75d976f-e22a-4c95-9a14-fc6677511b15.md) · *ft*
 - [Monkeys to be spared in some US drug trials](5a14beae-0eb6-4eec-ad36-0f13d4fc4a56.md) · *ft*
 - [Rate cuts will end in leading economies next year, says OECD](2d7634d0-bc69-42e5-91c4-68b1fb250f58.md) · *ft*
+- [Eurozone inflation unexpectedly rises to 2.2% in November](4f041997-9674-4ae4-ab78-6fed4036dcdf.md) · *ft*
 - [OpenAI’s Sam Altman declares ‘code red’ after rivals make advances](7a42396f-487a-47b0-8121-8d8f2112fa53.md) · *technology*
+- [HSBC chief pledges to be ‘ruthless’ in elevating bank to top 5 status](b18d7451-4703-49a2-a687-e56a375118d6.md) · *ft*
 - [The spectacular rise of EB Meyrowitz eyewear](8f193333-0398-48f0-98c3-5b6efb08c6f6.md) · *ft*
 - [Donald Trump’s pick in Honduras election loses lead as chaotic count continues](632d764d-c2d2-43ef-8131-969637219e0c.md) · *ft*
+- [Eurozone services inflation ticks up again in November](13537393-25a8-469f-a681-f5e46a0696e1.md) · *ft*
 - [US government backs Bayer’s push to curb Roundup claims](255fe407-85ac-456d-ba00-6a23488c070a.md) · *ft*
 - [Police detain Federica Mogherini in EU fraud probe](01abaad7-6c47-4895-8656-b1861460a8f4.md) · *ft*
 - [Ukraine detains British army veteran on suspicion of spying for Russia](62d972c6-ed55-4632-a4ea-9ca470f27a65.md) · *ft*
 - [Trump-style regime change in Venezuela](abf8b0b1-7f04-4a61-85bd-001f7cfec30b.md) · *ft*
+- [BDO partners’ profits fall as reorganisation looms](8398429f-2f37-4336-8e01-ae02d7471e48.md) · *ft*
+- [Chinese solar groups take on the battery market](fb8d1b58-96fd-40af-803c-41fe87cab4f9.md) · *ft*
 - [Boxes of chocolates as decorative as they are delicious](e137b623-9428-48ae-8bd2-b555c3e8b69c.md) · *ft*
 - [Ukraine targets Russia’s shadow fleet](3e72db0d-077c-4f48-a4a5-a2b8683dae53.md) · *markets*
 - [Why UK borrowing costs are so high](82d16bc8-48bc-4857-a61b-e263a7b4dbc1.md) · *ft*
 - [In a crisis, Strategy stacks dollars](93cc4a0e-ba37-4920-a7cb-ab6a37c1a923.md) · *alphaville*
 - [Barclays chief says Revolut benefits from lack of UK banking licence](1e333c04-147f-41dd-be0b-b24589be87e2.md) · *markets*
+- [UK to make drug approvals easier in latest tariff deal with Trump](d54c71af-7019-4fe6-ad8f-1b1126b99f8d.md) · *ft*
 - [Google-backed fusion group moves to commercialise neutral-beam technology](5ce71dfd-7ebe-4030-a5d5-ab68d84ab272.md) · *technology*
+- [Japan’s economic normalisation will affect global liquidity](85c13bf7-cbd7-47c4-b35d-cda46ec5280c.md) · *markets*
 - [OBR board member says Rachel Reeves did not mislead public on fiscal challenges](b93fcdca-99c7-462a-90dc-270260226d85.md) · *ft*
 - [Ruffer cuts a fifth of jobs as profits fall](feda6254-0955-4b74-8f3c-ba1d4272ee02.md) · *markets*
+- [Latin America accelerates minerals shift as Trump pushes for regional sourcing](28592bce-71f9-4a19-a387-105090aa35c3.md) · *markets*
+- [Carole King — the genius and hard-won wisdom of a great American singer-songwriter](45db8a0d-3b54-406c-8bf1-bfbfae36b08d.md) · *ft*
 - [Mistral unveils new models in race to gain edge in ‘open’ AI](bc9339a6-a8e4-4c6d-b77a-f9cffafb8a9f.md) · *technology*
 - [Michael and Susan Dell pledge $6.25bn to help fund ‘Trump Accounts’ for children](b70d7b41-3ff1-4394-b5fb-5ca48753647c.md) · *ft*
+- [Bridge: Unusual lead blamed for defensive error, but thinking lead itself is poor](c234e013-1de4-44d9-a575-eb7a3c4f20a4.md) · *ft*
+- [Vale cuts iron ore output forecast on slowing demand and new supply](e76c68c2-cfe3-441c-86f6-8035eda68e51.md) · *markets*
+- [Bulgaria in budget turmoil as it prepares to adopt the euro](a2886ed0-95ed-47f0-bc4d-ded2d38a465d.md) · *markets*
 - [New capital rules from Bank of England will support growth](efb2d08e-0fe2-413b-b67e-c3598a4e233b.md) · *markets*
+- [Five great sipping drinks to savour](39a481e3-2269-4b41-9373-6a1cead7bf03.md) · *ft*
 - [It’s time to sound the alarm on growing fiscal and financial risk](fd094d3e-01b4-4f1c-838c-bc1ffb493a02.md) · *martin-wolf*
 - [UK envoy to Moscow enters race to be next ambassador to US](a2cd95b8-1776-4ff3-a5d5-a8c238d7e3b6.md) · *ft*
 - [The War Between the Land and the Sea TV review — can Doctor Who work without the Doctor?](8997a224-aec9-479d-b245-2c466a430d04.md) · *ft*
 - [Andrew Bailey helps out UK banks — and maybe European ones too](bcad46c1-af37-4d38-bc3f-ccbff9a05474.md) · *lex*
 - [Britain must improve how it uses its fiscal watchdog](44ddd339-c7d7-40cc-a3b8-88c3a8563c21.md) · *ft-view*
 - [Donald Trump says he will nominate Federal Reserve chair in ‘early’ 2026](d84661cb-26e6-4f55-8096-8ab4a8d47755.md) · *ft*
+- [Qatar to cut Sainsbury’s stake as long stint as top shareholder ends](035b213a-431b-470f-aa9a-7ad786b6cdc0.md) · *ft*
 - [Jaguar Land Rover parts ways with longtime design boss](0e122beb-9769-419a-8660-ac58cfa89dde.md) · *ft*
+- [Essex university to cut 400 jobs as overseas student numbers plummet](5e611b28-8a95-471c-95ed-a68525607ee3.md) · *ft*
 - [Trump sons’ bitcoin venture sheds almost 40% of its value in crypto turmoil](18e3bfc1-c2aa-49a0-8c6d-a37255a23017.md) · *markets*
 - [How will David Lammy’s overhaul of jury trials work?](c9510289-d5a2-47a5-bfe2-061df61faf5d.md) · *ft*
+- [Bonds vs budgets](f4036e2a-fad5-4844-b732-0d47e47e5c98.md) · *ft*
 - [Taiwan’s AI boom leaves traditional manufacturers trailing](ef15d02b-daf2-4463-9448-411bce647cc3.md) · *technology*
 - [Nigel Farage tells donors he expects Reform UK will do an election deal with Tories](ecf577aa-7049-4f72-bdd0-ec566accae33.md) · *ft*
+- [FirstFT: Kevin Hassett becomes frontrunner to succeed Jay Powell](56574420-892b-467f-94d7-c634e751bc2a.md) · *martin-wolf*
+- [EQT and Omers outline €1.7bn refinancing plan for German broadband company](91a37f54-f8eb-4353-868d-791c44bd5ebd.md) · *markets*
 - [Transcript: Bonds vs budgets](8d7dcd7c-bdb2-4755-8f93-17db32895661.md) · *ft*
+- [Russia says no deal reached in talks with US on Ukraine](10ddfbad-a28e-4918-b52c-0e9724ed8fa2.md) · *ft*
+- [American Eagle shares jump as Sydney Sweeney campaign prompts outlook boost](c571e31c-28a7-4d09-988f-b424c59fe3ee.md) · *ft*
+- [Pete Hegseth invokes ‘fog of war’ as backlash grows over strikes on boats](5566148e-f181-40fd-bae1-7d05fbdfa233.md) · *ft*

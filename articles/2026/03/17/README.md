@@ -1,24 +1,43 @@
 # 2026-03-17
 
-42 articles · [March 2026](../README.md)
+81 articles · [March 2026](../README.md)
 
 - [FT ranking: High-growth companies Asia-Pacific 2026](c5a3ba72-0333-4830-8280-6bd1592e1f85.md) · *markets*
 - [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](3b4fd03c-e416-4cbd-bf5c-adca908e6911.md) · *markets*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](4e15ec18-faca-4504-a136-e38627142e4e.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](57d74efc-0507-4c0a-88dc-07fa88a5cc69.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](5a680f55-6173-490b-b830-61d8ede0f966.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](637aab77-cb04-4ebb-adec-5df0e4f2fc8a.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](b55f84eb-4f81-440e-9278-6bea8721b709.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](b64b4864-cc80-4fd5-a555-1cb3192c0d6d.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](b9f13a83-8abc-459f-8605-c57e5fc72ae8.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](be0190ae-df3c-4013-a813-8d5e7267612b.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](cda0657e-589d-42ae-a91c-565d4dd2a5ce.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](e99cdbad-0c73-40d3-a018-724abbe4ba39.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](ec20e5ae-da40-4ecf-a629-53370168765e.md) · *ft*
+- [Middle East war day 18 as it happened: Iran confirms death of top security official Ali Larijani, US counterterrorism chief quits](ecffe615-1bf8-474c-b1c8-8a7b4d044a9a.md) · *ft*
+- [Letter: A ‘Made by Me’ tag, to show humans created the content](6b5de18d-108b-4147-a4f4-d0ddd336bcc2.md) · *ft*
+- [Afghanistan says 400 killed in Pakistani strike on Kabul hospital](da1d82c6-5939-4479-8e7d-71915ab7f520.md) · *ft*
 - [Australia raises interest rates in big week for global central banks](3b0e6846-1d95-4b1e-b759-34b4467ae249.md) · *markets*
 - [Europe is also at risk from credit cockroaches](2fcb8932-1950-4a44-a629-09a0da544dd9.md) · *markets*
 - [Washington seeks to reassure sovereign wealth funds over tax changes](c283f5a3-0157-4d83-9d8f-5a79199d00ba.md) · *markets*
+- [An around-the-world guide to second-hand shopping](88f4dbfa-4ab0-455d-910f-592664016c8a.md) · *ft*
 - [How AI licence plate readers became a flashpoint in US immigration battles](5c3b1613-1a1b-49f0-aa0c-ce2bbe3424fc.md) · *technology*
 - [Iran war sparks upheaval in niche defence metals market](98d95ed2-7947-40ff-9f7c-e1a9c8570d00.md) · *markets*
+- [‘I see everything in 3D’: Christine Sun Kim on echo chambers, sign language and Deaf life](07f056f7-7c47-476e-834c-8cb2618ac7d8.md) · *ft*
 - [Oil prices reignite great airline debate: to hedge or not?](3429a294-5314-40f0-9e1b-bbd89c416137.md) · *markets*
 - [What the world can learn from Ireland’s battle to power data centres](9e949463-e394-46c9-b72f-65665b2c70b1.md) · *technology*
 - [Blue Owl tipped UK mortgage lender into insolvency after uncovering ‘irregularities’](32fd18b0-83d6-400e-94f7-f9a0a141c5f0.md) · *markets*
+- [How MBS’s bet on Iran backfired](2721947c-613c-4496-8900-e9c87ae9f64f.md) · *ft*
 - [Why it’s hard for humans to have the final say over AI](8bc21edd-142d-4866-a0de-6bc188104c0d.md) · *technology*
+- [The Madison TV review — Michelle Pfeiffer is a bright spot in this corny country vs city drama](e705da26-1428-4299-aca7-b346a72cd754.md) · *ft*
 - [UK drone interceptor start-up in funding talks at $1bn-plus valuation](78a9fc2c-24f1-47ac-9c4b-e0bd67bc6ace.md) · *technology*
 - [Who ate all the Chinese stock market returns?](b43184b1-5b14-4be7-9801-975089aec690.md) · *alphaville*
 - [Europe rules out joining Trump’s Hormuz armada](5f620662-82e0-400d-b70e-70ca6f5bd9f6.md) · *markets*
 - [Oil producers: buy the peace, not the war](7d38769f-332a-4b23-8df0-ff859f1d851d.md) · *unhedged*
 - [BNP Paribas bets European private credit boom can defy US downturn](d5a632ac-8cc9-4685-83c3-5603fe555885.md) · *markets*
 - [FTAV’s further reading](2a2f3c78-fc1f-44ab-b126-f00e877f1153.md) · *alphaville*
+- [Warner Bros chief David Zaslav in line for $700mn payday](e1117abf-a117-438b-8de3-46ebc69b443b.md) · *ft*
 - [Will LinkedIn’s #OpenToWork banner make me look desperate?](23d660d0-aa83-4ff7-928d-14642cafa16a.md) · *technology*
 - [Ukraine makes rare advance inside ‘kill zone’](330e5593-c562-47f4-bdf4-b6c506aca2f6.md) · *technology*
 - [Investors pile into cash at fastest pace since pandemic on Iran fears](0906a9ed-3b00-4f95-9ad8-44a49d025e57.md) · *markets*
@@ -29,10 +48,13 @@
 - [Bidding war for Janus Henderson intensifies as Victory Capital makes fresh offer](fd5b3853-6d52-4868-aea1-216b3b6e763b.md) · *markets*
 - [Salesforce reckons software and debt do mix after all](b0e16c8a-c626-4895-afb5-e392175ee4aa.md) · *markets*
 - [Drone-struck Russian LNG tanker threatens ‘ecological disaster’ in Mediterranean](68af2c91-a2c0-4d1f-a4f1-39cfb39cae97.md) · *markets*
+- [Top US counterterrorism official resigns over war against Iran](f3dad979-875e-4ee7-836c-264890d5df6b.md) · *ft*
+- [The era of US dominance in economic warfare is over](ae458591-5941-45f1-bf7b-7110bc35eb88.md) · *ft*
 - [EU moves to delay increase in bank capital requirements](d8b46889-f5cb-42f0-8e71-7c489ff6d6b0.md) · *markets*
 - [Crispin Odey’s former compliance head accuses him of falsifying minutes of key meeting](b2d21eb6-60dc-4ed5-97d8-864e0eb143f1.md) · *markets*
 - [Arizona charges Kalshi with operating illegal gambling business](102e4be0-4ae7-4a27-8104-a66478f65881.md) · *markets*
 - [US-backed group buys DR Congo copper-cobalt mine under minerals deal](4a8efcb3-b8d2-439d-ba34-505698f69446.md) · *markets*
+- [EU weighs curbs on national powers to block mergers](806cb656-c700-4c60-b26c-0c4480252b96.md) · *ft*
 - [Reeves’ ambitious growth rhetoric clashes with reality](556a339f-61ef-4204-b032-bda3cb4b8935.md) · *ft-view*
 - [Warner Bros Discovery’s mystery Singapore suitor](5ce92e54-99fc-4e1b-ad90-e5fc5273e204.md) · *alphaville*
 - [Oil in Oman soars above $150 as buyers rush to replace Gulf barrels](e9d8e871-8344-487c-b0d7-aec8fd225d59.md) · *markets*
@@ -43,4 +65,21 @@
 - [World’s largest miner BHP picks new chief executive](ff75ba87-5cd1-4220-b6ae-06cc8f32700c.md) · *markets*
 - [JPMorgan halts $5.3bn Qualtrics debt deal as AI fears chill demand](ce9a67da-62df-484e-9f50-075d4be7817f.md) · *markets*
 - [Drone company backed by Erik Prince surges 500% in Wall Street debut](fe8898aa-cc23-40a7-a366-157cac697767.md) · *markets*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](054320e3-260c-4c2b-8c4f-b9e431146863.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](1f229ce6-d8b0-4131-b0ea-06d5774fc2f4.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](52e9e0c8-5f43-4227-99a5-3378f12f451c.md) · *ft*
 - [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](6112e127-3ee2-4fce-acfc-f7644e5c6c30.md) · *markets*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](64c6cdef-6164-4c3d-9012-38d8f23b3f73.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](6605a0c0-bac5-4b21-9023-44cc1baa9110.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](6e333811-52f9-4ebe-82e7-b765cc13f5fd.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](75b62aa8-e553-4122-b739-52f348bc008d.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](9dac9652-3fa8-4f48-b5db-dc660900b797.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](a2a3ae4b-bafd-477c-b150-9505d20bc505.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](add4aaa2-8503-46ff-b885-f84b0612b7f8.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](ba9a07e4-6983-4d29-b50d-656535a99f05.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](bccd41a8-130b-4c54-aeb3-5bf3b8cedf22.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](e69b6363-a7c2-4998-9f05-5f2f06e91646.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](ea50dee5-d280-429b-9c8c-2905c299c9c1.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](f2a3bdde-3150-40e6-8436-7a4ea4a8b6b4.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](f743367f-e7c9-4c7a-8174-0161686f6d02.md) · *ft*
+- [Middle East war day 19 as it happened: Oil prices briefly top $110 after attacks on Gulf energy facilities](fd78cf75-5407-4539-8caf-7025a97c1fd9.md) · *ft*

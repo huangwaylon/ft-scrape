@@ -1,7 +1,8 @@
 # 2026-02-22
 
-13 articles · [February 2026](../README.md)
+24 articles · [February 2026](../README.md)
 
+- [Sunday Number 133: Numbers Puzzle](903e10c7-df06-4e99-a61b-f63ab85d7fdc.md) · *ft*
 - [India’s AI ambitions hit limits at global summit](5c26f2f6-c857-407c-93fe-7f59aa88c8f4.md) · *technology*
 - [Greece eyes central role in Europe’s post-Russia gas market](f169bb37-4d25-43c3-846d-4849a708a5c2.md) · *markets*
 - [Earnings and AI fears drive ‘extreme’ churn in US stock market](c79f74c2-a37b-477c-ab8b-e5713665b415.md) · *markets*
@@ -10,8 +11,18 @@
 - [AI’s ‘memorisation’ problem: the novels it can’t forget](e4b7a54c-90ec-490a-b0b1-f5991294f52a.md) · *technology*
 - [World’s biggest PE houses struggle to exit China deals](cdc229ae-e7ec-4a8b-b4d6-ffed2f3747f7.md) · *markets*
 - [Capturing the nine-to-five: why ‘WorkTok’ films are gripping Gen Z](7fe88a68-272b-4e56-94ad-bf68f1b2865e.md) · *technology*
+- [Donald Trump’s envoy prepares to fight culture wars in South Africa](68755c36-c23a-4c5b-a9eb-ec4098e23590.md) · *ft*
 - [Palantir sues magazine that revealed Switzerland rejected its approaches](434b6d98-83d1-4ba1-a929-150341bcaea4.md) · *technology*
 - [Smart glasses give glimpse of how AI threatens physical goods too](09679583-4c02-48f0-a4f7-e40857103f56.md) · *lex*
+- [It is time for Europe to weaponise its chokepoints](b92fd917-9f1b-4393-b96d-6d22ba757c72.md) · *ft*
 - [Private equity owners slash valuation of Swiss watchmaker Breitling](94468bf8-c671-40f8-ae56-386207b89a58.md) · *markets*
 - [How technology is reshaping our minds](b56fcaba-b36d-44f1-affa-24a049a66638.md) · *technology*
 - [Have investors moved on from AI disruption scares?](cb2e1d29-69a1-47cb-b414-c39720a2b32f.md) · *markets*
+- [America is becoming a petrostate](4d2559d2-04e7-4254-a44a-40d7c7b344f6.md) · *ft*
+- [Donald Trump’s new flat-rate tariff is a boost for China and Brazil](a12657e5-e160-444d-9b4e-87e89480e625.md) · *ft*
+- [Iran agreed secret shoulder-fired missile deal with Russia](d034cc1a-f5fb-494e-a3c1-466e8e80ed82.md) · *ft*
+- [New and existing battles cast a shadow over the coming days](61e86925-7c8a-44bf-9f68-0ac8b875edf3.md) · *ft*
+- [Mexico hit by wave of violence after security forces kill cartel leader](55fa278a-6902-43e8-9021-dfd3cb7d26a7.md) · *ft*
+- [Jet linked to Jeffrey Epstein landed at RAF base in 2013, documents show](1d0b0747-dac2-4a2a-9238-fa0d79e5ca74.md) · *ft*
+- [FirstFT: Investors react to new tariff threat](e35db505-e503-469b-a044-bb03114e82d6.md) · *ft*
+- [Ministers pledge £3.8bn of extra cash for special needs education in English schools](5dd8897d-5627-4f5c-bb38-750af2525f2d.md) · *ft*

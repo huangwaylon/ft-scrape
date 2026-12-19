@@ -1,6 +1,6 @@
 # 2025-09-25
 
-112 articles · [September 2025](../README.md)
+118 articles · [September 2025](../README.md)
 
 - [Apple demands EU scrap landmark digital rules](882322ef-a734-4fea-83d7-f112dc4c8eac.md) · *technology*
 - [HSBC claims quantum trading breakthrough](d9d40c18-0fb6-4b7f-aa92-00aed1900859.md) · *markets* (technology)
@@ -16,6 +16,7 @@
 - [Military advertises its bigger role as Prabowo reshapes Indonesia](5c78fb2f-2dd9-48a2-a697-f8326806a729.md) · *ft*
 - [Is a one-room stylist the solution for interior design overwhelm?](0bd7bb2e-66ae-425b-a165-3b0834b6f956.md) · *ft*
 - [Why do bad guys look so good?](9a8f0345-d798-4962-970a-40ab4db1bd91.md) · *ft*
+- [The billionaire politician making a Trump-like comeback in the Czech Republic](ec3b3a53-0417-4d6d-96f7-702a0b69c91b.md) · *ft*
 - [BNP Paribas drops pledge not to finance ‘controversial weapons’](0a46a401-8323-4610-93dc-f8726c27bee1.md) · *ft*
 - [Shadow banking’s real danger: death by a thousand paper cuts](ba2d00f4-e2bb-4e51-892b-de94356de5cb.md) · *lex*
 - [How independent is the Fed anyway?](7b79c40b-47d4-489a-ad34-abdead76506c.md) · *alphaville*
@@ -61,9 +62,11 @@
 - [Can a US bailout save Argentina’s Javier Milei?](792c1bc0-b983-4da5-90a5-745d9f714ea9.md) · *ft*
 - [Can Israel go it alone?](07f2af01-f35b-46c2-ae08-412ee5c4140b.md) · *ft*
 - [What we get wrong about China](e46ee1e3-8cf6-4b86-8323-cf1ec7e17680.md) · *ft*
+- [EU opens competition probe into software group SAP](189e85a6-b49c-4c7b-bc90-edb8fcca4c27.md) · *technology*
 - [Starmer can’t afford to wait for reckless Reform to implode](e8959ee0-8ccc-4227-9c14-a3f79551af44.md) · *ft*
 - [US oil executives bemoan ‘twilight of shale’](8d7e3f4d-33cd-4ba6-8319-2d76347c9ea7.md) · *markets*
 - [Saudi shares jump on hope of foreigner ownership change](79e25468-8ea0-4e0b-978f-a86793b06934.md) · *equities*
+- [Man Ray at the Met — a visionary’s search for his true medium](9dddfbeb-a87f-44a9-8828-a7ada4931b44.md) · *ft*
 - [Entities linked to First Brands file for bankruptcy protection](fa3f45ac-1ec8-489d-b4d3-1618643dad92.md) · *markets*
 - [KKR deploys record $20bn in Europe this year](cd7e70c9-5482-4574-84bd-b62882f1244b.md) · *markets*
 - [Starbucks to close cafés and cut 900 more office jobs in North America](3deafe8a-d973-4393-81c3-ba3f5b290656.md) · *ft*
@@ -72,6 +75,8 @@
 - [Bacchae — a whirling, messy opening to the National Theatre’s new era](687de5a7-1124-4f19-b65e-c8f81cc36079.md) · *ft*
 - [Reform UK presses Bank of England governor over balance sheet losses](76e10b39-b588-4c26-be08-e95e5620f307.md) · *ft*
 - [Brunello Cucinelli shares sink as short seller makes new Russia allegations](6339f2aa-4283-41dd-a298-faf6f4d8eaec.md) · *ft*
+- [European officials fear Trump’s new stance on Ukraine war is ‘start of a blame game’](821f40bb-4f5b-4e23-b949-209167b524b9.md) · *ft*
+- [Andy Burnham’s borrowing plans would spook gilt market, investors warn](c18f8a1a-2cce-4e37-8a6c-a2a463ca72aa.md) · *markets*
 - [US economic growth rate beats estimate](2d0e5f7c-5dc7-4d65-a823-e3e8cbd1c49a.md) · *ft*
 - [Trump presents new Gaza peace plan to Arab and Muslim leaders](22f56c5c-09fb-4b15-8f21-b9a280fd39fb.md) · *ft*
 - [A new financial impetus for peace in Ukraine](3aacc930-9f5e-4558-90f1-62bf47a31cd5.md) · *equities*
@@ -104,6 +109,7 @@
 - [Citigroup shapes up for race its rivals are already winning](bf4bdcf4-9999-4b38-9d4c-58561ab4663c.md) · *lex*
 - [AI coding start-ups reap $7.5bn wave of investment](b73ea5a0-4bfe-498f-9d61-514d75941638.md) · *technology*
 - [Germany’s new deregulation chief vows to be more subtle than Elon Musk](14400d7b-a5eb-4816-a408-1d26354425b8.md) · *ft*
+- [Microsoft cuts off some services to the Israeli military](32062a65-e458-4c04-b464-9af5a37cd16a.md) · *technology*
 - [FT quiz: the week in news](c56382b9-75e8-4ed7-b2a5-095555c5f1c0.md) · *ft*
 - [UK ministers examine plans to overhaul or scrap two-child benefit cap](f1f30a3e-6729-4e26-acf7-8714a90b8c88.md) · *ft*
 - [Troubling signs in corporate debt](c1fc0fd3-e53c-4280-b3c7-8cefccc094fd.md) · *markets*

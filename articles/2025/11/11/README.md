@@ -1,25 +1,35 @@
 # 2025-11-11
 
-72 articles · [November 2025](../README.md)
+93 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,210](ef8dfde2-9521-41db-a5eb-fcf8b70d0d0f.md) · *ft*
+- [UN climate summit looks to China as latest data shows flat emissions trend](705d4098-813f-4849-a5ff-e1e12ae4e387.md) · *ft*
 - [Intel’s top AI executive leaves for OpenAI after 6 months in role](9a1faf53-1bf0-48dd-8ac8-ff07b3ee57c5.md) · *technology*
 - [India wants to create more ‘big banks’](6edfa7eb-3959-4a32-9f50-09a25ce32936.md) · *ft*
+- [Trump threatens to sue BBC over speech edit](46730c79-8f7d-4770-9dba-b2f73bd0a169.md) · *ft*
+- [China’s favourite tipple falls flat on alcohol bans and Gen Z’s changing tastes](41433f44-3e06-4093-b53c-1aedea6f7dc8.md) · *ft*
 - [How the world’s biggest mining project is a win for China](dde61058-97c2-4cc2-ae71-9ac94f9e31bc.md) · *ft*
 - [The Standard Spa: a Miami Beach scene that locals actually love](a36f87af-9d03-4982-9fb0-5f8977900c58.md) · *ft*
 - [Mayfair House: a secret garden in Coconut Grove](b02e000c-c154-4669-974d-8cd77a30081e.md) · *ft*
 - [The Fontainebleau: Miami’s most famous hotel is not for resting](694c20db-9a3b-48c1-80f7-17256cecc8da.md) · *ft*
 - [Carmakers’ battery deals with miners face delays as commodity prices drop](7e3d3b04-ee70-43cc-9dca-0db7c85fc171.md) · *markets*
+- [Toupee or not toupee?](834efd43-ab81-4023-8f2b-1e01277b1c37.md) · *ft*
 - [MoMA’s New Photography show is sterile and self-righteous — apart from these two talents](533e505f-d0b6-4fe7-8aed-54a8430af4ff.md) · *ft*
+- [Out of the coal dust: the Polish city rewriting its industrial story](6c28ddd1-0326-4b93-8214-e62ae57643af.md) · *ft*
+- [How the game show became a deadly spectacle](2b459afe-4a89-4136-8825-65fedcb902ed.md) · *ft*
 - [‘Can I lunge my way to eternal life?’](3f68a9ce-45f3-4923-8443-cdab0620d749.md) · *ft*
 - [The European ski resorts cracking down on second homes](9932f058-46e9-4adb-91c5-ec0e05ac010b.md) · *ft*
 - [Maga + AI is not a recipe for stability](ac770d89-3c21-45fe-9aea-189bbfe412ef.md) · *technology*
 - [The British company filling the world’s airport lounges](e14764b6-ac74-49ca-bd12-ccac6372959a.md) · *ft*
 - [The great inversion on emerging markets](9aad9810-13d2-4fdc-adcc-69423d4f344f.md) · *markets*
+- [The Netty: Oxford’s new micro-hotel — in a former public toilet](0cd511ed-f5d6-41d1-9e36-1f8141a8063e.md) · *ft*
 - [Myanmar malaria surge rings global alarm bells](6d5e15e4-cff4-415c-996a-643f67bcaef1.md) · *ft*
+- [Indonesia considers issuing ‘panda bonds’ as China promotes renminbi debt](868f2f94-9962-4bd1-ae3c-2f0df965177d.md) · *markets*
 - [Denmark faces £400mn legal bill after failed pursuit of hedge fund trader](e6fc6c73-cf5f-490d-8e8a-db96b85d8dd4.md) · *ft*
 - [Jack Ma’s wife buys former Italian embassy in London for £19.5mn](39bc0a41-8ee6-4e00-8c58-1b957f8a640e.md) · *technology*
 - [How the world’s biggest mining project is a win for China](9fe8f588-5383-4fde-b2f7-11fcbb206384.md) · *markets*
 - [Manpower shortage leaves Ukrainian city on the brink](ebdf1a09-6aeb-4176-ac63-9668e5cc3362.md) · *ft*
+- [Merz accused of using debt ‘bazooka’ for welfare and tax cuts](3d1ca4ee-f611-495d-994b-bc782b334bf5.md) · *ft*
 - [Reverse mortgages edge up as US economy squeezes older Americans](87faddf6-c892-4b81-87f0-230dc79f5ac8.md) · *ft*
 - [Diageo drafts in ‘Drastic Dave’ to revive spirits giant](a1967049-a7a5-40b6-bc33-6b4a8dd5ad06.md) · *ft*
 - [Jon M Chu on Wicked: For Good — and the true villains stealing his work](90a7ef62-b45b-4e2c-ac82-7e0b5e0b2b9d.md) · *ft*
@@ -28,6 +38,8 @@
 - [Investor angst over Big Tech’s AI spending spills into bond market](d2bf6c25-fb42-4f13-b81c-a72883632f50.md) · *technology*
 - [A tale of two Christmas adverts: Coca-Cola vs John Lewis](c79a228e-0946-40a5-90a8-85a862dee160.md) · *technology*
 - [EU to set up new intelligence unit under Ursula von der Leyen](b8a3aee3-222b-4b4f-a1e2-e7a819ac0dd2.md) · *technology*
+- [Saudi Aramco steps up gas push to meet surging electricity demand](e34ce5bb-1bc1-49ec-b208-c274d8ae7823.md) · *markets*
+- [The coup at Sequoia](43e173b8-9082-4d90-be3c-19aea65abc4b.md) · *markets*
 - [Where to stay in Miami](0e940a3d-3065-468b-82b2-f5da4d71a415.md) · *ft*
 - [Transcript: The Bethlehem Project — An immigration raid divides a community](b05626ba-35cb-4e67-8e9c-dcb8ad217004.md) · *ft*
 - [Transcript: How the world’s biggest mining project is a win for China](5179dc4a-6e5f-4167-81a9-171e2cfe5b54.md) · *ft*
@@ -35,18 +47,22 @@
 - [Brussels to form EU ‘shield’ against foreign interference efforts](533059d7-3149-4b47-a0e3-28e92bc9d158.md) · *ft*
 - [Sanaenomics and Japanese stocks](3b0d0982-0c8a-4cb0-8e59-29ebb97e7b59.md) · *unhedged*
 - [SoftBank sells Nvidia stake for $5.8bn to fund AI investments](5f04e0e2-7a9c-4885-92a3-9ed5242c7d38.md) · *technology*
+- [UK unemployment rate rises more than expected to 5%](cabfdcd8-393e-4bba-b802-38fc8f8b09c1.md) · *ft*
 - [Vodafone raises dividend for first time in 7 years](9038e1ee-9f8f-41c7-9001-917c5e53696d.md) · *ft*
 - [FT Asia-Pacific Innovative Lawyers 2026 open for submissions](41de0588-a87f-48f7-b02b-a1f481744183.md) · *ft*
 - [Weakening UK labour market paves the way for a December cut](be057029-4443-4455-bdaa-981f256a9594.md) · *ft*
 - [India’s PM Narendra Modi says ‘conspirators’ behind New Delhi explosion will ‘not be spared’](6f96da70-f1ed-414f-9f9f-4cc729fce967.md) · *ft*
 - [Thailand breaks off Donald Trump-brokered peace deal with Cambodia](4975ca1b-9913-4345-8c84-4ab39b349e91.md) · *ft*
 - [Israeli parliament backs death penalty bill targeting Palestinians](0271d0a1-38eb-4ae4-86c0-5558ba293458.md) · *ft*
+- [Rachel Reeves’ Budget must be built to last and avoid harmful minor changes](3fd93e02-5897-44f7-89f8-55b4e06764db.md) · *ft*
 - [Taiwan hails rare flurry of overseas outreach despite China protests](89ac58e6-9dcd-4e0c-8080-a18b49edc70f.md) · *ft*
 - [Meta chief AI scientist Yann LeCun plans to exit and launch own start-up](c586eb77-a16e-4363-ab0b-e877898b70de.md) · *technology*
+- [Pakistan accuses India over deadly suicide bombing in Islamabad](ada2d7e8-7e9a-4679-a07c-b2f4d97bf0ac.md) · *ft*
 - [Reform council approves tax rise on second homes despite Farage calling it ‘extortion’](8505e8b0-219a-4530-aebf-74e59ffc0090.md) · *ft*
 - [The Mushroom Tapes — conversations on the trial that gripped Australia](d2bb839a-c3da-4529-aa59-1b440cecd52c.md) · *ft*
 - [All Her Fault review — Sarah Snook stars in over-the-top kidnap thriller](8ac9ccc2-ee21-43b0-a7ea-59f663d44dc2.md) · *ft*
 - [Brazil cuts reliance on Russian diesel amid new US oil sanctions](0dd2d694-e31c-4a67-96b8-302d113acc18.md) · *markets*
+- [Four lessons from four central bank meetings](e933bc77-03b8-4064-b6b5-a3c93efa98a3.md) · *ft*
 - [Elliott wades into battle for Toyota Industries](e12b5564-531d-40fe-8f36-e972dcf2fd54.md) · *ft*
 - [UK scales back scientific collaboration with China](edc0bcc1-6a8d-421e-addf-d6762d61c97c.md) · *technology*
 - [Why Nvidia should be glad to see the back of SoftBank](9a6a92aa-9907-45df-9aa7-6028b70adb85.md) · *lex*
@@ -59,9 +75,11 @@
 - [Can a fragmented Europe continue to prosper?](b1f2c189-809f-4054-bf73-0eba674f4e13.md) · *martin-wolf*
 - [Chinese bitcoin fugitive jailed in UK over Ponzi scheme](4b5da174-e6f1-458c-8fc6-6a14fe6c096f.md) · *markets*
 - [Hot property: five Norwegian ski homes for sale](87617292-62e1-4c32-ac31-2cfd26dea8af.md) · *ft*
+- [Work starts on Robert De Niro-backed Nobu skyscraper in Manchester](793d6071-73d8-4b21-85d3-16e05e2d7c74.md) · *ft*
 - [Disney and Alphabet’s football fight will win them few fans](ffe9ec36-792c-49b2-a2e9-f9fda230d2c0.md) · *lex*
 - [Bricks vs clicks: Wall Street revives its bets on bank branches](60189c2a-ddd1-4b4c-89f4-18d17ee58570.md) · *lex*
 - [The global south does not need a new credit rating system](49f4c8b5-7d69-455d-9262-c97973c7ad53.md) · *markets*
+- [Borderline Fiction — a mind-bending portrayal of personality disorder](fb255b3b-e9e0-45f8-8ab9-a87101abc125.md) · *ft*
 - [Which, in truth, is your vermouth?](d390f4a9-34db-4e59-8887-3b218527a8ee.md) · *ft*
 - [BBC boss urges ‘fight’ for its journalism as board considers Trump threat](94c6c030-60c4-42bb-8c20-b311724d5b2c.md) · *ft*
 - [Trespasses review — a heady tale of forbidden love in Troubles-era Northern Ireland](feb65ba4-12e6-437a-bf5a-586fdf93fb49.md) · *ft*
@@ -70,7 +88,10 @@
 - [UK chooses north Wales for new generation of nuclear reactor](926e155a-29b6-4c3f-9425-89bbaa9b9eb7.md) · *ft*
 - [Warnings from the private credit wobble](ea5582a4-910b-44a0-8ed4-f0482856cd4a.md) · *ft-view*
 - [UK government to reassess Waspi compensation decision](32fea2cb-adfb-49d6-ac78-e7e56e26b070.md) · *ft*
+- [Bank of England’s Andrew Bailey says QE will offset its costs in long term](620cac3b-a52d-4585-86fe-cd013a5a5f6d.md) · *ft*
 - [Why is Rachel Reeves facing such a big fiscal hole in the Budget?](3dd56dc3-6592-454e-8985-84808c3024dc.md) · *ft*
 - [Is the US an emerging market?](bd6545dc-41b7-42db-af77-b2f32a1c9ae1.md) · *ft*
 - [US drug regulator promotes veteran to quell unrest in top ranks](493ad765-b2c7-4b5e-8d5d-1638bb741fad.md) · *ft*
+- [FirstFT: Oil and gas demand to keep rising, warns IEA](4ef603d5-a95d-4491-9073-b86657a0994a.md) · *ft*
 - [Sony launches cheaper Japan-only PlayStation 5 console](f6edb22a-0b19-4073-9e28-ec29b096dde3.md) · *technology*
+- [Starmer vows to fight on as Streeting’s allies deny leadership challenge](669d8067-8964-49a0-abec-6f118da0a2ab.md) · *ft*

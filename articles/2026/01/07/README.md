@@ -1,58 +1,104 @@
 # 2026-01-07
 
-57 articles · [January 2026](../README.md)
+103 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,261](0043a98e-0823-4fda-a484-9f403fde9dd8.md) · *ft*
 - [Trump topples Venezuelan President Maduro and vows to take control of the country’s oil sector](86e26122-b14b-4e55-919d-606f22b566b2.md) · *ft*
+- [UK spending £4mn a year on prison contaminated by radioactive gas, say MPs](9090ef74-d446-4add-b928-cfd04bf6fe2d.md) · *ft*
+- [UK steps up roadside drug tests in push to cut traffic deaths](377f8d5c-e9a2-42a5-99bd-41393bca8033.md) · *ft*
+- [Why winning the UK matters for BYD](e2ab91ec-47be-49d3-8c1a-9adc0cfb9a6f.md) · *ft*
 - [China reviews Meta’s $2bn purchase of AI start-up Manus](62f8f2c5-95c7-4437-b0f1-b8ecd507c330.md) · *technology*
 - [Letter: Shakespeare’s three spectacular investments](ac0693d0-80c0-4b6d-9fef-3f7e1d24b1da.md) · *ft*
 - [Letter: Data delays ought to fuel bubble worries](2f896f82-93df-416a-bcd4-9b8803a95701.md) · *ft*
 - [Letter: In today’s world, EU can be a beacon of democracy](ca4be1f7-7668-4fea-9fcf-eaef0578e600.md) · *ft*
+- [Letter: Maduro’s get-out-of-jail card](2efc6b20-84bd-458a-9aa5-d3237b98c30e.md) · *ft*
+- [Letter: UK should try Swiss model of European cohabitation](e139150b-d831-4f05-8774-cb2693610333.md) · *ft*
 - [Letter: Who will provide the musical cheer for Gen-Zers?](0be1ccfe-9424-491e-8cf7-3525e57fa64a.md) · *ft*
 - [Letter: The scandal is Trump uses force like a raider not a statesman](77d4e968-a1b1-48c3-9af4-48fcf5e1471f.md) · *ft*
+- [Pensions not a ‘plaything’ in domestic investment drive, governments warned](ee66a99b-d5c6-458d-b678-dc41e48caab7.md) · *markets*
 - [Buffett-backed Japanese group buys UK’s Gola to ride retro trainer boom](ce16831d-d607-4957-979e-49b9f5e3c765.md) · *ft*
 - [Transcript: A wave of repression in Venezuela](242b3527-3394-497f-867d-844a27a0bdd8.md) · *ft*
+- [Transcript: Martin Wolf on the economy in 2026](2f1cec36-d577-4524-acc0-100fe1f8b7a6.md) · *martin-wolf*
 - [Martin Wolf on the economy in 2026](ab0a84cd-5a81-4def-bdbd-7ea63ea22e1b.md) · *martin-wolf*
+- [A wave of repression in Venezuela](e029b355-c138-430e-9454-a0bf009b02cd.md) · *ft*
 - [Toned arms offer strength — and status](108b9cfb-6794-43bb-aca6-93948b2bb293.md) · *ft*
 - [Sunny accessories to boost your mood](bdfde04e-8758-4fb7-ae4f-2e49621f5d2b.md) · *ft*
+- [Antigua vs Barbados — glow-ups for the islands vying for international homebuyers](ff8db4c6-c6c5-43a4-b970-57d8e8c97f2c.md) · *ft*
 - [Google’s Koray Kavukcuoglu: Turning abstract AI thinking into user-friendly products](3b477836-8a87-4ce3-bea1-719f28952a9a.md) · *technology*
 - [Lloyds leads charge in using blockchain to disrupt UK banking](671afe02-cff8-4a38-af3e-ec711ecb43fc.md) · *markets*
 - [European banks poised for €30bn interest income rebound](017dba93-bf22-424d-9b9a-8e01ec30d769.md) · *ft*
+- [Giorgia Meloni plans overhaul of Italy’s voting system to aid re-election](af940a0e-9a46-4d19-a2f8-174fddfcbe19.md) · *ft*
+- [The cost of America’s nuclear revival](9f6c4db1-559f-48e1-8c21-ac0bc1a1237c.md) · *ft*
+- [The digital euro that Europe urgently needs](d007aeb0-072c-4f94-9c2a-e47c3934a23f.md) · *markets*
+- [The W New York – Union Square reveals a photogenic new look](b0232ec0-936c-4615-bc70-8e75cea599e0.md) · *ft*
+- [Are exports to blame for surging US gas and electricity prices?](a32ef447-5060-4b64-995b-7927f6a8e345.md) · *markets*
+- [Henri Rousseau, long patronised, is subject of a show that proves his worth](c726b88c-4656-441c-9ef0-210db81bfdb6.md) · *ft*
+- [What is the ‘best’ way to divorce for our children?](03ed9ba4-f9a2-4722-9c78-01a73071ddbb.md) · *ft*
 - [The Elements of Power — the brutal cost of the battery industry](7f02cd34-6f38-4430-b4f5-2509a8861ddf.md) · *ft*
 - [Watch out for America’s activist attorneys-general](74dcb89a-9aed-4fba-b07a-f360c8824394.md) · *ft*
+- [The anti-Assad rebels still stuck in Lebanese jails](7b86a7e5-4dc5-4759-988c-09a09dad5b73.md) · *ft*
+- [Businesses say Britain’s ‘jam tomorrow’ energy plans threaten their survival](26cdb6b8-b305-402d-a9b3-4dc133621b80.md) · *ft*
 - [Don’t be fooled — everything has changed for the global economy](9c8212b8-568f-4ea2-829a-9b7a13b93f1d.md) · *ft*
+- [Postcard from Denmark: Skagen, in the footsteps of Anna Ancher](2fe5aa36-a536-477b-b645-b20b33675607.md) · *ft*
 - [Hedge funds hunt for Venezuela’s unpaid financial claims](2c04228d-2f2b-49d7-bbed-974053e285b9.md) · *markets*
+- [Chevron and Quantum Capital Group line up bid for $22bn of Lukoil assets](20e6d968-54c9-40ce-b9fd-bc066a908fff.md) · *markets*
 - [Keir Starmer puts minister in charge of digital ID rollout](36af3ccc-5ed6-4079-93ef-dc49f06dbe9e.md) · *ft*
 - [Short sellers increase bets against Trump media group over nuclear fusion merger](09cc224b-fc90-4a18-ae6d-81b92c38a895.md) · *equities*
 - [What will it take to get nervous UK investors to ride the bull?](e2f24849-fa01-4288-af68-7e198a3d4de5.md) · *lex*
+- [How British queues got out of hand](c5a7aba4-5a81-41b7-942d-003e416cb8a1.md) · *ft*
 - [Who pays the most tax?](8ffd3e39-ca7e-45bc-adce-365e6a8d093f.md) · *ft*
+- [Goldman’s role in FTI’s talent exodus](3707bc90-715b-4713-9eae-931efd292d96.md) · *ft*
 - [Cuba: what is left for Donald Trump to topple?](d859d893-1e2a-4ae6-a3d4-c9c505954f16.md) · *ft*
+- [The Federal Reserve’s 2026 personnel shake-up](2ad3d104-531e-4055-8737-152ae87e14d8.md) · *ft*
+- [Brussels offers EU farmers €45bn to sweeten Mercosur trade deal](61fbd405-336c-4fbb-84b2-b79beda668ee.md) · *ft*
 - [State-controlled investors own a quarter of private credit](0004252f-f21b-4395-9881-48280208b443.md) · *alphaville*
 - [FTAV’s further reading](15f321a6-9e3d-4776-b58f-785fcece586f.md) · *alphaville*
 - [2026 predictions, part two](4df56e49-16dd-411a-9e22-de782e92e418.md) · *unhedged*
+- [Recipe: a home cook-friendly lamb biryani from Ambassadors Clubhouse](525e552d-6925-4763-8d0f-c6aa837c7b86.md) · *ft*
+- [Keir Starmer should level with voters about foreign policy priorities](73dd652d-af04-4f57-9c3c-e8abb381e296.md) · *ft*
 - [GSK hails promising trial results for hepatitis B treatment](a51aaf32-0122-4397-8a8a-d10cf0da74f5.md) · *ft*
+- [Eurozone inflation falls to 2% in December](29853bf6-5a20-4bb7-9dbb-fe98ce76da3b.md) · *ft*
 - [AI will free households from chores and boost hidden productivity, says OpenAI](9c0e713a-358c-46ce-8cf3-550eceaeec02.md) · *technology*
 - [Volodymyr Zelenskyy pulls potential rival into his team to shore up power](893a3ea2-6ae9-460e-bcca-e710c61bebd6.md) · *ft*
+- [Greenland is not the mining gem some think it is](355ed075-a884-4208-9702-c9189a058074.md) · *ft*
 - [Data centre plan provokes anger over future of former Truman Brewery](836e66f9-ba71-41f0-988a-61350f433c23.md) · *technology*
+- [Venezuela: Oil, oil everywhere — but not a drop to pump](060c5ede-bda4-49a5-9dfb-4fc939372ae0.md) · *markets*
 - [US running surveillance flights near Russia-linked tanker in north Atlantic](800f8a53-3956-40a6-8b65-7db8c5fcbc8c.md) · *ft*
+- [Chris Hohn’s hedge fund TCI surged 27% in 2025](036a846e-9fd5-4434-86a1-b906aab8d835.md) · *markets*
 - [Eurozone inflation on target at close of 2025](3ba5d9d9-7f4a-4002-adf5-d36f08cd28c9.md) · *ft*
 - [Reader callout: Have you tried to put crypto in your Isa?](d0ac2060-b902-4090-b6e6-5fa06c65cdb5.md) · *markets*
+- [How Trump became just another Republican president](a72bfbc5-b8bc-44f3-a305-62a0481e218a.md) · *ft*
 - [KKR to invest $1.5bn into European data centre business](89040806-8e66-49b5-a2d0-37d813af5d01.md) · *technology*
 - [Arborescence — seeds of hope for a planet in crisis](5f0bc255-ab76-4649-9b2b-b6b871b01e6e.md) · *ft*
 - [Warner Bros rejects Paramount’s ‘inadequate’ $108bn hostile bid](5d55df96-b468-403b-9af8-84bc8b6d4a13.md) · *ft*
 - [The ‘catastrophic’ state of Venezuela’s oil facilities](cef0a0c5-59be-4b53-83da-4f7fc609c2a8.md) · *markets*
+- [MPs will vote on any deployment of UK troops to Ukraine, says Keir Starmer](4552c13c-0921-4435-87ba-051e1424557e.md) · *ft*
+- [Carillion finance directors accept FCA fines eight years after its collapse](21dc960d-d1b1-42a3-8248-b88b5c37b20a.md) · *ft*
+- [The auto sector’s bumpy road to an electric future](d1dbd717-80ad-454d-8d2d-136ec1d60e8f.md) · *ft*
+- [US seizes Russian tanker in Atlantic](fce872f7-859a-4857-b75d-2f4656d02a65.md) · *markets*
 - [Chinese miners strike gold on record prices](9ef74b92-b88f-4b47-9431-80b74dfed12b.md) · *lex*
 - [Strategy’s stay of exclusion](85b72a87-3ee4-4525-8e23-76af117553c5.md) · *alphaville*
+- [Saudi air strikes target UAE-backed separatist leader in Yemen](251ff23f-81bc-4703-b0cc-149425e2c6fb.md) · *ft*
+- [Trump’s Venezuela operation echoes the CIA’s Chile playbook](8791de15-689a-43c4-ad26-8a9d260cbe5f.md) · *ft*
+- [Syria readies offensive after clashes with Kurdish forces in Aleppo](0bbecc5e-4ebe-4854-b63f-43a2b3d9de4f.md) · *ft*
 - [Washington seeks to control sales of Venezuelan oil ‘indefinitely’](5b8af100-ca3c-41fb-a2ca-5eb04d504438.md) · *markets*
+- [Argentina taps foreign banks for $3bn loan ahead of debt repayment](85229ca5-15e7-425c-86c7-e99e51614bb2.md) · *markets*
 - [Synthetic skin based on octopus biology promises uses in robotics](c142ca88-ae15-4300-a045-47802c534fad.md) · *technology*
 - [UK ministers cut estimated annual cost to business of worker rights act to £1bn](103feab7-1875-448d-b638-aa20d333580f.md) · *ft*
 - [Hipster robots and cuddly AI take over Las Vegas](50aaf254-a659-4970-b199-ab0feff71d79.md) · *technology*
+- [Zilch buys Lithuanian lender Fjord Bank to secure European banking licence](9bba2e14-6769-49b5-ac10-311bc1ee1d0d.md) · *markets*
+- [US job vacancies fell sharply in November, official data shows](7dff4ef5-b31b-4131-a560-6dbfd9cb7b8c.md) · *ft*
+- [Woman in Mind theatre review — Sheridan Smith is a firecracker in Alan Ayckbourn revival](efcddfcd-8bf1-453e-8b5f-552dff237907.md) · *ft*
+- [How to get ahead at work in 2026](77258909-3247-48a4-bd13-8574034e9ba0.md) · *ft*
 - [Forecast, beat, rinse and repeat: Next leads the earnings guidance game](9a8ae28c-ac62-42f1-9790-5407efc1bab6.md) · *lex*
 - [How Europe should respond to Trump’s Greenland threats](53aca7af-d800-4dc7-ae50-b247e0fa6d3c.md) · *ft-view*
 - [Jefferies discloses $30mn loss on lending exposure to First Brands](cab12094-7a13-4a72-afb5-606638ea9b26.md) · *ft*
+- [White House moves to ban institutional investors from buying single-family homes](70ad697f-f970-41ea-8527-274d4f4915a8.md) · *markets*
+- [Ministers look at concessions for UK pubs as business rate backlash grows](06530edb-52a4-42d0-b945-ceb267dd6b8f.md) · *ft*
 - [‘Not in my name’: Labour’s new towns battle](64ee58c0-199c-4a9d-968c-4ece3f2e00f5.md) · *ft*
 - [Abu Dhabi paid for Nigel Farage to meet senior UAE officials](f4e6e5b4-264f-4593-9542-03d34464ef99.md) · *ft*
 - [New US dietary guidelines call for more protein and less sugar](ef1e6630-f714-42e1-814d-1799e234c0ea.md) · *ft*
+- [US to discuss future of Greenland with Danish officials ‘next week’](e4f1a793-ef4c-4a4f-91ab-227f3b415d5d.md) · *ft*
 - [That’s NumberHuang!](8c0f2589-66f6-4d4a-9555-a29868c86079.md) · *alphaville*
 - [Character.ai and Google agree to settle lawsuits over teen suicides](ac518567-d901-4fae-86a3-eab54b12a81d.md) · *technology*
 - [FirstFT: US oil groups seek ‘serious guarantees’ for Venezuela investment](2cb0d821-18f9-4f5e-a5d1-19aa1aa25bf8.md) · *ft*

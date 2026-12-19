@@ -1,10 +1,11 @@
 # 2025-09-03
 
-148 articles · [September 2025](../README.md)
+157 articles · [September 2025](../README.md)
 
 - [UK borrowing costs hit 27 year high](1b1fa945-41ea-4e0b-8bda-6f7beb80e693.md) · *ft*
 - [US court reinstates antitrust commissioner Donald Trump tried to fire](4f10fb25-ca61-469f-a1a0-f0b0e01bb525.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](1868a1fb-3898-4215-9d50-8a6d1056a381.md) · *ft*
+- [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](30667396-9428-47af-beb3-402f48f1f0d3.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](3bbd6779-55c7-4293-b0a8-a2abc21a2c5d.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](3f74fd51-46e3-445e-a0d5-26c0d9af414f.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](45aed512-604d-4a2f-a398-c0fc66b553ff.md) · *ft*
@@ -13,6 +14,8 @@
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](6c2e5b01-4b34-4d71-9bd0-6a2cbf90c34e.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](70c50468-78c0-41c4-9168-98931aa39a03.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](78790c6e-f48d-4b37-bdb7-8f99f7d663eb.md) · *ft*
+- [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](9c50c824-5c67-4136-ba7f-753968376178.md) · *ft*
+- [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](b0c41edf-9f5c-4374-a05d-00a883553745.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](ba74aa46-c7a9-4103-8b45-141080a806f8.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](c3256b1f-01ee-477c-b040-e3bdf818f795.md) · *ft*
 - [China parade as it happened: Xi Jinping presides over show of military might attended by Vladimir Putin and Kim Jong Un](c67b8200-d6d4-43a4-9660-3761e5b0c46e.md) · *ft*
@@ -38,9 +41,11 @@
 - [Why AI labs struggle to stop chatbots talking to teenagers about suicide](36beb3fd-f678-4c28-b962-56ea9f222dc5.md) · *technology*
 - [London’s bullion market to trial digital gold](7d15b6b6-0a55-4b94-bb6e-de3b325c3b42.md) · *markets*
 - [The hard data signals the Fed should not cut rates](9451e549-c716-4a78-ad1f-b1a41b7260a3.md) · *ft*
+- [Crypto scandal sinks Russian elite’s $8.5mn polar party cruise](2ec3cb03-6be5-40f0-a321-a64c217b7080.md) · *markets*
 - [Nickel in a pickle that White House will struggle to reverse](00c27e96-f82b-4109-a7c9-3c7cb41f41b7.md) · *lex*
 - [Supercharged branded residences for the wealthy and lonely](ea32d1dd-bf31-4891-a785-d48a2927ccc6.md) · *ft*
 - [BMW to unveil ‘superbrain’ EVs to challenge Chinese rivals](42250738-f246-4a31-94b4-fd6a894f99ae.md) · *technology*
+- [UK rail freight boss urges Rachel Reeves to scrap fuel duty freeze](57853a7a-449e-41ab-9bbe-187dcaa27677.md) · *ft*
 - [Cut spending to fix UK public finances, investors urge Rachel Reeves](9901c0c7-8c4e-43ce-b0c4-5372e2e10f49.md) · *markets*
 - [Fidelity launches Europe’s first active ETF that conceals trading positions](0e981967-f19c-429f-b725-d021359f045f.md) · *equities*
 - [French finance minister urges compromise on 2026 budget](612db151-d984-4da8-aafa-1870923a12b1.md) · *ft*
@@ -63,6 +68,7 @@
 - [Letter: We need candour at the Fed, not lawyering up](0f94302d-674a-4c2d-864f-00ab65b51955.md) · *ft*
 - [Letter: Africa must roll out gas canister use for clean cooking](1ca61cdc-4d64-4d6a-8f89-e2920e1e6d04.md) · *ft*
 - [Transcript: AI Music — The Infinite Jukebox](e60a8b52-9ed5-4dd6-b1ce-9936ba4168a3.md) · *ft*
+- [‘I am innocent,’ says Suntory boss after resigning over illegal substance probe](9416f6ea-e745-443d-baea-4a214dda2638.md) · *ft*
 - [Greens could hobble Labour](5d5b7af2-b230-40ab-ac44-f6b71174f729.md) · *ft*
 - [Rachel Reeves opts for late Budget](4332edf3-1330-49b7-b185-e3c316185ac9.md) · *ft*
 - [Elliott’s pounce on PepsiCo passes the activist taste test](52c45941-87da-4f16-bec4-ae2d532b527d.md) · *lex*
@@ -97,6 +103,7 @@
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](af04245d-b19e-4bf2-9657-cf8b2aaf792f.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](b68dbf86-ec62-4f2a-aabc-fb8d6e2fd96c.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](c67403d2-06ad-43d5-8972-dc00315a31e8.md) · *ft*
+- [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](cecfe5bd-0a01-49ed-929e-754c22985c76.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](cf3390f2-6764-43ef-82fe-f335fa808fa4.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](d1697451-5d1e-4b0e-add7-d7ee49aafb47.md) · *ft*
 - [UK politics and markets as it happened: Rayner admits she underpaid tax on property, Farage slams Britain’s record on free speech in Congressional hearing](d2ee270a-255d-434a-9423-6b3446f4e0bb.md) · *ft*
@@ -149,4 +156,6 @@
 - [Eric Trump-backed crypto venture surges in market debut](9b442428-b2cc-44da-9f52-aa73babc6228.md) · *markets*
 - [American Eagle shares soar after Sydney Sweeney campaign boosts sales](7fa32d35-fc42-48c2-92c1-1a89e57509c6.md) · *ft*
 - [FT Crossword: Number 18,152](158d026f-24f6-499a-a35c-069b200b5f1e.md) · *ft*
+- [US launches military campaign against Venezuelan drug cartels](7d81b844-e81f-4587-bc7a-d789d059b11f.md) · *ft*
+- [Trade unions urge Reeves to raise wealth taxes](713a13c4-08f0-47d5-bd4d-4d30e7c8979c.md) · *ft*
 - [‘We’re not done’: US vows to pursue Google break-up after setback](bc549a75-4d76-4775-9ccb-13b0de452179.md) · *markets* (technology)

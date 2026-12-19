@@ -1,6 +1,6 @@
 # 2025-08-19
 
-84 articles · [August 2025](../README.md)
+85 articles · [August 2025](../README.md)
 
 - [Donald Trump’s Ukraine peace juggernaut careers onwards](a480b1f5-6889-4f22-952e-3df56bc3e2e8.md) · *ft*
 - [Donald Trump says US to ‘co-ordinate’ Ukraine’s security with Europe](94897666-abc5-46aa-8418-a76422801c4a.md) · *ft*
@@ -28,6 +28,7 @@
 - [The glamorous but tough industry of luxury hotel uniforms](d6e543b9-a841-49d2-9494-7c45b50f7a6a.md) · *ft*
 - [George Romney at Yale University Art Gallery — portraits of a restless mind](b1afba5d-83b8-4aaf-8c68-6c733a361145.md) · *ft*
 - [No, Trump is not ushering in a new global trading order](7514ce1b-14e7-4c2d-9aa6-252c6b6ed35a.md) · *ft*
+- [Club Tropicana: how to build houses for a warmer future](f4bb2373-c65c-4503-90db-0cab1d49ed0a.md) · *ft*
 - [Opendoor’s next chief has a fixer-upper on their hands](27a9c097-3f50-4f12-b610-fcf1908457a6.md) · *lex*
 - [BHP demands answers over hedge fund’s role in law firm behind £36bn claim](037f2f78-e81c-4f40-92f7-3113b68a7766.md) · *ft*
 - [Can Soho House regain its allure?](7ec8b0a1-1867-46ce-8beb-842b7d51a842.md) · *ft*

@@ -1,8 +1,9 @@
 # 2025-12-16
 
-84 articles · [December 2025](../README.md)
+110 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,240](43af84f7-2e8f-4d1d-98ef-d959979b2414.md) · *ft*
+- [UK watchdog unveils proposals to regulate crypto market](1e8bc50e-2d35-46cc-a7c3-11cacf5f5143.md) · *markets*
 - [Nissan starts production of new Leaf EV at Sunderland](2de725e3-68a3-4186-912b-b5a38b08174c.md) · *ft*
 - [Donald Trump classifies fentanyl as a weapon of mass destruction](14cd5918-4894-46f7-b684-3c75d57a8059.md) · *ft*
 - [Donald Trump files $10bn lawsuit against the BBC](e2f19150-5f64-4ba8-9d62-4a7c3ee49e73.md) · *ft*
@@ -12,12 +13,21 @@
 - [Letter: UK mustn’t compromise its nuclear safety reputation](d09a8a67-1503-41b1-88bc-7dec8608adfc.md) · *ft*
 - [Letter: NHS drug prices and what US deal really portends](884ca128-9262-462a-8b5b-87d52f4f5171.md) · *ft*
 - [Letter: Post Office Scrooge](131187c7-ddd7-474d-a654-8a9a64814465.md) · *ft*
+- [Letter: EU should ignore the siren calls to dilute its due diligence law](526f6300-ccf1-4a8a-b9c7-aa756a548d27.md) · *ft*
 - [Australian police probe Isis and Philippine links to Bondi gunmen](751fc4c9-c6ff-4b54-b11a-f71846e5405d.md) · *ft*
+- [The Bethlehem Project: Being young in Trump’s America](2d3ba4f2-3b54-4894-adc2-063c008cf1b4.md) · *ft*
 - [EU-Mercosur trade deal hangs in the balance](d985443c-d24a-4588-a73c-67eb8ea8fdb2.md) · *ft*
 - [Go zone — New York is building, baby, building](e0e73796-f3db-47d9-aa8c-7e25ab6b81a8.md) · *ft*
 - [Global brands seek private equity partners to save their China businesses](2e66603f-2ec2-4345-ac28-017ae75e99cc.md) · *markets*
 - [Breakdown: 1975 TV review — was this the greatest year in American movie history?](34183638-2ebb-47d5-bbb8-e6e351e67f12.md) · *ft*
+- [I opened a bookshop. It was the best, worst thing I’ve ever done](cc77c2c9-3415-4b96-af76-65f04d761a85.md) · *ft*
+- [Iran puts missiles and drones on display in rare exhibition](48ec0485-e515-4d94-bb56-eb2f8423a816.md) · *ft*
+- [The 10 best games of 2025](145655f2-4d17-445e-93a5-e572cd1b1104.md) · *ft*
+- [‘Gold cards’ and a gilded toilet: Donald Trump’s affordability message problem](81c27328-9a08-4e58-a0bc-db180462f192.md) · *ft*
 - [A film lover’s guide to seeing movies in New York City](f3efce62-54ef-4d33-be69-80853a29c8e4.md) · *ft*
+- [The Trump back channel: how diplomacy works in Washington](05bdc758-7d2e-46bc-bba8-f5858e9b3ad7.md) · *ft*
+- [Nas and DJ Premier: Light-Years review — old masters relive the glory days of east coast hip-hop](16e9fad7-c030-42dc-bf51-76f6eb719645.md) · *ft*
+- [UK National Wealth Fund to prioritise direct investments over third-party funds](df952f7a-afea-4883-b483-1d27b7c0dd35.md) · *markets*
 - [Business school teaching case study: Is sponsoring the arts now too risky?](c78f4fdd-df95-4cc9-bfd9-c41cbedec0b8.md) · *ft*
 - [Europe has no choice but to intervene on trade](da6d44de-c4c4-42f5-8ee9-6ca6a78cf478.md) · *ft*
 - [Monzo chief pushed out after board rift over growth and IPO plans](5aa2f310-d023-441d-97e4-a23ba6ad0874.md) · *markets*
@@ -38,11 +48,17 @@
 - [FTAV’s further reading](1acb30c4-b4c3-4653-8640-a2bd9f5b5eeb.md) · *alphaville*
 - [How leveraged is the financial system?](c6b62ac1-461b-441f-8540-66570ba4d7d1.md) · *unhedged*
 - [Banks’ asset growth outstripped by non-traditional institutions’](24ffe9a8-f0c2-4e88-975c-70f3eaeab51a.md) · *markets*
+- [UK unemployment rate rises to 5.1%](96d2c777-c29b-4d92-a984-59d8b1b753d9.md) · *ft*
 - [We read the novel-length Morrisons rotisserie chicken judgment and all we feel is pain](9c8d7407-c6d6-4a3b-8933-25dac4dcfa1b.md) · *alphaville*
+- [Oil settles below $60 a barrel on hopes of Russia-Ukraine peace deal](298eebd2-8a32-4eb1-881e-1baee75fe025.md) · *markets*
 - [Turkey shoots down ‘out of control’ drone over Black Sea](cf233eca-5495-480e-9188-57df138c502c.md) · *technology*
 - [UK labour market weakness continued in October](e4ff4b60-1abc-46fb-854f-580c6201c319.md) · *ft*
+- [Canada clears way for $60bn Anglo Teck merger](87cbb059-74a7-439d-b5ed-2ab37063b7e0.md) · *markets*
+- [Starmer premiership will not survive this parliament](85862da0-ad7e-4a5f-a035-984a5373d22a.md) · *ft*
 - [The tyranny of the digital calendar](b1a609ba-d0ab-4132-99ea-721455ebbc6c.md) · *technology*
+- [Carmakers hail EU climbdown on 2035 combustion engine ban](cfbfe40c-735d-4eca-917e-07242a21f72c.md) · *ft*
 - [Can Lego houses help the homeless?](c1bdf035-9695-41c0-b8ea-9abbb8603acd.md) · *ft*
+- [What do UK companies need to be successful? You asked, John Gapper answered](c7cc3435-440f-42b7-b233-93234425dc80.md) · *ft*
 - [School geography class: South-east Asian floods](aba7fa8f-5198-422d-aef9-d8266d9ffad4.md) · *ft*
 - [Rebels to withdraw from DR Congo city under pressure from Trump](1ca7eb4a-2b51-4645-b600-9d7d72783fd8.md) · *ft*
 - [China’s escalation dominance over Trump](a83c33cc-7bce-4c1c-8763-e21825324e6b.md) · *ft*
@@ -52,13 +68,17 @@
 - [How central banks should navigate an uncertain 2026](62fc6063-f4a3-4325-82c2-7efead44c493.md) · *ft*
 - [Bullish investors pile into stocks as cash levels sink to record low](35023562-9273-46b1-b63e-39e7426c10ed.md) · *equities*
 - [Equinor hit with €60mn penalty over alleged pollution at refinery](b5ee5909-1b9d-4492-8684-1b01c71b08fc.md) · *markets*
+- [Kraft Heinz taps ex-Kellanova boss as new chief for looming break-up](61da3a43-7627-4f8f-9ab3-8ba0fc396322.md) · *ft*
 - [A review of the ECB’s proposed banking rules overhaul](086e40ac-2d74-48b2-8280-7f672e7cc686.md) · *alphaville*
 - [US unemployment rate hits four-year high of 4.6%](17a1674d-0e6b-4e9b-9c0d-82de5887be15.md) · *markets*
+- [Why is Donald Trump suing the BBC — and will he win?](fb0d4335-c324-438c-951d-b46d40277a73.md) · *ft*
 - [Bank of England set to cut rates but remain cautious on further easing](ca4f94d7-9a39-4e33-9d4f-c40d12f664ed.md) · *ft*
 - [Avatar: Fire and Ash film review — a franchise showing signs of narrative burnout](eac6f81d-548f-4e63-bb2e-6a3b99bb234d.md) · *ft*
 - [The ‘shockingly small’ circle shaping Donald Trump’s diplomatic efforts](e0b3b997-1921-47f7-b372-2ac6d98853ed.md) · *ft*
 - [Mixed US jobs report is unlikely to bolster case for more rate cuts](84b41c7f-a24f-45c7-a9ab-93f1e069e6c7.md) · *ft*
 - [Paris Saint-Germain ordered to pay Kylian Mbappé €60mn](dacdd1d6-4673-4b68-8889-c031d98f8e7b.md) · *ft*
+- [UK orders review of foreign interference in British politics](a309b272-fa7e-41ee-8d60-1e1444fb081c.md) · *ft*
+- [New planning rules in England to stop councils blocking developments](3f73126d-7afc-4f6f-860a-6be47448373a.md) · *ft*
 - [The surprising survival of fashion catalogues](ca0a447d-f8d5-4b6d-9143-a659be311a92.md) · *ft*
 - [Trump administration hits out at WTO before crunch meeting](75164acf-1bc9-40b7-8bca-5c393f927162.md) · *ft*
 - [KPMG tax business pushes firm to faster growth than Big Four rivals](809eb63c-68f8-420e-9d88-21cfd171e426.md) · *ft*
@@ -71,16 +91,22 @@
 - [UK government’s flagship workers’ rights legislation clears final hurdle](60f5cdde-7b60-4d88-9033-32812ead2da0.md) · *ft*
 - [Ella McCay film review — a mystifying mess nostalgic for an imaginary past](2e860866-363b-4006-b24a-27a9425ca776.md) · *ft*
 - [Morrison’s pluck makes for a win despite chicken tax loss](bf80ed4e-5943-4235-8532-03a09a234943.md) · *lex*
+- [Give extra tax breaks to arts donations outside London, says review](103e7a92-fba4-44ca-83ed-659eff828371.md) · *ft*
 - [OpenAI hires George Osborne to spearhead global ‘Stargate’ expansion](a6a8c7aa-9677-4208-a28e-a3ca51cb7aa3.md) · *technology*
 - [Fifa scores an own goal with its World Cup ticket prices](7b58f9a7-d757-4411-9a5f-3ce5de42e498.md) · *ft-view*
 - [Donald Trump has ‘alcoholic’s personality’ says chief of staff in tell-all interview](4b183c4d-3dee-4ebf-b42c-85f58082de54.md) · *ft*
+- [Citadel chief Ken Griffin says White House must ‘distance’ itself from Fed](9b3bb8bb-5e4a-49d5-ab78-2e07aaea2ebb.md) · *ft*
 - [Starmer under pressure to pick next UK envoy to US after tech deal paused](c89a4fb0-4b31-4370-9912-40f91c5bd39a.md) · *ft*
+- [Washington threatens European groups over EU’s treatment of US tech giants](001de711-619f-4dbf-b77a-40c53287a8a4.md) · *ft*
 - [UK carried out unauthorised surveillance on housing industry, says watchdog](0fc27e36-8400-4c67-9426-d9426292fa1c.md) · *ft*
 - [We urgently need to rebalance EU-China relations](c8fdf1b0-7330-491e-a8b4-f4b29f6a3cd0.md) · *ft*
 - [Medline shares leap 41% after raising $6.3bn in biggest IPO of 2025](3c4e481b-2dd9-4ebd-abfb-abac6d7d1599.md) · *markets*
 - [UK set to rejoin EU’s flagship Erasmus student exchange programme](a5d96c49-c9cb-4f28-96ef-0d218993b4f0.md) · *ft*
 - [Fifa offers cheaper World Cup tickets in response to outcry](ca713549-c69c-4307-9d9f-175936019d27.md) · *ft*
 - [Private market marks, say hello to public markets](bc85d15f-b2e4-48a6-9ae7-a670b3c00399.md) · *alphaville*
+- [Gold, silver and crypto](c7101278-a799-4029-b720-f3f67f8f47d9.md) · *ft*
+- [Warner Bros to rebuff $108bn Paramount hostile offer](6443abe1-c1ee-4f28-8a8a-408a3e8f6077.md) · *markets*
+- [Transcript: Gold, silver and crypto](19685308-5adb-4cb6-b089-7be6809c3301.md) · *ft*
 - [China property stocks still can’t find a floor](2417ac47-c8b1-4fcc-8a06-c10e44cef545.md) · *lex*
 - [FirstFT: Warner Bros set to spurn $108bn Paramount hostile offer](c1f3a41f-ce68-4454-947d-b9765d745708.md) · *ft*
 - [Euroclear put on notice about possible rating downgrade](58517a63-8b9c-4e69-b8b4-b7ff5844cf94.md) · *ft*

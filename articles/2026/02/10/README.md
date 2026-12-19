@@ -1,41 +1,90 @@
 # 2026-02-10
 
-37 articles · [February 2026](../README.md)
+86 articles · [February 2026](../README.md)
 
+- [FT Crossword: Number 18,290](129dc707-4eb3-4917-946d-a5064b02ba55.md) · *ft*
+- [Rising share of UK public in favour of tax and spending cuts](28c4a1c7-dcd2-4581-96b6-5992b581967d.md) · *ft*
+- [January sales spree fuels UK retail spending growth](2e5ea0b7-d0b7-43a5-8272-0ae73bae904e.md) · *ft*
+- [Letter: Ensure culture is the main beneficiary of a tourism tax](7d5e57aa-dedc-460f-9ed1-f4aaef3d7239.md) · *ft*
+- [Letter: Wall Street’s trawl for talent shows jobs market is failing](414e1b98-ad23-4e89-bf6f-29f902cdaa63.md) · *ft*
+- [Letter: Social media platforms’ audience data has to be trustworthy](91bdf0ad-45a8-45db-aafe-92f32d03bf55.md) · *ft*
+- [Did India get a good deal?](fb5ffe70-2b81-4f26-b0de-9d85a5777d84.md) · *ft*
 - [NatWest picked a bad day to do a decent wealth management deal](4e75e78f-972a-47d0-a3a0-4f5fb25d5286.md) · *lex*
 - [FTSE Russell adds to doubts over Indonesian stocks](1bcb07b7-945a-4214-8e88-84e369777d9a.md) · *markets*
+- [Novo Nordisk hits back at copycat drugs](8b1aaa98-f31d-47da-92a2-9e34be2ee591.md) · *ft*
+- [‘Where are the police?’: Israel’s Arab towns gripped by mafia violence](d56e57e2-5a66-41a1-9fd9-8efdbcf4e867.md) · *ft*
 - [‘The race is on’: will Elon Musk be the first to put a data centre in space?](a5cf86ec-47cb-448f-b4a3-56ca6390ad8e.md) · *technology*
+- [How filmmaker Andrzej Wajda captured Polish history — and helped shape it](b44b1b82-5633-4613-8839-de4c0ebde14c.md) · *ft*
+- [Wild Things — Barbara Wansbrough’s 59 love letters to her departed sister](f96473e1-4ed1-46d8-9d8d-14115a6f565b.md) · *ft*
 - [Chinese luxury group Icicle plots IPO as non-western labels shine](1a02fc74-b5b3-461d-a5d8-f72211a6ec17.md) · *markets*
+- [Ask a Stylist: how do I navigate men’s denim trends?](d390d43f-a8d0-433f-b9cd-8cf53e570954.md) · *ft*
+- [Subletting platforms are on the rise: win-win or lose-lose?](764dd2ac-a128-45ba-885e-62d9d90f3f86.md) · *ft*
+- [I love wrinkles (as long as they’re not mine)](e841e55f-80fe-4ae1-af0a-4dc2538e5659.md) · *ft*
 - [Is this the way the world ends?](e79fc6dd-554f-451b-a9f3-ed4b24f69218.md) · *technology*
 - [Top bosses depart Canadian pension fund after Thames Water fiasco](bf423077-2904-4498-bcee-626441cbbd2a.md) · *markets*
+- [Britain is falling behind in the European space race](5dcf0858-571b-4d17-b8ab-421379a5f544.md) · *ft*
 - [Investors pour billions into Europe’s AI and defence start-ups](523ee7a9-489a-4f68-8aae-3f98c336b479.md) · *technology*
+- [Timing of England’s school holidays is ‘pretty bizarre’, says Ofsted head](f5cb6fcd-ba01-4e19-871b-d8832237bd8e.md) · *ft*
 - [Investors sour on listed credit funds over AI hit to software sector](2c373617-123b-4c10-9acd-6ea929887a8a.md) · *markets*
+- [How Santander took a $12bn gamble on cracking the US](5c08f6ca-7c1a-442e-8f6c-591c4d50426f.md) · *ft*
+- [Obesity linked to 70% higher chance of contracting serious infectious disease](b6f8a203-c2e5-4e34-bec8-3e0111b37e16.md) · *ft*
+- [Betrayal — Romola Garai and Shaun Evans bring star quality to new spy thriller](80a44152-fd9a-4bb2-ac7d-5c8b1197b237.md) · *ft*
 - [Morgan Stanley’s Musk whisperer returns](21be3dde-2fcb-41ff-a6d6-d71fede4e8b8.md) · *markets*
 - [Carlyle’s flagship buyout funds gain after flurry of portfolio IPOs](eb1adc2f-2b9f-4e4c-a41e-b2652522c359.md) · *markets*
+- [Standard Chartered finance chief leaves for Apollo](af2641e2-77e4-4d0a-8817-bee1fe1d968b.md) · *ft*
+- [Can Sanae Takaichi change Japan’s constitution?](72e705b5-b635-4034-99ba-040c2d6fc694.md) · *ft*
+- [Transcript: Novo Nordisk hits back at copycat drugs](ff825dea-da9f-4e8b-97e6-74c6fee2ddc0.md) · *ft*
 - [FTAV’s further reading](cf211e99-1b5f-4708-84b4-f4a7ec74257f.md) · *alphaville*
 - [EU-US tensions over Greenland and tech are far from over, says Emmanuel Macron](b5b248a4-c83b-45d9-b676-2dd2ee12597c.md) · *technology*
 - [Memory investors have forgotten the last cycle](4f4c64a7-5c6f-4068-baf9-9d26e30bf35f.md) · *unhedged*
 - [Polymarket, squared](57a1e923-bd67-41ce-8d74-d4c85b20c0c7.md) · *alphaville*
+- [Indonesia prepares to deploy thousands of troops to Gaza](c8467083-0d7c-40ba-bb94-edbf163a1a29.md) · *ft*
+- [Shares in Kering jump as Gucci owner stems slide in sales](920aca65-b57c-497a-9a68-c88c0dffc2ea.md) · *ft*
 - [BP becomes first oil major to suspend share buyback plan](b16c72a5-a7df-45ac-a30e-f6f26bd4c469.md) · *markets*
+- [UK awards subsidy contracts for record amount of solar power](930ec54a-aaf9-4d2a-8cab-9af7dbc24632.md) · *ft*
+- [Barclays vows to return £15bn to shareholders after profit boost](d2f80176-5f47-485a-bc99-751f7cc236df.md) · *ft*
+- [BT replaces Openreach boss in latest top-level reshuffle](f7aad0a4-eb8c-49cf-a8b5-d05a45a068aa.md) · *ft*
+- [Strong cancer drug sales boost AstraZeneca earnings](3e4cec5f-46fe-4150-b35e-9d60d00413e2.md) · *ft*
+- [Bangladesh secures tariff-free rate on some clothes sales to US](c7216041-444e-4620-8aa6-17e73f99c8fa.md) · *ft*
+- [Greenland ice melt opens sea routes for critical minerals](e3b8c6fd-e55c-49d5-b727-59d7e4104174.md) · *ft*
 - [No, Jeffrey Epstein didn’t trigger the 2008 subprime meltdown](69019b85-7843-4335-96fd-6b42b882a9c2.md) · *alphaville*
+- [Keir Starmer’s route to recovery](e0d58a22-0a85-45c7-b067-8f868d446aa7.md) · *ft*
 - [Pricing the known unknowns from Japan’s election landslide](ad50beac-6509-49cc-a178-09a963b2fc00.md) · *markets*
 - [AI will boost games not break them, says ‘Clash of Clans’ maker](8fa26b93-0f00-4ef5-b765-7004febb6014.md) · *technology*
 - [WhatsApp wins right to challenge €225mn EU privacy fine](1f283670-27da-4579-9111-658d0498e4dc.md) · *technology*
 - [Manufacturers pivot from EV batteries to storage as AI boom drives demand](8b0ad90c-9efc-42cb-8dc0-53f77bf0a612.md) · *technology*
 - [Hyundai ‘ready to fight’ Chinese rivals in Europe](04a3f19a-aafb-411b-9b3a-b82d5c6a375d.md) · *markets*
+- [Chappell Roan drops Wasserman after release of Ghislaine Maxwell emails](9d80325c-a38f-4d92-a79d-263078f8a1e7.md) · *ft*
 - [UK watchdog stops short of imposing EU-style rules on Apple and Google](70938261-e2cc-4e1c-b520-8e5cce6c607d.md) · *technology*
+- [Why Maga loathes London](05b8e8ba-5763-46f1-a2e5-9820bbe4d053.md) · *ft*
+- [The Bosnian Serb with ‘high expectations’ of Trump](0550bde8-462b-4b62-9e62-05354556840d.md) · *ft*
 - [Dealogic and Mergermarket owner’s bonds hit by AI fears](d64bfb7a-4e4c-454d-a8e2-e340359b817b.md) · *markets*
+- [Wartime Letters: London and Moscow 1941-1945 by Kathleen Harriman — the human side of history](f6e5db78-12c1-4865-a4e9-f75b979887b2.md) · *ft*
 - [Will Washington’s $12bn Project Vault launch a minerals hoarding race?](972e460e-f214-42ab-aba3-a0a9900daabd.md) · *markets*
+- [Ryanair signs multibillion-dollar deal to bring engine maintenance in-house](9866b770-c252-4965-88a2-5be850a3c83d.md) · *ft*
 - [FCA fines ex-advertising executive and friend over insider trading](deada73d-437f-4ecc-9f04-80f944f52099.md) · *markets*
 - [Spotify triples profits after raising prices](537022ea-5f71-4baa-8f69-e0850619d024.md) · *technology*
+- [BAT extends chair’s term beyond UK’s recommended tenure](b60a55ad-96e6-44b9-af91-d43cdb880808.md) · *ft*
 - [How the SaaSpocalypse will hit private equity](9c55f944-456d-4fec-ac05-e57e2e0444b9.md) · *markets*
 - [Will software eat the creditors?](3f8876fb-f951-40cc-a1d6-c4bf0523e795.md) · *alphaville*
 - [EU seeks to ban all Russian crypto transactions](c225a2dd-2bbb-4123-899c-0e5394a8d8e7.md) · *markets*
+- [Paramount sweetens takeover offer for Warner Bros Discovery](c9d0d28c-6297-4719-bc2d-aebc397f583c.md) · *ft*
 - [Wall Street’s anything-but-tech trade shakes up US stock market](577b97f6-2416-48b9-9bd3-717bb202ca71.md) · *markets*
 - [McKinsey hands over control of controversial in-house asset manager](8db9712d-7080-4673-8e05-1c6993b3ca69.md) · *markets*
 - [Vitol CFO to retire from commodity trading giant](47d8b516-e13e-401a-a2d3-c68d0b5866d8.md) · *markets*
+- [Ferrari reassures investors with better than expected forecasts](e6d68d35-f801-4414-8788-9ea861b1997d.md) · *ft*
+- [Russia’s shell output soars as it prepares for ‘next war’, warns Estonia](7b5ec575-da49-4a40-ab30-dd11ef3dee8b.md) · *ft*
+- [Try the bitten lip – spring’s big new beauty trend](0631163f-4c57-4d88-9362-3d4dddbf5e39.md) · *ft*
+- [Goldman Sachs CEO says Donald Trump’s populist policies should aid growth](f443b4a1-2efd-4481-82b3-5467cf5f81e5.md) · *ft*
 - [Daniel Ek and Peter Thiel-backed start-ups win German military drone contracts](eea27ca8-75e4-4d8a-90e7-bbf98d90ece1.md) · *technology*
+- [Howard Lutnick says he visited Jeffrey Epstein’s island in 2012](500bff5b-fba8-4fcd-a672-762141882441.md) · *ft*
 - [Emerging economies shine despite US volatility](067dc48b-f5a5-4604-a1c9-d1c728ba2a73.md) · *markets*
 - [Paramount creeps towards the inevitable: more cash for Warner Bros](8e4ddac5-9d17-4732-857b-248e5a4c02d3.md) · *lex*
+- [The shingles vaccine may have a dementia upside](52117152-1fa0-4fa3-8309-050c8815e0b4.md) · *ft*
 - [US brokerage shares slide in latest sell-off driven by new AI tool](1c63983f-5ff0-4b70-ad55-7e4334f59422.md) · *markets*
+- [Canadian pension giant halts deals with DP World over chief’s Jeffrey Epstein ties](c813601e-e8cb-4eb9-b1de-6ca504bb689f.md) · *ft*
 - [What Takaichi's win means for global markets](8ffc0378-4244-4117-adb8-00d7d3bbb3fd.md) · *markets*
+- [Transcript: What Takaichi’s win means for global markets](da56221d-fb96-46a8-8380-8ba6d7969832.md) · *ft*
+- [Ford’s EV woes continue to plague carmaker despite writedown](03f9a4b1-63b3-4229-af8c-58691b2d139c.md) · *ft*
+- [UK electricity will cost more in 2030 than after invasion of Ukraine, warns Centrica](c6bd1db4-3bd5-4471-99d2-bf57b15a96e8.md) · *ft*
+- [Mattel shares plummet 31% after toymaker’s holiday sales falter](7df8de7a-4a9c-4434-9c39-5a5b01931f50.md) · *ft*

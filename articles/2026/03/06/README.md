@@ -1,23 +1,96 @@
 # 2026-03-06
 
-46 articles · [March 2026](../README.md)
+149 articles · [March 2026](../README.md)
 
+- [FT Crossword: Number 18,311](99d04e1f-9b8e-4a5e-a671-b1d57a3a0862.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](02a9a81b-6322-4825-8e98-a7b1eeadcf84.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](02bd17f9-2cfc-47fc-9300-97269ab3b148.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](06cdf6ac-7bc5-4e3c-81ac-5038c89ed609.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](082ebb95-8d86-4546-97ba-ddd1a6cd5bed.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](099b3728-64b4-48c3-b6c5-e0b7fbb3de23.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](0bdaaced-bf53-4884-a0d5-3f03e223abb5.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](0c91371e-f136-4040-8ba2-19a3cd1bed0d.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](0f87301c-d48b-40ca-afb8-93e1c0cde44f.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](12ce24c9-34d4-430e-933e-a82841e0b625.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](1a3e1d94-d94a-4c24-bba5-cf6d26947066.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](1b1ac40e-d6d8-4455-a35a-3c2fd3e7c689.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](26510da6-3f62-4ebd-9693-7cab044d12a1.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](2b235053-3710-4e72-8a79-250bdd316b2c.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](2e81a3cf-863f-4f50-9f12-6186d9ba007a.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](46d996bd-19dc-4e19-898c-32deddaa4626.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](49d6cda0-39a3-449c-8901-8d632d7298bb.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](5b131b28-d3a1-4db6-9c1b-ba235f1030c3.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](6904e460-8430-406d-a1d7-f4c9dedbea3f.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](6a1f7b57-3bb6-4a45-9f90-c0eda91a74af.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](6b8e6961-07ca-442a-bb75-cfe33af47210.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](6bb7516b-1770-4877-a4c7-e0f4f43b066d.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](707d8ac0-9d45-42c4-a9c8-be82c7acfb20.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](75e5587d-8a47-48ad-bbca-1ca1656dfab2.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](7a453ee9-e8f0-42fb-add2-be8ab273a8d4.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](7b20f3d0-065a-4207-b8fd-7c51a10e9ee6.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](7b46b513-9d7c-4c3d-9d6b-dabe55a20b17.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](86ca925a-5ee0-44bd-ae15-eea9a58bfa1f.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](86e40a39-6c95-4e65-9bbc-08437a6d2ba8.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](896a72e1-63c7-4372-a8af-5d472d87cbdd.md) · *ft*
 - [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](95d840fe-9838-4b52-8f81-464fe7c52902.md) · *markets*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](a10a4f64-7c56-48ce-84c6-d4ab984c8a4e.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](a76f9829-9478-4b3b-bad2-9fd221f9341d.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](b1f51135-03f0-4447-8d5b-2a1a94085f6a.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](b8d0c918-a565-48b8-ab83-06458a079619.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](bc50dfe3-bca7-485c-b93a-b202e5acb20f.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](be5da561-d512-4ba9-91c0-1b9c87202722.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](bf62afb9-5a5e-4985-87af-bb39439f57ec.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](c1a66e99-e139-4328-ad4a-e4588787112d.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](c9db223a-d2da-469d-9bfe-00156d8f3c5f.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](cce8b236-fa33-4cb6-b300-ee842e97bb97.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](d31e94dc-26f1-41a5-b3b2-3555c30e01b3.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](e272d327-1ac2-4ef0-b492-1cc7497df6a4.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](e61fce56-dee2-4047-a874-1559ccd6b729.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](eca8d8a9-d2e0-4051-abd7-67d54dd5b12d.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](f0c592c9-0055-4711-844c-15ae23b847d4.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](f909b677-04b1-4041-b3eb-d58f43b27e1b.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](f9c2dd99-dc41-4ea1-91bc-ec169e29eda3.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](fd3514b2-a083-4758-ac11-66a387ac9e21.md) · *ft*
+- [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](ffadf81d-433d-42a7-8efe-7ac54373e161.md) · *ft*
+- [Letter: Why family childcare is not counted in GDP figures](f387baf4-33c4-4e1c-8820-17505c877f08.md) · *ft*
+- [Letter: How to stop a race to the bottom in livestock farming](ed9e993e-1a8c-4469-8ffe-accae5b4d889.md) · *ft*
+- [Letter: Is the president’s approach a Baldrick cunning plan?](0d4403e8-2746-4817-a4f4-bd89d4ab613f.md) · *ft*
 - [India’s energy conundrum as Middle East war hits supply](be1cdbb0-003d-42ed-bc03-2b552cdf3a00.md) · *markets*
 - [Asia’s big economies brace for Iran war energy shock](b5ce07cd-d240-4b5d-bdb1-833d4c725081.md) · *markets*
 - [Anthropic says Pentagon’s supply chain risk designation will have limited impact on its business](9ab91d10-e1f9-4142-a11e-efcc319d00e8.md) · *technology*
+- [US High School Economics class: US long-term unemployment hits 4-year high](372709c5-14c8-454a-8961-ce3ead9bb292.md) · *ft*
+- [Buttons make the leap from fastening to fashion piece](f5498bab-e0ae-4475-aaf3-6198f1cdfe8c.md) · *ft*
+- [My Favourite Pieces: Rav Matharu’ passion for bespoke items and the stories behind them](62f019be-7c8e-4763-9dbf-2008108f400f.md) · *ft*
+- [Vintage jewellery sellers seek red carpet exposure](5eacb482-9807-406a-ae88-95550772d22a.md) · *ft*
+- [Affordable brands tap into luxury’s penchant for alluring dials](424f91a9-e0fc-418a-ba67-e01e3e5ece24.md) · *ft*
+- [Maturing British watch brands switch to in-house assembly](e242e6bc-d3e5-44f6-93be-c9a47b7bf203.md) · *ft*
+- [Swiss watchmaking weighs impact of furlough scheme’s end](89c876cc-6621-4740-b1df-b327486f851b.md) · *ft*
+- [Vacheron Constantin bets on culture and complications instead of volume](688c415a-b9d2-4900-8aed-45edbf8bdddb.md) · *ft*
 - [Reprieve for India as US eases sanctions on buying Russian oil](f513bca3-507f-41ae-a95d-2bb906d3d9e9.md) · *markets*
+- [Iran war’s global energy impact](2788cdd5-84bf-4a3c-821c-8e09a5a5e66f.md) · *ft*
+- [When Saturday morning meant waking up to a taste of working life](3dfc66a7-e6a4-4d0c-8f57-56f89e652410.md) · *ft*
 - [US investors push for special funds to avoid Chinese tech](87d2bcb1-a2ae-479a-bdcb-a4639f74f625.md) · *markets*
+- [An all-women crew’s breakthrough voyage](90a351d3-e9c3-4dfe-9b96-db8869a191a7.md) · *ft*
 - [Women in the public eye keep watch as online attacks intensify](5a43e3e6-05e9-4ee6-be34-b733bf6328da.md) · *technology*
+- [Maiko Todoroki: on a mission to help Japan’s ‘sleeping giant’ of talented women](b81f0fb5-7b25-4285-ab6f-7387c9686f7b.md) · *ft*
+- [Five ways demographics are transforming the world economy](152766ba-072d-4f5d-948e-d60f93e406d1.md) · *ft*
 - [Iran hits Amazon data centres in jolt to Gulf AI drive](09fa5c20-2c8f-4f41-9d91-c78476eaac20.md) · *technology*
 - [Lloyds strives to be ‘UK’s biggest fintech’ by selling more customer data](f32cd6ce-0c99-4180-a977-c2cb420159a3.md) · *markets*
+- [How to Be Well by Amy Larocca — a clear-eyed guide to the trillion-dollar wellness trap](25b7546d-9418-4e8a-bfc0-89e1d7ada8c0.md) · *ft*
 - [UBS fee-sharing deals with Carlyle and CVC spark conflict of interest fears](2a1805a1-45ce-4811-9575-1dced18a2305.md) · *markets*
+- [A weekend sauna safari in Helsinki](861faf90-866b-4c6a-af5b-69682371a03c.md) · *ft*
 - [Why oil at $200 a barrel is no longer unthinkable](8d8c337f-e3a7-4fa5-8e9f-749a24fe3eb9.md) · *markets*
 - [The Iran war presents a ‘guns and butter’ nightmare for investors](6863cb17-a70a-43bd-b3b7-8cffb9aa24f8.md) · *markets*
+- [Help was one of the great charity albums. Can a sequel match it?](7dcec7b3-6e3e-4999-81d1-0bf80bf25ea7.md) · *ft*
 - [Why Trump won’t clean up his own mess](0a318f39-b85b-4da7-b22f-243dc97fca80.md) · *gillian-tett*
+- [The billionaire ‘buccaneer’ braving the Strait of Hormuz](dd3444c7-b8fa-4f6c-9451-ffb9e2525cd9.md) · *ft*
 - [UK to delay difficult decisions on AI copyright rules](e759a712-eddf-4bdd-b4d9-03446f8c6545.md) · *technology*
+- [F1 races at risk as Middle East war disrupts sport](f7dfdb82-76a4-48ec-988f-e5f78b19a088.md) · *ft*
 - [Why vulnerable Gulf energy assets are rattling the world](e05d6bd9-6c6c-4f9c-8ced-430464da8fb5.md) · *markets*
 - [Power prices in Europe swing wildly as Iran war stokes volatility](ac77915d-7542-4129-aabe-d3a9daff2573.md) · *markets*
+- [Transcript: Iran war’s global energy impact](772b2fb0-990f-4661-9e35-2ab5746baaa9.md) · *ft*
+- [The tax nomads flying into a war zone](5ec5e570-a061-4838-a69f-2ddc270b7bb7.md) · *ft*
+- [‘Cavalier and demeaning’: the Trump team’s hyper-aggressive war rhetoric](d8462d39-40c9-4b2a-b9c3-b7af79955bbe.md) · *ft*
 - [Toyota supplier Denso makes $8bn bid for Japanese chipmaker Rohm](59e081b0-b2da-46aa-bde3-e06816142d24.md) · *technology*
 - [Lessons for central bankers from geopolitical shocks past](24235923-97f4-4958-8477-00867d6d8959.md) · *markets*
 - [FTAV’s further reading](0ba52013-82d2-4983-8108-cd913446e8c7.md) · *alphaville*
@@ -25,26 +98,56 @@
 - [Von der Leyen and Birol discuss how to tackle spiralling energy prices](ec50e7ae-953b-4dee-ba79-f92966b99a1e.md) · *markets*
 - [Retail private credit is an unsolvable problem](1e96e46f-6ef0-4b53-abb2-524033a9a37b.md) · *unhedged*
 - [Middle East war strengthens case for renewables, say clean energy experts](001a7cb8-96a9-4b6c-95ad-d609976141c9.md) · *markets*
+- [UK police arrest four people on suspicion of spying for Iran](df9c6971-42ab-458d-9e13-83128a58ae18.md) · *ft*
+- [Emirates to restore all Dubai routes in ‘days’ as Gulf air travel returns](29cf7740-5382-4cfe-b56d-141018f187e1.md) · *ft*
 - [Qatar warns war will force Gulf to stop energy exports ‘within days’](be122b17-e667-478d-be19-89d605e978ea.md) · *markets*
+- [Sylvia Plath’s ‘daffodil days’ in Devon](0ce3054e-eb7d-47f1-904a-4bb9fd1e9f09.md) · *ft*
+- [US companies denied refunds on Trump’s illegal tariffs](0315349e-763e-4faa-a5b1-c02ce7801cbd.md) · *ft*
+- [Word Circle Number 99](775543eb-862e-444a-aaf2-f27f6695cab0.md) · *ft*
+- [Mini Crossword Number 99](b2b32a2a-8f4e-498d-ba78-a2b5dc65b6b2.md) · *ft*
+- [US restaurants struggle to make cents after Trump scraps the penny](19b0e760-41e2-46c4-8b26-72e6dbb72b60.md) · *ft*
+- [Binary Puzzle Number 99](3e1abc71-9481-49a6-899c-01d0f3344bd7.md) · *ft*
+- [Celebrate International Women’s Day with a splash of mimosa](b37fef6c-616e-448d-aad5-d0a7acabf42f.md) · *ft*
+- [Jemima Kelly steps inside the $75,000 Harmonic Egg](39931d5a-875f-4609-82d0-a517cf08625a.md) · *ft*
+- [Pimp your plinth: time to elevate the everyday](334e040c-317d-456b-87e9-e18db0ca6a5a.md) · *ft*
 - [Big Asian social media markets step up ban on access for under-16s](3d119d67-2b0e-4e11-98c9-86928fd0fd63.md) · *technology*
 - [Will the Iran war derail the global economy? You asked, we answered](950d23a7-bc13-41f7-ae5e-81d72aa0565a.md) · *markets*
+- [What is your true exposure to the Iran war?](3e6dfd85-b181-434c-ba8f-d4bee6be9d9a.md) · *ft*
 - [Are you financially ‘prepped’ for higher inflation?](0a659cd7-18ac-479c-84f4-47ee344a694e.md) · *markets*
+- [FT Weekend Quiz: Saudi Arabia emblem, Andrew Lloyd Webber and the Empire State Building](947a64cf-1c08-46c1-a126-c45f54ff4d8d.md) · *ft*
+- [Vanbrugh, the original starchitect](f0fdfd80-9950-40f5-adde-5cb2c69eb8ef.md) · *ft*
+- [Could this ‘bottomless handbag’ material change the world?](a7bec957-98aa-489b-a7ef-0c8e8db05476.md) · *ft*
 - [Global bonds suffer one of worst routs in years](d0b40a4d-9cd8-4904-8c0a-ea14326341b7.md) · *markets*
+- [UK police search home of lobbyist and ex-Labour MP in China spy probe](e12565f8-de03-4806-900f-de1edd98448b.md) · *ft*
+- [Rebel English Academy by Mohammed Hanif — how to kill an ideology](4fde07b9-8f3e-43a6-bf54-f431cb3e07c8.md) · *ft*
+- [Why cat breeding is gaming’s latest craze](88fab405-bf97-4573-be24-2434432c55e5.md) · *ft*
 - [European private credit borrowers don’t go bankrupt](8cb98909-080e-485a-87e1-c1270ab2da89.md) · *alphaville*
 - [BlackRock limits redemptions at private credit fund as outflows swell](2336fccb-745d-4f3b-8ade-d84f0027e70f.md) · *markets*
+- [Western Alliance sues Jefferies over loans linked to First Brands](084827a6-0098-4f2d-b807-068d367c2607.md) · *ft*
+- [US economy sheds 92,000 jobs in February in sharp slide](6542bd0c-59ca-493b-ab5d-2d69e4e00cae.md) · *ft*
+- [Silent killer: the return of torpedo warfare](0bc35dca-b43d-4737-8c98-53ef8f2487e0.md) · *ft*
 - [Washington’s Anthropic-shaped abyss](c496ae6d-a28b-42fb-ba7e-ba27632f947f.md) · *technology*
 - [Hargreaves Lansdown postpones fee rises, but only for ‘valued’ clients](8b3d5c38-5609-4b8f-8258-8c3f21dc59e4.md) · *markets*
+- [Police return passport to Peter Mandelson and remove bail conditions after arrest](f1fd8666-40bc-46e1-b524-d78fd18e9016.md) · *ft*
+- [US payrolls turn sharply negative in February](87bf212a-9b85-4b7f-83df-2e78cc54300b.md) · *ft*
 - [Oil hits highest level since 2023 as Iran war triggers historic surge](d3e2c2a1-73aa-4952-b1f1-08c87042b507.md) · *markets*
 - [Bank of England grills lenders over collapsed mortgage provider MFS](c9c0131c-32c3-476a-8874-2881084d5b4c.md) · *markets*
 - [The Gulf bonds that aren’t barking](24da6b06-1793-4aa3-91cb-e0e54c99b417.md) · *alphaville*
+- [It’s time to end Britain’s first-past-the-post election lottery](38d83f46-984b-4884-863f-1affb78ac9ae.md) · *ft*
 - [FTAV’s Friday chart quiz](c9fa2b42-60c0-46cd-899e-00a1d05352c5.md) · *alphaville*
+- [Looking towards the light at Paris Fashion Week](1151d56d-a94f-499d-8b05-1f485fe711fd.md) · *ft*
 - [US and Gulf states hold talks with Ukraine over drone detection](947fc231-7100-4236-8d04-7acca12039fe.md) · *technology*
+- [War hawks](a122deec-3a2e-411a-bf57-9d51cc96dab2.md) · *ft*
 - [Gilts sell off sharply on fears of inflation from Iran war](8a7d43dd-0af9-44bd-a457-b1b7fe8c415f.md) · *markets*
 - [The oil shock won’t matter much, unless it does](4a4f6bd7-ebfd-4bff-86c5-48826d46fa4e.md) · *alphaville*
 - [Robinhood brings private markets’ valuation problem to the masses](cf298a10-ddd1-4044-b569-5152d0e46488.md) · *markets*
 - [Susquehanna-backed crypto firm BlockFills prepares for restructuring](15f28a6b-0182-4cb9-9d6b-ebccf4914c79.md) · *markets*
+- [Russia is helping Iran to target US military assets in Middle East](19be57d7-6299-4a1d-b761-3d699d07de94.md) · *ft*
 - [Investors are not ready for a true shock](d1f70afe-61f9-4993-9413-00463a60fe61.md) · *markets*
 - [US agency to create $20bn reinsurance facility for Gulf shipping](d1d68d91-0d2c-4682-9204-01320a9320d4.md) · *markets*
 - [Is the nightmare scenario for global energy here?](5a74c0f8-1cf2-4a6b-9339-a098fcbeb100.md) · *markets*
 - [A turbulent week for financial markets](3b9d23b2-1049-4eb5-88c9-92bb72fe0aa1.md) · *markets*
+- [In the centre of the storm: what does the Iran war mean for Dubai?](f7efce04-b122-4243-bcd2-2c524951c10d.md) · *ft*
+- [Starmer’s pledge to cut living costs rocked by Middle East war](70d14e21-0355-401b-ad58-eefe5cce154f.md) · *ft*
+- [Transcript: Iran shock for Starmer](e433d0e2-e92c-4178-b27c-4a2b6de90622.md) · *ft*
 - [Oracle and OpenAI scrap deal to expand flagship Texas data centre](2fa83bbf-abf2-43f1-b2f0-84a1391150b9.md) · *technology*

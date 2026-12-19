@@ -1,6 +1,6 @@
 # 2025-10-02
 
-100 articles · [October 2025](../README.md)
+106 articles · [October 2025](../README.md)
 
 - [Letter: CEOs should worry more about who owns their stock](322c1fa7-a246-47cc-b944-78c990cf8d57.md) · *ft*
 - [Letter: Ordained minister’s take on US Christian nationalism](4d4a6772-ffab-43de-be11-54210194b767.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Throwing money at JLR ignores its real engineering weakness](d7fd0744-7042-46ca-bb72-d1e946194b64.md) · *ft*
 - [China curbs use of Nokia and Ericsson in telecoms networks](7d08731c-189e-4835-8cfa-048fe68611bd.md) · *technology*
 - [Baillie Gifford Prize for Non-Fiction 2025 shortlist — from terrorism to Tennyson](a8632ead-2585-464f-895e-2020efcd14fe.md) · *ft*
+- [US secretary of war Hegseth attacks overweight generals](64a2ddea-b28a-4f89-a3e8-e69185958e3c.md) · *ft*
 - [Transcript: David Lammy on the fight for democracy](31645d2b-fb02-4f5d-ad36-071f065bb26f.md) · *ft*
 - [How to get immigration right. With Adam Ozemik](bf86da05-396d-42e4-b5f9-b1cf970eef59.md) · *ft*
 - [Nigeria’s pivot to solar power](cdcc3651-62c8-4b6d-a466-0e071f1fab20.md) · *ft*
@@ -18,6 +19,7 @@
 - [Enshittification by Cory Doctorow — a manifesto for fixing the internet](5efa975d-9994-42e3-a718-5924e71e0938.md) · *technology*
 - [Musician Neko Case: ‘The thing nobody tells you is that at 55 you’re going to feel excellent’](c9ae406d-72cf-498f-928e-1ea0c59b980e.md) · *ft*
 - [Big private equity groups risk harming sector’s standing, warns Neuberger Berman](5a567b28-2404-4beb-b4a2-9eee9d1ae593.md) · *markets*
+- [Donald Trump’s tariffs pummel South African carmakers](3160d7a0-58a4-40f9-a8c9-19245cad734b.md) · *ft*
 - [India’s rich flock to Mumbai’s new billionaires’ row](db4a1864-82b8-4607-aaf8-309b604063e5.md) · *ft*
 - [Abu Dhabi vs Doha: the battle to lure residents beyond Dubai](0e2c7fd0-0cca-434a-99aa-7e74dbb85339.md) · *ft*
 - [Volkswagen revives struggling tech unit crucial to its future](477fb366-ede5-4951-bef7-252c01260820.md) · *technology*
@@ -34,6 +36,7 @@
 - [UK business secretary approved £1.5bn JLR loan guarantee despite civil service concerns](33d91816-514f-4da1-b6dd-abedbc21df61.md) · *ft*
 - [Rachel Reeves braced for huge hole in UK public finances after productivity downgrade](efed5b1f-0a3c-4f94-9d7c-64c57445f4ad.md) · *ft*
 - [Transcript: Nigeria’s pivot to solar power](3d88ab1b-c98d-4b94-b880-c43a8e4d1627.md) · *ft*
+- [Is the AI boom a bubble?](3cdbd3b7-1373-4d8e-ae6f-a465117bc4b2.md) · *ft*
 - [‘No winners here’: US politicians in blame game over shutdown](93b8bf3c-acfc-4b17-abbf-5e2436ace245.md) · *ft*
 - [Transcript: How to get immigration right. With Adam Ozimek](d76dbf6d-7fb5-4fd3-9acb-9e23169625d7.md) · *ft*
 - [Transcript: The largest leveraged buyout in history?](0640aa3a-6e06-4019-8879-87bc69fd8f66.md) · *ft*
@@ -59,6 +62,7 @@
 - [Is the iPhone 17 Pro Max worth the upgrade?](70c4525e-8f31-49cb-9f46-83ac7f0ff910.md) · *technology*
 - [How I learnt to stop worrying about China’s surplus](a2f3b927-d909-4eaa-9bac-c69675e41cd0.md) · *ft*
 - [France detains captain of oil tanker after Denmark drone incursions](575db002-5cb0-42cf-b116-8688558cc81f.md) · *technology*
+- [Tesco chief warns Reeves ‘enough’s enough’ on business taxes](52524b83-e660-4a0f-8007-b22f6017a022.md) · *ft*
 - [Bank of England swaps business data after publication, casting doubt on figures](077fe315-3516-40e8-9241-51a13605cd21.md) · *ft*
 - [The privately funded galleries breathing new life into London’s art world](540c6d61-22e7-430d-bc11-55f8427e4ed9.md) · *ft*
 - [Beauty and Bahrain: inside the home of pearling scion Faten Mattar](8832e4df-313c-4af9-8d2a-0e2e4a791b6b.md) · *ft*
@@ -71,6 +75,7 @@
 - [A rent freeze is not the answer to New York’s housing crisis](50ca59a9-4618-45b8-b96a-d46d983312f3.md) · *ft*
 - [Shadow Ticket — all the colours of the Pynchon rainbow](9808726a-253d-4eb4-8fec-31528c3290e4.md) · *ft*
 - [Daniel Křetínský exits Thyssenkrupp to make way for Naveen Jindal](256226a1-29e0-401c-a9eb-075ba9342b03.md) · *ft*
+- [Berkshire Hathaway’s Greg Abel seals first deal as CEO-elect with $10bn OxyChem purchase](6942f418-77e3-48d2-a1e2-00a9b5f5986e.md) · *ft*
 - [Walmart steps up automation with labour-saving sensors](3bc2afe8-aaed-4224-a0b9-7a0e2e5dd603.md) · *technology*
 - [Who has the upper hand in US government shutdown talks?](566581c5-be09-4f40-a415-7e1bd62008cb.md) · *martin-wolf*
 - [Tesla sales hit record as US buyers rush to beat end of tax credits](e1ee7a39-d70b-4d0b-a7ad-1c9865224647.md) · *ft*
@@ -97,6 +102,7 @@
 - [FT quiz: the week in news](567787d3-689e-450d-8bfe-c423c6c168b2.md) · *ft*
 - [AI, shutdowns and shadow banks](c446ad0e-bdb0-479f-bbb7-34acf42adc80.md) · *markets*
 - [Australia rolls out ‘ghost bats and sharks’ in defence spree](9223e4d7-f069-43d0-b01f-d2cb55662fad.md) · *ft*
+- [Manchester’s Jews left in fear after ‘inevitable’ attack strikes at heart of community](75256dfa-4679-4d51-9cc7-9257c7895bbf.md) · *ft*
 - [FirstFT: A weak dollar is dividing companies’ earnings](295f928d-30da-4291-885d-6dce8c5b3a1b.md) · *gillian-tett*
 - [Italy’s deficit will fall to 3% this year, predicts government](95a7ce9b-936c-4a98-bcf9-16cccd67a927.md) · *ft*
 - [Convicted moguls Sean Combs and Miles Guo ponder AI platform after jail](1ef89fb5-c243-46fe-8edd-423400bd3bc8.md) · *technology*

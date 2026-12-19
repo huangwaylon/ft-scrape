@@ -1,9 +1,10 @@
 # 2025-09-26
 
-118 articles · [September 2025](../README.md)
+124 articles · [September 2025](../README.md)
 
 - [Letter: Banx’s uncanny echo of an anti-fascist artwork](b6baabb9-81db-4aec-ae62-5e0805857b02.md) · *ft*
 - [Letter: Funding agreement is not a debt tool unique to Athene](fbdbfed8-cb69-4d49-8847-9c890cc407fb.md) · *ft*
+- [Letter: Trump’s move may make US markets less investable](58ddcdff-3ebc-41c1-aa95-32d6ca247c4f.md) · *ft*
 - [Letter: London offers dark and lit trading — that’s its strength](c8a51d28-b46c-4068-8806-951a1b880694.md) · *ft*
 - [Letter: This is how India becomes an aviation world player](3789cabf-a982-4373-bba5-9ce86f2d3615.md) · *ft*
 - [Letter: EU’s rediscovery of its competitive zeal takes time](134ad3e2-bd4a-4cef-b707-97a317d3ab1a.md) · *ft*
@@ -30,6 +31,7 @@
 - [UniCredit could make board more German to win over Commerzbank](3c892883-aa30-4b1b-b240-74558b6f9d4f.md) · *ft*
 - [Saba Capital to launch UK’s first ETF targeting investment trusts](26775d24-5f03-43ad-b488-db8247ff1b6f.md) · *equities*
 - [Goldman’s listed private fund consciously uncouples from public markets](af6ab7b6-07e3-4928-b527-9efa0ab82af2.md) · *lex*
+- [Private equity dealmakers party in Europe](20e5355d-82a0-4123-afdb-cce8f141aa2e.md) · *markets*
 - [Defending defence is the hot new strategy in ESG investing](17c3a6fd-fa4e-4944-9f5d-8893cc0d0173.md) · *lex*
 - [Diamonds, handbags and a peace park: South Korea’s Unification Church drawn into bribery scandal](95046d06-df21-4565-9a89-53b2e6d34b46.md) · *ft*
 - [Transcript: Ukraine’s new war chest — frozen Russian funds?](353b6321-de7a-4006-9e5f-483b138bce6f.md) · *ft*
@@ -72,12 +74,15 @@
 - [Kamala Harris’s unfortunate catharsis](f50844cb-ed0e-406d-b11c-c7ef0bf18988.md) · *ft*
 - [Does Starmer have a northern problem?](32ca15a0-2be0-41d6-a8b5-5323eab7d74f.md) · *ft*
 - [Rethinking the energy transition](66bb8907-0081-45d4-9797-7416b8468f6e.md) · *ft*
+- [US PCE inflation gives Fed majority no reason to pause rate cuts](9314227b-dce7-43ab-bcdc-766e1d89ef74.md) · *ft*
 - [An Abu Dhabi EM debt record](32c88d78-6470-488a-bb1d-20ca99c3c122.md) · *alphaville*
 - [Philharmonia Orchestra launches 80th birthday season with colour, passion and calm — review](7fd34e17-412b-4506-b836-952e67c83a5b.md) · *ft*
 - [How the Israeli-Palestinian Ripples Collective aims to ‘humanise the other side’](45592f91-d754-458b-b486-0debccdf037a.md) · *ft*
 - [Reader callout: Your house moving horror stories](fab3b91c-c3e3-4876-bb02-95c4c493fa51.md) · *ft*
 - [Labour needs economic growth before it can build fiscal trust](c8763487-8b2a-4250-9562-8d8864601606.md) · *ft*
 - [Antisemitism by Mark Mazower — shifting senses](fa5987ce-9fc9-4292-9ef3-8b2bcd1225f1.md) · *ft*
+- [Boiling point](113b2c0e-3b85-4978-87d0-f64acd8f1484.md) · *ft*
+- [Glen Powell’s sporting comedy Chad Powers is the anti-Ted Lasso — review](cee5ebbd-bdec-4e54-a853-1b054deef469.md) · *ft*
 - [Donald Trump says other opponents will be targeted after James Comey indictment](763a9367-acf9-40b9-aeab-03f0f62d1e99.md) · *ft*
 - [UK should brace for more expensive medicines](f2ac9589-a4fa-46af-8c34-7596dd449137.md) · *lex*
 - [First Brands cash crunch intensified after creditor seized funds](94e42191-f65f-4318-bc6b-dce2108e8eec.md) · *markets*
@@ -89,6 +94,7 @@
 - [Get the Ancient Greek look](7fee631d-8e97-4070-aa28-0787b4326e8e.md) · *ft*
 - [Time to cut back the excessive growth of a hot dry summer](5e2a6cf9-02cd-4975-baf1-5cd4409502d5.md) · *ft*
 - [EU ‘drone wall’ to protect entire continent, says defence chief](3d79204c-0a54-4b54-806b-07fb954cd41b.md) · *technology*
+- [Netanyahu vows to prevent Palestinian state in UN address](fe6d27d3-c13a-4a7c-8a22-5e2c516de6e5.md) · *ft*
 - [Business school teaching case study: must US tech companies rethink recruitment strategies?](3cbcf1ea-8e8a-49fa-a4c5-11269d39e0c4.md) · *technology*
 - [Stockpickers: M&C Saatchi, Keystone Law, JD Sports Fashion](af9787d1-fbf8-457e-90ee-66938fb35979.md) · *ft*
 - [Andy Burnham insists riling the bond markets is off the agenda](0f6ff5ba-c3a1-4edb-b348-28d3e1a459db.md) · *ft*

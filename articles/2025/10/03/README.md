@@ -1,6 +1,6 @@
 # 2025-10-03
 
-133 articles · [October 2025](../README.md)
+136 articles · [October 2025](../README.md)
 
 - [Trump administration demands universities sign up to ‘compact’ in return for funding](01737afd-b74e-425d-8e91-5f8a70c3624f.md) · *ft*
 - [Corrections: yen and Ireland’s budget surplus](c77cede3-b66b-4be5-a7e8-9bd15d9bd1c0.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: Hitchhiker’s guide to the digital ID card](ca193fd7-77e8-4413-a585-a7a628b38ab4.md) · *ft*
 - [Letter: FT natural diamond claims not supported by the data](7a23d64b-49d8-41f2-9d18-e7b768c42110.md) · *ft*
 - [Letter: UN contradiction fatally undermines its credibility](e93315a8-96a6-4868-ae31-9abbc3a382d5.md) · *ft*
+- [Letter: Why a strong Swiss franc may be just what Washington wants](3ca87925-0c60-4eb9-8db9-62af05075324.md) · *ft*
 - [My Favourite Pieces: Feng J’s eye for inspirational watch design](f889830f-c95a-4f4d-a30b-b2250a9d326d.md) · *ft*
 - [Collectors’ refined tastes breathe life into Asian jewellery auctions](5f3b52b1-0813-4217-a08b-75671519b0ae.md) · *ft*
 - [Indie watchmakers gain uptick in exposure at big UK retailers](3998ff12-4c0d-408b-ab5a-b9a0aae9ba83.md) · *ft*
@@ -68,6 +69,7 @@
 - [The dream Yorkshire Moors home Orlebar Brown built](d5644a7b-27eb-4bba-a67d-b08056326dbb.md) · *ft*
 - [Why yesterday’s terrorist attack felt inevitable](964a02db-4c89-4810-9c5c-af7609dcf84c.md) · *ft*
 - [Luxembourg’s Grand Duke abdicates in favour of son](b4c9e21f-1beb-41ce-ad04-007c40f67728.md) · *ft*
+- [Finland unable to prosecute alleged Baltic Sea cable-cutters, court rules](af2dc96c-39fc-453d-9d0d-f14f3d56b152.md) · *ft*
 - [Home secretary urges activists to cancel Palestine Action protest after Manchester attack](943c089e-b5d4-4f80-af91-5e0ed6b3048c.md) · *ft*
 - [Sarah Mullally named first female Archbishop of Canterbury](f58a2ff2-eecb-4112-bf80-8a2d7798a95d.md) · *ft*
 - [Christine Lagarde calls for tougher rules on ‘darker corners’ of finance](70283326-2fd9-44d6-9cdb-885ceb1284cd.md) · *markets*
@@ -91,6 +93,7 @@
 - [India’s push to join the nuclear power club](8ed8f99f-e011-4234-8635-2927433f1961.md) · *markets*
 - [OnlyFans chief Keily Blair: ‘People can be quite uncomfortable talking about sex’](9411ba40-31a9-4f02-b255-bd52c60816a5.md) · *ft*
 - [Mini Crossword Number 78](0765043a-d38e-455f-af32-4eb496e47b33.md) · *ft*
+- [FT Weekend Quiz solutions](692ae4b8-7c46-426f-96de-c389ebb029fa.md) · *ft*
 - [FT Weekend Quiz: JJ Thompson, Buffalo Stance and flightless bird](f23ff63d-ac84-40f0-b8e4-84b991268462.md) · *ft*
 - [FT Weekend Magazine Crossword Number 762](71c63734-1c0f-411b-aded-825597340de9.md) · *ft*
 - [House & Home Gulf Property Special](4bf33410-5ada-49cb-9ee4-6f7ebfcd7f3f.md) · *ft*

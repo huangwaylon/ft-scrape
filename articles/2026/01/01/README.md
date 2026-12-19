@@ -1,29 +1,39 @@
 # 2026-01-01
 
-32 articles · [January 2026](../README.md)
+46 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,256](06f80764-a6e4-4583-a761-68afc8c9255b.md) · *ft*
 - [A garbage-strewn planet may find a friend in fungi](5697a9aa-4164-4ea3-9a61-4bbe6ecfabd6.md) · *lex*
+- [The Night Manager TV review — hit spy thriller makes a confident return after a decade](c2d86fd1-7325-4f93-b23b-eb59774335ed.md) · *ft*
 - [Chip shortages threaten 20% rise in consumer electronics prices](1f471189-2277-4d5d-822b-78eba6060755.md) · *technology*
 - [China’s wall of cash could prop up its lagging stocks](f51a2547-32ae-4781-9abb-4e44c7c55ac2.md) · *equities*
+- [Recipe: The Dusty Knuckle’s persimmon and blue cheese salad](63e9e211-90fd-463c-af24-c4ce2ce89f2e.md) · *ft*
 - [Which ski tribe are you?](1148f190-267d-4014-864d-ed0218350a18.md) · *ft*
 - [AI podcast presenters are here — but I’m not one of them](ef2d6887-ac75-4fe2-a85a-ba77ee3618c7.md) · *technology*
+- [Central banks enter the gold trade to choke off smuggling](3c6ae84a-133e-4ea2-8660-96c875205294.md) · *markets*
 - [Which food tracker will work best for you?](618821d2-c9c4-4b6b-943c-a363ac81a750.md) · *technology*
 - [Russian shoppers pay double for sanctions-hit luxury goods from Europe](65a1f3f4-b070-4f15-a8c7-b50f3d32bd10.md) · *ft*
+- [Tunisian olive oil production to overtake Italy’s after bumper harvests](bfb0136a-04ab-4b3a-92a3-090cc7557128.md) · *ft*
 - [How Nokia went from iPhone victim to $1bn Nvidia deal](0a07cbc3-dac4-4b89-9f26-038deb833060.md) · *technology*
 - [50 holidays to take in 2026](087fea50-2e24-4e54-a202-344743938407.md) · *ft*
 - [Crackdown on crypto tax evasion comes into force](c456bc9f-de0c-4ad3-9bc8-c0f56c28213b.md) · *markets*
 - [SpaceX, OpenAI and Anthropic prepare to launch landmark IPOs](bf607829-dca5-497d-b1a1-ca945d32a8c6.md) · *technology*
 - [Apple cuts Vision Pro production and marketing after weak sales](ab817ba1-15ec-473f-b609-5b5016b3258d.md) · *technology*
 - [The Gaza bookshop that refuses to shut](757250c2-4958-4bd0-8720-b641f84a6325.md) · *ft*
+- [‘Friends and family’ therapy offers new approach to mental health in UK](92ec3b68-1341-4f41-8a70-a9dacd340c3c.md) · *ft*
 - [Seven — a mind-bending novel from Joanna Kavenna](4f9ea40d-9825-4d4d-ac92-604f03818b2c.md) · *ft*
+- [The ‘Hamnet’ guide to growing medicinal herbs](b0037dd9-fc77-4430-b78f-e68cafb18ddb.md) · *ft*
+- [Bethlehem’s former steelworkers watch as Trump promises revival](ea40cdc0-99fc-465c-806e-b34f14472735.md) · *ft*
 - [Five simple ways to reset your finances in 2026](9dae42c1-66a9-413e-919f-31b0679c217b.md) · *technology*
 - [Number of women barristers in UK Supreme Court cases fails to increase in 17 years](46c954be-d789-48b8-a9d7-cd8e43227be7.md) · *ft*
 - [Bulgaria joins Eurozone despite pro-Russian disinformation](fa899392-404b-4510-b3fc-b868be67875e.md) · *markets*
 - [Warren Buffett hands over Berkshire Hathaway’s reins to Greg Abel](790b3a97-9ec3-4403-aaa8-ac518a2694a9.md) · *ft*
+- [Zohran Mamdani to press ahead with tax rises for New York City millionaires](8b748372-df61-460a-99fe-2cc163fd85dd.md) · *ft*
 - [Transcript: As digital scams surge, who’s responsible?](d7650e82-9f36-4b54-9a89-86b5c899d209.md) · *martin-wolf*
 - [About 40 people killed in Swiss ski resort fire, police say](b2cd91db-1b7b-422f-9d8c-5908a5a1a44b.md) · *ft*
 - [Trump’s momentous second year](5d82c2ef-f7d1-406a-9e0d-c031c23c3448.md) · *ft-view*
+- [The plot against London](8d1fa35e-8606-469d-8083-a97f3072aa35.md) · *ft*
+- [The surprising hobbies of CEOs](bdbd194c-9fc7-4dde-99ae-dfc83424578b.md) · *ft*
 - [Small boat migrant arrivals jump by 13% to 41,000 in 2025](2af2f80a-dd26-4039-857b-c1e775dcfa2a.md) · *ft*
 - [Peter Hujar’s Day film review — Ben Whishaw fascinates as photographer in a marvel of minimalist simplicity](aae0b4ea-61a3-4c0c-8084-f4930e8d6857.md) · *ft*
 - [Song Sung Blue film review — Hugh Jackman leads sweet tribute to a Neil Diamond tribute act](0e144440-10bd-44e5-a168-0fcff331646c.md) · *ft*
@@ -33,4 +43,8 @@
 - [Chelsea FC manager Enzo Maresca leaves after breakdown in relations with owners](5bdda8e3-353f-4d88-bb61-15e0deaf2843.md) · *ft*
 - [Iran offers to sell advanced weapons systems for crypto](d1ceb1a4-3493-4776-ae22-c94d76dc478f.md) · *technology*
 - [Business trends, wild cards and companies to watch in 2026](c2832e0f-d858-4479-b341-def386e5cf0d.md) · *technology*
+- [US retreats from Donald Trump’s Italian pasta tariffs](670b11be-83a6-4d1e-83b7-91e65afea514.md) · *ft*
+- [Six transporting scents for the home](ae4aa9d1-4622-4224-b742-9cdb16f2d794.md) · *ft*
+- [Several people killed after Iranian protests turn violent](4b7d0361-2fbb-4382-aa59-91594b75c7dd.md) · *ft*
 - [From Behind the Money: Private equity’s push into Japan](0d6f8227-08ab-400f-9535-d59c66d4b95e.md) · *ft*
+- [Zohran Mamdani’s inauguration speech raises expectations for a ‘new era’ in New York](00798589-da82-454a-9730-6b4460035a1a.md) · *ft*

@@ -1,33 +1,52 @@
 # 2025-11-14
 
-130 articles · [November 2025](../README.md)
+182 articles · [November 2025](../README.md)
 
+- [FT Crossword: Number 18,213](608a313a-0cd3-42e8-850e-ddc62a970f98.md) · *ft*
 - [One in four to pay UK higher rate of tax if thresholds stay frozen, research shows](d2e7abe5-cbf4-4e80-85d4-4663efcf7f5c.md) · *ft*
 - [Letter: We’ve been warned: every school in China teaches AI](452dc772-b833-4ce5-b8cf-5345d09466bf.md) · *ft*
 - [Letter: A charity brings together those bereaved by conflict](c2b7b79f-e143-4eb2-ae76-21577c245f50.md) · *ft*
+- [Letter: If cryptocurrency is under attack, I say ‘bring it on’](cc89591f-5aa5-4516-ab39-deef3f38c340.md) · *ft*
 - [Letter: How Latin America avoids a fossil fuel fiscal cliff edge](3af0963a-6a6a-40d2-9771-7d81458bdd10.md) · *ft*
 - [Letter: Perhaps we can take a cue from chimps’ behaviour](d03d6933-1725-4456-8a25-65d3fee2a510.md) · *ft*
+- [Letter: EU nation states should be more powerful, not less](0c2b028d-4466-4be0-bcc6-c549bd95d5e6.md) · *martin-wolf*
+- [Letter: Little wonder this sort of socialism fell out of favour](97b73739-e73d-4cf6-8cce-b3041303560b.md) · *martin-wolf*
+- [Letter: Europe’s courts are asking the right question of oil companies](d4f3aa20-2948-4721-8e8b-cae4150c68bd.md) · *ft*
 - [UK economy growth stagnates](bce5bd4c-b549-48a0-91f1-1d0feaa42a4e.md) · *ft*
 - [India’s private sector wants government to spend more](edb8e097-d15f-4b5b-bc9c-9f9e55c08ecd.md) · *ft*
+- [Xi Jinping’s purge of military officers raises doubts about China’s readiness for war](f61c20db-91fc-4404-b89c-e4ba79eedd73.md) · *ft*
 - [China investment falls by most since the pandemic](9800f4d5-375e-4651-94b1-05b443865714.md) · *ft*
+- [My Favourite Pieces: the vintage watches that strike a chord for Aly & AJ](c057bf02-667f-4235-bc94-9f60b3f8de13.md) · *ft*
 - [Silver’s growth brings back ethical questions that tarnish its shine](d3f09252-92bb-42cf-bfa6-ac521d1a9e26.md) · *markets*
 - [How golf became a long game for luxury brands](7bd50983-0d12-4b41-9005-c3320e0c5cde.md) · *ft*
 - [Burlington Arcade raises its game for watch and jewellery collectors](4cb1e919-d430-406d-b7b9-38972a293451.md) · *ft*
 - [The art of adornment: jewellery that gave women a voice](4f7a458e-a8f9-4ec7-b294-c80f5584a344.md) · *ft*
+- [Engagement ring style beats tradition when popping the question](e4218827-359c-49ab-92e4-fbe34ad4545b.md) · *ft*
 - [How costume jewellery became a statement for the times](66dd64b7-f161-44b5-9e4e-607a3def4f88.md) · *ft*
+- [Deconstructed watch: Girard-Perregaux Laureato Fifty](9dbb4d82-03eb-4b63-b871-155376e40389.md) · *ft*
 - [Talent shines through: meet the diamond dealers turned jewellers](49846d4f-d775-4c2b-a4fc-455296e4a7eb.md) · *ft*
 - [Ukrainian jewellers forge network to guard heritage and nurture future](cab202af-2025-48fd-b173-dc494b68424c.md) · *ft*
 - [Elephants go from strength to strength in jewellery collections](385cee7a-8ae5-4881-b8eb-24455ec10a1a.md) · *ft*
 - [How bangle watches became a growth engine for brands](c39f1fec-c702-4c02-9082-079da2f3d987.md) · *ft*
+- [Rocking up: the rise of gemstone tours](8214a966-a3b9-4064-afd6-130dc134a996.md) · *ft*
 - [Tiffany banks on a monster hit with latest film cameo](7e6150c5-e16c-4abb-868f-9d516da7fa7d.md) · *ft*
 - [Semi-fine jewellery offers silver lining to gold surge](76d5346b-a1db-433c-8b49-c5a072a4018e.md) · *markets*
 - [Jewellery auction boom continues as pool of buyers widens](f52cb523-f648-4111-940f-27e171e2bc5d.md) · *ft*
+- [Fabergé’s Russian owner hatches plan to revive brand](b3ff4e78-f6e6-42eb-87b6-c61f763d11f7.md) · *ft*
 - [Watchmakers dial into Dubai to regain impetus](c8f18fc7-b2d0-47e7-b8e1-fb688b9eb6bd.md) · *ft*
 - [US stocks steady after global tech rout](fa9b11c5-187e-449c-b227-a75c56d1a152.md) · *equities*
 - [The limits of monetary policy, with Agustín Carstens](29bd0602-8677-4cc1-9419-599971a72f62.md) · *ft*
+- [British chemicals empire Ineos feels the squeeze](a66b36f4-341e-4a07-9ebe-c357c0a96c90.md) · *ft*
+- [On a slow train across Mongolia](4cb118cb-5669-43c9-95b5-298b058617dc.md) · *ft*
 - [The militias seeking to fight Israel’s shadow war in Gaza](b983cefb-7383-4582-8681-93eb453d5e83.md) · *ft*
+- [BlackRock moves to take on hedge fund giants](02010201-e939-443b-bdad-f389ce9b6b26.md) · *markets*
 - [High energy prices weigh on UK’s shift to low-emission steelmaking](5ac9285d-baae-4775-bd71-333d85edb8a0.md) · *markets*
 - [Gas deflates momentum of European heat pump rollout](3527ddec-dde7-4ee4-865b-efe8ffa0ab35.md) · *ft*
+- [Rustic folk furniture for chic urban homes](281e79db-bc24-414d-b84b-d70ed42b6e62.md) · *ft*
+- [China’s secretive gold purchases help fuel record rally](b77a95b0-ee74-4bde-b11f-32ee0fe03cd8.md) · *markets*
+- [US electric vehicle sales slow as Trump champions petrol](2f0c4108-9663-484d-8199-43572452374f.md) · *ft*
+- [The law firm, the hedge fund and the fights behind a £36bn lawsuit](56663be9-9f08-4aaf-abfb-b9846e402636.md) · *ft*
+- [Thea Scognamiglio talks taste](463c4f9c-d8d7-45aa-8bbb-e6d55e4e1e40.md) · *ft*
 - [Football investors face gruelling second half](ddda91bd-403f-4942-86dc-f5ab52074293.md) · *lex*
 - [Why would cutting the cash Isa limit hit mortgages?](1c0de135-b3f6-4116-9911-a9a90aca7867.md) · *ft*
 - [It is time for a rethink on board tenure](c6467b26-b2f7-4e2b-9fec-2fb22d39be4b.md) · *markets*
@@ -42,17 +61,25 @@
 - [Generali boss seeks to seal legacy as pressure mounts](150e1ce7-30cb-4d4e-955b-028c4a194e9e.md) · *ft*
 - [Domino’s turns to fried chicken as chief says Britain nearing peak pizza](23c2f1ac-ea3b-4d17-a222-db5a7ed7dbb7.md) · *ft*
 - [Man Group plans to cut London jobs and move some roles to Bulgaria](a7fabe11-510d-4164-8465-39170078cb79.md) · *ft*
+- [UK government considers linking rail fare rises to lower rate of inflation](769bb9c0-d8d1-41a7-8bf0-bb319a46df69.md) · *ft*
 - [TotalEnergies chief backs outlook of extended life for oil and gas use as ‘reality’](4ca942fe-a61c-476d-b3d8-0c44be72a0fa.md) · *markets*
+- [Fanatics explores launch of prediction market with Crypto.com](c1985617-1330-49c4-ae50-9fae3a673288.md) · *ft*
 - [In charts: Is the NHS on the ‘road to recovery’?](72bd88d9-fb5d-4f7e-8c34-47ca509994d8.md) · *ft*
+- [Young adults are growing increasingly economically dislocated](bd61b6e2-d455-4f90-a5e3-648f30f0afc6.md) · *ft*
 - [‘He’s played a blinder’: How Wes Streeting won the week](2ed8de20-c367-406c-8560-6c752cf0aa65.md) · *ft*
 - [Scotland to pay borrowing premium in £1.5bn bond market push](a03b4c0c-3810-4a2e-8289-421ed1ac711b.md) · *markets*
 - [Oracle hit hard in Wall Street’s tech sell-off over its huge AI bet](583e9391-bdd0-433e-91e0-b1b93038d51e.md) · *equities*
+- [Epstein: Leon Black and Lawrence Summers’ mutual friend](34db1105-cd30-4eb2-b316-f794bcc93fdb.md) · *markets*
 - [Transcript: British chemicals empire Ineos feels the squeeze](eeaf0384-3147-4a71-94ca-7552ac85bf27.md) · *ft*
+- [Transcript: The limits of monetary policy, with Agustín Carstens](4f8bb847-8b28-44b6-afe3-4a6873ab7a01.md) · *martin-wolf*
 - [FTAV’s further reading](a2c7dcd7-4d20-45c5-8552-85c35aa7bc2e.md) · *alphaville*
 - [EU invests more in ‘traditional’ weapons development than drones and AI](5d93bbcb-492e-491c-b81a-8e8b490d6107.md) · *technology*
 - [The bond market crashes the AI party](cf8374dc-63b2-41b8-b780-7b7bfb96adb1.md) · *unhedged*
 - [Cartier owner predicts US will soon lower punitive Swiss tariffs](6604fe8c-126a-474f-9f1c-5c6a48769ebf.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](005f6b11-12d8-4f1b-a790-1f6facbfbd24.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](09d6b469-d027-4105-8235-3f91d205eecf.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](0c6b2299-bb1b-4cd9-9be8-421c1bd3bab0.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](0e8f633f-6436-4359-b340-2555601374bf.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](168c9c04-3150-4c3f-ba89-b665a8556a45.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](1b816ecc-3451-4028-8fac-11f849a22454.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](1cd51b22-c71e-420a-bd37-ac574c104058.md) · *ft*
@@ -64,17 +91,25 @@
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](5cfe1a5e-f72a-4b02-b200-7300c2fc4123.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](64b268a1-d113-4e88-ac5e-7aa66566a275.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](6e4d898e-0ec5-4f4f-8204-aa3035b40fdc.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](7265c3d9-7bd5-434c-bd3b-25ff8ce31837.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](7a1fdb2b-ebae-405e-8df8-f1f3b0845e7f.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](8461950b-fb40-4c2c-a02e-08eaf40d1c9c.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](8b8f3fa6-cf31-42b7-8786-521afbe2f352.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](951fe2d4-ef4d-48d3-9497-47189f22f371.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](9a984880-178e-4ea2-9427-548d5373bdc3.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](a29f7d80-d042-49e1-9f04-e1b63bd1a54c.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](a29fdde9-7c4f-4b60-a950-6087ab6ac820.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](a44ca584-5bdb-43f9-b3eb-0fd944a09399.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](abb5bced-2d36-4ade-befb-4b1bb33b6c0e.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](abfe8e95-e7c2-4bcd-bd72-b5fe03e9481d.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](ada24c26-6e2d-4f26-886d-70110a36a77a.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](ae69e32c-0f96-4982-a63c-9a70b83c1362.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](b95872de-c556-4e00-82be-90fb963b8d91.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](c545d02b-c4b0-4c3a-ae25-a7d91a93a792.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](d03382fe-f3b2-44e2-a0c5-d00fb882d16c.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](d54e92fb-356b-45f5-b9da-c0ade7105fe3.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](d70386b9-16d8-4de5-9373-b3b8fb55fe35.md) · *ft*
+- [UK politics as it happened — Gilts sell off on tax plan U-turn](e08b6d7d-10c7-4c85-b83a-602a0abb18bc.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](e180a0fe-3bdf-4ad4-b93a-1251ffe6e373.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](e9bdfa39-d4a6-435e-b44c-4cdb1b147395.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](ea51a665-34a2-4d16-a927-42423e1716f7.md) · *ft*
@@ -84,8 +119,12 @@
 - [The tax-efficient wheels of British government](6f552efe-1ecd-4d28-aaf7-8302f4df9964.md) · *alphaville*
 - [Japan enlists drones and ex-soldiers to battle surge in bear attacks](06226b2f-b577-4263-a0c3-f72d8ed64c76.md) · *ft*
 - [Budget U-turn hammers UK competitiveness](1cea98c0-be92-4e17-bfa1-dd97057aa481.md) · *ft*
+- [John Thornhill – my love letter to Burgundy](9faf1a45-ae33-44c2-aae4-fbb94fbd40f5.md) · *ft*
+- [The strange, seductive home of Harland Miller](a23281d5-e8ff-434c-bf8b-4e8f726852fc.md) · *ft*
+- [BHP found liable over Mariana dam disaster](5023c95a-883a-428f-8339-d04df89ce3bf.md) · *ft*
 - [Siemens Energy lifts profit outlook on data centre and gas turbine demand](1f71be86-cad7-421a-a13b-70b3b2880e6e.md) · *ft*
 - [Rachel Reeves scraps Budget tax raid on partnerships](3b99301c-3a66-4592-8bde-ab763ec0e453.md) · *ft*
+- [Russian drones and missiles strike Kyiv in big air attack on Ukraine](99aa1a82-d723-44fe-b914-98794c078374.md) · *ft*
 - [Communist and far-right leaders vie for Chile’s presidency](16999c6f-8ee5-41ad-be40-9514ab649867.md) · *ft*
 - [Should we just give up now it’s winter?](2ca119ef-8f5a-40ce-aa09-ca4e1a0bedf5.md) · *ft*
 - [Joy Crookes and Imran Perretta: the best of British-Bangladeshi](e87d3a86-cfbc-4dde-a920-a9a012ce80db.md) · *ft*
@@ -93,9 +132,11 @@
 - [Jaguar Land Rover posts heavy loss after devastating cyber attack](5dcdb550-45d7-4c38-864b-e6ace8c05ef7.md) · *ft*
 - [Celebrated or penalised? Employers confuse staff over AI rules](67f05d7d-8b9c-4467-b94b-cf43b51089cb.md) · *technology*
 - [Word Circle Number 84](aadc7b0b-d53c-4f36-888f-fc27b064db56.md) · *ft*
+- [Binary Puzzle Number 84](5d872ab6-c0ae-459d-922f-624924a1ad92.md) · *ft*
 - [Mini Crossword Number 84](250d9874-719b-41d7-a845-35713b4ee05d.md) · *ft*
 - [FT Weekend Quiz: Hoplites, Venti and Patrol Craft Fast](5cff2a3a-a496-414d-afd2-006b2e85c344.md) · *ft*
 - [FT Weekend Quiz solutions](accd8c37-0fa2-485b-9309-9f379ad9c2f0.md) · *ft*
+- [Has Aspen reached peak chic?](f9febaa9-d198-42d9-9155-62c649c17260.md) · *ft*
 - [FT Weekend Magazine Crossword Number 768](cf10ac80-ff02-4942-8a6e-995b10840355.md) · *ft*
 - [Fossil fuels in the spotlight at COP30](97dda5a5-0dc6-4adf-a88a-643c9265ab73.md) · *markets*
 - [Pulse — visceral tales from a bleak rural existence](0adbcbd7-8007-49a1-98c4-0c47c5d41012.md) · *ft*
@@ -103,8 +144,10 @@
 - [Introducing The Almighty Bond Cat: a beautiful way to wear and carry an Almighty Cat that loves bonds](f684bc71-aa30-4360-95c6-6c1f3d09fa62.md) · *alphaville*
 - [Walmart chief Doug McMillon ends reign at world’s largest retailer](8c26f0e4-6f7a-4ab0-9e07-5f2188bf21ae.md) · *ft*
 - [Of Tether, Cantor, and Satoshi statue soft-power diplomacy . . .](57dd63c5-4633-4c10-ba76-aea3a82d26b3.md) · *alphaville*
+- [The meaning of the US shutdown](18df2484-e2d2-4c6d-9232-4488c5b50f3b.md) · *ft*
 - [Meloni’s government eyes Italian family gold in hunt for budget funds](2cda31af-1a6d-496f-91a4-9f6581d5d72d.md) · *markets*
 - [US has reached a trade deal with Switzerland, say officials](0c44d7fe-0ff1-49e8-8568-8fcb8d694f8c.md) · *ft*
+- [Is Starmer’s leadership on the line?](d5ac81ac-ffce-4718-a67d-169b29d9dbaa.md) · *ft*
 - [The government’s latest reversal shows that Labour has no plan](31f4875e-5a73-4f24-828c-891b4bab67c2.md) · *ft*
 - [Single fault at Thames Water works could imperil London’s supply](97e41a5c-4cf2-4205-9878-6c75949b92be.md) · *ft*
 - [Trump’s $1bn BBC threat isn’t about the law — it’s political theatre](98e67f61-93cc-4959-b456-f55785de077f.md) · *ft*
@@ -114,21 +157,30 @@
 - [Gunvor’s $22bn gamble: how Torbjörn Törnqvist’s Russia deal collapsed](7e185bb3-c500-472c-a6f6-c952bd3332a9.md) · *markets*
 - [18 stylish buys to add some fizz to the party](4d7b0fad-11f1-4001-962a-1e93c570fe2a.md) · *ft*
 - [Communication breakdown](9e23cc2d-61bf-43e4-814d-59098ea056c4.md) · *ft*
+- [Nationwide pledges to keep all its UK branches open until 2030](70fbe02e-2131-4c4e-a080-b8b3c6c68d33.md) · *markets*
+- [Directors’ Deals: Hikma Pharma director eyes recovery](8a606f26-0c2c-4039-9e1d-6b81d5142d5c.md) · *ft*
 - [White House memo claims Alibaba is helping Chinese military target US](30fb83a0-8cb9-4805-b5d2-19b5ef510043.md) · *technology*
 - [Stockpickers: Applied Nutrition, Oxford Instruments, Vodafone](a9f2a970-7a08-4bf0-b6b8-fbe4f2670f34.md) · *ft*
 - [US Department of Justice to probe Bill Clinton and JPMorgan ties to Epstein](c641e1e6-b6af-4bb7-9ea3-49962bc5514a.md) · *ft*
 - [Labour has shredded its claim to competence](31286d89-6b3d-4b2e-8fdd-80ed4ab1283f.md) · *ft-view*
 - [Tether eyes €1bn funding deal with AI robotics start-up Neura](a96098ca-3893-4608-85fa-d84790e3c374.md) · *technology*
 - [Who’s funding Silicon Valley’s data-centre dream? It might be you.](30162671-4366-40af-9519-1a02c3f1e1f5.md) · *lex*
+- [‘Their credibility has been shot to pieces’: Labour MPs turn on Starmer and Reeves](6ad59920-47dd-4793-a26f-f0f097c2b171.md) · *ft*
 - [How did fiscal forecasts affect Reeves’ income tax U-turn?](be8ac483-0214-4baa-8b25-a0ae654d573a.md) · *ft*
 - [UK borrowing costs jump as investors lose faith in Reeves’ Budget](1d2b6b1d-44e3-47cf-b009-8dde14a23557.md) · *markets*
 - [The soaring price of a steak](779851b3-4d56-4b90-baf1-851097c1ec88.md) · *markets*
+- [Maga fractures over far-right interview](738eafe1-de0f-425d-b3e5-83f7f0e08e79.md) · *ft*
 - [Transcript: Is Starmer’s leadership on the line?](ffa3d3de-c5b1-479d-ba45-4a33e511f207.md) · *ft*
+- [UK to reduce settlement rights for many asylum seekers](b6231397-eed6-483a-b28b-ee03cc9720a2.md) · *ft*
 - [Berkshire Hathaway reveals $4.3bn stake in Alphabet as it trims Apple holdings](67ec2682-a2be-4660-85b2-a786f396c4d5.md) · *equities*
 - [US clears the way for bids for Lukoil’s international business](91fb83ca-b7e9-4384-8b67-b4298dbc30b0.md) · *markets*
 - [Letter: Raincoat salesman recalls China’s empty railways](0ffad772-dd65-4589-ac37-ce6804a61681.md) · *ft*
+- [Letter: An American’s view of Britain’s public utilities](51fa54eb-f375-4aae-956d-b4aa1c913173.md) · *ft*
+- [Letter: A doctor’s ‘fit note’ farrago](5d4b53f0-8edd-409b-b930-1d70a6e3a27c.md) · *ft*
 - [Donald Trump cuts agricultural tariffs in bid to bring down grocery prices](fb0b7ab5-b9a4-4eb1-9dc1-b87a5a87c592.md) · *ft*
 - [Best of Letters 2025: How a future champ packed a punch at school](50edc59a-9f9a-4b05-b360-cd7515ea50b7.md) · *ft*
 - [Letter: Russia’s obduracy was familiar to Bismarck too](7148db79-beac-480c-8293-f61ff73cf107.md) · *ft*
 - [Letter: Neom — the product of a mind divorced from reality?](4ba60f59-6d4b-4545-9a4b-ba189b18e7dc.md) · *ft*
+- [Letter: Cornish impasto?](bf646b64-84d9-4357-ae90-1f66c58b25d4.md) · *ft*
+- [Letter: Why Nevada is powerless to prevent history repeating itself](67d4f914-7d92-4009-ae03-4fc6e3df4061.md) · *ft*
 - [New York Fed convened meeting with Wall Street firms over key lending facility](395f92e2-85f2-45f7-b140-5ee9ac689bc3.md) · *markets*

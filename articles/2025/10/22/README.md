@@ -1,6 +1,6 @@
 # 2025-10-22
 
-109 articles · [October 2025](../README.md)
+117 articles · [October 2025](../README.md)
 
 - [Letter: Cross-party MEPs call for Russian reparations loan](bf9c760a-b187-48b7-bd24-ca367cc90891.md) · *ft*
 - [Letter: The contradiction at the heart of the green transition](c2a7f81f-ed3a-494a-807c-a9e5e7902820.md) · *ft*
@@ -10,10 +10,12 @@
 - [Slowdown hits Big Tobacco in Asia’s cigarette stronghold](ea4cfbd0-6a4f-433e-901e-0054c28862bf.md) · *ft*
 - [Toxic Legacy, Ep. 1: Silent Danger](18091612-436b-4f6e-9ed1-f0da6e6a9bbb.md) · *ft*
 - [Can the world’s largest listed hedge fund rebound?](1a99c53b-df0c-434f-b5f9-988c71789992.md) · *markets*
+- [South Africans question future of Black empowerment policies](cfaee34e-4019-412d-a2ef-e769da6d7f45.md) · *ft*
 - [Mission to Mars: Bad science fiction](d0d7112d-a6ed-49e4-97c0-04a060dbabc2.md) · *technology*
 - [Flying cars will lift Chinese EV maker’s image more than its profits](46881ba1-efaf-4a4f-a64d-5cf819266e98.md) · *lex*
 - [Inside Oklo: the $20bn nuclear start-up without any revenue](cdf09f0e-d673-41f4-8faa-fe795a2b872e.md) · *technology*
 - [Ted Leonsis of Monumental Sports & Entertainment: Taking the regional route to global growth](fa82cbf8-4d36-4173-b4ee-ea70bcd190ce.md) · *ft*
+- [Iran’s energy crisis forces attempt to shift from oil to solar](17303661-8417-46c1-9bad-5bb1fd4b8ada.md) · *ft*
 - [Could UK property tax reform take the fun out of dinner-party chat?](a4dce831-212e-446b-a5a2-c72ce009158d.md) · *ft*
 - [Abu Dhabi’s competition for the global rich takes a new form: divorce law](f6bd971e-eab9-4b5b-86a4-434f67bfaaa8.md) · *ft*
 - [Style secrets of the Roman woman](fad7377d-4469-433e-8968-bee7752e12d4.md) · *ft*
@@ -28,6 +30,8 @@
 - [Treasury expected to close tax loophole used by Shein](f432a943-cbd0-4184-8fa0-2e3d2d32cbae.md) · *ft*
 - [Hedge fund Lone Pine launches long-term fund to combat market volatility](51fcc9b8-3af7-45c5-a111-758d44f73358.md) · *markets*
 - [Transcript: Toxic Legacy — Episode 1, Silent Danger](f1a2951a-bfed-44b7-96bc-05db6c50d5ba.md) · *ft*
+- [Are we witnessing the slow death of the art gallery?](e409d508-ddda-4fd7-a658-e70af43e32be.md) · *ft*
+- [Advent International explores $2bn sale of Parfums de Marly business](3c4b47a4-9ea0-4586-9cdf-bbb2eadacfd5.md) · *markets*
 - [US and Qatar issue energy and trade threats to EU over climate rules](05ecdd19-a779-4b69-8609-c7f04ca49314.md) · *ft*
 - [London gold association calls for city to revive plans for futures contract](1722102c-29dd-4173-9981-daa322ddb124.md) · *markets*
 - [What bet should business make on the Arctic?](38a701df-cf4c-4e8d-aa05-b81f4d96bc0b.md) · *ft*
@@ -52,6 +56,7 @@
 - [UK inflation unexpectedly holds steady at 3.8% in September](aa0e8c7c-848c-40cc-a818-efd3ad40fffd.md) · *ft*
 - [Federal Reserve to keep cutting but pace depends on labour market weakness](40bc3644-cba3-4765-b116-22c8fab3d644.md) · *ft*
 - [Barclays suffers £110mn hit from Tricolor collapse as bank’s profits fall](6c364f69-c217-48f7-afc5-f6d346245c1b.md) · *ft*
+- [Hermès boosted by strong demand for Birkin and Kelly handbags](e9290290-bf63-48cb-94a9-539b8b6377b1.md) · *ft*
 - [Heineken sales hit by falling demand for beer](b20c2339-a982-456e-9384-d84728839571.md) · *ft*
 - [Positive UK inflation surprise raises possibility of a November cut](7b63627a-880a-4d0d-945d-39481d1673c0.md) · *ft*
 - [FTAV’s further reading](4769a839-f989-4478-9d38-e9007ccdd0d8.md) · *alphaville*
@@ -64,6 +69,7 @@
 - [Second chair candidate pulls out of UK grooming gang inquiry](7cd0e685-d36c-4f5f-9798-c8390e5fbeaf.md) · *ft*
 - [Would you share your top holiday tips with us?](ff951602-2f64-4d31-a5a7-548b6c96591d.md) · *ft*
 - [In the age of AI, what should your kids study at university?](24332e6e-513e-489e-adc3-9527449a4027.md) · *technology*
+- [Russia launches strikes across Ukraine after Trump-Putin meeting cancelled](1eef1df3-0da0-4e17-9073-085d178003d9.md) · *ft*
 - [How employers can prevent AI ‘work slop’](88245052-1e68-41e1-9678-fcbbc5889e93.md) · *technology*
 - [European equity markets are working better than you might think](1182c054-de38-4e74-b906-fd154404ee63.md) · *equities*
 - [Keir Starmer is underselling his green energy strategy](eccc749b-0b2a-407c-8839-0368c95e4d4b.md) · *ft*
@@ -71,11 +77,13 @@
 - [Politics not tech makes the world go round](519a7fc9-5ccf-493e-876c-0656c8f00cd4.md) · *technology*
 - [Safe Space theatre review — meaty debut takes on campus politics](d4d807aa-b3d6-4922-bff6-53e37d8b7646.md) · *ft*
 - [NatWest and Lloyds scale back new lending to broadband challengers](f5d66def-6943-480e-bb90-6f5bc714718d.md) · *ft*
+- [Prosperity Through Growth — a not so cunning plan to put Britain back on track](7ad40c1d-de69-4595-9194-3f39f042d17f.md) · *ft*
 - [The grossly underestimated hedge fund bid for Treasuries](e149afbd-5090-4482-b872-3585446cd1ce.md) · *alphaville*
 - [Australia is rethinking its climate doomsday](4482d611-072d-4e0b-8387-d2696b81b8f4.md) · *ft*
 - [Why is Rachel Reeves targeting the tax affairs of professionals?](dd061da9-a612-449c-a489-a952d9c3a5b0.md) · *ft*
 - [UK aims to fast-track third runway at Heathrow](39ca2b76-b0bb-4a48-a7b3-8a264b77d6dd.md) · *ft*
 - [Barclays deserves more credit for its two-headed turnaround](37ac3b6b-24fa-44a4-a086-e42ead30e0db.md) · *lex*
+- [Migrant deported to France under ‘one in, one out’ deal returns to UK](f4ad0c29-e082-4ba9-8737-2b2005ff970b.md) · *ft*
 - [Google and Apple face stricter UK rules on mobile platforms](2c19c17a-b184-4e05-95de-2274a7f1ca76.md) · *technology*
 - [Greece arrests suspects posing as farmers to tap EU funds](8c346b82-4068-4c4e-acba-d7971b14f733.md) · *ft*
 - [Israel must allow UN to provide aid in Gaza, says ICJ](dc24bba9-e291-4340-b8f8-0c33ce7e7dd2.md) · *ft*

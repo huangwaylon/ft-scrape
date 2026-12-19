@@ -1,7 +1,8 @@
 # 2025-12-13
 
-42 articles · [December 2025](../README.md)
+59 articles · [December 2025](../README.md)
 
+- [FT Crossword: Number 18,238](e020394b-cd71-4ffd-8378-69845a959306.md) · *ft*
 - [FT Crossword: Polymath number 1,365](c3ad64e6-88e8-4fab-a191-981920dad133.md) · *ft*
 - [Sterling’s slide against euro pushes up cost of continental ski trips](4a2befd4-3d18-45ee-b7b4-ab8094fedd4e.md) · *ft*
 - [US lawmakers question basis for allowing sale of Nvidia H200 chips to China](16472de4-f901-4e37-9181-f3656a260cf1.md) · *technology*
@@ -13,25 +14,34 @@
 - [Letter: Autism sufferers face stark levels of under-diagnosis](a07574a9-d8da-4ffd-85e9-944018d28367.md) · *ft*
 - [Letter: Ireland’s Tidy Towns slogan](11fb0df2-4519-42a7-a947-320cecc1d6a9.md) · *ft*
 - [Letter: A novel that swaps cosy Oxford for Paris embassy](1a4c807c-7310-48dc-8f9a-6fa03c861da9.md) · *ft*
+- [Letter: Connecting with nature sometimes is about the words we use](652d1557-71ab-43fa-9694-3f8ce38d4e71.md) · *gillian-tett*
 - [Australian users flock to new platforms after social media ban for under-16s](c901bac6-6b7f-4e7b-85e3-93df19f9270b.md) · *technology*
 - [Regulators intervene over Euronext’s plans for ETF settlement](57ad7a1e-246a-4a21-bc9d-1bf9c21b659c.md) · *equities*
 - [Move over monogram: personalised homewares now tell a story](9c0b7354-4a0d-4fef-aa76-165d8b065c19.md) · *ft*
 - [HTSI editor’s letter: how to give it this holiday season](84cf6926-baff-4be3-b3d2-efe33b5496a7.md) · *ft*
+- [Director Joachim Trier: ‘You meet artists who have this inability to live’](02ed5dc5-2775-40c4-a482-125c32e329c4.md) · *ft*
 - [Lessons from my own Traitorish experiment](37301f20-9dd1-43e3-958c-28dbf1c4da65.md) · *ft*
 - [London’s private members’ club scene is growing. Just don’t call them clubs](6aad433d-822d-4dc0-b4f7-777b84a69eea.md) · *technology*
+- [Ishkar, a London hub for Afghan crafts](17579553-aceb-4fa9-8599-4216aa9c18c0.md) · *ft*
+- [How to cultivate the next generation of opera buffs](26d14f62-9e22-4fbb-89d3-f01f017cdcaf.md) · *ft*
 - [Green Knowe, the house that inspired a children’s classic](e3569630-f753-4a35-9126-5f1c01d333c4.md) · *ft*
 - [Deer Valley celebrates the ‘largest ski resort expansion in history’ — but can it keep its cachet?](1c12b8ae-b572-46e0-ac93-0b44ffe9a898.md) · *ft*
+- [The best strong and sweet wines for Christmas 2025](ad791e33-0e07-4e23-84a2-60fff1ce845b.md) · *ft*
 - [The small gestures that connect us](39f7eebb-5670-4f86-a159-7a6d3b753068.md) · *ft*
 - [Why did horror game Horses frighten the censors?](8bd03d5d-3389-4775-8dfa-1e52dc9018e4.md) · *ft*
 - [A restaurant that restored my faith in tasting menus — Jay Rayner visits Vetch in Liverpool](3c4ba9b7-e81e-4f48-ad36-31e7356e512a.md) · *ft*
 - [Four unexpected weekend breaks to book for 2026](e8865edc-4b65-46fe-b178-7b106dfdc315.md) · *ft*
+- [It’s Christmas, so party like it's the 1990s](e737f0a8-2b0e-4a60-b14c-1a3ed2e5acfe.md) · *ft*
 - [Jamie Lee Curtis: ‘My gift is that I have a joy of life’](2ba79a23-2813-43f6-8ca4-dbdc3bccefc6.md) · *ft*
 - [Is there an AI bubble and will it pop next year?](21f59bee-8747-4a44-b992-336ef4c5157f.md) · *equities*
 - [Could America win the AI race but lose the war?](12581344-6e37-45a0-a9d5-e3d6a9f8d9ba.md) · *technology*
 - [The bench](cd595e6d-2a5c-4a80-bb28-a792a391b512.md) · *ft*
 - [Is now really a good time to start investing?](d823a957-fe25-4f26-8a46-f9f4221a2bb8.md) · *ft*
+- [Iran raises petrol prices as sanctions force costly imports](b06edc17-6055-4b1c-aa9b-7fb067c5cd5d.md) · *markets*
+- [Bonus season might see traders lose out again](d7c1ed6c-7075-4184-aada-8a9cafbfe3f2.md) · *ft*
 - [LinkedIn and the great gender swap](7a20ee85-bb4e-4204-9416-a3d1a9de1cd8.md) · *technology*
 - [How redefining special needs rocked education](8252a3bf-f3a5-4cbf-baeb-237a8d5b022b.md) · *ft*
+- [Terrific performances light up The Playboy of the Western World — review](bae3adf2-0d8e-45ca-b60f-3d8d1868c90c.md) · *ft*
 - [Machado’s risky gambit in escaping Venezuela and relying on Trump](b3919653-d8f6-4a57-a503-92753078c840.md) · *ft*
 - [Taxes take the shine off pubs’ festive narrative](3d2bce2b-6208-4d3f-9be7-23f9210fa2aa.md) · *lex*
 - [Jailed for gene-editing, a notorious scientist is not done yet](139928f5-2d71-4784-bfaa-bd80183a5cfc.md) · *ft*
@@ -39,8 +49,15 @@
 - [Rubio is not alone in going to war over fonts](f337cc68-dc64-4191-b504-b6a46f09a7ce.md) · *ft*
 - [Apollo took bearish software view with bets against corporate debt](137bfe82-3e52-418b-9d4f-930978b2532e.md) · *technology*
 - [Transcript: US uses private data to track immigrants](a35cda08-cd6a-410c-a913-d4dcbb05dad1.md) · *ft*
+- [Greece’s Eurozone presidency marks big turnaround from era of crisis](a7aa4991-efab-41f1-902b-670a88f7bc7d.md) · *ft*
+- [‘Monumental betrayal’: Fifa’s controversial World Cup ticket pricing strategy](b6ecfeab-46a7-4027-a5fc-9d38f28bc411.md) · *ft*
 - [Chart of the Week: The fashionably late Federal Reserve](1602193f-c807-4394-aa22-a750aaf7450a.md) · *unhedged*
 - [Transatlantic rupture](2f0ad717-2f2c-4940-acfe-b93b75976ffa.md) · *ft*
+- [Mark Carney’s fossil fuel pivot bewilders climate experts and business leaders](e5a0fe37-4d36-489b-95ce-9467ed02efe8.md) · *markets*
+- [More than 9mn US borrowers miss student loan payments as delinquencies rise](b6ca2ab2-2d3a-40d7-9a61-12a6fda0625d.md) · *ft*
+- [Coca-Cola holds last-ditch talks in bid to salvage Costa Coffee sale](3e42ec97-7922-4d6c-a5f9-d9f3bb59f917.md) · *markets*
+- [Belarus frees Nobel laureate after US lifts potash sanctions](b344814e-4725-4924-9871-b3170d74d1ef.md) · *ft*
+- [Hamas accuses Israel of sabotaging ceasefire after commander is targeted](07181074-5c6f-417a-8723-e221a1cb5afa.md) · *ft*
 - [Two US soldiers and a civilian killed in Syria](51f72b21-acce-4993-835d-3b3e656948fd.md) · *ft*
 - [The downfall of Do Kwon](6d6c88c6-b26c-45b3-bc99-98211af55504.md) · *alphaville*
 - [Elite college sports group nears $500mn private capital deal](591042d5-3067-4b8c-9e54-5fb734bfd4f2.md) · *ft*

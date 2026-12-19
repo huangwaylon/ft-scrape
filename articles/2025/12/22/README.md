@@ -1,45 +1,71 @@
 # 2025-12-22
 
-41 articles · [December 2025](../README.md)
+67 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,246](77752ef4-2bc6-4dbb-a736-1878ce7068b8.md) · *ft*
+- [Letter: Tackling poverty is a chicken and egg problem](25effe21-2163-4d5a-8605-0c5a4ad77b3e.md) · *ft*
 - [Letter: Whale oil or fossil fuels — both are catastrophes](97fba304-8a2c-48f8-8a6a-daac680ff2f3.md) · *ft*
 - [Letter: EU Digital Networks Act is test case for single market](1269347c-7fc9-41e9-814c-2cc9ae092ad1.md) · *ft*
 - [Letter: ‘Doppelgänger’ economies don’t capture Brexit reality](73e4949b-044c-411f-8bf2-3852be3c4a56.md) · *martin-wolf*
+- [Letter: Something missing in this account of origins of fire](04befce4-9b18-466c-9e93-5bbe8538c37a.md) · *ft*
 - [Letter: What an apt name for Meta’s new AI model!](5555173a-4bc6-4a8c-9234-8471400b2ef3.md) · *ft*
 - [Letter: The minimum wage has been a UK policy success](48304932-9ae7-4acc-bc6e-d600a87a7a25.md) · *ft*
+- [Letter: The moral hazard of investing in Russia](691d32ee-d85f-4dea-9327-c6b206888cc3.md) · *ft*
+- [Japan official warns on yen’s ‘sudden’ weakness](992d0372-d856-4496-8df1-ee1a0ca4329a.md) · *markets*
+- [Gotta have faith? Spiritual practices offer refuge to City workers](69ab2271-5554-442d-9708-fd5991125930.md) · *ft*
 - [Tech Tonic: Defying death](db86efe0-902d-446c-878d-68b374cc6edf.md) · *ft*
+- [Happy K-shaped Christmas](1b027a90-bc27-464e-a32e-eaae2a7d1f4f.md) · *ft*
+- [How one private equity group’s deals show risks of firms selling to themselves](69bd2bea-4f52-4f7b-9ece-89133e4964e6.md) · *markets*
+- [UAE’s Jewish community lies low in wake of Gaza war](0b1f67ce-ad88-4c7c-b8c0-64906592f967.md) · *ft*
 - [The stock market winners and losers of 2025](0f5daafb-ac66-48f4-85cb-ebf63369ef66.md) · *equities*
 - [London’s best new restaurants of 2025](d2ffc108-3cd5-4dd9-9dc1-e34a2eb195d4.md) · *ft*
 - [Diary of a garden rescue: Patrick Grant heads to the blacksmith](0b271695-094e-46d6-8eb8-95ab8c4e7641.md) · *ft*
+- [China uses green tech dominance to take early lead in clean fuels race](77283ccf-5a50-41e1-b6b9-9741ac3e7309.md) · *markets*
+- [How ‘Made in Britain’ became cool again for heritage clothing brands](1e0aac70-87c8-454b-8c1e-3278871deb1c.md) · *ft*
 - [Is Switzerland losing its place in the world?](3e04ace0-f16a-4d6b-b910-4f037e2ccfb4.md) · *ft*
+- [We need a plan to leverage my success](8c6d0318-929e-44d3-9708-6b194671a458.md) · *ft*
 - [BoE alternative scenarios failing to bring clarity to rates policy, economists warn](71cb3860-55c4-4271-b65a-ac0ae0faa0b9.md) · *ft*
 - [Europe’s banks turn to private equity for M&A without tears](31ea0d4b-59d8-45dc-8875-fc07761fce3c.md) · *lex*
+- [Milei’s ‘chainsaw’ minister pushes major reforms for 2026](533ea1d7-76d2-494b-a852-fedfd6d513ee.md) · *ft*
 - [US mortgage lenders insure against artificial intelligence screening errors](9317776f-c7fb-4798-86f2-8edd1fba9274.md) · *technology*
+- [Year in a Word: Remigration](1ce85b17-eb4b-4c7e-aca2-d0de3536edfc.md) · *ft*
+- [How upbeat battlefield briefings are fuelling Vladimir Putin’s confidence](06e0b154-1f15-412d-99c5-fe6fd715f766.md) · *ft*
 - [What David Ellison can learn from a hostile bid battle of his father](b06b03e4-4ee1-4cb8-9f9b-bd300b94ba29.md) · *technology*
 - [Binance allowed suspicious accounts to operate even after 2023 US plea agreement](5d8af345-d593-47b1-85ae-758ee60e9a89.md) · *markets*
+- [Michael Payne on power, politics and the making of modern sport](cb484a73-103c-4251-91fe-79b772c5486f.md) · *ft*
 - [Apollo cuts risk and stockpiles cash in preparation for market turmoil](b315e80e-9e8a-4693-b860-bf87574cfa36.md) · *markets*
+- [Ministers set to lay out details for ‘Northern Powerhouse’ rail scheme in new year](d62f766a-3302-44f0-895f-aef83d21957b.md) · *ft*
 - [UK cannot ignore deep-sea threat from Russia, head of Navy warns](3518c4c2-4589-4d25-b4bd-6f5608c0720a.md) · *ft*
 - [Hawkish Fed overtones not expected to last long into 2026](f70b31fb-8a81-4c69-920c-03254c5df67e.md) · *ft*
 - [The best of FT Alphaville, 2025 edition](c5e120cd-494e-4eef-a620-35fed8d62d27.md) · *alphaville*
 - [The asset management year in review](3f616958-4719-485c-9757-4d909327b193.md) · *ft*
 - [The year in review (part one)](ddf7aef6-b466-40f5-b456-5618a703cffc.md) · *unhedged*
+- [Coty hires P&G veteran as executive chair in leadership overhaul](4ec28f4d-4536-4809-801f-4a067209e303.md) · *ft*
+- [Trump’s new special envoy says Greenland should be part of US](8c0eddd7-e88f-4c96-9c32-d50cb7bb5899.md) · *ft*
 - [North Sea operator Harbour Energy buys Gulf of Mexico oil company LLOG for $3.2bn](b19202d2-c0e0-4d24-aa2d-4cde9220f303.md) · *markets*
 - [Russian general killed in Moscow car bomb](2976e516-262b-4ac8-b99d-b2c7cc93ef95.md) · *ft*
 - [China hits EU dairy industry with levies of up to 42.7%](02f13379-a996-4849-a597-7be95c4beadd.md) · *ft*
 - [Gold and silver hit record highs on geopolitical tensions](99899de1-bb19-4a5b-8432-cbd8009c55e3.md) · *markets*
 - [Don’t forget the other hostile bid battle in US media](74bf1cdb-c9d5-44a8-81c8-adbcb546913a.md) · *lex*
+- [The chicest coffee-table books of the year](00cbb584-4d14-48fe-ac1f-f8b544a0adb0.md) · *ft*
 - [James MacMillan’s Christmas Oratorio — a spiritual journey filled with emotion](6e165219-7582-42ba-8dc1-e649df235e43.md) · *ft*
 - [When F Scott Fitzgerald’s Christmas wish came true](dfe8f1fe-bf38-45e9-8f47-5ba64eaab3ff.md) · *ft*
+- [The EU’s old protectionist instinct outweighs its new geopolitical ambition](5b19a8c8-d2b8-428f-9116-4a201430f0c5.md) · *ft*
 - [When We Are Married theatre review — JB Priestley’s classic comedy gets an exemplary revival](8e61d040-6a2d-414a-8153-ba4e5b49be7f.md) · *ft*
 - [Pink Floyd reunite two sections of ‘Shine On You Crazy Diamond’ for a masterpiece of epic proportions](13b10460-1eb1-4bee-b7a2-905d94b35919.md) · *ft*
 - [Larry Ellison gives $40bn personal backing to Warner Bros Discovery bid](4df74892-456a-47aa-a80f-77d1360571a2.md) · *ft*
 - [HSBC hires former Citi executive who clashed with Andy Sieg](733ab6c2-e5b8-4daa-8bb8-153a9b8250b6.md) · *ft*
+- [UK to ban boiling lobsters alive as animal welfare standards tightened](8b0796ac-70db-4a4d-8da6-ef9921469b76.md) · *ft*
 - [Middle powers face a new age of uncertainty](9fb8a447-5693-4316-9041-7955b241591d.md) · *ft*
+- [US halts offshore wind projects, citing national security concerns](fedb8762-8ae1-4b20-99d5-7167d39d9bab.md) · *ft*
+- [Nelson Peltz’s Trian and General Catalyst lead $7.4bn takeover of Janus Henderson](f1af79d9-6fa0-4191-916e-06a3aaed459e.md) · *markets*
 - [Social media is taking us back to the Salem witch trials](73028419-e054-4a5b-818e-80cded847d45.md) · *technology*
 - [Bowie: The Final Act is a sketchy and unfocused affair — film review](318e0e3d-35b7-4056-9e67-1ac542ab728d.md) · *ft*
+- [Global Chess League targets international audience](0dd2ed2c-d8cf-4368-b484-f5e2c9d72921.md) · *ft*
+- [The seamy side of Westminster, then and now — the best new books on politics](dd0f7f68-5ba6-4fd8-b902-39a9a65853a2.md) · *ft*
 - [Alphabet agrees to buy Intersect for $4.75bn](1fefa00c-408f-4b46-a54e-44b95fc21630.md) · *technology*
 - [The year of the tariff](774e7180-48b6-4813-969d-845462f5838f.md) · *ft*
 - [Britain’s bargain takeover market](9cd7aa77-8eaa-4f63-8e34-7835b620a6ad.md) · *ft-view*
 - [Canada names Mark Wiseman as US ambassador](657f1736-8d19-4707-a8a2-fcdd4d3ed271.md) · *ft*
+- [FirstFT: AI debt boom pushes US corporate bond sales close to record](70f73ce9-8f44-4aca-8ce1-9fe4a1b1a29b.md) · *ft*
 - [UK exporters increasingly dissatisfied with EU trade terms, survey finds](b3d32e58-fbc8-415e-8c96-2c2a0a680f99.md) · *ft*

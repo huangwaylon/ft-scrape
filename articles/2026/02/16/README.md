@@ -1,32 +1,77 @@
 # 2026-02-16
 
-28 articles · [February 2026](../README.md)
+73 articles · [February 2026](../README.md)
 
+- [FT Crossword: Number 18,295](b79fdf0c-989d-4711-9bcd-ad3d58a6ec42.md) · *ft*
 - [OpenAI hires OpenClaw founder Peter Steinberger](45b172e6-df8c-41a7-bba9-3e21e361d3aa.md) · *technology*
+- [Letter: European steel will need a new production model](ee145fd6-5605-49c2-ab04-30e65c6271b4.md) · *ft*
+- [Letter: What would Socrates make of our world?](01a81eb4-a942-41a1-a3d4-d7e8d696eaaf.md) · *ft*
+- [Letter: An odd NHS policy, in this age of vaccine hesitancy](45d215cd-be54-41f7-9ef7-5385043f4187.md) · *ft*
+- [Letter: Hypocrisy: the handmaiden of liberal democracy](d4d7d2e3-03a0-422e-b2ed-c090cd5c1ec5.md) · *ft*
+- [Letter: Come the next crisis, don’t say you weren’t warned](1a348b80-ed38-4100-b7c3-4e7b73f98c5e.md) · *ft*
+- [Letter: How the Attlee government ran such big fiscal surpluses](202f5102-1253-43dc-b495-8573a200321f.md) · *ft*
+- [Letter: The risks in Nestlé’s strategic overhaul](c987833a-6a4a-4956-bb59-c9382781455c.md) · *ft*
+- [Letter: Human fertility’s chicken-and-egg conundrum](c0055549-e15d-4837-b97b-c3c962b8f08a.md) · *martin-wolf*
+- [Intermittent fasting no better than dieting, study finds](788e6852-8acc-44df-acbc-ecff3afe6459.md) · *ft*
+- [How China could win the geopolitical game by default](9784d307-f0d0-4c1e-b81a-0f89b426c1dc.md) · *ft*
 - [KPMG partner fined over using AI to pass AI test](c30ded60-bece-45e0-981d-653e1e3e9818.md) · *technology*
+- [Being retired shouldn’t mean working for free](ad99be3e-aa2e-4de5-b6bc-8684058f1c30.md) · *ft*
 - [Are Anthropic’s new AI work tools game-changing for professionals?](92dfd571-8d34-42f1-8be8-dce126998e37.md) · *technology*
+- [Charting the course: the MBA in data](a5c945cb-39eb-4526-ba0b-e5b4f5d68e5f.md) · *ft*
+- [Study advice: how to rise above MBA pressure](255885bb-6e56-45be-9c10-9958060b92ce.md) · *ft*
+- [What can MBA students learn from a wilderness trek?](e667c79d-6f32-498c-966c-8c7af4bde685.md) · *ft*
+- [Why teaching business ethics matters more than ever](03c6ff74-85d6-4e02-bc49-f8ce659fe3df.md) · *ft*
+- [How to find the right MBA](ee0905f0-ddd7-4711-a043-f2450fa2bc8c.md) · *ft*
 - [Business schools search for clear AI guidelines](3659b953-8a3a-4e13-b322-c973a545b836.md) · *technology*
+- [Transcript: What’s with Wall Street’s weird sell-offs?](fb04dc57-8ead-49f2-80db-18a27d33c986.md) · *ft*
 - [What’s with Wall Street’s weird selloffs?](bc629ad9-c5a1-471c-8a47-ed9fdf6d2ba4.md) · *equities*
+- [Are we killing birds with kindness?](e240e04b-f556-4b94-b524-22739f17bdc1.md) · *ft*
+- [The Glucose Goddess’s guide to Paris’s best savoury breakfasts](e6309f93-3277-4c3b-91c9-08db9706768e.md) · *ft*
+- [US carmakers spooked by Chinese rivals gaining foothold in America](6192e7c1-2b0c-4a63-b66d-a23e6ba8c9e6.md) · *ft*
+- [The LA fires changed these artists’ lives — a year later, they’re still dealing with the fallout](b88121c8-f04f-45b1-9c22-e4514b8d4e89.md) · *ft*
+- [A fallen Indian tech star and the hunt for its missing millions](cd202eb4-c06a-4932-8328-2ddd3cc0c175.md) · *ft*
 - [This time really could be different on jobs](298a38bb-4cc1-44f3-bd62-6aff25d58b94.md) · *markets*
+- [UK food industry warns of problems with EU exports deal](611f6b72-8d93-4d5d-9970-9078773d0edc.md) · *ft*
 - [Dollar weakness unlikely to trigger reaction from global central banks](dd9138ba-b746-493a-99f8-ad3dc0888398.md) · *markets*
 - [Soaring gold price forces vaults to reduce insurance cover](c5160af2-3a59-41a2-9948-84566019f4f4.md) · *markets*
+- [US offshore wind farms try to withstand the force of Trump’s wrath](2674c939-fbe4-4e30-ab46-da038c533e57.md) · *ft*
 - [Schroders sells out to US rival](7d0d3c62-2b0e-4f7b-86e9-312e0323c565.md) · *markets*
 - [The 1,000 tonnes of uranium in the crosshairs of Isis](11f4bbdf-51ed-4ac4-80fb-1d6872f1abc6.md) · *markets*
 - [Getir founders sue Mubadala for $700mn over break-up of assets](64729378-9a91-4c4f-bd4c-f51fd9b78b1f.md) · *technology*
 - [Student loans show that hard policy choices will only get harder](131f0e09-88ed-4597-8408-e76a50e36618.md) · *martin-wolf*
 - [EU cross-border banking deals jump to highest since 2008 crisis](cef569ea-f8ed-4a5d-89d5-d9f1865c854a.md) · *markets*
+- [UK overseas aid cuts to outstrip those of Trump administration](ad52bf6c-e63e-4913-a7be-26d0a5045da0.md) · *ft*
+- [US scientists gear up for next battle over funding cuts](ebb4a80d-d561-4612-9043-8d581190c819.md) · *ft*
+- [Boardroom pay deserves a rethink](4f40f3fe-43b3-42bd-bcb7-e36e42df55c7.md) · *ft*
 - [Germany vows more defence tech funding after backlash over tanks](62f4a0f7-ffc9-49c8-b1e5-649703018dd1.md) · *technology*
 - [FTAV’s further reading](a1b32762-4a64-4470-99f1-8bbdeb2efd47.md) · *alphaville*
 - [Warsh’s war on the Fed balance sheet](9b0c3d50-f397-4879-9161-75d0042370c1.md) · *alphaville*
+- [Fractured US relationship muddles EU-Nato ties](462d2d1c-4748-415f-88c7-6da1f041a8b9.md) · *ft*
+- [School politics class: Starmer too ‘weak’ to sack Streeting, prime minister’s allies admit](513ef9bc-0baf-4a36-b059-f5ae30065c36.md) · *ft*
+- [Trade is now about strategic survival](cbfd9e57-7957-4413-a5c4-4884554a6377.md) · *ft*
+- [In a time of war, UK must not starve the BBC](3ebf9301-94c9-4a14-92f8-643450f3bbc1.md) · *ft*
 - [Will Chinese ‘involution’ do to robots and AI what it’s already done to EVs?](d47fc46a-12fb-4f2e-8bf5-e97b68dbecf0.md) · *alphaville*
+- [Marco Rubio says Viktor Orbán’s leadership is ‘essential’ to US interests](929c5c6f-b98a-42ce-84d0-844f2e10df29.md) · *ft*
 - [UK proposes audit changes to attract Chinese listings](480dc22d-c0d5-40f6-a0b9-5a5809e50d0b.md) · *markets*
+- [Bashing Trump’s tariffs is slowly becoming a bipartisan sport](7b7223c3-1890-42fe-a1ec-6dfc22507032.md) · *ft*
 - [Fund managers take most bearish stance on dollar for a decade](18a8c7e6-c3d5-4f57-ad0f-58463ede2bd2.md) · *markets*
+- [Chess: Carlsen beats Caruana to win Freestyle crown, his 21st world title](4d5d74c9-5a39-47fd-a2f7-d655f829ad72.md) · *ft*
 - [Carillion’s ex-CEO drops challenge to his fine for misleading investors](ee7d9153-26ef-4d7a-8a40-d7a24f875c5d.md) · *markets*
+- [Iran launches naval drills as tensions with US rise](d5877afe-78e0-4c8c-953d-9de8c0bf66da.md) · *ft*
 - [Souping up data centres could give industrial firms an extra AI boost](2a92d031-9b29-47b5-b001-50bde4c5dcf8.md) · *lex*
 - [Software group Pinewood plummets after AI sell-off scuppers £575mn deal](438b5e5e-7a4e-4add-b68b-927837bc2269.md) · *markets*
+- [Starmer cancels plans to delay 30 local council elections in England](fb82b59a-7ebb-40f2-ac88-da9dfd31dbbe.md) · *ft*
 - [And the FTAV charts quiz winner is…](b62ed01b-580c-4b47-b13f-4dc8322a1162.md) · *alphaville*
+- [Africa needs its own credit rating agency](0671e4f5-e0d3-47e3-ad7c-509b9e785687.md) · *ft*
 - [It’s time for the great and mostly pointless yearly analyst bake-off](adeb9e6b-aa2b-48e7-9b3c-86fb921fe639.md) · *lex*
+- [Everything you thought about the US labour market is wrong](2422f480-4530-492b-9485-b35cc8090c94.md) · *ft*
+- [Shadowlands — Hugh Bonneville is a lovestruck CS Lewis in poignant West End revival](8d97790f-df25-4cbf-90c9-61e9d4b7ba95.md) · *ft*
+- [Inside America’s Next Top Model — a grisly reckoning with 2000s reality television](006cfa58-a257-40b4-9c03-5d727442cb58.md) · *ft*
+- [Rosebank Industries vows to keep London listing as it explores $3bn in US deals](4ad820e9-7bfb-4b97-aee4-1e4cd4861310.md) · *ft*
+- [Hapag-Lloyd to buy Israel’s Zim in $4.2bn shipping deal](2db23fd8-de86-4a70-81f0-c30d59e074db.md) · *ft*
 - [Federal Reserve set to loosen US bank rules in attempt to boost mortgage lending](b36ca89c-39d6-47b6-9f62-0389ec8dda9d.md) · *markets*
 - [Europe’s path to security without the US](3a33572c-3ec2-4024-942b-f73399add9d6.md) · *ft-view*
+- [Keir Starmer says Britain needs to ‘go faster’ on defence spending](67f849a6-6cba-490b-bd41-a78225c462bc.md) · *ft*
 - [Brussels to tie EV subsidies to 70% local content rule](02beec7f-9c29-4743-8041-ea5685fa0ae0.md) · *markets*
 - [World’s largest miner BHP profits from pivot towards copper](40d04677-2137-465c-a7c5-4b82a3e51a83.md) · *markets*
+- [Thomas Pritzker steps down as Hyatt executive chair over Epstein ties](83c61aea-9e5d-482f-bf41-e4b89518c5ec.md) · *ft*

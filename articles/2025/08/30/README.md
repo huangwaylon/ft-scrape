@@ -1,6 +1,6 @@
 # 2025-08-30
 
-44 articles · [August 2025](../README.md)
+46 articles · [August 2025](../README.md)
 
 - [Xi Jinping to host Vladimir Putin and Narendra Modi as China presents rival front to US](58bf303e-ff10-442b-a527-dc61ba6c7eca.md) · *ft*
 - [Why are UK borrowing costs so high?](372c13ed-c5ad-4dda-a98e-6474cb37c55f.md) · *markets*
@@ -9,6 +9,7 @@
 - [Cyborgs, rotting fish and meat suits — did this artist see the future?](275e2eb1-b2e7-47a1-9fda-cbb870bb6b87.md) · *ft*
 - [Frieze Seoul 2025](0c20ad48-a00e-4fc1-a1ad-8bf57564a068.md) · *ft*
 - [How an Indian farmers’ dairy co-op outpaced global giants](d697cd57-e091-4d16-8cc6-787b8bb2e221.md) · *markets*
+- [The crafted home: the chicest of historic wallpaper recreations](0d734ef8-e79c-44f8-be64-417ebd69b0de.md) · *ft*
 - [Pulitzer-winning composer Julia Wolfe: ‘Music is a fountain of youth’](53d27e1e-199d-438b-a6c3-9ac0772d1b82.md) · *ft*
 - [The luminous (and exceedingly rare) beauty of the Korean moon jar](71623a54-bf58-4e72-a759-50e5c56a520f.md) · *ft*
 - [Hiking this national park feels like an escape to another universe](c7081757-896f-4f0c-8ceb-b8911dd2cca1.md) · *ft*
@@ -26,6 +27,7 @@
 - [Why bad bitcoin treasuries could make the best investments](f448ba4f-3012-4acc-b331-0ebdc1b016ee.md) · *lex*
 - [Jerry Adler, actor, 1929-2025](c3b9dfba-81d0-420e-b9da-26170c0e3b6e.md) · *ft*
 - [Hilton Als on Jean Rhys and other stories](84613419-999d-4fac-add1-11b57102b7cb.md) · *ft*
+- [An uncertain inheritance](e13fe039-b662-4135-b48e-8668df10d7f9.md) · *ft*
 - [John Malone held talks with Rupert Murdoch over Warner Bros-Fox merger](3a32fdcb-1248-4721-8269-2867dc5e4d78.md) · *ft*
 - [The Argentine junta, the crusading lawyer and the imposter](2971a0e7-a4b2-4f19-bdc9-732b0778320c.md) · *ft*
 - [Is it worth taking tennis lessons after age 55?](f6f3faa6-fbdc-4594-ac74-33a0ad01ec9b.md) · *ft*

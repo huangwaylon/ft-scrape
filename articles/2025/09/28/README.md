@@ -1,6 +1,6 @@
 # 2025-09-28
 
-41 articles · [September 2025](../README.md)
+43 articles · [September 2025](../README.md)
 
 - [AI could give Silicon Valley financiers a run for their money](7314c8de-98f3-4e65-83e6-b31a358bf4bc.md) · *lex*
 - [Free employee shares make a perk of collective ownership](fe6c75db-6a1f-4bba-b7c7-5e7967a3a55c.md) · *equities*
@@ -28,6 +28,7 @@
 - [No, the UK has not reached ‘peak graduate’](3df3b02a-6998-40f6-95a2-5b39248629b2.md) · *ft*
 - [Why CEOs are right to stick close to Trump](84f20ed4-cb0a-4b90-b0e1-e714a29b3d16.md) · *ft*
 - [Pro-EU party wins Moldova’s parliamentary election](cde1886e-36ed-465e-8c49-ec69994c450c.md) · *ft*
+- [Donald Trump and Benjamin Netanyahu set for crunch talks over new Gaza peace plan](c0486141-e24f-42fc-a38c-59fa06fedddc.md) · *ft*
 - [Spain has become Europe’s standout economy](643a6a5d-f5af-464c-86c3-0fe5396d707e.md) · *ft-view*
 - [Turning the page, the Italian way](c533932c-e94a-47ae-b250-4a7c2d7f2c52.md) · *ft*
 - [‘Moral hazard’ warning after £1.5bn government loan guarantee for JLR](27e5eedd-6780-4d61-ab24-4be240792a20.md) · *technology*
@@ -39,6 +40,7 @@
 - [New York mayor Eric Adams abandons re-election bid](50bd0194-3ef0-4525-9468-d264619bf7bd.md) · *ft*
 - [Democracy activist Nathan Law denied entry to Singapore](45f05168-5447-4b31-833a-61761e4560a5.md) · *ft*
 - [Rachel Reeves signals Budget tax rises, saying ‘world has changed’](8600718c-e06b-4e79-abb6-7397c9fbcd48.md) · *ft*
+- [UK youth jobs guarantee may reach just one in 20 of those not in training or work](aed9feef-b0c5-40c6-8515-1b6fc7ace635.md) · *ft*
 - [FirstFT: Donald Trump to hold crunch talks to avoid a government shutdown](91168203-d887-4fc2-9e3f-6743fc41afa1.md) · *ft*
 - [FT Crossword: Number 18,173](3b0eac32-371d-42c8-a09e-02ae8a088377.md) · *ft*
 - [European defence tech investor gets boost as geopolitical tensions persist](34900327-5af5-4e9c-8520-fcc8a7ed0db9.md) · *technology*
