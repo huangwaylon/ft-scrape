@@ -1,52 +1,85 @@
 # 2026-12-01
 
-69 articles · [December 2026](../README.md)
+112 articles · [December 2026](../README.md)
 
 - [The UK’s Department for Work and Pensions breached by AI-enabled cyber attack](1203ed84-3e9f-4f1f-b363-8e3232760f6c.md) · *ft*
+- [Emirati diplomat reignites campaign for UN chief](38af56fe-6067-4e45-abd5-ae3eb1690e42.md) · *ft*
+- [North Korea’s Kim Jong Un and China’s Xi Jinping pledge to deepen ties](f8c9d39f-16be-40b3-bcea-dacb1d17d706.md) · *ft*
 - [AI hacking is pushing up costs for companies, warns Bain Capital boss](b7d51eaa-f297-4199-a68c-03ac1b1d112e.md) · *markets*
+- [Narendra Modi’s government pushes for a bigger parliament](f6a3a5f3-ebcb-41af-88c3-736fa716db2b.md) · *ft*
 - [Anthropic discovers theoretical way to solve complex maths used in encryption](525a1f3d-6348-4b15-8f0f-d36919c108e7.md) · *technology*
 - [Letter: Kindergarten linguists](c87b017a-0f3e-4bdd-a647-64eec76b1109.md) · *ft*
 - [Letter: China car market’s next test is to build customer loyalty](749ce7f3-55a6-44b4-a18f-afba15a4f450.md) · *ft*
+- [Letter: End the energy price cap, as it no longer protects the vulnerable](043a8073-e2d8-4daa-97dd-588385ffbbc3.md) · *ft*
 - [Cyprus challenges established shipping hubs as maritime sector grows](2835a473-0575-484e-b82a-48872011ecfc.md) · *ft*
+- [Clouds lift for Cyprus tourism seeking year-round appeal](d5cbf885-1004-48b1-b834-3cba337fe60d.md) · *ft*
+- [Cyprus tech boom faces test of talent and retention](93df7ca3-4b9f-4dc3-ae31-1460e5585bea.md) · *ft*
+- [Cyprus’s economic revival faces familiar obstacles](5e380d1f-6b2d-4d2e-940f-1a4b995fadd2.md) · *ft*
 - [Cyprus gas production in sight after 20-year wait](ec873545-023e-431b-89ed-2c8336f4282a.md) · *markets*
 - [AI boom boosts South Korea’s annual exports to $1tn for first time](bf82d588-e242-433a-a6cd-bad504bd8eb8.md) · *technology*
+- [Business schools target Europe’s competitiveness problem](7d611bad-29ec-497c-b020-4ba83bf677ef.md) · *ft*
 - [The age of AI uncertainty](c779f610-4444-4bf6-8fb5-4bd5f021a4cd.md) · *ft*
 - [From Monte Carlo to Macau, casinos will never lose their glamour](b57a3980-9542-47d4-8fee-9c2f9ebab16d.md) · *ft*
 - [Inside Rio Tinto’s big bet on lithium](ae41d056-add8-45ac-a164-3a07e828d7eb.md) · *markets*
+- [Angelica Cheung: ‘Lots of champagne, lots of English festive food, but no turkey’](9e1d6b1b-b563-4d23-91d1-ce66467412f8.md) · *ft*
 - [From marigolds to mistletoe: designer Saloni Lodha’s multifaith holiday traditions](0f9f9a30-9b2a-49a4-b6dc-3a61842e469e.md) · *ft*
+- [Pastry chef Nicola Lamb’s sweet spot between tradition and reinvention](7497542d-66e1-4ae7-be66-1bc0cc4e3068.md) · *ft*
+- [Thom Sweeney founders Luke Sweeney and Thom Whiddett: ‘Giving clothing is the only thing we are OK at’](b91aacd6-d5c6-4f7c-a40a-6b6e723b356d.md) · *ft*
+- [A very London Christmas with Alison Loehnis](c5b1ce02-e5ab-46ae-936c-384cc0c9e584.md) · *ft*
 - [Prince Gyasi: ‘There’s nothing like Christmas in Accra’](f804127d-5936-471f-b979-2f51dd790aec.md) · *ft*
+- [There’s a lot we can learn from the great festive furniture shuffle](52a8f6ab-f12a-4db1-9913-5ea73570a47e.md) · *ft*
 - [Everyday bags for under £800](86bfc8f7-a318-4cbc-ac94-d747b4a236b3.md) · *ft*
 - [Inside Beretta — the gunmaker at 500](8b053372-61d7-4633-8a0e-0d5808533355.md) · *ft*
+- [Onitsuka Tiger’s leap from sneakers to slingbacks](ffe76c3c-df2a-414f-a364-2eab632adf5f.md) · *ft*
 - [The elegant Milanese woman’s guide to Christmas](b07d6a9a-05e9-4144-a867-91e449f8f632.md) · *ft*
 - [How AI became the biggest threat to global finance](2775844a-b8ee-408f-86a4-48e642521202.md) · *markets*
 - [Nscale’s Chinese AI deals face scrutiny amid new US chip controls](29cbb76b-4482-4515-913b-3f0fb090f20f.md) · *technology*
 - [OpenAI investor doubts grow over valuation and cash needs](8426bab7-6a3a-474b-a900-e9cfc3a79b26.md) · *markets*
 - [Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal](f0b8467c-47e3-4588-8d39-3fbba65eb477.md) · *markets*
 - [Asian chip suppliers are more than just one big AI trade](e9f42273-94cd-42a0-a014-38db731aa9cc.md) · *lex*
+- [Why Deutsche Bank’s CEO should not rest easy](d589477c-7108-4827-a6c6-91307e700f79.md) · *ft*
 - [Student housing faces a university challenge](b8dbc3bb-0860-4ad2-ab2c-4b474066dde0.md) · *ft*
+- [Trump is making his tariff wall impossible to dismantle](bb3d3992-33df-416d-bc63-4e610983a55f.md) · *ft*
+- [Is Brad Pitt the last ‘real man’ of movies?](22972854-7f23-40c9-abae-0b7c4f4397a6.md) · *ft*
 - [World’s biggest miners suffer $500bn hit as AI boom fades](88753f9b-75e1-4c0f-8950-257f9863c194.md) · *markets*
 - [Bitcoin investor’s Caribbean enclave to gain sweeping powers](c2e6d3dc-eaae-48ca-96be-a48c2f72c07f.md) · *markets*
 - [OpenAI’s high-stakes fundraising](18f6e7ee-f81c-4373-849f-4edbcf2eab18.md) · *markets*
+- [Short sellers make £160mn in single day on falling UK housebuilder shares](0e25722f-19b6-4a72-8201-fa34f0ebab19.md) · *equities*
 - [Vistry’s £500mn cash call takes it from fixer-upper to money pit](19fd5d98-ec83-4f04-84f6-c37f320ff796.md) · *lex*
 - [France says the US is ready to lower champagne tariffs](2c864a46-d227-40c4-8404-5df95bf0ed0d.md) · *ft*
 - [US approves sweeping overhaul of energy infrastructure development](400d40d1-96b3-442f-ba86-6247f678110e.md) · *markets*
 - [Healey vows to use new European defence bank to fund Britain’s armed forces](d4e89302-3df1-4495-8e41-786714fd12dd.md) · *ft*
+- [Transcript: The age of AI uncertainty](56de5e13-c58a-4abf-abd3-2169f6d5041a.md) · *ft*
+- [Worthwhile Canadian core inflation initiative](9925a7f5-6b8e-42fe-8d37-d0221a12548d.md) · *ft*
 - [Wealth distribution trends are annoyingly messy](9d29ebc7-a545-4b7a-8720-fd628847d4bd.md) · *alphaville*
+- [Von der Leyen enters the fray in bid to strike year-end EU budget deal](475794c9-b5db-4b45-994a-93624d2d7c20.md) · *ft*
 - [FTAV’s further reading](15168183-adbc-4a6f-b661-c6ac4ff90e76.md) · *alphaville*
 - [Kevin Warsh and the ghost of Christmas past](2f6f5cea-7c08-493d-8760-a67393257974.md) · *unhedged*
 - [The mysterious downfall of Shanghai’s party boss](f40035b1-c9ad-4ae5-972f-78a03acb7cd9.md) · *ft*
 - [Struggling housebuilder Crest Nicholson secures extension to debt deadline](43e7ed1e-3d3b-4370-a773-ab90142488a1.md) · *ft*
+- [UK house prices fall for third consecutive month, Nationwide says](1b412371-02e1-4f68-a216-9b327cb11b06.md) · *ft*
+- [Thames Water creditors offer government ‘golden share’ in rescue plan](a42ed141-9fc3-44f7-872e-3c4b523540f5.md) · *ft*
+- [John Healey’s letter to households is symptom of larger malaise](6af89520-5379-46c7-bad3-dfaa28dd14fc.md) · *ft*
+- [Ford to end German car production after 100-year history](0501d9c4-5182-4808-adec-1938ec5d5586.md) · *ft*
 - [Christine Lagarde set to be named World Economic Forum chair](2a4f40ea-c83c-4d00-88de-cb623a999c71.md) · *ft*
+- [Jewish settlers attack West Bank churches](13660d15-7de0-4e40-8333-3722a2799839.md) · *ft*
 - [Donald Trump’s big healthcare cuts begin to bite](27984602-8372-400f-a71f-cd9023f26aa8.md) · *ft*
 - [Why was 2016 the best year for restaurants?](e77c8795-d9da-4941-bf60-cea7ffdf39f8.md) · *ft*
+- [Prada Group changes its name to 1913 Group](af8b2803-bfaf-45e4-90ba-2f45fe721c4f.md) · *ft*
 - [Banks must speed up efforts to protect encryption against quantum threat, says Lloyds boss](7cc65862-fb6b-4a59-9339-d8f97303ce74.md) · *markets*
 - [Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO](399ba199-23f6-4b47-91cf-365ca8e0f923.md) · *markets*
 - [The Realist by David Sacks — the enduring relevance of Hans Morgenthau](0778b335-150f-4f0f-ab8e-dadbf4ab69dd.md) · *ft*
 - [Colombia’s oil and gas revival faces stiff competition](14402232-9c86-42ca-af72-3d43186eafda.md) · *markets*
+- [In charts: How Vox’s anti-immigrant message appealed across Spain](3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f.md) · *ft*
 - [Indonesian sovereign wealth fund’s investment boss steps down suddenly](0ec972ac-6740-472c-9c43-ae7509a5e496.md) · *ft*
+- [Dip in inflation unlikely to deter ECB’s December rate rise](bedff34f-623a-44a4-92be-0f539bc9690a.md) · *ft*
+- [The ghosts that haunted postwar Japan](305959df-dd85-4e8e-99e5-6b3326b39982.md) · *ft*
 - [The real challenge for Pablo Hernández de Cos at ECB](4bcde274-1bca-4e47-b74e-8f04d9646d9b.md) · *markets*
 - [ECB warns Giorgia Meloni’s government over bank tax plans](b2a3df64-4d18-4838-b6c2-ab3b36787892.md) · *ft*
 - [Trump and Huang can’t save each other](3dc57e6d-04e6-4947-a431-d9cf505592e6.md) · *technology*
+- [Un ballo in maschera review — Verdi opera as tongue-in-cheek high drama](a2b1e6de-de07-4932-afe2-216cd89e670f.md) · *ft*
+- [Tories pause candidate selection after Kemi Badenoch ally loses out](b1f7ccc4-745a-497a-95c9-3481d7b9cdae.md) · *ft*
+- [The very thin promise of Heal](c06c7c5f-884e-45db-a723-be63adacee34.md) · *ft*
 - [Jensen Huang says he did not give sensitive information to suspected Chinese spy](b13343d9-0394-4a01-b904-4ac3cb0236a7.md) · *technology*
 - [Russian attack hits UK ambassador’s residence in Kyiv](80f063e7-311d-4253-8e23-77999f8a8084.md) · *ft*
 - [Jensen Huang faces Congress over affair with suspected Chinese spy](82162084-d04c-4b93-999f-0792362e9343.md) · *technology*
@@ -56,13 +89,19 @@
 - [Spain’s next PM vows to leave behind ‘dark years’ of Sánchez](6a749eb1-3abe-4aeb-91ea-098fa0120eae.md) · *ft*
 - [First Citizens Bank strikes it lucky in the post-Thanksgiving bargain hunt](aea3fc74-0e1c-4219-a29c-07ed79a07072.md) · *lex*
 - [‘Andy has gripped this now’: how Burnham learnt to start worrying about AI](017810de-fc54-4459-8bbe-0d81fcd5ffd5.md) · *technology*
+- [UK summons Chinese ambassador over guards’ apparent use of stun guns](c2955d86-143c-471e-8e0a-78293103c9b0.md) · *ft*
+- [Something strange has happened to our spending in Advent](f60003bc-a136-41ff-94d4-70d2786d4ec4.md) · *ft*
 - [The three crucial questions facing Jensen Huang on Capitol Hill](2c0f5414-4a08-4a33-90c2-49c694931f2a.md) · *technology*
 - [The Tories must remember that London doesn’t always lean Labour](6bc44e04-7418-48b3-9a69-8bbf65facb57.md) · *ft*
+- [Chuck Schumer promises ‘economic populism’ agenda as US Senate leader](d39bc5b5-da8e-4fad-9876-1d940b36f434.md) · *ft*
 - [Wes Streeting says UK military procurement relies too much on ‘defence giants’](69d3423d-c26c-4805-8f5e-c15bdad1bbf6.md) · *ft*
+- [Jolts data points to tighter US labour market conditions](9b7897cd-2bd5-4cd2-97f9-c3757b64b84a.md) · *ft*
 - [The Man Who Read Books — solace amid the rubble of Gaza](0430cfb7-bdab-4075-98c9-e0e0490c15aa.md) · *ft*
 - [Air India’s owners to inject $3.5bn into ailing carrier](5f4fcf2c-36b6-48ac-9caf-b67271cc15f2.md) · *ft*
 - [OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says](cb0ed23a-d9df-4e8e-af60-bab004c0f4cc.md) · *technology*
+- [Nuclear threats are not deterring anyone any more](65e7794b-f659-4455-92f2-cbb53e5982dd.md) · *ft*
 - [Jensen Huang is back. But for how long?](ffbc7a2b-c91e-4c79-b33c-f5593ea294f9.md) · *technology*
+- [The Jungle Book review — transporting National Theatre show is full of heart](efa55066-9526-43c6-afb6-533044113993.md) · *ft*
 - [The ‘intelligence explosion’ must be contained](937845f1-0ed8-4ab7-a493-3b91de3141b4.md) · *ft-view*
 - [US borrowing costs rise to highest level in two weeks](f8b93c1d-c545-442e-83ee-8a20b19e60fc.md) · *markets*
 - [California accuses Berkshire truck stop unit of inflating petrol prices](20b1cb0f-9ddf-42fe-9157-350d51481574.md) · *markets*
@@ -70,4 +109,8 @@
 - [Will Kevin Warsh ruin Christmas?](43eaa950-0108-4f72-8279-9c2b9f7f87d4.md) · *markets*
 - [Transcript: Will Kevin Warsh ruin Christmas?](ee3ba72b-1c34-4bba-9289-c1d92fe27459.md) · *ft*
 - [FirstFT: Tributes pour in for Warren Buffett](53126a42-5e35-48bd-915b-4b54f6b67bd6.md) · *ft*
+- [Hizbollah supporters block Beirut’s streets in protest over cabinet ruling](a5f6184d-f8e8-4e69-8269-f4fbc8340adf.md) · *ft*
+- [US baseball shuts down as team owners push for player salary cap](71823af1-a8e8-4fce-a02a-bde8a842e266.md) · *ft*
+- [No threat from suspicious package found at UK-US military base, says MoD](d7efe0f5-1c48-4be9-a1b0-90378bf705b5.md) · *ft*
 - [Warren Buffett, America’s legendary investor, dies at 96](5463b4f8-8a7b-4c5f-88b4-59954944b0a9.md) · *markets*
+- [BoE needs a broader range of experience on rate-setting panel, say economists](a714ef82-d551-4e19-b6a0-61424fbdd78a.md) · *ft*

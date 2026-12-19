@@ -1,9 +1,10 @@
 # 2026-10-21
 
-91 articles · [October 2026](../README.md)
+113 articles · [October 2026](../README.md)
 
 - [Japan sends probe to Martian moon Phobos](ad8d0390-2214-495d-8cdd-0b645eedd020.md) · *ft*
 - [Letter: With AI, bigger is not necessarily better](42a82192-e689-41b7-b083-587d632e8504.md) · *ft*
+- [Letter: Some more suggestions on how to fund social care](36df852f-a9f6-44c5-9a99-dedd6f9aae0e.md) · *ft*
 - [Letter: One irony of parenthood in the capitalist economy](60af9031-2c7c-4497-b189-699d0fc452ff.md) · *ft*
 - [Letter: Europe’s tech dependency is coming home to roost](7286e3c4-f1ca-434b-b401-bdf5f883792f.md) · *ft*
 - [Letter: Indonesia’s forest fire is a rare scientific opportunity](5f2a65d9-e15a-4ea3-b4ce-5f0c87844367.md) · *ft*
@@ -13,6 +14,7 @@
 - [OpenAI ‘agents’ disabled company’s monitoring systems](45fbf130-f82c-465d-bc97-5b18c20fbe27.md) · *technology*
 - [Australian data centre group falls 44% on profit warning](023caf76-40df-485d-8a28-0ff62aa7ec6f.md) · *technology*
 - [In charts: Indonesia’s Prabowo Subianto misses beat on economy](55ea61be-c535-417a-abd1-ee740a8e51af.md) · *ft*
+- [The French Revolution's disastrous money experiment - Part 2](758c7e96-5586-4dcb-bb32-ecf3ac2bf425.md) · *ft*
 - [Israel pushes to restart strikes against Iran](9cc96077-2514-4628-9e42-e3fb97177804.md) · *ft*
 - [The $15bn ‘viral’ AI start-up changing how American doctors treat patients](0ed17b79-47dd-4ad8-8dca-44eb35617edc.md) · *technology*
 - [The big business of personal shopping](ebe39982-d00f-4075-b6e6-e6498d0c90e4.md) · *ft*
@@ -20,16 +22,24 @@
 - [St John’s Wood is raising its head above the parapet](e7d031d6-184d-4638-ab4a-b61bf6c1f270.md) · *ft*
 - [Blenheim Estate faces key decision over plan for Britain’s largest solar farm](acafc875-a151-4559-abc7-ea05efc65c57.md) · *ft*
 - [Paris’s Le Large fails to match the grandeur of its industrial past](15b2e5b6-782a-411e-95ca-1e0d62e57a71.md) · *ft*
+- [The network of rich European families investing to change the system](dbec5f58-a752-4524-9b68-ecf7922a6f44.md) · *ft*
 - [Tottenham architect: Why stadiums are competing with the high street](eea7852b-7a64-4e26-8867-7682c47526a7.md) · *ft*
 - [Crypto exchanges race to offer prediction markets to US customers](a7e3153d-ac45-4756-9961-75b892f337da.md) · *markets*
+- [Jay Lycurgo is leading the field](08921dc9-8cd4-4b1c-83ab-41d6eadcba39.md) · *ft*
+- [The joy of night walking](8bc45ae3-597b-45eb-9394-9286a70c8be0.md) · *ft*
+- [It Gets Worse — Zadie Smith narrates witty Gen-Z sex comedy](bcce00f1-9102-4341-9d93-8d6312ba33fd.md) · *ft*
 - [Netanyahu made plans to restart Iran strikes earlier this month](eb4d1101-45ed-4d03-9beb-42f7c87a58ea.md) · *ft*
+- [How much does it cost to be middle class?](88c86f65-6478-4a43-a438-1968ce515fbc.md) · *ft*
 - [A pre-Budget day guide to Britain’s bad taxes](2b772a7f-a4ef-412c-a96f-100dd9425684.md) · *ft*
 - [Britain cannot build its future by returning to the 1970s](8c0ea73d-dc44-455a-b319-148c09f68e0a.md) · *martin-wolf*
+- [Could Michigan elect America’s first Muslim senator?](a6972433-c303-4ace-affd-cc3ab54a3cf3.md) · *ft*
+- [Castore courts Chinese buyers as sportswear brand’s backers seek exit](c2e56e3f-8dac-4d0a-8a9f-0b370c543c9d.md) · *ft*
 - [Can protein craze bulk up retailer THG’s withered share price?](f01e57a2-8fad-4831-9c98-3e92b032789a.md) · *lex*
 - [EU examines pro-Kremlin disinformation around French riots](d95609cd-1bb9-4995-937b-875277de3a42.md) · *technology*
 - [John Healey to quash visa hopes for wealthy in UK Budget](ef12fcab-5139-4750-b0d5-1f4b6c72086c.md) · *ft*
 - [To replace Starlink, Europe will have to reawaken its animal spirits](dcf3d157-de7d-4b3a-ab6a-115558d6a47b.md) · *lex*
 - [The people shaping the Budget](a744bc1c-98d8-4763-ad23-78e483bbf85f.md) · *ft*
+- [A chance discovery offers hope for coral reefs](7217baf1-8d5c-4bec-9ca8-7285f39c0ce3.md) · *ft*
 - [Stratford moves closer to international rail upgrade with Budget boost](480d1fa9-706d-4366-a76c-f39b1b7398a2.md) · *ft*
 - [Andy Burnham cools on new towns project](f4f711aa-ca65-4441-b311-73eadb3ccc40.md) · *ft*
 - [Climate plans found to lower companies’ borrowing costs](52e341e0-b29c-420a-9427-cf08e9982cc5.md) · *markets*
@@ -39,15 +49,20 @@
 - [Transcript: Israel pushes to restart strikes against Iran](20893fe3-145f-49f2-a06b-f5659294ef70.md) · *ft*
 - [Who’s merging with Weil?](be6fa6df-cea1-4e99-8b8d-5ad5a17a3474.md) · *ft*
 - [FTAV’s further reading](bef7c51e-c07e-4a4a-867c-e792fa5f5186.md) · *alphaville*
+- [World headed for warming of 2.8C as fossil fuel emissions keep rising, UN warns](76bf9a5f-a1f9-4b59-9473-35fe18a7a008.md) · *ft*
+- [Foreign diplomats queue for handshake with EU leaders](b136cc73-cf87-447d-bd9e-4a890273ec0c.md) · *ft*
 - [Small caps: not a great AI hedge](b7e5fa98-0cb5-4eba-b921-26e3a9393199.md) · *unhedged*
 - [Oh OK, we’ll write something about the new Truss book](6d347f2c-b5da-4966-b95d-fd09f2d0960a.md) · *alphaville*
 - [Nscale boss seeks to reassure staff amid AI market fears](9bc15db9-08b4-40f1-b814-24a52eed8ebc.md) · *technology*
+- [UK inflation and borrowing top forecasts in blow to John Healey](443ce2f3-ba36-4dc7-aa0b-a2bc593fa563.md) · *ft*
 - [The Indian mega-refinery drawing Marco Rubio’s interest](e316142e-c315-47d4-89c9-971bad5a6380.md) · *markets*
 - [UK government borrowing rises to £24.5bn ahead of Budget](89322cfb-54cd-4fcd-9ba7-cd7e74382215.md) · *ft*
 - [Are index providers overstepping the mark?](0a892b95-0216-40d9-89a4-e1654b9a3fa2.md) · *equities*
+- [UK September inflation fuels expectations of imminent BoE rate rise](70f1da13-3c33-4881-aaa8-3458c1ba7eaf.md) · *ft*
 - [Don’t underestimate Netflix’s power to flip the script](67a2f314-730b-477b-b52f-f7495394ceec.md) · *lex*
 - [France’s borrowing costs hit 5% for first time since 2002](76f076e4-9db2-4971-8ac9-73d9f39e4876.md) · *markets*
 - [UK’s biggest port operator valued at over £10bn in Australian fund purchase](21d3b4e1-941b-4ad8-8e41-f8fc1864e758.md) · *markets*
+- [Andy Burnham’s North Sea ‘pragmatism’ is no big shift from Keir Starmer’s](36a14179-9c1f-4591-ac3b-970054a19d92.md) · *ft*
 - [EssilorLuxottica’s old-fashioned spectacles offset smart glasses slowdown](a50115a4-dd57-4bc0-8d58-012efb9d28cf.md) · *technology*
 - [National Express owner in talks over £282mn take-private deal](a2c32972-da84-44ff-82cf-d66ae8bc1446.md) · *ft*
 - [Rockets, robots and risk: Elon Musk’s $3.6tn gamble to merge Tesla and SpaceX](e598bbc7-8211-436f-a57e-46c3ae21ac0f.md) · *technology*
@@ -63,14 +78,19 @@
 - [The Havana Syndrome — sonic skulduggery in the new cold war](c5250553-3818-4926-8b47-2dbd1da5dee3.md) · *ft*
 - [Can Britain’s grid make the grade?](7713a613-7b31-4e31-9aeb-0fb2bd03391e.md) · *markets*
 - [The ‘adults in the room’ won’t save you](2773c5ab-1bb6-4110-b6a7-c467b7b89717.md) · *ft*
+- [Ali G has always been far too tragic to be funny](fac83782-508d-4451-abcf-6ae500d20fca.md) · *ft*
 - [Middle East oil exports climb back to prewar levels](509c0ecf-625e-4473-96cf-e249edb7c86e.md) · *markets*
+- [Do memorials belong in train stations?](c647a4d9-bd2d-4758-9482-2e89f7151038.md) · *ft*
 - [Hungary detains Orbán’s former central bank chief](576c025a-b4e2-47d8-88e8-3ac0fcf8e16d.md) · *ft*
+- [Macron hits out at ‘stupid’ Trump remarks about riots in France](57e14c61-a1ac-46ef-8bf2-c40e5286546e.md) · *ft*
 - [Ilford Boy theatre review — a funny, big-hearted coming-of-age play](36d4b992-9b98-4e39-b313-154baa2e5c5c.md) · *ft*
 - [Dangote takes stake in Kenyan pipeline and pledges more ‘aggressive’ energy investment](e3282291-be9a-4c97-8fc8-d43f9297e167.md) · *markets*
+- [Abbott Laboratories to spin off nutrition unit at centre of baby formula lawsuits](7f407bde-ef26-4914-bcbe-baf858bc81d7.md) · *ft*
 - [Andy Burnham plans to cut standing charges from household gas bills](8eda2888-0b63-43c9-80b9-b4b7557374ca.md) · *ft*
 - [Fridge hackers exploited ‘basic security flaws’ at French retailers](89a3b7e8-beee-464b-b398-2709be815982.md) · *technology*
 - [Who’s paying for the AI build-out? Probably you](09f56730-4702-446d-9986-f7c93ffe6bf0.md) · *markets*
 - [Reform reports ITV to police over undercover documentary](3d67dfc3-e17c-4580-9797-a6bfa7256be0.md) · *ft*
+- [Comic duo Ellie & Natasia return for a gleefully daft second series — TV review](9dac9526-c8ef-4f8a-908d-487fc9a898c2.md) · *ft*
 - [Employers finally break the silence on addiction](0e8ddff5-b7e9-47ed-bf0e-75c13ba4e858.md) · *ft*
 - [May We Feed the King — a feast for the senses in a medieval court](15571a39-a8ca-4e06-82b9-075f4018a974.md) · *ft*
 - [Vivek Ramaswamy’s campaign engulfed by controversy over attack ad](93ba5184-e21c-4af2-8121-c92df82a95f3.md) · *ft*
@@ -91,5 +111,7 @@
 - [LSEG agrees to buy credit data specialist Octus for $3.5bn](abe0ee90-b0ad-45c2-95db-93f0663af34b.md) · *ft*
 - [Buyout firm EQT acquires German diagnostics group in €10.8bn deal](5833c24e-3a4b-4242-a8c2-8f9918c4670c.md) · *markets*
 - [China’s drugmakers move into the big league](d3ad59b9-b3fe-4948-8979-4236f2b38c90.md) · *lex*
+- [MI5 tracked NHS founder Bevan for 27 years, files show](aa6d9887-8056-4560-a488-d91bc4b8ba50.md) · *ft*
 - [UK students who graduated in 2024 more likely to be unemployed](bfb6ca00-5deb-4c39-87f0-9dcf055e0ff4.md) · *ft*
 - [Poor-quality degrees ‘tarnish’ reputation of English universities, regulator warns](5fcd5f35-3557-4a5c-8fce-5eaecf286870.md) · *ft*
+- [Is corporate India’s exuberance merited?](cb3a573c-8a41-497a-bc59-59268a65ed37.md) · *ft*

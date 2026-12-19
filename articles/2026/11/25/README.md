@@ -1,13 +1,15 @@
 # 2026-11-25
 
-60 articles · [November 2026](../README.md)
+77 articles · [November 2026](../README.md)
 
 - [AI powers double-digit jump in ‘authorised’ fraud](eb6f11e6-f16a-4a2c-92db-0e4731731018.md) · *technology*
 - [Judge grants bail to OpenAI engineer accused of bugging start-up](95057819-cbcc-407a-83a7-953fb100a837.md) · *technology*
 - [Letter: How to improve the FT business school rankings](c049575b-82db-4979-b097-359760886f88.md) · *ft*
 - [Letter: UK China expertise needs more than trained officials](ee4b2eda-a58a-43be-bcbe-e5621af8a298.md) · *ft*
+- [Letter: Putin will be incentivised to end his war if Kyiv is fully funded](75d9fa3c-61cf-4236-ae73-f555c27766a4.md) · *ft*
 - [US stocks close lower in volatile session as AI trade remains under pressure](705eb84c-801d-4a96-b908-e366511e886a.md) · *markets*
 - [Will the Nvidia fallout kill off Asia’s data centre boom?](e5df32d1-1801-4d81-b2f5-b83e93377c1c.md) · *technology*
+- [The most famous economist you've never heard of](38243255-cc94-4843-bfc4-958009c1295e.md) · *ft*
 - [The tech bros strike back](a9f39daf-718d-46b5-a8b9-41980b8c67c0.md) · *technology*
 - [Creativity at work thrives with a sprinkling of friction](933ae91e-49b5-46dd-8a66-ff3481cb95cb.md) · *technology*
 - [The hidden costs of AI adoption](c845e6a2-76a1-488b-8cdc-89dddb9a5213.md) · *technology*
@@ -18,15 +20,20 @@
 - [How an ex-McKinsey partner reverse engineered a $500bn wealth manager](2a40938d-d3c8-47dd-a5e9-b728b685a5ed.md) · *ft*
 - [Mastering the subtle art of modern negotiation](fa7a228b-071c-4ce6-908a-46b0b535a298.md) · *ft*
 - [Berlin’s playgrounds are better than Berghain](ccd66428-604f-40a2-a2e9-b271d9239a55.md) · *ft*
+- [Boutique El Fenn, an explosion of colour in the Marrakech medina](b79b86de-ecc9-4204-93ba-af464b5e27e6.md) · *ft*
 - [Alexa Chung’s guide to eveningwear](e69c2c51-8ab8-4b8b-a312-75afbb2847a7.md) · *ft*
 - [UK pensions watchdog ‘worried’ over schemes’ exposure to AI sector](9910163e-c103-46b5-8bbe-5a12ab5453e6.md) · *markets*
+- [Peggy Guggenheim in London — mixed pickings from a great shrine to modernism](e9239aca-90a5-480e-9fb3-06e7a8c1bffc.md) · *ft*
 - [Podcast: is friction good for business?](dca095aa-7588-4373-97ff-48723635558c.md) · *ft*
 - [The secretive Iranian cyber unit behind Europe’s freezer hacks](5f3a85ad-e621-4189-bada-989f41702ed9.md) · *technology*
+- [Recipe: The secret to succulent roast chicken](75d4af63-384f-4427-adc9-52bbab68be7b.md) · *ft*
 - [London hedge fund Qube squares up to US rivals in expansion drive](b519698f-6ace-47e9-9cd5-1e18f8fdd71b.md) · *markets*
 - [EU plans €50bn tech fund to close gap with US and China](53d4b629-7ae4-4d63-ac37-e773b1dd3af0.md) · *technology*
 - [AI is not the cure-all for drug development](86cef5ab-ce61-4b50-8511-164aa3e5f499.md) · *technology*
 - [How 156,000 civil service pensions pushed Capita to the brink](faed5022-fed4-4f23-98be-e6a09b3c5820.md) · *ft*
 - [Brussels presses porn sites to introduce tougher age checks](049151e8-f97f-4d63-9a6e-5a6d1fcc9dd8.md) · *technology*
+- [Half of European industrial companies under serious financial stress](c0519775-12ce-4de1-9bff-419562c028df.md) · *ft*
+- [The new ‘awkward squad’: the union chiefs leaning on Burnham](dc67b2bb-4295-4bf0-94b6-d08b1e9876da.md) · *ft*
 - [Elon Musk’s $3.5tn M&A endgame](bb527e98-eb07-4bb1-93e7-39cdbf5a59ff.md) · *ft*
 - [A French crisis would be a threat — and opportunity — for Europe](c72a8e34-13c2-4336-90b1-e59bac95c78b.md) · *martin-wolf*
 - [‘Tech bros strike back’ as Donald Trump rescues Nvidia’s Jensen Huang](a1374617-d3a2-415a-8490-72b164eefc0e.md) · *technology*
@@ -39,9 +46,15 @@
 - [FTAV’s further reading](394b3992-1ef5-453c-a975-b6d985c26cb4.md) · *alphaville*
 - [India as AI play](f3e59769-6b74-4dfc-913a-985286847ff0.md) · *unhedged*
 - [British household energy bills to soar 26% from January](e9dea6f2-dcf8-4ec5-96ec-0415694bf897.md) · *markets*
+- [EasyJet profits tumble 96% after fuel prices soar](8606f7ee-f98b-44f5-ae5a-120b696afca5.md) · *ft*
 - [Britain’s schoolchildren need AI guidance](c94bb595-e83f-45c6-98d6-d09a3183c13b.md) · *technology*
+- [Heathrow seeks to pass on £300mn third runway planning costs to passengers](800abc68-933a-40f5-be6a-3e2f4a55ff88.md) · *ft*
+- [North Korea closes Swiss diplomatic office in row over children’s camp](5b320dc9-ff58-4036-9f84-b4cb66cf9556.md) · *ft*
+- [Nationwide launches 99% mortgage for first-time buyers](f1041850-1ba9-443a-8d9e-76c4c3d1bec9.md) · *ft*
 - [Under the hood of Global Auto Holdings](bdbeeeff-d7d9-4062-bf9f-b37f180485d5.md) · *alphaville*
+- [An $87bn debt gamble tests the limits of the Ellison family fortune](f269760e-e9e4-4bf9-b88b-a5daaa5b5b52.md) · *ft*
 - [The investigations facing Nvidia and Jensen Huang](b68742ac-f7b9-4aca-b4d9-48245e749b60.md) · *technology*
+- [Christie’s buys UK auction house Dreweatts in strategic shift](dc2d2107-18a5-4eba-98c4-de9889d5a1fb.md) · *ft*
 - [COP31 failure wasn’t only about fossil fuels](beee1af4-bf9d-4d65-a0bb-1d19c60af29c.md) · *ft*
 - [No, Burnham is not taking a risk over Europe](84eb2d60-b229-4bc0-85ef-b56bc1a14338.md) · *ft*
 - [NBA rallies private equity for €10bn European arena fund](e70a4095-2e8a-4211-aa38-1ad6a95169cb.md) · *markets*
@@ -53,9 +66,13 @@
 - [Spanish defence giant Indra joins Europe’s push for ‘sovereign AI’](05d6c6b6-80ce-4331-9bed-5835991fba2e.md) · *technology*
 - [Opec+’s largest members head for clash over oil production estimates](b24d5c8c-4c9b-48f0-b4a8-5f83eee2d3e9.md) · *markets*
 - [Why do economists struggle to forecast the impact of AI?](4d330eab-0dda-4d70-be7f-22b9538e0b29.md) · *technology*
+- [Northern Ireland minister urges UK to drop exemptions to EU food rules](ec8e1e74-9b36-4912-98de-95ca6cc45d08.md) · *ft*
 - [Nvidia fallout exposes China’s fragility on frontier AI](e6557cf5-1c02-4ff7-abdd-f0682298b8c1.md) · *technology*
+- [Poundland collapses into administration](cfa5222e-c629-4f8c-8d32-d4723e13b7f4.md) · *ft*
 - [Upgrade to US GDP figures keeps December rate rise in play for Fed](a1aaf5be-176c-4c4c-99d6-00875f6933f3.md) · *ft*
 - [US Treasury financial crime watchdog hit by suspected cyber attack](43aa7321-2a95-463c-8cb9-77fcc7e39291.md) · *markets*
+- [Lords of Serendipity by Randy Boyagoda — the campus novel reconsidered](093f53e4-2199-4dd3-9db0-79ea951bc628.md) · *ft*
+- [UK inflation may peak at lower rate than BoE forecast, says governor](402e640b-8933-4b3c-bb4c-ce12a7994ac6.md) · *ft*
 - [Financier Todd Boehly strikes deal for Lukoil assets](643dc287-d112-4715-bdf1-aa49b98a4af7.md) · *markets*
 - [The fund manager’s dilemma over AI](c62ca4c2-dfc4-4943-86a4-fee8fd5a1f4a.md) · *markets*
 - [Light-activated nano-robots bring more drugs to the brain](95b7e73d-a884-42bb-9845-f0e305699664.md) · *ft*

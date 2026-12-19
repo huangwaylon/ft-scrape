@@ -1,6 +1,6 @@
 # 2026-09-12
 
-51 articles · [September 2026](../README.md)
+68 articles · [September 2026](../README.md)
 
 - [Letter: Some office influencers keep shtum for a reason](e19546a0-2321-4b40-81fb-5cd5f8b47b6d.md) · *ft*
 - [Letter: Is Austin weirder since Big Tech’s arrival?](7e335e13-ccf3-4f54-b762-4ff46a5f563a.md) · *ft*
@@ -9,31 +9,42 @@
 - [Letter: Reform UK policy chief’s remarkable ignorance](e386aab2-14b2-4c72-b82c-da8d000a5efd.md) · *ft*
 - [Letter: UK used to be ‘too difficult’ for crypto promoters](9c2dd20a-84b7-4e66-aeda-78d1f80a054a.md) · *ft*
 - [Letter: A sports fan’s defence of the plastic tabard](7626c59b-0e56-4d94-958d-fc21cb934141.md) · *ft*
+- [Letter: Robotaxis — a San Francisco resident’s London warning](71f76b3f-29fd-4fed-9bc5-7a8cdc5efa80.md) · *ft*
 - [Letter: It’s time to encourage boys to take jobs in the ‘Heal’ economy](f8f1d9c2-e7ee-47c5-9e57-d656a8fb4ccc.md) · *ft*
 - [Why Dante put bankers in hell and James Joyce didn't](a54c23ee-c144-4dc6-9cc9-0a52efe6c40d.md) · *gillian-tett*
+- [Thames Water hit by £2bn bill for finance costs and advisers’ fees](527d760c-3159-47a7-9703-e3400d25e726.md) · *ft*
 - [The offbeat remaking of Singapore’s Jalan Besar](a510fe42-691c-423f-959e-c47de34bf40f.md) · *ft*
 - [The end of Up — factual TV’s towering achievement](04b6e9e3-d844-4bdf-8ab5-86b0f4f4ec95.md) · *ft*
 - [The Yard Theatre: an industrial stage for east London](7145e5d8-0024-46e4-9548-6e56e81882de.md) · *ft*
+- [Is the soul of New York’s West Village in peril?](aac6e759-0bb0-4af5-a471-94c1bb63da4d.md) · *ft*
 - [How can we fix the finances of Gen Z?](a6c5578b-08ae-4134-8e4b-832f28bcfcdb.md) · *markets*
 - [Florian de Chezelles: ‘We’re only as good as the last salad we’ve made’](8596a6fa-37a2-4f10-b502-edaba55d872f.md) · *ft*
+- [An ode to North America’s longest saltwater pool](8a92c5f1-a597-48f7-957a-9555d1654f0e.md) · *ft*
 - [Hard to Handle — the posthumous single that invited the world to party](cebd279a-837b-4ab4-94f3-6c534f7d628f.md) · *ft*
+- [Sam Yates: ‘The ruthlessness of today’s world is reflected in this play’](51fee578-a73b-4277-b2ac-af591a2ceb2c.md) · *ft*
 - [EU races to Le Pen-proof its agenda](94c2830e-cbec-43ed-b329-23a79060469a.md) · *ft*
 - [The magic of Margate](177127f0-179b-4d09-be81-949c08bf7f50.md) · *ft*
 - [Paul Theroux: ‘I’m not an angry old man. I just feel lucky. I still feel vital’](9f13dbee-f504-4861-bae3-d687e379ea12.md) · *ft*
 - [‘Ambitious, clever and properly delicious’ — Jay Rayner reviews Igni, Mayfair](833fadda-0e3e-41b8-a84c-6c11faebc9f4.md) · *ft*
 - [Reuben brothers donated office space to Reform candidate for London mayor](2a37eff5-43bd-42c4-822b-af03f8fe4788.md) · *ft*
+- [Why Juliette Binoche won’t be silenced](06193b89-4da0-472f-935b-bdf83281ef65.md) · *ft*
+- [Britain thinks twice about free museums](f243b2ad-107a-4043-bce8-afcb49975bdd.md) · *ft*
+- [Chillable reds are not just for summer](08cf234f-5c29-46bd-9394-02861d0aa2b6.md) · *ft*
 - [The civil war in Data Centre Alley](b275be74-6841-4f84-ac24-f2b121f5b9ea.md) · *technology*
 - [The Ritz-Carlton purge, a $1.3bn demand and nine years trapped in Saudi Arabia](50f38214-3a0a-4d6f-9838-c93611d21a0c.md) · *ft*
 - [US limits air defence time slots for tankers sailing through Hormuz](d4b4105e-d91f-48bb-820e-64290e916f5e.md) · *ft*
 - [Germany’s nostalgia problem](31c64f1b-2ae9-427b-b350-c7aad028920c.md) · *ft*
 - [House & Home City Living Special 2026](25438bb7-3743-4c91-9816-b84306bc4f83.md) · *ft*
 - [Africa redraws the map](8295eeea-0114-4de2-b250-0a1f4b3b544f.md) · *ft*
+- [MFS administrator steps down amid creditor pressure](4ac10680-bc93-4ab2-b010-d9844e7b8bdd.md) · *ft*
 - [The perils of prediction markets](34a0b3fa-1cd4-4743-8e28-3996836610ca.md) · *markets*
 - [Joseph Stiglitz’s ‘progressive AI agenda’ for the economy](49c0e553-c439-47cf-a2a0-22e729ed77ef.md) · *technology*
 - [Booming Brics payments systems seek more cross-border links](294b1de0-b055-4703-b3f6-975f179aad54.md) · *markets*
 - [Chinese crypto investor was seller of £190mn London mansion](dcfe97fe-8935-497f-abfb-c51973614458.md) · *markets*
 - [European investment in LatAm stocks hits 15-year peak](6a5f7e88-d778-41d7-b53d-d9ac49f52f99.md) · *equities*
+- [It’s time to scrap the triple lock](14f69775-f842-450c-ba18-e16812348499.md) · *ft*
 - [Exorbitant tennis tickets are the price of the sport’s success](ac02d67e-4576-48d9-b50f-69b38294ae67.md) · *lex*
+- [St James’s Place looks to reassure advisers following departures](9040a3b5-c2a9-40ce-b7f2-c192453a7fd0.md) · *ft*
 - [South Korea arms itself to protect chip secrets from foreign spies](6fa49d3c-e7b9-4bcd-9eb1-b737ff0c552e.md) · *technology*
 - [Why the British glass industry could be Number 10 North’s first major test](4ee10e45-072d-40bc-a773-bcaa5539c7af.md) · *ft*
 - [High oil prices could force ECB to raise rates further, warns top policymaker](a83e620a-bb72-478a-ac77-10635ec653bd.md) · *markets*
@@ -45,11 +56,17 @@
 - [Transcript: How to fix the finances of Gen Z](180a1e6b-1c4b-4bdc-b81e-826660ddd5f9.md) · *ft*
 - [LIV Golf’s bleak future shifts to the courtroom](d5584fd7-cc24-4d3e-813f-c65f041e2d0e.md) · *ft*
 - [Chart of the Week: the long shadow of quantitative easing](be8d08d3-e3c1-413c-ab6e-5a38b19ce4b6.md) · *unhedged*
+- [Canada seeks $1tn from investors looking for a haven from Donald Trump](4dc6710b-7911-44c6-b57a-2fb47b6b04ed.md) · *ft*
+- [Can China’s Icicle woo global shoppers in a luxury downturn?](e3b7bd04-175a-484d-be85-cbee70a71ecb.md) · *ft*
 - [Trump says united Ireland ‘inevitable’ and ‘a very cool thing’](70bd4f6c-a5f4-4e59-b773-614f0a5efd58.md) · *ft*
+- [Brics push for Gulf peace as war worries mount](f32bef26-d2b8-47a6-b938-3dcd5e870685.md) · *ft*
 - [India’s central bank tells Tata Sons to take conglomerate public](6a173e7c-cfe8-4ab8-8c8f-b90871cc907e.md) · *markets*
 - [Larry Ellison cancels $7.5bn Oracle share sale](05e61eb8-9273-4b9a-a356-47f525b7d506.md) · *technology*
 - [Rivals Altman and Musk rally behind Dario Amodei’s call for an AI slowdown](31220b59-b0c6-401c-a146-2b7b5d138837.md) · *technology*
+- [School politics class: Republicans fear Trump has turned toxic on the campaign trail](4a2a1f2a-c9ec-48a1-8119-9463aa12ae65.md) · *ft*
+- [School IB economics. ‘People are going to get screwed’: Pennsylvania voters unite against data centres](3f7f031e-114c-4862-b83e-e25b6ee06a66.md) · *ft*
 - [School economics class: Protecting Tower of London views would make skyscrapers unviable, City warns](53b44d0a-d5e5-49bc-b381-b0e515bf7b74.md) · *ft*
 - [School economics class: The best, worst and strangest ways AI is really being used at work](2dca32c6-3c00-448d-9729-4fbdb7acee3c.md) · *ft*
 - [US High School Economics class: US government debt hits $40tn as borrowing rises at historic rate](b9d4c8aa-a18d-4afa-8837-33bcf6e628f0.md) · *ft*
 - [Sunday Number 162: Numbers Puzzle](b54ab9a3-9245-4aaf-a219-86261e33b772.md) · *ft*
+- [Burnham resists calls to reform student loans in Budget](8d8b5195-e16f-457e-ae77-f6e843934058.md) · *ft*

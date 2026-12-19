@@ -1,12 +1,13 @@
 # 2026-10-22
 
-81 articles · [October 2026](../README.md)
+98 articles · [October 2026](../README.md)
 
 - [Fears of AI bubble bursting mount](943f3c73-30a0-4404-8a70-9d4639612289.md) · *ft*
 - [Correction: Enlow Fork coal mine](d6e7cd2c-dd9c-4010-8eac-af96ca94a54d.md) · *ft*
 - [Letter: France’s riots and foreign interference](2b8d28b5-f19b-4ad4-95a1-0159b9630f1f.md) · *ft*
 - [Letter: The ‘tideway’ tunnel super sewer: clue’s in the name](40294b2f-c935-41ad-b9a9-5b7deb11c6e6.md) · *ft*
 - [US High School Economics class: Marina mania: super-rich compete for superyacht slots](8e97f15b-fe90-4e2d-bbc6-ccbf0305e90b.md) · *ft*
+- [Letter: When Brazil gang violence is ‘for English eyes only’](58acc1da-bc1b-4348-b2b5-0282864fe6e5.md) · *ft*
 - [Letter: A question they probably wouldn’t understand in Silicon Valley](72c81e40-590d-45a2-8861-51825d0aa94f.md) · *ft*
 - [US High School Economics class: How free trade can shield us from El Niño](5779705c-c5ae-4975-91f2-ac59fc920e01.md) · *ft*
 - [US High School Economics class: Eurozone inflation hits three-year high of 3.8%](6148a7e8-c03c-4aee-8d74-f856dacfba82.md) · *ft*
@@ -15,6 +16,9 @@
 - [Elon Musk’s $3.6tn gamble to merge SpaceX and Tesla](7481288f-e3bd-4e33-b556-8cab99441176.md) · *ft*
 - [Are we sleepwalking into a third world war?](aa873f0f-464d-4fc5-a630-1f1a968796bb.md) · *ft*
 - [The Imperial, Bloomsbury: a modernist landmark brought bang up to date](afec0819-6240-4690-b534-53a853ea7628.md) · *ft*
+- [Walter Hood is reshaping the American cityscape](da42f030-81f8-4137-85b6-0b0276448199.md) · *ft*
+- [Doom Painting — AK Blakemore vividly charts the Peasants’ Revolt](4e692530-0f5d-4e99-960e-810eeb81200b.md) · *ft*
+- [The Ritz has gone boutique, and is all the better for it](ec674923-256a-4adf-9fa3-d32e242e0cbb.md) · *ft*
 - [Turkey markets $10,000 drone defence](0fd3ac93-7cf2-4978-a1db-2a7afa607cbc.md) · *technology*
 - [How architects Michaelis Boyd became masters of disguise](12df1b75-d572-44a3-8bae-ac2babe7619a.md) · *ft*
 - [Accountants fear £1.2bn hit from UK plan to exempt midsized groups from audits](490cfe91-f63c-430f-9f1f-418cb09dea4d.md) · *markets*
@@ -27,9 +31,11 @@
 - [The battle for Israel’s future](50468a0e-5c1f-45bf-92ca-d6bb102e3c98.md) · *ft*
 - [Politico and Telegraph owner pitched deal to buy European arm of TikTok](171220b9-8d8e-4d82-a866-f9aaf258e0fb.md) · *technology*
 - [The peculiar charms of douzhi, Beijing’s fermented bean juice](32f461e9-b949-4b58-9704-1392074a6fb6.md) · *ft*
+- [Transcript: Elon Musk’s $3.6tn gamble to merge SpaceX and Tesla](d0c54a55-ef0c-4987-b6b8-716c0bd3a163.md) · *ft*
 - [Big private equity backers call for greater scrutiny of sweetheart deals](531d1ff7-c0b5-427a-87d1-9372c3cf87d3.md) · *markets*
 - [Armies of lawyers prepare to stop interference in US midterms](9cabd687-ea06-41f4-93ac-f5e16a54ccb6.md) · *ft*
 - [India mounts costly defence of rupee](4577cc43-d98b-43fc-8183-72777286ab80.md) · *markets*
+- [Ukraine to buy military supplies via Nato agency](991ac37c-289b-40e5-b2e6-220ee2aebe5d.md) · *ft*
 - [Which G7 economy is the profligacy poster child?](43a2e871-2e82-4af7-8d56-2f00202df949.md) · *ft*
 - [‘Eat. Sleep. Securitize. Repeat.’](7092a3c3-e62d-47d8-bb2d-757e38fd2346.md) · *markets*
 - [Transcript: Are we sleepwalking into a third world war?](8aa0d31c-5ca5-4388-a576-ce5095c86428.md) · *ft*
@@ -40,21 +46,28 @@
 - [FTAV’s further reading](58d2d1dd-0749-4b14-a46b-739d65e163a8.md) · *alphaville*
 - [Barclays to cut 5,000 jobs as bank steps up AI adoption](e83591cd-13d4-4358-aee9-c500930bfd36.md) · *technology*
 - [Nasdaq tumbles while Treasuries soar as Meta rekindles AI spending fears](6e318b81-a771-4842-9754-e265fef2852f.md) · *markets*
+- [Liquidators of Chinese property giant pursue Harvard to recoup donation](cbf8759b-ec19-4728-ab65-5706bc3343af.md) · *ft*
 - [London credit hedge fund Arini’s losses mount](d8e3ca1c-ef96-4148-9ca2-49d48f1604b8.md) · *ft*
 - [Fixing Britain’s welfare state and the limits of AI policymaking](5ae90cc4-a20d-4b65-9000-10421a663f89.md) · *technology*
 - [Tech at the plate for Asian baseball climax](06da3859-0143-4e94-9384-cb22d0b64cb2.md) · *technology*
 - [Europe’s underrated digital trailblazing](120fad19-1279-4e3c-8f60-2319acc21d11.md) · *markets*
+- [‘I don’t lose’: Rahm Emanuel makes an early pitch for the White House](09d62b14-3541-48de-9a8c-f198cbe0220b.md) · *ft*
 - [Objects With Narratives begins a new chapter in Antwerp](2925257d-3d78-49f9-96d0-e9ee9aeb3610.md) · *ft*
 - [Europe’s bracing reality on US bond yields](92e1700d-7990-4c6a-bd3f-63685df2fdf6.md) · *markets*
 - [Malcolm Wiener, financier and scholar, 1935-2026](1d24bf32-faef-4d28-ade1-2242c754249f.md) · *martin-wolf*
 - [Hot property: five homes for sale in Boston](057670d7-c917-41b8-97c2-f45ac3b3241e.md) · *ft*
 - [Why climate could soon move back up the global agenda](e6185f87-0f7a-4e95-80db-94462133c266.md) · *markets*
 - [Blackstone cuts property valuations as higher rates hit returns](df7c95d7-72d1-4cec-87f6-9f7968ac3e5e.md) · *ft*
+- [The tentative return of the old politics](1ca7e612-9a1a-4f26-a31a-651675ee67bb.md) · *ft*
 - [Fatherland film review — the past is never past in Paweł Pawlikowski’s spare Thomas Mann story](0f7c842d-26ab-4514-9af5-3db95c9114d6.md) · *ft*
+- [Dickson Mbi’s Tellus reworks a Cameroonian fairytale into a climate change fable](e0ad49d4-0855-4abc-bb37-d7546321d8bd.md) · *ft*
 - [How are AI agents changing work inside Anthropic?](a5432bf6-44fc-494c-94c0-f3ab66419d4a.md) · *technology*
+- [Rapid UK pay growth raises pressure on John Healey over minimum wage](5a5f8d2c-94d0-4e90-b9f4-27e398e4e108.md) · *ft*
 - [Possible Love review — South Korean labour politics inspire a near-flawless film](fbcbdebc-497c-4254-8cfe-77467539f184.md) · *ft*
 - [A bond is like a party balloon](7cd54d93-eff8-413a-896a-4fe5583147d7.md) · *alphaville*
 - [Europe’s moderates must stop treating politics as a spectator sport](b97d2ce4-43b0-4551-8ad8-059abb9d3f3e.md) · *ft*
+- [Serbia’s students should take a leaf out of Magyar’s book](43f5c6af-5b1f-4995-9263-b7882013cb99.md) · *ft*
+- [The Range Rover EV – a first review](e2835a3e-034e-4b49-bb47-5da7e3c55de5.md) · *ft*
 - [Macron warns some protests will be banned](43f3144f-7aa8-4821-b5c6-0da470b9af34.md) · *ft*
 - [Turkey cuts interest rates despite $18bn investment funds scandal](c6c68f72-4d00-4475-b7ec-847fd2c4d2fa.md) · *ft*
 - [ECB on course for another rate rise in 2026](93852564-cae6-41f6-aa79-8db53e2b7774.md) · *ft*
@@ -68,12 +81,14 @@
 - [Would you take out a mortgage backed by bitcoin?](42176f60-b2fd-431c-9f2c-e7e015b07315.md) · *markets*
 - [Creditors to Sanjeev Gupta’s first UK steel plant appoint liquidators](63ed58ac-f9ef-41b7-a172-dc540337b698.md) · *markets*
 - [Steve Cohen takes Hertz for a defensive spin](c514f3c5-b174-4a92-ab45-aa19ddc63fc1.md) · *lex*
+- [Black Bag — a funny, heartfelt story of academia and hapless humanity](277c55b0-cddf-4b19-a388-403008053289.md) · *ft*
 - [Wildwood film review — this fantasy adventure is stop-motion marvel](5109f03c-f038-4721-8ab8-8ce5c1ed6725.md) · *ft*
 - [Klara and the Sun film review — Kazuo Ishiguro’s AI novel becomes a chirpy fairytale](ad85f564-1e1b-4ccc-bc79-4f7942bf02b1.md) · *ft*
 - [Kering shares slide 10% after drop in sales at flagship brand Gucci](b0e5199d-a229-4e56-b47c-b56b6fb219a0.md) · *ft*
 - [Number of UK founders choosing to sell not scale hits eight-year high](52b728a2-3075-4310-bffb-4f17b587724d.md) · *ft*
 - [Starlink saga shows why Europe must catch up in space](73986a48-b513-458b-b8ea-f9e11ed3e941.md) · *ft-view*
 - [US to fund speculative nuclear fusion venture backed by investors with ties to Trump](d774c15e-22e4-4873-9a1d-92d6561290f9.md) · *technology*
+- [Ecuador opposition leader arrested in money laundering investigation](9a072c7a-b0ee-4a43-ae73-b19bbde9261b.md) · *ft*
 - [Donald Trump ordered to face BBC questioning in $10bn defamation lawsuit](8ada683f-9534-461d-9a3a-fc541550df16.md) · *ft*
 - [Breaking down the bond market](0dd7dd7b-386f-4d3d-ad77-790c2986ebbe.md) · *ft*
 - [UK waters down ‘fit and proper’ rules set up to hold bankers to account](0a5c7582-133c-4e24-8e3d-daa30f5dad56.md) · *markets*
@@ -81,5 +96,7 @@
 - [Singapore goes after companies over toxic haze](b9a45b74-72f6-4577-870e-f54f83d8f5ad.md) · *ft*
 - [UK urges public and business to better prepare for emergencies](925486f3-1dd4-462a-ba1b-794efd2d6429.md) · *technology*
 - [OpenAI trims valuation target to $1.25tn after pitching higher price](bb564eb1-79d4-4694-aa24-1155202a9abc.md) · *markets*
+- [FT Crossword: Number 18,513](9807cf20-ec88-4c58-a928-172ac5e818e5.md) · *ft*
+- [‘Relentless’ cost of living pressures behind collapse in UK consumer confidence](74bb3555-6f29-4ff9-bcaf-6cd20a9a3b1b.md) · *ft*
 - [US Treasury proposes tighter rules on investing in sensitive Chinese tech](f57a1f1c-60ce-432d-a901-673ae7d1241e.md) · *technology*
 - [Palmer Luckey unveils start-up to breed ‘genetically enhanced’ dogs for military](8a558139-2318-4509-8acd-199d5f888b9e.md) · *technology*

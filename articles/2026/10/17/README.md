@@ -1,13 +1,17 @@
 # 2026-10-17
 
-49 articles · [October 2026](../README.md)
+59 articles · [October 2026](../README.md)
 
 - [Correction: Arsenal](1ff65dc2-5405-4326-ade1-35ac643f917d.md) · *ft*
+- [Correction: Jeffrey Archer](fd03ee43-db10-4720-be40-1a7881bb0091.md) · *ft*
 - [Letter: AI, not so much a research library as a dumpster dive](cf41fa6b-b08f-4364-ba9d-ab91890a5a7a.md) · *ft*
+- [Letter: The tax implications of that hi-spec nanny annexe](bdb29dd7-5228-41d3-bf6b-277ff5e775a5.md) · *ft*
 - [Letter: Computers just don’t do ‘flashes of inspiration’](c49d9995-73cf-4bfc-8262-86de701cc8ba.md) · *ft*
+- [Letter: Quantum is impressive but it’s not yet cost-competitive](ccaaeaa0-15f5-4215-bfa6-f201f5ba2259.md) · *ft*
 - [Letter: And something for my pint-sized companion . . .](1c470008-9213-4e64-bbf7-07c983aab7e1.md) · *ft*
 - [Letter: Children need more literary heroes like Archer](7f078bc1-620d-43fb-b9b7-bbd6c4a93015.md) · *ft*
 - [Letter: For the shy and retiring, the expectation gap matters](fa211137-fcaa-46db-b6d3-67e105d438c2.md) · *ft*
+- [Letter: Rest assured, ships will still sail the seven seas](d1598017-f244-413c-be7a-852760adda54.md) · *ft*
 - [Letter: Auroville, a harrowing tale](965fd1dc-0720-4029-b909-a3984f6362fb.md) · *ft*
 - [Letter: Producers of the best wines will hold their own in a downturn](a4fead79-a8f4-42f0-8d26-7cf65e29d1a9.md) · *ft*
 - [Anthropic offers Blackstone double-digit yield in latest chip financing](cb4034e1-475f-40b9-a5f9-256e91aacb89.md) · *markets*
@@ -39,15 +43,21 @@
 - [The Man City theory of politics](ce75ac4a-3352-4986-939f-cfb17e482709.md) · *ft*
 - [UK dividend payments jump 14% in a year](169bbf6e-d0af-4c8d-afd0-2c561a58c855.md) · *equities*
 - [Margaret Hamilton, software engineer, 1936-2026](e3ecf86b-13a9-4f36-8c00-a99d60267e93.md) · *technology*
+- [HMRC claws back nearly £500mn in underpaid capital gains](b4996387-0a4a-4f75-b16d-830fbc8c40c3.md) · *ft*
 - [Why have screens replaced socialising?](989c757d-29ba-46fd-82de-427b810a8649.md) · *technology*
 - [Transcript: Martin Wolf on the US midterms — Is American democracy safe?](7cca8110-da2d-4915-8f60-4adbddd83edd.md) · *martin-wolf*
 - [This earnings season, what CEOs say matters more than what they’ve done](f5388310-ea4b-47b5-ae9c-7aff01198422.md) · *lex*
 - [Houthis encircle new target in conflict with Saudi-backed forces](73329157-1277-42f5-802e-fc339415b5ce.md) · *ft*
+- [US university offers cut-price UK degree for international students](690d164b-58d4-4edc-951d-1cd35bc13bd0.md) · *ft*
+- [What is behind the surprising resilience of the UK economy?](aef6d0ed-1019-452a-b3f0-3e3dfc9eac05.md) · *ft*
 - [Formula 1 bets on Rwanda](19de89f6-c7b5-4dd7-b4d0-7ae29c6120a5.md) · *ft*
 - [Chart of the Week: The chip stock split](c5ed09fe-dc65-4f05-8c12-8f74f5dc7ccd.md) · *unhedged*
 - [Corporate donations flood US attorneys-general election races](f1ea9968-4f26-4f1c-a3c2-66ec090e3dcd.md) · *ft*
+- [Europe Express Weekend: Where are Zelenskyy’s friends (when he needs them)?](3d964bed-ed6e-4b15-ade0-f190d2723cac.md) · *ft*
 - [BoE’s Bailey tells G30 they ‘have got to address’ AI agent concerns](3185b4cd-ab35-4efc-9d75-dcecc1631625.md) · *markets*
+- [Lula turns to selfie videos in Brazil election fightback](425cc873-23d8-4028-9ad0-13276bdbccf7.md) · *ft*
 - [Zelenskyy says Starlink speed limits are ‘planned operation’](e26723df-9076-416c-957a-7fa3bd00b4d7.md) · *technology*
+- [Protests across France spiral into riots and looting](bcb6c27a-f082-4867-ade4-ae6eb757b780.md) · *ft*
 - [Israeli settlers attack European diplomats in the West Bank](35a08f82-6830-41fa-83ae-d3765f3970e0.md) · *ft*
 - [White House chaos overshadows Donald Trump’s midterms push](5712154e-13a1-4adc-8ff8-be744a9ffc1c.md) · *ft*
 - [Sunday Number 167: US Puzzle](c76aa691-244a-4a0e-a4e7-d263fb094b89.md) · *ft*

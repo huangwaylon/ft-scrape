@@ -1,11 +1,13 @@
 # 2026-10-09
 
-118 articles · [October 2026](../README.md)
+135 articles · [October 2026](../README.md)
 
 - [Letter: Kicking the tyres on your tribology piece](2f27111a-72a2-44a9-b058-e0eb1aa0c4b3.md) · *ft*
+- [Letter: One Anthropic ‘risk factor’ that is totally redundant](cef83bbc-da50-4a75-9815-5c73e8202e81.md) · *ft*
 - [Letter: Pensions triple lock and intergenerational fairness](58c2cba2-6f3b-46fb-bbde-7a7d194ce6c9.md) · *ft*
 - [Letter: The grid we build today should be fit for the future](500522f3-6b86-49d3-8b46-bf64d39d3f49.md) · *ft*
 - [Letter: Nike China strategy heralds a sea change for all brands](fd18c72e-16c4-49b8-8a7e-c8128d0d6705.md) · *ft*
+- [Letter: Spare a thought for clubs ‘cheated’ by Man City saga](be2ffeca-6daa-4638-b97c-ebd4912afdcb.md) · *ft*
 - [Letter: Why public procurement is a double-edged trade tool](49ea027f-6f19-4edc-9629-85d79fc60dc1.md) · *ft*
 - [Letter: History suggests a well-directed escalation can deter Russia](997b241f-a358-432f-a2d4-06b84029f896.md) · *ft*
 - [Jaguar launches new electric sports car in controversial rebrand](e99091ef-3d45-4710-a1ae-92d0ef9f59f8.md) · *ft*
@@ -14,6 +16,7 @@
 - [Australian data centre operator pulls $5bn IPO](205ef7a5-321f-46e3-8097-d055bf1f6b3b.md) · *markets*
 - [SoftBank wants Gulf money to expand AI bet](f9b00f7e-874a-44f5-9344-6fc262fa90bc.md) · *markets*
 - [Red Bull pays price for outperforming F1 engine rivals](b2a712b1-79a8-4466-b614-dec55790c0e7.md) · *ft*
+- [Iran war intensifies competition for new Asian race venue](bc263565-0d58-4b1d-ad2d-d683f71adb96.md) · *ft*
 - [Prospect of a new champion broadens F1’s commercial appeal](be5bbd37-cf00-49a9-925d-b6b6f1e3aa5f.md) · *ft*
 - [Working in insurance guarantees a wide range of careers](9a5b52a4-ea89-45d0-a0cb-148ff0ebc015.md) · *ft*
 - [Degrees remain essential for best-paid positions in finance](19d74ab4-d7a7-4686-a6bc-32b3393e5b12.md) · *ft*
@@ -38,9 +41,11 @@
 - [How the Atlantic bluefin tuna came back from the brink](c9ed39f0-647e-45da-a075-c049e253ccbb.md) · *ft*
 - [Syria funnels assets from Assad cronies into secretive $50bn fund](7dd72c96-70dc-4d91-ad1c-eff13a54d6c5.md) · *ft*
 - [Israel’s ‘scorched-earth’ ceasefire in Gaza](fca64ddb-d787-4369-9b81-95199f1510a5.md) · *ft*
+- [The unlikely gourmet hub on Ireland’s wild west coast](33d64656-199f-4bb7-871c-812257c73ede.md) · *ft*
 - [Kremlin-backed money launderer named London fintech in payment network](1273931a-238d-45a9-85b3-5c847e79b5ea.md) · *markets*
 - [Why bank stocks are falling despite surging interest rates](83993bb2-35dd-4ae1-a4b2-8b6c3762a84b.md) · *lex*
 - [US 10-year Treasury yields risk hitting 6% for first time since 2000, Pimco says](a752a86c-cf05-4152-b842-2ae6b6bf3fe0.md) · *markets*
+- [Starbucks’ new era of financial engineering?](e8b65126-4bb3-4a54-9027-8f121892b8c1.md) · *ft*
 - [Some much-needed American optimism on Europe](c0bec605-c948-4249-be2d-a76e0e60203b.md) · *markets*
 - [University students will have to meet minimum entry standards to access loans](e7b87569-f660-4c96-8313-5af5b2bcb86a.md) · *ft*
 - [The energy crisis is changing what investors want from oil majors](7b354a5d-9702-407a-a4bc-8703c6ba7b72.md) · *markets*
@@ -49,6 +54,7 @@
 - [Drop in fiscal headroom better option than Budget tax rises, says Jim O’Neill](6cc1fe34-7235-424c-a80a-407fe9c13612.md) · *ft*
 - [Could The Celebrity Traitors tempt workers back to the office?](fb16d97c-b8ce-4a4a-b300-14f38a95278b.md) · *ft*
 - [Why Starbucks and Chipotle really don’t belong together](4dabb3fd-70fd-46f1-9773-f38411ecb162.md) · *lex*
+- [Transcript: The EU vs China — it’s complicated. With Bernd Lange](f83b0fa1-b034-4671-ab22-106700e95485.md) · *ft*
 - [Transcript: SoftBank wants Gulf money to expand AI bet](07b0b78e-1af8-4032-abd9-f086a397f1fa.md) · *ft*
 - [Exiled Venezuelan opposition leader says country is ‘ready’ for new elections](0d411bea-ee6a-4300-9b1e-cc5a6bba4b7c.md) · *ft*
 - [SoftBank seeks $100bn from Gulf investors to expand AI bet](3bc0eaa5-a8d4-47e8-903c-7dd762d947dd.md) · *technology*
@@ -59,9 +65,12 @@
 - [Most countries unprepared for bank failures, watchdog warns](ca31d01f-d5a0-4bd4-bcc2-4aaa68f4ca22.md) · *markets*
 - [An antiques lover’s guide to L’Isle-sur-la-Sorgue](aef554f3-84f5-48c5-90e8-faf08cdea864.md) · *ft*
 - [The LA home that became the peak of Hollywood chic](89122aa9-23ac-4278-adca-18687c2aac8a.md) · *ft*
+- [Royal Copenhagen porcelain – now with a punk edge](54c9b218-d409-4838-9c70-c3463295a3f4.md) · *ft*
+- [Left-of-Labour vote stagnates in Holborn and St Pancras](f9391cdf-cd10-4895-8192-3d4e91a31d89.md) · *ft*
 - [Meet the modern-day Woodlanders](77785a15-7343-42af-bd61-5df7c609ae38.md) · *ft*
 - [FTAV’s Friday charts quiz](4597f34b-f376-4c45-9379-24e79a724053.md) · *alphaville*
 - [Nobel Peace Prize awarded to human rights pioneer Navi Pillay](3ae8dc9c-ee3a-4fe5-9749-b88390b5930b.md) · *ft*
+- [Three Saudis killed in Houthi attack on Riyadh airport](8a2354d5-08a0-4ba2-9768-d1d81353f4b5.md) · *ft*
 - [German spy agency under pressure from allies over ‘treason’ scandal](20efce56-8ef3-475d-8084-26e5ab942f5e.md) · *ft*
 - [EU countries to overhaul financial market supervision](77b79f83-9dd1-49b1-be59-b5ca3c2ad5fd.md) · *markets*
 - [Number of people caught in UK’s £100,000 tax trap doubles in four years](baa39f13-36d8-4fb5-8bbc-a67249c900d4.md) · *ft*
@@ -72,10 +81,12 @@
 - [Japan declares cyber space emergency as attacks soar](2d4333d1-8119-44a4-a5a5-2ee9ef2544fa.md) · *technology*
 - [The struggle to fix Africa’s debt crisis](78cfa32b-b117-4c49-b061-72519878cd54.md) · *markets*
 - [Binary Puzzle Number 130](347b79ae-4079-4e52-b412-6b40a37184f8.md) · *ft*
+- [‘La dolce vita’ 2.0: Rome is luring homebuyers with a revamp](e414e834-28ec-4c33-87d8-48ffdd06dfa7.md) · *ft*
 - [Baselitz’s anti-heroic ‘Heroes’ burst into life at Thaddaeus Ropac](b7d0cc60-a61c-4458-b5c7-2213a9a26512.md) · *ft*
 - [Germany Rearmed — a historic shift back to military power raises alarm](21b41e8f-3df3-4c77-8bdc-b71b7b3c8df5.md) · *ft*
 - [Word Circle Number 130](c8b05fe1-f951-4be6-804d-9e0f6b0689c7.md) · *ft*
 - [This Cursed Beautiful Land — Evan Gershkovich on being Putin’s human bargaining chip](f242bf0c-89bb-4263-b781-27438bad5088.md) · *ft*
+- [Mini Crossword Number 130](bed0cba3-5dac-4d2e-ba22-88bbf50ee7ce.md) · *ft*
 - [*SOLD OUT* The FT Alphaville Pub Quiz returns to New York City on 17 November](bf03380a-3193-4342-b300-bcbfd8f51187.md) · *alphaville*
 - [Former Deutsche Bank star trader has rate-rigging conviction quashed](d16e8abb-ce63-4ed4-b2f2-3a0805e9cab1.md) · *markets*
 - [Computer scientist David Silver: ‘Where are we going without AI?’](462c303b-b96c-4262-a7ca-e9ae7e440828.md) · *technology*
@@ -94,6 +105,7 @@
 - [China and EU avert trade conflict with ‘understanding’ on hybrid cars](2823ef6f-b3d7-494b-b131-414c02d6a59f.md) · *ft*
 - [Lib Dem leader Ed Davey fights off attempted coup by senior MP](523fa1fa-0764-47d6-907b-4f72bd4a6cc0.md) · *ft*
 - [India’s interest rate rise tests an economy of two speeds](4e84539f-b7a1-4dd2-b475-14afb04bdde3.md) · *ft*
+- [The Royal Ballet School celebrates its centenary with a 12-course banquet](87d5fd98-0c70-4fe4-897e-1089c312a555.md) · *ft*
 - [Donald Trump launches committee to investigate Federal Reserve governor Lisa Cook](d0c81cd2-f944-46b9-a859-abc3f0bd3516.md) · *ft*
 - [Kennedy Center donor accused of fraud was secret FBI informant](73359693-9d76-47c9-a6e0-25ab22d3a5e0.md) · *ft*
 - [Germany pivots away from ECB presidency push](8354b63b-44ae-4aef-9c6b-5cef1f9bb001.md) · *ft*
@@ -104,12 +116,15 @@
 - [Flávio Bolsonaro, scion of a Brazilian political dynasty now eyeing victory](d57c427a-2625-4297-bd29-01aac0d69e2f.md) · *ft*
 - [EU to explore windfall tax on energy companies](ffb13044-216b-4b31-885c-cda9c78cbfdb.md) · *ft*
 - [Battle for the soul of the Green Party](b6e6542f-045b-4a38-9fb9-6857b7d1fee3.md) · *ft*
+- [Trump and Hegseth’s execution-type deal](39764d10-6b87-4103-8e7d-290a72a5ea5a.md) · *ft*
 - [EU leads fight against fossil-fuel nations’ push to delay climate science reports](39f9b46f-b7ee-43b6-b377-6e47aa1af9a1.md) · *ft*
 - [Get used to multi-party politics, it’s here to stay](b35a575d-ff53-4580-8946-9054d7aeb388.md) · *ft*
+- [Has Polanski blown it for the Greens?](f2d13ed9-1b80-4e76-a4c7-de29cbbe858c.md) · *ft*
 - [The wisdom of prediction markets](88485f17-cb90-46cc-a302-6c87b29622c1.md) · *equities*
 - [Directors’ Deals: CMC directors buy in as choppy markets boost trading](543a0c0d-f893-407e-b9bc-55e2d91dca40.md) · *ft*
 - [Stockpickers: Avingtrans, Tesco, JD Wetherspoon](873b1b9c-5e5c-4f34-9b96-6250ffd26783.md) · *equities*
 - [Donald Trump pressures Mexico for energy deals in crunch trade talks](dda61be8-88bd-4ebc-bde5-ba440308d518.md) · *markets*
+- [Navi Pillay: the campaigning lawyer who defied apartheid](679c23c6-457d-4a54-a950-80f9a2a99cdf.md) · *ft*
 - [The remarkable resilience of the global economy](af3454c2-c425-4d4f-bac9-3e073bbfc1a7.md) · *ft-view*
 - [Scott Bessent to miss IMF annual meetings in Bangkok](9496dd1d-fabf-4c58-bbc3-88cb51f2a68d.md) · *ft*
 - [Hurricane Isaias kills at least two and disrupts US oil and gas production](f7d90625-0d78-44b2-927f-d63f4dbc5e8d.md) · *markets*
@@ -117,6 +132,8 @@
 - [Airlines sound the alarm as bleak winter looms](847e6d14-08e4-4477-8722-40bd7162b992.md) · *ft*
 - [Flydubai co-pilot planned 9/11-style attack on Tel Aviv airport, UAE says](8f5225d4-539c-40e2-b9f5-19c1b5d6222d.md) · *ft*
 - [JD Vance says he will not watch Pentagon’s livestreamed execution](c3d9f370-153e-4846-aded-fbb7d200b365.md) · *ft*
+- [Transcript: Has Polanski blown it for the Greens?](da98899f-9df2-4d1c-8e6f-d2a89d2b175e.md) · *ft*
 - [The hazy OpenAI growth metric driving Wall Street](62653892-2333-4953-a8d5-cfd760ae3257.md) · *technology*
 - [Why OpenAI’s revenue numbers really matter](58e684a0-b8ed-4d7a-a2d6-6bf739cb2fa2.md) · *lex*
+- [FT Crossword: Number 18,502](35eec2b4-d123-45f1-a961-e9edc27566ca.md) · *ft*
 - [UK government faces new legal challenge after banning Northern Ireland parade](84583bb0-dbd7-4623-851c-1f9381dfe280.md) · *ft*

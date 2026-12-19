@@ -1,7 +1,8 @@
 # 2026-09-25
 
-112 articles · [September 2026](../README.md)
+123 articles · [September 2026](../README.md)
 
+- [Letter: Why newspapers are hard to find in public libraries](04c32cae-3d39-4b81-b0b9-5f915b9a3f3b.md) · *ft*
 - [Letter: The bankers who promote these ‘drivel’ valuations](bcfe479b-b398-4632-972a-66ef84fdcc50.md) · *ft*
 - [Letter: California wealth tax would not be the first such US levy](c4d2c6ca-0adc-4a5b-8270-6d13e77c0ded.md) · *ft*
 - [Letter: Canada and EU are missing the big prize — green steel](03563fd8-9db8-45c2-9b8b-68e89253fdac.md) · *ft*
@@ -10,9 +11,11 @@
 - [Letter: Anglophone robot fear is a Frankenstein inheritance](6c6abfc9-c6ed-4a4c-a656-dfb30b800bbe.md) · *gillian-tett*
 - [Letter: Ethics of science cannot be separated from who funds it](3e1c3930-6b98-4fe6-b8a3-fb33de490586.md) · *ft*
 - [Iran offers US new seven-day ceasefire proposal](917a9cba-6afd-4ba3-8742-2b7601ecc2ba.md) · *ft*
+- [Trump welcomes Xi for state visit](db6a5fdf-3990-4655-92e1-b05cb27cb082.md) · *ft*
 - [Indian stock market will double in five years, says Motilal Oswal’s Raamdeo Agrawal](dbe10037-caf0-475c-b05e-692df41c31eb.md) · *ft*
 - [Transcript: Bond bombshell](63fda535-d4e9-4702-8b35-d5bdc6b3cb50.md) · *ft*
 - [Australian insurer draws a line under Greensill with Credit Suisse settlement](e4f618c7-de09-429b-b9ed-b665730de937.md) · *ft*
+- [Bond rout pushes US mortgage rates past 7%](3e4907f7-194c-4f74-a06e-9b3dd50666d7.md) · *ft*
 - [How to be a middle power in a superpower world. With Jenny Bates](f2f1e432-e949-49e1-bcc0-97f4ede8b466.md) · *ft*
 - [Can quantum turn ‘magic’ into money?](ae9eedd2-4530-47e4-be4b-242d0e2a6253.md) · *technology*
 - [Europe’s pivot to rearmament calls for action from lawyers](f58d8c8d-b99c-42c0-bab6-f17d1f2ffc93.md) · *ft*
@@ -24,8 +27,10 @@
 - [AI pressure grows for law firm business models](2390e0c8-7211-4140-90b9-83518a72334b.md) · *technology*
 - [The curious case of Issey Miyake’s Madame T stole](d80c4870-6644-4940-add1-94d68d55f8d2.md) · *ft*
 - [Oilman Scott Sheffield: ‘We’re warming. I see it here in this ranch’](4bbac5c4-07ef-45af-a263-59a55a819713.md) · *markets*
+- [Intrapreneurs: winner stands out for leadership on insights and culture](8148fc33-8cbd-4334-9a8a-8eaea5aa5b83.md) · *ft*
 - [Tim Walker’s portraits of LGBTQ+ royalty – ‘the gays have killed me’](7f3842f8-0440-44cd-ad23-750df073dcfc.md) · *ft*
 - [Legal practitioners: new era calls for strategic skills](4bdeb3e8-c57b-4c65-b3e6-bf3041c523da.md) · *ft*
+- [Alvaro Barrington talks taste](6d1bbe13-c099-4ada-bca0-bc96a314ee01.md) · *ft*
 - [Business of law: case studies](ed84121f-37e4-4c33-827b-4440be52aec0.md) · *technology*
 - [AI shakes up in-house legal teams’ work practices](7bf86647-32f0-4f0c-b46b-2f4d690fa51e.md) · *technology*
 - [Practice of law: case studies](18100905-9c67-4395-adca-373fd254d652.md) · *ft*
@@ -33,11 +38,13 @@
 - [Dodge City — Patrick deWitt’s wild, witty road trip across 1960s America](d73e0950-825e-4518-9dda-1fb78718c040.md) · *ft*
 - [What Burnham means for business](684d54f5-5f31-4f77-9e52-ba4f71aa0510.md) · *ft*
 - [The cheap new AI model taking aim at OpenAI and Anthropic](456884ea-2558-4648-8036-a77b73733430.md) · *technology*
+- [Subway rival Jersey Mike’s bets hot sandwiches will sell in UK’s ‘cold and rain’](bdb61a4e-c46c-4415-86ca-f4e0b36f0d29.md) · *ft*
 - [Maga base recoils as Donald Trump goes all-in on AI](e8a815e6-a105-42ea-938e-352b8c8d5c3b.md) · *technology*
 - [The man who has been walking home since 1998](43bc246e-67c6-491a-992f-dc8791e5dcf0.md) · *ft*
 - [How can we tackle AI’s financial risks?](065dd0d6-804d-4609-8964-e0af05a4603e.md) · *gillian-tett*
 - [EU urges UK to raise tariffs on Chinese cars to avoid ‘made in Europe’ barriers](5453be91-7bd9-4097-9e83-870354d3a248.md) · *ft*
 - [Blackstone’s insurance plans will help London, if not its old guard](ff849846-8b3f-4d1f-8bbe-9d25be83225d.md) · *lex*
+- [Burnham’s opposition to Heathrow expansion puts third runway in doubt](0206443e-a4ca-4316-a583-267aa74b0298.md) · *ft*
 - [Britain in ‘good position’, Pat McFadden tells business fearful of tax rises](53370e68-5702-486a-8c4b-a78d941c5ea6.md) · *ft*
 - [David Beckham takes $51mn dividend as World Cup deals lift earnings](7273f2f9-e630-479d-a1b7-ba29cbb96b5e.md) · *ft*
 - [Russia expands fleet as crackdown on stateless vessels intensifies](fe377a54-88d7-4d6c-a763-fd56bc608827.md) · *ft*
@@ -54,6 +61,7 @@
 - [Bonds can keep falling](b8817c5a-fc54-4add-bd5c-d1247729b95d.md) · *unhedged*
 - [US bond sell-off pushes long-term yields to highest since 2004](c5af4151-2c14-481b-8145-f5ec1f43a3f4.md) · *markets*
 - [FTAV’s further reading](4d9a6492-bd8c-43ca-bca8-309aa8f43ab6.md) · *alphaville*
+- [Fitzcarraldo – inside the chicest publisher on earth](fad8bcc7-6963-4d81-8aa4-f88869297cdb.md) · *ft*
 - [The dangers of devolution dogma](067a98e2-4a72-49b2-ac7f-3897305650bd.md) · *ft*
 - [ArcelorMittal to shutter Ukraine plant after Russian strikes kill workers](218f8e15-8c1e-4ed4-9d51-7879faca8e73.md) · *markets*
 - [Airbus offers divestments to secure Brussels backing for space merger](6f6c698a-e1eb-4ce0-b4b0-6c54cdd67850.md) · *ft*
@@ -85,6 +93,7 @@
 - [Lawyers join microchips on the list of data centre must-haves](07a246f8-d81d-4b43-9aa3-16153fc0fac9.md) · *lex*
 - [UK graduates paying 50% more of university costs since 2012](82933f2b-84ec-467f-9bd0-b36b41a849cd.md) · *ft*
 - [Bill Gates warns AI could cause ‘a billion deaths’](1ade33b1-b5eb-43bb-9ee4-2272ec91fa5b.md) · *technology*
+- [The challenge for Burnham: words are no longer enough](c0cffdfc-ad4b-48dc-9894-c1e8492962c7.md) · *ft*
 - [Pope makes rare address at France’s Élysée Palace](1cc67221-b54e-4ff9-a499-01209c7999d8.md) · *ft*
 - [France’s Goncourt literary prize pulls novel over AI concerns](b002f3d7-1303-416b-aeab-d8bda1e40182.md) · *technology*
 - [FTAV’s Friday chart quiz](df673db6-ffef-4c06-b2d1-b9b4f1e43869.md) · *alphaville*
@@ -103,6 +112,7 @@
 - [Bond ructions point to new danger zone in markets](4acbdc1f-d898-4966-b865-924470de0066.md) · *equities*
 - [Yields up](44ea845f-7048-4c98-b061-c9df7983af16.md) · *ft*
 - [Northern Ireland High Court suspends contentious Orange Order parade](5e8f72a3-bd99-4dfc-8c6a-30deae88eec7.md) · *ft*
+- [Europe Innovative Lawyers Awards 2026: the winners](c6ca50bf-d80f-496f-bfab-8c9e020a0575.md) · *ft*
 - [Andy Burnham under pressure to signal shift on Labour’s EU ‘red lines’](a1614884-7c8c-4320-bf61-4eaaa8f6960b.md) · *ft*
 - [Tony Blair’s think-tank offers political access to $25,000-a-year corporate members](1ca99235-f10f-4129-904c-1897e05fd1cc.md) · *ft*
 - [Soaring bond yields ‘not even close’ to cooling red-hot US economy, investors say](bcf0715b-4292-428e-80ec-e6702d430aa4.md) · *markets*
@@ -114,3 +124,4 @@
 - [FT Crossword: Number 18,490](ea46ff86-3d6e-4e0a-86e2-bcd1a7e5e16c.md) · *ft*
 - [Parents charge adult children £300 a month to live at home](f6822633-7357-4d85-893f-20133e5f9ddb.md) · *ft*
 - [Cape Town offers best-value winter sun for UK tourists, despite strength of rand](fb8c1290-c72a-4fb3-a3ea-c55cf86b00ff.md) · *ft*
+- [Brazil’s Lula to ban online gambling before election](bc2fd2af-479d-44d4-840b-40ef52b16241.md) · *ft*

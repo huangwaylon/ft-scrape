@@ -1,14 +1,17 @@
 # 2026-10-27
 
-82 articles · [October 2026](../README.md)
+91 articles · [October 2026](../README.md)
 
 - [Channel 4 strikes streaming deal with Disney](ae3a1dfb-d7ba-4c88-a6da-cb28b2a1139a.md) · *technology*
+- [London mayor Sadiq Khan pedestrianises Oxford Street](a40384d9-cfb5-48ef-b114-01b91ad57c33.md) · *ft*
 - [Flávio Bolsonaro says he was ordered to surrender passport](ae37754c-6200-425d-8f8f-ce0b0f7cc250.md) · *ft*
 - [Letter: How Europe can compete with dollar stablecoins](81aba8e0-3f7d-401b-ae81-73c212beb664.md) · *ft*
+- [Letter: Once bitten, twice shy](84f5d490-6daf-4507-ab91-33ff7644738d.md) · *ft*
 - [Letter: Why Reform doesn’t give a fig for overseas donor rules](84a5cb09-4f9f-4a98-be03-ef38a0cf31cd.md) · *ft*
 - [India moves to tweak jobs data](2eed6610-6ab0-4682-b754-3e673bc4d779.md) · *martin-wolf*
 - [Tech stocks gain as AI trade revives](a4f9f81e-df30-4669-9eca-865d9d14e441.md) · *markets*
 - [Anthropic details ‘existential risks to humanity’ in IPO filing](d3a3ee17-7f3f-48b8-af0b-c69a92361a84.md) · *ft*
+- [HSBC shares fall as results disappoint](fd23db26-a45b-4a98-b771-4234a30b7937.md) · *ft*
 - [Transcript: Anthropic details ‘existential risks to humanity’ in IPO filing](9c6d2dda-b75f-4f51-b3a1-3adfccd68f3e.md) · *ft*
 - [What does human inquiry even mean any more?](064d657d-1808-4287-a6ae-7f2d34c79ec3.md) · *technology*
 - [Vaim Hotel — Jon Fosse checks back into his world of dislocation and strangeness](8f2ff601-4f6f-4664-a879-1421b5128cd1.md) · *ft*
@@ -16,6 +19,7 @@
 - [Slough has become the data centre capital of Europe. Now it wants its reward](d92ede23-75c3-4549-bec2-7fa4be979786.md) · *technology*
 - [Chef Mory Sacko’s insider guide to culinary Paris](cc1aab07-7b49-4dfb-9152-d71a9f190b58.md) · *ft*
 - [The best business hotels for under £400 per night](83fd8793-6637-4251-8f98-e9d0ff809136.md) · *ft*
+- [Iran war drives European holidaymakers towards South America](aec8e6ba-7873-4fd5-9f36-253684caa103.md) · *ft*
 - [The ‘sexy power’ of George Michael’s Faith-era look](607114b0-8999-4b43-9605-4144048b12cc.md) · *ft*
 - [Inside Donald Trump Jr’s Mongolian hunting trip with a Kremlin-linked businessman](f41fc704-c9e6-42de-b800-d43cabe61947.md) · *ft*
 - [Beware the political cost of economic insecurity](4c7afa74-96a0-4064-879d-7d2620585608.md) · *ft*
@@ -26,6 +30,7 @@
 - [The Audacity review — Silicon Valley-based comedy-drama takes potshots at tech billionaires](2ab8601d-b587-4164-84e2-948d8657d597.md) · *ft*
 - [Where auditors can lift their game](59bc903b-9ccd-4d86-8529-7ea9d83344e9.md) · *markets*
 - [Israel election turnout highest in decades](87d81352-5086-44bd-a5bb-797582e2d07c.md) · *ft*
+- [Growth in every postcode? What the UK economy really looks like](703b7dc9-086f-4985-9afa-232afd94e087.md) · *ft*
 - [Three Russian diesel tankers steam for US — including two under sanctions](d847744f-cfa5-4dc5-bdd2-faeee0b584f7.md) · *markets*
 - [Lula faces a fiscal reckoning after Brazil’s market rout](0231b234-14dc-4ff0-8263-e1063b0a25d5.md) · *markets*
 - [Labour’s housebuilding target ‘effectively dead’](285af47d-a0cc-4038-a5e6-9639a793e5ee.md) · *ft*
@@ -48,7 +53,9 @@
 - [UK can’t keep withstanding EU policy changes, says Reynolds](514980b5-7dae-4bdd-a4c4-0116c6916949.md) · *ft*
 - [Chinese brands put boot into Kylian Mbappé after viral ‘dictator’ meme](ff1cb60c-3c35-4109-aaa5-33c86a5884f5.md) · *ft*
 - [Jordan launches air strikes in Syria after church attack](de1f5ce6-f432-4e7b-9cb5-9fa87bd08cf9.md) · *ft*
+- [Nidec to sue founder for role in Japan’s biggest accounting fraud in a decade](7aead53f-2ae7-444f-8f9d-cc98706f7130.md) · *ft*
 - [US voters and Trump’s overflowing swamp](51dbeefc-442b-4aac-b48b-042a0d6862a0.md) · *ft*
+- [Russia and Ukraine begin local ceasefire in frontline city](9aedc2d9-dc92-4412-bc5a-d5ffecf4d8d9.md) · *ft*
 - [EY defies consulting downturn to pay UK partners record £870,000](5d818f91-72af-4970-964b-3a29f9cd551a.md) · *ft*
 - [Why the world went batty for Rye and its $60 bread](9979fecf-e18b-4ca0-b6bc-3224696f20c4.md) · *ft*
 - [Maga theatrics and mud-slinging shake up bruising battle for Texas Senate seat](e9475864-d8ae-401e-8a3e-e3a7fa75f0c1.md) · *ft*
@@ -72,6 +79,7 @@
 - [Law firm Weil prepares for possible wind-down as crisis deepens](69ccfcb0-3f5e-4b77-9e04-a386e827b872.md) · *ft*
 - [Anthropic, Meta and the K-shaped company](0b7db9a1-8279-4025-8c2a-44a1010828f4.md) · *markets*
 - [The limits of hedging the AI boom](0b0ae366-c1e0-4c35-8cad-c924a23d33e7.md) · *markets*
+- [Nord Stream sabotage suspect under ‘direct command’ of Ukrainian army](fdc70b65-af31-4697-91b3-69c6f1a1db9e.md) · *ft*
 - [Washington to issue Flávio Bolsonaro US visa after election loss](f294230a-0956-4c8c-9bb5-4dd5b6e7438a.md) · *ft*
 - [Apple hit by ‘Crackgate’ outcry over iPhone Duo screen problems](324875fb-8631-4339-8516-6057de9ac085.md) · *technology*
 - [Australia’s drive to transform economy with data centres, aerospace — and meat pies](49bb03a5-e9f5-45bf-8c2c-b02d3fcfa712.md) · *technology*
@@ -84,3 +92,4 @@
 - [FirstFT: Netanyahu moves ahead in Israel’s election](fadbee3f-16cd-4892-a41f-7d6682b77e4d.md) · *martin-wolf* (gillian-tett)
 - [UK aims to establish if Poundland owners are trying to force its collapse](0f402706-868e-478c-9ff2-81b7ca7292d3.md) · *ft*
 - [John Healey to reverse cuts to cash Isa allowance](619978f5-4400-4bf0-8b1f-4cf62bee9774.md) · *ft*
+- [FT Crossword: Number 18,517](e6afd97e-2ce3-4281-8b98-d0678aa54705.md) · *ft*

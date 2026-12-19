@@ -1,22 +1,28 @@
 # 2026-11-30
 
-58 articles · [November 2026](../README.md)
+71 articles · [November 2026](../README.md)
 
+- [Letter: If GTA VI is a how-to video, it skips the key chapter](602452fe-c95d-4dd8-b968-00d07ee359dd.md) · *ft*
+- [Letter: The SEC chair and his Aunt Sally sallying](5a4ce2f6-f381-4f0c-b1b8-57bca0df3629.md) · *ft*
 - [Letter: Britain is laying grid like Gromit lays train track](b421d07f-0685-4168-a580-cf302cb0f39d.md) · *ft*
+- [Letter: Miliband’s dilemma on who should be the new UN chief](c6e3056b-c828-4f27-9610-d759bb69e337.md) · *ft*
 - [Letter: When workers feel a psychological contract has been broken](60fb6c23-b68a-4076-91e9-249175edd084.md) · *ft*
 - [US tech stocks rise at end of bruising month](b6501c1e-5296-4214-925a-55032304816a.md) · *markets*
+- [Spain’s triumphant far-right ‘man of action’](3e6d3316-0063-4b69-b650-56c65c59b48c.md) · *ft*
 - [Europe’s business schools race to catch up on AI](3c5f164a-98e2-4fcc-b449-95ef16dea93a.md) · *technology*
 - [The political tide turns in Spain](6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f.md) · *ft*
 - [Tarted-up tartans travel beyond Balmoral and ‘Braveheart’](9c0e7e65-bc29-469e-96ab-021601ea8808.md) · *ft*
 - [NHS to use AI to identify patients for clinical drug trials in London initiative](39bb51eb-cd14-4ef4-acb8-4799319ab5a2.md) · *technology*
 - [‘We drilled all the easy wells’: Is America’s fracking boom over?](68be9c58-2789-4f90-aecc-6ff3f2374353.md) · *markets*
 - [Energy sector confronts $675bn bill for ‘just in case’ system to reduce disruption](7629f8ea-daa6-4e9d-a91a-4f48b1e1235f.md) · *markets*
+- [How Brisbane became the buzziest city in Oz](74b9c336-dd21-4057-be64-7f0f4ae16245.md) · *ft*
 - [Inside the Lancia cult](6c2e4fe2-8808-4915-ba00-a2df272e5b15.md) · *ft*
 - [Gold industry calls for crackdown on $90bn illicit trade](3acfa994-06b6-48e8-89c1-d8986c321ed0.md) · *markets*
 - [America’s retirees are more vulnerable than they might think](efac7d69-5804-409b-9ab7-a5eaefbfebca.md) · *equities*
 - [DR Congo welcomes tougher US line on Rwanda as fighting rages](1d4e89d2-f092-4881-a5a9-f1e3a58c6a9b.md) · *ft*
 - [Kanal Pompidou — Brussels’ astonishing new €230mn museum of modern and contemporary art](2b39ea39-d6e8-45ca-88d6-89fed5b08850.md) · *ft*
 - [European petrol prices near Iran war lows as refineries crank up production](4e71f1d6-d71d-4aeb-857b-d6c08861eec1.md) · *markets*
+- [How Saudi Arabia’s dreams came under attack](704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb.md) · *ft*
 - [UK’s Ministry of Defence agrees £500mn private capital deal with Bridgepoint](3c3a81b9-26a7-4e47-9ada-6cf9ef40fae3.md) · *markets*
 - [Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche](eda79566-017a-479b-aef5-e9c60104d05e.md) · *markets*
 - [Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax](e92c46ab-fd2d-4cdf-b098-26958e0457d8.md) · *ft*
@@ -24,17 +30,23 @@
 - [What Spain’s lurch to the right means for the EU](cd55274b-1ce7-43b0-8c0d-57e262322f4b.md) · *technology*
 - [FTAV’s further reading](cddc5880-f787-4557-9650-4e7d552c6c56.md) · *alphaville*
 - [Whatever happened to the Japan repatriation trade?](1f7983b8-ed66-4c70-b7d6-4a8d521ebffc.md) · *unhedged*
+- [Green energy investors place bets on Mexico’s solar and big battery projects](e018636b-aea9-407d-a6d3-1c5fbd2e8791.md) · *ft*
 - [Vistry shares plunge 75% as housebuilder turns to shareholders for cash](665f3045-1136-404e-84db-d09370345cce.md) · *ft*
 - [Markets threaten to force hand of policymakers and companies](52b0e15e-e3ea-4dec-af53-b3cc84230340.md) · *markets*
 - [DWP cyber attack will only make politics of AI more fraught](3d7fc602-af3c-4cfa-a9d9-893cb7550152.md) · *technology*
 - [Europe can beat US and China in industrial AI race, says EU envoy](102b6f9e-6351-4b8d-9931-8ba61f9dcdc8.md) · *technology*
 - [Scottish Mortgage warns of ‘fraudulent’ liquidation notice](4e7885bb-3076-4d5c-b822-a2306ccab97c.md) · *markets*
 - [Nvidia’s Jensen Huang heads to Washington facing tough questions](ceb9b791-b771-44d5-9b79-39f11c67af47.md) · *technology*
+- [Texas ‘blue wave’ threatens Elon Musk’s SpaceX expansion](268385eb-c630-4a93-a2d5-c91d2f35ad55.md) · *ft*
 - [20 joyous ways to spend it in December](89698792-77c0-4221-ac57-4fee4b3fc434.md) · *ft*
 - [Ukraine funds war-risk cover as insurers’ appetite ‘dries up’](01ede88a-966f-4f24-8504-8de8f7e30cb6.md) · *ft*
 - [UK arm of Iran’s Bank Sepah collapses after being hit by sanctions](2b010518-3995-462e-833e-642a52798292.md) · *markets*
 - [Epic: The Many Lives of Pelé — the man behind the myth](77d57455-1328-4c83-a3e9-5f0d5d3a12d6.md) · *ft*
+- [Why is anyone running in Jakarta’s toxic air?](4cbda306-d44b-4954-915f-e1bd10cee145.md) · *ft*
+- [Adriana Mater, English National Opera — a tough-minded portrayal of war and sexual violence](e732cc28-2796-453f-886b-6cceca85503d.md) · *ft*
 - [Europe’s far right will not revive fascism](63e1380c-dff6-48ce-aa35-b8495ac3a59f.md) · *ft*
+- [All in all, it’s just Donald Trump patching his wall](ca85eef3-1978-456d-9fb9-489e16216fc0.md) · *ft*
+- [UK commits extra £2.2bn to troubled Ajax programme despite damning report](a8d1f64c-b0aa-40ac-a9be-ddea263bba26.md) · *ft*
 - [The Fed should kill calendar-based forecasting, not forward guidance](1d0dff2f-f066-45b0-8443-7b27dfc2c7a2.md) · *alphaville*
 - [India’s economy surges despite Iran war](e8ebe894-7c33-41bb-a350-c6bd987dd714.md) · *ft*
 - [Iran’s currency falls to record low](ec74a5d7-9f38-4332-9ce8-9df6cebfbd96.md) · *markets*
@@ -46,6 +58,7 @@
 - [Andy Burnham warns of AI ‘tipping point’ after cyber attack on UK welfare system](0729dd21-af59-4f59-a1ad-aca66967012f.md) · *technology*
 - [Spain’s election winners have one big reason to play nice](1411d8a6-5efa-45d2-967a-590204fd783d.md) · *lex*
 - [Tobacco stocks defy the market’s cult of unprofitable growth](f8157a17-57e1-422b-9c39-d726d2f7a23e.md) · *lex*
+- [Tata board backs IPO plan for India’s biggest conglomerate](4059e1af-711a-4a9d-9519-3de250921f4e.md) · *ft*
 - [Jo Nesbø on rock-star form — and other gripping new crime stories](dc1f718d-dffb-40f1-b577-2fcbfdf40adf.md) · *ft*
 - [Accenture buys majority stake in Volkswagen-backed engineering group IAV](fadfdf44-69c4-40e7-8bc5-5b2c92166490.md) · *technology*
 - [The US financial system needs updating for the AI revolution](eb2b3434-5e23-4483-bcd7-9896971ce8f2.md) · *markets*

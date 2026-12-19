@@ -1,39 +1,50 @@
 # 2026-10-11
 
-38 articles · [October 2026](../README.md)
+49 articles · [October 2026](../README.md)
 
 - [The prisoners of war at the heart of Korean-Ukrainian tensions](ff4ec1b7-1ccf-4aa2-8ca0-8faa3bfa0c6e.md) · *ft*
 - [US hits commercial tanker in Gulf of Oman as tensions flare](f9b9f937-97b0-4a03-90f6-05d7c7344ab9.md) · *markets*
 - [Global private equity fuels Indian healthcare’s push into smaller cities](09cde3c2-26d3-4390-8fc0-f6292561a5bf.md) · *markets*
+- [How business schools teach leaders to beat burnout](21aa3304-8ea0-48ee-86f7-4a78afd13229.md) · *ft*
 - [Trump is failing to arrest decline in popularity, FT poll shows](f6d29414-412d-4422-a5f4-cb3338f73d3a.md) · *ft*
 - [Inside KKR’s €22bn bet on Italy’s telecoms network](eee10b3e-5a61-4e75-bc7e-c815dab30dd6.md) · *ft*
 - [Why are our children not flourishing at school?](1ef0813e-843a-477b-bca8-457afba61ed4.md) · *ft*
 - [Academic publishing is a study in fighting AI slop](ec58cb02-fe44-4d64-af8c-eca22bfa3be3.md) · *lex*
 - [What would Israel’s opposition do differently?](9a97cadd-ac19-432e-8850-090f59e8d00a.md) · *ft*
 - [12 easy weeknight dinners that don’t feel like a compromise](8d828eed-9a06-4650-87dd-3a8d2cf3adb8.md) · *ft*
+- [Heart disease patients treated at home under new NHS scheme](b9822f5d-260a-4db0-8ab1-7551c5907a49.md) · *ft*
 - [China’s growing debt burden limits space for economic stimulus](a0ffc43a-231a-40aa-b5f9-521757830087.md) · *ft*
 - [Russia steps up bid to kill European defence chiefs, spy agencies warn](5da2dd05-9583-4a75-b018-2c5024383ec4.md) · *technology*
 - [What if AI prefers CVs written by AI?](b7671d34-878e-45ae-ba6e-fd83dfcdd46c.md) · *technology*
 - [JPMorgan bets on European asset management growth](bad44d91-2324-444c-9070-ea5beb406593.md) · *markets*
+- [Energy secretary pushes John Healey for more Budget support on rising bills](cfb7a7a9-90c2-4ed9-8b3b-e8477430d77f.md) · *ft*
 - [The problem with your AI therapist](ab9e2f3e-1586-4c63-b423-6a179437fc13.md) · *technology*
 - [Private equity can cut ‘best’ deals in current climate, says Permira boss](b42bb760-3eda-430d-adfd-69c359425c1d.md) · *markets*
+- [UK could be fast-tracked back into EU, pro-Brussels group argues](3aa9641e-55a6-45fd-bd08-1806306716e9.md) · *ft*
 - [US justice department probes TV networks over Trump pool coverage](3004a030-d64e-4ff7-a70d-ea379b4784af.md) · *ft*
 - [India’s ‘Cockroach’ movement plans more protests after release of leaders](9b30ee59-b542-48b8-85f6-d60dce897342.md) · *ft*
 - [Smelly seaweed and strong peso hurt tourism at Mexico’s beach resorts](7553fae9-f65a-4101-be93-cdac921d4c2f.md) · *ft*
+- [US High School Economics class. France: between the bond market and the barricades](3b2bcf28-42b9-4824-a5d1-d4af5a6a30a6.md) · *ft*
 - [School politics class: How the Supreme Court greenlit America’s gerrymandering battle](4cc1a637-2b8b-48cf-94ff-c85b78507992.md) · *ft*
 - [School IB Geography class: Why people don’t want to have children any more](0ab22e46-13c5-42d6-8da8-49994542cc72.md) · *ft*
+- [US High School Economics class: The best, worst and strangest ways AI is really being used at work](fba7414b-0015-402d-b4fa-dc92287354cd.md) · *ft*
 - [John Healey rules out cutting ‘mansion tax’ threshold to £1.5mn in UK Budget](b1ff2ac0-843d-4b2a-b848-c840a2decfb8.md) · *ft*
 - [The collective global duty to safeguard time](ae389f53-ebd4-4188-9b44-266770595158.md) · *ft-view*
 - [Will September inflation cement US interest rate policy for the rest of the year?](eae9d22f-3722-427f-a33b-aebc58fba2c4.md) · *ft*
 - [Europe can fight the ‘China shock’](eaaf7c65-fc11-41ab-8b83-9a163337fa6b.md) · *ft*
 - [Ukraine’s allies vow to pressure Moscow as Trump claims ‘energy ceasefire’ in place](724ef0e2-4d50-49fd-aef8-abc0534f2f84.md) · *ft*
+- [Pakistan cracks down on Imran Khan stronghold province](786cb0a4-a235-4884-ab1c-b2234bc3cefe.md) · *ft*
 - [Russia ‘interfered’ in 2016 Brexit vote, says Andy Burnham](4fcbf57e-c73e-4ced-be4a-5ecc6f4874de.md) · *ft*
 - [Foreign policy matters — and the Democrats need one](dddba87c-3ed9-4cb5-8fe2-1b1dcc71da6f.md) · *ft*
 - [Oil chiefs pull out of Riyadh energy congress after airport missile strike](a01776ea-4a12-4195-8820-e43a885ba5fe.md) · *markets*
 - [US High School Economics class: In defence of big business](93b02a71-5d10-4cc6-b7b5-091da6aa4d7e.md) · *ft*
 - [US High School Economics class: New offices in London are full of empty bike racks, complain developers](9dc6ce90-443d-462a-bdbe-9790907060cb.md) · *ft*
 - [Can Russia meet Trump’s diesel demands?](445b2856-a276-4d4c-bdea-44799d771c21.md) · *markets*
+- [IMF and World Bank to warn central bankers of a gathering storm](5b90cdd3-b78b-44ee-8045-8a0602ac0ef4.md) · *ft*
+- [US threatens to block arms for Ukraine over attacks on Russian refineries](68fd8c4f-6f34-4f6e-a52c-76f635164031.md) · *ft*
+- [VW chief calls for France and Germany to co-operate on China car fightback](258611cc-d4ec-40f7-9d3e-930991725837.md) · *ft*
 - [EU ‘safeguards’ hybrid car sector from Chinese imports under new deal](7e48dd50-957c-4f45-ad24-ce628ca7e06a.md) · *ft*
+- [Raphaël Glucksmann wins nomination for France’s centre-left](655af6f3-552f-4f51-aa52-02168cdae4fa.md) · *ft*
 - [Trump faces Republican opposition to his diesel deal with Russia’s Putin](debf0be6-d5aa-4ba7-bb66-7daf770d99ff.md) · *markets*
 - [FirstFT: Diesel prices slip after Trump announces ‘energy ceasefire’](7dc561ba-a386-479d-9633-9209b76b1812.md) · *markets*
 - [FT Crossword: Number 18,503](9d1e9a29-6b8a-4b3d-8771-2916672d405a.md) · *ft*

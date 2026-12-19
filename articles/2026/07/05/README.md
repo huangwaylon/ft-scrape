@@ -1,6 +1,6 @@
 # 2026-07-05
 
-39 articles · [July 2026](../README.md)
+40 articles · [July 2026](../README.md)
 
 - [Donald Trump defies storms and heatwave to deliver July 4 address](e197cb3f-0329-4c3f-8f04-3f0b768cdb30.md) · *ft*
 - [Cider wars brew in the EU over relabelling proposal](b2b7cbeb-511e-41ce-982b-a08b070f0171.md) · *ft*
@@ -41,3 +41,4 @@
 - [FirstFT: US voters say Trump’s Iran war not worth the cost — FT poll](d653e868-086c-4b15-a140-23081ac562a2.md) · *martin-wolf*
 - [School politics class: White House seeks $88bn from Congress as Donald Trump clashes with Republicans](fe84ceb2-6028-4102-916c-57564276f89d.md) · *ft*
 - [FT Crossword: Number 18,418](c1e91aa5-c85e-40b9-9d8a-2dbcf269a858.md) · *ft*
+- [‘Fundamental overhaul’ of UK police leadership needed, says David Blunkett report](d6ca279f-4b01-4839-a90e-9f7ac170eb3e.md) · *ft*

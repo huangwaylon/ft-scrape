@@ -1,27 +1,46 @@
 # 2026-11-07
 
-33 articles · [November 2026](../README.md)
+58 articles · [November 2026](../README.md)
 
 - [Correction: Central Yards development](f7f9ee70-548f-4c89-84da-0503c837ccef.md) · *ft*
 - [FT Crossword: Polymath number 1,412](055fd564-1f25-46ed-9647-1bfa3e3bb453.md) · *ft*
 - [FT Crossword: Number 18,526](5beb51eb-e18c-4b06-b490-1a897e349fb2.md) · *ft*
 - [Letter: How Trump was rebuked in Noblesville, Indiana](8516283e-3db5-4f97-be27-899b383ee372.md) · *ft*
+- [Letter: Pushback from a passport collecting hobbyist](4696348f-6f2d-4e86-a886-a426f5456dd5.md) · *ft*
+- [Letter: Tennis booking bots and AI personal assistants](fa28343f-a3a4-4f53-9464-2a22d34374b8.md) · *ft*
+- [Letter: A Cambodian city unfairly stigmatised](fed2090f-e657-407e-8126-826c3f25b7a0.md) · *ft*
+- [Letter: Cézanne, grave man . . .](c7fd48dd-53af-457f-9f2a-20286c2ee7c7.md) · *ft*
+- [‘It’s almost like a nightclub’: Hyrox takes off in China amid fitness frenzy](ac76efa6-a309-41c6-ab51-b64225f2c18b.md) · *ft*
 - [US believes Nvidia’s Huang had romantic relationship with alleged Chinese spy](a55a2a22-4479-4f93-a445-6147a5c6d790.md) · *technology*
 - [Martin Wolf on the US midterms: What will the Democrats do next?](b03f1688-be8f-4c7e-946d-7ccea5d9d524.md) · *martin-wolf*
+- [The ‘Wind in the Willows’ whimsy of a Wiltshire renovation](4e360d97-ed2c-4ef1-80e3-6eb5df761f91.md) · *ft*
+- [Renault readies for ‘golden moment’ for EVs in UK despite Chinese onslaught](b5b257db-f662-46b9-b5b3-e5c4f6063296.md) · *ft*
+- [Semyon Bychkov: ‘The KGB found out I was not politically reliable — then the doors closed’](88ee094c-58f2-453b-85a2-43ceefec9194.md) · *ft*
 - [Don’t underestimate the joy of odd jobs](b8110f9c-5ef5-402c-90b8-171405af35e2.md) · *ft*
 - [Pop stars are invading the movies — but what’s in it for Hollywood?](f7d45e8d-759d-44c6-bb01-8fbebe1f2449.md) · *ft*
 - [The curious case of architecture’s Neolithic revival](90fcc455-c05f-4b44-97a6-0dd06d9b42d0.md) · *ft*
+- [Five great British getaways](04b1bc84-981e-4996-b98e-ade9603045b8.md) · *ft*
 - [‘I don’t do business plans’ — serial entrepreneur Marcia Kilgore](b1262eee-c146-46b3-a925-8762e46e242b.md) · *ft*
 - [Basil Charles’s guide to Mustique](94961399-fc18-4346-a409-6b4e7eb86c1d.md) · *ft*
+- [Somethin’ Else — a doomed rock star’s last blast of teenage frustration](cd1bfdf2-c995-4375-b23b-1c7a0fb00c35.md) · *ft*
+- [How the swimming pool became an artistic obsession](8640ebb6-8125-420d-ba11-916ce6c9be96.md) · *ft*
+- [Zylia, the Greek-Cypriot restaurant we need](0eb3068a-6199-4706-b99c-23fe6302997b.md) · *ft*
+- [Greece’s island wines are making waves](8b29cf58-6cac-4129-811d-4c58249393fb.md) · *ft*
 - [K-pop super-fandom, my daughter and me](32066a67-a697-4eb4-a779-c6dff8cc2ac7.md) · *technology*
+- [Renate Reinsve on her divisive film Fjord: ‘Anger, happiness, confusion? Fantastic!’](663d8b18-3272-4df5-9953-ae2b00edd6c7.md) · *ft*
 - [Stock market casino: the rising stakes of ‘gamified’ investing](47831fae-3ecd-4fc0-9921-fd1933d75cd4.md) · *ft*
 - [A bad case of Fright Face](83afefc2-e974-4266-b7fb-3596282f276a.md) · *ft*
 - [Why does America hate AI?](af97585a-3381-42a9-838b-9a205ab81232.md) · *gillian-tett*
 - [Mississippi election marks political earthquake in the Deep South](0700baee-1a7f-4dc4-ac95-5b98e1868d96.md) · *ft*
+- [In search of skiing nirvana in Norway’s far north](db2a7bec-5863-491b-9c64-59e4de48db05.md) · *ft*
+- [House & Home Asia Living Special](480e2d24-c5dc-4ef1-9f1c-c31579a787e9.md) · *ft*
 - [Peter Frankopan on Constantinople to Istanbul at the V&A — a sparkling tale of two empires](d76bc5c3-1f43-4c91-b02c-2547b4995cb5.md) · *ft*
 - [Russia ships metal via the Arctic to evade Ukrainian strikes](80d91653-c210-43cd-b91e-2b8c644561c1.md) · *markets*
+- [An apology for slavery will help build trust across the Commonwealth](510f4a2e-0c7a-48c9-bee6-eabc704b1907.md) · *ft*
+- [No, ‘mogging’ does not signal the decline of the English language](e25b73c7-9c6c-446b-b9d2-8f82d458bcf8.md) · *ft*
 - [Now is the time for gatherings](25470ea7-2a13-4dc6-af41-de2d1d78c715.md) · *ft*
 - [How Wall Street’s all-in bet on AI blew up](5a6806f0-e82e-4b34-b761-f9877e2b511c.md) · *markets*
+- [Transcript: Martin Wolf on the US midterms — what will the Democrats do next?](9b600c15-4e89-4412-8e86-fad50ad58d1d.md) · *martin-wolf*
 - [Zelenskyy to be honoured with UK state visit in 2027](bc1814b7-fbd0-4d05-8ba3-c61115c80735.md) · *ft*
 - [The mother of all American course corrections](452cf328-c819-482e-8f2c-61b65c96f8ce.md) · *ft*
 - [John Frieda, celebrity hairstylist and businessman, 1951-2026](cc74a91e-e9be-41d4-85dd-a198252db485.md) · *ft*
@@ -30,8 +49,14 @@
 - [Trump’s defeat heralds a US retreat](f80ff605-6f6e-4b5d-9fab-20276b78e9b7.md) · *ft*
 - [Burnham’s 10-year plan morphs into ‘high-level’ blueprint](8e34dba9-8ebc-4499-9274-f88d02ad691c.md) · *ft*
 - [UK will not slow down on AI despite backlash in US, says growth minister](47dba9d2-4c82-4e17-969d-f1728ef13a5a.md) · *technology*
+- [Laurence Tubiana: the climate struggle is entering its ‘post-Trump era’](b0e51456-6b6c-4412-abfd-1386c2b552e6.md) · *ft*
 - [Chart of the Week: Data centres rebuked](9d40f40a-cbf2-46f5-b3d0-cee554e35298.md) · *unhedged*
+- [What will a Democratic Congress mean for Ukraine?](fac3a560-7845-4acf-9487-54ec8a445d74.md) · *ft*
 - [US plan to overhaul air traffic control system like ‘changing a tyre at 70mph’](1cbee3e3-b4cf-4831-bd4e-ac1653c7c7c7.md) · *ft*
 - [New Zealand’s National Party takes narrow lead in tight poll](76a2208d-62c8-46f7-bada-554201d78cf4.md) · *ft*
+- [A bank collapse exposes the dark side of Latin America’s star economy](d72099c5-22ca-4c62-8dd0-afa721818d9a.md) · *ft*
 - [Berkshire Hathaway steps up share buybacks with $9.6bn of purchases](1f153350-2377-4e48-a073-0539376eab4c.md) · *equities*
+- [French far-left presidential hopeful pledges ‘revolutionary’ remaking of society](5cb562ec-5493-4ff3-bd2d-99cc9cacfa73.md) · *ft*
+- [Gunman kills six in Kraków shooting](0fab9ede-4fa1-4f94-b23e-e32f07a6b7df.md) · *ft*
 - [Donald Trump asks UFC boss Dana White to be new press secretary](52c3c7ac-f0ee-4b90-a2c8-68e76d120a79.md) · *ft*
+- [Israel’s president gives Gadi Eisenkot first chance at forming government](bf737648-b974-4f87-ba0b-958f2aff1163.md) · *ft*

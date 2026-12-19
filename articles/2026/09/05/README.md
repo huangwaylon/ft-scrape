@@ -1,6 +1,6 @@
 # 2026-09-05
 
-62 articles · [September 2026](../README.md)
+71 articles · [September 2026](../README.md)
 
 - [Letter: How incuriosity was the making of Mussolini](94549ada-3087-4257-96fe-79017d791044.md) · *ft*
 - [Letter: Old Penn Station felt like entering New York as a god](1e002a5c-6117-47c1-93c1-7faba0748927.md) · *ft*
@@ -13,7 +13,9 @@
 - [Letter: Quality journalism with hometown authenticity](b126bbf2-ac17-4f0a-ad28-b3531a777d7e.md) · *ft*
 - [Letter: Bacon sarnie coronary care](f382bfeb-1b98-4755-a9ac-adcd4cf50a5d.md) · *ft*
 - [Letter: Was that a Moses message on front door security app?](c338107a-311b-4b69-966e-a2b787c8a1c1.md) · *ft*
+- [Correction: Lord’s cricket ground sponsor](38751fc6-d955-49bc-bbf4-940ebcda4d85.md) · *ft*
 - [South-east Asia choked as Indonesian wildfires and volcanic ash spread](0f3b5dea-b0d9-49ec-9b06-a86e389c4fbd.md) · *ft*
+- [Transcript: Reform in hot water … again](a06a20d2-5657-436c-b337-30d3241f81b5.md) · *ft*
 - [Extended chat: Top US trade official defends Trump’s record](301d0c66-38fa-4020-acf4-fc9f5547e783.md) · *ft*
 - [Twin guest bedrooms are now twice as nice](b927dc61-03a8-43cc-8505-9e9979dfe532.md) · *ft*
 - [Bill Pullman on Everybody Digs Bill Evans: ‘There’s a lot of anxiety when you can’t really express things’](81e2acfa-abb9-470d-a091-bff3022740e3.md) · *ft*
@@ -40,23 +42,30 @@
 - [US Republicans revolt against Flock AI surveillance as tech backlash intensifies](b207536e-6def-4080-878f-d0eba61d11e0.md) · *technology*
 - [HMRC considers criminalising ‘reckless’ tax mistakes](676ae308-3609-4fb8-881f-0e5e3a1af0ca.md) · *ft*
 - [Jay Rayner: the British genius of things on toast](50555a66-1704-40ad-a093-c1c97796fd41.md) · *ft*
+- [All creatures great and small](6c073fe7-294a-42fc-8096-f8ad2a6bce5a.md) · *ft*
 - [Rerun or sequel? Naomi Klein and Astra Taylor on end times fascism](bd134250-00d8-4bfd-bf4b-d32479ac0fed.md) · *ft*
+- [UK inheritance tax planning: tips to trim your bill](b190631e-2915-4ce5-827c-df25e50fae52.md) · *ft*
 - [The prime minister won’t cut spending — here’s how I’m cutting mine](a00520d1-0347-4060-9ac2-09f8a3c5eda0.md) · *ft*
+- [Deep powder, star coaches and a resort like no other — the magic of ‘summer’ in Portillo](bf175d0c-d34b-41ab-a6c8-adb7dc7b0a65.md) · *ft*
 - [‘In search of a better time’: a Gen Z response to digital slop](32006b7d-3a33-43b1-9297-d66551dd9f75.md) · *technology*
 - [The Gloria Steinem I knew](013487b2-c312-4d96-81e0-48da1d6f3945.md) · *ft*
 - [Camaraderie and nostalgia: how Germany’s far-right AfD is winning the east](bf518b6c-ca5c-49d3-b16a-4aa5bcf25ed9.md) · *ft*
 - [The other side of the 1990s](845a0760-cf73-4e06-b378-233123361a50.md) · *ft*
+- [‘What the blazers?’ The long fight over school uniform costs](1e2ceb39-1e32-41d9-bd49-f3d2c7e0c574.md) · *ft*
 - [Is Keynesianism dead?](e1afdbf1-eb21-45c0-ad88-1ec0913b1f7c.md) · *ft*
 - [What would Socrates have done with the new Dyson toothbrush?](3c2b0af5-2d09-4ead-a089-82287f63d11c.md) · *ft*
 - [The gloves are starting to come off in markets](d3f7a1a1-7fc1-4349-a202-a6fee6ef4a5b.md) · *equities*
 - [Uber picks a side in driver vs robotaxi wars: its own](18639405-0e49-44e5-be69-cd7988cbdf27.md) · *lex*
 - [Ryanair’s cuts have done other airlines a favour](37186fb1-5b49-4242-a7c1-4ef06ecfc811.md) · *lex*
 - [Jefferies fund caught with $500mn exposure to second alleged invoice fraud](6bde3e74-9a7c-4528-9b9c-42a14eec0414.md) · *markets*
+- [Transcript: Extended chat — Top US trade official defends Trump’s record](36a00d5e-05b5-47e9-a358-48dc3adee788.md) · *ft*
 - [Design special: London 2026](f418efa4-40ac-45e5-9a1c-593790610920.md) · *ft*
 - [The NBA drops the hammer on Steve Ballmer](9876d74e-ab17-4b15-a129-2de0c030b1b7.md) · *ft*
 - [Masked protesters block Dover port roads](53751b68-5af6-42ec-9d93-bf3daee6acdd.md) · *ft*
 - [Europe Express: faces of the ‘new right’](dd2069b2-9fa0-4b87-95dc-cd7ee75f3096.md) · *ft*
 - [Treasury sell-off piles pressure on weakest US borrowers](6e096712-5abe-48c5-8e4d-c0042f947639.md) · *markets*
+- [Pro-Israel groups fight to help Republicans keep control of Congress](c98f4d9b-ec17-4bc0-a137-dbd12a23cba6.md) · *ft*
+- [Trump envoys take Ukraine peace proposal to meeting with Putin](9ae2c655-bcf7-4ef2-9a9b-0855248d06a0.md) · *ft*
 - [‘Sowing doubt’: Trump’s attempt to change voting causes chaos for state officials](47ac914f-ab0e-441b-9152-9ef06dc17741.md) · *ft*
 - [Jenrick seeks to get Reform back on track with tax pledge](82c20c2f-a3d2-45c0-be50-2bed0bfb52b0.md) · *ft*
 - [US strikes three Iranian oil tankers in response to attacks on warships](7c7c07db-cde5-474d-9a20-8e2c2f273d4e.md) · *markets*

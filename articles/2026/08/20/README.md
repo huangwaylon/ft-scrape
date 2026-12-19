@@ -1,6 +1,6 @@
 # 2026-08-20
 
-79 articles · [August 2026](../README.md)
+93 articles · [August 2026](../README.md)
 
 - [Donald Trump proposed reviving the Keystone XL pipeline. Does Canada still want it?](28a39ff4-cc0b-4a32-93d7-d5fbc8a4bcb9.md) · *markets*
 - [North Korea launches missile barrage after dismissing Donald Trump’s overture](d15d68d5-291b-44d2-8fdf-3afc95308e9e.md) · *ft*
@@ -10,23 +10,34 @@
 - [Letter: Vietnam must do as much for its SMEs as for its conglomerates](f8c4b91b-4325-4d64-af72-b7f1531054c0.md) · *ft*
 - [Who is really buying China’s humanoid robots?](26735a23-315f-47ef-8cf2-6c6ea9713998.md) · *technology*
 - [The box that built globalisation](b88c3466-4525-4e16-b3fe-e10e713a2025.md) · *ft*
+- [‘How bad can it be?’ Chinese animated film becomes viral sensation](1a5a87f5-3935-43f4-bdda-50ff9417128b.md) · *ft*
 - [US Treasury tries to soothe the bond market](4c345a70-24d4-451f-8423-68eb32b3b654.md) · *markets*
 - [The making of the modern Middle East](645f53f7-033b-49e7-9ee6-8d2eaf818871.md) · *ft*
 - [Meloni and Maga: a cautionary tale](41e4528d-0d87-4be3-9c59-46f37cec8136.md) · *ft*
+- [War comes to Vladimir Putin’s favourite Black Sea resort](565f7434-f648-45a8-b0d4-b04a529c39cd.md) · *ft*
 - [David Hockney’s life-defining friendship — and the art it inspired](0c99d0df-5fdd-4a6c-9989-826c8c01d53d.md) · *ft*
+- [I’m a garden designer. Here’s why I hired a gardener](77a035d2-0e83-4dad-8c88-a0256f91fdce.md) · *ft*
 - [Nearly nine in 10 leasehold flats still on the market after six months](f1d8ba1d-d3eb-453b-b2b7-45e1c299291f.md) · *ft*
+- [The Country House at War — when stately homes served as refuges from bombing](95f93526-6569-4c08-bd6d-a7ce571102a7.md) · *ft*
 - [The growing cost to the UK of the nuclear deterrent](e1d82f18-0555-445b-b595-72c54d1dc940.md) · *ft*
 - [Moderna pins hopes on mRNA ‘game-changer’ for cancer vaccines](cd52173f-5863-4996-93b2-c4adb81ad210.md) · *ft*
 - [The UK power system is stuck between a rock and a hard place](57a4cf95-e510-4349-804e-81e7679ccac7.md) · *lex*
+- [Donald Trump wants Washington museums to be less ‘woke’ on US slavery](659a00b4-be9b-467b-a676-cb73e2d3d64d.md) · *ft*
 - [The slow sucking sound of AI](6181c22c-731a-4044-9720-fc4e0d500403.md) · *markets*
+- [How to start an art collection](276ee206-27b2-49e6-bd99-aae39ac59569.md) · *ft*
 - [Top US law firms hit by backlash over ‘crazy’ hiring of first-year students](d70655c1-63b8-4142-aae8-82db916bc045.md) · *ft*
+- [Will Barclays’ latest Wall Street reset finally work?](5ca20d4b-1ec1-4e6d-8994-ba906c7cfd33.md) · *ft*
+- [Two-thirds of UK students run out of cash before end of term](4bf0e154-b028-4ddf-b1c7-5269a8c58ebe.md) · *ft*
+- [Abigail’s Party theatre review — Mike Leigh’s acid social comedy still stings](544dee79-62af-4118-9392-dded7f52c33f.md) · *ft*
 - [Blood clot discovery upends consensus about how wounds heal](403a9b07-dd0e-4c1c-a4a3-5dd9a3470d13.md) · *ft*
+- [Premier League risks ‘eating itself’ as spending and managerial churn soar](30ff2e38-38a2-4e4b-8c63-af84a8d1ece4.md) · *ft*
 - [UK finally showing signs of productivity growth, say economists](6c358cee-d7ec-4542-9c1b-f922b13d48ae.md) · *technology*
 - [Exorbitant hotel prices are here to stay](e8b4cd5b-3927-4afb-b254-c7837b583d44.md) · *lex*
 - [Transcript: US Treasury tries to soothe the bond market](b2db0c31-304b-44a9-8424-b214603ce30e.md) · *ft*
 - [UK internet age checks have boosted rogue adult sites, says Pornhub](295c2eba-da29-434d-84e0-e9de3b0b1cc2.md) · *technology*
 - [Demand for tankers soars as Gulf oil producers search for ways to export cargoes](a8056598-14dd-4a9e-a21d-ad68e9891cc1.md) · *markets*
 - [Private equity’s escapades in the legal market](65d1e0f3-f056-49dc-907a-b76a7f2794c8.md) · *markets*
+- [China hits out at EU probe into JD.com bid for German retailer](073612bf-ba7c-4642-ad64-38fe17a55489.md) · *ft*
 - [Transcript: The making of the modern Middle East](1423edf6-9e72-440e-88bb-6ac0faf7d856.md) · *ft*
 - [Federal Reserve policymakers are becoming more hawkish](f366abee-4017-49a0-899c-cd93609ff5da.md) · *ft*
 - [Hong Kong’s CK Hutchison seeks $1.5bn from Panama in canal ports dispute](1e4824c8-446a-4c96-9d35-b3bc0b20596a.md) · *ft*
@@ -40,6 +51,8 @@
 - [Russia launches deadly missile and drone attacks on Kyiv](736418a3-6d0d-4425-91df-9671db4c9b7d.md) · *ft*
 - [Travelodge chief steps down after female guest assaulted](30b131e4-758b-4fe5-8d8b-09c32834622a.md) · *ft*
 - [JD Sports warns on profits as US sales tumble at ‘King of Trainers’](06a70904-23ee-494c-a48b-070fdbcd7113.md) · *equities*
+- [Taiwan proposes record defence budget to resist China pressure](07573ffc-5c7b-448e-867e-c3b8840b11ce.md) · *ft*
+- [Donald Trump announces fresh ‘economic warfare’ on Iran](785aafd1-705a-47da-b016-032d66e449c0.md) · *ft*
 - [Zack Polanski remade the Greens — but at the risk of a backlash](c000ba8f-2642-4099-80b6-5b7e227adf72.md) · *ft*
 - [Growing number of GCSE students failing English and maths resits](f72bb58c-d0a9-43a5-adaf-a68338a1db1e.md) · *ft*
 - [Dr Anna Persaud: how to get the best night’s sleep](56852f3c-ab1b-4def-a956-9a480a7a89ca.md) · *ft*
@@ -52,6 +65,7 @@
 - [Harold Hamm launches multibillion-dollar plan to drill Argentine shale](2e59ab7f-ed8f-4cbe-9faf-b2cb408768d5.md) · *markets*
 - [Why Gen Z is raising a glass to cask beer](9dc248f3-cd64-4157-9075-574c240a6cdb.md) · *ft*
 - [‘Treasury demand has become materially more valuation-sensitive’](f72df19f-29f2-4330-8e27-c69919d56972.md) · *alphaville*
+- [Agrippa by Robert Harris — a triumphant return to Rome?](0ddf7be5-0879-4265-a092-0b2bc9fae1fb.md) · *ft*
 - [Walmart shares tumble as sales growth slows to six-year low](79f1f638-1fd5-40e1-845b-b4a787a12883.md) · *ft*
 - [Coyote vs Acme film review — Looney Tunes alum finally tastes success in live-action debut](e1de1b44-f367-4f68-bd46-197309f0918e.md) · *ft*
 - [Europe, the secret outperformer](90bd90e5-5161-4f56-8dfb-e737479fbb99.md) · *equities*

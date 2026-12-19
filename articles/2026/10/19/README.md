@@ -1,14 +1,19 @@
 # 2026-10-19
 
-72 articles · [October 2026](../README.md)
+90 articles · [October 2026](../README.md)
 
 - [Flight from Israel diverted after ‘threat’ reported](77b859ab-e380-413d-894b-2fe3cf6417c5.md) · *ft*
 - [Correction: Peel Hunt](5fea6f02-fca9-49b4-8b8e-48ae7d1cc95f.md) · *ft*
 - [Letter: Cloud cuckoo land?](4bcbab1e-4202-4850-9aff-9e859b4c7c74.md) · *ft*
 - [Letter: The economic solution to non-compete clauses](04f79657-face-412d-a39a-086efbd37b43.md) · *ft*
+- [Letter: Badenoch’s ‘odd’ IHT pledge](6a67e8db-e60c-47f7-8adc-10d04a1a5ade.md) · *ft*
 - [Letter: Europe’s PR voting systems encourage the extremes](91823134-7dd6-4c0e-b4b4-3d01183fc175.md) · *ft*
+- [Letter: Valuing bank stocks when interest rates are surging](4a6d20d4-c208-4ffb-9d21-fecb7b1539de.md) · *ft*
+- [Letter: Biggest cost of the Iran war is not yet in the data](df592021-8e25-491a-9ec0-3de73a3e9f1a.md) · *martin-wolf*
+- [Letter: ‘Watergate would be a 12-hour news story today’](50e8ba7b-0943-4218-969e-ea7401c10340.md) · *ft*
 - [Letter: Three reasons why Italy is not like America](43b3fcd8-4e2f-4fe2-ae4e-91d49ee48f29.md) · *ft*
 - [Letter: Betjeman reminds us Boots once ran a library service](3af71a3a-a4be-4da3-94e4-2df29304045e.md) · *ft*
+- [Letter: Originality is more valuable in the age of AI](54f5e7ac-d8f3-4bcf-8109-0e45b6aa3575.md) · *ft*
 - [Private equity looks to South Korea as next Asian frontier](0f857d6a-646d-4d19-bcdd-a0f0b4e8585c.md) · *markets*
 - [Anthropic commits 5% of shares to ‘public benefit’ fund](3beab58d-4269-4722-b299-8fa5a93f5a52.md) · *technology*
 - [China’s economy picks up pace with 4.5% growth](cf113314-1077-4ab4-b667-9912656684f1.md) · *ft*
@@ -20,10 +25,15 @@
 - [Rising interest rates derail property recovery as buyers recut deals](aef890f1-e3f5-4add-b1fc-6187e2658106.md) · *ft*
 - [Rise of crypto vaults channels billions of dollars into risky lending](997a975e-dd70-4935-b2b8-2ba5bafa62d5.md) · *markets*
 - [Degree apprenticeships plateau as employers confront increased hiring costs](85545be4-6f36-4ac6-9185-e715ccd5fab3.md) · *ft*
+- [John McGahern: A Writing Life — banned, lauded and a late success](cb070443-a9dc-46fa-8531-71e7167cdbfc.md) · *ft*
+- [Order in disorder: the meaning of stripes](c2018783-5a7a-4caf-99a8-69ea90ddc16d.md) · *ft*
+- [‘I still do generally support him’: US voters weigh in on Donald Trump and the midterms](d375cde1-ec37-4c5e-87ab-a3a655e879d8.md) · *ft*
 - [Which is worse for the planet, your kitchen extension or your 4x4?](2f5e68e3-240d-4b77-87fe-2875932c0788.md) · *ft*
 - [How to downsize your kitchen](ffb638bf-6b1d-4b16-bdd2-ddfb89103d1b.md) · *technology*
 - [Hollywood recasts tech tycoons as bad billionaires](5483aa1b-7380-45d6-be0f-1a4b2098c903.md) · *technology*
+- [The five things business wants from the Budget](af6f84d7-b134-4181-84f3-7811c369f306.md) · *ft*
 - [Luxury ‘dupe’ retailer Quince enters UK market](3dae6c98-afeb-4b4c-9996-4279d4e2e3b2.md) · *ft*
+- [Her daughter had been poisoned by lead. But no one knew how](441501cc-e88b-45aa-81d2-864d76971dec.md) · *ft*
 - [BoE scrutinises Barclays over claim traders misrepresented private credit exposure](f3127b4f-d33a-4431-acff-021829f3aa72.md) · *markets*
 - [The sushi restaurant Tokyoites travel three hours to for lunch](e09b009c-7ba1-4bf6-a329-937d38110ab4.md) · *ft*
 - [Transcript: French government in crisis mode after a weekend of riots](9a056bd8-4a43-4ec4-8226-81afe17c21ab.md) · *ft*
@@ -36,21 +46,27 @@
 - [FTSE as hedge](cce1d9b5-5f36-4c42-ab7b-1b74fc788773.md) · *unhedged*
 - [US stocks recover after AI sell-off](915ea7ca-1f35-4847-810a-fb29e8344496.md) · *markets*
 - [FTAV’s further reading](f5ee9924-0509-4a34-a347-c22278f023c6.md) · *alphaville*
+- [Lindt brings back former boss as steep price rises hit demand for its chocolate](ced5cc49-0efe-4060-88b2-fbd405655df7.md) · *ft*
 - [French bond sell-off intensifies after riots and looting](cc7e577a-db7a-4e12-9a42-443696b98ec5.md) · *ft*
 - [John Swinney tests limits of Andy Burnham’s devolution pitch to Scotland](d98a97e4-5ba4-481e-af20-35dcb2fc3a14.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](eaa86af0-5183-4c3c-a697-c55fc04e4147.md) · *alphaville*
 - [Iranian hardliners say the time for nuclear weapons has come](1f23e859-5e70-4d99-8f9b-56de3d0ae43e.md) · *ft*
+- [PwC revenue growth trails Deloitte and EY](0d89ccfd-50ce-4e74-8112-0a8f53b3afff.md) · *ft*
 - [US grocery giants Kroger and Albertsons head to court in $9bn battle over failed merger](086e66dd-1e1b-4279-ae6b-2ac88757998f.md) · *markets*
 - [Do your jewels tell a story?](865b3d6b-cb2b-44c2-893d-8b5bf5846b80.md) · *ft*
 - [CME plans tungsten futures as demand for weapons rises](96d88d61-002d-4b5c-8e0b-4f50577518c5.md) · *markets*
+- [Ukraine receives partial intelligence on Russian ballistic missile strikes](a381df3f-a1bf-4889-aa5d-e4e594a3ea33.md) · *ft*
 - [Freshfields apologises ‘unreservedly’ over Middle East comments in email leak](6075e0ec-9116-4de4-84e6-d50b5ed1d47a.md) · *ft*
 - [Zelenskyy, Europe and the end of Trump whispering](92f271fd-f96c-4723-91f2-48363b98127f.md) · *ft*
 - [European telecoms groups join forces to challenge Elon Musk’s Starlink](555bbf91-4c38-43ce-94b6-90f7fc04e82c.md) · *technology*
 - [Fences theatre review — a scorching revival of an American classic](1b9e1f8c-f184-42cf-8a58-f97ddf8601ab.md) · *ft*
 - [The self-destructive wishful thinking about European autos and trade](7dbe983c-fcd2-41dd-bbe4-9f38a489e6c2.md) · *ft*
+- [KKR accused by EU of misleading regulators over €22bn telecoms deal](b9d270a8-738b-41cb-9c3c-5fa5ac0c2325.md) · *ft*
 - [UN to cut food aid to 500,000 Gazans over funding shortfall](74f18f8f-683a-434d-9176-b41070d6977e.md) · *ft*
 - [Angel’s Bone review — a brilliant, bruising season opener for the beleaguered ENO](9da32f56-9024-4940-b7f0-ebfb200a7c15.md) · *ft*
+- [The Last Invasion of England — the Dutch armada that built British stability](93a96d46-abf2-4977-afa5-3586521c6709.md) · *ft*
 - [Is smart farming really smart business?](aeb432cd-5d95-4062-b7a8-f494592adb34.md) · *technology*
+- [Shreyas Royal, 17, faces the world’s top players in London Chess Classic](06722cdb-4041-461a-99a5-67bbf0d76c46.md) · *ft*
 - [Indonesia’s market is dysfunctional, not uninvestable](6b460256-2f85-485f-ba99-45f270fe3cad.md) · *lex*
 - [Whither the wealth tax?](68ab0f6d-e5e4-4581-8756-b295400b7b78.md) · *gillian-tett*
 - [US defence stocks tumble as investors bet on Democratic election sweep](e73d0106-486b-4382-8ecc-5c96ac44fdff.md) · *markets*
@@ -58,7 +74,9 @@
 - [Caryl Churchill offers a 20-minute Trump takedown in Triumph](cbd99692-7670-4d29-8483-9db10436aadd.md) · *ft*
 - [FTSE 100 newcomer Ithaca warns of halt to investment if Rosebank blocked](2ad6e5dd-b8c2-4186-a6e2-ba27f222e1f0.md) · *markets*
 - [Violent protests multiply across Europe](d8df36c2-7e8c-4cfb-ad9e-e6e954fea4b9.md) · *ft*
+- [Australian MP struck by car in alleged attack](5f595355-caca-4951-8170-91bb513f7aa9.md) · *ft*
 - [Could Anthropic’s IPO be a turning point for AI? You asked, we answered](8cdf338e-d472-460c-8642-a8f033b99462.md) · *markets*
+- [Saudi Arabia to postpone ‘Davos in the desert’ after Houthi attacks](75a2ee4e-ead9-4d37-b1ea-6fd759c4691d.md) · *ft*
 - [Data centres need protection from drone warfare](15a049f3-b62e-40ed-b304-8a2452713338.md) · *technology*
 - [India’s democracy once went looking for voters. Not any more](8848d06c-c0fa-49ff-af08-880ef4f3ff21.md) · *ft*
 - [Former chair of Monte dei Paschi accused of role in executive’s death](1faf0ed7-53ce-46a4-99c8-216e8e28b9ea.md) · *ft*

@@ -1,15 +1,17 @@
 # 2026-10-23
 
-82 articles · [October 2026](../README.md)
+104 articles · [October 2026](../README.md)
 
 - [Letter: What Nietzsche might make of PM’s hope mantra](c98bfea4-b71a-4848-b604-eeda9b1667c2.md) · *ft*
 - [Letter: The big challenge for CFOs in current reporting season](7fcc3ae8-ac13-4e36-bb02-fbdbe15df8cb.md) · *ft*
+- [Letter: UK needs a credible plan to bring down its debt](1ba7d43b-1f0c-4d5e-9432-e55708bd5eda.md) · *ft*
 - [Letter: My Saturday ‘passeggiata’ before the riots took hold](5453f73e-c69b-41b0-9833-ab1ba1f7ba0a.md) · *ft*
 - [Letter: African states wrong to see informal sector as tax target](7d84071c-0496-441f-bdbd-e350af422f1c.md) · *ft*
 - [Letter: Inaugural lecture of an Oxford history professor](0b07e18a-a837-49be-93cd-f5c7851d2480.md) · *ft*
 - [Letter: Is the west right to dismiss Putin’s threats as bluster?](5f5cca9a-ee81-42cc-adae-613136c2559c.md) · *ft*
 - [Letter: Why Track 17 is a memorable memorial](b3102ff2-1ca1-42ee-9747-6c6725e5d245.md) · *ft*
 - [Letter: Britain’s housing crisis has a northern solution](6adb8770-7fd7-449f-9638-ea36c90ff5b8.md) · *ft*
+- [Bids roll in for Jio’s ‘jumbo’ IPO](5ebcd319-2e36-4a38-8086-8d9d00ff1e99.md) · *ft*
 - [Sydney’s long haul to a second airport](4fe2d4d2-92c8-4f4d-8a79-6afc0a12dc1b.md) · *ft*
 - [Oil hits $117 for first time since April on fears of flare-up in Iran hostilities](8948193b-438b-4d71-a0b1-31dff56fc308.md) · *markets*
 - [Why oil hasn’t ruined the global economy. With Rory Johnston](570a2194-8328-4b49-a6af-c924bcf61963.md) · *ft*
@@ -21,7 +23,10 @@
 - [Milei’s economic reforms under pressure](bba22699-a32b-4c1e-bc19-8a53de122fc9.md) · *ft*
 - [Wealthy travellers boost Argentina’s tourism](4efc4898-769e-4b3f-807f-0685c2903cd0.md) · *ft*
 - [Risks to peso as Argentine elections loom](c97986bf-6d3a-47a9-834c-173228454c3d.md) · *markets*
+- [Could Peronism return as Milei’s popularity falters?](ecfefa34-a0c3-43c5-b892-21c715a355a4.md) · *ft*
+- [Argentina in global trading sweet spot](f1e6e30a-7f2b-49c9-bc8d-ef3821c9695a.md) · *ft*
 - [Anderson .Paak and Cordae go back to rap’s comic roots on Heavy Is the Crown — album review](9bc0bfe6-a6d7-4520-acde-18199280bc10.md) · *ft*
+- [A cure for ‘plant blindness’? Try London’s Royal Parks](90bd7c83-f219-4d2c-be27-c31f77daa662.md) · *ft*
 - [Caught between the US and China](0ce7d049-b264-47da-9aaa-08b33941585a.md) · *ft*
 - [AI oversight needs a different model to banking](f98be079-49af-45c8-9954-ea3bd774c585.md) · *technology*
 - [US pension giant Calpers retreats from Big Tech as AI rally falters](e842173f-6f9f-4115-9e5f-a0f06f0df18d.md) · *markets*
@@ -33,18 +38,23 @@
 - [Government accused of ‘fudging’ consultancy spending to meet pledge](ee40daa9-48a7-4157-b6a1-d2ea3c90dbd0.md) · *ft*
 - [Beware Bessent’s tilt towards short-term debt](bf959a1a-1cd8-41e2-8767-03aa1ac3ed48.md) · *markets*
 - [The living being on your bookshelf](bf1814f5-d3bc-4df6-adbf-0fb980e22235.md) · *ft*
+- [Scientists probe link between early brain development and conditions such as autism](01085941-f97f-44a1-8a37-f7bb84955e49.md) · *ft*
 - [Does the UK overtax banks?](d66ab794-72e9-447b-b6f4-a633dd9fda91.md) · *ft*
 - [Rolls-Royce nears taxpayer subsidy deal to develop new engine in UK](b0d490eb-d136-4114-87d4-d7b013d9cb11.md) · *ft*
 - [How a transatlantic mega-merger fell apart over a leadership tug of war](e114059c-308d-4d8e-8127-f88b0faca879.md) · *ft*
 - [US is prepared for long stand-off with Iran, says Trump envoy](70379a26-c20e-4501-aec9-a9a0089cdd3d.md) · *ft*
 - [Ukraine seeks to move customs checks inside EU to avoid Russian drones](ab922590-7f73-4a84-a3bd-a42cf80c92f7.md) · *markets*
 - [Is Mark Zuckerberg being greedy? Let shareholders decide](876baf7b-f8a6-43e7-b03f-7813ab50f87a.md) · *lex*
+- [The dispute that blew up a $34bn deal](51df7b68-927a-49a5-b596-3b867695b102.md) · *ft*
 - [Transcript: Why oil hasn’t ruined the global economy. With Rory Johnston](a2cb5f68-abca-45fa-a8a5-024a630a91a2.md) · *ft*
 - [How nervous are bond markets about France?](9aa4549e-26f4-4963-94eb-50cf0fc0b8f9.md) · *alphaville*
 - [Healey to promise end of ‘pointless paperwork’ for small UK companies](9193784c-9b3b-4626-bd69-15806b0221ed.md) · *ft*
+- [Serbia’s Vučić faces tough election as fraud fears mount](575c54b3-b194-4338-930b-3f446da5044f.md) · *ft*
 - [Winter arrives in markets](ce0e9d68-c63f-4666-9909-512b929e6284.md) · *unhedged*
 - [FTAV’s further reading](ddd17044-0b38-446b-a973-d0ab80d5738c.md) · *alphaville*
 - [Omer Arbel’s wild cocoons in Washington](0fdb8de4-4790-49d9-904b-390a209da684.md) · *ft*
+- [Alexandra Shulman on saying goodbye to the family home](75153d9f-ce43-4f59-97a8-903a5f4a68e1.md) · *ft*
+- [Selling the devolution dream](785e1f2d-2b24-4863-a70d-3629cf568fbd.md) · *ft*
 - [Why the UK should greenlight both Jackdaw and Rosebank](34946f6f-ccd9-4de5-9f57-136e1a0e2064.md) · *markets*
 - [Anthropic strikes deal to launch European consultancy](df70bf20-e809-48d0-8485-f8f514a7fbc4.md) · *markets*
 - [Fall, fuel rod mishap and failed exams plague US nuclear revival effort](bcc464cc-9d12-4b15-866d-64642de66ca8.md) · *technology*
@@ -55,17 +65,24 @@
 - [Word Circle Number 132](7ff99ebb-2571-4893-8b39-d409584da196.md) · *ft*
 - [Mini Crossword Number 132](46160ede-090f-4cd4-a378-203044985f73.md) · *ft*
 - [The Man with Many Names by Georgi Gospodinov — the ghosts of Bulgaria](2274b9d9-b7dd-49ed-8c4a-8f54cd405e6d.md) · *ft*
+- [Binary Puzzle Number 132](6cb11225-29d5-4e7e-b392-49457a22baaa.md) · *ft*
+- [Confessions of a middle-class prepper](bb1f2a5e-6a87-404a-a89e-4e0c88113827.md) · *ft*
 - [What the coming copper crunch means for the global economy](06209f51-de7c-4de0-8e66-5c621a960b87.md) · *markets*
 - [Ukraine says Starlink speeds still throttled](e67a3d0e-5893-45a5-b098-64a68a4ef032.md) · *technology*
+- [National Crime Agency wins freezing order over £15mn London flat](2fae96bf-4328-4aa6-b68f-af416a9cb4bf.md) · *ft*
+- [100 days of Burnham](8f0b71c3-b097-4126-b0ff-ad7b66676107.md) · *ft*
 - [London Underground blames rising delays on repair backlog](4e3f67c8-70d0-44aa-950e-62190717c2db.md) · *ft*
 - [Hanif Kureishi on rage, resilience and the ‘long work of carrying on’](9743b853-1a19-4693-a353-78e014cf1833.md) · *ft*
+- [Netanyahu threatens ‘aggressive’ offensive after West Bank shooting](e03e092b-c465-478a-b01e-bf21406981cd.md) · *ft*
 - [EU capitals moderate plans to help companies operate bloc-wide](0db7d1cd-be3b-4034-b813-51fc8be88f11.md) · *ft*
 - [FT Weekend Quiz: Half Dome, Mansfield Park and Aesop’s fable](2ded46a4-760a-49a7-85d3-da107f11fcf7.md) · *ft*
 - [FT Weekend Quiz solutions](7f89ff7f-30da-457c-89e2-33b9e8011b23.md) · *ft*
+- [FT Weekend Magazine Crossword Number 816](6c4a86fb-eeee-4cb3-ac17-cc943dd15353.md) · *ft*
 - [KKR founders back Valencia in deal valuing football club at €1.25bn](f75c25c2-4164-4dfc-9d56-fc6a86704c47.md) · *markets*
 - [The meaning of Michigan — part two](22554b78-9a26-43ec-b17c-6dddda3e6d69.md) · *ft*
 - [FTAV’s Friday chart quiz](49bd797f-603d-44b2-a7b2-2540e43d6cb9.md) · *alphaville*
 - [Gold drops below $4,000 as ‘haven’ asset joins market sell-off](5a6e15e9-249d-4d59-a140-c51302930a9f.md) · *markets*
+- [Ex-Goldman banker clears hurdle in bid to call former prince Andrew as fraud trial witness](5198b938-2c9b-4bc6-b148-75a45ae9db89.md) · *ft*
 - [What does the Budget mean for your money? You asked, we answered](90afe6b1-0ca9-4795-9665-cab3e789df96.md) · *ft*
 - [Macron says deadly shooting near Paris was racially motivated](9bf81e98-08b7-450a-a804-51030934646e.md) · *ft*
 - [The biggest ever investment theme has only just begun](c6182105-608b-461e-a274-4b0ae6c224d4.md) · *technology*
@@ -73,14 +90,19 @@
 - [Some Budget tax reforms really are better than others](786adb71-2e7f-4218-b8dc-146bfb1db8b6.md) · *ft*
 - [Stockpickers: Aberdeen, ITM Power, Tristel](2aeaf5c1-1fc2-45ae-a6dd-0634384ae9d7.md) · *markets*
 - [The ledger problem](e3bd8426-defb-41d0-8680-81ce72948e83.md) · *markets*
+- [Directors’ Deals: Safestore directors raise stakes as shares struggle](510f7213-e196-4af3-8ba8-fc51cd741228.md) · *ft*
 - [Global Insight: The ‘cockroach’ protesters Modi cannot stamp out](5260aac3-e339-47f7-8473-d8ccee5d3bfc.md) · *ft*
+- [Donald Trump moves to block certification of Alaska Senate result if Republican loses](b68b8544-4ce9-45d4-b522-cd2f8150e4cc.md) · *ft*
 - [Mark Zuckerberg’s deal to stay in California cheered by wealth tax campaign](859676ae-5fa4-489a-99af-560771dd44a1.md) · *technology*
 - [Russia and Ukraine agree to temporary ceasefire around occupied town of Oleshky](ba33fb18-1dea-4214-9221-228c155a6ac1.md) · *ft*
 - [Tory gamblers stood to make nearly £50,000 from insider information, court told](510e9189-bb32-43e0-8bf7-fec4a78ea353.md) · *ft*
 - [Lunch break under threat as Hong Kong looks at longer trading day](bc13b5f1-387e-4fae-927e-d96ac24ea645.md) · *equities*
+- [Turn Downing Street into museum or flats, says Starmer’s cost of living tsar](72a7cfd6-ab06-4638-8db2-94e02ebacab0.md) · *ft*
+- [Donald Trump to cut Canadian tariffs after pressure from Republicans](d3d12f54-fcf0-400c-96f1-484aea980be5.md) · *ft*
 - [Xi Jinping gathers China’s top communist cadres with focus on discipline](d11b743a-cd2c-4f0d-a464-8750aa8f4170.md) · *ft*
 - [Transcript: 100 days of Burnham](704c68a5-e06d-4b61-8afb-5ba82547457e.md) · *ft*
 - [France avoids downgrade from Moody’s in boost for Macron’s government](840f9c94-cb41-4340-9fc4-41e76d908831.md) · *markets*
+- [FT Crossword: Number 18,514](220dfc01-1908-473e-9bd3-924262189a62.md) · *ft*
 - [FT Crossword: Polymath number 1,410](fcd67a7b-2bb7-40c0-8410-16527ca88535.md) · *ft*
 - [UK sets up AI lab to monitor biosecurity threats](e4481867-fecc-48fc-ad9d-4daaf05d14ba.md) · *technology*
 - [John Healey to give £20bn boost to UK’s business lender and infrastructure bank](4111c10c-c13c-4620-8ce7-df3b4f9324f1.md) · *ft*

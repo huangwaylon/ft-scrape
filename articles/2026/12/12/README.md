@@ -1,34 +1,52 @@
 # 2026-12-12
 
-37 articles · [December 2026](../README.md)
+56 articles · [December 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,417](f6487c60-fb37-43db-b27f-36e6f61c95df.md) · *ft*
+- [FT Crossword: Number 18,556](939c03cd-b2f9-416f-936d-cfc4b1191f0a.md) · *ft*
 - [Letter: My teenage encounter with an American rock legend](735a85e4-3f1c-4a79-b15c-ac5c377f8d19.md) · *ft*
 - [Letter: Political energy into shared action — it’s really that easy](6f40dbb2-cc93-412a-9e0a-091454bfa4bc.md) · *ft*
+- [Letter: Once in a blue moon?](c2aa0cda-b213-49d7-a64d-951b942f13cb.md) · *ft*
 - [Letter: Taxing ‘betterment’ has always seemed reasonable](de4c7cf7-2f06-4923-847b-8a774d2bf51a.md) · *ft*
 - [Letter: Durrell’s widow issues plea to save Corfu’s wilderness](6234eaf0-361d-40f6-adb8-8c7059bb2350.md) · *ft*
+- [Letter: AI and its hefty dollop of Freudian button-pushing](4654d972-66db-4350-a9e0-3d6f4e2b7ec5.md) · *ft*
+- [Narendra Modi hosts rally in Toronto as India and Canada seek trade deal](1b60cb27-6dfa-4dc9-91c6-536aa85788b1.md) · *ft*
 - [US Senate averts shutdown by passing short-term funding bill](279cd337-c20c-4e8b-ba73-6fc95491b07c.md) · *ft*
+- [Why do artists keep returning to girlhood?](618ba6cc-6cdb-452c-a895-1027c014a1c2.md) · *ft*
 - [Presents roasting on an open fire — why Sufjan Stevens is haunted by Christmas](ae1602b7-b778-44d9-801b-beefc60b6f35.md) · *ft*
 - [Ceramicist Mercedes Lucy : ‘A super playful house is a survival technique’](401ba50c-ecba-4ffb-ab71-084e6a09b1de.md) · *ft*
 - [Presents from the past: collectible vintage garden catalogues](b162fc60-7e86-4aed-8fa5-23a9189112d7.md) · *ft*
+- [Lawrence Abu Hamdan, the ‘detective of sound’, leads a listening tour of London](d54b3636-d94d-497c-b748-77877b943adf.md) · *ft*
 - [Zombie ETFs lurk in shadow of the boom](f24ec7a0-f825-4acd-bb63-b4a200538462.md) · *markets*
+- [My weekend in King Charles’s tower](8d986e95-48f2-480e-a173-111afe8badba.md) · *ft*
+- [The booming business of being alone](7ec65521-8790-4b50-a947-acb6ddda0803.md) · *ft*
 - [Singita Elela is trying to reinvent safari tourism…](27d1e988-84e1-4b9f-bc2f-f67ac7a46b0a.md) · *ft*
 - [The best white wines for Christmas 2026, from £8 to £70](167a295f-99b2-4461-b2b7-40208d64f8b1.md) · *ft*
+- [A surprise olive harvest in England](534dc788-c4c5-4c9e-955c-afc022a756f9.md) · *ft*
 - [The HTSI Philanthropy issue 2026](54dbdc28-0e47-4567-ab64-56f2539c5593.md) · *ft*
+- [The doctor who tackled men’s shame](dd28e75c-2cad-42f9-959e-537e28de1e8c.md) · *ft*
+- [How to invoice a military-industrial complex](f356f422-7d88-4699-abac-184790fd7f29.md) · *ft*
 - [The problem with the ‘big money’ Christmas gift](8b1f6c61-e9e6-4171-a8c7-925eb082caeb.md) · *ft*
+- [How often do you pick up a pen?](7c4488d2-e88c-427a-8736-9eedf4388bbc.md) · *ft*
+- [‘Gouty largesse’ — Jay Rayner reviews B Penhale, Farringdon](096d6634-5533-4108-a0e7-cfe119424a92.md) · *ft*
 - [How the ‘barbarians’ invented civilisation](5e69cd1f-d0f7-4f91-9d4b-15cd5aab1d68.md) · *ft*
 - [Herzog & de Meuron’s Memphis art museum makes a virtue of modesty](953de800-1723-43c2-9c6c-92baee4a651a.md) · *ft*
 - [What investors need to look out for in 2027](413f9539-59a8-43f4-97d7-113138918165.md) · *markets*
 - [UK borrowers coming off five-year mortgages face ‘massive’ payment shock](a17fa210-ac15-497b-bd2e-f3c8d6aea41a.md) · *ft*
 - [Market strategists should be bolder](b86278f2-3cbc-4e62-a744-d0d2ff6abe75.md) · *markets*
+- [Michael Morpurgo on the shepherd boy Christmas forgot](01ede2e4-729b-453f-b07e-a46d1173b2b3.md) · *ft*
 - [Offices are busy again — so why won’t investors buy them?](92dcb18e-f424-4f96-a080-c6bc40511d61.md) · *lex*
+- [The unbearable loneliness of Flávio Bolsonaro](fdca10e2-dbdf-48c7-9e8e-96987a232d7f.md) · *ft*
 - [Hizbollah confronts Lebanon’s government in the streets of Beirut](6c1f0bef-53fa-4193-9b29-06bb7b6ef760.md) · *ft*
 - [Frank Miller, comic book creator, 1957-2026](6294bf39-e508-4df8-92f6-897f0849fbcc.md) · *ft*
 - [MPs’ pension fund pulls BlackRock equity investments](a20c4ac1-e909-4971-a12f-1802f609ae35.md) · *markets*
 - [How to tell whether AI is safe](a237e137-e9b6-44a8-be74-fbe781fbfb52.md) · *technology*
+- [The divisions laid bare on Israel’s streets](885b01a5-0f47-408f-80d3-9ddf0cec1518.md) · *ft*
 - [Vistry shareholders balk at housebuilder’s £500mn cash call](edff627c-f6c5-44bb-9bd1-9abda7748310.md) · *markets*
+- [Stop the Waymo — I want to get off](cb42974d-9188-470f-9729-fe21311bbddf.md) · *technology*
 - [How bike maker Brompton can ride out the cycle](020ccea6-8c40-44bf-b524-6737a75778b7.md) · *lex*
 - [Birkenstock’s anti-fashion pitch comes undone](ee194e50-da04-489d-a6ac-4e0e9c90829a.md) · *lex*
+- [Can anyone afford Formula 1?](8388295a-1337-42cc-9a95-07d8959a083c.md) · *ft*
 - [Eleven dead and over 1,700 injured in Serbian arms factory explosions](6ef8e7a7-37ca-4677-ae57-76dec6e21fd8.md) · *ft*
 - [Chart of the Week: Korea and Taiwan are US chip stock proxies](9555e029-538c-4432-804c-6e8c87da1996.md) · *unhedged*
 - [Coatue co-president’s exit triggers shake-up at $100bn hedge fund](803f3efd-4f08-4359-9873-9de1b17a869b.md) · *markets*
@@ -38,4 +56,5 @@
 - [UK Atomic Energy Authority hit by cyber incident](e989ebf2-345b-4849-97f2-9a3574c38ccc.md) · *technology*
 - [Virgin Atlantic latest airline snared in data breach](bf4f5eb7-5827-43ec-bcb6-9d2088050674.md) · *technology*
 - [Iran expands attacks to throttle Gulf oil exports](ed09fb88-32de-4cb7-b21b-5bcb855ac369.md) · *markets*
+- [Trump accuses Zelenskyy of obstructing peace efforts in tense call](2c8f0854-29f2-4970-a6c3-2870a58c8722.md) · *ft*
 - [Canada and India sign deal to remove or lower 95% of tariffs](70e1687d-5dcb-4671-a2ed-1d74edb8ee49.md) · *ft*

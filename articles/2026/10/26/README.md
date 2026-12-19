@@ -1,6 +1,6 @@
 # 2026-10-26
 
-95 articles · [October 2026](../README.md)
+110 articles · [October 2026](../README.md)
 
 - [Lula is re-elected Brazil’s president in knife-edge vote](7585a18f-88d9-4fcd-882d-ed938c7c9c41.md) · *ft*
 - [Letter: Audit safeguards are not ownership structure alone](74ee2bb6-624c-4689-acae-54ace09be76d.md) · *ft*
@@ -15,24 +15,31 @@
 - [AI has changed banking — but not the lessons I learnt](16a51be0-ddfd-4e45-ae8b-236d6ff99d63.md) · *technology*
 - [Politicians should ‘look at the UK economy as a CEO would’, says Lloyds Bank’s boss](825591c9-b5d6-4a6d-99b1-a00b2cb22fb2.md) · *ft*
 - [Kone tries to limit asset sales as it seeks Brussels’ approval for €29bn megadeal](133c0f88-419e-4c6a-ada2-a911ffd90754.md) · *markets*
+- [Thom Browne takes a trip – with Globe-Trotter](1a30a1e1-47ff-463d-b1d0-077f1e179150.md) · *ft*
 - [Guernsey, Jersey and other havens rake in revenues from global minimum tax](4c3bf863-b21b-4626-83dd-26c6da3f0d8d.md) · *ft*
 - [Can Pakistan’s military government make the economy grow?](14242b5e-0975-4c7d-92fd-e7c04e87238a.md) · *ft*
 - [Six makers ‘challenging what’s possible’ at Design Doha](eb934de3-6c27-42c4-a3a2-f72f38763002.md) · *ft*
 - [A sustainable guide to sweater season](f2bb58bc-41c1-46bd-bdfb-29b57a5142b6.md) · *ft*
 - [Music Against the Night by Yiyun Li — life in a minor key](c8d2cf31-6ab5-47be-b369-e48dfe09a7f9.md) · *ft*
+- [The reclusive quant billionaire coming into the light](bc6bba42-0b33-4825-a2c5-cff9b8f5c591.md) · *ft*
 - [Paris getaway: cycling the Chevreuse Valley](f8d1d1d3-d4fb-4a92-880e-480669fa4452.md) · *ft*
 - [Junk borrowers are stuck between a $2tn rock and a hard place](053a8758-2814-45a5-87ca-0c71ce5f7816.md) · *markets*
 - [Tesla’s AI ambitions take flight as rivals race to keep up](c8db9b39-1922-41f3-b8e9-4488d16f8a2c.md) · *technology*
 - [How science built — and divided — the US](6d3d7f31-83f7-42e6-a696-fb0ae9d02de1.md) · *ft*
+- [A day in Benjamin Netanyahu’s heartland](470fbc3a-fd2e-4ad3-8999-25d71e53d173.md) · *ft*
 - [Why class matters in America](a1a6d129-f271-49de-bdbb-671e660b0749.md) · *ft*
 - [We need to know if AI agents are accessing British services](a2be99e5-b952-495f-9776-1ce7e4f994aa.md) · *technology*
 - [Chinese wind turbine maker builds European firewall from Beijing](fa2bdd53-29dc-4e3f-bbd2-5510da3cd88c.md) · *technology*
 - [‘Do no harm’ — what gilt investors want from Healey in the Budget](244ae9ad-0778-4afe-8b6a-c2b1b9f81771.md) · *markets*
+- [Cern chief urges Europe to back new €16bn particle accelerator](103e7328-1434-4223-bbb8-9e3644022d2f.md) · *ft*
+- [Oxford Street’s pedestrian revolution is finally here](e14c2beb-cbcd-4e47-9f30-604b766f88e1.md) · *ft*
 - [Bid for lunch with a top FT journalist in our charity auction](95401223-5dc2-4483-b438-c8bfc2e4d8a3.md) · *martin-wolf* (gillian-tett)
+- [Germany to tap Ukrainian tech with missile purchase](f9476b15-c2b6-4b8b-86fc-58ae5795fb87.md) · *ft*
 - [Deloitte boss gets 45% pay rise as firm cuts jobs](38eb5a47-0d36-4395-b972-4723998b0b9c.md) · *ft*
 - [UK financial ombudsman hits phones to cut through AI hallucinations](5f56b300-f8a6-4834-a2e6-75902880ef87.md) · *markets*
 - [EU weighs mirroring Donald Trump in securing critical minerals](cfb2e934-0000-42e6-93a4-4dffa56f11a8.md) · *markets*
 - [Transcript: Serbia’s strongman leader voted out](8e5f3218-c27b-411e-9003-a4bdfa0d4b84.md) · *ft*
+- [Fed to stick with quarterly rate rises as it removes 2025 insurance cuts](572bc401-9f82-4e49-9282-3e896562f339.md) · *ft*
 - [Alexandra Wilson-Elizondo: ‘People are asking the wrong question’](c16a902b-4d6e-45bc-9012-351ed8fe9723.md) · *unhedged*
 - [The rise and fall of the £150bn ‘diversified growth fund’ phenomenon](cec7ecab-27fa-41ce-93f8-e6a6061599d1.md) · *alphaville*
 - [The reclusive quant billionaire](9397cebb-054f-41e3-86f1-810d3aa19a1f.md) · *ft*
@@ -46,6 +53,7 @@
 - [Saudi Arabia seeks to mend ties with UAE in Houthi crisis](97a6cadc-aedb-40a1-b583-c410d3278191.md) · *ft*
 - [Meta plans $95bn stock offering to bankroll AI expansion](94e5a0ae-874d-447a-bbfc-cd465a1a7555.md) · *technology*
 - [NHS consultants in England to go on strike in November](fc2e08b6-6adf-48b4-91a2-08d8183804d0.md) · *ft*
+- [The luxury Singapore apartments that nobody wants](6b824b26-68f9-473b-b2d8-f129c08b7d07.md) · *ft*
 - [Brazil’s currency plunges most since 1999 after Lula’s election victory](bffe028e-838d-4e74-b05e-62f6db4978db.md) · *markets*
 - [Saudi Arabia to increase electricity and water charges](2f6bee27-293f-4a8e-a718-56e14c3d5b28.md) · *ft*
 - [Update: Lula pulls off election win in Brazil](c222b937-6351-4d21-b7cc-ae6fe21693f4.md) · *ft*
@@ -57,7 +65,9 @@
 - [Anthropic begins countdown to IPO with prospectus filing](f6ecfecd-d797-4d2c-b427-d333297949cb.md) · *markets*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](0cea0155-0318-45a8-bd27-55448a76f17d.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](11dab4b7-46a7-4265-a3ce-8cc969e7002f.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](14382634-421f-4781-a8a4-63d7d663c223.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](18abbafb-c687-4146-8a0e-20497cf73f79.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](1b2891e7-722e-46ec-87de-8c6c1c8ab786.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](40cf5ada-87ab-4848-99bf-47169b1f2226.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](498e2610-655b-4f90-abf5-f33aa82822bd.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](4b2b9c0e-adfb-4362-800f-950f5b905984.md) · *alphaville*
@@ -73,7 +83,10 @@
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](ac555cff-a39c-4605-8ed1-10abf229da24.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](adf0edb2-38b6-43ba-923d-f0546513a954.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](c03b231d-d4d9-4e28-8195-42787cbc0e86.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](c2ea80d0-d7be-46ab-899d-cdaded636849.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](d0edf7b8-ddb6-4e3f-9ed5-28fe1ab3c1b7.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](ef95c534-f663-4fb7-846d-470993483244.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](f50fb59f-ebac-4fe0-aebb-d38f5ff70996.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](fcb1a3d9-66fb-4d8f-9f9c-a8b0884c2326.md) · *ft*
 - [Should farmers embrace AI?](41acd923-d0ca-4441-9079-ec70f904caa9.md) · *technology*
 - [Chess: English schoolgirl, 11, breaks 38-year world record](2643c89a-6e7a-4971-a390-4b34aeed26ab.md) · *ft*
@@ -81,6 +94,7 @@
 - [Who are the students set to govern Serbia?](c3f29989-747e-4734-a29b-568b3c5e488a.md) · *ft*
 - [Apollo takes minority stake in Abu Dhabi’s Mubadala Capital](306b6168-e8be-4781-82e3-d5dea8bc4de2.md) · *markets*
 - [Trump’s fresh campaign against wind power puts permitting deal in doubt](8cdadf5d-5859-422d-982a-fab0e9f2a619.md) · *ft*
+- [This City Is Ours review — BBC’s Liverpool gangland saga is allergic to tedium](e657eb6f-a896-47a2-a076-1bf8ba61e878.md) · *ft*
 - [Faust, La Scala review — a demonic circus amid strikes and protests](74340926-1fc5-405b-a326-016af0d4e09f.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](2c478980-b51a-4cfd-a63d-e55e0a7f67a6.md) · *alphaville*
 - [Donald Trump accused of ‘manipulating’ Catholic bishops for political gain](d8e6fac8-9c71-4e0d-9639-b8cf1d5617b4.md) · *ft*
@@ -96,4 +110,5 @@
 - [UK needs more powers to intervene when telecoms providers fail, minister says](3df6836f-4542-4047-b5d8-0b3a8a3a1154.md) · *ft*
 - [John Healey to focus Budget on ‘everyday fixes’ as energy costs bite](9e9fac4d-117d-46d7-929e-86a7d7c93d35.md) · *ft*
 - [Harry Kane becomes first English player in 25 years to win Ballon d’Or](0139bf89-1906-460b-a976-663a36010889.md) · *ft*
+- [FT Crossword: Number 18,516](182383af-71d3-4489-8e2e-d93ce3834c03.md) · *ft*
 - [Healey poised to increase adult minimum wage by 3.9%](63b0768d-0cdc-4ce1-b3e2-1e15df44dabc.md) · *ft*

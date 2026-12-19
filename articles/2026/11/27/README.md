@@ -1,12 +1,17 @@
 # 2026-11-27
 
-62 articles · [November 2026](../README.md)
+83 articles · [November 2026](../README.md)
 
 - [Letter: Britain’s wealth fund and where it spends its billions](0615057b-3978-4226-9ba5-74744a690ac1.md) · *ft*
+- [Letter: London keeps the HQ, the regions the vulnerable jobs](0aa58620-8215-4d79-9069-5b15295cac79.md) · *ft*
+- [Letter: Beware political canvassers with nefarious intent](6b619c3a-dfef-4995-ae8c-d27360ba9381.md) · *ft*
 - [Letter: Young Americans pay twice for their pensions](dbacf680-7631-4119-b0d0-48969d8032bd.md) · *ft*
+- [Letter: Talking to Moscow](0fa6a5a0-b6a4-40b6-80ab-33d3b4c6dc23.md) · *ft*
 - [Letter: Extending the franchise — Mrs Pankhurst would get it](72ac7f86-f0a2-4dc2-922e-b3c34f8920e6.md) · *ft*
 - [Discount store Poundland goes into administration](25412e78-bb2d-42a0-b866-4f1c6e4e2506.md) · *ft*
 - [Lula names banker as Brazil finance minister in attempt to calm markets](94f93408-476b-479c-be0e-d7f7942f9491.md) · *ft*
+- [India’s electricity demand to rise fivefold in 25 years, says Suzlon’s Girish Tanti](a342f53c-c323-4fa1-bdc2-16d504c1dd10.md) · *ft*
+- [Transcript: What’s a fund manager to do?](8cf5812a-3009-44a3-8ef5-b82be65c8d3d.md) · *ft*
 - [An exiled former leader faces execution at home. Why does she want to go back?](80ab796b-c870-4f82-b630-514acb72f6ec.md) · *ft*
 - [Chinese shares soar after Beijing signals more support](fedc6392-ad25-43e4-9d9f-20216cbf331e.md) · *markets*
 - [Chinese households shed billions in consumer debt](8c5e0298-58f0-47e9-a843-513178d9fa2e.md) · *ft*
@@ -17,15 +22,22 @@
 - [From Brussels to Milan on Europe’s newest night train](85545070-67aa-4b58-96ec-34e686f0ca64.md) · *ft*
 - [Art in the Americas](b0766b9b-0709-4efe-818c-838147e14849.md) · *ft*
 - [Kalshi’s next big bet: ‘microinsurance’ for small businesses](587198a8-ac15-46b2-83f2-f6e181ccd7cd.md) · *markets*
+- [My gardening books of the year are sprinkled with a dose of fairy dust](5e7b11b2-caba-425f-9583-63c1e0bfbbaa.md) · *ft*
+- [Sex and the City’s Darren Star talks taste](830f36cf-13eb-4150-9c11-0b824f00bdbf.md) · *ft*
 - [Do I need an AI art adviser?](80a5266d-72e1-4f55-976f-e169b440066b.md) · *technology*
 - [Kevin Warsh’s ‘good family fight’ could turn ugly](71ffa69f-2a07-44e4-8305-ae5548b89828.md) · *gillian-tett*
+- [Marine Le Pen: the woman who could break the EU](9bbd926e-ccef-4717-9044-48a23c9353ba.md) · *ft*
 - [What Nvidia’s code of conduct update reveals](1da49f07-9558-4e37-88e8-cc2088c27a58.md) · *technology*
 - [US tech stocks rise in latest market swing](b80e6259-dca8-4da3-962d-402106a3cd81.md) · *markets*
 - [Burnham’s popularity with young voters puts TikTok strategy in focus](42e3bf46-9089-4485-bdb1-2a69840eb3de.md) · *technology*
+- [World losing battle to end HIV threat by 2030, UN says](7ffe526f-ee13-4ad4-b3dc-d57fd335c608.md) · *ft*
+- [Thames Water seeks to delay debt repayments to secure £2.4bn emergency loan](f7c0d928-ed8b-4835-9a60-1acf098a98c1.md) · *ft*
 - [Lesson from Poundland: being cheap is no guarantee of being cheerful](1b42b89a-87f6-4071-b899-e402e502618f.md) · *lex*
 - [‘A changed man.’ How will Jensen Huang lead Nvidia now?](2a98efa0-2c2d-47e3-99a9-e00fbe699c34.md) · *technology*
 - [Data centre developers look to north England’s post-industrial sites](495b5c75-1414-4f60-b5d4-6f73f074173c.md) · *technology*
 - [Kirkland & Ellis under fire from private equity backers over sell-to-yourself deals](5cc534e6-d461-4fc7-a744-b938e54eee1d.md) · *markets*
+- [Transcript: Spain’s election — A turn to the right?](fe012446-452f-4f6f-80ad-607b2a4a9d16.md) · *ft*
+- [The Ellisons’ debt-fuelled takeover of Hollywood](627323de-7ad0-4600-97c6-daac931c7ee1.md) · *ft*
 - [Venezuelan oil magnate defends contentious deal with Trump](2586bde3-a1e1-463c-b5fc-0775e8512d28.md) · *markets*
 - [AI data centre boom piles pressure on stressed US defence sector](76143592-b1c8-42d2-bf4c-17aa87255467.md) · *technology*
 - [Trump media group splashes out to woo shareholders before merger vote](10a28fed-3825-4e07-804d-3c80c35229e5.md) · *technology*
@@ -35,10 +47,12 @@
 - [‘It’s not nation versus nation. It’s hyperscaler versus hyperscaler’](698d29bd-490b-41ef-a3e3-20edc2b591f7.md) · *unhedged*
 - [Hong Kong seeks to lure sovereign wealth funds with tax breaks](0285a2eb-5312-443d-bd60-b094af9575b1.md) · *ft*
 - [Sky-high WiFi will give airlines a shortlived boost](8a8d973e-e476-4578-80a9-26e9c6e5f912.md) · *lex*
+- [French economy shrinks 0.2% in third quarter](5325ace3-d69a-4686-acb6-2f06de6afd11.md) · *ft*
 - [UK Department for Work and Pensions hit by cyber attack](59a87442-51ad-47b7-ba11-e36876456fd4.md) · *technology*
 - [What makes a great celebration cake?](6f48be0f-d329-4ebc-ba92-ef8574b0bc9c.md) · *ft*
 - [How to host a fun festive dinner with Mira Mikati](e65dc726-7828-4aaa-b041-ee6cfa1fe2f8.md) · *ft*
 - [The case for party jeans](0bf9f72b-7381-4087-8102-8c666cfac688.md) · *ft*
+- [Welcome to the ‘Smurf house’](b8e4a919-64c1-417b-b736-b56fa2c260d0.md) · *ft*
 - [How do you solve a problem like the Met?](c9aefc31-fedc-489a-8b77-0547d7f6f29f.md) · *ft*
 - [FTAV’s Friday charts quiz](ac51c59c-7eb1-46ee-beec-cd0a1589fb46.md) · *alphaville*
 - [Ladbrokes owner to settle Australia money laundering case](5fe8a858-6ed2-40f0-a0f3-e8742b7656aa.md) · *markets*
@@ -48,14 +62,21 @@
 - [Mini Crossword Number 137](20794205-aaeb-44d0-a80d-642943e7b65a.md) · *ft*
 - [Word Circle Number 137](f7c13de7-2ad2-4f5a-b966-b54e2245f788.md) · *ft*
 - [Moiré is back. Will you ride the wave?](59fbe3d5-8916-4c43-9d9b-d0d273648536.md) · *ft*
+- [Binary Puzzle Number 137](2b5c8392-7126-4fa8-bc44-c9dd716b7438.md) · *ft*
 - [Hostility to immigration threatens Europe’s future](cbfea4ac-ea67-46d2-b5a2-a36a0794b3fe.md) · *ft*
+- [London is playing a game of penthouse one-upmanship](55d25c66-4405-4698-8fc9-9516010bd7fb.md) · *ft*
 - [Delaware’s dangerous plan for autonomous AI companies](8b989597-c00b-4839-af3d-a37c1bb14e7e.md) · *technology*
+- [FT Weekend Magazine Crossword Number 821](ea5cbc99-5807-4191-9fcc-ee6dbbd97dc0.md) · *ft*
 - [Former UK Supreme Court justice Jonathan Sumption: ‘We never got back control’](97f1dda5-2219-4e14-a716-569aab163e08.md) · *ft*
 - [First principles to cling to when markets convulse](839c7d2c-adad-4e70-9abd-3cd5bdf5e09e.md) · *markets*
 - [EU weighs tighter export controls to prevent battery waste going to China](a8ecccda-f986-4ae9-9f45-9470d2be8c65.md) · *markets*
 - [From Jobs to Jensen: tech’s metamorphosis](5b10a0e6-aad6-403b-9f2e-23b5ca78897d.md) · *technology*
 - [Wave of cyber incidents rattles western economies](6ab1172b-4f27-49f5-ad53-b384df82da77.md) · *technology*
 - [Bear scare](9c54e827-3786-4bad-ae06-f9a3f31fcab5.md) · *ft*
+- [Mélenchon takes aim at Germany in Berlin campaign stop](6689598a-47f2-41b3-92d7-e5c234914c5b.md) · *ft*
+- [Verizon in talks over $6bn deal for Fidium to boost broadband footprint](19c8508b-0dc6-492c-9f68-497da516a398.md) · *ft*
+- [Directors’ Deals: M&S chief offloads shares after they hit multiyear peak](ca9f958e-40a4-4fc4-b300-866343f9228f.md) · *ft*
+- [Stockpickers: Renew Holdings, Polar Capital, Telecom Plus](8b156308-25ae-40af-a973-924aea557441.md) · *ft*
 - [Haircare tycoon Herman Mashaba named Johannesburg mayor](9cdc5817-0c7f-42d0-a6ae-bfd7006e4c9b.md) · *ft*
 - [Can AI crack encryption?](1a29e62d-b18d-4bad-937d-34f3eae0587a.md) · *markets*
 - [AI and the decryption nightmare](4114d053-de5e-46a5-8b46-758726abdcb7.md) · *markets*

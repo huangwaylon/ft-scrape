@@ -1,47 +1,74 @@
 # 2026-11-09
 
-61 articles · [November 2026](../README.md)
+91 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,527](b50a7718-2a84-4fbe-a644-3a14fdae1d1f.md) · *ft*
 - [Pope Leo and Javier Milei offer duelling visions for Argentina](67575be7-5801-481e-9097-a1c0ba3ebf36.md) · *ft*
+- [Letter: A tech financing bust — a question of when, not if](42f8c2b4-56cb-4738-a4a8-f2d0d34fce00.md) · *ft*
+- [Letter: One entrepreneur’s view of a ‘bloody-minded’ Budget](3b5e07d2-8a5f-4644-b0f9-09243faa25e8.md) · *ft*
+- [Letter: Suez almost put me on a hot war footing](3a1dd4e6-18e2-4ef0-a2fc-56121dab958b.md) · *ft*
+- [Letter: AI-generated music software gets thumbs down](5666a4de-a289-48ad-98b5-8bc772f97419.md) · *ft*
 - [Letter: Hitler’s architect designed for the end of time](81e55252-af0c-4230-8c76-02128147ce7f.md) · *ft*
+- [Letter: What was Branson’s motto? Screw it, let’s do it](3d64261b-d114-4c74-bc53-8fcb6bb6fead.md) · *ft*
 - [Letter: Spyware scandals require firm action from Europe’s leaders](74bea21c-7b2b-47cf-b92a-285f17cff203.md) · *ft*
+- [Donald Trump says he was ‘only kidding’ about asking UFC boss to be spokesperson](b3acb746-76c0-46de-879a-990602b27a6a.md) · *ft*
 - [Trump says he was ‘too tough’ on immigrants as he floats amnesty deal](c82ac9a2-617e-400a-a5b7-e8d6674a80d4.md) · *technology*
+- [Shein dealmaker Donald Tang: we grew faster than we could build trust](109aa143-93b4-4b39-9ccd-4ae5a0cf3004.md) · *ft*
 - [US stocks rebound after AI rout](b8644327-86e7-4d1c-a71f-3fb1d552723b.md) · *equities*
+- [Nvidia CEO admits to affair after allegations of relationship with Chinese spy](03b2f033-9e41-48e3-aae3-d512be2831ae.md) · *ft*
 - [Cities seek to build back better after climate change shocks](7a10bf56-24bd-42f9-b9cf-74c190bfed31.md) · *ft*
+- [Europe lowers ambitions for UN climate summit after years of pushback](f17288e2-dd21-49e9-9c62-91b922627d9a.md) · *ft*
 - [Should BP and Shell still own petrol stations?](a4340e1e-a849-4e42-938e-dec328fa13d0.md) · *markets*
+- [How scientists are developing climate-resilient grains](d3032dcb-c005-42e1-be33-f6d92aa4d644.md) · *ft*
+- [COP31 president: It is time to turn promises into actions](5a3a8f4b-c553-4ada-af44-1530d65c1e63.md) · *ft*
 - [The great British corporate sell-off](805f0c1d-795b-4ee0-8fbd-e08ab1be1193.md) · *equities*
 - [Holidaying the Swiss family way](c22e5269-d12f-4a51-9d8f-07860d708845.md) · *ft*
 - [How a Chinese COP could make or break the climate fight](aac270dd-1117-4633-be1b-c286d7f971a2.md) · *ft*
 - [Cali biodiversity fund raises less than $11,000](3bd1e316-bd59-436c-ba53-8a0b81a58158.md) · *ft*
 - [The case of the missing Montblanc](f199a7e2-3a84-4649-8f36-fdb3a9e03df8.md) · *ft*
 - [Ocean advocates rally at UN climate summit to ward off deep-sea mining](408461d6-82ef-45d9-ba5b-195b2da48831.md) · *ft*
+- [Julia Gillard: Countries must prepare health systems for extreme heat](64fcc3ce-4597-4516-a4e0-2e2c191027a6.md) · *ft*
+- [EU sues IBM and partners over troubled border system](eacea609-d571-4725-b795-a1afd5c3c301.md) · *ft*
+- [Lady Erdoğan’s zero waste ambitions clash with recycling reality](8b92fe5c-4abd-4853-aa43-369b669ad9c2.md) · *ft*
 - [Second-home hunters in Alta Badia sharpen their elbows](d7134e6f-f455-4d0e-85d2-d5a1afa1a2a5.md) · *ft*
+- [How London has tackled its knife-crime epidemic](d286c0c5-da17-4da6-bf9a-0ff13b467425.md) · *ft*
 - [How the UK could borrow more without spooking gilt markets](87a7c28c-deed-457e-b247-cf9bb83d5947.md) · *markets*
 - [Russian military turns to deepfake videos to claim battlefield success](7f36031b-ea90-4a3a-a570-a6c6ff96e45a.md) · *technology*
 - [Palantir alumni launch plan to ‘wake sleeping giants’ of European defence](e6a98d84-eadc-40c4-81b9-bff70d4c70b2.md) · *technology*
+- [Estonia accuses Russia of state-sponsored terrorism over hybrid attacks](9d86b87e-52b7-4754-b8b5-0f4da222ec44.md) · *ft*
+- [Speculations review — how can a play about JFK, Marilyn Monroe and Lee Harvey Oswald be this dull?](6fdda172-c38f-450c-98f8-447f0fe30c8c.md) · *ft*
 - [Tech’s teetering towers](d3f706c8-a936-4395-bcf1-7f8bc2bed99a.md) · *technology*
 - [What markets want from the Democrats](6a69328b-3acb-4a74-a909-92249ad959e4.md) · *ft*
+- [UK diplomacy suffers exodus of China experts](063bd942-cb44-494a-ad8d-5ca6ebbfcc4c.md) · *ft*
 - [Transcript of an interview with Klaas Knot](c3c2d967-78cd-4e32-869a-07e24462f982.md) · *ft*
 - [ECB contender Klaas Knot ‘won’t hesitate’ to act in a debt crisis](4dfbc7b0-1add-4bc3-ab5e-78c18b2ca87a.md) · *markets*
 - [Britain must take a cue from the Nordics on total defence](8c5ce921-d290-4f03-ac14-9a68d872a383.md) · *ft*
 - [Democrats’ triumph offers China ‘window to catch up’ on AI](ff0e9974-b855-4b9a-a8c9-0782e7af16ff.md) · *technology*
 - [Transcript: Nvidia CEO admits to affair after allegations of relationship with Chinese spy](a5189b54-0773-4a92-a9eb-ae2e6f4899f4.md) · *ft*
 - [Charting the rise and fall of currencies through the ages](e5179ed6-6d2a-4eeb-a6e6-268964341763.md) · *alphaville*
+- [Blue wave washes out AI rally](f79e4c03-9486-4a3b-ab08-e75fa815472c.md) · *ft*
 - [Europeans join Abu Dhabi talks in bid to thwart Russian security demands](fd84ca93-e6e5-43a5-b348-e0aaa98b0122.md) · *ft*
 - [Mark Blyth: ‘I call it the barbell from hell’](92bcf6f9-619c-4f24-82ea-425984d3ecaf.md) · *unhedged*
 - [FTAV’s further reading](00ee3ca9-de9d-4c6e-a90f-6c5906eb140a.md) · *alphaville*
+- [UniCredit set to seal Commerzbank takeover this month](0824f200-de58-4279-bd91-329c3f662ec8.md) · *ft*
 - [Crédit Agricole pitches merger of Italian business with Banco BPM](5301558f-d31b-4399-ac36-cc790837db1b.md) · *ft*
 - [Nvidia shares fall as it probes alleged Chinese spy scandal](fa3b0a35-1aa9-4f31-97b4-e4c599e3e654.md) · *equities*
+- [Police reform plans are poor fit for Andy Burnham’s devolution agenda](56ff043b-03ca-4ca4-895e-b7e2da369695.md) · *ft*
 - [Tech sell-off raises risks for SoftBank’s massive AI bet](e19c86dc-9437-4827-a5ae-14bd4033037b.md) · *equities*
+- [Alberta leader faces backlash after winning referendum to remain in Canada](35a315a6-f3bb-4673-a65d-81a17114a208.md) · *ft*
+- [Another round – of bagatelle](8f8ea62c-5440-433d-aea2-e34d897172dc.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](9fcd295c-44a6-49e2-a673-73b5aa626d85.md) · *alphaville*
+- [Dolly Parton’s swan song and a Rosalía tribute enliven U2’s Carnaval de Luz — album review](5b395a71-c0fd-4d55-8574-5fabef2ac375.md) · *ft*
 - [Are you into weird, esoteric financial history memorabilia?](5c0d0477-39cb-4d7b-80c7-f536ae7d90ee.md) · *alphaville*
 - [Despite protests in Paris, Céline Dion will go on](86c79318-396f-4dc4-993c-d9b77901aa6f.md) · *ft*
 - [Friedrich Merz nominates Germany’s first female president](b4be65b1-5d8a-470a-9be9-8a892c1c3276.md) · *ft*
 - [Trump, Putin and the short war illusion](fa36233a-1ee0-4bd3-9521-c3defe10c173.md) · *ft*
+- [The Democrats’ partial return to tariff sanity](a86de4ff-f3de-4156-8ffa-bde10783d8b1.md) · *ft*
 - [Chess: Magnus Carlsen returns to combat in Budapest and London](9f5819dd-99f6-410d-a3e1-8e5e54959e04.md) · *ft*
 - [Super-Beast: The Mysterious Life of Saki — a dealer in lethal one-liners](b505c3bb-2947-443b-a591-f75f84bc30ef.md) · *ft*
 - [Alleged Chinese spy linked to Nvidia chief pitched AI chip deals to investors](5d8c1e1d-6ce0-4eb4-9f5c-722fa5c4841d.md) · *technology*
+- [The labour left is back in America](091b0dd0-fea9-4bda-8cd9-32640f8de733.md) · *ft*
+- [Germany issues ultimatum to secure Ukraine funding](ec66a5d6-70f1-47fc-b573-067dd96dc913.md) · *ft*
 - [Russell Brand jailed for 10 years and six months for rape and sexual assault](f80afff9-fa3a-4b7e-a3ac-42c1c8f0319e.md) · *ft*
 - [Equity volatility is maybe a bit sort-of back](5c5926e2-bd32-47d8-954c-a0f02ca7b113.md) · *alphaville*
 - [The UK Treasury needs to keep consumers front and centre](a27d67b9-7da0-438a-a9e7-c8567f123095.md) · *markets*
@@ -53,6 +80,7 @@
 - [Botswana to double De Beers holding to 30%](5ac882f9-8dba-441b-aa59-31a5890135d9.md) · *ft*
 - [English National Opera makes bold step forward with French-language Iphigénie en Tauride](5cce11c4-f8d0-4c2f-85ac-e5224147fc8b.md) · *ft*
 - [Can Jensen Huang survive as Nvidia’s CEO after spy scandal?](0b20d24a-580a-41df-a5f3-7f7dba4f552f.md) · *technology*
+- [US regulator orders blindness risk warning on obesity drugs](39cfce50-3023-4898-9f16-be0165b54cbc.md) · *ft*
 - [How the world became too reliant on Jensen Huang](509596ae-e981-4a31-80ec-d016ca01aa3b.md) · *lex*
 - [Russian strikes aim to cut Ukraine in half, Zelenskyy warns](efc3048c-c614-4d71-bf1b-e8cdce40722f.md) · *ft*
 - [Jensen Huang and Nvidia’s ‘key man’ risk](1c033a7e-ea9e-4509-8e9b-7a0df283d6ee.md) · *ft-view*
@@ -61,5 +89,7 @@
 - [Are we heading for a demographic crisis? You asked, John Burn-Murdoch answered](d88a9e42-6cd0-4f0e-9f98-fe75b3e92290.md) · *ft*
 - [Republican lawmaker moves to impeach US defence secretary Pete Hegseth](ed09fc96-5ad5-4ff8-a8a9-900740c6fcbb.md) · *ft*
 - [Trump hails ‘positive momentum’ towards ending Iran war](4a75299e-a705-493f-91a7-07d3b87ecc4e.md) · *ft*
+- [M John Harrison’s ‘The End of Everything’ wins the 2026 Booker Prize for fiction](b72d6b46-4f8c-4149-8b20-f758d9c82d23.md) · *ft*
 - [FirstFT: Oil price falls below $90 a barrel](6e4100c2-a69e-4f42-a99d-64c056d8592d.md) · *ft*
 - [Trump says FBI is ‘looking into’ Nvidia’s Jensen Huang](cbabf2da-2079-4b69-88e3-0ba84cf8d6fd.md) · *ft*
+- [Supreme Court lets Trump resume building border wall inTexas’s Big Bend National Park](426452cc-61cd-4f68-9fe0-b28161ecffac.md) · *ft*

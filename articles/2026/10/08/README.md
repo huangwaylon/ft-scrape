@@ -1,6 +1,6 @@
 # 2026-10-08
 
-95 articles · [October 2026](../README.md)
+107 articles · [October 2026](../README.md)
 
 - [China races to build data centres in bid for AI supremacy](e1dd8bff-b06d-4a40-bbb7-c0a6a36f1c8e.md) · *technology*
 - [Tories unveil plan for ‘Britannia Shield’ iron dome](9ca6739c-ca9e-4c70-8b1e-7b38388731a0.md) · *ft*
@@ -19,6 +19,7 @@
 - [Indonesia sovereign wealth fund calls for stock market transparency](2bded9a6-ca6b-48ab-b29b-ee5b522bfe47.md) · *equities*
 - [Terreno Barrio, Mallorca: a hip hotel in Palma’s coolest quarter](428df5fd-b438-45da-b1e9-2c812deec548.md) · *ft*
 - [Cole & Son wallpapers are bringing back main-character energy](46aa15cf-15e2-4ab8-8a38-ee1efc7fc29c.md) · *ft*
+- [The Shelborne by Proper: a Miami landmark is back in business](bc9a1cfd-a4bf-41fb-aac5-8428be6ed55a.md) · *ft*
 - [How a trillion-dollar hedge fund borrowing spree became Wall Street’s cash cow](d313d0ce-d552-463e-9e84-6fa8c3efeeec.md) · *markets*
 - [Germany’s ex-spymaster admits holding files but denies treason](572b899b-0e36-4a90-aadc-776818e339c3.md) · *ft*
 - [Japan’s small-cap cull is an opportunity for AI funds](70b7333c-f746-462f-a973-30a999403b15.md) · *equities*
@@ -42,21 +43,26 @@
 - [Transcript: What would a Bolsonaro victory in Brazil mean for the world?](9ce5b85c-7024-4e64-bad7-52a93d8bce49.md) · *ft*
 - [EU envoy lands in China for last-ditch talks over car exports](e1823a4a-7a0d-4550-aa00-d685bc642c98.md) · *ft*
 - [Crowding out pits sovereigns against AI](bf40e0fb-9542-4ddf-9ac3-c216be55a5a6.md) · *alphaville*
+- [Šefčovič goes to Beijing with a final plea to avoid an EU-China trade war](166d0909-235d-4402-8ed7-d42d59401f6c.md) · *ft*
 - [FTAV’s further reading](2ce052aa-6212-4d4d-99f0-6edacd254e4d.md) · *alphaville*
 - [Tips and Linkers](edb717f9-6512-424c-a3a5-50e43239adf8.md) · *unhedged*
 - [Tesco predicts less boozy Christmas for UK shoppers](70f36d8e-ab07-4b58-a5d5-70908ef5f6ee.md) · *ft*
+- [Below review — Josh Hartnett stars in Netflix’s answer to Widow’s Bay](e91b5ebf-30df-4113-a561-943147b29409.md) · *ft*
 - [UK open to Germany joining fighter jet programme as Andy Burnham bids for deeper ties](3d482d55-dc7d-44d9-9ad3-a374e6d5e97d.md) · *ft*
 - [Deloitte fined £6mn for audit failures at Southeastern rail operator](f21b32f5-011f-4716-a206-9382fd335fa6.md) · *ft*
+- [Royal Navy serviceman charged with spying for foreign power](12c60e75-48be-45f8-a763-02ad0b2c0f8c.md) · *ft*
 - [DRam demand and dramas are Asian obsessions](b08d5cf8-f4d0-476e-9947-ce8f104e3184.md) · *technology*
 - [British consulate in Jerusalem becomes ‘UK Mission’ after Israel orders closure](a57290ab-eadd-4e12-b8cc-37befed8d3bb.md) · *ft*
 - [Kemi Badenoch’s speech drew a moral dividing line between Tories and Reform](771d64f2-dacf-4c12-83c2-e6bc97c0161a.md) · *ft*
 - [US critical minerals stockpile risks driving up prices, defence groups warn](dbd6e14c-2d47-4f6b-9981-98a42e172097.md) · *markets*
 - [Uniqlo owner set to overtake H&M as retailer pursues fast fashion dominance](60807d29-96e9-49d3-b9e1-e505ae168090.md) · *ft*
 - [Over 100 Riyadh flights cancelled after Houthis target airport](7e39cdb9-977c-4a4c-b35c-6f775a9822db.md) · *ft*
+- [How will Bolsonaro cut $40bn from Brazil’s budget?](c09ef0e4-c5f8-4b69-a510-9864f907fe55.md) · *ft*
 - [LIV Golf accelerates negotiations with players over plans to revive bankrupt tour](d31ea247-c2c1-439e-83b1-d5b7470a792f.md) · *ft*
 - [Irate farmers should not limit the EU’s geopolitical ambitions](4bfd5cc1-b330-42f1-9906-e6932a92932a.md) · *ft*
 - [Kyiv’s Gunia Project is a celebration of Ukrainian craft](4d273c11-7dac-471b-a4a3-18c2ccd71fc8.md) · *ft*
 - [France’s far right goes woke. Or is it neoliberal?](48991d0c-79df-4222-99d4-4e45c9aa6fee.md) · *ft*
+- [German economy heads for fastest growth since 2022](e160b16c-6c39-47fd-9e6c-98a8d6b81eed.md) · *ft*
 - [Badenoch’s punchy plan to reunite the right](30ea577a-d2e0-4366-9489-223cd38dca82.md) · *ft*
 - [Oil prices jump on tanker attacks and slowing flows through Strait of Hormuz](ec860f96-5a2b-461a-a897-a957860c3dba.md) · *markets*
 - [‘She lets her energy go full throttle’: Hilton Als on Alice Neel’s queer portraits](ac0c2f97-568c-44a2-948e-a315775079c4.md) · *ft*
@@ -73,6 +79,7 @@
 - [Ohio Senate race puts Donald Trump’s record with blue-collar voters to the test](467d5151-91bb-4463-8cda-3fd72b5b2627.md) · *markets*
 - [Anne Carson awarded the 2026 Nobel Prize in literature](7eef61f6-2c3f-4c7e-9331-32a25b7dd66a.md) · *ft*
 - [In One Brief Moment All Eternity — Elif Shafak gives voice to Flaubert’s women](78468105-14d6-4729-9919-4ce12778f43c.md) · *ft*
+- [ECB minutes reflect cooler appetite for additional rate rises in September](1addf0e7-c13b-45ff-b29f-5b9f78667cee.md) · *ft*
 - [Former prince Andrew wins legal challenge over search warrants](38ad9d42-2244-46ae-a27a-be0f5031598d.md) · *ft*
 - [US avocado giant looks beyond Mexico as cartels meddle with supply](3f0d45e0-18a5-420d-8db4-d8224d87b8e6.md) · *markets*
 - [UK investors face three-month wait to recoup money from property funds](96474d3e-7d61-4327-b6c2-ed37eecad3f8.md) · *markets*
@@ -80,7 +87,9 @@
 - [Goldman Sachs to pay top executives $500mn in special bonuses](212f15c8-a897-4db0-bacf-d1556a11b9ed.md) · *ft*
 - [Repeated US Treasury interventions risk an erosion of credibility](eec1e15d-78b9-4706-a518-2a9db4f37128.md) · *markets*
 - [Cash rules everything in story of $4mn Wu-Tang album The Disciple — film review](3d798de6-3cc0-49a3-a32c-b53faa76b45b.md) · *ft*
+- [Two Latvian nationals arrested on suspicion of trespass at RAF base](b2325cbe-44b6-4941-a60d-97fd9cff47ce.md) · *ft*
 - [Daughter of Trump’s chief of staff works at firm that lobbies for Republika Srpska](c163a470-e73f-4fdb-91fb-426004b21f22.md) · *ft*
+- [UK pension ‘triple lock’ was first costed at just £50mn, says ex-government adviser](efdc00f5-2e70-40ba-803b-538e9e63462e.md) · *ft*
 - [EY challenges Deloitte in outsourcing as revenue growth accelerates](05f80d05-c80f-48ff-a65d-f379d77ed8af.md) · *technology*
 - [Microsoft banned from sponsoring foreign workers for US residency](5cfecbba-69ed-42d0-98fd-3ae019144692.md) · *technology*
 - [US mortgage rates rise for seventh straight week to hit highest since 2023](04d6ae65-5d5f-4ed6-9c15-16aa0f4d0713.md) · *markets*
@@ -91,9 +100,12 @@
 - [Setting up an African rating agency is the easy part](30034598-7ca3-4379-b91c-dc7ef419ad40.md) · *ft-view*
 - [US adds torture charges to case against former Venezuelan president](19a73ec7-a014-4776-bef7-4aa34e5b543a.md) · *ft*
 - [Is France too blasé about borrowing costs?](67a64928-6278-4a83-8f9c-4ec9dcf26039.md) · *markets*
+- [US justice department orders playbook refresh for frauds on government](dbcc35ba-db23-4be3-b2c0-4a0d8ecb7375.md) · *ft*
+- [Singapore gears up for smog-choked Grand Prix](fbe78f9b-e71d-49dc-b03b-e762e073b658.md) · *ft*
 - [Burnham pledges to end use of non-compete clauses](297ca864-737c-4112-b368-f21a20cc78d2.md) · *technology*
 - [Amex fined $350mn for failing to flag suspected money laundering](6777c34c-876f-4f72-9eec-d3cddb2f1f45.md) · *markets*
 - [US to publicly execute former soldier by firing squad](0c390d03-427f-40a8-b5cb-d12c8d925d9d.md) · *ft*
 - [US telcos shed $60bn in value after SpaceX announces spectrum purchase](8c3f95ec-2428-4102-9f67-b707f1264c69.md) · *technology*
+- [FT Crossword: Number 18,501](492c93c9-6431-4d71-9ba6-fad78ac8417d.md) · *ft*
 - [Animals film review — Ben Affleck anchors tightly wound kidnap thriller](b8f47a19-2733-4a70-9bfd-6013da2d179d.md) · *ft*
 - [Five takeaways from official review into mental health and ADHD diagnosis](fa7d4016-a914-4f68-97bd-82081cbde886.md) · *ft*

@@ -1,23 +1,32 @@
 # 2026-11-05
 
-139 articles · [November 2026](../README.md)
+212 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,524](16ac227e-1eed-44cc-94cc-17873b64ef6c.md) · *ft*
 - [China’s critical minerals dominance leaves UK ‘dangerously exposed’, MPs warn](9d1f6829-6385-491e-8561-2afd02489190.md) · *markets*
 - [Copper is booming but not everyone is striking gold](6c4d1285-535d-4e86-895b-afddd1d15491.md) · *markets*
 - [Trump faces future in wake of blue midterm tsunami](9d965972-e34f-4c9e-9762-ca467f7a86eb.md) · *ft*
 - [Democratic wave keeps US wealth taxes alive despite California loss](c701ac0d-0ef4-426f-a629-e38ed29d5260.md) · *ft*
+- [Letter: AI is just behaving like every contested technology](033c137e-981f-4bea-86e1-5b63914943ff.md) · *ft*
+- [Letter: Debate around retirement must go beyond pensions](176778ef-b221-4d93-999e-49e5ac93fcab.md) · *ft*
 - [Letter: Weil Gotshal piece mistakes symptoms for the disease](dce91f96-08ee-499d-bc2e-ed8961102d7b.md) · *ft*
 - [Letter: Is this finance’s next single point of failure?](d538bcd9-9112-45ee-b585-c48a9c157a91.md) · *ft*
+- [US midterm results herald upheaval in Middle East policy](3dee82bf-3bbe-4075-8bfd-4001ddb689ae.md) · *ft*
 - [Australian department store chain enters administration after 188 years](271a287d-2585-42aa-9dc8-4760b979c825.md) · *ft*
+- [Transcript: Impeachments, Iran and the presidency — what’s next after the midterms?](9aba5607-5c8c-4a31-8792-8a436637f5af.md) · *ft*
 - [China blocks SoftBank’s $5.4bn takeover of ABB’s robotics division](f10c3e24-45e4-47ff-bde2-24a8de90aec4.md) · *technology*
 - [Transcript: Bill Gates — AI bioweapons ‘could be worse than Covid’](b1e5962d-cb53-4baa-9701-0224c221129f.md) · *ft*
 - [Asian tech stocks slide on post-midterm AI fears](21755495-c68a-45a9-90d8-64f698cd1952.md) · *equities*
 - [How will the Democrats’ sweep shape policy and markets?](d0f7a709-3c57-4cd4-8467-4516a58d9749.md) · *markets*
 - [Building a UK answer to Anthropic requires more than tax relief](23fa78e3-7be3-46e1-9ae2-8e0656e1f3d5.md) · *lex*
+- [Why Nigella Lawson travels 17,000km to eat](b55bae29-ca5f-43f2-80bc-a710025a0cb8.md) · *ft*
 - [Trump’s economic agenda wasn’t Republican enough](800da770-639b-406c-a46a-a30552aa1128.md) · *ft*
 - [Shore leave – a nautical tour of Hamburg](c2336ef5-082d-49d3-8d25-8a571f793b27.md) · *ft*
+- [The greenbelt U-turn in Andy Burnham’s backyard](3ae956ad-383e-4cb1-aec1-2dc2ada0b935.md) · *ft*
+- [Can a new ‘groundscraper’ recharge Hong Kong’s buzz?](bbcb2b7d-8876-4b74-a647-d3a6725c5627.md) · *ft*
 - [The next US presidential race has begun](a7fe8e95-bd9a-4cd7-a308-f156073cd074.md) · *ft*
+- [Lessons in Harmony by Jonathan Coe — notes between nations](109ece27-5b98-4cea-8b11-c95e29267d53.md) · *ft*
+- [To the French Riviera — with Monet and Matisse](0b9053bb-ae71-4be4-b136-0a54d9059228.md) · *ft*
 - [Paris’s new wave of fire-cooking restaurants](802f1077-0c5d-418e-9ebc-e391816061f0.md) · *ft*
 - [‘Would they have done this to Gordon Ramsay?’ UK’s oldest Indian restaurant sues landlord](e1a7e773-fff9-458c-bf31-98f8d603f479.md) · *ft*
 - [Morning in America, twilight in the markets](d21e2a87-191b-447d-b81b-edcf7bc2f007.md) · *equities*
@@ -26,8 +35,10 @@
 - [The city vilified by France’s far right](c01cff54-b6a1-484c-baae-fbf5c1b0c768.md) · *ft*
 - [A&O Shearman invests $1.1bn in AI](b832654a-79d1-4db0-9de8-d1a65251539d.md) · *technology*
 - [Russia deepened Iran support with missile launcher deal](19ec7782-9f22-4101-ba55-da88860310bc.md) · *technology*
+- [UBS slashes spending on consultants as Credit Suisse project winds down](b024d943-4b2f-4481-bbcb-ed551db2a8dd.md) · *ft*
 - [Thieves revealed how feeble my digital defences were](5a7fe0b8-07f0-4c29-b19a-1480b1978778.md) · *technology*
 - [Microsoft rejects multibillion-dollar AI deal with UK’s Nscale](668e6ef8-88a1-4bef-8664-8f495baf09f8.md) · *technology*
+- [Democrats look to reshape America after historic midterm victories](9a4a7357-f783-462f-b5d3-9852daf0f328.md) · *ft*
 - [Wall Street after the anti-Trump tsunami](1ec65f1e-fa8e-4e47-8b9e-612be738a900.md) · *technology*
 - [Transcript: How will the Democrats’ sweep shape policy and markets?](196627e9-1a06-4e8c-ad9c-c928b1799334.md) · *ft*
 - [European rates go electric!](683ac0a1-3141-4e40-8e21-f786749e3184.md) · *alphaville*
@@ -42,33 +53,52 @@
 - [Black Doves series 2 — Keira Knightley and Ben Whishaw spy caper gets even more preposterous and fun](023bae98-3f5f-4c6e-aeb4-a827038cf8be.md) · *ft*
 - [Sony profits supercharged by new Spider-Man movie](d72fad65-f3dd-4a32-a9fb-4792d9a99bb6.md) · *technology*
 - [Maersk shares fall despite improved outlook on surging data centre demand](5a074bde-e1cc-4c93-957d-8d1c951b0cbb.md) · *ft*
+- [South Africa’s ANC hit by ‘stunning’ loss of support in local elections](28999849-fe65-419e-a36b-8ef8d2303ebe.md) · *ft*
 - [A weakened Trump still leaves Britain on edge](073098e2-e9bc-47bc-b187-bc0b8fee13c8.md) · *ft*
+- [Bomb threats issued against at least 20 more European flights](e2eb8161-7620-494b-9905-4271164d0e4c.md) · *ft*
 - [CVS bets on break-up to dodge political backlash against healthcare giants](9c4be0fe-e556-443f-b173-6e49c4b8fd92.md) · *ft*
+- [These chairs belong in the Musée d’Orsay. Now you can own one too](4a34005c-79e3-4a35-b916-4ce67a094475.md) · *ft*
 - [Wall Street bets Democratic sweep will empower moderates in Washington](18739027-d5cc-4e18-825e-d43ac7d1ef9f.md) · *markets*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](00393b5a-17f5-4ffa-9644-10342621f76c.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](14387da1-da2b-4d3d-825b-d2d10c73b236.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](24d6ef6a-5fe7-4f82-a7e4-90a34b8db704.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](25686617-8576-4449-ae45-1e8c2145e607.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](290cf85b-6d95-4c79-af9b-e2a3d79072f6.md) · *markets*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](3565f8af-e868-4a23-8c52-f74e4d015cbb.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](3d0d92f4-ffc5-4e91-86ba-5cea0a1cb918.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](42555d8d-1bb3-4b65-82dc-1c996a2468fc.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](4565b249-effb-459e-8c46-b827dce5420b.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](50c98eff-a949-41f7-bcf3-ef30f102a7a0.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](5adcde1e-4254-418e-8349-11292f269527.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](6520a2ab-ec32-4a86-8d97-bbdcb0916ea6.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](6fa4bdba-00e9-4ed9-b81d-2145c338c560.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](700c2558-95b9-4f40-8ac5-2b6e6d832e62.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](86e62fd6-aca6-4068-834f-4a317fb8307c.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](8826f46a-3295-4ea4-bc30-6cb858c3c25a.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](882f6709-f130-48d6-87da-047c0241a69b.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](8f1bd9f0-bdbd-42e8-9d88-e3ba24732500.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](9b9fcb57-c56d-4434-b141-c0a6ae3b5f7c.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](a8bb769a-a120-4846-a68a-4ff554b05c09.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](aaf91b0e-9374-44b1-8402-ae452260805a.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](ae68a0c5-aaf9-482d-9e1d-aabda54e1fa1.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](b61e4e47-f755-4189-8278-ad99bfa21d44.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](c3072116-ff47-444f-bf4d-16456a7580c1.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](c4b42656-1ba3-4e08-aa0b-e01b3743c381.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](c7165f1d-2b3e-4fbe-ac5d-67547e2bed2b.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](ca4421cf-4b6d-4621-bd0b-c1390b5f866a.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](d26efd17-a7d1-487a-9a5f-124b23a4d86a.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](de533b5c-f57c-422d-a7ac-25faac215902.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](e1fc2598-4be2-4ec3-9bc8-61fd0f9025fe.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](e35afcc4-bd4d-4ca3-b366-f3b766459f4f.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](eb69bd3c-5640-4798-b77e-38ac8ce67037.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](eda66ebc-45ef-4034-ae85-59a5444a79ab.md) · *ft*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](ef91da73-9f86-485d-a113-fa1f09a539e5.md) · *ft*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](efceed4b-7c03-45d1-9258-ab05cb5274bf.md) · *ft*
 - [European stocks overtake Wall Street following Democratic sweep](1ca182d6-8d16-4ddb-98fb-cf933b4c3073.md) · *equities*
 - [Europe can’t assume the old America is coming back](e44a00ff-e5f2-4d1b-af44-90f8a72898ce.md) · *ft*
+- [Wild Horse Nine film review — John Malkovich excels as a loose-lipped CIA man in darkly droll caper](52643872-ed99-4e6b-a893-0d248ad67c60.md) · *ft*
 - [Democratic landslide raises big questions for US energy policy](bdf4430c-5514-433a-ba04-67b0f9cf0de9.md) · *markets*
+- [Cristiano Ronaldo retires from international football](97d0c0d8-c84b-408b-a386-038963769757.md) · *ft*
 - [Andy Burnham’s offer to discuss formal apology over slavery calms reparations tensions](b9da150e-5086-4078-88e7-eebe0c6ad0dc.md) · *ft*
 - [German government close to buying half of tank maker KNDS](198d3d9d-b7d4-4c3a-884e-ad7b4e359dfa.md) · *markets*
 - [The AI Shift: What’s the real ROI for AI?](ed9ea00a-cc98-4b12-a300-794dcf1a11cb.md) · *technology*
@@ -81,56 +111,98 @@
 - [Consultancies show that graduates can actually benefit from the rise of AI](fce32d1c-cff0-4c32-95ed-bdca21e8cda5.md) · *lex*
 - [Crude awakening: how oil has fuelled 150 years of conflict](9c6a400c-2207-4b68-8fda-080f1cc30260.md) · *markets*
 - [French bank Crédit Mutuel Arkéa seeks to recover funds after €100mn hack](3f6ef089-f478-4d00-a080-21a88ffd721b.md) · *markets*
+- [Inside America’s vicious rejection of Donald Trump and his Republican Party](cd5db03d-0b56-4064-b009-3fb163a0cb30.md) · *ft*
+- [Manchester developer ordered to pay £46.5mn cost of post-Grenfell repairs](f78e2adb-59b1-43e6-898f-07e408d2a7f4.md) · *ft*
 - [Baillie Gifford Prize 2026](a69edac0-5cbc-43df-8320-4e713a712b19.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](011cddf1-794f-437c-967e-05147ed55955.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](056294ed-df02-41c1-9acb-451170b540ca.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](0a2e5480-c442-4d5f-80c3-0267970f7098.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](103b3b8f-ee8d-491c-9e6d-a7de892e8d51.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](113a0b88-849c-45ae-b1b5-169fd2483b3c.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](1fbbb6e1-ac0b-4dca-ae8d-90dc75af8b6f.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](2018edb1-a9f9-4a47-b442-2404130db049.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](22a11494-35a4-484b-ac23-bbd119df3ad5.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](27e5c4a2-4f62-4056-8147-bc8023dfe00b.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](28d17ec1-d013-465c-9197-2019034f4f80.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](3246bd82-c91b-4fa3-8c07-126992ff9bf7.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](32b4e6c5-366a-422e-b9c1-823b8a553f02.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](43c2ecc5-6a4b-4ab7-acc5-95aa1f3f1e0c.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](4854737d-25bf-49ad-8001-0f0361d0b527.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](4d9584f3-5baf-4f5d-8ae7-5090d346f126.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](52dc2bc1-8e24-422f-af19-e133bfd76434.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](535c05d1-4d92-4d9c-9141-dbd15cbd584c.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](5cb9d765-a5dc-4078-9ffb-1ed9f50dd04a.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](5dcfc637-792c-454e-b07c-07bfcdeb6085.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](61c92386-2efa-49ab-af9a-769d4f45d4b6.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](66e2453a-4629-46d7-8e32-4cb47a35f1e1.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](6b868df6-2c39-445c-b337-d5316087cc19.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](6f7f60eb-6cdc-48ca-8638-b3f6779e0652.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](76a953a8-1dd5-4308-aa2f-8fc72c7254c7.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](78b7ea36-6484-452c-a5cb-f5479efad0c8.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](7c6ceb4f-d7b1-49ec-9047-0e2e4cd2615c.md) · *equities*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](7e035733-4265-41e9-9717-ab111a6e55a5.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](7e8fd943-4bc3-489a-9d86-1a0a3458340f.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](7fe31b1b-85dd-405d-a662-304d3fc9829e.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](80e759c0-dcaf-4287-9406-3d5588952a64.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](81968167-4c42-4ada-8796-a92f5bd1c8ae.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](866f40d8-1d81-4fa4-ad63-e7c43e84fce4.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](8c837958-8023-4fcd-afe4-63727ba0e9b9.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](9242456c-2d97-4571-9353-22b7d238d6fc.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](962bc8ef-ea43-40f3-9758-e9dd64c352eb.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](99b2eaed-4a40-4663-b274-18140500ff72.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](99eca118-db49-4b70-bb68-e5faa54da67d.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](9a99c189-f7ba-47c4-9422-0121c6eb584e.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](9b098948-376a-4d1c-b75e-9c10539596ec.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](9b6c99bb-bfb8-4ccc-9660-fa5f8fc2d68a.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](9e398ddd-9e61-4923-8ba6-5b76942ae2d2.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](a3f7a2e5-9f51-41af-83b8-2bf36ebb4183.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](a6b1f8db-3892-4594-a65f-179ccbbcaa5f.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](add48485-70d6-434f-bde2-e2a851f8ead6.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](b2203aba-0d57-452b-bf11-8b78dc1ee92a.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](b39b4937-f216-492c-a2af-8dfed7e3f7b9.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](b5a89b97-2ce6-47cd-9d57-10cb55f330f7.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](ba68a653-64cc-454c-9231-6b1bafcc3f15.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](baf3d90d-d24c-4a79-a88f-77c9162f4a79.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](be4725a6-0ac4-4df2-8e96-2f84efc90ad5.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](c2e2c5dc-a2bb-4f33-868a-993c40e6c015.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](c370d4c0-f82e-493c-8396-a8cffd9f12bd.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](c7d9322f-2ef9-4321-a3e6-91fcae69358a.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](c9e1e400-90e2-488e-b5d8-ce1bd8f9c7e8.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](d227bf29-a656-4c8e-9521-bffeaa2de71a.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](d2916c58-8b5f-4fd5-93f2-76ab4374a4c7.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](d6a837c1-444f-45db-83f1-b0451af4e85d.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](d7ea8b8d-9084-4bba-a83a-b2484df9cd1f.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](e364626a-2ad8-40c2-bc87-08d9e0c9f119.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](e513a897-5020-4079-8b0a-50ec034b0cb3.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](e6df5782-3b30-424b-9214-82e714370764.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](e7963dc3-e782-4246-854a-f59c46b00ed8.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](e8b36759-9df3-4883-9b32-7a1ec411d77f.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](eb33d971-bec8-47f6-9870-356e1242939c.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](f15ef32a-ccdd-4afa-ac3d-e7b8b44005a4.md) · *ft*
+- [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](f1f4d1f8-2425-4e1e-81ad-a6d67230c100.md) · *ft*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](f30c5058-b7db-4e4a-b026-e637a053e4fb.md) · *ft*
+- [Bank of England raises interest rates to 4% in bid to tame inflation](2153a8c5-976c-471f-9ca9-bf0a5da40b61.md) · *ft*
 - [Russell Brand found guilty of rape and sexual assault](153ecf4a-bcf9-485e-ae7d-1f88af3e9361.md) · *ft*
 - [‘This time feels different’](58e795a0-af3e-4d49-85b8-d075bde1e358.md) · *alphaville*
 - [AI backlash threatens trillion-dollar data centre boom, say tech leaders](32fd4450-5880-437d-9bd9-df13289ada24.md) · *technology*
 - [Blue Origin delays launches until 2027](39efbb7e-44a3-4a75-883b-e76ed6f9f5fd.md) · *ft*
 - [Renewable energy groups boosted by ‘clarity’ of US election results](3066017e-996c-4689-9bd8-021eb70b99ac.md) · *ft*
+- [Godzilla Minus Zero film review — sequel to 2023 monster hit almost measures up](d3ee8bb8-91a5-4c84-99b7-8f596fb1148d.md) · *ft*
+- [I Play Rocky film review — Sylvester Stallone origin story is a sly ode to the underdog](a011262f-d258-4af1-80c0-f984bdc6b49a.md) · *ft*
+- [La Bola Negra film review — love, loss and Lorca coalesce in an Oscar-tipped Spanish civil war epic](80c7a973-1c42-44f6-a4e8-aa1df55e9b2a.md) · *ft*
 - [Top private equity dealmaker to quit UK for Greece](6f36556a-01e4-4767-b75d-806cee8e2a06.md) · *markets*
 - [So, about that Anthropic IPO . . .](2fbd60ee-060a-4957-b9c5-3b5a0ce88e1a.md) · *alphaville*
+- [South Africa’s incredible shrinking ANC](810c4f31-d3dd-43d7-acc0-c75adf42607b.md) · *ft*
 - [Farewell to ‘SI’, an initialism gone before its time](a66657a8-c77a-4e67-b392-10d0904f31b6.md) · *lex*
+- [BoE leaves door open to further rate rises amid fears of entrenched inflation](88476c6f-2e7c-4ec6-b92c-cd933b9aeb01.md) · *ft*
 - [Monzo explores fundraising at £7.5bn valuation as private equity talks stall](6553ec40-00a8-4832-8ca5-c528b9da224a.md) · *markets*
 - [The UK-EU reset is a deal worth doing](ec6394d5-b4fb-4bf4-b231-300da1cd9bfb.md) · *ft-view*
+- [Nearly 600,000 join latest protests in France](5ddd52f0-adb8-41d6-9a06-a680daa2e427.md) · *ft*
+- [Bank rate rise ‘puts tracker mortgage trend at risk’](ed74a1e3-1d80-41dd-9404-2dee3015c162.md) · *ft*
+- [Paraguay’s pro-Trump president brought down by bank collapse](1407c45e-9765-44cc-95ce-4c5a9dc93fc2.md) · *ft*
 - [What Trump’s setback means for Britain](65ebfccc-1289-447d-9147-66c17a0e1f1f.md) · *ft*
 - [UK prepares to extend Palantir’s NHS contract as it draws up plans for potential replacement](bd35cc23-9c24-4ac5-8754-76ed8dd0c264.md) · *technology*
+- [Goldman Sachs elevates record number of engineers to coveted partner ranks](2f7eadc8-e01e-45df-8fcc-275e3e100558.md) · *ft*
 - [Tech leaders need an urgent rethink of their political strategy](6b64ea5b-48c3-474f-944b-845163db9b40.md) · *technology*
 - [Hedge fund Walleye hands back capital as it slims down equity business](fb02c333-a439-4acd-b0b6-e50633ce863e.md) · *equities*
 - [Wall Street mega-donors clobbered by Democratic sweep](1338f6b6-81b1-478b-9807-5cfe1fc39113.md) · *ft*
@@ -140,4 +212,5 @@
 - [Taking stock of tumbling stocks](77afb479-14ce-4ede-80a6-cc10eb5d9ef4.md) · *equities*
 - [Transcript: What Trump’s setback means for Britain](8272f342-a679-4694-9c2f-55591f38778c.md) · *ft*
 - [FirstFT: Global stocks tumble as Democratic sweep sparks AI rout](7d123a1c-d627-44c4-adf5-48b75d3313b0.md) · *gillian-tett*
+- [Why pollsters underestimated the size of the Democrats’ US midterm ‘blue wave’](c8314951-713a-4370-ac7b-89b35e771f7e.md) · *ft*
 - [Job adverts will have to publish salaries, ministers say](6a1b17dd-3da2-410b-b64e-fbf111e40336.md) · *ft*

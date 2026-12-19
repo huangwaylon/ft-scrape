@@ -1,6 +1,6 @@
 # 2026-09-26
 
-55 articles · [September 2026](../README.md)
+60 articles · [September 2026](../README.md)
 
 - [Correction: Gelman collection of Mexican art](19640b2a-e685-4340-9480-a2b2cae6ca85.md) · *ft*
 - [Correction: Vanessa Paradis](1b36291c-a22e-47d1-b2f5-67b6de572c35.md) · *ft*
@@ -13,6 +13,7 @@
 - [Letter: Successful entrepreneurs treat tax as part of the board game](04c41c7c-ba5b-4b78-95ed-ea070cc02813.md) · *ft*
 - [Industrial glove giant stretches to high-tech sectors](530327bd-7524-4c25-b787-704300c295c4.md) · *ft*
 - [Europe prepares for life ‘between war and peace’](127ac58a-37e9-4a7a-93b5-28e8839c99d5.md) · *ft*
+- [Poland’s central bank trapped in ‘political contest’](ee21c2fa-c87a-4e6d-b94c-37439e7bc7e9.md) · *ft*
 - [Reinventing the classics – the HTSI autumn arts special](02bee02a-7344-41f3-8850-0755e07774cb.md) · *ft*
 - [How the French Riviera shaped modern art](89962c8b-f59b-4439-b52a-51ce9a436a25.md) · *ft*
 - [Private Property is furnishing a new gen of art collectors](2d5c6afd-13c0-4f5a-9fb1-3f720e0db667.md) · *ft*
@@ -21,6 +22,7 @@
 - [This season’s jewellery muse? Cleopatra](a11a4a25-06df-4479-8fff-16f19fa401ce.md) · *ft*
 - [Young Hearts Run Free — how real-life heartbreak birthed a dance-floor classic](57e4a967-4dab-458c-81a2-573fd42180f3.md) · *ft*
 - [Running the world’s booziest marathon](1d4e233c-5204-40da-9685-0b7c1b450edc.md) · *ft*
+- [What happens when you film your entire life — tragedy and all?](722e4a0c-22e2-4464-b4a9-82cc11d6feba.md) · *ft*
 - [How to pick the perfect car for a road trip (and not wreck your bank balance)](d98e3039-788e-42ec-8d8e-13dc8c1d543c.md) · *ft*
 - [Why Lamole’s pale reds are suddenly worth the climb](b2b2a251-4cce-4199-a404-138c530a4c96.md) · *ft*
 - [In Rome, a palazzo becomes a self-portrait](9160f3c2-9e65-481a-9f72-02cb5afe5c15.md) · *ft*
@@ -28,6 +30,7 @@
 - [Shirin Neshat on her Iran war-inspired Aida: ‘You watch your family suffer from a distance, just like she does’](4aea83e0-1e87-42fd-b63f-155151d9cccf.md) · *ft*
 - [A room is alive — never finished, just ready for living in](9d16f216-a3aa-484a-97a2-57f41d5b43de.md) · *ft*
 - [The last crossing of Greenland](65babb67-8905-4b42-a826-8f127a494d2f.md) · *ft*
+- [JPMorgan and the broking fetish for conviction calls](1993781c-e630-482d-a4e6-f17f7d79e92d.md) · *ft*
 - [When humility is proof of our humanity](340417be-7660-4fcc-b3f7-cc7989ff4abe.md) · *ft*
 - [The hunt for China’s wild mushrooms](426797eb-09b9-4864-af6a-305cbc7e20a7.md) · *ft*
 - [Take on other FT subscribers in our stock picking game — and win £1,000](6c286fb0-3a36-4777-883a-e62c200333f0.md) · *ft*
@@ -39,6 +42,7 @@
 - [How resilient is Britain?](ba8011d3-37ba-4b8f-a900-f924a4a893db.md) · *ft*
 - [EU turns to Norway and Canada for space launch sites](f86e69de-92f2-489c-b7e6-8ede01e9fb8a.md) · *ft*
 - [A tribute to great wrong ideas](d877455c-ee9a-4753-87e2-6e31522e3862.md) · *ft*
+- [Tourist taxes on the march](e6856a1a-77e4-42b5-bcd8-f91973ca9755.md) · *ft*
 - [Business groups urge John Healey to show restraint on raising UK’s minimum wage](1113d4f7-8ce6-47fc-aeb8-1f66b6a16282.md) · *ft*
 - [Tennis should embrace social media influencers, says Roger Federer](a172727e-225c-4da4-b589-4b91cc4fb71d.md) · *technology*
 - [Are you the ‘digital PA’ for your parents?](65b7bb40-0c4b-456f-bbd9-bccad04ccb6a.md) · *markets*
@@ -55,5 +59,6 @@
 - [Energy costs and AI power demand reshape climate talks in New York](8edbe5e7-19c6-44b9-9ada-16257f014a62.md) · *ft*
 - [Burnham to revive Help to Buy scheme in bid to aid first-time buyers](e23be690-2cc2-4847-aed7-ceda7f94c1c0.md) · *ft*
 - [Manchester City rule breaches — potential punishments, appeals and next steps](88e06322-9910-4675-8f7c-5e884cc0ad2d.md) · *ft*
+- [Trump rejects Iran’s ceasefire proposal to reopen Strait of Hormuz](4d71acf8-dda7-475e-88c5-5351f0176558.md) · *ft*
 - [Donald Trump and Xi Jinping to meet twice more after summit fails to resolve tensions](bd99d372-d3d1-4972-a3fe-1bed8f71e14c.md) · *ft*
 - [Sunday Number 164: News Puzzle](f7606e46-0132-494d-a3d3-29dc46176bb6.md) · *ft*

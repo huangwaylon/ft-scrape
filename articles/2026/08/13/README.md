@@ -1,6 +1,6 @@
 # 2026-08-13
 
-90 articles · [August 2026](../README.md)
+93 articles · [August 2026](../README.md)
 
 - [Trump avoids danger of assassination by leaving cabinet on decoy plane](21989990-c385-4700-ad48-12ac968e9ee7.md) · *ft*
 - [Letter: Britain can’t build without knowing what it owns](6a2abb85-8cb3-4b64-9037-5b89e9b76e0e.md) · *ft*
@@ -22,12 +22,14 @@
 - [The Spectre of Pep — has football reached peak Guardiolismo?](7fa9d282-6049-40f3-b3a2-226b9ec33ed5.md) · *ft*
 - [Style war: inside Wall Street’s battle to revive J Crew](7d443952-1cfb-4254-a615-188c25849789.md) · *ft*
 - [La Tour d’Argent Tokyo: how a French legend took root in Japan](10da5a4e-d6cf-4ff4-a8a9-2bcdd1e7a828.md) · *ft*
+- [How sustainability fell out of fashion](b98d8921-9716-449a-a4af-96836b37a281.md) · *ft*
 - [Wanted: a leader to rescue the UN](8349e039-a02c-4586-92d8-7f95d3fcd15a.md) · *ft*
 - [How Aston Martin showed bondholders the hard shoulder](e07b9e5e-2970-438b-8997-986f00346f45.md) · *markets*
 - [Trump is taxing the dark matter that pays America’s way](7ff4321e-3f96-4f7b-8f2d-4fefa4773a5d.md) · *technology*
 - [Women buy their own diamonds now, says Swarovski boss](93dcc888-6998-48a5-86f7-3303e0770f12.md) · *ft*
 - [What your out-of-office really means](46caeb96-13a3-4231-ae9a-7230225d09b7.md) · *ft*
 - [Alarm bells are ringing for investors on climate](71907c96-b99b-4d74-8065-3b48a3752183.md) · *markets*
+- [Iranians opt to ‘buy now, pay later’ as cost of living spirals](f2f6766a-c249-4557-866e-d9bb23429047.md) · *ft*
 - [Shock Wisconsin vote triggers doubt over US election polling](fcfacc72-8ed8-4bb4-ab23-16986abf0f5a.md) · *ft*
 - [Rhine drought exposes 34-year delay in tackling major German bottleneck](df4fc235-f6a0-4297-9625-ac60ac225589.md) · *ft*
 - [Anthropic investors bet on $2tn valuation in record IPO](840ac156-af1c-4a82-b260-ae791072fcfa.md) · *markets*
@@ -62,6 +64,7 @@
 - [Tony film review — a funny, sun-kissed take on the making of Anthony Bourdain](9442a227-5f2f-4fcf-8898-72d5b1789571.md) · *ft*
 - [Shein loses UK copyright lawsuit against Temu](3f3abc19-1a0a-439a-90ee-971861cc144e.md) · *ft*
 - [Frasers buys Harvey Nichols for £40mn as Mike Ashley pushes into luxury](8e6cecd4-f0ce-4463-a238-37ecd73cbc81.md) · *ft*
+- [Gustavo Dudamel delights London with two Proms — and leaves LA on a high note](48347347-6beb-42e2-ba9e-756a9c20c360.md) · *ft*
 - [Japan needs deterrence and renewal — not managed decline](6bc10fb1-7b09-4580-82b4-5a723768e4d7.md) · *ft*
 - [Fierce Trump ally Leavitt shocks Washington and leaves White House](fc7afa9c-6a99-4cb2-8982-da230d2845dd.md) · *ft*
 - [How Jason Arday’s appointment became a reckoning for Cambridge](b1ae24bd-af8b-4d98-985a-85213213b5f0.md) · *ft*

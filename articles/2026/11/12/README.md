@@ -1,8 +1,9 @@
 # 2026-11-12
 
-118 articles · [November 2026](../README.md)
+170 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,530](833fffe0-c0e9-4834-9220-34be7a855f44.md) · *ft*
+- [UK suffers bigger fall in international postgraduate students than the US](8eb628d1-782d-4c2a-b711-164e4d117081.md) · *ft*
 - [Pessimism over UK housing market hits highest level in three years](b9eb728e-847d-44f8-a2cc-bb139bc7220f.md) · *ft*
 - [Can India clean up Delhi’s deadly smog?](e58eec04-845b-4330-8d01-69b0313a60c1.md) · *ft*
 - [Correction: Scott Colom](ce1c5882-5671-4122-b670-7169bb7c98a9.md) · *ft*
@@ -10,17 +11,25 @@
 - [Letter: Big Law comprises a range of cultures. Take your pick](2da47b31-7a61-4436-8399-a5b68d477846.md) · *ft*
 - [Letter: Will we penalise students who shun the AI shortcut?](22c96334-e47f-4cda-b8ba-ad67ebe75340.md) · *ft*
 - [Letter: A system of total defence cannot be voluntary](94a488cf-484c-4b26-b4c5-2f6dd928eb24.md) · *ft*
+- [The wiretapping scandal that threatens ‘open warfare’ among Indonesia’s political elite](e3b70af7-dfb5-4afd-8b62-f88d7da2077f.md) · *ft*
 - [Letter: The Alamo myth is tricky for Democrats too](4a34c93e-a2d5-473f-80d3-8495a5b43510.md) · *ft*
+- [BHP appoints ex-Macquarie banker as finance chief](074bc6b3-52f4-4bbc-8281-87854b5b2b21.md) · *ft*
 - [Can markets find the AI cash?](324ba152-0805-485b-94d5-d16bc904a98f.md) · *technology*
+- [Luxury groups turn to US as Chinese growth engine stalls](f6b9c690-f583-4091-a320-2174234df940.md) · *ft*
 - [Trump’s fossil fuel drive comes as war prompts energy security worries](9b79e9f6-4805-4299-bf76-1743ac258054.md) · *markets*
+- [Trump’s Asia trade deals reap small slice of cash](70b733ec-6cab-41f5-9242-85f7f8916352.md) · *ft*
+- [Japanese investment in US to power ahead](ec5adc72-8388-483f-95b2-362d9f0e6d66.md) · *ft*
 - [Boston leads the way for skilled workforce and intellectual capital](896af656-09a6-495d-8074-8fd3cffe46be.md) · *technology*
+- [Surging US economy defies worries over turbulent Trump](51fb0811-982a-4c7b-8d87-f85cd9008f3b.md) · *ft*
 - [AI jitters erupt after Democrats threaten data centre build-out](895a17ab-4fa7-45ab-9347-c6108352c690.md) · *technology*
+- [Money pours into US manufacturing from overseas companies](0b32f2c4-3e47-46ec-90ee-94194d2c3e3f.md) · *ft*
 - [China warns of ‘severe’ punishment for offshore trust tax evaders](278528e2-dd2d-4020-853d-2a7a9d49a359.md) · *ft*
 - [Nvidia shares slide as Jensen Huang resigns as chief executive](a93307a7-e2cd-4abd-bd89-c38832d8c40e.md) · *equities*
 - [State dinners to scrutiny: Nvidia’s Huang falls out of favour in Trump’s Washington](9ca8ba83-5a3c-409e-96d9-abee1323b688.md) · *technology*
 - [Crowded legal-tech market requires navigation](881c1179-67f6-4f56-861f-5bb01fcbafeb.md) · *technology*
 - [Indian shares bounce back as investors seek AI shelter](99a27744-23bd-4cb9-92e4-7712dd658920.md) · *markets*
 - [Nvidia board meets to discuss Huang’s future](221421b5-fac5-4f60-9260-583212cfd822.md) · *ft*
+- [After the US, how should middle powers work together?](941063fe-1cd1-4fc7-b489-79eaf9e4b7aa.md) · *ft*
 - [Chinese carmakers offer lifeline to Europe’s struggling steel industry](5f4e00d0-1ffd-4b3e-a510-d684eab64ac4.md) · *markets*
 - [In praise of the parure](75f1f34c-a514-4085-abb8-fad25a92db29.md) · *ft*
 - [Wine: A Global History by Kathleen Burk — the drink that shaped civilisation](5c515153-7d92-44f5-8fe7-08bb7bf2cbfc.md) · *ft*
@@ -31,10 +40,13 @@
 - [Why are gamers driven to destruction?](b39ab251-3a7e-4b7f-98e9-1ca7b13bf288.md) · *technology*
 - [Where to eat in south London, by restaurateur James Dye](7b7e67d9-ff5c-48fd-9051-ca5dd007f254.md) · *ft*
 - [Why lunch is the most essential meal of the day](7bae589e-79a9-4696-89d1-e3eb7a558cca.md) · *ft*
+- [FT readers — what is your favourite book of 2026?](1d50eeed-f720-4a4a-83f7-41cba46a937f.md) · *ft*
 - [The Highlands’ newest hideaway](0426aeb3-d7c2-442a-8fd0-b766a2322cb3.md) · *ft*
 - [Designer Tara Bernerd’s glam Gstaad take on cuckoo-clock charm](22ffc7fb-ce18-4839-855a-350258d149cb.md) · *ft*
 - [Gene therapy seeks a cure for its brittle business model](b7676a0b-be46-4401-8143-7979a2d90078.md) · *lex*
 - [Growth investing or gambling?](92eb0eca-aee8-45af-b336-7a9a20da0a64.md) · *equities*
+- [Romania offers to pay for US soldiers](68c11e35-8347-4ceb-812a-d3f195978249.md) · *ft*
+- [Cunk on Cinema review — Britain’s top mockumentarian investigates if film is finished](a2388361-ac33-4f36-9043-bfa6cdafbb2c.md) · *ft*
 - [Power industry executives take the stage as electricity climbs COP31 agenda](48ff3dce-d965-4d34-b207-c6b320248322.md) · *ft*
 - [The blue wave should target red tape](af63512c-56ce-4a8b-9a0a-70a6b9c2424e.md) · *markets*
 - [EU and UK set to delay 10% tariff on electric cars](b6c31ee9-0837-4fb0-83d9-a0e70100d0a3.md) · *ft*
@@ -46,76 +58,116 @@
 - [The AI megatrade’s mounting portfolio concentration risk problem](2f4d39dd-dee8-4620-996d-3fe978b7522b.md) · *alphaville*
 - [Europe dithers over who and how to talk to Putin amid US and Ukraine pressure](6b0c3075-482f-4d9a-8c91-1f1ce9618847.md) · *ft*
 - [How resilient is the US consumer?](c900f840-63c8-4bdd-8f13-a527b89ff9a5.md) · *unhedged*
+- [UK economy expanded by 0.7% in third quarter](94f3ad1c-a186-4893-ae97-5f129690d121.md) · *ft*
 - [Metro Bank puts itself up for sale](68d690dc-c59a-421e-82a8-62b76c2b7a10.md) · *ft*
 - [Who could run Nvidia after Jensen Huang?](e47f7d4a-88d7-41e4-8c77-8ea8e0769353.md) · *technology*
 - [Sex, spies and salaries shake up AI chipmakers](8d2e8ec0-b11e-4458-beed-dcddb720a119.md) · *technology*
 - [FTAV’s further reading](e3a7b359-77a6-43c5-a4a6-48fffe2161c3.md) · *alphaville*
 - [Second-hand watch dealers face a race for scale as market booms](86f2ba9b-4d76-48ed-9e56-fbd4dd28cb69.md) · *ft*
 - [Royal links add ever more lustre to jewellery sale prices](c5d2193c-29a6-4f75-9e46-ec221ead04b0.md) · *ft*
+- [Wizz Air chief calls for Europe-wide response to bomb hoaxes](2c918079-d815-41b0-b2f3-82c0ee8c59a1.md) · *ft*
+- [Why Reform UK is struggling](c639deee-e8b7-4131-b4a2-c360d546f75d.md) · *ft*
+- [Punk’s enduring appeal gets a jewellery makeover](882e493d-293e-4560-9100-94238b37cb92.md) · *ft*
+- [Man United sack head coach Michael Carrick after dismal run of results](6151c41d-cd56-4cba-aa5d-36c9bc07e847.md) · *ft*
 - [Green transition must work for people ‘on all incomes’, Burnham tells COP31](5782971f-5b21-4c95-b9ce-6e91bc6d93b8.md) · *ft*
 - [The present state of US financial enforcement](49994b9f-8d9d-4af7-aefa-bb36bd23fbd0.md) · *alphaville*
 - [China warns US not to use Nvidia scandal as pretext for tech curbs](66e7337e-3696-4259-84f4-57533bc185bd.md) · *technology*
+- [Ukraine says Starlink restrictions are back as US envoys land in Moscow](6cd890f1-2e4d-468a-807f-529f45e1678e.md) · *ft*
 - [How to host a seafood feast — Sydney style](f9a77f0e-335f-48d8-ad53-258e656c78c4.md) · *ft*
 - [Wall Street watchdog enforcement against public companies drops to 16-year low](74fa38d2-6925-4204-a61b-192e5277e063.md) · *markets*
 - [Maga architects blame Big Tech and AI data centres for midterms rout](43da75e5-e8fd-4aea-8afb-e3d75c9f176f.md) · *technology*
+- [Watchmakers dial into ideas from collector networks](2776a9d2-5c3f-4b79-8e38-87cb9bd61062.md) · *ft*
+- [Fjord film review — vivid drama asks: did these Christian parents beat their children?](9d8ba919-a35b-42d1-87bd-d1dfb69dddad.md) · *ft*
 - [Can green cement decarbonise the data centre building boom?](7f3822b6-b0a1-4fa3-9b9c-fae8ca862afa.md) · *technology*
 - [The AI Shift: How can we create ‘supercooperative AI’?](3c9e005f-aaec-4efc-9d75-5102accfaef8.md) · *technology*
 - [Migration to rich countries falls under strict visa rules](9ef2ed1e-5a67-4b28-8939-0c8e07ac6444.md) · *ft*
+- [Britain’s Brexit towns are being left behind again](ac85c171-d2d6-4fa1-ab51-b36e3f271748.md) · *ft*
 - [A chicken in every pot and three robotaxis in every garage](a65ba938-5f0c-46db-801b-1a8781930447.md) · *alphaville*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](07c1db93-2069-4e30-b33a-0e86c84f6409.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](17542d50-db15-4cb5-8fb1-78f45f0e7fca.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](1a790e9d-a14b-4104-a290-d8c3cc0b40ee.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](21c8cee9-f91c-4ba4-b20c-178bf6e29a3e.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](29c86897-795d-4146-b5c6-8cde3ca814a8.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](2c77a08d-0330-4199-a80c-3df5a9d5fcf3.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](2d013d86-a277-4737-8240-904ef0966875.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](349c8fd2-70f3-461b-8c0f-36965276f85f.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](46993451-45b8-4fc6-81e9-6ceaa4a37c81.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](4aa32367-0569-4445-829f-eece2bc144ef.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](51250731-c984-4abe-b9ef-6fed5cf64dc7.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](5156946e-e208-4c5b-b6d4-82f90c97cc3b.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](5bfcb976-75af-465d-8d46-3500fda483c5.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](64c08c12-4cb8-404d-b795-e87cfb07cfc5.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](67f2d34c-94dd-4d0c-968c-eaa1d50c422a.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](6809db13-f2c5-4cbe-b8cf-6f2d8cedc7a8.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](6d2122be-99f1-4e08-82e8-76668c950795.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](74c40c12-0350-4745-b2ea-3903afd2d5f1.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](81a25190-695e-49a2-82c6-08c09f346346.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](842d6fe2-65c3-4f64-b25f-3ca6b340e08d.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](8784b10c-924b-41ac-8e55-8a82569f8830.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](883d1885-a142-46ce-9c01-eab84527a379.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](888a6741-e5d4-4320-913d-5db0ba8d002e.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](95842559-1b8b-41e9-a819-f37188ffe717.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](9d564106-5c11-4a11-bd78-a11a302aaea8.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](9f7846cc-e5b0-4ecc-ab5e-557257088d37.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](a3dca9fc-84a3-4604-81f4-948707b30947.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](a6ef9b21-f3a0-4dfa-b354-dde409fda99d.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](ab7dba69-32ab-4ca4-b27c-2604b2c1d7fe.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](b4a0f3d9-f075-47ea-9a85-77cdade9a06f.md) · *technology*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](b6d3ff1a-6e71-4281-95dd-db9e470f89ba.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](b8bd1de6-bfbc-4bd6-960f-9354ca641bc3.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](ba7e1e61-eff1-42fd-861b-febed1197f65.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](c68a559f-ef19-4c71-af2d-db13673cf727.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](cb69bd95-75cd-4642-b023-f5dca4445b7d.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](cd7d3dfb-f9f2-49df-b33c-4bf6f0dd67f0.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](cdee67ee-f76d-437a-bbd0-96eafb41ec83.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](cff936ec-2396-4f18-8828-21df2872b4e6.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](d0ca64db-4aab-4a6b-9fd1-cd9a860e6dfc.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](dc3db2b3-08b2-4eb9-aa6d-f3174c387696.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](ea4929e2-e142-45f4-b1c0-a3697224b3fb.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](ebf87064-c92d-42e9-9cef-64d2587a78e6.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](eca40260-f602-4499-ada1-8bbb93d4b008.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](f38b05fb-dad8-4a9a-a17b-d790c1c9d3fa.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](f3a7312a-5047-496d-9a15-dadd562f5b20.md) · *ft*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](fbca801e-ed81-4d14-85a8-de216b7f8cf6.md) · *ft*
 - [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](ffe044f2-5981-4c88-a032-e66ec655a9f7.md) · *ft*
 - [Jamie Raskin to launch sweeping probe of Donald Trump and his allies](ea6c8ce6-3144-4554-ab41-c752d1dad49e.md) · *martin-wolf*
 - [Trump threatens to double tariffs on Mexico over illegal immigration](b4bb6e99-97c8-4392-a227-b7b74853ba26.md) · *ft*
 - [Jensen Huang is gone. Will the AI industry pay the price?](dd9072bd-e8a3-4f8e-9985-550aa80a2fd4.md) · *technology*
 - [Singapore barred Alice Huang for giving police ‘inaccurate information’](fa23a8ad-29bf-4971-aa44-6b25b247c193.md) · *technology*
+- [Burnham cannot rescue Poundland](7ec8ad82-a581-40eb-b8df-4767a0432425.md) · *ft*
+- [US cannot reach a deal to end Ukraine war without Europe, says Kushner](8d28a5be-af56-421f-a33d-779a0fcc7ad4.md) · *ft*
 - [Jensen jeopardy will disrupt the AI industry](42bfcbcb-7121-492b-8e1d-0aceacd093e2.md) · *technology*
+- [The HTSI holiday gift generator](e4069a95-8110-42e6-8357-6207bfe2c7db.md) · *ft*
+- [13 travel essentials for the Gold-member set](47a68895-3e49-4fd1-a936-833cdb16f5e4.md) · *ft*
 - [15 festive ideas for fitness freaks — who love fuzzy slippers](20532c0b-3c9b-4dca-a40d-da687a4631a5.md) · *ft*
 - [12 Christmas buys that are Sofia Coppola-approved](fa76cfba-a443-456e-b905-c32cd5dc15be.md) · *ft*
+- [17 gifts for a stylish chef who likes it spicy](a5904f6b-447b-44bf-912d-850ecfdb3e37.md) · *ft*
+- [14 presents for design junkies — with a kink for Rick Owens](5b3b5036-2f9b-4e46-a47e-52d94287e4d6.md) · *ft*
+- [13 presents for outdoor adventurers who love a Paul Smith knit](fd7181ef-121c-4375-8a24-d96b658445a0.md) · *ft*
 - [16 gifts for Materialists, as chosen by Celine Song](6cb0ab82-85e4-47a4-8144-f04ecd4d088e.md) · *ft*
 - [15 gifts for elegant gents with a weakness for bulldogs](329688ec-e52b-4f92-a74c-0d5d8bd6434b.md) · *ft*
 - [14 crafty buys for makers — and ceramics obsessives](617791fe-2e25-452d-bc18-ea58c5806a76.md) · *ft*
+- [New brain atlas promises disease breakthroughs](e9ce1070-0c61-450a-ac75-ddabb0edfa69.md) · *ft*
 - [We need to get older people back into work too](21462c5b-0770-49ee-a248-9c01f03ddffe.md) · *ft*
+- [The HTSI holiday gift guide 2026](26108668-f7b4-4937-aef8-2fa870e2ae6f.md) · *ft*
+- [Ebenezer film review — nervy Christmas Carol is haunted by the ghost of Johnny Depp’s past](721f754c-94b6-4bd8-b246-a59472e14fe6.md) · *ft*
 - [Can Britain afford to lead European defence?](33b29893-8283-4a7d-acfc-bb758e3587e2.md) · *ft*
+- [Being Heumann film review — a gleefully spiky portrait of a disability rights pioneer](c1275bf1-b83d-471a-82f8-f1dcf78be685.md) · *ft*
 - [Prima Facie film review — Cynthia Erivo can’t save flat adaptation of hit play](e8d7275f-0393-4493-8854-9b56e37f0f5b.md) · *ft*
 - [Arendal — a super-strength shot of Karl Ove Knausgaard](e9e4d259-aaa3-4b64-bc65-1046a1f68ec0.md) · *ft*
 - [Meet the contenders to succeed Jensen Huang](6f21835f-97a1-4f7a-bbb8-f38609998909.md) · *technology*
 - [Quantum Systems drones grounded by German military after cyber attack](783504cd-aa28-453a-a223-7a34eee86ce8.md) · *technology*
 - [CEO exits from history](b90020cb-a66d-45b5-8456-7fbbc3912aa2.md) · *alphaville*
+- [US home sales fall to lowest level since 2010 as mortgage rates soar](1e08661e-1db0-4ff7-8236-77254bb05790.md) · *ft*
 - [Cravath employee charged with trading on firm’s corporate deals](ef151433-c522-44e8-b735-38548341b5a0.md) · *ft*
 - [Nvidia sends a painful message on how to value a CEO](610fc69e-51ae-4f7a-8e48-c2ce42860ff4.md) · *lex*
 - [Electrification is only part of the climate battle](3202f243-287b-466d-953a-664d0143e91a.md) · *markets*
 - [Italian banks may cut sovereign debt holdings in tax battle, warns Intesa chief](6e27b96d-cb31-4e1a-bb1c-46816be25983.md) · *ft*
 - [Donald Trump signals end to vice-president’s Iran peace deal push](3c1727bb-2966-4e5c-808b-873d14854fa2.md) · *ft*
+- [Mercedes-Benz to halt ‘all future investments’ in Germany](f4a1fd87-9abc-4965-963a-a5349dbfdab7.md) · *ft*
 - [Burnham targets deal with EU that will deliver ‘real benefits’ for UK](291248d4-b8f0-4b88-b847-d2ae4262d351.md) · *ft*
 - [Bonds, inflation and the Fed. Plus, Nvidia in turmoil](4abc107b-a0ba-45eb-9506-69657290bab2.md) · *markets*
+- [Richard Posner, judge and scholar on law and economics, 1939-2026](1f1af569-ff22-48a8-bf80-cf7d22944611.md) · *ft*
 - [Kalshi cuts ties to Donald Trump Jr after Democrats’ midterm sweep](1352ac24-bdd6-4093-9ebd-7b27b6fd29d3.md) · *markets*
 - [Huang’s fall is an indictment of founder mode at Big Tech](83051c3a-cab4-4c66-89fc-ae7149047a25.md) · *technology*
 - [AI boom will lift Nvidia even after Jensen Huang’s exit, investors say](ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff.md) · *equities*

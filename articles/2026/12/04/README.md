@@ -1,13 +1,23 @@
 # 2026-12-04
 
-69 articles · [December 2026](../README.md)
+102 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,549](0a8308e0-8ab0-4c34-9ff6-1a49fb9b5793.md) · *ft*
 - [Tesla chair points to ‘progress’ on SpaceX merger](0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d.md) · *technology*
+- [Extreme warnings from Met Office and everywhere else](853f96b6-790d-4cbe-bb1d-63105e2d2a74.md) · *ft*
+- [Correction: Prada name change](9c2dff94-f613-4174-b729-27e0d14c1c70.md) · *ft*
 - [Correction: Warren Buffett’s birth year](3fcb7c90-175f-4bfa-b72a-39988b7b9faa.md) · *ft*
+- [Letter: A third solution to Russia’s frozen central bank assets](477a8f7f-b74d-493b-9068-f037d86a245e.md) · *ft*
 - [Letter: The physical world is AI’s next frontier in medicine](016d036a-6b73-437a-8bed-d69f15affab9.md) · *ft*
 - [Letter: Dutch fisheries tycoon shows how it’s done](507e42ef-8eb3-471c-9fab-c07a5fb2a0e2.md) · *ft*
 - [Letter: Parents ill-serve their budding reader offspring](f76b9b35-74cb-41cf-b8d9-b4819ecbab87.md) · *ft*
+- [Letter: Time for a Domesday Book of what the state owns](60044c39-4ecd-40b4-aa15-4b98e612f7e2.md) · *ft*
 - [Letter: Investors trying to predict the crash should study 1937 not 1929](e0e239c9-432a-43d5-9261-9997ef1f6433.md) · *martin-wolf*
+- [Whisky buyers seek out rare drams in Asia and US](0fca7faa-b0d4-4afc-9845-19e839b67b90.md) · *ft*
+- [Distillers face up to a global whisky problem](ef6f325b-83fc-45f8-989c-34ec0adeeebd.md) · *ft*
+- [Whisky tourism lightens the mood for Scotch distillers](fd96affb-d0f2-491d-ad4d-64e4cd7e3958.md) · *ft*
+- [Bourbon whiskey pressures leave coopers over a barrel](b9d59fda-dab3-4e0f-aa6e-cc221a3d5744.md) · *ft*
+- [English whisky makers search for identity in a crowded market](96f860e5-f353-4133-aa32-79ee5f58b77c.md) · *ft*
 - [Norway’s Feddie distillery takes the road less travelled](33f68380-774e-4ff4-ae91-d49b650ea904.md) · *ft*
 - [Six crucial moments from Nvidia chief Jensen Huang’s Senate testimony](1a0de6c1-1796-4b4a-b803-87d56a705c49.md) · *technology*
 - [India’s parliament is getting bigger. Will that make it more democratic?](f92c9a54-ef34-48c0-a7be-270175eb9f02.md) · *ft*
@@ -17,6 +27,7 @@
 - [US senators eviscerate Jensen Huang over AI chip smuggling](fb9bc002-1ad3-447d-9eea-9693820178b0.md) · *technology*
 - [The incredible inefficiency of global trade](5de60238-22b6-47e1-8cd7-95ff05079f39.md) · *technology*
 - [Peter Thiel’s Europe defence footprint highlights sovereignty paradox](ded3df21-03d4-413e-a001-82401ae2240b.md) · *technology*
+- [Student loan repayment complaints rise 42% in a year](7720c4e8-28b6-455f-971b-6a4dcba2dc82.md) · *ft*
 - [Google data centres in Saudi Arabia buy political violence cover](cb897c0d-229f-49bb-a41e-5abec2392a63.md) · *technology*
 - [Slayyyter plays with her party-girl image in Wor$t Man in America — album review](8ac249ca-074d-4aaa-a4a2-de67ebe8e0f4.md) · *ft*
 - [Carroll Dunham on art, black cherry seltzer and being Lena Dunham’s dad](f0f5b783-6859-4184-9722-55441b906940.md) · *ft*
@@ -24,10 +35,13 @@
 - [The best books to give gardeners and design lovers](ae9f58d4-0356-4b2f-9656-cf1db9718b2f.md) · *ft*
 - [The German machinery exporter caught in a Kremlin money laundering scheme](4ade6eb1-c986-4fce-8008-e7d716693dda.md) · *ft*
 - [China’s DeepSeek and Moonshot push into ‘physical AI’ for robots](8591fdf6-be02-4d6c-838c-083c67a6c0de.md) · *technology*
+- [Jay Rayner has a better idea for a Christmas dinner](c877963e-7da5-48e3-a942-b92f46e5e2ad.md) · *ft*
 - [Gold has taken a turn for the weird](35452605-d1f0-4e60-893a-374b4399c4b7.md) · *equities*
 - [British defence start-ups warn they risk missing out on military boom](6d261dc5-0c59-45ac-b8bf-6b74ad46f275.md) · *technology*
+- [Brookfield hit with UK tax probe](3de95597-b594-46be-91ac-170b7220d058.md) · *ft*
 - [Gold Fields goes against the commodity M&A rule book](9ddc4b05-6764-4531-ad43-59b526780e92.md) · *markets*
 - [Global carbon tax on ice as US doubles down on threats to shipping nations](7aec1521-4470-4f48-b0dc-3019ee81b220.md) · *ft*
+- [Turkey’s double standard on justice](fb83091f-46f0-49b0-b842-47429b89e0d7.md) · *ft*
 - [Wall Street’s new cops: ‘We’re always playing catch-up’](7c9279a5-b9dc-4d53-ac09-b2d5e135cc7b.md) · *ft*
 - [Credit insurers pull cover on UK housebuilder Vistry](69d78ca3-af26-4334-bc81-4f43d74b1b73.md) · *ft*
 - [Capita’s financial woes spur Whitehall to develop contingency plans](a55467c2-e5f4-49f5-b6c4-ea10746763cb.md) · *ft*
@@ -35,39 +49,58 @@
 - [Transcript: US senators eviscerate Jensen Huang over AI chip smuggling](37d70292-9f11-40a1-b698-1cb25ae45e73.md) · *ft*
 - [Transcript: Is France heading for a debt crisis? With Alexandra Roulet](4def59dd-0361-4f67-ae2e-1984744c8483.md) · *ft*
 - [FTAV’s further reading](5477cfa0-a925-47c0-8b84-f6a5504a19ce.md) · *alphaville*
+- [Immigration high on the agenda for Spain’s rightwing coalition talks](831bedc8-ff28-429e-aea4-5e5646debc29.md) · *ft*
 - [Indonesia and MSCI](3f0535df-5489-4a49-b7b0-9e5dcbf7df1c.md) · *unhedged*
 - [Anthropic to join Nasdaq 100 on December 21](70191d93-55a9-415c-98a0-b0791749739d.md) · *markets*
 - [Inside Ineos’ Grenadier-based tax assets](34ee4101-a3ee-4ea7-999a-afea8b807b57.md) · *alphaville*
 - [Rebecca Hossack’s life’s works](f93ed074-b741-4f2a-b0ea-e8ecb1a0753d.md) · *ft*
 - [Andrew Haigh and Colm Tóibín’s long road to A Long Winter](2286216f-b7cb-4a7a-85a0-24105cff7539.md) · *ft*
+- [Quangos offer ministers a convenient alibi](c0dffc84-262d-44d4-85e6-2b367d1a828a.md) · *ft*
+- [UK’s growth upgraded most of any G7 country](5c1f846f-1999-46c4-bf54-650f5dca1ad0.md) · *ft*
 - [AI-led attacks pose ‘significant’ threat to economies, OECD warns](e679c206-424e-4ccb-a84d-33278344b0ab.md) · *technology*
 - [BBC warns that AI companies pose ‘real jeopardy’ for UK media](633894cf-74a2-4aeb-a7ad-6eb3bd804c58.md) · *technology*
 - [‘Grand Theft Auto VI’ sparks outrage in China over Taiwanese flag](5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a.md) · *technology*
 - [Mini Crossword Number 138](9888abc4-4597-4143-93e5-7904086f80ef.md) · *ft*
+- [New York companies splash out on luxury office bathrooms](1548f9ac-ec16-4b0f-8e6f-399f0ad12016.md) · *ft*
+- [22 reasons to buy resin](8e764978-f318-4b93-9d26-29a9882159a8.md) · *ft*
+- [Binary Puzzle Number 138](ed1d9231-c5bf-4c1f-8ddf-38028db0def5.md) · *ft*
 - [The humbling of Jensen Huang](85e78bb6-9e5e-4acf-a0c2-1290c81d1c46.md) · *technology*
 - [Explosion at Russia’s secretive nuclear weapons centre kills five](6629b2a3-b696-4435-a61c-5ac3d256dca1.md) · *ft*
 - [The CEO twist to work-from-home](afbae471-a22b-4e18-b917-bf13db243f17.md) · *alphaville*
+- [FT Weekend Quiz solutions](d3622c31-f66c-4cbb-89a3-58316e2b1da8.md) · *ft*
 - [How I defeated Lord Vol-demort in November](13385607-f507-4ccb-b8dc-66bb5190fd19.md) · *markets*
+- [FT Weekend Quiz: shortest-serving British prime minister, Tony Stark and James Dean](e3e2755e-9e06-48b4-bfb8-e63d653c28ef.md) · *ft*
+- [The solar geoengineering debate heats up](72ef8cf5-a97f-43c5-9be3-0ffddfbded3e.md) · *ft*
+- [All I want for Christmas is a DIY upskilling course](c0357119-bf42-4c33-a5af-dd16e5143f65.md) · *ft*
 - [FT Weekend Magazine Crossword Number 822](c68aca88-04e2-449b-ac63-00168e8055e7.md) · *ft*
 - [What’s the matter with Britain? Martin Wolf talks to economist John Van Reenen](f59c350a-6b03-4671-9da7-ee7f78bb7874.md) · *martin-wolf*
 - [UK housebuilders are paying the price for fire safety foot-dragging](845fb0f2-6718-4c79-9fa0-0f7b5bac19fd.md) · *lex*
+- [Buffett’s ‘one of a kind’ example for investors](fe0e5d7c-253d-4ed1-a370-1bc71244a4c9.md) · *ft*
 - [US economy unexpectedly loses 6,000 jobs in November](6d88cf08-9b7b-419e-b8f9-dab49c6552ba.md) · *ft*
 - [Burnham’s AI tipping point](94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa.md) · *technology*
 - [Anthropic refuses to provide MPs with ‘serious’ report](53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a.md) · *technology*
+- [Buffett and the spirit of American capitalism](13ddd14d-a92d-43ef-ab72-cbab12fe3bfc.md) · *ft*
 - [Hizbollah stages protests across Lebanon over disarmament drive](9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b.md) · *ft*
 - [Weak November payrolls unlikely to change Fed’s view of benign employment conditions](12629015-c1b2-4376-aa03-99fe4e14df06.md) · *ft*
+- [BA owner braced for ruling in £500mn Avios tax case](5d3b9d3d-f41b-4c75-afb7-81f29e2fb797.md) · *ft*
 - [Nato simulates massive co-ordinated cyber attack on Europe](e3c959c0-9501-4404-b3a4-473e6b1c2826.md) · *ft*
 - [Treading water](973410de-30c4-4499-9e22-0534727bd70a.md) · *ft*
+- [Moscow summons UK and French envoys over alleged Macron-Burnham call](31220187-0c67-42e1-9c89-1e60438af139.md) · *ft*
 - [Trump Media’s hype men](4dc7554e-318e-4b56-b58b-5223bc43ecb4.md) · *alphaville*
 - [Donald Trump says he ‘saw nothing criminal’ in Jensen Huang testimony](58765f40-01dc-4a5e-9534-5abab8f43306.md) · *technology*
+- [Transcript: Burnham’s AI tipping point](81bff69c-3c45-4230-b753-b0d4240b4302.md) · *ft*
 - [The meaning of Warren Buffett](66ecbc70-6295-472d-bab1-9568e0a0d6ba.md) · *ft-view*
 - [Little dollar threats, everywhere](d2306392-30dc-44fa-bdcf-1968484b0249.md) · *markets*
 - [Directors’ Deals: Next boss keeps selling shares despite cyber blip](6cb97662-1cb5-436a-b86f-e2b82380d84a.md) · *technology*
+- [Damien Bertrand, the luxury veteran stepping up at Louis Vuitton](acd8997a-cc96-4da9-9b96-0d0ad3396837.md) · *ft*
+- [Stockpickers: Paragon Banking, Optima Health, On The Beach](8cf51acd-7d7d-4543-bf93-d43b5fdc4104.md) · *ft*
 - [India overhauls tax relief system for offshore transactions](9de2648c-9542-4a88-b5ac-3554f0cac087.md) · *ft*
+- [What should I cook, eat and drink this festive season? You asked, we answered](c683bf1c-20eb-4679-a0e2-f05134fff721.md) · *ft*
 - [Burnham close to hiring new AI adviser after months-long vacancy](1f069bc4-fa61-4723-ad73-7ef96590fd1c.md) · *technology*
 - [FTAV’s Friday charts quiz](ec49c98f-7415-4a2e-a15f-4f13fad490b2.md) · *alphaville*
 - [Kazakh billionaire charged with $4bn fraud by SEC](cab52a5f-f4b6-431d-9450-b9fd81d86910.md) · *markets*
 - [Anthropic and OpenAI systems vulnerable to Chinese state hackers](a44619d4-8c3f-4443-8c36-592be4814df3.md) · *technology*
 - [Lula says Brazil will pursue solo trade talks as Mercosur schism grows](0145506d-2ac9-4035-a68a-4cc9495c965e.md) · *ft*
+- [US Supreme Court allows firing squad execution of former soldier](7756351f-c5f3-4e63-a96e-7c7d098ed30e.md) · *ft*
 - [YouTube to stop paying subscription royalties for AI-made music](b28b124c-f509-4c3e-80cf-2ae3af68b0f2.md) · *technology*
 - [Nvidia finds ‘material weaknesses’ in controls over financial reporting](5b6c122b-1b13-4d06-8f4e-b43705b68803.md) · *technology*

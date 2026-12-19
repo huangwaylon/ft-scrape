@@ -1,13 +1,15 @@
 # 2026-10-31
 
-52 articles · [October 2026](../README.md)
+60 articles · [October 2026](../README.md)
 
 - [Letter: When Jimmy Stewart played a Chicago reporter](18a0c8d2-0d61-410c-89a1-0e4320ea3519.md) · *ft*
 - [Letter: It turns out Mayle’s fiction can be read as a manual too](1442bf4b-9305-4900-9289-f324b91e318f.md) · *ft*
 - [Letter: Empire of the sons](0fd01cd6-89c1-4c43-a1e8-0b8593de594d.md) · *ft*
 - [OpenAI slashes funding target by $10bn as tech anxieties mount](7a3ad950-1b3b-4d9e-8c15-65a61ae6180f.md) · *markets*
+- [Letter: As the friendly bot sallies forth, who is it working for?](ca181e29-eb34-4021-9474-7429f9d15824.md) · *ft*
 - [Letter: A bungee jumping invite to the US Treasury secretary](e6a4b071-f4e9-4995-97ff-bb18507de9fe.md) · *gillian-tett*
 - [Letter: The human behind the tokenisation is the problem](6b0c0c15-3a2c-4106-81d1-645f7d26a533.md) · *ft*
+- [Letter: Crouch, bind, set — NHS boss’s rugby referee skills](c70c093c-c2e5-4a5e-bdce-a64b4ab2e753.md) · *ft*
 - [Letter: Speaking up for Number 10](d98be4c7-4160-4097-9e46-50e93f60cc75.md) · *ft*
 - [Letter: Nervous exhilaration of the night-time runner](cbef81ff-3852-4c36-b0aa-d77d1edf0752.md) · *ft*
 - [Muji takes its China playbook global](e0484ec6-f370-476f-8763-309f3d746ba9.md) · *ft*
@@ -24,11 +26,14 @@
 - [What I learnt from my teenage diaries](94953823-2f83-4c42-8d35-021596a8d8ad.md) · *ft*
 - [Bulgaria votes as Russian attacks in Black Sea reach its shores](b5a519d5-149c-45d3-8319-a9a40b601864.md) · *ft*
 - [Steve Buscemi on being the bad guy: ‘You have to care about these characters’](2440cf90-5dea-426c-b115-7f912ce21c37.md) · *ft*
+- [Is it OK to regret having children?](0b3f7724-a01c-45d1-add6-6539d74c090d.md) · *ft*
 - [How it feels to be young in the town with fewest starter jobs in Britain](f83803da-8c43-406d-aeef-c988bee2411f.md) · *ft*
 - [Donald Trump’s endgame](c344ed8a-4e4b-43f8-a570-d8101864d929.md) · *ft*
+- [India’s female bodybuilders](01f258f0-41e9-4c0f-a1c0-90ce0830e80d.md) · *ft*
 - [Cash Isa changes can still foster a ‘nation of investors’](c5144486-17f9-40e6-a3d0-7c7e206dd9af.md) · *ft*
 - [The HTSI autumn travel issue](15921076-3ab9-4969-977f-e4db5267b8b3.md) · *ft*
 - [The great Airbnb chore reprieve](6a8df11e-a717-4755-9208-30e19fda949b.md) · *ft*
+- [Britain’s charity shops are fighting for survival](e27fbf83-5223-4443-97dd-8cb70ae5e077.md) · *ft*
 - [Saying nothing in Northern Ireland](df052f2b-c2f2-4669-a852-dbe6e307ab81.md) · *ft*
 - [Is this the first clear evidence of AI’s impact on the labour market?](7f27aa5f-5994-4f82-aed8-1cade18fb487.md) · *technology*
 - [How a £1 deal dragged Poundland’s owner into a political storm](da4ab443-d9e6-48cd-9476-1dff4563cd26.md) · *ft*
@@ -39,6 +44,7 @@
 - [US midterms loom over jittery investors](6c099dc6-1fb3-44fc-b011-70229e3755cb.md) · *equities*
 - [The bonkers business of tax breaks for entrepreneurs](636fd85e-2f5f-4b98-91ff-75300df69908.md) · *ft*
 - [French banks’ rising profits fail to reverse sell-off as political fears bite](d1c2c34b-7bfb-470a-a51d-bbada1c6ccef.md) · *ft*
+- [New scheme will struggle to deliver ‘the homes buyers want’](a6cac59f-7344-4717-8164-a4cbfdd26db5.md) · *ft*
 - [French protests show BNP Paribas what’s in a name](5719a0b6-80cb-415c-b349-c1e07dd46c36.md) · *lex*
 - [The rightward march of Israel](a4978448-b5ab-4890-9ce5-596f4883816e.md) · *ft*
 - [The right to be apolitical](74c46706-a4d9-4c8b-a2e7-7ff6ad811ec0.md) · *ft*
@@ -53,4 +59,6 @@
 - [Iran warns it will retaliate without ‘geographical limitations’ if attacked](77370477-62df-4499-9ab6-4063d3e361bd.md) · *ft*
 - [Investors trim growth bets over fears of US economy’s AI exposure](56b0d5fa-829c-47b1-b07b-b4be18f60151.md) · *equities*
 - [Evacuees from Russian-occupied city arrive in Ukraine](55dfa145-4078-450f-a853-5f2d551260f1.md) · *ft*
+- [Donald Tusk vows to press on with overhaul of Poland’s judiciary](d49a7943-fc11-45cb-bcf2-f5876c3c381d.md) · *ft*
 - [Sunday Number 169: World Puzzle](b47bc908-6057-4845-af82-f87791f202dc.md) · *ft*
+- [Michigan Democrat endorses Republican as feud roils key Senate race](d77e4c6f-0ac7-49ce-bca8-b30080bf9797.md) · *ft*

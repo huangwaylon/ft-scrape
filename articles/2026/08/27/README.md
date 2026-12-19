@@ -1,6 +1,6 @@
 # 2026-08-27
 
-106 articles · [August 2026](../README.md)
+108 articles · [August 2026](../README.md)
 
 - [Dolly Parton dies aged 80](58208eda-b6dd-41fa-bf3e-c33e41efd901.md) · *ft*
 - [Activist fund targets Samsung in South Korea’s first test of shareholder rights rules](892c0626-0268-4049-8b24-49e7fd839283.md) · *ft*
@@ -31,6 +31,7 @@
 - [City trader develops AI ‘SOS’ bracelet for women and children at risk of domestic abuse](1a1408b0-8f55-454a-b7ad-3c740463eab5.md) · *ft*
 - [Jane Street’s growing pains](ea9c073d-4e9d-4e8a-98c0-68e278faa081.md) · *ft*
 - [The hardliner running Iran’s powerful domestic militia](48371986-4bc6-4396-8f81-63b2983d2f3a.md) · *ft*
+- [Does Donald Trump still have working-class appeal? The Bronx offers clues](f0fae869-6139-489c-9b96-5ec05c3fcfb3.md) · *ft*
 - [Ulrich Siegmund: the face of Germany’s far-right breakthrough](19530193-b1b3-4f04-adc2-ecd7526bbfa8.md) · *ft*
 - [Harvard Business School explored European outpost after Trump’s visa threats](4fbeebda-e40d-423a-8564-e410fbfb6e9f.md) · *ft*
 - [Have you discovered the magic of Merlin?](bbb5acbe-c833-4a19-8437-3f5260cc6700.md) · *technology*
@@ -68,6 +69,7 @@
 - [HMRC reports record capital gains tax haul after Reeves’ rate rise](817369ed-a886-4cfe-8324-5391b7187591.md) · *markets*
 - [Can the City of London remain a leading financial centre?](797e289f-a94c-413a-8f56-e2d975c5d540.md) · *ft*
 - [Is AI making workers more vulnerable?](0a23420d-dc80-4b39-8321-a0218cad0267.md) · *technology*
+- [Jes Staley told Congress it was ‘incredible’ Epstein’s abuse continued after jail](5250dd00-5bfc-44ce-80d6-2295c020efb8.md) · *ft*
 - [‘It’s like playing on concrete’: drought leaves sports pitches across England unplayable](e291cbfe-726c-4d38-9ab5-66c5afa86cd5.md) · *ft*
 - [Autumn can’t come soon enough for home sellers](a81a4556-0c22-4d94-a105-31e3acb6912e.md) · *ft*
 - [US corporate intelligence firm drops legal claim against sanctioned oil trader](80fd2ed5-fb7f-4494-b7fe-a2a7d9253a49.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-08-14
 
-83 articles · [August 2026](../README.md)
+99 articles · [August 2026](../README.md)
 
 - [BP joins Big Oil return to post-Maduro Venezuela](7a9808c3-0d3f-4c85-a8d8-1156e4a6230e.md) · *markets*
 - [Donald Trump launches tariffs targeting Chinese drone technology](5ca83d6d-2c13-4d5e-b564-881f89189b3e.md) · *technology*
@@ -12,7 +12,9 @@
 - [Letter: UK shouldn’t need a war to ensure its medical readiness](5d6a794c-db79-4a8c-a029-ef2cb488793f.md) · *ft*
 - [Letter: The missing piece of the homelessness puzzle](c5ecb040-681f-4c9a-883d-97492b3f5071.md) · *ft*
 - [Letter: Generative AI threatens to make thinking itself redundant](bb1c3a12-9643-4e04-bda0-065c583e5edb.md) · *ft*
+- [Is AI coming for Indian jobs? It’s already here](4f0142b8-96c4-455a-acb1-cfc2fd6d4e14.md) · *ft*
 - [AI frenzy drives Chinese tech valuations to multiples of US peers](094f578b-517a-4d05-a9f1-1cc1f2e56c44.md) · *markets*
+- [Half of England in serious drought](6d7c35dd-c72a-4e3c-a778-3924d418930e.md) · *ft*
 - [Why the ‘dirt cheap’ yen is proving hard to fix](279e0a0f-d58a-4690-99d7-d9fe6aec1066.md) · *markets*
 - [Hyperscaler AI borrowing binge shakes up foreign credit markets](ff2742b0-2c71-471c-b725-fea8f8021f62.md) · *markets*
 - [Venezuela demands its gold back from the UK](2ed6759a-3429-473b-901d-416f1ff8b131.md) · *ft*
@@ -24,7 +26,9 @@
 - [Hot Property: five homes with boat slips in Orange County, California](02e923f6-ac7f-4713-88f4-da8ef7157667.md) · *ft*
 - [The quest to find the world’s best honey](77816bbf-0316-4a73-8121-cfa22e6235be.md) · *ft*
 - [The Treasury market’s toxic codependency](e3cd352e-5202-4748-952f-ed623ccdc774.md) · *alphaville*
+- [The Le Kilt designer’s guide to Leith](d9036acf-031d-452b-bbd7-c50a79f41d89.md) · *ft*
 - [How to cycle from Alaska to Argentina](3327a212-0c01-41f2-a2a0-6a77dbb332a1.md) · *ft*
+- [The exodus from Israel](7a833951-9700-46e1-bc08-d47716504138.md) · *ft*
 - [Feminism for a World on Fire by Natasha Walter — the call for a global, grassroots movement](3adc3fb8-725f-49f6-af6c-3081c223b422.md) · *ft*
 - [Mike Ashley promises ‘Dunkirk spirit’ as he barrels into the luxury industry](2f06eb04-beaf-40e6-b2cc-9eedd0df1748.md) · *ft*
 - [Pakistan and the new great game of Risk](a9573d72-7bb2-462f-83d7-c0fe36f8c98d.md) · *ft*
@@ -33,18 +37,24 @@
 - [Activist Cevian calls for higher pay for UK board members](22f91f8b-c331-4512-a208-2b8b1a472ab4.md) · *ft*
 - [Banks’ private credit disclosures highlight value of sunlight](d4dbc028-08ac-4e49-a04d-79396f872758.md) · *lex*
 - [Owner of collapsed lender MFS to pay £3mn to his lawyers at Mishcon de Reya](df8ee1b1-f1bc-4c8a-a17e-f8f92a746989.md) · *ft*
+- [Fragile states in Africa and Middle East hit by more than 40% cut in UK direct aid](ef45786a-aa0c-478f-b1bb-741e6abd8aaf.md) · *ft*
 - [Venezuela wants its gold back from Bank of England](5eb087c6-7a53-4f94-9588-d12f30d221df.md) · *markets*
 - [JPMorgan debanked Polymarket over regulatory concerns](4e3774b6-52e5-4b8a-be76-0bb87495e1f0.md) · *markets*
 - [Mortgage costs pushed higher by US stand-off with Iran](319d874b-6d71-4802-ad4b-e2aac04fdf40.md) · *ft*
+- [Transcript: Venezuela demands its gold back from the UK](96ba903e-d918-4c9c-a472-c05987b4d63f.md) · *ft*
 - [More blazes and fewer firefighters: UK brigades under pressure](9c0fe32f-056e-4bdc-84b4-9d72d9da9d1c.md) · *ft*
 - [The trillion-dollar IPO vibes continue](5d2003dc-3e04-40ac-8339-805cbd9763c8.md) · *markets*
+- [Transcript: Hot Stoxx summer](99ca5e24-2f42-4fe4-ab14-af7a8c8af112.md) · *ft*
 - [Shares of China’s JD.com slide after rare revenue plunge](4e31fa96-360c-4e49-84d9-213e74b51419.md) · *ft*
+- [Investigation into Farage resumes after he wins Clacton by-election](1bc8c77b-f3e2-4ad4-aefc-94b3f48426c6.md) · *ft*
 - [FTAV’s further reading](7b1117a2-ffea-4754-9da8-342db07fe963.md) · *alphaville*
 - [Karthik Sankaran on the case for yen intervention](8278a799-8289-47c3-8d53-72de93ededdc.md) · *unhedged*
+- [Jaguar Land Rover owner’s shares slip after profits tumble](7d94c30a-17b2-467a-b4d6-8587c705404e.md) · *ft*
 - [Indonesia’s Prabowo Subianto retreats on commodities reform amid market pressure](c061415a-791d-42e5-9907-736563c7f938.md) · *markets*
 - [The brand-new country house. Chic or eek?](077b2631-06c8-4264-93fb-8eae7ef18aa6.md) · *ft*
 - [The world’s best ice cream stores: the readers’ picks 2.0](8703d79a-fce4-443e-b5e8-419906b48d1c.md) · *ft*
 - [Swiss economy grows at fastest rate since 2021](bb62cffe-8985-4407-b555-bdbcd2d18ec5.md) · *ft*
+- [Why nationalise the railways if nothing really changes?](b8c7e538-22cc-4d2f-a974-66e45a11a425.md) · *ft*
 - [Is Andy Burnham the new Money Saving Expert?](74ab7668-719b-439a-b6c8-c215e520eb2c.md) · *ft*
 - [Farage won in Clacton. But there are bigger tests to come](a61433b2-902e-4299-b546-bc0efd9aa53a.md) · *ft*
 - [Israel moves to give police powers in occupied West Bank](d32e8159-7460-44d1-8ed1-f1c3d27d40c8.md) · *ft*
@@ -52,6 +62,7 @@
 - [Everyone but me is getting excited about European equities](63ac111b-c841-4134-9751-f7cc419ae5c5.md) · *markets*
 - [Binary Puzzle Number 122](ac65f522-9f49-48b8-90a8-b1068d8649ae.md) · *ft*
 - [Student digs: the end of an era?](2ff9ed49-89fa-4b10-b754-ecf1bc396aad.md) · *ft*
+- [Word Circle Number 122](6fd92530-75a5-4a9f-ade9-4d5b78fa83d5.md) · *ft*
 - [Mini Crossword Number 122](f7a734a3-1913-4ef1-a088-f72793e3231a.md) · *ft*
 - [Irvine Welsh’s Can Nothing Save Us? — a family at war in Maga America](8752dd4a-be00-483f-a7f1-0e3527eb14d7.md) · *ft*
 - [All aboard the wind power rollercoaster](37855917-cf5b-42a9-ad73-f8428a50c0b4.md) · *markets*
@@ -60,13 +71,16 @@
 - [Second UK train derails in less than 24 hours](45f65d72-b90a-4dd9-a7b7-43bdf511c194.md) · *ft*
 - [FT Weekend Quiz: pascal, Ryu and Hyperia](2325319a-9fe4-4962-8cf9-52cbaf49d882.md) · *ft*
 - [FT Weekend Quiz solutions](a5dbb125-fe7a-41ad-8091-8b7cdb74d5ee.md) · *ft*
+- [FT Weekend Magazine Crossword Number 806](f7963a44-8bf1-4b53-ba1d-bf9cdb0e5301.md) · *ft*
 - [Death Note: The Musical review — manga megahit swaggers on to the London stage](8fb9a7af-1f87-4607-ba09-e94386ad0b56.md) · *ft*
 - [Lebanon set for mass prisoner release after controversial amnesty](7151c713-c572-4a13-bd8f-0a3155ef9e4f.md) · *ft*
 - [Why Homer will outlast us all](2a2a8eed-3986-42b5-acde-230dcdffaf25.md) · *ft-view*
 - [Jane Street has paid up large to avoid its numbers leaking out](28a51284-98cc-4767-a306-0540d265687f.md) · *alphaville*
+- [Financier fined and banned over false claims in bids for bank and football club](e5137402-162a-4b21-a175-d86af03c378b.md) · *ft*
 - [Daniel Kinahan, Ireland’s most wanted man, faces his day in court](0095afa5-5945-49cf-b21e-cd502abd1d87.md) · *ft*
 - [Reader callout: Do you earn more than your siblings?](236f9d28-f89d-4991-b066-8d2ea47a0def.md) · *ft*
 - [Investors pile back into US stocks as bullishness returns to Wall Street](d4897d94-0d69-445a-9466-5150840c801e.md) · *markets*
+- [Heatwaves expose the great human gift for ignoring catastrophe](63a28eea-9d73-487b-bb46-34530e215fce.md) · *ft*
 - [Warsh and wait](e95e8b45-474b-4305-b3b5-83036fa3a06c.md) · *ft*
 - [Top French court blocks social media ban for children](7cd266e7-8278-4e26-945d-d7412afa9152.md) · *technology*
 - [Farage wins… and donation probe resumes](e288709a-36f2-459e-9d59-f9a59a3891c2.md) · *ft*
@@ -74,6 +88,7 @@
 - [Activists are giving British M&A targets a helpful shove](71f95452-4493-4795-bfe2-26d0c89b2a93.md) · *lex*
 - [Bezos-backed group strikes deal for stake in Liverpool FC](98cd55c6-8692-47f0-882a-f81de2351130.md) · *markets*
 - [Biotech VCs have become like bankers and we might all pay the price](11126975-e2ba-4510-8b9e-2f2bc82b43a5.md) · *ft*
+- [Directors’ Deals: British American Tobacco’s newest director buys the dip](87d2bbd8-a799-4d6c-8907-2709cdcf0a31.md) · *ft*
 - [Stockpickers: Persimmon, Savills, Caledonia Mining](adb47166-29f0-4630-bf8e-b9d0b8d0f2ed.md) · *ft*
 - [Unhappy voters are suffering from ‘Baumol’s disease’](da83fd36-a963-4092-8aa3-d4f349b399ae.md) · *ft*
 - [Burnham warns of ‘tinderbox’ Britain after week of intense heat](8e790ba0-0c3d-47dd-9955-0b98a808ae0c.md) · *ft*
@@ -84,4 +99,5 @@
 - [Jane Street suffers $15bn hit after meltdown at Situational Awareness](47dd5308-dd17-404a-a615-61046defd697.md) · *ft*
 - [US regulator grants banking licence to Trump family crypto venture](ace83fb4-a0cd-405a-a2c6-f6499a83e983.md) · *markets*
 - [Nvidia discloses $21bn stake in SpaceX](6f66a76d-0b2d-4301-886c-87ecc046731b.md) · *technology*
+- [FT Crossword: Number 18,453](e6bff47d-119b-44cc-9475-b4176a267961.md) · *ft*
 - [FT Crossword: Polymath number 1,400](0c713105-39fd-40c5-a314-ac060ada8b5c.md) · *ft*

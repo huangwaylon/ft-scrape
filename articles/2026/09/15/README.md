@@ -1,13 +1,16 @@
 # 2026-09-15
 
-95 articles · [September 2026](../README.md)
+112 articles · [September 2026](../README.md)
 
 - [Letter: Here’s one hole in Trump’s grand economic strategy](fd9756d9-2a90-44bc-b37a-97f1255c9ce1.md) · *ft*
+- [Letter: Today’s sorcerers are no wiser than the apprentices](6068be3a-7e32-4e65-ad51-86bf1187dafd.md) · *ft*
+- [China tightens control of overseas travel in sweeping new law](3f2b2172-0c1a-4708-aba2-559eb37eabc8.md) · *ft*
 - [Letter: How the Fed can exploit its scarce credibility](340949ac-e84b-4d3a-8c5b-5780e9fe8b5e.md) · *martin-wolf*
 - [AI leaders call for slowdown](fc99f7ef-fbd4-46b7-ae2e-bd1409834726.md) · *ft*
 - [Letter: Poorest nations should have more say in IMF decisions](33056874-6c9c-4131-9e5a-32a1c684b592.md) · *ft*
 - [Russian businessman bankrolls Donald Trump Jr’s Bahamas wedding after-party](3de68677-ef80-4dd9-b31b-7a10fea385ed.md) · *ft*
 - [India rethinks newly implemented stock market pricing mechanism](20605850-6fe4-43ce-bc8a-fd6e95231350.md) · *ft*
+- [China’s economy shows signs of weakness as investment slumps](d9158802-5836-441a-9969-47409044c503.md) · *ft*
 - [China’s AI listings glut drags Hong Kong stocks lower](6d169ac7-0d3a-4f21-91ee-b8119fc63e65.md) · *markets*
 - [What an AI slowdown could mean for investors](3f1c49db-6406-4a2d-b562-9caa233bf8b3.md) · *technology*
 - [How the shipping industry could make itself greener](aea09f25-d71b-4e62-8fa1-b0ad3f6d28c9.md) · *markets*
@@ -16,16 +19,21 @@
 - [Zach Dell bets a battery fleet can solve America’s AI power crunch](d20c85a0-86b5-4fa5-8f18-d5d799bb9952.md) · *technology*
 - [Europe risks losing race for key high-tech metal, says FTSE 100 chair](697fa251-99a3-4043-9f87-ab64e3474d4f.md) · *markets*
 - [Drill, baby, drill: geothermal energy developers borrow techniques from oil and gas](720ff9ec-f292-468c-af88-d368fbc88c84.md) · *markets*
+- [Designer Z He: ‘A Georgian house with an Asian soul creates great clashes’](11eed389-c6c1-40ad-81f9-c04afa14d4cd.md) · *ft*
 - [FT readers respond: Chicago’s best-kept secrets](5c4b00f3-e8a2-4d29-bb35-66d9229e1cff.md) · *ft*
+- [The world’s best bespoke shoemakers](174234d3-795f-4fd4-829f-d305ce2eeb59.md) · *ft*
 - [Predictability but at a price: tidal power’s struggle to scale up](70a431d7-3e3d-4a6c-b308-87e2db1926ac.md) · *ft*
 - [FTSE 100 bosses paid record average of £5mn](dab77b4d-9ee9-4bbe-8965-bc744f9529ea.md) · *ft*
 - [LVMH’s Frédéric Arnault on why Loro Piana won’t sell more €1,000 loafers](1dfdd88e-3c93-4138-b28a-7041d3296d04.md) · *ft*
 - [Foreign investors prefer US stocks to Treasuries as debt worries grow](e565ce70-17ac-42ad-bc08-b9a69d75d5b1.md) · *markets*
 - [UK and Japan seek to fully benefit from ‘Made in Europe’ car sector rules](7265f15f-c1e4-49c5-b6e0-8c3a29e70892.md) · *ft*
+- [Jaguar Land Rover targets Nato military budgets with revamped Defender](c4641e3b-a605-468e-841b-73a22eee0781.md) · *ft*
 - [The $1.6bn IPO that could draw millions of Nigerians to the stock market](bdd5274a-bf02-4ca2-bd72-2c0558605707.md) · *markets*
 - [The EU’s ‘Made in Europe’ policy spooks British industry](439dfb20-cb9b-4db2-8d0a-ba7442281846.md) · *ft*
+- [Britain, Burnham and tax: the walls close in](59a0cd3e-62cf-45f5-9377-43429db5aefa.md) · *ft*
 - [Banco Santander opens its vaults — with some help from David Chipperfield](aafa05d0-db36-4a41-a79b-2bcc2bb9aae0.md) · *ft*
 - [How Poland lost $230mn trying to buy Venezuelan oil with crypto](6c387cda-61b0-4396-9353-0d7d99781f9b.md) · *markets*
+- [ECB staff demand clarity over Christine Lagarde’s potential early exit](03e903dc-6936-45d6-bc76-997b2ad75ec5.md) · *ft*
 - [Vladimir Putin moves summit over Ukrainian drone threat](ebca8754-9546-4668-85dd-a0d793c54d3c.md) · *ft*
 - [Italian start-up Exein raises $270mn to fight AI hackers with AI](9fca2d3f-b689-4f08-801c-ee7f8475e7bc.md) · *technology*
 - [Iran’s allies squeeze Saudi Arabia ‘on all fronts’](a143e08d-e979-410a-8e81-160fd4eba367.md) · *ft*
@@ -44,10 +52,13 @@
 - [FTAV’s further reading](0b1b2875-fa2d-417b-8617-c6e51bebf083.md) · *alphaville*
 - [The great British (and American) fork in the road](7ac9a299-1ba0-428c-9207-ecf959b386f1.md) · *unhedged*
 - [Help to Buy scheme was ‘very high value for money’, says official review](696180f1-c9ad-4434-8ad2-b1dc30773e53.md) · *ft*
+- [UK employers cut jobs as labour market remains weak over summer](8bc0d474-7252-4e38-b4b2-ceeb7800d10d.md) · *ft*
+- [Wales, Scotland and unclear exits from the UK](2ec90cb4-5c67-4655-8ee3-43785d00d22a.md) · *ft*
 - [UK state pension will surpass income tax threshold next year](2374a71b-1a31-444f-8221-6c73c7c1c251.md) · *ft*
 - [Softer UK labour market will keep BoE on hold for now](f651d61d-c4be-430c-bdc1-7bdbc0da5f0d.md) · *ft*
 - [Telenor charged with aiding crimes against humanity in Myanmar](4b9a0db3-733b-4816-8931-de6bf49ffee6.md) · *ft*
 - [Sanjeev Gupta’s heart condition delays Greensill trial](41839b15-2f71-4da0-a8b3-6f7a8fdef33c.md) · *ft*
+- [Grog almighty – the rise and rise of navy-strength gin](d6411a87-ea1d-437a-b083-efa75186b3c7.md) · *ft*
 - [The ex-JPMorgan banker facing Wall Street’s toughest turnaround job](43729997-e516-45a9-893b-de7bd729bc2f.md) · *markets*
 - [Young workers trade the ladder for the lily pad](6ec4a7e7-18f7-454f-94e9-1836af14b5e6.md) · *ft*
 - [Giorgia Meloni presses ahead with Italian election law that boosts far-right rival](01aaea22-f05a-498b-b6df-7075c11271d0.md) · *ft*
@@ -57,10 +68,13 @@
 - [Scott Bessent’s wobbly house](608a9f4e-0beb-4840-a37c-831a5265d7da.md) · *ft*
 - [Sullivan & Cromwell hires team of Kirkland partners in private equity push](76795dfc-2d44-421b-9665-5d86346af328.md) · *markets*
 - [Trump’s Venezuela oil deal: deeply flawed or too big to fail?](2104f2c8-ba9b-4716-bc26-a69c7c46a450.md) · *markets*
+- [Listening rooms are the new TV snug](7f2f0322-2568-4ad3-9199-5245e09d889e.md) · *ft*
 - [Kevin Warsh needs to walk the walk](51a381f2-cbff-4d2f-9ebd-9f0ec3996570.md) · *ft-view*
 - [Tartuffe (Remixed) review — Mark Rylance sizzles as a conniving fake cleric from hell](57ea7d1b-002d-4735-90cc-3c8be34b37c9.md) · *ft*
 - [Lucy Letby hospital managers too slow to call police, inquiry finds](66a5a8dc-0b79-48cd-a12a-ecef5b73db1a.md) · *ft*
+- [Bad decisions, difficult incentives and excitable markets](f821d969-0eb3-44f5-baf7-96f5e434a1ed.md) · *ft*
 - [BPRE’s extremely large, very huge, getting-bigger NAV discount](fa93720c-4df4-42dc-bee5-c1026fbd7f77.md) · *alphaville*
+- [Taipei Story — Rebecca F Kuang’s search for authenticity](15a6fee6-f1bc-497b-b309-0e83d72478fb.md) · *ft*
 - [Santander wins £677mn legal appeal over PPI mis-selling bill](2c206da5-63c9-405d-ae14-abe772ea32e0.md) · *ft*
 - [AI fears spook Washington as more Republicans call for greater regulation](4420bf7d-320f-431c-8ca9-5e554b356890.md) · *technology*
 - [The main Trump-Xi summit achievement will be it happening at all](86078ee7-0c8a-4d2b-8ce7-4fc47d965985.md) · *ft*
@@ -71,6 +85,7 @@
 - [The Observer raises £10mn in boost to turnaround effort](0e6d6b07-93ed-4f81-9e53-86fae05e9f9c.md) · *ft*
 - [Reform UK’s leader in Wales steps down after arrest on suspicion of assault](7e2ae9c8-4c94-4550-bdfb-bb003e4780d8.md) · *ft*
 - [Trump’s Iran war has cost US $38bn and caused munitions ‘shortfall’](e89bfb29-2aef-40ec-9c9d-b9c1afa783a8.md) · *ft*
+- [Why has Rolex launched its latest Padellone watch in Milan?](621eebff-6e57-406d-a1e0-687a00aadbf1.md) · *ft*
 - [The ‘supercontinental’ clue to the origins of life on Earth](1714697d-47dd-4bcd-a249-76cbc0b05ceb.md) · *ft*
 - [US prosecutors say Chinese groups used Binance to launder $61mn from Iranian oil deals](a3830162-2f40-46b7-8259-0db45fe2acef.md) · *markets*
 - [Scotch producers fume over legal protection for English whisky](cacaf167-5d13-420c-8624-4e5f9b227028.md) · *ft*
@@ -81,6 +96,8 @@
 - [Colombian president fires statistics chief after three weeks](752e9694-9e47-4da1-a90a-ec1965665b08.md) · *ft*
 - [UK bosses must ‘sit down’ with staff if they reject WFH requests](b8b0e43d-3b5c-4531-9f7a-da65d516ea17.md) · *ft*
 - [Iran uses spyware disguised as MRI scan results to hack critics, say western officials](8c8e7688-fae5-41d5-93d1-7be39dd2639f.md) · *technology*
+- [UK ‘actively’ exploring joining Canada-led global defence bank](4e14f546-332e-4723-b75c-8f6744329733.md) · *ft*
+- [School economics class: Burnham resists calls to reform student loans in Budget](42bd605b-fb8e-4280-8b55-d99baf42abba.md) · *ft*
 - [Should markets discount the AI apocalypse?](845a7c03-15b4-4bff-a49c-25781287b75c.md) · *markets*
 - [Nvidia and Meta bosses reject efforts to co-ordinate AI slowdown](2e20c674-3386-46ad-b07f-5cd8a013f67e.md) · *technology*
 - [End of an era as Thatcher’s favourite council backs 94% tax rise](6851ce55-6651-4086-920b-54e850535376.md) · *ft*

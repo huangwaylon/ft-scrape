@@ -1,8 +1,9 @@
 # 2026-08-26
 
-101 articles · [August 2026](../README.md)
+102 articles · [August 2026](../README.md)
 
 - [Deloitte to pay Trump administration $21.5mn to settle ‘discriminatory’ practices investigation](33304634-1594-487c-9031-5fdf7adf5652.md) · *ft*
+- [Canada retaliates with tariffs of its own in Trump’s trade war](940befb5-f22f-4e61-abb1-7e795c7b18c8.md) · *ft*
 - [Lindsey Graham’s sister wins South Carolina primary with Trump backing](5bd905f6-5460-4e76-890f-20746a4c16a8.md) · *ft*
 - [South Korea challenges China for Arctic sea route to Europe](3b4c4dc2-3b26-4973-b1c3-4286bc072bb2.md) · *ft*
 - [Correction: US government spending](3589c36b-140a-4b93-8453-d74a3d3f3c64.md) · *ft*

@@ -1,26 +1,42 @@
 # 2026-12-13
 
-22 articles · [December 2026](../README.md)
+38 articles · [December 2026](../README.md)
 
 - [Sunday Number 175: Numbers Puzzle](18d35673-a513-4154-af95-e933420ab389.md) · *ft*
 - [El Niño casts another cloud over south-east Asia’s data centre boom](f2ef0436-22c0-46f3-91f0-27896bc340cf.md) · *technology*
 - [The horribly high cost of jerks at work](86dca238-6e84-4786-9bda-f6226d77ebf7.md) · *ft*
 - [AI boom drives record rise in computer prices](f94c9738-82b4-4f29-80db-116f5a722e06.md) · *technology*
+- [Iran is losing control of its proxies](9ae0a86f-c0d3-494b-848e-810a47b06fdc.md) · *ft*
+- [UK petrol cars discounted more heavily than EVs amid battle for market share](54e7396b-b02a-4b04-b720-6a73dd9ccbb5.md) · *ft*
 - [Kremlin-backed fintech laundered $10bn using Tether](524aa3d7-77c6-4ad4-b5ca-db953a6f5328.md) · *markets*
+- [Defence deals hit record as race for modern battlefield tech heats up](808c78dc-30e4-42fb-932b-45c7bfd6c61a.md) · *ft*
+- [Europe vies for space at Davos to counter US dominance](ea4c9d48-1f27-4aac-ab09-584ddf9bddfd.md) · *ft*
 - [Reform starts spending its £72mn war chest — on Christmas cards](bd09e4b6-1927-4538-9ed1-687f71405348.md) · *technology*
 - [How AI is helping bosses hack Christmas](39f01a38-644d-4765-bfff-d9949eb7c6a6.md) · *technology*
+- [‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20](ffe8a0c2-18c3-48aa-bf0d-747102e08cb5.md) · *ft*
 - [At least there’s one UK company that will not get taken over on the cheap](84e92c75-df62-47ae-be78-660e0ada6433.md) · *lex*
 - [Is Gen X the forgotten middle child of US politics?](c56c6460-17d8-45c9-a390-a3afa9c7a34d.md) · *ft*
+- [Gen Z turns to iced drinks as cheap alternative to the pub](1d84b146-d1e6-46cc-bed0-63df3de6bbbd.md) · *ft*
+- [AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm](fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d.md) · *ft*
+- [France’s free-market radical taking on Marine Le Pen](2604e18c-4fb1-45b5-b458-b74fc6fea305.md) · *ft*
 - [David Cameron could be removed from Lords for low attendance](aec7f905-5ed1-45fa-baca-68ad46078c4f.md) · *ft*
+- [Andy Burnham’s 10-year plan looks to squeeze empty shops and revive libraries](f45dfbb5-0dfa-45da-9e6b-827a11f80af2.md) · *ft*
+- [Serbia steps up security as it seeks cause of arms factory explosions](5a81f058-c7b0-444c-86d3-c5d6a9ad548a.md) · *ft*
 - [Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’](e44536f2-3a66-4dc3-8a68-210b30a03fdf.md) · *markets*
 - [Will markets deliver a ‘Santa rally’ this Christmas?](60e601ab-491f-4203-a3ac-46c48cd3e8c6.md) · *equities*
 - [A desperately needed reset in Israel](4dc32aaf-91bb-40fb-96cb-74752f35e4fa.md) · *ft-view*
+- [A year of unintended consequences](d527a12a-28cf-4497-a8c2-d95828b584ce.md) · *ft*
 - [Everybody should have a 10-year plan](53b656af-955c-4474-9fd6-76dedeb1b5e0.md) · *opinion*
 - [US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami](4c3e92a9-8373-4b33-b30b-1f974cab3d06.md) · *technology*
+- [Judge blocks Donald Trump’s attempt to redesign historic public golf course](963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71.md) · *ft*
+- [Benjamin Netanyahu says bid to return to power has ‘only just begun’](0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff.md) · *ft*
 - [Stop moving the goalposts on the green transition](215f85be-d653-436d-be01-cc5ba560d325.md) · *opinion*
 - [UK lobbies Nato to broaden definition of defence spending](747b20d0-83f7-4379-8106-1cbb7c410704.md) · *ft*
 - [National leaders head to Miami](398381f7-1115-427e-b30b-af6345633b82.md) · *ft*
+- [Andy Burnham and Ursula von der Leyen will not boycott Putin’s G20 summit video call](9ff735be-caa6-4acd-90b6-89a7de33217e.md) · *ft*
 - [Chip-backed AI debt deals surpass $200bn](f8922b91-410c-4b73-beb6-da307d53bbb7.md)
 - [FirstFT: Borrowing against AI chips tops $200bn](85ef0a94-6027-475b-a020-6115421e675e.md) · *technology*
 - [School economics class: UK to agree increased tariffs on Chinese EVs](beccbbee-cff1-4ff6-ae32-c6b6da144099.md) · *ft*
+- [School sociology class: New vocational GCSEs could include AI, agriculture and ceramics](a6a51f86-be14-4de4-9520-2c09418a5687.md) · *ft*
+- [IB Geography class: Rice prices surge as extreme weather hits global harvests](2be918a8-efeb-471a-a0aa-7ba3a5567da3.md) · *ft*
 - [Politics class: Burnham prepares to defend bill that aligns some British laws with the EU](ec7e3ed1-d83e-4ab5-aeac-1caac18760d2.md) · *ft*

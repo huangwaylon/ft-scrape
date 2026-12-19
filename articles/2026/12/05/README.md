@@ -1,38 +1,57 @@
 # 2026-12-05
 
-35 articles · [December 2026](../README.md)
+54 articles · [December 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,416](0fa312bd-378d-433d-9118-7f934ba612e9.md) · *ft*
+- [Letter: Industry veteran’s view of the ill-fated Odyssey cruise](160a0830-5629-43f4-8ba3-69637968b456.md) · *ft*
+- [Letter: Kalshi calls them ‘combos’, others call them sucker bets](b02963e0-2836-40d8-b971-d08064370e86.md) · *ft*
+- [Letter: What AC Gimson might say of the ‘My Fair Lady’ review](8540bb13-7e57-415b-b2ba-a7082a94d74f.md) · *ft*
+- [Letter: A plea for a stickier Stilton](b94bfed5-cbae-42d9-8a23-11596549a0d5.md) · *ft*
 - [Letter: Commonwealth’s indifference to Ireland’s path to peace](87d9a49f-1e6b-4a6c-b09f-ff1785510355.md) · *ft*
+- [US pilot rescued after F-16 fighter jet downed near Iran](c03044cf-133c-4e95-a887-a314462cd148.md) · *ft*
+- [Alleged assassination plot fuels febrile mood in Indonesian politics](266e9e90-5b04-42f7-bc0b-34858ab56b83.md) · *ft*
 - [Nvidia filing delay raises new questions for chip group](a29e107f-268c-42ce-a8bb-24c6dea1d0cf.md) · *technology*
 - [Five takeaways from Jensen Huang’s closed-door House testimony](1e34bcd0-7762-42b4-a6a5-798f8aa55c15.md) · *technology*
 - [If you’re changing your shopping habits due to inflation, why not your portfolio?](811117c3-0a33-4e75-b286-816b93fe50d7.md) · *ft*
 - [Economists study AI’s effect on labour. Now it is coming for their jobs](3466afbc-a801-4513-8e3a-bf05690cd7da.md) · *technology*
+- [James Graham on why we need Writers’ Block](f27d8e29-11fb-40b7-937c-4ed893c36cd1.md) · *ft*
 - [Four exclusive getaways for festive gatherings](659de900-e771-483f-942f-db5f8b26cdb7.md) · *ft*
 - [The improbable maths of Elon Musk’s mega-merger](10685c0e-7a31-4c75-a3a0-cc34aaad4751.md) · *lex*
 - [Travel writers’ discoveries — and disappointments — of 2026](9a182fa4-ee04-473d-be60-97c34034bba0.md) · *ft*
 - [Something in the Air — the one-hit wonder that captured the spirit of ’69](00a6fbdf-7cf0-4e20-9541-0c3ac1f819db.md) · *ft*
+- [’Tis the season to be saucy](a816e62b-ef47-4136-927f-30cc175d5462.md) · *ft*
+- [After a meteoric rise, crowds in England’s top women’s football league are falling](e64603fc-e859-48e8-bc61-95d37fa89998.md) · *ft*
 - [Advent and the art of patience](692c5fc9-58a5-4cea-91c5-bedf52b501c9.md) · *ft*
 - [Digestifs and digestives: One for the road, and a biscuit for good measure](906f59ec-2b9c-4376-ba73-aa7e357ed48d.md) · *ft*
 - [How to have a really great hangover](562e1304-c569-4426-a381-89380ce3c774.md) · *ft*
+- [How panettone conquered Christmas](5868c85c-f597-4442-8d4a-68bd8ce7f5f5.md) · *ft*
 - [A little something to get the party started : The art of the livener cocktail](ab3ef7e7-6446-4337-ab75-057dfeaaa28b.md) · *ft*
+- [A gift guide for budgets big and small — with special selections by Nigella Lawson](99473bc4-9a73-4f7b-bc51-4a567bfcd4b4.md) · *ft*
 - [‘We lived off my wife’s salary for years while I built the business’ — Tenzing founder](78df918e-9832-4015-af3f-b93b4f7d4bf3.md) · *ft*
 - [GCSE shake-up threatens foreign language degrees, say academics](0dd574bf-849c-45aa-ab97-782ec9d537a6.md) · *ft*
 - [Investing after Buffett](ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac.md) · *markets*
+- [Suffer more to savour more](62352e6f-d0b9-4ae3-9a33-17afac914d15.md) · *ft*
+- [The Gambia heads to polls in test for fledgling democracy](d6008c57-eb7e-4c19-8ed4-0aaf59d3b299.md) · *ft*
 - [The Basquiat we didn’t know](93035fb8-871c-4bd8-92bc-6277604114c5.md) · *ft*
 - [Global pension plans shift away from US assets](82d522b8-979d-40cb-b563-714e69a2e72a.md) · *markets*
+- [Tory lord chairs bank accused of laundering Iranian money through the UAE](8c86fe9f-945e-4628-b0e3-126c4e14f4f6.md) · *ft*
 - [It’s time to abolish stamp duty — a 300-year-old drag on growth](aaf7c1e2-b7e0-453c-9940-e2363c844119.md) · *markets*
 - [Does the AI panic mean it’s time to stash cash under the mattress?](73a59c73-89c8-4898-a19b-6e7fa5f64344.md) · *markets*
 - [How the UK government’s favourite housebuilder was pushed to the brink](bf2fa932-a292-4104-991a-f292009eeab6.md) · *ft*
 - [‘Stab in the back’: Renault clashes with Paris over EU car parts rules](8e542f4d-81ec-4c02-9ec0-6dde82889b84.md) · *ft*
+- [What to wear to watch Pride and Prejudice?](19a3daa4-7e86-45d5-88a1-fb149bb7431a.md) · *ft*
 - [Airtel Money shows London still has emerging-market pull](ecee1909-457b-4fa8-88f4-920d87873f3f.md) · *markets*
 - [The season of misrule — a festive food & drink special](9de970cc-73f2-4099-a7f2-aad482a67d64.md) · *ft*
 - [How long can investors continue to buy the dip?](44e59c50-8197-49a9-a835-f048f0e5b0a5.md) · *markets*
 - [Global Majority review — queasy new drama questions state of global politics](ba531c1b-e765-4f01-aedd-ccd524cb75a6.md) · *ft*
+- [The rise of the populist right is not a mystery](dd5b4b67-8d25-4552-a89a-2d51f837205c.md) · *ft*
 - [Britain regularly exceeded electricity trading limits with European neighbours](e71c5c0c-6472-4d09-907d-8f2cf1492a75.md) · *ft*
 - [The dispute rocking Major League Baseball](f5f4f524-c74d-41a4-bfbe-d43eb7082e86.md) · *ft*
 - [UK spy chief warns over Russian use of AI for ‘cognitive warfare’](36fc68fb-4170-4901-a3bd-0bdb3a97143a.md) · *technology*
 - [Chart of the Week: How Buffett’s outperformance peaked and faded](69f9f605-0ec0-43fd-826a-afd0f077c5dd.md) · *markets*
+- [US gun sales surge after Democratic sweep of midterm elections](6544b52b-e122-4bd0-b7b2-bbe972438e4f.md) · *ft*
+- [‘Warren Buffett’s town’: Omaha grieves for its local hero](8ae88901-a5a5-4fea-a5d0-3e927eafb698.md) · *ft*
+- [At least eight hostages killed in attack on Pakistan copper mine](2d32b66d-ec05-412c-a666-484a6e927b98.md) · *ft*
 - [Fans delay Manchester United match by blocking team in at training ground](60b8aa40-7036-4abc-bd79-b48ecc771b01.md) · *ft*
 - [Eric Trump joins New York hedge fund targeting ‘special situations’](015dc78a-f867-441e-8059-1148447c826e.md) · *ft*
 - [OpenAI and Anthropic accelerate plans to overhaul encryption systems](f98a5a08-f757-44ad-935b-27ea0b0a43ac.md) · *technology*

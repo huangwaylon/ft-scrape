@@ -1,20 +1,32 @@
 # 2026-12-02
 
-52 articles · [December 2026](../README.md)
+85 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,547](f6c76e61-242f-4a8e-a5a3-e4a0b0e13693.md) · *ft*
+- [How the ‘Oracle of Omaha’ became the world’s greatest investor](e38103f2-0d1f-4bf6-adc3-6580da897e12.md) · *ft*
+- [Australian cricket team accused in ball-tampering scandal](08eec5b7-8611-4d89-96aa-3cce08d3d0d1.md) · *ft*
 - [Letter: Gizza job](1af6e4cf-935f-4be6-b4e3-9f360bfbe671.md) · *ft*
+- [Letter: GCSE curriculum’s law of unintended consequences](76a3dfa5-d29f-4e5f-b507-292bbe674fcb.md) · *ft*
 - [Letter: When corporate values are trumped by effectiveness](497fbea5-4a27-4c60-b953-818afda1c054.md) · *ft*
+- [Letter: A chocolate factory insight](7d1893de-ca51-45f1-8396-cfaef29ea049.md) · *ft*
 - [Letter: The problem with Macron’s French budget golden rule](cd14fe8d-5f50-49d7-af04-3a453c8d26d9.md) · *ft*
 - [Letter: Give organised labour a say in how AI affects workplaces](43458c34-ae89-4ee2-a494-6714d380366a.md) · *ft*
+- [Sometimes 8% growth is better than 10%](2513416e-404e-42f3-9ccf-d6c49611fb1e.md) · *ft*
 - [Nasdaq dips after Jensen Huang’s testimony in Washington](07011a99-7278-44a2-b62c-3daa4a31d410.md) · *equities*
 - [Warren Buffett in his own words](ccf78fbe-436c-43ba-b890-017b7d3ed3e4.md) · *ft*
 - [‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes to Warren Buffett](0dd0b440-8d52-49b8-842c-cf9014ac2e93.md) · *ft*
 - [The spectacular rise and fall of Enron](05d3cec9-19c3-4b49-aa0a-00810c2fdd9f.md) · *gillian-tett*
 - [Nvidia CEO Jensen Huang to publicly testify about spy scandal](ebfa26cc-fae7-4c5e-9068-ae3e974aded4.md) · *markets*
 - [Warren Buffett dies at 96](f46c6435-365c-41e3-866e-84f205931184.md) · *markets*
+- [UK seeks deal on Indian qualifications as accountants battle auditor shortage](62da2063-507e-4442-ab92-d26d83969a83.md) · *ft*
+- [How can I check if my ex-husband undervalued his company?](9c4c71c9-dd14-4748-aa78-2b72e11a771b.md) · *ft*
+- [The power of the pollera](5395d353-4b3e-457d-8455-1f6850d619aa.md) · *ft*
 - [Sant Ambroeus’s high-fashion birthday party](c2802e9b-cac6-4e9c-81a6-6b13e535e298.md) · *ft*
 - [Carrickmacross lace: a centuries-old craft with a future](b0650137-6421-4452-b14e-d34173ba79d5.md) · *ft*
+- [Made in Singapore: meet the local artisans carving out their own space](2aad918e-e758-4023-a3f3-a497cbaad1d0.md) · *ft*
+- [Motorcycle racing chief sets sights on F1-style spending cap](c64669e5-a0b3-44a2-985a-23282979038e.md) · *ft*
+- [The fall of Weil](e907ea7c-d744-428c-a99e-29020f55d819.md) · *ft*
+- [Careless TV review — a join-the-dots thriller with shades of Harlan Coben](5b211dc1-2838-4116-9851-da4dde624ed4.md) · *ft*
 - [AI makes Black Friday an even darker moment for retailers](3386b6f1-619d-4fa9-9600-846649e1ee1b.md) · *lex*
 - [God’s whispers, delivered by unicycle](96b3b815-0d4b-4525-9161-367bd530b16b.md) · *technology*
 - [How to stop the scam surge](abe6407a-617b-4e3d-a32b-5d0f31110e30.md) · *martin-wolf*
@@ -24,6 +36,7 @@
 - [The equity bears have it wrong — a collapse is not on the cards](9bca0c8c-2f1f-4f63-9473-44d0ed1256a5.md) · *markets*
 - [Stamp duty is just another reason to avoid UK shares](bf0f3557-548e-42e6-8d6f-b21b229f9808.md) · *ft*
 - [Qantas turns to weight-saving hollow cutlery on 22-hour Sydney-London flight](7f63f62b-31d9-4dcb-a8f5-f060589c21f5.md) · *ft*
+- [Business hopes rise from Spain’s political shift but there is a problem](d5533585-8387-4584-a663-ba3d428e0ccd.md) · *ft*
 - [The sound and the fury of Weil’s collapse](833ce6dd-e6d3-418a-9f14-eb5bc382ae10.md) · *ft*
 - [Donor to Angela Rayner has a stake in freehold investment company](f816ba1b-e538-450c-b1bf-1bc3239eab94.md) · *ft*
 - [Transcript: The spectacular rise and fall of Enron](7f386c2e-5a4f-4f42-89c1-48fb431cbf1b.md) · *gillian-tett*
@@ -33,24 +46,44 @@
 - [Find festive gifts for finance nerds at the FT Alphaville swag store](88a31ddf-e356-4b63-8408-f677d4b8cede.md) · *alphaville*
 - [FTAV’s further reading](a1c33fe1-7914-4b07-bd9e-4a0d90751ca7.md) · *alphaville*
 - [How tight are US financial conditions, actually?](d28da894-1561-4570-b8b3-e180f53096d4.md) · *unhedged*
+- [Berkeley shares plunge as it becomes latest housebuilder to warn on profits](ae9f77c0-bdb9-48d5-8aed-8d61a8ac9ecf.md) · *ft*
+- [Astronomers discover 26 new black holes](f64b8df0-28ba-46ae-9cfa-3f930c3208bd.md) · *ft*
+- [Ukraine war risks ‘metastasising’ into other countries, warns Rubio](4c3ddf51-abd8-440d-b9c8-ca0c83740cd3.md) · *ft*
+- [Andy Burnham right to rebuild EU ties, says Barclays boss](695a5a98-956d-4473-9ca6-07d990655241.md) · *ft*
+- [Do you need a gifting closet?](e7990a96-be90-4817-b0cd-53540321625a.md) · *ft*
 - [Vladimir Putin’s war with Ukraine pushes Russia into expensive borrowing](dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25.md) · *markets*
 - [Warren Buffett proved you don’t need to be a genius to get rich](76bf6c72-af12-4266-b65a-55956c76dc9a.md) · *lex*
 - [Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill](3b61c0c4-b3b6-4826-bbbb-1874c034e900.md) · *technology*
 - [Lack of AI stocks helps London’s FTSE 100 outpace Wall Street](70376dd9-66f5-4c85-8886-b872e396bbe0.md) · *equities*
+- [Don’t be fooled by this year’s clean power slowdown](de0f7353-22a6-441a-880b-42cddb792aed.md) · *ft*
+- [Lear theatre review — Ian McKellen takes on Shakespeare and his own mortality in frank and moving new work](e74cda86-2e52-496f-ae4b-543fa8c00e14.md) · *ft*
 - [UK envoy reassured Trump officials over Andy Burnham’s AI push](2a7480f8-22ac-4955-9714-a3c4a90a2814.md) · *technology*
+- [Winter’s chilling tales with a warming seasonal twist](10274a3b-f633-4f44-8b81-1cabc6995eec.md) · *ft*
 - [Dozens die in Iran from alcohol poisoning](c8258293-fcb7-49c6-acde-5c637aeb08c8.md) · *ft*
+- [What remains of Trumpism?](598869c4-7be9-42b0-aee5-51fe05a0c1ee.md) · *ft*
 - [Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’](0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb.md) · *technology*
 - [How did Warren Buffett stack up against the world’s mightiest hedge funds?](36a10ee0-5642-4fa2-aaf7-1e55fdbf6851.md) · *alphaville*
 - [Healey’s defence plan is too reliant on other people’s war chests](39f74159-f6e3-499c-a2cf-f470f5ca7a1b.md) · *lex*
 - [UK Supreme Court overturns Apple’s $500mn patent bill](fbff9c7c-4346-4e30-9110-50c6d13b8534.md) · *technology*
+- [Donald Tusk accuses former Polish government of tapping his phone](7f016661-172d-4dad-b9c7-19f8c8ff4ebb.md) · *ft*
+- [There will not be another Warren Buffett](ddffc468-18e6-4aa9-823c-3d0db64bb97a.md) · *ft*
+- [Norway replaces head of Nobel Peace Prize committee](8b634ddc-a486-48dc-83e9-65509bb289e6.md) · *ft*
 - [Google’s former top scientist raises $1.2bn for AI start-up](58cb20e7-359f-4bc3-a30f-eeb271a57235.md) · *technology*
 - [Jensen Huang vows to ‘keep national security in mind’ after Washington grilling](e41fe9b1-faff-46c3-ba13-14d5a4b13dbb.md) · *technology*
 - [‘Pervert glasses’ and my part in their (I hope) downfall](01981c95-b3fb-4a54-b6c6-766730987c26.md) · *technology*
+- [Phoebe Bridgers at the O2 Arena — cathartic connection, and not a phone in sight](4975a409-a3f1-4929-b039-97606f874144.md) · *ft*
+- [Prudent banking is undermining our national security](8534960f-a206-40de-a598-5be6c3356783.md) · *ft*
 - [UK decision on Rosebank oilfield unlikely until next year](b1176c05-7d7e-482b-96a1-809f729b7611.md) · *markets*
+- [UK fiscal watchdog open to revising up productivity if AI boost is proven](f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d.md) · *ft*
 - [England’s flawed curriculum shake-up](bea9758f-f430-4ea6-801c-680d7de289ef.md) · *ft-view*
 - [Activist Elliott wants Northern Star to open $26bn takeover talks with Gold Fields](2f7a77f4-6c4b-4c5d-9d7f-44bf60311958.md) · *markets*
+- [Erdoğan attacks jailed rival over secret Belgian university degree](54f5c2c0-ad1c-478a-848f-8c790d4b7a48.md) · *ft*
+- [Two people arrested in UK on suspicion of helping Iranian intelligence](06f0aa6c-30b2-46d3-b480-8f56383d515c.md) · *ft*
 - [US Supreme Court appears split on striking down assault weapon bans](565bbcd8-f967-4e5e-a88b-826665fd1a65.md) · *ft*
 - [Andy Burnham plans 150 cost of living ‘micro policies’](b43107fb-ab55-4509-a2fb-89080f0c1bc6.md) · *ft*
 - [Flock Safety to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll](553962fe-db72-4c99-b730-83230d4e1d98.md) · *technology*
+- [BlackRock to launch ‘superfund’ to vie for British pensions](a24e5f85-833e-40a5-b527-eeb96e3c6ec0.md) · *ft*
+- [Sebastian Mallaby’s The Infinity Machine named FT Business Book of the Year](fbdcffbf-70cf-4491-993a-93e8ee00f5d3.md) · *ft*
 - [Trump administration blames contractor L3Harris for huge air traffic outage](b3160ce2-0bed-44ce-b866-301d86f12a87.md) · *ft*
 - [Exxon and Chevron hold back on capital spending despite Iran war windfall](73bd2124-1ac6-4db8-9c84-5ae95a10d6de.md) · *markets*
+- [Berkshire Hathaway faces its future without Warren Buffett](5880068c-16af-4db9-959f-0561d4371994.md) · *ft*

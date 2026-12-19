@@ -1,6 +1,6 @@
 # 2026-08-29
 
-57 articles · [August 2026](../README.md)
+58 articles · [August 2026](../README.md)
 
 - [Letter: Textile artist’s shout-out for Bayeux’s embroiderers](d0ad3578-c207-4e6b-af1a-d99b7ccd8c75.md) · *ft*
 - [Letter: Musk Sr’s ‘state of Britain’ lament inspires this reader](532bd39b-19a5-48f9-804e-5d52d35d60e2.md) · *ft*
@@ -54,6 +54,7 @@
 - [Trump deportations take a bite out of an unexpected industry: US fast food](0d24c0e8-eb65-4009-a236-f2dbf1eaa416.md) · *ft*
 - [Alex Gerko earned a record £895mn from trading firm XTX in 2025](c1c79d47-31c0-4e4e-85b6-57527e31d78f.md) · *markets*
 - [Swiss wealth managers urge delay to ownership register after Liechtenstein hack](4822389d-5bb2-4e31-a627-bcda849630c8.md) · *markets*
+- [Niger says mutinying soldiers launched coup attempt](25f0b3ef-db30-4a86-b75e-ca56ff4494fd.md) · *ft*
 - [Warsh puts Fed on collision course with Trump ahead of midterms](69452aea-cee0-47de-be8a-dc790fed3db1.md) · *ft*
 - [Warsh charts a forward-looking path for the Fed at Jackson Hole](4319c6b7-5a25-41a7-836f-ca068ac4fe60.md) · *ft*
 - [James Cleverly steps down from shadow cabinet to run for London mayor](8eaa49a6-6722-46fc-be4c-cce25ed449ca.md) · *ft*

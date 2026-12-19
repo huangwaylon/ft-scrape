@@ -1,25 +1,48 @@
 # 2026-12-06
 
-21 articles · [December 2026](../README.md)
+44 articles · [December 2026](../README.md)
 
+- [Sunday Number 174: World Puzzle](c7b5438d-7dfb-4e5f-b96c-fbce53852550.md) · *ft*
 - [Venezuelan opposition leader María Corina Machado targeted by violent protesters](3dd918ca-96f1-411c-82fb-02266c68574c.md) · *ft*
+- [Reunite with North Korea? The ministry with an impossible job](1a74595f-4979-4376-b155-1807d113f43a.md) · *ft*
 - [Singapore on the hunt for energy security deals](f871b662-ec4c-470f-9729-6d45dee76bd4.md) · *markets*
 - [Business schools send in the clown professors](db2372d1-35cd-4ece-8e43-1397e24fb900.md) · *ft*
+- [The concert that pitted a hardline cleric against Iran’s president](192b11ca-fc9c-4efc-a87e-9a3789ba65a2.md) · *ft*
 - [Mathematicians must emerge from the stages of AI grief](a6936c1c-62c8-40f3-86ee-2fdb1f279a3d.md) · *technology*
 - [Chipmakers seek to reduce dependence on Nvidia](557f53e8-f2d7-4595-9525-d7c12f1b2d63.md) · *technology*
 - [Can France’s biggest private equity firm preserve its independence?](af7f4fc9-dbde-441d-b14c-77324cf3b2d0.md) · *markets*
+- [Burnham prepares to defend bill that aligns some British laws with the EU](e45b174a-d65c-48ef-9316-b0dee27bd7ef.md) · *ft*
 - [Luxury turnarounds borrow from the bog-standard kind](7f23751b-fa86-41e1-826e-1092eddcef8d.md) · *lex*
 - [The mighty dollar is back](207ea02a-e716-417e-b04a-4e5a3d66e094.md) · *markets*
+- [Lessons on Neets from around the world](eedc8656-4ea7-4cca-984b-5801e7b16751.md) · *ft*
 - [BCG ties promotions to Saudi relocation for Dubai staff](390aed63-e604-49b2-99e6-0aae0a1bac4f.md) · *ft*
+- [The struggle for the City of London’s soul](20c107b1-5ea3-412a-bb24-0504aab2c93a.md) · *ft*
+- [The global truth behind the ‘Sister’ TV sketch](c103e2cf-18ed-4bd8-b67b-1a7c26e82248.md) · *ft*
+- [China’s EV triumph hammers Germany’s once-mighty unions](6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9.md) · *ft*
 - [Wall Street prepares to pull an all-nighter on stock trading](bc842478-fa8b-45c4-b277-7ae26898cf2f.md) · *markets*
+- [Le Pen seeks alliance with Meloni to give ‘new direction’ to EU](382ba688-d94d-43c1-8c42-871618a28b8f.md) · *ft*
 - [‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk](523d684d-0aca-409b-9ba6-5f8623f189f1.md) · *technology*
 - [Could Buffett have thrived in a post-American world?](b14e945f-e862-4751-a485-6bd7e7355a81.md) · *markets*
+- [Dubai releases UK businessman Ryan Cornelius after 18 years in prison](7bd7a57f-2c6a-45a2-a309-85cddc13a251.md) · *ft*
 - [US gas giant says reforms could spark pipeline blitz to meet rising demand](88880f3c-bff9-4041-a023-b68a0431502b.md) · *markets*
+- [David Ellison’s prized Warner Bros is having a bad year at the box office](e2be06a4-71d0-4119-8c47-4cf8c29f7789.md) · *ft*
+- [Donald Trump is running out of time in Iran as Democrats vow to defund his war](8fae43a8-84d9-4ec0-a460-ed6953e1e6c6.md) · *ft*
 - [The US Fed should hold its nerve on inflation](cb30452c-ea09-4462-aa6d-b025c1bbe3e8.md) · *ft-view*
+- [How Poland caught up with Japan and Britain](246093b5-dd81-4a2b-ad96-4284ddbbb29e.md) · *ft*
 - [Will the Fed drop any hints about the path of interest rates in 2027?](f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd.md) · *markets*
+- [Senate Democratic leader Chuck Schumer to retire in 2028](4ec5a740-74aa-4836-88b4-941e39672ed7.md) · *ft*
 - [UK business secretary rejects calls to regulate frontier AI models](cfb56b85-d80f-4131-9e1e-b71332489116.md) · *technology*
+- [Man City leaders rebuked in full misconduct ruling](a1a48746-3b9a-464f-bf2f-28797d861b00.md) · *ft*
 - [StanChart suffers digital outage while upgrading security systems](2b2fa36c-8213-40f1-bda6-bd3b86f4af33.md) · *technology*
 - [America must not turn its chip controls on allies](fc3f06dc-8c0b-472b-af3a-88be949a088c.md) · *technology*
+- [Houthi drone hits Al Faisaliah Tower in Riyadh’s central business district](9fdd9880-79af-4188-8a1c-52a2c353ea73.md) · *ft*
 - [Washington the focus with Fed rate decision and shutdown threat](4e5fc38c-96dd-4c73-8b49-ce37cb3632ae.md) · *ft*
 - [Israel’s Gadi Eisenkot says he can form government](eac8f57d-7651-45ce-8bb8-2742109e5ed6.md) · *ft*
+- [Six things we learnt from the Manchester City ruling](2dff77a2-82ba-4aa1-8c14-b13475bd8223.md) · *ft*
+- [Brazil’s Supreme Court clears path for possible cut to Jair Bolsonaro’s sentence](84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e.md) · *ft*
+- [Crashed US F-16 was mistakenly shot down by American aircraft](f5070568-0569-49c6-b226-f4d19dd751e6.md) · *ft*
 - [FirstFT: Israel’s Eisenkot says he can form government](b7001b43-398b-4bd7-adae-32b99d210fec.md) · *ft*
+- [The Gambia’s Adama Barrow wins third term as president](d09368a5-1c01-4be1-b142-d4a75a498126.md) · *ft*
+- [US High School Economics class: Why America is struggling to power the AI boom](d1fb577c-f81c-4ef7-80a8-526c9990d976.md) · *ft*
+- [IB Geography class. In charts: How Vox’s anti-immigrant message appealed across Spain](03f4af95-ff1b-4972-a50e-1cd9bb009b80.md) · *ft*
+- [School politics class: ‘Unthinkable’ for Britain to rejoin EU without referendum, says Burnham](b42e0b91-5db8-452d-9cdf-cdcf3c6fcd5f.md) · *ft*

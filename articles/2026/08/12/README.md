@@ -1,6 +1,6 @@
 # 2026-08-12
 
-84 articles · [August 2026](../README.md)
+87 articles · [August 2026](../README.md)
 
 - [Letter: Imagine homes built using mycelium-based materials](abf9db38-7808-4784-8001-332832edaa2c.md) · *ft*
 - [Letter: Unfair to expect families to solve the care conundrum](9b381aa1-6cfb-4d8d-a6d9-2b7bcfd0f2a1.md) · *ft*
@@ -29,11 +29,13 @@
 - [Nudge or tax? At last, some data](92b5d535-73e4-48f6-a60a-475c32aa7e79.md) · *ft*
 - [Is it too late to save liberal democracy?](ff77bb63-b1a3-4c9f-81ba-09eced8700e3.md) · *martin-wolf*
 - [Why everyone wants a one-carat ring](b3cbe615-5e60-43cf-9685-e64afabcfb30.md) · *ft*
+- [Reform UK figure previously accompanied BNP on campaign trail](a541a8dc-89df-464a-9b9f-fbffcfe7cca1.md) · *ft*
 - [‘Time billionaires’ are hungry for risk — will it be their undoing?](81275343-db07-430d-9cc3-26fdee31f150.md) · *ft*
 - [Private equity can score top marks with education deals](add47783-31f8-486f-b073-d547aafe6de0.md) · *markets*
 - [JD Vance asked Ukraine to halt strikes on tankers using Russian port](725b4d15-bd8d-4083-a04e-db016338af2e.md) · *markets*
 - [Revolut cuts back WeWork access for premium customers after price rises](13ca1246-faa7-4a0e-8117-439aee14d3d7.md) · *technology*
 - [What top chefs eat to stay cool — a recipe special](cccb9004-b89e-4469-974d-7b56ac9861ea.md) · *ft*
+- [How to stop global warming](e16ec916-08ad-4f87-9b62-e42e9f28a59c.md) · *ft*
 - [Britain needs more investors, not higher taxes on investment](14b245d4-281a-4a9f-b1a8-a2cb252f4335.md) · *ft*
 - [Poorer Americans are struggling to make ‘ends meet’, top Fed official says](56c300d3-3632-476e-96d6-da84d4558bda.md) · *ft*
 - [Transcript: US asks Ukraine to stop strikes on tankers using Russian port](4b54db5c-c97f-477c-afec-b624c1b10fa5.md) · *ft*
@@ -45,6 +47,7 @@
 - [Kevin Warsh’s monetary hall of mirrors](d3c55471-0e3d-4798-8355-2b661880d8b9.md) · *unhedged*
 - [Tata chair to step down as succession row escalates](89c3c50c-1fc5-4673-b67d-ddc0b824c6c5.md) · *ft*
 - [HSBC’s global insurance head steps down](57e3a478-f9d5-444f-91ae-12838b1f1929.md) · *ft*
+- [Transcript: How a stock market crash gave birth to modern antisemitism](1c0c8a76-40fc-4422-a288-2f290d495dea.md) · *gillian-tett*
 - [World witnesses one of nature’s greatest spectacles: a total solar eclipse](007b5ff6-e8fe-47f6-ba34-40cd6520e9fd.md) · *ft*
 - [Burnham urges retailers to stop selling disposable barbecues amid wildfires](c9d5c256-0e93-4978-b312-354cb7bd7487.md) · *ft*
 - [UK power supplies likely to be stretched during solar eclipse](68dcb0e8-a15b-436a-9a57-c4c2abfba2d3.md) · *ft*

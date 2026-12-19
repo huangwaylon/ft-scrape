@@ -1,58 +1,103 @@
 # 2026-12-11
 
-54 articles · [December 2026](../README.md)
+99 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,555](e4c375c0-93b5-4331-95d1-3019457be3c0.md) · *ft*
 - [UK signs clinical trial deal with weight-loss drugmaker Novo](f8f0dd0f-143e-4531-93c0-d6f49ef8895b.md) · *ft*
+- [Letter: Perhaps I am the dinosaur?](ebcc14fc-e2da-479c-b1cc-c88d7ee39737.md) · *ft*
 - [Letter: What an odd time to scrap paper share certificates](1cd23c3d-5061-4a29-8e47-e1c7dc9b03ab.md) · *ft*
 - [Letter: The NHS continuity of care philosophy is catching](d17456d9-3132-44a8-847d-7d86c1be8c98.md) · *ft*
+- [Letter: One former MP’s take on the Burnham BBC plan](173e6da8-3caa-49da-a3e5-600a45cb49a2.md) · *ft*
+- [Letter: Recalling Europe’s Luxembourg compromise](a7917192-7c78-4ac4-b550-eef1a0bc1b61.md) · *ft*
+- [Letter: How pearl-clutching centrists facilitate the AfD](24c44b32-5d3e-470e-a92d-e005eac23df8.md) · *ft*
+- [Letter: In the age of AI, boards should abandon the great man theory](e4d94be4-78c9-4889-8460-c9cf5a5d2275.md) · *ft*
 - [Europe seeks to halt global US controls on AI hardware](a7889d28-94bf-4cbd-a622-0c0516730ba8.md) · *technology*
 - [US stocks recover after sell-off](57c5e95a-0384-40ea-962c-c82fb2480faf.md) · *markets*
 - [Air show marks ‘graduation party’ for China’s weapons technology](91387004-3f3c-4fff-a47c-ee1016910b9d.md) · *technology*
 - [Keeping Europe steady. With Christine Lagarde](4b06cca3-2fb4-48fd-9695-a63340f428ec.md) · *martin-wolf*
+- [China takes aim at Europe’s last shipbuilding stronghold](4c932a00-0728-4e28-9d3d-ea9b2997341f.md) · *ft*
 - [Digital ‘twins’ and in-house hardware: law firms jostle in AI arms race](e0301d99-21ad-4fbd-9a9a-59607b737c3c.md) · *technology*
+- [Capturing Coco — the mysterious monastery behind Chanel’s new scent](3b2c3abf-8670-4f93-8fb1-805c602961b8.md) · *ft*
 - [The fundamental case for European equities](0eca480f-918d-4ba4-bbf2-b80b2b6b0bab.md) · *markets*
 - [Face to face with an orca in Norway’s Arctic north](14c3e29e-8e42-4e1a-a525-dbb4da05956c.md) · *ft*
+- [Activist Nachson Mimran talks taste](d78cb47e-b2c3-422d-8538-e2ec0533047e.md) · *ft*
 - [Emerging markets aren’t what you think](961e70ee-49ee-44bf-9d5c-062046b17938.md) · *markets*
+- [Six of Paris’s best sapphic spaces](5064032b-074c-4b97-8fa5-1043ad67ddb2.md) · *ft*
+- [Ozzy Osbourne and Black Sabbath: Back to the Beginning — final show of the heavy metal legend](65e2d92a-0d2e-43e1-a928-d525c802990e.md) · *ft*
+- [Germany to install anti-ballistic radars on Nato’s eastern flank](bfac82ff-51af-4fd8-85d9-4b39cae99bfa.md) · *ft*
+- [Jarak Qaribak: Jalsa — Jonny Greenwood and Dudu Tassa reunite for an inventive yet evasive album](165950b7-1069-46b2-b1a0-a1df1038c0ce.md) · *ft*
 - [Investors aren’t buying the AI-adjacent M&A boom](847bf540-6066-4970-a1ce-6e5ccb2ce775.md) · *lex*
 - [Teesworks scheme ‘has driven investors away’, government figures say](f676b405-99aa-4354-b348-d6fca98fea2e.md) · *technology*
 - [Can Benjamin Netanyahu make a comeback?](ca9240ef-d205-48e5-8bbe-20f8b644e54b.md) · *ft*
 - [Trump’s fight for cultural capital in his new Gilded Age](f961dfb0-2e86-44e8-af3a-5d3ea2621481.md) · *gillian-tett*
 - [Rice prices surge as extreme weather hits global harvests](8d503533-b538-4b8b-80dd-292a5f6b0872.md) · *markets*
+- [Ten Lives — what money tells us about ourselves](fcdce26e-6771-4315-9e0f-a1ff9b9c6dc0.md) · *ft*
+- [How Notre-Dame’s windows became a heritage war](0154d1c6-e4da-4e0d-83b5-e65e0458c423.md) · *ft*
+- [UK to agree increased tariffs on Chinese EVs](d0d85644-b592-4146-a8b6-80965496d2fa.md) · *ft*
 - [Jamie Dimon’s love-hate relationship with the UK](35018236-a5ba-42f9-9270-79ee7103c77e.md) · *ft*
 - [UK seeks Trump’s support for ‘embedded’ AI oversight](90999f44-d001-4975-9561-ded00c2f49b7.md) · *technology*
 - [South African envoy pitches metals deal in bid for invitation to Trump’s G20](3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70.md) · *markets*
 - [Low tide approaches for indebted AI builders](691b8278-63bc-494b-94fd-1854e84d4357.md) · *lex*
 - [Ireland rules out delay to household carbon levy in crunch EU climate talks](86dba152-7fc5-4577-b611-1fa641bcbe12.md) · *ft*
+- [Transcript: Israel ousts Netanyahu as prime minister](d86f6bee-456a-4453-8cf3-60d6508182f8.md) · *ft*
+- [Transcript: Unhedged Live — Lessons from 2026](f0aec57a-124c-48c6-8bbc-3dd7a7f90cff.md) · *ft*
 - [Majority of proposed data centres in Texas do not have customers](e6e26762-735b-4501-adae-aa2a164eb914.md) · *technology*
+- [Transcript: Keeping Europe steady. With Christine Lagarde](5e467e32-04a2-4e69-b12a-a748c8090814.md) · *martin-wolf*
+- [Japan plots tax breaks to kick-start corporate consolidation](26cd8f63-df47-4e14-81ea-c8e979149bd9.md) · *ft*
 - [Ending the Fed in favour of AI is a bad idea](3f6a12a1-57e4-4fa7-8a0b-87140d2d752f.md) · *technology*
 - [FTAV’s further reading](29e9e4a7-ff94-4451-8c44-42ab561c7e71.md) · *alphaville*
 - [Adventures in central bank bond buying](c81fc290-73fb-4b20-8d41-1a7c19c4710e.md) · *markets*
+- [Sánchez holds EU budget hostage to make mockery of Costa’s year-end goal](e16d7358-8aa1-45a9-a3c3-561437950bbd.md) · *ft*
 - [Stop worrying about stock market wealth effects](4ffb332a-f9d1-4ef2-8b46-84a0a8b070be.md) · *unhedged*
+- [UK economy unexpectedly failed to grow in October](fb3dc863-614f-4df7-866b-42cd95cc736e.md) · *ft*
 - [Chinese lab restricts AI model after unexpected strength in cryptography](da2dd63d-b656-4a22-80c3-26290bfcb209.md) · *technology*
+- [In Limestone, Florida, a community worships in style](caabcf6a-12df-42af-ae72-ffe69333884e.md) · *ft*
 - [Scott Bessent’s market interventions fade as investors bet against ‘the house’](067c9b3f-f836-4c78-aaa9-69535b3f3ada.md) · *markets*
+- [Businessman linked to coal baron becomes Indonesia’s vice-president](8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea.md) · *ft*
+- [Ukraine’s central bank governor resigns over tensions with Zelenskyy](d0a07863-d3f3-4fc4-ade3-a73851109171.md) · *ft*
 - [FTAV’s Friday charts quiz](a3369cf2-01cd-4e26-a6bb-732fee9612cb.md) · *alphaville*
 - [Mini Crossword Number 139](7a701892-1cbb-4a2f-8a2b-036db38ef086.md) · *ft*
 - [UK chip entrepreneur behind Graphcore launches new venture](e0a6405f-105a-43d4-bb88-d8de8ac66708.md) · *technology*
+- [Binary Puzzle Number 139](5b96e67f-391e-4258-8c9f-95a7a7d0cd9b.md) · *ft*
+- [Word Circle Number 139](aaff8723-a4dc-44c5-b75f-a21534d98b87.md) · *ft*
+- [Am I too old and too grumpy for a tour holiday?](5764cf58-29ac-4822-8ae6-4bad1428c862.md) · *ft*
+- [16 crafty buys that support great causes](cf0354cf-2815-4972-9deb-1ca7cae3dcfd.md) · *ft*
 - [Oil tumbles to four-month low over Iran peace hopes](ae1d8740-dca7-4230-ab81-7c242f0e7018.md) · *markets*
 - [Britain and Europe need grand strategy, not micromanagement](4699ae25-97a9-4f8f-b582-9b5a16e786a6.md) · *ft*
+- [Lego owners take control of troubled theme park group Merlin](3ecad157-6bf3-4244-adcb-07ed47d8e400.md) · *ft*
 - [Cyber attack at Hargreaves Lansdown prompts rivals to check their security](713de8f0-443f-4135-9011-4afb61b9f221.md) · *technology*
+- [Young people embrace powers of attorney after Covid mortality shock](156983bd-8e49-4594-a932-b26086b30e91.md) · *ft*
+- [What are your top investment tips for 2027?](bb7b1eab-27f8-4f97-b85d-53c0226f832e.md) · *ft*
 - [Amazon’s new climate target raises some odd questions](428f9fe5-a88e-4de8-9e7d-25461ba809a3.md) · *technology*
 - [FT Weekend Quiz: Loch Lomond, Darth Vader and Zara Larsson](e4859fe9-eb97-4df5-9665-3cb797ed4bec.md) · *ft*
+- [FT Weekend Quiz solutions](470232c2-00a2-4d4d-bf68-466e2a888388.md) · *ft*
+- [FT Weekend Magazine Crossword Number 823](5c35baa7-897a-419b-a390-34671d9105df.md) · *ft*
+- [Chinese author Mo Yan: ‘My responsibility was to write’](e7d7f2bb-5f40-4ad4-8de3-0a97b16d0c90.md) · *ft*
+- [Solace in Winter — Mary Lawson’s novel of human warmth in a cold climate](81c5dcd8-e014-4453-be62-53440afec78d.md) · *ft*
+- [Swiss parliament delays crucial vote on UBS capital rules](2dfbad2c-d04b-46cf-a9a1-bece1dd2b144.md) · *ft*
 - [Democrats are flirting with competence](27e40d1b-0dab-4426-a410-e7e925d4fa37.md) · *ft*
+- [Car bomb kills three senior military officers in Kyiv](793b8c32-a079-46e9-8f2a-df128a1a3c00.md) · *ft*
 - [UK accounting regulator probes BDO’s audit of Man City](eec53678-c9f3-48f5-af67-23650be14273.md) · *markets*
 - [HMRC email blunder reveals higher interest write-off policy](1b374d81-8985-4cdf-86d8-bd8e6a38ad20.md) · *ft*
 - [Brazil backs ‘big tech tax’, inflaming US tensions](0a6c7a91-a0ea-4120-be26-2bec58f26ca6.md) · *technology*
 - [‘High-value’ Hargreaves Lansdown customers at risk of scams](fe7358fe-2bf6-4a9b-9550-ece34196db6c.md) · *markets*
 - [Social media platforms should pay for polluting childhood](aedaf384-124c-4232-a5ea-b8a8fbe7f016.md) · *technology*
 - [Dude, where’s my Santa rally?](37fd131b-aa5e-4ce3-923a-0e01fcc0209d.md) · *markets*
+- [Home Office refuses to tell universities new visa criteria](97fd8449-b820-4f97-b431-10669b7ae74a.md) · *ft*
 - [High Court throws out brain injury claims against rugby’s governing bodies](6175550d-65fc-427b-93af-42bb201bbf5c.md) · *ft*
+- [US officials optimistic about post-Netanyahu Israel](eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c.md) · *ft*
 - [Sanae Takaichi to lift Japan’s defence spending to $411bn over five years](92967c79-d501-4175-9197-a966b58cfc65.md) · *ft*
 - [The Rise and Fall of Little Voice review — poignant truths beneath knockabout comedy](d1e5f8f4-3dee-48d8-b578-99ce34927b66.md) · *ft*
+- [In the rough: small vendors burned by collapse of LIV golf league](8a3c4e3a-550d-4aa7-88e9-265d34bfdb58.md) · *ft*
+- [Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’](1f659276-6b8d-47a9-8eab-72d02a3b3b73.md) · *ft*
 - [Lonesome dove](425d9200-943d-491e-8b6e-c7b38194a3c3.md) · *ft*
 - [John Healey vows to watch UK fuel retailers ‘like a hawk’](fba8c5b7-1444-4304-bedf-9041e8dc33be.md) · *ft*
+- [Stockpickers: Chemring, AJ Bell, Topps Tiles](a8a8cb6e-5acc-4a75-9c4e-86c8579fa113.md) · *ft*
 - [Space is becoming the next battlefield](8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad.md) · *ft-view*
 - [Rival buyers circle Melrose as investors hit out at £8.8bn deal](3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e.md) · *markets*
 - [Andy Burnham reveals a total of 54 Man City-linked events](ca332314-b4ac-43e4-a7c3-9396f721afa4.md) · *ft*
 - [Ryanair, Jet2 and Wizz Air suffer data breaches](48ce1d2e-c967-474a-b156-be59fdbd7565.md) · *technology*
+- [Netflix strikes deal worth at least $3.5bn to stream World Cup in US](aa84551f-9f1e-4d7e-a935-8587b83798c6.md) · *ft*
 - [Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors](54720cdf-2a70-46a3-83da-c722651d56f6.md) · *ft*
 - [Cyber security stocks soar as AI fears mount](0a31936f-c3c5-4fac-a9b6-06970fa717f7.md) · *technology*
+- [School economics class: Sadiq Khan backs plan to pedestrianise London’s Regent Street](736e2680-ea53-41af-9c69-0ee17ec6acd0.md) · *ft*

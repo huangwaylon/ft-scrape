@@ -1,8 +1,11 @@
 # 2026-10-24
 
-43 articles · [October 2026](../README.md)
+52 articles · [October 2026](../README.md)
 
+- [Correction: Governors Point lots](c4424d0b-997e-4463-8898-4013f9bf6871.md) · *ft*
+- [Letter: Lowering the bar?](e46a24b8-fe6e-4ed4-ad94-9137dc5e1a8c.md) · *ft*
 - [Letter: An AI-assisted ‘viva’ is the way to foil student litigation](e30bc615-e756-49bd-83b0-1035889a28d7.md) · *ft*
+- [Letter: How to ensure clothes are what they say on the label](5cb143d7-c810-41d5-b9c7-889d49263f26.md) · *ft*
 - [Letter: Bring back the dog licence](e66c9bf3-0b71-4471-b06a-dde55e5210ec.md) · *ft*
 - [Letter: Bohr, Heisenberg and the Copenhagen Interpretation](0a3edd15-e1fd-402f-b460-f289a8a9d802.md) · *ft*
 - [Letter: Buñuel’s modest cocktail](cdee9343-424a-4f42-939c-546a984483d7.md) · *ft*
@@ -11,12 +14,16 @@
 - [US executives quit $25bn gas venture over claims of secret Russian control](e9cfbfbb-e65a-4303-aebb-20d59319ef1b.md) · *markets*
 - [Martin Wolf on the US midterms: What’s at stake for the world?](bdfebbea-061d-48cb-b95e-d0e4698e91b7.md) · *martin-wolf*
 - [Fashion designer Rejina Pyo: ‘It’s elegant with a playful spirit’](b050b3f3-ec2a-4ec3-bf7d-d1f6e831808a.md) · *ft*
+- [The oculus effect: reimagining the sculptural skylight](165ee3ea-28e0-4baf-8f0f-f4f24addd57b.md) · *ft*
+- [Six Senses launches in Comporta – and other property news](24d58970-786f-4bad-955c-301cc8d7577f.md) · *ft*
 - [How to host a games night, with Charlotte Mensah](20a15336-7dd9-455c-b7d5-77bde9c475fc.md) · *ft*
 - [Cannabis drinks boom sparks rift in US alcohol industry](a4d00561-9309-427d-a5b7-556c2b4a74e8.md) · *ft*
+- [The cut-price route to buying your own yacht in the Med](7355e663-9cff-43b4-889c-6f3613411386.md) · *ft*
 - [‘Disrupter’ exchanges battle for ETFs in challenge to NYSE and Nasdaq](8dd8e115-c45e-4b66-8390-b5eeea4671d5.md) · *equities*
 - [The perils of paying off your student loan early](49eca17a-3b4e-46e0-8691-417f679cc6b0.md) · *ft*
 - [Where You Lead — a song of romantic devotion turned into a mother-daughter anthem](299d64f1-fd30-495c-aa25-516a0886a2b6.md) · *ft*
 - [Welcome to the rave era of the English cathedral](985706dc-d0a0-4afd-a7e1-cd52e67795f8.md) · *ft*
+- [Tucker Carlson: ‘I so overstated my power it was embarrassing’](98417e57-fe7e-4309-8f56-6e844c55c6e1.md) · *ft*
 - [London’s tennis players cry fault as bots snap up court bookings](ec4f1473-dfcc-45bc-9705-8c7175f51737.md) · *technology*
 - [‘A delicious fantasy of Britishness’ — Jay Rayner reviews Cloth Cornhill](b1c257ce-5d0d-41d9-bf05-ee60549592c6.md) · *ft*
 - [California wines don’t age? Think again](5faac60a-ed69-48af-b16b-9527c803ba88.md) · *ft*
@@ -35,7 +42,9 @@
 - [The curse of overexposure](da083f38-9449-4831-b332-eae246c817ea.md) · *ft*
 - [France is looking ungovernable. And it’s going to get worse](62b83fcf-efad-418d-ba6a-569344fa7ecb.md) · *ft*
 - [Musk’s bet of the century](dfe64d5e-f5f3-444f-a233-a516483fa6f0.md) · *technology*
+- [Transcript: Martin Wolf on the US midterms — What’s at stake for the world?](9dc44871-b2c0-44f8-a4bb-7db76b1658ed.md) · *martin-wolf*
 - [A union storm is coming for employers](d6bd7c50-81e9-49cb-96ce-a6351020046c.md) · *ft*
+- [Amelia Earhart and the allure of an unsolved mystery](be4aa756-ce0f-4747-a460-2e4654f8dcd9.md) · *ft*
 - [China’s luxury brands are ready to elbow western rivals aside](995ede2d-c1de-4ba7-99e3-2e18d1c43c50.md) · *lex*
 - [Tobacco taxes work — even when they give smugglers a windfall](e41fe456-48c8-4bb1-8802-88b39f563d29.md) · *lex*
 - [A little bit of luck is lifting UK Budget expectations](6a059ab0-a9fc-4e4c-8ae7-1d110faf5adf.md) · *markets*

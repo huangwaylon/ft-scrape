@@ -1,8 +1,12 @@
 # 2026-11-26
 
-60 articles · [November 2026](../README.md)
+85 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,542](251fe435-f85d-4df3-97c0-b9a1958f0199.md) · *ft*
+- [UK university ‘grade inflation’ highest in degrees with more coursework, says study](c6b0e13f-9c87-4e8b-8847-8553162d2435.md) · *ft*
 - [Letter: Scots exceptionalism?](d96a5c8e-80a9-4cdc-9994-4ac18d67d7ca.md) · *ft*
+- [Letter: What the Accenture case means for regulated sectors](1fcd0e4e-8ded-406c-b629-bac4182bbc2c.md) · *ft*
+- [Letter: Adani Group’s concentration of wealth is bad for India](80e1615a-6109-4c18-bad1-988b144b52e3.md) · *ft*
 - [Survey reveals Britons have less sex than a decade ago](8221db35-20db-4158-b977-2ca6316dfed6.md) · *ft*
 - [‘Jensanity’ erupts in Taiwan and China on Nvidia founder’s comeback](368c4526-a0ce-4951-a847-f039af2a51af.md) · *technology*
 - [Global stocks climb after volatile US trading over AI risks](6e217409-9fbb-456c-b405-2eb15bb69679.md) · *markets*
@@ -11,7 +15,9 @@
 - [What the rise of the far right means for Germany and Europe](2440e853-5127-41a9-b270-90ce7118871a.md) · *ft*
 - ['Jensanity' sweeps China and Taiwan](33772353-35dd-4e5a-89e4-b75dccbd9eca.md) · *technology*
 - [Will AI put economists out of work? With Jason Furman](ffa9ede4-e6b8-4e86-a441-fd56199af7ca.md) · *technology*
+- [Wear a cummerbund — and still look cool](226bb840-a668-4b2d-89f8-4094f891e2e1.md) · *ft*
 - [Hotel Borgo Pignano: a tech titan’s hideaway overlooking Florence](c26c9a22-04b5-45d7-be47-0a05fed9868b.md) · *ft*
+- [From vintage Rolexes to rare books: where to buy preloved gifts](2d566f2c-fb4a-489f-b0bb-a5bcc87f3259.md) · *ft*
 - [How ‘Friendsgiving’ took over in America](f565c249-c7c6-4b4c-935e-32d4b36294c3.md) · *ft*
 - [‘A restaurant is not a museum’: British chef Daniel Calvert’s new Tokyo adventure](7b399112-f4b4-4779-a4ca-83b8bcf59727.md) · *ft*
 - [European arms makers race to untangle supply chains from China and US](651b89f5-7262-43e8-a022-a068b935950b.md) · *markets*
@@ -20,45 +26,64 @@
 - [Paris and Berlin seek to shield EU budget from Marine Le Pen](3f577839-deed-40f4-af9f-bf8fb54890e3.md) · *ft*
 - [Saudi Arabia prepares to delay flagship mining conference as attacks continue](325b93d6-bc2e-4dd3-9941-cf4688aca11d.md) · *markets*
 - [The Beauty Tech Group is a reminder of London’s natural assets](abca3bf7-8245-4490-840f-8c0548042f9a.md) · *markets*
+- [The invisible strength of the UK economy](8a073230-1874-43cc-9cf3-5079c1f90ef8.md) · *ft*
 - [UK plans strict rules for crypto DeFi sector](ec820cb6-4983-4ece-8e7b-de116b57525d.md) · *markets*
+- [Netanyahu using ‘racist attacks’ to stay in power, Israeli Arab leader says](e61e27b6-6501-44f8-b3d2-558f7cf4dcae.md) · *ft*
 - [Huang’s return is a terrible signal for US capitalism](cd688a72-04ed-40fb-9c26-5cae522a0abd.md) · *technology*
 - [Meta’s AI assistant is a fluffy frenemy to UK’s consumer finance brands](7f81ffd9-c259-4f36-9e22-77269244de1b.md) · *lex*
 - [£15bn cash boost will not increase National Wealth Fund’s spending](377d1f76-e68e-4136-97f5-0dea99949fe2.md) · *ft*
 - [Ministers explore NHS-built alternative to Palantir’s software](b99613ab-a130-4b9f-8c15-c41db7cd8894.md) · *technology*
+- [Brexit’s ‘bad boys’ are back, but Badenoch is keeping her distance](0f34680e-fa5e-43c1-99d3-63ca7573a166.md) · *ft*
 - [Software stocks spared in tech rout as AI narrative shifts](90b82a64-4f58-45d7-8a6a-4c2730545b65.md) · *markets*
 - [Transcript: What the rise of the far right means for Germany and Europe](80d4d5d4-5b6a-43eb-b83e-920c623bdcec.md) · *ft*
 - [The debtlike deals beating buyouts](0d0a770d-39d6-45cd-89e4-7877d2448cf1.md) · *markets*
+- [The ICE raids ‘wreaking havoc’ across American academia](125e9b6d-4e45-4554-9a86-a3ce172bcf65.md) · *ft*
 - [Transcript: ‘Jensanity’ sweeps China and Taiwan](2a84f08d-da2e-4083-b0d8-545ccf542252.md) · *ft*
 - [FTAV’s further reading](fa3bd26e-7fcf-4114-a473-35985b557224.md) · *alphaville*
 - [Demography may be destiny, but what if we buy stonks?](c4f00955-c593-48d6-9d7f-2d4e86bcb561.md) · *alphaville*
 - [Costa urges EU leaders to make love, not war, over Brussels budget](c0f06d02-7292-4096-896b-fbb1e3dfb668.md) · *ft*
 - [It’s an earnings bubble, not a valuation bubble](511cf4f3-36ea-47a8-9c0b-96e0f8137a9f.md) · *unhedged*
+- [UK regulator finds ‘systemic’ problems in £8bn private dental market](acd1b122-558c-42ba-ba28-0723ef04fd3f.md) · *ft*
+- [Tata Trusts launch first legal salvo in boardroom battle](722ecb81-51cc-4897-baa9-cb80c4d2fe4a.md) · *ft*
 - [China made Shenzhen a showcase for tech prowess at Apec summit](05a51863-48f4-44f5-90a0-3fbaebb72c79.md) · *technology*
 - [FCA admits miscalculating compensation in £9bn car mis-selling redress scheme](b7eb2472-557a-4c0f-b625-f6dbbb7391a8.md) · *markets*
 - [Babcock secures record £8.7bn contract to support Royal Navy submarines](b6db41b9-5af1-4105-a063-7dbf40e7fb2c.md) · *ft*
 - [‘Chicken nuggets’ meme ensnares both Andy Burnham and Kemi Badenoch](bddce920-71a7-40b5-9c03-e01a4102a341.md) · *technology*
+- [UK net migration falls by more than half to 77,000](3f5ea9f4-064c-4547-9cf2-1140516c8002.md) · *ft*
 - [VC investors dump old funds at steep discounts to chase AI riches](0278cbea-a0b6-4a30-80f2-f31ac6657f11.md) · *markets*
 - [Backlash over AI power costs threatens $67bn NextEra-Dominion deal](1f4095cb-c032-414f-9858-554c8b82b145.md) · *technology*
 - [The space economy and European common goods](0b69fa9a-7e15-4993-acfb-7fc93b81f2d7.md) · *ft*
 - [Cabochons are winter’s most delicious gems](3d287034-df5a-49b4-a0a0-c2e3eae3e569.md) · *ft*
+- [UK government has ‘failed’ to make case for third Heathrow runway, say MPs](9c271b6d-3280-4abc-9e8f-a93caf594d21.md) · *ft*
 - [Bank of England to cut capital requirements for banks as it warns of AI risks](cf30cef5-0e35-4ebd-a456-797dbd1ad132.md) · *technology*
+- [We are living in the era of the celebrity CEO](2ca04d90-8ee9-4dc4-9295-2ff6903ab153.md) · *ft*
 - [Fifa hit by cyber attack](3a97fa7f-c173-4fe9-ad23-093f27550529.md) · *technology*
 - [Nintendo and Sony ready for a two-level battle with AI](2e618ea7-e91f-40f3-903e-9ce355b0308c.md) · *lex*
 - [Trafigura calls for greater European metals support after zinc shutdown](bece6b13-2af4-4704-8511-ac460985582f.md) · *markets*
 - [On the Calculation of Volume V by Solvej Balle — same day, new world](d6f12aca-6166-480f-8f5e-a586448a5d03.md) · *ft*
 - [Minotaur film review — breathtaking portrait of wealthy Russians turning a blind eye to war](77d25f83-9fde-4bf8-a589-4620a5ac6288.md) · *ft*
+- [Peter Gabriel: OI album review — a beguiling act of artistic humanism](7fd06a12-e1c3-4f72-a4d8-c88541aa2a30.md) · *ft*
 - [Texas resumes data centre permitting before Democrats take over](e0a1bf7a-7c28-4a20-8ca8-86dc7d5097b3.md) · *technology*
+- [Lessons in Love and Violence review — George Benjamin’s exquisite opera is still horribly compelling](031f86ae-9377-474c-8d29-a8b407a3ded0.md) · *ft*
 - [Can AI replace economics PhDs?](e4d14f96-c223-4c80-ad93-28a8a545beb1.md) · *technology*
 - [Nvidia’s ‘great man theory’ is flawed](6a01bdc9-f242-4272-b5e3-a147af5b125c.md) · *technology*
+- [UK to pay additional ‘participation fee’ as price of EU reset deal](00e41702-b11f-4a28-9233-16ce4cff99c7.md) · *ft*
 - [Pablo Hernández de Cos wins race for ECB presidency](88a0691a-6ce8-4c97-abf4-7aee0351fd51.md) · *ft*
 - [Altria explores takeover bid for Imperial Brands](696e99b0-f6d1-4a1a-95b0-f68de88520d9.md) · *ft*
 - [British and European banks have taken on a lot of France risk](022fcf0c-9a7a-4bf0-b853-4de8b2ba88b9.md) · *alphaville*
 - [Want more apprentices? Start by upskilling the trainers](bbc6102c-832c-4a63-86e9-0748023c49e8.md) · *lex*
+- [The new ECB team is set for a baptism of fire](441dbda3-38be-48b9-9603-3b68f1ed3a48.md) · *ft*
 - [New allegations surface of Jordan Bardella’s teenage antisemitism](095d57ac-9f61-4d22-8358-7b6fafbf19bc.md) · *ft*
 - [Hawkish Fed poised to raise rates despite stock market turmoil](3890f725-66dd-4613-8a60-d9e3ea38d25a.md) · *markets*
 - [Britain’s electricity grid operator makes record number of calls for extra power](21a1331c-c201-4333-b312-ab87b7fd994f.md) · *ft*
 - [Record temperature surge in November fuels extreme weather](738aaed8-7d4a-4321-aead-0f2bf71e286f.md) · *ft*
+- [Two Italians killed in drone strike on Kuwait](e5f3128d-5f8b-416c-90d1-2549175cb091.md) · *ft*
+- [Focker-in-Law film review — meet the same tired old gags and a sleepy Robert De Niro](914ee73d-df15-456e-a667-9d0ef14bdb51.md) · *ft*
+- [Slate: What Next. Why Is Everything Breaking?](3d4f2a34-ae3f-4e1f-96af-d6e39e5c66fc.md) · *ft*
 - [Andrew Bailey says unreleased AI models have raised encryption concerns](450920b9-82b8-4a66-960b-5740aa7f94ae.md) · *markets*
+- [Sweden’s PM to stay in power without far-right ministers](12e2cbc3-df17-4a10-94f6-ad121d8b5eeb.md) · *ft*
 - [SAP explores at least 10,000 job cuts](ef05b4ab-7944-44ae-ad00-15475f8c1ec9.md) · *technology*
+- [Italy’s PM rebukes Ukraine for attacks on Russian ships in Mediterranean](7461793f-6983-45ea-8ba2-8b1824df9379.md) · *ft*
 - [Trump doubles down on his tariff agenda](17a849f1-7e64-4f56-b756-ccf12662ebff.md) · *ft-view*
 - [What's a fund manager to do?](ff2a3ebf-d9be-45f6-95e0-00cc67e7c49e.md) · *markets*
+- [Tribunal upholds decision to ban two Iran-linked figures from UK charities](fb39f67c-cdd4-4322-895f-e069c95a6166.md) · *ft*

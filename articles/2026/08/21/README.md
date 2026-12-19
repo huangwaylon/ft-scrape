@@ -1,6 +1,6 @@
 # 2026-08-21
 
-88 articles · [August 2026](../README.md)
+91 articles · [August 2026](../README.md)
 
 - [China displays its cybernetic ambitions for the future](143e5d8f-3e5c-4ab4-a416-09e3185d7db6.md) · *ft*
 - [Panama Canal to cut daily transits as El Niño grips region](25715859-f7a6-4da8-9e75-775610080b94.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: We must heed the warnings about superintelligence](bcda8a34-aa49-4bf6-b343-21daaa02d2d7.md) · *ft*
 - [Letter: AGI behaves like the weather — no one is liable](65849d44-1af4-4580-b10a-99eba2a8c743.md) · *ft*
 - [Letter: Time India had permanent seat on the Security Council](defe5197-4b08-457b-9d8e-9bba4e5eba21.md) · *ft*
+- [Letter: Further musings on the Claude chatbot name](8be0de32-8a57-4dc4-a52b-f0f6df34c6b9.md) · *ft*
 - [Letter: Aid cuts are the accelerant of DR Congo Ebola flare-up](faff82c4-332f-416b-bbcc-01fd1083a56e.md) · *ft*
 - [Letter: Businesses’ defence of zero-hours contracts is indefensible](a2f196df-bf80-4aaf-8992-ed3b255495f7.md) · *ft*
 - [India’s troubled SpiceJet wrangles a last-minute break](2c71652b-8c56-4e53-81f4-a455845ee9d7.md) · *ft*
@@ -54,7 +55,9 @@
 - [Blackwater founder Erik Prince launches air-defence systems company](b9c41dd9-f915-4aee-839e-5981c4b3ad5e.md) · *technology*
 - [Food inflation adds pressure for Bank of Japan to act](f1a1ea48-f7d3-4582-9a03-25d884741623.md) · *ft*
 - [Bitcoin and gold surge as Bessent’s bond market intervention weighs on dollar](7e0c8dc0-e957-420a-bba3-d33666d919b8.md) · *markets*
+- [Mini Crossword Number 123](3ee1b4f5-eca7-4939-847d-ec60bd279603.md) · *ft*
 - [Word Circle Number 123](ffb02607-6a82-4ac7-85a1-ab82c2e010bb.md) · *ft*
+- [Dèy by Edwidge Danticat — a family under fire](a3181928-b808-4d8a-8d4f-6ab594da2fee.md) · *ft*
 - [Binary Puzzle Number 123](4dc0f4bd-d368-47b3-8ac9-3797e7ae9b50.md) · *ft*
 - [What retail investors need to know before jumping into Anthropic’s IPO](a301daae-05dd-4cf9-b78c-7879e4da55ba.md) · *technology*
 - [Why everyone (still) wants a piece of Ibiza](9a291722-c232-43d5-9e21-bc14a0c1b1c9.md) · *ft*

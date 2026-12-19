@@ -1,22 +1,32 @@
 # 2026-11-02
 
-62 articles · [November 2026](../README.md)
+83 articles · [November 2026](../README.md)
 
+- [IB Geography class: Traditional crops offer a taste of tomorrow](bebfdc12-93bf-4497-803a-16effa68aade.md) · *ft*
+- [Letter: HMRC’s single port of call for billionaires is welcome](bc739bf3-c0d1-4720-9de4-91fdd6bb0f67.md) · *ft*
 - [Letter: Fixing the fin-lit problem](a0221a29-927c-4246-bfa8-b467c4408434.md) · *ft*
 - [Letter: Disentangling the Russia frozen assets conundrum](9e8d2522-680b-4e14-9971-a84ef3f13b24.md) · *ft*
+- [Letter: An eye witness to the Houthi seizure of Sana’a](205b9353-464d-4aae-b0e9-cb459b724b25.md) · *ft*
 - [Letter: Workers are the missing voice in care sector debate](61d26ee9-697a-4343-921b-9e1c9244e3a8.md) · *ft*
 - [Letter: Cameron’s emergency brake. Remember that?](c949116b-f475-4693-bb50-a05aaf2d1cac.md) · *ft*
+- [Letter: Story of Odysseus has lessons for Europe too](639e5023-73cd-4ba7-868b-b2bcf5ee9920.md) · *ft*
 - [Japanese groups stage $21bn deal spree to secure gas supplies](9652cb30-c8b1-4f36-993f-54f7827d2174.md) · *markets*
 - [I never say no to a client, but for Liz Truss I’ll make an exception](e55641fa-6637-4f08-9f85-2c31f29943d8.md) · *ft*
 - [Oil tumbles on hopes for US-Iran talks](d7fe99f8-d292-4cb5-a8fd-45be0f8cc2b3.md) · *markets*
+- [Peck & Peck by Bonnie Garmus — poetry and posturing in ’80s New York](1a38f77e-395e-4ac6-ac92-52f32385ec8b.md) · *ft*
 - [Why rich Ireland still feels poor](637d66c0-0b2d-48b2-9d17-f2f5edb86971.md) · *ft*
+- [London’s 12 best pasta dishes, chosen by chef Jacob Kenedy](acb93ad2-b2a2-493c-af85-d5c166ea43d6.md) · *ft*
+- [How De Beers lost its sparkle](507e885e-2f61-43ab-a263-4e19850520d4.md) · *ft*
 - [Young buyers put a spring in the step of UK’s heritage shoemakers](9fb24513-1d96-4ca4-a2ce-17cfce4fbf5a.md) · *ft*
 - [S&P 500’s perfect midterm record faces a test in 2026](56b565f9-8627-4400-baae-e0a604533b3d.md) · *markets*
 - [Is this the smartest toaster ever made?](a43f7f46-bd93-4b99-a8e5-abdbef5e4623.md) · *technology*
 - [AI mania can’t survive higher interest rates](6e99dc59-8bd0-4c5c-8186-f6ceed04233a.md) · *markets*
+- [Keira Knightley-starring surveillance drama The Lives of Others is an unsettling must-see](a6bec1d4-a9c1-4542-8c9d-95a8a61c48fb.md) · *ft*
 - [The meaning of the midterms](35d78f66-3558-402b-8816-356c0b6b2f81.md) · *ft*
+- [Hypersonic missile start-up secures funds to boost Europe’s deep-strike capability](e43fb9c3-5487-4373-ad4e-16b50a1ac22e.md) · *ft*
 - [Life in Tehran under Trump’s blockade](6242529a-9233-4f99-ac90-72bee1099abf.md) · *ft*
 - [Glencore plans CEO pay overhaul to speed up windfall after any takeover](545be7ea-4506-49d6-bf82-59d273e1ef04.md) · *ft*
+- [BCG hit with tax probe as HMRC steps up scrutiny of consultants](7b5d0e4f-6c66-433e-84a7-558bf6bb3026.md) · *ft*
 - [A lasting injustice from the Libor affair](dc022816-63ec-4d15-82c8-9a2b485c52db.md) · *markets*
 - [Bank of England set to raise rates to 4% in push to quell inflation](30405694-3487-4c41-b720-613bde9d2de1.md) · *ft*
 - [Milburn review will call on Burnham to find billions more for youth employment](97a49d3a-bc92-43d7-8887-19673e7f42df.md) · *ft*
@@ -30,16 +40,24 @@
 - [Unpicking Microsoft’s free cash flow](f16babea-fd38-440b-8278-5871d3a47b17.md) · *unhedged*
 - [China’s soaring chemical exports threaten new trade war front](2962ad57-cee1-4a63-82ba-17acfc09d812.md) · *ft*
 - [Alstom shares tumble 26% after train maker cuts profit forecast](95723b31-c35b-4d68-9abe-9e082e95e362.md) · *markets*
+- [Ryanair to freeze pay and cut hiring as €2bn jet fuel hit looms](bf77c756-cbc8-4d91-afce-b1de6d84dd30.md) · *ft*
+- [Andy Burnham must show his hand on migration, welfare and the EU](bebd1fd1-8094-4cd1-a5f1-51c23ce59b59.md) · *ft*
 - [European supermarket freezers overheat in fresh cyber attack](2526056c-c616-4116-94b1-ac278da21cca.md) · *technology*
 - [And the FTAV chart quiz winner is . . .](8c190868-18ae-4271-adc7-ad7662e9ac9b.md) · *alphaville*
 - [Wall Street battle threatens Canada’s plan for rival to Musk’s Starlink](782eb2df-b89b-4ab5-9d9e-930ae5f80989.md) · *ft*
+- [Top German bishop denounces far-right AfD as a ‘wolf in sheep’s clothing’](fe449163-4b1f-458c-a9be-9e53b9f332b7.md) · *ft*
 - [Benjamin Netanyahu presses Donald Trump for renewed strikes against Iran](8505c9d9-bb41-4052-a3dd-874dc9a509b1.md) · *ft*
 - [Russia’s war in Ukraine creeps into everyday life in Poland](3f2c660b-2693-4e39-a9b9-fb77189e7422.md) · *ft*
 - [Can we build ourselves out of a loneliness epidemic?](c3a36d9e-0ded-4898-abed-e9d5ff8be78a.md) · *ft*
 - [EU still ‘traumatised’ by Brexit, says bloc’s chief diplomat](968342d7-4642-4b7d-a64f-4a096b293acf.md) · *ft*
 - [Tosca review — English National Opera’s political production is busy with symbolism](f7a200a2-8075-4ed1-af87-b8281d3b0bdc.md) · *ft*
 - [Can El-Sayed win over Michigan’s Trump territory?](c4fb0d1f-6c38-4446-af7a-9a7ccead0490.md) · *ft*
+- [EU and Canada seek to be friends with association benefits](3e5ff393-ff2e-482d-ae8a-48444dc00458.md) · *ft*
 - [Marvell to buy data centre component maker Lumentum in $115bn AI bet](92322fad-f293-48b8-a14b-00506d78eb3b.md) · *technology*
+- [How Putin has split the west](eae872b0-69cb-445c-a107-aab95f9a8525.md) · *ft*
+- [Online betting companies wager big money on US state elections](13bce257-b287-4d03-bf43-e894c3ef421f.md) · *ft*
+- [UK government waters down proposals for legal migration](04772b49-0aec-4acc-b2cb-1fae192a5f60.md) · *ft*
+- [Spanish train crash puts Pedro Sánchez’s re-election hopes in jeopardy](3ee74496-7746-457c-860d-2d0b4975691b.md) · *ft*
 - [Fox News suffers sharp drop in ratings as US elections approach](f1d46023-f199-4822-bd76-293afde613b3.md) · *ft*
 - [Business has a crucial role in helping the Neets to work](7a6ab0a2-854a-4328-befa-360ab5a701b5.md) · *ft*
 - [What caused the $6.3bn Binance hack?](aee842a2-2949-4746-8742-03c0397f0391.md) · *markets*
@@ -49,8 +67,10 @@
 - [AI build-out forecasts are increasingly reliant on Elon Musk telling the truth](9cd0e738-2f1b-42cc-b1ca-d2c8675d7d34.md) · *alphaville*
 - [Anthropic reveals $900bn AI spending commitments ahead of IPO](4d91dbab-6fe4-45ab-beee-d77e091cb37f.md) · *technology*
 - [Big Food faces a multibillion-dollar health check](3b0a8555-b00b-4132-bc30-61c61cd967f2.md) · *lex*
+- [Escaping Idi Amin TV review — urgent documentary revisits the 1972 expulsion of Ugandan Asians](9ce857c0-83bb-463e-9832-90fa550840e6.md) · *ft*
 - [The inconvenient truths of Nixon’s legacy](8df5f8b2-b08e-4b1b-9842-a95e55b2f93a.md) · *markets*
 - [Israel’s poll chief rebukes Benjamin Netanyahu’s claims of ‘stolen’ election](47427e95-69bf-4fd7-bf7f-a1bb6b11334e.md) · *ft*
+- [US Supreme Court rejects Trump request to intervene in California vote count](b3619ebb-01cc-4458-bc77-b04e5b16b658.md) · *ft*
 - [Poland’s struggle to restore the rule of law](551ece11-bd7c-4c9a-8914-1e6d4331af70.md) · *ft-view*
 - [Labour ends power-sharing deals with Greens over ‘Zionism is racism’ policy](95132ff4-57b1-4078-8911-bdd163fe3175.md) · *ft*
 - [For Alstom, one disruption begets the next](b17efe11-2963-45f1-a121-c8c0eec4131b.md) · *lex*
@@ -60,6 +80,7 @@
 - [Democrats close ranks after shock Michigan split](17ea8ea2-a834-428b-8c93-bc1803ca4d9f.md) · *ft*
 - [Apple warns ‘unprecedented’ memory chip costs will hit margins](f6ad8c32-cacb-48ad-ad85-a9a7edac3f16.md) · *technology*
 - [FirstFT: Officials discuss Trump, Putin and Xi meeting](65982705-e3f3-4dfe-8d5d-39809f8a1103.md) · *ft*
+- [Burnham to set out ‘new era’ and debt reset for struggling Commonwealth nations](f5b41577-2368-4480-a04e-7fdfa362603c.md) · *ft*
 - [‘A massive piece of pool’: Trump talks algae and grass in final midterm push](6ec53c14-0186-4b58-86db-cf200131680f.md) · *ft*
 - [OpenAI hires former US Army secretary as military seeks to expand AI use](e6b8fd40-ef92-46e8-aeaf-f98dade55a67.md) · *technology*
 - [FT Crossword: Number 18,522](b94a4a58-ae78-4399-9352-0c21c8637921.md) · *ft*

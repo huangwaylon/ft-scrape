@@ -1,24 +1,32 @@
 # 2026-09-17
 
-99 articles · [September 2026](../README.md)
+118 articles · [September 2026](../README.md)
 
+- [Donald Trump suggests EU-Canada associate member deal would be ‘hostile act’](7b0f8f90-b3ad-4640-916a-f8b5495920a3.md) · *ft*
+- [Letter: Closing infrastructure gap requires more than finance](8d643da9-d3b8-43b5-adc9-107639ee0388.md) · *ft*
 - [Letter: Masters in Marxist norms?](befe09f6-b142-43a2-b5b7-7490e28982ee.md) · *ft*
 - [Letter: Poetic counterpoint to Trump’s election ‘dividend’](04f1581e-c12c-4430-a283-0e78c5edada8.md) · *ft*
 - [Letter: Questions Anthropic needs to answer ahead of its IPO](3fb504a3-e4e4-4c77-bc3a-747add582a4d.md) · *ft*
 - [David Miliband: ‘Peacemaking has gone into retreat’](00ae612a-8df8-41e6-bf88-dc2e617fce01.md) · *ft*
 - [Fed interest rate rises are back](7d11c26e-cb57-4df6-9847-9e9dfe74f579.md) · *technology*
 - [Sailing technologies prove value beyond marine sector](8c8f0e0a-1177-4245-a1e1-d0e15cda4772.md) · *technology*
+- [What the artist wore — unpacking a century of studio style](1849f7f9-be2f-4fc6-a498-1ba9fa896ef7.md) · *ft*
 - [‘I had a superpower’: investors pile into mind-reading brain implants](d7650673-23e9-4e41-81c9-d479c24705a0.md) · *technology*
 - [Women sailors challenge old-school maritime culture](0153dcb4-8837-45e7-8e8f-98454ab8c0c3.md) · *ft*
 - [Ferrari aims for ocean-racing records with Hypersail](7adc83b1-f50c-4092-82ab-9290fa6c904b.md) · *ft*
 - [America’s Cup makes bid to ensure long-term future](b697df29-d2b4-4d01-98ed-f051de1f9ad2.md) · *ft*
+- [Ryan Reynolds aims to repeat Wrexham success with Australia SailGP team](16781206-42cd-4af2-9904-a2a3155da83d.md) · *ft*
 - [Partner to The Ocean Race pushes contest to rewrite rules](1dbc97ca-0277-4599-abe4-57ac82b85b49.md) · *ft*
+- [Exclusive: a first look at The Horses, London’s most keenly awaited new pub](c7d5e68a-1e79-478f-83fe-1307a65aaa96.md) · *ft*
 - [The era of AI warfare has arrived](686429c0-daf3-42a5-9b7c-7ff06eb291ef.md) · *technology*
 - [Barclays hit by staff backlash over return-to-office rules](ca551e46-8ced-4e63-ace1-bdf20caedce7.md) · *ft*
 - [Google DeepMind offshoot nears $4bn valuation just a month after founding](0b83cb60-0d07-49a7-a46a-654077a75b39.md) · *technology*
+- [A seafood odyssey in Canada’s maritime east](d95a04c2-6d6a-4622-a3db-2abf9e4680a4.md) · *ft*
 - [Why am I so angry? Marvel’s Wolverine gets introspective](6f7a74a1-ccf5-4f70-bec4-94551d8ac8f9.md) · *ft*
 - [Home renovation on a tight budget? Try dragons, rocks and silk offcuts](5f9d24ee-f51c-47d1-9a39-d1b28dfaac43.md) · *ft*
 - [‘Our first trial batch got contaminated. We wasted thousands’ — Dash Water co-founder](7091cca7-4035-44b2-a0fd-d0b8b1fff997.md) · *ft*
+- [Dianne Reeves and Branford Marsalis: ‘With jazz, either you can play it or you can’t’](d23a1acf-0094-430d-a36c-fba63b32002f.md) · *ft*
+- [Designer Kim Jones is Aman for all seasons](d0009033-b45a-4e88-86a0-45bbdfc9ac8c.md) · *ft*
 - [Who was right on job creation — Adam Smith or Schumpeter?](9edd3f8c-c28b-4532-b5c1-fa55ad71e432.md) · *technology*
 - [Nick Candy-linked company won mining rights days after he met dictator’s son](25c69be0-d2f5-4341-bc7f-f671c01ddb39.md) · *markets*
 - [The rebel offensive that shook Saudi Arabia](d63eb228-87a6-4cce-99fb-777532cd4012.md) · *ft*
@@ -26,6 +34,7 @@
 - [St James’s Place looks smartly attired for the AI wealth party](73b7c439-8905-4509-bc09-1a8965146da2.md) · *lex*
 - [Japan has good reason to welcome arrival of driverless taxis](a5f012e4-7948-4a7a-b024-5a76ba10704c.md) · *lex*
 - [The Apple trust premium in the age of AI](f5325951-7049-4d3a-97e4-cbe34f9058d8.md) · *technology*
+- [We need an observatory for the cooling north Atlantic](48709691-168e-42fb-8ab4-f17f9a847a35.md) · *ft*
 - [Heatwave triggers potato shortage in Europe](8eda412f-caed-4b31-bdee-b76fc9f3ba82.md) · *markets*
 - [EU asks China to voluntarily limit hybrid car exports](0b45cb01-7f62-41c5-8c48-10c47f2e1ae6.md) · *ft*
 - [Mergermarket owner slashes jobs as pressure mounts on Andrea Pignataro’s empire](56148283-fea4-4055-a709-04f6ce211d87.md) · *technology*
@@ -34,6 +43,7 @@
 - [Transcript: Fed interest rate rises are back](972fd5e9-4251-49f7-9250-62a0d510395a.md) · *ft*
 - [The private equity hand rolling up the Algarve](6e418231-33f5-4fda-83a0-28ceb0a64d6a.md) · *ft*
 - [Vue explores London IPO as cinemas emerge from ‘six years of hell’](8767b80b-3fd8-4747-b538-98ed8a4afe11.md) · *markets*
+- [Donald Trump fails to bend the Federal Reserve to his will](fb8e1037-8c48-49d2-809e-950472bcbae5.md) · *ft*
 - [‘Compound crisis’ behind Nepal disaster, scientists report](5e5b4bbc-cae0-4324-b8bf-83fa8a095d66.md) · *ft*
 - [Moonshot capitalism](9f5ca8e1-b64d-4959-9d26-0ad94f127f28.md) · *technology*
 - [US rate rise jolts yen ahead of Bank of Japan meeting](5226dcb7-d89d-4b68-981f-b2736d7e4dca.md) · *markets*
@@ -44,22 +54,30 @@
 - [FTAV’s further reading](094d8a79-e0d0-47b7-8b0d-d4e72e079dbe.md) · *alphaville*
 - [Getting to know Mr Warsh](be4a0acf-f4e8-41da-ba04-2ed6d44b7fc2.md) · *unhedged*
 - [Japan’s Sanae Takaichi reshuffles cabinet in signal of confidence to markets](3ab370c5-2ea2-43c8-835c-977d8f0b51f4.md) · *ft*
+- [Next boss warns on tax rises as retailer raises profit outlook](9ff2162e-6f81-40dc-88ea-cc6e6820afc2.md) · *ft*
 - [OpenAI discloses new ‘concerning’ model behaviour](2c34414a-5381-4083-ac34-00bbe67ef8db.md) · *technology*
 - [China’s US Treasury holdings fall to lowest level since 2008](69f02abc-e0dc-46e5-aa6c-61d209e095d9.md) · *markets*
 - [Thanks to Rishi Sunak, the UK is helping put the brakes on AI](c5843a3d-51a3-4508-915c-6206351aeb97.md) · *martin-wolf*
 - [Trump family-backed drone maker signs agreement with Pakistan](b114584c-524b-4022-b0ed-438211bd3d38.md) · *technology*
 - [AI boom obscuring global trade disruptions, warns WTO chief](61f61355-5b21-4a48-b324-9bd4b5b6777b.md) · *technology*
 - [Wall Street warns trading boom is losing steam](3bb7e0e8-6aef-4b6b-a5f0-f472a2655c1f.md) · *ft*
+- [Oxbridge’s formal dinners have had a reboot](d26b5fdd-18d1-41bf-a9b9-5e2c0c12cce8.md) · *ft*
 - [What’s the skinny on skeleton watches?](5d851855-d751-4312-9a41-a960b1c8d4eb.md) · *ft*
 - [No country for independent central bankers](b1696209-2080-4714-9d5e-e5724200ac4d.md) · *ft*
 - [Chattering central bankers are good, actually](b4d3b969-76e8-49f2-8528-4d34a810e7a4.md) · *alphaville*
 - [China’s AI labs must accelerate development, says Huawei chair](c1f4cacf-098a-4776-b76b-fb741ef36fa6.md) · *technology*
 - [Bricks are no longer just for walls](6c42f15a-54cf-457c-b2f5-7004000e08c9.md) · *ft*
 - [Hernan Diaz on his novel Ply — ‘The gesture of the book is very punkish’](eb43eaa4-5eef-425e-8b93-7c69a05e7944.md) · *ft*
+- [Ezra Collective’s Here Because of Hope is uplifting and full of life — album review](43d02eb8-a854-44e5-b561-820a30b07d40.md) · *ft*
 - [There is no ‘one size fits all’ solution for the energy transition](44702d5a-b4b9-4aa8-88cf-5436f3d24311.md) · *markets*
+- [Lax Deutsche Bank controls enabled banker to embezzle €600,000, court finds](24d417c5-4bd4-4611-a04f-489a09450006.md) · *ft*
+- [Bank of England says rates likely to rise as it overhauls gilt sales](44bc4245-f235-4c1d-af93-deb5810f635a.md) · *ft*
+- [EU alliance to make Canada ‘better partner for the US’, says Mark Carney](f6a3f875-ddfa-4fd7-8232-cb5a3699a5df.md) · *ft*
 - [Turmoil at Tata deepens as board reverses executive chair’s exit](c34d492b-1468-47cb-8036-12a4a0627ea0.md) · *ft*
 - [Bank of England holds rates steady but hints at tightening ahead](cc14705c-22a9-431c-a98d-b9577be8aab5.md) · *markets*
+- [Vintage special](b71934bd-57b0-4250-a0b5-45201d9c5287.md) · *ft*
 - [What a maths fracas tells us about AI and innovation](c947c940-b703-4a91-9397-bdb2347d7922.md) · *technology*
+- [European carmakers warn EU-UK tariffs could be ‘catastrophic’](a9e7a625-9dab-4064-bf12-0498f2256792.md) · *ft*
 - [UK lenders raise mortgage rates as inflation fears intensify](72e4a91f-5d56-4971-8083-f7ea919c2a29.md) · *ft*
 - [Revolut planning dual listing in New York and London, says Storonsky](ee1b5a66-24f2-49b8-b26f-895644ebe3f1.md) · *markets*
 - [Is Britain’s migration debate asking the wrong question?](07f8c0d7-c134-4f83-a910-029756616ee4.md) · *ft*
@@ -71,6 +89,7 @@
 - [Kevin Warsh defies Donald Trump’s calls for lower borrowing costs](4660a6cc-008b-4a3e-947e-18545371eda7.md) · *martin-wolf*
 - [UK productivity grew twice as fast as thought after 2008 financial crisis](560fc2ad-5c7e-4878-ae9b-a3183004c394.md) · *ft*
 - [After Warsh’s strong start, how high will rates need to go?](dfdea19d-588e-4938-87cb-be14d14a54f4.md) · *ft*
+- [Ed Sheeran asks billionaire Robert Kraft to donate $2mn after tour debacle](8907649b-4096-4b0b-b92e-86c755217126.md) · *ft*
 - [King Charles raises alarm over AI advances ahead of Burnham’s first meeting with Trump](f2c2e267-1e2e-457c-b08b-8a6a933ec285.md) · *technology*
 - [Shaun the Sheep: The Beast of Mossy Bottom film review — what sort of monster wouldn’t enjoy this feel-good film?](2d87f999-5bb6-4c19-b00d-1e3fbd023c69.md) · *ft*
 - [Bad Apples film review — dark comedy casts Saoirse Ronan as a teacher-turned-kidnapper](47415949-202c-408f-a290-3833c55a6810.md) · *ft*

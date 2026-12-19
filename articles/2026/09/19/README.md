@@ -1,24 +1,37 @@
 # 2026-09-19
 
-48 articles · [September 2026](../README.md)
+66 articles · [September 2026](../README.md)
 
 - [Correction: Simpson’s-in-the-Strand chef](d845a69d-91bc-4f11-b10d-714c264d4907.md) · *ft*
 - [Letter: A Manhattan I made earlier](988b1341-f50d-42d7-a6a5-f362ccaf2005.md) · *ft*
+- [Letter: Thanks for the style tips](2e3ba114-910b-401a-93d8-efaaa131901a.md) · *ft*
 - [Letter: When being a Cern veteran comes in handy](a305af9c-a2ee-4ef9-bfc5-dc289718ccbe.md) · *ft*
 - [Letter: Appealing windfall recipe](0c1761e5-8809-44eb-b360-aa7b7327e031.md) · *ft*
 - [Letter: Japanese carebots and the German Girls’ Day initiative](39761e5c-9958-4610-9f93-bdddb8473487.md) · *ft*
 - [Letter: Curious message to send women in the workplace](d5df197d-8205-4348-962d-01f669a40389.md) · *ft*
 - [Letter: How UK should approach the AI sovereignty debate](7c8fd6ac-f5da-405e-9265-619537afbf2d.md) · *ft*
+- [Letter: Vonnegut’s prescient novel foretold a dystopian future](11b1ca71-31f1-47bf-a272-ca6621b02164.md) · *ft*
 - [Letter: A bailout that ensured Tung’s compliance as Hong Kong leader](c23f6c45-9386-4557-8e61-bb4c655aebf1.md) · *ft*
 - [Google’s Gemini hacked three companies in new AI safety incident](158740d1-fde7-4dbc-a282-5830c3201189.md) · *technology*
 - [Paramount in talks to settle antitrust lawsuit blocking WBD deal](e0e384b8-aa4c-4948-b4ee-7bdff414641b.md) · *ft*
+- [Entente cordiale: how French living has influenced British artists](0369d11b-7e38-4c65-bc75-de9199f7227b.md) · *ft*
+- [Diary of a garden rescue: Patrick Grant is feeling fruity](6265eae4-b959-4f00-a003-87abe60485b0.md) · *ft*
+- [Louis Thompson – fashion’s favourite pastry chef](3acf1d52-5e0e-40b4-a3cd-6e311ffec459.md) · *ft*
+- [My secret, feel-good comfort food](0c128ddf-c0d4-4cd9-9e7a-7db81ab8ba48.md) · *ft*
 - [Richard E Grant: ‘Terror is a great motivator. I like that’](d96d452f-9da0-41b3-a248-b8b8d0caf382.md) · *ft*
 - [Jemima Kelly: my week at Rafa Nadal’s school of padel](4e59f62f-bf3d-4284-8d1c-032ab86c3301.md) · *ft*
 - [A love letter to the luncheonette](ea34d615-0751-4058-8295-7a7c582f5ca7.md) · *ft*
+- [Bus Palladium, Paris: rock ’n’ roll history with room service](430b8827-2c48-477c-a9ef-522570127e06.md) · *ft*
+- [Nine gourmand scents for sweet tooths](6b3b4011-08e6-4970-a6dd-0a33b541cd64.md) · *ft*
 - [Nike’s Martin Lotti picks the best of Portland](41539aaa-2f83-4bc2-a1d1-ffadcab11827.md) · *ft*
+- [Jay Rayner’s quest for the Best Brown Dish](d006d37e-1c24-46be-9010-2dfc88b53399.md) · *ft*
 - [Fiona Shaw on the new Sense and Sensibility film: ‘I was brought up in the 19th century’](55f006f0-2de4-41bc-a949-d1146e7bf018.md) · *ft*
 - [What to drink when comfort is called for](b1f8ee98-f708-416a-80be-edaffd362b54.md) · *ft*
+- [Tim Hayward on the strange shame of brown food](27e4b30f-13d0-43c6-b99d-29aa3e8e0bee.md) · *ft*
+- [Amar Kanwar: ‘If the work has meaning, it will connect’](9a3df6d3-0a97-47d5-824d-40cf45d3b566.md) · *ft*
+- [Mirtala, Chiswick: Mexican food with a story worth retelling — restaurant review](b402eefb-7565-4e8c-bba9-e82c9c60c97d.md) · *ft*
 - [I’ve covered wine for 50 years. Here are 50 ways it changed](b4317f3f-ba01-4547-bf69-98628d7ebe7b.md) · *ft*
+- [How long is too long to cook a stew?](eb4c0c46-1bd3-44e8-91d9-61ae580a0d86.md) · *ft*
 - [The Balkan art of feeding people](d8dd5b1b-4792-407b-9fb8-fb8ae09cb8eb.md) · *ft*
 - [Brussels rebuffs calls for EU-wide digital services tax](e5a76494-71df-4ee0-a85f-b28f2c94ded6.md) · *technology*
 - [Is not saying ‘I love you’ bad parenting?](ec1817f2-ba1e-4dad-9d97-4700b960ec67.md) · *ft*
@@ -26,12 +39,15 @@
 - [Investors warn Anthropic could struggle to sustain revenues post-IPO](96d0a206-a37b-4166-b78d-b27ed24f7d57.md) · *technology*
 - [Can seven puddings make a roomful of friends?](e3a0ab67-8b8a-4cb7-a3d9-25944249d0bb.md) · *ft*
 - [Directors’ Deals: Applied Nutrition executives garner £19.2mn in share sales](2d0524ad-7e14-4af4-a058-8311b4069bf6.md) · *ft*
+- [The men’s style guide AW26](0816fe9d-3d92-46dd-9f87-2f888be02122.md) · *ft*
 - [Five ways the Iran energy shock is wrongfooting the world](09c2e11c-1632-42e3-8fc6-809468b7f87e.md) · *markets*
 - [The legacy of Emmett Till](38b807a6-462b-49c6-9969-bdafdb73ee2c.md) · *ft*
 - [Australia has a secret weapon in the race for AI compute](9cd59652-3e31-4ad0-942f-3eb744ec7893.md) · *lex*
 - [Housebuilders aren’t the only ones who benefit from ‘Help to Buy’](64ee1dec-7b98-40b1-8f50-5fa6bb760cfd.md) · *lex*
 - [Passport to Piddington: a short history of micronations](81064dde-d1eb-49db-ba38-b6e28f334798.md) · *ft*
+- [Abdulmalik al-Houthi, the Yemeni rebel leader spooking oil markets](bb47c76c-1a41-4fc0-9674-41469397dd3f.md) · *ft*
 - [How should investors position for the robot apocalypse?](129a5052-ac31-4975-8a88-91ce09740a0b.md) · *equities*
+- [Dry British summers raise hopes of homegrown chickpeas](527bad1f-53a2-482c-b06b-ae3484993144.md) · *ft*
 - [South Africa’s ANC fails to register 181 local election candidates](a82a42a4-8f80-4569-a706-e7278c088d4d.md) · *ft*
 - [The Anglo-French moment](b6c4501e-76fe-4559-a3c3-6ad7aa07eaa5.md) · *ft*
 - [Emma Bonino, Italian politician and activist 1948-2026](d1714339-d54c-4e45-8989-0c2f4246b9b2.md) · *ft*
@@ -45,8 +61,10 @@
 - [Chart of the Week: Higher rates, meet indebted consumers](4d6a552e-67de-4c62-a928-c3e7b48827fc.md) · *unhedged*
 - [Mark Carney takes his investment pitch from ‘Maple Davos’ to Strasbourg](4e7be0a6-a1fd-4161-9656-faff899e938f.md) · *ft*
 - [Forget ‘associate member’, Canada can forge collective resilience with the EU](0f972258-ee7d-4742-816a-b1dd7fa29d0e.md) · *ft*
+- [Nobel economists throw support behind California billionaire tax](94ec0fee-53ab-4d7e-9b17-6b05608ad974.md) · *ft*
 - [School IB economics: US government debt hits $40tn as borrowing rises at historic rate](0064b684-32a0-476a-9617-245f32f1931d.md) · *ft*
 - [Houthis launch missile at Saudi capital in escalation of hostilities](07fd42b5-0610-470c-8fb8-4840b5401271.md) · *ft*
 - [Michael Marra wins Scottish Labour leadership election](3d23b523-e4ae-4917-99bd-9bb5cddf42c2.md) · *ft*
 - [Toronto film festival is full of treats — but no clear awards frontrunners](af1c1aee-0e14-4894-b7ec-9d012d9416de.md) · *ft*
 - [Trump announces ‘AI Force’ as alarm grows over technology’s advance](bcbfe352-9e9f-4ef5-81b2-2e01505b8477.md) · *technology*
+- [Sunday Number 163: US Puzzle](238d3571-ca7d-439b-9214-7b14bda2ac02.md) · *ft*

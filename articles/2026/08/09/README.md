@@ -1,6 +1,6 @@
 # 2026-08-09
 
-31 articles · [August 2026](../README.md)
+32 articles · [August 2026](../README.md)
 
 - [The bank behind China’s AI listings bonanza](657249de-f5bd-4648-9a1c-77315cd5a1c9.md) · *markets*
 - [Deadly protests in Kashmir test Pakistan’s military rulers](2be78a9f-1431-4519-b5c4-c4dd5026dd3c.md) · *ft*
@@ -18,6 +18,7 @@
 - [Impatient yacht owners make for a hot new asset class](69c573e0-9c24-451d-bb13-ae7a7c3104c0.md) · *markets*
 - [Andy Burnham failed to end rough sleeping as a mayor — can he succeed as prime minister?](7aafc76c-c381-4381-a89c-e92c9db60671.md) · *ft*
 - [Asian carmakers cash in as high petrol prices lift US demand for hybrids](c15abecc-5f9a-4f7b-92e2-8c99f9ea3ae5.md) · *markets*
+- [Holding public servants to account is harder than it seems](29d6cef0-72db-4348-aa85-b7c3dcf94e60.md) · *ft*
 - [US social security could soon be insolvent](b25139e3-e748-407f-bc49-7389b3434455.md) · *ft-view*
 - [Will US inflation be cool enough to trim bets on a September rate rise?](e7f0c7af-b170-4cb5-a16e-671efa62e605.md) · *ft*
 - [Could AI create a ‘permanent underclass’?](ddf44cf7-0ab5-4e7e-9b1f-e5e8e34181e6.md) · *technology*

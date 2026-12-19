@@ -1,6 +1,6 @@
 # 2026-09-13
 
-44 articles · [September 2026](../README.md)
+48 articles · [September 2026](../README.md)
 
 - [Private equity plans to put the swing back into Japan’s golf tour](4dbba9b1-26ab-448c-acb3-215ecd9609ca.md) · *markets*
 - [Benchmarking and bonuses: why Singapore pays its politicians like bankers](fa47c0db-18a6-45d6-b35d-75942a0daae8.md) · *ft*
@@ -10,6 +10,7 @@
 - [US pressure on development banks to scrap climate finance goals](7181577b-345d-46f4-908d-294a23fe488e.md) · *ft*
 - [GP data quietly added to Palantir’s NHS data platform](5d15de64-49cc-4b6a-a2ea-51061f1cddc7.md) · *technology*
 - [German military start-up seeks carmakers’ help to re-arm Europe](7752631b-6064-4f90-b292-5425064dbaa8.md) · *technology*
+- [How to find a leader in 2026](0c3dde0b-5776-4e6c-89a0-fb4a2bdb16ea.md) · *ft*
 - [Elon Musk’s secretive backer builds $40bn SpaceX stake](c765f312-e698-4d31-bf71-f64a656ad6f4.md) · *technology*
 - [Why Britain’s super-rich are looking for the exit](f3ecfe7f-25df-434f-a61d-a9ce0ac1e611.md) · *ft*
 - [CVC faces shareholder revolt over €10.7bn Recordati take-private](a4a22443-2082-409b-96e1-650c44a40f44.md) · *markets*
@@ -25,11 +26,14 @@
 - [The coming robotaxi revolution](2404d7db-002e-42d6-a746-183bb23c1234.md) · *ft-view*
 - [Texas puts a brake on its data centre boom](3204d65e-ae34-4ab3-a73f-a55d354f40ab.md) · *technology*
 - [GE HealthCare in talks over $1bn deal for maker of cancer scan chemicals](21b663e4-60ee-4937-a561-5b0f505676a2.md) · *markets*
+- [Brazil banking scandal engulfs Supreme Court](c49c583f-940c-4592-ad7e-7c206b6c3c75.md) · *ft*
 - [‘Trumpism’ spawns rare unity at Brics summit](d17cda71-1c35-4abd-b4d5-773550b109cc.md) · *ft*
 - [Will the Fed defy Trump and raise rates?](1fd5bbf6-9bb6-4848-a01b-7c94b3e59b6e.md) · *ft*
 - [Why teenagers are doing worse at school](dc5012ed-cb82-469e-9be8-e65ac7f6745c.md) · *ft*
 - [Russia strikes Ukraine train line moments after foreign dignitaries pass](cdce9cd6-4857-4332-af34-ffc9ce45eadf.md) · *technology*
+- [The calculated desperation of Trump-a-palooza](d4604abb-d357-4ebd-b709-23902d1e1868.md) · *ft*
 - [Saudi pipeline attack exposes potent Iraqi militia threat](b60624fb-0a09-45e6-b148-b7a5ca38f83e.md) · *ft*
+- [Angela Rayner suggests political donations cap on table after Reform’s £72mn boost](e56e5e77-f131-46ea-a756-9431f1908b7d.md) · *ft*
 - [EU-UK reset talks delayed again amid tension over ‘Made in Europe’ rules](182365c4-a0ac-4670-97e0-22e88d3bc02d.md) · *ft*
 - [Donald Trump rejects calls from tech bosses for AI slowdown](cae60732-f929-4735-a627-db8c14e7c7ed.md) · *technology*
 - [Marine Le Pen vows to put French citizens first in campaign launch](d25e4152-afc5-4ff9-bfd9-3317413800ff.md) · *ft*

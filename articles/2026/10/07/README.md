@@ -1,9 +1,10 @@
 # 2026-10-07
 
-137 articles · [October 2026](../README.md)
+146 articles · [October 2026](../README.md)
 
 - [Jaguar takes a leap into luxury EV market with new £130,000 model](d152b96c-cf71-4a93-8e76-6813fd98c4a5.md) · *ft*
 - [Letter: What London’s empty bike racks really tell us](019b1d0a-1561-4d3d-b52c-8a0c498b486d.md) · *ft*
+- [Letter: Recursive self-improvement — a phrase of the year?](8295c0f5-5458-4fb7-a14f-1929eab8b843.md) · *martin-wolf*
 - [Letter: The globalisation of AI borrowing is a problem](3fedc618-ad67-469f-b71e-3a6c45149455.md) · *ft*
 - [Letter: Why this MP is backing the Lockheed Martin bid](04013566-6084-40d1-b3a6-d2a536b4519a.md) · *ft*
 - [Letter: SkyNet satellites must be under sovereign control](7d9fcd7d-dc48-46ba-a20e-fdd22b28d585.md) · *ft*
@@ -21,6 +22,7 @@
 - [Gaudy, kitsch – and utterly glorious. Save our postmodern interiors](431eeec0-20c8-464d-ae49-14a375abd921.md) · *ft*
 - [Carrie TV review — Stephen King’s horror classic is rebooted for the smartphone age](68465755-9bc3-4074-b569-e60f8f20db8d.md) · *ft*
 - [How scripted skits took over fashion feeds](f46dda0e-d6b3-4f04-a91d-c999790f13bf.md) · *ft*
+- [Cruise lines slash Caribbean fares as Middle East diversions swell capacity](b731606a-d303-41f0-b0bf-590d56fa0bc7.md) · *ft*
 - [The tide of bank branch closures is starting to reverse](10ce1086-a9ae-4851-92e4-3b6efc8a030f.md) · *ft*
 - [Cindy Sherman: ‘My photographs make me come to terms with my body changing’](c8388789-7737-49fe-8008-f07cd5194949.md) · *ft*
 - [Tens of thousands of active UK companies may have fraudulent directors](5cd71c54-af31-496f-b661-eb408f03e7ec.md) · *ft*
@@ -50,6 +52,7 @@
 - [FTAV’s further reading](2a7ccefb-416c-4aa7-91a0-b1a2ac56dea5.md) · *alphaville*
 - [Neat tricks to help French bonds](16df642e-dc1a-4d17-8f18-b97f32efc5db.md) · *unhedged*
 - [India raises interest rates for first time in three years](713ccee6-855f-48d8-acf1-161265041ad8.md) · *ft*
+- [Porsche to raise top model prices by 20%](82bb4aa0-9e4c-4725-86e4-1eb3a7e5074d.md) · *ft*
 - [IMF’s Kristalina Georgieva urges governments to rein in spending](7eb5da58-d909-4cec-9a30-1c6ec8ffb0a6.md) · *markets*
 - [August wage growth poses no obstacle to more BoJ tightening](2895a744-9538-4bc9-ac9b-686677f5cdb2.md) · *ft*
 - [Japan to slash hundreds of stocks from Topix index in record revamp](84d9a203-7231-452d-846b-8e502ca2e2a5.md) · *equities*
@@ -59,6 +62,7 @@
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](2a18a4a3-260b-438d-b9a1-19e597adb5eb.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](2f95a128-cd3f-4280-b884-5095094fc7c9.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](38155a00-2f76-482b-9b44-1232220a43fe.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](3f1d4028-f160-4feb-9058-cdf6acacff59.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](49cee52a-326e-4694-9767-dca2c8f21584.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](4aa9f797-0491-4016-a805-f8ed528ffcb5.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](5c2fd8a5-8b9b-471a-815f-e9ed1b8353e6.md) · *ft*
@@ -76,7 +80,9 @@
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](def3a866-67ca-426f-ab41-db0015453b56.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](e1e72658-e48d-41fd-bf80-cda3989165fd.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](e7e854ac-ec8c-45ba-a8a6-e1073ba26b71.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](e858f718-e172-484b-8bd5-85aeb7001ec0.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](eb18399f-c693-4b67-bbd8-ca22f9879877.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](ed9c4c68-58aa-49d6-ad00-bdb609d22535.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](fabca3c8-976e-4f6d-85af-be5f6e86806b.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](ff0da577-381d-479b-8f52-c4fa74ddfb33.md) · *ft*
 - [Five things Kemi Badenoch must do to win](8b0ad0c9-88a1-412e-8658-7f93f510d008.md) · *ft*
@@ -89,6 +95,7 @@
 - [David Ellison built a Hollywood colossus. Now he needs to run it](76adb82b-3181-4d05-a383-a8131bdb19af.md) · *ft*
 - [Ineos arm’s oil and gas earnings offset chemicals downturn](b4896507-e830-44b4-a402-52a980c912aa.md) · *markets*
 - [Houthi rebels target Riyadh and Aden in new missile barrage](6a2dc960-c9fd-4795-b5ea-78f9bb77309d.md) · *ft*
+- [UK urged to impose tariffs on Chinese chemical at centre of EU trade dispute](a7af63b4-70de-4c08-8aa1-1eb2298d7f2f.md) · *ft*
 - [The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics](e8a1309e-d5fc-44ba-9a97-c7fc4280a398.md) · *technology*
 - [Eva Langret’s guide to London’s best museums — and the perfect gift shop](1ac69dfd-9060-4030-84ed-8e7f308b5a0f.md) · *ft*
 - [Corporate climate risk picture is still murky](09794fc1-633d-47a9-b117-170e41ad95fc.md) · *ft*
@@ -108,6 +115,7 @@
 - [The Social Reckoning film review — Facebook sequel is Jaws if the shark ate everyone and kept swimming](9b243868-551d-4aaa-8c4f-22a36efd365b.md) · *technology*
 - [Ex-Barclays traders’ rate-rigging convictions quashed](9c61d1a4-c982-41d5-a96e-f06df406c7e9.md) · *markets*
 - [Billionaire Weston family to buy Boots in $8.9bn deal](68c0fcb8-a69e-4767-a7fc-f84acb04cbd7.md) · *ft*
+- [Reform UK internal probe clears senior officials of breaking law over donor sting](7efb6b02-a2dd-4940-9768-68c508fd838f.md) · *ft*
 - [Sleepy European telcos turn to data centre craze](923f001a-8f2e-4138-80f6-48452a5be199.md) · *lex*
 - [Scientists unveil first ultra-accurate nuclear clocks](26fbedff-82fc-4f09-a5fd-2cb2add7d643.md) · *technology*
 - [US oil trader takes $2bn gamble on tankers as carriers steer clear of Hormuz](ff76eda4-0c63-4fcd-a5a1-2729fbbffccc.md) · *markets*
@@ -132,6 +140,7 @@
 - [The online life of the Flydubai attacker](a92b9971-b32d-43f5-b078-a31beea62621.md) · *ft*
 - [Marco Rubio urges western countries to uphold traditional values](404bfe74-3778-4acc-8a01-329a6744b078.md) · *ft*
 - [Diesel price jumps after IEA says no additional fuel will be released](2761b6af-df11-49e8-a348-792a9597c9af.md) · *markets*
+- [Iran war blows near-£12bn hole in Britain’s public finances](2cb13aed-f6bf-4f45-b906-fa1194405a0c.md) · *ft*
 - [Fed minutes indicate broad agreement for another rate rise this year](acca8690-c230-4abc-b2c5-4a1d2f082753.md) · *ft*
 - [AI upends Singapore’s ‘quant Olympics’](ec8b74b6-0cf7-4ded-abd4-85bde8a80df4.md) · *markets*
 - [Trump considers ‘terminating’ campaign advisers after Balkans trip](ea58254a-947e-4e87-86d2-95ffbd8a1c9d.md) · *ft*

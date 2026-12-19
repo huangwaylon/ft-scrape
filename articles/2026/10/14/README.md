@@ -1,6 +1,6 @@
 # 2026-10-14
 
-88 articles · [October 2026](../README.md)
+109 articles · [October 2026](../README.md)
 
 - [Letter: Recalling a grandfather’s navigation mnemonic](867d0d43-2766-40e8-b484-a4402566ca90.md) · *ft*
 - [Letter: The PM is wrong about non-compete clauses](d3da34a4-2d74-4fc6-b1cd-da75e35505bd.md) · *ft*
@@ -8,7 +8,11 @@
 - [Letter: Extreme heat is not just a risk for pregnant mothers](eddc0c42-1353-41fa-9854-9083f5f716d3.md) · *ft*
 - [PM Burnham claims Russia ‘interfered’ in Brexit vote](ad085bce-a7ff-45e3-88bb-a34c3f614b78.md) · *ft*
 - [Letter: SkyNet contract is a big test for the ‘Buy British’ policy](dfed7f92-9cff-42de-87f1-f22a068e07d2.md) · *ft*
+- [Letter: The secret to university spinout success stories](58f4495e-99d2-4b42-85e7-2ac3015dd931.md) · *ft*
+- [Letter: How India could reverse its health worker exodus](e2170e1a-8f79-4266-a9db-b7cac1c57aa2.md) · *ft*
 - [Letter: ECB must offer bond investors clarity on the direction of travel](d9c59d87-b31a-4c1a-866a-a9976ed0c42d.md) · *ft*
+- [Glencore shares make Australia debut to mine base of ‘smart investors’](4c62b2e1-1c41-4340-9979-d378b879fe1f.md) · *ft*
+- [China’s exports surge 36% as AI-related shipments boom](4eab6c20-60d6-46b6-accd-2e04edfa541d.md) · *ft*
 - [FT Weekend Fest: Could AI make us happier?](1435c4e4-6931-49a4-bd6f-9fd7efd82c39.md) · *technology*
 - [Why the French Revolution was a financial revolution - Part 1](2f320899-94c9-4793-874a-2fa492782a78.md) · *ft*
 - [France’s Marine Le Pen readies for fight with EU](84c0c298-e063-407f-b776-8ae8bb0747b1.md) · *ft*
@@ -16,28 +20,36 @@
 - [Workplaces are bracing for the smart glasses era](bb6f87df-f523-40d6-91c2-20f4b298eb4d.md) · *technology*
 - [How I used AI to become a chess grandmaster at 16](8267236e-f4bb-4d7b-9ed7-6ec0a9867b94.md) · *technology*
 - [Stan Douglas: ‘The things AI steals are always better than the things it makes’](3525c50a-f571-4ada-a63a-199d984945b1.md) · *ft*
+- [The Versailles of Florida was a foretaste of our Mar-a-Lago world](a028c006-65e3-4ee0-84af-b95ceef74a64.md) · *ft*
 - [Japanese banks and insurers return to domestic bonds as yields surge](8c7ded63-6232-44df-98ba-25a46422e56f.md) · *markets*
 - [CoreWeave targets ‘unlimited’ insurance money to fund AI build-out](4ffa1853-0e2c-424f-b941-88c6bcac5765.md) · *technology*
 - [BuzzBallz and bourbon: Sazerac shakes up the spirits industry](ae451e55-9166-45c4-95eb-a177ee7857d5.md) · *ft*
 - [The treasures of Istanbul from the water](3257335a-0295-4013-b3bf-2d9b3ee83609.md) · *ft*
 - [Pakistan’s demographic time bomb](487d3e9e-99cc-4a53-bd54-365196e81f5b.md) · *ft*
+- [Transcript: Why the French Revolution was a financial revolution — Part 1](f256f680-29c3-42ef-a376-a4f819ce1089.md) · *ft*
 - [Path to Scottish independence back in spotlight at SNP conference](43b31f27-1c66-4abd-b1b6-44047056da60.md) · *ft*
 - [Power failure — what went wrong with the UK’s energy system?](2d99bcbe-b2d3-4fb4-b181-cca567f516f9.md) · *ft*
 - [US grocery prices poised to climb as soaring fuel costs drive inflation](13929c26-1c01-41b2-b81a-d337fa5c9d27.md) · *ft*
 - [Nostalgia puts Harley-Davidson back in the fast lane](04bda62b-4de2-4cc4-b427-d4b9538e2f7d.md) · *lex*
 - [The battle over the AI-led future of banking has begun](8c6a7595-9403-44f3-81ac-a2e5ceb37459.md) · *technology*
+- [Recipe: a winning way with cabbage](16d1bfb1-8dcb-43bd-b313-a980d89f4284.md) · *ft*
 - [Military briefing: Houthis expose limits of Saudi Arabia’s vast arsenal](afa0a322-ad2a-4d49-aa0e-81f15a01c3a7.md) · *ft*
+- [After ‘Selling Sunset’, can Netflix’s luxury agents sell Dubai too?](6fadf158-93ca-4327-8b72-b3e6189384ef.md) · *ft*
+- [The Nobel Prize is not an exact science](d28b0dec-80a1-4160-8614-9a84917e707a.md) · *ft*
 - [Healey set to pay for Budget giveaways without more borrowing](08b9bbe6-0637-497e-af6d-464dd41e6121.md) · *ft*
+- [Celebrity lawyer accused of participating in ‘outright plunder’ of BHS](24818a5c-64d0-4d6c-a9c0-825156edf43b.md) · *ft*
 - [The global economy’s art of living dangerously](5e6d1d30-0934-4fda-b2c0-27b0d96aeba3.md) · *martin-wolf*
 - [How Ukraine’s data centre strikes have thrown Russia into turmoil](dc21da0b-25b7-402e-8dbe-e7d9f7431b93.md) · *technology*
 - [German prosecutors accuse Ukraine of Nord Stream sabotage](8c3c631c-e37f-4209-aefd-112c4c58020c.md) · *markets*
 - [By going private, Bumble may finally make a good match](eba64db2-1df1-4141-a1c1-724f549fe8ff.md) · *lex*
 - [Top London private school reverses plan to scrap GCSEs](16d4fa95-0532-4461-a7a2-588624202362.md) · *ft*
+- [France’s Marine Le Pen vows ‘trial of strength’ with EU](60d09841-052a-44f3-a8ae-52c38fdbb5ab.md) · *ft*
 - [Move over New York and LA: red states are the new home for art](6a8811f5-18bb-4ee1-97e1-2e931db6972d.md) · *ft*
 - [UK’s Schillings sets up private investigations business with US law firm Clare Locke](42209791-2167-4c4e-81a0-f610a981b745.md) · *ft*
 - [Patrick Drahi’s creditors strike back](cd8b1aaf-abd8-4c75-afb2-11683c675016.md) · *markets*
 - [Gold Fields mounts charm offensive to woo Northern Star investors](3cad49d9-4c88-46bc-bddd-7b237a399a7b.md) · *markets*
 - [Maybe R-star never even existed?](76cd58f0-3a5c-4715-8879-d83c90ab6f2c.md) · *alphaville*
+- [Le Pen casts doubt on future EU funding for Ukraine](45e8941a-9f4d-4186-baec-eef5be5ce495.md) · *martin-wolf*
 - [The rollout of 24-hour* trading](694aa230-fbad-40f2-b2dc-e663f24583d1.md) · *unhedged*
 - [FTAV’s further reading](fa1aae13-a352-47cb-97aa-6667c070f308.md) · *alphaville*
 - [Olympus shares suffer biggest drop since 2011 after FDA warning](dd316a64-cdf8-4bcb-bbc7-81dcb18243e5.md) · *ft*
@@ -62,9 +74,12 @@
 - [Manon review — fruity ode to debauched love touches hearts again](789ef62d-e552-4101-aa55-913c0a880a1e.md) · *ft*
 - [Europe’s defence stocks send a geopolitical distress signal](c5fb2ea9-9a41-416a-90b8-337936ec4971.md) · *lex*
 - [It’s been a bad year for turning lawsuits into earnings](7addd5d0-11d6-4706-bf0b-995084ef7bb6.md) · *alphaville*
+- [Bridge: A fit in two suits means extra tricks are always available](7261775d-0e10-4288-b74b-37d6b3eaf977.md) · *ft*
 - [OpenAI claims employee sent secret device information to Apple](18b65495-9e2a-45d6-be85-7641442ab61a.md) · *technology*
 - [Lufthansa wins battle to buy stake in Portugal’s TAP airline](60a8f4e6-5da4-4f59-b009-baed53215497.md) · *ft*
 - [Global diesel prices set to rise again, warns IEA](b06d00da-9df7-405b-9410-b5485c267397.md) · *markets*
+- [Kristin Scott Thomas is an unwilling matriarch in comic take on The Cherry Orchard — review](e36fa65e-f5e7-4d8b-aa68-4a96c4f5a8e5.md) · *ft*
+- [US inflation jumps to 3.7% as Iran war drives up prices](c1e4c8b1-8fe0-414d-b52f-c74a6d927b3d.md) · *ft*
 - [He linked Saudi Arabia to Silicon Valley. Then OpenAI found a bug wrapped in toilet paper](b71e0dc4-b190-49ec-b000-bd585054ddc8.md) · *technology*
 - [Hot September CPI inflation keeps Fed on course for further tightening](6934f481-b61c-4ab0-8064-a79493702f2c.md) · *ft*
 - [Berkshire Hathaway adds $330mn to stake in tech group Bending Spoons](3f821be4-f137-4cc9-b0b0-b2014f2607c2.md) · *markets*
@@ -77,16 +92,22 @@
 - [Freshfields partners explore carve-out of AI unit worth ‘billions’, leaked emails reveal](64f058ff-c8c2-4e63-bf7f-57c08ce685cb.md) · *technology*
 - [The Book Was Better — the hazards of adapting novels for the screen](47475c60-e5c5-41e6-bff0-6fe245dcddea.md) · *ft*
 - [The aesthetics of quantum computing](f0c877e2-7f9c-4c5a-8b06-e2f9e659fa12.md) · *technology*
+- [Whalefall film review — jaunty update of Jonah needed a little less blubber](4644d0e2-8a31-4826-8786-44159823a336.md) · *ft*
 - [How to do AI well](71a46593-e922-428d-9e62-3827c5bfb8a8.md) · *technology*
+- [Healey’s Budget is a moment he must not miss](9f3713fb-6b0a-41f8-8ccc-b23f2395740e.md) · *ft*
 - [Palantir drops legal case against Sadiq Khan over cancelled £50mn contract](badcd536-6e53-4968-8fea-914ffc3d8d0c.md) · *technology*
 - [Sally Rooney withdraws books from UK sale over support for Palestine Action](9209fd59-386b-4399-a870-0a3451548251.md) · *ft*
 - [London charity trustee leads Iranian propaganda body, tribunal hears](53cc8647-5ba9-4212-8515-8d40258553b9.md) · *ft*
 - [Ministers to launch probe of English mayoral authority led by Ben Houchen](a3621421-bee4-4e96-a5f2-28fa545e6397.md) · *ft*
 - [US chip stocks slide as inflation and AI debt fears unsettle investors](fb258413-e88d-47fe-98c8-f645adaea1e1.md) · *equities*
 - [Perella Weinberg and Piper Sandler abandon merger talks](dadac221-a4dd-4935-897e-7f7faebe8f17.md) · *ft*
+- [Fed’s October Beige Book points to higher inflation](17eaf860-753a-4b0c-8d3c-8c771d735083.md) · *ft*
 - [Kemi Badenoch sounds ‘alarm’ on potential Budget tax raid on banks](2ce6438a-7e9a-4984-9364-655bde5c9bf2.md) · *ft*
 - [FirstFT: Ukraine to resume strikes on Russian refineries, Zelenskyy says](c8511d8c-4889-4b38-bcce-f31044ef5b30.md) · *martin-wolf*
 - [Anthropic tells investors quarterly revenue up nearly 50% to $16.8bn ahead of IPO](11632d03-358c-454b-af95-d06d4072932b.md) · *technology*
 - [OpenAI employee accused of bugging office booked one-way ticket to Saudi Arabia](4d22d333-e51c-4302-991e-444a17fac420.md) · *technology*
+- [FT Crossword: Number 18,506](ce2328a2-8162-48c0-a0fb-8daee680f15d.md) · *ft*
+- [Top UK law firms pull away from smaller rivals in race for profits](d685e248-058e-475c-8dd7-053b491e35ab.md) · *ft*
 - [One in 6 UK disability benefit claimants should not receive cash, says think-tank](e5f80295-1357-4ea3-8074-373e184785c5.md) · *ft*
 - [Tata battle has potential to reshape India Inc](7ac46092-8397-4121-bdac-cf1ff6580054.md) · *ft*
+- [US floats unfreezing some Russian assets to restart Ukraine peace talks](54353d3a-afed-4fec-985a-50f3dfb9be8e.md) · *ft*

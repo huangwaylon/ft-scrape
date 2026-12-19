@@ -1,43 +1,62 @@
 # 2026-11-13
 
-91 articles · [November 2026](../README.md)
+115 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,531](be0caba5-9cee-4028-89e0-a72495d9ce95.md) · *ft*
 - [Nvidia chief Jensen Huang toppled by revelations of extramarital affairs](83474218-387c-4f93-a27b-ffdfee624029.md) · *technology*
+- [Anthropic launches its IPO](ffb584d6-9fff-4b56-b9e5-4aacb7d25be1.md) · *ft*
+- [Letter: As they say: what goes around comes around](b6fda132-c32b-4061-8e87-5cbd866057d1.md) · *ft*
+- [Letter: How universities ensure graduates are employable](57de4eef-de64-47a9-bd9a-d4b703415626.md) · *ft*
 - [Letter: Sweden’s audit exemption didn’t help small companies](3939e840-6cb8-4a0c-be65-1679ecc83f8c.md) · *ft*
 - [Letter: Kureishi’s defiant mirth amid life’s aleatory cruelties](281a80e4-5748-4daa-879c-441114796124.md) · *ft*
+- [Transcript: Bonds, inflation and the Fed. Plus, Nvidia in turmoil](cc2376bf-b43f-47ef-a5d2-239b7ff39982.md) · *ft*
 - [Letter: Accenture’s ‘human error’ claim — a false distinction](a67a4a97-45d4-4780-92db-215b75bcfb4d.md) · *ft*
 - [Letter: COP31 must remember the importance of trade policy](066f891e-4e87-4047-bfc8-c58c531d0739.md) · *ft*
+- [Letter: Security services have chilling effect on UK China watchers](f7f5dd2e-6539-43b7-8de9-c7acd9714cb5.md) · *ft*
 - [Blackstone buys into India’s IIFL](e5b7fb29-2466-4b69-9b4d-63a488c1ef52.md) · *ft*
 - [‘How would you position this?’: The Silicon Valley veterans now steering Nvidia](74e95e42-3f1d-4128-98ef-9ce4c160b077.md) · *technology*
 - [Jensen Huang’s final days at Nvidia](ef8f85a6-e2d7-4d41-b70e-092b2567813a.md) · *technology*
 - [Craft degree closures spark warnings on industry talent pipeline](570128ec-3329-4191-942c-d67db214f741.md) · *ft*
+- [My Favourite Pieces: Simon Cundey’s watches tailored to every occasion](3eb957bd-7836-40d4-8a20-db2e470de6b0.md) · *ft*
+- [Hublot rewinds to before Big Bang to spark watch revival](8a51dfa7-ca4e-4196-9183-c8500e7860e9.md) · *ft*
+- [Reborn London Museum spotlights local jewellery heritage](e7511afe-ee28-43d6-88d4-0b12df4fe9ff.md) · *ft*
 - [UK jewellers target Texas for overseas growth](f1794244-d904-49d1-8ef2-7397248e21a6.md) · *ft*
 - [Museums’ luxury tie-ins on the rise — but with strings attached?](11db0b1a-b9bb-471c-a23e-bb5ade6ce49c.md) · *ft*
 - [Jewellery brands buy in to immersive experiences to nurture young talent](6c603e50-bbeb-400d-bf9f-436a8647db55.md) · *ft*
 - [Ring designs put their finger on London’s cultural mix](e2d0d4b6-837c-45ae-8394-e44b7325b65f.md) · *ft*
 - [Jewellery tradition and innovation fuel Portugal’s push upmarket](3c3528d2-49b8-4e92-bc5d-e3c275a891cf.md) · *ft*
 - [Watchmakers wrestle with influence of AI on buyers](dd653a19-492a-41d1-b459-3a2b7d2f0e86.md) · *technology*
+- [Deconstructed watch: Zenith Chronomaster Solo Sport](9be110ec-b83a-4b7b-b844-1708d1006494.md) · *ft*
+- [The jewellery sister acts building on a creative kinship](c0b96b2f-ee54-413a-b0c5-2bd700b0fe72.md) · *ft*
 - [Rafael Nadal’s second act has time on its side beyond the tennis court](f833126d-c8d5-4fe8-8edc-4d7cf0b58dd6.md) · *ft*
 - [Nscale warns it needs more cash ahead of $35bn IPO](8d5a8642-d0a1-458d-aaa4-c1e7d344fe47.md) · *technology*
 - [Chuck Schumer faces challenge for Senate leadership from rival Democrat](1f0996cf-1f84-42ca-a574-898f8578deb7.md) · *ft*
 - [Nvidia after Jensen Huang](5a3786d4-c5d8-4511-ab62-3339a5297fdb.md) · *ft*
 - [Europe’s AI story. With Philip Lane](715c417d-b8e7-476e-bc66-95acc371987e.md) · *technology*
+- [The biting short stories and stormy love letters of Ingeborg Bachmann](6366399d-2544-4a1d-a62c-d7ddec27a9e9.md) · *ft*
+- [The secret botanicals of Byllis and Butrint, the ‘second Troy’](3db922e0-5b45-45c6-b333-625bcffae29f.md) · *ft*
+- [When kintsugi met Savoy savoir-faire in a chalet renovation . . .](66c20566-b19f-4bb4-9579-1db65659e16e.md) · *ft*
+- [Big Pharma’s race to stop Alzheimer’s before it starts](df3c778f-3a55-45af-a154-94631478120b.md) · *ft*
 - [Swiss defence groups caught by law designed to stop mercenaries](2b6fa5ce-3c14-4fe1-8128-e3f9520e1be5.md) · *ft*
 - [The Alpine crypto ‘wonderland’ forging close ties with Tether](a1bcce14-c326-488f-b736-6e831b0fb6cf.md) · *markets*
 - [Why tech CEOs love black leather jackets](186f48b8-6574-48be-b0f2-3dcbac5dc24d.md) · *ft*
 - [‘Don’t be boring’ — Lauren Santo Domingo talks taste](35e9f313-79c8-45d1-a73c-cf681244456a.md) · *ft*
 - [Lagos literary powerhouse Lola Shoneyin: ‘Nigerianness is bold and fearless with a sense of mischief’](90786eca-a721-4302-8969-6e71e4706d05.md) · *ft*
 - [Business school teaching case study: How to power a data centre](903b4224-9d47-49ee-8534-1161b6c731db.md) · *technology*
+- [Frieze Abu Dhabi 2026](cf088ed0-6a38-4b5f-8282-07456137ea58.md) · *ft*
 - [Man City to be hit with Premier League sanctions next year if appeal fails](a7e0f7f2-d98c-4888-b211-00c1383d1b8c.md) · *ft*
+- [Radie Peat: No Human Tongue Can Tell — folk songs renewed with a dark, dreamy power](edc349d1-a632-4732-948c-0be46eeb058b.md) · *ft*
 - [Eurostar is heading to Antwerp — so should you](ad327230-f1ee-4aa6-b1c1-4278d914eec0.md) · *ft*
 - [Where is Europe’s AI boom?](7ed32b6b-1e32-4046-88b6-f026339bdef4.md) · *technology*
+- [Vanessa Bell & Duncan Grant: Inside Bloomsbury — a dispiriting guide to how not to paint](332a6b84-71f1-499c-810a-e2c0e31d07fd.md) · *ft*
 - [Don’t scoff at the dangers of tokenisation](91e8c6d1-54ab-48b6-a6ad-ea3b8dc3843f.md) · *markets*
 - [How Israel lost America](33b33399-fc3a-4a79-9da3-313a320e3335.md) · *ft*
 - [Burberry beats the luxury slump — by not really being luxury](8507be25-9188-478c-9ea3-6c4f378ba5f6.md) · *lex*
+- [Russia loses almost half a million lives in war on Ukraine](7377e093-d58e-4303-853a-5aa82b6a747e.md) · *ft*
 - [Transcript: Europe’s AI story. With Philip Lane](626624a3-7e41-46e4-9697-fe57a28f8a3e.md) · *ft*
 - [Metro Bank’s sale process shows its dog days are over](b112d8e0-aa59-4771-bc97-c9dd999a98d2.md) · *lex*
 - [Surging British tech sector helps drive UK economy](76fec740-0825-4c6b-a106-1dcdcba36219.md) · *technology*
+- [Transcript: Nvidia after Jensen Huang](ea28e2d1-072e-43e9-981a-e0edb083680f.md) · *ft*
 - [Jensen Huang’s Icarus moment](8d885f43-5277-46e0-a67c-ce94aa820ef1.md) · *technology*
 - [Ukraine talks call for European speaker despite lack of continental consensus](73e518cb-14c5-4012-acea-3a3d01725b1b.md) · *ft*
 - [Microsoft says services experiencing ‘broad recovery’ after global outage](025b2769-bca8-4a74-b9f5-5d7ad7da32c7.md) · *technology*
@@ -57,15 +76,19 @@
 - [Mini Crossword Number 135](3fefaeed-67a7-458d-ac61-2829a940d216.md) · *ft*
 - [Binary Puzzle Number 135](0736a444-c159-49d2-807d-8792daa8685b.md) · *ft*
 - [24 great stocking fillers for less than £100](d9975945-fa5a-4832-8b2b-23be5dc46502.md) · *ft*
+- [Re-energised Atlantic grouping will be swifter than Nato, says UK](2500879f-9849-45e8-8e22-082e9fa53228.md) · *ft*
 - [RedBird explores listing for new AC Milan holding company](3d0d58ba-600f-427c-ab22-553cd8a1dcc8.md) · *ft*
 - [OK who just made $200mn shorting Nvidia ahead of Jensxit?](13c485dc-2d51-4920-bd1f-13a11c79d96c.md) · *alphaville*
 - [FT Weekend Quiz: Blackburn Rovers, agents K and J, and Prince](2df0971a-bc3d-4035-a831-0afc464fd780.md) · *ft*
 - [FT Weekend Quiz solutions](f410f782-83c8-4610-8f15-42c9a84462ce.md) · *ft*
 - [Objects of Desire by Celia Paul — grief, art and the beauty of Venice](f71ea01e-065d-4b1d-b6a5-9d8e336bcbeb.md) · *ft*
+- [Big Sky does not want to be Aspen, OK?](71e9f090-d0f2-423e-9532-e090119464e3.md) · *ft*
 - [The incredible incoherence of COP](43308aa8-f702-456e-92a3-d06c7410e54c.md) · *ft*
 - [FT Weekend Magazine Crossword Number 819](516cf6f6-48f3-4eab-8ce2-34e0917abffa.md) · *ft*
 - [Jensen Huang’s years-long effort to get close to China](3efa9733-fbb4-47c2-83ba-b01e548ef277.md) · *technology*
+- [Moscow tells Europe to pick an envoy if it wants a seat at the table](4c1f5051-94eb-4d20-b154-c45f4538a2a2.md) · *ft*
 - [Ministry of Defence delays decision on £2bn UK military satellite contest](dfc3d313-1e32-4e56-ab1d-fcb7ea51a386.md) · *technology*
+- [Number of ‘maxed out’ Junior Isas tops 100,000 in a year](051da62e-4a30-4996-bebd-1a70dddfa707.md) · *ft*
 - [The Belgian-born economist swept up in India’s Cockroach protests](002074da-f937-420c-a2c3-82b1608d7947.md) · *ft*
 - [Will Jensen Huang sell his $135bn of stock?](7a1ee00c-ddbd-4ae2-8323-e4dc603d7a41.md) · *technology*
 - [Why market timing is a fool’s game (note to self)](603270db-040c-44fb-9b1b-981b0b72de21.md) · *equities*
@@ -84,6 +107,7 @@
 - [Three tremors have shaken AI](8f50369d-725b-40ac-a72a-306e25f9e76f.md) · *ft-view*
 - [Directors’ Deals: Wilmington finance chief trims holding ahead of retirement](c56cf1dc-7323-44d6-9d81-326dea1ed0c2.md) · *ft*
 - [Tiny London quant fund emerges as one of the UK’s biggest corporate taxpayers](8e394812-5940-4187-8cbf-6cd597fb314c.md) · *ft*
+- [Stockpickers: Fuller, Smith & Turner, Dialight, Vodafone](53df66de-ca12-4e1e-9e27-3d54c6f8dbc1.md) · *ft*
 - [Reform UK pays for Nigel Farage’s security despite £5mn gift](a088c380-216e-4fc3-8b76-483504fd18c2.md) · *ft*
 - [Microsoft outage exposes global reliance on core tech providers](f385935b-2bb4-4e34-8127-16517e8ceecb.md) · *technology*
 - [US securities watchdog plans to loosen rules for executive pay disclosure](de634392-47bd-4a21-938a-77620aeb3d17.md) · *markets*

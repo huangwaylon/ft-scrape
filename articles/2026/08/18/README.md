@@ -1,6 +1,6 @@
 # 2026-08-18
 
-68 articles · [August 2026](../README.md)
+85 articles · [August 2026](../README.md)
 
 - [BHP’s copper profits outstrip iron ore for first time](e432e2a8-70ff-4181-9b38-b7b180d6bb34.md) · *markets*
 - [Crisis as Europe faces unprecedented drought](41e86171-5378-4479-962f-1411573a368b.md) · *ft*
@@ -12,19 +12,26 @@
 - [Letter: Cat flap comeback](8f4c66bb-e35a-4f51-81b6-6966f762b5a1.md) · *ft*
 - [Letter: Leisure time — we differ so much from the ancients](73744d63-fae5-4718-bb85-9e93f31dd778.md) · *ft*
 - [Letter: Central bank gold repatriation has its own logic](1f91521d-b318-4a15-9670-d20338de4d2c.md) · *ft*
+- [Airlines in stand-off over cutting ticket prices](96878d74-1eed-4bb8-844c-e917d5f3dec1.md) · *ft*
+- [School shootings reveal simmering discontent of Turkish youth](87791f55-f08a-49c7-a5d9-ab6c6f5ee54a.md) · *ft*
 - [‘Not worth the squeeze’: global private equity makes zero deals in China](55cb2786-c7ef-438e-8830-c3dc2c1452ce.md) · *markets*
 - [Apple’s $100bn services business starts to feel the cost of antitrust attacks](e5533f32-e4c2-4ce1-9d2e-a831e96546b4.md) · *markets*
+- [Countries urged to spend billions more to stop animal diseases spilling into humans](4deb626f-df26-4ea3-a654-540855fef0b0.md) · *ft*
+- [John Berger: the radical who taught us to see art anew](03806ccc-053c-44b2-aca3-80d2d342194c.md) · *ft*
 - [Big Pharma warns Germany’s attempts to curb drug prices will backfire](8891d59f-f4e0-4f81-bfae-b686cd1c4d98.md) · *ft*
 - [Nigella Lawson: the beauty favourites that simplify life](91bf5cf2-a1dc-4376-a7ec-6b0a3f72a017.md) · *ft*
 - [The German far right’s Maga problem](f12c330e-bed7-4f9d-9b37-c301ffd78b03.md) · *ft*
 - [10 of the best health and fitness trackers](012d02da-e077-4904-ac34-f280f7af1154.md) · *technology*
+- [Airlines in ‘stand-off’ over price cuts as jet fuel costs ease](9d8f4215-4d19-43df-ab81-b9f8adb057c8.md) · *ft*
 - [The mansion block converts seduced by the joys of ‘lateral living’](975703b3-c52e-4e22-9599-027c0a9a6904.md) · *ft*
 - [EU defence executives are no longer as safe as they were](3ed7fb42-2402-4439-a76d-081d9c084c64.md) · *ft*
 - [Short sellers reap $2bn profit as modular nuclear reactor stocks tumble](a2f0e0f8-9350-4124-af77-62219e77e777.md) · *equities*
 - [Libya seeks up to $40bn to develop oil resources](71541304-d965-415d-82a3-387775cdb773.md) · *markets*
+- [Chris Hohn’s hedge fund TCI bets on Italian luxury hotels](351cf8e1-cdef-46a9-ac32-b2e76c72ed1a.md) · *ft*
 - [Counterfeiting claims threaten to take the shine off Shein](7b319af2-ed25-4d0b-8754-a613a8ab19e8.md) · *lex*
 - [Europe still needs forward guidance — but not as a straitjacket](770c003e-17bc-4bf5-8f5a-3f45a4f15c36.md) · *ft*
 - [AI hasn’t gone rogue. It’s worse than that](a9947be4-5c0c-47ee-acae-a2aeaf01a0a0.md) · *technology*
+- [Can canned cocktails revive the booze business?](cf29e18e-c4d8-4a27-b7c7-3cf56d6eccf2.md) · *ft*
 - [Anthony Hopkins turns composer with the cinematic album Life Is a Dream](806f1704-0150-4c05-ba59-442898e21a66.md) · *ft*
 - [Trump ballroom official held quiet Kremlin talks](d88a8878-425d-4225-bda4-576c6c42734e.md) · *ft*
 - [Why eyewear stores are taking over London’s high streets](4fcd8647-e3ba-4cd8-8dc0-4b0ff473cf39.md) · *ft*
@@ -42,19 +49,28 @@
 - [You have ONE more chance to win our charts quiz champion T-shirt because the prize will soon be this hat](4cfc3208-b7cb-415c-8648-0f97d92e8527.md) · *alphaville*
 - [UK employers shed jobs as labour market weakens further](1e9a7365-ee1f-489c-9dea-39a6fc33837b.md) · *ft*
 - [Mike Ashley’s Frasers lifts stake in Hugo Boss to 48%](13b9ac91-e7f2-4d70-b302-93f6b7b4c26a.md) · *ft*
+- [UK pay weakness allays fears of second-round inflation effects](3b211986-f6ea-47f9-8b7c-b58f261ad483.md) · *ft*
 - [Labour has no good options on prisons](bfc3fbe6-7bd8-41d5-b185-0865cf22ae95.md) · *ft*
 - [US chip stocks slide as government borrowing costs hit multiyear highs](61354e68-c4ba-4716-b849-b332608c8c65.md) · *equities*
 - [Bridge: Comprehension of high-level bid gets partnership to optimum contract](fe3e884a-dc34-4378-b648-9f6616b2e36d.md) · *ft*
+- [The beautiful history of fashion buttons](45d275c7-6c73-417a-986f-b94ff4b0da19.md) · *ft*
+- [Russia warns UK of ‘consequences’ over Ukraine’s use of British-made drones](3a96c015-2c9f-4897-97ea-d3f13571aa71.md) · *ft*
 - [AI phobia is America’s new consensus](7d5f7e30-88de-4dcb-9fd5-f41a4ff03804.md) · *technology*
 - [OpenAI limits teens to dedicated version of ChatGPT promising more safeguards](9eccad94-56f5-4adf-aa61-c39e2e542226.md) · *technology*
 - [Buried review — Michael Sheen turns investigative journalist in gripping story of toxic waste in Wales](abe01bc0-e966-4b4a-89c3-18d36ef16462.md) · *ft*
+- [Lanterns TV review — DC finds depth in this grown-up portrait of the nation](1545f032-6d40-448b-b986-203631a2eff8.md) · *ft*
 - [Life of M by Rachel Cusk — ‘no cruelty, no book’](7ac19d23-38c8-4e38-8f6a-e21000fac5a0.md) · *ft*
+- [The UK Treasury can’t avoid the Bank of England’s losses](be40ad57-a847-43a3-8ade-9282914b965e.md) · *ft*
+- [Reform UK suspends Tory defector Tim Montgomerie after criticism of Nigel Farage](4e58775a-4c71-4945-895a-5dc31306ddd6.md) · *ft*
 - [Forget the bond rout, fund managers are in party mode](e57f1e66-578e-42c9-8e59-37fe05067032.md) · *alphaville*
 - [Klarna overhauls leadership as it targets US banking licence](811850d2-01c9-4ea5-8af8-86b22c41a284.md) · *markets*
 - [Here’s Apollo’s big First Brands short presentation](01165fdb-4957-45de-b612-85fac4836220.md) · *alphaville*
 - [Canada makes final attempt to avoid US tariffs on $20bn of goods](09e23587-1b06-45b3-ad19-1e5d1ec9d7de.md) · *ft*
+- [Disney sues Trump administration over ‘retaliatory’ ABC licence review](c61e12bb-2ff1-4862-9217-38bdada90ecc.md) · *ft*
+- [Signature Group founder banned as company director for five years](f30010b5-a702-4fdd-914e-44c69d37814a.md) · *ft*
 - [Diageo sheds 2,000 staff as CEO Dave Lewis kicks off restructuring](d6ab2bb1-fb3e-4a5f-afce-891a333ae86f.md) · *ft*
 - [Andy Burnham hails shake-up of bus services in West Midlands](a5b733dd-b369-489e-877d-6b16f6d5aa27.md) · *ft*
+- [Israeli strikes on Syrian air base criticised by US and Turkey](90c16b57-5ea6-4cce-b4d5-5f537a79da47.md) · *ft*
 - [Can Burnham save Britain’s high streets?](ca2a00fc-5af0-49c1-aae9-8a04c546a836.md) · *ft-view*
 - [Confessions of an eclipse addict](15fdad31-629e-4629-a1e4-5efd645b4529.md) · *ft*
 - [Barbie box office smash isn’t yet a boon for Mattel](b1042a5b-23b6-49c6-a5b3-c36db59703e8.md) · *lex*
@@ -67,6 +83,7 @@
 - [OpenAI says it will expand monitoring of model testing after hacking incident](556e36dd-24b0-4601-bbbb-1ee5ba86eb2c.md) · *technology*
 - [UAE suspends trade with Iran after saying it fired missiles at Gulf state](8dbbeb9a-290a-4edd-b731-44ce3e31ecf5.md) · *ft*
 - [Mark Walter sought loan from Apollo backed by Lakers stake](59c06284-d1fd-4223-8e70-e68956b219da.md) · *markets*
+- [FirstFT: Iran weighs Europe strikes if US restarts war](b2d9e5a2-22ce-4267-98b0-62ab78906509.md) · *ft*
 - [London’s clean air zone linked to improvement in children’s lung health](d801e26b-6e5b-42ca-bfdd-bd9d8a1aa3f9.md) · *ft*
 - [Donald Trump says deal reached with Canada and pauses tariffs](8a256a34-5e8d-459a-80a3-78ba6aa121af.md) · *markets*
 - [FT Crossword: Number 18,456](dfc53757-683b-4b85-8b0f-0e6f357220b2.md) · *ft*

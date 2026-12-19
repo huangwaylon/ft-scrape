@@ -1,18 +1,29 @@
 # 2026-09-11
 
-96 articles · [September 2026](../README.md)
+115 articles · [September 2026](../README.md)
 
 - [Correction: S&P rules](bf82586b-172c-4ec4-9494-206ab03489c8.md) · *ft*
 - [Letter: Northern Europe taxes retail portfolios differently](d54eda70-7583-4cd2-98eb-a28671367fab.md) · *ft*
+- [Letter: In revolutionary Belgium, ‘statist’ was a compliment](f0e67bf0-7002-4dbe-aae4-6332a616377e.md) · *ft*
+- [Letter: UK’s frontier AI strategy is aimed at the wrong target](4b539e79-5e6e-403f-b2be-8691cfc7e299.md) · *ft*
+- [Letter: The problem with Gates’s ‘nature reserves’ framing](5ebe2689-41e6-49d2-925e-adb4c5ecd220.md) · *ft*
+- [Letter: An FT column that invites readers on to the yoga mat](e7d0f209-9cec-4064-9510-006a28fbbe12.md) · *ft*
 - [Letter: Satellite proliferation risks a ‘tragedy of the commons’](86cff866-08ec-46f5-a0e7-c2b59da9213e.md) · *ft*
 - [Letter: What you need to know to understand Trump](3e201cc2-9666-49d0-b7e7-76a0719ddb9d.md) · *ft*
+- [Letter: The irony of Bessent’s bravado to take on bond markets](ea36eafc-0cfa-4d01-8129-ecea9fad2fb9.md) · *ft*
 - [India’s Adani bids for foreign airports](aacd46fb-0316-4638-a40c-dc2a80d80d78.md) · *ft*
 - [Jane Street becomes leading block trader in Asia after Segantii demise](a2dcd05d-2bcd-40a4-adc6-cbbff016222f.md) · *ft*
+- [How China is extending its legal reach abroad to fight US sanctions](87bf1a74-29f1-419e-a0d9-504c1c54b6a6.md) · *ft*
 - [How to fix the finances of Gen Z](1383c600-41ad-452a-bb5e-d51d1bb202e2.md) · *ft*
 - [Will US debt burst the AI bubble? With Ruchir Sharma](ae62ee2d-386e-4a5f-9756-ff5333c4e92c.md) · *technology*
+- [Oil hits $108 ahead of Iran’s meeting with Gulf states](d1dd315f-0c77-410a-927d-9562e38b59f4.md) · *ft*
 - [Europe’s difficult choices on AI](f054f927-b512-452a-b494-ea53f5ac1079.md) · *technology*
+- [A different kind of autumn colour? Try crocuses and colchicums](eaa8746c-a256-4409-8d74-f5ae85745712.md) · *ft*
 - [UK universities fail to win over Reform](a314f95f-38d5-4d67-9045-7ad9d87954d2.md) · *ft*
 - [America remembers: twenty-five years after 9/11](bbdad57e-bd57-4c75-98b8-12fca7cbd268.md) · *ft*
+- [Fashion’s fearless force: Anja Rubik in Naples](5d57597d-5b9b-4ed6-bc72-a8a9a383d25a.md) · *ft*
+- [Seven designers’ top picks from the Fine Arts Paris fair](c88bea6a-6032-49c1-9fb1-e2180a697219.md) · *ft*
+- [UK canned ‘mackerel’ now contains no mackerel](980adf6d-27fc-47fb-b812-b468ea90e15f.md) · *ft*
 - [Our family ‘coolcation’ in Sweden’s Arctic north](341ce111-647e-4e5b-952f-9e5d237a1572.md) · *ft*
 - [Poems of hope and resilience by Wendell Berry and Ada Limón](69ae2882-ef74-465c-bd0b-3bf1133c2adb.md) · *ft*
 - [Sanctions loophole lets UK insurer cover tankers carrying Russian gas](403933ff-4c4b-4809-b863-d61d0e061729.md) · *ft*
@@ -20,6 +31,7 @@
 - [As Hollywood stars stay away, Venice lets the darkness in](8fb58105-d0b3-4ca6-97f3-74bdf5928556.md) · *ft*
 - [Why Warsh is starting to bite back](98bfd632-8778-4c48-97a0-ef78b11299cc.md) · *gillian-tett*
 - [The cocktail hour: a drinker’s case for a proper ritual](5ee8b9fa-8d1a-42e3-90c2-6e1c74535611.md) · *ft*
+- [Insurers Zurich and Allianz have exposure linked to Radiant World](595b3b7e-1b6d-4fc2-99fa-8383c313b1eb.md) · *ft*
 - [Iran war forces Dubai to plan underground fuel tanks for new airport](918858ee-e771-4448-8fad-cfaf808c7011.md) · *ft*
 - [Youth unemployment plan will not fix Burnham’s Budget, says Milburn](ad97a760-6ce9-4f96-bfd0-1d6921fdcbd0.md) · *ft*
 - [First-time buyers load up on mortgage debt after change in lending rules](3c6c225c-10d5-45b4-ad38-baacadcacad9.md) · *ft*
@@ -32,6 +44,7 @@
 - [Bond markets stabilise after global sell-off](2c9ce5b0-32ae-4460-aa89-9c80eb05ee41.md) · *markets*
 - [Transcript: Will US debt burst the AI bubble? With Ruchir Sharma](2980df94-8968-48b5-89f8-05ffaed20a7b.md) · *ft*
 - [Transcript: Oil hits $108 ahead of Iran’s meeting with Gulf states](6f54f6d9-1a94-4f66-8b85-666fc64341bd.md) · *ft*
+- [Trump-Vance’s US midterm pitch: vote Republican or live with the ‘lunatics’](b1b44515-1825-4164-ac83-659a74c9f553.md) · *ft*
 - [Transcript: Oil, yen and egonomics](94bf3599-080e-4f3a-a7d9-10d6ec5f758b.md) · *ft*
 - [How big is the open-model threat to AI hyperscalers?](48588acb-8026-4c8e-aac7-8b5588294dbf.md) · *alphaville*
 - [Macron shoots for the moon with pitch to Europe’s struggling space sector](819e34f5-7ba7-4cb3-942f-012d5fc501ce.md) · *ft*
@@ -42,6 +55,7 @@
 - [US diesel hits record $6 a gallon on Iran supply shock](ebfa69a3-323b-450d-8bfd-0b12e01d2a5b.md) · *markets*
 - [Artist Quentin Jones’s Brooklyn brownstone is her biggest collage yet](a764ded7-cbbd-4efb-a6f0-dde60aa1c321.md) · *ft*
 - [Citadel hands international equities leadership to Elliott veteran Nabeel Bhanji](41fb2ff1-fb84-4ae4-8668-59d46842dcdb.md) · *markets*
+- [Vladimir Putin given friendly reception at India Brics summit](d8127be2-633e-415d-8e5f-82981ad551d4.md) · *ft*
 - [The HTSI women’s AW26 fashion special](67be9e3d-064e-408d-ba8f-41335edfe86e.md) · *ft*
 - [Celia Birtwell on Hockney, Carmen rollers and the feathers of Moulin Rouge](f1333f1c-a459-4992-8681-996c7727a981.md) · *ft*
 - [The perfect impracticality of the ‘wow’ shoe](95717e6f-2cc0-4d25-856d-2817008806ac.md) · *ft*
@@ -69,6 +83,7 @@
 - [Soho House founder Nick Jones: ‘We were never trying to be exclusive’](fb4dec4d-8c25-4ba6-bdc9-d993739ca986.md) · *ft*
 - [The day Warren Buffett saved Salomon Brothers](03686827-1e80-4796-90ad-8e2d5318c0a5.md) · *alphaville*
 - [France’s debt interest bill to jump 25% this year](d470e9dd-760c-46ae-93ec-014b59160b37.md) · *markets*
+- [When Vampire Weekend met Haruomi Hosono](d0416c73-d9c7-4c11-8fb0-e5b255a97330.md) · *ft*
 - [FT Weekend Quiz solutions](6c3e33ac-9e38-4409-9c45-3b7a919b86e2.md) · *ft*
 - [FT Weekend Quiz: Jennie Jerome’s cocktail, Jordan Belfort and Nicola Peltz](633a725e-34f0-4bec-885f-2231dabaa992.md) · *ft*
 - [FT Weekend Magazine Crossword Number 810](570781ea-c0fa-442b-b27a-2b43de2c39c0.md) · *ft*
@@ -77,9 +92,12 @@
 - [Claude thinks I’m an investment dunce](970b007d-3ce9-452a-bba7-f0163be0522f.md) · *markets*
 - [Reader callout: What is the outlook for buy-to-let investors?](f08d9848-ca55-4e39-af14-91e770d39a5d.md) · *ft*
 - [18 buys for frill seekers](b4d887bc-28bf-4f8c-ae1f-b13fe43d96af.md) · *ft*
+- [Will Burnham grasp the urgent need to defend the UK?](780d08a9-1ae9-4d36-94e6-a7e2e38b1314.md) · *ft*
+- [The AfD won’t stop with Saxony-Anhalt](4e1c7760-b716-47a9-bc08-064d13b936df.md) · *ft*
 - [What we still haven’t learnt from 9/11](686b06a7-a041-49dc-88b1-2607a3ba8e11.md) · *technology*
 - [Higher than expected core CPI gives Fed enough to tighten](25102821-d86d-4ef0-a858-903e270df3f9.md) · *ft*
 - [Bond trouble](ce0606e7-3b6c-4475-a5c4-71d70e54383c.md) · *ft*
+- [How both sides lost after 9/11](d7f197dd-a39a-43dc-a2f9-6204c5876e76.md) · *ft*
 - [Monetary Policy Radar preview: BoE’s September meeting](cf77ca45-6e16-4232-836b-714293619822.md) · *ft*
 - [Why the AI race has its creators fearing human extinction](b7fe0fe0-0463-4f55-9590-0a7d08d8fe66.md) · *technology*
 - [Military jet triggered UK’s latest air traffic meltdown](e070149c-70a4-41ee-a829-0630abb2ce35.md) · *ft*
@@ -95,6 +113,7 @@
 - [Court strikes down Trump administration order keeping Michigan coal plant open](6d760b53-15ea-432c-961e-e28a7f712def.md) · *ft*
 - [Early SpaceX investor Atreides hires co-CIO of Lone Pine](282a7b82-49b1-48ce-b645-737da2ff093a.md) · *markets*
 - [Transcript: AI — Is Britain prepared?](036518d8-9cde-4ccf-8a50-a3695440bc28.md) · *ft*
+- [Reform UK receives two record £36mn donations](936ac952-43a6-44d5-be69-afa344e042f5.md) · *ft*
 - [FT Crossword: Number 18,478](44ad7b3b-f7b9-4a96-93cd-b8afc9d19049.md) · *ft*
 - [FT Crossword: Polymath number 1,404](1c1561df-6d23-498e-8aad-04561dad1ea5.md) · *ft*
 - [Larry Ellison to sell up to $7.5bn worth of Oracle stock](25b1abb0-790f-4315-9b0c-530d959a086f.md) · *markets*

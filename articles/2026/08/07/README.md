@@ -1,6 +1,6 @@
 # 2026-08-07
 
-88 articles · [August 2026](../README.md)
+92 articles · [August 2026](../README.md)
 
 - [US euro sale to prop up yen blindsided ECB](d9922d0b-51a0-48be-811b-42e08f90985a.md) · *markets*
 - [Letter: Age gives you the licence to say what you don’t like](3b8abb04-c721-4925-84e4-1a6f642ad771.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: It’s not just the number of non-doms who quit Britain](334f1026-0446-444f-987b-3913f4e41fb4.md) · *ft*
 - [Letter: Who underwrites the risk when AI agents go rogue?](2903d437-061c-46a5-b54b-702ab0029412.md) · *ft*
 - [Letter: Expect a hybrid world in capital markets in the future](2d8ceea7-0de6-48a3-8972-c3c581fd00ba.md) · *ft*
+- [Letter: Putting a value on Adidas’ World Cup ad spend](c711c212-3df6-4229-9950-b2fe03a7ebf2.md) · *ft*
 - [Letter: EU carbon pricing rules need to cover all aviation emissions](48688123-662d-477f-b880-a7a1e5976514.md) · *ft*
 - [Why Narendra Modi’s economic model is not working for India’s youth](8ada381f-e1ff-4f29-9468-1edb138c5cc9.md) · *ft*
 - [Airtel to list its $10bn Africa finance business in London](3029a861-8d61-4939-a49d-2b4c05dab64b.md) · *ft*
@@ -16,6 +17,7 @@
 - [Crude retreats but fuel prices stay high](3cc7771b-4e79-4027-8d1a-e62bdafdf95c.md) · *ft*
 - [How to break China’s chokehold on rare earths](9c2304a5-a027-4819-8bc3-02118748d692.md) · *ft*
 - [Rome airport aims to expand before 2033 anniversary of Christ’s death](f9c5de60-7639-42de-bb65-ad0d48bae771.md) · *ft*
+- [Peter Frankopan on Antarctica: a voyage to the pristine edge of the world](eeb511a9-0cca-48fc-90e7-94c119bdf01d.md) · *ft*
 - [El Niño threatens to disrupt the world’s most-traded commodities](7c35f5dd-7c40-4748-a103-f47ab44c858d.md) · *markets*
 - [The Argentine ranch where tech CEOs plan to ride out the apocalypse](0e9c3c2e-1d67-4b70-981b-73bcdf409a6c.md) · *ft*
 - [The serenity of an Italian masterpiece](8445fbb7-ee84-4521-8b47-e1f266583423.md) · *ft*
@@ -35,6 +37,7 @@
 - [Yen intervention illustrates the dangers of monetary experiments](daec1a03-d1a2-4f17-8dda-ede4140a88c2.md) · *markets*
 - [‘It’s now or never.’ Is the EU serious about letting in new members?](f8fc56ba-7088-4f73-87c1-13b11eee80ec.md) · *ft*
 - [Britain’s incoming CEOs enjoy the ‘new boss bounce’](4a99c7bd-6da4-4a07-915b-e0e889e8c73d.md) · *lex*
+- [‘I’ll support him all the way’: Clacton voters rally to Nigel Farage despite heightened scrutiny](8e481c49-b95b-442b-a88a-f0cc402b1bf9.md) · *ft*
 - [Big Law’s new private equity era](9387ed2c-837a-4ea1-8d5f-180513292c9a.md) · *markets*
 - [Transcript: Crude retreats but fuel prices stay high](eba9a82b-7474-43d9-adaa-a34cf68ca80f.md) · *ft*
 - [Revisiting our estimates for Japan’s neutral rate](6bbddd45-5f39-4140-8218-66b66b7d08a6.md) · *ft*
@@ -87,6 +90,7 @@
 - [Burnham’s UK tour to focus on cutting cost of living and helping high streets](cf508e70-5bc2-495e-8b9b-21f15e60ad58.md) · *ft*
 - [Reform UK’s Nigel Farage and Richard Tice sue NCA over alleged banking leaks](1973ce2a-1afc-4333-963b-34eeda07233a.md) · *ft*
 - [Spain reinstates border controls on Italy as tensions rise over migrants](f3050d94-6b78-4cf2-8b07-cf8903aacc7f.md) · *ft*
+- [Widdecombe murder probe reopens inquiry into attempted burglary at Farage’s house](798623be-8da1-490d-9494-11b3d5f58ac8.md) · *ft*
 - [FT Crossword: Number 18,447](d0a1a73e-a77f-453d-a6c4-63d2c8cd342f.md) · *ft*
 - [Moonshot shake-up seeks to win Beijing nod for stock market debut](9c0d4f0d-d2c6-4189-b4bb-200d17a4720f.md) · *technology*
 - [FT Crossword: Polymath number 1,399](5454657c-b88b-4fae-9d4b-1ae754f1081e.md) · *ft*

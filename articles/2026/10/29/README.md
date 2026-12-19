@@ -1,8 +1,9 @@
 # 2026-10-29
 
-105 articles · [October 2026](../README.md)
+132 articles · [October 2026](../README.md)
 
 - [Debt woes throttle European commercial property market](b63e7df7-b135-42ed-98ce-417802cd935f.md) · *ft*
+- [Flávio Bolsonaro claims fraud in Brazil’s presidential election](040c71ac-cef9-46b6-9ca1-aeaa01420d64.md) · *ft*
 - [UK chancellor John Healey unveils Budget](35b483bb-8eff-4809-8104-e56363048bd9.md) · *ft*
 - [Letter: Why your Greenhouse Gas Protocol story is important](c25d09eb-13b4-445a-bdec-b211abaeddae.md) · *ft*
 - [Letter: Who benefits from the negative image AI now has?](7483aa6b-265d-4bff-aec2-f744809f7eab.md) · *ft*
@@ -12,6 +13,7 @@
 - [US tech stocks fall after earnings fuel AI spending concerns](1639620b-99e7-47ed-8484-49646816489e.md) · *markets*
 - [The winners and losers in the UK Budget](d43884af-cf02-4be0-a7e6-a2bf332e45ac.md) · *ft*
 - [Can Netanyahu hold on to power?](e0625986-8b93-423e-a703-c221c1dbd47a.md) · *ft*
+- [How to feel at home in a changing climate](6b71a854-3981-4f34-aab9-cf8472dd5f92.md) · *ft*
 - [Molecular voyages of discovery in the world of perfume](487ada59-abc8-4bfc-b495-4ed4bdbf043a.md) · *ft*
 - [Will digital technology strike the right chord with musicians?](4836eaaa-dfd3-412e-a3c8-7c11b38f28e4.md) · *technology*
 - [Venezuela’s oil revival threatened by worker shortage](971f0314-d554-4dd5-8af9-ba042fe19662.md) · *markets*
@@ -21,8 +23,10 @@
 - [Why Ghana’s Ananse tales have a story for us all about AI and creativity](b6bd02fe-d72f-45e4-8289-2f0539caadf0.md) · *technology*
 - [Museums urged to boost sensory experiences for blind visitors](a8549f8c-7ac3-4504-b107-ca7a1498e1d9.md) · *technology*
 - [‘They are an act of resistance’ — Tacita Dean on the works of Arte Povera artist Marisa Merz](015e6d94-b028-45ef-a4bd-4cbcdf52986f.md) · *ft*
+- [Europe in a time of crisis — can the EU unite a fracturing continent?](a7edc935-51b1-4f05-b41e-63fd8514538e.md) · *ft*
 - [Postcard from Maui: a bucket-list trip for cyclists who like an uphill struggle](863cf95d-d99d-4495-8f97-af3790b7e067.md) · *ft*
 - [The bid to reverse Europe’s big immigration experiment](59e2c942-df87-4b17-a9d1-e3956f37b45f.md) · *ft*
+- [Brookfield invested in Mayfair members’ club months before forced closure](806e5fd7-8137-41a0-ad49-d9daf1768ad0.md) · *ft*
 - [Copper’s AI-fuelled boom gets a reality check](6b5b96f5-0d2a-4161-911f-71dda46ccb9d.md) · *markets*
 - [This tent takes camping to another level](353e84cb-a9e3-4754-9a51-02965e9ddc1c.md) · *ft*
 - [Private equity grows up](b36c5561-b601-48f4-bdbc-9a2227a958fa.md) · *markets*
@@ -36,19 +40,31 @@
 - [FTAV’s further reading](580fd746-85a1-42a8-801c-5fd1993d228c.md) · *alphaville*
 - [The Fed plays for time (but doesn’t have much)](65d84258-7b04-4064-ab76-6610bd522d65.md) · *unhedged*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](155ffbb1-0372-44c5-9e30-d7705de2c355.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](1cd29d33-b3f3-4beb-907e-0fe3b46b1d3a.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](33043fa3-2fe6-4770-a9db-b2a8e7f4358a.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](359cad45-de58-4944-b532-d14e332ea8bd.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3bd75bf0-4c69-452b-87c2-e9b5649ee65c.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3cac7073-faae-4805-a2f1-99f9c9c12114.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3cca5aba-84b7-4718-aa01-30248f24c3ac.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](465d5c8e-2e97-42e8-b16d-854e3f96bbfa.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](54f99786-c8ff-4d90-9750-d7c16c790ad0.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](55c2d3e2-25ac-4ae5-81f0-5ae18a452f95.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](581f0e97-cea7-44b2-9925-ec19f4bba079.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](5874caa0-1055-4c75-abf6-5cf26dbed999.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](5cb1c35b-b493-466b-a895-d7192363af84.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](6bc5379c-1330-4cf3-adf2-267e11725515.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](739062fa-0bf7-45d0-a1a3-3d49e7ff4278.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](a7768152-ec37-4118-94cc-63053dfc0db6.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](b16125cf-705e-4919-be66-2697ed91c9b8.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](b41fa7d3-3a94-476a-a524-043d420c7aee.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](bd296573-16df-4f17-939c-b2065f872512.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](c58207cc-d90b-4eef-90cc-a80a92ebae4e.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](c769b49f-7ecd-49ae-b363-dbfec5255e32.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](cb9cc394-27a7-4e31-9fbc-fa2cb932dc74.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](e134b8d6-0b04-461f-b3d7-5b4674305205.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](f169fb77-95c4-4545-861a-75a53313c261.md) · *ft*
 - [Hong Kong leader apologises for fire that killed 168 people](7f8eb778-80bc-446a-8e03-4c694bca2240.md) · *ft*
+- [Volkswagen warns mounting losses threaten its ability to compete](9ab04dab-9e44-44bc-a8d7-8e888a0cd474.md) · *ft*
 - [Lloyds profits surge as UK hits banks with higher tax](6504f32a-5641-410c-9733-955669027cbd.md) · *ft*
 - [European oil majors lift buybacks as Iran war drives bumper profits](5ded8d57-46f5-406c-a4ce-e58415b8d4ad.md) · *equities*
 - [Alphabet spells out more AI capex, China+1 doesn’t add up](f499d3e6-dca1-4595-9fdf-8479122ca412.md) · *technology*
@@ -57,9 +73,12 @@
 - [Any stock dips after the midterms are likely to be opportunities](e48bfc16-c7ab-4185-bb61-44491830a5cb.md) · *equities*
 - [Christine Lagarde to step down as ECB president in February](b9294b91-0eee-413b-bdde-0569f48539b9.md) · *ft*
 - [Polymarket’s Swiss Tony returns](463865ad-6725-40a7-b394-5cd9ba60bb7d.md) · *alphaville*
+- [How to spook it . . . an HTSI Halloween special](e825b0bf-e510-4d80-869a-b1578e61264d.md) · *ft*
 - [Rosebank is needed for UK energy security](c09fe386-ea9d-4ee6-8f57-b5b9b7744934.md) · *markets*
 - [How corruption became a top voter issue in the US midterms](2cd96df5-1725-4438-bd86-2b5c97f0f9e7.md) · *ft*
 - [How ‘workfluencers’ became the new buttoned-up breed of content creator](4303c519-5e3b-4eeb-9871-d6a2845ac564.md) · *technology*
+- [Europe’s strange inability to put its money to work](36e6b7b6-b7f5-47e9-8b29-0158fdbe83eb.md) · *ft*
+- [Eli Lilly profits surge on demand for weight-loss drugs](5a3eaa0a-c903-4d41-bc7c-c3e5b8ef773c.md) · *ft*
 - [Xi Jinping elevates general who led purge of China’s military](995c849c-b4db-4e24-964c-b269a3aeb741.md) · *ft*
 - [Can I change my divorce settlement after my ex-partner’s inheritance?](20bf4397-8f61-46c7-bd4d-234a435a7846.md) · *ft*
 - [DoorDash to acquire Instacart for $17bn](d84d7db1-d18d-49ce-9f60-e42c07a3d67a.md) · *technology*
@@ -71,23 +90,29 @@
 - [The AI Shift: How is AI changing the way FT data reporters work?](1cc2516d-b718-4e2c-a3b2-1f8bd8acce01.md) · *technology*
 - [US economy beats forecasts to grow at 3.4% rate in third quarter](f2de9f3c-3290-4e87-bbc2-55430025f2ab.md) · *technology*
 - [Housebuilding is the best way to address the UK’s cost of living crisis](00308644-7de4-4a22-bd27-cbeb3ddd11ca.md) · *ft*
+- [US politicians are blasting airwaves with election ads. Voters are ‘over’ it](a98b8eb6-4b54-4a9f-8e79-9dcfb5257a46.md) · *ft*
+- [Middlemarch theatre review — RSC adaptation skilfully slices through George Eliot’s beloved novel](f0f3b1ff-b381-402b-aeaf-f0dfc4411979.md) · *ft*
 - [Peter Wright’s Swan Lake still sparkles after 45 years](aa1694fb-ab96-4efa-a3e5-dca6809c4e63.md) · *ft*
+- [Netanyahu’s party claims election ‘stolen’ by ‘foreign entities’](f66a684c-4073-4cf8-b5b8-8851c72e8bc0.md) · *ft*
 - [ECB holds rates as Lagarde announces early departure](c7c8c7b4-eab7-4ffc-a6bf-f4f79358aa00.md) · *ft*
 - [South Africa blocks anti-foreigner protests ahead of elections](53b633ac-e7ac-4d22-80bf-0fdeb1311562.md) · *ft*
 - [Reader callout: Has IVF treatment hit your finances?](2491fdd1-db4d-4208-b136-c0b67cbeb660.md) · *ft*
 - [Strong US inflation and growth will keep Fed on a tightening path](2afe7f73-4717-4e26-8257-317f637738b4.md) · *ft*
 - [Palantir shareholders want to know when they’ll get their money back](fbca8eb0-76ef-4e0e-bcc9-c45c8f7d1311.md) · *alphaville*
+- [Ask an Expert with Edward Luce and Rana Foroohar — How will the midterm results change US politics?](01048d5b-9886-4247-b14a-8c738edba5e3.md) · *ft*
 - [‘Associate member’ spat set to overshadow Canada-EU summit](86a413ed-7303-40b3-a7c1-a01c92b1f738.md) · *ft*
 - [Two fears will decide the fate of Anthropic’s giant IPO](9fd6faa4-0e06-4b2b-975a-3e6d3a7f3d7f.md) · *markets*
 - [Josh Kushner’s Thrive Holdings to buy home security firm ADT in $15.3bn deal](f88e30a0-1252-4695-97b0-03da22e5fd42.md) · *markets*
 - [Stanley Druckenmiller backs push to bring risky crypto-style bets to Wall Street](08dea965-63c8-4e63-a69d-b2c2a8e909eb.md) · *markets*
 - [The death penalty: Maga vs Catholicism](a36eab86-99c5-40bc-b942-eee5b4bcf07e.md) · *ft*
 - [Healey undermines Burnham by saying UK will not rejoin EU in his lifetime](24a59c81-1e3d-4ff1-8856-2812f27985c3.md) · *ft*
+- [Fatal crash triggers probe of safety systems for Spanish rail network](1996b518-af9c-4146-8864-88c498135f35.md) · *ft*
 - [Monte dei Paschi investors reject CEO’s plan to fend off Intesa’s €35bn takeover](c1f52a74-2462-4555-a119-c1febca2aecf.md) · *ft*
 - [Haleon follows Reckitt with guidance cut as cold and flu rates fall](3c44bd99-dd58-47b8-9fa2-7aad2827b73a.md) · *ft*
 - [New Jersey governor threatens to block delivery of Russian diesel cargoes](3d9ac5af-d6c7-48f8-a5b4-7b3b22cc243d.md) · *markets*
 - [NYSE owner’s tokenised stock plan hits hurdle as big companies object](b6fe5be5-b508-4fe5-b705-955ae77f208b.md) · *markets*
 - [Wicker film review — sexy, tangled web of Olivia Colman and her dreamily woven husband](80993aef-e822-488d-8a8a-68e7dbaf387f.md) · *ft*
+- [Gentle Monster film review — Léa Seydoux lights up dark family drama](d6434398-e841-458c-abfc-04f76dbe227c.md) · *ft*
 - [Investors double withdrawal requests at Partners’ flagship US private equity fund](1ff658df-963e-4b92-9e12-f0cf5517b2ec.md) · *markets*
 - [Councils warn of limbo as ministers set out new delay to shake-up in England](9f5a08ce-1997-4e6c-bf05-b2f61c63edd4.md) · *ft*
 - [Google is eating itself — but it could still eat everyone else too](245107d8-ef54-4b30-a75a-538d055bc6d7.md) · *lex*
@@ -96,11 +121,13 @@
 - [Brazil politicians back away from Flávio Bolsonaro’s election fraud claims](fa67c9ad-882a-4713-a0be-de909c8f3f0a.md) · *ft*
 - [DoorDash buys Instacart just as AI rewrites the menu](13c96ad2-6aee-4c28-9f3c-d2ad9ca1c3d0.md) · *lex*
 - [ExxonMobil boss pulls out of Gulf energy conference over security concerns](288ccf9d-6456-4bed-85c0-e7216bb31c66.md) · *markets*
+- [Venezuela opposition leader hails Donald Trump on return from exile](bc97b73d-2a7f-4873-b955-441abdf8f4a9.md) · *ft*
 - [Burnham’s Budget balancing act](8fca2e06-d9c3-4fa6-a432-f32fa9f9e263.md) · *ft*
 - [Why the slowdown in Wall Street deals?](0da88a47-1b89-4980-9161-03413e7a8a35.md) · *markets*
 - [Intel shares fall 22% as weak sales outlook dents turnaround](d7540e89-08db-43d3-92e0-3c15dd3a60cb.md) · *technology*
 - [Amazon shares slide on lower Christmas sales forecast](8affd8dd-b783-48c8-86e2-ac4a647fa0f3.md) · *technology*
 - [Paul Weiss to end financial disclosures as law firm transparency wanes](13d0c9c9-77c9-4526-90e1-ef95a2024224.md) · *ft*
+- [Uproar in Alaska sparks Democratic fears for Senate majority](4894285b-40dc-4a8d-a685-2696f3292bc9.md) · *ft*
 - [What killed Weil Gotshal?](98dfc71b-19eb-4194-8c6a-bb6d9b463074.md) · *ft*
 - [FirstFT: Binance falls victim to record crypto heist](1e319b52-f31f-4dde-90b7-e01e2f199817.md) · *ft*
 - [Starbucks to resume share buybacks but China shift clouds growth outlook](1f5eec1a-569a-493f-a0ce-bde2ca12a3cc.md) · *ft*

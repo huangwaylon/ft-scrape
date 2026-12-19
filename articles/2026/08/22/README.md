@@ -1,6 +1,6 @@
 # 2026-08-22
 
-55 articles · [August 2026](../README.md)
+56 articles · [August 2026](../README.md)
 
 - [Letter: How artists responded to the Franco-Prussian war](ac716b90-4562-43a3-8e7c-8c2dd5a012c0.md) · *ft*
 - [Letter: Don’t blame cats if they look for a second lunch](dfb6eee3-b080-4a75-991e-b465f3a3746f.md) · *ft*
@@ -38,6 +38,7 @@
 - [Who counts in Trump’s America?](7c9cd212-58c6-44e1-b515-022271e4390d.md) · *gillian-tett*
 - [How to eat alfresco – an expert guide](180cc9d9-0cec-406c-9047-5117811ba599.md) · *ft*
 - [The financial question most couples cannot answer](cb586cff-57dd-4ec3-bd93-2b93b11e4789.md) · *ft*
+- [Film-maker Jane Schoenbrun: ‘The slasher is obsessed with sex’](26eb0ce9-8dd5-4432-8729-7701c35f83ef.md) · *ft*
 - [Edinburgh festivals demand more money from Scotland’s first tourist tax](ecf78c16-4b85-4cfe-9b34-dc9cf9f699bc.md) · *ft*
 - [FT launches charity auction of star journalists](e2e8a8cf-31b3-448e-89bd-7bac8dfed4b4.md) · *martin-wolf* (gillian-tett)
 - [Burnham must reveal his hand on immigration](acfe49a7-3b6d-4930-a37a-5f1b91ed6dc8.md) · *ft*

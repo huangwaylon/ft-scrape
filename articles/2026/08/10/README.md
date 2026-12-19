@@ -1,6 +1,6 @@
 # 2026-08-10
 
-71 articles · [August 2026](../README.md)
+77 articles · [August 2026](../README.md)
 
 - [Letter: Putting off the inevitable](a890ba61-8bb1-4979-8a8b-3f908459f484.md) · *ft*
 - [Letter: National justice reform charity’s prison proposals](5d4cf6a7-6332-46f4-bca1-3acc9599bb8c.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Mistral AI lab will change the procurement calculus](64e75622-f114-4ffa-b0dc-4e84d21fc51c.md) · *ft*
 - [Letter: Why Malacca cannot be a model for Strait of Hormuz](5349f38b-797d-48ac-83bf-378ca6aa46b6.md) · *ft*
 - [Letter: US theory of subordination is playing out in Venezuela](eed08962-7a20-4718-87d6-3832ab340ca9.md) · *ft*
+- [Letter: Trump’s yen move recalls Baker’s Plaza Accord](4f1246ea-bde7-4120-a068-1bbfd796174d.md) · *ft*
 - [Have you considered awarding yourself the Fifa Peace Prize, Gianni?](e7493801-7973-4915-90d4-ad4f9ff93048.md) · *ft*
 - [Hong Kong’s plan to clear rural villages for a new gateway to China](61a23058-730d-4b13-bbbe-d491770d2a76.md) · *ft*
 - [Deadly protests in Kashmir test Pakistan’s government](a63a2d74-cf2e-4774-b6d6-c63130ab7b3f.md) · *ft*
@@ -15,6 +16,7 @@
 - [European education group eyes takeovers of UK universities](f09485bd-c5ae-466c-a148-586e94d12967.md) · *ft*
 - [Would you swap a holiday for a home renovation?](822a03af-166e-4eb7-8650-da0cc592e16a.md) · *ft*
 - [Gucci is breaking luxury’s penny-pinching taboo](6df311ec-e3c7-493d-b7e4-20f62052cf5d.md) · *lex*
+- [The family dispute paralysing one of corporate Italy’s top power brokers](a38ffc0f-912d-416f-ac6e-75414072a370.md) · *ft*
 - [How the UAE won over Washington](ec5f7351-7aec-4fe1-80dc-b02c62045109.md) · *ft*
 - [Good aliens, bad aliens and wisecracking wisdom — the best new science fiction books](34e3bac2-2414-457b-93ed-55d4e34f4a2f.md) · *ft*
 - [Where to find London’s best pastries, by chef Emily Roux](423890a0-4e58-4030-8a2d-88f95306cb0d.md) · *ft*
@@ -35,6 +37,7 @@
 - [Lessons in letter writing for the Bank of England](a36fa9a6-5676-4401-9359-890916424cbd.md) · *alphaville*
 - [FTAV’s further reading](95ae557f-5c22-4512-a595-d957ca0e0005.md) · *alphaville*
 - [Your move, BoJ](8ca25b96-f8eb-49b1-a259-b7314ef4741a.md) · *unhedged*
+- [Indonesia nominates new central bank governor after market turmoil](5ae7381b-2b01-448e-af9e-c141bf6870e2.md) · *ft*
 - [Summary of opinions suggests Bank of Japan set for more tightening](cfa061f4-83dc-4e4b-9a51-0142caacaff6.md) · *ft*
 - [Nigel Farage’s biggest threat is a divided right](0c2b4143-571c-4339-962c-ecc9efd7a05d.md) · *ft*
 - [Marine heatwaves strike as climate change plays out ‘in front of our eyes’](a7e8c998-575e-4d5a-9adb-2b0afd160da0.md) · *ft*
@@ -68,8 +71,11 @@
 - [AI will boost oil and gas production more than green energy, report finds](8f16a902-3e80-462c-add8-b841494d1808.md) · *markets*
 - [FirstFT: EU border checks double waiting times](b957441e-ac7d-4dbd-a024-3af989ef7a44.md) · *ft*
 - [Andy Burnham to crack down on vape and betting shops in bid to boost British high streets](7db64d6d-9615-42d3-b53b-03b115080bba.md) · *ft*
+- [Iran’s supreme leader elevates loyalists as he tightens grip](34299f83-9c49-4332-9d0f-d4f369d7a233.md) · *ft*
 - [Trump media group racks up losses and pushes into nuclear fusion](039049ee-bd0b-4e16-8a1c-77704933d56a.md) · *ft*
+- [Turkey’s parliament passes landmark law to end conflict with Kurdish militants](fecd1cc3-7f51-4124-9c6d-e731634e252a.md) · *ft*
 - [Chile allows ailing state copper miner to reinvest all profits for first time](f62afd17-389a-47b9-97f8-7140c77966d3.md) · *markets*
 - [OpenAI’s head of ethics leaves start-up less than a year after joining](e49dfb75-f841-4466-a577-f7aaff8779a0.md) · *technology*
+- [FT Crossword: Number 18,449](36dadfec-ed7b-413d-8a1d-b08c31e8a1a3.md) · *ft*
 - [The renminbi’s hardest mile is only now beginning](5fbd8dad-7e3d-418b-91dc-b61af9436ca6.md) · *markets*
 - [JBS heir to become CEO of world’s largest meatpacker](fed04150-be6f-4dfb-8e51-102b15755611.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-09-02
 
-94 articles · [September 2026](../README.md)
+96 articles · [September 2026](../README.md)
 
 - [Letter: Tricky times ahead](51063949-b74b-4113-afcc-3a5fcf37ee76.md) · *ft*
 - [Letter: With the slightest wind, my FT becomes a hang-glider](d1789afa-b955-4026-86a9-a2056240a21c.md) · *ft*
@@ -61,6 +61,7 @@
 - [Ford aims for Nato defence deals as it bids to build UK’s new military vehicle](6436ce90-dd01-44dd-8f7c-b466cd813694.md) · *ft*
 - [Chevron to double Venezuela oil production with $7bn pledge](a76721db-36e1-4198-aad8-8c90137aace9.md) · *markets*
 - [Indonesia’s lessons for the global energy transition](3cd95c0c-4d62-4a74-8c66-34523bc2567d.md) · *markets*
+- [Morocco in spotlight as Spanish police report sparks Ceuta blame game](f73d918c-efc4-4cc0-b6d7-be97a2ef3288.md) · *ft*
 - [Growth is a life-and-death matter for Europe](978fbb75-14b1-4cb7-96b7-c761b4b9a8a6.md) · *ft*
 - [Andy Burnham and Emmanuel Macron meet as Bayeux Tapestry unveiled](31885e65-bc12-4d05-9059-aa69c2a225e0.md) · *ft*
 - [Japan’s borrowing costs hit 30-year high: what does it mean for global markets?](f394d4ca-d035-4753-b7a0-f21eefa08252.md) · *markets*
@@ -95,4 +96,5 @@
 - [Struggling Republicans urge Trump to open Maga Inc’s $400mn war chest](8f699fbc-cb01-4846-837c-0d1528a620d0.md) · *ft*
 - [FirstFT: Yen surges as investors bet on interest rate rises](9d4cffdc-4d8b-4a8b-98be-42e17200b122.md) · *ft*
 - [Steve Ballmer banned by NBA over improper payment to basketball star](6b74303c-0190-4e86-8a7b-feaf3dd29658.md) · *ft*
+- [FT Crossword: Number 18,470](d2a927e0-0e5a-4952-85e3-94fbcc257dc0.md) · *ft*
 - [Elliott builds stake in Deutsche Telekom and opposes T-Mobile US merger](16034441-608c-42de-90ff-1a2b7607fc79.md) · *ft*

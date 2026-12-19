@@ -1,6 +1,6 @@
 # 2026-09-29
 
-142 articles · [September 2026](../README.md)
+148 articles · [September 2026](../README.md)
 
 - [Singapore places bigger bet on chips](f1c7da54-a762-4c62-bb4c-0ce4fe536900.md) · *technology*
 - [OpenAI axes next model citing safety issues](488cb467-3cb7-4d06-9a5f-c0749c729d91.md) · *technology*
@@ -26,6 +26,7 @@
 - [The booming business of insuring against US gun violence](5ad7c42c-b95d-47b8-8dfd-896c1deda1df.md) · *ft*
 - [Harry Potter and the British business of international schools](6586deaa-d2e3-4e5f-83ef-c64eb57b7832.md) · *ft*
 - [Starbucks retreats from green goals amid drive for $2bn in cost cuts](f537987f-e88e-4f60-93bf-74e838235b2d.md) · *ft*
+- [Nicole Eisenman has no time for heroic poses](2ebd3822-3eec-4a76-8467-bcefcc5f1c81.md) · *ft*
 - [Donald Trump’s ambassador to Greece causes stir in Romania](7af7b31e-5006-467a-96d9-672905f7b45b.md) · *ft*
 - [Burnham’s social care reforms are too slow, says union chief](4370a241-50e7-4305-b533-44adad41498a.md) · *ft*
 - [UniCredit’s Andrea Orcel moves to seize control of Commerzbank within months](2b6db828-897d-46cf-ba64-e3e8560b5f4e.md) · *ft*
@@ -47,12 +48,15 @@
 - [Shell-led consortium backs $23bn expansion of LNG Canada project](364d5454-876d-42ef-8f30-759e1ebdb026.md) · *markets*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](0288fedd-4d2e-4d1a-a0f3-c2875aed3492.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](07096534-25d6-4829-9511-3b2ee4f79e0e.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](074189b4-b5fb-470d-b40a-741f5855ce57.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](12fa8a94-bdb6-43bc-b7db-cedc3f4a951b.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](16f1d563-3206-4d2d-9568-881eca6f7ea5.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](174e574e-aa58-4b11-8687-fc950f05c3f4.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](1b7f3174-670b-4132-85e8-fd2f64e400a1.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](299dba68-5e5e-442e-954e-a0d0e857b064.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](3058dee2-c262-42fb-a95e-beced90529b0.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](3276e413-ba99-472a-bb1e-f444874b9c53.md) · *ft*
+- [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](3d0f58d9-2c6c-435f-a0ba-3e73d8d5064a.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](3e771b7c-eec2-49d9-b6e9-21a34581e6b5.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](45fb2ea3-a5db-45b8-8ce9-c9f08fb405c4.md) · *ft*
 - [Labour conference as it happened: Andy Burnham vows to scrap ‘triple lock’ to fund social care](49073bba-6846-4615-a896-99baf478b4ff.md) · *ft*
@@ -108,9 +112,11 @@
 - [K-craft’s slow seduction goes against type](b0e3a26e-5beb-45af-a7a8-bf134a6086a5.md) · *ft*
 - [Why a UK-backed tungsten mine is supplying the US defence stockpile](0cd95b53-4b99-42c9-9b3e-b1074ed88e12.md) · *markets*
 - [M&S strikes beauty deal with LVMH’s Sephora](45821693-370b-4246-8887-f79874197ae9.md) · *ft*
+- [Shabana Mahmood looks to soften migration policies amid Labour pressure](3850893c-9db6-40c5-8e19-e89ec4160663.md) · *ft*
 - [A Republican midterm defeat will not be an earthquake](7b9df85a-59ed-4863-9682-1c5b868fd3af.md) · *ft*
 - [Breaking a central banking taboo](a060e1f6-e669-4657-af63-701053709c2d.md) · *ft*
 - [Apollo and Oaktree sue Patrick Drahi over US telco restructuring](85de7143-a93b-4dbb-b2f3-856d407ba08f.md) · *markets*
+- [France’s Jordan Bardella engulfed by antisemitism scandal](11a29b88-5293-4574-8660-e9ec3107c819.md) · *ft*
 - [The Great Dictator — the surprising, complex life of Barbara Cartland, queen of romance](916163ae-156b-47dc-82db-06ed2f3feed6.md) · *ft*
 - [Aliko Dangote’s $16bn oil refinery project paused by Kenyan court](5bb621fa-2c18-4384-80ab-4a72e51b139a.md) · *markets*
 - [Average UK diesel price set to reach £2 a litre within days](807daf90-94e6-40a3-b446-20a4395b42d4.md) · *markets*

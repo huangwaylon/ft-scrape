@@ -1,6 +1,6 @@
 # 2026-08-28
 
-97 articles · [August 2026](../README.md)
+101 articles · [August 2026](../README.md)
 
 - [Met Office warnings of thunderstorms](ff641b07-6aee-467f-b450-94b982405ffe.md) · *ft*
 - [Letter: UAE exchange boss rebuts Sudan gold heist claims](739b9db2-52a1-4239-b3d8-1343f3cc97d7.md) · *ft*
@@ -28,6 +28,7 @@
 - [Liechtenstein prince tightens grip in succession shake-up](c25c1bdf-8acf-4ccc-bc67-c31bc9fb83bc.md) · *ft*
 - [Is China’s ‘wise camel’ the winner from the US-Iran war?](42935d28-2998-4c1b-a2f3-82ec0e462ec4.md) · *gillian-tett*
 - [Letting tax cheats off the hook is costing America](42009512-6b88-4808-adbb-1418995429e1.md) · *ft*
+- [The cowboy clinics selling unproven longevity treatments](007e0862-ffe7-4b8f-a540-05a19d1a45dc.md) · *ft*
 - [UK venture capital investment rebounds as software and biotech attract funding](25121087-b57c-4a50-ae83-f09399e2e84d.md) · *technology*
 - [Puig’s José Manuel Albesa talks taste](bfdaff1c-07a3-4b53-9b47-7e69e6c197b6.md) · *ft*
 - [Meta’s $18bn settlement shows the wrong way to keep kids safe](ef0e436b-5a9f-4284-8df5-1f6bbddf6167.md) · *markets*
@@ -38,6 +39,7 @@
 - [Healey could suffer £4bn headroom hit because of lower immigration forecasts](8faac5d4-af01-4c36-949f-bb059acee910.md) · *ft*
 - [Andy Burnham retreats from backing return of Parthenon sculptures to Greece](7783b779-7ed5-4816-a7e3-38eba4a8987e.md) · *ft*
 - [Sanjeev Gupta’s family takes out £24mn mortgage on Belgravia mansion](dedd5e48-2825-4218-a8bd-16df80fe761d.md) · *ft*
+- [US corporate profits surge to record as worker payouts wilt](6f3ada65-c56c-499c-8eb6-008fac58949d.md) · *ft*
 - [The great junior consultant reskilling](4f5a0247-7f56-48e7-b97e-87fbe8945e49.md) · *ft*
 - [Transcript: Canada says no thank you](a4cd994e-af04-4b66-8ee8-314b20796bae.md) · *ft*
 - [Harvard and the Cloudflare governance fight](a95aebcf-6cfe-418c-8c11-ddf05f3aef4d.md) · *alphaville*
@@ -66,7 +68,9 @@
 - [Former IMF deputy Gita Gopinath: ‘It’s straight-out protectionism’](f983d0be-e58b-4e61-bd67-59e487dad9fe.md) · *ft*
 - [Violence rocks Ceuta as migrant crisis smoulders](dece2ef6-88cb-497d-a919-0e9e3c2e3b10.md) · *ft*
 - [Why banks find it so hard to manage reputational risk](ffd31938-b94c-448a-a493-950b99d992a3.md) · *ft*
+- [BYD profits rise for first time in five quarters on export boost](0ecfbf77-3bb2-47f0-a2fd-910154fc8011.md) · *ft*
 - [What Burnham told the FT](9ef0db10-548d-44a3-a739-432a9c211bbb.md) · *ft*
+- [FT Weekend Quiz solutions](5bd90657-bd04-42f0-8239-fcd609a0f0f1.md) · *ft*
 - [FT Weekend Quiz: The Leicester lip, H E Bates and Sean Connery](16a7ad5e-79a7-4a04-9b35-8b402f677022.md) · *ft*
 - [FT Weekend Magazine Crossword Number 808](e9a476f9-49b2-4cf1-a2e5-322a4247d95d.md) · *ft*
 - [Trump has put himself on the midterm ballot — should Republicans be worried?](9be1c027-0c94-4cf6-a84f-3193a347858c.md) · *ft*

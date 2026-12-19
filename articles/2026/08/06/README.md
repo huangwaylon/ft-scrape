@@ -1,6 +1,6 @@
 # 2026-08-06
 
-89 articles · [August 2026](../README.md)
+90 articles · [August 2026](../README.md)
 
 - [Glencore takes a smart shortcut to triple nationality](a0c3fad0-77ab-4893-b9ee-c22719d4631d.md) · *markets*
 - [‘Every dollar is mobile’: California’s rich snap up New Zealand ‘golden visas’](1cf8821e-7ffa-4620-89f9-f56c11a6298e.md) · *ft*
@@ -87,6 +87,7 @@
 - [Argentine company accuses US of meddling in Huawei project](051e6fbf-e796-4b92-9c6e-7b85c74e8edc.md) · *ft*
 - [The Economics Show: China wanted western tech. Now, the tables have turned.](82a178f5-810d-45a4-a47a-f15b2faf4c7b.md) · *ft*
 - [Jane Street in talks to shift its $11bn in debt to investors including Pimco](80f5fede-a34a-4069-a751-f9523e3c6e00.md) · *markets*
+- [Tories vow to ban foreign nationals from accessing UK social housing](857508f3-028b-4b10-b7c1-e56aa07b5b2b.md) · *ft*
 - [FirstFT: All eyes on the US jobs market](9c99a309-e133-4882-8cea-f21aa1eea0e1.md) · *ft*
 - [Google’s AI shake-up boosts Brin as DeepMind’s Hassabis steps aside](1453e9c2-4922-482f-8720-0bafd7e07df7.md) · *technology*
 - [FT Crossword: Number 18,446](a20c601d-d4c7-4ea3-b61f-eb7543bff8f4.md) · *ft*

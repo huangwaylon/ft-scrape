@@ -1,18 +1,27 @@
 # 2026-09-07
 
-80 articles · [September 2026](../README.md)
+98 articles · [September 2026](../README.md)
 
+- [Correction: initial public offerings](c83e1bd5-fa88-417d-85a1-ea6265ba9eb0.md) · *ft*
 - [Correction: Citadel](70abbeb1-09a1-47c0-a193-e58879093fc4.md) · *ft*
+- [Letter: Where 12-hour shifts are illegal and certainly unsafe](6473c999-45b5-4bdc-9b50-38bb7445ab3e.md) · *ft*
+- [Letter: Housing: how Thailand and some Nordic states do it](380ca170-3402-40e0-8708-cc1963f79734.md) · *ft*
 - [Letter: US wars undermine financial credibility](c684a018-1580-4e0e-8285-3b13513d351f.md) · *ft*
 - [Letter: Ukraine chicken baron’s environmental footprint](b874ca40-959a-4841-99c8-929384684351.md) · *ft*
 - [Letter: At this rate satire won’t survive his presidency](656091f8-9150-4bd1-b70d-8d0ce6ddc01f.md) · *ft*
+- [Letter: Science Museum is wrong to ‘capitulate’ to activists](56aa168b-c5e8-4f24-8faf-7c358f3add9a.md) · *ft*
 - [Letter: How de Gaulle doesn’t fit modern political templates](5a9a3379-6b98-4ada-ab6d-a7888b0f3e37.md) · *ft*
 - [Letter: Governments and Big Tech must act as one on AI challenge](56788cf5-657f-4ea5-be34-cb847a8c1a1d.md) · *ft*
+- [Indonesia shuts airports as volcano erupts](64acb80a-b577-44cd-87c4-2ec979b76fff.md) · *ft*
 - [It’s not about seeing the Bayeux Tapestry. It’s about being seen, seeing it](82d7845c-7f2c-487d-8c35-d7419e3b3a35.md) · *ft*
 - [Thermo Fisher CEO: ‘Society broadly embraces the breakthroughs’](e92ba149-cdf4-4e77-93e9-085ace0d5aab.md) · *ft*
+- [From masters in management to mental health start-up](cfeba12c-368f-461c-8810-0852c7377ff3.md) · *ft*
 - [The masters in management in charts](9bfb8625-9962-4fd8-8c06-15e162110d4a.md) · *ft*
+- [Doubts damp demand for business courses in Canada, the UK and US](0feeea44-cbd1-4818-827c-3392c39b398a.md) · *ft*
 - [European business schools dominate FT Masters in Management ranking](e1be5ce1-aaf3-4177-a1b3-1e55eccaac40.md) · *ft*
+- [How to make the most of masters in management study](6391f2e0-fa1d-4bbe-a67c-3cfd0ea6d595.md) · *ft*
 - [How to get on course for a masters in management](7ad9562e-5268-4408-b0da-a9adc98df75d.md) · *ft*
+- [What I learnt from my masters in management: students’ advice](1fec7822-7b41-47ee-bcce-19aae00d5c5c.md) · *ft*
 - [Masters in Management 2026: Cems and Qtem programmes](15dffc0a-0e3a-4557-9500-ed50af47feab.md) · *ft*
 - [A foldable iPhone: John Ternus’s first test as Apple CEO](b8ef3757-6889-455e-9d5f-3c5cc55bf9ce.md) · *ft*
 - [ArcelorMittal faces green steel price test at flagship low-carbon plant](d6b990f3-7cd8-49b6-b310-53356ea14c90.md) · *markets*
@@ -26,9 +35,11 @@
 - [FNZ: the Credit Suisse spinout haemorrhaging cash](738f043b-9d26-401c-aee6-7a64a257fda2.md) · *markets*
 - [Tax losses have become a hot property in sports M&A](4aba032b-f3f4-48c0-8f56-1c7a739e21ae.md) · *markets*
 - [John Ternus’s first test at Apple: selling a $2,000 foldable iPhone](8bbc2b5f-d1fc-4d8d-8085-4c27c362653a.md) · *technology*
+- [Sweden’s fightback against the gangs](b2d744cf-de2c-4ef1-84ca-41e897463484.md) · *ft*
 - [Trump is putting European security in peril](3fd1541c-7e1f-44c0-bd10-0d94174e5c0a.md) · *ft*
 - [Concerns raised over ‘tick-box’ staff training as UK employers choose short online courses](4d52d097-a4f0-423e-a483-1dfe60fa6ff3.md) · *ft*
 - [Bonds have become bonds again](e8eb7c0f-a50e-4c77-b7f0-dfe4cb11dac9.md) · *markets*
+- [How Canadian companies are navigating Trump’s tariffs](99df992e-0c74-41da-a65a-edd895ebc2c3.md) · *ft*
 - [Why America’s debt binge is starting to matter](8827baa7-163d-4122-9ea8-a2c9ff6e8a4d.md) · *markets*
 - [Venezuela-US oil deal risks violating local law, say experts](85960069-75fb-4997-9ff7-9b641ec997cd.md) · *markets*
 - [EssilorLuxottica overhauls management after rift with founder’s son](c94548ff-615d-49b5-87e6-1d5cd61f1537.md) · *ft*
@@ -50,8 +61,10 @@
 - [AI computing demand may never be sated, says CEO of Nvidia partner Iren](27c07fd7-dc7d-42ec-9b89-38bb14cc1676.md) · *technology*
 - [Republicans fear Trump has turned toxic on the campaign trail](3edf3717-4737-424c-9162-d330851edcf6.md) · *ft*
 - [US voters reel as fuel prices hit Labor Day record high](da937483-cda9-4417-9257-540c680696c3.md) · *markets*
+- [Guggenheim director Miren Arzalluz’s guide to Bilbao](6700e45e-9ca5-42cb-84cf-217f22c46e47.md) · *ft*
 - [Friedrich Merz in ‘shock’ as far-right AfD celebrates ‘dream result’](ec1396b9-185e-4a55-86d6-36a560b549fb.md) · *ft*
 - [Saudi Aramco oil facilities hit in new strikes](9ffb0fb3-51f6-4aa8-9270-a949196bf441.md) · *markets*
+- [Shipping through Panama Canal faces new cuts as water dries up](3ff1b017-00b9-47b2-83d1-67a1ef906915.md) · *ft*
 - [China’s Global Strategy Under Xi Jinping — the plan to shift power from the west](ace61021-f3be-47a7-9117-b9f0c63d40d1.md) · *ft*
 - [Top Serbian officials attend funeral of war criminal Ratko Mladić](b4931617-7116-4bf4-af9a-2cfcbc0424b0.md) · *ft*
 - [Martha Argerich dazzles with the Munich Philharmonic at the Proms](188ab99f-60d0-4b01-8ab8-6c118e8eebc5.md) · *ft*
@@ -62,21 +75,26 @@
 - [US shale pioneer takes fracking to Australia’s remote gas frontier](4f3d6511-782b-4f10-9459-823a5ba7c669.md) · *markets*
 - [Deutsche Bank settles €152mn lawsuit with former executive](eb18eb97-8e68-4d9d-b77c-0b0dedd47c59.md) · *ft*
 - [A German election result heard around the world](06f51592-d259-4f53-b74c-31279414674d.md) · *ft*
+- [Next wins ‘landmark’ judgment in UK retail’s multibillion-pound equal pay battle](314ef6d6-6c82-4f3f-8e47-7aff135a1dbe.md) · *ft*
 - [Vox rides high in Spain over Ceuta migrant crisis](c703f1af-f8a6-43c0-94fb-04637259c295.md) · *ft*
 - [Volkswagen strikes deal to shift plant from cars to air defence](c6aeaefc-c978-4b0a-8a25-0e336e1872a6.md) · *ft*
 - [‘Chimerica’ is now a chimera — and global stability is the victim](8c5c7c44-c9fd-4326-b09a-9f58e3f144b9.md) · *ft*
 - [And the FTAV charts quiz winner is…](380e0539-c591-4b51-bfa1-91079b18de3a.md) · *alphaville*
 - [Law schools tell students to put AI away](8ddd3668-5858-45c3-b34f-a6bafc678187.md) · *technology*
+- [What next for Alternative for Germany after its victory in Saxony-Anhalt?](4275e189-997c-43f0-b702-d3447c9e81ec.md) · *ft*
 - [Oil closes in on $100 as renewed supply crunch looms](c8167dc7-f472-4846-8005-ee18b23736a8.md) · *markets*
 - [Belgian-Chinese researcher arrested over suspected theft of chip secrets](356cf253-7711-4a89-8139-5b0152824975.md) · *technology*
 - [Primetime film review — Robert Pattinson is silkily vampiric as a TV paedophile-hunter](66fbff30-1b13-4e7a-8c01-cb9b0ba58bef.md) · *ft*
 - [Billionaire trader Chris Rokos to leave UK for Greece](43efa6c1-6b37-4ddc-9a1d-b085bfbdba06.md) · *ft*
+- [What to do about the UK’s mental health crisis](4f3566e7-7076-4527-ab8a-5e71416ce5fa.md) · *ft*
 - [Africa’s richest man seeks to raise $1.6bn in continent’s biggest IPO](cc750a77-fd63-40e9-be6e-99bd7c9a96a5.md) · *markets*
 - [Pricey oil is laying the groundwork for its own decline](f7f164ea-83eb-44d6-93e5-ecec8b2648d9.md) · *markets*
 - [Germany’s Merz is running out of time](63573658-c54d-44ef-87b8-cfecb1dd1f3c.md) · *ft-view*
 - [UK ministers to be encouraged to take more legal risks to push through policies](97477741-5227-4783-ab30-2b94090b4d43.md) · *ft*
 - [Donald Trump calls for Bombardier boycott as Canada hits US with tariffs](a7011878-b0b7-4e7f-8f5a-e7d9d662fd47.md) · *ft*
+- [School economics class: Is Keynesianism dead?](4e528bdc-1dbe-4e39-9b10-38b3f7dc59eb.md) · *ft*
 - [India’s biggest private sector bank grapples with leadership vacuum](84296a52-8730-456a-b062-f3b8ef847edc.md) · *ft*
+- [FirstFT: Top credit rating sought for Anthropic and OpenAI](dc6c9fe1-c400-490a-a4fe-8b3d5cf3334a.md) · *ft*
 - [UK set to announce trade ban on Israeli settlements in West Bank](1f71d2d0-d2e2-46da-a96f-99d20936223e.md) · *ft*
 - [FT Crossword: Number 18,474](d08aa482-e0b5-4b83-a4b8-5885b4a11a68.md) · *ft*
 - [UK competition watchdog seeks to work with MoD to curb bid-rigging](3b554034-a3e8-43f7-a3f8-27828cf2ed17.md) · *ft*

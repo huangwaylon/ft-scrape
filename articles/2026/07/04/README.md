@@ -1,6 +1,6 @@
 # 2026-07-04
 
-57 articles · [July 2026](../README.md)
+58 articles · [July 2026](../README.md)
 
 - [Correction: Kamala Harris](b5f6856c-2273-48b4-878d-46c06326f941.md) · *ft*
 - [Letter: Butter tart: the rise of the humble gas-station snack](dab4fd66-b27e-4090-b2c9-f8fa19de17c2.md) · *ft*
@@ -24,6 +24,7 @@
 - [Why wait for The Odyssey? Homer is everywhere in films](9f502286-b702-4777-aea4-6cde7b37b437.md) · *ft*
 - [21 Moorish buys inspired by the Alhambra](d6d1af16-a065-4e70-a4e1-eadc5e831776.md) · *ft*
 - [Yankee pyramids: how to build a presidential library](b640ab8d-4273-43be-8206-be750c004665.md) · *ft*
+- [Can we keep this great American experiment?](260f93d4-c7a2-443b-8c3a-c62bf8c626d0.md) · *ft*
 - [Simon Schama: The founding fathers and the battle for America’s future](34eb59fa-fc22-4b03-b9e6-205443d19dd1.md) · *ft*
 - [‘Moby-Dick’ is the Great American Novel of pursuit and destruction](6494edfb-300b-43bf-b25a-2821b2852ed5.md) · *ft*
 - [How Bordeaux learnt to take American wine seriously](332c9530-c34d-47b9-ad39-adeb2e76b897.md) · *ft*

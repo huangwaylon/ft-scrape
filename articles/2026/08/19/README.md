@@ -1,13 +1,16 @@
 # 2026-08-19
 
-80 articles · [August 2026](../README.md)
+101 articles · [August 2026](../README.md)
 
 - [In wake of Clacton by-election Farage parliamentary investigation resumes](6b98d20c-b687-4b9f-a4ac-623ea429e0a7.md) · *ft*
 - [Correction: Christian Balshen](61336a74-e9dd-417e-a337-08a58595f31d.md) · *ft*
 - [Letter: SMEs like the flexibility zero-hours contracts offer](3c6b9c78-1461-4703-8f13-2596ec1ffc3b.md) · *ft*
+- [Letter: Data centres accelerate the problem of climate collapse](d12e2546-7733-4e5e-b541-187605bedf62.md) · *ft*
 - [Letter: The best developments will foster a mix of building uses](7353ccce-5594-4ee4-8fce-50fbbd06a591.md) · *ft*
 - [Letter: Markets will always punish strategic ambiguity](6d187a01-9bf9-4de6-b05a-d871482247bc.md) · *ft*
+- [Letter: Kalshi offers explainer on leveraged perpetual futures](49eb7611-8f0c-4c7e-8fbc-3c61672b8f6c.md) · *ft*
 - [Letter: A self-deprecating comic catchphrase](1a921eba-67d7-4e30-9e39-1d28678b0063.md) · *ft*
+- [Letter: Every father deserves the chance to be there for his new baby](6dacd2b3-9892-4ad4-85f5-8ae6e7c09fbe.md) · *ft*
 - [Chinese humanoid robot maker surges 600% in trading debut](14cd8246-7fb1-4f8f-81b4-8de11ced79e5.md) · *markets*
 - [China eases limits on Nvidia H200 chips as AI race escalates](6c5650fb-969d-4d4e-80d6-8d11002a8cf7.md) · *technology*
 - [Mohammed: prophet, trader . . . and capitalist?](18a827cb-d8b0-4cfd-a84f-bb6576085d80.md) · *gillian-tett*
@@ -16,6 +19,9 @@
 - [Canadian pension giant turns to Blackstone and KKR to seal infrastructure megadeals](d5a10e15-3760-4b22-b41e-65dee212c411.md) · *markets*
 - [Should I sign a prenup to protect family assets?](231a4f4b-98c2-4e6a-90ad-95c2003c55cd.md) · *ft*
 - [South Asian art’s biggest problem? Fakes](552fb3e2-6891-408d-bf3a-6845b8b78442.md) · *ft*
+- [Big Pharma hunts for weight-loss drugs without nasty side effects](ba401de2-f60d-49fc-a862-aa491ee0dfad.md) · *ft*
+- [Undulating garden walls and pathways are ahead of the curve](f3357aec-342c-4577-9cef-7bfe9cf2817f.md) · *ft*
+- [Europeans dash to save as inflation fears stifle economic recovery](3198a453-c432-4f85-9239-0fe93ff5dd49.md) · *ft*
 - [Ask a Stylist: which tops will keep me covered and cool at work?](8de875d1-f421-4ac4-8367-c888c988116c.md) · *ft*
 - [Le Marne – the Piedmont hotel where fitness meets gastronomy](08c554c0-d336-40f4-aea4-2b9cdcd2e115.md) · *ft*
 - [Postcard from Kansas: my pilgrimage to the centre of America](3533debc-cec9-4cc0-a484-9a198b82606d.md) · *ft*
@@ -26,24 +32,31 @@
 - [Mussolini’s Ghost — the strange, lasting legacy of Il Duce](07b8f94d-5705-47f3-aacf-52829681b8f8.md) · *ft*
 - [When brands lose their magic](59ed10fc-0e58-454c-9f93-d4d258ccfd9c.md) · *ft*
 - [Global food security may be collateral in Ukraine war](a2e965ee-31be-40ad-ab13-75861b6df838.md) · *markets*
+- [Trump tried to curb clean energy. It’s booming anyway](72bd7b70-1dcb-4b29-8c16-fe0a820c1379.md) · *ft*
 - [The key inflation signal for investors](ec2e966d-a281-42a2-9ceb-b14b3be2f4d0.md) · *ft*
 - [Recipe: A peach-perfect warm-weather salad](aa8aa0de-c7ce-405d-a101-e2b0d34e0d26.md) · *ft*
 - [Venezuela abandons Nicolás Maduro to fate in US jail](51d68f38-df09-4f78-bb80-02a4b4684235.md) · *ft*
+- [Are ‘dodgy’ vape shops choking Britain’s high streets?](1c4adb24-3e01-4548-93e2-e13f175b3c92.md) · *ft*
+- [‘Manchesterism’ must honour the city’s global outlook](fb585c9d-5dc8-4beb-99a1-fb2c843ecd5a.md) · *ft*
 - [Revolut to let Nik Storonsky borrow up to $250mn against his stake](a1e7a6e3-f7b9-4ed4-a823-b5e6274aab9b.md) · *markets*
 - [This year’s Edinburgh shows, ranked from Fringe to Fringiest](b81b5960-0340-4210-887f-47702360f907.md) · *ft*
 - [Can Mexicans be weaned off an addiction to cash?](6af7701e-a9ab-4a9f-bb67-ca7ab8f78fff.md) · *markets*
 - [Why the story of the Vegetable Lamb was believed](82bf560f-7803-41e7-9391-95c42b42e3b4.md) · *ft*
 - [Travel e-sim boom threatens mobile industry’s roaming cash cow](64ede483-c179-42fa-8fd2-f13b13cbd8ad.md) · *technology*
 - [Why Britain needs a Messi budget](117e3a76-0b5c-4e99-a6da-3421cb8d5da7.md) · *ft*
+- [Iran eyes military targets in Europe if Donald Trump escalates war, insiders say](9ea0cde8-129e-4d88-976f-e367b7dd4d2c.md) · *ft*
 - [Private credit’s mounting strains](ade8f80e-a5aa-4696-a6ca-40865c77229f.md) · *markets*
 - [What high streets can learn from the success of retail parks](de2449f0-c6be-42df-9650-b61a42547651.md) · *lex*
 - [Transcript: Mohammed — prophet, trader . . . and capitalist?](926c85f5-846a-4447-b363-854c12f77bbf.md) · *gillian-tett*
 - [Transcript: Borrowing costs hit multi-decade highs](b32856c1-c157-4b76-bcd9-9b3d126b5ea9.md) · *ft*
+- [Portuguese men o’ war plague Europe’s warming beaches](41c9e4c9-4d02-4ad5-b31f-afef9cd0346e.md) · *ft*
 - [Craig Wright, academic publishing phenomenon](fe3a8ce6-e348-4588-aba0-bb88650f87b9.md) · *alphaville*
 - [Singapore unveils tax cuts for asset managers amid global talent tussle](6b62e9fb-d2e4-4739-9b71-8771d7e36a2d.md) · *markets*
 - [FTAV’s further reading](7775e64c-10aa-41bc-b670-c895e0bd3a41.md) · *alphaville*
 - [The defence stocks aren’t defensive](8f896be1-dd04-4476-ae70-8d67a6627ccd.md) · *unhedged*
 - [Chinese carmaker Chery to open UK R&D centre](bba9ad75-bc9c-4ca3-af41-77e6714fdce1.md) · *ft*
+- [UK inflation accelerates to 2.9% in July amid Middle East energy shock](5a606279-3473-4c5b-a16e-ad9db6debafb.md) · *ft*
+- [Virgin Atlantic and Trainline investigated over ‘drip pricing’](d1d3d3ea-fb77-450a-a7e3-d6729e8cc924.md) · *ft*
 - [July inflation keeps BoE on course to hold rates in September](a888e3d8-e0c3-40ea-96fb-cd3e22e9e6d1.md) · *ft*
 - [Sweden’s EQT buys Australian rugby league club in first sports foray](032f5586-b958-41b3-a21e-6799269bd589.md) · *markets*
 - [Democratic socialist unexpectedly wins Florida primary](115fc315-66f3-4eee-b717-4105f13f4d9a.md) · *ft*
@@ -56,6 +69,9 @@
 - [The US economy is running hot](0632931b-1c3b-4ef8-aa18-038afe5d7761.md) · *alphaville*
 - [Gen Z band Westside Cowboy eschew smartphones for big feelings — album review](51249a1b-77c0-4744-8734-adc6e939c6b0.md) · *ft*
 - [We need to rethink how we pay for water](8b4a32a0-f14b-4069-a2e5-5e4d55b0906d.md) · *markets*
+- [Teenage Sex and Death at Camp Miasma film review — Gillian Anderson and Hannah Einbinder star in spooky slice of feel-good fun](65b7e5bd-e02f-41e8-a22f-06e8a05eac45.md) · *ft*
+- [Volodymyr Zelenskyy fires top aide as corruption allegations pile up](5799e5fa-c836-443b-935d-eb9fb58681b6.md) · *ft*
+- [Europe should wish Marco Rubio a bright future](763bf6a1-31de-4c6a-9591-963440f0562b.md) · *ft*
 - [British free speech group hit by unease over Maga links](c15ce62d-fc69-4c2f-ae3b-0dc4dac8a49a.md) · *ft*
 - [Moderna shares nearly triple on skin cancer vaccine success](a98a77e2-5156-4189-b971-974a7e60130f.md) · *ft*
 - [France to expel two Iranian officials in diplomatic dispute](9d9d4388-2b90-48c7-8294-9c2183ba6ba6.md) · *ft*
@@ -67,18 +83,23 @@
 - [Israel to probe troops over killing of Palestinian child Hind Rajab](bfbc93ef-36e0-4ec0-b9ef-a84691fd41c5.md) · *ft*
 - [Price of olive oil doubles in five years: how UK inflation has hit shoppers](7a9c6019-bd0b-44b4-9a2d-db02ee881266.md) · *ft*
 - [Moderna’s cancer shot: exciting for investors, inconclusive for patients](d8ff1233-01ff-496d-aa18-91233c1db051.md) · *alphaville*
+- [The best new poetry, from fairytale families to a bold Scottish debut](ca51bad0-300e-44cf-8229-5d36d3af96a6.md) · *ft*
 - [Putin pledges help for Wildberries warehouses hit by Ukraine](bed337a0-8917-4026-a406-b5ed832f36e6.md) · *technology*
 - [Charlesbank nears law firm deal as private equity pushes deeper into US legal sector](e7fdcb9f-7560-4b6f-9524-8766f752dfcf.md) · *markets*
 - [Google strikes $12bn AI chip deal with Marvell](0fdb094c-fc03-4d3c-8da6-bd11af88ff63.md) · *technology*
+- [Israel-Turkey rivalry bursts into the open over Syria strikes](8fc1f72a-c3e5-4f40-a28b-c0cb59e39256.md) · *ft*
 - [Why recruiting is going retro in the age of AI](eeaee74a-3852-441e-81df-f7c4177dd863.md) · *technology*
 - [Humanoid robots don’t deserve their superhuman valuations](ba2a65de-7b9a-4938-bde6-91d41722ea08.md) · *lex*
 - [The US munitions crisis goes back further than Iran](d7c1c90d-8b85-4044-a6b0-2a085f96714e.md) · *ft*
 - [Grain prices surge after Ukraine war chokes off seaborne exports](91f17b0f-9c31-483e-b828-d90dad931a2f.md) · *markets*
 - [Don’t mess up London’s knowledge economy](d30247d9-6e9e-4c2b-a6fc-9e751a9f7110.md) · *ft*
 - [Private credit risks remain at large](b58c7ea1-1b97-4f1f-b19d-2544041ec0a8.md) · *markets*
+- [Federal Reserve officials express rising concern over persistently high US inflation](aad0fdbb-f3bf-4b99-b826-7bde552b9d81.md) · *ft*
 - [Meet Gregory Fenelon, the (self-declared) $14bn man](89d82561-089a-4723-9111-2fdd30552412.md) · *alphaville*
 - [Stripe to buy start-up OpenRouter in $8bn deal](6e83ce44-1bff-4a07-86ad-5355c0d240ff.md) · *markets*
 - [US government debt hits $40tn as borrowing rises at historic rate](673f8c35-1433-479f-803f-0597cbe7ef74.md) · *markets*
+- [UK Green activist who celebrated Iran’s ‘resistance’ elected to party council](93e67b8b-e7ab-4f4c-8bc9-0a479183bd2e.md) · *ft*
 - [Hudson River posts $11.4bn trading windfall as it seizes on market tumult](6a9f79b8-d47c-4cd2-b4ed-1ac77bd75576.md) · *markets*
 - [FirstFT: Backlash over law firms’ ‘crazy’ early hiring](832a6431-5af9-4dd5-aa72-1d4f570527cf.md) · *ft*
+- [Fed’s July minutes revealed growing concerns over elevated inflation](a2e60734-8b02-4474-8059-4c0cba0ff5c4.md) · *ft*
 - [FT Crossword: Number 18,457](79b80f5d-793c-4069-8381-f9f04f8d04fe.md) · *ft*

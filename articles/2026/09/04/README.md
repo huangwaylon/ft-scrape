@@ -1,12 +1,13 @@
 # 2026-09-04
 
-140 articles · [September 2026](../README.md)
+148 articles · [September 2026](../README.md)
 
 - [Trump adding a helipad to his White House renovations](98c21d71-1a91-4502-870a-f8d9e3147d1f.md) · *ft*
 - [Letter: Bald men fighting over a comb. What an apt image](e0d2da68-d898-4f6c-a729-829bea4463ba.md) · *ft*
 - [Letter: AI may become hard for any one country to control](808f1faa-785f-43a4-a733-187d2e5b2d4d.md) · *ft*
 - [Letter: Frustrations of the graduate job applicant](df438db4-da69-42b2-9ab5-2dbf74ced6bd.md) · *ft*
 - [Letter: Should it rebrand itself as ‘Just Stop Importing Oil’?](b9ac121f-c992-42ee-a686-0d9bfb718367.md) · *ft*
+- [Letter: Sudan government’s view of UAE gold heist denials](ec773255-6d86-49d9-9cbe-bb83ed2f2472.md) · *ft*
 - [Letter: The ‘rare earth’ I took home from Antarctica](774ac46c-3ab3-48c2-a473-17d4c5981886.md) · *ft*
 - [Letter: Big Four networks face greatest threat since Arthur Andersen](d1c2a36e-8071-4921-8966-ee8a1476e859.md) · *ft*
 - [Indian diaspora comes through with dollars](96be9e00-0409-48b8-a7aa-97614058f799.md) · *markets*
@@ -15,6 +16,7 @@
 - [Precious stone scarcity squeezes market for alternatives](e3bf2e72-05a4-4be9-98c5-666eae78cae1.md) · *ft*
 - [Jewelled handbags move beyond the red carpet](8ca310e2-c3cb-4785-97ff-2732d9ab3937.md) · *ft*
 - [Manchester makers shine a light on regional craft heritage](4e418d04-1ea2-4818-8bff-5d57d52c4984.md) · *ft*
+- [My Favourite Pieces: Martina Mondadori’s fascination with the floral cross](46b2176b-167e-418f-a69e-49d192de9f62.md) · *ft*
 - [Ring watches become sign of vintage-focused times](d08050d2-6e03-4ea7-b312-443ba2d44214.md) · *ft*
 - [Designers latch on to low-fi looks of the 1990s](22dbb09c-90f2-4765-bfcb-bbf01b71d975.md) · *ft*
 - [The Riviera set: the local makers carving a niche on the Côte d’Azur](97d0bec3-2236-4728-b151-a5f6b2e1ef7d.md) · *ft*
@@ -25,6 +27,7 @@
 - [Transcript: Dear Brits, please save more](4e190941-1bcf-4854-a74b-033c1e5e0cbc.md) · *ft*
 - [Australian property developer collapse ripples into private credit markets](26b050eb-2b32-4d89-b847-4464ada5ff03.md) · *markets*
 - [Memory chip mania isn’t going away, with Dan Kim](d4164a3c-3ae1-46ba-912a-d6fccbc619d7.md) · *technology*
+- [Top US trade official reveals ‘problem’ in UK negotiations](d74b176a-e6d9-447e-b74a-c8611b96c460.md) · *ft*
 - [EU to shore up Arctic ties with fresh Greenland funding](f8b57972-05a0-4566-9f3c-92b9558b33b0.md) · *ft*
 - [Face to face with ancient Egypt](aab34bb1-1361-4b4a-8f09-c1f5b567ca7f.md) · *ft*
 - [Ferrari’s new boutique is a brand extension too far](cf57d88b-e365-4d15-872d-38a62ce88bef.md) · *ft*
@@ -47,6 +50,7 @@
 - [Giorgia Meloni celebrates Italy’s longest-serving government since 1945](0c1d2ab0-3f3d-468e-92d5-218ddc23d885.md) · *ft*
 - [Spain pushes for EU oil and gas tax to pay for climate change response](86da564e-aec7-4d53-b7b8-93bbdd240061.md) · *markets*
 - [The university degree is losing its lustre](54cf40cd-149f-40db-b603-21aecd5f66ec.md) · *ft*
+- [Deutsche Bank led $1bn of troubled lending to Hollywood studio landlord](dd3bc3fe-bda9-40b0-82c2-dcb54e1439f4.md) · *ft*
 - [UK is failing to capitalise on Brexit, says top Trump trade official](0d2beac3-ef62-4cbf-959e-b5c6b9703081.md) · *ft*
 - [Transcript: Top US trade official reveals ‘problem’ in UK negotiations](ef41c635-0200-4bd3-86f0-15c0eab12dca.md) · *ft*
 - [The $275mn question from Guggenheim’s auditor](212311c7-948a-4ee9-b57e-e303eb0eb4f4.md) · *markets*
@@ -93,13 +97,16 @@
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](92be7f78-df54-44b3-adc5-870b7177f502.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](d7609663-c98a-492f-8184-bb6c12b57235.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](e252a325-8ee2-43d1-b2f5-002732210395.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](f6fce9aa-09c1-4615-85c2-f4495089b7d3.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](f72040d6-b500-44b9-8cb5-127a4f92e92e.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](f961c28b-fd85-4e1a-8e69-b55098982e52.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](fe557754-fd2b-42b9-830c-a1ba44f6d1cd.md) · *ft*
 - [Mini Crossword Number 125](aaae3205-fb37-40db-826b-9aaec87e995a.md) · *ft*
 - [Binary Puzzle Number 125](9d48622c-b550-44fe-8d63-93269c5bfb6a.md) · *ft*
 - [Fear not the bond market skinny dippers](3a232341-a470-4270-84a7-5c0e5782db3b.md) · *markets*
+- [Lord Somerleyton: ‘I’m offering a £10mn stake in my family’s historic estate’](9610992d-c70d-4eb8-934a-1ca97d8f78b1.md) · *ft*
 - [Word Circle Number 125](d128d22d-1fa1-4906-883e-5cfc026a8298.md) · *ft*
+- [The 1.5C climate goal is dead](9992ac4f-2305-406d-802b-212a85cb045e.md) · *ft*
 - [UK set to approve Jackdaw gasfield within weeks](27f62928-927e-4ac3-94e1-4f25310b6ae4.md) · *markets*
 - [EQT strikes $2bn deal for insurance broker McGill](29655cf5-bf44-4e99-8f26-208f4c44af84.md) · *markets*
 - [Donald Trump’s Iran war sends US diesel prices to record high](aa71ca9a-b64f-41b6-8e6f-00ce03a47553.md) · *markets*
@@ -115,6 +122,7 @@
 - [Burnham vs Badenoch: Commons showdown](5f9e4984-e5ec-4baa-928d-7c7772277f92.md) · *ft*
 - [Markey, Massachusetts and the limits of generational politics](05d66e73-481f-40df-bf38-35ea73f61aee.md) · *ft*
 - [Andrew Bailey warns of populist threat to central bank independence](a6be8465-63ea-4c5f-8a3e-b46cd5475c7e.md) · *ft*
+- [The five financing scandals facing Reform](042639e8-89d9-4fe6-9b99-73bf2937a700.md) · *ft*
 - [Strong August US payrolls report bolsters odds of September rate rise](546c8b24-a1d6-46f1-a57f-62491c248487.md) · *ft*
 - [Pragmatism should define Burnham’s approach to business](c1d3bf1b-6a56-4271-ad33-d9279354f083.md) · *ft*
 - [Venezuela’s jumbo oil deal does little to appease its creditors](f84c4053-3e14-4666-9543-7e958a1dadb2.md) · *markets*

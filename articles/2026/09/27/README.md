@@ -1,6 +1,6 @@
 # 2026-09-27
 
-35 articles · [September 2026](../README.md)
+39 articles · [September 2026](../README.md)
 
 - [Amazon wades into India’s fast delivery battleground: ‘DoorDash on steroids’](09cf09c4-c6e1-4560-a085-f8504bc74f58.md) · *technology*
 - [Big companies warn lack of ‘AI openness’ could hit investment in Europe](aeabd0d5-be0e-4270-987e-0b119b24b355.md) · *technology*
@@ -16,10 +16,13 @@
 - [Europe braces for LNG tug of war with Asia](474ced6c-b6ba-4d03-af41-bab5fbb6d7e9.md) · *markets*
 - [Big dreams and tiny revenue are new norm for AI IPOs](b5707707-730e-40d3-9ff7-8ebfe27d5708.md) · *markets*
 - [Value of old supertankers soars past new builds as market goes ‘bananas’](a2c22bca-f50a-440d-82f8-1a373859770d.md) · *markets*
+- [Swiss voters reject proposal to strengthen neutrality](aaf4c7d7-b4bc-4b5c-83b7-7f761d315b63.md) · *ft*
 - [The rules of AI etiquette](f2b4f961-6c12-4461-b7bf-1fc36b82f153.md) · *technology*
 - [‘Hope again’: Burnham returns to Labour conference to sell his vision](6c9db7fb-e213-43ca-b4d9-1e809dcfd39a.md) · *ft*
 - [Investors pursue Dubai investment group over missing payments](39eb5cb2-f73e-4c18-8357-f7378428c8e1.md) · *ft*
+- [Burnham signals he will fight election on tax rises to fund social care reform](23cd91df-80c5-45c0-9175-d61b74404f12.md) · *ft*
 - [The EU needs a clearer strategy for partners like Canada](762c1f08-a1bf-4118-8296-52ed96d76fa8.md) · *ft-view*
+- [Maha split shows all is not well with Kennedy’s US health revolution](a1bff0d7-be5a-434f-8856-c45337b9449f.md) · *ft*
 - [Will US jobs data add to pressure on Fed policymakers?](08fe7323-5a2f-4d46-ad64-132ce469b381.md) · *markets*
 - [The India shock: exporting workers to the world](afb910e4-5425-4d3e-b0ef-c1d260f29945.md) · *ft*
 - [Terrorism arrests made in ‘major incident’ near US air base in UK](875027a3-db29-40a6-b17c-fa97c30fd07b.md) · *ft*
@@ -28,6 +31,7 @@
 - [The real lesson from the Man City affair](b15849ac-fa14-43cc-af96-fb9980158693.md) · *ft*
 - [Corporate America embraces cheaper ‘open’ AI models](d9de4776-1fc9-4f2b-aaaf-9961c35d8acd.md) · *technology*
 - [Burnham’s high-stakes speech unlikely to produce a Clause IV moment](48b8a95c-ef76-48a5-8449-0c56865c7e01.md) · *ft*
+- [Donald Trump asked Xi Jinping if China wanted to buy American weapons, US envoy says](8b4690d4-7c02-48af-b117-56faf21c389d.md) · *ft*
 - [World’s worst-performing market slashes minimum price for stocks](04923b0e-a955-4cfa-bd05-cd828807f61d.md) · *markets*
 - [FirstFT: Oil price rise puts more pressure on government bonds](47019489-f00e-4c96-bb79-5c628c89b3a1.md) · *martin-wolf* (technology)
 - [UK to restart resettlement scheme, Shabana Mahmood tells Labour conference](878402a7-eeac-453e-b9db-92156107c5ce.md) · *ft*

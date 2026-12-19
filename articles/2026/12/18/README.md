@@ -1,11 +1,14 @@
 # 2026-12-18
 
-92 articles · [December 2026](../README.md)
+100 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,561](3e885457-0bb1-4f57-b9c2-beb71d2ae14b.md) · *ft*
 - [Burnham government to replace BBC TV licence with household fee](48ac26da-aef6-414d-a502-517264ca4d52.md) · *ft*
 - [Letter: Businesses need to get a grip on AI spending](30a7205f-97c2-4293-818c-8c75a27ade2c.md) · *ft*
+- [Letter: Law firms should pass tech savings on to clients](37288b23-5ada-442b-bfe9-a5c5fdba7b56.md) · *ft*
+- [Letter: Perceptions of war](d10b8323-981d-4daf-a200-e1dac50c25a4.md) · *ft*
 - [Letter: There is a case for putting faculty before students](2c37c452-157f-4ea9-a364-ef3ba44786c0.md) · *ft*
+- [Letter: Driverless cars could make our roads safer](b5db32ac-faa0-41cc-85e9-c113d657cf3f.md) · *ft*
 - [Letter: Britain must put its money behind homegrown chips](b9b682c6-0d0f-4aaf-a5ba-7c1fe355e7cb.md) · *ft*
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
@@ -13,6 +16,7 @@
 - [Chinese IPO applications plummet 94% in second half](ff0b6d85-e0b6-4619-a2f8-8f333c016b0e.md) · *world*
 - [Asian stocks post modest gains after big Wall Street jump](ac21d00c-5b60-4c5b-8d37-207ae080376f.md) · *home*
 - [The twin trials dragging down a political dynasty](65975ddb-d1e3-4793-b190-9b1b9c5dfd93.md) · *world*
+- [Transcript: Do dead robots bounce?](85a50b1f-f153-4aa6-a0ed-1b9f9c1052b4.md) · *ft*
 - [US commerce secretary blames other Trump officials over Nvidia scandal](bfb45b7e-742e-47dc-8a13-fe5a8a891d84.md) · *ft*
 - [How China is winning the car wars. With Michael Dunne](eabaf6ac-0f42-41c9-a42f-bec41c255182.md) · *companies*
 - [How pricing can help manage water scarcity](5f0b7379-d62a-4d5f-bef0-7e779ef15430.md) · *companies*
@@ -20,10 +24,12 @@
 - [China leaps ahead with AI-powered sewage treatment](4f040c0a-2a59-4518-9dad-fa556d015471.md) · *companies*
 - [Lough Neagh faces crisis from neglect and bad decisions](57fea90e-731e-4928-83e5-1fbd2a2e3194.md) · *companies*
 - [Anthropic debates whether AI chatbot might deserve rights](162b3a6b-db18-4194-8e7f-29e41be50ebd.md) · *companies*
+- [The man spending Christmas alone on Everest](542c562c-9da3-46c7-a7fa-797daf15388e.md) · *ft*
 - [The mysterious science of water](903d011b-7d2b-491d-8267-c4ce5d276e64.md) · *ft*
 - [London’s best new restaurants of 2026](89faeeab-5355-493b-875b-7a87ef727f7a.md) · *world*
 - [Europe’s extreme drought exposes business to water stresses](548804b5-855f-44b4-8910-da0d30b2d672.md) · *companies*
 - [FTAV’s big Xmas charts quiz](40a3feb8-f254-4c40-8e00-074feba654d1.md) · *home*
+- [The 10 best TV shows of 2026](ad9bcf21-279d-40db-a39b-c4b689a2baec.md) · *ft*
 - [James Blunt talks taste](71f70f75-97cf-4217-9f37-4622001f5cee.md) · *ft*
 - [The looming hazards in the UK’s corporate reporting overhaul](337807f1-4850-4329-837c-9598298c5f14.md) · *companies*
 - [Forget ‘M&Ms and cheap wine’: UFC owners bet £4.5bn on transforming theatre](445299f2-86ae-4084-bd29-21f9c790bfa7.md) · *companies*
@@ -46,11 +52,13 @@
 - [Are you buying BP?](b539c89b-9e9b-4b89-939e-48960d7ccfaf.md) · *companies*
 - [AI: The CEO View](2427d882-a192-47e1-87e0-8da450b3a1a4.md) · *technology*
 - [Transcript: US commerce secretary blames other Trump officials over Nvidia scandal](9346dce0-0d75-449a-8605-49cf4544e368.md) · *ft*
+- [Transcript: How China is winning the car wars. With Michael Dunne](f129ee11-09c9-4f5c-8b82-825a31fa5199.md) · *ft*
 - [Italy’s stance on climate reforms may risk EU budget talks, Sweden warns](477b6ef2-2cef-41b4-97bf-412c18f935e6.md) · *world*
 - [Momentum vs volatility vs fundamentals](ce85d2ed-2e51-4f15-acfc-b39474a0832a.md) · *markets*
 - [India’s Motel 6 owner Oyo goes public on third attempt](2c5b609a-9b2b-4d54-8bb2-efe3c709c715.md) · *world*
 - [‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales](d1f5b15b-8c13-4bec-b45e-6bd25a439330.md) · *world*
 - [Japan approves sweeping defence overhaul to combat rising threats](6692743e-56d1-4f27-9b7e-f1ea9cd19da5.md) · *home*
+- [FTAV’s further reading](e22d578b-9d18-4707-bd41-918a2de5eb54.md) · *alphaville*
 - [Apocalypse now — inside the hidden churches of Peru](af4d0802-860b-4def-9b1a-ef2b85e5b3eb.md) · *world*
 - [Andy Burnham’s 10-year plan presumes the state knows best](c6983414-0644-4fad-87ef-e5644279a7f6.md) · *world*
 - [Bank of Japan raises rates amid inflation pressure and yen weakness](71e0f823-6fbe-4731-b1f7-c0f290ac9b8b.md) · *world*

@@ -1,13 +1,16 @@
 # 2026-11-14
 
-49 articles · [November 2026](../README.md)
+58 articles · [November 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,413](14c47ad7-9578-453c-9b97-567c92fa5f11.md) · *ft*
 - [FT Crossword: Number 18,532](fc544906-39e7-4aec-82d6-3d5757040bfa.md) · *ft*
 - [Clarification: High UK emigration](ce1ba899-4916-42da-8449-e0804f590339.md) · *ft*
 - [Correction: Central Yards development](723137b3-7c84-495f-a8e0-e7572defeebe.md) · *ft*
 - [Letter: Gen Z slang just reflects the gamified world of dating](540a2562-3f1e-46ee-89d3-4a8ef6635e28.md) · *ft*
+- [Letter: Britain’s first road movie?](f33c2d75-c2b8-4d23-b421-3ffc5320593c.md) · *ft*
 - [Letter: The business case for pedestrianising big cities](0fe145d3-1840-4a9b-943d-59b978271ae9.md) · *ft*
+- [Letter: This tech revolution will leave us all worse off](4c9a44e2-617f-4f02-a0a4-48a6f064c1df.md) · *gillian-tett*
+- [Letter: Your headline would have been true in 1870, not 2026](5d685059-924e-44f9-a7c4-9362bb2f1927.md) · *ft*
 - [Letter: Prussian blue — the accident crowning Hokusai’s career](c5860e06-0254-4cd7-8d01-d827ce61c28a.md) · *ft*
 - [Letter: Burnham’s growth plan risks repeating mistakes of postwar era](9072b900-5807-42c2-aa52-de99dce8bd17.md) · *ft*
 - [India pins hopes on AI start-up to avoid becoming ‘digital colony’](599cd9ab-dbd0-4c0d-818a-f6270871cd97.md) · *technology*
@@ -17,6 +20,7 @@
 - [The writer telling the stories of the generation lost to Aids](779d8c10-d292-4d2b-923b-18b7fe5d86b0.md) · *ft*
 - [At home with the rollicking Rollitts](08d57956-74a0-4192-b8c2-71e680d8bd06.md) · *ft*
 - [Consumer giants summon armies of influencers to win over Gen Z](d0d18617-0a59-4435-b659-7a50f6f7aba2.md) · *technology*
+- [Composer Yudania Gómez Heredia’s guide to Nuremberg](f86213c1-72a4-4928-bfa5-c2a80761f174.md) · *ft*
 - [Val d’Isère vs Verbier: which has the edge?](349fa282-9e09-4357-a457-b2b514320d36.md) · *ft*
 - [What Europe’s rising public debt means for your portfolio](45684ea3-dba8-476b-8667-2cdbdb5dfd8d.md) · *markets*
 - [The perfect subject for an opera? The Christmas story](39663dac-6bbc-4228-996f-2b49dc195fad.md) · *ft*
@@ -38,14 +42,19 @@
 - [Does your child have a side hustle?](d309eebb-21b7-4b8e-bebd-83de96b0a184.md) · *technology*
 - [Treat prediction markets like futures trading](b5bdf7c5-242b-4078-b3fd-a86b488d5a3a.md) · *markets*
 - [The Nvidia board’s artificial independence](e141a5ea-5aa4-491b-88a4-369cfc67693a.md) · *alphaville*
+- [A Vinted ban would sell young entrepreneurs short](1ce0667f-1ff9-4d82-bf85-5d112f77310a.md) · *ft*
 - [Transcript: Martin Wolf on the US midterms — Trump loses. European populism lives on.](09a33abd-3500-4c3e-b343-56325e934a42.md) · *martin-wolf*
 - [Hedge fund woes expose the dangers of hot money once again](7c60b026-23ff-4b50-8a2b-7e9614ef7970.md) · *markets*
 - [Germany suffers setback in joining fighter jet project](3ba2bcd1-b80c-48a2-91c7-35f25366f8aa.md) · *ft*
 - [BoE chief economist says further rate rises needed to combat inflation](806b0158-41c5-4db2-ac33-93621f72297b.md) · *ft*
 - [Milburn review to call for tens of thousands of further education places](5f2242d2-4fb3-4d9c-aa23-ed0c1253f7ab.md) · *ft*
+- [House & Home Ski Living Special 2026](b857715d-b031-4279-b4e9-7559c0c7bbd7.md) · *ft*
+- [Manchester United: a fate worse than debt](b76baec1-6b90-406a-a23a-150904837304.md) · *ft*
+- [Passengers face widespread disruption after US air traffic control outage](f66f9811-59a2-4e52-a944-c7ed81dabc50.md) · *ft*
 - [Chart of the Week: The great market rotation](936376d1-4a69-4a3c-8975-3c55e9cb9d42.md) · *unhedged*
 - [Nvidia exposed to possible lawsuits after Jensen Huang’s downfall](4aba8386-35cc-463b-a79c-a0c85c362c89.md) · *technology*
 - [Europe Express: opening a security can of worms](4f951f7e-5ea7-41bf-91f0-d550f2231a33.md) · *ft*
+- [Makers of obesity drugs hit back at claims of negative side effects](acca0ba8-913d-4a8a-8d3b-a5521ed1cfc2.md) · *ft*
 - [Argentina’s Javier Milei clashes with his government’s most popular leader](eb3613fa-81ec-4cad-884d-39a20400e147.md) · *ft*
 - [US floats Nato membership for Donbas withdrawal deal, Zelenskyy says](24319e2d-1a34-4a72-8c91-008d974234f9.md) · *ft*
 - [How Trump’s midterm gerrymandering flopped](d99f635f-6223-45fc-8429-2ac36b28d080.md) · *ft*

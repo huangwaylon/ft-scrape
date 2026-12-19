@@ -1,11 +1,14 @@
 # 2026-10-28
 
-228 articles · [October 2026](../README.md)
+287 articles · [October 2026](../README.md)
 
+- [Sizewell nuclear plant is ‘terrible deal’ for British taxpayers, MPs conclude](bc330ee4-f151-4552-88a8-8879a26d8fdd.md) · *ft*
 - [Letter: FRC probe of Man City hardly inspires confidence](9ac8b6fa-64cf-41bd-bc43-3374471aa81d.md) · *ft*
 - [Letter: Amnesia is a good ploy for starting salary negotiations](687f52f1-e170-4510-a763-450a0752be6c.md) · *ft*
+- [Letter: Let’s see Labour’s Energy Wealth Fund for what it is](91b302e2-6ed2-4652-ba98-8070223a2ec4.md) · *ft*
 - [Letter: Why ‘tax burden’ is such an unhelpful descriptor](cf83d52f-38e0-4fa0-820d-e578c727b56f.md) · *ft*
 - [Letter: Europe’s task is to own the next tech breakthrough](a4869067-639a-4061-8952-5b7342fcaac2.md) · *ft*
+- [Letter: The secret to British power in the Napoleonic era](0eccf0f1-e09c-43d7-8d98-7412f73ed642.md) · *ft*
 - [Letter: International gas markets still have vulnerabilities](ea333334-0a34-466c-825b-9e93951bc4ec.md) · *ft*
 - [Letter: Tasty headline](f876d3bd-fd54-420b-a26b-fb87bf742b83.md) · *ft*
 - [Letter: Ending the stand-off over Russia’s frozen central bank assets](0773e371-f4c4-4b64-b7eb-83eb7f94d2b6.md) · *ft*
@@ -19,12 +22,17 @@
 - [What a local ceasefire means for the Russia-Ukraine war](77d0bba5-264d-4c2e-bdbc-d8493b1b4a25.md) · *markets*
 - [Anthropic’s seven founders tighten grip ahead of blockbuster IPO](24a35e41-2641-4cec-97f5-a974412f9952.md) · *technology*
 - [New York members’ club battles distressed debt fund over prime Milan site](947e51cf-0878-441a-8603-322009b705c1.md) · *ft*
+- [What comes after the British high street?](6bb846d3-3311-49a9-87b8-c4f164f3dc27.md) · *ft*
+- [A fashion homecoming in Taiwan](65fafd3a-df3a-4e5a-a86f-e75fdd220d3b.md) · *ft*
 - [UK defence ministry spent £186mn more on Palantir than value of public contracts](5c237fb3-23ba-4c1a-9257-fd66b9d42d6c.md) · *technology*
 - [FT Ranking: Europe’s Long-Term Growth Champions 2027](14740b3a-2797-414e-8498-1f835dd36bfb.md) · *ft*
+- [Virtue and Rosalind — Anne Serre’s reflections in a hall of mirrors](07b1e5e2-a071-4f88-8773-1ccc311409ac.md) · *ft*
 - [Diwali dressing is evolving . . . and going global](1e1a80ed-43cc-4428-9533-0455b4d3790a.md) · *ft*
 - [Warner Music’s Guy Moot: ‘LA is incredible, but I miss London street life’](d87f2f36-073f-4cb6-9aad-d0d2bc50de66.md) · *ft*
 - [The Trump sons’ global network: money, influence and the family business](a89fa128-8fcb-4ff4-bd8b-6bb591ccd9c1.md) · *ft*
 - [AI maths advances raise fears over security of global encryption](694dbd7b-7096-47fe-b134-5275a1fb7b87.md) · *technology*
+- [Blue Planet III TV review — BBC’s Attenborough-narrated documentary is a perfectly crafted spectacle](ec090215-c60e-42b8-ace0-4164d64d8328.md) · *ft*
+- [Polymarket’s top trader is sports gambler ‘Swiss Tony’](06c5ed21-d06d-4582-ac21-160d1047b008.md) · *ft*
 - [ETFs use ‘perps’ to offer bets on private companies such as Anthropic and OpenAI](b5407b4e-3f63-451b-95b9-d7162ed3d0bf.md) · *markets*
 - [‘I want this over so much’: weary US voters face deluge of election ads](40ba9df7-cb00-4717-814d-55f86983bc00.md) · *technology*
 - [Tokyo’s best private museums, by leading curator Mami Kataoka](ac26bb48-90af-48b6-8fc5-9788d268b8f3.md) · *ft*
@@ -55,6 +63,8 @@
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](082a388b-8b8d-4277-aae8-1431c4876a66.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](08a545fe-2eaa-4b56-9aef-575b90b820c7.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](0b28213b-6803-4ef6-a1d0-cb931a301d62.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](0c810fc8-52ee-4125-955d-e35f8fc08785.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](0d8c1b95-9305-4f46-a123-889a51d88d88.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](0ea3a2f8-dcce-4efa-97f2-c0d10bf4642d.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](10f4543d-7dad-475f-953d-48af8e2ec6db.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](1134383f-a562-4ad8-8904-6e6b75a19122.md) · *ft*
@@ -62,17 +72,26 @@
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](11c1ec40-3a96-412d-a177-281d384086fc.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](1257b10d-9c89-4f57-961d-76ecf9183e39.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](13b151ee-93ce-46ba-96d8-347af24b4682.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](15e539ca-4989-4b56-a40b-c33380e24260.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](17d63b72-d52d-4aab-a151-c1d8b0d753ab.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](18013524-f60d-49e1-8fb5-2acc5f75ef45.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](1a31333a-8435-4c1c-9c46-79da31c09708.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](1c3cb4d5-c6bb-4271-b619-fba32979f86a.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](237706b8-a7e2-4856-a6fe-1da63a55b286.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](2871e0dd-71a1-425e-a20c-e471cc228b67.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](2900f472-dc51-402b-8ceb-4bcc9ba15753.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](29101388-329d-4f92-b5bd-f8378573a43c.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](2f777f98-d8b2-4135-bbb4-41ef45f12d9c.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](2fdfeec3-28c0-4114-a0b7-080a31778db4.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](317d8475-7a0a-47d6-8191-d116edf0d90c.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](33e0e383-3786-4d7b-95b2-1b5f89f4e998.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](355d4404-dbd2-4de8-9ca1-d718043f4663.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](361a6eb7-2732-4f8b-9b95-da03bdbbb32b.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](3afa6e9b-4f4f-4e4e-9e79-7a911abbf40f.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](3e895b66-f7f5-4546-87c4-94364ae4afb2.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](40d99af7-e172-4df4-adf3-e8c762e52642.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](4153158a-ec2a-49f0-850c-7ba1c36e24ab.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](4369392a-05a9-49bf-b899-258b1249f081.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](43bb11be-d76f-4a82-991a-268e02aaf3c1.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](44d4c775-b387-47cb-9656-5d459bf2c2dd.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](46754125-8347-4105-92df-8586859b9c37.md) · *ft*
@@ -80,9 +99,14 @@
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](479aeb46-e5d5-44e1-a767-2360cdaa4bc8.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](49418753-5b00-4249-a0d3-adbd7898ef17.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](4b07690b-c7ba-420a-b4bb-f0108dd7e34b.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](4cb17934-7999-4f7c-9ed7-506787ee4f71.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](4f409c95-9938-460a-9bbe-51fc65a583e2.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](526f9a73-f46e-4848-b323-670a2d85266d.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](54f3b8ae-5b80-4b6b-b91a-10b00b358635.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](570c307f-c8ad-4950-8a25-a3370f577d4b.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](5bb9856d-277c-4b58-b483-c26f55d03646.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](5becb045-5dab-47a4-b74c-e153df16a4da.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](5d85239b-1070-403b-a8be-c5191c497202.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](5dc6bc00-596c-4105-91aa-83557b69a953.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](5e06d731-8640-4848-8db0-30481e449e89.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](6277cc45-e357-40a0-965d-69e01ab4502f.md) · *ft*
@@ -92,33 +116,43 @@
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](679fae72-d18e-40ca-915d-ccff2a06b068.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](685b8f60-4345-47f8-88ce-4b3ce871deb6.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](68c10933-0b5e-4be9-b039-66b00940d629.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](6a8646ad-2294-4e5c-89f4-c3d25dace8d7.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](6b4f0aea-dfd3-47c4-be37-85ebd290d2e2.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](6bc49f80-f12b-4765-a805-b7cd2306c828.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](6da427a4-de7e-4235-9f8c-f6912f64f548.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](6ff55f8e-372f-4e73-a536-e319e68f98f6.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](714f65bc-35ca-4bf4-a2bb-dd093aa8c78c.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](71867b71-f25a-4e57-a8de-181c0dcc03b3.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](7465a57a-1512-4439-b1f3-19a1bcb1b015.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](765c4d95-d74a-4e20-a66e-49e375a8b6da.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](79c782ab-1932-4f07-8c9d-f70e3b9b01bd.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](7c130679-e514-4661-b871-bfffb1908f78.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](7cc07daa-ed64-4660-a1cb-6296cf933356.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](7d448e26-bf35-42bf-b849-fde9ecdde9da.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](7e6e26b8-e7a2-4dc1-9bb1-2d8b583f2d55.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](7fadc2c8-9dd7-4d38-b87e-86f922590f8e.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](80acb561-34e2-4b71-b4b3-b564f3ec54ce.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](8100ac87-db49-4687-82c9-66133fc7524d.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](81ad4334-bc8a-4b2b-a578-13b2c782f3b4.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](8293cb1e-f441-4bd8-9019-23b2966dacff.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](83e1596e-74be-4249-bd24-7f771b66692d.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](8695a635-7c98-4994-a946-097c1e79b2ba.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](8a88a7f3-02e4-47aa-abab-c66cb36f8ed4.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](8d5a65a0-26fc-49eb-80a6-12411daf2fb5.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](8f3a0406-c85a-4af4-b900-d6a563aa5178.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](90337be1-08d4-42c0-bd5e-8ec2b9f28965.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](906554a4-609f-4468-b4a6-5fe6e96ee288.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](907f4c4d-8032-432c-9d12-6357b15f938d.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](931a6558-494b-4426-b740-a9538b933c84.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](947740b9-5306-421a-8348-171e51cb65fc.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](96e6b6e2-eeae-46b0-b0ac-51a9a15f8ad5.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](980e1ace-21cb-453b-9207-ec79560af03a.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](998fa6d9-7399-484f-a8e2-78019ade5109.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](9db95754-1953-4f70-a44f-ce5a21f30171.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](9ff58ffe-ff23-4ae0-9bac-8c3850944daa.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](a29011b4-5029-4a4b-985a-244fbccbde4d.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](a320fab7-d3fa-4aa3-ba08-ea7bd8a4301d.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](a3ce2128-5600-43e7-8a85-d84c0e459836.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](a43354da-226c-4f9d-aaf8-65b8a3b01497.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](a6122112-34c0-4425-bf8d-dc4e10746b65.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](a8faf8ac-4a38-4bd7-b64f-6d6b216b7e2e.md) · *ft*
@@ -145,32 +179,46 @@
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](c78e0319-09ea-434a-8d71-97d703bbe1cc.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](c992b82d-3d36-4ecd-bd7e-d83ca349c9b0.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](cbfcac8e-9f02-4715-b610-e6af20a5e11c.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](ccc818e2-9ce1-4ef2-9202-4c10617e8696.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d006e825-a3df-4741-abae-b304e3bdecbb.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d1349011-2444-4706-9a58-787bac0ca851.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d3defd32-df21-4c4a-8e88-e4de1965ca57.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d512f57f-7b15-4518-ab55-6e963b8c0f4e.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d5d44207-f75f-4543-a3af-4b05a1ee2eee.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d5f15622-0229-4e12-af60-6b351429df3a.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d6c197d9-a70c-4898-ae80-b6d860f94dd0.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d8e8ba87-a5bb-42c6-a5c5-4cd422d1cb70.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](d91a2f32-5a22-48b0-97c8-daaa3b5b51ec.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](db8d4064-d494-4f16-87f9-5bed1625e758.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](dedeec43-866d-42af-b1ba-ac1f720efc36.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](df80bd56-f433-4011-a407-91286bed13e9.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](e0d36cbf-19c4-4655-bf27-ad567fcf93bb.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](e1301c4d-16ee-4c09-846d-7f979ff3e6eb.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](e512db1d-1327-4a67-94f4-07b70d25c69c.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](e620a59b-2545-44a6-b950-b135531c30a3.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](e654fbe3-5010-4a77-9de4-e1a1e2f06c5e.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](ecf3a77e-0df3-4c20-9329-00f6660ffccb.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](ee0fb730-55bc-4864-8f40-51a7114cf2a9.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](ef022fc9-6be4-439e-9f50-56bd9093a133.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](eff7c988-b78a-4feb-896d-63195c4bfe9d.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f1f3498c-7af9-42a7-99cb-76167724acf1.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f50f747e-8938-4ba9-a88f-280f0a70813c.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f54c9aab-2151-4630-8e5a-fd52b38c209e.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f59236ad-b226-4ea4-929a-7ca7ce90153b.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f7047cc4-c26a-4084-854c-3ab05c804de1.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f7362686-47e0-41e9-8b4d-bafe8ff78e3b.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](f8d8e94f-8a4c-4892-9af3-9b78615df956.md) · *ft*
+- [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](fd658cc0-7404-4a00-8384-67fa5996503a.md) · *ft*
 - [UK Budget 2026 as it happened: Banks hit out at Healey’s tax increase](fd866105-957c-4212-86cb-b85ef0e28a02.md) · *ft*
 - [Lancashire, Devon and Surrey to have elected mayors as Burnham pushes devolution](c1660131-5502-4a10-88b0-f3b3ae659e28.md) · *ft*
 - [The FT verdict on Labour Budgets since 1924](7e2104c4-e962-4386-8806-84624ddd5bce.md) · *ft*
 - [Mercedes-Benz vows to stay in China as sales slump](79fb812b-8959-424b-9378-8b1a237be449.md) · *ft*
 - [CATL’s next bet is bigger than electric cars](68dac805-791f-42cd-a865-8d66af90558d.md) · *lex*
 - [The ECB needs a smooth transmission and a smooth transition](66bc5487-04aa-4699-a010-c446c536cf48.md) · *ft*
+- [Volodymyr Zelenskyy opens door to security guarantees for Russia](8ec7d6f2-403a-4f80-89fc-5ed5e75fed63.md) · *ft*
+- [Why even America’s ‘haves’ are feeling the squeeze](624f7138-96b0-4752-96f1-b54f2b18742b.md) · *ft*
+- [At least 68 killed in collision of high-speed trains in Spain](3500a00d-d676-4460-83f8-8ea2bfce1049.md) · *ft*
+- [GSK shares slide after weaker vaccine sales](a9c75c2d-9267-4098-83b2-2d03f67eaacb.md) · *ft*
 - [Bridge: Refusing finesse likely to fail key component to bringing home required tricks](d2592459-ee90-43ad-a894-261bfc6be19f.md) · *ft*
 - [The great American investment boom](8c40598a-a946-4901-a59c-c513689a5351.md) · *ft*
 - [Seven of the best new hotel restaurants](cbd42be5-239f-4989-852a-aa4980f83f74.md) · *ft*
@@ -192,24 +240,33 @@
 - [Mubadala Capital dealmaker to launch his own venture fund](e9827543-51c9-451b-b180-e7e2276aa957.md) · *markets*
 - [What the Budget means for your money](b12b9119-6ed2-40a0-bbb9-1af06f19f79b.md) · *ft*
 - [Bank of England able to take UK Budget in its stride despite slippage in deficit reduction](4fe7b495-a682-4f69-a385-a02c892db0d7.md) · *markets*
+- [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](1715b3f8-356e-4284-8f53-d932c3fbac38.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](19bf5c7f-5d96-47e8-b82d-59f6d80c7038.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](1e2b4cf2-3d06-427a-9faf-88cb76a9c952.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](25baf68f-c39a-4e31-839a-bdb58f124acb.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](2c9d62e5-5560-4cf9-a8b5-c05d3a0fd3ea.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](30b2b305-1bdd-4b62-8f91-ea30e6f2f141.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](318c9392-987a-4c77-b0c8-985098540598.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](39d53b8b-7c78-485d-80b8-52442d8c2fcb.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](46168cfe-ace2-4cd6-8242-8e9a69d79080.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](5110cc0c-1814-4928-bdca-280b00787e96.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](a1992737-0dc3-4bb7-b150-49cac3eec512.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](b0457e3f-4bea-4f18-b2c5-2e636ad69637.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](b40e4ad7-1356-4187-a93c-43a0febeedf8.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](bbba5d0f-e0ce-4ca5-b11d-8bd75b22e0d0.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](c251b409-3006-43e4-92f2-4588827531c7.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](cabd7fd7-ed88-43fc-98cf-d7331dd25025.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](d433c01e-9fd1-4124-b6f1-423c6a494233.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](e3e35a6a-051d-40f1-bb13-b3a27c7332f6.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank holds rates steady despite worsening US inflation](f14f9ab6-c5fc-4690-9615-d0697f180310.md) · *ft*
 - [Risky business? Why failure may be the new normal](0cd47fb7-6de2-476f-a557-6f9647c9de88.md) · *technology*
+- [Finally, after Liz Truss, an actual mini-Budget](e34efd2f-107c-410c-9976-d0b8c5b156e0.md) · *ft*
+- [The thwarted Budget of a thwarted government](de0f2126-01ac-4a25-a04b-5376b3540584.md) · *ft*
 - [HMRC creates list of 200 billionaires in tax crackdown on UK’s wealthiest](c8c12f19-6e23-4e43-926a-463ba0bcc9d0.md) · *ft*
 - [Why small-fry Budget measures can still have a big impact](98d360d8-0f03-424b-a2e0-63629bea2974.md) · *lex*
 - [US judge Alvin Hellerstein who oversaw Archegos and Maduro cases dies at 92](3d34364f-ef72-43b3-b3f8-3aa0305cca05.md) · *ft*
+- [Israel’s Arabs seek a slice of power](e73bd81d-89b4-4ef4-9be0-459bcc97633b.md) · *ft*
+- [How Israel’s opposition fell short against Benjamin Netanyahu](6a370b14-23e9-43e9-8489-2732ac5a74f3.md) · *ft*
 - [Cash Isa U-turn a ‘victory for common sense’ say wealth managers](bdd62d6d-6fb5-45f8-9b40-6d1fde402834.md) · *ft*
 - [Sovereign wealth funds to be taxed on UK property investments](c99b96ff-9a5f-477d-9056-7c5cf2afa3a9.md) · *ft*
 - [Fed holds interest rates as expected and upgrades view on economy](b6900d10-6b9c-4d9b-984b-14284eef2f20.md) · *ft*
@@ -218,6 +275,7 @@
 - [Britain’s Budget buys time but ducks the hard choices](089b0e61-32bc-4f43-90a4-ceeb693c2dea.md) · *ft-view*
 - [‘Is that it?’: Opposition parties attack Healey for lack of ambition](de6a8b48-1afe-4ece-9d21-27160b2d97a4.md) · *ft*
 - [Let’s keep Isas simple](722c0e11-805a-4a0c-aeee-04545dae72cf.md) · *ft*
+- [HMRC prepares £1.3bn tax squeeze on self-employed](142690bf-4294-401f-a13a-81a8f4b70494.md) · *ft*
 - [Healey fiddles while the UK stagnates](2d14dcd5-090b-4995-b4ab-d2123b145445.md) · *martin-wolf*
 - [Weil leadership tells partners firm should be dissolved](0476f216-0060-475c-962f-61d73d7d660b.md) · *ft*
 - [Chancellor’s Budget placates markets but delays crunch decisions](165e3954-19cc-469e-9eab-1557953bbb19.md) · *ft*
@@ -228,5 +286,6 @@
 - [Republicans seek to deflect Epstein anger on to Democrats](5835eefc-acb2-4e4e-9693-60f5c2467977.md) · *ft*
 - [Donald Trump calls for Alaska Democrat to be banned from Senate race](7526e915-2590-4b42-85df-20bb89040db8.md) · *ft*
 - [Federal Reserve holds fire on interest rates despite intensifying inflation](f31fccd8-e9b6-4b01-989d-790ca6bb4d29.md) · *ft*
+- [FirstFT: End of the road for Weil](a9aec380-e9e5-4e7e-8281-906bb1aaa76e.md) · *ft*
 - [FT Crossword: Number 18,518](f5757b37-e9a7-42ae-8ec9-17aef86bfd1a.md) · *ft*
 - [North Korean labour advertised online to Russian factories](cd2d6011-3c25-464f-bb81-2ef6d2c88f27.md) · *ft*

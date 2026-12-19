@@ -1,7 +1,8 @@
 # 2026-09-08
 
-101 articles · [September 2026](../README.md)
+122 articles · [September 2026](../README.md)
 
+- [Letter: Supply chain expert’s take on the new technology](50cce7f2-b0ce-4408-9a8e-ffd5228f5040.md) · *ft*
 - [Letter: How to end the discontent over sharing the spoils](213c0bb9-d4bf-4a4f-8d33-4b0ffc9901fe.md) · *ft*
 - [Letter: Lunching alone is under-appreciated](2163db8b-7569-446c-b2ec-db59d33eecfc.md) · *ft*
 - [Letter: China may have a solution to maritime cargo overflow](14e90a7f-e77b-4561-8eea-817dc43cf0a7.md) · *ft*
@@ -10,14 +11,19 @@
 - [India’s National Stock Exchange to list after finally clearing IPO hurdles](32bee3d5-f018-4e8e-86cf-7ebe37f6c4a3.md) · *ft*
 - [Argentina will file criminal case against Falklands oil driller](5a4cac41-4a23-48df-87f3-77db860a8284.md) · *markets*
 - [Huawei drives China’s push to make advanced chips](36333a53-4063-4aad-8df9-8d2f9d0048a3.md) · *technology*
+- [China’s 25% export surge sets stage for record annual trade surplus](56bcc2fb-99eb-4ad9-af67-101c8d0382cb.md) · *ft*
 - [Is the global maritime order breaking down?](713122f2-9002-4645-b7fd-07975f8b9a08.md) · *markets*
+- [Geneva vs Zurich: which is the better safe haven?](17ec4338-abc3-4352-b3a1-68382ff6b61f.md) · *ft*
 - [How we calculated the FT CEO Performance Ranking](092769b3-bb30-4ffa-9a3e-1e5083279a22.md) · *ft*
 - [The ‘water batteries’ that could be a crucial complement to renewables](76851dfb-fb94-4861-8f30-d10d67762f9a.md) · *ft*
 - [The next frontier in renewables: floating wind turbines](d29d0e83-8580-4d8b-bc3e-c6e81267ff2c.md) · *ft*
 - [Grenfell’s £1.2bn legal legacy](4d088758-d853-484a-8e5d-0413a39212a3.md) · *ft*
 - [European ‘wealth’ threatened by decline of region’s carmakers](8c7369b7-a803-4978-99bf-8b13a2550563.md) · *ft*
 - [Wear in the World: the suits loved by Norway’s high-flyers](52fef57f-3fef-419a-b64c-ca2eda5b747a.md) · *ft*
+- [The battle to prove who owns Gaza’s ruins](ab6233dc-bfdb-48d8-b71c-864ec040e78d.md) · *ft*
 - [Who is Britain’s best CEO? You decide](410ee6b6-177b-46fb-9e9c-d388322725c5.md) · *ft*
+- [How cement can be made greener](dd9f09d1-fc77-49f4-97a4-3b9fb4648450.md) · *ft*
+- [The joy of messy eating](ceb38ebf-f439-4986-995b-82eaba79d985.md) · *ft*
 - [The world’s approach to sovereign debt needs to change](e4853480-b6a6-4ae7-81d5-aa2cf819093e.md) · *markets*
 - [Offshore borrowing in renminbi hits record high of nearly $150bn](1de12ab6-0343-4113-a832-b0f11c3a9b7a.md) · *markets*
 - [Anthropic and OpenAI bankers push for top-tier credit ratings post-IPO](aa304856-cade-4ad8-a2bf-2dd34fa75b1b.md) · *markets*
@@ -26,11 +32,14 @@
 - [The world’s $2tn interest bill](4f28ef6c-f727-4d36-88a3-bbdbd13ddfbf.md) · *markets*
 - [EU opens door to bigger corporate mergers](7c53cee9-3066-4722-acf6-17daa2f54631.md) · *ft*
 - [The wild and unexpected delight of being a virtual farmer](3a497ce8-e63c-468e-8778-c03752bbe816.md) · *ft*
+- [Hedge fund Millennium seeks tax deal to boost Geneva presence](200221ed-8712-4e43-8160-23b7b9c40a04.md) · *ft*
 - [‘Apollo premium’ drives up debt costs for private equity giant’s portfolio companies](0facf3c4-147e-4696-9849-d68a4b744bd6.md) · *markets*
+- [Merz’s CDU in crisis after far-right victory in Saxony-Anhalt](22eacb3c-6cab-490d-a117-75ba90a2d35c.md) · *ft*
 - [Why Japan Inc can brush off interest-rate hikes — and America can’t](462fddd0-850d-46e0-b2e7-5804d483ab52.md) · *equities*
 - [The cost of being Apollo](2f0b8e53-60dc-4d31-b31f-9534908c10ae.md) · *markets*
 - [Global shipping rules are collapsing, say maritime nations](c6517e52-b855-487c-8408-7071936cf3b0.md) · *ft*
 - [AI is ushering in an era of mass toe-treading at work](ed214778-2a6d-4862-99b5-abc256daff92.md) · *technology*
+- [Labour’s muddled migration policy won’t stop thuggery](22792fd1-e089-4e56-9ece-171c56ffe422.md) · *ft*
 - [Transcript: Is the global maritime order breaking down?](6caddfd7-44a2-4908-b159-01f0bc3843e5.md) · *ft*
 - [Colin from Accounts season 3 review — a fond farewell to one of the best comedies on television](44ef7fd5-557a-4b40-902b-fba8dc2640cb.md) · *ft*
 - [Mistral raises record €3bn as Europe strains to keep pace in AI race](adbf5262-c4d5-4312-a9b8-4d3cf30c9e00.md) · *technology*
@@ -45,6 +54,7 @@
 - [Reading scores plummet as ‘digital distraction’ harms students](0b38ab3f-c12a-44e2-8b42-f2d7e5cdc52c.md) · *technology*
 - [DWS embraces Deutsche Bank name eight years after distancing itself](b5cb6500-89be-42a4-a417-e0d252e5e0e8.md) · *markets*
 - [The complicated implications of the spectacular ‘Apollo premium’](98d06e87-83f0-45dc-b69b-418fc789ac96.md) · *alphaville*
+- [School politics class: The five financing scandals facing Reform](20113117-9f3e-4088-b1d1-c8ae273ccd7b.md) · *ft*
 - [The political challenge of Britain’s mounting debt costs](10717d24-c247-4522-b6d6-6e4ea0947cc3.md) · *ft*
 - [Saudi energy facilities hit by wave of Houthi strikes](d9bc67e2-97f4-47ef-8de5-1ae48d841018.md) · *markets*
 - [Will data centres avoid the curse of the mega-project?](9f2c4755-6425-420c-a061-1a76a6da7c6d.md) · *lex*
@@ -53,24 +63,34 @@
 - [7 things to know about Christopher Kane at Mulberry](9a02361c-658b-4c85-bee4-741f29159bb4.md) · *ft*
 - [The counterfeit cigarettes made inside the EU](a5092cb2-1625-47b8-b0b2-7bafefdd05da.md) · *ft*
 - [Europe plays catch-up in space](e8273e59-36e9-42a0-a7f0-8df556480c75.md) · *technology*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](21c1610f-7b82-458b-bf6c-17308c0eb3c0.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](2324133b-6901-4424-8acf-779580595660.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](2e691ef7-6728-4399-a500-1cf99e2fe20f.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](35000493-77ed-4d13-971c-491eae71e1a7.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](359e9dac-cc19-4a93-8155-3d087adf4103.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](4f70f0ab-3a3e-488a-bc57-b5b21129af92.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](55685b0a-45f1-477c-ab9b-d78c3501c592.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](57b32dda-f275-4857-99ee-4d5ed0d30883.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5a57549f-d67d-4352-b15f-f8a5a2c87953.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5ad0e4c8-1e0c-4b14-a5ec-9d5a5575d69d.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](624d0939-e012-4e91-aa05-403ff31ec657.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](6da75e1c-395e-406d-ba15-6eabb6f0e21a.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](879de504-0906-4c4b-8c7d-5eb412992c50.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](941a3e51-a6aa-4a8d-907b-5c6e948c9134.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](a69a5586-d8da-4cd0-9ba9-78d11f44130e.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](addd254f-e72d-45d3-a14a-6c70d2a8bef8.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](b4d93453-6ced-43c8-be2b-db7fe6124f9c.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](c7a35335-6f6c-42b6-8d38-71194f13665a.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](d88760f7-839d-4b8c-9e94-86e98436069e.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](db2ce56c-cd8c-4e98-8bb3-f69a046ad70c.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](f8e86421-c351-40d1-9b69-b0f07c35fef4.md) · *ft*
 - [Innovation is the answer to Britain’s elusive growth problem](53d6b648-ea21-43a9-ba89-f1102462ff9b.md) · *technology*
+- [Inside a Sydney sanctuary built ‘upside down and back to front’](4a28cf31-6d3b-49bd-ba3e-5b6c1155b395.md) · *ft*
 - [The yawning gap between ambition and action on nuclear energy](4320e779-73ab-4e56-ad13-9d5e9aa48b3c.md) · *ft*
+- [Wild Horse Nine review — John Malkovich and Sam Rockwell spar in a blackly comic portrait of US decline](a0820bc1-e4fd-4bd3-82a4-66999198a3cc.md) · *ft*
 - [The new fiscal threats to monetary policy](dda770b2-79b4-48bb-b141-0e1291d08115.md) · *ft*
+- [Simon Rattle displays his versatility at the Proms with the Freiburg Baroque Orchestra](7e3e7e98-3ac9-40f8-980a-5c4337da284c.md) · *ft*
+- [Anita Brookner — a beguiling portrait of a maddeningly inscrutable writer](21d30343-249f-494f-b983-cba485fe047b.md) · *ft*
 - [Ceuta demands EU help over migrant ‘pressure cooker’](a386c753-9f55-4429-b2c9-251d3bff8f58.md) · *ft*
 - [Is it time for Eurozone GDP ex-Ireland?](769abc3f-5e34-41b4-946a-16cab58010a7.md) · *alphaville*
 - [Iceland summons US ambassador over Trump’s Stars and Stripes map](792e9e30-7a96-402c-a472-d7304f5bc1ef.md) · *ft*
@@ -92,6 +112,7 @@
 - [War and weather threaten another burst of UK inflation, BoE governor warns](faa622d9-0faa-4578-b908-4e77b72a8d44.md) · *ft*
 - [Smithsonian head to resign after Donald Trump attacks US slavery exhibits](d1d0054d-16ae-45b4-b2e1-421ce5461041.md) · *ft*
 - [UK says it will force tech giants to stop children sharing nude images](c167b64d-aa04-4e6a-9dda-06ad70a36c52.md) · *technology*
+- [Tung Chee-hwa, Hong Kong’s first chief executive, 1937-2026](a943b766-c4f1-4417-8578-2c9f60ec6c11.md) · *ft*
 - [Meta unveils AI personal assistant linked to WhatsApp and Instagram](5816292b-c36b-4c22-aa50-2680b9970382.md) · *technology*
 - [Unhedged Live: How Katie was “right all along”](d96465e2-4ce4-42a3-b138-fc1d003af08a.md) · *markets*
 - [Investors led by L Catterton to buy controlling stake in Hyrox](8152db75-ceb6-47be-8434-8ad42c1aaf99.md) · *markets*

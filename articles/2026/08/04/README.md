@@ -1,6 +1,6 @@
 # 2026-08-04
 
-85 articles · [August 2026](../README.md)
+86 articles · [August 2026](../README.md)
 
 - [Dr Anthony Fauci invokes Fifth Amendment at Senate hearing](1e2f652b-ab29-4489-8105-00daab8cdaa5.md) · *ft*
 - [Letter: Three ideas for America to consider on open-weight AI](48e47a2e-4c19-472a-9581-ddc0f763f998.md) · *ft*
@@ -20,6 +20,7 @@
 - [Diamond industry misjudged threat of lab-grown gems, says Anglo American CEO](e171131f-e68d-481c-afc4-48f70d51e08a.md) · *ft*
 - [UK wildfires spark calls for guaranteed access to aerial support](6691c87d-707a-4b8e-8c9c-56d0621f83aa.md) · *ft*
 - [Russia expands shadow LNG fleet to beat EU crackdown](cebc2dfc-1b9e-4119-b1e0-b9b514550d23.md) · *markets*
+- [Will midterm results deliver victory for Democrats?](29f1af13-ecc3-4f26-a479-e6088c67231b.md) · *ft*
 - [The UAE’s imperial push into Africa](a4c6e5da-dc9f-43b0-a794-c3f6bb9bca7d.md) · *ft*
 - [Monsters of God review — an extraordinary tale of reptile smuggling from the director of Tiger King](086eaaac-5e04-4a60-9ef7-49219635fde7.md) · *ft*
 - [‘Arrogance kills’: Novo chief injects risk-taking into Ozempic maker](d44d9139-c6ac-41de-851d-ab30b6085ce2.md) · *ft*

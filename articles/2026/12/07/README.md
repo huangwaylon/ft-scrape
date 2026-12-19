@@ -1,17 +1,25 @@
 # 2026-12-07
 
-57 articles · [December 2026](../README.md)
+89 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,551](0f629e1b-1fd2-4dc4-8c51-e16b1ef4d269.md) · *ft*
+- [Correction: Javier Canalejo](e032cfe6-67b6-4b64-9440-73e8d7f8e56c.md) · *ft*
+- [Letter: Policymakers should get out more. So should boards](df14d5b0-3536-4aa1-9cf0-ebf2e25d8b29.md) · *ft*
+- [Letter: When Alpha-seeking is your differentiation play](c442bad5-efea-4528-a106-cc4116f7e9b4.md) · *ft*
 - [Letter: Banks’ quantum-resistant encryption is costly project](4ab803aa-f637-47d9-bb51-73b7bc0cfcef.md) · *ft*
 - [Letter: Ministers need not master technology to govern it](b6108911-2208-4623-bf28-6eb2cda945e2.md) · *ft*
+- [Letter: Retired stockpicker takes his gold cue from the ECB](3f12af9e-a94b-4c06-8ef4-2dc7368ef0f4.md) · *ft*
+- [‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher](c84a5ee8-6498-4ff3-a26e-ea8bad804928.md) · *ft*
 - [Wall Street begins 23-hour trading](091cb611-555f-4ff0-b295-cfec7b645651.md) · *equities*
 - [Mercedes deal to suspend 35-hour week offers blueprint for German industry](a42fa967-73ae-47e3-bf9c-f6e9a8d30624.md) · *ft*
+- [CEO of Ukraine’s biggest company: ‘We should end war and find a just peace’](9ce1643a-0f44-4ba9-a1c5-3bc54c98c39a.md) · *ft*
 - [Business schools put character building on the curriculum](c68d8a98-509c-4524-b1eb-000ef51347e6.md) · *ft*
+- [What I learnt at business school](0aa4ddfa-f5bf-42c2-b38f-8fcfcc281b97.md) · *ft*
 - [MBA study story: an American in Lyon](3c17dfe3-baa1-4a02-b170-1e82f0b75029.md) · *ft*
 - [How much will food contribute to higher inflation in 2027?](4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b.md) · *markets*
 - [Iese tops the FT European Business Schools Ranking for the first time](4fde2dc1-e222-4f60-9fee-868902db8d45.md) · *ft*
 - [Gadi Eisenkot says he’s formed a new Israeli government](9cf34871-3b7b-448b-a044-91ad3858f542.md) · *markets*
+- [Moving home in London rewired my sense of the city — and my brain](7e3862fc-3406-4e6c-848b-0c19f80a3c58.md) · *ft*
 - [AI breaks new ground in world of mining](629c6fa6-1a4b-4bce-a7bd-680f0094156a.md) · *technology*
 - [Europe’s carmakers in AI face off with Chinese](57d4a85d-7438-4264-bef8-76f1f81ae5e5.md) · *technology*
 - [Can AI transform the railways?](ebdc6568-daed-4529-a297-d5a9938970ab.md) · *technology*
@@ -21,34 +29,55 @@
 - [Will AI kill the fine art of bank dealmaking?](5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf.md) · *technology*
 - [The bond yield that rules the world](1d222396-7af9-45f5-a2b7-92e50b906f67.md) · *markets*
 - [Asset managers revamp their websites to lure AI agents](f2fb16c9-1f39-48ca-966e-923d6db479e1.md) · *markets*
+- [Old Acropolis Museum reopens with new calls to return Parthenon sculptures](d62fca79-322e-4bd1-a555-5a8014bab2f2.md) · *ft*
+- [Is the Balance the first safe smartphone for children?](c97fcbde-89d4-4fd6-b309-020782226ff9.md) · *ft*
 - [World’s largest insurance law firm seeks private capital investment](6b7487a7-b96f-4b92-90b1-de44b4eb84be.md) · *ft*
+- [A party for Olympic Studios, with Rod Stewart and Simon Le Bon](f48cf738-347e-41a7-bd99-00c654edd4b2.md) · *ft*
 - [How Blackstone became Big Pharma’s banker](4e725da6-c730-402a-bd89-bf7327fc5954.md) · *markets*
+- [Sequels for John le Carré and Frederick Forsyth keep spy fiction out of the cold](dbcc973a-95b5-441e-bcac-f6a1e6b52366.md) · *ft*
+- [Germany at ‘watershed moment’ as AfD nears power in Saxony-Anhalt](901e233d-866b-4ea8-aa46-ca83f254997b.md) · *ft*
+- [Republicans should lift the debt ceiling while they still can](e8062af8-e092-423e-8df7-d340ba21d77d.md) · *ft*
 - [UK will finally scrap paper shares next year in digital transformation](3af02ff4-2e0f-4468-8686-d31a0c927d39.md) · *markets*
+- [Skydance signs production deal with France’s Mediawan in European push](9693695e-9bda-4134-abcd-8da2442163da.md) · *ft*
+- [EU capitals in ‘messy’ talks to clinch deal on cars and carbon](1b17b51d-8220-468f-9e90-b614c01c5102.md) · *ft*
+- [Economists expect back-to-back rate rises from Federal Reserve, FT poll shows](26ce9b75-1a84-4039-9ec7-9eea51f7d7b6.md) · *ft*
 - [The case for collective defined contribution pension schemes](f013fe97-75a8-4c54-a602-dff90ba95ab4.md) · *markets*
+- [Only a quarter of Bank of England employees ‘fully positive’ about its future](36d2b504-a740-4b3b-b7fd-cf5a7610bd46.md) · *ft*
+- [Transcript: Gadi Eisenkot says he’s formed a new Israeli government](2f5b16b2-900c-43ed-bae3-93c54e91eb8a.md) · *ft*
 - [Will Burnham’s education reforms help or hinder pupils in England?](0cac3789-29e3-4f9f-bf3d-14d603713ddf.md) · *ft*
 - [US private equity group Clearlake to sell stake to Hunter Point Capital](686d7255-7ffd-4e83-b1af-cce3c80dac2f.md) · *markets*
 - [Cyber attack derails Japan’s biggest IPO this year](0e9a2473-a814-4c82-8099-1a7838484300.md) · *technology*
 - [The limits to Strategy’s radical transparency](5ff0270f-81bd-4644-8771-d7b1c0417c61.md) · *alphaville*
+- [Farewell, Warren Buffett](31b49c31-ccb4-47d9-ba3b-365eaf105bc7.md) · *ft*
 - [Democrats extend olive branch to Europe after midterms victory](5170504d-bc1f-4fd8-a5a9-403f7e410b1d.md) · *ft*
 - [FTAV’s further reading](91fc810a-80fa-4e8d-af75-ccc07eadbf32.md) · *alphaville*
 - [The real bad news is wages, not payrolls](ff557d31-9771-42ee-84bf-537e103ec800.md) · *unhedged*
 - [US insurer Brighthouse walks away from $4.1bn sale](ae66c6ae-be07-4620-ad56-aa1618091e99.md) · *markets*
 - [China touts stealth fighters and humanoid robots at Zhuhai air show](a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6.md) · *ft*
+- [Labour’s plan to widen licence fee scope could leave BBC worse off](ae65b3b9-7a2b-4837-af53-383972223157.md) · *ft*
+- [Bridge: To secure contract, prepare for endplay from the beginning](f9bc1ea3-a21c-469c-8bc3-3d1139bf740a.md) · *ft*
 - [Nvidia shares fall 6% after delay to quarterly report](54af2c26-88e7-4e4a-8371-a02648bab32a.md) · *equities*
 - [Amazon backs founder Jeff Bezos’s Blue Origin at $140bn valuation](5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3.md) · *technology*
 - [China signals loose fiscal policy for 2027](d444a055-9470-40ce-9c34-270a86f2efe4.md) · *ft*
+- [MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December](97c756fa-d784-460c-beeb-e67b5efb431b.md) · *ft*
+- [Accenture fires Americas chief over relationship with employee](ae8ec4f9-d4e3-4fa5-a685-e66d63892490.md) · *ft*
 - [Tesla and SpaceX end talks over blockbuster merger](28e30186-b30d-43b6-bb07-c03611ba39b2.md) · *technology*
+- [Chess: Record entry for Super Rapid as world No 1 Carlsen competes in London](4b378ac8-3bfd-4c09-96db-2f9eb1462ec6.md) · *ft*
 - [How US-China rivalry makes AI more dangerous](106d0898-d734-4ece-973d-621cdd721324.md) · *technology*
 - [The small group flashing a big warning for the UK economy](39a01fe0-060e-45ef-8013-9dbcae2070ae.md) · *lex*
 - [EU’s trade posse turns on the sheriff](3ccae962-d8cd-4c13-9e2b-90077e9fce5a.md) · *ft*
+- [Man City executives probed by football regulator after damning ruling](55f85c32-d171-453d-b2e5-9f99db8095c2.md) · *ft*
 - [Ballooning AI debt could crowd out weak government borrowers, BIS warns](c68998ea-adac-4f47-9fc3-a1593f0778af.md) · *markets*
 - [AI encryption warnings prompt ‘panic and confusion’ in corporate America](28094d29-b65b-4a39-8c40-30ad0b4390ce.md) · *technology*
 - [Crypto companies accelerate plans to tackle AI security threat](41f99224-273b-444b-9823-3da7eee1bc1b.md) · *markets*
+- [How can Andy Burnham fund the BBC?](fbbdc0e9-7609-4e25-975d-a17107afea48.md) · *ft*
 - [Risks ahead in 2027](ec56949f-7365-47e0-bb84-e0f80b5d26d4.md) · *markets*
+- [French billionaire Vincent Bolloré slapped inside courthouse](a36b33e1-2c3e-4418-82fd-b3a6388c0d45.md) · *ft*
 - [Glencore boss says case for Rio Tinto mega-merger ‘hasn’t changed’](3fc10956-d09c-4292-a029-633850b6dcad.md) · *markets*
 - [SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’](a9adb1f6-8132-4cad-becc-1da291374177.md) · *lex*
 - [AI could break Nato’s encryption sooner than feared, chief warns](0835c509-4463-4243-8a7c-4fa95bb553a7.md) · *technology*
 - [Burnham pledges new missiles for Ukraine during Zelenskyy visit](7d72501b-97cc-4477-b9fc-5e219fd53b2c.md) · *ft*
+- [Mexico raises minimum wage by double digits for ninth time](00edc096-30e5-4959-be30-1622563a7747.md) · *ft*
 - [Next ECB president vows to ‘act decisively’ in event of bond market turmoil](589c8baf-7859-42d5-bc22-a96b5ee6a461.md) · *markets*
 - [Lula needs to do much more to save the Brazilian Amazon](8ab3d901-fc07-4932-beac-461e5328a607.md) · *markets*
 - [And the FTAV charts quiz winner isn’t…](0837230a-8f8b-43de-ba6c-32244907fd2b.md) · *alphaville*
@@ -56,6 +85,9 @@
 - [Reducing friction isn’t always a good idea](8daaf8d4-dd1a-4c1f-afe8-43080cb75f6f.md) · *technology*
 - [The BBC needs a sustainable financial future](e1e12d8c-a36a-4099-827c-e82fe703abec.md) · *ft-view*
 - [Mark Carney strengthens majority as Donald Trump fears fade in Canada](53c04fed-0a4d-4b1e-b737-631d9b0f51e7.md) · *ft*
+- [FirstFT: Chinese smugglers reroute AI chips through Europe](bcdd712b-0dd4-4293-abfa-90f1380ab106.md) · *technology*
 - [Tories promise stamp duty cut on shares and Isa shake-up](1aa9c0a7-a336-4332-8661-b290ff6da497.md) · *markets*
 - [The City must be freed to function](0f2d8ad1-d32e-43dc-a91d-e8649768edce.md) · *markets*
+- [Japanese trading house buys Gen Z wellness brand Kitsch](b4581536-da25-4b4d-aef3-615679100f40.md) · *ft*
 - [UK social media ban for under-16s due to begin in May](b1292c0a-b98a-477c-b8b7-45fbc74c1cfa.md) · *technology*
+- [MPs back legislation to overhaul Brexit and align UK with some EU rules](a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-09-20
 
-37 articles · [September 2026](../README.md)
+47 articles · [September 2026](../README.md)
 
 - [AI influx puts Singapore office rents under pressure](775888b2-47e6-42b4-8146-cfb9caee52d6.md) · *technology*
 - [Russia’s new air campaign seeks to destroy Ukrainian economy](0ecc81ad-2119-4763-90fb-ba5d399d913d.md) · *ft*
@@ -8,34 +8,44 @@
 - [The union shock coming for UK employers](c306b336-8e0b-4662-9948-1419e6ddb583.md) · *ft*
 - [Saudi Arabia quits China-led cross-border currency platform](ac104987-f43d-4e7d-97b6-057d98f7e422.md) · *markets*
 - [Biodiesel for shipping now cheaper than conventional fuels after price fall](e2cbfd2e-ee56-4d8b-a403-cbaae4cce191.md) · *markets*
+- [Single bet on electric trucks would be ‘super dangerous’ for Europe, Volvo says](5f63a35a-da69-4bdb-a307-338ceab78866.md) · *ft*
+- [Low UK growth is a product of neglect](35d699ce-b6fc-44b9-981f-dc598e310e91.md) · *ft*
 - [India gets hooked on ‘snackable’ micro-dramas](407e49d0-933d-4998-8a5a-b190c82dc45c.md) · *technology*
 - [The Gulf cargo trade that vanished](c9d13509-7a93-40a9-b2d4-c3292028813a.md) · *markets*
 - [Robotaxis are coming for important jobs](018aa34c-2498-4120-906b-5baf36e98c77.md) · *technology*
 - [Novo investors call for dealmaking and new drugs](e560fd8c-5cc2-4743-90eb-eab71b899ce6.md) · *ft*
 - [Israel’s settler economy braces for European sanctions](f780b2a4-13ff-44ec-8225-cf38d4f0c966.md) · *ft*
 - [Meta launches fresh legal challenge over UK’s Online Safety Act](c1ba743f-7330-4419-bc8d-a8b5ce4420a0.md) · *technology*
+- [Chinese owners launch €2.5bn sale of Luxembourg’s oldest bank](44433853-1d29-4b42-b13b-846abe9ffa3b.md) · *ft*
 - [Lib Dem leader Ed Davey urged to ditch the stunts and get serious](023c85fc-db6f-4f1d-b29e-8b41d626e5ed.md) · *ft*
 - [Freedom in adulthood isn’t what you think](5b315540-3622-4b6b-b305-688668544252.md) · *ft*
 - [Cinema revival takes the big screen and makes it enormous](21e6015b-a440-44b4-925f-ed268ea74b1c.md) · *lex*
+- [Billionaire Tata scion faces battle of his life to avert listing](a0771c0f-71e6-4c0b-9ff6-9845624f4875.md) · *ft*
 - [Big Tech uses guarantees to keep $300bn of AI exposure off balance sheets](7f11afae-c4e3-4054-a65b-873f3647f563.md) · *markets*
 - [German states go to the polls in high-stakes test for Friedrich Merz](fcab43da-63ac-49e1-959d-aa4334528017.md) · *ft*
 - [Trump’s regulatory rollback puts $400mn in US audit fees at risk](b455ab48-76ef-4fd4-9137-1f666344ab45.md) · *markets*
 - [Dangote IPO is a test for African capitalism](ae6eec6b-94b4-4ef1-bec9-c3f1cb153bb1.md) · *markets*
 - [US retailer rations motor oil as prices quadruple and supplies run dry](64f90ab8-5fb0-4594-a900-d03e5ca051e3.md) · *markets*
+- [Jon Ossoff’s Georgia race stirs talk of 2028 US presidential audition](90714056-d364-43d9-9411-9bde92f966b3.md) · *ft*
 - [Is the Bank of Japan right to fear an overshoot in inflation?](6a5789f3-1bf3-4a46-b570-eee84704dd68.md) · *ft*
+- [The perils of productivity numbers](7db29c44-bff4-4fca-9de4-88356a207b01.md) · *ft*
 - [Ukraine hits Moscow with ‘largest ever’ drone attack](2b6f1b4b-4010-4e95-8b5c-dfb2e32cd7ae.md) · *technology*
 - [CATL develops pick-up truck batteries for US despite trade barriers](bfe6fc60-51b3-41f0-b6c9-32583735150e.md) · *ft*
 - [Chevron plans drilling spree as it overhauls oil and gas search](bbf1d846-7d89-45f6-8c0f-1fba1e334b4b.md) · *markets*
 - [AI is a powerful but problematic new collaborator in mathematics](05a7292e-4931-4631-8f77-164fb727c203.md) · *technology*
 - [UK contends with rise in workplace disputes about disability discrimination](70edaf6d-0f25-47a8-a1a4-8724cf92c2d9.md) · *ft*
 - [Wall Street expects US to issue about $1tn of short-term debt as borrowing costs climb](3fcee89f-b69d-4f4b-a944-39fe1c214fb8.md) · *markets*
+- [Volvo Cars chief who came out of retirement last year to hand over reins](6e9a71b2-367e-45a2-83a1-281fda5e66b4.md) · *ft*
+- [Labour MPs warn against mansion tax change in Budget](f37d9712-009a-4573-b268-a438b4c7502b.md) · *ft*
 - [Andy Burnham hopes to build bridges with Donald Trump at first meeting](f4535bd7-7c23-4eb7-b306-43dab2772dd3.md) · *ft*
 - [Trump says 250ft arch will be ‘military complex’ with drones and snipers](33b317b4-cd7b-486a-8707-4d65db837c6d.md) · *ft*
 - [German chancellor Merz vows to stay on despite ‘disaster’ in regional elections](d74ce82a-2a15-404a-ae3a-3921e887bab3.md) · *ft*
 - [Multilateralism is not idealism, it is a necessity](d9e6c07e-7d84-4e41-a9a2-0d0ac2319dd2.md) · *ft*
 - [A UN gathering notable for its absences](66623b14-f679-48ad-85a5-5d75f1cc8c17.md) · *ft*
 - [Germany’s Merz stands his ground but for how long?](a4901983-10a2-488d-8725-66177d6f9ea2.md) · *ft*
+- [School economics class: Iran and Gulf states to meet in push for Hormuz deal](c78b837b-2e31-4c7a-a195-d22a700535ca.md) · *ft*
 - [FirstFT: Bank exposure to trading firms scrutinised](2f2c4fa1-974f-46dd-9b99-beeee991969b.md) · *ft*
 - [School IB economics: Yen sinks after Bank of Japan raises rates to highest level since 1995](fcb58d33-bb94-43de-9f08-a535de557622.md) · *ft*
+- [School IB Geography class: How the shipping industry could make itself greener](4838f3ce-5554-4b42-be01-8e4dd384286d.md) · *ft*
 - [School politics class: Scotland and Wales renew push for independence — using Burnham’s own rhetoric](ff89ddd5-0ae5-450f-8b5f-080169c07d7f.md) · *ft*
 - [FT Crossword: Number 18,485](9319f66e-0d76-4555-ae89-5fa0d084f0af.md) · *ft*

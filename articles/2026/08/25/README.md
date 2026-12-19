@@ -1,6 +1,6 @@
 # 2026-08-25
 
-92 articles · [August 2026](../README.md)
+94 articles · [August 2026](../README.md)
 
 - [Burnham in Kyiv to share blueprints of long-range missile](41ddbb58-7d0d-4b00-99d5-050c05a9d400.md) · *ft*
 - [Pakistan seeks US funding in shift from reliance on China](9e1158f8-bf37-41cc-9db1-e3e79834b5d0.md) · *ft*
@@ -50,6 +50,7 @@
 - [OnlyFans owner received $700mn in dividends before his death this year](8472a7c3-64bb-4526-9aea-9c98c1af0e2a.md) · *ft*
 - [FTAV’s further reading](d66a71ea-e181-4579-85c7-00760d4a3166.md) · *alphaville*
 - [Lego invests in software-enabled bricks and other products to power growth run](31efbed6-15f0-4e8b-87bd-0fc3ed0c4f6b.md) · *ft*
+- [Melrose faces $100mn compensation payouts after California toxic chemicals scare](dd1d5bd6-a35f-4956-9e98-29732f75e44a.md) · *ft*
 - [Andy Burnham is right to rule out an early election](80e7dfea-1dae-4ab7-ad56-5ba8dee2e5fd.md) · *ft*
 - [Bessent gets Drucked](9d61ca14-6939-4efa-a6fe-0ec1b283d77a.md) · *alphaville*
 - [China warns US it could retaliate over Iran sanctions](aa7ba671-8175-4b53-b6a5-28803a851493.md) · *ft*
@@ -92,5 +93,6 @@
 - [Transcript: Bombing the bond market](f6543df3-aa19-4ee4-9edd-9a18c706a78f.md) · *ft*
 - [Trump administration pauses immigrant visa applications](857fb8e1-eec6-443e-97e8-f6876302aabc.md) · *ft*
 - [Syria’s Kurds dissolve military force and integrate fighters with Damascus](0909f58d-ccfd-4da6-add2-d8b9f420b4c7.md) · *ft*
+- [FirstFT: US Treasury on collision course with Fed](49f9f010-9ac9-4f6b-8b41-e8d959558785.md) · *ft*
 - [US audit regulator scraps investor advocate role as Trump-era revamp accelerates](8f387dc3-44a3-423d-8b69-c0864513a493.md) · *markets*
 - [FT Crossword: Number 18,462](6209b3b0-53de-4424-823d-9133245425dd.md) · *ft*

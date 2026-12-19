@@ -1,6 +1,6 @@
 # 2026-10-05
 
-95 articles · [October 2026](../README.md)
+103 articles · [October 2026](../README.md)
 
 - [Flávio Bolsonaro takes commanding lead in Brazil election](028da85c-0e1f-4f1b-ad04-eac78c4f18c0.md) · *ft*
 - [Letter: Here’s a favourite read from my childhood](f72bbeb0-190d-4312-93ff-5cce40f70804.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: How do you price universal extinction risk?](92af7010-42ad-463d-a130-09ab8e0ba927.md) · *ft*
 - [Wrexham chief on whether a football fairytale can revive a city: ‘Now, people see hope’](28052f04-c9b6-4f1d-96b8-ee991e47ddbb.md) · *ft*
 - [The executive MBA in data and charts](4431f0ea-7afc-447c-a2ce-0019b099135e.md) · *ft*
+- [The Tories go back to basics](5232f983-58bd-4621-a27d-764b1e0af2be.md) · *ft*
 - [Kylie Manning: the Alaskan fisher-turned-painter with an eye for oceans](c598606b-3789-4a48-a129-eed6c4e90e4b.md) · *ft*
 - [Gulf developers bet on the next Mediterranean destination](5cbc4708-c11b-4be7-88f4-9c23a2066dd7.md) · *ft*
 - [MFK Fisher — still the greatest food writer in the world](8b134e63-49bc-4c40-a171-f2434ece3cc8.md) · *ft*
@@ -19,6 +20,8 @@
 - [Six of Japan’s most innovative homes](bf33a101-665d-4e37-bfb9-18fb2f744561.md) · *ft*
 - [Estonia shifts troops closer to Russia in ‘active defence’ push](0293497e-e4b5-473e-be49-67d1fc005fae.md) · *ft*
 - [The world’s best indie glasses makers](82d1958a-582e-4aaf-b0fc-f016c0a37537.md) · *ft*
+- [Trouble on Paradise and the perils of escapism — the best new sci-fi books](c9380af1-cb9e-45f6-b54c-49229349851f.md) · *ft*
+- [Madrid’s high-flying private members’ clubs](a5fd05e3-c96d-4e24-afa2-29f4ff99a544.md) · *ft*
 - [UK businessman given senior role at group linked to Kremlin money-laundering operation](b3c46770-f6c2-437a-acee-bd1cee447c95.md) · *ft*
 - [New offices in London are full of empty bike racks, complain developers](151f2423-b5a9-4541-9397-d85d1a2c8c1b.md) · *ft*
 - [Shipping groups seek counter-drone protection after wave of attacks](8da80a16-6c9c-4422-92e0-856c7df3d8bf.md) · *technology*
@@ -46,6 +49,7 @@
 - [Euro slides to 17-month low against dollar](8b19b9f7-9237-47bf-bc50-d8b78aa7fe24.md) · *markets*
 - [Spanish Prime Minister Pedro Sánchez calls snap election](866dea03-4cee-4009-b130-6f7a191336c4.md) · *ft*
 - [Sanae Takaichi tells markets to ‘rest assured’ over Japan’s spending plans](49526246-46ac-4154-942f-3d4d705f1652.md) · *markets*
+- [Top Monte dei Paschi investor backs Intesa’s sweetened €34.5bn takeover bid](0d3884be-a2c4-4914-a0a2-f22af8ef3857.md) · *ft*
 - [Saudi Aramco chief warns world’s oil stockpiles are ‘scarily thin’](53e88a8d-65b5-445e-82ee-aee253a32094.md) · *markets*
 - [Former prince Andrew seeks judicial review of police searches](7a00c5b9-62b5-4101-a5f0-ebf828dc6a90.md) · *ft*
 - [Greens’ anti-Zionism motion narrows potential base of support](31a03cac-da1e-47ff-b261-e91f6d0b5e77.md) · *ft*
@@ -64,6 +68,7 @@
 - [Donald Trump’s diesel export coercion will not strengthen the US](94e56abb-83ed-4eb5-b0cf-db9252b4cf62.md) · *gillian-tett*
 - [Nobel Prize in medicine awarded for light-based brain mapping](817cd33a-5091-4726-b5e8-e46376011f79.md) · *ft*
 - [Putin’s nuclear threats no longer work](b49f5459-92fc-4b91-92c4-d8f2a6f87893.md) · *ft*
+- [Russia’s ‘shadow war’ with Europe enters new phase, Germany warns](44788116-0ff7-4fef-abfb-e121fcb5797c.md) · *ft*
 - [What is driving the global bond sell-off? You asked, we answered](d51a78a8-67d8-45bd-b32c-1eafe39a0794.md) · *markets*
 - [Latino Americans are the real swing voters](6a28fe07-f7bd-4f65-9269-d1409756ef34.md) · *ft*
 - [Break Clause review — endearing romcom about young love in a precarious economy](3a063eef-4c89-40d4-ad51-64c2607945b1.md) · *ft*
@@ -75,10 +80,12 @@
 - [US ‘monitoring’ situation around suspected case of plague in Russia](0a45595f-4889-4436-847f-1bddce813009.md) · *ft*
 - [David Ellison sticks with Mark Thompson as CNN boss amid Trump attacks](17ca0b3c-604e-4690-b58a-f65dfce15b5d.md) · *ft*
 - [The dangerous myth behind AI agent hacks](7afaf77b-b027-4a0f-8d53-5e88e7d6f5e4.md) · *technology*
+- [Burnham’s Budget must not be overshadowed by the OBR](2915c093-4735-4043-97c9-157a2a2586d1.md) · *ft*
 - [Giorgia Meloni seeks to trademark her voice to counter AI deepfakes](f30f83da-96d0-45bf-8fb6-36550d2b9f7d.md) · *technology*
 - [Embattled Pedro Sánchez seeks political lifeline in snap Spanish election](7c6bfe8f-eae2-47f7-98e5-19e714195c58.md) · *ft*
 - [Ethiopian government seizes Tigray capital in blow to rebels](f77c61bd-ed39-4e20-b8d3-7c62dba74001.md) · *ft*
 - [Citi to speed up promotion path for junior bankers as hiring war heats up](41b567dc-50e9-4c41-95bb-e295caaf2340.md) · *markets*
+- [A History of the Novel in Britain — an epic journey through the good, the bad and the unreadable](daea9dbf-2f06-40fa-84c3-97022debf1aa.md) · *ft*
 - [Kemi Badenoch’s pitch goes some way to assuaging British business concerns](711333ba-67a9-480c-bf65-a3e484a6406b.md) · *ft*
 - [And the charts quiz winner is…](126e56d2-c4a6-477f-a1d4-dadbe1013fb4.md) · *alphaville*
 - [French central bank head warns country at risk of being ‘strangled by interest rates’](74c3cc77-1593-4c49-90f9-0d92fa3a2418.md) · *markets*
@@ -96,4 +103,5 @@
 - [FirstFT: Le Pen lays out economic plan for France](1d152b5b-decb-41c3-a197-8de1d1ca26fc.md) · *ft*
 - [FT Crossword: Number 18,498](4e309a9e-9d42-4d7c-8a5d-5b3eb97b1a5a.md) · *ft*
 - [FCA to examine how it treated whistleblower who died by suicide](4087c789-a7ed-4365-bd35-9127bc58c3ae.md) · *markets*
+- [UK workers expect to retire five years later than they would like](aa851d11-33dc-4f1f-9e95-95907ff7dde5.md) · *ft*
 - [Author and former Tory politician Jeffrey Archer dies aged 86](f2054a6d-e021-47fb-adfd-ee85114682f2.md) · *ft*

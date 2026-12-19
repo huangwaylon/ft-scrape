@@ -1,6 +1,6 @@
 # 2026-10-02
 
-127 articles · [October 2026](../README.md)
+128 articles · [October 2026](../README.md)
 
 - [Jewellers sharpen their focus on unconventional diamond cuts](2ecf35d7-4c40-43a2-a18d-fef272a959d3.md) · *ft*
 - [Deconstructed watch: Grand Seiko Evolution 9 ‘Night Lake’ Spring Drive UFA](88264b01-da47-437c-8c74-8348d1bd93f1.md) · *ft*
@@ -128,4 +128,5 @@
 - [Healey set to delay difficult choices with ‘breathing space’ UK Budget](9df55c2e-e9c8-4a5a-a025-99fb459721d3.md) · *ft*
 - [US justice department will not reopen criminal probe of Fed’s Jay Powell](887e90a5-8456-4eba-9ed0-205c873d4846.md) · *ft*
 - [Two Iranian small-boat migrants charged with plotting attack on Jewish targets in Manchester](05fd286f-6fac-4479-b560-848970f32af5.md) · *ft*
+- [FT Crossword: Number 18,496](4ed1a933-3aac-4103-bf1c-9e9381fbee8f.md) · *ft*
 - [FT Crossword: Polymath number 1,407](ef598f0f-58d2-4e40-940f-90802866a3b1.md) · *ft*

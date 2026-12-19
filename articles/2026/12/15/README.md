@@ -1,22 +1,30 @@
 # 2026-12-15
 
-86 articles · [December 2026](../README.md)
+120 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,558](1ce07137-dd5a-4648-90c4-5258ab8725a1.md) · *ft*
 - [UK government must start ‘afresh’ on social care, says Louise Casey](d579b8ed-77db-4843-a1ef-f46a816d35c5.md) · *world*
 - [G20 starts in Trump’s Doral golf course](25bbbe74-ec15-43da-9a24-b0fec0914784.md) · *ft*
+- [Correction: SLICC](87eb9771-8e32-4d47-b086-1e193c7f97ef.md) · *ft*
 - [Letter: Why getting to the point is harder than it looks](a0ebea0b-cb48-4ac0-b9ee-ecda690eb314.md) · *ft*
 - [Letter: Bismarck’s legacy is no cause for nostalgia](762057b3-6e91-4667-ba54-4beda058c7f5.md) · *ft*
+- [Letter: Collective pension schemes shift risk from the old to young](2491afe5-e9cb-407d-b91e-a2d9bd97c662.md) · *martin-wolf*
 - [Sajjan Jindal’s big bet on cars](839bc893-fff3-4b97-9483-04cfc49af1f0.md) · *world*
 - [The defence show open to the US, North Korea and Iran](f8742877-de1a-4b1b-a0e3-11a919e729c4.md) · *home*
 - [China’s economic activity falters in November](a3722faf-93b0-4776-8f44-1104a675df3d.md) · *world*
 - [Four takeaways from Trump’s G20 summit](9af440e4-dd3f-4926-b934-1978ac7f4a6c.md) · *home*
+- [A defiant Putin at the G20](3df5e0d2-81d3-478e-aeb1-39a2697661de.md) · *ft*
 - [Am-dram is cool. Oh yes it is!](d50179df-a654-4234-b592-1f53a784e56e.md) · *ft*
+- [From gondoliers to Gen Z: the rise of the Italian slipper](8f40dc1a-3f7e-438c-a2f6-311121611238.md) · *ft*
+- [First he founded Frieze. Now he’s reinventing chocolate](7de960e9-4a7b-41cb-9a8e-1fa266904f31.md) · *ft*
+- [Relais d’Amboise: five stars, at the foot of a fairytale château — and less than €200 a night](a929666f-98de-4233-a56d-9786c7c7b26a.md) · *ft*
 - [Dubai investment group failures leave thousands chasing their savings](9ecaf4ca-432a-4f4b-8de2-4b258274cc6e.md) · *home*
 - [Scotland’s financial sector seeks to return to the top table](037f5b13-df26-45b1-9aa7-25bf8c6d3588.md) · *markets*
 - [Meet the Boston builder-influencer taking matters into his own hands](0494cd30-d2b7-4d69-ac9c-a655ae5c7cea.md) · *ft*
 - [Europe’s new migration bargain: work here, grow old elsewhere](dde9d24d-f2a4-4a68-9def-f0be8dc48d1f.md) · *home*
 - [‘There’s a lot more tequila in my life’: Alex Mahon moves on from TV](f893ef55-f681-4977-a654-b101492d5d23.md) · *ft*
 - [Partners Group blames State Street for fund reporting error](36793eb0-1add-4ad6-8307-dac69b9f07e6.md) · *home*
+- [Two Japanese artists who showed New York afresh](2f934396-8a99-4c2a-a95e-00daf7342fc3.md) · *ft*
 - [Chinese borrowing costs sink to record lows as investors bet on deflation](9ec23ddf-39b0-4ed0-ae4c-31348ee693df.md) · *home*
 - [The factors driving ‘le spread’ ahead of French elections](fb4051ac-8f6f-4e57-bcc3-42f17c1594b7.md) · *markets*
 - [Jet2 is taking a holiday flight through turbulence](83e607d2-6fa4-47f0-98c9-dc6100eddb0f.md) · *opinion*
@@ -37,6 +45,7 @@
 - [How Europe turned the tables on Putin’s scene-stealing G20 return](592e170a-c2da-4a43-b930-d650252471ad.md) · *world*
 - [The rise of the chip-dollar](4528dfb5-4061-4600-88ee-2ae4cc3f2235.md) · *world*
 - [South Korea takes on ChatGPT with its own free AI service](afccdd30-4dc7-4f22-91e4-2749d60fc13e.md) · *technology*
+- [AstraZeneca to buy biotech Rhythm for $11.2bn](bee788d5-43d1-455b-bb65-fca571c01a8f.md) · *ft*
 - [UK wage growth fails to keep up with inflation for the first time since 2023](ed44fc87-7f44-49fb-ae80-bea4d91fd530.md) · *world*
 - [UK regulator ditches £9.1bn car finance compensation scheme](564f67c9-1b47-464a-a7f4-4f64daa6fe71.md) · *world*
 - [FTAV’s further reading](668d1f6d-55fa-44f8-b032-ab1a522a82f4.md) · *alphaville*
@@ -45,6 +54,7 @@
 - [Reform UK’s very bad year](2719ff8e-631a-4804-90eb-3d317019585e.md) · *world*
 - [Andy Burnham promises chip investment as part of AI plan](b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d.md) · *world*
 - [European Central Bank’s last rate rise under Lagarde](d5b70dfe-88df-47dd-a58a-b8472af7054f.md) · *world*
+- [PwC International hits roadblock in bid to escape $8.4bn Evergrande claim](8e13df01-23dc-4d41-8c51-4fbf6e4e135f.md) · *ft*
 - [Andy Burnham denies weakening British support for Ukraine](b421feec-566b-4545-9dbc-60070c3d5aaf.md) · *home*
 - [Winning streak for US banks fades as threats to lenders’ profits mount](9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e.md) · *home*
 - [US probes food and agricultural producers over surging prices](9dee9393-969e-438e-bc1d-5d38dcf11190.md) · *markets*
@@ -53,18 +63,40 @@
 - [IMF to approve fresh funding for Ukraine](3282de62-6bba-4295-81b0-ea9ff4e54ca6.md) · *home*
 - [Europe’s power solidarity put to the test](14e73304-ea6a-46d6-b638-52a7d205f52f.md) · *companies*
 - [Whoever masters AI phobia will succeed Trump](2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c.md) · *home*
+- [Guggenheim Abu Dhabi — $1bn museum is part Gothic cathedral, part nuclear reactor](ff5a1960-86ed-4f48-9969-1865c82505b1.md) · *ft*
 - [Tesla gets EU approval for ‘hands-off’ driving technology](d260038e-c603-47e5-bbc9-25c2d569dbb2.md) · *world*
 - [Armani nears stake sale deal valuing group at up to €5.5bn](18d3cba8-6c01-4108-9828-909259d719fa.md) · *companies*
+- [Caroline Shaw’s Trees — in Six Parts is an ambitious celebration of nature](b497a2f1-9e7e-4a3d-aea9-ee7fa9334604.md) · *ft*
 - [Federal Reserve independence triumphs over Donald Trump](d6a21f28-5ab1-4731-bed5-9d1cd9525148.md) · *world*
 - [BP to shrink oil output in chief Meg O’Neill’s strategy overhaul](37fa2e9c-9074-439f-bc87-785448890f1d.md) · *companies*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](09664cec-6200-44c5-8376-c0270ac4c137.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](0d03f954-8b15-48be-80d9-bd8c7db42057.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](0d969044-b8be-4d8b-a662-b1e0a260b4ea.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](15fa69db-2aaf-48df-97d6-77e748d9992f.md) · *ft*
 - [G20 summit: Trump says Zelenskyy should resign to secure peace in Ukraine](20c8b381-cea0-4ad4-b26b-02fd89c126af.md) · *home*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](2769a1d8-1ccd-4f54-b84d-e83a48cc02fb.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](2a07bef3-b67e-44d1-9f81-8d49b0ab8b4b.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](2c5b9cd3-d5c3-41b8-a91f-a4a3ad0d5c8a.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](37c77ce4-d794-4fae-8b79-3308fe1e5da9.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](390103c3-5a79-4ce9-887e-663bc9945046.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](3b58cdc9-2198-4d7b-bc05-4b8f37fee4b8.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](3c3cb43f-fdc1-40e4-8d35-0e8605209b18.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](3d7ff25b-ecb6-43dd-b4d6-04ddd93f15ab.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](4134e710-da73-4b7d-a3bf-1eb19f3716fc.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](433da8b9-5e03-47f7-9457-e1227e5198eb.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](6e1bea42-22c3-4ada-998a-6d9ee88d9e02.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](786a68f2-91df-48e3-bf8a-893159f454df.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](788993dd-4e5f-44ba-b82a-e62e9485a8c6.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](aff179c3-12ef-43d5-9a88-7c9617760464.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](b8be12ef-7354-4082-a503-71d89d4267a5.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](c6244eee-aa64-4cb2-880b-f93c72c533fd.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](cf9e86b3-cc98-4181-8043-af390c1a6bae.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](d7b2c5f7-d197-4b08-a711-5c6326e9dae6.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](d8c23099-04e4-41d2-a647-df1f9cf51050.md) · *ft*
 - [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](db2acec3-8a52-48bc-8467-d8f448c26107.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](e2784170-5242-4fd4-89ef-3a640f79e898.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](eea0d9d3-f959-4a12-9573-94862798d208.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](ef9b9c4b-db15-43f2-8397-30184b0b6907.md) · *ft*
 - [UK state pension may be too low due to pay data errors](b6ecc1ef-71db-4ef8-8a90-401f9779d58a.md) · *world*
 - [Punting on a Santa rally?](c72d8afa-3b3f-46ad-a738-8876381d3fcf.md) · *world*
 - [Thames Water falls behind on critical infrastructure upgrades](b3f71542-b225-49a4-9b1a-b551458f5f6e.md) · *world*
@@ -81,10 +113,12 @@
 - [Giorgia Meloni’s government dilutes unpopular ‘exit tax’](74e50af6-c43e-48f6-be0c-379688fde6ea.md) · *world*
 - [LA Lakers’ cable-TV brawl mixes sport with high drama](d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6.md) · *home*
 - [UK proposal to reduce EV target risks clash with Scotland, Wales and N Ireland](e55a7887-0280-4ea6-bdd3-0df68a28480b.md) · *world*
+- [Nearly 300 killed in Haiti anti-gang offensive](59245832-af74-4fe5-af2f-9966818729f8.md) · *ft*
 - [Donald Trump’s Triumphal Arch is a matter of life or death, administration says](33689aa8-7853-4079-9ace-96b1da4626ed.md) · *home*
 - [Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told](0049aa96-7352-4714-a0df-0029c54f281c.md) · *world*
 - [Scottish government rejects Burnham’s draft plan to fund BBC](f9a3b43d-1c54-4f65-985f-c29d946cca8e.md) · *world*
 - [We wish you a miserable Christmas](d4057925-6f9e-44a5-9596-9017963f7dd1.md) · *companies*
 - [UN readies caretaker secretary-general after election deadlock](70246e0d-d604-4bed-be41-e77c4bc28509.md) · *home*
+- [Transcript: We wish you a miserable Christmas](9bfc1075-f9e7-4b07-a152-b9763a577d92.md) · *ft*
 - [FirstFT: Trump and Xi cap G20 with fourth meeting of 2026](1501859f-84c3-4fab-89f7-c89cb2a98079.md) · *world*
 - [Border patrol agent charged with murder over Minneapolis shooting](601d7694-6e50-46d6-9169-c0555e30a5d2.md) · *home*

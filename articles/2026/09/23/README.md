@@ -1,6 +1,6 @@
 # 2026-09-23
 
-122 articles · [September 2026](../README.md)
+141 articles · [September 2026](../README.md)
 
 - [Trump claims Triumphal Arch will be military complex](f1fe80b6-b279-47e5-a754-8d4d0877efa7.md) · *ft*
 - [Letter: Sceptic’s view of London’s push to promote cycling](06922b1a-13d8-481f-b309-aea83ec7b5ef.md) · *ft*
@@ -22,6 +22,7 @@
 - [Meet the leading men of Sense and Sensibility](043fd5fe-4961-4a44-89f1-eaad3a9a5ea0.md) · *ft*
 - [What AI should learn from the banks](58be9a1b-345c-4026-a738-989b72858c4f.md) · *markets*
 - [How private equity ended up in limbo](2b307c1e-cd98-4666-91d5-000b1dc7bbd1.md) · *markets*
+- [Céline Semaan’s lightning seeds](96dfe8dd-14d4-4bb1-8ab5-bff211653108.md) · *ft*
 - [Ask a Stylist: are there any chic and functional work bags?](7e64a3b0-1aac-4847-aebb-3ec6b157e258.md) · *ft*
 - [Mark Carney and the limits of defying Donald Trump](4a808a51-c6e9-4ade-b1f7-95c27fd1aa1e.md) · *ft*
 - [Undersea cables: the battle for the ocean floor](f5ca2cc7-dcbd-40cd-a173-9b9da94cb655.md) · *ft*
@@ -39,6 +40,7 @@
 - [Oil tanker costs hit record $1.2mn a day as Iran war disrupts shipping](f95db340-8c8f-435f-957d-4623255ac29e.md) · *markets*
 - [Diesel surge costs European drivers €203mn per day](76b51a19-0387-4eed-a343-980b1135de2c.md) · *markets*
 - [The battle between the Fed and Trump](d2e5ed9c-a123-4275-afc7-14b75b9337a0.md) · *martin-wolf*
+- [Ozempic maker Novo open to upgrading New York listing](00d53ca3-725f-4fa8-b452-cef562a13514.md) · *ft*
 - [Biotech is one area where the US can afford to let China flourish](0c7eac88-bc13-42be-aa18-f78ec1483ca6.md) · *lex*
 - [Private equity has a new kind of SaaS: swimming as a service](f6962aaf-417f-4722-8316-0a0049af55aa.md) · *markets*
 - [Global banks warn UK windfall tax will trigger shift away from London](ab694096-0acf-4e13-9726-ec339a082a99.md) · *ft*
@@ -56,6 +58,7 @@
 - [Diageo poaches WPP finance chief as CEO Lewis overhauls top team](103dd28d-e7d1-4e56-a847-586f4d16529f.md) · *ft*
 - [OECD sounds alarm on surging government bond yields](6c13ada9-f325-428b-b91e-bffcf92eddad.md) · *markets*
 - [Bank of England does not need to raise interest rates, says OECD](8cefcdba-2d5b-421b-969e-1a302b660fe5.md) · *ft*
+- [Swiss lawmakers back tougher bank capital rules in blow to UBS](9bc23f86-f977-408e-b32f-2917fd4a2267.md) · *ft*
 - [The Liberal Democrats’ unserious tax cut pledge](7d59acf7-7bac-42e0-a5b2-196391d0480d.md) · *ft*
 - [Pornhub’s age checks probed by UK watchdog](9fbc4577-068b-45ad-b7fe-f524b9731d4e.md) · *technology*
 - [Enter slopfiling](7d0f525e-f99d-4175-b37c-78d4dd4adf2b.md) · *alphaville*
@@ -64,15 +67,19 @@
 - [The model making vegan shoes sexy](0da4ac2d-6d23-4cda-b9df-f73e16b609d9.md) · *ft*
 - [Why Germany’s ‘chancellor-in-waiting’ is biding his time](7c1a2718-b0a4-4dda-8c3a-c36ff6792e2b.md) · *ft*
 - [Dartmoor’s Princetown Press makes prints fit for a king](562a2a1c-4bbe-4ff4-9038-fb2df9bcaa36.md) · *ft*
+- [Lidl owner among suitors circling Tesco’s European business](be88d1eb-8de1-4261-ad52-9be25924a5ed.md) · *ft*
 - [L&G to cut a tenth of its workforce](2f652ff5-b707-4d96-abb4-31b90a77908c.md) · *markets*
 - [The west does not have a leadership problem](67f10dca-63f3-4cf8-951b-22d0c87f6be2.md) · *ft*
+- [Should we rent or sell a property that we’ve inherited?](7854c3ba-57f8-4a50-8591-00ffceda8157.md) · *ft*
 - [Met Opera opens its season with a witchy take on Verdi’s Macbeth](33b320ce-c28d-451b-8f29-f2a6312ba9c9.md) · *ft*
 - [The Nerd Reich — have the tech elite given up on democracy?](543d2627-1d31-4461-a4f0-e372684d1a7d.md) · *technology*
 - [Just how much power will AI need?](3ace8ed8-15b7-46dd-8792-07023fef35b6.md) · *technology*
 - [UK must ‘electrify now’, says energy secretary](850dde98-834f-4cfe-9ffc-3e41980a4e9d.md) · *markets*
+- [Germany urges US to allow Patriot missile production in Europe](e569a9de-cade-4dcd-9571-ff7ad0f453e4.md) · *ft*
 - [Fire in My Mouth — Julia Wolfe’s vivid work pays homage to victims of factory fire](0b16d95b-38c6-4ab6-8038-f248679c6706.md) · *ft*
 - [Blow for drought-hit England as opening of new reservoir delayed by 5 years](e90bbf67-7c4e-4c0e-a15d-07462f3e3b1a.md) · *ft*
 - [McDonald’s bets on chicken to win back diners as beef prices soar](1d7daa8f-e8bb-436c-ad8b-b6d097e4107f.md) · *ft*
+- [Geely unveils sub-5 minute EV charging as battery race revs up](8d8e774d-7559-4fcf-a435-13cad11f57e1.md) · *ft*
 - [Countries cancel Iran flights after US threatens to ‘shut down’ airlines](7a98e756-92a3-45e4-9630-187d20685e79.md) · *ft*
 - [Green Party activists urged to skip conference to campaign for Polanski](de215c81-a480-4944-aba7-9dcd3fc90dcb.md) · *ft*
 - [Nike’s Coach Bennett: ‘Sport is a gift to the business world’](96f04b57-78b9-440d-90d3-b9ce6bbb06e1.md) · *ft*
@@ -83,20 +90,30 @@
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](3e9478a5-3d4d-44fc-9cd1-41f29a93188f.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](3f04cdba-3d55-4981-8005-e833b411e875.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](40c19089-eda5-44be-9497-b99feabcb8a1.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](447635b1-78db-4abb-b230-5f5302c866c7.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](4abde880-ef21-4a92-9a3e-128a5e0563c6.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](54aec2ed-af5d-4d30-8e59-1815167e2ccf.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](5b43cae2-a824-4b9c-9e6c-6e974fdae204.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](5d6621f1-3a57-4fe4-b6c5-45b8eb994f25.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](69ed47bd-177b-4768-8a54-0435992b139a.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](6cc0c84f-56b8-43a2-984b-85a00a5e94e6.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](7876685a-c207-4393-9ac8-8fa05d89ec19.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](7a635ca6-f92a-4768-91ee-b6a14667fa1c.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](8014a57c-4a8d-4485-ba35-b89f1e0fadc5.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](807ad876-85b3-41fb-8c87-fc8513c3c667.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](94de8255-fbcb-4ee9-b0d4-bd4ff0f1f34c.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](9c29ed7b-7880-4fc9-be22-174b9b1c1d9f.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](a242ef67-26d6-46f4-835b-633e969873ae.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](ac24d08e-a33c-4cc0-96b5-d50b46b18a56.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](ad27d434-d133-40d8-bb0b-36c899ed20da.md) · *ft*
 - [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](d380ca45-7679-484f-87f0-61344f5cd086.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](e70626f0-95d8-41fb-8cdd-8ed7590fb7ea.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](e89d4f94-9459-4fad-a885-bccf4cf99d33.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](ed6578bc-fbb0-4c89-ac61-aa1a99d45911.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](fca1836f-da70-4c63-b519-f501a4ca1dcc.md) · *ft*
 - [The argument for Kalshi taking bets on its own legality](d13b1982-450f-45d2-b79b-431f30b048b2.md) · *alphaville*
 - [European diesel prices climb over prospect of US export ban](a8614065-b38b-426d-b176-192c6cd75f56.md) · *markets*
+- [The reading refresh everyone needs](028ddd22-7cb3-4309-adea-a0762c0fde46.md) · *ft*
 - [Turkey arrests founder of brokerage at centre of $18bn alleged Ponzi scheme](65d0e5d1-c4cc-4849-ad50-b260ccfde7b9.md) · *ft*
 - [UK reviews Chagos deal after renewed opposition from Trump](a241848e-f78c-4435-abfd-3980160345c2.md) · *ft*
 - [Genetic trove aims to unlock bats’ secrets to long life](7aa370f3-e6bd-486a-8ef8-07d292b79e42.md) · *ft*
@@ -104,6 +121,7 @@
 - [Italy clears path for nuclear power revival](c5215e50-446c-45e5-a2ec-36e3e30d0310.md) · *ft*
 - [US Treasury yields soar most since ‘liberation day’ tariffs shook markets](5b11b598-7c77-4bdf-82bf-a763adf71a72.md) · *markets*
 - [How Trump’s diesel export ban will backfire](3e480031-4ee7-4ded-9893-75c060aeef1a.md) · *markets*
+- [Trump lays a new trap for Takaichi](8dfae006-c1ac-4713-8497-0e0e59e419f6.md) · *ft*
 - [Fixing Britain’s paralysed state means hard choices](db8d6db8-4aae-4afc-9ec7-7244c07b7ff7.md) · *ft*
 - [Female Life on Planet Earth — Laleh Khadivi’s stories of solidarity and resilience](dabc0d7b-7d38-41e1-b60d-05e9b69a51e2.md) · *ft*
 - [Watching your workforce? Watch out](180d9f57-7a43-463e-a6f6-c2c0f31bfc59.md) · *technology*
@@ -122,5 +140,6 @@
 - [Arnault family moves to consolidate control of LVMH](f9734489-4ed5-4e14-81d5-5f55fb1ac04c.md) · *ft*
 - [FT Crossword: Number 18,488](055b7914-2cf9-4b83-89cb-8fc8fdce54c7.md) · *ft*
 - [HSBC moves board meeting from Dubai to London amid safety concerns](8b470f65-6fc3-44b6-9295-e07008ce302d.md) · *ft*
+- [Grail’s cancer-screen blood test wins tepid support from US drug advisory panel](9a1c8523-94ff-4bab-a9ee-f336622f0751.md) · *ft*
 - [Barry Diller abandons $18bn takeover bid for MGM Resorts](1f55518f-dad5-4c7b-8c81-ba82196dd747.md) · *ft*
 - [US oil industry pushes back against proposed diesel export ban](c902e192-8bbb-4f32-813c-ee255d3aebd0.md) · *markets*

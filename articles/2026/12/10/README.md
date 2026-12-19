@@ -1,62 +1,112 @@
 # 2026-12-10
 
-58 articles · [December 2026](../README.md)
+108 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,554](3e841080-5266-42d3-9b78-8372ae02a541.md) · *ft*
+- [Gap years hit 20-year high as English students feel the pinch](262926c2-e428-4096-8bf4-b94c7a55b56f.md) · *ft*
 - [Is India’s bet on data centres too much?](ec4c23d4-c3ab-466c-b3cf-783be8b04a13.md) · *technology*
+- [Brompton slides to biggest-ever loss as bike industry hits the skids](467ef001-2d9e-4a0e-9b33-0b32ea8db3e8.md) · *ft*
+- [Social media ban for under-16s to begin in May](6b0f2d48-5163-41cc-b510-7045108df8fa.md) · *ft*
+- [Bristol Myers Squibb agrees $1.8bn deal for blood cancer biotech](01f8637e-e2c2-489d-b184-bc0f3f7af974.md) · *ft*
+- [Letter: A tried and tested solution to the £100,000 tax trap](2836c940-4b23-49cc-ad47-3d43372c6d8b.md) · *ft*
+- [Letter: Poland has been learning from rich EU neighbours](1d27fece-c547-4483-8854-98d5abe2067a.md) · *ft*
 - [Nscale halts construction of $45bn Anthropic data centre](83cf47c2-070a-4644-baa2-d6329f1f7ec3.md) · *technology*
 - [Stocks slide and dollar surges after Fed signals further rate rises](aa6cae06-63a0-41bf-80c7-0b677ab731a3.md) · *markets*
+- [Japan grapples with ‘omni-flation’ after decades of cheap living](e34be083-8e1f-4c0f-8140-684395cbef8f.md) · *ft*
+- [285 days of war: How the plan to topple Iran’s regime fell apart](32b1fcc7-2ce7-43bb-9f98-ff58b06d7d3f.md) · *ft*
 - [Russia, Iran and AI: how the world’s biggest threats overlap](bfa327db-5ddc-4d46-ae5f-9dd253261538.md) · *technology*
 - [Don’t forget the wonders of a winter garden](46d29ee8-bfbd-4b95-a1a2-2cda55e4c2bc.md) · *ft*
+- [How you can help fill a fridge this Christmas](472b6b54-4dfc-496f-b9fa-2fbc42d9f7e1.md) · *ft*
 - [Iceland Foods buys $50mn private jet](7e86720c-558c-41ae-bc14-468d0f91d095.md) · *ft*
 - [Exiled Bangladesh ex-minister claims loan signature was forged](09b42b23-c235-4ced-b352-9ab98762c31e.md) · *ft*
 - [Postcard from Chantilly: a stolen diamond, a fairytale castle and lashings of whipped cream](021b7f0c-e403-4ea6-a044-b1d7c4556db0.md) · *ft*
+- [How Agatha Christie captured the world with the dark side of English life](9ad010fe-c97a-4fb3-bc31-164cd8b1ccff.md) · *ft*
 - [Bored of A Christmas Carol? This little-known Dickens tale is the ghost story for you](b4c2dfc6-44d3-41c5-a0a2-7f29f1ae91af.md) · *ft*
+- [Kathryn Murdoch wants you to join her Futurific mission](8ab8e4f4-40b8-42ec-8c78-c75613fda69b.md) · *ft*
 - [EU to ensure nobody gets fired by an AI agent](70a56cf2-6803-4d38-9956-6685c023752e.md) · *technology*
+- [Ukraine’s postwar defence to cost up to $900bn](f353300e-8a62-40d6-9402-aefcf9201a55.md) · *ft*
+- [Andy Burnham: small fixes and big gambles](856f4837-3646-4282-9566-f448f526d4b1.md) · *ft*
 - [Critical chemicals are the next hidden vulnerability](781fbd2c-836e-41c0-aad1-be78a4606ff0.md) · *markets*
 - [Jensen Huang was not too big to fail. Neither is the AI trade](34a873a7-078e-4348-a54e-07b0ddb9ee31.md) · *markets*
+- [Europe becomes net plastics importer as domestic production falls](52363f4f-e124-4c4b-ae1a-701f0e7fcc38.md) · *ft*
 - [Lowest-rated junk issuers hit by higher borrowing costs](7c4c0457-8e05-4791-999a-05945d74eb46.md) · *markets*
 - [Confessions of a reluctant Christmas host](8e0179cc-cef6-4be2-8d56-26a038211d52.md) · *ft*
+- [How Man City executives deceived their auditors for a decade](42a81f0a-0201-4bad-99dc-b193827809f1.md) · *ft*
 - [UK banks must ‘urgently’ boost defences against AI, says City minister](777b63e0-1376-4fa4-b417-eb3f174b5cc5.md) · *technology*
 - [Drone swarm start-up Auterion triples valuation to $1.75bn](90a18360-0fc9-42c8-a89f-a5a1caf53ae4.md) · *technology*
 - [RSM partners earn more than Big Four accounting rivals with £1mn payout](9acc13a3-7b87-4f60-9ecf-a821ef58a6bc.md) · *ft*
 - [The London raider facing barbarians at its gate](88b6732c-942b-4ba9-8015-70a6141ed398.md) · *markets*
 - [Transcript: Russia, Iran and AI — how the world’s biggest threats overlap](f1ef6d1f-2a5d-4cc4-b95d-3cbb006050f7.md) · *ft*
+- [Transcript: 285 days of war — How the plan to topple Iran’s regime fell apart](57247a4e-4a35-46d0-9851-6402708c3adb.md) · *ft*
 - [FTAV’s further reading](82d2427a-eecc-468e-95fa-f51eca8bb8d1.md) · *alphaville*
+- [US bid for Austrian engine maker exposes Europe’s sovereignty dilemma](a01ca919-c2c0-4209-87e8-e6e6a8c524f2.md) · *ft*
 - [Hawks, flying in unison](7ef50d1c-613e-4f11-9077-e7ef73b3245b.md) · *unhedged*
 - [Why Britain pays banks to sell gilts](b430a742-5392-4603-bf4f-6125f4af3c10.md) · *markets*
+- [India’s Narendra Modi sets off on global tour in pivot to west](6200b9e7-2577-4867-9018-696b197abaab.md) · *ft*
+- [Honda appoints 49-year-old software head as chief executive](dcfb7eab-1f5c-49ae-ad62-6594bf3906a8.md) · *ft*
 - [Cactus and chips is TSMC’s Arizona special dish](dba6977e-40e3-47b6-b125-95deaa146b40.md) · *technology*
+- [A declining BBC puts distinctly British drama and comedy under threat](341f6106-5d9f-4e90-9f4a-7a647c46019a.md) · *ft*
 - [Nestlé hit by cyber attack](81919f0a-c7a1-4fc8-b209-e398bf685cff.md) · *technology*
 - [South Korea impeaches top judge as judiciary fight deepens](33020216-f10f-4b04-a079-b7099cd2f5be.md) · *ft*
 - [‘We’re going to see this whole wave of initial insurance companies collapse’](dc4ecafc-fb8f-47d4-8fbd-c902bf03d2a7.md) · *alphaville*
 - [Leading French TV networks make second attempt to merge in €1.9bn deal](56865b22-6c83-448c-9fec-5c8b64b797b9.md) · *technology*
+- [UK suspends all Eritrean visitor visas in first blanket ban](74dee426-cfcc-4953-8bed-0ad87d00bc6b.md) · *ft*
 - [Soldier placed Polymarket trades on Maduro raid from ship in days before raid](5b88d603-b0e9-4c1a-883c-184a337ef622.md) · *markets*
+- [JPMorgan set to build giant glass pyramid for London headquarters](544d7932-44bf-440b-a212-13f16cb1fec0.md) · *ft*
+- [Promoter plans to rekindle infamous Fyre Festival in Fiji](a1b1fce7-8c94-4823-b202-bbb258c27e55.md) · *ft*
 - [Cantor Fitzgerald suing US-backed rare earths company in fee dispute](6404d506-999e-44b8-a981-35ca023b52f5.md) · *markets*
 - [The ‘personality cult’ running South Africa’s largest port city](62dd8cad-b2e5-4d57-a756-896b698042bf.md) · *ft*
 - [China’s success isn’t what you think it is](d7c9715e-609a-4c27-8d60-2814237a1d58.md) · *ft*
 - [Lawsuit claims Kraken aided Belarus in prosecution of dissident](de98b8f4-fe04-4e30-ba65-c08b11108779.md) · *markets*
+- [2027 to be the hottest year by far, Met predicts](81de9c2d-f018-421b-bef2-82b256e54c60.md) · *ft*
+- [Israel’s Eisenkot readies for vote to oust Netanyahu](f68cda41-ba27-4072-a134-dfa069a85bff.md) · *ft*
+- [Ocado calls off M&S legal threat in reset of troubled partnership](c1ba10ba-54e2-49cf-ba0e-6a8d15dd1ce0.md) · *ft*
 - [Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad](2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c.md) · *ft*
+- [Labour minister’s wife holds £2mn stake in NHS tech contractor](c111aa34-4f44-46bf-baac-3940490e927c.md) · *ft*
 - [Where Trump and Democrats could compromise on US energy policy](293169d2-7f91-4d49-b0d6-e1d0df39c964.md) · *markets*
 - [The AI Shift: AI has broken hiring](803af61c-5ed9-4abb-9bc2-1a00d2482488.md) · *technology*
 - [Universities must embrace AI, not reject it](5948b23a-111e-4693-a1a1-ba340827b9c2.md) · *technology*
 - [Matthew Bourne's Blitz-era Cinderella finds romance amid the rubble](6e873766-ea5f-47e9-ae66-00d0b3b75efd.md) · *ft*
+- [Gatwick to build second runway in £7bn expansion drive](37d94ee8-557a-49db-968f-d67e42c1ec96.md) · *ft*
 - [Turkey holds interest rates after foreign reserves drop](5b769513-b0a4-4387-b503-06bbbc72d516.md) · *markets*
 - [EU postpones budget summit after Spain seeks delay](301006b9-57b1-47df-8e24-5cd5d7aff9d2.md) · *ft*
+- [US inflation lodged at 3.7% as price rises pulse across American economy](4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d.md) · *ft*
 - [Maserati pins revival on tech tie-up with Huawei under new CEO](d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01.md) · *ft*
 - [Keeping up with the Kwarteng](93b5abd9-66db-4515-a4a5-657b0790e313.md) · *markets*
 - [John Healey declines to rule out UK tax increases to fund spending review](614910cd-e115-4d0c-946a-e00e9491d6bd.md) · *ft*
+- [Donald Trump says US and China will extend trade truce](00375092-f1a0-47d3-bb60-4b26c3ca1de6.md) · *ft*
+- [Lebanon postpones cabinet meeting after Hizbollah blocks roads](e741bb75-9901-4daf-b28e-e2377d6b87ec.md) · *ft*
 - [Prosecutors seek 13-year jail term for former Wirecard chief](8ba3f0b8-4680-46b2-a990-1b72e40ee6d0.md) · *ft*
 - [The US is not prepared for war in the open data era](07412a5b-cbe5-45ab-b399-f88ae6dd5d76.md) · *technology*
+- [The Burnham era: so far, so good?](00e5d50a-22bd-4e6b-a77f-e809644a38a8.md) · *ft*
 - [Wall Street banks given $60bn capital boost by final Basel rules](8753b193-18ff-4c83-be89-663ce3b8017c.md) · *markets*
+- [November inflation data underpins Fed’s hawkish shift](98e48b88-f19d-4340-9f0c-9a116022fc14.md) · *ft*
+- [Canada plans to launch new overseas spy agency](b36a36d9-2772-4ee0-89f5-2f24d55889f6.md) · *ft*
+- [More apprenticeships in England go to those already in work, data shows](9553b84b-2b70-4a31-ab1d-fc8f8d9c248c.md) · *ft*
 - [Brazil taps low Chinese interest rates with its first ‘panda bond’](8af6564e-9a66-47fb-a533-36185b43224b.md) · *markets*
 - [New York Times puts its faith in the power of ‘the bundle’](e36d3636-6996-4fb7-b794-c88923467a89.md) · *lex*
+- [Once Upon a Time in Harlem film review — 1972 party at Duke’s place becomes a renaissance reborn](b5bf6c2a-371a-44ba-90e8-c0da3859817b.md) · *ft*
+- [Magellan film review — a brutal tale of 16th-century colonialism in south-east Asia](89f4b50e-b209-4fca-b612-5eacde0209a9.md) · *ft*
+- [Tutu film review — anti-apartheid force of nature lights up intimate documentary](1c34916a-f506-4be7-b924-b7db58bc531c.md) · *ft*
+- [Mārama film review — Māori horror is a bloody treat](80fe2d0c-f6c7-4107-a077-7fcb2852bbb0.md) · *ft*
+- [KPMG headcount falls for first time since 2010](cb4ea4cc-6227-4101-9969-c6e006a090b0.md) · *ft*
+- [Andy Burnham orders Lisa Nandy to revisit funding options for BBC as backlash grows](d73f3409-d1f0-4a12-83b3-91aa9b489863.md) · *ft*
 - [When Nvidia sneezes, SoftBank catches a cold](a98a4af0-9f26-4fb2-ba76-faa34188b82a.md) · *technology*
 - [Hyperscale by Paris Marx — the unquenchable thirst of the AI boom](fb02dc4c-8093-4375-89c4-3c250e443088.md) · *technology*
 - [Jensen Huang’s affair was a ‘counter-intelligence catastrophe’, lawmaker says](3451a8b8-6dba-465f-be51-9821749da0f6.md) · *technology*
+- [The Kremlin is running out of options](43521079-4caa-437e-847c-035d1f059f5e.md) · *ft*
 - [Britain is making housebuilding unviable](9f44f524-8f40-43dc-b05d-025566555309.md) · *ft-view*
 - [Nvidia proposes renting its chips to foreign customers to limit smuggling](bf8e3cbe-e96a-4705-a0e2-2f7e47912252.md) · *technology*
+- [Why Trump’s targeted tariffs are needed](693f823b-6b53-4905-92d6-016d60c8206c.md) · *ft*
 - [Nscale board considers selling off flagship West Virginia site](96aabc48-589f-44c3-8452-8213f2cddba3.md) · *technology*
 - [US regulator moves to ease Wall Street’s rules for record-keeping](65ab75ca-4aa9-4446-98b9-57d2e20dc026.md) · *markets*
+- [Motorway-inspired performance art wins Turner Prize](e5fde6c6-60d0-4690-a7b9-54d264c64fc3.md) · *ft*
+- [Transcript: The Burnham era — so far, so good?](dc08131b-5b81-4bd7-abf0-d173fe3d9e24.md) · *ft*
 - [The true cost of the latest cyber-panic](9700dc68-31a9-4322-a28a-e6820caf1e76.md) · *technology*
 - [Gadi Eisenkot replaces Benjamin Netanyahu as Israel’s prime minister](4c46e87e-b154-4bf3-a4cf-644e8532f421.md) · *ft*
 - [Unhedged Live: Lessons from 2026](ef266edc-e234-4396-ab95-48f328b62d74.md) · *markets*
+- [Who’s who in Eisenkot’s cabinet](328f5aa4-21a5-4001-85f3-035e7789b348.md) · *ft*
+- [Law firms Hogan Lovells Cadwalader and Cahill set to merge as hiring wars roil legal industry](86c84cc4-12b1-4e91-8b99-db3fafba23bc.md) · *ft*
+- [FirstFT: Investors bet against ‘the house’](d4c838ac-6443-4d6e-ad47-88dd5a71d62d.md) · *ft*
+- [Gadi Eisenkot’s next test: ‘repair’ Israel](09d0c901-bbde-40de-931f-fc1b4dc86afb.md) · *ft*
 - [US regulators to scale back systemic risk designations for non-banks](a3bd3025-d6b1-4991-8272-c3a21265e5fa.md) · *markets*

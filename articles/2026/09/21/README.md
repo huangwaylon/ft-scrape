@@ -1,7 +1,9 @@
 # 2026-09-21
 
-79 articles · [September 2026](../README.md)
+92 articles · [September 2026](../README.md)
 
+- [Letter: Aviation’s role in goods trade is too often ignored](29645be8-ab6c-4f00-b15a-53fb21aa81b5.md) · *ft*
+- [Letter: The repo market is vital; we compromise it at our peril](bab659cb-f405-4d2b-a806-b1917561658b.md) · *ft*
 - [Letter: Another benefit of homegrown companies](3d6a430c-5df9-4dcf-9ab9-2014ba546b82.md) · *ft*
 - [Letter: Why Brazil has such a beef with EU import bans](5dbd2ddc-eabc-41f2-8864-b02a411c806a.md) · *ft*
 - [Letter: Global economy needs a functioning, healthy ocean](a75c4fdb-ddcb-42e6-a944-8147edcc80f4.md) · *ft*
@@ -18,6 +20,7 @@
 - [Grant Thornton boss defends private equity ownership](3ce6132f-d2c0-4bdd-b995-628aa2da25d2.md) · *markets*
 - [Fed and BoE step up scrutiny of bank exposure to trading firms after Jane Street loss](f1d9d398-0666-44cf-96f4-390e6c3f5173.md) · *markets*
 - [Western companies lag China in sodium battery race](0e4814df-e102-4874-97d6-f2b0ffaeda6a.md) · *ft*
+- [‘Now it’s hip’: Paris suburb Massy lures first-time buyers](23e02655-0236-4263-a60f-d23ea37de554.md) · *ft*
 - [Lobbyists move to Manchester for closer access to Number 10 North](5997a562-f343-4699-abd4-b86d4493d259.md) · *ft*
 - [Lex in depth: Anthropic at $2tn isn’t far-fetched](01a7b883-452c-4902-b40e-e3957de5d89e.md) · *technology*
 - [The Strangers by Naomi Alderman — the monsters in the garden](b1da7a99-bb1d-4ccd-bac8-12c3a2ca48ba.md) · *ft*
@@ -26,6 +29,7 @@
 - [Fuel subsidies weigh on public finances as energy crisis deepens](2cf96368-8f17-4b5d-88e0-9c5e4058ffe4.md) · *markets*
 - [Europe must not cut US arms ties, warns defence boss](f88b1f1b-d00b-4aae-8ad6-de1302755333.md) · *ft*
 - [AI in finance must be policed differently](fdb3a153-4b10-4ac0-987a-c4e0b02a5b3a.md) · *markets*
+- [Private ADHD clinics are misdiagnosing children, report will say](960f930b-1f1f-4161-ae6c-fc8ed5ec4ed9.md) · *ft*
 - [Carlyle’s stalled Lukoil deal leaves refineries idle in tight market](708699ba-442b-46a2-9de7-805fb3ddaf24.md) · *markets*
 - [Volkswagen ejected from European blue-chip index in blow to crisis-hit carmaker](188611f3-2536-4bed-a2c0-bbc074e6f783.md) · *markets*
 - [Transcript: Germany’s Merz vows to stay despite ‘disaster’](60d63d13-82c8-481c-aece-99c297ebd668.md) · *ft*
@@ -37,8 +41,11 @@
 - [FTAV’s further reading](3b646756-12bc-442f-b77b-6583cee6de46.md) · *alphaville*
 - [Trafigura to float supertanker arm in first IPO of a business](a1c9d298-8af9-4cf4-9c47-e2eb50cd03d9.md) · *markets*
 - [Chinese rare earth shipments to US drop ahead of Trump-Xi summit](eeef7db4-b26d-426f-896b-f7b95bb84223.md) · *markets*
+- [Ed Davey leads Liberal Democrats with firm hand](59da7ce1-d933-4c8c-a35d-14800b175411.md) · *ft*
 - [Rising bond yields should prompt central banks to tighten further](984d32cd-184a-4334-8b40-93608c8c0fbc.md) · *markets*
 - [Banks face regulatory barriers to rapid AI reform, says SocGen chief](23398237-6cfb-436a-bb68-b991dc415088.md) · *ft*
+- [UK flights disrupted by another air traffic control problem](946b1b1e-292d-40ec-9cd8-dbf0475f4141.md) · *ft*
+- [Novo sheds 13,000 jobs in a year](99fc832c-11dc-4822-903f-93cc85c4524b.md) · *ft*
 - [SoftBank launches one of biggest junk bond deals to fund OpenAI bet](4e7004b7-d262-40c8-b979-fdf7f237adda.md) · *markets*
 - [Meta leads tech rally as oil prices fall](18f9e0ac-b7d9-4648-803f-3e894990c626.md) · *markets*
 - [Digital euro makes debut in wholesale financial markets](9f57e612-1068-43ab-889a-febad1602c4a.md) · *markets*
@@ -47,9 +54,11 @@
 - [Donald Trump presses Volodymyr Zelenskyy to stop hitting Russian refineries](adb80fa3-b54a-4b3d-8ed2-0ebe55a5e05e.md) · *markets*
 - [Chess: Carlsen picks Sindarov as next world champion](4f4ca26d-4c20-4f90-bd1f-83e8e7a61d39.md) · *ft*
 - [CNN, MS Now and Politico to sue Trump administration over White House ban](63140a82-8af6-4af8-90bd-0325c5724e74.md) · *ft*
+- [Donald Trump’s crusade against tariff cheats may tangle up trade in red tape](71016c06-d9bb-49ab-8584-6989d974d2f7.md) · *ft*
 - [Meta gives union access to recruit UK staff for first time](f9ddd64e-1656-4a15-a67a-f68087cefa79.md) · *technology*
 - [Saudi wealth fund presses LIV Golf’s saviour to prove its commitment to tour](b0125efa-396b-4650-be90-a8a5a7fc51e6.md) · *markets*
 - [Trump and Xi are the wrong men at the wrong time](aa1dbf18-eaa3-411a-9bf0-52c99adcb7a8.md) · *ft*
+- [The food safety sheriff on a hygiene crusade in Mumbai](ba07e411-1d76-4289-83b0-96d694f95d08.md) · *ft*
 - [Gulf states urge reset with Iran as conflict drags on](2a0d724d-b2be-4539-a4ab-30ba919cd253.md) · *ft*
 - [There’s room in space for more than just Elon Musk](b605dc28-567d-4d8e-8489-0be69aef0e45.md) · *lex*
 - [And the charts quiz winner is . . .](36175b45-b177-448c-95d0-3221d539ab89.md) · *alphaville*
@@ -66,13 +75,17 @@
 - [Changing leader is not the panacea many Lib Dems think it is](f3092492-9e70-4987-a359-22e31f93b77b.md) · *ft*
 - [Ferrexpo investors back fundraising to rescue stricken miner](93ab4bcc-753e-49de-b7ca-639c5a8293a1.md) · *ft*
 - [Youth review — Sharon Horgan’s sex comedy about life at 50 digs for deeper meaning](c6850b2e-b92f-4cc1-9c06-76bf1860c97e.md) · *ft*
+- [London Fashion Week’s emerging stars are all grown up — almost](9a205dd5-e020-46a1-b43e-f2629c75f6c8.md) · *ft*
 - [US data centres ‘are short six NYCs of electricity’](f29de45a-3d32-4d9f-90cd-615f7466c1de.md) · *alphaville*
 - [Novo’s prospects beyond weight-loss drugs look surprisingly lean](c586a8c2-4772-4a90-85a5-5ca879a32442.md) · *lex*
 - [OpenAI joins call for US-led global AI standards](4e502288-b611-4193-acdb-46ef34b1e3b0.md) · *technology*
 - [Merz’s last chance to reform Germany](f0b37ddf-3a4f-4631-b664-887b0cdd281c.md) · *ft-view*
 - [‘Stop the bleeding’: top Republicans tell Donald Trump to ban US diesel exports ahead of midterms](319c7b67-b585-407e-a0da-6e23b1612180.md) · *markets*
+- [Five UK police forces end Palantir project after two years](a1e0707a-326a-4c7c-a608-d73abab32d82.md) · *ft*
+- [UK homeowners take £840-a-year mortgage hit from Iran war](789c2d18-d6ce-4556-bbfb-877233b12aee.md) · *ft*
 - [Kremlin-backed forgery scheme moved $6.9bn through global banks](3848a4ad-1426-4352-ba86-ef1279c4ffd1.md) · *markets*
 - [School sociology class: Everyone loves apprenticeships. So why can’t Britain create more of them?](0a769c4b-e6ac-46d3-846d-d008e871ae03.md) · *ft*
+- [School sociology class: Meta tests ‘super sensing’ AI glasses that can capture every moment](5c58b06b-ebcb-49d5-9620-10b73a6ef0b1.md) · *ft*
 - [World’s biggest derivatives exchange finally set for $46bn market debut](23da023b-8be8-433d-9b11-49bc825076c9.md) · *markets*
 - [France calls on EU to take immediate action to lower energy prices](07c05f00-5c05-4b6d-837b-17118b266ecd.md) · *markets*
 - [Burnham to call for global effort to control threats posed by AI](697c5196-3aa4-4c59-bad9-a455bcc1858f.md) · *technology*

@@ -1,6 +1,6 @@
 # July 2026
 
-3112 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+3115 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -26,16 +26,16 @@
 | [2026-07-12](12/) | 38 |
 | [2026-07-11](11/) | 59 |
 | [2026-07-10](10/) | 119 |
-| [2026-07-09](09/) | 103 |
+| [2026-07-09](09/) | 104 |
 | [2026-07-08](08/) | 168 |
 | [2026-07-07](07/) | 132 |
 | [2026-07-06](06/) | 107 |
-| [2026-07-05](05/) | 39 |
-| [2026-07-04](04/) | 57 |
+| [2026-07-05](05/) | 40 |
+| [2026-07-04](04/) | 58 |
 | [2026-07-03](03/) | 107 |
 | [2026-07-02](02/) | 103 |
 | [2026-07-01](01/) | 106 |
 
-**By section** (an article can be in several): (none) 2173 · markets 425 · technology 277 · alphaville 90 · lex 54 · martin-wolf 26 · unhedged 26 · ft-view 24 · gillian-tett 17 · equities 3
+**By section** (an article can be in several): (none) 2176 · markets 425 · technology 277 · alphaville 90 · lex 54 · martin-wolf 26 · unhedged 26 · ft-view 24 · gillian-tett 17 · equities 3
 
-**By source**: sweep 2210 · listing 902
+**By source**: sweep 2213 · listing 902

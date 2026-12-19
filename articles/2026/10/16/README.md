@@ -1,51 +1,73 @@
 # 2026-10-16
 
-79 articles · [October 2026](../README.md)
+105 articles · [October 2026](../README.md)
 
+- [Indonesia stocks plunge after MSCI says market could be cut from indices](753fa2ed-1763-462b-a4c0-ded9b53baf3c.md) · *markets*
 - [Letter: An original and brilliant piece, good enough to save](9fe72500-248c-4ff7-8b89-45f7dcd0cfef.md) · *ft*
 - [Letter: Don’t take one data source to be the complete picture](ee2e81c0-45f7-402f-9ceb-c047d7233f65.md) · *ft*
 - [Letter: A Brexit rerun can’t ignore freedom of movement issue](b90b7664-e8ba-4c04-a189-d46590032eca.md) · *ft*
 - [Letter: Badenoch gives this closet Tory reasons to be cheerful](c60c70b6-ee93-4f1c-b749-57ba73d55b2c.md) · *ft*
+- [Letter: Warming climate requires longer fashion inventories](794465a6-0c5c-414d-90dd-0c48315b93e0.md) · *ft*
+- [Letter: The plucky possum has a tragic human counterpart](1d21a0cc-c4a3-4571-b090-de8afa81893a.md) · *ft*
 - [Letter: Germany’s problem with influence-peddling former politicians](0fdab2e6-69fa-44b6-8826-d0361bca18b1.md) · *ft*
 - [India’s largest FDI in the banking sector](cd0e9788-3988-447d-8682-65db7a1558b1.md) · *ft*
+- [Tesla unveils ‘flying’ sports car with SpaceX rocket thrusters](a43a24b7-2127-400e-8b75-fe970931df51.md) · *ft*
+- [‘Early days’ to see full effect of energy prices on inflation, BoE’s Bailey says](b6255adb-3ce5-4463-92cd-de2f8e9a1f74.md) · *ft*
 - [Transcript: The AI boom stumbles](47dad10b-4e07-4acb-98fc-287aa94f6d0c.md) · *ft*
 - [Investors fret over AI debt](77408519-ecb1-4ab8-bde6-c6fe2bf48344.md) · *martin-wolf*
 - [Lessons in communication for Kevin Warsh. With Chris Giles](cec01eed-5b14-4784-9ccf-1cac07f6309d.md) · *ft*
 - [Art Basel Paris 2026](f2261560-a453-4d44-9459-02fe3efdae5a.md) · *ft*
 - [French-language pop star Angèle returns with stylish album Instinct](739649c1-faed-4ed5-9f70-65eca4584dd7.md) · *ft*
 - [Why is the fintech boom failing to improve fin-lit?](4dfcf1ba-0b8e-4198-b0a4-e975ebde9066.md) · *markets*
+- [The perfect artist’s studio? An attic in Paris](96bed528-b233-4bc7-a4f2-82304dc09aec.md) · *ft*
+- [Camille Charrière on second-hand shopping, social media and shame](e7316d9c-a8ca-4b83-b043-a9b04b329140.md) · *ft*
 - [The espresso pot test of Italian capitalism](1eee5ed8-48dd-4c2e-9eba-a407d98b6a38.md) · *ft*
 - [Business school teaching case study: Balancing AI capability and control in cyber defence](f9397434-8c9e-4595-ac09-ec28726fd128.md) · *technology*
 - [Postcard from Chester: high spirits and loud voices at the World Town Crier Tournament](efe55232-3a97-4b3e-825b-64af4e7edb90.md) · *ft*
 - [Airlines should give up their fuel-hedging dogfight](2839679e-f329-41f0-a252-93444e81252c.md) · *lex*
+- [What do the Houthis want?](7a260d99-c761-4ab1-8185-d7e0225a8472.md) · *ft*
+- [US business leaders are waking up to the perils of plutopopulism](586218d3-6943-4690-8dd8-63dd329c781d.md) · *ft*
 - [London Station by David McCloskey — the Special Relationship turns dirty](3e84d2c0-2606-4833-bd73-6e715add27a1.md) · *ft*
 - [The secret fight around financial flows](9585ba4d-5036-4f5d-9656-0dc4f6bdee4e.md) · *gillian-tett*
 - [How Trump’s America fell in love with UFC](56d14d34-955a-41e9-90da-5eda7d179509.md) · *ft*
 - [Canary Wharf developer George Iacobescu overseeing new London skyscraper](dcab1c7f-00aa-4194-bdb1-0a0c6712e4e8.md) · *ft*
+- [UK government courted UBS over London HQ move](1bd1cdc2-9dc1-4538-8820-129e9bd9117b.md) · *ft*
+- [Has London’s £5bn ‘super sewer’ improved water quality in the Thames?](155bc83f-655d-4891-a431-aa5e1e1ce96a.md) · *ft*
 - [Anthropic assigned highest junk credit rating in June](5a310aee-f555-4266-874c-b1b4db20186d.md) · *markets*
 - [Why law firms should resist the lure of the AI spin-off](0ce2a031-5c81-4b48-a4b1-d19585fd3a66.md) · *lex*
 - [Young people to receive less cash but more job support under Milburn welfare plan](c6e911dd-440b-4852-925c-448faeb52d98.md) · *ft*
+- [Transcript: Investors fret over AI debt](332bc215-532e-4c53-bdbd-6e3d5311bd5e.md) · *martin-wolf*
 - [Wall Street’s AI wobbles](6a1ecb1a-a998-4cbb-be54-22df550a66ee.md) · *technology*
 - [The data centre IPO debacle that sparked a market meltdown](537c9a68-7b6f-41a7-80ff-acac5c52e80d.md) · *markets*
 - [So. About next year’s earnings . . .](d36787c1-f0b0-4445-8237-90eb4d521081.md) · *alphaville*
+- [EU resists bid to weaken emissions rules as leaders spar over energy costs](1cda1563-9f99-4993-9373-5d1b4dfe8c98.md) · *ft*
 - [Bets on Fed rate hold in October strengthen after Warsh comments](95a8e05d-fc20-441d-b271-64e87fe41f76.md) · *ft*
 - [Hiding from the everything trade](6533c873-29df-453b-9ac4-7b17e5a3576f.md) · *unhedged*
 - [FTAV’s further reading](fca7f5ff-94c8-4c78-90cb-d458fd27724a.md) · *alphaville*
 - [Transcript: Lessons in communication for Kevin Warsh. With Chris Giles](2984a37a-1563-4c7f-95ce-6035bfab3e5c.md) · *ft*
 - [G7 economies plan simulated AI attacks on banks as cyber fears rise](ce1b9236-1e53-47f1-b1f9-443a9f430b0d.md) · *technology*
 - [Antoine Billore – the cheekiest boy in antiques](83a8155d-a4f5-4ef8-96af-502ca8f4a279.md) · *ft*
+- [My lifelong obsession with €15k classic cars](db204f25-ad33-488d-95a1-ec27d0abf3eb.md) · *ft*
 - [ELV Denim is bringing a couture touch to Sanderson offcuts](06d33c3b-d06c-47da-837b-a6b1c81f621d.md) · *ft*
+- [Tim Smit on the glories of the Eden Project – 25 years later](650f6b11-67fb-40cf-baea-cd6c321e51de.md) · *ft*
+- [From fashion to finca: the McQueen PR who escaped to Ibiza](76265c1d-3a38-4d11-8e4a-2a4c1ecfae1c.md) · *ft*
+- [Inside this Hudson Valley home, every room is a time capsule](be1019ac-1023-45b0-835f-d111f2b2b741.md) · *ft*
 - [No, Sally Rooney’s books are not ‘banned’ from the UK](42eb2851-ddc2-4f13-a55b-8f50cf43443b.md) · *ft*
+- [EU eyes more financial support for Ukraine after US pivot](ee6dfd48-fa31-4bde-9962-2f9f09c36798.md) · *ft*
+- [Should I be stockpiling for an emergency?](c62481a2-eb6c-4ab8-b226-47efd50affcd.md) · *ft*
 - [Republicans turn on Donald Trump’s tariffs in battle for ‘political survival’](e2acd655-0a6a-4de6-9404-c838f6e7b8cb.md) · *ft*
 - [‘We’re potty for vintage Polo Ralph Lauren’](b739fd97-d839-4287-ab91-45fcedaec76a.md) · *ft*
 - [Big Tech stocks suffer biggest weekly drop since ‘liberation day’](4c4f03f4-f878-4bd6-8128-5be7e3bb8ca1.md) · *equities*
 - [Sizing CoreWeave’s ‘unlimited’ insurance capital](6b9b0cb6-2d47-46e4-bc00-febb182a5af7.md) · *alphaville*
+- [In Bangkok, central bankers push back on market rate-tightening bets](4c83ec2c-cd77-4f9b-94e6-fdf70af706ef.md) · *ft*
 - [Word Circle Number 131](62977ce7-35d9-41b9-a52e-f6c08f613764.md) · *ft*
 - [Binary Puzzle Number 131](45489e4b-5647-4d87-a381-1238306b4be1.md) · *ft*
+- [Is Britain sliding into a subsidence crisis?](3ace7245-3505-474c-9518-b3d5ae5d1a33.md) · *ft*
 - [The once-obscure tech at the heart of the green energy trade war](bc221890-6718-4792-967c-9828e96f38af.md) · *markets*
 - [How Africa’s ‘wall’ to hold back the desert unravelled](13cbc4f0-6c8f-4b95-bbe8-7eb03a547727.md) · *ft*
 - [Shareholders should have a say on making AI safe](8540ec79-705b-4ee0-b7d3-ce041d757ecd.md) · *markets*
 - [Anne-Marie Duff is outstanding in Some Woman, a queasy study of modern misogyny](7a8a9df1-f4e8-4b7a-b617-5f1cad09078f.md) · *ft*
+- [Yunchan Lim unleashes massive emotion in dazzling Mozart recital](97ff05b1-d32d-46eb-a6da-634e88e549ed.md) · *ft*
 - [NHS boss Penny Dash: ‘We can’t just blame the politicians’](d3ebfda8-4580-465a-bfb0-c1f5fe050ff7.md) · *ft*
 - [Burnham: straight-talker or loose cannon?](247ab744-c56a-41cd-b391-502958c052f7.md) · *ft*
 - [FT Weekend Quiz solutions](c981260f-3e76-4631-9f27-786c76b5f5c3.md) · *ft*
@@ -55,6 +77,7 @@
 - [Starlink spectrum deal piles Elon Musk’s plate ever higher](b3979904-2252-4934-9cff-729a815cb4b0.md) · *lex*
 - [China unveils draft export controls on AI technologies and chips](e0a1295c-4492-4fdd-aaf5-55678a9ef9bf.md) · *technology*
 - [Albania PM refuses to resign as student protesters attack government buildings](24ea259d-da7a-4f5e-bb86-86b33e629a48.md) · *ft*
+- [The new unequivocal Zelenskyy](e3a17496-0dc2-42d8-ba7d-16a013016249.md) · *ft*
 - [FTAV’s Friday charts quiz](4ad90130-8f3f-4770-8567-f5cb51497386.md) · *alphaville*
 - [Carmakers face smaller cut in UK EV sales targets](6fc92bd5-e79f-42a9-833c-74b8fffcf1a7.md) · *ft*
 - [France and Germany seal EU car deal](c36f858f-73e2-478b-9fdb-92b9167ce37f.md) · *ft*
@@ -63,10 +86,12 @@
 - [How to value anything with one simple question](0c7188db-2ab2-4b41-a7ea-a4e8b795e173.md) · *ft*
 - [You Can See Everything film review — Elizabeth Holmes documentary is a mind-bending revelation](312bd81e-1fe6-4b88-a9a5-f6889980039c.md) · *ft*
 - [India police detain ‘Cockroach’ leader again to head off new protests](15922d6d-421a-4b33-a329-45443491e1be.md) · *ft*
+- [Trump has failed to listen to voters on inflation](a0a143ac-6a48-410a-b121-92f293b0ad6d.md) · *ft*
 - [Citi becomes latest US bank to restrict AI agents from accessing accounts](f49c8e39-f07f-4177-9948-aabe55e5ed91.md) · *markets*
 - [Andy Burnham urges SNP’s John Swinney to team up on devolving jobs support](cc22b728-dee4-4a3f-a52f-fb3f09aa30e0.md) · *ft*
 - [Apple set for UK legal fight over iPhone tap-to-pay rules](d05f87bf-225b-43f9-86e6-2f9537cd75c6.md) · *markets*
 - [Can consultants reinvent themselves once again?](ff9756a6-6339-47ca-ae9b-efd00e019fe3.md) · *ft-view*
+- [Looming UK tax rise puts bankers on edge](2b0e3eae-8eae-449e-9492-ac036b0fe143.md) · *ft*
 - [Alexandr Wang, Meta’s AI wunderkind](7477e462-c899-4841-a5cf-c01706e23982.md) · *technology*
 - [Stockpickers: Bytes Technology, YouGov, Softcat](3b431be8-e758-42ef-b957-bdf8ef702529.md) · *technology*
 - [Directors’ Deals: IG Design Group finance boss backs revamp](2ce007c9-72c4-46bc-88be-fad2dee8986b.md) · *ft*
@@ -81,3 +106,4 @@
 - [Transcript: Burnham — straight-talker or loose cannon?](f1e709e3-e0eb-47fe-844b-de658942c40b.md) · *ft*
 - [Apple blames ‘extraordinary’ demand as foldable iPhones sell out](7b236286-ca1d-4063-a728-7f968a638b8f.md) · *technology*
 - [Healey says new Heathrow runway would boost ‘growth’ despite Burnham wavering](d2d5efc6-e2e6-4342-a402-ada4b6c042ef.md) · *ft*
+- [FT Crossword: Polymath number 1,409](e506a564-5e2b-43d9-92ca-c1f3bd024123.md) · *ft*

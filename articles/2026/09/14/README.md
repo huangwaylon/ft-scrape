@@ -1,12 +1,15 @@
 # 2026-09-14
 
-84 articles · [September 2026](../README.md)
+100 articles · [September 2026](../README.md)
 
 - [Correction: Belron’s pre-tax profit](1f942f2d-2bb1-40c9-9604-de7a92c84e90.md) · *ft*
 - [Letter: Season of mists and leaf blowers. What? Urgh!](498d032a-0e69-487a-8973-96106c777eee.md) · *ft*
 - [Letter: Palates attuned to Guinness naturally pivot to cask beer](7ee7538b-af09-4831-be3f-f42677254086.md) · *ft*
+- [Letter: Britain’s EU future can’t be determined by dead people](1eaeaef1-593c-47ca-baa8-ddda10cb2d68.md) · *ft*
 - [Letter: The repurposing of the Lancaster bomber’s ‘legs’](caf90b18-59d9-4f9f-8eeb-fca4707d2f42.md) · *ft*
+- [Letter: How economists stand out from the common herd](aa422ed0-8455-4d38-ab51-9abb05c26d57.md) · *ft*
 - [Letter: Construction boss looking for a little help from Healey](594a4b71-2f6d-4e48-b5b8-042f67092e03.md) · *ft*
+- [Letter: Bagehot’s bubble warnings describe Evergrande today](9c2cea10-ceed-477a-8659-faff332aba67.md) · *ft*
 - [Letter: IRGC is beneficiary of a 50-year-old miscalculation](c24e2aee-caee-49aa-b3a3-d9765c0952a2.md) · *ft*
 - [Letter: Country walks take longer with Merlin birdsong app](7baa27de-dc58-4b2a-acf7-298ffb37ce55.md) · *ft*
 - [Letter: Debate over Jackdaw and Rosebank reflects muddled thinking](c151bb31-2554-4af1-90d5-63227ee65849.md) · *ft*
@@ -18,6 +21,8 @@
 - [‘Offensively cheap’: solar power is looking up](8b704ae0-1fa2-4303-925f-170fa5d935b3.md) · *ft*
 - [Middle East war tests Dubai’s island dreams](3d6bc1b6-5d57-4f7f-9e5b-a0aa9bcab1e7.md) · *ft*
 - [Defence sales test Europe’s appetite for US investment](b15d9839-1d2e-4a38-9a5c-5424aeff2b3c.md) · *technology*
+- [Our homes need to become polyamorous](87649e78-e3a3-44f4-aab4-e9dbc3c01946.md) · *ft*
+- [Start-up opens factory a mile from Tower Bridge amid defence surge](d805fcf8-e0ff-463f-bc1c-974f878fae43.md) · *ft*
 - [Euronext open to ‘big bang’ deal with rival Deutsche Börse](cf0ee7e3-8634-4c1d-8a44-3b71acee1417.md) · *equities*
 - [The sexy complexity of the Spanish male](9d382daa-77d9-4309-a2e4-d675f77fe574.md) · *ft*
 - [Why Pokémon cards are selling for more than $1mn](d6d763a2-f6b8-467c-9554-17a89e58902c.md) · *technology*
@@ -45,16 +50,22 @@
 - [Japanese utility halts nuclear reactor restart after data manipulation scandal](e1383b40-554a-445d-a431-a7068c68aa76.md) · *ft*
 - [Can AI’s leaders really put aside rivalry for the common good?](b3d01493-f0f5-491b-bcf8-2d414539fbe7.md) · *technology*
 - [Hugo Boss chair steps down under pressure from Mike Ashley’s Frasers Group](236d8c58-7f6a-497c-9f57-9e7d2ad80096.md) · *ft*
+- [Novo ditches Nordisk from name as drugmaker attempts revival](3984d89d-64ed-43e0-a6fe-0804173fa5c0.md) · *ft*
 - [Reform’s windfall changes the mood music](3e39baca-6450-47b5-ab61-a49741aa25f7.md) · *martin-wolf*
 - [Beijing launches drone buyback in crackdown after Citic Tower crash](8ec31da9-9922-44e2-98c2-3225c9eb0e21.md) · *technology*
 - [And the FTAV charts quiz winner isn’t…](00455942-ad2f-4c57-8ba4-341d42e8cfce.md) · *alphaville*
 - [Europe’s disclosure push has gone ‘too far’, says Liechtenstein](f2b75c8a-1060-4995-9c8d-00355aaffffc.md) · *technology*
 - [Menswear has gone mad for mustard. Are you ready to dab?](3df6d934-1ddf-4d56-b82d-bdd8807fc610.md) · *ft*
+- [Indonesia’s Prabowo Subianto fires finance minister after just a year](5114d032-164b-4a7b-b71a-0b1f4c994af6.md) · *ft*
 - [A design quirk of Victorian pubs is back on the menu](ed47f038-a049-4987-b2d7-845ee7ee01d7.md) · *ft*
+- [Trial breakthrough for weight-loss drug with fewer side effects](b223f2d9-a4bf-43c3-9fc9-06d6c333bf6b.md) · *ft*
 - [How Bowie became Bowie](786afeed-a5c1-4859-94dd-3e3e474c8483.md) · *ft*
+- [Last Night of the Proms — Yuja Wang, Nicky Spence and Dolly Parton bring a glittering season to a close](96f911e8-eb7d-4d50-aada-7e751d42d83b.md) · *ft*
+- [Chess: Strong start for England needed as 399-team Samarkand Olympiad begins](d2d89c7c-0bb3-4a0e-951e-201f3c432077.md) · *ft*
 - [The Saudi relief valve is being closed](bdc77254-e491-4d9f-8537-6f04317d037f.md) · *markets*
 - [A spreading war threatens Trump and MBS](f2a472e6-352a-4067-b9e5-56596a8ba215.md) · *markets*
 - [High Waters by Massimiliano Gioni — what makes a good Venice Biennale?](291e8cfc-94cb-4455-abfc-d05556bf9efe.md) · *ft*
+- [Zelenskyy imposes sanctions on former aide turned critic](f395dab5-29cd-401b-bbaa-a546da9908e3.md) · *ft*
 - [Monetary Policy Radar preview: BoJ’s September meeting](d591b5ce-69b4-4bf7-ac05-95341076ac59.md) · *ft*
 - [Steve Bannon and Bernie Sanders unite in AI safety call](bab5c4c5-5377-4dd0-8b46-d8c4ce9a36d5.md) · *technology*
 - [Crispin Odey loses appeal against industry ban](bd8a8a3f-220c-4f52-9a54-1eca0a4e0423.md) · *markets*
@@ -67,10 +78,12 @@
 - [How much should lenders charge hyperscalers?](ba38df40-9898-48a0-bc9e-39d8a3da4305.md) · *alphaville*
 - [Despite high-end holiday boom, Club Med investors have a lot to unpack](4618a2e9-b080-43c7-aeea-d31c6c23caae.md) · *lex*
 - [Stoltenberg reneges on Munich Security Conference top job plan](24eda5dc-3a2c-489c-a304-1c1451f7c2a7.md) · *ft*
+- [America’s superheroes moved to Britain, but will they stay?](4205babe-1db0-4507-be8f-70b1e8954c7f.md) · *ft*
 - [Brain implant lets paralysed patients speak via digital avatar](a5cbdc0a-3345-4930-a0a6-93caf1106b83.md) · *technology*
 - [Man to Man theatre review — Tilda Swinton makes a triumphant return to the stage](340eb1e7-e089-452f-b84a-5c4c67bfac9c.md) · *ft*
 - [Syrians take to the streets over fuel price rise](b78370c8-dc35-47ea-a254-a75421a46a85.md) · *markets*
 - [Britain’s assisted dying debate was hobbled by a lack of candour](68599310-58ae-4a11-b885-3e34ebaa8af9.md) · *ft*
+- [France in ‘astonishing’ push to lift EU sanctions on Russian oligarch](b01682ae-1d49-46bb-b23a-d6212574214d.md) · *ft*
 - [We won’t solve young people’s worklessness without listening to them](7beb54c6-ed34-40d8-baa8-f1c0a2e8f0c3.md) · *ft*
 - [Germany tells Andrea Orcel to keep Commerzbank’s Frankfurt HQ after takeover](905fb04b-f738-41b2-a571-604031a622da.md) · *ft*
 - [Time for a pause on cutting-edge AI](b132d848-7d0b-4938-81ee-3683ef2004db.md) · *ft-view*
@@ -80,9 +93,12 @@
 - [Nigel Farage refuses to say if Reform UK’s £72mn gifts would comply with new cap](757da464-7102-4e69-9598-ba65b5a4c3e9.md) · *ft*
 - [Tories look at ways to cut UK inheritance tax](a8789270-aeee-4bfd-89a3-207c0a46730d.md) · *ft*
 - [Mark Carney urges EU to cement trade deal as Ottawa seeks pivot from US](1a1d76fc-e02b-40ee-8afc-b45ab9f17c0f.md) · *ft*
+- [UK chancellor offers pact to chief executives on growth](b2d98dad-29e2-4e4a-8602-f4e7d3ab90bc.md) · *ft*
 - [Revolut handed nearly 700 customers’ data to scammers](e0fe28a8-bc8c-460d-a7f2-972f725c0d46.md) · *markets*
 - [Donald Trump to scrap Joe Biden-era climate protections on power plant pollution](5eb7f823-3b3f-4b22-9f25-44162a014d72.md) · *markets*
+- [Scotland and Wales renew push for independence — using Burnham’s own rhetoric](bff0291d-d93f-4815-9abe-5b674e144a69.md) · *ft*
 - [FirstFT: US equities eclipse Treasuries in rare foreign capital shift](18c9a381-1dc2-4b93-8326-405880586aa3.md) · *ft*
 - [FT Crossword: Number 18,480](3b9d0bdb-7d0f-48d4-8547-9e0a1047bf18.md) · *ft*
+- [Dogs join diners as Hong Kong bets on the pet economy](a718a93c-5565-46ec-be3e-f9f67d5e6864.md) · *ft*
 - [US military reveals it has weapons in space](09d62f21-8697-4518-bca0-3699b4dd866c.md) · *technology*
 - [Supreme Court rejects Donald Trump’s restrictions on mail-in ballots for midterms](b3674c9d-9db2-448d-bd57-f1c040de2d54.md) · *ft*

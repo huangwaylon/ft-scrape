@@ -1,6 +1,6 @@
 # 2026-09-03
 
-110 articles · [September 2026](../README.md)
+111 articles · [September 2026](../README.md)
 
 - [Letter: Data centres can be part of a decarbonisation solution](514abab6-8386-4ff6-a4ea-9beff1ab9afe.md) · *ft*
 - [Letter: A call for sanctions on Israel](95a174cb-3bd2-4a83-9b06-60a65ce853a6.md) · *ft*
@@ -59,6 +59,7 @@
 - [Missed flight connections double under EU smart border system](24ab2170-3db3-4898-ad30-55c0898ab666.md) · *ft*
 - [Norway seizes Russian state-owned ship over Ukrainian lawsuit](7d416a4e-e9ee-4b9a-a447-fdb1ba29f257.md) · *ft*
 - [Where does Charlotte Rampling get her jackets? Autista](e6cfc978-d662-4b07-9e01-764739ba287d.md) · *ft*
+- [How free trade can shield us from El Niño](bb80d928-c9c3-493e-8b7f-fb5208fd90b3.md) · *ft*
 - [Friedrich Merz sidelined as party fights far right in regional poll](51afa87f-7452-4c5c-8beb-7eed624f6f22.md) · *ft*
 - [Meet Cathy Nordström: Sweden’s ‘pattern girl’](f5edfa0b-3bc8-42d5-9446-b565fa6d500b.md) · *ft*
 - [‘People are going to get screwed’: Pennsylvania voters unite against data centres](8252d574-ae2a-4403-9cf9-031295ba67f5.md) · *technology*

@@ -1,6 +1,6 @@
 # 2026-10-03
 
-67 articles · [October 2026](../README.md)
+69 articles · [October 2026](../README.md)
 
 - [Correction: Alan Koch](ec8771d5-ade5-4f3a-8278-73f2899f2323.md) · *ft*
 - [Correction: Helen MacNamara](fb7b90cc-15ce-473a-8cad-c7d340cf9ac4.md) · *ft*
@@ -13,6 +13,7 @@
 - [Letter: How I ended up an extra in Bogdanovich’s ‘Saint Jack’](c785e8aa-a6b5-41d3-9bb4-623e86386edc.md) · *ft*
 - [Letter: Banks are in danger of disenfranchising their older customers](15d62945-c68b-4661-bb08-2c574e703187.md) · *ft*
 - [Chill out: Japan’s top vending machine maker now cools data centres](f76adfdd-295e-4d00-ad90-b52b7aab098c.md) · *technology*
+- [India throws month-long birthday bash for Narendra Modi](5135405d-f0da-4d30-80da-17379566a7ba.md) · *ft*
 - [Unhedged: An ode to stock picking](cec4929f-61bf-4d7a-bd1c-f5b364e6105b.md) · *ft*
 - [A Londoner’s guide to hating London](c8407fb6-6134-4b2c-a428-d3a998873383.md) · *ft*
 - [Private capital checks into Europe’s booming hostel market](9742e08a-aa07-4f81-abbb-e6b6769c6c77.md) · *markets*
@@ -20,6 +21,7 @@
 - [Can sing, can conduct, can dance: the many talents of Barbara Hannigan](011709f1-890d-4448-9f27-6474922c563f.md) · *ft*
 - [Inside the class system, with Sarah Solemani’s TV version of Elizabeth Day’s ‘The Party’](80591fa2-12c4-45d8-b185-bd6662deaec3.md) · *ft*
 - [Students turn to lawyers to fight AI misconduct accusations](7e34e5c1-e841-4d0d-abc1-40f98ba4da01.md) · *technology*
+- [Why are we still so fascinated with fairies?](bcee8bb4-fc08-4538-b1ef-9c9ff046d5a0.md) · *ft*
 - [The designers newly supercharged by motherhood](cd578826-afe9-443d-a570-098b717804fa.md) · *ft*
 - [Meet Enzo Mari’s DIY superfans](34ccab96-904e-4fc7-979d-53e5c460c7fb.md) · *ft*
 - [Can you survive a home renovation with your relationship intact?](afb10fa5-bcef-4f4f-88a6-fbed61bb23ca.md) · *ft*

@@ -1,7 +1,9 @@
 # 2026-10-10
 
-48 articles · [October 2026](../README.md)
+64 articles · [October 2026](../README.md)
 
+- [Correction: Panama Canal](83765e8e-c57d-4b00-8e15-d7024bd16d68.md) · *ft*
+- [Correction: Errors in last weekend’s HTSI](f51ea81d-26d7-42a3-a837-d27ebc002cc1.md) · *ft*
 - [Letter: Doctor, doctor](b77ff2f5-d104-48e5-906c-78d0f8e2fc1d.md) · *ft*
 - [Letter: Regulatory code of the ant is masterwork of simplicity](88f46ff3-889e-4e80-a7ce-6638d501a6b1.md) · *ft*
 - [Letter: Altruism, a trait Britons apparently have in reserve](ddfaeb28-1c5e-401a-8ddd-095727a60628.md) · *ft*
@@ -17,32 +19,44 @@
 - [Compost cheat sheet: how to make the most of waste](d7f096fb-aba5-4315-b8cb-ff74dfa10d62.md) · *ft*
 - [Inside the ‘robot gyms’ training machines for the real world](e5fd2655-f95f-4183-9dd9-b3c1ebe67a6b.md) · *technology*
 - [Does Asia need its own Eurovision?](3e37f7e1-4d32-446a-97b6-4ccaaccffca1.md) · *ft*
+- [Hannah Arendt and why friendship matters more than truth](074aaed0-6edb-4d37-bb42-479ad690a87c.md) · *ft*
 - [On the hunt for a silver treasure?](5b021d96-3d89-4f2b-9204-8142b8ba5866.md) · *ft*
+- [You Really Got Me — the single that saved The Kinks from obscurity](978a16ed-7a21-4d68-a6f1-b499131a5af1.md) · *ft*
 - [Our eternal quest to make sense of the night sky](0162a217-f4b3-4d76-a04f-aa5f7b6605c9.md) · *ft*
 - [Whatever happened to big, boozy wine?](11ad0fbc-94de-4f44-8fbe-b7a360f72d12.md) · *ft*
+- [Jess Gillam: ‘I wish we had a Tchaikovsky for saxophone’](36b41f3b-a7ee-47b0-a43f-b0ecd37092b7.md) · *ft*
+- [Why Fifa’s Infantino is so hard to topple](8c0ee8e2-1394-416f-9c8a-4668de22074e.md) · *ft*
 - [Manchester City scandal pushes BDO and UK audit regime into spotlight](4d105b07-1922-4ab0-bd1d-26a8c6ad9dbe.md) · *markets*
 - [On horseback through the Celestial Mountains with Alexandra Tolstoy](fe8e15cc-7d51-47eb-8b36-c06f03a21742.md) · *ft*
 - [The secrets of a West End hitmaker](939cb11b-cd8a-47ce-befb-31c93cf4d931.md) · *ft*
 - [How protein took over the world](e26574cf-94cc-40d9-921e-5c7417fc5dbd.md) · *ft*
+- [Napa Valley’s hangover](6ff0232c-f38a-4c70-8ca9-b0eed437f09b.md) · *ft*
+- [A tale of two valleys](3db183bd-17ed-4745-b2d4-97689f50d663.md) · *ft*
 - [The tax pitfalls of moving abroad](910fc2b8-5b6a-425b-856c-589a3fdf1c0e.md) · *ft*
+- [High comfort: this winter’s best new ski hotels](8dde4635-0d64-407f-97bb-38f05f5bfab4.md) · *ft*
+- [How NAZA lays bare Israel’s killing of civilians in Gaza](a62d72ac-ac00-4de3-9062-a6066124df01.md) · *ft*
 - [My secret stash: pro skiers on where to avoid the crowds](ebb02843-9f4d-46f7-b921-1d81f55f838e.md) · *ft*
 - [Seeking solace on the slopes of Everest](a59d4b8e-1c0f-4bb0-9475-b19d725637de.md) · *ft*
 - [Cool kit: what to buy skiers this winter](cedf76d2-53a2-42e8-b645-306e57fddaec.md) · *ft*
 - [News from the slopes](bddc5016-910c-4735-95a2-919e054df449.md) · *ft*
 - [The 79-year-old ski bum](2b2b4eef-b4b8-4ab0-a997-ee2bf6b96a24.md) · *ft*
 - [Demand for tracker mortgages jumps as rates on fixed deals rise](08e41a4a-425b-4fcd-98e6-e2283faed94b.md) · *ft*
+- [Are you stuck in linguistic limbo?](3545c221-944a-4b01-9637-2da19db29804.md) · *ft*
 - [Slowing deals are another flashing red sign for equity markets](a7532546-d9b2-4889-b2a6-ff68658a1782.md) · *equities*
 - [The danger of pessimism fatigue](8d948115-5843-4419-967e-f79e65718f55.md) · *ft*
 - [Don’t panic about the plague](b0e9ee02-20bf-44b8-807f-fcba43cd9e42.md) · *ft*
 - [Caribbean cruises are going cheap, and so are operators’ shares](3e0c76d3-885b-4945-b374-1477f141418c.md) · *lex*
 - [Russia targets Ukraine’s bridges as Vladimir Putin expands air war](4e4ea744-6603-499b-baf7-83c74e4dc53e.md) · *technology*
+- [The narrow Tory path to power](59ce3c26-55d2-4b54-bf00-34104ed67be7.md) · *ft*
 - [UK universities withdraw offers from international students to avoid blanket ban](1babfbe0-f50e-4be8-8f2b-d93fdd472f8f.md) · *ft*
 - [Saudi flagship summits under pressure after deadly airport attacks](e29fd05b-9e71-474c-906e-c3fd45dfaa03.md) · *ft*
 - [Nigeria offers fuel discount in ‘pre-election sweetener’](0eaf982a-82e7-49b6-a06f-34806613ce00.md) · *ft*
+- [Pink Snow 2026: a winter sports special](767e9e15-1afd-447e-9e37-ed9390e0890f.md) · *ft*
 - [How India is reshaping mental healthcare | FT Standpoint](4af4398d-41e7-493b-a389-7a6ed701d796.md) · *ft*
 - [The world of one trade — AI](3f54c442-c2b7-4876-a960-5229951c9a46.md) · *equities*
 - [Reality bites for the Gulf and sport](d6c7a14d-c05e-43b6-9eab-5fcdb067c2c8.md) · *ft*
 - [Police arrest leader of India’s ‘Cockroach’ movement as protesters take to streets](407fa757-cc77-49c0-871a-5140dd3a9a80.md) · *ft*
+- [EU joint budget proposal slashed in race to find end-year agreement](a96adda5-89fb-4f8b-96c4-96c171489a40.md) · *ft*
 - [Chart of the Week: The US productivity-pay gap](abaab361-8714-422f-b2eb-9eb447e4d8c3.md) · *unhedged*
 - [Nixonmaxxing: the strange revival of America’s disgraced president](e3945b16-13f0-4640-882d-fafaca9d25e9.md) · *ft*
 - [AI borrowing slows as investors grow wary of debt binge](9c13d40e-d2b2-45d5-921c-a68cd4b308f9.md) · *markets*
@@ -50,3 +64,5 @@
 - [India’s central bank tries to shore up rupee as it nears record lows](b373cf00-9a94-4dc7-bdda-bc7006da1148.md) · *markets*
 - [Palestinian Authority blames Israeli ‘obstacles’ for latest election delay](0d80fea2-058c-440d-9339-667100ef35a9.md) · *ft*
 - [Nvidia in talks to acquire US ‘open’ model start-up Reflection AI](052610c5-22b4-4dd4-932e-b7f9f0628b6a.md) · *technology*
+- [Missile strike on Riyadh airport kills 12 and injures hundreds](391ddf3f-b233-41fd-819b-fcdbfb0ed010.md) · *ft*
+- [Sunday Number 166: Numbers Puzzle](1fecf857-9f29-49aa-a27d-c866bed96384.md) · *ft*

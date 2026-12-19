@@ -1,7 +1,8 @@
 # 2026-08-11
 
-73 articles · [August 2026](../README.md)
+80 articles · [August 2026](../README.md)
 
+- [Communist Vietnam bets on Korean-style ‘chaebols’ to boost growth](35a093ea-9df0-4dbe-abe2-3d2341b85e4f.md) · *ft*
 - [India to allow charges on wildly successful digital payment system](243e39bd-089a-4977-9383-962d9095d9d0.md) · *ft*
 - [Letter: Why graduates aren’t able to fund their parents’ care](dae5c44e-9324-4ed9-8b89-629cd369399c.md) · *ft*
 - [Letter: Rolling Thunder veteran’s verdict on Trump’s Iran war](39b32e85-74ad-49e1-b568-1f4e19d0cdde.md) · *ft*
@@ -12,12 +13,14 @@
 - [World’s oceans hit record temperatures](78b4b27f-9f18-4c1d-9d88-8fc4d762cdf8.md) · *ft*
 - [South Korean group makes US defence push with shipbuilding bid](f78754df-06ee-41d0-871c-74d93ebab3f9.md) · *ft*
 - [Spain’s migrant crisis exposes serious challenges for young Moroccans](4026d3bb-b3ba-4ac1-b4dc-7368bf2e5d8f.md) · *ft*
+- [Maga ignores the many meanings of Mount Rushmore](d5abcd42-b3b4-4241-8fd1-1c53217ea81e.md) · *ft*
 - [Does Africa have too few people?](6069de36-4e15-4b5f-b9e1-dd85c2b29673.md) · *ft*
 - [Why the BoE needs more parliamentary attention](76be8ae0-ecad-4e47-a168-2f2ceaf64eb2.md) · *ft*
 - [The AI threat to India’s IT jobs machine](dee4bd2c-fbad-4713-9b14-22d441967ce4.md) · *technology*
 - [Can a 30-person start-up build Britain’s answer to OpenAI?](02e29d7f-9e3e-4977-a5d3-ea3f2d9efd10.md) · *technology*
 - [The Beverly Hills Housewife — the intriguing story of a Hockney muse](8ac73142-3dfc-4559-a46d-1be37b702422.md) · *ft*
 - [Canary Wharf boom fuels row over council’s unspent developer funds](9254c73f-ac4f-47c0-ba0e-bece705036df.md) · *ft*
+- [Luxury fashion’s existential crisis](cf99c741-eae5-4abb-a8a8-08c65157b705.md) · *ft*
 - [The activists battling solar panel cowboy installers](45241ea6-b01e-4077-938c-a47a14d8fcdc.md) · *ft*
 - [Setting sail from Copenhagen . . . on a 1906 schooner](6f50d572-5c14-4085-b7cc-cb81544fb4ae.md) · *ft*
 - [Why chess clubs are sweeping the board](95f7fdf0-6510-4623-a144-9bc393309994.md) · *ft*
@@ -46,6 +49,7 @@
 - [UK police chiefs urge Andy Burnham to prevent early release of officer’s killers](21acee15-501b-45b6-9fc2-4202d9a66c76.md) · *ft*
 - [Seven great new road bikes](4f8b62fb-d2aa-4e61-a41e-8bb56e4fe4c8.md) · *ft*
 - [Possession TV review — Jamaica-set thriller confronts the ghosts of the past](723a99bf-ed68-47d2-a573-f75bb214cd12.md) · *ft*
+- [Sky City by Jacqueline Crooks — tuning into trauma](f789a20e-967d-4a58-bad0-52ccdd2a79da.md) · *ft*
 - [SpaceX’s ‘very achievable’ $100bn revenue run rate target](d4750e01-78a9-46eb-8f84-16b80f853dfa.md) · *alphaville*
 - [How a darling of the clean energy transition stumbled](908794d7-2c91-44e0-b0b8-d259396a9796.md) · *markets*
 - [Intel investors are banking on a comeback — and then some](97812a6a-b8ae-4b53-9b67-397250bc5c80.md) · *lex*
@@ -58,6 +62,7 @@
 - [Why Washington views Abu Dhabi as one of its most capable Middle East allies](de50af68-1d2d-4d03-aa4b-c0f7cdcc61d2.md) · *ft*
 - [Ari Emanuel buys West End and Broadway theatre group ATG for £4.5bn](df4d2721-d84b-475a-8139-d58d7418a881.md) · *ft*
 - [Former Syrian dictator Bashar al-Assad sentenced to death in absentia](14b208d4-1866-4cf2-a09e-424ffd2d9695.md) · *ft*
+- [Long-term sickness may be smaller problem for UK than thought, says ONS](16906e35-f031-4bb7-9aa3-b16da4d78b87.md) · *ft*
 - [When trouble strikes, who shadow-banks the shadow bankers?](eae42796-43f5-408b-a735-1873e1fcbbe5.md) · *lex*
 - [Rooftop panels in cities cannot replace solar farms](a061e46e-705c-44f6-a036-20e6cb56d19a.md) · *ft*
 - [Mayflies follows a bromance from 1980s hedonism to end-of-life reflection — Edinburgh Fringe review](08fa63c5-5f80-43f4-abc2-ea8efde1fa5a.md) · *ft*
@@ -68,10 +73,12 @@
 - [Arday case poses awkward questions for Cambridge](b7ee9a48-8d99-4d47-8234-68218072fa3b.md) · *ft-view*
 - [US judge cites ‘concerning’ irregularities on dismissing Adani fraud case](5010fd54-5982-47c7-801a-e0a354a71c31.md) · *ft*
 - [Moscow releases former US Marine Robert Gilman after four-year stint in Russian prison](c1296b77-a8a4-4cfc-aebc-a2f0d62af25f.md) · *ft*
+- [Andy Burnham faces first real test over his handling of prisons crisis](9bc922b6-47b3-47f5-9793-209731717d60.md) · *ft*
 - [Climate change an ‘existential threat’ to England’s green spaces, study finds](386903c4-9b22-4c30-9b92-e173946898f9.md) · *ft*
 - [Why the yen matters](f52478de-29af-41bd-a390-9f8102ac32a8.md) · *markets*
 - [Transcript: Why the yen matters](35d7de3a-aa28-4090-ba44-8be7f9f6b8cf.md) · *ft*
 - [US fires on ship it says violated Iran blockade](ac651a05-9285-4020-85e2-47fcd8936320.md) · *markets*
 - [Panama Canal fees hit record high as El Niño and Iran war choke shipping](38083cb5-3892-40a1-b90f-102109f96b17.md) · *ft*
 - [FirstFT: Vance asked Ukraine to halt strikes on tankers](7cd5f1c5-1097-4bd4-bd00-8006759da28d.md) · *ft*
+- [FT Crossword: Number 18,450](03cbc19e-2630-4bac-a30a-8319fa6560b3.md) · *ft*
 - [Households near UK grid upgrade projects in line for lower electricity bills](bae1147c-afcb-468f-821f-a5a49a17f928.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-09-30
 
-123 articles · [September 2026](../README.md)
+125 articles · [September 2026](../README.md)
 
 - [Labour Party conference: Hope again?](18f5f6b1-c793-460b-8d73-f2279382ef3b.md) · *ft*
 - [Pentagon awards Boeing $20bn contract for Navy stealth fighter jet](5f1cd056-b5cb-4b29-84a7-703819811b0d.md) · *ft*
@@ -31,6 +31,7 @@
 - [Time for some DIY LDI](bba7bdf5-8a91-4587-85ef-5cc9911259d7.md) · *markets*
 - [Johnny Marr: The Age of Everything review — virtuosic guitarist stuck in the shadow of The Smiths](6aeec546-b1a4-4d98-956d-7faa6d7d1907.md) · *ft*
 - [Vanguard warns France is ‘degrading credit’ as borrowing costs surge](7820a84f-338e-4b91-a9b6-241a9bf81539.md) · *markets*
+- [Porsche boss calls EV sceptic label ‘unfair’ — just don’t expect an electric 911](4fcb2abd-4b5d-47b5-9f7d-acf06798717e.md) · *ft*
 - [Battery groups push to stick with post-Brexit rules on electric cars](f72004ae-3a17-459f-a14e-01840c90c6da.md) · *ft*
 - [Armani’s last wishes may sell his fashion empire short](7801306d-9141-4def-8b80-80358ee5d3d9.md) · *lex*
 - [Liberated by technology (again)](8c0d8f2a-5f81-4dac-b8f0-6b91328ba768.md) · *ft*
@@ -77,6 +78,7 @@
 - [US withdraws remaining troops from Iraq](043221b2-d06c-4171-aa50-eeaebaf7674a.md) · *ft*
 - [Floundering across the Bosphorus](f953320e-c06d-402a-936a-aa0624e194b7.md) · *ft*
 - [Brazil election roiled by row over Flávio Bolsonaro and patron saint](bc1dd9d4-39ed-4aa2-a11d-89be1b6f3844.md) · *ft*
+- [Russia makes extreme threats against Nato countries over Kaliningrad](1bb7ec8d-7252-4fa3-8c4a-81fa5b6906a2.md) · *ft*
 - [The Standard of Living theatre review — Keynes’ radical optimism drives James Graham’s unwieldy new play](8f443987-91a7-4785-83e8-51937613fc77.md) · *ft*
 - [At Paris Fashion Week, Dior and Saint Laurent move towards the light](0ada48d2-6750-4760-a0fd-0691e6205628.md) · *ft*
 - [Madame Composer — reclaiming Clara Schumann](f9308765-8b93-4574-b4eb-e7699d2c0129.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-08-08
 
-61 articles · [August 2026](../README.md)
+63 articles · [August 2026](../README.md)
 
 - [Letter: Popularity and quality are not the same thing](246b0115-8636-436f-ac12-55007528bec2.md) · *ft*
 - [Letter: If you were late, we had a rule on our trading desk](df92dffe-ed2a-44e0-8fa4-40186ca4214a.md) · *ft*
@@ -36,6 +36,7 @@
 - [Why play is at the core of a meaningful life](7b95cdab-7546-432f-b4a1-6509e7648ec5.md) · *ft*
 - [The joy of cooking imaginary food](9a60eb7c-2662-4767-8de9-dc72d3398d08.md) · *technology*
 - [Keller, Whitstable: a class act by the sea — restaurant review](f896ee46-a065-49bc-a91f-2757729bdd30.md) · *ft*
+- [Mario Vargas Llosa — the legacy of a literary superstar](a942c041-ee2f-4a18-a18a-a2f740343d29.md) · *ft*
 - [How to fix Britain’s housing crisis](43af0b33-4c2d-4c10-8948-c77082f70935.md) · *ft*
 - [Stay or go? How wildfire evacuations are changing in an era of big blazes](5a420f7c-7767-41c3-b375-d9ea3f1793b6.md) · *ft*
 - [Camp Algebra: solution](6fbf077f-99b2-4ae9-b798-17c9fab39936.md) · *ft*
@@ -46,6 +47,7 @@
 - [The US bares its financial weak spot](fb49381a-3e09-4666-85b0-7a171e01394e.md) · *markets*
 - [Burnham urged to rule out changes to pension lump sums in next Budget](5da56bdb-07d5-4ab7-be03-4bf303400a90.md) · *ft*
 - [London’s dejected housebuilders finally catch a break](779cbfdc-e259-4008-8dea-80b23878d6c7.md) · *lex*
+- [The exciting boring decade](10f9922c-4667-4fb9-b2a0-6f3264ef0b09.md) · *ft*
 - [Kids, flats and student loans: Why UK first-time buyers are getting older](d9e0c81c-9160-48e7-9309-01f21de5fe5d.md) · *ft*
 - [Sainsbury’s needs a dose of Big Tech’s boldness](0a843a71-8418-4c18-a19d-de47688818e8.md) · *lex*
 - [Credit insurer to cut cover for UK housebuilder Vistry’s suppliers](a93425c1-0fce-45ba-b716-4f943432aa2f.md) · *ft*

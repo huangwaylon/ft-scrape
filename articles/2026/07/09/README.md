@@ -1,6 +1,6 @@
 # 2026-07-09
 
-103 articles · [July 2026](../README.md)
+104 articles · [July 2026](../README.md)
 
 - [South Korea’s AI chip boom separates the haves from the have-mores](908a1949-fe57-4708-8e65-fa3d7cd56ddb.md) · *technology*
 - [Marine Le Pen ordered to wear electronic tag as part of embezzlement conviction](cbb4954c-99fe-4bc7-b737-b6df1266e913.md) · *ft*
@@ -17,6 +17,7 @@
 - [Ghost of 1997 financial crisis still haunts world’s best-performing stock market](f401f981-c2c8-4dfe-8363-d3d4c1a8d3ab.md) · *markets*
 - [The agony and the ecstasy of Lorenzo Musetti](6e9c0a80-9430-4a0a-8f8c-92fe6c4aba63.md) · *ft*
 - [Chinese companies use rare earths ban to squeeze out foreign rivals](541e9027-1e3b-49d8-bfdb-4b54fba1a97e.md) · *markets*
+- [Wall Street’s boutiques bet on star bankers. Now they’re stuck with the bill](bd15d747-6d9d-4d40-8215-1e74f5fe566b.md) · *ft*
 - [EU’s border check needs complete ‘overhaul’, says Greek airports chief](83ae0ca8-ccce-4253-abfb-4c204f24bbbd.md) · *ft*
 - [History is the luxury in Sarah Stanley’s 17th-century Cornwall retreat](d9df544e-df10-4ab5-bf11-e902e4ae081a.md) · *ft*
 - [Users by Beeban Kidron — how to make Big Tech behave better](e72abe8a-9fa4-44be-ba9d-c31728e05cc0.md) · *technology*

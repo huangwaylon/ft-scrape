@@ -1,15 +1,17 @@
 # 2026-09-28
 
-108 articles · [September 2026](../README.md)
+114 articles · [September 2026](../README.md)
 
 - [Letter: One hospital’s attempts to harness the benefits of AI](f889b53a-2e43-4e36-a311-99ff1f016527.md) · *ft*
 - [Letter: California grafting](bdba396c-7c0c-4bee-a41e-dbe1bdc2ae67.md) · *ft*
+- [Letter: Miliband’s Israel speech: the Orthodox community view](133afe42-9c8b-400d-b819-3c089b04bed8.md) · *ft*
 - [Letter: Switzerland’s wealth tax is nice earner for the cantons](0c843af5-c3a9-4d5f-b667-12936f89d88d.md) · *ft*
 - [Letter: Seafarers share little of the shipowners’ good fortune](c96187d0-0e49-4b78-9ccb-ff1ba8839ed5.md) · *ft*
 - [Letter: Dire warnings around SEC reporting rule change are overdone](8a9d5b51-82d4-41dc-bce3-28a4677c4b4c.md) · *ft*
 - [Donald Trump hosts Anthropic CEO Dario Amodei at White House](fb3aa961-fa28-4dd0-a2ea-cdb03ac8258d.md) · *technology*
 - [Australia’s biggest gold miner rejects $27bn takeover bid](bce81a18-05cf-43a6-9c86-b3238b732230.md) · *markets*
 - [ASML chief: ‘There is only one company making those machines’](bc0385ea-17d9-4d28-a79b-acba04b394e1.md) · *technology*
+- [Auto parts giant’s shares slide on report of $6.3bn charge](7922be35-978e-4110-8100-31774a3e823b.md) · *ft*
 - [Andy Burnham’s first Labour conference as prime minister](ca02d69d-a519-4436-b758-3612fd657edc.md) · *ft*
 - [Rich turn to borrowing against private equity holdings as payouts slow](4838f5d1-44e4-414e-a092-c738db47d7b9.md) · *markets*
 - [How London became the property market’s black sheep](f9c197e8-e163-4ffe-8563-3fe4e9c76f89.md) · *ft*
@@ -34,11 +36,13 @@
 - [Bond sell-off deepens and oil rises as Iran-US deal hopes fade](d751ad99-531d-4990-9a4c-ee89a9fc1b2d.md) · *markets*
 - [The Bank of England’s balance sheet has already stopped shrinking](1a442c17-ef23-478b-8aed-1bca65cbb45f.md) · *alphaville*
 - [Goldman’s hedge fund fee bonanza](e2f33efb-f884-4ca9-bf4f-833964e7bf37.md) · *ft*
+- [Can the EU help to build a ‘hybrid defence’ against Russia?](1bc39466-bd7c-4c42-a89b-fd81646705e2.md) · *ft*
 - [FTAV’s further reading](0903a8bc-69f1-4abd-a18b-94e20f5efa12.md) · *alphaville*
 - [Helen Thompson: “I don’t think we’re ever going back.”](5ae5d8d0-f387-46ac-b07b-45cd5b4b6c70.md) · *unhedged*
 - [‘Xi got face’: China relishes equal treatment from Trump](8ac777fc-882e-4781-826b-272d72d468a0.md) · *ft*
 - [Shares in UK housebuilders surge on new Help to Buy scheme](964a6d85-a6d9-4017-90ef-30ffcd8d7f8d.md) · *ft*
 - [Seoul accuses Ukraine of violating secrecy pact on North Korean soldiers](8a45576f-ff89-449c-82e5-6c9976e91537.md) · *ft*
+- [A faintly hopeful mood at Labour conference](6ad5a550-adb6-4c56-85ec-2f2bacff059b.md) · *ft*
 - [Five men arrested over alleged RAF Fairford terror plot released on bail](571a3103-ec01-464b-ab39-0c0da58d9524.md) · *ft*
 - [Northern Ireland’s political parties agree on one thing: £1.5bn is not enough](f4e078f7-4aab-43f5-8eb5-2dbd7142a752.md) · *ft*
 - [School IB psychology class: Should an iced coffee really cost you the job?](b4daa73f-697c-4b55-aa43-cdf1badc8620.md) · *ft*
@@ -82,9 +86,11 @@
 - [Chess: Uzbekistan and China win Olympiads, while England’s Sivanandan, 11, sets a new record](55c09d86-0af4-4b78-ab3c-00eb997f2cac.md) · *ft*
 - [Blair-era money is ‘not there now’, Healey warns Labour](8840071d-3867-45e2-bf25-ce24655e69ba.md) · *ft*
 - [The money vs message election](a2bbb03f-d628-4ea4-8e1d-f5f3b677d536.md) · *ft*
+- [Pass the popcorn: New York’s film-goers are on the warpath](baf9dc2b-a8dd-430a-8a10-4d246ed9301e.md) · *ft*
 - [MFS owner blames Barclays for collapse amid fraud allegations](2fbf264c-20c1-408e-b5a7-eb8b99dfccfb.md) · *ft*
 - [SpaceX’s Starship rocket reaches orbit for the first time despite engine failure](6729bceb-2480-42b4-9308-51ef7728c181.md) · *ft*
 - [A TV series shows Britain is woefully unprepared for war](65da4f68-2699-4491-a38d-bcc18cde14ac.md) · *ft*
+- [Post-Covid economic inactivity was much lower than thought, ONS says](78ec0e04-d6db-41a9-a2eb-a794c80d270c.md) · *ft*
 - [Without a resilient economy, central banks have limited choices](4aa021c0-7ffc-4570-b4ba-2f90c2d24653.md) · *ft*
 - [Shein shares sink after profits disappoint in first results since IPO](e1696e1f-a54e-4e2a-bbfd-2273f26704cd.md) · *markets*
 - [Meta launches enterprise AI business seeking to cash in on vast spending](fbe0a48f-4d33-42eb-8d2c-79f662c88678.md) · *technology*

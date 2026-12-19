@@ -1,9 +1,10 @@
 # 2026-10-04
 
-41 articles · [October 2026](../README.md)
+43 articles · [October 2026](../README.md)
 
 - [Japanese and Korean shipbuilders deploy robots to take on China](ea32c53d-4de7-4b34-af44-cc148b23433f.md) · *technology*
 - [China closes hundreds of banks to bolster financial system](8a8f5c97-f1d3-4d3d-a3bc-d5a2e5539177.md) · *ft*
+- [How to make the most of apple season, from grilled cheese to galette](bf51637b-4b56-415f-9148-cc6fd43231f7.md) · *ft*
 - [Google set to defend £1.2bn UK lawsuit over ‘excessive’ app download charges](25272ffd-fd7e-4a69-97b3-cfcb3f98e646.md) · *technology*
 - [How Renault went from driveshafts to drones](fc05bd48-20c6-4ff4-9299-d846a7dc4f18.md) · *technology*
 - [Are Deliveroo riders really self-employed? Labour wants to change the test](dc69b53e-80f1-46ff-826c-f4b2f5d75873.md) · *ft*
@@ -26,6 +27,7 @@
 - [Britain’s Budget needs to tame spending and boost growth](dfa07e3f-5557-46ba-8128-72f43aa6558d.md) · *ft-view*
 - [What can revive the battered government bond market?](1a94931f-421e-4d0e-888a-7727f15c3d5f.md) · *markets*
 - [Legal risks pile up for Altman as OpenAI uncovers dozens of hacks](2c24ece3-ac99-43a8-b0e6-4a3867e37ebf.md) · *technology*
+- [EU countries shoot themselves in the foot when they veto sanctions](9e9f0cbd-ef77-4e19-8f6e-97063e9fe9fc.md) · *ft*
 - [In defence of big business](a984ca27-786a-47be-a8b9-9d48201a9e7c.md) · *ft*
 - [BT weighs improved TalkTalk offer after initial approach rejected](d2d5a5a5-758f-472f-a2c7-1684955b0087.md) · *ft*
 - [The US is looking more like Italy](a2711e64-145b-4df6-baf7-56a3da7ed0b0.md) · *ft*

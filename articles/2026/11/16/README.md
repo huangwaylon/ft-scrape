@@ -1,10 +1,14 @@
 # 2026-11-16
 
-67 articles · [November 2026](../README.md)
+85 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,533](b7167e3a-ecc8-41e0-a8e9-bfcb11a3d8d5.md) · *ft*
+- [Letter: How recent hacks echo the Cylons’ digital infiltration](591374c4-decf-4cfc-94b2-034287a8dcdf.md) · *ft*
+- [Letter: Mobile users are agnostic about who provides their signal](abd4516a-ba40-450a-b640-3d18fde726b3.md) · *ft*
 - [Letter: James, can you hear me?](8fe7dc86-f3b3-4af4-93f2-c84bae18c1bb.md) · *ft*
+- [Letter: Former Foreign Office head is surprised at don’s letter](bec55d84-b9f1-4387-91e0-919bade48443.md) · *ft*
 - [Letter: Entrepreneurs’ tax reliefs leave a lot to be desired](08cea483-87f2-446a-96f5-e5e51f63efda.md) · *ft*
+- [Letter: UK can find China experts, but will ministers listen?](8b405caa-23cc-4330-86cb-b4642b9f72a2.md) · *ft*
 - [Letter: Europe should take leaf from Beijing’s book on takeover policy](78520d39-deb3-418d-acab-1f10a87c05b6.md) · *ft*
 - [Yalta 2.0? Trump, Xi and Putin lead Asia’s week of high-stakes diplomacy](5621d364-c767-4b40-a090-054042d1c49b.md) · *ft*
 - [China’s economic activity slows more than expected in October](7a6f84cf-ebea-4225-a31a-571fb877286a.md) · *ft*
@@ -17,8 +21,12 @@
 - [‘There’s a Spitalfields spell. It’s like living on a film set’](8c5ad1d7-4325-4ac2-8591-6c683b038bca.md) · *ft*
 - [Best books of 2026: Crime and Thrillers](df45b2ce-d36c-407c-acdf-68fb7d34f916.md) · *martin-wolf*
 - [Best books of 2026: Economics](45fcd5a0-54d2-4178-ac05-0171ae8b5a35.md) · *martin-wolf*
+- [The great migration slowdown](12f76b96-6ef9-40fb-924f-60c348935a21.md) · *ft*
+- [Trifle, trotters and pigeon pie: B Penhale is offaly good](07a53989-e7a0-4d41-a56e-f4e3eae59886.md) · *ft*
 - [East meets north: how Copenhagen’s dining scene is moving towards Asia](21f7921d-8878-4ed0-8d77-df2c29cb8716.md) · *ft*
+- [The ex-journalist trying to fix Europe’s worst deficit](85183619-921b-45b9-9b19-c2b90956207a.md) · *ft*
 - [US manufacturing is back and better](ed1a39b6-15fc-45f5-8b31-2fe24a7cfa6b.md) · *technology*
+- [The ultra-Orthodox rabbis who could decide Netanyahu’s future](31e009bb-8861-4e2a-8f5e-daacd8a855f5.md) · *ft*
 - [‘White elephant’ Brexit border checkpoints face demolition as UK-EU reset looms](5a606609-fcf0-419b-9d67-5c31320632fc.md) · *ft*
 - [Publishers can afford to play hardball with Big Tech](89f58e38-4668-4501-b57b-5f083c997ae7.md) · *lex*
 - [The whole world is long America](1f1a2a9b-9429-4e4b-8606-7be8a1fd701e.md) · *markets*
@@ -27,6 +35,7 @@
 - [Jensen Huang’s fall hits ‘open’ models in boost to Anthropic and OpenAI](418ca885-fbcf-4b9f-a8b9-2bd60b543fc5.md) · *technology*
 - [Plural raises €1bn fund to back European tech start-ups](26e52d2a-b259-4283-af83-e2c75d67a2fc.md) · *technology*
 - [I Am Helen review — Nicola Coughlan stars in an intimate portrait of domestic terror](f20a0124-0596-412c-b03b-50cbc4bf9a75.md) · *ft*
+- [Alan Milburn to call for £1bn business tax break to boost youth employment](224b468c-59b2-42b4-8f34-7de9610b7a91.md) · *ft*
 - [European banks’ risk transfer boom raises exposure to ‘forced deleveraging’](3b6cccb1-cac2-4e64-a2c2-3b3801f9a5fb.md) · *markets*
 - [Climate ministers start final week of talks deeply divided over age-old issues](69862257-85c7-4dce-b246-a726df5ff0cb.md) · *ft*
 - [Brussels to propose €45bn Ukraine loan borrowed against EU budget](2c9de06b-aa86-4275-b9f3-1276f8c20994.md) · *ft*
@@ -45,12 +54,18 @@
 - [Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade](12d927a9-98b1-40b9-8f75-01fb56a693d1.md) · *markets*
 - [UK air traffic chief stands by dividends amid outage backlash](c2d24c06-85df-4550-8cd9-9ec5774d3d1c.md) · *ft*
 - [Best books of 2026: Art, Architecture and Design](6fdf88b8-1555-4fde-85fb-28faea5b079c.md) · *martin-wolf*
+- [Why Putin, Trump and Xi cannot be the new ‘big three’](f87fc05f-6689-4051-9d6b-40754315355f.md) · *ft*
+- [Ed Miliband ‘would not quit’ over Rosebank oilfield approval](748f9a4b-fed7-45ba-bc74-a5fa9cfee09b.md) · *ft*
 - [Weak growth casts further doubt on Bank of Japan’s December rate rise](5dfa6759-407c-4166-b221-802a5f5b936a.md) · *ft*
+- [Bahrain condemns dozens of Shia clerics over purported Iran links](675941c1-d4e9-4407-8d1f-1ea8d358522a.md) · *ft*
+- [MoMA evokes Brâncuși’s chaotic studio — and neutralises it](2b625076-a280-4742-b9e4-71f6ff5aa9fa.md) · *ft*
 - [Youth climate strikes have dwindled. Urgent opera Uprising gives them new voice](56cb88ac-82a2-427e-bdb3-e050f3495931.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](ed1318b0-b5c5-4d05-b058-9b5831f6550b.md) · *alphaville*
 - [Earth has surpassed global warming targets — what now?](ba04b299-90f6-47b7-8aa3-a2b5b5de4b2e.md) · *ft*
+- [The era of political whiplash](c99762d5-9d60-4234-bb40-29222f58bb22.md) · *gillian-tett*
 - [Nvidia board not considering reinstating Jensen Huang as chief executive](e5275763-d7e2-4857-8ac6-6b888111986a.md) · *technology*
 - [ANC fights for power in South Africa’s cities after election drubbing](2c96466e-a37d-42b3-b5e7-a617bfa31666.md) · *ft*
+- [Best books of 2026: Sport, Health and Wellness](ef0ca7b9-8449-4239-820e-3d92d967d5df.md) · *martin-wolf*
 - [Why older voters powered the Democrats’ blue wave](37f3b6e1-67f5-423e-8efd-538a2e68f86e.md) · *ft*
 - [UK short-term borrowing costs hit three-year high](aad29fc8-1b1b-4b7a-9e60-99989887ad89.md) · *markets*
 - [What the west gets wrong about AI safety in China](6ff2e9ce-fade-4f0f-8591-08b765eea589.md) · *technology*
@@ -61,11 +76,14 @@
 - [Russia’s richest woman hit by EU sanctions](4d014005-1a99-4e3e-88d5-b116fe2497bc.md) · *ft*
 - [UK government set to limit banks’ retreat from the high street](a8f489b3-7cb1-4013-9b6b-d684a0c4fb6b.md) · *ft*
 - [Fed chair Kevin Warsh says AI boom could help sustain ‘substantially higher’ US growth](0431ca7c-5bef-4ffa-a4bd-aa29354eb691.md) · *technology*
+- [Polish central bank freezes top court payments in escalating row with Tusk](112b35e9-9864-4d7b-8ece-c71f07c876ca.md) · *ft*
 - [UK SFO charges eight over alleged £251mn London Capital & Finance fraud](a81eebb0-237a-4b0f-ace5-cab71cb9a326.md) · *markets*
 - [Pattinson. Robert Pattinson: Amazon unveils the next James Bond](29fb712d-776e-42f9-a639-4ffdce7d652e.md) · *ft*
 - [Russia aims for ‘joint statement’ from trilateral summit with US and China](e567ba7d-c53a-47a2-a361-3b8a107fcdef.md) · *ft*
 - [The delicate balance in America’s AI chip war with China](6b475027-f28a-4d1f-9331-c19a0e4d5a68.md) · *ft-view*
 - [Chevron nears $5bn deal for Blackstone-backed oil producer in US Gulf](92e1c14a-f836-40b0-8d9e-0ed1c1d2fea9.md) · *markets*
 - [OpenAI sued by California over 80 ‘loss of control’ incidents](1e18af77-d434-4871-81cc-b0e74a0e97bd.md) · *technology*
+- [FirstFT: Leak of 15mn Deutsche Bank files exposes systemic failures](e3364118-7282-4faa-9686-e56e854dab7d.md) · *martin-wolf*
+- [Milburn review to show whether UK really wants to reform its welfare state](f569092c-ec94-4b79-9832-3f74dd94c19f.md) · *ft*
 - [CVC plans to back out of Italian deal with Advent, triggering potential legal clash](bd65d6e0-3ecb-498c-b684-c7e4c782a0ae.md) · *markets*
 - [Burnham delays plans to set out options for UK’s long-term ties with EU](d6a8f196-fe95-4480-9c36-283b79b7cf33.md) · *ft*

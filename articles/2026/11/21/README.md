@@ -1,21 +1,33 @@
 # 2026-11-21
 
-37 articles · [November 2026](../README.md)
+55 articles · [November 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,414](e043b87d-8f2d-48c2-8a20-9ae1acc7b49b.md) · *ft*
+- [FT Crossword: Number 18,538](657a2808-a81a-4d64-89b2-2fc8568cb7ca.md) · *ft*
+- [Correction: ‘Boriswave’ immigrants](e6cd982f-1ece-4951-9adb-f76e5e1d800b.md) · *ft*
+- [Letter: What’s in a name](6620ec7a-d5b6-44aa-af9a-9a7a62b88948.md) · *ft*
 - [Letter: Community opera has an older provenance](36cbe171-6f32-4ae1-a9b5-d9fbcd64cac5.md) · *ft*
 - [Letter: My DIY apprenticeship](0533d99b-cfc4-427b-97f7-21bf1d624efd.md) · *ft*
 - [Letter: Cochran’s lyric seems thoroughly conservative](5d17bc94-2896-4043-ba11-9101844cff8e.md) · *ft*
 - [Letter: In defence of Benny Hill](3d69d4e3-c049-40c4-bb5f-22a9da14d7c8.md) · *ft*
+- [Letter: Kalshi exploits Dodd-Frank to create backdoor gaming market](a9839a83-0e00-437e-a180-4bae6c6ace85.md) · *ft*
 - [Nvidia affair puts Chinese spies in spotlight](77a283dd-b7af-4e72-8d83-9b53ab86f3e0.md) · *technology*
+- [How pensions ate everything. With John Burn-Murdoch](66e50103-315a-4594-9ec7-baa1f688930c.md) · *ft*
 - [Martin Wolf on the US midterms: Could history help predict the next two years of US politics?](67adfdc6-4cf9-4f7b-b751-f631535862d8.md) · *martin-wolf*
+- [How to wear wool right now? In multi-layers](36422519-3bf8-496a-8e85-bd21c02aae0e.md) · *ft*
+- [Artist José Campos: ‘I’m trying to create a world where I belong’](0de3c253-4245-4b46-b7f3-76efb26bc873.md) · *ft*
 - [A first look at Experimental Porto](4f567dee-79a3-4529-8a6b-4c6aa9d8c750.md) · *ft*
 - [Russia and Ukraine’s drone war sends optical fibre prices soaring](339c3a72-bce5-44ed-bc6c-c8a8199cfb40.md) · *technology*
 - [An interior designer’s guide to Kenmare, County Kerry](f719ae89-b343-4ae1-945c-6bd52411d90a.md) · *ft*
+- [Best books of 2026: Roula Khalaf, Will Lloyd and other FT journalists pick their favourites](a4327b6f-bfcc-4d0c-8bed-1a4975736ffa.md) · *martin-wolf* (gillian-tett)
 - [How Chicken Shop Date fried the celebrity interview](1b5808b8-f133-4e63-a2f0-edbc72696dae.md) · *ft*
+- [What a former FBI crisis negotiator wants you to know about leadership](ed21e629-705d-48a4-9835-4bc702217c99.md) · *ft*
+- [Edmund de Waal: The psalms reach back 3,000 years — but are always personal](254c9de7-79eb-49d8-b185-a6033bf6578a.md) · *ft*
+- [Why ballet lovers return to the same shows again and again](9c815e32-c779-4529-800c-88ecc016a348.md) · *ft*
 - [The lifeboat crews on the front line of Britain’s immigration debate](751414d1-1a67-4dfa-b60d-9b28dc35c7a6.md) · *ft*
 - [How can investors succeed in markets today?](22b3765d-ff3d-4f07-8982-5a222dbb862e.md) · *markets*
 - [The AI cyber threat is already here](3cf882c6-0be6-43f5-b01e-b6f765686c8b.md) · *technology*
+- [My gastro-pilgrimage to the world’s most northerly Michelin star](1962d4b0-24f4-46d4-a54b-492afe80de99.md) · *ft*
 - [A Turner masterpiece returns to Rome](de019b18-9dab-470f-bdc4-d44b7156a957.md) · *ft*
 - [A set-jetter’s guide to: The Trip to the Northern Lights](3af07705-1b75-4396-86b0-497360ea0cf6.md) · *ft*
 - [CVC claims accounting manipulation in €3bn Advent pastry ingredients deal](06999b01-07f1-44a1-8eab-a5d5e7ecd70f.md) · *markets*
@@ -27,15 +39,21 @@
 - [Tourist tax leaves Scouts facing £1mn bill for camping trips](101e75db-97db-40e0-9897-d751aaf7f492.md) · *ft*
 - [Oil shipped through Hormuz falls as Iranian strikes increase](5fbc2b9d-0360-4a1f-9e4a-3e86168cbbc5.md) · *markets*
 - [The ‘Emperor of El Salvador’ storms into Haiti](53d9f3ef-e0cc-4605-8203-180a97d0d404.md) · *ft*
+- [‘We’ve got to get things right’: Manchester United turnaround enters the Pochettino era](6b8ed211-7909-4587-af26-546059628f10.md) · *ft*
 - [Asda could find salvation in the supermarket side hustle](8f9453d7-cf5c-41a1-9421-b7eb9e672455.md) · *lex*
 - [Good growth really is possible in every UK postcode](e8b3bcbc-ab31-408c-a8cb-5e1e6e0cac1e.md) · *ft*
 - [The chip war’s next battleground](cd4ecaf3-0ded-4830-94a8-4d9c24098c07.md) · *technology*
 - [Transcript: How pensions ate everything. With John Burn-Murdoch](5eab70fb-1f44-4cf3-aa21-27b4b2ad9850.md) · *ft*
 - [Alan Milburn’s £5.8bn youth employment plan rests on ‘leap of faith’](41bcd148-4e1f-4071-940e-ba21dc3700df.md) · *ft*
 - [The gruesome spectacle of adult advent calendars](0258acaf-1a0b-4fc9-86dc-77d5d00c722d.md) · *ft*
+- [Miguel Ángel Félix Gallardo, drug lord, 1946-2026](fbf39142-a256-4fa8-a689-e958d80112a4.md) · *ft*
+- [The dead hand of history weighs on Deutsche Bank](bfa66957-73d4-44f1-bea5-6b141c197920.md) · *ft*
 - [Behind Manchester City’s Apollo talks](4ee4411d-3159-4f36-9b03-86f006ee0f1b.md) · *ft*
 - [Chart of the Week: Going public, but only a little](c5bcb64e-35b8-40b8-842e-e4b5c9b3150d.md) · *unhedged*
+- [Strong sales point to happy holiday season for US retailers](c893d0fa-ba27-4a3c-bfb6-4df3ccb7e6cc.md) · *ft*
 - [Traders start to move US copper to China as Trump tariff fears ease](b84dbcb1-f216-422e-89c7-f203e0ab2757.md) · *markets*
 - [Alice Huang’s links to the chip underworld](f3ad8a81-3890-4a8a-8853-ff0a94b08ba9.md) · *technology*
 - [Amazon closes in on $7.5bn deal to buy AI start-up Decart](dc7749dc-0f40-44a6-80bc-7f747d383616.md) · *technology*
+- [Violence erupts in Sinaloa after Mexico captures alleged drug trafficker](90a8d0bd-32c8-471a-8696-e95555e41b78.md) · *ft*
 - [Climate talks on the brink as EU rejects deal that ‘green washes fossil fuels’](b3ba64e9-9482-4525-acc7-49825f3daace.md) · *ft*
+- [Dream of gas-powered vehicles falters in China’s hydrogen capital](91d25e77-efa2-4ced-a9e1-92f53fa18e4d.md) · *ft*

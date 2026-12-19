@@ -1,22 +1,29 @@
 # 2026-11-11
 
-75 articles · [November 2026](../README.md)
+99 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,529](44b3f679-4a30-4ae8-8760-34546c58b94b.md) · *ft*
 - [UK universities told to go analogue to stop AI cheating](2ada6998-26d2-4aab-89ad-11a50f0eb65a.md) · *technology*
 - [CoreWeave plans multibillion-dollar chip-backed debt deal](fa5c5bdc-c2b0-4fab-8951-0526a4608773.md) · *technology*
+- [Correction: Ana Botín](8469c871-b679-461e-afb0-c0000aa16a69.md) · *ft*
 - [Anthropic bankers prepare to increase IPO valuation to $1.5tn or more](68bcba57-0575-44ee-80f4-2e5ea23a431e.md) · *markets*
 - [Letter: Let’s focus research more on what already works](17632fc2-c42e-49e3-954d-d279d0ad4fca.md) · *ft*
+- [Letter: Could poor pay be why employees ‘disengage’?](c6d53ce3-97c1-47cc-a2cc-95e6956f7cce.md) · *ft*
 - [Letter: Successor to Palantir must be judged by three criteria](f466e538-0e72-43cf-8883-35c792c0818a.md) · *ft*
 - [Letter: A curious way to cut bills](5bd76b24-8302-421d-aecb-7638c01c1512.md) · *ft*
 - [Letter: Avoid the triumphalism around Trump’s trouncing](af8f451f-1eca-4aa3-abb9-edd2002c22ed.md) · *ft*
+- [Letter: Skandi architecture used to hug a hygge. Not anymore](3793f4e8-6fc0-4670-a7de-8ba4e121de1e.md) · *ft*
+- [Letter: Risky ramifications of a UN exit from Western Sahara](3d480d6d-e99a-4317-a632-dec393d69e53.md) · *ft*
 - [Letter: Size of Britain’s grey vote makes growth policies hard to deliver](a7c219b5-05a1-4712-8538-6e15d6b6972f.md) · *ft*
 - [Toyota brings Japan’s tiny trucks that Trump loves to America](64d03218-063b-4972-bc69-5a1898899e22.md) · *ft*
 - [Japanese savers go on record government bond spree](d17e5179-59e2-4b8e-9a65-e985b99645df.md) · *markets*
 - [A look at the alleged spy who had an affair with Nvidia’s CEO](67dda4a9-68b8-4c56-ae7d-4c5375e308b6.md) · *ft*
 - [A forgotten wallet and the surprising origin story of the credit card](ef1b5863-b810-4025-b39f-ac51121771ce.md) · *gillian-tett*
+- [A fashion festival in Sardinia](c21199c0-1f3c-4779-9767-b3e9e155ae7d.md) · *ft*
+- [Ukraine’s history is not Russia’s to tell](cb5d6aae-e831-48cf-8031-a4beb3e36ae5.md) · *ft*
 - [Inside Ken Griffin’s $5bn Miami takeover](592a8b23-6095-42ba-bff6-2ec3b61ede65.md) · *ft*
 - [Gulf shoppers cut down on luxuries as war inflation bites](54434aad-c950-4308-8797-8b9245ed9deb.md) · *ft*
+- [Three cheers for an independent American judiciary](f368fe65-1a9e-425a-a4ac-2ab000e85249.md) · *ft*
 - [Six months and still no verdict: Farage left waiting for ruling on £5mn gift](56cb9a47-943e-4de2-9a6e-987fbc1a7353.md) · *ft*
 - [France and Belgium fall foul of Eurozone bond market’s new divide](5263808c-e8ac-44b8-baa3-af7e8c788684.md) · *markets*
 - [Frieze arrives in Abu Dhabi amid a culture boom and geopolitical jitters](e13f0887-f448-4562-b3d2-714e92a27529.md) · *ft*
@@ -28,13 +35,20 @@
 - [Arini founder agrees to buy £40mn London mansion as hedge fund reels](1c44cb5e-68ff-4396-a906-0bb6161e02d6.md) · *ft*
 - [UK rates might need to fall far and fast in the future](efd7f5d4-acd8-42a2-b5c7-2b687938dca2.md) · *ft*
 - [Banks turn to credit insurance to stretch AI lending limits](599932b7-a548-4d45-8ba4-70bdb8d14565.md) · *ft*
+- [The economics of climate change](17eabc53-85de-4946-9bd3-c35d9905b3ec.md) · *ft*
+- [Can I stop my ex from filing for divorce in Dubai?](dde08447-076e-43df-bf3b-7f318e7c8a88.md) · *ft*
 - [Italy’s penchant for bank meddling bites back](82e207f8-76ea-4627-bd6e-ffdf032a4de2.md) · *lex*
 - [Nvidia spy scandal exposes Singapore’s role in China’s AI chip trade](52b5f9a8-346f-4dae-8a16-14d5d9eb1244.md) · *technology*
 - [Andy Burnham heads to COP as critics question his climate credentials](1c3e9030-51e6-49f2-8203-2e7a53f710c8.md) · *ft*
+- [Recipe: Jeremy Lee’s braised shin of beef — a winter warmer worth lingering over](7928ee1b-6fa8-44b8-a261-aed7416e05e8.md) · *ft*
 - [The rich find ways to escape climate change. Their emissions have not.](d42f1b8e-42ea-4018-8d1c-5d9c85a7fbc4.md) · *ft*
 - [The M&S glow-up is starting to charm investors](4a514a86-e7b5-4341-aad2-11c2ae985ed5.md) · *lex*
 - [Ukraine’s freedom must be defended](64131ac1-a9bb-429b-b937-183a08f72bc6.md) · *martin-wolf*
+- [Transcript: A forgotten wallet and the surprising origin story of the credit card](583d9dd8-e983-4965-80d7-5b4e1e0ac7d1.md) · *gillian-tett*
 - [Rage at 2008 financial crash inspired Booker-winning alien satire](f5b39ce2-0309-48c0-8592-bdb362f63ca2.md) · *ft*
+- [Ken Griffin’s Miami metamorphosis](6051d81d-7c17-4b65-a837-94eef0e42a37.md) · *ft*
+- [Transcript: A look at the alleged spy who had an affair with Nvidia’s CEO](19f6293f-853a-4b9c-b8d5-e65491574dcd.md) · *ft*
+- [Nordics’ stability is attracting growing attention](8da5a8f3-2e3a-4f14-9eac-1abaa8798d82.md) · *ft*
 - [Europe’s tech ambition risks greater reliance on the US](1b40f4ea-d44b-4587-9326-8a98c9aad166.md) · *technology*
 - [Live long and prosper, UK family business style](be14d41e-f209-4423-8838-5b378981939b.md) · *ft*
 - [The barriers to creating a European SpaceX](58d7ab59-688f-4d15-9c7f-96e621775777.md) · *markets*
@@ -49,19 +63,24 @@
 - [The Italians living atop one of the world’s ‘most dangerous volcanoes’](debd52d9-fe0f-4b6d-b7b4-047635de85b0.md) · *ft*
 - [Anthropic’s IPO is too important to fail](26fd23df-830e-481b-a3bc-19bcab48c5f6.md) · *alphaville*
 - [Helsing unveils European rival to Palantir military targeting system](2316e892-a7c2-42b6-8c21-7003e05f2b5c.md) · *technology*
+- [Bridge: Make a sound plan but, if things go awry, do not be afraid to take your time to seek alternatives](ca96f963-c646-42d7-a3ba-2faea5b6ba08.md) · *ft*
 - [US tech stocks rally as AI trade revives](639de881-6017-454f-abfa-cfb191d1e7cd.md) · *markets*
 - [The financier taking on Carlos Slim in Mexican telecoms](814c0427-42fa-453b-8e1d-bce8c77689c7.md) · *ft*
 - [No employees and prototypes within days: AI agents supercharge start-ups](d338594b-ca66-418a-9884-8f562a175fed.md) · *technology*
 - [Bard — contemporary Scottish design, without the tartan](8e21440d-c6ec-46a7-b29d-aef9fb4d14df.md) · *ft*
 - [‘Fear factor’ hits the AI power boom](1bf39007-d0c1-441c-8a87-906c5284bd1a.md) · *technology*
+- [Project linking Cyprus to EU grid to restart with help of French diplomacy](8331f6dd-b015-4288-85bb-b52c0d0f37b1.md) · *ft*
 - [The best watches of 2026](135cc5b6-fd72-4fab-80ef-44f1d02fa1f9.md) · *ft*
 - [Thousands of schools in Italy, Scotland and Ireland receive bomb threats](7bbc0a5e-b7e2-4a3f-874f-a63de94e922d.md) · *technology*
 - [Take your chalet decor off-piste](7a3ab84f-84d3-4176-b8da-0b258a06b4d6.md) · *ft*
 - [The problem with the COP31 electrification goal](f82ba659-9539-4b7a-9716-a915d0445488.md) · *markets*
+- [Eisen by Guzel Yakhina — the man behind the montage](52b69e5d-09f5-4ec4-9dec-e5e8681d8a07.md) · *ft*
 - [The wonderful shallowness of Andy Burnham](978493a9-7c1c-4ec6-9310-9d17b92acb12.md) · *ft*
 - [UK chip start-up Fractile hits $7bn valuation](f999a0c2-af52-499f-8008-accbdfd45a25.md) · *technology*
 - [Turkey’s chief banking regulator offers to resign over $20bn fraud scandal](f22ce1c1-8de8-420a-b9f6-4dff0fc1f732.md) · *markets*
 - [Saudi oil production rebounds close to prewar levels](c844b957-3c98-43a3-b02e-2d0f5368bd49.md) · *markets*
+- [Friedrich Merz urged to curb German defence borrowing](ba2b73ed-7762-4c3f-bd04-753885e20116.md) · *ft*
+- [RAF Fairford incident partly directed from New York jail, US claims](687acbbb-6296-4030-a1a0-c07936a6c9db.md) · *ft*
 - [Meet the Willy Wonka of failed US microcaps](d452f007-5f43-49d4-b293-0750011e99b3.md) · *lex*
 - [Ukraine peace talks end with prisoner swap but no breakthrough](39254048-0d84-47b8-bb97-4b9d9e1f2b92.md) · *ft*
 - [Britain should ‘exploit’ NHS data to power AI, says minister](f95d9298-d27e-4c1b-87e5-ea75f67a1e0c.md) · *technology*
@@ -69,11 +88,16 @@
 - [Single-stock perps look like pointiest horn of a bull market](0ecbc732-4d5a-4a3e-97aa-86d19285bcf8.md) · *markets*
 - [Humanoid robot start-up backed by Eric Trump in talks with Israel’s military](8117b912-ebc7-46b2-90cd-a1ec32e12c5a.md) · *technology*
 - [Poundland staves off immediate collapse as US owner talks with buyers](95b04e44-85c8-4025-adca-7c76ddfc94d5.md) · *ft*
+- [Cloud 9 review — Caryl Churchill’s groundbreaking play gets welcome revival at National Theatre](ef9eec04-6960-4997-a0ca-f974b7eddc9e.md) · *ft*
 - [Rose Byrne and Meghann Fahy star in heady southern gothic thriller The Good Daughter — review](4087a3d6-5697-4179-a2ee-d86395425144.md) · *ft*
+- [What’s really going on in the UK labour market?](c3f6a7b9-5a15-4651-a855-18d2ea29f8f5.md) · *ft*
 - [Is the job market hibernating?](10ad78ad-208f-4c7b-8816-ce048a52f605.md) · *technology*
+- [Reform UK’s vetting chief replaced after series of scandals](033a85b4-5059-4a53-969d-c190d84cad62.md) · *ft*
 - [Nato should take ‘offensive’ against Russia, says Sedwill](83dba705-b3cd-426b-92d2-096ac895c702.md) · *ft*
 - [The warnings from Paraguay’s banking scandal](12d282d9-c705-449f-8a4f-33844c259fe4.md) · *ft-view*
+- [Healey says Treasury discussing ‘worst-case’ energy support for UK households](22798c90-e999-4564-924a-4f04343cac3d.md) · *ft*
 - [CoreWeave wants to sit with the credit-market grown-ups](16d4593e-b9ce-4eab-90af-9835c79eb9f2.md) · *markets*
 - [ExxonMobil launches legal challenge to EU carbon capture rules](377d2ae5-112f-411f-bfc1-5e498948cb7b.md) · *markets*
 - [FirstFT: Nvidia board weighs Jensen Huang’s future as scandal deepens](64198d59-7a03-4f1c-89c6-81ed8bdc5448.md) · *markets*
 - [Nvidia board to decide Jensen Huang’s fate](d3838274-a055-4d5d-a1ff-48f2979a08f0.md) · *technology*
+- [Scott Colom wins historic Senate race in Mississippi](ed93bd25-3ae4-4845-ac2e-ccb6e9c741e6.md) · *ft*
