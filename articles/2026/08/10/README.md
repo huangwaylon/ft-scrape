@@ -1,7 +1,8 @@
 # 2026-08-10
 
-64 articles · [August 2026](../README.md)
+71 articles · [August 2026](../README.md)
 
+- [Letter: Putting off the inevitable](a890ba61-8bb1-4979-8a8b-3f908459f484.md) · *ft*
 - [Letter: National justice reform charity’s prison proposals](5d4cf6a7-6332-46f4-bca1-3acc9599bb8c.md) · *ft*
 - [Letter: The simple love my wife radiated in her final years](8cb38dee-c4bd-4caf-bf19-4187a45b3473.md) · *ft*
 - [Letter: Mistral AI lab will change the procurement calculus](64e75622-f114-4ffa-b0dc-4e84d21fc51c.md) · *ft*
@@ -16,6 +17,7 @@
 - [Gucci is breaking luxury’s penny-pinching taboo](6df311ec-e3c7-493d-b7e4-20f62052cf5d.md) · *lex*
 - [How the UAE won over Washington](ec5f7351-7aec-4fe1-80dc-b02c62045109.md) · *ft*
 - [Good aliens, bad aliens and wisecracking wisdom — the best new science fiction books](34e3bac2-2414-457b-93ed-55d4e34f4a2f.md) · *ft*
+- [Where to find London’s best pastries, by chef Emily Roux](423890a0-4e58-4030-8a2d-88f95306cb0d.md) · *ft*
 - [Wear in the World: the rise of the Bogg beach bag in the US Southeast](315b748c-e46e-43fa-8384-8a60099808aa.md) · *ft*
 - [Putin’s war machine scours the home front for recruits](45289802-848f-4fa6-9769-6971b4b69bcc.md) · *ft*
 - [Smoking is back in fashion. Why?](270bd14a-9016-4861-bdd2-5b6b192ad1c5.md) · *ft*
@@ -23,7 +25,9 @@
 - [New York is having a summer for the ages](36d87659-ceb8-4dab-84fa-2f84ba3fbb53.md) · *ft*
 - [Boehly’s investment group rolls out AI across portfolio after taking stake in start-up](1b3493a5-2b0b-4a3e-86e0-76b7f2de373a.md) · *markets*
 - [UK regulator prepares framework for tokenised gold](9973f186-5834-4b66-8faa-e8b2e8711466.md) · *markets*
+- [How finance groups could help solve Burnham’s social care conundrum](6a46592b-2eef-4830-9db5-4fbbfaee5576.md) · *ft*
 - [UK missile and drone interceptor start-up raises $300mn at $3.4bn valuation](d6584acb-bce5-4a21-959b-f352b53ea892.md) · *technology*
+- [UK raises cost projections for Palantir’s NHS data platform](da888f06-b9bc-4d83-8020-e82f5d5fa609.md) · *ft*
 - [Senior UK detective under investigation for alleged misuse of AI](28b389f5-5f74-4993-a9b3-edd0c500d49a.md) · *technology*
 - [German economy minister warns AfD’s rise could deter investors](581a7c18-5deb-4cd4-b014-f4d275ba73d2.md) · *ft*
 - [Transcript: Deadly protests in Kashmir test Pakistan’s government](ef4e6ad8-d9ec-4148-8024-da80e4e5473a.md) · *ft*
@@ -33,6 +37,7 @@
 - [Your move, BoJ](8ca25b96-f8eb-49b1-a259-b7314ef4741a.md) · *unhedged*
 - [Summary of opinions suggests Bank of Japan set for more tightening](cfa061f4-83dc-4e4b-9a51-0142caacaff6.md) · *ft*
 - [Nigel Farage’s biggest threat is a divided right](0c2b4143-571c-4339-962c-ecc9efd7a05d.md) · *ft*
+- [Marine heatwaves strike as climate change plays out ‘in front of our eyes’](a7e8c998-575e-4d5a-9adb-2b0afd160da0.md) · *ft*
 - [Reform vows to deport all foreign prisoners from British jails](5fb02f66-1faa-41e4-97f7-b791501da41d.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](488d82d2-037d-455f-8668-22df647cde1d.md) · *alphaville*
 - [Revolut wins French banking licence](1f5e2807-5110-47bc-baf1-757c7b675cb0.md) · *markets*
@@ -55,6 +60,7 @@
 - [Jeff Bezos investor group closing in on Liverpool FC stake](49103d68-85be-4af6-9dfd-90d66dc78f38.md) · *ft*
 - [The Galloping Cure — Missy Mazzoli’s dreamlike opera confronts America’s opioid crisis](cbc74f5c-d555-442f-a33e-c12ef5652e34.md) · *ft*
 - [Jacaranda by Gaël Faye — after the genocide](9e8c9d7d-2466-4689-bc3e-06c0f93cb663.md) · *ft*
+- [Colombian earthquake kills at least 111 people](970da215-f4f1-43b6-a4d9-b9869d532476.md) · *ft*
 - [Wall Street giants partner with Nvidia on $500bn AI financing deal](98a8fd17-15b6-4f67-9cb4-825722b11348.md) · *markets*
 - [FanDuel and DraftKings hedge their bets with a predictions pivot](689c0487-af77-4e18-8b63-fa26ed373ce8.md) · *lex*
 - [Glencore-backed group looks to rescue cobalt refiner Sherritt](ba95957a-e4fa-4caf-8ddb-ad0e203eef29.md) · *markets*
@@ -62,6 +68,7 @@
 - [AI will boost oil and gas production more than green energy, report finds](8f16a902-3e80-462c-add8-b841494d1808.md) · *markets*
 - [FirstFT: EU border checks double waiting times](b957441e-ac7d-4dbd-a024-3af989ef7a44.md) · *ft*
 - [Andy Burnham to crack down on vape and betting shops in bid to boost British high streets](7db64d6d-9615-42d3-b53b-03b115080bba.md) · *ft*
+- [Trump media group racks up losses and pushes into nuclear fusion](039049ee-bd0b-4e16-8a1c-77704933d56a.md) · *ft*
 - [Chile allows ailing state copper miner to reinvest all profits for first time](f62afd17-389a-47b9-97f8-7140c77966d3.md) · *markets*
 - [OpenAI’s head of ethics leaves start-up less than a year after joining](e49dfb75-f841-4466-a577-f7aaff8779a0.md) · *technology*
 - [The renminbi’s hardest mile is only now beginning](5fbd8dad-7e3d-418b-91dc-b61af9436ca6.md) · *markets*

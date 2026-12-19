@@ -1,12 +1,14 @@
 # 2026-07-27
 
-71 articles · [July 2026](../README.md)
+79 articles · [July 2026](../README.md)
 
 - [Letter: African economic woes start before the borders](90e166ab-67bb-4d25-bfee-a0bedffdf189.md) · *ft*
 - [Letter: Shuttered plants can help sweep away AI constraints](3051c8d7-5c4c-4052-85b9-24f338b52753.md) · *ft*
+- [Letter: England’s north is exposed to trade friction with EU](1fa2c0d5-e43f-46ea-aa8e-b89c697a1416.md) · *ft*
 - [Letter: An abrupt end to software companies’ fairy tale](cf102139-0478-4a43-9ae0-21d8cb85026f.md) · *ft*
 - [Letter: Europe’s satellites sector needs launch capabilities](bffcf113-1c1f-43aa-bd2b-6ec86dbccf29.md) · *ft*
 - [Letter: Families will soon feel the headwinds facing farmers](c2742461-bcc0-40f0-ac1e-8e9ee904b2f1.md) · *ft*
+- [Letter: Beijing’s consistency gives it an edge over an erratic America](c294b9c3-7248-42fb-a7b3-8d111329315e.md) · *ft*
 - [Asian private credit fundraising sinks to 12-year low amid bankruptcy fears](b52ce5ba-6493-4c0c-9395-c227b9937a71.md) · *markets*
 - [Rival Koreas race to build nuclear-powered submarines](4e00ded7-109a-45fe-963c-f55a1caec08f.md) · *ft*
 - [Chinese chip champion CXMT soars 466% in market debut](8e82e939-908b-42bf-a314-0bb02a3f1b07.md) · *markets*
@@ -30,6 +32,7 @@
 - [AI companies spend record sums on Washington lobbying](d8a5f95e-3b6d-463a-a848-c9ef8e2394db.md) · *technology*
 - [UK lenders accuse Bank of England of ignoring Wall Street’s capital edge](f65c90f0-1cef-451e-a899-dc9fac55ac2c.md) · *markets*
 - [Transcript: Hike or hold — Investors split ahead of Fed decision](ae6b04e1-701d-4aee-ae67-eb1ab7766e10.md) · *ft*
+- [Bank of England expected to hold rates despite jump in oil prices](4b03b12c-b9e3-43be-9c7e-7ba0b2e094c5.md) · *ft*
 - [China’s industrial profits grow at slowest pace this year](3af40915-23c2-4e80-8bec-85ecbf0801c0.md) · *ft*
 - [Shein slumps to loss ahead of planned Hong Kong listing](9ed6a6f4-c6a6-4027-9c54-19bffcd88913.md) · *markets*
 - [The sting in the tail of Japan’s lost decades](34b2c489-9fdd-42a1-a71e-28c9cbe0f49b.md) · *alphaville*
@@ -46,13 +49,17 @@
 - [The great tick explosion: a tiny threat tests America’s love of nature](16b0f91e-3615-4e77-96cb-f2edb5f36ea6.md) · *ft*
 - [The Migrants by Christopher de Hamel — manuscripts that maketh the man](81b636b4-ff5f-4975-b4f5-7c098302ef36.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](2e57d827-17e7-47ce-9aa7-5dfd188b7063.md) · *alphaville*
+- [France and Spain brace for more extreme heat as wildfires rage](45867580-65a2-4a7d-ba4c-8143e86f4e36.md) · *ft*
+- [Ukraine, Iran and how regional wars go global](51ea0e62-f9ad-4307-84b9-475029edbe39.md) · *ft*
 - [North Sea pioneer Sir Ian Wood dies aged 84](76223a76-f08d-40d2-956b-febe92f5a752.md) · *markets*
+- [Brexit ‘reset’ could constrain UK’s freedom of movement on trade](0e84911a-f4a1-4a9d-9bd2-b4bc07e72921.md) · *ft*
 - [Fifa’s Gianni Infantino lashes out at World Cup critics ‘consumed by hate’](7c4d9335-6ead-4231-8e74-a55c82a7734c.md) · *ft*
 - [Bayreuth attempts to revive Rienzi, Wagner’s ‘youthful sin’](fcd8e2c5-f64d-4ff5-82e2-87955daab007.md) · *ft*
 - [Andy Burnham aims to cut welfare bill by getting young people into work](5374bf31-0d6d-4ebd-a4ae-28b399f39cc3.md) · *ft*
 - [US courts diverge on latest front in debt brawls](5fafe208-c728-42d1-99f5-2e0ff188e170.md) · *markets*
 - [Size matters when it comes to tariff threats](06c0ded7-8a5c-4429-955d-50df7e0c2438.md) · *technology*
 - [Chess: high-stakes election battle looms for global chess body](52ac6984-ce91-4b3e-806d-93a4ed55ed41.md) · *ft*
+- [Germany’s Friedrich Merz sacks transport minister in turbulent cabinet shake-up](b302894c-ee9f-4081-96ff-735e5836d5d1.md) · *ft*
 - [What doughnuts can tell us about the AI boom](eef867f1-f03e-460a-a29f-7dd76c7c5d0b.md) · *alphaville*
 - [Amazon targets Musk’s Starlink with satellite constellation for mobile services](83e93ce0-1ebd-4b04-a70c-82ff7b64a5f4.md) · *technology*
 - [Andrew Tate’s extradition challenge could last almost a year, lawyers say](46627195-3b21-4e29-8026-9a8b30365815.md) · *ft*
@@ -72,4 +79,5 @@
 - [Big Tech credit risks rise sharply as AI spending soars](ac136522-ecc7-4262-8702-e0d636ea3099.md) · *markets*
 - [Success of India’s ‘cockroach’ protests energises critics of Narendra Modi’s government](fbfd2caf-695f-493c-9ea2-56ef39373e4d.md) · *ft*
 - [FirstFT: Tech stocks spiral lower](487d9a9f-5709-4fcb-9d75-45c16d6d1cfa.md) · *ft*
+- [FT Crossword: Number 18,437](b1078c2f-8ed2-4a27-b3d6-e4a2eb9707a2.md) · *ft*
 - [Donald Trump seeks to revive his bond with blue-collar America](66678363-382d-4659-b093-e61a2b6bcd6a.md) · *ft*

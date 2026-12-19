@@ -1,16 +1,20 @@
 # 2026-09-20
 
-27 articles · [September 2026](../README.md)
+37 articles · [September 2026](../README.md)
 
 - [AI influx puts Singapore office rents under pressure](775888b2-47e6-42b4-8146-cfb9caee52d6.md) · *technology*
+- [Russia’s new air campaign seeks to destroy Ukrainian economy](0ecc81ad-2119-4763-90fb-ba5d399d913d.md) · *ft*
 - [TotalEnergies faces fresh scrutiny over response to Mozambique attack](0f8276e5-92d3-4e37-bb7f-e8bc889346b2.md) · *markets*
+- [The union shock coming for UK employers](c306b336-8e0b-4662-9948-1419e6ddb583.md) · *ft*
 - [Saudi Arabia quits China-led cross-border currency platform](ac104987-f43d-4e7d-97b6-057d98f7e422.md) · *markets*
 - [Biodiesel for shipping now cheaper than conventional fuels after price fall](e2cbfd2e-ee56-4d8b-a403-cbaae4cce191.md) · *markets*
 - [India gets hooked on ‘snackable’ micro-dramas](407e49d0-933d-4998-8a5a-b190c82dc45c.md) · *technology*
 - [The Gulf cargo trade that vanished](c9d13509-7a93-40a9-b2d4-c3292028813a.md) · *markets*
 - [Robotaxis are coming for important jobs](018aa34c-2498-4120-906b-5baf36e98c77.md) · *technology*
 - [Novo investors call for dealmaking and new drugs](e560fd8c-5cc2-4743-90eb-eab71b899ce6.md) · *ft*
+- [Israel’s settler economy braces for European sanctions](f780b2a4-13ff-44ec-8225-cf38d4f0c966.md) · *ft*
 - [Meta launches fresh legal challenge over UK’s Online Safety Act](c1ba743f-7330-4419-bc8d-a8b5ce4420a0.md) · *technology*
+- [Lib Dem leader Ed Davey urged to ditch the stunts and get serious](023c85fc-db6f-4f1d-b29e-8b41d626e5ed.md) · *ft*
 - [Freedom in adulthood isn’t what you think](5b315540-3622-4b6b-b305-688668544252.md) · *ft*
 - [Cinema revival takes the big screen and makes it enormous](21e6015b-a440-44b4-925f-ed268ea74b1c.md) · *lex*
 - [Big Tech uses guarantees to keep $300bn of AI exposure off balance sheets](7f11afae-c4e3-4054-a65b-873f3647f563.md) · *markets*
@@ -25,7 +29,13 @@
 - [AI is a powerful but problematic new collaborator in mathematics](05a7292e-4931-4631-8f77-164fb727c203.md) · *technology*
 - [UK contends with rise in workplace disputes about disability discrimination](70edaf6d-0f25-47a8-a1a4-8724cf92c2d9.md) · *ft*
 - [Wall Street expects US to issue about $1tn of short-term debt as borrowing costs climb](3fcee89f-b69d-4f4b-a944-39fe1c214fb8.md) · *markets*
+- [Andy Burnham hopes to build bridges with Donald Trump at first meeting](f4535bd7-7c23-4eb7-b306-43dab2772dd3.md) · *ft*
 - [Trump says 250ft arch will be ‘military complex’ with drones and snipers](33b317b4-cd7b-486a-8707-4d65db837c6d.md) · *ft*
+- [German chancellor Merz vows to stay on despite ‘disaster’ in regional elections](d74ce82a-2a15-404a-ae3a-3921e887bab3.md) · *ft*
 - [Multilateralism is not idealism, it is a necessity](d9e6c07e-7d84-4e41-a9a2-0d0ac2319dd2.md) · *ft*
+- [A UN gathering notable for its absences](66623b14-f679-48ad-85a5-5d75f1cc8c17.md) · *ft*
+- [Germany’s Merz stands his ground but for how long?](a4901983-10a2-488d-8725-66177d6f9ea2.md) · *ft*
 - [FirstFT: Bank exposure to trading firms scrutinised](2f2c4fa1-974f-46dd-9b99-beeee991969b.md) · *ft*
 - [School IB economics: Yen sinks after Bank of Japan raises rates to highest level since 1995](fcb58d33-bb94-43de-9f08-a535de557622.md) · *ft*
+- [School politics class: Scotland and Wales renew push for independence — using Burnham’s own rhetoric](ff89ddd5-0ae5-450f-8b5f-080169c07d7f.md) · *ft*
+- [FT Crossword: Number 18,485](9319f66e-0d76-4555-ae89-5fa0d084f0af.md) · *ft*

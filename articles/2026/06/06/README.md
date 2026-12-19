@@ -1,6 +1,6 @@
 # 2026-06-06
 
-52 articles · [June 2026](../README.md)
+58 articles · [June 2026](../README.md)
 
 - [India’s exam fiasco fuels rising youth discontent](820ec21b-20fb-48b2-95e6-5b82fe26e567.md) · *ft*
 - [Crisis engulfs one of world’s biggest free school meals programmes](a576f8d7-9966-49e8-ac4a-deb6d3512157.md) · *ft*
@@ -19,6 +19,7 @@
 - [Police in England and Wales told to halt AI use in court statements](229e5949-3ebc-4151-8a86-a01b5e259241.md) · *technology*
 - [‘Let’s just call it damn good’: Jay Rayner reviews Wild Izakaya, London](11b953af-5493-4053-a442-6a1f8f3376c8.md) · *ft*
 - [Grime poet Debris Stevenson on her reinvented Cyrano](d45a2657-659f-4c37-ab20-574170524f8c.md) · *ft*
+- [Marilynne Robinson wants America to quit ‘slacking off’](0843de91-dd1f-4fe1-9695-363d0700d66a.md) · *ft*
 - [10 numbers you need to know if you’re planning your retirement](fc5a001a-ef1c-4b35-8b8e-536736fd3e8a.md) · *ft*
 - [How to plan your UK pension when working abroad](900bc943-1016-4006-bb14-68e355f8834a.md) · *ft*
 - [The power games that paved the way for Trump’s World Cup](8b74a6d7-899e-41d0-8ecd-4664dd33aa9a.md) · *ft*
@@ -31,6 +32,7 @@
 - [House & Home Sunshine and Waterside Living Special](6342cb28-94b5-42fd-821d-c83060c14aa6.md) · *ft*
 - [Ireland’s plucky wine underdogs](83687485-f310-475d-b57a-417bb4b54f29.md) · *ft*
 - [How inheritance tax prompted the great pensions rethink](8e744282-5d03-4c51-acf4-d7637f7d3ffa.md) · *ft*
+- [Pro-Russian billionaire under house arrest seeks power in Armenia](715b2685-0482-4bd1-bd86-3afc93b5de1c.md) · *ft*
 - [Why images of beauty matter in dark times](099f09ff-9a08-4696-af84-4e56a6bc7072.md) · *ft*
 - [Why bother with university?](2e9a837f-3c27-43ad-9f30-eb8d4cbe67b2.md) · *ft*
 - [Are US Treasuries becoming a financial chokepoint?](42e253c8-f519-4638-be02-53bf161a9641.md) · *markets*
@@ -43,14 +45,18 @@
 - [On yer bike! Freud and middle-aged men in Lycra](5f72603d-11a7-4032-a57f-a7a456737a6a.md) · *ft*
 - [Investors wake up to the merits of sleep biotech](0c71ad46-6d76-4ff0-a952-76329881eee5.md) · *lex*
 - [AstraZeneca chief warns group could withhold new drugs in Europe](77601730-651c-4f1a-bd64-420593cd81ed.md) · *ft*
+- [Peru to vote on ninth president in a decade](ccf92ae6-1b31-4432-9873-e525490291d2.md) · *ft*
 - [How Monaco changed for F1](9e8f543f-416b-4d24-9186-50ea522cf8e0.md) · *ft*
 - [Chart of the Week: Pricing the oil inventory drawdown](c9b5b0d3-e9f8-489f-b85a-835ded2837a6.md) · *unhedged*
 - [Netherlands moves to soothe rich investors over tax on paper profits](f64f3904-904c-4735-a555-a08ab57572bf.md) · *ft*
 - [One billion pints: beer giants prepare for booziest World Cup in history](d179e4f1-4f40-489f-a8c4-77d727b85948.md) · *ft*
 - [Democrats roiled by allegations against Maine Senate candidate Graham Platner](0b82963a-0225-484f-8b94-012c85c362d5.md) · *ft*
+- [Donald Trump relaunches tariffs war after court struck down levies](7e5cfed4-dd91-435d-914a-677f97822724.md) · *ft*
 - [Oil tanker owners fear market crash after Iran war drove record profits](786f23d9-876d-4c56-a9e8-67ac5b78cd49.md) · *markets*
 - [School IB Maths class: What if remote working, not AI, is to blame for weak junior hiring?](a1eeac8c-89ed-416f-9bf9-1c7473ca1aef.md) · *ft*
 - [West Ham co-chair quits ahead of ‘publication of serious historic allegations’](f99cb19b-cea8-4908-9b3d-afb2e0d83632.md) · *ft*
 - [What we know about the plan to give Americans an equity stake in AI](8559a3f9-86de-4a1c-8a75-6623e83e6a00.md) · *technology*
+- [Abu Dhabi’s Etihad to surpass pre-Iran war capacity without price cuts](07b1eaa6-725a-406e-aa8b-020dbe53aaea.md) · *ft*
 - [Bouygues Telecom consortium agrees to buy Patrick Drahi’s SFR for €20.35bn](64686829-95e6-4af2-8568-579684606403.md) · *ft*
 - [Sunday Number 148: World Puzzle](cae7e349-ae38-4ec1-aeeb-541a8a6023ec.md) · *ft*
+- [UK nuclear weapons spending not transparent enough, says watchdog](6226859c-5858-468d-982b-7a7d3d6c53c0.md) · *ft*

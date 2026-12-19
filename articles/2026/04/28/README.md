@@ -1,6 +1,6 @@
 # 2026-04-28
 
-156 articles · [April 2026](../README.md)
+157 articles · [April 2026](../README.md)
 
 - [Correction: Vella Ramasawmy](54366370-2bc6-44f4-84eb-3a40b16319f2.md) · *ft*
 - [Rivian CEO’s $403mn pay package dwarfs those of top US car bosses](aabef226-0a42-4cde-9cc1-687e0f4a9d3a.md) · *ft*
@@ -140,6 +140,7 @@
 - [Trump administration launches Disney probe after Jimmy Kimmel’s Melania joke](aaac7dfd-a85d-491b-bf84-6982ec9a81b8.md) · *ft*
 - [Beijing’s blunt message to its tech sector](5e29c2c6-c433-4296-b40c-4bb61cd3242f.md) · *ft-view*
 - [Elon Musk claims Sam Altman ‘stole a charity’ in OpenAI trial testimony](a6a987e0-fd93-49c5-a161-2e217c3817b8.md) · *technology*
+- [Donald Trump steps up White House ballroom campaign after shooting](2bec2c44-f700-415a-815f-ed3de7c52a8c.md) · *ft*
 - [US soldier pleads not guilty over prediction trades on Maduro capture](7600501b-284a-4607-bc1e-f8ae69a2d9e9.md) · *markets*
 - [Brown-Forman’s choice: straight-up or with an M&A mixer](eddb214d-fc49-4552-acd2-92a9f4bfaf7b.md) · *lex*
 - [OpenAI expands Amazon deal after Microsoft loosens exclusivity terms](f159dd74-56a5-404b-ae54-ab4bab98b2c3.md) · *technology*

@@ -1,57 +1,109 @@
 # 2026-10-06
 
-53 articles · [October 2026](../README.md)
+105 articles · [October 2026](../README.md)
 
+- [Scientists awarded Nobel Prize in medicine for insights into workings of brain](f75151d7-2290-4474-b9cd-77d26b3b5791.md) · *ft*
+- [Donald Trump says Maga Inc will pay for ads instead of taxpayers after backlash](ee7796ef-f6ec-433c-866d-c50f91a25694.md) · *ft*
+- [Letter: Bond market gives verdict on the data centre build-out](c7acab41-39cd-45d1-a4a8-0ef9d707a2a2.md) · *ft*
+- [Letter: Draghi’s argument risks skirting AI’s big questions](40cce6c4-2749-484d-85d0-6c39a4de68f4.md) · *ft*
+- [Letter: A happy ending to your Secret Service altercation](b93bf5c7-eccc-4b51-a8e1-35216213b1ea.md) · *ft*
+- [Letter: The lessons of Jimmy Carter’s energy transition policies](79bce224-f1af-4bde-bd2e-c26a02710b55.md) · *ft*
+- [India’s Essar Group invests $18bn in US steel](1c75d54c-8c9d-4a50-9898-71758f711738.md) · *ft*
 - [Hong Kong quizzes HSBC over Singapore AI hub decision](1a4458ce-6317-4dce-a43e-95e724d7c33f.md) · *ft*
 - [Ride-hailing apps hit the skids over driver fury](b0c52a17-6fb0-4e81-9539-79366e48ed4e.md) · *markets*
+- [India’s first bullet train stumbles over divisions with partner Japan](daa3eb19-b6e8-455c-8ec0-9abc8e66751a.md) · *ft*
 - [High flyers weigh executive MBAs vs shorter courses](094d2b19-6519-4220-95b7-07c054b2149a.md) · *ft*
 - [The bond sell-off comes for corporate America](016e204f-d6d0-4e31-a359-fb23bcb9cf3a.md) · *markets*
+- [Sensual, dangerous, joyous — painter Salman Toor brings New York queer life to the Courtauld](52d069d0-ab03-4d0d-aa1a-0b5f120584cb.md) · *ft*
+- [Do you remember your first Magritte? Artists on the surrealist’s impossible world](6ba2935f-470c-4298-80d6-ffc8d8433b27.md) · *ft*
 - [Lace is all over the place. Why?](9527cc6b-686f-4615-b776-b430d7303c69.md) · *ft*
 - [Insurance claims to test Altman and Amodei liability for ‘rogue’ AI](a5caf8d4-992f-4832-89c3-6c73f6f111fe.md) · *technology*
+- [As rivals cut back in Germany, BMW doubles down](5c712be4-5b02-4b50-a669-7bea6650cda0.md) · *ft*
+- [How a convention-defying start-up became South Africa’s most popular bank](19d94744-efdf-474e-8926-26eec1cd184f.md) · *ft*
 - [Blockers: Rebels in the Deep State by Michael Lewis — Doge’s wrecking ball](968d9928-fedc-4f33-9d3e-48d54d421c68.md) · *ft*
+- [Algeria projects its power in the Sahara](d1478058-6309-459f-875c-0a5409d715b4.md) · *ft*
 - [Silicon Valley thinks AI will kill jobs. Economists are not convinced](8f783c04-5fc5-43d4-bab2-495ac31806c6.md) · *technology*
 - [Cold beer and cash only — Chicago’s dive bars are the real deal](85ef01cf-76b1-460d-ac65-99a7873d8703.md) · *ft*
 - [France: between the bond market and the barricades](9b252b46-a87c-45e7-a09a-45a39ce077b8.md) · *markets*
 - [Surge in borrowing costs hits corporate America](7c7ccb82-2973-47af-ad9b-b469c6ea0048.md) · *markets*
+- [Wes Anderson comes to Camden in the Cloud House](a691c0bc-d307-4f91-87f5-84b619cc06f4.md) · *ft*
+- [Can Kemi Badenoch return the Tories to power?](55b65eed-89ba-4a7c-b137-b8c5284f7401.md) · *ft*
 - [Britain has turned digital ID into a growth industry](b3034c7f-e660-412b-87a4-a212539edba2.md) · *markets*
+- [How to dress like a man](0057606b-626e-4fe3-9dce-e5514460ac4a.md) · *ft*
 - [Largest-ever US utility megadeal faces backlash in Virginia](70308419-20a2-4236-a03e-346b4626997b.md) · *technology*
 - [Intercontinental Exchange launches trading in gold futures in London](a896cda0-cd0c-4aae-bc51-daec26157e56.md) · *markets*
 - [Why accountancy firm listings don’t add up](efec7d66-f205-4df4-81e3-6652ec0ddc85.md) · *lex*
 - [Andy Burnham’s Manchester City problem](ffc5d121-9143-4760-86d7-d1a0fc885af4.md) · *ft*
+- [Transcript: The bond sell-off comes for corporate America](49b4e300-bbec-41f4-a4b2-ce43ec68bb2d.md) · *ft*
+- [After Brazil’s election, could Jair Bolsonaro gain amnesty?](ed28bf56-70b6-4e05-b48e-6a016699a675.md) · *ft*
+- [The politics of losing sleep](0b4511be-37a8-4de1-bf7d-1718c1f01351.md) · *ft*
+- [German far right secures first regional parliament president](76db879a-2c53-4aee-8354-b30185f1d3a4.md) · *ft*
+- [Labour mayor of West Midlands urges chancellor to relax electric car targets](3410674b-581f-468d-93d3-01fed6411806.md) · *ft*
 - [BT’s swoop on TalkTalk has regulators over a barrel](309a7685-e488-44f4-ad76-4247b7f8bb5b.md) · *lex*
+- [The creditor bloodbath in UK telecoms](0e4afbdc-c018-4ee4-86b3-4248ae3e97ab.md) · *ft*
 - [The not very secret life of A7’s front companies](372d018c-df75-4bf8-9699-7f87b8511c37.md) · *alphaville*
+- [Germany’s pivot on China trade is a long time coming for other EU capitals](8a6b5b97-5fed-4013-804b-c631863010db.md) · *ft*
 - [China angers partners with plan to move part of Asia-Pacific summit online](792366b3-e010-4e0e-a1c4-692ffae3f5aa.md) · *ft*
 - [FTAV’s further reading](ce3027d8-3990-4a74-942c-9a0fbdfbbe13.md) · *alphaville*
 - [How AI could scupper the dollar](47061507-f20e-4ff6-961d-e1f1b919cb89.md) · *unhedged*
 - [AI models used in bank cyber attacks, warns South Korea’s president](fb32e9f8-4bf7-44ad-983d-1a03f50f66f5.md) · *technology*
+- [France’s BPCE buys ‘friendly’ stake in Spain’s Sabadell](aba4589e-070a-493b-8c16-512070c20b60.md) · *ft*
+- [Informa to buy rival events business Clarion from Blackstone for £2.2bn](0c8c0122-cc24-4ea5-bc7f-09bfc95d3dd1.md) · *ft*
 - [Flydubai attacker received flight training in New Zealand](04cac391-0379-4a97-a7fd-354b613f661f.md) · *ft*
+- [Police make seventh arrest over RAF Fairford incident](c37419cd-5325-409e-9eac-ea509c8ace51.md) · *ft*
+- [A plausible theory for reviving the Conservatives](9f1c65fe-3670-40bd-9223-18cd5c84df3c.md) · *ft*
 - [France’s Marine Le Pen pledges to rein in public spending](4e1a4297-62f4-4b42-a41a-2ad23b64cbe9.md) · *ft*
 - [Former German spy chief arrested for treason](4c565931-6ac7-4b4c-be72-d86e8e3a8aec.md) · *ft*
+- [FT Innovative Lawyers Asia-Pacific 2027 open for submissions](1573393d-f711-41f2-be36-92a5527a7714.md) · *ft*
+- [How Sainsbury’s rediscovered its appetite for supermarket megadeals](b53870b9-aa82-499a-9898-b5f7475939f8.md) · *ft*
 - [Billionaire family rules out sale of Condé Nast after CEO’s abrupt exit](249d277e-86ee-4ea9-affc-12f61e1105ea.md) · *ft*
+- [What is Black design now?](4b4aa8c8-3711-41cf-8702-c4a9650bbecb.md) · *ft*
 - [Palmer Luckey’s Erebor surges to more than $7bn in deposits since launch](42b6fa88-f730-4f8a-a194-8f53d0759aaf.md) · *technology*
+- [Saudi Arabia, Pakistan and Turkey trigger mutual defence pact](f94db6c5-1ad2-4bbf-9fec-4a4ef1e99dba.md) · *ft*
+- [Bridge: Focus on key play to secure your contract; ignore anything that might derail you](4194a7ab-5984-48f2-afa1-37bb42dfae6b.md) · *ft*
+- [Indian protesters demand electoral chief resign over alleged voter roll fraud](bf5f9eec-8f31-4ecd-8f0b-d27340d10767.md) · *ft*
 - [UK risks ‘uninvestable’ reputation if North Sea projects are blocked, says energy boss](d510c91d-3039-42f7-af4a-63814f0df86f.md) · *markets*
 - [Asos investigating after app notification warned customers of ‘hack’](eab7052d-6640-4928-a128-8df73455ba0a.md) · *technology*
+- [What makes a powerful art dealer tick? Read this cookbook](4ae0dbda-9073-4a0d-8e7a-bab50993de72.md) · *ft*
+- [Is your nanny annexe luxe enough?](6843c0fe-b1cf-46f9-85d6-d1d4a7da6601.md) · *ft*
 - [Big Oil’s day in court](664a215a-86e4-4e13-ad7c-50119d7ebdb1.md) · *markets*
+- [California’s oligarch tax would change America](9a46af48-9c69-48bd-a648-2e496486c504.md) · *ft*
+- [Kenya confirms first case of Ebola](d4a2ee8a-e41f-437f-b5cc-827806a512e8.md) · *ft*
 - [FT and Standard Chartered Business Book of the Year Award 2026 — the shortlist](d0b2bf57-56c9-4d49-b721-611fc11df7a4.md) · *technology*
+- [Healey warns banks that UK faces ‘challenging’ fiscal picture but stays tight-lipped on tax](3cd5097b-b5ca-4b9f-83fd-f008bb2b72d3.md) · *ft*
 - [Why are bond yields so high?](a6161dfd-bfb9-4bf5-866f-1ca0a0c8e6aa.md) · *markets*
+- [Nobel Prize in physics honours research on ghostly particles from outer space](58500b6a-38a4-4e23-a320-639ac5ca562f.md) · *ft*
+- [Fortune favours the brave at Paris Fashion Week — some of them anyway](2761e1ea-3cdc-43e0-b825-e82fff828f58.md) · *ft*
 - [Forvis Mazars named top UK financial advice firm](4d322475-2996-4b1f-8347-891c588d09df.md) · *ft*
 - [We should call time on the ‘end times’](cf0b1e96-0005-4ce0-8720-22247b01c3fd.md) · *technology*
+- [Debt in the spotlight as Paramount closes $111bn deal for Warner Bros](93756433-eb78-422d-8ac3-30e8cc243a00.md) · *ft*
+- [Donald Trump fumes over disloyal Supreme Court judges](98f99e65-47ce-4c78-9b1d-583252f638c7.md) · *ft*
 - [S&P 500 hits record high as AI stocks shrug off bond market slump](1c1ee003-f041-4c66-a971-f08d488d11f7.md) · *markets*
 - [Artificial film review — Andrew Garfield is a strangely likeable Sam Altman in OpenAI origin story Artificial](de189ac0-6fed-4038-b252-01d3f90aaf1e.md) · *technology*
 - [Vitol chief warns of tanker shortage and risk of $200-a-barrel oil](95db1fbd-4e1f-45cf-b678-c40635f59197.md) · *markets*
 - [Would you buy a Yankees ETF?](2387b6dc-2fe9-4699-b076-57ec2ee68117.md) · *alphaville*
 - [Ireland offers tax cuts in budget to help with cost of living](094a93af-ad94-4db2-8254-bc415d5161a6.md) · *ft*
 - [Jeffrey Archer, author and politician, 1940-2026](5235f78e-5c94-4015-8559-b6d0ec3fea95.md) · *ft*
+- [Separatist victory in Quebec tests Canada’s united front against US](c9aa72e9-9c96-4330-9372-1f00925b9f66.md) · *ft*
+- [Taking stock of public trust in the Kevin Warsh Fed era](97d14ed8-d6b7-4f4f-8e22-e87435b8ac0d.md) · *ft*
 - [Ion tells creditors it won’t play hardball on $11bn debt pile](fba91434-70d3-40e6-adb1-8d0c5d6f4fe6.md) · *markets*
+- [UK threatens to expel Israeli diplomats if Jerusalem consulate is closed](7d3a362b-1bbc-4022-8f44-19544716f331.md) · *ft*
 - [Silicon Valley’s acqui-hire ruse may have passed its prime](4aabf94b-2c5c-4ea6-9e5a-660c17ca84db.md) · *lex*
+- [Badenoch pledges to halve employers’ NI contributions for younger workers](aae1fc0b-2c24-4e44-a2b7-886ad2cc5ffe.md) · *ft*
+- [Tory plan to rip up UK-EU food deal risks ‘huge uncertainty’](f923e23b-423a-446c-bf84-a68f7b1d169c.md) · *ft*
 - [Artificial Intimacy — Sherry Turkle’s stark warning against AI ‘companionship’](0e7d0fe0-7bb0-4f2f-8a94-60b2e8ec09e1.md) · *technology*
 - [Anduril plans shipyard to manufacture parts for US Navy’s top submarines](a6339e0c-4114-413a-a23c-916ed4392ce0.md) · *technology*
 - [Pedro Sánchez’s big electoral gamble](a7a19bb1-a1ba-4317-a191-c387bbc9f4b9.md) · *ft-view*
 - [ExxonMobil looks to offshore projects in Trinidad and Tobago for next boom](211b69e4-ae2f-4323-bc31-e07fc1560581.md) · *markets*
 - [Goldman Sachs and Man Group exposed in EY data breach](2ad1ff25-f08e-4e78-83c9-90e7ea3844ee.md) · *technology*
+- [Democratic powerbroker Clyburn urges Black voters not to be ‘fooled’ by Donald Trump](793d9121-1dae-498b-bae1-db8c69e67e2d.md) · *ft*
 - [Russian forces help Mali seize strategic town from Tuareg militia](bb6cc173-8daf-457f-abd1-502087b981b0.md) · *ft*
 - [There is only one trade](6d06a6b2-ea2f-4384-959d-682ce78a1693.md) · *markets*
 - [Ships’ captains paid $100,000 a month to transit Strait of Hormuz](0d665e5b-d8c8-4f1e-acf5-bba7193b4e6e.md) · *markets*
+- [Transcript: There is only one trade](142a84f7-e27c-4d5d-8b3d-a23ffb4a76ff.md) · *ft*
 - [‘Most dangerous product in crypto’ vexes Singapore](cd851d45-596b-4745-8c28-ce7ace1d3e43.md) · *markets*
 - [Donald Trump says he is considering suspending federal petrol tax](3fd43fc5-4973-4a26-9d9c-47b6361e6217.md) · *markets*
+- [FirstFT: China’s great tax crackdown](29d249eb-ed06-4ab1-8f17-c11c5589cf74.md) · *martin-wolf*
 - [SpaceX looks to raise $40bn to buy Nvidia chips](d3f5928d-f38c-4666-8f7a-8737f9c45f51.md) · *technology*
+- [FT Crossword: Number 18,499](a70d9784-b9c1-4d1d-a904-f438e283343c.md) · *ft*
+- [Donald Trump says he will speak with Vladimir Putin about pneumonic plague](dcf35eaf-e1d3-4289-bc7a-e0c91725ad59.md) · *ft*

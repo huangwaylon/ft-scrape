@@ -1,11 +1,12 @@
 # 2026-08-13
 
-81 articles · [August 2026](../README.md)
+90 articles · [August 2026](../README.md)
 
 - [Trump avoids danger of assassination by leaving cabinet on decoy plane](21989990-c385-4700-ad48-12ac968e9ee7.md) · *ft*
 - [Letter: Britain can’t build without knowing what it owns](6a2abb85-8cb3-4b64-9037-5b89e9b76e0e.md) · *ft*
 - [Letter: A cat, two birds, one stone](9ca03571-47da-4767-b97a-573f475ae7ff.md) · *ft*
 - [Letter: The NHS duty of candour has no chance of success](352d21e5-28f2-403f-9b5b-67e0e3203024.md) · *ft*
+- [Letter: Why Clacton makes history](6d623187-0aa6-4027-b3bb-b18dac4c269a.md) · *ft*
 - [Letter: Italy shows there are limits to the populist experiment](1036b724-0ce0-4940-82c9-acdd095aeb76.md) · *ft*
 - [Donald Trump loses his favourite press secretary as Karoline Leavitt exits](34350ae5-d266-48e1-83fb-72ecd3e1524d.md) · *ft*
 - [Digital gold, copper and uranium: prospectors stake bets on metals-crypto fusion](de7ded5c-23d4-44ac-8b21-bf7f5cdfefda.md) · *markets*
@@ -21,12 +22,14 @@
 - [The Spectre of Pep — has football reached peak Guardiolismo?](7fa9d282-6049-40f3-b3a2-226b9ec33ed5.md) · *ft*
 - [Style war: inside Wall Street’s battle to revive J Crew](7d443952-1cfb-4254-a615-188c25849789.md) · *ft*
 - [La Tour d’Argent Tokyo: how a French legend took root in Japan](10da5a4e-d6cf-4ff4-a8a9-2bcdd1e7a828.md) · *ft*
+- [Wanted: a leader to rescue the UN](8349e039-a02c-4586-92d8-7f95d3fcd15a.md) · *ft*
 - [How Aston Martin showed bondholders the hard shoulder](e07b9e5e-2970-438b-8997-986f00346f45.md) · *markets*
 - [Trump is taxing the dark matter that pays America’s way](7ff4321e-3f96-4f7b-8f2d-4fefa4773a5d.md) · *technology*
 - [Women buy their own diamonds now, says Swarovski boss](93dcc888-6998-48a5-86f7-3303e0770f12.md) · *ft*
 - [What your out-of-office really means](46caeb96-13a3-4231-ae9a-7230225d09b7.md) · *ft*
 - [Alarm bells are ringing for investors on climate](71907c96-b99b-4d74-8065-3b48a3752183.md) · *markets*
 - [Shock Wisconsin vote triggers doubt over US election polling](fcfacc72-8ed8-4bb4-ab23-16986abf0f5a.md) · *ft*
+- [Rhine drought exposes 34-year delay in tackling major German bottleneck](df4fc235-f6a0-4297-9625-ac60ac225589.md) · *ft*
 - [Anthropic investors bet on $2tn valuation in record IPO](840ac156-af1c-4a82-b260-ae791072fcfa.md) · *markets*
 - [A reality check is needed on Arctic shipping](531b41af-3913-4ad4-baa2-7f0f55188bf8.md) · *markets*
 - [Everybody loves Nvidia — but then, they can’t afford not to](8cd394ef-c829-4905-bced-33250966c70b.md) · *lex*
@@ -44,6 +47,9 @@
 - [UK economy grows 0.4% in second quarter](f35f8c3d-3c9f-4209-b8a7-e4038dfc528f.md) · *ft*
 - [TSMC and Sony team up, China’s AI stocks swing](13136ebc-21d9-43c1-bc8e-789ba7973188.md) · *technology*
 - [Back to school for South Korean ‘ant’ investors](1ad56cc8-747e-4e2c-8e4a-f0144450b4c4.md) · *markets*
+- [Number of UK pupils sitting A-level economics rises over 10%](db647513-af64-417c-8c2d-8af957f16a6c.md) · *ft*
+- [Maersk chief calls for investment push to ease trade strains](05e95d34-dcc3-437d-85cc-cc1c12fdaa23.md) · *ft*
+- [UK growth resilient in second quarter](e90128dc-9a22-4fd1-933c-e344f38255a8.md) · *ft*
 - [Sun, sea and bombs in Odesa](d0464e03-c3fd-4e8b-9ffa-573762e97e16.md) · *markets*
 - [Can Roxen’s ‘electric watercraft’ challenge the Jet Ski?](30498761-99cf-46d9-8f03-a27c9618fe51.md) · *technology*
 - [Sanae Takaichi slams Vladimir Putin’s visit to disputed Pacific islands](1545729c-d9c0-431b-a045-eb71cdd0c261.md) · *ft*
@@ -54,12 +60,15 @@
 - [Canary Wharf Group sells SocGen office in £625mn deal](382b1d01-8bfe-4933-a460-819bbc32eb59.md) · *ft*
 - [The AI Shift: Has AI made it harder for Gen Z to find jobs?](fd3ddfd1-e66d-45eb-a2ab-c9208ca4b3f9.md) · *technology*
 - [Tony film review — a funny, sun-kissed take on the making of Anthony Bourdain](9442a227-5f2f-4fcf-8898-72d5b1789571.md) · *ft*
+- [Shein loses UK copyright lawsuit against Temu](3f3abc19-1a0a-439a-90ee-971861cc144e.md) · *ft*
 - [Frasers buys Harvey Nichols for £40mn as Mike Ashley pushes into luxury](8e6cecd4-f0ce-4463-a238-37ecd73cbc81.md) · *ft*
+- [Japan needs deterrence and renewal — not managed decline](6bc10fb1-7b09-4580-82b4-5a723768e4d7.md) · *ft*
 - [Fierce Trump ally Leavitt shocks Washington and leaves White House](fc7afa9c-6a99-4cb2-8982-da230d2845dd.md) · *ft*
 - [How Jason Arday’s appointment became a reckoning for Cambridge](b1ae24bd-af8b-4d98-985a-85213213b5f0.md) · *ft*
 - [Starmer allies warn John Healey against blowing ‘strong’ economic inheritance](1f609a52-8b6e-4bc9-a851-c05c099c7029.md) · *ft*
 - [In charts: Private schools widen lead over state rivals on A-level results day](c8b5605f-209c-4513-9111-1ccc00f3a07e.md) · *ft*
 - [Andy Burnham warns water companies against treating customers like ‘blank cheque’](01c3117d-1c8b-4b57-b271-aea0ed607adc.md) · *ft*
+- [The End of Oak Street film review — Anne Hathaway and Ewan McGregor face dinosaurs in US suburbia](8f60f1bd-995a-41b2-bc72-4336fdfe3782.md) · *ft*
 - [Axes of Evil: office space edition](a547d965-eb3b-412a-9896-7d5cc37eb054.md) · *alphaville*
 - [Israeli settlers besiege Palestinian homes](e7aee58f-a068-468d-b584-49807b413016.md) · *ft*
 - [Retail parks are the real threat to the British high street](36ec3c60-43b4-4c94-9a7b-8b5dba798ee8.md) · *ft*

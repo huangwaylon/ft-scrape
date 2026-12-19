@@ -1,9 +1,13 @@
 # 2026-10-15
 
-63 articles · [October 2026](../README.md)
+95 articles · [October 2026](../README.md)
 
+- [Kimberly Guilfoyle pushed out of Greek embassy job for misconduct](868dd3a7-2cfe-46ca-8565-1fad408df471.md) · *ft*
 - [Correction: Apollo investment](92fc8b08-5339-4c93-8c2f-fb350d6a31fe.md) · *ft*
+- [Letter: Men don’t do climate angst for one simple reason](1f0a8cda-51bb-4179-9e4a-f55f79bce085.md) · *ft*
+- [Letter: Modern films need some of punk’s honesty](2bac3611-1736-498b-9fb7-6585d29880ca.md) · *ft*
 - [Treasuries rally as investors seek shelter from AI turbulence](cf5f1209-da29-4ce1-b425-0e83818bf9ec.md) · *markets*
+- [‘We have to live with it’: Indonesia’s worst fires in years wreak havoc](10285c87-6aba-406e-b6ed-ae4a55c2356f.md) · *ft*
 - [Brazil abolishes six-day workweek in win for Lula](7f14509d-5807-4fff-b4a2-74f5429aaec2.md) · *ft*
 - [What’s at stake in the Saudi-Houthi conflict?](1fadb40f-45eb-4744-9b9b-deb12758daf7.md) · *ft*
 - [Zelenskyy doesn’t mince words about Trump](a8b8965d-0e90-4226-89ad-14ba5e6ec10a.md) · *technology*
@@ -11,46 +15,74 @@
 - [Want to guide your fortune from beyond the grave? Try a letter of wishes](5fc20343-6e2f-4230-af16-c5f3a913d3a3.md) · *ft*
 - [Neobanks beat other fintechs to profit thanks to SME lending gap](b7ddb6bf-c486-4e18-9c2b-b7a16029b3c5.md) · *markets*
 - [Fried chicken bucks UK fast-food trend](6b4a90a3-d5da-43ad-b213-8ff9879c5943.md) · *ft*
+- [Antiques dealer Agathe Derieux: ‘The spirit of Yveline’s apartment remains’](6d8bfe99-3e02-4165-a553-b788ed09605f.md) · *ft*
 - [Growth companies chase grey pound](5f998eb7-78e4-4d3c-9a3b-2306b9908ec7.md) · *ft*
 - [The gangs, the guns and the battle for Brazil](ae352ce0-06cf-4493-97e6-2881271b344f.md) · *ft*
 - [Why the people matter more than the pitch for growth companies](d20cfdec-7474-4a57-8b5f-5e90de795853.md) · *technology*
+- [At the end of a 75km dirt track, an outback idyll awaits](0d40c09c-d957-410c-bf0d-51d5142c0f4d.md) · *ft*
+- [Woman Painter credits unsung female heroes](d4c93c85-3c23-401c-ba93-7f025278895f.md) · *ft*
+- [West in nuclear fusion race with China, says UK atomic energy body](caf5bf51-11fc-4079-b49a-737f04a1acd1.md) · *ft*
+- [Great Powers: A History of Britain and Germany — a corrective to the clichés of enmity](3e97ad81-6ad4-462c-ae90-0ade838b672b.md) · *ft*
 - [Gustave Fayet’s art collection was the glory of Paris — now it dazzles again](f371949c-23af-4dcc-aff2-42bdc80d3dc6.md) · *ft*
 - [How to buy a vintage watch](cb6e4116-c536-476d-8e24-e6ceb9164806.md) · *ft*
+- [The man who would lead McKinsey](ff917929-c68e-4bf6-b77f-ee1f7d675934.md) · *ft*
 - [Investor appetite for data centre IPOs is reaching its limit](99be8a0c-dc81-4798-a55a-f8b6054fe672.md) · *lex*
+- [The world according to fish soup](54d4e3b1-5b1e-4bb1-8ba0-6ebc3afca015.md) · *ft*
 - [French debt worries spill into stocks, driving biggest underperformance since 2010](69bfdf93-cbba-477c-9fb0-5978d1d4f506.md) · *equities*
 - [Farmed salmon now being raised on chicken](8f1e2cc9-4e2a-48f0-9750-251585e345d3.md) · *markets*
 - [Oil majors face $32bn dilemma over Iran war windfall](9d70cd3f-abd3-4e40-b644-156444cec446.md) · *markets*
+- [Inheritance tax toll is mounting on UK family companies](ed713df4-92b3-45bc-9cf4-bb5c9ea72673.md) · *ft*
 - [EU carmakers go retro to fend off Chinese rivals](2174fa8e-5b5e-4b1c-9a92-7afc3b9a52c3.md) · *ft*
 - [How AI mega-rounds make life harder for VC firms](26db5bb2-9d81-4c62-aeac-c0dfef4c79e6.md) · *lex*
 - [Zelenskyy defies Trump as Ukraine resumes strikes on Russian refineries](4d79b52f-1f0d-4739-82ab-7ecfb4251326.md) · *ft*
 - [FCA plans to embrace AI to automate financial regulation](3a9364ec-6930-4877-a1a2-c053dd689760.md) · *markets*
+- [Minister promises UK private pension proposals by spring](c84ce6a3-5724-4b98-a93a-c035d607d90f.md) · *ft*
 - [Investors predict new record price for gold within two years](7761de04-7fac-4f7b-bddb-8457e425b642.md) · *markets*
+- [Credit Suisse secured $800mn from insurers in Greensill settlement](43c9d38a-652a-45df-b3be-c3dead3390f1.md) · *ft*
 - [London’s gold market enjoys the Trump effect](bbb1d399-e91c-4600-9882-ea93e1f96ac9.md) · *markets*
 - [General Atlantic’s IPO ambitions](d9353431-e9ba-4b34-a277-ab1510120ef8.md) · *markets*
+- [Transcript: Zelenskyy doesn’t mince words about Trump](3d6d81b7-6a53-4306-ab89-0e4892ba7054.md) · *ft*
 - [US inflation again set to be a crucial factor for the midterms](1a125f04-4de5-4840-a580-81ff06dc0c40.md) · *ft*
 - [Macro analysts: in aggregate, not useless](f3c93f16-28f0-4f67-a5e5-b3f6fae7bfd3.md) · *alphaville*
 - [CPI comes in hot, AI goes cold](789307ae-5109-465c-9b79-7ce71308f0d2.md) · *unhedged*
+- [UK economy defies contraction fears to grow 0.1% in August](46708b2a-0392-43f9-b378-de7117febd16.md) · *ft*
 - [FTAV’s further reading](c9ddcef8-a149-4273-a883-d6b33ef53bfa.md) · *alphaville*
 - [Chipmaker TSMC profits surge amid relentless AI demand](bf6808c6-ce2d-444f-86c9-a9b557b36a47.md) · *technology*
 - [Robot dolls, chip shortages and Apple’s soft sales](b771ff23-8f40-4b44-ad50-50cea967a171.md) · *technology*
+- [India approves biggest foreign takeover of domestic bank](bbffeec4-c491-45a3-8df9-7339ddb020e3.md) · *ft*
 - [EQT to acquire US real estate group Stockbridge](179f6911-cf9b-4fea-98e4-f635e8e8c563.md) · *markets*
+- [Are the Liberal Democrat birds angry or just disappointed?](51aa0972-4794-42bb-9204-8bb1645e4282.md) · *ft*
+- [John Healey promises to ‘stay the path’ on reducing UK deficit](246e950b-e1e5-4f12-af78-4a13433f3977.md) · *ft*
 - [CoreWeave’s bonds scream financial distress](8171ef4a-b291-4375-bc85-87bee0f8bf7b.md) · *alphaville*
 - [New ‘zero-click’ spyware hacked phones using targeted ads](b857f1ed-8af6-4d64-b059-912afee1c075.md) · *technology*
+- [Republicans fund midterms ad blitz as Democrats gain in polls](481f7865-b6bb-40b8-9ee2-7554f6914007.md) · *ft*
+- [How to host a tea ceremony – Korean style](6a5f8dce-f276-417a-b904-44d6f2390b68.md) · *ft*
+- [Macroeconomic policy must now do many things at once](825b0ed4-060e-49dd-8199-b6accc393ff1.md) · *ft*
+- [FT Globetrotter’s guide to drinking around the world](28badb9d-1eb2-4b28-aa46-fdd9fceb0662.md) · *ft*
+- [EU leaders to urge Zelenskyy to rein in criticism of Trump](fb2110b4-50d2-4ff9-9886-f7b42c5b4579.md) · *ft*
 - [Second activist pushes for sale of UK self-storage company Big Yellow](0d33f7c8-91e6-4a65-bf13-6447de9d2097.md) · *markets*
+- [Why clean energy hasn’t yet lowered your power bill](32b52320-0d9d-4757-9794-6ef09b6800a5.md) · *ft*
+- [Northern Ireland politician sentenced to 15 years in jail for child sex crimes](b320379a-dfa1-43d5-b21c-5a4b12e3e0d5.md) · *ft*
 - [Russia suspected of striking two tankers in Nato waters](f0975e34-5d18-4840-ae09-b998dd35d09e.md) · *technology*
 - [The AI Shift: Can AI help experts get their message across?](2a744ab5-e40c-49f3-a9dd-2feee4cff4d8.md) · *technology*
+- [Credit Suisse bankers lose bid to win back stripped bonuses following takeover by UBS](6607f0e4-6f99-46d1-a994-decafda46e16.md) · *ft*
+- [The housing plan for London is no plan at all](b83b0edc-0ea9-4933-a3a7-f8905137fae6.md) · *ft*
 - [Germany’s Friedrich Merz vows to fight on: ‘We are the firewall’](da781749-f146-48a7-9b5c-83911addabae.md) · *ft*
 - [Calls to scrap employer national insurance for under-25s rejected](7604138c-a7c0-485c-b5ac-d86b16590276.md) · *ft*
 - [Labour to end power-sharing with Green councils that back ‘Zionism is Racism’](c8721dd3-6744-4849-960f-6654cef1e80b.md) · *ft*
+- [Rising inflation piles pressure on US voters ahead of midterm elections](f344bdb0-7bc9-43ab-804e-88990d59091e.md) · *martin-wolf*
 - [Private equity interest endangers London float of former DS Smith business](1ca17b0c-24f3-4c54-94b9-0b0526941efe.md) · *markets*
 - [Investors dump data centre bonds as AI borrowers face ‘Darwin moment’](678bcd31-6c2a-447b-a68c-ce6dec220bbc.md) · *markets*
 - [Tokenomics: smart strategies to deal with the costs of AI and infrastructure](3effd703-591f-43c5-828e-dd11839653eb.md) · *technology*
 - [The future energy mix](d3a07d72-0f99-40b6-a1ad-97ecc91af81f.md) · *markets*
+- [France and Germany to allow UK to join EU car policy if it aligns on China tariffs](f8e99974-9f18-4141-ac4a-1f072b7ebb24.md) · *ft*
 - [Thames Water’s senior creditors near deal with rivals to avoid court challenge](cbfd494d-cc11-4162-8618-77cc2caa806b.md) · *ft*
 - [Anglo American chief says tech giants show ‘deep interest’ in mining stakes](15d18ed4-543d-4004-ae38-f429a118daab.md) · *markets*
 - [Monte dei Paschi should try the ‘just say maybe’ bid defence](33aca8da-f22c-41e5-8255-289ae7d58ee7.md) · *lex*
+- [Case 137 film review — timely tale of Paris riots and police brutality](2089b3c0-00f6-4777-a6d8-592dfb432999.md) · *ft*
 - [NAZA film review — Israeli accounts of assault on Gaza make brutally hard viewing](f624d88b-2fca-44ca-a2e2-242430cfa207.md) · *ft*
 - [777 Partners’ Josh Wander pleads guilty to fraud charges](0a436452-c1a1-492a-b5be-92848ed5e6e7.md) · *ft*
+- [Hold philanthropists accountable when their projects fail](fff4d860-5652-427a-b99d-19ce370d2dc3.md) · *ft*
 - [Mercuria adds first copper to US Project Vault stockpile](37d24217-acd8-4f84-a298-4f1ccc359a27.md) · *markets*
 - [In AI-dominated markets, LatAm debt is a diversifier](086b7a80-acdd-48d2-bd5c-a04bad812264.md) · *markets*
 - [What happens when AI can read our minds?](45ea3dd0-080d-49a2-86e9-df0148929bf4.md) · *technology*

@@ -1,6 +1,6 @@
 # 2026-08-07
 
-76 articles · [August 2026](../README.md)
+88 articles · [August 2026](../README.md)
 
 - [US euro sale to prop up yen blindsided ECB](d9922d0b-51a0-48be-811b-42e08f90985a.md) · *markets*
 - [Letter: Age gives you the licence to say what you don’t like](3b8abb04-c721-4925-84e4-1a6f642ad771.md) · *ft*
@@ -8,16 +8,21 @@
 - [Letter: It’s not just the number of non-doms who quit Britain](334f1026-0446-444f-987b-3913f4e41fb4.md) · *ft*
 - [Letter: Who underwrites the risk when AI agents go rogue?](2903d437-061c-46a5-b54b-702ab0029412.md) · *ft*
 - [Letter: Expect a hybrid world in capital markets in the future](2d8ceea7-0de6-48a3-8972-c3c581fd00ba.md) · *ft*
+- [Letter: EU carbon pricing rules need to cover all aviation emissions](48688123-662d-477f-b880-a7a1e5976514.md) · *ft*
 - [Why Narendra Modi’s economic model is not working for India’s youth](8ada381f-e1ff-4f29-9468-1edb138c5cc9.md) · *ft*
 - [Airtel to list its $10bn Africa finance business in London](3029a861-8d61-4939-a49d-2b4c05dab64b.md) · *ft*
 - [Meta told to pay nearly $1bn penalty over social media harm to children](fa86a2be-bef5-413e-83de-a925330a0fb0.md) · *technology*
 - [China’s exports jump almost a quarter in July](c5bdfb1e-6dd5-423a-b89d-b37fc687e4e3.md) · *ft*
+- [Crude retreats but fuel prices stay high](3cc7771b-4e79-4027-8d1a-e62bdafdf95c.md) · *ft*
 - [How to break China’s chokehold on rare earths](9c2304a5-a027-4819-8bc3-02118748d692.md) · *ft*
+- [Rome airport aims to expand before 2033 anniversary of Christ’s death](f9c5de60-7639-42de-bb65-ad0d48bae771.md) · *ft*
 - [El Niño threatens to disrupt the world’s most-traded commodities](7c35f5dd-7c40-4748-a103-f47ab44c858d.md) · *markets*
 - [The Argentine ranch where tech CEOs plan to ride out the apocalypse](0e9c3c2e-1d67-4b70-981b-73bcdf409a6c.md) · *ft*
 - [The serenity of an Italian masterpiece](8445fbb7-ee84-4521-8b47-e1f266583423.md) · *ft*
 - [UK’s ‘staycation’ summer fails to lift hotel profits as costs climb](e9d4cabe-b95f-41da-9159-322e4ccbd6db.md) · *ft*
 - [‘Post-Black’ artists embrace mystery over manifestos](a44deb67-80ce-4f1c-aaeb-c5466a4e0571.md) · *ft*
+- [Six chic craft retreats around the world](d5060bda-587d-41d3-8f63-d38017ced10a.md) · *ft*
+- [Starlink mobile threat has been exaggerated, says T-Mobile CEO](5d6b7dcf-fe0e-4cb1-ad1d-0157407296cc.md) · *ft*
 - [Gulf’s ‘Little Sparta’ takes on the oil world](1cc700ca-730a-4138-a1a3-f69defa62945.md) · *markets*
 - [Billionaire’s financial data group Ion chased by landlords for overdue rent](cef4e506-00c1-4892-bedd-9bf1489a7014.md) · *markets*
 - [The Ghost of the Mountains — the deadly but vulnerable snow leopard](1665185e-d685-4f73-bc57-25467495fa72.md) · *ft*
@@ -32,6 +37,7 @@
 - [Britain’s incoming CEOs enjoy the ‘new boss bounce’](4a99c7bd-6da4-4a07-915b-e0e889e8c73d.md) · *lex*
 - [Big Law’s new private equity era](9387ed2c-837a-4ea1-8d5f-180513292c9a.md) · *markets*
 - [Transcript: Crude retreats but fuel prices stay high](eba9a82b-7474-43d9-adaa-a34cf68ca80f.md) · *ft*
+- [Revisiting our estimates for Japan’s neutral rate](6bbddd45-5f39-4140-8218-66b66b7d08a6.md) · *ft*
 - [Transcript: How to break China’s chokehold on rare earths](44cf30de-0b2c-40a9-9c89-ec49f2b5ce1a.md) · *ft*
 - [ByteDance targets mega AI model nearing Anthropic’s Mythos](9b8383b1-a28d-4940-8c4e-2f0cd21556ef.md) · *technology*
 - [FTAV’s further reading](ade0df5d-c341-4d3a-b1d0-a4bee09dd2fc.md) · *alphaville*
@@ -40,16 +46,20 @@
 - [Atlassian shakes off ‘SaaSpocalypse’ as chief vows to spend $250mn buying shares](78c3db17-89f1-4bd4-b7c6-86c0495ba3c2.md) · *technology*
 - [Can the Polestar 3 save you from hay fever?](5944d6be-3c84-440b-9a04-e1b549ae99bf.md) · *technology*
 - [What to pack for an all-action weekend](cce4ef39-184c-4ae1-b8f8-d9f34f7a097a.md) · *ft*
+- [Wildfires, droughts and heat — is this summer our new normal? You asked, we answered](538b3457-4bef-4012-89b9-3c068b900e6e.md) · *ft*
 - [DR Congo launches probe into uranium-contaminated cobalt exports](7c028aa0-cb64-4f71-9605-f63b83df7af4.md) · *markets*
 - [Can AI improve my parenting?](33502017-0f4f-4761-a8f3-5d23d10db233.md) · *technology*
+- [The Manchester roots of Andy Burnham’s skills revolution](c01d3ee6-9755-43e5-94e8-b1221a39558e.md) · *ft*
 - [Watchdog moves to stop Aldi and Lidl blocking rival UK store openings](9d9e8f82-1626-429c-9434-a8540ca2ed64.md) · *ft*
 - [Rare earth access: still a thing](2e00d86e-27bf-4c16-9f5a-64acf8967763.md) · *alphaville*
 - [MFS collapse prompts UK watchdog to crack down on financial crime](0edbd013-dc35-494b-b7e7-9a745af01c9d.md) · *markets*
+- [Britain curbs power exports to Europe to preserve supplies](122c7788-8f8b-4f42-bc42-119a49396f91.md) · *ft*
 - [The cockroach rebellion in India](7970c4db-f229-4837-8273-c4fd238e40db.md) · *ft*
 - [Binary Puzzle Number 121](1f3c1129-ea40-42b0-be20-a78a3aa30fc4.md) · *ft*
 - [UK shares: hotter than below decks in a heatwave](dabdeae3-9855-484b-9369-e74176352107.md) · *equities*
 - [Word Circle Number 121](611899a9-fb1a-4918-8876-22f479423832.md) · *ft*
 - [Mini Crossword Number 121](94464e3a-436d-44a4-adf4-373a59f06e51.md) · *ft*
+- [Stop feeding my cat!](53a1d205-ca31-48fe-a535-86bf4a7ca5b7.md) · *ft*
 - [Exxon nears peak impunity on climate obligations](6afa0d5c-d252-4644-822f-44514576148e.md) · *markets*
 - [Saudi Arabia, Turkey and Pakistan sign defence pact in Mecca](a988ae61-a218-4872-a4d7-a3061c6ca7ab.md) · *ft*
 - [Chinese artist Cao Fei: ‘It’s all about dealing with the human condition’](04e505db-c0de-4549-aaea-a8517b6fa195.md) · *ft*
@@ -67,12 +77,14 @@
 - [Mixed July payrolls report takes pressure off the Fed to tighten](dba784cb-a197-4576-b533-597d5eb12a51.md) · *ft*
 - [Cambridge university to review appointments process after Jason Arday affair](0fd301d9-7e47-46ff-89b9-b666a8a1c148.md) · *ft*
 - [FTAV Friday chart quiz](2b9f249a-53f1-4755-88ec-3e316d3c965d.md) · *alphaville*
+- [Transcript: Will Farage’s gamble pay off?](5189d7f1-fb37-409a-b3f9-39ad9cbe54a2.md) · *ft*
 - [Taming AI’s wild frontier](822f8902-1808-469f-97e0-634c552a7aa4.md) · *ft-view*
 - [Stockpickers: XP Power, Intertek, Clarkson](daa12453-278d-4353-8db5-e9a56fec35f8.md) · *ft*
 - [Directors’ Deals: Man Group’s finance chief divests even as assets swell](145df661-bee4-4242-8671-75e1268b3676.md) · *ft*
 - [Jeanine Pirro, Trump’s legal crusader, goes off script](f9804df6-2380-495a-9981-007d95c7dad6.md) · *ft*
 - [Passing the Clarity Act on digital assets is a matter of national security](8b61001e-6d7c-4ca9-8c4b-853b4555f318.md) · *markets*
 - [Donald Trump revives threat to sack Federal Reserve governor Lisa Cook](0012c7c9-fb31-4c90-a2e7-e65bd4629b22.md) · *ft*
+- [Burnham’s UK tour to focus on cutting cost of living and helping high streets](cf508e70-5bc2-495e-8b9b-21f15e60ad58.md) · *ft*
 - [Reform UK’s Nigel Farage and Richard Tice sue NCA over alleged banking leaks](1973ce2a-1afc-4333-963b-34eeda07233a.md) · *ft*
 - [Spain reinstates border controls on Italy as tensions rise over migrants](f3050d94-6b78-4cf2-8b07-cf8903aacc7f.md) · *ft*
 - [FT Crossword: Number 18,447](d0a1a73e-a77f-453d-a6c4-63d2c8cd342f.md) · *ft*

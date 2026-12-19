@@ -1,24 +1,41 @@
 # 2026-09-04
 
-86 articles · [September 2026](../README.md)
+140 articles · [September 2026](../README.md)
 
 - [Trump adding a helipad to his White House renovations](98c21d71-1a91-4502-870a-f8d9e3147d1f.md) · *ft*
 - [Letter: Bald men fighting over a comb. What an apt image](e0d2da68-d898-4f6c-a729-829bea4463ba.md) · *ft*
+- [Letter: AI may become hard for any one country to control](808f1faa-785f-43a4-a733-187d2e5b2d4d.md) · *ft*
+- [Letter: Frustrations of the graduate job applicant](df438db4-da69-42b2-9ab5-2dbf74ced6bd.md) · *ft*
 - [Letter: Should it rebrand itself as ‘Just Stop Importing Oil’?](b9ac121f-c992-42ee-a686-0d9bfb718367.md) · *ft*
 - [Letter: The ‘rare earth’ I took home from Antarctica](774ac46c-3ab3-48c2-a473-17d4c5981886.md) · *ft*
 - [Letter: Big Four networks face greatest threat since Arthur Andersen](d1c2a36e-8071-4921-8966-ee8a1476e859.md) · *ft*
 - [Indian diaspora comes through with dollars](96be9e00-0409-48b8-a7aa-97614058f799.md) · *markets*
+- [Pig kidneys successfully transplanted into humans](e9548ff5-3b59-4d69-be26-5882e2c4a716.md) · *ft*
+- [American West triggers spirit of adventure for jewellery designers](af132a68-b048-4f8e-b5ed-c44ed5e1b5a5.md) · *ft*
 - [Precious stone scarcity squeezes market for alternatives](e3bf2e72-05a4-4be9-98c5-666eae78cae1.md) · *ft*
+- [Jewelled handbags move beyond the red carpet](8ca310e2-c3cb-4785-97ff-2732d9ab3937.md) · *ft*
 - [Manchester makers shine a light on regional craft heritage](4e418d04-1ea2-4818-8bff-5d57d52c4984.md) · *ft*
+- [Ring watches become sign of vintage-focused times](d08050d2-6e03-4ea7-b312-443ba2d44214.md) · *ft*
 - [Designers latch on to low-fi looks of the 1990s](22dbb09c-90f2-4765-bfcb-bbf01b71d975.md) · *ft*
 - [The Riviera set: the local makers carving a niche on the Côte d’Azur](97d0bec3-2236-4728-b151-a5f6b2e1ef7d.md) · *ft*
+- [Susannah King: the jeweller mixing TikTok and tradition](50ed5854-85c6-488e-a879-c9dd1b32912c.md) · *ft*
 - [X hits the spot: jewellery collaborations come of age](e26afad0-ee23-4d49-b49f-1d8c02ece88d.md) · *ft*
+- [High-end boom masks Swiss watch industry polarisation](b09e3b06-6d0b-4e47-b7a2-a71ec5767836.md) · *ft*
+- [Deconstructed watch: Richard Mille RM 64-01 Tourbillon Colnago](26bbaa80-ac98-41af-b147-38129cd5bdff.md) · *ft*
+- [Transcript: Dear Brits, please save more](4e190941-1bcf-4854-a74b-033c1e5e0cbc.md) · *ft*
 - [Australian property developer collapse ripples into private credit markets](26b050eb-2b32-4d89-b847-4464ada5ff03.md) · *markets*
 - [Memory chip mania isn’t going away, with Dan Kim](d4164a3c-3ae1-46ba-912a-d6fccbc619d7.md) · *technology*
 - [EU to shore up Arctic ties with fresh Greenland funding](f8b57972-05a0-4566-9f3c-92b9558b33b0.md) · *ft*
+- [Face to face with ancient Egypt](aab34bb1-1361-4b4a-8f09-c1f5b567ca7f.md) · *ft*
 - [Ferrari’s new boutique is a brand extension too far](cf57d88b-e365-4d15-872d-38a62ce88bef.md) · *ft*
 - [How to help scorched plants rebound](164019f1-d1b0-4789-9408-ca135c6d18c4.md) · *ft*
 - [What a catch! Fish-themed decor for the home](bf412d19-e058-4f40-9c39-db54d1830aac.md) · *ft*
+- [Minnie Evans in full bloom](7d25f8aa-8734-4500-a222-57b53624a21e.md) · *ft*
+- [Can e-bike companies control their rogue riders?](239df019-16a0-4c0c-9a38-87f48b2611ed.md) · *ft*
+- [Emma Cline on Switzy — ‘How would you survive those days, knowing what’s coming?’](8a5aaf24-00aa-4677-ade0-592fa9fce771.md) · *ft*
+- [Artist Jenny Walton’s guide to vintage shopping in Milan](56bdef54-4021-41a6-a46f-1553f3db97af.md) · *ft*
+- [The Texas experiment](fff531fc-988c-4016-9b5b-25f2274f4d47.md) · *ft*
+- [Adéla’s debut album Prima makes her the new pop star to know](326e3683-a363-403a-bc01-4aef7fb82d69.md) · *ft*
 - [Trump-linked companies race to secure deals for Venezuela’s oil](939e55ad-1d5c-45cf-995d-1db6754c8f6b.md) · *markets*
 - [America must learn AI lessons from Astro Boy](68751904-522a-41cc-85e0-08015fe75059.md) · *gillian-tett*
 - [Chime is a winner when consumer finance goes K-shaped](23489956-0f0a-4ffd-a73b-3f541964aa78.md) · *markets*
@@ -27,6 +44,7 @@
 - [Anthropic’s $2tn IPO puts powerful external trustees in spotlight](9536c7b9-c600-48ec-8fe2-453b0ca187e9.md) · *technology*
 - [Why the US and Iran keep escalating](f8b2e4ad-6af2-4cf5-aae2-d1d359b31fa4.md) · *markets*
 - [Manager of Norway’s $2tn oil fund proposes slashing US Treasury holdings](ecc15aa6-6e7b-409d-8753-2fb6aadd0592.md) · *markets*
+- [Giorgia Meloni celebrates Italy’s longest-serving government since 1945](0c1d2ab0-3f3d-468e-92d5-218ddc23d885.md) · *ft*
 - [Spain pushes for EU oil and gas tax to pay for climate change response](86da564e-aec7-4d53-b7b8-93bbdd240061.md) · *markets*
 - [The university degree is losing its lustre](54cf40cd-149f-40db-b603-21aecd5f66ec.md) · *ft*
 - [UK is failing to capitalise on Brexit, says top Trump trade official](0d2beac3-ef62-4cbf-959e-b5c6b9703081.md) · *ft*
@@ -36,55 +54,91 @@
 - [Transcript: Memory chip mania isn’t going away, with Dan Kim](a467f40b-6ead-4439-b581-137a411ca5af.md) · *ft*
 - [Luckin Coffee killed our lunch spot. Here’s what that says about geopolitics](0ace3335-e3c9-4b75-ae02-0d4655885990.md) · *alphaville*
 - [FTAV’s further reading](f9a17854-f0fa-4487-9591-55f8a9112097.md) · *alphaville*
+- [Europe struggling to re-arm by 2030 as capitals squander arms spending surge](1686eba7-7b27-44a7-a376-0e9e04105777.md) · *ft*
 - [More stock ownership, weaker monetary policy?](ed41bea0-4b8d-47dc-9989-018bd85e52fd.md) · *unhedged*
 - [Top Reform UK advisers step down after donor sting](70cf4c1e-324f-4b85-b685-f37ba232d532.md) · *ft*
 - [Air India set for $1bn cash boost amid Singapore opposition over capital calls](1099d3ef-1369-4555-ab1b-dc3cef2f0e49.md) · *ft*
 - [Latest allegations make Reform look ridiculous](d5b33ff5-9aad-4b9a-a7bc-3eff956e7f15.md) · *ft*
+- [22 ways to wear polka dots](a5a233bc-1391-4863-a80e-b30356cd5e1a.md) · *ft*
+- [Paul Smith at 80](d2d44e3e-f50f-40da-bd83-5c2ebcd323a0.md) · *ft*
 - [South Korea weighs Strait of Hormuz deployment as US pressure mounts](dea30dd4-7102-4931-834a-ac0cac28c5ec.md) · *ft*
+- [Fox News presenter and Trump ally Maria Bartiromo departs after 12 years](c3e515b8-2207-4bf2-8a85-d5bce0d6f9df.md) · *ft*
 - [FTAV’s Friday charts quiz](3db791d0-ccab-4aca-a83b-da31563a15af.md) · *alphaville*
 - [Will the ‘glassholes’ finally win?](ec738381-d364-4da3-8173-471d7f3b57b4.md) · *technology*
 - [François Halard talks taste](e5abfc11-abc1-45e6-85a3-ed9ab967ea05.md) · *ft*
 - [The missing $580,000 that could bring down South Africa’s president](0df60d9c-00ee-488d-a116-718b36d5d24c.md) · *ft*
 - [The best new tech for pets](2dc0ae51-5c3c-4076-906f-24736c9abb98.md) · *technology*
+- [Chicago: the ultimate insider addresses](630b8e10-38e0-400a-a4b5-1f92ca89ee99.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](1428af68-ba31-4f5c-9713-3d3f09895f22.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](18225c25-b225-4f31-a896-3f246aa45943.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](230b72d0-b863-4b54-a7e9-d12f0286a84c.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](231a6880-5771-4c81-b643-41be2e623547.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](258ac268-137a-47b4-bdf8-458ae7ef76af.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](306221f3-9476-4faa-b122-af955ff56192.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](3926c6a1-0573-486c-8ae2-5cb886efb56f.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](3a0db6e1-be7d-4bff-9052-9052e20b1331.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](3ac6c225-0f8b-4392-8f20-bc2a8b351639.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](408ba0cf-8554-4860-a044-d88a0f910aa7.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](4b60ba59-7be7-4601-8b76-3e774869ce65.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](5c982820-01c8-415b-8c94-fe2d68b15f87.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](6c3a0346-afcf-4605-892c-5dab39a69144.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](71bdb707-06e7-4bb6-b9fa-95b7e25d44b1.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](858257dc-5700-45e1-8f1b-780eff3dd983.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](866f749a-1165-4abf-8017-949dcb03cf35.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](880555c4-a525-4efa-8414-014108aea6b6.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](883d9b9d-6c1a-44fc-80f8-ea6004624e7d.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](88a45dc8-4824-45d8-a309-216224f17d61.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](8c64cf4e-2cd9-4403-b3f5-01bcd2438cfb.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](92850298-04e2-4838-9aa0-2036063b57ba.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](92be7f78-df54-44b3-adc5-870b7177f502.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](d7609663-c98a-492f-8184-bb6c12b57235.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](e252a325-8ee2-43d1-b2f5-002732210395.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](f72040d6-b500-44b9-8cb5-127a4f92e92e.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](f961c28b-fd85-4e1a-8e69-b55098982e52.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](fe557754-fd2b-42b9-830c-a1ba44f6d1cd.md) · *ft*
+- [Mini Crossword Number 125](aaae3205-fb37-40db-826b-9aaec87e995a.md) · *ft*
+- [Binary Puzzle Number 125](9d48622c-b550-44fe-8d63-93269c5bfb6a.md) · *ft*
 - [Fear not the bond market skinny dippers](3a232341-a470-4270-84a7-5c0e5782db3b.md) · *markets*
+- [Word Circle Number 125](d128d22d-1fa1-4906-883e-5cfc026a8298.md) · *ft*
 - [UK set to approve Jackdaw gasfield within weeks](27f62928-927e-4ac3-94e1-4f25310b6ae4.md) · *markets*
 - [EQT strikes $2bn deal for insurance broker McGill](29655cf5-bf44-4e99-8f26-208f4c44af84.md) · *markets*
 - [Donald Trump’s Iran war sends US diesel prices to record high](aa71ca9a-b64f-41b6-8e6f-00ce03a47553.md) · *markets*
+- [Kirill Petrenko’s Berlin Philharmonic glows at the BBC Proms — review](3e382696-2629-4a69-a4e7-6d13e4efa5ce.md) · *ft*
+- [Former Afghan president Hamid Karzai: ‘We need a country for everyone’](723a3a36-3797-4c54-bddf-074d088a10d6.md) · *ft*
 - [Katayama becomes Japan’s vital link between Bessent, Takaichi and markets](d8f53899-5aaa-4b5d-9b3b-5e2d4775a3aa.md) · *markets*
 - [FT Weekend Quiz: Kylie Minogue, Virginia Woolf’s sister and Elizabeth Jagger](d358220d-93c1-4260-88e5-69c5531ec7ce.md) · *ft*
 - [FT Weekend Quiz solutions](a5e40cdc-cb76-4481-ab54-5dc6adcd143f.md) · *ft*
 - [FT Weekend Magazine Crossword Number 809](66c49f30-c27d-4450-9e6c-c6b8cc18c856.md) · *ft*
 - [Did you go anywhere nice?](ad489d9b-b405-44c8-b645-50baf1270957.md) · *ft*
+- [Did you go anywhere nice?: solution](29e7e5ab-0748-45e3-8c0a-4374c196bfd5.md) · *ft*
 - [US economy smashes forecast with 162,000 jobs added in August](a7ce8b2f-98f5-4e96-afa0-ccf4dceef8bd.md) · *ft*
+- [Burnham vs Badenoch: Commons showdown](5f9e4984-e5ec-4baa-928d-7c7772277f92.md) · *ft*
 - [Markey, Massachusetts and the limits of generational politics](05d66e73-481f-40df-bf38-35ea73f61aee.md) · *ft*
+- [Andrew Bailey warns of populist threat to central bank independence](a6be8465-63ea-4c5f-8a3e-b46cd5475c7e.md) · *ft*
+- [Strong August US payrolls report bolsters odds of September rate rise](546c8b24-a1d6-46f1-a57f-62491c248487.md) · *ft*
+- [Pragmatism should define Burnham’s approach to business](c1d3bf1b-6a56-4271-ad33-d9279354f083.md) · *ft*
 - [Venezuela’s jumbo oil deal does little to appease its creditors](f84c4053-3e14-4666-9543-7e958a1dadb2.md) · *markets*
 - [Are credit rating agencies getting fed up with hyperscalers?](623c286b-c973-4488-83f3-97e9016e85f6.md) · *alphaville*
 - [Oliver Blume’s VW jobs victory leaves power questions untouched](6662ffd4-13f6-453c-8e5a-365c4948b585.md) · *ft*
+- [Labour working](60db19ee-ac1f-4b89-9c82-2212e3402aa3.md) · *ft*
 - [Russian drone strikes Ukraine’s security service headquarters](51270bb6-225c-4270-ae4e-fe063dfd2a33.md) · *technology*
+- [Bracing truths and terrific performances in topical tale The Story — review](ce137235-1a5a-4eef-b82a-d6f9e7f6a244.md) · *ft*
+- [Directors’ Deals: Lloyds’ CFO banks £10mn through share sales](5fa0b726-e45a-4dbd-86e6-397fdec9d5ca.md) · *ft*
 - [Stockpickers: TT Electronics, Grafton, M&G](87a5e3b3-c042-4a49-b225-ec1e2ba2a2ff.md) · *ft*
 - [Why Berkshire Hathaway might be an active hedge](af5b1fd3-194d-4aed-b1ef-0bf662170952.md) · *equities*
 - [John Ternus, Apple’s new ‘wicked calm’ CEO](7347b9fc-ba63-48fb-b06d-b9fe5e9b046a.md) · *technology*
+- [Prosecutors seize €65mn from McKinsey in French tax fraud probe](f8d6ef71-5c26-49c6-8b9b-dbe3eef85c2f.md) · *ft*
+- [‘Clear’ breaches of rules by Reform UK pollster, says industry body](89d8bb57-0e59-437e-a25d-d6556dcb42b0.md) · *ft*
 - [Maybe Northampton *is* an emerging market](be1cecbc-099a-4ab4-ac48-01f966b4c159.md) · *alphaville*
 - [Nigel Farage’s pile of financing scandals](27746b9a-de02-4a83-830a-11cd4b1b1fe4.md) · *ft-view*
 - [Nigel Farage’s merry band used to enjoy conference. Not this year](7de897f0-a393-47f3-84ce-27aa64a67f07.md) · *ft*
 - [Nigel Farage insists Reform has ‘broken no law’ after key advisers step down](5c4f86d2-411f-4b3b-9926-d27432ffc290.md) · *ft*
 - [Anthropic close to awarding Morgan Stanley and Goldman Sachs top roles in $2tn IPO](3c9d0a82-643b-44ef-96a0-74a00e3c72ba.md) · *markets*
 - [John Healey puts Britain on notice for tough Budget in ‘more dangerous world’](6d43b599-3d7c-471c-88c2-0f056475a840.md) · *ft*
+- [Maga’s favourite combat sport takes off in China](966cbb76-93a1-4215-a610-cea5709f3d6a.md) · *ft*
 - [‘There’s a desire to see steadiness’: Healey sounds pro-business note as he talks up growth](96a69838-e43b-42a0-b30d-4cc7a07b61d8.md) · *ft*
 - [Donald Trump vows to open Maga Inc’s $400mn war chest after Republican pressure](e2524b81-a089-4022-869c-1fa54da24285.md) · *ft*
 - [Transcript: Burnham vs Badenoch — Commons showdown](0da3afea-93ea-4096-b940-9498bc555da8.md) · *ft*
 - [FT Crossword: Polymath number 1,403](2b0d4002-81cf-4f8d-ac34-fd7e1b5cdad1.md) · *ft*
+- [FT Crossword: Number 18,472](047f93e6-4587-4c15-afe9-4ee9a2fcd264.md) · *ft*
 - [Reform in hot water … again](298476d0-c280-4804-bcb1-14192f06c1e1.md) · *ft*

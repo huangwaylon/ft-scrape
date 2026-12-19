@@ -1,56 +1,118 @@
 # 2026-11-04
 
-52 articles · [November 2026](../README.md)
+114 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,523](310840e5-5eac-4548-a87a-aea3e1af0d92.md) · *ft*
+- [Letter: What Amazon signalled with its depreciation move](2c0bfeba-43c9-4896-848b-7acfad51462b.md) · *ft*
+- [Letter: Where Cassandra has as much claim as Plato](5b8749d0-7b2b-4bd7-ab53-0171c1131ce0.md) · *ft*
 - [Letter: A basketball-playing robot is ‘pure anthropomorphism’](bed8139d-8625-43b4-b108-4554b72dabf5.md) · *ft*
+- [Letter: Ireland’s real economic strength is its capacity for reinvention](56744f0b-767d-4c86-9960-9d59a240f15f.md) · *ft*
 - [Cricket Australia chief defends controversial sale plan](a03d241a-5e93-41ae-b019-50879c6d1ad9.md) · *markets*
 - [Crisis widens at top platinum refiner as probe exposes metal test manipulation](97ce0d59-0d82-4f22-8ac1-d1b299c5b9d7.md) · *markets*
 - [US stocks post best day since August after Democrats sweep midterms](a0b18705-3bd8-4886-992c-b6062fdec6ea.md) · *equities*
 - [France’s colonial battle to control African money](a0ae40d5-05d0-4248-97e6-0197128aa88d.md) · *gillian-tett*
 - [Behind Musk and Zuckerberg’s decade-long efforts to repel investor lawsuits](e8d40d03-4d86-46ca-aab5-68f7ea69f364.md) · *technology*
+- [Could our daughter’s boyfriend claim a share in her flat?](f902e954-6d0c-43c4-9a19-9e10ac3ecfe2.md) · *ft*
 - [Qatar set to become world’s biggest buyer of US LNG](88e46724-0bd4-451a-b02b-f5709c9771b7.md) · *markets*
 - [Oracle cancels $7bn Tencent AI deal under Trump pressure](c5a6a738-cd78-4a8e-a814-57a7473ebb9c.md) · *technology*
+- [From Ponzi to Fonzi: the $20bn fraud scandal rocking Turkey](bd3a7cd8-f82b-45da-ba5c-eccb408fa5fc.md) · *ft*
 - [Is the ‘Brooklyn of Seoul’ in danger of becoming a victim of its own success?](98c0f7eb-c1c5-4e98-8319-17dec5783367.md) · *ft*
+- [The Buffy effect: meet the creators sourcing outfits from ’90s hit TV shows](63adad40-bd10-4f42-a393-cfc5837a923d.md) · *ft*
+- [The Ronald Lauder legacy](5437c547-0617-4c63-a32d-6ec70433a2ba.md) · *ft*
+- [Britain’s population boom is ending](df7a8689-363c-4f1d-bb94-d1f6162c52fa.md) · *ft*
 - [Accenture accused of publishing AI paper littered with AI hallucinations](874e3f05-0be3-4a2d-b2a2-7b5823441794.md) · *technology*
 - [AI cyber breach of a bank is a matter of when, not if](41f0e298-42f9-4bb5-8a48-090db4d493ef.md) · *markets*
 - [Smarter savers pose a challenge to the UK’s big banks](e1d21f92-ef86-4bec-bc6f-05a179c5e6d9.md) · *lex*
+- [Tall Tales and Murder TV review — a fun, foul-mouthed, century-hopping Irish noir](20bd6138-f86f-4b42-94f1-8dbfe2d3dbe2.md) · *ft*
+- [Charleston plots a £15mn endowment campaign amid a Bloomsbury revival](2edb9cf6-8b84-4711-837f-56f4928bd83f.md) · *ft*
 - [Three Honey & Co recipes from the olive groves of Greece to the kitchen table](69519715-77b2-4440-86e1-b2355e925629.md) · *ft*
 - [Are we ready for an AI bust?](b954b99c-b71e-4334-9789-18e2b69de76d.md) · *markets*
 - [How audacious London debt trader Hamza Lemssouguer came unstuck](29c178c1-2960-4670-b510-f90b4b559903.md) · *markets*
 - [Honking hippos and windy walruses — the best new environment books](5f494e0c-fcb3-4591-bc8b-bcd2227cd391.md) · *ft*
+- [Top ICC official urges Europe to shield court from US sanctions](4e02a663-9e21-4464-866d-0287ede02cc1.md) · *ft*
 - [The golden age of cheap European flights was good while it lasted](f0256578-1a7b-41c3-8cca-f3384983b2f2.md) · *lex*
+- [The views of the frontrunners to succeed Lagarde at the ECB](cd2c9cef-1ad6-4aa5-ab3f-bffdf7175593.md) · *ft*
 - [James Talarico’s historic Texas Senate victory deals blow to Elon Musk](b2d07a1f-dfa6-449b-a598-1db51951d6f6.md) · *ft*
+- [Transcript: France’s colonial battle to control African money](b9f9fe66-7b60-40e6-a8a3-849e26b52110.md) · *gillian-tett*
 - [How demographics can distort economic narratives — redux](6cf35b70-480b-4316-b7fd-22cdabeb5a05.md) · *alphaville*
 - [FTAV’s further reading](72d78dcd-b6fd-4dc1-b7a4-e7be3af28b9b.md) · *alphaville*
 - [Seriously, stop worrying about market concentration](ddc15117-2e67-429c-8c47-233121ee1587.md) · *unhedged*
+- [Americans deliver stunning rebuke to Donald Trump as blue wave sweeps country](b1eb9500-612a-4bb0-bdc3-0311cfc0ec99.md) · *ft*
 - [Democratic governors elected on promises to stop data centre building](badd6af9-88b7-47b7-b1c2-067814e70fb5.md) · *technology*
+- [Combustion engine not dead in China, says BMW as profits slide](ae311844-83e5-4612-8fa3-4c86f4c53b0e.md) · *ft*
+- [America’s ‘blue wave’: five takeaways from the midterm results](2bfbe464-f070-44bb-a761-fecad1cde4d4.md) · *ft*
+- [Analysis: The great humbling of Donald Trump](862ca6ad-2781-4117-8799-3205bbdbc5ea.md) · *ft*
+- [Novo sales boosted by Wegovy weight-loss pill](6dbbb7d2-54d2-4bad-adf8-3db5b757488b.md) · *ft*
+- [Who are the new faces in the US Senate?](d808855c-7157-4f63-b511-943fd3714e34.md) · *ft*
+- [Giving 16-year-olds the vote is only half the job](094b6bda-4d0e-4968-919e-62d25b2246dc.md) · *ft*
 - [Copper and conflict trigger profit surge for Buffett-backed Japanese commodity traders](656f10c4-26ec-430e-adfa-dcadf0dd61ff.md) · *markets*
 - [Ahold Delhaize cuts profit forecast after cyber attack](c65eb5ae-0d16-4786-a8db-9db28d1791d7.md) · *technology*
+- [Gibson Dunn in talks to hire 120 lawyers from Weil as firm dissolves](29522c80-74f7-4f78-b699-39b761d1c081.md) · *ft*
+- [Europe hails Democrats’ US midterm victory as a rebuke of Trumpism](97070d8f-ce2d-4873-8c70-cc8338f7ce1c.md) · *ft*
 - [Republicans turn on each other after disastrous midterms](83a46027-3cde-41fa-8c55-405f40c6fa82.md) · *ft*
 - [Anthropic is an opportunity to rethink IPO rules](5083bad9-2a6e-4dc8-9627-1d41f9aa5b5b.md) · *markets*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](01f2aba6-2c6d-44c2-b05f-62502aed05e9.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](04a23d7c-0c54-4276-bf17-85a4078e47cc.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](083b40a4-c4a3-4cee-b0f4-3b1b89616bcf.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](0b543188-2735-44b2-99cd-b46463785071.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](184d3593-3d6a-4a4e-9672-1ccf20e68bf7.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](1997cd82-0f07-4ce7-9542-23acdf3702a7.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](20c148ff-2395-49f0-8bfd-dfd5521aa261.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](295dae07-9b88-4000-8880-1be963565eee.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](2f38ecf4-6a06-43de-940e-317115a7e1ea.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](312af85c-2ab0-4111-a9ba-cf413a3c119f.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](3725c849-f9a5-46e5-9636-a39cb165c0ac.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](397fdac7-ebed-48ee-8417-a28a3468dc31.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](42fdb9b9-b108-4b82-98f4-d858d176d692.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](441acfc5-e561-4310-9489-f11887e2a202.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](4be94703-5697-4e56-8e2f-ca6d5f60ff35.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](5a7e8fc4-bf8e-4a3c-b02c-f9b11310944b.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](75db6bf7-be10-4e74-b0cd-a914286ca42e.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](762793cb-af7e-48f4-b165-062995a77411.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](816572e7-3895-4f94-a801-6084fd1d623e.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](84ee45d8-6149-4c20-beec-f3521f3cc810.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](880f5dbf-af66-41a0-a5a3-c0110972e4cd.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](8cddb031-952b-4b81-9c0d-e3b558785aa1.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](8de4692f-199b-42b1-9afe-3923b046fe2f.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](8e608dd2-d459-4d42-9e34-8c8e561d1b01.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](a0e2c15b-13d4-43fe-9edb-89e5f61f14b9.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](b2c06d07-24e1-4450-bed1-9637818b9419.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](b8d1b29e-4966-4eb7-a60a-b9f9827a214c.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](bffe7562-b449-4f37-961e-41f66dba3bd4.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](c24f4285-2eff-4c97-81de-c03b116b4989.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](c9907da9-8837-413d-ab12-d09935afa7e4.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](c9af897a-169f-40c7-9282-f41b9cba739d.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](cfb5f4bb-b296-4d06-b0e9-84f868dbaef4.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](d7418b35-b151-428d-ba18-ad2fb2f00086.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](d8c80166-26c6-4b58-907f-5d5613d1206e.md) · *ft*
 - [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](d9ef5e09-7cce-41a2-902b-044337868d47.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](f351b1ee-3122-4203-aa0b-1791a03e2513.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](f49a60de-c40b-4d1b-b016-4d7b4a725229.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](fb02d9c4-221d-4163-8ea8-cbfd947c0d57.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](fbe50ca4-9f5d-4918-bcef-bb4f4ccfcbea.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](fe1d9bf0-33f2-43c1-944d-bc759f631a20.md) · *ft*
+- [US midterms 2026 Day 2 reaction as it happened: Vance blames Iran war for crushing Republican defeat](ffd41bbd-7370-4910-8e8a-2d0c314910a6.md) · *ft*
 - [Uber picks up pace in robotaxi race](2fc1bfc2-4d16-4eb2-a8d4-eaef4f4571af.md) · *technology*
+- [Governments set up a fund to raise billions for the environment. Why has it barely reached $10,000?](e81cab0f-8058-4a43-89a4-9aada3fd1eb3.md) · *ft*
 - [‘Population collapse’ makes AI productivity gains vital, says top Meta executive](5e84ee60-4ccf-4b67-b2f6-d26cd2b27e7e.md) · *technology*
+- [How the Trump era crashed](637bfe05-69f9-4650-b043-731c1ebb4be6.md) · *ft*
 - [Solvay strikes rare earths deal that will reduce global dependence on China](7479802b-7071-4ab7-a7a0-bbebc20010e3.md) · *markets*
+- [Stevie Wonder’s undimmed brilliance shines again in London](6ee49c36-6722-4b91-9920-76177b13db80.md) · *ft*
 - [China steps up defence of stock market in bid to revive AI boom](b86cc3e7-e638-4b58-8d4d-4516c13c45f5.md) · *markets*
 - [The midterms have already cost Musk almost $120bn](9a8d4922-74dd-4149-bb28-a15f719ca836.md) · *alphaville*
 - [Blue wave sweeps markets back towards normality](fc404189-8dde-4dfe-8da7-0df8e92effd2.md) · *markets*
 - [Sequoia shuts London office as VC firm refocuses on Silicon Valley](a55bf156-1c61-4ff6-8c3c-5b8db837abd0.md) · *technology*
+- [Ukraine falls behind Moldova on path to EU membership](6ccf470f-176f-436f-baa7-e5ac6b4cf20f.md) · *ft*
 - [How do you sleep at night?](8e6d1ee5-daf5-462b-a213-4224e7afe232.md) · *technology*
 - [Oil tumbles below $100 on post-election peace hopes](b526f876-810a-4e74-8b8d-4ffca04b29c7.md) · *markets*
 - [The beginning of the end of the age of Trump](ab004bd1-4ae7-46a1-a41f-2266cd0f270c.md) · *ft-view*
+- [The party’s over for the Trumpsterz](7a7f5d4f-8e82-48c2-be31-024f8b5a32d7.md) · *ft*
 - [Gates says Trump inaction leaves world exposed to AI bioweapons](a94656af-513d-4f40-a98a-cb57eecaed85.md) · *technology*
 - [Bill Gates: AI bioweapons ‘could be worse than Covid’](8ede113c-1e4a-49a6-8199-3936b7d58340.md) · *technology*
 - [Voters have put a helpful chill on the US data centre boom](b7d0761f-e5fb-4746-924f-b15420a57844.md) · *lex*
+- [‘Cartwheels’ in Canada after Trump punished in US midterm elections](026cf61a-3e15-4d0e-bdb5-050fe005b725.md) · *ft*
 - [Trump diesel deal with Russia falters as US fuel supplies hit 20-year low](f66ebf48-6d09-4a91-9af5-8bf7adca65ba.md) · *markets*
 - [Martian volcanoes once thought to be extinct show possible signs of life](02b36e5a-223f-4a91-96ab-72b7fbde68f7.md) · *ft*
+- [Impeachments, Iran and the presidency: what’s next after the midterms?](18e00ce0-aef2-41e9-ab7f-8a5dd8a9c217.md) · *ft*
 - [How Democrats pulled off the blue wave in maps and charts](f27626ac-8427-45d7-a995-a8dfe8d01bd9.md) · *ft*
 - [‘The money didn’t work’: Big Tech’s $600mn midterm campaign falls flat](3e65138f-068f-465f-a1ae-a9c61ea1afc4.md) · *technology*

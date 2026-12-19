@@ -1,6 +1,6 @@
 # 2026-07-20
 
-167 articles · [July 2026](../README.md)
+178 articles · [July 2026](../README.md)
 
 - [Correction: Eleanor Lightbody](e1cb8470-ec28-4b2e-a549-f08a32aefdb1.md) · *ft*
 - [Letter: Demand for nuclear is not the same as delivery](860b5162-a7a6-4e6a-8d26-bf19668ede37.md) · *ft*
@@ -37,6 +37,7 @@
 - [Iran’s currency tumbles on renewed conflict](3b659fcd-77ce-4e63-aa46-8cb648735f13.md) · *ft*
 - [The man running against Benjamin Netanyahu](19668ee2-0ba5-4960-a25b-62d3fb88d91a.md) · *ft*
 - [Burnham must remember the first rule of government](8e01440b-1a90-4ab2-a67e-fba7deee1ac8.md) · *martin-wolf*
+- [Andy Burnham urged to use flexibility in fiscal rules to boost investment](ac288d04-8354-4a6c-99fe-c0fca832ad43.md) · *ft*
 - [The Five-Star Weekend TV review — Jennifer Garner drama is as sweet and frothy as a gingerbread latte](3aaa330a-7b3b-4f84-b085-e3f48cc72f41.md) · *ft*
 - [UK pension insurers raise exposure to opaque private credit](82e9b2fc-0dd8-4560-837c-2e7695457783.md) · *markets*
 - [Sinaloa cartel founder handed $15bn forfeiture order and life sentence](a803297d-ddd1-40a7-8bdb-c0bd50c3b546.md) · *ft*
@@ -62,6 +63,7 @@
 - [As it happened: Andy Burnham’s first day as UK prime minister](18999328-6207-4459-b888-90062101b542.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](190d5f01-b544-4c0f-ae8f-46b8e570a103.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](1ab6706f-a5b9-417a-a701-5f421d8b4168.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](1b06042f-acf1-48b7-be7b-8b5c4c067e21.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](1c86b23a-ffd8-4de7-9fdc-f6940be95f39.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](1da06caf-00ed-4114-a2d8-884521899b0a.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](220b472f-4f0a-43ea-b231-b5c049b0443d.md) · *ft*
@@ -69,6 +71,7 @@
 - [As it happened: Andy Burnham’s first day as UK prime minister](24ef9134-cb5d-47de-8ea6-a7e724f55ac2.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](2c9e6eec-9d77-414c-a5bf-f12137e1dfc6.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](2ded29fa-f3c1-427a-bfda-8f5946b9fc55.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](344669bc-1f1e-4fde-939b-2ec1b6095b08.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](35021d30-6cd3-422d-8b80-88821d561e55.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](35e88ddd-b41f-4d0f-82c9-8beb012222fb.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](373a1836-95aa-4fd2-a853-ee3f019d0790.md) · *ft*
@@ -82,11 +85,14 @@
 - [As it happened: Andy Burnham’s first day as UK prime minister](4ebd8bdd-33c2-4224-87ac-ca3a55eb52e4.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](525408fd-a792-4e1c-8653-7241b6c191a5.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](5462b390-a77e-4aad-aeb1-ea32f653f3d8.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](551077f6-32a8-4564-a64a-2b123f3356be.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](572236f7-45ee-42fe-b3fb-f7650a0af457.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](5bc10456-9e65-4e27-a963-60411777aebb.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](5f2034a3-2579-4943-810d-41756ddcc9a1.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](63371e6b-03c6-41f7-93ff-e10f0869d145.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](65ea85b0-18c6-408f-9e7d-83ceee010ffc.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](68b81165-b851-4750-8675-77efcb249d28.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](6a78d7e1-9944-4871-8a01-c5959c0af0be.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](6ef9829a-b279-478c-9569-bb931f09a4e4.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](6fa8630a-9db0-4774-a6ba-380ccbdb6585.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](7a546f5d-6e0a-4d55-afc8-6ee0e104a09f.md) · *ft*
@@ -99,7 +105,9 @@
 - [As it happened: Andy Burnham’s first day as UK prime minister](8575f7eb-5285-42f0-adc5-76cd75bd8852.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](86a9a013-bbc2-4378-b3c0-8bde65b3d117.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](86ac1148-7929-4dce-8bfa-70f4adc5c0c9.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](8782ff66-6460-48fd-bf3f-bc386588bfec.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](8e6fe80e-bc70-4ed4-b546-677da4753dc2.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](8e9c2ea6-01a4-44aa-ac7b-4af96b7f5cc4.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](90b35e73-ba2f-4025-a442-a8503ec060a3.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](96c94e2b-5d91-47e8-8dcf-1dbd46d4594d.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](9b0fa042-668f-409b-a006-93cf8f285827.md) · *ft*
@@ -127,11 +135,13 @@
 - [As it happened: Andy Burnham’s first day as UK prime minister](df70a20c-bf81-423a-bc20-25649c2aad75.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](e3a03da5-02d6-43b9-af7c-a4f4888d588a.md) · *ft*
 - [As it happened: Andy Burnham’s first day as UK prime minister](eb3ce60e-7a9c-4118-a36b-0107e2f5861d.md) · *ft*
+- [As it happened: Andy Burnham’s first day as UK prime minister](ed8681ba-aa24-49ca-bef0-7c580a90ac01.md) · *ft*
 - [Lockheed seeks European production for cheaper Patriot missile](f567af77-801a-48b2-ba59-cf033f599701.md) · *ft*
 - [Bad cabinet appointments will steal Andy Burnham’s precious hours](dadcd609-1f27-405b-a7b6-348456abbcab.md) · *martin-wolf*
 - [How the UK can be cleverer about stamp duty](f1b94dc3-112a-424d-93ea-569f4869c259.md) · *lex*
 - [Indian police battle ‘Cockroach’ protesters with batons and tear gas](7b19969f-3c3c-4e45-9eb4-aac02519ad46.md) · *ft*
 - [And the FTAV charts quiz winner is . . . .](e8d257d6-0706-41c2-90b2-1aef80b9743d.md) · *alphaville*
+- [Is this the Louis Vuitton of lamb?](905c2ddc-5e0e-47d2-a8e2-d7dc0f293fc4.md) · *ft*
 - [EU fines AliExpress €550mn for failing to prevent sale of illegal goods](13c385e7-600f-471a-858e-6f1970802a10.md) · *technology*
 - [The World Cup half-time show — a Fifa fever dream that united the world in bafflement](18389d8a-340d-432d-9e5f-1fe7f5c54e56.md) · *ft*
 - [The Federal Reserve’s independence is still under threat, warns Rebecca Slaughter](1197682a-c72d-4ae2-a8f2-f0fd3f867439.md) · *ft*
@@ -147,6 +157,7 @@
 - [UK businesses are not deepening their use of AI, suggests ONS data](1ab00e18-995a-4cda-b76b-00ba6c043863.md) · *technology*
 - [Why Mullin is struggling to keep ICE out of the headlines](c45ba698-6b6a-4880-8b36-d81fa61c3cee.md) · *ft*
 - [First night of the BBC Proms review — Yunchan Lim’s virtuosity crowns a solid start to the season](1fd857fd-7607-4bec-8629-ca92344ede32.md) · *ft*
+- [Andy Burnham’s first speech as PM: what he said and what he meant](db8130fc-e5b9-4da7-ad15-31d75376a856.md) · *ft*
 - [The Middle East needs its own Helsinki Act](348530f8-994f-49ce-ae77-3e5d520c7794.md) · *ft*
 - [US petrol prices climb back above $4 as Iran war intensifies](522fc69e-77df-40fd-8ab4-6726b866d289.md) · *markets*
 - [Don’t blame colonialism for Africa’s trade woes](5ae43650-a99e-4175-a1e6-e0d63f3027d3.md) · *ft*

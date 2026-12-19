@@ -1,23 +1,56 @@
 # 2026-10-31
 
-19 articles · [October 2026](../README.md)
+52 articles · [October 2026](../README.md)
 
+- [Letter: When Jimmy Stewart played a Chicago reporter](18a0c8d2-0d61-410c-89a1-0e4320ea3519.md) · *ft*
+- [Letter: It turns out Mayle’s fiction can be read as a manual too](1442bf4b-9305-4900-9289-f324b91e318f.md) · *ft*
 - [Letter: Empire of the sons](0fd01cd6-89c1-4c43-a1e8-0b8593de594d.md) · *ft*
 - [OpenAI slashes funding target by $10bn as tech anxieties mount](7a3ad950-1b3b-4d9e-8c15-65a61ae6180f.md) · *markets*
+- [Letter: A bungee jumping invite to the US Treasury secretary](e6a4b071-f4e9-4995-97ff-bb18507de9fe.md) · *gillian-tett*
 - [Letter: The human behind the tokenisation is the problem](6b0c0c15-3a2c-4106-81d1-645f7d26a533.md) · *ft*
+- [Letter: Speaking up for Number 10](d98be4c7-4160-4097-9e46-50e93f60cc75.md) · *ft*
+- [Letter: Nervous exhilaration of the night-time runner](cbef81ff-3852-4c36-b0aa-d77d1edf0752.md) · *ft*
+- [Muji takes its China playbook global](e0484ec6-f370-476f-8763-309f3d746ba9.md) · *ft*
 - [Martin Wolf on the US midterms: What’s the risk of political violence?](37e4bc6b-ca6c-43f1-adc2-09cddc56a9ae.md) · *martin-wolf*
+- [Dry taps, sewage spills, power cuts and bad roads haunt South Africa’s ANC](27c8df15-6f09-4097-afad-a0bb63ee98b3.md) · *ft*
+- [Picasso called him ‘the father of us all’ — what explains Cézanne’s enduring influence?](25518903-d402-4423-8c8e-390bd969f81d.md) · *ft*
+- [Who gets to sit at the head of the table?](6d453f06-54a1-4fa4-a1e1-5f94113f3ace.md) · *ft*
 - [Rise in later-life divorces poses threat to retirement finances](6011be91-5865-4a2e-b2f6-614aed08f439.md) · *ft*
+- [Interiors are biting back](745dca0d-531a-4e24-bbca-a273f4ee32d0.md) · *ft*
+- [They got together – and opened a hotel](5c55c82d-80f0-4bc1-bc8c-e52e446f2979.md) · *ft*
 - [A Bordeaux vintage worth waiting for](8b1560f9-cead-4e41-a7fc-dc92279d25a3.md) · *ft*
+- [Steven Isserlis on his extraordinary 300-year-old Stradivarius cello](7ac2b373-01a6-4ac0-a88c-bbda57b337d7.md) · *ft*
+- [‘A menu that grabs your attention and holds it’ — Jay Rayner reviews Beau, Belfast](cc0882ee-6c5d-45ef-a015-5ab2bbf5fb70.md) · *ft*
 - [What I learnt from my teenage diaries](94953823-2f83-4c42-8d35-021596a8d8ad.md) · *ft*
+- [Bulgaria votes as Russian attacks in Black Sea reach its shores](b5a519d5-149c-45d3-8319-a9a40b601864.md) · *ft*
+- [Steve Buscemi on being the bad guy: ‘You have to care about these characters’](2440cf90-5dea-426c-b115-7f912ce21c37.md) · *ft*
+- [How it feels to be young in the town with fewest starter jobs in Britain](f83803da-8c43-406d-aeef-c988bee2411f.md) · *ft*
+- [Donald Trump’s endgame](c344ed8a-4e4b-43f8-a570-d8101864d929.md) · *ft*
+- [Cash Isa changes can still foster a ‘nation of investors’](c5144486-17f9-40e6-a3d0-7c7e206dd9af.md) · *ft*
+- [The HTSI autumn travel issue](15921076-3ab9-4969-977f-e4db5267b8b3.md) · *ft*
+- [The great Airbnb chore reprieve](6a8df11e-a717-4755-9208-30e19fda949b.md) · *ft*
+- [Saying nothing in Northern Ireland](df052f2b-c2f2-4669-a852-dbe6e307ab81.md) · *ft*
 - [Is this the first clear evidence of AI’s impact on the labour market?](7f27aa5f-5994-4f82-aed8-1cade18fb487.md) · *technology*
+- [How a £1 deal dragged Poundland’s owner into a political storm](da4ab443-d9e6-48cd-9476-1dff4563cd26.md) · *ft*
 - [Lula’s surprise election victory sends agri-commodities tumbling](f0ca6771-20a2-4146-bd3f-4796d3c86094.md) · *markets*
 - [Bank of England explores easing key limit on riskier mortgage lending](78363dc1-90fa-4a10-b84a-69be3d749f42.md) · *markets*
+- [22 splendid ways to spend it in November](6f85b836-ccb2-4968-8faa-abd311d56ae0.md) · *ft*
 - [Entrepreneurs question Budget rhetoric on relief and red tape](8a26c5ed-820b-4653-8bf0-d9ee4f20bdcd.md) · *ft*
 - [US midterms loom over jittery investors](6c099dc6-1fb3-44fc-b011-70229e3755cb.md) · *equities*
+- [The bonkers business of tax breaks for entrepreneurs](636fd85e-2f5f-4b98-91ff-75300df69908.md) · *ft*
+- [French banks’ rising profits fail to reverse sell-off as political fears bite](d1c2c34b-7bfb-470a-a51d-bbada1c6ccef.md) · *ft*
 - [French protests show BNP Paribas what’s in a name](5719a0b6-80cb-415c-b349-c1e07dd46c36.md) · *lex*
+- [The rightward march of Israel](a4978448-b5ab-4890-9ce5-596f4883816e.md) · *ft*
+- [The right to be apolitical](74c46706-a4d9-4c8b-a2e7-7ff6ad811ec0.md) · *ft*
+- [‘We’re working harder to stand still’ — higher earners cut adrift by the Budget](2d7ef638-2efb-42ec-a433-bef55f61d2e1.md) · *ft*
+- [Kane, Mbappé and the cost of star power](6302c529-cf49-4795-937f-dc47ec89c05c.md) · *ft*
 - [Rating agency Fitch hits France with unscheduled outlook downgrade](852b05a1-4090-4aee-afc6-4d4c353ef3cf.md) · *markets*
 - [Chart of the Week: Bond investors may cheer gridlock](9570b122-5418-41e6-b91b-b95af96ec881.md) · *unhedged*
 - [FBI blames North Korean group for $6.3bn Binance cyber heist](c7062e37-86fd-45ef-8f58-573de0fcaaf0.md) · *markets*
+- [Serbia comes back into the fold](80da9ebf-4057-4ccb-896f-c34929889726.md) · *ft*
 - [Budget frees London to go on £10bn borrowing spree, says Sadiq Khan](14a8ce6c-ef84-478a-993f-47db30a41d1d.md) · *ft*
+- [Steve Bannon: Republicans will erupt in ‘civil war’ after midterm elections](a97de5ca-484e-4ed9-84e0-958b90b85ef8.md) · *ft*
+- [Iran warns it will retaliate without ‘geographical limitations’ if attacked](77370477-62df-4499-9ab6-4063d3e361bd.md) · *ft*
 - [Investors trim growth bets over fears of US economy’s AI exposure](56b0d5fa-829c-47b1-b07b-b4be18f60151.md) · *equities*
+- [Evacuees from Russian-occupied city arrive in Ukraine](55dfa145-4078-450f-a853-5f2d551260f1.md) · *ft*
 - [Sunday Number 169: World Puzzle](b47bc908-6057-4845-af82-f87791f202dc.md) · *ft*

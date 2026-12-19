@@ -1,6 +1,6 @@
 # 2026-06-30
 
-106 articles · [June 2026](../README.md)
+115 articles · [June 2026](../README.md)
 
 - [Clarification: John Van Reenen](5a1d5234-721c-498e-82ad-f6bc45176628.md) · *ft*
 - [Letter: UK electoral experience at odds with Meloni’s claims](d7d75117-1c55-45fe-a6a9-d0fc9f043948.md) · *ft*
@@ -24,9 +24,12 @@
 - [US Supreme Court blocks firing of Fed governor](bc7263bb-6aa2-4ecb-9e4f-e5dd856e3639.md) · *equities*
 - [Private developers lag behind public sector in fixing cladding issues](fbd18e98-9cbb-4ebc-9789-5d1745cc9df9.md) · *ft*
 - [Zoë de Givenchy’s new tableware is serving Versailles](6c0dbb82-7de4-4737-b3c9-a61ed3e5232a.md) · *ft*
+- [It’s not just the super-wealthy using Lombard loans to buy property](0aa2d132-bc6f-4fa7-933c-5e7abfa4cf3d.md) · *ft*
 - [Private equity fund investors turn to debt-like deals in downturn](4675b8bb-4047-458a-be01-90c2aff29219.md) · *markets*
 - [Quarter of UK water groups underspend investment allowances as network creaks](551e64c9-adc3-4a1b-a2e5-3718a1404191.md) · *ft*
+- [A different type of G7 central bank divergence](4ecf5280-28c1-4129-801e-b2db47d9cb66.md) · *ft*
 - [An insider’s guide to the world’s best hotel shops](ca579557-2342-418e-8343-832eed8faa97.md) · *ft*
+- [How the great wealth transfer is rattling Wall Street](c914cbf5-4ede-4342-a4ac-9f1289c47dc9.md) · *ft*
 - [The siren call of the nautical jewel](50caaf1c-dc75-4ad6-bcd4-87b5d227cdb6.md) · *ft*
 - [How Elliott is becoming the hedge fund industry’s new ‘Tiger cub’ factory](b5fc43da-45b1-4e56-a278-6edbeba04b7d.md) · *ft*
 - [When Groove Armada met regenerative agriculture](c6e03b18-3c38-4b22-a46e-8f0b0f69630d.md) · *ft*
@@ -71,14 +74,18 @@
 - [Donald Trump touts Supreme Court win after day of mixed rulings](e6731bd8-4359-437a-b7a1-723debf9ba4f.md) · *ft*
 - [Rio Tinto agrees new financial terms for $18bn copper mine project](e976c76a-05ff-4fc4-99f1-2c204553516d.md) · *markets*
 - [Trump ally seeks to emulate Putin to stay in power in Serbia](c13f64f7-8715-48ad-8a0a-9031a924e6ee.md) · *ft*
+- [Steve Witkoff and Jared Kushner arrive in Doha for talks over US-Iran deal](f35be117-8a25-4a22-871d-0e29cafc8494.md) · *ft*
 - [BP deputy chief to leave company in latest upheaval at oil major](17f90a69-7c33-4b6b-a92d-eb944a101251.md) · *markets*
 - [Dressing for a warming world at Paris Men’s Fashion Week](8add6dce-b468-458b-a5c1-5287b16d354a.md) · *ft*
 - [Britain has an Oxbridge innovation problem](0180de36-7bae-4521-bcd4-aefb36cb882f.md) · *alphaville*
 - [US Supreme Court rejects Trump’s bid to end birthright citizenship](8ee00f84-762c-48a5-ac21-774e216977fa.md) · *ft*
+- [German leftwing terrorism on the rise, spy agency warns](889dc40d-3a70-469e-a7f5-cacb43854eeb.md) · *ft*
 - [US labour demand remained firm in May](c0992852-b7f1-4f09-aef7-b630cd0dc61d.md) · *ft*
 - [KNDS struggles to convince investors to back IPO at €12bn-plus valuation](0280107c-af01-4726-8fe1-0ec21b4e5b73.md) · *markets*
 - [UK weighs intervention in Paramount’s $111bn Warner Bros takeover](a3956609-e4e3-4734-a1b4-76b484656299.md) · *ft*
+- [Shetland Islands backs £1.5bn tunnels to boost population](fb72b806-b681-47fa-8432-b9e3ea178af2.md) · *ft*
 - [What humanistic psychology can tell us about European stock markets](17edaa3d-9c3a-4cf8-9f9b-837b1bd16017.md) · *alphaville*
+- [Andy Burnham left with £4.7bn Budget problem after Keir Starmer unveils defence plan](de59198a-767c-436c-a5af-48c3b3c0c1ec.md) · *ft*
 - [Springwood offers a compelling probing of the special relationship — theatre review](cef84f92-3213-430f-a2db-640f6f812dcf.md) · *ft*
 - [Britain should put up more of a fight on the high cost of defence kit](b5f393a4-a150-4306-8521-903dfc51f098.md) · *lex*
 - [Supreme Court reminds America (and Trump) what citizenship is](829adc4c-f5a4-4af3-950f-78213cc74002.md) · *ft*
@@ -93,11 +100,13 @@
 - [Schroders close to selling its financial planning arm for more than £200mn](1e6a9518-8f4e-4c8d-ad89-8203ef34beb1.md) · *markets*
 - [Philip Morris allowed to market Zyn pouches in US as safer than smoking](04518af1-0294-4ef7-bc24-507ac1197db1.md) · *ft*
 - [Space entrepreneurs borrow some surprisingly terrestrial tactics](79da150f-5a84-44bb-8e97-b46b958c9699.md) · *lex*
+- [‘Unprecedented’ plane crash tests Beijing’s sense of security](b1fae3cd-5507-4aed-968a-a18ee884e1e2.md) · *ft*
 - [New UK prime minister, same bond market](b6692ec3-29d5-4784-88dc-c83872b9a5e0.md) · *markets*
 - [Europe’s rearmament drive is sustaining 195,000 US defence jobs, Nato chief says](b0e09632-81b9-43ee-881e-f14712c5d7b6.md) · *ft*
 - [US stocks chalk up biggest quarterly gain in six years](4ba4305f-f9ea-48f9-a49f-687443bd2f4b.md) · *markets*
 - [Transcript: New UK prime minister, same bond market](a6271cf4-11bb-4a31-bf30-e70e950abf95.md) · *ft*
 - [World Bank to phase out China lending](32b664e1-d2d2-4292-b0b3-0056808acf26.md) · *ft*
+- [Nike earnings helped by tariff refund but sales decline in China](0f0166ed-ab22-417a-9aae-7dd264256ad6.md) · *ft*
 - [Eni and Mercuria to form partnership to trade energy commodities](024da39b-0e43-486a-95ec-d1fac32359c1.md) · *markets*
 - [School economics class: This town received a £96mn post-Brexit makeover. It voted Reform anyway](54333c9d-87f4-4241-97ab-62c023862007.md) · *ft*
 - [Satellite TV group Dish files for bankruptcy to cut $9bn debt load](89ba20c4-ac83-4cb2-887c-22e9018ce619.md) · *technology*

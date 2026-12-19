@@ -1,66 +1,141 @@
 # 2026-10-07
 
-62 articles · [October 2026](../README.md)
+137 articles · [October 2026](../README.md)
 
 - [Jaguar takes a leap into luxury EV market with new £130,000 model](d152b96c-cf71-4a93-8e76-6813fd98c4a5.md) · *ft*
 - [Letter: What London’s empty bike racks really tell us](019b1d0a-1561-4d3d-b52c-8a0c498b486d.md) · *ft*
+- [Letter: The globalisation of AI borrowing is a problem](3fedc618-ad67-469f-b71e-3a6c45149455.md) · *ft*
+- [Letter: Why this MP is backing the Lockheed Martin bid](04013566-6084-40d1-b3a6-d2a536b4519a.md) · *ft*
+- [Letter: SkyNet satellites must be under sovereign control](7d9fcd7d-dc48-46ba-a20e-fdd22b28d585.md) · *ft*
+- [Letter: An American investor ‘ill-versed’ in Shakespeare](0e64fe41-de07-4adc-8997-2d22f1f3b63f.md) · *ft*
 - [Asos customers’ data ‘may have been accessed’ in hack](9e8fbdb6-7993-47ef-a863-0c30c98ede57.md) · *ft*
+- [Letter: A warning not to push EU merger law too far](71c4936d-3ff8-49d9-9fb8-c39d84f40d02.md) · *ft*
+- [Letter: Bringing US inflation to heel needs more aggressive tightening](b7015d00-cb8b-49bd-a823-a1c07cecc12b.md) · *ft*
+- [India’s motorbike billionaire steering the tussle at Tata](1eb7d72a-e429-423c-b3f7-d9f63764b529.md) · *ft*
 - [The taxman comes for China’s offshore riches](f31baf40-a753-4cca-86e1-1373f08d99e2.md) · *ft*
+- [Skydance’s debt pile takes the spotlight](45ee3af9-c791-4649-a62f-68d70b9a6deb.md) · *ft*
 - [How the US financed World War I using Charlie Chaplin and Girl Scouts](8257827b-e6e5-4e07-9592-9047c894bd09.md) · *markets*
+- [Could postwar Span housing offer a template for tomorrow?](b8f09a07-3d55-4096-8c1f-373f34474fa2.md) · *ft*
 - [Aramco weighs its options for Saudi Arabia’s growing gas surplus](7d14f690-e980-4dd2-87ad-1d28658beb00.md) · *markets*
+- [How Norman Foster made the classic architect studio go global](b1bc6bdc-2200-4a54-960e-4796430ab4e2.md) · *ft*
 - [Gaudy, kitsch – and utterly glorious. Save our postmodern interiors](431eeec0-20c8-464d-ae49-14a375abd921.md) · *ft*
+- [Carrie TV review — Stephen King’s horror classic is rebooted for the smartphone age](68465755-9bc3-4074-b569-e60f8f20db8d.md) · *ft*
 - [How scripted skits took over fashion feeds](f46dda0e-d6b3-4f04-a91d-c999790f13bf.md) · *ft*
+- [The tide of bank branch closures is starting to reverse](10ce1086-a9ae-4851-92e4-3b6efc8a030f.md) · *ft*
+- [Cindy Sherman: ‘My photographs make me come to terms with my body changing’](c8388789-7737-49fe-8008-f07cd5194949.md) · *ft*
+- [Tens of thousands of active UK companies may have fraudulent directors](5cd71c54-af31-496f-b661-eb408f03e7ec.md) · *ft*
 - [How much longer can the world absorb the Iran shock?](37e12a42-d473-4b1b-8fc5-4ea5f06d3bfb.md) · *markets*
+- [Recipe: The fish tacos worth frying over](6132fa0d-09e5-462b-a6d6-e01ec9deccdd.md) · *ft*
 - [African governments launch rating agency to challenge global ‘big three’](7811d98a-7693-4596-a0f8-7329ed293116.md) · *markets*
 - [Russian hostile activity costs UK up to £2.5bn a year, report warns](bd20289f-2d51-4b3d-9eb9-68945f9ae309.md) · *technology*
 - [Brussels looks to capture Big Tech through tax on large corporations](ad06ed89-f600-4694-8c95-7d53b6d3315b.md) · *technology*
+- [Can I appoint a guardian to look after my children if I die?](3fb9f6ee-4ce2-412a-ab0c-c542d76cb9ec.md) · *ft*
+- [San Francisco’s newest exhibition curator? K-pop superstar RM](37a0ba5e-87b8-47c2-93be-0d5aeef5bc99.md) · *ft*
 - [How AI tempts the lazy mind](f5d01c83-6133-4a01-a9c7-f8a2067b7c32.md) · *technology*
+- [Chemical groups succeed in watering down EU pesticide rules](3c86343d-e280-4263-940e-e09b1d75d32a.md) · *ft*
 - [Blue Owl to launch ‘big push’ into insurance](47c82e53-aa63-4b0d-95fd-ecc04d81e6ab.md) · *markets*
 - [HSBC plans sweeping job cuts across UK wealth business in AI push](dd553fc2-532c-4afc-a773-47cd7f786260.md) · *ft*
+- [Greens braced for loss in Keir Starmer’s old seat in London](16dc05f9-f7d2-455b-a91e-4c8570bd846a.md) · *ft*
 - [Bank mergers arrive in Europe with a whimper rather than a bang](8178bed1-ef14-4ebc-b291-921cef8866e7.md) · *lex*
 - [AI boom puts US earnings on course for third quarter of 25% growth](7c38e8e3-8035-4036-8bc0-5fba2fbf77cb.md) · *equities*
+- [HMRC opened probe into Man City’s tax affairs in 2018](796e3264-b277-4fdd-8c23-4ce8ba6a7775.md) · *ft*
 - [If supermarket M&A is back, Sainsbury’s is in a sweet spot](86bcbc9c-bc46-47fe-871c-20e6369231b9.md) · *lex*
+- [Tribology makes the economic world go round](d4c55464-b05c-468d-b542-620d1093a7af.md) · *ft*
 - [Private equity’s future after the boom and bust](99968044-a1f7-4722-b407-2a7310b27ca9.md) · *markets*
+- [Germany’s beleaguered spies face a fresh scandal](0a64ce3b-d56a-4829-948c-4abc4978b1c9.md) · *ft*
 - [Transcript: Skydance’s debt pile takes the spotlight](83a83515-8da9-4bd4-a048-4c3136094d1e.md) · *ft*
+- [Transcript: How the US financed World War I using Charlie Chaplin and Girl Scouts](81db9754-8eca-4eb9-9e51-39b6f3dad3bb.md) · *gillian-tett*
 - [Who’d be betting against Webuild, the builder that built Italy?](0c188b13-a8e5-4447-8e54-2d50ce4ab082.md) · *alphaville*
+- [Brussels pleads with EU capitals not to slash the bloc’s next shared budget](f065a2f6-6109-46d8-b11b-37ce2a81017c.md) · *martin-wolf*
 - [FTAV’s further reading](2a7ccefb-416c-4aa7-91a0-b1a2ac56dea5.md) · *alphaville*
 - [Neat tricks to help French bonds](16df642e-dc1a-4d17-8f18-b97f32efc5db.md) · *unhedged*
+- [India raises interest rates for first time in three years](713ccee6-855f-48d8-acf1-161265041ad8.md) · *ft*
 - [IMF’s Kristalina Georgieva urges governments to rein in spending](7eb5da58-d909-4cec-9a30-1c6ec8ffb0a6.md) · *markets*
+- [August wage growth poses no obstacle to more BoJ tightening](2895a744-9538-4bc9-ac9b-686677f5cdb2.md) · *ft*
 - [Japan to slash hundreds of stocks from Topix index in record revamp](84d9a203-7231-452d-846b-8e502ca2e2a5.md) · *equities*
 - [Mike Ashley’s Frasers Group snaps up stake in Under Armour](87155c48-b8fc-4a24-bace-5d20b3f40162.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](15b1a79e-1d17-4d20-8b73-d3e7999018f1.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](17d092f1-dc73-4dea-a7f5-8e36b00cd7a3.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](2a18a4a3-260b-438d-b9a1-19e597adb5eb.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](2f95a128-cd3f-4280-b884-5095094fc7c9.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](38155a00-2f76-482b-9b44-1232220a43fe.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](49cee52a-326e-4694-9767-dca2c8f21584.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](4aa9f797-0491-4016-a805-f8ed528ffcb5.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](5c2fd8a5-8b9b-471a-815f-e9ed1b8353e6.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](62343fdb-18c1-4330-b012-5484819bab88.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](779e468c-e33c-45b5-835d-4bd9a6134d48.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](79809f1c-60c2-4f53-abcc-a5a47f3b4b26.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](861e6266-abc2-4fc1-8f38-0e83ba566c14.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](86402678-6e64-4e00-a55d-ffa3f7bcd351.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](87daafc9-3d1b-4299-903f-38455cc5a479.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](884f9d36-4362-402b-94bc-f0467b4fefb3.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](8f58514d-f770-4249-8ce3-a3fe558cd477.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](9e1cf8ac-68b7-44bf-8e99-0bc1c75e2c21.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](9f196635-76bf-422d-a191-481175da99d5.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](ca7044ae-c29e-4798-8adb-7a63d2ff2999.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](def3a866-67ca-426f-ab41-db0015453b56.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](e1e72658-e48d-41fd-bf80-cda3989165fd.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](e7e854ac-ec8c-45ba-a8a6-e1073ba26b71.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](eb18399f-c693-4b67-bbd8-ca22f9879877.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](fabca3c8-976e-4f6d-85af-be5f6e86806b.md) · *ft*
+- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](ff0da577-381d-479b-8f52-c4fa74ddfb33.md) · *ft*
+- [Five things Kemi Badenoch must do to win](8b0ad0c9-88a1-412e-8658-7f93f510d008.md) · *ft*
 - [AI agents could cost banks $500bn — by winning savers better rates](a21ec190-edcd-454e-886a-302b0a16ea82.md) · *lex*
+- [Deadly Russian strikes cut power in several Kyiv districts](a5bd820e-fc7c-4414-ad90-f77bd7aa3a44.md) · *ft*
+- [Four Seasons Hotel at The Surf Club review: the glamour of Miami’s golden age](cddf864a-68e7-46de-a345-b1f14617ac5f.md) · *ft*
+- [Fumagalli & Dossi’s empire of plaster casts](88154341-fdec-46d0-8f97-f66d2e4dff12.md) · *ft*
+- [The best drinking glass? The one you make yourself](37f2920b-81cd-4b80-b12f-ea53ed9bfdf1.md) · *ft*
 - [How US mortgage bonds can trigger a ‘vicious loop’ for Treasury yields](a04ef3b4-2fcf-48f9-ab34-2c40c39d9a0c.md) · *alphaville*
+- [David Ellison built a Hollywood colossus. Now he needs to run it](76adb82b-3181-4d05-a383-a8131bdb19af.md) · *ft*
 - [Ineos arm’s oil and gas earnings offset chemicals downturn](b4896507-e830-44b4-a402-52a980c912aa.md) · *markets*
 - [Houthi rebels target Riyadh and Aden in new missile barrage](6a2dc960-c9fd-4795-b5ea-78f9bb77309d.md) · *ft*
 - [The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics](e8a1309e-d5fc-44ba-9a97-c7fc4280a398.md) · *technology*
+- [Eva Langret’s guide to London’s best museums — and the perfect gift shop](1ac69dfd-9060-4030-84ed-8e7f308b5a0f.md) · *ft*
+- [Corporate climate risk picture is still murky](09794fc1-633d-47a9-b117-170e41ad95fc.md) · *ft*
 - [Volkswagen sets aside £725mn for car finance mis-selling scandal](ad767b0a-d6c4-4728-b82d-56a33154ddd8.md) · *ft*
 - [Safeguarding rules threaten Andy Burnham’s work experience plans, companies and educators warn](aed8a3e0-04d8-4037-b1d7-8a87d0bc9abd.md) · *ft*
+- [Germany blocks Chinese acquisition in its largest seaport](3616b259-723d-4797-a96c-be617d673feb.md) · *ft*
 - [Kemi Badenoch’s European nightmare](8832caa0-2867-4754-841a-75e673686f18.md) · *ft*
+- [French central bank chief says ECB intervention not needed to ease bond rout](d9ba8e1f-54f9-4739-9ce3-94e62d585e26.md) · *ft*
 - [US government bonds steady after strong 10-year Treasury auction](33c67aa0-bfdb-457b-84bb-960b4fed94b6.md) · *equities*
 - [Google launches platform to create video games from text prompts](0cb02773-d207-4920-8c74-d9707d2622a0.md) · *technology*
+- [Royal Mail to cut 2,500 jobs to fund £500mn delivery improvement plan](f642cd3b-303e-48e2-82c9-15c07c6b9042.md) · *ft*
+- [Italy’s wine harvest is creeping ever earlier](04f675b3-42ca-48be-879f-0bd76ea0b5a7.md) · *ft*
+- [What we know about the suspected plague case in Russia](89a7f4f6-2c7a-45bb-9a09-b9d94a9c7944.md) · *ft*
+- [Ann Widdecombe murder suspect accused of trying to break into Nigel Farage’s home](586b9209-7eee-441f-8455-36a1fd40822f.md) · *ft*
+- [As You Like It theatre review — Jonathan Groff leads a joyous all-male RSC production](0403018b-94df-4a46-9675-26c8000fa00b.md) · *ft*
+- [We need a US debt conversation — will the Republicans have one?](a52c092f-b93b-472b-8e18-83910c3a6260.md) · *ft*
 - [The Social Reckoning film review — Facebook sequel is Jaws if the shark ate everyone and kept swimming](9b243868-551d-4aaa-8c4f-22a36efd365b.md) · *technology*
 - [Ex-Barclays traders’ rate-rigging convictions quashed](9c61d1a4-c982-41d5-a96e-f06df406c7e9.md) · *markets*
+- [Billionaire Weston family to buy Boots in $8.9bn deal](68c0fcb8-a69e-4767-a7fc-f84acb04cbd7.md) · *ft*
 - [Sleepy European telcos turn to data centre craze](923f001a-8f2e-4138-80f6-48452a5be199.md) · *lex*
 - [Scientists unveil first ultra-accurate nuclear clocks](26fbedff-82fc-4f09-a5fd-2cb2add7d643.md) · *technology*
 - [US oil trader takes $2bn gamble on tankers as carriers steer clear of Hormuz](ff76eda4-0c63-4fcd-a5a1-2729fbbffccc.md) · *markets*
+- [Six things we learnt from the Tory party conference](63755a98-d187-4b92-b49c-5b33af666517.md) · *ft*
+- [Kemi Badenoch promises to scrap inheritance tax on family homes](742f1f44-1b5f-4905-8a09-1c14bce54b4d.md) · *ft*
+- [The important judgments for Healey in the coming Budget](b07bd481-a492-4b95-af55-914176f8d2b6.md) · *ft*
+- [Israelis commemorate victims of October 7 as election looms](5465abcc-4c04-4cee-a0bc-455a63533480.md) · *ft*
 - [Australian court ruling on climate impact of coal mining a ‘blow’, says industry](870ed142-0418-4685-9347-d8c0caacdc58.md) · *markets*
 - [The Comets — condensed, bitingly efficient short fiction by Eoin McNamee](865242bf-35dd-40b4-b412-8345a14d7472.md) · *ft*
+- [How to deal with a toxic boss](05b4c81b-f91a-43b6-bf24-c7dbbf4ca2e2.md) · *ft*
 - [Nobel Prize in chemistry honours mirror molecule research](d87ec22e-2bb4-4fce-90b7-3e9dd3f5a810.md) · *ft*
 - [Merz’s conservatives in new crisis over alleged support for AfD](1f101722-bfb7-4872-b7d9-70039c981615.md) · *ft*
 - [London gold market body accused of causing deaths of two miners](8b9709f4-fc67-488d-ace6-8a5e2bcb775b.md) · *markets*
+- [China slaps down EU request for voluntary curbs on hybrid car exports](32e1c801-fe7d-4389-b3fc-ab687cbb087b.md) · *ft*
 - [Badenoch’s UK Conservatives are a work in progress](21d4101f-ba5e-49e9-8c38-6b38ed5f1ca3.md) · *ft-view*
 - [SEC warns asset managers against collaborating on activist campaigns](20557850-9cd1-4685-8238-f292023afc1f.md) · *markets*
 - [Chrysler Building taken over as New York luxury office market booms](d72a1a53-4989-4e48-88e7-5ca467708823.md) · *ft*
+- [Kirkland & Ellis to stop disclosing financial performance](7380c978-9b65-4a07-8ce3-bdf88f2484d1.md) · *ft*
 - [London hedge fund Arini falls 16% on soured credit bets](b52c8acc-7ea5-4bd0-b26a-b9956e19867b.md) · *markets*
+- [Tory inheritance tax pledge: do the sums add up?](1aa5c0f1-962d-4164-a375-74ac4bdd9d25.md) · *ft*
 - [SpaceX credit risk jumps on worries over its borrowing spree](4f2417d3-3de6-4f62-bd3a-8c8f740a4b29.md) · *markets*
+- [The online life of the Flydubai attacker](a92b9971-b32d-43f5-b078-a31beea62621.md) · *ft*
 - [Marco Rubio urges western countries to uphold traditional values](404bfe74-3778-4acc-8a01-329a6744b078.md) · *ft*
 - [Diesel price jumps after IEA says no additional fuel will be released](2761b6af-df11-49e8-a348-792a9597c9af.md) · *markets*
+- [Fed minutes indicate broad agreement for another rate rise this year](acca8690-c230-4abc-b2c5-4a1d2f082753.md) · *ft*
 - [AI upends Singapore’s ‘quant Olympics’](ec8b74b6-0cf7-4ded-abd4-85bde8a80df4.md) · *markets*
+- [Trump considers ‘terminating’ campaign advisers after Balkans trip](ea58254a-947e-4e87-86d2-95ffbd8a1c9d.md) · *ft*
+- [FirstFT: How hedge funds became Wall Street banks’ cash cow](5539d473-604b-42b3-ba6d-0dbb3353957b.md) · *ft*
+- [FT Crossword: Number 18,500](247e200c-5384-4ceb-9a07-9d6721247601.md) · *ft*
+- [Higher mortgage rates inflict ‘pain’ on UK housing market](8d1cb8e2-ed48-4d7c-ac19-2693973894b4.md) · *ft*
 - [Samsung profit surges ninefold to $80bn on AI chip demand](8943785b-0919-4a49-8ab5-48e4a35a6e00.md) · *technology*

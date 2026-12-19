@@ -1,6 +1,6 @@
 # 2026-06-17
 
-134 articles · [June 2026](../README.md)
+138 articles · [June 2026](../README.md)
 
 - [Letter: Why Britain needs a national commission on electoral reform](2faf925b-4ef4-42cb-a68b-cdf900938d68.md) · *ft*
 - [Mukesh Ambani’s Jio set to file for IPO as hopes grow for end to India’s listings drought](446baa8e-100b-4530-b53f-b3ba993025ed.md) · *markets*
@@ -56,6 +56,7 @@
 - [JLR to target US ‘millionaires and billionaires’ with hybrid and petrol cars](7577741a-7140-4340-9965-7e439b059a61.md) · *ft*
 - [Middle East peace deal could herald oil glut next year, says IEA](43a47462-3102-4f77-a2fe-d9cf1217ac2f.md) · *markets*
 - [Steady UK inflation removes any pressure for immediate rate rise](8c4cbebc-38df-4920-96a5-f1edddf69347.md) · *ft*
+- [As stubborn Keir Starmer digs in, Wes Streeting risks becoming biggest loser](9806ec63-e66f-48ce-a998-111e4cde0c1a.md) · *ft*
 - [Architect Omar Gandhi’s guide to Nova Scotia](95262f3d-da60-4009-b9c5-e73a82ea530f.md) · *ft*
 - [Bosses must master the detail without losing the vision](c85c88a8-f12a-47ca-b2f8-aa1b5eeccb39.md) · *ft*
 - [Buying Cursor could be SpaceX’s Instagram moment](16833c61-52ad-41f2-9d18-63b7298295b1.md) · *lex*
@@ -71,6 +72,7 @@
 - [Starmer avoids Trump spat at what might be his last G7 summit](5ab3614e-62b6-436f-b03f-c68d5a16452c.md) · *ft*
 - [Huntsman and Olin struggle to crack the formula for persuasive M&A](c9936f3b-0c84-463e-84a2-8af6da3acafe.md) · *lex*
 - [Tech’s private subsea cables are a threat to everyone else](f0d87ccb-57a7-4169-a1ae-2b7643f59cc5.md) · *technology*
+- [Germany backs French push for US-style tariffs and quotas](06b7fe04-25f7-445b-824a-135ae73596a5.md) · *ft*
 - [Thoma Bravo hands Medallia to lenders in one of private equity’s biggest losses](ae4b6c77-9b3d-46fb-a7fc-59f072e7291b.md) · *markets*
 - [Billionaire trader Alex Gerko loses tax appeal at UK Supreme Court](0d8cb50c-f17f-4af6-a5eb-e1f4206e3e96.md) · *ft*
 - [CME chief Terry Duffy to step down after reshaping global derivatives trading](a8f5ff57-5870-4c07-91b5-a0487e339ea1.md) · *markets*
@@ -110,7 +112,9 @@
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](63719128-b13a-400e-a952-51ed0e473ce2.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](6647d710-a001-4e29-87c1-6ec4bc1e67fe.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](76c16d57-8546-412d-9b76-0e55e6a79348.md) · *markets*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](7b003b18-e22e-4f3b-bf3a-59898de73553.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](81a33060-143c-437c-845d-8f49de3775e2.md) · *ft*
+- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](82d4f30e-da33-4e57-bc92-6fddc723ce5e.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](832322fc-b8d1-410a-ae86-b12e5c626079.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](8cb4609f-532f-4eba-8fa1-d7f07af88d26.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](9634ab68-1f84-4be5-bfbd-28f9c8e7317f.md) · *ft*

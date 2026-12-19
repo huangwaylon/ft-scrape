@@ -1,12 +1,13 @@
 # 2026-06-01
 
-135 articles · [June 2026](../README.md)
+147 articles · [June 2026](../README.md)
 
 - [Letter: Has Trump just delivered on protesters’ main goal?](f23af06f-8aee-4a19-bd02-cf69db7739c7.md) · *ft*
 - [Letter: SpaceX’s total addressable market — it’s pure cobblers!](19a24923-5a00-4b07-b6ca-d748471d4219.md) · *ft*
 - [Letter: The burn-up of satellites is threatening our biosphere](0458d72a-86b0-42e9-8346-0a8b00b2f170.md) · *ft*
 - [Letter: Japan offers EU a template for how to deal with China](b24a16f6-e53d-4674-a45d-468529f4bfec.md) · *ft*
 - [Letter: London’s resilience and growth are its main assets](b67aa9f3-5c38-4a54-8a2b-afcfd85a14f8.md) · *ft*
+- [Letter: Pope’s AI warning makes the most basic point of all](5124bdf4-0a32-4ce2-9358-761c8e3c07dd.md) · *ft*
 - [Letter: Australia’s voting system has a lot to recommend it](d1108f05-05c8-45e1-8438-46d2673b1935.md) · *martin-wolf*
 - [Jay Powell warns Federal Reserve is undergoing ‘stress test’](79a84d1e-e63d-4bb4-a5e2-a483114a2c6f.md) · *ft*
 - [Letter: Why oil exporters now risk a bout of Dutch disease](45d1db50-029b-404c-88bc-19a14af5303e.md) · *ft*
@@ -29,8 +30,10 @@
 - [Global asset managers capture just 0.1% of Chinese market in 5 years](cd3a8ce6-9d2c-4dc5-8fee-377b9a9a5a7b.md) · *markets*
 - [A record player that spins on air](2395f026-5f23-4bb0-a9f3-139e68e0b28c.md) · *technology*
 - [Argentine football boss battles Javier Milei ahead of World Cup](a0770d84-9453-42ad-92e0-70d3a105d1e0.md) · *ft*
+- [From Patricia Cornwell’s memoir to Simenon and a whodunnit at sea](16a2bebe-17fb-4621-8c4e-8139b92c8eb5.md) · *ft*
 - [The truth about the American profit machine](362ccc0a-d6e5-40df-817f-64aea4717cc8.md) · *equities*
 - [UK reviews research centres that link academia and businesses](8c4218c6-f073-4774-8075-fec389d30247.md) · *ft*
+- [Make That Movie TV review — Sam Campbell’s oddball sitcom luxuriates in its own chaos](ab2dc675-fa76-4ff5-ab99-b50ecc9aaef1.md) · *ft*
 - [Danish shipyard still servicing LNG tankers for Russia trade](945c6085-e14a-4acb-8e41-3986e7486480.md) · *markets*
 - [‘More harmful than helpful’: young people sour on AI](73fc962e-ce68-4521-9c5d-841a666eed10.md) · *technology*
 - [Iran war inflation shock set to fall short of 2022 surge](668d221d-0893-48ef-a2f9-fdfe4623031b.md) · *ft*
@@ -49,8 +52,11 @@
 - [French private equity group Ardian backs €5bn AI ‘gigafactory’ outside Paris](6756ca48-212a-40f6-bf8f-c07d21bd856c.md) · *technology*
 - [Young Britons pay the price of Labour’s choices](7b1500ea-ea42-4cd6-a03a-588a0f142d4b.md) · *ft*
 - [UK house prices fall in May amid Iran turmoil](183ceed0-c8a9-453b-875e-f2c77248fcea.md) · *ft*
+- [Chinese firms’ market share gains driven by subsidies, says OECD](885ca606-5339-47d5-8ee9-14593f5a8d11.md) · *ft*
 - [Wise shares slump over money laundering investigation](a90958b3-9de9-4b8b-a99b-ef6f9ed2c7f8.md) · *markets*
 - [Hungarian PM to remove president and other ‘Orbán puppets’ from office](5da845c8-b6aa-4a25-ad34-6bd97ddcd3f7.md) · *ft*
+- [Transcript of an interview with Andrew Bailey](77ebb3e6-91b7-4db3-bd67-522ac30c0f38.md) · *ft*
+- [Tip Toe review — Russell T Davies’s drama about a divided Britain is brutal viewing](508ae4ab-6cb7-4be4-a9db-a40ed5254d0c.md) · *ft*
 - [Opera Holland Park opens its season with Puccini’s glorious La fanciulla del West](b80ee1f6-ef39-47bf-a6bd-eea12267c6c8.md) · *ft*
 - [EU’s dealmaking machine grinds steadily on](e59cedd1-d678-4412-a39b-53155fe7bd09.md) · *ft*
 - [Putin could pay a personal price for failure in Ukraine](7b986a53-3f7b-40fc-99ef-953905963ce3.md) · *ft*
@@ -73,11 +79,14 @@
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](1e1ecc1b-a473-4956-8d62-20f18561a6b9.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](24e4e779-c803-4986-bf83-dafce2217d53.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](26fad68a-6783-42cb-9358-0f8d35864180.md) · *ft*
+- [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](299d322a-0e35-4505-be0e-b589eee0d3dc.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](2f9938c5-0309-4031-a99d-e285626f3edc.md) · *ft*
+- [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](3bd09f13-1302-4822-a211-60ea0c2fa5e5.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](3e911236-513f-4637-b3de-126f21a50376.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](40b3dfcd-b2d4-4888-abbf-5f56f7f2d0ce.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](43452280-d119-487e-9261-44adbe48dc3f.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](441922ec-f120-44db-93fd-aa9cfb57f0b3.md) · *ft*
+- [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](4882fa17-f814-4452-b87f-4b71dbe91fd5.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](66e408e3-fa96-45d2-89df-c4bd191b7ab2.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](6dc6b58f-aa15-435b-b317-6d9b5eb4172e.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](7368877c-41da-40b7-9d15-e6cb7332257a.md) · *ft*
@@ -100,6 +109,8 @@
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](d0b3650a-52fe-4e0d-9ef0-cdf73610a886.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](d39653b9-2897-434d-83f6-8016ebb9a0b3.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](d85d6816-68ca-4514-8a51-22a87dd0237a.md) · *ft*
+- [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](e3b88d7b-4329-42b4-9463-f29fad4ab3a9.md) · *ft*
+- [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](e94f0849-d32b-4410-b5d6-46f5b319475d.md) · *ft*
 - [Mandelson files as they happened: Labour peer told government it would ‘never regret’ making him US envoy](f3f31238-f46a-4fbb-8df5-db7719502dde.md) · *ft*
 - [Barry Diller launches $18bn takeover offer for MGM Resorts](2793d548-0535-4f0c-9959-14bf9554b8d0.md) · *technology*
 - [Donald Trump claims Israel and Hizbollah agree ceasefire after Iran threats](a4f1e36d-f3a5-4959-b227-133300f01be1.md) · *ft*
@@ -131,6 +142,7 @@
 - [UK cancer services left ‘fragile’ by the pandemic](60927948-eb62-4415-bc33-5ba3cef6e3d7.md) · *ft*
 - [FT Crossword: Number 18,389](86b4ad4c-4be1-4f67-b31d-a417823b2761.md) · *ft*
 - [Confidence in the value of a degree hits record low in England](8fc18e10-983a-4d16-819e-74522715f461.md) · *ft*
+- [Correction: Lincoln International](71d9a188-838e-4efc-b76b-b92bf3809ca1.md) · *ft*
 - [Aspiration Partners’ co-founder Joe Sanberg gets 14-year fraud sentence](99dd712a-3900-46af-bd63-3f10adc6d1e4.md) · *ft*
 - [Letter: Birth rates and birth dates](a893016a-7ead-452e-9dcd-7f58948a4e49.md) · *ft*
 - [Letter: Do China’s AI developers deploy a ‘kill switch’?](0f800db5-9c66-4be6-8bb0-5c8dd27e3d6e.md) · *ft*

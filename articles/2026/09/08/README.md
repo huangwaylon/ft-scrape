@@ -1,10 +1,23 @@
 # 2026-09-08
 
-61 articles · [September 2026](../README.md)
+101 articles · [September 2026](../README.md)
 
+- [Letter: How to end the discontent over sharing the spoils](213c0bb9-d4bf-4a4f-8d33-4b0ffc9901fe.md) · *ft*
+- [Letter: Lunching alone is under-appreciated](2163db8b-7569-446c-b2ec-db59d33eecfc.md) · *ft*
+- [Letter: China may have a solution to maritime cargo overflow](14e90a7f-e77b-4561-8eea-817dc43cf0a7.md) · *ft*
+- [Black-clad, balaclava-wearing ‘patriots’ take to the streets in Portsmouth](4f3e8b84-c7bd-4d3d-b2e4-2691e4ba9bcb.md) · *ft*
+- [South Korea’s AI property boom puts pressure on president](3ba7440d-c4f9-4f13-8e60-98719059d1a7.md) · *ft*
+- [India’s National Stock Exchange to list after finally clearing IPO hurdles](32bee3d5-f018-4e8e-86cf-7ebe37f6c4a3.md) · *ft*
 - [Argentina will file criminal case against Falklands oil driller](5a4cac41-4a23-48df-87f3-77db860a8284.md) · *markets*
 - [Huawei drives China’s push to make advanced chips](36333a53-4063-4aad-8df9-8d2f9d0048a3.md) · *technology*
 - [Is the global maritime order breaking down?](713122f2-9002-4645-b7fd-07975f8b9a08.md) · *markets*
+- [How we calculated the FT CEO Performance Ranking](092769b3-bb30-4ffa-9a3e-1e5083279a22.md) · *ft*
+- [The ‘water batteries’ that could be a crucial complement to renewables](76851dfb-fb94-4861-8f30-d10d67762f9a.md) · *ft*
+- [The next frontier in renewables: floating wind turbines](d29d0e83-8580-4d8b-bc3e-c6e81267ff2c.md) · *ft*
+- [Grenfell’s £1.2bn legal legacy](4d088758-d853-484a-8e5d-0413a39212a3.md) · *ft*
+- [European ‘wealth’ threatened by decline of region’s carmakers](8c7369b7-a803-4978-99bf-8b13a2550563.md) · *ft*
+- [Wear in the World: the suits loved by Norway’s high-flyers](52fef57f-3fef-419a-b64c-ca2eda5b747a.md) · *ft*
+- [Who is Britain’s best CEO? You decide](410ee6b6-177b-46fb-9e9c-d388322725c5.md) · *ft*
 - [The world’s approach to sovereign debt needs to change](e4853480-b6a6-4ae7-81d5-aa2cf819093e.md) · *markets*
 - [Offshore borrowing in renminbi hits record high of nearly $150bn](1de12ab6-0343-4113-a832-b0f11c3a9b7a.md) · *markets*
 - [Anthropic and OpenAI bankers push for top-tier credit ratings post-IPO](aa304856-cade-4ad8-a2bf-2dd34fa75b1b.md) · *markets*
@@ -18,11 +31,17 @@
 - [The cost of being Apollo](2f0b8e53-60dc-4d31-b31f-9534908c10ae.md) · *markets*
 - [Global shipping rules are collapsing, say maritime nations](c6517e52-b855-487c-8408-7071936cf3b0.md) · *ft*
 - [AI is ushering in an era of mass toe-treading at work](ed214778-2a6d-4862-99b5-abc256daff92.md) · *technology*
+- [Transcript: Is the global maritime order breaking down?](6caddfd7-44a2-4908-b159-01f0bc3843e5.md) · *ft*
 - [Colin from Accounts season 3 review — a fond farewell to one of the best comedies on television](44ef7fd5-557a-4b40-902b-fba8dc2640cb.md) · *ft*
 - [Mistral raises record €3bn as Europe strains to keep pace in AI race](adbf5262-c4d5-4312-a9b8-4d3cf30c9e00.md) · *technology*
+- [Antitrust not the enemy of industrial policy, says EU competition enforcer](e38fbc18-f0aa-4d0b-84ca-4b8a2dcf419a.md) · *ft*
 - [FTAV’s further reading](e7f51e7c-d272-436f-b918-3de002bf85d9.md) · *alphaville*
 - [The strangely disappointing EM inflows](5cc2d577-0418-4728-8657-aa6b2efb6597.md) · *unhedged*
 - [Australia proposes opt-out law for social media algorithms](0bdd8292-efaa-4329-b41e-d81a5063c4c0.md) · *technology*
+- [Russia launches missile strikes against Kyiv as pause in raids ends](0815cd34-bf4c-4771-8bf5-710eff286763.md) · *ft*
+- [Singapore raises PM Lawrence Wong’s pay by $1mn](f06ee0ea-adcf-44ec-80c9-bb616885d8de.md) · *ft*
+- [Novartis shares sink on latest trial setback](521509c9-fe11-45f6-8177-427c91f84769.md) · *ft*
+- [July wage data bolsters case for BoJ tightening this month](be7c3d20-4e4f-4a73-8927-cc5a4d6cccca.md) · *ft*
 - [Reading scores plummet as ‘digital distraction’ harms students](0b38ab3f-c12a-44e2-8b42-f2d7e5cdc52c.md) · *technology*
 - [DWS embraces Deutsche Bank name eight years after distancing itself](b5cb6500-89be-42a4-a417-e0d252e5e0e8.md) · *markets*
 - [The complicated implications of the spectacular ‘Apollo premium’](98d06e87-83f0-45dc-b69b-418fc789ac96.md) · *alphaville*
@@ -30,28 +49,48 @@
 - [Saudi energy facilities hit by wave of Houthi strikes](d9bc67e2-97f4-47ef-8de5-1ae48d841018.md) · *markets*
 - [Will data centres avoid the curse of the mega-project?](9f2c4755-6425-420c-a061-1a76a6da7c6d.md) · *lex*
 - [UK pays highest borrowing cost since 1998 at gilt sale](b23151c3-b4c1-4f96-a801-f3507d907cc7.md) · *markets*
+- [Liberty Global seals €669mn towers sale ahead of Ziggo spin-off](3892b29e-f905-4082-9a2c-4969970d3d35.md) · *ft*
+- [7 things to know about Christopher Kane at Mulberry](9a02361c-658b-4c85-bee4-741f29159bb4.md) · *ft*
 - [The counterfeit cigarettes made inside the EU](a5092cb2-1625-47b8-b0b2-7bafefdd05da.md) · *ft*
 - [Europe plays catch-up in space](e8273e59-36e9-42a0-a7f0-8df556480c75.md) · *technology*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](35000493-77ed-4d13-971c-491eae71e1a7.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](359e9dac-cc19-4a93-8155-3d087adf4103.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](4f70f0ab-3a3e-488a-bc57-b5b21129af92.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](57b32dda-f275-4857-99ee-4d5ed0d30883.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5a57549f-d67d-4352-b15f-f8a5a2c87953.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5ad0e4c8-1e0c-4b14-a5ec-9d5a5575d69d.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](624d0939-e012-4e91-aa05-403ff31ec657.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](6da75e1c-395e-406d-ba15-6eabb6f0e21a.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](879de504-0906-4c4b-8c7d-5eb412992c50.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](a69a5586-d8da-4cd0-9ba9-78d11f44130e.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](b4d93453-6ced-43c8-be2b-db7fe6124f9c.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](c7a35335-6f6c-42b6-8d38-71194f13665a.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](d88760f7-839d-4b8c-9e94-86e98436069e.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](db2ce56c-cd8c-4e98-8bb3-f69a046ad70c.md) · *ft*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](f8e86421-c351-40d1-9b69-b0f07c35fef4.md) · *ft*
 - [Innovation is the answer to Britain’s elusive growth problem](53d6b648-ea21-43a9-ba89-f1102462ff9b.md) · *technology*
 - [The yawning gap between ambition and action on nuclear energy](4320e779-73ab-4e56-ad13-9d5e9aa48b3c.md) · *ft*
+- [The new fiscal threats to monetary policy](dda770b2-79b4-48bb-b141-0e1291d08115.md) · *ft*
 - [Ceuta demands EU help over migrant ‘pressure cooker’](a386c753-9f55-4429-b2c9-251d3bff8f58.md) · *ft*
 - [Is it time for Eurozone GDP ex-Ireland?](769abc3f-5e34-41b4-946a-16cab58010a7.md) · *alphaville*
+- [Iceland summons US ambassador over Trump’s Stars and Stripes map](792e9e30-7a96-402c-a472-d7304f5bc1ef.md) · *ft*
+- [Israel retaliates after UK bans trade with Israeli settlements in West Bank](990e71e5-bfa3-4ebb-963d-f8693c5ac7b1.md) · *ft*
 - [Former Swiss bank lobby chief convicted of bribery and money laundering](700806be-ecba-4c0b-92a9-cc32d7feded4.md) · *ft*
 - [Cerberus nears £1bn deal for Goodwin defence unit](d264136c-8215-4ac6-a1cc-1efeb23ae5cd.md) · *markets*
+- [Heathrow and Gatwick flights disrupted by air traffic control failure](f1a7b7be-1444-4f2f-80ca-905c8630f295.md) · *ft*
 - [To safeguard Israel’s future, the UK is right to sanction settlers](ef50aed1-e50c-4cb6-a418-266476fb2829.md) · *ft*
 - [Young Americans have never witnessed a functioning foreign policy](2e97fb28-24cf-4ab0-89b1-454b4f97cdbc.md) · *ft*
+- [The Whisper Man film review — Robert De Niro and Adam Scott star in trope-heavy serial-killer thriller](7ead6968-841f-40b6-8893-e371c9d5555a.md) · *ft*
 - [UK selects Canada’s statistics chief to run data service](2a69d864-a953-40b1-85ce-b6256ca411fc.md) · *ft*
+- [Putin praises US peace efforts in call with Trump](76d33021-57c6-4240-ae0b-cd4a79a24980.md) · *ft*
+- [EasyJet sued for $72mn over abandoned planes in sanctions dispute](0f17f81a-e13f-428e-ba1d-ba4da6e6f402.md) · *ft*
+- [What follows quiet luxury? Róhe is bringing the calm](45e03149-1615-44b8-8418-0c5c86827f0d.md) · *ft*
 - [Apple looks to AI capabilities to drive its new foldable phone sales](944fd36f-8f91-4178-b05a-2b961c44e310.md) · *lex*
 - [Elon Musk documentary hits Venice Film Festival with cold dose of reality](a0b60864-3655-4397-9f4d-e66ae9c57ded.md) · *ft*
 - [Growth in every postcode: good politics, dubious economics](f13d5f54-deaf-4d44-9e8f-e91f5972b064.md) · *ft-view*
 - [Gaming group Evolution’s own report found it made money in banned markets](ef63744c-ab6f-48ad-980b-010bd7c677af.md) · *technology*
+- [War and weather threaten another burst of UK inflation, BoE governor warns](faa622d9-0faa-4578-b908-4e77b72a8d44.md) · *ft*
+- [Smithsonian head to resign after Donald Trump attacks US slavery exhibits](d1d0054d-16ae-45b4-b2e1-421ce5461041.md) · *ft*
 - [UK says it will force tech giants to stop children sharing nude images](c167b64d-aa04-4e6a-9dda-06ad70a36c52.md) · *technology*
 - [Meta unveils AI personal assistant linked to WhatsApp and Instagram](5816292b-c36b-4c22-aa50-2680b9970382.md) · *technology*
 - [Unhedged Live: How Katie was “right all along”](d96465e2-4ce4-42a3-b138-fc1d003af08a.md) · *markets*
@@ -60,6 +99,7 @@
 - [Transcript: Unhedged Live — How Katie was “right all along”](23dc5734-d134-4664-a6a8-540a236ffc8f.md) · *ft*
 - [Oil nears $100 as US launches new strikes on Iranian tankers](b460b828-6183-4914-9140-5dfb6d61312c.md) · *markets*
 - [FirstFT: Oil hits $100 as fears rise over global supplies](0715a142-311f-422f-a9dd-9e31bc3d7d61.md) · *markets*
+- [FT Crossword: Number 18,475](f2ca3ff6-6ac8-48c4-8f59-266bc9c6f414.md) · *ft*
 - [CVC hires TPG’s second-in-command Todd Sisitsky as co-CEO](2b171670-c0ce-442f-85a0-2d475369ffa3.md) · *markets*
 - [US bans Canadian dairy, motorcycles and most alcoholic beverages](639d8eac-fd8c-4557-a852-f826501681ad.md) · *ft*
 - [OpenAI faces competing claims around maths breakthrough](4d6d28a0-4b12-438e-8850-4b3d49fc57f5.md) · *technology*

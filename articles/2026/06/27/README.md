@@ -1,10 +1,11 @@
 # 2026-06-27
 
-54 articles · [June 2026](../README.md)
+59 articles · [June 2026](../README.md)
 
 - [Trump administration allows some access to Anthropic’s Mythos](4b578b5c-258a-48f5-a5e9-15eef5659573.md) · *technology*
 - [Apple seeks to buy memory chips from blacklisted Chinese company](d72a25e2-7bde-4aa9-bd8d-0c4f3d6cb2cb.md) · *technology*
 - [Charlie Gladstone: ‘My father looked backwards — we’re looking forwards’](7b0cdf18-b260-401f-bc48-13b1a4101064.md) · *ft*
+- [Ask a stylist: Is there a more modern way to cover up at the beach than a kaftan?](1fb9fdbc-5770-4d81-9f17-c9be7c80ef1d.md) · *ft*
 - [The HTSI watches and jewellery special summer 2026](11cd5112-d986-4db9-91b9-10fed7dfed23.md) · *ft*
 - [Enter the mega gem](d102eab5-a8e5-4c3a-8627-b8aace90fdea.md) · *ft*
 - [HTSI editor’s letter: how I learned to love jewellery](b79ef4b4-3001-4a9f-a443-eb6422239259.md) · *ft*
@@ -20,7 +21,9 @@
 - [‘Clever, laser-focused cooking’ — Jay Rayner reviews Teal by Sally Abé](ea8cac0d-0eeb-4226-8297-cfa90f3ad9f6.md) · *ft*
 - [Argentina plots ‘golden passport’ scheme to pay down debts](2f32bd0f-ea86-4ff6-858a-475f3ce8f6ad.md) · *ft*
 - [The £700 white burgundy was good. Better yet were the least expensive bottles](2beadf8b-992d-4a14-aa10-965ef6694ab6.md) · *ft*
+- [Cheap tuna, bad bread, forbidden cheese — and very good sandwiches](6acaf465-6d34-417c-90bc-7c430c45bca9.md) · *ft*
 - [How will the ‘King of the North’ tax the wealth of the south?](08039dd6-0863-4836-806a-921151e398a1.md) · *ft*
+- [Forest bike co-founder: ‘Raising a lot of money just makes learning more expensive’](013a4b1b-3630-4536-9176-c4ba8942c60e.md) · *ft*
 - [The Nazi files shedding new light on family secrets](22295531-bf83-4ba9-9c34-d5f04a73ca9e.md) · *ft*
 - [The lonely torture of Wimbledon dreams](f76aea5b-bb0a-44a7-abde-3aa7127673cc.md) · *ft*
 - [The search for thousands of activists missing in Dhaka’s ‘House of Mirrors’](e4311309-1a6f-46c6-beaa-5b4095f6748b.md) · *ft*
@@ -34,10 +37,12 @@
 - [Abelardo de la Espriella, Colombia’s new Trumpian tiger](ec1f4ef3-1a8d-41f1-9071-dd8dbbd10e71.md) · *ft*
 - [Indian snack giant Haldiram’s cooks up European expansion](61b2e5e4-7080-4a04-b134-a7df78d3b046.md) · *ft*
 - [Greenspan and the important art of Fedspeak](3fe2e511-533f-4e32-9575-0f16bec625cd.md) · *ft*
+- [Mistrust between the Treasury and MoD is holding back UK defence](49147b1d-ea15-404e-b3eb-e22e84688aca.md) · *ft*
 - [Burnham catches a bit of luck with gilts](53bb6634-2e9b-45ed-a505-4242a7342ac7.md) · *markets*
 - [Extreme heat elevates national security risk at London climate week](d96518b8-e8e0-4e80-bac7-a286108fcc40.md) · *ft*
 - [Ocado major shareholders mount rearguard action to save CEO Tim Steiner](60a5e029-4c68-4a4f-be19-80902b686306.md) · *ft*
 - [Baltic states urge EU to speed up ban on Russian oil imports](573aa813-43c1-4c2c-aa1d-72f05af960ab.md) · *markets*
+- [Messi, Mbappé and the race for footballing immortality](a88262cd-6277-4f16-b00f-e4a4186b57dd.md) · *ft*
 - [Luxury may be in the doldrums, but perfume passes the smell test](8a88235d-93ab-48ad-a748-278585b8c3cc.md) · *lex*
 - [Clive Davis, music executive, 1932-2026](07912c3b-b5ba-4ca3-b12e-1958db4f178a.md) · *ft*
 - [EasyJet’s top shareholders hold out for £5.3bn bid from Castlelake](fbf9a002-cd8a-432e-91b7-df08f2cefd3e.md) · *ft*

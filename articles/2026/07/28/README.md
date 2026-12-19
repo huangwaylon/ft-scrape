@@ -1,6 +1,6 @@
 # 2026-07-28
 
-84 articles · [July 2026](../README.md)
+95 articles · [July 2026](../README.md)
 
 - [Fourth UK heatwave as wildfires burn across Europe](5b8461ee-c915-4299-be2d-7f29bd088b48.md) · *ft*
 - [Letter: Fusion energy has long been a stellar ambition](28086ff0-8c80-4f9c-8a8d-25135bbe3ccc.md) · *ft*
@@ -11,9 +11,11 @@
 - [Chip stocks tumble as AI sell-off deepens](f8c03b5b-e194-4236-82c3-389b6f5dd7ae.md) · *markets*
 - [Johnson & Johnson to pay $5.5bn to settle US talcum powder lawsuit](a05d4748-cd84-4c2a-ac30-1c8e87799b10.md) · *ft*
 - [Ares’ big play in private equity](0d9d71e1-e100-4d1a-845f-c82802a0b3f7.md) · *ft*
+- [UK restaurants under strain from extreme heat rush to install air conditioning](bd24ab7b-0312-4156-ae8b-4f25bd5223da.md) · *ft*
 - [Investors snap up bundles of UK properties as housebuilders offer discounts](2a637f34-38d2-43d6-aff6-f42d1dccb3d7.md) · *markets*
 - [Europe’s wind turbine makers examine merger prospects to create champions](4df77923-3ed1-4b90-90fa-d62d73900b03.md) · *markets*
 - [Scottish data centre boom spurs backlash](90bfe788-843a-4f2e-8f92-20b32e7f936f.md) · *technology*
+- [Five easy ways to update your summer evening style](72742e1e-d107-44c2-b26f-70ac711aad79.md) · *ft*
 - [Diary of a garden rescue: Patrick Grant swaps ‘Sewing Bee’ for beekeeping](8d07cc26-4cdb-46e3-8e16-6487e7956d30.md) · *ft*
 - [The London members’ clubs joining the wellness revolution](0a9c2833-b913-460e-8d79-c1b8ea661c08.md) · *ft*
 - [Hedge funds reap big profits from Wall Street index shake-ups](fcf3faaa-1184-4d0a-b47f-54bd035449bb.md) · *markets*
@@ -34,6 +36,8 @@
 - [Don’t underestimate the economic power of a UK vibe shift](976c453c-ae12-4318-be50-e8347b385637.md) · *lex*
 - [Transcript: Ares’ big play in private equity](5d48ac8a-8fd4-44ef-a65b-f8a42e9f24b3.md) · *ft*
 - [Is a private equity megadeal brewing?](d471f2f4-e720-4684-86fd-21713daa4119.md) · *markets*
+- [Polish opposition rift hands Donald Tusk pre-election boost](cc27661a-9a6f-4e55-bfa3-64afd7107655.md) · *ft*
+- [TotalEnergies benefits from EU sanctions reprieve on Russian gas](0ee947e4-0b2a-48e4-93de-2c7985662f14.md) · *ft*
 - [DCC board grapples with an M&A ‘laggard’s dilemma’](0c734fbf-73f1-473d-a2fa-a59880bac4d6.md) · *lex*
 - [BYD takes on Japan’s ‘kei’ car market with tiny EV](c6e66af7-5ffe-46ff-8936-78d742c1cdfd.md) · *ft*
 - [Bank of England to raise rates this year if energy prices stay high](b11cae2f-e210-48ad-8665-3243c7b86e13.md) · *ft*
@@ -42,6 +46,7 @@
 - [FTAV’s further reading](37ad8ef8-eaa0-4f01-adf5-fc7bf5b20cb9.md) · *alphaville*
 - [Tariffs and Treasury yields](f917cd45-785a-45dd-9826-e8efed7003c0.md) · *unhedged*
 - [CXMT’s blockbuster IPO delivers windfall for its home city](d6439cb3-5a9e-4f6e-b5d6-b0e5621567c4.md) · *ft*
+- [Mercedes-Benz cuts annual forecast amid China slump](2d357713-ddb1-4a93-8f7b-a84947e6996d.md) · *ft*
 - [Barclays profits boosted by market volatility gains](6b2c9eb1-24f0-4117-a390-cfcdfdaad3a9.md) · *ft*
 - [Coca-Cola and Unilever sales surge after World Cup marketing blitz](6cb23b3e-42bb-488b-bdf9-ecd1eee5495b.md) · *ft*
 - [EY fined £1.2mn for breaching standards on Made.com audit](29d6edcc-4499-4655-bfec-0060bea95a66.md) · *markets*
@@ -58,7 +63,10 @@
 - [What is the state of play with the energy shock?](c1b2cd1a-d5b5-4bf6-ba51-264c2401d75e.md) · *markets*
 - [Trump’s waning sway over the world](3441b5aa-9d58-4829-bd2e-b2c0ce0198f1.md) · *ft*
 - [Fire-ravaged France evacuates tourists and braces for new heatwave](b0dfd771-a6d6-476e-a435-7a5aedf2f820.md) · *ft*
+- [A truly progressive VAT would solve a lot of UK tax problems](3c62f28e-d7bc-409e-af17-61002472f3f7.md) · *ft*
 - [Boeing results dragged down by Air Force One refurbishment costs](e8a4b77a-f420-409a-938f-17521c5ba7bf.md) · *ft*
+- [Fifa plans $20bn commercial vehicle to lure external investors](819cc297-4e1e-493b-91b3-e6b12519214b.md) · *ft*
+- [Trump sets stage for Netanyahu meeting amid tensions with Israeli PM](ba86f426-0386-4afb-acb8-cdd56371a5a8.md) · *ft*
 - [Maybe the chips are down because memory’s too expensive](d5b45659-ecd5-4bb5-93d0-56b99c798b9d.md) · *alphaville*
 - [LA Dodgers-owner’s insurer acknowledges loans to ‘Dodger Tickets’](0f1e293c-f58c-4849-b576-00b9e4a53d97.md) · *markets*
 - [Apple tops $5tn valuation for first time](024fb6a1-fb39-4b2d-be3e-2393ed62482a.md) · *markets*
@@ -68,8 +76,10 @@
 - [Turkish politician hit by rent-a-crowd scandal](67236718-fe1a-42bc-9b40-1343f117a973.md) · *ft*
 - [NHS England reprimanded over Palantir data access omission](e793ad97-7649-4c07-b709-3fb662fff477.md) · *technology*
 - [Wildfires are entering tipping-point territory](3e99a9ea-f2b9-48b0-a346-e7a16065966c.md) · *ft*
+- [Children of Wolves — a thrilling tangle of scheming and sexual tension in Istanbul](842f9eee-2608-4ec9-92e6-8db30623b4b1.md) · *ft*
 - [Ebay pays couple $56mn for its role in cockroach harassment campaign](1ed4aee0-cbb4-4c98-a2aa-34971ded2583.md) · *technology*
 - [Shipping group CMA CGM boosted by customers stockpiling to beat Trump tariffs](8be7a9f5-a440-4f3a-9b0f-1a1358242c35.md) · *ft*
+- [Kering’s shares rise 11% after Gucci owner returns to growth](afdf9b5d-48bf-4792-85f0-cbde9a8c9031.md) · *ft*
 - [UK charities hit after specialist bank shuts off online services](4213bfb6-6204-47a5-ba1d-99db1d52ca5f.md) · *technology*
 - [Mike Ashley’s Frasers Group builds stake in Burberry](93e23b1c-78c6-42ee-aa15-9865c4980369.md) · *ft*
 - [The US should stay open to open-weight AI](3e9e7e69-08c5-4c31-af50-f7d057815946.md) · *ft-view*
@@ -78,6 +88,7 @@
 - [Keiko Fujimori sworn in as Peru’s ninth president in 10 years](e18fbfc5-bc81-4758-9a82-cc3d53a590e1.md) · *ft*
 - [The return of monetarism?](0adc5542-5fec-42a8-b136-8d3f8932233a.md) · *markets*
 - [Andy Burnham wants partnership with private sector, says UK business secretary](47e4eb75-c995-40d7-85b1-2f05ff57cee0.md) · *ft*
+- [Transcript: The return of monetarism?](f87c0392-38c1-4e1e-b9d7-dd67ad2ae129.md) · *ft*
 - [EU warns it will investigate Fifa’s $20bn commercial venture](ca8893d3-41c2-474f-b140-85072149a5e5.md) · *ft*
 - [World’s biggest EV battery maker pivots to AI, grids and ships](13351971-76dd-4284-a81e-3ffd8ec4e351.md) · *technology*
 - [FirstFT: Mark Zuckerberg says US should not ban Chinese AI](1c90934c-80c1-422c-b95b-5821a6fa9ec7.md) · *equities*

@@ -1,35 +1,43 @@
 # 2026-09-17
 
-81 articles · [September 2026](../README.md)
+99 articles · [September 2026](../README.md)
 
 - [Letter: Masters in Marxist norms?](befe09f6-b142-43a2-b5b7-7490e28982ee.md) · *ft*
 - [Letter: Poetic counterpoint to Trump’s election ‘dividend’](04f1581e-c12c-4430-a283-0e78c5edada8.md) · *ft*
+- [Letter: Questions Anthropic needs to answer ahead of its IPO](3fb504a3-e4e4-4c77-bc3a-747add582a4d.md) · *ft*
 - [David Miliband: ‘Peacemaking has gone into retreat’](00ae612a-8df8-41e6-bf88-dc2e617fce01.md) · *ft*
 - [Fed interest rate rises are back](7d11c26e-cb57-4df6-9847-9e9dfe74f579.md) · *technology*
 - [Sailing technologies prove value beyond marine sector](8c8f0e0a-1177-4245-a1e1-d0e15cda4772.md) · *technology*
 - [‘I had a superpower’: investors pile into mind-reading brain implants](d7650673-23e9-4e41-81c9-d479c24705a0.md) · *technology*
 - [Women sailors challenge old-school maritime culture](0153dcb4-8837-45e7-8e8f-98454ab8c0c3.md) · *ft*
 - [Ferrari aims for ocean-racing records with Hypersail](7adc83b1-f50c-4092-82ab-9290fa6c904b.md) · *ft*
+- [America’s Cup makes bid to ensure long-term future](b697df29-d2b4-4d01-98ed-f051de1f9ad2.md) · *ft*
+- [Partner to The Ocean Race pushes contest to rewrite rules](1dbc97ca-0277-4599-abe4-57ac82b85b49.md) · *ft*
 - [The era of AI warfare has arrived](686429c0-daf3-42a5-9b7c-7ff06eb291ef.md) · *technology*
 - [Barclays hit by staff backlash over return-to-office rules](ca551e46-8ced-4e63-ace1-bdf20caedce7.md) · *ft*
 - [Google DeepMind offshoot nears $4bn valuation just a month after founding](0b83cb60-0d07-49a7-a46a-654077a75b39.md) · *technology*
 - [Why am I so angry? Marvel’s Wolverine gets introspective](6f7a74a1-ccf5-4f70-bec4-94551d8ac8f9.md) · *ft*
+- [Home renovation on a tight budget? Try dragons, rocks and silk offcuts](5f9d24ee-f51c-47d1-9a39-d1b28dfaac43.md) · *ft*
 - [‘Our first trial batch got contaminated. We wasted thousands’ — Dash Water co-founder](7091cca7-4035-44b2-a0fd-d0b8b1fff997.md) · *ft*
 - [Who was right on job creation — Adam Smith or Schumpeter?](9edd3f8c-c28b-4532-b5c1-fa55ad71e432.md) · *technology*
 - [Nick Candy-linked company won mining rights days after he met dictator’s son](25c69be0-d2f5-4341-bc7f-f671c01ddb39.md) · *markets*
+- [The rebel offensive that shook Saudi Arabia](d63eb228-87a6-4cce-99fb-777532cd4012.md) · *ft*
 - [The social-media echo chamber is skewing inflation expectations](23d35821-2d3f-4e55-8ada-99bcbacdc066.md) · *technology*
 - [St James’s Place looks smartly attired for the AI wealth party](73b7c439-8905-4509-bc09-1a8965146da2.md) · *lex*
 - [Japan has good reason to welcome arrival of driverless taxis](a5f012e4-7948-4a7a-b024-5a76ba10704c.md) · *lex*
 - [The Apple trust premium in the age of AI](f5325951-7049-4d3a-97e4-cbe34f9058d8.md) · *technology*
 - [Heatwave triggers potato shortage in Europe](8eda412f-caed-4b31-bdee-b76fc9f3ba82.md) · *markets*
+- [EU asks China to voluntarily limit hybrid car exports](0b45cb01-7f62-41c5-8c48-10c47f2e1ae6.md) · *ft*
 - [Mergermarket owner slashes jobs as pressure mounts on Andrea Pignataro’s empire](56148283-fea4-4055-a709-04f6ce211d87.md) · *technology*
 - [Al Gore downplays AI threats and touts its climate potential](ba945e37-7d9c-4846-b4f4-ce5ec47f06a0.md) · *technology*
 - [Why Mark Carney’s romance with Europe can only go so far](7b1a00f1-6842-4f5e-ace4-d6a57e98b21e.md) · *ft*
 - [Transcript: Fed interest rate rises are back](972fd5e9-4251-49f7-9250-62a0d510395a.md) · *ft*
 - [The private equity hand rolling up the Algarve](6e418231-33f5-4fda-83a0-28ceb0a64d6a.md) · *ft*
 - [Vue explores London IPO as cinemas emerge from ‘six years of hell’](8767b80b-3fd8-4747-b538-98ed8a4afe11.md) · *markets*
+- [‘Compound crisis’ behind Nepal disaster, scientists report](5e5b4bbc-cae0-4324-b8bf-83fa8a095d66.md) · *ft*
 - [Moonshot capitalism](9f5ca8e1-b64d-4959-9d26-0ad94f127f28.md) · *technology*
 - [US rate rise jolts yen ahead of Bank of Japan meeting](5226dcb7-d89d-4b68-981f-b2736d7e4dca.md) · *markets*
+- [Transcript: David Miliband — ‘Peacemaking has gone into retreat’](6865477e-bf35-4804-8251-e75093ecdf01.md) · *ft*
 - [Either Meta Glasses are selling extremely well or this Citi survey might have some issues](2739954a-816a-465a-ae21-7d846bb70365.md) · *alphaville*
 - [Von der Leyen advances EU defence pitch with army of new ideas](5d1dba1a-db81-464d-b2d0-9e0741010560.md) · *ft*
 - [HSBC axes $38,000 school fee perk for new Hong Kong bankers](3edfa4b0-a492-4627-b9ac-e6f11583242d.md) · *ft*
@@ -38,15 +46,18 @@
 - [Japan’s Sanae Takaichi reshuffles cabinet in signal of confidence to markets](3ab370c5-2ea2-43c8-835c-977d8f0b51f4.md) · *ft*
 - [OpenAI discloses new ‘concerning’ model behaviour](2c34414a-5381-4083-ac34-00bbe67ef8db.md) · *technology*
 - [China’s US Treasury holdings fall to lowest level since 2008](69f02abc-e0dc-46e5-aa6c-61d209e095d9.md) · *markets*
+- [Thanks to Rishi Sunak, the UK is helping put the brakes on AI](c5843a3d-51a3-4508-915c-6206351aeb97.md) · *martin-wolf*
 - [Trump family-backed drone maker signs agreement with Pakistan](b114584c-524b-4022-b0ed-438211bd3d38.md) · *technology*
 - [AI boom obscuring global trade disruptions, warns WTO chief](61f61355-5b21-4a48-b324-9bd4b5b6777b.md) · *technology*
 - [Wall Street warns trading boom is losing steam](3bb7e0e8-6aef-4b6b-a5f0-f472a2655c1f.md) · *ft*
 - [What’s the skinny on skeleton watches?](5d851855-d751-4312-9a41-a960b1c8d4eb.md) · *ft*
+- [No country for independent central bankers](b1696209-2080-4714-9d5e-e5724200ac4d.md) · *ft*
 - [Chattering central bankers are good, actually](b4d3b969-76e8-49f2-8528-4d34a810e7a4.md) · *alphaville*
 - [China’s AI labs must accelerate development, says Huawei chair](c1f4cacf-098a-4776-b76b-fb741ef36fa6.md) · *technology*
 - [Bricks are no longer just for walls](6c42f15a-54cf-457c-b2f5-7004000e08c9.md) · *ft*
 - [Hernan Diaz on his novel Ply — ‘The gesture of the book is very punkish’](eb43eaa4-5eef-425e-8b93-7c69a05e7944.md) · *ft*
 - [There is no ‘one size fits all’ solution for the energy transition](44702d5a-b4b9-4aa8-88cf-5436f3d24311.md) · *markets*
+- [Turmoil at Tata deepens as board reverses executive chair’s exit](c34d492b-1468-47cb-8036-12a4a0627ea0.md) · *ft*
 - [Bank of England holds rates steady but hints at tightening ahead](cc14705c-22a9-431c-a98d-b9577be8aab5.md) · *markets*
 - [What a maths fracas tells us about AI and innovation](c947c940-b703-4a91-9397-bdb2347d7922.md) · *technology*
 - [UK lenders raise mortgage rates as inflation fears intensify](72e4a91f-5d56-4971-8083-f7ea919c2a29.md) · *ft*
@@ -67,18 +78,25 @@
 - [Workers at Diageo’s largest distillery to go on strike as demand slumps](1f51ef4d-fe4d-484c-ba4c-9b0048f03ce2.md) · *ft*
 - [Genomics addressed its ethical concerns, AI can do the same](66403f97-a2f4-44d9-8835-d68e916981b2.md) · *technology*
 - [A Killer Story TV review — fascinating true crime docuseries about a Kansas double murder](167073dd-9796-4685-acf2-b29cdabecbc2.md) · *ft*
+- [Gustavo Dudamel takes the reins at the New York Philharmonic](18b038d5-483c-486d-962f-77ef8c6d4e08.md) · *ft*
 - [Going faster will only slow AI down](b97ac029-271b-44d2-8641-bd8eb1dc7ab1.md) · *technology*
 - [Bank of England’s bond plan brings finality to quantitative tightening](cd58a4c3-3a62-41f2-a7b9-a0da73d6e5f4.md) · *markets*
+- [Glencore suspends senior executive in review of ties to iron ore trader](755798b8-c16a-4d3f-b01f-47c3e334839a.md) · *ft*
 - [Rising rates throw a spanner in investment bankers’ spreadsheets](0480bd32-41e7-465d-b828-156edae94ecb.md) · *markets*
 - [Carney is playing a bad hand well](d458070f-fbe4-477d-8574-60a3dddce149.md) · *ft-view*
 - [Where Ed Sheeran really went wrong on Macklemore and Palestine](80b8af15-fb41-414f-86ae-21d7c623356c.md) · *ft*
 - [Has AI broken the old VC model?](8c4143c7-f846-43a0-807a-b460fff7cd75.md) · *markets*
 - [Addison Lee founder loses £20mn tax battle over ‘non-dom’ status](49b61634-7a5d-46c4-8c43-c20ed2196ca9.md) · *ft*
 - [Sun, stats and suspicious productivity](fc324c65-11d6-473d-b15b-deef27cbadc2.md) · *alphaville*
+- [Hispanic voters feel ‘betrayed’ by Trump, top Republican says](0b3d10cb-a321-429f-879d-86e1bee82efe.md) · *ft*
+- [Reform UK’s mega-donor backed a friend’s libel claim. Now he controls her home](21aa563b-2cd1-4f09-b505-fcf579248fe6.md) · *ft*
 - [Bank of England follows FTAV advice](46e25252-9e1e-4ead-aa56-293a0f09a393.md) · *alphaville*
 - [OpenAI staff knew the ‘existential threat’ AI posed to publishers, New York Times claims](3df8edae-ae3b-4f56-83a3-40602edc17a3.md) · *technology*
 - [US regulator opens markets to tokenised stock trading](b528698e-9b04-4497-9d22-67e401be21d3.md) · *markets*
+- [Trump administration approves $24bn sale of F-35 jets to Saudi Arabia](9934acc6-6b06-4f2e-a37a-6cf0869092cb.md) · *ft*
 - [News alert: Fed acts normal](aae540dc-9ad9-4aaa-b112-b1d301d965b8.md) · *ft*
+- [John Healey to urge Brussels to include UK in ‘Made in Europe’ policy](267dfd88-0eda-409a-9370-21c477ef0724.md) · *ft*
+- [FirstFT: Venezuela nears deal to transfer $4bn gold reserve to New York](f89ed081-c025-4d69-bc41-9f5564c8b441.md) · *ft*
 - [FT Crossword: Number 18,483](abee9d30-136a-4cfc-b57b-4b0004f04090.md) · *ft*
 - [UK losing £1.3mn a day on nationalised steelworks](50f1f686-528c-4c1c-b014-e628da7c055f.md) · *ft*
 - [Thames Water should be temporarily placed under public ownership, MPs warn](76616441-6419-4792-9d27-31c5fa436dc4.md) · *ft*

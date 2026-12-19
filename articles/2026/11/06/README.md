@@ -1,33 +1,71 @@
 # 2026-11-06
 
-42 articles · [November 2026](../README.md)
+87 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,525](7d0c79ab-3bbf-4669-ac38-d362a1dbed05.md) · *ft*
 - [China’s block on SoftBank deal fires the starting gun on the robot wars](77b31f52-0485-414b-be6a-198d71fabc1a.md) · *lex*
 - [Blackstone doubles lock-up periods for some Asian investors](97215edc-736f-45f3-84ee-c1ae0c89493a.md) · *markets*
+- [Merge police into 10 larger forces, says Met chief](aa2f03e3-e73e-48c2-b183-610fa00051e1.md) · *ft*
 - [US lawmakers summon Jensen Huang over Chinese spying concerns](20119746-a285-482e-a0ae-336ce13b26bc.md) · *technology*
+- [Letter: Here’s another topic for your AI Shift feature](a9e87c37-d3cd-4ac2-9f7d-422b0e84b185.md) · *ft*
 - [Letter: An issue Democrats in the new Congress can’t duck](4fee0dcf-a5b9-4e4f-9c33-eb784a658397.md) · *ft*
 - [Japanese stocks post biggest one-day fall since ‘liberation day’ chaos](b77ebe43-a017-4e63-af84-5bdec8f47648.md) · *markets*
+- [Can economics fight fascism? With Isabella Weber](7ca59c65-c567-44f4-b132-4a57432226e9.md) · *ft*
 - [Why investors soured on the Democrats](f49c25d4-d77c-415d-b25b-5aaf7aaaac4a.md) · *equities*
+- [Kings of Leon are older, calmer and ready to take stock of life on O My Beloved](f7fde097-117a-49bf-9d51-da82c11eadb0.md) · *ft*
+- [In Venice’s gardens, where reality triumphs over expectation](12c9da6c-124d-4715-bc37-64c8fd547c31.md) · *ft*
 - [Skepta’s The Fork and Knife confirms him as the elder statesman of grime — review](56ecb651-b932-4741-a565-a407538e9ce4.md) · *ft*
 - [Iran-linked ships hover over subsea cables after threats](492b2c62-8e15-47b3-bf24-842ae62e7217.md) · *technology*
+- [Accenture and Big Four move downmarket in hunt for growth](afff9e84-9b68-4a2f-a3f1-7729dec802b1.md) · *ft*
+- [Alexander SC Rower talks taste](8897e64c-ce32-4b8a-93df-ae8c88711d11.md) · *ft*
+- [The Garden — sowing the seeds of an earthly paradise, from Versailles to suburbia](075de1e2-6aef-4afe-aac7-f94d043fd6b1.md) · *ft*
+- [Baillie Gifford Prize winner Edmund Richardson: ‘History is a game of doubt and shadows’](a17ab150-4dff-4157-865c-3ade756231cd.md) · *ft*
 - [The AI gamble strains for more cash](4e0dbca4-5917-483f-b524-8b8a2b4c54b2.md) · *markets*
 - [Britain’s gas use set to surge due to data centres](eb1621c8-e50d-4974-b1e4-d175813ee8a7.md) · *technology*
 - [America turns on Donald Trump’s tech cheerleaders](bda53f77-f391-4750-ab5d-55e09cbbdb7c.md) · *technology*
 - [The post-midterms playbook for America Inc](9e62d62b-a464-42fb-b425-553b2364fa98.md) · *gillian-tett*
+- [Transcript: Why investors soured on the Democrats](9fe2d5ca-d29b-4ed1-b899-b56509324160.md) · *ft*
 - [Ark Invest wants to bring some ‘disruptive innovation’ to interval funds](dce2b9da-a4c6-4016-af78-7c41ac41a6b0.md) · *alphaville*
+- [IEA chief predicts climate action comeback ahead of COP31 summit](44d83edf-de3b-4a4c-81d0-0a9029e7f46e.md) · *ft*
+- [Transcript: Can economics fight fascism? With Isabella Weber](6b969bcb-9c5c-4a6a-9143-2c5c593abd6e.md) · *ft*
 - [FTAV’s further reading](95763dcc-eb50-4adc-b973-fd0ab789b796.md) · *alphaville*
 - [The sell-off gets deep](4ea585dd-6532-4839-a042-c9d1ad2e23f7.md) · *unhedged*
 - [Is the AI stock bubble finally bursting?](e185d576-c4a6-4fb0-aa03-deda69c900c8.md) · *markets*
+- [Markets moves as they happened: US stocks recover after tech rout](18363ff5-9022-4c21-8cff-72e3c45391a9.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](24eb01cb-da19-4fe1-b6c4-681e6f155996.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](297c1177-5e16-47d5-baa1-4494890c8d3a.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](327c83ca-30be-4157-ba82-6f9c7636c20d.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](3a632307-697f-425b-ba2d-2220ce6323ce.md) · *ft*
 - [Markets moves as they happened: US stocks recover after tech rout](436375b0-f7e2-4878-a2ca-0f0a6377ab14.md) · *ft*
 - [Markets moves as they happened: US stocks recover after tech rout](642b32dc-e3a1-4df8-ae91-5c84bdeb89e0.md) · *markets*
+- [Markets moves as they happened: US stocks recover after tech rout](70b7aba5-4772-4438-a581-f477a04f1ed9.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](a60269f8-2f19-4cd7-b00a-12c593684fc7.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](a71d7d0c-8704-4f54-8e0f-53d5f39d4ebe.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](a7a586e7-f4fb-4ea1-bbe5-f8e58ca1cc59.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](a977509f-343d-408f-a733-6e75449db89a.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](a97d8fc1-1931-402e-b6c7-c91fef8247bd.md) · *ft*
+- [Markets moves as they happened: US stocks recover after tech rout](d516f316-b8c7-4a68-b2d9-f06a9b65d081.md) · *ft*
 - [FTAV’s Friday charts quiz](eab3c04c-421a-42fe-af5e-b3a9d5530da6.md) · *alphaville*
+- [George Orwell, Jura and me](c2db4349-51c0-4fd9-9fb4-8a2a0b5a25b3.md) · *ft*
+- [British Airways owner warns of higher fares next year as fuel costs rise](f48913d1-2cfe-42ef-8c67-17ed95e12bdd.md) · *ft*
 - [Tesla to axe Cybertruck as Musk shifts focus to robotics and AI](8ec923a8-a581-4995-a92c-c08e16bf2e98.md) · *technology*
+- [Troubled housebuilder Vistry tests limits of Labour’s appetite for nationalisation](85421f98-eecf-4998-b388-b4b1fd88de3f.md) · *ft*
 - [DraftKings slashes earnings guidance as it bets on new prediction-market business](5640c74d-24e5-465b-8119-a2595dac7748.md) · *markets*
+- [Mini Crossword Number 134](8d74491f-b157-43f0-829b-16adda009038.md) · *ft*
+- [The absurdity of taxing tourists](70f97a46-a6d0-431a-8299-b144bd87b989.md) · *ft*
+- [Binary Puzzle Number 134](b0be2d3e-22b5-476e-8a65-e493ac9ebd49.md) · *ft*
+- [What to wear in stormy weather](82b20906-e88c-4629-a66b-f343d7da71d3.md) · *ft*
+- [Strong wage growth supports Bank of Japan’s December move higher](fdfbe384-62c8-43b6-b3c6-4785fab99de7.md) · *ft*
 - [Spanish farmers told to keep olive oil off the market after bumper harvest](7dbff765-cf48-4f78-87dc-09a56aee27fe.md) · *markets*
+- [Can Bangkok’s ritzy residences turn eyes trained on Hong Kong?](71295123-1211-4088-a77d-8140a8175788.md) · *ft*
+- [FT Weekend Magazine Crossword Number 818](1636b319-3346-47f5-b82c-e267ea87acad.md) · *ft*
 - [Bomb threats target media and flights as email warns ‘this is only the beginning’](f7167042-33d7-423a-89dd-4f379a437c15.md) · *technology*
+- [World ‘virtually certain’ to exceed average 1.5C of warming in 2026, EU agency says](1860f560-2400-4881-a98f-9101eb3d8705.md) · *ft*
 - [Telecoms entrepreneur behind ‘breathtaking fraud’ hit with freezing orders](aa99a49b-d6fa-473e-9e8a-7d7906ab4f79.md) · *markets*
+- [Survival expert Ray Mears: ‘We Britons need to toughen up’](b3d2838e-7636-41fd-ba27-ec13bb271b68.md) · *ft*
 - [Swinging oil prices highlight majors’ high-quality problem](0f3065ce-239e-4afb-a865-a45ef3e48c42.md) · *markets*
 - [Taking stock of the flight-to-quality](11ea58b9-008e-4e09-b384-44b3b7bf5d46.md) · *alphaville*
+- [Cormac McCarthy: A Legacy Revisited — the making of a myth](5e49f0f3-f66e-44fd-989a-c1fdeec9b433.md) · *ft*
 - [US economy outstrips forecasts to add 165,000 jobs in October](f84c722c-99a9-4628-84dc-c42a192cb35c.md) · *markets*
 - [My portfolio returns went from hero to zero (actually I’d take zero)](44211bf7-0f18-4e55-81b8-01e750ae785f.md) · *markets*
 - [Alas, poor Elon](a0de0506-d647-4a8c-a94a-751f56925ed0.md) · *technology*
@@ -35,12 +73,19 @@
 - [Interpath executive in talks over Grant Thornton switch after tensions](eecbeefc-930c-4492-962b-4b9ec6cebfe3.md) · *markets*
 - [Arini’s credit troubles suggest roach-hunting season is back](59a3bb17-5b09-4223-9077-413140b8a05b.md) · *markets*
 - [UK retail investors buy the dip after bruising tech sell-off](64c72979-1f97-4d25-8dc9-7c47c6089191.md) · *markets*
+- [Blowout October payrolls data sets up Federal Reserve December rate rise](52770926-e4b9-4005-9e2f-332eb7dc6631.md) · *ft*
+- [Can Labour unpick the immigration knot?](c8d86ced-554a-4a41-8fe2-89fe1151324d.md) · *ft*
 - [Copper prices fall on fears of AI backlash](0a4e2a58-f83f-4445-8f32-892657cf8c27.md) · *markets*
 - [‘De-extinction’ start-up Colossal accuses ex-staffer of stealing secrets](3a70a224-6d6c-4480-bd14-241fe3f6a987.md) · *markets*
 - [Anthropic lines up UK retail offer as AI stocks wobble](d0be1646-7d2a-4d9d-8412-7488f3c8b203.md) · *markets*
 - [US warns China it must ‘immediately’ meet terms of Busan trade deal](391bb785-0247-4c39-b53b-35007187d603.md) · *markets*
+- [James Talarico: the Democrats’ rising star who turned Texas blue](7eb006c7-a430-40fd-bba6-48dcbb810ba2.md) · *ft*
 - [Tesla’s Cybertruck is a masterclass in failing upwards](675d9559-acb0-49a0-8108-f7dc433176fc.md) · *lex*
+- [EU probes ‘fraud’ on Spain’s lethal high-speed rail line](888d77c4-c771-4390-95ef-efcee413ef32.md) · *ft*
+- [Elon Musk wants to give stock to kids. What’s the problem?](6c9d92ac-eba0-47c0-b4db-d9d5226e9891.md) · *ft*
+- [West End reports spending boost after Oxford Street bans cars and buses](d3d05f60-951d-4135-9342-c62c9f1f5839.md) · *ft*
 - [A new phase in the tech market correction](a91d70f1-d335-4d58-a6d8-1052658211ba.md) · *markets*
 - [Ex-OpenAI employee accused of spying pleads not guilty](daee9cd2-3477-4fcc-859f-46acb9fdfbd9.md) · *technology*
 - [Anthropic to press ahead with IPO targeting $1.5tn valuation](314e17df-e7af-4814-b208-70a0557cb452.md) · *markets*
+- [Voters take their pick in New Zealand’s ‘supermarket election’](1e80651b-14f3-4cf0-9b47-2f6dee158496.md) · *ft*
 - [US stocks stage tepid recovery after $3.2tn rout fuelled by AI fears](088ed252-ea9c-4b61-b2d1-37295fd0f7c2.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-05-11
 
-134 articles · [May 2026](../README.md)
+135 articles · [May 2026](../README.md)
 
 - [Letter: Lipton’s secret for success](82f7bf59-611e-4a64-98c2-585a61af2dcf.md) · *ft*
 - [Letter: The globalisation risk facing UK private schools](8f5921e1-6a29-4c2f-a4d4-20e4fab20d11.md) · *ft*
@@ -56,6 +56,7 @@
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](329bffff-ccc0-4989-93ae-8337279f4ae7.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](3eed5eb6-6e42-4ae5-8407-b09aec2f57dd.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](3f598d4d-02a7-4eb4-8840-d747d2eba4ae.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](457c48a0-331d-44a1-ba52-d2efee796fa6.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](5091f5d9-5834-47d2-ba0d-a3db0ee0d1a2.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](54d73a4b-f75c-4125-8ae5-b38a1559b3a8.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](5d650a0a-c5a9-4f29-a396-d58642987fd0.md) · *ft*

@@ -1,23 +1,32 @@
 # 2026-09-14
 
-64 articles · [September 2026](../README.md)
+84 articles · [September 2026](../README.md)
 
+- [Correction: Belron’s pre-tax profit](1f942f2d-2bb1-40c9-9604-de7a92c84e90.md) · *ft*
 - [Letter: Season of mists and leaf blowers. What? Urgh!](498d032a-0e69-487a-8973-96106c777eee.md) · *ft*
+- [Letter: Palates attuned to Guinness naturally pivot to cask beer](7ee7538b-af09-4831-be3f-f42677254086.md) · *ft*
 - [Letter: The repurposing of the Lancaster bomber’s ‘legs’](caf90b18-59d9-4f9f-8eeb-fca4707d2f42.md) · *ft*
+- [Letter: Construction boss looking for a little help from Healey](594a4b71-2f6d-4e48-b5b8-042f67092e03.md) · *ft*
+- [Letter: IRGC is beneficiary of a 50-year-old miscalculation](c24e2aee-caee-49aa-b3a3-d9765c0952a2.md) · *ft*
 - [Letter: Country walks take longer with Merlin birdsong app](7baa27de-dc58-4b2a-acf7-298ffb37ce55.md) · *ft*
 - [Letter: Debate over Jackdaw and Rosebank reflects muddled thinking](c151bb31-2554-4af1-90d5-63227ee65849.md) · *ft*
 - [Transcript: Why Dante put bankers in hell and James Joyce didn’t](8eba26ec-e273-48c2-a7da-1b4f8fa44da6.md) · *gillian-tett*
+- [It’s the pitfalls and pratfalls that make a career](3ea7abec-32b3-4470-adf6-cd286c381d40.md) · *ft*
 - [Podcaster Steven Bartlett: ‘You’d be shocked how little time I spend on the internet’](20b9d88c-076e-4a7b-8f3f-6a593a351d95.md) · *technology*
 - [Fed and BoJ expect rate hikes as US bond market flails](76a24fc8-b521-47d6-aec9-1bf6666afd60.md) · *markets*
 - [Schroders considers acquisitions to expand wealth division](0688caee-f24f-4fa7-b04a-d1e8f9c0c03d.md) · *markets*
+- [‘Offensively cheap’: solar power is looking up](8b704ae0-1fa2-4303-925f-170fa5d935b3.md) · *ft*
+- [Middle East war tests Dubai’s island dreams](3d6bc1b6-5d57-4f7f-9e5b-a0aa9bcab1e7.md) · *ft*
 - [Defence sales test Europe’s appetite for US investment](b15d9839-1d2e-4a38-9a5c-5424aeff2b3c.md) · *technology*
 - [Euronext open to ‘big bang’ deal with rival Deutsche Börse](cf0ee7e3-8634-4c1d-8a44-3b71acee1417.md) · *equities*
 - [The sexy complexity of the Spanish male](9d382daa-77d9-4309-a2e4-d675f77fe574.md) · *ft*
 - [Why Pokémon cards are selling for more than $1mn](d6d763a2-f6b8-467c-9554-17a89e58902c.md) · *technology*
 - [Cyber criminals use AI to supercharge scams, watchdog warns](d545bae1-d770-46f3-9913-07e85d4ae34c.md) · *markets*
 - [Oil price surge revives prospect of Bank of England rate rise this year](050b2863-a164-431f-bd04-2e416adf9a38.md) · *markets*
+- [UK faces £258bn infrastructure spending gap, warns report](cfcc5bc1-56cc-4e9f-8f0e-ef45932b76ab.md) · *ft*
 - [Music industry targets AI songs in crackdown on streaming fraud](c1f17709-7fc8-4afc-8ac9-38cd923f0064.md) · *technology*
 - [European capitals barter over Christine Lagarde’s successor at ECB](898836da-322a-4bb8-9e62-f3c3d36b23b2.md) · *ft*
+- [Expanded ad ban on ‘less healthy’ foods could hit £1bn in UK media spending](203bc43f-8189-4156-b60d-28614e07245f.md) · *ft*
 - [How high might natural gas prices go?](639b4d2a-30c7-473c-a3ec-1fe96a7a7ac7.md) · *markets*
 - [Battlefield realism and cosy espionage — our pick of the latest thrillers](a2266ebe-4bc4-4594-a1d6-deb1fa49113a.md) · *ft*
 - [Tokenised gold could be exempt from fund regulations under FCA proposal](a45a2f1f-03d9-46aa-8307-fe89edd7e589.md) · *markets*
@@ -27,7 +36,9 @@
 - [Warsh and Trump on collision course as investors expect Fed to raise rates](904c6d93-a6b3-47f4-8b12-3d418cc74fa2.md) · *ft*
 - [Transcript: Fed and BoJ expect rate hikes as US bond market flails](f944bd38-9e2c-4d06-b53c-553cb9c1ecbd.md) · *ft*
 - [US tech stocks fall after big AI groups call for slowdown](aa8a1be7-abe0-44b7-bcd3-31fd0a44de08.md) · *markets*
+- [Japan’s central bank set for pivotal moment on rates](4f6a427f-3975-470f-83bf-b21423df59c8.md) · *ft*
 - [FTAV’s further reading](988e8cb5-da27-49a6-a9f5-377b515c02ba.md) · *alphaville*
+- [Druckenmiller: no US rate cuts needed](8e434151-b6ca-492f-9aba-6775529f9545.md) · *ft*
 - [EU and Canada to toast to closer bonds in bid to rally multilateral world order](b9a2d02a-d240-4512-a7fa-a8fa6f0429c8.md) · *ft*
 - [Hostile forces using AI for ‘cognitive warfare’ against China, spy agency warns](8715d1c6-054d-4eab-bcad-147acebfd2a9.md) · *technology*
 - [High inflation or low credibility?](b8f897e4-cb25-45a8-869d-ed5aa0919d08.md) · *unhedged*
@@ -43,26 +54,35 @@
 - [How Bowie became Bowie](786afeed-a5c1-4859-94dd-3e3e474c8483.md) · *ft*
 - [The Saudi relief valve is being closed](bdc77254-e491-4d9f-8537-6f04317d037f.md) · *markets*
 - [A spreading war threatens Trump and MBS](f2a472e6-352a-4067-b9e5-56596a8ba215.md) · *markets*
+- [High Waters by Massimiliano Gioni — what makes a good Venice Biennale?](291e8cfc-94cb-4455-abfc-d05556bf9efe.md) · *ft*
 - [Monetary Policy Radar preview: BoJ’s September meeting](d591b5ce-69b4-4bf7-ac05-95341076ac59.md) · *ft*
 - [Steve Bannon and Bernie Sanders unite in AI safety call](bab5c4c5-5377-4dd0-8b46-d8c4ce9a36d5.md) · *technology*
 - [Crispin Odey loses appeal against industry ban](bd8a8a3f-220c-4f52-9a54-1eca0a4e0423.md) · *markets*
 - [Keir Starmer approved £860,000 pay-off for sacked civil service chief](dd6af02e-9328-48f6-9054-4623cf65b8b1.md) · *ft*
 - [The politics of AI, part two](296b56d1-a30e-43cf-ac15-8a42de5cd59a.md) · *technology*
+- [Monetary Policy Radar preview: Fed September meeting](2c143d02-7fbd-4aa2-922c-f9afc8044dbe.md) · *ft*
+- [UK government to take over insolvent steelmaker](2b8c8997-0a76-4c48-9384-aac94904b7fb.md) · *ft*
 - [AI companies must relinquish some of the power at their disposal](7bc5ed85-47db-400c-b5c2-7b403d7e4608.md) · *technology*
 - [Ten-year Treasury yield hits 5% for first time since 2023](06cb850d-089a-4318-88d7-a410e9766b89.md) · *markets*
 - [How much should lenders charge hyperscalers?](ba38df40-9898-48a0-bc9e-39d8a3da4305.md) · *alphaville*
 - [Despite high-end holiday boom, Club Med investors have a lot to unpack](4618a2e9-b080-43c7-aeea-d31c6c23caae.md) · *lex*
 - [Stoltenberg reneges on Munich Security Conference top job plan](24eda5dc-3a2c-489c-a304-1c1451f7c2a7.md) · *ft*
 - [Brain implant lets paralysed patients speak via digital avatar](a5cbdc0a-3345-4930-a0a6-93caf1106b83.md) · *technology*
+- [Man to Man theatre review — Tilda Swinton makes a triumphant return to the stage](340eb1e7-e089-452f-b84a-5c4c67bfac9c.md) · *ft*
 - [Syrians take to the streets over fuel price rise](b78370c8-dc35-47ea-a254-a75421a46a85.md) · *markets*
 - [Britain’s assisted dying debate was hobbled by a lack of candour](68599310-58ae-4a11-b885-3e34ebaa8af9.md) · *ft*
 - [We won’t solve young people’s worklessness without listening to them](7beb54c6-ed34-40d8-baa8-f1c0a2e8f0c3.md) · *ft*
+- [Germany tells Andrea Orcel to keep Commerzbank’s Frankfurt HQ after takeover](905fb04b-f738-41b2-a571-604031a622da.md) · *ft*
 - [Time for a pause on cutting-edge AI](b132d848-7d0b-4938-81ee-3683ef2004db.md) · *ft-view*
 - [Donald Trump claims Russia and Ukraine have agreed energy truce](d6f98d2e-9f0c-4414-a339-fe8462810276.md) · *ft*
 - [Why delaying an AI doomsday would benefit investors too](38ea0870-0100-4f4e-bd71-89074761095c.md) · *lex*
+- [Unions demand softening of UK immigration reforms](8a003048-468c-4bec-83a7-154d7cdbb24e.md) · *ft*
+- [Nigel Farage refuses to say if Reform UK’s £72mn gifts would comply with new cap](757da464-7102-4e69-9598-ba65b5a4c3e9.md) · *ft*
 - [Tories look at ways to cut UK inheritance tax](a8789270-aeee-4bfd-89a3-207c0a46730d.md) · *ft*
 - [Mark Carney urges EU to cement trade deal as Ottawa seeks pivot from US](1a1d76fc-e02b-40ee-8afc-b45ab9f17c0f.md) · *ft*
 - [Revolut handed nearly 700 customers’ data to scammers](e0fe28a8-bc8c-460d-a7f2-972f725c0d46.md) · *markets*
 - [Donald Trump to scrap Joe Biden-era climate protections on power plant pollution](5eb7f823-3b3f-4b22-9f25-44162a014d72.md) · *markets*
 - [FirstFT: US equities eclipse Treasuries in rare foreign capital shift](18c9a381-1dc2-4b93-8326-405880586aa3.md) · *ft*
+- [FT Crossword: Number 18,480](3b9d0bdb-7d0f-48d4-8547-9e0a1047bf18.md) · *ft*
 - [US military reveals it has weapons in space](09d62f21-8697-4518-bca0-3699b4dd866c.md) · *technology*
+- [Supreme Court rejects Donald Trump’s restrictions on mail-in ballots for midterms](b3674c9d-9db2-448d-bd57-f1c040de2d54.md) · *ft*

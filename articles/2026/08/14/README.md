@@ -1,6 +1,6 @@
 # 2026-08-14
 
-74 articles · [August 2026](../README.md)
+83 articles · [August 2026](../README.md)
 
 - [BP joins Big Oil return to post-Maduro Venezuela](7a9808c3-0d3f-4c85-a8d8-1156e4a6230e.md) · *markets*
 - [Donald Trump launches tariffs targeting Chinese drone technology](5ca83d6d-2c13-4d5e-b564-881f89189b3e.md) · *technology*
@@ -8,6 +8,7 @@
 - [Letter: Science requires its own dedicated department](eaaf4ee4-2753-489d-b01d-79e853fa3ecc.md) · *ft*
 - [Letter: Why are some olives more European than others?](f4f32b0d-3672-450c-9da0-4c5411d58e2a.md) · *ft*
 - [Letter: Stolen art repatriation: the diplomatic and moral case](aaa20d0f-d449-471c-8ade-0504beff7b1f.md) · *ft*
+- [Letter: Bayreuth Festival review — Apthorp at her vintage best](a86162bd-332b-41be-b0cf-ef2f62054e53.md) · *ft*
 - [Letter: UK shouldn’t need a war to ensure its medical readiness](5d6a794c-db79-4a8c-a029-ef2cb488793f.md) · *ft*
 - [Letter: The missing piece of the homelessness puzzle](c5ecb040-681f-4c9a-883d-97492b3f5071.md) · *ft*
 - [Letter: Generative AI threatens to make thinking itself redundant](bb1c3a12-9643-4e04-bda0-065c583e5edb.md) · *ft*
@@ -29,10 +30,12 @@
 - [Pakistan and the new great game of Risk](a9573d72-7bb2-462f-83d7-c0fe36f8c98d.md) · *ft*
 - [OpenAI and Anthropic in price war as Chinese AI rivals gain ground](32a70a3c-7d28-40b4-808e-36edb58c7d01.md) · *technology*
 - [Farage aide Cottrell had secret Polymarket account that placed bets on Trump victory](4fccf8b5-5e32-4322-9435-d996a0273dff.md) · *markets*
+- [Activist Cevian calls for higher pay for UK board members](22f91f8b-c331-4512-a208-2b8b1a472ab4.md) · *ft*
 - [Banks’ private credit disclosures highlight value of sunlight](d4dbc028-08ac-4e49-a04d-79396f872758.md) · *lex*
 - [Owner of collapsed lender MFS to pay £3mn to his lawyers at Mishcon de Reya](df8ee1b1-f1bc-4c8a-a17e-f8f92a746989.md) · *ft*
 - [Venezuela wants its gold back from Bank of England](5eb087c6-7a53-4f94-9588-d12f30d221df.md) · *markets*
 - [JPMorgan debanked Polymarket over regulatory concerns](4e3774b6-52e5-4b8a-be76-0bb87495e1f0.md) · *markets*
+- [Mortgage costs pushed higher by US stand-off with Iran](319d874b-6d71-4802-ad4b-e2aac04fdf40.md) · *ft*
 - [More blazes and fewer firefighters: UK brigades under pressure](9c0fe32f-056e-4bdc-84b4-9d72d9da9d1c.md) · *ft*
 - [The trillion-dollar IPO vibes continue](5d2003dc-3e04-40ac-8339-805cbd9763c8.md) · *markets*
 - [Shares of China’s JD.com slide after rare revenue plunge](4e31fa96-360c-4e49-84d9-213e74b51419.md) · *ft*
@@ -55,10 +58,14 @@
 - [Bird remains found in engine of Ryanair window blowout plane](90fab751-5a8c-4d6c-97a9-5d725e50cc74.md) · *ft*
 - [US nuclear negotiator Ernest Moniz: ‘Iran has the home-court advantage’](c2aac8e1-62a7-4738-84c1-031266f0dc69.md) · *ft*
 - [Second UK train derails in less than 24 hours](45f65d72-b90a-4dd9-a7b7-43bdf511c194.md) · *ft*
+- [FT Weekend Quiz: pascal, Ryu and Hyperia](2325319a-9fe4-4962-8cf9-52cbaf49d882.md) · *ft*
 - [FT Weekend Quiz solutions](a5dbb125-fe7a-41ad-8091-8b7cdb74d5ee.md) · *ft*
 - [Death Note: The Musical review — manga megahit swaggers on to the London stage](8fb9a7af-1f87-4607-ba09-e94386ad0b56.md) · *ft*
+- [Lebanon set for mass prisoner release after controversial amnesty](7151c713-c572-4a13-bd8f-0a3155ef9e4f.md) · *ft*
 - [Why Homer will outlast us all](2a2a8eed-3986-42b5-acde-230dcdffaf25.md) · *ft-view*
 - [Jane Street has paid up large to avoid its numbers leaking out](28a51284-98cc-4767-a306-0540d265687f.md) · *alphaville*
+- [Daniel Kinahan, Ireland’s most wanted man, faces his day in court](0095afa5-5945-49cf-b21e-cd502abd1d87.md) · *ft*
+- [Reader callout: Do you earn more than your siblings?](236f9d28-f89d-4991-b066-8d2ea47a0def.md) · *ft*
 - [Investors pile back into US stocks as bullishness returns to Wall Street](d4897d94-0d69-445a-9466-5150840c801e.md) · *markets*
 - [Warsh and wait](e95e8b45-474b-4305-b3b5-83036fa3a06c.md) · *ft*
 - [Top French court blocks social media ban for children](7cd266e7-8278-4e26-945d-d7412afa9152.md) · *technology*
@@ -66,11 +73,13 @@
 - [Luigi Mangione admits shooting UnitedHealthcare CEO](68873521-58fa-435d-b46f-6309612964b2.md) · *ft*
 - [Activists are giving British M&A targets a helpful shove](71f95452-4493-4795-bfe2-26d0c89b2a93.md) · *lex*
 - [Bezos-backed group strikes deal for stake in Liverpool FC](98cd55c6-8692-47f0-882a-f81de2351130.md) · *markets*
+- [Biotech VCs have become like bankers and we might all pay the price](11126975-e2ba-4510-8b9e-2f2bc82b43a5.md) · *ft*
 - [Stockpickers: Persimmon, Savills, Caledonia Mining](adb47166-29f0-4630-bf8e-b9d0b8d0f2ed.md) · *ft*
 - [Unhappy voters are suffering from ‘Baumol’s disease’](da83fd36-a963-4092-8aa3-d4f349b399ae.md) · *ft*
 - [Burnham warns of ‘tinderbox’ Britain after week of intense heat](8e790ba0-0c3d-47dd-9955-0b98a808ae0c.md) · *ft*
 - [Claudia Sheinbaum slams US for revoking visa of former Mexican president’s son](2066e73b-be66-4df0-822a-b694d8f66535.md) · *ft*
 - [Americans sour on Donald Trump’s economy as affordability strains intensify](66d3a2de-6591-443d-83b0-94f2224edbbf.md) · *markets*
+- [Transcript: Farage wins . . . and donation probe resumes](a5c3e3a7-2e1e-4c1a-872f-694398d3fb93.md) · *ft*
 - [Former Cambridge professor Jason Arday found dead](ed316b14-6cea-4b8d-a358-f2a33cd083da.md) · *ft*
 - [Jane Street suffers $15bn hit after meltdown at Situational Awareness](47dd5308-dd17-404a-a615-61046defd697.md) · *ft*
 - [US regulator grants banking licence to Trump family crypto venture](ace83fb4-a0cd-405a-a2c6-f6499a83e983.md) · *markets*

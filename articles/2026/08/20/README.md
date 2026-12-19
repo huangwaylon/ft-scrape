@@ -1,9 +1,10 @@
 # 2026-08-20
 
-68 articles · [August 2026](../README.md)
+79 articles · [August 2026](../README.md)
 
 - [Donald Trump proposed reviving the Keystone XL pipeline. Does Canada still want it?](28a39ff4-cc0b-4a32-93d7-d5fbc8a4bcb9.md) · *markets*
 - [North Korea launches missile barrage after dismissing Donald Trump’s overture](d15d68d5-291b-44d2-8fdf-3afc95308e9e.md) · *ft*
+- [Letter: Politics of ‘respect’ makes majoritarianism a virtue](7ff4b80f-a507-4288-a771-663c355eff64.md) · *ft*
 - [Letter: Oddly dated watch piece](097fac7f-8da1-447c-84ea-985dc8b35686.md) · *ft*
 - [Letter: Democracy and high finance is a two-way street](c462c233-a665-4bbf-a1bb-3cb5342df5e0.md) · *ft*
 - [Letter: Vietnam must do as much for its SMEs as for its conglomerates](f8c4b91b-4325-4d64-af72-b7f1531054c0.md) · *ft*
@@ -15,15 +16,19 @@
 - [David Hockney’s life-defining friendship — and the art it inspired](0c99d0df-5fdd-4a6c-9989-826c8c01d53d.md) · *ft*
 - [Nearly nine in 10 leasehold flats still on the market after six months](f1d8ba1d-d3eb-453b-b2b7-45e1c299291f.md) · *ft*
 - [The growing cost to the UK of the nuclear deterrent](e1d82f18-0555-445b-b595-72c54d1dc940.md) · *ft*
+- [Moderna pins hopes on mRNA ‘game-changer’ for cancer vaccines](cd52173f-5863-4996-93b2-c4adb81ad210.md) · *ft*
 - [The UK power system is stuck between a rock and a hard place](57a4cf95-e510-4349-804e-81e7679ccac7.md) · *lex*
 - [The slow sucking sound of AI](6181c22c-731a-4044-9720-fc4e0d500403.md) · *markets*
 - [Top US law firms hit by backlash over ‘crazy’ hiring of first-year students](d70655c1-63b8-4142-aae8-82db916bc045.md) · *ft*
 - [Blood clot discovery upends consensus about how wounds heal](403a9b07-dd0e-4c1c-a4a3-5dd9a3470d13.md) · *ft*
 - [UK finally showing signs of productivity growth, say economists](6c358cee-d7ec-4542-9c1b-f922b13d48ae.md) · *technology*
 - [Exorbitant hotel prices are here to stay](e8b4cd5b-3927-4afb-b254-c7837b583d44.md) · *lex*
+- [Transcript: US Treasury tries to soothe the bond market](b2db0c31-304b-44a9-8424-b214603ce30e.md) · *ft*
 - [UK internet age checks have boosted rogue adult sites, says Pornhub](295c2eba-da29-434d-84e0-e9de3b0b1cc2.md) · *technology*
 - [Demand for tankers soars as Gulf oil producers search for ways to export cargoes](a8056598-14dd-4a9e-a21d-ad68e9891cc1.md) · *markets*
 - [Private equity’s escapades in the legal market](65d1e0f3-f056-49dc-907a-b76a7f2794c8.md) · *markets*
+- [Transcript: The making of the modern Middle East](1423edf6-9e72-440e-88bb-6ac0faf7d856.md) · *ft*
+- [Federal Reserve policymakers are becoming more hawkish](f366abee-4017-49a0-899c-cd93609ff5da.md) · *ft*
 - [Hong Kong’s CK Hutchison seeks $1.5bn from Panama in canal ports dispute](1e4824c8-446a-4c96-9d35-b3bc0b20596a.md) · *ft*
 - [Singapore police look into iron ore trader Radiant World](91e95fcd-00ac-45d0-a4cf-a28a941f8a2c.md) · *markets*
 - [140 years of banking crises and bailouts](bcc9a461-b131-4676-8c55-f822152e1189.md) · *alphaville*
@@ -32,14 +37,20 @@
 - [Founder of collapsed Chinese property giant given life sentence](895d78fc-ce60-4cb6-a8d5-db3ab01d1ebf.md) · *ft*
 - [Working in Starmer’s Number 10 was ‘unbearable’, says Sue Gray](b1e9ad81-7600-4ee3-8651-7891796d767e.md) · *ft*
 - [Google’s China shift and the battle over AI models](63781160-8d91-4e88-802c-6c8aac41d32a.md) · *technology*
+- [Russia launches deadly missile and drone attacks on Kyiv](736418a3-6d0d-4425-91df-9671db4c9b7d.md) · *ft*
+- [Travelodge chief steps down after female guest assaulted](30b131e4-758b-4fe5-8d8b-09c32834622a.md) · *ft*
 - [JD Sports warns on profits as US sales tumble at ‘King of Trainers’](06a70904-23ee-494c-a48b-070fdbcd7113.md) · *equities*
 - [Zack Polanski remade the Greens — but at the risk of a backlash](c000ba8f-2642-4099-80b6-5b7e227adf72.md) · *ft*
 - [Growing number of GCSE students failing English and maths resits](f72bb58c-d0a9-43a5-adaf-a68338a1db1e.md) · *ft*
 - [Dr Anna Persaud: how to get the best night’s sleep](56852f3c-ab1b-4def-a956-9a480a7a89ca.md) · *ft*
+- [The Brains of Wellbeing & Beauty 2026](a99c5f10-75a7-49a2-a449-e9df55ad5c39.md) · *ft*
+- [Dr Philippe Wolgen: the $400mn science behind the sunless tan](b8a4c753-ce4a-4065-9f70-85e88dd4eaf2.md) · *ft*
 - [Lyn Harris: the secret to a sellout scent](c8f21b48-ad50-4922-9ded-7c02eecaa6dc.md) · *ft*
+- [Kat Chan: eating your way to better health](2ddc3bc9-ea80-41ce-8e3d-2165e7bb3e4b.md) · *ft*
 - [Trump is losing his war of independence on rare earths](201a86a6-3597-4efb-b575-39172c729fe1.md) · *markets*
 - [Art of the seal: Trump-aligned oil group touts ‘sealskin diplomacy’ on Greenland](a26812af-663c-486a-9955-bb392763403c.md) · *markets*
 - [Harold Hamm launches multibillion-dollar plan to drill Argentine shale](2e59ab7f-ed8f-4cbe-9faf-b2cb408768d5.md) · *markets*
+- [Why Gen Z is raising a glass to cask beer](9dc248f3-cd64-4157-9075-574c240a6cdb.md) · *ft*
 - [‘Treasury demand has become materially more valuation-sensitive’](f72df19f-29f2-4330-8e27-c69919d56972.md) · *alphaville*
 - [Walmart shares tumble as sales growth slows to six-year low](79f1f638-1fd5-40e1-845b-b4a787a12883.md) · *ft*
 - [Coyote vs Acme film review — Looney Tunes alum finally tastes success in live-action debut](e1de1b44-f367-4f68-bd46-197309f0918e.md) · *ft*

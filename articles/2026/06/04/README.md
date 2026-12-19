@@ -1,6 +1,6 @@
 # 2026-06-04
 
-95 articles · [June 2026](../README.md)
+101 articles · [June 2026](../README.md)
 
 - [South West Water fined £1.85mn for water contamination](4733d11b-0597-45a3-9027-cd235629cd90.md) · *ft*
 - [Letter: City grids aren’t just for squares — look at Glasgow](49a40a96-7110-4ed2-852b-fd06ebaf63a1.md) · *ft*
@@ -27,6 +27,7 @@
 - [Meet the women behind London’s new gallery scene](de629ec4-d787-4543-9f81-df0bf0112ba8.md) · *ft*
 - [Nigella Lawson: How to rescue sad summer produce](b713222b-e97d-4418-baac-59bb5002e32f.md) · *ft*
 - [World Cup sparks betting battle between bookmakers and prediction markets](19bc092b-e4ef-4b83-b21e-359b26c1e9ed.md) · *markets*
+- [Global flight of the wealthy slows sharply as political and tax worries ease](2245f688-cbbf-42ce-ae79-ab5d7ea9a6d0.md) · *ft*
 - [City of London office rents close in on West End highs](5f0e17b0-7bd9-4d18-8663-82681dcf7034.md) · *ft*
 - [Big Four stronger than ever as UK audit clampdown eases](e7d28061-c028-40a5-8eaf-fe3a1d033d57.md) · *markets*
 - [Javier Milei: Argentina invites AI to free itself](f93022fe-43f7-437d-abd8-06c457c0a43c.md) · *technology*
@@ -40,9 +41,11 @@
 - [Indian stocks lose out to Asian rivals in global hunt for AI winners](e0a198af-725a-4fa0-a9fe-72725163b4e6.md) · *markets*
 - [The Knicks’ Wall Street odyssey](0cd94855-335c-4ddb-898d-96ac0fa44a4e.md) · *markets*
 - [AI cyber security risk ‘top of list’ for banking threats, says UK regulator](c5f7a9f0-d3d1-499c-aafb-ad03c85730bd.md) · *markets*
+- [America’s ‘other’ economy tells a different growth story](e318cc17-a42d-40b9-b112-2a2a401a6795.md) · *ft*
 - [Russia prunes Armenian rose trade ahead of election](e0642f77-c5e1-422d-9491-96ab9a11d054.md) · *ft*
 - [Kirkland & Ellis and Palantir to build AI tool to assist private equity firms](4243f9c0-63eb-48d8-b395-bd1ca5cc37a2.md) · *markets*
 - [The Barbican’s High Society is all froth, no fizz](1d64ca58-d473-4c65-97b5-90f87b44955f.md) · *ft*
+- [Transcript: Mideast war — The view from Tehran](173b1f98-b733-4098-bac9-9f91c3ec8f36.md) · *ft*
 - [Transcript: Why foreign investors love Boston](e9660d68-4d40-44e3-8285-c060d9453919.md) · *ft*
 - [Trump to nominate his former lawyer Todd Blanche as US attorney-general](70210ca3-5aea-4e91-a763-d6f04b86315d.md) · *ft*
 - [Hungary lifts 17-month veto on Ukraine’s EU membership bid](c78f2716-8c97-4c38-a2e7-a474061bf7fd.md) · *ft*
@@ -50,6 +53,7 @@
 - [Japan’s bonds](6d67410c-0445-4d3b-abb1-42489e2b9af6.md) · *unhedged*
 - [Nvidia’s CPU move and China’s EV makers go solid](f357cb1e-f387-4087-80ec-51f37afb1bfb.md) · *technology*
 - [Partners Group prepares to cap withdrawals at US fund for wealthy individuals](33a78e0c-39ea-4a72-b188-b19f753247e7.md) · *markets*
+- [The Witness TV review — sensitive drama about the aftermath of Rachel Nickell’s murder](fd680af1-0415-4ab4-be31-18f109dc33d9.md) · *ft*
 - [Darren Jones told Mandelson he was ‘so sorry’ he was sacked as US envoy](593b8cfe-1509-4054-ab0f-01e547ccbe81.md) · *ft*
 - [Disparities between ethnic groups are not always cause for alarm](e3de7929-6baf-4432-8306-62d8b01c6566.md) · *ft*
 - [Americans lead AI data centre backlash, global poll finds](ed07dc6c-aabe-4e4d-a508-4d2b4f24a852.md) · *technology*
@@ -65,6 +69,7 @@
 - [Time to put Egyptian architect Hassan Fathy back on a pedestal](347bf1bb-d7dc-4a85-9ab8-43eb400444a3.md) · *ft*
 - [How AI has de-skilled translation](75bc43ed-6a57-4f77-929c-83238f5cfe60.md) · *technology*
 - [What if Andy Burnham loses?](680cbe3f-c067-411f-b7dd-cf461e9e664d.md) · *ft*
+- [Savage House film review — Richard E Grant and Claire Foy let rip in raucous satire of the upper class](b4ada070-eac4-4d92-b382-3cd20b163fd0.md) · *ft*
 - [Blackstone caps withdrawals from flagship private credit fund](4eca0255-27e7-47cc-8ebf-c9cc00c62e29.md) · *markets*
 - [The forgotten crash of 1873 and its lessons for today’s AI frenzy](8272e526-cdb2-48fb-8124-cd9fe70ce235.md) · *ft*
 - [Israel and Lebanon agree to implement a US-brokered ceasefire](5a0033b0-ae2f-409b-9a6e-d17eff04e67c.md) · *martin-wolf*
@@ -85,6 +90,7 @@
 - [FT quiz: the week in news](78748728-6a2e-4846-a7d6-d4b5c552d6c2.md) · *ft*
 - [Private schools in England lose 20,000 pupils in first full year of VAT on fees](688914f0-c0c7-4765-8d67-e151314cae83.md) · *ft*
 - [Marjane Satrapi, French-Iranian cartoonist, 1969-2026](d1e87746-350d-4514-9133-97241f6a7cdd.md) · *ft*
+- [Hizbollah rejects US-brokered ceasefire as Israel pursues offensive](043db4e6-d1e4-414b-8b4f-317c85ec2e5c.md) · *ft*
 - [Tech groups find a new way to monetise AI hype: selling volatility](d6c1b19e-f28d-404c-b9c3-62f43848b9c1.md) · *markets*
 - [HSBC placed under formal investigation over Lebanese central bank scandal](2f4c6b4f-c8eb-4be1-b041-22ac2a7b282d.md) · *ft*
 - [Mandelson investigation may take more than a year, says top UK prosecutor](3fb1f2ba-529a-4fd6-923f-237b63e2df89.md) · *ft*

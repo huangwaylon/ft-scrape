@@ -1,11 +1,21 @@
 # 2026-11-27
 
-35 articles · [November 2026](../README.md)
+62 articles · [November 2026](../README.md)
 
+- [Letter: Britain’s wealth fund and where it spends its billions](0615057b-3978-4226-9ba5-74744a690ac1.md) · *ft*
+- [Letter: Young Americans pay twice for their pensions](dbacf680-7631-4119-b0d0-48969d8032bd.md) · *ft*
+- [Letter: Extending the franchise — Mrs Pankhurst would get it](72ac7f86-f0a2-4dc2-922e-b3c34f8920e6.md) · *ft*
+- [Discount store Poundland goes into administration](25412e78-bb2d-42a0-b866-4f1c6e4e2506.md) · *ft*
+- [Lula names banker as Brazil finance minister in attempt to calm markets](94f93408-476b-479c-be0e-d7f7942f9491.md) · *ft*
+- [An exiled former leader faces execution at home. Why does she want to go back?](80ab796b-c870-4f82-b630-514acb72f6ec.md) · *ft*
 - [Chinese shares soar after Beijing signals more support](fedc6392-ad25-43e4-9d9f-20216cbf331e.md) · *markets*
+- [Chinese households shed billions in consumer debt](8c5e0298-58f0-47e9-a843-513178d9fa2e.md) · *ft*
 - [Engineers turn to tech to squeeze more out of constrained electricity grids](7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440.md) · *technology*
 - [Big Oil looks to diversify with move into electricity generation](0f537b6e-7426-43a1-b82c-4e444335507b.md) · *markets*
 - [Roughnecks lose out to AI as automation in the oil industry gathers pace](da45883c-6612-4071-b363-a826c6edb085.md) · *markets*
+- [China’s super-rich have a new obsession: million-dollar fish](5a8b6b3c-c293-4f38-9f14-f5cc6cf98a34.md) · *ft*
+- [From Brussels to Milan on Europe’s newest night train](85545070-67aa-4b58-96ec-34e686f0ca64.md) · *ft*
+- [Art in the Americas](b0766b9b-0709-4efe-818c-838147e14849.md) · *ft*
 - [Kalshi’s next big bet: ‘microinsurance’ for small businesses](587198a8-ac15-46b2-83f2-f6e181ccd7cd.md) · *markets*
 - [Do I need an AI art adviser?](80a5266d-72e1-4f55-976f-e169b440066b.md) · *technology*
 - [Kevin Warsh’s ‘good family fight’ could turn ugly](71ffa69f-2a07-44e4-8305-ae5548b89828.md) · *gillian-tett*
@@ -19,21 +29,38 @@
 - [Venezuelan oil magnate defends contentious deal with Trump](2586bde3-a1e1-463c-b5fc-0775e8512d28.md) · *markets*
 - [AI data centre boom piles pressure on stressed US defence sector](76143592-b1c8-42d2-bf4c-17aa87255467.md) · *technology*
 - [Trump media group splashes out to woo shareholders before merger vote](10a28fed-3825-4e07-804d-3c80c35229e5.md) · *technology*
+- [Business of Energy](5122d17d-341b-4ca1-8bae-b8ec2b52b797.md) · *ft*
 - [Private credit’s ‘alpha’ problem](364fece7-4303-4ed9-afc9-47e953bd4e9f.md) · *alphaville*
 - [FTAV’s further reading](637cfd22-c5cc-477f-b351-5c533fcba26d.md) · *alphaville*
 - [‘It’s not nation versus nation. It’s hyperscaler versus hyperscaler’](698d29bd-490b-41ef-a3e3-20edc2b591f7.md) · *unhedged*
+- [Hong Kong seeks to lure sovereign wealth funds with tax breaks](0285a2eb-5312-443d-bd60-b094af9575b1.md) · *ft*
 - [Sky-high WiFi will give airlines a shortlived boost](8a8d973e-e476-4578-80a9-26e9c6e5f912.md) · *lex*
 - [UK Department for Work and Pensions hit by cyber attack](59a87442-51ad-47b7-ba11-e36876456fd4.md) · *technology*
+- [What makes a great celebration cake?](6f48be0f-d329-4ebc-ba92-ef8574b0bc9c.md) · *ft*
+- [How to host a fun festive dinner with Mira Mikati](e65dc726-7828-4aaa-b041-ee6cfa1fe2f8.md) · *ft*
+- [The case for party jeans](0bf9f72b-7381-4087-8102-8c666cfac688.md) · *ft*
+- [How do you solve a problem like the Met?](c9aefc31-fedc-489a-8b77-0547d7f6f29f.md) · *ft*
 - [FTAV’s Friday charts quiz](ac51c59c-7eb1-46ee-beec-cd0a1589fb46.md) · *alphaville*
 - [Ladbrokes owner to settle Australia money laundering case](5fe8a858-6ed2-40f0-a0f3-e8742b7656aa.md) · *markets*
 - [92 Labour MPs call for Rosebank oilfield to be rejected](76befc28-cba3-4c9b-bdc3-cced4b304ab1.md) · *markets*
+- [If we say the pay, let’s mention the pension](bc44826f-2c9c-4f3e-a065-72e64d14ee84.md) · *ft*
 - [Indonesia arrests three over alleged ‘deep fried’ market manipulation](50626b00-6d7b-47ac-b1f2-4b150ff9417e.md) · *markets*
+- [Mini Crossword Number 137](20794205-aaeb-44d0-a80d-642943e7b65a.md) · *ft*
+- [Word Circle Number 137](f7c13de7-2ad2-4f5a-b966-b54e2245f788.md) · *ft*
+- [Moiré is back. Will you ride the wave?](59fbe3d5-8916-4c43-9d9b-d0d273648536.md) · *ft*
+- [Hostility to immigration threatens Europe’s future](cbfea4ac-ea67-46d2-b5a2-a36a0794b3fe.md) · *ft*
 - [Delaware’s dangerous plan for autonomous AI companies](8b989597-c00b-4839-af3d-a37c1bb14e7e.md) · *technology*
+- [Former UK Supreme Court justice Jonathan Sumption: ‘We never got back control’](97f1dda5-2219-4e14-a716-569aab163e08.md) · *ft*
 - [First principles to cling to when markets convulse](839c7d2c-adad-4e70-9abd-3cd5bdf5e09e.md) · *markets*
 - [EU weighs tighter export controls to prevent battery waste going to China](a8ecccda-f986-4ae9-9f45-9470d2be8c65.md) · *markets*
 - [From Jobs to Jensen: tech’s metamorphosis](5b10a0e6-aad6-403b-9f2e-23b5ca78897d.md) · *technology*
 - [Wave of cyber incidents rattles western economies](6ab1172b-4f27-49f5-ad53-b384df82da77.md) · *technology*
+- [Bear scare](9c54e827-3786-4bad-ae06-f9a3f31fcab5.md) · *ft*
+- [Haircare tycoon Herman Mashaba named Johannesburg mayor](9cdc5817-0c7f-42d0-a6ae-bfd7006e4c9b.md) · *ft*
 - [Can AI crack encryption?](1a29e62d-b18d-4bad-937d-34f3eae0587a.md) · *markets*
 - [AI and the decryption nightmare](4114d053-de5e-46a5-8b46-758726abdcb7.md) · *markets*
 - [OpenAI countersues Apple for stealing trade secrets](af599e07-d44c-4068-ab84-6ee3c85551d4.md) · *technology*
 - [Trump’s Nvidia intervention has a cost for US stocks](3318a827-bf20-4826-947d-9327381c3c10.md) · *markets*
+- [Canada upholds law barring public sector workers from wearing religious symbols](240e1fe6-6c82-4d18-b73d-b0b52e7edae4.md) · *ft*
+- [Transcript: Brexit bear traps for Labour, Tories and Reform](4ac18955-29aa-48ef-be5b-7fa58e3a91a7.md) · *ft*
+- [South Africa’s credit rating upgraded after years of economic stagnation](892ffe2f-1641-4e3d-b0d6-2693ca15cc95.md) · *ft*

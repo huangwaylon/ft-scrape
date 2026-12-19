@@ -1,19 +1,29 @@
 # 2026-12-14
 
-41 articles · [December 2026](../README.md)
+76 articles · [December 2026](../README.md)
 
 - [Britain’s military capabilities will hit a low point next year, says defence chief](030c23f5-0a5e-46db-85ee-fc7304444635.md)
 - [BP brings down curtain on six decades in North Sea with $3.6bn asset sale](92d091a1-c303-4506-a122-774a6aeb3b4c.md) · *markets*
+- [Letter: Giving data centres the fish finger treatment](ce6b6a52-4967-418a-995b-b96ee644449e.md) · *ft*
+- [Letter: Russia’s perception of Europe’s aggressiveness](b7715e4a-ab1e-408d-954b-9a618f2f7f59.md) · *ft*
+- [Letter: AI and productivity at a video production company](70cdcb11-3668-490a-98ec-c99a3022f609.md) · *ft*
+- [Letter: The UK’s loss of listings is a national problem, not just a City one](5339abe8-0661-478d-84f3-57a636b15756.md) · *ft*
 - [Help, our AI agents want to unionise.](db0d70eb-e180-4460-89ff-5ece9555c6fb.md) · *opinion*
 - [US stocks sink as ‘Santa rally’ fades](aa064e99-6c4b-4173-bdac-d3c1f9fa7070.md) · *equities*
+- [What to expect from the Miami G20](d2528c29-74e6-449d-a241-98f4a6f61bb7.md) · *ft*
 - [The people who really write the rules on AI](57b389d7-7037-46c9-9c7d-f4fc1eeed99e.md)
 - [US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks](4349e327-add7-47de-bdfe-8de83ab09af1.md) · *home*
 - [Most UK utilities yet to start critical cyber defence work](46b416bf-d005-4b75-82b4-b4402f62abb1.md) · *technology*
 - [SoftBank bet the house on AI. Now its gamble is under threat](9a22fea9-e9da-4a3e-b09e-592d91b2d919.md)
+- [Raise a glass to London’s hyper-specialised wine bar scene](16e54732-77e1-460a-9d4b-53c529ec91ae.md) · *ft*
+- [Weaker oil prices and pay outlook reduce prospect of BoE rate rise](13aea75a-e02a-41df-8ecd-f671c65c34e2.md) · *ft*
 - [China keeps disappointing even the pessimists](aa930e3b-a67f-4e36-8bf4-41514d1b7e58.md)
+- [Octopus Energy tech spin-off Kraken on target to hit 100mn customers](e59c6154-4211-4255-8a5c-165df357a8c9.md) · *ft*
 - [Pipeline politics weigh on Mark Carney’s plans for Canada’s oil sands](4edce59e-7db6-45f3-80a6-0fde6a2d6e68.md) · *markets*
+- [MPR preview: Bank of England’s December meeting](443471d8-9e37-4698-b730-93f6fd577ddc.md) · *ft*
 - [Hyperscaler valuations are not OK](3e9d5554-0c97-4af5-99f5-a051fc6078ff.md)
 - [How rating agencies raised grades](bec17da3-9c66-4251-a1e6-48d1f7f8e517.md) · *markets*
+- [Putin’s virtual return to the G20 poses dilemmas for Europe](8b8464dc-6411-4d90-8bc0-f54f1ef87fb1.md) · *ft*
 - [Australia’s biggest retailer takes $117mn sales hit from cyber attacks](82fca8ee-ecdf-4170-a78f-896cda73e5d0.md) · *technology*
 - [Key Nvidia China partner cuts financing for chip purchases](d465f39d-13d1-492d-8e24-7030dde260b0.md) · *technology*
 - [Markets are not scared enough](3bac88d9-d504-4993-a8c6-8f86d4f58540.md) · *unhedged*
@@ -21,6 +31,7 @@
 - [Watchdog warns private equity not to interfere in auditors’ work](09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079.md) · *markets*
 - [Rio Tinto raises $7bn to turbocharge copper investment](ae7c9005-435a-445a-8f85-6f9682b3294c.md) · *markets*
 - [The world’s best bar is now in Hong Kong](ad6944ab-31c7-444e-8236-b2ae1d65eddc.md) · *opinion*
+- [One Day theatre review — David Nicholls’ will-they-won’t-they duo get the musical treatment](b873a70e-4aeb-4c00-a316-ee9db7a20319.md) · *ft*
 - [AJ Bell hit by cyber attack](36fb060d-0837-4387-87a8-8ddd108de413.md) · *technology*
 - [In praise of pointless diplomacy](89664f1a-4c2b-4f86-afa9-efd787585ddb.md) · *opinion*
 - [How Eisenkot can turn the page on Israel’s Netanyahu era](02fd7bbc-1f9b-44e2-98cb-f05f175e0c90.md) · *home*
@@ -30,10 +41,34 @@
 - [UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally](b7c1b001-e551-4887-91d2-f6bb9dc57a13.md) · *markets*
 - [Burnham must avoid the consensus trap on social care](25537a16-34ea-4e36-9df9-dc1d09f9016e.md) · *opinion*
 - [North Sea oil is now in the hands of the B-team](c8131ed3-b2cf-490b-8a24-a3167e096e0e.md) · *markets*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](00005bd9-3a5b-4f1e-9fcb-79eb78cf572d.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](0493484e-9ad0-46dc-bebd-adb07d8cbd9f.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](0b1425d5-6f66-4b9d-b0e0-61eb6237f644.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](12d31277-fc5b-4829-8466-e54cd27ce315.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](1b88473e-d8fd-488c-a20f-eee224d9ca47.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](3316881f-e4e2-4b11-a796-dfc9160f525d.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](34e4bddb-c5ce-4292-a9e2-ba410d2860b0.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](3667a5bd-14eb-43b8-bbfc-ba7e30ad96e0.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](4d3e8b11-522d-4962-b25a-bc50c910fe05.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](5eac1096-2718-4953-a243-b33ea7904de0.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](64b9df70-e7a2-4314-91b9-e00282619346.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](798e4078-d09d-47ea-b9e8-4b8776d943bc.md) · *ft*
 - [G20 meeting live: Donald Trump hosts world leaders at Mar-a-Lago banquet](7d55e808-1d68-4d2e-85e1-c3288b8e4f08.md) · *home*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](804483fc-5464-4c7e-8a12-64c9221cfe91.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](98b61f63-c5a8-48d7-896f-6a5f5994d65d.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](d6454165-77a6-4141-a359-22fcc2262730.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](d71b4497-842d-4a60-b87d-e65401c7a39a.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](e284b0d5-a72b-41fc-97c1-14581ef6b5f8.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](e96725f7-6618-42b9-853a-f00888b1b776.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](e9a84fdc-036b-481b-b456-38d9ba5c1913.md) · *ft*
+- [G20 summit as it happened: Trump hosts world leaders in Florida, Putin on video link casts shadow over event](ea6f95d7-bb46-4382-a460-62395bbab864.md) · *ft*
+- [And the FTAV charts quiz winner is…](8a77506c-ced9-4385-a8e7-3e492a4861af.md) · *alphaville*
 - [How Melrose might wring more out of its private equity suitors](02b92c7f-ef98-4ad1-bab0-3e2b2e48c10a.md) · *markets*
+- [Jeep-owner Stellantis to idle North American production in early 2027](f050aa90-db6b-46ee-8e19-a9e53116d6d9.md) · *ft*
+- [Burnham targets linking of EU and UK electricity markets](929aca67-5a53-4a4e-bc45-3dff216b0421.md) · *ft*
 - [Trump Media group’s merger with nuclear fusion company approved](a8e673c4-2763-442a-8576-5835e762ce70.md) · *home*
 - [Jefferies boss Rich Handler bets on NYC nightlife with Zero Bond stake](d5618e36-dd36-4e34-aab3-051ed25357f7.md) · *home*
+- [UK waters down green jet fuel rules after airline lobbying](e1a03c74-d607-4fb8-83cc-7dacca3b1eba.md) · *ft*
 - [Where globalisation is still alive and well](657eaceb-9323-43a6-9e97-bd1751f9f22f.md) · *opinion*
 - [Wall Street banks bullish on Anthropic as quiet period ends](4a3c8979-9f9e-4fe6-9953-5224e02bf491.md) · *equities*
 - [Vladimir Putin’s appearance at G20 overshadows Trump’s Miami summit](a9ad3da2-286c-49b8-8b18-df141e93b50c.md) · *home*

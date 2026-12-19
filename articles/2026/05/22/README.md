@@ -1,6 +1,6 @@
 # 2026-05-22
 
-117 articles · [May 2026](../README.md)
+123 articles · [May 2026](../README.md)
 
 - [Global buyout funds to exit China’s data centres with final $1bn deal](c6ded5c6-6343-4e9b-a170-7232ab28f63e.md) · *markets*
 - [Letter: Who put the hoi in hoi polloi?](5e950946-175d-4d79-a268-afc94427f7ae.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Markets brace for the fiscal and monetary ‘puts’](65885a85-cb03-41cd-949a-3ba3545d8d48.md) · *ft*
 - [Letter: UK investors should get ready for early elections](ecaa30a1-ecd7-470b-b1c7-ed4c3f848ca9.md) · *ft*
 - [Letter: Drones, like the longbow, you ignore at your peril](2dac6859-aba3-48dd-90ee-460413263e29.md) · *ft*
+- [Letter: Switzerland’s banks — a ringside seat](95a6749a-f6f5-4924-b9ce-b3ffe6beab3b.md) · *ft*
 - [Letter: Why retired professionals still crave skin in the game](3cda8cbe-a220-4553-9f6f-a02b571ef886.md) · *ft*
 - [Alberta to hold vote on referendum to separate from Canada](e27771b2-100c-4363-8799-553d482af90f.md) · *ft*
 - [Has telecoms group Vi turned a corner?](08973238-30c7-49b4-a5bb-a8619a0a9156.md) · *ft*
@@ -24,6 +25,7 @@
 - [The commodities trader aiming to challenge sheikhs and billionaires on the football pitch](3f0ad25b-68f0-4913-b15c-7166d2ca798f.md) · *ft*
 - [Donald Trump reboots foreign aid with cash-for-data strategy](f5e1335c-40d1-4bb4-bf8d-d017a95e3b7e.md) · *ft*
 - [Breathing new life into Britain’s gas holders](0964b1c6-b66a-4916-95b2-a16ca5333043.md) · *ft*
+- [Europe’s film sector calls for EU scrutiny of Warner Bros-Paramount deal](22f06eb7-d8d7-41ec-bf8e-a4da888b42d2.md) · *ft*
 - [BMW, SpaceX and the value of a vote](13aa8271-c0bf-4ea2-902b-9772dc8b4437.md) · *markets*
 - [The European cars made in China](5529010d-a1c0-41f6-b7eb-fd916ffcc5ae.md) · *ft*
 - [Generics drugmaker Sandoz calls for EU to probe alleged China dumping](9c830f87-01aa-4315-8920-78c517c2bf6a.md) · *ft*
@@ -68,6 +70,7 @@
 - [What is Labour’s ‘soft left’ anyway?](6d537187-8ffc-4af6-85d9-c55b8860dcdd.md) · *ft*
 - [Ponies review — Emilia Clarke and Haley Lu Richardson star in witty cold war caper](3291db2a-00f5-4abd-9a98-3046bc4ff7c8.md) · *ft*
 - [Who to call to buy in the Cotswolds](6657455d-1e70-487b-a18c-37497fabb282.md) · *ft*
+- [Binary Puzzle Number 110](acf79747-e60a-44b7-8320-ac65ed1bba52.md) · *ft*
 - [Mini Crossword Number 110](109c08e7-c297-4c7e-be74-80756a434e25.md) · *ft*
 - [Word Circle Number 110](90d3a14a-9fe0-4579-bd31-d61bc340a765.md) · *ft*
 - [The Harder They Come review — Jimmy Cliff musical dials up the joy](ff2aa00b-674e-463a-8f9b-398901bd3636.md) · *ft*
@@ -79,6 +82,7 @@
 - [The Left and the Lucky — Willy Vlautin’s hymn to blue-collar American grit](8066e5bd-35ff-40aa-8a3b-afdda733b84e.md) · *ft*
 - [Game on: All eyes on Makerfield by-election](26f4ed1f-9d34-46f6-b2ac-07bf899ca04e.md) · *ft*
 - [FT Weekend Quiz solutions](827de389-2805-483e-92b5-9ca57f3f9a06.md) · *ft*
+- [FT Weekend Quiz: Chevrolet, butter production and Louis de Bernières novel](27802b42-8280-49bd-8b76-f4e278eb2b30.md) · *ft*
 - [How the British army simulated World War 3 in Charing Cross Tube station](53b33c4f-7e1e-496e-8f6b-e363aa1ba759.md) · *technology*
 - [FT Weekend Magazine Crossword Number 794](ced46bc2-2899-45de-8bf9-2631df790e5b.md) · *ft*
 - [Andy Burnham says land in the UK is ‘undertaxed’](a7435acf-d4f9-46b0-815d-69cbf8130fa7.md) · *ft*
@@ -92,6 +96,7 @@
 - [Bolivia rocked by protests as fuel shortages and rising costs bite](1943cc85-5c8a-44e5-8ae0-7eef25bf3f5d.md) · *ft*
 - [Pause and effect](0f4fb462-b659-4e58-8e49-384c04dc8491.md) · *ft*
 - [Donald Trump lashes out at Republicans who oppose his ‘anti-weaponisation’ fund](bf9cf8d8-ace7-48f5-a0ce-35b4c89553cd.md) · *ft*
+- [Pakistan army chief visits Tehran in push for US-Iran deal](4fd37931-1f30-43e7-92ed-3ae26c87a00f.md) · *ft*
 - [Glyndebourne’s Tosca is meticulously detailed but low on Italian passion — review](8e9a5cf3-3af8-4c18-b9ee-5b66f236cf67.md) · *ft*
 - [America’s ‘simultaneity’ nightmare](3292bc37-91e8-4b23-83f7-d131fd7ee198.md) · *ft*
 - [Europe needs plan to replace US forces, says Czech president](6ee34f62-750d-484b-b0a3-01cc64e7038d.md) · *ft*
@@ -118,4 +123,5 @@
 - [Letter: I’d rather three months of chaos than Farage in No 10](bde56cf8-6557-46a5-9312-ba94c3ec3059.md) · *ft*
 - [Letter: Executives must speak up in times of political crisis](049c28d4-4374-4232-ae72-3c008a914628.md) · *ft*
 - [Letter: Austrian naval gazing](6dd0c54f-9a5e-49e6-ad79-05fb12fc0d53.md) · *ft*
+- [Letter: Fossil fuels’ critics can learn from Big Tobacco’s demise](3e19a9e8-381c-47a4-b04c-dc00d8f4b082.md) · *ft*
 - [Letter: Politicians wrong to claim airport capacity is good for growth](d6119bac-f581-447d-909a-fa0e1bc5d6a1.md) · *ft*

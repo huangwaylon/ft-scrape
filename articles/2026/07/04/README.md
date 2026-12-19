@@ -1,16 +1,20 @@
 # 2026-07-04
 
-51 articles · [July 2026](../README.md)
+57 articles · [July 2026](../README.md)
 
 - [Correction: Kamala Harris](b5f6856c-2273-48b4-878d-46c06326f941.md) · *ft*
+- [Letter: Butter tart: the rise of the humble gas-station snack](dab4fd66-b27e-4090-b2c9-f8fa19de17c2.md) · *ft*
+- [Letter: Americans claiming victory. Now that sounds familiar](92dba06b-3a1d-4107-8614-50d4ada5bfa3.md) · *ft*
 - [Letter: Manchester’s turnaround predates the Burnham era](f832358c-db09-4a3e-9b17-7a37b5e43fe4.md) · *ft*
 - [Letter: Recalling the groupthink of the credit rating agencies](f40f1ec6-1765-4c63-a3de-4db0129c09e9.md) · *gillian-tett*
 - [Letter: HMRC’s echoes of Dickens’ Circumlocution Office](d6f17d56-1b92-4a91-8a82-e3bf6818c036.md) · *ft*
+- [Letter: Liberals should really stop pathologising Trump voters](ae520a85-c4d8-4a37-bb4d-452c14a07c2b.md) · *ft*
 - [Letter: The 357 steps to Italy’s smallest public library](02222371-2caa-4677-977b-482ec35546af.md) · *ft*
 - [Letter: Warsh could do worse than copy Greenspan ‘Fedspeak’](9321ca39-4b4e-4380-870e-3aeb059c366f.md) · *ft*
 - [Letter: What happens when doctors push the randomisation button](89cd4fb9-07bc-48c5-9745-ec5586547387.md) · *ft*
 - [Trump uses Mount Rushmore speech to warn of ‘communist menace’ in US](46ae86e3-b7a4-4ef6-b90a-bc96214c521c.md) · *ft*
 - [The HTSI flower issue](9446f980-1c2f-41cf-98d2-8bf7898bf94d.md) · *ft*
+- [HTSI editor’s letter: inside the flower issue](9bb300cc-542b-4932-b031-678fe31f0ba7.md) · *ft*
 - [In search of opera’s next superstar](3a3db265-8fde-49bf-aaa0-17d802ebbce2.md) · *ft*
 - [The rise of the modern classic car](7905a634-2b1c-40cd-8d7f-d736688de660.md) · *ft*
 - [Who really designed that dress? How fashion is reacting to AI](21b54a7c-79fa-474f-99c4-e79e7cc30a26.md) · *technology*
@@ -28,6 +32,7 @@
 - [Joseph Joseph co-founder: ‘We built the company from a glass chopping board’](6ea64c00-e54f-450a-abc5-3a6b3c619270.md) · *ft*
 - [A midsummer night’s inferno](1f36cc97-875c-405d-b895-fede135e0cf7.md) · *ft*
 - [As the tech bubble deflates, turn to old-fashioned valuation rules](ba383ce8-e65d-49d2-b236-c88d58b8a875.md) · *markets*
+- [The problem of American equality](4df67e55-e52b-4ee6-be69-0504b787de69.md) · *ft*
 - [On the strangeness of pledging allegiance to the flag](0a7844b1-c91c-473e-a2f9-29d7c964b1cc.md) · *ft*
 - [The massacre America forgot](46ba4db6-4133-4db2-ac8f-2936273f402c.md) · *ft*
 - [My fellow American: who should be remembered for the next 250 years?](3265b413-f8b6-4ee9-a058-5d6689df9100.md) · *ft*
@@ -47,6 +52,7 @@
 - [Good vibes are masking a reset in markets](4787fc56-f131-4b3b-b90d-c22aa68e7354.md) · *markets*
 - [Penelope Keith, actress, 1940-2026](92033c74-7bdb-4ee4-8b66-8485de75179f.md) · *ft*
 - [UBS makes progress in its quest for mediocrity in the US](05b7f5ad-99e8-442c-aca0-df3ba7c372f5.md) · *lex*
+- [UK farmers embrace regenerative methods after heatwave shock](96f06629-225a-4408-b0bb-d4869bb4c3bc.md) · *ft*
 - [America at 250](7512ee34-e874-4d50-9048-c9d9db43d526.md) · *ft*
 - [Wimbledon: the luxury marketing platform](997085ae-256e-4845-8f71-d7d1eaf3787e.md) · *ft*
 - [How BlueCrest’s Michael Platt fell foul of the UK taxman](dbd16db5-56c0-4bbd-9d1b-435375d1e3af.md) · *ft*

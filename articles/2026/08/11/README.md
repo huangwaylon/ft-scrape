@@ -1,7 +1,8 @@
 # 2026-08-11
 
-68 articles · [August 2026](../README.md)
+73 articles · [August 2026](../README.md)
 
+- [India to allow charges on wildly successful digital payment system](243e39bd-089a-4977-9383-962d9095d9d0.md) · *ft*
 - [Letter: Why graduates aren’t able to fund their parents’ care](dae5c44e-9324-4ed9-8b89-629cd369399c.md) · *ft*
 - [Letter: Rolling Thunder veteran’s verdict on Trump’s Iran war](39b32e85-74ad-49e1-b568-1f4e19d0cdde.md) · *ft*
 - [Letter: Avoid AI spending driven by fear of missing out](a1e031cb-fe27-48b6-9aad-6521b9c716d1.md) · *ft*
@@ -9,6 +10,7 @@
 - [Letter: Britain’s early stage companies must be given reason to list](ceabae70-8b46-4e9f-8ccf-c859beac2961.md) · *ft*
 - [Hong Kong set to include trading firms in ‘big bang’ tax reforms](c9c7c2dc-979e-49b2-a57f-77bb461bb7db.md) · *markets*
 - [World’s oceans hit record temperatures](78b4b27f-9f18-4c1d-9d88-8fc4d762cdf8.md) · *ft*
+- [South Korean group makes US defence push with shipbuilding bid](f78754df-06ee-41d0-871c-74d93ebab3f9.md) · *ft*
 - [Spain’s migrant crisis exposes serious challenges for young Moroccans](4026d3bb-b3ba-4ac1-b4dc-7368bf2e5d8f.md) · *ft*
 - [Does Africa have too few people?](6069de36-4e15-4b5f-b9e1-dd85c2b29673.md) · *ft*
 - [Why the BoE needs more parliamentary attention](76be8ae0-ecad-4e47-a168-2f2ceaf64eb2.md) · *ft*
@@ -42,10 +44,12 @@
 - [Donald Trump warns ditching Gianni Infantino would be ‘terrible mistake’](a2dadec1-173f-40a9-89c0-2cf83f78de2a.md) · *ft*
 - [Deutsche becomes first European clearing bank for renminbi](d891285a-e581-45b7-8cb0-80411669c1eb.md) · *markets*
 - [UK police chiefs urge Andy Burnham to prevent early release of officer’s killers](21acee15-501b-45b6-9fc2-4202d9a66c76.md) · *ft*
+- [Seven great new road bikes](4f8b62fb-d2aa-4e61-a41e-8bb56e4fe4c8.md) · *ft*
 - [Possession TV review — Jamaica-set thriller confronts the ghosts of the past](723a99bf-ed68-47d2-a573-f75bb214cd12.md) · *ft*
 - [SpaceX’s ‘very achievable’ $100bn revenue run rate target](d4750e01-78a9-46eb-8f84-16b80f853dfa.md) · *alphaville*
 - [How a darling of the clean energy transition stumbled](908794d7-2c91-44e0-b0b8-d259396a9796.md) · *markets*
 - [Intel investors are banking on a comeback — and then some](97812a6a-b8ae-4b53-9b67-397250bc5c80.md) · *lex*
+- [For prisons to work, we need to look at what is happening inside them](aa5ea665-2c80-490f-b410-ea48cbdaf9cd.md) · *ft*
 - [How to stop Kevin Warsh becoming a lame duck](e4b66f65-ae0d-45cd-aede-8662de3495b1.md) · *ft*
 - [Volatility tumbles as markets shrug off Middle East risks](39fde44e-9a63-401e-8f8e-ddf5d7f512e4.md) · *equities*
 - [China tightens grip on Europe’s car supply chain](9f700b37-ac05-434c-9b70-3a7fe065c87e.md) · *ft*
@@ -64,6 +68,7 @@
 - [Arday case poses awkward questions for Cambridge](b7ee9a48-8d99-4d47-8234-68218072fa3b.md) · *ft-view*
 - [US judge cites ‘concerning’ irregularities on dismissing Adani fraud case](5010fd54-5982-47c7-801a-e0a354a71c31.md) · *ft*
 - [Moscow releases former US Marine Robert Gilman after four-year stint in Russian prison](c1296b77-a8a4-4cfc-aebc-a2f0d62af25f.md) · *ft*
+- [Climate change an ‘existential threat’ to England’s green spaces, study finds](386903c4-9b22-4c30-9b92-e173946898f9.md) · *ft*
 - [Why the yen matters](f52478de-29af-41bd-a390-9f8102ac32a8.md) · *markets*
 - [Transcript: Why the yen matters](35d7de3a-aa28-4090-ba44-8be7f9f6b8cf.md) · *ft*
 - [US fires on ship it says violated Iran blockade](ac651a05-9285-4020-85e2-47fcd8936320.md) · *markets*

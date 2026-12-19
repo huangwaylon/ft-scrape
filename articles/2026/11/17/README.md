@@ -1,11 +1,17 @@
 # 2026-11-17
 
-36 articles · [November 2026](../README.md)
+73 articles · [November 2026](../README.md)
 
+- [Ukraine claims its Starlink access has been restricted, again](494cf6a0-fb51-498a-bcf4-9389b58d063c.md) · *ft*
 - [US tech stocks slide ahead of Nvidia results](4a3b9892-67c6-4177-8503-80c0a5eb3b60.md) · *markets*
 - [Rothschild & Co anchors Italy at heart of European growth plan](f214db12-7c8a-4d54-8582-b57289513c29.md) · *markets*
+- [The ‘Trojan horse’ at the heart of Gaza documentary American Doctor](444355a3-e40a-433a-a14e-8b88dcbad92e.md) · *ft*
+- [The chic life of Parisian cats](fab3ad4f-cf58-446c-b6e0-2c31082bd9dc.md) · *ft*
 - [Amazon’s $17bn Ohio AI data centre bet threatened by voter backlash](e95adad4-b428-477d-9716-92172bbd199f.md) · *technology*
+- [The battle over fashion’s waste crisis](b35f6b13-12fb-4f9b-aa9a-c41aa49245b4.md) · *ft*
+- [The secret war between al-Qaeda and Islamic State](9af1c511-4bf7-45c0-9b13-255fe3be62dd.md) · *ft*
 - [Best books of 2026: Environment, Science and Technology](4270f175-374b-4766-a92e-9bff04844d4d.md) · *technology*
+- [The best cleansers — for every skin type](1680c59b-2ec9-4880-96c6-3a955674061a.md) · *ft*
 - [Inside the $900bn data centre bet behind Anthropic’s IPO](559c13f1-0888-47e5-b6ce-523309a37193.md) · *technology*
 - [China’s robot makers have more to offer than viral backflip videos](13fb1482-46d8-46a8-9163-f2391204319d.md) · *lex*
 - [Banks seek to curb AI debt exposure as backlash mounts](2351d9db-e938-4102-a449-318b1037765a.md) · *markets*
@@ -14,27 +20,58 @@
 - [The AI sell-off makes sense. Staying bearish may not](d94f5378-ae95-4bfd-ac01-3a65b387d4cf.md) · *technology*
 - [Jay-Z backed music rights firm raises nearly $700mn to expand portfolio](3b51a260-2e6c-452e-a109-ea7c1fe85b3a.md) · *markets*
 - [Do we really want to make our work machine-readable?](9df59321-a7a0-4ed7-b02f-60cfc5fdcb2e.md) · *technology*
+- [‘Nobody got back to me’: on the frontline of the UK’s youth jobs crisis](83968c32-1002-407f-b5d5-fcd46f5fcf94.md) · *ft*
 - [Nvidia’s imperial palace intrigue](36bf11fe-19a9-4a5f-9c0b-9d06885a8aba.md) · *technology*
+- [Xi Jinping and Canada’s Mark Carney slash tariffs as China courts middle powers](3a8dbdda-1645-4b62-b64b-7da5de611d53.md) · *ft*
 - [A bluffer’s guide to data centre moratorium litigation](1c64f910-14f9-41fc-880e-3acf673f4993.md) · *alphaville*
 - [Deutsche Bank accidentally leaked Donald Trump’s tax statements](784cbdc7-c852-4081-b1e5-390779e9fad1.md) · *technology*
+- [How Deutsche Bank lost its bet on Putin’s Russia](bf775dda-4148-49f9-a8b4-a4a02f44207e.md) · *ft*
+- [Leak of 15mn Deutsche Bank files exposes systemic failures](df518845-ed97-4a38-8a38-7fa9d4d24003.md) · *ft*
+- [Deutsche Bank processed $582mn of suspicious payments linked to Epstein](72ac6fee-55f3-4db5-a1e3-873ef39c0b96.md) · *ft*
+- [Inside Deutsche Bank](9ae4136f-93b0-497e-b540-a7bb1cd83c8a.md) · *ft*
+- [Europe must discuss postwar security with Russia, says Finland’s Stubb](a1b34443-8c93-4470-b64e-01e2236ad9b0.md) · *ft*
 - [FTAV’s further reading](6f2ccfcd-2711-4ec2-9ac9-0998f858411a.md) · *alphaville*
 - [Making the US dollar great again](2c8ebea3-f202-44b6-8319-e7a466c51981.md) · *unhedged*
 - [Japan proposes ‘Asian IEA’ to manage oil stockpiles](208b3dff-5d7a-4250-989a-821fb70fb896.md) · *markets*
+- [Berlin picks ECB board nominee, paving way for Spanish presidency](10fd3d24-04b1-40a2-93d3-8b64023cc869.md) · *ft*
+- [Alan Milburn is selling welfare reform with an old New Labour trick](c3d0ca80-b3a3-4404-9c91-87b2fdee3d83.md) · *ft*
+- [Donald Trump lands in Asia ahead of Xi Jinping-Vladimir Putin summit](6a0efb61-a756-4794-90db-3d591f42f17f.md) · *ft*
+- [Tobacco group Imperial Brands to axe up to 4,600 jobs](08571146-1ade-440e-b3f8-c2c4c1a6b6e5.md) · *ft*
+- [Brussels raises Eurozone growth forecasts as AI boom drives exports](ce0f66b9-703d-4e04-b046-bf04a3d9209a.md) · *ft*
 - [Nvidia creates committee to oversee compliance with US chip export controls](aeacbf89-5511-4d1c-81c2-b4c227bdfceb.md) · *technology*
+- [Bridge: Natural shape-showing bid helps declarer to the five level — but slip at trick 1 proves disastrous](07ef853d-b04d-473d-b6ae-5bc96a831280.md) · *ft*
+- [Meetings and how to cut them](45ea7370-6e6a-4fe9-8d9d-db9063c6b930.md) · *ft*
 - [Trump moves to ease pension rules for investment firms linked to misconduct](fe6861a1-cc15-4fce-8a8d-7c3fdce2b022.md) · *markets*
 - [An argument for AI eyewear](012214bb-385b-45c1-aaee-bcaf5500746d.md) · *technology*
+- [Turkey seizes last pro-opposition TV station](76240e8b-179f-434b-8d64-3a4b2659e470.md) · *ft*
+- [UK imposes sanctions on companies building West Bank settlements](e4c46beb-b0bc-4d4b-afab-5682eddc8ed0.md) · *ft*
+- [Disney turns to job cuts in latest cost blitz](68aac78a-baee-4123-9c65-7b6e631a02ac.md) · *ft*
 - [ExxonMobil’s Guyana oil boom sparks a return to frontier drilling](ea9051c2-cc56-46d5-b254-b13b484bc28a.md) · *markets*
 - [AI grapples with the return of the ‘Antichrist’](551f078e-4cd5-4302-8143-96b8ed5c9eeb.md) · *technology*
 - [TG Jones put up for sale by private equity firm after less than 18 months](2bd39e07-effd-4582-9760-573c0df841a9.md) · *markets*
+- [10 awesome advent calendars](34a14147-50cc-404c-b00d-954e8ea8923f.md) · *ft*
 - [US dollar rally erases ‘liberation day’ losses as rate expectations rise](b8215e9c-bed2-49e8-a36f-6d7aca599bba.md) · *markets*
+- [Burnham pledges sweeping overhaul of welfare for young Britons](05aee3d8-9231-425a-b6d7-1849fcb99cad.md) · *ft*
 - [Bracken Prize for Young Authors 2026: the finalists](bd6b318c-ca23-4d5e-9b2d-5cf82284b163.md) · *markets*
+- [Nvidia spy scandal looms over Donald Trump’s Asia trip](6d1efc79-8e86-475e-91da-4cf15fd50079.md) · *ft*
 - [Financing for next year’s AI build-out is looking increasingly funky](115eeb4e-4d7c-468b-968d-0bbb74a229b1.md) · *alphaville*
+- [JPMorgan Chase elevates Bregje de Best to finance chief](cc080db6-46c1-49fb-a3d5-2680b3360b6d.md) · *ft*
 - [How Jensen Huang’s family shaped Nvidia’s Singapore dealings](65ff066f-a81c-4d24-95da-73c2d7b83a27.md) · *technology*
+- [Best books of 2026: Audiobooks](0079d36d-0d37-4751-b16b-f30731f53294.md) · *martin-wolf*
+- [How Paris and Berlin sealed the ECB succession](d83f2a71-aea1-4654-a89a-84ad203f6646.md) · *ft*
 - [Nvidia’s crisis creates an opportunity for newbie chipmakers](af2519b0-d0de-409b-b2eb-3c6f2ff3caf1.md) · *lex*
 - [Jensen Huang says he is prepared to return as Nvidia CEO](e265542c-25d9-4a82-8cb7-e4a4b641cdda.md) · *technology*
+- [Chinese defence minister makes surprise visit to Italy](1e114e7d-59b4-4642-b720-c3e706d9a5c1.md) · *ft*
+- [The Metropolitan Opera’s new Jenůfa is a musical and dramatic feast](4da9deb8-5cb4-468d-b0ef-9d7a4a2bd89a.md) · *ft*
 - [Nvidia stopped disclosing Singapore sales as revenues hit $104bn](dbde7a30-548c-4f9d-a4be-7898a0c24dcf.md) · *technology*
 - [A new deal for Britain’s young people](edb10f04-3c15-4d86-ae3d-b70ca57d36df.md) · *ft-view*
 - [Trump Media investors learn the Truth about betting on bitcoin](2c686fe5-0a39-45ad-a26e-87c1f813ec7d.md) · *markets*
+- [Marine Le Pen floats lowering France’s retirement age to as low as 60](c7ef0eb8-c9c5-46ef-b65d-c0ceaf111717.md) · *ft*
 - [Nvidia without Jensen Huang](6776c08b-5c36-4f15-8d2f-708fccde555c.md) · *technology*
+- [An old-school mission to Mercury](437d5cbb-ee07-43bd-8db6-e3c9cf8c8eb5.md) · *ft*
+- [Up to one-fifth of UK ‘global talent’ visa holders earn too little to pay income tax](9df61a66-6b1c-4bda-93fc-91ad2f3baef1.md) · *ft*
+- [GSK wins US approval for second lung cancer drug from $10.6bn Nuvalent deal](c0a83bc0-ae08-4ca8-8d57-0a9a0f37cce5.md) · *ft*
 - [The Nvidious tech CEO](250e02c2-3195-4c92-ba20-fb19a3f118d6.md) · *markets*
+- [Transcript: The Nvidious tech CEO](d176842c-60b7-4353-867a-1b03d83003c8.md) · *ft*
 - [Nvidia insists Jensen Huang will not return as CEO as it reports strong sales](3a8881b8-068c-4950-9238-4f8eb1efc870.md) · *technology*
+- [FirstFT: Anthropic IPO set to redraw venture capital’s power rankings](c9edda0a-b10b-4dd6-b598-1cdf98e4337b.md) · *martin-wolf*

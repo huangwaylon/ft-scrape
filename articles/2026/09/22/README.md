@@ -1,6 +1,6 @@
 # 2026-09-22
 
-92 articles · [September 2026](../README.md)
+113 articles · [September 2026](../README.md)
 
 - [UK flights disrupted due to air traffic control glitch](4c84a497-ce65-4c05-a0d7-fc603e93a8a4.md) · *ft*
 - [Philippines’ ube export ban threatens end of purple patch](d16ccf5f-2b17-45ca-a16a-2275c82d23dd.md) · *markets*
@@ -13,17 +13,21 @@
 - [US utility profits come under fire over data centre demand](a7aa2544-c328-40ef-87e2-488975a79f57.md) · *technology*
 - [Why Blackstone’s latest plans at Lloyd’s of London have sparked a firestorm](8576e3d2-6fe3-4bfe-af16-10edb76ac8bf.md) · *ft*
 - [Polymarket presses Europe to treat its bets as financial products](ec52d0ab-3f68-476f-b308-b8e682d9c75b.md) · *markets*
+- [How Andy Burnham’s ‘Buy British’ push could backfire](bbfb7316-a660-4428-9918-8f275338a4d4.md) · *ft*
+- [Sorry Carney, the world does need a great power with better manners](57662705-13e3-4aaa-b8a6-951b954a46b1.md) · *ft*
 - [AI staff complain of mental toll over fears of threat to society](60870960-f433-48ca-bc2c-708686a69ae7.md) · *technology*
 - [London’s schools are running out of children](5b019594-5b20-479a-8549-7b564127eb3f.md) · *ft*
 - [Architect William Smalley’s Zen home renovation ‘stretches time’](2a37a33b-0f9b-4763-9971-67ddfd402920.md) · *ft*
 - [Betting on the yen: the risks of the carry trade](f11485ba-39fb-422c-b0ff-5e71e1fe4f44.md) · *markets*
 - [Merz’s woes cast doubt over EU’s €2tn budget deal](3c494ae7-67b3-4ca1-a9e2-f3a8356bc0a4.md) · *ft*
 - [Germany’s economic recovery is under way if politics doesn’t spoil it](b891fa54-b901-45fe-a78d-1161424c0da9.md) · *lex*
+- [The Wargame TV review — Michael Gove plays prime minister in chilling drama-documentary](7fa1a178-7cc7-4178-a9f1-797f77e13e5b.md) · *ft*
 - [Equal pay law cannot ignore the labour market](7405f173-a962-464e-8889-6b68a6fae71e.md) · *ft*
 - [Rate rises should not be ‘the only game in town’](d96c37bb-0b9b-4b2f-a6f7-4dbfce047d81.md) · *ft*
 - [Alison Knowles — the artist who turned lunch into a heroic display](dfc5e74c-0ce7-4225-adc7-f0b47e34236e.md) · *ft*
 - [Deutsche Bank’s asset manager explores curbs on German property funds](d773c1d5-b515-48d7-9713-14c253972e3a.md) · *markets*
 - [Are we developing a distaste for effort?](b30eb538-b5a3-4fb2-bae2-785273bfda1c.md) · *technology*
+- [From Burberry to Mulberry: the major shows at London Fashion Week](235a3c1d-1c76-414d-aec1-0fd0ae921695.md) · *ft*
 - [Vladimir Putin’s ‘war heroes’ form new political elite in Russian parliament](db043fc4-c810-4834-bd6b-878d5960c630.md) · *ft*
 - [Transcript: How a Russian forgery scheme evaded sanctions](3d84cb4d-6dcc-42a5-8a54-3505adc0e867.md) · *ft*
 - [David Ellison slays foes of his $110bn goliath](cfb43c8b-04d4-4c22-b03c-8ba210a7870a.md) · *technology*
@@ -37,31 +41,45 @@
 - [Nasdaq 100 hits new high as ‘AI Fomo’ returns](2c60812b-77b4-4de5-a276-5e3eb2ceb5c3.md) · *equities*
 - [North Korea tests new hypersonic weapon as Kim Jong Un rebuffs talks](29ddb5e0-9313-4b18-8e67-536db187f146.md) · *technology*
 - [China spends record amount importing over 1,000 tonnes of gold this year](ed38995e-c7be-4703-9775-eb384a037ce3.md) · *markets*
+- [Burnham to press EU chief to let UK participate in ‘Made in Europe’ policy](8748e39c-fa8e-415b-95b4-97cca371e85f.md) · *ft*
+- [The divide that defines the Liberal Democrats](a79883c2-09f7-4079-bfae-6ab4ff4e0c34.md) · *ft*
 - [Banks and fintechs gear up for fight over funding of high street hubs](81390c71-f365-4903-b2ad-ee5b1a763e9c.md) · *markets*
 - [US satellite maker Planet Labs opens Berlin factory as military demand booms](dbbfd35f-8f1c-4de8-82a8-4ec19dcdf841.md) · *technology*
 - [Audio Gold: the shop that really listens to London’s audiophiles](4ed1f34e-d0a5-48f2-b508-9e8ee445213f.md) · *ft*
 - [A trip to Nymphenburg, Munich’s porcelain paradise](a9c2ef1e-d497-4186-8fd1-5f284f7921a9.md) · *ft*
+- [Racism backlash turns obscure Texas race into Republican flashpoint](41222e38-26db-4fd6-a7c4-4b5e5133124f.md) · *ft*
 - [Ineos idles three UK chemical plants as gas prices soar](7c176006-9ec9-4083-933f-3d5cf2752e6b.md) · *markets*
 - [Trump is checking out of his presidency](571df338-895b-4c9b-9be3-c1d2b755221b.md) · *ft*
 - [Delcy Rodríguez cashes in on bargain with Trump](c01af46f-378a-468e-bc54-f54e8bad22fa.md) · *ft*
+- [‘MBS will not forget’: Donald Trump’s reluctance to fight Houthis rattles Saudi Arabia](99457bcb-d98f-4719-a203-688daefcc3f7.md) · *ft*
 - [European fusion start-up pushes for local supply chain as US dominates funding](31b63337-0531-47a6-a0ce-83f0dd7f395b.md) · *technology*
 - [Saudi Arabia signals reopening of East-West pipeline](5b4f8738-3b93-40c8-88d6-08c8ea684e83.md) · *markets*
+- [The dying days of the Federal Reserve’s dot plot](ba73ddd6-9fc0-49ba-909e-7305a23844dc.md) · *ft*
 - [Warburg Pincus and CD&R near deal to buy Canaccord’s UK wealth division](2715d69d-15d1-42af-a5e5-cb2a251a1ff6.md) · *ft*
 - [Pick a stock, just not any stock](193a14eb-5650-48a8-8ead-eb8184fc50f5.md) · *alphaville*
 - [Mercedes-Benz aims to close AI gap with China rivals through Wayve deal](4ed7bccb-7d02-485f-aed6-9e7b0244ac78.md) · *technology*
 - [Republican lawmakers pressure Donald Trump to ban diesel exports](cf151ce7-b284-4f8a-94e9-e27c4228a174.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](12183ab2-402d-4286-b78c-20a751856c64.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](16d676c9-94c4-4df1-8fa6-56966b2c9aa7.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](1adb209a-cd01-4876-b888-4ac17342dbf5.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](21344219-34b9-40b2-8f28-2b28875224a8.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](28bd22f2-a7d9-47ec-8033-6c253c9b6211.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](32241b92-1141-4cda-8ce8-5db2aadf7843.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](3bcf3933-1e37-468d-a852-660c23b26eef.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](3f42b97b-7be7-46f5-a437-92ded29fccee.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](517663c6-fe1f-4637-af8b-bcb144fb1d62.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](5baca1f2-6f49-420e-accb-8cfb2b8e8fa2.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](5c45bb0b-42f3-452d-8179-6a85c7e8f9fa.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](5e61529f-143a-4415-ab14-dd7b48006ffd.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](62ad93b9-54d9-43d7-9f40-19cbdc8e8503.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](6d69a39c-ec9c-47e1-bcdf-939cc666f40d.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](7206e2f8-8d35-4fff-82e0-1dfb1115f585.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](750bee8d-46c9-4ce2-bba1-e9ad0d5fb6cc.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](7c25eafd-5c39-4cef-8644-34f240f00b05.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](88cf93b5-f1b5-46a2-999a-4e1029f14016.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](8d3a0a74-65a9-4a3d-b375-673fd0ae4596.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](8f7522bf-75b8-4ca1-b041-44a4540c3b3a.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](a2676fe2-eec4-45cf-9b3b-fdf77272556b.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](a582e78a-3ef2-43e2-a543-e07f65bd0a16.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](aa726309-44cb-4710-915a-6ca81f408e46.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](ac089dea-a121-454e-815e-0d9a380acf79.md) · *ft*
@@ -69,9 +87,11 @@
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](cdb1fec1-4f74-4035-9154-d8ca1885e11e.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](d66e6d00-0ce0-4893-ad42-324c42c7832d.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](dacce14d-3f24-44e3-9bd1-4889147824f7.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](dc69e859-52d8-44d4-8cb1-2c8005f9fb5a.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](e369445e-c5ee-4960-a219-2b1923d00eb4.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](f14bcdce-ded1-4536-94d2-04f3ff372a96.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](f96baef5-94f0-467a-af1e-8ec812c51cd3.md) · *ft*
+- [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](f9a211ca-e7cc-4008-8846-1450856a32aa.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](fbef534e-80ed-419f-a670-2aeda0c67e6a.md) · *ft*
 - [UN General Assembly as it happened: Donald Trump says US officials met Iranian team, Andy Burnham urges world to ‘rise to the moment’ on AI](fea79c1e-da32-4e69-9776-1b1c02521458.md) · *ft*
 - [Ed Davey promises £17bn tax cuts as he warns Lib Dems are in ‘fight of our lives’](460dbb45-03b8-466e-98ef-80063b07189a.md) · *ft*
@@ -84,6 +104,7 @@
 - [US proposes $10bn fund with Arab allies to bypass Hormuz](99ba134a-6252-45f3-b312-07b8752a5a98.md) · *markets*
 - [Royal Caribbean buys 50% stake in Sandals valuing resorts at $6bn](be468cf8-e450-46d8-891f-67bc79ffd7b3.md) · *ft*
 - [Donald Trump rejects ‘globalist scheme’ to control AI in blow to Andy Burnham](0e03521f-c4f1-4242-8fff-0e34a27a26db.md) · *technology*
+- [Booker Prize 2026](afee359c-2e84-4071-b6f7-804c089d9a7e.md) · *ft*
 - [Booker Prize 2026 — former winners Marlon James and Douglas Stuart on shortlist](57b5ec46-c1c4-4063-a828-017eb60d6572.md) · *ft*
 - [Donald Trump says he would back US diesel export ban](22d1154b-8bea-4f8d-bfc4-5db7761d3612.md) · *markets*
 - [Turkish dismay](43465057-ff09-4ff3-85d2-ebed45bee207.md) · *markets*

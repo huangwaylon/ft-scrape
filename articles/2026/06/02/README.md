@@ -1,12 +1,13 @@
 # 2026-06-02
 
-99 articles · [June 2026](../README.md)
+107 articles · [June 2026](../README.md)
 
 - [China’s housing market could have further to fall](f5f3046c-4024-4ab9-927c-46b22c7fc43a.md) · *ft*
 - [More Mandelson revelations in latest WhatsApp government release](e18f64da-03c7-40c0-82d7-546f3fb0f2e8.md) · *ft*
 - [Short seller Andrew Left found guilty of securities fraud](1293e4bc-847b-4f83-9934-bea69fb540ee.md) · *markets*
 - [Court ruling against Google could change online ad sales in India](675a9316-aecd-4030-894e-f534cdf17bbb.md) · *ft*
 - [Tencent moves closer to launching AI agent for China’s most-used app](0030504e-6f65-445c-9379-7b75924051c6.md) · *technology*
+- [General Mills sells Häagen-Dazs ice cream stores in China](f42409cb-e509-4b8f-ada7-b2f04addde0f.md) · *ft*
 - [Activist fund Elliott calls for sale of Australia’s largest gold miner](befbf8d6-b566-4068-ae69-587ff849ccff.md) · *markets*
 - [What Berkshire’s life after Buffett looks like](bb1d4990-1910-4702-b67b-69a0fef616bf.md) · *technology*
 - [Melanie Grant, Victoria Beckham’s skincare guru, has landed in London](459efc45-1515-4855-acd3-c5d0e442aea0.md) · *ft*
@@ -31,11 +32,13 @@
 - [Castlelake: the private credit lender taking a run at easyJet](93d4d0b7-d275-4c5d-8274-a70cb7e56830.md) · *markets*
 - [Transcript: What Berkshire’s life after Buffett looks like](615d43f7-ad25-44f5-959d-4c9394e5f991.md) · *ft*
 - [EasyJet’s summer sale reaches Wall Street](696e7363-9c46-4b5e-98a5-26701e032e5c.md) · *markets*
+- [How do you solve a problem like China? The EU has no answer](ab1c096e-b2c6-4e2d-b0d3-32e77ddc09c4.md) · *ft*
 - [FTAV’s further reading](624e9707-2429-4830-961a-a75d7ae2287f.md) · *alphaville*
 - [This will be an absolutely mammoth year for IPOs. Probably](6173ce09-32bb-404c-98f2-c8ad6f6f0e69.md) · *alphaville*
 - [IPO boom, market doom?](ec8324c1-f55b-4ea0-8372-e32c6fca0386.md) · *unhedged*
 - [British Land picks Canadian pension fund executive as next boss](d6d9b6f0-f444-44a4-bb3e-497f0ad02b3f.md) · *ft*
 - [What does a very strong El Niño mean for the climate?](c4116af1-50a0-4155-8ca7-cdedda27475d.md) · *ft*
+- [Benjamin Netanyahu faces backlash after Donald Trump call](9938fefc-2ad5-41f1-9a10-699385d5bac1.md) · *ft*
 - [Russia launches deadly strikes on Ukraine](c4b230e7-a24e-4625-9218-d8d1ce487f34.md) · *ft*
 - [Scottish EV start-up plans new UK plant in 2027](498b90d3-cad1-4221-9b14-a281f6957754.md) · *ft*
 - [Gold replaces US Treasuries as world’s top reserve asset, ECB says](87ef8f25-eb81-4eed-919c-fe5b49a1ac2c.md) · *markets*
@@ -61,14 +64,17 @@
 - [Let’s stop mismeasuring inflation](06726549-4c30-45a8-872d-67c34a958e01.md) · *martin-wolf*
 - [Events group Hyve sold to private equity firm Hellman & Friedman for $1.8bn](c6c9d713-b05d-4d86-a16a-ed1fd002adba.md) · *technology*
 - [UK pushes ahead with zero-hours crackdown despite business warnings](5c0d2cbb-5381-4ff9-b04c-940045ad6d3d.md) · *ft*
+- [Who will be Gavin Newsom’s replacement? California’s voters to narrow down options](ea5cd28f-5b97-447a-8108-a18ed4907742.md) · *ft*
 - [Anthropic to expand Mythos access to more than 15 countries](19ea9ed4-3dd0-43aa-9877-729d44e620e8.md) · *technology*
 - [Adnoc plans new UAE pipeline to bypass Strait of Hormuz](d604f90a-3570-446b-bf05-ec2a713a9856.md) · *markets*
 - [Donald Trump appoints real estate heir Bill Pulte as head of US national intelligence](e9c93603-3793-436f-a4f1-34ecd2b3fb9b.md) · *ft*
+- [Starmer and top ministers used disappearing messages in exchanges with Mandelson](289c0cea-246b-4fc4-b9b2-f0d516fa5586.md) · *ft*
 - [Ed Miliband calls for UK to cut greenhouse gas emissions by 87% by 2040](1724bcd1-c7af-457e-a830-36248f629801.md) · *ft*
 - [Jolts data shows US labour market is in stagnation not freefall](daac6435-6cb4-4f91-b9ef-c4eea7433a6e.md) · *ft*
 - [Greek shipping tycoon Evangelos Marinakis ready to pay Strait of Hormuz transit fees](c8f57429-d099-44f9-bdf5-d6c0f968a927.md) · *ft*
 - [Wise money laundering probe hits at fintech’s fundamental flaw](e48ff55f-fc0b-45c4-975a-6bd5ed594a3d.md) · *markets*
 - [Gunvor offices raided by Swiss prosecutor as part of bribery probe](197c00cb-ac74-410d-9370-a5d23b066954.md) · *markets*
+- [Villa Coco — Andrew Sean Greer piles on the charm](4a9871cf-c930-4b72-a37c-372df96cedd6.md) · *ft*
 - [Alan Cumming opens his Pitlochry Festival Theatre season with charming musical Once](b1c1a34c-ff47-47db-9b26-ca9c761b7359.md) · *ft*
 - [The China-US tech truce is fragile](7344ae89-6104-4b3f-a86b-18c7348830de.md) · *technology*
 - [Most activist investors are not really activist investors](7d2d497c-dc21-4fa4-8135-5f04a3d6e591.md) · *alphaville*
@@ -89,6 +95,7 @@
 - [Chinese investors fear missing out on SpaceX IPO after crackdown](159a6df9-4f4f-4d69-8d3c-5fd893492a9d.md) · *equities*
 - [Why ultra-luxury cruises are at risk of running aground](aaf82257-865f-4a1c-8b22-6549271115bd.md) · *lex*
 - [FirstFT: US proposes tariffs on 60 countries after forced labour probe](24b0d5ab-4884-4da3-8e43-6e741df11e3f.md) · *martin-wolf* (technology)
+- [FT Crossword: Number 18,390](8aa4acb9-8a21-4e7a-8680-76bfdde3082c.md) · *ft*
 - [Premier League clubs could face legal action over sponsorship deals with crypto firms](d0d7609c-8693-4c4b-adf5-631b58684a98.md) · *markets*
 - [Palantir should not have ‘significant role’ in UK public data systems, MPs say](dd351a10-5269-40d8-a8e1-9df34d13868e.md) · *technology*
 - [Fewer than one in 10 Britons to secure ‘comfortable’ retirement, report says](77d3c191-69d2-4492-a3ea-2cc795d6edb9.md) · *ft*
@@ -97,6 +104,7 @@
 - [Letter: Invoking Fowler’s defence of the split infinitive](910aaccf-63b5-4061-99c9-efdae60de3f7.md) · *ft*
 - [Letter: The weakness of Australia’s preferential voting system](ebeba11c-2fa7-40b7-932f-52c571900c07.md) · *ft*
 - [Letter: In AI, it’s not all about who can automate the fastest](60e7308b-053d-4d7d-a02c-8e9f75ba66bc.md) · *ft*
+- [Letter: A significant flaw in Blair’s critique of net zero](fe03fdb2-1869-448c-b64f-c74d78b44fae.md) · *ft*
 - [Letter: Why churches now face quiz nights and cake sales](2618ef64-73f2-4219-9562-64ac7fa86580.md) · *ft*
 - [Letter: Fall in value of retirement flats tells its own story](59143e40-af88-4390-806c-2f698b7a2a6b.md) · *ft*
 - [Letter: Try this thought experiment on ChatGPT](8f2946d3-7ec3-4272-ab78-10f6375336b6.md) · *ft*

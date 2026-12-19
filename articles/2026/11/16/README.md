@@ -1,36 +1,71 @@
 # 2026-11-16
 
-32 articles · [November 2026](../README.md)
+67 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,533](b7167e3a-ecc8-41e0-a8e9-bfcb11a3d8d5.md) · *ft*
+- [Letter: James, can you hear me?](8fe7dc86-f3b3-4af4-93f2-c84bae18c1bb.md) · *ft*
+- [Letter: Entrepreneurs’ tax reliefs leave a lot to be desired](08cea483-87f2-446a-96f5-e5e51f63efda.md) · *ft*
+- [Letter: Europe should take leaf from Beijing’s book on takeover policy](78520d39-deb3-418d-acab-1f10a87c05b6.md) · *ft*
+- [Yalta 2.0? Trump, Xi and Putin lead Asia’s week of high-stakes diplomacy](5621d364-c767-4b40-a090-054042d1c49b.md) · *ft*
+- [China’s economic activity slows more than expected in October](7a6f84cf-ebea-4225-a31a-571fb877286a.md) · *ft*
 - [Whoops, I may be sleeping with a Chinese spy](c21130ff-f8bf-45dc-bea7-1a38b53ab4b2.md) · *technology*
+- [Indonesia apologises to neighbours for toxic haze](725d2cd5-b2d9-455d-bd1c-6a6cdec1a489.md) · *ft*
 - [Accounting student’s AI cheating sparks South Korean exam furore](5cf11f3d-0d22-4eb5-8279-7533e161e4d0.md) · *technology*
+- [Japan’s economy contracts for the first time in a year](4eb7ff18-1ba3-4944-ad48-bdc9e5ddc84e.md) · *ft*
 - [US allies sign accord to keep China out of AI supply chains](00501acf-8cfc-483d-bbd6-154013e4ca4b.md) · *markets*
+- [Uniper nears first deal to repurpose disused power plants for data centres](74756c50-cedb-4ff9-9cad-43abd5b0646d.md) · *ft*
+- [‘There’s a Spitalfields spell. It’s like living on a film set’](8c5ad1d7-4325-4ac2-8591-6c683b038bca.md) · *ft*
+- [Best books of 2026: Crime and Thrillers](df45b2ce-d36c-407c-acdf-68fb7d34f916.md) · *martin-wolf*
 - [Best books of 2026: Economics](45fcd5a0-54d2-4178-ac05-0171ae8b5a35.md) · *martin-wolf*
+- [East meets north: how Copenhagen’s dining scene is moving towards Asia](21f7921d-8878-4ed0-8d77-df2c29cb8716.md) · *ft*
 - [US manufacturing is back and better](ed1a39b6-15fc-45f5-8b31-2fe24a7cfa6b.md) · *technology*
+- [‘White elephant’ Brexit border checkpoints face demolition as UK-EU reset looms](5a606609-fcf0-419b-9d67-5c31320632fc.md) · *ft*
 - [Publishers can afford to play hardball with Big Tech](89f58e38-4668-4501-b57b-5f083c997ae7.md) · *lex*
 - [The whole world is long America](1f1a2a9b-9429-4e4b-8606-7be8a1fd701e.md) · *markets*
 - [Biggest IPOs this year lose investors money as AI frenzy fades](7974acec-e378-4298-a1a7-2b16b00d8b32.md) · *markets*
 - [UK companies line up to replace Palantir in NHS](f69f1f6b-cdbe-40d6-b76d-fb712ca58b51.md) · *technology*
 - [Jensen Huang’s fall hits ‘open’ models in boost to Anthropic and OpenAI](418ca885-fbcf-4b9f-a8b9-2bd60b543fc5.md) · *technology*
 - [Plural raises €1bn fund to back European tech start-ups](26e52d2a-b259-4283-af83-e2c75d67a2fc.md) · *technology*
+- [I Am Helen review — Nicola Coughlan stars in an intimate portrait of domestic terror](f20a0124-0596-412c-b03b-50cbc4bf9a75.md) · *ft*
 - [European banks’ risk transfer boom raises exposure to ‘forced deleveraging’](3b6cccb1-cac2-4e64-a2c2-3b3801f9a5fb.md) · *markets*
+- [Climate ministers start final week of talks deeply divided over age-old issues](69862257-85c7-4dce-b246-a726df5ff0cb.md) · *ft*
+- [Brussels to propose €45bn Ukraine loan borrowed against EU budget](2c9de06b-aa86-4275-b9f3-1276f8c20994.md) · *ft*
+- [Transcript: US allies sign accord to keep China out of AI supply chains](3dcf6f0f-3058-4e43-84b3-baab680281df.md) · *ft*
 - [The latest twist in Strategy’s tragicomedy](9242798a-beb3-42d4-ae54-120acbac82a7.md) · *alphaville*
 - [Tiny quant fund joins UK tax giants](8919e96e-df3d-41b8-99fa-b8ebcab5e99a.md) · *markets*
 - [FTAV’s further reading](d55dbb16-b0ec-4f49-9d44-b30c62efa79f.md) · *alphaville*
 - [The perfect sell-off](a61f1fe9-55d9-498e-9ecc-c3a66980d63a.md) · *unhedged*
+- [Andy Burnham’s EU candour is clever politics](45f7ffdb-7e92-493e-a118-a331baa169b2.md) · *ft*
+- [Ukraine strikes Crimean Bridge in record drone attack](cf57a196-bcbc-4605-a977-73fa0498aeed.md) · *ft*
+- [Greensill auditors fined £700,000 over ‘superficial’ checks](d7966898-924a-4729-9726-2cc64125ab8d.md) · *ft*
 - [EU renews push for global AI rules after midterms weaken Donald Trump](f2ea4f22-32ba-4795-971d-2a4bbb0143fb.md) · *technology*
 - [‘Success and fame’ undermine tech leaders, warns Nvidia and Tesla investor](5b39e975-b9f5-4ff9-a7d2-ce6a30c4fdbd.md) · *technology*
+- [Ear jewellery that gives you the outside edge](b5d9a0de-4011-407b-a343-0c82a2d3b997.md) · *ft*
+- [The radical rebirth of the Rhodes piano](a67e1e34-7fa2-4c1f-83f5-d08bba3dcd47.md) · *ft*
 - [Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade](12d927a9-98b1-40b9-8f75-01fb56a693d1.md) · *markets*
+- [UK air traffic chief stands by dividends amid outage backlash](c2d24c06-85df-4550-8cd9-9ec5774d3d1c.md) · *ft*
+- [Best books of 2026: Art, Architecture and Design](6fdf88b8-1555-4fde-85fb-28faea5b079c.md) · *martin-wolf*
+- [Weak growth casts further doubt on Bank of Japan’s December rate rise](5dfa6759-407c-4166-b221-802a5f5b936a.md) · *ft*
+- [Youth climate strikes have dwindled. Urgent opera Uprising gives them new voice](56cb88ac-82a2-427e-bdb3-e050f3495931.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](ed1318b0-b5c5-4d05-b058-9b5831f6550b.md) · *alphaville*
+- [Earth has surpassed global warming targets — what now?](ba04b299-90f6-47b7-8aa3-a2b5b5de4b2e.md) · *ft*
 - [Nvidia board not considering reinstating Jensen Huang as chief executive](e5275763-d7e2-4857-8ac6-6b888111986a.md) · *technology*
+- [ANC fights for power in South Africa’s cities after election drubbing](2c96466e-a37d-42b3-b5e7-a617bfa31666.md) · *ft*
+- [Why older voters powered the Democrats’ blue wave](37f3b6e1-67f5-423e-8efd-538a2e68f86e.md) · *ft*
 - [UK short-term borrowing costs hit three-year high](aad29fc8-1b1b-4b7a-9e60-99989887ad89.md) · *markets*
 - [What the west gets wrong about AI safety in China](6ff2e9ce-fade-4f0f-8591-08b765eea589.md) · *technology*
 - [New bond revealed](4a6a3465-69b2-4c7b-ac77-fc9d7d6b862f.md) · *alphaville*
 - [Greece becomes unlikely haven for European investors](e2bfe9ca-b0a2-439c-8ee3-4108c9955ecd.md) · *markets*
+- [French football boss to challenge Gianni Infantino for Fifa presidency](600a7b76-c169-4786-8405-4b747cb34863.md) · *ft*
 - [Eurasian Resources Group to split its Kazakh and African assets](9187b8bf-5dab-4bde-9815-a9042851c558.md) · *markets*
+- [Russia’s richest woman hit by EU sanctions](4d014005-1a99-4e3e-88d5-b116fe2497bc.md) · *ft*
+- [UK government set to limit banks’ retreat from the high street](a8f489b3-7cb1-4013-9b6b-d684a0c4fb6b.md) · *ft*
 - [Fed chair Kevin Warsh says AI boom could help sustain ‘substantially higher’ US growth](0431ca7c-5bef-4ffa-a4bd-aa29354eb691.md) · *technology*
 - [UK SFO charges eight over alleged £251mn London Capital & Finance fraud](a81eebb0-237a-4b0f-ace5-cab71cb9a326.md) · *markets*
+- [Pattinson. Robert Pattinson: Amazon unveils the next James Bond](29fb712d-776e-42f9-a639-4ffdce7d652e.md) · *ft*
+- [Russia aims for ‘joint statement’ from trilateral summit with US and China](e567ba7d-c53a-47a2-a361-3b8a107fcdef.md) · *ft*
 - [The delicate balance in America’s AI chip war with China](6b475027-f28a-4d1f-9331-c19a0e4d5a68.md) · *ft-view*
 - [Chevron nears $5bn deal for Blackstone-backed oil producer in US Gulf](92e1c14a-f836-40b0-8d9e-0ed1c1d2fea9.md) · *markets*
 - [OpenAI sued by California over 80 ‘loss of control’ incidents](1e18af77-d434-4871-81cc-b0e74a0e97bd.md) · *technology*
 - [CVC plans to back out of Italian deal with Advent, triggering potential legal clash](bd65d6e0-3ecb-498c-b684-c7e4c782a0ae.md) · *markets*
+- [Burnham delays plans to set out options for UK’s long-term ties with EU](d6a8f196-fe95-4480-9c36-283b79b7cf33.md) · *ft*

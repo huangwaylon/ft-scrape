@@ -1,6 +1,6 @@
 # 2026-05-19
 
-104 articles · [May 2026](../README.md)
+110 articles · [May 2026](../README.md)
 
 - [Trump uses social media to browbeat Iran, again](b71a81bb-a4e1-4b56-aaa3-8cc9b7f43e12.md) · *ft*
 - [Electric ships and trucks to buoy battery boom, says China lithium boss](e2fb0537-eb5c-4080-af58-42d6c009c455.md) · *markets*
@@ -48,12 +48,14 @@
 - [Vibe shift, continued](84e8676a-9efb-4804-b3a6-1e88da14acc4.md) · *unhedged*
 - [The US is still being paid to borrow — but only just](891dace0-775e-40a0-9ad3-c3120c89928d.md) · *alphaville*
 - [UK job vacancies tumble to five-year low as Middle East conflict hits hiring](75399348-b288-4be9-a621-fb69f9c4d885.md) · *ft*
+- [Crest Nicholson delays results as housebuilder seeks leniency from lenders](13858f66-dc87-4817-b042-daeabbac7b0a.md) · *ft*
 - [UK labour market March data bolsters the case to hold for now](de2abbba-704a-4bd8-871a-2b5e9889d5cd.md) · *ft*
 - [Solid GDP data supports Bank of Japan’s June rate rise](b08fb52b-d57c-4c0d-9a8a-5dca8c620214.md) · *ft*
 - [The Labour Party’s attitude to Brexit is like the country’s view of church](88834deb-9830-42a7-be68-49a6130e78d4.md) · *ft*
 - [Energy price cap to rise less than initially forecast](0f65ce8a-512a-47c8-9ff1-54c9e609d6d4.md) · *ft*
 - [German government launches Uniper privatisation four years after rescue](1c892dee-f962-424e-bcbf-9f1438d919c1.md) · *ft*
 - [Japan and South Korea deepen ties as energy crisis escalates](d4a3e223-fbc9-4a77-a7ed-482220fafe62.md) · *ft*
+- [How to Kill a Language — the beauty and value of linguistic diversity](e4ceb65d-159a-4e3e-8854-087f3aa7bb30.md) · *ft*
 - [Still scared of cooking rice?](01c24828-6d3a-4921-a3bd-38bb0be7d615.md) · *ft*
 - [Son of billionaire Mango founder released after detention over father’s fatal fall](17b2b6a3-a7f2-40b4-8c16-9161045fedb4.md) · *ft*
 - [The women ‘cycle syncing’ their workflow](c67a5cae-1a1f-4491-b8ed-753125e1b650.md) · *ft*
@@ -65,9 +67,11 @@
 - [Deutsche Bank fined by UK for breaching Russia sanctions](b8062770-0ffe-44e0-8144-e0e807b21a45.md) · *markets*
 - [Fjord — Sebastian Stan and Renate Reinsve are magnetic in this highly charged drama](7345d2e7-40f5-4502-93f0-13cec87a1dd2.md) · *ft*
 - [Former Spanish PM Zapatero targeted in corruption probe](79ec171e-f3eb-4105-bb0c-7a27b201ccef.md) · *ft*
+- [HS2 to cost up to £102.7bn, government admits](9bc02498-1404-428b-968a-6a6a14ad0d0f.md) · *ft*
 - [JD Vance and the race to succeed Donald Trump](5990716c-2420-4430-8c8c-cf711e725bb1.md) · *ft*
 - [The Mandalorian and Grogu film review — the Star Wars that Generation Alpha deserves](bfdb7ae1-89b3-4368-8877-117ff6361936.md) · *ft*
 - [Deloitte’s UK business announces bigger bonuses after beating targets](b4c70f82-d721-43e2-ad83-a86a3f609b0d.md) · *ft*
+- [EU explores fertiliser stockpiling as food crisis looms](6414307b-eff4-4dc6-9093-9368ce6c7f37.md) · *ft*
 - [Fourth time’s the charm for stock bears?](2dff99be-0776-4155-a2d0-c6daaec8a951.md) · *alphaville*
 - [Reform UK unveils candidate to challenge Andy Burnham in by-election](6d547efb-eaf4-4dd4-8c43-107c8830d799.md) · *ft*
 - [Stockpicker Nick Train receives £9mn payout despite plunge in profits](8d8835ce-a5a6-4b39-8d02-6e7fa0ba0152.md) · *ft*
@@ -92,6 +96,7 @@
 - [UK considers levying ‘oligarch premium’ on overseas buyers of expensive homes](a4ec032c-0631-495d-9d97-314be4e86e50.md) · *ft*
 - [Southampton kicked out of football’s richest game for spying on opponents](06edac18-fa21-41c2-9563-d647309ee44b.md) · *ft*
 - [Luxury during wartime](420ea217-978d-4463-9d59-3a4116ca91e1.md) · *markets*
+- [Transcript: Luxury during wartime](983e6499-0c4b-4ce6-a96c-b79bcea619b8.md) · *martin-wolf*
 - [Arsenal secure first English Premier League title in 22 years](8cb026eb-5141-426e-af4f-611406077ab4.md) · *ft*
 - [Donald Trump and sons granted ‘forever’ immunity from existing tax audits](57334fae-a475-4ab0-a202-8df3766927e4.md) · *ft*
 - [Yáng Shuāng-zi and Lin King win the International Booker Prize](26540753-563f-4f52-98c3-e4f981f273c0.md) · *ft*
@@ -102,6 +107,7 @@
 - [Business school professors’ picks](721df9ca-e1eb-4e5d-ae54-ac48149e8655.md) · *ft*
 - [Business school professors’ picks](357bad9d-531d-4de0-9376-2f5a731732e8.md) · *ft*
 - [FT Crossword: Number 18,377](b93e2f80-b639-4db1-b8cb-c8db80ada963.md) · *ft*
+- [Nearly all UK homes will overheat by 2050 without ‘critical action’](ec4dc2b0-e903-44a0-b268-bae6e854451a.md) · *ft*
 - [Power from Sizewell C will be more expensive than Hinkley Point, says UK watchdog](c3bf8b2d-5f9f-4f3a-bd30-e86bb9a320f2.md) · *ft*
 - [Morgan Stanley issues China-only iPhones to its Hong Kong bankers](7674f883-1f58-4601-a291-d94d25ea8b20.md) · *technology*
 - [The stock market that outpaced Nasdaq’s dotcom-era gains](a900f970-b919-46f2-98c2-ea3d0df40fce.md) · *markets*

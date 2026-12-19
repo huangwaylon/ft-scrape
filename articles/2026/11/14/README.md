@@ -1,19 +1,53 @@
 # 2026-11-14
 
-15 articles · [November 2026](../README.md)
+49 articles · [November 2026](../README.md)
 
+- [FT Crossword: Polymath number 1,413](14c47ad7-9578-453c-9b97-567c92fa5f11.md) · *ft*
+- [FT Crossword: Number 18,532](fc544906-39e7-4aec-82d6-3d5757040bfa.md) · *ft*
+- [Clarification: High UK emigration](ce1ba899-4916-42da-8449-e0804f590339.md) · *ft*
+- [Correction: Central Yards development](723137b3-7c84-495f-a8e0-e7572defeebe.md) · *ft*
+- [Letter: Gen Z slang just reflects the gamified world of dating](540a2562-3f1e-46ee-89d3-4a8ef6635e28.md) · *ft*
+- [Letter: The business case for pedestrianising big cities](0fe145d3-1840-4a9b-943d-59b978271ae9.md) · *ft*
+- [Letter: Prussian blue — the accident crowning Hokusai’s career](c5860e06-0254-4cd7-8d01-d827ce61c28a.md) · *ft*
+- [Letter: Burnham’s growth plan risks repeating mistakes of postwar era](9072b900-5807-42c2-aa52-de99dce8bd17.md) · *ft*
 - [India pins hopes on AI start-up to avoid becoming ‘digital colony’](599cd9ab-dbd0-4c0d-818a-f6270871cd97.md) · *technology*
 - [Donald Trump will not raise Nvidia spy issue with Xi Jinping at summit, officials say](6034dd16-8c7d-4b3e-bc4e-942a6c8529dd.md) · *technology*
 - [Martin Wolf on the US midterms: Trump loses. European populism lives on.](094acead-5c40-4609-87fd-f02b171eb42c.md) · *martin-wolf*
+- [The South African townships turning against the ANC](dbf8d003-aa1d-4f23-9702-45fcff4360fd.md) · *ft*
+- [The writer telling the stories of the generation lost to Aids](779d8c10-d292-4d2b-923b-18b7fe5d86b0.md) · *ft*
+- [At home with the rollicking Rollitts](08d57956-74a0-4192-b8c2-71e680d8bd06.md) · *ft*
 - [Consumer giants summon armies of influencers to win over Gen Z](d0d18617-0a59-4435-b659-7a50f6f7aba2.md) · *technology*
+- [Val d’Isère vs Verbier: which has the edge?](349fa282-9e09-4357-a457-b2b514320d36.md) · *ft*
 - [What Europe’s rising public debt means for your portfolio](45684ea3-dba8-476b-8667-2cdbdb5dfd8d.md) · *markets*
+- [The perfect subject for an opera? The Christmas story](39663dac-6bbc-4228-996f-2b49dc195fad.md) · *ft*
+- [Why 21st-century luxury looks like 1974](b01a8c49-cf3b-478b-a6e6-511f791ae34f.md) · *ft*
+- [‘They’ve pretty much nailed it’ — Jay Rayner reviews Cassette, Covent Garden](1c00fa7b-902c-41c0-909d-eab073dee0aa.md) · *ft*
+- [Why mistakes can lead to great things](415c24b5-b558-4029-98d8-9b5434446cf4.md) · *ft*
+- [The Cape crusader rescuing South Africa’s surplus wines](ac2166b6-ee8d-4246-bcd8-e70906aeccf5.md) · *ft*
+- [Is this how the Commonwealth ends?](228f02f2-cb4a-4e60-b5a8-f37a540836ce.md) · *ft*
 - [How bonds got interesting again](3f89c87c-4bc4-40db-8c15-1957079917f3.md) · *markets*
+- [Will we soon cure cancer?](2645c02e-b3e1-4a0e-80d1-e848ecc1acf0.md) · *ft*
+- [New pooled pension scheme does nothing to solve finance’s ‘nastiest’ problem](ca6d97ba-baa0-46aa-b91e-ab12fa10b123.md) · *ft*
+- [UK housing wealth owned by over-65s tops £2.25tn](85cddf9b-fd9d-4b4a-9f9f-e12961a8af98.md) · *ft*
+- [Burnham thinks Britain should talk about Brexit — but are his constituents keen?](d8dec32d-0110-49c8-8ab0-9f711a9c79f1.md) · *ft*
+- [$500mn Hindu epic Ramayana targets global success on a wing and a prayer](c29f7a62-cc73-4583-8961-d1898f694785.md) · *ft*
+- [Where jazz goes to church](7ca2bfec-3679-486a-b2e4-a436c4970328.md) · *ft*
+- [The citizens of nowhere won in the end](9bc5e047-9993-4123-8f22-a59c5de245e9.md) · *ft*
 - [Nvidia’s cult of personality was bound to end badly](546ec5eb-fbc2-4600-9794-12b1749c1a04.md) · *technology*
 - [China’s beaten-down tech stocks could offer AI with a little less drama](1505df5d-14e0-4095-8a88-fd23a165a821.md) · *markets*
 - [Does your child have a side hustle?](d309eebb-21b7-4b8e-bebd-83de96b0a184.md) · *technology*
 - [Treat prediction markets like futures trading](b5bdf7c5-242b-4078-b3fd-a86b488d5a3a.md) · *markets*
 - [The Nvidia board’s artificial independence](e141a5ea-5aa4-491b-88a4-369cfc67693a.md) · *alphaville*
+- [Transcript: Martin Wolf on the US midterms — Trump loses. European populism lives on.](09a33abd-3500-4c3e-b343-56325e934a42.md) · *martin-wolf*
 - [Hedge fund woes expose the dangers of hot money once again](7c60b026-23ff-4b50-8a2b-7e9614ef7970.md) · *markets*
+- [Germany suffers setback in joining fighter jet project](3ba2bcd1-b80c-48a2-91c7-35f25366f8aa.md) · *ft*
+- [BoE chief economist says further rate rises needed to combat inflation](806b0158-41c5-4db2-ac33-93621f72297b.md) · *ft*
+- [Milburn review to call for tens of thousands of further education places](5f2242d2-4fb3-4d9c-aa23-ed0c1253f7ab.md) · *ft*
 - [Chart of the Week: The great market rotation](936376d1-4a69-4a3c-8975-3c55e9cb9d42.md) · *unhedged*
 - [Nvidia exposed to possible lawsuits after Jensen Huang’s downfall](4aba8386-35cc-463b-a79c-a0c85c362c89.md) · *technology*
+- [Europe Express: opening a security can of worms](4f951f7e-5ea7-41bf-91f0-d550f2231a33.md) · *ft*
+- [Argentina’s Javier Milei clashes with his government’s most popular leader](eb3613fa-81ec-4cad-884d-39a20400e147.md) · *ft*
+- [US floats Nato membership for Donbas withdrawal deal, Zelenskyy says](24319e2d-1a34-4a72-8c91-008d974234f9.md) · *ft*
+- [How Trump’s midterm gerrymandering flopped](d99f635f-6223-45fc-8429-2ac36b28d080.md) · *ft*
 - [Trump Media group stares down $1bn debt crunch as bitcoin bet fades](ada459c4-5f43-4a4a-bc6c-90de8897a4f0.md) · *markets*
+- [One router overload brought US air travel to a standstill](9df17e1c-c77a-4f67-b5b4-1adb64bcd063.md) · *ft*

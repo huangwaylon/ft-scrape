@@ -1,6 +1,6 @@
 # 2026-04-20
 
-160 articles · [April 2026](../README.md)
+161 articles · [April 2026](../README.md)
 
 - [Correction: Waymo’s marker share](889c002e-78b2-4a25-b0bd-2f4b0d5793af.md) · *ft*
 - [Letter: When vinyl becomes the best subscription model](572d947c-f68f-42cf-9fcb-8274206bdf34.md) · *ft*
@@ -140,6 +140,7 @@
 - [Sex, lies and the trials of being Gen Z — the best new debut novels](e8927be8-3be5-466c-86ea-ebaa9f06d1d8.md) · *ft*
 - [The European right is pivoting away from America](cba21e81-4c89-462c-90df-981e9ba676a1.md) · *ft*
 - [Trump’s social media posts have transformed oil trading in Iran war, says Citadel](23b14d1b-8efa-4346-ab06-30db101e7748.md) · *markets*
+- [Keir Starmer accused of scapegoating officials over Peter Mandelson scandal](8d62a74d-77d0-4dc8-a8f1-32347ef4f2de.md) · *ft*
 - [America’s coming revolt is in the ‘wired belt’](08ac1335-6fa5-4f62-ab51-0451d9e155d4.md) · *technology*
 - [Revamping EU merger rules is not a cure-all](3d4cf783-0b01-4aae-9ade-3e94209cbdcf.md) · *ft-view*
 - [US oil refiners reap windfall from Iran war](6d0f7c29-ee60-40d8-81bf-ce8af414aed7.md) · *markets*

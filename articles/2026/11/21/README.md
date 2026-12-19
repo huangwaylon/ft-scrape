@@ -1,19 +1,41 @@
 # 2026-11-21
 
-15 articles · [November 2026](../README.md)
+37 articles · [November 2026](../README.md)
 
+- [FT Crossword: Polymath number 1,414](e043b87d-8f2d-48c2-8a20-9ae1acc7b49b.md) · *ft*
+- [Letter: Community opera has an older provenance](36cbe171-6f32-4ae1-a9b5-d9fbcd64cac5.md) · *ft*
+- [Letter: My DIY apprenticeship](0533d99b-cfc4-427b-97f7-21bf1d624efd.md) · *ft*
+- [Letter: Cochran’s lyric seems thoroughly conservative](5d17bc94-2896-4043-ba11-9101844cff8e.md) · *ft*
+- [Letter: In defence of Benny Hill](3d69d4e3-c049-40c4-bb5f-22a9da14d7c8.md) · *ft*
 - [Nvidia affair puts Chinese spies in spotlight](77a283dd-b7af-4e72-8d83-9b53ab86f3e0.md) · *technology*
 - [Martin Wolf on the US midterms: Could history help predict the next two years of US politics?](67adfdc6-4cf9-4f7b-b751-f631535862d8.md) · *martin-wolf*
+- [A first look at Experimental Porto](4f567dee-79a3-4529-8a6b-4c6aa9d8c750.md) · *ft*
 - [Russia and Ukraine’s drone war sends optical fibre prices soaring](339c3a72-bce5-44ed-bc6c-c8a8199cfb40.md) · *technology*
+- [An interior designer’s guide to Kenmare, County Kerry](f719ae89-b343-4ae1-945c-6bd52411d90a.md) · *ft*
+- [How Chicken Shop Date fried the celebrity interview](1b5808b8-f133-4e63-a2f0-edbc72696dae.md) · *ft*
+- [The lifeboat crews on the front line of Britain’s immigration debate](751414d1-1a67-4dfa-b60d-9b28dc35c7a6.md) · *ft*
 - [How can investors succeed in markets today?](22b3765d-ff3d-4f07-8982-5a222dbb862e.md) · *markets*
 - [The AI cyber threat is already here](3cf882c6-0be6-43f5-b01e-b6f765686c8b.md) · *technology*
+- [A Turner masterpiece returns to Rome](de019b18-9dab-470f-bdc4-d44b7156a957.md) · *ft*
+- [A set-jetter’s guide to: The Trip to the Northern Lights](3af07705-1b75-4396-86b0-497360ea0cf6.md) · *ft*
 - [CVC claims accounting manipulation in €3bn Advent pastry ingredients deal](06999b01-07f1-44a1-8eab-a5d5e7ecd70f.md) · *markets*
 - [Google DeepMind’s Henry Shevlin: ‘This is the most important part of being human’](6f807d57-f0ea-4251-9f4d-75a6edc8d49a.md) · *technology*
+- [Van Eyck: The Portraits — an unforgettable show of masterpieces](87c1b232-3792-4b5e-9bb2-91afd12b504c.md) · *ft*
+- [Forget Sancerre. The Loire’s reds deserve more attention](8410f88c-d9c8-427c-ad3d-c5bc56b28785.md) · *ft*
+- [How they killed her](6327680d-ac00-4ab5-841a-420517a05e30.md) · *ft*
 - [US watchdogs pick a bad time to cut disclosure on executive pay](a8a45cf2-f096-4f33-8df5-46a689bde104.md) · *markets*
+- [Tourist tax leaves Scouts facing £1mn bill for camping trips](101e75db-97db-40e0-9897-d751aaf7f492.md) · *ft*
 - [Oil shipped through Hormuz falls as Iranian strikes increase](5fbc2b9d-0360-4a1f-9e4a-3e86168cbbc5.md) · *markets*
+- [The ‘Emperor of El Salvador’ storms into Haiti](53d9f3ef-e0cc-4605-8203-180a97d0d404.md) · *ft*
 - [Asda could find salvation in the supermarket side hustle](8f9453d7-cf5c-41a1-9421-b7eb9e672455.md) · *lex*
+- [Good growth really is possible in every UK postcode](e8b3bcbc-ab31-408c-a8cb-5e1e6e0cac1e.md) · *ft*
 - [The chip war’s next battleground](cd4ecaf3-0ded-4830-94a8-4d9c24098c07.md) · *technology*
+- [Transcript: How pensions ate everything. With John Burn-Murdoch](5eab70fb-1f44-4cf3-aa21-27b4b2ad9850.md) · *ft*
+- [Alan Milburn’s £5.8bn youth employment plan rests on ‘leap of faith’](41bcd148-4e1f-4071-940e-ba21dc3700df.md) · *ft*
+- [The gruesome spectacle of adult advent calendars](0258acaf-1a0b-4fc9-86dc-77d5d00c722d.md) · *ft*
+- [Behind Manchester City’s Apollo talks](4ee4411d-3159-4f36-9b03-86f006ee0f1b.md) · *ft*
 - [Chart of the Week: Going public, but only a little](c5bcb64e-35b8-40b8-842e-e4b5c9b3150d.md) · *unhedged*
 - [Traders start to move US copper to China as Trump tariff fears ease](b84dbcb1-f216-422e-89c7-f203e0ab2757.md) · *markets*
 - [Alice Huang’s links to the chip underworld](f3ad8a81-3890-4a8a-8853-ff0a94b08ba9.md) · *technology*
 - [Amazon closes in on $7.5bn deal to buy AI start-up Decart](dc7749dc-0f40-44a6-80bc-7f747d383616.md) · *technology*
+- [Climate talks on the brink as EU rejects deal that ‘green washes fossil fuels’](b3ba64e9-9482-4525-acc7-49825f3daace.md) · *ft*

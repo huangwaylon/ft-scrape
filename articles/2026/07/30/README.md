@@ -1,11 +1,13 @@
 # 2026-07-30
 
-128 articles · [July 2026](../README.md)
+156 articles · [July 2026](../README.md)
 
 - [Trump threatens more missile attacks on Iran](5892df49-cdc3-4b56-9bfa-99f089653b43.md) · *ft*
 - [Falling stocks, a tumbling currency and now Bank Indonesia’s governor resigns](b081b88e-5f8b-4a04-9a7f-67cda439e237.md) · *ft*
 - [Letter: How come falling fertility, once a boon, is now a crisis?](373bde84-57f7-4125-9a2c-063aa7ce7c3a.md) · *ft*
+- [Letter: Fake meetings are no cure for our productivity woes](37644951-b4fb-4b78-a601-c1dbec20038b.md) · *ft*
 - [Letter: A reader’s remembrance of a modernist masterpiece](8d097046-8407-4320-8a3a-4aa1df224f66.md) · *ft*
+- [Letter: Children of former Niger leader appeal for his release](65c753b4-d514-4ccf-af74-622b83d6a618.md) · *ft*
 - [US strikes Iran after Donald Trump vows to deliver ‘beating’](42e83b67-cfb8-46af-b50e-3ac77748ce38.md) · *ft*
 - [Investors warn Bank of Japan faces test to inflation-fighting credibility](f22b9197-db1e-4270-99c1-dcf867227aeb.md) · *markets*
 - [Winner of US-China AI rivalry falls 2% in Hong Kong debut](cc7d24ec-abfe-440b-9e85-4d725567f278.md) · *markets*
@@ -14,10 +16,13 @@
 - [In-house legal teams get creative with AI tools](b73d3667-f741-4deb-86ba-586f06d2530f.md) · *technology*
 - [Fed holds rates as inflation fears grow](7479ff1d-0aeb-4b15-93be-ff81bfeed95e.md) · *markets*
 - [The weaponisation of trade](f2859a0e-3c67-4c39-8b36-6c7a7dff2b4b.md) · *ft*
+- [Wealthy Gulf families look to London to make gender-balanced wills](8ade76d7-7665-4208-b9e9-674729b209a8.md) · *ft*
 - [Global surge in copper theft snares telecoms and trains](5ee7595d-a85d-432d-b269-90f1b4cf1920.md) · *markets*
 - [Home water harvesting is being supercharged by Nobel Prize-winning tech](74b0e527-b549-4c8b-81e9-3649d417a9ff.md) · *technology*
 - [The flood of fakes on Vinted](34a9410e-abb6-4e51-8164-eb2ee895ac70.md) · *technology*
+- [Saudi Arabia is still doomed to dependence on America](4625a552-9e45-463c-aca8-63a6ca1da09b.md) · *ft*
 - [Piers Morgan: from journalist provocateur to YouTube mogul](f248b78b-c973-416c-a328-96038bc09c6f.md) · *technology*
+- [Postcard from Morocco: learning to surf in a remote fishing town](4416d0f0-6f15-4efd-8ddc-2cb1a203e356.md) · *ft*
 - [ByteDance’s big bet on AI](fde2dd97-317a-41b8-a746-d917c5680397.md) · *technology*
 - [Jeweller Alex Monroe’s guide to Suffolk](4d5a0683-90bf-45d2-8b40-bf6c9e447d1f.md) · *ft*
 - [CuspAI's Max Welling: ‘We are building molecules to remove forever chemicals from water’](5c2ae092-14af-4bd1-8e3d-8996755cba6a.md) · *technology*
@@ -25,9 +30,11 @@
 - [Nigella Lawson: How to survive a holiday kitchen](cec9ba19-d49f-416d-97d8-6e6def7fa027.md) · *ft*
 - [The UK has worse mobile coverage than Romania. Why?](db17cde4-eb38-4bac-9413-a3e8ea3a6630.md) · *technology*
 - [Germany’s Mittelstand has not much time to lose](6e1bd23a-a131-414e-afb3-46b2b4629d24.md) · *ft*
+- [How exposed is the UK economy to the second China shock?](0ed87aae-96f1-45b8-87b3-cbf4c6d12e4f.md) · *ft*
 - [Hedge funds raise bets against US-backed critical minerals companies](5f861140-d36f-4765-b0bb-44d26df05123.md) · *markets*
 - [AI investment concentration risk is not just in equities](5ac77b70-d057-44d4-b2b3-5eccb0e73484.md) · *markets*
 - [Bayreuth’s AI experiment turns Wagner’s Ring into a giant screensaver](e7a56995-742b-4e99-a8ea-a152199f0370.md) · *ft*
+- [The Strokes try not to sound like themselves on Reality Awaits. It’s a good move](d005450a-04be-490f-bc39-f2a350f1c697.md) · *ft*
 - [How Vladimir Putin’s refinery dream became Ukraine’s target](3990cbf0-e783-4445-a32f-19a345c0cc6f.md) · *markets*
 - [Peak Greggs is rolling ever further into the future](e473159b-470a-432c-b376-962809626b1c.md) · *lex*
 - [Virgin Media O2 owners weigh options to slash £22bn debt pile](795c4ff8-bd2d-42bf-9252-3a793dec22ab.md) · *markets*
@@ -44,10 +51,15 @@
 - [Kevin Warsh is confusing markets](fe3fe258-62ab-4a71-8c8b-747f9559fd05.md) · *unhedged*
 - [SocGen profit jumps as banking boom offsets weak trading](a943e743-501b-4b7d-aecd-85ef60a90c20.md) · *ft*
 - [Central banks slashed their gold purchases in early 2026](ce198d5a-4a3b-46e8-aec3-77e5ab53ffb7.md) · *markets*
+- [Air France-KLM says heatwaves are pushing European holidaymakers north](f0c63956-13dd-4bdb-88ce-bc69ac600785.md) · *ft*
 - [Shell posts second-highest profits ever as traders cash in on Iran disruption](dacf0dba-702a-400f-b534-f73011052b1d.md) · *markets*
+- [Japan’s Sanae Takaichi sticks to plan to cut food sales tax](28a1c0fa-3ed4-4e64-b24d-227e7d13c5c7.md) · *ft*
 - [Rolls-Royce raises 2026 targets after profits beat expectations](ed09fae4-4f30-412c-97c0-ebfb5408644d.md) · *ft*
+- [Lloyds targets £2bn cost cuts as part of new four-year strategy](38330777-9cb4-4c4e-a0f1-bdbe72ac94a6.md) · *ft*
 - [SpaceX’s supply chain clampdown and China’s product power](f0750cf6-fa77-4dbe-b8f5-5515e42cf906.md) · *technology*
 - [FTAV’s further reading](8691854b-eab8-42e3-b81e-0c412bc23e6b.md) · *alphaville*
+- [BAE lifts profit and sales guidance following surge in orders](80274c4f-5a86-4ab6-b787-ed62e312971e.md) · *ft*
+- [Adidas shares drop close to a fifth after profits hit by World Cup marketing spend](9c7721e8-06c7-4504-9bcd-b266cda2b33e.md) · *ft*
 - [The Burnham bounce shouldn’t come as a surprise](7fa37140-7b45-4b19-910b-67038d532d65.md) · *ft*
 - [Ukraine’s ex-defence minister blames procurement reforms for dismissal](09e9be6a-9480-476f-8b3c-0b0f64e86f87.md) · *ft*
 - [DR Congo’s cobalt boom carries an unwanted cargo: uranium](77815def-6f50-4adf-8ba3-3643de7bf8ab.md) · *markets*
@@ -59,20 +71,28 @@
 - [UK interest rates: Bank of England holds interest rates at 3.75%](23ffc4fa-57b5-472e-b516-14d95acf8fba.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](281f9a7b-a377-4d5a-b72c-04087cda8ebe.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](3ec73477-3dde-462a-890a-004a2682919f.md) · *ft*
+- [UK interest rates: Bank of England holds interest rates at 3.75%](441009fb-24cd-430c-9701-afd1e261fead.md) · *ft*
+- [UK interest rates: Bank of England holds interest rates at 3.75%](4c3bbd93-f7a9-4d59-9d1d-f18a731935f3.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](50d50de6-d7a7-4fb7-9d28-8519357780f5.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](519dae5f-abe4-446e-8af1-fccf97c7e6f7.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](552121a0-6308-48a5-9d59-203a5a4de292.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](5a0362ea-0a72-4bd0-aabe-e97e92074f29.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](5ada087c-14e3-43e7-95f9-a0f1d25a7ffd.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](5ec7bd60-642e-4a19-825b-7b7a176f262f.md) · *ft*
+- [UK interest rates: Bank of England holds interest rates at 3.75%](62388579-95fa-4dcc-8357-9eb23e258a0c.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](6754194f-1df8-4297-9a8c-ea012e6495fb.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](69f7a97d-d0cb-4a97-8d2f-45aac83542ab.md) · *ft*
+- [UK interest rates: Bank of England holds interest rates at 3.75%](70ef9293-ce1e-4af5-a91c-1540f6a0a842.md) · *ft*
+- [UK interest rates: Bank of England holds interest rates at 3.75%](7e4455c1-2346-4c8c-80ba-a41c5d78cd75.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](9c33426e-d413-4d9b-b429-34dea508195e.md) · *markets*
+- [UK interest rates: Bank of England holds interest rates at 3.75%](a199be45-534b-4610-a7ce-6e9e9d00adc2.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](a3f3a8a1-de50-4ce0-bfe1-97f0d0dd8763.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](a96aa9e2-eeb1-4d1e-aa08-30c5489ebfa5.md) · *ft*
+- [UK interest rates: Bank of England holds interest rates at 3.75%](b5749555-da3f-4a9d-b28f-b43643b93d3c.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](bc506d71-1018-4259-9a9a-a8b474523e27.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](c3a81ac9-3a2f-4803-bd81-a3740b3ff395.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](cdd292e8-3858-4625-b900-8137d3ba4486.md) · *ft*
+- [UK interest rates: Bank of England holds interest rates at 3.75%](d4d7c72d-a34e-4e68-91f3-2d661ce464fa.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](d6d74c02-1f43-4aaf-9337-941df740fb58.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](e4a55192-9f40-43b1-8d11-a7e024b592aa.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](eb73e336-6585-4d65-81dc-b0cadc530f4b.md) · *ft*
@@ -86,7 +106,9 @@
 - [Bordeaux wineries at risk from ‘zombie fires’](d4236295-ce9d-45c8-b9eb-702fd45bde13.md) · *ft*
 - [22 buys for the beach house](5c0072af-9cc5-44e7-9175-97e9c9389846.md) · *ft*
 - [Kevin Warsh’s stripped-back Fed communication ‘already backfiring’, say investors](57aac838-baee-406d-b4ac-c0ffda351aee.md) · *markets*
+- [There is no modern-day Maggie to save Britain from Burnhamism](5fa10fcb-25fb-49e0-b77a-046b6b8b7f75.md) · *ft*
 - [Aston Martin investors kept in dark over details of asset shift](abc19970-1230-4dcc-a888-4877162db342.md) · *markets*
+- [Deep Water — Ben Kingsley and Aaron Eckhart embark on a nightmare flight in trashy thriller](91ac9f56-966a-46d8-9112-729b8d40fd56.md) · *ft*
 - [A stop-and-search shatters a childhood friendship in the quietly spectacular Ish](79bac705-c345-42fd-9624-2817b3762713.md) · *ft*
 - [Why is everyone hanging ‘absurdly small’ art?](7311b126-c3b7-4e7b-af12-b6baeb6bb482.md) · *ft*
 - [Biggest fusion start-up taps institutional investors as it eyes first commercial plant](328f6579-079f-4087-9037-af3266188b76.md) · *ft*
@@ -101,6 +123,8 @@
 - [Château Rouge — Amit Chaudhuri’s vivid vignettes of living in Paris](a379ea89-8dc4-42d8-8c8b-28e89278aec0.md) · *ft*
 - [Trying to make sense of Warsh](17bcdc30-a59f-4a1f-afa7-f2c759fe588b.md) · *alphaville*
 - [Saudi economy shrinks as Middle East conflict takes heavy toll](6620ab3c-c46a-4d96-aede-0fce80a2b588.md) · *ft*
+- [US economy grew less than expected at 1.5% rate in second quarter](783dfe9a-4643-4b2b-b69c-a46e5229d707.md) · *markets*
+- [Fifa not ‘selling the World Cup’ in $20bn commercial plan, says adviser](d2807eaf-8310-4099-bb4d-b9b2d2889f2a.md) · *ft*
 - [Antwerp cocaine gangs sentenced in ‘exceptionally large’ case](aca5b974-1447-4cd2-9d94-f4150c3d4d7e.md) · *ft*
 - [US borrowing costs at their highest in almost two decades](f5fc02ce-03ed-4d92-9bbf-910ea1cdd431.md) · *ft*
 - [Can Vance square his Catholicism with Trump’s Republican Party?](67238e48-57dd-4701-8294-0a11036c8742.md) · *ft*
@@ -121,6 +145,7 @@
 - [Spain’s migrant crisis triggers Italian call for EU travel restrictions](5546b044-0582-4ed9-8e61-bd1732f3063e.md) · *ft*
 - [Are investors really getting cold feet about the AI boom?](00d91e68-9508-42bd-b1e3-124bf7dd390b.md) · *markets*
 - [China is not the solution to the US chipflation problem](d6df67d4-b8be-4e14-b856-29852e249577.md) · *technology*
+- [Kevin Warsh’s concerning communication style](3cbee183-fd1f-4afc-8376-2115e66dda6c.md) · *ft*
 - [Mark Zuckerberg is becoming the king of the ‘side quest’](6d206b85-bc50-4c89-973b-f18cd84e2a15.md) · *lex*
 - [Sandwich maker Jersey Mike’s and retailer Reformation fail to excite IPO investors](aa292d6f-3b12-4b7a-b558-7306e8d03b9e.md) · *markets*
 - [Is the Fed the referee or the best player?](89eb5696-bfed-43a7-8844-25a8de99626c.md) · *markets*
@@ -128,5 +153,8 @@
 - [Apple shares tumble as AI build-out hits supply chains and growth](762a504e-fca8-49d0-9f2e-b2f142fd749a.md) · *technology*
 - [Saudi Arabia announces maritime defence coalition as Houthi attacks threaten Red Sea route](926bad8a-55e0-4d1d-8612-7ebd0aaef4ee.md) · *markets*
 - [CoreWeave bows to investor pushback on debt linked to Anthropic contracts](9d2117af-b3ec-4ca4-b00f-6813ab5075ec.md) · *markets*
+- [FirstFT: The fight for football’s future](67e045bb-76cc-404f-a04c-073411eedfc5.md) · *equities* (gillian-tett, technology)
+- [Andy Burnham to give English mayors share of income tax from 2028](160a686b-6573-4192-9281-7cf28912f1ed.md) · *ft*
 - [Labour readmits veteran MP Diane Abbott after disciplinary process](6f656daa-f9a4-4a3f-87a7-2c720b3305a6.md) · *ft*
+- [FT Crossword: Number 18,440](7932e505-6657-4626-a2ed-0a33e2afa7fb.md) · *ft*
 - [Donald Trump ‘not sure’ he will let Ukraine build Patriot missiles](d8c42f6b-4dba-4976-a907-c7c93bca0bbd.md) · *ft*

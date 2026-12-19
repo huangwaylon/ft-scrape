@@ -1,29 +1,38 @@
 # 2026-08-21
 
-71 articles · [August 2026](../README.md)
+88 articles · [August 2026](../README.md)
 
+- [China displays its cybernetic ambitions for the future](143e5d8f-3e5c-4ab4-a416-09e3185d7db6.md) · *ft*
 - [Panama Canal to cut daily transits as El Niño grips region](25715859-f7a6-4da8-9e75-775610080b94.md) · *ft*
 - [Letter: PM can make mutuals the high street’s beating heart](76e38db8-4e6f-4a5b-ad28-b8091bd79590.md) · *ft*
 - [Letter: We must heed the warnings about superintelligence](bcda8a34-aa49-4bf6-b343-21daaa02d2d7.md) · *ft*
+- [Letter: AGI behaves like the weather — no one is liable](65849d44-1af4-4580-b10a-99eba2a8c743.md) · *ft*
+- [Letter: Time India had permanent seat on the Security Council](defe5197-4b08-457b-9d8e-9bba4e5eba21.md) · *ft*
+- [Letter: Aid cuts are the accelerant of DR Congo Ebola flare-up](faff82c4-332f-416b-bbcc-01fd1083a56e.md) · *ft*
 - [Letter: Businesses’ defence of zero-hours contracts is indefensible](a2f196df-bf80-4aaf-8992-ed3b255495f7.md) · *ft*
 - [India’s troubled SpiceJet wrangles a last-minute break](2c71652b-8c56-4e53-81f4-a455845ee9d7.md) · *ft*
 - [‘The government’s chart is misleading by a factor of more than 23 million percent’](684e18ff-aecf-4d0e-af66-cb17fd80c231.md) · *alphaville*
 - [Shanghai’s answer to Nasdaq outstrips Hong Kong amid Chinese tech frenzy](83500ff8-31df-4031-9edd-8b3de5aff3e3.md) · *equities*
 - [Transcript: Heatwaves and waterways](06f3ed9a-9327-40a8-9e0d-38164a6076cc.md) · *ft*
+- [North Korea enjoys rare ‘dash for flash’](182f8161-b1a8-43f7-8918-f78f34e03cab.md) · *ft*
 - [From "The Story of Money": How a stock market crash gave birth to modern antisemitism](7d838c0f-81b0-4a76-912d-95038aeee050.md) · *ft*
 - [Why the energy crisis won’t save western oil refineries](e5512d10-6ade-4e40-97df-9f7d24a01d04.md) · *markets*
 - [Six drinks with an end-of-summer flavour](7d21e4c8-d21f-46b3-84a2-eb68348e19c1.md) · *ft*
+- [HSBC spends $68mn on biggest cull of senior bankers since financial crisis](d8bc75ee-77c6-4810-967c-0c2cff69bf7a.md) · *ft*
 - [Art market money laundering rules catch interior designers and toy-soldier sellers](2a791f9d-1036-4ef9-a232-5993b91c554d.md) · *ft*
 - [‘Nobody has automated the kitchen’: the tech billionaire disrupting restaurants](496b8f06-ffcd-4a14-a3d1-ecd398ce89ba.md) · *technology*
 - [Parisians take the plunge after €1.4bn Seine clean-up](c8fce342-4217-482f-9e74-33eb18b08e6b.md) · *ft*
+- [How the English garden revolutionised its French cousin](a0c6a007-850c-4f31-b590-60ebebbb6c26.md) · *ft*
 - [Ukraine seeks Elon Musk’s help to hit Russian missile launchers](ff536e6e-dc56-45e3-b5e0-2dfb28148cb6.md) · *technology*
 - [London cabbies plot ‘skulduggery’ to take on robotaxis](7f2d4be3-5879-439e-8060-339bac53ab40.md) · *technology*
 - [The battle over golf’s future](d286cb7f-c63e-42a6-86db-d0a9ad0f296a.md) · *ft*
 - [Time slows down on this Scottish island paradise](2a2aa8b2-a4bc-4402-9cd8-dbb9847a90ca.md) · *ft*
 - [Sam Smith returns to their Radio 2-friendly roots with Hazel Eyes — album review](305994e6-70d1-4518-aee8-47ed7690d5f3.md) · *ft*
+- [Poland’s former PM accuses Kaczyński of radicalising PiS](7353d4b4-23f5-4886-83b3-717f8e70bb4f.md) · *ft*
 - [Blood Dawn — the second world war and Asia’s imperial wreckage](7d8d5e06-dd13-4467-9895-8028f1a84c02.md) · *ft*
 - [Houthis escalate campaign against Saudi Arabia](17583c3f-f8f4-44f8-bb2e-277a8304f252.md) · *ft*
 - [Burnham should beware the perils of cost of living policy](61a06f4b-f661-4a05-9b73-bc43f22f86db.md) · *ft*
+- [Spa Weekend film review — Leslie Mann and Isla Fisher pack for a girls’ trip but forget the laughs](7ed73b37-7b5b-428f-a7b1-ffb1d1fd96cf.md) · *ft*
 - [Asia’s rising riches protect insurers against China’s policy shifts](e24984a3-b87b-40a0-a6db-5b5f028ed712.md) · *lex*
 - [Scott Bessent takes on bond vigilantes in $32tn Treasury market](f01ff762-3e68-4bac-bb73-6f35a6bf2771.md) · *markets*
 - [Feminism didn’t kill the male breadwinner model, the economy did](4b7b8d3f-5625-4dba-ad90-66192c101956.md) · *ft*
@@ -34,12 +43,16 @@
 - [How money-market funds are providing stock market rocket fuel](a079e741-9104-4557-8772-470fe12f46ba.md) · *alphaville*
 - [FTAV’s further reading](8a53dbaa-66dc-48de-affa-0a650228117c.md) · *alphaville*
 - [Nellie Liang: ‘Ultimately the goal is to signal that high rates are a concern’](3d6256cc-cd21-461a-b4c4-2b368d59d696.md) · *unhedged*
+- [Imran Khan moved from Pakistan jail to hospital and back again](0af3065f-15dc-4444-aa45-b7b62546c649.md) · *ft*
 - [UK posts unexpected budget deficit of £1.8bn in July](481b3fd0-6b2d-4bbe-b6e3-b99146df827c.md) · *ft*
+- [The Liberal Democrats’ problem is not unique](7f9274b0-bef6-4dbc-954f-54f8b0cd6464.md) · *ft*
 - [Samsung to return record $80bn to shareholders](d434a48b-4b6c-4071-bf16-da16a6b95bda.md) · *equities*
 - [FTAV Q&A: Darrell Duffie](17a27f16-8c0b-4f21-a348-512bb787994d.md) · *alphaville*
 - [Do you need a VPN? And which is best for you?](c8b7b285-3d7b-4ddc-8d90-c88aff00f166.md) · *technology*
 - [Waymo doubles spending on lobbying in robotaxi battle with Uber](de7fad8f-f5a5-4233-819a-492511a1d3c8.md) · *technology*
+- [Should I use an alias?](014f207a-ab03-4e5a-9579-f719c2e7bd7f.md) · *ft*
 - [Blackwater founder Erik Prince launches air-defence systems company](b9c41dd9-f915-4aee-839e-5981c4b3ad5e.md) · *technology*
+- [Food inflation adds pressure for Bank of Japan to act](f1a1ea48-f7d3-4582-9a03-25d884741623.md) · *ft*
 - [Bitcoin and gold surge as Bessent’s bond market intervention weighs on dollar](7e0c8dc0-e957-420a-bba3-d33666d919b8.md) · *markets*
 - [Word Circle Number 123](ffb02607-6a82-4ac7-85a1-ab82c2e010bb.md) · *ft*
 - [Binary Puzzle Number 123](4dc0f4bd-d368-47b3-8ac9-3797e7ae9b50.md) · *ft*
@@ -48,6 +61,8 @@
 - [How climate risk is starting to ‘cascade’ into the US economy](77207b97-db2a-4f77-83a4-5479cea3b5e9.md) · *ft*
 - [Errol Musk: ‘I’m Elon’s father, not his pal’](ded0ef2a-fb61-4960-981d-5bcf5f0c6bf2.md) · *ft*
 - [Andy Burnham’s honeymoon continues despite lack of ‘earth-shattering’ policies](ff13d879-8dbc-419c-9c5f-ceb3bbe564c9.md) · *ft*
+- [FT Weekend Quiz solutions](2f6aaac9-5d5e-426f-92a4-d2828423e168.md) · *ft*
+- [FT Weekend Quiz: Canadian supermodel, Lackland and Ling](ad249f7d-0a07-4be7-8adb-016da8d25d64.md) · *ft*
 - [FT Weekend Magazine Crossword Number 807](1ef0d60c-78ca-43b0-99aa-b74425e09eff.md) · *ft*
 - [What is Jane Street?](ef1d7530-a514-4b18-9a0f-8843cac02929.md) · *alphaville*
 - [Apple paid $17bn in taxes to Ireland after court ruling on back levies](65fb0ad1-e4d5-43be-9dcf-f7aba1bea3a6.md) · *technology*
@@ -58,8 +73,10 @@
 - [The bond scare and the balance of power](5b459fd3-8170-4c43-8db3-3f76d4ab891d.md) · *markets*
 - [Canada vows to match US tariffs as trade talks collapse](24f9c08e-e23f-434e-b0f4-fc1eb55a7b04.md) · *ft*
 - [Uber set for €825mn Dutch fine over automating driver suspensions](6a068501-ec65-4061-9716-49c4124025d6.md) · *technology*
+- [Andy Burnham hit by fiscal challenges as Jim O’Neill declines government role](7b162fb4-8889-4f9c-9d5b-878850d6e8af.md) · *ft*
 - [Apollo says hackers accessed personal data in latest Wall Street breach](ac3f252d-bd49-4340-8565-f27a29652759.md) · *markets*
 - [Citadel offloads 80% of portfolio scooped up from Situational Awareness](1603577e-89d8-4cfa-884b-b83fbb8dd20e.md) · *markets*
+- [Natalie Harp, the devoted ‘human printer’ in Trump’s entourage](0eb4e7ce-42e3-49af-ae27-645eb7676fad.md) · *ft*
 - [Bessent dissent](3b463c96-9799-4b1c-856a-978f48b04eff.md) · *markets*
 - [The US techlash is real](105b8b46-7109-402d-84cf-2616b17bfac1.md) · *ft-view*
 - [‘Betrayal’: US ranchers lash out at Donald Trump’s plan to cut tax on beef imports](7aabb591-ca73-4d87-96ad-dac9a210e1d0.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-08-22
 
-45 articles · [August 2026](../README.md)
+55 articles · [August 2026](../README.md)
 
 - [Letter: How artists responded to the Franco-Prussian war](ac716b90-4562-43a3-8e7c-8c2dd5a012c0.md) · *ft*
 - [Letter: Don’t blame cats if they look for a second lunch](dfb6eee3-b080-4a75-991e-b465f3a3746f.md) · *ft*
@@ -16,8 +16,10 @@
 - [How de Gaulle united France — again](c313b3d5-f5b7-47b8-87f2-3434f8137155.md) · *ft*
 - [Why more young workers are leaving the UK behind](744eb696-823c-4157-ba36-422606c070ae.md) · *ft*
 - [My summer on a plate](412a2208-0c98-489e-aefe-08cc0969019a.md) · *ft*
+- [The crafted home: wall hangings and rugs that decorate and insulate](1b7b9438-2040-4494-afec-97e39ca27e53.md) · *ft*
 - [How Germany’s doctors, lawyers and dentists got burnt by private markets bets](00342102-98ee-47a7-b2cf-7878b9131afd.md) · *markets*
 - [What makes the most expensive paintings so expensive?](280f7e93-207a-4bbc-b81c-86e197b4fa4c.md) · *ft*
+- [‘Claridge’s has either given up, lost its mind or both’ — Jay Rayner reviews Dante, Mayfair](9649ab3f-8d8d-48b2-9137-537b42616401.md) · *ft*
 - [Where to catch the late-summer sun](b16593dc-bb4f-4307-8530-d731ca3a748b.md) · *ft*
 - [Jon Ronson’s chilling foray into the manosphere](73e3b0e5-1f5f-4421-9f7b-fc2c3ebd432a.md) · *ft*
 - [The age of the populist financial scam](bacf81cc-3340-417b-bb6d-c1dc89fb3a34.md) · *martin-wolf*
@@ -31,19 +33,27 @@
 - [Why rivers, not lakes or seas, make the best companions](a7a706c8-7bba-4365-bb39-80163dab92b8.md) · *ft*
 - [Qatar cuts state spending at home and abroad as war shrinks economy](efe10069-cbe3-4071-a091-26afa74fb4b3.md) · *markets*
 - [This Oak House renovation is #NancyMeyersCore approved](e518497b-efae-4781-9b74-2b0b0709dfe0.md) · *ft*
+- [On weaving myths and waters](f17052f3-5686-499c-a112-e2c7b22be497.md) · *ft*
 - [UK recruiters rebound despite European jobs weakness](fcb0d335-1025-4245-ac86-580969622d60.md) · *ft*
 - [Who counts in Trump’s America?](7c9cd212-58c6-44e1-b515-022271e4390d.md) · *gillian-tett*
+- [How to eat alfresco – an expert guide](180cc9d9-0cec-406c-9047-5117811ba599.md) · *ft*
+- [The financial question most couples cannot answer](cb586cff-57dd-4ec3-bd93-2b93b11e4789.md) · *ft*
 - [Edinburgh festivals demand more money from Scotland’s first tourist tax](ecf78c16-4b85-4cfe-9b34-dc9cf9f699bc.md) · *ft*
+- [FT launches charity auction of star journalists](e2e8a8cf-31b3-448e-89bd-7bac8dfed4b4.md) · *martin-wolf* (gillian-tett)
+- [Burnham must reveal his hand on immigration](acfe49a7-3b6d-4930-a37a-5f1b91ed6dc8.md) · *ft*
 - [Klarna’s stock crash shows the price of being a small fish in a big pond](73755e41-8a6d-4fb4-9f4e-5d768450fc54.md) · *markets*
 - [Europe’s fatal beauty](ff65daca-59bb-48f2-a6d1-e177a6409459.md) · *ft*
 - [Big running shoe brands are regaining their lead](48ec5bfd-c0ca-4cf8-8b97-3d73225b8258.md) · *lex*
+- [Trump’s economic challenge: $40tn debt, 6.7% mortgages and $5 diesel](6cb399fa-9fba-4806-98a3-9572fe319622.md) · *ft*
 - [Mark Walter’s unravelling empire tests the insurance trade behind private credit’s rise](2099aab6-2492-4b86-b028-38e103d9104d.md) · *markets*
 - [Bossing the bond market around never works](b9e7a620-1018-4004-a3b0-3c85d494d21d.md) · *markets*
+- [Phyllida Law, actress, 1932-2026](d06dbc06-beed-4f90-bec5-f1fe3a4471e9.md) · *ft*
 - [Our rivers: a photography special](39abc701-3a5d-4fbb-8e1f-9aeedaeddf5f.md) · *ft*
 - [Is sport safe from AI?](ad87fbc6-831a-4a8e-84d8-bd62cf373ac0.md) · *ft*
 - [Russian ‘double-tap’ attack on Ukrainian shopping mall kills at least 16](a7837e1c-6865-42bd-9902-3d4c4b7f37ef.md) · *ft*
 - [Chart of the Week: Who owns government bonds?](b48dd083-0cdb-4f48-8be3-c73c000e3cdf.md) · *unhedged*
 - [Lula turns to Donald Trump as unlikely ally in Brazil’s clash with Marco Rubio](da43f854-8083-4ec1-86da-76b47c84e64a.md) · *ft*
+- [‘Appeasement is not a strategy’: how media is fighting back against Trump’s legal threats](ccd02363-0e4d-4fca-8bd1-46a153d19aee.md) · *ft*
 - [Mark Carney says Canada ‘at war’ with US over trade](e3b5c236-bd5f-45c2-8ddf-5279a7375d3f.md) · *ft*
 - [Israel’s Syria strike may have been bid to provoke Turkey conflict, US envoy says](d770cdbf-46b1-4928-9ec7-e1155db679d2.md) · *ft*
 - [Sunday Number 159: Numbers Puzzle](f192c08d-2b91-4c1d-a4a9-9a20a004e469.md) · *ft*

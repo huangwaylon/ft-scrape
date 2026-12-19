@@ -1,12 +1,14 @@
 # 2026-07-10
 
-107 articles · [July 2026](../README.md)
+119 articles · [July 2026](../README.md)
 
 - [Main parties refuse to contest Clacton by-election](ee346671-f7ca-4b6b-b3b0-ef0e920d6292.md) · *ft*
 - [Correction: Declaration of Independence](d31448fa-bc2f-4c2f-8fe9-b32670a49ad6.md) · *ft*
 - [Letter: Let’s make sure data centres are sitting pretty](a2344f38-3bb9-4a23-b826-2df07df6e4b7.md) · *ft*
+- [Letter: America’s conduct has eroded its moral authority](c5b45b52-f833-4276-a7e3-40e8d3b64a9b.md) · *ft*
 - [Letter: How to make the triple lock sustainable](c4fb2baf-3867-4050-8755-ba03c9668af4.md) · *ft*
 - [Letter: Ireland should recuse itself from key EU negotiations](8a1d69a7-f42d-4de5-96bf-3c3492260a2f.md) · *ft*
+- [Letter: History offers a painful lesson for Moscow](2d13440e-c3c1-4eae-9e66-0dc96e6bb6c7.md) · *ft*
 - [Letter: Defence spending needs smarter funding models](271d62a7-9909-4bf3-ae27-dfda17981b29.md) · *ft*
 - [Letter: The hidden costs of net zero will keep electricity prices high](bb6eadc4-f4c9-4d77-bd57-aaa24564068b.md) · *ft*
 - [Meta runs afoul of the Indian government](5ce70e5e-6146-444e-a772-55a55ccb89d2.md) · *technology*
@@ -14,16 +16,19 @@
 - [World Cup stirs up colonial past](1bb9a3a6-a71c-4beb-9833-c8fc88a401bd.md) · *ft*
 - [The economics of weight loss, with Rebecca Diamond and Claer Barrett](ed3ca26f-123d-426d-a629-055f46b50b79.md) · *ft*
 - [Ships on Taiwan maritime blacklist also have North Korea smuggling ties](7b570ffb-55b1-4532-8127-05f25269f566.md) · *ft*
+- [Soaring ‘McMansion’ insurance prices create opening for commercial group](e5c6684b-f401-405a-86f2-b5e96cb535a1.md) · *ft*
 - [The Man Who Walked Out of the Sun — the life and legend of cricketing ‘lion’ Garry Sobers](ef26200f-c6c1-4902-91d3-9c069c43832a.md) · *ft*
 - [The luxury square that shows London’s mansions are not selling](1daad2c2-fd9e-4fc8-af16-22a1c5775fd1.md) · *ft*
 - [Tarot! Renaissance Symbols, Modern Visions — spellbinding visions of the fortune-teller’s art](acabc1cb-f2cd-4168-9d28-439033989170.md) · *ft*
 - [How to protect gardens and pots from heat shocks](81b1b6c7-6de2-4589-8a1f-60130493a14f.md) · *ft*
 - [Reformation listing presents ‘acid test’ for fashion brands](d4c7f7f6-fbcb-4444-a617-e41d9b9fadc1.md) · *markets*
+- [Wimbledon style and the rise of the walk-on](758b51ed-42fd-4e1b-bb3f-8d7a7ce9df4f.md) · *ft*
 - [The man Trump wants to run the DoJ](8f24f3a4-2c7c-4288-8e11-711500be427b.md) · *ft*
 - [How the French fell for wellness](47889715-036f-4367-ac66-362121045693.md) · *ft*
 - [All you never wanted to know about corporate bond market issuance](47a66129-548e-45c6-8855-0691616e92da.md) · *alphaville*
 - [Battersea Power Station accounting claims probed by UK watchdog](865acdaf-9ff8-4665-a4bd-a303322aaab2.md) · *markets*
 - [Why the ‘Cannes of the north’ is back in vogue](e03955bd-d7c3-44c6-8674-a7e99591893a.md) · *ft*
+- [Chicago pensions face insolvency in downturn, mayoral candidate says](d8255ac6-5500-4397-8395-34c0760446f6.md) · *ft*
 - [Why AI could be a financial ‘sludge’ buster](da32dec7-bec6-483a-9595-18a3e9575a3f.md) · *markets*
 - [How Venezuela’s ‘Hugo Chávez City’ collapsed](54b8153a-301d-41d4-9802-e1b52d42f1af.md) · *ft*
 - [OpenAI and Google sell AI models to blacklisted China groups](5d6aafa1-5d47-4585-aa95-6ec06a6cd20f.md) · *technology*
@@ -53,17 +58,22 @@
 - [I have smoked about 250,000 cigarettes. This is how I quit](8bc82ad7-625e-44a6-b582-4ffdfee72a07.md) · *ft*
 - [A mountain runner’s guide to Mallorca](280fde73-eb60-402d-a323-9234c4d5e620.md) · *ft*
 - [The hottest rave this summer? Just add caffeine](5a2563bc-bdb3-4fbd-a9b5-e83b69e23429.md) · *ft*
+- [Tracy Anderson talks taste](4dc6aab3-c90b-4c36-b84c-157968cc177a.md) · *ft*
+- [Skills are shaping up to be Andy Burnham’s next crusade](67c0af77-5bd8-4b24-b571-e35052a33f05.md) · *ft*
 - [Jemima Kelly seeks peace at an alien sound bath](3a47d8cf-cde6-4598-ac02-9ba7d1563d37.md) · *ft*
 - [Bayer sells stake in contraceptives business to Apollo in €3bn financing deal](2ac9c03f-f810-4514-a11e-5802e86c0d12.md) · *markets*
+- [Japan sheds ties as price index shake-up reflects changing habits](af8a9654-a9c5-45bb-91ca-411b79c186d6.md) · *ft*
 - [FTAV’s Friday chart quiz](1e161b39-f3ae-4a8c-aa38-a5387dc57656.md) · *alphaville*
 - [What’s the etiquette for a WhatsApp street group?](a334e83e-8924-4789-9976-98b0639b9f96.md) · *ft*
 - [EU warns Meta over Facebook and Instagram’s addictive feeds](e5afb1d5-d9e9-4b55-951f-6285e01ab716.md) · *technology*
 - [Have you joined the tartan army?](83fccdab-b5c8-4c84-a9c7-5b529f9e38d2.md) · *ft*
 - [Delta reports record demand but falling profits as fuel costs hit results](2a25d6d6-874a-4861-9876-7964e97f230e.md) · *ft*
+- [China drops urban jobs target as economic pressures build](4c7c760c-635f-4611-93ae-961a2481062d.md) · *ft*
 - [Mini Crossword Number 117](f4f59211-db45-4899-a10d-5e6b77158327.md) · *ft*
 - [Word Circle Number 117](fb366229-3ba7-48fb-a7a1-07ef80f04f5b.md) · *ft*
 - [Binary Puzzle Number 117](b631fbc5-174b-498a-ad1d-4f60d81fb009.md) · *ft*
 - [The fastest way to find out the World Cup score? Old-fashioned radio](7f2f6140-2db7-4fa8-a78e-88f0cbe441e3.md) · *technology*
+- [The Family Man: Blood and Betrayal in the House of Murdaugh — true crime, Southern gothic style](4ba62e31-3ac8-4faa-970d-3337847de8bb.md) · *ft*
 - [The Mulai — an extraplanetary experiment in language and identity](dfbd58ca-9680-4de5-b873-4830bac0509d.md) · *ft*
 - [How Charleston became a magnet for creative entrepreneurs](f857cc62-c0a1-41c0-ae63-fbeb14bcfd47.md) · *ft*
 - [The billionaire dreaming of AI data centres in the desert](2f46b60d-fef3-48bb-93ba-45bc71df8703.md) · *markets*
@@ -98,12 +108,14 @@
 - [Investors sell longer-dated AI debt amid Big Tech borrowing spree](28380abc-72f9-4287-8d36-2823c73358ce.md) · *markets*
 - [Apollo’s profitability challenge: turn easyJet into Ryanair](ae1663ce-7487-4844-ba05-70933a42e3ff.md) · *markets*
 - [The superpower of public equity](ff1a4f4f-5b19-4ee4-9f5d-e59511d84644.md) · *markets*
+- [Stockpickers: BTG Consulting, Jet2, Currys](0c5c27df-8a92-404f-8105-44ad84a7a780.md) · *ft*
 - [Directors’ Deals: Rosebank executives add to stakes](26e9eb48-f652-48f1-b73c-ffbc941dbf6a.md) · *ft*
 - [Billionaire Xavier Niel could be the jolt Vodafone needs](b93b6144-4e80-43f2-a368-a58bf663b309.md) · *lex*
 - [‘It’s all about the number’: how Apollo gazumped Castlelake’s easyJet bid](3ed65968-cca2-4e13-aaa7-298a0ffacf44.md) · *markets*
 - [UK to sign up to €60bn EU defence loan scheme for Ukraine](3c8b250f-535e-44ae-99c6-dc300125d68d.md) · *ft*
 - [Transcript: Farage in a fix; Burnham unbeatable](da8d8fc1-4b1c-418a-82ce-c81d0727e525.md) · *ft*
 - [US sends team to Beirut to shore up Israel-Hizbollah ceasefire](c82586af-60ca-476f-9961-f8b6b5e791ff.md) · *ft*
+- [US senators strike deal with White House to tighten Russia sanctions](54fba496-986c-44a0-99db-dfb8bb6fce23.md) · *ft*
 - [Jeff Bezos-backed fusion start-up to become first to go public](1f0bdc93-5ee8-41d7-aaf8-11df73a9847c.md) · *markets*
 - [Apple sues OpenAI alleging theft of top-secret information](5054739e-7f97-455c-910a-dd8a8150fed2.md) · *technology*
 - [US relaxes export controls on advanced chips and drones for UAE](8f33a9b2-bf8a-4c11-8a94-5d86a93b29ba.md) · *technology*

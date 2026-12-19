@@ -1,14 +1,16 @@
 # 2026-07-03
 
-96 articles · [July 2026](../README.md)
+107 articles · [July 2026](../README.md)
 
 - [July heatwave on its way](5ddc37a4-11b7-43d2-83f9-22435aeee722.md) · *ft*
+- [Letter: ‘Humanitarian’ weddings](2dd78353-348e-4b6d-9162-b583a89248f1.md) · *ft*
 - [Letter: The ONS permanent secretary’s right of reply](ac7af825-651d-4007-b98a-4eac3818ad69.md) · *ft*
 - [Letter: With stablecoin, no two issuers pose the same risks](8bcebf3c-08fd-4dc0-9528-9748775118f1.md) · *ft*
 - [Letter: Where’s the UK visa route for start-up entrepreneurs?](f6a6d1cf-5a5f-4aa6-b72a-4fcede052e08.md) · *ft*
 - [Letter: European rearmament and the role of dynastic capital](cf473a3b-643d-4526-8462-ba884e464ffb.md) · *ft*
 - [Letter: Malaise is structural and cross-party, as is the fix](8366a3e5-ea1a-40ea-866a-6faed8331cbc.md) · *ft*
 - [Letter: Britain’s AI sovereignty lies with work frontier labs won’t do](7f92bfb9-8e04-49ba-b2d9-86094f7a5795.md) · *ft*
+- [India’s Persistent Systems attempts a big acquisition](b619ed9f-3e88-482b-83b7-63f54e60a04b.md) · *ft*
 - [Canada unveils plans for new oil pipeline to break dependence on US](e5ffb51d-40ee-4274-b6f2-2eb6cd5c4f89.md) · *markets*
 - [‘The brakes failed and they’ve crashed the car’: how the Big Four’s wheels fell off Down Under](f0f852ef-637e-4be7-8eee-e3ad2b767cf4.md) · *ft*
 - [Germany’s twin crises: football and the economy](79c7e8aa-d5f1-4de0-9f3e-e553c2cf6683.md) · *equities*
@@ -41,6 +43,7 @@
 - [Burnham’s devolution push to boost Treasury’s northern outpost](7ac4ac60-8fef-45bc-8b07-48b1bbd17801.md) · *ft*
 - [Surging Wall Street profit forecasts fuel fears of ‘earnings bubble’](1d3da122-c043-4e51-bb95-ac68d41ab838.md) · *markets*
 - [Apollo’s grocery aisle mess](c33d07f9-038e-4a65-8a64-788cda170271.md) · *markets*
+- [Transcript: Why didn’t the Iran war cause a recession? With Tyler Goodspeed](6c72395c-4701-49c3-9e24-1683f88d8fac.md) · *ft*
 - [Transcript: Germany’s twin crises: football and the economy](9d7de2ae-10a9-4a4c-a4e5-de3d305626a7.md) · *ft*
 - [Transcript: Halftime for the markets](17f069e7-c0d3-493d-b640-b35596f2d0a8.md) · *ft*
 - [FTAV’s further reading](ae5e2910-8ace-459c-a696-99d3f7ab35c7.md) · *alphaville*
@@ -59,12 +62,16 @@
 - [Hamish Powell gives a botanist’s guide to London](36f8faf4-c12a-416f-9764-32601158257f.md) · *ft*
 - [Taking the measure of the UK as a financial service centre](c0563746-2614-4753-af74-efb9ea10d7d8.md) · *alphaville*
 - [Top official recuses herself from NHS Palantir contract decision after business links](9ea6f458-ce0c-458e-8300-201030cf846e.md) · *ft*
+- [What has America ever done for us?](f61eb897-ff73-4943-ae5e-9d96c61ee3b8.md) · *ft*
 - [German tank supplier buys UK company that helped make Spitfires](2cf5586f-2835-4230-a74e-079f6749889a.md) · *ft*
 - [Iran begins mourning for Ayatollah Ali Khamenei under tight security](a23d758d-3b48-4ea4-a08c-5dba88543d08.md) · *ft*
 - [This is nuts upon nuts. When’s the crash?](8e9337f8-9191-48e9-9289-a8defda89431.md) · *alphaville*
 - [Donald Trump’s $2.2bn windfall invites comparisons with global strongmen](b12df253-c0c8-4956-bfd9-4df88133e620.md) · *ft*
 - [Binary Puzzle Number 116](3256d81e-4fbe-41a1-a3ac-bd8d001d5737.md) · *ft*
+- [Mini Crossword Number 116](a2ea137e-4b0f-40e3-b1a6-a5b1a75dfed9.md) · *ft*
+- [In Trees — root and branch lessons about our place in the natural world](c1de6e4a-b410-437f-80e3-1d7989650dd0.md) · *ft*
 - [La Source Vive — architect Patrick Bouchain’s swansong in Évian](50e59e7c-efb8-4ef6-923d-a6066f79ba7d.md) · *ft*
+- [Word Circle Number 116](63ce6ac8-5d8c-4c31-b5b6-122df4edd712.md) · *ft*
 - [How to sell your home in a slow market](9b6d385c-5069-4918-88bc-7558be896bda.md) · *ft*
 - [Europe’s dilemma over Chinese car plants](520ec72c-c69e-4648-8b08-8883d57f4867.md) · *ft*
 - [Labour MPs jostling for jobs under Andy Burnham discover fresh passion for devolution](7d89cbb7-87c3-47ea-8e2a-86cf26e67e04.md) · *ft*
@@ -75,6 +82,7 @@
 - [FTAV’s Friday charts quiz](2175bf6f-f060-4d62-814b-e7f33f453e97.md) · *alphaville*
 - [FT Weekend Magazine Crossword Number 800](6f0422d1-8952-42f3-8907-dbac56466a05.md) · *ft*
 - [Monaco bomb suspect is a woman from Ukraine](5fdf37f2-9217-4490-beaa-7e1baab4b94c.md) · *ft*
+- [How crowds become stupider](927dde1c-4476-4d22-8fa0-f546506ecd6d.md) · *ft*
 - [John Roberts, the US chief justice playing the long game](054c4a16-e7b6-4bed-a0d0-7ee0ae3e1251.md) · *ft*
 - [Brussels rebuffs UK request for ‘decision-shaping’ role in EU](c5b0cc1b-5e6f-429d-a9b2-d1c9d0668683.md) · *ft*
 - [‘It’s whack-a-mole’: how Europe’s smart border melted down](3ed70f64-7443-4241-ac0f-38eabe218913.md) · *ft*
@@ -92,9 +100,12 @@
 - [Shell alleged to have misled UK courts in Nigeria pollution case](088774f0-8b93-4dd2-99c0-c6b095c52e24.md) · *markets*
 - [Why US exceptionalism in markets is justified](5ee80a17-7277-41dd-bc3d-8817b400a757.md) · *markets*
 - [Stockpickers: Volex, Polar Capital, Focusrite](01814f53-4423-463b-a3d8-8dd3e3cd4dcb.md) · *ft*
+- [Directors’ Deals: Burberry’s new reward policy prompts top team to buy in](a06e55fd-3be1-46e3-a594-2c4a05a5def1.md) · *ft*
 - [An American birthday worth celebrating](010b7867-1bf3-4a32-aeee-a3e6a67e4b0b.md) · *ft-view*
+- [StubHub under investigation over alleged ‘ghost ticketing’ at World Cup](bbcb648b-f6e6-4d79-8911-7d8fa8b04903.md) · *ft*
 - [Romanians sentenced in London for Iran-directed attack on journalist](12d30929-9e32-4344-80fd-fc53fc43ff8d.md) · *ft*
 - [Top investors oppose £5.7bn private equity bid for energy group DCC](8e4e34b4-f41d-4e79-9151-7f28bc66650a.md) · *markets*
 - [Conservative Keiko Fujimori wins knife-edge election in Peru](82327fa5-345a-49f9-b760-54a5c0938a14.md) · *ft*
 - [Andy Burnham says he will retain UK’s pension triple lock](09cfd5af-b3d6-4f27-9337-de90b802150e.md) · *ft*
+- [FT Crossword: Number 18,417](67100775-6dee-4333-811a-504274da394e.md) · *ft*
 - [FT Crossword: Polymath number 1,394](3d506e02-7d0b-4778-a184-0656dd29ef75.md) · *ft*

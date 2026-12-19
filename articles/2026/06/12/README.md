@@ -1,10 +1,11 @@
 # 2026-06-12
 
-165 articles · [June 2026](../README.md)
+173 articles · [June 2026](../README.md)
 
 - [John Healey resigns as defence secretary over military spending plan](90a61929-32be-4431-8069-efe4fe01c5a5.md) · *ft*
 - [Letter: An outdated Atlanticism and a wartime guilt](8b3d28df-eb6e-4176-82ff-777914b0c003.md) · *ft*
 - [Letter: Law firms are struggling to convert AI use into profits](c354fb5a-7548-44f7-851f-18615b75d3ae.md) · *ft*
+- [Letter: Trade rules force states to think beyond their borders](2e26c449-7479-438c-9e43-9d0d769dacb4.md) · *ft*
 - [Letter: Burnham’s fiscal folly made for depressing reading](b2bd1181-1d67-4c8d-81ef-b13d5447dbcf.md) · *ft*
 - [Letter: Another fine photograph](c2eabd32-cb64-4028-856f-e90c45e3e1f4.md) · *ft*
 - [Letter: Defining corruption in Trump’s America](6eecc0b1-6be6-4899-a506-68cd4305e45c.md) · *ft*
@@ -12,6 +13,7 @@
 - [Why worry about the rupee?](6dd3f083-f880-4773-9d5d-55170cd59098.md) · *markets*
 - [Governor’s illness complicates BoJ’s task as landmark 1% rate move looms](bfc06c94-2d6f-48e9-94a7-c4f4e8154c55.md) · *ft*
 - [CLSA name to vanish after four decades in Asian brokerage](942eb90b-fc6e-459c-9137-c224dbd19d18.md) · *ft*
+- [Asia energy crisis at ‘worst’ case scenario, ADB warns](087d6ccb-30a9-409e-90ea-b42b897f4fb4.md) · *ft*
 - [Oil touches three-month low after Donald Trump says US close to Iran deal](9d8b31b0-1269-458e-b831-9b5e079e564e.md) · *equities*
 - [Foreign investors sell Indonesia as Prabowo faces backlash](1866042e-8fe3-4f44-ae60-6d7f79a8e09c.md) · *equities*
 - [World Cup ticket prices are a red card for fans](42f67e1c-9a51-4437-9e25-7c528e78b9bd.md) · *ft*
@@ -67,6 +69,7 @@
 - [Artist David Hockney dies aged 88](fac97a17-70ff-4133-987d-8d9fd9db6a5a.md) · *ft*
 - [David Hockney, painter, 1937-2026](dccf17cb-1f15-492c-bf29-c3251281552b.md) · *ft*
 - [Binary Puzzle Number 113](4fbd796d-bd08-4ff8-93e2-67f69556ad53.md) · *ft*
+- [Can We Be Rich Again? — Jeremy Hunt on how to fix the UK economy](92da1fe5-5f60-49fb-83e7-1cde79bb713a.md) · *ft*
 - [Word Circle Number 113](5d0af423-a669-47fa-bb11-b0e9b11adcf7.md) · *ft*
 - [Mini Crossword Number 113](3a744551-34d7-4728-9f1f-edc0f905e547.md) · *ft*
 - [Can robots build new towns — and other blue-sky thinking](445cd2ce-34e5-4572-bc97-38de08bebd01.md) · *ft*
@@ -101,6 +104,7 @@
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](3d7143c3-852a-4d26-8922-2f72cc1b59d1.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](3dc1f9ff-392b-4c74-bfbf-c2149b213085.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](42bb8209-c5cf-4c96-a0e1-79e43a35ccce.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](4b371799-bfc6-496e-9c88-0252194e827d.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](52dcdfcf-5129-46e4-8868-3723a4e80854.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](56a475c2-b29a-4192-968c-7258a5410712.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](575458ef-f37c-45cd-970d-fb51db72c98f.md) · *ft*
@@ -123,13 +127,16 @@
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](b098976d-1d5e-4e30-9527-b7fabac60c49.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](ba363d5e-46be-45c8-be8a-3c96d7cf9bb9.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](bfbe7441-9210-45b7-82d8-05559c267d72.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](c043f953-194e-49a6-8bb8-cca93a32c7d2.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](c0c5bbd1-6e21-4418-be4c-556915c1a76a.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](c2101531-c0c6-4edb-9d6e-50a02ca143e5.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](c55c5bf5-5f41-488d-8417-6b5d8042e820.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](c71c556d-0e50-46e0-88ae-eddf7e52a124.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](ca400383-0bce-41b6-ab39-2ad60c8e1669.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](ccf48726-af55-4f58-9519-135ee2ee6c36.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](d21dd2de-923a-4c65-ba97-828e94c88c41.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](dda16600-fa38-4bfc-961a-d3d9f816f43a.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](e51bfb4c-cb01-4a4d-a937-de4a1492858c.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](f10bd9db-11c4-4855-8387-3e5f641c70a5.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](fa923911-18b4-49c1-a617-69c7989aff8e.md) · *ft*
 - [Former star bond investor Ken Leech pleads guilty to obstructing probe](ea2f30d4-4ae4-47cc-b2a8-095328452f0b.md) · *markets*
@@ -144,6 +151,7 @@
 - [Apollo selects Austin as site of second headquarters](036a838f-8209-4df7-8cbc-bb069e4e703a.md) · *markets*
 - [Stockpickers: CMC Markets, VP, Motorpoint](2d52e5db-c20b-4c4b-91d5-0e0f0d49d97d.md) · *equities*
 - [Trump’s bill threatens the singleness of money](dada5399-6b87-4f99-99b6-2031e2365c0b.md) · *markets*
+- [Directors’ Deals: ConvaTec directors buy shares after price dip](c6e475c2-f5b3-4418-8348-6437d64d9c87.md) · *ft*
 - [Palantir loses legal challenge against Swiss investigative magazine](7ffcace7-9dc0-4e7e-9912-895ac073f979.md) · *technology*
 - [European defence stocks retreat on lower spending and higher wrangling](3170f3e6-7574-41b9-b5c4-749f30c3b78c.md) · *lex*
 - [CEO of collapsed Prax ordered fake invoices, administrators allege](48454f8a-420f-4738-893b-9fe1bf6c2e26.md) · *markets*

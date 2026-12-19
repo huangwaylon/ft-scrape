@@ -1,11 +1,13 @@
 # 2026-08-23
 
-33 articles · [August 2026](../README.md)
+39 articles · [August 2026](../README.md)
 
 - [Data centres drive Ireland to reopen nuclear power debate](d8279eab-023e-4403-8f0f-b0b64393dcbb.md) · *ft*
 - [Inside South Korea’s chipmaking cram schools](0c9c66a6-339a-420e-9e73-178195382259.md) · *technology*
+- [‘Juggernaut’ BT’s decade-long turnaround hits crunch time](434ff8df-d436-4001-b781-3cf0c8ad0b64.md) · *ft*
 - [Legal tech start-ups put AI disruption in a risky new wrapper](3df7712e-f9b6-4afa-ae48-609fb4a6b5e4.md) · *lex*
 - [Lovely legumes: Recipes that major on flavour and fibre](037e714c-1cb8-41b4-bf53-7da4dee5763c.md) · *ft*
+- [Europe can do better than US-style air conditioning](fe9be519-ceae-4279-83b1-220f9505d6a9.md) · *ft*
 - [Investors try to catch ‘falling knife’ with bets on risky funds during chip rout](5e8072a7-cb99-47a6-9478-e46e7de3b4a2.md) · *markets*
 - [‘I don’t have any close friends in business’: Euronext CEO on a decade shaping Europe’s markets](72783ac2-d6d4-4507-b50f-88861506ad76.md) · *markets*
 - [Railway enthusiasts split over plan to restore train services in rural areas](6fc8d072-5a2c-4431-895a-e3d4eb03329d.md) · *ft*
@@ -23,6 +25,7 @@
 - [Occidental tries to free itself from the messy legacy of Anadarko deal](65e41dc2-aeb6-4a2b-976a-cc3f5f990dd5.md) · *markets*
 - [Trump’s South Korea snub raises questions in the Asia-Pacific](22530c4a-65b7-49f7-890d-1c8900f63853.md) · *ft-view*
 - [Government can bring robotics to life](a4147c6b-5634-4035-b1a8-ac7bf1eb497d.md) · *technology*
+- [Volodymyr Zelenskyy rejects election call from fired defence minister](14eeeead-647f-486a-a8dc-7ca2610f3d35.md) · *ft*
 - [Healey’s first Budget is a chance for radical change](524004a3-d0b4-4ffd-a00d-9aa74cd734c2.md) · *ft*
 - [How worried should the bond market be about US inflation?](e05718e3-fa3b-4a0f-8d85-0c7f0f826c96.md) · *ft*
 - [Keir Starmer considered letting 100,000 young Europeans come to UK every year](552b8fca-6dad-4b41-a0be-54d2cd70e3cb.md) · *ft*
@@ -30,8 +33,11 @@
 - [Trump accused of risking more pain for Americans with Canada trade war](39baf33e-3238-4923-9fe9-f1db48bb54e4.md) · *ft*
 - [Why every French politician is now a Gaullist](252df40a-48c0-47b8-850d-698a3d7a6dfd.md) · *ft*
 - [Yahoo, the internet’s ‘OG’, wants to win over Gen Z](50c666af-1979-4411-9d62-34e18cc0ecc9.md) · *technology*
+- [Kevin Warsh seeks to reassure investors as US economic strains worsen](40ae9cd3-fbc8-4a55-adaa-c24bc80481c9.md) · *ft*
+- [How New Zealand’s biggest city solved its housing crisis](ec25a937-3dbd-417c-82a1-db223b62cca6.md) · *ft*
 - [FirstFT: An economic D-Day is coming for Iran](63e11e59-1f21-488a-b89b-de4abbdd7396.md) · *ft*
 - [Scott Bessent: an economic D-Day is coming for Iran](cb865200-1a06-40be-86a3-10ee2bb05804.md) · *ft*
 - [FT Crossword: Number 18,460](2249259b-20d6-4b5b-830a-2754cb5035af.md) · *ft*
 - [Scottish state bank records £138mn loss on back of failed investments](9f72dc1b-bb4b-4672-8197-73b899a2bc5d.md) · *ft*
+- [Andy Burnham condemns Russia’s ‘outrageous threats’ to UK during Kyiv visit](4e3c99fe-1a8d-4fb2-b99a-da1c1da4db8e.md) · *ft*
 - [Treasury brings in expert to review business rates for UK pubs and hotels](a70fda49-a76a-45bc-add7-221f7fc307db.md) · *ft*

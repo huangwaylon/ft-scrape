@@ -1,8 +1,10 @@
 # 2026-07-14
 
-109 articles · [July 2026](../README.md)
+123 articles · [July 2026](../README.md)
 
+- [Letter: The growth trap for liberal democracies](e2abecbb-2a07-4b90-8a19-41667c4d3964.md) · *martin-wolf*
 - [Wildfires rage across Europe](538c41c7-61b4-495f-8c65-9316620d4ed7.md) · *ft*
+- [Letter: Why the artists’ pool was always unbalanced](4f7380d6-6623-4844-9f09-9b18f5b63d62.md) · *ft*
 - [Letter: Pension surpluses could ease the fiscal squeeze](f7626775-f939-4028-901d-4c1951328d64.md) · *ft*
 - [Letter: Strong carbon pricing underpins Europe’s competitiveness](09265b40-4673-4821-8cf6-2393035441ee.md) · *ft*
 - [Dr Reddy’s runs into trouble with its weight-loss drug](32b8dcfb-9b8d-416b-8e5b-6423f9d201ca.md) · *ft*
@@ -30,6 +32,7 @@
 - [Rothschild profits drop as banker bonuses eat into higher deal fees](af4c9b10-fa12-4645-b1d3-5a8648faf41d.md) · *ft*
 - [Spain begins Gibraltar airport checks as Brexit reaches the Rock](47f8712c-825b-447b-abe5-16b73717fcc3.md) · *ft*
 - [The union power struggle that could reshape Labour’s future funding](2df46668-605e-4cf8-99e4-eb22b7d2aff1.md) · *ft*
+- [France’s Didier Deschamps tilts for a third — and final — World Cup](04be13e6-0eec-4214-b1c9-d7c1292b547f.md) · *ft*
 - [Has Jane Fraser remade Citigroup?](ce09aaee-b538-4cf1-b10a-cb96b7fe5f10.md) · *ft*
 - [The political fast lane keeps making the same scandal mistake](e2eba488-5cf8-40db-936d-f0f46c96b458.md) · *ft*
 - [AI and the new Mechanical Turk](acd0ef98-b462-4800-88b9-2c78c54f2559.md) · *technology*
@@ -48,9 +51,11 @@
 - [Andy Burnham’s theory of government](f73abf34-1bdc-4458-8dfd-5fbc5e2222f1.md) · *ft*
 - [UK borrowing costs hit highest level since May as oil surges](107fc895-14db-4003-baa0-d81ed29c477f.md) · *markets*
 - [ECB recruits digital euro critics for pilot](0ddbf3c0-bbe9-4d83-95c0-40e9ccb14b9b.md) · *markets*
+- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](07897b34-e12f-4b06-ae23-f7da02c70666.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](14ee1117-b36a-4ba0-9d74-e653cbdd2a49.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](28846b44-d449-438b-b048-a3a3c1cd3ae8.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](303f19a7-1254-4c01-b5ab-a3889160dc26.md) · *ft*
+- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](377d9e0e-f7c0-4202-a95e-4b65951b4a42.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](3dc2e248-616e-420d-aace-a649e445f000.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](3fa92b27-fe65-4691-b6b8-710c9b8deb11.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](46846d46-1f69-4825-9b29-c72cde5121c0.md) · *ft*
@@ -59,6 +64,8 @@
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](63c08fcb-6ebc-48b2-afa9-12b12eb26b08.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](6e9e863c-c158-409b-842a-0e0b8762cd2c.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](72906989-4f0d-42a3-b4dc-d1d78a787c6c.md) · *ft*
+- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](7c0a5af4-76a4-42d7-889e-9bf5bc2929f4.md) · *ft*
+- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](7e268a49-cc99-4f06-bfc1-ded51820b1b7.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](7fd1c939-ab67-4897-84b2-1ebe73f45b27.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](83f02a12-09b9-403b-9898-816fa540c953.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](85d93ab3-8c7e-4eff-8845-b9af0db833b1.md) · *ft*
@@ -66,13 +73,16 @@
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](e6042a87-60ca-4307-a6ed-40bcc7019169.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](ea7ad607-72aa-4018-8ac5-6a35c4fa139d.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](f2cad1b2-a583-4687-89be-6d8e7693d373.md) · *ft*
+- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](f4231724-bb67-4cfd-81e2-d20f4badb82e.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](f8960f42-e963-4e30-9a95-5ce639408ffc.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](f97f767a-a80c-4dc5-b617-6ef48173151b.md) · *ft*
+- [We are not on course for a Nato divorce — yet](ba19dfcb-c4a6-4a8c-8638-ef7e351eb91a.md) · *ft*
 - [World Cup shows US is ‘golden market’ for football, says Major League Soccer boss](9e493472-2f1f-4421-9b4b-508720044d81.md) · *ft*
 - [Are these the greatest crisps on earth?](2cb89bce-48dc-466c-9430-091f232ef6fa.md) · *ft*
 - [The payments darling in Trump’s crosshairs](efbec9a7-a3d9-45e6-8ade-c0660f31ecc7.md) · *markets*
 - [DeepSeek weighs new fundraising a month after closing first round](6deb470e-d152-43a2-be0d-cc1fde4f3db8.md) · *technology*
 - [Boomers, not Gen Z, are the generation cutting back most on alcohol](5f319e4e-8c72-4877-8c2c-2751a8b0ba56.md) · *ft*
+- [Democrats are not in great shape](bd5f3950-3c80-41af-852e-fe736da603ac.md) · *ft*
 - [Commercial fusion race shifts from laboratories to supply chains](d71c06e5-413a-4468-9512-dbc5be5fe162.md) · *ft*
 - [UK ‘wasted’ nearly £10bn on PPE during pandemic, inquiry says](2a560efe-d808-499b-b4d0-827f62ad0d15.md) · *ft*
 - [From spicy claypot chicken to ‘digitally enabled technology infrastructure player’](fa50d922-87e1-4e00-8f11-d37bfec56468.md) · *alphaville*
@@ -81,7 +91,9 @@
 - [Number of farms up for sale in England hits two-decade high](38678f66-e226-4acf-b66b-8592ae53fbd3.md) · *ft*
 - [Dinosaurs are selling for millions. Do collectors know what they’re buying?](711be188-c3a4-429e-b87f-6243ed7e6747.md) · *ft*
 - [IBM shares plunge 25% as customers shift spending to AI](da478c37-7a32-415d-9f30-3b2981149f95.md) · *equities*
+- [Washington and Tehran send warnings by missile](42a27e37-9868-4465-9bde-8b5261088608.md) · *ft*
 - [US inflation fell more than expected to 3.5% in June as petrol prices tumbled](cb3b2887-d805-402b-9c85-55e3b44d867b.md) · *ft*
+- [Warren Buffett drops Gates Foundation from $6bn Berkshire donation](ebc72869-a233-4710-a9a4-e398f567a5b2.md) · *ft*
 - [Donald Trump returns to escalation against Iran](ef06822f-c107-4286-b35b-71e4bbaba0a5.md) · *ft*
 - [Brussels to propose easing banks’ capital requirements](f8c00d09-1cbd-4e40-86c5-55f5ab24700d.md) · *markets*
 - [Benign CPI inflation takes Fed’s July rate rise off the table](24f2322d-1fd8-439b-84da-b78e0b6eeb5d.md) · *ft*
@@ -99,10 +111,12 @@
 - [Kevin Warsh does not hint at July tightening in Congress testimony](60c4ed49-216f-4f90-9bf9-94f305296f02.md) · *ft*
 - [European defence groups plan interceptor system to destroy missiles in space](8280d5cf-a117-4dd2-bf69-dbe3ac199a18.md) · *ft*
 - [Brinkmanship in the Strait of Hormuz](862aa8f3-2e08-4dbc-ba7f-e85a69b25748.md) · *ft-view*
+- [Donald Trump pays E Jean Carroll $5.6mn in assault and defamation case](33ad643c-18d8-41a8-a3a2-b2cfd8303d43.md) · *ft*
 - [US to fund Trump-aligned Europeans building ‘civilisational bonds’](e2addd88-4361-43f1-94e2-9f0a808dd6a9.md) · *ft*
 - [Everything is awesome for banks](6d9ea937-a83a-430f-8f5b-68fb27e15058.md) · *markets*
 - [Transcript: Everything is awesome for banks](a71b628d-d92e-4f97-bc9a-7700ce4c6fea.md) · *ft*
 - [Ed Miliband trails Shabana Mahmood in race to become Andy Burnham’s chancellor](3a200651-ff72-4ebb-a5a2-bcf6abb55e7c.md) · *ft*
+- [Lucid brings in turnaround advisers as EV sales slump](2ea2d9d3-e415-4812-9cec-75f9c6f9514f.md) · *ft*
 - [New Zealand PM Chris Luxon warns against ‘sugar rush economics’ of Jacinda Ardern era](40418586-2324-4ae0-8023-9378886a32b5.md) · *ft*
 - [UK teenagers face midnight curfew on using social media platforms](e3dc6768-8c8a-4e1e-9efc-a431b739a929.md) · *technology*
 - [FirstFT: Payments group Stripe swoops for Silicon Valley stalwart PayPal](6470bbd1-ec3b-44c7-a767-405b99d0b342.md) · *martin-wolf*

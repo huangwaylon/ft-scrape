@@ -1,22 +1,30 @@
 # 2026-12-18
 
-83 articles · [December 2026](../README.md)
+92 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,561](3e885457-0bb1-4f57-b9c2-beb71d2ae14b.md) · *ft*
+- [Burnham government to replace BBC TV licence with household fee](48ac26da-aef6-414d-a502-517264ca4d52.md) · *ft*
+- [Letter: Businesses need to get a grip on AI spending](30a7205f-97c2-4293-818c-8c75a27ade2c.md) · *ft*
+- [Letter: There is a case for putting faculty before students](2c37c452-157f-4ea9-a364-ef3ba44786c0.md) · *ft*
+- [Letter: Britain must put its money behind homegrown chips](b9b682c6-0d0f-4aaf-a5ba-7c1fe355e7cb.md) · *ft*
 - [Will Narendra Modi’s luck hold in the new year?](f27e343b-5844-4954-b832-7fc3959af8b0.md) · *world*
 - [Trump’s allies turn on each other as president’s grip on Washington slips](21a741bb-3548-47b0-8753-bcb5710b305b.md) · *home*
 - [Bank of Japan raises rates to 31-year high](d7637fa3-197f-4c83-9b13-5ce3d6488898.md) · *home*
 - [Chinese IPO applications plummet 94% in second half](ff0b6d85-e0b6-4619-a2f8-8f333c016b0e.md) · *world*
 - [Asian stocks post modest gains after big Wall Street jump](ac21d00c-5b60-4c5b-8d37-207ae080376f.md) · *home*
 - [The twin trials dragging down a political dynasty](65975ddb-d1e3-4793-b190-9b1b9c5dfd93.md) · *world*
+- [US commerce secretary blames other Trump officials over Nvidia scandal](bfb45b7e-742e-47dc-8a13-fe5a8a891d84.md) · *ft*
 - [How China is winning the car wars. With Michael Dunne](eabaf6ac-0f42-41c9-a42f-bec41c255182.md) · *companies*
 - [How pricing can help manage water scarcity](5f0b7379-d62a-4d5f-bef0-7e779ef15430.md) · *companies*
 - [Chrysanthemums have a bright new future](d536595b-6c91-42fd-9195-4c5347b15bc5.md) · *opinion*
 - [China leaps ahead with AI-powered sewage treatment](4f040c0a-2a59-4518-9dad-fa556d015471.md) · *companies*
 - [Lough Neagh faces crisis from neglect and bad decisions](57fea90e-731e-4928-83e5-1fbd2a2e3194.md) · *companies*
 - [Anthropic debates whether AI chatbot might deserve rights](162b3a6b-db18-4194-8e7f-29e41be50ebd.md) · *companies*
+- [The mysterious science of water](903d011b-7d2b-491d-8267-c4ce5d276e64.md) · *ft*
 - [London’s best new restaurants of 2026](89faeeab-5355-493b-875b-7a87ef727f7a.md) · *world*
 - [Europe’s extreme drought exposes business to water stresses](548804b5-855f-44b4-8910-da0d30b2d672.md) · *companies*
 - [FTAV’s big Xmas charts quiz](40a3feb8-f254-4c40-8e00-074feba654d1.md) · *home*
+- [James Blunt talks taste](71f70f75-97cf-4217-9f37-4622001f5cee.md) · *ft*
 - [The looming hazards in the UK’s corporate reporting overhaul](337807f1-4850-4329-837c-9598298c5f14.md) · *companies*
 - [Forget ‘M&Ms and cheap wine’: UFC owners bet £4.5bn on transforming theatre](445299f2-86ae-4084-bd29-21f9c790bfa7.md) · *companies*
 - [The Iranian port city on the front line of the war](f69aa407-4797-4e67-9143-47ade47a6c57.md) · *world*
@@ -37,6 +45,7 @@
 - [Andy Burnham joins the ‘shoot-for-the-stars’ club](6445b1d2-e407-4046-a041-971e9bfd5d6a.md) · *world*
 - [Are you buying BP?](b539c89b-9e9b-4b89-939e-48960d7ccfaf.md) · *companies*
 - [AI: The CEO View](2427d882-a192-47e1-87e0-8da450b3a1a4.md) · *technology*
+- [Transcript: US commerce secretary blames other Trump officials over Nvidia scandal](9346dce0-0d75-449a-8605-49cf4544e368.md) · *ft*
 - [Italy’s stance on climate reforms may risk EU budget talks, Sweden warns](477b6ef2-2cef-41b4-97bf-412c18f935e6.md) · *world*
 - [Momentum vs volatility vs fundamentals](ce85d2ed-2e51-4f15-acfc-b39474a0832a.md) · *markets*
 - [India’s Motel 6 owner Oyo goes public on third attempt](2c5b609a-9b2b-4d54-8bb2-efe3c709c715.md) · *world*

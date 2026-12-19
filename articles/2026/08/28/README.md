@@ -1,13 +1,22 @@
 # 2026-08-28
 
-66 articles · [August 2026](../README.md)
+97 articles · [August 2026](../README.md)
 
 - [Met Office warnings of thunderstorms](ff641b07-6aee-467f-b450-94b982405ffe.md) · *ft*
+- [Letter: UAE exchange boss rebuts Sudan gold heist claims](739b9db2-52a1-4239-b3d8-1343f3cc97d7.md) · *ft*
+- [Letter: Here’s how to answer that Napoleon ‘shopkeeper’ jibe](c0e1d497-a6cc-4a86-90ab-c88f7a26f70b.md) · *ft*
 - [Letter: We need better governance for generative genomics](784b5640-6e8c-4c9c-a8d5-bbece188b712.md) · *ft*
+- [Letter: Can data centres avoid Theroux’s ‘Fat Boy’ fate?](34bd29bf-31fe-4402-897d-8fd76fc75800.md) · *ft*
+- [Letter: Treasury secretary forgets Stalin was at Tehran too](bcd5c2f0-7964-4e9f-8fc9-8a7f1f3149a7.md) · *ft*
+- [Letter: No ifs, no butts: it’s time for a grouse shooting rethink](5c404a82-dfeb-4d62-a0d4-a7fcf19cf800.md) · *ft*
+- [Letter: Bessent won’t make US great again by bullying other countries](c84d6459-7523-437b-8121-0f733523e97a.md) · *ft*
 - [Juspay’s Sheetal Lalwani: payments are all about balancing fraud and friction](c83f1e1a-86fd-41d9-835d-97f2c9d32144.md) · *markets*
 - [China bets on exports of cheap 3D-printed drone killers](547e5366-b476-4695-81e6-579fc452bed6.md) · *technology*
 - [Anthropic wins legal battle with Pentagon in California](ae0441b1-653e-406e-b9e8-7584ffd76f3f.md) · *ft*
+- [EU policy could ice out closest trading partners](1e77a7db-9d70-437e-b81f-23562f0f016c.md) · *ft*
 - [The cult $4.99 rotisserie chicken defying inflation](30ac3572-06a9-4718-8043-60b1dee50c40.md) · *ft*
+- [Big Pharma steps up fight against counterfeit weight-loss drugs](094467c8-6154-4fd2-8b64-a334d83bd772.md) · *ft*
+- [EU industrial push strains ties with Switzerland and Norway](fd88ca7f-b6a7-493e-9c04-d2dc9234a041.md) · *ft*
 - [Big Chicken](f43ca249-ad8a-427f-8884-a49070b7587c.md) · *ft*
 - [Watchdog probes law firm over work linked to collapsed lender MFS](71745a1a-fc83-43f5-a29e-18d9a5725b5d.md) · *markets*
 - [Postcard from Spain: the ultimate pilgrimage for carnivores](77dffbc8-a1fa-4507-b299-1dacdcfe76ce.md) · *ft*
@@ -18,53 +27,75 @@
 - [A divine garden in a former coal-mining town](11c7f12f-e838-44b1-8843-49c218dbb424.md) · *ft*
 - [Liechtenstein prince tightens grip in succession shake-up](c25c1bdf-8acf-4ccc-bc67-c31bc9fb83bc.md) · *ft*
 - [Is China’s ‘wise camel’ the winner from the US-Iran war?](42935d28-2998-4c1b-a2f3-82ec0e462ec4.md) · *gillian-tett*
+- [Letting tax cheats off the hook is costing America](42009512-6b88-4808-adbb-1418995429e1.md) · *ft*
 - [UK venture capital investment rebounds as software and biotech attract funding](25121087-b57c-4a50-ae83-f09399e2e84d.md) · *technology*
 - [Puig’s José Manuel Albesa talks taste](bfdaff1c-07a3-4b53-9b47-7e69e6c197b6.md) · *ft*
 - [Meta’s $18bn settlement shows the wrong way to keep kids safe](ef0e436b-5a9f-4284-8df5-1f6bbddf6167.md) · *markets*
 - [Zero-interest convertible bonds set for record year](8e93c159-2c02-444a-9f22-dcda14bc451f.md) · *markets*
 - [Plan to merge police forces falls foul of Burnham’s devolution agenda](9a60246e-30de-4c12-911a-c57cf31f4ced.md) · *ft*
+- [Saudi Arabia shakes up flagship real estate project](5d7957b7-6ad8-48d3-a84e-87f3c6eac326.md) · *ft*
 - [Transcript: EU policy could ice out closest trading partners](30ef93f4-ebf6-4daf-be82-3c528b0934cb.md) · *ft*
 - [Healey could suffer £4bn headroom hit because of lower immigration forecasts](8faac5d4-af01-4c36-949f-bb059acee910.md) · *ft*
 - [Andy Burnham retreats from backing return of Parthenon sculptures to Greece](7783b779-7ed5-4816-a7e3-38eba4a8987e.md) · *ft*
 - [Sanjeev Gupta’s family takes out £24mn mortgage on Belgravia mansion](dedd5e48-2825-4218-a8bd-16df80fe761d.md) · *ft*
 - [The great junior consultant reskilling](4f5a0247-7f56-48e7-b97e-87fbe8945e49.md) · *ft*
+- [Transcript: Canada says no thank you](a4cd994e-af04-4b66-8ee8-314b20796bae.md) · *ft*
 - [Harvard and the Cloudflare governance fight](a95aebcf-6cfe-418c-8c11-ddf05f3aef4d.md) · *alphaville*
 - [US assesses European allies’ allegiance in pointed Nato questionnaire](75d1b474-7885-42ee-a08b-d221c5e96d1c.md) · *ft*
 - [The US consumer is showing some strain](c377139e-b53c-4043-86b2-36b9d73cde9a.md) · *unhedged*
 - [Healey to shelve his own defence spending target of 3% of GDP by 2030](fc925436-4bcb-444c-b929-83014f6da44d.md) · *ft*
 - [FTAV’s further reading](caf9084f-8166-48c3-abab-0e801dd7a456.md) · *alphaville*
+- [Bank of England likely to respond to high energy prices by end of the year](b0c90571-6619-4ac4-8d6e-f0dd295eaf15.md) · *ft*
 - [King Harald of Norway dies aged 89](20dcffee-58f9-4e75-a3a1-d76da2998cba.md) · *ft*
 - [Chinese rescue workers reach border crossing destroyed by Himalayan flood](65478d4a-7edd-45b6-884e-144b22b50a0f.md) · *ft*
 - [South Korea to review 310,000 closed missing people cases](d15d2086-49bd-4a44-9508-b4c6e27971da.md) · *ft*
 - [Ministers embraced the ‘world’s safest phone’. Then it unravelled](670b2b1d-7e4c-480e-9ed4-9f7f095d7860.md) · *technology*
 - [‘I am still extremely angry’: the Woodford collapse continues to confound investors](693d9b24-b4d1-42db-a978-3264a27bc83c.md) · *markets*
+- [The first Aman in Mexico is $6,000 a night. Is it worth it?](0cdeb545-f6fe-4d97-aa1a-5933e58773c6.md) · *ft*
 - [Have you got 10 minutes?](226f4996-ea11-45ff-bb22-11b602792bb6.md) · *technology*
 - [SpaceX considered as a leasing company](a5c1460d-631a-4c4e-8c51-32536de09b80.md) · *alphaville*
 - [Aberdeen fund takes £200mn hit on failure of UK broadband provider](d3eead8b-7b38-45bd-8fba-489d02a3e440.md) · *markets*
 - [Alleged vandalism on Trump golf course linked to terrorism, Scottish prosecutors say](0d573fd7-ec74-4cb0-a8c2-a86ce6eab5bd.md) · *ft*
 - [Binary Puzzle Number 124](866135bd-ef0a-4f2e-9d04-fe4ec414dd4b.md) · *ft*
+- [Can Netflix remake Jersey Shore — and its property market?](abbc3601-9ebc-4f3a-a317-0b1eee96e5a8.md) · *ft*
 - [Word Circle Number 124](f37a8e0c-e924-454d-bc8b-af9324a47420.md) · *ft*
+- [Ryan Gander: ‘I want things that surprise me. I want better art’](49088986-52a4-4e9c-90b8-f08a8bc5b1cf.md) · *ft*
+- [Mini Crossword Number 124](d5c0832c-2d54-493c-b294-22074a9755ce.md) · *ft*
 - [How batteries are reshaping the solar power business model](3f170d25-190f-4deb-9906-431916b1eb1d.md) · *markets*
 - [Met Orchestra’s magical Proms debut brings an awed hush to the Royal Albert Hall](a46a7b3a-414c-4943-bad5-c037fb903d68.md) · *ft*
 - [Former IMF deputy Gita Gopinath: ‘It’s straight-out protectionism’](f983d0be-e58b-4e61-bd67-59e487dad9fe.md) · *ft*
 - [Violence rocks Ceuta as migrant crisis smoulders](dece2ef6-88cb-497d-a919-0e9e3c2e3b10.md) · *ft*
 - [Why banks find it so hard to manage reputational risk](ffd31938-b94c-448a-a493-950b99d992a3.md) · *ft*
 - [What Burnham told the FT](9ef0db10-548d-44a3-a739-432a9c211bbb.md) · *ft*
+- [FT Weekend Quiz: The Leicester lip, H E Bates and Sean Connery](16a7ad5e-79a7-4a04-9b35-8b402f677022.md) · *ft*
 - [FT Weekend Magazine Crossword Number 808](e9a476f9-49b2-4cf1-a2e5-322a4247d95d.md) · *ft*
 - [Trump has put himself on the midterm ballot — should Republicans be worried?](9be1c027-0c94-4cf6-a84f-3193a347858c.md) · *ft*
 - [Gatwick airport water supplies hit by burst pipe](d2d6b13d-b141-499e-9c7a-a7a0caf6cad2.md) · *ft*
 - [Asda hopes fresh tech push can reverse fortunes](0f256a6d-4706-4703-87db-eb0d1a96010b.md) · *markets*
+- [US Treasury imposes limits on Egyptian bank for doing business with Iran](40d1e3df-f220-4740-8c57-cf5e78890bb3.md) · *ft*
 - [Hawkish Kevin Warsh hints Fed will raise rates if inflation does not fall soon](d15851dc-9177-4bfe-9039-8d9994a2e4b3.md) · *ft*
 - [Walmart to pay $50mn to settle opioid lawsuit with US justice department](d0a485ea-af87-4834-aa9a-3611028a7b6e.md) · *ft*
 - [The age of the e-bike](4791413a-bf31-407f-9ef6-3fbaa153085f.md) · *ft-view*
+- [Warsh’s mildly hawkish speech helped fill in the blanks](69b00e4b-e558-4534-8c78-ed145413cec2.md) · *ft*
+- [When Prophecy Fails — mesmerising reanimation of a 1950s rapturist cult](5c164c5e-5d06-48b8-a55b-77bbe541aa2e.md) · *ft*
 - [Warsh settles some nerves at Jackson Hole](646b812e-c9de-49ba-90f3-f9d12205f876.md) · *markets*
 - [FTAV’s Friday chart quiz](5f0af00c-7f75-48fc-b89e-1a31978273c3.md) · *alphaville*
+- [Is Trump losing his touch? You asked, Jemima Kelly answered](6b9afdfb-26f5-4746-8ff9-027a8d04cb1f.md) · *ft*
+- [Directors’ Deals: IWG boss buys in as debt concerns hit shares](f2c511ff-4505-4f4e-83d4-055fa0b9c56f.md) · *ft*
+- [US manufacturing is booming — but it’s no thanks to Trump’s tariffs](b625e314-ecf9-4385-a687-7a8f8c1bec23.md) · *ft*
+- [Stockpickers: Chesnara, Hays, Macfarlane](68652016-adb7-48c3-a7ad-5e0303575717.md) · *ft*
 - [Donald Trump loses bid to challenge hush-money conviction in federal court](14564843-5960-44c6-8683-944422c042a4.md) · *ft*
+- [‘In a flash, everything was gone’: Nepal rushes to rescue flood survivors](7fb4b375-f858-4a79-8dd5-9e21c223078b.md) · *ft*
 - [Warsh the line](0d135ccd-f8cf-4178-a7d8-0a0dfbb705e8.md) · *ft*
+- [Middlesbrough crisis highlights challenges for small UK police forces](aa929cd9-b4b4-4858-9160-4d6f885ebc5f.md) · *ft*
 - [Neoclouds show how to amplify risks in AI ecosystems](7af605e0-b528-46f6-b86e-b90b46f03c4c.md) · *lex*
+- [UK Science Museum drops BP as a sponsor](157eedfa-fe64-4494-840a-b4a60e5d833f.md) · *ft*
 - [China’s actors written out of dramas as AI doubles ready to take their roles](7117ff02-d495-4936-8f05-fa73a7a5c669.md) · *technology*
 - [Bayeux Tapestry deal could pave way for Parthenon marbles loan, says British Museum head](c0687fe3-a984-4082-927d-e614eb71187d.md) · *ft*
 - [Senior German politicians call for ban on parts of far-right AfD](593c2cde-cf0d-4dcd-a170-9cb1dc9ed896.md) · *ft*
+- [Transcript: What Burnham told the FT](37265e4d-ce00-41bd-845f-ad885f4318df.md) · *ft*
 - [Kevin Warsh spoke — what did we learn? With Torsten Slok](92bf0764-b39c-4332-84dc-693c82b4525e.md) · *ft*
 - [Guggenheim affiliate buys up debt linked to its asset management arm](809cbbe8-c151-448b-91fb-e74d908f73d1.md) · *markets*
+- [FT Crossword: Number 18,465 (Jumbo)](c5024e31-87ac-4eac-96af-b56dc42b9c5c.md) · *ft*
+- [FT Crossword: Number 18,466](b3bd6eb6-fc5f-455a-a475-3732ade3e784.md) · *ft*
 - [FT Crossword: Polymath number 1,402](2e0fe44e-0941-4106-9073-dbc749522b61.md) · *ft*

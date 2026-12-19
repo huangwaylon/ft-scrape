@@ -1,10 +1,11 @@
 # 2026-06-18
 
-167 articles · [June 2026](../README.md)
+178 articles · [June 2026](../README.md)
 
 - [Andy Burnham campaigns for by-election win with view to Labour leadership challenge](19771d25-8999-4fc7-bfa3-09ba12389a2d.md) · *ft*
 - [Letter: Athenians’ Sicily disaster: something for Xi to ponder](46349822-6309-44b4-884e-a8ce95ebff1d.md) · *ft*
 - [Letter: Token economics is the wrong model to adopt](e6010ebe-be98-4cd4-bbf6-741d6dbfd300.md) · *ft*
+- [Letter: Starmer’s social media ban smacks of moral panic](59ecf3ea-cdf0-4a9a-b893-c04e7a523cf3.md) · *ft*
 - [Letter: El Niño is a reminder supply shocks are structural, not episodic](917b7275-7936-4a18-9768-c1384fa15bdb.md) · *ft*
 - [Turbulence at Tata delays take-off for new Air India chief](b998e423-d5d8-4164-8d2c-2ea06d2edbd3.md) · *ft*
 - [HSBC fined over Australian scam failures](32b5af43-6ceb-452d-ac2f-d4cda3f4938c.md) · *ft*
@@ -14,6 +15,7 @@
 - [Best summer books of 2026: Fiction and Fiction in translation](eeab0a5d-85cc-4b95-a137-cb45471db8ce.md) · *ft*
 - [Five gadgets for a day at the river](ce41355c-04b0-46b0-8c36-7abbcd918728.md) · *ft*
 - [UK officials explore swapping some sickness benefits for jobs coaching](19b6eb96-a558-41f7-853c-39d336c90023.md) · *ft*
+- [Restoring your vintage superyacht? You’ll just need £30mn](2ee3a00e-2515-4460-bd9f-63b71b13a8c9.md) · *ft*
 - [How to party in New York like you’re . . . 44](908ed1cd-216d-482f-a895-3729ebe1040f.md) · *ft*
 - [Trump’s ‘nuclear bros’ race to deliver US atomic revival](0d074795-e54a-41d7-9c97-baf2bd6deb94.md) · *ft*
 - [How do you mix flower arranging, dancing and Darwinism? Ask Emily Avenson](17fe1f4c-e7b5-4979-921f-46206f94065e.md) · *ft*
@@ -57,6 +59,7 @@
 - [Europe lacks a geopolitical strategy for digital money](3997ad7b-94e6-436f-9ac6-74bfe6100ea3.md) · *markets*
 - [Aldi is making a $9bn bet that it can finally crack America](aac77a7f-2fe4-4611-8989-85a9b702ef8a.md) · *ft*
 - [Meet the keepers of the UK’s locks](1b09ec7c-5e5a-4bb9-9977-b99f1d90d0bc.md) · *ft*
+- [The unusual experience of watching the World Cup at home](73166b8c-d580-4919-bc77-29423d9d47a4.md) · *ft*
 - [BHP takes $2.3bn writedown on Canadian fertiliser project](1bab7d36-69f7-4224-9206-ee26f401d495.md) · *markets*
 - [Better internet, more pay: will Hormuz crisis improve life at sea?](73a2c06a-cfbb-4b8f-97de-7460535a1f75.md) · *ft*
 - [Where next for Wes Streeting?](44e577c5-bac3-402b-891c-05753aa3e5a8.md) · *ft*
@@ -101,6 +104,7 @@
 - [JD Vance lashes out at Israeli government over Iran deal criticism](cbb2047a-91dd-4777-9051-e9c709f4388b.md) · *ft*
 - [Kevin Warsh’s first remarks](0c09984c-8c4a-4c5f-9aa2-d96ee765ac32.md) · *markets*
 - [Gulf oil shock speeds up India’s EV drive](52395341-a04e-4474-aaf0-5725b0306cac.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](07eb1dbc-d5ed-4563-a918-d91e77046492.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](0c0a8496-3982-499c-8fac-2e9a2ea74761.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](0cca5590-a263-43e7-9738-2b642b4c65c7.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](106abc6d-84bb-4070-a856-96345838b8c8.md) · *ft*
@@ -123,12 +127,15 @@
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](44e1e71d-dcd2-4935-a14b-b14ed3b24bf8.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](4c418c62-5af9-4055-a865-b610a20b2dba.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](56fcfdbd-5dce-4f37-8d56-05e1901e918b.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](5c73c21a-e3bd-4d28-8d2e-82465101eccf.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](5d09cc0c-c12a-4a36-9fc9-4a97d93a347d.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](5e8bf40e-0f54-4c96-bd7a-bc47efd0371d.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](61b678d5-8e29-44a2-9b09-0a0c7fc2a4aa.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](6ae530ed-3335-457b-a149-a26d5f8b7023.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](70e1cc22-fef0-4d9e-b782-90d01b559c16.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](72759534-0bd7-4fca-ab01-3e5862ab1eef.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](7796bd9d-2bb1-45ee-8cc2-d8ff765c55b8.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](7c19b5e0-8d9f-4389-823f-63c793484590.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](7d6bd0c1-cd91-49f3-aeb1-71acbc7e1380.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](81218695-293c-4937-82ef-0065e6f090d4.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](83361bc6-fff0-4ae1-adc4-38c464b78a7a.md) · *ft*
@@ -144,6 +151,7 @@
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](a9ba8e0c-d7a1-4e31-8680-0f2dc670fd0b.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](ab246e16-8542-47ac-b640-0e7270094abe.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](adeb82f8-5935-4028-a70b-b085d875d545.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](ba75b1fd-cae9-4581-9ed0-1ac8cac168d4.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](bd0de5f1-94d0-446d-a835-cbfc5e7e775f.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](bd46d834-721c-4719-a7e3-3a8fb12c10f6.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](bf0d887d-d231-4a8c-8cf4-aa66289b8b95.md) · *ft*
@@ -160,10 +168,13 @@
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](e730749a-d959-4f39-a5b5-2b4c374a7c45.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](eff91fb0-1f8f-46e6-97b7-c84ae8115878.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](f2e86a62-c795-4377-90b7-6f8e2b38c218.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](f6bad5b2-6151-4919-b209-28704ce5565f.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](f8813297-d2bf-45ec-a45d-4f36fc7a385a.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](f9dd961a-7286-4ad4-aead-cb081d7d6774.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](feb23c9f-e9ef-40fc-9797-1e94da8ed2a4.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](ffcf481b-44eb-4651-aacd-bda87e7626b3.md) · *ft*
 - [UK government to overhaul ‘outdated’ home-selling process](d8a1edfa-5e9b-4193-839f-08e49ca04e5e.md) · *ft*
+- [FirstFT: Labour’s Andy Burnham wins crucial UK by-election](bd320278-b909-44ae-a5a4-dbc481592453.md) · *gillian-tett*
 - [SpaceX warns EU satellite plan risks undermining connectivity in Ukraine](0b012610-8132-4549-afd9-14bacd9db8cb.md) · *technology*
 - [Elon Musk’s SpaceX plots $20bn bond deal after record IPO](8b73b4ce-3855-4b89-9110-3d892567f28a.md) · *markets*
 - [EU set to remove barriers to banks’ cross-border capital flows](bec1c122-04d6-4eab-b69c-c33d874cfa5b.md) · *markets*

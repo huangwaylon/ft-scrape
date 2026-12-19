@@ -1,20 +1,25 @@
 # 2026-06-07
 
-44 articles · [June 2026](../README.md)
+49 articles · [June 2026](../README.md)
 
 - [Tokio Marine boss to use Berkshire deal for global growth drive](20449d8d-90e4-461c-b3de-f9f30fcd474d.md) · *ft*
+- [US weighs using Iranian assets to compensate Gulf allies for war damage](d19bd87f-2673-40e8-9216-8529d80b42aa.md) · *ft*
 - [We should be getting better at AI by now](9753a44c-bec8-4d89-bac6-3416713c3166.md) · *technology*
 - [Nato narrowly beats Russia-style enemy in cyber attack simulation](cda17cca-a651-41c5-9ac7-75dcde998c66.md) · *technology*
+- [Nine of our best recipes with peas](836db453-64de-4ef0-8910-4a69bb50e2d1.md) · *ft*
 - [The £450,000 degree: how English university fees for overseas students are surging](36e2896c-7813-4980-8222-9cda541df2d6.md) · *ft*
 - [Trump’s outbursts rattle Gulf allies](a25ad28c-f360-4331-a18e-f93b0da6c372.md) · *ft*
 - [Ferrari diehards debate whether buying its first EV is test of loyalty](d35e37ff-cb93-4ba1-8c04-63b9c071523e.md) · *ft*
 - [Will America’s evangelicals stick with Donald Trump?](875790ee-cfc7-4fd6-937d-615f7ce5ff1c.md) · *ft*
 - [Longest-serving CEO in Fortune 250: ‘You have to know your limits’](46359e73-3eea-47d5-891e-11a8291051c1.md) · *ft*
+- [Italian defence and engineering groups enjoy Gulf deal boost](e5d643df-8fca-4693-ad6b-19a16deb8a5f.md) · *ft*
 - [Everybody’s Talkin’ — the plaintive cover that outshone the original](19b36728-24fb-4349-9f5e-4cdd5ab68299.md) · *ft*
+- [Europe risks ‘mass unemployment’ without reform, warns ABB boss](c7d9e440-49a9-4254-bc18-748baa99c7d8.md) · *ft*
 - [Could Nigel Farage’s call for ‘rage’ cost Reform UK the Makerfield by-election?](ae2b7010-2630-497c-b358-eb97978e5c35.md) · *ft*
 - [We are optimising ourselves to death](42e5cdaa-005f-4a3b-ba0f-db443b2bad17.md) · *technology*
 - [Expensive oil is making electric vehicles look positively cheap](c1530777-a7fb-428e-8eb5-78d59c6908a7.md) · *lex*
 - [OpenAI plots biggest ChatGPT overhaul since launch](ca0f5f5e-fb9a-41a0-a2a9-0127e15b7db9.md) · *technology*
+- [British Airways chief says air fares will rise again if fuel costs stay high](1f5e1135-a45a-4c2d-bcb5-4894d0ff2770.md) · *ft*
 - [Britain’s questionable reliance on Palantir](e54519ad-9f88-45b3-a4e8-dd64cefceb8f.md) · *ft-view*
 - [US universities boost market risk as financial pressures mount](da7ce472-44d8-4b7e-8bed-c007df3e1b92.md) · *markets*
 - [Voters sour on Trump’s handling of inflation and grocery prices — FT poll](e8a0a845-c812-4158-ba1b-85613719f861.md) · *ft*

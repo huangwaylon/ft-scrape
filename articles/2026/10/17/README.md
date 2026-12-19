@@ -1,10 +1,12 @@
 # 2026-10-17
 
-34 articles · [October 2026](../README.md)
+49 articles · [October 2026](../README.md)
 
 - [Correction: Arsenal](1ff65dc2-5405-4326-ade1-35ac643f917d.md) · *ft*
 - [Letter: AI, not so much a research library as a dumpster dive](cf41fa6b-b08f-4364-ba9d-ab91890a5a7a.md) · *ft*
 - [Letter: Computers just don’t do ‘flashes of inspiration’](c49d9995-73cf-4bfc-8262-86de701cc8ba.md) · *ft*
+- [Letter: And something for my pint-sized companion . . .](1c470008-9213-4e64-bbf7-07c983aab7e1.md) · *ft*
+- [Letter: Children need more literary heroes like Archer](7f078bc1-620d-43fb-b9b7-bbd6c4a93015.md) · *ft*
 - [Letter: For the shy and retiring, the expectation gap matters](fa211137-fcaa-46db-b6d3-67e105d438c2.md) · *ft*
 - [Letter: Auroville, a harrowing tale](965fd1dc-0720-4029-b909-a3984f6362fb.md) · *ft*
 - [Letter: Producers of the best wines will hold their own in a downturn](a4fead79-a8f4-42f0-8d26-7cf65e29d1a9.md) · *ft*
@@ -17,10 +19,19 @@
 - [Restoring a Georgian home? Octogenarian Mary-Ann Robb is the OG](4c7081a6-9122-4044-82f7-da62c0316f2f.md) · *ft*
 - [Help — four letters that require attention](70a6dde8-de08-4cac-9ce9-825690dbe0c4.md) · *ft*
 - [How to create a tech-free zone in your home (without a family revolt)](72a21062-193b-4a63-8365-29e0b78d19dd.md) · *technology*
+- [Culture needs a champion. Will Andy Burnham step up?](b7c6e951-2ba3-4022-a5b5-648da2bfcd26.md) · *ft*
+- [How artists have imagined the end of civilisations](015b6852-b588-4080-9e40-fced3e871c9c.md) · *ft*
 - [An autumn adventure at a kasbah in the clouds](cd092bf2-2614-46cb-b024-7865ccc0a0cc.md) · *ft*
 - [‘It makes you feel like you’ve stumbled upon a gem’ — Jay Rayner reviews Miokuru, Soho](e566d5e6-624e-4d67-a666-5aa13d2a4bdc.md) · *ft*
+- [Composer Missy Mazzoli on breaking barriers at the Met: ‘Entertainment needs to not be a bad word’](1858c8af-2c36-49a2-b13c-a505d1d9ccf9.md) · *ft*
+- [The former Prince Andrew’s Bentley? No thanks](72019f72-6ff9-4b7c-8196-aaa1a1ee5f7c.md) · *ft*
+- [One weekend, 1,400 works — how much art can a person absorb?](b65205cf-2f95-432b-abc9-b98bc8b040ac.md) · *ft*
+- [Hong Kong’s wine boom, uncorked](0c3a4b7d-077c-427f-852a-163db6d84455.md) · *ft*
 - [The moral case for human music](2c21c250-d186-44e1-822c-f65436d213f4.md) · *technology*
+- [The summer that remade the Middle East](838428eb-9618-4590-841a-2fccf86fe71f.md) · *ft*
+- [Could you cut it as a commercial landlord?](3d786915-7f4e-4a46-bf65-7ddade744528.md) · *ft*
 - [‘Inflation will make people poor’: Airlines brace for years of pain](993940f2-c9a3-4e20-8c0a-f73d448f090d.md) · *ft*
+- [Roka co-founder Emma Katz: ‘If a bag doesn’t make your life easier, what’s the point?’](03eef824-51fd-43c1-b3ee-de5fc1b34698.md) · *ft*
 - [The monster El Niño putting AI to the test](60bffbe3-f7aa-4813-b657-a31087e7b116.md) · *ft*
 - [Activists highlight a Big Yellow warning sign for the London market](766f613b-7d0d-4f04-ae44-a8c827864932.md) · *lex*
 - [The dress rehearsal for an AI reckoning](3f982af9-3eec-476f-9d29-39145ac485c4.md) · *equities*
@@ -29,10 +40,14 @@
 - [UK dividend payments jump 14% in a year](169bbf6e-d0af-4c8d-afd0-2c561a58c855.md) · *equities*
 - [Margaret Hamilton, software engineer, 1936-2026](e3ecf86b-13a9-4f36-8c00-a99d60267e93.md) · *technology*
 - [Why have screens replaced socialising?](989c757d-29ba-46fd-82de-427b810a8649.md) · *technology*
+- [Transcript: Martin Wolf on the US midterms — Is American democracy safe?](7cca8110-da2d-4915-8f60-4adbddd83edd.md) · *martin-wolf*
 - [This earnings season, what CEOs say matters more than what they’ve done](f5388310-ea4b-47b5-ae9c-7aff01198422.md) · *lex*
+- [Houthis encircle new target in conflict with Saudi-backed forces](73329157-1277-42f5-802e-fc339415b5ce.md) · *ft*
+- [Formula 1 bets on Rwanda](19de89f6-c7b5-4dd7-b4d0-7ae29c6120a5.md) · *ft*
 - [Chart of the Week: The chip stock split](c5ed09fe-dc65-4f05-8c12-8f74f5dc7ccd.md) · *unhedged*
 - [Corporate donations flood US attorneys-general election races](f1ea9968-4f26-4f1c-a3c2-66ec090e3dcd.md) · *ft*
 - [BoE’s Bailey tells G30 they ‘have got to address’ AI agent concerns](3185b4cd-ab35-4efc-9d75-dcecc1631625.md) · *markets*
 - [Zelenskyy says Starlink speed limits are ‘planned operation’](e26723df-9076-416c-957a-7fa3bd00b4d7.md) · *technology*
 - [Israeli settlers attack European diplomats in the West Bank](35a08f82-6830-41fa-83ae-d3765f3970e0.md) · *ft*
 - [White House chaos overshadows Donald Trump’s midterms push](5712154e-13a1-4adc-8ff8-be744a9ffc1c.md) · *ft*
+- [Sunday Number 167: US Puzzle](c76aa691-244a-4a0e-a4e7-d263fb094b89.md) · *ft*

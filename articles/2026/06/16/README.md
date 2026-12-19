@@ -1,6 +1,6 @@
 # 2026-06-16
 
-115 articles · [June 2026](../README.md)
+119 articles · [June 2026](../README.md)
 
 - [UK to ban social media for under-16s](d62b6b2e-253a-4b1d-b859-5763f226a315.md) · *ft*
 - [How has India dealt with the economic hit from the Iran war?](ea7c0776-4604-49a5-a6a6-b9ccb8ba491f.md) · *ft*
@@ -27,6 +27,7 @@
 - [Best summer books of 2026: Environment, Science and Technology](4951332f-7ce0-4500-a297-542fc6668a17.md) · *ft*
 - [Hedge funds bet against European carmakers on Chinese competition fears](a1a4f63d-c244-4195-9b3c-8b8954edf640.md) · *markets*
 - [Speakers are turning the style up to 11](0f802565-b091-4f8a-9ead-1be97e3537ac.md) · *ft*
+- [Mina the Hollower is a retro game that feels utterly fresh](b904154a-f87a-4eab-826f-06e526a7ed08.md) · *technology*
 - [The world is more dangerous. Why is risk cheaper?](3cae57bd-c2d8-4ed5-87a8-644a27c86d93.md) · *markets*
 - [Europe’s Leading Patent Law Firms — 2026 ranking](76489703-44e6-458e-874a-0a4114405819.md) · *ft*
 - [Why is America’s capital of cheap retail becoming so expensive?](2f52edaf-51bf-461a-92a4-ae7362f8c2f6.md) · *ft*
@@ -77,6 +78,7 @@
 - [Best summer books of 2026: Literary non-fiction and Poetry](6921a7c4-4b63-4c49-8476-b6b20ea6b908.md) · *ft*
 - [EU lawmakers approve long-delayed US trade deal](2ff4bdef-e372-4f11-9af1-e84d4ac85392.md) · *ft*
 - [Bunzl can create enough excitement to rebut Elliott’s proposals](cec46054-64d0-4c04-9274-19b0bf218170.md) · *lex*
+- [Iran’s government thinks it has won the war](6f4f1dc3-14aa-4189-9408-178d8d64f97b.md) · *ft*
 - [The robust Eurozone economy](b8c37c5a-18cd-49e1-9b29-f461c865c55b.md) · *ft*
 - [EU resists banks’ plea for major overhaul of capital rules](6ebc366d-1a3d-4b61-8f57-5de1020098d9.md) · *markets*
 - [Ericsson chief to step down after stabilising scandal-hit group](7106edfb-6fb0-450e-86b2-7cccdca961d9.md) · *ft*
@@ -94,9 +96,11 @@
 - [Russian warship fires warning shots towards yacht in English Channel](ddbc8071-3d83-4c44-8ab4-13ac39e46636.md) · *ft*
 - [‘A referendum on oil and gas’: Britain’s other big by-election](2628752c-6ec4-4482-893c-7174c47875fd.md) · *markets*
 - [Toy Story 5 film review — a movie for screen-addicted kids or anxious parents?](ab555eaf-e3aa-4527-973a-143c56eaa8d1.md) · *ft*
+- [Russian dissident artist shot dead in Poland](acafe93a-516b-4dd6-8587-a1bd813804b9.md) · *ft*
 - [Whistleblower says JLR told him not to record alleged fire risks in Range Rover Evoque](b34a0ca7-031e-44ee-a6c1-92dd5e0cdf49.md) · *ft*
 - [The new German military question](dc3215da-9e16-4910-94b3-2885b89767c5.md) · *ft*
 - [Snap defies investor pressure with ‘Specs’ smart glasses launch](f0912c3f-a11d-4517-b61a-5d2f649d89bb.md) · *technology*
+- [Thyssenkrupp to spin off materials trading business](f6d08109-dfd7-4e6b-aa91-82f5943fcf55.md) · *ft*
 - [Adobe paints a vivid picture of investors’ software pessimism](b45b603b-675f-487d-972b-30d2a971fa41.md) · *lex*
 - [US and Europe discuss access to AI models after Anthropic dispute](5962a34a-9b0a-4aac-bea7-60419f2c28c9.md) · *technology*
 - [Russian saboteurs hired third operative for UK attacks](8fa39826-9537-4697-97d1-9d08f68639cb.md) · *ft*

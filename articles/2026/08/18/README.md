@@ -1,6 +1,6 @@
 # 2026-08-18
 
-61 articles · [August 2026](../README.md)
+68 articles · [August 2026](../README.md)
 
 - [BHP’s copper profits outstrip iron ore for first time](e432e2a8-70ff-4181-9b38-b7b180d6bb34.md) · *markets*
 - [Crisis as Europe faces unprecedented drought](41e86171-5378-4479-962f-1411573a368b.md) · *ft*
@@ -9,17 +9,21 @@
 - [Clarification: use of AI in the writing process](cbbf4893-acff-433d-8879-72f3cd8379e7.md) · *ft*
 - [Letter: How consultants ensure advice is worth paying for](1ef36c6b-0cd5-4a16-9c39-32f2b3e57b68.md) · *ft*
 - [Letter: UK should not surrender the Parthenon Marbles](ae412140-aab1-4853-9f0c-8a124995efed.md) · *ft*
+- [Letter: Cat flap comeback](8f4c66bb-e35a-4f51-81b6-6966f762b5a1.md) · *ft*
 - [Letter: Leisure time — we differ so much from the ancients](73744d63-fae5-4718-bb85-9e93f31dd778.md) · *ft*
 - [Letter: Central bank gold repatriation has its own logic](1f91521d-b318-4a15-9670-d20338de4d2c.md) · *ft*
 - [‘Not worth the squeeze’: global private equity makes zero deals in China](55cb2786-c7ef-438e-8830-c3dc2c1452ce.md) · *markets*
 - [Apple’s $100bn services business starts to feel the cost of antitrust attacks](e5533f32-e4c2-4ce1-9d2e-a831e96546b4.md) · *markets*
 - [Big Pharma warns Germany’s attempts to curb drug prices will backfire](8891d59f-f4e0-4f81-bfae-b686cd1c4d98.md) · *ft*
+- [Nigella Lawson: the beauty favourites that simplify life](91bf5cf2-a1dc-4376-a7ec-6b0a3f72a017.md) · *ft*
 - [The German far right’s Maga problem](f12c330e-bed7-4f9d-9b37-c301ffd78b03.md) · *ft*
 - [10 of the best health and fitness trackers](012d02da-e077-4904-ac34-f280f7af1154.md) · *technology*
+- [The mansion block converts seduced by the joys of ‘lateral living’](975703b3-c52e-4e22-9599-027c0a9a6904.md) · *ft*
 - [EU defence executives are no longer as safe as they were](3ed7fb42-2402-4439-a76d-081d9c084c64.md) · *ft*
 - [Short sellers reap $2bn profit as modular nuclear reactor stocks tumble](a2f0e0f8-9350-4124-af77-62219e77e777.md) · *equities*
 - [Libya seeks up to $40bn to develop oil resources](71541304-d965-415d-82a3-387775cdb773.md) · *markets*
 - [Counterfeiting claims threaten to take the shine off Shein](7b319af2-ed25-4d0b-8754-a613a8ab19e8.md) · *lex*
+- [Europe still needs forward guidance — but not as a straitjacket](770c003e-17bc-4bf5-8f5a-3f45a4f15c36.md) · *ft*
 - [AI hasn’t gone rogue. It’s worse than that](a9947be4-5c0c-47ee-acae-a2aeaf01a0a0.md) · *technology*
 - [Anthony Hopkins turns composer with the cinematic album Life Is a Dream](806f1704-0150-4c05-ba59-442898e21a66.md) · *ft*
 - [Trump ballroom official held quiet Kremlin talks](d88a8878-425d-4225-bda4-576c6c42734e.md) · *ft*
@@ -27,6 +31,7 @@
 - [Burger King is taking a bite out of McDonald’s lunch](03c8edc6-92ee-4eb9-a83a-441e839a6317.md) · *lex*
 - [The difficult truth about Jason Arday](5f927594-03a1-4652-8189-2aa7a19dcec4.md) · *ft*
 - [Top UK civil servant received record £500,000 payout after Starmer sacking](6913fe7f-3ad8-47e6-8310-7caba5f5d58c.md) · *ft*
+- [Andy Burnham faces EU clash over youth scheme as summit looms](748b1e8c-63f4-4eca-8103-d9d148cac00c.md) · *ft*
 - [UK examines economic hit from loss of access to frontier AI models](418e0159-d2d1-4432-a7b3-de0cc446ef08.md) · *technology*
 - [Donald Trump’s cuts to South Korean military drills stir doubts about US resolve in Asia](1d713822-e68f-4476-be94-ffab3418bfe4.md) · *ft*
 - [Transcript: Airlines in stand-off over cutting ticket prices](37d214b8-94f9-4446-8dac-d8803ca573d8.md) · *ft*
@@ -43,6 +48,7 @@
 - [AI phobia is America’s new consensus](7d5f7e30-88de-4dcb-9fd5-f41a4ff03804.md) · *technology*
 - [OpenAI limits teens to dedicated version of ChatGPT promising more safeguards](9eccad94-56f5-4adf-aa61-c39e2e542226.md) · *technology*
 - [Buried review — Michael Sheen turns investigative journalist in gripping story of toxic waste in Wales](abe01bc0-e966-4b4a-89c3-18d36ef16462.md) · *ft*
+- [Life of M by Rachel Cusk — ‘no cruelty, no book’](7ac19d23-38c8-4e38-8f6a-e21000fac5a0.md) · *ft*
 - [Forget the bond rout, fund managers are in party mode](e57f1e66-578e-42c9-8e59-37fe05067032.md) · *alphaville*
 - [Klarna overhauls leadership as it targets US banking licence](811850d2-01c9-4ea5-8af8-86b22c41a284.md) · *markets*
 - [Here’s Apollo’s big First Brands short presentation](01165fdb-4957-45de-b612-85fac4836220.md) · *alphaville*
@@ -57,6 +63,7 @@
 - [Does the market know anything about oil?](447561a2-1158-4b35-9a89-711b24bb7c80.md) · *markets*
 - [Transcript: Does the market know anything about oil?](d5ef26d5-61ac-4c92-95d5-5d911fd4d805.md) · *ft*
 - [Ukraine’s ousted defence minister calls for wartime election](7bf79169-f84f-44a2-b64d-c1a3d1fb7d08.md) · *ft*
+- [Andy Burnham launches pandemic-style drive to cut rough sleeping](bd7cbd29-0d75-40c3-be6b-20915ca62161.md) · *ft*
 - [OpenAI says it will expand monitoring of model testing after hacking incident](556e36dd-24b0-4601-bbbb-1ee5ba86eb2c.md) · *technology*
 - [UAE suspends trade with Iran after saying it fired missiles at Gulf state](8dbbeb9a-290a-4edd-b731-44ce3e31ecf5.md) · *ft*
 - [Mark Walter sought loan from Apollo backed by Lakers stake](59c06284-d1fd-4223-8e70-e68956b219da.md) · *markets*

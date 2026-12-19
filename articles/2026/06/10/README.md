@@ -1,6 +1,6 @@
 # 2026-06-10
 
-98 articles · [June 2026](../README.md)
+102 articles · [June 2026](../README.md)
 
 - [Steve Hilton advances to general election for California governor](dd6f47d6-e109-408a-b4ab-e9a92a42e3ce.md) · *ft*
 - [Graham Platner wins Maine Democratic primary for US Senate seat](84411081-50f6-4270-bb39-cb0e85941213.md) · *ft*
@@ -18,6 +18,7 @@
 - [How SpaceX’s IPO ambitions ride on Starship’s path to Mars](03a05a0c-e581-4161-a11a-daf425fe9766.md) · *markets*
 - [Warburg Pincus and KKR tap buyers for UK broadband businesses](b5ded4ec-fcfc-434b-a05d-adb6ea6714a8.md) · *markets*
 - [Jenny Holzer found fame for her subversive slogans — now she’s turning FBI files into art](d445424c-c41f-462c-91c9-3ea5ed918634.md) · *ft*
+- [How to deal with a nightmare diner](95138a26-f57f-484c-8d72-6ef15f0c0ac1.md) · *ft*
 - [Who owns my name after I sell my business?](6eb00c5a-abdf-466d-a293-1a62907da12d.md) · *ft*
 - [The plague of rodents terrorising Gaza](b0255c34-bd58-4c08-9d32-41c857e11f01.md) · *ft*
 - [How did air conditioning become a heated debate?](c5b93045-6d21-44ee-bb74-9c5db2ef2f6e.md) · *ft*
@@ -26,6 +27,7 @@
 - [Investment platforms warn over tougher HMRC rules on Isa compliance](11a0db05-7139-4b70-9ed9-eca0f5c78de0.md) · *ft*
 - [Recipe: An (almost) no-equipment-needed fresh pasta](1a0ec956-ca95-4a8a-bd2c-990a538a398b.md) · *ft*
 - [Simon Kuper’s World Cup: Who will win?](1e62563f-1b89-41fb-b174-5b6a5e5b16fe.md) · *ft*
+- [‘It just fell off him’: Parents turn to private clinics for children’s weight loss jabs](287682c8-3158-4d5e-b53d-6d65fced32a7.md) · *ft*
 - [The Fed might yet again take the punch bowl away](7cac5b2f-d0ba-4f6e-ac85-6c54afa14aed.md) · *equities*
 - [‘You can’t fly planes that are empty’: Airlines draw up cuts for ‘ugly’ winter](04428e9b-ed85-4619-b9c7-6b0d15379a1c.md) · *ft*
 - [Thames Water to pay £749mn under creditor takeover deal](eee3a0f6-fe8d-4bdd-ac85-fe36fa9409db.md) · *ft*
@@ -57,6 +59,7 @@
 - [Workspace to raise rents as it seeks to fend off Boaz Weinstein](6ac6be84-c3cb-4d89-9d24-a7470980a11a.md) · *ft*
 - [Barry Diller says MGM’s physical assets are more valuable in AI age](121bd067-294f-4c01-bd51-8360b7a420a6.md) · *ft*
 - [What does your slogan cap say about you?](5d4ddca1-fbc3-449b-a7ae-aaa9be36d9ca.md) · *ft*
+- [Bank of Japan governor Kazuo Ueda hospitalised](dab00437-0375-4d78-b6d2-9e15ad3e9aa3.md) · *ft*
 - [Germany seeks to lead fighter jet project after ditching France](9d565c4a-e5e1-4907-a3c7-1eb202046479.md) · *ft*
 - [How tin went from baked beans to AI gravy train](2b3d622b-49be-4a63-a3f6-4cc234d35221.md) · *markets*
 - [Climate reporting is still a thing for US companies](84dc6b4c-cee1-454d-bbab-8fd2032293c6.md) · *ft*
@@ -82,6 +85,7 @@
 - [AI and the productivity paradox](b4b60d00-2e8c-4db0-b3ed-9988dc0eeb5c.md) · *technology*
 - [How architecture helped to topple Viktor Orbán](5f7d1905-1907-4bf3-a45f-c45aa9618697.md) · *ft*
 - [Historic Merseyside shipyard bought ahead of planned Royal Navy refresh](12ba5e8c-e180-4f13-a49c-7c50ade58cdc.md) · *ft*
+- [The Man Who Stole The Gods — how a British art dealer looted Cambodia’s treasures](fd188587-bdbf-47c0-929a-baf6cbda55f0.md) · *ft*
 - [Trump’s AI fund idea is good politics, but bad economics](48efae8b-39e2-48a3-9424-dcf5bab39eef.md) · *ft-view*
 - [Mike Ashley’s Frasers offers to buy Hugo Boss in €2.7bn deal](4c29a1af-edd8-4dc4-8cbd-eaaf3d167346.md) · *ft*
 - [Seven charged after Hong Kong fire that killed 168 people](f631989c-8f7c-4ea3-b219-a86c97db8351.md) · *ft*

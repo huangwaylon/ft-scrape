@@ -1,6 +1,6 @@
 # 2026-06-25
 
-123 articles · [June 2026](../README.md)
+127 articles · [June 2026](../README.md)
 
 - [A decade has passed since the UK left the EU](b0ab087b-bf27-497c-ba1f-737a23e9eb0b.md) · *ft*
 - [Letter: Shared ownership is the key to future AI security](9a997392-922b-497a-b2cd-a0142a3744b6.md) · *ft*
@@ -10,10 +10,12 @@
 - [Robot nation: China’s bid to beat its demographic decline](c8731833-10ca-4a12-bfe4-8ebb2584ec68.md) · *technology*
 - [Venezuelan earthquakes leave hundreds dead and injured](4eb25cfb-1b1e-4f9d-9562-3f8a3b9078c1.md) · *ft*
 - [Oil price back at prewar levels as Gulf flows pick up](7a05c821-491f-41a7-8d03-53183fbbb719.md) · *markets*
+- [America's waning power](d737387a-2e38-4f9f-a116-06e8dd78bafc.md) · *ft*
 - [European defence stocks face uncertainty](f14d7a93-5e04-47c9-966d-d06f1119e58b.md) · *ft*
 - [Postcard from Suffolk: fleeing the city in a ‘wooden Airstream’](0d8eebf9-8fed-440e-b0e9-69edb11da551.md) · *ft*
 - [The profits boom is a mixed blessing](7ff4ed69-015f-43a1-8fc8-9acf346104b5.md) · *markets*
 - [Hot property: five homes for sale in Marrakech, Morocco](9e75fc4a-80f5-414b-90ad-08bdb06ba2dd.md) · *ft*
+- [Tesco Mobile explores getting back into broadband](06edffa7-becf-459d-b655-488b7100ef09.md) · *ft*
 - [Stalled subsea cable projects threaten Middle East digital ambitions](5e6ce736-3a48-406a-933a-ed215370bd16.md) · *ft*
 - [Snow polo, honeypots and private jets: banks race to woo the wealthy](c26848d1-c0be-45ab-af8c-f9fba6c91558.md) · *ft*
 - [The Nord Stream Conspiracy — a murky space between peace and state-on-state conflict](aa87c45e-89ef-4347-a565-33bbc93c8cea.md) · *ft*
@@ -63,8 +65,10 @@
 - [Trump’s culture wars are a goal down](32c29833-632a-423f-9e76-6f34dd9a6bb0.md) · *ft*
 - [How much compute does the world really need?](a5475746-510b-4b3f-8039-3fea1fb7c207.md) · *technology*
 - [German group Merck to buy Bio-Techne in $11.3bn deal](4d5030cb-a61e-4d15-a5b5-c4c7c6bca471.md) · *ft*
+- [Sanae Takaichi sets out Japan’s largest-ever investment roadmap](2acfbdf5-d86b-46be-89d4-6d0cc5756ed3.md) · *ft*
 - [Market gloom reduces number of homes facing ‘mansion tax’ in England](dfac46da-91b3-45e2-8209-997071de6aae.md) · *ft*
 - [Robots are coming to the oil patch](01a72e2e-8620-44a3-85ce-7aa3b22495b3.md) · *markets*
+- [The End of Everything by M John Harrison — a dark vision of Britain’s decline](270700cc-0fa8-45dc-8a3d-708f2ce11cbe.md) · *ft*
 - [Supergirl film review — gutsy heroine gets a James Gunn makeover](5edd7c9d-631d-4fee-bcf7-9f5e7c1a1c72.md) · *ft*
 - [Donald Trump — EV salesman extraordinaire](60d81e0e-64bd-40fe-bbf4-e8ecc38a418d.md) · *alphaville*
 - [Andy Burnham’s Ed Miliband test](b8468ccb-8acf-436f-819f-4d560c193151.md) · *ft*

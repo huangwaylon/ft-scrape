@@ -1,10 +1,11 @@
 # 2026-06-19
 
-120 articles · [June 2026](../README.md)
+122 articles · [June 2026](../README.md)
 
 - [Trump signs peace agreement with Iran](13e56ba1-897d-4bf6-b7a4-cf133309f170.md) · *ft*
 - [Correction: Widows and financial advisers](1f84d9a9-6451-466c-8d81-624bfcdb9085.md) · *ft*
 - [Letter: Lessons learnt from Revolut’s Irish success](e4fa226a-0601-4c48-9cd0-ad2b02347be3.md) · *ft*
+- [Letter: Argentina’s AI fix widens the gap it is meant to close](61c9a5f9-0c81-4710-ac67-41a7d692ee23.md) · *ft*
 - [Letter: An emotional rollercoaster this voter wants to avoid](5a1ae93c-2bf8-4a0e-87a7-cd33bbd92c88.md) · *martin-wolf*
 - [Letter: Brexit — 10 years on](19dbf489-a469-45ff-8cd6-ba92a0fe5fde.md) · *martin-wolf*
 - [Letter: China’s push west is visual storytelling at its best](23417228-6aa0-45a1-8c38-15636e6ed226.md) · *ft*
@@ -13,6 +14,7 @@
 - [Letter: Governments face a huge risk if Anthropic gets hacked](3f0e0d0c-8a7f-42ab-b28c-06c74eff2183.md) · *ft*
 - [MSCI flags investability concerns in Indonesia over transparency](177aab18-c0d4-4219-8279-0c5a355f946b.md) · *ft*
 - [India’s late monsoon has economists, investors and farmers worried](7adf060d-f859-4222-94f4-d95b177c33bb.md) · *ft*
+- [EU delays trade confrontation with China](e220372c-b20e-418e-9f02-29a5aa269702.md) · *ft*
 - [US launches trade investigation into Germany’s spending on new medicines](ef3e7973-aa6f-454b-8a77-ae48de18aa34.md) · *ft*
 - [Xi Jinping wants China to boost demand. Why isn’t it working?](7db72916-3f9f-42c6-bd28-b5c7f51ed573.md) · *ft*
 - [A complicated World Cup for Iran’s diaspora](3659e87a-e5ef-41b8-bddb-b67ff6185f99.md) · *ft*

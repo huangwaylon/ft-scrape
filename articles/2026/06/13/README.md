@@ -1,6 +1,6 @@
 # 2026-06-13
 
-46 articles · [June 2026](../README.md)
+48 articles · [June 2026](../README.md)
 
 - [AI riches turn Samsung factory town into luxury hotspot](52cdae7d-5553-4b8b-9fd7-90c167e9c1a4.md) · *technology*
 - [Anthropic suspends latest AI models after US blocks access to foreigners](2a27300a-b90d-4649-8c09-f7e7cd426dbb.md) · *technology*
@@ -8,6 +8,7 @@
 - [US kills leader of Venezuelan Tren de Aragua gang in air strike](298a1431-dc3e-4cbc-aa6f-769e54541b60.md) · *ft*
 - [What exactly is a masculine floral?](53ad5e43-6534-4a9d-9590-4cde80062f7c.md) · *ft*
 - [The concrete sanctuary at Europe’s furthest fringe](97b19a58-88e1-4b43-82a1-3e57013c8ebf.md) · *ft*
+- [Battery recycling boom exposes millions of schoolchildren to lead](19beeed4-8c99-4de3-a163-9301210634ad.md) · *ft*
 - [Nina Hamnett – art’s unsung ‘Queen of Bohemia’](5b919869-bd0a-4514-b5ec-43fc36129bbc.md) · *ft*
 - [HTSI editor’s letter: New York, we love you](875cdec8-24d4-49cd-95f8-1f6612455c1b.md) · *ft*
 - [To bet or not to bet: the corporate prediction market predicament](044dad05-f0d3-42b3-b404-8ee20451f033.md) · *markets*
@@ -38,6 +39,7 @@
 - [How to tame the inflation python](01c5ea35-a0fa-469f-b8bb-356d98c05fb0.md) · *ft*
 - [Nigel Farage scales back press events amid scrutiny over £5mn gift from crypto investor](2678649b-e8c1-4bc4-bb76-b9b6cfe5bd61.md) · *ft*
 - [Frasers is better at making headlines than creating shareholder value](02ba251d-a538-427f-b2e5-65d78b56e56f.md) · *lex*
+- [The consequences of online race hatred are playing out on Belfast’s streets](84a03704-0d96-4176-8d09-e5f58fb4e78d.md) · *ft*
 - [Goldman and JPMorgan ease office working rules to counter World Cup disruption](d2afe6bb-9c02-4893-a246-b63d6ae724f6.md) · *ft*
 - [The sweet smell of World Cup dollars](26b2153c-7ad3-4e95-a230-e627b6ff4581.md) · *ft*
 - [Chart of the Week: US headline inflation matters to consumers](20509c5d-e995-4670-83f5-d3d705671ee1.md) · *unhedged*

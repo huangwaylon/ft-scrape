@@ -1,6 +1,6 @@
 # 2026-05-28
 
-102 articles · [May 2026](../README.md)
+105 articles · [May 2026](../README.md)
 
 - [Nvidia chief Jensen Huang to join board at prestigious Beijing university](1c567fe9-6df9-4313-902c-c8c65782c19e.md) · *technology*
 - [Record heat for May](ca0a674a-e934-40b5-bbe5-b67f78e84c0b.md) · *ft*
@@ -37,6 +37,7 @@
 - [Anger and suspicion as Ebola spreads through eastern DR Congo](24b6d503-47ac-4c2c-9ebf-c87d94e5d647.md) · *ft*
 - [Kirkland & Ellis to spend $500mn building its own AI technology](1825bb59-7b28-460d-b009-ee3cea5dbac3.md) · *technology*
 - [Tank maker KNDS vows to guard against political meddling as it readies IPO](af3b6445-8731-42cb-95c6-9137770bbc4d.md) · *ft*
+- [UK would block Indian billionaire raising BT stake](d6407b44-0330-4368-a264-23aea52d5bb9.md) · *ft*
 - [EU to broaden import quotas and tariffs against China](e28fe696-ac30-4543-a105-febc82789f87.md) · *ft*
 - [Chip stocks race towards biggest gains since dotcom era on AI demand](48cdf575-5509-4b50-a54d-1b767e41be47.md) · *equities*
 - [Exxon fracks its blue state exit](3c9d2424-bd71-4190-98d4-db32f6626ef4.md) · *markets*
@@ -62,6 +63,7 @@
 - [Iraq faces summer blackouts](f121e88a-46c7-42e2-a19e-82f5f3df53ac.md) · *markets*
 - [Colombia’s erratic leader refuses to be a lame duck](d7b898c9-85bc-413e-9738-fb0533145019.md) · *ft*
 - [EU fines China’s Temu €200mn for failing to prevent sale of illegal goods](5beb72de-4c60-4f43-89c6-f36f5d7d5e05.md) · *technology*
+- [Temperatures likely to breach record levels over next five years, WMO says](a6e3dd61-3877-44f7-9e43-51922bbfc9a3.md) · *ft*
 - [Farage is facing his own menace on the right](73126c30-8fd1-414a-afa4-9a8b87a3080a.md) · *ft*
 - [Israel attacks Beirut in new wave of bombing](f62d983b-b82c-46a4-9d13-b3a8a568ae17.md) · *ft*
 - [Land — Maggie O’Farrell’s ambitious novel of family, Ireland and empire](c6cc5145-0fea-4590-8ccc-0a7d750707c8.md) · *ft*
@@ -76,6 +78,7 @@
 - [Ousted BP chair Albert Manifold clashed with company secretary before removal](646c2cbb-dbe4-45a3-a650-2c372a8328f4.md) · *markets*
 - [Why you should enter the FT’s new stock picking game](f46e8fd5-aa43-4357-8331-95a698c4ea61.md) · *markets*
 - [Billionaire Tilman Fertitta to buy Caesars Entertainment in $17.6bn deal](86b4d885-0bba-4547-832b-bb2481f3cae9.md) · *ft*
+- [Court rules against Marc Rowan in Hamptons lobster shack dispute](176ae252-a8e2-46ff-b419-ecb51c12cf8e.md) · *ft*
 - [Why Democrats are feeling optimistic after Ken Paxton’s Senate primary victory](7bd79ade-26a6-4064-a93d-c4a327847b24.md) · *ft*
 - [The Pope disrupts Silicon Valley](e98d7451-19ee-472e-9b92-8938eab0e205.md) · *technology*
 - [US core PCE inflation continues to rise](ff56da96-fb1b-4924-9c44-b5442c531022.md) · *ft*

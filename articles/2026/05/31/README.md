@@ -1,6 +1,6 @@
 # 2026-05-31
 
-38 articles · [May 2026](../README.md)
+40 articles · [May 2026](../README.md)
 
 - [Jes Staley to appear before Congress over ties to Jeffrey Epstein](376237d6-64ca-4804-90c5-2f83d78ed288.md) · *ft*
 - [India’s ‘city of glass’ under pressure as Gulf crisis chokes off energy](54e7ad62-03ab-4c55-9f22-1102539b415f.md) · *markets*
@@ -17,6 +17,7 @@
 - [There can only be one President Donald Trump, forever](ca3d9345-7f22-42f6-897d-d4b3f31acff7.md) · *ft*
 - [Zack Polanski’s journey from Liberal Democrat convert to Green leader](2c3ade6d-f6f9-472a-a18d-6e0bb294495e.md) · *ft*
 - [Defence group CSG still pursuing stake in Franco-German tank maker](6acd5ae9-79aa-4fbc-a67d-a0cc08ed00d6.md) · *ft*
+- [Sandoz warns cheap Chinese imports threaten Europe’s antibiotic supply](6b74ddb9-319b-4293-a9d7-0effb17a4485.md) · *ft*
 - [South Africa’s anti-migrant rallies trigger repatriations](5e53c766-668d-4c9b-a921-d15702450661.md) · *ft*
 - [More than half of shadow fleet oil tankers pose environmental disaster risk](70da79bb-6efa-42ae-bd68-0071495dda29.md) · *markets*
 - [Ferrari’s Luce is a free option on a whole new market](ffcf1632-ebac-48e7-b38d-31135c88ad20.md) · *lex*
@@ -37,6 +38,7 @@
 - [Brussels officials head east with tour of Balkan capitals](f6874fec-9209-4d1c-a285-e58cc3dea1a6.md) · *ft*
 - [Fed and BoE signal little desire to change monetary policy](93b294e7-a992-47d7-aedc-a786740ca315.md) · *ft*
 - [FirstFT: Nvidia targets consumer PC market](4aa774b7-273b-4380-81ba-8e0508239b6a.md) · *technology*
+- [School IB psychology class: How fashion veered back into idealising skinniness](9eea12d7-c62e-448d-ab1e-0cd8d5e300ae.md) · *ft*
 - [Berkshire buys homebuilder Taylor Morrison for $8.5bn in Abel’s first big deal](ee4b5e6a-3027-4cd1-aa0f-5d9365418cbd.md) · *ft*
 - [School politics class: Polarisation and partisan redistricting in the US](6f99e401-d8c7-4024-8c08-7b5039e4b5c7.md) · *ft*
 - [FT Crossword: Number 18,388](f8b48c55-2643-4f62-9f35-f4e4dcacbce4.md) · *ft*

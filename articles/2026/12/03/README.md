@@ -1,13 +1,24 @@
 # 2026-12-03
 
-30 articles · [December 2026](../README.md)
+80 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,548](29c066d0-16bd-483d-91c4-7df92fa6153c.md) · *ft*
+- [Letter: What career changers bring to the cyber skills pipeline](d41348f7-54d9-4bb1-958e-aacadb617c73.md) · *ft*
 - [US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’](cb35c556-53fa-435b-84d5-47ec585088a0.md) · *technology*
+- [Vietnam races to secure US trade deal](9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4.md) · *ft*
+- [How long can the Ukraine war continue?](15b6e8ad-ab7b-41ed-b162-de10e1f1a50b.md) · *ft*
+- [The five rules of the office Christmas lunch](86bff1b0-25b7-42a6-a434-7beeba7571b5.md) · *ft*
 - [Shipowners use complex methods to evade Iranian threats](cf799476-1678-4af3-a8a5-6c8cedb4cf0a.md) · *markets*
 - [Your stodgy bond fund may be turning into a bet on AI](2ddc0b7e-0436-40ec-9e13-9321e772796d.md) · *markets*
+- [The unlikely policemen of Wall Street’s new money machine](4d20786d-bfb1-44fc-9b18-14f26e454ad6.md) · *ft*
 - [A Belgian start-up is now Europe’s most valuable private cyber firm](c1f4a6d0-dbee-499f-9126-4532ee97cdf8.md) · *technology*
+- [Bob Woodward puts himself on the record](fd5a3011-6eed-44a1-b8c1-60f8319cf754.md) · *ft*
+- [Levy on property developers named Britain’s wordiest tax](c023eb49-9d6c-4d11-b907-fb72c5776770.md) · *ft*
+- [US biotechs break with Big Pharma to back Trump curbs on China investment](4773cec0-58ed-45bf-b656-30a035578ff1.md) · *ft*
+- [‘A wonderful challenge’: Warren Buffett’s family foundations face $8bn annual giveaway](321a1120-a3ec-43b1-8ab6-805f7711237b.md) · *ft*
 - [Arm CEO clinches pay deal worth hundreds of millions of dollars after Nvidia overtures](ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e.md) · *technology*
 - [UK pension funds’ exposure to British stocks falls to record low](251f1ff0-80f6-4953-9df7-26c6862820c2.md) · *equities*
+- [Transcript: How long can the Ukraine war continue?](eb747909-7e31-4db5-90ac-0a11f73a6e25.md) · *ft*
 - [China plans rules to stop people falling for robots](cf496c43-e354-4373-90fe-d6fe23f6467b.md) · *technology*
 - [FTAV’s further reading](0ecb2702-85f4-4522-9087-1e49c9f94167.md) · *alphaville*
 - [Compare international economic statistics at your peril](e76e1a7e-42e3-486a-8f61-50f588765264.md) · *alphaville*
@@ -16,19 +27,58 @@
 - [Chinese robots miss Humanoids Summit, Jensen grilled](206b1ddc-79a2-4788-b77b-2056b272c97b.md) · *technology*
 - [All-night stock trading is here, but it won’t make investors richer](e31ee12f-d5b0-4152-9021-460a759ff8c4.md) · *equities*
 - [Bitcoin tumbles as NSA warning sparks crypto security fears](7a7b7097-f413-4f35-9a29-b0aaf9d6e015.md) · *markets*
+- [Israeli opposition party at odds over plan to oust Benjamin Netanyahu](621f35b6-3d47-4836-83d7-fb3abf1440d6.md) · *ft*
+- [The eight greatest gems of 2026](c252a454-8372-4224-a038-4f36474f00a2.md) · *ft*
+- [It ain’t easy being a European social democrat](fb10e933-770c-4397-b086-2d0b47e04bce.md) · *ft*
 - [Russia strikes Kyiv shopping centre](61b954f1-fa46-4799-b941-664284e127de.md) · *technology*
+- [Deck the halls with boughs of Brussels](d5bdf5ed-ff4f-4cb9-8ccf-6d80cbc8d866.md) · *ft*
 - [How much of US power demand is actually real?](e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2.md) · *markets*
+- [Head of Britain’s electricity system operator forced out after grid strains](0d5550fd-5215-46ca-9919-bd34e180c5c9.md) · *ft*
 - [The AI dilemma: should I speed or should I slow?](5446ea55-b028-4ce4-b1c6-67fc35aa2b1c.md) · *technology*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](05bd5ab7-de0f-402b-950a-d073ebb81709.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](081fe7b0-696f-404a-a235-ab48501a50b8.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](149e0d4a-77ba-4c03-9e60-3c7520deb09b.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](1842eab0-c435-4021-b56d-456095b46608.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](20131a9b-0658-4e39-8db7-7a1e4e5315e6.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](25cd7446-8575-491f-8ff7-a0760a6eac12.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](2cc67d3e-2cc1-4883-b823-6f7d0f0b6790.md) · *ft*
 - [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](39746b8b-96cf-46d9-8df5-23f3581522ce.md) · *technology*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](5d4ced80-b19b-4d5f-b831-e3f0eba87f63.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](6004c790-a048-4930-82bb-ca4998aad108.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](61eea400-5fcf-413e-876b-795f1827e4f7.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](637f71d7-9517-4734-9eec-5dbd3a2aaf8e.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](64e3a77f-ba30-4694-8958-b54c98653a1b.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](659438db-df8a-49fb-82d2-8c577440c45f.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](6867ba7f-646e-476c-ab8e-1d28c6d2d1f1.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](740aed90-bd22-4cc5-94db-1b2d04a7322a.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](79c28ea9-34ec-40db-aec3-5799ee7db20a.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](7be72a74-3c86-443d-9511-73b21c062fbc.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](94508019-7c39-46c2-85dc-efabc111757a.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](a17bb9c1-6332-4826-b21b-54aa844cd439.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](b69988b2-ad28-44b2-9c31-0e5a946967b4.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](c3f8cc26-8ec4-4735-9972-d6931a883a0c.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](d7163762-d05f-4824-9002-05c3a1646727.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](e0d85714-c313-4d7a-98ef-6e2ff8120445.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](fb123120-c0b2-4c25-833e-9ab38e6e2f3d.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](fb9d7586-7a8c-45cb-9acd-fa54a452babe.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](fdab2435-058b-4de2-90f9-a0eac926551e.md) · *ft*
+- [Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing](feefec91-3578-4a52-8508-b58350f2fad4.md) · *ft*
 - [The AI Shift: Can AI ask good questions?](965076ed-78e9-4ea7-94c6-652ad029d9bd.md) · *technology*
 - [French government bonds rally on David Lisnard polling surge](049e215d-8e78-48dd-80e4-b99c46525a50.md) · *markets*
 - [Nick Train’s investment trust delivers worst annual performance in 26 years](5c37da83-4d89-42eb-a434-1697a71f0a17.md) · *equities*
 - [AI job cuts in tech sector are a signal of what is to come](8ace2f9b-412f-4174-9b96-1bbe0988b561.md) · *technology*
 - [BP earmarks $6bn for outstanding Deepwater Horizon claims](6d63978d-d57e-4a5b-b154-3ffd97f4dc40.md) · *markets*
 - [Baseball billionaires want players to do as they say, not as they do](77657cf5-882f-4368-aba7-41a4fb463b1d.md) · *lex*
+- [The Absent Woman — the life of ‘inspired gossip’ Janet Malcolm](0ecaf957-c00b-4fac-9a74-bf962627792c.md) · *ft*
+- [Jared Kushner sues book publisher over alleged billions in Gulf payments](29f19c4f-146f-4709-ab6e-8002a5ff04a9.md) · *ft*
+- [Russia escalates rhetoric over Kaliningrad](3b1d5269-2ed6-452b-9945-f52a70ff1828.md) · *ft*
 - [Banks brace for multibillion-dollar bill to accelerate cyber security overhaul](be0d5e23-34eb-475b-aa24-fe9092d4145b.md) · *technology*
 - [Kim Jong Un’s cynical but skilful game](1226e004-32a7-4a05-ad14-1c5134eb124c.md) · *ft-view*
+- [Syrian navy chief and military officers killed in Saudi Arabia](548b7671-c538-45f9-b4c2-95eddf118b21.md) · *ft*
 - [Jensen Huang hammered by senators over AI chip smuggling and national security](e0407c02-32b8-4974-9b20-6172fe6587a3.md) · *technology*
 - [OpenAI and Anthropic disclosures triggered US encryption warning](319cf763-44ce-4597-bfd6-518d73038f39.md) · *technology*
+- [Trump nominee to oversee Radio Free Europe omitted from Senate list](c43f9b9c-c27f-459c-87db-a5f30fafec4a.md) · *ft*
 - [Warren Buffett: Great guy or PR genius?](0d49efac-756e-455a-a6cc-fa7eaa71932f.md) · *markets*
+- [Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients](5ed28c33-543a-4c44-b54a-e1da04dbe1b4.md) · *ft*
 - [And the Oscar goes to: YouTube. For a lot less than Disney used to pay](df8c250a-769e-49da-8363-a0224258cfb8.md) · *technology*
+- [FirstFT: Crypto crash](534aa99e-3d52-42d8-87fc-4d8a69a40b9e.md) · *gillian-tett* (technology)

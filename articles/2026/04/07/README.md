@@ -1,6 +1,6 @@
 # 2026-04-07
 
-88 articles · [April 2026](../README.md)
+90 articles · [April 2026](../README.md)
 
 - [Trump swearily threatens Iran infrastructure](b3f8ef97-5d28-40cb-99b7-586570657d39.md) · *ft*
 - [Letter: Tracing the origins of Jobs’ obsession with quality](db319e25-afbe-4057-94fc-0aa9aea5a0fb.md) · *ft*
@@ -38,6 +38,7 @@
 - [Jamie Dimon angers private credit rivals . . . again](e04b651a-291c-4924-9636-7cad75c52c5c.md) · *markets*
 - [Artemis II astronauts head back to Earth after record-breaking Moon trip](e4f7ad52-2f3d-462a-a785-f4a675666073.md) · *ft*
 - [Air India chief quits early after turbulent tenure](0d2b84db-f139-4bd0-8243-255799206acc.md) · *ft*
+- [Private equity buyouts nosedive](ca08ae04-15bb-4071-a29f-fe3daa76f2a2.md) · *ft*
 - [JD Vance jets into Hungary to boost Orbán in final week of election race](a528c2fe-c448-4ebf-abbf-3d744d9004c4.md) · *ft*
 - [SpaceX bankers bend over backwards to bag IPO role](a8e02654-b29a-4e6a-b2f8-f458b5dbfe5c.md) · *alphaville*
 - [FTAV’s further reading](84201610-a8a1-4a52-94b6-e96cdddb22ae.md) · *alphaville*
@@ -51,6 +52,7 @@
 - [Say cheers to the no-frills cocktail](3c2113a0-6108-4720-aef1-0e74281ec798.md) · *ft*
 - [Citi sets aggressive targets for bankers in wealth management unit](eb00f768-9026-4de1-a6ee-3b76d7ce97e6.md) · *ft*
 - [Italian government poised to replace Leonardo’s CEO who oversaw order surge](fd9e6cc3-bf02-433f-bece-2c7a6d084ecf.md) · *ft*
+- [Student loan interest rates on controversial plans to be capped at 6%](3c5bb1d7-2c80-439d-9b86-7b1f6204fa60.md) · *ft*
 - [How the Iran war will reshape our energy future](e77ad834-c9ae-4479-9747-7016283d9e72.md) · *markets*
 - [The Iran war shock is about half the size of Covid-19](b5f95d26-338e-4779-a0a4-28aa99796f45.md) · *markets*
 - [Lessons for the AI revolutionaries from Francis Bacon](0a8fbd81-6129-467e-9941-a1fc73cf10c6.md) · *technology*

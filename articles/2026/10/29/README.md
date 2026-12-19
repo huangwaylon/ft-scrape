@@ -1,62 +1,109 @@
 # 2026-10-29
 
-58 articles · [October 2026](../README.md)
+105 articles · [October 2026](../README.md)
 
+- [Debt woes throttle European commercial property market](b63e7df7-b135-42ed-98ce-417802cd935f.md) · *ft*
+- [UK chancellor John Healey unveils Budget](35b483bb-8eff-4809-8104-e56363048bd9.md) · *ft*
+- [Letter: Why your Greenhouse Gas Protocol story is important](c25d09eb-13b4-445a-bdec-b211abaeddae.md) · *ft*
+- [Letter: Who benefits from the negative image AI now has?](7483aa6b-265d-4bff-aec2-f744809f7eab.md) · *ft*
 - [Letter: Lula’s margin of victory is more than double Trump’s](bc81fb4d-f59d-41a9-a9bb-6aa3af3110bb.md) · *ft*
 - [Letter: MSCI owes investors an explanation for its Indonesia warning](c7c3443d-a051-42af-8dce-0ad20091a182.md) · *ft*
 - [Samsung shares slide on lack of detail about investor returns](0d692019-82b6-4d1f-bd4b-8cc85482c976.md) · *technology*
 - [US tech stocks fall after earnings fuel AI spending concerns](1639620b-99e7-47ed-8484-49646816489e.md) · *markets*
 - [The winners and losers in the UK Budget](d43884af-cf02-4be0-a7e6-a2bf332e45ac.md) · *ft*
+- [Can Netanyahu hold on to power?](e0625986-8b93-423e-a703-c221c1dbd47a.md) · *ft*
+- [Molecular voyages of discovery in the world of perfume](487ada59-abc8-4bfc-b495-4ed4bdbf043a.md) · *ft*
 - [Will digital technology strike the right chord with musicians?](4836eaaa-dfd3-412e-a3c8-7c11b38f28e4.md) · *technology*
 - [Venezuela’s oil revival threatened by worker shortage](971f0314-d554-4dd5-8af9-ba042fe19662.md) · *markets*
+- [Battered Tehran rushes to rebuild during fragile truce](41f7e2dc-c990-4921-9452-0f47f47237bf.md) · *ft*
 - [Traditional crops offer a taste of tomorrow](a7d82893-4f09-47af-ac30-417c73de8aab.md) · *markets*
 - [Theatres embrace immersive tech — are they going in too deep?](02449567-f12d-4cfb-99f4-81d0fb375251.md) · *technology*
 - [Why Ghana’s Ananse tales have a story for us all about AI and creativity](b6bd02fe-d72f-45e4-8289-2f0539caadf0.md) · *technology*
 - [Museums urged to boost sensory experiences for blind visitors](a8549f8c-7ac3-4504-b107-ca7a1498e1d9.md) · *technology*
+- [‘They are an act of resistance’ — Tacita Dean on the works of Arte Povera artist Marisa Merz](015e6d94-b028-45ef-a4bd-4cbcdf52986f.md) · *ft*
+- [Postcard from Maui: a bucket-list trip for cyclists who like an uphill struggle](863cf95d-d99d-4495-8f97-af3790b7e067.md) · *ft*
+- [The bid to reverse Europe’s big immigration experiment](59e2c942-df87-4b17-a9d1-e3956f37b45f.md) · *ft*
 - [Copper’s AI-fuelled boom gets a reality check](6b5b96f5-0d2a-4161-911f-71dda46ccb9d.md) · *markets*
+- [This tent takes camping to another level](353e84cb-a9e3-4754-9a51-02965e9ddc1c.md) · *ft*
 - [Private equity grows up](b36c5561-b601-48f4-bdbc-9a2227a958fa.md) · *markets*
+- [Israel’s ‘Houdini’ and his latest escape](5c95fc2e-4019-462f-99cd-aefb8005b9e4.md) · *ft*
 - [What we learnt about European banking’s almost-fab five](f1dff89c-612b-4dac-ab1a-dbaed6c4edc9.md) · *lex*
 - [Healey’s autumn Budget kicks off the gas doom loop](255a6a6c-8181-46a3-be46-04732ac500c7.md) · *lex*
+- [Transcript: Can Netanyahu hold on to power?](d939a865-607e-4ece-bfb3-5cdcdcb7eece.md) · *ft*
 - [What has caused the bad economic vibes, and does it actually matter?](a3d8efb2-6553-46d6-af48-7886b1a14fa3.md) · *alphaville*
 - [EU can compete with US AI giants, says Brussels’ frontier-model champion](5e343e5c-5e4a-41a7-87b0-4850c77d9aec.md) · *technology*
 - [Hello Kitty gets caught up in Japan-China spat](3ab3e4bb-1fca-42ce-ba8e-f145f8577574.md) · *ft*
 - [FTAV’s further reading](580fd746-85a1-42a8-801c-5fd1993d228c.md) · *alphaville*
 - [The Fed plays for time (but doesn’t have much)](65d84258-7b04-4064-ab76-6610bd522d65.md) · *unhedged*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](155ffbb1-0372-44c5-9e30-d7705de2c355.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](359cad45-de58-4944-b532-d14e332ea8bd.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3bd75bf0-4c69-452b-87c2-e9b5649ee65c.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3cac7073-faae-4805-a2f1-99f9c9c12114.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3cca5aba-84b7-4718-aa01-30248f24c3ac.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](465d5c8e-2e97-42e8-b16d-854e3f96bbfa.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](5874caa0-1055-4c75-abf6-5cf26dbed999.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](5cb1c35b-b493-466b-a895-d7192363af84.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](a7768152-ec37-4118-94cc-63053dfc0db6.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](b41fa7d3-3a94-476a-a524-043d420c7aee.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](bd296573-16df-4f17-939c-b2065f872512.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](c769b49f-7ecd-49ae-b363-dbfec5255e32.md) · *ft*
+- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](f169fb77-95c4-4545-861a-75a53313c261.md) · *ft*
+- [Hong Kong leader apologises for fire that killed 168 people](7f8eb778-80bc-446a-8e03-4c694bca2240.md) · *ft*
+- [Lloyds profits surge as UK hits banks with higher tax](6504f32a-5641-410c-9733-955669027cbd.md) · *ft*
 - [European oil majors lift buybacks as Iran war drives bumper profits](5ded8d57-46f5-406c-a4ce-e58415b8d4ad.md) · *equities*
 - [Alphabet spells out more AI capex, China+1 doesn’t add up](f499d3e6-dca1-4595-9fdf-8479122ca412.md) · *technology*
+- [AB InBev and Carlsberg boosted by zero-alcohol beers and soft drinks](579c4d30-fac5-43ab-bad1-9adf412ba649.md) · *ft*
+- [John Healey scatters the pain far and wide](2a934d2b-4007-44d5-9a56-9a58b64faf16.md) · *martin-wolf*
 - [Any stock dips after the midterms are likely to be opportunities](e48bfc16-c7ab-4185-bb61-44491830a5cb.md) · *equities*
 - [Christine Lagarde to step down as ECB president in February](b9294b91-0eee-413b-bdde-0569f48539b9.md) · *ft*
 - [Polymarket’s Swiss Tony returns](463865ad-6725-40a7-b394-5cd9ba60bb7d.md) · *alphaville*
 - [Rosebank is needed for UK energy security](c09fe386-ea9d-4ee6-8f57-b5b9b7744934.md) · *markets*
 - [How corruption became a top voter issue in the US midterms](2cd96df5-1725-4438-bd86-2b5c97f0f9e7.md) · *ft*
 - [How ‘workfluencers’ became the new buttoned-up breed of content creator](4303c519-5e3b-4eeb-9871-d6a2845ac564.md) · *technology*
+- [Xi Jinping elevates general who led purge of China’s military](995c849c-b4db-4e24-964c-b269a3aeb741.md) · *ft*
+- [Can I change my divorce settlement after my ex-partner’s inheritance?](20bf4397-8f61-46c7-bd4d-234a435a7846.md) · *ft*
 - [DoorDash to acquire Instacart for $17bn](d84d7db1-d18d-49ce-9f60-e42c07a3d67a.md) · *technology*
+- [Primetime film review — queasy return to a time when paedophile-hunting was TV entertainment](a1f1b0a1-e345-40ef-b3e3-e1107d744d62.md) · *ft*
 - [Can Democrats flip Texas with ‘all of the above’ energy pivot?](1407fb94-ceee-4c7f-bd1d-268f4aa61b20.md) · *markets*
+- [The Rhyl Poster — inside a traitor’s mind](ecd04346-ab3c-4698-98fb-2e5ec01d4bca.md) · *ft*
 - [Crypto exchange HTX agrees to exit UK after being sued by watchdog](54c236ef-af7a-40df-9f0f-abf3d6c825d2.md) · *markets*
 - [Security through obscurity is not a good cyber defence](eb2917b8-05e9-4a68-951c-4921c7648419.md) · *technology*
 - [The AI Shift: How is AI changing the way FT data reporters work?](1cc2516d-b718-4e2c-a3b2-1f8bd8acce01.md) · *technology*
 - [US economy beats forecasts to grow at 3.4% rate in third quarter](f2de9f3c-3290-4e87-bbc2-55430025f2ab.md) · *technology*
 - [Housebuilding is the best way to address the UK’s cost of living crisis](00308644-7de4-4a22-bd27-cbeb3ddd11ca.md) · *ft*
+- [Peter Wright’s Swan Lake still sparkles after 45 years](aa1694fb-ab96-4efa-a3e5-dca6809c4e63.md) · *ft*
 - [ECB holds rates as Lagarde announces early departure](c7c8c7b4-eab7-4ffc-a6bf-f4f79358aa00.md) · *ft*
 - [South Africa blocks anti-foreigner protests ahead of elections](53b633ac-e7ac-4d22-80bf-0fdeb1311562.md) · *ft*
+- [Reader callout: Has IVF treatment hit your finances?](2491fdd1-db4d-4208-b136-c0b67cbeb660.md) · *ft*
 - [Strong US inflation and growth will keep Fed on a tightening path](2afe7f73-4717-4e26-8257-317f637738b4.md) · *ft*
 - [Palantir shareholders want to know when they’ll get their money back](fbca8eb0-76ef-4e0e-bcc9-c45c8f7d1311.md) · *alphaville*
+- [‘Associate member’ spat set to overshadow Canada-EU summit](86a413ed-7303-40b3-a7c1-a01c92b1f738.md) · *ft*
 - [Two fears will decide the fate of Anthropic’s giant IPO](9fd6faa4-0e06-4b2b-975a-3e6d3a7f3d7f.md) · *markets*
 - [Josh Kushner’s Thrive Holdings to buy home security firm ADT in $15.3bn deal](f88e30a0-1252-4695-97b0-03da22e5fd42.md) · *markets*
 - [Stanley Druckenmiller backs push to bring risky crypto-style bets to Wall Street](08dea965-63c8-4e63-a69d-b2c2a8e909eb.md) · *markets*
+- [The death penalty: Maga vs Catholicism](a36eab86-99c5-40bc-b942-eee5b4bcf07e.md) · *ft*
+- [Healey undermines Burnham by saying UK will not rejoin EU in his lifetime](24a59c81-1e3d-4ff1-8856-2812f27985c3.md) · *ft*
+- [Monte dei Paschi investors reject CEO’s plan to fend off Intesa’s €35bn takeover](c1f52a74-2462-4555-a119-c1febca2aecf.md) · *ft*
+- [Haleon follows Reckitt with guidance cut as cold and flu rates fall](3c44bd99-dd58-47b8-9fa2-7aad2827b73a.md) · *ft*
 - [New Jersey governor threatens to block delivery of Russian diesel cargoes](3d9ac5af-d6c7-48f8-a5b4-7b3b22cc243d.md) · *markets*
 - [NYSE owner’s tokenised stock plan hits hurdle as big companies object](b6fe5be5-b508-4fe5-b705-955ae77f208b.md) · *markets*
+- [Wicker film review — sexy, tangled web of Olivia Colman and her dreamily woven husband](80993aef-e822-488d-8a8a-68e7dbaf387f.md) · *ft*
 - [Investors double withdrawal requests at Partners’ flagship US private equity fund](1ff658df-963e-4b92-9e12-f0cf5517b2ec.md) · *markets*
 - [Councils warn of limbo as ministers set out new delay to shake-up in England](9f5a08ce-1997-4e6c-bf05-b2f61c63edd4.md) · *ft*
 - [Google is eating itself — but it could still eat everyone else too](245107d8-ef54-4b30-a75a-538d055bc6d7.md) · *lex*
+- [John Healey’s Budget spending plans strain credibility, economists warn](4cdfc27f-8780-475f-9eec-01086733c140.md) · *ft*
 - [The legacy of Christine Lagarde](374ec1a7-8fef-47ce-9723-c1e46f1e1b07.md) · *ft-view*
+- [Brazil politicians back away from Flávio Bolsonaro’s election fraud claims](fa67c9ad-882a-4713-a0be-de909c8f3f0a.md) · *ft*
 - [DoorDash buys Instacart just as AI rewrites the menu](13c96ad2-6aee-4c28-9f3c-d2ad9ca1c3d0.md) · *lex*
 - [ExxonMobil boss pulls out of Gulf energy conference over security concerns](288ccf9d-6456-4bed-85c0-e7216bb31c66.md) · *markets*
+- [Burnham’s Budget balancing act](8fca2e06-d9c3-4fa6-a432-f32fa9f9e263.md) · *ft*
 - [Why the slowdown in Wall Street deals?](0da88a47-1b89-4980-9161-03413e7a8a35.md) · *markets*
 - [Intel shares fall 22% as weak sales outlook dents turnaround](d7540e89-08db-43d3-92e0-3c15dd3a60cb.md) · *technology*
 - [Amazon shares slide on lower Christmas sales forecast](8affd8dd-b783-48c8-86e2-ac4a647fa0f3.md) · *technology*
+- [Paul Weiss to end financial disclosures as law firm transparency wanes](13d0c9c9-77c9-4526-90e1-ef95a2024224.md) · *ft*
 - [What killed Weil Gotshal?](98dfc71b-19eb-4194-8c6a-bb6d9b463074.md) · *ft*
+- [FirstFT: Binance falls victim to record crypto heist](1e319b52-f31f-4dde-90b7-e01e2f199817.md) · *ft*
+- [Starbucks to resume share buybacks but China shift clouds growth outlook](1f5eec1a-569a-493f-a0ce-bde2ca12a3cc.md) · *ft*
+- [Transcript: Burnham’s Budget balancing act](169eab23-6c75-4b98-b2a4-810bee8a9727.md) · *ft*
+- [Swedish academic claims he has been barred from UK over pro-Palestinian views](f67fafcb-9ac8-436c-a5e6-b3fbc04ab6e6.md) · *ft*
 - [Actor Patrick Stewart dies aged 86](95ffe0ed-f879-4629-bba7-73f8a64b575e.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-04-05
 
-28 articles · [April 2026](../README.md)
+29 articles · [April 2026](../README.md)
 
 - [India’s Narendra Modi faces pressure over Iran war in tough regional polls](71c1cbf2-bbcd-45f5-badb-2b1fafaa60d1.md) · *ft*
 - [Business leaders now have ‘permission to be the assholes they are’, says Brené Brown](d296b140-4018-45d0-8770-e5e1a00db698.md) · *ft*
@@ -26,6 +26,7 @@
 - [How big an impact will the war have on US inflation?](b90f3b1b-ceb4-42d3-bd51-d00002dfe71f.md) · *markets*
 - [How Trump became tech’s regulator-in-chief](16bc1f88-0ae0-4de8-91ef-ea947876dc7d.md) · *technology*
 - [Iran allows Iraqi ships through Strait of Hormuz](53db0c3d-c897-4ccd-8517-5ad392dfa252.md) · *markets*
+- [Trump vows to destroy Iran’s power plants and bridges unless it reopens Strait of Hormuz](50943619-f694-4f49-bacf-6191b9096215.md) · *ft*
 - [Is AI the new fracking?](525cc89e-1ee9-4039-a588-5039565053f9.md) · *technology*
 - [Viktor Orbán’s day of reckoning approaches](c8518c41-6b71-4994-8ff8-c811ad7c733f.md) · *ft*
 - [FirstFT: US to unleash ‘hell’ if Iran doesn’t reopen Strait of Hormuz](e4a05f7b-0728-423a-bad1-4d08c7fdcb1e.md) · *ft*

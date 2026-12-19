@@ -1,7 +1,8 @@
 # 2026-08-17
 
-54 articles · [August 2026](../README.md)
+60 articles · [August 2026](../README.md)
 
+- [India’s sweltering nights expose power crunch](78774f5b-058e-4731-99a2-cc2710a457e5.md) · *ft*
 - [Letter: When harvests fail, effects cascade beyond farm gate](5b834afa-7532-4cab-8cae-3c925f6a17ef.md) · *ft*
 - [Letter: Two statements — one wholly true, one inane](4d42ea7c-39b1-4eb6-9537-15602ad78740.md) · *ft*
 - [Letter: Many leavers could have lived with a confederation](2051f281-27a5-4384-8786-2596701c8c22.md) · *ft*
@@ -31,6 +32,7 @@
 - [Japan’s 10-year bond yield hits three-decade high](1d319839-1c40-4035-b058-5ca2389cafd0.md) · *markets*
 - [FTAV’s further reading](49e5c44c-fa4b-4534-809a-dc91969ba86f.md) · *alphaville*
 - [Broken FIMA](1b767cbb-a71c-47ca-b5ed-a8942cd94e39.md) · *unhedged*
+- [FirstFT: Jared Kushner and Benjamin Netanyahu meet in push for Gaza peace](d794e389-2122-481d-8fa3-328e33480ee5.md) · *ft*
 - [China investment slump deepens as economy shows signs of weakness](09a8a200-e572-486e-9bff-1f57933aebfc.md) · *ft*
 - [A leaderboard of the biggest trading losses of all time](340bf9e7-0e67-4d19-b671-3dc8186efb99.md) · *alphaville*
 - [Andy Burnham exchanged texts with person posing as Trump’s chief of staff](a1079593-c334-444e-84a1-2ef65839f1a7.md) · *technology*
@@ -41,9 +43,12 @@
 - [Meta and BlackRock’s $14bn data centre exposes lenders to insurance gap](adeca274-67a3-4ee8-94f1-f43e4f28be97.md) · *technology*
 - [Ferrari’s first EV auctioned off for record $40mn](3cef717f-c231-420f-8405-0b2f9c416914.md) · *ft*
 - [How online fandom shaped our world](b07952da-9e06-4269-9b6c-c4dccbf5d087.md) · *technology*
+- [Trump threatens to bomb Oman if it ‘gets in the way’ of US-Iran negotiations](d4d07198-498d-48d1-9e54-85f1febcd070.md) · *ft*
+- [Angels in America theatre review — this acclaimed Aids epic remains grim, angry and timeless](7b2ade67-8dab-4fbf-90f0-fd7a387a9040.md) · *ft*
 - [Donald Trump’s war on customs fraud will be costly and difficult](83d287ed-43e2-466d-9490-06879efb04fc.md) · *ft*
 - [Barclays shakes up investment bank less than three years since last overhaul](35be5ef3-4ea3-444d-b509-2fb00a9940c9.md) · *ft*
 - [UK government to pay KPMG and EY up to £456mn to train civil servants](b9b1c9d7-a7a1-4b6f-bcb0-910ceb025f2b.md) · *ft*
+- [Reform UK’s deputy leader tells Britons to ‘enjoy’ heat amid record drought](49eac9fc-1b9c-4e80-8ed0-c52afc3aa376.md) · *ft*
 - [Nvidia pledges $100bn backing for OpenAI data centre in Ohio](82a4b183-7201-4789-95b7-e39e81c827bc.md) · *technology*
 - [Manchester’s towering ambition shows in its new skyline](a33467c0-ef18-4ff8-9f56-b5c7a79dbc85.md) · *ft*
 - [The realignment of the Middle East](895ca028-33c7-4295-bf8c-13a3121b80ac.md) · *ft-view*
@@ -51,6 +56,7 @@
 - [Ebola outbreak becomes DR Congo’s deadliest](9472e6dd-7b51-48e9-91fa-1f59412e0093.md) · *ft*
 - [Monzo chair Gary Hoffman to step down months after shareholder revolt](01b0ac67-3e80-42eb-b0f6-3128f484101a.md) · *markets*
 - [Russia fires economist over Ukraine war warning](a1b720e3-e1e6-4a13-bdb0-9cc27399ceb4.md) · *ft*
+- [Crime and punishment in the Middle East](a53ad482-510e-4855-90f3-b9f2bf7f6aac.md) · *ft*
 - [ExxonMobil advances Mozambique gas project despite terrorist threat](61b8162e-6c50-4775-8bb5-fff1259a9cf3.md) · *markets*
 - [UK is going the wrong way about protecting pubs](fc94e1f6-3f22-4fb9-b4a5-682c425e4d49.md) · *lex*
 - [FirstFT: Global bond sell-off deepens](8cafeb3f-f11b-41ba-a67c-61072823eeb4.md) · *markets*

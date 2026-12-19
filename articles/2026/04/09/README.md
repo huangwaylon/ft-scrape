@@ -1,6 +1,6 @@
 # 2026-04-09
 
-166 articles · [April 2026](../README.md)
+167 articles · [April 2026](../README.md)
 
 - [Correction: Brené Brown](526980fe-8bdf-4ea7-8519-e4a6de2ca411.md) · *ft*
 - [Ceasefire announced with Iran still in control of Strait of Hormuz](8e3ef566-eeb0-442c-83e3-122f8354f1cc.md) · *ft*
@@ -65,6 +65,7 @@
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](da708077-373b-4530-a905-2c9e05860c96.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](e3d12439-6de2-44b5-bd73-0befb2c984b6.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](e42596ea-f68a-431b-b933-883c6e1e3f10.md) · *ft*
+- [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](e92f222e-d2f6-429a-8196-f6ae440a9174.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](ea5cec6f-f029-4975-b0ac-1a65a0abd68a.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](ecf37b6e-62a1-4c34-bad0-4b065ddb0d1d.md) · *ft*
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](ee874038-3258-4702-923a-802621cb19f3.md) · *ft*

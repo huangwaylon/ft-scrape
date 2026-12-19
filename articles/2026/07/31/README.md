@@ -1,15 +1,21 @@
 # 2026-07-31
 
-95 articles · [July 2026](../README.md)
+119 articles · [July 2026](../README.md)
 
+- [Letter: Capita and the civil service pension debacle](c7b935e4-2f03-40ac-b6c9-22faaead03b2.md) · *ft*
 - [Letter: The real test is whether invention leads to adoption](9704796b-68e0-4a1b-9114-319f48815dd1.md) · *ft*
 - [Letter: Stablecoins or tokenised deposits? The jury’s out](6725b9c7-eb00-4b1d-b3dd-1700910a8c5b.md) · *ft*
 - [Letter: Books need provenance labelling too, just like food](df212b46-82ed-4d9e-a323-644fd25a9397.md) · *ft*
+- [Letter: Headline opportunity](40500c56-b479-4919-ae7a-d88c8416b5ac.md) · *ft*
+- [Letter: Opera isn’t the only arts activity exempt from VAT](39c9971f-da9b-4a23-b51c-161b13a2e9dd.md) · *ft*
 - [Letter: Debunking the idea that housing is all about supply](9b45b4ea-a77d-4c36-8bd4-16fa1c92e52f.md) · *ft*
 - [Letter: SEC gambles with our markets by scrapping quarterly reports](1edac62c-7461-49c6-a208-2750bad66e50.md) · *ft*
+- [Half of England in drought](a20070a9-1456-4cc1-85d9-aa3b8160cf9c.md) · *ft*
 - [Chinese student high-flyers set sights on police and military academies](cfe05113-3565-4497-bd24-c1d93311b032.md) · *ft*
 - [Anthropic’s Claude AI models hack into 3 outside groups during testing](1a841f08-8e59-49d9-9561-0ed20e9190df.md) · *technology*
 - [How Leopold Aschenbrenner, the ‘golden child’ of the AI trade, was laid low](620bd668-d112-412d-aa52-22489b128d55.md) · *technology*
+- [Donald Trump says Hamas has agreed to disarm over time](e4cec5e1-a4e9-449b-a411-da1c025af2e8.md) · *ft*
+- [Hindustan Unilever results show inflation biting in Indian economy](550d4ce6-5d7a-4c8f-b6ac-4ed7e3ee5aa3.md) · *ft*
 - [Transcript: Is the Fed the referee or the best player?](29451eea-ad04-4486-8fe4-965dee6d0644.md) · *ft*
 - [HSBC sells $25bn Australian home loan book to Blackstone](b1baa12c-aedf-4ca4-9d9b-38a63d1d5dfa.md) · *markets*
 - [Big Tech AI spending spree tops $1tn](dcf3873e-7b32-4a24-a90d-3bccf1d2c996.md) · *technology*
@@ -21,6 +27,7 @@
 - [Is Wetherspoons too cheap to thrive in high-cost UK?](18a12375-2370-4ccd-8e81-528fcb9ac33b.md) · *ft*
 - [The return of Boeing](229f215f-9be0-4afe-a4d7-378aadbf87c5.md) · *ft*
 - [China is smarter about subsidies than everybody else](871976c7-8c4f-405e-803e-d86cf22bcf0f.md) · *gillian-tett*
+- [Gardeners can learn from this mission statement to ‘cultivate resilience’](93db9da2-9a20-493a-b161-2445c3a040b3.md) · *ft*
 - [Why our messy digital lives make for great video games](b6fa1d84-dbd0-47c0-9d7b-3b41fec289e4.md) · *technology*
 - [Divide & Rule — royal women under fire](c6940c07-7cbd-41fa-8963-419d8dc0b652.md) · *ft*
 - [Russia targets hundreds of Ukrainian petrol stations](066066cf-d45b-436c-9170-b42097a4b141.md) · *ft*
@@ -34,20 +41,27 @@
 - [How JPMorgan walked into another football firestorm](c81dd7e8-9f4b-415f-aa08-eb2b3b1f3680.md) · *ft*
 - [FCA launches new push to revive London share trading](7b2dd2b2-36f5-469b-a13e-19e936c22bea.md) · *markets*
 - [How investors should brace portfolios for tech volatility](7a5c560a-862b-47e4-9896-196ee9494739.md) · *markets*
+- [Europe braces for wave of wildfires as prospects rise for ‘overload’](4f19a851-7d59-4b82-8fa5-5ccbfe471158.md) · *ft*
 - [We’ve moved from income world to wealth world](6a35508c-c0bd-4000-81b3-7c7383fb24fd.md) · *ft*
 - [Rhine drought strands ships and forces German production cuts](e5cb0cce-c2f5-4dae-8126-a2d3e9063dde.md) · *ft*
 - [Ken Griffin’s Situational Awareness](1119df7d-8994-4077-99fb-817400416d2d.md) · *ft*
 - [Transcript: JPMorgan walks into another football firestorm](63ea831a-f72f-494c-8330-75400081686f.md) · *ft*
 - [Will AI solve the productivity puzzle? With Nick Bloom](17c39ad1-2f48-4eb9-aafb-7e0b6e9bb7e0.md) · *martin-wolf*
 - [The Fed will face a pivotal meeting in September unless there is a durable ceasefire](51ed81fb-0361-4a5f-8d48-a2352be7e543.md) · *ft*
+- [Iceland’s EU referendum on knife-edge as bloc braces for enlargement litmus test](d4f3134b-1e04-4c0b-a1be-7bdaa6a44c64.md) · *ft*
 - [FTAV’s further reading](e7a03462-3d77-464a-b268-386d75f8ff47.md) · *alphaville*
 - [What Warsh is (probably) up to](b1267def-3590-4482-9833-d09f0b1230b8.md) · *unhedged*
 - [BP puts its UK North Sea business up for sale](420ea1bc-6f85-4065-ad76-61e685aa1de2.md) · *markets*
+- [British Airways owner IAG ditches growth plans amid Iran conflict](c14b255c-cdda-4ba8-8139-f10e862a4235.md) · *ft*
 - [Sainsbury’s strikes deal to sell Argos for £120mn to Swift Partners](e874feaf-38de-479d-937b-05daa5a021a9.md) · *ft*
+- [NatWest chief resists calls for tax rises on banks](77847a1c-de27-4bab-b7dc-3dd57e3d3e4d.md) · *ft*
 - [The dark arts of securitisation](5f3930b9-e7ce-4b87-878f-74cf7f16f642.md) · *alphaville*
+- [Fifa insiders turn on Infantino over controversial $20bn investment plan](613cd8b0-e8c5-45d2-a7f3-184e63d82e08.md) · *ft*
 - [Mount Penteli – inside the coolest quarry in the world](12911916-07af-4220-91e5-53181b4fc6a2.md) · *ft*
+- [Three spectacular new island hotels](34c0de32-1363-400e-877d-d3896f864000.md) · *ft*
 - [Alia Shawkat is keeping it crazy](70287eb3-ddfa-4f78-b2c9-392210e9c726.md) · *ft*
 - [Mayoral scrutiny is a pressing issue](26da67f5-e630-4552-b327-f01d45b6c7c5.md) · *ft*
+- [Eurozone inflation rises to 2.9% in July](f54e632e-f8b4-4554-9f2e-c8a2ded0555b.md) · *ft*
 - [Taylor Wimpey cuts shareholder returns as weak housing market squeezes builders](f1fecefc-7de6-40e3-9bc9-a58d5b653386.md) · *ft*
 - [Bank of Japan holds rates with hawkish guidance](cb149846-6032-4883-8695-685e4e8dd886.md) · *markets*
 - [FTAV’s Friday charts quiz](3fa19368-0cb3-4802-8651-aca61c3f9fba.md) · *alphaville*
@@ -67,11 +81,17 @@
 - [Born of Guilt — the heavy baggage of migration](b3603329-2d31-4c90-82ae-205e6b4ae946.md) · *ft*
 - [Burnham’s policy bonanza](32951d1d-5402-406b-bfaf-a490bf1bff84.md) · *ft*
 - [Love’s Labour’s Lost — Globe’s flamenco-infused production is a foot-stamping fiesta](29174dcc-fc83-4082-a280-fe7584abe610.md) · *ft*
+- [Bridgerton author Julia Quinn: ‘Sex scenes have to serve a purpose’](8ed6b98d-b5d7-41e6-a210-5b75dc0bc4f2.md) · *ft*
 - [Israel’s far right urges Benjamin Netanyahu to reject Trump’s Gaza plan](3a386a01-1276-4868-85e9-17d9dacf6986.md) · *ft*
+- [‘Total devastation’: Suffolk confronts aftermath of unprecedented wildfire](a500489e-8185-4605-a3ab-010b3ec85a7b.md) · *ft*
 - [FT Weekend Quiz solutions](56bc46b8-41a6-4b68-b271-0a2929e9f975.md) · *ft*
+- [FT Weekend Quiz: Herman Wouk, Beano and Queen Elizabeth II](d47f9b59-ca35-4039-bdc6-a81e3074ea10.md) · *ft*
 - [Federal Reserve rate dissenters warn of challenges in taming inflation](395afe31-3c86-4911-af05-54ca5aa2d41b.md) · *ft*
+- [FT Weekend Magazine Crossword Number 804](ab1b9ddf-a3af-4831-9b04-7287969165f1.md) · *ft*
+- [The talent raid that shook New York’s most prestigious law firm](1023c8a4-fbb9-45ee-84ef-71b5fd48a1dd.md) · *ft*
 - [Leopold Aschenbrenner vows to ‘fight another day’ after fund plunges 67% in July](a0a5e3a7-c4e6-42a6-9a7b-a780422bcd76.md) · *ft*
 - [US nuclear reactor company Westinghouse files for IPO](0f47fc94-d039-4561-936e-55b5fc34541d.md) · *markets*
+- [Novo Nordisk shares drop 10% after cardiovascular drug trial disappoints](c74ec2be-a9d1-4d8d-a2a5-8efca381952e.md) · *ft*
 - [London residents lose legal challenge against Chinese ‘mega’ embassy](b7e53513-27fa-4b50-af17-b1308c587f11.md) · *ft*
 - [Markets are getting AI right](c167fb1b-69c3-4df0-9126-1e0af678f924.md) · *markets*
 - [The twilight of Dr Fauci](570ecb5c-68de-4844-9e73-cf32463dbcac.md) · *ft*
@@ -83,6 +103,7 @@
 - [Google Earth AI tool pulled after spate of fake satellite images](06b7545b-94a0-4a5d-9c21-0c7852771b41.md) · *technology*
 - [Abu Dhabi overhauls bid to build global oil benchmark](d81b5086-df43-4c91-ac23-fa9076ef0304.md) · *markets*
 - [Sadiq Khan accuses Met of trying to fix contract for Palantir](beb88252-6fb2-45b3-9388-eda0d3ef5551.md) · *ft*
+- [The week that shook football](0b7081c3-2654-471c-b1b9-87c6f6369fb0.md) · *ft*
 - [NXP in talks to buy $3bn-plus designer of camera chips for self-driving cars](f02ce02b-fa33-49ad-b8c7-81ab5cec3de0.md) · *technology*
 - [Europe’s long hot summer](c5d2f736-d640-4ae6-99e2-c4d2cae1e2ab.md) · *ft-view*
 - [Stockpickers: Restore, Rio Tinto, Unite Group](fbc0d4bd-d754-4590-984d-ba21c0f1325b.md) · *ft*
@@ -90,10 +111,13 @@
 - [Warsh goes blank](97fd8d2a-3959-4dd6-8fbf-1e443ab793d3.md) · *ft*
 - [Is Kevin Warsh the Lionel Messi of monetary policy?](15de7725-ff09-4b17-bd88-42117a3404d1.md) · *alphaville*
 - [Transcript: Burnham’s policy bonanza](80fcfc1d-d062-4e1c-8922-b86f0c4aeed2.md) · *ft*
+- [How 60,000 people swam to Spanish territory](7c487af9-53a2-4088-bf14-1f2deb4247e9.md) · *ft*
 - [KKR nears $4bn deal to buy medical device maker Integer Holdings](664f7b45-d92a-44c4-9824-9008001e887e.md) · *markets*
 - [Amazon completes $50bn investment in OpenAI](8ae9e6e4-a53c-44da-8e7d-c9d81f0df4b9.md) · *technology*
 - [Citadel’s swoop on Situational Awareness helped stem a $3tn AI rout](4f00bd97-c3da-41af-9b92-410ebaa6ad2d.md) · *equities*
 - [Labour holds Greater Manchester mayoralty vacated by Andy Burnham](7f552580-4bd7-4124-982e-cb7745921234.md) · *ft*
+- [FT Crossword: Number 18,441](2e420216-3575-4f56-ae93-5da0420a5e04.md) · *ft*
 - [FT Crossword: Polymath number 1,398](d5ef0885-fced-49f9-a08a-105e2cd93fa8.md) · *ft*
 - [Bond sell-off sent warning on Federal Reserve’s credibility, says top central bank official](2735a2b5-db87-4a7f-9484-20c1e429267d.md) · *ft*
 - [Donald Trump doubles down on threat to hit Iran ‘very hard’](3350e4d1-1568-494d-8567-0363d6ef427b.md) · *ft*
+- [Fifa abandons $20bn investment plan after global backlash](58400cf0-20df-46ef-975b-7414806e09de.md) · *ft*

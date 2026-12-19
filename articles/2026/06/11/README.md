@@ -1,6 +1,6 @@
 # 2026-06-11
 
-108 articles · [June 2026](../README.md)
+118 articles · [June 2026](../README.md)
 
 - [ICE and visa issues at World Cup](ce998c0b-2ddd-4c30-baac-5ec2eb1418f2.md) · *ft*
 - [Letter: Steve Hilton: a sacrificial lamb, not a real contender](e18af4a2-b658-4a9b-bbf5-1337e29889bd.md) · *ft*
@@ -22,7 +22,9 @@
 - [Newcastle’s finest photographer: Tish Murtha by Kuba Ryniewicz](69c1f741-cc73-4655-8c2b-12eca366ca98.md) · *ft*
 - [Curaçao’s World Cup leap turns into a tourism playbook](8159ee13-bb84-43c0-8c0e-2f45a9a12fd5.md) · *ft*
 - [World Cup expansion fuels fears over player burnout](9d2d20a5-2394-4069-b2e8-a063ecc46ab9.md) · *ft*
+- [The Antinoris once mingled with the Medicis — they’re still commissioning art today](517bd889-b459-4887-a1fa-f3baa078728d.md) · *ft*
 - [US World Cup host cities face doubts over economic windfall](859e3873-dc97-40b8-9a9c-b80e4923e062.md) · *ft*
+- [Back to yours? The singleton’s bedroom is not what it used to be](711f892b-0c77-48c3-a983-003e2ce98a8b.md) · *ft*
 - [Four in five UK boards discussing which decisions should be led by AI](0f79da9c-cd59-4d3c-a7b2-aaec2e56fcec.md) · *technology*
 - [We will need a new tax code for the wealth AI creates](b277360e-bf23-4366-afd7-acab940f66b7.md) · *technology*
 - [Postcard from Italy: in the ‘Valley of Apples’](1d112926-cda9-4798-89f9-e3a5985d367b.md) · *ft*
@@ -32,8 +34,10 @@
 - [Can Marks and Spencer really be a go-to fashion destination?](65cf22fa-7741-4eb1-b789-ee579704b896.md) · *ft*
 - [Iran war tightens ‘super-squeeze’ in metals markets](44d4b188-45ed-4e7e-a5eb-278da62ac601.md) · *markets*
 - [Israelis despair as Benjamin Netanyahu fails to deliver ‘total victory’](0e27c7d2-7c0b-41b7-aea9-9e395f93db90.md) · *ft*
+- [Spain’s assets in US targeted by international investors during World Cup](df9ea44b-c535-4fbe-b386-beb76419a5f0.md) · *ft*
 - [EU countries weigh ‘tearing apart’ bloc’s diplomatic service](a7278d93-98fc-4fa7-a14c-d0c089b693dd.md) · *ft*
 - [European funds split on buying SpaceX over governance concerns](4953d998-2ebf-4af8-a5f2-1547d3c645e6.md) · *markets*
+- [China cancels high-level meetings with EU](5903318c-319b-426e-b05d-062f7620f799.md) · *ft*
 - [Leftwing British MPs quit X — but rightwing rivals post more](43f44d4a-09c6-4452-a37c-b1c2955143d0.md) · *technology*
 - [Giorgia Meloni’s staff strike against new limits on working from home](daad5ad4-4dde-421a-8185-c43827a1f07f.md) · *ft*
 - [Prediction market wagers on World Cup winner climb to $2bn](41d3c027-ab92-42bd-97f0-76104107de83.md) · *ft*
@@ -46,6 +50,7 @@
 - [Toyota and JLR warn ‘Made in Europe’ plan threatens investment and jobs](2048cb8d-7a9e-4ceb-92df-891570e1211e.md) · *ft*
 - [Kathy Ruemmler helps search for her own replacement as Goldman’s top lawyer](25a6b16b-5f3e-45e8-aeda-33f9f21845ed.md) · *ft*
 - [Private equity parties as LPs wait for cash](d85522df-0475-43b9-8696-3809e6836baf.md) · *markets*
+- [Transcript: Britain’s post-Brexit policy options](55421bfc-9c42-4cb2-b262-3f9fd132fd74.md) · *ft*
 - [Transcript: Can a correction fix Australia’s housing market?](64042514-f48a-4300-9383-85ebaf520076.md) · *ft*
 - [Brussels begins decisive phase of negotiating shared budget](2760ba1d-9505-4ef1-8503-d0f5ad3da00c.md) · *ft*
 - [FTAV’s further reading](c0540ed3-5f64-4a11-b766-92b2236e80af.md) · *alphaville*
@@ -55,6 +60,7 @@
 - [MFS auditors investigated by UK accountancy regulator](0561089a-6b82-4ca8-b73c-d2ee6c4a7637.md) · *markets*
 - [Applied Materials in Singapore and Japan’s new subsea cable approach](1ed00428-2fa6-46b9-99c3-7596dbc21bba.md) · *technology*
 - [Andy Burnham on Waspi women sounds rather like Starmer 2.0](585d3f23-5ce0-4e80-ab4d-68dbefec5eff.md) · *ft*
+- [Andy Burnham rules out cash for Waspi women after Labour backlash](fc90116d-519d-4fa1-b418-ce3f49ead012.md) · *ft*
 - [Giorgia Meloni wins conditional EU backing for Albania asylum centres](abf66fc7-f8d4-4329-b341-09e35df3033f.md) · *ft*
 - [Beijing online shopping warning hits shares in Chinese tech groups](75c630a9-8d94-422c-ba0d-8f5fd37f3125.md) · *technology*
 - [World Cup of disunity kicks off in Mexico](c929dbd2-4028-42e9-9634-62a8e76cf934.md) · *ft*
@@ -67,6 +73,7 @@
 - [Environmental reporting non-profit group CDP strikes private equity deal](fc4dcf9d-7ad2-4257-b4c1-792c64a75f94.md) · *markets*
 - [Gold sinks to 6-month low as speculative investors exit](0e9b3a3c-2481-4581-90e7-6158906ff7ae.md) · *markets*
 - [Why opposition to battery storage projects is growing across the US](64cfbf8a-8394-4e8b-a3e7-6ad5b3da1b45.md) · *ft*
+- [Collector Christian Duerckheim: ‘I want a painting that nobody has seen before’](134523f3-1553-4955-8b7e-a3b4cfb45596.md) · *ft*
 - [UK defence ministers resign as row over military spending escalates](e294734a-67db-4267-88e0-4793767f50d2.md) · *ft*
 - [AI-generated film about Iran protests turns tragedy into slop](424f0172-aef7-49e6-8f97-c3305740e47e.md) · *technology*
 - [The AI Shift: Readers tell us how their jobs are changing](e9dfe09e-d0e2-4baf-bd33-37f02a8c1f4a.md) · *technology*
@@ -97,13 +104,16 @@
 - [SpaceX IPO marks the end of the no-brainer benchmark index trade](93780ede-6c5f-4964-ba7a-37e25449036b.md) · *markets*
 - [The World Cup’s unlikely linguists](53ea106c-c63d-412c-8685-8a8d6cbc3e15.md) · *ft*
 - [New York Knicks’ winning streak should rub off on its owner too](e87b6307-4e21-474d-a9e0-7b251b1520f5.md) · *lex*
+- [Javier Milei’s top aide admits hiding $500,000 from Argentine tax agency](7f0d52cd-2edf-471b-b33b-7b9d0d46550f.md) · *ft*
 - [The Iran war is testing the limits of India’s economic resilience](515fe127-519a-4c49-a6cc-f69df335d8e3.md) · *ft-view*
+- [Dad Brain — yes, parenthood affects men’s minds and bodies, not just women’s](b7e8857e-3876-4773-8829-6a735dfea55b.md) · *ft*
 - [‘Toxic’ social media overwhelms police response to Belfast violence](845a6ced-1b82-46e6-925c-a0863df6dfb6.md) · *technology*
 - [Donald Trump says US close to deal with Iran and calls off strikes](05472479-445d-4c16-ba85-6db47ba72373.md) · *markets*
 - [Donald Trump’s Canada envoy ‘encouraged’ by Mark Carney’s softer tone on US](240cd8d6-0bc7-4d85-9f48-207a4a0ad460.md) · *ft*
 - [The AI public market floodgates are opening](da78ce3e-fd1a-472d-b486-ee199b7c427d.md) · *markets*
 - [Keir Starmer weakened by John Healey’s scathing resignation](ad03c4ee-f47b-44bb-9565-729847560227.md) · *ft*
 - [Donald Trump names former SEC head Jay Clayton as US intelligence chief](79b4d690-5e9f-4b7d-9054-61723b8237e1.md) · *ft*
+- [Authors Lyse Doucet and Virginia Evans win the 2026 Women’s Prizes](a04e451a-0a05-4ebe-8228-dede99b03b21.md) · *ft*
 - [Corporate climate plans arbiter draws critics on new ‘net zero’ rule book](d98a876a-1ea0-40ae-bf3e-b9acf1aca27f.md) · *technology*
 - [Elon Musk’s SpaceX raises $75bn in world’s biggest IPO](1890e552-aa7e-4d7f-98f1-db4f165e8827.md) · *equities*
 - [Can Trump make a deal with Iran?](c0dd70da-5c91-47db-97e9-44a106edc988.md) · *markets*

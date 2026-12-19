@@ -1,35 +1,74 @@
 # 2026-10-12
 
-31 articles · [October 2026](../README.md)
+70 articles · [October 2026](../README.md)
 
+- [Correction: Big Read charts](4c89088c-69db-4537-a9b2-769a0086264b.md) · *ft*
+- [Letter: A Trump whaling age adage](b2383aef-df66-4eb3-b46a-baf47770e31e.md) · *ft*
+- [Letter: Where banking regulation offers a useful analogy](f83fe2d2-0a94-4d52-a5d2-446fe3b532ba.md) · *ft*
+- [Letter: Harold Wilson’s ‘white heat of technology’ apparatchiks](1d113311-b26c-4ab5-8173-efe6c9064261.md) · *ft*
+- [Letter: EU sustainability directive could sap the bloc’s energy resilience](88f935f6-e306-4630-a2dd-464eda5e4919.md) · *martin-wolf*
+- [Is an executive MBA the right fit for you?](a392103c-452a-40c3-9df8-208aec5352cd.md) · *ft*
+- [What I learnt from my executive MBA](addcafda-5aba-41c1-84f4-85b8441f688b.md) · *ft*
+- [Executive MBA Ranking 2026: Alumni pay recovers from Covid dip](96c1e109-6143-4d5a-bbdf-db99747d65d3.md) · *ft*
 - [Houthis attack Riyadh airport](1d85912b-7a70-4ba1-87df-3b683adee91e.md) · *technology*
 - [CVC sought to hush Israel defence deal to avoid controversy](6235bf20-80da-42c0-b9cc-e4d996d6c135.md) · *markets*
 - [He’s been named the most powerful artist in the world. What drives Ibrahim Mahama?](de867d89-47e5-40bc-b5d8-609b3c91424a.md) · *ft*
 - [The huge lurking leverage of AI hyperscalers](17a207f4-1563-48af-91e3-14bac89ab4b8.md) · *markets*
+- [An exclusive look behind ‘that’ blue door in ‘Notting Hill’](a37ff1d9-4ebd-46ae-9297-07c2e272895a.md) · *ft*
 - [Charles de Gaulle airport owner linked to services for sanctioned airline](5f0e16b5-15ba-4496-a4c1-15bc0287f7f1.md) · *ft*
 - [Toshikazu Kawaguchi on the romantic appeal of Japan’s coffee shops](99bca208-799a-4903-a2fd-b1b2a3453893.md) · *ft*
 - [‘Worrying omens’ stalk global economy despite resilient growth](e0457dd5-8e75-4803-8ce8-6651157d2229.md) · *markets*
+- [A classic English school story and a memoir by BoJack’s cartoonist — the best new graphic novels](9ff2f4cf-9956-449b-aebf-ce8cd86d7ae6.md) · *ft*
 - [AI regulation must mimic Industrial Revolution laws, UK minister says](ba28b7cd-293e-4eee-a073-ad81aaefced3.md) · *technology*
+- [Heathrow needs Burnham green light for runway by end of year, warns boss](b0acd823-ca55-481c-93de-0e292a401b37.md) · *ft*
+- [Transcript: Houthis attack Riyadh airport](6875cf31-bcf8-4937-a0b9-bf62e1f5d87a.md) · *ft*
 - [Oil prices rise as Trump’s ‘energy ceasefire’ frays](a663781e-2709-41f2-99df-4fb5a6162e6b.md) · *markets*
 - [Wall Street’s great money spinner](d3a342a9-0b64-4dd3-8f12-54c6750509de.md) · *markets*
 - [What a $30bn Aussie data centre IPO debacle actually means](97a2c4ae-79df-4e67-a408-91a07bfc2546.md) · *alphaville*
+- [EU budget battle intensifies ahead of leaders’ summit](b5faacca-4561-4e9d-bec5-c8ef843b0419.md) · *ft*
 - [FTAV’s further reading](b01366df-466d-44ee-91c6-1c71932da89e.md) · *alphaville*
 - [Is the US economy as narrow as its stock market?](2aa849df-5670-4577-87dd-2c40f2bac2aa.md) · *unhedged*
+- [Burnham’s Brussels reset hit by EU demands on university fees](011a7926-402e-4baa-90ba-bab4a44a74de.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](3e94e815-95b9-4e8d-9219-c9066cec08f6.md) · *alphaville*
 - [Andy Burnham’s own goal](c9eea573-6d36-467e-b7f4-90c1d957cb33.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](059778fb-821f-4fe0-969b-b5b80f1cd7da.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](26572d5c-4f9d-4878-8e21-00854e007b4d.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](5982be44-04cf-4add-98d8-a2938052d917.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](93bb43d3-9ce3-4264-9d19-c7ea6a09828d.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](afc4b097-8885-4842-a9b1-64e2ee10c707.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](e0e05944-428f-444b-81d1-fd9d6d74d6e7.md) · *ft*
+- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](e6d9d3f2-82dd-48bf-ae59-9c169317e60c.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](f2225e44-8a2c-414a-aa5a-4dd774e3795c.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](f4463a28-832d-4a2d-acc5-d83e258610cb.md) · *alphaville*
+- [Putin is breaching Trump’s ‘energy ceasefire’, Zelenskyy says](863619b6-c4a7-4b1a-8a53-6950d47d1833.md) · *ft*
+- [German labour minister resigns as Merz coalition strains deepen](46b33d0d-274d-496e-9c42-1d4cf18b65cb.md) · *ft*
 - [To the manor reborn](d154e42d-5243-44f3-a837-a67681e20311.md) · *ft*
+- [Britain, Brexit and the cat-flap option](0a66d390-149d-4cdc-83b6-88015da1e835.md) · *ft*
+- [A tale of two possums](c1361842-31f1-4ad7-8e23-e23704615783.md) · *ft*
 - [Private equity puts string of UK high street names up for sale](48b8c4ce-b2bf-44e2-badf-8159a9d664e4.md) · *markets*
+- [Redwood — Ben Macintyre decodes the murky ethics of the cold war](910e014c-4716-49e2-86cc-53eae31c9607.md) · *ft*
 - [Why AI won’t kill the creative class](f17779e4-adcd-46af-9fe5-3ede05833058.md) · *technology*
+- [Tarek Atoui wants Turbine Hall visitors to hear his art — and feel the sound](24efce97-db7d-4b8c-a4d7-65c5d286f6d6.md) · *ft*
+- [The EU has more bark but lacks bite towards China](90d5003e-dbec-4db3-88d2-d30d9c2a119d.md) · *ft*
+- [India’s Narendra Modi faces ‘bitter pill’ as Cockroach protests mount](463be44f-5477-46e6-b4d2-460fa2551064.md) · *ft*
+- [Labour plan to cut funds from heat pump scheme sparks industry backlash](e67a9120-4dec-4796-8414-3f4990b01f11.md) · *ft*
+- [Europe is finally confronting China](e374bc1a-bd56-40b4-98c9-d1b502ef9d47.md) · *ft*
 - [Nato’s supreme commander warns Moscow against attacks in Europe](da71c823-ca31-4eaa-8e6e-6baacea986a4.md) · *ft*
 - [Can a financier really revive LIV Golf?](09f24d32-9bc5-4011-85f8-410625e7717f.md) · *ft*
+- [UK imposes new sanctions on Iran over RAF Fairford incident](f7ef12e0-7719-4cac-a3a2-27b85b6ab99b.md) · *ft*
 - [Goldman goes long stocks — and bonds*](2af1eb34-f7f4-445f-81a3-42e6fd448971.md) · *alphaville*
 - [LVMH’s fashion and leather sales fall in luxury setback](71003e2e-107b-4e87-adef-77e825a3aef4.md) · *ft*
+- [It’s time for the UK to reward whistleblowers financially](fa46e045-3ca1-465f-9b7a-6e3ce2d6483e.md) · *ft*
+- [Elon Musk injects $275mn into Republicans’ fight to retain Congress](3e2a900f-e5a9-4aed-b773-ed6175460f7c.md) · *ft*
+- [Two economists who transformed crisis management win Nobel Prize](1d3b1c4f-823d-49eb-aaf5-b662a6281ac7.md) · *ft*
 - [Trump’s Russian diesel gambit is cynical and won’t work](5bc438a0-26b7-4893-9d62-1f45d2963eef.md) · *markets*
+- [Why women look online for answers to inequality at work](d02f6bf8-3173-48d4-b0f9-2e510e44ce32.md) · *ft*
 - [Mark Zuckerberg says Meta has reached AI ‘frontier’](fca23e77-be57-4d7e-ae61-74ff299e25cb.md) · *technology*
+- [The diesel crisis is testing the limits of globalisation](076b9c64-d041-42f0-9abc-d7be75db9307.md) · *ft*
 - [Watch out luxury: mid-market fashion brands are staging a comeback](ac617b3d-4506-4c26-aff8-64ab14a66f4f.md) · *lex*
+- [Andy Burnham met Manchester City chair twice as mayor](16592b0a-3765-4a8d-9e68-fc5de0993f68.md) · *ft*
+- [Houthi assault on Saudi airports strikes at MBS’s economic vision](bc7302fa-f8e4-43da-aad5-0abbfefca4f8.md) · *ft*
+- [Bosnia warns US of pro-Russia Serb enclave’s lobbying efforts](31b02094-19db-4764-b79f-0b0fcf902c63.md) · *ft*
 - [France to raise stake in struggling miner Eramet](4d84b98b-bdbe-4e1c-a0b8-4dd0c814927b.md) · *markets*
 - [FirstFT: IMF sounds alarm on dire public finances](e03b74a1-6f7f-4f2c-ad39-c70b8e63ae39.md) · *markets*
 - [FT Crossword: Number 18,504](7548ff74-66a2-491b-977a-fb21c5e9af20.md) · *ft*

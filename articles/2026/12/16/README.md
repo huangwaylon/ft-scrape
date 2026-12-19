@@ -1,9 +1,11 @@
 # 2026-12-16
 
-87 articles · [December 2026](../README.md)
+94 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
+- [Letter: Europe is fortunate to have such central bankers](64df5b5d-683d-4231-af9c-b42d74d4b8da.md) · *ft*
+- [Letter: Spain’s right faces an economic dilemma](47410041-13ee-4782-b305-295ec2d438f5.md) · *ft*
 - [Oracle to refund $13.3bn to customers after US tightens AI chip export rules](00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01.md) · *home*
 - [‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit](a48e3ec1-2ed8-470f-9516-ae628b0fdf6c.md) · *home*
 - [Xi and Takaichi dialogue raises hopes for China-Japan thaw](331546c7-c924-4aed-a231-062578d433e4.md) · *home*
@@ -12,7 +14,9 @@
 - [2026: AI’s year of chaos](7c30c266-6731-471b-8f3c-a4ddbff83126.md) · *technology*
 - [Bootleggers sell access to Anthropic’s Claude in China](d526e272-17b4-45c4-9ec2-408da36caf53.md) · *home*
 - [Howard Lutnick: Donald Trump’s hard-charging dealmaker in the hot seat over Nvidia](7113f4f7-7e41-493f-be6a-20a53878bc6b.md) · *world*
+- [Author Veronica Skotnes: ‘At sea you just wipe your smelly parts’](21fa8eee-0ac1-4585-a6e0-d3185f4583f7.md) · *ft*
 - [Europe’s luxury emporiums confront the end of China’s shopping spree](162e7531-0a03-47e5-8197-792b49591e81.md) · *world*
+- [The nine best pop albums of 2026](234443df-ff7f-4cf6-82b3-53890c659cd7.md) · *ft*
 - [France’s divided left vies for a shot at the Élysée](fdf9abfa-506b-4b9a-8e20-8fecf206d57f.md) · *world*
 - [Wear in the World: the Notting Hill scarf that has it all wrapped up](ecdca9a7-c68f-4ada-83ca-b5a375c455e9.md) · *world*
 - [What climate change can teach us about AI](165754ca-e984-49ea-9f7e-f99f14c8575c.md) · *home*
@@ -25,6 +29,7 @@
 - [How can I ensure a family heirloom stays in the family?](c9dccd80-b55e-4d12-a5c8-1eefe527d7e7.md) · *companies*
 - [EU and UK close to steel tariffs deal, says Brussels trade negotiator](eda016ec-f37c-49dc-9dff-201f8d81d844.md) · *world*
 - [Official account of UK’s fake C4 purchases omitted multiple deals](51d71a69-5e61-41bc-ad43-6080f8c03eb6.md) · *world*
+- [Transcript: Trump and Xi buddy up at the G20](eed97b94-b0c5-4792-9e73-81df858db77a.md) · *ft*
 - [UK regulator apologises after scrapping car finance redress scheme](00cd2b9f-fe96-44cc-b71d-94fd2b794ed1.md) · *world*
 - [UK fintech survivors show the value of hard-won self-knowledge](3cfc59a2-83e5-4160-836f-aa9e9e0d2c22.md) · *companies*
 - [Andy Burnham searches for consensus on UK’s G20 plan for AI guardrails](ffb0c5e9-2dfe-4133-81ca-129d35a39e66.md) · *world*
@@ -45,6 +50,7 @@
 - [Turmoil at Japan’s Nidec deepens after PwC refuses to sign off accounts again](29b1a4a5-e0ce-4978-ac46-d9e2cce3b45c.md) · *world*
 - [The challenge for the political centre](cda8b251-f888-48fc-b445-189fae851d06.md) · *world*
 - [Indonesia raises interest rates for fifth time this year](bf250e74-7381-4e5f-b029-86b3e13cf5e0.md) · *world*
+- [Bridge: Aggressive reopening double in protective position sets up big score for opponents](31528d2a-0459-4029-8af6-af4b422f86d2.md) · *ft*
 - [Ten-year plan will propose spending cuts, says Burnham](8f7c6853-e74d-4477-9e65-6ca472567bea.md) · *world*
 - [Wardrobe.NYC — now in Paris](ae388933-c1f2-4c10-97ff-824d19e65112.md) · *world*
 - [France challenges Italy over EU plans for green vehicle industry](2c10b243-8a6e-48ac-978a-173e7d61d0ee.md) · *world*
@@ -61,6 +67,7 @@
 - [BBC told to move HQ out of London as part of new funding deal](bf291329-7b4b-4006-a3e6-db7f63e80e5e.md) · *world*
 - [AI build-out ‘more than twice as expensive as the telecoms bubble’](006386b2-a53a-4d03-9504-eed5fc8b60a7.md) · *world*
 - [Alleged conman inserted himself into US-Iran talks](219b5814-aafc-4874-9586-4adc6dd5df82.md) · *home*
+- [Frisco King review — Samuel L Jackson rails against modernity in easy-breezy comedy-drama](69c94170-acb4-4257-916a-4391a83dfc68.md) · *ft*
 - [Where is France’s ‘Lisnardmania’ going to lead?](b853c508-895f-48eb-9dff-b79d9cacdfc4.md) · *world*
 - [AI filmmaking risks turning us into passive consumers of culture](adfd5c18-2b99-441b-b0bb-89333424f5de.md) · *opinion*
 - [How Andy Burnham’s £150 levy could leave the BBC richer but more divisive](e4715f80-4342-45b8-a383-0fe4e5ed00e0.md) · *world*

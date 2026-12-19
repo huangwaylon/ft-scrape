@@ -1,6 +1,6 @@
 # 2026-07-05
 
-36 articles · [July 2026](../README.md)
+39 articles · [July 2026](../README.md)
 
 - [Donald Trump defies storms and heatwave to deliver July 4 address](e197cb3f-0329-4c3f-8f04-3f0b768cdb30.md) · *ft*
 - [Cider wars brew in the EU over relabelling proposal](b2b7cbeb-511e-41ce-982b-a08b070f0171.md) · *ft*
@@ -25,7 +25,9 @@
 - [The Europeanisation of Nato is ever more important](14e18591-a2a4-4011-b77d-48fa74dab7f4.md) · *ft*
 - [US voters say Trump’s Iran war not worth the cost — FT poll](f1fe0dae-d22b-4284-b0f9-fa10f717af1c.md) · *ft*
 - [Iran leadership shows unity at Ayatollah Ali Khamenei’s funeral, but successor absent](a3dedf8e-f0fa-4646-a18e-5842c7359e3c.md) · *ft*
+- [France’s richest man ordered to pay €22.5mn in back taxes](5df9fa06-9719-4de5-b454-53b49346382d.md) · *ft*
 - [Parliamentary watchdog urged to investigate Nigel Farage over benefits from fraudster](b6557e3c-c5ab-404b-9f0d-a922a76ac866.md) · *ft*
+- [‘Return’ powers to Holyrood taken after Brexit, Scottish minister tells Burnham](18fee7c3-45e3-4b8f-9b8c-c42e19a7df97.md) · *ft*
 - [Saving Nato in the era of Trump](25f274b2-69ba-4768-bcc6-aaddaea8030a.md) · *ft-view*
 - [Data centres are a crucial test of US industrial resolve](8cb4128b-8dbc-45fd-afdc-1e6f2530536d.md) · *technology*
 - [China releases Christian pastor after appeal from Donald Trump](3775709b-1d55-4f0c-9148-2fa6d05bb9ad.md) · *ft*
@@ -34,6 +36,7 @@
 - [Netanyahu government defies Israel’s top court over TV regulation](20450f5c-757f-440d-a06e-6fa997f74754.md) · *ft*
 - [Nato leaders gather for crucial meeting in Ankara](81d702fd-28d4-4b46-aec3-60e71b53786a.md) · *ft*
 - [Andy Burnham warned over lack of cabinet as Number 10 transition talks step up](66ad1f4e-fde5-4967-9877-1a85361f1628.md) · *ft*
+- [Fifa reverses suspension of star US striker after call from Trump](a858d225-59b8-4a85-866d-77055e7bfd58.md) · *ft*
 - [UK regulator warns of ‘arms race’ to keep up with AI use in financial services](7f501320-9037-410f-b8e7-3111b9041311.md) · *markets*
 - [FirstFT: US voters say Trump’s Iran war not worth the cost — FT poll](d653e868-086c-4b15-a140-23081ac562a2.md) · *martin-wolf*
 - [School politics class: White House seeks $88bn from Congress as Donald Trump clashes with Republicans](fe84ceb2-6028-4102-916c-57564276f89d.md) · *ft*

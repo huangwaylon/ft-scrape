@@ -1,6 +1,6 @@
 # 2026-06-22
 
-149 articles · [June 2026](../README.md)
+154 articles · [June 2026](../README.md)
 
 - [Correction: three bidding groups](fc426d76-2eb9-4544-8a76-48d079619e71.md) · *ft*
 - [Letter: New mines are not the only source of critical minerals](0d8d1653-8412-4dfe-99e3-b5e0d9b7184f.md) · *ft*
@@ -32,8 +32,10 @@
 - [Can the Post Office reinvent itself?](a80bfaf4-ea82-4425-a6ef-2f277a23b5af.md) · *ft*
 - [New home builds set to fall short of government’s 1.5mn target, Savills says](09b7f623-22f4-42d1-b23a-f3bdf5f0f4e7.md) · *ft*
 - [How Benjamin Netanyahu’s big moment backfired](e8ea1e5a-f681-4c9b-9549-e7000842054b.md) · *ft*
+- [Iran war supercharges electric vehicle uptake in Africa](14cb294b-cdf0-4623-9393-3287fb85a4e4.md) · *ft*
 - [UK’s out-of-town retail parks ‘effectively full’](490d94d6-0511-4f0c-bf1a-b2c85099999f.md) · *ft*
 - [Ireland says it can secure an EU capital markets deal this year](022cb596-b92a-4fe3-838d-1e536cb95a7d.md) · *ft*
+- [Italy open to Germany joining fighter jet project, says Leonardo chief](4c5df333-b164-4ee8-be28-c17c17fbae54.md) · *ft*
 - [The Great Frog, the punk-rock ringmaker beloved of bartenders](0ce2deca-cb0a-47c1-93ce-733e2e326347.md) · *ft*
 - [Burnham will have to be brave if he wants to get Britain growing again](0f752e27-5268-4a6e-a45d-c48d13fb8ef0.md) · *martin-wolf*
 - [God makes a footballing comeback](ab6f5b7c-3858-4ba1-a93c-543b2c7458c2.md) · *ft*
@@ -50,6 +52,7 @@
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](0d0d2284-c142-420f-8cc1-4db7649e6bc2.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](10e2abff-eb21-4246-b1cb-fc5d7e0e9363.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](19cd2aae-c9a8-495e-9e3d-fa2e9594dedd.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](28fdf65c-04d0-449b-ab5f-6c8b9cd5e443.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](2ac0bb98-e869-4598-8698-a76a2e19cd41.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](324fc34d-6bd0-4960-a338-b8d1b7c79fcb.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](341b0bec-ae74-4220-aaa9-e8384772d4c0.md) · *ft*
@@ -70,6 +73,7 @@
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](94be636c-abeb-4d18-b867-167253c54f3e.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](94f0caa1-cdbc-407c-a68e-5d820e985a13.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](9697b375-b61a-4eb6-b9e0-57280edae4b0.md) · *ft*
+- [Starmer resignation as it happened: Burnham poised to become UK prime minister](9f623199-0594-4e18-895c-f1d06aa8a41e.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](a93448b3-f034-496d-8841-f3a496390fca.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](ab04449e-ebe6-4c46-ac4d-a0a2025adbae.md) · *ft*
 - [Starmer resignation as it happened: Burnham poised to become UK prime minister](ab292b0b-81a6-4936-9070-184b669f45e3.md) · *ft*
@@ -108,6 +112,7 @@
 - [Germany reaches deal to buy 40% of Europe’s biggest tank maker](1bec7e7a-3a37-48b1-899a-2090ebfe7f67.md) · *ft*
 - [Burnham poised to succeed Starmer as UK prime minister](71001d5b-4567-4ac3-b4ec-355fa89efaf6.md) · *ft*
 - [Simon Johnson: ‘Nobody needs as many white-collar workers as they used to’](233b76cf-2e30-48bd-96fc-b996ad5e307a.md) · *technology*
+- [Chess: Magnus Carlsen loses four in a row in Hong Kong](c76ed368-8716-4569-8635-6606a5b67e6c.md) · *ft*
 - [AI law firm wins UK court case for first time](b4f8f589-6771-4df5-ac4d-cb15d94991fb.md) · *technology*
 - [Germany’s Strait of Hormuz mission hits delay at Bundestag](5f7d48b8-06e8-4632-9868-bb31c6d590cd.md) · *ft*
 - [Even a partial deal with Iran will help the slow journey to trade normality](2ba4c714-2d2f-4c68-b245-97f28c3cfd88.md) · *ft*

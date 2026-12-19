@@ -1,6 +1,6 @@
 # 2026-04-08
 
-197 articles · [April 2026](../README.md)
+199 articles · [April 2026](../README.md)
 
 - [Letter: Private capital won’t be trigger for the next crisis](5c9939bf-3c85-43b0-b605-842f24cd8753.md) · *ft*
 - [Letter: The death knell for journalism as we know it](252294f0-5b9f-4003-ad63-b7ab351387ca.md) · *ft*
@@ -45,6 +45,7 @@
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](44bb5e5a-b3ed-4960-a27e-ea03796d8138.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](477fbdab-3b47-459d-9a1f-4be359ee7cb1.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](49b5549b-3e53-47e2-97f7-5b67a481e83b.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](4a222a57-3575-4020-bde8-e8bb9d0bed9c.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](4f832372-3bc1-4e6e-abe8-b29250cbdaec.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](50175edb-b777-4eda-9b5c-a6004bf48253.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](521c0ca3-a84a-4147-9ea1-a78ec6e491fb.md) · *ft*
@@ -80,6 +81,7 @@
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](94f09424-c9e9-49f8-a04f-34648b7d531f.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](96dc3c44-1ac9-4272-bbe9-4ffb7314c136.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](98174f37-980c-47d6-874e-f06a88fe269f.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](9ba801e2-ef6c-4bdd-b6a2-0f5053558a03.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](9c5e4aab-ebdf-4af2-b7b6-58882032f49c.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](a890f096-b11b-48ce-91d4-b84b9f9c108a.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](ab2029a2-9803-4837-acae-680d8e7cc12d.md) · *ft*

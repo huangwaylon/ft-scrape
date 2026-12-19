@@ -1,20 +1,24 @@
 # 2026-08-02
 
-35 articles · [August 2026](../README.md)
+40 articles · [August 2026](../README.md)
 
 - [Chinese VC firms rush to raise funds after three-year drought](e6e4d553-2474-43e4-bc25-0f1cb952f66d.md) · *technology*
 - [Australian farmers in trade dispute over pineapple import plan](89450629-32d9-495e-b287-42156e1aa68a.md) · *markets*
+- [Indonesia wanted to give every child free school meals. How did it go so wrong?](a0ba8b07-2fa2-463b-b80c-55692ae0bf61.md) · *ft*
 - [Donald Trump says he cancelled Iran strikes at request of Middle East nations](9cb84920-075e-4fa4-b1cb-dfc55d5845f4.md) · *ft*
 - [Don’t pretend jokes can’t lead to political violence](6a3abcca-1477-4daa-9481-1a63492601a9.md) · *ft*
 - [In praise of deadlines](027b3b21-75d7-49fc-b3f7-70dd67fe0461.md) · *ft*
+- [Our top 10 recipes of the year so far](00edb51a-a2dd-4115-84f5-99c997bd92e7.md) · *ft*
 - [Bangladesh’s future depends on the military distancing itself from politics](383b816c-cef4-40e0-b49c-6237f43a390a.md) · *ft*
 - [German carmakers flood jobs market with managers after wielding axe](e345d51f-11f7-4d4d-8f09-86dd3a225597.md) · *ft*
 - [Apple struggles to keep pace with AI ‘bug’ hunters](4532122d-90f2-4433-9df6-ca99d8a141d2.md) · *technology*
 - [Foreign bidders woo UK companies with ‘bear hug’ takeover offers](cf204cc3-fe8e-4950-a84d-6884f54b7248.md) · *ft*
 - [Freemasons seek a new generation of members](edf72126-a478-4d2d-9825-761a9562fd47.md) · *ft*
+- [MPs call for routine lead testing for children living near abandoned UK mines](b15dbbf8-d479-4be6-ba3c-c7e6831fbcca.md) · *ft*
 - [Italy’s Giorgia Meloni bets big on nuclear power revival](6a987490-f3f8-45f7-8b1c-fd09d9fa874d.md) · *ft*
 - [Air France-KLM targets easyJet passengers during takeover turmoil](43ecc4d5-202b-42f5-beb9-9aecca919f6d.md) · *ft*
 - [Who needs junior markets like Aim anyway?](fbc26742-c2a8-4509-ad13-8ad61139f41f.md) · *equities*
+- [Iran sets pace in war with Donald Trump](a29819ef-ffb9-4d2a-9925-e3d6e6e6e797.md) · *ft*
 - [Morgan Stanley’s IPO after-party: a wealth management bonanza](3f651fa0-3362-4a16-9ac1-992291c5f68a.md) · *markets*
 - [‘Voters have had it’: influence of pro-Israel lobby group sparks backlash in US](889c551a-88ab-451a-87f5-cdec65467a64.md) · *ft*
 - [What percentage of UK households are net contributors?](9f81d98b-ac0f-4650-8d3b-6b596c50bae2.md) · *ft*
@@ -30,6 +34,7 @@
 - [A red card for the boss of world football](162287ce-0267-47e9-aeee-16f93d3fc309.md) · *ft-view*
 - [Earnings season reaches a peak](21896669-cce4-43cb-8e7b-e40520e9ac91.md) · *ft*
 - [Monte dei Paschi explores Banco BPM takeover after ‘merger of equals’ talks collapse](4ce36d22-571d-4532-8a8f-078e8fba34ff.md) · *ft*
+- [Hugo spritz boom shakes Aperol’s fizz](9b9a6587-fef4-41c7-864f-4e29dff74afc.md) · *ft*
 - [AstraZeneca holds talks with Bristol Myers Squibb over $400bn tie-up](e9027253-e13c-460a-a4b1-f9047e5a6ca7.md) · *ft*
 - [Trump claims Iran talks under way despite denial from Tehran](c9bd508c-2915-4b34-a5a5-553bff9548a5.md) · *ft*
 - [Labour overtakes Reform UK in opinion polls for first time in more than a year](43636916-1879-4315-9ed3-9437d7526179.md) · *ft*

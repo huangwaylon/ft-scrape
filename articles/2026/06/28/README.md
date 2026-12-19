@@ -1,12 +1,13 @@
 # 2026-06-28
 
-47 articles · [June 2026](../README.md)
+49 articles · [June 2026](../README.md)
 
 - [Chinese tech hub’s shift into robotaxis leaves drivers by the wayside](b1445598-e5e3-4530-9e82-e0155c44106b.md) · *technology*
 - [The Bethlehem Project: Steel’s legacy looms large](d42b3eb4-7a19-46e7-a200-d40386861368.md) · *ft*
 - [Bonus episode: Rahm Emanuel on how to fix America](de957fa2-37c2-4815-a327-efd7149a9e03.md) · *ft*
 - [Bond giant Pimco flexes muscles with private placements push](5bd2ea32-4cb1-4575-9cb5-10c528aacc1e.md) · *markets*
 - [America seeks its McDonald’s model for missile making](06cf309b-ff32-4698-8bc3-232086063b51.md) · *technology*
+- [Golden hour: Our best apricot recipes](3848d9c1-9d7f-4d14-b763-f818a46c6610.md) · *ft*
 - [How Hizbollah’s fighters ended up in court](3ecb3099-f19e-41e7-84f2-695b746661df.md) · *ft*
 - [Adidas in fight to retain design rights for World Cup ball](ff32eeea-3530-44e6-bab6-6d68511e5c43.md) · *ft*
 - [Inside Rolls-Royce’s quest to return to powering short-haul aircraft](1d7b80f6-943a-494f-8013-e2b618b5d442.md) · *ft*
@@ -45,6 +46,7 @@
 - [Airlines brace for up to $127bn in extra costs from carbon credit shortage](5d43c484-883b-464f-92c5-6555a9f24f5b.md) · *ft*
 - [Grim legacy of ‘Chavismo’ hinders Venezuela’s earthquake response](ff881e75-92ed-4bcc-beb6-cd833b57fd4c.md) · *ft*
 - [Andy Burnham sets out ‘10-year mission’ to raise living standards](bff84ab6-7458-49ba-a21a-25883027a86e.md) · *ft*
+- [Royal Navy rethinks frigate plans to focus on drone warfare](44f96401-b756-4517-821c-21e1f2b3f59a.md) · *ft*
 - [FirstFT: AI fuels record number of power sector deals](1efdddb9-e72c-43c4-bbe5-d5e2aba00c1e.md) · *ft*
 - [Putin admits Ukrainian drones are causing ‘problems’](b6a405a1-876d-4844-8ca9-8bc19b58a2b2.md) · *ft*
 - [FT Crossword: Number 18,412](acdb8548-5148-45a5-9a4d-ec597385902e.md) · *ft*

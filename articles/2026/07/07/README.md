@@ -1,14 +1,16 @@
 # 2026-07-07
 
-124 articles · [July 2026](../README.md)
+132 articles · [July 2026](../README.md)
 
 - [Call for entries: High-growth companies Asia-Pacific 2027](e27443f7-4cc9-4c06-a22a-b239896c2b7c.md) · *ft*
 - [England go on to next round in World Cup following late-night defeat of Mexico](aca5e4c9-9b33-481d-8dac-81a8075d945e.md) · *ft*
 - [‘Payback time’: Indonesia’s ‘dragons’ versus the president](0653b536-e2e7-4095-8085-18e52dde53af.md) · *ft*
 - [Correction: £24.3bn](3ed0cc74-4a94-4028-8bb2-efdd234f0b72.md) · *ft*
 - [Correction: Saks’ net debt](bec1ae25-2302-4c03-8b16-1549bc0dc9bf.md) · *ft*
+- [Correction: use of AI models](1403bf4b-8c35-49c2-80b5-1828286a841b.md) · *ft*
 - [Letter: Jab rollout offers lessons](9dfd7c9c-b7c8-429d-9e96-aafdab9521b3.md) · *ft*
 - [Letter: A permanent home for long-term growth](61476288-dfe9-49b4-a9c7-2dc150c735aa.md) · *ft*
+- [Letter: NHS feels the heat in antiquated buildings](057f3ad0-e305-4432-8789-599cfc949ae0.md) · *ft*
 - [Letter: StubHub ruling targets drip pricing, not dynamic pricing](ac573b74-a905-4ae2-81bb-2e670ed0aee1.md) · *ft*
 - [Modi government faces backlash over petrol-blending](61dede4b-23da-44fe-a480-b3d047a212fc.md) · *ft*
 - [US crash out of World Cup after Trump red card controversy](ad3ab4ac-aea7-44d1-8b89-4fd6456f9ab1.md) · *ft*
@@ -19,6 +21,7 @@
 - [German business leaders warn Merz more is needed to prevent ‘lost decade’](92ca68d2-f0d7-45ab-9811-437ee45e8d5d.md) · *ft*
 - [Greek shipping companies made almost $4bn carrying Russian oil in past three years](d8518934-3618-43dc-af91-63a948c9bae3.md) · *markets*
 - [Volkswagen needs sense-makers at the top](e9a5a84b-d392-4067-ba06-47f217f9512b.md) · *ft*
+- [One Hundred Guinea Pigs by Gustavo Rodríguez — a surprisingly life-affirming tale of assisted dying](4a379e6e-ed4a-4046-803d-0d3a463a3f8e.md) · *ft*
 - [Three cases that show devolution is no panacea for the UK](66c5fd81-24cb-4a3d-b8a7-40dc7c4f1055.md) · *ft*
 - [How Europe would fight without America](ffd323d9-8a8c-4b67-ae0d-208c8f994ece.md) · *ft*
 - [How Istanbul’s smaller museums tell its bigger story](c8e4f0ef-5044-4f52-ac37-5797ba41670b.md) · *ft*
@@ -27,6 +30,7 @@
 - [Trucks cannot replace Strait of Hormuz shipping, says top freight forwarder](da498c3b-2d0b-4381-bfce-480c48903a2d.md) · *ft*
 - [Roadside rescuers may still bump up against a driverless future](0f13c84f-915c-4abf-9b7b-6f8a97b960ec.md) · *markets*
 - [Canada tells UAE it is not ready for its C$70bn investment](04a278b3-9358-4082-a204-bacd11c96860.md) · *ft*
+- [Retailers warn over potential scale of Andy Burnham’s proposed warehouse tax](c6337a2e-533d-4d7e-90e9-83e3a61bbeb7.md) · *ft*
 - [London’s Tube nears a decade without new air-conditioned trains](cdd5a91b-72f2-457b-ac18-6ca092dde1fd.md) · *ft*
 - [Growing UK pension surpluses fuel debate over what to do with excess funds](e7b9bc92-671e-45a9-a2f1-e156707d1432.md) · *markets*
 - [EU to delay pre-authorised travel system after border chaos](de332c29-8270-44d8-b535-aabc42692f03.md) · *ft*
@@ -45,6 +49,7 @@
 - [Google and XTX back German fusion start-up as nuclear bets proliferate](3b1665f4-9a48-4ec1-a0bc-528c528db96e.md) · *technology*
 - [FTAV’s further reading](ddbd8572-9e36-44d8-b10e-b688c8891b1e.md) · *alphaville*
 - [US revokes waiver allowing Iranian oil sales after tanker strikes in Strait of Hormuz](0a1c6329-2be0-4d7a-b7ab-82f81511bde2.md) · *markets*
+- [The brutal logic of housing London’s homeless](3b428e40-df03-42a8-bc8a-ffdcc92356bd.md) · *ft*
 - [Explosions shake Damascus as France’s Emmanuel Macron visits](254d8a92-03ae-4ce6-9ede-b8b6fff3d569.md) · *ft*
 - [Top banking watchdogs issue stark warning over AI-driven cyber attacks](304cdbb9-c161-4e40-af4d-6df1d2ff5363.md) · *markets*
 - [SpaceX wins bullish recommendations from Wall Street banks](ea0a1a37-75a0-4658-93c1-d58bccaacf2b.md) · *equities*
@@ -82,6 +87,7 @@
 - [Farage by-election move as it happened: Reform UK leader quits as MP](9878ad87-bc64-49d5-a1d8-b9d34db826a8.md) · *ft*
 - [Farage by-election move as it happened: Reform UK leader quits as MP](9deeaf8a-01f8-489e-92e7-d9bd19735468.md) · *ft*
 - [Farage by-election move as it happened: Reform UK leader quits as MP](a2106453-5f44-4d89-b086-51d7b07943bf.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](a305256b-3c49-45a8-ad4b-275f71e4d761.md) · *ft*
 - [Farage by-election move as it happened: Reform UK leader quits as MP](b9daf9c1-0484-4ae6-a7fc-6d89c50e463b.md) · *ft*
 - [Farage by-election move as it happened: Reform UK leader quits as MP](c10ac5b2-00ba-47c1-85db-a6754e2794e6.md) · *ft*
 - [Farage by-election move as it happened: Reform UK leader quits as MP](cb6f10a8-bf73-498b-aa02-d91f526ed969.md) · *ft*
@@ -113,6 +119,7 @@
 - [Tories and Labour try to call Nigel Farage’s bluff](1e7c34d9-d816-4a66-a1e7-3d34c4b34932.md) · *ft*
 - [High-spending online gamblers will face financial checks in UK](b950aa5e-a0e7-48ec-84d4-94edc5fd6f76.md) · *ft*
 - [A quick guide to Nigel Farage’s gamble](b6776af8-8fb8-4059-b77a-b9553f61ef38.md) · *ft*
+- [Nigel Farage tries to ‘take back control’](ecff1d73-5895-45ca-be09-ee0d888f2e16.md) · *ft*
 - [Saudi Arabia blocking payments to UAE accounts, businesses say](07d5de48-468d-4ba9-ab82-dcfeef5f0dae.md) · *ft*
 - [French far-right leader Marine Le Pen says she will run for president](3c0ecc58-630b-4d74-8abd-b17eb73116cf.md) · *ft*
 - [Aberdeen-backed internet provider seeks buyer after steep losses](6fe29d89-3784-4d48-a1e6-6133c44327e9.md) · *ft*
@@ -124,5 +131,6 @@
 - [‘Nigel can fix it’ — what Clacton voters think of Farage’s gambit](80502ba6-49d8-4428-ab76-7b81ab96e512.md) · *ft*
 - [Transcript: Software stocks got crushed. Did they have it coming?](27592b83-0fa2-4bf2-a135-c884e5b7c601.md) · *ft*
 - [US and Iran trade strikes after attacks on tankers](c7dac217-4a77-4640-9aa4-17ae7b0d5c0c.md) · *markets*
+- [Marine Le Pen’s massive double gamble on presidency](82523acf-a51d-4e6a-bb19-60d0c7899b6d.md) · *ft*
 - [FirstFT: Trump declares US-Iran ceasefire ‘over’](5f6b653e-2016-48a8-a5c9-8b32eb709f62.md) · *martin-wolf*
 - [FT Crossword: Number 18,420](c9d5fbb3-9f2e-45a7-8963-faafd6f8fed5.md) · *ft*

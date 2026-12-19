@@ -1,13 +1,18 @@
 # 2026-09-07
 
-58 articles · [September 2026](../README.md)
+80 articles · [September 2026](../README.md)
 
+- [Correction: Citadel](70abbeb1-09a1-47c0-a193-e58879093fc4.md) · *ft*
+- [Letter: US wars undermine financial credibility](c684a018-1580-4e0e-8285-3b13513d351f.md) · *ft*
 - [Letter: Ukraine chicken baron’s environmental footprint](b874ca40-959a-4841-99c8-929384684351.md) · *ft*
 - [Letter: At this rate satire won’t survive his presidency](656091f8-9150-4bd1-b70d-8d0ce6ddc01f.md) · *ft*
+- [Letter: How de Gaulle doesn’t fit modern political templates](5a9a3379-6b98-4ada-ab6d-a7888b0f3e37.md) · *ft*
 - [Letter: Governments and Big Tech must act as one on AI challenge](56788cf5-657f-4ea5-be34-cb847a8c1a1d.md) · *ft*
+- [It’s not about seeing the Bayeux Tapestry. It’s about being seen, seeing it](82d7845c-7f2c-487d-8c35-d7419e3b3a35.md) · *ft*
 - [Thermo Fisher CEO: ‘Society broadly embraces the breakthroughs’](e92ba149-cdf4-4e77-93e9-085ace0d5aab.md) · *ft*
 - [The masters in management in charts](9bfb8625-9962-4fd8-8c06-15e162110d4a.md) · *ft*
 - [European business schools dominate FT Masters in Management ranking](e1be5ce1-aaf3-4177-a1b3-1e55eccaac40.md) · *ft*
+- [How to get on course for a masters in management](7ad9562e-5268-4408-b0da-a9adc98df75d.md) · *ft*
 - [Masters in Management 2026: Cems and Qtem programmes](15dffc0a-0e3a-4557-9500-ed50af47feab.md) · *ft*
 - [A foldable iPhone: John Ternus’s first test as Apple CEO](b8ef3757-6889-455e-9d5f-3c5cc55bf9ce.md) · *ft*
 - [ArcelorMittal faces green steel price test at flagship low-carbon plant](d6b990f3-7cd8-49b6-b310-53356ea14c90.md) · *markets*
@@ -21,12 +26,16 @@
 - [FNZ: the Credit Suisse spinout haemorrhaging cash](738f043b-9d26-401c-aee6-7a64a257fda2.md) · *markets*
 - [Tax losses have become a hot property in sports M&A](4aba032b-f3f4-48c0-8f56-1c7a739e21ae.md) · *markets*
 - [John Ternus’s first test at Apple: selling a $2,000 foldable iPhone](8bbc2b5f-d1fc-4d8d-8085-4c27c362653a.md) · *technology*
+- [Trump is putting European security in peril](3fd1541c-7e1f-44c0-bd10-0d94174e5c0a.md) · *ft*
+- [Concerns raised over ‘tick-box’ staff training as UK employers choose short online courses](4d52d097-a4f0-423e-a483-1dfe60fa6ff3.md) · *ft*
 - [Bonds have become bonds again](e8eb7c0f-a50e-4c77-b7f0-dfe4cb11dac9.md) · *markets*
 - [Why America’s debt binge is starting to matter](8827baa7-163d-4122-9ea8-a2c9ff6e8a4d.md) · *markets*
 - [Venezuela-US oil deal risks violating local law, say experts](85960069-75fb-4997-9ff7-9b641ec997cd.md) · *markets*
 - [EssilorLuxottica overhauls management after rift with founder’s son](c94548ff-615d-49b5-87e6-1d5cd61f1537.md) · *ft*
 - [Narendra Modi fails to dull gold’s lustre in India](7c0f6eeb-ed05-4bd5-86e7-ff3b1466e196.md) · *markets*
+- [Transcript: A foldable iPhone — John Ternus’s first test as Apple CEO](37503738-41c8-49e2-8409-19b45e56c207.md) · *ft*
 - [China pumps $54bn into banks and insurers](8012b60e-c74e-49bc-9200-d37f13b4a135.md) · *ft*
+- [Few signs of persistent price pressures in UK and Eurozone](cd0f8ee2-7c47-4b23-b8dc-161d4ac96e2b.md) · *ft*
 - [Could the DMO take the BoE’s long gilts off their hands?](b08623a1-a976-4c5f-b247-0935643124fb.md) · *alphaville*
 - [Guggenheim unit warned over internal controls](aa7371f6-5f88-4a14-a5d3-aab04a8a6705.md) · *ft*
 - [EU to table ‘Buy European’ public procurement rules to push out China](f8e97cdb-6edb-4cb1-ae38-b3c0ceeba485.md) · *ft*
@@ -35,28 +44,41 @@
 - [John Healey seeks to reassure bond markets as fiscal problems grow](4d8d12a0-ed3c-4955-be63-d15225b105b6.md) · *ft*
 - [Port demonstrations prompt questions for authorities and government](35b0a1b7-f524-4f49-9e87-ee25d75c8b14.md) · *ft*
 - [Iran to raise petrol prices as US war triggers shortages](15d59180-ea46-4441-9c45-d6be584ae911.md) · *markets*
+- [Strong economic case for tackling pollution and climate change together, UN finds](3aec1adc-6b22-40d5-ab0f-2e943ce9d148.md) · *ft*
+- [UK seeks to end Northern Ireland budget deadlock](1aa587fc-989c-46ea-b140-e59a6ed82ba4.md) · *ft*
+- [Inside PepsiCo’s battle to remake Gatorade for the Kennedy era](116cc01f-44b3-41f8-b76c-ae340f38874e.md) · *ft*
 - [AI computing demand may never be sated, says CEO of Nvidia partner Iren](27c07fd7-dc7d-42ec-9b89-38bb14cc1676.md) · *technology*
 - [Republicans fear Trump has turned toxic on the campaign trail](3edf3717-4737-424c-9162-d330851edcf6.md) · *ft*
 - [US voters reel as fuel prices hit Labor Day record high](da937483-cda9-4417-9257-540c680696c3.md) · *markets*
+- [Friedrich Merz in ‘shock’ as far-right AfD celebrates ‘dream result’](ec1396b9-185e-4a55-86d6-36a560b549fb.md) · *ft*
 - [Saudi Aramco oil facilities hit in new strikes](9ffb0fb3-51f6-4aa8-9270-a949196bf441.md) · *markets*
 - [China’s Global Strategy Under Xi Jinping — the plan to shift power from the west](ace61021-f3be-47a7-9117-b9f0c63d40d1.md) · *ft*
+- [Top Serbian officials attend funeral of war criminal Ratko Mladić](b4931617-7116-4bf4-af9a-2cfcbc0424b0.md) · *ft*
 - [Martha Argerich dazzles with the Munich Philharmonic at the Proms](188ab99f-60d0-4b01-8ab8-6c118e8eebc5.md) · *ft*
 - [Jay-Z brings three decades of New York swagger to London — review](52bd8838-b0a8-4e05-a574-4f4a38487ad7.md) · *ft*
 - [Canada is fated to try to do deals with Donald Trump](d7139a47-2882-4e4c-8c8d-78e3a9a17c03.md) · *ft*
+- [Chess: England seniors almost sweep the board at European championships](952806e6-a1a9-401c-b935-c1b05d040de6.md) · *ft*
 - [Yen surges to six-month high as traders stay alert for signs of intervention](d86643d2-c98c-4e19-b066-c97b50819b7e.md) · *markets*
 - [US shale pioneer takes fracking to Australia’s remote gas frontier](4f3d6511-782b-4f10-9459-823a5ba7c669.md) · *markets*
 - [Deutsche Bank settles €152mn lawsuit with former executive](eb18eb97-8e68-4d9d-b77c-0b0dedd47c59.md) · *ft*
 - [A German election result heard around the world](06f51592-d259-4f53-b74c-31279414674d.md) · *ft*
+- [Vox rides high in Spain over Ceuta migrant crisis](c703f1af-f8a6-43c0-94fb-04637259c295.md) · *ft*
+- [Volkswagen strikes deal to shift plant from cars to air defence](c6aeaefc-c978-4b0a-8a25-0e336e1872a6.md) · *ft*
 - [‘Chimerica’ is now a chimera — and global stability is the victim](8c5c7c44-c9fd-4326-b09a-9f58e3f144b9.md) · *ft*
 - [And the FTAV charts quiz winner is…](380e0539-c591-4b51-bfa1-91079b18de3a.md) · *alphaville*
 - [Law schools tell students to put AI away](8ddd3668-5858-45c3-b34f-a6bafc678187.md) · *technology*
 - [Oil closes in on $100 as renewed supply crunch looms](c8167dc7-f472-4846-8005-ee18b23736a8.md) · *markets*
 - [Belgian-Chinese researcher arrested over suspected theft of chip secrets](356cf253-7711-4a89-8139-5b0152824975.md) · *technology*
+- [Primetime film review — Robert Pattinson is silkily vampiric as a TV paedophile-hunter](66fbff30-1b13-4e7a-8c01-cb9b0ba58bef.md) · *ft*
 - [Billionaire trader Chris Rokos to leave UK for Greece](43efa6c1-6b37-4ddc-9a1d-b085bfbdba06.md) · *ft*
 - [Africa’s richest man seeks to raise $1.6bn in continent’s biggest IPO](cc750a77-fd63-40e9-be6e-99bd7c9a96a5.md) · *markets*
 - [Pricey oil is laying the groundwork for its own decline](f7f164ea-83eb-44d6-93e5-ecec8b2648d9.md) · *markets*
 - [Germany’s Merz is running out of time](63573658-c54d-44ef-87b8-cfecb1dd1f3c.md) · *ft-view*
+- [UK ministers to be encouraged to take more legal risks to push through policies](97477741-5227-4783-ab30-2b94090b4d43.md) · *ft*
 - [Donald Trump calls for Bombardier boycott as Canada hits US with tariffs](a7011878-b0b7-4e7f-8f5a-e7d9d662fd47.md) · *ft*
 - [India’s biggest private sector bank grapples with leadership vacuum](84296a52-8730-456a-b062-f3b8ef847edc.md) · *ft*
+- [UK set to announce trade ban on Israeli settlements in West Bank](1f71d2d0-d2e2-46da-a96f-99d20936223e.md) · *ft*
+- [FT Crossword: Number 18,474](d08aa482-e0b5-4b83-a4b8-5885b4a11a68.md) · *ft*
 - [UK competition watchdog seeks to work with MoD to curb bid-rigging](3b554034-a3e8-43f7-a3f8-27828cf2ed17.md) · *ft*
+- [British voters oppose welfare cuts for disabled people, survey finds](1a0d5293-d764-4e2f-82c4-10fdb15e0a70.md) · *ft*
 - [Letter: Big Tech needs journalism](cf439e0f-0ce3-4978-955f-8f5989807d46.md) · *ft*

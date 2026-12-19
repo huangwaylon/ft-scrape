@@ -1,10 +1,11 @@
 # 2026-09-09
 
-61 articles · [September 2026](../README.md)
+83 articles · [September 2026](../README.md)
 
 - [Letter: Another reason that students are missing out](b57069a1-551e-4948-b76a-31d71d6d0216.md) · *ft*
 - [Letter: Berkshire Hathaway’s no dividend policy works](54f615c0-fc21-44a0-9775-15dbc96c6a41.md) · *ft*
 - [Letter: US had to look to Britain for this mining technology](23d78772-f0e4-4ef1-a36d-40ee9ab10be5.md) · *ft*
+- [Letter: The branding power of the Heinz gherkin](b59d2366-3c09-446d-8dcf-ffca63fd18ca.md) · *ft*
 - [Last Seen review — Patrick Brammall searches for his long-lost daughter in this Harlan Coben-esque thriller](61faf30d-751a-4537-b8c1-4ba5322107be.md) · *ft*
 - [DeepSeek fundraising frenzy spawns shadow market](5e23e1bc-e340-4c51-bcce-77cf2ec5ebe0.md) · *technology*
 - [Was Jesus anti-capitalist?](07ea4e39-7076-4832-9c8c-9b3be0a3d7ed.md) · *gillian-tett*
@@ -13,7 +14,9 @@
 - [The benefits of next-generation peptides will be thinly spread](d547b293-2dd2-458b-ad29-599f76803e08.md) · *lex*
 - [Iran turns to crypto to shore up economy](c1029e47-7487-4bd7-8ed4-7512b76f1834.md) · *markets*
 - [What will the new cohabitation proposals mean for me?](e7a86df3-cf29-48d1-9ae9-c65effccdbd8.md) · *ft*
+- [Is the modern economy a bit too . . . samey?](bc814c67-2371-4d0b-b44d-1539328e5f90.md) · *ft*
 - [AI borrowing boom shakes up Swiss credit market](fb189d81-e5ce-4aba-8707-53c88dae6e60.md) · *markets*
+- [How Greece is wooing hedge funds](a60fe9fe-3905-44c0-ad32-07762cf44786.md) · *ft*
 - [Who is voting for the far-right Alternative for Germany?](ef6d5693-a5b0-445a-8f30-d514d50651e1.md) · *ft*
 - [World’s biggest relationship? Xi and Modi look to rebuild ties for 2.8bn people](6525cf15-0cf0-4fff-a3a4-298a41569d97.md) · *ft*
 - [Three delicious apple recipes with roots](afd6d5a8-94af-47e3-a167-d0b8cff30af4.md) · *ft*
@@ -24,6 +27,7 @@
 - [‘Mini-livers’ offer a new spin on regenerative medicine](b8edbaea-b299-4a40-a9b0-ee01cbb50a6a.md) · *ft*
 - [Anthropic withheld latest AI model from UK testing agency](560e1c8b-f163-4fd6-b604-e905550ac870.md) · *technology*
 - [Hedge fund billionaires’ permanent holiday](8b38f9c8-8267-4078-92a8-655b5c0ef15f.md) · *ft*
+- [Transcript: DeepSeek mania spawns shadow market](3b02db76-0108-44ef-9734-3c1a5cc84818.md) · *ft*
 - [Transcript: Was Jesus anti-capitalist?](224db71e-4aa1-45d0-bcd7-75acf6709254.md) · *gillian-tett*
 - [The clock is ticking on Senegal’s ‘total return swaps’](33d4674f-31db-4551-9ad3-c43d5c94c94c.md) · *alphaville*
 - [Europe turns to carbon capture in bid to clamp down on emissions](fd14f4ef-037f-4f13-93df-b1de701550c2.md) · *technology*
@@ -32,22 +36,35 @@
 - [Number 10 backs UK air traffic control boss as airlines hit out at disruption](88614cc3-6769-47c2-8fcb-76784cef5fca.md) · *ft*
 - [Oil hits $100 for first time since July](c8921e49-1d06-4d27-ab38-7a1d8e3d43fe.md) · *markets*
 - [‘I am the house now’: Bessent warns currency traders not to bet against yen](38d718f6-110b-4822-9403-f7d12a48cfa8.md) · *markets*
+- [Lessons from England’s school success story](d7418474-5d7d-4b4f-a496-72fa5ee20046.md) · *ft*
 - [Anthropic researcher quits over AI labs ‘gambling with our lives’](20c07191-8da6-440f-b04b-8ea0ebdd9153.md) · *technology*
 - [Thiel-backed start-up to mass-produce ‘deep strike’ missiles in Europe and US](b66ff736-528b-4e3e-a43a-f06749d01991.md) · *technology*
 - [The hot curls of Eunnam Hong](6495f82b-f6ce-4ecf-b568-cd925357c8e9.md) · *ft*
+- [How to make your retirement less of a (fiscal) drag](464142c6-7ba6-4bdb-83ca-6a4f18da4d96.md) · *ft*
 - [Sweden Democrats ride Europe’s nationalist wave](81786612-93e4-4af3-8cc9-f69434872740.md) · *ft*
 - [China’s giant trade surplus has an increasingly geopolitical twist](b397ced1-b9bc-4fe6-8dc7-20f0752e2591.md) · *ft*
 - [Silver Lake to merge French software groups Cegid and Silae in €10bn deal](2cc88608-04b2-4dcb-8c89-698f251de170.md) · *markets*
 - [Millennium to open office in Greece after investor charm offensive](bce40838-6b08-4a04-9937-627bdf64a1a9.md) · *ft*
 - [UK PMQs as it happened: Andy Burnham signals more support on cost of living](1ad3f6e0-746b-4417-a1e3-9aa2c8f4aae8.md) · *ft*
+- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](2641702f-fbbf-4564-b665-5173746d9fc4.md) · *ft*
 - [The Future Starts with Us by Gordon Brown — Brownism without the reckoning](2f8e54d2-ec95-48f1-a2a8-d34c774f48f8.md) · *ft*
 - [UK PMQs as it happened: Andy Burnham signals more support on cost of living](8574ba4e-ec24-4baa-b9b2-22a31287bf95.md) · *ft*
 - [UK PMQs as it happened: Andy Burnham signals more support on cost of living](91f0772f-444d-46b6-a279-c9a3d8fd0946.md) · *ft*
 - [UK PMQs as it happened: Andy Burnham signals more support on cost of living](96097a07-3164-4699-a646-49fb3ca9b90c.md) · *ft*
+- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](af8a9fad-099f-4307-ae9c-6cbd78b84e3e.md) · *ft*
 - [UK PMQs as it happened: Andy Burnham signals more support on cost of living](b6f7e0f4-ab56-4c7a-9238-44d83c244298.md) · *ft*
+- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](dcb2d78c-b808-42c6-9f9f-31122c3051b1.md) · *ft*
+- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](dd9373af-ce75-49a6-9109-49de6c4146f6.md) · *ft*
+- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](ff8401e5-82bc-4483-9266-55a73d1dc003.md) · *ft*
+- [Mariana Mazzucato: ‘I’m not talking about utopias’](864ba0cd-a746-4c6b-99c3-ece80ac8be90.md) · *ft*
+- [Saudi Arabia’s other war enters dangerous new chapter](07e5851c-5e3b-43a8-ad23-527c0f191089.md) · *ft*
 - [How to fix the brittleness caused by Treasury basis trades](55a506e8-8cba-4d8e-bf1a-e5d3e6682677.md) · *alphaville*
 - [Richemont promotes founder’s son as Cartier owner steps up succession planning](2f42eeda-0ca8-4fcd-a635-245b6dafbf1d.md) · *ft*
+- [Police investigate Reform UK over donor sting](73c6c2f1-349a-4aeb-9d90-0268e3dcdc65.md) · *ft*
 - [Serbian leader Aleksandar Vučić calls snap elections](06c80195-c7b7-4423-a4ef-90056d1864f9.md) · *ft*
+- [Jeff Bezos appoints Washington Post CEO after February job cuts](6b3d15bb-e010-4e60-bcec-8347f718246e.md) · *ft*
+- [France’s Marine Le Pen stays silent on far-right victory in German election](8be9ce96-3307-43db-b755-c67f3c50be29.md) · *ft*
+- [The curse of supporting the NFL’s worst team](ad209e95-c5f2-4031-b207-7abaafe75d43.md) · *ft*
 - [Treasury yields jump as Scott Bessent’s $6bn buyback plan disappoints investors](2476992f-c9fe-4992-887d-f34c81c100ab.md) · *markets*
 - [Cost of UK air disruptions spreads far beyond hit to airlines’ profits](f8f14dfd-2656-4edf-9b29-25e96842db05.md) · *lex*
 - [Apple’s new chief John Ternus unveils foldable iPhone Duo from $1,999](dea481e8-d30b-4cbb-b535-5ff219c4e546.md) · *technology*
@@ -58,8 +75,13 @@
 - [Windscreen giant Belron explores mega-IPO](e00e1d73-c0cb-49e5-99c5-8ca4ce219d93.md) · *markets*
 - [Top US official named to OpenAI non-profit board warns advanced AI could be ‘deadly’](d73e188f-b906-42ec-8b91-db9729c9d2d9.md) · *technology*
 - [The lessons of LIV Golf’s failure](e93416e8-c630-4483-8552-6efd7a54ffed.md) · *ft-view*
+- [JPMorgan chief Jamie Dimon meets Andy Burnham amid Budget windfall tax fears](6b71127f-2ca3-4a6b-a268-91177b6cc981.md) · *ft*
 - [AI labs test the rigour of credit rating agencies](6842ca4b-1a16-4a76-89b5-098cd288ffc7.md) · *markets*
 - [Hunter Biden’s $LAPTOP memecoin crashes shortly after launch](5f8a49b5-cded-4c6c-ba26-e33213b40ee2.md) · *markets*
 - [Drone almost struck Zelenskyy’s plane, says Ukraine](4fc1dc2e-f0d7-433c-8e96-bc1e8923dcbc.md) · *technology*
 - [FirstFT: Government buyback fails to halt rise in Treasury yields](abbb4a43-4e0b-4178-951b-1924a9af305d.md) · *ft*
+- [LIV races to re-sign golfers to clinch $300mn bankruptcy rescue](326beea4-5d90-474b-be3d-af9038cbecfc.md) · *ft*
+- [Union boss says Burnham should raise taxes on wealthy to fund lower energy bills](423f30fc-9bd7-477e-83d3-9d9eb9eb5ceb.md) · *ft*
+- [UK charges three times as much as other G7 countries for citizenship](0a2cf637-ea18-4a8c-a95d-ff2eb9be1035.md) · *ft*
+- [UK universities pledge work experience to more than 1mn students](1e9d61f6-0884-4abd-baae-6bc3cb8a2f99.md) · *ft*
 - [New AI health tools need ‘L-plates’, says UK review](25e31948-c429-4c46-8465-72220b7e2e53.md) · *technology*

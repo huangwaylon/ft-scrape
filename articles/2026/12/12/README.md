@@ -1,19 +1,41 @@
 # 2026-12-12
 
-15 articles · [December 2026](../README.md)
+37 articles · [December 2026](../README.md)
 
+- [FT Crossword: Polymath number 1,417](f6487c60-fb37-43db-b27f-36e6f61c95df.md) · *ft*
+- [Letter: My teenage encounter with an American rock legend](735a85e4-3f1c-4a79-b15c-ac5c377f8d19.md) · *ft*
+- [Letter: Political energy into shared action — it’s really that easy](6f40dbb2-cc93-412a-9e0a-091454bfa4bc.md) · *ft*
+- [Letter: Taxing ‘betterment’ has always seemed reasonable](de4c7cf7-2f06-4923-847b-8a774d2bf51a.md) · *ft*
+- [Letter: Durrell’s widow issues plea to save Corfu’s wilderness](6234eaf0-361d-40f6-adb8-8c7059bb2350.md) · *ft*
+- [US Senate averts shutdown by passing short-term funding bill](279cd337-c20c-4e8b-ba73-6fc95491b07c.md) · *ft*
+- [Presents roasting on an open fire — why Sufjan Stevens is haunted by Christmas](ae1602b7-b778-44d9-801b-beefc60b6f35.md) · *ft*
+- [Ceramicist Mercedes Lucy : ‘A super playful house is a survival technique’](401ba50c-ecba-4ffb-ab71-084e6a09b1de.md) · *ft*
+- [Presents from the past: collectible vintage garden catalogues](b162fc60-7e86-4aed-8fa5-23a9189112d7.md) · *ft*
 - [Zombie ETFs lurk in shadow of the boom](f24ec7a0-f825-4acd-bb63-b4a200538462.md) · *markets*
+- [Singita Elela is trying to reinvent safari tourism…](27d1e988-84e1-4b9f-bc2f-f67ac7a46b0a.md) · *ft*
+- [The best white wines for Christmas 2026, from £8 to £70](167a295f-99b2-4461-b2b7-40208d64f8b1.md) · *ft*
+- [The HTSI Philanthropy issue 2026](54dbdc28-0e47-4567-ab64-56f2539c5593.md) · *ft*
+- [The problem with the ‘big money’ Christmas gift](8b1f6c61-e9e6-4171-a8c7-925eb082caeb.md) · *ft*
+- [How the ‘barbarians’ invented civilisation](5e69cd1f-d0f7-4f91-9d4b-15cd5aab1d68.md) · *ft*
+- [Herzog & de Meuron’s Memphis art museum makes a virtue of modesty](953de800-1723-43c2-9c6c-92baee4a651a.md) · *ft*
 - [What investors need to look out for in 2027](413f9539-59a8-43f4-97d7-113138918165.md) · *markets*
+- [UK borrowers coming off five-year mortgages face ‘massive’ payment shock](a17fa210-ac15-497b-bd2e-f3c8d6aea41a.md) · *ft*
 - [Market strategists should be bolder](b86278f2-3cbc-4e62-a744-d0d2ff6abe75.md) · *markets*
 - [Offices are busy again — so why won’t investors buy them?](92dcb18e-f424-4f96-a080-c6bc40511d61.md) · *lex*
+- [Hizbollah confronts Lebanon’s government in the streets of Beirut](6c1f0bef-53fa-4193-9b29-06bb7b6ef760.md) · *ft*
+- [Frank Miller, comic book creator, 1957-2026](6294bf39-e508-4df8-92f6-897f0849fbcc.md) · *ft*
 - [MPs’ pension fund pulls BlackRock equity investments](a20c4ac1-e909-4971-a12f-1802f609ae35.md) · *markets*
+- [How to tell whether AI is safe](a237e137-e9b6-44a8-be74-fbe781fbfb52.md) · *technology*
 - [Vistry shareholders balk at housebuilder’s £500mn cash call](edff627c-f6c5-44bb-9bd1-9abda7748310.md) · *markets*
 - [How bike maker Brompton can ride out the cycle](020ccea6-8c40-44bf-b524-6737a75778b7.md) · *lex*
 - [Birkenstock’s anti-fashion pitch comes undone](ee194e50-da04-489d-a6ac-4e0e9c90829a.md) · *lex*
+- [Eleven dead and over 1,700 injured in Serbian arms factory explosions](6ef8e7a7-37ca-4677-ae57-76dec6e21fd8.md) · *ft*
 - [Chart of the Week: Korea and Taiwan are US chip stock proxies](9555e029-538c-4432-804c-6e8c87da1996.md) · *unhedged*
 - [Coatue co-president’s exit triggers shake-up at $100bn hedge fund](803f3efd-4f08-4359-9873-9de1b17a869b.md) · *markets*
 - [US consumers stockpile goods and cancel flights in response to tech mayhem](1f100a85-7a43-4a9e-a6df-5ba83772e735.md) · *technology*
 - [Struggling endowment’s aggressive turnaround bets draw scrutiny](19f763aa-bb30-4702-baed-3a87fabbf023.md) · *markets*
+- [Meloni scuppers extension of EU carbon trading system](f0e20b05-819b-4aae-bb88-bfa0ab69d0b0.md) · *ft*
 - [UK Atomic Energy Authority hit by cyber incident](e989ebf2-345b-4849-97f2-9a3574c38ccc.md) · *technology*
 - [Virgin Atlantic latest airline snared in data breach](bf4f5eb7-5827-43ec-bcb6-9d2088050674.md) · *technology*
 - [Iran expands attacks to throttle Gulf oil exports](ed09fb88-32de-4cb7-b21b-5bcb855ac369.md) · *markets*
+- [Canada and India sign deal to remove or lower 95% of tariffs](70e1687d-5dcb-4671-a2ed-1d74edb8ee49.md) · *ft*

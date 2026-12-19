@@ -1,11 +1,12 @@
 # 2026-06-21
 
-45 articles · [June 2026](../README.md)
+46 articles · [June 2026](../README.md)
 
 - [Puff stuff: Our favourite recipes with flaky pastry](cc28bd35-9b61-438a-b0df-47c062ba7525.md) · *ft*
 - [Cancer drugmaker Revolution Medicines says sale not a priority](3b1e5908-1cf4-4cc8-ade2-f0636a90739c.md) · *ft*
 - [Employers invested in returnships. Now they are ditching them](41683288-424e-452a-a736-65765504b65f.md) · *ft*
 - [Insurers reach for Latin dictionary to rebrand practice that angered Trump](a42a75dc-8bb7-46c2-8231-cb3937d13200.md) · *ft*
+- [How Brexit ghosts will stop the UK from quickly rejoining the EU](ac017928-50b5-40e5-a1a8-393b3a238477.md) · *ft*
 - [‘You’re dead’ — Europe’s SpaceX fights back against Musk prophecy](40f95cf8-3a94-4a57-a02c-f67023b9447f.md) · *ft*
 - [The divisive white candidate for mayor of Africa’s richest city](d3826c3c-9881-4e04-aeca-7c2098c7b101.md) · *ft*
 - [Freedom! ’90 — a plea for artistic independence that became an anthem of reinvention](053e24cf-425e-48e8-a3c3-1bf189474e23.md) · *ft*

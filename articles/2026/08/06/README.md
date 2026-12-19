@@ -1,15 +1,18 @@
 # 2026-08-06
 
-81 articles · [August 2026](../README.md)
+89 articles · [August 2026](../README.md)
 
 - [Glencore takes a smart shortcut to triple nationality](a0c3fad0-77ab-4893-b9ee-c22719d4631d.md) · *markets*
 - [‘Every dollar is mobile’: California’s rich snap up New Zealand ‘golden visas’](1cf8821e-7ffa-4620-89f9-f56c11a6298e.md) · *ft*
 - [Letter: A high street conundrum](bb0d21c9-c6d4-474e-b17d-cb30c6c66209.md) · *ft*
+- [Letter: VAT reform? Here’s why it will be difficult to achieve](12f59483-eca0-443c-a323-822b5d49cafb.md) · *ft*
+- [Letter: Brussels’ nuclear power incentives offer a model for the UK](22eee899-76c5-40c1-92f7-868e2906dd99.md) · *ft*
 - [How Ukrainian drone expertise is helping Colombian narcos](2edf52d3-6a00-4e6c-b3e7-c13858a7ff14.md) · *technology*
 - [Wanted: Polish truck drivers](75af4431-56ef-4601-a781-d29ce448a1dc.md) · *ft*
 - [Colombian narcos head to Ukraine for drone expertise](ef6c76d8-4872-401d-8647-b60ee43e0df3.md) · *technology*
 - [A Child of My Own film review — the stranger-than-fiction tale of a faked pregnancy](ab74812d-f039-4607-a9d6-91e8975d2c88.md) · *ft*
 - [Big Tech bets AI’s future will be spoken](b7d917d4-9304-4dfe-99bd-db19fafd5238.md) · *technology*
+- [A chef’s guide to the Danish island of Bornholm](67950475-3cc4-40a9-8649-e0e20ad05f52.md) · *ft*
 - [‘People are going to kill me’: how Haitians got caught in Donald Trump’s crosshairs](dee0188b-54b5-4bfe-b9cf-9c4893d9c7f2.md) · *ft*
 - [Faraway Sag Harbor, The Hamptons — from motel to luxury retreat](f7b4e3a8-6855-49a5-a8f1-ccdd7e2736ba.md) · *ft*
 - [Stop assuming GDP is an indicator of prosperity](285bf286-07c3-49b1-9b6d-7df9664e73c0.md) · *ft*
@@ -24,7 +27,9 @@
 - [Scammers pose as watchdogs to exploit EU crypto rule changes](b0b7db1d-5c9e-42d7-8aed-176e0acd00a9.md) · *markets*
 - [Who needs consultants in the age of AI?](0d600619-6521-4de2-963e-c6f44f6e5468.md) · *technology*
 - [Despot or conquering hero? Revisiting the rule of India’s last great Mughal emperor](aa3b6f86-38b7-459d-9c21-a1ea1a23dd7c.md) · *ft*
+- [A Democratic civil war? Not according to Virginia’s governor](ba3f0141-93f0-4c47-88bf-14aadf0c21a8.md) · *ft*
 - [Iceland to demand fisheries control in any EU membership deal](938851c7-2fa9-4e2c-912a-ca4971f796c2.md) · *ft*
+- [Salzburg’s Saint François d’Assise becomes an endurance test](46508023-900e-4f46-a2eb-dae928d55e55.md) · *ft*
 - [At least half a dozen senior NHS leaders linked to Palantir](2c741c41-403a-4157-b118-d6ccb9ce9aa8.md) · *ft*
 - [Citadel ‘makes a killing’](2c94a7a2-abaf-45f9-9e1c-c7e469287ee7.md) · *markets*
 - [The Shards review — Bret Easton Ellis’s glamorous horror novel gets the Ryan Murphy treatment](8cf7156f-a018-48b4-8d87-159f9a16904c.md) · *ft*
@@ -45,6 +50,7 @@
 - [Why can’t a bathroom be curtained, carpeted and cushioned?](2d1ae55c-f83a-4b3a-b447-667323456900.md) · *ft*
 - [How not to do an M&A league table](4822d451-d850-48c2-b30d-35bf6667a005.md) · *alphaville*
 - [Only 1 in 7 of England’s rivers, lakes and estuaries meet ecological standards](91fd7e49-6fdb-4f49-bd2a-c72e2f380911.md) · *ft*
+- [30 years of Orla Kiely](b721e75e-cd6c-4cab-816a-3def97dd79db.md) · *ft*
 - [Diageo boss Dave Lewis stakes revival on canned cocktails and Guinness](a4271da3-ed2e-4d1e-bef2-dc58d82ad45c.md) · *ft*
 - [Both Trump and young Americans are warming to China](53920df1-f6b4-4214-9936-b9eed83d3548.md) · *ft*
 - [US public pension funds and business groups clash on SEC climate risk disclosure shift](9d38db74-98a5-46ee-b9ed-4e553ff41025.md) · *markets*
@@ -64,7 +70,9 @@
 - [Mike Ashley says Harvey Nichols is in a ‘death spiral’](d14cac62-bd68-44e5-8fb5-0637b412fdf7.md) · *ft*
 - [Today’s retro revival is more than a longing for the past](95dcf5d1-7e70-442f-a8c0-a381ec856e02.md) · *technology*
 - [Congress should hold Trump’s feet to the fire on chips](2be98761-ca44-49ad-af3e-5204af338a64.md) · *technology*
+- [Bouchra film review — a deeply personal meditation on identity, starring a lesbian coyote](5a0ce0e2-443f-42bd-960a-2fcf2c864017.md) · *ft*
 - [Love Me Tender film review — Vicky Krieps is brilliantly restrained as a mother fighting for custody](c791367a-1057-4bf8-837d-1240e2d1ff17.md) · *ft*
+- [The Summer Book film review — a twinkly turn from Glenn Close in Tove Jansson adaptation](0ee19885-5385-4433-9853-eedbacccf02e.md) · *ft*
 - [Middlemen by Laura B McGrath — literature’s power brokers](45bd25fe-d403-4b20-ad22-aae5b840be1a.md) · *ft*
 - [Rail users face further disruption after Manchester power cut](030898ed-4fa2-4669-9970-c587c669ee4f.md) · *ft*
 - [Uefa doubles down on World Cup boycott in effort to oust Gianni Infantino](a71ca216-2e96-4c43-b269-11c8210e9a31.md) · *ft*

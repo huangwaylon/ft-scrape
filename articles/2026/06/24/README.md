@@ -1,6 +1,6 @@
 # 2026-06-24
 
-114 articles · [June 2026](../README.md)
+118 articles · [June 2026](../README.md)
 
 - [Correction: Nicholas Klingaman](754ef60b-c5e6-48d9-89b5-328178151cd2.md) · *ft*
 - [Nvidia’s banned AI chips double in price on China’s black market](57fcd3ce-464f-4dc2-8ea2-5712d4972c69.md) · *technology*
@@ -52,6 +52,7 @@
 - [European leaders seek joint Nato stance as US weighs troop cuts](4eced9c3-418a-46dc-9030-fbf0f2f1b9f6.md) · *ft*
 - [SpaceX stumbles](37bf4703-f441-4adf-bd68-9131299c4171.md) · *unhedged*
 - [China’s premier says competitiveness not down to subsidies](ecf29df6-6838-4046-80a6-8cb676cfad91.md) · *ft*
+- [Segro rejects £12.6bn takeover bid from US data centre rival Prologis](9281a3dc-c3c5-4f31-b82e-15440954e9e3.md) · *ft*
 - [Darren Jones says Burnham understands fiscal rules as he rules out leadership bid](7eb32c5d-6473-439d-8846-6b341fc6775e.md) · *ft*
 - [South Korea stock volatility hits record high amid AI doubts](f17f318c-ec77-433c-be79-fce191bd78d5.md) · *markets*
 - [Tankmaker KNDS kicks off process for listing in Frankfurt and Paris](40ac6d05-a5e6-48d3-ad21-451d0e884cbe.md) · *markets*
@@ -66,6 +67,7 @@
 - [Hollywood says: show your collar](270b579c-4c4f-4bea-8b49-a29c786f6099.md) · *ft*
 - [Australia spy chief warns of rising threat of Iran-backed terrorism](06e72cb4-d310-4c86-ab7e-ab18edd18e38.md) · *ft*
 - [EU set to clear Paramount’s $111bn takeover of Warner Bros](cc492e06-0272-4ffa-a025-990b513048dd.md) · *ft*
+- [Dassault wins EU legal claim that private jets can be environmentally sustainable](d8c576ea-4e50-4e46-9e8e-ae7d467c6a4c.md) · *ft*
 - [Systemic maternity failures led to hundreds of deaths and injuries, review finds](0975e178-aed7-41e2-bd5f-5ca635330aa0.md) · *ft*
 - [Britain’s grid operator called for more electricity as temperatures soar](e06a95bb-f592-4abe-a58e-e314075b9db9.md) · *ft*
 - [What happened to Keir Starmer’s ‘clean energy superpower’ plan?](e1ba17a6-ed9a-4e71-ad12-7266220f46e6.md) · *ft*
@@ -89,9 +91,11 @@
 - [Donald Trump scraps signing of US housing affordability bill](771adcdd-03e9-4c59-9bf1-49b3a52cc2bd.md) · *markets*
 - [Larry David wreaks havoc on US history in Life, Larry and the Pursuit of Unhappiness — TV review](52209a89-2233-4405-bbaf-3184efaa4d28.md) · *ft*
 - [Why America’s 1776 Declaration of Independence is still contested today](67549d42-5dc0-4e28-9ae7-77657f107504.md) · *ft*
+- [The emigrants Israel can’t afford to lose](ad7e267e-1878-423d-ae21-731e1dfafe45.md) · *ft*
 - [Exhibition — the uneasy boundary between art, identity and class](1aa92f04-382d-423c-8cac-5c716fbab765.md) · *ft*
 - [Can playing video games unearth your next CEO?](3c63469f-1515-420c-af01-c17558539771.md) · *ft*
 - [Everything is AI](4a76d755-d269-4f06-b5a8-9440407a5c50.md) · *alphaville*
+- [Top Andy Burnham pick advised Thames Water creditors](2d5273d4-3514-418e-b7e2-fc1b942a9096.md) · *ft*
 - [Credible deterrence requires a new Nato bank](cef7b1a9-1ccc-40bd-9e87-cca118a528a3.md) · *ft*
 - [Latin America’s shallow shift to the right](3c722cad-b091-442d-bb86-b797aebbfca2.md) · *ft-view*
 - [Prosus leads €480mn investment in French health tech start-up Alan](a19f5112-2434-4c2b-b1b4-b38cc6f6aa14.md) · *technology*

@@ -1,8 +1,9 @@
 # 2026-05-21
 
-113 articles · [May 2026](../README.md)
+122 articles · [May 2026](../README.md)
 
 - [The crisis in Japan’s love affair with plastic](ec6f9c87-eba1-4932-8aae-957cc3fd0916.md) · *ft*
+- [Letter: If MPs back PR, it’s turkeys voting for Christmas](7d315c63-906a-42c1-93a4-69a6d424d140.md) · *ft*
 - [Anthropic on track for first profitable quarter](a67248e7-f819-4dba-b0f7-3847df0a75f3.md) · *technology*
 - [Letter: Why mandation is inimical to good pensions policy](0e07a316-54c6-41eb-840f-589b80ffefd0.md) · *ft*
 - [Letter: NHS patient data deal is bigger issue than it appears](b5b8c342-b039-4016-99d7-b4ea04db930f.md) · *ft*
@@ -12,6 +13,7 @@
 - [Samsung reaches last-minute deal to avert strike over AI riches](84b4ba01-3273-4d84-b794-23affedee710.md) · *technology*
 - [Narendra Modi prepares Indians for economic shock after ‘decade of disasters’](15792738-3b67-4c21-859e-12f1aafa822d.md) · *ft*
 - [Inside SpaceX’s audacious IPO plan](a59be3cf-eee2-4b10-9c86-b6e4dc0dbbdb.md) · *markets*
+- [From bitter coffee to all-terrain vehicles: China-Russia trade ties flourish](71b2bfcd-6590-4637-9db1-3d76782f2ef1.md) · *ft*
 - [Mitsotakis on Hormuz, Iran and how to escape a debt trap](3a13424f-c91f-4e56-a8be-3a0f84477e84.md) · *ft*
 - [Trump’s new $1.8bn fund under fire](b2d5d7a9-3065-4039-b54e-8be522d489bc.md) · *ft*
 - [The benefits of an investment bubble](179a30ef-2a5b-49cc-8c48-d3ed35b4d8b6.md) · *technology*
@@ -21,6 +23,7 @@
 - [Iran war opens ‘golden window’ for China’s renminbi](8d3f89fa-c39b-44c3-b22c-607e22b62e29.md) · *markets*
 - [How Chris Hohn built the world’s most profitable hedge fund](521d1861-82c5-4194-9358-f3dd53d122b5.md) · *ft*
 - [Greek finance minister says most troika reforms ‘absolutely necessary’](3576843a-de5b-484f-a148-6fa8ab1d59ba.md) · *ft*
+- [Barnacles and jellyfish infest ships trapped in the Gulf](28c8ca92-0c98-46c8-8d51-7c90c68821b7.md) · *ft*
 - [How Miles Davis and John Coltrane shaped modern jazz](11b0310a-657e-4b91-896a-6af2c293883c.md) · *ft*
 - [Protein boom drives ‘gravity-defying’ rally in whey prices](897cc9c0-d236-4c60-b0cb-4930406e8173.md) · *markets*
 - [Starmer’s crisis lands on UK housebuilders’ doorstep](59e6f50c-ca53-4924-82c6-4407ab0198de.md) · *lex*
@@ -43,6 +46,7 @@
 - [The ECB’s window to ‘look through’ the energy shock has already shut](d5146284-1327-4d9d-9992-3a2b459d7eb7.md) · *ft*
 - [Transcript: Mitsotakis on Hormuz, Iran and how to escape a debt trap](cb6550b9-2667-4cee-ab7c-50d930ae2040.md) · *ft*
 - [HMRC vs KFC: Buying the dip](65c97392-d449-4498-94f2-b70c3a79cef7.md) · *alphaville*
+- [Germany breaks cover on its EU enlargement overhaul push](1fca05bc-7927-4bdb-a883-dc280792115b.md) · *ft*
 - [Jamie Dimon praises China for being ‘more consistent’](34e0e31c-7f3d-411d-8c28-f491576eb473.md) · *ft*
 - [FTAV’s further reading](c79521cf-7f7b-4e89-8b67-9b10b623fa62.md) · *alphaville*
 - [EMs don’t panic like they used to](9a175e16-6e47-451b-ac94-ee9c0402656c.md) · *unhedged*
@@ -55,10 +59,13 @@
 - [AJ Bell boss warns of Isa reform ‘black hole’](ef657644-bd53-4e59-927b-5b3c483389fc.md) · *ft*
 - [Back-door ERM is a really bad idea](272e5630-e868-4cec-a361-0aa28223d3ba.md) · *alphaville*
 - [Net migration to UK falls to lowest level since 2021](4e8bc978-5553-4a1b-8928-31c70fdb9a25.md) · *ft*
+- [EU cuts growth forecasts as Iran war drives up inflation](0483fe65-83cb-4c6a-967a-2d18149776ad.md) · *ft*
 - [Investec targets UK wealthy with private banking push](f8706bd9-3d31-4147-b374-7794ba15c55b.md) · *markets*
 - [SpaceX awards bragging rights to Goldman Sachs](4e5e7732-061c-4020-87c7-1c6c2f1a922d.md) · *alphaville*
 - [Stunt performer Ayesha Hussain’s guide to Ouarzazate – ‘the Hollywood of Africa’](8ee4d691-6a02-4b0b-a1f1-81b68189cdcd.md) · *ft*
 - [Christopher Nemeth: a Tokyo castle of post-punk design](c3c6b42f-ce56-48e6-b8c3-676da49e2723.md) · *ft*
+- [Europe’s trade weaponry is useless without political will](ac10c296-4418-407c-ac5a-234f6b833898.md) · *ft*
+- [Dublin gangster candidate taps anger beneath country’s boom](d39eed6d-ab8c-44e1-bdc2-7d3c3a0cf182.md) · *ft*
 - [How not to manage a global oil crisis](f3034a00-2ea3-4aa0-aab3-ba0d48af4048.md) · *markets*
 - [Generating tax revenues in an automated world](ec5476ad-b162-4e73-a824-b76fc19f9ea0.md) · *technology*
 - [Starling’s profits eroded by interest rate cuts as bank fails to diversify](fe60bb93-e8aa-4e56-b0c5-82aa873d4dc1.md) · *markets*
@@ -96,6 +103,7 @@
 - [Spotify targets high-spending superfans with AI-generated music](016f7ee9-b71d-439d-9f48-2a66de0dd623.md) · *technology*
 - [Kraken El Niño is coming for the crops](adb8ef0e-6b26-4015-8932-7e10e23d1355.md) · *alphaville*
 - [Crypto platforms rush to launch derivatives linked to SpaceX](4108d107-9c9e-4367-a737-a44539ab1879.md) · *markets*
+- [Euan Blair’s Multiverse ‘needs attention’, says English education watchdog](a3bd64a7-069b-4da3-9083-4bce08bb5c44.md) · *ft*
 - [Morrisons blames UK government policy for shutting 100 lossmaking stores](39d9d323-b501-4033-bf1b-e60e7c5239cc.md) · *markets*
 - [The impact of falling net migration on Britain and its prime minister](d015bf73-531f-4a07-bd5a-e5c17cf3a45e.md) · *ft*
 - [Ex-LCF CEO sentenced to 6 months in prison over court breach](812530ad-1082-4d6d-9f71-f3d3b534920b.md) · *markets*
@@ -114,4 +122,5 @@
 - [Republicans push back on Trump’s ‘anti-weaponisation’ fund](d6589a2b-365d-45e5-bf00-5ab2f243b732.md) · *ft*
 - [FirstFT: How Goldman landed the SpaceX IPO lead mandate](e7224c3f-3eef-47af-9f5d-fe8b3616a685.md) · *equities* (gillian-tett)
 - [SpaceX scrubs high-stakes test launch of latest Starship spacecraft](15c61eaf-e592-483b-8f06-8e2d126276d5.md) · *technology*
+- [FT Crossword: Number 18,379](499b3547-b0d8-4a6d-9edc-32d41c074542.md) · *ft*
 - [UK consumer confidence rises despite political turmoil](f7ea61b2-74fa-4524-9c00-2bee85242b97.md) · *ft*

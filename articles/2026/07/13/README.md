@@ -1,6 +1,6 @@
 # 2026-07-13
 
-80 articles · [July 2026](../README.md)
+89 articles · [July 2026](../README.md)
 
 - [Letter: The Clacton by-election cannot settle standards](e6f5e6cd-b27c-45f2-946e-9a7ee915f34a.md) · *ft*
 - [Letter: Growth lies beyond the Golden Triangle](471e99a7-8635-48da-9b13-c2ae62755fea.md) · *ft*
@@ -19,11 +19,13 @@
 - [Australians ‘going gangbusters’ on Chinese batteries in renewable energy shift](af10c21d-3502-4d7d-8497-56457701b4fa.md) · *ft*
 - [Asia’s capital surplus favours the safest winners](b9344fcc-c3e3-40e0-9307-381fac62abf6.md) · *ft*
 - [Andy Burnham wants Britain to build council houses. Is there a catch?](354e0641-d52b-41c4-b33b-2d35c37ead9c.md) · *ft*
+- [They built a house in the Cotswolds — and let the landscape lead the way](72cd1d17-8193-4ef5-949b-d422e1349adb.md) · *ft*
 - [Bank of England hit by internal divisions over shake-up](fe18f1ab-2660-47f8-8123-a7103936cfc2.md) · *ft*
 - [The Trump factor: will he help or hurt his party in the midterms?](8e6044f6-6229-4993-9494-2e4f0feb803e.md) · *ft*
 - [Jane Fraser’s ruthless remake of Citigroup](632c0f53-66f2-4c7d-8e4f-bae514cef713.md) · *ft*
 - [Why luxury brands are falling for Asia’s queer romance shows](170f8585-7756-4012-9027-a248e87d615b.md) · *ft*
 - [Thirst traps and pastry diplomacy in Washington DC](05efcb78-32fe-4a23-9942-d6e264f94ba0.md) · *technology*
+- [The path to a ‘one-and-done’ rate rise at the ECB](c6f8bfa6-c879-4894-bf91-cd9268a88297.md) · *ft*
 - [FoundRae, the fine jeweller bringing modern talismans to Mount Street](11cd4cd0-628a-43ff-8f76-09492f4e425a.md) · *ft*
 - [Companies turn to Chinese AI models to cut costs](9c8ff45b-7c20-4c2e-93c9-c52339ffdcee.md) · *technology*
 - [Investors alarmed as Asian chipmakers take stranglehold on indices](734c23c8-73ed-4a4a-8150-49d12d891c30.md) · *markets*
@@ -32,6 +34,7 @@
 - [AI is not enough to arrest China’s decline](0dbbef33-059b-4ec9-b504-31f37a0c4053.md) · *ft*
 - [Deutsche Bank and UniCredit sue Linde over Russia sanctions losses](78dc19d0-d58a-41bd-b40e-6aeb04e26409.md) · *ft*
 - [Wall Street feasts on fees from SpaceX IPO and mega-mergers](98207dc6-4deb-47c4-bbc6-8b1dd6c3b18c.md) · *markets*
+- [Cutting China reliance would cost the west $23tn, research suggests](c6c1f5a5-3332-471b-87d5-253e03f8b90a.md) · *technology*
 - [‘Trump accounts’ and how to spread America’s wealth](f98d880c-6e7f-486c-8336-4a26186a5955.md) · *ft*
 - [Speeding up digital finance shift ‘could deliver £33bn boost’ to UK economy](d4b379c0-9fd1-4364-b787-6457223391b2.md) · *markets*
 - [The Westies review — an elegant gangland thriller stuffed with robust plot twists](c9e08a85-83e9-43b4-89cc-0062d39f74b5.md) · *ft*
@@ -49,6 +52,7 @@
 - [A bold, unpopular Budget could pay off](a886953b-fd1a-4805-8337-e88f41a22679.md) · *ft*
 - [EU moves towards social media ban for children](b3d94d79-e045-40bd-a1f3-4df0c365ce9a.md) · *technology*
 - [And the FTAV chart quiz winner isn’t . . .](893e1970-dd77-4d37-b392-e049a7e5c961.md) · *alphaville*
+- [Olly Robbins seeks judicial review over sacking in Mandelson scandal](c185a47d-9888-450c-8505-c318e1e9085c.md) · *ft*
 - [Ukraine’s drone swarms test Moscow air defences](4194d23f-4cce-4aaa-bf22-9bf4c953e04e.md) · *technology*
 - [When the ducks are quacking, feed them](eb835b03-4528-4dd4-90fe-e8bf3e22891d.md) · *alphaville*
 - [Legal sector regulator in England and Wales has ‘lost its way’, review finds](f50a5d70-3160-4844-a6a2-179db3bb7d3c.md) · *markets*
@@ -62,9 +66,12 @@
 - [Volkswagen chief confirms plan to cut 50,000 more jobs](c88c5827-79ad-4574-bcfc-8e94d3e2fb98.md) · *ft*
 - [Why China still believes in the power of rote memorisation](b678178d-3a96-47c3-8f8f-c0888352ef67.md) · *ft*
 - [Chess: Two German multimillionaires and a Russian compete to become Fide president](05f984c6-a9b5-4f4c-972f-bbb3eb4686d1.md) · *ft*
+- [My top five takeaways from the fall of Graham Platner](23e88b7a-df89-4332-be16-fe31e8a316fa.md) · *ft*
 - [How western Europe became a formidable football factory](ccce6377-cc7e-40b2-ba36-6283b3e61519.md) · *ft*
+- [Oil surges past $80 on Trump threat to impose 20% Hormuz fee](b1ab6ab2-b893-4605-b2b1-571ba9f46bd1.md) · *ft*
 - [Dubai plans new port to bypass Strait of Hormuz](1f97b548-1bd8-41c8-8380-043ec688d77a.md) · *ft*
 - [UK and Switzerland to loosen visa restrictions as part of services trade deal](b4818ca6-c345-42ec-a93f-8be506fe3833.md) · *ft*
+- [Twelve arrests over alleged far-right threat to Muslim event in Suffolk](2bc2076b-11f1-4468-b060-7323e2ec478a.md) · *ft*
 - [US quantum computing needs a national buyer](328b6708-a1dc-4438-a25a-2622c301d212.md) · *technology*
 - [Netanyahu opponent leads polls ahead of Israeli elections](f57f88de-0531-4e2e-9a8a-d53d085c9b60.md) · *ft*
 - [Yemen’s Houthis fire missiles at Saudi Arabia](cf774813-aed0-486d-be4e-c2c4174d8161.md) · *ft*
@@ -72,6 +79,7 @@
 - [Democratic states sue to block Paramount’s $110bn Warner Bros acquisition](a7b88ab9-86d4-43d6-8112-89b0f46df9f3.md) · *ft*
 - [Shell sells Indian wind and solar business for $1.8bn](e9a826a4-db60-458b-8886-a94a3a111cff.md) · *markets*
 - [Hungary’s MPs oust president in purge of Orbán loyalists](d1e88eaf-caa5-4476-a770-203e9363ac4a.md) · *ft*
+- [Burnham will struggle to exorcise Labour’s historic weakness](1edf2521-59fe-4aa9-9a58-8b6c045e7a2a.md) · *ft*
 - [Why Mastercard is playing the polite guest in the UK](51519ad0-8bf5-4a35-ad31-482b1d7a7957.md) · *lex*
 - [The deceptive promises of America’s democratic socialists](0772894f-efdf-4f03-862c-22f495e675d0.md) · *ft-view*
 - [El Salvador’s Nayib Bukele set to run for third term](9b5cd30a-b392-4238-b95a-8003d5c99687.md) · *ft*
@@ -82,3 +90,4 @@
 - [US launches air strikes as Iran targets tankers with cruise missiles](34f93b7e-b1a7-40c3-8e6e-a5cac7dbaa9c.md) · *markets*
 - [FirstFT: Chinese car exports surge](0ba42c5c-c097-4584-9387-a211d5234275.md) · *ft*
 - [Andy Burnham tells Labour MPs he will rein in Britain’s outsourcing industry](c8298713-4480-4b8a-931a-de29c9d3ba33.md) · *ft*
+- [FT Crossword: Number 18,425](0023d5b6-c9df-4b4b-8066-87dbb1032894.md) · *ft*

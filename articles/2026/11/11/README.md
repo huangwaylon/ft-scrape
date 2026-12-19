@@ -1,42 +1,77 @@
 # 2026-11-11
 
-40 articles · [November 2026](../README.md)
+75 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,529](44b3f679-4a30-4ae8-8760-34546c58b94b.md) · *ft*
 - [UK universities told to go analogue to stop AI cheating](2ada6998-26d2-4aab-89ad-11a50f0eb65a.md) · *technology*
 - [CoreWeave plans multibillion-dollar chip-backed debt deal](fa5c5bdc-c2b0-4fab-8951-0526a4608773.md) · *technology*
 - [Anthropic bankers prepare to increase IPO valuation to $1.5tn or more](68bcba57-0575-44ee-80f4-2e5ea23a431e.md) · *markets*
+- [Letter: Let’s focus research more on what already works](17632fc2-c42e-49e3-954d-d279d0ad4fca.md) · *ft*
+- [Letter: Successor to Palantir must be judged by three criteria](f466e538-0e72-43cf-8883-35c792c0818a.md) · *ft*
+- [Letter: A curious way to cut bills](5bd76b24-8302-421d-aecb-7638c01c1512.md) · *ft*
+- [Letter: Avoid the triumphalism around Trump’s trouncing](af8f451f-1eca-4aa3-abb9-edd2002c22ed.md) · *ft*
+- [Letter: Size of Britain’s grey vote makes growth policies hard to deliver](a7c219b5-05a1-4712-8538-6e15d6b6972f.md) · *ft*
+- [Toyota brings Japan’s tiny trucks that Trump loves to America](64d03218-063b-4972-bc69-5a1898899e22.md) · *ft*
 - [Japanese savers go on record government bond spree](d17e5179-59e2-4b8e-9a65-e985b99645df.md) · *markets*
+- [A look at the alleged spy who had an affair with Nvidia’s CEO](67dda4a9-68b8-4c56-ae7d-4c5375e308b6.md) · *ft*
 - [A forgotten wallet and the surprising origin story of the credit card](ef1b5863-b810-4025-b39f-ac51121771ce.md) · *gillian-tett*
+- [Inside Ken Griffin’s $5bn Miami takeover](592a8b23-6095-42ba-bff6-2ec3b61ede65.md) · *ft*
+- [Gulf shoppers cut down on luxuries as war inflation bites](54434aad-c950-4308-8797-8b9245ed9deb.md) · *ft*
+- [Six months and still no verdict: Farage left waiting for ruling on £5mn gift](56cb9a47-943e-4de2-9a6e-987fbc1a7353.md) · *ft*
 - [France and Belgium fall foul of Eurozone bond market’s new divide](5263808c-e8ac-44b8-baa3-af7e8c788684.md) · *markets*
+- [Frieze arrives in Abu Dhabi amid a culture boom and geopolitical jitters](e13f0887-f448-4562-b3d2-714e92a27529.md) · *ft*
+- [France pressures Germany over nuclear risks of long-range missiles](7f61b561-bcbd-4900-afd7-553ff76d6217.md) · *ft*
+- [Kyiv hit by water shortages as Russia targets Ukrainian infrastructure](e7697dda-888a-407e-82b1-f2bfc0b9f8ed.md) · *ft*
 - [The end of cheap money is coming for corporate America](50c43ffc-2a91-43ee-8eb7-a19531278b97.md) · *markets*
+- [Who to call to buy a Nordic ski chalet](b59e5487-8ae3-4505-b62b-083a7126cd58.md) · *ft*
 - [Anthropic IPO valuation calculator: How much is it really worth?](8281fcde-bcf7-4145-b785-bc0d12616c27.md) · *markets*
+- [Arini founder agrees to buy £40mn London mansion as hedge fund reels](1c44cb5e-68ff-4396-a906-0bb6161e02d6.md) · *ft*
+- [UK rates might need to fall far and fast in the future](efd7f5d4-acd8-42a2-b5c7-2b687938dca2.md) · *ft*
+- [Banks turn to credit insurance to stretch AI lending limits](599932b7-a548-4d45-8ba4-70bdb8d14565.md) · *ft*
 - [Italy’s penchant for bank meddling bites back](82e207f8-76ea-4627-bd6e-ffdf032a4de2.md) · *lex*
 - [Nvidia spy scandal exposes Singapore’s role in China’s AI chip trade](52b5f9a8-346f-4dae-8a16-14d5d9eb1244.md) · *technology*
+- [Andy Burnham heads to COP as critics question his climate credentials](1c3e9030-51e6-49f2-8203-2e7a53f710c8.md) · *ft*
+- [The rich find ways to escape climate change. Their emissions have not.](d42f1b8e-42ea-4018-8d1c-5d9c85a7fbc4.md) · *ft*
 - [The M&S glow-up is starting to charm investors](4a514a86-e7b5-4341-aad2-11c2ae985ed5.md) · *lex*
 - [Ukraine’s freedom must be defended](64131ac1-a9bb-429b-b937-183a08f72bc6.md) · *martin-wolf*
+- [Rage at 2008 financial crash inspired Booker-winning alien satire](f5b39ce2-0309-48c0-8592-bdb362f63ca2.md) · *ft*
 - [Europe’s tech ambition risks greater reliance on the US](1b40f4ea-d44b-4587-9326-8a98c9aad166.md) · *technology*
+- [Live long and prosper, UK family business style](be14d41e-f209-4423-8838-5b378981939b.md) · *ft*
 - [The barriers to creating a European SpaceX](58d7ab59-688f-4d15-9c7f-96e621775777.md) · *markets*
 - [‘Treasure trove’ of manufacturing data to power German AI](65c4793e-343b-4fe7-921a-f7150b080a0c.md) · *technology*
+- [Europe’s struggle to compete with China ramps up](efe5f679-ff24-48da-b47e-dcb57494750f.md) · *ft*
 - [One weird trick AI labs could use to save the world](412c9ea6-c54a-4520-879b-10c32992cf6b.md) · *alphaville*
 - [Brussels to unveil new Big Tech rules despite vow to slash red tape](121bc0d0-f486-4c4c-a5e9-d4c5dc609fe4.md) · *technology*
 - [Oil traders give peace a chance (but should they?)](aa40cb43-4d0f-4f3c-a7aa-fbc2606f5719.md) · *unhedged*
+- [ITV cuts content budget as ad revenue slides](0cc39fe0-4e02-4a98-88e2-b8bc444e5ecb.md) · *ft*
 - [FTAV’s further reading](0c5f36d5-18e0-408a-852a-f773355a231b.md) · *alphaville*
 - [The bogus genesis story of credit cards](a35d0d59-1894-45b7-b38d-17256b34beba.md) · *alphaville*
+- [The Italians living atop one of the world’s ‘most dangerous volcanoes’](debd52d9-fe0f-4b6d-b7b4-047635de85b0.md) · *ft*
 - [Anthropic’s IPO is too important to fail](26fd23df-830e-481b-a3bc-19bcab48c5f6.md) · *alphaville*
 - [Helsing unveils European rival to Palantir military targeting system](2316e892-a7c2-42b6-8c21-7003e05f2b5c.md) · *technology*
 - [US tech stocks rally as AI trade revives](639de881-6017-454f-abfa-cfb191d1e7cd.md) · *markets*
+- [The financier taking on Carlos Slim in Mexican telecoms](814c0427-42fa-453b-8e1d-bce8c77689c7.md) · *ft*
 - [No employees and prototypes within days: AI agents supercharge start-ups](d338594b-ca66-418a-9884-8f562a175fed.md) · *technology*
+- [Bard — contemporary Scottish design, without the tartan](8e21440d-c6ec-46a7-b29d-aef9fb4d14df.md) · *ft*
 - [‘Fear factor’ hits the AI power boom](1bf39007-d0c1-441c-8a87-906c5284bd1a.md) · *technology*
+- [The best watches of 2026](135cc5b6-fd72-4fab-80ef-44f1d02fa1f9.md) · *ft*
 - [Thousands of schools in Italy, Scotland and Ireland receive bomb threats](7bbc0a5e-b7e2-4a3f-874f-a63de94e922d.md) · *technology*
+- [Take your chalet decor off-piste](7a3ab84f-84d3-4176-b8da-0b258a06b4d6.md) · *ft*
 - [The problem with the COP31 electrification goal](f82ba659-9539-4b7a-9716-a915d0445488.md) · *markets*
+- [The wonderful shallowness of Andy Burnham](978493a9-7c1c-4ec6-9310-9d17b92acb12.md) · *ft*
 - [UK chip start-up Fractile hits $7bn valuation](f999a0c2-af52-499f-8008-accbdfd45a25.md) · *technology*
 - [Turkey’s chief banking regulator offers to resign over $20bn fraud scandal](f22ce1c1-8de8-420a-b9f6-4dff0fc1f732.md) · *markets*
 - [Saudi oil production rebounds close to prewar levels](c844b957-3c98-43a3-b02e-2d0f5368bd49.md) · *markets*
 - [Meet the Willy Wonka of failed US microcaps](d452f007-5f43-49d4-b293-0750011e99b3.md) · *lex*
+- [Ukraine peace talks end with prisoner swap but no breakthrough](39254048-0d84-47b8-bb97-4b9d9e1f2b92.md) · *ft*
 - [Britain should ‘exploit’ NHS data to power AI, says minister](f95d9298-d27e-4c1b-87e5-ea75f67a1e0c.md) · *technology*
+- [Erdoğan warns of Gaza ‘ecocide’ at UN climate talks dominated by fossil fuel producers](e4bae0a8-b06e-4570-9e58-b0125c01953a.md) · *ft*
 - [Single-stock perps look like pointiest horn of a bull market](0ecbc732-4d5a-4a3e-97aa-86d19285bcf8.md) · *markets*
 - [Humanoid robot start-up backed by Eric Trump in talks with Israel’s military](8117b912-ebc7-46b2-90cd-a1ec32e12c5a.md) · *technology*
+- [Poundland staves off immediate collapse as US owner talks with buyers](95b04e44-85c8-4025-adca-7c76ddfc94d5.md) · *ft*
+- [Rose Byrne and Meghann Fahy star in heady southern gothic thriller The Good Daughter — review](4087a3d6-5697-4179-a2ee-d86395425144.md) · *ft*
 - [Is the job market hibernating?](10ad78ad-208f-4c7b-8816-ce048a52f605.md) · *technology*
+- [Nato should take ‘offensive’ against Russia, says Sedwill](83dba705-b3cd-426b-92d2-096ac895c702.md) · *ft*
 - [The warnings from Paraguay’s banking scandal](12d282d9-c705-449f-8a4f-33844c259fe4.md) · *ft-view*
 - [CoreWeave wants to sit with the credit-market grown-ups](16d4593e-b9ce-4eab-90af-9835c79eb9f2.md) · *markets*
 - [ExxonMobil launches legal challenge to EU carbon capture rules](377d2ae5-112f-411f-bfc1-5e498948cb7b.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-07-11
 
-54 articles · [July 2026](../README.md)
+59 articles · [July 2026](../README.md)
 
 - [Correction: Longborough Festival Opera](aaa6ff87-dba3-4f1e-9fa5-f826b813038f.md) · *ft*
 - [Correction: Trojan War](b53b19bc-0282-4e77-aa1e-a37ac8e98be0.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: What the Declaration of Rights left unsaid](4fc5783a-3793-42b6-848a-e2ea2c4c1f02.md) · *ft*
 - [Letter: Trump’s freedom from constraint has appeal](a32373bb-cffd-463d-94e1-08c3f7f8818c.md) · *ft*
 - [Letter: Nato should follow the Madonna model](55937f53-bde1-4ea3-85b7-948ff2a0e4be.md) · *ft*
+- [Letter: Rock ’n’ roll, not jazz, was America’s greatest export](67b4a455-00f0-46a6-b995-21acdee9e4c3.md) · *ft*
 - [Letter: Golden visas would send the wrong message about Britain](50cc73f9-5be0-4460-ad6f-ef882e608f85.md) · *ft*
 - [China braces for back-to-back typhoons as extreme weather risks rise](fe125b49-2701-460a-a264-79fd0297d6ca.md) · *ft*
 - [Rewiring sport: How technology is helping athletes break barriers](e5787ffd-87d5-40aa-b08c-1d43fbce5f40.md) · *ft*
@@ -37,10 +38,12 @@
 - [The Goldilocks zone of messiness](5fe0ef7b-6ee4-439b-99f2-bce8d4fd818e.md) · *ft*
 - [Rewiring the nation, Burnham-style](c9d2884b-7091-4f99-a3f7-e5adce5ad31b.md) · *ft*
 - [China’s ‘temple economy’ thrives on the power of youthful prayer](fa959039-b0ef-4333-9ebb-8bf6abd32560.md) · *ft*
+- [You don’t need to pay through the nose to enjoy travel](ebe4d2d4-9c79-40be-913c-f36e400a6065.md) · *ft*
 - [DUP faces damage as Donaldson sleaze allegations snowball](ab716c7a-3a63-4b2d-a647-fa4db31e20f1.md) · *ft*
 - [The long electoral lineage of Count Binface](1a07484f-962e-4fbe-ae71-2c58f1601a3d.md) · *ft*
 - [Jersey Mike’s IPO tries to sprinkle SpaceX magic on a sandwich](3bf40c45-ff42-48f8-86ee-c39b7e4f839d.md) · *markets*
 - [Further increases to UK minimum wage would be risky, warns Low Pay Commission](91f988ba-b56c-4e09-a14d-6e2a1ef92f4a.md) · *ft*
+- [What’s really going on with mental health?](063b7eed-3f13-43d4-8f12-ff6439b825e8.md) · *ft*
 - [Inside the risky race through the Strait of Hormuz](68d396cd-2800-4ff8-b563-1f5c95beb9ba.md) · *ft*
 - [Wealthy warned over HMRC’s use of AI in tax crackdown](ab7f7fba-2e4a-4336-afd1-418b10c8248b.md) · *technology*
 - [Prepare for a perilous summer in markets](b04a8098-833f-4ca6-80b6-3a2cb595cbc3.md) · *markets*
@@ -51,8 +54,10 @@
 - [Sadiq Khan lobbies for Ed Miliband to become chancellor](b1881eb8-d342-42f5-b92e-c144c019b349.md) · *ft*
 - [World Cup TV rights in the US: no longer a discount](ec7a4254-0216-455a-88be-910d18b4100d.md) · *ft*
 - [Chart of the Week: UK inflation is not distributed equally](8916354a-4c7c-4df6-8c9e-2303f883855d.md) · *unhedged*
+- [Marine Le Pen’s redemption story](17c6d9ac-6793-4ef2-90c6-a6a3e9de9fc3.md) · *ft*
 - [Donald Trump ups the pressure on US companies in drive to lower prices](3e3d18d8-d6c2-4846-93ad-67ea0aaa12a2.md) · *ft*
 - [Democrats’ strategic misfires laid bare by Platner’s implosion in Maine](76ca7934-189a-4207-89a2-cf060b87f56b.md) · *ft*
 - [How AI rebrands fail to deliver a lasting share price boost](07fa9ce9-ac21-484c-a57c-078b0bb0fd3b.md) · *markets*
 - [Christopher Harborne suffered serious medical issues while donating £12mn to Reform UK](b5b32b7e-7d4a-448a-b7f7-ebdc1533c6a9.md) · *ft*
 - [Donald Trump clears path for $4.5bn bridge between Canada and US](7c9c3e82-63c5-442f-aef5-09f6b7bb501f.md) · *ft*
+- [Sunday Number 153: Numbers Puzzle](787f094f-7d53-49e1-9f60-4749d138811a.md) · *ft*

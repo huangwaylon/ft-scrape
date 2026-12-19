@@ -1,6 +1,6 @@
 # 2026-06-26
 
-118 articles · [June 2026](../README.md)
+128 articles · [June 2026](../README.md)
 
 - [Trump administration asks OpenAI to stagger release of new model to vet users](0580e5c9-75b8-4cc5-803d-fbb4e82bb3ad.md) · *technology*
 - [June temperature records broken across Europe](e898f8aa-ac4b-4af0-bc03-6d46d2e01bd8.md) · *ft*
@@ -17,11 +17,14 @@
 - [Transcript: Tech shares zigzag](01fe8360-5dd1-47ae-ac05-310ce47fa826.md) · *ft*
 - [How to win at AI (if you’re not the US or China), with AI minister Kanishka Narayan](528aa9fe-0276-4ee4-a53d-5e331f49f8b7.md) · *technology*
 - [Jamie Dimon succession race narrows](88e4783c-d897-48cd-a106-6b7511b5234b.md) · *ft*
+- [Social housing plans cut back as UK delays funding](cb785f07-45e8-4467-a213-927c4521e0ce.md) · *ft*
 - [Designer Ilaria Icardi talks taste](19805f11-6bd1-4e39-a8f1-be5ab58272c9.md) · *ft*
 - [My maxim for the best scented garden: ‘See it, sniff it, source it’](45a88857-e660-4ca9-a991-e8fcb59acad1.md) · *ft*
+- [Companies rush to fire high earners before UK ends cap on unfair dismissal payouts](8e715e64-849d-4a91-b6e2-69d8aef06e86.md) · *ft*
 - [Chinese carmakers ‘knocking at US gate’ from Mexico and Canada](01f7110f-6fcd-4827-b67e-dd43055f7156.md) · *ft*
 - [Meet the jewellers making fine furniture](bff28cda-2750-4efe-9e6e-9211df5c6524.md) · *ft*
 - [Zambia’s state-owned miner seeks to revive London listing](0e22717b-01f9-428b-8965-d50d9d202229.md) · *ft*
+- [The shrinking arguments for degrowth](5bc6b000-83c5-462b-a368-093f23759043.md) · *ft*
 - [Across the outback on the ultimate Crocodile Dundee road trip](840060da-4950-4083-af89-f776d29a671a.md) · *ft*
 - [Muse bring full-throttle bombast to new album The Wow! Signal](f6f4f887-d82f-45a3-8bb3-2a0d22766863.md) · *ft*
 - [Bending Spoons tries out an odd kind of financial magic trick](89354fd7-cbb7-4e98-87c5-68fbd7b46a46.md) · *markets*
@@ -55,8 +58,10 @@
 - [Heathrow warns on global travel demand in wake of Iran conflict](15f620e9-d428-409a-b2d3-cdb9e2f61758.md) · *ft*
 - [Jeweller Keri Ataumbi’s guide to Santa Fe](86eb4234-58a0-44ce-9768-f44b08b28e80.md) · *ft*
 - [Inside Sheherazade Goldsmith and Matthew Freud’s newly renovated super-mews](dd969c2a-b3c1-4ac6-a4c8-969c1437cb16.md) · *ft*
+- [The Manchester project encapsulating Burnham’s growth vision](ec41dfb4-ed2a-4131-9b40-6f85bd942e90.md) · *ft*
 - [German financial regulator probes Zalando over €1.1bn deal disclosure](8b44a2ca-ec15-4aa5-a8dc-8fd02342d57b.md) · *ft*
 - [Volkswagen to axe up to 100,000 jobs in sweeping cost-cutting drive](d0760eaf-d345-4964-b2ae-f55f6dfd9a4a.md) · *ft*
+- [Britain backs electricity storage projects as heatwave strains grid](6046abc9-2ae8-47ec-a94c-5f98cb772cff.md) · *ft*
 - [Why poor countries won’t restructure](784c43af-7a68-4ca5-aa24-49704c567ebb.md) · *alphaville*
 - [Atlanta Fed struggles to find new chief after Raphael Bostic’s departure](f82925c2-a5d4-44f1-95dc-ebdaec322acf.md) · *ft*
 - [Do we all need a hydration break?](31543cd2-6f7d-4f0e-a380-9dbf12d42d25.md) · *ft*
@@ -82,12 +87,15 @@
 - [What will Europe’s heatwave cost?](ed26a7f9-0c32-426b-88c6-a46121bef8a4.md) · *markets*
 - [The stocks doing the earning are mostly not the stocks doing the rallying](eda52825-e7e5-47af-b16f-22ee1e6f4d99.md) · *alphaville*
 - [Nick Clegg’s wife Miriam González registers new political party in Spain](798a82f1-6a04-4d0d-9332-a13c9e462e69.md) · *ft*
+- [Parisians seek refuge from heatwave in air-conditioned hotels](11b63afb-94ef-4b32-9628-70846e8823ac.md) · *ft*
 - [Germany urges EU to suspend methane rules after US pressure](c5c97c40-6afe-4a22-a9b8-aea456b85326.md) · *markets*
 - [The Democrats’ DSA siren song](2e67d503-9ca7-40bb-a66b-188556562bd8.md) · *ft*
+- [Andrew Tate fails in attempt to reveal identities of accusers](ef98c341-bf0a-4a11-9651-91ccdbf24441.md) · *ft*
 - [FTAV’s Friday charts quiz](0e23b486-6107-499a-b640-bb1dd56174d3.md) · *alphaville*
 - [EU plans 15% tax on aluminium scrap exports](f4ea27fb-9efe-4fd3-bc66-e7824916fe7e.md) · *markets*
 - [The hole in British politics](a64dbe61-878c-4ad5-afb7-6dec2460728f.md) · *ft*
 - [Keir Starmer commits at least £1bn more for UK defence](ebb3152b-1db3-491b-b85e-b51502b48ab0.md) · *ft*
+- [Thousands of foreign students made false qualification claims, says consultancy](766bf322-fcfd-445f-87ad-d50df372ef51.md) · *ft*
 - [UK tightens investment trust rules to close gaps exposed by Saba Capital](4adea70e-fa41-4659-828e-ce3fa8800f44.md) · *markets*
 - [Small plane crashes into Beijing’s tallest building](133f3e9d-dacc-4e5a-9928-64b28a10a15a.md) · *ft*
 - [Is university worth it? You asked, Isabel Berwick answered](f99266d1-f6fb-4183-bea1-9eecf9340fc5.md) · *technology*
@@ -111,9 +119,11 @@
 - [US launches strikes on Iran after Tehran attacks container ship](f9a4ca8d-d29c-4a7d-8791-8999d84317ae.md) · *ft*
 - [‘Tit-for-tat’ trade warfare threatens global economy, says IMF chief economist](8199cd6d-e513-4c9a-9beb-8a7acd2b65dc.md) · *markets*
 - [US derivatives watchdog probes predictions market Polymarket](fc145fc0-16e6-4240-8f63-35288f61a4f6.md) · *markets*
+- [FT Crossword: Polymath number 1,393](6ba41b46-80cd-4f93-a87f-d61cd1a0f16f.md) · *ft*
 - [FT Crossword: Number 18,411](8372435d-bad0-47fc-a012-dc37f33c5b47.md) · *ft*
 - [Letter: We can live well on less](cfd5298d-7686-48e3-8ab9-84778f644d9c.md) · *ft*
 - [Letter: Europeans blame capital for the affordability crisis](b2d033b3-c9b5-4ea3-984b-c27f6fe55c2f.md) · *ft*
+- [Letter: Sketchy behaviour from today’s teenagers](9b20341e-5194-41eb-b855-df0744e7d157.md) · *ft*
 - [Letter: Rent controls are a nettle we can’t afford not to grasp](e2ebe7b2-2a4c-4183-9752-42bdf54a32a2.md) · *ft*
 - [Letter: London parks gave a taste of the countryside](90fca024-d63c-4bae-a5ae-c509b621a041.md) · *ft*
 - [Letter: AfD’s chilling attacks on the Bauhaus](ce1670c1-98e1-4104-be72-fa73996e69e8.md) · *ft*

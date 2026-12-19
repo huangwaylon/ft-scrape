@@ -1,21 +1,24 @@
 # 2026-07-26
 
-33 articles · [July 2026](../README.md)
+37 articles · [July 2026](../README.md)
 
 - [CPS hires more trainee lawyers in bid to compete with Big Law](84bbf234-618c-4863-adae-47ab7395f684.md) · *ft*
 - [Eight recipes with awesome aubergines](70f5e1eb-587d-4050-9e8d-487a5deb9955.md) · *ft*
 - [China pours funding into green energy deals as Iran war hits oil demand](221aac60-807e-4bdd-b76d-dd451255e685.md) · *ft*
+- [Lead pollution poses health risk, says review sparked by FT investigation](92b0ffcb-3878-400b-ad1a-80597b7b9450.md) · *ft*
 - [How China exploits EU divisions over trade](ccf8b73f-c798-46d8-a00b-47df2a6c6859.md) · *ft*
 - [Why degree apprenticeships are more competitive than Oxford](76a13471-f907-4712-bcdb-28bbddbd5562.md) · *ft*
 - [Yachtmaker Azimut Benetti seeks to steady customer nerves after Bayesian suit](0535ca45-3faa-41a2-adb5-08b29edc6c5c.md) · *ft*
 - [Why workers are nostalgic for life before AI](2ddef625-df80-4690-9475-f3ce86171593.md) · *technology*
 - [Fast fashion takes off in India](cf229fbd-1d64-4226-9efc-a96043e13153.md) · *ft*
+- [Maga’s creepy baby obsession won’t solve the fertility crisis](ad635fef-8785-47be-b264-e74582413ed6.md) · *ft*
 - [British state school to open overseas branches for the first time](fc7ac23f-5a0b-4114-9f6c-8089fb20ce9f.md) · *ft*
 - [Chips and drones to be at heart of Andy Burnham’s push to ‘reindustrialise’, AI minister says](5b789a38-c9ca-4b23-8e61-8f9e2e589396.md) · *technology*
 - [Defence giants provide record backing for military start-ups](fcb2bd34-b13f-4f4f-950d-92367d43d1f3.md) · *technology*
 - [Deadly storm in Chile disrupts copper mines and raises AI supply concerns](cd0b6148-a9a7-4763-b6d3-bb33e10b9899.md) · *markets*
 - [Investors use crypto exchanges to avoid Chinese controls on AI stocks](af333b9c-d59d-4e7c-b814-12cef578895d.md) · *equities*
 - [British unicorn Humanoid points to way forward for European tech](e2ad2a1e-d21f-45f6-9484-54d8c04cb6df.md) · *lex*
+- [Police kill suspect after van-ramming attack on Berlin Pride event](6bd2290f-209d-4b30-9fac-dcfcd32bfb5d.md) · *ft*
 - [Andy Burnham ‘rules out’ early election](cb14773b-8c05-4434-983f-a10292db8967.md) · *ft*
 - [Carlyle and Bain Capital battle to buy wealth manager in potential $7bn deal](083aa3f4-04c8-48d1-905f-11ccee299ca4.md) · *markets*
 - [US economic anxieties on display in battle over digital store labels](1215a488-9ef6-4538-a190-5c5bfbf10c0d.md) · *ft*
@@ -31,6 +34,7 @@
 - [What is the risk of using Chinese open AI models like Kimi K3?](aa856a9d-b57c-4adf-b5aa-d1b22f9be3b2.md) · *technology*
 - [European start-up with SpaceX ambitions aims for a $2bn valuation](f91661b4-5d1d-4da0-b00d-88c1bc4fe5b0.md) · *markets*
 - [Gatwick airport apologises after water shortage hits toilets](c6c745fc-58d6-4a31-9410-ce4e8f5bcfcf.md) · *ft*
+- [Central bankers take centre stage](865fd421-2953-4429-9297-c4dcf3a26d33.md) · *ft*
 - [FirstFT: Oil prices plunge as Trump calls off strikes](cb0f0e8b-cb17-4a7b-9875-d34da635cb88.md) · *technology*
 - [Oil price tumbles as Iran and US pause strikes over Strait of Hormuz](403625cc-8371-43ee-997a-f6908a97f52e.md) · *markets*
 - [FT Crossword: Number 18,436](ea3e8f49-c9a5-4936-9818-aecb0f4b2191.md) · *ft*

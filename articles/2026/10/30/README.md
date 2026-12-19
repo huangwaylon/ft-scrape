@@ -1,21 +1,35 @@
 # 2026-10-30
 
-53 articles · [October 2026](../README.md)
+100 articles · [October 2026](../README.md)
 
+- [Evonik rejects BASF’s sweetened €11bn takeover bid](dfebee73-142f-46d5-95a6-0e895c0ae551.md) · *ft*
+- [Letter: Why Burnham should embrace electrification](3a48bea1-15bc-46b6-b21f-ed62f44b5ec0.md) · *ft*
 - [Letter: Red tape, not tax, is stifling Britain’s entrepreneurs](861a721b-48d0-48ab-aaa9-b2e254eb88ff.md) · *ft*
+- [Letter: Why consultancies require a bit of their own medicine](77e8acc7-6238-4dcf-9ecf-9a106cf67101.md) · *ft*
+- [Letter: US states with clean energy policies enjoy lower prices](f8e0f787-f77c-46ee-ba84-7b4179720166.md) · *ft*
+- [Letter: A cautious welcome for the chancellor’s founders’ relief](c5afa86d-6614-457c-a7fb-3ad125389a79.md) · *martin-wolf*
+- [Letter: Healey’s Seinfeld moment](4f056435-fe2b-4a40-b21b-66317fdd4d8b.md) · *ft*
+- [Letter: Europe’s centrists need to ‘get on their bikes’](40fe1493-8faf-4feb-ba15-53736df2bd52.md) · *ft*
 - [Binance rushes to recover customer money after $6.3bn heist](c7f5e395-c3a9-430e-b757-5014527b4d49.md) · *markets*
+- [Has Australia’s push for lower house prices gone too far?](5e37d086-5ecf-45a2-96e1-278a0f5a86c2.md) · *ft*
 - [India could become digital colony without sovereign AI, says Sarvam’s Vivek Raghavan](b662e99e-764c-42cc-a2df-391214b2a56f.md) · *technology*
 - [China’s homegrown cosmetics contenders face battle to glow up](1ccb1f17-c255-4e84-93a7-5c65278ab364.md) · *ft*
 - [US tech stocks tumble as concerns over AI spending intensify](3ba953ae-84bb-4de4-959e-baec3e908fb3.md) · *equities*
 - [Bank of Japan says 2% inflation goal reached after decades of deflation](874acd68-948c-44e6-be8d-a509d6d133fa.md) · *ft*
 - [Alphabet’s brutal day on the stock market](4ca8c7a2-1b83-4bfd-92d4-a17261d0b325.md) · *martin-wolf*
+- [The right way to tax the rich. With Owen Zidar](abeda9a2-c1af-4701-84eb-cc4c3b936ec8.md) · *ft*
 - [The trouble with small nuclear reactors](da1af660-c1d0-4c8b-8f94-e84052344448.md) · *ft*
 - [Executives play catch-up as AI governance risks evolve](1f353024-5cad-47f9-a2da-8a6097b8f461.md) · *technology*
 - [AI tools aim to support staff without judgment](50b7ed72-30d0-4120-b271-f3003068db9a.md) · *technology*
+- [Nomad co-founder Nicolas Bellavance-Lecompte talks taste](9ee3868d-ad2f-47aa-9542-906f6f35e165.md) · *ft*
 - [Judgment replaces expertise for leaders in the age of AI](a898fc98-b983-49d6-817a-6dc33ab41162.md) · *technology*
 - [How leaders can adapt to an unknowable AI future](2ab942a6-3430-4517-b09b-75ec8c2c7ada.md) · *technology*
+- [Christine Lagarde: the unlikely central banker who steered Europe through multiple crises](423419b6-a39e-4870-adf5-c59cf9cec8c8.md) · *ft*
 - [How best to avoid a bad AI rollout](c7434dfb-0647-4ad2-9bc5-067b07431029.md) · *technology*
 - [AI agents free up CEOs’ time to think ahead](5f4ebe87-8639-4531-b93b-5add380cb3de.md) · *technology*
+- [Nocturne TV review — Stephen Graham conjures the icy fear of The Silence of the Lambs](0f38b3be-6550-462d-a3a1-d2d8fa8fcc8a.md) · *ft*
+- [Queens of the Stone Age’s Perfecth album review — is there more to life than sex, drugs and rock and roll?](a24077e2-06a0-47ac-9f13-c6d9959980f5.md) · *ft*
+- [Debut album by Canadian punk quartet Piss is an expression of molten rage — review](e8476d2c-a676-4d69-9cfb-2ddeca88f99b.md) · *ft*
 - [Channel 4’s Disney deal goes back to its disruptive roots](9e307967-4b12-42cd-a680-418ef2c572a7.md) · *lex*
 - [Gates-backed miner says China is frustrating DR Congo exploration efforts](d35c065f-0aef-44fa-a0d8-be1e0e5281c8.md) · *markets*
 - [Why Trump’s tech dreams are quietly crumbling](9cc8d4ce-22ec-45d7-8b74-71a1dfe9abcc.md) · *gillian-tett*
@@ -23,35 +37,68 @@
 - [Killer App — Pavel Durov and the story of Telegram](f006c111-e683-4dbb-8104-40a8df131ee6.md) · *technology*
 - [Spotify aims to launch AI music remix service early next year](50286bd0-7158-4347-81d8-011cd164f75b.md) · *technology*
 - [Patients use AI-doctored photos to access weight-loss drugs, pharmacies warn](e990e689-04ac-4328-a5d3-191afc370cdc.md) · *ft*
+- [CNN’s Kaitlan Collins on political power dressing](0a1112e9-7585-452f-84f2-22c9652840be.md) · *ft*
 - [The former family homes targeted by anti-migrant protests](bbd077da-2328-4be5-97b6-a2a9ea516519.md) · *ft*
 - [Oil spills from Iran’s tanker attacks wash up on UAE beaches](2ae8d419-e495-4aa9-9b00-361770a32242.md) · *markets*
 - [The story of Anthropic in three numbers](fe539e51-61d4-49e8-ab1f-65fd19a74b66.md) · *markets*
 - [Senior judge reprimanded for ‘misconduct’ over slow decisions](94512286-35c6-482b-986a-d5e9835d55e4.md) · *ft*
+- [The last days of Weil](b9e465c5-acab-4165-a17a-310e748fd641.md) · *ft*
 - [What moves hyperscaler stocks?](e7f0fb01-fc76-4330-9015-e53096585a5a.md) · *unhedged*
+- [Transcript: Why the slowdown in Wall Street deals?](b58e749b-bea5-486b-9216-7f415a05ff87.md) · *ft*
 - [A half-dozen Halloween charts to haunt and horrify investors](8d03cff5-3ed0-44c7-840b-b8414b1248bc.md) · *alphaville*
 - [FTAV’s further reading](e25ccc25-0135-4733-aecb-88bd43eeab3c.md) · *alphaville*
+- [Private equity firm swoops on China Evergrande unit in rare win for creditors](a9fb5f83-8455-40da-804f-17bdc8eba64e.md) · *ft*
 - [French economy shrinks 0.1% in third quarter](6f879bc5-be07-4a66-afea-bcbe73723a9f.md) · *markets*
 - [BP’s profits surge to record on high fuel prices](979e4cd0-1683-4a9f-a528-bb03c1b4ad45.md) · *markets*
 - [NatWest posts weakest profit growth among big UK banks](120e7ad5-53e9-45ca-b953-6cbd264622fd.md) · *ft*
+- [Bank of Japan holds rates and guides to further tightening](0c1f7cbb-c893-4563-b3b4-f63df47ea5e5.md) · *ft*
+- [UK house price growth slows to weakest since 2024](edc789cb-71dc-4e42-9822-bca483819817.md) · *ft*
+- [Hawa Haveli hotel – a new gem in Jaipur](508d17ec-4d3e-4c86-ade0-7df82c925a1a.md) · *ft*
+- [A lobster lover’s guide to Maine](86fac3f2-f6ef-4843-b4ec-c4e89d7b0fb5.md) · *ft*
+- [Na Praia hotel – a ‘beautiful ruin’ in the dunes](30326d27-a05b-4546-98a6-99f859942b46.md) · *ft*
+- [How Ghent became the coolest destination in Belgium](c88a7ee5-55de-4dc1-a043-f7906ef37f5e.md) · *ft*
 - [Never tweet — Zervos edition](da306706-8ff1-4b7b-a04d-aa43311230b2.md) · *alphaville*
 - [Big Tech sheds nearly $900bn in rout over soaring AI spending](c695558e-11e6-494c-aeee-0f9fb5c75afc.md) · *markets*
 - [ExxonMobil and Chevron post bumper profits and warn on diesel supplies](e934d2dd-9d6c-4099-95a5-1c300ed28cbb.md) · *markets*
 - [If you think Triple-C bonds are having a rough time . . .](caf2d108-bb04-47ff-bcfa-53cca632c63d.md) · *alphaville*
 - [Binance’s $6.3bn heist is the biggest . . . but not the first](95d38ca9-9a70-4982-a797-cdad2afa3acf.md) · *markets*
+- [Binary Puzzle Number 133](517f973e-21db-4f52-8286-d22594e6307e.md) · *ft*
+- [Word Circle Number 133](e1a5ecd4-5a7d-4c1d-b32f-fcf1f65cf5e9.md) · *ft*
 - [What’s wrong with my gilet?](ba710964-8ffc-44c5-baa3-d9a92284ad13.md) · *ft*
+- [Why autumn is the new summer for holidays on the Med](8870cfbf-040f-4cb7-bae9-4c0629716530.md) · *ft*
+- [23 buys that put the extra in extra-terrestrial](43516c3d-a50c-497f-82a8-8fb4f360b717.md) · *ft*
+- [Better than expected Eurozone growth supports ECB’s tightening path](6dc54eed-2904-487d-8656-85ac25111933.md) · *ft*
+- [Scottish police say ‘active enquiries’ under way into Jeffrey Epstein’s Balmoral visit](5b030e22-9cdd-41fc-9968-23e241811818.md) · *ft*
 - [How North Korea became a hacking superpower](46c03338-63d5-43fc-a946-ebcbe9e1c07a.md) · *markets*
 - [FTAV’s Friday charts quiz](0e8ed203-f896-4f9b-a600-82a865104c99.md) · *alphaville*
+- [FT Weekend Quiz: Apostles’ Creed, Lionel Richie and REM](ea8c8ce6-2c4a-4a39-ad9e-6ae0783ea2c9.md) · *ft*
+- [FT Weekend Quiz solutions](2fc93394-21e7-41c3-80bb-c871747069c1.md) · *ft*
 - [No One Tells You: The Last Years of Edna O’Brien — candid revelations by her own son](773a9c71-4ea4-4c79-be9b-f0bc24424864.md) · *ft*
 - [Europe’s EV transition accelerates](a6629e05-5afc-403a-b305-67966854c7e3.md) · *markets*
 - [Iran hits Hormuz tanker with limpet mines in apparent tactical shift](66ba3e98-26f5-46f1-9af3-5854364b4e9f.md) · *ft*
+- [Qatari negotiators return to Tehran in last-ditch mediation effort](293a8f46-dd7d-4d63-a974-150ecafe7e4c.md) · *ft*
 - [Weight-loss drug pioneer Lotte Bjerre Knudsen: ‘The food industry has to listen’](c920d800-a22e-4f4e-a592-5fc361b0955e.md) · *ft*
 - [Did Anthropic value itself at $1.2tn in August?](60fb40ed-f1bf-416e-982b-1b9b80582ab4.md) · *alphaville*
 - [Partners plans to halve withdrawal limits on strained private equity fund](e42fabdb-2fa1-47ef-a014-9873639c40ae.md) · *markets*
+- [Weil’s Ramona Nee in talks to join Kirkland & Ellis](baedb8dc-a6b6-48ac-b92a-8c0103a30736.md) · *ft*
+- [After the US midterms, watch Cuba](1410493e-002e-4917-b261-7033e75544f0.md) · *ft*
 - [What we know about the $6.3bn Binance hack](58fee10f-8a99-4e8b-835d-ddba5e434ce3.md) · *markets*
 - [Should Wagner save the world or simply entertain?](8a6de225-c584-45f2-a206-a05a5a377096.md) · *ft*
+- [Patrick Stewart, actor, 1940-2026](399aa41e-d46e-42a8-932d-37f3bec76330.md) · *ft*
+- [‘Our childhood was full of long camping holidays’ — TentBox co-founder](ded9d4ab-1d4f-4328-bd4c-03a3639d2347.md) · *ft*
 - [CD&R pursues buyout of $40bn card processor Global Payments](da16af06-4431-4ced-9c3e-a0753d8c45c9.md) · *markets*
+- [Pensioners bet on a lifetime cruise. They ended up in a Cambodian scam town](e64a4e33-c69b-4582-9e89-ac1b23ba1a3f.md) · *ft*
 - [Anthropic may not secure investment-grade rating after IPO, Blackstone tells investors](59383c7f-8d82-493f-bf01-d2e862a1018f.md) · *markets*
+- [Lula, Brazil’s 81-year-old comeback kid](5726c4a2-61b7-4296-9c0a-89bf1630e09f.md) · *ft*
+- [The effects of a midterm ‘blue wave’ will be felt for years](594747ef-2ccf-4b78-bfb3-b45742e6974f.md) · *ft*
 - [Apollo and Thrive capitalise on private equity’s generational shift](95480c09-5018-4400-b9c1-f2d53373a47c.md) · *markets*
+- [Stick or treat](db8bd441-431c-4f2f-8b98-0876b234c7bf.md) · *ft*
 - [How to return big cities to pedestrians](e8b9c03f-5741-4c81-a103-d888db7f0242.md) · *ft-view*
+- [Stockpickers: London Stock Exchange, Ultimate Products, Revolution Beauty](9ecae3cf-e434-447d-b177-ecf368a2c3cb.md) · *ft*
 - [How AI might be deployed for better bank supervision](be6723d6-ab63-41ab-ac46-dc870c449da0.md) · *markets*
+- [Healey buys time with ‘pray and delay’ Budget as tough decisions lie ahead](31a3c465-54ab-409c-a59d-873117f143e7.md) · *ft*
 - [$6.3bn in 30 minutes: how the world’s biggest heist unfolded](e84eceda-040b-4e5f-b906-09768085933a.md) · *markets*
+- [US approves $2.1bn sale of Patriot interceptors to Ukraine](321cf4f9-d236-4b50-a52c-c2a21f7c447b.md) · *ft*
+- [FT Crossword: Number 18,520](0b86fc1b-00cb-42b3-9550-9fa71a1b06e5.md) · *ft*
+- [FT Crossword: Polymath number 1,411](463cd0ab-10a1-45a7-b48e-d8ba80fd60c5.md) · *ft*
+- [Poland suspends top judges as battle over rule of law escalates](1be69ebe-0c55-446e-9abf-84ac9e99c51e.md) · *ft*

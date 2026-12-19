@@ -1,6 +1,6 @@
 # 2026-04-23
 
-140 articles · [April 2026](../README.md)
+141 articles · [April 2026](../README.md)
 
 - [Partitions and permit delays: the UK law firms sticking with China](ce490046-9727-496c-9e58-544a372443e1.md) · *ft*
 - [Correction: American Civil War](702a80a7-78f9-4ab0-995c-2a837c557aac.md) · *ft*
@@ -84,6 +84,7 @@
 - [Half of EU banks bereft of female executives](d90393f8-805e-4aa2-98a3-e4f1e1f2a15b.md) · *markets*
 - [Will AI widen inequality between workers?](81d56337-1f9c-4378-bfcc-4a4caf5b9b25.md) · *technology*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](04443931-c718-4b09-9a56-02f3dcb893af.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](0763311c-6312-476f-b01b-e745be161eb8.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](11b01fa7-0a6f-42c6-b2ae-7135df91d8ce.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](2050fef0-acc9-45fe-8481-073b31f333ea.md) · *ft*
 - [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](24fba75c-ee8d-410f-98af-fb0d1bffed08.md) · *ft*

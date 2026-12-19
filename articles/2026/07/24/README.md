@@ -1,12 +1,13 @@
 # 2026-07-24
 
-106 articles · [July 2026](../README.md)
+114 articles · [July 2026](../README.md)
 
 - [Meta faces higher borrowing costs in latest $12bn data centre financing](822628c5-4f9c-47db-bd27-f3ad7f841700.md) · *markets*
 - [OpenAI loses control of rogue model](bf551392-2817-44c3-8588-b3b7d900ad33.md) · *ft*
 - [Letter: Weak rules on AI ignore lessons from history](5ec81238-78d8-49ec-a717-851bfc5d525d.md) · *ft*
 - [Letter: Why the demand side matters in Europe vs US](56069bba-aabd-4668-a686-b18deec88419.md) · *martin-wolf*
 - [Letter: Claims that gas costs less reveal short memories](8ce38c99-d2ac-4f47-9637-0eeb9a61e9f1.md) · *ft*
+- [Letter: Healey’s surname is not the only echo of the 1970s](c9b6f99e-9727-46ab-9a8a-4e2ad469a5ec.md) · *ft*
 - [Letter: Climate should be treated like other emerging risks](d017af42-e51b-47a5-8697-32f8dd714ab0.md) · *ft*
 - [Letter: Ukraine’s reliance on Chinese drone parts must be temporary](3863ba80-ca3b-4678-9252-94ef70699f9b.md) · *ft*
 - [HSBC sells Singapore insurance business to Allianz for $2.1bn](1bd022f7-1c96-49a1-addb-1128c2975515.md) · *ft*
@@ -47,10 +48,12 @@
 - [The fight to be the next Andy Burnham](4ecdab5f-d85d-41df-8fa6-861f650f8bd4.md) · *ft*
 - [Blackstone’s Stephen Schwarzman: ‘Our stock is on sale’](8bf64e52-3e00-4305-8c1d-afd7e5591055.md) · *markets*
 - [Transcript: Is China catching up with the US in AI? With Kyle Chan](672a64b0-e1fe-4da3-bb48-7ed3f0092cff.md) · *ft*
+- [Monetary Policy Radar preview: Federal Reserve’s July meeting](70fcf3e8-1fec-4af8-8fe2-5bc2cd604b21.md) · *ft*
 - [How much does Wetherspoons make from its gambling machines? UPDATED](3914d25d-b509-4859-9040-6539cea6da7b.md) · *alphaville*
 - [Ireland pushes for breakthrough on EU capital markets reform](9d98ddb1-edfc-4df9-a6e8-e0b12845dd29.md) · *ft*
 - [FTAV’s further reading](6023ca1b-8a8c-488f-b604-71341c3de803.md) · *alphaville*
 - [In the rates drama, oil is a minor character](061970ae-6e01-43cd-aaf7-1a728d04d09b.md) · *unhedged*
+- [Tech billionaire ordered to pay $640mn in South Korea’s ‘divorce of the century’](3933afd1-0564-46c8-a9fc-b77f9d9c689c.md) · *ft*
 - [Volkswagen warns of weaker revenues ahead of record job cuts](0c9cd938-f02a-43cb-ad70-0fa3e5e7ca69.md) · *ft*
 - [Wise’s US bank licence bid rejected over compliance ‘deficiencies’](fe213675-b988-4121-9723-96d433d524d8.md) · *markets*
 - [Reckitt to take £175mn hit from sale of Russian hygiene business](34171e34-2122-461a-8fd1-88897854062b.md) · *ft*
@@ -65,6 +68,7 @@
 - [FTAV’s Friday charts quiz](fe25333d-9b0f-4b8b-8f04-96778f63482f.md) · *alphaville*
 - [Word Circle Number 119](d31f8746-095f-4c55-9395-cb1b0bbbc5fc.md) · *ft*
 - [Giacometti’s fragile figures mingle with the gods at the Met](c3b7418c-03f4-4888-9f1c-57e7a6bd3e24.md) · *ft*
+- [Is a second home in New York or London more trouble than it’s worth?](43c3d467-db73-44d8-b3a5-0a829268181b.md) · *ft*
 - [Earth 7 — an eccentric, comic elegy for a dying planet](d0697d10-a2f1-44b8-a025-2d27658cb040.md) · *ft*
 - [Binary Puzzle Number 119](df31da9a-ae93-4d14-a52e-baba20bf97cb.md) · *ft*
 - [Mini Crossword Number 119](dbd7486e-e47d-437b-a69d-78387a008bf5.md) · *ft*
@@ -93,6 +97,7 @@
 - [The Victorians have some lessons for Burnham on radical devolution](aba1b4be-68d6-4f74-a511-24fbad030024.md) · *ft*
 - [Nvidia and Palantir urge US not to ban ‘open’ AI models after China scare](3203fc9a-2321-44f8-8093-b7e16c8fc6d7.md) · *technology*
 - [Israel prepares ‘major’ West Bank operation after violent clash](bb731836-0ca6-4390-a39d-6d1a272fb4ff.md) · *ft*
+- [What is driving the sharp decline in UK small boat crossings?](3a62abc2-995b-4901-9ea3-832581295f45.md) · *ft*
 - [Ship insurers restrict war coverage for Saudi Arabian cargoes in Red Sea](52aa89e9-f014-498e-8415-2c435a1c858d.md) · *markets*
 - [Future hawks](6c4aff69-197d-4d0d-9afa-83960d143f10.md) · *ft*
 - [Stockpickers: Greencore, Kier, Gateley](cf1caa35-51d6-45fc-9503-3f19e161f006.md) · *ft*
@@ -100,11 +105,14 @@
 - [The return of monetarism](6633c407-46dc-4c33-9c66-f912b9f9f5dc.md) · *ft*
 - [Narendra Modi struggles to calm Indian students’ anger over exam leaks](b0c496af-bb5b-44c5-84e5-9c09431b8903.md) · *ft*
 - [Donald Trump threatens new EU tariffs in retaliation for fines on US tech groups](9b819dfc-8248-4aa5-b670-3a14d05f252e.md) · *technology*
+- [John Healey under pressure to raise taxes or cut UK spending as fiscal headroom shrinks](002120c3-a62d-4da8-8ba6-bc1290c89be6.md) · *ft*
+- [Tory party blocks candidates who do not back its human rights and net zero pledges](a08167d0-232d-4ab0-9437-da47fcdcf5df.md) · *ft*
 - [Number 10 North is no ‘gimmick’, says Andy Burnham](cdb327b6-394b-4da1-943e-65d40e4f4345.md) · *ft*
 - [China investigates former securities regulator Fang Xinghai](4d8139b2-8ea2-468b-a674-5f6a90a84182.md) · *ft*
 - [Waymo explores split with Uber as robotaxi tensions deepen](9dcb5d72-13aa-4f9c-ac6d-e022860df5ea.md) · *technology*
 - [Transcript: Burnham’s economic vision](2145ba94-f50d-4fc2-9a85-1fa32b734b1b.md) · *ft*
 - [US tech groups cut 140,000 jobs despite AI spending boom](96a33881-27fd-42cf-8cff-4cbc87fc835f.md) · *technology*
 - [Paramount agrees extensive delay in Warner Bros deal after states’ lawsuit](95cad892-7933-441a-bc82-c39b1a225835.md) · *ft*
+- [International Criminal Court ousts chief prosecutor Karim Khan after misconduct probe](b99f3302-1c83-4acb-b8e4-28a880c1339a.md) · *ft*
 - [FT Crossword: Number 18,435](e47a06bd-ffa1-48be-a5e8-e45161eff4bb.md) · *ft*
 - [FT Crossword: Polymath number 1,397](10267d36-c6a2-4d5e-b9c0-d7b2953462e4.md) · *ft*

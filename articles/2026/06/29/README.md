@@ -1,16 +1,18 @@
 # 2026-06-29
 
-134 articles · [June 2026](../README.md)
+142 articles · [June 2026](../README.md)
 
 - [Letter: How UK defence can feed industrial investment](512fe557-ea5a-43c7-b804-a6b64aee8029.md) · *ft*
 - [Letter: Iran agreement should be judged in years, not days](0e913101-425d-45e5-aa44-149d5bd45ace.md) · *ft*
 - [Letter: Three tests for platforms running critical services](c79cb65e-3925-41a8-9d70-874f5cdb0f37.md) · *ft*
 - [Letter: Will the promised AI revenue come in time?](cdeb3852-ff27-4c7a-b3a3-9a955504d6a4.md) · *ft*
 - [Letter: Bill Clinton’s economy: a rare success on all fronts](2b777ab7-3b5d-4575-95bf-fefd86b84565.md) · *ft*
+- [Letter: Legislative reform? Leave it to the Lords](6d335e32-5115-476c-b49d-3f4b84cecf7a.md) · *ft*
 - [Letter: Run-offs squeeze out the centre in Latin America](2744d16a-c8e4-440d-8efe-47769a91c403.md) · *ft*
 - [Letter: Why Burnham should keep Reeves as chancellor](61042a76-f882-4a76-9887-0806e355bea4.md) · *ft*
 - [US says it has agreed deal with Iran to halt strikes and resume talks](a1dc9209-ec77-415c-baae-e3ddab5c0eb1.md) · *ft*
 - [Japan IPOs fall to 15-year low with no rapid rebound in sight](5e016bbc-b09e-4423-a6fb-588abda72cf7.md) · *markets*
+- [This is a cancel culture we can use. Let the real hot air do our talking](61b38686-8f9c-4c71-bb9b-a520fdd6b7cf.md) · *ft*
 - [AI wakes up the sleepy US power sector](6511c0de-6baf-4592-a3ab-b6fdfa7e7ff6.md) · *technology*
 - [Where to stash your diamonds](3eb48754-9a86-4b56-aa63-0b268a2fff9d.md) · *ft*
 - [Battery start-ups turn to spare Asian factories to avoid Northvolt fate](e00b5bcb-8fc8-45da-9b5d-00602c408535.md) · *ft*
@@ -23,17 +25,20 @@
 - [Finding Frida Kahlo in Mexico City](e072a26f-d16b-49c7-a814-553550ce2c23.md) · *ft*
 - [Flower Power — a hokey but charming exercise in Sixties nostalgia](f156eeed-9a03-4499-8fb7-908da9abeb60.md) · *ft*
 - [Can the IT sector solve the UK’s growth problem?](31448605-a987-43a6-ad1e-0062e0889d06.md) · *technology*
+- [The existential crisis facing the City of London police](3bacd35b-f725-48da-a218-8b9c0a0731ea.md) · *ft*
 - [India within ‘striking distance’ of 8% growth, says top Narendra Modi aide](5ee40df1-5149-4b5d-9284-fdd412dd09ab.md) · *ft*
 - [The leap of faith behind SpaceX’s mega bond deal](93fc9630-c199-4350-85ba-9323fe04f24c.md) · *markets*
 - [Volkswagen’s brutal jobs cull sparks prospect of sale of crown jewels](95650ff3-44b1-4018-8ba4-5702304177e5.md) · *ft*
 - [Gazans turn to clay and rubble to build new homes](917c0223-f027-4d43-be2f-c2a7d25b1995.md) · *ft*
 - [The new AI-based world order](ce505663-9567-40a1-ab9d-91b6bdb90a17.md) · *markets*
 - [UK poised to act over Iran sanction breaches](1e6e7694-9988-43f3-b4b1-073442387056.md) · *ft*
+- [Freight shipping costs surge as companies race to beat new Trump tariffs](8bf7cfa4-5412-41d3-b84e-e89f84265fe8.md) · *ft*
 - [Virgin Media O2 bonds slide as broadband rivals squeeze cash flow](25d510cc-366e-4938-be2b-1553e587684d.md) · *markets*
 - [The ONS: an Outrage of National Significance](fe043c3b-d961-4e39-9206-422bab1b90fe.md) · *ft*
 - [Europe risks starting winter with gas stocks at 15-year low](06304ad6-3841-4d5a-933a-6e750f536eaf.md) · *markets*
 - [Stray Ukraine drones worth the price of hitting Russia, says Estonian minister](f487526b-9646-456b-bccb-001f31090919.md) · *technology*
 - [Westminster braced for another act in Miliband brothers saga](6f7c11d5-ce97-4e9a-b53a-5544357f8caf.md) · *ft*
+- [How Vinícius Júnior became central to Brazil’s World Cup dream](1744659e-6722-442b-85b9-a9a7854a596e.md) · *ft*
 - [Transcript: AI wakes up the sleepy US power sector](a373bfb0-f6ce-4dae-a256-5a5de26c0587.md) · *ft*
 - [Indonesians sour on Prabowo Subianto as currency weakens](8a5d4033-553a-422a-b573-4551715510cc.md) · *ft*
 - [Warsh’s Fed communication is adding volatility to rates markets](774f8385-d983-4af6-adcd-4db60e711d3d.md) · *ft*
@@ -62,6 +67,7 @@
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](356e58ca-c15d-4eae-8dc6-bdecf17e6062.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](3bbc16e5-c6c2-4b06-886d-817d4d888335.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](3fdc8f30-38c6-4625-877d-bded8018e318.md) · *ft*
+- [Burnham keynote speech as it happened: plan unveiled for devolution of power](41aabc97-65b6-4c2b-85bd-36498a7f0594.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](4309f477-b6ba-4f54-906a-ea182e319ad9.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](467b5332-2840-42eb-8d0b-0aae9c5c1107.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](5b538c67-e96b-40ea-a8d5-a8ba22047ae8.md) · *ft*
@@ -101,6 +107,7 @@
 - [Chess: Your chance to become this year’s British Solving Champion](ea05aad1-8d37-48dc-9bd6-91c41429e6f9.md) · *ft*
 - [Andy Burnham vows to ‘rewire’ British state](10b1ec7e-a6f6-484b-81a9-214764797a3c.md) · *ft*
 - [Head to tail: business grapples with 100% fish initiative](9e75d917-aa0c-4d9f-be98-7ee68f37f902.md) · *ft*
+- [Del Vecchio’s €10bn buyout bid hit by financing hurdles](b8715325-e0af-4074-9617-b1f313b92105.md) · *ft*
 - [Has the McLaren W1 redefined the supercar?](825d215a-44e1-4f06-a8c9-8dc8e1c7f30f.md) · *ft*
 - [AI money is going to swamp the midterms this year](8f872761-76d9-43c7-bbcd-d313c4732e81.md) · *technology*
 - [Atom Bank sale on cusp of collapse](acfc4ad4-447c-4bb6-aa46-608d5c829943.md) · *markets*
@@ -134,5 +141,6 @@
 - [Keir Starmer says some road and energy projects will be scrapped to pay for £15bn defence plan](95020bd5-a717-4fcf-97d4-c218e9f4d500.md) · *technology*
 - [Chinese exile Miles Guo given 30 years in prison for $550mn fraud](daaa2d34-4c46-4ab4-971e-d183e5a0e829.md) · *ft*
 - [FT Crossword: Number 18,413](bbb91215-5d22-49d0-9971-9ca4f3263c77.md) · *ft*
+- [‘Tooth fairy’ payout nears £5 as UK childhood finances overtake inflation](95e9ac59-4aff-47df-860b-7ecdc3bba271.md) · *ft*
 - [UK regulator waters down landmark crypto rules](c2ace628-7bd9-4f3b-b835-970d6dd930bb.md) · *markets*
 - [Investigation into maternity care in England finds ‘overall system failure’](9ef8b545-079b-4bf9-81ee-c2174c257a3b.md) · *ft*

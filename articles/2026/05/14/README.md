@@ -1,6 +1,6 @@
 # 2026-05-14
 
-162 articles · [May 2026](../README.md)
+163 articles · [May 2026](../README.md)
 
 - [Nigel Farage faces parliamentary investigation over undeclared £5m gift](4a6382c1-186f-4657-9b5f-49ad67d32b3f.md) · *ft*
 - [Private equity cools on India amid lofty prices and economic jitters](e587528e-bc99-4c53-bd72-022e5fa4ec0a.md) · *markets*
@@ -90,6 +90,7 @@
 - [3i shares tumble after sales growth slows at discount retailer Action](21708cbd-921c-4f60-96dc-d99c6b833a28.md) · *markets*
 - [Burberry returns to profit as turnaround gains ground](6daed965-3010-4e0c-aa09-c99725472851.md) · *ft*
 - [Angela Rayner says she has been cleared over tax affairs](674745b6-b0e2-434e-93a3-3afab34010b6.md) · *ft*
+- [Spire Healthcare shares soar on £1bn takeover offer](97c78168-bb92-4039-ba5f-38f03b2a7bde.md) · *ft*
 - [UK landlord Landsec says occupancy levels at 20-year high](ffd4951c-b623-4ad3-bfde-562f2207c8e0.md) · *ft*
 - [Vessel seized off UAE coast and heading for Iran](794e619a-1b45-4d15-83fb-15299ac7de06.md) · *ft*
 - [War disruption grows and data centres go to space](85a5794f-d72b-41eb-85be-ad68c8ba08a7.md) · *technology*

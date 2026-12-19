@@ -1,12 +1,14 @@
 # 2026-08-25
 
-76 articles · [August 2026](../README.md)
+92 articles · [August 2026](../README.md)
 
+- [Burnham in Kyiv to share blueprints of long-range missile](41ddbb58-7d0d-4b00-99d5-050c05a9d400.md) · *ft*
 - [Pakistan seeks US funding in shift from reliance on China](9e1158f8-bf37-41cc-9db1-e3e79834b5d0.md) · *ft*
 - [Tokio Marine plots multibillion-dollar deal after Berkshire takes stake](875bc9d9-4bcf-4494-94b2-993dfe44d8e1.md) · *ft*
 - [Big Indian corporations want a piece of the booming gold-backed loan business](8a6b85f1-2df8-40b1-bc2e-8faecb8a8214.md) · *markets*
 - [Correction: Moderna](e33a990b-7fce-46ab-9b84-92fc03aed665.md) · *ft*
 - [Letter: Here’s a fact ignored by almost all the tech world](99e175bc-726c-497b-8448-f35b7166ceab.md) · *ft*
+- [Letter: Chicken and egg: Africa’s demographic challenge](22ab7af2-f4f2-4294-83ae-3b503fda1898.md) · *ft*
 - [Letter: Gucci’s catwalk tightrope between affordability and aspiration](8ceaae89-fa03-4b61-b773-b9fd1c321918.md) · *ft*
 - [US threatens Iran’s economic partners](fffd04c9-88fd-471b-b65b-e75583f89317.md) · *ft*
 - [Britain needs to pay more attention to its crumbling churches](81382794-bc46-49c8-b06b-5d6a5a2ca191.md) · *ft*
@@ -16,6 +18,7 @@
 - [The old asbestos town at the heart of the rare earths race](a40460fa-88fa-437f-99c6-828b2636f300.md) · *markets*
 - [The little-known French company trying to unseat Palantir in Europe](f4a1aa36-761b-4b5a-86a4-4be9abc5cd46.md) · *technology*
 - [The Gen Z-ers saving their parents’ fashion shops on TikTok](8b38b07d-d3b8-4a67-a748-275d05c153e7.md) · *ft*
+- [Don’t call us ‘nuclear’, say nuclear fusion start-ups](3301bcb3-db86-454c-b511-fc4df6a6e583.md) · *ft*
 - [Does your home need mothering? Call the house doula](37405027-4f7a-4d7c-8603-93f020f79e06.md) · *ft*
 - [Will robotaxis clog up Britain’s cities?](1d47308d-5dcb-4238-b142-156bdb3d4f7a.md) · *technology*
 - [Sarah Creal makes make-up for 40-plus skin. Everyone wants in](560f77c6-c970-492e-9664-37028b3690c3.md) · *ft*
@@ -24,31 +27,40 @@
 - [Private equity growth funds attract record first-half inflows as sector rebounds](35a82994-31cf-4aaa-b0ee-03002a53fe0b.md) · *markets*
 - [The HTSI autumn beauty special](ad7ee9fe-fa9c-4b86-b1e1-d347f3411dba.md) · *ft*
 - [Fresh faces: six make-up tricks to try now](0adda55e-1569-4ed6-902e-0d1ee2204d31.md) · *ft*
+- [Would you put rendered cow fat on your face?](801163f1-901f-4955-8537-47fd9373f4f4.md) · *ft*
 - [The threats to ‘Swiss Made’](db7494b8-c590-4a50-8644-211d154a8f7b.md) · *ft*
 - [The seven stages of a facelift](e9b9f2d5-79c0-4c61-ae71-d70208068a2c.md) · *ft*
 - [10 hot new haircare products to buy now](a56403b3-aff2-4f33-a4e1-a01ff03275f2.md) · *ft*
 - [US grain farmers face worst crisis in decades as Iran war sends costs spiralling](acb64e29-a3ce-4282-82b0-6b7b5dd4f63e.md) · *markets*
 - [NatWest plots push into US market](940339db-b5b5-4b53-95e6-cfbc42eb6c06.md) · *markets*
+- [Skipton tries to show that building societies still matter](3bcae42c-b784-400e-9f2d-3bb00c4b0d85.md) · *ft*
+- [As You Like It review — Shakespeare’s dappled comedy gets a sweet, enjoyable staging at the Globe](d83c1015-24e7-428c-848d-67c5944230aa.md) · *ft*
 - [Superpowers are discovering their limits, says UN chief](5d54c148-861e-45f3-b867-821705c212a7.md) · *ft*
 - [China could rescue the oil market again — if it wanted to](7b7d407c-98b8-450f-a8d4-3776608ae67b.md) · *markets*
+- [Socialists and Maga are both wrong about economic liberalism](02e197fb-e6dc-426b-a952-72cc906a2733.md) · *ft*
 - [Austerity denial and the mystery of Britain’s shrunken state](910288e8-5ad1-4f09-90fb-36c3efe275e0.md) · *ft*
 - [Iranians queue for petrol as US blockade bites](e08d7f0e-f9fb-45a4-a1ef-025a75a5b776.md) · *markets*
 - [JPMorgan relaxes restrictions on borrowing against SpaceX shares](d18b330f-1cc2-4f83-9720-5ab5b13981e4.md) · *markets*
 - [Transcript: US threatens Iran’s economic partners](25cb5fd1-afba-4368-ac65-128430e1271c.md) · *ft*
 - [The unravelling of Mark Walter](6f01973c-3e9f-41d0-9140-709bfea3cb22.md) · *markets*
+- [EU leaders begin heart-to-heart budget talks as year-end deadline looms large](705bb093-f491-4a2c-90bb-1804be8c1426.md) · *ft*
 - [Is Northampton an emerging market?](c8f9886c-8b23-472a-aa43-58907668bb1f.md) · *alphaville*
 - [The problem with buying the dip in bonds](121a5db7-f9b9-42c4-b216-542cc4114fe5.md) · *unhedged*
 - [Nvidia employee charged with smuggling advanced chips into China](af815e45-b132-4db4-96bc-428f8e0b76f3.md) · *technology*
 - [OnlyFans owner received $700mn in dividends before his death this year](8472a7c3-64bb-4526-9aea-9c98c1af0e2a.md) · *ft*
 - [FTAV’s further reading](d66a71ea-e181-4579-85c7-00760d4a3166.md) · *alphaville*
 - [Lego invests in software-enabled bricks and other products to power growth run](31efbed6-15f0-4e8b-87bd-0fc3ed0c4f6b.md) · *ft*
+- [Andy Burnham is right to rule out an early election](80e7dfea-1dae-4ab7-ad56-5ba8dee2e5fd.md) · *ft*
 - [Bessent gets Drucked](9d61ca14-6939-4efa-a6fe-0ec1b283d77a.md) · *alphaville*
+- [China warns US it could retaliate over Iran sanctions](aa7ba671-8175-4b53-b6a5-28803a851493.md) · *ft*
 - [UK backs Devon tungsten mine in effort to secure critical mineral supplies](d8162910-af1e-4a8a-93e5-a3309252337d.md) · *markets*
 - [And the FTAV Friday charts quiz winner is . . .](b532ed0f-af32-4b56-8a5a-f13d4b6eb8c4.md) · *alphaville*
+- [Embattled housebuilder Vistry boosted by £350mn UK government contract](58142179-593e-4525-bc4e-4c3f766a1a3a.md) · *ft*
 - [Another drone found at Leipzig airport as Germany warns of ‘unscrupulous’ attacks](d926671a-4f27-44f3-a2bf-4a0743c67534.md) · *technology*
 - [Andy Burnham set for first meeting with Trump in September](18c7de31-a049-4533-bbeb-6ba6e2a096b2.md) · *ft*
 - [Aston Martin creditors file for information ahead of UK suit against carmaker](c63adc81-43ca-4f2d-9593-95fda8813a16.md) · *markets*
 - [Deutsche banker charged with embezzling €600,000 from wealthy clients](42323310-3dba-4703-9aa4-77ae40d6c3d0.md) · *ft*
+- [The Melody of Things — rediscovery of a dormant passion](0c22d957-e529-4bf3-8745-a25893ffc9c0.md) · *ft*
 - [How extreme weather threatens energy security — from jellyfish swarms to ‘Super El Niño’](3e54336f-cffc-44b7-947d-59f6e4999de1.md) · *markets*
 - [Germany on track for strongest GDP growth since 2022](6b396499-d71d-4e8f-b2a4-66318b1d9426.md) · *ft*
 - [Store water and tinned food to prepare for emergencies, UK citizens to be told](5811d9e6-f48d-43ac-bc05-c273287a27d0.md) · *technology*
@@ -57,6 +69,7 @@
 - [Can Donald Trump’s ‘economic D-day’ force Iran to capitulate?](b6009dd2-7e97-4bbc-941d-cd0b8fc046b6.md) · *ft*
 - [Waymo picks Munich for first EU robotaxi launch](21ef2743-2cc2-41ef-8329-84adce69d975.md) · *technology*
 - [Boss of Trump Jr-backed start-up donated to Republicans after winning US contract](7a889a33-1af5-4704-a57f-7890d169d94e.md) · *technology*
+- [‘Embarrassing’: Republicans and ex-military leaders recoil at Trump officials’ Canada attacks](3b7ac1fe-4761-4b4a-8fff-95c8c28566b9.md) · *ft*
 - [Canada announces $20bn retaliatory tariffs as US trade war escalates](7ced71c2-03b8-4569-a68d-14624a7e83f2.md) · *ft*
 - [Sizewell C nuclear project suffers setback after road building delayed](7a83b577-8d67-4435-9798-1e53d7fad4e9.md) · *ft*
 - [The drip-drip US debt crisis](7588a11f-ff57-4c1a-b4cf-2a55a6d8c6b2.md) · *markets*
@@ -67,14 +80,17 @@
 - [Iranian tankers gather off Sri Lankan coast](ef62e345-2a76-46b4-8a69-9d02a306126b.md) · *ft*
 - [Iran and Oman edge towards deal on Strait of Hormuz](b3e4d264-55f0-485e-8e1a-0ba0cbe006b6.md) · *ft*
 - [How First Brands’ billion-dollar rescue hit the skids](d290366c-160e-419e-8685-668cd1fcabfb.md) · *markets*
+- [Will Iceland join the EU?](1e50ca97-b54d-4686-aee6-4edecc8ce1f7.md) · *ft*
 - [America’s economic war on Iran has a China problem](3bce2d44-0067-455a-9b8d-d5e1a27fbf0a.md) · *ft-view*
 - [Imran Khan may not survive Pakistan prison, son says](940ed0e8-f746-418c-b6f6-98f62d010007.md) · *ft*
 - [European LNG prices surge to highest level since 2023](8f1a392a-b43c-4124-916e-61695fffa0da.md) · *markets*
 - [AI to fuel global growth as investment spreads beyond US, IMF says](6a76e78b-c493-409a-8694-6fa4ba9a674e.md) · *markets*
 - [SpaceX commits $100bn to Louisiana space base](0c59f1d7-2197-406b-ba9b-6592c12bcb3d.md) · *ft*
+- [Dolly Parton, singer-songwriter, 1946-2026](c57569fb-c1ee-476a-aa31-d402e2f3b9b7.md) · *ft*
 - [Bombing the bond market](bc1bb7db-12e6-475a-bb65-c29baabe070c.md) · *markets*
 - [Reform UK pledges to cut data rules and curb liabilities for non-executives](64fe84f0-0b78-4c8b-a220-1aa2466179f6.md) · *technology*
 - [Transcript: Bombing the bond market](f6543df3-aa19-4ee4-9edd-9a18c706a78f.md) · *ft*
+- [Trump administration pauses immigrant visa applications](857fb8e1-eec6-443e-97e8-f6876302aabc.md) · *ft*
 - [Syria’s Kurds dissolve military force and integrate fighters with Damascus](0909f58d-ccfd-4da6-add2-d8b9f420b4c7.md) · *ft*
 - [US audit regulator scraps investor advocate role as Trump-era revamp accelerates](8f387dc3-44a3-423d-8b69-c0864513a493.md) · *markets*
 - [FT Crossword: Number 18,462](6209b3b0-53de-4424-823d-9133245425dd.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-08-03
 
-59 articles · [August 2026](../README.md)
+67 articles · [August 2026](../README.md)
 
 - [Letter: What if fossil hunters are only in it for the money?](0acd26a4-ccb2-42fe-876e-9bb579a7f496.md) · *ft*
 - [Letter: Few small companies pay New York business tax](6b770414-ace3-435f-9a8a-800a1c496eb7.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Two conductors who make light of the critics](254a0745-a7f2-4529-8c09-60a83c4e49ae.md) · *ft*
 - [Letter: UK can no longer rely on foreign-owned payments networks](9fa438e5-8da7-4835-9f81-9ba1c8768ebf.md) · *ft*
 - [Japan vows further yen intervention with US if needed](5de204a4-4db6-458c-aa9a-324e6bd5e766.md) · *markets*
+- [Transcript: Spain’s migrant crisis reopens deep EU rifts](9f1817d3-6724-4b56-b5fd-859c941bfd6d.md) · *ft*
 - [Spain’s migrant crisis reopens deep EU rifts](e752b560-064b-4f9b-8284-99fcaae9202f.md) · *ft*
 - [Defence investments will boost wider business, says Daimler Truck chief](a9d7221c-3bde-492d-a649-9d5ac54a4d68.md) · *ft*
 - [14 ways to eat a peach](f618030b-37ca-4a1b-8a39-8f55680e5b91.md) · *ft*
@@ -17,6 +18,7 @@
 - [The ‘war room’ vowing to stop Israel’s election being stolen](89113439-79d4-42b3-83b9-0c8dab6c38e3.md) · *ft*
 - [Madrid’s Nômade Temple hotel: a cultural hub with Latin spirit](a61a9db5-3d36-4fae-8131-a9eec2723bf1.md) · *ft*
 - [Can capri pants ever be flattering?](7643eac0-4396-4d07-87c7-3cfaa8691cd8.md) · *ft*
+- [Top chills, gritty thrills and sailing with serial killers — best new crime mysteries](74fd77d3-06d7-40dc-9a05-ff7a79067796.md) · *ft*
 - [Philippe Starck brings ‘modern nostalgia’ to Madrid’s Brach hotel](6b091155-407b-4abf-9169-0e78f9b340c5.md) · *ft*
 - [NHS England to revise Palantir platform data after staff concerns](bc589991-4e3a-4676-98bb-dcfd0e9e4b9d.md) · *technology*
 - [Whatever happened to prudence?](2d1226d3-48e3-47c8-9a0b-96cbb9ab8a4c.md) · *markets*
@@ -35,11 +37,16 @@
 - [Team America: Yen police](f6d563ee-9238-4f82-a848-79f2478326bd.md) · *unhedged*
 - [FTAV’s further reading](c816eecb-d6fd-4817-aa76-739a7ac198d5.md) · *alphaville*
 - [Todd Blanche wins backing of senators after scrapping $1.8bn ‘slush fund’](518d4dea-01b4-4030-85c1-916e91661580.md) · *ft*
+- [Don’t let tax rows eclipse the fundamentals of social care](d65cbd70-dc0b-4026-b80f-feeb8c152b0c.md) · *ft*
 - [Reform UK promises large-scale ‘military operation’ to block small boat crossings](d0fb3d34-cb05-44e5-8fea-ac3753aecb7a.md) · *ft*
 - [Reform’s Richard Tice probed over alleged failure to declare an interest](f2180678-aebb-44c5-b7ad-483db9b5ee28.md) · *ft*
 - [Myanmar releases photos of Aung San Suu Kyi amid health concerns](08b4af67-27d5-4d38-91cd-3ae81250cf59.md) · *ft*
 - [Tao of Glass review — Philip Glass inspires a piece of theatrical magic](eeefae1a-ea0e-4042-bba3-e900b249023c.md) · *ft*
 - [SpaceX’s staggered lock-up release prolongs the pain](6a8c1d6c-63c7-4d3d-8882-eb5c67b2f9e1.md) · *alphaville*
+- [AI slop claims its latest victim: Wagner’s Ring](181ee085-01b1-48c7-98f0-de284e8efaa5.md) · *ft*
+- [Plurilateral deals are last best hope for world trading system](c519970a-dd04-4f4a-aa1d-3db1a3c9e69a.md) · *gillian-tett*
+- [Football has given Europe a rare geopolitical victory](ebfc7f0f-d176-4da7-9136-b8703388decc.md) · *ft*
+- [Chess: Geneva to host 2026 world title match with holder Gukesh the underdog against Sindarov](c268f3ed-664c-4fc9-82f9-2b2af8118106.md) · *ft*
 - [ASML’s hold over the future of chipmaking is weakening](af959faa-115d-4073-b9a2-68d11018d05b.md) · *lex*
 - [Why Burnham is wrong about education and opportunity](547bc3c3-6778-42d3-9bed-fcc3d0c28068.md) · *ft*
 - [Can Democrats win over the working class?](0eec21be-80c4-4fca-991a-32fbd58cc653.md) · *ft*
@@ -58,6 +65,7 @@
 - [Aston Martin creditors threaten legal action after branding rights sale plan](48cd3b97-dc85-4732-8428-58fd8bfe5958.md) · *markets*
 - [Palantir forecasts greater demand from US groups for its AI software](3240e7c4-ba29-4ff3-83e5-cf2b3a5ff0ca.md) · *technology*
 - [Andy Burnham bars serious sex offenders from early prison release scheme](96f5e56c-a8bf-44ca-8750-0448b19e0903.md) · *ft*
+- [US states accuse Trump administration of ‘sham’ tariff probe](dab7ab5c-9c5c-4763-8313-43e907e3edf7.md) · *ft*
 - [FirstFT: Progressives versus traditionalists in Michigan](bbcf5c49-0ca3-4af4-a408-e0a723227042.md) · *ft*
 - [FT Crossword: Number 18,443](5178a892-357b-4dc1-9bae-30fda8c46d33.md) · *ft*
 - [How ‘The Millionaires’ Factory’ might shift under new CEO](2c59d5ca-1a2e-44c8-add2-6eaf74f118d9.md) · *ft*

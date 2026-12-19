@@ -1,34 +1,49 @@
 # 2026-08-31
 
-56 articles · [August 2026](../README.md)
+79 articles · [August 2026](../README.md)
 
+- [Letter: The consulting skills AI cannot reproduce](832848f3-f838-4f1f-aadb-d1e873adcca1.md) · *ft*
+- [Letter: Argentina — victims of a system with no way out](4d429e1a-76dd-40b3-9de2-deb5ee506950.md) · *ft*
+- [Letter: Here’s a plan to take back control of our high streets](3ded08a9-e4cc-405b-8793-6d0bc219569d.md) · *ft*
+- [Letter: Nuclear fusion might recall BP and its Q’s Law](ee1efcd8-d792-4640-9741-f7a6477511e4.md) · *ft*
+- [Letter: How Washington and Beijing can avoid spillover](f0f3b323-feb9-4dab-af91-e74095633d77.md) · *ft*
 - [Letter: Expanded EU carbon border tax is not a reaction to US tariffs](4f9e8d59-1977-4ab3-a1a8-57eda0774f17.md) · *ft*
 - [Alejandro Betancourt: the man who would be Trump’s ‘viceroy’ in Venezuela](9dbf9c9a-b3e2-4701-b584-dca72b349716.md) · *markets*
+- [Taliban makes overtures to Trump administration over mineral deals](92cc40a7-3047-46d6-86f5-aa5f59f1d0ac.md) · *ft*
 - [Cinven private equity co-heads on mis-steps: ‘Let’s move on’](f02b04da-c2f4-4a33-adbc-1ee170426207.md) · *markets*
 - [AI’s threat to consulting](6e17497a-ced4-4117-8b7a-e5bdddc77758.md) · *ft*
+- [Banks and insurers brace for biggest German pension upheaval in 20 years](4090d0ca-8ec6-4d89-aacc-f0ca72aeb038.md) · *ft*
 - [The island that built London](241a48e1-27ae-47ef-905f-a2a734757347.md) · *ft*
 - [Mainland Europe seizes edge in global student race](9f8a9a56-8fa9-456a-9b05-561320a9863c.md) · *ft*
+- [Creak chic: does your house make beautiful sounds?](c38f14aa-544c-4c8c-b166-7256bb8ffdaa.md) · *ft*
 - [Long-term investors turn to shipping as Middle East conflict boosts returns](114a2f47-11b8-4b96-ba6a-ac0d8e4d1393.md) · *markets*
 - [London’s Aim market faces existential crisis](55a5df36-4f1a-4ff3-8986-3a06db58a39a.md) · *equities*
+- [German gunmaker with loaded history sets sights on British army’s next rifle](53d35170-2b41-4c21-8b41-345158ef0be1.md) · *ft*
 - [A Life in Lyrics — Freddie Mercury’s richly imagined world](e0454e14-7641-4f9e-a37f-78e058cb23f0.md) · *ft*
+- [After years of losses, Victoria Beckham marks her brand’s turnaround](94b17d45-0a07-41e0-9597-57ca8918b8bd.md) · *ft*
 - [Trump’s threats against Canada are self-defeating](fc3fce3b-18d2-4340-ac0f-aa2964aa6147.md) · *ft*
 - [Crypto groups spend record $640mn buying back their own tokens](b3e84c50-c761-4179-beac-68641e61207e.md) · *markets*
+- [Geordie Greig – the wellness guru of Fleet Street](70edcac6-5d83-4b0c-85b4-dcc24efb47fe.md) · *ft*
 - [Argentina battles flood of contraband goods as Milei opens economy](18f9f4ce-e437-435e-ad8e-a043ea181161.md) · *ft*
 - [The rise of physical AI: can robots save US manufacturing?](fc8f86f2-96ad-4bfb-bba4-75326115aa24.md) · *technology*
 - [Tim Cook’s Apple legacy by the numbers](886acdbf-7a9d-4af3-a2e7-3c4a2e446370.md) · *technology*
 - [UK fintech Allica looks to Sweden to kick-start European expansion](e89c9f04-b574-4a09-b123-02dac8335ba4.md) · *markets*
 - [Labour shelves plan to restrict foreigners buying new UK flats](de28524f-0085-4d2a-90f3-4d555e93c7bc.md) · *ft*
 - [Will financial innovation dethrone the dollar?](1481e787-77dc-4d54-8871-8ffb369e5dd3.md) · *markets*
+- [The face of America’s socialist insurgency](2ca855a9-be0d-4915-b4f0-b48355c6aa4a.md) · *ft*
 - [Romania to lose €770mn in EU funds due to government crisis](9914f45e-4e5c-4f6e-990b-043a65fb7ebf.md) · *ft*
 - [UK investment trusts struggle to keep up the liquidity illusion](febfe4ef-95d4-4bf7-8c48-0fca02671661.md) · *markets*
+- [Transcript: AI’s big threat to consulting](d776bd53-acc2-498f-ac09-4fa20f7a11c7.md) · *ft*
 - [Scramble for gas assets pushes dealmaking to decade high](c07c2073-5003-4edf-b274-1aafd446730b.md) · *markets*
 - [LIV Golf prepares for imminent bankruptcy filing](5051e92f-371f-4a46-bdee-e8877b68caf8.md) · *ft*
 - [FTAV’s further reading](ff42d33c-9cb9-4707-8250-677af16fb0b6.md) · *alphaville*
 - [Jane Street’s AI bets go sour](bddb9558-a00f-4407-8e77-dbf5549fbd0b.md) · *markets*
 - [Iceland tarnishes EU’s dreams of being a defence and security hegemon](b7d182b3-837f-4161-bd3c-ec9b78b41c45.md) · *ft*
 - [Andrew Bailey warns G20 of danger AI poses to financial system](ed723a59-a889-40e0-b601-0c1f16c92f65.md) · *markets*
+- [South Korea jails Unification Church leader over luxury bag bribery scandal](bb4182ee-1fb9-4374-a557-c3d36d66ace0.md) · *ft*
 - [Japan’s bonds and yen under pressure after Kevin Warsh’s Jackson Hole speech](1c4f488f-32bc-4b49-a0c8-c55d95f5422b.md) · *markets*
 - [It’s not insider trading, it’s offshore gambling!](5bb22de2-f4ca-4f04-b8c0-85cda99d8576.md) · *alphaville*
+- [Honda and Nissan strike software deal despite failed merger](3d00a9c1-d572-4a0d-b8e1-dfc5e54ca497.md) · *ft*
 - [Inside Nausicaä, Marc Newson’s groundbreaking gigayacht](e028b7ed-016b-4a2c-a35b-94c2e9a59be7.md) · *ft*
 - [The missing piece in Trump’s oil and gas boom: jobs](f060d145-3c1f-4a91-9ed8-ccc364df9c63.md) · *markets*
 - [Consultants head for an AI showdown — with their own clients](709d7e2d-0c2f-45bc-b559-e7328372cf9e.md) · *technology*
@@ -41,13 +56,19 @@
 - [Activist pushes EPAM Systems for buybacks as AI hits its shares](d938c799-a188-4bfe-bf5e-bbaeb208cb8e.md) · *technology*
 - [Reading Festival shows rude health of British and Irish music](7ad8348c-0b90-4cdd-b2e4-e18f61cf7842.md) · *ft*
 - [Happy birthday to the First Index Investment Trust](c0341d15-482e-41a6-abe1-ef3e5e9a0d0b.md) · *alphaville*
+- [Spain’s Sánchez accuses Russia and Israel of inflaming migrant crisis](306358c2-3597-40dd-b2cd-534073c35fde.md) · *ft*
 - [Kemi Badenoch sacks Mel Stride as shadow chancellor](f16c178f-b07c-4b79-a8fc-2bf4c70d43e2.md) · *ft*
 - [How climate volatility shakes up companies’ earnings too](e5312a58-4634-4376-b7da-515ffcfaa7f1.md) · *lex*
+- [Sixty years of Notting Hill Carnival](4bb264f2-73f1-4c9b-a9d7-4d792294c281.md) · *ft*
 - [The politics of data centres](55b21118-4c02-4f43-a2b8-8c38ff46a504.md) · *technology*
+- [India’s GDP beats growth forecast at 7.8%](88447c72-5510-4847-9908-cf630acfcc1f.md) · *ft*
 - [Donald Trump says US will hit Iran ‘hard’ as conflict reignites](8b09b3fc-bb61-4d9f-aac6-bcef9883fa16.md) · *markets*
+- [Whose fiscal problems would you prefer?](0f74b589-3fdf-447d-aa44-9570496bf7c7.md) · *ft*
+- [Trump’s tariff fix leaves US trade policy in permanent flux](46bf442d-175b-4347-8ef6-e3d80ae6ea63.md) · *ft*
 - [Don’t write off Russia’s defence industry yet](369558d0-357c-41e7-aa1e-dc1c1c07457d.md) · *technology*
 - [Israel’s de facto annexation of the West Bank](96691b37-1360-4f32-b267-ec8fc3a05370.md) · *ft-view*
 - [George Santos banned from prediction platform Kalshi for manipulation](eddde22c-aa99-468d-9fb0-36f3edd6e04f.md) · *markets*
+- [Lionel Messi announces retirement from international football](4b2b79ad-f909-489b-a8d7-01a126f64bae.md) · *ft*
 - [Donald Trump says data centre critics ‘want to end up backwards and poor’](744c448c-858e-4398-85dc-a66cecd02abb.md) · *technology*
 - [KKR is the rare private equity firm that bets on itself](865e4bd5-f960-423c-a1bc-931074c74157.md) · *markets*
 - [Swiss lawmakers call for softer banking regulation in victory for UBS](1bdafff4-3e78-4099-be47-755e6b643408.md) · *ft*
@@ -56,5 +77,7 @@
 - [Supreme Court allows construction of Donald Trump’s White House ballroom to continue](60b3e8d9-df14-422c-b513-9d23850b5291.md) · *ft*
 - [Europeans shun Russian finance minister at US-hosted G20 meeting](16285abd-6bc2-4a38-942c-5206c79f4c4b.md) · *ft*
 - [FirstFT: Global bond sell-off deepens](d39b3d1e-cf49-4990-9991-355f6585ca3a.md) · *ft*
+- [Retired Jewish police chief to stand for Arab-Israeli party in parliamentary election](a4017f9f-9a97-445b-b8fb-f4f0d2cf4344.md) · *ft*
+- [US Army secretary resigns after tension with Pete Hegseth](0d72d3c1-8786-44f0-b88a-ca41b6286a31.md) · *ft*
 - [FT Crossword: Number 18,468](7d523f10-673d-4d28-a7bb-82e6d4995bb2.md) · *ft*
 - [Number of UK pensioners paying highest tax rates doubles in five years](3dc98731-c523-4d5e-bc06-a148cc40269c.md) · *ft*

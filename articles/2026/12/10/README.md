@@ -1,32 +1,50 @@
 # 2026-12-10
 
-38 articles · [December 2026](../README.md)
+58 articles · [December 2026](../README.md)
 
 - [Is India’s bet on data centres too much?](ec4c23d4-c3ab-466c-b3cf-783be8b04a13.md) · *technology*
 - [Nscale halts construction of $45bn Anthropic data centre](83cf47c2-070a-4644-baa2-d6329f1f7ec3.md) · *technology*
 - [Stocks slide and dollar surges after Fed signals further rate rises](aa6cae06-63a0-41bf-80c7-0b677ab731a3.md) · *markets*
 - [Russia, Iran and AI: how the world’s biggest threats overlap](bfa327db-5ddc-4d46-ae5f-9dd253261538.md) · *technology*
+- [Don’t forget the wonders of a winter garden](46d29ee8-bfbd-4b95-a1a2-2cda55e4c2bc.md) · *ft*
+- [Iceland Foods buys $50mn private jet](7e86720c-558c-41ae-bc14-468d0f91d095.md) · *ft*
+- [Exiled Bangladesh ex-minister claims loan signature was forged](09b42b23-c235-4ced-b352-9ab98762c31e.md) · *ft*
+- [Postcard from Chantilly: a stolen diamond, a fairytale castle and lashings of whipped cream](021b7f0c-e403-4ea6-a044-b1d7c4556db0.md) · *ft*
+- [Bored of A Christmas Carol? This little-known Dickens tale is the ghost story for you](b4c2dfc6-44d3-41c5-a0a2-7f29f1ae91af.md) · *ft*
 - [EU to ensure nobody gets fired by an AI agent](70a56cf2-6803-4d38-9956-6685c023752e.md) · *technology*
 - [Critical chemicals are the next hidden vulnerability](781fbd2c-836e-41c0-aad1-be78a4606ff0.md) · *markets*
 - [Jensen Huang was not too big to fail. Neither is the AI trade](34a873a7-078e-4348-a54e-07b0ddb9ee31.md) · *markets*
 - [Lowest-rated junk issuers hit by higher borrowing costs](7c4c0457-8e05-4791-999a-05945d74eb46.md) · *markets*
+- [Confessions of a reluctant Christmas host](8e0179cc-cef6-4be2-8d56-26a038211d52.md) · *ft*
 - [UK banks must ‘urgently’ boost defences against AI, says City minister](777b63e0-1376-4fa4-b417-eb3f174b5cc5.md) · *technology*
 - [Drone swarm start-up Auterion triples valuation to $1.75bn](90a18360-0fc9-42c8-a89f-a5a1caf53ae4.md) · *technology*
+- [RSM partners earn more than Big Four accounting rivals with £1mn payout](9acc13a3-7b87-4f60-9ecf-a821ef58a6bc.md) · *ft*
 - [The London raider facing barbarians at its gate](88b6732c-942b-4ba9-8015-70a6141ed398.md) · *markets*
+- [Transcript: Russia, Iran and AI — how the world’s biggest threats overlap](f1ef6d1f-2a5d-4cc4-b95d-3cbb006050f7.md) · *ft*
 - [FTAV’s further reading](82d2427a-eecc-468e-95fa-f51eca8bb8d1.md) · *alphaville*
 - [Hawks, flying in unison](7ef50d1c-613e-4f11-9077-e7ef73b3245b.md) · *unhedged*
 - [Why Britain pays banks to sell gilts](b430a742-5392-4603-bf4f-6125f4af3c10.md) · *markets*
 - [Cactus and chips is TSMC’s Arizona special dish](dba6977e-40e3-47b6-b125-95deaa146b40.md) · *technology*
 - [Nestlé hit by cyber attack](81919f0a-c7a1-4fc8-b209-e398bf685cff.md) · *technology*
+- [South Korea impeaches top judge as judiciary fight deepens](33020216-f10f-4b04-a079-b7099cd2f5be.md) · *ft*
+- [‘We’re going to see this whole wave of initial insurance companies collapse’](dc4ecafc-fb8f-47d4-8fbd-c902bf03d2a7.md) · *alphaville*
 - [Leading French TV networks make second attempt to merge in €1.9bn deal](56865b22-6c83-448c-9fec-5c8b64b797b9.md) · *technology*
 - [Soldier placed Polymarket trades on Maduro raid from ship in days before raid](5b88d603-b0e9-4c1a-883c-184a337ef622.md) · *markets*
 - [Cantor Fitzgerald suing US-backed rare earths company in fee dispute](6404d506-999e-44b8-a981-35ca023b52f5.md) · *markets*
+- [The ‘personality cult’ running South Africa’s largest port city](62dd8cad-b2e5-4d57-a756-896b698042bf.md) · *ft*
+- [China’s success isn’t what you think it is](d7c9715e-609a-4c27-8d60-2814237a1d58.md) · *ft*
 - [Lawsuit claims Kraken aided Belarus in prosecution of dissident](de98b8f4-fe04-4e30-ba65-c08b11108779.md) · *markets*
+- [Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad](2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c.md) · *ft*
 - [Where Trump and Democrats could compromise on US energy policy](293169d2-7f91-4d49-b0d6-e1d0df39c964.md) · *markets*
 - [The AI Shift: AI has broken hiring](803af61c-5ed9-4abb-9bc2-1a00d2482488.md) · *technology*
 - [Universities must embrace AI, not reject it](5948b23a-111e-4693-a1a1-ba340827b9c2.md) · *technology*
+- [Matthew Bourne's Blitz-era Cinderella finds romance amid the rubble](6e873766-ea5f-47e9-ae66-00d0b3b75efd.md) · *ft*
 - [Turkey holds interest rates after foreign reserves drop](5b769513-b0a4-4387-b503-06bbbc72d516.md) · *markets*
+- [EU postpones budget summit after Spain seeks delay](301006b9-57b1-47df-8e24-5cd5d7aff9d2.md) · *ft*
+- [Maserati pins revival on tech tie-up with Huawei under new CEO](d8f1f14f-d6f6-4f88-83c0-cf4ccbc93f01.md) · *ft*
 - [Keeping up with the Kwarteng](93b5abd9-66db-4515-a4a5-657b0790e313.md) · *markets*
+- [John Healey declines to rule out UK tax increases to fund spending review](614910cd-e115-4d0c-946a-e00e9491d6bd.md) · *ft*
+- [Prosecutors seek 13-year jail term for former Wirecard chief](8ba3f0b8-4680-46b2-a990-1b72e40ee6d0.md) · *ft*
 - [The US is not prepared for war in the open data era](07412a5b-cbe5-45ab-b399-f88ae6dd5d76.md) · *technology*
 - [Wall Street banks given $60bn capital boost by final Basel rules](8753b193-18ff-4c83-be89-663ce3b8017c.md) · *markets*
 - [Brazil taps low Chinese interest rates with its first ‘panda bond’](8af6564e-9a66-47fb-a533-36185b43224b.md) · *markets*
@@ -38,5 +56,7 @@
 - [Nvidia proposes renting its chips to foreign customers to limit smuggling](bf8e3cbe-e96a-4705-a0e2-2f7e47912252.md) · *technology*
 - [Nscale board considers selling off flagship West Virginia site](96aabc48-589f-44c3-8452-8213f2cddba3.md) · *technology*
 - [US regulator moves to ease Wall Street’s rules for record-keeping](65ab75ca-4aa9-4446-98b9-57d2e20dc026.md) · *markets*
+- [The true cost of the latest cyber-panic](9700dc68-31a9-4322-a28a-e6820caf1e76.md) · *technology*
+- [Gadi Eisenkot replaces Benjamin Netanyahu as Israel’s prime minister](4c46e87e-b154-4bf3-a4cf-644e8532f421.md) · *ft*
 - [Unhedged Live: Lessons from 2026](ef266edc-e234-4396-ab95-48f328b62d74.md) · *markets*
 - [US regulators to scale back systemic risk designations for non-banks](a3bd3025-d6b1-4991-8272-c3a21265e5fa.md) · *markets*

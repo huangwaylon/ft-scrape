@@ -1,12 +1,13 @@
 # 2026-05-25
 
-56 articles · [May 2026](../README.md)
+60 articles · [May 2026](../README.md)
 
 - [Letter: Foggy Bottom indeed](1a893bad-adc4-4cc7-a808-dfa213a093b7.md) · *ft*
 - [Letter: Pension funds should not be raided like piggy banks](a817b7ea-589a-46c4-a328-1e36a9756a9a.md) · *ft*
 - [Letter: How the City confused metrics with meaning](3a8fe3bd-b902-4a2e-94f5-e3119841c7b9.md) · *ft*
 - [Letter: Issues triggered by Trump’s anti-weaponisation fund](bb531d9a-ee9a-472a-991d-f4ebd6be6fc5.md) · *ft*
 - [Letter: Crying out for a Crosland](54af2773-5cda-43d3-8bb3-e98286ddac66.md) · *ft*
+- [Letter: There’s been a measurable climate drag on food output](9ff1e0f5-764e-43e3-a003-04d4bfb85790.md) · *ft*
 - [Letter: The Great Summer Savings scheme’s free museum offer](d78c93ae-37a8-41e4-8a41-01c0ec0b4e58.md) · *ft*
 - [Letter: Miliband’s quixotic net zero obsession](52951a54-023b-4c05-8827-aba310698fe3.md) · *ft*
 - [Letter: University and technical education are both part of the solution](5d381db5-13cc-4b2c-9f32-9ab73a2bf078.md) · *ft*
@@ -16,6 +17,7 @@
 - [How Europe learnt to love subsidies](b3e968c3-9089-417b-9757-95020eb0f469.md) · *ft*
 - [Tech giants need oversight to protect national security](b5dfdd31-ccc3-4f49-a166-3aa9f8621f12.md) · *technology*
 - [An ‘architect’ of style: the fashion legacy of Diane Keaton](f6c80d09-9ce0-4b4a-9b28-06b4262232bb.md) · *ft*
+- [Why young academics are leaving academia](8097a49b-32f9-455c-890c-921d3b419f59.md) · *ft*
 - [Europe’s dealmakers warn of EU merger policy confusion](b27a9d69-d394-42e8-ace4-2e17b1aa9e86.md) · *ft*
 - [A puzzling death in London and a tradwife’s downfall — the best new audio books](cd0a5079-1299-4705-aeae-bbc7e60fb9f1.md) · *ft*
 - [Why do architects hate washing lines so much?](9f607b6d-1ab3-4573-abd7-519fc41d9690.md) · *ft*
@@ -43,6 +45,7 @@
 - [Peter Murrell pleads guilty to embezzling £400,000 from SNP](27959ef1-e121-4178-955c-22c42e00167e.md) · *ft*
 - [UK defence secretary’s plane has GPS jammed near Russian border](a4bcea94-5a13-4449-8687-bd4833dc281c.md) · *technology*
 - [Iran is beating Trump at the art of the deal](24cd5d27-34f9-4286-bfdc-984843c25683.md) · *ft*
+- [Musk, SpaceX and the world’s most far-out IPO](285f8967-e5ee-4d8d-82fe-08d392004c9d.md) · *martin-wolf*
 - [Two LNG tankers pass through Strait of Hormuz](9d2cdd87-5f4c-4ce1-a2d1-610729dd4aa9.md) · *markets*
 - [Counting the cost of New York’s sky-high food bills](d78bb2ef-c104-4173-ba38-3c0307bf0c91.md) · *ft*
 - [The 19th-century guide to running an effective meeting](a01dd0e8-b8da-4783-aff1-0cde33782071.md) · *technology*
@@ -50,6 +53,7 @@
 - [Europe faces day of the jackal as humans help their spread](d711c236-17e7-42b0-8634-2dc314537564.md) · *ft*
 - [Simon Rattle shows his growing mastery of Wagner, from the intricate to the roof-raising](28bc9d34-05a5-4ca1-b427-5a87cf25f115.md) · *ft*
 - [The energy shock is not over yet](36345a2b-e7bc-4077-8e88-5874cf9a723d.md) · *markets*
+- [Ferrari launches first fully electric car with Jony Ive’s ‘polarising’ design](8cbd876b-6a91-433e-a903-23a5c5250511.md) · *ft*
 - [Ferrari reborn: a legend goes electric](9cdeb364-b850-4437-a2a9-71ef5b4ee310.md) · *ft*
 - [Mexico to host Iranian World Cup squad](699bb1f4-4bab-4fdf-b78d-f6963d3f43dd.md) · *ft*
 - [FirstFT: US strikes Iranian missile sites](54fb27af-2a07-46cd-8921-f4f66554829e.md) · *ft*

@@ -1,8 +1,9 @@
 # 2026-05-30
 
-57 articles · [May 2026](../README.md)
+60 articles · [May 2026](../README.md)
 
 - [China’s coal heartlands reel from worst disaster in a decade](cf1f4915-9663-45e4-8e4c-f4b10802f32e.md) · *ft*
+- [Pete Hegseth says US-China ties are ‘better than in years’](0a601b2b-aeba-439d-8915-359f44cecf09.md) · *ft*
 - [A Mexican mix of surf and sierra](a7e42998-f36f-40b2-b71a-6786055fe836.md) · *ft*
 - [19 joyful ways to spend it in June](27cee020-d8e8-44cc-be9e-8f85ce761548.md) · *ft*
 - [HTSI editor’s letter: Ferraris and other untameable beasts](4b73d9a3-a9f6-4ef4-934d-7882edaf5e5d.md) · *ft*
@@ -45,6 +46,7 @@
 - [The very British banality of the SNP’s shopping scandal](f49b6f10-e559-45f7-943a-0b0baf3ddcd9.md) · *ft*
 - [Bulgaria to be punished for deficit only months after joining euro](38119f3e-4570-4367-a014-9c5bd626cfb6.md) · *ft*
 - [Greens discuss downgrading some policies to prepare for possible UK coalition](c2eb5a75-ebc0-4981-9452-2b5aceab4fea.md) · *ft*
+- [Ferrari’s new EV sparks Italian angst over Agnelli legacy](ae70e7ee-f5d4-4d07-bd20-cadf0fb77144.md) · *ft*
 - [Arsenal’s dance with history](82a13294-f77f-4351-a7a1-0220c374b545.md) · *ft*
 - [Chart of the Week: Dotcom bubble IPOs](0bbf19ff-ce9d-4e6a-8e0a-82fae6e59559.md) · *unhedged*
 - [Ten years on, what’s next for Brexit? You asked, we answered](8d6dacc0-0def-45ef-bd00-95e2daca35ef.md) · *ft*
@@ -59,3 +61,4 @@
 - [School geography class: The European cars made in China](84d35564-69db-4bfe-92c9-311c99bb2bdc.md) · *ft*
 - [US High School Economics class: Why Warsh wants the Fed to keep quiet](10dadaff-8f17-47ad-bbff-b6df23e2e1fb.md) · *ft*
 - [US High School Economics class: Turkey scraps inflation target as economic strains deepen](7ee7da58-2fa6-4a05-9636-bb41878bc261.md) · *ft*
+- [Sunday Number 147: News Puzzle](190df7ae-0c34-4806-87a7-acdae34c7166.md) · *ft*

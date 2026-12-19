@@ -1,6 +1,6 @@
 # 2026-07-17
 
-103 articles · [July 2026](../README.md)
+113 articles · [July 2026](../README.md)
 
 - [England out of World Cup after 2-1 defeat against Argentina](abd5c114-3bda-40d8-92ad-502ec6f44521.md) · *ft*
 - [Letter: Nato’s European future requires EU reform](fefc463f-9a34-4aa8-b948-9115b7bb12c0.md) · *ft*
@@ -13,6 +13,8 @@
 - [US escalates attacks on Iran as it expands range of targets](119c8222-89ce-4c45-ad77-9bb4aab06bdd.md) · *ft*
 - [India eyes market comeback with $1bn IPO for SBI Funds Management](fac7a8cc-f7b9-4183-b338-f217e0a66d81.md) · *markets*
 - [Xi Jinping sets out China’s goal to be global AI leader](ddb316b4-c6ae-4b9b-9d4a-63d63201d4fc.md) · *technology*
+- [Andy Burnham ghosts the UK business community](8b586ff5-b824-4910-a13a-18119758ad64.md) · *ft*
+- [The US-Iran war has not triggered a food crisis — yet. With Adam Hanieh and Susannah Savage](a57d22c3-1894-4696-8718-abd7cb5cdea4.md) · *ft*
 - [In Nepal’s hidden valley](7a15e0e5-0b9b-4200-95b6-fba551dbb484.md) · *ft*
 - [Keeping trade on track when crisis hits](aabd3d93-4e3b-4bac-a647-5938ef3c84cd.md) · *ft*
 - [Keeping top talent in the age of AI](8adbffe3-f5ee-444c-b9b2-5dbf659f7004.md) · *technology*
@@ -34,8 +36,10 @@
 - [The dangers of investor fatalism](e7039185-9c0f-4a55-bb16-3caccb619c00.md) · *gillian-tett*
 - [How far will Iran go for the Strait of Hormuz?](ecf0a6cc-5de2-4a48-95aa-d0a459e5aff8.md) · *ft*
 - [Why Iran is returning to war](22fdb2d5-b454-4a65-9aa9-e56371533ccf.md) · *ft*
+- [Imitation Games — how football became betting’s biggest winner](99359eb0-1368-4718-9d74-281ef4134ac1.md) · *ft*
 - [‘A casino for investors’: leverage brings huge swings to world’s best-performing market](26ef9428-9445-4b34-8bdf-51166c7d4b3b.md) · *markets*
 - [Investors say BoE should slow or stop long-dated bond sales](8e5be93e-558e-4e7e-9d9f-0243d8b08ad2.md) · *markets*
+- [‘The Odyssey’ leads the box office charge for a record 2026](0daddbdf-775c-4f93-bf94-1b99aba0d5a0.md) · *ft*
 - [Lamine Yamal: the baby in a bath tub who became a crucial cog for Spain](06c0371b-d73c-4060-8993-9ed2e0d54a85.md) · *ft*
 - [A Europe that’s losing at tech could still achieve quantum supremacy](24e1f2bb-8de5-43b1-980c-7b73c94bfb21.md) · *lex*
 - [Anglian Water hands chief £1.3mn in retention pay despite bonus curbs](c332bfd2-56cd-42c3-a30f-7ad8fc930e43.md) · *ft*
@@ -46,6 +50,7 @@
 - [Transcript: The US-Iran war has not triggered a food crisis — yet. With Adam Hanieh and Susannah Savage](7ad8c163-9cf8-4412-b88e-19e4c42d008a.md) · *ft*
 - [Transcript: Andy Burnham ghosts the UK business community](32dabc1d-a8f1-4e29-b724-5ac5af4e4821.md) · *ft*
 - [Transcript: Should private credit be public?](6ee0ccdd-c836-4f8a-a02d-51248d6e12ac.md) · *ft*
+- [Brussels seeks climate vs industry trade-offs in ETS revamp](3f8610fb-904f-4990-b03c-5e6e93e9c0ce.md) · *ft*
 - [FTAV further reading](10abf2f8-751f-431f-a547-66134a38af55.md) · *alphaville*
 - [The mega-IPO glut comes with a containment problem](cecc06f9-f9ad-4532-a0db-985185ba551f.md) · *alphaville*
 - [Who pays for AI?](05976c31-3a30-4d25-b1cb-6a2559014c1f.md) · *unhedged*
@@ -59,6 +64,7 @@
 - [EQT boosted by strong fundraising momentum and earnings growth](abdac343-bed0-4e4d-ae63-de2605090b3d.md) · *markets*
 - [Mishcon drops partner exit clampdown after internal pushback](69517788-8757-4f9c-a326-b74754bd8039.md) · *ft*
 - [Apple targets dozens of OpenAI employees with legal letters](1b8c9d52-88a9-426b-ba47-f1811f859166.md) · *technology*
+- [The ‘go big or stay home’ economy reshaping live music](3a2a3e6c-8fc9-47e7-bc88-3f3e64b65d21.md) · *ft*
 - [What are the rules for power napping?](a6b9584b-3785-4132-ba2a-e7a49980613e.md) · *ft*
 - [What happens after the Bank of England has declared balance-sheet victory?](38a41021-930a-48ef-81f2-e3d492443b90.md) · *alphaville*
 - [‘Handsome’ and ‘a great fighter’: Iraq’s new leader woos Washington](56c86436-5e49-4a86-b4f8-22171363d548.md) · *ft*
@@ -69,6 +75,7 @@
 - [Binary Puzzle Number 118](c7e6217c-be10-4cc7-b72e-a61b426ad365.md) · *ft*
 - [Andy Burnham’s Britain in seven charts](2b9d2e63-9aff-4dce-a597-5494cbd12c2d.md) · *ft*
 - [I’m suddenly not loving my UK shares like I used to](478fe638-84d5-4eab-a2c5-5b43ec106bdf.md) · *equities*
+- [How will Andy Burnham govern the UK? You asked, we answered](352943bc-6c51-4b5d-abf0-a964970ade6a.md) · *ft*
 - [Trump envoy’s tour on $450mn superyacht stirs anger in Italy](f5773412-4604-4078-9fc9-41b715326572.md) · *ft*
 - [Oceanographer Sylvia Earle: ‘We are on the edge of being consumed by nature’](376ae0b4-305c-4a24-8e67-711e318d3e4f.md) · *ft*
 - [FT Weekend Quiz: Brenda Fricker, Margaret Thatcher and Queer Eye](b25a868e-1e26-426a-9f47-846fc14f6376.md) · *ft*
@@ -77,10 +84,13 @@
 - [ConocoPhillips joins BP on redevelopment of supergiant Kirkuk oilfield](8f8f57eb-1ec2-4a07-917c-0c646569ee7f.md) · *markets*
 - [Andy Burnham will find that hope is not enough to govern](cba7f3d7-fe03-4946-a17d-375d6c96e461.md) · *ft*
 - [Chinese AI models narrow cyber gap with US rivals](21c10336-61bc-4743-82e3-acabfc7d540d.md) · *technology*
+- [America’s great World Cup](7fd02a17-7b77-4924-ae28-bfaa7639a60a.md) · *ft*
 - [Apple briefly leapfrogs Nvidia as world’s most valuable company](9586223a-8339-4a57-9e2f-251899ebd211.md) · *equities*
 - [Burnham eyes Jonathan Reynolds to lead beefed-up business department](fec8b92e-081f-469f-b1c0-576316c75def.md) · *ft*
 - [South East Water warns it is struggling to secure new funding](5311c639-b8d4-4333-9fc9-3d80d286aa26.md) · *ft*
+- [Ukraine’s rift over military strategy breaks into the open](a200e4d6-69b1-45a7-8777-3126dc4f194b.md) · *ft*
 - [Reformation IPO bets fast fashion can keep up with Big Fashion](e26c1356-9e14-40f9-8c07-8833a74aa120.md) · *markets*
+- [Warsh’ington times](46ab4fc8-187e-4a06-964f-4ed7e2b12549.md) · *ft*
 - [Lionel Messi, Argentine legend with nothing left to prove](5918b421-187f-4dc5-8acc-b6c7d5b937cf.md) · *ft*
 - [Robert Jenrick’s wife knew in 2024 about foreign payments to his top donor, lawyer claimed](48e28711-9c94-4a8e-99ed-7b0de1840b47.md) · *ft*
 - [Trump Media pitched $100,000 monthly fee for fast feed of president’s posts](e466df85-fa3b-4a7f-a4a1-ae04d66db99f.md) · *markets*

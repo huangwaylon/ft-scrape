@@ -1,9 +1,10 @@
 # 2026-09-24
 
-97 articles · [September 2026](../README.md)
+106 articles · [September 2026](../README.md)
 
 - [Letter: EU has a head start in tokenised securities trading](661351e6-ddbf-4f2a-b76a-6e1983f7cd4f.md) · *ft*
 - [Letter: Glasgow landmark needs millionaires to stump up](7da30ef8-818d-49b7-ba9c-8ff1dbf42688.md) · *ft*
+- [Letter: Let’s have a horses-for-courses approach to gambling tax](548b235c-e972-41a6-a297-4067d65042d3.md) · *ft*
 - [Why Pakistan’s military cannot solve its Imran Khan problem](c44c9d18-020c-4dcf-a167-a5cac2e62c7f.md) · *ft*
 - [US Treasury yields soar](2fbcede0-f11f-405a-bd6a-2127d82f7ce4.md) · *ft*
 - [Francis Fukuyama on democracy, AI and his own intellectual journey](c0d322c8-a9df-42bc-b85b-344f2cea4016.md) · *technology*
@@ -36,6 +37,7 @@
 - [Are Big Tech bonds crowding out the US Treasury?](6354c1ec-286a-4251-bac8-ca0cd4ac7eac.md) · *alphaville*
 - [France and Germany spar over ‘Made in Europe’ as EU moves to protect its own](f51d9570-73e8-4780-a21b-948a989bd73d.md) · *ft*
 - [The SVB postmortem continues](820c02a1-36b6-49ab-b2b2-1f60c77567ab.md) · *unhedged*
+- [Press outlets banned by Trump allowed back to White House after court order](72d1df1f-cc71-4e17-a442-0a4201ba41aa.md) · *ft*
 - [Vistry vows to simplify business after £83mn first-half loss](680363f9-1d2d-4e76-824d-7aaa54a80840.md) · *ft*
 - [FTAV’s further reading](9771d493-6c70-4250-9852-854351f13bad.md) · *alphaville*
 - [SoftBank pays steep price for record bond sale to fund OpenAI bet](17b09993-8fed-47d1-9c04-e2d29ca75615.md) · *markets*
@@ -53,6 +55,7 @@
 - [The AI Shift: What can Victorian bootmakers tell us about AI disruption?](bf0a5ab4-6f85-4ff8-9707-9e9c9fddc6ab.md) · *technology*
 - [The King Under the Mountain: In Search of JRR Tolkien by DJ Taylor — the reluctant wizard](57472d24-22a2-49a9-8873-a9197a9aeed8.md) · *ft*
 - [The risks of calling an early election for Andy Burnham](5b6772c8-907a-4230-9e01-54394550e0e5.md) · *ft*
+- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](03086da1-c485-4fe1-8c96-95a6800be861.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](09783cd1-b56b-4fd4-9935-732fe379ee0c.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](0b79aff7-1f43-456c-a313-ac54e9b685b4.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](0dc64dd4-9c91-4252-9012-40cbfbf137d2.md) · *ft*
@@ -61,9 +64,11 @@
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](437cbba7-f3c1-42cf-8082-5475958804b3.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](45fbb994-8f6e-4215-8af7-0d2a41752bc5.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](4b631f62-31d1-464e-a1f2-e96a911921f8.md) · *ft*
+- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](4d5513d3-f097-4296-bfab-10b5f2e13f82.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](4f85abcf-92ef-414d-be9d-12d2203a0dd1.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](5dde74a6-59cc-428c-a3cc-f05aeef6d0e8.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](6ac28c05-d4e9-4a20-87c7-4d2ca883b6ff.md) · *ft*
+- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](6b63836e-5365-465d-9224-39b95002c2bc.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](83441b93-0134-4d75-b53e-50d967168108.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](879d7ac5-47cc-47a7-8322-d2eb3d6a66d2.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](979ae3ac-4623-4fe9-a771-43ce451a9e73.md) · *technology*
@@ -73,6 +78,7 @@
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](d10c95b2-6d6b-4d8b-bd4f-c60d6322fbcc.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](ed0aa923-ebd9-411f-aa3a-509b8e071c38.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](ee63906a-d9a5-40f4-b40e-3d64905fcc28.md) · *ft*
+- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](efc37eea-9bd1-4488-8fb8-297b4543bef2.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](f5f288e9-e1d0-4b44-b3b7-e49e5a8a5579.md) · *ft*
 - [Sense and Sensibility film review — Jane Austen remake reaches for the rizz](fde096df-6df3-45e5-9f57-3ac8ba0ce6ed.md) · *ft*
 - [Europe’s biggest stainless steelmaker finds new way to extract critical metal](ffb35fa4-b003-4d04-adeb-5aa67af294c5.md) · *markets*
@@ -83,7 +89,9 @@
 - [Deloitte’s tech consulting arm curbs global revenue growth](885e866c-b79f-4e02-9502-5a2a842af97f.md) · *technology*
 - [GoDaddy receives takeover offer from maker of Norton antivirus software](6cc7149f-a9f1-47f6-9faf-b98a28f9aedc.md) · *technology*
 - [Beyond the AI abundance delusion](fc521dcf-ee32-4c9c-b157-48e37d300943.md) · *technology*
+- [Hope film review — a big-budget Korean blockbuster bursting with berserker glee](4dd91702-2712-456f-8827-79e5ba2f0ea1.md) · *ft*
 - [Her Private Hell film review — Nicolas Winding Refn returns with more hyper-stylised hokum](70add86e-661e-4276-8cea-0340e1a6ce80.md) · *ft*
+- [UAE halts Iranian flights over US sanctions](0c5da9f2-f6aa-4514-910d-5337207e1233.md) · *ft*
 - [Tax-free UK pension withdrawals have doubled since Labour came to power](4a81833e-c853-46be-af48-0ee8af8b4b74.md) · *ft*
 - [US mortgage rates breach 7% as affordability pressures mount](cabe2c29-9f66-470b-b7ac-b2bc324aa367.md) · *markets*
 - [Is the UK electorate fragmenting? Not so fast](28ea6751-90a5-4538-b577-71bb123e81b7.md) · *ft*
@@ -98,4 +106,5 @@
 - [Australia’s rival football giants kick off global growth push](19b54cea-1fdc-40ba-b09b-d289b7f39295.md) · *ft*
 - [OpenAI breach of Australian government linked to wider AI hacking campaign](2a77e2f7-3c22-4082-8bb3-492675f46c77.md) · *technology*
 - [US intervenes in Elon Musk’s legal challenge to EU fine against X](2b863510-9d56-4bf2-a270-52a0ab25a2b7.md) · *technology*
+- [Brexit and Donald Trump’s tariffs push UK’s food and drink trade deficit to £21bn](82b3b8ab-4bc5-4f56-b337-77cf5601e02c.md) · *ft*
 - [Oracle on the hook to pay data centre investors even if site has no electricity](a96bf05a-a299-4d6a-a753-b298dd0f4016.md) · *technology*

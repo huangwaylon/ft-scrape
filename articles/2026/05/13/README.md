@@ -1,6 +1,6 @@
 # 2026-05-13
 
-152 articles · [May 2026](../README.md)
+155 articles · [May 2026](../README.md)
 
 - [Rift in Labour Party as calls for PM Starmer’s resignation increase](a7ee2fe8-7da4-42b4-9798-ab602dc461f0.md) · *ft*
 - [Donald Trump’s plan to discuss Taiwan arms sales with Xi Jinping rattles Asian allies](156bf437-b5a8-40de-98c5-1ffe47d88b70.md) · *ft*
@@ -23,6 +23,7 @@
 - [Brazilian gunmaker Taurus eyes shift from civilian pistols to military contracts](0f39167b-fd66-4146-80ed-2265aaa21299.md) · *ft*
 - [Airelles Palladio has arrived on Giudecca. Can it conquer Venice?](f28dd338-bdbf-4a45-be50-4014cfd7d206.md) · *ft*
 - [JPMorgan is finally rolling out its consumer bank in Europe](41c4c05b-9850-44cb-ba70-029f2cadbed1.md) · *markets*
+- [America, the self-made nation](c4edd90e-3059-434f-aaad-78e468cf00f9.md) · *ft*
 - [Hormuz crisis prompts hoarding of vital supplies](cb1bc242-a00b-4ec6-b5f2-6a1c0ae3b519.md) · *ft*
 - [Hormuz closure stalls construction projects as material costs soar](aa8971d8-5240-4c11-9c16-7da75e212982.md) · *markets*
 - [The Iran war and the future of cheap flights](a8f9aa9b-94f7-4188-8c53-e18b614c373f.md) · *ft*
@@ -60,6 +61,7 @@
 - [Miami got NYC’s billionaires. Will it get their businesses?](668b3c95-ad9e-484b-b57c-cbc8e3988127.md) · *alphaville*
 - [Rich northern states demand strict rule-of-law conditions for next EU budget](80f3f7ea-b861-41ea-b0d2-b94ceebfade5.md) · *ft*
 - [FTAV’s further reading](1a560812-3372-43c7-9dd9-5c81ba0b1f44.md) · *alphaville*
+- [Bank stocks under pressure after Australia targets property investors](cefb79da-87cf-449f-8932-9087a0dfef61.md) · *ft*
 - [Disinflation disappears](2e3f38a8-4415-4349-845f-c67425178863.md) · *unhedged*
 - [India more than doubles tariffs on gold imports](99e57544-97a6-4a39-aa2f-13dce681038b.md) · *markets*
 - [Transcript: Why money is the biggest shared hallucination in human history](122b53cc-98b1-4cff-9051-40feb5568d07.md) · *gillian-tett*
@@ -76,6 +78,7 @@
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](5239e338-311c-47f3-9131-7c21bff99bc9.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](6615f26d-546c-4942-be55-c7c9bb3eb348.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](6a14a630-cb95-4938-85e6-55527df956d8.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](6e1107ec-ffce-40a0-b686-e810ce07ae3f.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](713e6bf3-3607-45b1-978b-f16454859982.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](72684cb4-4298-4b40-bd7d-4f52d54c6678.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](7a068472-fb8d-4251-83d8-467e90be0f38.md) · *ft*

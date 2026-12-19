@@ -1,6 +1,6 @@
 # 2026-05-18
 
-98 articles · [May 2026](../README.md)
+100 articles · [May 2026](../README.md)
 
 - [Correction: Burberry bag price](ad75ce70-c983-4c4d-8dd8-ecd5511f1606.md) · *ft*
 - [Letter: Election of so many rookie councillors may end in tears](c4486dd0-f305-4cbb-83de-c6a5e43c08ba.md) · *ft*
@@ -42,6 +42,7 @@
 - [Cambridge Science Park launches £3bn expansion plan](d74dea05-3054-41e7-9556-8f4debed3763.md) · *ft*
 - [Too many young people pushed towards university, says UK government adviser](c8f77520-e9db-4185-8725-3859aa5e86a3.md) · *ft*
 - [Anthropic to brief global financial watchdog on cyber flaws exposed by Mythos](7d309f94-3618-4511-9778-d1447799c5e4.md) · *markets*
+- [Transcript: Are we at the tipping point for global energy supplies?](933ac23d-f7ea-44ac-8253-53d045471df5.md) · *ft*
 - [Transcript: The Bethlehem Project — Democrats battle over their party’s future](e69d5285-03c1-4f8a-9ff1-6d6a90ac8cf1.md) · *ft*
 - [Private capital firms circle L&G](2c00f2dd-7210-4855-a1bc-2f5e1eb64af7.md) · *ft*
 - [China is not Japan](381fa2a2-cb54-4d2d-bcf0-c05dd493264d.md) · *alphaville*
@@ -98,5 +99,6 @@
 - [FirstFT: Elon Musk vows to fight on](005e2867-813e-4424-9fff-35be865d3862.md) · *ft*
 - [Project Astra: the $420bn merger powering the US AI revolution](4850e61e-df5b-4219-85cc-f039af545110.md) · *technology*
 - [British Airways seeks up to £10mn from Heathrow after baggage system chaos](42cc3bc4-f33a-415b-ae75-cd36fe43ed67.md) · *ft*
+- [FT Crossword: Number 18,376](def1fb08-548b-4dc2-aa85-13879048723c.md) · *ft*
 - [SpaceX IPO set to hand $20bn stake to one hedge fund](f0838802-a923-43eb-9ea1-331cf6b5f038.md) · *markets*
 - [Standard Chartered to replace ‘lower-value human capital’ with AI](ff678495-2a99-4a70-a340-31c0f8094b4c.md) · *technology*

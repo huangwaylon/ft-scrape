@@ -1,6 +1,6 @@
 # 2026-05-26
 
-84 articles · [May 2026](../README.md)
+86 articles · [May 2026](../README.md)
 
 - [Clarification: Raghuram Rajan](2342df49-cc16-4da0-ae22-941a5d2ed13b.md) · *ft*
 - [First ‘steroid Olympics’ takes place in Las Vegas](e6cdc191-fbeb-41e2-b20d-9a0f3b60ab63.md) · *ft*
@@ -24,6 +24,7 @@
 - [Deregulation hands top US and UK banks $1.3tn](9db7a522-17a2-40c9-a0e5-ee250992be06.md) · *markets*
 - [Monzo spends heavily on ‘refer a friend’ rewards to boost market share](23de626c-0359-462a-b06b-ce7fe7095a89.md) · *markets*
 - [How the EU’s plan to turbocharge Italy’s economy fell flat](152088a1-9615-4485-9669-fb8300f60b13.md) · *ft*
+- [Three ways a new Labour leader could change the politics of growth](7235ff36-d765-43c2-97d7-74efb8d3a467.md) · *ft*
 - [UK could join €4bn EU start-up fund this year, top official says](f83bdcd4-c8b2-467a-ae16-c7af45393650.md) · *technology*
 - [How ‘Epstein class’ became a populist battle cry in US politics](e9ee464f-a43e-4088-aade-053e2c135f5d.md) · *ft*
 - [Lufthansa, IAG and Air France-KLM each exposed to €1.5bn-plus in EU carbon costs, analysis shows](45620849-93b9-484b-8615-53eba76ea03c.md) · *ft*
@@ -49,6 +50,7 @@
 - [Ford’s convenient comp comp](d16d24f4-79aa-4715-a8f1-44c37eff771c.md) · *alphaville*
 - [The diaries of Czech photographer Josef Koudelka — ‘home doesn’t exist’](46ad63d8-864c-4a0f-b082-91a89d7881f9.md) · *ft*
 - [Thomas Adès’ thrilling rendering of Beethoven kicks off Wigmore Hall’s 125th in style](c797a631-ec4c-4ae3-b4f2-6325a2af21f4.md) · *ft*
+- [Putin and Trump don’t have the cards](c42e90d2-063a-4bd1-b6b3-4c34db482ed8.md) · *ft*
 - [Mango heir Jonathan Andic stands down over probe into father’s fatal fall](fc589bbd-dd6d-48a3-97ee-cfb9b7ddc30c.md) · *ft*
 - [Kevin Warsh’s complicated inheritance](5abb01b0-1670-427d-94bf-6f7032e77b11.md) · *ft*
 - [Nine countries pull out of Ukraine ammunition coalition](f5dd7bd9-6da8-438b-bf80-1f942b91333d.md) · *ft*

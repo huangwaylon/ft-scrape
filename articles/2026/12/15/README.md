@@ -1,15 +1,21 @@
 # 2026-12-15
 
-71 articles · [December 2026](../README.md)
+86 articles · [December 2026](../README.md)
 
 - [UK government must start ‘afresh’ on social care, says Louise Casey](d579b8ed-77db-4843-a1ef-f46a816d35c5.md) · *world*
+- [G20 starts in Trump’s Doral golf course](25bbbe74-ec15-43da-9a24-b0fec0914784.md) · *ft*
+- [Letter: Why getting to the point is harder than it looks](a0ebea0b-cb48-4ac0-b9ee-ecda690eb314.md) · *ft*
+- [Letter: Bismarck’s legacy is no cause for nostalgia](762057b3-6e91-4667-ba54-4beda058c7f5.md) · *ft*
 - [Sajjan Jindal’s big bet on cars](839bc893-fff3-4b97-9483-04cfc49af1f0.md) · *world*
 - [The defence show open to the US, North Korea and Iran](f8742877-de1a-4b1b-a0e3-11a919e729c4.md) · *home*
 - [China’s economic activity falters in November](a3722faf-93b0-4776-8f44-1104a675df3d.md) · *world*
 - [Four takeaways from Trump’s G20 summit](9af440e4-dd3f-4926-b934-1978ac7f4a6c.md) · *home*
+- [Am-dram is cool. Oh yes it is!](d50179df-a654-4234-b592-1f53a784e56e.md) · *ft*
 - [Dubai investment group failures leave thousands chasing their savings](9ecaf4ca-432a-4f4b-8de2-4b258274cc6e.md) · *home*
 - [Scotland’s financial sector seeks to return to the top table](037f5b13-df26-45b1-9aa7-25bf8c6d3588.md) · *markets*
+- [Meet the Boston builder-influencer taking matters into his own hands](0494cd30-d2b7-4d69-ac9c-a655ae5c7cea.md) · *ft*
 - [Europe’s new migration bargain: work here, grow old elsewhere](dde9d24d-f2a4-4a68-9def-f0be8dc48d1f.md) · *home*
+- [‘There’s a lot more tequila in my life’: Alex Mahon moves on from TV](f893ef55-f681-4977-a654-b101492d5d23.md) · *ft*
 - [Partners Group blames State Street for fund reporting error](36793eb0-1add-4ad6-8307-dac69b9f07e6.md) · *home*
 - [Chinese borrowing costs sink to record lows as investors bet on deflation](9ec23ddf-39b0-4ed0-ae4c-31348ee693df.md) · *home*
 - [The factors driving ‘le spread’ ahead of French elections](fb4051ac-8f6f-4e57-bcc3-42f17c1594b7.md) · *markets*
@@ -18,6 +24,8 @@
 - [Caribbean leader alleges ‘hysteria’ over bitcoin investor’s libertarian enclave](d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a.md) · *markets*
 - [UK ‘regulating a world which doesn’t exist any more’ after blocking £2bn merger](0425a13e-1361-4278-a3fd-98d20500cc38.md) · *markets*
 - [State Street explores deals for UBS businesses](304ef6b2-c945-471b-87a0-f7ad7a916e64.md) · *home*
+- [Transcript: A defiant Putin at the G20](62131d36-5310-4b49-b650-aeb5afdc3b69.md) · *ft*
+- [Burnham’s devolution plan will be undermined by lack of local skills, warns business](63b71a67-05fb-4e45-a589-b53c3253a746.md) · *ft*
 - [Masa Son’s AI stress test](28a8f10a-e0d0-45af-b111-14c6f3314020.md) · *technology*
 - [The case of the time-travelling CVs](fa2f3a8b-f163-450c-8f5e-8eadc8d00521.md) · *home*
 - [Sensodyne maker Haleon needs a minty-fresh new approach](8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9.md) · *opinion*
@@ -49,7 +57,14 @@
 - [Armani nears stake sale deal valuing group at up to €5.5bn](18d3cba8-6c01-4108-9828-909259d719fa.md) · *companies*
 - [Federal Reserve independence triumphs over Donald Trump](d6a21f28-5ab1-4731-bed5-9d1cd9525148.md) · *world*
 - [BP to shrink oil output in chief Meg O’Neill’s strategy overhaul](37fa2e9c-9074-439f-bc87-785448890f1d.md) · *companies*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](09664cec-6200-44c5-8376-c0270ac4c137.md) · *ft*
 - [G20 summit: Trump says Zelenskyy should resign to secure peace in Ukraine](20c8b381-cea0-4ad4-b26b-02fd89c126af.md) · *home*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](3d7ff25b-ecb6-43dd-b4d6-04ddd93f15ab.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](433da8b9-5e03-47f7-9457-e1227e5198eb.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](788993dd-4e5f-44ba-b82a-e62e9485a8c6.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](c6244eee-aa64-4cb2-880b-f93c72c533fd.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](d8c23099-04e4-41d2-a647-df1f9cf51050.md) · *ft*
+- [G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi](db2acec3-8a52-48bc-8467-d8f448c26107.md) · *ft*
 - [UK state pension may be too low due to pay data errors](b6ecc1ef-71db-4ef8-8a90-401f9779d58a.md) · *world*
 - [Punting on a Santa rally?](c72d8afa-3b3f-46ad-a738-8876381d3fcf.md) · *world*
 - [Thames Water falls behind on critical infrastructure upgrades](b3f71542-b225-49a4-9b1a-b551458f5f6e.md) · *world*

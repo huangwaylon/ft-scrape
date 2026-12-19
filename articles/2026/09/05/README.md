@@ -1,34 +1,52 @@
 # 2026-09-05
 
-44 articles · [September 2026](../README.md)
+62 articles · [September 2026](../README.md)
 
 - [Letter: How incuriosity was the making of Mussolini](94549ada-3087-4257-96fe-79017d791044.md) · *ft*
+- [Letter: Old Penn Station felt like entering New York as a god](1e002a5c-6117-47c1-93c1-7faba0748927.md) · *ft*
 - [Letter: New Jersey — ‘birthplace of American motion pictures’](4d346b2d-9643-47f8-922f-09283123a7a6.md) · *ft*
+- [Letter: Here’s how museums might dial down restitution row](7d6ad394-0081-402e-9c11-f6b0b612644e.md) · *ft*
+- [Letter: Time to dust off a Dutch communist blueprint](4962908e-cfa9-4232-adc2-c20f4e7ab6b6.md) · *ft*
 - [Letter: An insight into why richer nations want more services](c95abed0-69f2-4acf-810f-658689e71ddd.md) · *ft*
+- [Letter: Nothing new in Russia’s embrace of Eurasianism](6f7b8257-c6c5-4760-9cba-f0ed298613a2.md) · *ft*
+- [Letter: Arenas or folk clubs. I know which I prefer](ff8b624b-077c-4504-b491-4def2693bde2.md) · *ft*
+- [Letter: Quality journalism with hometown authenticity](b126bbf2-ac17-4f0a-ad28-b3531a777d7e.md) · *ft*
+- [Letter: Bacon sarnie coronary care](f382bfeb-1b98-4755-a9ac-adcd4cf50a5d.md) · *ft*
 - [Letter: Was that a Moses message on front door security app?](c338107a-311b-4b69-966e-a2b787c8a1c1.md) · *ft*
 - [South-east Asia choked as Indonesian wildfires and volcanic ash spread](0f3b5dea-b0d9-49ec-9b06-a86e389c4fbd.md) · *ft*
 - [Extended chat: Top US trade official defends Trump’s record](301d0c66-38fa-4020-acf4-fc9f5547e783.md) · *ft*
 - [Twin guest bedrooms are now twice as nice](b927dc61-03a8-43cc-8505-9e9979dfe532.md) · *ft*
+- [Bill Pullman on Everybody Digs Bill Evans: ‘There’s a lot of anxiety when you can’t really express things’](81e2acfa-abb9-470d-a091-bff3022740e3.md) · *ft*
+- [Scotland has a whisky problem](07508f0e-2e0a-420b-ad8c-659e3f6e88d6.md) · *ft*
 - [‘RAMageddon’ hits consumer electronics as AI drains chip supply](ea9a9dcc-b1df-49b0-b80c-f320161b9efa.md) · *technology*
 - [Nick Foulkes and Diana Picasso ask the bullion-dollar question](b4610a61-2296-4303-b7c8-b9002e1e9f49.md) · *ft*
+- [Country house sales are going, going . . . gone to the boutique saleroom](d21cf309-1cad-4541-8b69-f8da310d966d.md) · *ft*
 - [Where to stay in New York this autumn](031df523-ced3-4d0e-b34b-dde45e37abba.md) · *ft*
 - [How 9/11 changed the Manhattan skyline forever](2f1fcb00-e616-4eac-9ba5-d5f753d57196.md) · *ft*
+- [Sommerhus rules at Malene Malling’s romantic Danish home](74c169a9-1bab-47b6-bcba-5bc528237329.md) · *ft*
+- [What’s on at LDF 2026](839024ec-3057-4901-a2d4-f0c103471f8e.md) · *ft*
 - [EU counterterror envoy urges pressure on social platforms over youth extremism](18900164-fa33-4d6d-a39e-6898043cd62f.md) · *technology*
 - [Queen of crime, queen of the camera — the revelatory photography of Agatha Christie](1dbd16e2-5ca1-4f87-8910-629be6407e4f.md) · *ft*
 - [What happens when the future gets old?](6c42b0bf-ae6b-4461-9339-efa53c14d6a5.md) · *ft*
+- [Furnishing a London ‘flat’ with a difference](a884590f-77b7-43aa-b41b-5046e1a29620.md) · *ft*
 - [Why open a London jazz club in 2026?](e174b6da-8e87-41db-9ca3-3539d32ad142.md) · *ft*
+- [Wine is better with age — so why sell it so young?](fcef1208-137d-4bab-b977-3a41a31b2a33.md) · *ft*
 - [‘Some Italians will be furious about this. Let them rage’ — Jay Rayner reviews Celentano’s in Glasgow](bfe56b2d-321a-426f-9fb8-68d79cf6a61b.md) · *ft*
 - [Gadgets to get you off your phone](a85483f0-c507-468e-a2a6-1fab11bfa093.md) · *technology*
 - [The repo market is the ‘dark matter’ of finance: powerful and perilous](8a7e8202-d800-4fb1-a8f0-eeb4536578f7.md) · *markets*
+- [Top gear for trail running](f0a3a6cc-c1fc-43f2-b36e-93eb00cded97.md) · *ft*
+- [The benefits of being an accidental prepper](81c64e2f-8cef-4ccc-8e6a-62321b4bbd57.md) · *ft*
 - [Meet the office influencers](535b7f38-4528-404c-afad-7aa1cef40918.md) · *ft*
 - [US Republicans revolt against Flock AI surveillance as tech backlash intensifies](b207536e-6def-4080-878f-d0eba61d11e0.md) · *technology*
 - [HMRC considers criminalising ‘reckless’ tax mistakes](676ae308-3609-4fb8-881f-0e5e3a1af0ca.md) · *ft*
 - [Jay Rayner: the British genius of things on toast](50555a66-1704-40ad-a093-c1c97796fd41.md) · *ft*
 - [Rerun or sequel? Naomi Klein and Astra Taylor on end times fascism](bd134250-00d8-4bfd-bf4b-d32479ac0fed.md) · *ft*
+- [The prime minister won’t cut spending — here’s how I’m cutting mine](a00520d1-0347-4060-9ac2-09f8a3c5eda0.md) · *ft*
 - [‘In search of a better time’: a Gen Z response to digital slop](32006b7d-3a33-43b1-9297-d66551dd9f75.md) · *technology*
 - [The Gloria Steinem I knew](013487b2-c312-4d96-81e0-48da1d6f3945.md) · *ft*
 - [Camaraderie and nostalgia: how Germany’s far-right AfD is winning the east](bf518b6c-ca5c-49d3-b16a-4aa5bcf25ed9.md) · *ft*
 - [The other side of the 1990s](845a0760-cf73-4e06-b378-233123361a50.md) · *ft*
+- [Is Keynesianism dead?](e1afdbf1-eb21-45c0-ad88-1ec0913b1f7c.md) · *ft*
 - [What would Socrates have done with the new Dyson toothbrush?](3c2b0af5-2d09-4ead-a089-82287f63d11c.md) · *ft*
 - [The gloves are starting to come off in markets](d3f7a1a1-7fc1-4349-a202-a6fee6ef4a5b.md) · *equities*
 - [Uber picks a side in driver vs robotaxi wars: its own](18639405-0e49-44e5-be69-cd7988cbdf27.md) · *lex*

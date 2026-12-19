@@ -1,27 +1,46 @@
 # 2026-10-05
 
-63 articles · [October 2026](../README.md)
+95 articles · [October 2026](../README.md)
 
 - [Flávio Bolsonaro takes commanding lead in Brazil election](028da85c-0e1f-4f1b-ad04-eac78c4f18c0.md) · *ft*
+- [Letter: Here’s a favourite read from my childhood](f72bbeb0-190d-4312-93ff-5cce40f70804.md) · *ft*
+- [Letter: The case for tax reform](b1e818ca-11da-4e7b-ba0a-2e227de80263.md) · *martin-wolf*
+- [Letter: Burnham could take a leaf from Bob Hawke’s playbook](0ee2f7a4-0d28-4d1e-9c16-061c7ab7a3d0.md) · *ft*
 - [Letter: Clairvoyance or déjà vu?](1253f08e-f84e-417c-9553-423c27a087cc.md) · *ft*
+- [Letter: A more immediate threat is the ‘abliterated’ AI models](d68f674b-1958-477d-98b3-4a2c0d1c4288.md) · *ft*
+- [Letter: Prediction markets and the wisdom of crowds](fe498dec-e444-4140-a3c1-7ff32ce18f49.md) · *ft*
+- [Letter: How do you price universal extinction risk?](92af7010-42ad-463d-a130-09ab8e0ba927.md) · *ft*
+- [Wrexham chief on whether a football fairytale can revive a city: ‘Now, people see hope’](28052f04-c9b6-4f1d-96b8-ee991e47ddbb.md) · *ft*
+- [The executive MBA in data and charts](4431f0ea-7afc-447c-a2ce-0019b099135e.md) · *ft*
+- [Kylie Manning: the Alaskan fisher-turned-painter with an eye for oceans](c598606b-3789-4a48-a129-eed6c4e90e4b.md) · *ft*
+- [Gulf developers bet on the next Mediterranean destination](5cbc4708-c11b-4be7-88f4-9c23a2066dd7.md) · *ft*
+- [MFK Fisher — still the greatest food writer in the world](8b134e63-49bc-4c40-a171-f2434ece3cc8.md) · *ft*
 - [Donald Trump rages as Supreme Court appointees fail to do his bidding](858173c2-1869-4d77-9ecf-2b3b37a0d74d.md) · *ft*
+- [Six of Japan’s most innovative homes](bf33a101-665d-4e37-bfb9-18fb2f744561.md) · *ft*
 - [Estonia shifts troops closer to Russia in ‘active defence’ push](0293497e-e4b5-473e-be49-67d1fc005fae.md) · *ft*
+- [The world’s best indie glasses makers](82d1958a-582e-4aaf-b0fc-f016c0a37537.md) · *ft*
 - [UK businessman given senior role at group linked to Kremlin money-laundering operation](b3c46770-f6c2-437a-acee-bd1cee447c95.md) · *ft*
 - [New offices in London are full of empty bike racks, complain developers](151f2423-b5a9-4541-9397-d85d1a2c8c1b.md) · *ft*
 - [Shipping groups seek counter-drone protection after wave of attacks](8da80a16-6c9c-4422-92e0-856c7df3d8bf.md) · *technology*
 - [Why a booming economy is not helping Trump](8f4525eb-ce7c-4323-9dda-698aa1e8521a.md) · *technology*
+- [Russia’s new drive to crush Ukraine](cc96ac01-7929-4954-97a3-7b30e00ef324.md) · *ft*
 - [Global pension funds cut US equities over AI concentration risk](18e475be-1012-43e9-a0ff-ef0181b772ad.md) · *equities*
 - [Audit watchdog reviews rules to guard against private equity conflicts](01b55406-0d07-4e88-ba6e-5b478b32b1f1.md) · *markets*
 - [Reform UK’s Robert Jenrick faces fresh accusation from campaign donor](38a54e10-d1ba-48c8-8b4c-e9775eedd957.md) · *ft*
+- [The tale of the chicken who lived in a dog basket](ef629f9e-f6e2-474b-9e31-863128d3f197.md) · *ft*
 - [Can you beat the S&P 500? Sign up for the FT stock picking game](c2c6a470-b1c9-4f98-af3a-65983371e6b8.md) · *ft*
 - [EU to limit Ukraine’s access to farming subsidies if it joins bloc](8463aa5f-d9c0-46f4-bd58-a7f1ee5a83ca.md) · *ft*
 - [Sony Music steps up fight against streaming fraud](51aed058-f8e0-4426-b92a-790b7863d350.md) · *technology*
+- [Kemi Badenoch casts aside ‘red wall’ focus as she returns Tories to their roots](9e7ba6a7-f15a-49e4-8f91-b283d2b14cbf.md) · *ft*
 - [Transcript: The Tories go back to basics](27720f87-708c-4668-aada-4e6ff90376a8.md) · *ft*
 - [Extreme heat is raising risks for pregnant women, survey finds](f9439ec0-f591-42b8-b376-015be62aad24.md) · *ft*
 - [UK urged to embrace cheaper AI models](5008b743-8af5-460f-a950-54aa80989f23.md) · *technology*
+- [La Caisse tightens control over fintech FNZ after Blythe Masters’ exit](c1efbefc-ad2d-4068-aaaa-87d908f1da71.md) · *ft*
 - [Banks will lobby Healey for capital rules cut, says senior MP](6296da53-a9e3-4441-ae6d-f579b3c1b414.md) · *markets*
 - [What’s really going on with AI token price deflation?](96184ef4-05be-467c-9d9c-745e21dad31a.md) · *alphaville*
 - [Quant hedge funds win big from bond sell-off](61e4b54a-53f7-43a9-a5dc-d5a6359ba4b0.md) · *markets*
+- [Hungary set to drop veto on Ukraine and Moldova EU bid progress](b6f7aa99-9672-479d-8e7c-c3d103204cc6.md) · *ft*
+- [BT buys struggling rival TalkTalk out of administration](27d5abde-c1cd-4dc1-932f-4812a41a66c4.md) · *ft*
 - [FTAV’s further reading](98a0463f-f670-4c12-bd11-48121d670b28.md) · *alphaville*
 - [The jobs market is still fine](b26c324e-0384-4c6a-9ccd-56b1cf0939b8.md) · *unhedged*
 - [Euro slides to 17-month low against dollar](8b19b9f7-9237-47bf-bc50-d8b78aa7fe24.md) · *markets*
@@ -33,8 +52,10 @@
 - [Nvidia’s $20bn licensing deal with Groq faces lawsuit from jilted engineers](93ee425d-9ac7-4543-8cc9-fef2e0670787.md) · *technology*
 - [Yemen launches push to retake territory captured by Houthis](a48af44e-84fb-4ce9-b7ce-d1895d0a0f05.md) · *markets*
 - [Norway is first to propose temporary ban on AI glasses in public places](a3528806-c774-4dea-aec8-5415516a1365.md) · *technology*
+- [Sotheby’s dinosaur auction shows fossils boom is not dying out](5c3c2a70-cfa1-4146-bff8-ededc6294707.md) · *ft*
 - [How the booming US healthcare economy is penalising patients](7dea96bb-12ca-44fd-81c1-395fb8060395.md) · *ft*
 - [A Chinese billionaire reckons with the limits of building AI across borders](91741bbc-9626-41fc-8320-9ab9adbd8631.md) · *technology*
+- [Jewellery’s new rock stars? Ornamental stones](2aaeb17b-8d44-4847-83be-e2aed783c8f0.md) · *ft*
 - [UK business secretary weighs up tariffs on Chinese EVs](0f48c61b-a490-4bdc-8473-bab6705e5b61.md) · *ft*
 - [Bond turbulence means it’s time for the ECB to put QT on hold](e0dfef01-4933-4ab9-8927-d08115f4822c.md) · *markets*
 - [Big Oil goes to US Supreme Court over pivotal climate damages claim](4d2078c4-4773-4d4c-8544-c17169362579.md) · *markets*
@@ -44,13 +65,19 @@
 - [Nobel Prize in medicine awarded for light-based brain mapping](817cd33a-5091-4726-b5e8-e46376011f79.md) · *ft*
 - [Putin’s nuclear threats no longer work](b49f5459-92fc-4b91-92c4-d8f2a6f87893.md) · *ft*
 - [What is driving the global bond sell-off? You asked, we answered](d51a78a8-67d8-45bd-b32c-1eafe39a0794.md) · *markets*
+- [Latino Americans are the real swing voters](6a28fe07-f7bd-4f65-9269-d1409756ef34.md) · *ft*
+- [Break Clause review — endearing romcom about young love in a precarious economy](3a063eef-4c89-40d4-ad51-64c2607945b1.md) · *ft*
+- [Master chess in a gentlemen’s club at the Pall Mall Masters](f10559be-add7-4a93-b992-906a69236611.md) · *ft*
 - [Sainsbury’s held merger talks with smaller rival Morrisons](5f235c48-9a4e-4bb6-a454-0915abc2d5df.md) · *ft*
 - [What people in AI really think about regulation](c8cf8739-837e-4bb3-9fd9-bb54c02b7289.md) · *markets*
 - [Brazil’s markets surge as investors bet on Flávio Bolsonaro election win](47965ed4-5c40-4c91-ab1e-418aa75bb42a.md) · *markets*
 - [Germany and France agree on last-resort tool against trade threats](4416101f-5072-4ee0-aa12-5b1daf25b31b.md) · *ft*
+- [US ‘monitoring’ situation around suspected case of plague in Russia](0a45595f-4889-4436-847f-1bddce813009.md) · *ft*
 - [David Ellison sticks with Mark Thompson as CNN boss amid Trump attacks](17ca0b3c-604e-4690-b58a-f65dfce15b5d.md) · *ft*
 - [The dangerous myth behind AI agent hacks](7afaf77b-b027-4a0f-8d53-5e88e7d6f5e4.md) · *technology*
 - [Giorgia Meloni seeks to trademark her voice to counter AI deepfakes](f30f83da-96d0-45bf-8fb6-36550d2b9f7d.md) · *technology*
+- [Embattled Pedro Sánchez seeks political lifeline in snap Spanish election](7c6bfe8f-eae2-47f7-98e5-19e714195c58.md) · *ft*
+- [Ethiopian government seizes Tigray capital in blow to rebels](f77c61bd-ed39-4e20-b8d3-7c62dba74001.md) · *ft*
 - [Citi to speed up promotion path for junior bankers as hiring war heats up](41b567dc-50e9-4c41-95bb-e295caaf2340.md) · *markets*
 - [Kemi Badenoch’s pitch goes some way to assuaging British business concerns](711333ba-67a9-480c-bf65-a3e484a6406b.md) · *ft*
 - [And the charts quiz winner is…](126e56d2-c4a6-477f-a1d4-dadbe1013fb4.md) · *alphaville*
@@ -59,9 +86,14 @@
 - [TotalEnergies boss hails ‘opportunities’ created by global market turmoil](ae67bb6f-f227-4679-949f-2e79e2dc33e2.md) · *markets*
 - [Donald Trump eases red diesel limits in attempt to quell fuel inflation](8a733f73-d506-49ae-9030-2bbf0987bc8d.md) · *markets*
 - [Brazil’s Bolsonaro comeback exposes Lula’s weakness](6a66982e-7c57-4081-9fe4-800fa2cd3501.md) · *ft-view*
+- [Conservatives promise big tax cuts in push to win over wealthy voters](b8307200-0c5e-440f-94ee-f0d2cc55584e.md) · *ft*
 - [Reflection AI boosts US ambition to compete with Chinese ‘open’ models](353be303-3271-43f0-aefb-69b6ed7a0a6f.md) · *technology*
 - [When a label costs you $4bn in market cap](ddcb3e51-4bff-4419-ac2e-01cc632b6f03.md) · *alphaville*
 - [McKesson and CD&R strike $5.8bn deal to buy infusion services provider](0bc54eaf-d545-4591-bb7c-ec3cbc1cb89a.md) · *markets*
 - [Wall Street banks launch record $60bn chip deal for Broadcom and Anthropic](5b9c8ce3-d07c-46f9-8cea-cbc4e7f8ccca.md) · *markets*
+- [Tories pledge ‘Britannia Shield’ to protect UK from drone attacks](f30a1afc-2aa8-4cdd-a6e8-b18523298456.md) · *ft*
+- [Donald Trump says US pulled bombers from UK after ‘threats’](6e57c480-39d9-4b4d-946a-092387cee493.md) · *ft*
 - [FirstFT: Le Pen lays out economic plan for France](1d152b5b-decb-41c3-a197-8de1d1ca26fc.md) · *ft*
+- [FT Crossword: Number 18,498](4e309a9e-9d42-4d7c-8a5d-5b3eb97b1a5a.md) · *ft*
 - [FCA to examine how it treated whistleblower who died by suicide](4087c789-a7ed-4365-bd35-9127bc58c3ae.md) · *markets*
+- [Author and former Tory politician Jeffrey Archer dies aged 86](f2054a6d-e021-47fb-adfd-ee85114682f2.md) · *ft*

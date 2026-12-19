@@ -1,13 +1,21 @@
 # 2026-12-09
 
-31 articles · [December 2026](../README.md)
+56 articles · [December 2026](../README.md)
 
+- [Trump threatens Ukraine aid in fighting his friend Vladimir Putin](ef794f58-7f86-4d1f-b6e4-0717279c2f30.md) · *ft*
+- [Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’](1fa0453e-6c7c-4057-a78b-6ae33618f001.md) · *ft*
+- [Letter: Don’t do anything to the NHS’s core service](ed2f8882-efc4-42a8-bd43-ae7dab9ea394.md) · *ft*
+- [Letter: Clones or drones, a standard clearly set is one others can follow](5407780e-078f-4b02-bb9a-8de0f147f7d2.md) · *ft*
 - [Samsung takes over US data centre cooling group in record $14.5bn swoop](b91733b0-5c3b-46a9-aadc-2ee6ba90993a.md) · *technology*
 - [Surging dollar hits lucrative carry trades](b86fb1a2-f147-4a71-8da1-8376b93f8bc5.md) · *markets*
 - [How Isabella of Castile made Spain a global financial power](a9bc829b-a0a9-4e61-a138-38db5e70f4df.md) · *gillian-tett*
+- [Parkinson’s and me, by Nick Foulkes](8abadcd7-a204-4f9f-8559-39058dd98bfb.md) · *ft*
 - [Polymarket’s $1bn fundraise hits snag as investors balk at association with Trump](c3d005d6-d140-4d17-80f8-954af1337234.md) · *markets*
 - [Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet](16d2bb74-57a5-4391-8149-ed98c8385c58.md) · *markets*
+- [Can my ex change our children’s holiday plans without permission?](1644e77b-3666-4bf7-b3dd-a07812995277.md) · *ft*
+- [Flutter fights $1.2bn in tax demands as disputes pile up](a594cd60-b92e-4bca-8981-5aa3ea1e60ec.md) · *ft*
 - [The shrinking UK stock market is doing its job](d6b2311a-aafb-4e6d-a596-407183ffa393.md) · *markets*
+- [Young people’s financial desperation is being exploited](c1bf71b0-14a0-41da-87c8-cd789648538e.md) · *ft*
 - [China shock 2.0 is shaking global trade](259dcf79-0aec-476c-8e47-1283e2894ee5.md) · *martin-wolf*
 - [Scotland’s oil and gas specialists turn to defence as North Sea dries up](465aa0ac-9fb2-4338-9742-a63be7515b94.md) · *markets*
 - [M&S is giving British board pay a helpful makeover](4794d11a-11b6-46c0-b6d6-a0074860a61e.md) · *lex*
@@ -23,13 +31,30 @@
 - [The global struggle to regulate ‘robo-bosses’](571b1c82-6380-4990-af52-759c88786a6e.md) · *technology*
 - [Apollo puts John Zito in pole position to succeed Marc Rowan as CEO](eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5.md) · *markets*
 - [Cinven tries a high-stakes way to beat the private equity cash drought](2268b715-b715-41a8-9d78-bce3e77811af.md) · *markets*
+- [Saudi tycoon sells part of Four Seasons hotel stake to Bill Gates](20e9977d-65ca-4691-962a-cb6efdfae8c1.md) · *ft*
+- [Gen Z are not ruining the workplace](b6713344-9f05-4272-8106-4e4446ec6068.md) · *ft*
+- [The Three Musketeers review — RSC’s gloriously silly show is a festive delight](6932d1b2-d215-45ce-b301-b3be23ff5953.md) · *ft*
 - [Moving from AI ‘pilot purgatory’ to organisational transformation](51b606fc-2d02-483b-9a31-d8f76270a6bb.md) · *technology*
 - [Private equity can pay more for a prize like Melrose](d7441f5a-356b-4a6b-9fad-7e78a5399d53.md) · *lex*
 - [Anduril to build helicopter drones for British Army](3348f031-6a00-4f60-91d2-3e4abe244ac6.md) · *technology*
 - [Apollo chief warns Nvidia turmoil could undermine AI investment boom](0f42eb03-5976-4137-b98b-f53c0b0d8b93.md) · *technology*
 - [Hargreaves Lansdown client data obtained in cyber attack](f92149cb-ffe5-499d-8135-fec8233b65f0.md) · *markets*
+- [How Merz should counter the AfD](9ec406aa-e878-4deb-ac8e-3daea52b4266.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](1f35ae48-b0e9-4773-b87f-939153bd2099.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](20f656c3-3342-47f2-a44a-dc15d016d365.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](4a5d055c-64ef-4e3b-b27a-549de37f3f0e.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](4d04eef6-2442-4bdd-8df4-86b6c93b7392.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](6690aa34-6d07-44a2-a2a0-856e28657778.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](6da6a795-4629-4e15-a635-20985908245a.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](6f664a0e-382d-4948-abb4-2e33f7c32cbd.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](773ba57d-fd10-4726-bb60-50241223f9f1.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](97d887dc-1cf4-4d2f-9c0b-9017ae8c8396.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](aa3d116c-ddb9-4b67-8466-b29223996bac.md) · *ft*
+- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](bb123658-b46c-4e15-9d55-2a96a156b735.md) · *ft*
+- [Reducing UK energy costs to EU levels may take 10 years, Healey says](9c7d918f-0baf-4896-b83e-b3d02567afce.md) · *ft*
 - [An alarming watershed in Germany](1990e45e-a255-4166-ad4c-6e8e1f53a167.md) · *ft-view*
 - [US pleads with shipowners to take more risk to get oil through Strait of Hormuz](bee86882-cb78-49b4-8955-45af0e9ea78f.md) · *markets*
 - [FirstFT: Trump’s fury at the Fed](2f40b525-18aa-4d88-ac1d-256db114e4f2.md) · *markets*
 - [Nvidia says it was subpoenaed over Megaspeed in delayed financial filing](041d7b36-cafd-47fc-a019-d8868226479c.md) · *markets*
+- [Federal Reserve defies Trump with interest rate rise and ‘hawkish’ projections](15c39cff-b87a-4f08-8e9f-67baf2901f96.md) · *ft*
 - [PKF accounting firms in US and UK in advanced talks to merge](1c1a266e-b087-4d2f-8f2a-b3aae820f065.md) · *markets*

@@ -1,10 +1,11 @@
 # 2026-05-23
 
-50 articles · [May 2026](../README.md)
+54 articles · [May 2026](../README.md)
 
 - [SpaceX launches redesigned Starship in successful pre-IPO test](ae78c11f-9aef-4ae8-976d-a70db5b4aa91.md) · *technology*
 - [Senegal’s president sacks prime minister after power struggle](0e540e7a-31ff-437a-9671-c2e6307963db.md) · *ft*
 - [For sale: the private world of Martin Margiela](ad25bd5e-435b-420f-af5e-ddcadf4d323a.md) · *ft*
+- [The dos and don’ts of travel insurance when you’re over 50](151a0cfa-2341-490f-b47f-e36988fbf3ec.md) · *ft*
 - [Room with a view: the Florentine home of Bec Astley Clarke](f4e9e999-497a-4fe2-9aac-3c7d1ba1b0ae.md) · *ft*
 - [HTSI editor’s letter: get the juice on London’s most exciting new hotel](da1c4f2e-7894-49ac-bad4-fe304d7360fc.md) · *ft*
 - [Britain’s EV boom hits second-hand bump in the road](0c81cbb2-bd96-48b1-bac5-b97ab6f56762.md) · *ft*
@@ -14,11 +15,13 @@
 - [Classical music has survived for centuries. Will AI kill it?](0216ee07-6523-4c3e-967a-ea3905cfff9d.md) · *technology*
 - [Nadia Latif on Under the Shadow: ‘It’s a horror show — definitely’](90847f63-5967-4da7-b4f8-59158d1107ce.md) · *ft*
 - [The blissful Italian lake hidden in Como’s shadow](5e6bf262-bdb3-4b22-84e7-891512693177.md) · *ft*
+- [New Zealand makes its case for Pinot Noir](3a7e820f-7caa-4c4c-bd0c-90366995d1cd.md) · *ft*
 - [Yuppies by Dylan Gottlieb — the strivers who reinvented New York](83aabe8f-f148-4644-a87b-19ccd1b57f11.md) · *ft*
 - [Breezy aperitivi: Sweet, bitter and fizzy summer cocktails — with lots of ice](95d91962-98ad-46b0-8eec-5fb87386e803.md) · *ft*
 - [‘I really should return for the full, big-ticket experience’ — Jay Rayner reviews The Cocochine, London](c787ec78-c353-4e01-88e7-673bf3d1e761.md) · *ft*
 - [The unprecedented cost of being a grandparent](a1025dca-de56-4715-b8a8-a3dc31e87d6c.md) · *ft*
 - [The rare midnight photos that might reveal the ‘real’ Marilyn Monroe](5e1814fa-220f-4ebc-9916-6ebeb24b0035.md) · *ft*
+- [Team USA prepares for Trump’s big, beautiful World Cup](e327516e-c177-488b-86f5-197326250789.md) · *ft*
 - [How the smallest country to qualify for a World Cup did it](519816cf-0a58-4fff-bdc3-00fa17e7a0bf.md) · *ft*
 - [No one wins a trade war. Or do they?](50006f16-9eaf-410d-847c-3f32593d4d95.md) · *ft*
 - [PerfectTed co-founder: ‘It’s a big no to performative late nights in the office’](292d245b-114c-44de-9027-deff7a71f44d.md) · *ft*
@@ -32,6 +35,7 @@
 - [The new Luddite movement](f5c96fa6-5b9b-4951-b71d-e32b3b57d8df.md) · *technology*
 - [Britain curbs electricity trading after straining Europe’s power grids](330b5a09-6cb8-4f8d-b5da-7c86d0565411.md) · *ft*
 - [Superdrug owner shrugs off volatility to press ahead with $30bn dual listing](52677cd0-7edb-4c77-8a8b-7ea252e9eeba.md) · *markets*
+- [European and UK temperatures swing by as much as 15C as ‘whiplash’ hits](9709c84a-1d62-4ac1-92dd-e4a0f9553a34.md) · *ft*
 - [Get ready to take sides in Big Tech’s giant IPO bake-off](f11e025d-bc28-49ac-a8ca-a881275f4f2b.md) · *markets*
 - [The AI revolution has turbocharged M&A](20aed12e-b196-44f8-8a9d-54ba5e37979f.md) · *technology*
 - [US crime and mortality is declining fast — what can the rest of us learn?](f4da6ec3-c56b-4b0b-b8a1-62ca7b0e6bed.md) · *ft*

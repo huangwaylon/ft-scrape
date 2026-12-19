@@ -1,6 +1,6 @@
 # 2026-07-25
 
-56 articles · [July 2026](../README.md)
+62 articles · [July 2026](../README.md)
 
 - [Letter: Immigration does not resemble a zero-sum game](72156b19-b39c-441f-b2e6-0310b4cd4136.md) · *ft*
 - [Letter: Churchill’s son-in-law saw red, but he was given blue](5a80ae90-efdc-441a-b5ae-d91a5bb0eada.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Snippets of history and some unusual priorities](e728236e-7584-47bf-b588-245faccdfac7.md) · *ft*
 - [Letter: An Indian TV innovation that boosted reading skills](73cfc783-21ec-4d6a-bb18-0e9b52aa24ac.md) · *ft*
 - [Letter: Why construction alone won’t solve housing crisis](42addaff-cfe7-4edf-99a7-cd378bda4181.md) · *ft*
+- [Letter: Time to sing the praises of Britain’s music festivals](28f015d7-3506-4db3-bc66-bd3944c64143.md) · *ft*
 - [US lawmakers accuse Leon Black of acting in bad faith in Epstein probe](31f846e0-ad3a-417b-8328-bfd14f3d4bad.md) · *ft*
 - [Letter: Politicians have never impressed British public](5259edba-69f0-49af-9aa8-92c4e89014d5.md) · *ft*
 - [Delivery rider poet heralds arrival of Chinese migrant worker literature](4cfed0a0-041b-4052-9fb1-6f5ecfa0b60f.md) · *ft*
@@ -15,6 +16,7 @@
 - [Skip San Sebastián — its Basque neighbour is an under-the-radar treat for foodies](4091d9d6-a97e-4c51-91c4-a77362759ec5.md) · *ft*
 - [48 hours in eight great British hotspots](912df9bd-7722-4754-843f-fa877205bc41.md) · *ft*
 - [Almanac, the homeware shop where Britain and Tuscany meet](c19f2906-f55b-4c26-85fc-f300ff46af91.md) · *ft*
+- [It’s rainbow all the way inside an Ibiza renovation](428ef11b-0e18-4f2b-858a-79ac073b2a97.md) · *ft*
 - [The best way to spend the summer? Studying St Augustine](f946a4eb-860f-43b6-9586-8724ffcff163.md) · *ft*
 - [Mexico’s Claudia Sheinbaum puts faith in petrol price cap](e548b330-6621-4fc6-b72a-c6dcd50a785b.md) · *markets*
 - [Is your door furniture up to scratch?](66f0d86f-d810-47e7-95af-0b568dcc0bf0.md) · *ft*
@@ -25,10 +27,12 @@
 - [The rise of cosy femicide in novels should alarm us all](3b00d881-078d-4eca-9492-3c82f9c57728.md) · *ft*
 - [Depop founder Simon Beckerman: ‘You never lose the trauma of being broke’](b2f11d0e-6c6b-4c16-88a7-ed52036a9957.md) · *ft*
 - [Beyond burnt bangers: the new British barbecue](f4dfb071-5606-4b32-b7a9-8c9692df1033.md) · *ft*
+- [Europe can’t stop the tide of cocaine](577bd050-cee7-4e69-aa43-5106a0635a65.md) · *ft*
 - [Catherine Goodman at Boughton House: ‘It’s quite difficult to compete with a Raphael’](5cfb4a02-0321-4472-a4f1-d499beefb9f3.md) · *ft*
 - [The clay, the grapes and the politics of Georgian wine](9f62d669-eb92-4dec-956d-109edc3ef237.md) · *ft*
 - [Banquet 88, London: the big light is on, and so is the cooking — restaurant review](eca8d76f-8436-4f7e-8c36-81e61f4ba89a.md) · *ft*
 - [The delivery driver who turned his shifts into a YouTube empire](688211ec-ffa2-421d-85cb-59bce6b1e0dd.md) · *ft*
+- [Forever chemicals are everywhere. Should we care?](34ae3cc3-8efb-45e8-b212-6c9efbad92d6.md) · *ft*
 - [AMC’s balance sheet quest would make Odysseus tremble](e8271a1b-63fe-433f-95f8-6b3949c9e365.md) · *lex*
 - [India and South Africa lead push to amass emergency fuel stockpiles](42847a3b-f4b6-4a16-88e0-f06fdfabbdc6.md) · *markets*
 - [What’s your drink of the summer? Mine’s a cup of cynicism](385c8c3a-02b3-4e14-aefa-14aa8971e91f.md) · *ft*
@@ -40,6 +44,7 @@
 - [Andy Burnham’s regional privilege](4c76fc58-836c-4abe-916e-bfc727f83fca.md) · *ft*
 - [Kevin Keegan, England footballer, 1951-2026](36c960ff-2b5e-4aa5-838f-0d05a2806c41.md) · *ft*
 - [What the City needs from the Burnham government](66a53961-6583-4dfb-8b74-96e6abed5db7.md) · *ft*
+- [Overpriced UK homes take ‘more than four times longer to sell’, study finds](24a8adf9-8103-44b3-92e8-350ef897dc2a.md) · *ft*
 - [In a glum moment for budget airlines, Ryanair may have the last laugh](47989693-33a5-4ef4-8887-b620593d7cef.md) · *lex*
 - [India’s ‘Cockroach’ Gen Z has had enough](ac19e4f4-cf7b-4a75-b591-0ca79ef62d37.md) · *ft*
 - [Guy Scott, former president of Zambia, 1944-2026](0ccf0809-9f8a-4771-876e-772972cb7ce6.md) · *ft*
@@ -48,6 +53,7 @@
 - [Intern arrested on suspicion of spying at Nato military HQ](b55e3656-4733-4eb8-bb83-b7dbb4ea8888.md) · *ft*
 - [Chart of the Week: Who owns shares?](ec5c4433-b17d-4116-b2fb-0fce61a261bd.md) · *unhedged*
 - [Saudi Arabia strikes Houthis after Iran-backed rebels target energy sites](14ee6049-87bf-4aac-b684-c9937374fdcc.md) · *markets*
+- [US immigration enforcement caught between Trump and public backlash](38a18d43-5b01-4c08-ab85-c1695f10c1e3.md) · *ft*
 - [Europe Express: Macron and Merz move on from fighter jet heartbreak](952d7583-a177-419c-91bf-3a2f71ec97b3.md) · *ft*
 - [Investors increase bets on Federal Reserve rate rise after oil price surge](5019e030-796d-47e8-9f13-bee34de1d374.md) · *ft*
 - [India’s ‘cockroach’ movement halts protests after minister quits](5f267b7d-9e57-40f6-9bb5-6fe5d6cf9d1d.md) · *ft*

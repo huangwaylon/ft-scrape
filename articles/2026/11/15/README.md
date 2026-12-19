@@ -1,26 +1,43 @@
 # 2026-11-15
 
-22 articles · [November 2026](../README.md)
+39 articles · [November 2026](../README.md)
 
+- [New York socialists back Alexandria Ocasio-Cortez for 2028 presidential race](3f1fd9f6-8f96-4178-bf5a-8fce8954b811.md) · *ft*
 - [‘Red caviar’ slips off Japan’s sushi menus as roe prices soar](921b3589-6f88-44a6-b162-a13f5cc7e5e9.md) · *markets*
+- [The world according to China](fb667289-ae81-42c7-8eb8-ebda09dceff7.md) · *ft*
+- [Small bites, big flavours — our best party snack recipes](d9c60104-8848-468d-bc25-cc59a7348b68.md) · *ft*
 - [Data centre construction stocks lose $4.2tn as boom in AI trade unravels](d5adde7e-68cc-455b-ba78-b39cc3676b7a.md) · *technology*
 - [European energy groups hire security experts after wave of sabotage](77630912-9e8c-42ab-a7d5-937f3704cc74.md) · *technology*
 - [HSBC’s bet on bots could reshape the wealth wars](6b928d2e-cfe9-49a1-8da6-18d7113d636f.md) · *lex*
 - [Samsung conquered AI chips. Now it wants to build data centres](ee5b23b3-89b3-41f7-9158-56c1586759c2.md) · *technology*
 - [When human judgment is not all it’s cracked up to be](f8dffb89-99e3-4e9d-ac62-4eb59da4f007.md) · *technology*
+- [We must make parliament’s historic buildings safe — but not like this](9bbefade-8ca7-4efe-b287-eda0a9c40c84.md) · *ft*
 - [Brookfield and KKR vie over $700mn deal for Gulf retailer Eyewa](a240f6b7-724c-4ad5-a4b1-2e04897e2fe8.md) · *markets*
 - [The 20-day odyssey to get cheese to Dubai](8e13baf8-fce7-4ebd-ac05-5692181f6d7e.md) · *markets*
+- [France’s once best hope of stopping Marine Le Pen is losing ground](3d951137-cba3-47d5-a78c-0d82b9fd84e7.md) · *martin-wolf*
 - [Martin Wolf on the US midterms: Trump loses. European populism lives on](7b3ba864-75ca-4862-b54d-abd088444bd3.md) · *martin-wolf*
+- [Sadiq Khan backs keeping City of London police independent from the Met](85b04bb4-1135-4cc7-a7d8-4e62ab9630db.md) · *ft*
 - [EU banking watchdog veers away from single deposit insurance scheme](016ce22d-1e09-4f1d-a7e6-9acf183e757f.md) · *markets*
 - [What will Nvidia’s post-Huang era look like?](0e2720d7-ba0a-4469-a854-30931f907bd3.md) · *technology*
+- [School IB economics: Uber picks up pace in robotaxi race](160ba47a-ec61-4750-91b5-4db81056a2a6.md) · *ft*
+- [School politics class: Democrats need to use the power of the purse](5beffa11-b3ba-423b-b9a4-3ba842c9d4b8.md) · *ft*
 - [Pension funds raise alarm on systemic risk from climate events](fcce6df7-7040-4c83-84ea-30f8fbac1239.md) · *markets*
 - [Congress moves to pass tighter AI chip export rules following Nvidia scandal](3062790a-553d-41b8-9c7d-bae17b9d2e29.md) · *technology*
 - [From culture war to class war: US Democrats ditch woke politics](82e2d624-65aa-4a8c-86ec-f99c0ce785ac.md) · *technology*
 - [Anthropic’s IPO is the next big test for AI](bc8ac781-9837-46de-b7ed-958886ba43af.md) · *markets*
+- [Will Nvidia earnings steady the AI sell-off?](3ccb1761-a0cd-43ba-a3e7-e19d00950ae3.md) · *ft*
+- [Britain’s self-inflicted housebuilding crunch](4ca4436e-1795-4327-9462-3a26b0aa8fd6.md) · *ft*
+- [Republicans blame everyone but Trump for midterm drubbing](d21caa78-65c1-4570-bec8-2ef71b5d65e7.md) · *ft*
 - [Gold rush turns deadly in Guinea](0d0d8fae-14f4-410f-8597-8e58f1172ad7.md) · *markets*
 - [Hong Kong developer New World’s shares tumble 40% on $3.2bn rights issue plan](9daa3a26-c49c-4c94-91af-0d4c2116d2e4.md) · *markets*
+- [Decision to move Shakespeare Institute out of Stratford sparks outcry](eb45ef82-94b0-4775-9f79-025fdb27db6a.md) · *ft*
+- [Neighbours of China’s London ‘mega’ embassy struggle to sell flats](38f869f7-2523-4f4f-b1ea-9e0b2ced8c74.md) · *ft*
+- [FDA rejects cancer drug invented in China in blow to Beijing’s biotech sector](390948a3-429c-410a-b5fe-54cc5a380b99.md) · *ft*
 - [Bessent says Nvidia needs ‘shake-up’ with external CEO](24edbb84-7520-4ef0-a57c-30359e12ccc5.md) · *technology*
 - [US and allies sign accord to protect AI supply chains from China](3c2197fc-9618-4838-91e6-522ce1a96a22.md) · *technology*
 - [Diamondback strikes $5bn deal to expand drilling in oil-rich Permian Basin](a56fc76f-af32-45b2-8ae1-d5e211cb9643.md) · *markets*
+- [Viktor Orbán’s party reels from $20mn hidden cash discovery](f05cfe6d-758e-4b14-b150-acc9f3fc9321.md) · *martin-wolf*
 - [Jensen Huang discusses comeback as Nvidia CEO with allies](45383d86-33c4-4d99-86e5-5e058d3567c1.md) · *technology*
 - [Estonia to close border with Russia after second alleged sabotage attempt](4dbb2c30-1649-4d0f-b1b6-3ca91c64e250.md) · *technology*
+- [FirstFT: Jensen Huang talks about Nvidia comeback with allies](0f30a230-4d66-481b-a4fd-3a4ed0c45855.md) · *martin-wolf*
+- [Andy Burnham vows to reopen Brexit debate as he paves way for UK-EU ‘reset’ deal](f3564bae-f3b8-4d55-be4b-3d0930d6f948.md) · *ft*

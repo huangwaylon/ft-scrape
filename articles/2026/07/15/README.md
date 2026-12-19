@@ -1,8 +1,9 @@
 # 2026-07-15
 
-106 articles · [July 2026](../README.md)
+120 articles · [July 2026](../README.md)
 
 - [Tyrannosaurus rex skeleton sells for £37.4mn](77f87bf0-d955-45bc-8281-742ae98092f3.md) · *ft*
+- [Letter: Reset the WEF by shrinking its board](f276dc4d-7c83-4bb9-8be3-3289f8fa4e61.md) · *ft*
 - [Letter: Mental health reform requires more resources](2b593412-3f67-4532-8349-9bd6342d06fa.md) · *ft*
 - [Letter: Ban non-competes to boost talent velocity](4e0d138d-60b2-4b2a-92f7-f30e0768d4af.md) · *ft*
 - [Letter: Nato would be backing a winner with Kyiv](7573b408-bffd-48fa-aa35-7cde4495da58.md) · *ft*
@@ -25,11 +26,15 @@
 - [China and the new era of critical minerals diplomacy](a5018a00-0f96-4b39-b82f-c4ccd5e929f7.md) · *markets*
 - [BYD can take Toyota’s crown without the US market, says top executive](ee2919bc-d6f3-4e07-b823-983265b0b8f9.md) · *ft*
 - [Our obsession with rich lists is a problem](26801b13-96f9-4695-aa8f-755bfbd6f2b5.md) · *ft*
+- [Twilight of the Dons — the decline of Britain’s powerful Oxbridge elite](8cf6f391-66c2-4c2b-a9b3-6b8a511dc436.md) · *ft*
+- [Byron Bay’s property market is riding waves at two speeds](a24162a2-b273-4f19-b3ba-e00bcc0a28ff.md) · *ft*
 - [The world’s most breathtaking cinemas: the readers’ picks](df51b715-4e19-446f-9e12-5774ad85d378.md) · *ft*
+- [Britain does not need looser fiscal rules. It needs better ones](03f08b58-7381-4727-b308-6c68fe42082c.md) · *ft*
 - [Will I be protected from unfair dismissal in six months?](d9308136-1b39-4a20-b8b8-493e2fc7f62c.md) · *ft*
 - [Billionaires who fled California wealth tax risk intrusive residency audit](3fb5fa27-ba9e-44e6-a56a-a347b515cdb6.md) · *ft*
 - [Europe faces fight over a push to direct carbon levy to green industry](2ea22a21-e5c5-4911-b9af-00d4213dda66.md) · *ft*
 - [Helsing’s ‘crazy’ valuation raises defence tech bubble concerns](958e8dd4-52b1-425b-9e05-5d20bde416f8.md) · *technology*
+- [Sam Neill, actor, 1947-2026](5eb9e540-1fa5-4613-ad53-4257e7803b96.md) · *ft*
 - [Explain it to me like I’m 10](4d8e804e-597a-486e-9c5e-a04f6a04e39e.md) · *ft*
 - [England and Argentina renew football’s fiercest grudge match](ff7eea3e-49e2-4afa-93ce-e793966d095c.md) · *ft*
 - [Filipino comfort food with a summery twist](277c6b9b-1a16-41da-9808-198d97be8b9d.md) · *ft*
@@ -37,6 +42,7 @@
 - [Daniel Ek’s body-scanning start-up raises $700mn for US push](88eb7796-b3f7-419c-9091-b4dd84b57893.md) · *technology*
 - [Is Rightmove taking us for a ride?](4421dba7-0267-44dd-8232-bd33c94a301e.md) · *ft*
 - [Airtel Africa taps more bankers for rare London IPO of mobile money business](cd9f6a51-5059-4bd5-b35e-55c7acfe6ab2.md) · *markets*
+- [Why the fight to recover Nazi-looted art is not over](40f44aac-4fc1-4f62-aebc-32795320c3c1.md) · *ft*
 - [Trump is driving another nail into the coffin of US science](e003b372-f811-46f0-9960-337d1f3cc9dd.md) · *ft*
 - [Is the US or Europe better off?](b77cec48-87e2-4bef-b18c-0f9f6718b11c.md) · *martin-wolf*
 - [The former Britpop stalwart at the heart of Burnham’s machine](ef284dd9-60f5-4ea6-b266-574976f87b94.md) · *ft*
@@ -60,28 +66,35 @@
 - [Annual pay for nannies in the UK home counties nears £60,000](16a6ff21-8af3-4a11-8ae7-0a1c0c428ea6.md) · *ft*
 - [Richemont sales surge on booming jewellery demand](ebc04867-1411-4b1b-a71b-60b13e212658.md) · *ft*
 - [FTAV’s further reading](89e366b6-d723-488e-a48b-4ff8e8222a62.md) · *alphaville*
+- [Consensus on chancellor shifts — but I still wouldn’t bet on it](aeabcc9f-a624-45b4-b7b9-6ca36fef1738.md) · *ft*
 - [Russia accused of planning attacks on Baltic or Polish infrastructure](cf491cc6-f236-42c2-bc66-74f7d657f18f.md) · *ft*
 - [VAT is Andy Burnham’s best tool if UK public finances go off track, says OECD](3a62b3fa-1d8c-4c59-8544-17fe78bd63f0.md) · *ft*
 - [How AI is reshaping supply chains](3f773f4b-efaf-4bb4-953a-ff19863b2973.md) · *technology*
 - [ECB should hold interest rates despite oil price surge, says Bundesbank boss](3778c901-052a-4a5c-be12-f99614275c9a.md) · *ft*
 - [UK entry to EU loan scheme for Ukraine is ‘template’ for future deals, says bloc envoy](2f34515f-b534-4421-8e62-301d81086da6.md) · *ft*
 - [LA is a superb museum city — and easier to navigate than you think](4d6ddfe6-cfdc-4ea7-838c-6a6498eb8f4e.md) · *ft*
+- [A new economic order will be built piece by ad hoc piece](cadfb9b1-1d2e-456f-b721-35bc282b1664.md) · *ft*
 - [EU readies crisis team for China rare earths stand-off](94312204-47bc-4f61-b4a4-f6089ccc8e30.md) · *markets*
+- [Goldman’s Kathy Ruemmler tells Congress Epstein emails taken out of context](19120e98-d94b-4b4f-8d4e-03b0447eb235.md) · *ft*
 - [The balloon pant trend is blowing up](19c239fc-f447-41a6-8d91-cf7b7bafd529.md) · *ft*
 - [BlackRock assets rise to record $15.3tn](ea81b3ad-8154-421b-aeae-01407877f548.md) · *markets*
 - [The US just passed the biggest housing law in 36 years. Will it help?](dd52cee1-8a35-4065-a4d0-06df0d4f8613.md) · *alphaville*
 - [Brussels prepares fresh Google fines as Big Tech enforcement increases](c5a880f1-aa6a-4336-b499-3ab95cf37857.md) · *technology*
 - [Patrick Drahi’s Altice International accused of defaulting on €2bn of debt](394c33d7-43cb-448e-97da-63fcb2c02b0b.md) · *markets*
+- [The Past Pursues Us Like Detectives, Debt Collectors, Thieves — a noir tale of small-town Mexico](1a9fe09b-b56d-4b69-8b77-dedcb8d27546.md) · *ft*
 - [Top US lawmaker demands briefing from Lisa Nandy on ‘news prominence’ plan](3155371e-e6b7-4de8-bf19-dcb1af0b6f82.md) · *technology*
 - [The finishing school for fashion superstars](35e49d17-9274-4828-a814-7b3584e3986a.md) · *ft*
 - [Lucky review — Anya Taylor-Joy stars in a confident cat-and-mouse thriller](b2654b4e-7fe1-41ca-86f7-357d6e78461c.md) · *ft*
 - [The energy transition’s last mile](81d7d7a8-25fa-433d-93b4-61b8756e058f.md) · *ft*
+- [One answer to EU strategic autonomy is orbiting overhead](804a7991-8377-4748-a64c-b6f9158c7c80.md) · *ft*
 - [UK’s largest pub landlord Stonegate probed over treatment of tenants](6c4795a3-bea7-4864-86db-735310a3ef7e.md) · *ft*
 - [What Wisconsin socialists tell us about the Democratic fightback](f39b7807-0f0e-4597-b9ba-132522461d80.md) · *ft*
 - [Warren Buffett describes Bill Gates’s relationship with Epstein as ‘distasteful’](5a4ec9c3-e729-4e4b-892f-43e568402f26.md) · *ft*
+- [Volodymyr Zelenskyy sacks Ukraine’s popular defence minister](c2b9d7ff-ac32-4cea-82b2-b4dc0a64c014.md) · *ft*
 - [SpaceX bond yields rocket towards junk](3a023b95-66c3-41e1-b0ce-df752a499541.md) · *alphaville*
 - [Morgan Stanley wealth management boosted by SpaceX millionaires](fff726e3-42df-4525-bb8e-278254932a48.md) · *ft*
 - [Oil traders warn market is close to running on empty as Hormuz shuts again](6c314457-ce9a-4689-b3e1-ff637de0d6bf.md) · *markets*
+- [BrewDog co-founder James Watt makes new bid to buy back beer company](3d4fdcf4-fdb7-420a-9b13-b086939d143a.md) · *ft*
 - [The UK is forgetting the dull bit of climate change policy](27893c9a-21cb-4892-9eed-b9d549d3e813.md) · *ft*
 - [The UK finally has a blueprint for innovation — now it must act on it](06660166-3796-41c8-923c-482be3643d8b.md) · *technology*
 - [Shabana Mahmood set to be named UK chancellor by Andy Burnham](54d17925-a1d3-4bae-a1bc-a325df7577dd.md) · *ft*
@@ -101,6 +114,7 @@
 - [European industries expected to win more time to emit carbon](36f19b62-b42c-4f84-ac3c-d416f059472f.md) · *ft*
 - [Mira Murati’s Thinking Machines draws from Chinese rivals in debut AI model](ef486929-d2c2-480b-8b00-9cb98bda6acf.md) · *technology*
 - [Vote on US aid to Israel shows divide in Democratic Party](cb35e093-1f8e-4160-9597-80d54cf2eb8b.md) · *ft*
+- [US troops to get testosterone treatment to make them strong](c4c8b9e0-3149-4e0a-b585-5a5c8d2b878e.md) · *ft*
 - [Dan Ives and Trump family-linked securities group launch AI bank, because why not?](85576fd2-7c99-4bf2-b8f0-6c847da77bbc.md) · *alphaville*
 - [Athens blocks new EU sanctions on Russia to shield Greek shipping company](fe5298b6-499b-4647-984f-fdcf3917e696.md) · *markets*
 - [Todd Blanche grilled over loyalty to Donald Trump in tense confirmation hearing](f96ac6cc-6185-46e2-ad7f-3b145b45df27.md) · *ft*

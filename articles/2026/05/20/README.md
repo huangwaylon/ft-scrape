@@ -1,10 +1,11 @@
 # 2026-05-20
 
-112 articles · [May 2026](../README.md)
+117 articles · [May 2026](../README.md)
 
 - [Elon Musk loses lawsuit against Sam Altman](089dc632-4945-4769-8ae8-3740e6297673.md) · *ft*
 - [US to cut troops in Europe](d9b05d2b-7d61-4787-ba3e-f7e3c56fa2f4.md) · *ft*
 - [Letter: Austria is of course completely landlocked](a5ba5533-fd66-43b0-9ab2-0fa853ac9892.md) · *ft*
+- [Letter: Blunkett’s warning chimes with this Trump supporter](72f4ff8c-5a7c-4b30-a5ae-50412baf9dd3.md) · *ft*
 - [Letter: Leave electoral reform to parliament, not a plebiscite](8fb47a30-1841-4ec9-84aa-fa491b1426b8.md) · *ft*
 - [Letter: British Steel — the blunt truth](b68a9c25-446c-412c-bb56-036007601873.md) · *ft*
 - [Letter: Metals supply chains — why they’re really security assets](14aaca31-3a3a-434a-a552-1dab30b158a2.md) · *ft*
@@ -25,6 +26,7 @@
 - [Nvidia’s Jensen Huang bankrolls AI boom with $90bn deal spree](c6b362b8-ab6b-4723-af48-28082bdfcac2.md) · *technology*
 - [Monaco is trying to shed its shady tax-haven image](65b47656-2e44-429e-960b-89c086c1fe61.md) · *ft*
 - [For London’s best live music, go to church](cfc2c976-b8d1-4348-a0f6-aff89334ec5c.md) · *ft*
+- [Britons use overseas clinics to pick babies’ sex](9cdbc15d-fc74-45f4-82f3-81f501d81513.md) · *ft*
 - [Ask a stylist: What are the best smart summer hats?](3e43c2aa-9ca2-4172-8513-649ffde9d757.md) · *ft*
 - [The Russian-born entrepreneur shaking up European rearmament](730c8fca-2f51-49b3-9991-7b956ba443fb.md) · *ft*
 - [Nato allies press US for clarity on troop cuts in Europe](fd524192-d96c-4014-802f-bd2937469edb.md) · *ft*
@@ -60,6 +62,7 @@
 - [Transcript: AI Labs — Sam Altman may make or break OpenAI](ef571ba5-bb7a-4296-819f-4f6077884e9f.md) · *ft*
 - [Deputy UK ambassador to Washington leaves post suddenly](cd4fc295-5e45-4bf7-8081-83d31a921936.md) · *ft*
 - [Commodities powerhouse Indonesia to tighten export controls](ff05fd54-9c36-4fcd-b277-64216609b4d1.md) · *markets*
+- [Keir Starmer postpones fuel duty increase](e301a9df-2d11-49e9-9c09-ae66af1d9866.md) · *ft*
 - [Jaguar Land Rover plans to develop vehicles in US with Stellantis](96fb2964-e3c8-4a47-8fa9-a6a5543a8dda.md) · *ft*
 - [Euro stablecoin project gains backing of 37 banks](49d1dd42-2450-4f8e-bd4d-dcda5f1a6b01.md) · *markets*
 - [April CPI undershoots Bank of England expectations](d131274d-4c94-40b4-9e73-e627d04c5478.md) · *ft*
@@ -91,6 +94,7 @@
 - [Our Land — a stunning documentary about the ever more inaccessible English countryside](4789f696-5227-4df7-8796-dcf77f9c956f.md) · *ft*
 - [Celebrate your looming obsolescence with our new ‘lower-value human capital’ merch](cce204a5-76fd-4f73-be1f-5dff1582eb77.md) · *alphaville*
 - [Barney Frank, US congressman, 1940-2026](55de23a5-a7c0-4010-b028-2ae2770bf70b.md) · *ft*
+- [Germany to overhaul sprawling arms procurement agency](bc4b4715-9114-43fc-b805-89dd918e8671.md) · *ft*
 - [Blackstone’s $5bn data centre plan melds creativity and necessity](c7a38667-a59c-42ce-9c22-5222e06b1737.md) · *markets*
 - [This young soprano is the discovery of the evening in Tancredi at Rome’s Teatro dell’Opera](18754373-9749-4a53-beb3-7adcc6f45ab9.md) · *ft*
 - [UK confirms Gulf trade deal in boost for service industries](7c08f1c9-0d5f-44f4-899f-bf922005aefa.md) · *ft*
@@ -105,6 +109,7 @@
 - [US charges Cuba’s former president Raúl Castro with murder](5e5e7ec7-247c-40f0-a5b4-c60893785496.md) · *ft*
 - [Many Fed officials called for central bank to drop rate-cut signal in April](f3479045-f853-4ddf-b79f-a4ce7ee70bd3.md) · *ft*
 - [Former Austrian intelligence official is convicted of spying for Russia](2e5c3f99-47f3-432b-b30c-7ae7800a1909.md) · *ft*
+- [Ben-Gvir condemned in Israel after video of European activists provokes outrage](a3658698-2381-4e8c-94d2-f71dabb836ba.md) · *ft*
 - [Minutes reveal more hawkishness than previously thought at Fed’s April meeting](4af468f5-66f7-4fa9-a030-749087000229.md) · *ft*
 - [Nvidia fails to dazzle investors despite lifting dividends](a7aa26d1-1bad-407f-8bff-4ae491cb8ce0.md) · *technology*
 - [Elon Musk’s SpaceX sets out plans for biggest IPO in history](c9713173-6bf4-4406-8152-ae010898ac75.md) · *markets*

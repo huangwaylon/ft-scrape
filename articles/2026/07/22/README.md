@@ -1,6 +1,6 @@
 # 2026-07-22
 
-105 articles · [July 2026](../README.md)
+108 articles · [July 2026](../README.md)
 
 - [Letter: Pension surplus could be a boon for government](dbe5dc76-b8e4-471c-be24-c7a71180a18e.md) · *ft*
 - [OpenAI admits AI ‘agent’ caused major cyber breach by itself](9db74b25-45ad-4187-b4d7-0e4d414fe41c.md) · *technology*
@@ -9,6 +9,7 @@
 - [Letter: Heatwaves highlight need for resilient infrastructure](7f8e1c6c-89ea-4bb0-a9a1-d5c9732def46.md) · *ft*
 - [Letter: Britain faces a prisoner’s dilemma on ties with EU](421e904c-1fe1-4375-ad37-96dc26e2eebc.md) · *ft*
 - [Letter: Recent supply-chain shocks will reverberate for decades](5bae81cb-3590-48ea-9475-dcfdede27c24.md) · *gillian-tett*
+- [Donald Trump plans 100% tariffs on generic drugs in 2028](86e0c0df-8280-4224-8db2-81a662164554.md) · *ft*
 - [Investors fear Japanese bond bets risk becoming new ‘widow-maker trade’](7143bee9-07fc-45ab-99c9-00ae2559e724.md) · *markets*
 - [US will cut aluminium tariffs to boost defence supply chain](a9bd2bbb-2d6f-4222-98d3-361c3644cf2c.md) · *markets*
 - [‘Litany of failures’ behind Hong Kong’s worst tragedy in decades](b0dc64fa-3638-4b38-ad04-778d8e73bdf7.md) · *ft*
@@ -44,6 +45,7 @@
 - [Nike to reduce online distribution channels in China sales overhaul](ef315163-e559-473d-8567-a79744246a89.md) · *ft*
 - [Is AI productivity growth in the room with us right now?](3fcda833-80d2-4e13-86f4-29b479b79adf.md) · *alphaville*
 - [Why the EU faces a Russian oil vs LNG sanctions stand-off](05f08fff-f325-4310-91ac-d64ab12eca3d.md) · *markets*
+- [Transcript: The trader who made $100mn from the 1929 crash — only to lose it all](08045d4e-0c3d-4806-88cd-23d3b6b6ff5c.md) · *ft*
 - [FTAV’s further reading](a571086a-04cc-4dc6-a595-13af67af2ea7.md) · *alphaville*
 - [Warsh’s balance sheet consultants](ee2a0a8e-3698-4fdf-9616-807dcdc8ae12.md) · *unhedged*
 - [UK inflation falls more than expected to 2.6% in June](62c39102-c288-4041-911f-8f2ba74fc451.md) · *ft*
@@ -52,6 +54,7 @@
 - [Donald Trump’s Board of Peace to set up Gaza ‘pilot’ city](2b6bd490-838e-490c-9d43-2f5758936a1b.md) · *ft*
 - [June’s encouraging inflation will be discounted by Bank of England](5894ac4c-4480-4ab5-a8ea-8d3c7e244cb9.md) · *ft*
 - [Andy Burnham launches £2 cap on bus fares in latest cost of living intervention](d8c377d5-630c-46de-8348-b08affa7d013.md) · *ft*
+- [Wetherspoons issues fourth profit warning this year](9ffbd5c5-e5b2-431c-aadd-fa3d1c45898f.md) · *ft*
 - [Lloyd’s of London says ex-CEO failed to disclose ‘close’ relationship with employee](9cafc59d-d1f8-42d9-8100-c6dcb61250ee.md) · *ft*
 - [Cutting VAT from energy bills is a painkiller, not a cure](31f4f7f3-8c35-42af-8898-1dd988e74fc6.md) · *ft*
 - [Segro board signals it would back £14bn takeover after battle with US bidder](ee030fed-d006-48d3-bc71-da452ce4069e.md) · *ft*

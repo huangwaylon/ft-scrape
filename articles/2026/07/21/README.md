@@ -1,6 +1,6 @@
 # 2026-07-21
 
-126 articles · [July 2026](../README.md)
+133 articles · [July 2026](../README.md)
 
 - [Letter: AI can lend a hand, but it will struggle to replace one](0464934b-090e-4b3b-b2dc-f83ffd7456be.md) · *ft*
 - [Letter: ‘Buy now, pay later’ rules risk punishing consumers](e0a826e3-6b39-4b83-8451-4561f0d9a1de.md) · *ft*
@@ -19,12 +19,14 @@
 - [Biotech deals surge to record as fear of missing out grips Big Pharma](3778ec84-778f-4983-8ad9-85e7dbb5698d.md) · *ft*
 - [What do we do when the household appliances start chatting among themselves?](716d0651-6f1f-4215-9d98-96a5047539cd.md) · *technology*
 - [‘A wild west’: how one Swiss company aims to tame the botox boom](fe63e973-b720-4c9c-bbee-8a91290f1872.md) · *ft*
+- [Trash! — a garbageman’s surprising look back on a life of grime](40215d97-d50a-460b-b8c1-183d551aeea8.md) · *ft*
 - [AI is becoming a geopolitical weapon, warns EU digital chief](ccaf6c42-f94b-4afc-a063-7243b4fb78ed.md) · *technology*
 - [The factory on the front line of Europe’s economic battle with China](dcc76c2a-b463-4c9d-830b-58044b9967ea.md) · *ft*
 - [Gary Stevenson may have been Citi’s most profitable trader… in developed market foreign exchange](5c48b680-daf6-40d2-9522-ad997eb07b63.md) · *alphaville*
 - [Investors bet on AI drug discovery despite approval gap](d75ca6b2-46f5-4343-a364-21a4440f5197.md) · *technology*
 - [The fall of America’s farm superpower](8aa89209-dc0b-4678-9b6a-01029398b304.md) · *markets*
 - [Wear in the World: the hand-painted hats that madrileñas won’t holiday without](32caed4d-c6a6-43d8-aca8-bac7061678e8.md) · *ft*
+- [The Gulf nation that became Iran’s softest target](341d3e1b-f619-486d-9fd3-79d1906d9283.md) · *ft*
 - [China weighs tighter export controls on AI models and chips](6049a031-9e9b-464c-97bb-414da04d5a6a.md) · *technology*
 - [Pointers for Burnham on what Britain really wants](c2b74307-569b-448b-a1e6-c73b64d7c90b.md) · *ft*
 - [The five fiscal challenges facing John Healey](c84bb208-127f-4d29-9f1a-a137ec3ba8d2.md) · *ft*
@@ -53,16 +55,20 @@
 - [As it happened: Burnham backs away from income tax changes in second day as PM](63faac30-1b1b-40c3-ac1a-cf85732e7f6a.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](69e22e2e-9547-4afc-a05c-b5b9243b3cab.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](6e14f2a5-7de2-4514-95df-73fb78e1ef97.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](73ae32df-f254-4826-9e17-fb059b0ae5a5.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](7700d94a-d204-439a-92c8-027f67320b73.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](78302fd2-ed81-42d5-9fc8-bf55fcf04b45.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](78427e09-00ac-4290-9ead-6d939f606f8c.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](7881a243-b0d3-490e-b50b-2df77098cee8.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](927bc747-0445-48f6-944f-8e8289b54de5.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](93ba37e1-092e-4bdc-97e3-c083baa7a6a9.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](9a0ea823-cc63-43e3-a3d1-c184345e153e.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](9ebc34b4-661d-43a0-8f13-50019b07f557.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](a019d2bc-bf78-48a3-b971-4384006f27ca.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](b17eceb5-cdc7-4ef0-9892-e05aa9dfe9f7.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](b61d37a9-b2fa-4aff-b228-b43543578c4f.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](b7f5f976-add5-4da3-b03a-84833c9911e2.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](be5585f4-11ca-4871-afa1-383fa4e5369d.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](cf267bfe-c465-47c9-a8a9-83f3ea9def80.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](d250cb28-ce71-4e96-b55e-de93015f7ad6.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](e120a308-a5c1-4a27-bcde-ff908ef9831f.md) · *ft*
@@ -123,6 +129,7 @@
 - [Transcript: The forecast for prediction markets](87840de2-cce7-4dcb-8fcd-0ca6b1ef68b4.md) · *ft*
 - [US Treasury sends warning to hedge funds over ‘tax alpha’ strategies](79d588f8-13fa-4a12-8326-bf9250755de9.md) · *ft*
 - [Meta’s unwinding of Manus shows even forced deals have merits](bdd09ed8-368c-4264-ac9f-936044a10213.md) · *lex*
+- [FirstFT: Where is Venezuela’s oil money?](181b5cb9-1d9d-42e8-8036-67c98bf3cd80.md) · *martin-wolf*
 - [Donald Trump reinstates direct US flights to Lebanon after meeting Joseph Aoun](dafd2342-4322-46bd-9837-73abff063989.md) · *ft*
 - [FT Crossword: Number 18,432](3c67fdfe-6ca9-41d4-b3e4-d4052e8513f4.md) · *ft*
 - [MPs call on Burnham to extend employer tax break for under-25s](79e78631-50ef-4149-9054-b67325465eb6.md) · *ft*

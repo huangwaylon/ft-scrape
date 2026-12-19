@@ -1,8 +1,9 @@
 # 2026-05-12
 
-147 articles · [May 2026](../README.md)
+149 articles · [May 2026](../README.md)
 
 - [Correction: proceeds from IPO](8501d56e-4166-41a3-bff9-04b6998bea97.md) · *ft*
+- [Correction: election results](87a05ad4-4969-4e51-8d95-f3336fecc053.md) · *ft*
 - [Letter: The unhappy historical parallels of UK pension law](f40982fc-2048-4e26-a2d9-a22757b259a3.md) · *ft*
 - [Letter: Simple pleasures of reading in the bath](05acfcd3-1a42-413d-ad27-f6b1e5e97cf1.md) · *ft*
 - [Letter: Australia’s masticating marsupials and the SFO](e622a887-919b-4890-877f-a7d230266a00.md) · *ft*
@@ -110,6 +111,7 @@
 - [Alive With Ghosts review — Chris Potter’s thrilling new album inspired by abolitionist John Brown](7f91c307-edd8-4d7b-9d3c-42a1fbe55f29.md) · *ft*
 - [Where do garden designers buy their plants?](ac6cb6b6-92ac-46e8-b7a1-1ea958727678.md) · *ft*
 - [Can Europe ‘seize the opportunity’ in nuclear fusion?](2b1b041f-644f-437c-a770-e29026d039db.md) · *ft*
+- [Krapp’s Last Tape theatre review — Gary Oldman mesmerises, and Godot finally arrives](1c26c45b-18a2-47b4-85cd-2523289d82ab.md) · *ft*
 - [Why Americans dread AI](637f5664-44eb-4527-8369-9eec320cfdf0.md) · *technology*
 - [Don’t mess with central bank independence](46d8fac2-a90d-45d8-9a64-bc2483cf5963.md) · *ft*
 - [Delivery Hero chief to step down amid activist pressure](7353c6f8-3569-40b2-9cc5-020a06b92788.md) · *technology*

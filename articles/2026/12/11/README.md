@@ -1,21 +1,28 @@
 # 2026-12-11
 
-35 articles · [December 2026](../README.md)
+54 articles · [December 2026](../README.md)
 
+- [UK signs clinical trial deal with weight-loss drugmaker Novo](f8f0dd0f-143e-4531-93c0-d6f49ef8895b.md) · *ft*
+- [Letter: What an odd time to scrap paper share certificates](1cd23c3d-5061-4a29-8e47-e1c7dc9b03ab.md) · *ft*
+- [Letter: The NHS continuity of care philosophy is catching](d17456d9-3132-44a8-847d-7d86c1be8c98.md) · *ft*
 - [Europe seeks to halt global US controls on AI hardware](a7889d28-94bf-4cbd-a622-0c0516730ba8.md) · *technology*
 - [US stocks recover after sell-off](57c5e95a-0384-40ea-962c-c82fb2480faf.md) · *markets*
 - [Air show marks ‘graduation party’ for China’s weapons technology](91387004-3f3c-4fff-a47c-ee1016910b9d.md) · *technology*
 - [Keeping Europe steady. With Christine Lagarde](4b06cca3-2fb4-48fd-9695-a63340f428ec.md) · *martin-wolf*
 - [Digital ‘twins’ and in-house hardware: law firms jostle in AI arms race](e0301d99-21ad-4fbd-9a9a-59607b737c3c.md) · *technology*
 - [The fundamental case for European equities](0eca480f-918d-4ba4-bbf2-b80b2b6b0bab.md) · *markets*
+- [Face to face with an orca in Norway’s Arctic north](14c3e29e-8e42-4e1a-a525-dbb4da05956c.md) · *ft*
 - [Emerging markets aren’t what you think](961e70ee-49ee-44bf-9d5c-062046b17938.md) · *markets*
 - [Investors aren’t buying the AI-adjacent M&A boom](847bf540-6066-4970-a1ce-6e5ccb2ce775.md) · *lex*
 - [Teesworks scheme ‘has driven investors away’, government figures say](f676b405-99aa-4354-b348-d6fca98fea2e.md) · *technology*
+- [Can Benjamin Netanyahu make a comeback?](ca9240ef-d205-48e5-8bbe-20f8b644e54b.md) · *ft*
 - [Trump’s fight for cultural capital in his new Gilded Age](f961dfb0-2e86-44e8-af3a-5d3ea2621481.md) · *gillian-tett*
 - [Rice prices surge as extreme weather hits global harvests](8d503533-b538-4b8b-80dd-292a5f6b0872.md) · *markets*
+- [Jamie Dimon’s love-hate relationship with the UK](35018236-a5ba-42f9-9270-79ee7103c77e.md) · *ft*
 - [UK seeks Trump’s support for ‘embedded’ AI oversight](90999f44-d001-4975-9561-ded00c2f49b7.md) · *technology*
 - [South African envoy pitches metals deal in bid for invitation to Trump’s G20](3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70.md) · *markets*
 - [Low tide approaches for indebted AI builders](691b8278-63bc-494b-94fd-1854e84d4357.md) · *lex*
+- [Ireland rules out delay to household carbon levy in crunch EU climate talks](86dba152-7fc5-4577-b611-1fa641bcbe12.md) · *ft*
 - [Majority of proposed data centres in Texas do not have customers](e6e26762-735b-4501-adae-aa2a164eb914.md) · *technology*
 - [Ending the Fed in favour of AI is a bad idea](3f6a12a1-57e4-4fa7-8a0b-87140d2d752f.md) · *technology*
 - [FTAV’s further reading](29e9e4a7-ff94-4451-8c44-42ab561c7e71.md) · *alphaville*
@@ -24,16 +31,28 @@
 - [Chinese lab restricts AI model after unexpected strength in cryptography](da2dd63d-b656-4a22-80c3-26290bfcb209.md) · *technology*
 - [Scott Bessent’s market interventions fade as investors bet against ‘the house’](067c9b3f-f836-4c78-aaa9-69535b3f3ada.md) · *markets*
 - [FTAV’s Friday charts quiz](a3369cf2-01cd-4e26-a6bb-732fee9612cb.md) · *alphaville*
+- [Mini Crossword Number 139](7a701892-1cbb-4a2f-8a2b-036db38ef086.md) · *ft*
 - [UK chip entrepreneur behind Graphcore launches new venture](e0a6405f-105a-43d4-bb88-d8de8ac66708.md) · *technology*
 - [Oil tumbles to four-month low over Iran peace hopes](ae1d8740-dca7-4230-ab81-7c242f0e7018.md) · *markets*
+- [Britain and Europe need grand strategy, not micromanagement](4699ae25-97a9-4f8f-b582-9b5a16e786a6.md) · *ft*
 - [Cyber attack at Hargreaves Lansdown prompts rivals to check their security](713de8f0-443f-4135-9011-4afb61b9f221.md) · *technology*
 - [Amazon’s new climate target raises some odd questions](428f9fe5-a88e-4de8-9e7d-25461ba809a3.md) · *technology*
+- [FT Weekend Quiz: Loch Lomond, Darth Vader and Zara Larsson](e4859fe9-eb97-4df5-9665-3cb797ed4bec.md) · *ft*
+- [Democrats are flirting with competence](27e40d1b-0dab-4426-a410-e7e925d4fa37.md) · *ft*
 - [UK accounting regulator probes BDO’s audit of Man City](eec53678-c9f3-48f5-af67-23650be14273.md) · *markets*
+- [HMRC email blunder reveals higher interest write-off policy](1b374d81-8985-4cdf-86d8-bd8e6a38ad20.md) · *ft*
 - [Brazil backs ‘big tech tax’, inflaming US tensions](0a6c7a91-a0ea-4120-be26-2bec58f26ca6.md) · *technology*
 - [‘High-value’ Hargreaves Lansdown customers at risk of scams](fe7358fe-2bf6-4a9b-9550-ece34196db6c.md) · *markets*
 - [Social media platforms should pay for polluting childhood](aedaf384-124c-4232-a5ea-b8a8fbe7f016.md) · *technology*
 - [Dude, where’s my Santa rally?](37fd131b-aa5e-4ce3-923a-0e01fcc0209d.md) · *markets*
+- [High Court throws out brain injury claims against rugby’s governing bodies](6175550d-65fc-427b-93af-42bb201bbf5c.md) · *ft*
+- [Sanae Takaichi to lift Japan’s defence spending to $411bn over five years](92967c79-d501-4175-9197-a966b58cfc65.md) · *ft*
+- [The Rise and Fall of Little Voice review — poignant truths beneath knockabout comedy](d1e5f8f4-3dee-48d8-b578-99ce34927b66.md) · *ft*
+- [Lonesome dove](425d9200-943d-491e-8b6e-c7b38194a3c3.md) · *ft*
+- [John Healey vows to watch UK fuel retailers ‘like a hawk’](fba8c5b7-1444-4304-bedf-9041e8dc33be.md) · *ft*
 - [Space is becoming the next battlefield](8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad.md) · *ft-view*
 - [Rival buyers circle Melrose as investors hit out at £8.8bn deal](3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e.md) · *markets*
+- [Andy Burnham reveals a total of 54 Man City-linked events](ca332314-b4ac-43e4-a7c3-9396f721afa4.md) · *ft*
 - [Ryanair, Jet2 and Wizz Air suffer data breaches](48ce1d2e-c967-474a-b156-be59fdbd7565.md) · *technology*
+- [Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors](54720cdf-2a70-46a3-83da-c722651d56f6.md) · *ft*
 - [Cyber security stocks soar as AI fears mount](0a31936f-c3c5-4fac-a9b6-06970fa717f7.md) · *technology*

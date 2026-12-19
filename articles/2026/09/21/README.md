@@ -1,28 +1,36 @@
 # 2026-09-21
 
-65 articles · [September 2026](../README.md)
+79 articles · [September 2026](../README.md)
 
 - [Letter: Another benefit of homegrown companies](3d6a430c-5df9-4dcf-9ab9-2014ba546b82.md) · *ft*
 - [Letter: Why Brazil has such a beef with EU import bans](5dbd2ddc-eabc-41f2-8864-b02a411c806a.md) · *ft*
+- [Letter: Global economy needs a functioning, healthy ocean](a75c4fdb-ddcb-42e6-a944-8147edcc80f4.md) · *ft*
 - [Letter: Irish golf links — a legal snail’s trail for Trump foes?](0c7d82c5-9dcb-4299-a526-64613dffa427.md) · *ft*
 - [Letter: Science fiction becomes climate change reality](f17b105a-e3e0-4b95-a14a-b0df24f224e8.md) · *ft*
 - [Letter: Navigating without GPS? I did exactly that in the navy](51a3caef-6f47-4bd2-9a1e-8d5a9017ffc2.md) · *ft*
 - [Letter: Warsh accedes to the inevitable in raising rates](ed5337fa-d98d-4f93-84fc-f71cb280f438.md) · *ft*
 - [Scott Bessent hails US-China AI dialogue ahead of Trump-Xi meeting](d29d769e-039c-4d11-9152-e63ccd397b32.md) · *technology*
+- [Is this Indonesia’s next president?](0e4ab05c-93f9-400f-bf42-22074c184ee7.md) · *ft*
 - [Nik Storonsky’s plan for Revolut: a global bank with ‘effectively zero risk’](df52a49a-ab6a-4997-a609-169e830a26fa.md) · *markets*
 - [Investors need to know you are ahead in the race to destroy humanity](780c0432-22ea-48a6-9346-4f3f3687ac1c.md) · *technology*
+- [Germany’s Merz vows to stay despite ‘disaster’](ac00f93b-4554-419b-bd30-9ca2316d8c2c.md) · *ft*
 - [Where do the A-list eat now?](70751e2a-8af8-4eaf-b94a-d18ccd932a60.md) · *ft*
 - [Grant Thornton boss defends private equity ownership](3ce6132f-d2c0-4bdd-b995-628aa2da25d2.md) · *markets*
 - [Fed and BoE step up scrutiny of bank exposure to trading firms after Jane Street loss](f1d9d398-0666-44cf-96f4-390e6c3f5173.md) · *markets*
+- [Western companies lag China in sodium battery race](0e4814df-e102-4874-97d6-f2b0ffaeda6a.md) · *ft*
+- [Lobbyists move to Manchester for closer access to Number 10 North](5997a562-f343-4699-abd4-b86d4493d259.md) · *ft*
 - [Lex in depth: Anthropic at $2tn isn’t far-fetched](01a7b883-452c-4902-b40e-e3957de5d89e.md) · *technology*
 - [The Strangers by Naomi Alderman — the monsters in the garden](b1da7a99-bb1d-4ccd-bac8-12c3a2ca48ba.md) · *ft*
 - [The cartel civil war tearing apart a Mexican state](f2dca0b0-6387-4022-8dba-dc8015823dfe.md) · *ft*
 - [Why the world’s hottest stock market is a national liability](6f0ceb7d-597d-4c83-ac8b-0fe7c8bd74f9.md) · *markets*
 - [Fuel subsidies weigh on public finances as energy crisis deepens](2cf96368-8f17-4b5d-88e0-9c5e4058ffe4.md) · *markets*
+- [Europe must not cut US arms ties, warns defence boss](f88b1f1b-d00b-4aae-8ad6-de1302755333.md) · *ft*
 - [AI in finance must be policed differently](fdb3a153-4b10-4ac0-987a-c4e0b02a5b3a.md) · *markets*
 - [Carlyle’s stalled Lukoil deal leaves refineries idle in tight market](708699ba-442b-46a2-9de7-805fb3ddaf24.md) · *markets*
 - [Volkswagen ejected from European blue-chip index in blow to crisis-hit carmaker](188611f3-2536-4bed-a2c0-bbc074e6f783.md) · *markets*
+- [Transcript: Germany’s Merz vows to stay despite ‘disaster’](60d63d13-82c8-481c-aece-99c297ebd668.md) · *ft*
 - [Octopus still won’t give investors their money back](13cb8980-e8fa-4848-953f-8aa6e98ca219.md) · *alphaville*
+- [How money moved across Mark Walter’s empire](6303730d-5889-413f-8fdb-3e3b8e7657b2.md) · *ft*
 - [Vienna and Rome spearhead red tape bonfire to boost EU competitiveness](9bb5f4e4-0dc5-4e89-98d5-14e9a4c4dd91.md) · *ft*
 - [Pakistan arrests Imran Khan’s sisters ahead of planned protests](25b425db-9675-41f4-8fc2-f4ebe2287443.md) · *ft*
 - [Nepotism at Berkshire](9f3fd7bc-ca51-4401-8f63-b6b25e88621f.md) · *unhedged*
@@ -35,7 +43,9 @@
 - [Meta leads tech rally as oil prices fall](18f9e0ac-b7d9-4648-803f-3e894990c626.md) · *markets*
 - [Digital euro makes debut in wholesale financial markets](9f57e612-1068-43ab-889a-febad1602c4a.md) · *markets*
 - [How TikTok creators are cashing in on the Lindsay Clancy murder trial](1053717b-be89-4044-bf43-59603247dd3f.md) · *technology*
+- [How Martan made old bedsheets look chic](40dcfe0c-50fb-4613-93d8-52d9089e526c.md) · *ft*
 - [Donald Trump presses Volodymyr Zelenskyy to stop hitting Russian refineries](adb80fa3-b54a-4b3d-8ed2-0ebe55a5e05e.md) · *markets*
+- [Chess: Carlsen picks Sindarov as next world champion](4f4ca26d-4c20-4f90-bd1f-83e8e7a61d39.md) · *ft*
 - [CNN, MS Now and Politico to sue Trump administration over White House ban](63140a82-8af6-4af8-90bd-0325c5724e74.md) · *ft*
 - [Meta gives union access to recruit UK staff for first time](f9ddd64e-1656-4a15-a67a-f68087cefa79.md) · *technology*
 - [Saudi wealth fund presses LIV Golf’s saviour to prove its commitment to tour](b0125efa-396b-4650-be90-a8a5a7fc51e6.md) · *markets*
@@ -52,7 +62,9 @@
 - [Ingestible battery offers potential relief for stomach conditions](e705f3f0-bc66-4251-bede-e9c63318c2a5.md) · *ft*
 - [Spanish PM’s wife to stand trial over corruption charges](2f8ea519-9e2e-4ab2-9061-18729503ff24.md) · *ft*
 - [Federal Reserve will need to be ‘aggressive’ on inflation, says top official](e173bec6-352b-4b51-b3a4-382a9229bc86.md) · *technology*
+- [Paramount reaches settlement to clear path for $110bn Warner Bros deal](0bfc882f-fe1b-40cb-a356-162e833f2008.md) · *ft*
 - [Changing leader is not the panacea many Lib Dems think it is](f3092492-9e70-4987-a359-22e31f93b77b.md) · *ft*
+- [Ferrexpo investors back fundraising to rescue stricken miner](93ab4bcc-753e-49de-b7ca-639c5a8293a1.md) · *ft*
 - [Youth review — Sharon Horgan’s sex comedy about life at 50 digs for deeper meaning](c6850b2e-b92f-4cc1-9c06-76bf1860c97e.md) · *ft*
 - [US data centres ‘are short six NYCs of electricity’](f29de45a-3d32-4d9f-90cd-615f7466c1de.md) · *alphaville*
 - [Novo’s prospects beyond weight-loss drugs look surprisingly lean](c586a8c2-4772-4a90-85a5-5ca879a32442.md) · *lex*
@@ -60,10 +72,12 @@
 - [Merz’s last chance to reform Germany](f0b37ddf-3a4f-4631-b664-887b0cdd281c.md) · *ft-view*
 - [‘Stop the bleeding’: top Republicans tell Donald Trump to ban US diesel exports ahead of midterms](319c7b67-b585-407e-a0da-6e23b1612180.md) · *markets*
 - [Kremlin-backed forgery scheme moved $6.9bn through global banks](3848a4ad-1426-4352-ba86-ef1279c4ffd1.md) · *markets*
+- [School sociology class: Everyone loves apprenticeships. So why can’t Britain create more of them?](0a769c4b-e6ac-46d3-846d-d008e871ae03.md) · *ft*
 - [World’s biggest derivatives exchange finally set for $46bn market debut](23da023b-8be8-433d-9b11-49bc825076c9.md) · *markets*
 - [France calls on EU to take immediate action to lower energy prices](07c05f00-5c05-4b6d-837b-17118b266ecd.md) · *markets*
 - [Burnham to call for global effort to control threats posed by AI](697c5196-3aa4-4c59-bad9-a455bcc1858f.md) · *technology*
 - [FirstFT: How a Kremlin-backed forgery scheme fooled global banks](b77f3320-6ff0-4be6-a480-a755c754f7d8.md) · *ft*
 - [FT Crossword: Number 18,486](8336886b-9d02-4817-a49d-5130c8038d55.md) · *ft*
 - [UK workers to receive two weeks of unpaid leave for bereavement](5fe15334-a5b8-49c5-aa89-935ad68a8749.md) · *ft*
+- [Donald Trump and Zohran Mamdani strike friendly tone in New York City housing talks](68d4f774-fbcb-48b3-9cd2-00b281d1beb6.md) · *ft*
 - [SoftBank’s $50bn data centre group slows IPO](4a80f076-d1bb-4492-a854-0833d981d5f4.md) · *markets*

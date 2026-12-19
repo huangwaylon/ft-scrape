@@ -1,11 +1,12 @@
 # 2026-07-18
 
-56 articles · [July 2026](../README.md)
+60 articles · [July 2026](../README.md)
 
 - [Correction: SpaceX](4f48b02d-886c-4736-8c6a-ce855ae69ce2.md) · *ft*
 - [Letter: Regional powers are key to apprenticeships](247ffe34-3f09-420b-81e9-00da3cb33e8a.md) · *ft*
 - [Letter: Don’t conflate two visions of American nationalism](e779719f-4393-48f8-b0a2-335741ebc1aa.md) · *ft*
 - [Letter: Reader’s digest](af8cad02-3cc2-4413-adb0-f46068e01c2b.md) · *ft*
+- [Letter: Trust is the ultimate wealth management tool](760ea797-1a6b-46de-a39e-1452fd3c30fa.md) · *ft*
 - [Letter: AI will not save us from bureaucracy](67c6ff50-1ab2-41e6-9be6-0df497bc1583.md) · *gillian-tett*
 - [Letter: A timely reminder that money is also for living](c4ec6bd0-19fd-490d-8e40-71625ff17a4b.md) · *ft*
 - [Letter: Parallels between Trump and the myth of Phaethon](5042591a-9e83-47be-82ab-7db6225874f0.md) · *ft*
@@ -31,6 +32,7 @@
 - [‘Gullible and ridiculous’: Dave Eggers on why no one will read AI novels](1c833e7b-3cba-4b87-8b45-33d6c2bd468e.md) · *technology*
 - [In one-child China, she thrived. The unravelling came later](17cce22b-a592-4cbc-9ae7-eb6fce031158.md) · *ft*
 - [How Ana Mendieta made land art her own](7ea82d29-a4f0-47cd-9825-f74ba79db7bb.md) · *ft*
+- [Eben Sadie: ‘Culture, not science, makes wine’](0d9316e0-b120-49ed-9388-3c154ba2bd65.md) · *ft*
 - [How to fix the housing crisis](8c910a8f-2b8b-4234-918a-2022bdc01889.md) · *ft*
 - [Ageism: the silent but deadly threat to your retirement](b4bc3868-7684-4b36-a0e0-a5bf2b606162.md) · *technology*
 - [Exit, pursued by a capybara](a7ed9e40-421d-4bd8-9e7b-885e029e182a.md) · *ft*
@@ -44,6 +46,7 @@
 - [Asia AI bets power record equities run for Wall Street banks](2dc8d54c-89b7-4e57-bd43-084d9edf01a4.md) · *equities*
 - [Your odyssey to see ‘The Odyssey’ matters](4e809577-0133-4eae-b897-082b2026270c.md) · *ft*
 - [The London IPO market isn’t as bad as it looks](0ac9aa5c-2807-49fc-9d7d-679b27cf3337.md) · *equities*
+- [Britain’s system for avoiding electricity blackouts faces scrutiny](047f943b-e46b-455e-8f8e-bef1b9c97708.md) · *ft*
 - [Transcript: The Bethlehem Project — American identity after 250 years](874b911a-22aa-408b-ac92-af84e573e6d1.md) · *ft*
 - [Is the hyper-commercial World Cup here to stay?](ca88a40b-0f24-42bb-863c-fbfe80d49cf8.md) · *ft*
 - [German army looks to Ukraine for battlefield lessons](205c4f2c-53fc-4e30-90a7-4bf3eeb0fdeb.md) · *ft*
@@ -52,6 +55,7 @@
 - [The tranquil spot in rural Ireland accused of fuelling Russia’s war](648094ed-1d1b-4c09-a039-fad5301ad690.md) · *ft*
 - [Zelenskyy considers sacking commander-in-chief as protests swell](1b34caa6-d909-4df8-a90f-b928f2199261.md) · *ft*
 - [Traders are increasingly betting against SpaceX just weeks after IPO](2b96703d-440b-46db-8d86-9fff9ecc59d5.md) · *equities*
+- [US strikes Iran after American troops killed in Jordan](e8e8adc5-7c56-45a8-99fc-bb5acfda263e.md) · *ft*
 - [Law firms brace for second fight with Donald Trump over capitulation deals](44a3698f-6481-4e83-a50d-7db109768ea1.md) · *ft*
 - [Telecom Italia backs Poste Italiane takeover bid](b93e063a-aba7-4dcd-9e3e-f57cab54d0f6.md) · *ft*
 - [Surrogacy controversy sparks resignation of Merz’s parliamentary leader](784a7d34-e005-4266-8bd4-82f26298b3e4.md) · *ft*

@@ -1,15 +1,21 @@
 # 2026-12-08
 
-43 articles · [December 2026](../README.md)
+62 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,552](62d8316b-021e-4080-8f68-15ff62bd8917.md) · *ft*
 - [US state department hack shuts down payment system](381f2744-0869-4a33-9f81-0eb82ed26235.md) · *technology*
+- [Correction: AI-generated growth](4c94c61e-4e45-4c95-9bfe-6895edb6f9d7.md) · *ft*
+- [Letter: A proposal that complements Burnham’s Manchester compact](1c2d5a9b-f3e7-438f-b7c1-9b6b9a1cc0b9.md) · *ft*
 - [Nvidia legal chief distances himself from customer vetting over smuggling](6be18d8a-aa05-40f9-9189-b0620d50e2af.md) · *technology*
 - [Chinese chip smugglers look to Europe](ee3919a8-f814-4628-9fb5-b79d3eef8852.md) · *equities*
 - [Big Law spends big on developing its own technology](8412696e-559e-4c18-b850-a0eb93bc7d1a.md) · *technology*
+- [Dealmakers clinch biotech bids with milestone agreements](ab0ebc75-b757-4c97-9fc8-5fdf5e1249ff.md) · *ft*
+- [Companies find novel ways to use bankruptcy protection](20d01eb0-2a39-4631-a711-8be449c92342.md) · *ft*
 - [US law firms warm to private equity suitors](d427fb68-c265-4564-b36c-28ac68f18351.md) · *markets*
 - [Demand for US data centre energy fuels legal work](4065e1bf-9a55-4370-a3b1-74a0191481a9.md) · *technology*
 - [Lawyers rewrite the rules for widening private assets sales in US](8d9ef2b6-4679-42f3-952a-d75e067d95d2.md) · *markets*
 - [Investment-grade inflation](d01b989c-c6d6-4597-bb6e-4486629576e7.md) · *markets*
+- [Intrapreneurs: thinkers who turn ideas into action](c491599c-bdc6-4607-9291-649d770ca268.md) · *ft*
 - [In-house teams: case studies](b6ef9f1b-1162-4a7c-8a30-33bff71455c7.md) · *technology*
 - [Legal practitioners: Texas, SpaceX and the future shape of legal work](3c4cbd97-44bf-45c8-a373-07567b3999b1.md) · *technology*
 - [Business of law: case studies](40eaf444-b401-4868-bc3f-8422bed90bfc.md) · *technology*
@@ -19,29 +25,42 @@
 - [Cinven explores stake sale to bolster planned fundraising](115887a4-a1e3-4c51-85ec-00bd0d1b150a.md) · *markets*
 - [The book industry is riven with Pangram angst](9fdd10ca-c93a-4065-829b-ee0460829aaa.md) · *technology*
 - [Caribbean island ‘ignored’ critical report on law enabling libertarian enclave](001e823a-d7a9-4aa7-a57a-1a04679fb9f9.md) · *markets*
+- [Practice of law: case studies](a8edfb3c-68ec-4f33-8f73-94ab2bbf256c.md) · *ft*
 - [Europe’s corporate borrowers are leaning back into leverage](015d06d2-d185-48b6-8678-7bae8c433eef.md) · *lex*
+- [Elon Musk’s $3.6tn merger maths collapses](36fc136a-ca82-4311-8d62-460aac911a27.md) · *ft*
 - [M&S to boost non-executive pay to help directors buy more shares](9076931b-263b-48d6-9778-e56b5c2f59a9.md) · *markets*
 - [FTAV’s further reading](be4f4c78-1991-4c28-9b67-b8c09df1d9f1.md) · *alphaville*
 - [Gold, the anti-robot trade?](6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd.md) · *unhedged*
 - [New York Times sues SpaceX over alleged Grok copyright breaches](c31f2ba0-5393-438f-9da2-4ce188b22548.md) · *technology*
+- [Chinese premier to visit UK as Burnham seeks to rebuild ties](fae95acd-2764-4342-b5bb-32ee9afa26ea.md) · *ft*
 - [US stock rebound fizzles as Nvidia falls further](50dc4c18-37f0-4edd-8f92-aa1c8bceb2be.md) · *markets*
 - [Bank of Korea head defends raising rates in face of AI boom](2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f.md) · *martin-wolf*
+- [Pay growth supports Bank of Japan’s quarterly tightening schedule](909a9889-d61d-4c30-9fb2-4166d5eea83a.md) · *ft*
 - [Alphaville LLC releases its 2027 Outlook](f27f4db9-2e28-4cd5-ac78-ee364b0d7e69.md) · *markets*
 - [AI poses a greater jobs threat to women](957b24d6-8271-445c-be50-5189c65182af.md) · *technology*
 - [US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says](63d8a610-73f7-4934-b3be-3595be68b04b.md) · *technology*
+- [Alone with a Book by Tessa Hadley — a personal temple to literacy and literature](1eb0a542-d1ba-4c1b-bc13-20a7451df668.md) · *ft*
 - [Singapore still ‘lukewarm’ on financing commodity trading after scandals](1de27eed-6335-4d67-b388-5a53fda9e10b.md) · *markets*
 - [How is AI reshaping the economy?](b94ea143-6b80-43e5-97ba-781d57683f9d.md) · *technology*
 - [AI is telling us the truth about cryptography](edb12fca-f58b-43ff-a5d4-6df387aa4862.md) · *markets*
+- [Americans rushed to donate money to charity before Trump tax changes](fb100afd-afd8-42b1-9ae1-ba568141cebf.md) · *ft*
 - [Oracle bonds are too big to flail](4f5ecd17-c590-4bcc-9d8f-7762ee707d30.md) · *markets*
+- [Alexandria Ocasio-Cortez to run for US Senate in 2028](3360bdb0-c8b5-430a-9c7e-aea6decdcaae.md) · *ft*
+- [Jumpers theatre review — moral philosophy meets a troupe of acrobats in Tom Stoppard revival](21fc9297-ce8e-4b2a-8f09-b12bd422db62.md) · *ft*
+- [Economists expect Federal Reserve to make back-to-back rate increases](084a131b-ddaf-4cc2-9105-fc43d66080fc.md) · *ft*
 - [US announces final rules opening up retirement funds to private equity](d685539d-a0af-450b-81c4-1d7772bfd4d0.md) · *markets*
 - [Insurers’ clever dealings put US watchdogs on guard](e471ce12-2bb0-43f9-aeee-5b2509a45fd9.md) · *markets*
 - [Nato countries can withstand Russian air strikes for just a week, Estonia warns](796863ea-f80e-49d4-be4f-fef64f0feb29.md) · *technology*
+- [Otello review — boos and bouquets for La Scala’s first blackface-free staging](a17b3a7e-148d-4210-896b-9b625550ea7e.md) · *ft*
 - [US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive](e0ff2f9f-2977-4d36-90fd-362a5db70122.md) · *technology*
 - [NSA says foreign actors are ‘actively targeting’ leading US AI companies](fee70276-92d9-4a2d-a028-aa1a07c632df.md) · *technology*
+- [Churchill portrait thief seeks leniency from Canadian court](91a5f66e-bc0c-4995-a20d-938c441cd510.md) · *ft*
 - [SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes](908eaa19-36c4-443a-9bbb-63083a7e97bf.md) · *markets*
 - [Scotland sets out plans to ‘significantly limit’ new data centres](90fd63b5-b68b-4a38-bbc5-f0eee85bdbee.md) · *technology*
 - [America’s demographic turning point](92b75645-63b1-42e2-8896-c9a772fdc241.md) · *ft-view*
 - [US regulators keep Citi under consent orders in blow to turnaround effort](1dd6e999-c515-4a8b-ba9e-88f9a15ce81f.md) · *markets*
 - [Market Huangst](23ee2406-025d-46ac-ac42-c2b889a20a54.md) · *markets*
+- [Blackstone’s Steve Schwarzman gives UK National Theatre record £50mn](131f55e9-352d-42d2-a053-9c91ad986dfe.md) · *ft*
+- [Transcript: Market Huangst](5b4e808a-207d-4158-9a80-f744c1de9e5a.md) · *ft*
 - [PIF nears deal to combine Electronic Arts and Savvy Games](b91adad7-1ab5-43fd-909b-de193e12491c.md) · *technology*
 - [US diesel prices expected to remain elevated in 2027 as Iran war reverberates](f060f5eb-465c-4a1e-b752-f9dde645e8d2.md) · *markets*

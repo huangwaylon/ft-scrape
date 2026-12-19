@@ -1,6 +1,6 @@
 # 2026-05-06
 
-156 articles · [May 2026](../README.md)
+157 articles · [May 2026](../README.md)
 
 - [Letter: Invidious comparisons with the cult of FDR](7f570542-c860-40f3-97b4-8bb2bcff24c4.md) · *ft*
 - [Letter: The 4Ps marketing mix](ca1ec5f8-a57e-4778-af26-05e2d1cd31f5.md) · *ft*
@@ -49,6 +49,7 @@
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](f17e1573-a1cd-45a8-a2e4-2eaed2447f63.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](f739cdab-6cbd-4b49-b8d2-9f8bc39ffaeb.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](fe1c82af-d7f4-47df-832a-b77e907b5b96.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](ff4b946c-957a-4102-94d8-7a6c98253b01.md) · *ft*
 - [Could the US scrap quarterly reporting?](a164ec5c-b874-45cc-84cf-237b5e9997aa.md) · *ft*
 - [AI Labs: Are Anthropic really the good guys?](beaacb93-3a70-4ae0-a4e0-ae31359702c9.md) · *technology*
 - [Start-ups complain they are helping British military modernise on the cheap](9209a903-d33a-4c6d-9a90-32a3e05cd964.md) · *technology*

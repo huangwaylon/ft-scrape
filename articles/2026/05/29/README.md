@@ -1,6 +1,6 @@
 # 2026-05-29
 
-116 articles · [May 2026](../README.md)
+119 articles · [May 2026](../README.md)
 
 - [UK youth unemployment rises to over 1mn](22e6ecce-6e14-4037-ae59-c3cde7f492bf.md) · *ft*
 - [Correction: Manchester City owner](4799a5b0-620b-4baf-9867-8b27ce0ed6dd.md) · *ft*
@@ -50,6 +50,7 @@
 - [Marc Rowan rolled in Hamptons lobster fight](ec86fc0c-ffdb-438a-a022-7d1d7cfb623f.md) · *ft*
 - [Transcript: SpaceX IPO ignites an investor frenzy](0c04a7c6-dd9e-4ab3-a0f3-d2b6bdc6b00f.md) · *ft*
 - [FTAV’s further reading](20555d7e-cb6d-4466-9528-51e7fc45e27f.md) · *alphaville*
+- [Magyar pushes for breakthrough to secure frozen EU funds](bf39aa55-c091-4eca-b5c2-304ce9ede019.md) · *ft*
 - [Transcript: How to win a trade war, with Paul Krugman and Chad Bown](c0921413-ad56-4909-b11c-4c83f6bc2ae8.md) · *ft*
 - [Charles Goodhart: ‘Demography is going to make life worse and worse and worse’](170121bb-9831-4eda-b94d-52679b6a69e6.md) · *unhedged*
 - [Ocado shares jump after striking online grocery deal with Asda](d5c283bd-2e1f-460d-9584-928469d2ea24.md) · *ft*
@@ -87,6 +88,7 @@
 - [UK struggles to adapt to hotter summers](fb0ab677-8322-49d8-800f-d14d1a566e44.md) · *ft*
 - [China’s Zijin faces delays to its $4bn swoop for Allied Gold](74b1112a-5a0f-44d4-b91f-9782809cb1c6.md) · *markets*
 - [French prosecutors widen probe into alleged €14bn Hermès share fraud](0d64b22e-e22e-4e94-8bf6-43a584601e63.md) · *ft*
+- [Trump will remain ‘patient’ in pursuit of a deal with Iran, says Hegseth](84c15446-c6d6-47ad-93ee-80963ab3e4d4.md) · *ft*
 - [TotalEnergies clears path for Patrick Pouyanné to stay beyond 2030](2d7f80b1-0754-41c9-993f-b73bf209a9c2.md) · *markets*
 - [Meg O’Neill, the no-nonsense CEO steering BP through crisis](211d37c6-6922-415d-a041-6a4642f271aa.md) · *markets*
 - [Why Iran fears a deal today means more war tomorrow](6ccf1b39-6397-46a9-82f0-38a2e04ae30c.md) · *ft*
@@ -114,6 +116,7 @@
 - [Letter: Required reading for nervous Bitcoin owners](9c30d288-af0f-4b23-9923-4af208e6a65c.md) · *ft*
 - [Letter: The Savoy takeover battle](3467014d-d8d3-47a5-af4a-aa13128f4805.md) · *ft*
 - [Letter: Strange Tudor echoes in a New York club’s ante room](85274a1c-5206-4bb4-87ac-d2bf51b21db4.md) · *ft*
+- [Letter: ‘The Third Man’ is bleak film noir, not a spy movie](b329791e-bb5b-4d67-bc21-31be2cc5e111.md) · *ft*
 - [Letter: Kindleberger theory applies to more than one hegemon](514c7477-8324-44b8-b5ce-09ec552f411a.md) · *ft*
 - [Letter: Bananas, unlike bonds, make good distressed assets](e7589810-9b50-45d4-8608-1a247651bb6d.md) · *ft*
 - [Letter: Spare a thought for musicians who fly](f3f01030-6231-4d6c-bc35-59a77c27cca6.md) · *ft*

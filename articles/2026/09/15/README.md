@@ -1,10 +1,13 @@
 # 2026-09-15
 
-70 articles · [September 2026](../README.md)
+95 articles · [September 2026](../README.md)
 
 - [Letter: Here’s one hole in Trump’s grand economic strategy](fd9756d9-2a90-44bc-b37a-97f1255c9ce1.md) · *ft*
+- [Letter: How the Fed can exploit its scarce credibility](340949ac-e84b-4d3a-8c5b-5780e9fe8b5e.md) · *martin-wolf*
+- [AI leaders call for slowdown](fc99f7ef-fbd4-46b7-ae2e-bd1409834726.md) · *ft*
 - [Letter: Poorest nations should have more say in IMF decisions](33056874-6c9c-4131-9e5a-32a1c684b592.md) · *ft*
 - [Russian businessman bankrolls Donald Trump Jr’s Bahamas wedding after-party](3de68677-ef80-4dd9-b31b-7a10fea385ed.md) · *ft*
+- [India rethinks newly implemented stock market pricing mechanism](20605850-6fe4-43ce-bc8a-fd6e95231350.md) · *ft*
 - [China’s AI listings glut drags Hong Kong stocks lower](6d169ac7-0d3a-4f21-91ee-b8119fc63e65.md) · *markets*
 - [What an AI slowdown could mean for investors](3f1c49db-6406-4a2d-b562-9caa233bf8b3.md) · *technology*
 - [How the shipping industry could make itself greener](aea09f25-d71b-4e62-8fa1-b0ad3f6d28c9.md) · *markets*
@@ -13,17 +16,27 @@
 - [Zach Dell bets a battery fleet can solve America’s AI power crunch](d20c85a0-86b5-4fa5-8f18-d5d799bb9952.md) · *technology*
 - [Europe risks losing race for key high-tech metal, says FTSE 100 chair](697fa251-99a3-4043-9f87-ab64e3474d4f.md) · *markets*
 - [Drill, baby, drill: geothermal energy developers borrow techniques from oil and gas](720ff9ec-f292-468c-af88-d368fbc88c84.md) · *markets*
+- [FT readers respond: Chicago’s best-kept secrets](5c4b00f3-e8a2-4d29-bb35-66d9229e1cff.md) · *ft*
+- [Predictability but at a price: tidal power’s struggle to scale up](70a431d7-3e3d-4a6c-b308-87e2db1926ac.md) · *ft*
+- [FTSE 100 bosses paid record average of £5mn](dab77b4d-9ee9-4bbe-8965-bc744f9529ea.md) · *ft*
+- [LVMH’s Frédéric Arnault on why Loro Piana won’t sell more €1,000 loafers](1dfdd88e-3c93-4138-b28a-7041d3296d04.md) · *ft*
 - [Foreign investors prefer US stocks to Treasuries as debt worries grow](e565ce70-17ac-42ad-bc08-b9a69d75d5b1.md) · *markets*
+- [UK and Japan seek to fully benefit from ‘Made in Europe’ car sector rules](7265f15f-c1e4-49c5-b6e0-8c3a29e70892.md) · *ft*
 - [The $1.6bn IPO that could draw millions of Nigerians to the stock market](bdd5274a-bf02-4ca2-bd72-2c0558605707.md) · *markets*
 - [The EU’s ‘Made in Europe’ policy spooks British industry](439dfb20-cb9b-4db2-8d0a-ba7442281846.md) · *ft*
 - [Banco Santander opens its vaults — with some help from David Chipperfield](aafa05d0-db36-4a41-a79b-2bcc2bb9aae0.md) · *ft*
 - [How Poland lost $230mn trying to buy Venezuelan oil with crypto](6c387cda-61b0-4396-9353-0d7d99781f9b.md) · *markets*
 - [Vladimir Putin moves summit over Ukrainian drone threat](ebca8754-9546-4668-85dd-a0d793c54d3c.md) · *ft*
 - [Italian start-up Exein raises $270mn to fight AI hackers with AI](9fca2d3f-b689-4f08-801c-ee7f8475e7bc.md) · *technology*
+- [Iran’s allies squeeze Saudi Arabia ‘on all fronts’](a143e08d-e979-410a-8e81-160fd4eba367.md) · *ft*
 - [Oxford spin-off builds low-cost jet engines for drones](1212e333-9149-46bf-89fb-03081e9e63f2.md) · *ft*
+- [Reality show Apocalypse sends strangers into a US ghost town. It does not go well](fb13111c-f5a9-4953-af3c-57c55377d9ba.md) · *ft*
 - [AI is exciting audit firms — maybe too much](0b2c5b87-c743-4c0f-9fbd-117ae27d6b0b.md) · *technology*
 - [US manufacturers hit by fresh burst of supply chain cost inflation](e14542d9-2bc5-49c8-8e7e-c9656b0a2d36.md) · *markets*
 - [Hyrox’s new owners hope to turn burpees into billions](3abf587d-af1b-4de4-b1fe-b5b4cb48a6cd.md) · *lex*
+- [Luxembourg probes Gazprombank ex-managers](f00de325-5045-4e98-9068-9261bfe9eff3.md) · *ft*
+- [Ben Delo: the crypto billionaire who has given Reform UK £44mn](410b768f-e739-45bb-9ef1-04fd571142a8.md) · *ft*
+- [Transcript: What an AI slowdown could mean for investors](4f0acc5e-1d42-4cd9-9996-53a26cb48a77.md) · *ft*
 - [Private equity’s new AI overlords?](a43e9050-f646-4d24-b650-b75ef589985c.md) · *markets*
 - [Ten-year Treasury yield hits highest level since 2007](5e2327aa-dbd0-4a79-8c99-622a893876d7.md) · *markets*
 - [It’s crunch time for BoneSupport, one of Europe’s most shorted stocks](b14ad3a8-f36c-4023-b619-c6e939165886.md) · *alphaville*
@@ -32,13 +45,16 @@
 - [The great British (and American) fork in the road](7ac9a299-1ba0-428c-9207-ecf959b386f1.md) · *unhedged*
 - [Help to Buy scheme was ‘very high value for money’, says official review](696180f1-c9ad-4434-8ad2-b1dc30773e53.md) · *ft*
 - [UK state pension will surpass income tax threshold next year](2374a71b-1a31-444f-8221-6c73c7c1c251.md) · *ft*
+- [Softer UK labour market will keep BoE on hold for now](f651d61d-c4be-430c-bdc1-7bdbc0da5f0d.md) · *ft*
 - [Telenor charged with aiding crimes against humanity in Myanmar](4b9a0db3-733b-4816-8931-de6bf49ffee6.md) · *ft*
 - [Sanjeev Gupta’s heart condition delays Greensill trial](41839b15-2f71-4da0-a8b3-6f7a8fdef33c.md) · *ft*
 - [The ex-JPMorgan banker facing Wall Street’s toughest turnaround job](43729997-e516-45a9-893b-de7bd729bc2f.md) · *markets*
 - [Young workers trade the ladder for the lily pad](6ec4a7e7-18f7-454f-94e9-1836af14b5e6.md) · *ft*
 - [Giorgia Meloni presses ahead with Italian election law that boosts far-right rival](01aaea22-f05a-498b-b6df-7075c11271d0.md) · *ft*
+- [How the double-breasted jacket got its groove back](df6b360d-7c22-4e84-9841-9c8cef21f707.md) · *ft*
 - [Russian warship fires flares at Danish helicopter over Baltic Sea](b49762b0-2f8a-457d-bd3a-2820f1fff346.md) · *ft*
 - [New fertiliser exporters blunt food crisis fears](e1b2e9c2-9086-4ba1-bbda-58133c60f011.md) · *markets*
+- [Scott Bessent’s wobbly house](608a9f4e-0beb-4840-a37c-831a5265d7da.md) · *ft*
 - [Sullivan & Cromwell hires team of Kirkland partners in private equity push](76795dfc-2d44-421b-9665-5d86346af328.md) · *markets*
 - [Trump’s Venezuela oil deal: deeply flawed or too big to fail?](2104f2c8-ba9b-4716-bc26-a69c7c46a450.md) · *markets*
 - [Kevin Warsh needs to walk the walk](51a381f2-cbff-4d2f-9ebd-9f0ec3996570.md) · *ft-view*
@@ -47,11 +63,15 @@
 - [BPRE’s extremely large, very huge, getting-bigger NAV discount](fa93720c-4df4-42dc-bee5-c1026fbd7f77.md) · *alphaville*
 - [Santander wins £677mn legal appeal over PPI mis-selling bill](2c206da5-63c9-405d-ae14-abe772ea32e0.md) · *ft*
 - [AI fears spook Washington as more Republicans call for greater regulation](4420bf7d-320f-431c-8ca9-5e554b356890.md) · *technology*
+- [The main Trump-Xi summit achievement will be it happening at all](86078ee7-0c8a-4d2b-8ce7-4fc47d965985.md) · *ft*
 - [Bridge: When you feel that have the information required, check that you don’t need any more](f2c39443-c692-4574-8b2e-ec1b0fd9c2df.md) · *ft*
 - [KPMG to cut another 200 jobs in UK advisory business](b2e7f97c-7c80-4dac-bfb8-24301a4366fa.md) · *ft*
 - [How novelist Tracy Chevalier was bitten by the fossil-hunting bug](6281dfde-b581-4b2b-b159-5549f3026aae.md) · *ft*
 - [Saudi leader visits Egypt as war with Houthis intensifies](08ddd08c-97b2-46a0-a4ed-b3b4ff5ebfd9.md) · *markets*
+- [The Observer raises £10mn in boost to turnaround effort](0e6d6b07-93ed-4f81-9e53-86fae05e9f9c.md) · *ft*
+- [Reform UK’s leader in Wales steps down after arrest on suspicion of assault](7e2ae9c8-4c94-4550-bdfb-bb003e4780d8.md) · *ft*
 - [Trump’s Iran war has cost US $38bn and caused munitions ‘shortfall’](e89bfb29-2aef-40ec-9c9d-b9c1afa783a8.md) · *ft*
+- [The ‘supercontinental’ clue to the origins of life on Earth](1714697d-47dd-4bcd-a249-76cbc0b05ceb.md) · *ft*
 - [US prosecutors say Chinese groups used Binance to launder $61mn from Iranian oil deals](a3830162-2f40-46b7-8259-0db45fe2acef.md) · *markets*
 - [Scotch producers fume over legal protection for English whisky](cacaf167-5d13-420c-8624-4e5f9b227028.md) · *ft*
 - [Iron ore trader Radiant alleges Glencore hid their ties from audited records](69b514eb-d627-4d46-9218-0842706c7115.md) · *markets*
@@ -59,16 +79,21 @@
 - [Hackers say they breached Italian state email to target Revolut ‘crypto whales’](97f3d2b7-0282-42a7-bbb7-538624441a8a.md) · *markets*
 - [ExxonMobil wins Texas approval for $5bn carbon capture project](4b9952d5-3cc8-48ef-8619-daa15a0a6af1.md) · *markets*
 - [Colombian president fires statistics chief after three weeks](752e9694-9e47-4da1-a90a-ec1965665b08.md) · *ft*
+- [UK bosses must ‘sit down’ with staff if they reject WFH requests](b8b0e43d-3b5c-4531-9f7a-da65d516ea17.md) · *ft*
 - [Iran uses spyware disguised as MRI scan results to hack critics, say western officials](8c8e7688-fae5-41d5-93d1-7be39dd2639f.md) · *technology*
 - [Should markets discount the AI apocalypse?](845a7c03-15b4-4bff-a49c-25781287b75c.md) · *markets*
 - [Nvidia and Meta bosses reject efforts to co-ordinate AI slowdown](2e20c674-3386-46ad-b07f-5cd8a013f67e.md) · *technology*
+- [End of an era as Thatcher’s favourite council backs 94% tax rise](6851ce55-6651-4086-920b-54e850535376.md) · *ft*
 - [Landmark US crypto bill fails as Senate splits over Trump ethics concerns](8d0c90f0-b6f6-4b89-8839-d6c8c5c03c54.md) · *markets*
 - [FirstFT: US mega-donors overwhelmingly back Republicans, FT analysis shows](96ea6daf-086f-49ff-bbe3-c42cf63561ec.md) · *ft*
+- [Transcript: Should markets discount the AI apocalypse?](d6022e0b-bb2f-46cd-b95b-651c9d7fd8f4.md) · *ft*
 - [US House panel votes to hold Leon Black in contempt over Epstein subpoena](5dd27cf5-61e1-4bb1-bb02-5fd14b82cd35.md) · *ft*
 - [OpenAI weighs funding round at $1.2tn valuation before IPO](27509db8-b032-4437-9b2a-e909f466022f.md) · *markets*
 - [Donald Trump says he will not renovate Kennedy Center unless his name is on it](38707536-bf54-42cb-8072-e022956047bd.md) · *ft*
 - [Scott Bessent to meet He Lifeng in New York ahead of Trump-Xi summit](7cc04edd-2897-4655-99d4-ede1ccfcd91c.md) · *ft*
 - [FT Crossword: Number 18,481](09c47619-7829-4d2f-a2fa-a0b34981fb90.md) · *ft*
 - [Chinese restaurant chains put AI on the menu](26b4d949-3e3d-4172-a2f0-435eb797f3d8.md) · *lex*
+- [Heathrow expansion incompatible with climate goals, UK government advisers warn](a8cdf582-fdc1-467b-99ed-65802ada849c.md) · *ft*
 - [Nissan calls for UK tariffs on Chinese car imports for EU deal](cc6a47b8-2c37-4755-b63a-727565c50260.md) · *ft*
+- [Letter: Hitchhiker’s Guide redux?](aaac0433-d81c-4f8c-9166-1317f4c7e4f1.md) · *ft*
 - [Letter: Don’t ignore those on the front line of ocean change](76da1f9a-0539-467e-9c7e-268df80d4987.md) · *ft*

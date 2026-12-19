@@ -1,33 +1,71 @@
 # 2026-10-03
 
-29 articles · [October 2026](../README.md)
+67 articles · [October 2026](../README.md)
 
 - [Correction: Alan Koch](ec8771d5-ade5-4f3a-8278-73f2899f2323.md) · *ft*
+- [Correction: Helen MacNamara](fb7b90cc-15ce-473a-8cad-c7d340cf9ac4.md) · *ft*
+- [Letter: Saudi Arabian honey is something to savour](ea9d238b-1dba-4d96-a8ee-24173dc9822a.md) · *ft*
 - [Letter: Greece’s tourist levy is too blunt, says Mykonos DJ](f242fa17-50f6-44b3-ba13-e58f3ccf33b0.md) · *ft*
 - [Letter: The appeal of Proust](b3029b59-0ac2-427c-94d6-dbbe2da74f09.md) · *ft*
+- [Letter: It is up to us to avert the race to oblivion](59a50f78-8bb1-48b7-ae3c-41deca849676.md) · *ft*
 - [Letter: Trump needs an Irish TD’s Mephistophelian logic](1168b259-f4ff-45ae-b085-2f7b092b2960.md) · *ft*
 - [Letter: Ministers mistake resilience for a British character trait](4a17b064-90c6-40bd-8338-cda2bd1a78b2.md) · *ft*
 - [Letter: How I ended up an extra in Bogdanovich’s ‘Saint Jack’](c785e8aa-a6b5-41d3-9bb4-623e86386edc.md) · *ft*
+- [Letter: Banks are in danger of disenfranchising their older customers](15d62945-c68b-4661-bb08-2c574e703187.md) · *ft*
 - [Chill out: Japan’s top vending machine maker now cools data centres](f76adfdd-295e-4d00-ad90-b52b7aab098c.md) · *technology*
 - [Unhedged: An ode to stock picking](cec4929f-61bf-4d7a-bd1c-f5b364e6105b.md) · *ft*
+- [A Londoner’s guide to hating London](c8407fb6-6134-4b2c-a428-d3a998873383.md) · *ft*
 - [Private capital checks into Europe’s booming hostel market](9742e08a-aa07-4f81-abbb-e6b6769c6c77.md) · *markets*
 - [Artist Nicola Turner’s temple to reclamation in Bath](949202f1-445a-4d11-9ead-b27e236011ac.md) · *ft*
 - [Can sing, can conduct, can dance: the many talents of Barbara Hannigan](011709f1-890d-4448-9f27-6474922c563f.md) · *ft*
+- [Inside the class system, with Sarah Solemani’s TV version of Elizabeth Day’s ‘The Party’](80591fa2-12c4-45d8-b185-bd6662deaec3.md) · *ft*
 - [Students turn to lawyers to fight AI misconduct accusations](7e34e5c1-e841-4d0d-abc1-40f98ba4da01.md) · *technology*
 - [The designers newly supercharged by motherhood](cd578826-afe9-443d-a570-098b717804fa.md) · *ft*
+- [Meet Enzo Mari’s DIY superfans](34ccab96-904e-4fc7-979d-53e5c460c7fb.md) · *ft*
+- [Can you survive a home renovation with your relationship intact?](afb10fa5-bcef-4f4f-88a6-fbed61bb23ca.md) · *ft*
+- [When £35 New Zealand Chardonnay meets £1,000 white burgundy](7c0f3dff-6f64-4242-86b5-9b4fe95a8f8f.md) · *ft*
+- [‘An awful lot better than a restaurant here needs to be’ — Jay Rayner reviews Lardon, Gloucestershire](ca824a38-3e52-49bd-93a0-284b1402d1a6.md) · *ft*
+- [A voyage into yachting’s golden age](64006123-ea8d-4362-aee2-a0b9c1cc1c38.md) · *ft*
+- [SJP overhauls contentious loan scheme to reduce disruption to customers](2bb5f0f9-b428-42e7-9e22-07f700b6bd48.md) · *ft*
+- [The launchpad of mum and dad](db2ed7ac-3588-48d9-a3ae-7a64d3b72d14.md) · *ft*
 - [Kristin Scott Thomas and Stephen Mangan take on The Cherry Orchard](980f1656-b54b-4dd3-a271-8b4d04460977.md) · *ft*
 - [Over 20 NHS trusts have ditched Palantir waiting-list tools, analysis shows](cc1f2e28-117f-41bb-96b9-030746cf9530.md) · *technology*
+- [Renoir’s reputation restored at the National Gallery](0c024736-06f0-4298-9404-9c495575a8ad.md) · *ft*
 - [Meet the new movie villains: Zuckerberg, Musk and Altman](6ce8b3c2-25d5-44e6-a512-9e1edfca50c3.md) · *technology*
+- [House & Home Renovation Special 2026](4c88b81a-7d09-408d-a497-85665a72a6d0.md) · *ft*
 - [Who let the dogs out? Please put them back](782f81e4-7eac-4791-b478-c142119a7ebb.md) · *ft*
+- [Polymarket’s Alpha traders](ac1f4db2-54fe-4a36-b3db-bb96675231f5.md) · *ft*
 - [Stop messing with our favourite TV shows](b1d66cc9-1116-4101-b93a-8f2eaf78f8fa.md) · *ft*
+- [SkyNet satellite battle tests UK pledge to ‘buy British’](cc8ac63c-9b03-4efc-b9e5-b90f513ba565.md) · *ft*
+- [Protests from the City about bank tax ring hollow](b50f39c6-4484-4c06-89cb-2884f9e58bd7.md) · *ft*
 - [Dethroning FICO won’t much help US homeowners](a752a765-8b64-41a5-b051-5237957e13c1.md) · *markets*
+- [Trouble in Auroville, India’s ‘City of Dawn’](68e54c19-c3bb-4704-8da4-1bd77b9dd06f.md) · *ft*
+- [China, America and the new Great Game](8869caf9-3cd1-4300-aeb3-828a4d9da4f9.md) · *ft*
+- [A senate race runs through the Maine woods](4e6a9004-fa0d-4b2e-a0a1-d4bc82411754.md) · *ft*
+- [Record 12,000 complaints made against Lasting Powers of Attorney](65860150-c590-425a-822d-c1d015a4d44e.md) · *ft*
 - [The coming futures market in AI compute](a1815bc5-b5d5-47ff-bbbc-e1a689929321.md) · *markets*
 - [The ever-shrinking case for expanding Heathrow](864aeb96-e36a-4cea-b914-7996b763dbe4.md) · *lex*
+- [Capital gains tax rise would deter equity investors, wealth bosses warn](678d61ea-d3f6-467f-a2b0-ffc78f1ed922.md) · *ft*
 - [Volodymyr Zelenskyy asked Donald Trump to block Russia and China’s Starlink rival](5501a0c6-7d1e-4c1f-acc7-3b928e1f664a.md) · *technology*
+- [Struggle to handle Fairford plot shows need for reform, local police chief says](156ecdf6-9379-48d6-b30f-becfb6b235ff.md) · *ft*
+- [Does the EU want Britain back?](3d4354d0-7273-49c3-89ce-38dcabd6bd7b.md) · *ft*
 - [John Maynard Keynes and the search for the good life](c13f9f08-2cb6-4605-893a-fd2199e4bc44.md) · *ft*
 - [Rising gilt yields attract retail investors hunting for tax-efficient assets](17a502a2-f8cb-4d79-996e-f2c7018585de.md) · *markets*
+- [Esther Rantzen, television presenter and campaigner, 1940-2026](87d733c6-674e-494e-bf24-297a455dad9f.md) · *ft*
+- [How airlines try to weed out rogue pilots](3e976e07-d85c-4ee3-8dff-208296684ca0.md) · *ft*
+- [The right and wrong lessons to learn from Spain’s housing crisis](437ca3f0-9db4-4511-a441-ab7763d8f65c.md) · *ft*
 - [Manchester City’s fightback begins](5703d3c2-26f5-4472-91be-bf8cfdc11a75.md) · *ft*
+- [Co-pilot used axe to carry out ‘terrorist act’ on Flydubai flight](36b90fa1-f61e-4563-8622-127cdb471101.md) · *ft*
 - [China launches anti-dumping probe into European chemical exports](bae0af94-f42d-47d1-a1a8-fab608e75a72.md) · *ft*
 - [Chart of the Week: What’s driving the global bond sell-off?](f212d7b9-95e0-4aa0-84bf-4df7b43bc80a.md) · *unhedged*
+- [Europe Express: Lies and statistics](dbe6ccee-e8db-442e-ac0e-210ca74eb5c4.md) · *ft*
+- [The town where 94% voted for Lula — and some now waver](e884e8f3-ad16-48a9-af41-29d3122f7d76.md) · *ft*
+- [Temu’s UK sales more than double to $171mn](b119a81f-2347-4ba8-8b5f-13b380cf45fa.md) · *ft*
+- [School geography class: The west London high street fighting against bookies and chicken shops](75a1b6d8-b2b1-4ad8-ae7a-c64f18c8a50b.md) · *ft*
+- [School politics class: Andy Burnham sets up battle lines on social care and Europe](c501742c-749c-4f3f-86af-46b79b6880f7.md) · *ft*
+- [School IB economics: Walmart chief rules out personalised pricing as AI transforms retail](c5fda07d-0c6e-40a2-a185-2e3db48d5166.md) · *ft*
+- [School IB business management class: Cyber attack on UK’s largest airport group exposes data of 8.7mn customers](b7a1ffe0-af0c-4f3c-b3c2-fee9ff81672d.md) · *ft*
 - [School IB business management class: European carmakers warn EU-UK tariffs could be ‘catastrophic’](0b78e248-0e45-4943-a054-645be6f36eb3.md) · *ft*
+- [Tories vow to end £100,000 childcare trap but keep pensions triple lock](82ceae35-e3ef-4b68-8cfa-553b205a4bb0.md) · *ft*
 - [Sunday Number 165: World Puzzle](4adaa66b-a0b5-438a-9325-737f5a9d1084.md) · *ft*
+- [Andy Burnham reverses much of plan to scrap jury trials](31c97a5c-b312-46dd-b6fa-b507e9f18a63.md) · *ft*

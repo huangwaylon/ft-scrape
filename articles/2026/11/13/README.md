@@ -1,46 +1,95 @@
 # 2026-11-13
 
-42 articles · [November 2026](../README.md)
+91 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,531](be0caba5-9cee-4028-89e0-a72495d9ce95.md) · *ft*
 - [Nvidia chief Jensen Huang toppled by revelations of extramarital affairs](83474218-387c-4f93-a27b-ffdfee624029.md) · *technology*
+- [Letter: Sweden’s audit exemption didn’t help small companies](3939e840-6cb8-4a0c-be65-1679ecc83f8c.md) · *ft*
+- [Letter: Kureishi’s defiant mirth amid life’s aleatory cruelties](281a80e4-5748-4daa-879c-441114796124.md) · *ft*
+- [Letter: Accenture’s ‘human error’ claim — a false distinction](a67a4a97-45d4-4780-92db-215b75bcfb4d.md) · *ft*
+- [Letter: COP31 must remember the importance of trade policy](066f891e-4e87-4047-bfc8-c58c531d0739.md) · *ft*
+- [Blackstone buys into India’s IIFL](e5b7fb29-2466-4b69-9b4d-63a488c1ef52.md) · *ft*
 - [‘How would you position this?’: The Silicon Valley veterans now steering Nvidia](74e95e42-3f1d-4128-98ef-9ce4c160b077.md) · *technology*
 - [Jensen Huang’s final days at Nvidia](ef8f85a6-e2d7-4d41-b70e-092b2567813a.md) · *technology*
+- [Craft degree closures spark warnings on industry talent pipeline](570128ec-3329-4191-942c-d67db214f741.md) · *ft*
+- [UK jewellers target Texas for overseas growth](f1794244-d904-49d1-8ef2-7397248e21a6.md) · *ft*
+- [Museums’ luxury tie-ins on the rise — but with strings attached?](11db0b1a-b9bb-471c-a23e-bb5ade6ce49c.md) · *ft*
+- [Jewellery brands buy in to immersive experiences to nurture young talent](6c603e50-bbeb-400d-bf9f-436a8647db55.md) · *ft*
+- [Ring designs put their finger on London’s cultural mix](e2d0d4b6-837c-45ae-8394-e44b7325b65f.md) · *ft*
+- [Jewellery tradition and innovation fuel Portugal’s push upmarket](3c3528d2-49b8-4e92-bc5d-e3c275a891cf.md) · *ft*
 - [Watchmakers wrestle with influence of AI on buyers](dd653a19-492a-41d1-b459-3a2b7d2f0e86.md) · *technology*
+- [Rafael Nadal’s second act has time on its side beyond the tennis court](f833126d-c8d5-4fe8-8edc-4d7cf0b58dd6.md) · *ft*
 - [Nscale warns it needs more cash ahead of $35bn IPO](8d5a8642-d0a1-458d-aaa4-c1e7d344fe47.md) · *technology*
+- [Chuck Schumer faces challenge for Senate leadership from rival Democrat](1f0996cf-1f84-42ca-a574-898f8578deb7.md) · *ft*
+- [Nvidia after Jensen Huang](5a3786d4-c5d8-4511-ab62-3339a5297fdb.md) · *ft*
 - [Europe’s AI story. With Philip Lane](715c417d-b8e7-476e-bc66-95acc371987e.md) · *technology*
+- [Swiss defence groups caught by law designed to stop mercenaries](2b6fa5ce-3c14-4fe1-8128-e3f9520e1be5.md) · *ft*
 - [The Alpine crypto ‘wonderland’ forging close ties with Tether](a1bcce14-c326-488f-b736-6e831b0fb6cf.md) · *markets*
+- [Why tech CEOs love black leather jackets](186f48b8-6574-48be-b0f2-3dcbac5dc24d.md) · *ft*
+- [‘Don’t be boring’ — Lauren Santo Domingo talks taste](35e9f313-79c8-45d1-a73c-cf681244456a.md) · *ft*
+- [Lagos literary powerhouse Lola Shoneyin: ‘Nigerianness is bold and fearless with a sense of mischief’](90786eca-a721-4302-8969-6e71e4706d05.md) · *ft*
 - [Business school teaching case study: How to power a data centre](903b4224-9d47-49ee-8534-1161b6c731db.md) · *technology*
+- [Man City to be hit with Premier League sanctions next year if appeal fails](a7e0f7f2-d98c-4888-b211-00c1383d1b8c.md) · *ft*
+- [Eurostar is heading to Antwerp — so should you](ad327230-f1ee-4aa6-b1c1-4278d914eec0.md) · *ft*
 - [Where is Europe’s AI boom?](7ed32b6b-1e32-4046-88b6-f026339bdef4.md) · *technology*
 - [Don’t scoff at the dangers of tokenisation](91e8c6d1-54ab-48b6-a6ad-ea3b8dc3843f.md) · *markets*
+- [How Israel lost America](33b33399-fc3a-4a79-9da3-313a320e3335.md) · *ft*
 - [Burberry beats the luxury slump — by not really being luxury](8507be25-9188-478c-9ea3-6c4f378ba5f6.md) · *lex*
+- [Transcript: Europe’s AI story. With Philip Lane](626624a3-7e41-46e4-9697-fe57a28f8a3e.md) · *ft*
 - [Metro Bank’s sale process shows its dog days are over](b112d8e0-aa59-4771-bc97-c9dd999a98d2.md) · *lex*
 - [Surging British tech sector helps drive UK economy](76fec740-0825-4c6b-a106-1dcdcba36219.md) · *technology*
 - [Jensen Huang’s Icarus moment](8d885f43-5277-46e0-a67c-ce94aa820ef1.md) · *technology*
+- [Ukraine talks call for European speaker despite lack of continental consensus](73e518cb-14c5-4012-acea-3a3d01725b1b.md) · *ft*
 - [Microsoft says services experiencing ‘broad recovery’ after global outage](025b2769-bca8-4a74-b9f5-5d7ad7da32c7.md) · *technology*
 - [SoftBank’s failed bet on gas turbines for AI drove $3.7bn charge](a343d340-cdab-4c70-966e-795efd99bdbb.md) · *technology*
 - [Value Nvidia, not Huang](1f76f0b0-96c6-41de-9725-9051545d32af.md) · *unhedged*
 - [AI agents shouldn’t have to pretend to be us](069cdc48-e17a-430b-818c-93894768706f.md) · *markets*
 - [FTAV’s further reading](b6b44918-2159-4303-bcc3-ec280afd74ea.md) · *alphaville*
 - [Chinese AI sell-off deepens over fears of tougher Nvidia chip restrictions](0d4e93e4-895e-4ae0-a01b-833a3ed440a8.md) · *equities*
+- [Onitsuka Tiger owner Asics shares slide as sales growth slows](ea89a373-5f42-413c-8aef-4556be883939.md) · *ft*
+- [Jewellery demand helps Richemont buck luxury downturn](28228fa9-52c9-4233-9133-27145a905c0f.md) · *ft*
 - [Global oil markets swing to surplus as Gulf shipments rebound](20b68fe2-9d60-4c0c-b714-1f3e03015823.md) · *markets*
+- [First, steam your ribbons — how to decorate your home at Christmas](6e8fb81e-107a-4fc2-b523-ddd49efa762b.md) · *ft*
+- [Can Stilton be saved from extinction?](4ad4a2e3-64a5-4922-a4fb-2390c21cefd1.md) · *ft*
+- [Alan Milburn’s welfare overhaul brings flashbacks to universal credit rollout](b3b8d2ff-dce0-4865-83af-72af77f96a8e.md) · *ft*
 - [How fat are AI trading bots’ fingers?](b2286012-26ec-4440-834e-580288f20ad0.md) · *alphaville*
 - [US Treasuries record worst week since Trump’s ‘liberation day’](7bebace2-dc87-410a-ae29-ffd9f3176def.md) · *markets*
+- [Mini Crossword Number 135](3fefaeed-67a7-458d-ac61-2829a940d216.md) · *ft*
+- [Binary Puzzle Number 135](0736a444-c159-49d2-807d-8792daa8685b.md) · *ft*
+- [24 great stocking fillers for less than £100](d9975945-fa5a-4832-8b2b-23be5dc46502.md) · *ft*
+- [RedBird explores listing for new AC Milan holding company](3d0d58ba-600f-427c-ab22-553cd8a1dcc8.md) · *ft*
 - [OK who just made $200mn shorting Nvidia ahead of Jensxit?](13c485dc-2d51-4920-bd1f-13a11c79d96c.md) · *alphaville*
+- [FT Weekend Quiz: Blackburn Rovers, agents K and J, and Prince](2df0971a-bc3d-4035-a831-0afc464fd780.md) · *ft*
+- [FT Weekend Quiz solutions](f410f782-83c8-4610-8f15-42c9a84462ce.md) · *ft*
+- [Objects of Desire by Celia Paul — grief, art and the beauty of Venice](f71ea01e-065d-4b1d-b6a5-9d8e336bcbeb.md) · *ft*
+- [The incredible incoherence of COP](43308aa8-f702-456e-92a3-d06c7410e54c.md) · *ft*
+- [FT Weekend Magazine Crossword Number 819](516cf6f6-48f3-4eab-8ce2-34e0917abffa.md) · *ft*
 - [Jensen Huang’s years-long effort to get close to China](3efa9733-fbb4-47c2-83ba-b01e548ef277.md) · *technology*
 - [Ministry of Defence delays decision on £2bn UK military satellite contest](dfc3d313-1e32-4e56-ab1d-fcb7ea51a386.md) · *technology*
+- [The Belgian-born economist swept up in India’s Cockroach protests](002074da-f937-420c-a2c3-82b1608d7947.md) · *ft*
 - [Will Jensen Huang sell his $135bn of stock?](7a1ee00c-ddbd-4ae2-8323-e4dc603d7a41.md) · *technology*
 - [Why market timing is a fool’s game (note to self)](603270db-040c-44fb-9b1b-981b0b72de21.md) · *equities*
 - [Bessent blames Lutnick’s commerce department for failure to blacklist Megaspeed](ce6d292e-eaaa-4c23-b909-34276e1a1e8d.md) · *technology*
+- [US protectionism is a bust — Mississippi edition](9d1a4cb5-a389-4eab-a7d3-1db0eb3f2f19.md) · *ft*
 - [Norway loses landmark climate case over oilfields](8535fe3e-f48b-43ac-b14c-946cd5aa1d51.md) · *markets*
+- [Germany’s spy agencies gain sweeping new powers](6c55228c-ac59-44cb-926b-6e41585fbf0c.md) · *ft*
+- [China backs away as host of future Asian COP and science battle heats up](3cc097d4-00af-4ece-8c86-d1bc9af7664d.md) · *ft*
 - [Rolls-Royce puts new spin on razor-and-blade model](53908349-419a-42be-9efc-e38981c15499.md) · *lex*
+- [German coalition disagreements hold up ECB jobs deal](bcfa33cc-535a-4692-ae5f-39e144b78799.md) · *ft*
+- [Prevention is better than cure for the UK’s social ills](5b83fe51-4ce2-4a26-a9ca-7a7653eaba9a.md) · *ft*
 - [Arm boss Rene Haas approached in Nvidia CEO search](2a64f698-46dd-4178-a3f4-4c5f4c0a0926.md) · *technology*
 - [AI believers hold the line after Nvidia ructions](750e4304-7287-432a-8ac1-36db40d0d968.md) · *equities*
+- [Scott Colom: the Democrat who conquered the reddest of red states](7c36144b-eef4-4822-81d0-4ef5b7a5724a.md) · *ft*
 - [FTAV’s Friday chart quiz](32d92d23-2f8a-42ed-9f2f-b5bb1a6b3d2b.md) · *alphaville*
 - [Three tremors have shaken AI](8f50369d-725b-40ac-a72a-306e25f9e76f.md) · *ft-view*
+- [Directors’ Deals: Wilmington finance chief trims holding ahead of retirement](c56cf1dc-7323-44d6-9d81-326dea1ed0c2.md) · *ft*
+- [Tiny London quant fund emerges as one of the UK’s biggest corporate taxpayers](8e394812-5940-4187-8cbf-6cd597fb314c.md) · *ft*
+- [Reform UK pays for Nigel Farage’s security despite £5mn gift](a088c380-216e-4fc3-8b76-483504fd18c2.md) · *ft*
 - [Microsoft outage exposes global reliance on core tech providers](f385935b-2bb4-4e34-8127-16517e8ceecb.md) · *technology*
 - [US securities watchdog plans to loosen rules for executive pay disclosure](de634392-47bd-4a21-938a-77620aeb3d17.md) · *markets*
 - [Anthropic’s Dario Amodei ‘not super fussed’ about market turmoil ahead of IPO](4b7b83d7-7fea-4ce2-bfe3-4f2cf75b1d82.md) · *markets*
 - [Amazon revives deal with troubled data centre venture backed by Rick Perry](692fbfe8-da52-42c0-b436-9c4aff21fbdb.md) · *technology*
+- [US aviation regulator lifts order that grounded thousands of flights](c9b119ff-d1da-46a7-b2b3-4ad0544fff6b.md) · *ft*
 - [US military responds to ‘suspicious drone activity’ at UK air base](cf902a58-b694-4357-b1b0-07cf8e36c94e.md) · *technology*
 - [Sam Bankman-Fried would have made nearly $40bn in Anthropic IPO](0ef40ac9-6d01-428f-98c8-a52bf5b9a787.md) · *markets*
 - [SpaceX catches returning Starship rocket in breakthrough for Elon Musk](ce7c8ab1-8337-4c32-8494-5142ec1697dd.md) · *technology*

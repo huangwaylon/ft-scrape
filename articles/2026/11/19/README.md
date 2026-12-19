@@ -1,44 +1,135 @@
 # 2026-11-19
 
-40 articles · [November 2026](../README.md)
+131 articles · [November 2026](../README.md)
 
 - [‘GTA VI’ shows the power of a blockbuster](d6f65483-2c8f-46eb-89d2-c98270ad4c88.md) · *lex*
 - [City firms told to tighten cyber defences as AI exposes vulnerabilities](7cd81085-95d0-4511-b640-300a2c8791ff.md) · *markets*
+- [Rockstar launches latest ‘Grand Theft Auto’ after 13-year wait](dd284b42-1aab-42f7-a53b-2e174a6d2490.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](11ee9348-c68e-4093-8543-ee0cde29a2f1.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](128f5b5e-36ba-4436-8ca5-87403c5d8158.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](1c7cfa9c-ffec-4d1d-a2de-d7deff75bdf8.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](1edd5d71-987c-4dff-ae34-577204688caf.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](22c53fa4-05a2-4c69-b2f5-23147a0003e2.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](31a13c98-c4fa-4516-bc5f-8eb3c1722907.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](3c3adc1f-9c61-4b83-9817-9f44bb5020ec.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](47fcedcf-fa4c-4618-8c98-062746e65d6f.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](58b28e2b-3dbd-4a1e-af45-7d8e05701e5e.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](6f706e82-1d1f-4bf1-bf0c-51d5a12446ed.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](7af91501-d9d9-4741-b9bd-9063d0a1bb1c.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](7dd39264-c215-4b89-9ee1-5f7d873e2c41.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](89024b8d-fcd8-4665-829f-bb329d32ddf3.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](9449ab33-6c34-4d16-a0ca-29148cb17f8f.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](96dca871-c271-42f6-8c8d-943db9f43636.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](ad6ab2e3-f8b1-4d00-8fe0-4de297607d57.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](b23537bc-b3b9-474e-8317-c496c72c1bca.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](ba6b78d3-3772-4996-8d8c-ccf78b260322.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](be468884-0db1-46a9-ba36-44f1e01e667b.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](c6962ac5-1d51-421e-93a9-431878ce1165.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](dadd43dd-b4eb-4273-823b-ad687830032f.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](db0805ca-55ea-47c7-a999-141f999f401b.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](effb0df6-fcb3-4e4c-bc9e-b1e439c8f2a2.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](f3cfad97-697d-4c06-8f22-b1ff12762c5b.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](f62618ed-fdca-45f0-82cd-46c4d0cd2a31.md) · *ft*
+- [Apec summit as it happened: Trump hails historic meeting with Putin and Xi](fcf6d27b-a04c-4cef-8b03-ce2423566f1f.md) · *ft*
+- [Letter: The university challenge](f1d9f6ae-0d69-4421-8c81-e3f1a1ced901.md) · *ft*
+- [Letter: Poundland — a morality tale](56a6b29b-807a-4926-a4b6-c18fa522742f.md) · *ft*
+- [Letter: Marx’s quip about Napoleon turned on its head](d246207b-afe0-45e0-a162-e9fc091f16ec.md) · *ft*
 - [Hong Kong trading house Jardines weighs first private equity fund](82e63f96-3a5e-47d1-9fca-9f3401903abe.md) · *markets*
+- [Anthropic’s big IPO day arrives](e2a14db2-b33c-48ab-a133-f3b8fc5b46e1.md) · *ft*
+- [He made sets for Phoebe Philo. Now he’s launching a furniture line](37ee8aed-1c8f-40b2-9c01-24458d0d767f.md) · *ft*
+- [Best books of 2026: Fiction and Fiction in translation](2aed7c7a-4ee6-40c9-a8b5-803b88bd1179.md) · *martin-wolf*
+- [‘Ready to shed’: Luke Edward Hall is selling the contents of his Cotswolds cottage](4cee74df-f931-475f-819a-d834ddcf3964.md) · *ft*
 - [What a new US social contract with tech could look like](4a1c18f2-697f-43f1-a708-f0d305922d75.md) · *technology*
+- [Deutsche Bank’s Italian unit hid up to €800mn of mortgage lending losses](06be5c7d-b1f2-44e9-9cad-a2dcb5a2f452.md) · *ft*
+- [How real is Britain’s productivity revival?](295c180f-05a4-477e-bbfa-ee6532ec070f.md) · *ft*
 - [Private equity’s liquidity cure needs a better formula](2af3765e-d689-4418-bdd2-5b34042df396.md) · *markets*
 - [Palm oil’s rise will put packaged-food producers in the shade](9d07e7c5-38db-4b39-b355-80976df01208.md) · *markets*
 - [Anthropic’s AI advances trigger new safety fears on eve of IPO](d8be4655-211c-49a8-bfe4-18a00b8e8619.md) · *markets*
 - [Gold loses its lustre for investors](86aaff9a-0d0f-49dd-81fc-4c96bcbf2f32.md) · *markets*
 - [Anthropic retail investors face squeeze in blockbuster IPO](38c122d6-b533-4595-9554-3852c52e580f.md) · *equities*
+- [A Nordic plot to raise European competitiveness](cebcc448-bbff-4779-bd52-4c8911b107cb.md) · *ft*
 - [US companies turn to robots to ease labour shortage crisis](747f5533-1bab-4143-a78b-ed4e2b575340.md) · *technology*
 - [Anthropic’s magnificent IPO](74801528-833d-412f-b939-24f68c2c3fc1.md) · *markets*
+- [Owain & Henry — Michael Sheen leads a towering reimagining of Welsh history](cc84d47e-d54a-43bd-ad96-15c767d0fab0.md) · *ft*
+- [UK Treasury opposes flagship plan to tackle youth unemployment](2ada41cc-5198-4cae-8521-6401e8c610e8.md) · *ft*
 - [Energy markets can ‘manage without’ the Strait of Hormuz, says IEA](1e00aad2-0007-4328-8492-0fea09aa69ad.md) · *markets*
+- [Transcript: Anthropic’s big IPO day arrives](5d3db879-0694-4860-9dc2-9cc8b6c27ceb.md) · *ft*
 - [Whey too much cheese](6b33cab8-69d4-48c3-9948-1d9777be9be8.md) · *alphaville*
 - [Brussels failing to deliver on competitiveness, says Booking.com chief](31447aee-2e10-4170-8792-bd7d60d5bc40.md) · *markets*
 - [FTAV’s further reading](34df1c60-21ea-4589-8ae3-5d85c9a060f0.md) · *alphaville*
 - [Anthropic revenue target: $600bn, soonish](ea8434c7-59d9-42cf-afd4-97cf42544c59.md) · *unhedged*
 - [EU delays methane emission rules on fossil fuel imports](e871493f-920c-4ece-94d4-9d14317047fe.md) · *markets*
 - [Virtual ‘Jensanity’ rocks Taipei in support for Nvidia chief](7196517d-ad99-4436-af89-787214b35d2c.md) · *technology*
+- [Japan Tobacco takes $8.6bn loss after Vladimir Putin orders seizure of Russian business](3e06e2c6-f065-4cba-b453-b07378a259f1.md) · *ft*
 - [TSMC and Samsung suspend some chip shipments to Chinese customers](d42dd235-7b0e-4651-a8d2-f7b7b4963a74.md) · *technology*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](0022e3de-dfbc-4f58-a996-f8bb44b1831a.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](050e6e18-ecfa-4684-ad14-f72cde0abd89.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](1a0c3a29-5d00-4d2a-9fb0-ca55a24f6464.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](3f152c00-0b2d-4c65-8468-c2a8aef851dd.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](48bf0332-3235-47a8-b616-c88ca48f1183.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](4b93e26a-80a9-4c31-ab87-56ab8bbb0443.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](566c1e53-6d46-4e22-9ae6-8200af81f0f1.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](5da949f8-96fa-4a28-abbf-c28d1bd57789.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](612a3cbe-9343-45bc-b036-abbfe777fb23.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](667882d5-78fa-431a-be05-cf79fa89239a.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](7016a9c5-4b25-4ec1-90bd-8ad2a2505012.md) · *ft*
 - [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](7a6b211d-c73b-4953-97ee-ed92dab8ee07.md) · *markets*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](7e7a3c5c-cadd-495f-a7e5-eeaaf1e525e1.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](83db2d5c-3909-4d71-966a-eb9d929221fd.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](984fc185-44a5-404e-af94-a8949a012f80.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](9f9e798b-5edd-4cee-a9a8-f52459e8c5ff.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](a20e9d47-74f5-4455-88df-3887f2ee59c0.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](a9811b0b-f0a4-42ff-989e-5e66462e98ae.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](af3b82e9-175d-4332-941d-ffe10ed52b05.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](afac3e43-e938-4f74-b4d5-f897dc96552e.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](b91d8b25-f7a6-40bb-b298-b62050e68b58.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](c1ca18b7-4a9f-42eb-bf1a-1adbe9660193.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](c510bfc2-53bd-4223-bceb-f51137275e9d.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](c7b395c0-0961-4b70-a4f5-9f408feb7678.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](cc9c6b1b-f96b-4c8a-b801-5e505ffcf6ec.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](ccb7a669-3416-45cc-af94-a199fad014d5.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](cfdbd2c0-bb4b-4a6a-9e51-5ae23fb5c0a9.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](d1613de3-76c3-4df6-8aaf-167a1aa5ce12.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](dcb7b749-7de6-4270-8a64-51deb05609a4.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](e47120ff-8912-4d8b-adc7-c6626f9d03a0.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](eab510f8-baf1-46d2-ba24-8a012cceeb63.md) · *ft*
+- [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](f036f765-c404-475e-8c36-0d70ce390657.md) · *ft*
+- [The EU takes a heretical turn towards trade controls](2166766c-b821-420b-b1e0-4e1cd481fcea.md) · *ft*
 - [Anthropic is a ‘must own’](4224e2ed-116c-466b-97f4-54a5ef43a54e.md) · *alphaville*
+- [Burnham faces the hard reality of Brexit](345e8aaf-e6ff-4dc3-a550-dc80ecf268ea.md) · *ft*
+- [UN court rules Myanmar committed genocide in landmark verdict](411d28f3-5adf-4a2f-9390-bc3372b4b3a9.md) · *ft*
+- [Fed’s October minutes confirm December increase and float faster tightening](470d7273-7356-48d5-9709-d9d8169d1d94.md) · *ft*
+- [China nears a nuclear energy milestone](e3135e3a-32f6-408f-9519-4f60d275f485.md) · *ft*
+- [Walmart boosted by grocery sales as US consumers search for lower prices](55ca051f-af14-48e9-94cc-b700b3097e2f.md) · *ft*
 - [Is AI now superior to junior accountants?](efb55d3b-a5f1-4fa9-bdf0-5e59d5e18a5d.md) · *technology*
 - [More than 100,000 UK retail investors rush to buy Anthropic shares in IPO](30d21725-f889-4e3d-a3a8-63ed6b55e4d8.md) · *markets*
 - [European tech bosses urge Brussels to unlock €12tn in household savings](bc4ffdc7-667b-4333-b054-1b341345f715.md) · *technology*
 - [Germany hit by AI-driven surge in cyber attacks](cf875eb6-34a2-413e-b89d-bc609367a19e.md) · *technology*
+- [France and UK at loggerheads over food rules ahead of key EU summit](53091ded-e5c8-4c29-a3f9-48c0ea871ab9.md) · *ft*
 - [UK loses bid to keep Apple ‘backdoor’ order secret](46a5cf3c-a827-477f-b72f-e7415565e729.md) · *technology*
 - [The key to Anthropic’s value](aa8290dc-a20a-45af-97ab-1e71f97f236a.md) · *technology*
 - [Kenya awards prized rare earth deposit to US group](913e3748-6bf2-4c59-b2b6-31bf58a166ab.md) · *markets*
+- [UK revamps renewable energy auctions in move to bring down costs](c39c29f8-3141-423e-b6b9-674e40be1e66.md) · *ft*
 - [Trump, Putin and Xi in historic trilateral meeting](3ab490ea-825a-4ef4-9239-a2905d7f7f3c.md) · *technology*
 - [The dangers of AI ‘handoverism’](45194ea4-4fa7-4c38-a5b2-137eb7402d57.md) · *technology*
 - [Nscale warns of its exposure to suppliers facing US blacklist](97912585-2412-496c-a224-78e69328bcdb.md) · *markets*
+- [Gulf flare-up stokes fears of return to Iran war](090da02e-2ed1-491a-a2cf-3c8a6b10522e.md) · *ft*
+- [Best books of 2026: Science fiction and Graphic novels](67817226-6842-4f06-b4e8-4aa9e9e8f580.md) · *martin-wolf*
+- [Milbank swoops on Weil Paris office as US law firms target European growth](d3f558d6-bbe3-4ba6-b831-8064579a6731.md) · *ft*
+- [Going to university is not just about money](18735981-fabf-41a7-a9c4-ed9f1002b8e9.md) · *ft*
+- [South Africa’s ‘Iron Lady’ tells allies her Johannesburg mayor bid is over](d7f7ed3f-3399-4db4-a8d4-1e48f0ed0a15.md) · *ft*
+- [Josephine film review — a difficult watch from which you can’t look away](4feab684-7de8-4216-bcf7-bfafcdbf3c2d.md) · *ft*
 - [Central banks ❤️ US dollars](cb01773d-32ae-424c-a5be-a0b960d353ce.md) · *alphaville*
 - [Trump administration plans further cuts at US audit regulator](9c07ad42-0778-4a1c-b30b-f561f672f92e.md) · *markets*
+- [UK’s long-delayed pensions dashboard now due to launch next year](64822545-cd35-44d0-b267-b6231893666b.md) · *ft*
 - [Climate talks drop fossil fuel phaseout and pivot to carbon capture](134dcef4-9453-48bd-bcbd-4180818d3aca.md) · *markets*
 - [Leaked files shine a harsh light on Deutsche Bank](e444203b-c639-4cb5-b35a-75829d2d62de.md) · *ft-view*
+- [UK and EU poised to finalise deal to ‘reset’ relations](912a7730-2428-4d4c-8dde-9c41a99ab562.md) · *ft*
 - [AMD shares fall after short seller report on China links](69fd7870-a2cf-4e75-88bc-a1c4036efded.md) · *technology*
 - [Sage maps out the attractions of the UK’s tech hinterland](0918d3ec-f398-4508-8027-33c0f7327a50.md) · *lex*
+- [The Xi, Trump, Putin meeting and the dawn of a post-western world](01dde30c-977c-4f21-8838-4c3955dfacb7.md) · *ft*
 - [Brazil’s central bank steps in to stem real’s slide since Lula’s re-election](94379926-211c-4ca6-a53a-f7e4df1a2675.md) · *markets*
+- [Law firms that caved to Donald Trump brace for scrutiny from new Congress](4e712188-9dfc-4e2a-b997-3dacde95bf08.md) · *ft*
 - [Anthropic shares jump 17% after record Wall Street listing](2b203097-7c61-464f-810f-962912a133dd.md) · *markets*
 - [Anthropic’s rocketing IPO](a7e598c1-90b2-41c8-917c-f6fca2dfe5ea.md) · *markets*
+- [FirstFT: US approved sale of advanced AI chips to Chinese companies](5fbbe806-37d7-42e4-8235-ce9cbb3f2cdb.md) · *gillian-tett*

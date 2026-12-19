@@ -1,15 +1,18 @@
 # 2026-06-09
 
-101 articles · [June 2026](../README.md)
+115 articles · [June 2026](../README.md)
 
 - [Correction: Steve Bannon](b73a7b04-ca7c-4cea-be62-fc96090f6208.md) · *ft*
+- [JD Vance criticises UK immigration policy](f2991338-72ae-4a02-bd8c-d1e4f3c6dda9.md) · *ft*
 - [Letter: Ageism in advertising](e855898e-ee52-4fd6-86bc-401f92ad9e0a.md) · *ft*
 - [Letter: Software coders suffer too](893fd072-6fbc-4d81-b337-cdd8d88340b7.md) · *ft*
 - [Letter: AI allows sellers to peel away consumer anonymity](c1aaea9b-551e-49c5-a213-f3ef555b0719.md) · *ft*
 - [Letter: UK wealth exodus wave has crested but the tide has not turned](efe5d56d-386c-4d6b-bc80-8c3818ad7992.md) · *ft*
+- [GSK to buy US cancer biotech Nuvalent for $10.6bn](c22fca23-2917-420b-9538-744a093d4b47.md) · *ft*
 - [‘Old people and children are quite similar’: China’s silver economy shines as births plunge](21af91fc-bc15-451a-ad01-5ed4a67dac48.md) · *ft*
 - [Has India lost the AI race? Not entirely](1f456605-4d56-40d3-a3f7-16ad75045f27.md) · *technology*
 - [Chinese exports climb as AI boom fuels trade](703878be-0a8e-469e-9688-c22061e4bae3.md) · *ft*
+- [‘He’s not even a Knicks fan’: Donald Trump booed on return to Madison Square Garden](d43fb34f-37fb-404d-9404-d7e4cdcd1824.md) · *ft*
 - [Israel’s war strategy strains relations with US](c82cd896-7a95-465c-a0a6-3fce3faa9df9.md) · *markets*
 - [Fifa faces empty seats as 180,000 World Cup tickets hit resale market](ac26baee-691d-4e77-9fbf-756aaa463b63.md) · *ft*
 - [Fintechs offer fix to Africa’s financial problems](ca6c59eb-341f-4d9b-b6a6-050ab3e9951c.md) · *markets*
@@ -20,14 +23,17 @@
 - [Max Beckmann’s granddaughter on living with his paintings — and the artist’s love of cartwheels](ec064b2e-7fb5-4507-af38-6daad374e36f.md) · *ft*
 - [The unlikely corporate winners of AI](5ede9d4d-3989-49b5-a282-4722c8d8fc59.md) · *technology*
 - [‘Age of electricity’ lights the path for Sun King’s solar success](635957a4-7212-45fa-a399-89e5cea867f6.md) · *ft*
+- [Nigeria’s big food businesses prosper through insecurity and economic shock](19c07a48-6659-4fec-b6ff-9819aea0f436.md) · *ft*
 - [How Violette Serrat sold her French beauty secrets to the world](7f9a64e5-b0d0-460c-835c-9fa56773a9ce.md) · *ft*
 - [Hungary deploys AI to track alleged Orbán corruption](0c4406da-4ffa-4de9-981a-d5117559cc35.md) · *technology*
 - [Is your home ready for the ‘highlight of the astronomical year’?](c88341a6-ace4-4a74-8358-167ea1914bfc.md) · *ft*
+- [ITV set for World Cup ad record as AI groups pile in](48f2f704-74e0-40e0-b657-253d48e657f7.md) · *ft*
 - [Are you a ‘Pilates gremlin’?](d1df9439-ab93-48ed-badc-1024598afdd6.md) · *ft*
 - [Earnings, not valuations, are fuelling the US stock market](81dcf3a6-2570-48b9-96c7-36a3b4d36767.md) · *markets*
 - [ASML chief warns EU against directing chip supplies](ae7e66f1-1174-4812-b848-d6efd4f9379d.md) · *markets*
 - [Renault to cap defence revenue at 5% as it pushes into drone making](182c4016-3ff6-4583-9eba-49d89cef5ec7.md) · *technology*
 - [BP investors push for change at ‘mismanaged kingdom’](efc11045-0554-45ea-b293-a4fc9a69ea93.md) · *markets*
+- [Will Trump abandon Taiwan?](393548bc-3302-47f1-a40f-4526fba8a755.md) · *ft*
 - [New Covent Garden’s fruit and veg have gone upmarket](d0ce7f26-d2b7-4b5d-b36f-89d82a8366f6.md) · *ft*
 - [US and Japanese banks boost fossil fuel finance, campaign report says](67029f37-3b60-47bd-9fc9-91d543dfc09f.md) · *markets*
 - [Was 17th-century New York really this well behaved?](3353e461-bbc1-4039-be2f-2edb473f2144.md) · *ft*
@@ -56,10 +62,12 @@
 - [PwC investigated by accounting regulator over WHSmith audit](282948aa-76c4-4d5b-887b-35323fe6a8a1.md) · *markets*
 - [Christopher Bailey acquires Burleigh pottery](fdd5e7bc-70aa-4234-a948-e59380a9ccec.md) · *ft*
 - [Drug gangs harness tech in arms race with Europe’s police](1b1333ca-55e6-4012-a92a-1797f0f6f2a1.md) · *technology*
+- [ICC prosecutor Karim Khan suspended amid sexual misconduct probe](8da1388f-8532-48ea-a2f5-8619868d29a7.md) · *ft*
 - [Airbus plans German-led alliance to replace doomed fighter jet](b326330d-41fa-45df-ab3d-7826b16bf7c9.md) · *ft*
 - [Will Keir Starmer fight or fold?](a3fdcb1a-901d-47ac-82c2-ed92f4eaf597.md) · *ft*
 - [Oil market defies predictions of summer supply crunch](78638fc1-8780-4521-9ad1-0793e11604ef.md) · *markets*
 - [So long Tate & Lyle, stock market trivia titan](0f11d7d3-1104-4d32-91f4-8f5ceb861745.md) · *alphaville*
+- [Bridge: 4-0 trump break scuppers grand slam — almost](e5c76e30-3cf5-4fc8-97b5-b397ad878e45.md) · *ft*
 - [Bubblegum gems are summer’s sweetest trend](1ce03d36-c0bf-4da4-83dd-ef12bca31cab.md) · *ft*
 - [Too few women in leadership? Try rewriting your job postings](895c9b12-ff14-4f99-90b4-0c5bb850291b.md) · *ft*
 - [‘Rent now, pay later’ loans target US consumers squeezed by housing costs](114af6b6-74ae-4353-9815-1a15685a038e.md) · *markets*
@@ -70,10 +78,12 @@
 - [Star City review — paranoid Soviet space thriller is fantastically tense viewing](7a04af9b-75ee-4c4f-9c84-e04228dd3f73.md) · *ft*
 - [Jpegs transformed the art market — was it for the better?](db380ae8-6609-4ab6-b3aa-6257ff719595.md) · *ft*
 - [Trump is becoming Jimmy Carter](c6e506e0-4b95-437b-8fad-ac436a71c3de.md) · *ft*
+- [Kevin Warsh’s narrow path to success as Fed chair](2356f040-e8e8-4e8a-b0c3-40861643aab4.md) · *martin-wolf*
 - [Neil Woodford’s W4.0 hits out at FCA’s legal threat](21ee53bb-21e2-4553-801a-418c6a0fcfde.md) · *markets*
 - [How to Rule the World — Stanford’s lucrative bond with Silicon Valley](8897224a-dbe4-4616-a48e-fd7a77e1985c.md) · *technology*
 - [Donald Trump and Benjamin Netanyahu’s paths diverge](a4e66a4e-4545-4557-a0f4-981fea390862.md) · *ft*
 - [Urban pollution in wealthy world still adding to heart damage, study finds](2f86dced-7a1c-432e-9988-0592ebb8ac25.md) · *ft*
+- [VodafoneThree bids for TalkTalk consumer business](0c4d4c67-c082-47e4-a65b-386a9307d45e.md) · *ft*
 - [EU considers suspending rise in Russian oil price cap](a61e339d-7387-4f21-acb0-851732f2d6f5.md) · *markets*
 - [Lessons from Germany’s (entirely predictable) UN Security Council defeat](02125b2b-f560-47d5-8910-c1568aecf05e.md) · *ft*
 - [Brussels orders Meta to open WhatsApp to rival AI agents](dda5bc48-d2ef-40ce-98f7-920bb8cf65ca.md) · *technology*
@@ -92,12 +102,16 @@
 - [The hard truths about England’s receding coastline](78067073-fa05-416e-80e9-065dcee17427.md) · *ft-view*
 - [Why are investors so jumpy?](e7b70df7-2632-4f7e-9462-c22b8e3a4e51.md) · *markets*
 - [Pope Leo meets Trump foe Bad Bunny](57f19d5c-0f6e-4302-8c03-1a19abb34dd3.md) · *ft*
+- [Transcript: Why are investors so jumpy?](c5dfc748-5869-4f42-946b-ad3faaf1f0e3.md) · *ft*
 - [Taiwan’s opposition leader tells US and China not to use her country as ‘pawn’](4f667f6f-efd0-4c3f-ab49-9f0d1099a8ba.md) · *ft*
 - [GM bets on sodium battery tech to challenge China dominance](6a26c6e1-ec55-4a6a-8ddc-18405ca52c9a.md) · *ft*
 - [Apollo hunts for Japanese life insurer to boost growth](7462744e-530e-459b-a89f-581a242bc0f9.md) · *markets*
+- [FirstFT: US and Iran trade fire after downing of American helicopter](53ef52e7-4206-459d-95aa-f172c03a3306.md) · *martin-wolf*
+- [FT Crossword: Number 18,396](2735105c-fcd3-4f19-87e4-c56ffb6b3adb.md) · *ft*
 - [Magistrate shortage threatens English court reforms, MPs warn](6e66b4c4-d9f3-468c-8557-a5303f6da49c.md) · *ft*
 - [Social media platforms warned over role in fuelling Belfast riots](4b62b71c-949a-4600-b03c-813636cf9071.md) · *ft*
 - [Letter: US universities will require more than a court ruling](9e818715-ef7e-4bdc-aa97-6b3be14a38f3.md) · *ft*
+- [Letter: More Treasury ‘control’ is last thing the fast jet needs](34bbdcb6-6bfd-4df8-bab2-cd35f50cc211.md) · *ft*
 - [Letter: EU not eager to replicate Switzerland’s arrangement](7c497411-3836-4c7e-b04e-efff63c7a4cf.md) · *martin-wolf*
 - [Letter: Why audit reform is vital to Britain’s capital markets](93b7d7bd-ce0f-40d0-b5ea-d099059a0cb0.md) · *ft*
 - [Letter: Fifa gets off lightly in your analysis of its finances](f5b8ec55-da1d-4cb6-9fe0-30f380b08165.md) · *ft*

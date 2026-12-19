@@ -1,26 +1,34 @@
 # 2026-10-01
 
-71 articles · [October 2026](../README.md)
+105 articles · [October 2026](../README.md)
 
+- [Philippines’ central bank braces for ‘Godzilla’ El Niño](390fafe6-88bf-4564-978d-4774e2b75e8d.md) · *ft*
 - [Letter: Methane offers shipping its route to a green future](439d160d-12e0-4b2f-a052-1eeea273adaf.md) · *ft*
 - [Letter: The woman whose maths put John Glenn into orbit](9bbac86f-7c03-4232-86be-49275da35fd9.md) · *ft*
 - [Letter: How a marching dispute could set back Irish unity](fa7266ed-72a5-49cc-a0fc-4359628d770c.md) · *ft*
+- [Letter: Do not let falling birth rates undo school reform in London](dcd9a8e5-5d9b-499e-ac90-316033def02f.md) · *ft*
 - [Burnham suggests UK could rejoin EU](065ce952-1696-4baf-be1c-0a87f08e6293.md) · *ft*
 - [China’s Tencent leases 100,000 chips from Oracle to accelerate AI push](8799b33d-f07c-4a03-82f0-bf5d3d1d29e9.md) · *technology*
 - [US Big Tech gets the most facetime with EU](49874025-4ad6-41a9-8777-098f1c530b29.md) · *technology*
 - [Could AI really end humanity?](e6f7ac91-8741-4b90-ab23-a6b4f7c9e348.md) · *technology*
 - [The ultimate rock ’n’ roll furniture](0b0399f7-0d70-48eb-ab4a-c56370b5be12.md) · *ft*
 - [Big Tech out-lobbies European companies in Brussels](817f40f7-d4ac-43ee-beaf-12cfac08c621.md) · *ft*
+- [Inside the 15th-century Florence palazzo restored for rentals](71576750-786b-4ece-9df4-b4285fd9db2d.md) · *ft*
 - [Postcard from Corsica: our overambitious hiking holiday](aeb50074-5a5b-4e2d-b316-f98c851ca467.md) · *ft*
 - [Exclusive first look: HUMM, New York’s hottest autumn restaurant opening](a403b903-dd06-4631-a86d-012eccd5e21d.md) · *ft*
 - [Cultured: the indie magazine with outsized influence](aeb5c8b0-2e4a-436d-a92c-5a81e4fbee7f.md) · *ft*
 - [Call for entries: Africa’s Fastest Growing Companies 2027](22c19cfe-374d-4920-8642-32b58658dd6f.md) · *technology*
 - [How to host an upstate garden party, with Dorian Grinspan](f07be34c-87ac-459f-9536-c256c4b2bd21.md) · *ft*
+- [China’s bigger, better batteries](b84778e5-ce8b-4baa-9ca7-402cdf277b4d.md) · *ft*
 - [Lab-grown meat: moral mission meets market realities](e41b609a-8762-43c2-bcfc-eaa61ec0cebf.md) · *technology*
+- [Inside the Nobel Prize in literature](4c4197fa-7b16-4c34-a0cd-7f4ab1d84cf0.md) · *ft*
 - [Auditor RSM explores IPO to ward off private equity-backed rivals](3a3334fb-981d-4cd3-9f35-e3289578b0fa.md) · *ft*
+- [FT ranking: The UK’s Fastest-Growing Companies](92195205-ac56-44ad-a7e9-6c944f12b89f.md) · *ft*
 - [How Europe can stall Russia’s hybrid war](cd2e89d3-2606-4116-b523-309450462d2b.md) · *ft*
 - [EU questions Binance over continued operations despite wind-down order](534b6887-63ac-49c7-a816-a81edd2e8de1.md) · *markets*
+- [Korea at the British Museum — a broad-brush survey of two millennia of creativity](c83898ab-8bea-4b50-8f52-bc95db3443ee.md) · *ft*
 - [Louvre boss vows to instil ‘culture of security’ after heist](8be64ab7-81eb-48dd-8baa-e1c413a838e8.md) · *ft*
+- [East of Eden TV review — Florence Pugh is unleashed in a pungent retelling of Steinbeck](58ef9b2e-80bc-47fd-83f1-7cc8ea160a1d.md) · *ft*
 - [UBS should make the positive case for staying Swiss](8bece01e-0284-402c-9cc6-db4adfdd02ad.md) · *markets*
 - [King’s bank Coutts hit with new lawsuit after ‘debanking’](dba1f631-2804-43eb-8bf9-858e0fc5c09d.md) · *markets*
 - [Nigella Lawson’s top tips for exploring the smoky, savoury side of maple syrup](bc762943-edf0-4d75-bc25-d4a8b33dd4eb.md) · *ft*
@@ -31,44 +39,70 @@
 - [Transcript: US Big Tech gets the most face time with EU](b869f95f-6adc-4537-a0cc-e165a815a961.md) · *ft*
 - [Why we can thumb our noses at AI](dd33034e-86f0-48b6-b62f-4a32a5334be0.md) · *technology*
 - [Boots set to get carved out of private equity](bc38ab9d-d8b1-4f48-a804-f7c186e98b9b.md) · *markets*
+- [Transcript: Could AI really end humanity?](cb263cd8-b63d-4382-958b-fd06ee4f120e.md) · *ft*
 - [Eurozone borrowing costs surge in global bond rout](e485a228-1efe-426b-addc-26069ba48bf3.md) · *equities*
+- [France and Germany inch towards grand bargain on EU car regulation](ff64e3ef-0a37-489c-a79d-b02c29502a75.md) · *ft*
+- [Indian Flydubai pilot praised after disaster averted](1e6d2a9b-dc37-4b19-91e3-0a76fd01b673.md) · *ft*
 - [FTAV’s further reading](9af7e02c-3b08-4c95-b61f-714a65d7316d.md) · *alphaville*
 - [An optimist’s guide to the bond market](4ab6df98-f14d-49d1-a170-8087dc517b08.md) · *unhedged*
+- [Boodles in the pink with Argyle diamond haul](639e1943-a5fc-4869-bac8-95cf3c9fe4e8.md) · *ft*
 - [Embattled New World pays $430mn to abandon Hong Kong airport mega mall](68210efa-4b9b-416d-a867-0334f1410753.md) · *ft*
 - [UK house prices fall as higher mortgage rates ‘subdue’ market](8702be93-442f-49c5-ac48-f06c541bc7af.md) · *ft*
+- [Japanese companies exit China in record numbers](3d58c75e-035b-4958-89e7-2b2369e3a432.md) · *ft*
 - [UBS pushes back against investor call to leave Switzerland](3334f6eb-5eab-4340-a5b7-a2bd0b5f46c8.md) · *ft*
 - [Japan plans $140bn AI data centre push with Dell and Jera](ec55a734-243b-43a2-93ea-8652d6b99309.md) · *technology*
+- [UAE investigates if Flydubai attack was ‘terrorist activity’](8ead762e-88a0-4227-80b5-7aa605caf6ea.md) · *ft*
+- [Andy Burnham’s ‘triple lock’ move reallocates, rather than reduces, spending](690967a3-0db5-4dff-9f16-dbf0e9ccc5a6.md) · *ft*
 - [Four potential positives from higher bond yields](96e004e0-43ab-46e6-9116-fabfc7251496.md) · *markets*
 - [It’s raining AI, and won’t stop!](b82a68aa-f29a-4a88-b1e1-65f7e4f18e6c.md) · *technology*
 - [Bank of Japan’s summary of opinions points to accelerated pace of rate rises](c8b3090e-8531-4911-8e9d-6eefbefb4c70.md) · *ft*
 - [Starbucks opens first cafés in China’s Xinjiang](352e32dd-9dd8-4544-a807-9ec1a4904105.md) · *ft*
+- [The awesome appeal of aso oke, and other Nigerian ceremonial robes](79c49c4b-8cfb-4099-a67a-28967c5d2e5b.md) · *ft*
+- [Wachtell hires former Manhattan US attorney to strengthen litigation ranks](b667bf40-1bd5-4565-a7bf-79ba9aae71f2.md) · *ft*
+- [Flydubai scare revives Israel’s hijacking trauma](b6021793-741f-4b76-beab-20f1b672d014.md) · *ft*
 - [We have forgotten what budgets are for](e4c0610f-c88e-47e2-a062-46115f08d656.md) · *martin-wolf*
 - [Music Thing’s compact synth will make a composer out of you](d69bc1c2-c01a-4f8c-82a1-912e1fc50183.md) · *technology*
 - [An AI sovereign wealth fund isn’t progressive — it’s techno-imperialism](bc178357-793b-45d8-ae3b-d5929159c243.md) · *technology*
+- [Gillian Anderson and Billy Crudup slug it out in Who’s Afraid of Virginia Woolf? — five-star review](f63153af-5e92-48bd-ba9d-4d404c1e7240.md) · *ft*
+- [The crazy cachet of a colour-block kitchen](6d644883-c27b-45c9-aef7-445d74fa3efc.md) · *ft*
+- [Who should pay for the LA wildfires?](2bd7efcf-db16-476c-89ac-5ac82244364b.md) · *ft*
+- [Burnham’s wake-up call for the right](4014fb8e-3614-43ea-990e-733f1f002959.md) · *ft*
+- [France seeks to rein in pensions and state salaries in 2027](5d82d5d0-458f-4368-a019-9f101fef6d2b.md) · *ft*
 - [Accenture shares surge as consultancy confounds AI fears](e1074ce0-cd16-4a91-9934-50df917b3b20.md) · *ft*
 - [The AI Shift: Is AI supercharging science?](45088042-61e6-43e5-b120-e810fecb8906.md) · *technology*
 - [Is circular financing in AI a problem?](87875b20-4081-4511-9afe-4ee389409742.md) · *alphaville*
+- [Partita — Barbara Kingsolver’s virtuoso novel of loss, social class and music](ef3076d1-8aaa-4f1a-8b25-3ba3fe7c4927.md) · *ft*
 - [Australia’s banks show how to prepare for cable blackouts](fba5c097-5df7-43aa-b78a-2068266eb2be.md) · *technology*
+- [Pete Hegseth announces creation of Autonomous Warfare Command](04fcaf7d-09f3-4cc9-9261-02adf8c13756.md) · *martin-wolf*
 - [Train driver accelerated through red signal before fatal crash](3a1fb601-9119-4eb6-bfc8-305e281cc7e4.md) · *ft*
 - [EU countries in crisis talks over release of diesel stocks](0234bcc7-386c-40b6-9f04-88aef3a1e24c.md) · *markets*
+- [Israel flight near-miss triggers election furore](4b5acc10-eb69-429b-9617-888d2172177a.md) · *ft*
 - [International Criminal Court cuts ties with Axa over US sanctions](e071ee77-2028-4f40-b7bf-fff19e51c47c.md) · *ft*
 - [Do US lawmakers finally have capital in the crosshairs?](716c3491-6547-4c81-bc42-87136aecdac0.md) · *ft*
 - [Dealmakers line up to test EU’s appetite to create European champions](122e55bb-b0f9-4106-823d-ac2a435d96d9.md) · *ft*
+- [Knife: The Attempted Murder of Salman Rushdie film review — a defiant survivor’s story](9033cd3f-afd0-4064-a20f-f710d8c1b4dc.md) · *ft*
 - [BT seeks government nod for potential TalkTalk takeover](4b87328c-17da-484d-a92a-0f3582f76f02.md) · *ft*
 - [Ethan Hawke and Russell Crowe shine in gold-running drama The Weight — film review](6d540c8a-3006-4ef3-9c2e-0222d057546b.md) · *ft*
+- [Extra Geography film review — droll coming-of-age story captures the pains of girlhood](8cd363de-5339-48ae-b2bc-166b2cf7885e.md) · *ft*
 - [Verity film review — this twisty Colleen Hoover adaptation is a convoluted dud](a8501c31-c42a-450f-b072-41f99f09dc86.md) · *ft*
+- [Burnham criticised over support for Manchester City owners](1206b356-e62b-4e18-9925-e8dd0a283fc4.md) · *ft*
 - [Taryn Simon goes down the FBI rabbit hole at the Guggenheim](d2e3e65a-3fe5-4462-96e2-135a237e1367.md) · *ft*
+- [Supermodel Naomi Campbell overturns UK charity trustee ban](f38f9730-b1a4-440a-8be8-ba1858088743.md) · *ft*
 - [France meets fiscal reality with a crunch](e7c1da68-aed3-471d-911f-0b6086a327ec.md) · *markets*
+- [British-Iranian man arrested under terror laws over RAF Fairford incident](a85c5d06-5f8d-4163-8cd6-e42df9f137cb.md) · *ft*
 - [Europe should take Trump’s diesel ban seriously, if not literally](a357ac2d-fead-4df2-a5cf-cf1aa94cf7a9.md) · *lex*
 - [Ex-HSBC banker banned for dodging £5,900 in train fares](ed5aae75-e06b-49bc-8e96-6c596f88f2c7.md) · *markets*
 - [Top Fed official signals central bank will keep rates on hold in October](e3a53272-385d-40a8-ac77-408f4c136f6f.md) · *ft*
 - [Europe braces for ‘severe hybrid attacks’ from Russia, says Friedrich Merz](04992c30-21da-46f3-8b95-ca82b2791521.md) · *ft*
+- [Bolivia arrests attorney-general after US accuses him of protecting drug traffickers](21f0822e-eb0b-4056-bcf2-2b6e2a14c221.md) · *ft*
 - [US mortgage rates jump the most in four years in blow to housing market](22779c05-8bda-423e-b5bf-6839d597f499.md) · *ft*
 - [Hyperscale my debt!](27c2e30d-dfce-4f5d-b098-b1c072efa075.md) · *markets*
 - [Andy Burnham searches for UK alternative to Palantir](9a6e17fe-55e4-4a6d-8761-8346ec765ba9.md) · *technology*
+- [KPMG general counsel retires after Australia whistleblower scandal](a559761c-ba97-451f-b97c-4379dfbc5878.md) · *ft*
 - [Celebrity Traitors series 2 review — the last bastion of water-cooler TV is stronger than ever](5c3e9027-0879-4b5c-911d-362cb23cdd64.md) · *ft*
 - [Investigative outlet deepens antisemitism claims against French far right’s Jordan Bardella](e567ed25-d871-44ac-ad39-aee135eeb6d6.md) · *ft*
 - [US deploys thousands of troops to Middle East as Donald Trump weighs strikes on Iran](352e14c5-267d-4c8f-981d-6ae8bea531f9.md) · *ft*
+- [Nike to cut jobs as it forecasts revenue decline in the coming year](08eeee4a-903b-4889-92ef-61ebaeea682a.md) · *ft*
 - [US puts sanctions on Kremlin-backed fintech A7 for allegedly assisting Iran](29e2d078-4476-41f2-a180-faf0b2001068.md) · *markets*
 - [FirstFT: Putin has told military to abandon rules of war, Zelenskyy says](56b239fb-3c85-4b8e-a274-d028d3b153a0.md) · *gillian-tett*
 - [Branching out: Audemars Piguet adds Royal Oak jewellery line to court female buyers](eda1c5cb-e88b-483e-b10d-4a4c8b9c8c2a.md) · *ft*

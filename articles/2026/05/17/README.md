@@ -1,6 +1,6 @@
 # 2026-05-17
 
-47 articles · [May 2026](../README.md)
+49 articles · [May 2026](../README.md)
 
 - [The many joys of small talk](d71e5f18-5703-451a-8e9f-907b02c52c84.md) · *ft*
 - [Trump’s pick for Republican primary beats senator who voted to impeach him](e2aca448-a6db-4322-b14f-f461c827f347.md) · *ft*
@@ -21,6 +21,7 @@
 - [The disintegration of British democracy](345d6b73-6812-4c34-ab4f-9565805e0f05.md) · *ft*
 - [EU plan to slash steel imports will hurt Ukraine, officials warn](501e3207-4a9e-4edb-9a80-812cbfbd4f46.md) · *ft*
 - [Record high Japanese yields trigger bets on repatriation](6e363bc3-3114-4ddf-9f3b-67f031b3ef92.md) · *markets*
+- [Gulf freight rates jump as shipping companies turn to trucks to move cargo](0c2adc44-5dcf-4273-943e-9899a1ce44ff.md) · *ft*
 - [How Britain can tackle its mountain of unpaid energy bills](f687a5b7-bc66-44a7-887a-a8c8877c4457.md) · *markets*
 - [Bain Capital closes largest Asia fund after raising $10.5bn](cf65b157-6a10-4525-851b-508333ee94d0.md) · *markets*
 - [‘Nervous energy’: US wind and solar projects at risk as tax credits expire](33fd64e1-f389-4205-a944-cf132ebb5037.md) · *ft*
@@ -30,6 +31,7 @@
 - [Britain gets the politics it deserves](0cb0f4c5-c324-4626-9b5d-cec7726264b7.md) · *ft*
 - [Donald Trump Jr’s VC firm touts ‘patriotic capitalism’ in investment push](712a6afa-23e3-480c-a530-6b79cd08a17c.md) · *ft*
 - [WHO declares global health emergency on Ebola](aa55ba2b-8476-4718-8d28-5f60df6ff19c.md) · *ft*
+- [Andy Burnham plays down rejoining EU after Wes Streeting advocates Brexit reversal](6338ad6f-cf26-44c6-96e4-c64f1db615dd.md) · *ft*
 - [The future of America’s military industrial complex](713d7483-0ca6-46ae-b287-c501b5d81644.md) · *technology*
 - [In America, wealth taxes mean wealth flight](3423cb74-53c0-4884-b276-104693fd4be5.md) · *ft*
 - [UAE says drone strike caused fire at nuclear plant](c4b786a6-55d4-4689-b19e-48a48f7946e6.md) · *ft*

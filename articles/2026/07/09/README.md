@@ -1,6 +1,6 @@
 # 2026-07-09
 
-93 articles · [July 2026](../README.md)
+103 articles · [July 2026](../README.md)
 
 - [South Korea’s AI chip boom separates the haves from the have-mores](908a1949-fe57-4708-8e65-fa3d7cd56ddb.md) · *technology*
 - [Marine Le Pen ordered to wear electronic tag as part of embezzlement conviction](cbb4954c-99fe-4bc7-b737-b6df1266e913.md) · *ft*
@@ -10,13 +10,17 @@
 - [Letter: Northern exposure](511af489-3226-4244-9921-ab1e6ec194af.md) · *ft*
 - [Letter: Mathematics opens doors across industries](1b5d0c1b-cebf-49d5-b8c0-d1d6c8cc27d4.md) · *ft*
 - [Letter: Britain is still dependent on the kindness of strangers](39c8f9c2-cfaa-44dc-806c-8d50a5efcf12.md) · *ft*
+- [China’s factory gate prices surge over Iran war turmoil](0be6ad24-1f91-4b5a-96cd-36d390cb22c7.md) · *ft*
 - [What would a far-right government in France look like?](b6829eb6-0c88-4875-8574-169c48903cd5.md) · *ft*
 - [The cost of a broken ceasefire](e9cce308-d31c-4154-9e0f-15a61511dc78.md) · *ft*
+- [Wyse London clothing founder: ‘I started the company at 49 — with no pension’](98d8120e-f2c6-4d42-b6b1-8909c59db393.md) · *ft*
 - [Ghost of 1997 financial crisis still haunts world’s best-performing stock market](f401f981-c2c8-4dfe-8363-d3d4c1a8d3ab.md) · *markets*
 - [The agony and the ecstasy of Lorenzo Musetti](6e9c0a80-9430-4a0a-8f8c-92fe6c4aba63.md) · *ft*
 - [Chinese companies use rare earths ban to squeeze out foreign rivals](541e9027-1e3b-49d8-bfdb-4b54fba1a97e.md) · *markets*
+- [EU’s border check needs complete ‘overhaul’, says Greek airports chief](83ae0ca8-ccce-4253-abfb-4c204f24bbbd.md) · *ft*
 - [History is the luxury in Sarah Stanley’s 17th-century Cornwall retreat](d9df544e-df10-4ab5-bf11-e902e4ae081a.md) · *ft*
 - [Users by Beeban Kidron — how to make Big Tech behave better](e72abe8a-9fa4-44be-ba9d-c31728e05cc0.md) · *technology*
+- [Britain’s power problem](17eb685f-ec11-4e0c-8b9d-a38ff6e64719.md) · *ft*
 - [Postcard from Paris: joining the party brigade at the Firefighters’ Ball](bd07af81-e0e9-458d-9b08-7c8837fb18f9.md) · *ft*
 - [What would Wagner think of the Bayreuth Festival in 2026?](681a82ab-23c0-452f-86f3-43c7edd415cc.md) · *ft*
 - [Who wants to tax a billionaire?](bf1892d7-f9ef-479c-a1fb-f8dcb9efa328.md) · *ft*
@@ -39,6 +43,7 @@
 - [FTAV’s further reading](7286c915-6f07-42b6-8311-e0d147ae010b.md) · *alphaville*
 - [Hong Kong’s Mideast pivot and China’s AI persona woes](1ce77001-dc0d-44a9-bfd4-0dbb10ec27e5.md) · *technology*
 - [Little House on the Prairie, Netflix review — a gripping new take on the beloved saga](2fdb9f08-babe-4b2e-bbdb-87098ab9418a.md) · *ft*
+- [AstraZeneca shares slide after heart treatment disappoints in trial](764dd885-eab6-4648-bfe0-9691b458b30e.md) · *ft*
 - [World’s largest meat group JBS scraps a key climate goal](2d82d126-f634-487c-add8-8622e57b2af2.md) · *ft*
 - [Farage’s finances risk derailing his project to own the British right](11f452b7-9961-4f6d-8148-017bcad47ee0.md) · *ft*
 - [Eurostar orders trains that can cope with 55C ‘Saudi’ summers](b9ed4857-18bc-41c8-b24e-806534a35c23.md) · *ft*
@@ -48,6 +53,7 @@
 - [Europe’s ‘China shock’ panic is ill-informed](5817f869-7b5d-4260-87b3-1500750172e0.md) · *ft*
 - [Around the World Cup in seven days](64b16d44-42d6-4191-9e4d-9cf68aaa9b30.md) · *ft*
 - [An athlete’s guide to healthy feet](d827b1cd-1fa5-42cf-b752-b0c0dae85081.md) · *ft*
+- [European heatwave damps sales growth at clothing retailer Uniqlo](658be750-7b0f-435c-ac02-9e336455d650.md) · *ft*
 - [China could be the US tech hedge](0306bdaf-4465-4c3c-94e2-44f2c53373e2.md) · *equities*
 - [Bonnie Tyler, singer, 1951-2026](221cb005-80fb-49a1-9323-0d10ff86ff19.md) · *ft*
 - [Devolution has no easy answers on ‘fairness’](f4aa1c46-120b-4c24-876f-836cc07ba178.md) · *ft*
@@ -65,6 +71,7 @@
 - [Wall Street set for bumper $140mn payday from SK Hynix listing](592f39a2-2f15-4b6a-8506-8c28530b213b.md) · *equities*
 - [US strikes Iranian railway bridges on route to city of Khamenei’s burial](4b1df8e8-cc24-4991-a900-cde0d25f0f68.md) · *ft*
 - [Shoot the People — photographer turned activist Misan Harriman steps into the frame](f8dd78df-57b1-454f-89e1-fd2f80070aa5.md) · *ft*
+- [Italy expels Russian diplomats suspected of running spy ring](9268f8b9-4fb5-4625-943b-dcb42064eb12.md) · *ft*
 - [US renews Iran strikes after Trump declares ceasefire ‘over’](3e46e14a-1b13-435e-bd9a-eaa7d5015e7d.md) · *martin-wolf*
 - [Minutes from the ECB’s June meeting confirm rise in inflation risks](885b1c1a-17a2-4180-b0eb-51c331713018.md) · *ft*
 - [Peking duck dispute heightens EU-China trade tensions](1a4765e3-07c3-4633-bd9f-e01c31474d7b.md) · *ft*
@@ -75,8 +82,11 @@
 - [How much is AI hacking your emotions?](806d4eb3-fe0b-496f-804a-b4a444e94896.md) · *technology*
 - [Computacenter shares rise as FTSE 100 new entrant taps into AI boom](28095772-f994-45a9-991f-2cd5f509bddb.md) · *technology*
 - [Moana film review — an entirely needless live-action remake? You’re welcome](ea416766-9c74-4ffc-89d9-7601e33e4f30.md) · *ft*
+- [Rosebush Pruning film review — self-satisfied satire is too desperate to shock](96a7ef9b-dd5b-4cf4-a0e3-fba184873188.md) · *ft*
+- [Life Support film review — Gaza hospital documentary is hard to watch but essential](57f69c3c-c96a-49cf-b99a-fecec682247f.md) · *ft*
 - [Business model in terminal decline? Try a round of golf](085367b8-0b1c-4f24-a89d-b13550e8b51b.md) · *lex*
 - [World faces growing diesel supply crunch as Russia cuts off exports](48959ee1-ccb9-48dc-8d85-1422a63ec234.md) · *markets*
+- [Banijay picks London as new HQ for TV maker after $8bn merger](95a07d55-9495-418d-8f91-540bdbb2b404.md) · *ft*
 - [Ukrainian spy accused of killing Monaco hit woman shifts blame](53a3611b-f64c-41af-a7db-b31731edd43e.md) · *ft*
 - [Britain’s unsustainable mental health bill](64d78562-b31d-4cdd-9596-ae19d2114071.md) · *ft-view*
 - [Microsoft’s early AI lead has become a test of faith](753bd818-524a-46f3-9026-e2fae74c2167.md) · *technology*

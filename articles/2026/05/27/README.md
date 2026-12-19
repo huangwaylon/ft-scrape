@@ -1,6 +1,6 @@
 # 2026-05-27
 
-104 articles · [May 2026](../README.md)
+111 articles · [May 2026](../README.md)
 
 - [Letter: AI’s heinous split infinitive](8f561d13-d371-4ff4-8814-b23f2506e948.md) · *ft*
 - [Letter: The fiscal fallout when investors spurn bonds](f9a5261b-bbc7-47e9-b5c7-f2c5376eeeee.md) · *ft*
@@ -13,6 +13,7 @@
 - [World’s biggest EV maker weans itself off supply-chain finance](336bf35b-a87d-49e8-95d8-36a0f234be5d.md) · *ft*
 - [Samsung workers set for $400,000 bonus after deal to share AI profits](1b7625e7-e9ab-4660-aff5-c1e333c31a5c.md) · *technology*
 - [AI Labs: Elon Musk wants AI in space](08d0f837-a4ed-4081-ba39-7026bf15a46a.md) · *technology*
+- [BP shakes up its leadership … again](434cb370-e8e7-4654-9d46-976a3e2995f9.md) · *ft*
 - [The 18th-century woman who made saving possible for the poor](b8ef4d81-d3b7-452e-a8dd-6a33b6af050b.md) · *gillian-tett*
 - [Eurozone issuers turn to non-euro debt in hunt for new investors](372925fb-1701-44fc-a1f2-6b8213bafe28.md) · *markets*
 - [Working it: when high fashion mines labourers’ attire for the runway](90e744d0-6b95-41ca-92f0-d9a4ac6e3ca9.md) · *ft*
@@ -54,6 +55,7 @@
 - [How the EU quietly backed away from talking up its mutual defence clause](bf66ad50-3004-4893-a182-1301cd86663e.md) · *ft*
 - [AI’s mixed economic signals](c532aac6-e13a-4e0f-bfe0-8418db1ed7fb.md) · *unhedged*
 - [UK household energy bills to rise by 13% from July to two-year high](080db498-9e03-456f-a6e2-dae19f73552c.md) · *markets*
+- [Byju’s founder sentenced to jail in Singapore for contempt of court](a8c3888d-8659-441c-b65a-698b0f89db44.md) · *ft*
 - [Dulux owner AkzoNobel rejects €13bn attempt to gatecrash merger](2b229ee4-fc74-4fc3-96b5-96cbe9ef88d2.md) · *ft*
 - [Israel ratchets up its offensive against Hizbollah in Lebanon](6b436679-a7de-4004-b61e-4bd7fe4f69cc.md) · *ft*
 - [Donald Trump risks triggering financial crisis with Iran war, warns ECB](88ec90e1-2927-4cb0-afbf-2df1ca6d53fa.md) · *markets*
@@ -67,16 +69,20 @@
 - [Waitrose steps up competition for affluent shoppers with price cuts](b6626e4a-a237-4477-b89b-ec85e02c3958.md) · *ft*
 - [Student loan system acts as ‘tax on ambition’, graduates tell MPs](1e2565db-897d-4669-a457-4199b22c1afc.md) · *ft*
 - [Japan fails to grapple with past in Shōwa spectacle](05daaf09-4cdb-4d2b-a2b9-7b81ad199cc0.md) · *ft*
+- [Spanish police raid offices of ruling Socialist party](6cda86f8-833c-4615-ac4d-6d6b4c48d0c5.md) · *ft*
 - [La Fille mal gardée at the Royal Opera House is free of glitches — and ponies](9e24cbea-4d45-4349-9c5f-45fcd2350b98.md) · *ft*
 - [Pope’s appeal can’t change the AI race’s risky logic](09089fa8-d2d8-4328-92b5-5a4a186e6523.md) · *technology*
+- [Why Anita Zabludowicz is putting £20mn of art up for auction](1cf4bfed-af2f-41d9-a010-9233f1dcab95.md) · *ft*
 - [Memory chipmakers ride AI boom to join trillion-dollar club](463052d8-b452-4640-88e4-844e8e435736.md) · *technology*
 - [How Brexit made Britain a European country](5cda29fb-0a58-4cb6-97d6-4f9b12686d1c.md) · *ft*
 - [Bolloré deals blow to Bill Ackman’s €55bn offer for Universal Music](92234606-e1b7-4a51-8511-e0664edddf71.md) · *ft*
 - [Births in England and Wales fall to lowest level since 1977](78b75687-62d3-4847-a950-7e0a79256390.md) · *ft*
 - [The politics of unrealistic numbers](002d15f9-b3cb-46c8-85a8-24864ef99cda.md) · *alphaville*
 - [Kenneth Branagh returns to the RSC after 30 years in a passionately theatrical Tempest](b5713fdd-b0eb-4e56-989b-60881ee09077.md) · *ft*
+- [Lululemon shakes up board as part of truce with founder](33577f59-1ee6-42f9-bbb0-43af60c447ef.md) · *ft*
 - [Doctors in England to strike for 4 days in June](dd323161-d527-4c45-90c0-995fbffef2d4.md) · *ft*
 - [Sotheby’s puts $30mn estimate on Tyrannosaurus rex named Gus](4bfb07f6-5d1a-478f-b632-6a9b51bc82e2.md) · *ft*
+- [First Abu Dhabi Bank exposed to insolvencies of MFS-linked properties](03b89f90-ddf8-44ef-a09a-449cd75ebf97.md) · *ft*
 - [Central banks complete successful tests of cross-border blockchain payments](c667ae01-718d-4f1e-a3bd-b2477d74c33e.md) · *markets*
 - [Iran’s ultra-hardliners lash out at negotiators over US talks](8245ea80-059f-44d2-8e72-8fe1308dd18b.md) · *ft*
 - [Donald Trump says rising economic costs will not force him into Iran deal](c79efc18-7c4f-4ff6-8f12-687892b5bd6f.md) · *markets*
@@ -86,6 +92,7 @@
 - [Data centre owner DigitalBridge buys energy PE firm ArcLight for $1bn](99ef6efa-9c0c-4886-84df-ed6570f33f2b.md) · *markets*
 - [Et tu too, FTSE Russell?](8c580237-c45e-4d11-b0e0-ebb4ef766580.md) · *alphaville*
 - [My five lessons from judging this year’s International Booker Prize](ef72d7cc-11ac-4f48-8788-f17ef62f8c0f.md) · *ft*
+- [Jamie Dimon says JPMorgan could spend up to $20bn on a new acquisition](4fbe0b56-1371-4abc-b209-491ece0cc019.md) · *ft*
 - [Fifa subpoenaed over World Cup ticket practices in two US states](f18c41b8-fd5a-4923-ab5c-fbd3ac519cd7.md) · *ft*
 - [The future of consulting](262cd7b0-7d21-4587-a60e-ecce16ce44f1.md) · *technology*
 - [Want to predict central banker behaviour? Look to their birth date](9c36d4fd-e475-494c-8fd3-be473501377c.md) · *ft*

@@ -1,47 +1,87 @@
 # 2026-10-26
 
-50 articles · [October 2026](../README.md)
+95 articles · [October 2026](../README.md)
 
 - [Lula is re-elected Brazil’s president in knife-edge vote](7585a18f-88d9-4fcd-882d-ed938c7c9c41.md) · *ft*
 - [Letter: Audit safeguards are not ownership structure alone](74ee2bb6-624c-4689-acae-54ace09be76d.md) · *ft*
 - [Letter: Data centres ought to heed lessons of the early internet](b1ad81fb-c7e6-4c36-83ec-98967314900e.md) · *ft*
 - [Letter: Farmers’ anger is justified, but they must not overreact](280fd4bb-2c81-433c-8197-b2873ce34ff7.md) · *ft*
+- [Letter: In the American west, let markets set price of water](3ea5d029-3aa1-4aca-9257-97246b056d89.md) · *ft*
 - [Letter: Putin is a humanitarian — or at least Witkoff says so](17b04b3d-20cd-4072-9a05-f95afc50cc10.md) · *ft*
+- [Letter: The UK’s teapot capitalism?](823a377f-0724-4bb0-a4d3-bb753fb4ad2e.md) · *ft*
 - [Letter: How World Bank gets private capital to low-income countries](95ee8d00-8e5d-4b7d-9e49-a1eed490231e.md) · *ft*
+- [After stunning victory, Lula will face a deep hangover](5c283ba4-37cf-4b0e-81f3-6df04b29529b.md) · *ft*
+- [Transcript: The Bethlehem Project — Voters feel anxious and uncertain as US midterms near](80301977-8426-4425-b496-3c045fa8863f.md) · *ft*
 - [AI has changed banking — but not the lessons I learnt](16a51be0-ddfd-4e45-ae8b-236d6ff99d63.md) · *technology*
+- [Politicians should ‘look at the UK economy as a CEO would’, says Lloyds Bank’s boss](825591c9-b5d6-4a6d-99b1-a00b2cb22fb2.md) · *ft*
 - [Kone tries to limit asset sales as it seeks Brussels’ approval for €29bn megadeal](133c0f88-419e-4c6a-ada2-a911ffd90754.md) · *markets*
+- [Guernsey, Jersey and other havens rake in revenues from global minimum tax](4c3bf863-b21b-4626-83dd-26c6da3f0d8d.md) · *ft*
 - [Can Pakistan’s military government make the economy grow?](14242b5e-0975-4c7d-92fd-e7c04e87238a.md) · *ft*
+- [Six makers ‘challenging what’s possible’ at Design Doha](eb934de3-6c27-42c4-a3a2-f72f38763002.md) · *ft*
+- [A sustainable guide to sweater season](f2bb58bc-41c1-46bd-bdfb-29b57a5142b6.md) · *ft*
 - [Music Against the Night by Yiyun Li — life in a minor key](c8d2cf31-6ab5-47be-b369-e48dfe09a7f9.md) · *ft*
+- [Paris getaway: cycling the Chevreuse Valley](f8d1d1d3-d4fb-4a92-880e-480669fa4452.md) · *ft*
 - [Junk borrowers are stuck between a $2tn rock and a hard place](053a8758-2814-45a5-87ca-0c71ce5f7816.md) · *markets*
 - [Tesla’s AI ambitions take flight as rivals race to keep up](c8db9b39-1922-41f3-b8e9-4488d16f8a2c.md) · *technology*
+- [How science built — and divided — the US](6d3d7f31-83f7-42e6-a696-fb0ae9d02de1.md) · *ft*
 - [Why class matters in America](a1a6d129-f271-49de-bdbb-671e660b0749.md) · *ft*
 - [We need to know if AI agents are accessing British services](a2be99e5-b952-495f-9776-1ce7e4f994aa.md) · *technology*
 - [Chinese wind turbine maker builds European firewall from Beijing](fa2bdd53-29dc-4e3f-bbd2-5510da3cd88c.md) · *technology*
 - [‘Do no harm’ — what gilt investors want from Healey in the Budget](244ae9ad-0778-4afe-8b6a-c2b1b9f81771.md) · *markets*
+- [Bid for lunch with a top FT journalist in our charity auction](95401223-5dc2-4483-b438-c8bfc2e4d8a3.md) · *martin-wolf* (gillian-tett)
+- [Deloitte boss gets 45% pay rise as firm cuts jobs](38eb5a47-0d36-4395-b972-4723998b0b9c.md) · *ft*
 - [UK financial ombudsman hits phones to cut through AI hallucinations](5f56b300-f8a6-4834-a2e6-75902880ef87.md) · *markets*
 - [EU weighs mirroring Donald Trump in securing critical minerals](cfb2e934-0000-42e6-93a4-4dffa56f11a8.md) · *markets*
+- [Transcript: Serbia’s strongman leader voted out](8e5f3218-c27b-411e-9003-a4bdfa0d4b84.md) · *ft*
 - [Alexandra Wilson-Elizondo: ‘People are asking the wrong question’](c16a902b-4d6e-45bc-9012-351ed8fe9723.md) · *unhedged*
 - [The rise and fall of the £150bn ‘diversified growth fund’ phenomenon](cec7ecab-27fa-41ce-93f8-e6a6061599d1.md) · *alphaville*
+- [The reclusive quant billionaire](9397cebb-054f-41e3-86f1-810d3aa19a1f.md) · *ft*
+- [How Lula turned his election fortunes around in three weeks](629894c7-e753-4e77-9794-c363c64dce9a.md) · *ft*
 - [French bonds rally after Moody’s rating reprieve](97a60042-f7b6-4c87-9387-8572968a7de0.md) · *markets*
 - [FTAV’s further reading](275de0d7-81c1-4b83-8734-15eece7bf583.md) · *alphaville*
 - [Singapore to store Saudi Arabian oil in caverns](1baa5eb0-d6e3-4989-beb0-1b29879ff606.md) · *markets*
+- [Iran hosts regional powers for talks to prevent fresh escalation](7f6943d3-b089-49a7-a0bc-a6f677c09802.md) · *ft*
+- [EQT to buy Range Resources in natural gas megadeal](b4526650-49b6-4f88-ab95-4bde1cf4ad9c.md) · *ft*
+- [The ultimate hotel room luxury? A decent cup of tea](92de7e66-3f19-48af-9363-e1c621ed5989.md) · *ft*
+- [Saudi Arabia seeks to mend ties with UAE in Houthi crisis](97a6cadc-aedb-40a1-b583-c410d3278191.md) · *ft*
 - [Meta plans $95bn stock offering to bankroll AI expansion](94e5a0ae-874d-447a-bbfc-cd465a1a7555.md) · *technology*
 - [NHS consultants in England to go on strike in November](fc2e08b6-6adf-48b4-91a2-08d8183804d0.md) · *ft*
 - [Brazil’s currency plunges most since 1999 after Lula’s election victory](bffe028e-838d-4e74-b05e-62f6db4978db.md) · *markets*
 - [Saudi Arabia to increase electricity and water charges](2f6bee27-293f-4a8e-a718-56e14c3d5b28.md) · *ft*
+- [Update: Lula pulls off election win in Brazil](c222b937-6351-4d21-b7cc-ae6fe21693f4.md) · *ft*
+- [Riots brought Art Basel Paris to a close — is it a sign of things to come?](f6296774-5bf9-4756-addf-f14cd829b093.md) · *ft*
+- [UN climate science body left in limbo without budget sign-off after deadlock](f326afa1-962d-4a4e-b24f-f8695fa315d1.md) · *ft*
 - [The Cauldron by Simon Sebag Montefiore — how the Middle East became a fiery brew](dfc50238-3672-4a3d-af3a-dd674aea4710.md) · *ft*
 - [Relieving Starlink’s chokehold takes more than good intentions](cf0ec693-fd48-483d-b309-e8b7b48e8f05.md) · *ft*
 - [Can Europe find a third way?](f63aab0f-0c42-4d64-ba38-e2a1dc154f66.md) · *ft*
 - [Anthropic begins countdown to IPO with prospectus filing](f6ecfecd-d797-4d2c-b427-d333297949cb.md) · *markets*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](0cea0155-0318-45a8-bd27-55448a76f17d.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](11dab4b7-46a7-4265-a3ce-8cc969e7002f.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](18abbafb-c687-4146-8a0e-20497cf73f79.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](40cf5ada-87ab-4848-99bf-47169b1f2226.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](498e2610-655b-4f90-abf5-f33aa82822bd.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](4b2b9c0e-adfb-4362-800f-950f5b905984.md) · *alphaville*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](4fa84267-d54b-4c63-8b92-876635bdbd6a.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](514e8c73-74e8-4275-91cc-68bbf843ef89.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](54f7c909-2262-4a54-bab2-a861ea2357f0.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](588a5dc5-2024-4c47-a506-9bbf9a913cae.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](6736b566-5a12-4a1e-97ef-4c1e37a3660a.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](79e3d09c-30c6-47a5-acd8-6245888d6ac3.md) · *ft*
 - [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](92097fbf-1020-4b0d-8b0d-f669c710b080.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](93ad9656-f686-4fc8-9ed4-1b49a5df4f2f.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](a0336107-1e6c-4694-9915-df4ff74800c7.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](ac555cff-a39c-4605-8ed1-10abf229da24.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](adf0edb2-38b6-43ba-923d-f0546513a954.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](c03b231d-d4d9-4e28-8195-42787cbc0e86.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](ef95c534-f663-4fb7-846d-470993483244.md) · *ft*
+- [Anthropic S-1 as it happened: Inside the Claude maker’s 335-page IPO plan](fcb1a3d9-66fb-4d8f-9f9c-a8b0884c2326.md) · *ft*
 - [Should farmers embrace AI?](41acd923-d0ca-4441-9079-ec70f904caa9.md) · *technology*
+- [Chess: English schoolgirl, 11, breaks 38-year world record](2643c89a-6e7a-4971-a390-4b34aeed26ab.md) · *ft*
 - [Plan for AI ‘agents’ to run US companies challenged by lawmakers](d5021cdf-816e-4cb9-bbf9-e4ba816a004f.md) · *technology*
+- [Who are the students set to govern Serbia?](c3f29989-747e-4734-a29b-568b3c5e488a.md) · *ft*
 - [Apollo takes minority stake in Abu Dhabi’s Mubadala Capital](306b6168-e8be-4781-82e3-d5dea8bc4de2.md) · *markets*
 - [Trump’s fresh campaign against wind power puts permitting deal in doubt](8cdadf5d-5859-422d-982a-fab0e9f2a619.md) · *ft*
+- [Faust, La Scala review — a demonic circus amid strikes and protests](74340926-1fc5-405b-a326-016af0d4e09f.md) · *ft*
 - [And the FTAV chart quiz winner is . . .](2c478980-b51a-4cfd-a63d-e55e0a7f67a6.md) · *alphaville*
 - [Donald Trump accused of ‘manipulating’ Catholic bishops for political gain](d8e6fac8-9c71-4e0d-9639-b8cf1d5617b4.md) · *ft*
 - [Nigeria evacuates Ebola patient to Switzerland](083251a0-d5ab-48be-8295-41c9860963fd.md) · *ft*
@@ -50,5 +90,10 @@
 - [Lula’s stunning comeback meets fiscal reality](79785581-88c2-49a9-a109-9d5ccafc3c7d.md) · *ft-view*
 - [DWS to honour just 10% of redemption requests at flagship property fund](8868926c-3ee2-45e8-9705-0cb195fcc493.md) · *markets*
 - [Microsoft offers buyouts to 60,000 staff](2ef29406-f2f8-413f-81f6-5ae098c97569.md) · *technology*
+- [FirstFT: AI trade regains steam](d79ea4f9-dc54-4b9c-b739-6e6fc99feebc.md) · *ft*
+- [US charges ex-FBI chief James Comey for third time](6b669a41-b629-47ce-8f68-c1ab1bd1320b.md) · *ft*
 - [Donald Trump offers $1mn reward for tips leading to election fraud conviction](fe3cb92f-bc25-4db7-8fa8-dff3f1f38348.md) · *ft*
+- [UK needs more powers to intervene when telecoms providers fail, minister says](3df6836f-4542-4047-b5d8-0b3a8a3a1154.md) · *ft*
+- [John Healey to focus Budget on ‘everyday fixes’ as energy costs bite](9e9fac4d-117d-46d7-929e-86a7d7c93d35.md) · *ft*
 - [Harry Kane becomes first English player in 25 years to win Ballon d’Or](0139bf89-1906-460b-a976-663a36010889.md) · *ft*
+- [Healey poised to increase adult minimum wage by 3.9%](63b0768d-0cdc-4ce1-b3e2-1e15df44dabc.md) · *ft*

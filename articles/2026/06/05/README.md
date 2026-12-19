@@ -1,9 +1,10 @@
 # 2026-06-05
 
-126 articles · [June 2026](../README.md)
+136 articles · [June 2026](../README.md)
 
 - [SpaceX set for valuation of $1.78tn](4c75e789-67eb-4d33-8b1b-ab4d2c6769ae.md) · *ft*
 - [Letter: Cello, are you sitting comfortably?](228a3af5-98e4-4f4a-a16a-3c47240a7fd2.md) · *ft*
+- [Letter: Look wider to answer the ‘impossible’ maths of AI](66561e15-65c9-4d0f-a9ed-82dbe1f5ec33.md) · *ft*
 - [Letter: EU’s product liability rules give certainty for everyone](e5121649-8004-4efd-a943-89bbab3fabce.md) · *ft*
 - [Letter: ‘Bond vigilantes’ can help keep price rises in check](f6dbd7d0-b6c6-4134-b1b9-072155f3adb2.md) · *ft*
 - [Letter: Insider trading rules are no safe bet](e22ea256-33dd-4cdb-8442-58f7c110321d.md) · *gillian-tett*
@@ -15,6 +16,7 @@
 - [Challengers vie for Monaco’s Formula 1 ‘business race’ crown](071cb058-3a8c-4d1f-a46c-61a397eae4d7.md) · *ft*
 - [New Madrid F1 track steers a course through competing demands](d52fa13d-9ece-42f1-9427-eccfbc5022d3.md) · *ft*
 - [Sebastian Vettel says rule changes risk ‘diluting the DNA’ of F1](04b7239e-7ac7-4e68-bfb4-fa8ac7fe13a8.md) · *ft*
+- [Iran war highlights geopolitical risk to globetrotting F1](44622e64-9760-4798-aa7c-712aec43f103.md) · *ft*
 - [George Russell talks tactics and sharing a garage with the teenage F1 leader](9886bcee-6911-4658-af8d-91bff678b736.md) · *ft*
 - [Transcript: Can a Mexican cartel stronghold host the World Cup?](63947b27-212a-4b33-b5b1-5e479d6d30c8.md) · *ft*
 - [The US-China decoupling fantasy, with Jessica Chen Weiss](34a8939c-ba23-4f20-a414-8ae807dd87ae.md) · *ft*
@@ -29,7 +31,9 @@
 - [Supply chain shocks fuel push for more resilience](3029370c-3520-4f9f-a15e-d12fb71fa525.md) · *ft*
 - [The teenagers enlisted as agents of mayhem by Russia and Iran](58dabb01-41f6-4440-8a5f-69947d8afe06.md) · *ft*
 - [The World Cup’s heat hazard](3b3776b6-1f9f-41b7-95eb-8ec352346d9f.md) · *ft*
+- [Cape Fear TV review — Javier Bardem and Amy Adams fail to ignite gruesome but predictable remake](885e3df5-a448-4f43-a592-14c2672c6deb.md) · *ft*
 - [Humanoids bring AI’s creative destruction to the shop floor](7531654f-6399-422b-a93c-97d487a76d54.md) · *lex*
+- [Pallant House Gallery searches for the soul of Britain](32c698cf-7767-4fc3-bd54-98309cfb93c7.md) · *ft*
 - [Chile’s rightwing government seeks reset after lost honeymoon](08d0be2b-249b-4c12-967c-c8927202df76.md) · *ft*
 - [Hedge funds bet against call centre stocks as AI threat grows](0662341f-f14a-44dc-bc96-0c0008478ea9.md) · *markets*
 - [Oxford BioMedica leaves door open to private equity takeover](5e403b75-9af9-4699-8285-35ea5a139141.md) · *markets*
@@ -39,6 +43,7 @@
 - [Podcast: change management in an era of AI disruption](2b094769-b32d-4c32-86d5-c1a7cef7c4df.md) · *technology*
 - [Tehran property prices pick up as gold loses shine](e695ff8d-884c-4fbb-9df4-52d47fdbaeb1.md) · *ft*
 - [Elon Musk’s SpaceX lines up retail investors for record IPO allocation](3cf5aed7-1a57-44ad-b9bc-11c779a5d2de.md) · *equities*
+- [How Britain could afford to pay for war](5de568b9-7ac5-4a5d-9ec2-5e46ff62f7df.md) · *ft*
 - [PwC cuts partner payouts in China Evergrande fallout](b098c3ad-b372-4ae4-ba4b-5e73031ccae8.md) · *ft*
 - [The big backlash over plans to drop US quarterly reporting demands](e7539a7c-4933-497b-a3f7-45da17435042.md) · *markets*
 - [Governments need to learn how to talk about debt](5aadaa04-c360-457b-874b-08451f6a2098.md) · *gillian-tett*
@@ -47,6 +52,7 @@
 - [Rolls-Royce under fire for outsourcing parts of UK nuclear project to South Korea](dcc90c25-43e7-4456-84bb-35458dc6726c.md) · *ft*
 - [France in rapture over bookish NBA star](bb121a7d-09b3-4638-9b56-b203a2c5c4cd.md) · *ft*
 - [How much value is AI really creating?](8e9ae7a4-7209-4e2c-aa36-f3af77d6ce1f.md) · *technology*
+- [Heineken investors push struggling brewer to hire outsider as chief](e04384ad-b792-4027-b507-a96f756204e5.md) · *ft*
 - [Inside the CBS mutiny against Bari Weiss and David Ellison](6b54109c-cc81-4b2c-961d-9ef91b38aa4c.md) · *ft*
 - [Is Donald Trump’s aura of invincibility fading?](aa9dae8f-be1a-425b-8339-c012d9720852.md) · *ft*
 - [Wall Street’s red carpet for SpaceX](02d636c6-db1a-4b06-891b-455f35aa3e82.md) · *markets*
@@ -70,8 +76,10 @@
 - [FTAV’s Friday charts quiz](b0ebb89e-b385-4976-acdb-5bb03533518c.md) · *alphaville*
 - [23 buys that are the perfect matcha](f9acb2e3-1550-44df-9c71-c435c6a8a0d9.md) · *ft*
 - [How can I avoid the World Cup?](2fe01ac6-c6de-4c75-91fa-c6980b3dc4fa.md) · *ft*
+- [Quinn Emanuel raises pay for junior lawyers in London to £189,000](694771c6-4d15-4938-81a1-4056334d9073.md) · *ft*
 - [Mini Crossword Number 112](0660bc81-eb78-47b8-aff6-a09b260db3ca.md) · *ft*
 - [Word Circle Number 112](e395efc7-8631-4c5f-a4b2-aaaa6294265e.md) · *ft*
+- [New album Bitch is not the defiant comeback Lizzo needs — review](4ea50461-0546-4cb9-ac34-f720391e4d23.md) · *ft*
 - [The crafted home: the dream weavers who go beyond basketry](c3532ac0-1191-4fa7-8253-06542a9c702a.md) · *ft*
 - [A new crowd has designs on the Hamptons](5c90a90c-5c82-4968-a6a5-2b1066d54b5d.md) · *ft*
 - [Binary Puzzle Number 112](1fe8fc33-8fe2-4511-be74-eeaf899de6af.md) · *ft*
@@ -103,6 +111,7 @@
 - [Like doomscrolling IRL — Are You Watching? at the Royal Court](c0bb7c84-2f56-43e9-bd92-ae7910eb5565.md) · *ft*
 - [Could you be the FT’s new stock picking champion?](d80d9d48-4604-42ae-a9c7-ba968c0a17a6.md) · *equities*
 - [Krishna — a John Tavener opera premieres, with help from King Charles](64a5b42d-ada3-44a1-9ca4-dd4a2b6bc465.md) · *ft*
+- [Ten years after Brexit: can the UK deliver change?](080cffe5-7b53-47f6-96fc-851a50107790.md) · *ft*
 - [Steve Hilton, Tory aide turned California’s would-be governor](71bf3c6c-d029-4304-9d75-1172f49df6af.md) · *ft*
 - [Rate cut red card](a189bd3a-8093-477d-bf72-57f31ad6aaad.md) · *ft*
 - [Parents force Starmer into embracing social media ban](224e2b68-0ccd-4dd3-bdfb-a2b2511098a5.md) · *technology*
@@ -112,6 +121,7 @@
 - [Burnham aims to boost social housing if he becomes prime minister](0aef8a78-15d3-4463-b43d-5a97a417619c.md) · *ft*
 - [Meta weighs big equity raising after blockbuster Google deal](e6df645d-1709-4a77-b15d-aa43a0209efd.md) · *technology*
 - [The World Cup 2026 — You asked, Simon Kuper answered](9dd3723b-42ca-4d44-96f0-81443ca3564f.md) · *ft*
+- [Transcript: The Nowak murder — when tragedy meets politics](e001433a-f519-49c9-b395-1cf81f1924ad.md) · *ft*
 - [European airlines sit on €3.2bn in unpaid delay compensation](f4e31fa8-b1fc-46ca-8d92-6d4c45e49313.md) · *ft*
 - [Donald Trump says US may take equity stakes in AI companies](b1ab6106-77e6-4218-9eb4-e44bd56ca400.md) · *technology*
 - [Top Goldman Sachs lawyer Kathy Ruemmler to remain with bank despite Epstein ties](4d802a0e-32c2-49c3-aa57-d50afd123938.md) · *ft*

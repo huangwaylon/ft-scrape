@@ -1,38 +1,75 @@
 # 2026-11-18
 
-35 articles · [November 2026](../README.md)
+72 articles · [November 2026](../README.md)
 
+- [FT Crossword: Number 18,535](cba8ed6e-b59e-4714-95ae-a5f03e48b01d.md) · *ft*
 - [AI might be a reason why the yen is back on intervention watch](f5e91cd6-ee54-49ad-83d4-4dec29cb13a7.md) · *markets*
+- [Robert Pattinson announced as new James Bond](e5b154d6-6086-4824-aa6c-d9e6876aea89.md) · *ft*
+- [Vladimir Putin pushes ‘Eurasian’ order ahead of meeting with Xi and Trump](ef5dab0d-7335-4dc6-9e44-254bdd9cdc06.md) · *ft*
 - [‘Witness the Wonders’: China touts miracle city for Trump summit](9949ef98-c6e0-4891-bb3e-e8a0ecebfdee.md) · *technology*
 - [US cyber security agency warns over vulnerability in Oracle’s Java](7d0ddcb9-5b4e-4146-b237-46c128eea419.md) · *technology*
 - [Nvidia has a chance to trade drama for durability](2d3e1b32-4b45-418b-8b06-90874057eac0.md) · *lex*
 - [Democrats win Alaska Senate seat to complete midterms victory](dc73d4ce-0139-4a72-9b2a-ab9803a84240.md) · *markets*
 - [Nvidia board insists Huang won’t return as CEO](8946ec08-98b3-49c1-96b1-58539281519a.md) · *equities*
+- [Getting sucked back into the Brexit debate will not help growth](ec3d676e-9ded-47fb-969d-c1b9ce0c0aba.md) · *ft*
+- [At home with Norwegian power couple Iselin Steiro and Anders Danielsen Lie](823ea76e-6b38-4bc3-82f6-5622fb815e72.md) · *ft*
 - [The rise of AI facial analysers](b4591749-e1f9-4231-acce-9d09782acf3b.md) · *technology*
 - [AI asked ‘better questions’ than KPMG accountants in pilot audit](5168b3e9-75d0-4be0-9ccd-d327d6b16c05.md) · *technology*
+- [Julius Baer faces renewed legal battle after ex-banker’s fraud conviction](4395fce6-500b-4161-a078-9e9affca435f.md) · *ft*
+- [Unexpected areas of London are bucking the downward house price trend](db5df5bb-2613-4912-b613-09f595ed02e4.md) · *ft*
+- [Is this new cream the best chance of curing eczema?](fa0ffd56-b738-407f-8c1c-71abedb32d38.md) · *ft*
+- [Best books of 2026: Business](0199a289-6f9d-4a9b-bbb8-dc738b3deb60.md) · *martin-wolf*
+- [Exploring Wan Chai, where old Hong Kong still works its magic](a5e0e84d-a782-47e3-abcb-3dff1bf4e835.md) · *ft*
+- [Asda explores deals as UK supermarkets brace for merger wave](7aea68e4-0164-4324-b66f-43ab1a24337d.md) · *ft*
 - [Is financial advice from a malign super-entity trustworthy?](0ffce28a-376e-45d8-a919-c0c9d99c0975.md) · *technology*
+- [Distraction and the art of problem solving](7ca7db75-bd0a-4827-b117-02c56888d6b9.md) · *ft*
+- [Recipe: Who needs the ski slopes? This tartiflette is worth staying in for](e6bb9e9a-86ad-444b-b0b9-77a42d76df29.md) · *ft*
 - [Wall Street expects corporate earnings growth to halve next year](74fdac03-bd9b-4e68-9e6e-dc023eb47be9.md) · *equities*
 - [The good and the bad of climate policy](68e72928-ef85-481e-adbd-46b7b654223e.md) · *martin-wolf*
 - [Low-profile VCs set for $100bn windfall from Anthropic IPO](a3430f0d-0080-4970-8eec-2c14c8438b3d.md) · *markets*
 - [Nvidia’s big business in Singapore](fd1e1939-8a5c-47ac-bb38-47d147f8bc7a.md) · *markets*
+- [Transcript: Nvidia board insists Huang won’t return as CEO](75a75ddd-1cbe-4a7b-ac5b-d2c9c1ed31a5.md) · *ft*
+- [Deutsche Bank waved through thousands of potentially illicit transactions in Colombia](f35ceb30-382e-4d77-8d16-32a74c11cee3.md) · *ft*
 - [When’s the crash? Ask a journalist](fe1766dc-b899-4e34-b68e-a99df8d660f1.md) · *alphaville*
+- [Deutsche Bank hired a Qatari royal. Why?](9edd3730-3a15-4e1a-b33a-629aff00e847.md) · *ft*
 - [Brussels to tap Russian frozen asset profits to service new Ukraine loan](08ad089e-bc58-4e0d-b458-a2c4e1dc86f2.md) · *equities*
 - [FTAV’s further reading](13ca0398-b2e8-4dfe-b1b4-5d43b875f952.md) · *alphaville*
 - [The name’s bond](38a2ce31-d7f5-48d0-a8b6-2b4f3ed45df6.md) · *unhedged*
+- [UK inflation rose to one-year high of 3.6% in October](829844ba-849f-4d9c-a667-d65d2786ad2c.md) · *ft*
 - [SoftBank regrets ‘mistake’ of not backing Anthropic, says Masayoshi Son](08086201-6359-47ec-8854-70462ad5a4c0.md) · *technology*
 - [AI borrowing binge has ‘historic parallels’ with subprime bubble, says ECB](d16475ce-efce-4dc1-b5a3-2f7c79e9dea9.md) · *technology*
+- [Xi Jinping greets Donald Trump with hug ahead of historic trilateral summit](ae7d1b27-b892-48d6-ad47-41128a4b53a1.md) · *ft*
+- [Iran attacks Bahrain and Kuwait](8a46c15b-3671-49fc-b367-a7ddd5b1a4f4.md) · *ft*
 - [UK oil producer quits ‘high-tax’ North Sea](c102961c-de3c-4678-964f-23d591f04d10.md) · *markets*
+- [Democrats probe whether Howard Lutnick helped Cantor avoid Nvidia losses](71e39ecd-03ef-4078-a34e-34ea6b45f674.md) · *ft*
 - [Russia imports record volumes of petrol as Ukraine strikes refineries](6ae074cc-bc09-4159-b59e-72d25ac2ac50.md) · *markets*
 - [Space could be the first frontier for European defence mergers](8eab26fa-ca90-42b7-9158-7aa5368bc758.md) · *lex*
 - [Helsing scales back Plymouth factory after losing out on British navy contract](1138e74b-c384-42ba-9edd-c17c8beb4546.md) · *technology*
+- [He went out to sea — and stayed three years](fa99bc19-ad0a-4994-97be-f467b2ccb7d2.md) · *ft*
+- [General Motors seeks to double defence revenue](b36bf99b-e7b9-4591-aedb-5aa2b82bdf37.md) · *ft*
 - [US tech stocks oscillate after Nvidia results](f085b811-fc20-425f-88d8-9f98e178636a.md) · *equities*
+- [UK plans to resist EU request to match tariffs on Chinese goods](6b278daf-6fdf-4951-af8a-227f25c4e0b7.md) · *ft*
+- [Climate action doesn’t have to wait for consensus](dd085d1e-0681-49de-87d8-f59d565bb898.md) · *martin-wolf*
 - [Ukraine’s ‘flying modems’ helped take down Putin’s bridge](65c5684a-f532-4601-9878-8fa2efe8d8f8.md) · *technology*
 - [US tech outages blamed on rush to fix bugs found by AI](96c565f1-f229-40b6-91e8-7a849ec4b208.md) · *technology*
+- [Argentina and the Falklands: an obsessive estrangement](42715544-237a-47ef-9115-73005614e9cd.md) · *ft*
+- [Your Mother Your Mother Your Mother film review — Mahershala Ali is divine as a God-fearing assassin](2a45ee3b-d633-4cac-947b-13b6b8e850c7.md) · *ft*
+- [The only way out of populism is through it](e71273dd-2748-4396-bb62-e75307105596.md) · *ft*
+- [Desire Under the Elms — an imaginative but overwrought staging of Eugene O’Neill](120080ce-e654-46cf-94f0-a458ece5d5fd.md) · *ft*
+- [Best books of 2026: Children’s and Young Adult](705e6329-e3be-4ada-ab5e-d09280a2e048.md) · *martin-wolf*
 - [JPMorgan seeks to revive stalled software debt sale with steep price cuts](16a99ff4-6060-4c81-8c4f-7e43503e4a11.md) · *markets*
+- [Time to step back from ‘cliff edge’ retirement](a3e1903c-49cc-46e8-9661-f4ddfe903490.md) · *ft*
+- [Democrats nominate Hakeem Jeffries as US House Speaker](9d0998cf-ffb8-4fe4-9f85-0c403b1966f9.md) · *ft*
+- [The economics of the Milburn report](42fff936-c901-4d5e-974d-21ba400e7ab9.md) · *ft*
+- [Israeli attorney-general freezes key West Bank settlement project](22b7656c-5cce-4711-b3d9-e1939a68bb56.md) · *ft*
 - [Putin’s delusions of a ‘new Yalta’](e4198781-9e89-4195-b20e-c21b1dd6aaf1.md) · *ft-view*
+- [‘Situational Awareness 2.0’: Leopold Aschenbrenner plots comeback](1fcbc6ea-1be3-44d2-b564-8ebf91181639.md) · *ft*
+- [Russian oligarch offers ex-wife 1% of her £2.2bn divorce demand](88e0019a-b49b-4c20-bef2-3f504b94e313.md) · *ft*
+- [BAE set to cut more than 1,000 jobs](21e2a744-8e9d-4470-9978-f7d88c10c0fb.md) · *ft*
 - [Hybrid theory prevailed at the FT Alphaville Pub Quiz in New York City](877e946c-606c-4f8c-baa1-ea07b0f67e4c.md) · *alphaville*
 - [Nvidia accelerates pay rises as interim CEO seeks to lift staff morale](9ee78a67-fcab-4e43-bee7-09c9244e76b8.md) · *technology*
 - [‘Bigger, better’: ‘Grand Theft Auto’ set to smash entertainment records](444ff3e0-08b9-4a48-b935-a8cf65311ea0.md) · *technology*
+- [US and Venezuela to expand military co-operation to target drug trafficking](5144ce59-b928-46ba-b6b6-d7e77eb79d5b.md) · *ft*
 - [Russian accused of spying on Palantir over assistance to Ukraine](4972f4c7-fe8d-4fdd-b0fd-0db2360cda2a.md) · *technology*
 - [Anthropic raises $81bn in record IPO](62c0510b-ca65-441e-9baf-675b93903b9e.md) · *equities*
 - [FirstFT: Anthropic’s blockbuster IPO raises record $81bn](5f8b63e0-aaf7-48d4-8695-c8195043c537.md) · *markets*

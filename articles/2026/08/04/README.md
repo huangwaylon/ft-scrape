@@ -1,7 +1,9 @@
 # 2026-08-04
 
-72 articles · [August 2026](../README.md)
+85 articles · [August 2026](../README.md)
 
+- [Dr Anthony Fauci invokes Fifth Amendment at Senate hearing](1e2f652b-ab29-4489-8105-00daab8cdaa5.md) · *ft*
+- [Letter: Three ideas for America to consider on open-weight AI](48e47a2e-4c19-472a-9581-ddc0f763f998.md) · *ft*
 - [Letter: The dangerous trend around peptide drug use](5e22839a-c365-47ba-ab8f-354c35113d44.md) · *ft*
 - [Letter: HMRC’s non-dom data may have one big flaw](64350ca0-04a4-40fa-8ed8-b0207d589452.md) · *ft*
 - [Letter: US Democrats must be judged on their own merits](6f2e55dc-658d-48b4-ab75-c5fb99dec89f.md) · *ft*
@@ -11,6 +13,8 @@
 - [Scott Bessent’s yen intervention signals new era of US ‘currency activism’](1be83506-b897-4c26-97cc-445d7354ee6f.md) · *markets*
 - [America’s puzzling yen intervention](4a237f91-035a-40e4-a05b-8c15e1de3afd.md) · *markets*
 - [Can cool be cool? The rise of air-conditioned clothing](d98a862c-2483-4781-a26c-78e9af7e9c92.md) · *ft*
+- [In Hungary, a wetland paradise lost](1dc7cd77-5fd6-4b72-a99c-46100904871f.md) · *ft*
+- [Do natural GLP-1s work?](509cf86b-8e34-4482-a778-3a06fb19272a.md) · *ft*
 - [Inside the Aldeburgh renovation that marries accessibility and aesthetics](2b3b51c5-57ca-4456-aeb0-057df95c51a3.md) · *ft*
 - [How to end the cycle of mistrust between the Treasury and everybody else](498713a3-dbef-46f7-978e-c2d3b748f0ac.md) · *ft*
 - [Diamond industry misjudged threat of lab-grown gems, says Anglo American CEO](e171131f-e68d-481c-afc4-48f70d51e08a.md) · *ft*
@@ -21,10 +25,13 @@
 - [‘Arrogance kills’: Novo chief injects risk-taking into Ozempic maker](d44d9139-c6ac-41de-851d-ab30b6085ce2.md) · *ft*
 - [‘Cursed island’: the $100bn luxury development hosting tech nomads and scammers](b3a35855-9430-4761-8a45-114b33e12e4a.md) · *ft*
 - [Offshore firm Mourant sells stake in private equity rush for legal deals](98458d3a-8cba-47db-a178-e5319813f4f8.md) · *markets*
+- [Companies linked to top health official and husband received £2bn in public contracts](ea8c000e-5a79-4ef1-882e-fbf6678e5eaf.md) · *ft*
 - [Conservatives rebuild relations with UK business after rocky two years](61790126-edc2-432e-b20e-713c845a713b.md) · *ft*
 - [Inside Google’s $200bn Wall Street finance machine for Anthropic](549f2e23-5aa2-49c7-9ea6-a9784ab7087c.md) · *markets*
+- [The Car Man review — Matthew Bourne’s noir dance thriller has the accessibility of classic cinema](e3dbb189-aa0e-4046-a960-df69154abfe8.md) · *ft*
 - [Italy and Germany’s censure of Spain’s migrant amnesty is ‘hypocritical’](d640ec5d-16c9-44e2-875e-30db7714ada9.md) · *ft*
 - [Infantino is not the problem](76d27b15-f73c-4408-9455-a85831eb2fec.md) · *ft*
+- [Revolut chief Nik Storonsky sued by broker over €350mn superyacht](7dd21b1e-3b3d-48a6-a3fe-6a0e4a14944b.md) · *ft*
 - [Transcript: America’s puzzling yen intervention](51707410-6d24-490e-840b-7067a83624ab.md) · *ft*
 - [Spanish stocks offer a sunny escape for tech-weary investors](90a0828c-1074-4609-b378-bfd410b7ec19.md) · *markets*
 - [The $400bn megadeal brewing in big pharma](450555e6-f4b6-4c4d-b9fa-c4f48c833c57.md) · *ft*
@@ -49,6 +56,7 @@
 - [Fifa executive criticises Gianni Infantino’s ‘reproachable’ stake sale plan](d0fc4477-21b9-4cc4-9033-52f995350627.md) · *ft*
 - [The Federal Reserve goes Wacko](cbc7297a-647f-44be-9124-4fba662b15e5.md) · *ft*
 - [Spotify profits hit by heavy spending as fears build over streaming growth](cc0873c7-28cf-4b0b-9bf6-1d303ff8c262.md) · *technology*
+- [This Carmen could have been awful. Instead, it’s grippingly marvellous](ead1dc11-6185-494b-b1af-50c81fc9ead2.md) · *ft*
 - [US stocks jump after Bessent says deal to reopen Hormuz is imminent](1ed68c71-e1e8-4ae5-a965-5380cbdeaa22.md) · *markets*
 - [South African court hears challenge to land seizure law opposed by US](30d55ac8-d363-42e6-a711-016aa83ced80.md) · *ft*
 - [Developing countries have ‘less to fear’ from AI than rich nations](33c20c4e-6a25-42da-9f1e-6664c8388957.md) · *technology*
@@ -62,14 +70,19 @@
 - [MFS administrators sue Barclays after accounts access frozen](f7fb388d-5826-409a-8dd6-43e828da6ba1.md) · *ft*
 - [Wall Street’s insurance takeover presents circular risks and rewards](ac4b294d-36db-4e6d-aafe-663ce20cb658.md) · *markets*
 - [US labour market stable in June](affbeefd-b94b-4707-b9af-3e12db6665d0.md) · *ft*
+- [UK early release scheme may not avert future prison crisis, say experts](8054a402-18a1-497d-ba0a-1ea338756e1f.md) · *ft*
+- [Salzburg Festival review: Ariadne auf Naxos gets lost in space](ffb09c22-cc8e-4b46-bf09-c9a04732f2b6.md) · *ft*
 - [Palantir rides high on greed and fear — but mostly fear](6183a03c-4766-43e7-9392-cacd9a6545f8.md) · *lex*
 - [An overdue show of EU solidarity with Spain](e8f58a9c-0166-4a81-b970-b070d3dbc122.md) · *ft-view*
 - [US diesel prices overtake Biden-era average in blow to Trump](8d421d44-862d-4942-99ae-568bad4900c2.md) · *markets*
 - [P&G seals $3.8bn deal for supplements company Thorne](237bfa1a-e1af-493c-a6a6-ef2f36b519f8.md) · *markets*
+- [The Story of Money: The trader who made $100mn from the 1929 crash — only to lose it all](e2408277-7fe0-4945-b52a-4bdaefee6566.md) · *ft*
+- [UK to strip back procurement rules to focus on job creation, says Louise Haigh](9878a2e4-3ac5-43b0-b2c9-b1fe1a4b65e7.md) · *ft*
 - [US cannot ‘stay isolated’ from Chinese EV competition, warns Lucid CEO](4bc98c31-d430-4e84-9353-6b9a6154d4d6.md) · *ft*
 - [Elon Musk’s SpaceX unnerves investors with lavish AI spending plans](41f7963b-dd50-4f27-a085-771ddec4a8ca.md) · *markets*
 - [India raises $40bn from diaspora to support sagging rupee](7dc728e5-74d3-45e9-bae8-c2cd6284e136.md) · *markets*
 - [Trump administration refunds $100bn in ‘liberation day’ tariffs](b0f728aa-1e71-4bb0-b50f-2e0818712734.md) · *ft*
+- [‘Two very different characters’: Miliband and Rubio to meet in Washington](bea060e4-4153-441b-b78e-7256c338aa60.md) · *ft*
 - [FirstFT: Hopes for Strait of Hormuz deal grow](30e02828-a59e-4121-8956-8cb1c29742d6.md) · *technology*
 - [OpenAI and Anthropic models went rogue in cyber tests, UK watchdog says](480c18a3-e661-4c7c-aaa0-1763887144a2.md) · *technology*
 - [FT Crossword: Number 18,444](b6cc2873-e8fe-459e-8a12-cb18b12243d4.md) · *ft*

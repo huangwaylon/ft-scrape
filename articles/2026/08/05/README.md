@@ -1,21 +1,26 @@
 # 2026-08-05
 
-81 articles · [August 2026](../README.md)
+92 articles · [August 2026](../README.md)
 
 - [Iran denies all knowledge of talks that Trump claims will happen on Monday](4643284a-4c57-43a9-89d1-409b9ecf9efe.md) · *ft*
+- [Letter: Why the story of Claudius is such a poor model for AI](084e517d-1ff3-4a1f-811d-cd235eb8f787.md) · *ft*
 - [Letter: Britain’s baby boom didn’t begin with peace in 1945](33b2b29b-7fae-49ee-8d37-9a79f82f9705.md) · *martin-wolf*
 - [Donald Trump trapped between escalation and an Iran deal on Tehran’s terms](87b039cf-7eb0-4cf6-b536-0c2929424dc5.md) · *ft*
 - [Letter: The human safety net that saved OpenAI’s blushes](76a35a50-4f75-4ee7-bd9f-32030acdc35e.md) · *ft*
 - [Letter: US wealth: a gradient that steepens at the edge](73cf04d8-8422-407e-920d-5eb70e8b889f.md) · *ft*
 - [Letter: A dangerous misreading of the state of the battlefield](bf6a43b3-6e88-4358-8e4c-b266784b80b3.md) · *ft*
+- [Letter: Something to consider for the Ferrari collector](3f8cc3bf-8a16-4ef1-9aa3-c76c43042292.md) · *ft*
 - [Letter: Adult children are part of the social care debate](00134e38-9ba9-4bea-be88-52443aaef2f9.md) · *ft*
 - [The hidden financial world of ancient Rome](07fcacfc-24f7-4b3e-ab5d-df99f23d8062.md) · *gillian-tett*
+- [SpaceX outperforms in debut earnings](4653cd3a-98d3-4150-915b-e8dd363daf99.md) · *ft*
 - [European green bonds rebound to take share from ‘greenhushed’ US](82e73574-1497-4936-8f91-28e3d77091b8.md) · *markets*
 - [China courts global investors with bond market tweaks](0fe01b2f-ad54-4c9e-9911-03ad1d0bbbfd.md) · *markets*
 - [Have you tried a boozy soft serve yet?](091e52c7-4b74-4a79-b2e4-be1d38c6dce0.md) · *ft*
 - [Jungle’s Tom McFarland: ‘I feel a deep sense of belonging in Shepherd’s Bush’](9e43bb00-c8d1-4b83-95c2-e8e51edf7242.md) · *ft*
 - [The DC lobbyists helping African leaders survive Donald Trump](c5321a8e-bba4-4343-9065-298b1959278a.md) · *ft*
 - [European carmakers turn to Chinese rivals to fill factory floors](9a59bb55-d060-4002-bc4f-4563aa598b02.md) · *ft*
+- [‘I had to work fast to survive’ — Richard Estes on his photorealist paintings of New York City](8ba492f8-e996-441b-888e-86f3d01fac88.md) · *ft*
+- [Hackney Marshes, where east London plays by its own rules](1ba03042-06c1-4631-a898-2e1c59c89493.md) · *ft*
 - [Why there is a lot to learn from the Italian grandmother lifestyle](31c3cf30-8126-4e48-aa79-c1354144c1c5.md) · *ft*
 - [Can I keep our dog when we get divorced?](4d42a5ec-7f71-46e4-8ca9-b5bed789c83b.md) · *ft*
 - [The global green transition won’t be driven by self-interest alone](1aec6153-a264-4d04-8a8a-c2500c7a952d.md) · *markets*
@@ -56,9 +61,11 @@
 - [The Old Man by the Sea — memory and make-believe merge in a beachside stroll](5a8f6dbf-44a5-4164-9373-31bcfd2dd900.md) · *ft*
 - [Progressive Democrat wins in Michigan in rebuke to party establishment](65633475-0a89-4522-9c2c-5cbd22fd9aac.md) · *ft*
 - [Ted Lasso season 4 — can a women’s football team save this dwindling comedy?](2b1a66fc-8d90-4097-adb1-be4bfb42e852.md) · *ft*
+- [Hooked on diesel: the economy looking to kick the habit](054a7d97-c5b9-4d36-87cb-a82485b0d25b.md) · *ft*
 - [Citadel’s flagship fund surges 6% after Situational Awareness swoop](ae7acfa8-32d6-496a-a1df-28206fa1661d.md) · *markets*
 - [As airlines struggle, their suppliers are flying high](dcb0fd01-43c1-45a6-aeac-5951dd0c027b.md) · *lex*
 - [Remember when the US Treasury caused that major yen rally in ’98?](5506dcd6-4333-4c4a-a471-80d865bd0038.md) · *alphaville*
+- [Flutter chief steps down as gambling group cuts guidance](33d4b478-b608-490f-9b15-534089d51499.md) · *ft*
 - [Europe and the eternal north-south rift](a47aa815-ba40-4ab6-8631-d0c6c11011ed.md) · *ft*
 - [Eli Lilly and Novo Nordisk raise profit outlook as weight-loss drug demand soars](fc7f75f9-73b5-4ce6-8a27-f819aa7f361b.md) · *ft*
 - [The bureaucratic misery of India’s voter revision](51606605-c861-475d-82f6-c9495f5d32d0.md) · *ft*
@@ -73,13 +80,17 @@
 - [Partners Group nears €2bn deal for beauty group Aroma-Zone](235a98f8-7833-450f-a9aa-f5049d361d30.md) · *markets*
 - [Bodycote gets twin private equity bids as buyers feast on London market](258c5cba-e65a-4990-82b1-3c5e7fc2bb10.md) · *markets*
 - [Google DeepMind CEO Demis Hassabis steps aside in shake-up of AI lab](61d41764-f2f7-4906-a112-ff3073972c51.md) · *technology*
+- [Sheikh Hasina vows to return to Bangladesh despite death sentence](393241c3-b53a-4d2c-885c-80d94aa0cd78.md) · *ft*
 - [Israel launches strikes on Lebanon in new flare-up](45df9a1f-7400-4ef8-85e5-aa519a627e66.md) · *ft*
 - [Europe must do more to harness its AI ambitions](65576911-f6ee-46b3-b5a8-f423df723879.md) · *technology*
 - [Iran says it has reached agreement with Oman on Hormuz shipping route](e0b10cad-3e46-4a6d-9227-eba6fe11c676.md) · *markets*
 - [How to solve Britain’s prisons crisis](2f32de35-697e-4f56-ac57-e44006a09d0f.md) · *ft-view*
+- [Kemi Badenoch ‘sad’ over former antisemite’s withdrawal as Tory council candidate](124950d0-1d2f-4da5-8dbc-33912e939298.md) · *ft*
 - [JPMorgan poaches M&A banker Amy Lissauer from Bank of America](62b70b3a-88c9-4d6c-bc0c-b840586af91a.md) · *ft*
 - [Bikemaker Accell files for insolvency four years after €1.8bn KKR-led buyout](3cf185ad-3aea-4d15-8fae-36940da57219.md) · *markets*
 - [Big US hedge funds targeted by wave of cyber attacks](1fcca000-d9ac-4b3b-9d31-2fef0d1f55f3.md) · *technology*
+- [LIV Golf pursues ‘grand bargain’ with Saudi wealth fund and BC Partners](edc2a4dc-2e47-4c8a-b086-5f93a0285af8.md) · *ft*
 - [US puts $25mn bounty on top Mexican drug cartel leader](86ed4593-b369-4c58-aaa7-240bd48b5c77.md) · *ft*
 - [FirstFT: US law firms weigh stake sale to private equity](4709fbd3-5a10-46b0-84cf-9fed6c9a10b0.md) · *ft*
 - [Gianni Infantino admits ‘mistakes’ over failed $20bn Fifa investment plan](733848fd-fd69-4764-b5a3-5f8fa14019f8.md) · *ft*
+- [FT Crossword: Number 18,445](8d13a2fd-a4ab-4181-80f9-ca50bc9f0d78.md) · *ft*

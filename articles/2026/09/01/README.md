@@ -1,7 +1,8 @@
 # 2026-09-01
 
-72 articles · [September 2026](../README.md)
+93 articles · [September 2026](../README.md)
 
+- [Correction: Denbies Wine Estate location](d5a42aab-d304-4d75-a6f2-e03c33e5d9cc.md) · *ft*
 - [Trump retaliates in Canada trade war by renaming Lake Ontario](0ec999fd-b2eb-4c98-93d4-0c8b0a01cf51.md) · *ft*
 - [Letter: A marketing riposte to saturation by social media](39abeef8-61d0-4fdd-9da8-bcd4bc637a72.md) · *ft*
 - [Letter: Is this Maga’s Saturn phase — when it devours its own?](f552e83a-7ef5-4eda-9d58-48dd1f85766c.md) · *ft*
@@ -13,24 +14,33 @@
 - [Global bond sell-off deepens amid inflation fears](e6f5f97a-b199-444e-aaec-b8199359b08e.md) · *markets*
 - [How viable is Trump’s oil deal with Venezuela?](140dc968-a23a-4ba8-8119-9b476cbbca06.md) · *markets*
 - [Shortage of radioactive ‘rare as diamonds’ material frustrates nuclear start-ups](836566de-fd44-43c4-9899-28e05b4fbf33.md) · *ft*
+- [London’s Tube finally escapes its mobile blackout](3a4e89c3-a5fa-495c-840c-ef2709d1e9bb.md) · *ft*
 - [Philanthropists love AI. Philanthropists hate AI](34a00dff-ef9b-40b7-9a34-d52243d61579.md) · *technology*
 - [Third of FTSE 350 companies pay less for audits](5b1762e6-a3b9-4853-8547-1181355970b5.md) · *ft*
+- [The man who built Europe’s chicken factory](fc2b67d2-f272-40c7-8d75-802cbc251f26.md) · *ft*
 - [Call for entries: FT1000 Europe’s Fastest-Growing Companies 2027](8b2206e7-1082-46a0-8277-c0fe64e9b2a4.md) · *technology*
 - [How Chicago became America’s most surprising beach city](7c715880-346d-4d64-94d2-a1b464807a41.md) · *ft*
+- [The New Dark Ages by James Marriott — reading in the age of distraction](1452d2a9-9cdd-4845-9629-307b2e6fe1ee.md) · *ft*
 - [How Aston Martin’s latest financing sparked a bondholder revolt](241ca2e1-7135-4505-84db-dfa39bde5a1d.md) · *markets*
 - [The tomato show must go on](58fcfb7d-f78c-4455-b6b4-e26dd22c1b2b.md) · *ft*
 - [Revolut’s mission to dominate banking](f9f240f9-4077-421f-b320-6dc895d65fd1.md) · *markets*
 - [WPP cutting up to 1,000 more jobs as AI reshapes advertising industry](91395fb6-1782-41b2-82e5-e2a40d754e3f.md) · *ft*
+- [It was billed as effortless London luxury. Then tenants found out the rules](e9b9a8fa-bbce-44a0-adc4-c1f1cc9f2113.md) · *ft*
+- [A first look at Luca Guadagnino for Zara](e0f19c9b-fb8d-4f3e-8baa-366c9774d699.md) · *ft*
 - [How Detroit landmark Michigan Central won back its lustre](5f6b0dc5-04ac-404d-8c84-dce07a11ed74.md) · *ft*
 - [Illegal streaming costs UK £1.4bn a year, broadcasters and sports bodies warn](40ea5643-865a-4443-b591-3ecd0458078b.md) · *technology*
 - [British banks crack down on Covid loan defaulters after government pressure](e3a8670f-eaf8-4930-ad34-14a2ee071fe9.md) · *ft*
 - [Wall Street banks push Big Law to cut fees because of AI](5240a6ac-b2e8-4897-a0a4-cbc7fc283bc9.md) · *technology*
+- [Glasgow, the UK’s asylum hub, finds itself a target for the far right](76086bda-04fd-41c9-a924-c5392258d3af.md) · *ft*
 - [Disasters to cost world $450bn a year from climate change and development](b359c765-29e2-4f5f-b72c-cd36668621e1.md) · *ft*
 - [The Meta settlement is regulation by enforcement](34318a35-b2ad-4f0f-af74-c5d09bfcd23e.md) · *technology*
+- [UK growth figures are set for another end-of-year slump. Why?](7499413f-1bc2-44d5-b44a-a14d879b9b8a.md) · *ft*
 - [A real-world trial for work in the age of AI](337b3e33-88b9-462d-9dfb-d2f24c8e67d6.md) · *technology*
 - [Can Donald Trump’s 65bn-barrel deal revive Venezuela’s oil industry?](58840205-448b-4d17-9dd7-0313c8b8ed81.md) · *markets*
+- [Andy Burnham signals fresh moves on living costs as political battle lines harden](87075ed2-3ec3-4a01-9568-0effc4157a11.md) · *ft*
 - [A bankruptcy brawl on the golf course](986af514-adb7-4fe1-9490-e1ceba63be24.md) · *markets*
 - [Apple’s new boss starts out asset-light and option-rich](0d8cb572-de82-4e67-b745-8200a95545f8.md) · *lex*
+- [‘Conflict of attrition’ in Iran could keep inflation high, ECB policymaker warns](e7015d4a-fe58-4b9d-a414-6815b0d7e634.md) · *ft*
 - [This time it really was different](15de7725-234a-448a-9cc6-12500a47aada.md) · *alphaville*
 - [Transcript: How viable is Trump’s oil deal with Venezuela?](4035c9cc-32a8-4864-a2b6-50133f8955c3.md) · *ft*
 - [FTAV’s further reading](476d21cd-f759-4245-a439-f5b1330c8b30.md) · *alphaville*
@@ -41,6 +51,7 @@
 - [LSE prepares to launch tokenised stocks in digital markets push](64511a2c-34e7-4f98-be24-9e8427b65027.md) · *markets*
 - [Private equity firms snap up more London-listed companies](28a1331a-3f3d-4010-94d3-e07ab58970d5.md) · *markets*
 - [Ikea cuts prices in Europe by €1.2bn to counter cost of living crisis](d3dc2303-6c8c-4681-b045-25005537f455.md) · *ft*
+- [Tories reopen Liz Truss wound with new shadow chancellor](75a3bbb0-258f-4f04-a757-bd3a967fe9bc.md) · *ft*
 - [Eurozone inflation rises to 3.3% in August](1b4d308c-3d49-4794-8280-187615c21876.md) · *ft*
 - [When is an engineer not an engineer?](009a59d1-d797-490c-bbd7-32c95b8acd90.md) · *technology*
 - [Ukraine eases tensions with Poland over second world war exhumations](630c7af3-dab3-47c0-ada3-fd8ed7b75a32.md) · *ft*
@@ -50,16 +61,21 @@
 - [Thames Water should go into administration, says senior Tory MP](fa63c508-c202-4327-b24c-fe0ecc1bd684.md) · *ft*
 - [Why Andy Burnham should say: Jackdaw yes, Rosebank no](cb0c4fc2-29d6-4465-83a1-7d26fbadff3e.md) · *markets*
 - [ECB to raise rates again amid higher Eurozone inflation](99a48c12-cb13-47dd-8a31-fff9a157d7ea.md) · *ft*
+- [Keir Starmer to stand down as MP](61c9b686-2db7-4f24-80a0-8b75a144c7b6.md) · *ft*
 - [Warsh clears up his own mess, but US credibility is still stretched](b0bde505-2093-4d72-9f20-b1db23e08261.md) · *ft*
+- [Far-right Restore Britain receives £500,000 from tech entrepreneur](fa69076c-ca25-4d28-9815-1b1105b51c9c.md) · *ft*
 - [Oil supertankers hit in Strait of Hormuz](bbbce2e1-6542-4806-9c26-d35e8c3b702e.md) · *markets*
 - [England’s No 1 former Russian grandmaster: ‘Below 2700, chess doesn’t pay’](948358be-3d11-4518-9926-93e48ef5586a.md) · *ft*
 - [US diesel prices soar as Donald Trump hauls in refiners](697253e0-01d3-44fe-85e5-d4d9af207a3c.md) · *markets*
 - [Trump touts data centre build-out despite voter backlash](1ddd0d4a-34bc-4919-a6fb-68dc514b84e9.md) · *ft*
 - [Swiss finance minister hits out at move to water down UBS capital plans](9e63bde5-c677-4ce5-82dc-1a684d9169c8.md) · *ft*
+- [‘Wimp’ particle offers clue to identity of dark matter](02f5e957-2545-4155-a558-afc4cef90158.md) · *ft*
 - [Summer 2026 hottest since records began in 1884, Met Office says](74bf27e2-7f9c-445f-ba2e-9f7280425054.md) · *ft*
 - [Action camera maker GoPro to be acquired after decade-long decline](5f643674-bf2b-48f1-bc3e-a7fe54820c99.md) · *technology*
 - [America can’t win the AI race if the rollout lacks public support](1edf7290-1289-459f-9f72-2a7d7c3da381.md) · *technology*
 - [Politics keeps European stocks in America’s shadow](066b0d08-421b-46a1-8bf1-7698aec161d2.md) · *equities*
+- [US launches further strikes on Iran as conflict flares up](c557ccc2-9fe7-4725-8a1c-c40a0948e8d3.md) · *ft*
+- [Wendell Berry, writer and farmer, 1934-2026](d6a05f3e-b5d9-4493-8da3-30855f4eb431.md) · *ft*
 - [IMF agrees $2.2bn bailout for Senegal](9b370f97-2e08-4dd2-8512-fa6aabfd2ec2.md) · *markets*
 - [Governments should heed the bond market’s warning](fe0fc9bf-e7dc-4fa1-91d2-4d7bad22c3c3.md) · *markets*
 - [GoPro: a totally normal, unremarkable piece of merger activity](e7cc6fc2-74ae-497b-92bf-d8254dd161fa.md) · *alphaville*
@@ -69,7 +85,12 @@
 - [AI hits college graduates in the heart of America’s data centre boom](9334212a-3cc4-426c-9cbe-57cb48033603.md) · *technology*
 - [Warsh and peace](88733fca-fcbe-4b0b-89f0-9785476f4e3a.md) · *markets*
 - [Russia secretly helping Iran develop supersonic cruise missiles](6cf367bc-95b0-4f1f-b149-a25684adefc3.md) · *technology*
+- [Transcript: Warsh and peace](089e2f11-eccf-485c-b175-6401396095b6.md) · *ft*
 - [US defends Venezuela deal as Chevron prepares to expand operations](45449170-57cf-48f8-85a9-7e353cadde32.md) · *markets*
+- [The Jury TV review — gripping docuseries brings to light the inner workings of a trial](128e47de-11fc-460c-a0ab-7155905dbeae.md) · *ft*
+- [China derails consensus after US-hosted G20](dcefdf76-9bac-4b34-80c2-eab80b559f53.md) · *ft*
+- [FirstFT: US-Iran hostilities reignite surge in energy prices](bc2e4206-a702-4a66-8b94-2538fa249862.md) · *martin-wolf*
+- [FT Crossword: Number 18,469](e01ba16e-93a5-48cf-a0b2-537839ef8147.md) · *ft*
 - [China’s real robot revolution is not about humanoids](2bb2b670-999d-499c-ad56-47702b3830b1.md) · *technology*
 - [Tim Cook handed $47mn pay deal as Apple’s executive chair](8efaf87c-e5bf-4cfe-8403-16690ed4c265.md) · *technology*
 - [Letter: This will be the next cyber security battlefield](943e0a27-0147-4654-b4e8-551533dcded9.md) · *ft*

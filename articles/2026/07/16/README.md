@@ -1,9 +1,11 @@
 # 2026-07-16
 
-95 articles · [July 2026](../README.md)
+106 articles · [July 2026](../README.md)
 
 - [UK bans support for IRGC](c760a9e2-9afd-47df-a8a6-63d0b95ea6c4.md) · *ft*
 - [Letter: Autism is not an illness](9d4011da-f86f-4e61-833e-1e24118f9314.md) · *ft*
+- [Letter: Connection requires more than screen-time limits](b84fd14d-7a2b-434f-a94e-8c5215e2bc73.md) · *ft*
+- [Letter: A new football formula](4b8ea0bd-4617-4533-b705-5ea9a895f63b.md) · *ft*
 - [Letter: When investing starts to look like gambling](d38e46cc-d5f7-4188-8f88-a9428b064bb8.md) · *ft*
 - [Letter: Prevention is the missing piece of mental health reform](de58c63d-8080-4cc6-9b92-de4d9e00d396.md) · *ft*
 - [US will not win Iran war from the air, Donald Trump’s ex-defence chief warns](80245363-32d8-4fe6-805f-c4e3dec6279c.md) · *ft*
@@ -11,6 +13,7 @@
 - [Messi punishes England to drive Argentina into World Cup final](3ac2b0ff-b21d-4142-88f4-c6891abfa831.md) · *ft*
 - [Corporate India’s record outbound investments add pressure to rupee](6ae0d120-0027-4351-a381-c73bb3a10808.md) · *markets*
 - [Is China’s economic slowdown here to stay?](4aa95feb-63f3-4aa1-9754-78f18162d1d6.md) · *ft*
+- [Wanted drug trafficker puts Sierra Leone’s development aid at risk](e9a0ff0c-797e-4045-b042-0fca21594142.md) · *ft*
 - [Humans are making games for AI to play. Is it madness or kindness?](2a9be0f0-29ce-4709-b529-4f3d307de7c2.md) · *technology*
 - [IBM’s profit warning shows tech valuations are all in the timing](30187ca1-d21b-454b-8711-ce573cf8adad.md) · *lex*
 - [A wealth tax in America? Not if Silicon Valley’s billionaires have their way](d66976cd-acdf-46d3-bb34-e2419873ecdb.md) · *ft*
@@ -27,6 +30,8 @@
 - [The rating reforms needed to tackle private credit’s vulnerabilities](ff6561d5-403d-42b5-99c5-d92c707ff5a6.md) · *markets*
 - [Downing Street calls in private equity bosses amid London listing woes](c87970fb-9308-4425-ab4a-8919b0726eab.md) · *markets*
 - [Cambridge university looks to boost UK manufacturing with pioneering wind tunnel](358f7a67-0820-4ee0-bf9f-440cc2b9b0f4.md) · *technology*
+- [Takanomics vs Abenomics: the $2.3tn prizefight](15f15092-3b14-4ba7-be3a-d3cdf70ed670.md) · *ft*
+- [Panama officials visit Beijing in push to end shipping row](1ea75a26-4594-48f0-a704-0721c29cf5eb.md) · *ft*
 - [The perks of parenting by spreadsheet](8637838f-0787-4b4f-9fbf-6b1d71e65347.md) · *ft*
 - [Conflicts of interest are back — and more blatant than ever](5b63522b-485f-4213-a1d3-1c4936aa32a7.md) · *ft*
 - [Business worries about how to reach Andy Burnham](b8a2e9ac-920c-4426-8d84-58cec9f81cc0.md) · *ft*
@@ -35,6 +40,7 @@
 - [Postcard from London: a blimp’s eye view of the city](413bd650-480f-4d39-9fb3-ad29be9bcfbc.md) · *ft*
 - [Transcript: Is China’s economic slowdown here to stay?](4d8bd36c-22bc-4df2-ba02-53ad3ed303f5.md) · *ft*
 - [Will Stripe swipe PayPal?](f8924554-cf75-4835-8a3c-a2a821067c0b.md) · *technology*
+- [Trump administration slaps 25% tariff on Brazil as ties deteriorate](97050622-ca1e-45d9-9541-b87aeb15fd24.md) · *ft*
 - [Merz and Macron to reset ties after fighter jet project collapse](ffdf7127-cf31-4521-be13-23dbf2ae24fa.md) · *ft*
 - [FTAV’s further reading](9a35290c-3bca-4495-90fd-6a3279cfc96d.md) · *alphaville*
 - [An unelucidating post about the UK’s mysterious ‘Other’ direct debits](24ffe2f4-20cc-4a32-82c5-2ccecc95259c.md) · *alphaville*
@@ -53,9 +59,12 @@
 - [The joy of watching geniuses deliver](e3639243-094c-40d3-b89b-a6c8884f21fd.md) · *ft*
 - [US lawmakers urge Trump administration to ban Chinese memory chips](9e7cdf3c-2e52-492f-afeb-b63d86a53ce6.md) · *technology*
 - [The digital euro gets ready for beta testing](0a0866c2-767e-4a7c-aed7-8955f77405eb.md) · *markets*
+- [Beige Book shows robust US economy, labour market picking up](b71934c9-f8b2-4716-b1e0-f8bba9ea7fdf.md) · *ft*
 - [Our Hero, Balthazar film review — school shooters and trauma are fodder for scabrous black comedy](b077afef-0404-4423-a86e-6146c0bed0d8.md) · *ft*
+- [Hide the boiler? New uses for folding screens](fb496b55-9a01-4fc0-abfa-ddc64241f0ff.md) · *ft*
 - [Hormuz closure threatens renewed oil supply crunch](fb373886-413a-4fd5-84ff-b43acdc2ecbd.md) · *markets*
 - [Another quick peek inside Bloomberg’s empire of data](f29b86de-7e2e-48d0-9bf2-6baee6051864.md) · *alphaville*
+- [Italy’s parliament backs Giorgia Meloni’s contentious electoral overhaul](2598823f-39b2-4051-a61a-0ee957886c1a.md) · *ft*
 - [Eli Lilly buys psychedelic biotech backed by Peter Thiel](11b24bcc-02bb-4ebf-91d8-f2fbdf0f5f86.md) · *ft*
 - [Vibes, not results, will dictate Burnham’s true election timetable](358ca4aa-3ee9-4f03-a6e1-cdc6d4f0bdd3.md) · *ft*
 - [Ocado shares plunge 18% as tech licensing division struggles](4d329070-9168-4e67-ae0b-580cdde18d11.md) · *technology*
@@ -80,6 +89,7 @@
 - [Uber’s super app ‘synergies’ deserve some suspension of disbelief](aaa16c77-192f-412b-b123-1c4fcee5fb76.md) · *lex*
 - [Russian strikes threaten Ukraine’s Black Sea grain trade](5c64e7a5-fe26-4f14-8d77-1d0f1d8a30d3.md) · *markets*
 - [Chevron and Iraq seek to bypass Strait of Hormuz with Syria pipeline](eb6e0b25-6682-46bc-a879-136a38d1d7d6.md) · *markets*
+- [Ex-motorway boss handed 12-year prison term over Genoa bridge disaster](148e0ce0-ef6c-4e3c-a81b-0ebd01f7876d.md) · *ft*
 - [The great British corporate sell-off](5b36df97-f005-43b7-a91b-5324ccf14bce.md) · *ft-view*
 - [Monte dei Paschi claims €30.6bn bid from Intesa ‘undervalues’ bank](e79977e9-cf50-4a0c-8043-328d807e5e5a.md) · *ft*
 - [Trump teleprompter operator faces scrutiny over prediction market bets](7c315b15-1575-4a1b-aead-4d997a449940.md) · *markets*
@@ -89,6 +99,7 @@
 - [Atmosphere found on distant Earth-like planet for first time](231ece1f-85e5-49ce-925a-810fbe9ee6e6.md) · *ft*
 - [Crypto.com valuation hits $20bn after investment from Citadel Securities](21d76406-b5ae-409b-8120-be8a885c02fd.md) · *markets*
 - [Dassault Systèmes in talks to buy drug trial software group for about $2bn](72c335dd-11c9-4ba0-bd11-41414df06d97.md) · *markets*
+- [Todd Blanche meets Jeffrey Epstein’s victims after senator’s confirmation ultimatum](51188c2d-a5f3-415d-a668-f3ec7e50c991.md) · *ft*
 - [Andy Burnham plans blitz of policy announcements on entering Number 10](26ef759a-c5b3-4992-ab58-7b9a11d31371.md) · *ft*
 - [Should private credit be public?](bb109ebb-9f60-4771-a8c2-ebfdcb0b457b.md) · *markets*
 - [Netflix shares slide on disappointing growth forecasts](2c5151d9-738f-4808-bbd0-15aaf48d922e.md) · *technology*

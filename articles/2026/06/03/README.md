@@ -1,6 +1,6 @@
 # 2026-06-03
 
-105 articles · [June 2026](../README.md)
+110 articles · [June 2026](../README.md)
 
 - [Judge orders Trump name removed from Kennedy Center](a481ff20-e509-457c-8f88-2bc6845ff1a5.md) · *ft*
 - [One killed and dozens hurt in Iranian strike on Kuwait airport](54b8e0a6-beba-47a8-82a8-28cae47275f3.md) · *ft*
@@ -37,6 +37,7 @@
 - [Can the rush for vaccines slow the latest Ebola outbreak?](1d19fe6f-75da-479f-8135-af802903d4a3.md) · *ft*
 - [Andrew Left’s fraud conviction leaves Wall Street asking: what are the rules?](07bd20ef-d95d-431b-922b-6b03c4be2b31.md) · *markets*
 - [New York Knicks title run gives besieged owner a rare reprieve](fbcb7327-820f-4ee3-aac9-73c72f45bb87.md) · *ft*
+- [Florentino Pérez: Real Madrid offers investors prestige not profits](cf47d5ad-22a1-4a4a-8676-4d6b59a3cc70.md) · *ft*
 - [How can the UK catch up on stablecoins?](bf8d333f-50b0-46eb-902e-b512bcb5bd3a.md) · *markets*
 - [The risk manager who revived Deutsche Bank](76056178-02fd-42d1-932c-0096f22268df.md) · *ft*
 - [Transcript: AI Labs — Zuckerberg’s $100bn gamble](57742bbc-97f5-4966-8d33-c348b8f076ce.md) · *ft*
@@ -49,6 +50,7 @@
 - [US proposes tariffs of at least 10% after forced labour probe](b2a48b50-7c7c-423a-b558-eee0821f3469.md) · *ft*
 - [OECD warns of ‘dark scenario’ if Gulf energy crisis drags on](c79f9b4a-4793-4fe9-b031-81c56511893c.md) · *ft*
 - [B&M profits drop 47% in tough turnaround year](6a49d767-1d34-425d-961f-f01299d4a1b7.md) · *ft*
+- [What Henry Nowak’s murder does — and does not — tell us about policing](aa945c97-9e39-4f4f-ade5-28f23c3e29eb.md) · *ft*
 - [School IB Geography class: The power struggle in the world’s narrow seas](fa040e6c-535f-46fb-a1eb-16e387094a77.md) · *ft*
 - [School IB business management class: Airlines draw up contingency plans over jet fuel shortage fears](37cccfe7-06b3-488d-bfef-fb6fe18c3e74.md) · *ft*
 - [Partners Group limits withdrawals at private equity fund for wealthy individuals](c41346b0-05be-4d57-9d14-e90a018f5e25.md) · *markets*
@@ -67,6 +69,7 @@
 - [Author Lisa Hilton: ‘Venice is no good for committing adultery’](6b6f5325-7e72-43b7-a86b-f35e500bb057.md) · *ft*
 - [Nigel Farage gambles on playing to the far right](b51f600b-4383-48fb-8f63-40a1ef76e56d.md) · *ft*
 - [Turkey’s frozen frontier with Armenia starts to thaw](53d57ec8-557c-4b0c-af89-8a2847b2cf71.md) · *ft*
+- [Electoral reform for the UK? Don’t bet on it](68cb812b-43db-4e8d-aa1b-3ad45e290145.md) · *ft*
 - [Sorry Marc, it’s just not that big](dcc7c956-858c-4fed-9820-f87f73f7bf8d.md) · *alphaville*
 - [The home climate fixes that can survive the populist backlash](b4cd85e1-1919-4544-ab6e-bd1462e5b6bd.md) · *ft*
 - [UK to spend £1.3bn supporting Bedford theme park project](eebd26e8-794e-4462-b1ae-bd8c36a7f4e7.md) · *ft*
@@ -92,8 +95,10 @@
 - [UK government urges companies to share data about AI effects on workforce](837cd1be-548d-4a64-8d78-a42d65a9afe5.md) · *technology*
 - [Europe’s tightrope walk on tech sovereignty](fe3f7f31-a1e8-4645-bedc-ed45fc42e8fa.md) · *ft-view*
 - [Donald Trump’s Iran war drains US oil stocks to lowest level since 2004](d0be73c8-b8d8-4ffd-874e-e97a6ecffef7.md) · *markets*
+- [Donald Trump’s proposed grant rules could destroy US science, researcher warns](18a8acb1-06ea-41de-9155-413da4db0652.md) · *ft*
 - [Fed’s Beige Book highlights weak consumer and reliance on AI build-out](930784a7-4f5c-4d8c-83d0-c60267db7f98.md) · *ft*
 - [UK Treasury set to take control of fighter jet spending after defence ministry mishaps](f910fdc1-5721-41b7-8727-d5fb1f4ff4e0.md) · *ft*
+- [Online adverts for UK starter jobs halve over past decade](07a43a15-4353-4269-9410-7a46643625fb.md) · *ft*
 - [Saudi wealth fund replaces foreign CEOs with locals](0336d33d-0a7a-451c-8bf2-7c7dbe83f903.md) · *ft*
 - [Senior official from Germany’s AfD meets top Kremlin associates](50bed197-f30b-443e-85e0-5631315e893e.md) · *markets*
 - [Elon Musk’s SpaceX pitches investors $1.78tn valuation in historic IPO](95286aa1-ee55-4a45-86b8-951cc0fb23a8.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-07-23
 
-97 articles · [July 2026](../README.md)
+101 articles · [July 2026](../README.md)
 
 - [Macquarie names banking head to succeed Shemara Wikramanayake as CEO](6df8a0ef-447f-43de-81a0-48db79498d93.md) · *ft*
 - [Trump threatens to bomb Iran’s bridges and power plants](5ae0385d-ec20-41ee-b29c-15c5a098682e.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: Standard Chartered will invest in people to thrive in the AI age](66a09b04-4b7c-42ff-8d2f-70ebd7be41df.md) · *ft*
 - [New Zealand’s ‘rocket man’ takes on Elon Musk and Jeff Bezos](d9d7ff54-a04c-4d5a-ad70-a249fcd761a4.md) · *technology*
 - [US and Japan clash over meltdown liability in $40bn nuclear power deal](4b9d0e1a-c423-4b14-a7fe-d4988e24c7c0.md) · *ft*
+- [DC’s new National Geographic Museum of Exploration is a triumph](dc9bfa96-10af-4d22-95f5-0472f07221ed.md) · *ft*
 - [Oil jumps to $99 after Houthis attack two Saudi Arabian tankers](1ddfbe42-b8e8-487c-a156-505879469926.md) · *markets*
 - [US oil refineries race against dwindling supply](5822885a-5eae-4c0c-8f88-21163299a119.md) · *markets*
 - [Does Nato have a future without US leadership?](ac85c7eb-f16b-4f1b-b6bd-8b73b1807175.md) · *ft*
@@ -26,6 +27,7 @@
 - [Russia forced to import fuel from India as Ukrainian strikes damage refineries](fda9e7c8-87cd-49f8-bdf1-01adf293670f.md) · *markets*
 - [US oil refineries run at breakneck speeds as wars choke fuel supplies](ecf9967d-de7f-405f-b746-f09a26f3a86a.md) · *markets*
 - [Inflation data gives Andy Burnham’s cost of living pledge a boost](39aa90bd-1869-4188-9280-188ccf69ef56.md) · *ft*
+- [Military briefing: can the US reopen the Strait of Hormuz by force?](1cbe4fd0-6b81-42c5-bc30-070fec3cd9dd.md) · *ft*
 - [Japan awakes](397c04d8-db0f-4902-9ea0-269584f43697.md) · *ft*
 - [Trump Media fast feed for president’s posts sparks Wall Street backlash](019ce313-00c5-4d7d-a26c-acd7250de84a.md) · *markets*
 - [Europe’s flash drought comes as heat causes ‘atmospheric thirst’, scientists say](540f73ce-9e38-41dd-a804-6c90752f2888.md) · *ft*
@@ -41,6 +43,7 @@
 - [BASF warns EU carbon plans risk accelerating industrial decline](97055c78-cee8-448f-8c49-db91c1e80763.md) · *ft*
 - [FTAV’s further reading](d5a8bc4b-d212-4d19-807d-43037587c5a9.md) · *alphaville*
 - [How to be a bull on the S&P 500](b3e67789-9470-47c1-b984-a3e9c8d731a1.md) · *unhedged*
+- [Modi vows ‘swift’ justice for India exam leaks](851290c9-b788-4987-a6da-c084d83a6313.md) · *ft*
 - [Japan’s AI play and Taiwan’s space ambitions](0322acf2-454d-4566-a304-8a0f2aabbd42.md) · *technology*
 - [Andy Burnham to cut business rates for pubs and clubs](e9bbefc8-a749-4351-a89b-461de2ec63e3.md) · *ft*
 - [EasyJet profits tumble as Middle East war hits consumer confidence](66aaa2e2-a6f2-42e8-9b6f-620155219e49.md) · *ft*
@@ -78,6 +81,7 @@
 - [The Dink film review — pickleball gets its Happy Gilmore moment](c5be96a1-811d-4b78-b7c7-fc44fc0e14ea.md) · *ft*
 - [On the Sea film review — Welsh Brokeback Mountain finds its own voice](06de0a20-6f1a-4c0c-8a41-40fe3327fcc9.md) · *ft*
 - [Hedge funds grow at fastest rate in history as AI boom lifts markets](7b14576c-9ddc-4983-a6d8-78a0c621b3b2.md) · *markets*
+- [Europe could help get Ukraine and Russia to the negotiating table](619d9ef8-1c6c-42a3-9e3d-4c3942a1e1df.md) · *ft*
 - [The US may find it hard to shrug off Moonshot’s AI shockwaves](ce76ec03-b80f-4348-82b2-d23de0ac11f2.md) · *technology*
 - [US weapons makers’ sales soar as Iran war boosts order backlog](bd7626de-c367-4e64-ab94-e84c2d10d87f.md) · *ft*
 - [The Nestlé supertanker’s turnaround is in train — under the surface](afeeafb7-2a0c-4aba-a798-cecd2d8c8685.md) · *markets*

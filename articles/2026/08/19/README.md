@@ -1,6 +1,6 @@
 # 2026-08-19
 
-70 articles · [August 2026](../README.md)
+80 articles · [August 2026](../README.md)
 
 - [In wake of Clacton by-election Farage parliamentary investigation resumes](6b98d20c-b687-4b9f-a4ac-623ea429e0a7.md) · *ft*
 - [Correction: Christian Balshen](61336a74-e9dd-417e-a337-08a58595f31d.md) · *ft*
@@ -12,6 +12,7 @@
 - [China eases limits on Nvidia H200 chips as AI race escalates](6c5650fb-969d-4d4e-80d6-8d11002a8cf7.md) · *technology*
 - [Mohammed: prophet, trader . . . and capitalist?](18a827cb-d8b0-4cfd-a84f-bb6576085d80.md) · *gillian-tett*
 - [Borrowing costs hit multi-decade highs](8405e5ab-949e-4ddc-9acb-a6a27ced6b04.md) · *markets*
+- [The Hindu monk who could succeed Modi](a88ae808-debe-4d2f-85ab-f79617f2ed03.md) · *ft*
 - [Canadian pension giant turns to Blackstone and KKR to seal infrastructure megadeals](d5a10e15-3760-4b22-b41e-65dee212c411.md) · *markets*
 - [Should I sign a prenup to protect family assets?](231a4f4b-98c2-4e6a-90ad-95c2003c55cd.md) · *ft*
 - [South Asian art’s biggest problem? Fakes](552fb3e2-6891-408d-bf3a-6845b8b78442.md) · *ft*
@@ -21,13 +22,17 @@
 - [BlackRock and Oaktree take keys of top supplier to Hollywood studios](739b7e0a-01e0-4798-966d-f1d60e62647b.md) · *markets*
 - [Kazakh tenge soars as foreigners pile into government debt](17625ee5-4bcc-4ef4-aec8-6e4b513e223a.md) · *markets*
 - [Mass expulsion was once a taboo idea in Europe. Then came Maga](34a99573-0fa1-422b-9263-147f9ed7be6c.md) · *ft*
+- [Obsessed with . . . sweetcorn](b7e75125-1053-4a05-830d-e31a256373af.md) · *ft*
+- [Mussolini’s Ghost — the strange, lasting legacy of Il Duce](07b8f94d-5705-47f3-aacf-52829681b8f8.md) · *ft*
 - [When brands lose their magic](59ed10fc-0e58-454c-9f93-d4d258ccfd9c.md) · *ft*
 - [Global food security may be collateral in Ukraine war](a2e965ee-31be-40ad-ab13-75861b6df838.md) · *markets*
 - [The key inflation signal for investors](ec2e966d-a281-42a2-9ceb-b14b3be2f4d0.md) · *ft*
 - [Recipe: A peach-perfect warm-weather salad](aa8aa0de-c7ce-405d-a101-e2b0d34e0d26.md) · *ft*
 - [Venezuela abandons Nicolás Maduro to fate in US jail](51d68f38-df09-4f78-bb80-02a4b4684235.md) · *ft*
 - [Revolut to let Nik Storonsky borrow up to $250mn against his stake](a1e7a6e3-f7b9-4ed4-a823-b5e6274aab9b.md) · *markets*
+- [This year’s Edinburgh shows, ranked from Fringe to Fringiest](b81b5960-0340-4210-887f-47702360f907.md) · *ft*
 - [Can Mexicans be weaned off an addiction to cash?](6af7701e-a9ab-4a9f-bb67-ca7ab8f78fff.md) · *markets*
+- [Why the story of the Vegetable Lamb was believed](82bf560f-7803-41e7-9391-95c42b42e3b4.md) · *ft*
 - [Travel e-sim boom threatens mobile industry’s roaming cash cow](64ede483-c179-42fa-8fd2-f13b13cbd8ad.md) · *technology*
 - [Why Britain needs a Messi budget](117e3a76-0b5c-4e99-a6da-3421cb8d5da7.md) · *ft*
 - [Private credit’s mounting strains](ade8f80e-a5aa-4696-a6ca-40865c77229f.md) · *markets*
@@ -42,9 +47,11 @@
 - [July inflation keeps BoE on course to hold rates in September](a888e3d8-e0c3-40ea-96fb-cd3e22e9e6d1.md) · *ft*
 - [Sweden’s EQT buys Australian rugby league club in first sports foray](032f5586-b958-41b3-a21e-6799269bd589.md) · *markets*
 - [Democratic socialist unexpectedly wins Florida primary](115fc315-66f3-4eee-b717-4105f13f4d9a.md) · *ft*
+- [Feuding Reform fuels Tory party’s faith in a comeback](4112da7f-3809-450b-900d-4934bb7c2bab.md) · *ft*
 - [Carlsberg buoyed by alcohol-free beer and soft drinks](2365d125-6160-4a24-8bb6-14b01f035b97.md) · *ft*
 - [Is AI really responsible for recent job cuts?](0dc14b44-96f6-4b1f-921a-8cba8030eafc.md) · *technology*
 - [I quit Coca-Cola. What should I drink now?](a8c93a14-d5f7-435a-ae3c-7d8e43e3e6b5.md) · *ft*
+- [Death stalks the Irish pub](0ff3c190-725a-47a5-afcc-e369135c0a60.md) · *ft*
 - [UK software group Pinewood agrees £545mn PE takeover by Ridgeview](b36d4655-b05f-46a9-87b2-145437dbdc3b.md) · *markets*
 - [The US economy is running hot](0632931b-1c3b-4ef8-aa18-038afe5d7761.md) · *alphaville*
 - [Gen Z band Westside Cowboy eschew smartphones for big feelings — album review](51249a1b-77c0-4744-8734-adc6e939c6b0.md) · *ft*
@@ -52,8 +59,11 @@
 - [British free speech group hit by unease over Maga links](c15ce62d-fc69-4c2f-ae3b-0dc4dac8a49a.md) · *ft*
 - [Moderna shares nearly triple on skin cancer vaccine success](a98a77e2-5156-4189-b971-974a7e60130f.md) · *ft*
 - [France to expel two Iranian officials in diplomatic dispute](9d9d4388-2b90-48c7-8294-9c2183ba6ba6.md) · *ft*
+- [Target profits double after $1bn tariff refund](c5551f25-74d5-441f-8eb0-ef7ef20c7ec4.md) · *ft*
+- [Don’t take that summer trip for granted](08658423-c59c-4dea-9844-cf5a7575b269.md) · *ft*
 - [Investigators discover track ‘irregularity’ near site of UK train derailment](ec9afdc4-5fc8-4333-83a7-80b25e1009bb.md) · *ft*
 - [US Treasury to boost long-term bond purchases in bid to steady market](777c9014-2f12-45cf-8224-6bbe808c62cb.md) · *markets*
+- [Mike Ashley’s luxury retail empire is going cheap](14787634-6345-4446-aab6-1a3f1f519ba5.md) · *ft*
 - [Israel to probe troops over killing of Palestinian child Hind Rajab](bfbc93ef-36e0-4ec0-b9ef-a84691fd41c5.md) · *ft*
 - [Price of olive oil doubles in five years: how UK inflation has hit shoppers](7a9c6019-bd0b-44b4-9a2d-db02ee881266.md) · *ft*
 - [Moderna’s cancer shot: exciting for investors, inconclusive for patients](d8ff1233-01ff-496d-aa18-91233c1db051.md) · *alphaville*

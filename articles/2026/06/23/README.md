@@ -1,6 +1,6 @@
 # 2026-06-23
 
-97 articles · [June 2026](../README.md)
+103 articles · [June 2026](../README.md)
 
 - [Keir Starmer resigns as UK prime minister](75ef6127-bc17-4adf-b3bd-c6957eee3f8d.md) · *ft*
 - [Apollo’s flagship private credit fund hit by 17% redemption requests](0fa4c280-2fa0-4be0-9fac-054cd49e87fa.md) · *markets*
@@ -14,8 +14,10 @@
 - [South Koreans pour AI stock windfalls into overheated property market](4a7137ff-903f-4246-96bf-4919ccb53543.md) · *equities*
 - [Postcard from Golden Pond, by Ernest Thompson](872d9867-9e47-4cd7-81eb-80c8c0c7619f.md) · *ft*
 - [An AI venture soared as it touted links to Donald Trump. Now it’s fighting for survival](4a791092-5cb7-4aca-b434-8bd2fc1dac3d.md) · *technology*
+- [Draw your own chart game: how well do you know Brexit?](3735d134-cadf-4339-b27d-b4c6e258f18b.md) · *ft*
 - [Nvidia’s Kimberly Powell: We are reinventing the doctor experience](d82f357a-89f6-41e4-930c-00b52a2a5df9.md) · *technology*
 - [How London fell back in love with trattorias](bb9cac1e-97b7-4dc1-853b-fe29a12f7231.md) · *ft*
+- [How kohakutou candy hit the sweet spot](a063e1ba-8567-433f-84d4-7ad2eb4ee3db.md) · *ft*
 - [UK businesses reject calls to rejoin EU, says CBI chief](1ddeed00-6fe5-46a0-af83-a9beea35bfd7.md) · *ft*
 - [Top carmakers warn EU tech sovereignty drive will raise costs](3b9c9683-f137-4459-adc9-3679b8899c07.md) · *technology*
 - [Slavenka Drakulić, Croatian writer, dies aged 76](3cb0d8a2-8cc8-4131-b7da-0f6551f2d413.md) · *ft*
@@ -37,6 +39,7 @@
 - [Rejoining EU is ‘mirage’ but UK must get closer to bloc, says minister](f0b3f918-c13f-4164-9eb2-e1aa78ca1d29.md) · *ft*
 - [Nissan shareholders vote out director who backed merger with Honda](a9833aeb-b2d0-4b25-a826-46b1bc71d80a.md) · *ft*
 - [Bank of Japan normalisation on course for December increase](29f9a7e4-c340-4333-a141-13715f0579a0.md) · *ft*
+- [Why Denmark’s centre-left PM accepts far-right support for her migration plans](b1319f3b-5a8e-445c-918e-77f25809e2fe.md) · *ft*
 - [Kevin Warsh is throwing the reaction-function baby out with the dot-plot bathwater](8d6ab8b6-e4ce-4103-9f99-6cb2cb63a3fe.md) · *alphaville*
 - [Higher rates and US stocks](7076c493-7cc7-48df-b5ca-fadd3dd90b6d.md) · *unhedged*
 - [FTAV’s further reading](e168bcb2-5923-4ef6-9dd5-c08a67a17790.md) · *alphaville*
@@ -87,12 +90,15 @@
 - [Andy Burnham set to demote Rachel Reeves to lesser cabinet role](c0db8b98-66fb-4706-bded-6ab940e05144.md) · *ft*
 - [SpaceX pitches investors juicy yields in $25bn bond deal](7ea76b60-ea21-4e50-b0e2-bbcc842af289.md) · *markets*
 - [UK tax loophole used by Shein will not be closed until October 2028](0de9f6d1-8bfa-4cf2-8015-7aaa4c5a3043.md) · *ft*
+- [EG Group files plan for US listing that could raise $1bn](3c4c55bb-58e2-4cb5-b242-6944091f59d4.md) · *ft*
 - [Alibaba sues Pentagon over inclusion on Chinese military blacklist](23944164-b81a-4296-8b85-7d3648f1753c.md) · *technology*
 - [Transcript: Can anyone challenge Andy Burnham for PM?](12b654d0-576c-4169-a351-bd33f026b241.md) · *ft*
 - [Acclaimed bankruptcy lawyer James Sprayregen set to join Paul Weiss](0965a607-f6e1-4553-a631-abd3533bc22b.md) · *ft*
 - [How to surf turbulent markets](30c26a85-a55a-48cd-be1c-86348d270a78.md) · *markets*
 - [Transcript: How to surf turbulent markets](9ba55bc2-0625-49b3-a6cd-600ad5037f00.md) · *ft*
+- [US eases travel restrictions on Iran World Cup team](34a2b895-8620-4335-af50-e2e73aee4e39.md) · *ft*
 - [FirstFT: Venezuela to initiate world’s largest sovereign restructuring](f1f74404-2663-486b-a0bb-1351d67d8c17.md) · *martin-wolf*
+- [Ari Emanuel in talks to buy West End and Broadway group ATG for $6bn](6bedcfad-decc-4dec-baf5-afcb906c2e5e.md) · *ft*
 - [Senate approves war powers resolution aimed at reining in Trump on Iran war](75fbdc7f-73a8-4a7a-a49d-738d75ad8d1a.md) · *ft*
 - [EU joins US pact to break reliance on Chinese AI supply chains](681c33a0-dcb4-4a82-9aa0-8a9172f7e5bc.md) · *technology*
 - [Germany scraps plans to build its biggest warship since second world war](2ceb7472-a7bc-447e-a037-7925f037b9b5.md) · *ft*

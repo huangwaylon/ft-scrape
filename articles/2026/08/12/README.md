@@ -1,7 +1,8 @@
 # 2026-08-12
 
-77 articles · [August 2026](../README.md)
+84 articles · [August 2026](../README.md)
 
+- [Letter: Imagine homes built using mycelium-based materials](abf9db38-7808-4784-8001-332832edaa2c.md) · *ft*
 - [Letter: Unfair to expect families to solve the care conundrum](9b381aa1-6cfb-4d8d-a6d9-2b7bcfd0f2a1.md) · *ft*
 - [Letter: US-UAE ties rest on more than the lobbyist’s dollar](20d4b85a-fe54-485f-9d6d-fe6cbe8d0c68.md) · *ft*
 - [Letter: Britain and Ukraine can make Europe a force again](fd5425f7-ff15-4237-806c-46e466216a80.md) · *ft*
@@ -25,7 +26,9 @@
 - [Is my architect liable for extra costs?](2f9ffe4c-b307-4f32-a8f8-c1c8759bbf5b.md) · *ft*
 - [Israel’s campaign to make southern Lebanon ‘unliveable’](25bc2df2-7ab8-4b1a-a30f-2fe4d47806ce.md) · *ft*
 - [China’s great jobs squeeze](a3803e70-cb4d-444f-a31e-05be2f2c44f6.md) · *ft*
+- [Nudge or tax? At last, some data](92b5d535-73e4-48f6-a60a-475c32aa7e79.md) · *ft*
 - [Is it too late to save liberal democracy?](ff77bb63-b1a3-4c9f-81ba-09eced8700e3.md) · *martin-wolf*
+- [Why everyone wants a one-carat ring](b3cbe615-5e60-43cf-9685-e64afabcfb30.md) · *ft*
 - [‘Time billionaires’ are hungry for risk — will it be their undoing?](81275343-db07-430d-9cc3-26fdee31f150.md) · *ft*
 - [Private equity can score top marks with education deals](add47783-31f8-486f-b073-d547aafe6de0.md) · *markets*
 - [JD Vance asked Ukraine to halt strikes on tankers using Russian port](725b4d15-bd8d-4083-a04e-db016338af2e.md) · *markets*
@@ -44,6 +47,7 @@
 - [HSBC’s global insurance head steps down](57e3a478-f9d5-444f-91ae-12838b1f1929.md) · *ft*
 - [World witnesses one of nature’s greatest spectacles: a total solar eclipse](007b5ff6-e8fe-47f6-ba34-40cd6520e9fd.md) · *ft*
 - [Burnham urges retailers to stop selling disposable barbecues amid wildfires](c9d5c256-0e93-4978-b312-354cb7bd7487.md) · *ft*
+- [UK power supplies likely to be stretched during solar eclipse](68dcb0e8-a15b-436a-9a57-c4c2abfba2d3.md) · *ft*
 - [Bridge: In this variation of a standard play, timing is indeed everything](50554fa9-31a0-417b-90bd-67ed6dd5a6e2.md) · *ft*
 - [Why Andy Burnham could be tempted by an early election gamble](c4c5cbb1-4b7c-4d29-b382-b38c494dcecc.md) · *ft*
 - [Bank of America commits $250bn to US projects in boost to ‘America First’ agenda](99c86e8e-02d5-4c7c-9eef-27ad9bb5b7c6.md) · *ft*
@@ -52,6 +56,7 @@
 - [Colombian earthquake disrupts vital coffee export route](dfa69996-4427-4eef-8c60-a97a562debf5.md) · *markets*
 - [Zhu Rongji, reforming Chinese premier, 1928-2026](62198cc0-044a-42a0-91c5-3e5159f29465.md) · *ft*
 - [British skies are growing too hot for swifts](f0bce55a-ede1-418c-af5e-ffa6cfaac2ca.md) · *ft*
+- [Can Phoebe Bridgers escape the fussy songwriting she helped invent?](f2598154-df38-48f6-95e8-aa4c83dfc3e4.md) · *ft*
 - [Who is Anthropic’s auditor — and why should we care?](b93d8030-203b-4445-b4a7-49e52d9b17a5.md) · *alphaville*
 - [How will El Niño hit the world economy?](4469e5f8-1839-45a5-9e1d-b63ea58b8763.md) · *markets*
 - [Why must a socialist also be woke?](1b0a8ed9-d55a-49ea-971e-39e01e588632.md) · *ft*
@@ -68,6 +73,8 @@
 - [Greenland oil wildcatters delay controversial drilling plan](c14d737a-a148-49da-8cb5-ba223c8a9fc5.md) · *markets*
 - [Investor Nelson Peltz prepares bid for US burger chain Wendy’s](422010c3-ac6e-427f-88cf-e6c878b96637.md) · *ft*
 - [Poor numeracy is a blind spot in the age of AI](813b7646-3d3d-4f38-9b02-3c1fc564dc30.md) · *technology*
+- [Bob Iger and Josh Kushner in $12.5bn deal for Lakers basketball franchise](22534413-a23e-4ecb-b68f-c9f1105c8953.md) · *ft*
+- [Is university still worth it?](7129f44d-460a-49f6-acc7-293d512ad74e.md) · *ft*
 - [‘Glorious 12th’ kicks off UK shooting season as debate rages about its future](c25a1ce8-7fed-48ce-8dc5-9853d33d0f87.md) · *ft*
 - [US press groups sue Donald Trump over fast access to Truth Social posts](3309f3ea-c633-4727-887b-540a929d63e7.md) · *technology*
 - [China is winning the race for the Ice Silk Road](c24d71f7-d270-486a-be6f-55b0a97f6850.md) · *markets*

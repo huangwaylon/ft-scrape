@@ -1,10 +1,12 @@
 # 2026-09-19
 
-41 articles · [September 2026](../README.md)
+48 articles · [September 2026](../README.md)
 
+- [Correction: Simpson’s-in-the-Strand chef](d845a69d-91bc-4f11-b10d-714c264d4907.md) · *ft*
 - [Letter: A Manhattan I made earlier](988b1341-f50d-42d7-a6a5-f362ccaf2005.md) · *ft*
 - [Letter: When being a Cern veteran comes in handy](a305af9c-a2ee-4ef9-bfc5-dc289718ccbe.md) · *ft*
 - [Letter: Appealing windfall recipe](0c1761e5-8809-44eb-b360-aa7b7327e031.md) · *ft*
+- [Letter: Japanese carebots and the German Girls’ Day initiative](39761e5c-9958-4610-9f93-bdddb8473487.md) · *ft*
 - [Letter: Curious message to send women in the workplace](d5df197d-8205-4348-962d-01f669a40389.md) · *ft*
 - [Letter: How UK should approach the AI sovereignty debate](7c8fd6ac-f5da-405e-9265-619537afbf2d.md) · *ft*
 - [Letter: A bailout that ensured Tung’s compliance as Hong Kong leader](c23f6c45-9386-4557-8e61-bb4c655aebf1.md) · *ft*
@@ -12,9 +14,12 @@
 - [Paramount in talks to settle antitrust lawsuit blocking WBD deal](e0e384b8-aa4c-4948-b4ee-7bdff414641b.md) · *ft*
 - [Richard E Grant: ‘Terror is a great motivator. I like that’](d96d452f-9da0-41b3-a248-b8b8d0caf382.md) · *ft*
 - [Jemima Kelly: my week at Rafa Nadal’s school of padel](4e59f62f-bf3d-4284-8d1c-032ab86c3301.md) · *ft*
+- [A love letter to the luncheonette](ea34d615-0751-4058-8295-7a7c582f5ca7.md) · *ft*
+- [Nike’s Martin Lotti picks the best of Portland](41539aaa-2f83-4bc2-a1d1-ffadcab11827.md) · *ft*
 - [Fiona Shaw on the new Sense and Sensibility film: ‘I was brought up in the 19th century’](55f006f0-2de4-41bc-a949-d1146e7bf018.md) · *ft*
 - [What to drink when comfort is called for](b1f8ee98-f708-416a-80be-edaffd362b54.md) · *ft*
 - [I’ve covered wine for 50 years. Here are 50 ways it changed](b4317f3f-ba01-4547-bf69-98628d7ebe7b.md) · *ft*
+- [The Balkan art of feeding people](d8dd5b1b-4792-407b-9fb8-fb8ae09cb8eb.md) · *ft*
 - [Brussels rebuffs calls for EU-wide digital services tax](e5a76494-71df-4ee0-a85f-b28f2c94ded6.md) · *technology*
 - [Is not saying ‘I love you’ bad parenting?](ec1817f2-ba1e-4dad-9d97-4700b960ec67.md) · *ft*
 - [US state department under pressure to disclose Venezuelan oil takings](05887f92-c777-48ab-8efa-9a39e7e18a9f.md) · *markets*
@@ -36,9 +41,11 @@
 - [AI chatbots give wrong answers to financial queries ‘most of the time’](c0cd359d-df84-4208-a789-ffa864b43666.md) · *technology*
 - [Admit it — is this your worst financial habit?](d6f2132e-bc98-44cb-add0-aa306909ce6b.md) · *ft*
 - [Over-80s turn to annuities as rates climb](12ea81a9-d806-4997-b0da-ddec093bbe20.md) · *ft*
+- [On takes aim at ailing Nike with Mbappé transfer coup](40222e79-3ee7-4388-8362-7d06c7f71f69.md) · *ft*
 - [Chart of the Week: Higher rates, meet indebted consumers](4d6a552e-67de-4c62-a928-c3e7b48827fc.md) · *unhedged*
 - [Mark Carney takes his investment pitch from ‘Maple Davos’ to Strasbourg](4e7be0a6-a1fd-4161-9656-faff899e938f.md) · *ft*
 - [Forget ‘associate member’, Canada can forge collective resilience with the EU](0f972258-ee7d-4742-816a-b1dd7fa29d0e.md) · *ft*
+- [School IB economics: US government debt hits $40tn as borrowing rises at historic rate](0064b684-32a0-476a-9617-245f32f1931d.md) · *ft*
 - [Houthis launch missile at Saudi capital in escalation of hostilities](07fd42b5-0610-470c-8fb8-4840b5401271.md) · *ft*
 - [Michael Marra wins Scottish Labour leadership election](3d23b523-e4ae-4917-99bd-9bb5cddf42c2.md) · *ft*
 - [Toronto film festival is full of treats — but no clear awards frontrunners](af1c1aee-0e14-4894-b7ec-9d012d9416de.md) · *ft*

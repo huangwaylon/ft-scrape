@@ -1,20 +1,25 @@
 # 2026-09-18
 
-75 articles · [September 2026](../README.md)
+95 articles · [September 2026](../README.md)
 
 - [Clarification: Personal independence payments](fe419126-23f5-42d6-9aa0-f6dec4188128.md) · *ft*
 - [Clarification: LNG tankers](6e62af17-c2df-44b8-a9ad-9be930570ba2.md) · *ft*
 - [Letter: Whether Trump or LBJ, the budget is the real constraint](17290fa7-377e-4904-aa6f-1fdd890e8e63.md) · *ft*
 - [Letter: How Reagan’s Star Wars had Soviets on tenterhooks](0bdfcc8c-3ace-40ca-9d32-110c67cc0ec9.md) · *ft*
+- [Letter: Here’s a different way to measure success in an English school](809f83f3-1596-40ac-9be7-17c2a30590be.md) · *ft*
 - [Meta in Indian government’s crosshairs](83d10214-e315-4f87-81dd-99d86d5ba73c.md) · *technology*
 - [Yen sinks after Bank of Japan raises rates to highest level since 1995](97a0bed5-0580-4ccc-bd3c-fe9a714259e2.md) · *markets*
 - [OpenAI’s listing delay raises stakes for SoftBank’s $50bn data centre IPO](6c467774-9d91-425e-a901-26db055e37ad.md) · *markets*
 - [OpenAI breached by researchers using Anthropic models](c4aa118e-a258-48bc-b50e-28e453a95db8.md) · *technology*
+- [Can you spreadsheet your way to equal parenting? With Corinne Low](51271554-ba9b-4c40-8d88-c0f014d208b6.md) · *ft*
 - [Reform UK mega-donors stir controversy](59e43f27-aca4-4dd8-a337-31ba502b7ad7.md) · *technology*
+- [How managers can support women in the workplace](da017b75-dfcb-4a2b-9ecc-020be85bcaaa.md) · *ft*
 - [Private equity turns to financial engineering to lure insurance billions](9c6fac10-9f3f-4503-9765-b9e29e18c68d.md) · *markets*
 - [The Last Emperor of China — Paul French on the life of Puyi](f4b6e650-aa17-490c-a06f-89e2faf058d7.md) · *ft*
 - [Inside Casey Casey’s medieval French priory](10a5dfef-26a0-4190-b2f3-4cef548d4e5a.md) · *ft*
 - [Medical AI has a proof problem](34319b00-f874-4119-aa28-8376d81e7190.md) · *technology*
+- [How to make good decisions under pressure](b27228b7-d722-4ac8-987d-a748753e8ea7.md) · *ft*
+- [Liechtenstein royals threaten lawsuit over dynasty reforms](6fd9f78e-f822-4e48-b8e2-968a3e4d2181.md) · *ft*
 - [The west must hurry to catch up with Ukraine on AI combat](5b08fae3-51b5-465b-acb5-e842c30ebd0c.md) · *gillian-tett*
 - [The real risk of private credit’s involvement in the pension business](b420f86e-4266-432a-b2a1-cf1cde516463.md) · *markets*
 - [Iran activates land routes to bypass US blockade](f69943f7-b173-444c-a79e-c9396a0380bd.md) · *markets*
@@ -22,6 +27,7 @@
 - [Will El Niño be the saviour of Europe’s energy market?](19309369-2741-4caf-91f9-a45505f82148.md) · *markets*
 - [Europe can attract more stock trading with fewer, better markets](fa36c637-05fd-4669-8784-0ada6f671f39.md) · *markets*
 - [Democrats vow to pursue ‘Trump crime family’ after midterm elections](0e64746c-d531-4ceb-a700-e5e47289bfb3.md) · *ft*
+- [Transcript: Can you spreadsheet your way to equal parenting? With Corinne Low](d30999d0-c1a6-42a8-a345-72c9475f7826.md) · *ft*
 - [The new credit debacle gripping Wall Street](a117a105-545e-45a9-b4a1-7d03f7b4082b.md) · *markets*
 - [Transcript: Reform UK mega-donors stir controversy](48b2f400-07cd-4c5e-8561-347c0e316bfb.md) · *ft*
 - [Venezuela nears deal to tap disputed $4bn gold reserve](8f1f3047-372d-425f-bcd6-cfe9d5d4890c.md) · *markets*
@@ -34,20 +40,31 @@
 - [UK retail sales rose more than forecast in August](5aef2e95-4a0f-4bc7-bb79-66e8f8c0247a.md) · *ft*
 - [South Korea’s Lee suffering ‘sleepless nights’ as US pressure grows](cfc2c898-da5a-4387-92f4-6ae1274705b6.md) · *ft*
 - [FTAV’s further reading](9937d230-9ce7-4847-814b-cc99fe8ded37.md) · *alphaville*
+- [Villa Zegna – at home with the new leaders of the luxury dynasty](1047eb91-c328-4f9e-8bbf-56260f536821.md) · *ft*
 - [Number 10 North is still a ‘jigsaw’ with a tricky growth agenda](c403656f-9237-4d16-b6c2-685cfb1e989e.md) · *ft*
+- [Blockbuster Ed Sheeran tour in doubt after fallout from protests](6c41e423-b539-469a-8af7-65883c763e4f.md) · *ft*
 - [‘Greek finance minister encourages Germany to implement reforms’](7a285c59-2a2f-4e8b-9456-d4b92334fec7.md) · *alphaville*
+- [Rainproof, squirrel-proof, foolproof: the best spring bulbs to plant now](0c9babf3-84d7-480c-b748-e1ec715e6011.md) · *ft*
 - [Bank of Japan raises rates and accelerates tightening](14f9df6a-5a70-42d9-86ee-37e6242aae6e.md) · *ft*
+- [In Russian elections, the apple becomes a symbol of dissent](b1bf57db-c66f-4086-a0be-531e7a5dcd31.md) · *ft*
 - [Is the Antichrist really walking among us?](91b94aa4-d432-4401-9a60-572d518a4972.md) · *ft*
 - [20 ways to make a good Impressionism](32f02976-5337-4949-94d7-d1026cbc8886.md) · *ft*
+- [Russia seizes control of Nestlé and Auchan operations](35f6bcf0-ba88-4a82-9575-9dae232d1b54.md) · *ft*
+- [Can Scottish Labour be revived by new leader?](92835f21-2d6c-412d-a9b3-cbbfc44fa333.md) · *ft*
 - [Warren Buffett’s son to succeed his father as Berkshire Hathaway chair](e26d8335-426a-4405-ae4c-433bd2696994.md) · *ft*
 - [FTAV’s Friday charts quiz](3d1234ea-081e-41b3-a2e5-bbd7a81cdb0d.md) · *alphaville*
+- [Mini Crossword Number 127](9518303d-4c30-4e15-a9a1-0b5241f1af6c.md) · *ft*
+- [Word Circle Number 127](8f476d6d-d0b7-47b9-96c0-b2bc5915c6a5.md) · *ft*
 - [Why Al Gore welcomes China’s ‘unilateral leadership’ on climate](ff7ca130-d25c-4294-b654-0aa8a79268ab.md) · *markets*
 - [Seoul is the new Paris for university students living abroad](2bc26485-2a48-4086-9678-fc73460d042a.md) · *ft*
+- [On the EU, let Canada and Odysseus inspire Burnham](c70c275b-cd6d-47ef-a23f-cb374b98d001.md) · *ft*
 - [Britons say they’re taking less annual leave. The ONS doesn’t believe them](6584e52f-5a8c-4427-ba39-b401a808850d.md) · *alphaville*
+- [The radical who made furniture fantastical](dee25cc9-3daf-4e7a-b1d6-f4eb48bba906.md) · *ft*
 - [Raspberry Pi founder Eben Upton: ‘I’m an omni-geek’](07acddb2-9a2f-4646-b7dd-2cb4ebe0257d.md) · *technology*
 - [FT Weekend Quiz: Toni Morrison, John Major and pertussis](428e996c-26b0-4c7f-b5f2-c9ca325ecd69.md) · *ft*
 - [FT Weekend Magazine Crossword Number 811](400e70ab-216c-4ef2-bc3a-d69992cc6d52.md) · *ft*
 - [Turkey moves to liquidate funds at centre of ‘Ponzi-like scheme’](3943277e-eaf8-4faf-9f9c-1c05cb2ba992.md) · *equities*
+- [Ineos to store carbon dioxide off Denmark as technology gains momentum](ae8deb70-7173-4f1a-bb02-de43c40d9090.md) · *ft*
 - [Xi’s edge over Trump on AI](a528adc7-3a8c-4a00-826f-1fdde748efb5.md) · *technology*
 - [Budget blues](28af636d-7551-4250-a89b-01c068534356.md) · *ft*
 - [Come on Latin America, you owe me one](0649f3dd-e473-4174-ad1d-b01a93923bd3.md) · *equities*
@@ -59,6 +76,7 @@
 - [White House attacks Fed official after review of Silicon Valley Bank collapse](98c6db91-44c7-487e-a733-331a58766ba1.md) · *markets*
 - [Canada plays down EU ‘associate member’ label](72957f1d-5e28-4303-9bb9-e72781ce245f.md) · *ft*
 - [Warshing the walk](7832ff53-1607-471c-bc9d-9f62c193b641.md) · *ft*
+- [Ministers explore limiting political party spending outside UK elections](5bf1b218-bd69-430e-8544-93e0ef87d10f.md) · *ft*
 - [The merits of friction-maxxing](993a41e7-8bc6-47dd-87c4-88b2ff5afcec.md) · *ft-view*
 - [Court shines a further light on who was at fault in SVB implosion](24dc8ce0-5331-4280-ad85-c2dddcef429d.md) · *markets*
 - [Anthropic and the golden rules of business](e2d2b86f-4f22-477f-9578-75c72683f1e9.md) · *technology*
@@ -68,10 +86,12 @@
 - [Stockpickers: Glenveagh, Wickes, Big Technologies](f21f5ebd-b84c-476d-9975-f9f317ca8afa.md) · *ft*
 - [Gavin Newsom advances AI ‘kill switch’ in response to safety fears](cd4e4514-944b-4919-a245-d8013734b8a0.md) · *technology*
 - [PizzaExpress cooks up sale at up to £500mn valuation](99b7000e-d977-457b-baf3-64f2931b044c.md) · *markets*
+- [Keir Starmer looked at softening £100,000 ‘tax trap’ for UK’s higher earners](2c59513f-e323-4b29-a3b1-d9e083946978.md) · *ft*
 - [UK’s top taxpayer says he would ‘not wish to be reborn’ in Britain](85bb8ebe-4363-4a2c-920c-93fee2d128a7.md) · *ft*
 - [British data centre group Nscale files for $35bn US listing](93ba41c5-d777-4733-8738-93a06e8fead1.md) · *markets*
 - [Oracle’s $18bn data centre debt under strain amid local pushback](bd441859-6c94-4874-894f-9362c1703127.md) · *technology*
 - [Transcript: Budget blues](0ac94fc0-36bf-4bb9-8497-6837c580f9a3.md) · *martin-wolf*
+- [Donald Trump says US has deal with Denmark for ‘control’ of Greenland’s security](2ecc74bd-2fba-4ca6-9f1c-f0a927ed983c.md) · *ft*
 - [Startup Nscale’s CEO pay nearly matched the FTSE 100 record, because of course it did](713d23b5-1559-4623-9a29-d40b43ab3da0.md) · *alphaville*
 - [OpenAI expects to burn $280bn by 2030](6011d061-eee3-4193-b3b7-8ee4155f538c.md) · *technology*
 - [FT Crossword: Number 18,484](cd0aab46-aa3b-48fe-a2e4-89a41a14bbd6.md) · *ft*

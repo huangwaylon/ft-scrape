@@ -1,8 +1,9 @@
 # 2026-06-15
 
-114 articles · [June 2026](../README.md)
+118 articles · [June 2026](../README.md)
 
 - [Correction: SpaceX’s Starship](6aa79607-7327-4bbf-89a9-94e3429f06ef.md) · *ft*
+- [Letter: A job for the 5th Marquess!](79b92610-220c-4f7d-a01e-e4b1b369d9a6.md) · *ft*
 - [Letter: Reversing Brexit — why the conditions look right](0769e79f-1f54-4c87-b077-08d9e70120f6.md) · *martin-wolf*
 - [Letter: In the end productivity is more than a measurement](658dec10-5f09-437b-9b39-6a48a577a158.md) · *ft*
 - [Letter: Our blind faith in an East African groundnut scheme](76f0b472-ecff-45da-b112-c312d9c3606e.md) · *ft*
@@ -10,6 +11,7 @@
 - [Letter: Targeting Woodford feels like FCA points-scoring](c4d7501f-cba6-47e9-9356-8c17cfffcd87.md) · *ft*
 - [Letter: Enzo Ferrari’s anvil](81d6bd3f-f95d-44d7-9f2b-226e44b6dab0.md) · *ft*
 - [Letter: The rich will always use the tax code to their advantage](7afa6769-d318-4d46-99db-c790fec396d2.md) · *ft*
+- [Letter: Britain’s defensive posture has been exposed](0a965a3d-36dd-4d73-ba9f-d943807e09b9.md) · *ft*
 - [China slams Indonesia investment climate over nickel curbs](a25da305-f018-43a6-bb8c-c7a42024672e.md) · *markets*
 - [Job interviews are becoming AI tests](b098d3bd-a3cf-415d-932a-fe5a611f8ff8.md) · *technology*
 - [Don’t ask Burnham what he’d do as PM. I’m not sure he’s in the loop](c0eb2f07-fcf6-4368-b1f2-7525f8b2eabd.md) · *ft*
@@ -43,6 +45,7 @@
 - [Stocks surge as US-Iran deal ignites global rally](8a6849de-b27c-4680-a80d-42b85b0e77eb.md) · *equities*
 - [Britain’s return to the EU is only a matter of time](37af5cdb-b7f6-42c9-8ad2-b2ef759e5cf8.md) · *ft*
 - [Legal AI start-up Legora to double headcount](51b43d91-ae82-4142-9ff6-3252720e2906.md) · *technology*
+- [SFR’s €20bn break-up can win watchdog approval, says Bouygues](8d7404ad-90ab-4a2f-a27b-bc1ba6cde077.md) · *ft*
 - [Lessons from Ireland’s Revolut revolution](d46d909c-f7b1-4f3a-b953-61ce1516096b.md) · *markets*
 - [BBC news teams to lose hundreds of jobs in radical downsizing](630c8ade-472e-4b6b-9075-5c20c964357a.md) · *ft*
 - [Olivia Rodrigo’s new album proves pop can still surprise](d0f4b7e0-6fba-472b-96ec-09ba921c25c3.md) · *ft*
@@ -94,6 +97,7 @@
 - [RSM expands transatlantic alliance in battle with private equity-backed rivals](1c6e9c0c-c86d-41c3-ac42-f1b0ad6948cb.md) · *ft*
 - [UK financial regulator gears up to levy bigger fines](2b70ee79-c22f-4685-b96c-45b4db817558.md) · *markets*
 - [OnlyFans: Inside the Machine TV review — the dark side of the creator economy](400edb1c-575b-49c5-90d1-311a42401fd6.md) · *ft*
+- [EU starts membership talks with Ukraine](19d88dc2-963b-45f2-9a23-9e328cc45948.md) · *ft*
 - [Cutting access to Anthropic’s Mythos is a gift to China](d286851f-dcf6-4284-93cc-99063e169c11.md) · *technology*
 - [Rolls-Royce wins contract to build small nuclear reactors for Sweden](69e92d5c-44f7-4a40-b251-b62c69c645b9.md) · *ft*
 - [Met officers make arrest over notorious ‘Putney pusher’ cold case](b37d6425-53b4-4fca-bc25-d3fc49a8033e.md) · *ft*

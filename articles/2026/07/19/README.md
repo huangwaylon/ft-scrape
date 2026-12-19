@@ -1,6 +1,6 @@
 # 2026-07-19
 
-36 articles · [July 2026](../README.md)
+39 articles · [July 2026](../README.md)
 
 - [UK seeks extradition of Andrew and Tristan Tate after arrest in Miami](fee3f969-f592-4735-8d99-e7ab3049d194.md) · *ft*
 - [Dancing diggers, lager and power tools: welcome to the festival for builders](10d6e33c-492d-4043-9ab2-8f4800dd9a64.md) · *ft*
@@ -17,6 +17,7 @@
 - [Can an ‘unelected’ prime minister succeed?](6f004c47-3be1-4245-bb8e-768268341934.md) · *ft*
 - [Xpeng says China close to building ‘killer’ rival to Tesla Model Y](5a8dc7cd-35c8-4aeb-8f09-1df8afb2cf2e.md) · *technology*
 - [Heroes, villains and clowns: Simon Kuper’s World Cup awards](8005bed0-afab-4240-91f8-7567212f2b91.md) · *ft*
+- [Chinese leaders zero in on need for stimulus for economy](9cf9b393-3ac7-4cfc-9dd1-4fc23831e6a0.md) · *ft*
 - [How Maga fell hard for the gender binary](c5045a09-29c1-4a9b-8f5b-f8dead22b09c.md) · *ft*
 - [No longer grim up north for UK banks as Burnham comes to power](fde736b3-6999-4b9e-979e-2b4b06dbbd5c.md) · *ft*
 - [Is Fifa’s hyper-commercialised World Cup here to stay?](99279482-ffdb-44db-bab0-e13790b3b525.md) · *ft*
@@ -24,6 +25,7 @@
 - [US day traders flock to ‘the most dangerous product in crypto’](8da4243f-820c-428c-bcfb-ba63dac48c1c.md) · *markets*
 - [China’s Jingye demands payout over British Steel nationalisation](dc61c278-c3eb-48b5-8f79-f949eae7a601.md) · *ft*
 - [How will the ECB respond to the latest rise in oil prices?](c1b04338-8fc8-45fc-8a35-f623843d4dda.md) · *ft*
+- [UK steel quota concessions to seal India deal pose risk to Welsh plant, say insiders](b0ac6cd9-e325-485a-9c0a-db5053af8d93.md) · *ft*
 - [Andy Burnham should pursue a devolution ‘big bang’](45657e57-c8d0-4e58-b20d-d67a7bfdb050.md) · *ft*
 - [India’s rupee problem has been misdiagnosed](29985fc4-db18-4799-ae3c-59877a6c5bc9.md) · *ft*
 - [Andy Burnham to maintain ban on North Sea exploration licences](d9631aae-1100-43e0-a09a-e49f5c21f896.md) · *markets*
@@ -38,3 +40,4 @@
 - [School IB economics: Friedrich Merz unveils €10bn tax cuts to revive German growth](45192d78-6f07-40ff-9e8c-0c0bc8fc923a.md) · *ft*
 - [Spain beat Argentina to win World Cup for second time](424d3c10-0068-4005-ad9b-d15daa70b842.md) · *ft*
 - [FirstFT: Andy Burnham weighs Number 10 overhaul](b8fd6341-4191-4fdd-a9c0-7fb7837d1dc7.md) · *martin-wolf*
+- [FT Crossword: Number 18,430](68195c11-5b0a-47f9-a098-8d0aa6d4d779.md) · *ft*

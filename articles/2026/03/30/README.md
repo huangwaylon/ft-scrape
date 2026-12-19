@@ -1,6 +1,6 @@
 # 2026-03-30
 
-156 articles · [March 2026](../README.md)
+157 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,331](bbf1fcf3-26b1-4e17-b360-9e34d510cef5.md) · *ft*
 - [Pro-AI group to spend $100mn on US midterm elections as backlash grows](6a3f1938-759d-4ae4-924e-6a0feac14e24.md) · *technology*
@@ -147,6 +147,7 @@
 - [You can’t blame AI for mistakes, regulator tells auditors](f39c0d8d-c15a-4143-9baf-464d7c5e5b01.md) · *technology*
 - [The missing middle in the defence of global trade](0ed61c9e-03f1-4ab8-9403-7b6d752d246b.md) · *ft-view*
 - [Air Canada chief to step down over failure to speak French](1aa8a108-440a-45bc-9711-26f2a1d54c45.md) · *ft*
+- [Solicitors regulator to investigate fewer cases after complaints rise](885a14e8-8a09-43de-8db4-d4252414b8b7.md) · *ft*
 - [UK to receive last tanker of jet fuel from Middle East this week](19f155b1-8b12-491a-bbc5-a3bdb2a2e607.md) · *ft*
 - [Fermi shares plunge 13% on $486mn net loss](49a8b5c8-d655-4eb8-b0dc-6bd403860925.md) · *technology*
 - [Burford’s court loss shows risk in listed litigation funders](a3d90230-594a-4670-ba94-246b49954ce0.md) · *lex*
