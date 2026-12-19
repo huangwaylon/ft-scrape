@@ -3099,5 +3099,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "09e1d8a7-ffbf-4ed3-b186-038b04afb563": {
+    "firstSeen": "2026-12-19T07:16:08.619Z",
+    "feed": "opinion",
+    "title": "The looks of 2026",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2888e5df-cb5f-4255-a3a2-42f6832c7d73": {
+    "firstSeen": "2026-12-19T07:16:08.619Z",
+    "feed": "opinion",
+    "title": "A time for glitter — and gratitude",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "89cc4430-3a5d-453f-b1d4-69368ee3be28": {
+    "firstSeen": "2026-12-19T07:16:08.619Z",
+    "feed": "opinion",
+    "title": "‘A bloody good (bloody) steak’ — Jay Rayner reviews Bath Chophouse",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "033ba909-9e4d-490e-b81e-414c374cd96d": {
+    "firstSeen": "2026-12-19T07:16:08.619Z",
+    "feed": "opinion",
+    "title": "The best strong and sweet wines for Christmas 2026",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
