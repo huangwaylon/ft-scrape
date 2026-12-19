@@ -3139,5 +3139,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "70964d13-4dc0-4261-ac57-c332c480e996": {
+    "firstSeen": "2026-12-19T10:16:18.525Z",
+    "feed": "home",
+    "title": "Germany’s Diehl family enters race for TK Elevator business",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

@@ -1,6 +1,6 @@
 # 2026-12-19
 
-24 articles · [December 2026](../README.md)
+25 articles · [December 2026](../README.md)
 
 - [Avanti! The radical reinvention of Venezia FC](e4807c7e-9a92-4e95-8c56-434517983316.md) · *world*
 - [How AI is warping the job market for software developers](c8957bce-8be5-4fad-8567-1c4384f098da.md) · *technology*
@@ -26,3 +26,4 @@
 - [The BBC’s real problem is with the public](dca6fcd3-de98-41cd-9654-bcc85073d021.md) · *world*
 - [Tidings from ‘A Christmas Carol’ for the IPO market](f7cf3827-5dce-4575-892d-7e7de22b889b.md) · *companies*
 - [For a brief moment, a blue bucket promised a more wholesome world](55a2d8b7-437c-41b7-9ade-4e391baae4cd.md) · *technology*
+- [Germany’s Diehl family enters race for TK Elevator business](70964d13-4dc0-4261-ac57-c332c480e996.md) · *home*
