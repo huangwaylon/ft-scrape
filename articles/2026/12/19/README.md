@@ -1,6 +1,6 @@
 # 2026-12-19
 
-46 articles · [December 2026](../README.md)
+48 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,562](6df27525-9add-42c7-ae9f-3fccec201005.md) · *ft*
 - [FT Crossword: Number 18,563](a4bcd794-bf1e-496d-b6d2-56ac105ffea0.md) · *ft*
@@ -47,4 +47,6 @@
 - [Unforgettable stories from FT history](f9af9db4-c48b-4fd0-b4fe-6d09308e7baf.md) · *ft*
 - [Sports trends to watch in 2027](46a79de0-2f44-405f-a4cc-210bcc560100.md) · *companies*
 - [Germany’s Diehl family enters race for TK Elevator business](70964d13-4dc0-4261-ac57-c332c480e996.md) · *home*
+- [Chart of the Week: Lacklustre market returns in a volatile year](12b90adc-bca7-447f-b8fa-636c121a5c2d.md) · *markets*
 - [Iran stand-off threatens to derail US defence bill for first time in 65 years](b008e5bd-df29-46ec-962d-5b5c22b5ca2b.md) · *world*
+- [China pulls first screenings of ‘Dune: Part Three’](7ca004e1-27a5-4798-b96a-f49deaa33f8d.md) · *home*
