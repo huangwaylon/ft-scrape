@@ -1,6 +1,6 @@
 # 2026-03-02
 
-85 articles · [March 2026](../README.md)
+89 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,307](a4b106dc-8e54-4a47-acf5-1fcfc1cb87bf.md) · *ft*
 - [Letter: An industrial wardrobe change on climate policy](862bff78-d8e0-41b8-90ef-934f3caf947e.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Warm plaudits for Starmer from an unlikely quarter](0cb93b14-b90f-4e6d-8ab2-8dedef5b543b.md) · *ft*
 - [Letter: Some perspective on America’s medals tally](7b4aba29-8657-46f2-88ac-949ca3ca491b.md) · *ft*
 - [Letter: The dilemma of reopening Taiwan to mainland tourists](0544e1ee-ba5b-419e-848a-72fb50c6ed26.md) · *ft*
+- [From backer to enemy — how Pakistan turned on the Taliban](48968fee-97e5-48dc-bed3-5e814953db6e.md) · *ft*
 - [Nissan CEO Ivan Espinosa: ‘So many things happen every morning it’s scary’](90e2beb9-99fd-4ec5-b1dc-720590c819d4.md) · *ft*
 - [Transcript: War in Iran — What comes next?](d09aded7-8593-4ac4-af13-624889eb5a67.md) · *ft*
 - [War in Iran: What comes next?](2759bf3e-f060-4802-9806-705142cb29d6.md) · *ft*
@@ -20,6 +21,7 @@
 - [Paris school streets are raising the global bar for children’s wellbeing](4451e1f9-cb81-4dd1-9656-63345ebc6223.md) · *ft*
 - [12 SOS essentials for an adventure getaway](260b6794-7787-49f5-88d5-65470323d4a6.md) · *ft*
 - [In charts: how Donald Trump became a military interventionist](e9905f8d-27d1-446a-90aa-fc296495eb49.md) · *ft*
+- [Kyrgyzstan prepares to take EU to court over Russia sanctions](2969ac12-fbaf-444b-a083-3b071d8df613.md) · *ft*
 - [Suit up! A specialist’s guide to antique armour and weaponry](63064b10-e837-496f-9c42-44b7a12bb52b.md) · *ft*
 - [My top five Thai restaurants in London, by chef Kim Ratcharoen](e83db7ea-6f55-47d5-8bfa-334670981740.md) · *ft*
 - [Spain’s Moeve bucks green hydrogen gloom with €1bn project](32cc5c08-0fbe-46e6-9781-b5b01d897258.md) · *ft*
@@ -40,6 +42,7 @@
 - [Europe struggles to find its voice as Trump plunges the Middle East into chaos](dba72c4e-3007-475a-ad13-db447c8c04e4.md) · *ft*
 - [The war and markets](460a7be0-e391-46f4-9182-a2cabc7d2e93.md) · *unhedged*
 - [Gas prices soar as Iranian attacks force shutdown of Qatari production](dac7a77d-e0f4-4f52-a3d4-55b145e67347.md) · *markets*
+- [Toyota bows to Elliott in $38bn buyout battle](3223f235-8889-4b0b-92f1-2a0c911b554a.md) · *ft*
 - [BYD’s February sales fall by most since pandemic](e4cd4b82-e0ee-4aa0-8dff-e2e76776f148.md) · *ft*
 - [What does the Iran conflict mean for global central banks?](f95b80cb-c3c8-4fb3-875f-977e999f975b.md) · *markets*
 - [UK regulator investigates hotel chains over data sharing](d0f6b9b5-794a-4485-a952-6dea02d99801.md) · *markets*
@@ -59,6 +62,7 @@
 - [Trump ponders Plans B to D after his favourite tariffs are taken away](eb225575-a085-4182-a431-30f18b420bd3.md) · *ft*
 - [Bahrain’s Alba to buy Europe’s biggest aluminium smelter](31bc78fb-cdbd-47c4-bbf2-655bdc06fb23.md) · *markets*
 - [A war in charts](f6862a33-19f5-4051-ac0c-8185940878ea.md) · *alphaville*
+- [Rachel Reeves to slow down increase to youth minimum wage](0f9e35d8-1908-4394-ab39-556bdf8e437a.md) · *ft*
 - [Whither the AI bubble?](a4c4dcf8-7a73-4912-9739-c94714985bfd.md) · *markets*
 - [France offers to deploy nuclear deterrent across Europe for first time](45d90eeb-5084-4c22-8d4a-9fdb223759fb.md) · *ft*
 - [BlackRock’s GIP and EQT make $33bn bet on electricity demand](c19ace3b-c951-4fa1-a29f-1e0dddbfb25f.md) · *technology*

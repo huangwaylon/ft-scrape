@@ -1,43 +1,79 @@
 # 2026-07-16
 
-39 articles · [July 2026](../README.md)
+75 articles · [July 2026](../README.md)
 
+- [UK bans support for IRGC](c760a9e2-9afd-47df-a8a6-63d0b95ea6c4.md) · *ft*
+- [Letter: Autism is not an illness](9d4011da-f86f-4e61-833e-1e24118f9314.md) · *ft*
+- [Letter: When investing starts to look like gambling](d38e46cc-d5f7-4188-8f88-a9428b064bb8.md) · *ft*
+- [Letter: Prevention is the missing piece of mental health reform](de58c63d-8080-4cc6-9b92-de4d9e00d396.md) · *ft*
+- [US will not win Iran war from the air, Donald Trump’s ex-defence chief warns](80245363-32d8-4fe6-805f-c4e3dec6279c.md) · *ft*
+- [South Korea stocks slump after first rate rise in 3 years](bb1a1582-c522-4c5d-a769-45ba9f5a3054.md) · *ft*
 - [Corporate India’s record outbound investments add pressure to rupee](6ae0d120-0027-4351-a381-c73bb3a10808.md) · *markets*
 - [Humans are making games for AI to play. Is it madness or kindness?](2a9be0f0-29ce-4709-b529-4f3d307de7c2.md) · *technology*
 - [IBM’s profit warning shows tech valuations are all in the timing](30187ca1-d21b-454b-8711-ce573cf8adad.md) · *lex*
+- [A wealth tax in America? Not if Silicon Valley’s billionaires have their way](d66976cd-acdf-46d3-bb34-e2419873ecdb.md) · *ft*
 - [Energy IPOs surge as investors hunt for ways to play AI boom](af8f4659-df0c-4c83-9fcc-8239714d0928.md) · *markets*
+- [US government looks at joining Donald Trump lawsuit against BBC](614297a1-57ed-4439-b37a-fc9cfe52ccbc.md) · *ft*
+- [Hickory Golf Shop: a Wodehousian idyll in Tokyo’s Harajuku](489dac28-8a8a-4fc2-8a3c-5e9f7f03ffdc.md) · *ft*
+- [The Manhattan prosecutor fighting the trade in stolen antiquities](84ee6da5-41c8-4372-b166-b10046d914d8.md) · *ft*
+- [Goldman Sachs settles for junior roles on trio of UK deals](61ccbcea-a4bd-493b-b11c-58e6d670a112.md) · *ft*
+- [The Magyar revolution: Hungary’s new era](8a70ebb7-693d-497a-9b69-559ccbb7eee6.md) · *ft*
 - [Renewed Hormuz tensions raise chances of a pricey winter](c5a78b59-8c1f-4ae4-90bd-a5063b7c2a7d.md) · *markets*
 - [The rating reforms needed to tackle private credit’s vulnerabilities](ff6561d5-403d-42b5-99c5-d92c707ff5a6.md) · *markets*
 - [Downing Street calls in private equity bosses amid London listing woes](c87970fb-9308-4425-ab4a-8919b0726eab.md) · *markets*
 - [Cambridge university looks to boost UK manufacturing with pioneering wind tunnel](358f7a67-0820-4ee0-bf9f-440cc2b9b0f4.md) · *technology*
+- [Conflicts of interest are back — and more blatant than ever](5b63522b-485f-4213-a1d3-1c4936aa32a7.md) · *ft*
+- [‘Green shoots in every direction’: Prisons minister defends record despite watchdog’s criticism](d5dd8534-b5f3-4796-b7f1-986b884bf611.md) · *ft*
+- [Postcard from London: a blimp’s eye view of the city](413bd650-480f-4d39-9fb3-ad29be9bcfbc.md) · *ft*
+- [Transcript: Is China’s economic slowdown here to stay?](4d8bd36c-22bc-4df2-ba02-53ad3ed303f5.md) · *ft*
 - [Will Stripe swipe PayPal?](f8924554-cf75-4835-8a3c-a2a821067c0b.md) · *technology*
+- [Merz and Macron to reset ties after fighter jet project collapse](ffdf7127-cf31-4521-be13-23dbf2ae24fa.md) · *ft*
 - [FTAV’s further reading](9a35290c-3bca-4495-90fd-6a3279cfc96d.md) · *alphaville*
 - [An unelucidating post about the UK’s mysterious ‘Other’ direct debits](24ffe2f4-20cc-4a32-82c5-2ccecc95259c.md) · *alphaville*
 - [ESG is dead](a30314b8-5ec1-4ce4-8d6f-f543d0514031.md) · *unhedged*
+- [ABB buys UK engineering group Rotork in £4.1bn deal](2aed9949-737b-48dd-81b9-b5f2b5cdeef2.md) · *ft*
+- [UK economy grew 0.1% in May](ab436c8d-6d21-466a-8337-3a7467c9aff8.md) · *ft*
 - [Chipmaker TSMC to invest another $100bn in US production](491927e1-1532-486d-94ec-8d6ee2de7bcd.md) · *technology*
 - [Huawei aims for growth, Malaysia moves into batteries](1ce69ce4-92bf-493d-b5b6-350a122edf29.md) · *technology*
 - [PwC and partner fined more than £3mn over Babcock audit failings](da387737-38d0-4c68-913c-e0b541ec529a.md) · *markets*
+- [Shabana Mahmood ticks almost every box](3d477cd0-5d74-4b82-8481-d55d3190cbab.md) · *ft*
 - [VPN use in UK doubles as people circumvent porn laws](f2f77b53-f141-43b0-9ce4-94cf49819fba.md) · *technology*
 - [Chinese AI start-up Moonshot launches model challenging Anthropic’s lead](c6ecd8ce-c441-4d7c-aea6-fae3e28fb6ff.md) · *technology*
+- [The joy of watching geniuses deliver](e3639243-094c-40d3-b89b-a6c8884f21fd.md) · *ft*
 - [US lawmakers urge Trump administration to ban Chinese memory chips](9e7cdf3c-2e52-492f-afeb-b63d86a53ce6.md) · *technology*
 - [The digital euro gets ready for beta testing](0a0866c2-767e-4a7c-aed7-8955f77405eb.md) · *markets*
 - [Hormuz closure threatens renewed oil supply crunch](fb373886-413a-4fd5-84ff-b43acdc2ecbd.md) · *markets*
 - [Another quick peek inside Bloomberg’s empire of data](f29b86de-7e2e-48d0-9bf2-6baee6051864.md) · *alphaville*
+- [Eli Lilly buys psychedelic biotech backed by Peter Thiel](11b24bcc-02bb-4ebf-91d8-f2fbdf0f5f86.md) · *ft*
+- [Vibes, not results, will dictate Burnham’s true election timetable](358ca4aa-3ee9-4f03-a6e1-cdc6d4f0bdd3.md) · *ft*
 - [Ocado shares plunge 18% as tech licensing division struggles](4d329070-9168-4e67-ae0b-580cdde18d11.md) · *technology*
 - [Will cheap specialised AI models threaten the Big Tech chokehold?](25246821-da58-4c34-ae4c-c9589ab66825.md) · *technology*
+- [A&O Shearman hands partners £2.2mn as profits return to pre-merger levels](d25fcfd6-a5e4-4478-ba93-0701913efdc6.md) · *ft*
+- [From Manson cult to the children of a 1960s revolution](dc1eb81d-632d-4ce5-90d8-7bcc850792fa.md) · *ft*
 - [Perps are distracting Wall Street, not disrupting it](3e1e7657-7493-4fc2-a898-5c1125140c4b.md) · *markets*
+- [Why socialists should embrace luxury apartments](d15171ec-6665-40c6-99df-6962bcf4c761.md) · *ft*
+- [IMF warns Andy Burnham he cannot afford to boost public spending](d3f29395-e138-4cf7-962d-965173e04447.md) · *ft*
 - [MPs decline to endorse former Virgin Money chief’s appointment as regulator](ee3b9d37-a5dc-4a2d-8929-3ad88fbaa991.md) · *markets*
 - [FT readers respond: What is the real cost of AI?](def99267-bff3-4c7f-8c0e-7b7774fd96f7.md) · *technology*
+- [We need humanities more than ever in the age of AI](fbde3d46-0e53-47cb-8f0b-4988dbf22040.md) · *ft*
+- [Estate agents fear retaliation over Rightmove lawsuit, tribunal told](a6ed5c8a-4d51-4df9-adb7-374b845c9a5e.md) · *ft*
 - [Paralysed man regains hand function through novel brain technology](65d60f8e-76fe-47c5-beca-cfd86629f929.md) · *technology*
 - [Hackers ‘central’ to Scattered Spider group jailed over TfL cyber attack](194a7f0d-92f5-41fd-abd2-72e2d20a1ad0.md) · *technology*
 - [Uber’s super app ‘synergies’ deserve some suspension of disbelief](aaa16c77-192f-412b-b123-1c4fcee5fb76.md) · *lex*
 - [Russian strikes threaten Ukraine’s Black Sea grain trade](5c64e7a5-fe26-4f14-8d77-1d0f1d8a30d3.md) · *markets*
 - [Chevron and Iraq seek to bypass Strait of Hormuz with Syria pipeline](eb6e0b25-6682-46bc-a879-136a38d1d7d6.md) · *markets*
 - [The great British corporate sell-off](5b36df97-f005-43b7-a91b-5324ccf14bce.md) · *ft-view*
+- [Monte dei Paschi claims €30.6bn bid from Intesa ‘undervalues’ bank](e79977e9-cf50-4a0c-8043-328d807e5e5a.md) · *ft*
 - [Trump teleprompter operator faces scrutiny over prediction market bets](7c315b15-1575-4a1b-aead-4d997a449940.md) · *markets*
+- [Trump adviser says leftwing extremism is ‘fatal cancer to civilisation’](025c6f9f-cef8-401d-9a9c-72c67c5f4652.md) · *ft*
+- [Shabana Mahmood to tackle MI5 after scathing report into officers’ conduct](411cc6a4-0448-4b67-aa16-44ff84889f79.md) · *ft*
+- [Advisers overseeing billions of pounds to leave St James’s Place](78d42c9c-32b9-49b2-8aa6-3effad11ef3e.md) · *ft*
+- [Atmosphere found on distant Earth-like planet for first time](231ece1f-85e5-49ce-925a-810fbe9ee6e6.md) · *ft*
 - [Crypto.com valuation hits $20bn after investment from Citadel Securities](21d76406-b5ae-409b-8120-be8a885c02fd.md) · *markets*
 - [Dassault Systèmes in talks to buy drug trial software group for about $2bn](72c335dd-11c9-4ba0-bd11-41414df06d97.md) · *markets*
+- [Andy Burnham plans blitz of policy announcements on entering Number 10](26ef759a-c5b3-4992-ab58-7b9a11d31371.md) · *ft*
 - [Should private credit be public?](bb109ebb-9f60-4771-a8c2-ebfdcb0b457b.md) · *markets*
 - [Netflix shares slide on disappointing growth forecasts](2c5151d9-738f-4808-bbd0-15aaf48d922e.md) · *technology*
 - [Trump Media to sell high-speed access to president’s social media posts](32db576f-4f53-47d2-b00c-2ad4e906952c.md) · *markets*
 - [Chip and memory stocks slide in fresh bout of Wall Street tumult](c92a5a36-55a0-4d04-b84c-d1705976987b.md) · *equities*
+- [FirstFT: Xi outlines China’s ambitions to challenge US dominance in AI](0dfd1ff9-8c91-4c5d-a37a-8ac7eaefa607.md) · *gillian-tett*

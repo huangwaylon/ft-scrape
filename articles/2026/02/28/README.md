@@ -1,6 +1,6 @@
 # 2026-02-28
 
-207 articles · [February 2026](../README.md)
+223 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,306](912ba0c3-92fa-49e2-9d7b-30e6cf82859b.md) · *ft*
 - [FT Crossword: Polymath number 1,376](21dbce3e-33de-421b-9bc4-57b87acebdd3.md) · *ft*
@@ -62,13 +62,16 @@
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](095b30ea-5d3d-4e94-8f0c-b9ffd2a55842.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](0ba54a88-d8d2-4742-9b2b-d6b413dee8f5.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](0c551dc4-13f7-47b2-b1d8-1040c63b598b.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](0d03094a-2cd1-422a-8e16-cdb002548252.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](0d1a5ac5-38a4-461f-87e6-90c9d2998b0d.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](10ff7383-0c44-4af9-9aea-04419c5c142c.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](125ffb54-3bb2-4eed-8a24-b7bbedb0bb0f.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](16006f05-0da3-47e7-80ca-33a0b01ba0d8.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](1ac8b1d2-bd4e-4a74-b23f-85978f0ea002.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](1e87c51f-86cf-4d75-9bc5-85885df69e70.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](1ef51fb1-7d94-4cbc-a11e-f6b75d52fd73.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](232b7c79-dc87-45a2-8743-b88fcecf31cb.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](25b32d06-7d37-46ab-bbb1-3bc5446adcef.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](26937420-d07a-41a8-a4d1-eedd393bdce7.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](26b0be2d-3ad1-48b8-be6a-2608b8b83b97.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](28295a13-7fbd-42a7-b7ab-6134a7094fbe.md) · *ft*
@@ -81,6 +84,7 @@
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](2e313277-e77f-4081-830f-ea5a7f280b60.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](2f037854-795e-4182-a0ac-fbf960f78f59.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](2f3d5c7c-3546-4713-a88a-b049b7f0f1dc.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](2fb3447b-7ff7-4f9a-9068-05cfb4bf4138.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](3004cce4-6a72-4a53-a706-ba7a5489a076.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](310d4bdd-3bb7-4d76-95e4-78463c6f8551.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](31d32bc5-e057-410d-acd4-1b0233176acf.md) · *ft*
@@ -108,10 +112,12 @@
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](56b22a90-625c-4729-805e-e47f2a77bdf1.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](56d634aa-c052-4be8-bd2c-85b981ff937d.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](58b43632-05b2-446f-8c18-a692d68c648c.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](5aa097e2-4d08-4569-80d8-c26c47d201a4.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](5b5ff9fe-2c51-4083-9911-db5d38a9ea82.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](5c73882e-d364-4154-858e-97c5e5f1650f.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](5ee96ebb-f40e-49c4-be88-c5d80e18d54f.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](5f6f2d1d-8292-4615-ad58-47695846fbdc.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](63f78362-03b1-4605-b114-2c4a9850d268.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](64576127-6939-44c5-ab22-09456e94b8f6.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](6516f004-b63f-4ff2-8600-3bb52d784a99.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](654976a0-b222-422b-ae3d-645b4a236129.md) · *ft*
@@ -130,6 +136,7 @@
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](7813778c-71ce-40c3-a058-b9ec7e5e4802.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](796db94c-a44e-4449-86be-1a4b342a45fc.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](828cde8c-8a10-48b8-94c1-6afaeeb01a23.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](83a9fa7c-52f2-4dfa-bfb1-ada9d5da06a2.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](8568041c-8ac5-4d28-9768-771a1e255036.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](87326b0c-411a-4802-bf6a-d35b504aae5c.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](8a1418b1-6e3f-47b0-8212-fef19735c7d8.md) · *ft*
@@ -137,6 +144,7 @@
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](8d109c63-64f3-46bb-8541-7358c416be9d.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](8ee32a14-0732-44f5-a1df-57e75191274f.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](90ec225f-7812-4070-a1da-99a80114e211.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](9218d952-df57-47aa-a1d9-72c4f7024a65.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](92cdfc73-7809-4de7-899d-3c740a3cbb61.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](9516ed98-dd9d-467c-bc54-f478d4c43307.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](963e2428-a950-4932-ad55-3183e3ca1590.md) · *ft*
@@ -152,6 +160,8 @@
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](a926d209-71cd-4c19-b6c7-7044eea8d7f9.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](aaf78428-c4f9-4094-82e2-ce61669296df.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](ab467e97-7229-462a-ae2f-3ce9dc7a9a9f.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](abc20590-f560-4be9-8268-a12000bb643c.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](ac157bf4-2970-4d41-9198-e83a32cdd90d.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](aec58c8e-cc05-456d-b2f7-bb0771218337.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](b15b157e-1172-4dbf-aaeb-86a7d0c906f8.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](b3e9d4c4-0c1c-4ab3-9bf5-99a6ef99f26e.md) · *ft*
@@ -163,13 +173,17 @@
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](c0fdabf5-f16e-419b-8c85-519c3de1264d.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](c230c1f8-737a-4e73-ad8f-1bbc42654a76.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](c32f5ad2-deaf-4f4e-8508-8f4620cc0b82.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](c64c9439-dc85-4341-904a-ff21ffac8247.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](c8008023-4c33-4149-b0a8-9786a8cf8799.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](cd0a06ed-7f35-4306-89b4-24da432d46b8.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](cedf5cc7-f47c-470b-ab14-1706b9d2c507.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](cf2a0078-dcb7-4f25-ae76-872fdb52b21f.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](d4f2bec3-ac63-42f3-97a6-0bca249b7865.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](d6573fe5-20bc-4d5a-bb15-1b21599010de.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](d72cdbc0-1ba3-48be-8244-cdcc2734c3e5.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](d7a58961-164d-41d6-9bbb-bd235ad29ba5.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](d837b053-f7bc-40a8-8e81-a273d58cbc72.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](d83ad796-b9d5-4d2c-842f-bc90743b96ad.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](d8c0cafc-aa63-4e2f-a7dd-241eaf769946.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](dc72a5b0-a6dd-496c-b334-b16ce6e3bcb7.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](ddef0cce-35c9-418f-aab5-69ed828e844e.md) · *ft*
@@ -180,9 +194,11 @@
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](e7e995fe-02d9-4039-a3e8-e8f84972d57f.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](e7f7e224-07bf-49b6-a039-be05c0474606.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](eab2b0c6-3ea2-44df-9dff-d31eaa933b76.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](eb3f3d03-f509-4b2d-be65-ca42f2e14944.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](ec2b0b71-6999-4e73-bc53-cfed909c089b.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](ee706356-4adf-4fd6-b35b-598b7438a7a1.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](eed17f0f-8d7f-4847-bce4-72368dc698a8.md) · *ft*
+- [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](f18ba396-4397-4318-b2ec-326f6eda2d92.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](f3176c7b-5bc0-4e9d-bd74-64ae404f80cc.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](f4383bd9-3b22-4a9d-83f9-534d5d2d9bdf.md) · *ft*
 - [Middle East war day 1 as it happened: US and Israel launch joint strike against Iran, Trump says Khamenei dead and urges regime change](f49e03e4-61fc-4990-a92f-7be960f8984c.md) · *ft*

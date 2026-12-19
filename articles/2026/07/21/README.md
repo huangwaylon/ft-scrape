@@ -1,25 +1,56 @@
 # 2026-07-21
 
-28 articles · [July 2026](../README.md)
+64 articles · [July 2026](../README.md)
 
+- [Letter: AI can lend a hand, but it will struggle to replace one](0464934b-090e-4b3b-b2dc-f83ffd7456be.md) · *ft*
+- [Letter: ‘Buy now, pay later’ rules risk punishing consumers](e0a826e3-6b39-4b83-8451-4561f0d9a1de.md) · *ft*
+- [Nearly 100 US troops injured in 2 weeks since Iran war resumed](2e137205-df69-47a2-9674-2f4a9deec0d9.md) · *ft*
+- [Indian parliament starts session as student protests escalate](42b65531-8d64-445e-bfdf-0d593d4e8c54.md) · *martin-wolf*
+- [Pro-Trump Super Pac Maga Inc builds $400mn war chest ahead of midterms](c34f57ed-6c8e-4203-983b-6b619848cb3e.md) · *ft*
 - [Revolut to challenge Australia’s Big Four banks](b9746293-767e-44d5-a477-8ecb46414d65.md) · *markets*
+- [Employees are scheduling fake meetings to make time for real work](029188a9-440b-42a5-af57-e80cbbad140c.md) · *ft*
 - [Czech central bank chief warns against joining Eurozone too early](30250901-234b-4b48-9402-ed03cf1ff6c8.md) · *markets*
 - [What do we do when the household appliances start chatting among themselves?](716d0651-6f1f-4215-9d98-96a5047539cd.md) · *technology*
+- [‘A wild west’: how one Swiss company aims to tame the botox boom](fe63e973-b720-4c9c-bbee-8a91290f1872.md) · *ft*
 - [AI is becoming a geopolitical weapon, warns EU digital chief](ccaf6c42-f94b-4afc-a063-7243b4fb78ed.md) · *technology*
 - [Gary Stevenson may have been Citi’s most profitable trader… in developed market foreign exchange](5c48b680-daf6-40d2-9522-ad997eb07b63.md) · *alphaville*
 - [Investors bet on AI drug discovery despite approval gap](d75ca6b2-46f5-4343-a364-21a4440f5197.md) · *technology*
 - [The fall of America’s farm superpower](8aa89209-dc0b-4678-9b6a-01029398b304.md) · *markets*
+- [Wear in the World: the hand-painted hats that madrileñas won’t holiday without](32caed4d-c6a6-43d8-aca8-bac7061678e8.md) · *ft*
 - [China weighs tighter export controls on AI models and chips](6049a031-9e9b-464c-97bb-414da04d5a6a.md) · *technology*
+- [The wealthy Londoners betting on a luxury retirement](98cc3d6e-fc41-4bf1-b3fa-ca4fac8dad31.md) · *ft*
 - [Psychedelic drugs are going mainstream](dd268ceb-e664-4e37-b304-e16dd5142946.md) · *lex*
+- [US authorities probe Mark Walter’s insurance empire](a8a14c7e-2b7f-4ded-a48d-efa3338ff4ba.md) · *ft*
 - [Tom Hayes says UBS’s ‘Project Chocolate’ probe shows he was targeted from outset](35bc9320-0232-4d9e-95f4-d81d2e36d6fd.md) · *markets*
+- [Linklaters partners handed record £2.5mn payday as Asia business booms](7622bdcb-6106-4d98-a802-addcd49243fa.md) · *ft*
+- [UK chancellor John Healey inherits tricky finances](45ef8443-e5ab-4c61-aed2-e646cb8dc285.md) · *ft*
 - [FTAV’s further reading](c86cb049-5fc1-4ed0-a9c3-2fce8d6a44a7.md) · *alphaville*
 - [EU tech tsar spars with justice chief over new online rule book](7ab44cbc-95cd-4c4e-835c-bf5a58c82b53.md) · *technology*
 - [Adnoc to invest in $6.2bn natural gas schemes as UAE bids for self-sufficiency](9384bfba-55d3-4280-b8a0-85f7cdbeeb5c.md) · *markets*
 - [Broken valuation metrics?](552e32c1-a75a-40fe-a5af-2eba0bebff31.md) · *unhedged*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](274adcd2-98ae-44a0-b7d3-aa40f1cf757e.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](380e60ea-f674-44a3-95f7-1442727c16f8.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](564d3fa3-2c4b-43e0-9fd7-4eff10b48277.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](6e14f2a5-7de2-4514-95df-73fb78e1ef97.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](7881a243-b0d3-490e-b50b-2df77098cee8.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](927bc747-0445-48f6-944f-8e8289b54de5.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](9ebc34b4-661d-43a0-8f13-50019b07f557.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](d250cb28-ce71-4e96-b55e-de93015f7ad6.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](e120a308-a5c1-4a27-bcde-ff908ef9831f.md) · *ft*
+- [As it happened: Burnham backs away from income tax changes in second day as PM](e1f0f68e-3862-41b8-8150-723aae18c985.md) · *ft*
+- [Mitie agrees £3.1bn takeover by rival outsourcer OCS](aaee5340-68c3-40a3-840c-3bcbb88edd42.md) · *ft*
 - [Indian asset manager’s debut revives hopes for local IPO market](6320b91d-9eda-41ff-ae76-bb68a52886f9.md) · *markets*
+- [Thames Water lenders to offer ‘golden share’ to UK government](da46f288-a9a4-443f-81e2-7b08a054b7b3.md) · *ft*
+- [UK wage growth continues to cool while unemployment rate steady](0423e995-9bfc-4d5f-95fe-c4961c737a52.md) · *ft*
+- [Lack of UK jobs growth highlights challenges for Andy Burnham](2e017e40-216c-437d-af7a-ad68ef4fdd29.md) · *ft*
 - [Pension funds may regret benchmarking their PE portfolios to stonks](56f4d21f-42b8-45c0-be1a-c168709c8413.md) · *alphaville*
 - [National Grid taps into US AI power boom](39f4842b-7389-485c-9d28-1a199607e56b.md) · *markets*
+- [Six foolish mistakes for the UK’s new chancellor to avoid](9df22dc2-069a-42d1-90ca-5f660e52260e.md) · *ft*
+- [Bridge: Before commitment to obvious line, seek to test as many opportunities as possible](738e441a-8584-402d-a53c-c784d14eb1ab.md) · *ft*
 - [Axing UK science department risks slower policymaking, say tech leaders](08779c55-de8a-4a91-8200-7e47d71f961c.md) · *technology*
+- [Andy Burnham backs away from costly increase to income tax allowance](bfb81988-c973-48cf-babc-a0c65e2814c5.md) · *ft*
+- [The Yahoo Boys — the true stories of four Nigerian online love scammers](b79c6955-011d-4ef9-b8ff-b0039de49c94.md) · *ft*
+- [Andy Burnham’s cabinet: who’s in, who’s out?](0616bdd3-bc3b-45a3-a034-4548e57c190d.md) · *ft*
 - [IEA warns of risk to energy supplies from escalation of Iran conflict](8d98a654-3ccb-4efc-b0f5-50301ac35a18.md) · *markets*
 - [Kalshi seeks approval for perpetual precious metal contracts](053077e1-ad9d-4d81-ac58-56c0dc6b7335.md) · *markets*
 - [The bear hug is an increasingly sensible way to play UK M&A](6cb57cc5-d5e0-4264-a620-5982c2fcaf08.md) · *lex*
@@ -27,6 +58,11 @@
 - [The EU needs to hold together on Russia sanctions](3015bf23-c554-4de2-89f8-bf897990378e.md) · *ft-view*
 - [Saudi tankers reverse course after Houthi threats](6e28eae4-cd7b-48e8-ae5e-d555de88f428.md) · *markets*
 - [Oil rises past $95 after Trump threatens further Iran escalation](90facd68-4df7-40c2-9383-e989a02fbe51.md) · *markets*
+- [Transcript: Andy Burnham’s cabinet — who’s in, who’s out?](97f2bee3-10f7-4693-83f9-d4132bfc5283.md) · *ft*
+- [Volodymyr Zelenskyy replaces top Ukraine general after mass protests](500286b4-335b-43a7-bff5-30336d852e96.md) · *ft*
 - [The forecast for prediction markets](8538d586-6ddd-4cf2-b310-c83481e573e2.md) · *markets*
+- [US Treasury sends warning to hedge funds over ‘tax alpha’ strategies](79d588f8-13fa-4a12-8326-bf9250755de9.md) · *ft*
 - [Meta’s unwinding of Manus shows even forced deals have merits](bdd09ed8-368c-4264-ac9f-936044a10213.md) · *lex*
+- [FT Crossword: Number 18,432](3c67fdfe-6ca9-41d4-b3e4-d4052e8513f4.md) · *ft*
+- [MPs call on Burnham to extend employer tax break for under-25s](79e78631-50ef-4149-9054-b67325465eb6.md) · *ft*
 - [Donald Trump taps Big Tech critic as chief of DoJ antitrust division](9cff12a5-db1f-4a70-b048-87428c181dbd.md) · *markets*

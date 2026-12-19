@@ -1,7 +1,8 @@
 # 2026-02-13
 
-112 articles · [February 2026](../README.md)
+124 articles · [February 2026](../README.md)
 
+- [FT Crossword: Number 18,293](f282b01d-0a64-4fa5-93cd-0b2ae2e93676.md) · *ft*
 - [Blair think-tank calls for end to ban on new UK North Sea licences](de8ab774-901f-491f-9863-00996f6b4730.md) · *markets*
 - [AI socialising with itself](f7279d81-661f-443e-a9c7-ab043258708c.md) · *ft*
 - [Letter: America is not, and never was, a socialist country](906f336d-075e-4880-ad55-166dcb81dafe.md) · *ft*
@@ -21,13 +22,17 @@
 - [Broker Clear Street postpones IPO as AI fears roil US stocks](e0c71b94-b761-496c-a251-f106cbb9353a.md) · *markets*
 - [Bangladesh dynastic heir defeats Islamist challengers in post-uprising election](3b3ca149-4f17-44e9-a3f1-c1285f577876.md) · *ft*
 - [Trade bellwether Singapore says global ‘fragility’ will hit economy](c5cbc591-ea11-4245-b0a8-766a5d84ed10.md) · *ft*
+- [Transcript: Is AI creating jobs?](d79eea36-16fa-4574-a3f7-27ec7e25928a.md) · *ft*
 - [Private equity’s workaround to buy law firms](6d4719db-a274-457c-9d48-a919374f3838.md) · *markets*
+- [How China is fighting ‘involution’, with Yanmei Xie](895312cd-c9a9-45e2-911c-8fe09e20c271.md) · *ft*
 - [The campaign to bring back the Shah of Iran](ffc92252-4307-473f-a840-66ba5b2e2dfd.md) · *ft*
 - [Quintessentially co-founder Aaron Simpson battles rape accusations](6077e813-14a1-4136-9b6a-726a031b299a.md) · *ft*
 - [Google warns EU against ‘erecting walls’ in tech sovereignty push](0847914c-be27-4573-8600-8cdb54e604b7.md) · *technology*
 - [PwC UK applications jump 35% in graduate jobs drought](915a32cf-d62d-4caf-b539-8525e52257ad.md) · *technology*
 - [FT Globetrotter readers’ top solo Valentine’s Day tips](d98f1bdf-0e77-4b65-b469-276ec20e827f.md) · *ft*
 - [Fashion icon Agnès b talks taste](9f01c5c9-2ed5-471b-8c76-513482ce5ee6.md) · *ft*
+- [Michael Heseltine and the snowdrop effect](28208055-199c-4a18-bcbe-50b20f91fbf6.md) · *ft*
+- [Danny L Harle brings high-concept solemnity to kitsch pop on Cerulean](b32f4f20-fa23-4882-975b-59e65d22f62c.md) · *ft*
 - [Will pressure from Trump cause Cuba to finally buckle?](8140ecea-7293-4528-b06c-a0615bf25862.md) · *ft*
 - [The new lodge revealing a greener side of Jordan](9bc7d729-9123-4763-9625-b2dcd46ee1a9.md) · *ft*
 - [Crypto’s battle with the banks is splitting Trump’s base](67188f14-04da-4ad0-81c5-d913cfe85043.md) · *markets*
@@ -35,6 +40,7 @@
 - [Nigel Farage’s popularity dips as Reform UK surges in polls](2bcb122d-7ed5-42af-ae60-eba93e710564.md) · *ft*
 - [Air France-KLM warns EU climate rules would halve Asia flights](c275cac0-3743-4b99-9a05-b58cb064882b.md) · *ft*
 - [Wall Street hunts next casualty from AI threat to white-collar work](40d04966-d526-4314-9c2a-c721c88aaab1.md) · *technology*
+- [Yes Minister update I’m Sorry, Prime Minister shows that politics may be beyond a joke](4fc0bdfb-7c78-4af2-bfa8-1e4bbb9df943.md) · *ft*
 - [How London unwittingly killed housebuilding](05faba7d-cb8e-470b-b35f-271517b99d92.md) · *ft*
 - [Who would be a FTSE 100 chair?](3ededf1d-7bc0-411a-8248-b61232ac567e.md) · *ft*
 - [Venezuelans optimistic after US intervention, poll finds](d9936aff-98e8-436e-ad68-50d883513509.md) · *ft*
@@ -55,6 +61,7 @@
 - [NatWest profits rise 25% as bank strikes biggest deal in decades](86c2e6bf-15c7-46a8-88aa-49ffe30c284b.md) · *ft*
 - [How should you navigate global economic risks this year? You asked, Chris Giles answered](26ee1e92-2a00-43b5-833b-4f66c0074d9c.md) · *ft*
 - [How to wear a mini? Keep it short, short, short](54c8bf96-1113-4ef1-b3e9-c39d63786e1a.md) · *ft*
+- [A beauty guru’s guide to San Francisco](41d3f7d8-98b5-4c20-a332-877dcb1eda1e.md) · *ft*
 - [Keir Starmer’s hiring mistakes create a culture of drift](0964496d-93a4-420f-94ce-be6fc5f3b389.md) · *ft*
 - [10 outfits with fringe benefits](42c5b43c-39bf-431c-8bac-36c6cca622e6.md) · *ft*
 - [Advertising group Dentsu replaces chief after worst annual loss](893afd1b-5d65-475a-bbcf-62ae9525a560.md) · *ft*
@@ -79,8 +86,11 @@
 - [Some Bright Nowhere by Ann Packer — whose death is it anyway?](938727b7-ffd5-478f-bcab-8e5e8d9990b9.md) · *ft*
 - [EU carbon pricing tussle has global implications](ba6478a3-b16c-490d-b0f6-fc498f922154.md) · *markets*
 - [FT Weekend Magazine Crossword Number 780](7e5b33c8-3039-4f16-942b-a90e26be67e9.md) · *ft*
+- [Europe needs ‘emergency mindset’ to survive, warns Danish PM](8882d1a4-2f23-4ee3-98ad-06328ba8db21.md) · *ft*
+- [BBC international editor Jeremy Bowen: ‘I do this to tell people what the hell is happening’](b139618b-093e-400c-a01f-1aabe0f1ec75.md) · *ft*
 - [UK elections poll tracker](ec11dcb6-4f53-4215-a1a1-0b72b4bc7e29.md) · *ft*
 - [Central bankers aren’t getting along](49bcd332-563e-4926-8cc0-cd2493205e63.md) · *alphaville*
+- [UK bank bosses’ pay hits highest level in more than a decade](22a1574e-c90e-4a9e-89ca-14d64d9e44dd.md) · *ft*
 - [Ukraine’s no man’s land is the future of war](9c7542d4-1b2b-4062-b53d-bb02b5f12851.md) · *technology*
 - [Charli XCX’s Wuthering Heights has shuddering strings and pounding beats but proves unsatisfying](842c66f8-e43a-4754-888a-e7d535941f0d.md) · *ft*
 - [Private credit’s toughest prizefighters just want to get along](f237e35f-7722-420c-8798-066c26b69110.md) · *markets*
@@ -92,6 +102,7 @@
 - [The case for a larger monetary regime shift in the US and Japan](f94bc554-c25b-4dd3-bde7-a7338d83b443.md) · *ft*
 - [Plans to tax cash in stocks-and-shares Isas to be watered down, investment sites expect](3d567e1a-ff57-4862-8741-4787b34a0c7c.md) · *ft*
 - [Brazilian supreme court judge steps aside in Banco Master fraud case](7013485f-4dff-414d-b965-b53dd09bbf49.md) · *ft*
+- [UK student loans discontent grows](5f925b70-46cc-40f0-8db0-1c8f717b4bec.md) · *ft*
 - [Friedrich Merz holds talks with Emmanuel Macron over nuclear deterrence](6ea334ce-9c6e-4415-8710-acc6ac939799.md) · *ft*
 - [BoE chief economist urges ‘caution’ before further rate cuts](6f09228b-8e69-454e-a768-74346404c27a.md) · *ft*
 - [US concludes Alibaba and BYD have links to Chinese military](c80ce7a7-983b-447c-88c2-de5db4cb2e0a.md) · *technology*
@@ -104,6 +115,7 @@
 - [Stockpickers: Barclays, BP, Dunelm](940cb338-2668-4dd9-b06c-888b2def76a9.md) · *markets*
 - [Marco Rubio, Trump’s diplomat](c33b4f0c-1d5e-4610-8f80-251e03d6c669.md) · *ft*
 - [Directors’ Deals: Experian chair buys shares as AI fears bite](e9e9efd3-e92c-4b13-8579-e94044ee6438.md) · *equities*
+- [Sanae of the times](afa6c838-e686-4a43-8b1f-f43ea4b6371a.md) · *ft*
 - [Canada missing climate targets after ‘slackening’ under Carney](429b24c1-995b-4735-9f2a-2d16ada1432f.md) · *ft*
 - [Palestine Action enters legal twilight zone after landmark court ruling](4f817d55-eddc-4cd0-a59b-79fcaeef6b59.md) · *ft*
 - [The challenges of a weight-loss economy](2d73a61b-6328-41af-ad01-279a7195de42.md) · *ft-view*

@@ -1,6 +1,6 @@
 # 2026-01-30
 
-159 articles · [January 2026](../README.md)
+161 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,281](0c30e5b4-b948-4f84-b7a8-7c3395e7a5c9.md) · *ft*
 - [HSBC targets Hong Kong IPOs after missing out on listings boom](77686338-b041-4fd1-8612-7d1d097b8cb9.md) · *markets*
@@ -19,6 +19,7 @@
 - [School politics class: Thanks Donald, Europe will take it from here](07477e70-36c2-4893-bf83-344043d177de.md) · *ft*
 - [Amitabh Chaudhry: Foreign banks won’t find it easy in India](a7e34019-3d3d-4dfa-9b86-4f4b0f883af0.md) · *ft*
 - [School IB economics: Eurozone inflation falls to 2% in December](e4a3a626-869d-44fd-a9e7-3489a61a0525.md) · *ft*
+- [Panama court kicks Hong Kong’s CK Hutchison out of canal ports](4922a630-ed8a-4b1d-bbee-56b18cd08587.md) · *ft*
 - [Donald Trump warns Keir Starmer against closer business ties with China](1f6504be-9ee3-4a71-ab46-1e9fb139e2f1.md) · *ft*
 - [Indonesia’s top financial regulator quits in wake of market turmoil](0d1f2a55-1425-475b-a0b7-0612287aa40b.md) · *equities*
 - [Transcript: Blackstone lines up huge IPO pipeline](11154d65-daae-4618-abac-707a7539986b.md) · *ft*
@@ -147,6 +148,7 @@
 - [Epstein emails on Bill Gates released by justice department](cb16718c-7e03-4d0e-ba29-a3c5604dbab0.md) · *ft*
 - [The next Fed chair still has a lot to prove](18784bcd-e812-4ec9-8e7c-cb84c750f32c.md) · *ft-view*
 - [The memory market melt-up is only getting wilder](fe9c74eb-7207-4206-8963-be1f06a06cb5.md) · *alphaville*
+- [The frank warning from Switzerland on the dollar](cadabbea-3a14-4508-b3d7-104c1c61a8ae.md) · *markets*
 - [Directors’ Deals: Fintel insiders boost their exposure to the tune of £855,628](6ecd4242-ebae-4c59-89c9-373c427fbcae.md) · *ft*
 - [Stockpickers: Ilika, Microsoft, GE Aerospace](cbdee34e-29b6-44f3-aaf4-176bed411340.md) · *technology*
 - [Ronnie Scott’s has had a revamp – take a first look](8c408edc-b730-4161-9210-db94253a9b51.md) · *ft*

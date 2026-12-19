@@ -1,13 +1,16 @@
 # 2026-02-07
 
-62 articles · [February 2026](../README.md)
+70 articles · [February 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,373](2697786d-af48-443c-8260-5f8777cf4ef6.md) · *ft*
 - [FT Crossword: Number 18,288](1391b75a-533e-49df-a19f-03d91081826e.md) · *ft*
 - [Letter: Mantel, a stickler for detail](483e0777-fd4b-4213-8373-424bf8521f7b.md) · *ft*
 - [Letter: Let’s invest in the human intelligence we already have](819e2ec1-ab02-467c-bb0f-3916aa875958.md) · *ft*
+- [Letter: Knowledge vs knowhow on the bridge of the USS Iowa](cce4e96b-67a3-4cf6-b8e2-cd219d21d753.md) · *ft*
+- [Letter: Is this the ‘slaughtering’ of Humphrey’s Executor?](dd99f30c-b66e-4099-86a2-202b01fd09c8.md) · *ft*
 - [Letter: For those with a family tree more like a bramble bush](64eec2b1-33c7-4e0a-935b-6005b5c938d8.md) · *ft*
 - [Letter: Customer service offers a path to grow the economy](079a9110-cca4-45f3-b215-c2308594bffa.md) · *ft*
+- [Letter: Montreux memories](0d248929-5da5-4f74-9a56-7213e9802997.md) · *ft*
 - [Letter: Ecclesiastical musings from top of a London bus](51ff7395-624c-4aa9-9619-b0cb57cadba1.md) · *ft*
 - [Letter: The euro has a chance to surpass the dollar as a civic symbol](015e828e-963c-4b58-baa7-eaa9ee6d4d27.md) · *gillian-tett*
 - [Transcript: The political cost of America’s surging electricity bills](9aeee67a-a0c3-4220-b2ca-d612dc26505d.md) · *ft*
@@ -16,6 +19,7 @@
 - [Do you miss your Walkman?](d7dda98f-a1a6-42a7-bf0b-2742d924dbad.md) · *technology*
 - [The pessimist who became a prophet](7804e304-2604-4376-9d3f-2310386c20e7.md) · *ft*
 - [Scotland faces its own revolt on the right](1cd06aba-db5b-43cb-9b80-4af1103e2c13.md) · *ft*
+- [Dressed to disappear](6d5c231d-6646-42a4-9e80-0663b1d610ed.md) · *ft*
 - [Olympic infrastructure: the struggle to create a lasting legacy](50e1ca6c-e0a1-4703-8067-12731bad370e.md) · *ft*
 - [Broadcasters prepare for 850 hours of winter sports action](f3b1246a-55bd-4f75-930b-33d3434ad53c.md) · *ft*
 - [Winter Games 2026: the athletes to watch](825d34b8-febf-468d-a0b4-76091122cc7d.md) · *ft*
@@ -41,6 +45,7 @@
 - [Anselm Kiefer, master of spectacle, on the lost women of history](ad5672c8-e61e-4ef0-b91f-c79bb7b2c2a2.md) · *ft*
 - [The biohackers who want to fix their vision without resorting to glasses](9f8de57d-44e5-4179-bf3b-2607731b943f.md) · *ft*
 - [The treacherous business of screen-to-stage](88444704-f6af-400a-8bc2-e4fa6e8278b9.md) · *ft*
+- [Children of the 1970s — Mark Haddon, Sajid Javid and a divided Britain](950944ea-9808-46ba-8e37-148cca813425.md) · *ft*
 - [How to get the best rest: an HTSI sleep special](168ba6f2-6da3-4a54-a115-b8aade9813d6.md) · *ft*
 - [Starmer faces questions over visit to Palantir office alongside Mandelson](5bba355e-b8e3-4bc3-b440-750a23f8d48c.md) · *ft*
 - [Chocolatier that inspired Roald Dahl closes historic London shop](feff7359-6841-4d93-85d4-2e22d4c429d8.md) · *ft*
@@ -56,11 +61,14 @@
 - [‘Hermès orange’ iPhone sparks Apple comeback in China](e2d78d04-7368-4b0c-abd5-591c03774c46.md) · *technology*
 - [Retail investors pull money from UK equity funds for tenth year in row](a67d1c61-b687-44e8-9c2c-75c5cbe32f37.md) · *markets*
 - [How the Patriots spent big and returned to the Super Bowl](324801a0-4801-4d10-9f5b-2769e5ce8e3a.md) · *ft*
+- [Trump is pushing to end war in Ukraine by June, Zelenskyy says](ccc11b61-500c-4514-ba5b-fe67b592137f.md) · *ft*
 - [Chart of the Week: A diverging Magnificent Seven](5676a4bd-c7d8-47f1-84f7-82c006cfc2ca.md) · *unhedged*
 - [Can the US crack the formula for ending bank runs?](3ec341d6-fe63-436e-a512-4d9aad678ce1.md) · *markets*
 - [HTSI editor’s letter: how to sleep it](483ce5f0-9717-4632-bbce-a43194ceac92.md) · *ft*
+- [Buy European and the French paradox](394c74f2-08e9-4f6e-be8d-cefbeb0da038.md) · *ft*
 - [NatWest nears £2.5bn takeover of wealth manager Evelyn Partners](86448994-375d-4a2d-8776-ff59efd2dfcd.md) · *markets*
 - [How the house of Rothschild became entangled with Epstein](0d70b7d3-063d-43a0-812b-8b8b3e7c4c47.md) · *ft*
+- [Creditors accuse Optimum of ‘weaponising’ antitrust laws to avoid bankruptcy](9dbb4e00-6d2b-4892-a944-db6d2447edae.md) · *ft*
 - [Hims & Hers abandons copycat weight-loss drug in face of FDA probe](3d4f88e9-33aa-4e1d-81af-ae6954598d63.md) · *ft*
 - [Japan goes to the polls after shortest election campaign in postwar era](1d6762c2-7bbf-4457-8799-2bcb694478e1.md) · *ft*
 - [Will Lewis steps down as Washington Post publisher and CEO after job cuts](5fa62c89-ebf2-4e2e-beb0-d09cfce22d81.md) · *ft*

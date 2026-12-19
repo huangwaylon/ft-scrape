@@ -1,15 +1,27 @@
 # 2026-05-29
 
-49 articles · [May 2026](../README.md)
+80 articles · [May 2026](../README.md)
 
+- [Correction: Manchester City owner](4799a5b0-620b-4baf-9867-8b27ce0ed6dd.md) · *ft*
+- [Letter: If you thought state aid rules were strict . . .](e3f9022f-8d7a-4631-8936-cdee198a4948.md) · *ft*
 - [Letter: The SpaceX IPO and its gravity-defying valuation](98b2fc76-870d-4548-a866-23d2f1335fdb.md) · *ft*
+- [Letter: ‘Better an insincere peace than a sincere war’](eacf166d-f675-4a9b-934e-6128149ad58f.md) · *ft*
+- [Letter: Race for AI infrastructure — here’s how it might end](1ac2d203-d893-43bd-abd0-5779534875b4.md) · *ft*
+- [Letter: The carried interest debate overheard in the Vineyard](0567279c-ac3d-4f56-8944-050d32cb4cae.md) · *ft*
+- [Disney says US regulator aims to ‘suppress speech’ with licence review](cb33ed1a-28c2-4398-b688-71c843d91582.md) · *ft*
+- [Lula slams US move to designate Brazil drug cartels as terrorist groups](c39c0f52-7233-404d-b1c8-3b280c35e9cc.md) · *ft*
 - [Zomato founder Deepinder Goyal: We have a better shot than Amazon at winning quick commerce](8bb65594-4aa1-498b-960b-dd5544939156.md) · *technology*
 - [Why South Korea’s won is falling despite a chip export earnings bonanza](d76e88bf-2c3e-4813-9a0b-124b489f3101.md) · *markets*
 - [Blue Origin rocket explodes on launch pad during test](11b2eb12-6623-4624-83a6-5d25c905f3e6.md) · *technology*
 - [Transcript: The chip and memory stock frenzy](59465bd1-bbc3-4ea6-8e07-a5232d48a094.md) · *ft*
+- [SpaceX IPO ignites an investor frenzy](08244a54-caa3-4c0c-9e30-56e7f6ab5299.md) · *ft*
+- [Boston Museum of Fine Arts succeeds in reframing nature](601af039-1360-4508-a7ba-1d3caa928688.md) · *ft*
 - [Why Britain’s fintech stars faded](afaa5465-c337-45d5-aa99-ae5fb5bdbec5.md) · *markets*
 - [If Alphaville was running the UK’s Debt Management Office . . .](c2de38f5-324a-4897-b556-bf7abc9e83a0.md) · *alphaville*
+- [Russia overspends on Putin’s war in Ukraine by $28bn](93674b5c-06ea-4e49-a005-dc08e1091574.md) · *ft*
 - [Designer Iris van Herpen talks taste](9a0a4c72-5a7b-4878-8980-b0f920ea5abf.md) · *ft*
+- [The Kissinger Tapes by Tom Wells — ‘This is a cold-blooded game’](70306fb0-c51d-43c0-89af-e7a7ef251eda.md) · *ft*
+- [How China is breaking apart a people and its culture](119d8c3a-e10f-4bf7-a198-90507293054b.md) · *ft*
 - [There’s a simple way for investors to dodge UK political storms](bed7babe-21ba-45ec-b4df-0df4ab18c390.md) · *markets*
 - [Urgent clarity on policy needed on the energy transition](c2935a29-a2d8-46b2-b517-e8be990f7a78.md) · *markets*
 - [Don’t bet on Trump reining in the prediction markets](e4f9ec07-5964-45f7-ad07-af48f3790f63.md) · *markets*
@@ -19,35 +31,54 @@
 - [Not using AI in public services would mean ‘choosing decline’, UK minister warns](9f6d371d-8d70-4179-9429-7391e970a2b6.md) · *technology*
 - [Drone start-up Stark set for €2.5bn valuation in new fundraising](480e61b0-e81f-44b4-9dce-14059c8514f3.md) · *technology*
 - [Several BP shareholders found ousted chair ‘challenging’](b59bfe40-f814-4790-94b6-49ce61b9d0ea.md) · *markets*
+- [Marc Rowan rolled in Hamptons lobster fight](ec86fc0c-ffdb-438a-a022-7d1d7cfb623f.md) · *ft*
 - [FTAV’s further reading](20555d7e-cb6d-4466-9528-51e7fc45e27f.md) · *alphaville*
 - [Charles Goodhart: ‘Demography is going to make life worse and worse and worse’](170121bb-9831-4eda-b94d-52679b6a69e6.md) · *unhedged*
+- [Ocado shares jump after striking online grocery deal with Asda](d5c283bd-2e1f-460d-9584-928469d2ea24.md) · *ft*
 - [Russian drone hits apartment building in Romania](c834acfc-1c9c-4181-bb75-683cc3a9292f.md) · *technology*
 - [Tasmania is Australia’s hottest wine destination. Bird in Hand wants in](96163778-8796-4810-b8e1-8997baf15a40.md) · *ft*
 - [CVC buys IFF’s food ingredients division for $4.3bn](d56a6bff-4d50-419e-94c1-45378213c744.md) · *markets*
 - [French economy contracts by 0.1% in first quarter](aa6da01d-5807-4696-b06c-79671d45d2c3.md) · *ft*
 - [Am I lower-value human capital?](461ee486-35a6-4795-b72e-1e311ef2abfc.md) · *technology*
+- [16 organisers to keep things neat and tidy](caf701b6-54cb-4893-8971-f19ef2dd9399.md) · *ft*
 - [FTAV’s Friday charts quiz](852ce554-d4cc-4857-b926-1b4ea715d25a.md) · *alphaville*
 - [Binary Puzzle Number 111](14d7eed0-4892-4ad6-970d-98c2f7ccccd2.md) · *ft*
 - [How the global EV shift made Ferrari Europe’s most valuable carmaker](137e5da3-61ad-4965-8b22-6d4a751e1299.md) · *markets*
+- [Mini Crossword Number 111](b133d9f3-0ec2-450e-8dfa-d1bd1c6650e8.md) · *ft*
 - [small caged mammal on the run](dad4bad1-8288-4559-b42a-d54bade3f77a.md) · *alphaville*
+- [Ambivalence by Brian Dillon — a ‘coming-to-be’ memoir of ideas](0e8c1537-26e1-4393-9c1e-ef5b12192c7b.md) · *ft*
+- [Who are London’s parks for?](9c232145-7039-4145-8e45-210fa18744d2.md) · *ft*
+- [Beetlejuice the Musical — who knew the afterlife was so exhausting?](1db58024-21e9-435a-b297-9c0ce52e588c.md) · *ft*
 - [From ESPN to the White House?](38a5f803-0e5a-4abf-8881-667240414099.md) · *ft*
+- [Should Labour heed Tony Blair?](cc0a30ec-51a6-4fdf-bc33-9ca019a3e716.md) · *ft*
+- [FT Weekend Quiz: Nicola Benedetti, Tour de France and Rodin sculpture](bdf80d45-8a54-4f75-a653-9e89a878cb26.md) · *ft*
 - [FT Weekend Magazine Crossword Number 795](3bf1793c-d4a8-47ba-83cb-750cfd2a3b65.md) · *ft*
 - [Oil prices fall on hopes of Strait of Hormuz reopening](5e10717a-0c6f-4c51-bf88-de47568bb885.md) · *equities*
 - [Rise in Neets is a ‘retirement crisis in slow motion’, pension experts warn](5f9ff5cf-a406-4824-9909-b7b6ba101fcd.md) · *ft*
+- [Donald Trump’s $1.8bn ‘anti-weaponisation’ fund and Kennedy Center revamp blocked by judges](d29af550-05e7-43a1-b52f-8861f3d3903b.md) · *ft*
+- [Man charged with helping Iran to surveil journalist in the UK](b7207e71-7a2d-4feb-b96d-71bf3ccbd7c2.md) · *ft*
 - [EU agrees to unlock Hungary’s frozen funds](0aa5df65-d020-4fca-bd9d-99b24b3e6dc3.md) · *ft*
 - [Poland threatens to strip Zelenskyy of state honour](06534bb1-34ee-4ccc-98ee-94bdb8c036c5.md) · *ft*
 - [A bumpy road to electric vehicle success](ca7cb8b3-45f9-462b-9589-8888353e16ce.md) · *ft-view*
+- [UK struggles to adapt to hotter summers](fb0ab677-8322-49d8-800f-d14d1a566e44.md) · *ft*
 - [China’s Zijin faces delays to its $4bn swoop for Allied Gold](74b1112a-5a0f-44d4-b91f-9782809cb1c6.md) · *markets*
 - [TotalEnergies clears path for Patrick Pouyanné to stay beyond 2030](2d7f80b1-0754-41c9-993f-b73bf209a9c2.md) · *markets*
 - [Meg O’Neill, the no-nonsense CEO steering BP through crisis](211d37c6-6922-415d-a041-6a4642f271aa.md) · *markets*
 - [Why Iran fears a deal today means more war tomorrow](6ccf1b39-6397-46a9-82f0-38a2e04ae30c.md) · *ft*
 - [SpaceX and the ‘enshittification’ of markets](f724d500-fd45-4f38-86b8-549b5cae88ba.md) · *equities*
 - [US stocks post longest weekly winning streak since 2023](d218a534-7f63-4bd9-867d-f47f4727e2e1.md) · *equities*
+- [BoE governor warns Middle East ceasefire would ‘still create uncertainty’](495ee364-b774-4647-b1f6-5993ebfbf3b5.md) · *ft*
 - [Asda might help break Ocado’s supermarket stalemate](548d3f28-aa6a-46cf-9e3a-3870efb988ee.md) · *lex*
 - [Goldman Sachs: it isn’t coming home](6104f5af-e6ac-4122-a434-1ee90e97c7db.md) · *alphaville*
 - [Citadel Securities posts record $4.3bn in trading revenues on Iran volatility](bcec986d-52ac-47c5-a0c5-74cbe59dd524.md) · *markets*
 - [US securities regulator seeks to end corporate disclosures on climate risk](9f64a3ed-960e-4a64-93df-323c7b043d6a.md) · *markets*
 - [EasyJet draws takeover interest from private credit firm Castlelake](90b32812-a766-4195-99c3-88d3025d2f54.md) · *markets*
 - [UN accuses Israel of committing sexual violence against Palestinians](69bf432c-7afb-436f-bf03-693f1afb779e.md) · *ft*
+- [FT Crossword: Polymath number 1,389](5b2af84e-6886-4d9f-9912-f18ee8264f57.md) · *ft*
+- [Letter: Praise for Odey coverage, but did we need this detail?](0b1a744e-02d9-4e22-9f28-a20866468950.md) · *ft*
 - [Letter: Required reading for nervous Bitcoin owners](9c30d288-af0f-4b23-9923-4af208e6a65c.md) · *ft*
+- [Letter: The Savoy takeover battle](3467014d-d8d3-47a5-af4a-aa13128f4805.md) · *ft*
+- [Letter: Strange Tudor echoes in a New York club’s ante room](85274a1c-5206-4bb4-87ac-d2bf51b21db4.md) · *ft*
+- [Letter: Kindleberger theory applies to more than one hegemon](514c7477-8324-44b8-b5ce-09ec552f411a.md) · *ft*
 - [Letter: Bananas, unlike bonds, make good distressed assets](e7589810-9b50-45d4-8608-1a247651bb6d.md) · *ft*
+- [Letter: Spare a thought for musicians who fly](f3f01030-6231-4d6c-bc35-59a77c27cca6.md) · *ft*

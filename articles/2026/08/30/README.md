@@ -1,8 +1,11 @@
 # 2026-08-30
 
-12 articles · [August 2026](../README.md)
+16 articles · [August 2026](../README.md)
 
 - [Grindr bets wealthy gay men will pay more to find the right match](952920f9-429d-451a-9913-a360880ead41.md) · *technology*
+- [The Dutch city where Europe’s electricity grid crunch hits home](0a5e4343-2a91-4e76-affd-b6b369249658.md) · *ft*
+- [Norway vs the world’s favourite chicken](7dbc5c59-c13b-4f2d-afd6-14e3033c7732.md) · *ft*
+- [The Gazan amputees turning to football](16a76475-cb9d-4fa5-acb2-cf353d85b7ca.md) · *ft*
 - [‘SmashCos’: Europe’s oil majors create new generation of independent companies](60be9ebd-f1be-4f36-b907-c1a99718e2b7.md) · *markets*
 - [Rising bond yields add tens of billions to G7 countries’ debt costs](bbe90db5-64ac-441d-87e4-e984c5ef8629.md) · *markets*
 - [One fix for UK plc’s underperformance: equity for all](e29502c0-50a9-4f77-ac87-4ba46d1ba98c.md) · *equities*
@@ -13,4 +16,5 @@
 - [Meta’s settlement is a starting point](5729b32c-8b7a-42b1-b1e2-b8b0106739cb.md) · *ft-view*
 - [Controversial Venezuelan executive courts investors after Trump oil deal](458940e7-0754-42e3-aa33-f1f9e3e710b7.md) · *markets*
 - [Americans feel they have lost their agency](63e8a4f3-7c18-4ddc-b3b7-e472159a7adf.md) · *technology*
+- [Return of the politicians](da5d96c1-c491-41a2-9db5-48bd952da4b4.md) · *ft*
 - [Big Tech profits get $160bn boost from gains on stakes in other AI companies](a5a0081f-e998-4c80-b967-cc535cbc4933.md) · *equities*

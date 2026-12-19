@@ -1,6 +1,6 @@
 # 2026-09-08
 
-37 articles · [September 2026](../README.md)
+44 articles · [September 2026](../README.md)
 
 - [Argentina will file criminal case against Falklands oil driller](5a4cac41-4a23-48df-87f3-77db860a8284.md) · *markets*
 - [Huawei drives China’s push to make advanced chips](36333a53-4063-4aad-8df9-8d2f9d0048a3.md) · *technology*
@@ -10,10 +10,13 @@
 - [Anthropic and OpenAI bankers push for top-tier credit ratings post-IPO](aa304856-cade-4ad8-a2bf-2dd34fa75b1b.md) · *markets*
 - [Britain’s grid operator gave Palantir contract without inviting rival bids](f6a26a17-985f-4283-99c4-ba5d54e94e7f.md) · *technology*
 - [The world’s $2tn interest bill](4f28ef6c-f727-4d36-88a3-bbdbd13ddfbf.md) · *markets*
+- [EU opens door to bigger corporate mergers](7c53cee9-3066-4722-acf6-17daa2f54631.md) · *ft*
 - [‘Apollo premium’ drives up debt costs for private equity giant’s portfolio companies](0facf3c4-147e-4696-9849-d68a4b744bd6.md) · *markets*
 - [Why Japan Inc can brush off interest-rate hikes — and America can’t](462fddd0-850d-46e0-b2e7-5804d483ab52.md) · *equities*
 - [The cost of being Apollo](2f0b8e53-60dc-4d31-b31f-9534908c10ae.md) · *markets*
+- [Global shipping rules are collapsing, say maritime nations](c6517e52-b855-487c-8408-7071936cf3b0.md) · *ft*
 - [AI is ushering in an era of mass toe-treading at work](ed214778-2a6d-4862-99b5-abc256daff92.md) · *technology*
+- [Colin from Accounts season 3 review — a fond farewell to one of the best comedies on television](44ef7fd5-557a-4b40-902b-fba8dc2640cb.md) · *ft*
 - [Mistral raises record €3bn as Europe strains to keep pace in AI race](adbf5262-c4d5-4312-a9b8-4d3cf30c9e00.md) · *technology*
 - [FTAV’s further reading](e7f51e7c-d272-436f-b918-3de002bf85d9.md) · *alphaville*
 - [The strangely disappointing EM inflows](5cc2d577-0418-4728-8657-aa6b2efb6597.md) · *unhedged*
@@ -25,9 +28,11 @@
 - [Will data centres avoid the curse of the mega-project?](9f2c4755-6425-420c-a061-1a76a6da7c6d.md) · *lex*
 - [UK pays highest borrowing cost since 1998 at gilt sale](b23151c3-b4c1-4f96-a801-f3507d907cc7.md) · *markets*
 - [Europe plays catch-up in space](e8273e59-36e9-42a0-a7f0-8df556480c75.md) · *technology*
+- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5a57549f-d67d-4352-b15f-f8a5a2c87953.md) · *ft*
 - [Innovation is the answer to Britain’s elusive growth problem](53d6b648-ea21-43a9-ba89-f1102462ff9b.md) · *technology*
 - [Is it time for Eurozone GDP ex-Ireland?](769abc3f-5e34-41b4-946a-16cab58010a7.md) · *alphaville*
 - [Cerberus nears £1bn deal for Goodwin defence unit](d264136c-8215-4ac6-a1cc-1efeb23ae5cd.md) · *markets*
+- [To safeguard Israel’s future, the UK is right to sanction settlers](ef50aed1-e50c-4cb6-a418-266476fb2829.md) · *ft*
 - [Apple looks to AI capabilities to drive its new foldable phone sales](944fd36f-8f91-4178-b05a-2b961c44e310.md) · *lex*
 - [Growth in every postcode: good politics, dubious economics](f13d5f54-deaf-4d44-9e8f-e91f5972b064.md) · *ft-view*
 - [Gaming group Evolution’s own report found it made money in banned markets](ef63744c-ab6f-48ad-980b-010bd7c677af.md) · *technology*
@@ -35,7 +40,9 @@
 - [Meta unveils AI personal assistant linked to WhatsApp and Instagram](5816292b-c36b-4c22-aa50-2680b9970382.md) · *technology*
 - [Unhedged Live: How Katie was “right all along”](d96465e2-4ce4-42a3-b138-fc1d003af08a.md) · *markets*
 - [Investors led by L Catterton to buy controlling stake in Hyrox](8152db75-ceb6-47be-8434-8ad42c1aaf99.md) · *markets*
+- [Transcript: Unhedged Live — How Katie was “right all along”](23dc5734-d134-4664-a6a8-540a236ffc8f.md) · *ft*
 - [Oil nears $100 as US launches new strikes on Iranian tankers](b460b828-6183-4914-9140-5dfb6d61312c.md) · *markets*
 - [FirstFT: Oil hits $100 as fears rise over global supplies](0715a142-311f-422f-a9dd-9e31bc3d7d61.md) · *markets*
 - [CVC hires TPG’s second-in-command Todd Sisitsky as co-CEO](2b171670-c0ce-442f-85a0-2d475369ffa3.md) · *markets*
+- [US bans Canadian dairy, motorcycles and most alcoholic beverages](639d8eac-fd8c-4557-a852-f826501681ad.md) · *ft*
 - [OpenAI faces competing claims around maths breakthrough](4d6d28a0-4b12-438e-8850-4b3d49fc57f5.md) · *technology*

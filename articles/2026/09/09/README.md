@@ -1,7 +1,8 @@
 # 2026-09-09
 
-31 articles · [September 2026](../README.md)
+36 articles · [September 2026](../README.md)
 
+- [Letter: Another reason that students are missing out](b57069a1-551e-4948-b76a-31d71d6d0216.md) · *ft*
 - [DeepSeek fundraising frenzy spawns shadow market](5e23e1bc-e340-4c51-bcce-77cf2ec5ebe0.md) · *technology*
 - [Was Jesus anti-capitalist?](07ea4e39-7076-4832-9c8c-9b3be0a3d7ed.md) · *gillian-tett*
 - [Revolut takes aim at business banking with FTSE 250 companies](0cec244d-3308-4b47-b7af-9ea5dba776f8.md) · *markets*
@@ -19,7 +20,11 @@
 - [‘I am the house now’: Bessent warns currency traders not to bet against yen](38d718f6-110b-4822-9403-f7d12a48cfa8.md) · *markets*
 - [Anthropic researcher quits over AI labs ‘gambling with our lives’](20c07191-8da6-440f-b04b-8ea0ebdd9153.md) · *technology*
 - [Thiel-backed start-up to mass-produce ‘deep strike’ missiles in Europe and US](b66ff736-528b-4e3e-a43a-f06749d01991.md) · *technology*
+- [Sweden Democrats ride Europe’s nationalist wave](81786612-93e4-4af3-8cc9-f69434872740.md) · *ft*
+- [China’s giant trade surplus has an increasingly geopolitical twist](b397ced1-b9bc-4fe6-8dc7-20f0752e2591.md) · *ft*
 - [Silver Lake to merge French software groups Cegid and Silae in €10bn deal](2cc88608-04b2-4dcb-8c89-698f251de170.md) · *markets*
+- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](8574ba4e-ec24-4baa-b9b2-22a31287bf95.md) · *ft*
+- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](96097a07-3164-4699-a646-49fb3ca9b90c.md) · *ft*
 - [How to fix the brittleness caused by Treasury basis trades](55a506e8-8cba-4d8e-bf1a-e5d3e6682677.md) · *alphaville*
 - [Treasury yields jump as Scott Bessent’s $6bn buyback plan disappoints investors](2476992f-c9fe-4992-887d-f34c81c100ab.md) · *markets*
 - [Cost of UK air disruptions spreads far beyond hit to airlines’ profits](f8f14dfd-2656-4edf-9b29-25e96842db05.md) · *lex*

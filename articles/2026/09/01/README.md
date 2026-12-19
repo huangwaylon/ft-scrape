@@ -1,7 +1,8 @@
 # 2026-09-01
 
-42 articles · [September 2026](../README.md)
+47 articles · [September 2026](../README.md)
 
+- [Letter: Bessent’s defender wrote something different in 2024](c0bebf03-61cd-41e8-b886-6bc5ebde6a5d.md) · *ft*
 - [Shein shares slide as much as 10% in Hong Kong debut](06e22622-3e92-46a5-842f-bfa269687aaa.md) · *markets*
 - [Business schools face demand for higher, ‘human’ skills](537709b9-6ddb-4eb6-bf3d-09d89c1817f0.md) · *technology*
 - [Global bond sell-off deepens amid inflation fears](e6f5f97a-b199-444e-aaec-b8199359b08e.md) · *markets*
@@ -24,13 +25,17 @@
 - [Partners Group replaces chief as fund redemptions weigh on shares](0d5b67bd-a07f-47da-9e9b-505df1b4ff33.md) · *markets*
 - [LSE prepares to launch tokenised stocks in digital markets push](64511a2c-34e7-4f98-be24-9e8427b65027.md) · *markets*
 - [Private equity firms snap up more London-listed companies](28a1331a-3f3d-4010-94d3-e07ab58970d5.md) · *markets*
+- [Ikea cuts prices in Europe by €1.2bn to counter cost of living crisis](d3dc2303-6c8c-4681-b045-25005537f455.md) · *ft*
 - [When is an engineer not an engineer?](009a59d1-d797-490c-bbd7-32c95b8acd90.md) · *technology*
 - [Rise in UK borrowing costs piles pressure on Andy Burnham and John Healey](4002eb81-07c0-47d0-a076-a6f6331667b2.md) · *markets*
 - [How to understand the current puzzle in bonds and equities](b189d31a-5e56-471e-91d1-c319aa68f174.md) · *equities*
 - [Shein’s unhappy IPO](66df7f0e-ce6a-4619-8044-fa23423db3e7.md) · *alphaville*
 - [Why Andy Burnham should say: Jackdaw yes, Rosebank no](cb0c4fc2-29d6-4465-83a1-7d26fbadff3e.md) · *markets*
+- [Warsh clears up his own mess, but US credibility is still stretched](b0bde505-2093-4d72-9f20-b1db23e08261.md) · *ft*
 - [Oil supertankers hit in Strait of Hormuz](bbbce2e1-6542-4806-9c26-d35e8c3b702e.md) · *markets*
 - [US diesel prices soar as Donald Trump hauls in refiners](697253e0-01d3-44fe-85e5-d4d9af207a3c.md) · *markets*
+- [Trump touts data centre build-out despite voter backlash](1ddd0d4a-34bc-4919-a6fb-68dc514b84e9.md) · *ft*
+- [Summer 2026 hottest since records began in 1884, Met Office says](74bf27e2-7f9c-445f-ba2e-9f7280425054.md) · *ft*
 - [Action camera maker GoPro to be acquired after decade-long decline](5f643674-bf2b-48f1-bc3e-a7fe54820c99.md) · *technology*
 - [America can’t win the AI race if the rollout lacks public support](1edf7290-1289-459f-9f72-2a7d7c3da381.md) · *technology*
 - [Politics keeps European stocks in America’s shadow](066b0d08-421b-46a1-8bf1-7698aec161d2.md) · *equities*

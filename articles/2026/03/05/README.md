@@ -1,12 +1,13 @@
 # 2026-03-05
 
-205 articles · [March 2026](../README.md)
+230 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,310](6582b2ab-7065-4ffd-b095-b1276931e569.md) · *ft*
 - [Can Nvidia’s margins last?](ae8dc056-1613-414b-ba75-c34aba0056f2.md) · *technology*
 - [Isa millionaires outnumber lottery millionaires, new study claims](6646bb9b-2336-4952-8805-54c78c45b2b3.md) · *ft*
 - [BBC offers to open up iPlayer to rivals alongside reform of licence fee](43f0b175-8d17-407b-8262-3de8648b7bed.md) · *ft*
 - [South Korea’s astounding market ride](7529506e-a47e-40a0-b158-355f9845da49.md) · *markets*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](0396077c-2bae-4407-881d-ee88ce0b39ff.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](0c9d39bb-afb4-4ab7-8183-3477b03d6e22.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](0f26b63b-c352-48b0-8bcb-dc1853ef86ba.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](0f423d32-79f8-445c-92da-bfdbbc607ff0.md) · *ft*
@@ -21,9 +22,11 @@
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](2d54031c-049a-4251-b471-fcf84d489bed.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](32731e97-ace7-4ac5-9e74-68721e6789fc.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](3356369a-8c24-4dd0-a96e-21abae66af16.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](39f61a48-1646-4b96-98ca-510f8da395c1.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](3cba2689-ee0e-4ea0-81b1-ceee0022d9f3.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](3dac8d84-c05b-4884-81b6-edf03a0bcbe1.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](3db8a519-b1f7-4cbf-ab04-d4d988a4382e.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](40c3ec03-8d10-46ca-886a-caba2dbd8abd.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](41812c2e-dd97-4fe3-a6fe-3f1b6ddff477.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](432945ba-d856-4b82-b468-1889b6a1e93d.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](43acd11b-5250-45fc-b0fe-848517240a55.md) · *ft*
@@ -38,13 +41,18 @@
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](5be783d2-1e7d-4449-98aa-cc39041066e7.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](5c4d3b94-b12b-4a6a-9cd1-32c15239656a.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](5e5e781d-2c56-46de-8c09-adce6b376a5a.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](5ecf1467-8dc3-469a-9423-5a4a2c04b343.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](5f643881-e334-43ec-932b-caa9669b45c8.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](633cedd4-74a7-4352-9a63-a6715b877d96.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](64433962-8b96-4706-8324-fa3a05c4cbeb.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](665a4da6-7507-4ad6-80fa-a2367449fdbb.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](6688a594-7166-440b-b57f-f00fa4319658.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](6aed3806-f6bb-4bf3-903e-62c39e3fa859.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](73834fb8-3517-4128-8c29-e9be56c13776.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](76b24063-0739-485e-b0c7-af2e97ba65a9.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](79850882-0b54-480f-b1da-40a60400916c.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](7a6fe39e-2c13-42bf-85e1-b6f836a8b766.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](7d77d545-99e0-4a31-ab65-1455c23dbb29.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](7e181412-8daa-4ddd-8fb7-a76183f251e4.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](7e4b4284-c0e5-4cb4-a1f9-679efa220341.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](85916327-c3b3-439c-bf10-f75ac2ccc540.md) · *ft*
@@ -55,6 +63,7 @@
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](94ef5ccb-c963-43cc-a77e-cdd010cea00d.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](9775e201-0e0f-4731-9573-66f4ba60af5c.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](9808ea2c-6cdd-4765-8491-f197ddcd92b6.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](9c4304ec-e599-457a-b915-6b01eb0fb3eb.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](9deaeb2f-2203-4577-bf38-02334f893c58.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](9e33fcbc-a9f1-4dbb-9dac-e3b7ab88c70a.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](a2e6c07a-a3d8-4c8d-8f0f-83b0630ec5a0.md) · *ft*
@@ -63,19 +72,23 @@
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](a9338554-5799-45dd-9d00-0ddc662fd8b3.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](abf9f8c3-cc09-4cce-a446-243b3d44afff.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](ace89663-e26d-45a6-965e-64c07d10fded.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](adc9127c-d9a5-479b-aa97-38744a6b0722.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](ae6a7e06-644a-4c90-abed-bae2ee499598.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](afc09440-9b95-4b0a-b755-338bef038471.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](b0dca004-2e2c-40e2-a841-1ab55917947b.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](b129b7cc-c540-4eaa-8b11-a38c4db4e13f.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](b1bea9ea-4fcb-4b10-b44d-421f2a39977b.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](b53ce3cc-da3e-48e8-bd68-22d89695063c.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](b600a00e-7ab7-404e-ba89-b1662b732a31.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](b7bf5343-1fde-43eb-b09d-a5d976e8e547.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](b855e59c-2259-4bf7-980d-b40b75342655.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](b8b87a27-a8b9-498f-95e1-84166603274f.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](bbd7afe5-68ea-492d-a2a2-ba8a6583f784.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](bf6b6d4c-e521-4736-ab42-69562783956a.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](c2b5ae92-953e-4f3a-b345-4645bab50558.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](c594d607-0585-4b74-9a8f-57c12f2af799.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](c67a1749-8be0-4a00-b6fa-1fcbc1f4c4e7.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](c82d0b95-6477-4782-9908-469b039fa3b4.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](ccb44d69-c490-4933-b03d-f7de1691dead.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](cd7f78b4-84a1-4488-bd18-4b4cabd7f8db.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](d2d06e07-fb9d-4a45-9480-8a84c879e0c1.md) · *ft*
@@ -96,10 +109,13 @@
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](f7e238f3-0527-4270-82cc-1c487980f4c2.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](fb1728c1-bb4a-47d3-b37e-780aed2d2197.md) · *ft*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](fbd78001-16bd-4cda-9dad-10dd1a68010c.md) · *ft*
+- [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](ff4a5d6b-ffda-41c3-9d69-b6fd592cebf3.md) · *ft*
 - [China cuts growth target to between 4.5 and 5%](bda74d59-3d65-4ad0-a001-b9af585bcd4f.md) · *ft*
 - [Letter: Chinese universities’ rise in rankings no longer a given](36054f2c-d348-495d-ac8a-ec122d03638f.md) · *ft*
+- [Letter: Visionary idea for Ghana’s ageing cocoa farmers](50a88f74-1146-4044-ab59-ea23ff75b053.md) · *ft*
 - [Letter: Trump’s whack-a-mole approach to trade policy](8ed2f03d-26ae-4a8b-b88a-dd77307f4192.md) · *ft*
 - [Letter: Europe’s challenge is to turn leverage into diplomatic power](b514c8b1-91a1-4b97-ba75-d6f88b085c7b.md) · *ft*
+- [Energy bills set to rise in wake of Trump attack on Iran](0c11dc18-8909-422b-a86c-12a1d1d103b0.md) · *ft*
 - [OpenAI pushes to add surveillance safeguards following Pentagon deal](f8592f27-a1be-4299-8c76-6e1947d5beb6.md) · *technology*
 - [Anthropic chief back in talks with Pentagon about AI deal](97bda2ef-fc06-40b3-a867-f61a711b148b.md) · *technology*
 - [Khamenei’s son is frontrunner to be Iran’s supreme leader](595bf639-17be-43bb-acc2-780f619fedee.md) · *ft*
@@ -112,6 +128,7 @@
 - [Deep tech start-ups thrive in Europe’s push for digital independence](8878fc39-d139-4458-bf8e-40adc9441206.md) · *technology*
 - [Williams’ comeback hits an early reality check](ff2779ad-0cdb-4d9c-b537-28788033c02e.md) · *ft*
 - [Beauty’s cautious lap in F1](76450e65-7105-41dc-920f-c9319978b6c4.md) · *ft*
+- [Mercedes and the compression row shaping F1’s new era](698e0faf-f16a-416c-b838-17caa9498905.md) · *ft*
 - [Apple’s Eddy Cue: ‘This is just the beginning’ for US Formula 1 coverage](a1789d2d-b755-49e3-ab83-8841d59ffa80.md) · *technology*
 - [Formula 1 rewrites the rules as it aims to put on a show](af72f0b3-8d68-4cc6-b0e2-5ad3a2d641b2.md) · *ft*
 - [Has GPS destroyed the art of maps? These Enlightenment masters show us how it’s done](dfe5d496-c628-4a51-becd-6162e266193f.md) · *ft*
@@ -158,6 +175,9 @@
 - [China spy case exposes new electoral hazards of foreign policy](eb886eb4-31f8-4ab7-91fe-652accd1fce9.md) · *ft*
 - [ITV ‘actively engaged’ with Sky to sell broadcast division, chief says](6bc29864-2aa4-4157-b2a4-61af42905471.md) · *ft*
 - [Private credit’s retail honeypot is getting less sweet](e234a033-709a-4bda-a5d5-b4e2a6f6089f.md) · *markets*
+- [Self-driving cars will not obliterate motor insurance market, say insurers](c5b458e4-ceb6-4f85-a461-5471dd5d4617.md) · *ft*
+- [Nissan warns of Sunderland closure if UK excluded from ‘Made in Europe’ rules](ac756722-e753-4d5b-9a83-e1e2c16d9198.md) · *ft*
+- [UK high streets turn to facial recognition in fight against shoplifting](adb38971-d54a-496c-a51a-47a870bb0fc6.md) · *ft*
 - [Mike Ashley’s Frasers Group builds stake in Puma](eb42696a-4785-4525-b1f7-7f7e7d648397.md) · *ft*
 - [Track Star’s Jack Coyne leads a musical tour of New York](2bb4d6b4-0415-4775-9933-6828cb8404e2.md) · *ft*
 - [London’s investment halo is dimmed by war](6fa5e0aa-7c7b-47ff-847e-9b40036e3ed5.md) · *markets*
@@ -171,6 +191,7 @@
 - [The Bride! film review — Jessie Buckley and Christian Bale are a match made in mayhem](34e68f63-6c24-4e1a-8ca0-f6082f8c3802.md) · *ft*
 - [The new rules of collecting Old Masters](c632a8e8-63d9-496e-befa-493fb4d49573.md) · *ft*
 - [Look What You Made Me Do — boomers vs millennials in John Lanchester’s London](80cfda57-26f7-4ff6-a718-2ff82deada9f.md) · *ft*
+- [In defence of hand-wringers and pearl-clutchers](8117e57f-c560-4a52-ab99-252e6db466d8.md) · *ft*
 - [Is AI an existential threat to India’s outsourcing industry?](a5220343-3656-4509-99bb-1a413cf4a68d.md) · *technology*
 - [Iran war triggers aluminium supply crunch and shutdowns across Middle East](be04d8b0-dcc3-4ef9-b43f-987dd7e15a21.md) · *markets*
 - [The Corinthia, Rome: former Bank of Italy building plays it safe](1567aa26-d1a7-47a0-a6ce-087bf497e7d6.md) · *ft*
@@ -182,6 +203,7 @@
 - [NYSE owner invests in crypto exchange OKX at $25bn valuation](26417f8f-15cb-46b0-800e-a2cabf3e4891.md) · *markets*
 - [Jet fuel prices soar as Iran war squeezes supply](0c922f92-7674-4df5-b586-949a3049f828.md) · *markets*
 - [Greg Abel starts Berkshire’s first share buyback of post-Buffett era](84eb99e9-160e-4bb7-9da3-41ccbda5d42b.md) · *markets*
+- [Rolls-Royce boss Tufan Erginbilgiç in line for increased £18mn a year pay package](cdde95b1-05a2-43b4-ab68-e2878fab8216.md) · *ft*
 - [UK police search journalist’s home in China spy probe](b1cdf0a0-fd91-4949-8ffc-a6e43d7c8e7b.md) · *ft*
 - [Middle East conflict strands ships with cargoes of fresh food and live animals](267317c2-8231-4f63-8421-bce267c4e2ab.md) · *ft*
 - [Merz should seize the opportunity to push back against Trump](9accba0a-31e1-460c-abd7-6a63d1d53b7f.md) · *ft*
@@ -198,11 +220,14 @@
 - [Lessons from Anthropic’s battle with the Pentagon](ed959d71-4937-4ce6-a4e8-87cb939fca20.md) · *ft-view*
 - [The AI PR problem](861f92df-683a-424a-8278-bdd0c9a7463c.md) · *technology*
 - [Thousands flee Beirut after sweeping Israeli evacuation order](63bf2190-96f6-4192-beed-eeec0ead921d.md) · *ft*
+- [Europe-to-Asia air travel squeezed into narrow corridor after drone attack](10c5df21-b2d4-4338-a457-c717065679ba.md) · *ft*
 - [Iran turns to cheap drones as US and Israel target missile launchers](218bc7d1-708f-4364-bf7d-5f9ecaca3371.md) · *technology*
+- [Donald Trump fires controversial homeland security secretary Kristi Noem](e22300d8-172f-4737-95b3-94841f833959.md) · *ft*
 - [Iran crisis shines spotlight on ‘threadbare’ Royal Navy](b0f5b67d-fb0f-44ee-bd33-b446a47c8008.md) · *ft*
 - [US states sue Trump administration over new tariffs](fb630eba-c1ea-459f-9a48-3ce64139ecb6.md) · *ft*
 - [The case against stablecoins](f9c8b5bd-f41c-43f1-8685-8b8133b22eaf.md) · *markets*
 - [Industry doubts Trump plan to insure Gulf oil tankers as Iran war halts transit](6ddeb488-0d6f-4b6a-b419-2a2ba7437a25.md) · *markets*
+- [FirstFT: The White House’s war messaging](8a545566-7aae-4094-8f1f-879743a0a9c7.md) · *gillian-tett*
 - [Gulf states could review overseas investments to ease financial strains caused by Iran war](ab7d597d-5e72-4cbf-8d3b-53815695d68f.md) · *ft*
 - [Donald Trump says he must be ‘involved’ in choosing Iran’s next leader](5847cc41-f655-49d4-a6f3-1674cc81dc80.md) · *ft*
 - [US considers tying Nvidia and AMD AI chip exports to foreign investment pledges](30d0b1df-ad8c-42eb-852b-dad53acaecfc.md) · *technology*

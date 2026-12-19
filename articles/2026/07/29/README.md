@@ -1,48 +1,94 @@
 # 2026-07-29
 
-44 articles · [July 2026](../README.md)
+90 articles · [July 2026](../README.md)
 
+- [Letter: English social care and the dead hand of duplication](6b10bdd6-65bc-4320-8f16-c195712cbd7e.md) · *ft*
+- [Letter: How Brussels breaks its Washington dependency](819212e6-1516-40b9-9ecf-9d86c103f83a.md) · *martin-wolf*
+- [Letter: The Democrats’ identity crisis — here’s a solution](7690482d-4999-453d-bfc0-bc89c574c44e.md) · *ft*
+- [Letter: Europe can no longer treat drought as a freak event](db9469e1-bbb0-4348-9f68-b17fdb2d075d.md) · *ft*
 - [Tech rout roils markets after SK Hynix profits disappoint](e8e3a60a-059c-45b5-bbe3-49add14fd343.md) · *markets*
+- [US poised to impose new Russia sanctions package](612c3693-6b2e-483d-a0f4-ac649ab7d191.md) · *ft*
 - [Rio Tinto buoyant on AI demand for metals as earnings soar](b65619cf-0a79-443c-beef-ea9410f5caff.md) · *markets*
 - [AI risks drag on $5bn Thoma Bravo-backed software refinancing](817f559d-11b6-4969-a613-8517861e6df0.md) · *markets*
+- [Sanae Takaichi warns of ‘race against time’ to rescue Japan earthquake survivors](28e9fc2c-cf51-46d6-87ff-efa0e61dcb9b.md) · *ft*
 - [Mark Zuckerberg says US should not ban Chinese AI](af4fa147-7fdd-42eb-8eb2-3f624a89a4e4.md) · *technology*
 - [The canal that shaped American finance](1d99dbb8-d5b8-473f-a798-5d618a5624d6.md) · *gillian-tett*
 - [The Big Tech earnings dilemma](a38efdb7-8925-49c9-a1f9-98d16364c7fb.md) · *markets*
+- [Greece’s toxic puffer fish invasion](f00a81aa-4a91-4585-82dd-38f4b662de9b.md) · *ft*
+- [Tagwalk’s Alexandra Van Houtte’s Paris pad: ‘I don’t like chic’](91c7600e-2881-4a1f-a369-51c958472d2d.md) · *ft*
+- [How the women of the Wiener Werkstätte revolutionised modern design](142ccd1b-4953-430f-b2cf-7d8f81223c23.md) · *ft*
 - [Google DeepMind dismantles Nobel-winning AlphaFold team in strategy shift](61b2953d-ee0d-45de-af6e-a9c1cf524b33.md) · *technology*
+- [An Expert Witness — Sue Black’s mission to banish bad science in court](8022d1f4-ff2a-494d-9c98-c7c4b687b5ab.md) · *ft*
 - [The dilution cycle hiding in tech valuations](99967aac-5878-4789-88ad-f3d826cede6f.md) · *markets*
 - [Ukraine adapts strikes on Russian energy industry to hit critical components](5ca782bd-5c4a-45f8-9a7a-5793d800321d.md) · *technology*
+- [‘Black Summer’: how Australia rethought its wildfire strategy](54819452-6469-4194-9d09-b6f21464e149.md) · *ft*
 - [How absurdist memes turned into war propaganda](7a2a7d09-5f97-4ec9-86ed-3cd7bab346ae.md) · *technology*
+- [Transport for London demands £1bn from carmakers over allegedly unpaid Ulez charges](cc765962-08a9-44e2-ac7d-1e7e10700414.md) · *ft*
+- [The water-bombing plane in short supply as Europe blazes](78bed947-534d-45fd-a3f5-bbc8b372f66f.md) · *ft*
 - [Bags or baubles? How AI wealth divides luxury stocks](151e0768-7338-46d9-8c3a-49d6d595f8bb.md) · *lex*
+- [Zohran Mamdani’s pro-business push](be3149fc-9574-406a-8900-7629813f8ccf.md) · *ft*
 - [Bank of England probes Asian equity risk at prime brokers](3a99b024-c7bc-4f10-ad77-3cdfccbc39e8.md) · *markets*
 - [Chinese space industry’s ‘stunning growth’ alarms US security experts](fedcff18-6ccb-4cbe-b4c2-b852d37943ae.md) · *technology*
 - [PwC published reports on AI marred by AI hallucinations](7e149ac8-2ce2-4266-8940-192f9821b33c.md) · *technology*
+- [Transcript: The canal that shaped American finance](1a0599b5-f044-427a-b4d6-6a628ba332e3.md) · *gillian-tett*
 - [The LLM FOMC votes to raise](76b48bee-41ec-4dbe-b42f-f84d807743d9.md) · *alphaville*
+- [EU crisis chief warns wildfires are a risk from scaling back green agenda](12fda371-31f6-4c88-899f-36d2cf147e00.md) · *ft*
 - [FTAV’s further reading](e7bf9856-7e88-4615-a19e-c87f8ef207d5.md) · *alphaville*
 - [AI isn’t taking jobs, yet](e5f66a11-02bc-4caa-bdbf-9ed1f60747f5.md) · *unhedged*
+- [Asia’s richest man Gautam Adani weighs bid for UK’s top port operator](be6ae5f1-01fd-41d2-bd0f-e2f492076b6e.md) · *ft*
 - [St James’s Place inflows drop as UK pensions tax change looms](18508c64-5951-4003-a3f1-ce7f2ad0f8ec.md) · *markets*
 - [Glencore trading profits double on Middle East turmoil](d5912454-6a02-4017-8a85-30a11d806780.md) · *markets*
 - [What’s up with CCC-rated bond spreads?](6c79711b-d541-4b7d-8c82-54450fda973f.md) · *alphaville*
+- [US stats agency change set to lower Fed’s preferred inflation gauge](bf4c32f3-735d-4742-a5b6-65b404f70cc7.md) · *ft*
 - [BNY to adopt blockchain technology for records in new era for Wall Street](7b1197a5-e59a-4beb-ab83-e800e6ebc527.md) · *markets*
 - [FTSE 100 hits all-time high as ‘anti-tech’ index shines in global chip rout](2e3048dc-e003-44be-957c-3f119bde3f48.md) · *markets*
 - [Russia puts Telegram founder Pavel Durov on international wanted list](47560cb6-4804-460e-a0fc-2b89d556bee3.md) · *technology*
+- [Daily Mail publisher seeks £10mn upfront from Prince Harry and other privacy claimants](9d9fefab-fb14-4e0b-9c42-7d9697a151ae.md) · *ft*
 - [The thrill of South Korea’s ‘dopamine apps’](37052f58-e11f-46f7-99d7-5e850d176ef5.md) · *technology*
+- [Populism will eat itself](0c197937-672a-43a0-b186-9bf9b7f8ccd1.md) · *ft*
 - [How long can big investors ignore climate risk?](33a76289-6fff-4282-9270-1e97e95e84b5.md) · *markets*
+- [Andy Burnham dashes hopes of assisted dying law](749bb6e9-35fe-45d9-b359-bf457884ca7c.md) · *ft*
+- [Why the Glasgow School of Art deserves to be fully restored](2d1d800a-ba94-4b29-8305-2e2ca07771a7.md) · *ft*
+- [How to Make a Woman — a tale of two friendships, heartbreakingly observed](9c0d8476-37a6-4911-a962-8a65fe92b438.md) · *ft*
+- [Grant Thornton seals accounting sector’s largest takeover in a generation](7bb6a7e3-a68d-4b23-aef5-7b93fa21559b.md) · *ft*
 - [CMA drops pursuit of private equity executives over price gouging](cd190fd5-5675-4896-87f5-1b3e985e4dde.md) · *markets*
 - [Jim Leaviss, Bond Vigilante, 1971-2026](882e08d2-4c99-4a49-9afb-f7fa748abe9f.md) · *alphaville*
+- [Oil prices surge after Donald Trump says Iran will ‘get a beating’ for missile attack](b2fe912f-01ef-4daa-874e-a180dfeb728c.md) · *ft*
+- [Half of England declared in drought after heatwaves](e185a6f7-afa6-4b9e-8d6e-278c47095a67.md) · *ft*
 - [Brookfield and NextEra to build $100bn AI campus on ex-nuclear weapons site](7a33e045-57c0-4cf7-bb1b-a7f4ecdc1e30.md) · *technology*
 - [Elon Musk settles long-running legal battle with X advertising group](e1725176-ebe2-4d29-abe9-a27e11e8c1a8.md) · *technology*
 - [Zijin’s $4bn deal with Allied Gold collapses](504b632a-85bf-4c7b-9def-0b2c02cc46fe.md) · *markets*
 - [South Korea cracks down on risky retail funds after tech rout](38420819-2073-42d6-a14f-2c9a28e5970d.md) · *markets*
+- [Wildfire evacuations hurt France’s oyster capital](1ceeddf1-0948-4640-aa2c-392ce96fab5a.md) · *ft*
+- [L’Oréal chief plans to more than triple sales of Gucci beauty products](6440161f-83ad-40e9-a024-b78153e78c9b.md) · *ft*
+- [The graphic novel’s journey to the mainstream](49152570-65f3-4ae7-9d44-c418e7c33df5.md) · *ft*
 - [The Fed’s next step is far from clear](42f17eda-ac25-464b-9c7a-8777d6164613.md) · *alphaville*
 - [Here’s how to make North Sea drilling compatible with net zero](ee2a2d3b-dc5d-4ee2-8ad6-78c4b00fca8a.md) · *markets*
+- [Airbus profits surge as jet deliveries rise](c24a38a2-8f2b-4d5c-89e7-f8c167b2f2bb.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](2dd40dd9-42bf-46b9-8d98-ab4ac31c21f6.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](3a90cec9-6934-45c3-8ee0-265673234aa4.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](5dd09700-d254-48fa-a938-c50897b38d54.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](721a223f-e70a-45df-86a2-b05ddc84171f.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](7d778972-b8a9-4450-a94c-cedf28537afc.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](8d85cacf-6107-409f-9bcf-cf2742bce886.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](a1a1bae8-e3f8-4dbb-8214-c553d2819575.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](c003433f-ac92-414c-ba81-9b35d1a8b7bd.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](df4e9664-c682-4b31-9909-3bb35446c446.md) · *ft*
+- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](ffc45024-15ec-41bc-8a61-d138257109df.md) · *ft*
 - [Nvidia’s chips may be novel, but its ‘circular financing’ isn’t](33714af0-a646-4271-8078-49a87182917f.md) · *lex*
+- [France moves to expel pro-Kremlin TV personality](1be84be9-1945-4388-8ff7-b621b0ed1714.md) · *ft*
 - [US oil inventories fall to ‘precariously low’ level as Iran war disrupts supply](86f37415-cc80-4ea6-bc03-87c96cb831f4.md) · *markets*
 - [Reality bites for South Korea’s memory chip wonder-stocks](b779208d-d587-4482-881c-41b063c4e235.md) · *markets*
 - [Social care reform is a test of UK politics](ba9a6450-1dbc-4ff9-98e0-2f1b922c2839.md) · *ft-view*
+- [Ex-Goldman executive awarded £1.45mn after paternity leave ‘stigma’](730ebfb9-cec0-4cb6-947a-598d64518dad.md) · *ft*
+- [Split Fed decision to hold rates in July](836720ef-d768-4eda-abe1-cfb432727161.md) · *ft*
 - [For sale: Saba repellent](ef1da506-6d2c-4e09-8b1b-6f6bb416a0a7.md) · *alphaville*
 - [Meta shares tumble as Mark Zuckerberg tries to sell his vision for AI ‘agents’](06d941ed-8136-46a4-a2ec-44bea1b35c3b.md) · *technology*
 - [Microsoft adds record $450bn in market cap as results cheer investors](da7c4472-cb30-4b82-b321-d82c1859419e.md) · *technology*
 - [Qualcomm posts shrinking sales and profits as chip costs hurt smartphone market](d5762ed8-a384-4c6a-9f5e-8bce573cf0a0.md) · *technology*
 - [US borrowing costs hit 19-year high as Federal Reserve defies inflation fears](c4eedbe8-6345-48b6-8d44-5cc5b0bea2c7.md) · *markets*
+- [Gianni Infantino defends $20bn Fifa commercial venture after mounting backlash](b97720c3-b6d7-455e-84ca-1e4339003644.md) · *ft*
+- [FirstFT: US borrowing costs jump after Fed holds rates](5035f634-7d47-483a-b8e9-722ded88a672.md) · *ft*
+- [Summer slowdown ‘sharper than usual’ for UK property sales](febdecc9-0c44-4153-9b13-60cb9df357e3.md) · *ft*
 - [MoD’s Afghan data leak was ‘foreseeable systemic failure’, say MPs](f8d3ad2e-83bb-41a9-99d2-8004a2e8c22a.md) · *technology*
 - [Jair Bolsonaro faces legal challenge over AI avatar](e18c380f-c25d-4e91-8135-d9c2424ab720.md) · *technology*

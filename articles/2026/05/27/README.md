@@ -1,25 +1,34 @@
 # 2026-05-27
 
-55 articles · [May 2026](../README.md)
+80 articles · [May 2026](../README.md)
 
+- [Letter: AI’s heinous split infinitive](8f561d13-d371-4ff4-8814-b23f2506e948.md) · *ft*
 - [Letter: The fiscal fallout when investors spurn bonds](f9a5261b-bbc7-47e9-b5c7-f2c5376eeeee.md) · *ft*
 - [Letter: China’s coal demand — the direction of travel is clear](4d98da65-3888-4a55-985a-a5a3bdd01134.md) · *ft*
+- [Letter: Fostering agency urges families to adopt the spirit of the Blitz](6d3b1c81-e890-402d-bab7-0de526ddc926.md) · *ft*
 - [Pope Leo XIV warns of dangers of AI](404f7500-e2bd-4a28-9d6d-af135397b984.md) · *ft*
 - [World’s biggest EV maker weans itself off supply-chain finance](336bf35b-a87d-49e8-95d8-36a0f234be5d.md) · *ft*
 - [Samsung workers set for $400,000 bonus after deal to share AI profits](1b7625e7-e9ab-4660-aff5-c1e333c31a5c.md) · *technology*
 - [AI Labs: Elon Musk wants AI in space](08d0f837-a4ed-4081-ba39-7026bf15a46a.md) · *technology*
 - [The 18th-century woman who made saving possible for the poor](b8ef4d81-d3b7-452e-a8dd-6a33b6af050b.md) · *gillian-tett*
 - [Eurozone issuers turn to non-euro debt in hunt for new investors](372925fb-1701-44fc-a1f2-6b8213bafe28.md) · *markets*
+- [Working it: when high fashion mines labourers’ attire for the runway](90e744d0-6b95-41ca-92f0-d9a4ac6e3ca9.md) · *ft*
+- [Haroun Hayward is painting the English landscape – to a techno beat](5d0a7daa-c89a-460d-81c1-56647d78ba67.md) · *ft*
+- [Who’s who in Andy Burnham’s inner circle?](8b185380-1af6-4a94-8438-357ca030ea04.md) · *ft*
+- [Galicia is becoming a second-home bolt-hole for the climate conscious](b0f07126-8100-4e11-bfea-78d3ca523ad1.md) · *ft*
 - [How AI threatens the giants of consulting](d82d2a5c-74ab-4eb9-a658-fd5467e71670.md) · *technology*
 - [China overhauls world’s biggest surveillance network with advanced AI](f8fa4739-4359-4720-af77-9be1e8370f82.md) · *technology*
 - [For failing water utilities, nationalisation is not a dirty word](4bd53d39-e3fd-441b-8fac-007a3ae1716a.md) · *lex*
 - [KPMG scouts Silicon Valley start-ups in bid to head off AI disruption](bacf6b79-2cab-4870-8890-e7a4fce23f96.md) · *technology*
 - [Spider-Noir TV review — Nicolas Cage plays a retired superhero in 1930s New York](aba8ee4a-7ad2-4c9b-a4d7-162ba3e06ec8.md) · *ft*
+- [EU defence chief urges states to stop making ‘haute couture’ missiles](90fbd331-524b-4ad7-9f6a-301a45d93eb2.md) · *ft*
 - [ExxonMobil wins decisive backing to move corporate domicile to Texas](3ab7df53-af29-4379-8b4a-556e3226dae2.md) · *markets*
+- [Can GLP-1 drugs save the mall?](50d48d20-264d-4593-bfac-8f5e0b3e1bf9.md) · *ft*
 - [How some blockchains enable front-running](2fdbb11e-8c8d-41ae-a585-06d921ae7a53.md) · *markets*
 - [Thousands of Iranians reach Saudi Arabia for Hajj despite war](9f01800c-0abb-4b6d-9a2d-e4b5a2cdc1b7.md) · *ft*
 - [A lamb chop lunch from the chef behind London’s buzziest French restaurant — with recipes](a810eee0-7c79-40b7-9ae7-669f163b1104.md) · *ft*
 - [Hong Kong overtakes Switzerland as hub for global offshore wealth](c030138f-275e-4950-be5e-62abe240057c.md) · *ft*
+- [Who was Bond before 007? New game First Light has the answer](a72d3552-8732-4983-bd60-e5cb8f7294e3.md) · *ft*
 - [UK software investor Hg strikes first buyout deal since SaaSpocalypse](2addf5f8-56de-42f9-834e-14024f0139d7.md) · *markets*
 - [France signals volte-face on ‘Made in Europe’ subsidies for UK car industry](475122ec-5923-4ca0-beb6-50a70ed43d21.md) · *ft*
 - [UK retailers call for £2.60 small parcels charge to close customs loophole](670e31f8-d243-46aa-b628-3c10d981d043.md) · *ft*
@@ -27,26 +36,41 @@
 - [Transcript: AI Labs — Elon Musk wants AI in space](7d99358a-95fc-4f62-b016-c91ebd9d43a2.md) · *ft*
 - [How did Jay Powell do at the Fed?](1ff5410e-99be-4560-8f5e-c72b52e5bb6c.md) · *martin-wolf*
 - [Halifax and TSB have outlived their brand-name usefulness](ad5eddf2-6b0b-4b73-9998-6c15fe1f78ec.md) · *lex*
+- [Transcript: The 18th-century woman who made saving possible for the poor](98735cd5-23f0-4534-8822-c80e7b81df01.md) · *gillian-tett*
 - [FTAV’s further reading](e89bb180-0f3f-47be-b819-27e3101c2678.md) · *alphaville*
 - [Trad bookies ♥ prediction markets](5794e8f1-32d5-4cdf-834c-4febf9ef5334.md) · *alphaville*
 - [How the EU quietly backed away from talking up its mutual defence clause](bf66ad50-3004-4893-a182-1301cd86663e.md) · *ft*
 - [AI’s mixed economic signals](c532aac6-e13a-4e0f-bfe0-8418db1ed7fb.md) · *unhedged*
 - [UK household energy bills to rise by 13% from July to two-year high](080db498-9e03-456f-a6e2-dae19f73552c.md) · *markets*
+- [Dulux owner AkzoNobel rejects €13bn attempt to gatecrash merger](2b229ee4-fc74-4fc3-96b5-96cbe9ef88d2.md) · *ft*
 - [Donald Trump risks triggering financial crisis with Iran war, warns ECB](88ec90e1-2927-4cb0-afbf-2df1ca6d53fa.md) · *markets*
+- [Six countries ask EU to shield heavy industry from carbon costs](608c2d9c-638f-470d-b5af-937d0a2eaee1.md) · *ft*
+- [Pets at Home sales boosted by new product lines and lower prices](c9f1a2a1-3bbd-4573-9a3f-032e66f6d160.md) · *ft*
+- [Bridge: Opening lead reveals likely second suit, and seems to place cards well for declarer](f953a97e-6f3c-441a-8eb8-765a321090f0.md) · *ft*
+- [A first drive of Morgan’s fastest car ever](67c2617d-a959-4050-b9c8-d7660deab6e3.md) · *ft*
+- [Waitrose steps up competition for affluent shoppers with price cuts](b6626e4a-a237-4477-b89b-ec85e02c3958.md) · *ft*
+- [La Fille mal gardée at the Royal Opera House is free of glitches — and ponies](9e24cbea-4d45-4349-9c5f-45fcd2350b98.md) · *ft*
 - [Pope’s appeal can’t change the AI race’s risky logic](09089fa8-d2d8-4328-92b5-5a4a186e6523.md) · *technology*
 - [Memory chipmakers ride AI boom to join trillion-dollar club](463052d8-b452-4640-88e4-844e8e435736.md) · *technology*
 - [The politics of unrealistic numbers](002d15f9-b3cb-46c8-85a8-24864ef99cda.md) · *alphaville*
 - [Kenneth Branagh returns to the RSC after 30 years in a passionately theatrical Tempest](b5713fdd-b0eb-4e56-989b-60881ee09077.md) · *ft*
+- [Doctors in England to strike for 4 days in June](dd323161-d527-4c45-90c0-995fbffef2d4.md) · *ft*
+- [Sotheby’s puts $30mn estimate on Tyrannosaurus rex named Gus](4bfb07f6-5d1a-478f-b632-6a9b51bc82e2.md) · *ft*
 - [Central banks complete successful tests of cross-border blockchain payments](c667ae01-718d-4f1e-a3bd-b2477d74c33e.md) · *markets*
 - [Donald Trump says rising economic costs will not force him into Iran deal](c79efc18-7c4f-4ff6-8f12-687892b5bd6f.md) · *markets*
 - [Securitisation could help plug Europe’s funding gap](f0e7c9f8-2e98-42d7-b4f7-dae94429439f.md) · *markets*
 - [OpenAI’s foundation to spend $250mn on research into AI’s impact on economy](12bdee09-c212-420e-8e9a-3c57c3254e53.md) · *technology*
+- [Russian banks to arm themselves against Ukrainian drones](1c27e7db-8ee0-434b-ac92-cecf70df52f9.md) · *ft*
 - [Data centre owner DigitalBridge buys energy PE firm ArcLight for $1bn](99ef6efa-9c0c-4886-84df-ed6570f33f2b.md) · *markets*
 - [Et tu too, FTSE Russell?](8c580237-c45e-4d11-b0e0-ebb4ef766580.md) · *alphaville*
+- [My five lessons from judging this year’s International Booker Prize](ef72d7cc-11ac-4f48-8788-f17ef62f8c0f.md) · *ft*
+- [Fifa subpoenaed over World Cup ticket practices in two US states](f18c41b8-fd5a-4923-ab5c-fbd3ac519cd7.md) · *ft*
 - [The future of consulting](262cd7b0-7d21-4587-a60e-ecce16ce44f1.md) · *technology*
+- [Want to predict central banker behaviour? Look to their birth date](9c36d4fd-e475-494c-8fd3-be473501377c.md) · *ft*
 - [Robinhood to let investors use AI chatbots for share trading](a5f5f1c6-9992-4946-b130-a0cffb2d6aca.md) · *markets*
 - [EU pushes for ‘tech sovereignty’ to cut reliance on US](c05e152d-36e5-4446-a706-5f5fa5d98315.md) · *technology*
 - [Uber adds to its Delivery Hero stake at €12bn valuation](5d91a37f-cbaa-42ae-b5c5-69ec73b3c1f3.md) · *markets*
+- [Sex abuse trial of prominent Northern Irish politician starts](71d861f2-343e-4cc2-b9ff-c330cf510379.md) · *ft*
 - [Preventing a ‘Chernobyl moment’ in AI](fe3a33e1-534a-4968-8af3-f768e68874f8.md) · *ft-view*
 - [For ailing Lululemon, going private might not be a stretch](0b9dfdb8-349b-4793-b973-0d05fce322e0.md) · *lex*
 - [Uber bid for Delivery Hero would be an odd route to superapp status](bc27e084-bc4b-416f-8070-ec8f6c0b3f03.md) · *lex*
@@ -56,4 +80,5 @@
 - [FirstFT: Democrats’ hopes for victory in Texas rise after Paxton’s win](00482f89-32f0-412e-9366-2e26d4e54e27.md) · *ft*
 - [UK risks ‘lost generation’ without more jobs for young people](4c09b20f-11df-420e-be47-ce7dfea6efac.md) · *ft*
 - [FT Crossword: Number 18,385](3bdf699d-cee1-4c33-852a-1e9402c5d587.md) · *ft*
+- [‘China-maxxing’ helps spur an inbound tourism boom](1b2b88ea-f929-4174-9d6e-30f19e695b07.md) · *ft*
 - [Google engineer charged with insider trading on Polymarket](98bb850e-bbcd-40ab-ab07-d08e30f76ed7.md) · *markets*

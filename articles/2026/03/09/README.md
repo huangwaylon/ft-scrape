@@ -1,6 +1,6 @@
 # 2026-03-09
 
-204 articles · [March 2026](../README.md)
+215 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,313](17aab4a2-2060-4082-8ad6-354682a2f54b.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](0137be60-e64d-4598-8635-213c66baa7cc.md) · *ft*
@@ -14,12 +14,16 @@
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](10e80513-b0ff-4644-ae41-9737016d6bf3.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](124257d6-02ca-4544-8de2-0b1902025640.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](133b5b60-22e9-4425-ab65-6226b392a1da.md) · *ft*
+- [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](14f63e42-d4fe-42c9-9efa-dba1e9834f45.md) · *ft*
+- [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](169ce9a5-5ff5-420e-8baa-100273396420.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](1896595e-23bf-4931-aa3e-2faeb86faef4.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](1bd7c049-92a2-4cb2-82b4-1c2909b5a792.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](2777139a-5545-4ece-8753-34d1868ddd08.md) · *ft*
+- [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](28434583-f977-4962-b730-0f00b5708842.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](2b8f6aff-790c-4cac-b220-1ef1defb5c2f.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](33456cbf-e9ae-40b8-8d9b-93452c675f4b.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](33eb0457-9c8d-428b-8944-f5f4b69f0998.md) · *ft*
+- [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](345c4507-96ec-4830-a08a-964d5b88b08f.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](35d128c7-1733-4d3c-8831-789ccce72837.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](3825a419-9d89-4d13-a59b-3ade86f34bd1.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](3fe298df-2913-41b2-90ba-4ff491b436ae.md) · *ft*
@@ -50,6 +54,7 @@
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](5ca7b231-40ac-4df9-9342-522005feed9d.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](5db2d4bf-f9e0-48f8-8641-44d12b2adada.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](5fc11c59-42c5-41ac-8d6d-c6d56f0324cf.md) · *ft*
+- [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](66678b4a-6c4c-438e-877b-d6643c58b63a.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](673d0499-696b-4670-8e27-ff4e3e1769e3.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](6775a71e-5973-44b0-8e0a-fb0bb3e48a68.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](6804b30a-a4be-408a-9323-cc4cc3b746b7.md) · *ft*
@@ -87,6 +92,7 @@
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](af79f481-b4aa-49ad-bd2e-27a367ccc939.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](b4e915c9-1b1f-41f6-aa75-27bd02304d7d.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](b51ef7cf-fb83-4d75-b72e-2005ddeb4568.md) · *ft*
+- [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](b802074b-2098-4f21-a2ec-03528a72c639.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](b8c7fb63-652a-4e11-b6b5-b22210a968f3.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](baac2591-3c52-4ca5-990b-7b18a95344a6.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](bb254ba8-5f9d-4230-9cbe-a4b2efa4d22a.md) · *ft*
@@ -107,12 +113,14 @@
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](d46fcb8d-7584-4ebc-b1a7-3ce25b0fdfa3.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](d7acc706-dfc8-4619-b079-4bbdc2def04e.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](db11b3d8-f241-4d87-a2a1-484574b5a741.md) · *ft*
+- [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](dc98f1e2-15c3-4dab-9ef1-2eab5a633520.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](e7e7f11f-a509-4cda-8284-d6fd1369486c.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](e9c23752-fff2-4706-88d2-7590c97402e8.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](e9fead54-40ca-456f-9e51-2dd43a6dc223.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](eaae2a71-138a-408b-94bb-c76ab84baf19.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](eb478cf6-c3a5-4c5c-838e-8016e18519b1.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](ec890d78-345d-4303-8597-2ef6352baa19.md) · *ft*
+- [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](eeab1456-941d-498e-8e71-a0d566d504b4.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](f20eaa8f-580b-4663-9348-7f6e109900d5.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](f36ea0e1-f608-4c17-b465-01334fe0c768.md) · *ft*
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](f4fe429c-9a62-4185-972a-1d7add53cf1b.md) · *ft*
@@ -148,6 +156,7 @@
 - [Virgin Media O2 owner eyes broadband deals to take on BT Openreach](c5429822-40b1-4461-8559-9821b16da57d.md) · *ft*
 - [Drones: a strategic tool for defence and markets](e544586f-725f-41eb-89ba-281532850281.md) · *technology*
 - [Which leading economies will pay the biggest price for the Iran war?](9c17c777-378b-44ad-abf8-00d8cfb5349c.md) · *markets*
+- [Gisèle Pelicot’s compelling story demands to be heard — the pick of new audio books](038d2ef4-a01d-4185-be49-563a9d529766.md) · *ft*
 - [FTAV’s further reading](36e581fe-91d0-45ba-b8bf-ee6d0bbfce8a.md) · *alphaville*
 - [Public register will require developers in England and Wales to declare land options](48f79a44-985f-4d71-a41b-e7589431c3d7.md) · *ft*
 - [Farage misses out on Trump meeting as their relationship cools](93919282-0871-4cfe-bc98-62cee5477d8b.md) · *ft*
@@ -156,12 +165,14 @@
 - [Transcript: Oil price surge risks upending global economy](63c0dd95-ac11-4f25-bbe8-ccda7f5a19d7.md) · *ft*
 - [A bad jobs report](21c308e6-5c0d-45cc-b7df-ede15f79b548.md) · *unhedged*
 - [Millions turn to AI for pension planning](dbbf53ca-3569-4cad-b518-111c0d02790d.md) · *markets*
+- [EU and Middle East leaders dial in to crisis talks as war with Iran spirals](ae9f4a6c-cad3-4366-b246-5088d3fddb84.md) · *ft*
 - [Octopus’ £3.5bn trading group which . . . values itself?](af0c57d7-afa5-4903-94ea-dd6a4eb61545.md) · *alphaville*
 - [Stagflationary forces are building](418455bc-e177-46a4-8e25-44c837f49038.md) · *markets*
 - [Nigel Farage takes stake in bitcoin company run by Kwasi Kwarteng](1518dcd2-a11e-435b-b447-8b04957fa46d.md) · *markets*
 - [Pimco sticks with bet on gilts despite market slump](9b08457e-6689-4f2d-8967-816c184e4fe2.md) · *markets*
 - [Sheryl Sandberg and Nick Clegg join Nvidia-backed AI start-up Nscale](531f7512-94aa-4e97-b986-2dcd8e8cb4c0.md) · *technology*
 - [UK should not back a war that boosts Vladimir Putin](8e8f1504-f8ef-40cc-9b1c-affb97bc5da1.md) · *ft*
+- [Taiwan baseball diplomacy throws curveball into China-Japan spat](d24b9313-90fc-406d-a8db-b9a24881b63f.md) · *ft*
 - [And the FTAV chart quiz winner isn’t . . .](a3307f53-ff55-42a4-a1ee-4fc6885017bc.md) · *alphaville*
 - [Court case against Gerry Adams opens in London](3941b9ca-752f-4b6e-ba62-10514ce16a2f.md) · *ft*
 - [Flip it and reverse it: the enduring fun of Jaeger-LeCoultre’s Reverso](36cef9d1-eafc-424e-b5a0-cab026c43315.md) · *ft*

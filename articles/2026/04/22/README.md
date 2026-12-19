@@ -1,28 +1,44 @@
 # 2026-04-22
 
-110 articles · [April 2026](../README.md)
+153 articles · [April 2026](../README.md)
 
+- [Letter: Spare a thought for private jets and yacht marinas](be899d05-9806-4939-b5a0-32e33b272beb.md) · *ft*
 - [Letter: Why Anglo-Saxon business mindset struggles in the EU](61b3583a-8605-46a4-a935-b05749cadf1e.md) · *ft*
 - [Letter: Vix — more than an index of behavioural overreaction](c18ae3ec-2ef5-4086-9e54-5b8780a2b2a0.md) · *ft*
 - [‘Why isn’t the energy used by people?’: China’s global AI push hits resistance](001dec5b-9e13-4a23-9dc5-dda537a47ae3.md) · *technology*
 - [Letter: Measuring the dollar’s role as a reserve currency](380ec0e9-4533-47af-826c-604a281bee19.md) · *ft*
+- [Letter: Fed should recall lessons of oil shocks of the 1970s](78461e7c-fd22-4b84-9378-3142c0628f27.md) · *ft*
 - [Letter: Three events rekindled my love for the good ol’ USA](f8578e49-6ba4-4972-8b62-264e2cf9481f.md) · *ft*
 - [Letter: Lord Denning’s observation on assisted dying debate](7409316e-545b-4ca2-9bd8-d6748a1b6f38.md) · *ft*
 - [Letter: Europe’s price supports risk undermining its energy transition](92c7adad-d946-4e16-b808-99801635ef76.md) · *ft*
+- [Mandelson vetting scandal raises questions over Starmer’s judgment](ed319028-460b-4ec0-91ad-5528f3af74a4.md) · *ft*
+- [Acid attack shakes Indonesia as army returns to fore](ef1f0c5c-e724-4365-8cfb-f992393d0448.md) · *ft*
 - [Can EVs kill off petrol cars in China?](c78e0368-cc57-4f92-ad62-a073e01ba73d.md) · *ft*
 - [BHP strikes China iron ore deal after months of talks](3f83c4be-3b32-418f-92f9-b5f69c8357ab.md) · *markets*
+- [Prudential Financial extends Japan sales pause after mis-selling scandal](47b0553f-466a-480f-a074-98177c3b30f6.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](0530cf2d-6f84-4ad9-9ccf-0ce77a16b999.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](083763d2-c3c9-4130-b49d-be004ea09eac.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](0c103bf5-e861-4f5f-b4f3-7a0d1772fe42.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](1e5c05c5-8b6e-4787-b31a-a07d67ed1746.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](3694e664-fcf9-4969-899e-2ddddaf49b7b.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](38e71a43-8b97-44a0-a61a-2898e18a77d0.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](3c363f3d-2fb4-4e7e-9dc5-145d066fc259.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](490588af-eb0a-4842-aa7a-b68168a836eb.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](4c988feb-8e14-4d86-b464-997b9ea9aff3.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](4e424202-3618-4f36-ad5d-a5e8b9d13ac8.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5932e2ac-1dfa-47d4-ba58-c8e2a78917f6.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5c745ff1-2a5d-4188-bc58-2a9dca6fe2f7.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5faa2145-5f66-4525-a58e-3aa736451b9e.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](82a8e615-8a16-4cd1-ba99-6670111b535b.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](838e1a78-88eb-4faa-9e92-f8b93434ef20.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](89b0c819-db13-490b-8fd3-62c18b12633b.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](8f1e8a2f-bf29-466d-8732-4226bd9137cf.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](90e036de-126b-426d-a8f5-aedb431b4d40.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](9284381d-c543-4237-982c-1d78c9a88fb0.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](9da5c8de-1fca-458c-83fb-a8d5fc85c11a.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b142be47-50f5-4cb2-946e-07fdc6d0728f.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b21f9ff4-f112-4c71-8d6c-971ea161a55e.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b51f84e4-f51b-487e-b882-fc08152e750d.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b6f8b758-b18f-4087-a730-a280a6de466b.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b7e25494-719e-4a98-a35c-d05503f77f7f.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](ca33da61-fea1-4d48-a2f9-37a12f69d5db.md) · *ft*
@@ -32,6 +48,9 @@
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](da5f559c-f340-4091-95ca-dd930627f292.md) · *markets*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](e5b57d97-d42e-419e-9244-369729654ad2.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](ea71ae2e-fbbb-48ce-8644-18394150162f.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](eb869396-7fe8-4944-928e-c7c543e2fe70.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](f13cfbfb-c44e-45e6-bc18-267cd024efd0.md) · *ft*
+- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](f558c408-0e01-4e8e-97d0-67597615cec0.md) · *ft*
 - [How ancient Mesopotamians solved runaway debt](007c047e-7446-458a-8c59-f73e8f093283.md) · *gillian-tett*
 - [Senators grill Kevin Warsh in Fed chair hearing](4fec1eb2-06b4-419c-bebe-51d69f3cc1ed.md) · *ft*
 - [They are history’s geniuses. But were they any good at investing?](c0fb7ea3-2b99-4659-9710-9a5c7351be66.md) · *gillian-tett*
@@ -47,54 +66,77 @@
 - [G7 citizens overstate foreign aid spending by 20 times, survey suggests](055ece25-c5ae-45c0-b03b-f7a540551519.md) · *ft*
 - [Europe is ceding sovereignty to SpaceX](75925abe-48c1-4ec0-a011-9bdfe39c0f53.md) · *ft*
 - [How will new tenant laws affect me when I come to sell?](9222f860-3d87-473c-b01f-f7c2e684439a.md) · *ft*
+- [Recipe: A little-known Italian meat-free answer to meatballs](890f2239-8af4-4542-8fd7-60bac05b28ea.md) · *ft*
 - [Can contemporary art draw the crowds to Britain’s stately homes?](31fb4d80-2857-4056-a090-0967eafaa557.md) · *ft*
 - [American applications for Irish citizenship jump 63%](040a5317-c9d7-40e8-b024-7a698a1838db.md) · *ft*
 - [Science in the shadow of the Third Reich](5c8ee874-1c66-43d6-9121-6fa5f89075b1.md) · *ft*
 - [OpenAI in talks to commit up to $1.5bn to private equity joint venture](87727c4e-05c4-4d84-a9de-4190a9d681a6.md) · *markets*
+- [European Central Bank will respond forcefully if energy prices rise a lot](b0058834-b029-4b8f-81eb-75ccca6142b7.md) · *ft*
 - [Primark’s split is better fashionably late than never](0ac47ba6-3acc-41da-9a2e-7e0007c5c9bd.md) · *lex*
 - [Is Norway really a war profiteer?](d4fbcdd8-3f62-4253-a9e8-dc16c6135308.md) · *markets*
 - [New platform allows UK investors to hold crypto in Isas again](bd1544e9-67ac-4132-b7a0-7d9dab1723c2.md) · *markets*
+- [Keir Starmer’s growing list of apologies](fbb89db5-feb8-4c4e-8cd7-5ba2a7871112.md) · *ft*
 - [ECB has ‘luxury’ to wait on interest rate rises, says top policymaker](5978f69a-83c3-43dd-98c4-d9d95eb542c7.md) · *ft*
 - [US trade chief urges allies to pay more for critical minerals](7c5a8936-9726-4892-9532-d63b07831537.md) · *markets*
+- [The Swiss bank that crossed Scott Bessent](db9d9822-d81b-4601-aeee-192f3ad01d8d.md) · *ft*
+- [Hacks season 5 TV review — a sweet send-off for a once exquisitely vicious sitcom](54bccf24-eacb-4b77-bef0-bdc414c08072.md) · *ft*
 - [Transcript: Senators grill Kevin Warsh in Fed chair hearing](be64d34b-7b9d-4173-b2f9-fd488129a7f9.md) · *gillian-tett*
+- [Reebok plans hundreds of China stores to capture activewear boom](1a82e67c-7b7c-44f1-8a2a-e4b185392980.md) · *ft*
+- [US warns on intelligence as Seoul tensions deepen](84349890-7a46-43b2-9987-a27e9e1f5d4e.md) · *ft*
 - [War disruption forces world’s biggest condom maker to raise prices by up to 30%](96e4f7a4-7b70-41e8-ae4c-75356efd70b0.md) · *ft*
 - [Zelenskyy to crash EU summit after calling Orbán’s bluff in €90bn loan row](0894b179-21ba-4c9f-847d-dbfd7f7705ac.md) · *ft*
 - [The remarkable renaissance of high-frequency traders](83b2a4b3-bdc6-4eb0-a87c-293c383b5994.md) · *alphaville*
 - [Who is the real Kevin Warsh?](f1292584-4aec-46c0-912f-3529499b742b.md) · *unhedged*
 - [FTAV’s further reading](0f2181b1-be64-48cf-b629-64cebe72b724.md) · *alphaville*
+- [UK inflation accelerates to 3.3% in March as petrol prices jump](4502cf82-07f2-4fe4-84a6-ac253360b476.md) · *ft*
+- [Transcript: How ancient Mesopotamians solved runaway debt](711b47c1-2e94-4190-8454-df13d7c6782b.md) · *gillian-tett*
 - [Fuel prices push UK inflation rate up in March](103013f5-7263-40e7-b1c1-660e1ac3d66e.md) · *ft*
+- [Dettol maker Reckitt hit by Russia sanctions and weak Europe demand](6ffffd2e-36d0-41f3-ba60-c247ac946f47.md) · *ft*
 - [Russia to suspend Kazakh oil flows through key pipeline supplying Berlin](3738ba48-b4e2-493d-96b1-0a80b4e2c4b8.md) · *markets*
+- [Mandelson scandal is like a persistent illness for Starmer](10bf189b-1ef4-4a54-ba54-e6c4745ef718.md) · *ft*
+- [Keir Starmer challenged in cabinet over Peter Mandelson scandal as ministers step up criticism](8fea1e8f-185f-4701-a4ca-c06930d72ae6.md) · *ft*
 - [UK taxes on wages rose more than in any other rich country in 2025, says report](541b34d3-5398-4a79-bfe6-97bf33770e86.md) · *ft*
+- [Tui cuts profit outlook as Iran war makes holidaymakers cautious](9ea8b044-9448-4b72-906a-9bbb5a95748d.md) · *ft*
 - [Can eco ethics become par for the golf course?](ba717abd-5825-4618-a68b-6521613a5a99.md) · *ft*
 - [Population collapses of yore](78bc12c5-a891-447e-898e-505407cab807.md) · *alphaville*
 - [France and Germany extend deadline to try to save joint fighter jet](24527ce2-87f8-426f-9d2a-e65c195b6fae.md) · *ft*
+- [Cut hours and avoid promotions: how the £100,000 tax trap is shaping work](c10e4f2f-5564-42a4-8aa7-66c78ca1c61e.md) · *ft*
 - [Bridge: when holding a good fit, marginally overbidding is usually sound](484a4ba8-b49f-4e18-bd17-2e2eb3fdae28.md) · *ft*
 - [Sam’s Club launches one-hour US delivery with shoppers in ‘on-demand phase’](95a0561d-9ec1-4d7a-8b4e-221c10d0b76a.md) · *ft*
+- [Slay it with flowers](87d961d8-5977-40fd-b729-0674a77413bc.md) · *ft*
 - [Why we’re all going bananas for banoffee pie](9f93e797-6563-4b75-abaf-0e588e2d4f48.md) · *ft*
 - [Germany to take on ‘more responsibility’ for Europe’s defence](826c0570-b254-467a-8bba-e124e927c732.md) · *ft*
 - [Dollar gives up bulk of war gains as traders abandon bullish bets](22018f09-2edf-4e40-b9d4-1255c20dbc90.md) · *markets*
+- [Marcel Duchamp at MoMA has all the warmth of a meat locker](2c10833e-de9d-48e4-a63f-0f3e53631fdc.md) · *ft*
 - [Who will pay the rising costs of disaster insurance?](57682ad6-fbfe-486e-8fbe-bc4c5b1867da.md) · *ft*
 - [Balls, boats and billionaires: Como 1907’s lifestyle brand aspirations](dfd3320f-492c-478c-81f1-e1b47ec58d7f.md) · *ft*
 - [UK dilutes post-crisis ‘fit and proper’ rules for financial services staff](7e810957-2370-4960-89d9-e4dc389e3189.md) · *markets*
 - [Max Loppert, classical music critic, 1946-2026](4395a1f2-cbaf-4df7-9d10-62d416da9dc2.md) · *ft*
+- [Britain’s desperate need for Keir Badenoch](8868aa94-64a1-4196-ac7f-090ce4cf5561.md) · *ft*
 - [House prices in London’s wealthiest boroughs suffer double-digit decline](ce63f06f-351c-41c6-9cc8-e1d4273bc3c4.md) · *ft*
 - [The military man trying to save US-Iran peace talks](eb2215d1-df7f-41fb-b23b-a0bdb2f970bd.md) · *ft*
 - [Apple controls the tech sector’s Strait of Hormuz](a2d7f523-753e-4ea0-8efd-cb52640ce97b.md) · *technology*
+- [Eni founder’s heir clashes with Meloni government over name use](7eaa4fd8-d1d8-41d0-807c-3590de15b229.md) · *ft*
 - [EQT makes improved £9.7bn offer for Intertek](47d53fa6-aead-4f4c-8aac-cf3e9026cd8f.md) · *markets*
+- [Ukraine miner Ferrexpo warns it could run out of cash by August](30d13131-e8e4-4b75-ad6b-3b650a59c69a.md) · *ft*
 - [UK lenders urge judges to block mass motor finance lawsuits](c90ac9ad-cc58-42cc-ad4e-6a87abba363b.md) · *ft*
+- [The Resistible Rise of Arturo Ui theatre review — Mark Gatiss owns the stage in Brecht’s parable of fascism](4be278c2-47f7-46b2-b475-a795358eac98.md) · *ft*
 - [Switzerland hits UBS with proposed $20bn capital increase](c9ba52cb-c862-45ed-abb5-e0b599e17888.md) · *markets*
 - [EQT warns AI fears will stall sales of private equity software stakes](dd8dd03d-f276-4788-b9d8-e6b9a096f193.md) · *markets*
 - [No dosa today: India’s cooking gas crisis](4b9ab34a-191e-459d-90a8-ce148888ffed.md) · *markets*
 - [UK financial watchdog raids crypto traders’ properties in London](a9ff8dce-1e89-424f-984f-7dd06f58929a.md) · *markets*
 - [AI robot outplays humans in table tennis milestone](9860f042-3332-4534-9b1a-fa9f57b8347e.md) · *technology*
+- [Kevin Warsh’s data preferences risk costly inflation mistake](2c4bad5a-0a35-4344-9af8-3e3c70e72f20.md) · *ft*
 - [Energy traders dig in for a long Iran war](2d857fb7-e952-4aee-8b9c-1d170b6857b5.md) · *markets*
 - [Chinese EV maker Nio faces multimillion-dollar claim over patents](96ac13d7-6ce1-4462-b563-40b3e7fa29b7.md) · *technology*
 - [The full and interesting lives of writers’ alter egos](9da8e51b-ca2a-4a48-a50d-1785c494c9b0.md) · *ft*
+- [Noah Kahan’s stirring songwriting veers into dullness in The Great Divide — album review](7144bae2-bf79-4458-a5b2-353efa0e5005.md) · *ft*
 - [Ecocide is a crime against humanity](da7a8fe4-03a9-42b1-b18f-8b7b84ecf563.md) · *ft*
 - [Wanted: more employers offering work experience](eb9be1bb-97fd-49af-81b6-9613067980c5.md) · *ft*
 - [German chancellor Merz defends industry against EU climate policy](4e825074-bc4e-4569-ad8a-42141bca3e66.md) · *ft*
 - [AI should not drive today’s interest rate decisions](8a921fda-8e13-4f75-84a1-c43c3ce24136.md) · *ft-view*
 - [US may extend $500mn in rescue funding to Spirit Airlines](e05aa3aa-6bda-4e93-8aa6-48af83145354.md) · *markets*
+- [Trump’s ‘dirty ceasefire’ tested as Iran hits shipping](0cef8ea8-801a-4084-b637-7d2cf3f3a30c.md) · *ft*
 - [Ex-RBS banker sentenced over bribery linked to GRG scandal](52e16303-6540-4fe5-bf47-5fef5300949d.md) · *markets*
 - [Capita loses Royal Mail pension scheme contract after failures](5b6cc2b5-5681-4b2b-bc3b-1eaca119d371.md) · *ft*
 - [Drahi’s €20bn SFR deal is a masterclass in hardball negotiation](cc70c0d9-7a45-4c10-a24a-82ff6c78cea7.md) · *lex*
@@ -107,6 +149,7 @@
 - [Trump envoy seeks to replace Iran with Italy in football World Cup](1ff3a3fd-8d46-4eb4-9b15-0b9183925c6f.md) · *ft*
 - [Investors nurse billion-dollar losses after ‘short squeeze’ at car rental group Avis Budget](646a7b97-c150-44d6-a2c7-0f75aef9611c.md) · *equities*
 - [FirstFT: Workplace AI divide widens](6791ebd8-89b6-47d5-8f80-d72f6d63594b.md) · *ft*
+- [Nigeria replaces finance minister in bid to deepen reforms](692e01f0-05c3-45b2-82f7-cb578e9db723.md) · *ft*
 - [Iran war drives Panama Canal lane prices to record high](05c0e794-4ed9-4e2a-a026-fb8575f789c3.md) · *markets*
 - [FT Crossword: Number 18,353](2f13fe04-7bb7-4206-a2aa-25b8fd6a2bdd.md) · *ft*
 - [Isa confusion clouds UK’s launch of retail investing campaign](f6d71c97-f84b-4bd9-8383-3f2c54710c97.md) · *markets*

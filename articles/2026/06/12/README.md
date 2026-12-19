@@ -1,14 +1,24 @@
 # 2026-06-12
 
-51 articles · [June 2026](../README.md)
+119 articles · [June 2026](../README.md)
 
+- [John Healey resigns as defence secretary over military spending plan](90a61929-32be-4431-8069-efe4fe01c5a5.md) · *ft*
+- [Letter: An outdated Atlanticism and a wartime guilt](8b3d28df-eb6e-4176-82ff-777914b0c003.md) · *ft*
+- [Letter: Law firms are struggling to convert AI use into profits](c354fb5a-7548-44f7-851f-18615b75d3ae.md) · *ft*
+- [Letter: Defining corruption in Trump’s America](6eecc0b1-6be6-4899-a506-68cd4305e45c.md) · *ft*
+- [Letter: UK pensioners are already paying a price for the SpaceX IPO](85471b7f-f842-4f98-b7b5-5a53be71fdef.md) · *ft*
 - [Why worry about the rupee?](6dd3f083-f880-4773-9d5d-55170cd59098.md) · *markets*
+- [CLSA name to vanish after four decades in Asian brokerage](942eb90b-fc6e-459c-9137-c224dbd19d18.md) · *ft*
 - [Oil touches three-month low after Donald Trump says US close to Iran deal](9d8b31b0-1269-458e-b831-9b5e079e564e.md) · *equities*
 - [Foreign investors sell Indonesia as Prabowo faces backlash](1866042e-8fe3-4f44-ae60-6d7f79a8e09c.md) · *equities*
 - [Brexit at 10: What comes next? With Anand Menon](660ae44f-3941-43a4-a16f-a0f02b08ced1.md) · *ft*
 - [Makerfield or bust: Burnham goes for broke](aab64700-b2a3-4393-8bf2-0732ee2693f9.md) · *ft*
+- [The Traveller by Andrea Wulf — the fascinating life of George Forster](e902b6d2-f7f5-43f9-87a1-ea009a9e14b5.md) · *ft*
+- [Reform UK seeks to rebuild its ties with Maga](5c979cea-f603-4c93-90c7-12273971145c.md) · *ft*
 - [Sanae Takaichi: Building resilience in a turbulent world](8344e590-a7f0-4908-abf7-561b626c3fd2.md) · *ft*
 - [Is it time to go solar to cut your energy bills?](aec1fe2d-6efc-452f-b337-e544cc6a9008.md) · *ft*
+- [I’ve seen the future of London hotels . . . and it’s tiny](b3259ee3-2291-4205-90fb-30fae796b542.md) · *ft*
+- [Art Basel 2026](ac55ffb5-5afd-48b9-a5ae-6eed922aa381.md) · *ft*
 - [European defence stock rally goes into reverse on funding concerns](1fa66019-c241-46f8-b9e4-7b3ac8575904.md) · *equities*
 - [KPMG report contained AI hallucinations on benefits of . . . AI](b3828e92-4961-4b39-84f0-c42f33be3c3f.md) · *technology*
 - [The great bond and equity conundrum](4389caaa-b87a-4d4c-82a1-db161d3265d3.md) · *equities*
@@ -19,24 +29,73 @@
 - [Norway challenges EU to call US gas ‘safer’ than Arctic reserves](a579f744-e4b3-4a8c-a5e3-6d34818b9ca4.md) · *markets*
 - [Musk should go more boldly with fantastical SpaceX projections](a6002a52-5ab3-431a-8683-16a2f1d409c2.md) · *lex*
 - [How Elon Musk always wins](98242f1b-9a2b-402c-91f2-89d2177aa464.md) · *markets*
+- [Robert Jenrick aide met US businessman accused of illicit donation](5eb7eb92-4d04-492a-8668-f9686184d483.md) · *ft*
 - [Trading firm DRW suffered sharp loss on power market as prices gyrated](58558368-a938-4194-ba0d-cb10f3a0915d.md) · *markets*
+- [The Iranian missile cities the US could not destroy](94d9c8d4-c38d-4414-bb47-53e9f1288a21.md) · *ft*
+- [What to expect from the new Fed chair’s inaugural rate meeting](9a29b551-15a2-4168-8435-8cb2f900d9be.md) · *ft*
 - [Is Tether the Coppernose of our time?](bcdeac73-5855-4d8b-b512-5ba65a2e01ad.md) · *alphaville*
+- [Ireland champions rapid EU electrification to power data centre surge](70b2c364-0f56-410e-bf67-aae2f5dea67d.md) · *ft*
 - [FTAV’s further reading](6ee84387-2cc3-46ea-82be-9c4564a9b8f1.md) · *alphaville*
 - [The ECB tightens course](f1abefcb-387d-4da0-9586-98eff2e0a0eb.md) · *unhedged*
+- [Flutter to quit London in latest blow to UK market](cd2cb99e-83a2-4ec4-a05c-aec76e3e838b.md) · *ft*
+- [Transcript: Can Trump make a deal with Iran?](7358652c-d643-406c-bf1a-6fa129902ecc.md) · *ft*
+- [Transcript: World Cup ticket prices are a red card for fans](95179ac0-e1e0-45ac-bded-1da45c94e390.md) · *ft*
 - [The joke that deepened Keir Starmer and Andy Burnham’s toxic rift](926dc187-7576-4134-92c3-054f42b4823a.md) · *ft*
 - [We love New York (in June)](abcd1a90-8cc7-440c-964a-9a56d8f79a71.md) · *ft*
+- [‘The world still comes to London’ – Hermès goes big on its bold New Bond Street store](6ac310e6-aafb-4094-b92e-f78ed2d0fd95.md) · *ft*
+- [The first supper – a personal essay on love, food and grief](4bc044c2-6d33-4672-a49d-a9fc702c4e50.md) · *ft*
+- [ECB stands ready to raise rates again, says Bundesbank boss](ff7f0ce7-7202-4a34-b924-1ce1b1d742f4.md) · *ft*
 - [Whither SpaceX? Who knows](4299cb27-4d46-479c-916d-1297ac291114.md) · *alphaville*
+- [Reader callout: how to help the ‘Neet’ in your life](574d6beb-7722-44ca-bc2f-11e995269362.md) · *ft*
+- [Are you Piña Colada-curious?](1b965a2f-2db3-47dc-beec-faa4c948871f.md) · *ft*
+- [Why do employers think it’s OK to ghost job applicants?](2af109d0-56b7-429d-b792-a6635ceeed67.md) · *ft*
 - [23 best hiking, camping and climbing kit buys](2629aeab-c712-4950-a13f-f3a6ca176b7d.md) · *ft*
+- [Artist David Hockney dies aged 88](fac97a17-70ff-4133-987d-8d9fd9db6a5a.md) · *ft*
+- [David Hockney, painter, 1937-2026](dccf17cb-1f15-492c-bf29-c3251281552b.md) · *ft*
+- [Binary Puzzle Number 113](4fbd796d-bd08-4ff8-93e2-67f69556ad53.md) · *ft*
+- [Word Circle Number 113](5d0af423-a669-47fa-bb11-b0e9b11adcf7.md) · *ft*
+- [Mini Crossword Number 113](3a744551-34d7-4728-9f1f-edc0f905e547.md) · *ft*
+- [Can robots build new towns — and other blue-sky thinking](445cd2ce-34e5-4572-bc97-38de08bebd01.md) · *ft*
+- [The Brexit Effect — postmortem finds neither triumph nor closure](e8420e83-2469-470f-9080-e1753aa00189.md) · *ft*
+- [Contrapposto by Dave Eggers — in defence of art without ambition](864614ac-64eb-48f3-82f4-eef1881b4d58.md) · *ft*
 - [UK police officer under criminal investigation over alleged use of AI](514bab88-788c-4d48-a140-03597860bdb6.md) · *technology*
+- [UK data suggests demand weakness leads inflation risks for BoE rate-setters](61a9d3a4-9d61-4e64-842e-f73d83db49cc.md) · *ft*
+- [Axa chief Thomas Buberl: ‘We need to adjust our definition of war’](01241cdc-492f-4f0f-90f2-5ca344d56aa3.md) · *ft*
+- [FT Weekend Quiz: Arsenal player, Tennessee Williams play and ice creams](b297dc0d-be04-4acb-930b-4af2c48e04c6.md) · *ft*
+- [FT Weekend Quiz solutions](4652eb33-4d5b-42de-b935-77c874a89584.md) · *ft*
+- [FT Weekend Magazine Crossword Number 797](74a567f9-9e0b-4e0a-8654-2a6217e2367f.md) · *ft*
 - [UK demand for SpaceX shares ‘like nothing we have seen before’, say platforms](eee26bf2-f22c-4331-9021-adbb8c34b407.md) · *markets*
 - [Elon Musk is a real-life Bond villain](77affaa7-5da8-4a85-bc7c-eb59b75a72b0.md) · *technology*
 - [BlackRock private credit fund honours less than 40% of redemption requests](65adec62-3505-4d01-8aa6-a609aa7cfdcc.md) · *markets*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](080eeb25-f68e-4766-8c25-c740c82709a1.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](097216e1-f3fc-4052-a5b5-fc66cfc57563.md) · *equities*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](152c4612-f1ae-4897-955e-ed05901be358.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](1564087e-4ac9-47d1-962f-9c3f62fe29cd.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](26db3df4-b43f-4ed9-b35d-f9698c692048.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](35c303f2-093f-496d-a1fc-6dcdd41df8eb.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](361e5cd4-a53b-4a91-8486-d07217a74b53.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](3d7143c3-852a-4d26-8922-2f72cc1b59d1.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](3dc1f9ff-392b-4c74-bfbf-c2149b213085.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](42bb8209-c5cf-4c96-a0e1-79e43a35ccce.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](56a475c2-b29a-4192-968c-7258a5410712.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](649f3bd3-8329-4c35-a891-d14486000365.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](7a51c616-df4a-4294-9512-c2b6af75dab6.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](7d4c268a-4c95-456f-81b1-7e77d3f1b7c1.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](8f8ac511-388d-412a-ab1c-476ca42ca927.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](917b137c-fb57-4ea2-a1b3-7c75b835a113.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](9c4f285d-cd70-4259-b685-59811a1f57f6.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](a17d5ab4-e76c-4f05-941f-dddcca0030df.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](a37523b3-df16-4261-a682-3a0e1d42d661.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](a4b4475c-9580-46d1-bdc5-2b8d51fa11f0.md) · *ft*
 - [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](ab9cbf75-073e-4f97-8901-e51ecf8a153f.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](bfbe7441-9210-45b7-82d8-05559c267d72.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](c55c5bf5-5f41-488d-8417-6b5d8042e820.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](ccf48726-af55-4f58-9519-135ee2ee6c36.md) · *ft*
+- [SpaceX as it happened: Elon Musk becomes trillionaire as stock soars in Wall Street debut](fa923911-18b4-49c1-a617-69c7989aff8e.md) · *ft*
 - [Former star bond investor Ken Leech pleads guilty to obstructing probe](ea2f30d4-4ae4-47cc-b2a8-095328452f0b.md) · *markets*
 - [SpaceX is cheap on a price-to-cosmos ratio](60fcbe6c-e074-4cd9-9816-cdae8112862f.md) · *equities*
 - [The Palantir controversy is a block on NHS progress](db44acf8-46d3-4ac6-80f8-ed10676f525c.md) · *technology*
+- [Sooner or later, America is going to have to reckon with the debt](5ade319e-ef80-4c84-9c3d-62e82123e4b4.md) · *ft*
 - [EU to extend carbon border levy on metal products to prevent evasion](af01e97d-36a9-46ff-8e0a-77dd97c34101.md) · *markets*
 - [Sam Bankman-Fried loses fraud conviction appeal](adbf76dc-c476-4f8f-9a6e-3bea0a5c24a6.md) · *markets*
 - [FTAV’s Friday chart quiz](174cbd84-bd89-4ff3-bc58-4d46137e03b3.md) · *alphaville*
@@ -46,10 +105,19 @@
 - [Palantir loses legal challenge against Swiss investigative magazine](7ffcace7-9dc0-4e7e-9912-895ac073f979.md) · *technology*
 - [European defence stocks retreat on lower spending and higher wrangling](3170f3e6-7574-41b9-b5c4-749f30c3b78c.md) · *lex*
 - [CEO of collapsed Prax ordered fake invoices, administrators allege](48454f8a-420f-4738-893b-9fe1bf6c2e26.md) · *markets*
+- [Warsh and learn](1e26e057-f4cc-4902-aabd-2f0b94bae1f6.md) · *ft*
 - [SpaceX’s IPO is a display of Musk’s dominance](71372647-bf7f-448a-bb4c-a2d278020e33.md) · *technology*
 - [The strategic dilemmas behind Britain’s defence spending mess](c5af5ea9-b40f-4d4d-b428-4693a8eb1906.md) · *ft*
 - [Football will eclipse politics at this World Cup](80086001-6fe2-4480-8277-4af356b651ea.md) · *ft-view*
+- [David Hockney and the FT](156ac9e5-d6df-4eb1-b4d7-92b1156e36be.md) · *ft*
+- [Transcript: Makerfield or bust — Burnham goes for broke](ad7bf0e8-90dc-4ba7-906e-3d57a71f22d9.md) · *ft*
 - [SpaceX’s surge on debut makes Elon Musk world’s first trillionaire](16387550-4d13-4d2d-b487-c4f6f4a5e9c8.md) · *markets*
+- [Citigroup CEO Jane Fraser becomes dame in King’s birthday honours list](5aa94f69-1a48-43bf-b241-9adc77cbd07d.md) · *ft*
 - [Paramount’s $111bn takeover of Warner Bros wins US antitrust approval](fd52360a-20f7-4000-851f-2d2421e17fb7.md) · *markets*
+- [FT Crossword: Number 18,399](c0f14eec-0f0c-40e5-8f4b-a90a342b2c30.md) · *ft*
+- [Letter: Pedalling pensioners](877c8b0e-37ef-48da-a77c-a160b2dd97bb.md) · *ft*
+- [Letter: So many Surrey letters](540cc193-43eb-4dfd-9ae0-47f968cd5d9b.md) · *ft*
+- [Letter: The case for ‘finfluencers’](9775cb21-7a77-436c-9e3d-53fdbf056431.md) · *ft*
 - [Letter: Atoms or bits: investors eye the latest alchemist’s creed](46411edd-bf43-4e41-ad37-f2b914974086.md) · *ft*
 - [Letter: Don’t bin it, recycle it](9f4029ac-6ff7-4dbe-913e-b976cefe69b7.md) · *ft*
+- [Letter: How creditors retain the whip hand when dealing with Africa](e0d38ba8-b5fa-4834-9509-d377230c417d.md) · *gillian-tett*

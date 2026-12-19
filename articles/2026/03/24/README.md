@@ -1,13 +1,16 @@
 # 2026-03-24
 
-123 articles · [March 2026](../README.md)
+155 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,326](c7a447d5-1237-4292-8aba-411a10d8ae17.md) · *ft*
 - [AI child abuse images surge as watchdog warns of criminal misuse](db51695c-5757-498b-b702-1de3786ca04b.md) · *technology*
+- [Companies will have to pay UK supplier invoices within 60 days or face fines](287c16a3-d324-4a03-881f-cb1da8ddf540.md) · *ft*
+- [Letter: Adapting international law for the age of aggression](7827daa2-9093-4ceb-a4fa-b6ae76e85f8f.md) · *ft*
 - [EU and Australia clinch trade and security pacts](4a71ddd6-bb5c-439c-9a10-ce3ad1d4377f.md) · *ft*
 - [Letter: How AI-written ‘science’ threatens to take hold](915dca3c-5a02-44a3-b594-88a0d8b5cb7d.md) · *ft*
 - [Letter: Clean energy booster shots](f28ef2c1-adbb-4ece-8f08-f353205d6b9d.md) · *ft*
 - [Letter: Oval Office echoes](d82b33cd-5f38-44a2-93b8-d55ca694e208.md) · *ft*
+- [Letter: Chance to end South Africa’s water inequalities](d4cc1f8f-505b-4fb5-baa2-3c4f9aff01ce.md) · *ft*
 - [Trump drops his ultimatum to attack Iran’s power plants](7012c371-8ddf-443b-97a0-4475821d8a36.md) · *ft*
 - [SoftBank tests its own borrowing limits with $30bn bet on OpenAI](021d360f-23eb-469e-8894-14ac93fb7718.md) · *technology*
 - [Indian markets face gloomy prospects even after Iran war ends](5fdd2b3a-9a7c-4559-88da-9b283fe6bb63.md) · *markets*
@@ -15,16 +18,20 @@
 - [Dubai’s Indian expatriates hunker down amid Gulf conflict](2baaae33-17cd-4d0d-9a28-e24c0a354612.md) · *ft*
 - [China’s leaders hunt for strategic gains from US quagmire in Iran](3f0b5309-2791-4370-a6d9-d0ed84820db5.md) · *ft*
 - [US must suspend Nvidia AI chip exports to China, senators say](556e534d-bbc5-46e0-8965-ec3a13a8871a.md) · *technology*
+- [An anti-viral pastry tour of Brownstone Brooklyn](a242ea11-a4d5-4a10-be3e-e8f22f3e1517.md) · *ft*
+- [Netanyahu’s rivals try to outdo him over Iran](35841420-0397-4371-9b6c-87f099dfcd67.md) · *ft*
 - [Why the pendant necklace makes an outfit](8835e3b5-bad5-44b8-8bbe-b06592ba64ee.md) · *ft*
 - [The VC firm hunting ‘almost unemployable’ misfits](4d29c556-bbd9-490e-a3c8-90f5b894af9e.md) · *technology*
 - [Indonesia targets investment banks for ‘alleged capital market crimes’](39d7d787-a344-43bf-9432-b4de0f7fe9e6.md) · *markets*
 - [Siemens boss says Europe risks ‘disaster’ from prioritising AI independence](d66e857d-803b-45b8-b2f4-3c433b79bfc5.md) · *technology*
+- [The Delusions by Jenni Fagan — a red-tape purgatory](04591779-e105-4073-a015-2506662c66af.md) · *ft*
 - [Radical thatching: from humble cottage to striking modern landmark](5ec921c2-bc08-46e0-a528-baeb805599eb.md) · *ft*
 - [AI could be a blockbuster — just not for film companies](3a7476ac-9f3a-4e71-8bed-92968146757a.md) · *lex*
 - [What it’s like to live in one of Sir John Vanbrugh’s masterpieces](ccb3387d-2316-4529-af32-727ec3e4c643.md) · *ft*
 - [Carmakers rush to secure aluminium as Middle East war hits supply](167fdf4b-0afd-4a05-a6bd-e3d1518cd84d.md) · *markets*
 - [The economic cost of Trump’s migrant crackdown](7b3b89c9-56a6-4beb-9c26-9b991003f441.md) · *ft*
 - [Palantir turns poisonous on the midterms campaign trail](5d6f924d-2e7e-4a5e-ae20-d4f8e29a7d17.md) · *technology*
+- [New York’s New Museum reopens with a juggernaut show about people and machines](cd3fa873-ab5f-4542-89ae-ad9e3962f31d.md) · *ft*
 - [Zelenskyy row with MPs jeopardises reforms linked to IMF and EU loans](a41bfc20-a247-4bd8-b0d7-41190533233f.md) · *ft*
 - [Banks and claims specialists set to challenge £11bn car finance redress](328bda7e-ae89-454f-a53b-c8e974a32a99.md) · *markets*
 - [The secret to Ukraine’s remarkably resilient labour market](b7e6996b-f896-4a45-aad3-d1068e88341a.md) · *ft*
@@ -32,18 +39,23 @@
 - [Civic-minded pensioners make the world go round](47622296-5725-4ef3-bc5d-a75d4cefa118.md) · *ft*
 - [Hormuz fertiliser block will upend world’s food production](c1398187-304d-44d3-857f-673b8da0f87a.md) · *markets*
 - [Is Hollywood’s $111bn megadeal Mission Impossible?](cf89d86d-1456-42ac-89e1-4a8385c453f9.md) · *technology*
+- [Transcript: Netanyahu’s rivals try to outdo him over Iran](605ff401-fc7e-4430-b3e0-9bafa776d51c.md) · *ft*
+- [Federal Reserve will stay on hold if energy shock is protracted](6c2c366d-f3b4-4d8a-8cf1-80c6a04eafa4.md) · *ft*
 - [Danish premier Frederiksen poised to retain power as right splinters](a7175780-6024-4455-b457-c49c764d58f4.md) · *ft*
 - [Apollo agrees biggest Japan deal in $3.7bn rescue of glassmaker NSG](14acd17e-33c6-4c7c-81be-a114bd965797.md) · *markets*
 - [FTAV’s further reading](e89347f3-f2a5-4c65-bcde-af9034d2bece.md) · *alphaville*
 - [Do markets believe the president?](16c122a3-d2f3-4ae5-8c98-af1770d99e0f.md) · *unhedged*
 - [Japan’s SMFG explores possible takeover of Jefferies](06ada6ab-47bb-4387-bcdf-b9c38417e9b4.md) · *ft*
+- [Is being 6ft the secret to success?](d1ec0769-9eeb-43d3-8704-e27471f99c88.md) · *ft*
 - [Revolut profits surge to record £1.7bn as it wins more customers](58e5d202-2b6c-4521-8c06-c7a0f8ac3e9b.md) · *markets*
+- [Watchdog imposes price caps on UK vets to boost competition](25ed1fd4-ee0b-4ee3-b663-212bffa5d51c.md) · *ft*
 - [Kim Jong Un touts North Korea’s ‘nuclear shield’ amid US ‘aggression’](0157d253-14ec-4842-96d2-9526ca7329a7.md) · *ft*
 - [UK voting system needs updating for age of personalised politics](f477d82f-ce52-472b-b108-98f99cf83a48.md) · *ft*
 - [Former Google boss prepares to take charge of embattled BBC](2c67935b-41db-43dd-97b6-73c2515928c1.md) · *ft*
 - [GB Energy chair calls for more North Sea oil production](32be1246-687a-446d-93d2-8a867a4372da.md) · *markets*
 - [Iran war is rattling global economy, surveys show](478c7347-2ccc-478e-b853-53f0e410f3bb.md) · *ft*
 - [UK business activity barely grows as war drives up costs](7323fae0-4d3b-48bc-ac94-00751183a82f.md) · *ft*
+- [Weak headline inflation unlikely to stop Bank of Japan normalisation](fd8a1d0d-ddc6-470b-806c-0b14972d7eba.md) · *ft*
 - [My search for the Renoir sisters](12c70246-ee74-4e33-a35f-bbc2bfc3ed27.md) · *ft*
 - [A little piece of Amangiri to call your own…](8b1b29e4-2b51-43ca-bf9f-d69ef103e71f.md) · *ft*
 - [Want to hedge? Start with yourself](043a0d8d-bf9f-4348-b6b5-55303cbf3128.md) · *markets*
@@ -51,30 +63,37 @@
 - [Bank of London fined over faked documents](1c51d0a0-643e-46dc-9ede-84f5fdb4ed74.md) · *markets*
 - [Trump’s Armageddon-Taco shuffle](2656f791-c17c-4b44-8a1e-1892fef5374a.md) · *ft*
 - [On the trail of South Africa’s ‘rhino baron’](f1de683f-6006-4652-82e7-95dc723a3c95.md) · *ft*
+- [Robyn: Sexistential album review — songs of longing and a libido in overdrive](24c1ecce-9623-424a-ae7d-3acbeda6add0.md) · *ft*
 - [Are gravel gardens all they’re cracked up to be?](39496102-c8b6-4eec-b78d-2ca110b9a2b4.md) · *ft*
 - [Brazil races to avert trucker strike amid Iran war oil shock](3c6160a0-5109-4726-830d-65c08b026de0.md) · *markets*
 - [ADB launches emergency support for countries hit by Iran war fallout](8a4e2b24-7bd0-433d-8474-17ad0b6b0e2a.md) · *markets*
 - [Ares limits withdrawals from $10.7bn private credit fund](9a1b60c5-7015-4314-9608-d02c00c3a574.md) · *markets*
 - [Why US and UK monetary policy responses to the Iran war differ](0eed00d2-8fa7-4320-86c4-71b7df657faf.md) · *ft*
 - [SEC raises questions over rating agency behind private credit boom](e2b8aaf4-adeb-4966-84a1-42d5bf65ea1c.md) · *markets*
+- [Hedge fund Millennium explores shifting Dubai staff to Jersey](3a3dfe47-4afa-4956-9244-893e5899453b.md) · *ft*
 - [Amazon’s Zoox targets paid robotaxi service as US race heats up](4f58a788-4bfa-4954-a185-98eb96cb4ea0.md) · *technology*
 - [Donald Trump postpones threatened strikes on Iran](8731d0d8-0a4c-4bc0-b3f3-f78d602f32f8.md) · *ft*
 - [War in Iran risks triggering cyber insurgency](4e889baf-56b9-4ae7-9168-cfb77e74df15.md) · *technology*
 - [Crispin Odey admits grabbing former employee’s breasts without consent](24ffc4b5-4e88-49c8-8abb-80aa317cd45f.md) · *markets*
+- [Business fires back at Reeves over energy costs](0111b4e5-8e5e-4c45-84d3-e7244c724817.md) · *ft*
 - [Time to scrutinise populism’s ‘supply side’](a47ff351-78b0-46e5-983d-8049f0d8070c.md) · *ft*
 - [UK housebuilder Bellway shares slump as CEO warns of softer market](965d609e-0cc1-4cbb-8f44-9f24494debc2.md) · *ft*
 - [Victory Capital withdraws from bidding war for Janus Henderson](bc441ae4-cbfb-4264-be4b-6be813d25cdd.md) · *ft*
 - [Does Boaz Weinstein have Edinburgh Worldwide in a corner?](e18e9466-0c63-4991-9bb0-6e08ca081258.md) · *alphaville*
 - [Drain on Turkey’s reserves raises prospect of gold sales to prop up currency](073350ab-15a9-4fa2-8de8-425b9c861549.md) · *markets*
 - [Arm shares rise as it forecasts revenue boost from in-house AI chip](623ac27d-3ab2-4f1a-a850-360760e88ba5.md) · *equities*
+- [Fear and Fury — law, disorder and white rage in 1980s America](edcdff5e-613d-474d-b8b0-309f514b5084.md) · *ft*
+- [VW in talks with Israel’s Iron Dome maker to shift from cars to missile defence](1e41e6db-792f-4f60-b567-adb6458fb072.md) · *ft*
 - [Iran war sends US borrowing costs soaring by most since 2024](0976a312-e578-4754-99bb-ecdf46a8e8c0.md) · *markets*
 - [Indian cricket team Royal Challengers Bengaluru sold for $1.8bn](3fd64da8-821b-4a52-82f0-9a5bb563c3c9.md) · *markets*
 - [Vets and their private equity owners get a light ride from British competition watchdog](afb543af-a06e-4781-93e4-1f4745519f00.md) · *markets*
 - [Anglican clergy pension fund to vote against directors at NatWest, Santander and HSBC](4e400d11-8654-4da3-bcfa-ec4ae6750bdb.md) · *markets*
 - [Wounded Meloni needs new ambitions for Italy](13871f34-0d0c-4135-9c33-f3ae60ef4260.md) · *ft-view*
+- [Daniel Křetínský ‘deeply sorry’ for state of Royal Mail](d7622252-6da1-4377-8871-048655c21b37.md) · *ft*
 - [Iran says ‘non-hostile’ ships can transit Strait of Hormuz](71c3295a-531a-4fa8-86bc-964b5bb821e2.md) · *ft*
 - [Jefferies’ M&A possibility brings forward moment of reckoning](db2df93b-85e4-4598-8a0b-84fbc30dd438.md) · *lex*
 - [Why are markets listening to Trump?](2612d909-b013-4fe3-b0c3-e698196b8666.md) · *markets*
+- [Danish premier’s party suffers its worst election result since 1903](e20aeb81-9b39-4f14-9e0b-57977c60bc9c.md) · *ft*
 - [Transcript: Why are markets listening to Trump?](1d46f66c-4bc6-44d3-98ef-0988079d6b4b.md) · *ft*
 - [Charting the OpenAI ‘ecosystem’](c26d916c-ca1a-4fbe-9b17-6f94d14f222a.md) · *alphaville*
 - [FirstFT: Markets rally on hopes for a breakthrough in the Middle East](21283e13-d8e4-49e5-b649-86f6d19a9772.md) · *martin-wolf*
@@ -85,6 +104,7 @@
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](00dd1945-39ee-4f0e-82a2-86eff1f227a0.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](01452a2a-5f77-4813-b7c5-c567b41e4df8.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](05682c39-3b02-4f15-9253-9e49b1450796.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](082642f0-346c-4022-bb30-f7e036be5b3f.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](12b46d1c-931f-479c-a54c-a440befa817f.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](180d483f-503e-4911-a768-3f02dc568e9e.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](225894c7-e095-4123-bba9-6f772b1fd140.md) · *ft*
@@ -93,22 +113,31 @@
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](2fe5530b-bd2d-47c0-addb-4f5c1023cb77.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](3849ac50-0249-40d9-8171-78f25b188716.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](3e0b509f-e04f-4d16-9bd8-07bcae6db58f.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](41e79707-187d-4849-9f9b-a6490e0a5909.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](421657fe-4e7f-465b-8772-ecc12717c0ad.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](45fddbcf-1a13-4d4f-abfc-2cfc58252c49.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](46d0015e-5810-444d-8c30-06eeb51840e6.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](4db31d45-5528-4cee-a0f3-7b1da6355c19.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](5a50559a-04ce-455f-991f-303b3393cf62.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](5be470e3-6ccf-415f-b9f6-d88e60bdfdab.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](67137cc1-b535-4f5f-b1ba-a1e808008f77.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](693e30bd-b3e6-4852-8492-8951747337eb.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](70b048c4-ee2f-4240-88da-9af89c50d0c5.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](71119f1f-3444-49c5-b74f-5e2f1c3e3686.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](7c652ab9-b1bd-4820-bbc9-16b16d4f8e2b.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](801b8873-5943-44e8-80cc-bb630bab0e32.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](8059bb18-c65f-4f88-8f45-41183c7b046e.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](81af8139-40f3-4de2-b0ef-59e189ceee9d.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](85a0c029-f041-45ab-8c4d-97bb4998d56b.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](89c46bda-c091-4c36-8d83-192495d8d994.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](8bb54737-5759-47cb-96ea-785916a1cbc2.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](8eb3ab0a-4855-4488-9a53-54bc42316525.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](93a3c884-d1c8-4e20-9784-e4002dc94538.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](95e8bc88-0f20-4e7a-b90e-c7326d4e2403.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](9df99f42-7ccc-4fc5-a2c2-4a320ea32882.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](a95d3f08-a49b-46e5-a378-648e2ad8c01f.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](ab4fede8-61c9-4ec3-8b12-e39dfd0482e5.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](af73e5d3-e02d-4501-8e53-b1c735ee4584.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](b1699974-1fcb-4871-97b7-a6626f9d54ec.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](b665c91e-6c03-46d2-a9fd-f460ee1a8d9e.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](b69b14b5-4422-48c1-8dab-f23477b088df.md) · *ft*
@@ -118,10 +147,13 @@
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](c20435e4-274c-4b65-a8a1-7d20be3695dc.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](c2371636-063a-4473-ad8b-5f4662ac0729.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](c69fab94-cc48-43fa-8240-caf737ae9fb2.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](e293d3a4-562a-465f-a6c3-7149c4245e46.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](e2aba275-91d1-4d1c-909a-6bcfc52b1176.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](e35ce13e-0e11-4363-9e6c-bcdd963404fb.md) · *markets*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](e574457f-3fa3-41dd-a6ec-ad35a4c037cd.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](e6d19d87-d950-44bc-abc1-bbd965442db7.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](eaa25abf-bc10-465d-8c1a-c3857dccdee3.md) · *ft*
 - [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](f27c4c79-2e88-46b5-8e17-c7740ea5a343.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](f3c7197e-78d4-4a55-a58a-86a5125cbc24.md) · *ft*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](fdbbc199-e77b-4959-8635-32fbdba0af74.md) · *ft*
 - [Investors snap up debt to finance Electronic Arts’ $55bn take-private](e27a4caf-9b70-4a3f-a2ca-2d555b7f0a0a.md) · *markets*

@@ -1,30 +1,54 @@
 # 2026-04-08
 
-122 articles · [April 2026](../README.md)
+181 articles · [April 2026](../README.md)
 
 - [Letter: Private capital won’t be trigger for the next crisis](5c9939bf-3c85-43b0-b605-842f24cd8753.md) · *ft*
 - [Letter: The death knell for journalism as we know it](252294f0-5b9f-4003-ad63-b7ab351387ca.md) · *ft*
 - [Letter: A thought experiment](f818afe4-9778-45d5-b74e-bd6c78a17c64.md) · *ft*
+- [Letter: Does today’s democracy pass the Orwell smell test?](3d639bdd-057c-49b1-84f4-7deb50c89137.md) · *martin-wolf*
 - [Letter: Nasa’s cosmopolitanism still has strict limits](e76d8d08-ac96-4679-ac0e-32564244f4b0.md) · *ft*
+- [Letter: Countries that abandoned Kabul may soon regret it](9ba29ab9-bb8d-453c-93b3-92ddf3c25f13.md) · *ft*
 - [Artemis II returns from its fly-by of the moon](8178fe5b-32be-4166-b05d-a84a5eea7886.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](00c94951-b16a-4702-a0c2-33cf71037ad8.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](01273c2f-49b7-454d-a6a3-bd4fdeb8bcea.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](088ab57e-7163-4e42-8598-a8baccbad1cc.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](0bb68a85-6068-40ac-beee-baa4aaf25aef.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](0cfd47e4-fb23-41a7-ac1e-d8334b64a3b0.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](0dd04a31-2488-4f89-ad7e-77397c5ba449.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](0ee83c23-9844-4a2d-bea2-e1e7d1b3b1af.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](10da1054-8556-4407-9aa0-283069e0ce02.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](119ca03d-62b0-467b-a3db-2351f5443783.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](12438497-9e2c-4620-814b-93237e4e65ea.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](177e6b81-e2c7-419d-b1c1-6f40e1cfb459.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](17a1e4eb-a70d-45da-acd2-4ffa4f03927c.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](1cbf2aaa-5ba3-470f-a25b-de1ed1545797.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](1db2cab6-e199-431d-b27c-0b67fb870051.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](1dc4bcbd-a955-4952-975b-fd724a3765e8.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](1fd6fec1-e799-433a-bf45-9a45550b044d.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](2868ed5b-865f-4491-a78e-c84967d50c34.md) · *markets*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](2dfacf0a-a585-4b74-a7ac-8045be506ca8.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](2fe6c7f6-4537-4b35-899c-f8600fa12ef2.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](31b9c838-e1cd-417a-bf29-8c5afcf28c3b.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](32687d10-8db8-48c9-b5db-2afb4e8e7f77.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](347c0b05-eba6-4a94-840e-f13b0fd80c31.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](351de053-04da-4eb6-b8a9-b0ae4f0d1826.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](35495e0d-6e44-4029-b015-03a1ddd22b69.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](3ad04a07-4a29-4081-8f6e-2bd0d6e7887f.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](3c8cc861-ba82-47e6-90dd-506cbf9778d1.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](3d74b93c-913b-47f0-96ef-bb986741bc28.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](44103a50-ccd3-4bfe-8709-0991d6cd87dc.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](4423ab6c-3f5e-491a-8462-61e159e85f1b.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](44bb5e5a-b3ed-4960-a27e-ea03796d8138.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](477fbdab-3b47-459d-9a1f-4be359ee7cb1.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](50175edb-b777-4eda-9b5c-a6004bf48253.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](521c0ca3-a84a-4147-9ea1-a78ec6e491fb.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](55380d88-cd0c-49e7-b8b6-e421612693a1.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](56d1b51b-991c-43b1-97fb-89edee13444b.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](5983234a-275f-40be-b979-b49c3a8f4e77.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](5dbcaeb4-20bd-4332-a572-682e686b17fb.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](5fd29221-1ffd-4448-8ee1-3403d6e1eff0.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](602309fb-e828-4a25-8262-35d8b2d2447b.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](61733bd9-d01a-4cef-bed0-a6334191c931.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](668c00f1-44f0-4f5d-a67b-3021d21e052b.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](66bed62f-991c-404f-9d83-6715b91ecdce.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](672403fa-09c2-4ff2-b242-acd9612bf979.md) · *ft*
@@ -32,8 +56,10 @@
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](6eb61cc8-21f9-4c32-a244-facfa85e9617.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](71578fec-d319-488a-a9c9-4063cc09ebf6.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](71e81355-04e9-40c2-9556-abf0a55b6b3a.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](737a705f-8941-4e1c-855f-95d9d47b8788.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](754d4cc7-b09f-4633-ab7c-f642135246cc.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](76d4e4e6-f3e5-488e-acfe-69d96098396e.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](7920136c-419b-49a0-b2ae-18699357b5f6.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](7d4a1c52-f23c-48b0-9af4-80172d405adc.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](7f703b40-0292-47a1-9c78-a80003f1d85f.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](81c62748-097d-4888-8a04-915075e5628b.md) · *ft*
@@ -42,47 +68,77 @@
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](87c3296c-352e-4588-8722-91adc4384065.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](896f676e-6f4b-4643-b659-24ec417e9381.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](8ad16c0b-4819-474a-8b51-ef28bd5ad13e.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](8de5c29c-d777-4f8a-ac75-e370fef263de.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](93db8ba1-0299-4a8a-8aa6-e7e4e4f4e0ff.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](94f09424-c9e9-49f8-a04f-34648b7d531f.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](96dc3c44-1ac9-4272-bbe9-4ffb7314c136.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](98174f37-980c-47d6-874e-f06a88fe269f.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](9c5e4aab-ebdf-4af2-b7b6-58882032f49c.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](a890f096-b11b-48ce-91d4-b84b9f9c108a.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](ab2029a2-9803-4837-acae-680d8e7cc12d.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](abbb6351-dd97-4194-b4a6-4c0d942c6c28.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](accb1e0e-a431-4bcf-a458-84b8962762d6.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](b0274337-28e1-46c0-b61b-465755777e08.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](b2ebce04-bc47-4245-9e7a-fe26b9757d12.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](b44de084-5626-45be-8175-49a5614ce7a5.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](b64b8ef3-9844-42a7-8481-31ee745a9a63.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](ba0e98b9-5bb3-40b4-a348-fc4df2aa3adc.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](c15bf4e6-e432-492f-9a5d-918404562759.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](ca75b3ae-4b59-4c95-94c1-dc3b2aba076c.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](d0cae581-43c7-49ba-ae09-12291f3035ca.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](d328085c-3e54-4547-8866-1575fb15b963.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](d695dc82-829e-435c-b043-fd2da1d3bb51.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](d6f89285-ac42-4ee6-83f6-ade7be6c2c54.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](d920aa6f-b220-40d3-898e-650fc1d4ce9f.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](e6183472-ec40-4040-b78b-460a2d09dc63.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](e8d91a1f-fae1-4023-a963-d7bf5ba787f1.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](e97fa225-7988-4580-bea7-75f58e47c23f.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](ee0ac554-432d-4144-8236-cdf00cb159e4.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](f28f9866-7faf-4e8f-82c4-4187aa465076.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](f3a8aade-e833-4bf1-a708-07b0712354ae.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](f701d818-ba4b-4926-9fde-21afbca94d44.md) · *ft*
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](fa5fc2f1-0c75-4677-ad62-f49d9c4eac54.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](fda27465-4274-4578-a7b2-d0763b49cb97.md) · *ft*
+- [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](fe659f2f-290f-43b4-b50f-2827a803e5f7.md) · *ft*
 - [The south-east Asian country at the sharp end of the energy crisis](09ef1a28-36a0-49d9-8428-4c79218eb277.md) · *markets*
 - [US and Iran agree to two-week ceasefire talks](a7aaaf9c-6a19-45a9-8644-0de41c284f9e.md) · *markets*
 - [The dystopian fantasy of uselessness](28dfa485-3c88-4963-82f8-5530a72792fe.md) · *technology*
 - [Seven ways to invigorate the white shirt](80ec593e-5acd-417d-a096-beaa1e527bb2.md) · *ft*
+- [London Borough Yards development handed to lender amid struggle to find tenants](97e1f8fb-134d-4717-80fd-3c3ae80268f5.md) · *ft*
 - [Will the Iran war derail the energy transition?](1ede9e81-6d4d-49cc-95f7-b733776ff9ae.md) · *markets*
 - [Hot property: five homes for sale in Pembrokeshire, Wales](542581b3-c623-4e74-8b7b-8cb4a51e35c9.md) · *ft*
+- [The hangover from Britain’s student housing boom](f4ccfb64-e627-4fac-946a-bbf871534faa.md) · *ft*
 - [Still seeking the perfect white shirt? Better go bespoke](51c42833-12a6-4fbe-a6ea-80d21a71c330.md) · *ft*
+- [Does Gen Z fear ‘boomer’ art?](74d23961-2d4d-40c1-9ef2-129b2f4aa324.md) · *ft*
 - [How private equity became hooked on second-hand deals](d1343e8c-2515-4749-9125-c00e938e76f0.md) · *markets*
+- [How can we protect my mother’s estate after she passes away?](efe4f65c-e459-4ad9-ae32-80092eee73b1.md) · *ft*
 - [Freedom itself is at stake in Hungary](eecc0afe-3042-403e-8844-a9898eca7cf3.md) · *martin-wolf*
 - [US carmakers accuse EU of blocking supersized pick-up trucks from roads](3eb796fd-bcdb-4a9f-89b7-f7d5e692a3cd.md) · *ft*
+- [The Mexican cartel stronghold preparing to host the World Cup](08c592a1-ff0d-4708-8b56-1835db27d760.md) · *ft*
 - [Perplexity monthly revenue jumps 50% in pivot from search to AI agents](e9c28d31-a962-4684-8b58-c9e6bc68401f.md) · *technology*
+- [Eramet’s top shareholder weighs exit as €500mn capital raise looms](88c126ff-1a9a-4f8a-8585-a1c63860b1ae.md) · *ft*
 - [Postcard from Assisi: my meeting with a saint](5d1e7afb-ae4a-43ef-80db-0cb52f3cdc8a.md) · *ft*
 - [Turkey’s gold sales deepen bullion slump](6c931469-495c-4860-a455-4888af072f58.md) · *markets*
 - [Recipe: the absolutely best ways to cook new potatoes](cbcc00f3-f7fd-42eb-a894-adc1e1202cf0.md) · *ft*
 - [Long Covid projected to cost OECD economies up to $135bn a year](de4463af-093e-43e2-a928-c41429bccde8.md) · *ft*
 - [Private equity’s secondaries magic](6b3b61a9-7df0-4880-8a0b-9be22aa6931e.md) · *markets*
+- [Transcript: US and Iran agree to two-week ceasefire talks](bbb8d664-709a-45ea-9250-cbcc2da2cfe0.md) · *ft*
 - [US and Iran agree 2-week ceasefire that will open Strait of Hormuz](d8e9e0e9-9417-47ad-a915-ba08049d643f.md) · *markets*
 - [The ECB is stirring memories of 2011 — not all of them good](fcf4c246-8533-4cb3-bbc6-07f47280aaeb.md) · *markets*
 - [The question over Trump’s ‘historic’ refinery deal: $300bn or $40mn?](f217467c-e113-4aa2-ac5e-7046a1dc9be0.md) · *markets*
 - [Half a century of sovereign debt blow-ups](d7961cd2-8560-479a-bea3-e915e2494f3d.md) · *alphaville*
+- [Rutte’s ‘Daddy’ strategy under strain as Nato head meets Trump](b7a69253-13e5-44f0-9537-c30220d5cc40.md) · *martin-wolf*
 - [FTAV’s further reading](9f77d10d-8939-4be6-a538-42ef0dddc2ad.md) · *alphaville*
 - [Earnings expectations are too high](b5fdb918-55ca-4558-b59f-3f7155882f68.md) · *unhedged*
 - [Shell’s oil traders get earnings boost from Iran war](1dbb1f12-6e95-4c6f-b706-beb6ba1de300.md) · *markets*
+- [CK Hutchison takes Maersk to arbitration over Panama port](08b456db-7dfc-415d-a8b8-6e57d0c978e7.md) · *ft*
 - [Iran conflict has deepened UK political instability](e9ba58a9-fbba-46a4-8831-0b12845fde8a.md) · *ft*
+- [UK house prices fall in March as uncertainty over Middle East war weighs on demand](f0e82f87-4c3e-4237-94da-a1722df2a6c0.md) · *ft*
 - [European bonds surge as traders trim bets on interest rate rises](d95b2a55-9441-4d68-80e3-1dee0ead31c8.md) · *markets*
+- [Armageddon is off . . . for now](1843ae37-68d3-4b88-861b-dd4840771e40.md) · *ft*
 - [Toyota keeps hydrogen as a hedge](c3c2795b-806a-4de3-af97-bde0af183e15.md) · *lex*
 - [‘There are no winners’: US and Iran enter into fragile truce](5124ffca-9777-4886-b191-9c9f0919076d.md) · *ft*
+- [Five Belgian minimalist designers to know](6f4714b9-ba7c-464b-98fe-f4aae6fc59de.md) · *ft*
 - [Hedge funds suffered worst losses since Covid in Iran war turmoil](51e01d79-9d61-4de0-bb75-1b598f47f317.md) · *markets*
 - [European repo is absolutely massive](990a8388-07e3-464a-b52f-b6104618ca56.md) · *alphaville*
 - [Delta to cut routes and raise charges to counter $2bn jet fuel hit](6777b1d7-b3b8-4c1e-b61b-33e7ecc28031.md) · *ft*
@@ -93,6 +149,7 @@
 - [Extreme weather is already costing global businesses](114db5d3-4c48-45e1-8772-b61dac45d0f4.md) · *markets*
 - [Exxon warns of $6.5bn hit from Iran war as hedging timing masks gains](f1c0b0d4-7769-45b4-95b5-870fa9752a76.md) · *markets*
 - [Ian Cheshire named new Ofcom chair](4a164304-ebdd-4584-87a3-f4a5becca596.md) · *ft*
+- [The madness of the Madman Theory](ac08bd92-0a1f-46cb-a162-c5fcf772a0ac.md) · *ft*
 - [Bridge: Speculative false-card at trick 1 gives declarer chance to go wrong](ccd9ff83-5eba-4704-b1dc-0042f63f92f3.md) · *ft*
 - [Saudi Arabia’s key east-west oil pipeline hit as Middle East energy attacks continue](115eb832-9a62-424f-a893-57156ce8abf7.md) · *markets*
 - [Israel vows to continue war on Hizbollah despite Iran ceasefire](b3b4dd3f-45e6-4a25-85cd-84b2ec9c62b1.md) · *ft*
@@ -108,6 +165,7 @@
 - [Meta releases first AI model since Zuckerberg’s spending spree](0efb912a-8bac-4655-ad6c-7c27d4ebbf50.md) · *technology*
 - [Why the ‘SaaSpocalypse’ doomsayers are wrong](6fb3105e-d661-4c02-99f2-8f5b14048107.md) · *technology*
 - [The UK needs to make choices on tech strategy](857cc88f-10f9-48ea-ae4b-7ea10876c87e.md) · *technology*
+- [Samuel Alito and the making of a conservative court](8db1821e-9292-4bf0-9f56-458412744c4a.md) · *ft*
 - [Haircut for UK taxpayers after lenders take control of struggling broadband provider](cad2c772-1268-4858-8f95-f9f626d2b107.md) · *ft*
 - [Our quest not to solve bitcoin’s great mystery](94bb72e4-4282-4544-8c42-da7eebb8a938.md) · *alphaville*
 - [JD Vance to lead US talks with Iran as Israeli strikes imperil ceasefire](d43ae1d7-4df4-465c-afe1-418b168e3ae8.md) · *markets*
@@ -124,3 +182,4 @@
 - [Sheinbaum proposes fracking plan as Mexico seeks to curb its reliance on US gas](c89bf731-0f5f-4311-94ab-554cfa0083f5.md) · *markets*
 - [Ditch ‘alarming’ risk warnings to spur UK retail investment, fund managers told](3778982e-e037-4031-8bb1-53369d5a4e61.md) · *markets*
 - [Donald Trump’s ceasefire fails to heal Maga split over Iran war](427187eb-f905-4e1d-bab3-a47decfd73ec.md) · *ft*
+- [Will Donald Trump stick with his Iran truce?](e6883be4-a756-4c0b-b9f9-ac28554ad42f.md) · *ft*

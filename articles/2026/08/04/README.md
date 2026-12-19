@@ -1,31 +1,50 @@
 # 2026-08-04
 
-31 articles · [August 2026](../README.md)
+50 articles · [August 2026](../README.md)
 
+- [Letter: The dangerous trend around peptide drug use](5e22839a-c365-47ba-ab8f-354c35113d44.md) · *ft*
+- [Letter: US Democrats must be judged on their own merits](6f2e55dc-658d-48b4-ab75-c5fb99dec89f.md) · *ft*
+- [Letter: Stark warning from the environment committee chair](643c29d7-c77a-4e8f-990b-54e1239616eb.md) · *ft*
 - [South Korea’s president wanted a hot stock market. He got more than he bargained for](2682798b-580d-4ab6-872e-72acac8a861b.md) · *markets*
 - [Scott Bessent’s yen intervention signals new era of US ‘currency activism’](1be83506-b897-4c26-97cc-445d7354ee6f.md) · *markets*
 - [America’s puzzling yen intervention](4a237f91-035a-40e4-a05b-8c15e1de3afd.md) · *markets*
+- [How to end the cycle of mistrust between the Treasury and everybody else](498713a3-dbef-46f7-978e-c2d3b748f0ac.md) · *ft*
 - [Russia expands shadow LNG fleet to beat EU crackdown](cebc2dfc-1b9e-4119-b1e0-b9b514550d23.md) · *markets*
+- [Monsters of God review — an extraordinary tale of reptile smuggling from the director of Tiger King](086eaaac-5e04-4a60-9ef7-49219635fde7.md) · *ft*
+- [‘Arrogance kills’: Novo chief injects risk-taking into Ozempic maker](d44d9139-c6ac-41de-851d-ab30b6085ce2.md) · *ft*
+- [‘Cursed island’: the $100bn luxury development hosting tech nomads and scammers](b3a35855-9430-4761-8a45-114b33e12e4a.md) · *ft*
 - [Offshore firm Mourant sells stake in private equity rush for legal deals](98458d3a-8cba-47db-a178-e5319813f4f8.md) · *markets*
 - [Inside Google’s $200bn Wall Street finance machine for Anthropic](549f2e23-5aa2-49c7-9ea6-a9784ab7087c.md) · *markets*
+- [Transcript: America’s puzzling yen intervention](51707410-6d24-490e-840b-7067a83624ab.md) · *ft*
 - [Spanish stocks offer a sunny escape for tech-weary investors](90a0828c-1074-4609-b378-bfd410b7ec19.md) · *markets*
+- [The king who outfoxed Pedro Sánchez](b2440aa5-be3e-40ae-ad2d-ad5893de79d3.md) · *ft*
 - [HSBC resumes share buybacks as quarterly profits soar to $10.1bn](0da95788-cde6-4e1a-af89-1faced91178e.md) · *markets*
 - [Yen intervention = US self-preservation](04b34467-dab0-4646-97dc-8c3d3e44e5e2.md) · *unhedged*
 - [FTAV’s further reading](41ecd9e9-26d3-49a4-8c88-39a187ea697d.md) · *alphaville*
 - [Toyota plans $6.3bn buyback as weak yen boosts outlook](8a703d1e-99d4-4a04-a08a-761489d33da3.md) · *markets*
 - [BP to sell $4bn US biogas business as profits more than double](fa298199-b824-4ca9-a3a0-440eb320ac61.md) · *markets*
+- [Segro accepts £14bn takeover offer from US rival Prologis](1d8ac0ff-8ff0-44fd-bd92-5fd18983f31e.md) · *ft*
 - [Ukrainian drones hit Wildberries warehouses in overnight strikes](4d9d5f1a-df3e-490e-9567-f7f7f968f3a4.md) · *technology*
 - [India seeks to widen tax exemptions to woo investors such as Apple](2906dfd6-ff5b-4f80-b575-661930ea9695.md) · *technology*
 - [Tax consumption, not income or AI](78756a27-817e-450d-9bab-33214efbd804.md) · *technology*
+- [11 art shows off the beaten track](94fe0943-e309-47ac-8d78-2aedf41ea846.md) · *ft*
 - [The Democrats’ civil war over Israel is getting worse](07aed955-d8c7-4ba4-b7b0-14e996bb9bc8.md) · *technology*
 - [OpenAI hits back at Apple over ‘oddly personal’ trade secrets fight](7da4af42-178d-431a-91db-7e82eecc98dd.md) · *technology*
 - [Apollo misses out on big asset sales that have boosted rivals](b1f9689d-a31e-4b6e-8a13-38e7caf7d92d.md) · *markets*
+- [Petal album review — Ariana Grande turns ‘unfiltered rage’ into seductive pop](d72c3e08-eb42-4d6f-b3f1-ca01ec759cf6.md) · *ft*
+- [Great Granny Webster — Caroline Blackwood’s twisted, aristocratic fairy tale](a9895756-ed05-4dd1-9861-68b9a5f6b777.md) · *ft*
 - [Japan’s fusion industry seeks state backing amid Middle East energy strain](981becc2-8d7d-428a-93d3-405fc44e3ca5.md) · *markets*
 - [Spotify profits hit by heavy spending as fears build over streaming growth](cc0873c7-28cf-4b0b-9bf6-1d303ff8c262.md) · *technology*
 - [US stocks jump after Bessent says deal to reopen Hormuz is imminent](1ed68c71-e1e8-4ae5-a965-5380cbdeaa22.md) · *markets*
+- [South African court hears challenge to land seizure law opposed by US](30d55ac8-d363-42e6-a711-016aa83ced80.md) · *ft*
 - [Developing countries have ‘less to fear’ from AI than rich nations](33c20c4e-6a25-42da-9f1e-6664c8388957.md) · *technology*
+- [Todd Blanche secures key Republican support to clear way for A-G confirmation](07ba66d4-ceaf-497d-8bb2-19df27853a26.md) · *ft*
+- [Polymarket in fundraising talks at valuation of more than $20bn](c5518bbb-7943-4a95-8f73-963ec4dde188.md) · *ft*
 - [Japan LLC trading update](7ff5dd5c-dc45-4db3-ab75-8ab1c844f7be.md) · *alphaville*
+- [Donald Trump’s ex-lawyer poised to become attorney-general after ‘slush fund’ U-turn](4bfbce82-52ae-425f-8c11-57b2b30f2de7.md) · *ft*
+- [MFS administrators sue Barclays after accounts access frozen](f7fb388d-5826-409a-8dd6-43e828da6ba1.md) · *ft*
 - [Wall Street’s insurance takeover presents circular risks and rewards](ac4b294d-36db-4e6d-aafe-663ce20cb658.md) · *markets*
+- [US labour market stable in June](affbeefd-b94b-4707-b9af-3e12db6665d0.md) · *ft*
 - [Palantir rides high on greed and fear — but mostly fear](6183a03c-4766-43e7-9392-cacd9a6545f8.md) · *lex*
 - [An overdue show of EU solidarity with Spain](e8f58a9c-0166-4a81-b970-b070d3dbc122.md) · *ft-view*
 - [US diesel prices overtake Biden-era average in blow to Trump](8d421d44-862d-4942-99ae-568bad4900c2.md) · *markets*

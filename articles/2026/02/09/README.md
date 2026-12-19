@@ -1,6 +1,6 @@
 # 2026-02-09
 
-121 articles · [February 2026](../README.md)
+136 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,289](14489fd3-4bf5-4860-b39c-3fdbdb8b065d.md) · *ft*
 - [UK universities told to step up defences against intimidation by China](888a441e-4969-4a68-8af6-873d04a4439b.md) · *ft*
@@ -16,12 +16,15 @@
 - [Letter: Colombia’s guerrilla violence: from bad to worse](9f7c0f55-c765-47d5-b0cc-9871afa07eb7.md) · *ft*
 - [Letter: China plays long game in the currency wars](3de7ce67-043d-411f-9ac8-eba8a31963bc.md) · *ft*
 - [‘They want their pound of flesh’: bank bosses push strict return-to-office mandates](f1f95f01-bd05-4a92-9222-4ddd3d356bb1.md) · *ft*
+- [Thai conservatives’ first election win this century buoys markets](bfbdc074-1041-43a4-98ae-e1096f2c7d21.md) · *ft*
 - [Business school alumni survey verdict: good but could do better](7f7c30cc-795e-4f16-b78e-a801ae6a322e.md) · *ft*
 - [Pressure mounts on Starmer even as top aide resigns](e9286273-d056-4621-8228-66f9d77ffb99.md) · *markets*
+- [Small Prophets — Mackenzie Crook’s new BBC series is unexpected and very charming](40a6cffa-de04-4aef-a1a1-8db3787485cd.md) · *ft*
 - [‘It feels like a betrayal.’ Germany’s painful estrangement from the US](ef3c7456-93e9-4245-b435-91bf216c423a.md) · *ft*
 - [The CVC conundrum: fund investors love it, public markets don’t](ec537774-f51d-4001-aaf2-850a8e9ffde5.md) · *markets*
 - [The best roses for romance and resilience](40118170-5574-4cf1-afa0-d5b15dbbed01.md) · *ft*
 - [Millions of women in England limited to one round of IVF on NHS](cd560417-8e6b-40fc-b23c-e305fe9fb753.md) · *ft*
+- [Why General Motors is making a ‘risky’ bet on an unproven battery technology](178c1115-05ab-45ef-b18f-7dc3869db3ff.md) · *ft*
 - [A panoply of intriguing new crime novels that do not disappoint](655a4c36-a4e3-4468-8a8f-c170e287af7e.md) · *ft*
 - [Japan LLC has been trading its way out of a fiscal hole](f7d3f20c-b303-4f6c-b4a0-8ee8906ae155.md) · *alphaville*
 - [FT correspondents and writers’ top romantic spots in their cities](86d6673f-829e-432b-bed1-82241e28b200.md) · *ft*
@@ -30,11 +33,14 @@
 - [US embassy in London denies visas to executives over minor offences](a38dd4ce-08ce-48d8-b112-47167e4a703c.md) · *ft*
 - [Novo Nordisk faces more gloom from price cuts in crowded anti-obesity drugs market](15c687db-610a-48d6-bd8e-7049c4a77603.md) · *ft*
 - [Me and my wardrobe – take a tour of four fabulous fashion closets](c344a2f6-220e-4391-bc8a-46c3d87e4344.md) · *ft*
+- [WPP to overhaul creative agency structure in strategic rethink](5f495338-591d-4fdf-88a4-5186b82084e7.md) · *ft*
 - [Bash All Day, Buy All Night](b081357c-abc9-4c7a-87e1-8353504f6939.md) · *markets*
 - [European alternatives to Visa and Mastercard ‘urgently’ needed, says banking chief](fcc215bb-b7b8-4a62-87ed-03f603eb3d14.md) · *markets*
 - [Brussels to revive campaign for bank deposit guarantee scheme](36d0bdd9-9cd8-4bf6-a194-27d00a639e59.md) · *ft*
 - [UK’s FCA plans to publish all trading data for London-listed shares](5ba78af4-d722-442d-8a21-7220821327b6.md) · *markets*
+- [‘Devastated and exhausted’: Washington Post looks to life after Will Lewis](200249cf-1aaa-4852-bb59-7e816f8e83ef.md) · *ft*
 - [Transcript: Pressure mounts on Starmer even as top aide resigns](f1fd206b-3525-4f88-acba-71767f640dab.md) · *ft*
+- [EU failing to implement economic fixes as single market withers](28c07495-d4af-4179-9b44-184a40a144ee.md) · *ft*
 - [The fund giant selling the dollar](43311bb2-8417-468c-9ee7-60b7c47615ff.md) · *markets*
 - [Chinese companies overtake US in Singapore investment](f5b2d154-ab8c-40f2-a148-e0022b1d5349.md) · *technology*
 - [A chilly January in the job market](2f66d963-f6bf-4af6-8e63-518f2d7bd3d9.md) · *unhedged*
@@ -64,9 +70,12 @@
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](0b59cf3a-4ff3-493b-b164-7e8fe69d0b6f.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](14dac9a9-6398-47eb-b47f-c1807ae6d752.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](173fc5fd-b8c0-4855-97b0-ddc6f13c5f47.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](18663e16-dcd5-4716-8f20-8b9a1cc455b8.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](27679a55-d22b-42a6-a28d-55e371b46029.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](27ba27b5-295a-40bd-ad72-aaeb9ca73186.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](310afcd0-6ec6-48ee-b39a-cf3783484d0d.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](343c2231-0f40-46de-aa01-025d81a7936d.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](39773cd8-57ca-4057-af10-01a22b3e33a4.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](3afa4262-a4d3-4666-a617-2458101f2ad2.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](43339163-9443-4995-9eda-7a9ecca31982.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](43d15c34-4a18-4170-8baa-3d9bcdea82fe.md) · *ft*
@@ -74,16 +83,20 @@
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](4a436be8-4faf-4504-9391-4e233332ddc2.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](5b0e4aa9-bb44-4b1d-9977-cdba5f16903d.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](66471655-d6f9-409c-99f3-4339aae9f114.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](717add0a-78f4-4efb-8a66-20368f563d6d.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](71ca1ce5-378f-4228-bad1-c0e041e57bfd.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](740a9238-7712-4789-932d-3ef8f0b32925.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](752b275a-101f-4d0c-9502-6af6b0e467bc.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](7d880571-d6ea-4244-b0ab-d5417fc9ba27.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](90a38ecc-cab1-4f42-a4bc-50906709cbf9.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](93132b62-78a5-436a-8203-deebc8afb273.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](a48ba3bd-efa0-4500-b3f6-26d9056578d3.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](af585a47-e3e9-487e-bb24-9821dd78cebe.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](b934bb69-f28e-4836-94fe-cba4ff0a9f59.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](bb6ca5fd-dc43-44e6-8a2a-10834ce8c6b6.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](bd9dc88d-7614-4645-ae40-97bfd3a62696.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](c2a8b510-23c0-49c9-9a4b-31bedd266d0c.md) · *ft*
+- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](d0cbcc49-e4e0-48ed-ab06-e71b36174915.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](e3a8dc48-4e10-4b65-9389-1fb259c90b07.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](e7e0c43a-0996-478e-96dd-d7472b414bdf.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](f0b0db67-5f41-449d-8768-4552a2f92437.md) · *ft*
@@ -101,6 +114,7 @@
 - [Warner streaming boss defends HBO Max UK launch ahead of Netflix takeover](5e37f425-5559-4ec5-a31e-0e1a5fc75581.md) · *technology*
 - [Here comes the great American bitcoin-mining-to-AI pivot](8bfdb09a-fbef-47fb-9b2f-ebc8949846e6.md) · *alphaville*
 - [Alphabet lines up 100-year sterling bond sale](3260bc45-e09e-45a7-ae30-e55effbaf29b.md) · *markets*
+- [Where Baghdad’s moneyed elite like to hang out](aa7c5d33-d97b-45be-a611-c350671f5629.md) · *ft*
 - [Cuba runs out of jet fuel as Donald Trump squeezes oil supplies](d27d5dbb-2bf0-4cef-904c-d0a1496f3c4b.md) · *markets*
 - [Premature access to Reeves’ fiscal statements more extensive than thought, review says](f95c8b97-177c-477f-bb62-ba9a65e162cd.md) · *ft*
 - [Keir Starmer’s inconvenient truth](2e804ab3-6548-4658-8cbb-6a80f607f31a.md) · *ft*
@@ -116,6 +130,7 @@
 - [Japan’s election paves the way for faster tightening](298574e4-707d-4ec3-b48e-d349c9d008ad.md) · *markets*
 - [Misconduct in public office: the offence that rarely ensnares politicians](a9cf0359-2bb5-45e0-a6ae-53b2ce521b9a.md) · *ft*
 - [Starmer stumbles on as rivals balk at killer blow](26151c0e-5eec-4a1c-b651-a19d427588ac.md) · *ft*
+- [Wuthering Heights film review — Emily Brontë as arthouse Carry On, but that’s not the biggest shock](21fd06be-9802-4880-83bd-f6fd3d07361c.md) · *ft*
 - [Starmer defies call to quit as UK prime minister](4f7091c2-4f27-49b3-a25e-9735b2f6e5da.md) · *ft*
 - [FirstFT: Howard Lutnick under pressure to resign](35a2e600-142c-4690-a720-df76178390d6.md) · *ft*
 - [US lawmakers call on Howard Lutnick to step down over ties to Epstein](2264d32b-1cbf-4e4e-b21a-6b8c92088df2.md) · *ft*

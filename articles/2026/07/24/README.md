@@ -1,8 +1,11 @@
 # 2026-07-24
 
-38 articles · [July 2026](../README.md)
+60 articles · [July 2026](../README.md)
 
 - [Meta faces higher borrowing costs in latest $12bn data centre financing](822628c5-4f9c-47db-bd27-f3ad7f841700.md) · *markets*
+- [OpenAI loses control of rogue model](bf551392-2817-44c3-8588-b3b7d900ad33.md) · *ft*
+- [Letter: Claims that gas costs less reveal short memories](8ce38c99-d2ac-4f47-9637-0eeb9a61e9f1.md) · *ft*
+- [HSBC sells Singapore insurance business to Allianz for $2.1bn](1bd022f7-1c96-49a1-addb-1128c2975515.md) · *ft*
 - [Is AI killing critical thinking in the classroom?](decf11c3-d217-4c91-a238-0c67f419336c.md) · *technology*
 - [Universities should arm students with AI ‘eval’ powers](ac15aa4a-960f-4957-90c6-ff1b4a390fa4.md) · *technology*
 - [Universities drop AI detection tools over fears about accuracy](49304b1e-8a9d-4fb6-bc4d-37dd3430bb98.md) · *technology*
@@ -11,32 +14,51 @@
 - [AI labs begin to muscle in on $6tn education market](e23e8b1c-693b-48b5-85b3-5852ebf70b02.md) · *technology*
 - [Concerns rise as volume of research soars and quality drops](52e688a0-c6c1-4161-9878-1fab12c5e806.md) · *technology*
 - [South Korea’s cash-rich winners of AI boom go on US buying spree](8ebab4c1-f36a-455e-a3d1-b36247296669.md) · *technology*
+- [Is China catching up with the US in AI? With Kyle Chan](9f7dd683-958a-4944-8b86-ea716c6a2524.md) · *ft*
 - [Oil hits $100 and drives global bond sell-off](f483fa0d-d368-433c-a5b0-40d820766c1a.md) · *markets*
+- [British cuisine – an odyssey from stodge to scrumptious](89b9fec0-f726-4481-a1fe-a1c0d8efd6d5.md) · *ft*
+- [The field marshal’s gambit](4b680401-648e-48ea-a52b-ad7a76370872.md) · *ft*
 - [The race to collect every book ever written](e6d1b811-8540-4436-b915-092e7c5b5636.md) · *technology*
 - [Fund firms deploy ETF ‘spaghetti cannon’ in hunt for next hot trade](efec9ae0-09e4-4546-8a31-07ba84c1db1a.md) · *markets*
 - [Investor demand holds up for environmental funds by another name](901761c9-78bd-455b-9f50-1870db95b3c4.md) · *markets*
+- [What to expect from Tate’s new director Jessica Morgan](e14a9dd4-4839-4d35-829c-b15b8ba87ff8.md) · *ft*
 - [Welcome to the era of financial candyfloss](7bcf8215-fd76-4620-bdc3-8c1b0ea13bba.md) · *gillian-tett*
+- [When will Andy Burnham tackle the ‘cost of working’ crisis?](39100ba0-e9d5-4fb8-bd94-ec07860b52f8.md) · *ft*
 - [Russian online retailer Wildberries becomes target for Ukraine’s drones](5c9ae967-8e85-470f-974b-43667cc6f1c1.md) · *technology*
+- [Burnham the builder: can British housebuilders deliver his ambition?](52961fa7-6d9d-46b8-a627-9335964bf7ac.md) · *ft*
 - [Air taxis are nearing route to economic viability](92912dd1-4540-47f8-ba47-937b9e12f216.md) · *lex*
+- [Senior City of London Police officer urges Burnham to be ‘loud’ on fraud](f0f7793b-fbf6-45fe-b6cb-2abe409b359a.md) · *ft*
 - [BNP Paribas shows there is life beyond Mars](c92e3acf-f8e9-40cd-b328-3b230bbab734.md) · *lex*
 - [Blackstone’s Stephen Schwarzman: ‘Our stock is on sale’](8bf64e52-3e00-4305-8c1d-afd7e5591055.md) · *markets*
+- [Transcript: Is China catching up with the US in AI? With Kyle Chan](672a64b0-e1fe-4da3-bb48-7ed3f0092cff.md) · *ft*
 - [How much does Wetherspoons make from its gambling machines? UPDATED](3914d25d-b509-4859-9040-6539cea6da7b.md) · *alphaville*
+- [Ireland pushes for breakthrough on EU capital markets reform](9d98ddb1-edfc-4df9-a6e8-e0b12845dd29.md) · *ft*
 - [FTAV’s further reading](6023ca1b-8a8c-488f-b604-71341c3de803.md) · *alphaville*
 - [In the rates drama, oil is a minor character](061970ae-6e01-43cd-aaf7-1a728d04d09b.md) · *unhedged*
 - [Wise’s US bank licence bid rejected over compliance ‘deficiencies’](fe213675-b988-4121-9723-96d433d524d8.md) · *markets*
 - [Hong Kong stock exchange relaxes listing rules to compete with US rivals](886d5a1b-f195-4966-9cc3-364ee09a1343.md) · *equities*
 - [FTAV’s Friday charts quiz](fe25333d-9b0f-4b8b-8f04-96778f63482f.md) · *alphaville*
+- [Word Circle Number 119](d31f8746-095f-4c55-9395-cb1b0bbbc5fc.md) · *ft*
+- [Giacometti’s fragile figures mingle with the gods at the Met](c3b7418c-03f4-4888-9f1c-57e7a6bd3e24.md) · *ft*
 - [Renewable jet fuel producer Neste swings to profit after Iran war sends prices soaring](718ec1f0-5e05-48b7-9c99-ab28b6f9b055.md) · *markets*
 - [South East Water secures £200mn liquidity boost](21d95258-2734-4a8a-91f7-6bbd02d21385.md) · *markets*
+- [FT Weekend Quiz solutions](79509d06-d091-45e0-a83f-28fbfb715e0b.md) · *ft*
 - [BP nears deal to sell solar business Lightsource to Kuwait-backed group](b49cffde-6610-4b20-b1fa-da1cdbca9d5c.md) · *markets*
+- [Europe wins and Brazil loses in Trump tariff overhaul](2ba28daf-2ceb-44bb-9330-7ec070fb2a80.md) · *ft*
 - [Trump’s trade war shifts from shakedown to lock-in](38341bcb-0c45-432a-bd04-fa0b9f2b790a.md) · *technology*
 - [Has the market lost its mind over AI? You asked, we answered](07e7e839-6d7c-4da3-a207-de5bbfb67746.md) · *equities*
 - [In praise of the free flow of human ingenuity](1dcd935a-45ce-42ba-a6b0-6994eae1cb86.md) · *ft-view*
 - [Zooming in on UK growth](3db2e890-a9e9-42f4-9c9c-0f5ecf7ac621.md) · *alphaville*
 - [Carmakers are the rare example of tariffs as the least bad option](a39adcc1-44fb-40e0-92b9-30d769f8e4ca.md) · *lex*
+- [Malory Towers sends children joyfully back to school — and 1947](684ede18-c4d9-4e8e-9406-e6195ef7f23c.md) · *ft*
 - [Yang Zhilin, the rock star founder behind China’s Moonshot AI](4730ad91-66aa-477c-9246-6d946afb0c8c.md) · *technology*
 - [Nvidia and Palantir urge US not to ban ‘open’ AI models after China scare](3203fc9a-2321-44f8-8093-b7e16c8fc6d7.md) · *technology*
 - [Ship insurers restrict war coverage for Saudi Arabian cargoes in Red Sea](52aa89e9-f014-498e-8415-2c435a1c858d.md) · *markets*
+- [Future hawks](6c4aff69-197d-4d0d-9afa-83960d143f10.md) · *ft*
+- [The return of monetarism](6633c407-46dc-4c33-9c66-f912b9f9f5dc.md) · *ft*
 - [Donald Trump threatens new EU tariffs in retaliation for fines on US tech groups](9b819dfc-8248-4aa5-b670-3a14d05f252e.md) · *technology*
+- [China investigates former securities regulator Fang Xinghai](4d8139b2-8ea2-468b-a674-5f6a90a84182.md) · *ft*
 - [Waymo explores split with Uber as robotaxi tensions deepen](9dcb5d72-13aa-4f9c-ac6d-e022860df5ea.md) · *technology*
 - [US tech groups cut 140,000 jobs despite AI spending boom](96a33881-27fd-42cf-8cff-4cbc87fc835f.md) · *technology*
+- [FT Crossword: Number 18,435](e47a06bd-ffa1-48be-a5e8-e45161eff4bb.md) · *ft*
+- [FT Crossword: Polymath number 1,397](10267d36-c6a2-4d5e-b9c0-d7b2953462e4.md) · *ft*

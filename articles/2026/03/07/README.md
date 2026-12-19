@@ -1,10 +1,11 @@
 # 2026-03-07
 
-96 articles · [March 2026](../README.md)
+105 articles · [March 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,377](c2c88d85-4838-4dcd-9fed-4f19c37561cf.md) · *ft*
 - [FT Crossword: Number 18,312](481da10c-bd62-49e7-a0cd-32b0c108e3aa.md) · *ft*
 - [US draws up strict new AI guidelines amid Anthropic clash](d8c2969f-2812-44d2-8860-3059fb770bdb.md) · *technology*
+- [Letter: Alas for my talking tweeds](1454e1ba-0ac3-499d-b9da-682ce8bee700.md) · *ft*
 - [Letter: Google Maps review that was a bit close to home](9bf97e45-c1ab-4465-98d8-275cc7735fa8.md) · *ft*
 - [Letter: Behind the enduring appeal of the Emin bed](cecf89d9-32cd-40d5-a489-bffa0519854a.md) · *ft*
 - [Letter: ‘Turandot’ in Toronto? I’d wrap up warmer](4e6c4d91-1b67-4b69-8347-2ad77ba2c3d7.md) · *ft*
@@ -17,6 +18,7 @@
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](15446816-64bf-4b88-918c-0e88a366f6a8.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](2215f8b3-2ded-42e1-bab3-056b89f2a245.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](242f0ac0-e864-4f51-8ef1-b704bee72091.md) · *ft*
+- [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](29252835-2f14-44c3-85cc-ea8030fb2d77.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](2b6da28b-5070-43c3-a4c6-8c33db2e5bba.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](3419ed6f-ed96-4d9d-b9ca-347c55f33b4a.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](3735e8c3-b675-4550-bb5d-8a91cd567428.md) · *ft*
@@ -37,6 +39,8 @@
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](98654e10-8633-4aef-964e-e2f87e3a6146.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](9a3dcfeb-168a-4bb9-93df-025e3551d7ef.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](9bbf4041-3f21-4878-8665-f065a6d421c1.md) · *ft*
+- [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](9cd99625-56fc-49f8-9bd0-fbcb093cd26d.md) · *ft*
+- [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](9d2ef61a-848d-4bb6-9de9-3a2b508c4022.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](a4be7353-de10-478a-8340-675176d72633.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](b1ac85e6-4d1f-4d42-b2e2-b9cc5f8b8def.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](b3f617af-2749-437a-886c-ab8e49b8e508.md) · *ft*
@@ -44,10 +48,12 @@
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](b5c484c0-051f-4115-bfb6-5216201cd56a.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](bbd79c63-8131-4b20-9d2d-708bc8acea38.md) · *markets*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](be696d4d-fde2-42ac-b80c-339d46ebc152.md) · *ft*
+- [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](c54b1575-b3c9-48dd-b5f5-fa7d20c26f50.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](c953e4ae-eeaf-472a-a07c-ce07f482be2f.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](cd4c3765-fe15-4967-9cf8-5b086369df1f.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](ce10759f-3266-4cfa-bd3e-604dd1d7bfb7.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](cfc5fecb-0cb9-4d47-aac3-42cd677c74e7.md) · *ft*
+- [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](d3f3bf83-5682-4f7d-b176-1f8d36afe0f2.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](d74b6d67-eb8e-48e8-b2de-decc6b50f2fe.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](da73f43c-a5ee-4fe0-93a6-43e1435ea9a9.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](dc293e88-5ec8-4199-a8fb-0585b5c5a53e.md) · *ft*
@@ -56,8 +62,10 @@
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](e14836d7-2960-4d1c-b336-00ee6222ad59.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](e63d9f88-80e0-4d9c-9825-f91029d6984b.md) · *ft*
 - [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](ee0def31-7b43-4fb6-8a19-7b73eb13ccc1.md) · *ft*
+- [Middle East war day 8 as it happened: Trump criticises Starmer over UK reluctance to support Iran attacks](f2cf9d08-b497-4c89-9d0e-9e3a321dbc5a.md) · *ft*
 - [Google gives CEO Sundar Pichai new pay deal worth up to $692mn](1d3fa4f9-ec94-49ff-b22f-bd69b92be8ce.md) · *technology*
 - [Transcript: Trump’s ‘war of whim’ in Iran](4cba6497-4a17-45ae-b3da-fe9303a56fa7.md) · *ft*
+- [The last of Hong Kong’s colonial-era trainee schemes](2e97785b-f9c7-4b22-bb4a-42a586c0a572.md) · *ft*
 - [Tamsin Johnson: the interior designer mixing European history with quirky Aussie cool](1fac0666-3f39-4a29-a6ef-2847bcd63f10.md) · *ft*
 - [Three escapes for sun and sea](b410ef2f-4434-4f75-bde7-24ae2c85c665.md) · *ft*
 - [Ministers could ban relatives of overseas students on some courses, adviser warns](3ef0e3d2-fc2a-4f80-b97e-72ebb8bcd7f8.md) · *ft*
@@ -73,6 +81,7 @@
 - [Why we should embrace human complexity](db82a0f6-c45d-4fe6-91b6-999cbd5a83ce.md) · *ft*
 - [Are attention spans really shrinking?](fd6e3f32-1158-4656-86cb-c1f148b547cf.md) · *technology*
 - [Water, Japanese paper and a vacuum cleaner — the secrets of restoring Michelangelo’s Last Judgment](7e37574d-1c95-4fa5-8f32-b5e7d34b9be8.md) · *ft*
+- [The real-world paths to hell](6c96e089-bdd0-4afe-aea0-8bb1c6cb8bda.md) · *ft*
 - [Dan Duckhorn, winemaker, 1938-2026](23125c63-6905-477f-b84a-01a0659ed187.md) · *ft*
 - [Papier founder: ‘I don’t own stocks or shares — it’s too much risk’](acf8f831-b887-43cb-bec0-91592c6cb625.md) · *ft*
 - [America rethinks how to train its workforce](f9cdc9ca-c2a9-4fe1-89fc-c27b53d936b9.md) · *ft*

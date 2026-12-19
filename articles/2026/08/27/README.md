@@ -1,14 +1,20 @@
 # 2026-08-27
 
-37 articles · [August 2026](../README.md)
+48 articles · [August 2026](../README.md)
 
+- [Dolly Parton dies aged 80](58208eda-b6dd-41fa-bf3e-c33e41efd901.md) · *ft*
+- [Activist fund targets Samsung in South Korea’s first test of shareholder rights rules](892c0626-0268-4049-8b24-49e7fd839283.md) · *ft*
+- [Letter: The tail fin tells the story](a4e1d4c6-ddea-4288-984c-af1a10876657.md) · *ft*
 - [KKR to pay record $250mn to settle DoJ lawsuit](6b1ec818-7989-4779-8af2-bd7026528b5e.md) · *markets*
+- [South Korea raises interest rates to 3% to tame AI-fuelled inflation](b2531a83-ea6f-4467-bf10-46c96c427657.md) · *ft*
 - [What Meta’s $18bn settlement means for social media](d0de10b8-e707-4153-9406-a537ab5b5791.md) · *markets*
 - [Cinema software group explores London listing](21c0ed2d-9892-4bf4-8a1d-2ee96e66d7c5.md) · *markets*
 - [The year the rich went wild for gold](eca845f4-9b65-4e66-b73b-d9c9d2c77487.md) · *markets*
+- [Hyeyoung Cho, queen of Korean craft](93a8a571-c2d2-4e15-b13c-d831b5326449.md) · *ft*
 - [Junior consultants called back to office as AI increases need for human skills](7fd9c234-a92b-4ab2-ba1f-969cf9a23f52.md) · *technology*
 - [How political fragility affects markets](12f76405-4c31-4c0f-afa7-ae8715dc1d7f.md) · *markets*
 - [Bitcoin treasury companies shed $80bn in value as business model unwinds](79884de5-774a-4633-ba92-be4184eb22c1.md) · *markets*
+- [Harvard Business School explored European outpost after Trump’s visa threats](4fbeebda-e40d-423a-8564-e410fbfb6e9f.md) · *ft*
 - [Have you discovered the magic of Merlin?](bbb5acbe-c833-4a19-8437-3f5260cc6700.md) · *technology*
 - [Price wars come for sneakers today, AI giants tomorrow](c083650f-8163-4b42-96a6-6090033df842.md) · *lex*
 - [Are economists making themselves too useful in the AI boom?](84718e2b-13c9-4469-a1d6-52556c7f637f.md) · *technology*
@@ -17,10 +23,12 @@
 - [EU states revive plan to use frozen Russian assets for Ukraine](6d272811-8d26-46f0-ae24-abed61aa1bf3.md) · *markets*
 - [The US is gambling with its role as the world’s investment hub](ce910f62-6119-4d5f-97a4-77bbad03318d.md) · *markets*
 - [Burnham’s energy challenge: getting more UK households off gas](33c01971-4140-4e5c-a685-6ab03ab84c2d.md) · *lex*
+- [Yayoi Kusama, pioneering Japanese artist, 1929-2026](2ec4b920-6b1c-4dd2-914d-4310e2afe06c.md) · *ft*
 - [What a century of data tells us about today’s corporate bond spreads](0a50dff4-27f4-46f1-9bdd-9dc047842b2e.md) · *alphaville*
 - [AI revenue reporting: slop](a9145db8-18c1-4476-aac5-d1b4fcf70040.md) · *unhedged*
 - [Japan-Taiwan bonds and a tariff refund boost](1095e2aa-4ad2-45d7-b533-57f10673eba7.md) · *technology*
 - [FTAV’s further reading](dbf42a47-2162-476c-a52a-713e3a9ec2f9.md) · *alphaville*
+- [‘Neets’ numbers dip below 1mn as Andy Burnham prepares fresh push on welfare reform](4d7010e3-7e54-457f-b2e1-ea44cc1fddd3.md) · *ft*
 - [Why not give the Elf a spin?](3eabea46-cebb-49ca-80e7-1a897b33ea58.md) · *technology*
 - [Private equity carried interest payouts soared ahead of UK tax changes](f84a4bbe-e489-4822-8644-95b4454b968d.md) · *markets*
 - [HMRC reports record capital gains tax haul after Reeves’ rate rise](817369ed-a886-4cfe-8324-5391b7187591.md) · *markets*
@@ -30,11 +38,14 @@
 - [Humanoid robots will be useful, just not as we imagined](52e03e5d-12f7-41e2-a62e-3822200ea7b7.md) · *technology*
 - [Cyber attack on UK’s largest airport group exposes data of 8.7mn customers](7db89ce2-ca7c-43e2-b06b-07c0d3c269ca.md) · *technology*
 - [Don’t draw the wrong conclusion from Treasury yields](a919761d-dab1-4a6e-93fe-f69910192c1c.md) · *markets*
+- [Visa and Mastercard launch Syria payments after US takes it off ‘terror’ list](39f159b8-5d2c-44b9-bd57-f109e364da7e.md) · *ft*
 - [Why 5% Treasuries aren’t crushing emerging markets](fb082509-a00b-44b0-9d55-a7f34b6f7b41.md) · *markets*
 - [‘Headless software’ signals further AI-led shake-up](febba6ee-9abd-47d4-bac4-3bbe8b64be7f.md) · *technology*
 - [In asset management, the race for scale is becoming urgent](a7a5fadb-8e81-4047-9dc7-40feda9bacd0.md) · *markets*
 - [Warsh goes to Jackson Hole](4f76326d-3d29-4b3c-b7cf-b339ee4134ae.md) · *markets*
+- [School IB psychology class: Use of artificial intelligence for mental health splits opinion](97097198-88ca-44ff-989f-8588fec9be97.md) · *ft*
 - [Anthropic launches AI tool that can conduct scientific experiments](dd069af7-a2a2-4984-8d9a-5edeaf54f2f8.md) · *technology*
+- [School IB economics: Stop assuming GDP is an indicator of prosperity](ca85ff29-82af-48bc-9761-ef4a5abf0f51.md) · *ft*
 - [Alphabet agrees to pay £260mn to settle UK class action lawsuit](1d990ab8-bb28-43b6-b9bc-daeb8a32c58f.md) · *technology*
 - [US bank regulators to narrow enforcement focus to financial risks](b4868658-52e2-48a4-b065-d77c82a2d6d1.md) · *markets*
 - [Canada says no thank you](11c93349-6f09-46da-bb61-8c897de75474.md) · *markets*

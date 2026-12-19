@@ -1,6 +1,6 @@
 # 2026-02-27
 
-154 articles · [February 2026](../README.md)
+169 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,305](67774a26-1258-4a64-9810-38d7b03fa45a.md) · *ft*
 - [UK consumer confidence survey gives up gains of past 2 months](55c696ed-dd31-4717-b5ad-73eb74c56337.md) · *ft*
@@ -14,6 +14,7 @@
 - [AI will not kill jobs in India’s outsourcing sector, says WNS chief](811a4ae0-6770-4314-b1df-2cb375dc1bf8.md) · *technology*
 - [Letter: Issue of board chair tenure needs to be revisited](e0b99e66-e95b-4fef-a4ec-d613422c5c80.md) · *ft*
 - [Letter: My rubric for retirement](e2c4faf2-fa80-4a56-ac89-90db16718fd3.md) · *ft*
+- [Letter: Cuba’s medical brigades — not such a noble enterprise](8d46970a-81ae-42b1-9a6f-143a70bcaae0.md) · *ft*
 - [Letter: Lagarde pay story is wrong to imply misconduct](7572ff4b-b368-4e8b-b623-fe220a185802.md) · *ft*
 - [Letter: Why traders should welcome the FCA’s ‘full information’ regime](e200632e-8493-4d03-949c-388d3a5dcfe1.md) · *ft*
 - [The activist vs the carmaker: how Elliott forced Toyota into $35bn showdown](dbb2c704-dd28-48cd-934a-fc0522db242a.md) · *ft*
@@ -26,6 +27,7 @@
 - [Banshee — Irish myths get timely makeover](2a9b861a-4dc9-4e2e-b116-5264ab7eb95e.md) · *ft*
 - [Stellan Skarsgård is the daddy of cinema. Is now his Oscars moment?](3bee6f27-ab82-4068-8332-ec5ca41a897d.md) · *ft*
 - [The great Armani succession question](7ec76ffb-5f2c-4006-955a-594a4123bc46.md) · *ft*
+- [Tracey Emin’s Tate Modern retrospective shows her triumphs — and limitations](176a8fd6-44c5-4486-b3aa-d2492cffca4e.md) · *ft*
 - [Mitski is fully in command with new album Nothing’s About to Happen to Me](7d1f0060-5af1-49b9-bda3-9b7a09ef240b.md) · *ft*
 - [The grand, golden gardens of Lahore](9dedb621-d109-45c5-b122-1af283cdc039.md) · *ft*
 - [In the Dolomites, a thousand-year-old castle is reborn as an indulgent retreat](126947ae-d50c-45c3-812c-ea2f3040e45c.md) · *ft*
@@ -34,11 +36,13 @@
 - [Jeff Bezos’s $30bn start-up seeks tens of billions to buy industrial companies disrupted by AI](7b1bdc9d-c857-4ec9-91b4-fb4f6dd2e43b.md) · *technology*
 - [In Perpignan, French far right stakes its claim to power](cdbed88f-fbd1-460b-9dc0-3e0721d152a7.md) · *ft*
 - [Ineos puts a new industrial spin on a morbid financial game](6c9d55f9-4435-4ca4-928a-eb1456ed67c9.md) · *lex*
+- [Former L&G boss Nigel Wilson to chair Brookfield’s Just Group](ba34965c-b665-4883-865a-d74983497999.md) · *ft*
 - [Pentagon moves to build AI tools for China cyber operations](a56d70b5-669c-4bcc-8541-a4961fc99802.md) · *technology*
 - [Vegetarians have lower risk of five cancers, study finds](ce5a1436-51a8-4d3c-9eaa-4c8644bacf83.md) · *ft*
 - [Economic nationalism is just getting started](19863a82-7979-49db-a644-78a5d1830044.md) · *ft*
 - [Private equity’s problems explained in one blow-up](425da36b-e987-44f5-93fb-682e9dbda047.md) · *markets*
 - [Transcript: Could common debt make the EU stronger? With Carlos Cuerpo](7216f448-f7b6-4d05-823e-d19c3d6d076a.md) · *ft*
+- [Transcript: AI turns to a new type of lending](6797a955-e983-4bea-bc9d-ae8317386711.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](011846b5-182a-40d3-b88d-e4145878933d.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](04b8737d-3926-4a3d-bcf9-40b2de6d878b.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](04e6ed1b-1d1a-44e2-a39f-1b55c130093f.md) · *ft*
@@ -50,6 +54,9 @@
 - [As it happened: Greens win Gorton and Denton by-election](15e64497-8474-4155-989e-7609fe0f8fb9.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](186f2ed9-a122-41a9-81b3-60d68e9c3bbf.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](24270ec7-1791-42ec-aca5-ad255e2d1b2e.md) · *ft*
+- [As it happened: Greens win Gorton and Denton by-election](24a02228-1800-4916-ae8c-ff59c93bfc8b.md) · *ft*
+- [As it happened: Greens win Gorton and Denton by-election](26644bb7-a9a1-4155-88a3-3b8856a9d351.md) · *ft*
+- [As it happened: Greens win Gorton and Denton by-election](311a4949-b914-4b56-8de6-e4a533dbe609.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](36e873b5-a929-4b11-9fc8-d7c7dbe4a77b.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](37dd1fbb-7565-41a5-99e0-c093f2ed8679.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](3ce5f9b8-931b-41fc-bb5d-2352df8932bf.md) · *ft*
@@ -66,16 +73,19 @@
 - [As it happened: Greens win Gorton and Denton by-election](7aaa310c-661d-479f-b251-08c19a920828.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](7fee0773-633f-4053-9e8b-38cb0c138696.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](81bed33e-f000-495c-a215-7df11d41bbd0.md) · *ft*
+- [As it happened: Greens win Gorton and Denton by-election](828f325d-a352-42a3-bc72-6da76f6a0d45.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](83533dbd-990a-49a8-ae87-6359fbf9909d.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](9ccb188e-8f69-4c4f-9be8-1523b0af5b19.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](9d8db5ac-1eba-4c3a-9321-a718b8efb8e9.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](9e705e6e-5dd8-4f13-ab0b-39a176b0d710.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](9ecc0f07-6057-49cd-b5f0-933e423ebbd8.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](a0104a28-302f-49f9-b267-dceac228463c.md) · *ft*
+- [As it happened: Greens win Gorton and Denton by-election](a09df39d-68db-4fcb-bc1b-825e1d571b02.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](a800ee1b-7896-4681-a5d9-baad89d12f3a.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](aa7abe87-3407-4f14-aa72-48fbfc132c0e.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](b0a78bfa-cdb0-42b2-881a-5dc0184c73ca.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](c164e7f2-3ff7-46bc-b86d-112cf064096e.md) · *ft*
+- [As it happened: Greens win Gorton and Denton by-election](c294c99d-7f53-4fdc-9b90-1de974b7ba93.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](c351cabd-de09-4630-927c-8e2eb303c8ff.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](cad24cbb-53db-4482-bb8e-b58c5d60512e.md) · *ft*
 - [As it happened: Greens win Gorton and Denton by-election](db9415e0-01f1-45d4-9125-db2aad699516.md) · *ft*
@@ -96,6 +106,7 @@
 - [Global stock discounts vs US stock discounts](747aaab1-adca-49b6-a701-29773c67460f.md) · *unhedged*
 - [FTAV’s further reading](c38817cf-837f-43c8-9171-21b95712526b.md) · *alphaville*
 - [‘The worst outcome’: Green triumph creates new peril for Labour](a1b744aa-db7c-47a4-b0aa-da23872a20e9.md) · *ft*
+- [Jonathan Sorrell outlines Rathbones’ strategy to stem outflows](c84253c4-47c7-474b-b4c7-4ccb1a927d74.md) · *ft*
 - [New York vs Valve: the loot box ‘gambling’ showdown](b14691c9-6013-47ec-8480-17e47f01c133.md) · *alphaville*
 - [British Airways owner says pre-pandemic level of business travel is ‘ancient history’](8e8cb5cd-27f1-4c80-a6e5-37c9534d86a6.md) · *ft*
 - [What you said about my new ChatGPT investment adviser](f76fac89-89e9-4399-ace1-bf7349a8d495.md) · *markets*
@@ -107,8 +118,11 @@
 - [Summer of sport to fuel growth in problem gambling](529171e1-ee07-414c-a566-9c48ce40900e.md) · *ft*
 - [Google Maps wins access to South Korea — one of last countries where app does not work](4bf121ce-3c95-43d5-a6b5-4cbfae998ed5.md) · *technology*
 - [Word Circle Number 98](6dbbb5aa-4a1e-4b7f-bfa6-685056206ef2.md) · *ft*
+- [Have you got your 10,000 steps in?](fb5685f8-3f9d-45be-b0de-88e1984a7111.md) · *ft*
 - [Mini Crossword Number 98](870c3dec-d8e9-4cb7-b854-021dcfb797a2.md) · *ft*
 - [Binary Puzzle Number 98](5efea191-8cdc-47d3-beb8-fb9b8e76b8e5.md) · *ft*
+- [Skip the caterers. Employ your kids instead](0e127e2c-be04-48d2-8c68-92e45428a60d.md) · *ft*
+- [19 buys for Sister Sledge stans](901bcc56-ee00-496a-a5d0-62770796b7da.md) · *ft*
 - [Subscriber webinar: the dollar under Trump](0cb92375-2290-4bf9-96c8-50693e734a95.md) · *markets*
 - [US and UK pull diplomats from Middle East as Iran war fears rise](001b06e5-16f8-4e1a-9771-98aee680752b.md) · *ft*
 - [An election that shakes up British politics](09899540-766e-4a35-a132-ac038e4010aa.md) · *ft-view*
@@ -149,6 +163,7 @@
 - [Key areas of contention between Iran and the US](8192fd4b-d610-4309-a9ee-35dc5d076743.md) · *ft*
 - [Pete Hegseth, Maga’s man at the Pentagon](7c01cb03-1638-44b0-ae60-2adb8572ed6c.md) · *ft*
 - [Stockpickers: Centrica, Mony Group, Diageo](64bd4b12-e96e-4a7c-a5d6-2a9cea3cb11f.md) · *markets*
+- [Starmer hits out at ‘extremes’ of left and right after historic Green by-election victory](cd46da93-a0b7-4f73-bde9-3e8cb0bfb2b8.md) · *ft*
 - [Bill Clinton defends ‘brief acquaintance’ with Jeffrey Epstein](ff347ff3-2dd0-4ce3-a762-54d7a4979a47.md) · *ft*
 - [Mexico, El Mencho and the perilous ‘kingpin strategy’](890e5080-081a-48c7-a43a-70cc226418d6.md) · *ft*
 - [Transcript: Green grief for Starmer — by-election special](3cf6abe1-31ca-49d5-b962-efb4e08156c8.md) · *ft*

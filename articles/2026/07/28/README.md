@@ -1,38 +1,63 @@
 # 2026-07-28
 
-34 articles · [July 2026](../README.md)
+59 articles · [July 2026](../README.md)
 
+- [Letter: Fusion energy has long been a stellar ambition](28086ff0-8c80-4f9c-8a8d-25135bbe3ccc.md) · *ft*
+- [Letter: Rising climate threat is a wake-up call for business](63febf04-7bdd-426e-b1b5-0641476f5c3f.md) · *ft*
+- [Letter: Nostalgia for Thatcherism displays rose-tinted view](375c3a8d-e450-4ee7-9029-43197637b342.md) · *ft*
 - [Amazon wins as India allows foreign money into consumer ecommerce](1800479f-1ec0-4806-bcba-984c722966a8.md) · *technology*
 - [Chip stocks tumble as AI sell-off deepens](f8c03b5b-e194-4236-82c3-389b6f5dd7ae.md) · *markets*
+- [Ares’ big play in private equity](0d9d71e1-e100-4d1a-845f-c82802a0b3f7.md) · *ft*
 - [Investors snap up bundles of UK properties as housebuilders offer discounts](2a637f34-38d2-43d6-aff6-f42d1dccb3d7.md) · *markets*
 - [Europe’s wind turbine makers examine merger prospects to create champions](4df77923-3ed1-4b90-90fa-d62d73900b03.md) · *markets*
 - [Scottish data centre boom spurs backlash](90bfe788-843a-4f2e-8f92-20b32e7f936f.md) · *technology*
+- [Diary of a garden rescue: Patrick Grant swaps ‘Sewing Bee’ for beekeeping](8d07cc26-4cdb-46e3-8e16-6487e7956d30.md) · *ft*
 - [Hedge funds reap big profits from Wall Street index shake-ups](fcf3faaa-1184-4d0a-b47f-54bd035449bb.md) · *markets*
+- [‘Don’t call us a deli’: inside New York’s smoked fish dynasties](5276f1b1-d643-41e7-a3ce-dd3b678ed9e8.md) · *ft*
 - [Funding gaps hobble western critical mineral objectives, says report](7528b126-cf5f-4a03-ae52-9963d7312ba4.md) · *markets*
+- [The UAE’s bold gambit on Iran](6d2d0b89-0d26-4e49-8e52-a53bdc178974.md) · *ft*
 - [To create wealth, Europe must reap the dividends of radio spectrum](ce46154a-f783-4494-8ddd-a0e094414bcb.md) · *technology*
 - [The red-hot emerging market trade being hit by global bond sell-off](a883cdad-1851-46e1-a58f-ac5fedae2e3d.md) · *markets*
+- [More than two-thirds of FTSE 100 restate climate metrics, analysis finds](e0c5b0e8-0772-4aa6-a011-129510420c3a.md) · *ft*
 - [Nvidia revealed as tenant for $50bn data centre that will use its chips](685014e7-47dd-471b-a585-1b9b73ce5d6f.md) · *technology*
 - [Trump’s ability to talk down oil prices is being tested](063eecdd-125f-44a7-86c0-78f202817d7e.md) · *markets*
+- [‘Unpredictable and extremely dangerous’: France hit by rare fire thunderstorms](bdfafe1e-8f31-437d-8bc3-93df255ca487.md) · *ft*
+- [EU hesitates to target Irish plant accused of supplying Russia’s war industry](ef7ff634-b738-4975-91b5-2edffc51da68.md) · *ft*
 - [Don’t underestimate the economic power of a UK vibe shift](976c453c-ae12-4318-be50-e8347b385637.md) · *lex*
+- [Transcript: Ares’ big play in private equity](5d48ac8a-8fd4-44ef-a65b-f8a42e9f24b3.md) · *ft*
 - [Is a private equity megadeal brewing?](d471f2f4-e720-4684-86fd-21713daa4119.md) · *markets*
 - [DCC board grapples with an M&A ‘laggard’s dilemma’](0c734fbf-73f1-473d-a2fa-a59880bac4d6.md) · *lex*
+- [BYD takes on Japan’s ‘kei’ car market with tiny EV](c6e66af7-5ffe-46ff-8936-78d742c1cdfd.md) · *ft*
+- [Bank of England to raise rates this year if energy prices stay high](b11cae2f-e210-48ad-8665-3243c7b86e13.md) · *ft*
 - [Quant trading ≠ software company](8ed46f5f-0d52-46a8-a38d-642f5a828491.md) · *alphaville*
 - [FTAV’s further reading](37ad8ef8-eaa0-4f01-adf5-fc7bf5b20cb9.md) · *alphaville*
 - [Tariffs and Treasury yields](f917cd45-785a-45dd-9826-e8efed7003c0.md) · *unhedged*
+- [CXMT’s blockbuster IPO delivers windfall for its home city](d6439cb3-5a9e-4f6e-b5d6-b0e5621567c4.md) · *ft*
+- [Coca-Cola and Unilever sales surge after World Cup marketing blitz](6cb23b3e-42bb-488b-bdf9-ecd1eee5495b.md) · *ft*
 - [EY fined £1.2mn for breaching standards on Made.com audit](29d6edcc-4499-4655-bfec-0060bea95a66.md) · *markets*
+- [Volodymyr Zelenskyy reports positive Oval Office meeting as Trump shifts towards Ukraine](5dca4c81-be8a-4555-971f-181eebf53e62.md) · *ft*
 - [World’s largest listed hedge fund reverses outflows in key unit](a51314c3-36d0-4653-992c-42b62495c5fe.md) · *markets*
 - [Singapore warns of economic risks if global AI boom falters](a71b77dc-35db-49ef-9f60-103fc6c6d98e.md) · *technology*
+- [‘A muscle that organisations need to build’: DJ DiDonna makes the case for sabbaticals](22fe2a87-d84b-4380-ab56-1276fd0e9974.md) · *ft*
+- [AI boom raises risks of monetary policy mistakes, warn BIS economists](c73bed01-2386-41a8-8db8-88069b558797.md) · *ft*
 - [How China’s grip on electrification metals could affect inflation](bf03d7a8-bfe7-41b6-ba43-74364de8d96f.md) · *markets*
 - [What is the state of play with the energy shock?](c1b2cd1a-d5b5-4bf6-ba51-264c2401d75e.md) · *markets*
+- [Trump’s waning sway over the world](3441b5aa-9d58-4829-bd2e-b2c0ce0198f1.md) · *ft*
 - [Maybe the chips are down because memory’s too expensive](d5b45659-ecd5-4bb5-93d0-56b99c798b9d.md) · *alphaville*
 - [LA Dodgers-owner’s insurer acknowledges loans to ‘Dodger Tickets’](0f1e293c-f58c-4849-b576-00b9e4a53d97.md) · *markets*
 - [Apple tops $5tn valuation for first time](024fb6a1-fb39-4b2d-be3e-2393ed62482a.md) · *markets*
+- [Lessons from companies learning to beat the heat](ff3c8fbe-a0f8-48ae-8dc3-7ef9f49b4cfe.md) · *ft*
+- [Wachtell Lipton co-chair who grilled Elon Musk departs for rival Gibson Dunn](65731780-37da-4e4f-b5f4-eeaed28bcea2.md) · *ft*
 - [NHS England reprimanded over Palantir data access omission](e793ad97-7649-4c07-b709-3fb662fff477.md) · *technology*
+- [Wildfires are entering tipping-point territory](3e99a9ea-f2b9-48b0-a346-e7a16065966c.md) · *ft*
 - [Ebay pays couple $56mn for its role in cockroach harassment campaign](1ed4aee0-cbb4-4c98-a2aa-34971ded2583.md) · *technology*
 - [UK charities hit after specialist bank shuts off online services](4213bfb6-6204-47a5-ba1d-99db1d52ca5f.md) · *technology*
 - [The US should stay open to open-weight AI](3e9e7e69-08c5-4c31-af50-f7d057815946.md) · *ft-view*
 - [Ares’ next big private capital deal looks deceptively close to home](20432705-d873-46eb-9b65-b5ae547b1585.md) · *markets*
+- [Keiko Fujimori sworn in as Peru’s ninth president in 10 years](e18fbfc5-bc81-4758-9a82-cc3d53a590e1.md) · *ft*
 - [The return of monetarism?](0adc5542-5fec-42a8-b136-8d3f8932233a.md) · *markets*
+- [Andy Burnham wants partnership with private sector, says UK business secretary](47e4eb75-c995-40d7-85b1-2f05ff57cee0.md) · *ft*
 - [World’s biggest EV battery maker pivots to AI, grids and ships](13351971-76dd-4284-a81e-3ffd8ec4e351.md) · *technology*
 - [Hong Kong imitates US IPO market but China is its real competition](37de868a-0617-4083-bd6e-f485f3cf42ac.md) · *markets*
+- [Higher inflation to cut value of UK public spending by £24bn, think-tank says](37ab413d-42f1-4da3-af2f-b8c095f2c920.md) · *ft*
 - [Hedge funds face demands to stump up collateral as AI stocks tumble](5c8a2816-8f28-4257-8707-b22ebaa6089c.md) · *markets*

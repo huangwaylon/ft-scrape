@@ -1,22 +1,27 @@
 # 2026-02-15
 
-29 articles · [February 2026](../README.md)
+34 articles · [February 2026](../README.md)
 
 - [Sunday Number 132: Numbers Puzzle](c6102549-68ef-4423-a8af-bed6b14bc761.md) · *ft*
 - [India seeks to broker consensus on global ‘AI commons’](690c9e4c-3d0d-4337-8755-4391f3e7e843.md) · *technology*
 - [The age of the disposable leader](89985a10-1283-40fa-8dc1-9daa6c360b45.md) · *ft*
 - [Hims & Hers is a brave bet on solving disrupter’s dilemma](c18403bc-fb71-4cbe-b388-f264bcdb1cbc.md) · *lex*
 - [Tam Lin — story of a shapeshifting elf has morphed over the years](7b7d1d7f-54cc-4883-bcae-568ae63a395d.md) · *ft*
+- [H World aims to be ‘Marriott of China’ with 20,000 hotels](70c8b53d-31a1-42a4-98ee-1e63244fb61a.md) · *ft*
 - [The rise of the floating gas factory](b314a05c-e1b7-4c0e-9379-2955ba1bfad1.md) · *markets*
+- [Ukraine’s survival still an ‘open question’, Kyiv mayor warns](a140cba5-d36c-47b7-95cb-57218fa5874c.md) · *ft*
 - [Duty-free group Avolta bets on Michelin-starred chefs and magic tricks](14efa225-1922-43f6-a37d-de4369624e08.md) · *ft*
 - [Franc’s relentless rise alarms Swiss companies](3fc82496-1132-4cb3-a967-25c4c274fbea.md) · *markets*
 - [The AI productivity take-off is finally visible](4b51d0b4-bbfe-4f05-b50a-1d485d419dc5.md) · *technology*
+- [Weight Watchers’ CEO on diet drugs: ‘The key is re-owning weight’](cb152686-dfb5-4fbb-b213-b43fdeadb98a.md) · *ft*
 - [Bad Bunny and the real America](e68d68da-3966-47c7-b310-3f39fd4b69b2.md) · *ft*
 - [The TV deal bringing Israel’s media closer to Netanyahu](55055c78-a50a-4b87-9667-8081c8944c15.md) · *ft*
 - [End of electric vehicle euphoria triggers $65bn hit for carmakers](2daa41c3-3721-46d1-8954-7c43d5149995.md) · *ft*
 - [Uber enters seven new European markets in food delivery push](8280412c-df99-4eb2-b447-f29872d0439d.md) · *technology*
+- [How to get to TV heaven? From Belfast](b3fb5acc-a070-4610-8803-9b209ce3f28c.md) · *ft*
 - [Trade or trap? Japan investors bet on Takaichi after landslide](29c46363-9d8f-42f7-8805-f9995e0eadad.md) · *markets*
 - [‘The best we can hope for’: Rubio’s Munich unity appeal fails to woo Europe](94633f65-04c0-4cea-b682-98c17720eebc.md) · *ft*
+- [Will Keir Starmer shift to the left?](7683e519-49f5-4a6c-b2fe-42674548bfcc.md) · *ft*
 - [Investors reluctant to ‘buy the dip’ after AI scares](2432a3ac-7dbc-4c5c-8921-3a34c2c68ccd.md) · *equities*
 - [Ottawa’s shift away from US defence manufacturers aims to create 125,000 jobs](cde7c236-e62f-4ced-9667-7115f16a40e6.md) · *ft*
 - [The great software stock meltdown](9e5742e4-adae-4178-9951-7372adeb7ffc.md) · *ft-view*

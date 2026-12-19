@@ -1,6 +1,6 @@
 # 2026-02-05
 
-132 articles · [February 2026](../README.md)
+147 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,286](db0c719b-1167-4ec3-8f6d-2eb48824f3bf.md) · *ft*
 - [Elon Musk plans space-based AI](3163da61-771a-4d58-b281-447571fa8ed2.md) · *ft*
@@ -9,14 +9,17 @@
 - [Letter: Plea for transatlantic ties, not technological autarky](3b2c32af-5157-4634-8d83-68df83f37308.md) · *ft*
 - [Letter: What those early blooming daffodils really tell us](727937e8-9167-40b3-9c4f-04b5f332a11a.md) · *ft*
 - [Leapmotor: China’s no-frills EV maker aiming to become the next BYD](15e2364e-6ad0-4b28-90b7-7dc43412edd3.md) · *technology*
+- [Letter: Tory Brexit negotiator on the Labour reset](cfccc2e7-9ed1-46fe-8355-33542c1cd9f5.md) · *ft*
 - [Letter: How US households subsidise the AI data centre boom](d983ed37-c8cb-4d1e-aea9-5a4453f58b62.md) · *ft*
 - [Top Goldman lawyer referenced Jeffrey Epstein’s ‘Russians’ in email](a07bb45d-512f-4694-9ce1-355b78131937.md) · *ft*
 - [Can diplomacy avert a US-Iran war?](950c0b6c-1657-4edb-b2ed-4040c21de6a9.md) · *ft*
 - [Jeffrey Epstein’s web of influence](e936686a-a3da-4f7c-b94f-66daa3c9f38f.md) · *ft*
+- [UK’s Leading Management Consultants 2026: the ratings](dfaff23c-9e47-43f7-8c0f-393939c1c16f.md) · *ft*
 - [Inside the Russian Monopoly money network moving billions over borders](8ea9eb6d-736a-4ccf-aa6b-3f9a9fb81294.md) · *markets*
 - [The best citrus trees to grow — and harvest — now](a0be2fec-c5b9-495f-8db9-4c520acf41e5.md) · *ft*
 - [Call for entries: Europe’s Leading Patent Law Firms 2026](3f50a277-ccee-42ff-a71e-a8f7c096e255.md) · *ft*
 - [Patrick Drahi shifts assets worth billions away from creditors](91bcf142-a1da-42ec-ac73-ba66ed12fb90.md) · *ft*
+- [Greener getaway: a sustainable wine retreat in Piedmont’s Gavi hills](9a03af77-6584-4c2b-8131-7fdb8ea43253.md) · *ft*
 - [The truth about the ‘blue-collar boom’](ac09f174-a8dc-4eda-a0ef-aa895625288d.md) · *technology*
 - [How to beat insomnia](9c0d4629-7772-4662-a371-2cba68ac398d.md) · *ft*
 - [Has USS’s investment strategy worked?](f0e9077c-096f-4986-8e65-921cac5ab91a.md) · *markets*
@@ -28,6 +31,7 @@
 - [Kevin Warsh channels Alan Greenspan in AI productivity bet](9b9cd6e6-a0b9-453f-b293-975a486a925d.md) · *technology*
 - [Companies House should probe origins of £200,000 gift to Reform, senior MP says](84b59659-60be-43c1-bc78-4c05b7f33d42.md) · *ft*
 - [The controversial plan to set ‘Buy European’ rules](b92a4c09-a12b-4f9e-ad22-c541c1ad7e9f.md) · *ft*
+- [On South Africa’s ‘Wild Coast’](5a90e167-2e0a-4643-aeaa-6f976eec96e3.md) · *ft*
 - [Chinese provinces set lower growth targets for 2026](7ccb65e3-b00e-4ac6-8bce-a5037c2c7d71.md) · *ft*
 - [KKR to buy sports investment group Arctos for $1.4bn](7aed77e5-9d48-4ea4-aa1c-0c101918f9c6.md) · *markets*
 - [Lloyd’s insurers must be ‘risk-on’, says chief](30f935c4-0b37-42e3-b63d-c2613e81be41.md) · *ft*
@@ -68,13 +72,17 @@
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](219bd60b-84f1-4695-98a3-fb0426236658.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](29524153-3ef5-4409-b3e8-dc1403791306.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](2b843ea1-4a31-460f-8561-3e6ad91734eb.md) · *ft*
+- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](483bdad6-55fd-489b-b8fc-39e23223e2e6.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](540d71e0-e4d9-400d-a111-e4bd211cf45d.md) · *ft*
+- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](6144b0c0-cacf-4de8-9e0e-280fb1ca0a68.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](6e93bd09-2e1e-4af8-ba99-51e02a36921d.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](756e0e64-f725-4599-a4ce-b241b268fe03.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](7742a227-eefd-401b-ab00-41b71ae161ef.md) · *markets*
+- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](7fc846df-97e7-4773-8cf6-acad301442cc.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](8863d379-bf93-4abd-965a-db4df9a4344c.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](8ede046f-b23c-48f0-ab36-33878b3c15e6.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](acdca635-e3f4-439f-84a9-9ce3b984f48a.md) · *ft*
+- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](c804d3d6-1c3a-42d5-beab-472ceff3cfe8.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](c8d4a73d-337d-4988-8d31-a5258f015b3f.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](eb65a2e5-8ede-492f-b7ad-5fc967b11017.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](f3d6e235-cfc6-4405-b4dc-428346c1d15e.md) · *ft*
@@ -94,8 +102,10 @@
 - [Barrick to pursue IPO of North American gold-mining business](b04ce034-f074-4cfe-b4d0-6e8b08cd4c2f.md) · *markets*
 - [Keir Starmer apologises to victims of Jeffrey Epstein](584aec03-6eaa-4aee-8751-88592253d3bc.md) · *ft*
 - [The AI Shift: Is this the ‘take off’ moment for AI agents?](5ac2ee5f-f8bd-4f39-a759-3c5c50c8b37e.md) · *technology*
+- [Bank of England holds rate but sets up earlier cut](830f2a4b-a8e3-41e6-84cb-ee096e52dfc1.md) · *ft*
 - [ECB holds interest rates at 2%](585c185b-1036-4c3e-a3d0-da2ced5456dd.md) · *ft*
 - [ECB holds rates and confirms inflation on track](6b1554e1-92a6-4011-a94c-f4444076691a.md) · *markets*
+- [Israel charges troops with smuggling iPhones and cigarettes into Gaza](7e51bafa-86bf-4b6f-807c-471b45daed51.md) · *ft*
 - [Tom Stoppard’s masterpiece Arcadia glows with historical, intellectual and sexual intrigue — review](a049a470-ee22-4ec1-9ec2-b5335ba6920b.md) · *ft*
 - [US job cuts surge to highest January total since 2009](378fb2e9-6575-4da2-9769-13cf6bc499ad.md) · *markets*
 - [Top Republican senator splits with Trump to criticise probe into Jay Powell](3f392d0d-f583-49a0-8dd7-c8113780333e.md) · *martin-wolf*
@@ -105,8 +115,10 @@
 - [Ovo in talks with Engie, EDF and E.ON over deal for retail arm](228ed68f-6f49-40f9-9f15-610218ae6d8f.md) · *markets*
 - [Airport screening won’t stop the next pandemic](43d6bb0f-d266-4a68-b69a-7a3926651055.md) · *ft*
 - [AI venture Fundamental secures $1.2bn valuation and Amazon deal](73c2bd59-91aa-4fda-b4fe-617ace191d2e.md) · *technology*
+- [Novo Nordisk hits out at rival Hims & Hers over cheaper weight-loss pill](3a1deeee-f097-4841-9b93-a4293ddba7c6.md) · *ft*
 - [Rio Tinto and Glencore abandon $260bn merger plan](812ac0cf-bf4d-4c9f-9978-cef0a7afc55e.md) · *ft*
 - [Epstein donated $50,000 to Branson-linked charity at Virgin’s suggestion](6202efe3-dbb3-4c41-8fd6-4584f6f86c2a.md) · *ft*
+- [UK to scrap more than £250mn in planned physics project funding](e315e27a-b5db-4ce3-b61f-eb3ad06762a0.md) · *ft*
 - [Big Tech shares slide for third day with AI stocks under pressure](0d6f19fe-9bf7-464a-8e4f-b3bdd62634e8.md) · *markets*
 - [As software sinks, US oil majors are regaining their lustre](6176905c-8de7-4efb-a6f6-1936047c1fd1.md) · *markets*
 - [US labour demand cools faster than expected in December](2e84e18e-3446-4e8d-b783-2d17bc7ca62e.md) · *ft*
@@ -115,12 +127,14 @@
 - [Barclays cuts ties with lobbying firm founded by Peter Mandelson](59f92e57-36a1-4996-8c3b-883b62630800.md) · *ft*
 - [Kyiv’s great freeze](53214fda-22c2-48ea-8d62-abba78e17a87.md) · *ft*
 - [Venezuelan business looks to post-Maduro opportunities](4d1effba-3522-4abb-953d-39b51bef937c.md) · *markets*
+- [Westminster refit could hit £40bn if MPs do not relocate](7fca1275-0703-45e0-baee-e09fc75cd004.md) · *ft*
 - [Hodlers: an apology for the apology](095b3059-cf4b-449b-bcec-5dbbf9880eb3.md) · *alphaville*
 - [Anthropic launches new Claude model as AI fears rattle markets](a0cd0281-8367-4ed3-9f18-038e4a9f79e0.md) · *technology*
 - [US and Russian militaries to resume high-level talks](295f90cd-8fcf-4440-8645-a9d04b4eb65d.md) · *ft*
 - [Trump rows back his criticism of UK’s Chagos Islands deal](86e4d2f7-87b5-4f6b-98e6-1f6031527c6d.md) · *ft*
 - [Labour’s new approach to research](1c44c0a1-338b-4065-9da0-5d37b4081d5a.md) · *ft*
 - [Millions more UK workers to be hit by Reeves’ salary sacrifice changes](7624c501-2b0b-4f48-b65b-84b7d1ef6f61.md) · *ft*
+- [Former prince advocated for Epstein during Queen Elizabeth’s visit to UAE](693f4bee-3bea-4d7d-99f6-142645562a72.md) · *ft*
 - [The cautionary tale of gold and silver](039757dd-10fc-4acc-a569-4f28bad943a8.md) · *markets*
 - [Donald Trump calls for new nuclear treaty with Russia as New Start expires](99af4279-dabf-469d-bc4a-77579a73e393.md) · *ft*
 - [Keir Starmer on borrowed time as MPs weigh up how to mount leadership challenge](cf875ef8-6445-4241-b919-ab5e75fe2b1b.md) · *ft*
@@ -131,6 +145,7 @@
 - [The triangle of confusion](5d80c817-860c-463b-a6ce-286755241c0a.md) · *markets*
 - [Amazon shares sink as it prepares $200bn AI spending blitz](a1bd22ec-42cf-46dc-9ff7-ec8a2a89a534.md) · *markets*
 - [Norway investigates former PM on suspicion of corruption over Epstein ties](ccedcc58-dc74-4ad1-add1-9900e7ea6d72.md) · *ft*
+- [FirstFT: Inside Jeffrey Epstein’s social Ponzi scheme](f2abb9cc-e029-4949-a855-06a4e8f8353e.md) · *ft*
 - [Puma’s new Chinese backer will give Nike a run for its money](4ba9d70e-2217-4ee0-adb4-0e9d3c6a6a0b.md) · *lex*
 - [White House launches TrumpRx as drug companies warn of sales hit](fd85ea40-39c6-4c62-b786-18db6e5c685f.md) · *ft*
 - [US government to fund Maga-aligned think-tanks and charities in Europe](f8696da1-5fe6-4218-be9c-5309bd9a6ae5.md) · *ft*

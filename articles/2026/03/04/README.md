@@ -1,6 +1,6 @@
 # 2026-03-04
 
-201 articles · [March 2026](../README.md)
+221 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,309](759108f0-0991-4db3-9ca5-ee8d62f532b2.md) · *ft*
 - [Starmer’s UK-EU reset suffering from ‘lack of direction’, MPs warn](6db99ce3-d8b4-443d-b1d0-d3b51eb39709.md) · *ft*
@@ -18,6 +18,7 @@
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](1579e85c-6d72-4031-bbcb-ec281081277e.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](18fb7793-93f3-4512-9d7d-31dfde85214e.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](1a224fef-ceb1-4845-a83f-f9d8b801da76.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](1c2ea10d-3250-445e-92c3-f5e814ed428c.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](1db824b8-a1ed-4f92-9a59-45acce666a8a.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](2150ae24-ca28-43d5-b6d1-4983902187d3.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](21b79245-4527-4b4f-a2d3-8319ff0f58aa.md) · *ft*
@@ -25,8 +26,11 @@
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](2360bd7d-0cba-4ecb-b367-deb395e75f6b.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](256b8b02-8da7-41a0-8f8b-ea33ed949fdb.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](26b0dc1f-824e-4adc-b411-c6d36753cd68.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](2929b172-2c56-4b3e-bdfc-0fdede7a01ba.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](29d07afb-61f8-4ed1-b06a-8f69b3a62d98.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](2a06f397-4901-4bd9-9858-b068211fb29a.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](2b13c65f-60a9-4847-82e9-8be538712eb6.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](37e140a1-a475-43d4-b872-9c517ddb0d9b.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](3905ab9e-5d24-4cb8-8d43-e39f54b24437.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](3b36e799-7036-46c6-bd49-4b8d0bbf4958.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](3b762e70-98ea-404f-97f0-a0c9f66a5c91.md) · *ft*
@@ -36,14 +40,18 @@
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](3dfb71be-607c-4c4a-a231-40a8394ac671.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](3eb5da93-bebf-43b9-b45b-f9809d031a86.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](460aea34-e3ef-46f4-8a1d-45526078576b.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](46aa90fb-a423-4f5f-a75c-f51c528bf50b.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](4894d58e-d3c9-4839-a463-e913a7bb483c.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](48d3f539-0ab6-469d-89c5-137aec804df7.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](4ad882c7-78c4-414d-91f2-04857f7453e1.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](5095804d-a1c2-4fc1-bb49-ad3866bad59e.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](52f3afac-0f43-462a-86e6-0cf2512f85e6.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](539a347e-649d-4c10-bed1-3c1bdbb4ae49.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](54d20169-ee3b-4485-9fa2-183573c587c5.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](554deb9e-8b0f-4f94-a5ee-5c969d04f2cc.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](5a386fce-9e28-41c7-bf27-dd43405a518a.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](5b8fb716-29be-4822-9af0-27a9b05f30ea.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](5dd75c15-3254-4bd0-a101-3b915d78c448.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](6467e581-9835-4d16-bc74-9a666fe32531.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](6472d259-07c4-4347-b1b8-5130c1ad5c22.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](69dbc589-b794-40a2-bd81-c7229de7ab51.md) · *ft*
@@ -59,6 +67,7 @@
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](8ad7f394-69cf-4754-a19b-9105584b4a2d.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](96bbdc01-5d22-4ea9-b76e-edac5b1dd670.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](979db3f1-0dc0-4976-9b88-4d1ab958e51f.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](9903b5ac-0834-4e7f-a7ff-bc8a9d17c6bf.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](995d76fd-74cc-4564-84af-bfacaef36a1a.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](99bc5173-13e9-4f57-8c25-5686675a60fc.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](9a9b0127-1014-4186-99e3-893603011cef.md) · *markets*
@@ -68,6 +77,7 @@
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](9f3935b5-4941-447c-8aea-5b65e911d7e5.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](9fe1ba70-4332-418c-8397-3ab46e739b6c.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](a6fa0aa3-6fc8-44f6-959c-6db11c56bf12.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](a783ec98-bba9-4742-9436-d13f53f224bf.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](a9d40bbb-ce0d-4c3c-944c-e111f8fbb335.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](ab6a09f4-9497-4ef3-b5c0-5d27227a74a8.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](af71d0a6-245f-4009-9117-2cc8e681edce.md) · *ft*
@@ -75,10 +85,12 @@
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](b734c4ae-dff8-4e02-8250-6acdc05bb7ac.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](b973b13e-9e73-4e08-874b-ac4401eeeaf5.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](ba746d15-369f-4628-8954-45ae0e4b7ebf.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](be1b017d-165d-43f8-b685-3465a53f295b.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](c340229f-a837-4913-ad89-512f0be027e8.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](c3eb91a9-cbe0-4e63-b397-10bf5e065682.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](c9ecc7cd-438a-451b-9764-b291dc8baa1e.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](cf8aebc2-f12f-4805-bece-985c025473e2.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](d0b3caaf-6c82-42bd-a829-e994fc3b2568.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](d108db79-0a58-4e51-ade2-4f2202395aa0.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](d2154b2c-3d2b-4a15-a80c-3f73036aa240.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](d2a82884-386b-43cc-86c3-92a0940e9578.md) · *ft*
@@ -88,6 +100,7 @@
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](db9ca85e-dccb-4dae-9a8d-57080d5406cc.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](dc4d92ed-cdcf-4171-8fb7-dc12f40e512b.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](de14dff9-3248-42ee-96a6-d40a6445380d.md) · *ft*
+- [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](dffe3590-fd2d-4963-a15b-bf739ca426ab.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](e040a503-feee-4e28-96cf-4373c7c8cda7.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](e24a32a3-850d-4a77-bc02-9a8649eed300.md) · *ft*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](e5712a22-7af5-48ad-a422-66becdb81784.md) · *ft*
@@ -106,7 +119,10 @@
 - [Artificial Intimacy: The AI therapist that ended a marriage](6832045f-5613-4f9d-ab4a-47ceeaaca1d6.md) · *technology*
 - [Co-creators Mickey Down & Konrad Kay on ‘Industry’](a32cff47-565e-42cf-8544-e82e68fc6e0b.md) · *ft*
 - [Iran crisis sends European gas prices soaring](c0f5e099-96d1-42b9-a3b7-71f7072d1260.md) · *ft*
+- [Iceland freezes decade-long legal battle with Iceland](329fe5cd-1e25-43ee-8b4c-2f2aa31da5f3.md) · *ft*
+- [Should I marry my partner to protect me financially?](31b75bb1-7124-429f-b79d-b016c715409c.md) · *ft*
 - [Stamp duty is Britain’s quiet growth killer](62ad9e2a-d4c8-40e9-af9c-9ab1ec891d74.md) · *ft*
+- [Could working from home solve the global fertility crisis?](b08425c1-f2ce-488b-a95c-4b92a5e6cb38.md) · *ft*
 - [Less radical, more profitable: here come Europe’s new fintech unicorns](46c09576-5440-4907-abf2-9bf671280891.md) · *markets*
 - [Here’s where New York’s top chefs eat after service](113eb26d-e4ba-497c-b667-155860b8776e.md) · *ft*
 - [Italy’s media industry is in upheaval](051c2760-ba02-4635-b704-31432997c770.md) · *ft*
@@ -169,6 +185,7 @@
 - [Gags, workouts and the first cat video — the Lumières as artists and TikTokers of the 1890s](c089280e-f4f6-491c-a845-e806dc0b3f87.md) · *ft*
 - [Wood Group fined £13mn for overstating three years of profits](1fbcfde8-2e67-4481-9ddb-3d07559ca55d.md) · *markets*
 - [Unemployment now higher in UK than in Italy](7a0ae1d9-ef14-4dd0-987c-a9a0271ebdfb.md) · *ft*
+- [Broken Glass — Arthur Miller’s stark play about antisemitism is a puzzle](9a7245fb-25be-4509-8c48-fad8c1b20993.md) · *ft*
 - [Labour MP’s partner among 3 arrested in UK on suspicion of spying for China](2efb4703-a5bd-42a7-9b04-7b89e41decb3.md) · *ft*
 - [To stop UK’s debt fatalism, look past charts of doom](0b2b786e-15f8-4fe2-8352-a0c587ef4878.md) · *ft*
 - [EU to include UK and Japan in ‘Made in Europe’ plans](bfe77726-ba7b-4e18-ae5f-4dbc7464c770.md) · *ft*
@@ -196,10 +213,13 @@
 - [Bitcoin and crypto stocks surge amid relief rally for risky assets](25683df2-43dd-4c81-8258-73b9fa0bebff.md) · *markets*
 - [US holds talks with Iranian Kurdish militants over anti-regime operations](fe0d828d-ef51-4568-b2d7-1c286d464723.md) · *ft*
 - [Owner of collapsed Brazilian bank arrested for second time](6f11fd62-9aef-4e39-a62b-1902011247ce.md) · *ft*
+- [China spying arrests raise awkward questions about Labour Party links](2918c0e3-226d-4773-8ddf-eb7cd0a15ea3.md) · *ft*
 - [Real estate group Cushman & Wakefield sued over climate risk to worker retirement savings](9ac7b88d-db51-4238-98ff-42499ecfdabb.md) · *markets*
 - [Rate of Iranian ballistic missile launches is declining, western officials say](bc7b386f-23e9-4b97-8613-9f7abe985be1.md) · *technology*
 - [FirstFT: Pentagon eyes Ukrainian interceptor drones to counter Iran](9f5c22e2-8d3a-462f-a26a-196710383342.md) · *ft*
 - [Trump tells AI companies they need ‘PR help’ over data centre backlash](8585a851-f7a3-4409-a852-b385d39157f9.md) · *technology*
+- [Beige Book shows US prices still rising](6ea16868-3e7f-4b57-8f38-74d376b811a2.md) · *ft*
 - [US congressional panel votes to subpoena Pam Bondi over Epstein files](efe176cc-9d36-4fe6-bfa6-ae30dd502ee2.md) · *ft*
+- [UK to further curtail rights of asylum seekers](cac2d550-5547-481f-938b-5d01983f716f.md) · *ft*
 - [Obesity jab users show lower risk of alcohol and drug addictions](899f2d49-af16-4b68-a33a-9edf294678c8.md) · *ft*
 - [Elon Musk battles Twitter market manipulation case in court appearance](c75ec647-4fc9-44d0-9396-256dac8142cc.md) · *technology*

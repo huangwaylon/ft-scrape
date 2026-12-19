@@ -1,6 +1,6 @@
 # 2026-05-03
 
-28 articles · [May 2026](../README.md)
+43 articles · [May 2026](../README.md)
 
 - [Trump says he is reviewing Iran peace plan but would consider new strikes](fb1aae4a-ec0c-48ed-bf0a-6639071499d3.md) · *ft*
 - [Canada’s TMX aims to spur mining listings boom in Australia](a5ca62bd-7e04-4f1c-9714-3fa4af18b126.md) · *markets*
@@ -13,20 +13,35 @@
 - [Why co-CEOs might suit our tumultuous times](5ce73977-f133-468b-b79f-67099f42a98a.md) · *ft*
 - [Investors pile into clean power as Iran war drives push for energy security](9921f2b5-c910-4cec-a50f-cad453935a1a.md) · *markets*
 - [IMF criticises EU governments for ignoring energy subsidy warnings](8b4cb5a2-67ab-4313-bce1-b77f542eeed5.md) · *ft*
+- [Inside the Swedish factory helping to re-arm Europe](626ba18f-13b7-4e1a-bd3d-895239353aa1.md) · *ft*
+- [Chicken wars ruffle feathers in Paris suburb](8090bb09-6cf7-4714-a8a1-eb9f17500d85.md) · *ft*
 - [UK backs away from funding pledge to protect nature overseas](a0723c34-73b1-4c09-aea0-2ffc32c47357.md) · *ft*
 - [Detroit carmakers warn of $5bn commodities shock due to Iran war](a24a24f6-064b-4f00-a339-edf597596d5a.md) · *markets*
 - [Francisco Partners in talks to buy payments company Moneris](bf55a925-e049-47c0-9983-9c0e5d16eaef.md) · *markets*
 - [US Department of Justice loses a quarter of its lawyers](a1316aae-83d9-4e2a-87aa-93de964bbbe0.md) · *ft*
+- [US blocking tactics delay global shipping carbon levy talks](05631ee7-fcea-46f7-8dfb-7aac365d5960.md) · *ft*
+- [Will the Iran war amplify the ‘second China shock’?](3acc349c-437b-4b09-8008-e6eb04052612.md) · *ft*
 - [Donald Trump’s green new deal](fb275aae-355f-481f-ab30-999d861b7d42.md) · *markets*
 - [There is method in the market’s madness](adbcd764-fe3d-4662-acbb-35db34616050.md) · *markets*
 - [America’s political identity crisis](68f5fb2d-6434-47f2-bc5a-2115dd3c82a3.md) · *ft*
+- [Lebanon needs help to secure its economic recovery](79eeb92a-da05-42b7-9a31-25785c03059c.md) · *ft*
+- [Trump administration cites national security to widen clampdown on wind farms](74d8cf6f-aa17-4a24-a621-e26b1bad2e1e.md) · *ft*
+- [US pullback on long-range missiles leaves Europe exposed](9651dfac-90c7-416f-bfcc-dfb1eaf0a9f7.md) · *ft*
 - [Banks seek to offload risk to avoid ‘choking’ on data centre debt](08aba5e4-5834-4e79-a48d-989a2c5bad0f.md) · *technology*
 - [Trump’s strategy of accommodation with China is a historic mistake](1445c85a-7b3e-4daf-b68b-2a95a4c6aa24.md) · *ft*
+- [Dubai food conglomerate IFFCO set to go into provisional liquidation](5da22110-795a-4c16-bb70-fae0dfbbd0e2.md) · *ft*
 - [Business school professors’ picks](76e3b3b2-0fbb-4ed9-85a1-a3fb044e6d40.md) · *ft*
+- [Business school professors’ picks](e25f5bc3-bcb1-4bdb-8572-c566139c2f54.md) · *ft*
 - [Business school professors’ picks](1236769b-ac6a-4722-b508-aa63a1f811d7.md) · *ft*
+- [Business school professors’ picks](2894d2f0-dcfa-4037-9d9e-5456f3bd01c7.md) · *ft*
 - [Business school professors’ picks](713a5400-ae7f-4f9d-a882-3565af4b77d5.md) · *ft*
+- [Business school professors’ picks](5f10cb74-8c79-4a56-a2cc-56f4208e6c91.md) · *ft*
 - [Greg Abel leaves unanswered questions about Berkshire’s war chest](ab525fb8-6de1-4f2d-b37f-52f23ad48eac.md) · *ft*
 - [Business school professors’ picks](82dc653f-be39-40f1-a93f-bb54739c1e8f.md) · *ft*
 - [School economics class: The great American data centre divide](266e189f-3445-4053-ae6f-187127ca49cd.md) · *ft*
+- [School IB Geography class: Donald Trump’s Iran war withers Kenya’s roses and strands its tea](a214c520-6a8d-4e78-b353-9773a884c7b1.md) · *ft*
+- [US to ‘guide’ stranded ships out of Strait of Hormuz, says Trump](7ec081ca-3b1d-4fbe-b29a-a3b0b08efc41.md) · *ft*
+- [UK and EU to start formal talks on Ukraine loan scheme](42f7f3fb-5c7c-48e9-ab8d-617841d80878.md) · *ft*
+- [FirstFT: Iran warns US Navy against entering Strait of Hormuz](48413825-50ed-4a76-8361-09efeb17432a.md) · *ft*
 - [FT Crossword: Number 18,363](8015f81d-54e9-48d7-bb6d-4aecba061f5b.md) · *ft*
 - [School sociology class: The kids staying away from school](fd5a6af0-aef2-418c-90b9-ab768c060894.md) · *ft*

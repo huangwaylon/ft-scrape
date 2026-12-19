@@ -1,32 +1,39 @@
 # 2026-02-06
 
-99 articles · [February 2026](../README.md)
+116 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,287](7436c961-e5c1-429f-b0b3-d4fb42d8468d.md) · *ft*
 - [Starmer apologises for being lied to by Mandelson](6d544ebe-b891-4bff-a4bb-6f7f85783512.md) · *ft*
+- [Lord of the Flies — a beautiful, haunting and confusing adaptation](98d82c6d-c8be-4f00-824f-a4236b57dff5.md) · *ft*
 - [Letter: A reminder that models are tools and not oracles](8c3b61e8-0f3e-458f-9cfd-ab6ae96dd134.md) · *ft*
 - [Letter: Moltbook’s travails are no different to human agonies](44fb0595-3769-4a35-a5ea-954faea7dbba.md) · *ft*
 - [India's stock market is failing to match growth in economy](a66a9783-c736-4609-b410-ba9b297866b4.md) · *ft*
 - [Letter: A European perspective on technological autarky](a29ca461-c8e7-42b3-b03f-feb4dc6b94ea.md) · *ft*
 - [Letter: Why Lord Frost’s Brexit wishlist is not realistic](1cba0475-e7f3-4ff2-9d29-4a303967c5b8.md) · *ft*
 - [Letter: It’s time investors looked beyond the G3 economies](f85721f0-0e06-4181-bcd3-708ccdf19cdd.md) · *ft*
+- [Letter: Recalling an English novelist’s take on venal men](c09ceb97-c8bb-4887-b626-51e116bb980a.md) · *ft*
 - [Letter: Your ‘Davosian’ guide has pride of place on my wall](5eca3a35-4eaa-4556-ba9d-ce090988014d.md) · *ft*
 - [Letter: Named and shamed — how the FT might assist the UN](b83851ee-500e-4703-9467-30ec2b67a2b9.md) · *ft*
 - [Letter: What retailers give up when chatbots do the shopping](c77c26a6-6fde-40a2-9092-d658021b09bf.md) · *ft*
 - [Sanae Takaichi taps anxiety over foreigners to gain Japan electoral edge](7f314584-4865-4237-ac06-67b013481460.md) · *ft*
 - [Big Tech’s ‘breathtaking’ $660bn spending spree reignites AI bubble fears](0e7f6374-3fd5-46ce-a538-e4b0b8b6e6cd.md) · *technology*
 - [What do Chinese gold traders want? Three more years of Donald Trump](936e6679-a773-4d06-a6cc-fbf99e7eecd1.md) · *markets*
+- [What an economist eats for lunch (in 2026), with Tyler Cowen](4c850eb3-44c0-4f80-a035-aedead4f7288.md) · *ft*
 - [A crunchy week for chipmakers](b383cfa2-0fd0-48ed-b623-4e348610ae54.md) · *technology*
 - [Are tillandsias the ultimate house plants?](c60c3ff8-67e0-4d75-9071-b7cc5048f1bc.md) · *ft*
 - [‘I thought we’d be faster and I was wrong’: Sanofi chief defends R&D pivot](20e9e672-3120-4fcd-8cf2-cc2c0613046a.md) · *ft*
 - [There’s no business like snow business: the company that creates the perfect piste](5703f7b0-dbe5-426d-8b78-5b3842cda14e.md) · *ft*
 - [The multimillion dollar business of sports ceremonies](355343e2-808c-4163-94da-40010d744af3.md) · *ft*
+- [The Roof Beneath Their Feet — on higher ground](9396c47f-f94d-42ac-81a9-bae35cd7edef.md) · *ft*
 - [These natural sleep aids actually work](b88e4044-5249-441b-acc5-3e1cba19867d.md) · *ft*
+- [Should Alpine architecture be more boring?](0e73eb23-0221-41c0-920e-b292a4ed8d1e.md) · *ft*
 - [Salter House founder Sandeep Salter: ‘I love nightgowns in the day’](2a2286a0-9f04-4e0d-b6ab-493bbf95f34c.md) · *ft*
 - [The fake Saudi prince who fooled a nation’s elite](7301398d-4bfc-4411-a542-2fc73ddb14c9.md) · *ft*
 - [Labels on statins overstate side effects, study finds](a25aae08-6bc5-4af2-805f-3400a4729ba8.md) · *ft*
 - [Donald Trump’s policies dent international travel to US in blow to tourism sector](8f6d4196-6f61-4be9-8cb7-1d93253e4e8b.md) · *ft*
 - [Climate change is reshaping the Winter Olympic Games](05490087-d784-4b74-9d03-17799ee75ac8.md) · *ft*
+- [Inside Jeffrey Epstein’s social Ponzi scheme](826949fc-118e-4708-b1a3-b938bc82db82.md) · *ft*
+- [Team GB embraces snow sport talent as it chases record Winter Olympics haul](49ef10cd-0e6b-4a7d-8d63-7001c4882411.md) · *ft*
 - [Trump and the normalisation of deviance](35adacb7-7881-4d99-a6b4-d6f2e81c901a.md) · *gillian-tett*
 - [KPMG pressed its auditor to pass on AI cost savings](c891c47c-b21f-4e0f-84b3-b80c794eff3d.md) · *technology*
 - [‘Culture of silence’: Germany’s Heraeus accused of ignoring fraud whistleblowers](3b24896f-4f67-4bc5-8b69-ace0a20989a3.md) · *markets*
@@ -45,11 +52,14 @@
 - [Privatising the Fed’s balance sheet](e21a8dd2-99c2-4be6-a7fe-7bf9b4065218.md) · *unhedged*
 - [Transcript: The triangle of confusion](5424f822-9eb0-4212-9d67-948873fdcae3.md) · *ft*
 - [Fiat and Jeep owner admits to losing touch with ‘real-world’ needs of drivers](0c812d51-6775-4edc-8803-522d7cb18198.md) · *ft*
+- [Trump praises ‘very good’ talks with Iran but warns of ‘steep’ consequences](5edc63d6-8870-426e-9397-0d64d288aca4.md) · *ft*
 - [Chief of Mandelson-founded lobbying firm quits after Epstein backlash](b3ccd08b-d316-49be-9f36-9d5cf252415d.md) · *ft*
 - [What to eat – and when – to get better sleep](daa78a76-032e-451e-9170-90638e32ddb9.md) · *ft*
 - [The expert guide to buying beds](a2c06eb4-d0e0-4304-93f0-9b7a724ad426.md) · *ft*
+- [In bed with Leonard Baby](29007d25-1dba-4243-9a01-32fc5ddac021.md) · *ft*
 - [Why Al Carns is gaining ground as MPs mull Starmer’s replacement](0748eb0c-0569-4e03-ad8c-3981dcf5352c.md) · *ft*
 - [Do smart people eat better?](c39f7d5c-2a93-4d35-96b3-d6f7e33029ca.md) · *alphaville*
+- [Word Circle Number 95](7a55e31c-1c6d-4524-b1dd-3c2ee00eee00.md) · *ft*
 - [Mini Crossword Number 95](83e83b07-0b68-4a50-94b6-cd520d3339e2.md) · *ft*
 - [Bitcoin investor’s company helped draft law to enable libertarian Caribbean development](50c2f8e0-a0a4-4433-805d-46e9e0345d4a.md) · *markets*
 - [EU warns TikTok over addictive feeds and risks to children](3d19372c-4922-4cdd-896c-8e3a81ecd3ba.md) · *technology*
@@ -57,19 +67,23 @@
 - [Jeff Bezos gutted the Washington Post. Can he revive it?](f430690e-0ec3-4dbc-b677-e0e6882c5588.md) · *ft*
 - [19 buys even Sleeping Beauty would awake for](4a72996a-de17-49bb-92f3-790703ad684f.md) · *ft*
 - [Do I need to cut back on Deliveroo?](4f755727-21b8-4446-8aa1-c11027db2ea6.md) · *ft*
+- [Police search Peter Mandelson’s homes as part of misconduct probe](844d2276-c565-4171-b7b1-32be743428e3.md) · *ft*
 - [Russian military intelligence official shot in Moscow](a7c98b8b-c476-4480-b01d-037cd633b2d6.md) · *ft*
 - [Tank maker KNDS dismisses investment interest from rival Rheinmetall](0a0147fa-9c33-4daf-9866-06eeef8b322d.md) · *ft*
 - [Tom Broughton: ‘I steal my ideas — and my homes — from 1930s modernism’](62f8686c-836d-4334-aa5a-f1f2b9d77d25.md) · *ft*
 - [Ørsted’s US projects back on track after court lifts Trump-imposed suspension](3e220182-2906-4164-8322-42134da7759b.md) · *ft*
 - [Noël Coward’s The Rat Trap is more than just a teenage curio](4b986969-f1ff-4974-bb4e-8efdeb2f275d.md) · *ft*
 - [After the fall: San Francisco is on the upswing](4d68a29e-4cf4-46da-8cf4-dbf69c1ac170.md) · *ft*
+- [FT Weekend Quiz solutions](465123c2-c475-41ba-91fe-b82cf38102f4.md) · *ft*
 - [FT Weekend Quiz: Burkina Faso, Sheffield and Glen Matlock](569091ec-8fad-41ad-b9a5-53f88253124c.md) · *ft*
 - [How a long-standing pledge to protect the Amazon began to fall apart](7156234b-236a-4a75-b609-fdad7e9575f3.md) · *markets*
 - [FT Weekend Magazine Crossword Number 779](d66397a7-2fd0-4342-b9b9-49c99aa5453b.md) · *ft*
+- [Neighbours of proposed Chinese ‘mega’ embassy seek judicial review](c5caa835-e197-4489-bf01-be7017184531.md) · *ft*
 - [FTAV’s Friday charts quiz](b8b78820-ea33-4588-84e9-4011d95425a9.md) · *alphaville*
 - [Islamabad mosque bombing kills more than 30 people](eaa142ae-4c96-4f0e-9cd7-295523e7a75d.md) · *ft*
 - [Kalshi chief Tarek Mansour: ‘We’re pricing the future’](a4cebf4c-c26c-48bb-82c8-5701d8256282.md) · *markets*
 - [How prediction market traders reinvented the bond](3382195d-b417-4fc8-9c2e-17f38027a635.md) · *alphaville*
+- [Bezos’s calculated vandalism of the Washington Post](5ca360e9-a526-4dce-b241-fb31fcd31fd9.md) · *ft*
 - [Mandelson, money - and the risk to the prime minister](b5b3f709-ff8d-4a22-9d4f-1609775bf52b.md) · *ft*
 - [Tech stocks rally strongly after three days of heavy selling](d1d851cf-05d3-4639-a7a1-1d9d8970d012.md) · *markets*
 - [Japan’s KDDI finds up to $1.5bn in fictitious revenues](75e9d61d-38af-4e45-a4df-71da6d99352e.md) · *technology*
@@ -79,6 +93,7 @@
 - [Epstein propelled investment career of UK power broker Ian Osborne](8b040e4d-c22d-4881-997c-a2d065d610a8.md) · *ft*
 - [Funding the Muskverse will require ever more audacious moves](282c3faa-f0ab-4a9f-b6f7-698c6baab6ae.md) · *technology*
 - [French farming posts first trade deficit in nearly a decade](c2729975-892e-493b-b2d8-e49347f2c1c7.md) · *ft*
+- [Counting the cost of money in politics](1e766aec-a39e-4f94-817b-1f01a40ebdf2.md) · *ft*
 - [Shell dumps EY after breach of independence rules](b5a84120-8c33-4656-92d2-b021d0ab5761.md) · *ft*
 - [Why Rio Tinto walked away from Glencore](610363bf-3fcf-4f9d-8531-fb35424d5ed4.md) · *markets*
 - [Warsh studies](99e845ab-36ad-4ca7-bc6f-9cd43718e02a.md) · *ft*
@@ -87,6 +102,7 @@
 - [Keir Starmer’s weakening grip on power](dcfda2fa-67d4-4858-b16a-b82352b5f7e3.md) · *ft-view*
 - [AI.com bought by Crypto.com founder for $70mn in biggest-ever website name deal](83488628-8dfd-4060-a7b0-71b1bb012785.md) · *markets*
 - [Directors’ Deals: WHSmith finance boss builds stake in a show of faith](38e4be73-0fe1-4d39-9d20-c9afb7995970.md) · *ft*
+- [Stockpickers: Watches of Switzerland, LBG Media, Filtronic](19d4ebdb-2389-4b25-aa03-073e325de619.md) · *ft*
 - [The disappointing randomness of currency hegemony](6b4ffb57-8e96-4efe-9c87-485dff0e72b0.md) · *markets*
 - [Canada opens consulate in Greenland in show of support for Arctic island](7c785b93-7cda-4ffd-9f15-7f6a0de9360e.md) · *ft*
 - [Prediction markets’ warp-speed growth is their biggest risk](58bd3c02-def3-4ff9-9ae4-c89a6413dd55.md) · *markets*
@@ -101,3 +117,4 @@
 - [Transcript: Mandelson, money — and the risk to the prime minister](547eba92-c7f2-480e-a731-44d6811a7778.md) · *ft*
 - [China warns US arms sales to Taiwan could threaten Trump visit in April](06e27fb5-bc9e-4b3d-ac20-7b54757e044e.md) · *ft*
 - [US launches antitrust review of $83bn Netflix deal for Warner Bros](fc91a7db-f99f-4f26-81ca-3be78bfa4ce4.md) · *markets*
+- [US announces crackdown on copycat weight-loss drugs](c290585e-5a08-46da-b249-910a96a0179b.md) · *ft*

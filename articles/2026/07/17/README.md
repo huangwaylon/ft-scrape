@@ -1,37 +1,81 @@
 # 2026-07-17
 
-33 articles · [July 2026](../README.md)
+77 articles · [July 2026](../README.md)
 
+- [England out of World Cup after 2-1 defeat against Argentina](abd5c114-3bda-40d8-92ad-502ec6f44521.md) · *ft*
+- [Letter: Nato’s European future requires EU reform](fefc463f-9a34-4aa8-b948-9115b7bb12c0.md) · *ft*
+- [Letter: A medieval precedent for modern shipping lanes](db105b98-c22a-4296-aa38-fc6b09d67425.md) · *ft*
+- [Letter: Measurement errors still sink projects](e25acfe7-49dc-40a8-9897-da3ffe56422f.md) · *ft*
+- [US escalates attacks on Iran as it expands range of targets](119c8222-89ce-4c45-ad77-9bb4aab06bdd.md) · *ft*
 - [India eyes market comeback with $1bn IPO for SBI Funds Management](fac7a8cc-f7b9-4183-b338-f217e0a66d81.md) · *markets*
 - [Xi Jinping sets out China’s goal to be global AI leader](ddb316b4-c6ae-4b9b-9d4a-63d63201d4fc.md) · *technology*
+- [In Nepal’s hidden valley](7a15e0e5-0b9b-4200-95b6-fba551dbb484.md) · *ft*
+- [Keeping trade on track when crisis hits](aabd3d93-4e3b-4bac-a647-5938ef3c84cd.md) · *ft*
 - [Keeping top talent in the age of AI](8adbffe3-f5ee-444c-b9b2-5dbf659f7004.md) · *technology*
 - [AI isn’t destroying entry-level jobs. It’s changing them](6cb9570b-dccd-46f5-b42a-4d0b7b5de35a.md) · *technology*
 - [Reinventing the legal apprenticeship](f8412f2d-6d63-40c1-a29c-697eef3967bc.md) · *technology*
+- [Abramovich foundation chief accuses UK of blocking his salary](f50ed2c0-b12b-48d0-ae94-2cd28b5ed5ed.md) · *ft*
 - [Narendra Modi steps up India’s hunt for uranium and critical minerals](c5868e2f-8d19-4393-93be-2ad726a636a1.md) · *markets*
+- [Hotel group Accor hired law firm to investigate conduct of CEO Bazin](3bf0b475-21bb-4420-8402-57999ed91628.md) · *ft*
+- [Writers with an itch for unseen nature](f8268bf2-2aa3-44f0-81c7-cb29a0b61518.md) · *ft*
+- [MLS Commissioner Don Garber: The World Cup shows Americans care about football](58aa62ae-85cc-48ab-9bfc-b9a6e8551c3c.md) · *ft*
 - [Revolut and Spotify investor warns Europe over reliance on US tech](cdc3adb4-50d3-4fea-b197-b9256fe10ed6.md) · *technology*
 - [The dangers of investor fatalism](e7039185-9c0f-4a55-bb16-3caccb619c00.md) · *gillian-tett*
+- [How far will Iran go for the Strait of Hormuz?](ecf0a6cc-5de2-4a48-95aa-d0a459e5aff8.md) · *ft*
+- [Why Iran is returning to war](22fdb2d5-b454-4a65-9aa9-e56371533ccf.md) · *ft*
 - [‘A casino for investors’: leverage brings huge swings to world’s best-performing market](26ef9428-9445-4b34-8bdf-51166c7d4b3b.md) · *markets*
 - [Investors say BoE should slow or stop long-dated bond sales](8e5be93e-558e-4e7e-9d9f-0243d8b08ad2.md) · *markets*
+- [Lamine Yamal: the baby in a bath tub who became a crucial cog for Spain](06c0371b-d73c-4060-8993-9ed2e0d54a85.md) · *ft*
 - [A Europe that’s losing at tech could still achieve quantum supremacy](24e1f2bb-8de5-43b1-980c-7b73c94bfb21.md) · *lex*
+- [Anglian Water hands chief £1.3mn in retention pay despite bonus curbs](c332bfd2-56cd-42c3-a30f-7ad8fc930e43.md) · *ft*
+- [EU to give industry more time to pollute and more funds to clean up](c3c33e7b-8faf-4f06-b281-112117aeeb5a.md) · *ft*
+- [Transcript: The US-Iran war has not triggered a food crisis — yet. With Adam Hanieh and Susannah Savage](7ad8c163-9cf8-4412-b88e-19e4c42d008a.md) · *ft*
+- [Transcript: Andy Burnham ghosts the UK business community](32dabc1d-a8f1-4e29-b724-5ac5af4e4821.md) · *ft*
 - [FTAV further reading](10abf2f8-751f-431f-a547-66134a38af55.md) · *alphaville*
 - [The mega-IPO glut comes with a containment problem](cecc06f9-f9ad-4532-a0db-985185ba551f.md) · *alphaville*
 - [Who pays for AI?](05976c31-3a30-4d25-b1cb-6a2559014c1f.md) · *unhedged*
 - [US chip stocks notch up worst week in more than a year](79a15abd-5892-4f1c-b038-b09a1ceecabb.md) · *equities*
+- [Burberry boosted by healthy US demand as Iran war takes toll](189bc42a-2787-414b-9933-8c8f573475cd.md) · *ft*
+- [Seven super swimming spots in Europe](cf8d6ed2-820e-491c-ad44-ef6f0f5ae315.md) · *ft*
 - [FTAV’s Friday charts quiz](df2259c8-f5a8-40b9-97a4-a7884c0f6625.md) · *alphaville*
 - [EQT boosted by strong fundraising momentum and earnings growth](abdac343-bed0-4e4d-ae63-de2605090b3d.md) · *markets*
 - [Apple targets dozens of OpenAI employees with legal letters](1b8c9d52-88a9-426b-ba47-f1811f859166.md) · *technology*
+- [What are the rules for power napping?](a6b9584b-3785-4132-ba2a-e7a49980613e.md) · *ft*
 - [What happens after the Bank of England has declared balance-sheet victory?](38a41021-930a-48ef-81f2-e3d492443b90.md) · *alphaville*
+- [Mini Crossword Number 118](e3dcb82e-410b-466e-bd47-324c42ea2600.md) · *ft*
+- [Word Circle Number 118](75e2bce4-afb2-49e6-877a-a3f934ae371b.md) · *ft*
 - [How smart tech is being weaponised in the home](8a424dc2-13cb-4eb6-86d0-a3193d710359.md) · *technology*
+- [Binary Puzzle Number 118](c7e6217c-be10-4cc7-b72e-a61b426ad365.md) · *ft*
+- [Andy Burnham’s Britain in seven charts](2b9d2e63-9aff-4dce-a597-5494cbd12c2d.md) · *ft*
 - [I’m suddenly not loving my UK shares like I used to](478fe638-84d5-4eab-a2c5-5b43ec106bdf.md) · *equities*
+- [Trump envoy’s tour on $450mn superyacht stirs anger in Italy](f5773412-4604-4078-9fc9-41b715326572.md) · *ft*
+- [Oceanographer Sylvia Earle: ‘We are on the edge of being consumed by nature’](376ae0b4-305c-4a24-8e67-711e318d3e4f.md) · *ft*
+- [FT Weekend Quiz: Brenda Fricker, Margaret Thatcher and Queer Eye](b25a868e-1e26-426a-9f47-846fc14f6376.md) · *ft*
+- [FT Weekend Quiz solutions](eac5b2eb-b775-41c5-abb8-a9e55b4f83d6.md) · *ft*
 - [ConocoPhillips joins BP on redevelopment of supergiant Kirkuk oilfield](8f8f57eb-1ec2-4a07-917c-0c646569ee7f.md) · *markets*
+- [Andy Burnham will find that hope is not enough to govern](cba7f3d7-fe03-4946-a17d-375d6c96e461.md) · *ft*
 - [Chinese AI models narrow cyber gap with US rivals](21c10336-61bc-4743-82e3-acabfc7d540d.md) · *technology*
 - [Apple briefly leapfrogs Nvidia as world’s most valuable company](9586223a-8339-4a57-9e2f-251899ebd211.md) · *equities*
+- [Burnham eyes Jonathan Reynolds to lead beefed-up business department](fec8b92e-081f-469f-b1c0-576316c75def.md) · *ft*
 - [Reformation IPO bets fast fashion can keep up with Big Fashion](e26c1356-9e14-40f9-8c07-8833a74aa120.md) · *markets*
+- [Lionel Messi, Argentine legend with nothing left to prove](5918b421-187f-4dc5-8acc-b6c7d5b937cf.md) · *ft*
+- [Robert Jenrick’s wife knew in 2024 about foreign payments to his top donor, lawyer claimed](48e28711-9c94-4a8e-99ed-7b0de1840b47.md) · *ft*
 - [Trump Media pitched $100,000 monthly fee for fast feed of president’s posts](e466df85-fa3b-4a7f-a4a1-ae04d66db99f.md) · *markets*
+- [Anglo American poised to sell De Beers diamond business to former CEO](88bd18dd-60e6-4b6f-9e5b-1931f4171a1d.md) · *ft*
+- [Chanel offices searched by Italian authorities in labour abuse probe](2998fb6c-22c7-432e-9eef-fa6e62e4cc77.md) · *ft*
+- [Stockpickers: Celebrus Technologies, Cohort, ME Group](8440f76e-2e20-4102-895f-c9387f20d22d.md) · *ft*
 - [SpaceX and the myth of independent Wall St research](ce345155-d897-4f49-b7c8-13680e3b5434.md) · *markets*
 - [Directors’ Deals: Middle East conflict casts shadow over Energean](662e7dd6-5fda-4fad-a6e8-cf69ee97cd96.md) · *markets*
 - [EU set to delay fines for breaking methane rules after US pressure](e121d6ad-6d5f-4895-bacf-aff56d5a2eeb.md) · *markets*
+- [Jeffrey Donaldson seeks to appeal child sex convictions](ac42361f-44a5-4448-8ab6-f32497428314.md) · *ft*
 - [Britain’s Burnham and nostalgia for a semi-imaginary past](5fdb4431-e714-40d3-afe6-44b7f0f9fcf7.md) · *ft-view*
 - [How long can oil markets absorb the Hormuz shock?](55f5860b-6ef0-42ed-a87f-c49af6ef9d29.md) · *markets*
 - [Meta and Anthropic in talks for up to $10bn data centre deal](0ae58f76-3386-464a-9248-090cc68e9864.md) · *technology*
+- [Burnham takes Labour reins as focus shifts to delivering on vision](cbe9b7a5-55f5-47ac-8d30-333faf1322eb.md) · *ft*
+- [Reform UK volunteer who made homophobic remarks hosted patrons’ event](1c59a4ef-b553-4b99-9c3a-10c28fb2108e.md) · *ft*
 - [Moneysupermarket to launch investment platform](9d2b5d8f-fbf8-454d-8603-2f1313c2b29c.md) · *markets*
+- [The Burnham era begins: Mahmood set for chancellor](1a3e03b0-bd7a-41de-bf3f-92ed5c723773.md) · *ft*
+- [Transcript: The Burnham era begins — Mahmood set for chancellor](7cd3da2d-61e8-41fc-b1f7-def7beafd8cf.md) · *ft*
+- [Donald Trump threatens Canada with tariffs over ‘invasion’ of wildfire smoke](fa4e24db-9324-47e2-8512-a581ca9c1aba.md) · *ft*
+- [Ann Droid review — Diane Morgan stars as a chaotic caregiving automaton in BBC comedy](04ccccf0-5012-4860-8f78-fca89237e07a.md) · *ft*
+- [FT Crossword: Polymath number 1,396](4c9fce70-cd4d-4cb8-bad7-0e6a182ed1e7.md) · *ft*

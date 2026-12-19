@@ -1,15 +1,22 @@
 # 2026-05-18
 
-46 articles · [May 2026](../README.md)
+76 articles · [May 2026](../README.md)
 
 - [Letter: Election of so many rookie councillors may end in tears](c4486dd0-f305-4cbb-83de-c6a5e43c08ba.md) · *ft*
+- [Letter: Starmer’s great sin is he’s not flashy](f30ee6e0-f74c-45d8-9c3b-fa35ce063eb7.md) · *ft*
+- [Letter: How the UK can become a global fintech hub](81792d31-398e-4536-8399-32d3541ce93a.md) · *ft*
 - [China warns of ‘severe’ global conditions as economy shows weakness](5b1dcd37-7567-4302-9f7a-424ec7e43ee0.md) · *ft*
+- [The graduate job coaches offering access to ‘unwritten rules’](cf762bb4-98dc-454f-bca3-c365d2791d00.md) · *ft*
+- [Why executives are having to fight harder for management course funding](ff23e63e-e7f0-47d6-8f44-cd02fe58b422.md) · *ft*
 - [London and Milan top twin FT executive education rankings](6a4e928d-5397-48ab-a89d-1eb363a602ee.md) · *ft*
+- [Executive education challengers raise pressure on business schools](ccebc75a-4b1e-4265-bbb1-27117f8c8673.md) · *ft*
 - [What I learnt from my executive education programme](5578d882-c957-43eb-a0eb-ac8e18fd3610.md) · *ft*
 - [Business schools move beyond the basics to teach collaboration with AI](b90ab9aa-a5cc-4f2d-8f28-30fbec4b3984.md) · *technology*
 - [Are we at the tipping point for global energy supplies?](b0283843-21e6-42e2-bc71-b98cacf107f7.md) · *ft*
+- [The Islamists battling Sudan’s ruthless paramilitaries](1ee1dd82-ccdc-4da0-9d75-c8af3bbcd70b.md) · *ft*
 - [Sweeping the strait: the companies gearing up to clear the Gulf of mines](1a71f5cf-504c-4e28-af26-29d464634cd2.md) · *technology*
 - [Why luxury brands are courting tennis stars](d2dda018-2627-41b0-aecb-7ca2f0f7a955.md) · *ft*
+- [This Little World by Nandini Das — the cosmopolitan story of Tudor England](914e1bd8-4cc8-40a4-9f41-632789b37caf.md) · *ft*
 - [BoE should not be ‘trigger happy’ on rates, says top official](95a51a35-950f-4143-a20b-088f7c42b4ff.md) · *ft*
 - [Investment firms look beyond Iran war to expand in Middle East](d4dd2412-57f9-4973-81e1-c637e148f8d6.md) · *markets*
 - [Mortgage costs rise sharply on Middle East conflict](5e7f4da1-6cb4-44d8-9bce-4ddad53c7fd1.md) · *ft*
@@ -20,31 +27,54 @@
 - [Jim Ratcliffe’s Ineos makes €200mn bet on chemical sector peers](978bda91-9215-45f8-861f-5c616cddfa4b.md) · *markets*
 - [Iran war hits Americans with $40bn fuel bill](32ff9d8d-0103-42f8-8a78-10e2216b8fe2.md) · *markets*
 - [Defence groups clamour to delay US ban on Chinese rare earth magnets](4d6651e1-17ff-4a72-b30b-065322cd58d0.md) · *markets*
+- [EU plans to force companies to buy parts from non-Chinese suppliers](57b4852c-f323-45b8-b8d0-5a6426dd781e.md) · *ft*
 - [European oil refiners and airlines have ‘almost zero’ jet fuel shortage concerns](ceaaff8e-719f-4fa6-b64f-491c05fb2fcc.md) · *markets*
 - [Cambridge Science Park launches £3bn expansion plan](d74dea05-3054-41e7-9556-8f4debed3763.md) · *ft*
 - [Anthropic to brief global financial watchdog on cyber flaws exposed by Mythos](7d309f94-3618-4511-9778-d1447799c5e4.md) · *markets*
+- [Transcript: The Bethlehem Project — Democrats battle over their party’s future](e69d5285-03c1-4f8a-9ff1-6d6a90ac8cf1.md) · *ft*
+- [Private capital firms circle L&G](2c00f2dd-7210-4855-a1bc-2f5e1eb64af7.md) · *ft*
 - [China is not Japan](381fa2a2-cb54-4d2d-bcf0-c05dd493264d.md) · *alphaville*
+- [EU races to find deal compromise as Trump tariff deadline looms](d92d63a4-460d-416a-ae72-5e87a20a77c0.md) · *ft*
 - [Fears of Samsung strike ease after court ruling](8e708b02-96cf-44be-8ac0-d1b6022bff11.md) · *technology*
 - [Bonds extend sell-off on inflation fears](1a33355b-b080-49f6-88e1-e613843a8af0.md) · *equities*
 - [FTAV’s further reading](2596cc2f-3608-4c86-8f22-60f9fbbe369d.md) · *alphaville*
 - [Bonds bad](73039afd-a0b4-4ce7-9875-40b1fb312073.md) · *unhedged*
+- [Ryanair suspends guidance after surge in jet fuel price](e95fecf1-d161-4e99-aec5-b7b30f0c3379.md) · *ft*
+- [Activist hedge fund pushes Premier Inn owner to put itself up for sale](5f1a43f1-8aac-44f8-b0c2-62ed3acf58ca.md) · *ft*
 - [Anglo American strikes $3.9bn deal to sell Australia coal business](fd0b01f6-7f7f-4560-8f07-778d49902796.md) · *ft*
+- [Burnham vows to reverse privatisation and austerity if he replaces Starmer](692bdf31-1cd1-4c63-9c69-60f2e3b5b398.md) · *ft*
 - [Ford plans successor to best-selling Fiesta in bid to revive European sales](a8478749-3889-447d-aaf3-ba350fd217ac.md) · *ft*
+- [UK must keep cutting fiscal deficit, says IMF](9b33b7b7-5f55-45b8-a207-f82e932df1e6.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](f2f1ec20-95d8-436f-bc34-ed6ab3f6bf17.md) · *alphaville*
+- [Shakira wins €55mn tax battle against Spain](d447f2e2-1799-40f5-9c30-8320b769ddcf.md) · *ft*
+- [A peaceable Trump-Xi meeting may set up follies for the future](92d0f0ca-285f-4309-806b-e09d1a9362a5.md) · *ft*
 - [The UK must embrace its libraries in the age of AI](fea28150-fef4-460d-a83a-3e77fa4a2a56.md) · *technology*
 - [Tank maker KNDS comes late to European defence boom](1f757c62-8d90-4af0-9c27-f1b8281330dc.md) · *lex*
 - [NextEra strikes mega deal with Dominion to create $420bn US utility](a17f615a-cf05-4079-92a8-a8ab6370ae98.md) · *technology*
 - [The Beloved film review — Javier Bardem simmers in tense father-daughter drama](e0cab8b2-6dd6-4710-884f-ee3a24d1c55d.md) · *ft*
+- [Nigel Farage’s accounts challenge claim that he paid for £1.4mn house with TV fee](88ce53de-8994-47b1-86ec-4c49b6b9cb50.md) · *ft*
+- [US strikes kill ‘more than 20’ Isis militants in Nigeria](39c5e4d0-e9a8-4c76-977c-baa4319b5818.md) · *ft*
 - [US-China summit: postgame analysis](b3848645-19d3-4b7a-abfa-657c8d79b164.md) · *ft*
 - [The Bank of England’s oil shock modelling has gone awry](1e57f004-6af0-4e50-b162-981fd9ab2338.md) · *alphaville*
 - [UK plans to relax key banking rules set up after 2008 financial crisis](81f0698c-07d7-4d9d-9f01-0e7d0d7e0461.md) · *markets*
+- [Baseball is learning to live with shorter attention spans](f499089d-a104-44ad-9773-1ef31715afae.md) · *ft*
+- [Trump administration creates $1.8bn fund for victims of government ‘lawfare’](9a0d6eee-8c63-4299-97ea-f9cccbad5566.md) · *ft*
+- [Saint Laurent’s chief says luxury must work harder to retain customers](e0481c0b-7f90-48ee-ac1c-c6a722282f6b.md) · *ft*
 - [Citi strikes €15bn partnership with BlackRock for private European lending](65602a81-ee5b-4b65-803d-a7570fb5d5c8.md) · *markets*
+- [Nabucodonosor opera review — Anna Netrebko leads La Scala production of peerless musical authority](27c4d603-b6d5-4503-9a83-54a9c90adc93.md) · *ft*
+- [Autobiography of Cotton by Cristina Rivera Garza — truths told through fact and fiction](8c924938-d077-41db-a81f-7b4e54baf397.md) · *ft*
+- [Drake releases three new albums — and his most engaging work in ages](09b986e7-438d-4ac1-9a16-7a698a69ee3a.md) · *ft*
+- [Keir Starmer vows to fight on ahead of Burnham by-election](2383fb29-ab65-4e87-934e-b201a0336f0b.md) · *ft*
 - [NextEra bets there’s no such thing as having too much power](b7d39e2e-ab17-4b9a-9cda-9c778487f8a7.md) · *lex*
+- [UK prepares multibillion-pound boost for joint stealth jet project](7c9cfe0e-7ac9-457c-b111-b9f7bfea9a74.md) · *ft*
 - [Uber leaves door open to Delivery Hero takeover by increasing stake](668d44f5-f6d4-4992-be45-223a045a9941.md) · *technology*
+- [Dior boss Delphine Arnault says brand will be ‘cautious’ on pricing](f5a7234d-ec4b-4736-9440-bb834d1bf55c.md) · *ft*
 - [The cracks in the Putin edifice](7cc7357b-446d-4cbe-9438-f505dd457c3d.md) · *ft-view*
 - [Elon Musk loses OpenAI case after 2 hours of jury deliberations](cfc4de0d-0c45-42ee-843d-c2abf7638733.md) · *technology*
 - [US drops criminal fraud charges against billionaire Gautam Adani](434fe893-570f-4449-9806-008807feb0a2.md) · *ft*
 - [US eases Russian oil sanctions in bid to contain Iran price surge](df5fca22-d057-444f-b430-32623b196d00.md) · *markets*
+- [FirstFT: Elon Musk vows to fight on](005e2867-813e-4424-9fff-35be865d3862.md) · *ft*
 - [Project Astra: the $420bn merger powering the US AI revolution](4850e61e-df5b-4219-85cc-f039af545110.md) · *technology*
+- [British Airways seeks up to £10mn from Heathrow after baggage system chaos](42cc3bc4-f33a-415b-ae75-cd36fe43ed67.md) · *ft*
 - [SpaceX IPO set to hand $20bn stake to one hedge fund](f0838802-a923-43eb-9ea1-331cf6b5f038.md) · *markets*
 - [Standard Chartered to replace ‘lower-value human capital’ with AI](ff678495-2a99-4a70-a340-31c0f8094b4c.md) · *technology*

@@ -1,29 +1,53 @@
 # 2026-05-13
 
-63 articles · [May 2026](../README.md)
+137 articles · [May 2026](../README.md)
 
+- [Donald Trump’s plan to discuss Taiwan arms sales with Xi Jinping rattles Asian allies](156bf437-b5a8-40de-98c5-1ffe47d88b70.md) · *ft*
+- [1MDB financier Jho Low asks Donald Trump for a pardon](86010fcd-8161-49dd-a267-1e08eb919911.md) · *ft*
 - [Will Chinese companies still move to Singapore after Manus crackdown?](8774ab60-e94e-4386-b8f9-e89caaa5d11f.md) · *technology*
+- [JPMorgan reshuffles investment bank chiefs amid wider shake-up](113ddfa2-7322-45f2-ac10-59bb1b302444.md) · *ft*
+- [Transcript: UK bond vigilantes ride again](772e8cef-7823-4ad8-a80a-3df0bce6871a.md) · *ft*
 - [AI Labs: Google DeepMind plans its comeback](139a9794-5a23-435f-9564-9bea54ae9114.md) · *technology*
 - [Why money is the biggest shared hallucination in human history](d9fc38d8-5811-428e-804c-d1c31033e027.md) · *gillian-tett*
+- [State rebuilds after ‘monstrous’ rains amid risk of repeat](877b3161-ecd0-413d-9670-b9ad7f0211b4.md) · *ft*
 - [Crunch time for Rio Grande do Sul, Brazil’s ‘gaúcho’ state](0d222459-7501-4cfb-94b4-f71003e9b90b.md) · *ft*
+- [Brazilian wine aims to make its mark on world stage](9e8eeef9-aca7-4cc2-84a9-03f4db3fdceb.md) · *ft*
+- [Rio Grande do Sul’s farmers battle ever more extreme weather](1b55747c-33c6-4e43-8e24-4ca294237353.md) · *ft*
 - [Amazon’s Panos Panay: We’re not necessarily going after a phone](99ab7093-d680-40ad-baa7-1c32302bb363.md) · *technology*
 - [Call for entries: UK’s Fastest-Growing Companies 2027](074dfb1f-3aef-4527-af20-94e293ea0a4b.md) · *technology*
 - [Porto Alegre nurtures growing list of new technology ventures](606613f9-f965-4e18-9fad-91054a23d513.md) · *technology*
+- [Diary of a garden rescue: Patrick Grant goes tree hugging](ab324498-b66f-4cae-9ed5-56e9b2592828.md) · *ft*
+- [Brazilian gunmaker Taurus eyes shift from civilian pistols to military contracts](0f39167b-fd66-4146-80ed-2265aaa21299.md) · *ft*
 - [JPMorgan is finally rolling out its consumer bank in Europe](41c4c05b-9850-44cb-ba70-029f2cadbed1.md) · *markets*
+- [Hormuz crisis prompts hoarding of vital supplies](cb1bc242-a00b-4ec6-b5f2-6a1c0ae3b519.md) · *ft*
 - [Hormuz closure stalls construction projects as material costs soar](aa8971d8-5240-4c11-9c16-7da75e212982.md) · *markets*
+- [The Iran war and the future of cheap flights](a8f9aa9b-94f7-4188-8c53-e18b614c373f.md) · *ft*
 - [Euroclear plans to accept HK-traded Chinese bonds as collateral](d2d0b529-9596-4695-ab57-8c5942f0e41b.md) · *markets*
 - [Private credit isn’t the problem — concentration is](a3409d5d-4e75-4a3b-9f4d-6791c0118c2b.md) · *markets*
+- [UK inheritance tax plans for pensions could cause family disputes, experts say](6238f133-c3a7-4b96-aa25-8f4ec2551111.md) · *ft*
 - [Jeff Bezos’s Blue Origin weighs first external fundraising](3715879c-35ac-400d-9e01-7171fd76b86c.md) · *technology*
+- [Data: you don’t know what you’ve got till it’s gone](46d7c52d-9ef6-4a44-a241-a1eaab64a321.md) · *ft*
 - [Europe’s few AI plays soar as US tech frenzy goes global](adabe0fe-3418-4f06-8c08-98db21250a49.md) · *equities*
+- [Why artists’ love for opera will never die](b4aa8efe-49a5-424e-9cf2-a32756acc97a.md) · *ft*
 - [Nintendo needs Super Mario once again](aab871cf-5dcd-4698-a4fe-8de3230c0fdb.md) · *technology*
+- [Don’t let bad thinking scupper your house sale](9c935553-23aa-49f7-869c-a701e21d322e.md) · *ft*
 - [Who do gilt investors want to lead Britain?](3e1c5173-bdb0-456c-9d00-398ccf0d5a60.md) · *markets*
+- [Trump is up against China’s great wall of confidence](8db82813-85e1-4f82-83fd-fc224b605565.md) · *ft*
 - [MUFG seeks to offload risk tied to $2bn of private credit loans](580f7625-56a0-4858-91da-f7698bd7e672.md) · *markets*
 - [Why global imbalances matter](1bbd3463-1022-4c98-9840-df9b671a3d41.md) · *martin-wolf*
+- [UK veterinary group CVS targeted by activist investor](4e75d862-858f-4f3e-b9ba-17c3e139dbff.md) · *ft*
+- [The takeover that’s the talk of London](096ed1e9-f776-450d-8a56-c5859d2234ee.md) · *ft*
+- [What could government policy look like after Starmer?](43435e26-2a2a-46c9-a206-0cc3f8cc7065.md) · *ft*
 - [BuzzFeed and GoPro learn nostalgia does not pay the bills](2932ffbd-cae3-4760-988c-f3dd318c3e30.md) · *lex*
 - [Correction: Heard and McDonald Islands](ebc4faa4-6596-4981-b661-e6f415fa38e6.md) · *ft*
 - [MSCI to cut some of Indonesia’s biggest companies from global indices](9536c89a-e778-41a6-b408-b30df0a58c6d.md) · *equities*
 - [Letter: The leisure illusion](dbf46c07-5850-4e28-ae56-08566696cd53.md) · *ft*
+- [Letter: Here’s a plan to get HS2 back on the right track](5d5d7644-901f-4dce-b02c-30d84ce6ab3d.md) · *ft*
+- [Letter: Ruminating on wealth and favour — and the afterlife](754d0461-cb3f-4899-81f5-a30fea3cf7a8.md) · *ft*
 - [Letter: Northern Ireland electoral maths adds a further twist](a94c9c00-14cf-44df-bc0c-cebe6afc8a39.md) · *ft*
+- [Letter: Reasons to question an original hypothesis](f2dc4c06-4775-4e12-9df3-8de37039ea80.md) · *ft*
+- [Letter: Dollar-denominated debt didn’t help the Mexicans](770d5bb4-c306-49f3-8dcf-ab9c0d995c53.md) · *ft*
+- [Letter: Carbon impact of turning US farms back to prairie](26c37e50-4624-4198-af34-48b603db2936.md) · *ft*
 - [Miami got NYC’s billionaires. Will it get their businesses?](668b3c95-ad9e-484b-b57c-cbc8e3988127.md) · *alphaville*
 - [Rich northern states demand strict rule-of-law conditions for next EU budget](80f3f7ea-b861-41ea-b0d2-b94ceebfade5.md) · *ft*
 - [FTAV’s further reading](1a560812-3372-43c7-9dd9-5c81ba0b1f44.md) · *alphaville*
@@ -31,37 +55,87 @@
 - [India more than doubles tariffs on gold imports](99e57544-97a6-4a39-aa2f-13dce681038b.md) · *markets*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](01d1bcf7-e809-4543-80d9-57ee87edd127.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](0b6a250a-b2a6-47eb-9e6d-5ef918ee4cb6.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](2adc217b-103c-4f0a-aaaa-9da2c2043eed.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](30ea8b45-9185-4f42-a89b-a00af91ea2e7.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](31c3ecb0-07b8-4a41-a6aa-8598bb3bd1bf.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](36f0d5ed-529f-4116-8b82-30ca746bce84.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](44438bb4-5a04-40af-8cd8-a1620cef868f.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](4a55e159-639a-478d-a9ec-cebf55502d62.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](4fd36a51-0244-45da-b07b-4d3f3b587c0d.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](502bdf6e-ed7f-4a3c-93cd-0337b24ac98b.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](5239e338-311c-47f3-9131-7c21bff99bc9.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](6615f26d-546c-4942-be55-c7c9bb3eb348.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](6a14a630-cb95-4938-85e6-55527df956d8.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](713e6bf3-3607-45b1-978b-f16454859982.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](72684cb4-4298-4b40-bd7d-4f52d54c6678.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](7a068472-fb8d-4251-83d8-467e90be0f38.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](7d67f6be-1e35-4585-8271-99434fccc422.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](843fc2b8-a0b1-460e-bfbd-feacbb68cf94.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](8667785f-6e16-4eb8-89f5-2dcf7263c8aa.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](9148e014-8b7e-4e38-817a-5c2f8510977f.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](9d786e1f-8c61-498d-b36d-4486af4bc305.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](a9cc7598-08e4-46f2-abdf-5255522c170e.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](b904ce54-5f5f-4de8-8b9b-840f69007370.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](c5d57246-8669-4844-93ac-89e4fd123d0d.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](c8ea8859-6a36-4b46-82d9-d184a204e31f.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](c9d0b60f-af94-488d-8f46-d05f512f3dbd.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](ce6afe2b-5823-4fa3-8246-a9fff18455fb.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](cf17ef01-029e-4b46-b495-a0ff80050e49.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](cf4af00d-98d5-4950-bf54-31a7c107fc4c.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](dd555714-aae2-4e1b-b7d6-b798a15a8cf0.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](e5749694-8749-4350-97a1-703f92a3546e.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](fa43abfb-c301-4ce9-b005-fef9adab10c1.md) · *ft*
+- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](fa456f8e-9e08-4556-ab4b-577a09f944b2.md) · *ft*
 - [Intertek set to agree £10.6bn takeover by private equity group EQT](eed61c87-d37d-4a05-8239-c814165688c1.md) · *markets*
 - [Defence tech start-up Anduril doubles valuation to over $60bn](000673dd-1832-438d-b5e7-b3ec17944b17.md) · *technology*
 - [SoftBank profits surge on $25bn gain for OpenAI stake](85b9fe04-0d70-482e-bd27-9c87c1ebfc01.md) · *technology*
 - [IEA warns of further ‘price spikes’ as oil inventories plunge at record pace](c5ac196f-d141-4710-ab54-4c50216ab900.md) · *markets*
+- [Keir Starmer’s failure to lead makes his downfall inevitable](d37c8cf9-ea49-4c9a-b178-714acbc78a04.md) · *ft*
+- [Labour’s wishful thinking problem](9b35ec2a-a788-4ab4-90e3-6818d4711d86.md) · *ft*
 - [BYD says ‘flash-charging’ will help its EVs take market share from petrol models](ce9a2318-287c-4c07-89ae-3d8582ed5501.md) · *technology*
 - [GameStop makes big bet that governance doesn’t matter](374419d6-78a2-4f0e-b030-484a87c02bea.md) · *lex*
 - [Vistry’s shares plunge as discounted house sales erode profit](89da6b4d-ce4c-4444-9bdb-891d3b2d3dbe.md) · *ft*
+- [An art-and-craft lover’s guide to Patmos, by Leda Athanasopoulou](7e5c3744-da4b-403c-8223-f69a8c2b379e.md) · *ft*
 - [Why scrapping quarterly earnings is a bad idea](8a42a683-2f1a-41b9-a9f4-5efed4e967ac.md) · *markets*
+- [Trump cuts to grocery subsidies bite US food companies](df832d87-0cd7-4918-a578-cf089c81711a.md) · *ft*
+- [Made in Sarajevo – the Bosnian craft boom](16a139a0-540e-4fec-ae10-3160c43545fa.md) · *ft*
+- [Wary China braces for Donald Trump’s visit](127e16f5-f8e7-49e8-85b5-69323911485d.md) · *ft*
 - [Architects are taking their design cues from kids](0e6e8e1c-d112-403f-ad70-c06131c791da.md) · *ft*
 - [The rise of the American corporate gerontocracy](f24dc56a-7f03-437b-9ab2-b612bbe80a33.md) · *alphaville*
 - [How the dream of a non-profit OpenAI died](26fbe8ab-4a21-44d4-be60-11f416d104a2.md) · *technology*
+- [Czech arms group tests Berlin and Paris with offer for stake in tank maker KNDS](53c7d604-3c8a-4eeb-bcd6-b71359f922b7.md) · *ft*
+- [Nigel Farage faces investigation over £5mn gift from crypto billionaire](3ac372a0-412c-43ae-a294-8f7779c0b45b.md) · *ft*
+- [Badenoch is underpriced to become prime minister](d0f2d8c9-2799-43bf-8f6d-c1939e59ee2b.md) · *ft*
+- [Poland accused of helping ICE deport Ukrainians from US](74bafa10-9e13-4c6c-aead-5ec668723812.md) · *ft*
+- [The indelible appeal of tattoos](37f0594c-0eea-47ae-973d-77c761270ad5.md) · *ft*
+- [What was in the King’s Speech?](4017ceef-7122-4bbe-8975-6221c88e0736.md) · *ft*
 - [US sells 30-year bonds at 5% yield for first time since 2007](11233902-2054-4ed5-b647-26402e7b58bd.md) · *markets*
 - [Why UK assets are attractive despite the storm](253cfb6e-74de-49c5-8394-92214e34428c.md) · *markets*
+- [School politics class: Britain’s elections in maps and charts](c580da89-671c-4048-b29f-7fc1ae0e0f88.md) · *ft*
+- [Boots to appoint outgoing Currys boss Baldock as CEO](ecb633a1-2c5c-49a0-886e-5f190ad4ae22.md) · *ft*
 - [White-collar workers report growing feelings of ‘AI brain fry’](0ba3bd4f-cc3a-4cad-8a8e-76925da2a711.md) · *technology*
+- [From Daljit Nagra to Sylvia Plath — a round-up of the best poetry books](c1293113-b7ad-41ee-b8da-064f99dc7e75.md) · *ft*
 - [Private credit is not ‘a cancer’, says Wall Street’s top prosecutor](02090fe2-7d8e-4d70-bb6e-9604a4dc91bf.md) · *markets*
 - [Crispin Odey settles sexual assault claims](1729edd9-4708-4cef-b709-89cc3b308bfd.md) · *markets*
 - [Eric Trump joins Beijing trip as family-linked group chases China deal](8fc422d3-a943-48c5-9119-d823e62f115a.md) · *markets*
+- [Greater New York at MoMA PS1 is a capacious celebration of the city’s artistic life](6a2362dc-d977-436a-b703-0e5a054ab682.md) · *ft*
+- [New York cuts transport prices to World Cup matches it is hosting](64d0d203-4b9f-494d-8a06-aea0cf74b276.md) · *ft*
 - [Brown-Forman’s $17bn bid rejection leaves a bitter taste](23eb0905-45b0-4ecc-b12a-5bd9fbb0b40f.md) · *lex*
 - [The battle for the soul of Labour](b0f90ec3-8094-447e-9cf1-96019978c5f6.md) · *ft-view*
 - [Italy’s Ludoil agrees to buy Beny Steinmetz-linked Sicilian oil refinery](8562cf9a-aa4a-4fe3-b669-b522d1c1588b.md) · *markets*
 - [Shares surge in debut of power producer favoured by Trump energy agenda](fd5ca76d-23b7-42b5-a09d-0a1fd7d1de01.md) · *markets*
 - [Saudi Arabia launched strikes against Iran](bbab4ea7-bb54-47fd-98c9-bb66fb52c78f.md) · *markets*
 - [What can we expect from the Fed under Kevin Warsh? You asked, we answered](a53c2628-094b-4524-95d8-4eab1f48ce15.md) · *ft*
+- [How could a challenge to Starmer’s premiership play out?](8035196d-47eb-4705-b5a8-2420324b794b.md) · *ft*
 - [UK regulator pushes private credit groups to share more data](e455b060-a5e6-4e6e-83e3-bf9bab1ac495.md) · *markets*
+- [Elon Musk’s settlement with SEC raises ‘red flags’, judge says](352966b3-568c-4cf8-aa49-19053d07c672.md) · *ft*
+- [UAE denies Netanyahu made secret visit during Iran war](04cd19ab-cd59-4169-aec2-bcd46192b7ff.md) · *ft*
+- [Weaker UK cities at risk from higher minimum wage, think-tank warns](c0d29fa4-0689-41b1-b75a-e933c1c9e732.md) · *ft*
+- [Starmer prepares to fight leadership bid by Streeting](f566714c-d611-4d9e-94f0-e1c01bdbb8c0.md) · *ft*
 - [FirstFT: Xi Jinping issues Taiwan warning in talks with Donald Trump](c7298d14-cfd6-4899-b354-ae7f5d4d0815.md) · *ft*
+- [FT Crossword: Number 18,372](7d75384c-6c74-4fae-bb4d-4990d0278749.md) · *ft*
 - [Nationwide to crack down on payment message harassment](3d706661-9efe-45ec-a195-b41ce8633ab9.md) · *markets*
+- [UK estate agents at gloomiest in two years amid Iran turmoil](eea11b19-261e-446d-a9c1-fb05db77d07e.md) · *ft*
+- [Citadel tells key researchers to relocate from Hong Kong or quit](70ab1705-8c9c-4dce-b9cb-1e517cdd8349.md) · *ft*
 - [AI chipmaker jumps to almost $70bn valuation in IPO](4848fbef-d9af-46ee-b6ef-ad344a7a3814.md) · *markets*
 - [GameStop’s Ryan Cohen threatens to take $56bn eBay offer to shareholders](e11c447d-6ee7-46a0-a593-894076c3f36c.md) · *ft*

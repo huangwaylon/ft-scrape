@@ -1,28 +1,49 @@
 # 2026-06-25
 
-47 articles · [June 2026](../README.md)
+90 articles · [June 2026](../README.md)
 
+- [A decade has passed since the UK left the EU](b0ab087b-bf27-497c-ba1f-737a23e9eb0b.md) · *ft*
+- [Letter: How Europe can talk trade in multiple tongues](2f668b7f-64d3-4490-b778-762056e1ce81.md) · *ft*
+- [Letter: UK should step on the gas in the North Sea](de5aa13f-919e-4df4-9441-8302a1345b0d.md) · *ft*
 - [Robot nation: China’s bid to beat its demographic decline](c8731833-10ca-4a12-bfe4-8ebb2584ec68.md) · *technology*
+- [Venezuelan earthquakes leave hundreds dead and injured](4eb25cfb-1b1e-4f9d-9562-3f8a3b9078c1.md) · *ft*
 - [Oil price back at prewar levels as Gulf flows pick up](7a05c821-491f-41a7-8d03-53183fbbb719.md) · *markets*
 - [The profits boom is a mixed blessing](7ff4ed69-015f-43a1-8fc8-9acf346104b5.md) · *markets*
+- [Hot property: five homes for sale in Marrakech, Morocco](9e75fc4a-80f5-414b-90ad-08bdb06ba2dd.md) · *ft*
+- [Stalled subsea cable projects threaten Middle East digital ambitions](5e6ce736-3a48-406a-933a-ed215370bd16.md) · *ft*
+- [The Nord Stream Conspiracy — a murky space between peace and state-on-state conflict](aa87c45e-89ef-4347-a565-33bbc93c8cea.md) · *ft*
+- [Wear in the World: the diamond bag charms loved by the Dubai jet-set](908966f5-3c9a-48c4-b56f-81f4e04b8e55.md) · *ft*
+- [Tate Modern’s Frida Kahlo is a blockbuster with a fatal flaw](76d92dbb-7ac4-447a-b32e-1bde45eb24f3.md) · *ft*
 - [Meta looks to AI to review harmful content in cost-cutting drive](39251a31-4a9d-4870-b86c-dc6353d67fdd.md) · *technology*
 - [Cathie Wood’s bet on football group turned crypto hoarder backfires](1cf89b8a-b4d9-4588-8ad0-7af5f9f25a9e.md) · *markets*
 - [Aircon stocks become next hot bet as Europe wilts](05d6b072-f480-45d3-9f00-1207fb2b75d2.md) · *markets*
 - [NHS England admits key data does not prove Palantir’s effectiveness](9348bc28-fd7e-4f53-9121-548b9363e148.md) · *technology*
+- [Q&A: What the Isa shake-up means for first-time buyers and investors](05265f3c-7f2d-465f-ab94-87489bad60bc.md) · *ft*
 - [What if ideas aren’t getting harder to find, after all?](72b96cb4-15f3-4bfc-a0b7-dabc31bbe1fa.md) · *technology*
 - [Mongolian footballing minnows meet the cruelties of crypto](fd83cd4c-7c2f-446b-938b-cf6664d44aa3.md) · *alphaville*
+- [Insurers slash war premiums for Strait of Hormuz ships](b62d823c-865b-4fa6-a492-1cd65d3400cb.md) · *ft*
+- [Shareholders push Ocado board to oust chief Tim Steiner](21213c39-1024-4998-b9fe-936f5ccda593.md) · *ft*
 - [The future of TV: lots of choice, lots of hassle](3b4e94c4-0ce8-421f-be85-41ae51e110a9.md) · *technology*
 - [Boaz Weinstein is half right on Workspace’s valuation rut](5ac0f4fe-5289-4871-8e36-86ba32470600.md) · *lex*
 - [Patent cliffs aren’t the only driver of biotech M&A boom](9e79e41b-707b-47ed-9c75-1779a7978f68.md) · *lex*
+- [Unions combine to try to stop Ed Miliband becoming chancellor](74410b7b-cee2-48e0-84d5-77b567530dc3.md) · *ft*
+- [Transcript: European defence stocks face uncertainty](f2438292-7cc3-4d75-b604-198f97542b01.md) · *ft*
+- [Transcript: America’s waning power](e0989b3d-971e-4e1c-b439-ff6f949c2fd4.md) · *ft*
 - [South Korea delays plan for new single-stock options amid record volatility](b08c7e63-aeae-4980-b681-6eea05be7114.md) · *markets*
+- [Bank of England to keep steady all year amid ‘second-round’ worries](5e62308a-6890-4c77-b86a-d688156a152d.md) · *ft*
+- [Brussels picks up pace on Draghi economic reform agenda](f272d6ab-8702-4153-9933-946b07f72a88.md) · *ft*
 - [FTAV’s further reading](ac883759-3a3a-4f78-b3f0-9e9b257f433a.md) · *alphaville*
 - [They think it’s oil over](410bb8e5-dc93-459d-af41-bef7eeafdfc8.md) · *unhedged*
 - [EasyJet in talks with Castlelake after rejecting £4.9bn takeover offer](155406ff-e4fc-470a-abaa-d9526c5b3e59.md) · *markets*
 - [Qualcomm vs Nvidia and drones vs dogs](88607186-a7d8-4888-9e8b-00e8f8059e1e.md) · *technology*
+- [Andy Burnham’s ‘No 10 in the north’ won’t excite everyone](cebed072-0946-47dd-9460-69287fb71139.md) · *ft*
+- [Senate Democrats investigate Trump family-linked group over Venezuela business push](f709e51c-97ab-4136-9335-4d80f252ce26.md) · *ft*
 - [Beating the market is even harder than you think](299b4cd0-9ce8-431e-aaec-3f7b8d704910.md) · *alphaville*
 - [Micron shares jump as blockbuster results spark Wall Street tech shake-up](b3ad976b-9967-4952-92ff-822a8e253fb1.md) · *equities*
 - [Cheat sheet for an EU financial geopolitics plan](f421ed4e-0c2c-4a2b-9551-81d109855045.md) · *markets*
+- [Trump’s culture wars are a goal down](32c29833-632a-423f-9e76-6f34dd9a6bb0.md) · *ft*
 - [How much compute does the world really need?](a5475746-510b-4b3f-8039-3fea1fb7c207.md) · *technology*
+- [Market gloom reduces number of homes facing ‘mansion tax’ in England](dfac46da-91b3-45e2-8209-997071de6aae.md) · *ft*
 - [Robots are coming to the oil patch](01a72e2e-8620-44a3-85ce-7aa3b22495b3.md) · *markets*
 - [Donald Trump — EV salesman extraordinaire](60d81e0e-64bd-40fe-bbf4-e8ecc38a418d.md) · *alphaville*
 - [SpaceX bond sale signals markets are in ‘bubble territory’, warns Allianz CIO](40b0666b-8214-4162-a82b-d74ba464eabc.md) · *markets*
@@ -31,21 +52,43 @@
 - [Apple increases MacBook and iPad prices by 20%](0f067265-2baf-4b6e-8fb2-ed56daef6f3c.md) · *equities*
 - [What bond markets want from Andy Burnham](08d94eaf-b5dd-4801-bb40-525ca4f41a5d.md) · *markets*
 - [Anthropic has hired an economist with . . . interesting views on human survival](bb04671c-4377-4231-96ef-0f8e57ed5d1b.md) · *alphaville*
+- [Donald Trump faces off with angry Republican caucus](760e5582-9803-4b21-a92b-58acfee71d93.md) · *martin-wolf*
 - [Untethered Goose Game](1daf6066-885e-4acd-bda9-c51d85587875.md) · *alphaville*
 - [UK housebuilders warn of ‘shockwaves’ as tariffs on steel imports double](fff41b8a-0dc4-4df6-9716-94fe7efab48b.md) · *markets*
+- [Rising PCE inflation reinforces hawkish Fed turn](59dee44a-7cf3-44d5-a6e9-751d9683806a.md) · *ft*
+- [Andy Burnham needs to simplify UK taxes, says adviser Haldane](3f1dc9a3-33a6-4115-8bfa-09934f60caa9.md) · *ft*
 - [UK arm of Crédit Agricole to pay £32mn to clients of WealthTek](acb7f092-482b-4f79-a164-fc1bb16bbba6.md) · *markets*
 - [Ryanair scraps family seating fees after regulator launches probe](5378a93f-f0ed-4f94-ba8e-0c8bf50a6c28.md) · *markets*
 - [Iraq pushes Opec to let it pump more oil](1e59c76b-d1a4-4df7-8378-5219db3a3b80.md) · *markets*
+- [The Bear review — fifth and final season is as repetitive and messy as a busy kitchen shift](bf19d8b4-408d-4f2c-b31c-2f059de43ff5.md) · *ft*
+- [A Private Life film review — Jodie Foster turns amateur sleuth in playful French murder mystery](a098ea7c-2222-4da0-86aa-e460d4678fbb.md) · *ft*
+- [RH, the $3bn furniture brand, has moved into Mayfair](3e0c1bf7-5d28-4167-8b36-bbffbfdd4f4e.md) · *ft*
+- [Sinatra the Musical review — a stylish tribute that never gets under the skin](4e741d03-3b87-4d9d-8af9-5ba8ab806639.md) · *ft*
+- [Trump’s Iran deal is better than ongoing war](6fdf9e75-2998-4e26-8e97-92635d6b34da.md) · *ft*
+- [Blue Heron film review — a 1990s immigrant family story of startling narrative depth](798d2e32-1db7-4278-a239-f43dbab97629.md) · *ft*
+- [The Last Viking film review — Mads Mikkelsen delights in a deadpan comedy of grand delusions](7de8123f-03f6-494e-9f8a-f8f525230044.md) · *ft*
 - [Competition intensifies for Anthropic and OpenAI ahead of IPOs](8c02de04-5516-405b-941d-289e586d8eb8.md) · *technology*
 - [Andy Burnham will have to make tough choices](efe3ff38-c4a3-4733-917b-33ba0de5a2f7.md) · *ft-view*
 - [TotalEnergies to account for role in greenhouse gas emissions, court rules](bb08a4cd-a3b2-4719-8b71-66eb4aa170df.md) · *markets*
 - [Tesco’s return to broadband should be a profitable side hustle](060238c7-3d48-46d7-9c8d-f4d8e27e762c.md) · *lex*
+- [Electricity prices soar as Europe battles heatwave](5609310d-923b-47d0-b690-37a1c89e6097.md) · *ft*
+- [Head of UK’s biggest union backs Ed Miliband for chancellor](27f10e40-9e9f-43aa-b1b8-a432d69d79cd.md) · *ft*
+- [Jair Bolsonaro’s wife accuses stepson of ‘stab in the back’ in election feud](38901e65-a9fd-4d6e-8939-fb277a6bbec6.md) · *ft*
 - [VW’s Everllence sale shows even ailing carmakers have hidden charms](5b8fbc5b-4369-4fdf-b47e-f7dc71feefad.md) · *equities*
+- [Live special: Ten years after Brexit](f3b604a2-e06a-466a-a2aa-81c94545bd5b.md) · *ft*
 - [Tech shares zigzag](1a2c5010-945b-4b6d-aadf-4d7d6502fce7.md) · *markets*
+- [Transcript: Live special — Ten years after Brexit](b1215a06-48f9-4f3c-a10f-e1ca6855a691.md) · *ft*
+- [Taxpayer funding for royals will rise to £138mn amid Buckingham Palace works](a6c17770-0ffa-4c7d-920a-d370da85cab3.md) · *ft*
 - [India’s military speeds up orders for weaponised drones](7a9fbeca-3bf9-4e5f-a863-d71df35d2133.md) · *technology*
+- [FirstFT: Wall Street buys Warsh’s tough talk](6452087f-a6ef-4a24-ae67-92bd3817d613.md) · *ft*
 - [Ethical AI rows open way to wave of litigation](64fc2514-c545-49d6-afd4-5c49426824c6.md) · *technology*
+- [Meet the FT Law 50: shaping the future](2531e887-ecec-43a3-a03e-dc15c87694bb.md) · *ft*
 - [Law firms look for clear gains from AI](d910c356-d9d6-4579-9f08-92cb33ead55b.md) · *technology*
 - [In-house lawyers aim to shed the grind, not the people](58e48c38-9074-4aeb-864c-10acdf1eba03.md) · *technology*
 - [Wall Street law firms ponder fresh era of insider trading risks](94b71177-0245-4002-b0d3-4161b8853066.md) · *markets*
 - [Legal sector can use psychology to beat fear of AI](c8cee8ed-bfaf-4630-b53a-4405f5daaf0b.md) · *technology*
 - [How AI is powering new law firm structures](6f8f7acd-8afe-42bb-a5c7-89fffe1af91f.md) · *technology*
+- [Starmer locked in stand-off with Mahmood over her push to sack migration minister](6feebba7-f436-48f5-940b-93903258ed8a.md) · *ft*
+- [FT Crossword: Number 18,410](148a336d-0033-4c41-81cb-f2c4b6dc5408.md) · *ft*
+- [Venezuelans search for survivors after devastating earthquakes](2cd60e15-2b30-48dd-9af1-faa68e4758c8.md) · *ft*
+- [Jamie Dimon upends succession race at JPMorgan again](d289abbc-c6fd-431b-9c97-85ffa88853f6.md) · *ft*

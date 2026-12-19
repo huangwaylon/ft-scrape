@@ -1,25 +1,36 @@
 # 2026-06-09
 
-48 articles · [June 2026](../README.md)
+77 articles · [June 2026](../README.md)
 
 - [Letter: Ageism in advertising](e855898e-ee52-4fd6-86bc-401f92ad9e0a.md) · *ft*
 - [Letter: AI allows sellers to peel away consumer anonymity](c1aaea9b-551e-49c5-a213-f3ef555b0719.md) · *ft*
+- [Letter: UK wealth exodus wave has crested but the tide has not turned](efe5d56d-386c-4d6b-bc80-8c3818ad7992.md) · *ft*
 - [Has India lost the AI race? Not entirely](1f456605-4d56-40d3-a3f7-16ad75045f27.md) · *technology*
 - [Israel’s war strategy strains relations with US](c82cd896-7a95-465c-a0a6-3fce3faa9df9.md) · *markets*
+- [Fifa faces empty seats as 180,000 World Cup tickets hit resale market](ac26baee-691d-4e77-9fbf-756aaa463b63.md) · *ft*
 - [Fintechs offer fix to Africa’s financial problems](ca6c59eb-341f-4d9b-b6a6-050ab3e9951c.md) · *markets*
+- [Africa’s manufacturers struggle against the odds](aee42d33-4913-4390-864c-49f2de32540e.md) · *ft*
+- [MC Escher — the mathematical visionary who had trouble with numbers](c331ced6-b5aa-4fa9-88f4-7bec2c212349.md) · *ft*
 - [The unlikely corporate winners of AI](5ede9d4d-3989-49b5-a282-4722c8d8fc59.md) · *technology*
 - [How Violette Serrat sold her French beauty secrets to the world](7f9a64e5-b0d0-460c-835c-9fa56773a9ce.md) · *ft*
 - [Hungary deploys AI to track alleged Orbán corruption](0c4406da-4ffa-4de9-981a-d5117559cc35.md) · *technology*
 - [Is your home ready for the ‘highlight of the astronomical year’?](c88341a6-ace4-4a74-8358-167ea1914bfc.md) · *ft*
+- [Are you a ‘Pilates gremlin’?](d1df9439-ab93-48ed-badc-1024598afdd6.md) · *ft*
 - [Earnings, not valuations, are fuelling the US stock market](81dcf3a6-2570-48b9-96c7-36a3b4d36767.md) · *markets*
 - [ASML chief warns EU against directing chip supplies](ae7e66f1-1174-4812-b848-d6efd4f9379d.md) · *markets*
 - [Renault to cap defence revenue at 5% as it pushes into drone making](182c4016-3ff6-4583-9eba-49d89cef5ec7.md) · *technology*
 - [BP investors push for change at ‘mismanaged kingdom’](efc11045-0554-45ea-b293-a4fc9a69ea93.md) · *markets*
+- [New Covent Garden’s fruit and veg have gone upmarket](d0ce7f26-d2b7-4b5d-b36f-89d82a8366f6.md) · *ft*
 - [US and Japanese banks boost fossil fuel finance, campaign report says](67029f37-3b60-47bd-9fc9-91d543dfc09f.md) · *markets*
 - [Was 17th-century New York really this well behaved?](3353e461-bbc1-4039-be2f-2edb473f2144.md) · *ft*
+- [UK’s Ajax armoured vehicles set for £250mn funding boost despite delays](476abce0-3a9b-42fc-8cab-0d3618607614.md) · *ft*
 - [SpaceX’s $1.78tn IPO asks investors to buy Musk’s moonshots](70fa49e3-1014-4412-890f-c7fe91497db9.md) · *technology*
 - [Investors warn Scotland to avoid long-term debt to limit independence premium](8fe63968-21f7-4911-8468-7d13a91f167a.md) · *markets*
+- [UK turns to imported chicken as demand surges](75526f34-3ebf-4342-91ac-de7e0e9aefb2.md) · *ft*
 - [There is a simpler option for making AI pay its way: tax it properly](318620d3-c6b0-417c-9483-c2065ff8b6a3.md) · *lex*
+- [How the Natural History Museum became Britain’s most popular attraction](25202b0a-72f9-4cfe-ba92-5e7e1f26b8f8.md) · *ft*
+- [Why the film industry needs franchises like Star Wars](2371b204-c37c-4471-93a0-31a48e3c361d.md) · *ft*
+- [Gender divides emerge as big factor in Burnham by-election](fc237625-8a6e-46b9-8243-190516ab3eb3.md) · *ft*
 - [Why are we still arguing about the industrial revolution?](f8379b23-f029-4274-b508-5452d965ad28.md) · *technology*
 - [EU capitals to rip apart ‘sacrificial lamb’ first draft of new bloc budget](4e9b2c0f-f979-40b6-82c2-360fe68ee7a2.md) · *ft*
 - [What Aristotle can teach us about AI-enabled quantitative investment](d9420326-c0ea-43f9-8ffc-a6d4a461e64e.md) · *alphaville*
@@ -30,23 +41,41 @@
 - [Asian tech stocks rebound after Wall Street embraces AI once more](f9367c83-c291-4446-bf12-8282e5169812.md) · *markets*
 - [Dutch supercar brand Spyker wins crypto backing in latest revival bid](223afb01-062e-4b27-b352-3f81d5ed4e56.md) · *markets*
 - [PwC investigated by accounting regulator over WHSmith audit](282948aa-76c4-4d5b-887b-35323fe6a8a1.md) · *markets*
+- [Christopher Bailey acquires Burleigh pottery](fdd5e7bc-70aa-4234-a948-e59380a9ccec.md) · *ft*
 - [Drug gangs harness tech in arms race with Europe’s police](1b1333ca-55e6-4012-a92a-1797f0f6f2a1.md) · *technology*
+- [Airbus plans German-led alliance to replace doomed fighter jet](b326330d-41fa-45df-ab3d-7826b16bf7c9.md) · *ft*
 - [Oil market defies predictions of summer supply crunch](78638fc1-8780-4521-9ad1-0793e11604ef.md) · *markets*
 - [So long Tate & Lyle, stock market trivia titan](0f11d7d3-1104-4d32-91f4-8f5ceb861745.md) · *alphaville*
+- [Bubblegum gems are summer’s sweetest trend](1ce03d36-c0bf-4da4-83dd-ef12bca31cab.md) · *ft*
+- [Too few women in leadership? Try rewriting your job postings](895c9b12-ff14-4f99-90b4-0c5bb850291b.md) · *ft*
 - [‘Rent now, pay later’ loans target US consumers squeezed by housing costs](114af6b6-74ae-4353-9815-1a15685a038e.md) · *markets*
+- [Which collagen will work best for you?](b0915ebb-f46e-43f6-aa6a-78144d4e76d5.md) · *ft*
 - [How Poland’s Orlen kept supplies flowing during the Middle East war](aa40de26-9424-40e1-a02f-dc8097745357.md) · *markets*
+- [Real Madrid and the dangers of mixing fans and finance](424f292c-df34-4fd1-9b2e-f88c95cdecf3.md) · *ft*
+- [Trump is becoming Jimmy Carter](c6e506e0-4b95-437b-8fad-ac436a71c3de.md) · *ft*
 - [Neil Woodford’s W4.0 hits out at FCA’s legal threat](21ee53bb-21e2-4553-801a-418c6a0fcfde.md) · *markets*
 - [How to Rule the World — Stanford’s lucrative bond with Silicon Valley](8897224a-dbe4-4616-a48e-fd7a77e1985c.md) · *technology*
+- [Donald Trump and Benjamin Netanyahu’s paths diverge](a4e66a4e-4545-4557-a0f4-981fea390862.md) · *ft*
+- [Urban pollution in wealthy world still adding to heart damage, study finds](2f86dced-7a1c-432e-9988-0592ebb8ac25.md) · *ft*
 - [EU considers suspending rise in Russian oil price cap](a61e339d-7387-4f21-acb0-851732f2d6f5.md) · *markets*
 - [Lessons from Germany’s (entirely predictable) UN Security Council defeat](02125b2b-f560-47d5-8910-c1568aecf05e.md) · *ft*
 - [Brussels orders Meta to open WhatsApp to rival AI agents](dda5bc48-d2ef-40ce-98f7-920bb8cf65ca.md) · *technology*
+- [Disclosure Day film review — the truth is absurdly out there in Spielberg’s new alien romp](f0c398c8-4abe-4e7c-b815-a1ae21a2e4f5.md) · *ft*
+- [The Fed is going to have to rethink its global role](5510c113-22f1-4234-897a-bdd5e97e9946.md) · *ft*
 - [Nasdaq slips in volatile trading as 2026 high-flyers pull back](13d4845a-f278-489b-ab89-a2e9e6a79ede.md) · *equities*
 - [Space strawberry grower grows share count before strawberries](53318958-c788-4713-958f-b57e1b62def7.md) · *alphaville*
 - [US and Iran exchange strikes after downing of American helicopter](ceb10e74-9ff1-4cf6-82e0-70161c6f1f09.md) · *ft*
 - [GSK’s $10.6bn cancer deal will lead to more](a2d62793-934a-48c7-8098-30aac2d9f301.md) · *lex*
 - [Oil slides as US official says Hormuz transits are ‘meaningfully’ climbing](c7e5bbbd-65ed-4678-baee-a4b63123e0e5.md) · *markets*
+- [Keir Starmer to tell ministers to quit if they back Andy Burnham](56bae666-52f8-42ed-846c-abe65c94eb2d.md) · *ft*
 - [The hard truths about England’s receding coastline](78067073-fa05-416e-80e9-065dcee17427.md) · *ft-view*
 - [Why are investors so jumpy?](e7b70df7-2632-4f7e-9462-c22b8e3a4e51.md) · *markets*
 - [Pope Leo meets Trump foe Bad Bunny](57f19d5c-0f6e-4302-8c03-1a19abb34dd3.md) · *ft*
+- [Taiwan’s opposition leader tells US and China not to use her country as ‘pawn’](4f667f6f-efd0-4c3f-ab49-9f0d1099a8ba.md) · *ft*
 - [GM bets on sodium battery tech to challenge China dominance](6a26c6e1-ec55-4a6a-8ddc-18405ca52c9a.md) · *ft*
 - [Apollo hunts for Japanese life insurer to boost growth](7462744e-530e-459b-a89f-581a242bc0f9.md) · *markets*
+- [Letter: US universities will require more than a court ruling](9e818715-ef7e-4bdc-aa97-6b3be14a38f3.md) · *ft*
+- [Letter: Why audit reform is vital to Britain’s capital markets](93b7d7bd-ce0f-40d0-b5ea-d099059a0cb0.md) · *ft*
+- [Letter: Fifa gets off lightly in your analysis of its finances](f5b8ec55-da1d-4cb6-9fe0-30f380b08165.md) · *ft*
+- [Letter: Hedgehog banknote appeal](1fa24381-a976-4310-9af4-877d64c3aca1.md) · *ft*
+- [Letter: Warnings from history for the HS2 rail project](456364b7-fcca-4a1a-a719-18688a9dc4f9.md) · *ft*

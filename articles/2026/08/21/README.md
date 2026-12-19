@@ -1,6 +1,6 @@
 # 2026-08-21
 
-35 articles · [August 2026](../README.md)
+36 articles · [August 2026](../README.md)
 
 - [‘The government’s chart is misleading by a factor of more than 23 million percent’](684e18ff-aecf-4d0e-af66-cb17fd80c231.md) · *alphaville*
 - [Shanghai’s answer to Nasdaq outstrips Hong Kong amid Chinese tech frenzy](83500ff8-31df-4031-9edd-8b3de5aff3e3.md) · *equities*
@@ -25,6 +25,7 @@
 - [What is Jane Street?](ef1d7530-a514-4b18-9a0f-8843cac02929.md) · *alphaville*
 - [Apple paid $17bn in taxes to Ireland after court ruling on back levies](65fb0ad1-e4d5-43be-9dcf-f7aba1bea3a6.md) · *technology*
 - [UK retail investors snap up gilts in wake of bond sell-off](2aaa71c8-6321-4b0f-a6c2-2971c28b5b17.md) · *markets*
+- [Prince Harry and other privacy claimants told to pay initial £9.5mn to Daily Mail publisher](34d3874f-062a-499d-b5b6-a72ccbd0b8d6.md) · *ft*
 - [FTAV’s Friday charts quiz](447f83f6-af6c-493d-87ed-bf4c12d69391.md) · *alphaville*
 - [The bond scare and the balance of power](5b459fd3-8170-4c43-8db3-3f76d4ab891d.md) · *markets*
 - [Uber set for €825mn Dutch fine over automating driver suspensions](6a068501-ec65-4061-9716-49c4124025d6.md) · *technology*

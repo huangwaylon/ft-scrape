@@ -1,40 +1,76 @@
 # 2026-06-18
 
-51 articles · [June 2026](../README.md)
+125 articles · [June 2026](../README.md)
 
+- [Letter: Athenians’ Sicily disaster: something for Xi to ponder](46349822-6309-44b4-884e-a8ce95ebff1d.md) · *ft*
+- [Letter: Token economics is the wrong model to adopt](e6010ebe-be98-4cd4-bbf6-741d6dbfd300.md) · *ft*
 - [Letter: El Niño is a reminder supply shocks are structural, not episodic](917b7275-7936-4a18-9768-c1384fa15bdb.md) · *ft*
+- [HSBC fined over Australian scam failures](32b5af43-6ceb-452d-ac2f-d4cda3f4938c.md) · *ft*
+- [Jaishankar and Nusseibeh on the challenges of a world at war](a8b0afaf-8b4d-4c81-b175-eda5b0e433bb.md) · *ft*
+- [Best summer books of 2026: Fiction and Fiction in translation](eeab0a5d-85cc-4b95-a137-cb45471db8ce.md) · *ft*
 - [UK officials explore swapping some sickness benefits for jobs coaching](19b6eb96-a558-41f7-853c-39d336c90023.md) · *ft*
+- [How to party in New York like you’re . . . 44](908ed1cd-216d-482f-a895-3729ebe1040f.md) · *ft*
+- [Trump’s ‘nuclear bros’ race to deliver US atomic revival](0d074795-e54a-41d7-9c97-baf2bd6deb94.md) · *ft*
+- [How do you mix flower arranging, dancing and Darwinism? Ask Emily Avenson](17fe1f4c-e7b5-4979-921f-46206f94065e.md) · *ft*
 - [Meta’s AI gamble: Dina Powell McCormick opens door to Wall Street](c9523494-db86-4e9d-858a-d7f39d5bde45.md) · *technology*
+- [BA owner warns EU competition rules make easyJet bid ‘very difficult’](f435414b-a07d-457e-b3e8-946b6ae7bfea.md) · *ft*
 - [What is the point of Berkshire Hathaway?](6d48256f-dfdf-4fc0-b1ca-a38909e686eb.md) · *ft*
 - [Ships hunt far and wide for fuel after Iran war hits supplies](1a54013e-57f4-43a2-8f1c-47dc45f258c3.md) · *markets*
+- [The Four Seasons TV review — midlife crisis never looked so cosy](218fcc16-838f-4853-8a14-2e3b64a869d7.md) · *ft*
 - [JPMorgan Chase cuts off Anthropic access for its Hong Kong staff](de83d303-6a03-456b-bfb9-7b11dd502ab3.md) · *technology*
 - [How Hizbollah made its comeback](ecb41250-08ba-4d12-a355-13a74fc5eba7.md) · *ft*
 - [Netanyahu and Modi: the making of an unlikely alliance](5829cf25-42c0-4aa4-84d7-9142ab66d6d4.md) · *ft*
+- [Postcard from Boston: on tour with the Tartan Army](e2f34ccd-087a-48f9-b2a1-bc64b4452126.md) · *ft*
+- [A football manager gives the G7 a pep talk](471dbb23-cfae-41a8-90cd-336fcf5d7b0a.md) · *ft*
+- [In charts: How Brexit still divides British voters](565655b0-f5bc-46a4-91fd-a560f05081f7.md) · *ft*
 - [BMW sounds the alarm as China squeezes Europe’s carmakers](2c035597-67d0-4f70-8f0d-caf9312101be.md) · *lex*
 - [Wall Street pushes US regulators to further ease Basel capital rules](42febd49-ee94-4d74-84ae-a2bc23ff4a24.md) · *markets*
 - [The biggest PE loss since 2008](6c3706b4-3862-4ea6-8c1a-8baf8df371f6.md) · *markets*
+- [Transcript: Federal Reserve gears up for change](dca3e4bc-dfa0-4fd2-95e8-d0ced30cc468.md) · *ft*
+- [How Ukraine’s membership urgency could split the EU leaders’ summit](398304f4-f64a-48ef-b365-50f9dc83db09.md) · *ft*
 - [Kevin Warsh’s debut](2fb2e603-0934-4f99-af71-1c1d06d5be1e.md) · *unhedged*
 - [FTAV’s further reading](2a4a666c-71e2-47c4-928d-be2d541abc9d.md) · *alphaville*
 - [Toymaker Tonies strikes Bluey deal as it aims to double revenue](d88af5e8-d659-4516-a72f-75751de1a7b8.md) · *technology*
+- [Octopus founder says climate policies must address energy costs](f2415750-c42f-490b-83e1-41172f00e70a.md) · *ft*
+- [UK private sector wage growth slows to lowest rate in five years](c36b1556-8563-453b-860f-baaa8e5b6648.md) · *ft*
+- [Tesco’s UK sales growth slows despite rise in market share](50e6aabb-1f02-4c19-b5e4-42664aebbefe.md) · *ft*
 - [Intertek board agrees £11bn takeover by private equity group EQT](08b846c5-6671-4f0e-bc3c-6d17f968879d.md) · *markets*
 - [AI boosts Samsung but batters IT jobs](46b41409-2eb1-4785-9a28-e42e85aa92d0.md) · *technology*
 - [Indonesia and Philippines raise rates to combat energy shock](2884b615-0ef5-4d88-bcff-b32ec3382c2f.md) · *ft*
 - [More than a million landlords unprepared for tougher energy efficiency rules](4532549f-d6d3-4e17-b352-68acb6c65c5a.md) · *ft*
 - [How Uzbekistan could liberalise its economy with a push into green energy | FT Film](b0ee093b-fbd4-4ca9-b087-a270ac88769a.md) · *markets*
 - [Ukraine hits Moscow with largest-ever drone attack](c2514fd8-d5d8-4bde-ad64-1167638d188b.md) · *technology*
+- [Five ways to celebrate Pride this summer](7b8e7cf1-b46d-4431-9ba3-c5fadc9954a4.md) · *ft*
+- [China’s tribute system and the new world order](6afcd72b-7a70-44cb-971b-3ea1551bc400.md) · *ft*
 - [Europe lacks a geopolitical strategy for digital money](3997ad7b-94e6-436f-9ac6-74bfe6100ea3.md) · *markets*
+- [Aldi is making a $9bn bet that it can finally crack America](aac77a7f-2fe4-4611-8989-85a9b702ef8a.md) · *ft*
+- [Meet the keepers of the UK’s locks](1b09ec7c-5e5a-4bb9-9977-b99f1d90d0bc.md) · *ft*
 - [BHP takes $2.3bn writedown on Canadian fertiliser project](1bab7d36-69f7-4224-9206-ee26f401d495.md) · *markets*
+- [Where next for Wes Streeting?](44e577c5-bac3-402b-891c-05753aa3e5a8.md) · *ft*
 - [Nuclear watchdog chief pitches ‘leaner’ UN in secretary-general bid](1ec145cd-ab31-444e-ade3-8251bc73dc5b.md) · *markets*
 - [Bank of England holds interest rates at 3.75%](be8397df-7c74-4eac-89cb-5936d7261b95.md) · *ft*
+- [Andy Burnham and the search for hope in a hopeless Britain](756b210d-64e1-4691-8ef5-148914e48cb4.md) · *ft*
+- [Pete Hegseth unveils six-month review of US military presence in Europe](41c23df5-91d1-4e6b-9ff1-bdb0ca221978.md) · *ft*
 - [The AI Shift: How AI is ‘senior-ising’ junior roles](22bdc93e-ac75-409f-a1e0-cd3617d1d9e4.md) · *technology*
+- [Bank of England holds rates steady and waits for more information](2d462fcf-4ddf-483d-842f-4aa40426d641.md) · *ft*
 - [Accenture shares fall to lowest since 2017 as AI threat mounts](9f063b07-da39-4feb-92ab-ee0f91385c62.md) · *technology*
+- [Saudi wealth fund warns European regulations ‘hurting’ foreign investors](35e079fa-04d7-44ae-9567-a595353f05aa.md) · *ft*
 - [Can Strategy pull out of its death spiral? It’s a Stretch . . .](7d55be67-7f51-482e-8d68-3e0a5a0a358d.md) · *alphaville*
+- [Inside Washington’s interim deal to reopen the Strait of Hormuz](40c13aa0-4228-4068-8659-408f96e36172.md) · *martin-wolf*
 - [Is the world becoming more predictable?](b1f417eb-f120-4e3f-8c85-6db3013c33ee.md) · *technology*
+- [VW supervisory board member exit a ‘very negative signal’ on corporate governance](829f9404-2efd-49a4-ab99-781526520169.md) · *ft*
+- [Best summer books of 2026: Children’s and Young Adult](a91b7b64-0828-4374-87db-083469e045f1.md) · *ft*
+- [Virginia Woolf’s Night and Day film review — feelgood proto-feminist tale reaches for the stars](aca2b566-4227-4ae2-8494-d528d898b79b.md) · *ft*
+- [Europe should speak to Putin, says Austrian chancellor](954d17f9-ce29-4b7a-9317-2aa575415e35.md) · *ft*
+- [Albanian PM blames Iran for protests against Kushner’s luxury resort](5f610c4d-a4e4-4c84-9d87-391eb8099156.md) · *ft*
 - [The war is over; why aren’t bond yields lower?](70dd6c0b-c93f-4797-bf8f-050bc097c661.md) · *alphaville*
 - [Trump is taking a page out of China’s sovereign AI playbook](fd95e4c7-40d4-4074-a074-144809b97b45.md) · *technology*
+- [Effi O Blaenau film review — a stark Welsh drama lit up by a revelatory new star](cf066dd3-41d0-4157-bf73-6b56fae67cc6.md) · *ft*
 - [US-Iran accord opens way for Hormuz charges, industry warns](d7e0c7ca-3485-4eef-ab8c-70db0bf4b8be.md) · *markets*
 - [Gold executives warn of smuggling ‘crisis’](fa7f7285-7ff8-4b96-afce-c34c0c7822e0.md) · *markets*
 - [Jet fuel prices tumble on prospect of renewed Gulf exports](2586f3fe-29be-44fb-8f1a-cb18be9a0969.md) · *markets*
+- [Iran to get access to $6bn of frozen funds to buy US goods](905e17e6-0659-4e28-bab8-b733ba6be990.md) · *ft*
+- [Zimbabwe parliament passes bill to entrench ‘Crocodile’ president](4046694c-9bef-4c4c-ba7a-997ffe568ccb.md) · *ft*
 - [US Supreme Court narrows law barring drug users from owning guns](4b8a18bb-2580-49c2-9dae-d7fd970eba55.md) · *ft*
 - [Is Tesla destined to be folded into SpaceX?](2c7e97be-a65d-49b1-a1df-31ac2d90c3a9.md) · *technology*
 - [Robinhood is well placed for the casino-ification of everything](b8747fd0-8ca6-4b93-8d3c-96e1b4d528f7.md) · *lex*
@@ -44,12 +80,50 @@
 - [CME sues US derivatives regulator over crypto contract approval](5e90353f-cefd-4f3d-aaf9-830244bd5b20.md) · *markets*
 - [Rape convictions under review after UK detective allegedly used AI chatbot for paperwork](4d1db23d-7747-4e8a-a95f-d63af64458c2.md) · *technology*
 - [Kevin Warsh’s first remarks](0c09984c-8c4a-4c5f-9aa2-d96ee765ac32.md) · *markets*
+- [Gulf oil shock speeds up India’s EV drive](52395341-a04e-4474-aaf0-5725b0306cac.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](0c0a8496-3982-499c-8fac-2e9a2ea74761.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](0cca5590-a263-43e7-9738-2b642b4c65c7.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](106abc6d-84bb-4070-a856-96345838b8c8.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](1225ad3e-d2fc-4a24-87c1-93ff8dfbe8ac.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](1822614f-b9b9-4f01-be89-96037d67d506.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](1bcd9e4e-a889-414a-912a-fab9f799b182.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](1df095b3-9ff9-4713-bf71-f408eb19b759.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](2500f734-2d57-4058-a868-3465f904ebaf.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](2c317322-0765-40dc-9d37-dfc360d64ff2.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](302bce72-f340-4b2b-858b-c3b4f8b80eb5.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](3266e54c-4a65-42a8-8c3f-37cc3499e803.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](3517c72e-3099-43ac-812b-6b52ec562064.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](39eaabb3-0109-4c08-a212-fdd360d1a82b.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](3d10c801-05ac-4c5a-9861-5eda2c0e680a.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](42b68342-0d36-46f1-ac1a-1c5b3eaed422.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](431b409c-0e3c-4de5-9515-367a742b2fcd.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](44e1e71d-dcd2-4935-a14b-b14ed3b24bf8.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](4c418c62-5af9-4055-a865-b610a20b2dba.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](6ae530ed-3335-457b-a149-a26d5f8b7023.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](70e1cc22-fef0-4d9e-b782-90d01b559c16.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](72759534-0bd7-4fca-ab01-3e5862ab1eef.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](7d6bd0c1-cd91-49f3-aeb1-71acbc7e1380.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](81218695-293c-4937-82ef-0065e6f090d4.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](845aa955-cf96-4bfc-b8ca-44d0f72fb378.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](85b02ee5-662a-409a-bc35-c872bf1f9feb.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](93c462d3-fb70-4e7a-b2fa-fa623c380fa0.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](9554b70b-c012-46f1-97b9-5fc095f828ae.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](9aaf50eb-16d7-4234-9ab2-2de78216663d.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](9b97ca52-f5b8-4f78-9dab-240b97a561f5.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](bd0de5f1-94d0-446d-a835-cbfc5e7e775f.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](bd46d834-721c-4719-a7e3-3a8fb12c10f6.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](c993cb73-ea7c-49ba-b5cb-632e380135e2.md) · *ft*
 - [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](d355dff1-882e-4afc-bfa9-ecbe4922636c.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](d9198feb-3a2d-4b5b-9cd4-eb7137570bbd.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](dd347b7d-5a5e-413a-a4df-13e769ef86b7.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](e693142b-1a1a-4e42-bcfe-35135d66c30b.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](e72bceed-e5ac-4770-9e73-e4451d0a8eec.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](e730749a-d959-4f39-a5b5-2b4c374a7c45.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](f8813297-d2bf-45ec-a45d-4f36fc7a385a.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](f9dd961a-7286-4ad4-aead-cb081d7d6774.md) · *ft*
+- [Makerfield by-election as it happened: Starmer’s allies insist he is ready to fight for his job](feb23c9f-e9ef-40fc-9797-1e94da8ed2a4.md) · *ft*
 - [SpaceX warns EU satellite plan risks undermining connectivity in Ukraine](0b012610-8132-4549-afd9-14bacd9db8cb.md) · *technology*
 - [Elon Musk’s SpaceX plots $20bn bond deal after record IPO](8b73b4ce-3855-4b89-9110-3d892567f28a.md) · *markets*
 - [EU set to remove barriers to banks’ cross-border capital flows](bec1c122-04d6-4eab-b69c-c33d874cfa5b.md) · *markets*
 - [Asics could run faster if it unshackled Onitsuka Tiger](21de3c07-86b2-4cf9-b7f9-879ae5fd27aa.md) · *lex*
+- [FT Crossword: Number 18,404](0bd2ea5b-9190-41d8-9ea4-bcbfb19ebe14.md) · *ft*

@@ -1,18 +1,41 @@
 # 2026-05-16
 
-18 articles · [May 2026](../README.md)
+43 articles · [May 2026](../README.md)
 
+- [NextEra and Dominion in talks over tie-up to create $400bn US utility giant](37ba1609-ffa7-42ae-b63c-b2c628c584e1.md) · *ft*
+- [Philippines drug war ‘enforcer’ turns fugitive as ICC case expands](83a0ff5a-121b-4903-b29f-96037edd0c96.md) · *ft*
+- [Milan’s San Siro stadium is unique. So why is it set to be demolished?](bbf13145-9540-4169-a90d-48ced1708f71.md) · *ft*
+- [What ballet dancers do after hanging up their slippers](ac77e01a-e7c2-4be8-811c-40fee0aa2b46.md) · *ft*
 - [Deal rush in rare earths as west seeks to loosen China’s grip](0c05ef4c-55eb-4293-8bba-7985e4c25e78.md) · *markets*
+- [Hot kit for a cool garden](b57a1196-b456-471c-b7cc-c6f254b4804c.md) · *ft*
+- [Four brilliant new boutique hotels to know](37ae7ee6-8332-49a5-9a59-207011a1d8de.md) · *ft*
+- [Charles Dowding: what we know about vegetable growing ‘is wrong’](cf98c228-26f0-4041-94bc-7d5d66d385a5.md) · *ft*
+- [What happened when Boodles went to Kew?](6c5c0f7e-8407-4803-9958-88be8cc9abb2.md) · *ft*
+- [HTSI editor’s letter: where to go this summer](0fc1ffb0-3f5e-4879-810b-d79ac9aadd01.md) · *ft*
 - [Our dog-eat-dog world order needs a rethink](534a8fd2-f985-44e7-89f0-093f78cb2b07.md) · *ft*
+- [Colmado Wilmot: Brilliant, queue-free dining in Barcelona — restaurant review](00e4813e-fc04-4c77-bff9-2fdbbb708011.md) · *ft*
+- [Why birth rates are falling everywhere all at once](fba35eca-df3a-4ad6-b42d-eb08eb7c9ad3.md) · *ft*
 - [HTSI’s summer travel issue 2026: where to relax, refresh and retune](fc9f1659-a896-4b19-aec0-608d1c7529e3.md) · *ft*
+- [Do you have a mango dealer?](e669eee1-1786-4667-ae1b-8d13f4601ead.md) · *ft*
+- [Can you make money from Star Wars toys?](7621f0d9-3bf4-45f5-8eda-28b0493035a5.md) · *ft*
 - [Why the IPO of bike-sharing app Lime is no lemon](78a5635d-d310-4928-8af7-dc0e0650d8d2.md) · *lex*
 - [My year of fear with Stephen King](5014ab46-0652-4197-8cb6-88a99cac5954.md) · *ft*
 - [The end of the mortgage broker? How AI is transforming the UK property market](cbe7355d-3992-44d6-9c05-d98490ff26da.md) · *technology*
 - [Douglas Stuart: ‘I write to make sense of my nation’](e2fa3603-d52a-4672-a541-c9e0f4ecd73b.md) · *ft*
+- [Why doesn’t my credit score add up?](f7cbd531-ad3b-46ab-b694-5f4f2417322e.md) · *ft*
+- [Nato to press Europe’s arms makers to boost investment and production](d6ec23af-9b0e-49cd-b53d-a8a1786d5f5e.md) · *ft*
+- [These cottages have charmed generations — so why is the National Trust closing them?](39d7cf18-7a51-47c8-8889-0aa563992ddd.md) · *ft*
 - [Trump’s Hormuz ship insurance facility has done $0 business](eabadd1a-a712-4b44-99bf-bb50eb753811.md) · *ft*
+- [House & Home Garden Special 2026](ffc47cc8-4ff8-42ec-921e-391cdd67aba2.md) · *ft*
+- [Ralph Fiennes and David Hare talk acting, obsession and the gut-punch power of theatre](8f762be8-68bd-4ac6-8cc1-0403b9c1eeb5.md) · *ft*
+- [Artist Keith Tyson on why he’s funding Oxford’s 400-year-old astronomy professorship](54c797e9-d3ae-4c95-9b9c-aed6224e6157.md) · *ft*
 - [AI boom could end the de-equitisation ‘put’](e2a9af42-27be-4c51-bd56-3f51500fb1e7.md) · *markets*
 - [The messy, chaotic and possibly quixotic quest to phase out fossil fuels](b9a00bb7-61ce-45c4-aa84-fe440ac4517c.md) · *markets*
+- [Frank O’Hara and the end of the ‘American Century’](6e3090d2-3eaf-4ac9-bb9e-4fbad00d2ead.md) · *ft*
+- [The century of the stalemate](ef39e535-f040-4ade-91b1-61fea53bd31a.md) · *ft*
 - [Tech titans should pick up the phone — and so should the rest of us](7dc55e0a-d394-4323-b3e1-80293b600b1b.md) · *technology*
+- [Brazilian banking scandal threatens to upend presidential election](8065c968-ef3b-419d-8bd4-884349d6af2c.md) · *ft*
+- [How can Trump turn things around on inflation?](0a8613df-6b35-475d-8549-787be1fce900.md) · *ft*
 - [Is being prime minister now an impossible job?](528aa1de-bdc7-45df-a784-96f8a2c193ed.md) · *ft*
 - [Jamie Dimon and his peers should beware of ending up on the UK ballot](8de4db4f-d049-4181-84e5-a7c243648dfb.md) · *lex*
 - [What life is like on the stranded ships of the Gulf](218165fb-a3d7-43dd-81d7-fedc04f82905.md) · *ft*
@@ -20,3 +43,5 @@
 - [Chart of the Week: Gilts, not so bad](a08d2ed8-481f-45e2-ae18-24f35ce6ffdb.md) · *unhedged*
 - [Europe Express: the spectre of Jordan Bardella](24bb62fd-6dc1-41c0-b2a6-39d0d25ecdc0.md) · *ft*
 - [Sponsor reviews crypto conference partnership over pole-dancing party](ea06cdaf-edfa-4830-9dff-9cb8c850530f.md) · *markets*
+- [Israel kills last Hamas chief who oversaw October 7 attack](e36df354-4d50-4399-b9dd-5beda50688b9.md) · *ft*
+- [Sunday Number 145: US Puzzle](0a1d0e90-66e5-499c-bad4-229d5033ef77.md) · *ft*

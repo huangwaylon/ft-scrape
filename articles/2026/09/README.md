@@ -1,6 +1,6 @@
 # September 2026
 
-907 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+977 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -24,17 +24,17 @@
 | [2026-09-13](13/) | 20 |
 | [2026-09-12](12/) | 17 |
 | [2026-09-11](11/) | 40 |
-| [2026-09-10](10/) | 37 |
-| [2026-09-09](09/) | 31 |
-| [2026-09-08](08/) | 37 |
-| [2026-09-07](07/) | 26 |
-| [2026-09-06](06/) | 6 |
-| [2026-09-05](05/) | 13 |
-| [2026-09-04](04/) | 32 |
-| [2026-09-03](03/) | 36 |
-| [2026-09-02](02/) | 33 |
-| [2026-09-01](01/) | 42 |
+| [2026-09-10](10/) | 40 |
+| [2026-09-09](09/) | 36 |
+| [2026-09-08](08/) | 44 |
+| [2026-09-07](07/) | 37 |
+| [2026-09-06](06/) | 8 |
+| [2026-09-05](05/) | 18 |
+| [2026-09-04](04/) | 45 |
+| [2026-09-03](03/) | 47 |
+| [2026-09-02](02/) | 41 |
+| [2026-09-01](01/) | 47 |
 
-**By section** (an article can be in several): markets 426 · technology 286 · alphaville 85 · lex 45 · unhedged 24 · ft-view 23 · gillian-tett 10 · martin-wolf 6 · equities 2
+**By section** (an article can be in several): markets 426 · technology 286 · alphaville 85 · (none) 70 · lex 45 · unhedged 24 · ft-view 23 · gillian-tett 10 · martin-wolf 6 · equities 2
 
-**By source**: listing 907
+**By source**: listing 907 · sweep 70

@@ -1,7 +1,8 @@
 # 2026-08-23
 
-14 articles · [August 2026](../README.md)
+18 articles · [August 2026](../README.md)
 
+- [Data centres drive Ireland to reopen nuclear power debate](d8279eab-023e-4403-8f0f-b0b64393dcbb.md) · *ft*
 - [Inside South Korea’s chipmaking cram schools](0c9c66a6-339a-420e-9e73-178195382259.md) · *technology*
 - [Legal tech start-ups put AI disruption in a risky new wrapper](3df7712e-f9b6-4afa-ae48-609fb4a6b5e4.md) · *lex*
 - [Investors try to catch ‘falling knife’ with bets on risky funds during chip rout](5e8072a7-cb99-47a6-9478-e46e7de3b4a2.md) · *markets*
@@ -15,4 +16,7 @@
 - [Occidental tries to free itself from the messy legacy of Anadarko deal](65e41dc2-aeb6-4a2b-976a-cc3f5f990dd5.md) · *markets*
 - [Trump’s South Korea snub raises questions in the Asia-Pacific](22530c4a-65b7-49f7-890d-1c8900f63853.md) · *ft-view*
 - [Government can bring robotics to life](a4147c6b-5634-4035-b1a8-ac7bf1eb497d.md) · *technology*
+- [A week of keynote speeches](6aa04f24-c216-467e-834a-7b4af3ef660e.md) · *ft*
 - [Yahoo, the internet’s ‘OG’, wants to win over Gen Z](50c666af-1979-4411-9d62-34e18cc0ecc9.md) · *technology*
+- [Scott Bessent: an economic D-Day is coming for Iran](cb865200-1a06-40be-86a3-10ee2bb05804.md) · *ft*
+- [FT Crossword: Number 18,460](2249259b-20d6-4b5b-830a-2754cb5035af.md) · *ft*

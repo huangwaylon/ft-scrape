@@ -1,48 +1,86 @@
 # 2026-05-19
 
-44 articles · [May 2026](../README.md)
+82 articles · [May 2026](../README.md)
 
 - [Electric ships and trucks to buoy battery boom, says China lithium boss](e2fb0537-eb5c-4080-af58-42d6c009c455.md) · *markets*
 - [Google makes chip push with Blackstone-backed AI cloud group](5730b605-8fb2-4973-a188-b4a587ce3580.md) · *technology*
+- [Letter: The Nifty Fifty stocks were considered bulletproof too](d4f84e3b-997e-417b-b487-a92403f1fa62.md) · *ft*
 - [Letter: Steelmaking never will be a UK sovereign capability](5037d0bc-4951-4bfd-b79a-de898ea2eef1.md) · *ft*
+- [Letter: Digital money must not dilute wholesale markets’ standards](6c2315fa-aea0-43b7-bbf9-2871758e7854.md) · *ft*
 - [Is Narendra Modi’s sheen coming off?](45d38a6f-bb79-42aa-a972-adb9781f7259.md) · *ft*
 - [Vladimir Putin and Xi Jinping to discuss huge gas project at China summit](7612a618-fbaf-4e3e-8e55-0cf5cc88d132.md) · *markets*
+- [Sun, sea and tax-free: Bali tries to woo investors](ba430953-89a6-46cd-be3e-a366c9e60187.md) · *ft*
 - [Inside a Lebanese village under Israeli occupation](3a58d30b-4b03-4e37-8929-3c5a769e6bce.md) · *markets*
 - [Big Four post more job ads for AI specialists than auditors](46f3bb0e-7e6f-451a-af5e-b1c820ffaa71.md) · *technology*
+- [What are the affordable clothes luxury shoppers love?](ac00117e-8fa8-4479-87dd-4da0c57fb73d.md) · *ft*
 - [‘Colour is our bricks and mortar’: an atypical Victorian home renovation](8ca6c5ac-faf8-4d21-872d-5623b7905be0.md) · *ft*
 - [The $100k smile – it’s not as perfect as you think](da1254fb-1030-4fa1-a14e-d8b46a2817aa.md) · *ft*
 - [The French mastermind behind a €1bn Ponzi scheme](56afc583-5e66-4eb9-96f3-60a5e38f9c9c.md) · *ft*
+- [NHS plans to scale back recruitment drive and use AI to avoid ‘financial ruin’](f7e0196e-c2aa-4229-867f-45bb8681d47a.md) · *ft*
 - [Investors warn of ‘correction’ risk as high-flying stocks defy bond gloom](ce55bdaa-2c80-410b-91b9-4bec5459e570.md) · *markets*
+- [Why Gen Z is packing out Paris jazz clubs](2b68e3f9-5ba9-4dd6-9338-50c01ce2e3d6.md) · *ft*
+- [When games play you — how the best new indies subvert expectations](f9cf849d-6559-4c28-b25e-38a2d05edf32.md) · *ft*
 - [Belfast Harbour unveils £1.3bn growth plan to close gap with rival Dublin](f86859fe-694d-4182-86bc-ce9e840f4252.md) · *ft*
 - [Iran stockpiles oil on ageing tankers anchored in the Gulf](0f556bb8-3370-4405-8969-bae8b20d816e.md) · *markets*
 - [SpaceX IPO adds air to the Silicon Valley ‘genius bubble’](9aef0cce-6699-4a05-964e-b78152bc7d9f.md) · *equities*
+- [The US and China crave hegemony without responsibility](5d79f7a3-8b54-4c15-a3a4-40881147f66f.md) · *ft*
 - [Google DeepMind founder Demis Hassabis’s investment in AI arch-rival Anthropic revealed](8f2a529e-7a1b-4d8e-95be-338d0c4c98f5.md) · *technology*
+- [Inside the luxury towers behind Manchester’s revival](d5e7e9b5-aed8-4038-a635-13eef23918c5.md) · *ft*
 - [Astorg’s flagship fundraise struggles as private equity braces for shakeout](b2003079-4a4a-421a-a978-2ed5296df73e.md) · *markets*
 - [Worries on gilts point to wider bond market vulnerabilities](9e147d75-f15d-48a9-9455-47bc0c73f288.md) · *markets*
+- [Millions of Britons not saving enough for retirement, warns Pensions Commission](8558f480-f85c-491f-9d36-b045a1a7e974.md) · *ft*
+- [Falling TV review — Keeley Hawes stars in old-fashioned melodrama from Adolescence creator Jack Thorne](4731f212-7f2a-4b50-84cd-bf5b7e6bae65.md) · *ft*
 - [Drone start-up Helsing set to mount joint bid for military satellite project](8e3c9477-82a2-4b97-aabb-8b5aacf5ea63.md) · *technology*
 - [A $420bn mega-merger for AI’s next-era dominion](dddbd30c-ac30-4a6e-a452-467d5b3b7b23.md) · *markets*
+- [Lethal Ebola virus outbreak triggers urgent international quest for vaccine](d777cf65-4c8e-40ea-a173-92905d1684ab.md) · *ft*
+- [Labour’s lack of intellectual rigour has returned to bite it](195835d4-304d-4287-b081-58be79a19b75.md) · *ft*
+- [Why politicians struggle to read the public on immigration](85c3f0de-9593-44a9-bb99-9f78e3dd4732.md) · *ft*
+- [US interest rates most likely on a prolonged hold](344b72a5-9c47-4460-aa10-a37b8ca12eab.md) · *ft*
+- [EU braces for fertiliser squeeze triggered by Iran war](3030491b-3ade-4c8a-9efb-a0d6cc3f88f7.md) · *ft*
 - [FTAV’s further reading](2577f82f-ae0e-4056-89e5-0cb5b07be8d4.md) · *alphaville*
 - [Vibe shift, continued](84e8676a-9efb-4804-b3a6-1e88da14acc4.md) · *unhedged*
 - [The US is still being paid to borrow — but only just](891dace0-775e-40a0-9ad3-c3120c89928d.md) · *alphaville*
+- [UK job vacancies tumble to five-year low as Middle East conflict hits hiring](75399348-b288-4be9-a621-fb69f9c4d885.md) · *ft*
+- [UK labour market March data bolsters the case to hold for now](de2abbba-704a-4bd8-871a-2b5e9889d5cd.md) · *ft*
 - [Solid GDP data supports Bank of Japan’s June rate rise](b08fb52b-d57c-4c0d-9a8a-5dca8c620214.md) · *ft*
+- [German government launches Uniper privatisation four years after rescue](1c892dee-f962-424e-bcbf-9f1438d919c1.md) · *ft*
+- [Japan and South Korea deepen ties as energy crisis escalates](d4a3e223-fbc9-4a77-a7ed-482220fafe62.md) · *ft*
+- [Still scared of cooking rice?](01c24828-6d3a-4921-a3bd-38bb0be7d615.md) · *ft*
 - [Son of billionaire Mango founder released after detention over father’s fatal fall](17b2b6a3-a7f2-40b4-8c16-9161045fedb4.md) · *ft*
+- [Sweden selects French navy frigates in €3.7bn deal in blow to UK’s Babcock](c27faad2-072d-46c1-a5f0-eb2c3588ec81.md) · *ft*
 - [Solar’s day in the sun is rapidly approaching](2d78227e-d74d-43f0-ba92-13543e22b1d3.md) · *markets*
 - [Monzo boss pledges European expansion as profits jump](8e876ceb-234b-4cfa-954b-61cae8ede712.md) · *markets*
+- [For the European Central Bank, the only way is up](19f0e4ad-12f9-4521-ac5b-6dd091dd7806.md) · *ft*
 - [Deutsche Bank fined by UK for breaching Russia sanctions](b8062770-0ffe-44e0-8144-e0e807b21a45.md) · *markets*
+- [Former Spanish PM Zapatero targeted in corruption probe](79ec171e-f3eb-4105-bb0c-7a27b201ccef.md) · *ft*
 - [JD Vance and the race to succeed Donald Trump](5990716c-2420-4430-8c8c-cf711e725bb1.md) · *ft*
+- [The Mandalorian and Grogu film review — the Star Wars that Generation Alpha deserves](bfdb7ae1-89b3-4368-8877-117ff6361936.md) · *ft*
 - [Fourth time’s the charm for stock bears?](2dff99be-0776-4155-a2d0-c6daaec8a951.md) · *alphaville*
+- [Reform UK unveils candidate to challenge Andy Burnham in by-election](6d547efb-eaf4-4dd4-8c43-107c8830d799.md) · *ft*
 - [Stockpicker Nick Train receives £9mn payout despite plunge in profits](8d8835ce-a5a6-4b39-8d02-6e7fa0ba0152.md) · *ft*
 - [Wendy’s is a prime candidate for the Nelson Peltz activist special](dcf8b71f-c02f-44aa-94b8-9a21c6490cad.md) · *lex*
+- [Bank of Japan to move ahead with a rate increase in June](d9e5e1f7-fec7-4e63-b26a-883129b24052.md) · *ft*
+- [Bridge: To play for the queen to drop, or to take a finesse — that is the question](f1ef283f-cedb-42ba-bfcf-7803068b8a91.md) · *ft*
 - [UK Treasury pushes supermarkets to cap food prices](85736371-40bc-4ec1-a502-4f557d3a68b0.md) · *ft*
 - [Polymarket launches private company prediction markets including SpaceX and Anthropic](51b820aa-cbca-416f-9e96-99b03573dcf4.md) · *markets*
 - [Chanel to open more stores in China as new designer stirs ‘Blazy mania’](5e61fa6a-61b2-45df-b775-21270cf9b49b.md) · *ft*
 - [Ebola raises questions over pandemic preparedness](1c72baba-c2f9-41c8-a159-08f2ddba6a5c.md) · *ft-view*
 - [America needs to put the renminbi back on the international agenda](b600dbba-e881-4d20-b55f-94b313b8d5d5.md) · *alphaville*
+- [How will Andy Burnham pay for his plans for the UK?](074f9b1f-8fdc-45c1-b44b-625a6494660f.md) · *ft*
 - [Google to release smart glasses and add AI ‘agents’ to search engine](c47ab51e-2521-4ccb-9de5-a2b03791981a.md) · *technology*
 - [‘Married at First Sight’ allegations shock UK TV industry](e593544b-a6c6-4062-a1b5-2930ee5b01a0.md) · *ft*
 - [Grant Shapps broke rules on ministerial appointments with role at military tech start-up](23c008a5-5cdc-4cef-8639-3b23938cd609.md) · *markets*
 - [Bitter Christmas film review — Almodóvar at his most acerbic](4dcf8927-a75f-4441-9b84-4c8ceb5ea238.md) · *ft*
 - [Wall Street prepares for boom in tech IPOs after Cerebras’ success](b839fea1-8563-4a34-b8f0-1c735f23467f.md) · *markets*
+- [UK considers levying ‘oligarch premium’ on overseas buyers of expensive homes](a4ec032c-0631-495d-9d97-314be4e86e50.md) · *ft*
 - [Luxury during wartime](420ea217-978d-4463-9d59-3a4116ca91e1.md) · *markets*
+- [Donald Trump and sons granted ‘forever’ immunity from existing tax audits](57334fae-a475-4ab0-a202-8df3766927e4.md) · *ft*
+- [Yáng Shuāng-zi and Lin King win the International Booker Prize](26540753-563f-4f52-98c3-e4f981f273c0.md) · *ft*
+- [School geography class: ‘Blue urbanism’ — a key to England’s housing undersupply?](3ba808bd-442d-42ae-97f3-a28c40381518.md) · *ft*
+- [School politics class: Labour leadership battle threatens to reopen Brexit wounds](45945dec-6535-4bee-b830-49752c591040.md) · *ft*
+- [Business school professors’ picks](e0d199a1-d0c7-4e9f-b263-dc3b3955625c.md) · *ft*
+- [Business school professors’ picks](721df9ca-e1eb-4e5d-ae54-ac48149e8655.md) · *ft*
+- [Business school professors’ picks](357bad9d-531d-4de0-9376-2f5a731732e8.md) · *ft*
+- [FT Crossword: Number 18,377](b93e2f80-b639-4db1-b8cb-c8db80ada963.md) · *ft*
 - [Morgan Stanley issues China-only iPhones to its Hong Kong bankers](7674f883-1f58-4601-a291-d94d25ea8b20.md) · *technology*
 - [The stock market that outpaced Nasdaq’s dotcom-era gains](a900f970-b919-46f2-98c2-ea3d0df40fce.md) · *markets*

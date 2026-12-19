@@ -1,6 +1,6 @@
 # 2026-02-25
 
-151 articles · [February 2026](../README.md)
+172 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,303](29edfdbf-3c73-4505-aeb4-c70b69c2b94b.md) · *ft*
 - [UK AI start-up Wayve raises $1.2bn from carmakers and Big Tech](181aee87-4815-4a0e-805f-c1d04f0c2f36.md) · *technology*
@@ -16,7 +16,9 @@
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](2c129606-29a7-4cc2-ab8d-63f773564d48.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](3520d9d3-d450-4449-a0db-8715f4976f46.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](382025e0-052f-488a-bb86-9c50eb89c60b.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](39b1d4ba-56b6-4596-9a82-cd43c98b051f.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](3ae6c090-83ac-473a-b3df-9d321f9a50aa.md) · *ft*
+- [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](3c51fb00-f99a-4d1c-9187-1a73bd2fa33d.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](405f9683-4299-4a0b-b91c-5cfe1b74505f.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](42b14d9c-3f76-4d2d-824f-57e001df8463.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](4613fd17-c343-4095-a3c3-060afc62a725.md) · *ft*
@@ -69,9 +71,12 @@
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](fe249cd7-067b-4340-a6d4-a8400bfa697a.md) · *ft*
 - [State of the Union as it happened - Donald Trump condemns Iran’s ‘sinister actions’ and mounts defence of economic and immigration policies](fff9006d-b9bf-483f-9774-974ca4393372.md) · *ft*
 - [Letter: Sir Humphrey would not recognise these minutes](41017a22-c013-44f9-a359-eb18e4770e7a.md) · *ft*
+- [Letter: ChatGPT: what works best, voice or typing prompts?](4e177df2-b0c2-4185-98a6-37c4fd61d682.md) · *ft*
 - [Letter: Making the most of AI is a matter of mindset](02d55248-5863-4874-aea4-bf4153692959.md) · *ft*
 - [Letter: Guess who I just spotted in the Salomon’s canteen](1b205975-6f43-4e93-b852-2aceec6db216.md) · *ft*
+- [Letter: Drucker’s tracking metric applied to the smart watch](7b614035-3be9-499d-87ec-89499ee15c36.md) · *ft*
 - [Letter: Michael Metrinko and the fall of the Shah](62728f61-127f-423f-b612-e860a1ae1724.md) · *ft*
+- [Letter: EU boardrooms should no longer outsource geopolitical risk](a887d65c-956c-4378-8216-ed813a652545.md) · *ft*
 - [Amazon AI lab chief to depart amid leadership shake-up](d72bde2b-4f1a-4f0a-a747-03244c4d06ac.md) · *technology*
 - [Top Democrats demand Donald Trump justify motivations for potential Iran attack](0fa86c96-46d5-44fa-9fdc-e53e5f5c1332.md) · *ft*
 - [Australian and New Zealand dollars surge as traders position for global interest rate rises](92101fcd-84b8-4485-ab4a-ac4eed81635c.md) · *markets*
@@ -82,13 +87,19 @@
 - [US role as global talent hub in doubt amid Donald Trump’s visa crackdown](c8114fd1-771b-49ac-98c3-a8acf6177626.md) · *ft*
 - [Musician Nell Mescal on heartbreak, Haim and her big brother, Paul](11dd1c79-65dd-4a35-8212-296a251c470e.md) · *ft*
 - [Streetwise — Lloyd Blankfein’s memoir of his turbulent time at Goldman Sachs](2324be9f-e753-4168-b1cc-93781b62e530.md) · *ft*
+- [Inside Frank Bowling’s colourful, homespun flat near Tate Britain](699430c2-44ba-449b-9f55-a9d017641933.md) · *ft*
+- [Jim Ratcliffe’s Ineos explores asset sales as chemical sector struggles continue](d1e7b279-2558-41cc-b69b-9ffff9ed1747.md) · *ft*
 - [Inside Venice’s Peggy Guggenheim Collection, 75 years on](e047c125-9cf8-4cd4-9e5d-3ee2d8e257ae.md) · *ft*
+- [How Deutsche Bank rolled out the red carpet for Jeffrey Epstein](b1d9e8c4-1874-4c82-941d-9a2e1512bc4c.md) · *equities*
 - [Green ammonia boom wanes as carbon incentives fade](e4ee355a-6b10-4dee-934f-e40417e1c888.md) · *ft*
 - [How Trump is pushing India to hedge its geopolitical bets](e80380b2-980d-4f85-ac8d-1f527cdbdcb0.md) · *ft*
 - [Novo Nordisk Foundation backs quantum computing and life sciences beyond Denmark](8896a881-5246-4bfd-a989-8e6612026bcf.md) · *ft*
+- [Rachida Dati vows to end Socialist grip on Paris](5d4d08ae-75b4-4697-82d1-1d4c57ddcb75.md) · *ft*
 - [Belgian diamonds lose US tariffs exemption](fca1de46-8f91-4d4b-94aa-1fe69c2cb6f9.md) · *ft*
 - [Klarna shows the perils of running a bank like a tech company](c28774a4-5dd8-4170-bcdb-2a1781844636.md) · *markets*
+- [Microsoft hunts for new London HQ on Elizabeth Line](9c493391-9ce0-4d6d-927b-9c2fc45a2c1f.md) · *ft*
 - [Sophie de Stempel on the intense, unnerving experience of being painted nude by Lucian Freud](784d0282-b746-4fc2-ac7f-98c5e6b0276c.md) · *ft*
+- [ECB set for extended hold in 2026](603f5d53-c0cc-4e5b-b0ae-e603b2c84487.md) · *ft*
 - [Merz steps up scrutiny of arms procurement amid spending angst](420c906f-33fe-4c98-acd2-1152f21c1443.md) · *technology*
 - [Recipe: sauerkraut and pancetta soup for bad weather](abb8d968-0db4-40ab-8499-0f9052085102.md) · *ft*
 - [The refreshing power of disagreement](f94c83f6-8d30-49c2-8280-b71af8095b4e.md) · *ft*
@@ -102,6 +113,8 @@
 - [European investment banks’ killer year](6a73f3e5-82b5-4f76-9f22-b752b7a08fb7.md) · *ft*
 - [Transcript: Artificial intimacy — A teenager’s last conversation](71ff16c4-be90-4bf0-ac80-0763f68f55dd.md) · *ft*
 - [HSBC shares hit record as bank accelerates cost savings and lifts target](828398ac-0289-4550-acd4-e9bbbbeb9efc.md) · *ft*
+- [Transcript: Companies reap $22bn from Trump’s immigration crackdown](e866adaf-07c6-4be1-b543-e3aafc2ef116.md) · *ft*
+- [Donald Trump condemns Iran’s ‘sinister’ nuclear ambitions in State of the Union](9194e1f5-d191-414a-ab9f-e271a32b8b78.md) · *ft*
 - [Green shoots in the private equity winter?](b6f8b348-2c7a-4665-a216-6d95ec811256.md) · *alphaville*
 - [Ukraine’s EU accession by 2027 ‘unrealistic’, says Austrian minister](aaf0b05c-fa55-40b3-8a4a-6398fe00d9ec.md) · *martin-wolf*
 - [Friedrich Merz urges China’s Xi Jinping to reset trade relations](14ffb38d-498a-49a9-8b96-b7dc70f672c1.md) · *ft*
@@ -113,9 +126,12 @@
 - [British energy bills to fall as price cap cut by 7%](8c404379-b06f-47a4-b4cd-fc8bf3fbe0ce.md) · *ft*
 - [South Korea passes corporate reform bill in boost to world’s best-performing market](3c39cd79-bce6-467b-9671-f13de70d05fb.md) · *markets*
 - [GSK secures potential ‘multi-blockbuster’ drug in $950mn deal](b2b4743a-3723-44d0-8573-b6eac2f4b10b.md) · *ft*
+- [A Green triumph would leave Labour red-faced](5df043f4-0f56-4b22-b09a-dc3dddf1cb9a.md) · *ft*
 - [Loie Hollowell is turning motherhood into ‘cosmic energy’](48d02a84-4e52-4722-a2b9-5a9d2ca8765a.md) · *ft*
 - [US-UK tech talks restart with focus on nuclear projects](0992b6d0-5d10-4a7a-a505-6cda84946e6d.md) · *technology*
 - [Police apologise to Commons Speaker for sharing source of Mandelson tip](65eeae52-39b2-42ae-810c-407f0d94928e.md) · *ft*
+- [Man on the Run review — Paul McCartney’s Beatles hangover and his ‘uncool’ years reconsidered](09d50463-3af5-4e30-9e68-c0a9a3b78885.md) · *ft*
+- [The other side of the ‘net zero’ ledger](a8f3afec-d368-4283-be67-bc72e1184155.md) · *ft*
 - [Sell-side research in the Substack era](04b57c60-08b6-432b-8076-a3da0acebf4c.md) · *alphaville*
 - [Third runway will cost £15 per passenger, Heathrow boss claims](15c3ee82-bfaf-43ee-8699-9315ba08ea13.md) · *ft*
 - [How war stopped working](8c91a61a-ba02-4394-b441-a9f60a29f4e8.md) · *ft*
@@ -129,10 +145,13 @@
 - [Becoming a citizen is bittersweet in today’s Germany](14385ad9-82f6-4d1c-9528-e06ec1cfb2f8.md) · *ft*
 - [German MPs cut contracts for kamikaze drones backed by Peter Thiel and Daniel Ek](22f01b30-3a9f-468f-baa7-1021e4c86e56.md) · *technology*
 - [John Lewis ditches plan to build 10,000 rental homes in the UK](281dc89e-b73f-4d52-8b9a-3c76746416f4.md) · *ft*
+- [Iran threatens escalation if US attacks](8da3bbc5-00c3-45ff-b6b1-efa65c5a2661.md) · *ft*
 - [Neutral Ireland seeks closer ties with Nato over maritime security](b327883c-dabb-414d-8d15-ee6a15aee5c6.md) · *ft*
 - [Revolut wins FCA backing for stablecoin testing despite licence limbo](a164de2e-ce89-4893-87a9-dd563089018f.md) · *markets*
 - [Keir Starmer promises to look at making student loans system ‘fairer’](1813dcc0-e441-4277-8644-e8cfac7bd304.md) · *ft*
 - [Putting data centres in space is even harder than it sounds](e82fe86c-058c-4175-ac57-f6976d6e0329.md) · *technology*
+- [Scrubs TV review — Disney+ reboot is silly, sentimental and slow to find its funny bone](6517d201-db00-4a1e-9687-a9475efa0879.md) · *ft*
+- [Elliott assures UK over future of LSE](a24e6435-4012-40fd-b73a-4b792103e8b8.md) · *ft*
 - [Sort your people out — before you spend big on AI](df90949e-92a3-4922-bbe8-daf7ff3ea315.md) · *technology*
 - [First Solar shares slide as tariff and demand woes bite](ecebdbcf-b2a7-431d-81ae-9fe491f76539.md) · *markets*
 - [Claudia Sheinbaum pushes Mexican election overhaul](ea9b2d1e-b543-43cc-92b3-cc7a1f92dcd4.md) · *ft*
@@ -145,6 +164,7 @@
 - [EG Group to sell French forecourts to billionaire co-founder Zuber Issa](b5134a15-d4a2-4cb5-b7b7-75b34314f13b.md) · *ft*
 - [Memory chip boom leaves PC and smartphone makers in the cold](5ea536ac-85a7-4e42-ab4f-2c6b6fd3d7e2.md) · *lex*
 - [Defence and AI spending sends global debt to record $348tn](1308bb13-d67e-4541-8e8c-48eba49127d3.md) · *markets*
+- [Democrats probe missing files alleging Donald Trump link to Jeffrey Epstein](cd792149-aa0a-420e-8723-ed12f4e0daa5.md) · *ft*
 - [New single-pill HIV therapy promises boost for long-term virus survivors](4fe55a54-0d89-4dca-9724-cc22044dc0fa.md) · *ft*
 - [CME halts trading on flagship metals market for more than an hour](d3fe28d9-ec71-45fb-8574-de4922d04482.md) · *markets*
 - [Salesforce chief dismisses ‘SaaS-pocalypse’ fears of AI overtaking business software](b74b8227-d7cb-4976-ba95-a3a27b79cbdd.md) · *technology*
@@ -152,4 +172,5 @@
 - [FirstFT: Nvidia stock downbeat despite blockbuster quarter](bb8addc8-bd28-43ac-8dcd-b55c5f1f766c.md) · *ft*
 - [Nvidia shares fall as blockbuster results fail to dazzle](f4cda766-5650-4a97-a84f-24d3cfbeddd6.md) · *technology*
 - [US to launch probe after Cuban forces kill four people on Florida-registered boat](fd58b89c-969e-4837-883d-6c7fa63501d0.md) · *ft*
+- [Engie to buy UK’s biggest electricity distribution company in £10.5bn deal](61f85856-bdf4-46b0-8a36-c36299c6c398.md) · *ft*
 - [IMF urges US to change course on economic policy](a6d0ff20-257e-4805-9908-ba2172d59da5.md) · *ft*

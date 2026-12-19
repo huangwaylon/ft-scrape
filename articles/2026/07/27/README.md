@@ -1,35 +1,59 @@
 # 2026-07-27
 
-31 articles · [July 2026](../README.md)
+55 articles · [July 2026](../README.md)
 
+- [Letter: African economic woes start before the borders](90e166ab-67bb-4d25-bfee-a0bedffdf189.md) · *ft*
+- [Letter: Families will soon feel the headwinds facing farmers](c2742461-bcc0-40f0-ac1e-8e9ee904b2f1.md) · *ft*
 - [Asian private credit fundraising sinks to 12-year low amid bankruptcy fears](b52ce5ba-6493-4c0c-9395-c227b9937a71.md) · *markets*
 - [Chinese chip champion CXMT soars 466% in market debut](8e82e939-908b-42bf-a314-0bb02a3f1b07.md) · *markets*
 - [Indonesia’s central bank chief resigns](f9abab6b-964c-4dae-ba41-4c20fa71c2e0.md) · *markets*
 - [Digital advertising founder David Jones: ‘Why not do 95% of it with fast, efficient machines?’](30148bfe-3628-4072-a973-facce5ca564e.md) · *technology*
+- [If No 10 North is the ‘situation room for growth’ let’s get situated near it](844abe6c-a936-4bc5-adc2-98c49ad14ed6.md) · *ft*
+- [Hike or hold: Investors split ahead of Fed decision](102250a4-a6a5-4ab7-bb47-80b136781d52.md) · *ft*
 - [The rare-earth stockpile below a sacred Kenyan hill](35b60d3e-2c41-4384-8db9-683120c307e7.md) · *markets*
+- [Why economic surveys have lost their relevance](1c559e9c-83b8-486c-812f-cb431e6970ce.md) · *ft*
 - [TeamSystem’s private equity owners discuss stake sale at €8bn valuation](83a61cac-204f-4140-a599-010a569b4a7f.md) · *markets*
+- [The cash homebuyer is no longer king](25b5eafe-be11-4694-b4a3-7fa006d0f72d.md) · *ft*
+- [Lessons from the skies and the squid — four standout books about the environment](76631cd7-2131-45e3-a398-e83bd2b609dc.md) · *ft*
 - [Does Yamaha’s silent violin really work?](a3d8c0f9-daeb-4dee-8367-ac6628e6f089.md) · *technology*
+- [Richard Dadd — the singular Victorian painter caught between fantasy and delusion](701e900b-c530-406c-a2ca-67671b941833.md) · *ft*
 - [The new premium product: books written by people](6b52ecb8-f7dd-45f0-8beb-d60c15bc5ebf.md) · *technology*
 - [Beware the shimmer of holographic markets](e76f5ce3-3bd6-4793-87d9-071ecd75f0bb.md) · *markets*
+- [Palantir tool has not cut hospital discharge delays, says study](cbd1a5ad-ffe7-43c2-9760-16bbefcb6cf4.md) · *ft*
 - [France raises questions over UK participation in EU’s €5bn tech start-up fund](c9b1bdd5-a994-4a4a-b462-89aa486c2508.md) · *technology*
+- [Greek shipping carve-out on Russia sanctions prompts EU rethink](33c2e340-8964-4124-b0d7-21851a5d8dcb.md) · *ft*
 - [AI companies spend record sums on Washington lobbying](d8a5f95e-3b6d-463a-a848-c9ef8e2394db.md) · *technology*
 - [UK lenders accuse Bank of England of ignoring Wall Street’s capital edge](f65c90f0-1cef-451e-a899-dc9fac55ac2c.md) · *markets*
+- [China’s industrial profits grow at slowest pace this year](3af40915-23c2-4e80-8bec-85ecbf0801c0.md) · *ft*
 - [Shein slumps to loss ahead of planned Hong Kong listing](9ed6a6f4-c6a6-4027-9c54-19bffcd88913.md) · *markets*
 - [The sting in the tail of Japan’s lost decades](34b2c489-9fdd-42a1-a71e-28c9cbe0f49b.md) · *alphaville*
 - [Hedge funds grow at the fastest rate ever](e341f8d2-199b-4f8d-a36c-860d977f3b81.md) · *markets*
 - [FTAV’s further reading](2993b4ba-a77b-46fa-9ca6-baa1817c69b2.md) · *alphaville*
 - [How tight is the labour market?](6f39ace4-0d94-4005-855a-8da6f74e6efc.md) · *unhedged*
 - [DCC board backs contentious £5.75bn private equity takeover](e7966a18-6144-4873-940d-3f4d6bfccc4c.md) · *markets*
+- [The good, the bad and the mixed of Andy Burnham’s government overhaul](7007005d-33b0-4d7a-83b9-76a53d498769.md) · *ft*
+- [ECB on course to raise rates again in September](e6b8ad11-fd4a-4f3e-9b57-ffb81b39f9e1.md) · *ft*
+- [A first taste of Florence Knight’s new restaurant, Lunette](16c81d87-354e-4ade-a957-57b496036fca.md) · *ft*
+- [The Migrants by Christopher de Hamel — manuscripts that maketh the man](81b636b4-ff5f-4975-b4f5-7c098302ef36.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](2e57d827-17e7-47ce-9aa7-5dfd188b7063.md) · *alphaville*
 - [North Sea pioneer Sir Ian Wood dies aged 84](76223a76-f08d-40d2-956b-febe92f5a752.md) · *markets*
+- [Fifa’s Gianni Infantino lashes out at World Cup critics ‘consumed by hate’](7c4d9335-6ead-4231-8e74-a55c82a7734c.md) · *ft*
+- [Bayreuth attempts to revive Rienzi, Wagner’s ‘youthful sin’](fcd8e2c5-f64d-4ff5-82e2-87955daab007.md) · *ft*
+- [Andy Burnham aims to cut welfare bill by getting young people into work](5374bf31-0d6d-4ebd-a4ae-28b399f39cc3.md) · *ft*
 - [US courts diverge on latest front in debt brawls](5fafe208-c728-42d1-99f5-2e0ff188e170.md) · *markets*
 - [Size matters when it comes to tariff threats](06c0ded7-8a5c-4429-955d-50df7e0c2438.md) · *technology*
+- [Chess: high-stakes election battle looms for global chess body](52ac6984-ce91-4b3e-806d-93a4ed55ed41.md) · *ft*
 - [What doughnuts can tell us about the AI boom](eef867f1-f03e-460a-a29f-7dd76c7c5d0b.md) · *alphaville*
 - [Amazon targets Musk’s Starlink with satellite constellation for mobile services](83e93ce0-1ebd-4b04-a70c-82ff7b64a5f4.md) · *technology*
+- [Andrew Tate’s extradition challenge could last almost a year, lawyers say](46627195-3b21-4e29-8026-9a8b30365815.md) · *ft*
 - [Burnham and the problem of politics by social media](9f9662cb-06ba-42a4-b2f2-800a60818de1.md) · *technology*
+- [Dior rebound helps LVMH’s fashion business return to growth](7b1c40ef-4a21-47f3-a9dc-5d1444ec726a.md) · *ft*
 - [Nvidia bets $5bn on Ilya Sutskever’s AI breakthrough](5c78dec1-b6d6-415e-9456-f1ab5eed6146.md) · *technology*
+- [Canary Wharf holds lessons for Andy Burnham](858c912e-1ea6-4c06-8929-dce7fe805622.md) · *ft*
 - [Donald Trump rebuilds his tariff wall](426d49ae-1d07-45f4-b784-e65756a4f5ac.md) · *ft-view*
 - [Ares Management has held talks to buy Leonard Green & Partners](9f446812-5dc9-4d25-9a4b-ac5162e62d81.md) · *markets*
+- [Andy Burnham doles out jobs in bid to avert Labour unrest](2fe22a35-5544-4a0e-b72a-b93e941cbcad.md) · *ft*
 - [CXMT’s roaring IPO isn’t the bubble signal it might appear](4a0eeaf8-90b6-4053-a53c-b285d56f4dfe.md) · *lex*
 - [OpenAI hacking incident is ‘warning shot’ on cyber security, Microsoft’s AI chief warns](f7fc5555-7b2a-4134-960e-5de7f15a06e8.md) · *technology*
 - [Big Tech credit risks rise sharply as AI spending soars](ac136522-ecc7-4262-8702-e0d636ea3099.md) · *markets*
+- [Success of India’s ‘cockroach’ protests energises critics of Narendra Modi’s government](fbfd2caf-695f-493c-9ea2-56ef39373e4d.md) · *ft*

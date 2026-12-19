@@ -1,18 +1,23 @@
 # 2026-03-18
 
-162 articles · [March 2026](../README.md)
+238 articles · [March 2026](../README.md)
 
+- [FT Crossword: Number 18,321](bd505a37-7210-47e7-ad7d-e65d95b80cd7.md) · *ft*
 - [UK price gap between first-time properties and bigger homes at record high](d2c3ea11-a462-47ea-aed4-825e9ba55d87.md) · *ft*
 - [Trump’s Iran strikes blow open divisions in Maga base](957e4ae5-9e03-4f62-948b-8e7663b0117d.md) · *ft*
 - [Correction: Matthew Chitwood](7b4b8297-2488-4b5b-a463-97c7ba42fa5d.md) · *ft*
+- [Trump claims US doesn’t need Nato](bf06df78-c79d-4bdc-afdf-480d6a3ea3e9.md) · *ft*
 - [Letter: Gross national contentment](8c740e0e-7329-485c-beee-e316ce63b3e2.md) · *ft*
 - [Letter: Shein’s core fashion offering looks intact](30c20337-7b5d-44ca-a74d-1edf773d40fc.md) · *ft*
 - [Letter: How parliament ignored a disability charity’s evidence](573fa8d9-2160-4d0b-945c-baf0405a3cff.md) · *ft*
 - [Letter: Europe must secure a quid pro quo on Ukraine](9e776280-48e0-49a6-a1e4-d7f89c587781.md) · *ft*
+- [Letter: Don’t forget the seafarers caught up in this crisis](d45e77cb-e5d5-4730-849e-fdb86a05fece.md) · *ft*
+- [Letter: Stranger than fiction](427f3384-cc8d-45eb-a383-f71979b34aab.md) · *ft*
 - [Letter: North Sea wind farms will not fuel British warships](2438af54-9c10-4c47-a880-f977e9086ac7.md) · *ft*
 - [Letter: We need to remember that real lives are devastated by wars](64331a63-5be5-40fc-80e4-7c3c54540cd7.md) · *ft*
 - [Oil price surge from Iran war will hurt US growth and fuel inflation, say economists](d4c3f857-eb50-47c5-a109-050a8c2f2346.md) · *markets*
 - [Sanae Takaichi set for high-stakes meeting with Donald Trump over Iran](528ea926-606f-4db6-81f1-dc3831b47f6d.md) · *ft*
+- [Li Ka-shing builds cash pile as Hong Kong family empire looks to its next deal](2837d522-27ac-4959-ba8b-44b235535f3a.md) · *ft*
 - [The AI craze that has its claws into China](e242006d-1a8b-403e-9977-74693f7339a9.md) · *technology*
 - [Best of: How the diamond industry lost its sparkle](16f78e7f-19c9-4293-bdd4-433b9bc03501.md) · *ft*
 - [Introducing Untold: Opus Dei](aa017c9c-da11-4ec1-945f-507febdaa032.md) · *ft*
@@ -20,17 +25,25 @@
 - [Move to unblock Nigeria’s oil sector hints at progress](a51c010c-8086-46a0-929f-339636f21e57.md) · *markets*
 - [How a vast refinery could mend Nigeria’s relationship with oil](19e04a58-6e64-4c4d-9aa8-21c5466b4422.md) · *markets*
 - [Nigeria’s central bank governor on securing stability in turbulent times](345407c3-a1e7-478a-a775-12a5e273c11e.md) · *ft*
+- [Nigeria’s economic shock plan on trial](c3bae2c5-6567-4d49-a1fb-3a268f9382f9.md) · *ft*
+- [Nigeria’s old guard still holds the cards in a young nation](1351c89d-65fc-4284-a486-7a2ee243e478.md) · *ft*
+- [Nigeria struggles to contain spreading security crisis](0736a60c-09d3-4c39-bb18-c04c5eba5e49.md) · *ft*
 - [Investors rush in amid Nigeria’s drive to shake up bond markets](07fb9fe5-8e76-4b01-967e-1bb82345b94b.md) · *markets*
+- [The Bethlehem Project: The housing domino effect](d623878c-1dd1-4533-a3be-b5ab5045ad29.md) · *ft*
 - [Artificial intimacy: The day your chatbot dies](e46c0158-e0aa-4737-ab20-abd96b442128.md) · *technology*
 - [Call for Entries: Europe’s Long-Term Growth Champions 2027](ed50c632-454b-41a1-a7b4-6894edb09939.md) · *ft*
 - [EU small parcels tax will not halt flood of Chinese goods, top official warns](0fcd4b58-31da-49cb-907c-38dfff995b70.md) · *ft*
 - [What happens to a joint mortgage when one person moves out?](28857de3-d116-4d1b-8d55-34bc9f1248aa.md) · *ft*
 - [Trading 212 wins approval for personal pensions years after first promising them](2c3f5752-0c9a-409d-a65c-df6faa68f53e.md) · *markets*
 - [These Parisian brands whisper, rather than shout, about their long history](84b23de3-301c-4192-aacc-46922412b9bf.md) · *ft*
+- [All fired up: east London’s barbecue restaurant boom](5adef466-7d02-4ace-b743-4631c3484ae6.md) · *ft*
 - [Why Alphabet’s VC arm has doubled down on Europe](f6dfc90d-7a6a-4a5f-ad56-cd9d3e1ef62a.md) · *technology*
 - [After Nations — imperial impulses and the making of our shifting world order](86667423-9ecd-4e4f-9b4b-9f0ef606ff17.md) · *ft*
+- [Meloni’s big gamble](0eb5816e-9c15-4ece-998b-7393915eda3e.md) · *ft*
 - [Shahzia Sikander: ‘I’ve carried the erasure of feminine narratives’](189ee7bc-a37a-4217-929c-5a258605c4a1.md) · *ft*
+- [Egyptian TV drama puts Gaza’s trauma on display](037b87a1-e615-4f1b-bd22-ad1870793f5f.md) · *ft*
 - [AI chatbots often validate delusions and suicidal thoughts, study finds](7f635a68-3b2a-4e4f-ae3d-926ff06ff068.md) · *technology*
+- [UK fights to keep selling more potent cannabis products in EU ‘reset’ talks](3fc262f9-2fbf-4d3e-9e2a-3d6995800ba3.md) · *ft*
 - [MFS lent to company tied to accountant charged over alleged crime-family work](60b4ea7c-ed4a-4873-8498-dab6506a6e4a.md) · *ft*
 - [UAE set to show leniency on tax rules for expats leaving to avoid Iran conflict](ea6c84c9-3385-4b32-ab25-0f439a26891d.md) · *ft*
 - [Suspicions grow that China is exploiting FOI laws to gather UK security data](2f51a343-0e9b-4e1d-8d1f-f33232d439a7.md) · *technology*
@@ -40,10 +53,14 @@
 - [Private credit’s game of footsie is getting riskier](5bb2a212-6c2b-4a07-a858-55e3fd8d1bdb.md) · *markets*
 - [The sum of all fears for Lebanon](9ef95667-0a78-4fcc-b1f1-3e4bdaf25c73.md) · *ft*
 - [Europe’s airlines eye opportunities from Iran war fallout](8e7b1ee2-6ff9-45f4-b2d4-631249402f18.md) · *ft*
+- [UK’s nuclear research body consults on plans to cut about 200 jobs](fe8ac14a-0463-44ca-986b-a035a97b29ba.md) · *ft*
 - [Microsoft weighs legal action over $50bn Amazon-OpenAI cloud deal](e814f4c3-4fb5-4e2e-90a6-470044436b39.md) · *technology*
+- [Recipe: How to master a crunchy, brunchy Tunisian egg brik](e5e786eb-f0ae-487a-a331-2d6edfa49217.md) · *ft*
 - [Now it’s Paramount that faces one battle after another](cc37abda-7ce7-4c94-b82c-55f50ca5c495.md) · *lex*
 - [How can we tell good AI from bad?](c0e0bcd2-f8c9-4d45-ae2b-73a31195f74c.md) · *technology*
 - [Banks prepare to offload $18bn in debt tied to EA take-private deal](d993cdfc-a29c-4a85-b6a5-e29e28eb4cd0.md) · *markets*
+- [The art market flocked to the Gulf. Then war broke out](7a359405-6055-4b91-a240-5b8475829b8e.md) · *ft*
+- [Iran conflict turns shipping market into ‘wild west’](69f0f8a4-2567-44f4-a7b7-6ce4c62ab0e2.md) · *ft*
 - [Iran still seen capable of escalating attacks on Gulf’s energy](69226210-a489-45aa-9993-32ed5359fe18.md) · *markets*
 - [Trump has broken it. Now he owns it](86be5097-1a9c-4dd6-bf53-1f2b429592c7.md) · *markets*
 - [David Zaslav, once upon a time in Hollywood](fd95df00-03e7-4d59-b998-257ae8d09119.md) · *ft*
@@ -58,20 +75,24 @@
 - [‘Steroid Olympics’ company to start selling peptides after Kennedy signals deregulation](2b5f7c5b-2da2-4a2e-99cc-0afac175473c.md) · *technology*
 - [A fashion getaway in Mexico City](deac20f2-1313-43a1-af0d-06feb2014475.md) · *ft*
 - [Four challenges for BHP’s incoming chief](937988e4-dc57-45cd-a4d9-54c587665d61.md) · *ft*
+- [Holy jewels are trending. Will you be converted?](e8df22e1-5df5-4676-a92f-e74b7ad5d24e.md) · *ft*
 - [Cyborg cockroaches are coming to a pipeline near you](f2f31c54-9b97-4211-9cfa-a8ee6df04f4d.md) · *technology*
 - [Transcript: Artificial intimacy — The day your chatbot dies](0f03c2da-2152-4ea5-ba7e-599e63cff082.md) · *ft*
 - [Pakistan and Afghanistan pause hostilities after Kabul hospital attack](3c19968f-c28e-405e-ab79-06669ef9fdfd.md) · *ft*
 - [Trump’s war will boost the clean energy sector he despises](11aaacc8-cb88-4880-94f5-7d85922ffbf3.md) · *markets*
 - [Can AI help me find a home?](9aea2fb8-07e0-4a95-b260-e1c85af0350d.md) · *technology*
+- [Recession by Tyler Goodspeed — a myth-busting guide to economic contractions](4e9bbf61-bec6-4dd9-aea2-928c7e8de6a4.md) · *ft*
 - [A guide to Hong Kong’s best under-the-radar art spaces](5e382ca4-d120-40a8-9283-fd47ef9982ca.md) · *ft*
 - [How the world learned to love the bomb](ba5f719a-974a-46a5-94dd-773361f9bee4.md) · *ft*
 - [Kirkland defies private equity downturn with record $11mn partner pay](a3bf1469-5e4f-4e1d-b76a-d74b6bd6e3ab.md) · *markets*
 - [How can the UK shield households from higher energy bills?](535dfe06-dcf4-499f-ab09-49bb42922d72.md) · *ft*
 - [Summerfolk review — Gorky’s slow skewering of Russia’s first middle class](181bc1e8-ca51-4f51-9544-148a15c547f0.md) · *ft*
 - [No FT, no alpha](5bf284a5-58e9-4976-885f-cb9f12f411f8.md) · *alphaville*
+- [The Royal Opera’s Ring cycle continues with a first-class Siegfried](8b6f824e-a7c1-40b2-a15b-01d2c0bc626b.md) · *ft*
 - [Benjamin Netanyahu’s Iran ‘fixation’ finds its moment in Donald Trump](092e23a9-b8f8-40a5-9ea7-ce2f5901ede5.md) · *ft*
 - [MFS owner Paresh Raja hit with worldwide freezing order](161c0f0a-b2f6-47c1-b9ca-7013acbad591.md) · *ft*
 - [Economists raise UK inflation forecasts after energy costs surge](6739c24b-3b28-45bc-a866-98552d0dac6a.md) · *ft*
+- [Green Party leader pledges £8.4bn to stop UK energy bills rising](ac49fa84-3e05-459c-82f2-450c3483b17c.md) · *ft*
 - [Iran inflicts ‘extensive damage’ on site of world’s largest LNG facility in Qatar](e3814e6f-a1c9-4ad4-b449-c14064d58f42.md) · *markets*
 - [Ithaca says policy clarity puts Cambo oil and gas project closer to approval](e37bed88-adfa-472d-a86b-2167dc7ca705.md) · *markets*
 - [Ingredients for a successful LBO: lots of equity, and some Trump stardust](4c919b3d-5477-4f92-91a8-a0936f37a5c7.md) · *markets*
@@ -85,20 +106,36 @@
 - [French music streamer Deezer battles deluge of AI fraud](8a47191f-db35-4145-a8f3-a80e36bf2ca4.md) · *technology*
 - [How hard will war hit the Gulf’s economies?](e7af75dd-0c5b-4597-9bef-114aea34d77c.md) · *markets*
 - [Nintendo wins by not playing the power game](d60d7c4b-511b-4dfa-b530-dfe2d0535e21.md) · *lex*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](0256945a-1866-4c79-a197-d2f1e48d06e1.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](0b122a22-953a-4e29-a5a3-634c9ed6834e.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](27d9d974-be74-4a9e-b8d3-e221b020a828.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](2c59d4f4-3582-4c1f-a6f2-462076069187.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](2fed0612-e9be-4611-843e-fcfad7a063e0.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](3b9b1d20-b635-4216-bf73-b5af9aee8bbc.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](3c733558-ba58-4a46-92be-c4ada0a75c5b.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](42007d23-38e2-4328-b0bf-e03caf340af1.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](49c72d9c-978c-4f40-beba-5565a9d4599f.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](500fe16d-123f-44bd-8c82-7abaf9da9eb8.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](5d52e8d9-ba00-47c0-b4ea-348808009697.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](5e1ccd6b-e9ab-431f-b466-acea7c7ba742.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](5eb04119-b452-4567-b930-601a59e9f0b7.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](70a44a4d-f131-417c-913e-5be1ef145d06.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](9e82de92-5524-48e2-b258-4dc4f07f45a5.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](ab82894a-5a63-45f4-a50e-1169435d8276.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](b2f54c2c-3d97-450f-9a99-3531f00656a7.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](b7026614-a96a-42db-859f-1afecd482c6a.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](ba689825-6b86-4864-8118-624fee076948.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](be243e7c-1c1e-4aef-a570-d7355557a016.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](caf58fda-87bd-4981-b5a7-4ce6dbfac911.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](cefe6a4c-2525-4759-8f4c-dc048ed9618a.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](d183cd54-bab6-45c5-b29e-12840c980280.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](d2d0a452-e88b-489e-812c-916ab6a38837.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](dca9b44e-d0be-4f61-b8a7-c4b482874467.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](df08df89-812c-4fe1-be4e-7e19901d1bab.md) · *ft*
 - [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](f946e6c1-90e7-4c4a-ab91-915b37ba9538.md) · *ft*
+- [Federal Reserve decision as it happened: Fed sticks with plans to cut rates even as Iran war sends energy prices soaring](fda3e74a-00a0-4a77-a84f-dbaa3f8d8a9a.md) · *ft*
 - [Silver linings to the heavy cloud of higher energy prices](f44ae39b-1e73-406e-9e12-c9045dedf0cb.md) · *markets*
+- [Transcript: The Bethlehem Project — The housing domino effect](bf448a32-6ba2-48ff-a42a-668b155cd7bb.md) · *ft*
 - [BofA pitches bets against European private credit](9719a659-083d-4605-9238-4292b851439a.md) · *markets*
 - [US relaxes sanctions on Venezuela’s PDVSA amid global energy squeeze](18a2f7dd-c0f6-4ced-8355-cada07d7dd41.md) · *markets*
 - [Lex Greensill fails to persuade court to throw out UK director ban case](7270444b-a713-4311-8d81-f83d46b6efd0.md) · *markets*
@@ -108,47 +145,79 @@
 - [UK to procure more anti-drone missiles in show of support for Gulf allies](218cd9d8-1b26-465d-8ba3-86e8e8091a66.md) · *technology*
 - [US intelligence chief struggles to avoid contradicting Donald Trump on Iran war](0d4c6bdf-e01a-420a-9a2d-2a36850ab7d7.md) · *ft*
 - [Russia considers sending armed naval patrols to protect ‘shadow fleet’](6ba075d8-890b-40d8-a1a8-8be8ad250822.md) · *markets*
+- [Federal Reserve chief Jay Powell says Iran oil crisis will worsen US inflation](dc961982-e7f6-413c-8c44-65ccfc483486.md) · *ft*
 - [FirstFT: Energy prices surge after Iran strikes Qatari LNG site](070dafbe-c6a9-4c1b-8985-2ab01dcb18e5.md) · *ft*
+- [Venezuela replaces longstanding defence minister in cabinet reshuffle](c547f501-73a7-4a31-96ad-ee1150fabaf7.md) · *ft*
 - [Two men appear in court accused of spying on London Jewish communities on behalf of Iran](a79419cc-2f94-4346-ae64-5063ae17d961.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](03836bce-e327-434e-8761-e46865e6e5da.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](05817cff-a816-46ca-a662-6336983500b7.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](07f52f59-528b-4bc4-9fca-5fee5f7f6e86.md) · *markets*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](087c40ad-cb45-4703-84ec-d3c3b31659f6.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](08998029-700e-42b7-ae17-a1988bd16f2d.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](093a8cce-0c0f-4ec6-8007-8c60f11cdbe5.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](0a77280c-4ace-4001-a096-a45a57f66074.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](0c3e6fdd-2514-4107-bea1-d6a3173542b6.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](17e90251-8a4e-4b0e-b113-157858fa6bc1.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](1b383355-49fc-4f67-90c2-f4fff45a3f37.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](1b86054c-8e2b-41ff-ab28-873ba23fbc51.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](1f63bc6a-a5fa-4b7b-953c-a025fb935f33.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](225a05f1-7bb7-4f97-973d-900872bcb6db.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](2299fb26-21d2-4a7d-8778-7da44e8dd23d.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](2341b455-febd-4521-8331-c57e545f3a02.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](27f3f144-e100-44ec-a9af-8b9a6d3c7a2f.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](298e3252-dc7d-4f99-8b73-9bbff5f9d075.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](2c576215-ad84-423d-aae8-09d1bd0bcd69.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](2c64b3b9-55d4-46b0-963d-4a4211afb7b2.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](2ccdbef5-ae17-4001-9298-0559846f3323.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](2e44200d-0c3e-4d95-a22d-264f255dcfff.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](2e9dcb3e-ab7d-4063-b819-519500ed6657.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](37b6af0b-9e2a-42d2-abfb-509b164ab53a.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](37c17f8b-b8cd-4203-8396-18eeb34dd869.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](3a70b0a2-0486-4302-9f81-a9e811f5c122.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](3b39dde9-ea82-42c4-b3bf-dfbcc2477f10.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](3ed5c35e-5193-4c69-860a-22a19ce8cef3.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](427ac34d-46ea-458d-a341-e7ee4ffd8154.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](472a642a-97d8-4a99-a869-cc2177ad257d.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](4a8922b7-7585-406a-8567-527d7d651447.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](4fe3fd68-c5f7-4b4f-bf8b-75aae3fcdde0.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](519c889e-c964-458d-a7ea-15094e268f46.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](55c0770e-49c1-436b-8853-528657f02070.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](5877ddc8-5c64-46a6-ac5c-c859c1814a40.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](58fb2130-cc09-48b5-b0bb-aef183f8ae8f.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](5d5bd608-3447-452f-aadf-28f95eafd787.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](5d8a8470-6438-46a5-b374-b4e7fdb786af.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](5fd2a0f0-e86d-4544-ba35-c39c78b9bd69.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](6042dbac-31aa-44ed-b169-52e3bfc1d237.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](65d292b0-569c-4101-9059-af317cf0584f.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](668da3ce-59dc-4198-babd-a3c2c38d231f.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](6c887279-2731-4a41-b76f-4e1399f4e1a4.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](6cf08d94-ec85-45bd-bff9-a566ef5ecad6.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](6f18cdf0-7393-4f4b-a2cb-93f02ba5a59c.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](7a2a1e75-0c1e-4399-93c9-8823733cdc4e.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](7af52ba4-252d-4431-9236-41f4ffca9f9e.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](7b76a988-69cc-4bd7-a696-3f7a84737d52.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](7e8ebbb5-4368-4ee9-891e-ec0303d3c097.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](80a7b8f9-b9ff-416c-abc5-aef22bf845cf.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](84c6baa4-cb21-4a6c-af8a-baf38b0dc0e3.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](850c1ede-39f1-45c9-aae3-958fd88924f0.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](8ae97a37-1bf7-4d9e-a2d4-08c5306314e9.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](8c17d7c3-3597-40b0-a7cb-933241286ae2.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](8e01b64f-3e5a-4c02-9e96-aa842fdc2557.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](94eea82b-f22e-460c-9fef-1c2d528e6808.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](952acded-b00a-46d5-b627-b55abfe09730.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](9817bd49-f1d3-46e4-bcea-040d067292a7.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](9c20808b-444f-4eb9-9140-43262eb4022d.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](9dda62f7-bee2-4534-93d6-6bcec22fed76.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](a6279c5d-220d-4d42-9969-8ad3385be0ff.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](a7391159-e729-451a-bc11-514723b5a507.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](add96419-f2a6-4299-96f4-32938b21d40c.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](be0f8f2d-4fb9-4dfe-8b3f-09748a1e4d7f.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](c1198a6c-1adc-4643-876a-d8d08cc30a4f.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](c3304dc4-665a-4251-b03f-796950a50efe.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](c622bcf1-b651-4cb3-8a9c-240e134e9251.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](c9834b0b-6559-48a1-9095-814feb769d00.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](c9d4f5c4-8dd2-4aa2-aa7a-f2de49070fce.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](ccfa1955-0bee-451b-9d60-23369af9cad3.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](cde5d64e-c167-4960-acf9-cb780e90c2be.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](ce0e6177-0d59-40f7-a3cb-e3e62e0dd1ba.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](cf352eca-b0a3-435e-a67c-30491ecb550d.md) · *ft*
@@ -157,10 +226,17 @@
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](d7fb7c96-0c0d-45e2-9652-4fc48bb34973.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](da0ac0cc-f475-4f05-9fe3-8c9d817c079c.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](dc25a5d2-1c0e-4497-a160-49004d2e699f.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](de9d9cda-cb1d-43ad-a2b2-5b6d9f304dab.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](e38822a0-c4f7-4bc5-8c9b-8a91f127834c.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](e7b2b99f-832e-46d3-bf70-e309ecf10b5b.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](e82f9cfb-bc74-46a9-b141-c25b2bee55b0.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](ebb9034e-fcfa-4ca3-9ea1-52099fe5e780.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](ed27bcb5-5284-4cb8-85fe-7d21264aa3fe.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](ef414eb1-4957-4e72-8407-61348cfb51bf.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](ef8abdcd-8697-47ef-8454-677ed9d98b8f.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](efcea5c2-984c-4a9f-9406-b423b4059dcc.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](f2679806-9c6b-45da-a8a3-a20eda0bb21b.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](f4679f8d-3a00-400b-9e89-fdeca1735a5a.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](f686d29d-9507-4b0c-8ac6-4283c72a119a.md) · *ft*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](fb44bde2-08c7-43e5-901b-896a534fb445.md) · *ft*
+- [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](fb731244-4a18-4293-9341-eaf9c56c88b6.md) · *ft*

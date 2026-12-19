@@ -1,28 +1,47 @@
 # 2026-05-10
 
-24 articles · [May 2026](../README.md)
+43 articles · [May 2026](../README.md)
 
 - [Women at the sharp end as AI takes over administrative roles](946650d6-f61f-4b98-8bb5-c0020c8a205f.md) · *technology*
 - [Retail investors cool on private equity as jitters spread](5150683e-08f5-4e28-b203-d460d4382512.md) · *markets*
 - [America’s right and left have perfected each other’s tricks](94373104-6f15-47d9-b23d-0bcee2885eb3.md) · *ft*
+- [‘You’ve got to achieve things quickly’: lessons from a decade of leading London](c42cb36a-2f8e-4368-bb1f-33c4d63cc041.md) · *ft*
 - [Iran war boosts Panama Canal’s revenues by up to 15%](0dd9368e-33e5-488e-a0b3-c7ad1f7953d3.md) · *markets*
+- [Chinese bubble tea chain with more stores than McDonald’s wants to conquer the world](ba1865b4-4650-460b-b2d1-8ed0eeff368a.md) · *ft*
+- [The ‘surname ceiling’ holding back family companies](9b669f06-142a-4e5b-b75d-4e91f1c91025.md) · *ft*
+- [‘I’m not Mary Poppins’: Mike Ashley admits to orchestrating downfall of Peter Cowgill](614b6cde-ce3a-4da7-ad87-af4320eb772f.md) · *ft*
+- [The court of king Farage](7f765fad-d028-449f-9906-068f16903668.md) · *ft*
 - [Australia’s ‘petro-diplomacy’ eases fuel shortage fears](b824ef26-75aa-43b9-8cb2-5ac25bd51895.md) · *markets*
 - [Buckle up: plane tickets could still get much more expensive](b9785da0-3930-4ac3-aa5a-4368b9397e40.md) · *markets*
 - [Goldman-backed Lendable plots US expansion after outpacing banks on loans](82da8449-7672-4d9c-a0c3-bccfa90b5a2c.md) · *markets*
+- [European carmakers take €8bn hit from Trump tariffs](bc9b78d2-cb92-4607-b9a0-f10c330f24d3.md) · *ft*
 - [Africa’s richest man eyes Kenya for new refinery](ecabee35-a16f-4f71-b05e-c8fb716f7fca.md) · *markets*
 - [OpenAI trial lays bare rivalries behind start-up’s $852bn rise](c68bd831-434d-486c-86df-54d0369391ef.md) · *technology*
 - [Saudi Aramco profits rise as oil price surge and pipeline offset Iran war hit](19c03559-1ed6-49bd-b2c1-98961d768f83.md) · *markets*
+- [Arsenal fans face 10-fold rise in Champions League final flight and hotel costs](816008e3-665e-4782-acc3-b65f137fb7a3.md) · *ft*
 - [Tank maker KNDS pushes Berlin to decide on taking stake before IPO](81f58094-c0c1-4163-b43d-e802e79de793.md) · *markets*
+- [Opus Dei’s opaque influence on US campus politics](617538ce-bb2e-4bdb-a55e-bd63463c3dbc.md) · *ft*
+- [New York’s rich lash out at ‘shameful’ Mamdani plan to tax second homes](3283eaab-e9cf-41e6-a028-5a02fb6f4615.md) · *ft*
 - [How top Wall Street law firms became a pipeline for insider trading](35d63fa0-7175-4204-9ba8-5a0c1f10ba5a.md) · *markets*
 - [How much is the Iran war affecting US inflation?](4e7b939d-1a8e-44e6-ab06-d80f5c157194.md) · *markets*
 - [A Keynesian solution to global imbalances](193eebad-3a12-4b2f-b33e-f4bae1a752a2.md) · *markets*
 - [Qatar gas shipment clears Strait of Hormuz after Pakistan-Iran talks](2b2a9375-829c-4b4a-af98-c5e1e963c493.md) · *markets*
 - [Iran war could prompt Federal Reserve to raise rates, Pimco says](ba919246-ff50-4b8d-931c-43ee8d37795d.md) · *markets*
+- [Keir Starmer faces fight for survival as calls to resign escalate](dbb69e78-de9c-451c-bb2a-d7eda8ebe959.md) · *ft*
+- [Organisers of antisemitism march defend move to invite Nigel Farage](53c842b0-2801-40ec-afb6-a127d448771c.md) · *ft*
 - [Trump’s war has given China an economic opening](27ecd13b-c544-4304-8f76-0f2d4ed296e1.md) · *ft-view*
+- [Keir Starmer to promise ‘urgent’ change as he fights for his political future](99c8774e-e6ba-408a-82a8-9ab8ab5138ff.md) · *ft*
+- [There can be no Labour revival if Starmer remains](21b215ee-0681-47be-bbf8-bce2aa6b4290.md) · *ft*
+- [School IB psychology class: The trials that quietly changed our lives](e9dcce87-1a6a-4c29-924e-045f592a4d52.md) · *ft*
 - [Trump embarks on two-day visit to Beijing](76bdf230-b4a2-439b-bfcc-d604c2610d92.md) · *ft*
+- [School economics class: UK supermarkets ask competition watchdog to rein in Aldi and Lidl](7560a786-b8fd-4b1e-9389-a61149c687e6.md) · *ft*
+- [School sociology class: High earners race ahead on AI as workplace divide widens](c6c8f01f-f645-4789-b467-0e5d40a4f343.md) · *ft*
+- [School politics class. Trump adrift: the president’s second term is at risk of foundering](fbc1fcf2-bc95-46f5-8ec5-dd3e66a9385d.md) · *ft*
 - [School IB economics: Lessons from your petrol pump](310b6f5f-817f-49de-8df5-b0fd7d571aae.md) · *ft*
+- [Business school professors’ picks](0739f497-352c-423e-85e6-44776a17cd1c.md) · *ft*
 - [Donald Trump says Iran’s response to peace proposal ‘unacceptable’](f66186e7-8e14-466d-b4de-114ee70c3e62.md) · *markets*
 - [FirstFT: Trump prepares to press Xi on Iran war](091b79d2-8fef-4b8a-bac3-ea6165a32a50.md) · *ft*
+- [Donald Trump to press China’s Xi Jinping about Iran war at summit](09c91701-114b-45e9-9aa1-767ef95a5217.md) · *ft*
 - [FT Crossword: Number 18,369](22ab1091-a02c-4dab-9e4e-0497530e0aca.md) · *ft*
 - [India’s cricket cash machine faces a slower run rate](eefd9475-b48c-4c74-87f5-046e376d8072.md) · *ft*
 - [UK government unit targets £99bn of investment from Australian pension funds](c372fe8d-57a6-473b-8c6e-67760b24b352.md) · *markets*

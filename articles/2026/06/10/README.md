@@ -1,23 +1,35 @@
 # 2026-06-10
 
-44 articles · [June 2026](../README.md)
+72 articles · [June 2026](../README.md)
 
+- [Graham Platner wins Maine Democratic primary for US Senate seat](84411081-50f6-4270-bb39-cb0e85941213.md) · *ft*
+- [China factory gate prices rise at fastest rate in nearly 4 years](6f6a385c-b9ac-47c2-a4d1-72e27bf2a8fc.md) · *ft*
+- [Donald Trump booed at the NBA finals game](3da89d0a-c228-4d1d-b7eb-0add3616b038.md) · *ft*
 - [When Nixon put America first and took the dollar off gold](6b54928c-fad4-45ce-9437-d41853054b1f.md) · *gillian-tett*
+- [SpaceX shoots for the moon with $1.78tn IPO](923e37fd-2a07-4452-931b-fd6e9eb5d249.md) · *ft*
 - [Chinese investors turn to digital bets for exposure to US tech IPOs](809a5144-ce28-435a-807f-2ed2c46bd529.md) · *equities*
 - [China crackdown brings drone users down to earth](0294bfda-fe85-495a-b664-9f015b3e11cd.md) · *technology*
 - [DR Congo’s curbs on cobalt spark squeeze in vital battery element](bdbec7cc-bf40-47b0-bc87-48923e5f6b04.md) · *markets*
 - [How SpaceX’s IPO ambitions ride on Starship’s path to Mars](03a05a0c-e581-4161-a11a-daf425fe9766.md) · *markets*
 - [Warburg Pincus and KKR tap buyers for UK broadband businesses](b5ded4ec-fcfc-434b-a05d-adb6ea6714a8.md) · *markets*
 - [Jenny Holzer found fame for her subversive slogans — now she’s turning FBI files into art](d445424c-c41f-462c-91c9-3ea5ed918634.md) · *ft*
+- [Who owns my name after I sell my business?](6eb00c5a-abdf-466d-a293-1a62907da12d.md) · *ft*
+- [The plague of rodents terrorising Gaza](b0255c34-bd58-4c08-9d32-41c857e11f01.md) · *ft*
+- [How did air conditioning become a heated debate?](c5b93045-6d21-44ee-bb74-9c5db2ef2f6e.md) · *ft*
+- [Germany’s €100bn bid to make the trains run on time](db75e347-b13b-4753-8130-6301bb55c040.md) · *ft*
 - [Top Goldman Sachs executive opposed David Solomon’s backing of Kathy Ruemmler](468f48df-c802-4f16-972c-8b2caa1d2802.md) · *ft*
+- [Investment platforms warn over tougher HMRC rules on Isa compliance](11a0db05-7139-4b70-9ed9-eca0f5c78de0.md) · *ft*
 - [Recipe: An (almost) no-equipment-needed fresh pasta](1a0ec956-ca95-4a8a-bd2c-990a538a398b.md) · *ft*
+- [Simon Kuper’s World Cup: Who will win?](1e62563f-1b89-41fb-b174-5b6a5e5b16fe.md) · *ft*
 - [The Fed might yet again take the punch bowl away](7cac5b2f-d0ba-4f6e-ac85-6c54afa14aed.md) · *equities*
 - [‘You can’t fly planes that are empty’: Airlines draw up cuts for ‘ugly’ winter](04428e9b-ed85-4619-b9c7-6b0d15379a1c.md) · *ft*
+- [How Northern Ireland still shapes the rules of football](5c46998a-7763-4c45-a7ff-f3fbacfa5a60.md) · *ft*
 - [US stock market to stop shrinking for first time in 23 years](f7dae4e1-d650-45ab-ac97-043c7a965d24.md) · *equities*
 - [Homeowners are getting used to the UK’s perma-crisis](33ca1793-18a4-4903-948f-fc98e00f9126.md) · *lex*
 - [ECB moved to rein in Revolut’s ‘self-guided missiles’ in Europe](7cc86162-f68c-4772-b7ce-9c72dfb15f05.md) · *markets*
 - [Why the world must agree to regulate AI](8724874e-f387-4848-bfc4-2411d6f0797f.md) · *martin-wolf*
 - [Mercedes-Benz set to partner with drone defence start-up Tytan](72d99e4b-2345-40ba-bfc4-cd68b9e11e55.md) · *technology*
+- [A fast, raw and free-spirited Carmen heralds change at La Scala](673b83be-7cc1-408e-8584-48e723de3092.md) · *ft*
 - [Apollo and Blackstone’s Large Lending Model](5348b01c-6a94-4541-a11f-53ab1fc6f04b.md) · *markets*
 - [Transcript: SpaceX shoots for the moon with $1.78tn IPO](ebee3449-a719-4f14-ba52-0fe7b14eef77.md) · *ft*
 - [Transcript: When Nixon put America first and took the dollar off gold](c147cc53-1e6f-426e-b6ef-4e8ab062a812.md) · *gillian-tett*
@@ -26,17 +38,31 @@
 - [Gold and bitcoin: the assets the rally forgot](830cacfc-cda7-4da8-acde-49f6079bc524.md) · *unhedged*
 - [BYD to spend €2bn to build out 5-minute flash chargers in Europe](6e8c7f42-e7b1-40cf-814c-8f4d764a8f30.md) · *technology*
 - [FTAV’s further reading](58db109c-f95a-4dfc-9e13-722a63be7722.md) · *alphaville*
+- [WHSmith shares tumble 19% as retailer announces capital raise](6aa0dae2-2083-4c3d-b673-8cca726eb895.md) · *ft*
 - [Iran-linked charities pose new challenge for English regulator](285c3372-f218-4c09-8a01-310be0d22b82.md) · *ft*
 - [Ares Management raises $8.5bn for newest fund in spite of private markets woes](958f0532-0aeb-4ab1-a694-1568609ed87f.md) · *markets*
 - [Anthropic leans into AI’s nascent slice-and-dice era](fbaa226a-cc0c-4dde-894e-ec188ed35f6f.md) · *lex*
+- [Workspace to raise rents as it seeks to fend off Boaz Weinstein](6ac6be84-c3cb-4d89-9d24-a7470980a11a.md) · *ft*
+- [Barry Diller says MGM’s physical assets are more valuable in AI age](121bd067-294f-4c01-bd51-8360b7a420a6.md) · *ft*
 - [Germany seeks to lead fighter jet project after ditching France](9d565c4a-e5e1-4907-a3c7-1eb202046479.md) · *ft*
 - [How tin went from baked beans to AI gravy train](2b3d622b-49be-4a63-a3f6-4cc234d35221.md) · *markets*
+- [Climate reporting is still a thing for US companies](84dc6b4c-cee1-454d-bbab-8fd2032293c6.md) · *ft*
+- [Do art museums need ‘botanical curators’?](9a59d80d-c8a9-4120-9252-e8da3a09f104.md) · *ft*
 - [Every slice of China’s bond market has now succumbed to Japanisation](9a2a49cc-2990-45b9-b931-de6828be8d37.md) · *alphaville*
+- [Donald Trump warns US will soon hit Iran ‘hard’ again](a4ede6e5-4d5a-47e7-96bf-2bb2e6061775.md) · *ft*
+- [Claes Nordenhake’s home befits this quiet lion of the Berlin art world](cb72b595-d6e9-4767-bc5c-1ff5d0dbac1a.md) · *ft*
+- [Don’t exclude Yemen from the Gulf’s new economic map](8e55337a-3da4-4157-beca-0a7b2e4a2496.md) · *ft*
+- [Iran says 20,000 people left without water after US hits reservoir tanks](155db8a4-f2ff-463b-9c6c-2b1a8104750c.md) · *ft*
+- [Octopus Energy tells UK regulator it has reached capital buffer target](a42cc0e0-45fa-4065-9b10-7d5607b5786e.md) · *ft*
+- [Thousands of Africans flee anti-migrant South Africa](f7721f36-7906-4da9-8f7f-34f4c7cf7ae8.md) · *ft*
+- [Changes to small UK company filing rules prompt backlash](69aa8a0e-370d-464e-8585-e78e22e205ab.md) · *ft*
 - [US inflation jumped to 4.2% in May amid Middle East energy shock](f27a9e1b-891f-41b5-b78c-6bc729b1cfd4.md) · *markets*
 - [Companies would like you to know they are doing things on purpose](fda46d39-fc36-413a-a859-fec58f2f6475.md) · *alphaville*
 - [Apollo executive says private equity got ‘a little out of whack’](31f7dab8-532d-434a-8f97-f2a23ca8b488.md) · *markets*
 - [German start-up Neura raises $1.4bn in humanoid robot push](237f10c2-b2b2-490b-bec1-8864e0a22772.md) · *technology*
 - [Here’s that ‘SpaceX’s IPO is overvalued by 114%’ research in full](57ff0d23-bb3e-440c-bdf6-78582bb288f8.md) · *alphaville*
+- [Trump baffles Wall Street with top dealmaker praise for Citi](346fbc7b-3627-49e1-8f1e-af0cefef4000.md) · *ft*
+- [Under the Shadow theatre review — a vivid, unnerving vision of the Iran-Iraq war](20b6f229-e7f1-4c28-982c-4fe2ee842947.md) · *ft*
 - [AI and the productivity paradox](b4b60d00-2e8c-4db0-b3ed-9988dc0eeb5c.md) · *technology*
 - [How architecture helped to topple Viktor Orbán](5f7d1905-1907-4bf3-a45f-c45aa9618697.md) · *ft*
 - [Trump’s AI fund idea is good politics, but bad economics](48efae8b-39e2-48a3-9424-dcf5bab39eef.md) · *ft-view*
@@ -46,3 +72,5 @@
 - [Donald Trump’s pick to lead statistics agency disputes president’s faked data claims](061539b5-b848-442d-bdcf-8d31f2cb2116.md) · *ft*
 - [Oracle to spend $70bn on data centre build-out in coming year](974b8392-3197-468c-ac6e-18d0a2efce42.md) · *technology*
 - [US tech stocks sink as volatility flares up on Wall Street](bbc8c712-23fe-4cad-b2ee-39dec0e0f3ca.md) · *markets*
+- [UK to launch CO₂ supply push as pubs prepare for bumper beer sales](57dc2c9a-01d7-4a5a-bb80-612ac307d4e1.md) · *ft*
+- [Lockheed Martin cannot say when US allies will get Patriot missiles](b4b42e9e-925e-4e58-a55c-fc966ef269f7.md) · *ft*

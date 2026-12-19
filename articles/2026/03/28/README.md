@@ -1,41 +1,62 @@
 # 2026-03-28
 
-68 articles · [March 2026](../README.md)
+105 articles · [March 2026](../README.md)
 
+- [FT Crossword: Polymath number 1,380](0eb6772f-0386-4ecc-a7c6-d1831477954d.md) · *ft*
 - [FT Crossword: Number 18,330](012b0827-926f-47ff-8d04-f6fef39c30cf.md) · *ft*
 - [Letter: Faulty muscle memory](abc1cb77-cce7-4a88-b5ee-c545fbef9222.md) · *ft*
 - [Letter: The gap in your egg map](4cd2380d-ea7f-4d31-ac16-982fdb851fd7.md) · *ft*
+- [Letter: English boarding schools and Catholic Emancipation](ed07b970-4752-421c-80a8-9e3885d050e7.md) · *ft*
+- [Letter: The dangers of escalation](0c1a82de-aa6c-4557-afe9-190688797218.md) · *ft*
 - [Letter: The touching banalities of life under the bombs](64034520-e0f8-49ba-b08c-0624e180abec.md) · *ft*
 - [Letter: How international law solved two Baltic disputes](26e4a4b6-e320-44c1-8317-ae4bcb7a3944.md) · *ft*
+- [Letter: Contemporary music doth protest not enough](195d4d86-f851-4eb5-993a-2ca04f4dde5f.md) · *ft*
+- [Letter: Even Deighton’s CV was a work of fiction](caa89305-c5bc-4c4a-9e9f-8694f14203ea.md) · *ft*
 - [Letter: Banks that focus on card innovation risk being left behind](c7757d8c-09f7-44a8-b58d-7e9726f1be83.md) · *ft*
 - [US senators to urge passage of defence bill in visit to Taiwan](4e013aab-4e78-4368-aa06-940b3187e778.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](082ada97-00b0-46d8-9f86-82076eaba2ce.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](11e05cbd-7138-4d61-9774-413ded410335.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](14ce11bf-a662-49ab-986e-5770795a020a.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](16779a65-1265-46d6-ad6c-53461dcbedc1.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](259134aa-f40a-4a67-9b65-eaf7225d7229.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](2a03330a-e08c-4934-995b-bd9263d12962.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](2b536420-cb1c-44dd-bd3a-5bb80d81c259.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](3240a51d-525f-4e2e-a38a-8dddf42e6767.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](38404360-f103-4d02-818c-6ad046e9d4f0.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](38dc3fcf-b277-435c-b5da-16579812db1f.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](3b56b85c-9ea3-49a5-8691-2f06da481b82.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](4a98784a-0a15-4187-9ee3-1d976ef85f43.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](56f690ae-5534-498f-b3bc-dba549b38749.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](5db75681-cdba-4361-a1fe-fdca669ebd5a.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](64a1a2bb-a994-4845-8765-eb5dd8dcb112.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](69abd19d-0c26-43ce-91d3-918c15efb1fd.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](6f9cb65b-af40-4056-b233-aa970a0515ec.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](71a81449-4999-4dc9-bd16-9d38e64c9158.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](767bcea3-6dc6-4501-b651-0921d4047d1b.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](7ba2ef89-91b9-405b-ab47-77c170f76f2e.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](7d951c5f-f09e-49d1-a7bb-9ed297ef6b31.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](7f9d3abf-c915-4e93-88d9-6f216965eef6.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](80010c80-db10-452a-be5c-3d54ce00ce06.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](8020039d-b9f7-4e3f-b16b-5d81f2061485.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](81659790-1707-4c24-8e58-437f3b033c26.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](81772af1-24c6-4082-a37d-e98ca1a07ca8.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](8400cd99-3443-44fc-8568-a53faaf5b3a6.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](8a5bb255-1983-4d9d-aebc-8eb99d12e032.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](9099bf9f-f11b-45fa-90ce-62748b107f4a.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](973b0f5a-ce44-4f01-9408-730bf0e5e8f9.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](99a5df0f-1c77-46db-abf1-543a4fe05862.md) · *markets*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](9a103be0-04bd-4cf0-a6f3-91fadf020a7c.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](b7e28f66-a5e5-4186-a64b-fde89ae51308.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](b92f5371-bbe0-457d-afa0-14bdd6cbb87e.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](ba49944a-0821-4cfa-8be0-fa1d9a633c1c.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](c2026f3f-a260-4362-8c9a-496e20319015.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](c36dd887-2e3a-4291-9b94-f3f7f215a79e.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](d003ccf2-0ca5-48f1-98d3-41127e0baf4b.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](dd868989-5882-4770-adcd-9e926b3d9076.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](e2b3c49f-b247-4fa6-935b-16619b01758a.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](e349ff61-383c-401e-8648-24b34a96873a.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](e688a06c-bbab-4760-a00a-d7743a34eac1.md) · *ft*
+- [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](edba1c8a-faac-487b-b640-c517ec06dd28.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](f54c044e-e665-46df-9ff3-26b1dab4e706.md) · *ft*
 - [Middle East war day 29 as it happened: Yemen’s Houthi rebels launch first attack on Israel since conflict began, Iranian strike injures US troops at Saudi air base](fb8e7f66-5d46-463c-88c3-c530b5ee2295.md) · *ft*
 - [Untold: Opus Dei, Ep. 1](bc81bb80-677e-4e41-9eec-be50908759cc.md) · *ft*
@@ -43,30 +64,46 @@
 - [HTSI editor’s letter: my date with Mr Darcy](32460950-fec2-412d-be89-226300fc8c49.md) · *ft*
 - [Time to try cleaning products with skincare credentials?](75a76722-8e2b-4eba-9e85-a59b49c4bc28.md) · *ft*
 - [Patrick Gwynne, the hero of sexy English modernism](1d3b2a1a-9631-45d5-90dd-47064f8660ac.md) · *ft*
+- [Thinking of installing a home battery? Here’s how](fe24531d-ef41-4e58-a940-54079d01eaf7.md) · *ft*
 - [On the trail of ancient art, deep in the Sahara](524ed21e-5c35-489e-ae0b-90d40b4cf28a.md) · *ft*
+- [Tessa Hadley’s guide to Cardiff](40dd7735-1b2f-47ff-9684-c11458319574.md) · *ft*
+- [The films raising the alarm on authoritarian rule](755c929d-ad5f-4a73-8374-14017d33b30b.md) · *ft*
+- [Romola Garai takes on Ibsen: ‘You’re there with the raw stuff of being alive’](f6edd11e-e331-4c78-990c-3590cf137a4c.md) · *ft*
+- [Filmmaker François Ozon: ‘I made The Stranger to try and understand the book’](20ed9cb1-f7ad-4539-be70-e4db99a6fe0e.md) · *ft*
 - [All hail Sassicaia, king of the Supertuscans](2c254bab-34ec-443d-838d-21a890192b83.md) · *ft*
 - [Inheritance disputes surge to record levels as heirs fight for spoils](62ac2cd5-8e35-43e5-a65e-8c851fe4fa51.md) · *ft*
 - [Are you suffering from ‘subscription fatigue’?](150ba536-b03e-4de9-8f9e-9234d3ccef94.md) · *ft*
 - [Aces Foodcraft, London: Engrossing, exciting and unashamedly inventive — restaurant review](d4555d88-5d57-4998-ba8b-3d2c52485784.md) · *ft*
 - [Sculptor Veronica Ryan unearths the past](99de58ae-cea7-47cf-9231-ee870f98a84b.md) · *ft*
+- [Showjumping’s leap into the unknown](e058b3c6-7c5a-4d45-936b-c16eb1bafc0b.md) · *ft*
 - [The HTSI spring property issue](130c4cd3-4d88-4a7c-b199-2104ac12bc04.md) · *ft*
+- [Home-building venture Pokopia proves that Pokémon is here to stay](ac44da5d-a4e9-4fa2-8e52-120e0ecbbffe.md) · *ft*
 - [Soul searching amid Cuba’s latest crisis](3ce15eb3-543d-4993-8620-8b5c8af6db77.md) · *ft*
 - [Ukrainian photographer Igor Chekachov’s visual diary](210db4cf-ce72-4f25-b369-5ae63ae8b84b.md) · *ft*
 - [Three European wellness destinations to unwind in](e1d7113f-03b8-4496-9bf2-2bdff79caf59.md) · *ft*
+- [Would you like some intrusive curiosity with that?](3546855b-c7a8-4789-8d14-9f1473be5e71.md) · *ft*
+- [The wearing question of what to wear](ef2f36f7-aa05-4d1a-b2af-d9c02b933ac5.md) · *ft*
+- [House & Home eco-living special](d679afe6-a432-41a3-811c-9412af00e3e7.md) · *ft*
 - [Cash is still king this bonus season (can somebody tell the chancellor?)](dcdbe119-24aa-4c82-ab9a-403131614d36.md) · *markets*
 - [Lex in depth: Will the AI data centre boom become a $9tn bust?](805f78f3-8da3-4fc0-b860-207a859ac723.md) · *technology*
 - [Mo Salah, the football legend leaving Liverpool](a00e90a4-7d61-4047-867b-14105be8ab24.md) · *ft*
+- [The decapitation dilemma](36b4e6fc-8fb2-4fa3-8621-6fab2950d979.md) · *ft*
 - [Social media is populist and polarising; AI may be the opposite](3880176e-d3ac-4311-9052-fdfeaed56a0e.md) · *technology*
 - [Here’s the oil shock that Donald Trump can’t control](c1b91fc5-729b-4c86-8624-8621edd2f75b.md) · *markets*
 - [Robert Mueller, lawyer and former FBI director, 1944-2026](4113d12b-5d25-46d1-a3d5-8c2a2857ae90.md) · *ft*
 - [No BS: using corporate jargon is really giving you away](f2b68713-71d7-403c-9d44-efa49bdc476d.md) · *ft*
 - [Reform UK’s billionaire donor backs disputed Chagos settlement](52b60bcc-c787-413c-a1d8-b6164919affd.md) · *ft*
 - [UK stocks are handling 2026 much better than the UK economy](3c34d50c-6f4f-4bb3-b96b-728b3cb1881b.md) · *markets*
+- [Egypt imposes emergency measures to save fuel](b72476fc-762d-44b2-9d94-ec1887373ca6.md) · *ft*
 - [A ‘victim’ and a ‘dinosaur’: three days of Crispin Odey testimony](4fd5f10d-f161-4e77-8377-28239d9ab018.md) · *markets*
 - [How Pakistan put itself in the middle of US-Iran peace talks](5f946eff-3e9c-4feb-ab6b-60e15cc3e183.md) · *ft*
 - [Transcript: How markets may be affecting US military action in Iran](b162ea7d-1d1a-4436-b721-8947a24047ea.md) · *ft*
 - [Why the World Cup is heading to YouTube](61181ef6-fcc9-4097-91a9-557e7bd70599.md) · *ft*
 - [Chart of the Week: The oil shock hurts poorer economies hardest](c8c4969c-1407-49d3-b3fb-0eb9bf452908.md) · *unhedged*
 - [The failures of prediction markets are predictable](d41df5d6-bde3-4887-a233-5c0f26a7defd.md) · *markets*
+- [Houthi missile attack signals ‘serious’ escalation in Iran war](e77d9ac6-d9dd-415e-a4a7-f54d3060239a.md) · *ft*
 - [How long can Iran keep firing missiles?](6a394410-c590-4b38-9fe4-87efed9f20a0.md) · *ft*
+- [Tourists cool on Cyprus and Turkey as Iran war upends travel plans](f2486230-3330-4957-b886-49102986a16a.md) · *ft*
+- [UK and Singapore press ahead with digital deal as WTO remains deadlocked](7f8cfd99-7c5a-458d-af2c-683f340eaa9c.md) · *ft*
+- [Americans take to the streets in ‘No Kings’ day protests against Donald Trump](0c214d44-1cff-42b7-ba87-54e717a1fccd.md) · *ft*
 - [Support for JD Vance slips in straw poll on 2028 Republican presidential candidates](64dee502-774d-4cc2-804f-3093ea4480c7.md) · *ft*

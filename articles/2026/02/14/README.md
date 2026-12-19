@@ -1,11 +1,12 @@
 # 2026-02-14
 
-56 articles · [February 2026](../README.md)
+63 articles · [February 2026](../README.md)
 
 - [FT Crossword: Polymath number 1,374](8dab3b80-53b8-404d-9d92-f1304696644e.md) · *ft*
 - [FT Crossword: Number 18,294](da21ac47-5b0c-4c80-8196-2ada48068e1b.md) · *ft*
 - [Letter: It wasn’t the archbishop’s wonderful garden after all](2063c195-12a5-4c18-8c17-90a480756f5b.md) · *ft*
 - [Letter: Not the first red-headed Irishman to grace No 10](5b5b6f29-fe31-4e1e-a5bb-04835a2a0363.md) · *ft*
+- [Letter: Forget decluttering, this trend is monetising waste](171f479e-f50f-488e-8a4f-396f331fe2c7.md) · *ft*
 - [Letter: How grease guns kept the Victoria Line running](277de39d-a607-4520-a9ae-2289eb359f20.md) · *ft*
 - [Letter: Meloni’s fresco rendering just part of a long tradition](705292b3-b534-4510-9519-3abdc78d9c96.md) · *ft*
 - [Letter: Prediction markets should take their cue from 007](3480ba0f-0524-426a-b166-4c1055d3c8b1.md) · *ft*
@@ -23,10 +24,13 @@
 - [‘Companies are not cows to be milked’: French businesses grapple with profits surcharge](b7a1028b-5fac-47b3-a88e-e150ec985a2d.md) · *ft*
 - [There may be no finer place to see photography than Rotterdam’s Fotomuseum](d613f15a-eec9-474a-9623-8ac0a789ad88.md) · *ft*
 - [Led by donkeys: through the Cévennes in the footsteps of Robert Louis Stevenson](a9a6e13e-0ed6-4737-9a88-f822c6f08810.md) · *ft*
+- [My life in little black dresses](de11ac30-e6c2-4a67-8f01-c9ccac317885.md) · *ft*
 - [Inside the Miami penthouse of Carmen Busquets, queen of ecommerce](ab0ecb15-e7a2-4609-936b-7ec615501172.md) · *ft*
 - [Daniel Blumberg won an Oscar for The Brutalist — now he’s reviving the music of the Shakers](fe5e3ff7-140a-4612-8b19-0b34a23b0d85.md) · *ft*
 - [HH: Helenio Herrera by Richard Fitzpatrick — football’s most notorious superstar manager](522d6ae5-5164-467d-921a-c9c83bea8edd.md) · *ft*
+- [Are you ready for UK income tax to go digital?](1eec6167-ecdc-43b8-a3de-1d5116e0470d.md) · *ft*
 - [Collect fair 2026: ‘Craft reminds us that good things are worth the wait’](9ff33660-dce2-42f1-814c-895ee73171f1.md) · *ft*
+- [5 maps that will change the way you see the world](957f6d87-acba-41d5-b0a7-312998dedf94.md) · *ft*
 - [Noodle soup so good it should come on prescription — Jay Rayner reviews Sông Quê Phở in Shoreditch](3bb48886-a9e0-45f6-bef5-130cc87a35b5.md) · *ft*
 - [The British Museum’s Samurai show proves the brush is mightier than the sword](0734d489-34f2-42d7-991e-785aa1102c29.md) · *ft*
 - [Indelicate, confrontational, essential — the National Portrait Gallery’s Lucian Freud show is a marvel](4ace1d4b-18cc-4174-a5bc-4ae7171fb6ab.md) · *ft*
@@ -46,12 +50,15 @@
 - [What America forgets about the UN](18288744-b9d4-4021-8598-beb7eb259ae1.md) · *ft*
 - [Schroders is part of the City’s émigré alchemy](4b1e7ab6-2b76-4e66-836b-d54d76147a15.md) · *markets*
 - [What kind of AI disruption victim are you?](320c14a2-1428-4904-b978-6fe06b3e25bf.md) · *markets*
+- [The lost art of self-validation](e39abf9d-53c1-4078-8f23-5cb810cc83b4.md) · *ft*
 - [James Van Der Beek, actor, 1977-2026](2ead99fe-b320-45b8-844b-53b6ade0529f.md) · *ft*
 - [Prediction markets take a bigger bite of US sports gambling pie](1aa7d6a6-9bb8-44cd-83c6-9190d4b562f4.md) · *ft*
 - [How to survive forty days of rain — and counting](410cdd53-afa9-4e30-add1-b7afa2a6f373.md) · *ft*
+- [Maps remade](efab0a6b-a56d-4943-9459-48cfbea4c69d.md) · *ft*
 - [Keir Starmer calls for western alliance to be ‘remade’](beee83f7-6e88-4e49-87c4-802d9dff9053.md) · *ft*
 - [Amazon’s Andy Jassy bets on $200bn AI spending drive to revive AWS](905df663-8c47-4e88-b6ff-24dd4bd46290.md) · *technology*
 - [Tottenham Hotspur: big club, low wages](e6876d90-447a-49e1-aeda-2b103a2c8e99.md) · *ft*
+- [Von der Leyen says Europe must bring its mutual defence clause ‘to life’](30ee3ac3-f1b1-42e6-a802-f19bf2f34a39.md) · *ft*
 - [Rubio tells Europe that US will not abandon transatlantic alliance](ad264479-52bb-4a63-bc87-e40d6f0a01c0.md) · *ft*
 - [Chart of the Week: A much-needed Beveridge](1ee26667-0934-4341-9387-ad9d58d56fb1.md) · *unhedged*
 - [Six Wall Street bank chiefs bring in combined pay of $250mn in 2025](62b8713f-cd72-4838-b8ac-708b91b2830f.md) · *ft*

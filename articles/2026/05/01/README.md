@@ -1,13 +1,20 @@
 # 2026-05-01
 
-79 articles · [May 2026](../README.md)
+114 articles · [May 2026](../README.md)
 
 - [Huawei’s AI chip sales surge as Nvidia stalls in China](b82fa156-d1db-40e5-bce5-3c5f8f54069b.md) · *technology*
+- [More and more jobs at risk of replacement from AI](432d7ed5-f85b-446b-9103-b82759771038.md) · *ft*
 - [Chinese spy agency warns nation’s young people against dropping out](2b5b2383-b589-4972-8374-5ed99b002a96.md) · *ft*
+- [Letter: With mobiles, it’s the ‘hook’ that’s so pernicious](24bef870-d1de-447f-a432-bd00baae17c8.md) · *ft*
 - [Letter: Setting young people up for success in the jobs market](f7be3f9a-a12f-4b2f-9b71-d4b747cde95c.md) · *ft*
+- [Letter: Principal-agent dichotomy — a fund manager’s view](7d7f1ce8-d1f3-40f3-814e-8934374f491d.md) · *ft*
 - [Letter: Why US politics has a hiring problem](59836054-6608-4425-888f-4b0b3c86b4e8.md) · *ft*
+- [Letter: Growth does not make nations any happier](5be643be-ba4a-400c-9ac3-c0e0ec7be6e9.md) · *ft*
 - [Letter: A total ban on advanced chip sales won’t stop China](d73bae87-e149-46ed-acec-253cc3ad3a01.md) · *ft*
+- [Letter: America needs a fiscal intervention, not a Fed rate cut](97e1b96e-64b1-4130-a5ee-019aa7106a64.md) · *ft*
 - [War, inflation and how central banks are handling it all](0c554442-6567-4a25-9468-3fe54b01317a.md) · *ft*
+- [How will falling fertility rates hurt the economy? With Melissa Kearney](2dcbe5d2-7fb0-4862-b8b6-7fc9627d67f7.md) · *ft*
+- [Introducing: The Story of Money](4db7f5a7-3699-4e19-8298-960a06bf34ce.md) · *ft*
 - [Elevator companies hope subsidies in China will lift their prospects](22156ebb-c572-49e5-9a5d-224e13ce5a56.md) · *ft*
 - [Venice Biennale 2026](fb6678c4-e1a9-4727-b3b1-f9154b7b4d6d.md) · *ft*
 - [Trump adrift: the president’s second term is at risk of foundering](105062fa-b38b-455b-babf-0692abf6f062.md) · *markets*
@@ -15,47 +22,69 @@
 - [Postcard from London: My ‘Race Across the World’ — without leaving the capital](d2a6e2dc-84fb-4c84-b2e1-6fcfeb0a5efa.md) · *ft*
 - [Alexander Calder’s sculptures offer much for the gardener’s eye](e49aa6d6-835a-4ebd-8aa0-dc9f49a08258.md) · *ft*
 - [From Lady Chatterley to Marilyn to Dua Lipa, books are in rude health](4f0b16cf-2f89-43e8-9411-46cf5cf3648e.md) · *ft*
+- [700 rental homes ‘hit the market every day’ as British landlords sell up](334184c6-225f-41b0-b907-5f8441517fa6.md) · *ft*
 - [PwC will drop cover for weight-loss drugs from employee health plans](8f3b462e-a4dd-489d-90d9-0733f1390bec.md) · *ft*
 - [Volodymyr Zelenskyy’s push for EU membership strains ties with allies](4641fc30-6fc9-43d4-bc84-7ea0521a79b1.md) · *ft*
 - [Iran war diverts more ships from Suez to long route round Africa](017d2524-22c6-4dce-8853-66b95cc5e70e.md) · *ft*
 - [The Cage TV review — Sheridan Smith is brilliant in this heartfelt follow-up to The Responder](9640f54e-9bd0-4e0b-92bb-3ab02af37207.md) · *ft*
+- [Greg Abel’s first test: winning over Warren Buffett’s Berkshire faithful](0a82469b-c0c2-4686-9fd6-3dc0e15de71e.md) · *ft*
 - [France allows flower shops and bakeries to open on May Day](ff97d18d-82d4-4220-adf4-e9d6bfafb059.md) · *ft*
+- [Diageo’s Dave Lewis bets big on canned cocktails](5ed9c329-30b4-4965-bee3-abf24f323e5e.md) · *ft*
 - [How bots could help revive democracy](542f22f4-f7c5-4648-a276-dc7a1f535a7c.md) · *gillian-tett*
+- [The hunt for a new Earth](2fdc8f82-d8d4-465f-870f-3dafa4823fdf.md) · *ft*
 - [Greens to pledge £15 minimum wage in employment rights’ push](431a161b-6e8e-4b2b-ac19-62d34644d5c3.md) · *ft*
 - [Transcript: War, inflation and how central banks are handling it all](52e4fda1-23a2-4161-a8ba-081036da7e13.md) · *ft*
 - [TK Elevator sale shows private equity’s elevator pitch still works](617337d9-b5d0-4b16-b124-dbe6d61fbdab.md) · *markets*
 - [WPP boss faces pay battle after opposition from proxy shareholder groups](82eb49bf-df06-42d1-ad17-7590b805095d.md) · *equities*
+- [Trump vs Kimmel: inside Disney chief Josh D’Amaro’s baptism of fire](e65c1679-054b-4f74-9a00-c7f084de5784.md) · *ft*
 - [Todd Boehly’s insurance empire](2409b109-ba6d-4957-b806-08c02af7559d.md) · *markets*
 - [Transcript: How will falling fertility rates hurt the economy? With Melissa Kearney](caed8401-27bf-48d6-92f5-bdd90ca102ba.md) · *ft*
+- [Transcript: The Fed holds steady](1ccef76f-d792-4f1d-9b19-10cc347bb725.md) · *ft*
 - [Unemployment really sucks, exhibit MCXXVII](a6bf2b73-7863-4f1c-aa9e-3b1e7aca183c.md) · *alphaville*
 - [‘Keep your smartphone close’: Japan puts yen market on alert for golden week action](b1020045-8a61-46ea-8add-2ff85eafb325.md) · *markets*
 - [Shares in Japanese toilet maker Toto soar on AI-related pivot](38969e97-92e4-4066-a554-27274d32d545.md) · *technology*
 - [US GDP: still ultimately about the consumer](938d881b-dbf0-4602-b798-7b5a4e892a96.md) · *unhedged*
+- [Golders Green attack suspect tried to kill another man earlier in the day, court told](d9d89153-b35a-42a9-8d29-7c8fd6c7db33.md) · *ft*
 - [NatWest profits hit £2bn as bank benefits from slowing pace of rate cuts](94bc88e9-4e2d-4771-820a-df330b23be02.md) · *ft*
 - [FTAV’s further reading](f439eed7-22cf-4113-951b-76a5c40047c1.md) · *alphaville*
+- [UK house price rise defies economic impact of Iran war](afb4cb9d-16b1-42fe-b638-77e311aca502.md) · *ft*
 - [Tata’s owner faces forced listing after rule change and boardroom splits](95c21443-8d49-4fa8-a544-b60bb5aa905e.md) · *markets*
+- [My Tunis, by photographer Bachir Tayachi](db60884a-d463-42df-b1e1-6ff491feeef9.md) · *ft*
+- [Welsh Labour is heading into a perfect storm](91902ad4-ea82-41e3-a2e0-e827987cb97b.md) · *ft*
+- [The flowering ambition of Sean A Pritchard](48c39de1-a0a9-4890-802f-9da9360b9e94.md) · *ft*
 - [Meet the do-it-all denim shirt](6350f93d-ce81-42d5-85c5-eebb8bd3e565.md) · *ft*
 - [Indonesia boosts payouts for delivery drivers in holiday handout](54f24944-436b-472b-9809-ba76c609bd6d.md) · *markets*
+- [Liberia threatened with funding loss if it fails to sell carbon credits](e62d7f6c-051f-4424-8059-dfe054e38e63.md) · *ft*
 - [Rosie Huntington-Whiteley wants to come home with you](7387ea9d-ffc7-4485-aa8d-0315d835aeee.md) · *ft*
+- [Inside the hotel that makes the Met Gala run](737beff6-d77f-4ade-a1f8-a0b3b83b3e0d.md) · *ft*
 - [Does size matter?](0b73d439-f1f2-4690-9a2b-a206aaff73b6.md) · *alphaville*
 - [Must we really ‘do lunch’?](13265324-7614-40a2-a3f6-0066ffb83c21.md) · *ft*
 - [Private credit group Ares draws nearly $20bn from investors](410de46e-742e-4c00-97d8-d035ece65b72.md) · *markets*
 - [Exxon and Chevron defy Trump pressure to boost oil production](2a028e5e-1108-42b0-9733-43a8523d3226.md) · *markets*
+- [The Dog’s Gaze — our constant companions in art as in life](c755072c-193c-439f-b97f-25e912bd5756.md) · *ft*
 - [Sophie Rivera’s startling New York portraits of Latinos, children — and bodily excretions](10b9ab94-f9b6-4c2c-beae-d8fae9ce1c94.md) · *ft*
 - [Binary Puzzle Number 107](b0844c47-9ccd-4a32-ae62-27fced2ccca8.md) · *ft*
+- [Hey Man by Andrew Meehan — from bromance to the brotherhood](e67250ae-b7ad-4841-9441-65a9629376fa.md) · *ft*
+- [The Poem: Medea by Ariana Reines](d2f3ffa1-b0ad-4ca9-a407-a2fdb42828f8.md) · *ft*
+- [Mini Crossword Number 107](bb6d3102-5231-4dd4-a71a-4132315b30da.md) · *ft*
+- [Word Circle Number 107](9bbbf61f-3de1-4c2e-9510-cd37ce96db92.md) · *ft*
 - [The best ways to future-proof your home from energy shocks](65988e3f-1971-4d67-963a-c3bda3c34ec6.md) · *ft*
 - [Governments start daring to say the energy F-words](2f933da5-3607-4d18-a968-69aecfd0e3be.md) · *markets*
+- [Georg Baselitz, German artist, 1938-2026](83e2d79f-30bb-4145-b582-056b440ee2b0.md) · *ft*
 - [UK goods exports to US have not recovered from Trump’s tariffs](c2115c72-4e6e-4f8e-afd2-393271c0d572.md) · *ft*
 - [Labour braces for ballot box bloodbath](c0d045a5-bf08-4925-8991-bf10428c0f65.md) · *ft*
+- [Chinese dissident Li Ying: ‘Our work is about being ready for the tipping point’](2574d95b-57ff-4622-afb4-a29177c7c562.md) · *ft*
 - [My latest portfolio revealed](2cacd3c4-b78e-48dd-88ee-ee91bcfcb9df.md) · *markets*
 - [FT Weekend Quiz solutions](7e2a232c-3706-4e42-bcf8-81dba59fa2a1.md) · *ft*
 - [FT Weekend Quiz: 1802 treaty, Hugh Grosvenor and a rifle company](eefbe431-d58a-40c3-b172-6767b0dc208e.md) · *ft*
 - [Why the US should refuse the UAE a dollar swap line](1f93e462-a209-41bd-b7fb-393732fcf4e6.md) · *alphaville*
+- [FT Weekend Magazine Crossword Number 791](da815edc-4d15-471a-9554-29be22513023.md) · *ft*
 - [Republicans and the King’s speech](9d92ea25-ffd5-4cd2-84b3-380a890875c3.md) · *martin-wolf*
 - [Pentagon signs new military AI deals with Nvidia, Microsoft and Amazon](23d98dfa-dfe7-4a88-bae1-6d66900d74ca.md) · *technology*
 - [Big airline bosses’ confidence should trouble their investors](b033d8b7-73f8-44c6-98c5-483952e8dc71.md) · *lex*
 - [Reader callout: Are you part of the UK ‘brain drain’?](f04ba4ba-efa5-4ca9-9391-dcb1f57d3dc6.md) · *ft*
 - [Jihadis blockade Malian capital as offensive gathers pace](fb218ffa-7c70-48e6-9db3-7d13f600a974.md) · *ft*
+- [Sardinia has a longevity conundrum — can foreign residents help?](9414397d-24d2-4cb6-8c70-c5689d760121.md) · *ft*
 - [FTAV’s Friday chart quiz](51e99ba0-f2c1-49ea-ad61-540e07ebfd45.md) · *alphaville*
 - [Oil market 1 month from crunch point as global reserves dwindle](b26ba4ce-4324-4ea9-926d-caf036f20832.md) · *markets*
 - [Palantir’s latest hit softwear: a $239 chore coat](5a7633a7-fa1e-46f5-9fdf-9923ef2db5af.md) · *technology*
@@ -66,6 +95,7 @@
 - [The shrinking of Jewish life in Britain](f9ee299c-8d57-4914-bf25-e88ca8f3939a.md) · *ft*
 - [Stockpickers: Tracsis, Keystone Law Group, Card Factory](5e488ed1-7658-4e41-a563-32d41e4b4abe.md) · *technology*
 - [Transcript: Labour braces for ballot box bloodbath](f678785a-0d3c-43f3-9fbb-065dca23c62f.md) · *ft*
+- [Directors’ Deals: Costain’s finance chief sells after deferred share award](f75415dc-01e3-4360-8cbc-0f34043ba07a.md) · *ft*
 - [Ultra Electronics agrees £15mn deal to avoid prosecution by UK SFO](b9cc2191-716e-40fa-b4d0-3c25676e9409.md) · *ft*
 - [The silent treatment: Saudi Arabia’s long game for managing Opec](627f2c3f-98f9-40dc-98d5-0823a9160ee3.md) · *markets*
 - [New Nasdaq rules offer SpaceX free liquidity](ed08478f-89a3-405e-ab03-464f0959d0a0.md) · *alphaville*
@@ -74,10 +104,15 @@
 - [Donald Trump’s Iran war leaves US with sharpest fuel shock in G7](aa553985-ef1a-4001-9f8d-f9501810dbb5.md) · *markets*
 - [US warns Europe of delays to arms shipments as Iran war drains stockpiles](f87a8b04-e683-4e0e-8c66-647d23bfc2ff.md) · *ft*
 - [FT Crossword: Number 18,361](aef6b91f-8ab3-4483-9025-d14ae76125fe.md) · *ft*
+- [Pentagon to pull 5,000 soldiers out of Germany in dispute over Iran war](4cabedc3-0119-4c3f-9867-094b7e1398f6.md) · *ft*
 - [FT Crossword: Number 18,362](8e0db283-0d8d-4433-bb02-299c16d02c53.md) · *ft*
 - [FT Crossword: Polymath number 1,385](c017ac41-0240-4057-9360-53257c009f41.md) · *ft*
 - [Correction: James Stewart](57c8a279-4bd5-4849-b9b1-af2ad99b29c4.md) · *ft*
+- [Letter: Stirring send-off for FT music critic](0d7f734c-c95e-4be6-8a8a-d0da317b39d6.md) · *ft*
 - [Letter: A writer gives her take on the state-of-London novel](95d7dba0-c164-4311-a26e-304af07becc9.md) · *ft*
+- [Letter: Is Virgil’s ‘Georgics’ an early organic farming manifesto?](82da7e68-de08-4f66-99a9-43c96f99e21d.md) · *ft*
+- [Letter: America’s maximalist starting point in Iran talks](ae665ce0-ae95-41f2-a0be-b130172b3915.md) · *ft*
 - [Letter: One German scientist’s story of rehabilitation](c69162a2-134f-43fc-8bf3-58739a0bdf03.md) · *ft*
 - [Letter: News of the first ATMs was greeted with mirth](3de78207-a23c-471e-8ed9-4c098b88a9ba.md) · *ft*
+- [Letter: China’s admission to WTO — the fallout continues](95938669-6293-412c-a6be-6952ba3592c7.md) · *ft*
 - [Letter: What the world can learn from Ireland’s ancient Brehon laws](b11d5ea9-2732-488e-8684-88c604866227.md) · *ft*

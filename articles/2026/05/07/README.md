@@ -1,39 +1,66 @@
 # 2026-05-07
 
-111 articles · [May 2026](../README.md)
+236 articles · [May 2026](../README.md)
 
 - [Why it’s time to change Japan’s constitution](105bb2f6-5414-439b-baf0-3979a4a739a5.md) · *ft*
 - [Jeffrey Epstein’s purported suicide note released by US judge](b0fd8603-903f-47fd-a782-f6c4d20d04b2.md) · *ft*
 - [Trump’s approval ratings plummet in wake of Iran war](c20f7ac1-36ce-4ddb-a233-6fea2d947890.md) · *ft*
 - [Letter: We failed to act on Nazi-era asbestos research too](7711408a-06ac-4e89-b290-094fb0a4feb0.md) · *ft*
+- [Letter: Snookered](9a4de971-1324-46ee-bedb-b2d63489d69a.md) · *ft*
+- [Letter: Pensions Schemes Act — how the Lords amended it](529e6baf-f171-4855-a690-2e95debd4803.md) · *ft*
 - [Letter: Imagine, Hillary Clinton as Trump’s vice-president!](13f8e23d-cab4-4b18-b447-6fe8b5d1f3b2.md) · *ft*
 - [Letter: Brussels must stand up to the bully-boy tactics of US carmakers](768b5f73-48d1-44ac-95e2-35670f3f92b1.md) · *ft*
 - [‘Plastic shock’ hits Asia as Iran oil crisis strangles supplies](36748028-f0ba-418b-a643-aab88afffa9f.md) · *markets*
 - [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](01d8f888-6f35-4de5-b42e-1062ea1e0162.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](19806634-21e6-4fca-8e17-7c429b299732.md) · *ft*
 - [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](1def0ed3-0de6-402e-91cf-28b6ada22b0c.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](1ef2aeca-fd52-45c4-9c6d-06355a6a1f64.md) · *ft*
 - [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](21131ff4-35e1-4e5c-b827-1e07c9153e8e.md) · *markets*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](4bdba781-5f9f-406b-9e94-b06495f88447.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](55dbb594-2596-4e05-a1e1-dd71349c1173.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](598f737b-d2e2-4b54-b762-557d16e7ecfd.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](5aece507-ba6c-4988-a9e0-b6b6606b226d.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](66939144-bad8-4345-9362-dd4d45c4c342.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](6f51c509-bb75-4054-a9db-1f23ed7bbaab.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](7f33e815-fe9a-4f79-8e37-d741f2d6b5cf.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](91bddc91-f10f-49b2-80f5-39ccb7292706.md) · *ft*
 - [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](969738ab-4658-44c7-bbfb-746f55d9d484.md) · *ft*
 - [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](9f55fbae-36c2-4a4d-ab8f-94f13547a8b1.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](a74d8c75-ae58-447b-8738-77da967f52b5.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](a8ba67fb-e73c-4adb-9b70-1976b6129008.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](a9f286af-ace4-44e8-901b-24af26fc0e6e.md) · *ft*
 - [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](b7fd0b57-8f2e-4ee2-bbf5-d5091c5c2601.md) · *ft*
+- [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](d229a6df-97f5-4d22-a8f9-9699b2308def.md) · *ft*
 - [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](e35841fa-aedc-4afe-a34f-447331c30025.md) · *ft*
+- [Jet fuel crisis worse than Covid for airlines, says AirAsia chief](f0cd7b2f-d89e-4764-a3a7-09ab114c23a9.md) · *ft*
 - [Lloyd Austin on Ukraine, Iran and the lessons of war](25f10f5c-cb0d-4100-bf6c-6e5dd1bcc0f6.md) · *ft*
 - [LVMH looks to shrink its luxury empire](b2662b3a-603d-4bd6-a97f-3b1b24d9479b.md) · *ft*
 - [‘The Chanel Hunger Games’: shopping haul videos go luxury](70112374-4cf9-482f-b797-b3e90091d64f.md) · *technology*
+- [Glorious Country — Frederic Church, America’s painter of the sublime](a04fee38-1968-4f1e-bb9f-c77e9eebd88d.md) · *ft*
+- [Robby Hoffman: ‘I have the world’s worst Rolex’](4ff6937f-ce85-4747-89cf-917a901cf6c1.md) · *ft*
 - [Norway in deep water over cod pact with Russia](0b808cfb-dc17-4877-bee8-d7dd6b34af7b.md) · *ft*
+- [How gardening is helping those with dementia](e75135d4-4649-41ff-987c-1c8865c8f6e2.md) · *ft*
+- [Warsh would be wise to listen to Fed dissenters](f86c594d-d15a-4b9b-aed1-add2fd04c8c8.md) · *ft*
 - [AI legal-tech start-ups’ alternative career path for lawyers](dca86873-7401-48be-adcc-59f72acf1a86.md) · *technology*
 - [Postcard from Cornwall: the ‘Baywatch barrister’ who spends summers as a lifeguard](c22b1ebc-8a65-47a1-a42f-4906033fdbd2.md) · *ft*
+- [Artists once flocked to New York — now they’re struggling to survive in it](a4b771cb-2d03-4af8-ae5e-c9675b46707c.md) · *ft*
+- [‘Maga divorce’: how Donald Trump’s Iran war is splitting the US right](32d37b38-9585-487d-898e-337672d071da.md) · *ft*
 - [Iran steps up political executions](da15c9a8-180f-4c48-a81b-c843cc3aab9a.md) · *ft*
+- [Restore Britain: the far-right party trying to outflank Nigel Farage](f3bf8cc3-1be6-4c8b-9ded-61ee7f09f642.md) · *ft*
 - [Why the shift from savings glut to grab is good for investors](08451fae-6955-415d-805b-ceb24c824327.md) · *markets*
 - [Four ways Europe’s big immigration experiment has changed Spain](3fe9dccf-7db2-48ac-b26a-9272251fa1d9.md) · *ft*
 - [Tech rally hands hedge funds biggest gains since 2020](df76569d-a840-42c4-8580-2d98bf1a16ce.md) · *equities*
 - [Russia’s return to Venice risks rendering the Biennale irrelevant](4ad53b6a-4069-46e4-a7cb-7c0c4ff966b7.md) · *ft*
 - [Wells Fargo whistleblower appeals for restoration of $180mn award](3c574e56-3638-4342-b671-c6e1158b214b.md) · *markets*
+- [Lula moves to end Brazil’s six-day working week](5abfe8ba-6ebf-498a-b37f-cad0b369f3c4.md) · *ft*
 - [Apple, Berkshire and the virtue of patience](2a5ee111-93f1-4fd2-8d22-1b3ba2d128c6.md) · *technology*
 - [Europe’s banks hope ‘friendshoring’ will apply to them too](0cdf0b19-da72-4607-8cce-5f24183886aa.md) · *lex*
 - [Marco Rubio seeks to mend US ties with Pope Leo](054423a4-56f4-48c6-b94e-345879eaf3ea.md) · *ft*
+- [EU tells airlines to pay passengers for fuel-linked cancellations](59df243a-e264-465c-979f-ad56ccfa8f7a.md) · *ft*
 - [Reform fields candidate for London council election despite failing vetting](b4054f81-64f2-4853-bbf0-d87794259e96.md) · *ft*
 - [Marc Rowan rips private capital’s marks](022209c0-cd64-4149-ba17-30c86f664321.md) · *markets*
 - [Barclays and Citi bosses recommended for honours in King’s birthday list](b7274ff4-d6e5-4a3d-841a-a0c7a84f8e6c.md) · *ft*
+- [Inside the Mandelson scandal: ‘Keir didn’t even like him’](a8293c79-ed9b-4f84-aae8-aea133eecc1f.md) · *ft*
 - [Transcript: Ukraine, Iran and the lessons of war](72e6c15a-0283-4e9b-a740-debf86171b56.md) · *ft*
 - [Transcript: LVMH looks to shrink its luxury empire](20c5ea3d-edfe-4606-8b2e-fdf099d83917.md) · *ft*
 - [Samsung workers demand bigger slice of surging AI profits](61671fa3-9ad8-42d1-adc6-ffb3aeb7a9f8.md) · *technology*
@@ -43,16 +70,33 @@
 - [Hungarian nepo-stocks: where are they now?](a931491a-3994-42ab-a207-071631f0c6dc.md) · *alphaville*
 - [Trading the trends in GDP](26c46b44-cb39-4c37-a276-6ae1fe13630f.md) · *unhedged*
 - [Shell’s profits jump as Iran war delivers windfall](4240b801-e680-4359-9962-7afe295e8e3e.md) · *markets*
+- [Legends review — Steve Coogan leads war on drugs in nailbiting Netflix thriller](cfc1e5d8-2c73-4924-a154-1e420d81ccb4.md) · *ft*
+- [Maersk warns economic impact of Iran conflict will ripple for months](dbc47c3a-fd89-4c4d-8246-91de6850df24.md) · *ft*
+- [UniCredit to sell parts of its Russian business](4dfcf3c2-6cad-4214-a2bf-bf2cfda3a4f4.md) · *ft*
 - [JD Sports warns of fall in profits as shoppers tighten belts](38f8df6a-073d-4997-920f-127b05a16d09.md) · *ft*
+- [Rheinmetall to start producing cruise missiles as early as this year](bfbc7310-0696-4248-b424-10ca6e7b5256.md) · *ft*
+- [In Labour’s bleak moment, Andy Burnham relishes his own](9dbe3214-aa38-44d6-8857-ea617c49af8c.md) · *ft*
+- [Solomon Islands ousts PM who sought to balance China and west](d1bcaea1-8c54-45a3-bc94-ca2d50b0493d.md) · *ft*
+- [UK and US launch disease control measures over hantavirus](d93941a2-027a-48d2-a65b-49f43f7ab350.md) · *ft*
+- [Norway’s central bank raises interest rates amid impact of Iran conflict](dba8cf5e-f022-44eb-8958-90c0d9c2477d.md) · *ft*
+- [ECB should keep its options open for June meeting, says departing French governor](c89188d0-3898-4f2b-92f2-d43ca4a30905.md) · *ft*
 - [15 gadgets for fans of an analogue world...](a7e9fc86-1c95-4750-8c23-3ac000d923fd.md) · *technology*
+- [The affordability problem consuming Donald Trump’s presidency](14d972ff-4956-4215-9a35-6e21a338a6b4.md) · *ft*
+- [Sir David Attenborough at 100: ‘the most consequential broadcaster of our times’](82b3f670-059c-4553-95ba-4613c696d45f.md) · *ft*
 - [How the oilman’s president boosted a green transition](a55fb3cb-2b04-4608-9b96-6544e8b803df.md) · *markets*
+- [Can I protect my pension from my ex?](bb24add0-cf83-4b60-8dcb-a7a1d979dbc9.md) · *ft*
+- [Why I don’t write about the Liberal Democrats](67a73940-5047-44ff-832e-11a6d6a2580a.md) · *ft*
+- [Allison Katz: ‘I like the idea of images that can go beyond themselves’](bc1cb530-d4aa-4d16-80b4-025b414db52f.md) · *ft*
 - [‘BT is back’ as telecoms group revives its consumer brand](8c9b6fae-a732-4a98-bbc9-b7dba6b77668.md) · *ft*
+- [Kokuho film review — forget micro-dramas, this is the maximalist kabuki drama you’ve been waiting for](1c95c0bc-a7d3-4319-851d-1f0f9088d89a.md) · *ft*
 - [Can Europe close the AI gap with the US and China?](c632ca9b-90d6-4ca8-a370-5fc65adfafe6.md) · *technology*
 - [Why the cool kids have fridges in their bathrooms . . .](2c7e9703-c687-49c5-be77-6bd852a16b96.md) · *ft*
 - [Private equity tech investor Hg marks down holdings after software sell-off](70a07eca-b575-4f30-ad50-b0b6a785b80f.md) · *markets*
 - [McDonald’s warns of price pressures from rising beef and energy costs](6f9dc118-f95b-486e-a716-a16615b6c38d.md) · *ft*
 - [The mysterious $53bn ‘other income’ boost to AI hyperscaler earnings](be97df0a-76b1-4cb0-9ba4-d1117d8d1450.md) · *alphaville*
 - [Can AI help developing countries to ‘leapfrog’ into the future?](a969a950-bfa3-40b4-9941-852d580d7089.md) · *technology*
+- [Police arrest man on suspicion of selling Morgan McSweeney’s phone](989c2a4f-d5f2-4ccb-abc5-2261f0ea9cff.md) · *ft*
+- [Lloyd’s of London debates disclosing findings of probe into governance concerns](706d1034-9834-4933-92eb-81ce66edaa76.md) · *ft*
 - [Citi seeks to persuade investors hard work of turnaround is complete](05471ceb-3aac-4d68-9840-a329b429d240.md) · *ft*
 - [Democrats turn to working-class candidates to win back voters](5bbd5c87-cc66-4e03-b865-4f17b612322e.md) · *ft*
 - [Who will drive the driverless car revolution?](8c691499-5aaf-42e4-a765-4b676baa91d6.md) · *technology*
@@ -60,56 +104,137 @@
 - [Let’s stop blaming retail investors for wonky markets](0469a3e5-f1be-46e8-9604-464de57229fa.md) · *markets*
 - [Wall Street rebound driven by smallest number of stocks on record](7599af3b-2184-4538-8ef9-370e01c1aaa8.md) · *markets*
 - [Africa’s richest man Aliko Dangote plans London listing of cement empire](966d1c99-dd70-42a7-afd5-e3524a7566a1.md) · *markets*
+- [British-Chinese nationals found guilty of spying for Hong Kong](f478746f-a8d4-4b96-8a28-c70babeb2f3d.md) · *ft*
+- [China hands two former defence ministers suspended death sentences](570ffd58-14cd-4ad3-880d-e234a7c8749a.md) · *ft*
+- [FT quiz: the week in news](86ea12e7-877c-4ee8-85e9-ec6b8480ced9.md) · *ft*
 - [Kalshi valuation quadruples to $22bn in less than a year](76ba916e-0478-4556-a341-a1ddd83dda2a.md) · *technology*
 - [NBA offers $3bn to jump-start European basketball league](968841fa-b826-45bf-9f8f-ff6e8690ec16.md) · *markets*
 - [Braver New World by John Kampfner — how to be bold in troubled times](7de31309-ac0f-49d8-a396-9a07acf293af.md) · *ft*
+- [Romería film review — dazzling coming-of-age tale takes bold imaginative leap](69f1b585-46b4-47a5-917b-6456398f613f.md) · *ft*
 - [Meta claims Ofcom ‘unprecedented’ fining power is unlawful](0868b033-4a0f-49af-a2fc-f7f9114abf84.md) · *markets*
+- [Reader callout: Is being a grandparent more expensive than you expected?](17ec5652-214b-4540-9c5b-98eaffcc6596.md) · *ft*
 - [Polymarket anonymity must end](c4612f76-49a2-478a-b755-bee9d6106db7.md) · *markets*
+- [Chinese overseas M&A hits 5-year high despite regulatory barriers](c5331853-1633-4480-a15a-9580a166a314.md) · *ft*
 - [David Attenborough: nature’s great communicator](57eeaa43-dbbc-427d-9e08-dcad2340c4f4.md) · *ft-view*
 - [Why software firms are calling time on the SaaSpocalypse](82be3ae2-6208-427b-885d-e8d9a9938ef3.md) · *lex*
 - [Old IT makes its bid for AI relevance](ab98a916-aa70-4fa8-bde6-46dea3175095.md) · *technology*
 - [Canadian miner Sherritt pulls out of Cuba on Trump sanctions fears](0b5493cd-90c4-4299-8671-c954fc7d9109.md) · *markets*
 - [Man with ‘offensive weapon’ arrested after former prince Andrew targeted near his home](29ab6bd0-b5bf-449d-8404-aa24132af149.md) · *ft*
 - [IMF warns new AI models risk ‘systemic’ shock to finance](103d73d3-7119-4dee-8c47-b3fc62d2f1e6.md) · *markets*
+- [Alternative for Germany loses legal battle over €2.35mn donation](f385422a-ce75-4897-ac51-0d199db525be.md) · *ft*
 - [Donald Trump halted ‘Project Freedom’ after Saudi Arabia withheld support](13070f17-854d-460e-b97f-9ea535d93e64.md) · *ft*
+- [Trump’s tariffs and troop cuts could hurt America more than Europe](2ebc55b6-8fdd-4049-b725-89d6df1fd550.md) · *ft*
 - [‘Blissful ignorance’: Milken elite bask in glow of roaring markets](383df7c6-7111-49df-82ef-899bbdb3e419.md) · *markets*
 - [US pension fund threatens to divest TotalEnergies stake over offshore wind exit](b43072b2-ca72-4db5-87fb-2bb11f78f061.md) · *markets*
 - [The Buy America trade](06c91236-5db7-46ee-a8c7-a7d60a4180c4.md) · *markets*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](00c466b0-6338-4285-9b49-21631c183b37.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](0606077a-d1c9-4495-b9d6-06c27ea8a119.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](08d655a6-29d1-4133-8440-2293c19f5dd8.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](0945d0c3-5654-48c4-8c00-fec02900ed27.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](0f974c95-a37a-4685-811b-244d8a1b43f5.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](1bf34c74-e9ad-47aa-8080-b66a4034e077.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](1c88d646-e950-4a68-882f-94ea065fae34.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](1ee776f4-9a2c-4dc8-b9cd-d9df1f862c77.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](205bc42b-0f61-42cb-8aa9-e2f9a92bb15e.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](2683ee40-9c81-4f48-b2f6-3672e8297d31.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](26cad574-d1ea-4812-a798-6f6bcaf3721d.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](28f5076a-326c-4c1b-bbcc-07aecec4e21d.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](2a5dae2e-0153-4ecc-a761-5d07840cf242.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](2c10c164-dca2-4fc4-b0dc-2812e188f349.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](2cf42a99-c500-4167-b3c9-13a14140acb7.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](344e5680-e2f6-46fc-950f-4c808d986c87.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](34580204-330c-4eed-a332-d9dbfda2a972.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](3bc4e413-23d4-47b6-b3b5-470b054436e9.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](3c1c46b9-7dae-4071-aedf-46bcf8f5f74f.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](46527eca-0092-4384-9cb9-132ba8743a5d.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](4c20b525-e0dd-4f2c-87ad-80cecd2a9605.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](4f66d99e-4d11-48e5-924d-3c6665a39d1d.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](4f9c8c87-228a-46a9-bfe0-39b52e06a742.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](5815e309-4717-4b7b-bbd4-93e55ea6b076.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](58e6efad-55b5-4bb9-bb40-f24708bb5cec.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](5a0fbe4d-98f5-40b4-9cef-57ee1d6aa123.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](5c2971ee-c599-4d00-8298-570ebeecdd76.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](5eb023e1-0626-4d3c-9474-7ad3e7be73f3.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](63a73c94-a927-4683-be1a-9ed0e53442de.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](64cc0451-a467-42d1-8951-941be9e64499.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](66a95dc9-d648-4d18-bc50-c9e50c2d9b97.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](670fc254-943b-48fb-ae37-65498fd1263d.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](6d34887d-722d-40a3-9a54-6089e4a14df9.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](6daeb91f-2839-4a00-88ff-26fe4309cf0a.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](6ddba9f9-7ffc-4a8d-ae38-34752b54b339.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](70724223-cbaa-472f-944a-d71d59734226.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](7393be57-1dee-4863-9c32-29a6bce41f6f.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](77b3f29a-2b69-4dde-826c-5bed1c08c60a.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](78cf6ce0-dc6f-4fa1-a892-e63ea74e1f3c.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](79ba9bac-9911-44fd-9f7c-b5750c845240.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](7ed831a2-079f-48fe-9658-e449f76dcc07.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](874df99f-e81f-45a8-a081-3390776dff7d.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](8a3d0bd2-437f-4d16-beaf-bf8408dfb494.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](8cbb836f-abbf-499c-9abb-99bc2f0769af.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](91c468ab-8437-4c06-9304-0d02f9955f79.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](92c2c0a9-0efb-4ba3-93f9-e2c3fe31e0d2.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](98cf1039-9966-4600-8c9b-dc33219d5fa8.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](98e50b16-7f6c-41b8-90b3-4e2f29710d88.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](9942ef0a-64ea-418c-89f7-339d1a00e602.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](9b26bd7e-c0f3-44d1-8480-b3f12d54a7ca.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](9b7fd9f9-b30e-4a34-9651-622aa721920d.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](9c9c999a-5c99-4d99-baac-f34607f79641.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](9d090fdc-7dac-4bec-8025-732577da4ee2.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](9f1b52db-301b-4a17-a7bb-14b1f0f91c2a.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](a5284d9f-33ef-496c-a8af-86672c8b0bef.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](a5f3f71f-a8ca-4def-84b3-559602e0dda4.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](a63223cf-9f0c-47dc-9b80-4bd977e6a668.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](aa7ad254-2496-4202-b2e0-3e047bf3fdf9.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](ace49cc0-8639-4818-8c99-618eeb280d2f.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](acf7a480-8caa-405b-8817-95cbd8c071cc.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](adadf53c-60b0-4d7d-9b2d-18e465087121.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](b05b6e86-c63c-45be-9e90-034971eb5e17.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](b0766370-cd08-42c3-8df4-b60f287847df.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](b0b4b136-1fac-448e-8426-008c5b62708c.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](b34af27b-7f63-4904-96d7-ee5163a0568e.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](b5f917e2-7f63-4db2-a403-2e21ad59bc53.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](b6c7193f-71b2-4897-a5c5-6cd9b660771c.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](b6f0e5bc-8299-4c0c-8035-a9194d0ab727.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](b9fe78a8-a8d8-4fc3-9c62-c76a10c31bc5.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](bdeaab51-a14d-45fa-a20a-dd64807ae493.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](c1251cac-b29f-454f-97c2-ff465117382e.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](c1c5b8e2-751c-474c-9469-679a58d77b24.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](c3629fe6-0063-4a33-88ce-d8e2b7097e86.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](c430e4b5-3422-4987-a231-22bc8a034f8a.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](c46c0631-b36f-4c3f-bac9-198bf08f3827.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](c6cb0277-397b-4595-85c2-288338e56930.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](c86bd324-2d97-4606-b7c4-54ed9bf0bd28.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](c9c4c157-c927-4818-b863-0439262e6b1c.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](ca3f1a6f-0d6b-427e-b828-2753c389f383.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](ccbe643f-87fe-4279-a03d-435d82faee4f.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](cd08eb52-8035-4a48-82ef-19adaa41835e.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](ce3e057f-ddc5-4796-be0e-b792fe937e6b.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](d00d5267-3362-417c-8c52-6d16e8d4a2bd.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](d23eb29b-f9dc-454d-bb0e-14d7cbd757e7.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](d6206d2e-7a24-4d8e-973b-0425f29a63ce.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](d658c119-0f62-471a-a5a0-0232730048dd.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](d9966308-c6bb-458a-a8b2-59c54c7ee908.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](da6d297c-826d-40b2-a6d6-8f7eefbcf72f.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](de10fd88-feaf-4db8-ae86-ffc35adf86ec.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](e28a71c3-fcac-41d8-8a5f-4185d85f4ed2.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](e6d1e5be-a6f3-4f7d-b496-f2f3b76cbb73.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](e9375a3b-447b-415b-9d04-5ac096a03009.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](ec1e92ac-f1af-48a2-89b2-ecb3d2d89136.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](edc543f5-d98a-4289-ba74-1454b7b04eee.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](eddd68e3-7c1b-4bbb-8a1c-19a9ea218e91.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](f0374c56-db03-4883-a313-0b241934e126.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](f1662929-8963-4c5d-b2ff-ab87af98d718.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](f588fb4c-702e-4975-a35f-c85387a6bbc6.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](f5d623f2-6e66-4d6f-81b9-ccfac7f78c41.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](f6f605fd-a3dc-4bd9-a317-436580af0d44.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](f7744196-3984-4e65-aabd-7a54e3ef6c23.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](f82b4c98-0144-4112-a7af-835fad197d8a.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](f87360dc-648d-4122-9426-f1fd242f6f5f.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](fa06546a-d298-44e3-9e3a-f7351c95b07d.md) · *ft*
 - [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](fe6826dd-d8f4-4fb9-a2d5-885c04a5ac99.md) · *ft*
+- [UK elections as they happened: Reform surges in England as nationalist parties triumph in Scotland and Wales](feb42a6d-4978-4ede-b0d7-0f397c6930cf.md) · *ft*
+- [FirstFT: Big Tech’s free cash flow plummets](dacbe238-d80d-4044-a5be-07014527f014.md) · *gillian-tett*
+- [UK local and devolved elections: Hour-by-hour guide to key results](4f880e6a-01c3-419d-a831-b45c5ff54143.md) · *ft*
+- [Donald Trump extends EU trade deal deadline while issuing fresh threat](10714a34-2976-4edd-bede-e892eff02d45.md) · *ft*
 - [Donald Trump’s 10% global tariff ruled illegal by US court](a53ed6cc-bbef-4527-a19c-8041118e3661.md) · *ft*
+- [ERG faces semi-nationalisation in boardroom showdown](cb770ecf-2b8a-42a6-b75f-9993cf72a91d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-03-25
 
-154 articles · [March 2026](../README.md)
+185 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,327](8402c413-99e1-4574-852f-53fac7228009.md) · *ft*
 - [Letter: Trump opens a Pandora’s box he cannot now close](7d413288-e488-4f16-8e61-c311a083f3b1.md) · *ft*
@@ -13,6 +13,7 @@
 - [Letter: Kippers — not everyone’s choice for breakfast](cf27b8bd-0454-41ec-829a-da422a0e6ca3.md) · *ft*
 - [Letter: How Pakistan lost control of the Taliban tiger](33c1512a-2766-4635-917b-c9004e8e25e9.md) · *ft*
 - [Letter: France bets on multilateralism to combat ‘might is right’](e8d4274e-82eb-49a5-9c8a-8011333afddd.md) · *ft*
+- [Merck seals $5.7bn biotech deal to boost cancer drug pipeline](3f695210-8cc0-4736-837a-7961d80588d9.md) · *ft*
 - [Canada and Norway move to capitalise on Iran war oil price surge](982bc5d7-e539-45ce-8e28-52b604790d83.md) · *markets*
 - [Democrat wins election in Donald Trump’s Mar-a-Lago district](d63336c1-851f-4ab2-a68a-8473576a23ad.md) · *ft*
 - [Musk lawyers try to bar judge over LinkedIn ‘like’ cheering legal defeat](c53cfaa8-8db1-49b1-b877-3ac7b2095966.md) · *technology*
@@ -27,12 +28,14 @@
 - [BNP Paribas muscles in on the Japanese buyout market](d8dd2a30-3d0f-4286-bfef-4133a1b6b0c8.md) · *markets*
 - [The architects rebuilding heritage and hope in Aleppo](bd59d0b4-0d3a-4d0c-83f4-cff347c95817.md) · *ft*
 - [How can I restructure my business to avoid a big IHT bill?](3819c731-d8aa-442e-9e4f-eb006835a5f1.md) · *ft*
+- [The treasures of Lagos’s Lekki Market](17f2349c-a125-4596-9a7e-3fa0843c1036.md) · *ft*
 - [Want to build your own Eames House? Finally, you can](bc92e1a2-30e4-4921-8e0d-d9f757c98dc3.md) · *ft*
 - [Bait TV review — Riz Ahmed’s showbiz satire probes identity and culture](ee1a7561-b931-40bd-aed8-fbe4e9099b78.md) · *ft*
 - [Venezuela’s ‘chief torturer’ takes over the military](c52604ac-c7aa-4d59-86ba-fa164c285608.md) · *ft*
 - [Recipe: Finally, a white fish dish as delicious as it is nutritious](06d40426-9c43-4aae-b8c7-70f677d1e119.md) · *ft*
 - [Farage’s Reform UK drops pledge to nationalise water and energy companies](be4b6cf0-21c8-466b-9458-dac864ab51b1.md) · *ft*
 - [Europe needs more private credit, not less](48d54a43-7fec-4036-a00f-4ad33b8bdb5b.md) · *markets*
+- [A $30mn lesson in patience](b628fcfd-3aa6-4555-aaf8-60294568555d.md) · *ft*
 - [Germany’s Haub family revives $2bn listing plans for OBI and Kik retail businesses](8e607e6a-bc73-4d4f-99c1-15a61bb13b51.md) · *ft*
 - [What’s fuelling India’s art market surge?](052a3337-8603-413d-89d8-3490b44db823.md) · *ft*
 - [Companies speed up debt raising plans amid market volatility](747a6191-0320-4c21-a80c-cb9627c45e07.md) · *markets*
@@ -45,14 +48,19 @@
 - [A suitor eyes Jefferies](6bb5cf6f-76c8-4359-9a22-c97dd1db39c6.md) · *ft*
 - [We must not underestimate the peril for democracy](c4c1dc52-4e85-4eba-9ba3-e704a0827558.md) · *martin-wolf*
 - [Transcript: Gold hasn’t been acting like itself lately](1898c4ec-919b-4109-9cfb-298b84328fb3.md) · *ft*
+- [Bank of England not as hawkish as market thinks](5b82c64a-c6bf-4b43-bafb-b79780a6e99f.md) · *ft*
+- [Transcript: Private credit’s public reckoning](5efc5805-86bc-4be6-8e88-c389a39232ba.md) · *ft*
 - [FTAV’s further reading](7337008d-82e8-4374-94c9-11829b8d4037.md) · *alphaville*
 - [What’s moving long-term interest rates?](f213194f-9764-4367-89c3-e157b51e41a8.md) · *unhedged*
 - [What Americans moving to the UK need to know about tax](eb0106ba-6f5a-419d-bc8c-ae6b348b9f32.md) · *ft*
+- [Harmful benzene found in household leaks of European gas, study shows](14f6db0f-43a8-4bd3-baa5-4481e346a4d2.md) · *ft*
 - [UK inflation held steady at 3% in February before energy shock](88372f6d-4a02-4c13-8814-0a0384b8c06b.md) · *ft*
 - [Stale February inflation data will not have much bearing on Bank of England](8f9eefad-df53-4b1d-8a12-c3596e88684b.md) · *ft*
 - [Que Sora, Sora](5acd6554-fb76-4d44-9037-47995b8746b9.md) · *alphaville*
 - [Christine Lagarde says ECB ready to raise interest rates ‘at any meeting’](2edcaaa4-d8ea-430f-8db4-936fee2bc3e3.md) · *ft*
 - [Pop Mart shares tumble over reliance on Labubu](7a1656da-0da9-469a-9a29-9b797cb26d8e.md) · *ft*
+- [Rachel Reeves is right to resist universal help on energy bills](9ccf76c3-4e40-4534-af9f-4ae3a4c281bd.md) · *ft*
+- [London police arrest two men over ambulance arson attacks](cb5809d1-4596-4a77-8e93-7e919257375e.md) · *ft*
 - [African economies brace for fuel shortages as Iran conflict hits energy](25959ede-3d9b-4d3e-8218-b878cc2f9a32.md) · *markets*
 - [The rise and rise of the factory conversion](087cfd3e-c7ca-44ce-b52e-98e358bf968f.md) · *ft*
 - [How the chandelier swung back into fashion](82a7b3c0-90eb-4c09-9a7c-d98b3767fc5e.md) · *ft*
@@ -62,6 +70,7 @@
 - [This is nuts, when’s the crash — AI cow collar edition](a299f667-8448-45e7-a040-17091f9139b7.md) · *alphaville*
 - [London house prices fall for sixth consecutive month](0ae454cb-285f-47a2-8f42-7e589ab8e307.md) · *ft*
 - [Russia reaps fertiliser windfall from Iran war](615309d5-5aa1-42a7-bb34-09d7f29c7d79.md) · *markets*
+- [Honda and Sony scrap luxury EVs in latest electric rollback](b85869e1-0f69-4ab3-aa30-1d63d60ee3c9.md) · *ft*
 - [Why the Bank of England will not raise rates this year](dec09230-e2bc-44d4-be5c-1b53fe4d0284.md) · *ft*
 - [‘Just call us the Antwerp Six’](ac593cb4-0b98-4f43-8660-746e93a60c0e.md) · *ft*
 - [The ever-changing tune of BlackRock’s Larry Fink](d8f32e06-2618-4c9a-96f5-ce9d3f60ba52.md) · *markets*
@@ -76,6 +85,7 @@
 - [PDD’s magic money machine keeps turning](5a75ee7c-101f-468e-bd2b-d2bf35caf71f.md) · *alphaville*
 - [Brussels plans carbon price brake as Iran war squeezes industry](faab45a3-2200-4952-90c2-a7cd81d9f633.md) · *ft*
 - [UK says Chinese wind turbine maker poses national security threat](3bbf79be-08f7-4012-b0b7-a5894181af1b.md) · *ft*
+- [Can Tansy Davies disrupt Bach’s domination of Easter music?](acea20b9-59f3-4bef-ab1f-d865529245dd.md) · *ft*
 - [Crispin Odey says he was ‘the victim’ and denies trying to silence woman he groped](8997e030-bc94-4a69-a38a-c93c5f75f07e.md) · *markets*
 - [The problem with doomsday deadlines](32564d69-fd83-4342-8c11-160ca0ca85b3.md) · *ft*
 - [Donald Trump taps Silicon Valley billionaires for policy advice](339d236b-0a60-4250-a4b5-25e2de51cee9.md) · *technology*
@@ -86,6 +96,7 @@
 - [German finance minister clashes with Merz over taxes and women](e293be21-8a76-483c-a030-4d1b21361481.md) · *ft*
 - [Germany’s Uniper warns EU methane rules will hit Europe’s energy supplies](b8de67ac-b245-4a01-8211-af56d4f3a21a.md) · *markets*
 - [Congress must not give Trump a blank cheque for the Iran war](763ef833-b5f2-42ad-a283-bb0ac66d3608.md) · *ft*
+- [Bridge: Poor hand assessment leads to missed opportunity to score highly](1e23fda1-c6ea-470b-b1b6-acd8850d1f64.md) · *ft*
 - [Five-year UK mortgage rates now below two-year rates](c0b04e06-ed8a-484e-8921-18f7cebb8a9e.md) · *ft*
 - [How the pandemic changed work](58db8cdd-dbf5-436d-be03-ecb487548e55.md) · *technology*
 - [India sets climate plan with modest clean energy and emissions goals](7eb1342e-629b-4ed7-86f4-9b8309271745.md) · *ft*
@@ -98,12 +109,15 @@
 - [Wealthy student seeks anonymity over links to $2bn money laundering probe](da09ffdc-e334-4715-80a2-7ae9d1bc4666.md) · *ft*
 - [The other Strait of Hormuz shock](de9ada11-81be-4d31-825b-54d72bdef03b.md) · *markets*
 - [South Africa’s police chief charged in corruption probe](c482ed50-e033-46d9-a554-88f77ef89025.md) · *ft*
+- [Iraq summons US envoy over ‘heinous’ strike](fdb6c197-f653-4a2a-848f-e182da269784.md) · *ft*
 - [British employers to be required to report ethnicity and disability pay gaps](22401378-8ff2-45e1-b31d-5a0d66af92c0.md) · *ft*
+- [Jefferies reports new $10mn First Brands loss as it writes off exposure](5cb87a0b-ea52-4312-ac16-60ca61a4cc03.md) · *ft*
 - [Russia sending drones to Iran, western intelligence says](d5d7291b-8a53-42cd-b10a-4e02fbcf9047.md) · *technology*
 - [Monte dei Paschi revokes chief executive’s powers](0d8aab39-20cb-4159-b114-1f5bc30fd904.md) · *ft*
 - [Republicans back Iran war even as voters feel ‘Biden-level’ petrol price pain](44d96671-06bf-4279-beb5-c2796fa3e383.md) · *markets*
 - [SpaceX boosts IPO ambition with plans to raise $75bn](37a14f36-77f6-413e-a4d5-b05cefbddfb1.md) · *markets*
 - [FirstFT: Scott Bessent looks at the Federal Reserve’s oversight](f74d68b8-7527-4c6d-907b-903f0b88d78f.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](02b4fb73-2a98-4d3c-a2cd-59054451204e.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](05dc3e83-6227-4886-9f51-98ef0738df15.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](05f9ba7e-1553-46d1-a79e-582f7e6ec639.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](0616f732-2a3e-4f62-950d-d7529d40ab83.md) · *ft*
@@ -114,25 +128,34 @@
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](0c8b27f7-be0d-4128-b337-bdcc105c6af4.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](0cced7ff-65a1-4aea-8b0f-1b9a263a1da7.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](0cee1548-a38e-40c7-b519-22d6ba9457f0.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](11a3c777-91af-4b1d-98b5-7f93415dd1f7.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](1c941873-a7fe-4793-9832-8c428e4f457e.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](1cf7d452-85b2-4a77-8efd-035abdd526e5.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](1d92ecc5-f810-41f3-9dc1-465acbdd9a5b.md) · *markets*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](25264758-e8d7-4337-b7b4-e45bd451e2a0.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](2582d0bf-309d-4131-a1c6-c4c3f762ce07.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](283f9e13-a466-4ee5-a9ae-8a6303d1be9e.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](2d884653-08f0-4668-9abc-2cd90600d715.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](2f6cfce2-c674-402b-83fa-58fc7af4ad76.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](31abd70d-d380-48dc-8bb9-bb1ebedc7a2f.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](443d2ed8-8991-4de2-8e09-f695dc77de3c.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](49bd15fa-18df-4984-881a-f4b78f22210b.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](53e2ed4c-28ff-4049-807d-8d9bb5150e60.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](53fec720-2e74-4ef4-ae09-54ab42dcc784.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](5998574e-b542-41a3-88ec-6fac15a88ebf.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](5d1d364c-f1ba-4577-860c-cc13d8324082.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](60ed363a-da6c-4385-a2fc-ca4938a70bc4.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](61ce4f17-661c-44c4-9344-f921e855af52.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](6506da33-4363-4674-88c0-5c5ab7aa80ff.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](67de5150-ba46-4ccf-9562-944a38d3216b.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](6c5582dc-6683-47ad-8ae3-ae146a3ae7d6.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](6ed312ee-ac94-43f5-b936-523ff3c1b173.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](7252a9e4-779c-4720-aa76-b4e1f78adbae.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](729418e9-8786-4d3a-bcb5-d299f4e15137.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](7631e742-c7be-4aa6-9950-f008459ecca5.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](77bfeba8-4278-48fb-ab97-383067eea793.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](7817bbf4-a487-46c0-b8e7-12602d2d7ba1.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](7a8b7ff9-279f-4deb-9289-6572958dde9d.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](83828bc4-e15b-43f5-bcc4-36fb9d4d39e9.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](90179464-9f1b-4354-9e14-ba3cfc88924b.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](97cdec42-5767-42ca-8251-d84d4300d4fb.md) · *ft*
@@ -144,11 +167,16 @@
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b141da06-314e-416b-8af7-e85f85ef3e9d.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b1e1c558-636f-49b1-9829-a74ce9c8f479.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b298243d-260c-4fe3-bd72-1d486b74565a.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b2dbab4e-1b5c-4ff0-b65a-8451af6eefe3.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b3ff9aca-c17b-4c33-8af7-5d7ff1584e9f.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b76aa3b0-6205-48c8-be66-126e4fa6b562.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b9d257b3-47ac-497f-98e5-9b52aa51f6b9.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](b9fad6a7-f3f0-40c2-9878-cd1854690d48.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](bb2dffca-7c38-46d3-b200-48e21c27f965.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](bf181842-1a81-4f90-bdbe-855e02e58cb8.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](cc065ebe-5b3d-4d51-818d-6925cce691c2.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](cfdd8aea-1b4d-4aaa-890d-d61a0eeade2b.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](d162615e-a054-477e-be27-051baf1ef6b7.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](d37051a6-5639-4949-b4e2-4de34296082e.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](db95d495-1818-4ea2-9196-eb085aa14c4d.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](dc49f207-f1e8-467d-8d4f-c8e2f59c3723.md) · *ft*
@@ -156,3 +184,6 @@
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](e135c2ec-e630-42a1-a1fa-6b9d3af7fc29.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](e18dd28a-6620-4a65-b417-d46fcfd994f8.md) · *ft*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](ecab1ab8-f617-45be-ba41-06be7d52ece6.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](f1d7a34e-b00a-48e2-8bf9-8fe021b6dee9.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](f75b154b-de5c-4739-bd53-dfc5187c12db.md) · *ft*
+- [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](f94e3816-725d-4c7d-a4c3-a4e3e68da0a3.md) · *ft*

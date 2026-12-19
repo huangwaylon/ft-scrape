@@ -1,15 +1,22 @@
 # 2026-06-02
 
-53 articles · [June 2026](../README.md)
+77 articles · [June 2026](../README.md)
 
 - [Short seller Andrew Left found guilty of securities fraud](1293e4bc-847b-4f83-9934-bea69fb540ee.md) · *markets*
 - [Tencent moves closer to launching AI agent for China’s most-used app](0030504e-6f65-445c-9379-7b75924051c6.md) · *technology*
 - [Activist fund Elliott calls for sale of Australia’s largest gold miner](befbf8d6-b566-4068-ae69-587ff849ccff.md) · *markets*
 - [What Berkshire’s life after Buffett looks like](bb1d4990-1910-4702-b67b-69a0fef616bf.md) · *technology*
+- [Melanie Grant, Victoria Beckham’s skincare guru, has landed in London](459efc45-1515-4855-acd3-c5d0e442aea0.md) · *ft*
 - [India Inc gears up for opening of nuclear power to private sector](29f16d70-fac9-4c03-837e-5c2d3d765e35.md) · *ft*
 - [Top AI labs expand research into machine ‘consciousness’](53e14bcc-788c-4959-b260-7aee363594bc.md) · *technology*
 - [US convertible bonds set for record year as issuers harness AI boom](159fde75-7ad7-452f-a385-574655558da0.md) · *markets*
+- [Quentin Blake’s new illustration museum is a playful pleasure](f261bd05-3130-4bd0-86c8-f61b7802948c.md) · *ft*
 - [Will the IT consulting share price rout ever end?](17bf8aa3-c5f7-4cd3-a67e-8de580509525.md) · *technology*
+- [Gerontocracy in America — how to break the grip of the ‘oldigarchy’](f349daf0-a76d-47b1-af22-4d498deefba3.md) · *ft*
+- [How Deutsche Bank learned to stop chasing America](7699c69c-59c1-4a93-8ea5-ce2bda84bfec.md) · *ft*
+- [In search of a facelift without a knife — the rise of stem cell tourism](d9bb74b9-bf34-4358-a2df-9b698d049d37.md) · *ft*
+- [Emmanuel Macron’s Versailles glitz masks a fading economic legacy](5e5ba8c0-b841-4c37-872a-4097721a8140.md) · *ft*
+- [Sea of tents in heart of Beirut lays bare Lebanon’s crisis](597a5501-c583-4868-b3e5-4137e2d0dbf5.md) · *ft*
 - [US start-up plans to drill for lithium under VW and BMW battery factories](f3d28b04-8013-4fe4-8d86-731f5ad7630f.md) · *markets*
 - [America’s AI boom is carrying more than investors admit](d62da0d0-41ab-4d04-86d6-548d90629aaf.md) · *markets*
 - [Greek tanker operator Dynacom readies vessels for possible opening of Hormuz](71bccb03-860d-45b0-9ea5-77d2adb3d0b6.md) · *markets*
@@ -18,19 +25,30 @@
 - [FTAV’s further reading](624e9707-2429-4830-961a-a75d7ae2287f.md) · *alphaville*
 - [This will be an absolutely mammoth year for IPOs. Probably](6173ce09-32bb-404c-98f2-c8ad6f6f0e69.md) · *alphaville*
 - [IPO boom, market doom?](ec8324c1-f55b-4ea0-8372-e32c6fca0386.md) · *unhedged*
+- [British Land picks Canadian pension fund executive as next boss](d6d9b6f0-f444-44a4-bb3e-497f0ad02b3f.md) · *ft*
+- [Russia launches deadly strikes on Ukraine](c4b230e7-a24e-4625-9218-d8d1ce487f34.md) · *ft*
+- [Scottish EV start-up plans new UK plant in 2027](498b90d3-cad1-4221-9b14-a281f6957754.md) · *ft*
 - [Gold replaces US Treasuries as world’s top reserve asset, ECB says](87ef8f25-eb81-4eed-919c-fe5b49a1ac2c.md) · *markets*
+- [Mandelson files fire up row over taxes ‘to pay benefits’](5f616e06-5fea-4df0-b9c4-b2be8944166e.md) · *ft*
+- [Minister condemns riots after UK rightwing leaders call for ‘rage’ over student killing](1f9cf0bb-8e11-4808-a66b-08326d09d324.md) · *ft*
 - [Canada’s Maple revolutionaries in pensions feel the strain](18db06c3-c6b4-4033-ae20-e5a5daedcd05.md) · *markets*
 - [Britain’s growth figures could use a little more seasoning](2fecabbb-53b7-4c54-bfed-d24de9799cbe.md) · *alphaville*
+- [Eurozone inflation rises to 3.2% in May as ECB prepares to raise rates](9b7b03f2-c71e-4424-855d-f147a0a5d8e5.md) · *ft*
+- [Sports drinks that actually taste good](9c4ba301-a1b8-4faa-a94d-d449885aa36b.md) · *ft*
 - [China’s hunt for US tungsten escalates global critical minerals race](9a57ca27-d2eb-4a9c-a0e1-6a857a3bfcd9.md) · *markets*
 - [US rice farmers spy a lifeline in crisis-hit Cuba](aede5e50-1aa7-4a60-924f-5faf10dbfe5c.md) · *markets*
+- [Higher core inflation in Eurozone sets up ECB tightening in June](7843b0f5-594f-483a-94e7-06fec32baa61.md) · *ft*
 - [Google’s $80bn equity raise adds to that giant AI sucking sound](2fe1fff9-f619-4a25-9b30-05bdc3bdea70.md) · *lex*
 - [Hot property: five homes for sale in Lake Maggiore, Italy](092a8bfb-8ffd-4676-8f2a-4b400246ec5b.md) · *ft*
 - [Oil industry faces ‘gruesome’ demand shock from Iran crisis](8c77c6c4-7822-418f-b44c-b8b41c093c56.md) · *markets*
 - [The Proxies 2026: A celebration of substantial corporate perks](a5866f09-e091-400b-aa89-e2c0c1415a99.md) · *alphaville*
 - [Martin Wolf honoured by European institutions for defending ‘open and united’ Europe](ce07b10c-cdb4-45b6-b495-83042b631eaa.md) · *martin-wolf*
+- [Why young America is trending socialist](d6b1adcc-a614-4af8-8aa4-56d5c39a42a0.md) · *ft*
+- [Let’s stop mismeasuring inflation](06726549-4c30-45a8-872d-67c34a958e01.md) · *martin-wolf*
 - [Events group Hyve sold to private equity firm Hellman & Friedman for $1.8bn](c6c9d713-b05d-4d86-a16a-ed1fd002adba.md) · *technology*
 - [Anthropic to expand Mythos access to more than 15 countries](19ea9ed4-3dd0-43aa-9877-729d44e620e8.md) · *technology*
 - [Adnoc plans new UAE pipeline to bypass Strait of Hormuz](d604f90a-3570-446b-bf05-ec2a713a9856.md) · *markets*
+- [Donald Trump appoints real estate heir Bill Pulte as head of US national intelligence](e9c93603-3793-436f-a4f1-34ecd2b3fb9b.md) · *ft*
 - [Ed Miliband calls for UK to cut greenhouse gas emissions by 87% by 2040](1724bcd1-c7af-457e-a830-36248f629801.md) · *ft*
 - [Wise money laundering probe hits at fintech’s fundamental flaw](e48ff55f-fc0b-45c4-975a-6bd5ed594a3d.md) · *markets*
 - [Gunvor offices raided by Swiss prosecutor as part of bribery probe](197c00cb-ac74-410d-9370-a5d23b066954.md) · *markets*
@@ -42,16 +60,22 @@
 - [Donald Trump signs watered-down AI vetting order after Maga infighting](e2980d15-b593-4946-8f2f-fecf2b543e1a.md) · *technology*
 - [Labour backbench MPs say Pat McFadden’s messages have not derailed welfare reform](6a79d319-4255-4aec-ae4a-c7f14ca55242.md) · *ft*
 - [Cuba’s unavoidable reckoning](75225cf2-8822-41ee-a7cc-9bf8a05a340d.md) · *ft-view*
+- [South West Water fined record £1.9mn after parasite outbreak](ebfc75d8-3012-48f6-8466-de96895352bb.md) · *ft*
 - [BP held talks about selling £2bn of UK North Sea assets to Ithaca](4ecf7da6-c643-47c7-abc7-d4283c8e333c.md) · *markets*
 - [Goldman chief David Solomon sees ‘more greed than there is fear’ on Wall Street](09d94a90-a228-4c86-b01c-f9cb99d4e3a8.md) · *markets*
 - [Microsoft targets Anthropic with new model releases](e8b86648-61b3-4b48-8bd4-a50f03de92d8.md) · *technology*
 - [Seven states sue US for paying $1bn to make TotalEnergies exit wind power](d4f25b34-ce45-4321-a4ee-cb5879f7a57a.md) · *markets*
 - [Could we interest you in $675bn in tech stocks?](7567c267-366b-416d-9a5b-d06528297fa0.md) · *markets*
 - [Cliffwater’s flagship private credit fund redemption requests hit 17%](dfdfee64-d3fb-487a-9019-1926387b0ef1.md) · *markets*
+- [Transcript: Could we interest you in $675bn in tech stocks?](8424fdab-5a40-4d10-aee7-fc69bb22fade.md) · *ft*
 - [Chinese investors fear missing out on SpaceX IPO after crackdown](159a6df9-4f4f-4d69-8d3c-5fd893492a9d.md) · *equities*
 - [Why ultra-luxury cruises are at risk of running aground](aaf82257-865f-4a1c-8b22-6549271115bd.md) · *lex*
 - [FirstFT: US proposes tariffs on 60 countries after forced labour probe](24b0d5ab-4884-4da3-8e43-6e741df11e3f.md) · *martin-wolf* (technology)
 - [Premier League clubs could face legal action over sponsorship deals with crypto firms](d0d7609c-8693-4c4b-adf5-631b58684a98.md) · *markets*
 - [Palantir should not have ‘significant role’ in UK public data systems, MPs say](dd351a10-5269-40d8-a8e1-9df34d13868e.md) · *technology*
+- [Fewer than one in 10 Britons to secure ‘comfortable’ retirement, report says](77d3c191-69d2-4492-a3ea-2cc795d6edb9.md) · *ft*
+- [Correction: Nvidia’s market capitalisation](1ef6dc8d-680a-46c0-9d6b-95abc87e9865.md) · *ft*
 - [Letter: The weakness of Australia’s preferential voting system](ebeba11c-2fa7-40b7-932f-52c571900c07.md) · *ft*
+- [Letter: In AI, it’s not all about who can automate the fastest](60e7308b-053d-4d7d-a02c-8e9f75ba66bc.md) · *ft*
 - [Letter: Why churches now face quiz nights and cake sales](2618ef64-73f2-4219-9562-64ac7fa86580.md) · *ft*
+- [Letter: McKinsey bets on consulting’s future](72155c1d-1129-4e38-962a-4d304a3e677e.md) · *ft*

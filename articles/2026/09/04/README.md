@@ -1,10 +1,13 @@
 # 2026-09-04
 
-32 articles · [September 2026](../README.md)
+45 articles · [September 2026](../README.md)
 
 - [Indian diaspora comes through with dollars](96be9e00-0409-48b8-a7aa-97614058f799.md) · *markets*
+- [Precious stone scarcity squeezes market for alternatives](e3bf2e72-05a4-4be9-98c5-666eae78cae1.md) · *ft*
+- [X hits the spot: jewellery collaborations come of age](e26afad0-ee23-4d49-b49f-1d8c02ece88d.md) · *ft*
 - [Australian property developer collapse ripples into private credit markets](26b050eb-2b32-4d89-b847-4464ada5ff03.md) · *markets*
 - [Memory chip mania isn’t going away, with Dan Kim](d4164a3c-3ae1-46ba-912a-d6fccbc619d7.md) · *technology*
+- [What a catch! Fish-themed decor for the home](bf412d19-e058-4f40-9c39-db54d1830aac.md) · *ft*
 - [Trump-linked companies race to secure deals for Venezuela’s oil](939e55ad-1d5c-45cf-995d-1db6754c8f6b.md) · *markets*
 - [America must learn AI lessons from Astro Boy](68751904-522a-41cc-85e0-08015fe75059.md) · *gillian-tett*
 - [Chime is a winner when consumer finance goes K-shaped](23489956-0f0a-4ffd-a73b-3f541964aa78.md) · *markets*
@@ -14,18 +17,27 @@
 - [Why the US and Iran keep escalating](f8b2e4ad-6af2-4cf5-aae2-d1d359b31fa4.md) · *markets*
 - [Manager of Norway’s $2tn oil fund proposes slashing US Treasury holdings](ecc15aa6-6e7b-409d-8753-2fb6aadd0592.md) · *markets*
 - [Spain pushes for EU oil and gas tax to pay for climate change response](86da564e-aec7-4d53-b7b8-93bbdd240061.md) · *markets*
+- [The university degree is losing its lustre](54cf40cd-149f-40db-b603-21aecd5f66ec.md) · *ft*
 - [The $275mn question from Guggenheim’s auditor](212311c7-948a-4ee9-b57e-e303eb0eb4f4.md) · *markets*
 - [Luckin Coffee killed our lunch spot. Here’s what that says about geopolitics](0ace3335-e3c9-4b75-ae02-0d4655885990.md) · *alphaville*
 - [FTAV’s further reading](f9a17854-f0fa-4487-9591-55f8a9112097.md) · *alphaville*
 - [More stock ownership, weaker monetary policy?](ed41bea0-4b8d-47dc-9989-018bd85e52fd.md) · *unhedged*
+- [Air India set for $1bn cash boost amid Singapore opposition over capital calls](1099d3ef-1369-4555-ab1b-dc3cef2f0e49.md) · *ft*
+- [South Korea weighs Strait of Hormuz deployment as US pressure mounts](dea30dd4-7102-4931-834a-ac0cac28c5ec.md) · *ft*
 - [FTAV’s Friday charts quiz](3db791d0-ccab-4aca-a83b-da31563a15af.md) · *alphaville*
 - [Will the ‘glassholes’ finally win?](ec738381-d364-4da3-8173-471d7f3b57b4.md) · *technology*
 - [The best new tech for pets](2dc0ae51-5c3c-4076-906f-24736c9abb98.md) · *technology*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](18225c25-b225-4f31-a896-3f246aa45943.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](258ac268-137a-47b4-bdf8-458ae7ef76af.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](306221f3-9476-4faa-b122-af955ff56192.md) · *ft*
+- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](883d9b9d-6c1a-44fc-80f8-ea6004624e7d.md) · *ft*
 - [Fear not the bond market skinny dippers](3a232341-a470-4270-84a7-5c0e5782db3b.md) · *markets*
 - [UK set to approve Jackdaw gasfield within weeks](27f62928-927e-4ac3-94e1-4f25310b6ae4.md) · *markets*
 - [EQT strikes $2bn deal for insurance broker McGill](29655cf5-bf44-4e99-8f26-208f4c44af84.md) · *markets*
 - [Donald Trump’s Iran war sends US diesel prices to record high](aa71ca9a-b64f-41b6-8e6f-00ce03a47553.md) · *markets*
 - [Katayama becomes Japan’s vital link between Bessent, Takaichi and markets](d8f53899-5aaa-4b5d-9b3b-5e2d4775a3aa.md) · *markets*
+- [FT Weekend Magazine Crossword Number 809](66c49f30-c27d-4450-9e6c-c6b8cc18c856.md) · *ft*
+- [US economy smashes forecast with 162,000 jobs added in August](a7ce8b2f-98f5-4e96-afa0-ccf4dceef8bd.md) · *ft*
 - [Venezuela’s jumbo oil deal does little to appease its creditors](f84c4053-3e14-4666-9543-7e958a1dadb2.md) · *markets*
 - [Are credit rating agencies getting fed up with hyperscalers?](623c286b-c973-4488-83f3-97e9016e85f6.md) · *alphaville*
 - [Russian drone strikes Ukraine’s security service headquarters](51270bb6-225c-4270-ae4e-fe063dfd2a33.md) · *technology*
@@ -33,4 +45,5 @@
 - [John Ternus, Apple’s new ‘wicked calm’ CEO](7347b9fc-ba63-48fb-b06d-b9fe5e9b046a.md) · *technology*
 - [Maybe Northampton *is* an emerging market](be1cecbc-099a-4ab4-ac48-01f966b4c159.md) · *alphaville*
 - [Nigel Farage’s pile of financing scandals](27746b9a-de02-4a83-830a-11cd4b1b1fe4.md) · *ft-view*
+- [Nigel Farage insists Reform has ‘broken no law’ after key advisers step down](5c4f86d2-411f-4b3b-9926-d27432ffc290.md) · *ft*
 - [Anthropic close to awarding Morgan Stanley and Goldman Sachs top roles in $2tn IPO](3c9d0a82-643b-44ef-96a0-74a00e3c72ba.md) · *markets*

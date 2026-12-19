@@ -1,9 +1,10 @@
 # 2026-02-16
 
-87 articles · [February 2026](../README.md)
+98 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,295](b79fdf0c-989d-4711-9bcd-ad3d58a6ec42.md) · *ft*
 - [OpenAI hires OpenClaw founder Peter Steinberger](45b172e6-df8c-41a7-bba9-3e21e361d3aa.md) · *technology*
+- [Letter: Return-to-office mandates show management’s angst](14e33867-0adc-465a-999e-a42a89db84e2.md) · *ft*
 - [Letter: European steel will need a new production model](ee145fd6-5605-49c2-ab04-30e65c6271b4.md) · *ft*
 - [Letter: What would Socrates make of our world?](01a81eb4-a942-41a1-a3d4-d7e8d696eaaf.md) · *ft*
 - [Letter: An odd NHS policy, in this age of vaccine hesitancy](45d215cd-be54-41f7-9ef7-5385043f4187.md) · *ft*
@@ -31,6 +32,7 @@
 - [Are we killing birds with kindness?](e240e04b-f556-4b94-b524-22739f17bdc1.md) · *ft*
 - [America under alien alarm and Egypt after the apocalypse — the best new science fiction](c56407d0-65ea-4f98-8b4b-3a3a1b48d76d.md) · *ft*
 - [The Glucose Goddess’s guide to Paris’s best savoury breakfasts](e6309f93-3277-4c3b-91c9-08db9706768e.md) · *ft*
+- [From finance bro to fashion flex: how the quarter zip got cool](15dc1349-8da4-4f21-962d-09d9cf4b78bd.md) · *ft*
 - [US carmakers spooked by Chinese rivals gaining foothold in America](6192e7c1-2b0c-4a63-b66d-a23e6ba8c9e6.md) · *ft*
 - [The LA fires changed these artists’ lives — a year later, they’re still dealing with the fallout](b88121c8-f04f-45b1-9c22-e4514b8d4e89.md) · *ft*
 - [A fallen Indian tech star and the hunt for its missing millions](cd202eb4-c06a-4932-8328-2ddd3cc0c175.md) · *ft*
@@ -50,10 +52,13 @@
 - [US scientists gear up for next battle over funding cuts](ebb4a80d-d561-4612-9043-8d581190c819.md) · *ft*
 - [Boardroom pay deserves a rethink](4f40f3fe-43b3-42bd-bcb7-e36e42df55c7.md) · *ft*
 - [Germany vows more defence tech funding after backlash over tanks](62f4a0f7-ffc9-49c8-b1e5-649703018dd1.md) · *technology*
+- [Populists are losing a Maga tug of war over US antitrust policy](db46fc85-a8f7-4a39-8a22-57ccf355aa13.md) · *ft*
 - [FTAV’s further reading](a1b32762-4a64-4470-99f1-8bbdeb2efd47.md) · *alphaville*
 - [Warsh’s war on the Fed balance sheet](9b0c3d50-f397-4879-9161-75d0042370c1.md) · *alphaville*
 - [Fractured US relationship muddles EU-Nato ties](462d2d1c-4748-415f-88c7-6da1f041a8b9.md) · *ft*
 - [School politics class: Starmer too ‘weak’ to sack Streeting, prime minister’s allies admit](513ef9bc-0baf-4a36-b059-f5ae30065c36.md) · *ft*
+- [US High School Economics class: US businesses and consumers pay 90% of tariff costs, New York Fed says](67564351-c248-41bb-8a20-965bdf4a70a2.md) · *ft*
+- [US High School Economics class: Life in a depopulating world](3e9fcfff-9303-4853-ad71-466ba4982e93.md) · *ft*
 - [School economics class: The challenges of a weight-loss economy](374033c0-e34b-4de9-92d0-14696773b94a.md) · *ft*
 - [Trade is now about strategic survival](cbfd9e57-7957-4413-a5c4-4884554a6377.md) · *ft*
 - [Business school professors’ picks](f69d1c7f-7248-42a7-9916-eddf45ccf926.md) · *ft*
@@ -61,6 +66,7 @@
 - [In a time of war, UK must not starve the BBC](3ebf9301-94c9-4a14-92f8-643450f3bbc1.md) · *ft*
 - [Will Chinese ‘involution’ do to robots and AI what it’s already done to EVs?](d47fc46a-12fb-4f2e-8bf5-e97b68dbecf0.md) · *alphaville*
 - [The Face — from Narcissus’ glimpse in the river to the cosmetic surgery industry](14a9c871-8563-4b49-bb91-8879dfdccfb3.md) · *ft*
+- [Henry Pearlman assembled a trove of modernist masterpieces. This is your last chance to see it in its full glory](5953b1fd-edb2-4d32-8900-19535db34a3e.md) · *ft*
 - [Why Rubio failed to repair the transatlantic rift](5c6df36a-50c6-4832-8def-0aa351b17647.md) · *ft*
 - [Marco Rubio says Viktor Orbán’s leadership is ‘essential’ to US interests](929c5c6f-b98a-42ce-84d0-844f2e10df29.md) · *ft*
 - [UK proposes audit changes to attract Chinese listings](480dc22d-c0d5-40f6-a0b9-5a5809e50d0b.md) · *markets*
@@ -70,22 +76,27 @@
 - [Cabinet Office to probe think-tank’s investigation into journalists](11d5d367-3ad4-4f19-b333-cef811304988.md) · *ft*
 - [Carillion’s ex-CEO drops challenge to his fine for misleading investors](ee7d9153-26ef-4d7a-8a40-d7a24f875c5d.md) · *markets*
 - [Iran launches naval drills as tensions with US rise](d5877afe-78e0-4c8c-953d-9de8c0bf66da.md) · *ft*
+- [Where should Democrats go on foreign policy?](db912860-4d79-4921-bc85-5e0d320da9ea.md) · *martin-wolf*
 - [UBS ordered to give Credit Suisse shareholders access to valuation documents](319eec3a-b0d3-4318-9174-a20b44abec78.md) · *ft*
 - [Souping up data centres could give industrial firms an extra AI boost](2a92d031-9b29-47b5-b001-50bde4c5dcf8.md) · *lex*
 - [Software group Pinewood plummets after AI sell-off scuppers £575mn deal](438b5e5e-7a4e-4add-b68b-927837bc2269.md) · *markets*
 - [Starmer cancels plans to delay 30 local council elections in England](fb82b59a-7ebb-40f2-ac88-da9dfd31dbbe.md) · *ft*
+- [Ukraine ex-minister charged with money laundering after trying to flee](95506e97-b71a-44a5-9479-66ee55ad4848.md) · *ft*
 - [Ed Miliband strikes clean energy deal with California’s Gavin Newsom](9cc9a2c6-2135-4924-aa79-47ffc10eb724.md) · *ft*
 - [And the FTAV charts quiz winner is…](b62ed01b-580c-4b47-b13f-4dc8322a1162.md) · *alphaville*
 - [Africa needs its own credit rating agency](0671e4f5-e0d3-47e3-ad7c-509b9e785687.md) · *ft*
+- [Psychedelic found in Amazonian brew ayahuasca shows anti-depression promise](492f3a15-6c5d-4e26-8e1e-a24902d0bed3.md) · *ft*
 - [It’s time for the great and mostly pointless yearly analyst bake-off](adeb9e6b-aa2b-48e7-9b3c-86fb921fe639.md) · *lex*
 - [Everything you thought about the US labour market is wrong](2422f480-4530-492b-9485-b35cc8090c94.md) · *ft*
 - [Shadowlands — Hugh Bonneville is a lovestruck CS Lewis in poignant West End revival](8d97790f-df25-4cbf-90c9-61e9d4b7ba95.md) · *ft*
 - [Inside America’s Next Top Model — a grisly reckoning with 2000s reality television](006cfa58-a257-40b4-9c03-5d727442cb58.md) · *ft*
 - [Rosebank Industries vows to keep London listing as it explores $3bn in US deals](4ad820e9-7bfb-4b97-aee4-1e4cd4861310.md) · *ft*
 - [Hapag-Lloyd to buy Israel’s Zim in $4.2bn shipping deal](2db23fd8-de86-4a70-81f0-c30d59e074db.md) · *ft*
+- [Lunar New Year brings nonstop nagging for childless Chinese](349c1be6-20f2-4db5-ac8c-5f866c7f086e.md) · *ft*
 - [Federal Reserve set to loosen US bank rules in attempt to boost mortgage lending](b36ca89c-39d6-47b6-9f62-0389ec8dda9d.md) · *markets*
 - [Europe’s path to security without the US](3a33572c-3ec2-4024-942b-f73399add9d6.md) · *ft-view*
 - [Keir Starmer says Britain needs to ‘go faster’ on defence spending](67f849a6-6cba-490b-bd41-a78225c462bc.md) · *ft*
 - [Brussels to tie EV subsidies to 70% local content rule](02beec7f-9c29-4743-8041-ea5685fa0ae0.md) · *markets*
+- [FirstFT: Fed set to loosen bank rules to boost mortgage lending](b6436d45-9eb0-4bfa-a773-48b517b9202d.md) · *ft*
 - [World’s largest miner BHP profits from pivot towards copper](40d04677-2137-465c-a7c5-4b82a3e51a83.md) · *markets*
 - [Thomas Pritzker steps down as Hyatt executive chair over Epstein ties](83c61aea-9e5d-482f-bf41-e4b89518c5ec.md) · *ft*

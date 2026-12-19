@@ -1,11 +1,13 @@
 # 2026-09-10
 
-37 articles · [September 2026](../README.md)
+40 articles · [September 2026](../README.md)
 
 - [China warns bankers not to flood IPO market with ‘low-quality’ companies](012b9a34-445d-483c-a6c6-1fbd52e60731.md) · *markets*
+- [Climate outlook is ‘not pretty’ after oceans break heat records for 100 days](3014e9d7-ba03-4c19-a6f1-04fcc06ed279.md) · *ft*
 - [US-China borrowing costs diverge to widest level ever](258d6f1d-07a5-4c78-9c21-9867d8817077.md) · *markets*
 - [AI rewrites the venture capital playbook](fcc7671a-beac-48a9-93ec-35fda4d41d38.md) · *markets*
 - [Trust companies turn away crypto-rich on money-laundering fears](482c18d2-c044-448d-8661-76e19b700523.md) · *markets*
+- [City of London set to drop century-old rule against logos on buildings](32aac474-952c-4b1f-8b5b-231123ba78be.md) · *ft*
 - [Moonshot capitalism: AI rewrites the venture capital playbook](0c440134-686f-4b55-ab35-2afe4e6a3f91.md) · *technology*
 - [EU social media ban to test fragile truce with Donald Trump](efa63c8b-bd31-4c32-afab-00096281e692.md) · *technology*
 - [Fans, franchises and the big four: how private capital is targeting elite sport](8acfb405-b58c-40db-b879-7dc03efe0595.md) · *markets*
@@ -14,6 +16,7 @@
 - [London hedge fund Arini hit by Europe’s thorniest credit trades](a62199d1-9388-4735-a4f0-db519c84eb79.md) · *markets*
 - [The new rainmakers of European private equity](b77c5dd4-f9b9-451a-b184-2061288a4894.md) · *markets*
 - [Japan must raise rates, central banker says](8313accc-1de6-48a8-b184-e5e3b20c5b19.md) · *markets*
+- [Transcript: The world at war](349e0b81-3073-4eae-a2b9-9871b5993543.md) · *ft*
 - [FTAV’s further reading](d9886b71-4ada-4007-bcf4-bcc0991846e7.md) · *alphaville*
 - [Must high bond yields crack stocks?](bdde7148-eab2-4e13-abc8-9652c52257f4.md) · *unhedged*
 - [*SOLD OUT* FT Alphaville’s Art of the Chart show returns 15 October. Tickets are £5, get them here](ca7bee53-270c-4b80-9297-b4fe7af50222.md) · *alphaville*

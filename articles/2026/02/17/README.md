@@ -1,6 +1,6 @@
 # 2026-02-17
 
-85 articles · [February 2026](../README.md)
+89 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,296](fcbaa992-d480-4140-b97c-a59181545c5b.md) · *ft*
 - [A Hymn to Life — Gisèle Pelicot’s story of survival, courage and grace](1a8f0f96-ed30-4f4d-944a-03eec9108937.md) · *ft*
@@ -24,9 +24,12 @@
 - [Greta Waller on being a painter and paramedic: ‘It’s a sickness. I have to do it’](ce6cf4fd-f4c5-4119-bbc0-e6f6365079a3.md) · *ft*
 - [Bomb scares fuel Viktor Orbán’s anti-Ukraine election campaign](a8dc5792-53c1-4a35-86b0-7d2574e82765.md) · *ft*
 - [Why rivers in the far north of the world are turning orange](2ffab7c1-07a7-4fbb-812a-3d69dc0c2aea.md) · *ft*
+- [China’s high-speed rail network accelerates world’s largest human migration](3c15be3c-bb91-49e9-8fb4-6388b948ad2d.md) · *ft*
 - [From cats and dogs to Erdős: AI groups chase progress through maths](cf0d9308-03d2-4e2c-bc03-d73b0bf9f71a.md) · *technology*
+- [Where to dine and drink on Hong Kong’s waterfronts](88101329-405f-4488-a283-c724e288c61c.md) · *ft*
 - [So you lift weights. Should they be heavier?](a8c4d6b3-ae48-4106-9eda-02c6a2d7e95a.md) · *ft*
 - [Seurat and the Sea at the Courtauld — revelatory pictures from an artist who lived too short a life](3359b24b-69f1-4fbf-aa8b-d3e470745530.md) · *ft*
+- [UK quietly shelves £110mn frictionless post-Brexit trade border project](186f4975-40fc-471f-86bb-fe2b7607793d.md) · *ft*
 - [Can Rachel Reeves solve the Bank of England’s inflation problem?](11fca04a-3f5c-4342-85c6-b29c87a71422.md) · *ft*
 - [US markets and the economy are heading into uncharted territory](94112b05-ac15-4ab2-89d4-c546f597e5b0.md) · *markets*
 - [Big Oil executives under pressure to spell out growth plans](f0a90353-811a-48c5-b6c7-12d8091e897e.md) · *markets*
@@ -50,6 +53,7 @@
 - [Global regulators fret about banks’ rising use of credit risk transfers](1ba66f46-c81c-4173-a098-31af4f9c9d84.md) · *markets*
 - [It’s Gavin Newsom’s show for now](97cc9890-256b-4559-9626-779d9999cbb3.md) · *ft*
 - [HR teams are drowning in slop grievances](afc335fb-8f32-458f-9b6f-431021774002.md) · *technology*
+- [Brussels investigates Shein for sale of childlike sex dolls](da923120-1684-407b-855c-7cb79ace090f.md) · *ft*
 - [Holiday Inn owner predicts World Cup will reverse US tourism decline](d7edea13-6843-4329-a2a6-95b1c0005ff3.md) · *ft*
 - [Investors expect ‘Warsh trade’ to weaken dollar, BofA survey shows](ad497e09-7200-40c4-ad8f-1ce81e4bf289.md) · *markets*
 - [German population set to shrink 5% by 2050](7b15f616-a06a-4290-abab-0c4cb698c9a7.md) · *ft*

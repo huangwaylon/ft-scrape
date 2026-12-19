@@ -1,34 +1,46 @@
 # 2026-03-21
 
-50 articles · [March 2026](../README.md)
+62 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,324](37d75a75-9dba-4660-961f-b6e6fffe4e0a.md) · *ft*
 - [FT Crossword: Polymath number 1,379](ec9cc250-84e0-4351-b804-ce325d42979d.md) · *ft*
 - [Letter: Let’s hear it for herrings](8bc51cdf-4a8f-4605-951c-67c0e0a09bd8.md) · *ft*
 - [Letter: ChatGPT’s Excel moment](f584de52-9101-4665-a2cf-4513f37017a6.md) · *ft*
+- [Correction: Air quality deaths and WELL certification dates](7a5bfbc8-6a86-42eb-b27f-a404dcba408a.md) · *ft*
 - [Letter: Dating the English fondness for boarding schools](96ddc517-2e72-4a51-a8ef-a714326396b5.md) · *ft*
 - [Letter: Trump’s unhappy lot at movie memorabilia auction](7afd2e6d-995f-4581-b5cf-4e187cb16181.md) · *ft*
+- [Letter: The Baltic Germans summoned home by Hitler](0f4fe9b4-1cba-455e-8c2c-e8f5ae7f6a39.md) · *ft*
 - [Letter: AI weapons are no longer the stuff of science fiction](7574e313-9e97-4008-a8ab-238f3d2880f0.md) · *ft*
 - [Letter: It’s a brave reader who dares to take on Kant](ffa3bc70-a20e-4c14-a588-9d0687a81acd.md) · *ft*
 - [Letter: A gentleman relished](f542e0ed-d8ee-400d-bca4-b3ffa1e03ba1.md) · *ft*
+- [Letter: Everyday savers should be able to invest in private markets](083e855b-fa24-4c52-a2de-18498ed6edc9.md) · *ft*
 - [Amazon-backed nuclear reactor group X-energy files for IPO](22d28650-5536-4446-92ba-b094f56d13fa.md) · *markets*
 - [Taiwan concerned by depletion of US missile stocks during Iran war](b52df43d-9eed-477c-9c01-d19ca2233cbd.md) · *ft*
 - [Japan’s bullet trains shift to cargo as seats go unfilled](aaac943e-34ee-4b05-9ef4-ff112341cc52.md) · *ft*
+- [P. Louise founder: ‘When you come from the bottom you have nothing to lose’](732cd994-9957-41b8-ace5-585767cf120d.md) · *ft*
 - [Picture this: weird and wonderful ways to hang art](f0ab4e21-e68c-4b6b-b9a8-e03c75a14c07.md) · *ft*
 - [The Vineta: Palm Beach’s new beacon for billionaires](b0b94297-7cd1-4c27-943d-017753c91606.md) · *ft*
 - [Megan Nolan asks: why do we still cheat?](f4fb8286-4fb5-4f37-80ec-198389863d1a.md) · *ft*
 - [Underland and Pompei: Below the Clouds — the films venturing into the dark realm beneath our feet](0ef15ef5-234d-41d0-9e99-16e6ce06a8ee.md) · *ft*
 - [‘Russia is a country dominated by the culture of criminals’: filmmaker Sergei Loznitsa on the legacy of Stalinism](6f7f0e13-edf5-4d38-84f4-d1f75741c73c.md) · *ft*
 - [Cargill uses AI to get more meat from the bone as beef prices soar](9089e369-92f4-48dc-ac09-46b6a62035a6.md) · *markets*
+- [A historic Chicago house gets a cinematic makeover — with special effects](05abb6b6-f938-4cf1-ad91-50e90125bafc.md) · *ft*
 - [Architect Shin Chang’s guide to Kuala Lumpur](cfe11e78-2d1f-47a3-9495-bba5f370c430.md) · *ft*
 - [Is it ever right to give one child more money than another?](c00684d2-e9e2-4cd5-9cfa-7ce6095d8ea8.md) · *ft*
+- [Restaurant Gordon Ramsay High, London: £776 of meh — review](40a07c42-7d46-4cad-90bc-caf690a6e13f.md) · *ft*
+- [Ten ways an egg can improve your dinner](3467180c-6a3f-407d-8dbe-57eec98d479f.md) · *ft*
+- [Is there anything an egg can’t do? Five recipes that reveal its culinary power](f55b2af5-c00d-402b-a78f-532f7d841ae0.md) · *ft*
 - [Playwright Kimberly Belflower: ‘Has a lot changed since #MeToo? Not really’](7a6028e3-0078-4623-96bc-1b55e9d28509.md) · *ft*
+- [The Israeli border towns driving Netanyahu’s hard line on Lebanon](05f00eb4-020c-407e-8f03-a58bf639d91e.md) · *ft*
+- [The Knights of the Giant Omelette — an extraordinary Easter tradition](147c9485-b85c-4618-a375-ab16f4df69ac.md) · *ft*
 - [How the internet has changed the way myths are made](4225012a-9722-4e91-bc93-73bcaa1887e3.md) · *ft*
 - [Why does everyone have a ‘dad eggs’ story?](223439a8-572f-463f-b5fa-6af25c1b374d.md) · *ft*
 - [Cecily Brown: ‘Painting happens very quickly; often I don’t know if it’s working’](a784c877-2121-42ca-b3af-3631a86679e8.md) · *ft*
 - [Can Jemima Kelly recreate Martha Stewart’s mythic midnight dinner party?](7a2284b1-7c37-40f4-ac07-d1666d04f5ac.md) · *ft*
+- [The new old world](a42eab06-4e4a-4a7d-8b96-51b832da379b.md) · *ft*
 - [‘Vladimir’ and the enduring appeal of campus satire](280654f6-4cc8-4903-91fb-0491bbdb2d79.md) · *ft*
 - [Britain must be more vigilant to the risk of sabotage by hostile states](720543d3-bdfc-4008-b64d-5a8abbdb0d61.md) · *technology*
+- [HMRC ‘unlikely to be lenient’ with tax exiles fleeing Dubai, advisers warn](697d389e-a816-4763-8006-28a3d4bb252b.md) · *ft*
 - [Games we play as children echo through our adult lives](93e44058-9c6d-4d33-bae2-63db734db94a.md) · *ft*
 - [Aston Martin could do with a carpool companion](04cedb22-94bb-4292-bd82-8e9f19abe403.md) · *lex*
 - [Tokaj is so much more than a sweet wine](50d99f57-0d45-4a4b-acd2-ad6d60ea17b6.md) · *ft*

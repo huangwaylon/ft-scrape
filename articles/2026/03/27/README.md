@@ -1,18 +1,24 @@
 # 2026-03-27
 
-97 articles · [March 2026](../README.md)
+110 articles · [March 2026](../README.md)
 
+- [FT Crossword: Number 18,329](194b0bed-bed1-43ce-b6bd-a0f2486faff9.md) · *ft*
+- [Energy crisis deals blow to hopes for UK consumer revival](1b5ec0a2-b4a9-415e-958c-f9a7725dced6.md) · *ft*
 - [Transcript: Opus Dei, Ep. 1 — Whistling](0ba6797e-d1c1-470a-b9ab-31f5462d5967.md) · *ft*
 - [Pernod Ricard and Jack Daniel’s owner in talks to combine operations](24385f9d-e66e-403e-a911-e79dcc444025.md) · *ft*
 - [Letter: My kit bag solution for influencers and glampers](4385922f-8928-4a55-8059-7e0c084baf5d.md) · *ft*
+- [Letter: ‘Community’ now costs more than it used to](dbbf0bc8-24f8-4f68-8df2-d6c1fc20f6e1.md) · *ft*
 - [Letter: Crypto should not have access to Isas: here is why](8799cb7a-3e43-4f0f-bb2f-b6cedb9a194a.md) · *ft*
 - [Letter: Washington’s empty threats over LNG sales](b7d97fe8-0d90-4e1d-b0ef-ce366a6e697f.md) · *ft*
+- [Letter: Incest is never a good idea, in human evolution or AI](a8e197da-3cf8-4b1f-8675-65a3653c9eed.md) · *ft*
 - [Letter: A diet of petty despotism, violence and endless sports](4000cba4-0bd1-4bfc-adea-0af184bbfd10.md) · *ft*
 - [Letter: Drinks brands do well to avoid gendered gimmicks](52d0bafd-4c97-470b-83af-edc7b16d0e65.md) · *ft*
+- [Power struggle with CEO led to resignation of HDFC chair](80d7cc76-a5cd-4c6b-b2ba-451f5f577c3d.md) · *ft*
 - [Prashant Ruia: I don’t think our investment decisions in the past were bad](6df853f6-31b3-491e-8fb9-41e7ed34d04b.md) · *ft*
 - [The global economy is Iran’s hostage. Can it be released? With Edward Fishman](604b2593-4f24-420e-a022-76202c978b45.md) · *ft*
 - [Hong Kong woos asset managers with potential tax cuts](f46b1f0c-485d-499f-aa54-b41469056d6e.md) · *markets*
 - [Lessons for rich families from a private banker](e6460f2d-9835-4ee2-a805-cdcccb97da7a.md) · *ft*
+- [Vanishing woodlands: where are the trees of Turgenev and Tolstoy?](9825a625-dbc6-4f43-9397-28f87a201ed3.md) · *ft*
 - [SocGen ditches ‘shadow’ trading floors in favour of work from home](27a2614a-fc21-41ab-af43-3e1bbeb1c81e.md) · *ft*
 - [Meet Jonny Bruce, gardening’s newest blossoming talent](698bb1ee-415f-479a-8c68-eeb636fb4fb5.md) · *ft*
 - [Nation of Strangers by Ece Temelkuran — no way home](7f6aa6cd-40f1-4e35-a6bf-2e7b06f4b11b.md) · *ft*
@@ -38,12 +44,14 @@
 - [Transcript: Hong Kong woos asset managers with potential tax cuts](b063b2a0-4afe-4fa1-9bb2-beb437ac70c1.md) · *ft*
 - [China scales new heights with world’s longest outdoor escalator](0df760da-e46e-48a6-bb31-d255c66ff2f0.md) · *ft*
 - [Everything you always wanted to know about credit (but were afraid to ask)](286bf3e2-ff8a-41ca-a594-67deed955d76.md) · *alphaville*
+- [Nato allies to train with Ukraine as Europe seeks closer defence ties](187205c5-3a24-44e2-b8e5-d9498b8f400d.md) · *ft*
 - [Transcript: The rout in UK and European bonds](b60a258a-b08b-4a1c-aa88-2c4d54cc0d2c.md) · *ft*
 - [FTAV’s further reading](ab178a17-d6e3-40e9-b8f3-5214fc4690e7.md) · *alphaville*
 - [Corporate bonds are the new stocks](48ee620b-f75d-41fb-9836-e9cec3a4715e.md) · *unhedged*
 - [Transcript: The global economy is Iran’s hostage. Can it be released? With Edward Fishman](58dfd70a-d97f-4063-bdfb-c730e9fbe61d.md) · *ft*
 - [Private credit’s stale pricing problem](a8337bf7-7b9d-4b8e-8ac3-6a30a8d2e907.md) · *markets*
 - [Lloyds IT glitch exposed thousands of customer accounts](03e76c7e-14bf-421b-a74a-1af02ce16b27.md) · *markets*
+- [Italy probes LVMH-owned Sephora over ‘insidious’ skincare marketing to young girls](36be0bf8-19e7-4860-a88c-dcee7491f907.md) · *ft*
 - [I joined an Easter procession for the fitness... and stayed for the faith](edb8780c-7500-4112-a6bf-a7fcab908676.md) · *ft*
 - [A tourist tax is a better way to fund museums](2cba7377-3353-4709-8a36-fbb06bc9d3de.md) · *ft*
 - [Matthew Macfadyen is in his iconic era](d0f2ade0-51ef-451a-a2e2-bf406d480357.md) · *ft*
@@ -52,11 +60,13 @@
 - [Binary Puzzle Number 102](ea7a14cb-28e2-4eca-a2a5-aea0704aaf3d.md) · *ft*
 - [Mini Crossword Number 102](381707e4-785f-4d37-b869-aed37f3e83e4.md) · *ft*
 - [18 ways to swing into spring](bd7121f1-76db-46c5-a13c-36726e9073d4.md) · *ft*
+- [Do you really want your travel spots unspoilt?](f7176f85-8f1d-4dc7-b6f0-f35a04140fe8.md) · *ft*
 - [FTAV’s Friday chart quiz](f379167d-787d-4b58-8df2-02395066e4c1.md) · *alphaville*
 - [FT Weekend Quiz solutions](99a856cc-bcc0-4e72-b9b6-07d7db00096a.md) · *ft*
 - [FT Weekend Quiz: Jan Murray, atomic number 29 and Odysseus](6342b253-807f-46d0-b76f-e605f7c511e9.md) · *ft*
 - [Britten’s Turn of the Screw gets a vivid, atmospheric staging at the Royal Opera](0346aa2a-cfca-425b-ae55-5ebe3afcb1c0.md) · *ft*
 - [Unlike Donald, I don’t know when to press the button](da3e427e-dc91-4104-827f-ff79288a5bfb.md) · *markets*
+- [Hippos, Maasai and million-dollar homes: a new path for Kenyan rewilding?](ba1b2509-796a-4913-a3a8-b08890c0c2df.md) · *ft*
 - [Oil market chaos will supercharge the electric car shift](f9f58e28-0ce4-4640-8813-0abc31e466c5.md) · *markets*
 - [FT Weekend Magazine Crossword Number 786](144db183-010c-4606-a550-be65140d3a44.md) · *ft*
 - [Business books: what to read this month](b6345848-2257-4f65-bbbb-bb923b306f42.md) · *ft*
@@ -67,7 +77,9 @@
 - [Inflation hits the stomach, again](c5d00bb4-8c3e-4eaa-8bee-59467c84174b.md) · *alphaville*
 - [The case for keeping Starmer](0d9bbdf1-98da-493f-b87e-d692fbdcae3b.md) · *markets*
 - [What is Mark Rutte smoking?](fd35d028-3611-43c3-996b-8a400cb08294.md) · *martin-wolf*
+- [Syrian sectarian violence may amount to war crimes, UN says](5a322e11-6517-40b1-9796-dcf2f03baa0b.md) · *ft*
 - [Stocks and bonds slump in tandem as Iran shock leaves investors ‘nowhere to hide’](9b9b3121-851e-4cf9-bdcf-af8b17ee53c7.md) · *markets*
+- [China retaliates against US trade probes ahead of Xi Jinping-Donald Trump talks](85f65a50-24ff-4a6e-9262-597c5378ac92.md) · *ft*
 - [Asda boss dismisses Rachel Reeves’ petrol profiteering claim as ‘nonsense’](732ceb5a-e489-42a2-81fb-667059e3d56c.md) · *ft*
 - [European jet fuel supplies under threat as Iran war halts flows](4951005c-359a-41c0-b062-8b4b86951c5d.md) · *markets*
 - [BYD profits battered by China’s brutal EV price war](f251bd25-ef1d-41b8-8e4a-a8a0a742750c.md) · *ft*
@@ -87,6 +99,7 @@
 - [When dependence on America becomes a vulnerability](7660b905-3923-489b-a80c-e2f07c0d767b.md) · *ft-view*
 - [Google nears deal to help finance multibillion-dollar data centre leased to Anthropic](af949b0b-3e24-4eaa-9a52-0a841ac1ff22.md) · *technology*
 - [Iran seizes assets of public figure ‘traitors’ over dissent](5206b202-6ddc-4844-bd01-88854e4f7f73.md) · *ft*
+- [Stockpickers: Gamma Communications, Bellway, Kingfisher](2f8dc110-2ef3-47db-b2b2-91638eb202e0.md) · *ft*
 - [The Trump coin and lessons from the Ostrogoths](9f58019f-a83a-448f-89e2-26e54a8b451a.md) · *markets*
 - [Directors’ Deals: Rausing augments his long-standing stake in Ocado](395cf7cb-6eb8-4ca8-aa1c-8482ca1e6027.md) · *ft*
 - [How has the global economy changed since ‘liberation day’?](a2127804-bd1d-47d2-9e5b-8d31a907c8ca.md) · *ft*

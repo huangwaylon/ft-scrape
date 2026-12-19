@@ -1,32 +1,67 @@
 # 2026-05-06
 
-94 articles · [May 2026](../README.md)
+148 articles · [May 2026](../README.md)
 
+- [Letter: Invidious comparisons with the cult of FDR](7f570542-c860-40f3-97b4-8bb2bcff24c4.md) · *ft*
 - [Letter: The 4Ps marketing mix](ca1ec5f8-a57e-4778-af26-05e2d1cd31f5.md) · *ft*
+- [Letter: Europe must not close door to Chinese green tech](6503b6ce-4f64-4f01-bfea-6cb8ebbe989a.md) · *ft*
+- [Letter: Build data centres near the populations they serve](f750501b-9f9f-4395-9351-9dd9d5e5d8cf.md) · *ft*
+- [Letter: Takes one to know one](08467b14-0bbb-4740-8c86-ef963a52c3de.md) · *ft*
+- [Letter: No machine can possibly write such a Brechtian pun](f1089028-cf59-4c6d-ab2f-a9c3ea2989ac.md) · *ft*
 - [Letter: My Moscow student days help me parse this FT piece](ce1863b7-58bc-4336-aa00-6615448a73c7.md) · *ft*
+- [Letter: US defence sales delays — it’s no longer theoretical](363a9b2b-1ec3-409a-839a-96d1fdbcd0ed.md) · *ft*
 - [Letter: A turnaround in the north of England economy](ed866b1b-a8fe-4060-8d6c-d28e18bfab62.md) · *ft*
 - [Iran unleashes new wave of drone and missile strikes across Gulf](5bf3646b-f3c2-4783-ab61-35bc56554ccf.md) · *ft*
+- [Toyota switches on to electric vehicles to counter Chinese threat](5c321fb2-ae4c-46fa-a762-ec0bd0a2f516.md) · *ft*
+- [US pauses ‘Project Freedom’ as Trump seeks way out of Hormuz impasse](5f7ba94e-8a42-4f36-8c4c-19be932c8f66.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](1387ac22-8a48-49ba-871b-ea7ffadfbc10.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](15ac5aa7-b201-47c6-b340-d21a5aaf3306.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](1e1125e2-8861-40d9-baa4-2fc08b57eaf6.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](2289d9e8-da88-43f8-b9a5-14b4d3543552.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](2646f0f6-2054-4fe0-bfab-a7960bd57b35.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](27fb1cee-8a38-4024-a056-4fd77ba3b1e2.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](36ab8773-3a1e-4360-9957-476073f21670.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](3ff0f7f6-1808-46ce-a963-51ce627259c1.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](4123c7fe-f58b-450b-af7f-526a33ab64e5.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](460be1d9-f85a-420e-a44a-763b1170dede.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](48232bbc-6801-416e-a719-cc615bddb239.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](49ff2b63-69b5-453d-92d3-67d949242f2f.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](4f2e0c19-9865-4911-a0a4-0a6b8c713fe4.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](54ea7dc3-b15a-48d3-a013-ce948a0143f3.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](62107e4e-c324-4c15-9825-0484b50b13fd.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](6e199ae6-ea97-44e0-b151-411890baa92f.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](73744f3d-ee19-4299-af0c-a8989ec1ead2.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](770b3a31-04ba-47b2-802b-ff97e279d35a.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](7781bb10-51fd-48b9-b1c2-832695c5823b.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](822c1bad-3ef5-4af8-8dc7-1791a39308c5.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](8448f2dc-6139-4251-af6b-b972269e37a4.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](892efdbe-286a-4dd9-9c40-dc7fcd3a91be.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](8dd8d23a-2c5d-42c5-aedb-bbc1f49fcbea.md) · *markets*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](902cb542-e0bc-4ebf-b0c6-ccccde313e8e.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](9c33073b-b6c0-4a97-8de1-dad064571ec3.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](a2e39952-671f-4f32-9a77-96313ea23bcb.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](d88a4571-027f-48e3-9004-4b329407bee5.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](dd5cd97a-52c8-450e-acc5-154fb56cd4a0.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](e1003662-ad96-4938-ac22-96da0e37f76f.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](e7ee37cf-3635-4e20-bf9b-eea5f52e66e5.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](ec782fa9-395a-47d5-8b55-8e692b8cfd70.md) · *ft*
+- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](f739cdab-6cbd-4b49-b8d2-9f8bc39ffaeb.md) · *ft*
+- [Could the US scrap quarterly reporting?](a164ec5c-b874-45cc-84cf-237b5e9997aa.md) · *ft*
 - [AI Labs: Are Anthropic really the good guys?](beaacb93-3a70-4ae0-a4e0-ae31359702c9.md) · *technology*
 - [Start-ups complain they are helping British military modernise on the cheap](9209a903-d33a-4c6d-9a90-32a3e05cd964.md) · *technology*
 - [‘It’s quite womblike’ — how psychotherapists design their consulting rooms](5bf1ee59-bac7-4e4f-bea9-7a5f207b9f62.md) · *ft*
 - [‘Worst’ still ahead as oil price swings darken global trade outlook](9ad38fc0-24bd-4378-997c-4dc215a9a7fd.md) · *markets*
+- [Netanyahu’s West Bank plan: annexation by law](14f942de-cba9-4cc8-a6fd-983f5635790a.md) · *ft*
 - [HTSI guest editor Celine Song on the beauty of inconvenience](576f7ca3-9568-46d9-aa4f-4b2ed12b4f28.md) · *ft*
 - [Is the EU’s countryside about to change?](276d4527-1196-4a39-ba45-6c3913253c3d.md) · *ft*
 - [Does great art require solitude?](b8a87607-50d6-4602-b786-e7cf1afce365.md) · *ft*
 - [Can Britain’s star tech investor dodge the SaaSpocalypse?](2922cf8c-0324-4abb-a099-f15d91f09d6c.md) · *markets*
 - [Suits and the City revisited — how professionals dress in 2026](ab88a1b7-483d-4c81-b84d-55d8a7f0b2d3.md) · *ft*
+- [Arian Moayed: the Succession villain who wants to do good](ee0b9f75-8aef-40f4-b255-968f9bfec010.md) · *ft*
+- [EU anti-dumping complaints against Chinese chemicals at record high](6822f01a-147a-4b04-a9d6-edeefc25d0d8.md) · *ft*
 - [Republican-led group mounts $8mn midterms push to undo Musk aid cuts](1f0cc492-7096-4594-a4eb-a567856134a7.md) · *ft*
+- [Dousing the DC ‘dumpster fire’: Democrats battle over party’s future](8e1267e2-0a43-4424-aab4-09d93cd26c64.md) · *ft*
+- [‘Independence is not on the ballot’: Plaid Cymru broadens its pitch to Welsh voters](10ce680d-949d-47db-85d8-1f51581d3ce3.md) · *ft*
 - [Why the UAE really left Opec](77f79126-bbf5-4343-90ea-c403c04c5640.md) · *markets*
 - [Fusion start-up backed by Bill Gates plans UK’s first commercial plant](27e27da8-f25d-4b49-b8fb-698c0caeb135.md) · *ft*
 - [Stalin, Putin and the history of poisoned Russian minds](14c7a90c-fd2b-4442-aa6a-f148e7c02de9.md) · *ft*
@@ -34,6 +69,7 @@
 - [Poland’s Jarosław Kaczyński faces revolt in party he built](0442c86c-5daf-41cc-a9af-80f9623ba2f4.md) · *ft*
 - [Santander to remove TSB brand from British high streets after 215 years](f79764ee-a501-4532-a0e2-35bfe9778185.md) · *ft*
 - [US shale oil producers are wise to avoid the temptation of higher prices](a1806d9e-9cf2-4384-8759-170f1bd99649.md) · *markets*
+- [Can Europe develop an alternative to US Tomahawks?](8a5367b0-ed49-4cee-b01b-4b891df8cc91.md) · *ft*
 - [Jeff Bezos shakes up Blue Origin staff incentives ahead of SpaceX IPO](8f8265bb-4305-476a-bce0-64dcbab1bda6.md) · *markets*
 - [Recipe: Asparagus with crab mayonnaise might be the quickest, tastiest lunch of the season](1a6c0f78-857b-4252-867f-1578eca0f822.md) · *ft*
 - [Imbalances are back on the global agenda](72ab51ed-8dcc-46c5-8457-6944d98bf280.md) · *martin-wolf*
@@ -41,42 +77,58 @@
 - [Vodafone’s slow-burn strategy is starting to pay off](86326c67-306c-4ffe-805d-7b7b169ee86b.md) · *lex*
 - [Crypto’s ‘decentralised finance’ sector hit by investor exodus after hacks](eab9406a-823a-49f5-9722-ae7735f0e00c.md) · *markets*
 - [Angela Rayner weighs options as Labour leadership hopes fade](8b319f45-d0b4-4e45-bbfd-8a3f35241ae3.md) · *ft*
+- [Russia pavilion drags Venice Biennale into EU sanctions dispute](a8114c95-4ee4-4a11-bf31-b85ff79ddbab.md) · *ft*
+- [UK supermarkets ask competition watchdog to rein in Aldi and Lidl](7f1d47ad-7083-48a0-b976-f28587193643.md) · *ft*
 - [Transcript: Could the US scrap quarterly reporting?](86423006-b42d-4a19-b4dc-cad0648b52d0.md) · *ft*
 - [Private equity benefits as spending on social care providers jumps 20%](d4898db3-20a2-4d27-b754-e102324c8d74.md) · *markets*
 - [Kravis and Roberts on KKR at 50](f52559cf-0639-4746-8326-78c1b83da2d9.md) · *markets*
 - [Samsung Electronics hits $1tn value on AI euphoria](4239a9e1-854d-4ae1-9792-a4a11d7ae5e8.md) · *equities*
 - [Transcript: AI Labs — Are Anthropic really the good guys?](49a9304b-18af-4249-9b0c-1362f8e79f84.md) · *ft*
+- [Fast-moving indicators are now showing the effects of the Gulf war](1851ca20-e96d-40ab-9b84-8b153d37951a.md) · *ft*
 - [FTAV’s further reading](3c5ac488-9a44-425a-ac42-74ff8eb6ca4c.md) · *alphaville*
+- [Europe’s far-right firewall melts as Socialists topple Romania’s PM](0d5dd64c-8cfe-4ed5-904d-6a0bee3b01f3.md) · *ft*
 - [American healthcare costs drive global imbalances](631ad342-c8ce-46e4-a3fb-d19edbd30b3e.md) · *alphaville*
 - [Gilts and UK local elections: Bad vibes, bad timing](c00c1d7b-0b95-482b-bbd0-f7a476ad175d.md) · *unhedged*
 - [DeepSeek nears $45bn valuation as China’s ‘Big Fund’ leads investment talks](daaf2e0a-4a0d-4d7c-a85b-445480f6b9c7.md) · *technology*
 - [FSB raises alarm over private credit vulnerabilities](4b76eceb-0eb2-4311-93ab-b5ca94b2ed30.md) · *markets*
 - [China calls for Iran war ceasefire and Hormuz to reopen in meeting with top envoy](f932425a-5023-426e-ae89-1521dbbfc07a.md) · *ft*
+- [Lufthansa flags €1.7bn hit from rising jet fuel prices](87f47345-b26b-4118-85f6-fc23e6e7685f.md) · *ft*
 - [Diageo sales boosted as drinks distributors prepare for World Cup](f0c1182f-5b4a-4ff1-8339-5ddeca1e5caf.md) · *ft*
 - [Kingfisher boss to replace Frans Muller at Dutch retailer Ahold](10762d66-d789-4360-b026-e9dc98797a23.md) · *ft*
 - [Transcript: When money went rogue — banking in 19th-century frontier America](8e97870d-c2c7-4255-8bbd-8f4c05fcad9d.md) · *gillian-tett*
 - [Row over Green candidates’ comments lays bare party’s real danger](bb62b86b-a51b-4547-9b81-99aea6bf3e56.md) · *ft*
 - [UK watchdog launches probe of claims management companies](38c98772-f4eb-4e59-a493-605c9815d869.md) · *markets*
+- [North Korea formally drops goal of reuniting with South](7d795bbc-7c8e-46c9-8705-2f06c58eb961.md) · *ft*
 - [The live sellers reinventing sweet shops](5a174e57-98ec-4874-b41f-b5dff001aa21.md) · *technology*
+- [The insane labour of the world’s best canapés](8e240156-4dfd-4207-93ee-4479d5fa6ac3.md) · *ft*
 - [Apollo chief says retail fund mark-ups ‘make no sense’](33dd60c4-aba7-45ec-b25c-92f143a25f3d.md) · *markets*
 - [Disney revenues grow as higher spending offsets parks slowdown](5b8d6c59-2de8-440a-a82c-20a27e580ed5.md) · *ft*
+- [Rheinmetall offers €12bn for Germany’s troubled warship project](8d9ce2fb-a766-4ded-a6b3-33d822a11b2f.md) · *ft*
 - [Uber hit by Middle East conflict despite strong bookings](da045c04-d3e1-48d1-b665-664c1d641e87.md) · *technology*
 - [Hot property: five homes for sale in the Basque country](82abff77-a7d3-4f7a-900e-3507268e903f.md) · *ft*
 - [Amandaland season 2 review — a defiantly daft comedy already comfortable in its own skin](d572b002-9fbd-44f9-b35f-3f8a42599048.md) · *ft*
+- [The artists finally finding fame in their 80s](720f6a83-0040-4763-8fce-da334270d530.md) · *ft*
 - [US hardball tactics can’t sink the push for cleaner shipping](f27f3c01-84df-4def-ab6c-f86c5e254ca2.md) · *markets*
+- [Ex-WHSmith high street business to close up to 150 stores](f9ddb062-dda2-4151-9c37-4486853be2d9.md) · *ft*
+- [Bridge: Trump pulling takes second place to more important play](c5a96752-d459-4cfd-83ce-e81680407611.md) · *ft*
 - [AI ‘losers’ should be compensated through retraining, says ex-cabinet secretary](d1b0671f-2388-4f04-a7e9-ea1d5a9cff31.md) · *technology*
 - [The second world war fixation gets the US into trouble again](50a5b173-f7db-4371-945d-767c93d9809a.md) · *ft*
 - [Why We Think What We Think — the deeper forces that shape our beliefs](82e7c74c-0fdb-475c-94ed-c658914ea4fc.md) · *ft*
 - [CNN’s Christiane Amanpour airs concerns for news channel’s independence under David Ellison](97261309-8f56-4246-ae91-fb9f2b1744b6.md) · *ft*
 - [PayPal, Mastercard and Visa probed over alleged UK antitrust breaches](c84f04db-026f-438e-a7a2-a23a6c8719cd.md) · *markets*
+- [Hungary probes Orbán mogul for financial crimes](dc4507f2-2b53-4d21-9dc8-b3b48312b96f.md) · *ft*
 - [Landlords and second-home buyers squeezed by stamp duty surcharge](4bba6bbe-1915-43f2-adb4-4689b2607a83.md) · *ft*
 - [Morgan Stanley to launch spot crypto trading on E*Trade platform](ce292294-3f04-4ac8-971b-2f45877b8e65.md) · *markets*
+- [CNN founder Ted Turner dies at 87](c22855ad-44be-4e1d-869e-178a27e110db.md) · *ft*
+- [Little Vanities — Sarah Gilmartin’s novel of unravelling friendships](18497568-ecb3-4cee-96c7-04e0d5330905.md) · *ft*
 - [Call my agents: snapshots from the future of work](81282eae-cf7b-4432-98eb-a7bbb34e2991.md) · *technology*
 - [Novo Nordisk gets a second chance at weight-loss supremacy](c28d0548-340d-4a87-a815-edaae7abf064.md) · *lex*
 - [Magic theatre review — David Haig’s play explores the friendship between Houdini and Arthur Conan Doyle](59da670f-1332-44e8-9ce7-4cbb047ce7a9.md) · *ft*
+- [The French guide to not working in May](5de42019-dda2-4c5c-9cab-cf767f4a850a.md) · *ft*
 - [Spain to repatriate 150 passengers from cruise hit by rat-borne virus](cd6f5219-ea97-4913-8109-dcfa41843672.md) · *ft*
 - [Poland probes record number of Russian espionage cases](0e714037-21f3-4e41-a30c-d798b91057ad.md) · *technology*
 - [SpaceX to rent data centre capacity to Anthropic](aa0239b8-0d57-4dc8-8c1a-ed7ac4d689fb.md) · *technology*
+- [Crispin Odey weighs settlement of sexual assault claims by five women](c5249989-a661-49f5-8601-dc7b239a6d53.md) · *ft*
 - [America owes its European allies a defence roadmap](accfaf82-1dae-4493-bc78-72c795172140.md) · *ft-view*
 - [Intertek primed to reject EQT’s latest £10bn takeover bid](1c07eaf9-2438-4bb7-94b8-574200148a9d.md) · *ft*
 - [Greece wins High Court ruling over 2012 sovereign debt restructuring](da93ec2d-ccd7-40ee-ad42-dfd5bbc6e88b.md) · *markets*
@@ -84,6 +136,8 @@
 - [Starmer allies make plea for stability as fears of leadership coup rise](d5f97828-1916-4dcf-84d6-e611b6e22de2.md) · *ft*
 - [Rival airports lose legal challenge over private jets at RAF Northolt](fe666c58-ee48-4c08-a240-f2ba019fead7.md) · *ft*
 - [EU weighs get-out for gas leaks after US and fossil fuel industry pressure](dcaf2082-38ef-4a65-9e9a-bc7a82766ccc.md) · *markets*
+- [Tabloid tale of ‘sex slave’ banker sets Wall Street imaginations aflutter](85e242d5-832d-4f79-a5e5-8d1d1199869f.md) · *ft*
+- [Ted Turner, media mogul, 1938-2026](6a3c2687-8a8a-400a-8c05-7a6749ab9525.md) · *ft*
 - [Starmer urges civil servants to tell ministers the truth](48aa5e7e-9165-461f-900e-1b82cc1670e2.md) · *ft*
 - [Arm projects $2bn in sales of its new AI chip from next year](ea9e025e-2e7f-4610-90a1-8c8beeeebbcf.md) · *technology*
 - [FanDuel owner profits as a market-maker for prediction platforms](1d8d4f48-ab5f-42af-8d82-964a4e75d465.md) · *technology*

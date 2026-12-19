@@ -1,13 +1,16 @@
 # 2026-09-02
 
-33 articles · [September 2026](../README.md)
+41 articles · [September 2026](../README.md)
 
+- [Letter: A replacement for the Thames Barrier is urgent](0c496c0c-e9be-4b5d-aa4e-14ba33390549.md) · *ft*
 - [Shein searches for growth after cut-price IPO](f0f92f44-e779-4d7d-8008-c5d35cac4502.md) · *markets*
 - [1873: The year America ditched silver as money and all hell broke loose](0b5ec726-2df2-4bb3-8b79-f8067bea7788.md) · *gillian-tett*
 - [Russia secretly helping Iran develop supersonic missiles](8812dfb4-8bae-4459-8de5-016d919c43ff.md) · *markets*
 - [National data centre projects are consolidating America’s AI lead](732c05fe-ca63-4048-8784-aebe80b8b1f4.md) · *technology*
 - [Advisory firm Interpath looking for its own US deal](0a019cc6-3ce3-4034-b88f-302a56888095.md) · *markets*
+- [Russia’s ‘Trojan horse’ in Italy tests Giorgia Meloni](1188b86e-b279-4cc7-a890-b4e2ce02cdc2.md) · *ft*
 - [‘All it will take is one screw-up’: AI groups race to limit bioweapon risks](22bfa989-7477-434a-aa53-6fbfe6cd0335.md) · *technology*
+- [Notes on campy clothing (and Dolly Parton)](1101d3c3-8355-4fbf-86b9-1761a56c19c2.md) · *ft*
 - [The wheels are coming off the US world order](c51dec0b-977e-463e-9590-daff0d91a8a6.md) · *martin-wolf*
 - [AI sounds the death knell for audit fee inflation](80d02797-9a54-47e0-8bc3-a7144354da93.md) · *lex*
 - [Back to school: meet PE’s new headmasters](2a2d9bab-7441-446b-8e2e-7463583738c2.md) · *markets*
@@ -24,7 +27,10 @@
 - [Uber to axe 10% of its workforce in biggest cuts since pandemic](5eda86fe-1d2c-4a4e-9563-24a50aa734a4.md) · *technology*
 - [A vital tenet of US equity markets is under threat](38d5c39f-901f-4306-9412-f7e1d7553174.md) · *markets*
 - [Andy Burnham tries to calm bond markets as public spending fears mount](55ea0ee5-d067-4fc0-81cb-82293e9285de.md) · *markets*
+- [Tory attempts to repeal the UK Climate Act are tin-eared](5b8f840e-f47c-452a-a99b-a79044ddf7c7.md) · *ft*
+- [UK mortgage borrowers urged to lock in deals before rates rise](9fa4fcb7-14f0-4461-87aa-4fbdf1fe64f4.md) · *ft*
 - [Students and opposition activists targeted with spyware in Serbia](c9c3a0ef-98d5-4aeb-9d20-e6250d6fcf99.md) · *technology*
+- [Electra/Persona — Cate Blanchett and Nina Hoss are magnificent in an intense exploration of identity](f0e97e40-d9e7-4054-8ae3-0957083f8cb5.md) · *ft*
 - [AI spots cyber gaps faster than financial firms can fix them](c4f84da3-bfc6-49a0-90bd-9a1611864ac4.md) · *markets*
 - [California opines on who profits from wildfires but not on who pays](5040d26d-520c-455f-a1e8-111d011acdb6.md) · *lex*
 - [BP gets the chair it wants rather than the one it needed](b71bfe10-29a0-4213-92a2-22765c44c190.md) · *markets*
@@ -35,3 +41,5 @@
 - [Google spared break-up of online advertising monopoly](75c3179a-5c42-42fd-94e9-6f0c3dfc0c70.md) · *technology*
 - [JPMorgan curbed lending to Jane Street as trading firm muscled into bond market](07e849ac-ea87-4227-81d4-7f18b0d7d473.md) · *markets*
 - [Visualising the Premier League’s incestuous spending in one rubbish chart](f248df96-69e8-4cf2-8404-59a39f0888af.md) · *alphaville*
+- [Struggling Republicans urge Trump to open Maga Inc’s $400mn war chest](8f699fbc-cb01-4846-837c-0d1528a620d0.md) · *ft*
+- [Elliott builds stake in Deutsche Telekom and opposes T-Mobile US merger](16034441-608c-42de-90ff-1a2b7607fc79.md) · *ft*

@@ -1,39 +1,85 @@
 # 2026-06-24
 
-41 articles · [June 2026](../README.md)
+90 articles · [June 2026](../README.md)
 
+- [Correction: Nicholas Klingaman](754ef60b-c5e6-48d9-89b5-328178151cd2.md) · *ft*
 - [Nvidia’s banned AI chips double in price on China’s black market](57fcd3ce-464f-4dc2-8ea2-5712d4972c69.md) · *technology*
+- [Is this teenage girl North Korea’s next dictator?](7c1a4a27-2212-46e1-96d8-92dabe4a087c.md) · *ft*
 - [MSCI delays Indonesia downgrade verdict and frustrates South Korea](e97addaa-6000-427d-b171-c4e27f1b862e.md) · *markets*
+- [Letter: Leverage ratios are a crude tool to reduce banking risk](c9396b45-e116-47ac-88e2-d9e84ad0e0d4.md) · *ft*
+- [Letter: Can a lasting Iran nuclear deal be forged in 60 days?](e03f2034-df75-41f9-a385-e72b56302f8b.md) · *ft*
+- [Letter: BlackRock headlines don’t tell the full story](b7949d81-e801-45ee-8e1c-12ca8798824a.md) · *ft*
+- [Letter: Gutting aid to fund defence won’t make Britain safer](919a3c02-8ecb-46d2-9595-c0442e6c4353.md) · *ft*
+- [Letter: In Italy, Vannacci’s rise is an affront to democracy](d08ee24a-e78a-4c2f-b21d-e2c04ad1b895.md) · *ft*
+- [Letter: Assessing impact of El Niño requires a forward-looking model](a23cb153-196b-4b1e-a26c-ce1306f09673.md) · *ft*
+- [US defence secretary Pete Hegseth forces out top army officer in Europe](b2936511-6549-4a93-9c9f-b6dc3cd165a0.md) · *ft*
 - [The US dollar’s ‘immigrant’ origins](2350bd2a-b9cf-49cf-bf18-919789c3d453.md) · *markets*
 - [Coming soon: Rewiring sport](8a6298f7-9998-4d23-99aa-5e7631671cb2.md) · *technology*
 - [Venezuela faces world’s largest debt restructuring](a95b5a66-de34-437a-8efa-cd3592def3e6.md) · *markets*
+- [US defence groups to meet Donald Trump as missile production struggles](8b573145-da0a-4229-b163-4eb77f024494.md) · *ft*
+- [The new twist on the Roman empire preoccupation? The ‘unswept floor’](72450254-9fa2-46f6-b09d-0385923802ea.md) · *ft*
 - [Private equity’s move into youth sports brings some truths home](e6bef747-c458-4628-bfc1-6d80e4bf9641.md) · *markets*
+- [Time lords: the forever allure of a watch](5f51dd81-146f-4f8e-915c-6d48df4b3971.md) · *ft*
 - [How a $20bn bet paid off for Africa’s richest man](afed164c-9a33-48a4-a9c4-3e47b15dcdf4.md) · *markets*
+- [BT’s pension fund lost £300mn on Thames Water](078d7695-15d4-46b7-94aa-4e0f4ce262ca.md) · *ft*
+- [To cool or not to cool: French politicians draw battle lines over aircon](b9abbdc4-0993-4e7b-bb68-75d02d644ecc.md) · *ft*
+- [Recipe: Butter tarts — Canada’s sticky point of pride](c57f59dd-5881-4575-b7cb-f64b250862c9.md) · *ft*
+- [The decade that made Andy Burnham](9949d99f-a348-4c66-805f-438653384fa6.md) · *ft*
 - [Venezuela to reveal $240bn debt pile in world’s largest restructuring](b7f25ca2-827c-40f9-ab1a-57067d8ec90d.md) · *markets*
 - [Gilt investors shouldn’t think so much about British politics](8aa0b0bf-87b3-4316-bd91-912f04077343.md) · *markets*
 - [The rise and fall of US hegemony](5a9fed66-57fa-4f7b-bce9-f5519bd1d84b.md) · *martin-wolf*
+- [Parents have shouldered VAT on school fees with a groan](ec261146-dd39-4b69-a78e-5636557ff861.md) · *ft*
 - [Qatar says US-Iran hotline essential to stop rogue actors impeding Hormuz reopening](e2d91812-1553-4d9e-a3cf-abe499de70b1.md) · *markets*
 - [Struggling European carmakers have options, none of them good](d6af558d-c6ff-4f1e-a92d-91b46084f405.md) · *lex*
+- [Heatwave shows we are marinating in a crisis of our own making](f059869e-294b-42b7-bf38-fe55b46ad812.md) · *ft*
+- [UK business rejects call to set maximum workplace temperature as heatwave deepens](71c16151-5bed-49c6-aba3-fb75f965efdb.md) · *ft*
+- [Transcript: Venezuela faces world’s largest debt restructuring](181b2112-4848-4553-8e0c-78a1c9b8ded2.md) · *ft*
+- [The scoop on the largest restructuring in history](2da1c22f-a7a1-47d1-ad56-d283ba30bece.md) · *ft*
+- [Transcript: The US dollar’s ‘immigrant’ origins](e8ece6b8-ec3e-4bfc-b675-aab792a2d6b0.md) · *gillian-tett*
 - [FTAV’s further reading](31e652ae-0773-43fc-86c9-ad46505df47c.md) · *alphaville*
 - [SpaceX stumbles](37bf4703-f441-4adf-bd68-9131299c4171.md) · *unhedged*
+- [China’s premier says competitiveness not down to subsidies](ecf29df6-6838-4046-80a6-8cb676cfad91.md) · *ft*
+- [Darren Jones says Burnham understands fiscal rules as he rules out leadership bid](7eb32c5d-6473-439d-8846-6b341fc6775e.md) · *ft*
 - [South Korea stock volatility hits record high amid AI doubts](f17f318c-ec77-433c-be79-fce191bd78d5.md) · *markets*
 - [Tankmaker KNDS kicks off process for listing in Frankfurt and Paris](40ac6d05-a5e6-48d3-ad21-451d0e884cbe.md) · *markets*
+- [Bank of Japan’s summary of opinions shows support for further rate rises](997703be-4d36-4089-9c23-b12c9817d1f8.md) · *ft*
 - [Nationalising Thames Water can be easier than it looks](2789b036-f847-4d79-a1ba-829444a99a7e.md) · *alphaville*
+- [Burnham’s first hire helps win over his doubters](aa5c94cb-038c-4d95-a160-be44130b8483.md) · *ft*
 - [Euro sinks to one-year low as falling oil prices ease pressure on ECB](b241ba6b-3025-4821-a90c-97bdaccb8fcb.md) · *markets*
+- [England’s lack of imagination against Ghana brings back bad memories](da3a7187-c0ea-42e6-8b33-90d6c65ba086.md) · *ft*
 - [Hyundai workers in South Korea vote to strike over fears of robots replacing them](e5f2892a-d3b1-4779-88db-8d3b034b078a.md) · *technology*
 - [SK Hynix bets on AI demand with bumper $29bn US listing](3f052dba-78a4-43bb-af45-9af2f3441fd5.md) · *technology*
 - [The Indian entrepreneur who will lead WhatsApp](442bdba8-6f7e-4ddf-a99b-a8ba102d247f.md) · *markets*
+- [Hollywood says: show your collar](270b579c-4c4f-4bea-8b49-a29c786f6099.md) · *ft*
+- [Systemic maternity failures led to hundreds of deaths and injuries, review finds](0975e178-aed7-41e2-bd5f-5ca635330aa0.md) · *ft*
+- [Britain’s grid operator called for more electricity as temperatures soar](e06a95bb-f592-4abe-a58e-e314075b9db9.md) · *ft*
+- [What happened to Keir Starmer’s ‘clean energy superpower’ plan?](e1ba17a6-ed9a-4e71-ad12-7266220f46e6.md) · *ft*
+- [Did you know about the other Chelsea flower show?](62a274ed-2fdd-4597-b8ba-7db0eb61c676.md) · *ft*
 - [How AI is transforming natural disaster prediction](347a6679-8301-4f89-8b5a-dffc54c7ea27.md) · *technology*
 - [How to power data centres](99ce2860-42ce-4396-8d76-68dee3ac1c9b.md) · *technology*
 - [China detains two Japanese nationals over alleged rare earth smuggling](8ee73655-7386-4ee9-9b2f-fca3de7fefed.md) · *markets*
+- [Andy Burnham looks to move part of Number 10 operations to Manchester](f3044cb3-081b-49e3-a79a-dbff0a4e7163.md) · *ft*
 - [The CME’s lawsuit against the CFTC is worth reading](b7a788de-0f31-4b31-992b-45ddf92ccdcb.md) · *alphaville*
+- [Beth Orton album review — comedown queen of the ’90s explores new terrain on The Ground Above](8f43455c-eacc-4e0a-8b9f-89fc48e1989a.md) · *ft*
+- [Nato chief reveals Italy allowed US planes to use bases in Iran war](f5e28723-da78-4822-848b-22d11259a349.md) · *ft*
 - [UK banks defeat watchdog in legal battle over historic loan complaints](538b146f-b095-46f8-836d-c68f053fe31b.md) · *markets*
+- [Putin’s system is in a state of slow implosion](93d36f56-d950-46ea-a20c-02cdb1a2e672.md) · *ft*
+- [Zohran Mamdani-backed candidates sweep New York primaries](c2ae8dcf-ac18-4683-a206-707024514649.md) · *ft*
+- [Crimea’s big cities in total blackout after Ukrainian drone strikes](7107a1c1-8025-4237-947f-40fa39c9d2fe.md) · *ft*
+- [Rheinmetall shares plunge after Germany scraps warship project](dc29d151-20f1-4179-947b-4843f5d5d81b.md) · *ft*
+- [Train in fatal UK crash passed red signal, investigators say](04d263e6-65ac-4414-a17b-771571704b0f.md) · *ft*
 - [Donald Trump scraps signing of US housing affordability bill](771adcdd-03e9-4c59-9bf1-49b3a52cc2bd.md) · *markets*
+- [Why America’s 1776 Declaration of Independence is still contested today](67549d42-5dc0-4e28-9ae7-77657f107504.md) · *ft*
+- [Exhibition — the uneasy boundary between art, identity and class](1aa92f04-382d-423c-8cac-5c716fbab765.md) · *ft*
+- [Can playing video games unearth your next CEO?](3c63469f-1515-420c-af01-c17558539771.md) · *ft*
 - [Everything is AI](4a76d755-d269-4f06-b5a8-9440407a5c50.md) · *alphaville*
+- [Credible deterrence requires a new Nato bank](cef7b1a9-1ccc-40bd-9e87-cca118a528a3.md) · *ft*
 - [Latin America’s shallow shift to the right](3c722cad-b091-442d-bb86-b797aebbfca2.md) · *ft-view*
 - [Prosus leads €480mn investment in French health tech start-up Alan](a19f5112-2434-4c2b-b1b4-b38cc6f6aa14.md) · *technology*
+- [Autocrat’s daughter Keiko Fujimori on track to win Peru election](ca4adbca-99f6-410c-837a-03b3c70b11d2.md) · *ft*
 - [UK takeover targets are right to set the bar high](53a64d7e-bb3b-4ec3-bce4-3cd4d61ac9fc.md) · *lex*
 - [UK regulator drops probe into ‘Essex Boys’ traders after they offer to pay £1mn to charity](dcf84bd0-119b-4090-ab19-2f12790e104d.md) · *markets*
+- [UAE billionaire’s son revealed as buyer of £190mn London mansion](6d084723-4938-44be-970e-77358d86e96b.md) · *ft*
 - [Predictions market Kalshi in talks to raise funds at $40bn valuation](b6ef5e8a-4288-4223-a017-c97b89cac2fa.md) · *technology*
 - [Bitcoin hits 20-month low as market sentiment sours](41d1da8f-e1a8-4953-9d89-a8caa84cd26c.md) · *markets*
 - [US banks would lose $700bn in economic crash, Fed stress tests find](7f33dfda-bc49-4645-8e71-422ba7cc4d17.md) · *markets*
@@ -42,4 +88,7 @@
 - [Bain Capital to buy majority stake in VW’s marine engine unit in €7.4bn deal](b6e139a2-b499-4958-81ad-5eb0a04571dd.md) · *markets*
 - [Qualcomm reveals Meta as first Big Tech customer for data centre chips](e9c2ef9c-856c-48cf-a47e-48a807519a2b.md) · *technology*
 - [Anthropic accuses Alibaba of obtaining illicit access to Claude](8496c940-fdc7-4554-bc8d-7bcc93e7d75c.md) · *technology*
+- [FirstFT: Oil price returns to prewar level](6bfebe7a-33a6-4836-87d1-5e103ff577f3.md) · *ft*
+- [White House seeks $88bn from Congress as Donald Trump clashes with Republicans](79af99ab-3d87-4b21-911d-021fb8aadd41.md) · *ft*
+- [Higher tax and lower earnings erode financial return for UK graduates](1c07ab32-e19a-47fb-a35d-dd4e2a8a3af0.md) · *ft*
 - [What Ambani’s deep-tech ambitions reveal about India’s AI limits](372949b5-a6e9-4867-a157-426e4940b8f9.md) · *technology*

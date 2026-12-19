@@ -1,30 +1,81 @@
 # 2026-07-07
 
-26 articles · [July 2026](../README.md)
+77 articles · [July 2026](../README.md)
 
+- [Call for entries: High-growth companies Asia-Pacific 2027](e27443f7-4cc9-4c06-a22a-b239896c2b7c.md) · *ft*
+- [England go on to next round in World Cup following late-night defeat of Mexico](aca5e4c9-9b33-481d-8dac-81a8075d945e.md) · *ft*
+- [Correction: £24.3bn](3ed0cc74-4a94-4028-8bb2-efdd234f0b72.md) · *ft*
+- [Correction: Saks’ net debt](bec1ae25-2302-4c03-8b16-1549bc0dc9bf.md) · *ft*
+- [Letter: A permanent home for long-term growth](61476288-dfe9-49b4-a9c7-2dc150c735aa.md) · *ft*
+- [Modi government faces backlash over petrol-blending](61dede4b-23da-44fe-a480-b3d047a212fc.md) · *ft*
 - [The Big Four’s problems Down Under](5329dfac-62c0-4702-ac6f-59cc219aebdf.md) · *markets*
 - [How to manage the next emerging markets capital flows boom](4354655f-460a-45c3-83d4-63dbb2c4b191.md) · *markets*
+- [Thames Water creditors willing to bid for utility even if it is nationalised](9d6c045e-048e-4ff0-adb4-c0d87afb8fb0.md) · *ft*
+- [German business leaders warn Merz more is needed to prevent ‘lost decade’](92ca68d2-f0d7-45ab-9811-437ee45e8d5d.md) · *ft*
 - [Greek shipping companies made almost $4bn carrying Russian oil in past three years](d8518934-3618-43dc-af91-63a948c9bae3.md) · *markets*
+- [Three cases that show devolution is no panacea for the UK](66c5fd81-24cb-4a3d-b8a7-40dc7c4f1055.md) · *ft*
+- [How Europe would fight without America](ffd323d9-8a8c-4b67-ae0d-208c8f994ece.md) · *ft*
+- [How Istanbul’s smaller museums tell its bigger story](c8e4f0ef-5044-4f52-ac37-5797ba41670b.md) · *ft*
+- [Should you put a bath in the bedroom?](d1ab1d59-a077-4339-b880-a45e7550fdd5.md) · *ft*
 - [HSBC pulls back from riskier private credit lending](08a93f45-24fe-4ea3-9b1e-ecfb68ee309d.md) · *markets*
+- [Trucks cannot replace Strait of Hormuz shipping, says top freight forwarder](da498c3b-2d0b-4381-bfce-480c48903a2d.md) · *ft*
 - [Roadside rescuers may still bump up against a driverless future](0f13c84f-915c-4abf-9b7b-6f8a97b960ec.md) · *markets*
+- [London’s Tube nears a decade without new air-conditioned trains](cdd5a91b-72f2-457b-ac18-6ca092dde1fd.md) · *ft*
 - [Growing UK pension surpluses fuel debate over what to do with excess funds](e7b9bc92-671e-45a9-a2f1-e156707d1432.md) · *markets*
+- [EU to delay pre-authorised travel system after border chaos](de332c29-8270-44d8-b535-aabc42692f03.md) · *ft*
 - [How to stop AI becoming the enemy of younger workers](0b67e331-4ff0-4af6-85b7-0d7d6710d603.md) · *technology*
+- [The Rolling Stones: Foreign Tongues review — a cheering vision of agelessness](2a3df79d-48b1-4a08-a10a-2ded80060e59.md) · *ft*
+- [Andy Burnham rules out splitting Treasury to avoid disruption](61c0fd1d-ec9e-407a-bc0f-a1400b1db4da.md) · *ft*
+- [Transcript: The Big Four’s problems Down Under](97885dc0-d09f-450c-97ac-bba37f89448d.md) · *ft*
 - [Masa Son’s greatest gamble](5e411ac1-3759-4ef4-be7a-4c61adeb815c.md) · *technology*
 - [UAE’s Adnoc strikes $1bn deal for Shell’s South African fuels business](c9774e9d-27c4-4a75-93ab-f8c99d0c4a51.md) · *markets*
 - [The death of secular stagnation](b1d634f8-1fb3-4bd2-8842-18ffbf527128.md) · *alphaville*
+- [Nato opens its cheque books in bid to keep Trump engaged](20f75130-99d6-443e-a2bd-99323b1de289.md) · *ft*
 - [China gives its investors more access to bonds in Hong Kong](cab6c916-1127-4254-a68e-62d66bb37e85.md) · *markets*
 - [K-pop, markets edition](d360827d-24d4-4b13-a37a-f38ac2c6e168.md) · *unhedged*
 - [Google and XTX back German fusion start-up as nuclear bets proliferate](3b1665f4-9a48-4ec1-a0bc-528c528db96e.md) · *technology*
 - [FTAV’s further reading](ddbd8572-9e36-44d8-b10e-b688c8891b1e.md) · *alphaville*
 - [US revokes waiver allowing Iranian oil sales after tanker strikes in Strait of Hormuz](0a1c6329-2be0-4d7a-b7ab-82f81511bde2.md) · *markets*
+- [Explosions shake Damascus as France’s Emmanuel Macron visits](254d8a92-03ae-4ce6-9ede-b8b6fff3d569.md) · *ft*
 - [Top banking watchdogs issue stark warning over AI-driven cyber attacks](304cdbb9-c161-4e40-af4d-6df1d2ff5363.md) · *markets*
 - [SpaceX wins bullish recommendations from Wall Street banks](ea0a1a37-75a0-4658-93c1-d58bccaacf2b.md) · *equities*
 - [Bank of England plans to ease capital rule for UK lenders](5a335f32-e123-4239-934d-bacd876a03d5.md) · *markets*
+- [Ai Weiwei — what do we do with bad art by good people?](e810e83f-8bbd-45df-baaf-7e11d8fe83f9.md) · *ft*
+- [Advantage, Wall Street? Why finance firms seek sports stars for advice](cf890e36-0001-4c43-b50f-b1e4f5630565.md) · *ft*
 - [Dissecting the death of overnight drift](ff2ad30b-d797-4cfe-9526-0777ae4560ee.md) · *alphaville*
+- [Energy transition or energy addition? What the latest data shows](25294713-6ff6-4e67-b81c-2fc90fe9f486.md) · *ft*
 - [London IPO candidate CFC hires ex-Direct Line chief Adam Winslow as new boss](ba838cfb-aa4b-4186-a6e5-4506b56134fb.md) · *markets*
+- [How to Get Filthy Rich review — Gary Stevenson’s lively documentary fails to persuade](f700f53e-df43-4f9e-a169-9a1d10bfba07.md) · *ft*
+- [What markets, Mervyn and Maradona tell us about Fedspeak](8f35ac3c-f08a-4072-8b34-143f9aac67d6.md) · *ft*
 - [The space bit of SpaceX is worth $8 a share, says Morgan Stanley](09a62ed4-16af-433c-adb7-c877d1975388.md) · *alphaville*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](1ae3fb86-7588-436d-bb4c-29ff6ecb97e1.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](1d378044-23dc-4655-95a6-7c73a5bc2cb6.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](1e230aee-8ea8-478e-8200-1880348918b4.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](3dc26aeb-80d1-4fcf-9f8c-c0e6bacce3da.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](5f11f64f-f33e-4e7f-a030-46a30174ca7e.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](6667306d-428a-4c0c-a46f-6b675776ae40.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](8a03fb91-fe9e-4db1-9d2b-ddc871940280.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](9878ad87-bc64-49d5-a1d8-b9d34db826a8.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](cd7c2759-c7d5-42ae-9753-4daefe874cc9.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](d59e5e05-4cd8-4e33-8d5f-dfad11587bed.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](e4b75152-dd0a-4d24-9c28-0b6d82ee3f27.md) · *ft*
+- [Farage by-election move as it happened: Reform UK leader quits as MP](ff551235-9cdc-4de4-9455-fddcbc38871a.md) · *ft*
+- [Rise of non-compete clauses blamed for harming productivity](32800bf7-0eb8-4449-9e93-49bbe3a068e1.md) · *ft*
+- [Monaco bombing suspect shot dead in Kyiv](7aa116ab-44c2-4c1f-aa4e-6c91b064e237.md) · *ft*
+- [Donald Trump’s intervention hangs over World Cup as US crashes out](b5149c78-df48-4d86-a224-34c465c34dca.md) · *ft*
+- [Terry Smith accuses Unilever of misleading him over $66bn food deal](00072e7d-3ab5-47a5-903f-928c27667256.md) · *ft*
+- [South Africa suspends funds for Johannesburg over ‘wasteful’ spending](307c25fd-1c46-44b9-a629-7068ee77d6de.md) · *ft*
+- [Still in a Dream — a fun and messy account of music journalism in the ’80s and ’90s](04b5cde0-f1ff-406b-8421-d2bb6ffbabbd.md) · *ft*
 - [Hertz gets a helping hand from an unlikely source: short sellers](2e7d64f0-76cf-4cc2-a407-08b1b862d9dd.md) · *lex*
+- [Disney accuses US media regulator of trying ‘to sit in the editor’s chair’](3b9be38f-0968-40f8-bb2c-a5ae2cc81cb4.md) · *ft*
 - [How AI is changing the world of retail investment](e6a5f9f2-e8b4-486b-b601-77f6f2ff6554.md) · *markets*
+- [High-spending online gamblers will face financial checks in UK](b950aa5e-a0e7-48ec-84d4-94edc5fd6f76.md) · *ft*
+- [Saudi Arabia blocking payments to UAE accounts, businesses say](07d5de48-468d-4ba9-ab82-dcfeef5f0dae.md) · *ft*
+- [Aberdeen-backed internet provider seeks buyer after steep losses](6fe29d89-3784-4d48-a1e6-6133c44327e9.md) · *ft*
 - [Meta releases first image model since Mark Zuckerberg’s AI overhaul](389f9102-fb5d-471a-bc50-9c591b7f7994.md) · *technology*
+- [Rachel Reeves calls for rival international defence schemes to merge](fe160ac5-3ef8-423f-b758-b43ff6096c43.md) · *ft*
+- [Transcript: Nigel Farage tries to ‘take back control’](fef2c72e-32fe-4c4f-ba7a-955293d422f5.md) · *ft*
 - [Software stocks got crushed. Did they have it coming?](0a9569c7-025a-47f2-9d45-34d185f4fc73.md) · *markets*
+- [IMF names Silvana Tenreyro as its next chief economist](41d1c09c-a2d1-41f4-82f3-f2a402f91dec.md) · *ft*
+- [‘Nigel can fix it’ — what Clacton voters think of Farage’s gambit](80502ba6-49d8-4428-ab76-7b81ab96e512.md) · *ft*
 - [US and Iran trade strikes after attacks on tankers](c7dac217-4a77-4640-9aa4-17ae7b0d5c0c.md) · *markets*

@@ -1,16 +1,20 @@
 # 2026-08-14
 
-29 articles · [August 2026](../README.md)
+37 articles · [August 2026](../README.md)
 
 - [BP joins Big Oil return to post-Maduro Venezuela](7a9808c3-0d3f-4c85-a8d8-1156e4a6230e.md) · *markets*
 - [Donald Trump launches tariffs targeting Chinese drone technology](5ca83d6d-2c13-4d5e-b564-881f89189b3e.md) · *technology*
+- [Letter: Stolen art repatriation: the diplomatic and moral case](aaa20d0f-d449-471c-8ade-0504beff7b1f.md) · *ft*
 - [AI frenzy drives Chinese tech valuations to multiples of US peers](094f578b-517a-4d05-a9f1-1cc1f2e56c44.md) · *markets*
 - [Why the ‘dirt cheap’ yen is proving hard to fix](279e0a0f-d58a-4690-99d7-d9fe6aec1066.md) · *markets*
 - [Hyperscaler AI borrowing binge shakes up foreign credit markets](ff2742b0-2c71-471c-b725-fea8f8021f62.md) · *markets*
+- [From "Trumponomics": Can the US Actually Tax Billionaires?](48bdf289-d9e2-4332-8401-ef2b61accb97.md) · *ft*
 - [‘Enablers’ are the AI sweet spot for investors](7b480e56-6646-48b5-871f-76639255da41.md) · *markets*
 - [Fortunes from AI revive effective altruism after Sam Bankman-Fried turmoil](938b4b82-06d2-4b92-a807-38d935d7d5c5.md) · *technology*
 - [US investment giant T Rowe says it will take years to stem outflows](d0cf28db-bc8d-4fc1-85b6-7b59ab67a451.md) · *markets*
 - [The Treasury market’s toxic codependency](e3cd352e-5202-4748-952f-ed623ccdc774.md) · *alphaville*
+- [How to cycle from Alaska to Argentina](3327a212-0c01-41f2-a2a0-6a77dbb332a1.md) · *ft*
+- [Feminism for a World on Fire by Natasha Walter — the call for a global, grassroots movement](3adc3fb8-725f-49f6-af6c-3081c223b422.md) · *ft*
 - [OpenAI and Anthropic in price war as Chinese AI rivals gain ground](32a70a3c-7d28-40b4-808e-36edb58c7d01.md) · *technology*
 - [Farage aide Cottrell had secret Polymarket account that placed bets on Trump victory](4fccf8b5-5e32-4322-9435-d996a0273dff.md) · *markets*
 - [Banks’ private credit disclosures highlight value of sunlight](d4dbc028-08ac-4e49-a04d-79396f872758.md) · *lex*
@@ -20,14 +24,18 @@
 - [FTAV’s further reading](7b1117a2-ffea-4754-9da8-342db07fe963.md) · *alphaville*
 - [Karthik Sankaran on the case for yen intervention](8278a799-8289-47c3-8d53-72de93ededdc.md) · *unhedged*
 - [Indonesia’s Prabowo Subianto retreats on commodities reform amid market pressure](c061415a-791d-42e5-9907-736563c7f938.md) · *markets*
+- [The brand-new country house. Chic or eek?](077b2631-06c8-4264-93fb-8eae7ef18aa6.md) · *ft*
+- [Is Andy Burnham the new Money Saving Expert?](74ab7668-719b-439a-b6c8-c215e520eb2c.md) · *ft*
 - [FTAV’s Friday charts quiz](7f886b9c-c2f4-4561-96a3-9fe2736122c5.md) · *alphaville*
 - [Everyone but me is getting excited about European equities](63ac111b-c841-4134-9751-f7cc419ae5c5.md) · *markets*
 - [All aboard the wind power rollercoaster](37855917-cf5b-42a9-ad73-f8428a50c0b4.md) · *markets*
+- [Bird remains found in engine of Ryanair window blowout plane](90fab751-5a8c-4d6c-97a9-5d725e50cc74.md) · *ft*
 - [Why Homer will outlast us all](2a2a8eed-3986-42b5-acde-230dcdffaf25.md) · *ft-view*
 - [Jane Street has paid up large to avoid its numbers leaking out](28a51284-98cc-4767-a306-0540d265687f.md) · *alphaville*
 - [Investors pile back into US stocks as bullishness returns to Wall Street](d4897d94-0d69-445a-9466-5150840c801e.md) · *markets*
 - [Top French court blocks social media ban for children](7cd266e7-8278-4e26-945d-d7412afa9152.md) · *technology*
 - [Activists are giving British M&A targets a helpful shove](71f95452-4493-4795-bfe2-26d0c89b2a93.md) · *lex*
 - [Bezos-backed group strikes deal for stake in Liverpool FC](98cd55c6-8692-47f0-882a-f81de2351130.md) · *markets*
+- [Claudia Sheinbaum slams US for revoking visa of former Mexican president’s son](2066e73b-be66-4df0-822a-b694d8f66535.md) · *ft*
 - [US regulator grants banking licence to Trump family crypto venture](ace83fb4-a0cd-405a-a2c6-f6499a83e983.md) · *markets*
 - [Nvidia discloses $21bn stake in SpaceX](6f66a76d-0b2d-4301-886c-87ecc046731b.md) · *technology*

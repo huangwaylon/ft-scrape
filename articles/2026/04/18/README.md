@@ -1,35 +1,57 @@
 # 2026-04-18
 
-31 articles · [April 2026](../README.md)
+53 articles · [April 2026](../README.md)
 
 - [Bonus: A US shale pioneer on the Middle East war](3209c42d-ca07-4475-801b-eeb864f49a0e.md) · *markets*
+- [Yeehaw! Dozie Kanu’s cowboy furniture for Knoll](3f4b8d5c-9c79-4d59-be0b-07b587932861.md) · *ft*
 - [Could 2018 champagne be the best vintage yet?](60e4a9b6-1330-45df-8496-9c75ab0478f6.md) · *ft*
+- [Estate agent listings are a great subject for conceptual art](81c8e978-277b-4e4b-a52c-3f0dad40be51.md) · *ft*
+- [HTSI editor’s letter: from here to matrimony](bff6bdd1-e7a7-4d65-8248-2970a2d9aa18.md) · *ft*
+- [How to get hitched in style: the HTSI wedding guide 2026](2320bbef-28fc-4a15-9428-f95f934a5912.md) · *ft*
 - [Turkey promotes ‘Middle Corridor’ as Strait of Hormuz alternative](a1ea2038-b4d7-4d94-bd02-bfb65d730f45.md) · *markets*
+- [A design insider’s guide to Budapest](5aa81f20-e4a6-41c2-a108-36e930f3c7f2.md) · *ft*
 - [The time is ripe for the trippy, kaleidoscopic joy of the auricula](1e3bebc4-81b1-45da-8c8b-61f6dab9f1ed.md) · *ft*
+- [A trainspotter’s dream: our own station on England’s most scenic railway](999edf24-3737-44ba-8ecb-57baa6493a27.md) · *ft*
+- [How Chelsea’s private equity revolution ran into trouble](a0000565-1a11-4d12-901a-2ba921be7b57.md) · *ft*
+- [Actor Tahar Rahim: ‘I didn’t want to become someone I wouldn’t like’](bbdd393e-5d8a-428d-956d-040296bf7e93.md) · *ft*
+- [South Africa’s new opposition leader on how to beat the ANC](5934c21a-90e8-45ea-90c4-b2b6f7909f46.md) · *ft*
 - [When keeping it in cash is the dangerous option](f500b8d5-9a9d-4d0a-86db-e91b345b1f4d.md) · *markets*
+- [Cometa, Fitzrovia: Mexican delights, and some of London’s best fried chicken — restaurant review](52fa829f-e8fc-4e9f-aaf1-ea34fc0f733b.md) · *ft*
 - [Launderettes may be coming back into financial fashion](7c3113f0-fec3-42b5-8595-4d74e2abc56c.md) · *lex*
+- [Lander 23 — you don’t watch Punchdrunk’s latest show, you play it](e59ab5f9-cb5d-4498-85fd-e98386fa4ef0.md) · *ft*
+- [Michelangelo and Rodin at the Louvre — an erudite conversation across the centuries](0780762c-273f-4e4c-afd6-a30f930967de.md) · *ft*
 - [Nancy Holt’s desert masterpiece brings a neglected land artist back into view](2fd219a9-913e-47ce-a0c3-e9c8e3a9abef.md) · *ft*
 - [The soul of the great Milanese apartment](e6a2bca9-be5d-417e-94c5-b46f4e0302c1.md) · *ft*
+- [The FT Magazine design special](59619c8c-19c1-4ac3-a621-63c8117a18cb.md) · *ft*
 - [The coming global food crisis](36343e24-b06f-434d-a7e5-6046e7bcf3df.md) · *markets*
 - [Sitting comfortably? The portrait is making a comeback](e2d34437-2847-4f51-aa51-467e0f08888b.md) · *ft*
+- [The trials that quietly changed our lives](9b8eebc6-ed76-41cf-bc46-a1ef84613218.md) · *ft*
 - [Airbnb adds hotels to its platform in bid to boost growth](d0dff36f-fa29-4a88-93d0-e7be0a58eba9.md) · *technology*
 - [What’s hot at Design’s Big Week](a4894bdd-be7b-49d3-8a1c-e67a2eae5dc7.md) · *ft*
 - [Jancis Robinson’s A-Z of 21st century wine — part two](e7f47a7a-2398-42fd-b400-83f517126799.md) · *ft*
 - [The Halo trade: a fad or the future?](ac8f757f-a64e-4314-8bba-db124432844c.md) · *equities*
 - [Can we make robots that eat other robots?](9193ef93-d5b9-4270-b743-e7bb174bb811.md) · *technology*
+- [Towards a maker manifesto](2bdc568f-b709-46f5-b3f0-16d838f7ffbf.md) · *ft*
 - [The declining appeal of the Hong Kong expat](b1f029f7-c4d5-445e-9fad-3158528a711f.md) · *markets*
 - [Three-quarters of UK sole traders and landlords miss digital tax launch](440dd866-afcd-4fe3-bede-f5084af9de2f.md) · *ft*
 - [Investors pile into Hungarian assets in bet on closer EU ties](50c94642-d8cc-42fb-a257-5e7e72716c6e.md) · *markets*
+- [Defence dithering is harming the UK](6e34837b-385f-477e-ac98-8781fe8fc1d4.md) · *ft*
 - [The return of Londonophobia](ba3b3ed8-4f6f-486e-aa8c-fbec8a87ffd6.md) · *ft*
+- [Asha Bhosle, Bollywood singer, 1933-2026](e163d617-bbe8-4086-8ea0-a3a9d2ae05b6.md) · *ft*
+- [Pope Leo XIV: the pontiff at war with the White House](8997f6b2-99b8-41db-b22e-67898ef87c25.md) · *ft*
+- [The key trends of Watches and Wonders 2026](947c683c-69a4-4efe-b664-4518a0758266.md) · *ft*
 - [London’s riverside properties tell conflicting stories about UK market](13d6ad20-f0b1-4e23-9c45-7c493592b45c.md) · *lex*
+- [Boom in UK ‘staycations’ as war puts holidaymakers off overseas travel](bb3a8410-bc2b-4f62-86c1-0fefc181f164.md) · *ft*
 - [Why higher pay hasn’t made young adults feel richer](b61f60a3-d4d7-46d9-aa6f-dd78dffe71f5.md) · *ft*
 - [Transcript: Bonus — A US shale pioneer on the Middle East war](333765b8-a1d1-4859-b870-6c9b525f84e0.md) · *ft*
 - [Is the Saudi sports boom over?](600e2baa-fbf1-4ed5-94c3-d2d3a6ae629f.md) · *ft*
 - [Can Trump finally make a nuclear deal with Iran?](7a06181a-310f-4ccb-98e8-3e5c920141d4.md) · *ft*
 - [Chart of the Week: Are Treasuries losing their haven status?](2101b62c-e37f-42ab-a08d-242c9ed4d382.md) · *unhedged*
+- [Iran claims ‘strict control’ of Strait of Hormuz and says it will not be fully reopened](b45b0ebe-7f8c-40f3-a804-303aba404e22.md) · *ft*
 - [New kind of boom for US oil patch: Wall Street securitisation](5449419d-aa3f-4ca7-99a7-9215dc80d401.md) · *markets*
 - [Trump family’s World Liberty crypto venture faces investor backlash](ac47ca32-e526-4a5a-bb30-5b3efebe8e0d.md) · *markets*
 - [Anthropic’s Mythos AI model tests limits of global cyber defences](b9e79c53-9f14-4b7a-b250-d7a230ca8433.md) · *technology*
 - [Burnham allies identify fresh path back to Westminster](2310ab87-db53-4293-9f34-8b3a5331911e.md) · *ft*
 - [Directors’ Deals: Departing Trainline boss increases stake](ac39715e-34d0-4b34-a4b6-b964db72fd8d.md) · *ft*
 - [School IB economics: Beijing urged to let renminbi strengthen](9ebd58e2-6fb6-4818-92a8-f6b72bdcd60b.md) · *ft*
+- [Sunday Number 141: Numbers Puzzle](d496f11a-df2e-4b38-9e7f-ee90ae0cdd5f.md) · *ft*

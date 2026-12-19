@@ -1,27 +1,38 @@
 # 2026-03-30
 
-109 articles · [March 2026](../README.md)
+138 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,331](bbf1fcf3-26b1-4e17-b360-9e34d510cef5.md) · *ft*
 - [Pro-AI group to spend $100mn on US midterm elections as backlash grows](6a3f1938-759d-4ae4-924e-6a0feac14e24.md) · *technology*
+- [Letter: I dread to think what man could do with fusion energy](d26b4c51-523c-4768-8269-b338bdc795c1.md) · *ft*
 - [Letter: Tokenised stocks, a solution in search of a problem?](15b6dcdc-c7f7-46f5-ba1b-faa45416a7c3.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](03bb1271-23e5-4116-85b0-f955c8b97106.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](04111f8f-2020-4d51-9994-191fde325e20.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](0ae08b55-b377-4bf5-b51f-215c91bdaec1.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](10534973-d56f-4b69-a5ad-813f9dc0ffb8.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](126cb858-f49c-451d-8119-083f81e0ae01.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](1338cbe9-5f75-4a3d-a59b-a6a91ebd3d22.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](138604eb-a8c5-42ef-b3c2-23a8329ba463.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](237d9f81-df83-4e7f-bf0f-4e3a2bd6ea68.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](26d40c1b-b733-4b0d-9963-78a1eb9f87a1.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](2baec88e-46ff-4a12-b464-431b6dfe9f58.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](342585d8-4cf7-42ae-a82b-3b6e41aa7b03.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](3446c0aa-16ef-4f41-88fc-90e9624cd3e8.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](3b810003-43e7-462e-af00-cf21bf339aba.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](3dd6da80-aabf-484c-b336-765bcde435e7.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](3e784dfe-713e-496d-8550-1b21d11e70df.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](436a7ece-7674-4b7e-9a44-79bc3c56046a.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](43fc8e21-d893-409c-a34b-9b3d77596b1e.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](4441022a-172a-4fbf-807d-287b53415c82.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](4500a3d4-886d-41ef-a0d1-c6f4a69cbadc.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](481bab59-5686-4235-b5b2-26208f5c8688.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](4d98e0b5-1732-4c64-9211-3390803befa3.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](59458d6d-ff41-4d0b-bb87-b9d3a7849ac7.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](60848aba-d2c0-4d04-aa44-0e9a04d5ae5f.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](65bed1ce-1a41-4799-8f11-e466ab7ee2e4.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](6a4147ad-0046-444a-a2a6-6fad8ed88cff.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](6e76fc33-cc78-4c7b-99e5-2a21a36abb2e.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](767d1cc9-5376-4783-a059-dde00512336a.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](7d32f70c-8f68-4a92-b03f-0e2c30965a05.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](7df7a021-816d-4f0f-a08c-6efe72bc8656.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](83ed886f-69a8-4ff6-9be5-141d14869e4a.md) · *ft*
@@ -33,10 +44,15 @@
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](985f2b45-49a9-439a-bdc9-d6fc24b666a1.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](9b07fe29-acb0-4fd9-8210-10e87d8429d8.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](a8ef8a29-e6fb-48d9-9204-53f872c707af.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](a99c3a1e-9ae7-4a09-843e-054869395844.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](af328c15-8950-4b81-b948-8f8ad5b29cf0.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](b61ad1ef-90ee-4582-bd6b-9c7a163faea0.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](be3db153-8e81-4d06-9112-0c73e856110f.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](bf91e059-38d3-4c45-853c-d76261e3cf1f.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](c0bf537c-fa9d-4ba3-bd4f-a672f6595f37.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](c37e0c3c-a3d3-4631-9606-be26387e3e9d.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](d7dfd09a-b569-4903-9e4e-0613c4d6ddeb.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](da446fff-8e38-4ee7-9982-2d146b6e7c0b.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](db87c47b-4e2d-44d8-85a5-5e3f3310816a.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](dcf55026-1c12-4643-84c2-d68f86b012eb.md) · *markets*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](de0a17d1-3827-4c13-aac6-8fa39a5e8959.md) · *ft*
@@ -48,6 +64,7 @@
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](f58e0787-3032-4eaf-a918-78b38ad5052e.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](fca0dbb3-4924-485b-9fe7-ab480a1508db.md) · *ft*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](fd1c2c2e-1ace-47db-a78f-44edc1760267.md) · *ft*
+- [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](ff49e9ad-2245-4149-9e6a-c6173262487e.md) · *ft*
 - [Letter: Here’s a scenario far worse than stagflation](da6c3c30-6086-43de-ae33-e78f158e2253.md) · *ft*
 - [Letter: For Trump, Iran represents a uniquely powerful prize](e1fd7f3b-cca5-4a92-81bd-7ede6332dec7.md) · *ft*
 - [Letter: Caution is called for as UK draws up its drone defence](8805d4da-a4a4-4972-8191-c6db86129b4f.md) · *ft*
@@ -57,8 +74,11 @@
 - [How Trump's tariffs ripped up the global trade order](0a39c9ad-e2c3-4859-8f82-bf44693d25ae.md) · *ft*
 - [Investors need to rethink the ‘factor’ approach](7d11795b-f1d2-4d2b-82f0-6dfced2910ee.md) · *markets*
 - [The karaoke company, the penny stock investor and the $17bn trucking rout](bb8d2108-f17d-4b7c-b9bc-e9c6dcfa34a5.md) · *markets*
+- [How Hungary sidesteps Europe’s fraud watchdog](89730f92-9d8d-4de3-88d6-ddab87ca400a.md) · *ft*
 - [Should you change the name of your house?](ed28fac2-7c28-46f8-bed4-49d83748082e.md) · *ft*
+- [Exclusive: inside west London’s new go-to dining destination](cf9e2a0c-d96d-4b56-8cce-f8c767e31379.md) · *ft*
 - [US bets billions of dollars on unproven groups in rare earths deals](4ba88e38-fdfd-447c-9250-163cd85293c4.md) · *markets*
+- [We said we didn’t want you working from home. Well it turns out we do](49277985-9031-4595-9fac-56245eb80fcc.md) · *ft*
 - [Food giants were finally starting to cut prices — then the war began](0ccad631-0961-42d7-89fc-31743c418f4e.md) · *markets*
 - [Start-up founders shrink from green pitches at progressive SXSW](332714be-cbd2-41d3-a426-45bf8b66c933.md) · *ft*
 - [Trapped seafarers suffer as Iran war rages](2dab72c9-1989-4853-9570-6ff710f7e310.md) · *ft*
@@ -67,12 +87,15 @@
 - [Insurers give Emirates ‘outrageously’ cheap war insurance cover](25108328-2fd4-4697-9ea9-52f7a2e5348e.md) · *ft*
 - [Can the Valhalla supercharge Aston Martin’s fortunes?](06b9c605-e699-4db3-b2d2-9236c34c8547.md) · *ft*
 - [Flagship Ineos project risks delay from Strait of Hormuz crisis](dc55ed32-c38b-4897-a1b6-d19b6d42875e.md) · *markets*
+- [Eli Lilly pushes for NHS drug price increases in return for its UK investment](5cf9cc03-4a93-4690-bbe9-d2c9c79004f4.md) · *ft*
 - [America’s gig economy](35923259-841c-40aa-b182-68b73dd4c89d.md) · *ft*
 - [TotalEnergies made bumper profit on Middle East oil bet](eba87bd4-7e55-4a7b-b14c-71bf486bfd31.md) · *markets*
 - [What to do when the ‘public good’ of information goes bad](c1af9258-a77d-469c-8b8b-b455321786b3.md) · *martin-wolf*
+- [UK ministers explore ‘targeted’ energy bill relief for those most in need](70304689-db2a-43d2-9751-7d56af15b629.md) · *ft*
 - [WTO reform talks collapse over US-Brazil stand-off](ac711230-3ee6-467f-824a-3a74d356076c.md) · *technology*
 - [Private capital: what are the risks?](214371b3-aad0-405d-88f3-28b371f4c776.md) · *markets*
 - [Raphael — the Met’s Renaissance blockbuster shows an artist in pursuit of perfection](c027d51e-ccc3-4e50-8627-3e3e99745607.md) · *ft*
+- [Transcript: How Trump’s tariffs ripped up the global trade order](f52efe44-108a-46da-b9f7-1fde1b6ee402.md) · *ft*
 - [G7 crisis talks as Iran war continues to roil global economy](a8223f80-b8ee-4a5f-b49a-99343aacb572.md) · *markets*
 - [Is THG about to make some mAjOr gAiNs? Over nearly 2,000 words, we struggle to say](cf8a37eb-111f-4ec7-be9a-b503263586b8.md) · *alphaville*
 - [Distressed-debt funds excited about private credit bargains](03df265f-5df7-4acf-91cf-637cfc65989b.md) · *ft*
@@ -83,15 +106,19 @@
 - [Blackouts and health fears grip Cuba](78fb6ca6-2616-4561-b815-9ffedcaed6fa.md) · *ft*
 - [March summary of opinions shows BoJ still intends to normalise rates](173a8bf4-7411-445a-aaad-a1e7e268c2ca.md) · *ft*
 - [UK fines Apple subsidiary for breaching Russian sanctions](915ac02f-96f8-4224-b2ab-10d83e5afd92.md) · *technology*
+- [Need to be extracted from the Middle East? Call your wealth manager](bfb8559d-ecdc-4c6d-ae3d-b862b3cd9ea7.md) · *ft*
 - [AI satellite start-ups gain traction with investors ahead of SpaceX IPO](c6b73b3b-b04f-44bd-8d69-0694d3ae815c.md) · *technology*
 - [Iran shocks make their way inexorably to the grocery aisle](e00a3762-98db-466a-a115-f9f6b2fe1635.md) · *markets*
+- [Chess: US champion Caruana strikes early in world title Candidates](df9640c3-7950-40b0-885c-22e6a75d4e58.md) · *ft*
 - [Why food prices are resisting the oil and fertiliser shock — for now](63c1ce93-c514-43b7-aea4-e94e4f7eebbd.md) · *markets*
 - [Iran could emerge from the war stronger and more dangerous](04f6c510-47a8-4e05-99d5-5372fceeb395.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](ed5ca35e-1468-4384-8ec3-4481a3854e58.md) · *alphaville*
+- [Sirius Real Estate strikes Germany deal as it targets €1bn in defence investments](4e01460d-b2d8-4cbb-b563-a14257c59d43.md) · *ft*
 - [Can Europe make a difference?](ea38510c-4d7c-4192-a44b-a3ccd0e68d98.md) · *technology*
 - [Private credit: how worried should we be?](d7e8fa1a-c27d-4ef7-8687-356bbdb97d32.md) · *markets*
 - [BP loses head of EV charging as it accelerates pivot back to oil and gas](f764cd30-d0a1-4908-95ab-be558c74ede5.md) · *markets*
 - [Trump to take first steps in opening retirement funds to private markets](f38575bf-7d7e-41a8-ae77-6e25c44de3a2.md) · *markets*
+- [A blueprint for Chinese global leadership](cf2eeead-461d-4e3b-aeb7-48b30114643c.md) · *ft*
 - [Iranian strike on Kuwaiti power and water plant stokes infrastructure fears](11904ce7-332d-4770-802f-9a0a08b7cfd9.md) · *ft*
 - [UK government on verge of full nationalisation of British Steel](f8853735-c2be-46f3-8e66-831282fc3e7a.md) · *ft*
 - [ECB warns Monte dei Paschi over chief executive succession battle](35a13770-bc0b-408a-90a7-8769871e7900.md) · *ft*
@@ -104,10 +131,12 @@
 - [Starmer strikes upbeat note amid dismal polling ahead of May 7 local elections](2ba192f2-6ed1-4943-8456-bbf463f434c9.md) · *ft*
 - [You can’t blame AI for mistakes, regulator tells auditors](f39c0d8d-c15a-4143-9baf-464d7c5e5b01.md) · *technology*
 - [The missing middle in the defence of global trade](0ed61c9e-03f1-4ab8-9403-7b6d752d246b.md) · *ft-view*
+- [UK to receive last tanker of jet fuel from Middle East this week](19f155b1-8b12-491a-bbc5-a3bdb2a2e607.md) · *ft*
 - [Fermi shares plunge 13% on $486mn net loss](49a8b5c8-d655-4eb8-b0dc-6bd403860925.md) · *technology*
 - [Burford’s court loss shows risk in listed litigation funders](a3d90230-594a-4670-ba94-246b49954ce0.md) · *lex*
 - [Israel approves death penalty law targeting Palestinians](83abdc9d-442c-469e-a61e-0beb767b1f31.md) · *ft*
 - [Asia turns to coal as Iran war chokes off gas supplies](f33e75a0-e64d-4736-867f-e08c741de6ab.md) · *markets*
 - [Donald Trump could ask Gulf states to contribute to war costs, says White House](b948ad9a-2219-46d6-ad46-8e7abe51b764.md) · *markets*
+- [FirstFT: Pete Hegseth’s broker looked to buy defence fund before Iran attack](d63e59d9-7c04-446b-ba76-24dacc9964a7.md) · *ft*
 - [Pete Hegseth’s broker looked to buy defence fund before Iran attack](744ea8dc-6d93-4fe9-a5e3-36de4f5d06db.md) · *markets*
 - [UK growers warn of cucumber and tomato shortages as gas prices surge](c3664545-03f0-4c09-a4d3-70b6300ca4d9.md) · *markets*

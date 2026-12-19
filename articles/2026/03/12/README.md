@@ -1,6 +1,6 @@
 # 2026-03-12
 
-161 articles · [March 2026](../README.md)
+173 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,316](f7d27302-b760-4170-942e-d0e971214858.md) · *ft*
 - [Middle East war darkens outlook for UK house prices, survey says](4a2801d5-a088-4e12-9d31-3b19c2ad5795.md) · *ft*
@@ -14,6 +14,7 @@
 - [Atlassian cuts 10% of workforce to adapt to AI threat](cc10adff-7043-4471-bf13-94e9a694613f.md) · *technology*
 - [Iran war threatens India’s ‘Goldilocks’ economy](f7c743e1-7bfd-42c4-9f9f-d9545f9c6a06.md) · *ft*
 - [Hold on — tech stocks are a safe haven now?](be80ae87-6bd2-4006-bede-e3386a1085ab.md) · *markets*
+- [Transcript: Hold on — tech stocks are a safe haven now?](f2a5d42a-0efd-4933-9d80-ff854670d0be.md) · *ft*
 - [Formidable US firepower fails to unseat Iran’s regime](acd879d2-34e3-4873-9da0-f03c60a0e393.md) · *ft*
 - [Is AI (finally) making us more productive? With John Burn-Murdoch and Sarah O’Connor](e36c7521-9ff6-4ff1-97a0-30c179eb0760.md) · *technology*
 - [Legal battle intensifies over £3bn bitcoin haul seized by British police](b580bced-7f81-4636-b8c6-a0b200ed2bd9.md) · *markets*
@@ -32,11 +33,14 @@
 - [America risks financial credibility with payments deficit obsession](bcf27243-e16b-4e89-9624-0b4834c07ad4.md) · *markets*
 - [The Iran war’s shadow front: Iraq](d848b651-a010-4cfe-9ef7-5bb63d3be73d.md) · *ft*
 - [FTAV’s further reading](d6ab60d7-1267-4e78-b49d-37c72790d980.md) · *alphaville*
+- [Hizbollah isolated at home by war with Israel](037f1db8-1183-498e-9c25-4239e574cf15.md) · *ft*
+- [The Holy Rosenbergs — a Jewish family grapples with the Gaza war in Arthur Miller-esque drama](32f06df6-0e41-4371-b579-61011347d3e3.md) · *ft*
 - [Supertankers rush to Red Sea port as Iran war chokes Gulf oil exports](87c3dc86-052c-4fb1-b03e-2987ae79bcd7.md) · *markets*
 - [Trump’s Iran folly is handing Xi Jinping weapons in the trade war](14f35e2b-2e43-40f4-8021-f3cd7ec63578.md) · *ft*
 - [The AI-driven ‘kill chain’ transforming how the US wages war](fedb262e-e6db-40bc-a4d0-080812f0f82b.md) · *technology*
 - [EU’s six biggest economies push for single markets watchdog](cd69d82a-d2cd-44b0-8dea-d73472325a8c.md) · *markets*
 - [Paris frontrunner bets on ‘new left wave’ sweeping big cities](7aa43043-6fe1-4a70-974f-696073355b32.md) · *ft*
+- [Estée Lauder sues perfumer Jo Malone for breach of contract](e98cd166-210a-4bef-8dc2-983bab2b2b30.md) · *ft*
 - [Water takeovers to be referred to UK government for national security screening](a5691f00-7202-4749-868d-01021fc422b4.md) · *technology*
 - [Private credit gets a shoulder tap](f83098c4-382b-4f4f-a31c-2643f18ae02c.md) · *markets*
 - [Iran war risks higher household inflation expectations](ceaf06b6-fdb9-4707-8f5b-80b163b0af91.md) · *ft*
@@ -103,13 +107,16 @@
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](0c431554-1ea8-412d-b2e6-de1a37aab657.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](0e76f857-151e-46b0-b87a-bbd87980d7a8.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](1758de8b-d98f-47d0-85ff-64ac8cddc856.md) · *ft*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](17592692-a4bf-4edf-bc14-acb36217f465.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](1c295c13-c83c-4182-8559-fd6bf2fd777f.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](24c851f3-9783-41d9-9050-4a2ea59c7f2f.md) · *ft*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](3797d365-6f57-494f-9ea3-4d9754da694a.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](38ecf963-3da1-463d-8630-cc3ee6b2c87c.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](3aaa542e-1988-4312-bd13-6b6e82628126.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](3dc03e99-5dbd-464c-9596-624f8a498437.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](43762175-3bcf-4699-9847-e1fc14ae19fd.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](43ebf12b-7353-413f-8d13-0ed3840bafc8.md) · *ft*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](4661a101-625c-45cc-9db4-0483aea22cbb.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](4b7e0224-a358-413c-80cd-d02e640f02d0.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](4e3327e2-e314-4a1b-8359-912a62f5bfe6.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](4e5289c1-4e01-483d-b5f8-de31c31dc3f9.md) · *ft*
@@ -120,6 +127,7 @@
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](668b4ba2-ea11-48fc-b13d-aba661497488.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](675bf963-6d4f-4fad-ae65-3115ed1bca0f.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](71aeb842-ae7e-42c3-b1ae-ee739aef872d.md) · *ft*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](72b89c0b-94f5-4536-882d-93f5e792e193.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](76533ee2-79a1-4866-839e-3d15258613de.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](8036da05-06f8-412b-ac53-9690f1cda417.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](84e3cca3-3f50-4f58-80b3-745b29dcfd40.md) · *ft*
@@ -128,6 +136,7 @@
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](89a7a1f6-f1f3-4de7-82a6-5db2d31b6dd6.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](8fe13aa5-36a5-4187-b59e-15e13949405d.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](907bd000-1b39-46e0-b790-5c363a6ad2e7.md) · *ft*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](91edca0e-5fd3-4089-b6ff-999479ac271d.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](935a6010-4cc4-434f-aac3-5caeb34d2a25.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](9458d87e-70dd-49f1-a393-fc5613ceb932.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](95107ac2-f04c-4102-a8d8-68ed9f2d8cf8.md) · *ft*
@@ -151,13 +160,16 @@
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](c752e290-ca4a-4ced-9b3d-b39d358d1b2f.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](caafe187-b382-4e64-8e81-c1f2496a31c0.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](cd09e79d-875e-4fc4-99a9-9e50a1cc84a0.md) · *ft*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](ce0fccf3-f16e-4520-ac5f-c888a42384c4.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](d1960386-cadd-4b82-8f94-97995858227c.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](d213e507-905e-440b-987e-66bfc1acdffe.md) · *markets*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](d3d96a49-6972-42aa-a5b9-454fdb13485e.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](ddd92c68-7fd1-42ab-9327-d2999f8b6494.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](e05b2e00-5e1d-4de5-b7be-e411913f3352.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](e36be9e6-15a7-4473-b8d7-64f083fb6c53.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](e41559e8-fff6-42ef-9e19-bbf6e12d4b5f.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](ee6aa7f2-5b09-41d0-b3e2-f13f28e0b382.md) · *ft*
+- [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](efd2be17-547d-47a5-864c-97e038d56f2e.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](f0620d28-161e-4551-a6ee-54f13b700e2e.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](f1ff7711-bda7-408a-97bc-5fc89dda63e2.md) · *ft*
 - [Middle East war day 14 as it happened: Washington eases some Russian oil sanctions, Donald Trump says US ‘obliterated’ military assets on Iran’s Kharg Island](f78fafc8-af5e-484b-9b82-b3896918f840.md) · *ft*

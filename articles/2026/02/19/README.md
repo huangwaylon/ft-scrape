@@ -1,6 +1,6 @@
 # 2026-02-19
 
-108 articles · [February 2026](../README.md)
+118 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,298](fa19c434-6eb5-4586-b0ea-359caf40b281.md) · *ft*
 - [Is an AI price war about to begin?](37c91e08-d13a-45a7-a3a7-acb43fa5522e.md) · *technology*
@@ -9,9 +9,11 @@
 - [Top Kirkland & Ellis debt lawyer defects to Simpson Thacher](cf8f1a09-a2f7-4217-8d31-ffac15b12317.md) · *markets*
 - [UK to require tech firms to remove abusive images within 48 hours](98f5bfd9-8a99-4b2e-89d9-e094b657925c.md) · *technology*
 - [Texas pipeline operator prepares sale process as gas demand booms](b3afb915-5daf-4085-a022-7261b5d706ff.md) · *markets*
+- [Correction: Amit Zavery](be66ac08-bdaf-4fdd-809d-261ad901cb25.md) · *ft*
 - [Letter: Why muddling through is an appropriate strategy](36240123-dc8e-4b07-98ea-90355f82eaae.md) · *martin-wolf*
 - [Letter: The true cost of Trump’s assault on climate policy](8456e2e7-3efa-4ffe-8f02-fed4318671b9.md) · *ft*
 - [Letter: China’s aluminium smelter relocation will be profound](a7e3a9a3-1565-467d-bd51-56a63877bee3.md) · *ft*
+- [Letter: India boasts both domestic and returnee-founded companies](8d6f1790-1d48-40b8-93f9-18e1b3a26399.md) · *ft*
 - [IMF calls on China to halve industrial subsidies](296d19ab-1e30-43c3-9df0-460070acc9a1.md) · *ft*
 - [Blue Owl permanently halts redemptions at private credit fund aimed at retail investors](b2f299f6-2a82-4a43-bcbf-86cac3937550.md) · *markets*
 - [South Korea’s ex-president escapes death sentence in martial law trial](ef281426-e417-4675-9f5c-6d8bdaabb987.md) · *ft*
@@ -22,6 +24,7 @@
 - [Tata scion struggles to consolidate control at one of India’s biggest groups](c82e02e0-f3b7-4995-afa9-b756512acd76.md) · *ft*
 - [The powerhouse gallerists behind Sprüth Magers have never lost an artist. Here’s why](d2c9500b-0183-4a7a-8e24-a75d634c5c9b.md) · *ft*
 - [Christine Lagarde’s move to run World Economic Forum not a ‘foregone conclusion’](742f048e-c633-4d2d-80c9-84cf0cca26de.md) · *ft*
+- [Are you brave enough to renovate a derelict historic home?](3f6aa727-b4c2-4faf-957f-f91fd5890ec3.md) · *ft*
 - [The crypto-loving billionaire and the $400mn ‘perfect fraud’](56c21cb3-5985-4921-b64d-2344187ae94b.md) · *markets*
 - [Hampstead’s retro cafés fight back against a revamp](f2b64bb6-cc27-4a24-a7a2-a05449344f48.md) · *ft*
 - [Hedge funds in face-off over debt of European chemicals casualty](9d2ca15e-c696-4529-acae-c083dd6fb341.md) · *markets*
@@ -30,6 +33,7 @@
 - [FT ranking: Europe’s leading start-up hubs 2026](ab05487c-72f9-4c1c-9acf-07768693b105.md) · *technology*
 - [Are prediction markets superior to financial markets?](f898acde-f34d-4ee3-8f20-28465ddfcb70.md) · *markets*
 - [Why UK small-caps might benefit from global shift by investors](47c94035-172a-431f-876a-02ddc9c67465.md) · *equities*
+- [Who’s afraid of the big bad trade deficit?](af9b839a-ee4b-480c-9a03-d5dc7694c1e7.md) · *ft*
 - [MPs warn against watering down UK nature protection laws](df9a4315-be2f-4c3a-a0d5-dc7904671439.md) · *ft*
 - [Postcard from Pakistan: after two decades, kites return to the skies above Lahore](a723ba99-470a-4eaf-a6cf-07e41e4a6981.md) · *ft*
 - [How thousands of people linked to Isis went missing](8c7b09f2-1ce6-4363-9e8a-b36d031b3c7c.md) · *ft*
@@ -51,6 +55,7 @@
 - [Airbus blames engine supplier Pratt & Whitney as it trims output target](4e0a103e-94d7-49d1-a283-1f2485a0d7e8.md) · *ft*
 - [Renault warns of lower margins as it fights back against Chinese rivals](c3c928b6-6a43-474a-8555-ec381297b466.md) · *ft*
 - [Centrica pauses buybacks as earnings slump 40%](289ef89a-93e5-494b-a023-3ecf3ce93262.md) · *ft*
+- [Nestlé plans ice cream exit as it slims down under new chief](52d2319d-fbbd-4c09-b34f-1909856a82cd.md) · *ft*
 - [FTAV’s further reading](95b17cb4-7af4-4c3f-9928-cbe8c91ff50f.md) · *alphaville*
 - [Air France-KLM takes €90mn hit from de-icing fiasco](7557dae1-261e-46c0-b9a6-eb8222b56f06.md) · *ft*
 - [How LA’s neighbourhoods fit together, mapped by locals for visitors](742d65e4-c90a-4429-8423-d3c8ea63adce.md) · *ft*
@@ -86,11 +91,15 @@
 - [Fifty years after her debut, Anne-Sophie Mutter is in her prime](56feec0f-53e1-48c3-ab51-da40567d1380.md) · *ft*
 - [Brawler by Lauren Groff — fight, flight and fleeting moments of light](d05b0b70-31d2-4498-a746-2a57a49b0f95.md) · *ft*
 - [Europe’s resurgent peripheral economies](f80d079f-24b6-4073-a1c3-4eb7fb07cea5.md) · *ft-view*
+- [UK signalled reluctance over allowing US to use British bases for possible Iran strike](d06e8cbc-2150-402d-ba4a-b0cf03c98f95.md) · *ft*
+- [Top Fed official says White House is escalating its assault on central bank](f203a846-3ff8-4eef-b378-277c3fc5813f.md) · *ft*
 - [Marylebone property prices are ‘defying gravity’](a7cc8446-e6c2-476a-a5cb-105479878733.md) · *ft*
 - [French far left under pressure after killing of far-right protester in Lyon](a5ed7aed-4bbf-45b4-9a1d-d4d9eeb5d0e2.md) · *ft*
+- [FT quiz: the week in news](cbfdbd1f-0674-47b3-b0ee-c7bd6827b487.md) · *ft*
 - [Did India get a good trade deal with the US? You asked, we answered](b51f3b53-ff53-4908-b48b-95403b53b515.md) · *ft*
 - [The Moment — Charli XCX plays herself in on-brand mockumentary](ef9c7317-cdd4-42ce-8838-b292c01bd583.md) · *ft*
 - [Good Luck, Have Fun, Don’t Die — Pirates of the Caribbean director turns to the future of AI](44b45671-8afc-4eec-aa36-7090efceabc3.md) · *ft*
+- [EPiC: Elvis Presley in Concert — the Presley charisma is Imax ridiculous](9ba0594e-23e3-4166-84b3-3ea2f41ec7c5.md) · *ft*
 - [Hotel Exile: Paris in the Shadow of War — rooms with a view of history](ec636841-e174-49b2-9f57-d96b6b2cce72.md) · *ft*
 - [Reform’s reality check in town halls across the country](7e517701-0000-40de-b383-55d9a5e1910f.md) · *ft*
 - [Private credit stocks slide after Blue Owl halts redemptions at fund](cdca18df-473c-4c66-a6db-d9be32bf9d88.md) · *markets*
@@ -106,6 +115,7 @@
 - [Why the US and Iran are enemies](7becb475-41b3-4831-8792-e20de100b5f0.md) · *ft*
 - [Nando’s and KFC among 8 UK restaurant chains to drop chicken welfare pledge](1d031421-c10d-4e12-90c0-c2381d026f2a.md) · *ft*
 - [How low can the dollar go?](6ed67919-8dea-468e-ab4f-c217e6683d88.md) · *markets*
+- [FirstFT: Investors pour record sums into European stocks](3d3ee720-d133-4335-bb1a-3385f345eda3.md) · *gillian-tett*
 - [Bank of America commits $25bn to private credit lending](faedf9f9-6e73-457c-b073-bcd46ed780c7.md) · *markets*
 - [Meta cuts staff stock awards for a second straight year](071d5503-b3dc-46bc-bc55-28f92dbdd42a.md) · *markets*
 - [Donald Trump gives Iran 15 days to strike a deal or ‘bad things will happen’](0b47afe6-6e99-4665-8f25-2aa20f7e09b9.md) · *ft*

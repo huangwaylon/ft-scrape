@@ -1,13 +1,41 @@
 # 2026-07-11
 
-9 articles · [July 2026](../README.md)
+37 articles · [July 2026](../README.md)
 
+- [Correction: Trojan War](b53b19bc-0282-4e77-aa1e-a37ac8e98be0.md) · *ft*
+- [Letter: What the Declaration of Rights left unsaid](4fc5783a-3793-42b6-848a-e2ea2c4c1f02.md) · *ft*
+- [Letter: Golden visas would send the wrong message about Britain](50cc73f9-5be0-4460-ad6f-ef882e608f85.md) · *ft*
+- [Rewiring sport: How technology is helping athletes break barriers](e5787ffd-87d5-40aa-b08c-1d43fbce5f40.md) · *ft*
+- [How to survive a villa holiday with friends — by the writer of ‘Two Weeks in August’](caeae9a3-0762-4286-916e-45ad7f66327a.md) · *ft*
+- [Why we all love a remote, no-frills Norwegian cabin](8871f904-3074-4c0b-aaee-3018c1f5c611.md) · *ft*
+- [Marianela Nuñez: ‘I fell in love with ballet and couldn’t let it go — I still can’t’](8103db97-0598-41c8-afa8-9b42dd13568f.md) · *ft*
+- [The science of making bordeaux better](9580742b-b0e6-4db7-b102-5b8f99a5fcfd.md) · *ft*
+- [Tropical nights come to Europe](d78ed235-b157-4564-a099-2c7e350f0956.md) · *ft*
+- [Jørgen Amundsen is putting the friluftsliv in fitness](c755609d-1ae2-4385-a3c9-ae2a63101192.md) · *ft*
 - [Who cleans up after the vibe-coding party?](cec8df9e-b43b-4cd1-8feb-c07e804e8d33.md) · *technology*
+- [Margaret’s, Cambridge: comfort with excellent tailoring — restaurant review](dcba4cf3-ea16-4e48-a2a8-a8978a5e8ba8.md) · *ft*
+- [The HTSI health and fitness issue: 10 ways to feel your personal best this summer](662b94a5-b511-4c24-98d5-7b40d9f387b5.md) · *ft*
+- [Must a novel’s hero be good company?](11db08d3-1621-4d7f-854b-0100a08f644a.md) · *ft*
+- [How parents can best help their unemployed children](5fd74343-7ea1-4770-b711-ad4ad6392508.md) · *ft*
+- [Is it the last post for postcards?](8dbcd117-fc4e-4ba5-817a-c2d489532c6f.md) · *ft*
+- [My death-row meal? A martini and a Dublin pub-style toastie](de24e810-e9ac-40c8-934f-11fa28780abc.md) · *ft*
+- [What if Berlin needs its bunkers back?](ec954bd3-a008-4561-978c-be1039f607d2.md) · *ft*
+- [What history tells us about Trump’s self-enrichment](f91f383b-1879-4b48-a9e9-735487e32895.md) · *ft*
 - [Why the chips are down despite the AI boom](3990d688-f716-46d0-8508-0318265431f5.md) · *markets*
 - [AI companies are throwing museums a lifeline. What do they want in return?](998152e8-90cd-4d95-ae43-e07b773ab943.md) · *technology*
+- [The Goldilocks zone of messiness](5fe0ef7b-6ee4-439b-99f2-bce8d4fd818e.md) · *ft*
+- [China’s ‘temple economy’ thrives on the power of youthful prayer](fa959039-b0ef-4333-9ebb-8bf6abd32560.md) · *ft*
+- [DUP faces damage as Donaldson sleaze allegations snowball](ab716c7a-3a63-4b2d-a647-fa4db31e20f1.md) · *ft*
 - [Jersey Mike’s IPO tries to sprinkle SpaceX magic on a sandwich](3bf40c45-ff42-48f8-86ee-c39b7e4f839d.md) · *markets*
+- [Further increases to UK minimum wage would be risky, warns Low Pay Commission](91f988ba-b56c-4e09-a14d-6e2a1ef92f4a.md) · *ft*
+- [Inside the risky race through the Strait of Hormuz](68d396cd-2800-4ff8-b563-1f5c95beb9ba.md) · *ft*
 - [Wealthy warned over HMRC’s use of AI in tax crackdown](ab7f7fba-2e4a-4336-afd1-418b10c8248b.md) · *technology*
 - [Prepare for a perilous summer in markets](b04a8098-833f-4ca6-80b6-3a2cb595cbc3.md) · *markets*
+- [London rental affordability improves despite recent rise](44814d61-d4b9-4609-a010-a69b897fb9f9.md) · *ft*
 - [Europe’s slow electrification is a ‘major mistake’, warns IEA chief](fbeb7df0-41fb-4981-8d78-01c7a95d3ed6.md) · *markets*
+- [World Cup TV rights in the US: no longer a discount](ec7a4254-0216-455a-88be-910d18b4100d.md) · *ft*
 - [Chart of the Week: UK inflation is not distributed equally](8916354a-4c7c-4df6-8c9e-2303f883855d.md) · *unhedged*
+- [Donald Trump ups the pressure on US companies in drive to lower prices](3e3d18d8-d6c2-4846-93ad-67ea0aaa12a2.md) · *ft*
 - [How AI rebrands fail to deliver a lasting share price boost](07fa9ce9-ac21-484c-a57c-078b0bb0fd3b.md) · *markets*
+- [Christopher Harborne suffered serious medical issues while donating £12mn to Reform UK](b5b32b7e-7d4a-448a-b7f7-ebdc1533c6a9.md) · *ft*
+- [Donald Trump clears path for $4.5bn bridge between Canada and US](7c9c3e82-63c5-442f-aef5-09f6b7bb501f.md) · *ft*

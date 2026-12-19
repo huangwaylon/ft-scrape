@@ -1,16 +1,30 @@
 # 2026-07-13
 
-27 articles · [July 2026](../README.md)
+54 articles · [July 2026](../README.md)
 
+- [Letter: Growth lies beyond the Golden Triangle](471e99a7-8635-48da-9b13-c2ae62755fea.md) · *ft*
+- [Letter: A trip down memory lane](ec12a1f3-0fa9-4e1d-b98b-8b2e176b14c0.md) · *ft*
+- [Letter: Why TV’s future depends on international co-productions](6c5a8d0d-a45b-4363-9cf9-bed375ce5273.md) · *ft*
+- [Why India’s education system gets poor marks from millions of students](aa807dee-328b-4a86-b129-2fe30fb0fdf1.md) · *ft*
 - [Traders braced for won volatility after blockbuster SK Hynix listing](b433644d-caba-4962-8d60-f46fcd9716f9.md) · *markets*
 - [EU buys record amount of gas from Russia’s flagship plant](de9bbc3a-c317-4e5f-a324-6ec0dde45722.md) · *markets*
 - [Employers pushed staff to use AI more. That has backfired](cc03adda-7b56-4392-8f9a-e83a71a25ea1.md) · *technology*
 - [The rebrand that would be like Darth Vader donning rainbow robes and dancing at Pride](40328ee5-cd95-4345-bfaf-49f1834428c9.md) · *technology*
+- [Andy Burnham wants Britain to build council houses. Is there a catch?](354e0641-d52b-41c4-b33b-2d35c37ead9c.md) · *ft*
+- [The Trump factor: will he help or hurt his party in the midterms?](8e6044f6-6229-4993-9494-2e4f0feb803e.md) · *ft*
+- [Jane Fraser’s ruthless remake of Citigroup](632c0f53-66f2-4c7d-8e4f-bae514cef713.md) · *ft*
 - [Thirst traps and pastry diplomacy in Washington DC](05efcb78-32fe-4a23-9942-d6e264f94ba0.md) · *technology*
+- [FoundRae, the fine jeweller bringing modern talismans to Mount Street](11cd4cd0-628a-43ff-8f76-09492f4e425a.md) · *ft*
 - [Companies turn to Chinese AI models to cut costs](9c8ff45b-7c20-4c2e-93c9-c52339ffdcee.md) · *technology*
 - [Investors alarmed as Asian chipmakers take stranglehold on indices](734c23c8-73ed-4a4a-8150-49d12d891c30.md) · *markets*
+- [AI is not enough to arrest China’s decline](0dbbef33-059b-4ec9-b504-31f37a0c4053.md) · *ft*
 - [Wall Street feasts on fees from SpaceX IPO and mega-mergers](98207dc6-4deb-47c4-bbc6-8b1dd6c3b18c.md) · *markets*
+- [‘Trump accounts’ and how to spread America’s wealth](f98d880c-6e7f-486c-8336-4a26186a5955.md) · *ft*
 - [Speeding up digital finance shift ‘could deliver £33bn boost’ to UK economy](d4b379c0-9fd1-4364-b787-6457223391b2.md) · *markets*
+- [The Westies review — an elegant gangland thriller stuffed with robust plot twists](c9e08a85-83e9-43b4-89cc-0062d39f74b5.md) · *ft*
+- [Mastercard examines sale of UK payments subsidiary Vocalink](11179162-c279-4775-8bb5-b1dbf805cae0.md) · *ft*
+- [A life-changing bond and a pulpy space opera — our new graphic novels round-up](dd9f36d4-32b4-4995-8867-7bb7bf5ea4e8.md) · *ft*
+- [Transcript: Citigroup’s ruthless remake](772b627a-36bb-4100-934b-ecfccb90348f.md) · *ft*
 - [Why global investors are tussling over UK companies](7a065b4e-64b5-433a-9dc7-1061bb5e0e25.md) · *markets*
 - [EU urged to follow its own rules and ban trade with Israeli settlements](6db0a5eb-5a00-4683-9542-c53e349d507d.md) · *technology*
 - [Stocks and bonds drop as mounting US-Iran tensions spook investors](54be872f-c0a2-46dd-9337-5cad9124e734.md) · *markets*
@@ -23,9 +37,22 @@
 - [Ukraine’s drone swarms test Moscow air defences](4194d23f-4cce-4aaa-bf22-9bf4c953e04e.md) · *technology*
 - [When the ducks are quacking, feed them](eb835b03-4528-4dd4-90fe-e8bf3e22891d.md) · *alphaville*
 - [Legal sector regulator in England and Wales has ‘lost its way’, review finds](f50a5d70-3160-4844-a6a2-179db3bb7d3c.md) · *markets*
+- [The Importance of Being Earnest — surrealist comedy opera is larger than life](00cedf4b-b923-486a-a766-00fd8cc9eef0.md) · *ft*
+- [Trump’s plan for Europe is falling apart](23041bb7-4647-4efe-b790-b763d270fb72.md) · *ft*
+- [China-proofing European cleantech is a tricky business](ef38df5f-f800-48c0-ad1b-15e5c6de6a86.md) · *ft*
 - [Intel to invest €5bn in Irish plant as AI chip demand surges](8bcc19e1-2101-444c-bd2e-3a4b113becec.md) · *technology*
+- [Why China still believes in the power of rote memorisation](b678178d-3a96-47c3-8f8f-c0888352ef67.md) · *ft*
+- [How western Europe became a formidable football factory](ccce6377-cc7e-40b2-ba36-6283b3e61519.md) · *ft*
+- [Dubai plans new port to bypass Strait of Hormuz](1f97b548-1bd8-41c8-8380-043ec688d77a.md) · *ft*
 - [US quantum computing needs a national buyer](328b6708-a1dc-4438-a25a-2622c301d212.md) · *technology*
+- [Netanyahu opponent leads polls ahead of Israeli elections](f57f88de-0531-4e2e-9a8a-d53d085c9b60.md) · *ft*
+- [US court revives lawsuits linking painkiller Tylenol to autism](7c000308-c23e-47d0-8127-eb7184764cc5.md) · *ft*
 - [Shell sells Indian wind and solar business for $1.8bn](e9a826a4-db60-458b-8886-a94a3a111cff.md) · *markets*
+- [Hungary’s MPs oust president in purge of Orbán loyalists](d1e88eaf-caa5-4476-a770-203e9363ac4a.md) · *ft*
 - [Why Mastercard is playing the polite guest in the UK](51519ad0-8bf5-4a35-ad31-482b1d7a7957.md) · *lex*
 - [The deceptive promises of America’s democratic socialists](0772894f-efdf-4f03-862c-22f495e675d0.md) · *ft-view*
+- [Top Federal Reserve official warns ‘hot’ inflation could trigger rate rise](74ced145-3cc2-42f7-873a-84d2764b0b4d.md) · *ft*
+- [Judge says Donald Trump’s IRS lawsuit had no ‘basis in law or fact’](c98f4108-7bb6-4a05-9742-8d7b56c78c4f.md) · *ft*
 - [US launches air strikes as Iran targets tankers with cruise missiles](34f93b7e-b1a7-40c3-8e6e-a5cac7dbaa9c.md) · *markets*
+- [FirstFT: Chinese car exports surge](0ba42c5c-c097-4584-9387-a211d5234275.md) · *ft*
+- [Andy Burnham tells Labour MPs he will rein in Britain’s outsourcing industry](c8298713-4480-4b8a-931a-de29c9d3ba33.md) · *ft*

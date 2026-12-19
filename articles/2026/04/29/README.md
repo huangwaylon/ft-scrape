@@ -1,9 +1,14 @@
 # 2026-04-29
 
-103 articles · [April 2026](../README.md)
+158 articles · [April 2026](../README.md)
 
+- [Trump questions UK claim on Falkland Islands](5c045803-4bfb-4b6d-a359-35d270b1aed0.md) · *ft*
+- [Letter: Here are three things the Fed is actually good at](822d5931-9f0b-45c7-8d43-01284eb9a3cf.md) · *ft*
+- [Letter: Bots on the board. Are we ready to take such a step?](c785feed-344c-4ec0-ade9-890f302c3688.md) · *ft*
 - [Letter: Subsidies do not explain China’s industrial progress](28a8fbdc-6b4b-4484-bf4b-0690027100bb.md) · *ft*
+- [Letter: Palantir’s NHS software has measurable benefits](ba4bb457-c8f6-4848-a386-62a2264f4e23.md) · *ft*
 - [Letter: Recalling the Lavon Affair — two years before Suez](a4dc7061-9689-4f0a-b9e1-6d66bee9a599.md) · *ft*
+- [Letter: Public should be better informed why foreign aid matters](7bbfb0ff-48b8-4796-8477-7dc96889da2a.md) · *ft*
 - [Powerful Indian female leader prepares for showdown with Narendra Modi](c14c85c9-9e45-4546-96e2-a138b880d750.md) · *ft*
 - [King Charles subtly rebukes Donald Trump despite show of unity](f9299dd4-4b9a-4a4a-8e11-675bdab4d773.md) · *ft*
 - [Introducing: The Story of Money](44cdf27f-88ea-46aa-9faa-3bb5629ec425.md) · *ft*
@@ -13,17 +18,26 @@
 - [The battle of the AI labs](e8f55257-fe37-42f8-bca5-8c5ea6af5629.md) · *technology*
 - [How AI is powering the next generation of robotaxis](9c3da2e4-a938-45c4-8fb8-021aca5e66b8.md) · *technology*
 - [Apple’s next chief John Ternus confronts break from China playbook](aae8d62e-5720-4f6a-8f63-459e136551a1.md) · *technology*
+- [Have we gone too far with British declinism?](984bb967-fe60-4a4c-aeb8-e13229cce4d6.md) · *ft*
+- [How Citi’s $52mn hire was forced out of JPMorgan over his behaviour](e45c2c21-babe-4fd9-85f1-2b2b3aa38872.md) · *ft*
+- [Gallerist Gordon VeneKlasen: ‘I wanted to go anti-minimal’](28faa5a1-5987-4df0-b781-182e01e90644.md) · *ft*
 - [‘I wanted to make her proud’: Venice Biennale artists on realising the late Koyo Kouoh’s vision](bdecbc9c-471a-4d14-9fdf-20276d4f3a23.md) · *ft*
+- [How Jay Powell repelled Donald Trump’s attacks on the Federal Reserve](f3df5b5b-6421-43f0-a340-c57210ff329a.md) · *ft*
+- [Fresh looks for dreamy beach days](d163621e-1cef-4a8f-b1ed-ae73f6b77594.md) · *ft*
 - [Germany re-arms: what does it mean for Europe?](4b7c00f6-7b32-416b-a06d-485473068058.md) · *ft*
 - [Rage in the age of X](914d0e31-231c-4663-9b39-c81d80187aef.md) · *technology*
+- [KPMG shuts US government audit practice after losing army contract](590b7c39-59e9-494c-a90d-58d4e3efde1e.md) · *ft*
 - [Emerging market stocks hit record high as Asian chipmakers surge](5a003a35-a48b-4e46-a2d3-b99ae41d0e46.md) · *markets*
 - [The stablecoin stumbling block](9293d17e-aabe-4724-b1b2-2b0143065467.md) · *markets*
 - [Widow’s Bay TV review — superb comedy-drama is like American Horror Story in its heyday](5f998b43-9fbe-4487-8f0c-3bc42b8be955.md) · *ft*
 - [How can we prevent our children from fighting over our estate?](c256c5de-085a-404e-a57d-fb9a0fbc7ccb.md) · *ft*
 - [Memory chipmakers hope AI frenzy signals end to boom and bust](620c3442-ee5a-41c6-b6db-9457e1adcd7e.md) · *technology*
+- [A multi-millionaire, his accusers and the trial that consumed them all](ad5032a5-96c9-456f-b07f-b65f666d5410.md) · *ft*
+- [Five recipes from Honey & Co’s new wine bar — with perfectly paired wines](136a36d6-f8a1-4ec8-86dc-35b7c8e1ae16.md) · *ft*
 - [Greenland ice sheet and Europe’s glaciers shrink further, scientists say](b554bc4f-2944-4c59-a239-9f98082892d1.md) · *ft*
 - [The great commodities disruption](88cec47c-ea6d-47db-97f8-0431aae7427d.md) · *markets*
 - [It’s never a good idea to sack the entire National Science Board](6de0e56e-8b78-4bea-84db-c4b281baf7d7.md) · *ft*
+- [EU in talks with Hungary’s Péter Magyar on workaround for frozen funds](82d26866-a656-42e7-96c1-fb0dfbf8855e.md) · *ft*
 - [‘The beginning of the end of Opec’: can the oil cartel survive the UAE’s exit?](cf427766-a13e-4eb2-ab70-d9ee7ea5bed1.md) · *markets*
 - [Do art galleries need economists?](657f11e9-cc94-4f4d-bd31-37af3a01197f.md) · *ft*
 - [Reform UK and Greens hit controversy on election trail](4100d597-1da0-4aa8-814f-5fc9b5fe6c59.md) · *ft*
@@ -50,56 +64,97 @@
 - [DCC rejects £5bn takeover bid from KKR and Energy Capital](98eaa63b-72a5-4451-93e1-d819f096aca4.md) · *markets*
 - [The Proxies 2025: Where are they now?](896c44b9-c44d-4d7e-8445-584cc0ee9081.md) · *alphaville*
 - [Why electricity markets are stuck on the gas price rollercoaster](6edb4b18-3a42-4407-9a0b-4cfb42dd0bfe.md) · *ft*
+- [Lululemon founder casts doubt on new chief as proxy fight escalates](e48a4fbd-25e7-47b2-b076-83b843c0222b.md) · *ft*
 - [China’s CIC considers selling Heathrow stake over third runway cost worries](9459d5b5-39bd-4339-a75e-3821bb3625c9.md) · *ft*
+- [The Met Opera is struggling to keep the lights on — and the Iran war is a new blow](a3e82152-61b9-43e0-884a-70217bbfdc76.md) · *ft*
+- [Kazakhstan’s ex-deputy PM describes UK company as ‘criminal enterprise’ at tribunal](0c442edc-530b-4115-8782-968c6d3bada2.md) · *ft*
+- [Met chief calls for greater condemnation of attacks on Jewish targets after stabbing](77f48e5a-62ec-48b1-857e-c0b32b3ed55a.md) · *ft*
 - [Farage accused of breaking Commons rules by not disclosing £5mn gift from crypto billionaire](5da2fdb2-bbe6-4874-82bd-4a872d4fb924.md) · *markets*
 - [Mercedes and VW challenge FCA motor finance compensation scheme](87c2fc42-1372-4da5-a08d-f8e8a49e713c.md) · *markets*
 - [UAE’s Opec exit will drive down oil prices in future, warns Moscow](76d81f7d-8d41-492f-9e6d-c0fbb3318164.md) · *markets*
+- [University of Sussex wins High Court battle on free speech](c43d31fe-7387-4080-9c5c-6f5c5890be16.md) · *ft*
+- [German and Spanish inflation rises less than expected in April](cd9bb4c2-7597-4b7f-9d61-378c755493b0.md) · *ft*
+- [Australia’s drive to get more blood flowing](e44aa6d1-2373-4905-a12c-1d3e811164e1.md) · *ft*
 - [France leads way in plans to shift away from fossil fuels at summit](eb4cdfff-6219-4733-bd97-9f99792c05c2.md) · *markets*
 - [Can US trading partners still rely on the rule of law?](2f564b86-23bf-4a48-94a8-9812642d459b.md) · *ft*
+- [The problem with falling house prices](6e2c6c3f-1693-4483-a37a-da553d1590be.md) · *ft*
 - [Fed chair nominee Kevin Warsh secures Senate committee approval](79fe5250-4df9-4f8e-9e87-ffbffe3cb9a1.md) · *ft*
 - [Oil tops $120 as Donald Trump signals extended Hormuz stand-off](243b9344-bab3-4129-bbec-825e97d661f4.md) · *markets*
 - [UBS’s bumper profit both helps and hinders its case on capital rules](d20eb122-68ff-4a23-b35e-c78d4c27b6f1.md) · *lex*
 - [EU warns Hungary and Slovakia on fuel price discrimination](9bfd255b-cd4d-4ad6-9e24-d06966452372.md) · *ft*
 - [Uber adds hotel booking with Expedia in ‘super app’ push](c42365d4-2526-40ab-a148-a314f66d1a04.md) · *technology*
+- [Starmer arson suspects ‘recruited’ on Telegram by Russian speaker, court hears](b3d6144e-9d9e-4966-bff0-5c15a9e02c59.md) · *ft*
 - [Wild Scottish salmon catch drops by 40% in one year](af094836-2144-46f0-8079-2554e4fdd1f6.md) · *ft*
+- [Villa San Michele, Belmond’s 600-year-old sleeping beauty, stirs](5885cba2-0079-484e-a4c2-42c04351b122.md) · *ft*
 - [Driftwood review — vivid RSC show tackles ownership and belonging in colonial Trinidad](85a54d29-347b-47b3-8282-731c777effa9.md) · *ft*
+- [A Vast Horizon — art, sex and freedom in a world on the brink of war](821a90d2-33c1-488a-a38a-422b720ecd17.md) · *ft*
 - [The Devil Wears Prada 2: celebration of fashion magazines, or an elegy?](b0a330f7-de37-4569-9b7f-7b2517a11a3c.md) · *ft*
 - [Are work perks past their expiry date?](eb568096-a2e7-4040-ae82-c21e149f89b3.md) · *ft*
+- [Lessons for countries on the edge](5f985b19-ff2e-47c4-b407-707c1498a82f.md) · *ft*
 - [UK ticket tout ban set to be delayed for a year](1aa71ed0-b167-47d8-a216-ff4b07cdc23e.md) · *ft*
 - [GSK’s game of catch-up might just work](20f60691-839c-439b-818c-bedd391064ea.md) · *lex*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](0f22800b-5a56-4a25-beea-f171aad8a278.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](111a6fea-c736-4265-b7ea-45fdf9609f14.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](2f45db25-1306-4257-bd8e-96744c234184.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](41fc6e6e-0bfa-4ee2-8b52-3347cb0f85ad.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](4c09b613-63e1-44ec-83d9-bae2242cdbf9.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](4c333306-8a3d-4833-90fe-b789969f1ff9.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](52cd4515-8f82-41ef-b797-4661a7c2abce.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](5c7cc933-94a3-4afa-9c51-f8e68804c613.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](6019e1aa-7b4b-4a59-9bbb-09fac5d9d19d.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](659d220c-e860-4cdb-81e2-90eedee17fa5.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](67be0f11-5720-4125-89fd-b34087697f36.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](759aa8b8-62bf-49fb-ba39-aae4157e8929.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](75f4dc2f-e3a4-4cd6-9221-1f3e8af88ae5.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](76640801-5dd9-4b79-b789-c95f33a0f305.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](8312e7d3-879c-474d-852f-ec01a89727f7.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](91252049-4ca2-49ec-93d8-b7c05b6c8abc.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](94069fe6-81f7-4909-a79b-8ae1433f9704.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](9b649674-5d90-4a55-a9de-c78959592f9e.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](9dd7789d-55fa-4518-8fea-d78ce19e9e71.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](a4829b52-c4b1-4bc0-83b9-b6a84db1bd59.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](b52cf46a-cefe-4ffe-bc5c-8137f005304e.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](bade4049-2f6b-4b83-809e-30af400fd670.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](d266ee9b-c779-4d33-81c5-6ce0d9a7fa18.md) · *ft*
+- [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](d4190f7a-f486-4215-920f-1aac8967f4dd.md) · *ft*
 - [Federal Reserve as it happened: Oil surge divides US central bank as Jay Powell’s term at helm draws to a close](ffcddd83-854f-41f8-b9c6-d7a458df2bd4.md) · *ft*
 - [The twilight of Opec](a7b57a52-e50b-43cf-940a-2bd34e61979f.md) · *markets*
 - [Donald Trump and PGA Tour reunite under gold statue at Doral](bed52801-7b92-4349-ada3-3e2d5ff82742.md) · *ft*
 - [Franco-German tank maker launches probe into bribery allegations ahead of €20bn listing](0b9e28eb-9b65-4386-91ba-b0f0423fb845.md) · *ft*
 - [Build data centres in Scotland not London, says Britain’s energy grid boss](7f854820-f4b7-468a-9fac-1c45a2493084.md) · *technology*
+- [Donald Trump’s Iran war has cost $25bn, Pentagon says](1414942a-b314-443e-8bbc-8c13fa011d8e.md) · *ft*
 - [Elon Musk says he was ‘a fool’ to fund the launch of OpenAI](4fac437f-a4cd-42ac-b1ae-f39957b7a42f.md) · *technology*
+- [Federal Reserve holds rates as three hawks oppose ‘easing bias’](4b1a6a99-a112-44a5-a2b9-76e24121367a.md) · *ft*
 - [Italy seeks compensation from Switzerland over nightclub tragedy](5261cb46-39fc-4f75-879e-7f3192f1d342.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](1471b635-4162-4318-8a84-19272cfaaa71.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](1e977b0c-bd76-4533-9717-4471bf7d0942.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](34542325-af02-4097-bd77-00d35485de13.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](52b270b0-380f-4290-a1e7-b7558e1515aa.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](590f8894-d9ff-43ca-91ab-50b8a7db665f.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](5fc52cd4-c2ca-4e32-a4af-b06bd31e1d05.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](64d3d5aa-e56a-467d-854a-84a07b3abf6d.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](7db07f7c-1736-421e-a07f-31cd0775132f.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](8c8bc074-158b-4158-8960-9a9b02eb6f2d.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](8d122ef7-e186-406f-bd6d-e9589c66e8a6.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](8e849b76-8d75-4db6-aa7e-84ae08edc1b0.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](8eb0daa8-866b-43cb-b550-93a5ef983099.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](96d35c70-b795-4b17-9c29-76e10dc180a8.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](9bad9c0b-e803-42b6-b974-7e5cbed3bf19.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](a78b70c1-ca94-45db-9421-51850a141cac.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](a809465e-f828-4ea7-ab2e-476201f2eccb.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](aef0c66c-2443-4c83-b49c-123942377c37.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](b45f3b31-ea67-4ab6-8f2e-06ac3a24dad3.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](b934037d-7fc6-4f93-acdf-a3ec75f45acc.md) · *technology*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](cd890bc9-8e60-4951-b754-81e7398d9a44.md) · *ft*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](d3c39af5-b290-4a4f-84c9-9f15c95c2272.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](dba1cb75-e1ae-47df-badc-a3e0a3a8137e.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](e529ee5c-4bfc-44f2-a09a-30114fb28d9c.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](e83afe1e-6f9e-40e4-a15d-48b7088d276b.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](f4a6490a-71b5-496a-a103-9ce3676ef144.md) · *ft*
+- [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](fe998e45-ca95-4e7b-8b5f-90d73b563514.md) · *ft*
 - [Google told staff it is ‘proud’ of Pentagon AI contract after internal backlash](e2f5f0a7-fa24-430f-b7f8-27b78041ea8a.md) · *technology*
+- [Jay Powell vows to remain on Federal Reserve board as he warns over attacks by Trump](61435876-6e33-478f-a8eb-62ec32eb5a2f.md) · *ft*
+- [Donald Trump’s $1mn gold card visa fails to excite the world’s wealthy](30f61f42-3024-4a02-bc13-0aa3823cf2f0.md) · *ft*
 - [Bill Ackman’s Pershing Square USA slides on Wall Street debut](ca9692a5-383c-4eb3-b553-3969f4c69cfc.md) · *markets*
 - [Big Tech’s earnings get ever bigger, and ever less useful](a4d5010e-3d69-4a68-a3d0-943aaa5af42a.md) · *lex*
 - [US indicts Mexican governor on drug charges](3c282646-94fc-428a-91e8-f9cad1c77d70.md) · *ft*

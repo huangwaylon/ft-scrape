@@ -1,20 +1,30 @@
 # 2026-08-03
 
-24 articles · [August 2026](../README.md)
+37 articles · [August 2026](../README.md)
 
+- [Letter: Few small companies pay New York business tax](6b770414-ace3-435f-9a8a-800a1c496eb7.md) · *ft*
 - [Japan vows further yen intervention with US if needed](5de204a4-4db6-458c-aa9a-324e6bd5e766.md) · *markets*
+- [Spain’s migrant crisis reopens deep EU rifts](e752b560-064b-4f9b-8284-99fcaae9202f.md) · *ft*
+- [The buyers of £5mn properties don’t look like they used to](95f667a2-9b86-4ef0-af15-9428eb3a728b.md) · *ft*
 - [Wall Street learns to love blockchain](7600731b-4f7f-4d38-a478-3196c565a880.md) · *markets*
+- [Can capri pants ever be flattering?](7643eac0-4396-4d07-87c7-3cfaa8691cd8.md) · *ft*
+- [Philippe Starck brings ‘modern nostalgia’ to Madrid’s Brach hotel](6b091155-407b-4abf-9169-0e78f9b340c5.md) · *ft*
 - [NHS England to revise Palantir platform data after staff concerns](bc589991-4e3a-4676-98bb-dcfd0e9e4b9d.md) · *technology*
 - [Whatever happened to prudence?](2d1226d3-48e3-47c8-9a0b-96cbb9ab8a4c.md) · *markets*
+- [Portrait of a City review — a nostalgic stroll through a century of the American urban experience](e33b5a4f-1a1c-46fd-a7ba-328507d2f9d4.md) · *ft*
 - [A second act for high-yield bonds](39f08da6-22cb-4c96-a800-379d105bd46e.md) · *markets*
 - [Ofcom chair launches review of regulator to help rein in Big Tech](69d55b1b-fa3f-420c-905a-6699d28a7b89.md) · *technology*
 - [James Dacombe, 25, triples AI chip start-up’s valuation to $3.3bn](7a8c03c7-1c33-4ba7-a768-a75fa1db9f36.md) · *technology*
 - [A digital iron curtain is threatening the global economy](90550cee-2dd4-437f-8bda-b1ff41317d23.md) · *technology*
+- [French banks warm to election financing in potential boost for Marine Le Pen](34ea6eac-6fad-4edd-b78a-6ff20bc7a63d.md) · *ft*
+- [European wildfire costs this year have already surpassed €3bn](ef7f88ca-3dc0-49c7-b995-05b1de69cc74.md) · *ft*
 - [Beefing with the Big Mac Index](942fa156-1316-47d0-ade1-7fe6efa11840.md) · *alphaville*
 - [Team America: Yen police](f6d563ee-9238-4f82-a848-79f2478326bd.md) · *unhedged*
 - [FTAV’s further reading](c816eecb-d6fd-4817-aa76-739a7ac198d5.md) · *alphaville*
+- [Reform’s Richard Tice probed over alleged failure to declare an interest](f2180678-aebb-44c5-b7ad-483db9b5ee28.md) · *ft*
 - [SpaceX’s staggered lock-up release prolongs the pain](6a8c1d6c-63c7-4d3d-8882-eb5c67b2f9e1.md) · *alphaville*
 - [ASML’s hold over the future of chipmaking is weakening](af959faa-115d-4073-b9a2-68d11018d05b.md) · *lex*
+- [Why Burnham is wrong about education and opportunity](547bc3c3-6778-42d3-9bed-fcc3d0c28068.md) · *ft*
 - [Struggling to make sense of AstraZeneca-BMS](eddbdc29-5206-4c79-9ea7-f1a06ff040f1.md) · *alphaville*
 - [Time for Andy Burnham to smile on UK science](1419a5f5-1bd7-4b89-b667-45c2789769ef.md) · *ft-view*
 - [Inside the grey market for online accounts](576c1b70-bf51-45d2-a5f0-eca2e9acc256.md) · *technology*
@@ -26,3 +36,6 @@
 - [How big was the American JPY intervention?](e279135e-cd6e-46d4-b80b-2e6b0c0901a9.md) · *alphaville*
 - [Aston Martin creditors threaten legal action after branding rights sale plan](48cd3b97-dc85-4732-8428-58fd8bfe5958.md) · *markets*
 - [Palantir forecasts greater demand from US groups for its AI software](3240e7c4-ba29-4ff3-83e5-cf2b3a5ff0ca.md) · *technology*
+- [FirstFT: Progressives versus traditionalists in Michigan](bbcf5c49-0ca3-4af4-a408-e0a723227042.md) · *ft*
+- [FT Crossword: Number 18,443](5178a892-357b-4dc1-9bae-30fda8c46d33.md) · *ft*
+- [How ‘The Millionaires’ Factory’ might shift under new CEO](2c59d5ca-1a2e-44c8-add2-6eaf74f118d9.md) · *ft*

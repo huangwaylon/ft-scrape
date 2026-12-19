@@ -1,40 +1,81 @@
 # 2026-06-23
 
-36 articles · [June 2026](../README.md)
+77 articles · [June 2026](../README.md)
 
+- [Keir Starmer resigns as UK prime minister](75ef6127-bc17-4adf-b3bd-c6957eee3f8d.md) · *ft*
 - [Apollo’s flagship private credit fund hit by 17% redemption requests](0fa4c280-2fa0-4be0-9fac-054cd49e87fa.md) · *markets*
 - [KPMG Australia’s chair and senior partners to depart in wake of audit scandal](83998a0d-5c6a-47cb-913d-6a76f0ca40bd.md) · *technology*
+- [What’s next for the UK after Starmer?](99e49273-f4b3-4f2c-92ff-7bcf58217a3f.md) · *ft*
+- [Netherlands to open up €1.5tn slice of pensions market to foreign providers](d05917ba-2cf3-4041-ad0c-f53209bdfd5d.md) · *ft*
+- [Can the inside live up to the outside? — a radical renovation in Hampstead](7a5cf2bd-989d-457b-9e88-0a8d7203bed4.md) · *ft*
 - [Eli Lilly deploys weight-loss cash on ‘App Store’ for scientists](d524396a-4986-46e9-9a93-a982e330d157.md) · *technology*
 - [Indonesia stock market reforms could prompt delistings](f7b73c2c-31f1-4087-a8a5-a3a399d58979.md) · *markets*
 - [South Koreans pour AI stock windfalls into overheated property market](4a7137ff-903f-4246-96bf-4919ccb53543.md) · *equities*
+- [Postcard from Golden Pond, by Ernest Thompson](872d9867-9e47-4cd7-81eb-80c8c0c7619f.md) · *ft*
 - [An AI venture soared as it touted links to Donald Trump. Now it’s fighting for survival](4a791092-5cb7-4aca-b434-8bd2fc1dac3d.md) · *technology*
 - [Nvidia’s Kimberly Powell: We are reinventing the doctor experience](d82f357a-89f6-41e4-930c-00b52a2a5df9.md) · *technology*
+- [How London fell back in love with trattorias](bb9cac1e-97b7-4dc1-853b-fe29a12f7231.md) · *ft*
+- [UK businesses reject calls to rejoin EU, says CBI chief](1ddeed00-6fe5-46a0-af83-a9beea35bfd7.md) · *ft*
 - [Top carmakers warn EU tech sovereignty drive will raise costs](3b9c9683-f137-4459-adc9-3679b8899c07.md) · *technology*
+- [Slavenka Drakulić, Croatian writer, dies aged 76](3cb0d8a2-8cc8-4131-b7da-0f6551f2d413.md) · *ft*
+- [Business elites fume as Sanae Takaichi shuns Japan’s smoky back rooms](cd448a8c-d161-4896-a515-7e0cb3ca578d.md) · *ft*
 - [How Europe’s refineries helped save your summer holiday](90c952ad-5a85-4981-878c-e9abd6bbe3f6.md) · *markets*
 - [Citadel: the hedge fund that became an energy giant](3d0842dd-a8f4-435d-b888-5587b4b9eeda.md) · *markets*
+- [New York’s green energy rethink is a lesson for the UK](13073fbb-484e-4f33-b136-ce39091365d4.md) · *ft*
 - [Private equity bosses turn to carried interest loans as payouts stall](1fe784c5-f52c-48c0-a99e-4d1b83546c32.md) · *markets*
 - [Private equity-owned vet group IVC spends £34mn on UK competition probe](05a0ed7c-ec9f-4344-92cd-904611076f89.md) · *markets*
 - [OpenAI pitches ChatGPT ads to Cannes marketers ahead of IPO](9717a042-fd09-4d08-972d-29b68f7985a4.md) · *technology*
 - [Private equity’s new vibe check](cc095686-ae83-48c7-9eb3-7dfedd51b653.md) · *markets*
+- [‘I’m not the Godfather’, Albania’s PM says](3cb689e3-8c00-486a-bd21-ffc9349ddbf8.md) · *ft*
+- [Transcript: What’s next for the UK after Starmer?](a7cedc31-b4cf-450f-a3e1-7def55ec1e0a.md) · *ft*
+- [US and Iran give shipowners conflicting Hormuz orders](5c8617a7-36ea-4ea0-b2fb-73ef15d96cee.md) · *ft*
 - [Getty Images shows the inimitable value of an OpenAI photobomb](8bf60277-d0c0-4ed8-b9b0-5fd3ec640f6b.md) · *lex*
+- [Rejoining EU is ‘mirage’ but UK must get closer to bloc, says minister](f0b3f918-c13f-4164-9eb2-e1aa78ca1d29.md) · *ft*
 - [Kevin Warsh is throwing the reaction-function baby out with the dot-plot bathwater](8d6ab8b6-e4ce-4103-9f99-6cb2cb63a3fe.md) · *alphaville*
 - [Higher rates and US stocks](7076c493-7cc7-48df-b5ca-fadd3dd90b6d.md) · *unhedged*
 - [FTAV’s further reading](e168bcb2-5923-4ef6-9dd5-c08a67a17790.md) · *alphaville*
+- [Heineken taps coffee executive to tackle sliding beer sales](f10dcd3b-0245-40fe-b1c4-6b2e0d0e2d9b.md) · *ft*
 - [US chipmakers lead Wall Street slide on interest rate rise worries](10623865-5ff4-4357-9293-3c4ec841d1c4.md) · *markets*
+- [StubHub UK ordered to pay £1.5mn penalty for ‘drip pricing’](16a48446-7c91-47d8-b0b6-d4dafb96307a.md) · *ft*
 - [US and Qatar claim EU methane rules will trigger gas supply crunch](911681ac-7d4f-411d-a691-eca883ef6262.md) · *markets*
+- [Germany seeks to set up Swedish-style public pension fund](76f3a074-c0d0-4585-adf3-88d8d43f2d08.md) · *ft*
 - [Renewable energy group to raise $3.6bn in China’s biggest IPO for 4 years](5e9c038f-c100-4d4c-bb59-8173bed5474a.md) · *markets*
+- [Stream of cabinet ministers throw weight behind Andy Burnham](70332195-4151-4c8c-b516-7358d8e8969a.md) · *ft*
 - [Auditor to Gupta steel empire fined and banned over ‘egregious’ failures](15812372-628a-46da-bfbd-1a0346b16860.md) · *markets*
+- [24 ways to rock pastel shades](f5bb65de-debc-491a-ac9c-32049c77c9dc.md) · *ft*
+- [Airbus and Leonardo call for European space champion to take on SpaceX](d2489175-c9df-435c-87f0-d4bb9915bb6e.md) · *ft*
+- [Trump ally blocks Czech president from Nato summit](09aba92a-bbee-4115-96b7-f17ee91c8dd9.md) · *ft*
 - [Could the energy shock kick-start green steelmaking?](62426cb8-e60c-462a-b44a-34688f728ee1.md) · *markets*
+- [Parents fund aircon for schools as UK heatwave forces classes to end early](f8daabe0-3282-4ad2-a96d-3ccbfbbcba20.md) · *ft*
+- [Zelenskyy may have the last laugh over Trump](b822bb89-a0b5-4e5f-8de3-3e53aa04c4d4.md) · *ft*
+- [Ten tensions in the Kevin Warsh Fed](8c28c22c-fe35-41d9-a80e-ef0e09b47017.md) · *ft*
 - [The Three AImigos versus The Magnificent Seven](98582580-20ed-4205-9ef2-4d56657b0004.md) · *alphaville*
 - [Things look bad for IT consultants — but not that bad](619e3bb0-759d-46b6-99cd-389aa13c5480.md) · *lex*
 - [US rare earths miner Energy Fuels buys German magnet group for $1.9bn](7bac2a83-aa2e-412e-bcdd-e9454bd46f75.md) · *markets*
+- [‘Successful foundation’ set for new US-Iran deal, JD Vance says](13f4d592-0611-4199-847d-d2a4abc9eda7.md) · *ft*
+- [The 10 headaches Starmer is handing to Burnham](66d3b71d-0039-48a2-b501-0b421ccc1926.md) · *ft*
+- [Europe remains the World Cup’s centre of gravity](3e16fd14-afb8-4205-b35a-0eeb15e4d437.md) · *ft*
+- [Crowd-pleasing clothes at Milan Men’s Fashion Week](ef7fe472-ec42-4253-81c5-5bf987b5e208.md) · *ft*
+- [Andrew Tate must return to UK before being told accusers’ identity, say prosecutors](17fe4bbc-d9c1-4b43-bef0-5cf05d357942.md) · *ft*
+- [Fairytale economics holds the UK back](922ccd31-9af5-4ae7-be8d-642cf31912cb.md) · *ft*
+- [Vladimir Putin sours on Donald Trump over his latest Ukraine shift](e08ee46f-8460-456a-977f-a29cc2bda8ef.md) · *ft*
 - [Drone start-up Stark wins more funding from Peter Thiel-backed firm](b4ad236f-de4b-4ca3-a028-9575d0e61895.md) · *technology*
 - [Big Tech critic loses House race in New York as AI lobby flexes political power](e2ceff59-5afe-4cf2-9693-4c167a7fee2f.md) · *technology*
+- [US manufacturing jobs fall at fastest rate since pandemic](fbee05c0-03bb-4907-9390-ef56155a4579.md) · *ft*
 - [SpaceX tests its reality-warping powers on bond market](9669a946-be26-4790-b52a-3ca7df055cd4.md) · *markets*
 - [The US Treasury market rests on shakier ground](fd5b3c1e-b5b2-41d2-839f-c437f5f40232.md) · *markets*
 - [US Supreme Court limits scope of foreign human rights claims](e4dee67c-d709-434c-b5bf-045f1603bbff.md) · *technology*
+- [Eli Lilly and Bayer hit out at Germany’s spending on new medicines](1c2ba206-6111-464c-98e9-711741e33037.md) · *ft*
 - [SpaceX pitches investors juicy yields in $25bn bond deal](7ea76b60-ea21-4e50-b0e2-bbcc842af289.md) · *markets*
+- [UK tax loophole used by Shein will not be closed until October 2028](0de9f6d1-8bfa-4cf2-8015-7aaa4c5a3043.md) · *ft*
 - [Alibaba sues Pentagon over inclusion on Chinese military blacklist](23944164-b81a-4296-8b85-7d3648f1753c.md) · *technology*
+- [Transcript: Can anyone challenge Andy Burnham for PM?](12b654d0-576c-4169-a351-bd33f026b241.md) · *ft*
+- [Acclaimed bankruptcy lawyer James Sprayregen set to join Paul Weiss](0965a607-f6e1-4553-a631-abd3533bc22b.md) · *ft*
 - [How to surf turbulent markets](30c26a85-a55a-48cd-be1c-86348d270a78.md) · *markets*
+- [Transcript: How to surf turbulent markets](9ba55bc2-0625-49b3-a6cd-600ad5037f00.md) · *ft*
+- [Senate approves war powers resolution aimed at reining in Trump on Iran war](75fbdc7f-73a8-4a7a-a49d-738d75ad8d1a.md) · *ft*
 - [EU joins US pact to break reliance on Chinese AI supply chains](681c33a0-dcb4-4a82-9aa0-8a9172f7e5bc.md) · *technology*
+- [Germany scraps plans to build its biggest warship since second world war](2ceb7472-a7bc-447e-a037-7925f037b9b5.md) · *ft*
+- [FT Crossword: Number 18,408](e6a356de-e630-4136-a14d-a38a22be014d.md) · *ft*
 - [Hormuz closure strands almost 1,200 cargo ships with $125bn worth of goods](4d3dd2b7-cb6b-410b-8c15-203904f32294.md) · *markets*
+- [British households not electrifying fast enough, says government climate adviser](691a7700-690f-4465-9cb1-c5ba393a60f9.md) · *ft*

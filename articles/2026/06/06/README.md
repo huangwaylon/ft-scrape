@@ -1,19 +1,42 @@
 # 2026-06-06
 
-15 articles · [June 2026](../README.md)
+38 articles · [June 2026](../README.md)
 
 - [India’s exam fiasco fuels rising youth discontent](820ec21b-20fb-48b2-95e6-5b82fe26e567.md) · *ft*
+- [Crisis engulfs one of world’s biggest free school meals programmes](a576f8d7-9966-49e8-ac4a-deb6d3512157.md) · *ft*
+- [US and Iran exchange strikes in new threat to shaky ceasefire](ea62e338-1730-4fdd-996c-efcfe36561bf.md) · *ft*
+- [Four stylish city suites for longer stays](9136d8fd-56f9-4521-aed2-3698eeb4bce1.md) · *ft*
+- [UK first-time buyers turn to Grandpa and Grandma for financial help](195d864e-4655-44bd-b567-21567d21a0fa.md) · *ft*
+- [Delicious gelato interiors are back on the menu](82f69952-df33-4445-bdfc-0a7d5d96c8c2.md) · *ft*
 - [Can Hollywood ever get aliens right?](a5b68862-74e6-45f9-a365-d8774e201c16.md) · *ft*
+- [Rory Kinnear: what I discovered while directing Debussy](2a00adaf-2f61-43d5-b407-6066cc86a4b2.md) · *ft*
+- [HTSI editor’s letter: this is what modern luxury looks like](dba35c6e-a2c5-41db-b63c-da8d9a6ac1e8.md) · *ft*
 - [Police in England and Wales told to halt AI use in court statements](229e5949-3ebc-4151-8a86-a01b5e259241.md) · *technology*
+- [‘Let’s just call it damn good’: Jay Rayner reviews Wild Izakaya, London](11b953af-5493-4053-a442-6a1f8f3376c8.md) · *ft*
+- [Grime poet Debris Stevenson on her reinvented Cyrano](d45a2657-659f-4c37-ab20-574170524f8c.md) · *ft*
+- [10 numbers you need to know if you’re planning your retirement](fc5a001a-ef1c-4b35-8b8e-536736fd3e8a.md) · *ft*
+- [Time’s up for Swatch?](577349da-1e27-4b89-bc76-b4bbaff42cdd.md) · *ft*
+- [The remote shooting lodge reborn as Scotland’s most expensive hotel](da1ce597-6231-44d0-82d4-badfed23dd93.md) · *ft*
+- [The mathematician vs the former football hooligan](b05bdd31-e0dc-47dc-a5a2-5cecea4429a8.md) · *ft*
+- [Politicians and the bond markets: lost in translation](2a640938-ddef-4968-be05-d9e23e0c762c.md) · *ft*
+- [How Anni Albers wove her demons into her work](1d6d5b6e-064a-4874-83ac-60dacc60c87a.md) · *ft*
+- [Ireland’s plucky wine underdogs](83687485-f310-475d-b57a-417bb4b54f29.md) · *ft*
 - [Why images of beauty matter in dark times](099f09ff-9a08-4696-af84-4e56a6bc7072.md) · *ft*
+- [Why bother with university?](2e9a837f-3c27-43ad-9f30-eb8d4cbe67b2.md) · *ft*
 - [Are US Treasuries becoming a financial chokepoint?](42e253c8-f519-4638-be02-53bf161a9641.md) · *markets*
 - [Can AI save a company’s soul?](bad7c845-d7b5-45eb-acb1-1299ccd9dacf.md) · *technology*
 - [Directors’ Deals: BP veteran hives off nearly £2mn in shares ahead of Manifold brouhaha](7c111b20-f3ab-4865-a1c5-baa3bd9c9755.md) · *markets*
 - [Wasting China’s solar panel surplus is madness](b6cac184-75a4-47ab-94c5-5eb8c92cd407.md) · *markets*
+- [The Tories, Restore Britain and their ‘shared enemy’](c88c02dc-ace1-49fc-af71-e828d9f6794f.md) · *ft*
 - [In World Cup season, choose your financial trophies carefully](1bec5cdf-87eb-4270-bdd3-fdd6fab49eca.md) · *lex*
+- [On yer bike! Freud and middle-aged men in Lycra](5f72603d-11a7-4032-a57f-a7a456737a6a.md) · *ft*
 - [Investors wake up to the merits of sleep biotech](0c71ad46-6d76-4ff0-a952-76329881eee5.md) · *lex*
+- [AstraZeneca chief warns group could withhold new drugs in Europe](77601730-651c-4f1a-bd64-420593cd81ed.md) · *ft*
 - [How Monaco changed for F1](9e8f543f-416b-4d24-9186-50ea522cf8e0.md) · *ft*
 - [Chart of the Week: Pricing the oil inventory drawdown](c9b5b0d3-e9f8-489f-b85a-835ded2837a6.md) · *unhedged*
+- [One billion pints: beer giants prepare for booziest World Cup in history](d179e4f1-4f40-489f-a8c4-77d727b85948.md) · *ft*
 - [Democrats roiled by allegations against Maine Senate candidate Graham Platner](0b82963a-0225-484f-8b94-012c85c362d5.md) · *ft*
 - [Oil tanker owners fear market crash after Iran war drove record profits](786f23d9-876d-4c56-a9e8-67ac5b78cd49.md) · *markets*
+- [School IB Maths class: What if remote working, not AI, is to blame for weak junior hiring?](a1eeac8c-89ed-416f-9bf9-1c7473ca1aef.md) · *ft*
 - [What we know about the plan to give Americans an equity stake in AI](8559a3f9-86de-4a1c-8a75-6623e83e6a00.md) · *technology*
+- [Bouygues Telecom consortium agrees to buy Patrick Drahi’s SFR for €20.35bn](64686829-95e6-4af2-8568-579684606403.md) · *ft*

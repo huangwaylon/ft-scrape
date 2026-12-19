@@ -1,14 +1,17 @@
 # 2026-02-18
 
-98 articles · [February 2026](../README.md)
+108 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,297](823db7f1-6c96-4272-bd6c-4a4196f2e16f.md) · *ft*
 - [John Lewis hands shop floor staff 6.9% pay rise](d9237b2d-c889-4fe0-bfd2-27d7029493dc.md) · *ft*
+- [Reform UK pledges to keep fiscal watchdog if it wins power](2caa8741-e8eb-4d34-a5d6-2779c68931db.md) · *ft*
 - [Letter: Nature loss isn’t reversible. It’s not like a tax cut](35024587-d4db-4e47-946b-a310d41071a1.md) · *ft*
 - [Letter: The Treasury is having a chilling effect on regulators](841b34c3-fe40-4a45-996a-caf529261c9b.md) · *ft*
+- [Letter: Starmer’s aim should be ‘a higher pay economy’](f765c97e-28b8-43a2-80ce-36844f897594.md) · *ft*
 - [Letter: A Mandelson data dump? I say ‘bring it on’](2419cb1a-16b8-4a41-8b78-5ce82403554e.md) · *ft*
 - [Letter: Manchester’s mayoral myth](d61014cf-754f-4c25-a555-55173d9e056b.md) · *ft*
 - [Beijing backs brain implant push to rival Elon Musk’s Neuralink](2c72c0e6-147d-4c53-9008-0d47cb63c085.md) · *technology*
+- [Letter: Can the US take any comfort from Roman history?](64b1e5d7-8ebd-43cc-9740-cc52acf1756e.md) · *ft*
 - [Perplexity drops advertising as it warns it will hurt trust in AI](6eec07a5-34a8-4f78-a9ed-93ab4263d43c.md) · *technology*
 - [Warner Bros tells Paramount to make an offer it can’t refuse](dca0cf5c-a155-4ede-a2ef-153d2e7261d6.md) · *ft*
 - [Artificial intimacy: The delusion machine](ee91dc0d-6db6-433c-8eec-31bdb0727f71.md) · *technology*
@@ -20,6 +23,7 @@
 - [British beef farmers face double hit from changing climate](49aedd71-6e96-499d-904e-60b167697bdb.md) · *markets*
 - [US restaurants downsize meals to counter anti-obesity drugs and affordability crisis](8ba1cae7-957d-4e02-a707-14d501e146fc.md) · *ft*
 - [Maternity care is broken. Who can fix it?](24e09145-cd66-4e73-8800-2f13ea18ff2a.md) · *ft*
+- [‘Everybody wants a nice house’: inside the rapid rise of Omaze](eac4ca82-e533-44e5-9842-0054e67a66ab.md) · *ft*
 - [The private sector elite enjoying steak through Cuba’s crisis](abe8a14e-5270-4992-bdb1-e56b8bc74d70.md) · *ft*
 - [Synthesia's Victor Riparbelli: forget everything you know about video](26595ae7-a338-4abf-8b45-1f7e66e34694.md) · *technology*
 - [Eni plots return to oil and gas trading as it eyes rivals’ profits](e5460d73-f1d5-40f0-9ea2-1f5b43600067.md) · *markets*
@@ -52,6 +56,7 @@
 - [Transcript: How a private equity pioneer lost its grip on the market it invented](dd546473-8edd-4a3f-8aa5-b97716c4a64c.md) · *ft*
 - [US and Japan unveil first mega-projects under $550bn deal](96bc9b3d-150d-4a21-8be9-29bdf45695af.md) · *ft*
 - [Flipping out over the latest attempt to change sovereign bond contracts](18ffe41e-ef7c-42cc-85c1-6f1161b1d4c3.md) · *alphaville*
+- [Few signs of progress as US-led Ukraine peace talks grind on](6fb28649-e391-457d-ae51-58fcfddfe3b6.md) · *technology*
 - [The software sell-off, part II](4f5a87f6-4461-4132-9795-27bd628dd1d3.md) · *unhedged*
 - [UK inflation falls sharply to 3% in January](5425e44c-8760-4639-9305-2038de8825a9.md) · *ft*
 - [Glencore seeks big-ticket deals after Rio Tinto megamerger collapse](91bec70b-ccf5-4b8b-adc4-98dfe48424c9.md) · *ft*
@@ -69,6 +74,8 @@
 - [Orhan Pamuk’s The Museum of Innocence becomes an awkward Netflix series](772f72b9-d6da-4f12-8719-1580cc6973b8.md) · *ft*
 - [Six shows to see in Los Angeles during Frieze Week 2026](3f53db66-807d-4f6e-9625-aee6fdc706a1.md) · *ft*
 - [The great mass-market migration by big-name designers](c7617f8a-5983-46a1-968c-762fb6742093.md) · *ft*
+- [The human cost of Trump’s environmental rollback](6abf2310-ac4a-40ae-b1f7-142a21abf2e4.md) · *ft*
+- [Russia-Ukraine talks yield ‘some progress’ on ceasefire, says Zelenskyy](06a091bb-026d-4e59-9b76-9f7617b6e7f5.md) · *ft*
 - [UK flat prices fall after sharp drop in London](63c32095-c829-467d-96e9-5b9198e0e2ad.md) · *ft*
 - [Reform UK would bring back two-child benefit cap, says Robert Jenrick](8cc521b9-eb91-4280-97f5-4031c36f1a42.md) · *ft*
 - [‘Not all ultra-processed foods are the same’ — what next for the food industry?](403a997c-a15e-46e3-8c82-9a9b2c72be63.md) · *ft*
@@ -86,12 +93,14 @@
 - [Warrington council asks government for £354mn to avoid bankruptcy](36b90dd5-9e5c-4636-b717-7b35f7b9206f.md) · *ft*
 - [Trump administration reverses move to block Moderna flu vaccine trial](700beae3-8ead-4833-840b-319de233ce9b.md) · *ft*
 - [New York Knicks owner explores split of basketball and ice hockey franchises](d1b61c16-b881-44fd-a587-79a14cc716e1.md) · *ft*
+- [Gut ‘missing microbe’ in western babies raises health fears](59286b41-9658-4b4a-b924-1490e7e53f63.md) · *ft*
 - [Donald Trump adviser says NY Fed economists should be ‘disciplined’ over study on tariffs](731f8c9a-bb7f-4388-a551-e63ac6a20a7f.md) · *ft*
 - [Who pays for the US tariffs? The answer may not surprise you](c39db923-50ec-424d-bd8a-5bdc52fbf32b.md) · *alphaville*
 - [AI fever sparks Raspberry Pi meme stock frenzy](824aa5e3-e86f-4da4-bde9-bb705d6ba20e.md) · *technology*
 - [Apprenticeships get a glow up](b5a76fc6-d26d-476f-ba7b-9d30c457a43c.md) · *ft*
 - [Does ChatGPT think you’re Welsh too?](0c91cdce-ddf9-4c1c-9171-395ccf56573a.md) · *technology*
 - [Saudi Arabia’s AI venture Humain invests $3bn in Elon Musk’s xAI](c3b9036e-f385-4b13-9cb0-d12f5848caba.md) · *technology*
+- [Ministers look at slowing plan to increase minimum wage for younger UK workers](594a33bb-9715-418b-bce1-fd2bcec31ff9.md) · *ft*
 - [An old party touts a new beginning in Bangladesh](ae48e0a3-4947-43b2-a04f-e7550ae54c93.md) · *ft-view*
 - [Federal Reserve officials warn progress towards inflation goal will be ‘uneven’](5231da49-e62a-4dfa-bc5a-77fcf0596aa1.md) · *ft*
 - [Trump renews attack on Starmer’s plan to cede UK ownership of Chagos Islands](06e5f12f-f6aa-4a8a-86f8-7f1b2cea3610.md) · *ft*
@@ -100,3 +109,4 @@
 - [FirstFT: Wall Street’s long-hours work culture returns to the spotlight](9f82858d-b461-4c77-8865-bd538c325ccd.md) · *martin-wolf*
 - [When China is chic, European luxury brands should worry](f8399189-35e7-46b6-ba81-68812b68eb94.md) · *lex*
 - [Canada’s Liberal Party inches closer to majority as third Tory MP defects](6796582c-4315-41cd-8a36-8e6b786beaa8.md) · *ft*
+- [‘Tetris’-based therapy shown to help PTSD sufferers relieve symptoms](e185a5ed-833e-416d-9a10-e0178754dde0.md) · *ft*

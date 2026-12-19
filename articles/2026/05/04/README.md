@@ -1,13 +1,16 @@
 # 2026-05-04
 
-74 articles · [May 2026](../README.md)
+98 articles · [May 2026](../README.md)
 
 - [Letter: How London galleries were better in the Victorian era](159e18ca-b27c-4f22-9c39-949c8c078008.md) · *ft*
 - [Letter: It’s a ‘moral obligation’ to help younger generation](81074e47-bbab-42a3-8bda-9dcfaff5e4a8.md) · *ft*
+- [Letter: US overstates threat posed by EU methane regulation](b59a8492-9d0d-4cf6-bfb9-dadf5549516d.md) · *ft*
+- [Letter: Use English law and the City to relieve Africa’s debt](ec134d1a-6f29-45fc-9ded-227ca482084c.md) · *ft*
 - [Letter: The test for Europe’s new merger rules](7ca411ae-9f4c-44b1-8586-ad354a7da0f6.md) · *ft*
 - [Letter: Germans accept France’s ‘force de frappe’ as security backstop](0a76100c-e2f1-48eb-8d23-f7c35ce5e539.md) · *ft*
 - [Ebay weighs GameStop’s unsolicited $56bn offer for online marketplace](31bfd02e-a02e-45fd-ad46-51544b1a3a8a.md) · *technology*
 - [Asia’s economic pain deepens as Iran war drags on](c38d86b3-81fc-46fd-af0e-7b66e140676b.md) · *ft*
+- [Toxic Legacy: Bonus episode with Samantha Power](bc588c97-216a-4297-85f9-42ceb1f44dbe.md) · *ft*
 - [Global industries squeezed as Iran war enters third month](bdcee180-3e4e-4f3e-8548-ce7a0f874492.md) · *markets*
 - [Restaurants lean on AI to cut waste and reduce costs](2e42518a-fca1-482e-9aed-4cfebe53e6ae.md) · *technology*
 - [Start-ups move fast with AI-generated code](72df4c85-2451-4c9a-a28f-fea9426747b6.md) · *technology*
@@ -16,34 +19,46 @@
 - [Wealth managers insist AI can work in their favour](3e043e10-b1a9-4923-8d82-1233f0af32c3.md) · *markets*
 - [Saudi Arabia touts new use for Neom port after Iran war](5a92811f-bd14-4be3-8b77-5edc12461cf5.md) · *markets*
 - [Water utilities jettison listening sticks and embrace AI](b93fd27c-6906-4d7d-a47e-745cff666226.md) · *technology*
+- [How to do the Venice Biennale without the burnout](0715498b-191e-45f2-b39b-f93b19adc4fa.md) · *ft*
 - [Iran’s covert war on opponents abroad](63ddff5f-2d47-4a5b-9ba5-e543ac756717.md) · *ft*
 - [Demand for active-shooter insurance stoked by rising US political violence](575fb8de-0c66-4182-80fc-69e6fa097e41.md) · *ft*
 - [Europe ‘naive’ in clinging to old economic model, says central banker](1c256ede-d7b6-4737-88f3-442cbf3351e5.md) · *ft*
 - [The land of milk and no money: UK farmers are in a fix](6702ed00-f658-4916-a41b-08f3b37148fd.md) · *markets*
 - [Lessons from the agentic AI trailblazers](83d514d0-5553-4341-a225-02d8dd28ade3.md) · *technology*
+- [Erwin Wurm: ‘I once made a Fat Ferrari for a collector in Aspen’](e27fc063-cffe-4818-a4d6-e240ce95db38.md) · *ft*
 - [‘It’s crucial’: how AI is reshaping the fragrance industry](34d903f9-c92f-4292-9e03-112149522951.md) · *technology*
+- [Can gardens really save the world?](8f613599-9439-49bd-adb6-c45991d087e2.md) · *ft*
+- [Control Science — a one-sided case against managers](b5900698-bcce-4e5d-abbf-45562cee1180.md) · *ft*
 - [Heat pump sales jump as consumers recoil at high fossil fuel prices](571e9cc4-1b32-49ef-bc82-e550e9404d8f.md) · *ft*
+- [The law firm that shaped Wall Street and the world](81ef308d-97d2-40ca-a6f6-333be7827453.md) · *ft*
 - [Testing children for lead poisoning would be ‘game-changer’, says ex-US diplomat](927d200c-6568-450a-ac7c-d683d0c0d318.md) · *ft*
 - [How America’s retail army came to rule the stock market](ee8a0604-84cb-44da-bb33-f36818944581.md) · *markets*
 - [Gilt traders warn of ‘swing to the left’ as Labour faces electoral losses](f1238af5-39cb-476e-9ac5-828225a13bb8.md) · *markets*
 - [What sunglasses tribe are you?](0b3c0c59-1398-4eba-ac02-d5fb6a203ff4.md) · *ft*
+- [How the UK’s ‘King of Trainers’ ran into trouble](f4259202-3181-45d4-86cb-a6c48f3fd949.md) · *ft*
+- [Meloni fails to hit high note in Italy’s culture wars](b50314e4-7b00-45ce-9260-533c4706fd0e.md) · *ft*
 - [Airlines slash flights as fuel shortage fears mount](481022cf-83f6-4d55-8a76-08f6d22b20e6.md) · *ft*
 - [UK pub groups betting on World Cup to counter sluggish consumer demand](a509ac90-1e3d-4426-87e0-1ce658d39d03.md) · *ft*
 - [Who are Reform UK’s voters?](dbfee971-7728-45c5-be32-ce41aae3965c.md) · *ft*
 - [Vladimir Putin hunkers down for fear of assassination](fe70c89e-b5d7-4f89-8eb4-83afbe721d7c.md) · *ft*
+- [Greg Abel tells Berkshire holders, be patient](754b85e7-705c-4ead-8980-10de231fe53f.md) · *ft*
 - [UAE fertiliser giant resorts to trucks to shift product out of Gulf](11a513b6-e0bf-4973-abfc-1d76cf9796ab.md) · *markets*
 - [Trouble for Labour across a scrambled political map](2e031fcc-35ec-4277-a399-e43485774f4f.md) · *ft*
+- [Transcript: Global industries squeezed as Iran war enters third month](f48aa397-f6eb-4ee7-bb57-a5c639041e15.md) · *ft*
+- [EU leaders to meet Starmer eyeing Ukraine, migration and steel pacts](efbe178f-a960-4593-9c25-cab048c3b613.md) · *ft*
 - [More than double the gas stuck in Hormuz is wasted each year, IEA says](fdc6aa8a-538a-4f1d-b1b9-a0ce0cd2a5ac.md) · *markets*
 - [AI + Halo = $$$](98dd891a-86fb-45dc-9d47-c07798f6a907.md) · *unhedged*
 - [Inside China’s massive $3tn overseas acquisition spree](2b2fab66-16ea-48a7-a4cd-93022d8a13d2.md) · *alphaville*
 - [Our pension funds are not quasi-government money](50d6e9cc-7386-4d93-845b-946bd7b4234c.md) · *markets*
 - [Iran warns US Navy over Strait of Hormuz as UAE intercepts missiles](483a0aa0-f1c8-4960-be68-c6ea3e9ea3d5.md) · *markets*
+- [Singapore and New Zealand strike ‘world first’ supply-chain pact](d9e48c9c-4c6f-4ac9-8fe1-a50272697d3e.md) · *ft*
 - [‘It’s just maddening’: America’s small businesses left out of Trump tariff refunds](1267b206-b0d3-4aba-9277-6a10d0befbc9.md) · *ft*
 - [The US decoupling from the global gloom has limits](1930dd42-8058-46f4-beaf-52562e07a49c.md) · *equities*
 - [Canada’s beef producers say Mercosur trade deal will devastate industry](cc3c23a5-2b98-4bf4-a08f-d2e15f00637d.md) · *markets*
 - [Narendra Modi’s BJP wins historic landslide in key Indian state](8656d0a1-2fd5-4392-9636-12b55f4abcab.md) · *ft*
 - [Is the US truly resilient to the energy market strife?](0cd5badd-a870-4c27-abf2-4d2e7bc6ba30.md) · *alphaville*
 - [African economies are more resilient than ever](d84cc813-777b-4729-9784-7c6d2bdb04aa.md) · *ft*
+- [The Last Movement — a beautiful portrait of Mahler, a genius all at sea](c635b379-0751-4edb-b1fa-208cd35e6e66.md) · *ft*
 - [The perilously high stakes for the next UN leader](28a32c50-2ae7-452a-818d-822895b1ce61.md) · *ft-view*
 - [FTAV’s further reading](f3e82875-dd4e-4e7b-85f6-7fb6afcd4309.md) · *alphaville*
 - [Blackstone and Goldman among backers for $1.5bn joint venture with Anthropic](01b31619-66ff-4a9d-8927-533296ae2b51.md) · *markets*
@@ -55,15 +70,23 @@
 - [Trial of Blackpool’s block trade king begins in Hong Kong](3e744f21-db6e-4bf6-b305-4d831be0065c.md) · *markets*
 - [Transcript: Toxic Legacy — Bonus episode with Samantha Power](542bc540-7a5c-4cc9-9875-1b974f8ad036.md) · *ft*
 - [Alphaville’s tepid takes on GameStop vs eBay](bcb7e990-51cc-40bb-acb5-c6d5b4e617ba.md) · *alphaville*
+- [At 100, Route 66 still ties the US and the world together](83cfeb68-f1d9-4f9e-8472-3192bc8fe419.md) · *ft*
 - [Peter Thiel backs $1bn ocean data centre start-up powered by waves](711ce313-16fb-4a12-b6be-fbed547c8a39.md) · *technology*
 - [GameStop’s Ryan Cohen is either the new Buffett or the anti-Buffett](a18c4115-7178-456c-a7ff-4b0e7f9ec9aa.md) · *lex*
 - [Trump family crypto venture sues major backer for defamation](4c68055a-263f-4237-95c6-44fc77faad21.md) · *markets*
+- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](02f6bcce-e1f4-4ce2-82fb-5f528957c9e7.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](15ce1260-3f8e-4dc4-9b40-906a0986b405.md) · *ft*
+- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](22ec95dc-d2a4-4c07-b956-cd851042ec69.md) · *ft*
+- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](26ec3c92-4258-4c10-ae8f-e331d7ba4a24.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](31c5b184-8ea8-4f2f-9de1-d81ee4d4616f.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](4e9fe9c1-a1d8-4e03-b6e2-cde1424af4da.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](688554bc-c21a-449d-b9cc-6019d5b5dc70.md) · *ft*
+- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](695c5139-9042-4baa-aa42-d581e597e53d.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](7b035a5b-fa45-471d-a296-7642e1758b10.md) · *markets*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](7d5be15c-53f2-4aa7-95ab-4e00cee79720.md) · *ft*
+- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](84b853d5-6e81-4d87-aaed-5b7d29de1371.md) · *ft*
+- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](88b60523-9b0f-4e59-809b-51f0287bb365.md) · *ft*
+- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](9ff82f4f-e7ec-4d82-be72-cdfd6a8ebb9b.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](ab7fe37a-429d-41eb-8265-340d1ca0edfc.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](e801188e-c0a7-4c20-b2e8-e98c28457aa3.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](ed91ee1f-72c5-42cc-a06e-cbb6d4bc205e.md) · *ft*
@@ -76,3 +99,4 @@
 - [FirstFT: Consumers to face more pain, company executives warn](be152f43-ae47-471a-a2de-7a90dd01fe38.md) · *ft*
 - [Citigroup sets new rewards structure for banking and wealth referrals](bc930825-6d58-4794-b4a2-dc5e2439e330.md) · *ft*
 - [Elon Musk and SEC propose to settle Twitter lawsuit for just $1.5mn](a760cb3e-b949-4120-b637-32e7464227cb.md) · *technology*
+- [FT Crossword: Number 18,364](8565c3c5-430a-4623-9635-9f17053a14aa.md) · *ft*

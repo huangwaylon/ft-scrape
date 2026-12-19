@@ -1,6 +1,6 @@
 # 2026-08-31
 
-34 articles · [August 2026](../README.md)
+36 articles · [August 2026](../README.md)
 
 - [Alejandro Betancourt: the man who would be Trump’s ‘viceroy’ in Venezuela](9dbf9c9a-b3e2-4701-b584-dca72b349716.md) · *markets*
 - [Cinven private equity co-heads on mis-steps: ‘Let’s move on’](f02b04da-c2f4-4a33-adbc-1ee170426207.md) · *markets*
@@ -10,6 +10,7 @@
 - [The rise of physical AI: can robots save US manufacturing?](fc8f86f2-96ad-4bfb-bba4-75326115aa24.md) · *technology*
 - [Tim Cook’s Apple legacy by the numbers](886acdbf-7a9d-4af3-a2e7-3c4a2e446370.md) · *technology*
 - [UK fintech Allica looks to Sweden to kick-start European expansion](e89c9f04-b574-4a09-b123-02dac8335ba4.md) · *markets*
+- [Labour shelves plan to restrict foreigners buying new UK flats](de28524f-0085-4d2a-90f3-4d555e93c7bc.md) · *ft*
 - [Will financial innovation dethrone the dollar?](1481e787-77dc-4d54-8871-8ffb369e5dd3.md) · *markets*
 - [UK investment trusts struggle to keep up the liquidity illusion](febfe4ef-95d4-4bf7-8c48-0fca02671661.md) · *markets*
 - [Scramble for gas assets pushes dealmaking to decade high](c07c2073-5003-4edf-b274-1aafd446730b.md) · *markets*
@@ -36,3 +37,4 @@
 - [Donald Trump says data centre critics ‘want to end up backwards and poor’](744c448c-858e-4398-85dc-a66cecd02abb.md) · *technology*
 - [KKR is the rare private equity firm that bets on itself](865e4bd5-f960-423c-a1bc-931074c74157.md) · *markets*
 - [US regulator claims Amazon manipulated advertising prices](bafde798-4860-45bb-9226-633a211e8508.md) · *markets*
+- [Elliott builds stake in French industrial gas group Air Liquide](3d30f551-53af-4fab-8271-3f7fd75d5cfd.md) · *ft*

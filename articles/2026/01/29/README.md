@@ -1,7 +1,8 @@
 # 2026-01-29
 
-122 articles · [January 2026](../README.md)
+123 articles · [January 2026](../README.md)
 
+- [FT Crossword: Number 18,280](6416556f-c334-43e2-8a9c-938ade6977a4.md) · *ft*
 - [UK vehicle output hits lowest levels since 1950s as companies weigh defence shift](584c178c-8092-4bac-ac0b-49d94925d277.md) · *ft*
 - [How Singapore Inc became a safe place for investors](70095c6a-2d1f-4625-b9af-b0ce57996bbe.md) · *ft*
 - [Correction: Matt Goodwin](6c47d5bc-072a-487d-a186-fc66266eda8a.md) · *ft*

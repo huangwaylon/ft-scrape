@@ -1,6 +1,6 @@
 # 2026-02-11
 
-110 articles · [February 2026](../README.md)
+117 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,291](a451eef2-fa84-4e84-9408-b61c7a7fbadb.md) · *ft*
 - [UK first-time buyers too pessimistic about securing a property, study says](67c5402a-8b56-484c-ad9b-43110182bf59.md) · *ft*
@@ -21,6 +21,7 @@
 - [Should BP get more credit for its turnaround effort?](1681bb5f-4b93-458f-bec4-839748e4420a.md) · *ft*
 - [A hedge fund’s $8bn bet on Venezuela’s Citgo](ea9b947e-8c10-4adf-b104-ea240b38aa89.md) · *ft*
 - [Romance and the city](b6f22113-7906-4f4c-8e93-9b1d2ee07c85.md) · *ft*
+- [The airlines fighting the expansion of Heathrow](9e3775bd-5e01-4cd6-a927-db4b7fb430c1.md) · *ft*
 - [Why small caps belong in your portfolio](4e3baaf1-e371-43c2-8b66-a2beb1692814.md) · *markets*
 - [High inflation punctures Turkey’s TV soap bubble](d5aa6fc5-cecd-45cf-81fb-9b06e7994e25.md) · *ft*
 - [Oh good brief: the best affordable underwear brands](f0044436-b214-4fab-b5a8-adab9eaba76d.md) · *ft*
@@ -42,17 +43,20 @@
 - [Weather-related insurance payouts set to jump after UK storms and flooding](8801345f-bd82-4e7b-9be5-d8465dded451.md) · *ft*
 - [It’s time to phase out student loans](797cbad4-745a-4706-99b6-fb4489dd2e35.md) · *ft*
 - [BP is not getting enough credit for its turnaround](3539b270-6a23-4359-927a-9f006581e0f1.md) · *markets*
+- [Swedish PM ‘very sceptical’ of French push to Buy European](bc7663cd-aa82-457e-8f49-73dc3c712ec4.md) · *ft*
 - [Syria taps energy majors to explore for ‘trillions’ of cubic metres of gas](16f98de7-5de2-4f53-b403-08c9cfbee5c1.md) · *markets*
 - [Universal’s Downtown Music takeover to get EU blessing](627adcc5-3ea2-4ed9-a94e-75adbe69a731.md) · *ft*
 - [Ex-High Court judge defends axing juries in face of legal backlash](f1b1df84-8c20-4805-bc75-d65ffcadaf59.md) · *ft*
 - [Why are fertility rates collapsing? Gender roles](e1a7fd72-9790-498e-a4ef-9380f5da1e9e.md) · *martin-wolf*
 - [Founding principal of Singapore arm of elite UK school to quit](0d850324-baad-46b4-8b92-fc31427bd180.md) · *ft*
 - [Benjamin Netanyahu set to urge Donald Trump to get tough with Tehran in Washington visit](c8efa96a-b17b-44e6-aa6b-43c5d6c5065f.md) · *ft*
+- [Transcript: Should BP get more credit for its turnaround effort?](5e564090-dc91-4ab6-8002-1a885d67d1a5.md) · *ft*
 - [The Italian billionaire with a big AI problem](2e65abd1-b2fd-4399-81bd-8ee327c9761c.md) · *technology*
 - [Transcript: A hedge fund’s $8bn bet on Venezuela’s Citgo](c8364bbb-4555-47dc-85d3-fc75f21ea6a3.md) · *ft*
 - [US House votes down tariff rule in rebuke to Trump](6088cc59-809f-4957-b4ca-a8c3f4044a99.md) · *ft*
 - [Nine killed in shooting in remote Canada town](6db03cde-73de-42ba-a32f-deb142d71940.md) · *ft*
 - [Benevolent corporations: FT Alphaville needs YOU](07c00c82-48cf-4b59-a09a-95c633106d3a.md) · *alphaville*
+- [EU should focus on competitiveness not crises, says Sweden](38c8fbf3-9b29-40c1-9d46-33b8d3c0a53f.md) · *martin-wolf*
 - [Transcript: Artificial intimacy — How to fall in love with AI](939e98f7-f1d3-4ffc-9bf0-ec7a6d7f0e0f.md) · *ft*
 - [FTAV’s further reading](2a186cf1-6f38-442e-a126-8fd914ce1541.md) · *alphaville*
 - [The US consumer is slowing](1949b730-89c0-462f-8a88-bcc556eb6729.md) · *unhedged*
@@ -65,6 +69,7 @@
 - [Monte dei Paschi director resigns after insider trading allegations](675451ab-cfe9-4872-ac0a-94cd2211b088.md) · *markets*
 - [Four stylish books to add to your coffee-table pile](98ed2edc-e6d9-4ab3-9508-e23c93a1a499.md) · *ft*
 - [Trump’s home investment crackdown is all about the suburbs](4c6bc641-f933-4a10-abed-c26626e5843e.md) · *alphaville*
+- [Lace up and swing – the jazz shoe is trending](961165b5-e635-473c-a069-8d01494ea4a7.md) · *ft*
 - [Lib Dems set out plan to replace Treasury with ‘Department for Growth’](2f78b635-5aa2-4a41-9956-e35040e96523.md) · *ft*
 - [Nickel price jumps as Indonesia slashes quota at world’s biggest mine](37455758-532a-41ce-9276-e4f1093aa100.md) · *markets*
 - [‘It was a cry for help’: the desperate attempt to save Labour in Scotland](9c3763c4-e6d7-46f9-ba56-e3081dc83e7d.md) · *ft*
@@ -72,6 +77,7 @@
 - [Shares in UK wealth managers hit as AI contagion spreads](5904b66f-2144-44d7-af24-66c075677d92.md) · *markets*
 - [Britain should pray that Starmer survives](c9a27925-47f8-4542-a165-102bca95bce3.md) · *ft*
 - [Can you have growth without environmental destruction?](441cebdd-17c9-45bb-a8b4-0b228aa021d9.md) · *martin-wolf*
+- [Kraft Heinz halts break-up plan as new chief targets turnaround](54446817-fcfe-4c45-a67a-16fe797f3f54.md) · *ft*
 - [Total may be forced to halt all Russian LNG exports, says CEO](6cd925b8-f372-4480-9101-c195731c9e08.md) · *markets*
 - [Man and Boy theatre review — shady financier uses his son as sexual collateral in sinister Rattigan revival](ff377795-cb4e-44bc-8b98-7e46d990aac5.md) · *ft*
 - [UK space start-up Orbex collapses as takeover talks break down](f59b8f57-7fcd-4a66-8196-c38eae16d30a.md) · *ft*
@@ -111,4 +117,5 @@
 - [Donald Trump orders US defence department to buy coal-generated electricity](af62f1fd-c409-4f33-8cd5-329146eb4222.md) · *ft*
 - [McDonald’s sales surge as struggling US consumers seek out value](b254dd14-c775-49fb-8c38-8462a06b186c.md) · *ft*
 - [Trump-Netanyahu meeting ends with no agreement on Iran strategy](f2ec6c84-6ff1-4b82-8c3e-e8b58254813d.md) · *ft*
+- [Keir Starmer calls on Jim Ratcliffe to apologise after claiming UK ‘colonised by immigrants’](8e28b679-f585-49f6-b010-97dc52b61311.md) · *ft*
 - [Russia blocks Meta’s WhatsApp messaging service](468ebeec-3d38-4f8c-8513-97f533d8f43b.md) · *technology*

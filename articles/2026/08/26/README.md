@@ -1,21 +1,26 @@
 # 2026-08-26
 
-31 articles · [August 2026](../README.md)
+38 articles · [August 2026](../README.md)
 
+- [Deloitte to pay Trump administration $21.5mn to settle ‘discriminatory’ practices investigation](33304634-1594-487c-9031-5fdf7adf5652.md) · *ft*
 - [China’s YMTC aims to overtake Samsung and SK Hynix in flash memory race](1b1c357f-6a1c-4ce3-bb47-980c3de4d3d2.md) · *markets*
 - [The risks of investing $7tn in AI data centres](0de90cbc-befa-4c0f-bef3-e60e538eb270.md) · *technology*
 - [The ‘Sheriff of Wall Street’ who exposed bankers’ lies](702361b2-14d6-4bf0-8498-fd330744fe53.md) · *gillian-tett*
+- [The bankers cashing in on Italy’s wealth boom](73134cc3-2ff4-43db-8d49-019bf1abb385.md) · *ft*
 - [‘It seems crazy’: SpaceX’s orbital data centre bet tests physics and finance](41e60b41-5f13-4d72-8dfc-9bab83f57fb3.md) · *technology*
 - [Granola’s Chris Pedregal: people are starting to question what’s actually useful](e2d697ec-1f8e-450d-8492-cf396ad01ad2.md) · *technology*
 - [How chicken conquered the world](6cbabfff-c549-42ce-b4a8-4a6535bf165b.md) · *markets*
+- [Berlin’s defence push draws global groups to set up shop in Germany](2fe2913f-24b7-4074-9278-3253b5b8a61e.md) · *ft*
 - [Launch date for London robotaxis slips amid TfL uncertainty](a30e563e-0bbb-45ed-a7b3-55ff595d4e66.md) · *technology*
 - [Institutional investors back Blackstone and KKR funds for wealthy individuals](6b355049-3122-4167-8a8a-ce37da73463d.md) · *markets*
+- [Note to the prime minister: you won’t find the future in the past](3d97a6f6-3c71-4e2d-acb9-371e0ca09c52.md) · *ft*
 - [The multiplying risks of financing data centres](9cb63980-cd43-419d-a7e5-42039b9fd01e.md) · *technology*
 - [Saga’s over-fifties holidays are finally turning silver into gold](128f65ff-f4ee-4adf-b045-1fe496ee6490.md) · *lex*
 - [Why today’s markets are not as contradictory as they seem](c96c25c1-b27c-4c08-a2ba-21821b39dd78.md) · *markets*
 - [Ignore Jane Austen, income investing has big drawbacks](624ae50c-3501-4f03-8ee8-a79d1c64a374.md) · *markets*
 - [Insurers pile into deals allowing banks to offload default risk](04bad7f3-1b5d-4982-9967-229886be0beb.md) · *markets*
 - [Scott Bessent’s bond intervention puts US Treasury on collision course with Fed](a50df99b-0621-44ea-a7c7-c9c685e2eba1.md) · *markets*
+- [Shein: from TikTok haul to IPO stall](12aa9298-ea67-4099-89df-4d1b0489cb74.md) · *ft*
 - [Nvidia’s $200bn ‘balance sheet-as-a-service’](9a6947bf-9d4e-4489-80b9-2178ea657a67.md) · *alphaville*
 - [Prediction markets revisited](ccc16455-b316-4c36-86c3-93c01ac3bfa6.md) · *unhedged*
 - [FTAV’s further reading](3a1e302b-bcfd-4bdb-afd4-cb18678acb21.md) · *alphaville*
@@ -25,6 +30,8 @@
 - [Iran war approaching Ukraine-style stalemate, says shipping boss](e9b2231e-79b0-40b3-a72e-6c594839e157.md) · *markets*
 - [Meta to pay up to $18bn to settle children’s social media harm case](21dcbd96-ee57-445c-a9ba-0938c49b91c0.md) · *technology*
 - [Vanguard and Victory Capital bet on scale as fund industry consolidates](1809a163-07b8-46fd-b056-7ee25d5023d4.md) · *markets*
+- [‘Cool Britannia’ is back — but it needs patrons](b0b33689-a7e4-4788-9611-52592fc46f52.md) · *ft*
+- [A Slow Fire review — disturbingly apt play for a time of UK national emergency warnings](f6e7f2bb-126c-4b9c-a1f4-bf577bd459b4.md) · *ft*
 - [Charting the trillion-dollar TAM wars](5b479f2e-6b34-4373-b65b-531b92bac816.md) · *alphaville*
 - [Dolly Parton’s lessons for business](c36f89d0-0d53-41f6-a0eb-89c5921e14df.md) · *lex*
 - [El Niño’s looming threat to the global food system](46bfb72c-6bb5-449b-ba81-87868d44526b.md) · *ft-view*

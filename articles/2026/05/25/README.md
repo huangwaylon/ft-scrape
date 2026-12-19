@@ -1,31 +1,54 @@
 # 2026-05-25
 
-27 articles · [May 2026](../README.md)
+50 articles · [May 2026](../README.md)
 
+- [Letter: Foggy Bottom indeed](1a893bad-adc4-4cc7-a808-dfa213a093b7.md) · *ft*
+- [Letter: Pension funds should not be raided like piggy banks](a817b7ea-589a-46c4-a328-1e36a9756a9a.md) · *ft*
+- [Letter: How the City confused metrics with meaning](3a8fe3bd-b902-4a2e-94f5-e3119841c7b9.md) · *ft*
+- [Letter: Issues triggered by Trump’s anti-weaponisation fund](bb531d9a-ee9a-472a-991d-f4ebd6be6fc5.md) · *ft*
 - [Letter: Crying out for a Crosland](54af2773-5cda-43d3-8bb3-e98286ddac66.md) · *ft*
 - [Letter: University and technical education are both part of the solution](5d381db5-13cc-4b2c-9f32-9ab73a2bf078.md) · *ft*
 - [AI fever and off-exchange boom grip Japanese retail traders](2cf9dacf-08ee-4a3b-bfbe-ba6b8f3c955b.md) · *equities*
+- [From “What Next”: How “Tax the Rich” Went Mainstream](e54d436f-bd54-4257-80ca-801083697129.md) · *ft*
 - [Fertiliser groups cut production as Iran war squeezes sulphur supplies](3cf63a2a-f0a8-4a3b-86e8-77476af5caf7.md) · *markets*
 - [How Europe learnt to love subsidies](b3e968c3-9089-417b-9757-95020eb0f469.md) · *ft*
 - [Tech giants need oversight to protect national security](b5dfdd31-ccc3-4f49-a166-3aa9f8621f12.md) · *technology*
+- [An ‘architect’ of style: the fashion legacy of Diane Keaton](f6c80d09-9ce0-4b4a-9b28-06b4262232bb.md) · *ft*
+- [Europe’s dealmakers warn of EU merger policy confusion](b27a9d69-d394-42e8-ace4-2e17b1aa9e86.md) · *ft*
 - [Can Exxon build the world’s biggest carbon capture business?](1ec1834b-3dd6-4872-b2e8-1f249618f8bc.md) · *markets*
 - [Say hello to the invisible hob](a904d361-3ad5-4ca9-83e7-956da1bbe2d6.md) · *technology*
+- [Duke of Norfolk to host Reform UK donors as Farage seeks to widen appeal](ebb7696a-fd26-4cef-82c7-b59cb9dd9bc6.md) · *ft*
+- [The Bolsonaro film threatening to sink his son’s election bid](35ab2032-33d8-408d-a690-61dff2b6ebbf.md) · *ft*
 - [It’s not just SpaceX: Big Tech is dominating bond markets too](ae38705c-993c-4680-8500-86d0642f85e4.md) · *markets*
+- [Bank lending to UK businesses falls to lowest level in nearly 30 years](db487a6b-ba48-4ed7-9881-83313440843f.md) · *ft*
+- [The Labour Party’s four tribes](1b5470b5-12d1-4de0-bb6a-8032d05cb4b9.md) · *ft*
+- [US consumers face looming spending squeeze as Trump tax rebates fade](60c7a1ea-9b8a-4f11-b3cb-109fade74e48.md) · *ft*
 - [HS2 paid consultancies £65mn last year in run-up to project ‘reset’](b8c90e6e-6509-4b56-8d09-7a04f3fb6545.md) · *ft*
 - [Investors can no longer rely on a ‘policy put’](dcdba95d-c997-4744-8883-018db8874679.md) · *markets*
 - [The infantilism of an ‘ungovernable’ Britain](a1334546-73e9-4149-bb13-6f0999b5db91.md) · *martin-wolf*
+- [Christian conservatism and secular liberalism clash as Fjord wins Cannes Palme d’Or](60cdc00b-fe24-46f3-b858-45eda00dc9e1.md) · *ft*
 - [Jardines signals pivot with $2.4bn Australian radiology deal](05f0337a-6f2d-401f-ba25-a31ac3dd0660.md) · *markets*
 - [Inside Chris Hohn’s Top Hedge Fund](584a0c20-72c3-4d36-9081-47627c41cf87.md) · *markets*
+- [Singapore tells banks to speed up account openings for wealthy clients](07be8870-e7f8-4101-9f0a-56049e5ae16f.md) · *ft*
 - [AI guardrails stripped from Meta and Google models in minutes](5630ed79-a263-41ed-9a1a-321617ae310e.md) · *technology*
 - [Prize draw businesses have better luck than the average punter](72686908-c975-4a88-9f57-91f750053dac.md) · *markets*
 - [Pope Leo says AI ‘needs to be disarmed’](12313f08-991d-4079-9631-9ce7ae70c3e3.md) · *technology*
+- [Iran’s top negotiators travel to Qatar amid intensified efforts to secure deal](fa47c6bc-0910-4882-afa2-3e4aedb4ab6c.md) · *ft*
 - [Italian state-backed bank to raise stake in payments group Nexi after CVC weighs bid](338792ab-878e-4d6f-afda-38cd285158d7.md) · *markets*
+- [Peter Murrell pleads guilty to embezzling £400,000 from SNP](27959ef1-e121-4178-955c-22c42e00167e.md) · *ft*
 - [UK defence secretary’s plane has GPS jammed near Russian border](a4bcea94-5a13-4449-8687-bd4833dc281c.md) · *technology*
 - [Two LNG tankers pass through Strait of Hormuz](9d2cdd87-5f4c-4ce1-a2d1-610729dd4aa9.md) · *markets*
+- [Counting the cost of New York’s sky-high food bills](d78bb2ef-c104-4173-ba38-3c0307bf0c91.md) · *ft*
 - [The 19th-century guide to running an effective meeting](a01dd0e8-b8da-4783-aff1-0cde33782071.md) · *technology*
+- [Israeli military steps up attacks on Hizbollah](016e3b6e-5324-4aa9-a82f-74ca56d88107.md) · *ft*
 - [Europe faces day of the jackal as humans help their spread](d711c236-17e7-42b0-8634-2dc314537564.md) · *ft*
+- [Simon Rattle shows his growing mastery of Wagner, from the intricate to the roof-raising](28bc9d34-05a5-4ca1-b427-5a87cf25f115.md) · *ft*
 - [The energy shock is not over yet](36345a2b-e7bc-4077-8e88-5874cf9a723d.md) · *markets*
+- [Ferrari reborn: a legend goes electric](9cdeb364-b850-4437-a2a9-71ef5b4ee310.md) · *ft*
 - [Mexico to host Iranian World Cup squad](699bb1f4-4bab-4fdf-b78d-f6963d3f43dd.md) · *ft*
+- [FirstFT: US strikes Iranian missile sites](54fb27af-2a07-46cd-8921-f4f66554829e.md) · *ft*
 - [Mark Carney warns Alberta separatists of Brexit-style regret](5c3d12ba-c959-4d84-b0ee-b9258a749cd4.md) · *ft*
 - [Reeves urges ministers to ‘buy British’ in critical sectors](dcbb9223-044f-4363-8ab6-c3d283209872.md) · *ft*
+- [How the SNP survived scandal to keep ruling Scotland](03d98695-24d6-4c30-8328-2d4426f97b87.md) · *ft*
 - [FT Crossword: Number 18,383](c42ea25b-b2bc-4819-a734-d7f9bcce7913.md) · *ft*
+- [China’s change in maths on carbon emissions masks growth, report says](78d28a07-02ac-4a86-bcae-6eb70dd948b8.md) · *ft*

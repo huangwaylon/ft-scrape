@@ -1,10 +1,12 @@
 # 2026-04-27
 
-75 articles · [April 2026](../README.md)
+96 articles · [April 2026](../README.md)
 
 - [Chip toolmaker Tokyo Electron cuts ties with executive linked to Chinese rivals](dcc1b342-0d2a-4c1d-8e69-8d201dd2dec6.md) · *technology*
+- [Correction: Nayla Hayek](d0953285-6692-4609-abc6-9df77b1abccf.md) · *ft*
 - [Letter: Trump’s Ozymandias-like hunger for self-adulation](241ac30b-5d50-499a-b3a7-17d1739df3e8.md) · *ft*
 - [Letter: Let’s have a kill switch built into arms contracts](5009db3e-7636-4bb6-b4f6-9009892ba6fe.md) · *ft*
+- [Letter: Reading the room, Oxford-style](6ed2e249-96e8-4bb8-bb1e-a1b57678dfd3.md) · *ft*
 - [Letter: I look forward to the ‘story of other people’s money’](f419a718-a481-4143-a806-8e579c272f78.md) · *ft*
 - [Letter: Debate around Clarity Act may prove a sideshow](82717a0e-65b6-4abf-8585-1770bd50e7c7.md) · *ft*
 - [Letter: When ethnic cleansing was international law](54208317-f9e8-4b05-8be1-0b2ba13603b2.md) · *ft*
@@ -12,19 +14,26 @@
 - [Letter: What an odd picture choice](dc6c3297-bec5-4b42-a8cd-f77573e7538a.md) · *ft*
 - [Letter: Minsky’s insight that stability is destabilising](249288c3-db96-46d2-b1d3-95627c9f909d.md) · *gillian-tett*
 - [Should your board appoint a bot?](082192c1-a888-4000-8796-020c83a2b4f3.md) · *technology*
+- [Senior Republican clears path for next Fed chair](fd3295e8-5bfa-4f4c-9322-fa69eac30400.md) · *ft*
 - [Brands look beyond search engines as customer habits shift](e41592d2-9916-4503-988e-1245c3a07d9b.md) · *technology*
 - [Advertisers seek to capitalise on the promise of AI](7b58bf02-cb35-4586-a087-cb8ba99c18c5.md) · *technology*
+- [The Black Death by Thomas Asbridge — portrait of a medieval killer](74d3ce96-58a6-4864-868c-b81d0bbebd4d.md) · *ft*
 - [Brands flock to sports for added reach](4e657dc7-4c55-42cb-99d3-0694893a58f0.md) · *ft*
 - [Marketers tackle risks and opportunities on social media](15d85274-8631-4c6c-b829-b02c779bab10.md) · *technology*
+- [An insider food tour of Hong Kong with chef Vicky Cheng](3b8a3169-f6d6-475e-8b9d-9569b62d568d.md) · *ft*
 - [End of the road for the ‘Mad Men’ as AI moves into advertising](a6b3a50c-4c6c-4e6f-9945-3af9fadb50ce.md) · *technology*
+- [CMOs tread line between maths and magic](0d418ac1-bc6d-406a-acb9-98327c2b4b5b.md) · *ft*
 - [Streaming services give TV adverts a new lease of life](a96490ed-7319-450e-966d-5023c4173394.md) · *technology*
 - [Consumer brands take the leap into influencer marketing](99970ef9-4a56-4121-8c6a-62b3bc7647d1.md) · *technology*
 - [Lawrence Abu Hamdan: the ‘private ear’ who investigates government cover-ups](4ff614cb-2379-4919-9db3-3fcda393d4db.md) · *ft*
 - [Private equity backers raise new conflict concerns over sweetheart deals](ded6dc6f-9632-450d-ac62-ad80614436da.md) · *markets*
+- [Why the UAE asked Pakistan for its $3.5bn back](99073d6e-4b57-417f-88fb-7a2c0e55eef3.md) · *ft*
 - [The company that defied Trump’s tariff war](10c058a9-749b-462a-93e9-11d449c04d1c.md) · *ft*
 - [Historic climate shipping deal faces ‘real fight’ as talks restart](23cccf8a-3e4e-4807-ad64-ba0b8c85cb3c.md) · *ft*
 - [The tensions behind Palantir’s efforts to transform English healthcare](36a5ae05-bfa2-4e74-af35-8ba9e3d76ca3.md) · *technology*
+- [40 years of Cambridge’s May Balls – how the establishment had fun](beca05a8-2304-4335-8d54-415074107867.md) · *ft*
 - [Never work with children, animals or escaped AI models](67b13628-7df1-499e-9c20-f3f57210dcd6.md) · *technology*
+- [FT and Standard Chartered Bracken Prize for young authors opens to entries](b378806c-f7d2-446f-a7cc-335eeed7ecac.md) · *ft*
 - [The Christian villages under Israeli occupation in Lebanon](af9a2b9f-b813-4b45-bc56-2076629dfbb2.md) · *ft*
 - [Healthcare is driving America’s economy](6b1bcbab-21d4-49a3-9940-d7550f042e5d.md) · *ft*
 - [Top central banks gamble they have time on inflation risks](7205961b-1c20-4699-b491-d9c45b278d1f.md) · *ft*
@@ -32,6 +41,7 @@
 - [Large UK companies in the dark about how their data is used overseas by AI](dc326668-b565-418f-92d3-e1266ed59f49.md) · *technology*
 - [Anthropic investors pay sharply different fees for access](25ac9fa0-2b69-4779-a598-7e095f11d73a.md) · *markets*
 - [Britain’s stealth fighter project faces 10-week funding deadline](8766b40b-7692-4173-8754-fec49180efdc.md) · *ft*
+- [How ‘conflict entrepreneurs’ are inflaming US political violence](b52113b5-5c83-408b-ba2e-b0269290e153.md) · *ft*
 - [Rachel Reeves set for new growth push after May elections](3d2e4007-dfe2-438a-96b8-b06c5d65f084.md) · *ft*
 - [UK ministers resist alignment with EU’s AI rules](b1d1f9be-7790-4227-acec-80fa34dbdbc8.md) · *technology*
 - [Transcript: Senior Republican clears path for next Fed chair](cc6f7fa1-fb45-4ee9-ae5d-1bf162eeb30e.md) · *ft*
@@ -43,16 +53,20 @@
 - [This rally runs deep](1dcc0db4-75d4-40f3-9af4-2923853caa4c.md) · *unhedged*
 - [Italy extradites alleged Chinese spy to US](4fc51f2a-306b-4de3-8dc0-6d5591ea5fdc.md) · *ft*
 - [Monetary Policy Radar preview: BoJ’s April meeting](28fba101-f308-40a5-a49f-af712c546768.md) · *ft*
+- [China warns EU over proposed ‘Made in Europe’ law](f4925d94-bd09-43bb-b0e6-8d066fcedf31.md) · *ft*
 - [North Korea opens museum to honour soldiers killed fighting for Russia](294eed45-9e16-434e-81dd-5903e2a5657e.md) · *ft*
 - [UK wealth tax would backfire, warns IFS](964d71f2-50c6-4c0b-b662-4fce0384f26b.md) · *ft*
+- [Assisted dying should become legal but this legislation is flawed](b3975c72-20d4-412f-8cda-666ad42cb402.md) · *ft*
 - [China blocks Meta’s $2bn purchase of AI group Manus](1e4c269a-5258-406c-a308-e55c3d5d640f.md) · *technology*
 - [Former Apollo risk chief says some new life insurers could struggle in downturn](0e1ddf60-1987-40ef-b07e-912937ce5cbd.md) · *markets*
 - [Five printers that are actually cool (and not annoying)](97b7ae41-5133-422a-8b87-1673b8225f38.md) · *technology*
+- [A new generation of ‘post-medium’ artists rises at the Venice Biennale](56fa3fa1-aef4-4ac2-8a19-a3c30c0cb4fe.md) · *ft*
 - [Other People’s Children by Ben Faccini — an accomplished tale of families, biological or blended](3c55747d-921b-4419-a8be-d301ae6eab27.md) · *ft*
 - [Wozzeck — the music could hardly be better sung in highlight of Southbank’s Multitudes festival](cbfe7923-c57b-4b65-9de7-dd326e81787d.md) · *ft*
 - [Are Europe and America headed for divorce?](92edf178-dcb7-4768-a511-8999f7b7f08f.md) · *ft*
 - [Should private credit be stressing out insurers?](62ccb51a-bb8c-4a9c-b5c8-1c68f0fc1b6c.md) · *alphaville*
 - [Vinted hits €8bn valuation after EQT-led deal](8410967c-c713-46d1-a5e6-42cfc3b6528c.md) · *technology*
+- [Pirates on the prowl again off Somalia’s coast](44e1c611-cb5c-4d64-a164-3932f089789b.md) · *ft*
 - [United chief hits out at American Airlines for refusing merger talks](65a1ab8b-1448-465a-82d0-4cd8cc3d2f35.md) · *ft*
 - [Romania’s Social Democrats team up with far right to topple PM](dc834e5f-d014-4c5b-851a-7e3ed7c76466.md) · *ft*
 - [And the FTAV charts quiz winner isn’t…](e40903f0-44bf-4315-8b95-31c62cb6bce9.md) · *alphaville*
@@ -61,19 +75,26 @@
 - [Why flying less won’t do much to ease the oil crisis](e5635a9b-07f8-4cb2-83ad-c610b585384f.md) · *markets*
 - [Is Tim Cook’s departure a canary in the coal mine for tech stocks?](1f1feb43-9c34-45d0-84cc-b795df897be7.md) · *technology*
 - [MPs to vote on whether Starmer should be investigated over Mandelson scandal](bf4bbb22-eed9-428c-8506-e81397a4ad53.md) · *ft*
+- [SNP vows to push for new independence vote with or without a majority](6672f983-2147-4410-a972-0bb2bd94cf39.md) · *ft*
 - [Developer says UK insisted on ‘Rolls-Royce’ upgrades for post-Grenfell works](6d2e4bfc-591e-4c96-84f6-1ba108ac1c77.md) · *ft*
+- [At 67, Louise Lecavalier is a one-woman wonder in Danses Vagabondes](8d799c7d-569a-4cbc-9399-3be28fbf1873.md) · *ft*
 - [Jain Global returning investor cash as it pivots to Millennium deal](336c945a-03fd-464e-9201-0b1cea0f4e5c.md) · *markets*
 - [OpenAI and Microsoft loosen ties in revised AI deal](20e63d1d-835f-4397-ae88-e7097be1e503.md) · *technology*
 - [The EU’s methane regulation could spark an energy crisis](bf1b0bb0-eea9-4336-bf5a-fad5117a33c6.md) · *markets*
+- [Russian forces defeated in Saharan stronghold after wave of attacks](e40ba9d0-7430-4545-8c26-c99cde5caf33.md) · *ft*
 - [Google staff urge chief executive to block US military AI use](9270ce04-558c-44e8-816f-a40219cd5007.md) · *technology*
 - [Why London’s teens need more third spaces](89c7382b-eafb-4bc0-baf0-490e9826008c.md) · *ft*
 - [Meta’s Chinese stumble suggests declining tolerance for shades of grey](bb4837d4-9357-4747-bb72-c192c6315ef0.md) · *lex*
+- [Canada launches C$25bn sovereign wealth fund to boost growth](e03d21ab-dec8-4ab1-8c99-200ba6f6c72f.md) · *ft*
 - [DR Congo creates $100mn ‘Mining Guard’ to protect critical minerals](46a534bb-7c13-41b1-b686-455d41b70070.md) · *markets*
 - [US being ‘humiliated’ by Iran, says German Chancellor Friedrich Merz](0a666824-4686-417c-9c1a-1393942cb3db.md) · *ft*
 - [King Charles and the ‘special’ relationship](7fa062f3-fb30-47c6-8a1e-a559e926a53e.md) · *ft-view*
+- [Wizz Air accuses Gulf airlines of putting politics before safety](b2308b85-8d3a-42a5-bb3f-ffebd7c190eb.md) · *ft*
+- [Alleged shooter in Washington attack charged with attempted assassination of Donald Trump](d52e2b2d-554a-4c08-87ef-a7f31420d954.md) · *ft*
 - [German energy group Eon nears £600mn deal to buy UK supplier Ovo](b9a1fda5-ca35-4608-9aad-634de9ec6ee5.md) · *ft*
 - [Blue Owl investors shun cut-price exit offer from Boaz Weinstein](634b8423-277f-437f-a613-7375d56d76dc.md) · *markets*
 - [Britain’s King Charles and Queen Camilla arrive on state visit to the US](11ba1881-9627-47eb-b171-c2802f585b97.md) · *ft*
 - [FirstFT: Oil price rises as US-Iran talks stall](347f9969-bff8-4679-a7f1-dbfb9e22df52.md) · *ft*
+- [US Supreme Court appears split on safety labels for Bayer weedkiller Roundup](6148dd67-2306-4ede-b6bf-ad0820bb5251.md) · *ft*
 - [FT Crossword: Number 18,357](49118d8d-3eea-4962-8202-f510ba48972c.md) · *ft*
 - [Honda and the power of (broken) dreams](2d089b2f-8bf2-4600-b235-0ef7f601ff19.md) · *ft*

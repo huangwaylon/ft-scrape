@@ -1,15 +1,43 @@
 # 2026-07-25
 
-11 articles · [July 2026](../README.md)
+39 articles · [July 2026](../README.md)
 
+- [Letter: Snippets of history and some unusual priorities](e728236e-7584-47bf-b588-245faccdfac7.md) · *ft*
+- [Letter: Why construction alone won’t solve housing crisis](42addaff-cfe7-4edf-99a7-cd378bda4181.md) · *ft*
+- [US lawmakers accuse Leon Black of acting in bad faith in Epstein probe](31f846e0-ad3a-417b-8328-bfd14f3d4bad.md) · *ft*
+- [Letter: Politicians have never impressed British public](5259edba-69f0-49af-9aa8-92c4e89014d5.md) · *ft*
+- [Trump attacks journalists at awkward White House press dinner](ec1e3131-525e-4577-b981-e9b763928e9b.md) · *ft*
+- [48 hours in eight great British hotspots](912df9bd-7722-4754-843f-fa877205bc41.md) · *ft*
+- [Almanac, the homeware shop where Britain and Tuscany meet](c19f2906-f55b-4c26-85fc-f300ff46af91.md) · *ft*
+- [The best way to spend the summer? Studying St Augustine](f946a4eb-860f-43b6-9586-8724ffcff163.md) · *ft*
 - [Mexico’s Claudia Sheinbaum puts faith in petrol price cap](e548b330-6621-4fc6-b72a-c6dcd50a785b.md) · *markets*
+- [Is your door furniture up to scratch?](66f0d86f-d810-47e7-95af-0b568dcc0bf0.md) · *ft*
+- [Is Salzburg Festival’s radical era over?](c826017e-a45d-42a9-939a-e027626d49a9.md) · *ft*
 - [10 essential gadgets for wildlife watchers](e0192a95-f9c9-40da-9606-56edfac8b9a8.md) · *technology*
+- [How did summer childcare get so expensive in the UK?](0ce20ef6-178e-4f8a-8a0a-e5f5cc79a414.md) · *ft*
+- [Depop founder Simon Beckerman: ‘You never lose the trauma of being broke’](b2f11d0e-6c6b-4c16-88a7-ed52036a9957.md) · *ft*
+- [The clay, the grapes and the politics of Georgian wine](9f62d669-eb92-4dec-956d-109edc3ef237.md) · *ft*
+- [The delivery driver who turned his shifts into a YouTube empire](688211ec-ffa2-421d-85cb-59bce6b1e0dd.md) · *ft*
 - [AMC’s balance sheet quest would make Odysseus tremble](e8271a1b-63fe-433f-95f8-6b3949c9e365.md) · *lex*
 - [India and South Africa lead push to amass emergency fuel stockpiles](42847a3b-f4b6-4a16-88e0-f06fdfabbdc6.md) · *markets*
+- [What’s your drink of the summer? Mine’s a cup of cynicism](385c8c3a-02b3-4e14-aefa-14aa8971e91f.md) · *ft*
+- [More than 600,000 UK high earners could be dragged into pension trap by 2032](bfe34895-6383-4906-96b9-c622d10e32da.md) · *ft*
 - [Why this philosopher turned down Anthropic](bdb3b820-905b-431e-82c0-386535755af1.md) · *technology*
 - [Dropping quarterly company reports in US may not be a bad thing](803b02dd-9d0d-43b9-8af9-24d81b1b6557.md) · *markets*
+- [What the City needs from the Burnham government](66a53961-6583-4dfb-8b74-96e6abed5db7.md) · *ft*
 - [In a glum moment for budget airlines, Ryanair may have the last laugh](47989693-33a5-4ef4-8887-b620593d7cef.md) · *lex*
+- [India’s ‘Cockroach’ Gen Z has had enough](ac19e4f4-cf7b-4a75-b591-0ca79ef62d37.md) · *ft*
+- [Guy Scott, former president of Zambia, 1944-2026](0ccf0809-9f8a-4771-876e-772972cb7ce6.md) · *ft*
+- [Who wants to buy a football club?](75e3ac7d-f612-470b-af3a-a310c52c4e58.md) · *ft*
 - [Blackstone, KKR and Brookfield take Kuwait pipelines stake in $16bn deal](780bc4bb-1916-4fe2-ad2b-22663c66f16e.md) · *markets*
 - [Chart of the Week: Who owns shares?](ec5c4433-b17d-4116-b2fb-0fce61a261bd.md) · *unhedged*
 - [Saudi Arabia strikes Houthis after Iran-backed rebels target energy sites](14ee6049-87bf-4aac-b684-c9937374fdcc.md) · *markets*
+- [Europe Express: Macron and Merz move on from fighter jet heartbreak](952d7583-a177-419c-91bf-3a2f71ec97b3.md) · *ft*
+- [India’s ‘cockroach’ movement halts protests after minister quits](5f267b7d-9e57-40f6-9bb5-6fe5d6cf9d1d.md) · *ft*
+- [Maha Inc: how companies tied to Kennedy’s movement are poised to benefit](1a7cdff0-5e52-4fa1-8b21-978e501eb791.md) · *ft*
+- [Washington and London discuss plan for meeting to resolve Hormuz crisis](6359b7ba-494f-4c80-b3f7-a64b3224ba9e.md) · *ft*
+- [Kazakhstan’s president urges Putin to ‘freeze’ the war in Ukraine](f4a5d8da-c950-49d3-b847-6281d2087e4c.md) · *ft*
+- [Brazil denies visas to US officials over alleged election interference](fa785a9b-f136-43ab-91d5-f20742291331.md) · *ft*
 - [Top Democrat says Trump administration is worsening chip shortage](5bd259ca-d278-498a-a03d-7b4556d9fa8f.md) · *technology*
+- [Iran says Ukrainian attack on vessel in Caspian Sea killed sailor](a352cb9c-8b29-4d3c-b672-1b6c65fd4a1d.md) · *ft*
+- [Sunday Number 155: News Puzzle](24a458f7-f01a-4de8-ac5d-154673e27fbc.md) · *ft*

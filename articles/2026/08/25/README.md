@@ -1,18 +1,23 @@
 # 2026-08-25
 
-35 articles · [August 2026](../README.md)
+41 articles · [August 2026](../README.md)
 
+- [Pakistan seeks US funding in shift from reliance on China](9e1158f8-bf37-41cc-9db1-e3e79834b5d0.md) · *ft*
 - [Big Indian corporations want a piece of the booming gold-backed loan business](8a6b85f1-2df8-40b1-bc2e-8faecb8a8214.md) · *markets*
+- [Correction: Moderna](e33a990b-7fce-46ab-9b84-92fc03aed665.md) · *ft*
+- [Letter: Gucci’s catwalk tightrope between affordability and aspiration](8ceaae89-fa03-4b61-b773-b9fd1c321918.md) · *ft*
 - [Germany’s car parts makers switch gears as industry shrinks](9378985b-b865-4eb0-9cdd-b09047d9cecb.md) · *technology*
 - [The old asbestos town at the heart of the rare earths race](a40460fa-88fa-437f-99c6-828b2636f300.md) · *markets*
 - [The little-known French company trying to unseat Palantir in Europe](f4a1aa36-761b-4b5a-86a4-4be9abc5cd46.md) · *technology*
 - [Will robotaxis clog up Britain’s cities?](1d47308d-5dcb-4238-b142-156bdb3d4f7a.md) · *technology*
+- [Swimming in the shadow of Scottish castles](126eeb20-a403-46cf-8ec0-680c10dd84ad.md) · *ft*
 - [Private equity growth funds attract record first-half inflows as sector rebounds](35a82994-31cf-4aaa-b0ee-03002a53fe0b.md) · *markets*
 - [US grain farmers face worst crisis in decades as Iran war sends costs spiralling](acb64e29-a3ce-4282-82b0-6b7b5dd4f63e.md) · *markets*
 - [NatWest plots push into US market](940339db-b5b5-4b53-95e6-cfbc42eb6c06.md) · *markets*
 - [China could rescue the oil market again — if it wanted to](7b7d407c-98b8-450f-a8d4-3776608ae67b.md) · *markets*
 - [Iranians queue for petrol as US blockade bites](e08d7f0e-f9fb-45a4-a1ef-025a75a5b776.md) · *markets*
 - [JPMorgan relaxes restrictions on borrowing against SpaceX shares](d18b330f-1cc2-4f83-9720-5ab5b13981e4.md) · *markets*
+- [Transcript: US threatens Iran’s economic partners](25cb5fd1-afba-4368-ac65-128430e1271c.md) · *ft*
 - [The unravelling of Mark Walter](6f01973c-3e9f-41d0-9140-709bfea3cb22.md) · *markets*
 - [Is Northampton an emerging market?](c8f9886c-8b23-472a-aa43-58907668bb1f.md) · *alphaville*
 - [The problem with buying the dip in bonds](121a5db7-f9b9-42c4-b216-542cc4114fe5.md) · *unhedged*
@@ -23,6 +28,7 @@
 - [And the FTAV Friday charts quiz winner is . . .](b532ed0f-af32-4b56-8a5a-f13d4b6eb8c4.md) · *alphaville*
 - [Another drone found at Leipzig airport as Germany warns of ‘unscrupulous’ attacks](d926671a-4f27-44f3-a2bf-4a0743c67534.md) · *technology*
 - [Aston Martin creditors file for information ahead of UK suit against carmaker](c63adc81-43ca-4f2d-9593-95fda8813a16.md) · *markets*
+- [Deutsche banker charged with embezzling €600,000 from wealthy clients](42323310-3dba-4703-9aa4-77ae40d6c3d0.md) · *ft*
 - [How extreme weather threatens energy security — from jellyfish swarms to ‘Super El Niño’](3e54336f-cffc-44b7-947d-59f6e4999de1.md) · *markets*
 - [Store water and tinned food to prepare for emergencies, UK citizens to be told](5811d9e6-f48d-43ac-bc05-c273287a27d0.md) · *technology*
 - [Jackson Hole could further formalise emerging Fed-Treasury accord](2a5ddf7f-ca14-4073-af2b-eaf79ffbabe8.md) · *markets*

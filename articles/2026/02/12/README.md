@@ -1,6 +1,6 @@
 # 2026-02-12
 
-117 articles · [February 2026](../README.md)
+126 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,292](3a452c06-fed6-4399-8784-b1f4ee3b2c5f.md) · *ft*
 - [UK takes key step to digital gilt issuance this year](1bb8991c-83c1-45fb-9666-1321e4c24b0d.md) · *markets*
@@ -32,6 +32,7 @@
 - [Lebanon’s divisive banking bill jeopardises reform agenda](72446912-fa9f-4802-bc3b-18a21c9aaec5.md) · *ft*
 - [Could a house stager cut your property’s time on market?](365468b3-77e9-4e04-966d-1e99eb0d15c5.md) · *ft*
 - [Keir Starmer faces backlash over ousting of Britain’s top civil servant](841d1425-440a-4bb7-99ba-f23cea3789ea.md) · *ft*
+- [Epstein trustee document contradicts Jes Staley testimony](f4597d4f-b297-4e6c-8b6c-dfba8b9ec06c.md) · *ft*
 - [Mustafa Suleyman plots AI ‘self-sufficiency’ as Microsoft loosens OpenAI ties](f1ec830c-2f08-4b1a-b70f-7330f260753c.md) · *technology*
 - [Four partners leave EY after independence rule breach on Shell audit](7a9d9465-81b2-4443-9311-38e52c021595.md) · *markets*
 - [Toyota bets on financial discipline to survive China’s EV onslaught](236cd744-d583-4a7c-863e-6271f08b8f9c.md) · *ft*
@@ -43,6 +44,7 @@
 - [US and Iran showing flexibility on nuclear deal, says top Turkish diplomat](d6bb9e1b-a27d-4381-8aab-bd0fe613da90.md) · *ft*
 - [Picking through $1tn of hedge funds with universities attached](4287eba7-63eb-4d1d-ba10-cdb56d8a5520.md) · *alphaville*
 - [EU needs a ‘big bang’ on regulation, says top official](53df0084-299c-46b1-9850-32e2657ec4f3.md) · *ft*
+- [The Unlikely Pilgrimage of Harold Fry — warm-hearted musical is a moving and hopeful journey](442a1e70-698c-463d-bb20-5837dbc9c76a.md) · *ft*
 - [Transcript: A wacky US jobs report](e1e12f03-c25a-4af2-a84c-2a2e8c695e24.md) · *ft*
 - [Private equity’s doomsdAI moment](b8343f05-0327-4de5-80b4-2d65082b67f0.md) · *markets*
 - [Transcript: The predator in the Oval Office](6c110da1-9cc8-4134-883b-6d2a09fd514a.md) · *ft*
@@ -58,6 +60,8 @@
 - [SoftBank swings to profit on $4.2bn gain from OpenAI investment](6a53c940-c291-4aa9-ab41-f4d1813ac786.md) · *technology*
 - [UK trade deficit for goods hits record high in 2025](870d3538-a4e1-4398-9e28-a8c3f061a200.md) · *ft*
 - [How to Get to Heaven from Belfast review — Derry Girls creator returns with a wild and gag-laden Netflix show](af667950-3267-4fda-8f58-5c0fd4df7cc7.md) · *ft*
+- [Weak UK growth supports Bank of England’s dovish February tilt](614da3fd-1628-4ddc-ba28-a58d6fb7c64c.md) · *ft*
+- [BAT warns of job cuts as it plans to ‘simplify’ and boost productivity](117c0018-a9d8-4862-922d-7eb74f9bddab.md) · *ft*
 - [Hermès sales boosted by strong US demand](9eb9abf6-26fc-49b1-9fa0-408ee39b0179.md) · *ft*
 - [Mexico seizes huge cocaine haul in rare joint action with US](10956f67-e1d1-45d9-bcdd-2e480f670e11.md) · *ft*
 - [Magnum ice cream sales slide ‘reignites’ fears over weight-loss drugs](f1ecd89f-c9f9-4ab0-b375-60163c3e7d1b.md) · *ft*
@@ -67,6 +71,7 @@
 - [Reflections on (Fed) regime change](286f9f87-e83e-497f-b4be-edb518daf203.md) · *martin-wolf*
 - [Pink make-up to fall in love with](0b01e6f6-d9d9-49b5-958d-5850d02eef1a.md) · *ft*
 - [Life in a depopulating world](ace08d41-ee4a-4f9e-9330-45d7cc95b3a1.md) · *ft*
+- [It’s the year of the horse – and jewellers are champing at the bit](cffc5cbc-0485-44ca-9b5b-fd1df7873d3d.md) · *ft*
 - [How to buy a law firm if you’re not allowed to buy a law firm](9f0033b5-8481-4d3f-8e1b-af6751a6b494.md) · *markets*
 - [Alphaville’s annotated thoughts on the Schroders takeover](cef6cacb-e6c3-475a-b189-3b68f09df8e5.md) · *alphaville*
 - [Why renewables companies are embracing natural gas](578fcee5-2b63-4739-8d50-959bb8b2e245.md) · *markets*
@@ -83,6 +88,7 @@
 - [The exorbitant privilege of the US brain gain is fading](9b4f51ae-6d22-43d7-9d8c-6497b3995d08.md) · *technology*
 - [Commercial real estate share slide accelerates in latest sell-off driven by AI fears](90e8ed28-e44b-48da-b06c-a54bc71f053a.md) · *markets*
 - [Donald Trump hails unexpectedly strong jobs data, despite troubling backdrop](55478c8b-d9f2-4b50-ac5b-7b6f04f05d89.md) · *ft*
+- [US businesses and consumers pay 90% of tariff costs, New York Fed says](c4f886a1-1633-418c-b6b5-16f700f8bb0d.md) · *ft*
 - [Israel charges two over Polymarket bets on military operations](39ab13aa-7ae9-4a24-9200-2bab44b8022a.md) · *technology*
 - [Pina Bausch: Sweet Mambo review — sublime moments awash in a stream of running gags](3df27b4d-9b29-4eed-a28c-bf7f5ea73c1a.md) · *ft*
 - [Volodymyr Zelenskyy hits out after Olympics bars Ukrainian racer](08d9efea-2ba9-4e5a-b4bc-b8e8ad8a47c2.md) · *ft*
@@ -95,8 +101,10 @@
 - [Scotch whisky exports to the US drop 15% after Trump’s tariffs](7aa3caac-9ae0-4ecb-9637-67867db8facd.md) · *ft*
 - [Little Amélie or the Character of Rain film review — watery animation with lashings of mystico-kitsch](681e387c-8a41-40b2-b107-df61bd515f50.md) · *ft*
 - [Rally in corporate bonds prompts ‘bubble’ fears](e87f04d5-9a19-4776-b0bc-3a78770be894.md) · *markets*
+- [The President’s Cake film review — sadly charming tale of life in Iraq under Saddam and sanctions](c2fa8105-5fba-439c-9437-4dee1f70ea4e.md) · *ft*
 - [US stocks fall sharply as tech sell-off resumes](513ddbc1-0b68-4200-bb2e-ce920fa601aa.md) · *markets*
 - [FT quiz: the week in news](2818b356-2144-4fd3-a1c0-0b373e20ef6b.md) · *ft*
+- [The Little England mindset of the prime minister’s critics](e6f7840e-17a7-4fbe-bef0-83e9ef7ea142.md) · *ft*
 - [France bets on nuclear as climate policy fractures across Europe](1ff2c7f1-5d12-4a42-a32d-e1ec93b67148.md) · *ft*
 - [Political crises lead to ‘perma-purdah’ in Whitehall](efecb0b0-da30-40ec-87b6-6883fbf1f391.md) · *ft*
 - [L’Oréal hails upswing in US and China as beauty market recovers](09cd093a-15af-48c3-bc9c-2d7859e4d32e.md) · *ft*
@@ -104,6 +112,7 @@
 - [The ONS vs Industry](12c694bc-776a-4192-8148-6da322ddf76f.md) · *alphaville*
 - [Donald Trump’s border tsar announces end of Minnesota immigration crackdown](ece592b2-30e2-4f86-9ca2-84125678ef26.md) · *ft*
 - [Paramount enlists top WBD shareholder in push to derail Netflix takeover](46d0c77b-f964-49c6-ad99-d787be61676b.md) · *ft*
+- [Ministers told to report conversations with lobbying firm founded by Peter Mandelson](124eae9e-b08a-42d1-b57b-0193ba09fcc6.md) · *ft*
 - [Why the AI attack on software has unnerved so many industries](39c5a2d4-01d0-46ce-8943-0591ff9ee77e.md) · *technology*
 - [Starmer urged to go slow on replacing ousted head of civil service](43e9c706-51e9-42d4-ad84-f7a6054d126a.md) · *ft*
 - [Some bad news](d1daba02-dc8a-4624-a148-41bd8d645049.md) · *alphaville*

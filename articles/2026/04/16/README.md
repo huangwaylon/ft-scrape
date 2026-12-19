@@ -1,11 +1,12 @@
 # 2026-04-16
 
-100 articles · [April 2026](../README.md)
+143 articles · [April 2026](../README.md)
 
 - [Letter: AI means more, not less, in-person verification](6cdce675-9320-489c-8288-00333cc82628.md) · *ft*
 - [Letter: Audit: aligning legal reality with regulatory rhetoric](a0a39d45-8495-494e-b7c7-d218fb8262c2.md) · *ft*
 - [Letter: A Spurs Trump card](1be46375-5451-426b-be87-50236d527e6c.md) · *ft*
 - [Letter: Traders’ callousness seems detached from reality in time of war](4bf318ad-6387-4860-9f7b-7d98de55ec4d.md) · *ft*
+- [Trump claims AI meme of him as Jesus was really depicting him as a doctor](74c18d36-2942-4631-8441-6c7f8c82df48.md) · *ft*
 - [Thomson Reuters faces growing pressure over US immigration work](fe3d1ad7-ffd3-40f3-a35a-4d00a351687d.md) · *technology*
 - [China’s growth hits 5% despite Iran war](f2b53afc-be95-4788-bb03-9227d4bc7379.md) · *ft*
 - [Pentagon held talks with Ford and GM about supporting weapons production](8fa13289-be72-46c9-bdfc-2cbcf9a44346.md) · *ft*
@@ -14,10 +15,13 @@
 - [The Danish house that was built on a bookcase](365b4679-f1a0-42a8-8ca4-a8c7564fe71b.md) · *ft*
 - [The tax-focused hedge fund craze taking over Wall Street](fad9d0ca-0b7a-4c22-8cfe-fb26fea9219b.md) · *markets*
 - [How diamonds became a guy’s best friend](dfdcf758-e204-48e9-9647-92599db4826f.md) · *ft*
+- [Behind the scenes at Zürich’s ultimate fine-dining experience](64096e11-456d-4346-a6b5-4ccaeec70368.md) · *ft*
 - [a16z’s Martin Casado: It’s not that hard to build AI models](01eacc3a-b461-4271-8c62-032c71dd90ba.md) · *markets*
+- [‘$20bn in 20 minutes’: the man turning Donald Trump into a global deal machine](2a7f4575-8c94-4258-9ff4-6b6c74815d07.md) · *ft*
 - [The NHS should keep Palantir for patients’ sake](4ceee73c-b816-490c-a2ca-fc3896f5f51b.md) · *technology*
 - [Pensions drawdown: can the 4 Per Cent Rule survive stagflation?](d6a0aaca-949c-420d-9431-ec9c170e6a05.md) · *markets*
 - [British investor builds $500mn stake in TikTok owner](b4b172fa-47a7-464e-92f0-73f3c7d055b7.md) · *technology*
+- [EU climate chief warns there is ‘no workaround’ for high energy prices](510292eb-afa1-4929-a2a8-59f5c15decc9.md) · *ft*
 - [The pope versus the president: how Leo became Trump’s fearless foe](4f67aa87-9210-402d-bfef-b71b294d65cb.md) · *ft*
 - [How the Strait of Hormuz will change Iran’s regime](f3c8decc-0c59-49fa-9854-ddd9103279f4.md) · *markets*
 - [Gulf states turn to private deals in $10bn wartime borrowing spree](3b927d8b-4c6b-414a-bb85-3d6070495df7.md) · *markets*
@@ -32,14 +36,23 @@
 - [UK defence ministry left to foot £200mn bill for Ukraine mission](05ae19ce-165c-415f-ab34-c163f82f454d.md) · *ft*
 - [Spain’s Repsol wins back control of Venezuelan oil operations](622a60db-6e0f-40bb-835c-8542bd83d72a.md) · *markets*
 - [Transcript: Iran war — What does Tehran want and will it get it?](b7c8922e-1fd6-4257-b730-d429e503501a.md) · *ft*
+- [The financier atop London’s property market](1a70a63d-12f6-409e-9850-1645416e49d6.md) · *ft*
+- [China shock 2.0: the countries feeling the ‘Chinese squeeze’](ea4c95c0-af00-4b79-8b7e-4bbe6d5e19f9.md) · *ft*
+- [Transcript: How the world is preparing for oil shortages](2d49b07a-800c-43ae-9d9f-96a8f24a47d5.md) · *ft*
 - [Boost for women — or Modi? India plans world’s biggest elected parliament](4d5c018e-35a1-437e-a066-ea3c4b1453b3.md) · *ft*
+- [Why Europe’s $1tn Trump defence windfall has divided EU and Nato](798537b3-510e-4a11-ad43-02329307bb1b.md) · *ft*
 - [China’s battery champion pushes deeper into mining](d3d721cf-7f38-4d39-ac31-995697d6e8c3.md) · *markets*
 - [Does AI want to be free?](4ce24508-b146-417f-a0ca-749c2ed39ffa.md) · *unhedged*
+- [UK economy beat expectations to grow by 0.5% in February](06ba79d2-8e7b-45fa-bc3d-4602c4520fe5.md) · *ft*
 - [China’s surging chip tool imports from south-east Asia](708c0fe1-fd67-430d-93ff-027248d0e132.md) · *technology*
 - [FTAV’s further reading](792081d2-e073-4088-bea4-9d5d3aeb5625.md) · *alphaville*
+- [Tesco warns Middle East war clouding outlook](ea9f0c79-4c54-4c84-8a2b-c323afd79aec.md) · *ft*
 - [Taiwan overtakes UK in stock market value on AI chip boom](4e647b69-f130-4864-944c-3b4c0fcb1dbc.md) · *equities*
+- [Kering CEO De Meo aims to double profitability in turnaround push](2926c0cb-deb8-43b2-b8dd-3600dd9a8816.md) · *ft*
+- [EasyJet warns of widening losses as jet fuel costs soar](dec84380-0042-4304-855a-8eb82db94c01.md) · *ft*
 - [Who’s managing all the sovereign wealth?](c411f0ef-ef8e-40ed-a75e-ba7c073d0467.md) · *alphaville*
 - [Peugeot maker Stellantis to phase out car assembly at historic Poissy plant](185b0295-f1a6-426b-aba7-82fbd210328a.md) · *ft*
+- [What a row about a hospital extension teaches us](fc87cf82-9893-4d0a-8329-34df3c2b3dba.md) · *ft*
 - [Shares at world’s biggest chocolate maker Barry Callebaut plunge as cocoa prices collapse](ca630e7d-409e-459d-8a98-da3155cab074.md) · *markets*
 - [EU to relax merger rules in bid to create ‘European champions’](75073836-d923-4b3f-a1ca-5ae83dcd705a.md) · *markets*
 - [The Iran war will damage the petrodollar](85620381-1381-43da-a977-9ecd94cdeb2f.md) · *markets*
@@ -55,38 +68,63 @@
 - [Do Not Go Gentle by Kathleen Stock — a flawed argument against assisted dying](46b0d7a4-e536-49ea-b667-e3c0fe45bb2f.md) · *ft*
 - [How to finance geothermal energy](bb68668a-69b9-455a-bc77-35ef71bf9f2b.md) · *markets*
 - [The great independence charade](1b915814-48e0-44c8-9cf3-63debaeb51d0.md) · *ft*
+- [PepsiCo warns that Iran war might push up prices](1011481e-2830-475d-abc8-867cc5bf24b7.md) · *ft*
+- [British ship financier charged by NCA over Russian sanction violations](470bcbbb-0bcf-4121-9251-0e3e258b7f4b.md) · *ft*
 - [How (un)reliable are AI agents?](52b15e28-e4d2-4694-8f34-f1c30de7e9d8.md) · *technology*
+- [Russia hits Ukraine with largest air attack this year](d47abaa2-8cfc-48eb-a996-909580b8c816.md) · *ft*
 - [The costly voting structure for US funds needs an overhaul](db73e856-b75b-440e-a5d8-4397090c03a1.md) · *markets*
 - [Premier League clubs rack up almost £800mn of losses](2e0b5cff-51ed-47a8-97f2-8cefc3d0df08.md) · *ft*
+- [One Flew Over the Cuckoo’s Nest theatre review — can anyone replace Jack Nicholson? You bet](eb0e5421-9255-4e18-bbf6-5138f1066ad5.md) · *ft*
+- [Firebrand South African politician sentenced to jail for firing gun at rally](3c1c8bcd-bf1d-425e-8042-96f05d21e179.md) · *ft*
 - [Scottish National Party pledges ‘1970s-style’ food price cap](79ccfe5d-315b-44b2-99b1-1f04986dc4c4.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](00ec6d0d-6781-488d-9f35-120c1fd02533.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](04cbc3bb-21c4-4b02-bc1c-31a745b13628.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](15713664-8413-48ca-b0d9-e8c4f8a89c98.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](16efbef9-1dfb-4aea-8068-66048c30ec28.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](25d286a0-df45-448c-9e90-5dce350624b4.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](28c1efe2-13d2-4eb3-b0a6-db5035eace36.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](34bc9d3a-222f-445f-be60-91d4c0a9d306.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](3e3e26ae-15dd-4470-9914-b68344069110.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](47ed2d57-cb04-43f9-8645-2b4bd5eb70a3.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](59c7023b-f14e-4a72-8896-e765f0120346.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](59e800bf-49f2-44b9-a6a1-28ec14739bd2.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](5cc4f828-0c9a-4d4a-b692-353710bebc0e.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](6b9cbd63-7344-499d-81db-6d172ae8ec4c.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](740649a4-e028-4a0e-9c57-0ea746bd78bc.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](80931ef5-4878-4167-9408-55d15a4751ba.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](8df919be-2c29-4b89-b9bb-467cd6c4ea4e.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](92c0e894-4d97-47a4-924e-9c880d09285d.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](a281f127-8280-47ee-b32d-34ed5ab826c1.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](b00dd75d-5095-4356-8c49-0e34c1104072.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](bb2d193e-5b52-445c-afb4-3ad0b7794880.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](c03f9813-b6f6-4f1b-9e93-f179cdc66769.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](c99875b3-900c-4b2d-a7cb-c0b83bb609af.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](cbcb125a-90c4-47a3-9d75-96013db32b8f.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](cd44410d-a81f-400e-90e9-edb701aaa4e6.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](dac68ae3-b819-4478-b117-dfbbc6aa3935.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](e073ba24-114c-43ee-b1cd-0c7f87ef1602.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](e5e9cffa-7267-4cf0-864d-d33f4e8abf00.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](ec97ae45-809e-4f1d-8261-998f8f7cf671.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](ee1704bc-b308-4436-8ccc-66633b4aed97.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](f236455d-f1d5-4d4b-8110-958d0e72e4c4.md) · *ft*
+- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](f7fcde54-8fac-4824-bbd3-1631a1e7c8e1.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](fc45ea0f-7d01-48b9-8acb-424fb26adf60.md) · *ft*
 - [My Year in Paris with Gertrude Stein — Deborah Levy’s adventures with the avant-garde](e2e78d64-f7f2-4191-b271-99cf06eb43d8.md) · *ft*
+- [Donald Trump threatens to fire Fed chair Jay Powell — again](74acb3fe-648d-4d2f-bc1d-1b942b47020f.md) · *martin-wolf*
 - [UK testing specialist Intertek rejects EQT’s £9.3bn takeover proposal](9d16538b-125f-4676-af6c-7d3bb8aa7b93.md) · *markets*
 - [ECB minutes suggest governing council may need more evidence before raising rates](f8258abe-baa1-4ac6-a04c-9e1878aaf282.md) · *ft*
 - [Crypto and AI Pacs raise $250mn ahead of US midterm elections](addbcf9e-d352-417b-af1c-ab1acae35771.md) · *technology*
 - [Autoglass owner Belron prepares €30bn Amsterdam IPO](60b2149d-e2a4-4479-82f9-3a7647e2c02e.md) · *markets*
 - [Russia, Ukraine and US named in €580mn legal battle over Nord Stream blasts](e5bc9904-0628-49a1-a498-412a2c0b3719.md) · *markets*
 - [Getty must sell Shutterstock editorial business, says UK antitrust watchdog](9c3f8595-93f7-462b-9d47-e85f002925d9.md) · *markets*
+- [Venice will ‘ultimately be lost’ without rapid action](a0ff759d-eeeb-440d-8798-64b220827f47.md) · *ft*
+- [Glenrothan film review — Brian Cox’s directorial debut about estranged brothers is surprisingly sweet](a07884eb-66ef-48e2-a467-ccae1c51bef2.md) · *ft*
 - [Foreign Office top civil servant forced out over Mandelson vetting fiasco](f0f5fddc-04e8-4cf2-8dd8-eb6d760b9fff.md) · *ft*
 - [Rebuilding film review — Josh O’Connor is terrific in Colorado wildfire drama](7a2bf079-25e5-461c-bacf-d09e2cfffafe.md) · *ft*
 - [UK to scrap extra carbon charge paid by fossil fuel power stations](91407f46-17be-44a6-ac21-4bbb7652fa96.md) · *ft*
 - [Sotheby’s demonstrates subtle art of wriggling out of a cash squeeze](ed6e0d96-dbdc-4126-9762-8ceb1b6e0f9a.md) · *markets*
 - [AI has an Awful Image problem](221470bd-ac17-4aa5-a8df-92e454f47c28.md) · *technology*
+- [FT quiz: the week in news](272db97c-36fc-40df-bfe8-46a6f6d3b0d2.md) · *ft*
 - [Monte dei Paschi drama has no heroes, only winners](b2f59702-b461-470d-838f-f9de1093b0a3.md) · *lex*
 - [Mythos cyber scare signals the economics of AI scarcity](53f9bb30-3abc-4f4d-bf0d-99410d0ab77f.md) · *technology*
 - [Schroders shareholders approve £9.9bn sale to Nuveen](89cbec3d-b09c-49be-9924-02bcfb252907.md) · *markets*
@@ -94,11 +132,16 @@
 - [UK companies ‘should be worried’ about Anthropic’s latest AI model, minister says](450cd25e-a9de-445d-98e3-725ca1092792.md) · *technology*
 - [OnlyFans-style age checks should be social media standard, says Starmer](482a3067-602e-4111-931c-eaa8b1edc8dc.md) · *technology*
 - [Did news of EQT’s takeover approach for Intertek leak 7,000 miles away?](459e5cc0-05f8-463e-8a97-5a0dd7c16dc3.md) · *alphaville*
+- [Israel agrees to halt its war with Hizbollah in Lebanon](34c827e4-eda0-4094-ab29-d104c49469c6.md) · *ft*
+- [Trump administration urges business partnerships instead of foreign aid](fba6f975-a536-4c62-a7cb-a6070d61a5b4.md) · *ft*
 - [School IB psychology class: Obesity jab users show lower risk of alcohol and drug addictions](cb22845c-48c3-4e14-9327-82039e15d7a5.md) · *ft*
 - [Reeves vows to cut link between gas and electricity prices in UK](2adcdded-778d-4197-9462-edfe769861a1.md) · *markets*
+- [Senate Democrats raise alarm over Kevin Warsh’s $100mn of ‘undisclosed’ assets](ba9a86fe-bc92-4146-ba07-c724578deb14.md) · *ft*
 - [Trump administration urges US oil bosses to increase drilling](0f41cbd9-58e5-4f0c-b975-3e6b919f1431.md) · *markets*
 - [Boing! Springtime for the markets](c889465f-c070-4d4a-8cb9-3af35fe79668.md) · *markets*
 - [Netflix founder Reed Hastings to step down from board](1c89d041-f46f-4190-b9b0-3565c0cdd079.md) · *technology*
+- [New York City’s super-rich complain about Mamdani’s tax on second homes](02ac0f4c-5c81-4f87-af3a-28b0a35a5046.md) · *ft*
 - [School sociology class: Can the traditional British tabloid survive the digital age?](cab0dc82-0642-446e-8542-7d77d0fe3e38.md) · *ft*
+- [Former EY employee sues firm over dismissal after viral Israel speech](1ae1f06b-909d-4d01-af72-56504c839379.md) · *ft*
 - [FT Crossword: Number 18,348](a7477db6-ab7c-44ed-9a7c-c5b78ed6e4fc.md) · *ft*
 - [Anthropic CEO met White House chief of staff as US seeks access to Mythos model](c9f5b690-a10e-4c66-9245-017f8bfbc7b4.md) · *technology*

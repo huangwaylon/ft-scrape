@@ -1,6 +1,6 @@
 # 2026-08-20
 
-35 articles · [August 2026](../README.md)
+39 articles · [August 2026](../README.md)
 
 - [Donald Trump proposed reviving the Keystone XL pipeline. Does Canada still want it?](28a39ff4-cc0b-4a32-93d7-d5fbc8a4bcb9.md) · *markets*
 - [Who is really buying China’s humanoid robots?](26735a23-315f-47ef-8cf2-6c6ea9713998.md) · *technology*
@@ -18,15 +18,19 @@
 - [Big Brother Bessent is watching you](f8880b82-7283-4a3c-b000-06e5d0c87993.md) · *unhedged*
 - [Google’s China shift and the battle over AI models](63781160-8d91-4e88-802c-6c8aac41d32a.md) · *technology*
 - [JD Sports warns on profits as US sales tumble at ‘King of Trainers’](06a70904-23ee-494c-a48b-070fdbcd7113.md) · *equities*
+- [Growing number of GCSE students failing English and maths resits](f72bb58c-d0a9-43a5-adaf-a68338a1db1e.md) · *ft*
+- [Lyn Harris: the secret to a sellout scent](c8f21b48-ad50-4922-9ded-7c02eecaa6dc.md) · *ft*
 - [Trump is losing his war of independence on rare earths](201a86a6-3597-4efb-b575-39172c729fe1.md) · *markets*
 - [Art of the seal: Trump-aligned oil group touts ‘sealskin diplomacy’ on Greenland](a26812af-663c-486a-9955-bb392763403c.md) · *markets*
 - [Harold Hamm launches multibillion-dollar plan to drill Argentine shale](2e59ab7f-ed8f-4cbe-9faf-b2cb408768d5.md) · *markets*
 - [‘Treasury demand has become materially more valuation-sensitive’](f72df19f-29f2-4330-8e27-c69919d56972.md) · *alphaville*
+- [Walmart shares tumble as sales growth slows to six-year low](79f1f638-1fd5-40e1-845b-b4a787a12883.md) · *ft*
 - [Europe, the secret outperformer](90bd90e5-5161-4f56-8dfb-e737479fbb99.md) · *equities*
 - [US long-term bonds slide as Treasury secretary Bessent’s intervention fails to soothe investors](0c01cdd9-93e8-469c-8f09-a6d68c91fbc3.md) · *markets*
 - [From balloons to pans: in praise of useful tech](49c3c96c-cda1-466a-a0a6-8275e889ecc4.md) · *technology*
 - [Western oil refinery closures set to continue despite war shock](eae8bbc5-7946-4fdc-8e0a-3215f7e56dd2.md) · *markets*
 - [Moderna breakthrough brings back memories of pandemic mania](a355db7d-19f6-469a-a528-8376ca4db5ce.md) · *lex*
+- [On Time by Jim Al-Khalili — at the border of science and philosophy](3a049006-658d-41b2-a7d7-1e39481af928.md) · *ft*
 - [Stripe bets that an AI world still needs middlemen](b536b114-8a82-41ef-8e44-42df0716dd03.md) · *lex*
 - [Nvidia looks well placed to benefit from the next stage of the AI boom](b388be2e-67bd-4056-abd2-234e17819a98.md) · *technology*
 - [The US Treasury is buying long bonds, but not very many](150aa8bf-54d1-448f-bdc9-14152ce3d76c.md) · *alphaville*

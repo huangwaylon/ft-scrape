@@ -1,49 +1,113 @@
 # 2026-05-11
 
-45 articles · [May 2026](../README.md)
+109 articles · [May 2026](../README.md)
 
+- [Letter: The globalisation risk facing UK private schools](8f5921e1-6a29-4c2f-a4d4-20e4fab20d11.md) · *ft*
 - [Letter: Dual-class privileges are undermining Grifols](eca9ab32-108c-409b-b4d8-412ec1ea2578.md) · *ft*
+- [Letter: Why ‘glue work’ matters even more in the age of AI](86690992-76b4-44ee-9ec7-b09074274f1c.md) · *ft*
+- [Letter: Pensions strategy can’t be set by mandate alone](86e3ad27-a05f-40f3-95d7-defa2a573a03.md) · *ft*
+- [Letter: Don’t judge business degrees on earnings](85e0619c-c53e-4498-9381-069c3e764732.md) · *ft*
+- [Letter: China won’t reflate without bank recapitalisation](00a433a1-696c-45b7-adb8-19df700ae0c7.md) · *ft*
+- [Letter: Peace may depend on tying Iran into the global economy](8f851d8c-2f41-4c16-92ef-33d02e2bf92d.md) · *ft*
 - [We cannot have the AI model advising clients. They might think they don’t need us](4511349d-06c4-440a-8eb0-c3f5a53b62ef.md) · *technology*
 - [China fixes currency at 3-year high ahead of Trump-Xi meeting](37fa551b-c4b3-44fb-ad71-3ba4aa448e50.md) · *markets*
+- [Transcript: Will AI help the Fed conquer inflation? With Austan Goolsbee](3899c661-41c1-4979-86d5-c4d301be75cc.md) · *martin-wolf* (gillian-tett)
 - [Britain’s bridging loan woes rattle US private credit firms](32f419d5-293c-427b-bb2a-77d730775e0e.md) · *markets*
 - [How the UK can use the bond markets’ ‘kindness of strangers’](e709d898-5d0c-4b3c-b0c7-81631c81be0d.md) · *markets*
+- [Labour should learn from Vienna’s Alterlaa social housing scheme](467f318f-28b3-4f6d-bb6f-8f737553c7ce.md) · *ft*
+- [How fashion veered back into idealising skinniness](5ffbec7d-9668-4d4a-a8b6-c4d2e4f52958.md) · *ft*
+- [Why London is English winemaking’s new hotspot](eb2a727e-0ad0-41d0-893f-83556e994171.md) · *ft*
+- [What would a Reform government do?](93df6d14-5dc4-4fc3-8d1d-e1950cd00ae1.md) · *ft*
 - [Life without US tech](4c3aad70-e0cb-46a2-95d5-15d11b6bf818.md) · *technology*
 - [How AI mania is disguising big companies’ hit from Iran war — in charts](5e9008e6-75dc-438d-8eb0-1b507c426847.md) · *markets*
 - [We need to protect Britain against the tyranny of the minority](1a5a4a3d-06d7-42fe-b738-a6ff892b5f67.md) · *martin-wolf*
+- [Hearn boxing and darts empire valued at over £1bn as US investor takes stake](b084d7e2-2c65-4fa9-8c6f-caa2c1223e30.md) · *ft*
 - [Will the ECB shift tack on the digital euro?](f466b87e-688e-42e9-9987-cc9d28257e2c.md) · *markets*
+- [France’s crowded race to replace Emmanuel Macron](3bf9f755-0f8f-4f62-9f9e-73556e655c8f.md) · *ft*
 - [Coal shipments jump as countries seek alternatives to disrupted gas supplies](94346fc1-ab8b-4113-98dd-0045bddb391f.md) · *markets*
 - [India drives global rise in coal-based steel capacity](334f0fc5-5335-4a23-a424-5a186e81cd0b.md) · *markets*
 - [American agriculture is broken](a4e41434-b047-485f-a5e1-0e88277f8aae.md) · *markets*
 - [NHS to grant Palantir contractors ‘unlimited access’ to patient data](8ce1b9be-1d51-466b-90de-54bff1a504ca.md) · *technology*
+- [Top ECB official attacks German opposition to UniCredit’s bid for Commerzbank](983af07c-1f52-4bdf-bbbd-090c46f97e18.md) · *ft*
 - [Europe’s oil majors reap up to $4.75bn from trading on Iran war volatility](f4030665-d5dc-4afd-8e62-9b2ee8a8ad0f.md) · *markets*
+- [China expanding its industrial dominance, warns US business group](25f8bef0-6f46-4b80-aa8b-7384fb2de44d.md) · *ft*
 - [FTAV’s further reading](ba915481-be6f-4d10-8c24-97fcab6cfcfe.md) · *alphaville*
+- [Inside the £10bn Schroder family sale](5e2ad1a9-f27a-4989-aea0-f1f71dc3ab61.md) · *ft*
 - [Why a strong Ukraine and a clear EU mandate are key to any Putin talks](9fe01e6d-0ced-41fc-9ec1-39212b771ef4.md) · *ft*
+- [Australia’s far-right One Nation party wins first seat in lower house](5f47ee99-d7ea-4aad-ac6c-bded81f7c4dc.md) · *ft*
 - [US jobs: two in a row](cb924d85-46d6-4a10-84a5-1293eafc4c6f.md) · *unhedged*
 - [Narendra Modi calls on Indians to tighten belts amid Gulf crisis](39a9e8c8-432d-46c9-9875-cc0bfa5c380f.md) · *markets*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](011e9e78-477b-4bad-bac9-fd9e17e0bcea.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](18289fd6-f9db-440c-a54f-ff0b94c5d82b.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](1a7851b0-4cb8-456c-806a-ca241d03cd4f.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](23371223-d031-4927-809a-83e995ee0bb6.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](28a340ce-f1af-4e33-8392-690dcbab688f.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](2959fc5a-c7c8-43db-9222-bf8dd53ee698.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](2de8bad2-5b31-4a60-b69d-5a6056a713b1.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](3eed5eb6-6e42-4ae5-8407-b09aec2f57dd.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](3f598d4d-02a7-4eb4-8840-d747d2eba4ae.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](54d73a4b-f75c-4125-8ae5-b38a1559b3a8.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](5f11c5c9-43f4-4335-af4f-38318cd3676a.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](65d56b17-6e73-4be5-ba6d-39756a46d72b.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](6676315c-d068-4cd9-a329-b64672250071.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](6d6befad-ae53-481e-8a4c-8c2cc574c007.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](7c4abab1-18da-49e2-852a-a746c1f046f3.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](87910256-8a21-47ee-8868-e5ddc50982b4.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](8ada180a-bc82-4978-b149-f6624b34faf3.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](8f682207-1bed-4bfa-bb03-ea57f2ba6207.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](99adc541-0479-4199-9404-b093bc5891c9.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](9a6675ac-7d78-4d59-b6b8-51d3f5c80ee6.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](a1a5230a-b019-49be-bb4f-c167ec6fb310.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](b2b8adf0-f9c1-4d08-9c2a-50deb37a0db8.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](bbfa7a74-88e8-4ebf-9a3d-09bcce17e6e5.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](c16ea603-dc13-4993-9d09-14bd780f26d5.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](c3f4d069-d015-41ec-8659-6738d4ffd214.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](c7b87bfa-4eb5-4093-8918-adb442039c0c.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](cdcb3d85-1735-4ca9-9d95-8fb0fb02ae7a.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](d767b033-4037-4284-9705-1425d7dd3bf5.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](da1dc737-2ae8-4946-be87-0c4966c4d39b.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](db7add81-0e13-45fe-9ac7-39703a0da560.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](e66535af-8dc0-4657-a25e-8b8c1694ba47.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](ead43822-9efb-4957-9cae-95051c57cb5a.md) · *ft*
 - [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](f226b902-3347-46be-b87e-8ae8676d3a6c.md) · *ft*
+- [Starmer crisis day 1 as it happened: 3 cabinet ministers urge Keir Starmer to consider his position](f94c8874-fc9d-46e7-9a05-222aa798b96b.md) · *ft*
+- [The Labour shift hastening Keir Starmer’s fall](97103530-50bc-4b6d-8f16-725169436cd9.md) · *ft*
+- [Three cruise ship evacuees test positive for hantavirus](6793c1a0-9b84-43ba-a639-1e4706900d8a.md) · *ft*
+- [UK to take full ownership of British Steel](75a3d295-1b42-48a1-8951-cea86aa290dd.md) · *ft*
 - [Why are oil prices not higher?](ae621e63-0be6-4818-9bec-eb1188737a1a.md) · *alphaville*
+- [Keir Starmer ‘weighing’ if premiership can be saved ahead of crucial cabinet meeting](9c4c7a97-c564-4a7f-9866-1182a84e7812.md) · *ft*
 - [Wash by Erica Wagner — the man behind the Brooklyn Bridge](40b96131-843e-41d2-9df9-d6a0c0643af5.md) · *ft*
 - [Henry Moore: Monumental Nature at Kew Gardens — a startling, stunning summer meeting](427358b7-ec3e-4d9f-932b-10a400dbf9e4.md) · *ft*
+- [Carlsen scores in Malmo, while Niemann wins $50,000 in Warsaw](8efa1f4b-47b0-4551-ae9a-4f7ebf5f0975.md) · *ft*
+- [There was nothing here to save Starmer](e02c7d5d-d420-49cb-a71c-e7d9ff720078.md) · *ft*
+- [A weakened Trump arrives at Xi’s court](b2db7ec0-9293-4f22-855f-c6c059378736.md) · *ft*
 - [How does Jane Street’s trading haul stack up against the hedge fund elite?](4ff0d771-8a40-4990-a624-23f080a9a6d6.md) · *alphaville*
 - [And the FTAV charts quiz winner is…](ffb3ff85-9d59-4873-9a94-06256a343f1b.md) · *alphaville*
+- [What is Andy Burnham’s route back to Westminster?](4380760a-eddc-464f-a80e-6eeb78eff30c.md) · *ft*
+- [Green Party leader faces questions over council tax on London houseboat](f2971e2c-147a-4ce2-a734-1be9e38d4622.md) · *ft*
 - [Sony strikes almost $4bn deal to buy Blackstone’s portfolio of music rights](0640f6f8-f7d0-405c-9372-a6dbfe44523c.md) · *ft*
+- [What comes next for the Republicans?](9f5c38fd-0791-4418-9d40-c539db6c35a0.md) · *ft*
 - [German energy group Eon seals takeover of UK supplier Ovo](f2d21d53-6ec1-45fb-a2f4-4053666a05b9.md) · *ft*
 - [Fomo is a poor motivation for EU tech policy](417b6566-3b90-43e1-b78c-799030a9c39c.md) · *technology*
 - [Transcript of an interview with Luis de Guindos](159f6468-6273-4c26-a98c-344da5bf64d2.md) · *ft*
+- [Shein accuses rival Temu of ‘industrial-scale’ copyright violations](3ee3bf30-b9c6-4cf9-9402-488d22023458.md) · *ft*
 - [Saudi Aramco warns fuel stocks heading for ‘critically low levels’](92e2b3bd-40e5-4a9e-a6c4-c8fa9de83386.md) · *markets*
+- [Brett Dean’s Of One Blood review — tale of Elizabethan intrigue makes a thrilling 21st century opera](d9dc1e28-281e-4a9d-999d-73ca60dab80f.md) · *ft*
 - [MFS owner accused of ‘plundering’ company to fund ‘lavish lifestyle’](bc8f610f-d175-4bda-afed-337a7290e5c2.md) · *markets*
+- [Donald Trump says Iran ceasefire is on ‘life support’](69e836e6-b676-434f-9383-4522dc0c4eca.md) · *ft*
 - [Ex-Spanish football star Gerard Piqué fined €200,000 for insider trading](04d3de6d-7660-48ee-9b95-87a01db415d8.md) · *markets*
 - [GameStop’s bid for eBay is wild — and it might just work](88d1b396-9cf9-4f29-9ac1-5664334d515d.md) · *lex*
+- [South African leader Cyril Ramaphosa vows to fight impeachment attempts](fc7bc3f8-6593-437a-85ea-3bf41137c81d.md) · *ft*
 - [What Victory Day means to Russia now](dfba2601-9bcb-4d49-b316-dc8a27bfd5f9.md) · *ft*
 - [Polarisation and partisan redistricting in the US](31ca8918-0212-4c74-8748-72f877558672.md) · *ft-view*
+- [Ask Political Fix: Starmer’s fightback, election turmoil and defence](4f0c78fa-f4c0-4679-90b2-21140c613292.md) · *ft*
 - [Adviser fees hit $80mn and counting in Spirit Airlines bankruptcy](c0a47768-f28b-40ad-9260-052cfb6f5f52.md) · *ft*
+- [Keir Starmer vows to put Britain at ‘heart of Europe’](db2b2bc8-febd-4e22-91ef-9d8cf9319b26.md) · *ft*
 - [US considers suspending fuel tax as Iran war pushes up prices](94b62354-1966-4d8d-95b7-2749ed5a21ff.md) · *markets*
 - [Hudson River Trading generates $6.4bn in first-quarter trading revenue](e2859530-7b8b-4f42-ac32-afd451aff570.md) · *markets*
 - [Satya Nadella says the attempt to remove Sam Altman from OpenAI was ‘amateur city’](0a88f439-ba2a-4d6b-8ca4-0554a7c85c50.md) · *technology*
+- [Transcript: Ask Political Fix — Starmer’s fightback, election turmoil and defence](2b35bbc6-26ef-4878-93dd-45e6ebdd0ddb.md) · *ft*
 - [FirstFT: Starmer vows to fight on](4b6498a3-4ef1-43f0-a1a6-207bc79286e3.md) · *martin-wolf*
 - [BYD and peers make strides in every market but their own](30ac33e0-c70f-437b-b780-e4234e9f2369.md) · *lex*
+- [FT Crossword: Number 18,370](aa85690a-d366-40b2-aeee-01b476e0e741.md) · *ft*
+- [Lotus offers lifeline to troubled UK car plant](7c0e70ba-dfcf-4984-86c4-0b863d15d1dd.md) · *ft*

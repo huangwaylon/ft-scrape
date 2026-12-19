@@ -1,6 +1,6 @@
 # 2026-03-26
 
-153 articles · [March 2026](../README.md)
+191 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,328](de29294f-4f75-443a-a7f5-01b784d50051.md) · *ft*
 - [England set to charge foreign tourists for entry to leading museums](306e7f2d-fc1d-4a0f-acf0-335289da8e42.md) · *ft*
@@ -8,28 +8,35 @@
 - [Letter: Oil markets: designed for efficiency not resilience](fd608b21-7200-4636-baab-77552f9c2405.md) · *ft*
 - [Letter: Britain did once have a successful skills policy](cf4bb49a-c0f1-4f44-bb7f-81dfeb80f816.md) · *ft*
 - [Letter: The City’s grateful undead](d6a34e0d-4eb3-45d0-9970-499a5feb0df6.md) · *ft*
+- [Letter: ‘Devi’ is in the detail](d48ebc05-6f96-4334-b7af-53542c478b7e.md) · *ft*
+- [Letter: Debate over private credit focuses on the wrong faultline](8d554220-9fe5-42aa-95bb-2d874c23005f.md) · *ft*
 - [The rise of China’s hottest new commodity: AI tokens](2567877b-9acc-4cf3-a9e5-5f46c1abd13e.md) · *technology*
 - [Hong Kong weighs ‘big bang’ tax cuts for asset managers](b018d802-a7d1-4853-9acd-d3007a61cf72.md) · *markets*
 - [Self-driving will not make Nissan a commodity, says CEO](4b584311-8bcc-4e75-96ec-477310aa382c.md) · *technology*
+- [US population growth falters as immigration falls](da5e2226-7b30-47b2-9eef-1e436dff502e.md) · *ft*
 - [Investors try to stay ahead of Trump’s Iran moves](c3b972a5-ccd2-4424-9727-7b146c09cf33.md) · *markets*
 - [Hungary’s pivotal election](ef9bb8ef-d055-4673-b676-e0a5da98907c.md) · *ft*
 - [IT and software groups dominate the FT1000 ranking](62520b83-f507-4896-b67e-211bdba50a6a.md) · *technology*
 - [Venture capital: a crucial backer of fast-growing businesses](a6884ea1-eb46-4593-b507-30fbd70b8c98.md) · *technology*
 - [Italy’s innovative start-ups work hard to secure capital](a5d73388-c204-4035-937f-85e9b3dc49cc.md) · *ft*
+- [The Oxfordshire fields at the centre of Labour’s land grab](e6dbc3d9-3b69-408b-b362-6f8b20e9d893.md) · *ft*
 - [FT1000: Europe’s Fastest-Growing Companies 2026 ranking](44186dcd-1e58-43eb-ae0a-c841e9d0ebde.md) · *technology*
 - [Apollo, Paul Weiss and Epstein: how a star client brought down a Big Law boss](064e81a5-5e1b-4364-a581-9062868a3735.md) · *ft*
 - [Henry Moore’s revamped Perry Green is the perfect place to visit with children](fc1cc4df-a0c6-427b-98be-d4d10f92969f.md) · *ft*
 - [Financial services helps London retain title of top hub](80dac606-8123-4e33-8600-c3f15385a86a.md) · *markets*
+- [Postcard from Paris: fresh perspectives from Europe’s longest urban cable car](40a85bf7-710a-4e18-9466-209befa5d2f5.md) · *ft*
 - [France leads the pack in the fastest-growing companies ranking](278bb3db-c660-4494-b8d7-dc4359c52712.md) · *technology*
 - [How to survive an energy crunch](7cd2d15b-89d3-4baa-b56a-eb80f3546e6a.md) · *markets*
 - [WTO risks sliding into irrelevance, EU trade commissioner warns](9dab5a93-eaa3-4430-bdfc-54189f1d56f7.md) · *ft*
 - [How Margot Hauer-King made People’s the hottest club in NYC](1d00db01-12c9-49dc-868d-a0a11ce808b9.md) · *ft*
 - [Scott Bessent praised Bank of England as model for tighter oversight of Federal Reserve](9d1859f0-2f93-4ff1-8cfb-8046342bf9f7.md) · *ft*
 - [Simon Schama on Michaelina Wautier at the Royal Academy — who was this marvel?](77cb9847-eaa5-449a-87f6-82dbc6659db2.md) · *ft*
+- [Can you really grow your own home from fungi?](f357a6f1-37c6-485c-af4f-f13e0e4e8a80.md) · *ft*
 - [The €500mn hole in Chernobyl’s roof](c0f1ff87-cd28-4e7f-8f4c-6e4799ce53e5.md) · *ft*
 - [One Hyde Park repels as much as it attracts. It’s all part of the service](27075013-a4d5-4bdc-ad8a-0ea2c201e790.md) · *ft*
 - [On the Calculation of Volume IV by Solvej Balle — the brilliant lessons of a life on repeat](4a8e83f3-a010-4aa8-9472-7b1c48ff6356.md) · *ft*
 - [Stagflation is back](fe6d2cd9-0e4d-4b84-a882-869a673fcd32.md) · *markets*
+- [Bidders circle as EDF’s renewable assets in the US go on sale](a156eea4-957e-4da0-b2d4-071511d789bc.md) · *ft*
 - [Iraq’s economy teeters as oil sales collapse](5b1270c9-85ae-4d41-a28b-9f09ceb0af0d.md) · *markets*
 - [Chinese pig prices lowest in 16 years](4069c701-4a09-4a99-96bb-ee6f53592c0f.md) · *ft*
 - [EY sets aside record £188mn for fines and legal claims](7188faf4-06d1-465e-90cc-ddd30b332dfc.md) · *markets*
@@ -49,10 +56,12 @@
 - [The peace trade](d7931f07-59b2-49e0-982d-5552240add2a.md) · *unhedged*
 - [A CPU crunch and Alibaba’s latest chip](23031c83-7a4a-4a59-a30f-a98900064504.md) · *technology*
 - [Something Very Bad Is Going To Happen — Netflix’s wedding horror piles on the clichés](41c965b5-fd1d-448b-b442-c4b52eb37109.md) · *ft*
+- [Next warns Middle East war could push up prices](a90a6487-f7ba-4924-8195-2ce72b056b6b.md) · *ft*
 - [Co-op chief to step down as cyber attack costs mount](f0a73e78-1c80-4ab0-b5f6-88e3222bd0ff.md) · *technology*
 - [Carlyle and KKR to build $2bn data centres for US Army](332c1134-18c4-4e80-a9c3-06aa0c20513e.md) · *technology*
 - [In fragmented Britain, who can say what counts as ‘good’ performance?](6364a72a-c04d-4074-b245-fcbc55852b10.md) · *ft*
 - [Equitable and Corebridge set to create $22bn life insurance giant](d5771ba0-586f-43d0-8388-5649f41a1347.md) · *ft*
+- [UK faces biggest hit to growth from Middle East war, OECD warns](d4cbb7d7-22d9-431a-a720-762f4ece3cdf.md) · *ft*
 - [OpenAI puts erotic chatbot plans on hold ‘indefinitely’](de9bf0af-b241-424f-8229-5870b1c0d93d.md) · *technology*
 - [US inflation will surge to 4.2% on energy shock, warns OECD](e8bcac46-eba1-4985-be31-fc913186895f.md) · *markets*
 - [NS&I boss forced out after payments withheld from bereaved families](04613f76-0a58-4ffe-ab9f-c70ef4c3a25f.md) · *ft*
@@ -62,18 +71,24 @@
 - [The EU economy’s slow-burning problem](fb6eac44-b919-4d0b-9118-ed3e689147b3.md) · *ft*
 - [Fertiliser price surge due to Iran war coincides with US planting season](d64b579c-eb86-43eb-a541-3b40c01613e7.md) · *markets*
 - [Brussels targets big porn platforms over child safety concerns](f1250594-80e3-46cd-9969-676ce7bd1aa8.md) · *technology*
+- [The way out of WTO gridlock](185b926e-b1a4-4b4f-a7e0-59a483a28aa6.md) · *ft*
+- [Queen’s Park is London’s hottest culinary corner](a2aa37c9-52ae-4d2c-b2af-0285000b53c8.md) · *ft*
 - [Private credit rating agency hits back at ‘incendiary allegation’ by SEC](496c4218-aa1d-4d9e-b83b-2ce6581395e8.md) · *markets*
 - [Discovering ‘decalcomania’, the Victorian vogue for DIY decoration](59c72849-cb7d-450a-9491-c23e5c20a7bf.md) · *ft*
 - [Could New York’s climate rethink spread to other blue states?](9fb06092-8733-4394-b32b-22b99ea77b88.md) · *markets*
+- [Son of Nobody — Yann Martel’s epic, beguiling tale of past and present](348612f1-6d07-4752-902d-9a4408405b98.md) · *ft*
 - [Barrick delays Pakistan mega mine as Iran conflict rattles region](3b175490-d91e-46c1-b7f8-56b23f176afb.md) · *markets*
 - [The case for keeping Keir Starmer a little longer](252dd43e-84d5-4825-9cf9-004bb7d4f2f3.md) · *ft*
+- [England’s housing at most affordable since 2015, official data shows](a1b9ce41-d66f-482e-90e4-3169ff697680.md) · *ft*
 - [The AI Shift: Will software engineers survive agentic AI?](7325e967-5f4e-40b1-af3f-7d2351781843.md) · *technology*
 - [Conviction of opposition party leader threatens deeper divisions in Taiwan](a2969bd9-d952-41ba-bbaa-89a15da49cad.md) · *ft*
+- [What has happened to Iran’s top-tier missiles?](fe4dcb08-4b2f-4496-af0e-13a4bce34459.md) · *ft*
 - [EU lawmakers approve trade deal with US](b5545c8c-9c68-4967-a917-6c122fa4bbdb.md) · *ft*
 - [Investors seek ‘pain point’ that pushes Donald Trump into policy pivots on Iran war](5c62ffec-481a-48af-9aed-3dfaeaa83269.md) · *markets*
 - [Digital euro project clears key hurdle ahead of European parliament vote](71f8f941-4102-4504-a0be-8fd21176ee4a.md) · *markets*
 - [Should Sweden finally adopt the euro?](009cdd0f-1ed4-42f7-a661-813544e0a869.md) · *markets*
 - [Teeth ‘N’ Smiles theatre review — Self Esteem is magnetic in a revival of David Hare’s rock-star drama](2a3ee93e-f6fc-4196-b421-b8c68a010c97.md) · *ft*
+- [European missile champion reports surging interest from Gulf as Iran strikes continue](fc9bc404-7297-49c5-a95c-93a70b7651f5.md) · *ft*
 - [Donald Trump’s policy swings are creating instability, energy chiefs say](2959129d-3823-4f08-8b28-f99b5b5bafc5.md) · *markets*
 - [UBS gates €400mn property fund for up to 3 years](67d6e6ab-724c-4e23-b806-51fed911b766.md) · *markets*
 - [Apple to source US-made parts from Japan’s TDK under reshoring push](712814d1-65e8-4c83-bf4d-8414e473ba32.md) · *technology*
@@ -84,10 +99,13 @@
 - [Reader callout: Are you a business owner fretting over succession plans?](84bdc158-92bf-4c9d-bd96-82634a559fee.md) · *ft*
 - [Orwell: 2+2=5 film review — literary biography meets two-hour anxiety trigger](92fa8ee0-91c9-467f-b31c-878a2b663cc1.md) · *ft*
 - [Trump’s war is delivering a gut punch to the US economy](15117219-c1e1-4da8-866b-817b75643c18.md) · *ft*
+- [Splitsville film review — careening open-marriage comedy gets physical](36fcf899-edd0-4d8b-b7bf-64ad3ae2599e.md) · *ft*
 - [Odey fired executives for telling him to ‘sit in dungeons’ to protect women](aa02ff6d-9690-4947-9d88-cc85c6293129.md) · *markets*
 - [In search of Albion — the folklore, myths and magic that built British culture](a9c3a3fe-a5e4-437e-8ac1-1fbab01507a0.md) · *ft*
 - [The NHS’s uncertain future](f1351216-2de0-4f82-88ab-485b4c17227d.md) · *ft*
+- [Jaguar Land Rover to shut UK plant for almost two weeks after supplier fire](7a8d061b-de3d-468a-bc0d-44a92c21e5b0.md) · *ft*
 - [FT quiz: the week in news](336fcb97-e996-4c04-a3a8-ecc4a26cf3d3.md) · *ft*
+- [Iran’s hardline new leaders take control](7a86d572-52a7-459c-aac6-674022e07e0d.md) · *ft*
 - [OpenAI makes a ‘Code Red’ turn in strategy](f2b478a5-d7e0-48f6-bdb4-f9df90f4c7e0.md) · *technology*
 - [US senators aim to sanction Hungary over obstructing Ukraine aid](35cdef61-af5d-454e-89ef-27a5ad85b022.md) · *ft*
 - [Mastercard looks to unwind biggest ever acquisition](60b838a2-02ff-49ed-b722-2749d68ec57d.md) · *ft*
@@ -96,27 +114,36 @@
 - [Corebridge and Equitable tie-up goes for endurance more than flair](0e6085b2-e852-4cc5-958f-0be0be759eb5.md) · *markets*
 - [Heathrow warns that third runway must avert HS2-style costs spiral](2c948061-b022-47b7-af18-1591fb2e0e93.md) · *ft*
 - [Elon Musk’s lawsuit against X advertisers thrown out by US judge](731f921f-4be1-42c3-a9b8-462eca7e437c.md) · *technology*
+- [Nicolás Maduro asks US court to throw out case against him](b9e6d0db-3600-4b76-aff4-cd3a77493276.md) · *ft*
 - [South Africa says France withdrew G7 invitation under US pressure](ca914de4-f602-4703-ae03-93c34449e5f2.md) · *ft*
 - [Private credit’s moment for a healthy reset](4030ad88-1f2c-437b-9a74-3879e71527c7.md) · *markets*
 - [Donald Trump says officials who opened probe into Jay Powell showed ‘courage’](a9e73d42-96e0-4a81-8599-f8aaba3fd13d.md) · *ft*
+- [EU to impose fines on online platforms importing unsafe products](9d36fbdc-ecd6-42e4-85a1-3d6256c0c61c.md) · *ft*
 - [The rout in UK and European bonds](bda4511f-94da-4052-8a20-bc0694796297.md) · *markets*
 - [US bond market shows signs of strain as Iran war sparks Treasury tumult](2e0185d1-3229-463c-8391-6dd09fe11886.md) · *markets*
+- [Israeli military doubts war will topple Iranian regime](7cdf6546-a4a0-4999-95dd-292235ee738d.md) · *ft*
 - [FirstFT: Trump extends Iran deadline after biggest market sell-off of war](df1040b8-eb23-4516-aaee-9941f6446db0.md) · *ft*
 - [Putin asks oligarchs to donate to budget as cost of Ukraine war soars](d10dfb27-f56f-45a0-9423-af5253cbedd5.md) · *ft*
 - [Donald Trump extends Iran talks deadline after sell-off on Wall Street](6fc9a9f5-ce8f-471a-a4d2-2166d63e3bd8.md) · *markets*
 - [Donald Trump says he will sign order to pay airport security officers](d8882a2d-cd8a-47af-a318-f1218edaef4d.md) · *ft*
 - [British parents told to limit screen time for under-5s to one hour a day](44fc8c3e-38ba-456c-80a4-e5527b64159f.md) · *ft*
+- [Federal Reserve could cut balance sheet by $2tn without market turmoil, says Miran](8b3ce6cc-1fcf-4244-bdd8-0d63805c6070.md) · *ft*
 - [Tether hires KPMG as auditor ahead of US expansion](7109e6d1-dfa1-44b4-a23f-278f6f356489.md) · *markets*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](040b8eaf-1cdd-4983-95c5-689b2b9bd77c.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](042cf84a-ad6f-44b8-9854-47e39d142d5e.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](04cd5ec1-dd6d-4ceb-b26c-a49983e86981.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](0540790b-3bf6-4914-b6c3-86d1a84ca1aa.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](0566e8c1-9708-493b-a782-8270cc74d45b.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](09a29928-a7f7-4b1e-8c82-9656e784cf56.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](0efc5ca0-6dc5-403a-a4f2-850485ce1042.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](11f92c47-6799-42cb-b4af-1c8751b8407f.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](13fde5e6-4b4d-43e0-aa20-ef30895e57d7.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](1d95f2f6-d6eb-4229-a191-3f49afa06d27.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](1eed32f8-6455-45f3-8806-d7dd662d0268.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](23af2776-3c70-4ef6-81ba-9b50b04bc28c.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](25443e60-0497-4149-9bd7-bb7ec6a7a8ee.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](26ff6cb1-3db8-4cc9-b599-ebe8f1b11449.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](29e1c808-d1ad-4fe4-8d07-429072850154.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](321daca3-5894-4965-aa9d-7635470ee94e.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](3536b876-b22f-4045-af3b-b876993ec7c9.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](3bdb8084-18e1-4adc-a0d3-f3e84847a069.md) · *ft*
@@ -124,34 +151,45 @@
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](417499ad-e6d9-4089-b8b1-ec4f24e5a05d.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](42648fe0-a8a7-4e5f-a5fc-bd0cbef192ee.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](50fa5dcd-788d-45b6-8d9b-7f8506e45520.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](52c06e63-6029-4bed-bbd8-7b85cadaa5d3.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](5560a9bd-3228-42e7-80cb-e26b972884b0.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](5b2a0caa-658c-4d68-8561-1140e7ff39c5.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](5b582b06-a328-4f51-8156-c7bb49e1b9a7.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](5c90476d-ffb6-45c0-8894-1eefd0a988c4.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](63b2869f-96d0-4798-919d-e1d2725869f9.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](64070756-e099-4614-b48f-dbe93c52be96.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](661b40dd-f518-4f34-beef-ab3408bcfc7e.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](6a0d79a4-5683-49f6-ae47-38fc5ee7fe46.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](7141183c-4680-4672-a54f-c885a396550d.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](75a6009d-5ca2-4692-9e21-77a8ce6834f4.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](7fb4c4e6-ce52-49b8-992d-a88879d68ebe.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](81b819ca-5d9d-4124-8c20-35cff812a346.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](837792ef-fa8b-4417-b65c-6df0ba56ed56.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](8d507dd5-9301-4a7f-ac46-e775b27ea57c.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](984a5a43-af6d-4f81-bbeb-ee9854ca708a.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](9d5fdb12-994a-4457-bdfe-30f41f2331c6.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](9dcc7d50-a16e-44e3-9255-9c9aa07d635c.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](9f1049e6-4667-41f7-81fe-0a9e27e84993.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](a1f5960d-cd33-4f4b-9bf9-73ebf7069b7e.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](a2a9651d-0c05-42b6-ac38-2225c98e7f3c.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](a3db2a80-780d-4a54-b306-9e90da87eba9.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](aae0da57-514a-45bb-9335-549f7a658a62.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](b229aa88-00aa-4afd-b927-80474862a8c5.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](b4c416c4-f700-4ffe-99dd-c53263313a80.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](b5594bd6-da7c-49ac-9b1f-2e332d4426c6.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](b88fc777-3ab9-482f-9717-8a657579b0e4.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](ba030c05-6d48-4cc1-ab09-054cf9e1aab5.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](bb66e580-8f8b-4650-ad27-e8b881c40e02.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](bee20fb5-291c-480f-9b3e-f2aa9740204b.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](c1c3653d-120a-4108-abb8-0a949ae0048d.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](c8d5c9cd-0c90-486f-b98d-efb9e751cfc3.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](d0f120c6-69a4-4cd4-836a-edf67ba96e9b.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](e0b9abb3-ecc0-4ac6-9508-de5ec2f7e4ad.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](e5617e89-0d08-43ed-8bb9-fe2c6388e6c7.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](e7ff378b-1baa-4916-927c-f9e8ca728b35.md) · *ft*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](e81bad10-5679-44f6-abf3-5a7f18dae61b.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](eba0a00f-215a-4da8-8cf3-8593d6f09011.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](ec41e04a-3e23-4363-9fa3-84cfc811fb19.md) · *ft*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](ef7cb7f7-829c-499d-a075-52ac485e3de9.md) · *markets*
+- [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](f194d328-e3c8-45e9-ad58-647eb071e441.md) · *ft*
 - [Trump administration blocked from punishing Anthropic over Pentagon row](db1392dc-5042-4ed4-873e-f826429b5f0e.md) · *technology*

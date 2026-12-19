@@ -1,46 +1,77 @@
 # 2026-04-30
 
-85 articles · [April 2026](../README.md)
+135 articles · [April 2026](../README.md)
 
 - [Letter: Let’s look at aid as shared investment in stability](0cb4be81-e129-48f5-b0be-6dc2f2ea5d41.md) · *ft*
+- [Letter: Science and the liberal elite](151c497f-a7c0-4d59-8c4c-e35fe8f6a82b.md) · *ft*
+- [Letter: Britain’s coastal policy — a mispricing of time](988dd735-34fa-425d-9b51-61a4b140d350.md) · *ft*
+- [Letter: Pakistan makes virtue of necessity with role in Iran talks](3a66fd2c-01ff-4a8a-abd0-ac645c3c197c.md) · *ft*
 - [King Charles III tries to mend the special relationship with United States](475c25d4-4082-4e85-979d-19312459f942.md) · *ft*
 - [Starwood real estate fund halts redemptions as bet on lower interest rates bites](19cf1211-f2b7-48bc-ae8b-8c36c8d3da40.md) · *markets*
 - [Google outpaces rivals as Big Tech’s AI spending plans rise to $725bn](2138e81c-4d86-46f4-8ca0-287f8b737cdf.md) · *equities*
 - [Shipbuilding feels pinch from war-driven paint and lubricant shortage](f6dbcc9c-dd1d-4af9-9a2e-2cbf6b044cd5.md) · *markets*
 - [Ukraine’s ‘existential’ battle with Russia](96758056-1b4e-49b0-bdff-44b04646317c.md) · *ft*
+- [Defence stocks drop despite US-Iran war](a52cb403-9468-49b5-9cc4-e518cab6c308.md) · *ft*
 - [How Revolut became a verb — if not yet a lender](1e20b3a5-74d0-4cdc-8e01-7c75ad55338a.md) · *markets*
 - [Half of ‘long shot’ Polymarket bets on military action are successful](989d335e-275b-4cdc-b51d-4b29fd8895b0.md) · *markets*
 - [Can performance art still shock?](65470ee6-9832-4802-beec-9b7a17a1f66f.md) · *ft*
+- [Wear in the World: the tote bag carried by cool Paris mums](a8e232ba-3709-4192-a048-c6370bb0aa67.md) · *ft*
+- [Île de Bendor – a millionaire’s getaway turns five-star resort](38b672bd-9917-4377-9e01-e7627e89f177.md) · *ft*
 - [Jet fuel crisis lays bare faultlines in US airline industry](752144c4-8eb6-4d74-908a-1d1844bd34e3.md) · *ft*
+- [What Labour’s likely meltdown means for the UK](27dc18fa-2b52-4340-8ea2-45899a6cdbf9.md) · *ft*
+- [The hunt for the most valuable Hermès scarf](0bcdc86d-c815-46d0-a53a-2aacb3683767.md) · *ft*
+- [A deep dive into Asturian cider](9c2c6c88-2fde-421b-9cef-d5a9428940c6.md) · *ft*
 - [Prophecy — why predictions are all about power](9c588c96-d7cf-4a4a-a35b-52836728790e.md) · *technology*
 - [AI companies are just companies](487644ca-a333-476a-be8b-e1f4d95ddb82.md) · *technology*
 - [Does trade cause peace? Ask an economist](d141cf41-e47a-4657-9f6b-ed26e6c59ac6.md) · *ft*
 - [Riva boat maker’s CEO hits out at biggest shareholder’s ‘lack of vision’](2d66082f-f1bc-48c1-8832-ece0bc9f55ca.md) · *ft*
 - [KKR explores $10bn sale of ex-Unilever spreads business](c4178a99-79db-4b8c-9da7-cbc63ccd75e6.md) · *markets*
+- [UAE withdrawal from Opec reopens rift with Saudi Arabia](27d986e5-a1d9-4467-8b1e-d96cec4cfb71.md) · *ft*
 - [UAExit adds momentum to the Opec doom loop](fcfbb75c-1c7e-4031-ab9e-bdcfe3f51a1c.md) · *markets*
+- [UK’s Wycombe Abbey school forced to close China campus](3e5c354d-1310-4b9e-916f-0f7d041b4775.md) · *ft*
 - [Rooster — Steve Carell gets up to mischief in new show from Ted Lasso creator](56c815b6-abcb-4547-984c-b1ee20b74bd0.md) · *ft*
+- [How Russia lost its way in the Sahara](9b9e68bb-88bc-4079-ab42-d6f19b3227f9.md) · *ft*
 - [Bank of England in stand-off with FCA over trading firms’ capital](64faa5f8-3f70-4131-86dc-fa6e2218bbe2.md) · *markets*
 - [Private equity’s tempest in a teapot](424d4180-f970-4fae-8379-2647c817602e.md) · *markets*
+- [Transcript: Ukraine’s ‘existential’ battle with Russia](2b53272d-0533-4f5d-912d-56ef51b0c81b.md) · *ft*
+- [Transcript: Defence stocks drop despite US-Iran war](d9f9905c-6ea6-469f-be67-34a6667fe78c.md) · *ft*
 - [Oil falls back after surging to $126 on supply fears](ce575380-eccc-447c-a64e-493957d9b037.md) · *equities*
+- [Standard Chartered books $190mn charge on Iran war](2b20456a-b392-45f1-bf9e-e4a7efeda264.md) · *ft*
 - [Can the EU get kids off social media?](6b33c5aa-1dfc-4bb3-aae2-cda19eec7435.md) · *ft*
 - [FTAV’s further reading](d879766d-ba36-495b-86ef-8dc979bf635f.md) · *alphaville*
 - [Spain either hates short sellers or wants you to get up earlier in the morning](e5cafd9e-a9c5-4c6e-a6cf-72f21fbd9e13.md) · *alphaville*
 - [French lenders miss out on trading boom powering Wall Street banks](17ddd0e0-6484-4467-ae6d-ac3f149da23a.md) · *ft*
 - [The Fed’s balancing act](8573a8a6-daef-40eb-ac9a-0ac96eb333e9.md) · *unhedged*
+- [Donald Trump launches review of US troops in Germany](0fc1e2ef-f494-478a-b20f-4cd9b533ed86.md) · *ft*
+- [Whitbread to sell £1.5bn of Premier Inn properties after activist pressure](aeb07e02-fb5a-4583-afcc-d14a73b8d82e.md) · *ft*
+- [Volkswagen targets European production cut as profits fall](1fa8484e-cd9c-434b-82bb-40bbcd20efcd.md) · *ft*
 - [Lazard to buy private capital advisory group Campbell Lutyens in $575mn deal](f2754c96-d837-4113-9cb3-e94e02c318b9.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](127a9dd8-38e6-40a9-a3f8-966b025c7aaf.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](17d95e1c-1458-491d-b610-4d4ddf5c5d3b.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](17ed4685-d831-4372-b739-c8150bedaf7e.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](281962eb-d32d-4733-ad25-c4c026bcbf6e.md) · *markets*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](2d9c4bd9-2df4-447a-bc6e-d90a325275c0.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](3321b1d6-846d-481f-bef9-b911a8734eee.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](38d43ceb-a9fe-4aec-97fb-23d8bda6a051.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](39333765-6e6c-4642-b81e-f7764319e913.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](39cfdce7-6730-4419-a272-a578da6e282d.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](4d7978f6-4c8c-43b1-ab18-b34a0767a35f.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](4e384c3f-509c-4d72-8afe-a457c9bb25e7.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](576dcb2c-f299-4b79-b200-68f6da438c98.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](5c3458ec-93cd-487c-a5c4-b4a0176e43d6.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](63c0654c-9c81-4cf2-a64d-ed587d74dbc4.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](64ea201b-6ea9-477a-8b0e-0fb3708331c6.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](6e028ac5-1fa7-4ade-9e0c-f709c70b0968.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](82096c4d-34f2-40e3-8d50-fa591d345dc4.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](96adc066-28bc-4090-be48-6b5228a9ff7e.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](af08ce16-3356-40f0-9a17-c68efecd9604.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](bec2a598-c142-4522-963b-48518d600fdb.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](c920a1a0-a6ac-47e4-b826-72a1c6cc2f69.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](e3cd34af-a906-44c9-afec-3a16d25059df.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](e444f9ba-c776-473f-b109-326d5c713007.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](ee4c4c81-6903-4413-bd90-4f57602c4597.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](ee6ec1e6-4f6a-4474-8f0e-f9033203321f.md) · *ft*
+- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](f6fe3021-db34-4d84-ac24-3ad33b91633d.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](fa05f427-0685-49a4-a7e2-3087ed8cea58.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](fe421b99-6aad-4e65-ad62-31060d8f1495.md) · *ft*
 - [Apple’s new chief and China’s chilling move on Manus](7a3ff7d2-0cf5-469e-8aba-d971cf311774.md) · *technology*
@@ -48,7 +79,10 @@
 - [What to expect in the May local elections](7fb57194-afbd-4f43-90c4-c943959aa3c2.md) · *ft*
 - [Puma replaces finance chief as group battles falling sales](ba06532c-aadf-452d-ae23-e71cd3fb5284.md) · *ft*
 - [The energy crisis is no excuse for bad subsidies](00164483-f0ad-42d6-9efc-f6500947d3f0.md) · *markets*
+- [Can’t cook, won’t cook? Start by feeding yourself — Nigella Lawson](93114bcc-a37a-49b4-8d5e-be38707dfca9.md) · *ft*
 - [16 marvellous ways to spend it in May](5b113816-03fa-4843-94c6-44a1a9369bd7.md) · *ft*
+- [Why F1 style is the winning formula](11789e65-7806-4cd2-9a49-b1dbdfe25cb8.md) · *ft*
+- [How to help left-behind places](5a935550-8609-46db-988c-7afae33737db.md) · *ft*
 - [Eurozone hit by stagflationary forces](bebb5182-aef6-4fd2-b3bc-9641709666e7.md) · *ft*
 - [Welcome our new robotaxi overlords](45a5187a-21f5-4539-ae08-c378eb93fa17.md) · *technology*
 - [Returns before rigs: why surging oil prices haven’t sparked a Permian boom](a20353a5-4656-4823-bffc-89c5541ffdca.md) · *markets*
@@ -56,13 +90,22 @@
 - [Belgium in talks with Engie to nationalise nuclear assets](f2ed81e1-ca04-490a-bf72-e76cc84ebaee.md) · *ft*
 - [Citadel Securities is feeling its OATs](7848a474-d7ee-4cc3-873a-f1acb9c532fe.md) · *alphaville*
 - [More than 50 countries agree to work on trade measures to cut out fossil fuels](d35f5336-3a75-40f0-ae7c-a5742a3cd0b4.md) · *markets*
+- [Bank of England sets stage for extended hold on interest rates](df679e81-33b6-40a4-a218-452ae5bcc60c.md) · *ft*
 - [Is AI increasing access to justice?](0ed06464-a330-4901-87df-bea8a72f382b.md) · *technology*
 - [Blue Owl draws in $9bn as private credit market cools](4cb43bed-89a1-46f3-add3-2c5430ff465a.md) · *markets*
 - [The problematic inevitability of Andy Burnham](d4446093-f132-44a6-9b0e-96d6eedc583c.md) · *ft*
+- [LIV Golf races to secure financial lifeline as Saudis walk away](981c02e2-46b7-4664-9371-80986dc0f06c.md) · *ft*
+- [Eli Lilly profits more than double as weight-loss revenue soars](527fb779-bc12-436d-a6cc-1ba4dfc9a5f5.md) · *ft*
+- [Devastating drama Mass confronts the aftermath of a school shooting — theatre review](7a4137c8-7f0c-4ecc-ad3f-041cec50d8f4.md) · *ft*
 - [Bridge: substantial overbid requires determined and skilful play to land slam following best lead](863b4a4b-b510-498e-94c0-6a6eb7098a31.md) · *ft*
 - [How the Trump-Xi threats of trade war softened into a quieter rivalry](27bb8e7b-c4f3-4c83-9952-dd140f6ba794.md) · *ft*
+- [ECB holds rates but signals June rise on the table](c9df2eba-d7ef-43de-9db9-c37a3c90564f.md) · *ft*
+- [ECB holds interest rates at 2% as inflation rises](18f763d6-76da-43f3-8744-94c8d9ecae04.md) · *ft*
+- [UK terror threat level raised to ‘severe’ after Golders Green attack](c88daf02-eb64-4d41-9cf1-1f1d0055d6d3.md) · *ft*
 - [Jay Powell vows to keep ‘low profile’ as Federal Reserve governor](47ee4a2b-21c7-41f1-a2f7-6729e6a3ee49.md) · *martin-wolf*
 - [Bond investors brace for ‘volatile’ Federal Reserve transition as Powell stays on](f546e4fd-0fa9-43f0-be92-720cc240e4dc.md) · *markets*
+- [King Charles’s truths to power](0147d350-1e82-45ff-a5e9-52219a6587ba.md) · *ft*
+- [Strong first-quarter US GDP data does not support further easing](004d2772-73c4-4a86-bf26-3e3442f5e893.md) · *ft*
 - [How cyber security is changing in the age of AI](25471824-4c63-4644-9d29-0e548087ca05.md) · *technology*
 - [Yen soars amid reports that Tokyo intervened to support currency](8d982291-5cc5-4c5b-b917-869279df26b6.md) · *markets*
 - [In praise of tech troublemakers](301162e9-a00d-4672-af2d-0ee5dac35690.md) · *technology*
@@ -70,20 +113,27 @@
 - [The Devil Wears Prada 2 film review — bland new look isn’t a patch on the 2006 collection](95e73aaf-a041-4c52-8bef-1463a5c659bd.md) · *ft*
 - [FT quiz: the week in news](ba7b6f88-d04c-4a68-ba3b-4dcf5c7bd2a2.md) · *ft*
 - [Disney’s skirmish with Trump’s TV watchdog is no joke](d12985cf-db67-4bc2-b8d9-87e0a3d7e81e.md) · *lex*
+- [Hedge fund Elliott likens Iran war to fight against Nazis](a19bb32b-c00a-43e5-a7e4-b0088e7aacc7.md) · *ft*
 - [Big Tech’s AI payback might be coming into view](38a5eb07-f32f-4b41-9431-ec84acc47af8.md) · *technology*
 - [Olivia Dean has no need for spectacle in her sold-out residency at London’s O2 Arena — review](5e4cf0f6-6115-41cf-b12a-6cf6f7f1b855.md) · *ft*
 - [US economy grows at 2% pace in first quarter as AI boom fuels investment](0d12417a-7c62-44cd-9008-f135a90245b6.md) · *ft*
 - [US stocks hit record highs in Wall Street’s best month since 2020](63133c10-dac7-41f0-8c9f-831fc5f9ebf6.md) · *markets*
 - [Hokum film review — Adam Scott elevates Irish-set horror screaming with chutzpah](e58530c9-37c2-4bcc-8409-2f52de185549.md) · *ft*
+- [Wild Foxes film review — Belgian boxing drama targets the male psyche](929332b0-7671-4dca-9fb3-923b35913725.md) · *ft*
 - [Jay Powell’s defiant curtain call](184f1dce-7ee5-4796-ae82-e18250737815.md) · *ft-view*
 - [Mexico rules out extraditing politician on US drugs charges](fdf28b83-9fec-4f87-b787-e7b4dd8170c1.md) · *ft*
 - [BoE cannot shield households from Iran energy crisis, Bailey says](b6df75b7-4cf2-464a-a829-d8b39852bfd6.md) · *ft*
 - [ECB and BoE warn of rate rises as they grapple with Middle East shock](c78b853e-177b-4a67-9507-05e1a404c05a.md) · *ft*
 - [Ministers explore High Court shake-up in efficiency drive](029feacc-6c07-4031-b077-5f114e91f011.md) · *ft*
+- [‘Dad, is it safe for me to get the bus?’ Stabbings solidify anxiety among London’s Jews](153944a5-a185-412f-9930-6f2d994246da.md) · *ft*
 - [First Brands’ creditor sues BDO over car parts maker’s collapse](87c0873a-cf48-4801-98f0-24cb8b53013a.md) · *markets*
 - [Trump’s sons to take stake in Kazakh miner that won $1.6bn US backing](d99f6f75-931a-42e5-9111-0dc0acc4368c.md) · *markets*
 - [The Fed holds steady](1aa82b68-2fd5-4cfb-be4f-37a3123f67b7.md) · *ft*
 - [Israel rushed laser system to UAE to fend off Iran’s missiles](6247449b-5a73-47a8-8cd4-c8ef295e6776.md) · *technology*
+- [Republicans break ranks to challenge Trump administration on Iran war](cd5a7cb6-4265-410f-b461-f5bc84a00e64.md) · *ft*
 - [Apple credits ‘most popular’ ever iPhone for booming sales](9215954c-47d0-4a59-8ffe-bf49f8ef9a97.md) · *technology*
+- [Donald Trump drops Scotch whisky tariffs ‘in honour’ of King Charles](5bf1e016-6c49-4432-91fe-dd1c0ef562c0.md) · *ft*
+- [FirstFT: Trump’s deepening political troubles](8df38d3d-afa7-4851-8ae4-a321f6ce7198.md) · *gillian-tett*
+- [Jair Bolsonaro’s prison time likely to be reduced as Brazilian lawmakers block Lula veto](26549a05-b7a9-46e8-beb4-09e2b027edaf.md) · *ft*
 - [FT Crossword: Number 18,360](424ce84a-478f-44bb-b8b0-424da1ce30d7.md) · *ft*
 - [South East Water’s management should be sacked, MPs say](a6229f38-9a32-4d74-9dcb-49121d2c6aba.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-02-08
 
-43 articles · [February 2026](../README.md)
+45 articles · [February 2026](../README.md)
 
 - [Sunday Number 131: US Puzzle](8bcc4c2a-d461-46f1-9cce-0b7f2dafaae1.md) · *ft*
 - [China’s aluminium smelters embark on green long march](1e6e531f-b383-4404-9acf-79db8d9c6c00.md) · *markets*
@@ -34,11 +34,13 @@
 - [No easy end to easy money](94c3cdf3-a3d2-4771-a04d-7b5c58a91347.md) · *ft*
 - [Morgan McSweeney resigns as Downing Street chief of staff](af753c0f-cb24-4ff2-9630-c5095c58b038.md) · *ft*
 - [Europe is not as weak as it acts](52d2b108-7a9e-4558-abb3-920adc60bf24.md) · *ft*
+- [Thai conservatives cruise to surprise election win](0a19b6ef-a2d9-44a6-b674-23ad5337c5fe.md) · *ft*
 - [Asia’s democratic differences under the spotlight](7d5a97f8-3979-4e2a-a7c7-242b3c4e0268.md) · *ft*
 - [Big Tech groups race to fund unprecedented $660bn AI spending spree](d503afd5-1012-40f0-8f9d-620dcb39a9a2.md) · *markets*
 - [School IB psychology class: ‘Wellness’ culture is empty without service to others](f4bb653d-0201-4943-a4e9-20c400bfc77b.md) · *ft*
 - [School politics class: Donald Trump signs bill to end partial US government shutdown](1822527d-d52a-4d53-9d27-9d0b07e434d1.md) · *ft*
 - [US High School Economics class: The ‘lipstick effect’ now has a counterpart in the cake aisle](78652223-ac7c-4157-86c6-ba638199b6dd.md) · *ft*
+- [US High School Economics class: How protein rose to the top of the food chain](29a76fc3-746d-4aa2-830c-276b7b02fdcd.md) · *ft*
 - [School economics class: Companies urged to bypass ‘fit note’ system with health plans for sick staff](fc0f4b06-095a-40d7-8ded-93bd6073f7d7.md) · *ft*
 - [School economics class: The student loan system — and its danger for Keir Starmer and Labour](c3b1d075-17a5-4705-8d35-d2390acc2fa7.md) · *ft*
 - [Iran arrests leading reformist politicians](fd260e89-90b6-4208-b53f-192f8d249fff.md) · *ft*
